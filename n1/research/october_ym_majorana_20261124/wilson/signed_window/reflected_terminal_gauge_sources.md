@@ -32,3 +32,23 @@ $$
 The same formula without integrating the two boundary configurations gives their positive conditional measure after normalization. With endpoint insertions, the integrand changes to $\operatorname{tr}_{\mathcal F}(O(U)K_V(U,W)Q(W)K_V(U,W)^\dagger)$ up to the fixed Grassmann ordering sign. Hilbert–Schmidt Cauchy–Schwarz proves (1). In particular each group of $r$ canonical rows contributes at most $(\sqrt{18145}/9)^r$ times the product of its spatial Euclidean row norms.
 
 For each finite lattice, $K_V$ depends real analytically on $V$: its only dependence before the last compact integral is through finitely many exponentials of bounded linear terminal matrix entries (or their adjugates for inverse links on $SU(2)$). Each integral, including the orbit average and the squared kernel norm, is uniformly dominated on a fixed complex neighborhood at that finite volume. Moreover $\int K_V\,dV$ is the unmarked nonzero half-transfer kernel by normalization and Haar invariance. Hence the real analytic function in (2) is nonzero on the connected finite product of $SU(2)$ groups. Its zero set has Haar measure zero. Equation (2) establishes positivity only along the reflection diagonal of the full signed density. It gives a conditional ratio at that diagonal and imposes no cutoff-independent upper bound on the density itself.
+
+## Independently prescribed opposite fields
+
+For different prescribed fields $V,Y$ on the two copies of the terminal graph the other open half instead has kernel $K_Y^\dagger$. Thus the entire unrestricted two-graph density is the positive semidefinite kernel
+$$
+ \rho(V,\theta Y)
+ = Z_T^{-1}\iint\operatorname{tr}_{\mathcal F}
+           [K_V(U,W)K_Y(U,W)^\dagger]\,dU\,dW .
+$$
+In particular the genuine compact blocked gauge law is reflection positive for arbitrary bounded complex tests on these terminal interior links. If $\rho_{H O Q}$ denotes the original normalized density with the indicated boundary sources, the same calculation and two Hilbert–Schmidt inequalities give
+$$
+ |\rho_{H O Q}(V,\theta Y)|
+ \le \|H\|_\infty\|O\|_\infty\|Q\|_\infty
+    \sqrt{\rho(V,\theta V)\rho(Y,\theta Y)}.
+$$
+Consequently its total variation on the two complete marked graphs is at most the product of the three source norms times
+$$
+ \left[\int \sqrt{\rho(V,\theta V)}\,dV\right]^2 .
+$$
+The integral uses the terminal Haar variables only. Equivalently it is the square of the mean Hilbert–Schmidt norm of the open, conditionally integrated physical kernel divided by $Z_T$. A uniform bound for that scalar would give the total-variation estimate on both interior graphs at once.

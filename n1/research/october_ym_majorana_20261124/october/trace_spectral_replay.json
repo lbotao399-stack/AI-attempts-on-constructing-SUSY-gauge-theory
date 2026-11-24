@@ -1,0 +1,31 @@
+{
+  "upstream_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "toolchain": "leanprover/lean4:v4.32.0",
+  "stage": "Original trace-spectrum and finite Wick exclusion dependency chain compiled against existing pinned submission and Mathlib objects",
+  "input_sha256": {
+    "YM.TraceExtension.Damping": "28ac88d0097ca1745d6cc11228080ebe08ed3987ec393adf5eea2e56fd645da8",
+    "YM.TraceExtension.PolynomialGrowth": "ecfdba28e700927ad73b1d63116e7aa176ab82b895f70d840241badf156a3f88",
+    "YM.TraceExtension.Relative": "a057bd3854eb8cff18e744c21407b394fa99ba9df224fb7fd58378d630b395cc",
+    "YM.TraceExtension.Momentum": "8899146b7bfedb5ebf3eae781c3114bbb67884526def5f86544c59f620c8b82d",
+    "YM.TraceExtension.Centered": "9e690a32ea0ae8a322396cb4dd89f74bed29b0fed60272f14debd14315375101",
+    "YM.TraceExtension.WilsonTrace": "f0a1eda20afaf5e570777856d58c06354ae6d3b230a8eae6ce86fb605773bc82",
+    "YM.TraceExtension.ConeLaplace": "8593c7a02d8a497617eb8cf837b6f535bc782038cf0fdf8a3c3938e5baac5461",
+    "YM.TraceExtension.LaplaceDensity": "a39ff48a30e27f68a57d4767511f3d247bbee92d557e6f94e2dfe6349c2e2f17",
+    "YM.TraceExtension.LaplaceLimit": "c1e6e5970242508e8c194bcc2a69f2e2c728fc1971930260626a0e5622a08d1c",
+    "YM.TraceExtension.LaplaceSchwartz": "899f54568e2ee9c4eee805670dc8317318677a0a3c5c5fe4b3349b15def2e29c",
+    "YM.TraceExtension.LogScaling": "c920b4ff541c38582eba5b802ed740a075873b93f18c17b3faee39dab3d66d3c",
+    "YM.TraceExtension.Wick.Expansion": "4a4f8cdabd22491feb3ca2178a7efc5812629753b42c742fcf6f31572bb01f5c",
+    "YM.TraceExtension.Wick.Gain": "a82ecb60376e42068326e942ab2927dd59e2274a26217c7a73ee803a80885840",
+    "YM.TraceExtension.Wick.Massive": "2550460f53102d4bfa23b17f681e22b8ad69569df1a364c6f3395fcccf4b576b",
+    "YM.TraceExtension.Wick.PolynomialField": "311323a2d55b980625ecd5199aff2cdc3d647e29f5616698ca7c2d7cf895851d",
+    "YM.TraceExtension.Wick.Log": "0de49891de2fd3b57e21199c65d6a72b191360b4295c8f7acb6c5158469a1c26",
+    "YM.TraceExtension.Wick.Refute": "cb0340c14c23b700b0cc84f212578206304710e93d9b766b8224093d553024c6"
+  },
+  "local_source": "TraceSpectrum.lean",
+  "local_sha256": "10a913f8cfa51b5ae8d7e2bade249fef37e84b2cf4125d8ff5027c73c9d73b85",
+  "exit": 0,
+  "local_axiom_reports": [
+    "'YM.OctoberReview.su2_trace_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'YM.OctoberReview.su2_trace_excludes_wick' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}

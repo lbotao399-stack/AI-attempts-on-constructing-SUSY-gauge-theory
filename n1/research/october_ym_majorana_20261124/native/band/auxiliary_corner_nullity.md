@@ -1,0 +1,30 @@
+# Necessary auxiliary zero modes in a source-faithful local Gaussian enlargement
+
+At flat native links on an even periodic box the original physical contact-removed covariance is identically zero at each of the fifteen nonzero self-inverse Brillouin corners, on the full twelve spin-color components. This follows by opposite reciprocal-image pairing in the [original native source](../deconvolution/deconvolved_density.md). Suppose a translation-invariant Gaussian enlargement has the original physical source fields as its first twelve independent coordinates, together with any finite number of auxiliary components per site. At one such momentum let $M$ be the full quadratic matrix, including its charge matrix if needed, and assume $M$ is invertible there. In physical and auxiliary block coordinates let $M_{\rm aux}$ denote its auxiliary principal block, and let $G_{\rm phys}$ denote the physical principal block of $M^{-1}$. Exact recovery of the source two-point function sets $G_{\rm phys}=0$ at that corner.
+
+There is an exact finite-dimensional nullity identity
+$$
+             \dim\ker M_{\rm aux}=\dim\ker G_{\rm phys}.
+$$
+Indeed if $G_{\rm phys}v=0$ then $M^{-1}(v,0)=(0,w)$, so $M(0,w)=(v,0)$ and $M_{\rm aux}w=0$. Conversely each $w$ in that kernel is mapped by $M$ to a unique $(v,0)$; its physical component $v$ is killed by $G_{\rm phys}$. These two maps are mutually inverse. In particular the auxiliary block of **every** such completion has exactly twelve zero modes at each nonzero self-inverse momentum. The full enlarged matrix can itself be invertible there. On the even periodic lattice these corners alone contribute 180 auxiliary null directions. A uniformly gapped auxiliary principal block cannot yield the physical generating function in this coordinate choice.
+
+For an odd period $L$, the momentum one grid step from a fixed nonzero corner has $\|G_{\rm phys}\|\le C/L$ by the derivative bound for the actual reciprocal-image sum. Suppose $\|M\|\le C_0$ there with $C_0$ independent of $L$, as for a uniformly absolutely summable quadratic kernel, and that the enlarged block is invertible there. Write $W$ for the auxiliary–physical block of $M^{-1}$. The physical column of $M M^{-1}=I$ gives
+$$
+ M_{\rm phys,aux} W=I-M_{\rm phys,phys}G_{\rm phys},\qquad
+ M_{\rm aux} W=-M_{\rm aux,phys}G_{\rm phys}.
+$$
+For sufficiently large $L$ the first formula gives $\|Wv\|\ge(2C_0)^{-1}\|v\|$. The second bounds $\|M_{\rm aux} W v\|\le C C_0\|v\|/L$. On the twelve-dimensional range of $W$ the auxiliary block therefore has norm at most $2 C C_0^2/L$. By min–max at least twelve of its singular values are at most this number. This uses no bound for the full inverse $M^{-1}$.
+
+This argument concerns Gaussian enlargements with independent linear physical coordinates and the original source contact. It allows the [nearest-neighbor auxiliary implementation](local_schur_mass_review.md) to retain its singular auxiliary variables. It precludes eliminating all such variables by a uniformly gapped local Schur complement while preserving the complete native physical source at the same lattice resolution.
+
+## Moving the zero by changing the free source rows
+
+The need for at least one physical Green-function zero persists if one changes the rows while keeping one four-spinor adjoint per site and a local chiral physical field. At flat links suppose the resulting contact-removed two-point matrix is periodic, smooth off its only physical pole $p=0$, and anticommutes with $\gamma_5$. Strip the fixed charge factor and choose the two chiral spin frames. Assume the positive-to-negative Weyl block has the original leading massless pole in three colors, up to constant nonsingular source frame changes and a remainder $o(1/|p|)$ uniform in direction. Finite-range or exponentially localized translation-invariant rows with nonsingular, correctly normalized symbols at zero have exactly this expansion when applied to the original free continuum pole; their other reciprocal images are regular under the original smooth smearing.
+
+If the Weyl block were invertible everywhere on the punctured momentum torus, its unitary polar part $U$ would give a smooth map from the complement of any small ball to the unitary group on the six Weyl-spin/color components. Write $\vartheta=U^{-1}dU$ there. The three-form $\operatorname{tr}(\vartheta^3)$ is closed: the Maurer–Cartan identity gives $d\vartheta=-\vartheta^2$, while graded trace cyclicity gives $\operatorname{tr}(\vartheta^4)=-\operatorname{tr}(\vartheta^4)=0$. Stokes' theorem on that compact complement would imply
+$$
+                 \int_{|p|=\epsilon}\operatorname{tr}(\vartheta^3)=0 .
+$$
+On a sufficiently small sphere the leading invertible Weyl pole, of least singular value bounded below by a positive multiple of $1/\epsilon$, gives a homotopy to its unitary radial direction. The fixed nonsingular frames may be joined to identity in the complex general linear group. In the Euclidean Pauli frames the unit radial matrix is $n_4 I+i n_i\sigma_i$ or its adjoint in each color, with $n=p/|p|$. This is the unit-quaternion parametrization of $SU(2)$. At the north pole its Maurer–Cartan three-form has absolute coefficient twelve relative to $dn_1\,dn_2\,dn_3$, since $\operatorname{tr}[(i\sigma_1)(i\sigma_2)(i\sigma_3)]=2$ and the six permutations contribute with identical sign after the exterior product. Invariance gives this same coefficient relative to the oriented unit-sphere volume throughout, whose volume is $2\pi^2$. One color therefore contributes $\pm24\pi^2$, and the three identical color copies give $\pm72\pi^2$. The integral is homotopy invariant by closedness on the unitary group. This contradicts the zero required above.
+
+Thus changing the source rows without adding physical poles or changing the low-momentum chirality can move Green-function zeros but cannot make the complete physical block invertible throughout the punctured Brillouin torus. At any such zero the auxiliary nullity identity above still applies. The exact locations and twelvefold multiplicities at the fifteen corners use the original native rows.
