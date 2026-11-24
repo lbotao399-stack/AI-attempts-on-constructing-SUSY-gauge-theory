@@ -203,6 +203,17 @@
         "native_corners": 0,
         "wilson_majorana": 0
       }
+    },
+    {
+      "commit": "9122ae01f27fa27763c76c33d37ba4c205735d9e",
+      "previous_assessment": "a99021dee5938c5abcb5f80f7c6c2767e7648b67",
+      "previous_assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b",
+      "summary": "The original based-plaquette action now has its complete S4 current-breaking classification, including the cubic gluino and the four residual dimension-nine-halves classes after Bianchi, Euler and product rules. Its separate tetrahedral scope review closes native-original E01 only. The route totals are 26 native original, 26 native four-corner and 40 Wilson–Majorana.",
+      "route_point_deltas": {
+        "native_original": 1,
+        "native_corners": 0,
+        "wilson_majorana": 0
+      }
     }
   ],
   "evidence_branches": [
@@ -281,6 +292,12 @@
     {
       "pull_request": 53,
       "commit": "84fc2f0b40648966ce56fcf260b1e1fb49d8c312",
+      "state_at_assessment": "open",
+      "branch": "work/27-october-ym-majorana"
+    },
+    {
+      "pull_request": 53,
+      "commit": "9122ae01f27fa27763c76c33d37ba4c205735d9e",
       "state_at_assessment": "open",
       "branch": "work/27-october-ym-majorana"
     }
@@ -5894,6 +5911,46 @@
       "pull_request": 53,
       "kind": "scope_review",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/84fc2f0b40648966ce56fcf260b1e1fb49d8c312/n1/research/october_ym_majorana_20261124/wilson/mass_root/physical_measure_comparison_review.md"
+    },
+    {
+      "id": "9122ae01f27fa27763c76c33d37ba4c205735d9e:n1/research/october_ym_majorana_20261124/native/e01/original_permutation_channels.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/e01/original_permutation_channels.md",
+      "commit": "9122ae01f27fa27763c76c33d37ba4c205735d9e",
+      "blob_sha": "c8b6af0d5de2196c799b1f9beb4f621b15f0ca87",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9122ae01f27fa27763c76c33d37ba4c205735d9e/n1/research/october_ym_majorana_20261124/native/e01/original_permutation_channels.md"
+    },
+    {
+      "id": "9122ae01f27fa27763c76c33d37ba4c205735d9e:n1/research/october_ym_majorana_20261124/native/e01/permutation_classification_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/e01/permutation_classification_review.md",
+      "commit": "9122ae01f27fa27763c76c33d37ba4c205735d9e",
+      "blob_sha": "aa3e1526ead27ff8e771eb250a3b70161af59867",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9122ae01f27fa27763c76c33d37ba4c205735d9e/n1/research/october_ym_majorana_20261124/native/e01/permutation_classification_review.md"
+    },
+    {
+      "id": "9122ae01f27fa27763c76c33d37ba4c205735d9e:n1/research/october_ym_majorana_20261124/native/e01/verify_native_permutation_channels.py",
+      "path": "n1/research/october_ym_majorana_20261124/native/e01/verify_native_permutation_channels.py",
+      "commit": "9122ae01f27fa27763c76c33d37ba4c205735d9e",
+      "blob_sha": "3eb5a586265a4bd637bf582af2a1ba833d92fb5f",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9122ae01f27fa27763c76c33d37ba4c205735d9e/n1/research/october_ym_majorana_20261124/native/e01/verify_native_permutation_channels.py"
+    },
+    {
+      "id": "9122ae01f27fa27763c76c33d37ba4c205735d9e:n1/research/october_ym_majorana_20261124/native/e01/verify_permutation_classes.py",
+      "path": "n1/research/october_ym_majorana_20261124/native/e01/verify_permutation_classes.py",
+      "commit": "9122ae01f27fa27763c76c33d37ba4c205735d9e",
+      "blob_sha": "826b6accee362af1a1fe34e86683e94a66ddbaf0",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9122ae01f27fa27763c76c33d37ba4c205735d9e/n1/research/october_ym_majorana_20261124/native/e01/verify_permutation_classes.py"
     }
   ],
   "milestones": [
@@ -13176,8 +13233,8 @@
       ],
       "routes": {
         "native_original": {
-          "status": "partial",
-          "closure_note": "The original action preserves ordinary axis permutations, but fails both a proper double-axis reversal and inversion of all four axes. Its two dimension-seven-halves spinors are explicitly classified. Their consistency-based exclusion assumes a renormalized local insertion expansion and exact gauge/translation consistency; these hypotheses have not been established on the fluctuating continuum measure. The full original-action dimension-nine-halves anisotropic classification is not supplied by the stronger proper-hypercubic classification. Therefore this route earns no E01 point.",
+          "status": "complete",
+          "closure_note": "The original S4 symmetry permits two relevant curvature–gluino spinors, eight independent derivative tensors at each placement and one cubic gluino. Eight total divergences and a rank-five Bianchi and Euler quotient leave four dimension-nine-halves classes. The independent tetrahedral calculation also checks Majorana identities and the two mass-spurion descendants.",
           "closure_evidence": [
             {
               "source": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2:n1/plaquette_rotations.md",
@@ -13188,12 +13245,36 @@
               "source": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2:n1/supercurrent_channels.md",
               "sections": "6",
               "scope": "Two relevant spinors and their explicitly conditional consistency exclusion."
+            },
+            {
+              "source": "9122ae01f27fa27763c76c33d37ba4c205735d9e:n1/research/october_ym_majorana_20261124/native/e01/original_permutation_channels.md",
+              "sections": "Complete S4 spinor orbits, cubic Fierz constraints, and the Bianchi and Euler quotient.",
+              "scope": "Original based-plaquette native regulator with its physical Majorana source."
+            },
+            {
+              "source": "9122ae01f27fa27763c76c33d37ba4c205735d9e:n1/research/october_ym_majorana_20261124/native/e01/permutation_classification_review.md",
+              "sections": "Independent tetrahedral decomposition, massive spurions, and audit of all three E01 clauses.",
+              "scope": "Original based-plaquette native regulator with its physical Majorana source."
+            },
+            {
+              "source": "9122ae01f27fa27763c76c33d37ba4c205735d9e:n1/research/october_ym_majorana_20261124/native/e01/verify_native_permutation_channels.py",
+              "sections": "Exact signed-orbit tensors and rank-five column reduction.",
+              "scope": "Original based-plaquette native regulator with its physical Majorana source."
+            },
+            {
+              "source": "9122ae01f27fa27763c76c33d37ba4c205735d9e:n1/research/october_ym_majorana_20261124/native/e01/verify_permutation_classes.py",
+              "sections": "Independent exterior powers, binary tetrahedral characters and rational rank.",
+              "scope": "Original based-plaquette native regulator with its physical Majorana source."
             }
           ],
-          "hypothesis_checks": [],
-          "excluded_claims": [],
-          "remaining_condition": "Enumerate the complete local basis through dimension nine halves for the actual original-action symmetry, retaining its anisotropic contractions and all possible cubic-gluino channels.",
-          "next_action": "Enumerate all dimension-nine-halves original-action anisotropic contractions under its actual permutation group, including possible three-gluino channels, without using the stronger repaired-action symmetry."
+          "hypothesis_checks": [
+            "Ordinary coordinate permutations on the periodic cubic regulator, full adjoint Majorana source, its exact discrete axial character, and the actual based-plaquette action.",
+            "The original and independent classifications agree on the derivative and cubic spaces and the rank of the quotient after product rules. Classical Euler equivalence applies to the classification of possible insertions."
+          ],
+          "excluded_claims": [
+            "Vanishing of any allowed quantum coefficient, insertion locality in the continuum measure, or restoration of supersymmetry."
+          ],
+          "next_action": "Use these native-original channels in the actual Ward defect expansion and establish bounds for their coefficients and source contacts."
         },
         "native_corners": {
           "status": "complete",
@@ -13291,6 +13372,26 @@
           "source": "8dacbdc8b7edef99362347318f66de3fa810fbcd:n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json",
           "sections": "",
           "scope": ""
+        },
+        {
+          "source": "9122ae01f27fa27763c76c33d37ba4c205735d9e:n1/research/october_ym_majorana_20261124/native/e01/original_permutation_channels.md",
+          "sections": "Complete S4 spinor orbits, cubic Fierz constraints, and the Bianchi and Euler quotient.",
+          "scope": "Original based-plaquette native regulator with its physical Majorana source."
+        },
+        {
+          "source": "9122ae01f27fa27763c76c33d37ba4c205735d9e:n1/research/october_ym_majorana_20261124/native/e01/permutation_classification_review.md",
+          "sections": "Independent tetrahedral decomposition, massive spurions, and audit of all three E01 clauses.",
+          "scope": "Original based-plaquette native regulator with its physical Majorana source."
+        },
+        {
+          "source": "9122ae01f27fa27763c76c33d37ba4c205735d9e:n1/research/october_ym_majorana_20261124/native/e01/verify_native_permutation_channels.py",
+          "sections": "Exact signed-orbit tensors and rank-five column reduction.",
+          "scope": "Original based-plaquette native regulator with its physical Majorana source."
+        },
+        {
+          "source": "9122ae01f27fa27763c76c33d37ba4c205735d9e:n1/research/october_ym_majorana_20261124/native/e01/verify_permutation_classes.py",
+          "sections": "Independent exterior powers, binary tetrahedral characters and rational rank.",
+          "scope": "Original based-plaquette native regulator with its physical Majorana source."
         }
       ],
       "dependencies": [
@@ -13301,8 +13402,8 @@
         "The exact regulator symmetry group",
         "The source-level axial selection law from gate A"
       ],
-      "current_gap": "The actual four-corner and thermal Wilson channel bases are established. The original anisotropic classification remains partial. None of these classifications proves a renormalized quantum breaking expansion.",
-      "next_action": "Use the complete actual-regulator identities and channel basis in the source-weighted physical estimates of E07-E08; do not infer restoration from the finite identity.",
+      "current_gap": "The stated finite current-channel classification is complete for each route. The coefficients and the quantum insertion identities are separate E07–E15 gates.",
+      "next_action": "Use the regulator-specific lists in the corresponding renormalized Ward insertion problem.",
       "scope_note": "Conditional elimination of two relevant channels is not a proof of nonperturbative restoration.",
       "difficulty": "technical"
     },
@@ -16196,5 +16297,5 @@
       ]
     }
   ],
-  "review_scope": "Scope review of pinned repository arguments and their hypotheses, with separate independent reviews of every new closing packet. The stage-30 review corrected common complex-chart source constants, canonical/oriented Berezin normalization, thermal coordinate-group assumptions, and the distinction between generic skew kernels and the actual bare-zero Wilson kernel. Exact finite checks verify only their executed identities. External analytic inputs are explicit and were not all re-proved. No external human refereeing or formal proof certification is claimed. The stage-35 review accepts only the nonnegative-bare-mass Wilson E03 and E05 packets. It separately checks the first-step cluster scope, actual free fermion locality, full source saturation and the two probe obstructions. The recorded thin-edge obstruction is strengthened to all closed Wilson currents; it prevents an unsupported all-step C11 inference. Exact finite programs are replayed only for their declared algebraic claims. The follow-up separately accepts Wilson B10 structural compatibility and the complete curved-background C11 component. Reviews check full normalization, all winding paths and finite volumes, connected support after nonlinear mean substitution, the complete Gaussian determinant, coefficientwise Majorana Gram bounds, source radii and the exact product-measure cluster application. At that stage, C07/C12/C14 remained partial and C15-C18 remained open at their existing scope. Intermediate flat-chart and 33-point audits are preserved as historical inputs and superseded only by the explicitly reviewed curved theorem. The stage40 continuation has separately attributed AI reviews of compact coercivity, positive cuts, complete quartic/source identities, an independently different rational calculation of all 495 coefficients, forest transformation, complete GOOD extraction and positive-reference/global-chart scope. A finite-torus path-symmetry issue and the full coarse-coefficient support in the chart counterexample were corrected during review. The stage40 bounded results remained partial under the unchanged acceptance criteria. The PR 36 complete quartic and final scope reviews support the existing C07 point, now published mechanically. The locality continuation has separate AI reviews of the full compact curvature reference and inverse atoms, complete source compensation, real local support, analytic soft-weight tails, mark-independent weighted product contraction and conditional 68-channel extraction. Full analytic compact joining and later-depth compensated physical membership remain open; C12/C13 receive zero additional credit. The independently reviewed PR35 connected compact C07 proof is retained alongside the canonical PR36 and locality packets. Its integration preserves the native-original C09 assessment and the finite-torus reflection obstruction from canonical commit3a1ef24ce9aa14136449c3935b159c9be1332f9c. No duplicate C07 point is assigned. The C13 continuation has two independent actual coarse-analytic assembly reviews, a full-output extraction review, a separate cover-template review, a direct Ward/large-gauge review and a frozen-clause audit. The old atomwise-invariant extraction is explicitly conditional and is not the physical closure. Two different exact programs check the finite gauge test matrix, including its fourth-order orientation-odd response; those calculations do not certify the analytic theorem. Only C13 gains two Wilson points, at its explicit complete first-step scope. C12 scale work and C15/C16 remain separate and uncredited. The final C12 continuation has two complete-component assembly reviews, two independent exact-history reviews, separately reviewed scalar/Majorana/forest inputs and a frozen-clause scope audit. The same actual input class is nonempty at every depth and includes the exact stabilizing correction. Its local complement and explicit scale sums use the existing C11 norm, while the true global tagged history uses C10 without substituting a local chart bound. The concurrent fixed-relative-coordinate kernel pole is preserved and checked against the guarded construction. Only C12 gains two Wilson points, reaching40 with all criteria unchanged. C14 critical physical-source normalization, C15 actual next-input closure and C16 physical tuning remain separate. Concurrent PR65, merged into canonical8b2f2e4e158e95b70745e02cf91e2926d3805a96, contributes its complete25-file compact-map/source-joining packet and immutable evidence unchanged. Its prior partial C12/C13 assessment remains in the historical update records; the independently reviewed PR35 closure is the current status. Its original review record follows: The compact-joining continuation has separately attributed AI reviews of the normalized changing compact reference, actual cross-cell obstruction, complete strong-source forest and rooted sum, corrected positive-reference moments and scalar budget, exact radial/shear and finite-depth compact changes, full Haar Jacobians, and the Cayley pole. The integration review corrected a summary prefactor omission while retaining the complete reference multiplier. The core forest overlap with PR52 is explicitly attributed. All source degrees and finite check scopes remain explicit. The physical mixed joining and later-family hypotheses remain open; all completion statuses and scores are unchanged. The Wilson route now has a partial B08 result from an interacting, gauge-invariant finite-volume mass condition. Independent calculations establish its signed shift on the three-site thermal torus and certify the separate on-shell one-loop normalization. C14 has signed physical-resolution and complex joint-source bounds in a restricted mass interval. C15 has a variational reference, a genuine integrated resonance, and a fixed-volume partial transform. No completion status or route total changes. The coherent scores are 25, 26, and 40 on the unchanged 100-point map. The separated two-current Wilson mass has a simple interacting finite-volume zero and a computed bare displacement under refinement at sufficiently weak coupling. The original physical hierarchy on that simultaneous sequence has free limits on smooth gluino tests and contractible Wilson loops. At physical logarithmic running the multiplicity of small singular pairs has a signed-normalized tail bound. B08 and C14 remain partial under their original criteria. The route totals remain 25, 26 and 40."
+  "review_scope": "Scope review of pinned repository arguments and their hypotheses, with separate independent reviews of every new closing packet. The stage-30 review corrected common complex-chart source constants, canonical/oriented Berezin normalization, thermal coordinate-group assumptions, and the distinction between generic skew kernels and the actual bare-zero Wilson kernel. Exact finite checks verify only their executed identities. External analytic inputs are explicit and were not all re-proved. No external human refereeing or formal proof certification is claimed. The stage-35 review accepts only the nonnegative-bare-mass Wilson E03 and E05 packets. It separately checks the first-step cluster scope, actual free fermion locality, full source saturation and the two probe obstructions. The recorded thin-edge obstruction is strengthened to all closed Wilson currents; it prevents an unsupported all-step C11 inference. Exact finite programs are replayed only for their declared algebraic claims. The follow-up separately accepts Wilson B10 structural compatibility and the complete curved-background C11 component. Reviews check full normalization, all winding paths and finite volumes, connected support after nonlinear mean substitution, the complete Gaussian determinant, coefficientwise Majorana Gram bounds, source radii and the exact product-measure cluster application. At that stage, C07/C12/C14 remained partial and C15-C18 remained open at their existing scope. Intermediate flat-chart and 33-point audits are preserved as historical inputs and superseded only by the explicitly reviewed curved theorem. The stage40 continuation has separately attributed AI reviews of compact coercivity, positive cuts, complete quartic/source identities, an independently different rational calculation of all 495 coefficients, forest transformation, complete GOOD extraction and positive-reference/global-chart scope. A finite-torus path-symmetry issue and the full coarse-coefficient support in the chart counterexample were corrected during review. The stage40 bounded results remained partial under the unchanged acceptance criteria. The PR 36 complete quartic and final scope reviews support the existing C07 point, now published mechanically. The locality continuation has separate AI reviews of the full compact curvature reference and inverse atoms, complete source compensation, real local support, analytic soft-weight tails, mark-independent weighted product contraction and conditional 68-channel extraction. Full analytic compact joining and later-depth compensated physical membership remain open; C12/C13 receive zero additional credit. The independently reviewed PR35 connected compact C07 proof is retained alongside the canonical PR36 and locality packets. Its integration preserves the native-original C09 assessment and the finite-torus reflection obstruction from canonical commit3a1ef24ce9aa14136449c3935b159c9be1332f9c. No duplicate C07 point is assigned. The C13 continuation has two independent actual coarse-analytic assembly reviews, a full-output extraction review, a separate cover-template review, a direct Ward/large-gauge review and a frozen-clause audit. The old atomwise-invariant extraction is explicitly conditional and is not the physical closure. Two different exact programs check the finite gauge test matrix, including its fourth-order orientation-odd response; those calculations do not certify the analytic theorem. Only C13 gains two Wilson points, at its explicit complete first-step scope. C12 scale work and C15/C16 remain separate and uncredited. The final C12 continuation has two complete-component assembly reviews, two independent exact-history reviews, separately reviewed scalar/Majorana/forest inputs and a frozen-clause scope audit. The same actual input class is nonempty at every depth and includes the exact stabilizing correction. Its local complement and explicit scale sums use the existing C11 norm, while the true global tagged history uses C10 without substituting a local chart bound. The concurrent fixed-relative-coordinate kernel pole is preserved and checked against the guarded construction. Only C12 gains two Wilson points, reaching40 with all criteria unchanged. C14 critical physical-source normalization, C15 actual next-input closure and C16 physical tuning remain separate. Concurrent PR65, merged into canonical8b2f2e4e158e95b70745e02cf91e2926d3805a96, contributes its complete25-file compact-map/source-joining packet and immutable evidence unchanged. Its prior partial C12/C13 assessment remains in the historical update records; the independently reviewed PR35 closure is the current status. Its original review record follows: The compact-joining continuation has separately attributed AI reviews of the normalized changing compact reference, actual cross-cell obstruction, complete strong-source forest and rooted sum, corrected positive-reference moments and scalar budget, exact radial/shear and finite-depth compact changes, full Haar Jacobians, and the Cayley pole. The integration review corrected a summary prefactor omission while retaining the complete reference multiplier. The core forest overlap with PR52 is explicitly attributed. All source degrees and finite check scopes remain explicit. The physical mixed joining and later-family hypotheses remain open; all completion statuses and scores are unchanged. The Wilson route now has a partial B08 result from an interacting, gauge-invariant finite-volume mass condition. Independent calculations establish its signed shift on the three-site thermal torus and certify the separate on-shell one-loop normalization. C14 has signed physical-resolution and complex joint-source bounds in a restricted mass interval. C15 has a variational reference, a genuine integrated resonance, and a fixed-volume partial transform. No completion status or route total changes. The coherent scores are 25, 26, and 40 on the unchanged 100-point map. The separated two-current Wilson mass has a simple interacting finite-volume zero and a computed bare displacement under refinement at sufficiently weak coupling. The original physical hierarchy on that simultaneous sequence has free limits on smooth gluino tests and contractible Wilson loops. At physical logarithmic running the multiplicity of small singular pairs has a signed-normalized tail bound. B08 and C14 remain partial under their original criteria. The route totals remain 25, 26 and 40. The original based-plaquette action now has its complete S4 current-breaking classification, including the cubic gluino and the four residual dimension-nine-halves classes after Bianchi, Euler and product rules. Its separate tetrahedral scope review closes native-original E01 only. The route totals are 26 native original, 26 native four-corner and 40 Wilson–Majorana."
 }

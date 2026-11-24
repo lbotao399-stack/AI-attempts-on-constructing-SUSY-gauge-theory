@@ -3257,7 +3257,7 @@ Remove regulator defects and establish the complete local Ward identities, colli
 
 | Route | Status | Earned | Closure evidence availability |
 |---|---|---:|---|
-| Native original | partial | 0/1 | Not closed |
+| Native original | complete | 1/1 | Includes open pull-request evidence |
 | Native four-corner | complete | 1/1 | Assessed main |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
 
@@ -3271,24 +3271,31 @@ Remove regulator defects and establish the complete local Ward identities, colli
 
 **Additional hypotheses to track:** The exact regulator symmetry group; The source-level axial selection law from gate A.
 
-**Current gap or scope boundary:** The actual four-corner and thermal Wilson channel bases are established. The original anisotropic classification remains partial. None of these classifications proves a renormalized quantum breaking expansion.
+**Current gap or scope boundary:** The stated finite current-channel classification is complete for each route. The coefficients and the quantum insertion identities are separate E07–E15 gates.
 
-**Next concrete action:** Use the complete actual-regulator identities and channel basis in the source-weighted physical estimates of E07-E08; do not infer restoration from the finite identity.
+**Next concrete action:** Use the regulator-specific lists in the corresponding renormalized Ward insertion problem.
 
 **Difficulty:** technical.
 
 **Scope restriction:** Conditional elimination of two relevant channels is not a proof of nonperturbative restoration.
 
-**Native original assessment.** The original action preserves ordinary axis permutations, but fails both a proper double-axis reversal and inversion of all four axes. Its two dimension-seven-halves spinors are explicitly classified. Their consistency-based exclusion assumes a renormalized local insertion expansion and exact gauge/translation consistency; these hypotheses have not been established on the fluctuating continuum measure. The full original-action dimension-nine-halves anisotropic classification is not supplied by the stronger proper-hypercubic classification. Therefore this route earns no E01 point.
+**Native original assessment.** The original S4 symmetry permits two relevant curvature–gluino spinors, eight independent derivative tensors at each placement and one cubic gluino. Eight total divergences and a rank-five Bianchi and Euler quotient leave four dimension-nine-halves classes. The independent tetrahedral calculation also checks Majorana identities and the two mass-spurion descendants.
+
+Hypothesis checks:
+
+- Ordinary coordinate permutations on the periodic cubic regulator, full adjoint Majorana source, its exact discrete axial character, and the actual based-plaquette action.
+- The original and independent classifications agree on the derivative and cubic spaces and the rank of the quotient after product rules. Classical Euler equivalence applies to the classification of possible insertions.
+
+Outside this credit: Vanishing of any allowed quantum coefficient, insertion locality in the continuum measure, or restoration of supersymmetry.
 
 Closure evidence:
 
 - [n1/plaquette_rotations.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/plaquette_rotations.md), sections 1,3 (assessed main; proof note) — Explicit rotation defects and exact ordinary-permutation symmetry group of the original action.
 - [n1/supercurrent_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_channels.md), sections 6 (assessed main; proof note) — Two relevant spinors and their explicitly conditional consistency exclusion.
-
-Remaining condition: Enumerate the complete local basis through dimension nine halves for the actual original-action symmetry, retaining its anisotropic contractions and all possible cubic-gluino channels.
-
-Next route action: Enumerate all dimension-nine-halves original-action anisotropic contractions under its actual permutation group, including possible three-gluino channels, without using the stronger repaired-action symmetry.
+- [n1/research/october_ym_majorana_20261124/native/e01/original_permutation_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9122ae01f27fa27763c76c33d37ba4c205735d9e/n1/research/october_ym_majorana_20261124/native/e01/original_permutation_channels.md), sections Complete S4 spinor orbits, cubic Fierz constraints, and the Bianchi and Euler quotient. (open pull request #53; proof note) — Original based-plaquette native regulator with its physical Majorana source.
+- [n1/research/october_ym_majorana_20261124/native/e01/permutation_classification_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9122ae01f27fa27763c76c33d37ba4c205735d9e/n1/research/october_ym_majorana_20261124/native/e01/permutation_classification_review.md), sections Independent tetrahedral decomposition, massive spurions, and audit of all three E01 clauses. (open pull request #53; scope review) — Original based-plaquette native regulator with its physical Majorana source.
+- [n1/research/october_ym_majorana_20261124/native/e01/verify_native_permutation_channels.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9122ae01f27fa27763c76c33d37ba4c205735d9e/n1/research/october_ym_majorana_20261124/native/e01/verify_native_permutation_channels.py), sections Exact signed-orbit tensors and rank-five column reduction. (open pull request #53; finite certificate) — Original based-plaquette native regulator with its physical Majorana source.
+- [n1/research/october_ym_majorana_20261124/native/e01/verify_permutation_classes.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9122ae01f27fa27763c76c33d37ba4c205735d9e/n1/research/october_ym_majorana_20261124/native/e01/verify_permutation_classes.py), sections Independent exterior powers, binary tetrahedral characters and rational rank. (open pull request #53; finite certificate) — Original based-plaquette native regulator with its physical Majorana source.
 
 **Native four-corner assessment.** The four-corner action is exactly invariant under signed coordinate permutations for arbitrary admissible, noncommuting links. The same reconstructed fermion geometry transforms covariantly under proper rotations, and the exact axial source law holds before either gauge integration. Consequently the proper-hypercubic local spinor classification applies to this action: the cubic-gluino multiplicity vanishes, the relevant curvature-gluino channels have the wrong axial character, and the dimension-nine-halves derivative channels reduce to the displayed divergences, gauge equation, and Bianchi identity. This closes only the finite local operator-basis problem.
 
@@ -3332,6 +3339,10 @@ Closure evidence:
 - [n1/research/stage30_20261124/infrared/wilson_ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/wilson_ward_independent_review.md), sections full note (open pull request #8; scope review) — Independent literal E01/E02/E04/E06 acceptance, including actual Wilson derivative example and bare-zero kernel correction.
 - [n1/research/stage30_20261124/wilson/fine/ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/ward_independent_review.md), sections full note (open pull request #8; scope review) — Additional independent thermal-channel, current, source-minor and graded-sign review.
 - [n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json) (open pull request #8; finite certificate)
+- [n1/research/october_ym_majorana_20261124/native/e01/original_permutation_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9122ae01f27fa27763c76c33d37ba4c205735d9e/n1/research/october_ym_majorana_20261124/native/e01/original_permutation_channels.md), sections Complete S4 spinor orbits, cubic Fierz constraints, and the Bianchi and Euler quotient. (open pull request #53; proof note) — Original based-plaquette native regulator with its physical Majorana source.
+- [n1/research/october_ym_majorana_20261124/native/e01/permutation_classification_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9122ae01f27fa27763c76c33d37ba4c205735d9e/n1/research/october_ym_majorana_20261124/native/e01/permutation_classification_review.md), sections Independent tetrahedral decomposition, massive spurions, and audit of all three E01 clauses. (open pull request #53; scope review) — Original based-plaquette native regulator with its physical Majorana source.
+- [n1/research/october_ym_majorana_20261124/native/e01/verify_native_permutation_channels.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9122ae01f27fa27763c76c33d37ba4c205735d9e/n1/research/october_ym_majorana_20261124/native/e01/verify_native_permutation_channels.py), sections Exact signed-orbit tensors and rank-five column reduction. (open pull request #53; finite certificate) — Original based-plaquette native regulator with its physical Majorana source.
+- [n1/research/october_ym_majorana_20261124/native/e01/verify_permutation_classes.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9122ae01f27fa27763c76c33d37ba4c205735d9e/n1/research/october_ym_majorana_20261124/native/e01/verify_permutation_classes.py), sections Independent exterior powers, binary tetrahedral characters and rational rank. (open pull request #53; finite certificate) — Original based-plaquette native regulator with its physical Majorana source.
 
 ### E02
 
