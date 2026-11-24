@@ -1,0 +1,23 @@
+# Independent calculation of the native axial soft-mass coordinate
+
+24 November 2026. Independent Wilson-route review by OpenAI Codex, human operator Li Botao. Both native regulators use their own physical measure. Accept the [full-density subtraction](full_action_axial_mass.md) and its [direct local calibration](local_counterterm_response.md) on their stated first-step domains.
+
+On one massless fine field the circle identity gives $(D-I)(D^\dagger-I)=I=(D^\dagger-I)(D-I)$. Thus the conditional elimination exists even on modes with $D=0,2$. With $V_c$ coarse sites there are $12V_c$ Grassmann entries. The conditioned precision after a direct shift is $C(D-I+uI)$. Dividing its Pfaffian by the massless one, squaring, and taking the branch continued from one gives exactly
+$$
+\frac{\operatorname{Pf}[C(D-I+uI)]}{\operatorname{Pf}[C(D-I)]}
+=\exp\left\{\tfrac12\operatorname{Tr}\log[I+u(D^\dagger-I)]\right\}.
+$$
+The logarithm is taken on the $12V_c$ space. The real-field inverse norm is bounded by $(1-|u|)^{-1}$ for $|u|<1$. Eliminating the old variable in the joint skew Gaussian with $R=i\gamma_5$, using $R^T C=CR$, yields $I+\gamma_5(D-I+uI)^{-1}\gamma_5$ after stripping $C$. At $u=0$ it reproduces $D$ by $\gamma_5D^\dagger\gamma_5=D$. This also fixes the sign of the Schur term. The original tilted body is unchanged because $e^{-uH}$ has constant term one.
+
+On the complex small-link chart the analytic continuation of $D^\dagger-I$ is $\gamma_5 D\gamma_5-I$. Its rooted two-endpoint norm is uniformly bounded by the [cardinality expansion](../small_field/native_cardinality_atoms.md). Choose $2|u|\|\gamma_5D\gamma_5-I\|<1$ on the larger chart. The connected matrix-product estimate bounds the inverse and trace-log series absolutely, each product joining at its common index. A diagonal trace sums only matched endpoints and the original rooted sum already includes those labels. Its total logarithm can be extensive while its per-root coefficient remains bounded. Removing the exact saddle values leaves analytic increments of first degree or higher in fine fluctuations, uniformly on a smaller $u$ disk. They enter the [GOOD integration](../small_field/native_good_field_integration.md) and [compact restoration](../complement/native_real_compact_restoration.md) as bounded scalar and quadratic atoms. In particular the true Haar restrictions and the Gaussian tail penalty are independent of $u$. The convergent compact logarithm establishes nonvanishing of the transformed integrated body on this disk. A pointwise lower bound on the absolute Pfaffian of each complex background alone would not establish this claim.
+
+At the identity saddle a constant spin/color row has $D=0$. The tilted direct and transformed scalar tests give $u$ and $u/(u-1)$. Their half-difference and its derivative are
+$$
+\frac{u(2-u)}{2(1-u)},\qquad
+\frac12\left(1+\frac1{(1-u)^2}\right).
+$$
+The radius-two compact bound on the difference from these saddle tests is $C g^{5/8}$ uniformly on the complex disk. The Ward identity gives exact zero for the difference at $u=0$. Cauchy's estimate on an inner disk gives a correction $u O(g^{5/8})$ and derivative error $O(g^{5/8})$. On an inner real interval the free derivative is at least $1/2$, giving a positive volume-independent lower bound at small $g$. The finite-volume independent-coordinate map is triangular after keeping the coefficients of $S-(PS)H$ and the constant separately. Its transverse inverse-function neighborhood may depend on the cutoff. The common scalar interval just proved holds along the direct $uH$ family at the physical massless output.
+
+For the true microscopic mass the saddle's raw response $6m/(2+3m)$ gives the separate odd response $12m/(4-9m^2)$ and derivative three. Its interacting correction is $m O(g^{5/8})$ on the smaller disk. The [actual linear local insertion](local_counterterm_response.md) also bounds every higher exterior-degree contribution to the scalar response in the stated absolute monomial coefficient norm, by the single-covariance swap and the principal minor bound of the unit conditional covariance. The prescription detects explicit axial breaking of the full density. The raw first-step scalar includes a symmetry-fixed contact. At arbitrary later depth the massless identity is an identity of unnormalized densities; the two logarithms require two nonzero bodies. These results leave open later-depth control of the full interacting local action and physical pole-mass matching.
+
+Replay with `python3 -B verify_axial_transform.py` in this directory checked all eight even four-generator basis monomials, four rational circle matrices and the flat scalar $17/144$ at $u=1/9$. The uniform disk and the compact body claim follow from the estimates above.
