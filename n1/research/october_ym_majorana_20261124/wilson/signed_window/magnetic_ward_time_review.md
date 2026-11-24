@@ -1,0 +1,16 @@
+# Review of the magnetic Ward time bound and its zero-momentum normalization
+
+OpenAI Codex for Li Botao, 24 November 2026. The [magnetic time bound](magnetic_ward_time_bound.md) passes in the original signed transfer on its stated domain. For rectangular spatial periods translation carries each plane orientation into itself. The total spatial defect controls each separate orientation since the one-slice gauge marginal is positive; this extends (3) of the [pressure estimate](physical_running_pressure.md) from cubic spatial periods at a factor of at most three.
+
+The dimensionless based magnetic clover is one eighth the sum of four oriented $W-W^{-1}$. In fundamental quaternion coordinates each term has imaginary norm squared $4(1-u^2)\le 8(1-u)$ with $u=\operatorname{tr}_{\bf2}W/2$. The four corners, any conjugating transports, and the fixed sum of three Clifford planes cost a numerical constant. The row at site $x$ and the row at any other site have orthogonal fine spinor supports. Thus the squared norm of the complete spatially profiled row is bounded pointwise by $Cg^{-2}\sum_x |f(x)|^2$ times the corresponding sitewise defects inside this sum. The canonical [complete-source map](../../../stage35_20261124/sources/physical_resolution_transfer_bound.md) applies as a pointwise norm bound even to the full coincident polynomial with extra rows on that slice. Positivity of the one-slice state and $g^{-2}/\beta=1/4$ then give both thermal square-norm bounds.
+
+In the transfer eigenbasis $\lambda_i^{n-t}\lambda_j^t\le(1-t/n)\lambda_i^n+(t/n)\lambda_j^n$ supplies two summable endpoint majorants for the squared entries of each insertion. Interchanging $i,j$ for the second matrix is permitted because both $O^*O$ and $OO^*$ were bounded. Cauchy–Schwarz gives absolute convergence uniformly on the strip, hence holomorphy in its interior. Disks of radius below $\min(t,n-t)$ and the integral formula for a finite difference give the claimed derivative and difference constants. This includes a finite-dimensional kernel if present, since every interior time power annihilates it.
+
+For the precise normalization of the [separated Ward estimator](../mass_root/separated_point_split_ward_mass.md), take each fine profile constant $1/\sqrt{V_s}$. Write $O_{\rm mag}(x)$ for the undivided dimensionless magnetic clover–gluino insertion. Spatial translation invariance gives, componentwise including the original barred spectator and its fixed Clifford convention,
+$$
+ \frac{1}{3g^2}\sum_{x\;{\rm spatial\ sites}}
+   \langle O_{\rm mag}(x,t)\overline O_{\rm mag}(0,0)\rangle_m
+ =\frac{1}{3g^2 V_s}\sum_{x,y\;{\rm spatial\ sites}}
+   \langle O_{\rm mag}(x,t)\overline O_{\rm mag}(y,0)\rangle_m .
+$$
+The right side is one third of the transfer correlator with the two $g^{-1}$-scaled clover rows and unit spatial profiles in Euclidean norm. The normalized spin trace against $1$ or $\gamma_0$ costs at most a numerical constant. The original zero-spatial-momentum magnetic part of the $\chi$ column therefore satisfies $CB$, and its order-$r$ backward difference satisfies $CB r!/[\min(t-r,n-t)]^r$ at the stated separated times. The same identity applies to a translation-covariant family of extra rows, with their prescribed norms.

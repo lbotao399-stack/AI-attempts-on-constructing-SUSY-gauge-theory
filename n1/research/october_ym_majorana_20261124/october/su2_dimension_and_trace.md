@@ -12,7 +12,7 @@ $$
  \frac{3\dim_{\mathbb R}\mathfrak{su}(2)}{\pi^4}=\frac9{\pi^4}.
 $$
 
-**Compiled.** The independent [dimension and target calculation](SU2Dimension.lean) compiled on the original public foundational objects with Lean 4.32.0, exit zero. All five public theorems reports exactly the standard axiom set
+**Compiled.** The independent [dimension and target calculation](SU2Dimension.lean) compiled on the original public foundational objects with Lean 4.32.0, exit zero. All five public theorems report exactly the standard axiom set
 `[propext, Classical.choice, Quot.sound]`. The third theorem specializes any matching limit while preserving its function and filter.
 
 For traceless $2\times2$ matrices $X,Y$, direct entry multiplication gives
@@ -24,6 +24,8 @@ $$
  C_A=8,\qquad \frac{11 C_A}{24\pi^2}=\frac{11}{3\pi^2}.
 $$
 The final two compiled theorems prove these equalities for the submission's actual `SUtwo.casimir` and `SUtwo.slopeConstant`, including its choice of orthonormal frame.
+
+The [selected-history calculation](selected_history_comparison.md) also compiles the normalized inverse-coupling limit for the finest-depth coupling of every submitted final witness, together with the Banach-valued signed-density inequality for every original gauge step.
 
 **Same accepted witness.** [SU2TraceWitness.lean](SU2TraceWitness.lean) instantiates that compiled reduction with the original `accepted.trace_uv.leading`. The function is the selected-phase centered trace kernel `YMAFBridge.K₂ F` of that exact final witness `F`, at nonzero displacements tending to zero in the source's units. Its original table, extraction order, OPE reader, and contact prescription appear together in the existence statement. The seeded [CommonWitness.lean](CommonWitness.lean) matches the public source types under inspection: `Accepted.source` first supplies `L,Q,M,X`, then properties and contacts; `OPE.from_source properties.ope` is about the same `hierarchy F Q`; `Sequence.after` uses functional composition, so the refined period is definitionally `p ∘ q.per`. The first accepted table supplies the lattice regularity of the same previously fixed Wilson family. At this checkpoint the local build had not emitted the public review objects, so the two witness modules had only been source-checked. The public acceptance theorem supplies the analytic trace estimate. These calculations specialize its pure Yang–Mills statement.
 

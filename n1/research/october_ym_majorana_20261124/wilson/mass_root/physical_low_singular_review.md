@@ -1,0 +1,23 @@
+# Independent audit of the physical low-singular-value and magnetic sampling bounds
+
+The [all-field rank and site estimate](physical_low_rank.md), [signed multiplicity comparison](physical_singular_multiplicity.md) and [constant-flux lower bound](magnetic_low_rank_sharpness.md) pass.
+
+For either low singular subspace, $\operatorname{Re}D=H_0-\delta+pQ^*Q$ gives its quadratic-form bound $\delta+u$ for $H_0$, also for the adjoint. The spin-color diagonal of its heat kernel is bounded in operator norm by the scalar periodic walk including every winding; an antiperiodic seam has modulus one. The one-axis positive Gaussian tails have bound $2N^{-1}\int_0^\infty e^{-8t x^2/N^2}dx=\sqrt{\pi/(8t)}$. The trace costs $12N^4$, and the skew congruence repeats each amplitude exactly twice, giving the stated $6eN^4$ at $t=1/(\delta+u)$. Integrating the diagonal majorant above $t=1$ costs $8/(zN^4)+8(\pi/8)^2\int_1^\infty t^{-2}dt=8/(zN^4)+\pi^2/8$. The short-time part costs one. Minimizing $(A+z)(B+C/z)$ gives $(\sqrt{AB}+\sqrt C)^2$, including the stated $\sqrt8/N^2$ point-row term. The pin is positive and preserves the physical charge-skew form because its coisometry is real in color and scalar in spin.
+
+For $h^2=\delta^2+v^2$, the positive-mass comparison adds $v^2 I+2(h+\delta)(H_0+pQ^*Q)$ to the squared singular matrix, term by term in the ordered list. Deleting the $k$ smallest pairs bounds their square-root product below by $v^k$. On $N_u\ge k+a$ at least $a$ undeleted factors gain $\sqrt{1+v^2/u^2}$ relative to the source comass. The **signed** denominator remains the original thermal partition. The positive-mass partition comparison gives $[(1+h)/(1-\delta)]^{6V}$; Jensen on $F_k/\mathbb EF_k$ and $\mathbb EF_k\ge9^{-k}\mathbb E P_{-\delta}$ gives exactly the entropy bound (2), including $k\log(9/v)$. Exact zeros among the undeleted factors have zero $F_k$ measure. For the running estimate take $L=\log N$. The denominator logarithm is at most $(4D+1)/L$ eventually, and $\tfrac12\log(1+v^2N^{2\alpha})\ge(\alpha/2)L$. The stated ceiling then gives exponent $-An/L$. Multiplying by the terminal determinant square-root bound $(1+p/h)^{6V_j}$ before integrating the physical kernels preserves the signed normalization and still costs only a polynomial on a fixed terminal tube. The finite determinant comparison is justified by $\|D_W(h)^{-1}\|\le1/h$ and rank $12V_j$ of the pin.
+
+For the magnetic proof the fundamental flux quantization gives $BN^2/(4\pi)\in\mathbb Z$, hence integral adjoint degree $d=BN^2/(2\pi)$. The operator $\nabla_x-i\nabla_y$ in each plane has commutator $2B$ with its adjoint and annihilates the Gaussian of center $-k/B$. The spin raising coefficient in the Dirac operator on such a ground section is $-\gamma_x+i\gamma_y$, which annihilates the stipulated polarization. Two commuting plane choices leave one spin state; both charges supply $2d^2$ independent complex states. Taylor expansion at unit covariant displacements gives the central-derivative error $O(B^{3/2})$ and the Wilson real-part error $O(B^2)$ after cancellation of the continuum $B$ eigenvalue. The fundamental action is $2N^4\cdot4(1-\cos(B/2))$ before division by $g^2$. Intersecting with the actual terminal kernel loses at most $12V_j$ complex dimensions, or $6V_j$ lower-bounded pairs.
+
+There is a separate sampling proof uniform in the flux degeneracy. For a smooth section $f$ on the continuum $N$-torus its squared norm is a periodic scalar even across gauge and thermal seams. The exact Fourier sampling identity reads
+
+$$
+ \sum_{x\in\mathbb Z_N^4}|f(x)|^2
+  =\sum_{n\in\mathbb Z^4}\int_{[0,N]^4} e^{2\pi i n\cdot y}|f(y)|^2\,d^4y.
+$$
+For $n\ne0$ choose an axis $j$ with $|n_j|\ge|n|/2$. Integrating by parts $L>4$ times and differentiating the scalar norm bounds the absolute value of that integral by
+
+$$
+  (\pi |n|)^{-L}\sum_{r=0}^L {L\choose r}
+                     \|\nabla_j^r f\|_2\|\nabla_j^{L-r} f\|_2 .
+$$
+Ground states obey the oscillator bounds $\|\nabla_j^r f\|_2\le C_rB^{r/2}\|f\|_2$, giving relative squared-norm error at most $C_L B^{L/2}$ since the four-dimensional tail converges. For the Taylor residual the same derivative bounds have the additional factor $C B^{3/2}\|f\|_2$ in place of $\|f\|_2$: commuting one derivative across a bounded displacement costs only $B$ or one original derivative. The sampling identity therefore also gives the needed upper residual bound. This checks the continuum-to-lattice step independently of the local Sobolev evaluation in the original proof. [Finite-order magnetic corrector extension](magnetic_all_order_low_modes.md)

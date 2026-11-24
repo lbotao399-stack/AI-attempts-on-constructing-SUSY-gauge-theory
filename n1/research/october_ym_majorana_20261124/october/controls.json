@@ -1,0 +1,60 @@
+{
+  "started_utc": "2026-11-24T19:07:38.641812+00:00",
+  "stage": "controls",
+  "status": "passed",
+  "platform": "macOS-26.5-arm64-arm-64bit-Mach-O",
+  "comparator_mode": "upstream development launcher; no Landrun isolation or external kernel",
+  "tools": [
+    {
+      "name": "comparator",
+      "url": "https://github.com/leanprover/comparator.git",
+      "revision": "d03acab154d269c06e60e4de7e4cc85deebff94b",
+      "toolchain": "leanprover/lean4:v4.34.0",
+      "binary_sha256": "b432e7838959ae43cb013ed0bc1db58c641aab00368836308ede21c4f0ac6a8c"
+    },
+    {
+      "name": "lean4export",
+      "url": "https://github.com/leanprover/lean4export.git",
+      "revision": "4e7915201d3f9f04470d9eae002fa695f7cdc589",
+      "toolchain": "leanprover/lean4:v4.32.0",
+      "binary_sha256": "0f8da62eec908fc213ecde71d3850294ca57e84b6b911a9c9dd0c6ed396591bd"
+    }
+  ],
+  "launcher_sha256": "167507c89d8b3c7667ad78b50df7b19f89883751a01efd1457404fa34a994e8b",
+  "controls_passed": true,
+  "integrity_after": {
+    "submission_files": 9508,
+    "review_modules": 43,
+    "submission_manifest_sha256": "7b4aefb2b7554495342c87ae9123e3e4137d02f0c03a08ed3eefe5988f4d9329",
+    "passed": true
+  },
+  "submission_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "inputs": {
+    "provenance/package-files.json": "dbfae791e08c90190d1e4d9f26ffb15ac6729ebe78ca59abaf72c4a51935b861",
+    "provenance/review-imports.json": "f1045a64c01149afb0c0c9d97714ded36e725373ce0f127a3e477e0584860507",
+    "provenance/october-import.json": "1ee2d290dfa6786ccd7888a4db7be48cbb55aad72a53e2533b2e1834b2ff1bb8"
+  },
+  "controls": [
+    {
+      "name": "control-accept",
+      "exit_code": 0,
+      "expected_behavior": true
+    },
+    {
+      "name": "control-statement_mismatch",
+      "exit_code": 1,
+      "expected_behavior": true
+    },
+    {
+      "name": "control-forbidden_axiom",
+      "exit_code": 1,
+      "expected_behavior": true
+    },
+    {
+      "name": "control-definition_mismatch",
+      "exit_code": 1,
+      "expected_behavior": true
+    }
+  ],
+  "scope": "Four official controls using the pinned tools. The three substantive endpoints are checked separately by the official all-stage run."
+}
