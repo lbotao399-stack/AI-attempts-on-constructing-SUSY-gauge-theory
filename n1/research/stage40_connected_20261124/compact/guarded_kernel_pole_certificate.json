@@ -1,0 +1,49 @@
+{
+  "actual_forest_edges": 160,
+  "actual_nonforest_denominator_support": 131,
+  "averages_on_I_i_sigma1_i_sigma2_i_sigma3": [
+    [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "-2/81"
+    ],
+    [
+      "0",
+      "0",
+      "2/81",
+      "0"
+    ]
+  ],
+  "chord_squared_histogram": {
+    "0": 115,
+    "2": 2,
+    "3": 2,
+    "4": 12
+  },
+  "complete_path_products_checked": 324,
+  "complex_linear_coarse_basis_controls": 4,
+  "every_denominator_variable_has_zero_guard": true,
+  "exact_Z_4i_upper_bound": "-1/45",
+  "guarded_average_for_all_coarse_arguments": [
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "guarded_normalized_kernel_for_all_coarse_arguments": "1",
+  "rough_support_variables": 16,
+  "upstream_commit": "5f5bd5f34bd4e24cab1bda57b43380fcf8d8cfcf"
+}

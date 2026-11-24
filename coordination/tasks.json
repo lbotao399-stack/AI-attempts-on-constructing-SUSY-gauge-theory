@@ -496,7 +496,7 @@
       "route": "wilson_majorana",
       "priority": 1,
       "entry_level": false,
-      "summary": "Continue the reviewed Wilson score 36 toward 40 through unchanged C12/C13, preserving the complete compact gauge and Majorana/source problem. The earlier C07 point is accepted; bounded compact/source joining results receive zero further credit.",
+      "summary": "The reviewed Wilson–Majorana target of 40/100 has been achieved under the unchanged C07, C12 and C13 criteria: complete compact quartic, complete-source compact complement with admitted-input scale accumulation, and full finite-cutoff coefficient extraction. Preserve the full compact gauge and Majorana/source problem. Actual output-to-next-input closure, critical tuning and continuum reconstruction remain separate obligations. Live ownership and task status remain solely on Issue 27.",
       "prerequisites": [
         "Read current main coordination instructions and Issue 27; the live assignee is the human owner. Preserve the separate existing task records for C07 and C12.",
         "Use current input 3a1ef24ce9aa14136449c3935b159c9be1332f9c, preserving its native-original C09 point and totals 25/26/36. The historical 35-point start remains recorded in Issue 27 and earlier proof 724a2c5c7779f23ca1ae4438220ff155008e53eb. Read concurrent PRs 52, 54 and 57 before claiming novelty or transferring their hypotheses.",
@@ -521,7 +521,7 @@
         "No cross-route credit for preserved concurrent native research. Internal AI review is not external human refereeing."
       ],
       "depends_on": [],
-      "source_commit": "3a1ef24ce9aa14136449c3935b159c9be1332f9c",
+      "source_commit": "e82670eaaf1b004d1687534df7379503668b00fb",
       "sources": [
         {
           "path": "n1/milestones/catalog.md",
@@ -550,12 +550,25 @@
         {
           "path": "n1/research/stage40_joining_20261124/score_audit.md",
           "ref": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b"
+        },
+        {
+          "path": "n1/research/stage40_connected_20261124/README.md",
+          "ref": "060bbb817a775fdffec43e2393f6dc53f626bba1"
+        },
+        {
+          "path": "n1/milestones/ledger.json",
+          "ref": "e82670eaaf1b004d1687534df7379503668b00fb"
+        },
+        {
+          "path": "n1/milestones/connected40_ledger_review.md",
+          "ref": "e82670eaaf1b004d1687534df7379503668b00fb"
         }
       ],
       "file_scope": [
         "n1/research/stage40_20261124/",
         "n1/milestones/",
-        "n1/research/stage40_joining_20261124/"
+        "n1/research/stage40_joining_20261124/",
+        "n1/research/stage40_connected_20261124/"
       ],
       "issue_number": 27
     }

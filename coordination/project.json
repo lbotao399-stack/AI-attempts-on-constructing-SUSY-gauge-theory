@@ -5,13 +5,13 @@
   "observed_main": "e369aa13006958f7e156467b556666ae04b7051a",
   "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with the complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
   "milestone_source": {
-    "commit": "99301b014bc0720e013e3c684dcb20f8cc19b687",
+    "commit": "e82670eaaf1b004d1687534df7379503668b00fb",
     "branch": "codex/n1-milestone-map-20261124",
     "pull_request": 8,
     "assessment_path": "n1/milestones/assessment.json",
-    "assessment_blob": "08b4059534a3c4b18b9153386d3be6075d9b8694",
+    "assessment_blob": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
     "assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b",
-    "proof_commit": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b"
+    "proof_commit": "060bbb817a775fdffec43e2393f6dc53f626bba1"
   },
   "routes": [
     {
@@ -89,11 +89,11 @@
     },
     {
       "number": 8,
-      "title": "Advance Wilson construction to 36/100 with reviewed compact quartic and locality proofs",
+      "title": "Reach Wilson construction score 40 with complete compact complement and extraction",
       "head_ref": "codex/n1-milestone-map-20261124",
-      "head_sha": "3a1ef24ce9aa14136449c3935b159c9be1332f9c",
+      "head_sha": "8b2f2e4e158e95b70745e02cf91e2926d3805a96",
       "base_ref": "main",
-      "role": "Canonical frozen milestone map and reviewed Wilson research, observed before PR65 integration. The current ledger preserves native 25/26 and Wilson 36. Compact whitening, full Haar locality and conditional source joining remain partial C12/C13 evidence; 40 is not claimed."
+      "role": "Canonical frozen map and reviewed Wilson score 40. The pinned reconciled assessment includes C07, C13 and C12 with separate AI reviews, preserves native scores 25/26 and the concurrent PR65 packet, and leaves physical next-input closure and tuning open. This head is the observed canonical snapshot before integration; use the immutable milestone source for the accepted assessment."
     },
     {
       "number": 30,
@@ -118,6 +118,14 @@
       "head_sha": "99301b014bc0720e013e3c684dcb20f8cc19b687",
       "base_ref": "codex/n1-milestone-map-20261124",
       "role": "Reviewed 25-file compact/source joining packet at 31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b and evidence ledger at 99301b014bc0720e013e3c684dcb20f8cc19b687. All 225 statuses and every criterion are preserved; no new credit. This is the observed pre-coordination head."
+    },
+    {
+      "number": 35,
+      "title": "Reach Wilson score 40 with complete compact complement and full extraction",
+      "head_ref": "codex/n1-stage40-connected-20261124",
+      "head_sha": "e82670eaaf1b004d1687534df7379503668b00fb",
+      "base_ref": "codex/n1-milestone-map-20261124",
+      "role": "Independently reviewed closing sequence 35 + 1 (C07) + 2 (C13) + 2 (C12) = 40; complete-source compact component, all 68 extraction channels and exact tagged histories. Every frozen criterion is unchanged; concurrent PR65 evidence is preserved without additional credit."
     }
   ]
 }

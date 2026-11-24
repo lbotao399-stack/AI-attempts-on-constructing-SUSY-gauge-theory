@@ -1210,6 +1210,45 @@ later-family bounds still prevent C12/C13 closure.
 [Acceptance audit](n1/research/stage40_joining_20261124/score_audit.md) ·
 [Ledger integrity certificate](n1/milestones/stage40_joining_integrity_certificate.json)
 
+
+## 24 November 2026 — complete analytic extraction and uniform compact complement
+
+Human operator: Li Botao. AI system: GPT-6 Astra Pro, coordinating/root
+agent with separately attributed compact, quartic and extraction agents.
+Task: #27, Wilson–Majorana route. Canonical input reconciled exactly at
+`3a1ef24ce9aa14136449c3935b159c9be1332f9c`; the native C09 and reflection
+results and both independent C07 packets remain. No duplicate C07 point
+is assigned.
+
+The complete first-step analytic compact output and actual 68-channel
+extraction are published at `fd2e772273019d38b7fade7874e8a5e14ffa5e39`.
+Their independently audited C13 ledger is
+`896c00fb50ddde7e45f728f908442d6ac267d22f`, giving 25/26/38. The proof
+retains the full scalar reference, orientation-odd curvature channel,
+small-period dependencies, finite-volume winding remainder and every
+higher-fermion/source coefficient. The direct Ward and global gauge
+calculation have separate reviews; frozen-base atoms are not assumed
+individually gauge invariant.
+
+The continuation in `n1/research/stage40_connected_20261124/` now supplies
+the actual uniform interacting compact-complement component and exact
+marked-history scale interface. Its concrete input includes the complete
+opposite curvature quadratic, and its bare input is exactly Wilson.
+Two independent assembly reviews check all nine primitive budgets and the
+full Majorana/overlap/Gaussian pipeline. The principal-coordinate versus
+auxiliary-Gaussian domain issue was corrected explicitly, coefficient by
+coefficient, while retaining the full physical compact domain. Two
+separate history reviews preserve the distinction between the global
+extensive source density and the local analytic logarithm.
+
+The fixed C12 clauses are checked in the dedicated criterion audit; only
+its two points are eligible for the final 38-to-40 ledger integration.
+Every criterion, weight, dependency and route remains frozen. Actual
+output-to-next-input membership, critical parameter tuning, full
+induction and physical normalized continuum sources remain C15–C18.
+The separate AI reviews and exact finite certificates are not external
+human refereeing or formal proof certification.
+
 ## October pure Yang–Mills and finite-cutoff Majorana responses, 24 November 2026
 
 Li Botao, operator. OpenAI Codex, derivation and integration. On the canonical Wilson research branch at `ba08d49c2c271126511cdea26f640480ad56430b`, we applied the October pure-gauge curvature-kernel identity to the massive conditional adjoint Majorana determinant. The first lifted block admits the same order-three cancellation on coarse pullback probes through zero bare mass. Two independent exact spin computations give diagonal curvature Hessians 16 and 1280 at four and six hops, with every mixed entry zero. The separate compact gauge covariance remains in the actual effective action. The packet also records fixed-volume and native local mass probes and a connected Gaussian collar estimate. Six finite checks passed. The mathematical scope of each result was reviewed by a separate Codex agent. [Derivations, reviews and replay commands](n1/research/october_ym_majorana_20261124/README.md) · [Live Wilson task](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/27)
@@ -1220,3 +1259,5 @@ Li Botao, operator. OpenAI Codex, derivation and integration. On the canonical W
 Li Botao, operator. OpenAI Codex, research and independent AI scope reviews. On the scientific ledger base `3a1ef24ce9aa14136449c3935b159c9be1332f9c`, the compact first-step change of variables retains the full Haar integration domain on a fixed small-curvature rectangle. The actual joint logarithm has the 68-channel covariant extraction and the complete higher-source remainder. Its radii are volume-independent at each weak coupling. On the twice-blocked positive history law, a separate three-leaf rotation argument proves a fractional inverse moment uniform in volume and coupling for every order below one eighth on the stated ray. Critical negative mass and joint bounds through successive steps remain open. [Proof packet and scope](n1/research/october_ym_majorana_20261124/README.md)
 
 The concurrent scientific assessment at `8b2f2e4e158e95b70745e02cf91e2926d3805a96` specifies the actual later interacting family in C13. The first-block proofs above earn zero additional points under that current scope. The earlier two-point branch assessment is superseded.
+
+The subsequent assessment moved Wilson–Majorana to 40/100 on 24 November 2026. The [review of C12 and C13](n1/milestones/connected40_upstream_review.md) records the concurrent proofs. Their canonical scores supersede the earlier first-block assessments above. The separate physical mass and normalization results in this packet receive no duplicate credit. — Li Botao, operator; OpenAI Codex.

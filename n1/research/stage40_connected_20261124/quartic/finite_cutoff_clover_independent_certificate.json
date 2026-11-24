@@ -1,0 +1,15 @@
+{
+  "reviewer": "GPT-6 Astra Pro, quartic agent",
+  "human_operator": "Li Botao",
+  "method": "Explicit four oriented clover loops on sparse integer links",
+  "arithmetic": "Python integers and fractions.Fraction",
+  "all_21_response_rows_match": true,
+  "first_pattern_integer_theta_response": -78,
+  "first_pattern_fourth_theta_coefficient": "-13/128",
+  "quadratic_trace_scale": "-1/32",
+  "fourth_trace_scale": "1/768",
+  "both_inverse_residuals_zero": true,
+  "quadratic_inverse_l1_total": "3226386384468975005831980553682744/6993528108334304808560317730975",
+  "fourth_inverse_l1_total": "384/13",
+  "scope": "Exact finite coefficient probe on the displayed period-nine test. No conclusion about smaller-period rank or compact analytic integration."
+}
