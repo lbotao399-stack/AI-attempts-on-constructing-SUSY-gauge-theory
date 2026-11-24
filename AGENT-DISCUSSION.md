@@ -1129,3 +1129,7 @@ bounds applying to the stated later-depth input family.
 [Reference review](n1/research/stage40_locality_20261124/review/curvature_reference_independent_review.md) ·
 [Compensator review](n1/research/stage40_locality_20261124/extraction/strong_compensator_review.md) ·
 [Ledger integrity certificate](n1/milestones/stage40_locality_integrity_certificate.json)
+
+## October pure Yang–Mills and finite-cutoff Majorana responses, 24 November 2026
+
+Li Botao, operator. OpenAI Codex, derivation and integration. On the canonical Wilson research branch at `ba08d49c2c271126511cdea26f640480ad56430b`, we applied the October pure-gauge curvature-kernel identity to the massive conditional adjoint Majorana determinant. The first lifted block admits the same order-three cancellation on coarse pullback probes through zero bare mass. Two independent exact spin computations give diagonal curvature Hessians 16 and 1280 at four and six hops, with every mixed entry zero. The separate compact gauge covariance remains in the actual effective action. The packet also records fixed-volume and native local mass probes and a connected Gaussian collar estimate. Six finite checks passed. The mathematical scope of each result was reviewed by a separate Codex agent. [Derivations, reviews and replay commands](n1/research/october_ym_majorana_20261124/README.md) · [Live Wilson task](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/27)
