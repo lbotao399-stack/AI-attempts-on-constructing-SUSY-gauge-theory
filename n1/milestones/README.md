@@ -20,16 +20,16 @@ A mass-gap theorem, confinement, an exact condensate value, and a classification
 |---|---:|---:|---:|---:|---:|
 | [A: Complete finite-regulator definition](catalog.md#a) | 9 | 10 | 10 | 10 | 10 |
 | [B: Regulator and physical source interface](catalog.md#b) | 10 | 10 | 1 | 1 | 8 |
-| [C: Uniform ultraviolet construction](catalog.md#c) | 18 | 25 | 8 | 9 | 12 |
+| [C: Uniform ultraviolet construction](catalog.md#c) | 18 | 25 | 9 | 9 | 12 |
 | [D: Interacting continuum quantum theory](catalog.md#d) | 12 | 20 | 0 | 0 | 0 |
 | [E: Renormalized supersymmetry currents and contacts](catalog.md#e) | 16 | 20 | 5 | 6 | 6 |
 | [F: Supercharges, algebra, and vacuum](catalog.md#f) | 10 | 15 | 0 | 0 | 0 |
-| **Total** | **75** | **100** | **24** | **26** | **36** |
+| **Total** | **75** | **100** | **25** | **26** | **36** |
 
 | Evidence included | Native original | Native four-corner | Wilson–Majorana |
 |---|---:|---:|---:|
 | Assessed main only | 20 | 21 | 0 |
-| Assessed main plus reviewed open pull requests | 24 | 26 | 36 |
+| Assessed main plus reviewed open pull requests | 25 | 26 | 36 |
 
 The cross-route inventory covers **36/100**; it is not the completion of one theory. Native closures using open pull-request evidence: C03, C04, C09, C10, E06. Wilson’s credited interface and its additional blocking/current proofs currently use reviewed open pull-request contributions. Every route-level closure in the catalog identifies its sources.
 
@@ -63,7 +63,7 @@ Complete milestones have a scoped proof and route-specific closure evidence. Par
 
 ## Evidence baseline and maintenance
 
-- Main: [`a3eea9cfaed4185718b40d410fa59f5ce72e2090`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a3eea9cfaed4185718b40d410fa59f5ce72e2090).
+- Main: [`7c62ba71c9e4894236129c370281db5d34cac63b`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/7c62ba71c9e4894236129c370281db5d34cac63b).
 - Open pull request [#4](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/4): [`7dd2f9a1126e1532cb0ecde08b77e271f8076fa1`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/7dd2f9a1126e1532cb0ecde08b77e271f8076fa1).
 - Open pull request [#6](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/6): [`11cdc3207decc85fb4fb053057bf122dde6e9be2`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/11cdc3207decc85fb4fb053057bf122dde6e9be2).
 - Open pull request [#7](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/7): [`dca73e7869c364b5a1a712f1da1ce65a6974ef6a`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/dca73e7869c364b5a1a712f1da1ce65a6974ef6a).
@@ -102,6 +102,8 @@ Proof notes may remain pinned to an earlier assessed ancestor of main when their
 **Assessment update:** Publish the previously separately reviewed full compact C07 completion from PR 36, now merged into the canonical research branch. The complete finite-coupling four-gluino kernel and marked coefficients meet every unchanged clause; Wilson 35 to 36. C12/C13 remain partial. No criterion, weight, dependency, route or completion target changes.
 
 **Assessment update:** The locality continuation proves an all-compact repeated fermion reference and exact strong-source compensation, genuine real background support on a smaller domain, complete analytic soft weights, an exact weighted product lemma and conditional full 68-channel covariant extraction. Separate AI reviews preserve the remaining analytic connected compact joining and later-input requirements. All 12,288 complete source subsets and 171 ordered curvature monomials pass exact checks. New C12/C13 work earns zero points; coherent totals 24/26/36 remain.
+
+**Assessment update:** The reviewed original based-plaquette C09 closes at the two-channel perturbative logarithmic scope. Its required compact-fiber proof still uses PR #8. The merged compact reflection results update guardrail G08 with zero B02 credit. All other route credits and the milestone map are preserved.
 
 Scope review of pinned repository arguments and their hypotheses, with separate independent reviews of every new closing packet. The stage-30 review corrected common complex-chart source constants, canonical/oriented Berezin normalization, thermal coordinate-group assumptions, and the distinction between generic skew kernels and the actual bare-zero Wilson kernel. Exact finite checks verify only their executed identities. External analytic inputs are explicit and were not all re-proved. No external human refereeing or formal proof certification is claimed. The stage-35 review accepts only the nonnegative-bare-mass Wilson E03 and E05 packets. It separately checks the first-step cluster scope, actual free fermion locality, full source saturation and the two probe obstructions. The recorded thin-edge obstruction is strengthened to all closed Wilson currents; it prevents an unsupported all-step C11 inference. Exact finite programs are replayed only for their declared algebraic claims. The follow-up separately accepts Wilson B10 structural compatibility and the complete curved-background C11 component. Reviews check full normalization, all winding paths and finite volumes, connected support after nonlinear mean substitution, the complete Gaussian determinant, coefficientwise Majorana Gram bounds, source radii and the exact product-measure cluster application. At that stage, C07/C12/C14 remained partial and C15-C18 remained open at their existing scope. Intermediate flat-chart and 33-point audits are preserved as historical inputs and superseded only by the explicitly reviewed curved theorem. The stage40 continuation has separately attributed AI reviews of compact coercivity, positive cuts, complete quartic/source identities, an independently different rational calculation of all 495 coefficients, forest transformation, complete GOOD extraction and positive-reference/global-chart scope. A finite-torus path-symmetry issue and the full coarse-coefficient support in the chart counterexample were corrected during review. The stage40 bounded results remained partial under the unchanged acceptance criteria. The PR 36 complete quartic and final scope reviews support the existing C07 point, now published mechanically. The locality continuation has separate AI reviews of the full compact curvature reference and inverse atoms, complete source compensation, real local support, analytic soft-weight tails, mark-independent weighted product contraction and conditional 68-channel extraction. Full analytic compact joining and later-depth compensated physical membership remain open; C12/C13 receive zero additional credit.
 

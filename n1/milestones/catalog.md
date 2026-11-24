@@ -815,7 +815,7 @@ Closure evidence:
 
 **Dependencies:** [B01](#b01), [A04](#a04), [A06](#a06)
 
-**Current gap or scope boundary:** No joint interacting reflection-positivity theorem or asymptotic replacement estimate is established for either native action. Their known free covariance obstruction prevents importing a finite-spacing positive-transfer claim.
+**Current gap or scope boundary:** Both native actions have physical compact counterexamples to exact reflection positivity at small coupling. The required asymptotic lower bound on the interacting running trajectory remains open. The Wilson transfer proof remains valid on its stated domain.
 
 **Next concrete action:** Choose exact Wilson positivity or a native asymptotic positivity/universality proof, and write the reflected source norm and vanishing-error condition before estimating it.
 
@@ -841,6 +841,10 @@ Closure evidence:
 - [n1/research/continuum_20261124/all_slab_majorana_transfer.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/11cdc3207decc85fb4fb053057bf122dde6e9be2/n1/research/continuum_20261124/all_slab_majorana_transfer.md) (open pull request #6; proof note)
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections 2, 3, 4, 5, 6, 7 (open pull request #7; proof note)
 - [n1/research/continuum_20261123/native_free_covariance_audit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7dd2f9a1126e1532cb0ecde08b77e271f8076fa1/n1/research/continuum_20261123/native_free_covariance_audit.md), sections 4 (open pull request #4; proof note) — Limited free covariance obstruction; it neither proves an interacting gauge-invariant no-go theorem nor excludes a positive continuum limit.
+- [n1/research/compact_reflection/README.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1a653ce4d07aa0460e0c5a172e780ac75ce9a908/n1/research/compact_reflection/README.md) (assessed main; proof note) — Fixed-cutoff gauge-invariant reflection witnesses.
+- [n1/research/compact_reflection/magnetic_sum.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1a653ce4d07aa0460e0c5a172e780ac75ce9a908/n1/research/compact_reflection/magnetic_sum.md) (assessed main; proof note) — Ordered finite-torus reflected expectation.
+- [n1/research/compact_reflection/infinite_volume.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1a653ce4d07aa0460e0c5a172e780ac75ce9a908/n1/research/compact_reflection/infinite_volume.md) (assessed main; proof note) — Ordered infinite-volume free curvature hierarchy.
+- [coordination/reviews/compact-reflection-matrix-34.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1a653ce4d07aa0460e0c5a172e780ac75ce9a908/coordination/reviews/compact-reflection-matrix-34.md) (assessed main; scope review) — Independent AI review of the matrix integral and order of limits.
 
 ### B03
 
@@ -1880,7 +1884,7 @@ Closure evidence:
 
 | Route | Status | Earned | Closure evidence availability |
 |---|---|---:|---|
-| Native original | partial | 0/1 | Not closed |
+| Native original | complete | 1/1 | Includes open pull-request evidence |
 | Native four-corner | complete | 1/1 | Includes open pull-request evidence |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
 
@@ -1892,17 +1896,28 @@ Closure evidence:
 
 **Dependencies:** [A05](#a05), [C05](#c05)
 
-**Current gap or scope boundary:** The complete compact one-loop match is established for native four-corner and Wilson routes, including finite matching terms and fixed-volume bridges. The original anisotropic action still needs its own matching analysis. No route has a uniform nonperturbative running-parameter remainder.
+**Current gap or scope boundary:** All three routes have reviewed one-loop matches with their actual compact regulators and fixed-volume bridges. The uniform nonperturbative running-parameter remainder remains open.
 
 **Next concrete action:** Develop the actual critical gauge/source integration and running-parameter construction in C07 and C11-C18, preserving this milestone's normalization and stated scope.
 
 **Difficulty:** uniform finite-scale analytic gate.
 
-**Native original assessment.** The joint stationary gauge/ghost/Majorana block has coefficient six and its fine/coarse determinant cancellation. A proof matching that perturbative background calculation to the exact physical compact blocking map is not supplied by this fact alone.
+**Native original assessment.** For the based action each polarization, normalized by its Maxwell response, has gauge/ghost numerator -22/3 and full Majorana numerator +4/3. The independent anisotropic invariant has zero logarithmic coefficient. The original constrained Hessian, stationary vertices, full heat/Pfaffian factor and Haar/Schur composition give the coefficientwise fixed-volume match.
 
-Remaining condition: The joint stationary gauge/ghost/Majorana block has coefficient six and its fine/coarse determinant cancellation. A proof matching that perturbative background calculation to the exact physical compact blocking map is not supplied by this fact alone.
+Hypothesis checks:
 
-Next route action: Expand the actual physical fiber integral with the same normalization and identify its relevant/marginal gauge coefficient.
+- Both angular channels use the original based vertices, physical momentum subtraction and a common auxiliary infrared prescription retaining every mode.
+- The physical axial generator and ordinary coordinate permutations determine the gluino channels. Coarse scalar terms retain the complete blocked axial identity.
+
+Outside this credit: The finite fine and coarse matching terms are prescribed for each channel; their numerical values are undetermined.; The result supplies no cutoff-uniform nonperturbative running trajectory, global supersymmetry QME or interacting continuum reconstruction.
+
+Closure evidence:
+
+- [n1/research/based_one_loop/README.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f5c8b306aa5002b75af3037df357497f5962d90/n1/research/based_one_loop/README.md) (assessed main; proof note) — Based action, two angular logarithms and physical compact fiber.
+- [coordination/reviews/based-one-loop-37.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f5c8b306aa5002b75af3037df357497f5962d90/coordination/reviews/based-one-loop-37.md) (assessed main; scope review) — Separate AI review of all three original-route C09 criteria.
+- [n1/research/based_one_loop/verify_based_response.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f5c8b306aa5002b75af3037df357497f5962d90/n1/research/based_one_loop/verify_based_response.py) (assessed main; finite certificate) — Exact transverse dimensions and angular projections.
+- [n1/research/stage30_20261124/perturbative/compact_one_loop.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/perturbative/compact_one_loop.md), sections full note (open pull request #8; proof note) — Required infrared prescription, physical fiber expansion and Gaussian composition, applied to the original vertices.
+- [n1/research/stage30_20261124/perturbative/compact_fiber_laplace.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/perturbative/compact_fiber_laplace.md), sections full note (open pull request #8; proof note) — Required infrared prescription, physical fiber expansion and Gaussian composition, applied to the original vertices.
 
 **Native four-corner assessment.** The actual four-corner compact gauge and native Majorana vertices satisfy the one-loop hypotheses, giving gauge/ghost coefficient -22/3 and adjoint Majorana coefficient +4/3. Positive physical infrared masses retain every mode. The exact full native heat/Pfaffian factor and the actual compact fiber have a coefficientwise fixed-volume Laplace bridge. Stationary coarse symbols and vertices, Haar/Schur composition and physical source normalization identify the first-step logarithm while retaining both finite matching constants. Relevant and marginal bare and blocked channels are distinguished.
 
@@ -1953,6 +1968,9 @@ Closure evidence:
 - [n1/research/stage30_20261124/perturbative/compact_fiber_laplace.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/perturbative/compact_fiber_laplace.md), sections full note (open pull request #8; proof note)
 - [n1/research/stage30_20261124/infrared/compact_one_loop_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/compact_one_loop_independent_review.md), sections full note (open pull request #8; scope review)
 - [n1/research/stage30_20261124/perturbative/matching_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/perturbative/matching_certificate.json) (open pull request #8; finite certificate)
+- [n1/research/based_one_loop/README.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f5c8b306aa5002b75af3037df357497f5962d90/n1/research/based_one_loop/README.md) (assessed main; proof note) — Based action, two angular logarithms and physical compact fiber.
+- [coordination/reviews/based-one-loop-37.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f5c8b306aa5002b75af3037df357497f5962d90/coordination/reviews/based-one-loop-37.md) (assessed main; scope review) — Separate AI review of all three original-route C09 criteria.
+- [n1/research/based_one_loop/verify_based_response.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f5c8b306aa5002b75af3037df357497f5962d90/n1/research/based_one_loop/verify_based_response.py) (assessed main; finite certificate) — Exact transverse dimensions and angular projections.
 
 ### C10
 

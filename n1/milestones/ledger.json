@@ -4,8 +4,8 @@
   "assessment_date": "2026-11-24",
   "assessment_timezone": "America/Los_Angeles",
   "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
-  "assessed_main": "a3eea9cfaed4185718b40d410fa59f5ce72e2090",
-  "assessed_main_tree": "509111ab9bd1b461fb65cca9590e1826df07bf6e",
+  "assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b",
+  "assessed_main_tree": "eb28d7d985eb3724cf172346bd955c5c7554e3be",
   "main_evidence_commits": [
     "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2",
     "a0807675f124c27be485c4fbb7f84976ba4956c5",
@@ -15,7 +15,10 @@
     "2e481fa5653aebfe6736e47b9dfef44e2fb295e7",
     "5323d8e3349d61993fe19d54e489b2c99a237d4f",
     "56d3c3d41039713b0c9928c83086028f0065b81b",
-    "a3eea9cfaed4185718b40d410fa59f5ce72e2090"
+    "a3eea9cfaed4185718b40d410fa59f5ce72e2090",
+    "1a653ce4d07aa0460e0c5a172e780ac75ce9a908",
+    "5f5c8b306aa5002b75af3037df357497f5962d90",
+    "7c62ba71c9e4894236129c370281db5d34cac63b"
   ],
   "assessment_updates": [
     {
@@ -124,6 +127,17 @@
       "summary": "The locality continuation proves an all-compact repeated fermion reference and exact strong-source compensation, genuine real background support on a smaller domain, complete analytic soft weights, an exact weighted product lemma and conditional full 68-channel covariant extraction. Separate AI reviews preserve the remaining analytic connected compact joining and later-input requirements. All 12,288 complete source subsets and 171 ordered curvature monomials pass exact checks. New C12/C13 work earns zero points; coherent totals 24/26/36 remain.",
       "route_point_deltas": {
         "native_original": 0,
+        "native_corners": 0,
+        "wilson_majorana": 0
+      }
+    },
+    {
+      "commit": "5f5c8b306aa5002b75af3037df357497f5962d90",
+      "previous_assessment": "ba08d49c2c271126511cdea26f640480ad56430b",
+      "previous_assessed_main": "a3eea9cfaed4185718b40d410fa59f5ce72e2090",
+      "summary": "The reviewed original based-plaquette C09 closes at the two-channel perturbative logarithmic scope. Its required compact-fiber proof still uses PR #8. The merged compact reflection results update guardrail G08 with zero B02 credit. All other route credits and the milestone map are preserved.",
+      "route_point_deltas": {
+        "native_original": 1,
         "native_corners": 0,
         "wilson_majorana": 0
       }
@@ -4108,6 +4122,76 @@
       "pull_request": 45,
       "kind": "status_note",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/de7fb31bd0afb530be87b4a69d68fddb6c8c5e53/n1/research/stage40_locality_20261124/work_packet.md"
+    },
+    {
+      "id": "5f5c8b306aa5002b75af3037df357497f5962d90:n1/research/based_one_loop/README.md",
+      "path": "n1/research/based_one_loop/README.md",
+      "commit": "5f5c8b306aa5002b75af3037df357497f5962d90",
+      "blob_sha": "515493e0725d1fa5ac8d76a618e99d3cafba1b29",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f5c8b306aa5002b75af3037df357497f5962d90/n1/research/based_one_loop/README.md"
+    },
+    {
+      "id": "5f5c8b306aa5002b75af3037df357497f5962d90:coordination/reviews/based-one-loop-37.md",
+      "path": "coordination/reviews/based-one-loop-37.md",
+      "commit": "5f5c8b306aa5002b75af3037df357497f5962d90",
+      "blob_sha": "139dfc5b8262cc9c3f3100d51c54fdef70f4bfaa",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f5c8b306aa5002b75af3037df357497f5962d90/coordination/reviews/based-one-loop-37.md"
+    },
+    {
+      "id": "5f5c8b306aa5002b75af3037df357497f5962d90:n1/research/based_one_loop/verify_based_response.py",
+      "path": "n1/research/based_one_loop/verify_based_response.py",
+      "commit": "5f5c8b306aa5002b75af3037df357497f5962d90",
+      "blob_sha": "376a6cdd6e165522049b7d3267666f7c8d1d4751",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f5c8b306aa5002b75af3037df357497f5962d90/n1/research/based_one_loop/verify_based_response.py"
+    },
+    {
+      "id": "1a653ce4d07aa0460e0c5a172e780ac75ce9a908:n1/research/compact_reflection/README.md",
+      "path": "n1/research/compact_reflection/README.md",
+      "commit": "1a653ce4d07aa0460e0c5a172e780ac75ce9a908",
+      "blob_sha": "29ffc35505618a33d88778ea6df072fb6a6a118b",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1a653ce4d07aa0460e0c5a172e780ac75ce9a908/n1/research/compact_reflection/README.md"
+    },
+    {
+      "id": "1a653ce4d07aa0460e0c5a172e780ac75ce9a908:n1/research/compact_reflection/magnetic_sum.md",
+      "path": "n1/research/compact_reflection/magnetic_sum.md",
+      "commit": "1a653ce4d07aa0460e0c5a172e780ac75ce9a908",
+      "blob_sha": "f689f0ff568dabdfdb6d5cd5bcd18611f6cb408f",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1a653ce4d07aa0460e0c5a172e780ac75ce9a908/n1/research/compact_reflection/magnetic_sum.md"
+    },
+    {
+      "id": "1a653ce4d07aa0460e0c5a172e780ac75ce9a908:n1/research/compact_reflection/infinite_volume.md",
+      "path": "n1/research/compact_reflection/infinite_volume.md",
+      "commit": "1a653ce4d07aa0460e0c5a172e780ac75ce9a908",
+      "blob_sha": "60db78946a81109bf731f3a5a6bb6ca8ae9fdc30",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1a653ce4d07aa0460e0c5a172e780ac75ce9a908/n1/research/compact_reflection/infinite_volume.md"
+    },
+    {
+      "id": "1a653ce4d07aa0460e0c5a172e780ac75ce9a908:coordination/reviews/compact-reflection-matrix-34.md",
+      "path": "coordination/reviews/compact-reflection-matrix-34.md",
+      "commit": "1a653ce4d07aa0460e0c5a172e780ac75ce9a908",
+      "blob_sha": "14e0d53b97875a2d1196e305ccd99c00271ee298",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1a653ce4d07aa0460e0c5a172e780ac75ce9a908/coordination/reviews/compact-reflection-matrix-34.md"
     }
   ],
   "milestones": [
@@ -5497,21 +5581,21 @@
       "routes": {
         "native_original": {
           "status": "open",
-          "closure_note": "No joint interacting reflection-positivity theorem or asymptotic replacement estimate is established for either native action. Their known free covariance obstruction prevents importing a finite-spacing positive-transfer claim.",
+          "closure_note": "Both native actions have physical compact counterexamples to exact reflection positivity at small coupling. The required asymptotic lower bound on the interacting running trajectory remains open. The Wilson transfer proof remains valid on its stated domain.",
           "closure_evidence": [],
           "hypothesis_checks": [],
           "excluded_claims": [],
-          "remaining_condition": "No joint interacting reflection-positivity theorem or asymptotic replacement estimate is established for either native action. Their known free covariance obstruction prevents importing a finite-spacing positive-transfer claim.",
-          "next_action": "Choose exact Wilson positivity or a native asymptotic positivity/universality proof, and write the reflected source norm and vanishing-error condition before estimating it."
+          "remaining_condition": "Prove a vanishing reflection defect in the complete physical source functionals on the interacting trajectory.",
+          "next_action": "Estimate the physical source norm and reflected defect along that trajectory."
         },
         "native_corners": {
           "status": "open",
-          "closure_note": "No joint interacting reflection-positivity theorem or asymptotic replacement estimate is established for either native action. Their known free covariance obstruction prevents importing a finite-spacing positive-transfer claim.",
+          "closure_note": "Both native actions have physical compact counterexamples to exact reflection positivity at small coupling. The required asymptotic lower bound on the interacting running trajectory remains open. The Wilson transfer proof remains valid on its stated domain.",
           "closure_evidence": [],
           "hypothesis_checks": [],
           "excluded_claims": [],
-          "remaining_condition": "No joint interacting reflection-positivity theorem or asymptotic replacement estimate is established for either native action. Their known free covariance obstruction prevents importing a finite-spacing positive-transfer claim.",
-          "next_action": "Choose exact Wilson positivity or a native asymptotic positivity/universality proof, and write the reflected source norm and vanishing-error condition before estimating it."
+          "remaining_condition": "Prove a vanishing reflection defect in the complete physical source functionals on the interacting trajectory.",
+          "next_action": "Estimate the physical source norm and reflected defect along that trajectory."
         },
         "wilson_majorana": {
           "status": "complete",
@@ -5555,6 +5639,26 @@
           "source": "7dd2f9a1126e1532cb0ecde08b77e271f8076fa1:n1/research/continuum_20261123/native_free_covariance_audit.md",
           "sections": "4",
           "scope": "Limited free covariance obstruction; it neither proves an interacting gauge-invariant no-go theorem nor excludes a positive continuum limit."
+        },
+        {
+          "source": "1a653ce4d07aa0460e0c5a172e780ac75ce9a908:n1/research/compact_reflection/README.md",
+          "sections": "",
+          "scope": "Fixed-cutoff gauge-invariant reflection witnesses."
+        },
+        {
+          "source": "1a653ce4d07aa0460e0c5a172e780ac75ce9a908:n1/research/compact_reflection/magnetic_sum.md",
+          "sections": "",
+          "scope": "Ordered finite-torus reflected expectation."
+        },
+        {
+          "source": "1a653ce4d07aa0460e0c5a172e780ac75ce9a908:n1/research/compact_reflection/infinite_volume.md",
+          "sections": "",
+          "scope": "Ordered infinite-volume free curvature hierarchy."
+        },
+        {
+          "source": "1a653ce4d07aa0460e0c5a172e780ac75ce9a908:coordination/reviews/compact-reflection-matrix-34.md",
+          "sections": "",
+          "scope": "Independent AI review of the matrix integral and order of limits."
         }
       ],
       "dependencies": [
@@ -5563,7 +5667,7 @@
         "A06"
       ],
       "input_notes": [],
-      "current_gap": "No joint interacting reflection-positivity theorem or asymptotic replacement estimate is established for either native action. Their known free covariance obstruction prevents importing a finite-spacing positive-transfer claim.",
+      "current_gap": "Both native actions have physical compact counterexamples to exact reflection positivity at small coupling. The required asymptotic lower bound on the interacting running trajectory remains open. The Wilson transfer proof remains valid on its stated domain.",
       "next_action": "Choose exact Wilson positivity or a native asymptotic positivity/universality proof, and write the reflected source norm and vanishing-error condition before estimating it.",
       "scope_note": "",
       "difficulty": "major nonperturbative theorem"
@@ -7537,13 +7641,44 @@
       ],
       "routes": {
         "native_original": {
-          "status": "partial",
-          "closure_note": "The joint stationary gauge/ghost/Majorana block has coefficient six and its fine/coarse determinant cancellation. A proof matching that perturbative background calculation to the exact physical compact blocking map is not supplied by this fact alone.",
-          "closure_evidence": [],
-          "hypothesis_checks": [],
-          "excluded_claims": [],
-          "remaining_condition": "The joint stationary gauge/ghost/Majorana block has coefficient six and its fine/coarse determinant cancellation. A proof matching that perturbative background calculation to the exact physical compact blocking map is not supplied by this fact alone.",
-          "next_action": "Expand the actual physical fiber integral with the same normalization and identify its relevant/marginal gauge coefficient."
+          "status": "complete",
+          "closure_note": "For the based action each polarization, normalized by its Maxwell response, has gauge/ghost numerator -22/3 and full Majorana numerator +4/3. The independent anisotropic invariant has zero logarithmic coefficient. The original constrained Hessian, stationary vertices, full heat/Pfaffian factor and Haar/Schur composition give the coefficientwise fixed-volume match.",
+          "closure_evidence": [
+            {
+              "source": "5f5c8b306aa5002b75af3037df357497f5962d90:n1/research/based_one_loop/README.md",
+              "sections": "",
+              "scope": "Based action, two angular logarithms and physical compact fiber."
+            },
+            {
+              "source": "5f5c8b306aa5002b75af3037df357497f5962d90:coordination/reviews/based-one-loop-37.md",
+              "sections": "",
+              "scope": "Separate AI review of all three original-route C09 criteria."
+            },
+            {
+              "source": "5f5c8b306aa5002b75af3037df357497f5962d90:n1/research/based_one_loop/verify_based_response.py",
+              "sections": "",
+              "scope": "Exact transverse dimensions and angular projections."
+            },
+            {
+              "source": "8dacbdc8b7edef99362347318f66de3fa810fbcd:n1/research/stage30_20261124/perturbative/compact_one_loop.md",
+              "sections": "full note",
+              "scope": "Required infrared prescription, physical fiber expansion and Gaussian composition, applied to the original vertices."
+            },
+            {
+              "source": "8dacbdc8b7edef99362347318f66de3fa810fbcd:n1/research/stage30_20261124/perturbative/compact_fiber_laplace.md",
+              "sections": "full note",
+              "scope": "Required infrared prescription, physical fiber expansion and Gaussian composition, applied to the original vertices."
+            }
+          ],
+          "hypothesis_checks": [
+            "Both angular channels use the original based vertices, physical momentum subtraction and a common auxiliary infrared prescription retaining every mode.",
+            "The physical axial generator and ordinary coordinate permutations determine the gluino channels. Coarse scalar terms retain the complete blocked axial identity."
+          ],
+          "excluded_claims": [
+            "The finite fine and coarse matching terms are prescribed for each channel; their numerical values are undetermined.",
+            "The result supplies no cutoff-uniform nonperturbative running trajectory, global supersymmetry QME or interacting continuum reconstruction."
+          ],
+          "next_action": "Control the actual running parameters and source remainders under repeated blocking."
         },
         "native_corners": {
           "status": "complete",
@@ -7673,6 +7808,21 @@
           "source": "8dacbdc8b7edef99362347318f66de3fa810fbcd:n1/research/stage30_20261124/perturbative/matching_certificate.json",
           "sections": "",
           "scope": ""
+        },
+        {
+          "source": "5f5c8b306aa5002b75af3037df357497f5962d90:n1/research/based_one_loop/README.md",
+          "sections": "",
+          "scope": "Based action, two angular logarithms and physical compact fiber."
+        },
+        {
+          "source": "5f5c8b306aa5002b75af3037df357497f5962d90:coordination/reviews/based-one-loop-37.md",
+          "sections": "",
+          "scope": "Separate AI review of all three original-route C09 criteria."
+        },
+        {
+          "source": "5f5c8b306aa5002b75af3037df357497f5962d90:n1/research/based_one_loop/verify_based_response.py",
+          "sections": "",
+          "scope": "Exact transverse dimensions and angular projections."
         }
       ],
       "dependencies": [
@@ -7680,7 +7830,7 @@
         "C05"
       ],
       "input_notes": [],
-      "current_gap": "The complete compact one-loop match is established for native four-corner and Wilson routes, including finite matching terms and fixed-volume bridges. The original anisotropic action still needs its own matching analysis. No route has a uniform nonperturbative running-parameter remainder.",
+      "current_gap": "All three routes have reviewed one-loop matches with their actual compact regulators and fixed-volume bridges. The uniform nonperturbative running-parameter remainder remains open.",
       "next_action": "Develop the actual critical gauge/source integration and running-parameter construction in C07 and C11-C18, preserving this milestone's normalization and stated scope.",
       "scope_note": "",
       "difficulty": "uniform finite-scale analytic gate"
@@ -12451,12 +12601,32 @@
     {
       "id": "G08",
       "claim": "Do not infer physical native positivity from a positive bosonic action or from the Wilson route.",
-      "reason": "An earlier audit excludes a positive one-step-transfer spectral representation for the stated native free transverse covariance. Its scope is a free covariance test, not a gauge-invariant interacting no-go theorem and not an obstruction to a controlled positive continuum limit.",
+      "reason": "An earlier audit excludes a positive one-step-transfer spectral representation for the stated native free transverse covariance. Its scope is a free covariance test, not a gauge-invariant interacting no-go theorem and not an obstruction to a controlled positive continuum limit. For both native routes a compact gauge-invariant positive-half observable has strictly negative reflected expectation at fixed cutoff and sufficiently small coupling. A dimensionless summed magnetic-electric test gives -1/2 in the ordered weak-coupling, fixed-torus continuum limit. Taking the infinite-volume limit afterward yields the free Maxwell curvature hierarchy for fixed physical supports. Neither ordered result establishes the interacting physical-trajectory bound in B02.",
       "evidence": [
         {
           "source": "7dd2f9a1126e1532cb0ecde08b77e271f8076fa1:n1/research/continuum_20261123/native_free_covariance_audit.md",
           "sections": "3–4",
           "scope": ""
+        },
+        {
+          "source": "1a653ce4d07aa0460e0c5a172e780ac75ce9a908:n1/research/compact_reflection/README.md",
+          "sections": "",
+          "scope": "Fixed-cutoff gauge-invariant reflection witnesses."
+        },
+        {
+          "source": "1a653ce4d07aa0460e0c5a172e780ac75ce9a908:n1/research/compact_reflection/magnetic_sum.md",
+          "sections": "",
+          "scope": "Ordered finite-torus reflected expectation."
+        },
+        {
+          "source": "1a653ce4d07aa0460e0c5a172e780ac75ce9a908:n1/research/compact_reflection/infinite_volume.md",
+          "sections": "",
+          "scope": "Ordered infinite-volume free curvature hierarchy."
+        },
+        {
+          "source": "1a653ce4d07aa0460e0c5a172e780ac75ce9a908:coordination/reviews/compact-reflection-matrix-34.md",
+          "sections": "",
+          "scope": "Independent AI review of the matrix integral and order of limits."
         }
       ],
       "related_milestones": [

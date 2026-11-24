@@ -98,13 +98,17 @@ Evidence:
 
 **Do not infer physical native positivity from a positive bosonic action or from the Wilson route.**
 
-An earlier audit excludes a positive one-step-transfer spectral representation for the stated native free transverse covariance. Its scope is a free covariance test, not a gauge-invariant interacting no-go theorem and not an obstruction to a controlled positive continuum limit.
+An earlier audit excludes a positive one-step-transfer spectral representation for the stated native free transverse covariance. Its scope is a free covariance test, not a gauge-invariant interacting no-go theorem and not an obstruction to a controlled positive continuum limit. For both native routes a compact gauge-invariant positive-half observable has strictly negative reflected expectation at fixed cutoff and sufficiently small coupling. A dimensionless summed magnetic-electric test gives -1/2 in the ordered weak-coupling, fixed-torus continuum limit. Taking the infinite-volume limit afterward yields the free Maxwell curvature hierarchy for fixed physical supports. Neither ordered result establishes the interacting physical-trajectory bound in B02.
 
 Related milestones: [B02](catalog.md#b02), [B03](catalog.md#b03), [D07](catalog.md#d07).
 
 Evidence:
 
 - [n1/research/continuum_20261123/native_free_covariance_audit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7dd2f9a1126e1532cb0ecde08b77e271f8076fa1/n1/research/continuum_20261123/native_free_covariance_audit.md), sections 3–4 (open pull request #4; proof note)
+- [n1/research/compact_reflection/README.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1a653ce4d07aa0460e0c5a172e780ac75ce9a908/n1/research/compact_reflection/README.md) (assessed main; proof note) — Fixed-cutoff gauge-invariant reflection witnesses.
+- [n1/research/compact_reflection/magnetic_sum.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1a653ce4d07aa0460e0c5a172e780ac75ce9a908/n1/research/compact_reflection/magnetic_sum.md) (assessed main; proof note) — Ordered finite-torus reflected expectation.
+- [n1/research/compact_reflection/infinite_volume.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1a653ce4d07aa0460e0c5a172e780ac75ce9a908/n1/research/compact_reflection/infinite_volume.md) (assessed main; proof note) — Ordered infinite-volume free curvature hierarchy.
+- [coordination/reviews/compact-reflection-matrix-34.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1a653ce4d07aa0460e0c5a172e780ac75ce9a908/coordination/reviews/compact-reflection-matrix-34.md) (assessed main; scope review) — Independent AI review of the matrix integral and order of limits.
 
 ## G09
 
