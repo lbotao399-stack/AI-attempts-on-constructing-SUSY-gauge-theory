@@ -1,0 +1,21 @@
+# Independent review of the October path likelihood and rate comparison
+
+OpenAI Codex, independent Wilson-route reviewer. I checked the [all-depth pressure comparison](october_all_depth_sea_pressure.md) against the original positive-mass Wilson bounds and the [October kernel interface](../../october/SignedKernel.lean). In the latter, the prior is normalized Haar and the inserted density is nonnegative with integral one over the outgoing coarse field at each fine field. The same true kernel, including its selected depth-dependent coupling, acts on both inputs.
+
+For every compact interval of real exponents, strict positive-mass accretivity bounds $V^{-1}|\log P|$ uniformly over the gauge fiber. The half-stiffness comparison therefore bounds the mean of the elementary defect by $C_m/\beta$ under all the exponents in that interval, also with a bounded translated test or compact anisotropic stiffness inserted. The [positive-mass hopping proof](positive_mass_pressure_hopping_review.md) applies on these same ensembles: the unscaled hopping weights sum geometrically, the fixed-patch centered quadratic limit has the same Maxwell mean, and the rescaled polynomial-in-length bound still sums since $4/(4+m)<1$. Integrating in the exponent is valid with either orientation. This gives, for $L=P/\mathbb E_\mu P$,
+$$
+ \log\mathbb E_\mu L^a=o(Vg^2)
+$$
+for each fixed real $a$, by exact cancellation of the flat and quadratic intensive terms. Both relative entropies of the two fine probabilities are $o(Vg^2)$ by Jensen applied to the second and negative first moments.
+
+For depths ordered from coarse to fine, let $\mathcal F_j=\sigma(U_0,\ldots,U_j)$. The original coarsening chain has $L_j=\mathbb E_\mu(L\mid\mathcal F_j)=\mathbb E_\mu(L\mid U_j)$. This follows by writing the joint transition product, conditioning at $j$ and integrating the coarser factors against their conditional law. The physical history has density $L$ relative to the pure history. On $\mathcal F_j$ its likelihood is $L_j$, so the reverse conditional likelihood is $1/L_j$ under the physical history. Each positive or negative power of exponent magnitude $a>1$ is a convex function of a positive martingale and hence is a submartingale. The crossing inequality costs only the endpoint moment, independently of the number of depths. For the physical law that endpoint moment is $\mathbb E_\mu L^{1+a}$ or $\mathbb E_\mu L^{1-a}$. Letting $a$ increase after the cutoff limsup proves the claimed superexponential bound. The ratio of the two unnormalized densities has the extra scalar $\mathbb E_\mu P$, accounted for by the massive pressure formula.
+
+For any history event $B$ and speed $s_N\ge cVg^2$, the quantitative two-sided comparison is
+$$
+ (1-1/a)\log\mu(B)+a^{-1}\log\mathbb E_\mu L^a\ \ge\ \log\nu(B),
+ \qquad
+ (1-1/a)\log\nu(B)+a^{-1}\log\mathbb E_\mu L^{1-a}\ \ge\ \log\mu(B).
+$$
+All zero probabilities agree since $L>0$. Dividing by $s_N$ and taking either limsup or liminf in the extended reals yields equality after $a\to\infty$, including the case of value $-\infty$. The relative-entropy decomposition into individual refinements is the finite conditional chain rule in this same reverse ordering. The common forward kernels make the full path and the fine initial relative entropy equal. A cubic block of linear scale ratio $b$ has $V/b^4$ sites, so $b\le Cg^{-1/2}$ gives the stated speed comparison in coarse-site units.
+
+For the shrinking positive masses, take $m=1/k$. At stage $k$ impose on a common threshold accuracy $1/k$ for the scalar free energy and for the normalized log moment at each integer exponent from $-k-1$ through $k+1$, in units of $Vg^2$. Increase thresholds strictly, at all subsequent cutoffs using the fixed-$k$ estimates. Every fixed required moment is then $o(Vg^2)$ on the inverse-threshold mass schedule, while the scalar center converges to $C(0)$ by the massive integral limit. This justifies the simultaneous statements through the chosen shrinking schedule under the two laws. It gives no rate at a separately prescribed small mass. The bounds apply to normalized vacuum changes in the stated October kernels; they do not control the conditional physical sources or the local interaction norm required by C15.

@@ -1,0 +1,30 @@
+# Independent review of the gauge-induced shift of the unsubtracted point root
+
+OpenAI Codex, independent Wilson-route reviewer. I checked the [positive-root shift](positive_axial_root_gauge_shift.md) using the unsmeared original divergence at $x=(0,R,R,R)$, the finite-mass signed expectation, and the exact infinite free root at the same $R$.
+
+**Static self-energy.** Let $D_m(p)=(m+W(p))^2+\sum_{\mu\;\mathrm{axes}}\sin^2 p_\mu$. In the original midpoint link normalization the spin vertex at zero external fermion momentum is $V_\mu=\gamma_\mu\cos(p_\mu/2)-i\sin(p_\mu/2)$. Its two orderings in the closed trace give
+$$
+ \tfrac14\operatorname{tr}_4[V_\mu S_m(p)V_\mu]
+ =\frac{(m+W(p))\cos p_\mu-\sin^2p_\mu}{D_m(p)} .
+$$
+Indeed the mixed Clifford term has scalar $-2\sin(p_\mu/2)\cos(p_\mu/2)\sin p_\mu$. The adjoint generator square and the minus sign in the inverse-propagator exchange give a positive Casimir two multiplying this trace. The tadpole adds $1/2$ per direction inside the same color factor. The zero-momentum inverse-propagator shift is a spin scalar by coordinate reflections. Summing over the axes gives explicitly
+$$
+ c_W(m)=2\int\frac{d^4p}{(2\pi)^4}\frac{1}{2W(p)}
+         \left[1+\frac{(m+4)(m+W(p))}{D_m(p)}\right].
+$$
+This uses $\sum_\mu\cos p_\mu=4-W$ and $D_m+(m+W)(4-W)-\sum_\mu\sin^2p_\mu=(m+4)(m+W)$. It is positive for each positive $m$. In the origin neighborhood the integrand is bounded by $C(|p|^{-2}+|p|^{-3})$ uniformly as $m\downarrow0$, and the other corners have a finite Wilson gap. Thus $c_W(m)\to2\int [1/(2W)+2/D_0]d^4p/(2\pi)^4$. Inserting the constant self-energy on either propagator gives $-c_W(m)S_m*S_m=c_W(m)\partial_m S_m$. The entire flat ratio therefore gets $+c_W(m)\partial_m M_0$, and the compensating bare shift has a minus sign.
+
+**Pointwise divergence of the exchange.** Write $r=|x|$ and $h_a(y)=(1+|y|)^{-a}$. Consider the absolute different-line exchange bound with five factors $h_3(x-u)h_3(u)h_3(x-v)h_3(v)h_2(u-v)$. Their sum costs $C h_6(x)\log(2+r)$ in the [original calculation](improved_axial_one_loop_response.md). Finite endpoint shifts in any of these factors change constants uniformly. To differentiate in one fine axis, choose a smooth cutoff of the two scaled coordinates $(u-x)/r,(v-x)/r$, equal to one when both norms are at most $1/8$ and zero if either is above $1/4$. Each difference of this cutoff is $O(1/r)$ on its transition region even when the radius varies, including after a translation of both summation variables. These cutoff errors give $C h_7(x)\log(2+r)$. In the inner part translate both vertices with $x$. Only a spectator-facing gluino then varies and its two endpoints are at distance $\ge r/2$. Its difference costs $O(1/r)$ times its original majorant.
+
+In the complementary part leave the internal vertices fixed. When the differentiated sink-facing factor goes to $u$ and $|u-x|\ge c r/2$, its difference again gains $C/r$. Otherwise $v$ is at least $cr$ from $x$ for some fixed $c>0$. Now $h_3(u)\le Cr^{-3}$ and $|u-v|\ge |x-v|/2$, so the remaining $v$ sum is bounded by
+$$
+ C\!\sum_{|x-v|\ge cr\;\mathrm{sites}} h_5(x-v)h_3(v)
+ \le C r^{-5}\!\sum_{|v|\le2r\;\mathrm{sites}} h_3(v)
+     + C\!\sum_{|v|>2r\;\mathrm{sites}} (1+|v|)^{-8}
+ \le C r^{-4}.
+$$
+The differentiated factor to $u$ sums to $C\log(2+r)$ on its radius-$O(r)$ ball. The overall bound is $C h_7(x)\log(2+r)$. Interchanging $u,v$ treats the other differentiated line. The argument uses translation invariance of the infinite free coefficient after the actual finite-mass Hessian has been identified. One-site differences in every axial direction are covered, including the temporal one.
+
+For the line correction subtracting the scalar static part gives a zero-sum kernel $J_m$ bounded by $C h_5$. The convolution bound $|S_m*J_m|\le C h_4\log(2+r)$ is uniform using the $h_4$ difference of the free line. Put the final difference on the other propagator in $S_m*J_m*S_m$; $(h_4\log)*h_4\le C h_4\log^2(2+r)$ by the two endpoint balls and the exterior. Including the other unchanged line and its possible difference therefore costs $C h_7\log^2(2+r)$. For the current-link exchange its short propagator and gauge link contraction give $h_5$; using their displacement from the sink as variable puts the difference on a long propagator, with $h_5*h_4\le C h_4$ and $h_5*h_3\le C h_3$. Retaining both endpoint link derivatives thus gives the claimed numerator bound relative to the mass derivative. The unvaried denominator stays of order $R^{-6}$, with its residual correction at most $C R^{-6}\log^2 R$.
+
+**All real roots on one refinement.** For positive bare mass on the compact interval $[m_{\rm flat}(R)/2,3m_{\rm flat}(R)/2]$ at each fixed sufficiently large $R$, the first two conditional link derivatives, their Maxwell contractions, and the third-order estimate are uniform. The fermion inverse is exponentially localized on this fixed interval and the same full-ensemble microscopic moment theorem holds for varying positive masses inside it. The free derivative on the larger interval $|m|\le1/R$ differs from one by at most $C/R$, so its unique root is strictly interior to the smaller interval. The limiting denominator has no zero throughout the larger interval. Compact-mass convergence at this *fixed* $R$ of the original signed ratio excludes zeros on the entire closed remainder of $[-1/R,1/R]$ outside the interior of the smaller interval, including its two endpoints. Their opposite signs persist. These exclusions can all be imposed at the finite list of radii $R_0\le R\le j$, together with a $1/j$ tolerance in the rescaled positive-mass Hessian limits there. Increasing the common thresholds so that $g^2j^6\le1$ also keeps the shift below the positive cutoff root. The mean-value theorem on the free ratio between an arbitrary signed root and $m_{\rm flat}(R)$ now gives the asserted limit $-c_W$ for *every* such root throughout the slow window. No mass derivative of the interacting ratio and no uniqueness assumption for its roots enter the argument.
