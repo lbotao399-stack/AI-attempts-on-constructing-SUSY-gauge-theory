@@ -247,6 +247,17 @@
         "native_corners": 2,
         "wilson_majorana": 0
       }
+    },
+    {
+      "commit": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19",
+      "previous_assessment": "8776d8060e292db39210bc535b337f6542e46db2",
+      "previous_assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b",
+      "summary": "Native C12 and C13 are complete on both actions in their stated real joint norms. Sharp-face coarea gives genuine second curvature responses on sufficiently large cubic tori. The native totals rise by four each to 33/100. Wilson retains 40/100. Small-curvature Wilson variation and flux theorems cost no separate point.",
+      "route_point_deltas": {
+        "native_original": 4,
+        "native_corners": 4,
+        "wilson_majorana": 0
+      }
     }
   ],
   "evidence_branches": [
@@ -357,6 +368,12 @@
       "commit": "32c7c4841c4a1938cf12d1baddafeb86390ad6e9",
       "state_at_assessment": "open",
       "branch": "work/27-october-ym-majorana"
+    },
+    {
+      "pull_request": 53,
+      "commit": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19",
+      "state_at_assessment": "open",
+      "branch": "work/27-october-ym-majorana"
     }
   ],
   "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with a complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
@@ -450,10 +467,10 @@
       "reason": "E06 now fixes every term; a finite exact identity supplies no restoration estimate."
     },
     {
-      "milestone": "C12",
+      "milestone": "C15",
       "route": "native_corners",
-      "deliverable": "Bound the full native complement in the connected support and complete physical source norm.",
-      "reason": "The reviewed C11 component now controls small-field gauge integration in every Grassmann degree. The hard plaquette faces and complementary supports remain in the actual integral."
+      "deliverable": "Prove the physical integrated native density and parameters meet the actual subsequent gauge and source hypotheses.",
+      "reason": "C11, C12 and C13 now have reviewed native component estimates. The physical thin-edge gauge reference and massless source control at the next input are still missing."
     },
     {
       "milestone": "C14",
@@ -6278,6 +6295,156 @@
       "pull_request": 53,
       "kind": "scope_review",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/32c7c4841c4a1938cf12d1baddafeb86390ad6e9/n1/research/october_ym_majorana_20261124/wilson/signed_window/physical_time_singlet_factorization_review.md"
+    },
+    {
+      "id": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/small_field/intrinsic_good_field_interface.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/small_field/intrinsic_good_field_interface.md",
+      "commit": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19",
+      "blob_sha": "5011e091385ec227fd7304c4859184f7b05ed7e4",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b37393a9773b26c22c5ee5a0da4b7c3021dfbd19/n1/research/october_ym_majorana_20261124/native/small_field/intrinsic_good_field_interface.md"
+    },
+    {
+      "id": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/small_field/intrinsic_good_field_independent_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/small_field/intrinsic_good_field_independent_review.md",
+      "commit": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19",
+      "blob_sha": "b7061a3ce50627f888190b4af850bfeda2e690d6",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b37393a9773b26c22c5ee5a0da4b7c3021dfbd19/n1/research/october_ym_majorana_20261124/native/small_field/intrinsic_good_field_independent_review.md"
+    },
+    {
+      "id": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/complement/native_real_compact_restoration.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/complement/native_real_compact_restoration.md",
+      "commit": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19",
+      "blob_sha": "ba55993f223a8277f18be1ff9c6417edd5ec09db",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b37393a9773b26c22c5ee5a0da4b7c3021dfbd19/n1/research/october_ym_majorana_20261124/native/complement/native_real_compact_restoration.md"
+    },
+    {
+      "id": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/complement/native_marked_history_and_scale.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/complement/native_marked_history_and_scale.md",
+      "commit": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19",
+      "blob_sha": "281308328965f129731dadec11a11fd44e497bb5",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b37393a9773b26c22c5ee5a0da4b7c3021dfbd19/n1/research/october_ym_majorana_20261124/native/complement/native_marked_history_and_scale.md"
+    },
+    {
+      "id": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/complement/native_real_compact_restoration_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/complement/native_real_compact_restoration_review.md",
+      "commit": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19",
+      "blob_sha": "c23cc6c8e3616783db0e069c2ea4bd5a5e9e01ef",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b37393a9773b26c22c5ee5a0da4b7c3021dfbd19/n1/research/october_ym_majorana_20261124/native/complement/native_real_compact_restoration_review.md"
+    },
+    {
+      "id": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/extraction/native_full_real_extraction.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/extraction/native_full_real_extraction.md",
+      "commit": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19",
+      "blob_sha": "200582d579ff41803c91a37eff30ec85604713ce",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b37393a9773b26c22c5ee5a0da4b7c3021dfbd19/n1/research/october_ym_majorana_20261124/native/extraction/native_full_real_extraction.md"
+    },
+    {
+      "id": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/extraction/native_full_real_extraction_independent_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/extraction/native_full_real_extraction_independent_review.md",
+      "commit": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19",
+      "blob_sha": "bfca6281ca5cad468d5347f6ca562497cc404ded",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b37393a9773b26c22c5ee5a0da4b7c3021dfbd19/n1/research/october_ym_majorana_20261124/native/extraction/native_full_real_extraction_independent_review.md"
+    },
+    {
+      "id": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/extraction/true_origin_curvature_response.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/extraction/true_origin_curvature_response.md",
+      "commit": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19",
+      "blob_sha": "e79d729fc6da663985cba4c5c39d070d48724e04",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b37393a9773b26c22c5ee5a0da4b7c3021dfbd19/n1/research/october_ym_majorana_20261124/native/extraction/true_origin_curvature_response.md"
+    },
+    {
+      "id": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/extraction/true_origin_curvature_response_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/extraction/true_origin_curvature_response_review.md",
+      "commit": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19",
+      "blob_sha": "7f903c767a4a4cd3865003dca85b45ff89ac81b8",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b37393a9773b26c22c5ee5a0da4b7c3021dfbd19/n1/research/october_ym_majorana_20261124/native/extraction/true_origin_curvature_response_review.md"
+    },
+    {
+      "id": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/extraction/native_first_extraction_scoring_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/extraction/native_first_extraction_scoring_review.md",
+      "commit": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19",
+      "blob_sha": "60bf8657cb9b205e9b39b9b4fea248c4f8a26119",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b37393a9773b26c22c5ee5a0da4b7c3021dfbd19/n1/research/october_ym_majorana_20261124/native/extraction/native_first_extraction_scoring_review.md"
+    },
+    {
+      "id": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/extraction/verify_first_native_channels.py",
+      "path": "n1/research/october_ym_majorana_20261124/native/extraction/verify_first_native_channels.py",
+      "commit": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19",
+      "blob_sha": "27cad31622c0972d31c130b1d6222fa44b5a0bde",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b37393a9773b26c22c5ee5a0da4b7c3021dfbd19/n1/research/october_ym_majorana_20261124/native/extraction/verify_first_native_channels.py"
+    },
+    {
+      "id": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/wilson/signed_window/adjoint_curvature_small_ball.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/adjoint_curvature_small_ball.md",
+      "commit": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19",
+      "blob_sha": "c347dacbff44a2a75076cdc7fc9d983ba2eaaf3d",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b37393a9773b26c22c5ee5a0da4b7c3021dfbd19/n1/research/october_ym_majorana_20261124/wilson/signed_window/adjoint_curvature_small_ball.md"
+    },
+    {
+      "id": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/wilson/signed_window/adjoint_curvature_small_ball_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/adjoint_curvature_small_ball_review.md",
+      "commit": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19",
+      "blob_sha": "fa082d0c1261c96dcc41c3d8f9d53457b60043ae",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b37393a9773b26c22c5ee5a0da4b7c3021dfbd19/n1/research/october_ym_majorana_20261124/wilson/signed_window/adjoint_curvature_small_ball_review.md"
+    },
+    {
+      "id": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/wilson/signed_window/all_center_flux_area.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/all_center_flux_area.md",
+      "commit": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19",
+      "blob_sha": "af0f54646e2c5e44310a9ff7d3467e1824b0fb77",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b37393a9773b26c22c5ee5a0da4b7c3021dfbd19/n1/research/october_ym_majorana_20261124/wilson/signed_window/all_center_flux_area.md"
+    },
+    {
+      "id": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/wilson/signed_window/signed_maximum_plaquette_chord.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/signed_maximum_plaquette_chord.md",
+      "commit": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19",
+      "blob_sha": "fc163268d4bac4a43d92a0383cd3d61e0d483cde",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b37393a9773b26c22c5ee5a0da4b7c3021dfbd19/n1/research/october_ym_majorana_20261124/wilson/signed_window/signed_maximum_plaquette_chord.md"
     }
   ],
   "milestones": [
@@ -10500,6 +10667,16 @@
               "source": "32c7c4841c4a1938cf12d1baddafeb86390ad6e9:n1/research/october_ym_majorana_20261124/native/small_field/native_heat_and_good_review.md",
               "sections": "Entire note at the stated domain.",
               "scope": "The complete first small-field integral and subsequent physical site blocking on the declared class of inputs. Common constants, source radii and support weights."
+            },
+            {
+              "source": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/small_field/intrinsic_good_field_interface.md",
+              "sections": "Full note, independent review, or finite certificate.",
+              "scope": "Intrinsic small-curvature charts, including nonzero index and arbitrary flat holonomy."
+            },
+            {
+              "source": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/small_field/intrinsic_good_field_independent_review.md",
+              "sections": "Full note, independent review, or finite certificate.",
+              "scope": "Intrinsic small-curvature charts, including nonzero index and arbitrary flat holonomy."
             }
           ],
           "hypothesis_checks": [
@@ -10534,6 +10711,16 @@
               "source": "32c7c4841c4a1938cf12d1baddafeb86390ad6e9:n1/research/october_ym_majorana_20261124/native/small_field/native_heat_and_good_review.md",
               "sections": "Entire note at the stated domain.",
               "scope": "The complete first small-field integral and subsequent physical site blocking on the declared class of inputs. Common constants, source radii and support weights."
+            },
+            {
+              "source": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/small_field/intrinsic_good_field_interface.md",
+              "sections": "Full note, independent review, or finite certificate.",
+              "scope": "Intrinsic small-curvature charts, including nonzero index and arbitrary flat holonomy."
+            },
+            {
+              "source": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/small_field/intrinsic_good_field_independent_review.md",
+              "sections": "Full note, independent review, or finite certificate.",
+              "scope": "Intrinsic small-curvature charts, including nonzero index and arbitrary flat holonomy."
             }
           ],
           "hypothesis_checks": [
@@ -10898,6 +11085,16 @@
           "source": "32c7c4841c4a1938cf12d1baddafeb86390ad6e9:n1/research/october_ym_majorana_20261124/native/small_field/native_heat_and_good_review.md",
           "sections": "Entire note at the stated domain.",
           "scope": "The complete first small-field integral and subsequent physical site blocking on the declared class of inputs. Common constants, source radii and support weights."
+        },
+        {
+          "source": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/small_field/intrinsic_good_field_interface.md",
+          "sections": "Full note, independent review, or finite certificate.",
+          "scope": "Intrinsic small-curvature charts, including nonzero index and arbitrary flat holonomy."
+        },
+        {
+          "source": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/small_field/intrinsic_good_field_independent_review.md",
+          "sections": "Full note, independent review, or finite certificate.",
+          "scope": "Intrinsic small-curvature charts, including nonzero index and arbitrary flat holonomy."
         }
       ],
       "dependencies": [
@@ -10922,22 +11119,62 @@
       ],
       "routes": {
         "native_original": {
-          "status": "partial",
-          "closure_note": "A simultaneous bad-link estimate and rooted animal sum hold for the stated vacuum lifted law, and each fixed finite source coefficient has a Gram-weighted bound. General coarse-background centering, physical normalization, all-degree interaction support and scale accumulation remain uncontrolled.",
-          "closure_evidence": [],
-          "hypothesis_checks": [],
-          "excluded_claims": [],
-          "remaining_condition": "Extend the complement estimate to the actual joint source norm and full coarse background ensemble, with topological and rough configurations and summable scale losses retained.",
-          "next_action": "Extend the complement estimate to the actual joint source norm and full coarse background ensemble, with topological and rough configurations and summable scale losses retained."
+          "status": "complete",
+          "closure_note": "The complete rough-region correction to the connected logarithm is bounded by C exp(−c g^(−1/4)) in one rooted real-coarse and all-degree source norm on the stated small intrinsic-curvature charts. Finite-range changes preserve every hard fine plaquette indicator. The positive Haar and exterior-algebra disintegration transports the global unnormalized marked density across all topological sectors. Scale losses are summable on the admitted running envelope.",
+          "closure_evidence": [
+            {
+              "source": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/complement/native_real_compact_restoration.md",
+              "sections": "Full note, independent review, or finite certificate.",
+              "scope": "Complete real compact complement, local source norm, global Haar density and marked scales."
+            },
+            {
+              "source": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/complement/native_marked_history_and_scale.md",
+              "sections": "Full note, independent review, or finite certificate.",
+              "scope": "Complete real compact complement, local source norm, global Haar density and marked scales."
+            },
+            {
+              "source": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/complement/native_real_compact_restoration_review.md",
+              "sections": "Full note, independent review, or finite certificate.",
+              "scope": "Complete real compact complement, local source norm, global Haar density and marked scales."
+            }
+          ],
+          "hypothesis_checks": [
+            "Fixed sufficiently small fundamental admissibility, true fine integration at each prescribed real coarse field in the stated domain, original orbit and heat factors, and the full local source class at positive exterior radius.",
+            "Global marked density bounds use the actual physical site map on every sector. Local interaction bounds are at each fixed real chart base on an admitted complete input."
+          ],
+          "excluded_claims": [
+            "Holomorphic dependence through the hard boundaries, uniform chart-independent connected logarithm on all coarse fields, and membership of successive physical outputs."
+          ],
+          "next_action": "Combine the compact component with control of the actual infrared gluino sources and the physical next-step gauge reference."
         },
         "native_corners": {
-          "status": "partial",
-          "closure_note": "A simultaneous bad-link estimate and rooted animal sum hold for the stated vacuum lifted law, and each fixed finite source coefficient has a Gram-weighted bound. General coarse-background centering, physical normalization, all-degree interaction support and scale accumulation remain uncontrolled.",
-          "closure_evidence": [],
-          "hypothesis_checks": [],
-          "excluded_claims": [],
-          "remaining_condition": "Extend the complement estimate to the actual joint source norm and full coarse background ensemble, with topological and rough configurations and summable scale losses retained.",
-          "next_action": "Extend the complement estimate to the actual joint source norm and full coarse background ensemble, with topological and rough configurations and summable scale losses retained."
+          "status": "complete",
+          "closure_note": "The complete rough-region correction to the connected logarithm is bounded by C exp(−c g^(−1/4)) in one rooted real-coarse and all-degree source norm on the stated small intrinsic-curvature charts. Finite-range changes preserve every hard fine plaquette indicator. The positive Haar and exterior-algebra disintegration transports the global unnormalized marked density across all topological sectors. Scale losses are summable on the admitted running envelope.",
+          "closure_evidence": [
+            {
+              "source": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/complement/native_real_compact_restoration.md",
+              "sections": "Full note, independent review, or finite certificate.",
+              "scope": "Complete real compact complement, local source norm, global Haar density and marked scales."
+            },
+            {
+              "source": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/complement/native_marked_history_and_scale.md",
+              "sections": "Full note, independent review, or finite certificate.",
+              "scope": "Complete real compact complement, local source norm, global Haar density and marked scales."
+            },
+            {
+              "source": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/complement/native_real_compact_restoration_review.md",
+              "sections": "Full note, independent review, or finite certificate.",
+              "scope": "Complete real compact complement, local source norm, global Haar density and marked scales."
+            }
+          ],
+          "hypothesis_checks": [
+            "Fixed sufficiently small fundamental admissibility, true fine integration at each prescribed real coarse field in the stated domain, original orbit and heat factors, and the full local source class at positive exterior radius.",
+            "Global marked density bounds use the actual physical site map on every sector. Local interaction bounds are at each fixed real chart base on an admitted complete input."
+          ],
+          "excluded_claims": [
+            "Holomorphic dependence through the hard boundaries, uniform chart-independent connected logarithm on all coarse fields, and membership of successive physical outputs."
+          ],
+          "next_action": "Combine the compact component with control of the actual infrared gluino sources and the physical next-step gauge reference."
         },
         "wilson_majorana": {
           "status": "complete",
@@ -11625,6 +11862,21 @@
           "source": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/verification_manifest.json",
           "sections": "full note or exact declared finite scope",
           "scope": "Separately reviewed bounded or explicitly conditional Wilson joining evidence; no new completion credit. Actual physical scalar compensation and scale-compatible later-family joining remain open."
+        },
+        {
+          "source": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/complement/native_real_compact_restoration.md",
+          "sections": "Full note, independent review, or finite certificate.",
+          "scope": "Complete real compact complement, local source norm, global Haar density and marked scales."
+        },
+        {
+          "source": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/complement/native_marked_history_and_scale.md",
+          "sections": "Full note, independent review, or finite certificate.",
+          "scope": "Complete real compact complement, local source norm, global Haar density and marked scales."
+        },
+        {
+          "source": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/complement/native_real_compact_restoration_review.md",
+          "sections": "Full note, independent review, or finite certificate.",
+          "scope": "Complete real compact complement, local source norm, global Haar density and marked scales."
         }
       ],
       "dependencies": [
@@ -11632,8 +11884,8 @@
         "C11"
       ],
       "input_notes": [],
-      "current_gap": "Wilson C12 is complete at its stated uniform interacting component and exact history/scale scope. Native routes still require their own source-weighted complement estimates under their actual measures.",
-      "next_action": "Apply the Wilson theorem to the actual next-input and physical trajectory problems; prove native complementary-region bounds with the corresponding full source maps.",
+      "current_gap": "All routes have compact-complement estimates at their stated input classes. Complete physical source control and iteration of the actual outputs remain separate.",
+      "next_action": "Prove the physical soft-sector and next-scale estimates on one common trajectory.",
       "scope_note": "",
       "difficulty": "major nonperturbative analytic bottleneck"
     },
@@ -11649,22 +11901,92 @@
       ],
       "routes": {
         "native_original": {
-          "status": "open",
-          "closure_note": "The original and corner-averaged native actions have different exact coordinate groups. Current local classifications and quartic identities do not supply complete running interaction bounds.",
-          "closure_evidence": [],
-          "hypothesis_checks": [],
-          "excluded_claims": [],
-          "remaining_condition": "The original and corner-averaged native actions have different exact coordinate groups. Current local classifications and quartic identities do not supply complete running interaction bounds.",
-          "next_action": "Enumerate and extract the actual route’s relevant and marginal operators and its complete first four-gluino output; bound the extracted coefficients and the remaining interaction in one common norm."
+          "status": "complete",
+          "closure_note": "The actual first native output has 7 independent source-free local representatives through engineering dimension four on sufficiently large periodic cubic tori. Complete matching bounds each coefficient and the entire residual after full compact integration. The large-torus gauge probes also have actual second derivatives at the origin of the sharp fine fiber. A separate finite real prescription removes dependent labels on short tori. All higher fermion and physical source degrees remain.",
+          "closure_evidence": [
+            {
+              "source": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/extraction/native_full_real_extraction.md",
+              "sections": "Full note, independent review, or finite certificate.",
+              "scope": "All relevant and marginal representatives on the actual first native output, the complete after-integration remainder, derivative and finite-volume prescriptions."
+            },
+            {
+              "source": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/extraction/native_full_real_extraction_independent_review.md",
+              "sections": "Full note, independent review, or finite certificate.",
+              "scope": "All relevant and marginal representatives on the actual first native output, the complete after-integration remainder, derivative and finite-volume prescriptions."
+            },
+            {
+              "source": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/extraction/true_origin_curvature_response.md",
+              "sections": "Full note, independent review, or finite certificate.",
+              "scope": "All relevant and marginal representatives on the actual first native output, the complete after-integration remainder, derivative and finite-volume prescriptions."
+            },
+            {
+              "source": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/extraction/true_origin_curvature_response_review.md",
+              "sections": "Full note, independent review, or finite certificate.",
+              "scope": "All relevant and marginal representatives on the actual first native output, the complete after-integration remainder, derivative and finite-volume prescriptions."
+            },
+            {
+              "source": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/extraction/native_first_extraction_scoring_review.md",
+              "sections": "Full note, independent review, or finite certificate.",
+              "scope": "All relevant and marginal representatives on the actual first native output, the complete after-integration remainder, derivative and finite-volume prescriptions."
+            },
+            {
+              "source": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/extraction/verify_first_native_channels.py",
+              "sections": "Full note, independent review, or finite certificate.",
+              "scope": "All relevant and marginal representatives on the actual first native output, the complete after-integration remainder, derivative and finite-volume prescriptions."
+            }
+          ],
+          "hypothesis_checks": [
+            "The first native map uses radial continuum fermion averaging and the ordered coarse gauge edge. Coordinate permutations or signed permutations apply according to the actual action.",
+            "Explicit finite real matching is fixed; separate Haar-coarea estimates prove the genuine second responses on coarse sides at least nine. The relevant real C10 norm and the physical normalization are the same throughout."
+          ],
+          "excluded_claims": [
+            "Physical infrared running, irrelevant contraction, or identification of the measured finite coefficients with an infinite-volume renormalized continuum coupling."
+          ],
+          "next_action": "Use the measured first-step coefficients and norm in the physical running and next-input estimates."
         },
         "native_corners": {
-          "status": "open",
-          "closure_note": "The original and corner-averaged native actions have different exact coordinate groups. Current local classifications and quartic identities do not supply complete running interaction bounds.",
-          "closure_evidence": [],
-          "hypothesis_checks": [],
-          "excluded_claims": [],
-          "remaining_condition": "The original and corner-averaged native actions have different exact coordinate groups. Current local classifications and quartic identities do not supply complete running interaction bounds.",
-          "next_action": "Enumerate and extract the actual route’s relevant and marginal operators and its complete first four-gluino output; bound the extracted coefficients and the remaining interaction in one common norm."
+          "status": "complete",
+          "closure_note": "The actual first native output has 4 independent source-free local representatives through engineering dimension four on sufficiently large periodic cubic tori. Complete matching bounds each coefficient and the entire residual after full compact integration. The large-torus gauge probes also have actual second derivatives at the origin of the sharp fine fiber. A separate finite real prescription removes dependent labels on short tori. All higher fermion and physical source degrees remain.",
+          "closure_evidence": [
+            {
+              "source": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/extraction/native_full_real_extraction.md",
+              "sections": "Full note, independent review, or finite certificate.",
+              "scope": "All relevant and marginal representatives on the actual first native output, the complete after-integration remainder, derivative and finite-volume prescriptions."
+            },
+            {
+              "source": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/extraction/native_full_real_extraction_independent_review.md",
+              "sections": "Full note, independent review, or finite certificate.",
+              "scope": "All relevant and marginal representatives on the actual first native output, the complete after-integration remainder, derivative and finite-volume prescriptions."
+            },
+            {
+              "source": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/extraction/true_origin_curvature_response.md",
+              "sections": "Full note, independent review, or finite certificate.",
+              "scope": "All relevant and marginal representatives on the actual first native output, the complete after-integration remainder, derivative and finite-volume prescriptions."
+            },
+            {
+              "source": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/extraction/true_origin_curvature_response_review.md",
+              "sections": "Full note, independent review, or finite certificate.",
+              "scope": "All relevant and marginal representatives on the actual first native output, the complete after-integration remainder, derivative and finite-volume prescriptions."
+            },
+            {
+              "source": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/extraction/native_first_extraction_scoring_review.md",
+              "sections": "Full note, independent review, or finite certificate.",
+              "scope": "All relevant and marginal representatives on the actual first native output, the complete after-integration remainder, derivative and finite-volume prescriptions."
+            },
+            {
+              "source": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/extraction/verify_first_native_channels.py",
+              "sections": "Full note, independent review, or finite certificate.",
+              "scope": "All relevant and marginal representatives on the actual first native output, the complete after-integration remainder, derivative and finite-volume prescriptions."
+            }
+          ],
+          "hypothesis_checks": [
+            "The first native map uses radial continuum fermion averaging and the ordered coarse gauge edge. Coordinate permutations or signed permutations apply according to the actual action.",
+            "Explicit finite real matching is fixed; separate Haar-coarea estimates prove the genuine second responses on coarse sides at least nine. The relevant real C10 norm and the physical normalization are the same throughout."
+          ],
+          "excluded_claims": [
+            "Physical infrared running, irrelevant contraction, or identification of the measured finite coefficients with an infinite-volume renormalized continuum coupling."
+          ],
+          "next_action": "Use the measured first-step coefficients and norm in the physical running and next-input estimates."
         },
         "wilson_majorana": {
           "status": "complete",
@@ -12177,6 +12499,36 @@
           "source": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/verification_manifest.json",
           "sections": "full note or exact declared finite scope",
           "scope": "Separately reviewed bounded or explicitly conditional Wilson joining evidence; no new completion credit. Actual physical scalar compensation and scale-compatible later-family joining remain open."
+        },
+        {
+          "source": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/extraction/native_full_real_extraction.md",
+          "sections": "Full note, independent review, or finite certificate.",
+          "scope": "All relevant and marginal representatives on the actual first native output, the complete after-integration remainder, derivative and finite-volume prescriptions."
+        },
+        {
+          "source": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/extraction/native_full_real_extraction_independent_review.md",
+          "sections": "Full note, independent review, or finite certificate.",
+          "scope": "All relevant and marginal representatives on the actual first native output, the complete after-integration remainder, derivative and finite-volume prescriptions."
+        },
+        {
+          "source": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/extraction/true_origin_curvature_response.md",
+          "sections": "Full note, independent review, or finite certificate.",
+          "scope": "All relevant and marginal representatives on the actual first native output, the complete after-integration remainder, derivative and finite-volume prescriptions."
+        },
+        {
+          "source": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/extraction/true_origin_curvature_response_review.md",
+          "sections": "Full note, independent review, or finite certificate.",
+          "scope": "All relevant and marginal representatives on the actual first native output, the complete after-integration remainder, derivative and finite-volume prescriptions."
+        },
+        {
+          "source": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/extraction/native_first_extraction_scoring_review.md",
+          "sections": "Full note, independent review, or finite certificate.",
+          "scope": "All relevant and marginal representatives on the actual first native output, the complete after-integration remainder, derivative and finite-volume prescriptions."
+        },
+        {
+          "source": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/native/extraction/verify_first_native_channels.py",
+          "sections": "Full note, independent review, or finite certificate.",
+          "scope": "All relevant and marginal representatives on the actual first native output, the complete after-integration remainder, derivative and finite-volume prescriptions."
         }
       ],
       "dependencies": [
@@ -12186,8 +12538,8 @@
         "C11"
       ],
       "input_notes": [],
-      "current_gap": "Wilson C13 is complete for the actual full first-step output on its explicit intrinsic coarse analytic domain. Native routes require their own complete after-gauge-integration extraction.",
-      "next_action": "Apply the Wilson coefficient and remainder bounds in the separate later-input and trajectory theorems; prove native extraction under its own measure.",
+      "current_gap": "First-step operator extraction and the complete bounded remainders are established at the route-specific scopes. Physical running and all-depth stability remain open.",
+      "next_action": "Propagate the extracted coefficients on the actual interacting physical trajectory.",
       "scope_note": "",
       "difficulty": "major nonperturbative analytic bottleneck"
     },
@@ -12498,6 +12850,26 @@
           "source": "84fc2f0b40648966ce56fcf260b1e1fb49d8c312:n1/research/october_ym_majorana_20261124/wilson/mass_root/physical_measure_comparison_review.md",
           "sections": "Entire note at the stated scope",
           "scope": "Exact leading variation distance between the pure and signed gauge marginals at fixed cutoff."
+        },
+        {
+          "source": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/wilson/signed_window/adjoint_curvature_small_ball.md",
+          "sections": "Full note, independent review, or finite certificate.",
+          "scope": "Original signed normalization of all source comasses on small-curvature configurations and quantitative center-flux bounds; the unrestricted critical infrared sector is open."
+        },
+        {
+          "source": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/wilson/signed_window/adjoint_curvature_small_ball_review.md",
+          "sections": "Full note, independent review, or finite certificate.",
+          "scope": "Original signed normalization of all source comasses on small-curvature configurations and quantitative center-flux bounds; the unrestricted critical infrared sector is open."
+        },
+        {
+          "source": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/wilson/signed_window/all_center_flux_area.md",
+          "sections": "Full note, independent review, or finite certificate.",
+          "scope": "Original signed normalization of all source comasses on small-curvature configurations and quantitative center-flux bounds; the unrestricted critical infrared sector is open."
+        },
+        {
+          "source": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/wilson/signed_window/signed_maximum_plaquette_chord.md",
+          "sections": "Full note, independent review, or finite certificate.",
+          "scope": "Original signed normalization of all source comasses on small-curvature configurations and quantitative center-flux bounds; the unrestricted critical infrared sector is open."
         }
       ],
       "dependencies": [
@@ -16896,5 +17268,5 @@
       ]
     }
   ],
-  "review_scope": "Scope review of pinned repository arguments and their hypotheses, with separate independent reviews of every new closing packet. The stage-30 review corrected common complex-chart source constants, canonical/oriented Berezin normalization, thermal coordinate-group assumptions, and the distinction between generic skew kernels and the actual bare-zero Wilson kernel. Exact finite checks verify only their executed identities. External analytic inputs are explicit and were not all re-proved. No external human refereeing or formal proof certification is claimed. The stage-35 review accepts only the nonnegative-bare-mass Wilson E03 and E05 packets. It separately checks the first-step cluster scope, actual free fermion locality, full source saturation and the two probe obstructions. The recorded thin-edge obstruction is strengthened to all closed Wilson currents; it prevents an unsupported all-step C11 inference. Exact finite programs are replayed only for their declared algebraic claims. The follow-up separately accepts Wilson B10 structural compatibility and the complete curved-background C11 component. Reviews check full normalization, all winding paths and finite volumes, connected support after nonlinear mean substitution, the complete Gaussian determinant, coefficientwise Majorana Gram bounds, source radii and the exact product-measure cluster application. At that stage, C07/C12/C14 remained partial and C15-C18 remained open at their existing scope. Intermediate flat-chart and 33-point audits are preserved as historical inputs and superseded only by the explicitly reviewed curved theorem. The stage40 continuation has separately attributed AI reviews of compact coercivity, positive cuts, complete quartic/source identities, an independently different rational calculation of all 495 coefficients, forest transformation, complete GOOD extraction and positive-reference/global-chart scope. A finite-torus path-symmetry issue and the full coarse-coefficient support in the chart counterexample were corrected during review. The stage40 bounded results remained partial under the unchanged acceptance criteria. The PR 36 complete quartic and final scope reviews support the existing C07 point, now published mechanically. The locality continuation has separate AI reviews of the full compact curvature reference and inverse atoms, complete source compensation, real local support, analytic soft-weight tails, mark-independent weighted product contraction and conditional 68-channel extraction. Full analytic compact joining and later-depth compensated physical membership remain open; C12/C13 receive zero additional credit. The independently reviewed PR35 connected compact C07 proof is retained alongside the canonical PR36 and locality packets. Its integration preserves the native-original C09 assessment and the finite-torus reflection obstruction from canonical commit3a1ef24ce9aa14136449c3935b159c9be1332f9c. No duplicate C07 point is assigned. The C13 continuation has two independent actual coarse-analytic assembly reviews, a full-output extraction review, a separate cover-template review, a direct Ward/large-gauge review and a frozen-clause audit. The old atomwise-invariant extraction is explicitly conditional and is not the physical closure. Two different exact programs check the finite gauge test matrix, including its fourth-order orientation-odd response; those calculations do not certify the analytic theorem. Only C13 gains two Wilson points, at its explicit complete first-step scope. C12 scale work and C15/C16 remain separate and uncredited. The final C12 continuation has two complete-component assembly reviews, two independent exact-history reviews, separately reviewed scalar/Majorana/forest inputs and a frozen-clause scope audit. The same actual input class is nonempty at every depth and includes the exact stabilizing correction. Its local complement and explicit scale sums use the existing C11 norm, while the true global tagged history uses C10 without substituting a local chart bound. The concurrent fixed-relative-coordinate kernel pole is preserved and checked against the guarded construction. Only C12 gains two Wilson points, reaching40 with all criteria unchanged. C14 critical physical-source normalization, C15 actual next-input closure and C16 physical tuning remain separate. Concurrent PR65, merged into canonical8b2f2e4e158e95b70745e02cf91e2926d3805a96, contributes its complete25-file compact-map/source-joining packet and immutable evidence unchanged. Its prior partial C12/C13 assessment remains in the historical update records; the independently reviewed PR35 closure is the current status. Its original review record follows: The compact-joining continuation has separately attributed AI reviews of the normalized changing compact reference, actual cross-cell obstruction, complete strong-source forest and rooted sum, corrected positive-reference moments and scalar budget, exact radial/shear and finite-depth compact changes, full Haar Jacobians, and the Cayley pole. The integration review corrected a summary prefactor omission while retaining the complete reference multiplier. The core forest overlap with PR52 is explicitly attributed. All source degrees and finite check scopes remain explicit. The physical mixed joining and later-family hypotheses remain open; all completion statuses and scores are unchanged. The Wilson route now has a partial B08 result from an interacting, gauge-invariant finite-volume mass condition. Independent calculations establish its signed shift on the three-site thermal torus and certify the separate on-shell one-loop normalization. C14 has signed physical-resolution and complex joint-source bounds in a restricted mass interval. C15 has a variational reference, a genuine integrated resonance, and a fixed-volume partial transform. No completion status or route total changes. The coherent scores are 25, 26, and 40 on the unchanged 100-point map. The separated two-current Wilson mass has a simple interacting finite-volume zero and a computed bare displacement under refinement at sufficiently weak coupling. The original physical hierarchy on that simultaneous sequence has free limits on smooth gluino tests and contractible Wilson loops. At physical logarithmic running the multiplicity of small singular pairs has a signed-normalized tail bound. B08 and C14 remain partial under their original criteria. The route totals remain 25, 26 and 40. The original based-plaquette action now has its complete S4 current-breaking classification, including the cubic gluino and the four residual dimension-nine-halves classes after Bianchi, Euler and product rules. Its separate tetrahedral scope review closes native-original E01 only. The route totals are 26 native original, 26 native four-corner and 40 Wilson–Majorana. PR #26 supplied the native-original E01 proof before the independent PR #53 calculation. Both proof sets are now pinned to the same point. The Wilson axial response at logarithmic gauge coupling reaches the published mass coefficient on shrinking separations. Positive-root decoupling and the negative-source window delimit its scope. No additional route points are assigned. Two independent AI scope reviews accept the complete first-block native quartic on each original admissible fine fiber over the stated small real coarse chart. Native original and four-corner each gain C07. The route totals are 27, 27 and 40. The strongest single route and cross-route coverage are both 40/100. The reviewed native all-degree small-field component satisfies C11 independently on both actions. The later operator uses the native site block, with common constants on its admitted input class. Intrinsic-curvature C07 extensions, the Wilson stiffness comparison, and bounded singlets at physical time separation add no separate points. Both native routes reach 29/100. Wilson remains at 40/100."
+  "review_scope": "Scope review of pinned repository arguments and their hypotheses, with separate independent reviews of every new closing packet. The stage-30 review corrected common complex-chart source constants, canonical/oriented Berezin normalization, thermal coordinate-group assumptions, and the distinction between generic skew kernels and the actual bare-zero Wilson kernel. Exact finite checks verify only their executed identities. External analytic inputs are explicit and were not all re-proved. No external human refereeing or formal proof certification is claimed. The stage-35 review accepts only the nonnegative-bare-mass Wilson E03 and E05 packets. It separately checks the first-step cluster scope, actual free fermion locality, full source saturation and the two probe obstructions. The recorded thin-edge obstruction is strengthened to all closed Wilson currents; it prevents an unsupported all-step C11 inference. Exact finite programs are replayed only for their declared algebraic claims. The follow-up separately accepts Wilson B10 structural compatibility and the complete curved-background C11 component. Reviews check full normalization, all winding paths and finite volumes, connected support after nonlinear mean substitution, the complete Gaussian determinant, coefficientwise Majorana Gram bounds, source radii and the exact product-measure cluster application. At that stage, C07/C12/C14 remained partial and C15-C18 remained open at their existing scope. Intermediate flat-chart and 33-point audits are preserved as historical inputs and superseded only by the explicitly reviewed curved theorem. The stage40 continuation has separately attributed AI reviews of compact coercivity, positive cuts, complete quartic/source identities, an independently different rational calculation of all 495 coefficients, forest transformation, complete GOOD extraction and positive-reference/global-chart scope. A finite-torus path-symmetry issue and the full coarse-coefficient support in the chart counterexample were corrected during review. The stage40 bounded results remained partial under the unchanged acceptance criteria. The PR 36 complete quartic and final scope reviews support the existing C07 point, now published mechanically. The locality continuation has separate AI reviews of the full compact curvature reference and inverse atoms, complete source compensation, real local support, analytic soft-weight tails, mark-independent weighted product contraction and conditional 68-channel extraction. Full analytic compact joining and later-depth compensated physical membership remain open; C12/C13 receive zero additional credit. The independently reviewed PR35 connected compact C07 proof is retained alongside the canonical PR36 and locality packets. Its integration preserves the native-original C09 assessment and the finite-torus reflection obstruction from canonical commit3a1ef24ce9aa14136449c3935b159c9be1332f9c. No duplicate C07 point is assigned. The C13 continuation has two independent actual coarse-analytic assembly reviews, a full-output extraction review, a separate cover-template review, a direct Ward/large-gauge review and a frozen-clause audit. The old atomwise-invariant extraction is explicitly conditional and is not the physical closure. Two different exact programs check the finite gauge test matrix, including its fourth-order orientation-odd response; those calculations do not certify the analytic theorem. Only C13 gains two Wilson points, at its explicit complete first-step scope. C12 scale work and C15/C16 remain separate and uncredited. The final C12 continuation has two complete-component assembly reviews, two independent exact-history reviews, separately reviewed scalar/Majorana/forest inputs and a frozen-clause scope audit. The same actual input class is nonempty at every depth and includes the exact stabilizing correction. Its local complement and explicit scale sums use the existing C11 norm, while the true global tagged history uses C10 without substituting a local chart bound. The concurrent fixed-relative-coordinate kernel pole is preserved and checked against the guarded construction. Only C12 gains two Wilson points, reaching40 with all criteria unchanged. C14 critical physical-source normalization, C15 actual next-input closure and C16 physical tuning remain separate. Concurrent PR65, merged into canonical8b2f2e4e158e95b70745e02cf91e2926d3805a96, contributes its complete25-file compact-map/source-joining packet and immutable evidence unchanged. Its prior partial C12/C13 assessment remains in the historical update records; the independently reviewed PR35 closure is the current status. Its original review record follows: The compact-joining continuation has separately attributed AI reviews of the normalized changing compact reference, actual cross-cell obstruction, complete strong-source forest and rooted sum, corrected positive-reference moments and scalar budget, exact radial/shear and finite-depth compact changes, full Haar Jacobians, and the Cayley pole. The integration review corrected a summary prefactor omission while retaining the complete reference multiplier. The core forest overlap with PR52 is explicitly attributed. All source degrees and finite check scopes remain explicit. The physical mixed joining and later-family hypotheses remain open; all completion statuses and scores are unchanged. The Wilson route now has a partial B08 result from an interacting, gauge-invariant finite-volume mass condition. Independent calculations establish its signed shift on the three-site thermal torus and certify the separate on-shell one-loop normalization. C14 has signed physical-resolution and complex joint-source bounds in a restricted mass interval. C15 has a variational reference, a genuine integrated resonance, and a fixed-volume partial transform. No completion status or route total changes. The coherent scores are 25, 26, and 40 on the unchanged 100-point map. The separated two-current Wilson mass has a simple interacting finite-volume zero and a computed bare displacement under refinement at sufficiently weak coupling. The original physical hierarchy on that simultaneous sequence has free limits on smooth gluino tests and contractible Wilson loops. At physical logarithmic running the multiplicity of small singular pairs has a signed-normalized tail bound. B08 and C14 remain partial under their original criteria. The route totals remain 25, 26 and 40. The original based-plaquette action now has its complete S4 current-breaking classification, including the cubic gluino and the four residual dimension-nine-halves classes after Bianchi, Euler and product rules. Its separate tetrahedral scope review closes native-original E01 only. The route totals are 26 native original, 26 native four-corner and 40 Wilson–Majorana. PR #26 supplied the native-original E01 proof before the independent PR #53 calculation. Both proof sets are now pinned to the same point. The Wilson axial response at logarithmic gauge coupling reaches the published mass coefficient on shrinking separations. Positive-root decoupling and the negative-source window delimit its scope. No additional route points are assigned. Two independent AI scope reviews accept the complete first-block native quartic on each original admissible fine fiber over the stated small real coarse chart. Native original and four-corner each gain C07. The route totals are 27, 27 and 40. The strongest single route and cross-route coverage are both 40/100. The reviewed native all-degree small-field component satisfies C11 independently on both actions. The later operator uses the native site block, with common constants on its admitted input class. Intrinsic-curvature C07 extensions, the Wilson stiffness comparison, and bounded singlets at physical time separation add no separate points. Both native routes reach 29/100. Wilson remains at 40/100. Native C12 and C13 are complete on both actions in their stated real joint norms. Sharp-face coarea gives genuine second curvature responses on sufficiently large cubic tori. The native totals rise by four each to 33/100. Wilson retains 40/100. Small-curvature Wilson variation and flux theorems cost no separate point."
 }
