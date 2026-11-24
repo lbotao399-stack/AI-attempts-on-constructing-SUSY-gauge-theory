@@ -40,3 +40,5 @@ The exact Haar denominator is $Z(t a(z))$, where $Z(y)=\sum_{n\ge0}(y^2/4)^n/(n!
 ## Subsequent canonical assessment
 
 The preceding review tested the bare first-block endpoint against the scientific ledger at `ba08d49` and its explicit first-step scope precedent. The [subsequent canonical C13 assessment](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8b2f2e4/n1/milestones/catalog.md#c13) also requires running coefficients and the complete remainder in a scale-compatible norm for the actual later interacting family. The first-step theorem establishes the first-block portion of that condition. The later family remains open. Under this assessment Wilson C13 is partial and earns zero of two points.
+
+The [superseding 40-point scientific assessment](../../../milestones/connected40_upstream_review.md) credits Wilson C12 and C13 on the combined evidence.
