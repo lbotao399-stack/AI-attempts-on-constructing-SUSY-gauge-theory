@@ -1,0 +1,405 @@
+{
+  "schema_version": 1,
+  "tasks": [
+    {
+      "id": "replay-baseline",
+      "title": "新人复现 / Reproduce a pinned certificate",
+      "milestone": null,
+      "route": "coordination",
+      "priority": 1,
+      "entry_level": true,
+      "summary": "Can a newcomer reproduce the exact finite non-Abelian filling certificate at its pinned source revision and explain precisely what it checks?",
+      "prerequisites": [
+        "Read COORDINATION.md and AGENTS.md on current main; claim the linked Issue before overlapping work.",
+        "Use an isolated Python environment with requirements from the pinned research revision.",
+        "The input files are on PR #8; their scientific scope is read from the linked proof notes."
+      ],
+      "deliverables": [
+        "Run python -I -B n1/research/stage35_20261124/quartic/verify_nonabelian_fillings.py at proof pin; record full command, Python/dependency versions, stdout/stderr, exit code and file SHA-256.",
+        "Write a one-page scope receipt linking the 240 edge identities and weighted incidence 192 to the proof note; identify the analytic covariance/complement gaps the program does not check."
+      ],
+      "acceptance": [
+        "A second person can execute the recorded command on the same commit and compare the recorded output; failures are preserved with minimal reproduction.",
+        "Receipt distinguishes executed finite identities from written analytic consequences and is independently reviewed."
+      ],
+      "excluded_claims": [
+        "No C07/C11/C12 closure and no scientific score increase from replay alone."
+      ],
+      "depends_on": [],
+      "source_commit": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a",
+      "sources": [
+        {
+          "path": "n1/research/stage35_20261124/quartic/verify_nonabelian_fillings.py",
+          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
+        },
+        {
+          "path": "n1/research/stage35_20261124/quartic/local_positive_energy.md",
+          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
+        },
+        {
+          "path": "n1/research/stage35_20261124/quartic/work_packet.md",
+          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
+        }
+      ],
+      "file_scope": [
+        "n1/research/team_20261124/reproduce/"
+      ],
+      "issue_number": 9
+    },
+    {
+      "id": "audit-baseline",
+      "title": "基线核对 / Audit main and research PRs",
+      "milestone": null,
+      "route": "coordination",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Which pinned facts belong to main, which to open PRs, and which current main results postdate the score assessment?",
+      "prerequisites": [
+        "Read COORDINATION.md and AGENTS.md on current main; claim the linked Issue before overlapping work.",
+        "Use repository and PR metadata; compare exact commits rather than changing branch names."
+      ],
+      "deliverables": [
+        "Refresh the inventory of PR #1–#8 head/base revisions, merge states and exact evidence directories; preserve PR #3 → #2 and PR #7 → #6 stacking. The initial inventory is already in the coordination hub.",
+        "Compare assessed main56d3c3d with inspected main3287c5d and prepare a route-specific scope delta. State that the published21 main-only score is historical until reassessed.",
+        "Compare the Wilson B08/E07 route entries with the Wilson-specific next-work queue and actual Ward files; document any stale or route-inappropriate wording and propose narrowly scoped corrections without changing criteria or scores."
+      ],
+      "acceptance": [
+        "Every baseline and dependency is backed by a commit/PR URL; no branch head is represented as immutable.",
+        "No bulk merge or cross-route credit transfer; proposed integration order separates governance from scientific proof and preserves new main contributions."
+      ],
+      "excluded_claims": [
+        "No automatic proof acceptance, no retally of scores without criterion-level review."
+      ],
+      "depends_on": [],
+      "source_commit": "3287c5d9ddcb8c2b53ce05b93586fa6d3d6a69bb",
+      "sources": [
+        {
+          "path": "n1/milestones/README.md",
+          "ref": "a25ea6491ecb34f4d2ba52b31e75d47cc308b63a"
+        },
+        {
+          "path": "n1/milestones/ledger.json",
+          "ref": "a25ea6491ecb34f4d2ba52b31e75d47cc308b63a"
+        },
+        {
+          "path": "README.md",
+          "ref": "3287c5d9ddcb8c2b53ce05b93586fa6d3d6a69bb"
+        }
+      ],
+      "file_scope": [
+        "coordination/reviews/"
+      ],
+      "issue_number": 10
+    },
+    {
+      "id": "C07-wilson",
+      "title": "C07：完整 quartic covariance 的 pair-separation audit",
+      "milestone": "C07",
+      "route": "wilson_majorana",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Where exactly does the existing full compact-law bound lose the coarse volume when summing the second response pair?",
+      "prerequisites": [
+        "Read COORDINATION.md and AGENTS.md on current main; claim the linked Issue before overlapping work.",
+        "Read the pinned milestone workflow and obstruction register; keep the Wilson measure, physical sources and mass interval explicit.",
+        "PR #8 inputs are not all present on main. Fetch the declared research base or read pinned sources in a separate worktree."
+      ],
+      "deliverables": [
+        "Expand the complete three-pairing covariance with all spin/color/position entries using the existing quartic-reduction conventions.",
+        "Derive the rooted sum produced by the current within-pair estimate and identify the missing separation factor; formulate one precise full-law inequality in the existing rooted norm.",
+        "Evaluate one proposed mixing mechanism against exceptional coarse backgrounds and the recorded central-coarse Hessian obstruction; deliver a conditional lemma with explicit unproved input, a proved restricted result, or a counterexample."
+      ],
+      "acceptance": [
+        "The conditional lifted law and the source-free physical coarse Pfaffian reweighting are kept distinct.",
+        "The full response-pair sum is displayed with all volume dependence; a restricted chart is explicitly labeled.",
+        "Reviewer verifies no omitted pairing or source component and checks every use of background uniformity."
+      ],
+      "excluded_claims": [
+        "This bounded audit closes neither C07 nor C12 unless a later full-law, volume-uniform theorem meets the original acceptance."
+      ],
+      "depends_on": [],
+      "source_commit": "a25ea6491ecb34f4d2ba52b31e75d47cc308b63a",
+      "sources": [
+        {
+          "path": "n1/research/stage35_20261124/quartic/quartic_reduction.md",
+          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
+        },
+        {
+          "path": "n1/research/stage35_20261124/quartic/central_coarse_hessian_obstruction.md",
+          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
+        },
+        {
+          "path": "n1/research/stage35_20261124/quartic/compact_mixing_theorem_audit.md",
+          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
+        },
+        {
+          "path": "n1/research/stage35_20261124/quartic/work_packet.md",
+          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
+        }
+      ],
+      "file_scope": [
+        "n1/research/team_20261124/c07/"
+      ],
+      "issue_number": 11
+    },
+    {
+      "id": "C11-wilson",
+      "title": "C11：重复 gauge reference 与 thin-path obstruction",
+      "milestone": "C11",
+      "route": "wilson_majorana",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Can one explicit proposed averaging or joint normalization mechanism handle the actual thin-path gauge covariance loss while preserving the declared physical source interface?",
+      "prerequisites": [
+        "Read COORDINATION.md and AGENTS.md on current main; claim the linked Issue before overlapping work.",
+        "Read the pinned milestone workflow and obstruction register; keep the Wilson measure, physical sources and mass interval explicit.",
+        "PR #8 inputs are not all present on main. Fetch the declared research base or read pinned sources in a separate worktree."
+      ],
+      "deliverables": [
+        "Reproduce the existing exact quadratic-reference derivation and finite check; retain the closed-current scope.",
+        "Write the actual first and second block covariance/source maps in the existing conventions, identify what changes after the first Wilson step, and track every factor.",
+        "Analyze one candidate mechanism and report a verified bound or explicit failure; list the still-needed nonlinear/background/determinant/source analytic bounds."
+      ],
+      "acceptance": [
+        "All aliases and source/contact recursions are retained; the next gauge reference is computed, not reset to the first Wilson Hessian.",
+        "If changing the block, classify it as a proposed interface change requiring an equivalence proof or map revision, not a completed current-route estimate.",
+        "Constants and their dependence on lattice volume and blocking depth are stated separately."
+      ],
+      "excluded_claims": [
+        "No C11 closure from a first-step result, free fermion locality, or a quadratic-only bound."
+      ],
+      "depends_on": [],
+      "source_commit": "a25ea6491ecb34f4d2ba52b31e75d47cc308b63a",
+      "sources": [
+        {
+          "path": "n1/research/stage35_20261124/gauge/thin_path_scale_obstruction.md",
+          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
+        },
+        {
+          "path": "n1/research/stage35_20261124/gauge/verify_thin_path_scale_obstruction.py",
+          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
+        },
+        {
+          "path": "n1/research/stage35_20261124/gauge/connected_integration/good_fiber_reduction.md",
+          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
+        },
+        {
+          "path": "n1/research/stage35_20261124/gauge/connected_integration/cluster_application.md",
+          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
+        },
+        {
+          "path": "n1/research/stage35_20261124/sources/free_blocked_fermion_family.md",
+          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
+        }
+      ],
+      "file_scope": [
+        "n1/research/team_20261124/c11/"
+      ],
+      "issue_number": 12
+    },
+    {
+      "id": "C12-wilson",
+      "title": "C12：局域 complement normalization identity",
+      "milestone": "C12",
+      "route": "wilson_majorana",
+      "priority": 2,
+      "entry_level": false,
+      "summary": "Can exterior partition factors be canceled for one explicitly specified compact bad-field support while retaining the complete fermion/source polynomial?",
+      "prerequisites": [
+        "Read COORDINATION.md and AGENTS.md on current main; claim the linked Issue before overlapping work.",
+        "Read the pinned milestone workflow and obstruction register; keep the Wilson measure, physical sources and mass interval explicit.",
+        "PR #8 inputs are not all present on main. Fetch the declared research base or read pinned sources in a separate worktree."
+      ],
+      "deliverables": [
+        "Use the existing finite-range nonnegative energy decomposition and local fine-Pfaffian/source comparisons to write a relative partition identity for a fixed connected support.",
+        "Track all outside-support normalization factors, original source tags, all retained Grassmann degrees and coarse-background dependence.",
+        "Prove the identity and the strongest local bound supported by those inputs, or identify the exact uncanceled term that prevents a volume-uniform activity estimate."
+      ],
+      "acceptance": [
+        "The identity uses the full compact fiber; any identity-coarse-background restriction is explicit.",
+        "The bound separates local support-size cost from exterior-volume cost and states which spatial/scale sums remain uncontrolled.",
+        "Review tests rough/topological configurations and rules out replacing source-weighted control by a mean-action estimate."
+      ],
+      "excluded_claims": [
+        "A one-support result does not close C12; all-background source activities and summable scale accumulation remain required."
+      ],
+      "depends_on": [],
+      "source_commit": "a25ea6491ecb34f4d2ba52b31e75d47cc308b63a",
+      "sources": [
+        {
+          "path": "n1/research/stage35_20261124/quartic/local_positive_energy.md",
+          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
+        },
+        {
+          "path": "n1/research/stage35_20261124/quartic/local_fermion_comparison.md",
+          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
+        },
+        {
+          "path": "n1/research/stage35_20261124/gauge/work_packet.md",
+          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
+        }
+      ],
+      "file_scope": [
+        "n1/research/team_20261124/c12/"
+      ],
+      "issue_number": 13
+    },
+    {
+      "id": "C14-wilson",
+      "title": "C14：hierarchical source 与 mass-domain audit",
+      "milestone": "C14",
+      "route": "wilson_majorana",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Which exact gauge-weighted or nonlocal estimate could replace the disproved pointwise time-local majorant for the actual hierarchical rows?",
+      "prerequisites": [
+        "Read COORDINATION.md and AGENTS.md on current main; claim the linked Issue before overlapping work.",
+        "Read the pinned milestone workflow and obstruction register; keep the Wilson measure, physical sources and mass interval explicit.",
+        "PR #8 inputs are not all present on main. Fetch the declared research base or read pinned sources in a separate worktree."
+      ],
+      "deliverables": [
+        "Compare the direct-forest source map and actual repeatedly blocked source map without dropping any row, phase color, spinor or saturation coefficient.",
+        "Replay the hierarchical obstruction certificate and retain its arbitrary-depth analytic scope separately.",
+        "Select one candidate gauge-weighted or nonlocal normalization and identify its precise needed expectation/partition ratio; test the candidate on the recorded worst-case fields and negative-mass counterexample."
+      ],
+      "acceptance": [
+        "The result states the exact signed or nonnegative bare-mass interval and does not assume it contains the unknown interacting critical trajectory.",
+        "A gauge action cost at a configuration is never converted into a probability/neighborhood/Pfaffian estimate without a proof.",
+        "All source degrees and zero modes are preserved; reviewer checks direct-source vs hierarchical-source distinction."
+      ],
+      "excluded_claims": [
+        "No C14 closure from the direct-forest theorem or the finite obstruction replay; no extension of real-probe domination to negative mass."
+      ],
+      "depends_on": [],
+      "source_commit": "a25ea6491ecb34f4d2ba52b31e75d47cc308b63a",
+      "sources": [
+        {
+          "path": "n1/research/stage35_20261124/sources/full_block_source_probe.md",
+          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
+        },
+        {
+          "path": "n1/research/stage35_20261124/sources/hierarchical_majorant_obstruction.md",
+          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
+        },
+        {
+          "path": "n1/research/stage35_20261124/sources/verify_hierarchical_majorant_obstruction.py",
+          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
+        },
+        {
+          "path": "n1/research/stage35_20261124/sources/verify_source_probe.py",
+          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
+        },
+        {
+          "path": "n1/research/stage35_20261124/sources/work_packet.md",
+          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
+        }
+      ],
+      "file_scope": [
+        "n1/research/team_20261124/c14/"
+      ],
+      "issue_number": 14
+    },
+    {
+      "id": "B08-wilson",
+      "title": "B08：interacting mass-renormalization condition",
+      "milestone": "B08",
+      "route": "wilson_majorana",
+      "priority": 2,
+      "entry_level": false,
+      "summary": "What explicit gauge-invariant condition can define zero soft gluino mass and be compared with the common domain of the existing source/transfer estimates?",
+      "prerequisites": [
+        "Read COORDINATION.md and AGENTS.md on current main; claim the linked Issue before overlapping work.",
+        "Read the pinned milestone workflow and obstruction register; keep the Wilson measure, physical sources and mass interval explicit.",
+        "PR #8 inputs are not all present on main. Fetch the declared research base or read pinned sources in a separate worktree."
+      ],
+      "deliverables": [
+        "Choose and state one condition in the repository's existing physical conventions, including source operators, finite-volume/time prescription and contact subtraction.",
+        "Derive its finite-regulator response from the actual source/Ward functional, retaining induced higher-fermion terms.",
+        "Prepare a hypothesis table for existence, nondegeneracy, tuning and preservation of the common mass/locality/source domain; distinguish proved inputs from missing theorems."
+      ],
+      "acceptance": [
+        "The condition uses interacting gauge-invariant observables, not only a free pole or bare mass zero.",
+        "The full |m|<=1/2592 transfer/block interval and the narrower 0<=m<=1/2592 current/probe scope are both tracked where used.",
+        "Reviewer checks the proposed response and confirms that an existence theorem has not been assumed in place of its proof."
+      ],
+      "excluded_claims": [
+        "Specifying a renormalization condition is a preparatory task; B08 remains open until the tuned trajectory existence and domain requirements are proved."
+      ],
+      "depends_on": [],
+      "source_commit": "a25ea6491ecb34f4d2ba52b31e75d47cc308b63a",
+      "sources": [
+        {
+          "path": "n1/research/stage30_20261124/wilson/scope_and_packets.md",
+          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
+        },
+        {
+          "path": "n1/research/stage30_20261124/wilson/axial_mass/thermal_mass_endpoint.md",
+          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
+        },
+        {
+          "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
+        },
+        {
+          "path": "n1/research/stage35_20261124/currents/work_packet.md",
+          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
+        }
+      ],
+      "file_scope": [
+        "n1/research/team_20261124/b08/"
+      ],
+      "issue_number": 15
+    },
+    {
+      "id": "E07-wilson",
+      "title": "E07：完整 Wilson current-defect inventory",
+      "milestone": "E07",
+      "route": "wilson_majorana",
+      "priority": 2,
+      "entry_level": false,
+      "summary": "Which exact source-weighted estimate is missing for each term of the actual Wilson current identity after the existing contact/high-energy subtractions?",
+      "prerequisites": [
+        "Read COORDINATION.md and AGENTS.md on current main; claim the linked Issue before overlapping work.",
+        "Read the pinned milestone workflow and obstruction register; keep the Wilson measure, physical sources and mass interval explicit.",
+        "PR #8 inputs are not all present on main. Fetch the declared research base or read pinned sources in a separate worktree."
+      ],
+      "deliverables": [
+        "Build a term-by-term table from the Wilson finite Ward identity: point-split cubic terms, differentiated source minors, mass insertion and thermal-boundary prescription.",
+        "Rescale each term with the existing normalization and connect it to the exact source norm/estimate it requires.",
+        "Identify the first uncontrolled complete term and supply one explicit next estimate or signed-cancellation target with inherited hypotheses."
+      ],
+      "acceptance": [
+        "All actual Wilson defects are included; native admissibility-collar language is not substituted for the Wilson functional.",
+        "Every rescaling and source derivative is shown; small local coefficients alone do not imply a small normalized sum.",
+        "Reviewer compares the table with current_and_ward.md and source_link_derivative.md and distinguishes E03/E05 subtraction from conservation."
+      ],
+      "excluded_claims": [
+        "No E07 completion or restored supercharge algebra from an exact finite identity or inventory alone."
+      ],
+      "depends_on": [],
+      "source_commit": "a25ea6491ecb34f4d2ba52b31e75d47cc308b63a",
+      "sources": [
+        {
+          "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
+        },
+        {
+          "path": "n1/research/stage30_20261124/wilson/ward/source_link_derivative.md",
+          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
+        },
+        {
+          "path": "n1/research/stage30_20261124/wilson/ward/thermal_channels.md",
+          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
+        },
+        {
+          "path": "n1/research/stage35_20261124/currents/local_high_energy_subtraction.md",
+          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
+        }
+      ],
+      "file_scope": [
+        "n1/research/team_20261124/e07/"
+      ],
+      "issue_number": 16
+    }
+  ]
+}

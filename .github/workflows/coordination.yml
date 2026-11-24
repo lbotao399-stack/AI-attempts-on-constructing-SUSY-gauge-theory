@@ -1,0 +1,39 @@
+name: Coordination consistency
+
+on:
+  pull_request:
+    paths:
+      - 'coordination/**'
+      - 'COORDINATION.md'
+      - 'AGENTS.md'
+      - 'CONTRIBUTING.md'
+      - '.github/**'
+  push:
+    branches: [main]
+    paths:
+      - 'coordination/**'
+      - 'COORDINATION.md'
+      - 'AGENTS.md'
+      - 'CONTRIBUTING.md'
+      - '.github/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: coordination-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check provenance, task registry and generated hub
+        run: python3 -I -B coordination/manage.py check
+      - name: Exercise rejected inconsistent inputs
+        run: python3 -I -B coordination/test_manage.py
