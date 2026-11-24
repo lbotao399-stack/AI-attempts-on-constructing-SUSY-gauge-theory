@@ -2,7 +2,7 @@
   "upstream_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
   "stage": "independent compilation of review modules with available submission dependencies",
   "toolchain": "leanprover/lean4:v4.32.0",
-  "completed": 19,
+  "completed": 22,
   "registered": 43,
   "modules": [
     {
@@ -200,6 +200,112 @@
       "source_sha256": "3ea7ffb5f7b386036ddb9bab7753d5bcc3e198853aee70b09f06be67891813dc",
       "exit": 0,
       "axiom_reports": {}
+    },
+    {
+      "name": "ClusterCore",
+      "source_sha256": "8ad237a735261da37012470880e91e713891eef682d703ed443a58c67f81d7ff",
+      "exit": 0,
+      "axiom_reports": {
+        "YMOSBridge.chamber_ground_projection": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMOSBridge.chamber_mixed_heat_limit": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMOSBridge.chamber_word_cluster": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMOSBridge.phase_word_cluster": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMOSBridge.phase_mixed_heat_limit": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "name": "ClusterCones",
+      "source_sha256": "4492d6f336246a82585b0d3538bea6284679ddb3822755a9c7cd6b2cdb677b9f",
+      "exit": 0,
+      "axiom_reports": {
+        "YMOSBridge.chamber_vacuum_transverse": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMOSBridge.chamber_transverse_cluster": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMOSBridge.chamber_word_placements": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMOSBridge.chamber_word_cone_cluster": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "name": "CompletenessAudit",
+      "source_sha256": "36c15bb8b5e360610afb3eb18dc5d597abc2bbe231a9b6588c23467840f6b3a9",
+      "exit": 0,
+      "axiom_reports": {
+        "YMReview.OperatorCompleteness.raw_register_exhaustive": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMReview.OperatorCompleteness.free_no_extra_nulls": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMReview.OperatorCompleteness.free_sector_exhaustive": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMReview.OperatorCompleteness.local_field_content": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMReview.OperatorCompleteness.phase_field_content": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMReview.OperatorCompleteness.registered_words_dense": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMReview.OperatorCompleteness.quotient_fields_not_lost": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YM.EveryPhase.recognizes": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
     }
   ]
 }
