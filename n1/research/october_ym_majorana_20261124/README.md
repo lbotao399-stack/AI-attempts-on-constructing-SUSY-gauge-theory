@@ -22,6 +22,18 @@ Here the brackets extract the stated hopping power from that Hessian and $I_6$ i
 | [Native mass probe](native/local_scalar_mass.md) · [AI review](native/review.md) | At each permitted finite cutoff the physical one-cell source has a unique zero at zero bare mass and a strictly positive lower slope bound independent of volume. The full local-action mass coefficient still requires a separate identification. |
 | [Connected compact collars](collar/separated_gaussian_collars.md) · [AI review](collar/review.md) | For the first-step real gauge Gaussian, arbitrary disjoint collars and measurable local factors admit an explicit connected tree estimate, including a probability power for each hard event. Nonlinear compact reweighting and scalar normalization still enter C12. |
 
+## Compact extraction at the first Wilson step
+
+On the fixed small-curvature rectangle and $|m|\le1/2592$, the [compact extraction](compact_whitening/extraction.md) bounds the actual integrated density in the joint source norm. The finite-range [classical center](compact_whitening/center.md) and [compact change of variables](compact_whitening/map.md) keep the full Haar domain fixed as the coarse field varies. The [compact stability](compact_whitening/stability.md), [good-field expansion](compact_whitening/good.md) and [joint budget](compact_whitening/budget.md) retain the physical scalar, all source contacts, and every higher fermion term. The separate [C13 scope review](compact_whitening/scope.md) accepts all three frozen clauses at this one-step scope. The spatial exponent and coarse/source radii depend on the coupling.
+
+The relative logarithm also admits connected [moving soft-chord insertions](wilson/soft_marked_compact_log.md) and [moving hard-chord estimates](wilson/moving_hard_chords.md) on their stated first-step domains. [Soft-mark review](wilson/soft_marked_review.md) · [Hard-chord review](wilson/moving_hard_review.md)
+
+## Two physical blocks and the massless endpoint
+
+At the second compact step the exact fine pin is $(Q_2Q_1)^\dagger Q_2Q_1/4$. The [comparison gap](wilson/depth_two/cross_scale_gap.md), [conditional Pfaffian tail](wilson/depth_two/physical_edge_tail.md) and [physical alignment](wilson/depth_two/physical_alignment.md) give a bound on the expected number of singular values below the good-history gap. Three leaf rotations yield a [fractional inverse moment](wilson/depth_two/three_leaf_inverse_moment.md). The [independent sphere estimate](wilson/depth_two/three_leaf_review.md) proves that every order strictly between zero and $1/8$ is bounded uniformly in volume, nonnegative mass and coupling on each fixed positive ray $t=\kappa\beta$. This statement integrates the final gauge links with zero final Majorana field and original sources. The [entropy estimate](wilson/depth_two/entropy_all_depths.md) controls the original fine plaquette energy at every finite blocking depth.
+
+The [complete history calculation](wilson/intrinsic/iterated_cycle_body.md) gives the exact repeated contact, an eight-zero-mode history at two steps and an intrinsic scalar estimate on a coarse cycle. On the native route the [one-site action](native/site/mixed_site_action.md) and [full deconvolution](native/deconvolution/deconvolved_density.md) identify the site mass coordinate and the two-site rank obstruction. The all-site soft mass remains open.
+
 ## Replays
 
 Run from this directory with Python 3.
@@ -35,4 +47,11 @@ python3 -I -B collar/verify_separated_gaussian_collars.py
 python3 -I -B collar/verify_gaussian_forest.py
 ```
 
-All six programs passed. The two moment programs agree on all 168 four-hop and 5,120 six-hop closed walks. The collar replays cover 1,360 marked controls and 759 tree-interpolation monomials. The frozen criteria award zero additional points for these finite-cutoff results.
+These six programs passed. The two moment programs agree on all 168 four-hop and 5,120 six-hop closed walks. The collar replays cover 1,360 marked controls and 759 tree-interpolation monomials. The finite checks cover only their stated identities. The compact extraction proof and its C13 review are linked above.
+
+
+To run every finite replay in this packet from its directory, use the project Python environment with NumPy and SymPy installed.
+
+```sh
+find . -name '*.py' -exec python3 -I -B {} \;
+```
