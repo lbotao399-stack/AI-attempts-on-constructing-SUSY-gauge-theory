@@ -2274,7 +2274,7 @@ Outside this credit: Completion from a finite exact coefficient catalog, a leadi
 |---|---|---:|---|
 | Native original | open | 0/2 | Not closed |
 | Native four-corner | open | 0/2 | Not closed |
-| Wilson–Majorana | partial | 0/2 | Not closed |
+| Wilson–Majorana | complete | 2/2 | Includes open pull-request evidence |
 
 **Full credit requires:**
 
@@ -2284,9 +2284,9 @@ Outside this credit: Completion from a finite exact coefficient catalog, a leadi
 
 **Dependencies:** [C07](#c07), [C09](#c09), [C10](#c10), [C11](#c11)
 
-**Current gap or scope boundary:** Supply the complete intrinsic analytic background-supported logarithm of the actual compact output, including all scalar/reference terms, and apply the proved 68-channel covariant extraction with the entire source and higher-degree remainder in that same joint norm.
+**Current gap or scope boundary:** Wilson C13 is complete at its first physical blocking step. Each native route still requires extraction and bounds for its own integrated joint action.
 
-**Next concrete action:** Supply the complete intrinsic analytic background-supported logarithm of the actual compact output, including all scalar/reference terms, and apply the proved 68-channel covariant extraction with the entire source and higher-degree remainder in that same joint norm.
+**Next concrete action:** For each native action, construct and bound its intrinsic compact-output logarithm and perform the extraction for its actual symmetries. For Wilson, subsequent input and scale control remain in C12, C14 and C15.
 
 **Difficulty:** major nonperturbative analytic bottleneck.
 
@@ -2302,9 +2302,25 @@ Remaining condition: The original and corner-averaged native actions have differ
 
 Next route action: Enumerate and extract the actual route’s relevant and marginal operators and its complete first four-gluino output; bound the extracted coefficients and the remaining interaction in one common norm.
 
-**Wilson–Majorana assessment.** The complete fixed-real-background logarithm and original-kernel coarse responses are retained. A new conditional theorem fixes all 68 conservative local channels allowed by the actual blocked symmetries, bounds their coefficients and the exact complete remainder, and avoids large filling-surface support loss. Exact ordered curvature verification retains all 171 monomials and 21 gauge channels. The local-center compact theorem is real measurable on a smaller domain, and the analytic soft-weight/product lemmas do not yet supply the complete analytic physical-output premise. Both C13 points remain unearned.
+**Wilson–Majorana assessment.** At the actual bare first step, a covariant finite-range classical center and compact diffeomorphism yield the intrinsic analytic connected logarithm after all fine gauge and Majorana integrations. The complete scalar, vacuum, six mass, forty derivative and twenty-one gauge coefficients and all remaining source and higher-degree interactions have volume-uniform bounds at each weak coupling.
 
-Outside this credit: Completion from a finite exact coefficient catalog, a leading Gaussian rooted bound, or a fixed-volume compact limit.; A marginal tail or a scalar/collar normalization bound alone supplies the complete connected compact source norm.; Small-chart input control or positive reference coercivity alone implies a bound on the actual global interacting output.; An interacting critical trajectory, continuum hierarchy or supercharge algebra.
+Hypothesis checks:
+
+- Positive fixed weak-coupling and small-curvature rectangle, arbitrary allowed coarse holonomies and compatible finite thermal volume, all compact fine links, and |m| <= 1/2592.
+- The complete Haar, scalar, Pfaffian, retained Gaussian and source normalizations are included. The spatial exponent and coarse and original source radii are positive at each running coupling. The retained radius is two.
+
+Outside this credit: Uniform positive lower bounds on the running analytic radii as the coupling tends to zero.; Unrestricted real coarse curvature, a next-step input or a scale-invariant induction.; Critical-mass source normalization, a continuum hierarchy or the supercharge algebra.
+
+Closure evidence:
+
+- [n1/research/stage40_locality_20261124/extraction/covariant_complete_extraction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/de7fb31bd0afb530be87b4a69d68fddb6c8c5e53/n1/research/stage40_locality_20261124/extraction/covariant_complete_extraction.md), sections full note (open pull request #45; proof note) — Explicit 68-channel prescription and coefficient estimates.
+- [n1/research/october_ym_majorana_20261124/compact_whitening/center.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7a7597f9f7b42e1408dcc6b2e7ff5b0e020fb48a/n1/research/october_ym_majorana_20261124/compact_whitening/center.md), sections Uniform force, true local supports and shifted group Hessian (open pull request #53; proof note) — First bare Wilson block on the stated fixed curvature rectangle.
+- [n1/research/october_ym_majorana_20261124/compact_whitening/map.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7a7597f9f7b42e1408dcc6b2e7ff5b0e020fb48a/n1/research/october_ym_majorana_20261124/compact_whitening/map.md), sections Global compact displacement, positive Haar Jacobian and connected trace expansion (open pull request #53; proof note) — First bare Wilson block on the stated fixed curvature rectangle.
+- [n1/research/october_ym_majorana_20261124/compact_whitening/good.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7a7597f9f7b42e1408dcc6b2e7ff5b0e020fb48a/n1/research/october_ym_majorana_20261124/compact_whitening/good.md), sections Taylor expansion with full force and residual Hessian (open pull request #53; proof note) — First bare Wilson block on the stated fixed curvature rectangle.
+- [n1/research/october_ym_majorana_20261124/compact_whitening/stability.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7a7597f9f7b42e1408dcc6b2e7ff5b0e020fb48a/n1/research/october_ym_majorana_20261124/compact_whitening/stability.md), sections Exact compact collar including rough fields and the full Pfaffian (open pull request #53; proof note) — First bare Wilson block on the stated fixed curvature rectangle.
+- [n1/research/october_ym_majorana_20261124/compact_whitening/budget.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7a7597f9f7b42e1408dcc6b2e7ff5b0e020fb48a/n1/research/october_ym_majorana_20261124/compact_whitening/budget.md), sections Complete joint and complementary-field budgets on the declared rectangle (open pull request #53; proof note) — First bare Wilson block on the stated fixed curvature rectangle.
+- [n1/research/october_ym_majorana_20261124/compact_whitening/extraction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7a7597f9f7b42e1408dcc6b2e7ff5b0e020fb48a/n1/research/october_ym_majorana_20261124/compact_whitening/extraction.md), sections Absolute density, intrinsic logarithm, all 68 channels and exact remainder (open pull request #53; proof note) — First bare Wilson block on the stated fixed curvature rectangle.
+- [n1/research/october_ym_majorana_20261124/compact_whitening/scope.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7a7597f9f7b42e1408dcc6b2e7ff5b0e020fb48a/n1/research/october_ym_majorana_20261124/compact_whitening/scope.md), sections Separately attributed AI review of each frozen C13 clause (open pull request #53; scope review) — First bare Wilson block on the stated fixed curvature rectangle.
 
 **Supporting or partial evidence:**
 
@@ -2325,6 +2341,13 @@ Outside this credit: Completion from a finite exact coefficient catalog, a leadi
 - [n1/research/stage40_locality_20261124/extraction/covariant_curvature_jet_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/de7fb31bd0afb530be87b4a69d68fddb6c8c5e53/n1/research/stage40_locality_20261124/extraction/covariant_curvature_jet_certificate.json), sections full note (open pull request #45; finite certificate) — New bounded or explicitly conditional Wilson evidence; zero additional milestone credit.
 - [n1/research/stage40_locality_20261124/review/background_and_extraction_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/de7fb31bd0afb530be87b4a69d68fddb6c8c5e53/n1/research/stage40_locality_20261124/review/background_and_extraction_scope_review.md), sections full note (open pull request #45; scope review) — New bounded or explicitly conditional Wilson evidence; zero additional milestone credit.
 - [n1/research/stage40_locality_20261124/extraction/strong_compensator_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/de7fb31bd0afb530be87b4a69d68fddb6c8c5e53/n1/research/stage40_locality_20261124/extraction/strong_compensator_review.md), sections full note (open pull request #45; scope review) — New bounded or explicitly conditional Wilson evidence; zero additional milestone credit.
+- [n1/research/october_ym_majorana_20261124/compact_whitening/center.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7a7597f9f7b42e1408dcc6b2e7ff5b0e020fb48a/n1/research/october_ym_majorana_20261124/compact_whitening/center.md), sections Uniform force, true local supports and shifted group Hessian (open pull request #53; proof note) — First bare Wilson block on the stated fixed curvature rectangle.
+- [n1/research/october_ym_majorana_20261124/compact_whitening/map.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7a7597f9f7b42e1408dcc6b2e7ff5b0e020fb48a/n1/research/october_ym_majorana_20261124/compact_whitening/map.md), sections Global compact displacement, positive Haar Jacobian and connected trace expansion (open pull request #53; proof note) — First bare Wilson block on the stated fixed curvature rectangle.
+- [n1/research/october_ym_majorana_20261124/compact_whitening/good.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7a7597f9f7b42e1408dcc6b2e7ff5b0e020fb48a/n1/research/october_ym_majorana_20261124/compact_whitening/good.md), sections Taylor expansion with full force and residual Hessian (open pull request #53; proof note) — First bare Wilson block on the stated fixed curvature rectangle.
+- [n1/research/october_ym_majorana_20261124/compact_whitening/stability.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7a7597f9f7b42e1408dcc6b2e7ff5b0e020fb48a/n1/research/october_ym_majorana_20261124/compact_whitening/stability.md), sections Exact compact collar including rough fields and the full Pfaffian (open pull request #53; proof note) — First bare Wilson block on the stated fixed curvature rectangle.
+- [n1/research/october_ym_majorana_20261124/compact_whitening/budget.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7a7597f9f7b42e1408dcc6b2e7ff5b0e020fb48a/n1/research/october_ym_majorana_20261124/compact_whitening/budget.md), sections Complete joint and complementary-field budgets on the declared rectangle (open pull request #53; proof note) — First bare Wilson block on the stated fixed curvature rectangle.
+- [n1/research/october_ym_majorana_20261124/compact_whitening/extraction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7a7597f9f7b42e1408dcc6b2e7ff5b0e020fb48a/n1/research/october_ym_majorana_20261124/compact_whitening/extraction.md), sections Absolute density, intrinsic logarithm, all 68 channels and exact remainder (open pull request #53; proof note) — First bare Wilson block on the stated fixed curvature rectangle.
+- [n1/research/october_ym_majorana_20261124/compact_whitening/scope.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7a7597f9f7b42e1408dcc6b2e7ff5b0e020fb48a/n1/research/october_ym_majorana_20261124/compact_whitening/scope.md), sections Separately attributed AI review of each frozen C13 clause (open pull request #53; scope review) — First bare Wilson block on the stated fixed curvature rectangle.
 
 ### C14
 
