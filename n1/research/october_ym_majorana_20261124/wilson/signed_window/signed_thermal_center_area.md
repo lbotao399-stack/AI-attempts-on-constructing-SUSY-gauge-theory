@@ -1,0 +1,22 @@
+# Temporal center-flux area suppression at negative running Wilson mass
+
+Human operator Li Botao. Independent AI calculation and scope review by OpenAI Codex, Wilson-route researcher. Use the original Wilson thermal law, the stiffness \(\beta=4/g^2\), and the complete degree-\(2k\) fine Majorana tensor. Let \(E_c\) be the [closed center-flux event](thermal_center_flux_area.md) with \(3/4<c<1\), all absolute fundamental normalized plaquette traces at least \(c\), and at least one nonzero temporal flux. Let \(d_0,L,\varepsilon=N^4 2^{-2L^4}\) be the explicit constants from [the negative mass sign estimate](sign.md). For \(m=-\delta\), \(0\le\delta\le d_0/2\), set \(h=d_0-\delta\). With periods at least \(2L\), \(\varepsilon<1/2\) and sufficiently large \(\beta\), one has
+$$
+ \frac{\int_{E_c}e^{-\beta E(U)}|P_{m,2k}(U;f_1,\ldots,f_{2k})|\,dH}
+      {Z_m}
+ \le \frac{16 h^{-k}\prod_{i\;\mathrm{source\ rows}}\sup\|f_i\|}
+          {(1-\varepsilon)(1-2\varepsilon)}
+      e^{-[2(4c-3)\beta-C]N^2}.                                      \tag{1}
+$$
+On \(\beta\) proportional to \(\log N\) the interval includes negative masses \(-b/\log N\) for a strictly positive range of constants \(b\); the permitted range is fixed by the actual \(d_0\) in the cited result. Normalized positive transitions on the gauge histories contract the variation after incorporating the displayed row sup norms.
+
+**Twist-uniform exceptional probabilities.** For any of the eight temporal twists multiply the relevant fundamental face traces in the Wilson action by their fixed signs and leave the adjoint Dirac operator untouched. The modified gauge measure is positive. Write \(F_k\) for the comass of the complete unnormalized fine degree-\(2k\) tensor, so \(F_0=|P_m|\). Under each modified positive gauge weight times \(F_k\), the [one-link and box proof](sign.md) gives probability at most \(\varepsilon\) for \(H_0\not>d_0I\). In fact the single-link conditional Wilson exponent with a twist is still a linear quaternion staple of norm at most \(6\beta\), since a negative staple is again a unit quaternion. The tensor restricted to a quaternion great circle has unchanged trigonometric degree at most 24. The same horizontal-circle interpolation and conditional cap estimate therefore apply with the identical \(D(\beta)\). The six private edges per tested star, the disjoint cubes and their box Laplacian proof depend only on the actual adjoint field and these conditional caps, so require no periodicity of the twist placement or positivity of a Majorana Pfaffian. The exceptional estimate applies separately for every \(k\), including zero, also at singular fields.
+
+On the good set the Hermitian part of \(D_W(m)\) is at least \(hI\); its vacuum Pfaffian is positive by increasing the bare mass. Its source comass is bounded by \(h^{-k}|P_m|\). If \(Z_{m,J}\) is the signed full vacuum with twist \(J\), positivity on the good set and its weight under the \(F_0\) law imply \(Z_{m,J}\ge(1-2\varepsilon)\int e^{-\beta E_J}|P_m|\,dH>0\). The separate exceptional bound under the \(F_k\) law implies
+$$
+ \int e^{-\beta E_J}F_k\,dH
+ \le \frac{h^{-k}}{(1-\varepsilon)(1-2\varepsilon)} Z_{m,J}.
+$$
+The actual positive transfer \(T_m\) exists on this mass interval. The seam involution gives \(Z_{m,J}/Z_m=\operatorname{Tr}(JT_m^N)/\operatorname{Tr}T_m^N\le1\), by its operator norm one. No absolute value of an integrand is moved inside this transfer identity.
+
+**Application at fixed adjoint field.** The comass \(F_k\) depends on the adjoint links alone and is exactly invariant under every fundamental link-center flip. Divide out the deterministic test-row bounds first. The [conditional area comparison](thermal_center_flux_area.md) applies directly to the resulting positive comass integrand. Its image has the same magnetic flux and trivial temporal flux after the appropriate electric twist; removing its nontrivial components is injective once the removed supports are recorded. For \(e\ge1\) electric and \(b\le3\) magnetic bits, their total area is at least \((e+b)N^2\) and the comparison exponent satisfies \(c(e+b)-b\ge4c-3\). Summing the eight complete twisted integrals, with the preceding positive-gauge \(F_k\) bound at each twist, proves (1). This also verifies that the odd magnetic fluxes do not demand a spatially twisted transfer and that signed source orientation at exceptional modes is retained under absolute comass domination.
