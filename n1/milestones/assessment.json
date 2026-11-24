@@ -101,8 +101,8 @@
     "wilson_majorana": {
       "blocked": 0,
       "complete": 36,
-      "open": 31,
-      "partial": 8
+      "open": 30,
+      "partial": 9
     }
   },
   "scope": "Proof-obligation accounting under this map; no probability, duration, or fraction of known proof length is inferred."
