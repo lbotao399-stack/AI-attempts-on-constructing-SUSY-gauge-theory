@@ -258,6 +258,17 @@
         "native_corners": 4,
         "wilson_majorana": 0
       }
+    },
+    {
+      "commit": "d3b1d5904f6fc83cd80e54dcac5319669036044b",
+      "previous_assessment": "6ed11229ac9de3c5542af1e6a68d23bb062493f0",
+      "previous_assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b",
+      "summary": "The reviewed native B08 proof fixes the soft mass in the complete interacting action and in a physical-frequency Ward test. Each native route gains one point and reaches 34/100. The Wilson route and strongest coherent score are 40/100. Cross-route coverage is 41/100.",
+      "route_point_deltas": {
+        "native_original": 1,
+        "native_corners": 1,
+        "wilson_majorana": 0
+      }
     }
   ],
   "evidence_branches": [
@@ -372,6 +383,12 @@
     {
       "pull_request": 53,
       "commit": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19",
+      "state_at_assessment": "open",
+      "branch": "work/27-october-ym-majorana"
+    },
+    {
+      "pull_request": 53,
+      "commit": "d3b1d5904f6fc83cd80e54dcac5319669036044b",
       "state_at_assessment": "open",
       "branch": "work/27-october-ym-majorana"
     }
@@ -6445,6 +6462,76 @@
       "pull_request": 53,
       "kind": "proof_note",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b37393a9773b26c22c5ee5a0da4b7c3021dfbd19/n1/research/october_ym_majorana_20261124/wilson/signed_window/signed_maximum_plaquette_chord.md"
+    },
+    {
+      "id": "d3b1d5904f6fc83cd80e54dcac5319669036044b:n1/research/october_ym_majorana_20261124/native/axial_mass/axial_spurion_and_full_local_mass.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/axial_mass/axial_spurion_and_full_local_mass.md",
+      "commit": "d3b1d5904f6fc83cd80e54dcac5319669036044b",
+      "blob_sha": "ea6c3abe34f71f18123623ba26b21002691ae5c8",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d3b1d5904f6fc83cd80e54dcac5319669036044b/n1/research/october_ym_majorana_20261124/native/axial_mass/axial_spurion_and_full_local_mass.md"
+    },
+    {
+      "id": "d3b1d5904f6fc83cd80e54dcac5319669036044b:n1/research/october_ym_majorana_20261124/native/axial_mass/axial_spurion_and_full_local_mass_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/axial_mass/axial_spurion_and_full_local_mass_review.md",
+      "commit": "d3b1d5904f6fc83cd80e54dcac5319669036044b",
+      "blob_sha": "2da6aa6f34b5d8a2e5a2825ff0183dda9af276b9",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d3b1d5904f6fc83cd80e54dcac5319669036044b/n1/research/october_ym_majorana_20261124/native/axial_mass/axial_spurion_and_full_local_mass_review.md"
+    },
+    {
+      "id": "d3b1d5904f6fc83cd80e54dcac5319669036044b:n1/research/october_ym_majorana_20261124/native/axial_mass/full_action_axial_mass.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/axial_mass/full_action_axial_mass.md",
+      "commit": "d3b1d5904f6fc83cd80e54dcac5319669036044b",
+      "blob_sha": "ce0d0e9b3fe84ceb9c16a0a3ec5e06bb8d225f19",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d3b1d5904f6fc83cd80e54dcac5319669036044b/n1/research/october_ym_majorana_20261124/native/axial_mass/full_action_axial_mass.md"
+    },
+    {
+      "id": "d3b1d5904f6fc83cd80e54dcac5319669036044b:n1/research/october_ym_majorana_20261124/native/axial_mass/full_action_axial_mass_independent_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/axial_mass/full_action_axial_mass_independent_review.md",
+      "commit": "d3b1d5904f6fc83cd80e54dcac5319669036044b",
+      "blob_sha": "0bd1f93da0a5994b178568b7ff279f04bd76263a",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d3b1d5904f6fc83cd80e54dcac5319669036044b/n1/research/october_ym_majorana_20261124/native/axial_mass/full_action_axial_mass_independent_review.md"
+    },
+    {
+      "id": "d3b1d5904f6fc83cd80e54dcac5319669036044b:n1/research/october_ym_majorana_20261124/native/axial_mass/full_action_axial_mass_scoring_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/axial_mass/full_action_axial_mass_scoring_review.md",
+      "commit": "d3b1d5904f6fc83cd80e54dcac5319669036044b",
+      "blob_sha": "884711dc60ce6649df02dd4e34a6dacc820f130b",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d3b1d5904f6fc83cd80e54dcac5319669036044b/n1/research/october_ym_majorana_20261124/native/axial_mass/full_action_axial_mass_scoring_review.md"
+    },
+    {
+      "id": "d3b1d5904f6fc83cd80e54dcac5319669036044b:n1/research/october_ym_majorana_20261124/native/axial_mass/local_counterterm_response.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/axial_mass/local_counterterm_response.md",
+      "commit": "d3b1d5904f6fc83cd80e54dcac5319669036044b",
+      "blob_sha": "93723549eccb3c59339ada19779d0560e2b09007",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d3b1d5904f6fc83cd80e54dcac5319669036044b/n1/research/october_ym_majorana_20261124/native/axial_mass/local_counterterm_response.md"
+    },
+    {
+      "id": "d3b1d5904f6fc83cd80e54dcac5319669036044b:n1/research/october_ym_majorana_20261124/native/axial_mass/verify_axial_transform.py",
+      "path": "n1/research/october_ym_majorana_20261124/native/axial_mass/verify_axial_transform.py",
+      "commit": "d3b1d5904f6fc83cd80e54dcac5319669036044b",
+      "blob_sha": "3b8ac71f1215a40fd648c1ec33853edda2c2a151",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d3b1d5904f6fc83cd80e54dcac5319669036044b/n1/research/october_ym_majorana_20261124/native/axial_mass/verify_axial_transform.py"
     }
   ],
   "milestones": [
@@ -8309,22 +8396,102 @@
       ],
       "routes": {
         "native_original": {
-          "status": "partial",
-          "closure_note": "The fine native massless measure and strong same-cutoff mass-removal bounds exist; the critical renormalized trajectory and its common local continuum identification remain unproved.",
-          "closure_evidence": [],
-          "hypothesis_checks": [],
-          "excluded_claims": [],
-          "remaining_condition": "The fine native massless measure and strong same-cutoff mass-removal bounds exist; the critical renormalized trajectory and its common local continuum identification remain unproved.",
-          "next_action": "Fix one nonperturbative soft-mass renormalization condition and derive its response under the actual joint blocking, retaining the four-gluino terms."
+          "status": "complete",
+          "closure_note": "The continuous massive axial identity matches the interacting local scalar, including its connected four-gluino contact, to the fine mass times the pseudoscalar insertion. A physical-frequency normalization of the latter in the original ensemble is nondegenerate relative to its own kinetic coefficient at every cutoff. The independent discrete axial subtraction is a local action coordinate at the first full output, with a nonzero derivative for a literal scalar counterterm. The bare trajectory m=0 fixes its exact zero at every depth.",
+          "closure_evidence": [
+            {
+              "source": "d3b1d5904f6fc83cd80e54dcac5319669036044b:n1/research/october_ym_majorana_20261124/native/axial_mass/axial_spurion_and_full_local_mass.md",
+              "sections": "Complete derivation, calibration, independent review or finite Gaussian certificate.",
+              "scope": "Soft mass of either original native gauge-integrated action and matching with the physical-frequency normalization."
+            },
+            {
+              "source": "d3b1d5904f6fc83cd80e54dcac5319669036044b:n1/research/october_ym_majorana_20261124/native/axial_mass/axial_spurion_and_full_local_mass_review.md",
+              "sections": "Complete derivation, calibration, independent review or finite Gaussian certificate.",
+              "scope": "Soft mass of either original native gauge-integrated action and matching with the physical-frequency normalization."
+            },
+            {
+              "source": "d3b1d5904f6fc83cd80e54dcac5319669036044b:n1/research/october_ym_majorana_20261124/native/axial_mass/full_action_axial_mass.md",
+              "sections": "Complete derivation, calibration, independent review or finite Gaussian certificate.",
+              "scope": "Soft mass of either original native gauge-integrated action and matching with the physical-frequency normalization."
+            },
+            {
+              "source": "d3b1d5904f6fc83cd80e54dcac5319669036044b:n1/research/october_ym_majorana_20261124/native/axial_mass/full_action_axial_mass_independent_review.md",
+              "sections": "Complete derivation, calibration, independent review or finite Gaussian certificate.",
+              "scope": "Soft mass of either original native gauge-integrated action and matching with the physical-frequency normalization."
+            },
+            {
+              "source": "d3b1d5904f6fc83cd80e54dcac5319669036044b:n1/research/october_ym_majorana_20261124/native/axial_mass/full_action_axial_mass_scoring_review.md",
+              "sections": "Complete derivation, calibration, independent review or finite Gaussian certificate.",
+              "scope": "Soft mass of either original native gauge-integrated action and matching with the physical-frequency normalization."
+            },
+            {
+              "source": "d3b1d5904f6fc83cd80e54dcac5319669036044b:n1/research/october_ym_majorana_20261124/native/axial_mass/local_counterterm_response.md",
+              "sections": "Complete derivation, calibration, independent review or finite Gaussian certificate.",
+              "scope": "Soft mass of either original native gauge-integrated action and matching with the physical-frequency normalization."
+            },
+            {
+              "source": "d3b1d5904f6fc83cd80e54dcac5319669036044b:n1/research/october_ym_majorana_20261124/native/axial_mass/verify_axial_transform.py",
+              "sections": "Complete derivation, calibration, independent review or finite Gaussian certificate.",
+              "scope": "Soft mass of either original native gauge-integrated action and matching with the physical-frequency normalization."
+            }
+          ],
+          "hypothesis_checks": [
+            "Each native compact theory uses its own measure, zero angles, integral charge sectors and the prescribed contact-removed physical rows. The physical-frequency ratio uses the charge-zero ensemble, the original kinetic normalization and a nonzero shell inside a fixed physical torus.",
+            "Volume-uniform analytic calibration holds on the actual weak-coupling first output at the identity coarse orbit on periodic cubic tori, near zero scalar mass. Unnormalized identities also cover zero bodies and zero-mode-saturated insertions at all depths."
+          ],
+          "excluded_claims": [
+            "Vanishing of the raw contact scalar, a uniform full local logarithm at every depth, fixed-scale convergence of all sources, or additive Wilson mass tuning."
+          ],
+          "next_action": "Combine the exact protected mass with full physical low-frequency source estimates and the next-step gauge and interaction bounds."
         },
         "native_corners": {
-          "status": "partial",
-          "closure_note": "The fine native massless measure and strong same-cutoff mass-removal bounds exist; the critical renormalized trajectory and its common local continuum identification remain unproved.",
-          "closure_evidence": [],
-          "hypothesis_checks": [],
-          "excluded_claims": [],
-          "remaining_condition": "The fine native massless measure and strong same-cutoff mass-removal bounds exist; the critical renormalized trajectory and its common local continuum identification remain unproved.",
-          "next_action": "Fix one nonperturbative soft-mass renormalization condition and derive its response under the actual joint blocking, retaining the four-gluino terms."
+          "status": "complete",
+          "closure_note": "The continuous massive axial identity matches the interacting local scalar, including its connected four-gluino contact, to the fine mass times the pseudoscalar insertion. A physical-frequency normalization of the latter in the original ensemble is nondegenerate relative to its own kinetic coefficient at every cutoff. The independent discrete axial subtraction is a local action coordinate at the first full output, with a nonzero derivative for a literal scalar counterterm. The bare trajectory m=0 fixes its exact zero at every depth.",
+          "closure_evidence": [
+            {
+              "source": "d3b1d5904f6fc83cd80e54dcac5319669036044b:n1/research/october_ym_majorana_20261124/native/axial_mass/axial_spurion_and_full_local_mass.md",
+              "sections": "Complete derivation, calibration, independent review or finite Gaussian certificate.",
+              "scope": "Soft mass of either original native gauge-integrated action and matching with the physical-frequency normalization."
+            },
+            {
+              "source": "d3b1d5904f6fc83cd80e54dcac5319669036044b:n1/research/october_ym_majorana_20261124/native/axial_mass/axial_spurion_and_full_local_mass_review.md",
+              "sections": "Complete derivation, calibration, independent review or finite Gaussian certificate.",
+              "scope": "Soft mass of either original native gauge-integrated action and matching with the physical-frequency normalization."
+            },
+            {
+              "source": "d3b1d5904f6fc83cd80e54dcac5319669036044b:n1/research/october_ym_majorana_20261124/native/axial_mass/full_action_axial_mass.md",
+              "sections": "Complete derivation, calibration, independent review or finite Gaussian certificate.",
+              "scope": "Soft mass of either original native gauge-integrated action and matching with the physical-frequency normalization."
+            },
+            {
+              "source": "d3b1d5904f6fc83cd80e54dcac5319669036044b:n1/research/october_ym_majorana_20261124/native/axial_mass/full_action_axial_mass_independent_review.md",
+              "sections": "Complete derivation, calibration, independent review or finite Gaussian certificate.",
+              "scope": "Soft mass of either original native gauge-integrated action and matching with the physical-frequency normalization."
+            },
+            {
+              "source": "d3b1d5904f6fc83cd80e54dcac5319669036044b:n1/research/october_ym_majorana_20261124/native/axial_mass/full_action_axial_mass_scoring_review.md",
+              "sections": "Complete derivation, calibration, independent review or finite Gaussian certificate.",
+              "scope": "Soft mass of either original native gauge-integrated action and matching with the physical-frequency normalization."
+            },
+            {
+              "source": "d3b1d5904f6fc83cd80e54dcac5319669036044b:n1/research/october_ym_majorana_20261124/native/axial_mass/local_counterterm_response.md",
+              "sections": "Complete derivation, calibration, independent review or finite Gaussian certificate.",
+              "scope": "Soft mass of either original native gauge-integrated action and matching with the physical-frequency normalization."
+            },
+            {
+              "source": "d3b1d5904f6fc83cd80e54dcac5319669036044b:n1/research/october_ym_majorana_20261124/native/axial_mass/verify_axial_transform.py",
+              "sections": "Complete derivation, calibration, independent review or finite Gaussian certificate.",
+              "scope": "Soft mass of either original native gauge-integrated action and matching with the physical-frequency normalization."
+            }
+          ],
+          "hypothesis_checks": [
+            "Each native compact theory uses its own measure, zero angles, integral charge sectors and the prescribed contact-removed physical rows. The physical-frequency ratio uses the charge-zero ensemble, the original kinetic normalization and a nonzero shell inside a fixed physical torus.",
+            "Volume-uniform analytic calibration holds on the actual weak-coupling first output at the identity coarse orbit on periodic cubic tori, near zero scalar mass. Unnormalized identities also cover zero bodies and zero-mode-saturated insertions at all depths."
+          ],
+          "excluded_claims": [
+            "Vanishing of the raw contact scalar, a uniform full local logarithm at every depth, fixed-scale convergence of all sources, or additive Wilson mass tuning."
+          ],
+          "next_action": "Combine the exact protected mass with full physical low-frequency source estimates and the next-step gauge and interaction bounds."
         },
         "wilson_majorana": {
           "status": "partial",
@@ -8446,6 +8613,41 @@
           "source": "ba08ff05fd519b78b45319ae4a7d9c67e94ea4bb:n1/research/october_ym_majorana_20261124/wilson/signed_window/positive_axial_zero_decoupling.md",
           "sections": "Entire note at the stated scope.",
           "scope": "Suppression of separated odd sources on the positive bare zero, with the original gauge law."
+        },
+        {
+          "source": "d3b1d5904f6fc83cd80e54dcac5319669036044b:n1/research/october_ym_majorana_20261124/native/axial_mass/axial_spurion_and_full_local_mass.md",
+          "sections": "Complete derivation, calibration, independent review or finite Gaussian certificate.",
+          "scope": "Soft mass of either original native gauge-integrated action and matching with the physical-frequency normalization."
+        },
+        {
+          "source": "d3b1d5904f6fc83cd80e54dcac5319669036044b:n1/research/october_ym_majorana_20261124/native/axial_mass/axial_spurion_and_full_local_mass_review.md",
+          "sections": "Complete derivation, calibration, independent review or finite Gaussian certificate.",
+          "scope": "Soft mass of either original native gauge-integrated action and matching with the physical-frequency normalization."
+        },
+        {
+          "source": "d3b1d5904f6fc83cd80e54dcac5319669036044b:n1/research/october_ym_majorana_20261124/native/axial_mass/full_action_axial_mass.md",
+          "sections": "Complete derivation, calibration, independent review or finite Gaussian certificate.",
+          "scope": "Soft mass of either original native gauge-integrated action and matching with the physical-frequency normalization."
+        },
+        {
+          "source": "d3b1d5904f6fc83cd80e54dcac5319669036044b:n1/research/october_ym_majorana_20261124/native/axial_mass/full_action_axial_mass_independent_review.md",
+          "sections": "Complete derivation, calibration, independent review or finite Gaussian certificate.",
+          "scope": "Soft mass of either original native gauge-integrated action and matching with the physical-frequency normalization."
+        },
+        {
+          "source": "d3b1d5904f6fc83cd80e54dcac5319669036044b:n1/research/october_ym_majorana_20261124/native/axial_mass/full_action_axial_mass_scoring_review.md",
+          "sections": "Complete derivation, calibration, independent review or finite Gaussian certificate.",
+          "scope": "Soft mass of either original native gauge-integrated action and matching with the physical-frequency normalization."
+        },
+        {
+          "source": "d3b1d5904f6fc83cd80e54dcac5319669036044b:n1/research/october_ym_majorana_20261124/native/axial_mass/local_counterterm_response.md",
+          "sections": "Complete derivation, calibration, independent review or finite Gaussian certificate.",
+          "scope": "Soft mass of either original native gauge-integrated action and matching with the physical-frequency normalization."
+        },
+        {
+          "source": "d3b1d5904f6fc83cd80e54dcac5319669036044b:n1/research/october_ym_majorana_20261124/native/axial_mass/verify_axial_transform.py",
+          "sections": "Complete derivation, calibration, independent review or finite Gaussian certificate.",
+          "scope": "Soft mass of either original native gauge-integrated action and matching with the physical-frequency normalization."
         }
       ],
       "dependencies": [
@@ -8454,8 +8656,8 @@
         "A09"
       ],
       "input_notes": [],
-      "current_gap": "The fine native massless measure and strong same-cutoff mass-removal bounds exist; the critical renormalized trajectory and its common local continuum identification remain unproved.",
-      "next_action": "Fix one nonperturbative soft-mass renormalization condition and derive its response under the actual joint blocking, retaining the four-gluino terms.",
+      "current_gap": "Each native theory now has a soft-mass subtraction measured on the interacting local action and at fixed physical frequency. The nonperturbative Wilson mass zero at that resolution is open.",
+      "next_action": "Control the original signed Wilson source coefficients at the expected negative mass and transport the axial renormalization condition to fixed physical separation.",
       "scope_note": "",
       "difficulty": "major nonperturbative theorem"
     },
@@ -17268,5 +17470,5 @@
       ]
     }
   ],
-  "review_scope": "Scope review of pinned repository arguments and their hypotheses, with separate independent reviews of every new closing packet. The stage-30 review corrected common complex-chart source constants, canonical/oriented Berezin normalization, thermal coordinate-group assumptions, and the distinction between generic skew kernels and the actual bare-zero Wilson kernel. Exact finite checks verify only their executed identities. External analytic inputs are explicit and were not all re-proved. No external human refereeing or formal proof certification is claimed. The stage-35 review accepts only the nonnegative-bare-mass Wilson E03 and E05 packets. It separately checks the first-step cluster scope, actual free fermion locality, full source saturation and the two probe obstructions. The recorded thin-edge obstruction is strengthened to all closed Wilson currents; it prevents an unsupported all-step C11 inference. Exact finite programs are replayed only for their declared algebraic claims. The follow-up separately accepts Wilson B10 structural compatibility and the complete curved-background C11 component. Reviews check full normalization, all winding paths and finite volumes, connected support after nonlinear mean substitution, the complete Gaussian determinant, coefficientwise Majorana Gram bounds, source radii and the exact product-measure cluster application. At that stage, C07/C12/C14 remained partial and C15-C18 remained open at their existing scope. Intermediate flat-chart and 33-point audits are preserved as historical inputs and superseded only by the explicitly reviewed curved theorem. The stage40 continuation has separately attributed AI reviews of compact coercivity, positive cuts, complete quartic/source identities, an independently different rational calculation of all 495 coefficients, forest transformation, complete GOOD extraction and positive-reference/global-chart scope. A finite-torus path-symmetry issue and the full coarse-coefficient support in the chart counterexample were corrected during review. The stage40 bounded results remained partial under the unchanged acceptance criteria. The PR 36 complete quartic and final scope reviews support the existing C07 point, now published mechanically. The locality continuation has separate AI reviews of the full compact curvature reference and inverse atoms, complete source compensation, real local support, analytic soft-weight tails, mark-independent weighted product contraction and conditional 68-channel extraction. Full analytic compact joining and later-depth compensated physical membership remain open; C12/C13 receive zero additional credit. The independently reviewed PR35 connected compact C07 proof is retained alongside the canonical PR36 and locality packets. Its integration preserves the native-original C09 assessment and the finite-torus reflection obstruction from canonical commit3a1ef24ce9aa14136449c3935b159c9be1332f9c. No duplicate C07 point is assigned. The C13 continuation has two independent actual coarse-analytic assembly reviews, a full-output extraction review, a separate cover-template review, a direct Ward/large-gauge review and a frozen-clause audit. The old atomwise-invariant extraction is explicitly conditional and is not the physical closure. Two different exact programs check the finite gauge test matrix, including its fourth-order orientation-odd response; those calculations do not certify the analytic theorem. Only C13 gains two Wilson points, at its explicit complete first-step scope. C12 scale work and C15/C16 remain separate and uncredited. The final C12 continuation has two complete-component assembly reviews, two independent exact-history reviews, separately reviewed scalar/Majorana/forest inputs and a frozen-clause scope audit. The same actual input class is nonempty at every depth and includes the exact stabilizing correction. Its local complement and explicit scale sums use the existing C11 norm, while the true global tagged history uses C10 without substituting a local chart bound. The concurrent fixed-relative-coordinate kernel pole is preserved and checked against the guarded construction. Only C12 gains two Wilson points, reaching40 with all criteria unchanged. C14 critical physical-source normalization, C15 actual next-input closure and C16 physical tuning remain separate. Concurrent PR65, merged into canonical8b2f2e4e158e95b70745e02cf91e2926d3805a96, contributes its complete25-file compact-map/source-joining packet and immutable evidence unchanged. Its prior partial C12/C13 assessment remains in the historical update records; the independently reviewed PR35 closure is the current status. Its original review record follows: The compact-joining continuation has separately attributed AI reviews of the normalized changing compact reference, actual cross-cell obstruction, complete strong-source forest and rooted sum, corrected positive-reference moments and scalar budget, exact radial/shear and finite-depth compact changes, full Haar Jacobians, and the Cayley pole. The integration review corrected a summary prefactor omission while retaining the complete reference multiplier. The core forest overlap with PR52 is explicitly attributed. All source degrees and finite check scopes remain explicit. The physical mixed joining and later-family hypotheses remain open; all completion statuses and scores are unchanged. The Wilson route now has a partial B08 result from an interacting, gauge-invariant finite-volume mass condition. Independent calculations establish its signed shift on the three-site thermal torus and certify the separate on-shell one-loop normalization. C14 has signed physical-resolution and complex joint-source bounds in a restricted mass interval. C15 has a variational reference, a genuine integrated resonance, and a fixed-volume partial transform. No completion status or route total changes. The coherent scores are 25, 26, and 40 on the unchanged 100-point map. The separated two-current Wilson mass has a simple interacting finite-volume zero and a computed bare displacement under refinement at sufficiently weak coupling. The original physical hierarchy on that simultaneous sequence has free limits on smooth gluino tests and contractible Wilson loops. At physical logarithmic running the multiplicity of small singular pairs has a signed-normalized tail bound. B08 and C14 remain partial under their original criteria. The route totals remain 25, 26 and 40. The original based-plaquette action now has its complete S4 current-breaking classification, including the cubic gluino and the four residual dimension-nine-halves classes after Bianchi, Euler and product rules. Its separate tetrahedral scope review closes native-original E01 only. The route totals are 26 native original, 26 native four-corner and 40 Wilson–Majorana. PR #26 supplied the native-original E01 proof before the independent PR #53 calculation. Both proof sets are now pinned to the same point. The Wilson axial response at logarithmic gauge coupling reaches the published mass coefficient on shrinking separations. Positive-root decoupling and the negative-source window delimit its scope. No additional route points are assigned. Two independent AI scope reviews accept the complete first-block native quartic on each original admissible fine fiber over the stated small real coarse chart. Native original and four-corner each gain C07. The route totals are 27, 27 and 40. The strongest single route and cross-route coverage are both 40/100. The reviewed native all-degree small-field component satisfies C11 independently on both actions. The later operator uses the native site block, with common constants on its admitted input class. Intrinsic-curvature C07 extensions, the Wilson stiffness comparison, and bounded singlets at physical time separation add no separate points. Both native routes reach 29/100. Wilson remains at 40/100. Native C12 and C13 are complete on both actions in their stated real joint norms. Sharp-face coarea gives genuine second curvature responses on sufficiently large cubic tori. The native totals rise by four each to 33/100. Wilson retains 40/100. Small-curvature Wilson variation and flux theorems cost no separate point."
+  "review_scope": "Scope review of pinned repository arguments and their hypotheses, with separate independent reviews of every new closing packet. The stage-30 review corrected common complex-chart source constants, canonical/oriented Berezin normalization, thermal coordinate-group assumptions, and the distinction between generic skew kernels and the actual bare-zero Wilson kernel. Exact finite checks verify only their executed identities. External analytic inputs are explicit and were not all re-proved. No external human refereeing or formal proof certification is claimed. The stage-35 review accepts only the nonnegative-bare-mass Wilson E03 and E05 packets. It separately checks the first-step cluster scope, actual free fermion locality, full source saturation and the two probe obstructions. The recorded thin-edge obstruction is strengthened to all closed Wilson currents; it prevents an unsupported all-step C11 inference. Exact finite programs are replayed only for their declared algebraic claims. The follow-up separately accepts Wilson B10 structural compatibility and the complete curved-background C11 component. Reviews check full normalization, all winding paths and finite volumes, connected support after nonlinear mean substitution, the complete Gaussian determinant, coefficientwise Majorana Gram bounds, source radii and the exact product-measure cluster application. At that stage, C07/C12/C14 remained partial and C15-C18 remained open at their existing scope. Intermediate flat-chart and 33-point audits are preserved as historical inputs and superseded only by the explicitly reviewed curved theorem. The stage40 continuation has separately attributed AI reviews of compact coercivity, positive cuts, complete quartic/source identities, an independently different rational calculation of all 495 coefficients, forest transformation, complete GOOD extraction and positive-reference/global-chart scope. A finite-torus path-symmetry issue and the full coarse-coefficient support in the chart counterexample were corrected during review. The stage40 bounded results remained partial under the unchanged acceptance criteria. The PR 36 complete quartic and final scope reviews support the existing C07 point, now published mechanically. The locality continuation has separate AI reviews of the full compact curvature reference and inverse atoms, complete source compensation, real local support, analytic soft-weight tails, mark-independent weighted product contraction and conditional 68-channel extraction. Full analytic compact joining and later-depth compensated physical membership remain open; C12/C13 receive zero additional credit. The independently reviewed PR35 connected compact C07 proof is retained alongside the canonical PR36 and locality packets. Its integration preserves the native-original C09 assessment and the finite-torus reflection obstruction from canonical commit3a1ef24ce9aa14136449c3935b159c9be1332f9c. No duplicate C07 point is assigned. The C13 continuation has two independent actual coarse-analytic assembly reviews, a full-output extraction review, a separate cover-template review, a direct Ward/large-gauge review and a frozen-clause audit. The old atomwise-invariant extraction is explicitly conditional and is not the physical closure. Two different exact programs check the finite gauge test matrix, including its fourth-order orientation-odd response; those calculations do not certify the analytic theorem. Only C13 gains two Wilson points, at its explicit complete first-step scope. C12 scale work and C15/C16 remain separate and uncredited. The final C12 continuation has two complete-component assembly reviews, two independent exact-history reviews, separately reviewed scalar/Majorana/forest inputs and a frozen-clause scope audit. The same actual input class is nonempty at every depth and includes the exact stabilizing correction. Its local complement and explicit scale sums use the existing C11 norm, while the true global tagged history uses C10 without substituting a local chart bound. The concurrent fixed-relative-coordinate kernel pole is preserved and checked against the guarded construction. Only C12 gains two Wilson points, reaching40 with all criteria unchanged. C14 critical physical-source normalization, C15 actual next-input closure and C16 physical tuning remain separate. Concurrent PR65, merged into canonical8b2f2e4e158e95b70745e02cf91e2926d3805a96, contributes its complete25-file compact-map/source-joining packet and immutable evidence unchanged. Its prior partial C12/C13 assessment remains in the historical update records; the independently reviewed PR35 closure is the current status. Its original review record follows: The compact-joining continuation has separately attributed AI reviews of the normalized changing compact reference, actual cross-cell obstruction, complete strong-source forest and rooted sum, corrected positive-reference moments and scalar budget, exact radial/shear and finite-depth compact changes, full Haar Jacobians, and the Cayley pole. The integration review corrected a summary prefactor omission while retaining the complete reference multiplier. The core forest overlap with PR52 is explicitly attributed. All source degrees and finite check scopes remain explicit. The physical mixed joining and later-family hypotheses remain open; all completion statuses and scores are unchanged. The Wilson route now has a partial B08 result from an interacting, gauge-invariant finite-volume mass condition. Independent calculations establish its signed shift on the three-site thermal torus and certify the separate on-shell one-loop normalization. C14 has signed physical-resolution and complex joint-source bounds in a restricted mass interval. C15 has a variational reference, a genuine integrated resonance, and a fixed-volume partial transform. No completion status or route total changes. The coherent scores are 25, 26, and 40 on the unchanged 100-point map. The separated two-current Wilson mass has a simple interacting finite-volume zero and a computed bare displacement under refinement at sufficiently weak coupling. The original physical hierarchy on that simultaneous sequence has free limits on smooth gluino tests and contractible Wilson loops. At physical logarithmic running the multiplicity of small singular pairs has a signed-normalized tail bound. B08 and C14 remain partial under their original criteria. The route totals remain 25, 26 and 40. The original based-plaquette action now has its complete S4 current-breaking classification, including the cubic gluino and the four residual dimension-nine-halves classes after Bianchi, Euler and product rules. Its separate tetrahedral scope review closes native-original E01 only. The route totals are 26 native original, 26 native four-corner and 40 Wilson–Majorana. PR #26 supplied the native-original E01 proof before the independent PR #53 calculation. Both proof sets are now pinned to the same point. The Wilson axial response at logarithmic gauge coupling reaches the published mass coefficient on shrinking separations. Positive-root decoupling and the negative-source window delimit its scope. No additional route points are assigned. Two independent AI scope reviews accept the complete first-block native quartic on each original admissible fine fiber over the stated small real coarse chart. Native original and four-corner each gain C07. The route totals are 27, 27 and 40. The strongest single route and cross-route coverage are both 40/100. The reviewed native all-degree small-field component satisfies C11 independently on both actions. The later operator uses the native site block, with common constants on its admitted input class. Intrinsic-curvature C07 extensions, the Wilson stiffness comparison, and bounded singlets at physical time separation add no separate points. Both native routes reach 29/100. Wilson remains at 40/100. Native C12 and C13 are complete on both actions in their stated real joint norms. Sharp-face coarea gives genuine second curvature responses on sufficiently large cubic tori. The native totals rise by four each to 33/100. Wilson retains 40/100. Small-curvature Wilson variation and flux theorems cost no separate point. The reviewed native B08 proof fixes the soft mass in the complete interacting action and in a physical-frequency Ward test. Each native route gains one point and reaches 34/100. The Wilson route and strongest coherent score are 40/100. Cross-route coverage is 41/100."
 }
