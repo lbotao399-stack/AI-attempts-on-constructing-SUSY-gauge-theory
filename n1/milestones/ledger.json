@@ -97,6 +97,17 @@
         "native_corners": 0,
         "wilson_majorana": 3
       }
+    },
+    {
+      "commit": "2e61b476a03d7e2618757117c27b3b56cd03898d",
+      "previous_assessment": "d64c0cdffbe046fd4fdcd7042a754d156ff189d6",
+      "criterion_source": "a25ea6491ecb34f4d2ba52b31e75d47cc308b63a",
+      "summary": "Issue 23 and open PR26 close only native-original E01 under its unchanged map-1.0.0 acceptance: complete full-S4 derivative/cubic and lower-dimensional physical basis, all-source parity, original physical gauge coefficient and a separately attributed AI scope review. The full E01 record and every milestone acceptance/weight/dependency were unchanged between the criterion pin a25ea649 and current PR8 input d64c0cd. Preserve the concurrent d64c0cd Wilson B10/C11 closures and all other evidence and obstructions. The current route scores 24/26/35 become 25/26/35; headline and cross-route coverage stay 35, and historical assessed-main-only totals stay 20/21/0. The new point is finite classification only, not a quantum local-expansion, contact, anomaly-cancellation or restoration theorem.",
+      "route_point_deltas": {
+        "native_original": 1,
+        "native_corners": 0,
+        "wilson_majorana": 0
+      }
     }
   ],
   "evidence_branches": [
@@ -123,6 +134,12 @@
       "commit": "724a2c5c7779f23ca1ae4438220ff155008e53eb",
       "state_at_assessment": "open",
       "branch": "codex/n1-milestone-map-20261124"
+    },
+    {
+      "pull_request": 26,
+      "commit": "2e61b476a03d7e2618757117c27b3b56cd03898d",
+      "state_at_assessment": "open",
+      "branch": "work/e01-native-spinor-basis"
     }
   ],
   "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with a complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
@@ -3042,6 +3059,56 @@
       "pull_request": null,
       "kind": "finite_certificate",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a3eea9cfaed4185718b40d410fa59f5ce72e2090/n1/time_slab_propagator.py"
+    },
+    {
+      "id": "2e61b476a03d7e2618757117c27b3b56cd03898d:n1/research/team_20261124/e01_native/cubic_basis.md",
+      "path": "n1/research/team_20261124/e01_native/cubic_basis.md",
+      "commit": "2e61b476a03d7e2618757117c27b3b56cd03898d",
+      "blob_sha": "63b593fb9474e13dab32f8a106f6ec2d69da9bb5",
+      "availability": "open_pull_request",
+      "pull_request": 26,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2e61b476a03d7e2618757117c27b3b56cd03898d/n1/research/team_20261124/e01_native/cubic_basis.md"
+    },
+    {
+      "id": "2e61b476a03d7e2618757117c27b3b56cd03898d:n1/research/team_20261124/e01_native/derivative_basis.md",
+      "path": "n1/research/team_20261124/e01_native/derivative_basis.md",
+      "commit": "2e61b476a03d7e2618757117c27b3b56cd03898d",
+      "blob_sha": "a4c9c693caca8d4110439e28bb1140b29174f5f0",
+      "availability": "open_pull_request",
+      "pull_request": 26,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2e61b476a03d7e2618757117c27b3b56cd03898d/n1/research/team_20261124/e01_native/derivative_basis.md"
+    },
+    {
+      "id": "2e61b476a03d7e2618757117c27b3b56cd03898d:coordination/reviews/e01-native-23.md",
+      "path": "coordination/reviews/e01-native-23.md",
+      "commit": "2e61b476a03d7e2618757117c27b3b56cd03898d",
+      "blob_sha": "16e4c5ea26ecbc0a1ff04f760c13593ae5b52375",
+      "availability": "open_pull_request",
+      "pull_request": 26,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2e61b476a03d7e2618757117c27b3b56cd03898d/coordination/reviews/e01-native-23.md"
+    },
+    {
+      "id": "2e61b476a03d7e2618757117c27b3b56cd03898d:n1/research/team_20261124/e01_native/cubic_basis.py",
+      "path": "n1/research/team_20261124/e01_native/cubic_basis.py",
+      "commit": "2e61b476a03d7e2618757117c27b3b56cd03898d",
+      "blob_sha": "b9a4b6cdddbcdee5e76e51fa62e3afbc8243d790",
+      "availability": "open_pull_request",
+      "pull_request": 26,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2e61b476a03d7e2618757117c27b3b56cd03898d/n1/research/team_20261124/e01_native/cubic_basis.py"
+    },
+    {
+      "id": "2e61b476a03d7e2618757117c27b3b56cd03898d:n1/research/team_20261124/e01_native/derivative_basis.py",
+      "path": "n1/research/team_20261124/e01_native/derivative_basis.py",
+      "commit": "2e61b476a03d7e2618757117c27b3b56cd03898d",
+      "blob_sha": "155a2b417876f1c767460f17b007874698903a62",
+      "availability": "open_pull_request",
+      "pull_request": 26,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2e61b476a03d7e2618757117c27b3b56cd03898d/n1/research/team_20261124/e01_native/derivative_basis.py"
     }
   ],
   "milestones": [
@@ -8770,8 +8837,8 @@
       ],
       "routes": {
         "native_original": {
-          "status": "partial",
-          "closure_note": "The original action preserves ordinary axis permutations, but fails both a proper double-axis reversal and inversion of all four axes. Its two dimension-seven-halves spinors are explicitly classified. Their consistency-based exclusion assumes a renormalized local insertion expansion and exact gauge/translation consistency; these hypotheses have not been established on the fluctuating continuum measure. The full original-action dimension-nine-halves anisotropic classification is not supplied by the stronger proper-hypercubic classification. Therefore this route earns no E01 point.",
+          "status": "complete",
+          "closure_note": "The full ordinary S4 coordinate group, including its charge-compatible odd-permutation lifts, gives two dimension-seven-halves relevant spinors, eight derivative coefficient tensors for each placement and one axial-allowed cubic gluino. Two Bianchi identities leave fourteen derivative polynomials; together with the nonzero original-trace cubic there are fifteen independent physical dimension-nine-halves polynomials before classical quotients. Eight divergences, two gluino-equation maps and both full gauge-equation maps are recorded separately; the isotropic gauge map is dependent. The seventeen-column presentation has relation rank thirteen and four remaining possible obstruction classes. The original physical normalization fixes the anisotropic gauge relation to derivative column 4 plus g-squared times the cubic. The relevant channels remain unconditionally on the list. A separately attributed AI review checks all unchanged E01 acceptance conditions, all-source parity and the exact massless physical-polynomial scope. This closes only the finite local operator-basis problem.",
           "closure_evidence": [
             {
               "source": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2:n1/plaquette_rotations.md",
@@ -8782,12 +8849,50 @@
               "source": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2:n1/supercurrent_channels.md",
               "sections": "6",
               "scope": "Two relevant spinors and their explicitly conditional consistency exclusion."
+            },
+            {
+              "source": "2e61b476a03d7e2618757117c27b3b56cd03898d:n1/research/team_20261124/e01_native/cubic_basis.md",
+              "sections": "1-6",
+              "scope": "Complete full-S4 cubic count, axial projection, nonzero physical trace coefficient, Fierz distinction and original-normalization gauge equation."
+            },
+            {
+              "source": "2e61b476a03d7e2618757117c27b3b56cd03898d:n1/research/team_20261124/e01_native/derivative_basis.md",
+              "sections": "1-7",
+              "scope": "Eight coefficient tensors per derivative placement, all algebraic/divergence/EOM relations, two retained relevant channels and the four-dimensional coupled quotient."
+            },
+            {
+              "source": "2e61b476a03d7e2618757117c27b3b56cd03898d:coordination/reviews/e01-native-23.md",
+              "sections": "1-5",
+              "scope": "Separately attributed AI review of all unchanged E01 acceptance conditions, original normalization, exact source parity and the massless physical-polynomial/contact boundary."
+            },
+            {
+              "source": "2e61b476a03d7e2618757117c27b3b56cd03898d:n1/research/team_20261124/e01_native/cubic_basis.py",
+              "sections": "",
+              "scope": "Exact full-S4 lifted character and 80-column ranks, axial and forbidden-symmetry controls, all physical Grassmann coefficients and gauge-equation sign."
+            },
+            {
+              "source": "2e61b476a03d7e2618757117c27b3b56cd03898d:n1/research/team_20261124/e01_native/derivative_basis.py",
+              "sections": "",
+              "scope": "Exact 24-permutation covariance, determinant-minus-one basis minors, Bianchi and Clifford identities, relation rank thirteen and determinant-one quotient."
             }
           ],
-          "hypothesis_checks": [],
-          "excluded_claims": [],
-          "remaining_condition": "Enumerate the complete local basis through dimension nine halves for the actual original-action symmetry, retaining its anisotropic contractions and all possible cubic-gluino channels.",
-          "next_action": "Enumerate all dimension-nine-halves original-action anisotropic contractions under its actual permutation group, including possible three-gluino channels, without using the stronger repaired-action symmetry."
+          "hypothesis_checks": [
+            "The declared untwisted, massless native-original SU(2) model has one adjoint Majorana field and ordinary S4 coordinate permutations. No extra signed-axis reversal or four-corner symmetry is imposed.",
+            "The charge-compatible spin lifts form a double cover; their central signs cancel in the cubic intertwiner action. Odd Clifford one-forms and three-forms retain their distinct ordinary-permutation transformation laws.",
+            "The inherited zero-mode source selection r_minus-r_plus=4q applies to every nonzero untwisted physical coefficient. The breaking insertion is Grassmann odd and has axial character minus i gamma_5; allowed correlations retain odd spectator gluino degree and every saturated sector.",
+            "The finite basis uses physical local polynomials after eliminating the algebraic auxiliary field, as in the pre-existing native E01 scope. Gauge-fixed ghosts and antifields are not substituted for physical fields.",
+            "The physical Pauli generators, fundamental trace, gluino and n=(1,1,1,1) are unchanged. Gauge and fermion action coefficients are respectively 1/(4g^2) in the all-index curvature sum and 1/2; the full gauge equation therefore retains the nonzero cubic with coefficient plus g^2.",
+            "The two relevant channels are not discarded using their conditional consistency test. Exact character bounds, explicit coefficient minors and the determinant-one coupled quotient establish the stated completeness without a generic-coupling division."
+          ],
+          "excluded_claims": [
+            "No nonperturbative renormalized local breaking expansion, controlled physical-source remainder or continuum Ward restoration.",
+            "Classical divergences and equations are not deleted inside arbitrary quantum source products; E08 and E10 retain their separate local-expansion and contact obligations.",
+            "No classification with nonzero mass spurions, source derivatives, coincident-source counterterms, or a full ghost/antifield complex. No invariant axial source law is substituted for the known mixed response in nontrivial center backgrounds.",
+            "The four quotient classes are possible breaking directions, not proven quantum anomaly classes, nonzero coefficients, or a proof of counterterm removal.",
+            "The continuum gauge equation does not replace the original finite-cutoff force, extra action, reconstruction and source defects."
+          ],
+          "remaining_condition": "",
+          "next_action": "Use the complete original-action basis in the physical-source local breaking expansion and remainder estimates of E07-E08, retaining both relevant channels, the four possible marginal obstruction classes and all prescribed contact terms until their coefficients or consistency relations are proved."
         },
         "native_corners": {
           "status": "complete",
@@ -8885,6 +8990,31 @@
           "source": "8dacbdc8b7edef99362347318f66de3fa810fbcd:n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json",
           "sections": "",
           "scope": ""
+        },
+        {
+          "source": "2e61b476a03d7e2618757117c27b3b56cd03898d:n1/research/team_20261124/e01_native/cubic_basis.md",
+          "sections": "1-6",
+          "scope": "Complete full-S4 cubic count, axial projection, nonzero physical trace coefficient, Fierz distinction and original-normalization gauge equation."
+        },
+        {
+          "source": "2e61b476a03d7e2618757117c27b3b56cd03898d:n1/research/team_20261124/e01_native/derivative_basis.md",
+          "sections": "1-7",
+          "scope": "Eight coefficient tensors per derivative placement, all algebraic/divergence/EOM relations, two retained relevant channels and the four-dimensional coupled quotient."
+        },
+        {
+          "source": "2e61b476a03d7e2618757117c27b3b56cd03898d:coordination/reviews/e01-native-23.md",
+          "sections": "1-5",
+          "scope": "Separately attributed AI review of all unchanged E01 acceptance conditions, original normalization, exact source parity and the massless physical-polynomial/contact boundary."
+        },
+        {
+          "source": "2e61b476a03d7e2618757117c27b3b56cd03898d:n1/research/team_20261124/e01_native/cubic_basis.py",
+          "sections": "",
+          "scope": "Exact full-S4 lifted character and 80-column ranks, axial and forbidden-symmetry controls, all physical Grassmann coefficients and gauge-equation sign."
+        },
+        {
+          "source": "2e61b476a03d7e2618757117c27b3b56cd03898d:n1/research/team_20261124/e01_native/derivative_basis.py",
+          "sections": "",
+          "scope": "Exact 24-permutation covariance, determinant-minus-one basis minors, Bianchi and Clifford identities, relation rank thirteen and determinant-one quotient."
         }
       ],
       "dependencies": [
@@ -8895,7 +9025,7 @@
         "The exact regulator symmetry group",
         "The source-level axial selection law from gate A"
       ],
-      "current_gap": "The actual four-corner and thermal Wilson channel bases are established. The original anisotropic classification remains partial. None of these classifications proves a renormalized quantum breaking expansion.",
+      "current_gap": "The original based-plaquette, four-corner and thermal Wilson finite channel bases are established within their separate physical-polynomial scopes. None of these classifications proves a renormalized quantum breaking expansion, quantum EOM contact theorem or supersymmetry restoration.",
       "next_action": "Use the complete actual-regulator identities and channel basis in the source-weighted physical estimates of E07-E08; do not infer restoration from the finite identity.",
       "scope_note": "Conditional elimination of two relevant channels is not a proof of nonperturbative restoration.",
       "difficulty": "technical"
@@ -11717,5 +11847,5 @@
       ]
     }
   ],
-  "review_scope": "Scope review of pinned repository arguments and their hypotheses, with separate independent reviews of every new closing packet. The stage-30 review corrected common complex-chart source constants, canonical/oriented Berezin normalization, thermal coordinate-group assumptions, and the distinction between generic skew kernels and the actual bare-zero Wilson kernel. Exact finite checks verify only their executed identities. External analytic inputs are explicit and were not all re-proved. No external human refereeing or formal proof certification is claimed. The stage-35 review accepts only the nonnegative-bare-mass Wilson E03 and E05 packets. It separately checks the first-step cluster scope, actual free fermion locality, full source saturation and the two probe obstructions. The recorded thin-edge obstruction is strengthened to all closed Wilson currents; it prevents an unsupported all-step C11 inference. Exact finite programs are replayed only for their declared algebraic claims. The follow-up separately accepts Wilson B10 structural compatibility and the complete curved-background C11 component. Reviews check full normalization, all winding paths and finite volumes, connected support after nonlinear mean substitution, the complete Gaussian determinant, coefficientwise Majorana Gram bounds, source radii and the exact product-measure cluster application. C07/C12/C14 remain partial and C15-C18 remain open at their existing scope. Intermediate flat-chart and 33-point audits are preserved as historical inputs and superseded only by the explicitly reviewed curved theorem."
+  "review_scope": "Scope review of pinned repository arguments and their hypotheses, with separate independent reviews of every new closing packet. The stage-30 review corrected common complex-chart source constants, canonical/oriented Berezin normalization, thermal coordinate-group assumptions, and the distinction between generic skew kernels and the actual bare-zero Wilson kernel. Exact finite checks verify only their executed identities. External analytic inputs are explicit and were not all re-proved. No external human refereeing or formal proof certification is claimed. The stage-35 review accepts only the nonnegative-bare-mass Wilson E03 and E05 packets. It separately checks the first-step cluster scope, actual free fermion locality, full source saturation and the two probe obstructions. The recorded thin-edge obstruction is strengthened to all closed Wilson currents; it prevents an unsupported all-step C11 inference. Exact finite programs are replayed only for their declared algebraic claims. The follow-up separately accepts Wilson B10 structural compatibility and the complete curved-background C11 component. Reviews check full normalization, all winding paths and finite volumes, connected support after nonlinear mean substitution, the complete Gaussian determinant, coefficientwise Majorana Gram bounds, source radii and the exact product-measure cluster application. C07/C12/C14 remain partial and C15-C18 remain open at their existing scope. Intermediate flat-chart and 33-point audits are preserved as historical inputs and superseded only by the explicitly reviewed curved theorem. The Issue-23 native-original E01 review is a separately attributed GPT-6 Astra Pro instance operated by 李博滔. It reconstructs the full ordinary-S4 basis, source parity, physical Pauli normalization, nonlinear gauge-equation sign and complete stated classical quotient. It preserves both relevant terms and all four possible marginal obstruction classes. Its published a25ea649 score comparison is historical; the actual assessment is rebased on d64c0cd, preserving the concurrent Wilson score 35 and changing only native-original E01. No external human review or formal verification is claimed."
 }
