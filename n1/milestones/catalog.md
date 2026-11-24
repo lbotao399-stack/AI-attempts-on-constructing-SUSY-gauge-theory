@@ -1725,8 +1725,8 @@ Closure evidence:
 
 | Route | Status | Earned | Closure evidence availability |
 |---|---|---:|---|
-| Native original | partial | 0/1 | Not closed |
-| Native four-corner | partial | 0/1 | Not closed |
+| Native original | complete | 1/1 | Includes open pull-request evidence |
+| Native four-corner | complete | 1/1 | Includes open pull-request evidence |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
 
 **Full credit requires:**
@@ -1737,23 +1737,41 @@ Closure evidence:
 
 **Dependencies:** [C05](#c05), [C04](#c04)
 
-**Current gap or scope boundary:** The Wilson C07 acceptance is complete. Native routes still need their own full compact separated response-pair bounds under their own measures.
+**Current gap or scope boundary:** The first-block quartic is controlled on each route over its stated external coarse domain. Iterated blocks and the physical continuum hierarchy have separate acceptance conditions.
 
-**Next concrete action:** Use the accepted Wilson quartic at its exact lifted-law scope in C13; continue the distinct native full-measure estimate without transferring route credit.
+**Next concrete action:** Use the route-specific conditional quartic in the local interaction estimates at the next scale.
 
 **Difficulty:** uniform finite-scale analytic gate.
 
-**Native original assessment.** The complete lifted-fiber Poincare estimate now controls full-spinor variance under its stated small coarse-background hypotheses. A weighted covariance theorem controls the full quartic on a product-ball subset. The actual admissible fiber is nonconvex, and the comparison with its complement loses volume and spatial separation. No complete finite-coupling rooted local quartic bound on the full conditional law is established.
+**Native original assessment.** The native based-plaquette action obeys a finite-coupling bound C g² for the connected four-gluino kernel in an exponentially weighted rooted norm. The proof integrates the full nonconvex fine fiber at every prescribed coarse field in its stated positive-radius chart. All three raw pairings and the physical Pfaffian are retained.
 
-Remaining condition: Control separated complete response pairs on the actual nonconvex fiber, including the complementary contribution, in one rooted norm with constants independent of volume.
+Hypothesis checks:
 
-Next route action: Control separated complete response pairs on the actual nonconvex fiber, including the complementary contribution, in one rooted norm with constants independent of volume.
+- Fixed sufficiently small fundamental admissibility, positive uniform coarse root-frame radius and weak-coupling interval, periodic gluinos, zero topological angles and the original blocking law.
+- The derivative, concentration and hard-face estimates use the actual based-plaquette gauge weight; two separate AI scope reviews check the volume-independent bound.
 
-**Native four-corner assessment.** The complete lifted-fiber Poincare estimate now controls full-spinor variance under its stated small coarse-background hypotheses. A weighted covariance theorem controls the full quartic on a product-ball subset. The actual admissible fiber is nonconvex, and the comparison with its complement loses volume and spatial separation. No complete finite-coupling rooted local quartic bound on the full conditional law is established.
+Outside this credit: Arbitrary coarse fields, subsequent block outputs and the massless continuum source hierarchy.
 
-Remaining condition: Control separated complete response pairs on the actual nonconvex fiber, including the complementary contribution, in one rooted norm with constants independent of volume.
+Closure evidence:
 
-Next route action: Control separated complete response pairs on the actual nonconvex fiber, including the complementary contribution, in one rooted norm with constants independent of volume.
+- [n1/research/october_ym_majorana_20261124/native/quartic/full_native_first_quartic.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/82d12062cac7fd1ecb54670fa9415ab73b5e6904/n1/research/october_ym_majorana_20261124/native/quartic/full_native_first_quartic.md), sections Entire proof or independent AI assessment. (open pull request #53; proof note) — Complete first admissible fine fiber over the stated real coarse chart, on each native action separately.
+- [n1/research/october_ym_majorana_20261124/native/quartic/independent_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/82d12062cac7fd1ecb54670fa9415ab73b5e6904/n1/research/october_ym_majorana_20261124/native/quartic/independent_scope_review.md), sections Entire proof or independent AI assessment. (open pull request #53; scope review) — Complete first admissible fine fiber over the stated real coarse chart, on each native action separately.
+- [n1/research/october_ym_majorana_20261124/native/quartic/full_native_first_quartic_scoring_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/82d12062cac7fd1ecb54670fa9415ab73b5e6904/n1/research/october_ym_majorana_20261124/native/quartic/full_native_first_quartic_scoring_review.md), sections Entire proof or independent AI assessment. (open pull request #53; scope review) — Complete first admissible fine fiber over the stated real coarse chart, on each native action separately.
+
+**Native four-corner assessment.** The native four-corner action obeys a finite-coupling bound C g² for the connected four-gluino kernel in an exponentially weighted rooted norm. The proof integrates the full nonconvex fine fiber at every prescribed coarse field in its stated positive-radius chart. All three raw pairings and the physical Pfaffian are retained.
+
+Hypothesis checks:
+
+- Fixed sufficiently small fundamental admissibility, positive uniform coarse root-frame radius and weak-coupling interval, periodic gluinos, zero topological angles and the original blocking law.
+- The derivative, concentration and hard-face estimates use the actual four-corner gauge weight; two separate AI scope reviews check the volume-independent bound.
+
+Outside this credit: Arbitrary coarse fields, subsequent block outputs and the massless continuum source hierarchy.
+
+Closure evidence:
+
+- [n1/research/october_ym_majorana_20261124/native/quartic/full_native_first_quartic.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/82d12062cac7fd1ecb54670fa9415ab73b5e6904/n1/research/october_ym_majorana_20261124/native/quartic/full_native_first_quartic.md), sections Entire proof or independent AI assessment. (open pull request #53; proof note) — Complete first admissible fine fiber over the stated real coarse chart, on each native action separately.
+- [n1/research/october_ym_majorana_20261124/native/quartic/independent_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/82d12062cac7fd1ecb54670fa9415ab73b5e6904/n1/research/october_ym_majorana_20261124/native/quartic/independent_scope_review.md), sections Entire proof or independent AI assessment. (open pull request #53; scope review) — Complete first admissible fine fiber over the stated real coarse chart, on each native action separately.
+- [n1/research/october_ym_majorana_20261124/native/quartic/full_native_first_quartic_scoring_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/82d12062cac7fd1ecb54670fa9415ab73b5e6904/n1/research/october_ym_majorana_20261124/native/quartic/full_native_first_quartic_scoring_review.md), sections Entire proof or independent AI assessment. (open pull request #53; scope review) — Complete first admissible fine fiber over the stated real coarse chart, on each native action separately.
 
 **Wilson–Majorana assessment.** The actual complete fourth conditional density coefficient and all three connected pairings are derived. Exact extraction of the entire averaged quadratic Gaussian retains every higher fermion degree. The full compact finite-coupling response-pair theorem gives the generated rooted four-gluino bound 48 C_0 S_gamma^5 g^2, uniformly in volume on the stated signed-mass and curved coarse domain. The full marked fourth coefficient retains orbit-source contacts. The lifted law includes the complete fine Pfaffian and exact kernel denominator; the distinct physical retained Pfaffian and normalization are tracked explicitly. Separate C07 and final packet scope reviews accept every unchanged clause. An independent complete compact proof and separate frozen-criterion review in PR35 provide additional pinned evidence for this same point.
 
@@ -1854,6 +1872,9 @@ Closure evidence:
 - [n1/research/stage40_connected_20261124/quartic/actual_matching_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c541e289bbaa8c7c63d74beb61802ea6d5ce7494/n1/research/stage40_connected_20261124/quartic/actual_matching_independent_review.md) (open pull request #35; scope review) — Complete fixed-real curved-domain first-step C07 theorem, constituent proof or independent acceptance review.
 - [n1/research/stage40_connected_20261124/quartic/full_compact_quartic.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c541e289bbaa8c7c63d74beb61802ea6d5ce7494/n1/research/stage40_connected_20261124/quartic/full_compact_quartic.md) (open pull request #35; proof note) — Complete fixed-real curved-domain first-step C07 theorem, constituent proof or independent acceptance review.
 - [n1/research/stage40_connected_20261124/quartic/c07_criterion_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c541e289bbaa8c7c63d74beb61802ea6d5ce7494/n1/research/stage40_connected_20261124/quartic/c07_criterion_review.md) (open pull request #35; scope review) — Complete fixed-real curved-domain first-step C07 theorem, constituent proof or independent acceptance review.
+- [n1/research/october_ym_majorana_20261124/native/quartic/full_native_first_quartic.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/82d12062cac7fd1ecb54670fa9415ab73b5e6904/n1/research/october_ym_majorana_20261124/native/quartic/full_native_first_quartic.md), sections Entire proof or independent AI assessment. (open pull request #53; proof note) — Complete first admissible fine fiber over the stated real coarse chart, on each native action separately.
+- [n1/research/october_ym_majorana_20261124/native/quartic/independent_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/82d12062cac7fd1ecb54670fa9415ab73b5e6904/n1/research/october_ym_majorana_20261124/native/quartic/independent_scope_review.md), sections Entire proof or independent AI assessment. (open pull request #53; scope review) — Complete first admissible fine fiber over the stated real coarse chart, on each native action separately.
+- [n1/research/october_ym_majorana_20261124/native/quartic/full_native_first_quartic_scoring_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/82d12062cac7fd1ecb54670fa9415ab73b5e6904/n1/research/october_ym_majorana_20261124/native/quartic/full_native_first_quartic_scoring_review.md), sections Entire proof or independent AI assessment. (open pull request #53; scope review) — Complete first admissible fine fiber over the stated real coarse chart, on each native action separately.
 
 ### C08
 

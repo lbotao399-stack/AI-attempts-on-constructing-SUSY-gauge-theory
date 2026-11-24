@@ -4,8 +4,8 @@
   "milestone_count": 75,
   "total_points": 100,
   "route_scores": {
-    "native_original": 26,
-    "native_corners": 26,
+    "native_original": 27,
+    "native_corners": 27,
     "wilson_majorana": 40
   },
   "main_only_route_scores": {
@@ -46,8 +46,8 @@
       "count": 18,
       "budget": 25,
       "scores": {
-        "native_original": 9,
-        "native_corners": 9,
+        "native_original": 10,
+        "native_corners": 10,
         "wilson_majorana": 16
       }
     },
@@ -88,15 +88,15 @@
   "status_counts": {
     "native_original": {
       "blocked": 0,
-      "complete": 25,
+      "complete": 26,
       "open": 30,
-      "partial": 20
+      "partial": 19
     },
     "native_corners": {
       "blocked": 0,
-      "complete": 25,
+      "complete": 26,
       "open": 33,
-      "partial": 17
+      "partial": 16
     },
     "wilson_majorana": {
       "blocked": 0,
