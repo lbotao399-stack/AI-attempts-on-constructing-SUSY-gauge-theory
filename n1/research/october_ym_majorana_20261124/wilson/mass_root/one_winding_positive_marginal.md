@@ -1,0 +1,30 @@
+# Positivity of the whole single temporal-holonomy marginal at fixed thermal volume
+
+Use the original Wilson–Majorana thermal torus with fixed periods $N_\mu\ge3$, $V=\prod_\mu N_\mu$ and $|m|\le1/2592$. Fix a spatial site and let $H_0$ be its complete fundamental temporal Polyakov holonomy. There exists $g_V>0$, uniform in $m$ and in the site, for which the original signed normalized marginal of $H_0$ has an everywhere strictly positive density with respect to probability Haar whenever $0<g<g_V$. In particular, for every bounded measurable joint function $f$ of the entries of this one holonomy,
+$$
+ |\langle f(H_0)\rangle_m|\le\|f\|_\infty ,
+ \qquad \left\| (H_0)_*\nu_m\right\|_{\rm TV}=1.                        \tag{1}
+$$
+The full spacetime gauge links and Majorana polynomial are integrated, with the original signed vacuum denominator.
+
+## Conditional positive mass on every fiber
+
+Root the nonwrapping spatial-temporal tree at the base of this loop and keep its straight axis paths as in the [center theorem](thermal_center_limit.md). The four winding holonomies $H_\mu$ are separate probability-Haar coordinates. The other $3V-3$ group elements are the independent noncycle displacements in (2) there. Rooted tree gauge leaves the based winding matrix itself unchanged. Accordingly fixing $H_0=h$ is ordinary product-Haar disintegration and leaves $9V$ real coordinates. Let $I_+(h),I_-(h)$ be the unnormalized conditional integrals of the positive and negative parts of the actual Pfaffian, with the physical Wilson weight. Their difference divided by the original partition is the required density. It is continuous in $h$ by integration on compact fibers.
+
+For every $h$, choose a commuting flat configuration with $H_0=h$, $H_1=\exp(i\pi n\cdot\sigma/3)$ on an axis $n$ of $h$, and other windings and displacements identity. For central $h$ any fixed axis suffices. The two charged adjoint directions acquire spatial twist $\pm2\pi/3$ along direction one; hence no Wilson eigenmode in either line can have all sines zero and all momenta zero. A $\pi$ component already costs two in the Wilson mass. The neutral color has the original thermal gap. The compact reference family therefore has positive Pfaffian bounded below uniformly in $m$ and $h$, by the [flat sign calculation](regular_flat_response.md). At each such point take independent Haar balls of chord radius $g$ in the remaining $3V$ group elements. Their joint mass is at least $c_Vg^{9V}$ by Haar invariance. Uniform Lipschitz continuity of the Pfaffian on the finite-dimensional compact domain preserves half the positive lower bound there for small $g$. Since the reference is flat, every plaquette chord in the ball is bounded by $C_V g$, giving $S_W\le C_Vg^2$. This proves
+$$
+                        I_+(h)\ge c_V g^{9V}                              \tag{2}
+$$
+uniformly on the whole group. Choosing an axis for each $h$ only exhibits the reference ball on its particular fiber.
+
+## Negative mass on the chosen fiber
+
+The [actual negative-sector analysis](thermal_negative_weight.md) confines all negative Pfaffians at sufficiently small action to a fixed neighborhood of the exceptional flats and mass zero. At an exceptional flat $h$ has fundamental angle $\pi/2$ modulo $\pi$ and hence is noncentral. The other three holonomies are central. On a small neighborhood take $h$ itself as the fixed matrix and $n$ as its imaginary quaternion unit direction; $|\sin\theta_0|$ is uniformly bounded below. For each of the three *other* fundamental holonomies choose its nearer center sign, and resolve the imaginary vector into a scalar component parallel to $n$ and two real components perpendicular to $n$. Near its center these are smooth Cartesian coordinates with uniformly bounded Haar density. The three parallel coordinates vary over bounded intervals. The six perpendicular components together with the $9V-9$ exponential displacement coordinates form $d=9V-3$ real normal coordinates $y$. The commutators with the fixed $h$ alone control all six perpendicular components, since their fundamental chords are twice the norms of the corresponding quaternion cross products. The [tree action comparison](thermal_center_limit.md) yields $S_W\ge c_V|y|^2$ uniformly even after $h$ is fixed; the product-Haar Jacobians are bounded above. The orthonormal frames on $n^\perp$ can be chosen in finitely many charts.
+
+Setting $y=0$ gives a true flat field on the very same $h$ fiber. The distance along its normal segment to the configuration is at most $C_V|y|$. At a negative Pfaffian the [eight-singular-value argument](thermal_negative_weight.md) gives $P_m^-(U)\le C_V|y|^4$ here: either the reference flat operator is singular, or a root on that segment forces a flat singular value at most $C_V|y|$. Its neutral sector is gapped and its charged modes occur in opposite-color pairs of four spin eigenvalues each. Singular-value continuity and the original skew Pfaffian normalization give the fourth power. This proof is pointwise and remains valid under the holonomy disintegration. The three parallel coordinates have bounded volume, so without needing any further angular restrictions
+$$
+ I_-(h)\le C_V \int_{\mathbb R^d}|y|^4 e^{-c_V|y|^2/g^2}\,dy
+                  +C_Ve^{-c'_V/g^2}
+ \le C'_V g^{9V+1}+C'_V e^{-c'_V/g^2}.                                \tag{3}
+$$
+Outside the low-action patches negativity requires the uniformly positive action in the exponential remainder. If $h$ lies outside their temporal-angle range the same remainder alone suffices. All constants in (2)–(3) are independent of the conditioned value and of the mass. Their ratio gives $I_-(h)/I_+(h)\le C_Vg$ for sufficiently small $g$. Equations (2)–(3) then prove (1), including where the thermal Dirac matrix on individual backgrounds has zero modes. Translation of the tree base covers every single spatial site. A simultaneous prescription of several distinct Polyakov loops, or uniformity along the physical four-dimensional refinement, needs additional estimates.

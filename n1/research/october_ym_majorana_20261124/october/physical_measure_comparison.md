@@ -1,0 +1,22 @@
+# A signed source comparison with the October Wilson law at fixed thermal volume
+
+Li Botao, human operator. OpenAI Codex. Use the same defining-representation Wilson probability law as in the [October reconstruction](reconstruction.md), with $\beta=4/g^2$ on a fixed four-torus. Denote it by $\mu_\beta$. Take the original antiperiodic thermal Wilson gluino at any real $-1\le m\le1$. Rotating the fine spinors by the adjoint of the gauge transformations fixing the [nonwrapping tree](../wilson/mass_root/thermal_center_limit.md) expresses every compact configuration in its own rooted frame. Let $P_m(U)$ denote its oriented vacuum Pfaffian there and let $P_{m,2k}(U)$ denote the whole unnormalized alternating tensor of $2k$ original insertions. Write $P_m(I)>0$ and $P_{m,2k}(I)$ for the free thermal values. These are identical at all sixteen central seam representatives because the center acts trivially on adjoint spinors.
+
+The vector-measure comparison below uses the supremum of the tensor over unit rows at each field. The common signed denominator is the original gauge-averaged Pfaffian. For all sufficiently small $g$ at fixed volume,
+$$
+ \int\left\|
+   \frac{P_{m,2k}(U)}{\int P_m\,d\mu_\beta}
+   -\frac{P_{m,2k}(I)}{P_m(I)}\right\|\,d\mu_\beta(U)
+       \le \frac{C_{V,k}}{\log(1/g)},\qquad 0\le k\le6V.             \tag{1}
+$$
+Consequently the same right side bounds the error against *every bounded measurable* gauge spectator of supremum one and every gauge-dependent row family of norm at most one in the original signed functional. One must evaluate those very same rows and spectator under the pure gauge law on the right, with the free fermion tensor pulled back by the actual tree frames. This keeps their complete dependence on the gauge field. In particular, for $k=0$ (1) is a total-variation bound between the physical signed gauge marginal and the pure probability law at the very same coupling and cutoff.
+
+To prove it, note that the complete tensor and all fixed mass derivatives are polynomials in the finitely many link entries and $m$. In tree frames their tensor norms therefore have a common Lipschitz bound on the compact mass interval, including at a zero of $P_m(U)$. The [displacement and angular estimate (3)](../wilson/mass_root/thermal_center_limit.md) gives
+$$
+ \int\|P_{m,2k}(U)-P_{m,2k}(I)\|\,d\mu_\beta\le C_{V,k}/\log(1/g).
+$$
+The same inequality for $k=0$ and the positive minimum of the original free thermal Pfaffian bound the reciprocal of $\int P_m\,d\mu_\beta$ uniformly on the mass interval. Subtract the two fractions to obtain (1). Restoring the gauge frames is a unitary change on every row. The argument also gives (1) after any fixed number of mass derivatives of the two tensor ratios. It uses absolute complementary minors and retains exact zero modes before the gauge integration.
+
+**Sharpness of the gauge comparison.** Keep $m=0$, or $m$ in a sufficiently small fixed neighborhood of zero. On the flat field whose spatial holonomies are identity and whose temporal holonomy is $i\sigma_3$, the thermal seam cancels in the transverse adjoint color plane. At $m=0$ the eight constant transverse spinors yield $P_0=0$, while $P_0(I)>0$. The exceptional flat point is regular as a commuting holonomy tuple. By continuity there is a compact positive-volume patch of regular angular parameters, independent of these small $m$, with $P_m(\theta)<P_m(I)/3$. Take a fixed neighborhood of its interior small enough that the same bound with $1/2$ holds for the complete gauge fields in that neighborhood. By the regular tubular integration in the [flat response theorem](../wilson/mass_root/regular_flat_response.md), that neighborhood has pure probability at least $c_V/\log(1/g)$ for sufficiently small $g$. The signed normalization on the left of (1) tends to $P_m(I)$ uniformly. The integrand of (1) at $k=0$ is bounded below by a positive constant on this patch. The gauge total-variation norm thus lies between $c_V/\log(1/g)$ and $C_V/\log(1/g)$ near zero mass. Even a fixed bounded spectator supported in the patch detects the difference at this order.
+
+The comparison uses the finite bare Wilson law common to both projects. Its constants depend on the thermal cutoff and volume. Carrying the October continuum construction to the physical supersymmetric trajectory requires control of that dependence and the full source hierarchy through changing scales.

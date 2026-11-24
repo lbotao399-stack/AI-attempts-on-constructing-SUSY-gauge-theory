@@ -16,6 +16,8 @@ Here the brackets extract the stated hopping power from that Hessian and $I_6$ i
 
 The [integrated gauge response](october/integrated_gauge_response.md) applies the same October moment identity to the full first-block scalar Hessian, including its connected gauge covariance. It proves the three position-moment cancellations on the covering lattice at fixed coupling after matching the 21 curvature coefficients.
 
+The [independent SU(2) calculation](october/su2_dimension_and_trace.md) compiles the Lie dimension, centered-trace color factor, adjoint Casimir and pure coupling slope against the pinned foundational modules. The [fixed-volume gauge comparison](october/physical_measure_comparison.md) bounds the full signed Majorana source error against every bounded gauge spectator under the pure Wilson law at the same coupling.
+
 ## Mass and compact collars
 
 | Result | Domain and outstanding estimate |
@@ -58,6 +60,18 @@ The [prescribed-terminal estimate](wilson/signed_window/prescribed_terminal_sour
 
 The [unconstrained thermal center limit](wilson/mass_root/thermal_center_limit.md) gives the pure Wilson fixed-volume partition scale $g^{9V-3}\log(1/g)$ for $V$ fine sites, an equal mixture of the sixteen central holonomies, and the full original signed free-thermal source limit. The [fixed-volume sign estimate](wilson/mass_root/thermal_negative_weight.md) bounds the negative-Pfaffian contribution uniformly in the signed mass. [Center-limit review](wilson/mass_root/thermal_center_limit_review.md) The [unpinned short-path mass condition](wilson/mass_root/unpinned_local_mass.md) has a unique simple zero on each sufficiently weakly coupled fixed thermal torus. On the $3^4$ thermal torus its [bare zero divided by $g^2$](wilson/mass_root/unpinned_mass_coefficient.md) tends to $-26818368031416097/134318082943088352$, including the noncommuting holonomy contribution. [Independent calculation](wilson/mass_root/unpinned_mass_coefficient_review.md) The [on-shell perturbative calculation](wilson/mass_root/taniguchi_mass.md) recovers the one-loop mass shift in Taniguchi's conventions. Two interval calculations enclose its positive coefficient in the paper's units between 51.434711787860 and 51.434711789809. [Quadrature proof](wilson/mass_root/ward_mass_quadrature.md) · [Independent quadrature and normalization review](wilson/mass_root/ward_mass_quadrature_review.md)
 
+The [separated two-current Ward condition](wilson/mass_root/separated_point_split_ward_mass.md) uses the original clover gluino-glue spectator and two spin projections. On the thermal $32^4$ torus at time separation 15, its simple interacting zero has a weak-coupling limit strictly between $-1/5800$ and $-1/6000$. The [ordered refinement](wilson/mass_root/separated_ward_refinement.md) computes the leading $N^{-4}$ displacement at a fixed fraction of the period and includes the harmonic curvature mode. [Ordered-refinement review](wilson/mass_root/separated_refinement_review.md) · [Full momentum-sum review](wilson/mass_root/separated_point_split_ward_review.md) · [Exact site-space review](wilson/mass_root/separated_ward_real_space_review.md)
+
+For $0<g\le\exp[-\exp(N^5)]$, the [simultaneous signed estimate](wilson/mass_root/simultaneous_signed_ward.md) places the genuine Ward zero on every sufficiently fine thermal lattice. On this sequence the [full original source comparison](wilson/mass_root/simultaneous_free_hierarchy.md) gives the massless free thermal Pfaffians for smooth physical gluino rows and the central values for polynomial-length Wilson loops. The [scope review](wilson/mass_root/simultaneous_signed_ward_review.md) tracks the constants as the number of fine links grows. At physical logarithmic running the [spectral count](wilson/mass_root/physical_singular_multiplicity.md) bounds the fraction of exceptionally small singular pairs for bare masses of order the squared coupling; control of the first pairs remains open.
+
+The [two-hop coefficient on growing volumes](wilson/mass_root/thermal_mass_coefficient_volume_limit.md) lies strictly between $-1/3$ and $-1/40$ after taking weak coupling first. The [comparison with the axial and supersymmetry subtraction](wilson/mass_root/iterated_mass_distinction.md) rules out equality of the two coefficients. [Independent interval review](wilson/mass_root/iterated_mass_distinction_review.md)
+
+The [regular-flat holonomy response](wilson/mass_root/regular_flat_response.md) gives the first source correction relative to a winding test. The [absolute coefficient](wilson/mass_root/absolute_center_response.md) fixes the $1/\log(1/g)$ normalization at fixed volume. [Full Haar normalization](wilson/mass_root/absolute_center_normalization.md) · [Angular coefficient review](wilson/mass_root/absolute_center_response_review.md) · [Exact leading variation distance](wilson/mass_root/physical_measure_comparison_review.md) · [Charged determinant review](wilson/mass_root/regular_flat_response_review.md)
+
+At fixed thermal volume the [eight-mode estimate](wilson/mass_root/exceptional_flat_source_tail.md) controls both signs of the interacting Pfaffian and all source degrees at the exceptional holonomies. The [external-charge partition bounds](wilson/mass_root/signed_static_bound.md) hold uniformly over the representation, including arbitrarily many adjoints. Each [single temporal winding](wilson/mass_root/one_winding_positive_marginal.md) has a positive signed marginal at sufficiently weak coupling, uniformly over its prescribed value.
+
+The [temporal gauge force](wilson/signed_window/temporal_force_transfer.md) acts by the local Fock generator after signed integration. Its second derivative includes the Wilson action contact. [Transfer review](wilson/signed_window/temporal_force_transfer_review.md)
+
 The [full-time source estimate](wilson/signed_window/full_time_restricted_sources.md), [temporal plaquette insertions](wilson/signed_window/temporal_plaquette_transfer.md), [local singlet terms](wilson/signed_window/local_forest_transfer.md) and [forest review](wilson/signed_window/transfer_forest_review.md) use the original signed physical thermal trace. The [static-sector comparison](wilson/signed_window/static_spatial_transfer.md) relates the complete adjoint partition ratio to a second spatial spin structure. The [thermal spin-seam limit](wilson/signed_window/free_spin_limit.md) evaluates its free continuum reference with certified bounds. The [screening calculation](wilson/signed_window/static_screening.md) tests local gauge and matter frames in the actual electric transfer.
 
 ## The variational action and a flat thermal resonance
@@ -82,7 +96,7 @@ python3 -I -B collar/verify_gaussian_forest.py
 These six programs passed. The two moment programs agree on all 168 four-hop and 5,120 six-hop closed walks. The collar replays cover 1,360 marked controls and 759 tree-interpolation monomials. The finite checks cover only their stated identities. The compact extraction proof and its C13 review are linked above.
 
 
-To run every finite replay in this packet from its directory, use the project Python environment with NumPy and SymPy installed.
+To run every finite replay in this packet from its directory, use the project Python environment with NumPy, SciPy and SymPy installed.
 
 ```sh
 find . -name '*.py' -exec python3 -I -B {} \;

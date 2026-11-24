@@ -1,0 +1,47 @@
+"""Compile the SU(2) exercises using built public October objects without rebuilding them."""
+import argparse
+import os
+from pathlib import Path
+import subprocess
+import tempfile
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("october_package", type=Path, help="the official submissions/openai-20261028 directory")
+    parser.add_argument("--lake", default="lake")
+    parser.add_argument("--dimension-only", action="store_true")
+    parser.add_argument("--review-objects", type=Path, help="official run's review-objects directory")
+    parser.add_argument("--common-witness", type=Path, default=Path(__file__).with_name("CommonWitness.lean"))
+    args = parser.parse_args()
+    source = args.october_package.resolve() / "submission"
+    here = Path(__file__).resolve().parent
+    if not args.dimension_only:
+        if args.review_objects is None:
+            parser.error("the witness check requires --review-objects from the official review run")
+        for name in ("CombinedAcceptance", "OPECheck"):
+            if not (args.review_objects / (name + ".olean")).is_file():
+                parser.error(f"official review object is missing: {name}.olean")
+        if not args.common_witness.is_file():
+            parser.error("supply the seeded CommonWitness.lean via --common-witness")
+    def lake(*items):
+        return subprocess.check_output([args.lake, "env", *items], cwd=source, text=True).strip()
+    lean = lake("which", "lean")
+    base = lake("printenv", "LEAN_PATH")
+    # The submission's lake env may use relative search paths rooted at 'source'.
+    sources = [here / "SU2Dimension.lean"]
+    with tempfile.TemporaryDirectory(prefix="october-su2-") as output:
+        paths = [output]
+        if not args.dimension_only:
+            paths.append(str(args.review_objects.resolve()))
+            sources += [args.common_witness.resolve(), here / "SU2TraceWitness.lean"]
+        env = dict(os.environ, LEAN_PATH=os.pathsep.join(paths + [base]), LEAN_NUM_THREADS="1")
+        for item in sources:
+            print("Checking", item.name, flush=True)
+            subprocess.run([lean, "-j1", "--root=" + str(item.parent), "-o",
+                            str(Path(output) / (item.stem + ".olean")), str(item)],
+                           cwd=source, env=env, check=True)
+
+
+if __name__ == "__main__":
+    main()
