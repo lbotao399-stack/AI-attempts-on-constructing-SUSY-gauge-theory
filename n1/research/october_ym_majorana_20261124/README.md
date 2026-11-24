@@ -14,6 +14,8 @@ $$
 
 Here the brackets extract the stated hopping power from that Hessian and $I_6$ is the six-plane identity. Two exact enumerations reproduce every entry. Compact gauge integration adds a connected covariance term. [Independent scope review](october/moment_review.md)
 
+The [integrated gauge response](october/integrated_gauge_response.md) applies the same October moment identity to the full first-block scalar Hessian, including its connected gauge covariance. It proves the three position-moment cancellations on the covering lattice at fixed coupling after matching the 21 curvature coefficients.
+
 ## Mass and compact collars
 
 | Result | Domain and outstanding estimate |
@@ -30,9 +32,15 @@ The relative logarithm also admits connected [moving soft-chord insertions](wils
 
 ## Two physical blocks and the massless endpoint
 
-At the second compact step the exact fine pin is $(Q_2Q_1)^\dagger Q_2Q_1/4$. The [comparison gap](wilson/depth_two/cross_scale_gap.md), [conditional Pfaffian tail](wilson/depth_two/physical_edge_tail.md) and [physical alignment](wilson/depth_two/physical_alignment.md) give a bound on the expected number of singular values below the good-history gap. Three leaf rotations yield a [fractional inverse moment](wilson/depth_two/three_leaf_inverse_moment.md). The [independent sphere estimate](wilson/depth_two/three_leaf_review.md) proves that every order strictly between zero and $1/8$ is bounded uniformly in volume, nonnegative mass and coupling on each fixed positive ray $t=\kappa\beta$. This statement integrates the final gauge links with zero final Majorana field and original sources. The [entropy estimate](wilson/depth_two/entropy_all_depths.md) controls the original fine plaquette energy at every finite blocking depth.
+At the second compact step the exact fine pin is $(Q_2Q_1)^\dagger Q_2Q_1/4$. The [comparison gap](wilson/depth_two/cross_scale_gap.md), [conditional Pfaffian tail](wilson/depth_two/physical_edge_tail.md) and [physical alignment](wilson/depth_two/physical_alignment.md) give a bound on the expected number of singular values below the good-history gap. Three leaf rotations yield a [fractional inverse moment](wilson/depth_two/three_leaf_inverse_moment.md). The [independent sphere estimate](wilson/depth_two/three_leaf_review.md) proves that every order strictly between zero and $1/8$ is bounded uniformly in volume, nonnegative mass and coupling on each fixed positive ray $t=\kappa\beta$. This statement integrates the final gauge links with zero final Majorana field and original sources. The [entropy estimate](wilson/depth_two/entropy_all_depths.md) controls the original fine plaquette energy at every finite blocking depth. The [nested inverse-moment estimate](wilson/depth_two/all_depth_inverse_moment.md) and [review](wilson/depth_two/all_depth_inverse_review.md) include the dependence on depth and the prescribed final gauge links.
 
 The [complete history calculation](wilson/intrinsic/iterated_cycle_body.md) gives the exact repeated contact, an eight-zero-mode history at two steps and an intrinsic scalar estimate on a coarse cycle. On the native route the [one-site action](native/site/mixed_site_action.md) and [full deconvolution](native/deconvolution/deconvolved_density.md) identify the site mass coordinate and the two-site rank obstruction. The all-site soft mass remains open.
+
+## Signed unlifted Wilson sources
+
+A [finite-volume rare-event estimate](wilson/signed_window/sign.md) bounds the absolute-to-signed partition ratio and every complementary Majorana minor on an explicit negative bare-mass interval. On physical logarithmic refinement this interval has width proportional to the squared bare coupling, with an explicit small constant. The normalized original physical source rows vanish there with a bound at each degree. The location of the critical soft mass relative to this interval is open. [Rare-event review](wilson/signed_window/sign_review.md) · [Source and normalization review](wilson/signed_window/source_review.md)
+
+The [pointwise minor comparison](wilson/signed_window/minor_domination.md) gives an alternative valid on arbitrary volumes, with its explicit volume cost. For repeated blocks, the [source-weighted interface bound](wilson/later_collars/complete_penultimate_tail.md) and [connected fermion contractions](wilson/later_collars/joined_fermion_collars.md) retain the local covariance attachments. The gauge scalar on every rough collar still needs its own relative estimate. [Independent review](wilson/later_collars/review.md)
 
 ## Replays
 
