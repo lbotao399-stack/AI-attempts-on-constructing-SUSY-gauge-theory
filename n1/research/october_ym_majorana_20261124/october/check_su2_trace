@@ -29,7 +29,7 @@ def main():
     lean = lake("which", "lean")
     base = lake("printenv", "LEAN_PATH")
     # The submission's lake env may use relative search paths rooted at 'source'.
-    sources = [here / name for name in ("SU2Dimension.lean", "PureRunning.lean", "SignedKernel.lean")]
+    sources = [here / name for name in ("SU2Dimension.lean", "PureRunning.lean", "PhysicalScale.lean", "SignedKernel.lean")]
     with tempfile.TemporaryDirectory(prefix="october-su2-") as output:
         paths = [output]
         if not args.dimension_only:

@@ -1,0 +1,205 @@
+{
+  "upstream_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "stage": "independent compilation of review modules with available submission dependencies",
+  "toolchain": "leanprover/lean4:v4.32.0",
+  "completed": 19,
+  "registered": 43,
+  "modules": [
+    {
+      "name": "YangMills.OSRecon.Vendored.Spacetime",
+      "source_sha256": "efcaee7bec7c942981d730ad127950a1d3862fc33380d17258d03fe1692f0668",
+      "exit": 0,
+      "axiom_reports": {}
+    },
+    {
+      "name": "YangMills.OSRecon.Vendored.TensorProduct",
+      "source_sha256": "78cbd9de644663ed556c3f05f752a040128e7882af28e9627da50a3f5b39f06e",
+      "exit": 0,
+      "axiom_reports": {}
+    },
+    {
+      "name": "YangMills.OSRecon.Vendored.ZeroDiagonal",
+      "source_sha256": "160576436d6e809bdf249d1029033ec11f08c7836f63f488d297296dcdc4284d",
+      "exit": 0,
+      "axiom_reports": {}
+    },
+    {
+      "name": "YangMills.OSRecon.Vendored.OSConj",
+      "source_sha256": "d717b96a013c4f8850e7b5315bdaf97287aeacd5a8cec3382e1a4e34b806f880",
+      "exit": 0,
+      "axiom_reports": {}
+    },
+    {
+      "name": "YangMills.OSRecon.Vendored.Axioms",
+      "source_sha256": "a0e70dabf0c0ef181193cebdd26ce688e5f431ecbe159e9160ff06e0b6699089",
+      "exit": 0,
+      "axiom_reports": {}
+    },
+    {
+      "name": "ImportedCenterWeights",
+      "source_sha256": "0df3139e83cc4dea488b032f686689e1b6546aecebb49eb5a60240e725583961",
+      "exit": 0,
+      "axiom_reports": {}
+    },
+    {
+      "name": "ImportedDiagonalFlatBounds",
+      "source_sha256": "0dfa0b6b39af9009d848e0d9293cf695a9e69735e6e32d3a8c0ef218651b5ecb",
+      "exit": 0,
+      "axiom_reports": {}
+    },
+    {
+      "name": "ImportedSchwartzDomain",
+      "source_sha256": "da32cc3c49063f761648b6f5792caf431ac9a3a1111559fd21ae18e1cb4e1e11",
+      "exit": 0,
+      "axiom_reports": {}
+    },
+    {
+      "name": "ImportedSchwartzProduct",
+      "source_sha256": "a327d573d777d2552f520c3e8c684c0c1e49ae0a3f61858326f039fc009f8e51",
+      "exit": 0,
+      "axiom_reports": {}
+    },
+    {
+      "name": "ImportedSchwartzCutoffs",
+      "source_sha256": "6f6fdb12027c5de0654c8733a8a7f25d37c033cbbd8ffb1db9cdced1eb9077ad",
+      "exit": 0,
+      "axiom_reports": {}
+    },
+    {
+      "name": "ImportedReflectionApproximation",
+      "source_sha256": "9f6ad873fd0df355dcb3a02d62478dda666a5f323bcd72007d5d4d012d3df20f",
+      "exit": 0,
+      "axiom_reports": {}
+    },
+    {
+      "name": "YangMills.OSRecon.Growth",
+      "source_sha256": "9ceba1c37449effbb1aae62623ceb8aa7ad333f75e1ba95d76c005e3a9f29840",
+      "exit": 0,
+      "axiom_reports": {}
+    },
+    {
+      "name": "ImportedAFGauge",
+      "source_sha256": "136d59e698dde46cdf99e1fa37ce2b94ee210053f0d5f9b2e3b37938f3d4cfd7",
+      "exit": 0,
+      "axiom_reports": {}
+    },
+    {
+      "name": "ImportedAFSpecification",
+      "source_sha256": "a80bf741dd9f71a7ee465601f253a6d09fd2ade88dd4acae2d0446013cab86eb",
+      "exit": 0,
+      "axiom_reports": {}
+    },
+    {
+      "name": "CommonScaleAudit",
+      "source_sha256": "ac9b14ad7532a98156eecd33a29ee05647f5798f2ea0c5f3d13a2d6c711d41d5",
+      "exit": 0,
+      "axiom_reports": {
+        "YMReview.CommonScale.reference_spacing": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMReview.CommonScale.physical_side": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMReview.CommonScale.reference_coupling": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMReview.CommonScale.same_reference_coupling": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMReview.CommonScale.positive_common_reference": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMReview.CommonScale.shared_kinetic_paths": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMReview.CommonScale.normalized_kinetic_metric": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMReview.CommonScale.normalized_loop_jets": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMReview.CommonScale.normalized_regular_remainders": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMReview.CommonScale.reference_insertion": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMReview.CommonScale.same_insertion_readout": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMReview.CommonScale.calibrated_reset": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "name": "WardFormulationAudit",
+      "source_sha256": "5943d1d891f931404368d63a5b75e86e07b2c8a0c85b7df79aa2cb6056b48682",
+      "exit": 0,
+      "axiom_reports": {
+        "YMReview.WardAudit.windows_exist": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMReview.WardAudit.phase_translation_derivative": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMReview.WardAudit.phase_translation_integrable": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMReview.WardAudit.phase_window_independent": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "name": "ImportedLGTData",
+      "source_sha256": "7e1ff512f0112e0d355033bdc84a49c7b19c1b92b029a4c2cc2a45a8ada47b04",
+      "exit": 0,
+      "axiom_reports": {}
+    },
+    {
+      "name": "LGTWilsonBridge",
+      "source_sha256": "59a4c89ba23ad012d9d2e893cf1da936cdeae0b40e0fac423ccf149ae8b80962",
+      "exit": 0,
+      "axiom_reports": {}
+    },
+    {
+      "name": "OPESpec",
+      "source_sha256": "3ea7ffb5f7b386036ddb9bab7753d5bcc3e198853aee70b09f06be67891813dc",
+      "exit": 0,
+      "axiom_reports": {}
+    }
+  ]
+}
