@@ -496,17 +496,18 @@
       "route": "wilson_majorana",
       "priority": 1,
       "entry_level": false,
-      "summary": "Continue the reviewed Wilson score 35 toward 40 through C07/C12/C13, using the actual 244-link averaged compact law, complete source polynomial and unchanged milestone criteria.",
+      "summary": "Continue the reviewed Wilson score 36 toward 40 through unchanged C12/C13, preserving the complete compact gauge and Majorana/source problem. The earlier C07 point is accepted; bounded compact/source joining results receive zero further credit.",
       "prerequisites": [
         "Read current main coordination instructions and Issue 27; the live assignee is the human owner. Preserve the separate existing task records for C07 and C12.",
-        "Use the reviewed 35-point assessment d64c0cdffbe046fd4fdcd7042a754d156ff189d6 and proof 724a2c5c7779f23ca1ae4438220ff155008e53eb; concurrent integration 76cceaa005b497bf3355ed6ad472d33e68477444 preserves those scientific inputs.",
+        "Use current input 3a1ef24ce9aa14136449c3935b159c9be1332f9c, preserving its native-original C09 point and totals 25/26/36. The historical 35-point start remains recorded in Issue 27 and earlier proof 724a2c5c7779f23ca1ae4438220ff155008e53eb. Read concurrent PRs 52, 54 and 57 before claiming novelty or transferring their hypotheses.",
         "Retain all 244 nonforest links, 80 forest Haar variables per cell, the full Majorana field and every original source/contact factor. Distinguish lifted and physical Pfaffian laws."
       ],
       "deliverables": [
         "Prove compact coercivity and complete source-weighted bounds for the actual 81-path averaged normalized kernel; specify exact remaining connected estimates.",
         "Calculate the full quartic under that law, including all 495 finite-torus coefficients, complete physical-source identities and an independently different exact replay.",
         "Fix the actual forest transformation and a complete coefficient extraction scheme; retain all scalar and higher-fermion terms.",
-        "Provide separate AI scope reviews, explicit obstructions, frozen-map accounting and blob-pinned evidence. The stage40 name denotes a target, not a score."
+        "Provide separate AI scope reviews, explicit obstructions, frozen-map accounting and blob-pinned evidence. The stage40 name denotes a target, not a score.",
+        "Construct actual compact changes with full Haar Jacobians and genuine coefficient support; prove complete connected source estimates and changing normalized-reference bounds, retaining explicit scalar compensation and later-family gates."
       ],
       "acceptance": [
         "Every finite certificate states its full field count and checks only its declared finite identities; volume/scale claims have separate written arguments.",
@@ -520,7 +521,7 @@
         "No cross-route credit for preserved concurrent native research. Internal AI review is not external human refereeing."
       ],
       "depends_on": [],
-      "source_commit": "d64c0cdffbe046fd4fdcd7042a754d156ff189d6",
+      "source_commit": "3a1ef24ce9aa14136449c3935b159c9be1332f9c",
       "sources": [
         {
           "path": "n1/milestones/catalog.md",
@@ -537,11 +538,24 @@
         {
           "path": "n1/research/stage35_followup_20261124/compact/loop_reference_realization.md",
           "ref": "724a2c5c7779f23ca1ae4438220ff155008e53eb"
+        },
+        {
+          "path": "n1/milestones/ledger.json",
+          "ref": "3a1ef24ce9aa14136449c3935b159c9be1332f9c"
+        },
+        {
+          "path": "n1/research/stage40_joining_20261124/README.md",
+          "ref": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b"
+        },
+        {
+          "path": "n1/research/stage40_joining_20261124/score_audit.md",
+          "ref": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b"
         }
       ],
       "file_scope": [
         "n1/research/stage40_20261124/",
-        "n1/milestones/"
+        "n1/milestones/",
+        "n1/research/stage40_joining_20261124/"
       ],
       "issue_number": 27
     }

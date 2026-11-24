@@ -1,0 +1,58 @@
+{
+  "passed": true,
+  "scope": "Finite exact geometry and symbolic mixed coefficient; no analytic proof is certified by this program",
+  "input_commit": "3a1ef24ce9aa14136449c3935b159c9be1332f9c",
+  "fine_periods": [
+    6,
+    6,
+    6,
+    6
+  ],
+  "fine_sites": 1296,
+  "cell_count": 16,
+  "forest_links_per_cell": 80,
+  "nonforest_links_per_cell": 244,
+  "first_edge": {
+    "site": [
+      2,
+      1,
+      1,
+      0
+    ],
+    "direction": 0
+  },
+  "second_edge": {
+    "site": [
+      3,
+      1,
+      1,
+      0
+    ],
+    "direction": 1
+  },
+  "plaquettes_checked": 7776,
+  "common_plaquettes": [
+    {
+      "base": [
+        2,
+        1,
+        1,
+        0
+      ],
+      "directions": [
+        0,
+        1
+      ],
+      "e_sign": 1,
+      "f_sign": 1
+    }
+  ],
+  "kernel_paths_checked": 5184,
+  "kernel_blocks_checked": 64,
+  "kernel_blocks_containing_both": 0,
+  "mixed_gauge_numerator": "8*(1 - cos(g/2))*cos(g/2)",
+  "mixed_free_coefficient": "1",
+  "finite_coupling_gauge_lower": "329/384",
+  "after_stated_pfaffian_bound_lower": "329/768",
+  "all_weak_upper_bound_for_every_positive_b": "1/3"
+}

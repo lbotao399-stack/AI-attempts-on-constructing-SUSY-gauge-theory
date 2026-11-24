@@ -1,0 +1,245 @@
+{
+  "date": "2026-11-24",
+  "operator": "Li Botao",
+  "ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "task_issue": 27,
+  "task_id": "stage40-wilson",
+  "route": "wilson_majorana",
+  "input_commit": "3a1ef24ce9aa14136449c3935b159c9be1332f9c",
+  "input_tree": "286c9e9deab9fda28e2d3d507287665524003d3e",
+  "input_non_pdf_text_blobs_verified": 462,
+  "environment": {
+    "python": "3.12.14",
+    "sympy": "1.14.0",
+    "platform": "Linux"
+  },
+  "commands": [
+    {
+      "command": "python3 -I -B n1/research/stage40_joining_20261124/fermion/verify_connected_strong_contractions.py",
+      "executed_by": "coordinating agent; independent author/reviewer replays are documented separately",
+      "exit_code": 0,
+      "result": "PASS",
+      "certificate": "fermion/connected_strong_contractions_certificate.json"
+    },
+    {
+      "command": "python3 -I -B n1/research/stage40_joining_20261124/background/verify_cross_cell_compensator.py",
+      "executed_by": "coordinating agent; independent author/reviewer replays are documented separately",
+      "exit_code": 0,
+      "result": "PASS",
+      "certificate": "background/cross_cell_compensator_certificate.json"
+    },
+    {
+      "command": "python3 -I -B n1/research/stage40_joining_20261124/compact/verify_compact_whitening.py",
+      "executed_by": "coordinating agent; independent author/reviewer replays are documented separately",
+      "exit_code": 0,
+      "result": "PASS",
+      "certificate": "compact/compact_whitening_certificate.json"
+    },
+    {
+      "command": "python3 -I -B n1/research/stage40_joining_20261124/background/verify_finite_depth_compact_whitening.py",
+      "executed_by": "coordinating agent; independent author/reviewer replays are documented separately",
+      "exit_code": 0,
+      "result": "PASS",
+      "certificate": "background/finite_depth_compact_whitening_certificate.json"
+    },
+    {
+      "command": "python3 -I -B n1/milestones/manage.py check",
+      "result": "PASS before evidence integration; 75 milestones, 100 points, route totals25/26/36"
+    },
+    {
+      "command": "python3 -I -B coordination/manage.py check",
+      "result": "PASS before snapshot refresh; 11 tasks, 10 PR snapshots, historical assessment bytes intact"
+    }
+  ],
+  "exact_coverage": {
+    "full_majorana_coordinates": 36,
+    "independent_original_sources": 36,
+    "source_coefficients_directly_checked": 192,
+    "covariance_derivative_comparisons": 1152,
+    "interpolation_monomials_total_degree_at_most_18": 1330,
+    "labelled_trees_vertices2_through8": 280392,
+    "source_subsets_covered_by_exact_tensor_identity": 68719476736,
+    "all_source_subsets_individually_enumerated": false,
+    "fine_sites_in_cross_cell_control": 1296,
+    "plaquettes": 7776,
+    "normalized_kernel_paths": 5184,
+    "kernel_blocks": 64,
+    "kernel_blocks_containing_both_selected_links": 0,
+    "two_link_full_hessian_entries": 36,
+    "two_link_center_pairs": 4,
+    "exact_Cayley_denominator": "0",
+    "finite_depth_convolution_cases": 36,
+    "convolution_plus_residual_coefficients": 1872
+  },
+  "reviews": [
+    "review/joining_scope_review.md",
+    "review/reference_moment_independent_review.md",
+    "fermion/compact_whitening_cross_review.md",
+    "background/two_link_compact_change_independent_review.md"
+  ],
+  "supported_scores": {
+    "native_original": 25,
+    "native_corners": 26,
+    "wilson_majorana": 36
+  },
+  "new_packet_points": 0,
+  "review_scope": "Separately attributed internal AI reviews. No external human refereeing or formal verification. Finite checks prove only their executed identities; written analytic arguments retain all stated hypotheses.",
+  "remaining_gaps": [
+    "Full changing compact gauge–fermion connected norm with every scalar reference and source factor.",
+    "Physical scalar compensation satisfying a common union-collar budget.",
+    "Fixed support and analytic parameters compatible with the actual later interacting family and extraction."
+  ],
+  "provenance_checks": {
+    "forbidden_control_bytes": 0,
+    "relative_markdown_file_links_checked": 63,
+    "missing_relative_file_links": 0,
+    "manifest_excludes_its_own_hash": true
+  },
+  "concurrent_work": "concurrent_work.md records PR52 core overlap and complementary open PR54/57 inputs without claiming their acceptance.",
+  "files": [
+    {
+      "path": "n1/research/stage40_joining_20261124/README.md",
+      "bytes": 11559,
+      "sha256": "f297c6eeaff257e9639f9beb12fda019fedfbc70e174d78f5f69ce07716a6c37",
+      "git_blob_sha": "c559735a661b487cc00d9d906fa9b120f345aa42"
+    },
+    {
+      "path": "n1/research/stage40_joining_20261124/background/analytic_normalized_compact_reference.md",
+      "bytes": 12497,
+      "sha256": "4fd5ec66de6607dc9c9333c9cdee98c5ae26e0c28de1071cd5fc23c278db57db",
+      "git_blob_sha": "ea73d61c9fdb08936d4cd876decee598b3e95936"
+    },
+    {
+      "path": "n1/research/stage40_joining_20261124/background/cross_cell_compensator_certificate.json",
+      "bytes": 1122,
+      "sha256": "f8a06e6406f2d31bf839a78865f16e180bdb173396a787a4327fd6c0fc4aae33",
+      "git_blob_sha": "2c8c02f83c95a38749fe4430070d576b11db1902"
+    },
+    {
+      "path": "n1/research/stage40_joining_20261124/background/cross_cell_compensator_obstruction.md",
+      "bytes": 8962,
+      "sha256": "bbb141d0c0e8b907b4b2c6ba876de332370c99966eb929f2eafe35dc991221de",
+      "git_blob_sha": "8810ac494061624c77a9406d2483bb0bf2af8adf"
+    },
+    {
+      "path": "n1/research/stage40_joining_20261124/background/finite_depth_compact_whitening.md",
+      "bytes": 25349,
+      "sha256": "0004df6c903e18f6b0cbce359ee6842c618fadca9f58e4ecc8a1faef8774ca03",
+      "git_blob_sha": "681a55153b5753a9a0323ff5b0a458802f89c0a2"
+    },
+    {
+      "path": "n1/research/stage40_joining_20261124/background/finite_depth_compact_whitening_certificate.json",
+      "bytes": 7409,
+      "sha256": "5c1c4f8a70e8badca3b909adb2adf42d2b7b37689e1d5dc48a241e47f9eb9311",
+      "git_blob_sha": "fc7deb1d8448946d2f210f8a5f0fbbde644be28e"
+    },
+    {
+      "path": "n1/research/stage40_joining_20261124/background/two_link_compact_change_independent_review.md",
+      "bytes": 4160,
+      "sha256": "0a4d058a71220aab8de5a7d1ede0f7aede4f341c911038b80a95dc5ff29306da",
+      "git_blob_sha": "a6e0958ba1e8e80efbd0971a760ce2be5647116f"
+    },
+    {
+      "path": "n1/research/stage40_joining_20261124/background/verify_cross_cell_compensator.py",
+      "bytes": 5904,
+      "sha256": "b2a80da44974ae2a2ed7044d875d3e23aae62c2c49b4e978b5ddc10ba18e13e5",
+      "git_blob_sha": "711b94e7c27e1ea8c4613271bfc694cad72e1124"
+    },
+    {
+      "path": "n1/research/stage40_joining_20261124/background/verify_finite_depth_compact_whitening.py",
+      "bytes": 4787,
+      "sha256": "cd864504ed23116cec34e3340deaa6775ffc86b62d4ba380caee18b34eeab0d4",
+      "git_blob_sha": "81c2fe1ed6d46bd67332d303e459cd1d1b279cbe"
+    },
+    {
+      "path": "n1/research/stage40_joining_20261124/background/work_packet.md",
+      "bytes": 4188,
+      "sha256": "695e51f42a1929d8fcca52513f470905bafb525ec1b473305514912f6baeb699",
+      "git_blob_sha": "95ed5c2e03e6c8c5bdd456de9e0cbfda7d3ba0dd"
+    },
+    {
+      "path": "n1/research/stage40_joining_20261124/compact/compact_whitening_certificate.json",
+      "bytes": 4951,
+      "sha256": "f5d355d1783749715698891331c46f4d2827d96015eb4d688ccce0a2e47f7d06",
+      "git_blob_sha": "e39dcc2c0710a57846e94fa669fe8a995e7e4358"
+    },
+    {
+      "path": "n1/research/stage40_joining_20261124/compact/exact_compact_whitening_and_cayley_pole.md",
+      "bytes": 11097,
+      "sha256": "843a1d778dcb97d17072a833afa4bd60b7f6070876f5bab4804ecfbf494709bd",
+      "git_blob_sha": "298a635af6a0ad2232cb926f4e600dacb00c40ae"
+    },
+    {
+      "path": "n1/research/stage40_joining_20261124/compact/verify_compact_whitening.py",
+      "bytes": 6822,
+      "sha256": "dae2f2012fcbde2548e3c5567c80e95a2be918476fd8aa2753896cf6723d3a4d",
+      "git_blob_sha": "5092275805808c8b9d014bbc2196e164e89a84e7"
+    },
+    {
+      "path": "n1/research/stage40_joining_20261124/concurrent_work.md",
+      "bytes": 5695,
+      "sha256": "e5fed761eeaf7cc1b8d51186a6bf7080c5f807031e1f585ce9019cc250444a73",
+      "git_blob_sha": "2d7141faa3c8d9ec63ec478a0912e9dc784eacca"
+    },
+    {
+      "path": "n1/research/stage40_joining_20261124/fermion/README.md",
+      "bytes": 4477,
+      "sha256": "0204788b09d9c6d02e40cc6d9b93e93524fa27a182b2929a299919e08bf5f5a9",
+      "git_blob_sha": "9589b3681b00b530bc57bdcfda2fcf3a34a16283"
+    },
+    {
+      "path": "n1/research/stage40_joining_20261124/fermion/compact_whitening_cross_review.md",
+      "bytes": 12717,
+      "sha256": "7fd3e18e38ebd3d09f82c8994e610078e5bf148fff0ee7510d5b73cb885c0890",
+      "git_blob_sha": "728f3f50e1970a5bec55997db4354c830f933a3c"
+    },
+    {
+      "path": "n1/research/stage40_joining_20261124/fermion/connected_strong_contractions.md",
+      "bytes": 27170,
+      "sha256": "6a8d2bb524076270c67f8452f9a8f3c30d9729e3c971ccf3d41f6a507aed5988",
+      "git_blob_sha": "faaa90ee16c86d345c5074ca14bd5ff3279ae0a9"
+    },
+    {
+      "path": "n1/research/stage40_joining_20261124/fermion/connected_strong_contractions_certificate.json",
+      "bytes": 5819,
+      "sha256": "2f2e69b442a05784346291869b0d46054b4d23ce5798dc4ba144361d988a915b",
+      "git_blob_sha": "4d8dc16f9ded6461196d281bb570e1a494abf0a1"
+    },
+    {
+      "path": "n1/research/stage40_joining_20261124/fermion/verify_connected_strong_contractions.py",
+      "bytes": 19465,
+      "sha256": "89b6c763ba8472dc6b54de9bf740da24e5f9fab6867012df6688beb0ed561a10",
+      "git_blob_sha": "b5913d7865906bd328762d238c00fc08eda36f96"
+    },
+    {
+      "path": "n1/research/stage40_joining_20261124/review/joining_scope_review.md",
+      "bytes": 19773,
+      "sha256": "837f2278be8cbcb37ffe1c08a74a047666a29866efe569f4de78ed3fd894d793",
+      "git_blob_sha": "0441cb3cb82e0ffb8dfc2332148fe54fd5eeb708"
+    },
+    {
+      "path": "n1/research/stage40_joining_20261124/review/reference_moment_independent_review.md",
+      "bytes": 6510,
+      "sha256": "c64cc71472aa701fe71c9a86c2f68a0d0218cc47de7b4a06bfd7ef9dded66516",
+      "git_blob_sha": "b0d3527b8f23c2ab953e6e24df04ddc7cfe209d3"
+    },
+    {
+      "path": "n1/research/stage40_joining_20261124/review/uniform_reference_moments_and_compensation.md",
+      "bytes": 26376,
+      "sha256": "b4141d558229fc7778e4fd9e73fa49f000d954d41b2b5f82d085e00a67564c27",
+      "git_blob_sha": "4e63d2385fb2128a47a6ddfefd964ca199b699e7"
+    },
+    {
+      "path": "n1/research/stage40_joining_20261124/score_audit.md",
+      "bytes": 3999,
+      "sha256": "a7845410f3e3754dac525b249b41108a9c74df541fd1744a3d85116f298c0a89",
+      "git_blob_sha": "3b09b6386c87cf76e704e0566ca112260f55cf0b"
+    },
+    {
+      "path": "n1/research/stage40_joining_20261124/work_packet.md",
+      "bytes": 4024,
+      "sha256": "95e89fde9f4df15ecc8e7cfff2f6a08043ce14fa0051305444f831e8c89a3fff",
+      "git_blob_sha": "e8fb228b899d0119bcf052c9db8320ddcd6dd468"
+    }
+  ]
+}

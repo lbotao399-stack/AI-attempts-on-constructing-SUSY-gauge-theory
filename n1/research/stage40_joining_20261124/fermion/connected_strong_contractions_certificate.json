@@ -1,0 +1,160 @@
+{
+  "status": "PASS",
+  "human_operator": "Li Botao",
+  "ai_author": "ChatGPT, GPT-6 Astra Pro, operator_extraction research agent",
+  "input_commit": "3a1ef24ce9aa14136449c3935b159c9be1332f9c",
+  "input_remote_tree": "286c9e9deab9fda28e2d3d507287665524003d3e",
+  "arithmetic": "fractions.Fraction; no floating-point comparisons",
+  "reference_site_matrix": [
+    [
+      4,
+      1,
+      1
+    ],
+    [
+      1,
+      3,
+      1
+    ],
+    [
+      1,
+      1,
+      2
+    ]
+  ],
+  "reference_site_determinant": "17",
+  "full_36_coordinate_reference_pfaffian": "24137569",
+  "full_reference_positive": true,
+  "sites": 3,
+  "complete_majorana_coordinates_per_site": 12,
+  "independent_original_source_generators": 36,
+  "full_source_tensor_factors": 6,
+  "source_subsets_per_internal_block": 64,
+  "full_source_subsets_covered_by_tensor_identity": 68719476736,
+  "full_source_subsets_individually_enumerated": false,
+  "spatial_factorization_assumed": false,
+  "covariance_parameter_polynomial_basis_maximum_total_degree": 18,
+  "complete_covariance_parameter_basis_monomials_checked": 1330,
+  "connected_basis_monomials": 1275,
+  "all_source_forest_identity_scope": "The exact six-factor full-source moment has covariance degree at most 18. The forest identity is checked on every monomial in that polynomial space, so it holds for all its source coefficients by linearity, including scalar and saturated terms.",
+  "cases": [
+    {
+      "name": "positive physical operator",
+      "compensators": [
+        1,
+        1,
+        1
+      ],
+      "one_internal_block_source_subsets_checked": 64,
+      "one_internal_block_nonzero_source_coefficients": 18,
+      "one_internal_block_complete_source_identity": "PASS",
+      "one_internal_block_covariance_derivative_coefficients_checked": 384,
+      "one_internal_block_covariance_derivative_identity": "PASS",
+      "physical_site_determinant": "2",
+      "full_36_coordinate_scalar_coefficient": "64",
+      "full_36_coordinate_saturated_source_coefficient": "1",
+      "full_36_coordinate_source_identity": "PASS by exact six-factor tensor identity",
+      "full_36_coordinate_connected_scalar": "32014363269533184/14063084452067724991009",
+      "full_36_coordinate_tree_integrals": [
+        "3878892510441802176/14077147536519792716000009",
+        "4687428879551378496/14077147536519792716000009",
+        "23480056242809536512/14077147536519792716000009"
+      ],
+      "full_36_coordinate_forest_scalar_identity": "PASS",
+      "full_36_coordinate_scalar_interpolation_monomials": 175
+    },
+    {
+      "name": "singular physical operator",
+      "compensators": [
+        1,
+        2,
+        1
+      ],
+      "one_internal_block_source_subsets_checked": 64,
+      "one_internal_block_nonzero_source_coefficients": 14,
+      "one_internal_block_complete_source_identity": "PASS",
+      "one_internal_block_covariance_derivative_coefficients_checked": 384,
+      "one_internal_block_covariance_derivative_identity": "PASS",
+      "physical_site_determinant": "0",
+      "full_36_coordinate_scalar_coefficient": "0",
+      "full_36_coordinate_saturated_source_coefficient": "1",
+      "full_36_coordinate_source_identity": "PASS by exact six-factor tensor identity",
+      "full_36_coordinate_connected_scalar": "58971123671040/14063084452067724991009",
+      "full_36_coordinate_tree_integrals": [
+        "647608204394496/1279740685138162974181819",
+        "2359382024835072/1279740685138162974181819",
+        "2359382024835072/1279740685138162974181819"
+      ],
+      "full_36_coordinate_forest_scalar_identity": "PASS",
+      "full_36_coordinate_scalar_interpolation_monomials": 175
+    },
+    {
+      "name": "indefinite physical operator",
+      "compensators": [
+        4,
+        3,
+        2
+      ],
+      "one_internal_block_source_subsets_checked": 64,
+      "one_internal_block_nonzero_source_coefficients": 17,
+      "one_internal_block_complete_source_identity": "PASS",
+      "one_internal_block_covariance_derivative_coefficients_checked": 384,
+      "one_internal_block_covariance_derivative_identity": "PASS",
+      "physical_site_determinant": "2",
+      "full_36_coordinate_scalar_coefficient": "64",
+      "full_36_coordinate_saturated_source_coefficient": "1",
+      "full_36_coordinate_source_identity": "PASS by exact six-factor tensor identity",
+      "full_36_coordinate_connected_scalar": "37286691464802816/14063084452067724991009",
+      "full_36_coordinate_tree_integrals": [
+        "9848224821236410368/14077147536519792716000009",
+        "11432179226807525376/14077147536519792716000009",
+        "16043574108223683072/14077147536519792716000009"
+      ],
+      "full_36_coordinate_forest_scalar_identity": "PASS",
+      "full_36_coordinate_scalar_interpolation_monomials": 175
+    }
+  ],
+  "complete_prufer_degree_counts": [
+    {
+      "vertices": 2,
+      "trees": 1,
+      "degree_factorial_sum": 1
+    },
+    {
+      "vertices": 3,
+      "trees": 3,
+      "degree_factorial_sum": 6
+    },
+    {
+      "vertices": 4,
+      "trees": 16,
+      "degree_factorial_sum": 72
+    },
+    {
+      "vertices": 5,
+      "trees": 125,
+      "degree_factorial_sum": 1320
+    },
+    {
+      "vertices": 6,
+      "trees": 1296,
+      "degree_factorial_sum": 32760
+    },
+    {
+      "vertices": 7,
+      "trees": 16807,
+      "degree_factorial_sum": 1028160
+    },
+    {
+      "vertices": 8,
+      "trees": 262144,
+      "degree_factorial_sum": 39070080
+    }
+  ],
+  "excluded_claims": [
+    "No numerical certificate of arbitrary-volume or arbitrary-depth bounds.",
+    "No proof of a changing compact law's analytic coefficient bounds.",
+    "No complete physical gauge-plus-fermion logarithm or milestone completion.",
+    "No enumeration of 2**36 independent source subsets; the complete identity is tensor certified."
+  ]
+}

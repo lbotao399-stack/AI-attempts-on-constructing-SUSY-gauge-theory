@@ -2,16 +2,16 @@
   "schema_version": 1,
   "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
   "snapshot_date": "2026-11-24",
-  "observed_main": "2d026065bad040465292e57d33985476b66bc264",
+  "observed_main": "e369aa13006958f7e156467b556666ae04b7051a",
   "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with the complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
   "milestone_source": {
-    "commit": "2cbfa2bbdecaea01ef5da55f34714aba60b4cd3c",
+    "commit": "99301b014bc0720e013e3c684dcb20f8cc19b687",
     "branch": "codex/n1-milestone-map-20261124",
     "pull_request": 8,
     "assessment_path": "n1/milestones/assessment.json",
-    "assessment_blob": "4b152bc757850f092f13196486dca8694815b25d",
-    "assessed_main": "a3eea9cfaed4185718b40d410fa59f5ce72e2090",
-    "proof_commit": "de7fb31bd0afb530be87b4a69d68fddb6c8c5e53"
+    "assessment_blob": "08b4059534a3c4b18b9153386d3be6075d9b8694",
+    "assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b",
+    "proof_commit": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b"
   },
   "routes": [
     {
@@ -91,9 +91,9 @@
       "number": 8,
       "title": "Advance Wilson construction to 36/100 with reviewed compact quartic and locality proofs",
       "head_ref": "codex/n1-milestone-map-20261124",
-      "head_sha": "3d30246247ba571249b5b2658554305c4ca2a701",
+      "head_sha": "3a1ef24ce9aa14136449c3935b159c9be1332f9c",
       "base_ref": "main",
-      "role": "Canonical frozen milestone map and reviewed Wilson research. The new assessment pins Wilson 36 from the prior full compact C07 proof. Locality and exact strong-source compensation remain partial C12/C13 evidence; the requested 40 is not claimed. This head is the observed pre-integration snapshot."
+      "role": "Canonical frozen milestone map and reviewed Wilson research, observed before PR65 integration. The current ledger preserves native 25/26 and Wilson 36. Compact whitening, full Haar locality and conditional source joining remain partial C12/C13 evidence; 40 is not claimed."
     },
     {
       "number": 30,
@@ -110,6 +110,14 @@
       "head_sha": "2cbfa2bbdecaea01ef5da55f34714aba60b4cd3c",
       "base_ref": "codex/n1-milestone-map-20261124",
       "role": "Complete compact reference and strong compensator proofs, genuine real local support, analytic soft weights and conditional full operator extraction; exact 12,288-source and 171-monomial certificates. The pinned ledger accepts only prior C07 (+1), with zero new C12/C13 points."
+    },
+    {
+      "number": 65,
+      "title": "C12/C13: exact compact whitening, full Haar locality and complete source joining",
+      "head_ref": "work/27-connected-compensators-20261124",
+      "head_sha": "99301b014bc0720e013e3c684dcb20f8cc19b687",
+      "base_ref": "codex/n1-milestone-map-20261124",
+      "role": "Reviewed 25-file compact/source joining packet at 31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b and evidence ledger at 99301b014bc0720e013e3c684dcb20f8cc19b687. All 225 statuses and every criterion are preserved; no new credit. This is the observed pre-coordination head."
     }
   ]
 }

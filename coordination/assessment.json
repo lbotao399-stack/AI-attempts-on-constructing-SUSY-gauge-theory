@@ -4,7 +4,7 @@
   "milestone_count": 75,
   "total_points": 100,
   "route_scores": {
-    "native_original": 24,
+    "native_original": 25,
     "native_corners": 26,
     "wilson_majorana": 36
   },
@@ -46,7 +46,7 @@
       "count": 18,
       "budget": 25,
       "scores": {
-        "native_original": 8,
+        "native_original": 9,
         "native_corners": 9,
         "wilson_majorana": 12
       }
@@ -88,9 +88,9 @@
   "status_counts": {
     "native_original": {
       "blocked": 0,
-      "complete": 23,
+      "complete": 24,
       "open": 30,
-      "partial": 22
+      "partial": 21
     },
     "native_corners": {
       "blocked": 0,

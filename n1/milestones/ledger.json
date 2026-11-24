@@ -143,14 +143,24 @@
       }
     },
     {
-      "commit": "7a7597f9f7b42e1408dcc6b2e7ff5b0e020fb48a",
+      "commit": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b",
       "previous_assessment": "3a1ef24ce9aa14136449c3935b159c9be1332f9c",
-      "previous_assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b",
-      "summary": "Pinned compact Wilson first-step joint extraction and its separate AI scope review. Only Wilson C13 earns its two points. No native, later-step or continuum credit changes.",
+      "summary": "A separately reviewed joining packet proves an actual finite-depth compact diffeomorphism, its exact gauge Hessian and full supported Haar logarithm; a normalized analytic compact reference; explicit cross-cell and Cayley obstructions; complete conditional strong-source joining and rooted sums; and moments of the matched corrected positive reference with an explicit scalar compensation condition. The core fermion forest identity overlaps PR52 and is credited as an independent derivation. Four exact programs pass. The physical changing-law joining, uniform scalar compensation and scale-compatible later interacting family remain open. Every completion status is preserved; totals 25/26/36 remain.",
       "route_point_deltas": {
         "native_original": 0,
         "native_corners": 0,
-        "wilson_majorana": 2
+        "wilson_majorana": 0
+      }
+    },
+    {
+      "commit": "7a7597f9f7b42e1408dcc6b2e7ff5b0e020fb48a",
+      "previous_assessment": "8b2f2e4e158e95b70745e02cf91e2926d3805a96",
+      "previous_assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b",
+      "summary": "Register the separately reviewed first-block 68-channel extraction from PR #53 as partial Wilson C13 evidence under the current later-family scope. Preserve every concurrent result and route total.",
+      "route_point_deltas": {
+        "native_original": 0,
+        "native_corners": 0,
+        "wilson_majorana": 0
       }
     }
   ],
@@ -190,6 +200,12 @@
       "commit": "de7fb31bd0afb530be87b4a69d68fddb6c8c5e53",
       "state_at_assessment": "open",
       "branch": "codex/n1-stage40-locality-20261124"
+    },
+    {
+      "pull_request": 65,
+      "commit": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b",
+      "state_at_assessment": "open",
+      "branch": "work/27-connected-compensators-20261124"
     },
     {
       "pull_request": 53,
@@ -267,8 +283,14 @@
     {
       "milestone": "C12",
       "route": "wilson_majorana",
-      "deliverable": "Prove one exact analytic background-supported connected expansion of the actual compact measure with all soft bad blocks, strong fermion compensators, covariance attachments and original sources. Verify the complete scalar compensation and scale-compatible bounds for the later-depth admissible interacting family.",
-      "reason": "The previous full compact logarithm and rough scale sum hold at fixed real background. The new packet gives genuine real local-center support on delta <= g^2, complete analytic soft-weight tails, an exact weighted product-reference contraction, and a full-compact depth-uniform corrected fermion reference with complete inverse/Pfaffian atoms. The exact strong compensator has a complete collar/source bound, including physical zero modes. The actual analytic connected joining, correlated reference application, scalar compensation and later-depth family remain unproved; neither point is earned."
+      "deliverable": "Join the complete conditional fermion forest with the actual changing compact gauge law and its full scalar/reference ratio, proving the uniform scalar budget on unions of overlapping collars. Establish intrinsic coarse/source support bounds with scale-compatible analytic radius and spatial exponent for the actual later interacting family; the degree-dependent compact map and positive-reference moments do not by themselves supply these hypotheses.",
+      "reason": "The prior compact and locality results are retained. The joining packet adds a complete conditional strong-Majorana forest with the existing-radius cost and a rooted family sum, an actual normalized analytic compact product reference including changing-law coefficients, and all-depth moments of the matched corrected positive reference. It constructs an exact finite-depth compact diffeomorphism with its true gauge Hessian, full supported Haar logarithm and compact scalar stability. Its radius and support exponent depend on polynomial degree. Exact cross-cell and Cayley counterexamples exclude two unjustified shortcuts. The actual physical mixed connected norm, scalar compensation budget and later interacting input family remain unproved; C12 stays partial."
+    },
+    {
+      "milestone": "C13",
+      "route": "wilson_majorana",
+      "deliverable": "Apply the compact construction to the first actual interacting output and prove the compensated rough budget and joint-norm bounds with the scale dependence needed for iteration.",
+      "reason": "Prove the running-coefficient and full remainder bounds in one scale-compatible joint norm for the actual later interacting family, including its compensated scalar and sources. The first-bare-step result has coupling-dependent norm parameters."
     },
     {
       "milestone": "B08",
@@ -4203,6 +4225,256 @@
       "pull_request": null,
       "kind": "scope_review",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1a653ce4d07aa0460e0c5a172e780ac75ce9a908/coordination/reviews/compact-reflection-matrix-34.md"
+    },
+    {
+      "id": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/README.md",
+      "path": "n1/research/stage40_joining_20261124/README.md",
+      "commit": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b",
+      "blob_sha": "c559735a661b487cc00d9d906fa9b120f345aa42",
+      "availability": "open_pull_request",
+      "pull_request": 65,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b/n1/research/stage40_joining_20261124/README.md"
+    },
+    {
+      "id": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/background/analytic_normalized_compact_reference.md",
+      "path": "n1/research/stage40_joining_20261124/background/analytic_normalized_compact_reference.md",
+      "commit": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b",
+      "blob_sha": "ea73d61c9fdb08936d4cd876decee598b3e95936",
+      "availability": "open_pull_request",
+      "pull_request": 65,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b/n1/research/stage40_joining_20261124/background/analytic_normalized_compact_reference.md"
+    },
+    {
+      "id": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/background/cross_cell_compensator_certificate.json",
+      "path": "n1/research/stage40_joining_20261124/background/cross_cell_compensator_certificate.json",
+      "commit": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b",
+      "blob_sha": "2c8c02f83c95a38749fe4430070d576b11db1902",
+      "availability": "open_pull_request",
+      "pull_request": 65,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b/n1/research/stage40_joining_20261124/background/cross_cell_compensator_certificate.json"
+    },
+    {
+      "id": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/background/cross_cell_compensator_obstruction.md",
+      "path": "n1/research/stage40_joining_20261124/background/cross_cell_compensator_obstruction.md",
+      "commit": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b",
+      "blob_sha": "8810ac494061624c77a9406d2483bb0bf2af8adf",
+      "availability": "open_pull_request",
+      "pull_request": 65,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b/n1/research/stage40_joining_20261124/background/cross_cell_compensator_obstruction.md"
+    },
+    {
+      "id": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/background/finite_depth_compact_whitening.md",
+      "path": "n1/research/stage40_joining_20261124/background/finite_depth_compact_whitening.md",
+      "commit": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b",
+      "blob_sha": "681a55153b5753a9a0323ff5b0a458802f89c0a2",
+      "availability": "open_pull_request",
+      "pull_request": 65,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b/n1/research/stage40_joining_20261124/background/finite_depth_compact_whitening.md"
+    },
+    {
+      "id": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/background/finite_depth_compact_whitening_certificate.json",
+      "path": "n1/research/stage40_joining_20261124/background/finite_depth_compact_whitening_certificate.json",
+      "commit": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b",
+      "blob_sha": "fc7deb1d8448946d2f210f8a5f0fbbde644be28e",
+      "availability": "open_pull_request",
+      "pull_request": 65,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b/n1/research/stage40_joining_20261124/background/finite_depth_compact_whitening_certificate.json"
+    },
+    {
+      "id": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/background/two_link_compact_change_independent_review.md",
+      "path": "n1/research/stage40_joining_20261124/background/two_link_compact_change_independent_review.md",
+      "commit": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b",
+      "blob_sha": "a6e0958ba1e8e80efbd0971a760ce2be5647116f",
+      "availability": "open_pull_request",
+      "pull_request": 65,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b/n1/research/stage40_joining_20261124/background/two_link_compact_change_independent_review.md"
+    },
+    {
+      "id": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/background/verify_cross_cell_compensator.py",
+      "path": "n1/research/stage40_joining_20261124/background/verify_cross_cell_compensator.py",
+      "commit": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b",
+      "blob_sha": "711b94e7c27e1ea8c4613271bfc694cad72e1124",
+      "availability": "open_pull_request",
+      "pull_request": 65,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b/n1/research/stage40_joining_20261124/background/verify_cross_cell_compensator.py"
+    },
+    {
+      "id": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/background/verify_finite_depth_compact_whitening.py",
+      "path": "n1/research/stage40_joining_20261124/background/verify_finite_depth_compact_whitening.py",
+      "commit": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b",
+      "blob_sha": "81c2fe1ed6d46bd67332d303e459cd1d1b279cbe",
+      "availability": "open_pull_request",
+      "pull_request": 65,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b/n1/research/stage40_joining_20261124/background/verify_finite_depth_compact_whitening.py"
+    },
+    {
+      "id": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/background/work_packet.md",
+      "path": "n1/research/stage40_joining_20261124/background/work_packet.md",
+      "commit": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b",
+      "blob_sha": "95ed5c2e03e6c8c5bdd456de9e0cbfda7d3ba0dd",
+      "availability": "open_pull_request",
+      "pull_request": 65,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b/n1/research/stage40_joining_20261124/background/work_packet.md"
+    },
+    {
+      "id": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/compact/compact_whitening_certificate.json",
+      "path": "n1/research/stage40_joining_20261124/compact/compact_whitening_certificate.json",
+      "commit": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b",
+      "blob_sha": "e39dcc2c0710a57846e94fa669fe8a995e7e4358",
+      "availability": "open_pull_request",
+      "pull_request": 65,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b/n1/research/stage40_joining_20261124/compact/compact_whitening_certificate.json"
+    },
+    {
+      "id": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/compact/exact_compact_whitening_and_cayley_pole.md",
+      "path": "n1/research/stage40_joining_20261124/compact/exact_compact_whitening_and_cayley_pole.md",
+      "commit": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b",
+      "blob_sha": "298a635af6a0ad2232cb926f4e600dacb00c40ae",
+      "availability": "open_pull_request",
+      "pull_request": 65,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b/n1/research/stage40_joining_20261124/compact/exact_compact_whitening_and_cayley_pole.md"
+    },
+    {
+      "id": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/compact/verify_compact_whitening.py",
+      "path": "n1/research/stage40_joining_20261124/compact/verify_compact_whitening.py",
+      "commit": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b",
+      "blob_sha": "5092275805808c8b9d014bbc2196e164e89a84e7",
+      "availability": "open_pull_request",
+      "pull_request": 65,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b/n1/research/stage40_joining_20261124/compact/verify_compact_whitening.py"
+    },
+    {
+      "id": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/concurrent_work.md",
+      "path": "n1/research/stage40_joining_20261124/concurrent_work.md",
+      "commit": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b",
+      "blob_sha": "2d7141faa3c8d9ec63ec478a0912e9dc784eacca",
+      "availability": "open_pull_request",
+      "pull_request": 65,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b/n1/research/stage40_joining_20261124/concurrent_work.md"
+    },
+    {
+      "id": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/fermion/README.md",
+      "path": "n1/research/stage40_joining_20261124/fermion/README.md",
+      "commit": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b",
+      "blob_sha": "9589b3681b00b530bc57bdcfda2fcf3a34a16283",
+      "availability": "open_pull_request",
+      "pull_request": 65,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b/n1/research/stage40_joining_20261124/fermion/README.md"
+    },
+    {
+      "id": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/fermion/compact_whitening_cross_review.md",
+      "path": "n1/research/stage40_joining_20261124/fermion/compact_whitening_cross_review.md",
+      "commit": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b",
+      "blob_sha": "728f3f50e1970a5bec55997db4354c830f933a3c",
+      "availability": "open_pull_request",
+      "pull_request": 65,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b/n1/research/stage40_joining_20261124/fermion/compact_whitening_cross_review.md"
+    },
+    {
+      "id": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/fermion/connected_strong_contractions.md",
+      "path": "n1/research/stage40_joining_20261124/fermion/connected_strong_contractions.md",
+      "commit": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b",
+      "blob_sha": "faaa90ee16c86d345c5074ca14bd5ff3279ae0a9",
+      "availability": "open_pull_request",
+      "pull_request": 65,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b/n1/research/stage40_joining_20261124/fermion/connected_strong_contractions.md"
+    },
+    {
+      "id": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/fermion/connected_strong_contractions_certificate.json",
+      "path": "n1/research/stage40_joining_20261124/fermion/connected_strong_contractions_certificate.json",
+      "commit": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b",
+      "blob_sha": "4d8dc16f9ded6461196d281bb570e1a494abf0a1",
+      "availability": "open_pull_request",
+      "pull_request": 65,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b/n1/research/stage40_joining_20261124/fermion/connected_strong_contractions_certificate.json"
+    },
+    {
+      "id": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/fermion/verify_connected_strong_contractions.py",
+      "path": "n1/research/stage40_joining_20261124/fermion/verify_connected_strong_contractions.py",
+      "commit": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b",
+      "blob_sha": "b5913d7865906bd328762d238c00fc08eda36f96",
+      "availability": "open_pull_request",
+      "pull_request": 65,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b/n1/research/stage40_joining_20261124/fermion/verify_connected_strong_contractions.py"
+    },
+    {
+      "id": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/review/joining_scope_review.md",
+      "path": "n1/research/stage40_joining_20261124/review/joining_scope_review.md",
+      "commit": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b",
+      "blob_sha": "0441cb3cb82e0ffb8dfc2332148fe54fd5eeb708",
+      "availability": "open_pull_request",
+      "pull_request": 65,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b/n1/research/stage40_joining_20261124/review/joining_scope_review.md"
+    },
+    {
+      "id": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/review/reference_moment_independent_review.md",
+      "path": "n1/research/stage40_joining_20261124/review/reference_moment_independent_review.md",
+      "commit": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b",
+      "blob_sha": "b0d3527b8f23c2ab953e6e24df04ddc7cfe209d3",
+      "availability": "open_pull_request",
+      "pull_request": 65,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b/n1/research/stage40_joining_20261124/review/reference_moment_independent_review.md"
+    },
+    {
+      "id": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/review/uniform_reference_moments_and_compensation.md",
+      "path": "n1/research/stage40_joining_20261124/review/uniform_reference_moments_and_compensation.md",
+      "commit": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b",
+      "blob_sha": "4e63d2385fb2128a47a6ddfefd964ca199b699e7",
+      "availability": "open_pull_request",
+      "pull_request": 65,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b/n1/research/stage40_joining_20261124/review/uniform_reference_moments_and_compensation.md"
+    },
+    {
+      "id": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/score_audit.md",
+      "path": "n1/research/stage40_joining_20261124/score_audit.md",
+      "commit": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b",
+      "blob_sha": "3b09b6386c87cf76e704e0566ca112260f55cf0b",
+      "availability": "open_pull_request",
+      "pull_request": 65,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b/n1/research/stage40_joining_20261124/score_audit.md"
+    },
+    {
+      "id": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/verification_manifest.json",
+      "path": "n1/research/stage40_joining_20261124/verification_manifest.json",
+      "commit": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b",
+      "blob_sha": "e5a321707da4c791e910f662607bc922ce1bd06f",
+      "availability": "open_pull_request",
+      "pull_request": 65,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b/n1/research/stage40_joining_20261124/verification_manifest.json"
+    },
+    {
+      "id": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/work_packet.md",
+      "path": "n1/research/stage40_joining_20261124/work_packet.md",
+      "commit": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b",
+      "blob_sha": "e8fb228b899d0119bcf052c9db8320ddcd6dd468",
+      "availability": "open_pull_request",
+      "pull_request": 65,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b/n1/research/stage40_joining_20261124/work_packet.md"
     },
     {
       "id": "7a7597f9f7b42e1408dcc6b2e7ff5b0e020fb48a:n1/research/october_ym_majorana_20261124/compact_whitening/center.md",
@@ -8505,17 +8777,18 @@
         },
         "wilson_majorana": {
           "status": "partial",
-          "closure_note": "The previous full compact logarithm and rough scale sum hold at fixed real background. The new packet gives genuine real local-center support on delta <= g^2, complete analytic soft-weight tails, an exact weighted product-reference contraction, and a full-compact depth-uniform corrected fermion reference with complete inverse/Pfaffian atoms. The exact strong compensator has a complete collar/source bound, including physical zero modes. The actual analytic connected joining, correlated reference application, scalar compensation and later-depth family remain unproved; neither point is earned.",
+          "closure_note": "The prior compact and locality results are retained. The joining packet adds a complete conditional strong-Majorana forest with the existing-radius cost and a rooted family sum, an actual normalized analytic compact product reference including changing-law coefficients, and all-depth moments of the matched corrected positive reference. It constructs an exact finite-depth compact diffeomorphism with its true gauge Hessian, full supported Haar logarithm and compact scalar stability. Its radius and support exponent depend on polynomial degree. Exact cross-cell and Cayley counterexamples exclude two unjustified shortcuts. The actual physical mixed connected norm, scalar compensation budget and later interacting input family remain unproved; C12 stays partial.",
           "closure_evidence": [],
           "hypothesis_checks": [],
           "excluded_claims": [
             "Completion from a finite exact coefficient catalog, a leading Gaussian rooted bound, or a fixed-volume compact limit.",
             "A marginal tail or a scalar/collar normalization bound alone supplies the complete connected compact source norm.",
             "Small-chart input control or positive reference coercivity alone implies a bound on the actual global interacting output.",
-            "An interacting critical trajectory, continuum hierarchy or supercharge algebra."
+            "An interacting critical trajectory, continuum hierarchy or supercharge algebra.",
+            "A finite-depth compact diffeomorphism and its complete Haar logarithm at degree-dependent parameters do not imply the full physical joint norm at the pinned parameters."
           ],
-          "remaining_condition": "Prove one exact analytic background-supported connected expansion of the actual compact measure with all soft bad blocks, strong fermion compensators, covariance attachments and original sources. Verify the complete scalar compensation and scale-compatible bounds for the later-depth admissible interacting family.",
-          "next_action": "Prove one exact analytic background-supported connected expansion of the actual compact measure with all soft bad blocks, strong fermion compensators, covariance attachments and original sources. Verify the complete scalar compensation and scale-compatible bounds for the later-depth admissible interacting family."
+          "remaining_condition": "Join the complete conditional fermion forest with the actual changing compact gauge law and its full scalar/reference ratio, proving the uniform scalar budget on unions of overlapping collars. Establish intrinsic coarse/source support bounds with scale-compatible analytic radius and spatial exponent for the actual later interacting family; the degree-dependent compact map and positive-reference moments do not by themselves supply these hypotheses.",
+          "next_action": "Join the complete conditional fermion forest with the actual changing compact gauge law and its full scalar/reference ratio, proving the uniform scalar budget on unions of overlapping collars. Establish intrinsic coarse/source support bounds with scale-compatible analytic radius and spatial exponent for the actual later interacting family; the degree-dependent compact map and positive-reference moments do not by themselves supply these hypotheses."
         }
       },
       "evidence": [
@@ -8703,6 +8976,86 @@
           "source": "de7fb31bd0afb530be87b4a69d68fddb6c8c5e53:n1/research/stage40_locality_20261124/extraction/strong_compensator_review.md",
           "sections": "full note",
           "scope": "New bounded or explicitly conditional Wilson evidence; zero additional milestone credit."
+        },
+        {
+          "source": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/background/analytic_normalized_compact_reference.md",
+          "sections": "full note or exact declared finite scope",
+          "scope": "Separately reviewed bounded or explicitly conditional Wilson joining evidence; no new completion credit. Actual physical scalar compensation and scale-compatible later-family joining remain open."
+        },
+        {
+          "source": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/background/cross_cell_compensator_certificate.json",
+          "sections": "full note or exact declared finite scope",
+          "scope": "Separately reviewed bounded or explicitly conditional Wilson joining evidence; no new completion credit. Actual physical scalar compensation and scale-compatible later-family joining remain open."
+        },
+        {
+          "source": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/background/cross_cell_compensator_obstruction.md",
+          "sections": "full note or exact declared finite scope",
+          "scope": "Separately reviewed bounded or explicitly conditional Wilson joining evidence; no new completion credit. Actual physical scalar compensation and scale-compatible later-family joining remain open."
+        },
+        {
+          "source": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/background/finite_depth_compact_whitening.md",
+          "sections": "full note or exact declared finite scope",
+          "scope": "Separately reviewed bounded or explicitly conditional Wilson joining evidence; no new completion credit. Actual physical scalar compensation and scale-compatible later-family joining remain open."
+        },
+        {
+          "source": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/background/finite_depth_compact_whitening_certificate.json",
+          "sections": "full note or exact declared finite scope",
+          "scope": "Separately reviewed bounded or explicitly conditional Wilson joining evidence; no new completion credit. Actual physical scalar compensation and scale-compatible later-family joining remain open."
+        },
+        {
+          "source": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/background/two_link_compact_change_independent_review.md",
+          "sections": "full note or exact declared finite scope",
+          "scope": "Separately reviewed bounded or explicitly conditional Wilson joining evidence; no new completion credit. Actual physical scalar compensation and scale-compatible later-family joining remain open."
+        },
+        {
+          "source": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/compact/compact_whitening_certificate.json",
+          "sections": "full note or exact declared finite scope",
+          "scope": "Separately reviewed bounded or explicitly conditional Wilson joining evidence; no new completion credit. Actual physical scalar compensation and scale-compatible later-family joining remain open."
+        },
+        {
+          "source": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/compact/exact_compact_whitening_and_cayley_pole.md",
+          "sections": "full note or exact declared finite scope",
+          "scope": "Separately reviewed bounded or explicitly conditional Wilson joining evidence; no new completion credit. Actual physical scalar compensation and scale-compatible later-family joining remain open."
+        },
+        {
+          "source": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/fermion/compact_whitening_cross_review.md",
+          "sections": "full note or exact declared finite scope",
+          "scope": "Separately reviewed bounded or explicitly conditional Wilson joining evidence; no new completion credit. Actual physical scalar compensation and scale-compatible later-family joining remain open."
+        },
+        {
+          "source": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/fermion/connected_strong_contractions.md",
+          "sections": "full note or exact declared finite scope",
+          "scope": "Separately reviewed bounded or explicitly conditional Wilson joining evidence; no new completion credit. Actual physical scalar compensation and scale-compatible later-family joining remain open."
+        },
+        {
+          "source": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/fermion/connected_strong_contractions_certificate.json",
+          "sections": "full note or exact declared finite scope",
+          "scope": "Separately reviewed bounded or explicitly conditional Wilson joining evidence; no new completion credit. Actual physical scalar compensation and scale-compatible later-family joining remain open."
+        },
+        {
+          "source": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/review/joining_scope_review.md",
+          "sections": "full note or exact declared finite scope",
+          "scope": "Separately reviewed bounded or explicitly conditional Wilson joining evidence; no new completion credit. Actual physical scalar compensation and scale-compatible later-family joining remain open."
+        },
+        {
+          "source": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/review/reference_moment_independent_review.md",
+          "sections": "full note or exact declared finite scope",
+          "scope": "Separately reviewed bounded or explicitly conditional Wilson joining evidence; no new completion credit. Actual physical scalar compensation and scale-compatible later-family joining remain open."
+        },
+        {
+          "source": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/review/uniform_reference_moments_and_compensation.md",
+          "sections": "full note or exact declared finite scope",
+          "scope": "Separately reviewed bounded or explicitly conditional Wilson joining evidence; no new completion credit. Actual physical scalar compensation and scale-compatible later-family joining remain open."
+        },
+        {
+          "source": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/score_audit.md",
+          "sections": "full note or exact declared finite scope",
+          "scope": "Separately reviewed bounded or explicitly conditional Wilson joining evidence; no new completion credit. Actual physical scalar compensation and scale-compatible later-family joining remain open."
+        },
+        {
+          "source": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/verification_manifest.json",
+          "sections": "full note or exact declared finite scope",
+          "scope": "Separately reviewed bounded or explicitly conditional Wilson joining evidence; no new completion credit. Actual physical scalar compensation and scale-compatible later-family joining remain open."
         }
       ],
       "dependencies": [
@@ -8710,8 +9063,8 @@
         "C11"
       ],
       "input_notes": [],
-      "current_gap": "Prove one exact analytic background-supported connected expansion of the actual compact measure with all soft bad blocks, strong fermion compensators, covariance attachments and original sources. Verify the complete scalar compensation and scale-compatible bounds for the later-depth admissible interacting family.",
-      "next_action": "Prove one exact analytic background-supported connected expansion of the actual compact measure with all soft bad blocks, strong fermion compensators, covariance attachments and original sources. Verify the complete scalar compensation and scale-compatible bounds for the later-depth admissible interacting family.",
+      "current_gap": "Join the complete conditional fermion forest with the actual changing compact gauge law and its full scalar/reference ratio, proving the uniform scalar budget on unions of overlapping collars. Establish intrinsic coarse/source support bounds with scale-compatible analytic radius and spatial exponent for the actual later interacting family; the degree-dependent compact map and positive-reference moments do not by themselves supply these hypotheses.",
+      "next_action": "Join the complete conditional fermion forest with the actual changing compact gauge law and its full scalar/reference ratio, proving the uniform scalar budget on unions of overlapping collars. Establish intrinsic coarse/source support bounds with scale-compatible analytic radius and spatial exponent for the actual later interacting family; the degree-dependent compact map and positive-reference moments do not by themselves supply these hypotheses.",
       "scope_note": "",
       "difficulty": "major nonperturbative analytic bottleneck"
     },
@@ -8745,61 +9098,19 @@
           "next_action": "Enumerate and extract the actual route’s relevant and marginal operators and its complete first four-gluino output; bound the extracted coefficients and the remaining interaction in one common norm."
         },
         "wilson_majorana": {
-          "status": "complete",
-          "closure_note": "At the actual bare first step, a covariant finite-range classical center and compact diffeomorphism yield the intrinsic analytic connected logarithm after all fine gauge and Majorana integrations. The complete scalar, vacuum, six mass, forty derivative and twenty-one gauge coefficients and all remaining source and higher-degree interactions have volume-uniform bounds at each weak coupling.",
-          "closure_evidence": [
-            {
-              "source": "de7fb31bd0afb530be87b4a69d68fddb6c8c5e53:n1/research/stage40_locality_20261124/extraction/covariant_complete_extraction.md",
-              "sections": "full note",
-              "scope": "Explicit 68-channel prescription and coefficient estimates."
-            },
-            {
-              "source": "7a7597f9f7b42e1408dcc6b2e7ff5b0e020fb48a:n1/research/october_ym_majorana_20261124/compact_whitening/center.md",
-              "sections": "Uniform force, true local supports and shifted group Hessian",
-              "scope": "First bare Wilson block on the stated fixed curvature rectangle."
-            },
-            {
-              "source": "7a7597f9f7b42e1408dcc6b2e7ff5b0e020fb48a:n1/research/october_ym_majorana_20261124/compact_whitening/map.md",
-              "sections": "Global compact displacement, positive Haar Jacobian and connected trace expansion",
-              "scope": "First bare Wilson block on the stated fixed curvature rectangle."
-            },
-            {
-              "source": "7a7597f9f7b42e1408dcc6b2e7ff5b0e020fb48a:n1/research/october_ym_majorana_20261124/compact_whitening/good.md",
-              "sections": "Taylor expansion with full force and residual Hessian",
-              "scope": "First bare Wilson block on the stated fixed curvature rectangle."
-            },
-            {
-              "source": "7a7597f9f7b42e1408dcc6b2e7ff5b0e020fb48a:n1/research/october_ym_majorana_20261124/compact_whitening/stability.md",
-              "sections": "Exact compact collar including rough fields and the full Pfaffian",
-              "scope": "First bare Wilson block on the stated fixed curvature rectangle."
-            },
-            {
-              "source": "7a7597f9f7b42e1408dcc6b2e7ff5b0e020fb48a:n1/research/october_ym_majorana_20261124/compact_whitening/budget.md",
-              "sections": "Complete joint and complementary-field budgets on the declared rectangle",
-              "scope": "First bare Wilson block on the stated fixed curvature rectangle."
-            },
-            {
-              "source": "7a7597f9f7b42e1408dcc6b2e7ff5b0e020fb48a:n1/research/october_ym_majorana_20261124/compact_whitening/extraction.md",
-              "sections": "Absolute density, intrinsic logarithm, all 68 channels and exact remainder",
-              "scope": "First bare Wilson block on the stated fixed curvature rectangle."
-            },
-            {
-              "source": "7a7597f9f7b42e1408dcc6b2e7ff5b0e020fb48a:n1/research/october_ym_majorana_20261124/compact_whitening/scope.md",
-              "sections": "Separately attributed AI review of each frozen C13 clause",
-              "scope": "First bare Wilson block on the stated fixed curvature rectangle."
-            }
-          ],
-          "hypothesis_checks": [
-            "Positive fixed weak-coupling and small-curvature rectangle, arbitrary allowed coarse holonomies and compatible finite thermal volume, all compact fine links, and |m| <= 1/2592.",
-            "The complete Haar, scalar, Pfaffian, retained Gaussian and source normalizations are included. The spatial exponent and coarse and original source radii are positive at each running coupling. The retained radius is two."
-          ],
+          "status": "partial",
+          "closure_note": "The prior complete fixed-real-background output and conditional 68-channel covariant extraction remain available. New exact compact transformations retain every higher interaction, original source/contact factor and field-dependent Haar term; their supported analytic Jacobian and changing normalized-reference bounds are separately reviewed. They do not prove the complete physical connected logarithm in a scale-compatible joint norm, nor control the actual running coefficients and remainder through the later interacting family. C13 stays partial and earns zero additional credit. The subsequent PR #53 proof supplies the complete first bare-step intrinsic compact logarithm and the 68-channel extraction, with absolute scalar normalization and all source remainders, at volume-uniform radii for each weak coupling.",
+          "closure_evidence": [],
+          "hypothesis_checks": [],
           "excluded_claims": [
-            "Uniform positive lower bounds on the running analytic radii as the coupling tends to zero.",
-            "Unrestricted real coarse curvature, a next-step input or a scale-invariant induction.",
-            "Critical-mass source normalization, a continuum hierarchy or the supercharge algebra."
+            "Completion from a finite exact coefficient catalog, a leading Gaussian rooted bound, or a fixed-volume compact limit.",
+            "A marginal tail or a scalar/collar normalization bound alone supplies the complete connected compact source norm.",
+            "Small-chart input control or positive reference coercivity alone implies a bound on the actual global interacting output.",
+            "An interacting critical trajectory, continuum hierarchy or supercharge algebra.",
+            "Analyticity of a single exact Jacobian or normalized product reference is not the complete interacting-output premise of the covariant extraction theorem."
           ],
-          "remaining_condition": "",
-          "next_action": "Use the proved first-step extraction together with physical complementary-field and massless source estimates to test the next-step input in C15."
+          "remaining_condition": "Prove the running-coefficient and full remainder bounds in one scale-compatible joint norm for the actual later interacting family, including its compensated scalar and sources. The first-bare-step result has coupling-dependent norm parameters.",
+          "next_action": "Apply the compact construction to the first actual interacting output and prove the compensated rough budget and joint-norm bounds with the scale dependence needed for iteration."
         }
       },
       "evidence": [
@@ -8889,39 +9200,119 @@
           "scope": "New bounded or explicitly conditional Wilson evidence; zero additional milestone credit."
         },
         {
+          "source": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/background/analytic_normalized_compact_reference.md",
+          "sections": "full note or exact declared finite scope",
+          "scope": "Separately reviewed bounded or explicitly conditional Wilson joining evidence; no new completion credit. Actual physical scalar compensation and scale-compatible later-family joining remain open."
+        },
+        {
+          "source": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/background/cross_cell_compensator_certificate.json",
+          "sections": "full note or exact declared finite scope",
+          "scope": "Separately reviewed bounded or explicitly conditional Wilson joining evidence; no new completion credit. Actual physical scalar compensation and scale-compatible later-family joining remain open."
+        },
+        {
+          "source": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/background/cross_cell_compensator_obstruction.md",
+          "sections": "full note or exact declared finite scope",
+          "scope": "Separately reviewed bounded or explicitly conditional Wilson joining evidence; no new completion credit. Actual physical scalar compensation and scale-compatible later-family joining remain open."
+        },
+        {
+          "source": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/background/finite_depth_compact_whitening.md",
+          "sections": "full note or exact declared finite scope",
+          "scope": "Separately reviewed bounded or explicitly conditional Wilson joining evidence; no new completion credit. Actual physical scalar compensation and scale-compatible later-family joining remain open."
+        },
+        {
+          "source": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/background/finite_depth_compact_whitening_certificate.json",
+          "sections": "full note or exact declared finite scope",
+          "scope": "Separately reviewed bounded or explicitly conditional Wilson joining evidence; no new completion credit. Actual physical scalar compensation and scale-compatible later-family joining remain open."
+        },
+        {
+          "source": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/background/two_link_compact_change_independent_review.md",
+          "sections": "full note or exact declared finite scope",
+          "scope": "Separately reviewed bounded or explicitly conditional Wilson joining evidence; no new completion credit. Actual physical scalar compensation and scale-compatible later-family joining remain open."
+        },
+        {
+          "source": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/compact/compact_whitening_certificate.json",
+          "sections": "full note or exact declared finite scope",
+          "scope": "Separately reviewed bounded or explicitly conditional Wilson joining evidence; no new completion credit. Actual physical scalar compensation and scale-compatible later-family joining remain open."
+        },
+        {
+          "source": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/compact/exact_compact_whitening_and_cayley_pole.md",
+          "sections": "full note or exact declared finite scope",
+          "scope": "Separately reviewed bounded or explicitly conditional Wilson joining evidence; no new completion credit. Actual physical scalar compensation and scale-compatible later-family joining remain open."
+        },
+        {
+          "source": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/fermion/compact_whitening_cross_review.md",
+          "sections": "full note or exact declared finite scope",
+          "scope": "Separately reviewed bounded or explicitly conditional Wilson joining evidence; no new completion credit. Actual physical scalar compensation and scale-compatible later-family joining remain open."
+        },
+        {
+          "source": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/fermion/connected_strong_contractions.md",
+          "sections": "full note or exact declared finite scope",
+          "scope": "Separately reviewed bounded or explicitly conditional Wilson joining evidence; no new completion credit. Actual physical scalar compensation and scale-compatible later-family joining remain open."
+        },
+        {
+          "source": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/fermion/connected_strong_contractions_certificate.json",
+          "sections": "full note or exact declared finite scope",
+          "scope": "Separately reviewed bounded or explicitly conditional Wilson joining evidence; no new completion credit. Actual physical scalar compensation and scale-compatible later-family joining remain open."
+        },
+        {
+          "source": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/review/joining_scope_review.md",
+          "sections": "full note or exact declared finite scope",
+          "scope": "Separately reviewed bounded or explicitly conditional Wilson joining evidence; no new completion credit. Actual physical scalar compensation and scale-compatible later-family joining remain open."
+        },
+        {
+          "source": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/review/reference_moment_independent_review.md",
+          "sections": "full note or exact declared finite scope",
+          "scope": "Separately reviewed bounded or explicitly conditional Wilson joining evidence; no new completion credit. Actual physical scalar compensation and scale-compatible later-family joining remain open."
+        },
+        {
+          "source": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/review/uniform_reference_moments_and_compensation.md",
+          "sections": "full note or exact declared finite scope",
+          "scope": "Separately reviewed bounded or explicitly conditional Wilson joining evidence; no new completion credit. Actual physical scalar compensation and scale-compatible later-family joining remain open."
+        },
+        {
+          "source": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/score_audit.md",
+          "sections": "full note or exact declared finite scope",
+          "scope": "Separately reviewed bounded or explicitly conditional Wilson joining evidence; no new completion credit. Actual physical scalar compensation and scale-compatible later-family joining remain open."
+        },
+        {
+          "source": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/verification_manifest.json",
+          "sections": "full note or exact declared finite scope",
+          "scope": "Separately reviewed bounded or explicitly conditional Wilson joining evidence; no new completion credit. Actual physical scalar compensation and scale-compatible later-family joining remain open."
+        },
+        {
           "source": "7a7597f9f7b42e1408dcc6b2e7ff5b0e020fb48a:n1/research/october_ym_majorana_20261124/compact_whitening/center.md",
           "sections": "Uniform force, true local supports and shifted group Hessian",
-          "scope": "First bare Wilson block on the stated fixed curvature rectangle."
+          "scope": "Complete first bare step on a fixed curvature rectangle, with coupling-dependent norm parameters."
         },
         {
           "source": "7a7597f9f7b42e1408dcc6b2e7ff5b0e020fb48a:n1/research/october_ym_majorana_20261124/compact_whitening/map.md",
           "sections": "Global compact displacement, positive Haar Jacobian and connected trace expansion",
-          "scope": "First bare Wilson block on the stated fixed curvature rectangle."
+          "scope": "Complete first bare step on a fixed curvature rectangle, with coupling-dependent norm parameters."
         },
         {
           "source": "7a7597f9f7b42e1408dcc6b2e7ff5b0e020fb48a:n1/research/october_ym_majorana_20261124/compact_whitening/good.md",
           "sections": "Taylor expansion with full force and residual Hessian",
-          "scope": "First bare Wilson block on the stated fixed curvature rectangle."
+          "scope": "Complete first bare step on a fixed curvature rectangle, with coupling-dependent norm parameters."
         },
         {
           "source": "7a7597f9f7b42e1408dcc6b2e7ff5b0e020fb48a:n1/research/october_ym_majorana_20261124/compact_whitening/stability.md",
           "sections": "Exact compact collar including rough fields and the full Pfaffian",
-          "scope": "First bare Wilson block on the stated fixed curvature rectangle."
+          "scope": "Complete first bare step on a fixed curvature rectangle, with coupling-dependent norm parameters."
         },
         {
           "source": "7a7597f9f7b42e1408dcc6b2e7ff5b0e020fb48a:n1/research/october_ym_majorana_20261124/compact_whitening/budget.md",
           "sections": "Complete joint and complementary-field budgets on the declared rectangle",
-          "scope": "First bare Wilson block on the stated fixed curvature rectangle."
+          "scope": "Complete first bare step on a fixed curvature rectangle, with coupling-dependent norm parameters."
         },
         {
           "source": "7a7597f9f7b42e1408dcc6b2e7ff5b0e020fb48a:n1/research/october_ym_majorana_20261124/compact_whitening/extraction.md",
           "sections": "Absolute density, intrinsic logarithm, all 68 channels and exact remainder",
-          "scope": "First bare Wilson block on the stated fixed curvature rectangle."
+          "scope": "Complete first bare step on a fixed curvature rectangle, with coupling-dependent norm parameters."
         },
         {
           "source": "7a7597f9f7b42e1408dcc6b2e7ff5b0e020fb48a:n1/research/october_ym_majorana_20261124/compact_whitening/scope.md",
           "sections": "Separately attributed AI review of each frozen C13 clause",
-          "scope": "First bare Wilson block on the stated fixed curvature rectangle."
+          "scope": "Complete first bare step on a fixed curvature rectangle, with coupling-dependent norm parameters."
         }
       ],
       "dependencies": [
@@ -8931,8 +9322,8 @@
         "C11"
       ],
       "input_notes": [],
-      "current_gap": "Wilson C13 is complete at its first physical blocking step. Each native route still requires extraction and bounds for its own integrated joint action.",
-      "next_action": "For each native action, construct and bound its intrinsic compact-output logarithm and perform the extraction for its actual symmetries. For Wilson, subsequent input and scale control remain in C12, C14 and C15.",
+      "current_gap": "Prove the running-coefficient and full remainder bounds in one scale-compatible joint norm for the actual later interacting family, including its compensated scalar and sources. The first-bare-step result has coupling-dependent norm parameters.",
+      "next_action": "Apply the compact construction to the first actual interacting output and prove the compensated rough budget and joint-norm bounds with the scale dependence needed for iteration.",
       "scope_note": "",
       "difficulty": "major nonperturbative analytic bottleneck"
     },
@@ -13452,5 +13843,5 @@
       ]
     }
   ],
-  "review_scope": "Scope review of pinned repository arguments and their hypotheses, with separate independent reviews of every new closing packet. The stage-30 review corrected common complex-chart source constants, canonical/oriented Berezin normalization, thermal coordinate-group assumptions, and the distinction between generic skew kernels and the actual bare-zero Wilson kernel. Exact finite checks verify only their executed identities. External analytic inputs are explicit and were not all re-proved. No external human refereeing or formal proof certification is claimed. The stage-35 review accepts only the nonnegative-bare-mass Wilson E03 and E05 packets. It separately checks the first-step cluster scope, actual free fermion locality, full source saturation and the two probe obstructions. The recorded thin-edge obstruction is strengthened to all closed Wilson currents; it prevents an unsupported all-step C11 inference. Exact finite programs are replayed only for their declared algebraic claims. The follow-up separately accepts Wilson B10 structural compatibility and the complete curved-background C11 component. Reviews check full normalization, all winding paths and finite volumes, connected support after nonlinear mean substitution, the complete Gaussian determinant, coefficientwise Majorana Gram bounds, source radii and the exact product-measure cluster application. At that stage, C07/C12/C14 remained partial and C15-C18 remained open at their existing scope. Intermediate flat-chart and 33-point audits are preserved as historical inputs and superseded only by the explicitly reviewed curved theorem. The stage40 continuation has separately attributed AI reviews of compact coercivity, positive cuts, complete quartic/source identities, an independently different rational calculation of all 495 coefficients, forest transformation, complete GOOD extraction and positive-reference/global-chart scope. A finite-torus path-symmetry issue and the full coarse-coefficient support in the chart counterexample were corrected during review. The stage40 bounded results remained partial under the unchanged acceptance criteria. The PR 36 complete quartic and final scope reviews support the existing C07 point, now published mechanically. The locality continuation has separate AI reviews of the full compact curvature reference and inverse atoms, complete source compensation, real local support, analytic soft-weight tails, mark-independent weighted product contraction and conditional 68-channel extraction. Full analytic compact joining and later-depth compensated physical membership remain open; C12/C13 receive zero additional credit. The subsequent compact Wilson proof and separate AI scope review establish all three C13 clauses on the bare first-step rectangle. C12 and the later-depth and critical-source requirements remain open."
+  "review_scope": "Scope review of pinned repository arguments and their hypotheses, with separate independent reviews of every new closing packet. The stage-30 review corrected common complex-chart source constants, canonical/oriented Berezin normalization, thermal coordinate-group assumptions, and the distinction between generic skew kernels and the actual bare-zero Wilson kernel. Exact finite checks verify only their executed identities. External analytic inputs are explicit and were not all re-proved. No external human refereeing or formal proof certification is claimed. The stage-35 review accepts only the nonnegative-bare-mass Wilson E03 and E05 packets. It separately checks the first-step cluster scope, actual free fermion locality, full source saturation and the two probe obstructions. The recorded thin-edge obstruction is strengthened to all closed Wilson currents; it prevents an unsupported all-step C11 inference. Exact finite programs are replayed only for their declared algebraic claims. The follow-up separately accepts Wilson B10 structural compatibility and the complete curved-background C11 component. Reviews check full normalization, all winding paths and finite volumes, connected support after nonlinear mean substitution, the complete Gaussian determinant, coefficientwise Majorana Gram bounds, source radii and the exact product-measure cluster application. At that stage, C07/C12/C14 remained partial and C15-C18 remained open at their existing scope. Intermediate flat-chart and 33-point audits are preserved as historical inputs and superseded only by the explicitly reviewed curved theorem. The stage40 continuation has separately attributed AI reviews of compact coercivity, positive cuts, complete quartic/source identities, an independently different rational calculation of all 495 coefficients, forest transformation, complete GOOD extraction and positive-reference/global-chart scope. A finite-torus path-symmetry issue and the full coarse-coefficient support in the chart counterexample were corrected during review. The stage40 bounded results remained partial under the unchanged acceptance criteria. The PR 36 complete quartic and final scope reviews support the existing C07 point, now published mechanically. The locality continuation has separate AI reviews of the full compact curvature reference and inverse atoms, complete source compensation, real local support, analytic soft-weight tails, mark-independent weighted product contraction and conditional 68-channel extraction. Full analytic compact joining and later-depth compensated physical membership remain open; C12/C13 receive zero additional credit. The compact-joining continuation has separately attributed AI reviews of the normalized changing compact reference, actual cross-cell obstruction, complete strong-source forest and rooted sum, corrected positive-reference moments and scalar budget, exact radial/shear and finite-depth compact changes, full Haar Jacobians, and the Cayley pole. The integration review corrected a summary prefactor omission while retaining the complete reference multiplier. The core forest overlap with PR52 is explicitly attributed. All source degrees and finite check scopes remain explicit. The physical mixed joining and later-family hypotheses remain open; all completion statuses and scores are unchanged. PR #53 supplies complete first-bare-step compact extraction on its fixed small-curvature rectangle. The current assessment also requires estimates for the actual later interacting family in the same scale-compatible norm; all three route totals are preserved."
 }

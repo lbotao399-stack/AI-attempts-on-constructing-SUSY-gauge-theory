@@ -1,0 +1,305 @@
+{
+  "input_commit": "3a1ef24ce9aa14136449c3935b159c9be1332f9c",
+  "scope": "finite rational convolution cases and exact noncommuting second-order identities; not an all-volume proof",
+  "arithmetic": "exact rational and symbolic",
+  "convolution_cases": [
+    {
+      "layers": 1,
+      "degree": 1,
+      "fractional_power": "1/2",
+      "convolution_degree": 2,
+      "residual_degree": 3,
+      "first_nonzero_residual": "-3/4"
+    },
+    {
+      "layers": 1,
+      "degree": 2,
+      "fractional_power": "1/2",
+      "convolution_degree": 4,
+      "residual_degree": 5,
+      "first_nonzero_residual": "-5/8"
+    },
+    {
+      "layers": 1,
+      "degree": 3,
+      "fractional_power": "1/2",
+      "convolution_degree": 6,
+      "residual_degree": 7,
+      "first_nonzero_residual": "-35/64"
+    },
+    {
+      "layers": 1,
+      "degree": 4,
+      "fractional_power": "1/2",
+      "convolution_degree": 8,
+      "residual_degree": 9,
+      "first_nonzero_residual": "-63/128"
+    },
+    {
+      "layers": 1,
+      "degree": 5,
+      "fractional_power": "1/2",
+      "convolution_degree": 10,
+      "residual_degree": 11,
+      "first_nonzero_residual": "-231/512"
+    },
+    {
+      "layers": 1,
+      "degree": 6,
+      "fractional_power": "1/2",
+      "convolution_degree": 12,
+      "residual_degree": 13,
+      "first_nonzero_residual": "-429/1024"
+    },
+    {
+      "layers": 2,
+      "degree": 1,
+      "fractional_power": "1/4",
+      "convolution_degree": 4,
+      "residual_degree": 5,
+      "first_nonzero_residual": "-5/8"
+    },
+    {
+      "layers": 2,
+      "degree": 2,
+      "fractional_power": "1/4",
+      "convolution_degree": 8,
+      "residual_degree": 9,
+      "first_nonzero_residual": "-15/32"
+    },
+    {
+      "layers": 2,
+      "degree": 3,
+      "fractional_power": "1/4",
+      "convolution_degree": 12,
+      "residual_degree": 13,
+      "first_nonzero_residual": "-195/512"
+    },
+    {
+      "layers": 2,
+      "degree": 4,
+      "fractional_power": "1/4",
+      "convolution_degree": 16,
+      "residual_degree": 17,
+      "first_nonzero_residual": "-663/2048"
+    },
+    {
+      "layers": 2,
+      "degree": 5,
+      "fractional_power": "1/4",
+      "convolution_degree": 20,
+      "residual_degree": 21,
+      "first_nonzero_residual": "-4641/16384"
+    },
+    {
+      "layers": 2,
+      "degree": 6,
+      "fractional_power": "1/4",
+      "convolution_degree": 24,
+      "residual_degree": 25,
+      "first_nonzero_residual": "-16575/65536"
+    },
+    {
+      "layers": 3,
+      "degree": 1,
+      "fractional_power": "1/6",
+      "convolution_degree": 6,
+      "residual_degree": 7,
+      "first_nonzero_residual": "-7/12"
+    },
+    {
+      "layers": 3,
+      "degree": 2,
+      "fractional_power": "1/6",
+      "convolution_degree": 12,
+      "residual_degree": 13,
+      "first_nonzero_residual": "-91/216"
+    },
+    {
+      "layers": 3,
+      "degree": 3,
+      "fractional_power": "1/6",
+      "convolution_degree": 18,
+      "residual_degree": 19,
+      "first_nonzero_residual": "-1729/5184"
+    },
+    {
+      "layers": 3,
+      "degree": 4,
+      "fractional_power": "1/6",
+      "convolution_degree": 24,
+      "residual_degree": 25,
+      "first_nonzero_residual": "-8645/31104"
+    },
+    {
+      "layers": 3,
+      "degree": 5,
+      "fractional_power": "1/6",
+      "convolution_degree": 30,
+      "residual_degree": 31,
+      "first_nonzero_residual": "-267995/1119744"
+    },
+    {
+      "layers": 3,
+      "degree": 6,
+      "fractional_power": "1/6",
+      "convolution_degree": 36,
+      "residual_degree": 37,
+      "first_nonzero_residual": "-1416545/6718464"
+    },
+    {
+      "layers": 4,
+      "degree": 1,
+      "fractional_power": "1/8",
+      "convolution_degree": 8,
+      "residual_degree": 9,
+      "first_nonzero_residual": "-9/16"
+    },
+    {
+      "layers": 4,
+      "degree": 2,
+      "fractional_power": "1/8",
+      "convolution_degree": 16,
+      "residual_degree": 17,
+      "first_nonzero_residual": "-51/128"
+    },
+    {
+      "layers": 4,
+      "degree": 3,
+      "fractional_power": "1/8",
+      "convolution_degree": 24,
+      "residual_degree": 25,
+      "first_nonzero_residual": "-1275/4096"
+    },
+    {
+      "layers": 4,
+      "degree": 4,
+      "fractional_power": "1/8",
+      "convolution_degree": 32,
+      "residual_degree": 33,
+      "first_nonzero_residual": "-8415/32768"
+    },
+    {
+      "layers": 4,
+      "degree": 5,
+      "fractional_power": "1/8",
+      "convolution_degree": 40,
+      "residual_degree": 41,
+      "first_nonzero_residual": "-115005/524288"
+    },
+    {
+      "layers": 4,
+      "degree": 6,
+      "fractional_power": "1/8",
+      "convolution_degree": 48,
+      "residual_degree": 49,
+      "first_nonzero_residual": "-805035/4194304"
+    },
+    {
+      "layers": 5,
+      "degree": 1,
+      "fractional_power": "1/10",
+      "convolution_degree": 10,
+      "residual_degree": 11,
+      "first_nonzero_residual": "-11/20"
+    },
+    {
+      "layers": 5,
+      "degree": 2,
+      "fractional_power": "1/10",
+      "convolution_degree": 20,
+      "residual_degree": 21,
+      "first_nonzero_residual": "-77/200"
+    },
+    {
+      "layers": 5,
+      "degree": 3,
+      "fractional_power": "1/10",
+      "convolution_degree": 30,
+      "residual_degree": 31,
+      "first_nonzero_residual": "-2387/8000"
+    },
+    {
+      "layers": 5,
+      "degree": 4,
+      "fractional_power": "1/10",
+      "convolution_degree": 40,
+      "residual_degree": 41,
+      "first_nonzero_residual": "-97867/400000"
+    },
+    {
+      "layers": 5,
+      "degree": 5,
+      "fractional_power": "1/10",
+      "convolution_degree": 50,
+      "residual_degree": 51,
+      "first_nonzero_residual": "-1663739/8000000"
+    },
+    {
+      "layers": 5,
+      "degree": 6,
+      "fractional_power": "1/10",
+      "convolution_degree": 60,
+      "residual_degree": 61,
+      "first_nonzero_residual": "-14498297/80000000"
+    },
+    {
+      "layers": 6,
+      "degree": 1,
+      "fractional_power": "1/12",
+      "convolution_degree": 12,
+      "residual_degree": 13,
+      "first_nonzero_residual": "-13/24"
+    },
+    {
+      "layers": 6,
+      "degree": 2,
+      "fractional_power": "1/12",
+      "convolution_degree": 24,
+      "residual_degree": 25,
+      "first_nonzero_residual": "-325/864"
+    },
+    {
+      "layers": 6,
+      "degree": 3,
+      "fractional_power": "1/12",
+      "convolution_degree": 36,
+      "residual_degree": 37,
+      "first_nonzero_residual": "-12025/41472"
+    },
+    {
+      "layers": 6,
+      "degree": 4,
+      "fractional_power": "1/12",
+      "convolution_degree": 48,
+      "residual_degree": 49,
+      "first_nonzero_residual": "-117845/497664"
+    },
+    {
+      "layers": 6,
+      "degree": 5,
+      "fractional_power": "1/12",
+      "convolution_degree": 60,
+      "residual_degree": 61,
+      "first_nonzero_residual": "-7188545/35831808"
+    },
+    {
+      "layers": 6,
+      "degree": 6,
+      "fractional_power": "1/12",
+      "convolution_degree": 72,
+      "residual_degree": 73,
+      "first_nonzero_residual": "-74966255/429981696"
+    }
+  ],
+  "total_convolution_and_residual_coefficients": 1872,
+  "symmetric_group_map_second_order_residuals": [
+    "0",
+    "0",
+    "0"
+  ],
+  "fourth_power_generating_function_residual": "0",
+  "complete_adjoint_majorant": "2239/1800",
+  "compact_stability_cell_constant": "183/2",
+  "all_finite_checks_pass": true
+}
