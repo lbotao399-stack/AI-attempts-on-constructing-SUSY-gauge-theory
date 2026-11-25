@@ -1,0 +1,68 @@
+{
+  "status": "passed",
+  "scope": "Original submitted existence theorem, official Comparator with default Lean kernel and pinned macOS launcher. Challenge and Solution compiled afresh by Lake; published release objects supplied lower dependencies.",
+  "submitted_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "committee_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "theorem": "YangMills.jointExistence",
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "compiler": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "tools": [
+    {
+      "name": "comparator",
+      "url": "https://github.com/leanprover/comparator.git",
+      "revision": "d03acab154d269c06e60e4de7e4cc85deebff94b",
+      "toolchain": "leanprover/lean4:v4.34.0",
+      "binary_sha256": "b432e7838959ae43cb013ed0bc1db58c641aab00368836308ede21c4f0ac6a8c"
+    },
+    {
+      "name": "lean4export",
+      "url": "https://github.com/leanprover/lean4export.git",
+      "revision": "4e7915201d3f9f04470d9eae002fa695f7cdc589",
+      "toolchain": "leanprover/lean4:v4.32.0",
+      "binary_sha256": "0f8da62eec908fc213ecde71d3850294ca57e84b6b911a9c9dd0c6ed396591bd"
+    }
+  ],
+  "launcher_sha256": "167507c89d8b3c7667ad78b50df7b19f89883751a01efd1457404fa34a994e8b",
+  "controls_sha256": "e3b2ac260fedb7e9646c62b361142f04b4b6d13dcf893839717902cce845ac30",
+  "submitted_objects_manifest_sha256": "423f27512e6533da940e4e5893034bfd713a7fbeb086dd6b5f09547f23cf7ffc",
+  "configuration_sha256": "999fe22d03854bd94606516c212dbf5663976ff8151b1ed7efa086947ca08237",
+  "roots": {
+    "Challenge": {
+      "source_sha256": "d31b227db6e6e1f2aa5eaa66d3b004609fe7470dc2ac3825e0dce882a5fa4fe9",
+      "freshly_built_object_sha256": "6cd5c3af958dd862952140e44bded3a2f2381706ba2cddba9f49dfb066fef4f9",
+      "build_log_sha256": "76823be4c45f330684f6700705f410d8f1f454f4f6f5930abf3bd8f5f7cb7ab6",
+      "frozen_log_sha256": "c71aabc19ced17ddf0190672e1cc845f437b04f2510f4ca892adb0a0bb8a0fb0"
+    },
+    "Solution": {
+      "source_sha256": "1838214ba7159a2babe703000cfd9c43905fb909c1f27b73c46aae48c11ece24",
+      "freshly_built_object_sha256": "eff52d6c8e27729591e8ac230f5a6dee441a120a32cf6789d14c77567d7160ae",
+      "build_log_sha256": "2b79ef76ce9934395fed16085c3f3d79c8829c54da762ce1d40a5f1f4d1625f5",
+      "frozen_log_sha256": "ae5ecf602a40969afa03734921cd74cb8964eea20c2efe1f08d4fabe94d3d0af"
+    }
+  },
+  "challenge_source_project_closure": [
+    "Challenge",
+    "ChallengeSpec",
+    "PublicTheory",
+    "PublicWilson"
+  ],
+  "challenge_source_project_closure_sha256": "2cd92e0fcecbdaa7222c8a04311e25fb527a17766e827cf97d35c96590a681a0",
+  "endpoint_log_sha256": "1d5251c7c68a9ac0d814291c3fe30b57fe9e50d339ad96f92ea243fb31c1cb64",
+  "exit_code": 0,
+  "verdict": [
+    "Running Lean default kernel on solution.",
+    "Lean default kernel accepts the solution",
+    "Your solution is okay!"
+  ],
+  "wall_seconds": 3079.63,
+  "max_sampled_group_rss_kib": 7159568,
+  "min_free_disk_bytes": 17098604544,
+  "earlier_attempt": {
+    "outcome": "Supervisor stopped on critical host memory pressure; no verdict.",
+    "log_sha256": "e11d2d8ea02734952a83ef13626d29bb88b28b99d164905e02e42afab033e2c4"
+  }
+}
