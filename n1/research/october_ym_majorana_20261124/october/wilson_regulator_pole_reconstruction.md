@@ -165,6 +165,60 @@ $$
 
 The rational factor on the right and its first two $z$ derivatives at $z=1$ are continuous in $m\in[0,16]$. Its denominators are strictly positive there. For $r=|k|$, the actual momentum path has $z'(0)=2\sin(k_0)/s$ and $z''(0)=2\cos(k_0)/s$, bounded in absolute value by $32/r$ and $32/r^2$. The prefactor of the raw ghost trace is $4G.\mathrm{casimir}\,\sin^2(k_1)m^{10}/s^2$. Since $s\ge r^2/16$, the twice-differentiated regulator contribution is bounded by $C_G\mu^{20}/r^{24}$. This is the registered source observable $\mathrm{flareY}\,2$ of the regulated $\mathrm{lowerJet}$ minus the massless Wilson lattice bubble.
 
-The kernel proof covers the regulated ghost vertex, the two ordered vertices in its bubble, and the second derivative on the real momentum annulus. The vector and two-leg tadpole bounds above use the displayed analytic estimates. The rational-matrix replay checks both orders and coincident arguments in 64 cases. [Ghost annulus proof](OctoberGhostAnnulusPhysical.lean) · [Six axiom reports](ghost_annulus_replay.json) · [Regulated vertex](OctoberBareGhostVertex.lean) · [Exact matrix replay](check_wilson_regulator_divided_differences.py) · [Integrated bare bound](wilson_shell_variation.md)
+The kernel proof covers the regulated ghost vertex, the two ordered vertices in its bubble, and the second derivative on the real momentum annulus. The fixed vector bubble estimate uses the displayed analytic derivation. The tadpole identities and their kernel checks follow below. The rational-matrix replay checks both orders and coincident arguments in 64 cases. [Ghost annulus proof](OctoberGhostAnnulusPhysical.lean) · [Six axiom reports](ghost_annulus_replay.json) · [Regulated vertex](OctoberBareGhostVertex.lean) · [Exact matrix replay](check_wilson_regulator_divided_differences.py) · [Integrated bare bound](wilson_shell_variation.md)
 
 Integrating the actual transverse ghost error with the source measure and its positive one-half determinant weight gives $C_G\mu^{20}(r^{-20}-R^{-20})/(320\pi^2)$ on $0<\mu\le r\le R\le1$. At zero background the vector regulator is the scalar ghost regulator on each of four diagonal spacetime entries, including both insertion orders. Its two-leg tadpole trace consequently has four copies of the scalar regulator trace. In the bare unregulated ghost arch the two opposite external momenta cancel exactly. [Absolute ghost shell integral](transverse_ghost_shell.md) · [Vector embedding](OctoberBareVectorRegulator.lean) · [Ninth-power insertions](OctoberBareTadpoleInsertions.lean) · [Color trace](OctoberBareRegulatorTadpoleTrace.lean) · [Kernel checks](ghost_shell_and_tadpole_replay.json)
+
+The direct two-leg ghost insertion is independent of the opposite external momenta. In the source product $\mathrm{quarry}=\mathrm{matina}^{\mathrm{rear}}\,\mathrm{matina}$, each $\mathrm{matina}$ insertion depends only on its incoming momentum. The reversed first insertion in each ordered product is evaluated at $-(k+p-p)=-k$ or at $-(k-p+p)=-k$. Consequently
+
+$$
+\mathrm{quarry.arch}(b,c,-p,p,k)=\mathrm{quarry.arch}(b,c,0,0,k).
+$$
+
+For $x=(\mathrm{stone}(k)+\mu^2)^{-1}$ and $y_\pm=(\mathrm{stone}(k\pm p)+\mu^2)^{-1}$, the two ordered coefficients in the regulator have the polynomial
+
+$$
+P(y)=\mu^{20}\left(9x^{10}y+8x^9y^2+7x^8y^3+6x^7y^4+5x^6y^5+4x^5y^6+3x^4y^7+2x^3y^8+x^2y^9\right).
+$$
+
+The regulator trace equals $-9\mu^{20}x^{10}$ times the constant direct ghost trace plus $4G.\mathrm{casimir}\,\sin^2 k_1[P(y_+)+P(y_-)]$. `OctoberBareTadpoleInsertions.lean` proves both ordered coefficients and the constant direct arch, and `OctoberBareRegulatorTadpoleTrace.lean` proves this exact reduction. `OctoberBareVectorRegulator.lean` proves that each of the four vector axes contributes one scalar regulator trace. The determinant weights give $4/4-1/2=1/2$ times the ghost regulator trace. These eight modules passed Lean 4.32.0 with the three standard axioms. The direct arch and both ordered products also passed 64 independent rational matrix evaluations. The full vector bubble and combined sharpened determinant estimates above are paper derivations.
+
+Write $s=\mathrm{stone}(k)$ and $q(t)=s+2[\cos k_0-\cos(k_0+t)]$. The repeated-node scalar derivatives are
+
+$$
+\left.\frac{d}{dq}P\!\left((q+\mu^2)^{-1}\right)\right|_{q=s}=-165\,\mu^{20}x^{12},
+\qquad
+\left.\frac{d^2}{dq^2}P\!\left((q+\mu^2)^{-1}\right)\right|_{q=s}=990\,\mu^{20}x^{13}.
+$$
+
+Since $q'(0)=2\sin k_0$ and $q''(0)=2\cos k_0$, the two routings $q(t),q(-t)$ have equal second derivatives after composition. The unregulated direct trace is constant and the vacuum inverse is independent of $t$. The full scalar tadpole therefore obeys
+
+$$
+\left.\frac{d^2}{dt^2}\operatorname{tr}\mathrm{upperJet}_{\mathrm{ghost}}\right|_{t=0}
+=
+\frac{8G.\mathrm{casimir}\,\sin^2 k_1\,\mu^{20}}{s+\mu^{20}x^9}
+\left(3960 x^{13}\sin^2 k_0-330x^{12}\cos k_0\right).
+$$
+
+Using $s\ge r^2/16$, $x\le16/r^2$ and $|\sin k_j|\le r$ gives the explicit bound
+$$
+\left|\left.\frac{d^2}{dt^2}\operatorname{tr}\mathrm{upperJet}_{\mathrm{ghost}}\right|_{t=0}\right|
+\le |G.\mathrm{casimir}|\left(31680\cdot 16^{14}+2640\cdot 16^{13}\right)
+\frac{\mu^{20}}{r^{24}} .
+$$
+
+The two identities for the actual scalar tadpole, including the explicit annulus constant, have warning-free kernel proofs in `OctoberBareRegulatorTadpoleDerivative.lean`. Independent evaluation of the original four-state matrix inverse power in $\mathbb Q[t]/(t^3)$ verified 36 cases of the differentiated formula.
+
+For the fixed vector two-leg term, $\mathrm{Play}(\mathrm{granary}(G,H.\mathrm{cast}),\sigma)$ follows from the fees of $H$ and the two gauge-fixing films. Its traced two-insertion symbol at $(-p,p,k)$ is real analytic jointly in $(p,k)$. The second derivative in the direction $(\mathrm{step}(0),0)$ has a finite common bound over the compact cell and the finite color and axis indices. Multiplication by the positive, momentum-independent-in-$t$ vacuum inverse contributes at most $16/r^2$. Thus, for a constant $B$ fixed by the unregulated vector film, and $K_G=|G.\mathrm{casimir}|(31680\cdot16^{14}+2640\cdot16^{13})$, the two tadpoles satisfy
+
+$$
+|\mathrm{tad}_{\mathrm{vector}}''|
+\le \frac B{r^2}+4K_G\frac{\mu^{20}}{r^{24}},
+\qquad
+\left|\tfrac14\mathrm{tad}_{\mathrm{vector}}''-\tfrac12\mathrm{tad}_{\mathrm{ghost}}''\right|
+\le \frac B{4r^2}+\frac{K_G}{2}\frac{\mu^{20}}{r^{24}}.
+$$
+
+Here $\mathrm{tad}_{\mathrm{vector}}''$ is the fixed unregulated vector arch, differentiated twice and multiplied by the common vacuum inverse, plus $4\mathrm{tad}_{\mathrm{ghost}}''$. The second derivative kills the constant direct ghost arch. `OctoberBareVectorTadpole.lean` proves both full vector bounds for the original `upperJet` and the fixed-vector-arch bound. Its clean kernel replay and the scalar derivative replay use only propositional extensionality, classical choice and quotient soundness.
+
+[Four kernel checks](regulator_tadpole_derivative_replay.json) · [Exact truncated-polynomial check](check_wilson_tadpole_derivative.py)

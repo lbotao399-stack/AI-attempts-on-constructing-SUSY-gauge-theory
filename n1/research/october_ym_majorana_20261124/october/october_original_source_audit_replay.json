@@ -25,9 +25,9 @@
     "verification/kernel.log": "cb57d6f96f2cbbd697751e4680032b24d8735d25faea2d2dbc531cdf8b9dd65c",
     "verification/joint-check.log": "6540b07ac9a7e48fb2dddd4f45d06c0e1590bf29cc050956b10c732ce44052b7"
   },
-  "verified_program_count": 6,
+  "verified_program_count": 7,
   "distributed_program_count": 7,
-  "status": "partial",
+  "status": "complete",
   "scratch_isolation": "Unmodified program sources and the two root lists in a fresh directory. Generated objects, logs and TSVs are confined to that directory. Lean resolves the scratch umbrella’s YM submodules through a directory link to the stock source build, whose objects the audit only reads. The published release-object directory is absent from LEAN_PATH. Both release TSVs and both source trees were hash-checked after execution.",
   "log_comparison": "Match original Lean-emitted declarations, axioms, counts and duplicate-theorem type, with process exit 0. Publisher shell build/version and final CompactCheck wrapper sentinels are distinguished from program-emitted output. Progress written to stderr can be reordered relative to buffered stdout.",
   "programs": {
@@ -347,6 +347,52 @@
       "release_reference_sha256": "cb57d6f96f2cbbd697751e4680032b24d8735d25faea2d2dbc531cdf8b9dd65c",
       "manifest": "verification/headlines.txt",
       "manifest_sha256": "34c278d4577c0a8d557b939a145dac1d150362c25683aaaf6a4c6948ab76c99b"
+    },
+    "VerifyJoint": {
+      "source": "VerifyJoint.lean",
+      "source_sha256": "f84e8b30a0dca3de42615ccca2e01f84037370f77799c77f77d206a8a54d3ec6",
+      "object_sha256": "e653ad247b99184f002282a572ca40597fef2f4dc7cc636440d421ed97765883",
+      "log_sha256": "2410c8c1eefb052519dd5d281ec7f452a4dfb78e6a3eb6e543277f9345aed26b",
+      "exit": 0,
+      "direct_input_objects_sha256": {
+        "ConcreteSU2": "b4bbb4a4ed91a6bdfe0237791247dd359596680bc772c5dedd39b28d669c4022",
+        "Lean": "1c099f2b3587535ed451498b40390f140751d66760f5831dfe92ecd198968e74",
+        "Lean.Replay": "e8c0cf15917b9bc5c6cdc31163658cf759192d2a67fa6d7dc21691857254ad0d",
+        "Challenge": "33c4a0cca6b2007f339dcb338114283a50dada844f2771704c4ada64dabb5c94"
+      },
+      "comparison": {
+        "matched_semantic_lines": [
+          "TYPE_MATCH YangMills.jointExistence",
+          "ENDPOINT_AXIOMS YangMills.jointExistence [propext, Classical.choice, Quot.sound]",
+          "ENDPOINT_AXIOMS YangMills.constructed [propext, Classical.choice, Quot.sound]",
+          "ENDPOINT_AXIOMS YangMills.su2Simple [propext, Classical.choice, Quot.sound]",
+          "ENDPOINT_AXIOMS YangMills.su2Theory [propext, Classical.choice, Quot.sound]",
+          "ENDPOINT_AXIOMS YM.Nonperturbative.existence [propext, Classical.choice, Quot.sound]",
+          "ENDPOINT_AXIOMS YM.Nonperturbative.continuum [propext, Classical.choice, Quot.sound]",
+          "ENDPOINT_AXIOMS YM.Nonperturbative.continuum_with_position_tests [propext, Classical.choice, Quot.sound]",
+          "ENDPOINT_AXIOMS YM.Contacts.Solstice.celestial [propext, Classical.choice, Quot.sound]",
+          "ENDPOINT_AXIOMS YM.Pert.Position.finite_leading [propext, Classical.choice, Quot.sound]",
+          "ENDPOINT_AXIOMS YM.Pert.Position.normalized_four [propext, Classical.choice, Quot.sound]",
+          "ENDPOINT_AXIOMS YM.Pert.Parity.parityEndpoint [propext, Classical.choice, Quot.sound]",
+          "ENDPOINT_AXIOMS YM.Pert.Parity.low_read [propext, Classical.choice, Quot.sound]",
+          "ENDPOINT_AXIOMS YM.Pert.Asymptotics.comparison [propext, Classical.choice, Quot.sound]",
+          "ENDPOINT_AXIOMS YM.SharpGram.habitat [propext, Classical.choice, Quot.sound]",
+          "ENDPOINT_AXIOMS YM.SharpGram.inletFirst [propext, Classical.choice, Quot.sound]",
+          "ENDPOINT_AXIOMS YM.SharpGram.outletFirst [propext, Classical.choice, Quot.sound]",
+          "ENDPOINT_AXIOMS YM.Independent.Core.point [propext, Classical.choice, Quot.sound]",
+          "REPLAY_START project=100168 external=14364",
+          "REPLAY_PASS project=100168 external=14364 endpoints=17 duplicateAliases=0",
+          "Entering kernel replay with 100168 project declarations and 0 checked duplicate aliases"
+        ],
+        "same_order_as_release": true,
+        "duplicate_theorem_blocks": []
+      },
+      "rss_peak_mib": 9030.5,
+      "elapsed_seconds": 639.48,
+      "release_reference": "verification/joint-check.log",
+      "release_reference_sha256": "6540b07ac9a7e48fb2dddd4f45d06c0e1590bf29cc050956b10c732ce44052b7",
+      "manifest": "verification/joint-headlines.txt",
+      "manifest_sha256": "4a5d4eba5d143858d12466aa818c4bfe202e548fc208b87264932a857f492745"
     }
   }
 }

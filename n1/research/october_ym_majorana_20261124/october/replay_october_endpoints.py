@@ -49,6 +49,7 @@ PUBLIC_WILSON_DECLARATIONS = {
         "trace_limit_in_viewer", "two_trace_centerings", "connected_trace_limit_in_viewer", "su2_unselected_trace_limit"),
     "OctoberWilsonCeilingSites": ("projected_ceiling_sites", "weighted_ceiling_sites"),
     "OctoberWilsonTraceSites": ("su2_raw_trace_sites", "funded_su2_raw_trace_sites"),
+    "OctoberWilsonReflectedSiteGram": ("raw_site_gram", "sharp_reflected_probe_bound"),
     "OctoberTraceSpectatorBounds": ("pair_width_room", "selected_trace_pair", "trace_pair_spectator_error"),
     "OctoberTraceWeight": ("trace_weighted_product",),
 }
@@ -203,6 +204,8 @@ MEASUREMENT_DECLARATIONS = {
     "OctoberBareVectorRegulator": ("Stationary.granite_axis_diagonal", "Stationary.four_regulator_tadpoles", "Stationary.bare_weighted_tadpoles"),
     "OctoberBareTadpoleInsertions": ("Stationary.ninth_film_arch", "Stationary.chisel_two_insertions", "Stationary.quarry_arch_opposite"),
     "OctoberBareRegulatorTadpoleTrace": ("Stationary.chisel_tadpole_trace",),
+    "OctoberBareRegulatorTadpoleDerivative": ("Stationary.bare_tadpole_second", "Stationary.bare_tadpole_annulus"),
+    "OctoberBareVectorTadpole": ("Stationary.bare_vector_direct_annulus", "Stationary.bare_vector_tadpole_annulus"),
 }
 STATIONARY_DECLARATIONS.update(MEASUREMENT_DECLARATIONS)
 JOINT_STATIONARY_DECLARATIONS.update(MEASUREMENT_DECLARATIONS)

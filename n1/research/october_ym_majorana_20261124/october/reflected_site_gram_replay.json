@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "lean": "4.32.0",
+  "submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "modules": {
+    "OctoberWilsonReflectedSiteGram": {
+      "source_sha256": "777c332d8afce322df978ae03924f7b3fd316cf0e169348c9fa69ad0a5840305",
+      "object_sha256": "fbfe313a6083efea7e8555cd56158fddfb2d8d667e6641256ebaa33c37de5126",
+      "log_sha256": "cde8e817910e4da7c936d69ebc026ebd11887e3bdfb6a8addfbd1bb20f8d21d9",
+      "local_import_objects_sha256": {},
+      "axioms": {
+        "OctoberRecovery.raw_site_gram": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.sharp_reflected_probe_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    }
+  }
+}
