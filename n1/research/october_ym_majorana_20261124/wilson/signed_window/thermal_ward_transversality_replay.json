@@ -1,0 +1,27 @@
+{
+  "upstream_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "toolchain": "leanprover/lean4:v4.32.0",
+  "source": "ThermalWardTransversality.lean",
+  "stage": "Finite thermal transition sums, their central-difference determinant and a strict two-frequency lower bound. The physical transfer and its rank hypotheses are established in the accompanying analytic note.",
+  "source_sha256": "5483e8fe2ffdbd24ceacbf5a6253c07dfa90742b1943606ffaa7115a6ae6b7e1",
+  "local_object_sha256": "fa0a1da9004a5d9d2ce2c39247f82462f21dc20b5d54e5ea6b2f8f1307c79fd8",
+  "exit": 0,
+  "axioms": {
+    "Wilson.ThermalWard.central_difference_expansion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Wilson.ThermalWard.spectral_pair_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Wilson.ThermalWard.two_frequencies": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "log_sha256": "9a4e31178a93d6bb257521f6d666dfee95ed10fba388bbeb70c6269550d055ba"
+}
