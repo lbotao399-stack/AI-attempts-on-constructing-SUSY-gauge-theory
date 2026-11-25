@@ -49,6 +49,8 @@ PUBLIC_WILSON_DECLARATIONS = {
         "trace_limit_in_viewer", "two_trace_centerings", "connected_trace_limit_in_viewer", "su2_unselected_trace_limit"),
     "OctoberWilsonCeilingSites": ("projected_ceiling_sites", "weighted_ceiling_sites"),
     "OctoberWilsonTraceSites": ("su2_raw_trace_sites", "funded_su2_raw_trace_sites"),
+    "OctoberTraceSpectatorBounds": ("pair_width_room", "selected_trace_pair", "trace_pair_spectator_error"),
+    "OctoberTraceWeight": ("trace_weighted_product",),
 }
 PAIRS = {
     "joint": "YangMills.jointExistence",
@@ -195,6 +197,12 @@ MEASUREMENT_DECLARATIONS = {
                                   "Stationary.ninth_vertex_derivatives", "Stationary.ninth_vertex_annulus"),
     "OctoberGhostAnnulusDerivative": ("Stationary.ghost_real_annulus",),
     "OctoberGhostAnnulusPhysical": ("Stationary.bare_ghost_annulus",),
+    "OctoberGhostShellIntegral": ("Stationary.bare_ghost_normalized_shell", "Stationary.bare_ghost_shell_integral"),
+    "OctoberGhostDiscretization": ("Stationary.massless_ghost_scalar_bound", "Stationary.continuum_ghost_log_interval"),
+    "OctoberGhostContinuum": ("Stationary.regulated_ghost_log_coefficient", "Stationary.regulated_ghost_continuum_shell", "Stationary.regulated_ghost_paid_log", "Stationary.regulated_ghost_split"),
+    "OctoberBareVectorRegulator": ("Stationary.granite_axis_diagonal", "Stationary.four_regulator_tadpoles", "Stationary.bare_weighted_tadpoles"),
+    "OctoberBareTadpoleInsertions": ("Stationary.ninth_film_arch", "Stationary.chisel_two_insertions", "Stationary.quarry_arch_opposite"),
+    "OctoberBareRegulatorTadpoleTrace": ("Stationary.chisel_tadpole_trace",),
 }
 STATIONARY_DECLARATIONS.update(MEASUREMENT_DECLARATIONS)
 JOINT_STATIONARY_DECLARATIONS.update(MEASUREMENT_DECLARATIONS)

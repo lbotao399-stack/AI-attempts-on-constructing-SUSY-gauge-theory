@@ -20,6 +20,8 @@ The [finite Wilson measurement calculation](public_wilson_measurements.md) follo
 
 The [raw Wilson-site calculation](wilson_raw_sites.md) identifies individual lattice moments uniformly on every compact set of separated physical configurations. Each fixed period also admits all the prescribed spatial difference limits on its own smooth continuum row. [Seven clean-source theorem checks](wilson_raw_sites_replay.json)
 
+The [finite reflection calculation](reflected_raw_trace_sites.md) reduces the supremum over the normalized positive-half Wilson probes to one two-site and one four-site measurement on that same ensemble. The [regulated ghost calculation](regulated_ghost_logarithm.md) recovers its signed logarithmic coefficient from the differentiated finite-regulator lattice symbol. The [separate AI review](october_build_trace_scope_review.md) checked the original rebuild, the three reconstructed targets and the trace coefficient at individual sites.
+
 For the centered $SU(2)$ trace, the [same-table phase comparison](unselected_trace.md) recovers $9/\pi^4$ in the unselected hierarchy. Normalized smooth finite Wilson measurements attain this coefficient at shrinking prescribed time separations. [Six phase and smeared-probe checks](unselected_trace_replay.json)
 
 On the same funded $SU(2)$ family, [one fixed trace representative at two individual lattice sites](raw_trace_sites.md) gives $9/\pi^4$ without smearing. The full mesh cutoff is taken at fixed physical period, then the period follows the extracted order, then the separation tends to zero. [Two Lean checks](raw_trace_sites_replay.json)

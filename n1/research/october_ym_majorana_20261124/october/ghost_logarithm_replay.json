@@ -1,0 +1,58 @@
+{
+  "status": "passed",
+  "lean": "4.32.0",
+  "submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "modules": {
+    "OctoberGhostDiscretization": {
+      "source_sha256": "b1472ba20f48796c750ab19c2ecb86c8036a4fa2e7c37cb78770170635fcb93e",
+      "object_sha256": "4c34e6ba4c50468c7201aede2574cc2969f6230fd12f813370428e3927721537",
+      "log_sha256": "5e58175b1ce2176ace5713601b5d26054dc0eae8a56b3b199b405ecbe237f36e",
+      "local_import_objects_sha256": {
+        "OctoberGhostShellIntegral": "46a8a51f90a32201b8449850cd26d3b18cee75de319820568356ab6671d49bd0",
+        "OctoberDeterminantChannels": "61f9ec3a933b7de25be51a44f5f604cc8da08ebc3e174f4ea1395eff75fd6c09"
+      },
+      "axioms": {
+        "OctoberRecovery.Stationary.massless_ghost_scalar_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.continuum_ghost_log_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "OctoberGhostContinuum": {
+      "source_sha256": "a37fd8f368e9b14a8ca183441f7798c2c976b4f5114df60c20f2c291f74c3d05",
+      "object_sha256": "1e365caade8ec15462290a39f8601f8d89f2ccac397dd7bd6b9415986ffc559b",
+      "log_sha256": "ee57987c36fd2911484ef2c9eb7490005480dd50101571a88ca09db2be13d6cb",
+      "local_import_objects_sha256": {
+        "OctoberGhostDiscretization": "4c34e6ba4c50468c7201aede2574cc2969f6230fd12f813370428e3927721537"
+      },
+      "axioms": {
+        "OctoberRecovery.Stationary.regulated_ghost_log_coefficient": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.regulated_ghost_continuum_shell": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.regulated_ghost_paid_log": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.regulated_ghost_split": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    }
+  }
+}

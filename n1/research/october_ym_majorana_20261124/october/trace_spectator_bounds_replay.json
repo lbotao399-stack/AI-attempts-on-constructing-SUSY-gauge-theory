@@ -1,0 +1,45 @@
+{
+  "status": "passed",
+  "lean": "4.32.0",
+  "submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "modules": {
+    "OctoberTraceSpectatorBounds": {
+      "source_sha256": "89472937a931459479e6252fc6a090a4ac4ab939be2ba2f0aa778e1bfeccb130",
+      "object_sha256": "59beacafc59cd989dc8d16d0602fbfdd7832604fb965660da9658fd93e6c8bab",
+      "log_sha256": "0bdb1ba942ccc53ade2a96d73c774a7214a3308768824bc28d1d6f918f636851",
+      "local_import_objects_sha256": {
+        "OctoberScalarSpectatorTransfer": "34a668728a92b70d714dc049a2e283485b6aeed8e94eb1824895845d9d669eaa"
+      },
+      "axioms": {
+        "OctoberRecovery.pair_width_room": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.selected_trace_pair": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.trace_pair_spectator_error": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "OctoberTraceWeight": {
+      "source_sha256": "7f786ae936314af036b169de441e3b7287db880796f0e0d679dac721266f43ad",
+      "object_sha256": "01ade057cdbff3afb7946d196571dc356b8b6e9883d0a4a28be969631c317de6",
+      "log_sha256": "c311fa0baa8f81e2095da4e2847e7dd9c4fd38bf87a1e03981f486774d2e214d",
+      "local_import_objects_sha256": {},
+      "axioms": {
+        "OctoberRecovery.trace_weighted_product": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    }
+  }
+}

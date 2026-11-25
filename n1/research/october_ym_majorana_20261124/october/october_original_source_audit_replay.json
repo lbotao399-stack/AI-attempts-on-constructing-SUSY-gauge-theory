@@ -25,7 +25,7 @@
     "verification/kernel.log": "cb57d6f96f2cbbd697751e4680032b24d8735d25faea2d2dbc531cdf8b9dd65c",
     "verification/joint-check.log": "6540b07ac9a7e48fb2dddd4f45d06c0e1590bf29cc050956b10c732ce44052b7"
   },
-  "verified_program_count": 5,
+  "verified_program_count": 6,
   "distributed_program_count": 7,
   "status": "partial",
   "scratch_isolation": "Unmodified program sources and the two root lists in a fresh directory. Generated objects, logs and TSVs are confined to that directory. Lean resolves the scratch umbrella’s YM submodules through a directory link to the stock source build, whose objects the audit only reads. The published release-object directory is absent from LEAN_PATH. Both release TSVs and both source trees were hash-checked after execution.",
@@ -248,6 +248,30 @@
           "release": 16,
           "reproduced": 16
         },
+        "recorded_witnesses_in_joint_environment": {
+          "interpretation": "Counts group the single witness recorded for each used declaration. Shared dependencies can be assigned to another headline by traversal order.",
+          "original_thirteen_root_names": 99821,
+          "four_additional_root_names": 347,
+          "per_recorded_root": {
+            "YangMills.jointExistence": 1,
+            "YangMills.constructed": 1,
+            "YangMills.su2Simple": 1,
+            "YangMills.su2Theory": 344,
+            "YM.Nonperturbative.existence": 36,
+            "YM.Nonperturbative.continuum": 1,
+            "YM.Nonperturbative.continuum_with_position_tests": 27484,
+            "YM.Contacts.Solstice.celestial": 1683,
+            "YM.Pert.Position.finite_leading": 1,
+            "YM.Pert.Position.normalized_four": 5,
+            "YM.Pert.Parity.parityEndpoint": 1795,
+            "YM.Pert.Parity.low_read": 491,
+            "YM.Pert.Asymptotics.comparison": 9,
+            "YM.SharpGram.habitat": 63770,
+            "YM.SharpGram.inletFirst": 132,
+            "YM.SharpGram.outletFirst": 199,
+            "YM.Independent.Core.point": 4215
+          }
+        },
         "headline_row_policy": "Every registered headline is printed with itself as witness and a blank parent; a displayed chain can stop at an intermediate headline before its original traversal root.",
         "checked_module_totals_against_declarations": true,
         "source_line_discrepancies_checked_against_pinned_source": [
@@ -281,6 +305,48 @@
         ],
         "release_tables_unmodified": true
       }
+    },
+    "Verify": {
+      "source": "Verify.lean",
+      "source_sha256": "54aad5cd830edb4a0bc66224a1f78c73a30974915addf13b09258bdb657e60df",
+      "object_sha256": "64dcd2f86f3cb92e347d7976fe2ebd041b6d559eeb142cf7f5767b96a2505fdd",
+      "log_sha256": "cb57d6f96f2cbbd697751e4680032b24d8735d25faea2d2dbc531cdf8b9dd65c",
+      "exit": 0,
+      "direct_input_objects_sha256": {
+        "YM": "4bdd39e30112ba9b9e92df6cf94d60cd284c6c7497170daeab630289949b77fc",
+        "Lean": "1c099f2b3587535ed451498b40390f140751d66760f5831dfe92ecd198968e74",
+        "Lean.Replay": "e8c0cf15917b9bc5c6cdc31163658cf759192d2a67fa6d7dc21691857254ad0d"
+      },
+      "comparison": {
+        "matched_semantic_lines": [
+          "ENDPOINT_AXIOMS YM.Nonperturbative.existence [propext, Classical.choice, Quot.sound]",
+          "ENDPOINT_AXIOMS YM.Nonperturbative.continuum [propext, Classical.choice, Quot.sound]",
+          "ENDPOINT_AXIOMS YM.Nonperturbative.continuum_with_position_tests [propext, Classical.choice, Quot.sound]",
+          "ENDPOINT_AXIOMS YM.Contacts.Solstice.celestial [propext, Classical.choice, Quot.sound]",
+          "ENDPOINT_AXIOMS YM.Pert.Position.finite_leading [propext, Classical.choice, Quot.sound]",
+          "ENDPOINT_AXIOMS YM.Pert.Position.normalized_four [propext, Classical.choice, Quot.sound]",
+          "ENDPOINT_AXIOMS YM.Pert.Parity.parityEndpoint [propext, Classical.choice, Quot.sound]",
+          "ENDPOINT_AXIOMS YM.Pert.Parity.low_read [propext, Classical.choice, Quot.sound]",
+          "ENDPOINT_AXIOMS YM.Pert.Asymptotics.comparison [propext, Classical.choice, Quot.sound]",
+          "ENDPOINT_AXIOMS YM.SharpGram.habitat [propext, Classical.choice, Quot.sound]",
+          "ENDPOINT_AXIOMS YM.SharpGram.inletFirst [propext, Classical.choice, Quot.sound]",
+          "ENDPOINT_AXIOMS YM.SharpGram.outletFirst [propext, Classical.choice, Quot.sound]",
+          "ENDPOINT_AXIOMS YM.Independent.Core.point [propext, Classical.choice, Quot.sound]",
+          "REPLAY_START project=99822 external=14327",
+          "REPLAY_PASS project=99822 external=14327 endpoints=13 duplicateAliases=1",
+          "Entering kernel replay with 99822 project declarations and 1 checked duplicate aliases"
+        ],
+        "same_order_as_release": true,
+        "duplicate_theorem_blocks": [
+          "DUPLICATE_THEOREM ContinuousLinearMap.det.eq_1 axioms=[propext, Classical.choice, Quot.sound] checkedAs=ContinuousLinearMap.det.eq_1._boundedProofReplay type=∀ {R : Type u_1} [inst : CommRing R] {M : Type u_2} [inst_1 : TopologicalSpace M] [inst_2 : AddCommGroup M] [inst_3 : Module R M] (A : M →L[R] M), A.det = LinearMap.det ↑A"
+        ]
+      },
+      "rss_peak_mib": 9104.3,
+      "elapsed_seconds": 644.39,
+      "release_reference": "verification/kernel.log",
+      "release_reference_sha256": "cb57d6f96f2cbbd697751e4680032b24d8735d25faea2d2dbc531cdf8b9dd65c",
+      "manifest": "verification/headlines.txt",
+      "manifest_sha256": "34c278d4577c0a8d557b939a145dac1d150362c25683aaaf6a4c6948ab76c99b"
     }
   }
 }
