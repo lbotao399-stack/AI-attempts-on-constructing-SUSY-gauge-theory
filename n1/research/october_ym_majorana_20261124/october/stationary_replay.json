@@ -701,6 +701,19 @@
         ]
       },
       "object_sha256": "23d805388e7a137d5ebb70f1a24e919a06558eaa829390b6eb3b2710e99186fb"
+    },
+    "OctoberDeterminantWindows": {
+      "source_sha256": "213822d89f96ebcc64cfb594776f67b7fe7fc250e1b33f05545b471f3dbd5ed9",
+      "exit": 0,
+      "log_sha256": "76d01cd55b36e4fbb079c5fbef00288cc44bbc484e773cfa0050db81cdfed438",
+      "axioms": {
+        "OctoberRecovery.Stationary.funded_determinant_windows": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "92e54ded57e3eecb1996badff1de141bad3aeaafeca666962ddccd4c3093da4d"
     }
   },
   "suite": "stationary",

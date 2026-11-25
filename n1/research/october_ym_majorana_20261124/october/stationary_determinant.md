@@ -118,7 +118,7 @@ The first limit measures the regularized determinant. The second uses the invers
 [detop]: https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Next/STATIONARY/Spectral/AuxReferences.lean#L43-L46
 [topjets]: https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/PCalc/Loop.lean#L93-L103
 
-The fresh Lean kernel replaced the published bubble coefficient, angular integral and stationary construction proofs together. It checked 2,830 project declarations over 3,947 external dependencies with zero duplicate aliases. The full stationary packet checked 39 modules and 77 printed axiom reports. [Replay receipt](stationary_replay.json)
+The fresh Lean kernel replaced the published bubble coefficient, angular integral and stationary construction proofs together. It checked 2,830 project declarations over 3,947 external dependencies with zero duplicate aliases. The full stationary packet checked 40 modules and 78 printed axiom reports. [Replay receipt](stationary_replay.json)
 
 [bubbles]: https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Next/STATIONARY/OneLoop/Bubbles.lean#L82-L141
 [angular]: https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Next/STATIONARY/OneLoop/MomentumIntegral.lean#L176-L306

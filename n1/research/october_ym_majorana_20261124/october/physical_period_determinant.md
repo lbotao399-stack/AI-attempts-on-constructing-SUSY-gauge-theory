@@ -54,3 +54,35 @@ $$
 $$
 
 For the defining $SU(2)$ metric, the October adjoint Casimir is $8$ and the determinant slope is $-11\cdot8/(24\pi^2)=-11/(3\pi^2)$. The centered finite-size errors are absolutely summable along every period sequence, with a common tail estimate. [Funded limits and absolute series](OctoberFundedPhysicalSlope.lean) · [Tail estimate](physical_period_error_tails.md) · [Casimir](SU2Dimension.lean)
+
+## Intervals of the selected Wilson trajectory
+
+For each trial select levels $m<n\le N$, a period index $p$ for the inverse coupling, and a color $i_s$ and period index $k_s$ for each determinant. All choices can vary between trials. Write the color as an explicit argument of $\mathrm{sample}$. The exact scale increment is
+
+$$
+ S.\mathrm{scale}(n)-S.\mathrm{scale}(m)
+ =\sum_{\substack{m\le s<n\\\mathrm{blocking\ steps}}}\log S.\mathrm{block}(s).
+$$
+
+For any $\varepsilon>0$, all sufficiently large $s$ satisfy
+$|\mathrm{sample}(s,k,i)+G.\mathrm{slopeConstant}\log S.\mathrm{block}(s)|
+\le\varepsilon\log S.\mathrm{block}(s)$ for every color and period. Otherwise choosing a failing pair at each failing step contradicts the all-period limit. Summation gives
+
+$$
+\lim_{m\to\infty}
+\frac{\displaystyle\sum_{\substack{m\le s<n\\\mathrm{blocking\ steps}}}
+  \mathrm{sample}(s,k_s,i_s)}
+ {S.\mathrm{scale}(n)-S.\mathrm{scale}(m)}
+=-G.\mathrm{slopeConstant}.
+$$
+
+The inverse-coupling secant at the common cutoff $N$ has the opposite limit. Hence
+
+$$
+\lim_{m\to\infty}
+\frac{\displaystyle C.\mathrm{path}.\beta(N,p,n)-C.\mathrm{path}.\beta(N,p,m)
+ +\sum_{\substack{m\le s<n\\\mathrm{blocking\ steps}}}\mathrm{sample}(s,k_s,i_s)}
+ {S.\mathrm{scale}(n)-S.\mathrm{scale}(m)}=0.
+$$
+
+Each determinant is measured at its own finest cutoff $s+1$. Both inverse couplings are read from one history at $N$. [Interval proof](OctoberDeterminantWindows.lean) · [Kernel receipt](stationary_replay.json)

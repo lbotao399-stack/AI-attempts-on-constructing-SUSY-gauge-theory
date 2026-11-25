@@ -119,6 +119,7 @@ MEASUREMENT_DECLARATIONS = {
     "OctoberPhysicalPeriodTails": ("Stationary.inverse_sqrt_denominator_tail", "Stationary.physical_period_weighted_tails", "Stationary.physical_period_absolute_tails"),
     "OctoberFundedPhysicalSlope": ("Stationary.physical_period_determinant", "Stationary.funded_all_periods_slope",
                                   "Stationary.funded_period_tails"),
+    "OctoberDeterminantWindows": ("Stationary.funded_determinant_windows",),
 }
 STATIONARY_DECLARATIONS.update(MEASUREMENT_DECLARATIONS)
 JOINT_STATIONARY_DECLARATIONS.update(MEASUREMENT_DECLARATIONS)
