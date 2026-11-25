@@ -1,0 +1,28 @@
+{
+  "upstream_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "toolchain": "leanprover/lean4:v4.32.0",
+  "source": "PolarizedAnnulus.lean",
+  "source_sha256": "14001ff3d72fb43aa5494cfa86274e4e67a7087def232232b93fd9fb04184ec5",
+  "local_object_sha256": "0679f6265dc5de5f56373b9c2753861fa7bd44c9d82d65d83f14730e4629934e",
+  "log_sha256": "3b7b2f93660501a10a8829a4315df86066c2a44efb06ed762ebb5fd680c60ef3",
+  "exit": 0,
+  "warnings": 0,
+  "axioms": {
+    "YM.ConnectedActivityE6.OctoberReview.polarized_soft_bills": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.ConnectedActivityE6.OctoberReview.selected_debit_annulus": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.ConnectedActivityE6.OctoberReview.polarized_debit_annulus": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Position-space fine/noise energy after subtraction of the affine square and signed mixed term: nonnegative local and selected annular remainders of rate -2, with nonnegative unselected fine/noise debits. The all-spot rate -3/2 bound uses the original maximum hypothesis."
+}

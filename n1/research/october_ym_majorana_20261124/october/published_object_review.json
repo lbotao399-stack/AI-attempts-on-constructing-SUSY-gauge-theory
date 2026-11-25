@@ -1,0 +1,966 @@
+{
+  "source_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "verified_source_files": 9508,
+  "verified_source_modules": 9477,
+  "required_modules": 9470,
+  "archive_objects": 9470,
+  "object_sha256_manifest": "423f27512e6533da940e4e5893034bfd713a7fbeb086dd6b5f09547f23cf7ffc",
+  "published_sha256": {
+    "ym-build-3456e5e.tgz": "07c145c36a45948ac55044a98d5626c201fe7ad6214d627a0739694c8e464707",
+    "ym-build-3456e5e.tgz.part0": "1061107fcb4f20d1aec9e7d0991943c557bb9a5e6f269a402e29047a9de9a923",
+    "ym-build-3456e5e.tgz.part1": "205748bbc3c5ce9c207fd29c892cdbca1e04cff68ec6e728c9a6972a8c82b3ef"
+  },
+  "archive_release": "https://github.com/scottnarmstrong/yang-mills-informalization/releases/tag/lean-build-3456e5e",
+  "committee_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "toolchain": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "stage": "review",
+  "status": "passed",
+  "started_utc": "2026-11-25T13:04:07.125742+00:00",
+  "finished_utc": "2026-11-25T13:56:33.867836+00:00",
+  "review": {
+    "modules": 43,
+    "warnings": 0,
+    "declarations": [
+      {
+        "name": "YMReview.Acceptance.finite_law_on_family",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.Acceptance.lattice_and_scale",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.Acceptance.phase_and_os",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.Acceptance.translation_ward",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.Acceptance.operator_content",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.Acceptance.leading_trace",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.Acceptance.accepted_of_source",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.Acceptance.combined_acceptance",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.OPE.from_source",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.OPE.phase_difference",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.OPE.constructed",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.OPE.channel_assembly",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.OPE.single_field",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ],
+    "all_reported_declarations": [
+      {
+        "name": "YMOSBridge.chamber_ground_projection",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMOSBridge.chamber_mixed_heat_limit",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMOSBridge.chamber_word_cluster",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMOSBridge.phase_word_cluster",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMOSBridge.phase_mixed_heat_limit",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMOSBridge.chamber_vacuum_transverse",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMOSBridge.chamber_transverse_cluster",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMOSBridge.chamber_word_placements",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMOSBridge.chamber_word_cone_cluster",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMOSBridge.scalarKernel_rotation",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMOSBridge.scalarKernel_real",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMOSBridge.scalarKernel_capped",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMOSBridge.scalarKernel_cone_cluster",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMOSBridge.scalarKernel_radial_cluster",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMOSBridge.targetKernel_bound",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMOSBridge.targetKernel_radial_cluster",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMOSBridge.targetKernel_cluster_tendsto",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMOSBridge.schwinger_integrable",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMOSBridge.E0_linear",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMOSBridge.E0_tempered",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMOSBridge.translated_kernel_majorant",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMOSBridge.cluster_integral_product",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMOSBridge.weighted_kernel_cluster",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMOSBridge.schwinger_cluster_sequence",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMOSBridge.E0_reality",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMOSBridge.E1_translation_invariant",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMOSBridge.E1_rotation_invariant",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMOSBridge.E3_symmetric",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMOSBridge.normalized_zero",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMOSBridge.compact_reflection_positive",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMOSBridge.reflection_positive_family",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMOSBridge.E2_reflection_positive",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMOSBridge.scalarKernel_all_arity_bound",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMOSBridge.targetKernel_all_arity_bound",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMOSBridge.E0_prime_growth",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMOSBridge.constructed_reflection_positive_family",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMOSBridge.E0_prime",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMOSBridge.completeOS",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMOSBridge.constructed_tempered_family",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMOSBridge.E4_cluster_norm",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMOSBridge.E4_cluster",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMOSBridge.verifiedOS",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMOSBridge.verifiedOS_growth",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMOSBridge.constructed_OS_family",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.CommonScale.reference_spacing",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.CommonScale.physical_side",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.CommonScale.reference_coupling",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.CommonScale.same_reference_coupling",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.CommonScale.positive_common_reference",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.CommonScale.shared_kinetic_paths",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.CommonScale.normalized_kinetic_metric",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.CommonScale.normalized_loop_jets",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.CommonScale.normalized_regular_remainders",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.CommonScale.reference_insertion",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.CommonScale.same_insertion_readout",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.CommonScale.calibrated_reset",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.NonzeroScale.nonzero_field_detected",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.NonzeroScale.Probe.dimension_ge_four",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.NonzeroScale.Probe.positive",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.NonzeroScale.Probe.converges",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.NonzeroScale.probe_from_trace",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.NonzeroScale.constructed",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.TwoPointScale.joined_eq_opposed",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.TwoPointScale.phaseValue_selected",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.TwoPointScale.phaseValue_nonneg",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.TwoPointScale.phaseValue_continuous_and_average",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.TwoPointScale.unselected_positive_of_selected",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.TwoPointScale.selected_positive_somewhere",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.TwoPointScale.nonzero_unselected_two_point",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.TwoPointScale.mass_limit",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.TwoPointScale.constructed",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.OperatorCompleteness.raw_register_exhaustive",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.OperatorCompleteness.free_no_extra_nulls",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.OperatorCompleteness.free_sector_exhaustive",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.OperatorCompleteness.local_field_content",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.OperatorCompleteness.phase_field_content",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.OperatorCompleteness.registered_words_dense",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.OperatorCompleteness.quotient_fields_not_lost",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YM.EveryPhase.recognizes",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.WardAudit.windows_exist",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.WardAudit.phase_translation_derivative",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.WardAudit.phase_translation_integrable",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.WardAudit.phase_window_independent",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.Acceptance.finite_law_on_family",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.Acceptance.lattice_and_scale",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.Acceptance.phase_and_os",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.Acceptance.translation_ward",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.Acceptance.operator_content",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.Acceptance.leading_trace",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.Acceptance.accepted_of_source",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.Acceptance.combined_acceptance",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.OPE.from_source",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.OPE.phase_difference",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.OPE.constructed",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.OPE.channel_assembly",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "YMReview.OPE.single_field",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ],
+    "fresh_review_objects": true
+  },
+  "input_manifest_hashes": {
+    "provenance/package-files.json": "dbfae791e08c90190d1e4d9f26ffb15ac6729ebe78ca59abaf72c4a51935b861",
+    "provenance/review-imports.json": "f1045a64c01149afb0c0c9d97714ded36e725373ce0f127a3e477e0584860507",
+    "provenance/october-import.json": "1ee2d290dfa6786ccd7888a4db7be48cbb55aad72a53e2533b2e1834b2ff1bb8"
+  },
+  "integrity_before": {
+    "submission_files": 9508,
+    "review_modules": 43,
+    "submission_manifest_sha256": "7b4aefb2b7554495342c87ae9123e3e4137d02f0c03a08ed3eefe5988f4d9329",
+    "passed": true
+  },
+  "integrity_after": {
+    "submission_files": 9508,
+    "review_modules": 43,
+    "submission_manifest_sha256": "7b4aefb2b7554495342c87ae9123e3e4137d02f0c03a08ed3eefe5988f4d9329",
+    "passed": true
+  },
+  "result_sha256": "64585452e5f9d66d2ba798ea327dbb82c853c83232e61918b1ac2015ba9cb1b3",
+  "reference_result": "submissions/openai-20261028/evidence/release-2026-11-05/review/result.json",
+  "reference_result_sha256": "c908058be6692b961d07a28ced2d38eeeed0923c62003cb230a2ad68aced8d99",
+  "matching_compiler_logs": {
+    "review-AFSourceBridge.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "review-AcceptanceSpec.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "review-ArityGrowth.log": "424c416ffdaebd30653af722e6524a7c950d24ad909a94960b46fd7246d0156d",
+    "review-AxiomAudit.log": "4f1ae53cd6bde84e1eab167e0639469caaecbd61fce2330607ef9543c71b7112",
+    "review-ClusterCones.log": "8ba8d52dbb94312ed4a152082b0da0c6c0bd8b0c6efd59c4430087bc46e35005",
+    "review-ClusterCore.log": "83b5e04599a232da2bceaae185e79b62f41d30bc7a291dd0c70265e434b41673",
+    "review-ClusterDomination.log": "c8f8cdd9f5f3a349fc23adfd34539a55cc4d68133d385f254a5cb1d439d8d90f",
+    "review-ClusterKernel.log": "aeafdfb4ef6417b3b97f8836c81ce49fc25e708a71f0cdbd927ee642af405330",
+    "review-ClusterSchwartz.log": "23436c7ea1d8e8322b68de03dad3989039f4534dbe5663a94f1109bc66faecc7",
+    "review-ClusterTarget.log": "7bafdc54a4ea4bad6bf0348263920f0c680f0943bc014b4a402fe9a58f2069d6",
+    "review-CombinedAcceptance.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "review-CommonScaleAudit.log": "8dc0c035ec87593a80ba86e09fdec22de3e9ee77a0c426f32f284be98de13df7",
+    "review-CompleteOS.log": "15cde1d08e7c5062b57babc46859bead7926de38966165582949e0f455d4da07",
+    "review-CompletenessAudit.log": "f9520e33f2a2d660fd21e703a76f992a51cffef27521f9c8be2015490916dfc6",
+    "review-Coordinates.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "review-ImportedAFGauge.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "review-ImportedAFSpecification.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "review-ImportedCenterWeights.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "review-ImportedDiagonalFlatBounds.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "review-ImportedLGTData.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "review-ImportedReflectionApproximation.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "review-ImportedSchwartzCutoffs.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "review-ImportedSchwartzDomain.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "review-ImportedSchwartzProduct.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "review-Invariance.log": "1a749c9e453d61af74201d0421e05440b8b71ac2a16910f8e0376e1b34a0228e",
+    "review-LGTWilsonBridge.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "review-NonzeroPhysicalObservable.log": "17a41262dba40aa00f49a53b8a468c4158a364aac3f8cdee23c4e6dcb0abd326",
+    "review-OPECheck.log": "5cab3e5c20aedca87641f149a6ea48cb00b78eb6c4829f7532d2f3d6f1ae3c7d",
+    "review-OPESpec.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "review-ReflectionPositivity.log": "925d116b0d00c686c6f0c092a8425174f8139fe7ba0c57b25236d0e2a2a45edb",
+    "review-ReflectionTransport.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "review-RemainingObligations.log": "72935a59bc01b64c0e8b9a6d791724481a17abdad6b02154774cd9ecd6672187",
+    "review-SourceScalar.log": "484f55bd471b4d225cdc8afaf8532b3854975455dbcbdfba4c6356bca8dee6ad",
+    "review-TargetKernel.log": "b6dbd04b59ee92de23b3c5366e4d5516c005d064b3647745f5341d1f748e6a97",
+    "review-Temperedness.log": "09e45e43b4aa4bbf6abd8dadef76aa5dec5dd77f14f8d9afb0558d45d3be80e8",
+    "review-TwoPointPhysicalObservable.log": "89e73591736a10855839e3be0667f6e37e560a04bd31077e866dadc53bc17bb9",
+    "review-WardFormulationAudit.log": "177a28d59e846efd8c04615b2a690731b990f1300c3151c2eb33ad46f2610cdf",
+    "review-YangMills.OSRecon.Growth.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "review-YangMills.OSRecon.Vendored.Axioms.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "review-YangMills.OSRecon.Vendored.OSConj.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "review-YangMills.OSRecon.Vendored.Spacetime.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "review-YangMills.OSRecon.Vendored.TensorProduct.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "review-YangMills.OSRecon.Vendored.ZeroDiagonal.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

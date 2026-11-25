@@ -1,0 +1,22 @@
+{
+  "upstream_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "toolchain": "leanprover/lean4:v4.32.0",
+  "source": "AllSideMetric.lean",
+  "source_sha256": "c97b92bd1ce227c15afc7c9a245cb097bdfed6145767d0dc45703895289c04ce",
+  "local_object_sha256": "51fc5ba751c2ddd5cb72871f33036e5453e95ab4c1401138f7d65cd254c27c1c",
+  "log_sha256": "ab75001f791f05bc7197c05a53609fa4da5092e87390bbe2448d14feeef478f2",
+  "exit": 0,
+  "axioms": {
+    "YM.OctoberReview.reciprocal_all_sides": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.OctoberReview.history_all_sides": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Whole-family reciprocal physical bands for the same two-form metric and its inverse on every positive torus side. Factor 16 and sharp empty-history spectrum are proved in the companion text."
+}

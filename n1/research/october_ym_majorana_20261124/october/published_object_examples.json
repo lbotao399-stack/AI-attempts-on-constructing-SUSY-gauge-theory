@@ -1,0 +1,143 @@
+{
+  "status": "passed",
+  "started_utc": "2026-11-25T13:14:31.985009+00:00",
+  "assessment_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "original_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "published_olean_manifest_sha256": "423f27512e6533da940e4e5893034bfd713a7fbeb086dd6b5f09547f23cf7ffc",
+  "official_review_run": "review-20261125T130406Z",
+  "lean_version": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "order": [
+    "OctoberChain",
+    "OSAxioms-20261028",
+    "OperatorContent-20261028",
+    "LatticeAndScale-20261028",
+    "TranslationWard-20261028",
+    "LeadingTrace-20261028",
+    "CommonOPE-20261028"
+  ],
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "examples": {
+    "OctoberChain": {
+      "source_sha256": "0cdf5fb7d1a5b5a05284f991004741f0e3ee0b6beb36c2a91505cbeec63ca8a2",
+      "historical_source_match": true,
+      "fresh_import_hashes": {
+        "AcceptanceSpec": "e80ba4844a6a4ae4155cc858e0464a44d919409f3379ce5a92f6d03d8bcbef82"
+      },
+      "exit_code": 0,
+      "warnings": 0,
+      "errors": 0,
+      "seconds": 302.29,
+      "axiom_reports": 7,
+      "all_declarations_and_axioms_match_original": true,
+      "all_reports_exactly_three_allowed_axioms": true,
+      "log_sha256": "22eb74eb480e71f8d8a428dc4444142ab8fe4a955235c818fdfcd8198ef2f962",
+      "historical_log_byte_match": true
+    },
+    "OSAxioms-20261028": {
+      "source_sha256": "41436834656174bee5743c148357fd941d5a41450722a81ddc2236500fce97d8",
+      "historical_source_match": true,
+      "fresh_import_hashes": {
+        "CombinedAcceptance": "b9c606b7b74d72b8f12c6da9ecde6884ee39d5dd2af32d397165cd56f94f7692"
+      },
+      "exit_code": 0,
+      "warnings": 0,
+      "errors": 0,
+      "seconds": 276.05,
+      "axiom_reports": 9,
+      "all_declarations_and_axioms_match_original": true,
+      "all_reports_exactly_three_allowed_axioms": true,
+      "log_sha256": "9a4fcda590f1aa2fa15acd7334b4ff5653a604a2a42cdcd71402b13de1545bc4",
+      "historical_log_byte_match": true
+    },
+    "OperatorContent-20261028": {
+      "source_sha256": "3c0cb1eb1efee12313f2a645ea7fd9bc8e6c5f629f511607e6531057021d4897",
+      "historical_source_match": true,
+      "fresh_import_hashes": {
+        "CompletenessAudit": "42e4fbf9723fd5c3e1cfdb305560b0b95f14e906e32c2e7313e1136b0f10a5d3"
+      },
+      "exit_code": 0,
+      "warnings": 0,
+      "errors": 0,
+      "seconds": 14.35,
+      "axiom_reports": 7,
+      "all_declarations_and_axioms_match_original": true,
+      "all_reports_exactly_three_allowed_axioms": true,
+      "log_sha256": "8cc7fb74a374bdc0fea2bd5ae2a9a517fe38772e8b73a2c7889a38194ab3a610",
+      "historical_log_byte_match": true
+    },
+    "LatticeAndScale-20261028": {
+      "source_sha256": "4a85e9b74893e8535c34faf8398ce7052be35cd4fd35bdd0abf8220eeb5d2527",
+      "historical_source_match": true,
+      "fresh_import_hashes": {
+        "CombinedAcceptance": "b9c606b7b74d72b8f12c6da9ecde6884ee39d5dd2af32d397165cd56f94f7692"
+      },
+      "exit_code": 0,
+      "warnings": 0,
+      "errors": 0,
+      "seconds": 258.02,
+      "axiom_reports": 11,
+      "all_declarations_and_axioms_match_original": true,
+      "all_reports_exactly_three_allowed_axioms": true,
+      "log_sha256": "9ec59ded1a00a51740b9b2e45e4339f5f22bfef8fe43ebfdff6dc5052ff337d1",
+      "historical_log_byte_match": true
+    },
+    "TranslationWard-20261028": {
+      "source_sha256": "5d5da9a434a31e277f251e3607dd6937ec7268869f22cda4707a891028a89e22",
+      "historical_source_match": true,
+      "fresh_import_hashes": {
+        "WardFormulationAudit": "ebe99411064e28b8e13eee62c361ebadccfe6c2850d11497b70b2dd8dc7cf747"
+      },
+      "exit_code": 0,
+      "warnings": 0,
+      "errors": 0,
+      "seconds": 14.21,
+      "axiom_reports": 4,
+      "all_declarations_and_axioms_match_original": true,
+      "all_reports_exactly_three_allowed_axioms": true,
+      "log_sha256": "5fc8ec6fed741c2f6138663c88c6c4b41770032d6599e62e4ac31b1024c6356d",
+      "historical_log_byte_match": true
+    },
+    "LeadingTrace-20261028": {
+      "source_sha256": "8c90d7f53ba793498bf37b9e848bd1d1d7d553bca91f361790852a43f6b5f31b",
+      "historical_source_match": true,
+      "fresh_import_hashes": {
+        "CombinedAcceptance": "b9c606b7b74d72b8f12c6da9ecde6884ee39d5dd2af32d397165cd56f94f7692",
+        "OctoberChain": "7b1cdbbd17369ebd86b21317b26bff25321f1eee8ba6edb958c475ceaf995202"
+      },
+      "exit_code": 0,
+      "warnings": 0,
+      "errors": 0,
+      "seconds": 222.08,
+      "axiom_reports": 12,
+      "all_declarations_and_axioms_match_original": true,
+      "all_reports_exactly_three_allowed_axioms": true,
+      "log_sha256": "170035dc8fff10b46c6511b1b47c450c132500e7d65bbd4b238d31f1e01e0fc9",
+      "historical_log_byte_match": true
+    },
+    "CommonOPE-20261028": {
+      "source_sha256": "e041afb3989bd80942e969839e6615621ac4f8bb5d4aa8c09c07e4aa9e3d1e6a",
+      "historical_source_match": true,
+      "fresh_import_hashes": {
+        "OPECheck": "4b88cf4208bd8a9dd750e5cdae240298bf693691f72099ce326d814345be31c9"
+      },
+      "exit_code": 0,
+      "warnings": 0,
+      "errors": 0,
+      "seconds": 223.62,
+      "axiom_reports": 7,
+      "all_declarations_and_axioms_match_original": true,
+      "all_reports_exactly_three_allowed_axioms": true,
+      "log_sha256": "1354ae01c5bd962d4eef0435b3093bdecfa1e56e3609ec1d904b97d340a53ccb",
+      "historical_log_byte_match": true
+    }
+  },
+  "total_axiom_reports": 57,
+  "finished_utc": "2026-11-25T14:04:11.929365+00:00",
+  "compiler_exits_zero": 7,
+  "total_warnings": 0,
+  "total_errors": 0
+}

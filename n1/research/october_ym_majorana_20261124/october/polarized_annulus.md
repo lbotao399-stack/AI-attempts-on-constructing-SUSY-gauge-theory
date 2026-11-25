@@ -1,0 +1,32 @@
+# Signed nonlinear remainder on the physical annulus
+
+For fixed gauge group $G$ and block length $L$, the source's $\operatorname{Rate}(G,L,a,w)$ means that for every $v>a$, all sufficiently large $x$ satisfy $|w(x)|\le\mathrm{betaF}(G,x,L)^v$. The cutoff may depend on $v$. Fix the resource data $P$, a patch $D$ satisfying the original minimizing-branch hypothesis, and an eventually nonnegative input $w$ of rate $-1/2$. On each step $S$ with patch $D$ and length $L$, retain the original funded-tube, period-size, and stencil hypotheses collected in $\mathrm{Room}(P,S,T,x)$. [Rate](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Numerics.lean#L19-L35) · [Room](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Room.lean#L39-L49)
+
+Write $B=\mathrm{radiusB}(x)$. On a clean coarse neighborhood of radius $B$, the realized fine field must agree on radius $\lfloor B/2\rfloor$ with the prescribed increment of the copied coarse field, with increment norm at most $w(x)$. In a common local gauge, the original stroke estimate supplies functions $M,E$ of rates $-1/2,-1$ before choosing the two periods or the fields. At each source rod, its measured entry and the affine linearization satisfy
+$$
+\|\mathrm{entryCost}\|\le M(x),\qquad
+\|\mathrm{bill}-\mathrm{reply}\|\le E(x).
+$$
+Both vectors use the same subtracted guide. Its cancellation in their difference is exact. [Realized field agreement](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Accuracy.lean#L23-L31) · [Common gauge and stroke bounds](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/PatchCap.lean#L68-L99) · [Reply](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Remainder.lean#L74-L104)
+
+**The signed term.** Each rod contributes the exact difference
+$$
+\frac{\|\mathrm{bill}\|^2}{2}-\frac{\|\mathrm{reply}\|^2}{2}
+-\langle\mathrm{reply},\mathrm{bill}-\mathrm{reply}\rangle_{\mathbb R}
+=\frac{\|\mathrm{bill}-\mathrm{reply}\|^2}{2}
+\in[0,E(x)^2/2].
+$$
+For a group element $g$, the compact part is $\mathrm{flaw}(g)=(\mathrm{chord}(g)^2-\|\mathrm{curvature}(g)\|^2)/2$. On the realized small-field neighborhood the source gives $0\le\mathrm{flaw}(g)\le J\,\mathrm{chord}(g)^4/2$ with $J$ fixed by $G$. For the positive fine coefficient $a=P.\mathrm{top.clip.direct}$ and noise coefficient $b=P.\mathrm{bind.penalty}$, the respective chords are at most $2M(x)/\sqrt a$ and $2M(x)/\sqrt b$. Thus, after subtracting the affine square and its signed mixed term, the physical upper bounds are
+$$
+\begin{aligned}
+\text{fine plaquette (two rods)}&:\quad \frac{8J}{a}M(x)^4+E(x)^2,\\
+\text{noise bond (one rod)}&:\quad \frac{8J}{b}M(x)^4+\frac12E(x)^2.
+\end{aligned}
+$$
+Both lower bounds are zero. One common price is $8J(a^{-1}+b^{-1})M(x)^4+E(x)^2$, of rate $-2$. [Local curvature comparison](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Work/E05.lean#L87-L102) · [Actual fine and noise splits](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Remainder.lean#L24-L72) · [Actual small-field marks](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/PatchCap.lean#L116-L145)
+
+**Actual annular debits.** A posted row must lie inside the $200B$ neighborhood of the store and outside its $2B$ neighborhood. The field obeys the original $300B$ wide and $304B$ controlled conditions, shell access, and $\gamma(2\,\mathrm{width}\,t)\le w(x)$. A row is selected when its oriented coarse address is outside the $6B$ neighborhood of the seed set. For a selected fine plaquette or noise bond, the actual debit already subtracts the affine square on each of its rods. Subtracting the signed mixed term on those same rods leaves a value between zero and the common rate-$-2$ price above. At an unselected fine plaquette or noise bond the original debit is nonnegative. These two conclusions require no field-maximum hypothesis. [Selection and subtraction](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Assignment.lean#L75-L108) · [Kept paths and annular field agreement](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Annulus.lean#L47-L96)
+
+For all annular spot types together, the original maximum hypothesis and coarse-row costs give one lower bound of rate $-3/2$ everywhere and one absolute bound of that rate on selected spots. This is a position-space packet estimate before Gaussian and determinant corrections. The one-loop momentum integral uses the separate $\mathrm{Waves2}$ estimate on the half-open radial shell. [All spot types](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Annulus.lean#L103-L185) · [Energy consumer](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/AssignedPrice.lean#L54-L88) · [Momentum shell](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Next/STATIONARY/OneLoop/MomentumIntegral.lean#L163-L182) · [Pointwise momentum estimate](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Next/STATIONARY/OneLoop/Bubbles.lean#L276-L282)
+
+[Kernel-checked local and annular theorems](PolarizedAnnulus.lean) · [Replay receipt](polarized_annulus_replay.json)

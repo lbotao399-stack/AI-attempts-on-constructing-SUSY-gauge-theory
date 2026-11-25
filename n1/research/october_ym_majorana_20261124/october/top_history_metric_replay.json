@@ -1,0 +1,58 @@
+{
+  "upstream_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "toolchain": "leanprover/lean4:v4.32.0",
+  "source": "TopHistoryMetric.lean",
+  "source_sha256": "4cc07c2aa6178486321b6a7c62ed35597ccb0cb0ca36e0958b51d25ddc81b40d",
+  "local_object_sha256": "ca01d24f9477fdfddb15e5a83ce0545014400540c8b5cf35cdf39532a06300e3",
+  "log_sha256": "416b4e2d55cb5c00c66ee5b61f32ae6e9cc77d30ecca46a67fbf54a3eefd0712",
+  "exit": 0,
+  "warnings": 0,
+  "axioms": {
+    "YM.OctoberReview.top_history_metric_symbol": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.OctoberReview.grid_maximum_two_form_symbol": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.OctoberReview.one_site_history_metric": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.OctoberReview.two_form_gram_relation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.OctoberReview.two_form_gram_square": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.OctoberReview.top_history_metric_closed_symbol": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.OctoberReview.top_history_mode_band": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.OctoberReview.top_history_grid_band": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.OctoberReview.top_history_attained_metric_floor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Exact attained lower eigenvalue of the original amended empty-history two-form metric on every positive torus side, including n=1 and odd n. Every-history one-site metric is the identity."
+}
