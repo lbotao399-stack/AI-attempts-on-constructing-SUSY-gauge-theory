@@ -1,0 +1,33 @@
+{
+  "upstream_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "toolchain": "leanprover/lean4:v4.32.0",
+  "source": "WilsonCylinderTilt.lean",
+  "source_sha256": "da8a376546aced0ea20379d58939aa9372636bb5aea06e0fe60c5cce8822d715",
+  "local_object_sha256": "1474e6ea2ed6702393acdcb3e662511aa4875568b9e84a9ee9f1d76349bbce4f",
+  "log_sha256": "a27d12427ffc4479603d46e6497c1de00555da4aeec6e94f4f7b55ccea10ca2d",
+  "exit": 0,
+  "warnings": 0,
+  "axioms": {
+    "YM.OctoberReview.tilted_wilson_law": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.OctoberReview.cylinder_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.OctoberReview.cylinder_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.OctoberReview.local_tilt_limit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Finite positive gauge-invariant Wilson tilts, registered cylinder moments and their separated products, and the normalized quotient on the original ordered limit. The one-plaquette Majorana total-variation coefficient is an analytic consequence checked independently."
+}
