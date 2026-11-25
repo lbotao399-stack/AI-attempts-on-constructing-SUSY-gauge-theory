@@ -1,0 +1,306 @@
+{
+  "lean": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "status": "passed",
+  "review_modules": {
+    "CombinedAcceptance": "b9c606b7b74d72b8f12c6da9ecde6884ee39d5dd2af32d397165cd56f94f7692",
+    "AcceptanceSpec": "e80ba4844a6a4ae4155cc858e0464a44d919409f3379ce5a92f6d03d8bcbef82",
+    "OPECheck": "4b88cf4208bd8a9dd750e5cdae240298bf693691f72099ce326d814345be31c9",
+    "OPESpec": "5f849af5543f40dc9961f3fd1b5af6a00e8bfc1d97722ad3ba90c83a38f1972d"
+  },
+  "exercises": {
+    "OctoberRunningSecants": {
+      "source_sha256": "d1cfdb1b91b9b144ed4e8f69504f0834a022a9f603872bbe78b62ff3bfb1f581",
+      "exit": 0,
+      "log_sha256": "3e5c7b048f8b73302ec75fd140c801da6baa35c09b708e8556dddeb38323d497",
+      "axioms": {
+        "OctoberRecovery.finite_secant": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.extracted_secants": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "11cc10ba1927ad82aa91971747e4536129017d61636e56af6ca07736c26e2518"
+    },
+    "OctoberFinal": {
+      "source_sha256": "7646913bd2234e307969cf0ebfccc48bbb49a9565ef40435d2c4ca35abed5144",
+      "exit": 0,
+      "log_sha256": "d2ae7b4476c6f2ba6a689fc6511a735cad68db87a5946668be2a5c6b21e10ceb",
+      "axioms": {
+        "OctoberRecovery.public_of_final": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.public_of_analytic_existence": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "858a3d97f6402216ff251fac073d5bf7f8e279fa078d28ee84725f042a601d58"
+    },
+    "OctoberSelection": {
+      "source_sha256": "4f4f4f7d756c94be668a92ee7a0ec1d3a2ad7ed9e51e1678c938b9b4a61f8bd3",
+      "exit": 0,
+      "log_sha256": "7a1d674b055c8857f64aa46f3996e71eefe1dea6a2816ebb4be0d79d9c948b4c",
+      "axioms": {
+        "OctoberRecovery.select_wilson_run": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.source_run_selection": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.source_run_selection_eq": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.native_bill_on_history": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "511f0314797d4d6d06955444b75beb4221ef37618a732dfaa4d2463e2872540e"
+    },
+    "OctoberRefinement": {
+      "source_sha256": "613656bfab35444e12d05864a0235c00ac9969efd6be71c054fe17ab245e808a",
+      "exit": 0,
+      "log_sha256": "9f6c3f7158f55f7414e552bab79c4fc684d175de427912fc2d2b83fb58a4cd72",
+      "axioms": {
+        "OctoberRecovery.funded_refinements": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "eee33bf14540629a45fbd050964c1ff0d8f849fe5f086f6964d775b6c85fc294"
+    },
+    "OctoberAcceptance": {
+      "source_sha256": "1116977bd312912b325bf414fbf32cb6bd041a063c44dd6db7ce1cb7a78c1f8e",
+      "exit": 0,
+      "log_sha256": "bdb18b208dffbb278b4c540f7298f28f531ee4a287fbb3210e614cc23831aabc",
+      "axioms": {
+        "OctoberRecovery.finite_law_and_mass": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.accepted_from_source_witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "cbd672b8cbe7c2f4c89371fa7d155c058765613dbda3232f7ea4a523181192fd"
+    },
+    "OctoberConstruction": {
+      "source_sha256": "9128b71414f6ecec9ceee8f7c24b3d6a94b781aab0846af7a31a9c6a2a5604d8",
+      "exit": 0,
+      "log_sha256": "d21d8f764d9e294606770b5b409c6a6d9c325ed52d6e57cf577a921eaf5e3017",
+      "axioms": {
+        "OctoberRecovery.analytic_at_order": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.analytic_existence": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.detailed_construction": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "08c02353153d80480363610dd6b50c32e0b333018645a115bfcc433a7f745356"
+    },
+    "OctoberEndpoints": {
+      "source_sha256": "146aed7e2a3a92738ef867b3bac99b4317e78cb178c44d85cf6cb617a916da72",
+      "exit": 0,
+      "log_sha256": "eb175d860aef3d278fa192d07fddfcd6f85126a94b6012a58930aa973122271e",
+      "axioms": {
+        "OctoberRecovery.from_construction_run": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.combined": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.joint": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.ope": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "d79d77af17f85017786f84b634fa27f7e37a57f9db737d18d43ec7b6c2ceb5c5"
+    },
+    "OctoberWilsonLatticeBridge": {
+      "source_sha256": "f456fef4ff0b74433da7379fed36923e65b67744f368e0fef829d878160b64b4",
+      "exit": 0,
+      "log_sha256": "d1184fa462fbce61799177b75c4ae82617a1d70e119052cf25c00946d8608cc3",
+      "axioms": {
+        "OctoberRecovery.square_transport": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.finite_wilson_energy": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.finite_wilson_law": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.finite_wilson_moment": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.finite_wilson_smear": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.ordered_wilson_limit": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.projected_wilson_limit": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "d346311f08197d8fac24b559ec8ecb2623a8b6fc1a0dc0ed13da23c4f5a82123"
+    },
+    "OctoberWilsonLimitUniqueness": {
+      "source_sha256": "b239505029d58783175ca0aece4b2722951d51d713dc88d8ffe557d4fbee7963",
+      "exit": 0,
+      "log_sha256": "22fb80e2919c7e96d7074263898df9037626e5dd5152d2453d201f23dbd55e36",
+      "axioms": {
+        "OctoberRecovery.public_wilson_limit_unique": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "936416501b797d2019da82774a7fdfe660ce3c6c02fd55d0df2348fb47e001ce"
+    },
+    "OctoberWilsonLimitDiagonal": {
+      "source_sha256": "fc0f568eea78157a31529f9ef3cf4ff58a62e52344c7d5d6a29459c2184c6c77",
+      "exit": 0,
+      "log_sha256": "a5763f615d9ef36f831b13d6131a8126cccff0c168738196f057ff741f75c0d8",
+      "axioms": {
+        "OctoberRecovery.public_wilson_diagonal": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "80ba8dbaa90acc1750156cb9805bb8a0d2c4288b1284325b1a0ab6eb5cffb59e"
+    },
+    "OctoberPublicWilsonExtraction": {
+      "source_sha256": "ee92b2cf8c66fc9f71ef5030e310efe36b2381328d540614095bdfa8fd9c3549",
+      "exit": 0,
+      "log_sha256": "38b18eca26d7479e4ab33765186d0aa9448c7418e8187ed5f37eff20b1f47703",
+      "axioms": {
+        "OctoberRecovery.public_wilson_common_moments": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.public_wilson_diagonal_ope": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "750659a389672f0e3385aee39a4e23d7ca77e2d7a5bef433b953bff54f934691"
+    },
+    "OctoberWilsonPointTest": {
+      "source_sha256": "85b906beda4e8773e5938a8e4c3d9ee678388be7345a5675b6d204cc6b2f8954",
+      "exit": 0,
+      "log_sha256": "81b25e0366a7139a062277e6005569396cca550051b59eb8161d76567617a6ef",
+      "axioms": {
+        "OctoberRecovery.public_wilson_point_test": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "849bcfc0c968e666077e6c8a6940a07d1b899ba4f9509d93956d53bf662ee5b0"
+    },
+    "OctoberWilsonMovingPoints": {
+      "source_sha256": "89a0b9eb0dcbf44e906d17d1d945767ab1a84fd7d3ef283ef7758a9d3f9dc012",
+      "exit": 0,
+      "log_sha256": "8fed89a336e1d79d035c16a3d7f7cb2a9f2406ab232ee5273081e7f7df8f8f3e",
+      "axioms": {
+        "OctoberRecovery.public_wilson_moving_points": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "c7f7942d51def13a48b28c42d448fdd6f33c2946ba50e590cf7be37d02b8d87d"
+    },
+    "OctoberWilsonLatticeProbes": {
+      "source_sha256": "7c8a7f1a3952bb65c6e1fb894242088a846714fa0510a4e0fe30e938c3a5b03a",
+      "exit": 0,
+      "log_sha256": "c11e58da1fd4da3e43151b84612031ec25861dc316dcccf1fe48360af2e9c34b",
+      "axioms": {
+        "OctoberRecovery.projected_lattice_probes": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.physical_lattice_probes": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "63435ac32beb0d3ca98e059acb3e837d586c35dc7a379b7d5602c94142b8d4cb"
+    },
+    "OctoberPublicWilsonReplay": {
+      "source_sha256": "718a050afe69415e555f144945553d9c444d13a6f447b9cfd19f4e454f89048f",
+      "exit": 0,
+      "log_sha256": "1980fab3cbb1a783049e07438f80aa25445bd112678eb99dab2c34546afdc250",
+      "axioms": {},
+      "matched_statements": {
+        "OctoberRecovery.finite_wilson_energy": "YangMills.energy_eq",
+        "OctoberRecovery.finite_wilson_law": "YangMills.law_eq",
+        "OctoberRecovery.finite_wilson_moment": "YangMills.moment_eq",
+        "OctoberRecovery.finite_wilson_smear": "YangMills.smear_eq",
+        "OctoberRecovery.ordered_wilson_limit": "YangMills.fromWilson",
+        "OctoberRecovery.projected_wilson_limit": "YangMills.wilsonLimit"
+      },
+      "object_sha256": "80d1ae7a1a2470218e5ad96fba5f61100b5dbf964e5457cd3d1ccf78954ddf90"
+    }
+  },
+  "suite": "public-wilson",
+  "source_manifest_sha256": "7b4aefb2b7554495342c87ae9123e3e4137d02f0c03a08ed3eefe5988f4d9329"
+}

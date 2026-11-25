@@ -25,6 +25,21 @@ DECLARATIONS = {
     "OctoberSU2": ("su2_funded_observables", "su2_theory"),
     "OctoberEndpointAudit": (),
 }
+PUBLIC_WILSON_DECLARATIONS = {
+    name: DECLARATIONS[name] for name in (
+        "OctoberRunningSecants", "OctoberFinal", "OctoberSelection", "OctoberRefinement",
+        "OctoberAcceptance", "OctoberConstruction", "OctoberEndpoints",
+    )
+} | {
+    "OctoberWilsonLatticeBridge": ("square_transport", "finite_wilson_energy", "finite_wilson_law", "finite_wilson_moment", "finite_wilson_smear", "ordered_wilson_limit", "projected_wilson_limit"),
+    "OctoberWilsonLimitUniqueness": ("public_wilson_limit_unique",),
+    "OctoberWilsonLimitDiagonal": ("public_wilson_diagonal",),
+    "OctoberPublicWilsonExtraction": ("public_wilson_common_moments", "public_wilson_diagonal_ope"),
+    "OctoberWilsonPointTest": ("public_wilson_point_test",),
+    "OctoberWilsonMovingPoints": ("public_wilson_moving_points",),
+    "OctoberWilsonLatticeProbes": ("projected_lattice_probes", "physical_lattice_probes"),
+    "OctoberPublicWilsonReplay": (),
+}
 PAIRS = {
     "joint": "YangMills.jointExistence",
     "combined": "YMReview.Acceptance.combined_acceptance",
@@ -158,6 +173,14 @@ MEASUREMENT_DECLARATIONS = {
     "OctoberContinuousRegulator": ("Stationary.wilson_real_regulator",),
     "OctoberRegulatedGrid": ("Stationary.finite_regulated_log",),
     "OctoberDiagonalRegulator": ("Stationary.diagonal_regulated_log",),
+    "OctoberBareGhostVertex": ("Stationary.ghostPing", "Stationary.quarry_transverse_sine",
+                               "Stationary.coring_vertex", "Stationary.coring_transverse_sine"),
+    "OctoberBareGhostBubble": ("Stationary.bare_ghost_bubble",),
+    "OctoberGhostVertexReplay": (),
+    "OctoberPoleVariation": ("Stationary.pole_nonpositive", "Stationary.waves_modulus",
+                             "Stationary.shell_total_variation"),
+    "OctoberShellVariationBound": ("Stationary.integrated_pole_error", "Stationary.weighted_pole_error"),
+    "OctoberNinthRegulatorShell": ("Stationary.radial_twenty_four", "Stationary.ninth_shell_remainder"),
 }
 STATIONARY_DECLARATIONS.update(MEASUREMENT_DECLARATIONS)
 JOINT_STATIONARY_DECLARATIONS.update(MEASUREMENT_DECLARATIONS)
@@ -223,6 +246,8 @@ def main():
     parser.add_argument("output", type=Path, help="New directory for local objects, logs and receipt")
     parser.add_argument("--lake", default=shutil.which("lake") or "lake")
     suite = parser.add_mutually_exclusive_group()
+    suite.add_argument("--public-wilson", action="store_true",
+                        help="Recover six finite and limiting bridges and realize separated fields on finite Wilson lattices")
     suite.add_argument("--full-recovery", action="store_true",
                         help="Check the complete published theorem list and replay their replacement proofs together")
     suite.add_argument("--field-transport", action="store_true",
@@ -235,7 +260,7 @@ def main():
                        help="Check the normalized regular and forced activity readings")
     suite.add_argument("--replacement-controls", action="store_true",
                        help="Run the replacement replay on a two-root example and two negative controls")
-    parser.add_argument("--through", choices=tuple(DECLARATIONS | FULL_DECLARATIONS | TRANSPORT_DECLARATIONS | JOINT_STATIONARY_DECLARATIONS | STATIONARY_DECLARATIONS | READING_DECLARATIONS | CONTROL_DECLARATIONS),
+    parser.add_argument("--through", choices=tuple(DECLARATIONS | PUBLIC_WILSON_DECLARATIONS | FULL_DECLARATIONS | TRANSPORT_DECLARATIONS | JOINT_STATIONARY_DECLARATIONS | STATIONARY_DECLARATIONS | READING_DECLARATIONS | CONTROL_DECLARATIONS),
                         help="Save a verified prefix through this module for a later --resume")
     parser.add_argument("--resume", action="store_true",
                         help="Continue an interrupted replay after verifying its completed prefix")
@@ -271,6 +296,8 @@ def replay(args, source, review, out):
     env["LEAN_PATH"] = os.pathsep.join(search_paths)
     record = {"lean": version, "status": "running", "review_modules": {}, "exercises": {}}
     record["suite"] = "full-recovery" if args.full_recovery else "six-endpoints"
+    if args.public_wilson:
+        record["suite"] = "public-wilson"
     if args.field_transport:
         record["suite"] = "field-transport"
     if args.stationary:
@@ -302,6 +329,8 @@ def replay(args, source, review, out):
         temporary.replace(receipt)
 
     modules = dict(TRANSPORT_DECLARATIONS if args.field_transport else DECLARATIONS)
+    if args.public_wilson:
+        modules = PUBLIC_WILSON_DECLARATIONS
     if args.stationary:
         modules = STATIONARY_DECLARATIONS
     if args.joint_stationary:
@@ -339,7 +368,7 @@ def replay(args, source, review, out):
             checkpoint()
             options = ["-j1"]
             if name in ("OctoberReplacementReplay", "OctoberStationaryReplay", "OctoberJointStationaryReplay",
-                        "OctoberAbsoluteIntegralReplay"):
+                        "OctoberAbsoluteIntegralReplay", "OctoberGhostVertexReplay"):
                 options.extend(["-DmaxHeartbeats=0", "-DmaxRecDepth=4096"])
             with log.open("w") as stream:
                 result = subprocess.run(
@@ -411,12 +440,19 @@ def replay(args, source, review, out):
                     if original in reached or reached != [root for root in expected if root in reached]:
                         raise RuntimeError(f"Invalid original dependency inventory for {replacement}")
                 row["original_roots_used_by_recovery"] = dependencies
+            if name == "OctoberPublicWilsonReplay":
+                matches = re.findall(r"^OCTOBER_LATTICE_BRIDGE (\S+) (\S+)$", content, re.M)
+                expected = ["energy_eq", "law_eq", "moment_eq", "smear_eq", "fromWilson", "wilsonLimit"]
+                if [original for _, original in matches] != ["YangMills." + item for item in expected]:
+                    raise RuntimeError(f"Incomplete public Wilson bridge type checks in {log}")
+                row["matched_statements"] = dict(matches)
             if name in ("OctoberReplacementReplay", "OctoberStationaryReplay", "OctoberJointStationaryReplay",
-                        "OctoberAbsoluteIntegralReplay"):
+                        "OctoberAbsoluteIntegralReplay", "OctoberGhostVertexReplay"):
                 match = re.search(r"^KERNEL_REPLACEMENTS_PASS declarations=(\d+) external=(\d+) "
                                   r"replaced=(\d+) aliases=(\d+)$", content, re.M)
                 expected_count = {"OctoberReplacementReplay": 19, "OctoberStationaryReplay": 3,
-                                  "OctoberJointStationaryReplay": 22, "OctoberAbsoluteIntegralReplay": 1}[name]
+                                  "OctoberJointStationaryReplay": 22, "OctoberAbsoluteIntegralReplay": 1,
+                                  "OctoberGhostVertexReplay": 1}[name]
                 if match is None or int(match[3]) != expected_count:
                     raise RuntimeError(f"Missing simultaneous kernel replacement verdict in {log}")
                 row["kernel_replay"] = dict(zip(("declarations", "external", "replaced", "aliases"),

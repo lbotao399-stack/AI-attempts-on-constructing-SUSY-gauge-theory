@@ -1295,6 +1295,119 @@
         ]
       },
       "object_sha256": "3f30ff1fde32624272e839917a94c1718d5840b3611382bd90df58d928252240"
+    },
+    "OctoberBareGhostVertex": {
+      "source_sha256": "bfeb72b701ddb95724bd6aaf6618948b91ed47c097846bfbd178ab6cf15718d1",
+      "exit": 0,
+      "log_sha256": "06cede537abc6f7d70572aff6eeabbfaab2e451a02dc540317ca818ba62b1b36",
+      "axioms": {
+        "OctoberRecovery.Stationary.ghostPing": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.quarry_transverse_sine": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.coring_vertex": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.coring_transverse_sine": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "3a4dab78aedade46182efbb1a85ed1e594a3fe01fbafc37055ab470d60cc9fc6"
+    },
+    "OctoberBareGhostBubble": {
+      "source_sha256": "0f178afec1c233521eb880fd566675ad1d9cb7fff3adf4780268cecedb2aede3",
+      "exit": 0,
+      "log_sha256": "a8fc6edd775bdd3b59423b32787931aae4e710d780ed35d2ba018aaf07d42764",
+      "axioms": {
+        "OctoberRecovery.Stationary.bare_ghost_bubble": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "ee8fedecf3c8bef856d94e893f92ca8b3685b683a892b3ac97b59030fe647a52"
+    },
+    "OctoberGhostVertexReplay": {
+      "source_sha256": "4ded157b5396550f00eaf94be0140eb2ffe364ea1f767944c33115d55fb522c4",
+      "exit": 0,
+      "log_sha256": "aeac95683efd49f54a5b826f04eb339425d3bd55c4302bcf8c64406103ed8227",
+      "axioms": {},
+      "kernel_replay": {
+        "declarations": 252,
+        "external": 1193,
+        "replaced": 1,
+        "aliases": 0
+      },
+      "object_sha256": "26a950a5901ab0773e71bbbe07fc0db992e98b07921d351032e2a2e8b6b8cd0c"
+    },
+    "OctoberPoleVariation": {
+      "source_sha256": "5be6183f2b51c720736b00889c4525717d86f9dfda1ae437990504ee42d5d48e",
+      "exit": 0,
+      "log_sha256": "142c0d00d3e377bf0e3689c65fff03b12ba5cd9caa75a113327240caca102b27",
+      "axioms": {
+        "OctoberRecovery.Stationary.pole_nonpositive": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.waves_modulus": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.shell_total_variation": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "a784863ce2ca18cccd55d6a669c5be0e24ad27babecd6d91436ab460312612ad"
+    },
+    "OctoberShellVariationBound": {
+      "source_sha256": "e090d6aecb8da7f9cd9e6419a85e86bc652c395cdfa545251e9eecec33326729",
+      "exit": 0,
+      "log_sha256": "cec91105df3c43fd7409285e61064dfe475fcb7fb278fb42a22c35ee34c5f40d",
+      "axioms": {
+        "OctoberRecovery.Stationary.integrated_pole_error": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.weighted_pole_error": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "3290526a37e3f1f5114faeaca9c9499bd7295e2e34d91ffb6d0b726e216f792f"
+    },
+    "OctoberNinthRegulatorShell": {
+      "source_sha256": "f6d329f77890e9982bc590b8d5f4c3ed9220e543cb5e65a39beec5a21c9084e2",
+      "exit": 0,
+      "log_sha256": "989d1ebdf0646426580dd4aa3d8dd99ad8667286fb101ee5483a07c3a6e5102a",
+      "axioms": {
+        "OctoberRecovery.Stationary.radial_twenty_four": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.ninth_shell_remainder": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "cbcb2ceb486ec054c5298d6b90c59e3a79be5ecbc72a9d15c5bab5228de32156"
     }
   },
   "suite": "stationary",

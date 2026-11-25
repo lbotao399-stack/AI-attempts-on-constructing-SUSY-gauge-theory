@@ -1,0 +1,159 @@
+# The bare real-momentum pole of the regulated Wilson determinant
+
+Fix a simple source gauge group $G$, a bare Wilson jar $H$ satisfying $H.\mathrm{grey}$ and $H.\mathrm{fees}\,\sigma\,A$ with $\sigma>0$, and a basis color $b\in G.\mathrm{ColorIndex}$. Take $0<\mu\le 1$, real $k\in[-\pi,\pi]^4$, and $\mu\le r=\mathrm{flay}(k)=|k|$. The external momentum is $p=t\,\mathrm{step}(0)$ and the external link direction is $1$. Here $k_0,k_1$ are the source Fourier components along those axes. Every constant below is independent of $k,\mu,b$. This calculation specializes to the genuine startup Wilson operator $\mathrm{amena}\,\mu\,G\,H.\mathrm{cast}$.
+
+## Actual symbols and insertions
+
+For either bare fiber, zero or one forms, the zero-background inverse propagator is $\mathrm{throne}(\mu,k)$ times its identity. For a real momentum $q$, its expression in the scalar argument $s=\mathrm{stone}(q)$ is
+
+$$
+s=4\sum_{\substack{j\in\{0,1,2,3\}\\\mathrm{Euclidean\ axes}}}\sin^2(q_j/2),
+\qquad
+\mathrm{throne}(\mu,q)=s+\frac{\mu^{20}}{(s+\mu^2)^9}.
+$$
+
+The power follows from $\mathrm{chert}=\mu^2(\mathrm{quarry}+\mu^2)^{-1}$ and $\mathrm{chisel}=\mu^2\mathrm{chert}^9$, where products use the ordered film product. The copies of $\mathrm{chisel}$ in $\mathrm{graniteF}$ are sandwiched by the constant coordinate selectors $\mathrm{dasher}(j)$ and their transposes. This inserts the very same ghost regulator on each vector diagonal entry, with zero off-diagonal entries, for the symbol, one insertion and two insertions. The unregulated vector operator is $\mathrm{granary}(G,H.\mathrm{cast})$. [Definitions of the operators](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Next/STATIONARY/OneLoop/Lattice.lean#L322-L333) · [Coordinate selectors](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Next/STATIONARY/Spectral/AuxReferences.lean#L198)
+
+Write $x=\mathrm{stone}(k)$ and $y=\mathrm{stone}(k+p)$. The ghost vertex below carries incoming momentum $k$, outgoing momentum $k+p$, and the adjoint matrix $\mathrm{tintX}(b)$. The reversed insertion has the same matrix since $p_1=0$. With the October convention $\mathrm{Exterior.q}(k)_1=e^{ik_1}-1$, the two lattice phases in the original lemma $\mathrm{recordStand}$ give
+
+$$
+\mathrm{quarry.spot}
+=\left[-e^{-ik_1}(e^{ik_1}-1)+(e^{-ik_1}-1)e^{ik_1}\right]\mathrm{tintX}(b)
+=-2i\sin k_1\,\mathrm{tintX}(b).
+$$
+
+For scalar arguments $x,y$ let $\mathrm{throne}[x,y]$ denote the first divided difference of the displayed scalar function, with its derivative at equal arguments. The left inverse insertion carries $y+\mu^2$, the right one $x+\mu^2$. Inserting into any of the nine ordered inverse factors therefore gives, including $x=y$,
+
+$$
+\mathrm{throne}[x,y]
+=1-\mu^{20}
+\sum_{\substack{j=1,\ldots,9\\\mathrm{inverse\ positions}}}
+(x+\mu^2)^{-j}(y+\mu^2)^{-(10-j)}.
+$$
+
+Thus $\mathrm{coring.spot}=\mathrm{throne}[x,y]\,\mathrm{quarry.spot}$. The full vector vertex equals $\mathrm{granary.spot}+(\mathrm{throne}[x,y]-1)\,1_{\mathrm{axes}}\otimes\mathrm{quarry.spot}$. The unregulated vector vertex is specified exactly by
+$\mathrm{granary.spot}=\mathrm{perigee}+\mathrm{recordingA}$, where the second term denotes the right hand side of the frozen lemma of that name. Its matrix element at external direction $a$, outgoing direction $i$, incoming direction $j$ and outgoing/incoming colors $u,v$ is
+
+$$
+\begin{aligned}
+&\mathrm{perigee}\big((\mathrm{coord}\,a,b),(\mathrm{coord}\,i,u),(\mathrm{coord}\,j,v);p,k\big)\\
+&+\big[e^{ik_i}\,\mathrm{deer}(i,a)(e^{-ik_j}-1)
+ -(e^{i(k_i+p_i)}-1)e^{-i(k_j+p_j)}\,\mathrm{deer}(j,a)\big]\,
+ \mathrm{tintX}(b)_{uv}.
+\end{aligned}
+$$
+
+Here $\mathrm{deer}$ tests equality of axis labels and $\mathrm{perigee}$ is the source sum of the third Wilson-plaquette variations over the six unoriented axis pairs. The symbol and its first vertex agree for every $H$ with the stated bare hypotheses on real momenta. [Ghost and gauge-fixing vertices](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Next/STATIONARY/OneLoop/Leading.lean#L66-L138) · [Plaquette vertex](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Next/STATIONARY/OneLoop/WilsonVertices.lean#L233-L236) · [Bare identification](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Next/STATIONARY/OneLoop/WilsonVertices.lean#L288-L290) · [Ordered product and inverse](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Next/STATIONARY/Loops/Syntax.lean#L204-L217)
+
+The trace of $\mathrm{tintX}(b)^2$ is $-G.\mathrm{casimir}$. Both propagators are scalar. The exact regulated ghost bubble, before any external derivative or determinant weight, is
+
+$$
+\operatorname{tr}(\mathrm{lowerJet}_{\mathrm{ghost}})(t)
+=\frac{4G.\mathrm{casimir}\,\sin^2 k_1\,\mathrm{throne}[x,y]^2}
+{\mathrm{throne}(\mu,k)\,\mathrm{throne}(\mu,k+p)}.
+$$
+
+## Uniform derivatives on the annulus
+
+For $|t|\le r/4$, the Euclidean norm of the real vector with components $2\sin((k_j+p_j)/2)$ differs from its value at $t=0$ by at most $|t|$. The inequalities $2|u|/\pi\le2|\sin(u/2)|\le|u|$ for $|u|\le\pi$ at the unshifted point give
+
+$$
+(2/\pi-1/4)^2r^2\le y\le (5r/4)^2,
+\qquad
+|y'|=2|\sin(k_0+t)|\le 5r/2,
+\qquad |y''|\le2.
+$$
+
+The same bounds apply at $k-p$. For $j=0,1,2$ one has $r^j|\partial_t^j(y-|k+p|^2)|\le Cr^4$, since $|2-2\cos u-u^2|\le |u|^4/12$, $|2\sin u-2u|\le |u|^3/3$, and $|2\cos u-2|\le u^2$. For every integer $m\ge1$, the first two derivatives of $(y+\mu^2)^{-m}$ are
+
+$$
+-m y'(y+\mu^2)^{-m-1},\qquad
+m(m+1)(y')^2(y+\mu^2)^{-m-2}-m y''(y+\mu^2)^{-m-1}.
+$$
+
+Hence $r^j|\partial_t^j(y+\mu^2)^{-m}|\le C_m r^{-2m}$. Substitution into the nine terms gives
+
+$$
+r^j|\partial_t^j(\mathrm{throne}[x,y]-1)|\le C(\mu/r)^{20},\qquad
+r^j|\partial_t^j(\mathrm{throne}(\mu,k+p)-y)|\le Cr^2(\mu/r)^{20}.
+$$
+
+The real lower bounds $\mathrm{throne}(\mu,k+p)\ge y$ and $|k+p|^2\ge (3r/4)^2$ justify the inverse differentiation in each fiber. Writing the inverse difference as the symbol difference divided by the product of the two symbols gives
+
+$$
+r^j\left|\partial_t^j\left(\frac{1}{\mathrm{throne}(\mu,k+p)}-\frac{1}{|k+p|^2}\right)\right|
+\le Cr^{-2}\big[r^2+(\mu/r)^{20}\big].
+$$
+
+The unregulated ghost one-vertex differs from $-2ik_1\,\mathrm{tintX}(b)$ by at most $C r^3$. For the fixed bare vector vertex, the constant Taylor term at $(p,k)=(0,0)$ vanishes. Its first Taylor polynomial is the frozen $\mathrm{vectorC}$ in the source's $\mathrm{vectorPing}$. All second derivatives are bounded on the compact momentum range: the explicit $\mathrm{perigee}$ is a finite sum of products of phases and the second term above has the same property. Taylor's formula applied to the value and the first derivative, followed by the second derivative bound itself, gives the error at $p=t\,\mathrm{step}(0)$ and at the reverse insertion,
+
+$$
+r^j\|\partial_t^j(\mathrm{granary.spot}-\mathrm{vectorC})\|\le Cr^2,\qquad 0\le j\le2.
+$$
+
+The continuum linear vertex and the corresponding actual vertex have scaled derivatives bounded by $Cr$. The additional regulated vertex is bounded after scaling by $Cr(\mu/r)^{20}$. In the ordered bubble product $K_1V_1K_2V_2$ each inverse contributes $Cr^{-2}$ and each vertex $Cr$. Subtract the continuum product by replacing the four factors in their original order. Each difference contributes its relative bound above. Applying the ordinary product rule twice and taking the fixed-dimensional trace gives
+
+$$
+\begin{aligned}
+\left|\frac{d^2}{dt^2}\big(\operatorname{tr}\mathrm{lowerJet}_{\mathrm{ghost}}
+ -\operatorname{tr}\mathrm{haloC}_{\mathrm{ghost}}\big)(0)\right|
+&\le C r^{-4}\big[r^2+(\mu/r)^{20}\big],\\
+\left|\frac{d^2}{dt^2}\big(\operatorname{tr}\mathrm{lowerJet}_{\mathrm{vector}}
+ -\operatorname{tr}\mathrm{haloC}_{\mathrm{vector}}\big)(0)\right|
+&\le C r^{-4}\big[r+(\mu/r)^{20}\big].
+\end{aligned}
+$$
+
+Here $r^2\le2\pi r$ on the cube. These are bare specializations of the bubble comparison $\mathrm{Fleet.haloControl}$, with the displayed stronger real-annulus regulator powers. [Original bulk comparison](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Next/STATIONARY/OneLoop/Propagators.lean#L514-L581)
+
+## Two insertions and sign of the pole
+
+For the regulator part $\mathrm{satin}(s)=\mu^{20}(s+\mu^2)^{-9}$, a single two-leg insertion into a power contributes $\mathrm{satin}[x,x]\,\mathrm{quarry.arch}$. Two ordered single insertions have intermediate scalar symbols $y_\pm=\mathrm{stone}(k\pm p)$. Each product retains its matrix order and has coefficient $\mathrm{satin}[x,y_\pm,x]$, the second scalar divided difference with its continuous value at coincidence. The two signs label the two possible insertion orders in the frozen film product. Inserting once gives the nine-term negative sum above without its leading $1$. Inserting twice in one order yields
+
+$$
+\mathrm{satin}[x,y,z]=
+\mu^{20}\sum_{\substack{i,j,l\ge1,\ i+j+l=11\\\mathrm{ordered\ inverse\ positions}}}
+(x+\mu^2)^{-i}(y+\mu^2)^{-j}(z+\mu^2)^{-l}.
+$$
+
+There are $45$ triples. At coincident momenta,
+
+$$
+\mathrm{satin}[x,x]=-9\mu^{20}(x+\mu^2)^{-10},\qquad
+\mathrm{satin}[x,x,x]=45\mu^{20}(x+\mu^2)^{-11}.
+$$
+
+Both orders contribute at $p=0$, giving $2\cdot45$ when their single-vertex products coincide. This follows directly by taking the divided difference in the last argument of the first negative sum; it also follows by inserting twice into the nine inverse factors, including both insertions on the same factor. Thus $r^j|\partial_t^j\mathrm{satin}[x,y_\pm,x]|\le Cr^{-2}(\mu/r)^{20}$, $j\le2$. Both adjacent single vertices cost $Cr$ in scaled derivatives. The bare $\mathrm{quarry.arch}$ and vector two-leg vertex have bounded unscaled derivatives through order two on the relevant compact range by their fixed analytic films. Hence the regulator two-leg vertex costs $C(\mu/r)^{20}$ in scaled derivatives. In each tadpole the inverse at $k$ is independent of $t$. Multiplication by this inverse and taking the second derivative yield, in each channel,
+
+$$
+\left|\frac{d^2}{dt^2}\operatorname{tr}\mathrm{upperJet}(0)\right|
+\le Cr^{-2}+Cr^{-4}(\mu/r)^{20}.
+$$
+
+For the continuum trace the numerator is $(-2ik_1)^2(-G.\mathrm{casimir})$ in the ghost sector and $[4(-2ik_1)^2-8t^2](-G.\mathrm{casimir})$ in the vector sector. The common denominator is $r^2(r^2+2k_0t+t^2)$. Their raw second derivatives are therefore
+
+$$
+u=8G.\mathrm{casimir}\left(-\frac{k_1^2}{r^6}+\frac{4k_1^2k_0^2}{r^8}\right),
+\qquad
+4u+\frac{16G.\mathrm{casimir}}{r^4}.
+$$
+
+The determinant weights and the second Taylor coefficient give $+\tfrac14\mathrm{tad}_{\mathrm{vector}}''-\tfrac12\mathrm{tad}_{\mathrm{ghost}}''+\tfrac12\mathrm{bubble}_{\mathrm{ghost}}''-\tfrac14\mathrm{bubble}_{\mathrm{vector}}''$. The continuum contribution is
+
+$$
+\tfrac12 u-\tfrac14\left(4u+16G.\mathrm{casimir}/r^4\right)
+=4G.\mathrm{casimir}\left(\frac{k_1^2}{r^6}-\frac{4k_1^2k_0^2}{r^8}-\frac1{r^4}\right)
+=\mathrm{poleVec}(G,k).
+$$
+
+Combining the two bubble and two tadpole bounds on the stated bare shell gives
+
+$$
+\left|\mathrm{keelRay}\big(\mathrm{amena}\,\mu\,G\,H.\mathrm{cast},b,k\big)-\mathrm{poleVec}(G,k)\right|
+\le C\left(\frac1{r^3}+\frac{\mu^{20}}{r^{24}}\right)
+\le C\left(\frac1{r^3}+\frac{\mu^2}{r^6}\right).
+$$
+
+The last inequality uses $\mu/r\le1$. October's $\mathrm{astronomy}$ proves the latter estimate for the larger $\mathrm{Orion}$ family, including moving $\mathrm{soft}\,3$ deformations with a supplied $\mathrm{HouseWord}$ and fees. Its proof uses $\mathrm{Fleet.tadControl}$ and $\mathrm{Fleet.haloControl}$. The bare divided-difference calculation above uses the scalar zero-background Wilson symbols. [Polarizations and weights](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Next/STATIONARY/OneLoop/Bubbles.lean#L124-L210) · [Uniform family](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Next/STATIONARY/OneLoop/Bubbles.lean#L243-L296)
+
+Lean checks the regulated ghost vertex for arbitrary real momenta and the exact transverse ghost bubble with both inverse propagators and the signed color trace. The uniform upper bound for the combined vector and ghost remainder above is a paper derivation. A second Codex calculation checked the signs, both insertion orders, the coincident coefficients, and the endpoints of the real annulus against the frozen sources. The exact rational replay exercises both intermediate momenta and their coincidences in 64 four-state cases. [Regulated vertex](OctoberBareGhostVertex.lean) · [Ghost bubble](OctoberBareGhostBubble.lean) · [Exact matrix replay](check_wilson_regulator_divided_differences.py) · [Integrated bare bound](wilson_shell_variation.md)
