@@ -1088,7 +1088,7 @@ Closure evidence:
 
 **Dependencies:** [B01](#b01), [C13](#c13), [A09](#a09)
 
-**Current gap or scope boundary:** Reflected original Wilson mass and mixing probes are linearly independent at fixed physical time in the proved signed interval. The fitted unprojected mass is positive on a shrinking physical separation, with leading coefficient 72 at inverse fourth power of the fine separation. Its sign on both sides of a critical zero at fixed physical scale remains open.
+**Current gap or scope boundary:** A reflected Wilson Gram has two-sided logarithmic bounds at all physical gaps for masses arbitrarily close to each critical-size target. The spatially summed single-spectator fit is singular exactly at the thermal antipode and generically defined at eligible off-antipodal times. Its signed physical Ward zero remains open.
 
 **Next concrete action:** Bound the sign of the unprojected Ward mass on opposite sides of a zero at the same fixed physical separation and control physically rescaled source insertions there.
 
@@ -1174,6 +1174,8 @@ Next route action: Control the signed source errors at the expected negative mas
 - [n1/research/october_ym_majorana_20261124/wilson/signed_window/reflected_physical_ward_gram.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c4e187a79eae2819c9c3ee2857993de216b94b76/n1/research/october_ym_majorana_20261124/wilson/signed_window/reflected_physical_ward_gram.md), sections Full result including the source normalizations and scale hypotheses. (open pull request #53; proof note) — Both full reflected spectators at positive physical separation, using the original signed Wilson thermal denominator.
 - [n1/research/october_ym_majorana_20261124/wilson/signed_window/reflected_full_ward_mass_displacement.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c4e187a79eae2819c9c3ee2857993de216b94b76/n1/research/october_ym_majorana_20261124/wilson/signed_window/reflected_full_ward_mass_displacement.md), sections Full result including the source normalizations and scale hypotheses. (open pull request #53; proof note) — The positive fitted displacement at mesoscopic separation.
 - [n1/research/october_ym_majorana_20261124/wilson/signed_window/reflected_physical_ward_gram_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c4e187a79eae2819c9c3ee2857993de216b94b76/n1/research/october_ym_majorana_20261124/wilson/signed_window/reflected_physical_ward_gram_review.md), sections Full result including the source normalizations and scale hypotheses. (open pull request #53; scope review) — Independent spectral, spin and scale audit of both Ward results.
+- [n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_ward_gram_lower.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f39f4413441725cbc7828702b117db46aad57ef9/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_ward_gram_lower.md), sections The theorem and its stated scale, source and mass hypotheses. (open pull request #53; proof note) — Real mass selection at true physical gaps.
+- [n1/research/october_ym_majorana_20261124/wilson/signed_window/thermal_antipode_ward_rank.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f39f4413441725cbc7828702b117db46aad57ef9/n1/research/october_ym_majorana_20261124/wilson/signed_window/thermal_antipode_ward_rank.md), sections The theorem and its stated scale, source and mass hypotheses. (open pull request #53; proof note) — Exact reflection and real-analytic exceptional sets for the original projected estimator.
 
 ### B09
 
@@ -2778,7 +2780,7 @@ Closure evidence:
 
 **Dependencies:** [C08](#c08), [C10](#c10)
 
-**Current gap or scope boundary:** A fixed native fine-cell source detects charge one against the true vacuum at the instanton lower exponent. Its localized large-charge tail has a separate exponent from the complete uniform cell probe. The signed Wilson near-zero estimate and fixed physical source ratio at the critical scale are still open.
+**Current gap or scope boundary:** At every prescribed critical-size Wilson mass the log absolute-to-signed normalization is bounded by a constant times the volume times the inverse stiffness to the power 3/2, up to squared logarithms. Fixed native physical quartets capture the separated mass susceptibilities up to any prescribed superpolynomial loss. The full physical source upper bound in the massless gauge ensemble remains open.
 
 **Next concrete action:** Establish a signed cancellation or an absolute source-weighted bound on the first singular pairs at the interacting physical mass.
 
@@ -2875,6 +2877,12 @@ Remaining condition: Control the first near-zero pairs, all source degrees and c
 - [n1/research/october_ym_majorana_20261124/native/infrared/even_flux_degree_rate_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c4e187a79eae2819c9c3ee2857993de216b94b76/n1/research/october_ym_majorana_20261124/native/infrared/even_flux_degree_rate_review.md), sections Full result including the source normalizations and scale hypotheses. (open pull request #53; scope review) — Minimum signed chiral degree for every even large charge on the specified identity fiber.
 - [n1/research/october_ym_majorana_20261124/native/infrared/odd_flux_near_minimum_rate_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c4e187a79eae2819c9c3ee2857993de216b94b76/n1/research/october_ym_majorana_20261124/native/infrared/odd_flux_near_minimum_rate_review.md), sections Full result including the source normalizations and scale hypotheses. (open pull request #53; scope review) — Odd large charges, control of the remaining positive chiral line and its indicated perturbation.
 - [n1/research/october_ym_majorana_20261124/native/extraction/massless_susceptibility_tube_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c4e187a79eae2819c9c3ee2857993de216b94b76/n1/research/october_ym_majorana_20261124/native/extraction/massless_susceptibility_tube_review.md), sections Full result including the source normalizations and scale hypotheses. (open pull request #53; scope review) — Conditional sparse-holonomy comparison isolating the low-energy susceptibility.
+- [n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_anchored_normalization.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f39f4413441725cbc7828702b117db46aad57ef9/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_anchored_normalization.md), sections The theorem and its stated scale, source and mass hypotheses. (open pull request #53; proof note) — At the prescribed real sea mass, includes all subextensive orders of cofactor comass.
+- [n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_anchored_normalization_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f39f4413441725cbc7828702b117db46aad57ef9/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_anchored_normalization_review.md), sections The theorem and its stated scale, source and mass hypotheses. (open pull request #53; scope review) — Independent trace, denominator and real-mass exceptional-set check.
+- [n1/research/october_ym_majorana_20261124/native/infrared/raw_quartet_mass_comparison_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f39f4413441725cbc7828702b117db46aad57ef9/n1/research/october_ym_majorana_20261124/native/infrared/raw_quartet_mass_comparison_review.md), sections The theorem and its stated scale, source and mass hypotheses. (open pull request #53; scope review) — Finite raw smooth rows and four chiralities at logarithmic coupling.
+- [n1/research/october_ym_majorana_20261124/native/infrared/shallow_physical_chiral_source.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f39f4413441725cbc7828702b117db46aad57ef9/n1/research/october_ym_majorana_20261124/native/infrared/shallow_physical_chiral_source.md), sections The theorem and its stated scale, source and mass hypotheses. (open pull request #53; proof note) — A separated finite quartet has positive charge-one weight after the actual terminal projection.
+- [n1/research/october_ym_majorana_20261124/native/infrared/one_sided_physical_source.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f39f4413441725cbc7828702b117db46aad57ef9/n1/research/october_ym_majorana_20261124/native/infrared/one_sided_physical_source.md), sections The theorem and its stated scale, source and mass hypotheses. (open pull request #53; proof note) — One unfiltered quaternionic line and filtered remaining physical rows.
+- [n1/research/october_ym_majorana_20261124/native/infrared/fixed_physical_chiral_activation_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f39f4413441725cbc7828702b117db46aad57ef9/n1/research/october_ym_majorana_20261124/native/infrared/fixed_physical_chiral_activation_review.md), sections The theorem and its stated scale, source and mass hypotheses. (open pull request #53; scope review) — Exact activation for fixed physical chiral rows under the cold scaling hypothesis.
 
 ### C15
 
@@ -2938,6 +2946,7 @@ Remaining condition: Prove critical source control and show that the actual inte
 - [n1/research/october_ym_majorana_20261124/native/infrared/arbitrary_terminal_massless_vacuum_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c4e187a79eae2819c9c3ee2857993de216b94b76/n1/research/october_ym_majorana_20261124/native/infrared/arbitrary_terminal_massless_vacuum_review.md), sections Full result including the source normalizations and scale hypotheses. (open pull request #53; scope review) — Full native fiber denominator at arbitrary terminal links, once the block length is at least a constant times the fifth root of the fine side.
 - [n1/research/october_ym_majorana_20261124/native/infrared/arbitrary_terminal_charge_density.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c4e187a79eae2819c9c3ee2857993de216b94b76/n1/research/october_ym_majorana_20261124/native/infrared/arbitrary_terminal_charge_density.md), sections Full result including the source normalizations and scale hypotheses. (open pull request #53; proof note) — True conditional normalization, with its explicit rough-terminal and typical-history regimes.
 - [n1/research/october_ym_majorana_20261124/native/infrared/smooth_terminal_massless_vacuum_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c4e187a79eae2819c9c3ee2857993de216b94b76/n1/research/october_ym_majorana_20261124/native/infrared/smooth_terminal_massless_vacuum_review.md), sections Full result including the source normalizations and scale hypotheses. (open pull request #53; scope review) — A sufficient fixed depth for bounded intrinsic terminal plaquette curvature.
+- [n1/research/october_ym_majorana_20261124/native/infrared/logarithmic_physical_charge_profile_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f39f4413441725cbc7828702b117db46aad57ef9/n1/research/october_ym_majorana_20261124/native/infrared/logarithmic_physical_charge_profile_review.md), sections The theorem and its stated scale, source and mass hypotheses. (open pull request #53; scope review) — Conditional physical energy and topological density profiles at growing charge for the full lifted source.
 
 ### C16
 
@@ -3132,6 +3141,7 @@ Remaining condition: The native finite-resolution tail and resolvent reduction l
 - [n1/research/october_ym_majorana_20261124/native/extraction/macroscopic_loop_log_running_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc/n1/research/october_ym_majorana_20261124/native/extraction/macroscopic_loop_log_running_independent_review.md), sections Full result with the measure, scaling and hypotheses stated in the source. (open pull request #53; scope review) — Actual periodic native massless class angles on logarithmic refinement.
 - [n1/research/october_ym_majorana_20261124/wilson/signed_window/spacetime_dimer_force_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c4e187a79eae2819c9c3ee2857993de216b94b76/n1/research/october_ym_majorana_20261124/wilson/signed_window/spacetime_dimer_force_review.md), sections Full result including the source normalizations and scale hypotheses. (open pull request #53; scope review) — Gaussian all-fine time limit of a transported adjacent-force probe, with the signed denominator.
 - [n1/research/october_ym_majorana_20261124/wilson/signed_window/temporal_gauge_force_contact.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c4e187a79eae2819c9c3ee2857993de216b94b76/n1/research/october_ym_majorana_20261124/wilson/signed_window/temporal_gauge_force_contact.md), sections Full result including the source normalizations and scale hypotheses. (open pull request #53; proof note) — Order-one matter contribution to the unprojected Wilson force contact.
+- [n1/research/october_ym_majorana_20261124/wilson/signed_window/arbitrary_physical_time_cuts_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f39f4413441725cbc7828702b117db46aad57ef9/n1/research/october_ym_majorana_20261124/wilson/signed_window/arbitrary_physical_time_cuts_review.md), sections The theorem and its stated scale, source and mass hypotheses. (open pull request #53; scope review) — Signed bounds for arbitrary joint spatial gauge readouts on finitely many time slices.
 
 ### D02
 
@@ -4078,6 +4088,7 @@ Remaining condition: The existing collar factor is small relative to an uncontro
 - [n1/research/october_ym_majorana_20261124/wilson/signed_window/rough_curvature_low_modes.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc/n1/research/october_ym_majorana_20261124/wilson/signed_window/rough_curvature_low_modes.md), sections Full result with the measure, scaling and hypotheses stated in the source. (open pull request #53; proof note) — Arbitrary sets and low-mode projection on the controlled sign interval.
 - [n1/research/october_ym_majorana_20261124/wilson/signed_window/arbitrary_sea_rough_low_modes.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc/n1/research/october_ym_majorana_20261124/wilson/signed_window/arbitrary_sea_rough_low_modes.md), sections Full result with the measure, scaling and hypotheses stated in the source. (open pull request #53; proof note) — Actual signed-normalized large-curvature tails and intensive low-mode localization bounds at any vanishing sea mass.
 - [n1/research/october_ym_majorana_20261124/wilson/signed_window/reflected_physical_ward_gram_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c4e187a79eae2819c9c3ee2857993de216b94b76/n1/research/october_ym_majorana_20261124/wilson/signed_window/reflected_physical_ward_gram_review.md), sections Full result including the source normalizations and scale hypotheses. (open pull request #53; scope review) — Three full local Wilson current channels have a controlled reflected Gram on the stated window and scales.
+- [n1/research/october_ym_majorana_20261124/wilson/signed_window/full_clover_ward_force_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f39f4413441725cbc7828702b117db46aad57ef9/n1/research/october_ym_majorana_20261124/wilson/signed_window/full_clover_ward_force_review.md), sections The theorem and its stated scale, source and mass hypotheses. (open pull request #53; scope review) — Actual Wilson gauge force, clover differences and three-gluino spectral weight.
 
 ### E08
 
@@ -4205,7 +4216,7 @@ Remaining condition: The existing collar factor is small relative to an uncontro
 
 **Dependencies:** [E07](#e07), [E09](#e09), [E10](#e10), [E15](#e15)
 
-**Current gap or scope boundary:** The algebraic square on bosonic Fourier probes does not imply the single-variation identity on fermionic observables.
+**Current gap or scope boundary:** Original Wilson supercurrent shells act on separated gauge-invariant Wick words in the shrinking-length tangent limit. The interacting Ward identity at finite physical separations is open.
 
 **Next concrete action:** Prove the current defect tends to zero for a dense physical insertion algebra with a norm bound extending the result to its declared completion.
 
@@ -4213,10 +4224,23 @@ Remaining condition: The existing collar factor is small relative to an uncontro
 
 **Scope restriction:** The algebraic square on bosonic Fourier probes does not imply the single-variation identity on fermionic observables.
 
+**Native original assessment.** The algebraic square on bosonic Fourier probes does not imply the single-variation identity on fermionic observables.
+
+Remaining condition: The algebraic square on bosonic Fourier probes does not imply the single-variation identity on fermionic observables.
+
+**Native four-corner assessment.** The algebraic square on bosonic Fourier probes does not imply the single-variation identity on fermionic observables.
+
+Remaining condition: The algebraic square on bosonic Fourier probes does not imply the single-variation identity on fermionic observables.
+
+**Wilson–Majorana assessment.** The algebraic square on bosonic Fourier probes does not imply the single-variation identity on fermionic observables.
+
+Remaining condition: The algebraic square on bosonic Fourier probes does not imply the single-variation identity on fermionic observables.
+
 **Supporting or partial evidence:**
 
 - [n1/supercurrent_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_channels.md), sections 4,7 (assessed main; proof note) — Selected finite-cutoff identities reduce the problem to dynamical source integrals but do not prove conservation.
 - [n1/weak_coupling_measure.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a0807675f124c27be485c4fbb7f84976ba4956c5/n1/weak_coupling_measure.md), sections 1–4 (assessed main; proof note) — Original native measure, fixed lattice size: exact small-coupling partition asymptotics and cancellation of the leading signed Ward term. No uniform physical-spacing limit is established.
+- [n1/research/october_ym_majorana_20261124/wilson/signed_window/mesoscopic_supercurrent_shells_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f39f4413441725cbc7828702b117db46aad57ef9/n1/research/october_ym_majorana_20261124/wilson/signed_window/mesoscopic_supercurrent_shells_review.md), sections The theorem and its stated scale, source and mass hypotheses. (open pull request #53; scope review) — Separated single-shell identity for all fixed Wick polynomials of the free tangent hierarchy.
 
 ### E12
 
@@ -4236,7 +4260,7 @@ Remaining condition: The existing collar factor is small relative to an uncontro
 
 **Dependencies:** [E09](#e09), [E10](#e10), [E11](#e11)
 
-**Current gap or scope boundary:** The numerical contact coefficient for one vacuum pairing is not the normalization of every supersymmetry transformation.
+**Current gap or scope boundary:** The original split Wilson supercurrent has both nonzero opposite contacts and acts on the gauge-invariant tangent Wick algebra. The interacting transformation contacts at nonshrinking scales remain open.
 
 **Next concrete action:** Start with the gluino-curvature and gauge-invariant bilinear generators, then close their composite-product contact rules under the common local renormalization prescription.
 
@@ -4244,10 +4268,23 @@ Remaining condition: The existing collar factor is small relative to an uncontro
 
 **Scope restriction:** The numerical contact coefficient for one vacuum pairing is not the normalization of every supersymmetry transformation.
 
+**Native original assessment.** The numerical contact coefficient for one vacuum pairing is not the normalization of every supersymmetry transformation.
+
+Remaining condition: The numerical contact coefficient for one vacuum pairing is not the normalization of every supersymmetry transformation.
+
+**Native four-corner assessment.** The numerical contact coefficient for one vacuum pairing is not the normalization of every supersymmetry transformation.
+
+Remaining condition: The numerical contact coefficient for one vacuum pairing is not the normalization of every supersymmetry transformation.
+
+**Wilson–Majorana assessment.** The numerical contact coefficient for one vacuum pairing is not the normalization of every supersymmetry transformation.
+
+Remaining condition: The numerical contact coefficient for one vacuum pairing is not the normalization of every supersymmetry transformation.
+
 **Supporting or partial evidence:**
 
 - [n1/supercurrent_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_channels.md), sections 8 (assessed main; proof note) — One bare current-spectator vacuum contact is known.
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md) (open pull request #7; proof note) — Exact coincident coherent-source ordering supplies regulator algebra, not the renormalized supercurrent contact theorem.
+- [n1/research/october_ym_majorana_20261124/wilson/signed_window/mesoscopic_supercurrent_shells.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f39f4413441725cbc7828702b117db46aad57ef9/n1/research/october_ym_majorana_20261124/wilson/signed_window/mesoscopic_supercurrent_shells.md), sections The theorem and its stated scale, source and mass hypotheses. (open pull request #53; proof note) — Explicit signed two-insertion shell residues in the microscopic mass window.
 
 ### E13
 
@@ -4267,7 +4304,7 @@ Remaining condition: The existing collar factor is small relative to an uncontro
 
 **Dependencies:** [E12](#e12), [E14](#e14), [E15](#e15)
 
-**Current gap or scope boundary:** A four-fermion source bound or an ordinary classical closure calculation is not a renormalized current-current operator identity.
+**Current gap or scope boundary:** Two ordered Wilson shells have a nonzero anticommutator at separated shrinking scales. Renormalized current products and overlapping contacts on the interacting physical hierarchy remain open.
 
 **Next concrete action:** Construct the two-supercurrent source functional in the common scheme and classify/test its collision distributions before taking spatial charge limits.
 
@@ -4275,9 +4312,22 @@ Remaining condition: The existing collar factor is small relative to an uncontro
 
 **Scope restriction:** A four-fermion source bound or an ordinary classical closure calculation is not a renormalized current-current operator identity.
 
+**Native original assessment.** A four-fermion source bound or an ordinary classical closure calculation is not a renormalized current-current operator identity.
+
+Remaining condition: A four-fermion source bound or an ordinary classical closure calculation is not a renormalized current-current operator identity.
+
+**Native four-corner assessment.** A four-fermion source bound or an ordinary classical closure calculation is not a renormalized current-current operator identity.
+
+Remaining condition: A four-fermion source bound or an ordinary classical closure calculation is not a renormalized current-current operator identity.
+
+**Wilson–Majorana assessment.** A four-fermion source bound or an ordinary classical closure calculation is not a renormalized current-current operator identity.
+
+Remaining condition: A four-fermion source bound or an ordinary classical closure calculation is not a renormalized current-current operator identity.
+
 **Supporting or partial evidence:**
 
 - [n1/supercurrent_contact_subtraction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_contact_subtraction.md), sections full note (assessed main; proof note) — Only one current pairing is controlled; no complete overlapping multi-current hierarchy is proved.
+- [n1/research/october_ym_majorana_20261124/wilson/signed_window/nested_supercurrent_translation.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f39f4413441725cbc7828702b117db46aad57ef9/n1/research/october_ym_majorana_20261124/wilson/signed_window/nested_supercurrent_translation.md), sections The theorem and its stated scale, source and mass hypotheses. (open pull request #53; proof note) — Original nested signed currents, their ordering, and their Majorana and curvature contacts.
 
 ### E14
 
@@ -4299,7 +4349,7 @@ Remaining condition: The existing collar factor is small relative to an uncontro
 
 **Additional hypotheses to track:** Continuum translations and their generators from gate D.
 
-**Current gap or scope boundary:** Kinematic translation generators and their local stress-tensor identification are distinct theorems.
+**Current gap or scope boundary:** The original Wilson shell fixes the symmetric stress projection and its full shear covariance on a shrinking-length tangent limit. The stress Ward identity at positive physical distance remains open on the Majorana route.
 
 **Next concrete action:** Define a local stress-tensor insertion through a controlled deformation or translation identity and match its continuum normalization to the physical generators.
 
@@ -4307,10 +4357,24 @@ Remaining condition: The existing collar factor is small relative to an uncontro
 
 **Scope restriction:** Kinematic translation generators and their local stress-tensor identification are distinct theorems.
 
+**Native original assessment.** Kinematic translation generators and their local stress-tensor identification are distinct theorems.
+
+Remaining condition: Kinematic translation generators and their local stress-tensor identification are distinct theorems.
+
+**Native four-corner assessment.** Kinematic translation generators and their local stress-tensor identification are distinct theorems.
+
+Remaining condition: Kinematic translation generators and their local stress-tensor identification are distinct theorems.
+
+**Wilson–Majorana assessment.** Kinematic translation generators and their local stress-tensor identification are distinct theorems.
+
+Remaining condition: Kinematic translation generators and their local stress-tensor identification are distinct theorems.
+
 **Supporting or partial evidence:**
 
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections 6-7 (open pull request #7; proof note) — A Wilson finite-volume Hamiltonian exists, but a renormalized local stress tensor is not constructed.
 - [n1/research/october_ym_majorana_20261124/october/TranslationShells.lean](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c4e187a79eae2819c9c3ee2857993de216b94b76/n1/research/october_ym_majorana_20261124/october/TranslationShells.lean), sections Full result including the source normalizations and scale hypotheses. (open pull request #53; formal certificate) — Pure Yang–Mills comparison only. Kernel-checked double stress insertion, nonvacuous nested windows and commutation on separated phase correlations. No Majorana stress normalization is inferred.
+- [n1/research/october_ym_majorana_20261124/wilson/signed_window/mesoscopic_stress_multiplet.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f39f4413441725cbc7828702b117db46aad57ef9/n1/research/october_ym_majorana_20261124/wilson/signed_window/mesoscopic_stress_multiplet.md), sections The theorem and its stated scale, source and mass hypotheses. (open pull request #53; proof note) — Spin-two field from variation of the original split current, including the Majorana coefficient.
+- [n1/research/october_ym_majorana_20261124/october/EuclideanShellAlgebra.lean](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f39f4413441725cbc7828702b117db46aad57ef9/n1/research/october_ym_majorana_20261124/october/EuclideanShellAlgebra.lean), sections The theorem and its stated scale, source and mass hypotheses. (open pull request #53; formal certificate) — Rotation–translation bracket and differentiated-field angular stress shell on the pure October quotient.
 
 ### E15
 
@@ -4575,13 +4639,28 @@ Construct all supercharge operators on common domains and prove the exact physic
 
 **Dependencies:** [F05](#f05), [F06](#f06), [F07](#f07), [E13](#e13), [E14](#e14)
 
-**Current gap or scope boundary:** The physical operator algebra, normalization and domain-limit exchanges remain open.
+**Current gap or scope boundary:** The symmetrized two-shell action translates the free Wilson tangent Wick algebra. A renormalized charge pair with a common domain and physical four-momentum on the interacting theory remains open.
 
 **Next concrete action:** Integrate the complete current-current contact identity with two cutoff functions and control every boundary and operator-limit term.
 
 **Difficulty:** central operator-algebra theorem.
 
-**Supporting evidence:** No closing proof is supplied by the assessed repository evidence.
+**Native original assessment.** The physical operator algebra, normalization and domain-limit exchanges remain open.
+
+Remaining condition: The physical operator algebra, normalization and domain-limit exchanges remain open.
+
+**Native four-corner assessment.** The physical operator algebra, normalization and domain-limit exchanges remain open.
+
+Remaining condition: The physical operator algebra, normalization and domain-limit exchanges remain open.
+
+**Wilson–Majorana assessment.** The physical operator algebra, normalization and domain-limit exchanges remain open.
+
+Remaining condition: The physical operator algebra, normalization and domain-limit exchanges remain open.
+
+**Supporting or partial evidence:**
+
+- [n1/research/october_ym_majorana_20261124/wilson/signed_window/nested_supercurrent_translation.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f39f4413441725cbc7828702b117db46aad57ef9/n1/research/october_ym_majorana_20261124/wilson/signed_window/nested_supercurrent_translation.md), sections The theorem and its stated scale, source and mass hypotheses. (open pull request #53; proof note) — The two original supercurrents in the signed thermal hierarchy at mesoscopic separation.
+- [n1/research/october_ym_majorana_20261124/wilson/signed_window/verify_nested_supercurrent.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f39f4413441725cbc7828702b117db46aad57ef9/n1/research/october_ym_majorana_20261124/wilson/signed_window/verify_nested_supercurrent.py), sections The theorem and its stated scale, source and mass hypotheses. (open pull request #53; finite certificate) — Exact Clifford and on-shell gluino calculation for all symmetric spin pairs.
 
 ### F09
 

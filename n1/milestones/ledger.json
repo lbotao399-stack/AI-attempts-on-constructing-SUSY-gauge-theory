@@ -291,6 +291,17 @@
         "native_corners": 0,
         "wilson_majorana": 0
       }
+    },
+    {
+      "commit": "f39f4413441725cbc7828702b117db46aad57ef9",
+      "previous_assessment": "682c75c5d7e976a727bc42ebffc8b985833ec189",
+      "previous_assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b",
+      "summary": "The original signed Wilson supercurrent realizes the tangent shell algebra and fixes its stress coefficient. Critical-mass normalization, finite native physical sources and the pure October angular shell provide additional partial evidence. The physical-scale criteria remain open.",
+      "route_point_deltas": {
+        "native_original": 0,
+        "native_corners": 0,
+        "wilson_majorana": 0
+      }
     }
   ],
   "evidence_branches": [
@@ -429,6 +440,12 @@
     {
       "pull_request": 53,
       "commit": "c4e187a79eae2819c9c3ee2857993de216b94b76",
+      "state_at_assessment": "open",
+      "branch": "work/27-october-ym-majorana"
+    },
+    {
+      "pull_request": 53,
+      "commit": "f39f4413441725cbc7828702b117db46aad57ef9",
       "state_at_assessment": "open",
       "branch": "work/27-october-ym-majorana"
     }
@@ -6982,6 +6999,176 @@
       "pull_request": 53,
       "kind": "formal_certificate",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c4e187a79eae2819c9c3ee2857993de216b94b76/n1/research/october_ym_majorana_20261124/october/TranslationShells.lean"
+    },
+    {
+      "id": "f39f4413441725cbc7828702b117db46aad57ef9:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_ward_gram_lower.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_ward_gram_lower.md",
+      "commit": "f39f4413441725cbc7828702b117db46aad57ef9",
+      "blob_sha": "d6c2fc3f3d69773578bc38e27d238ee0e64a51e9",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f39f4413441725cbc7828702b117db46aad57ef9/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_ward_gram_lower.md"
+    },
+    {
+      "id": "f39f4413441725cbc7828702b117db46aad57ef9:n1/research/october_ym_majorana_20261124/wilson/signed_window/thermal_antipode_ward_rank.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/thermal_antipode_ward_rank.md",
+      "commit": "f39f4413441725cbc7828702b117db46aad57ef9",
+      "blob_sha": "2bd47a01fb57b5ef586503f810f26d6973b743c5",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f39f4413441725cbc7828702b117db46aad57ef9/n1/research/october_ym_majorana_20261124/wilson/signed_window/thermal_antipode_ward_rank.md"
+    },
+    {
+      "id": "f39f4413441725cbc7828702b117db46aad57ef9:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_anchored_normalization.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_anchored_normalization.md",
+      "commit": "f39f4413441725cbc7828702b117db46aad57ef9",
+      "blob_sha": "3a94f9986c3f5e8003512ba86f95ce37564d8ed6",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f39f4413441725cbc7828702b117db46aad57ef9/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_anchored_normalization.md"
+    },
+    {
+      "id": "f39f4413441725cbc7828702b117db46aad57ef9:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_anchored_normalization_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_anchored_normalization_review.md",
+      "commit": "f39f4413441725cbc7828702b117db46aad57ef9",
+      "blob_sha": "cc866f27f84b4f85a12599195787985977454d18",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f39f4413441725cbc7828702b117db46aad57ef9/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_anchored_normalization_review.md"
+    },
+    {
+      "id": "f39f4413441725cbc7828702b117db46aad57ef9:n1/research/october_ym_majorana_20261124/native/infrared/raw_quartet_mass_comparison_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/raw_quartet_mass_comparison_review.md",
+      "commit": "f39f4413441725cbc7828702b117db46aad57ef9",
+      "blob_sha": "ef79d1fe73f26ee2a1203168a190f4b84127df4d",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f39f4413441725cbc7828702b117db46aad57ef9/n1/research/october_ym_majorana_20261124/native/infrared/raw_quartet_mass_comparison_review.md"
+    },
+    {
+      "id": "f39f4413441725cbc7828702b117db46aad57ef9:n1/research/october_ym_majorana_20261124/native/infrared/shallow_physical_chiral_source.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/shallow_physical_chiral_source.md",
+      "commit": "f39f4413441725cbc7828702b117db46aad57ef9",
+      "blob_sha": "0405e79754f158ffe0335dfb5e296a97a0e5537d",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f39f4413441725cbc7828702b117db46aad57ef9/n1/research/october_ym_majorana_20261124/native/infrared/shallow_physical_chiral_source.md"
+    },
+    {
+      "id": "f39f4413441725cbc7828702b117db46aad57ef9:n1/research/october_ym_majorana_20261124/native/infrared/one_sided_physical_source.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/one_sided_physical_source.md",
+      "commit": "f39f4413441725cbc7828702b117db46aad57ef9",
+      "blob_sha": "f05a5ecf0489eacba17e80a492b6137c9dba1ba2",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f39f4413441725cbc7828702b117db46aad57ef9/n1/research/october_ym_majorana_20261124/native/infrared/one_sided_physical_source.md"
+    },
+    {
+      "id": "f39f4413441725cbc7828702b117db46aad57ef9:n1/research/october_ym_majorana_20261124/native/infrared/fixed_physical_chiral_activation_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/fixed_physical_chiral_activation_review.md",
+      "commit": "f39f4413441725cbc7828702b117db46aad57ef9",
+      "blob_sha": "2e89d629c8b91c5f43f389db7034f56019868aeb",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f39f4413441725cbc7828702b117db46aad57ef9/n1/research/october_ym_majorana_20261124/native/infrared/fixed_physical_chiral_activation_review.md"
+    },
+    {
+      "id": "f39f4413441725cbc7828702b117db46aad57ef9:n1/research/october_ym_majorana_20261124/native/infrared/logarithmic_physical_charge_profile_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/logarithmic_physical_charge_profile_review.md",
+      "commit": "f39f4413441725cbc7828702b117db46aad57ef9",
+      "blob_sha": "3ac4cbeb5be95b987ba951d1acbe253359a50c4a",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f39f4413441725cbc7828702b117db46aad57ef9/n1/research/october_ym_majorana_20261124/native/infrared/logarithmic_physical_charge_profile_review.md"
+    },
+    {
+      "id": "f39f4413441725cbc7828702b117db46aad57ef9:n1/research/october_ym_majorana_20261124/wilson/signed_window/arbitrary_physical_time_cuts_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/arbitrary_physical_time_cuts_review.md",
+      "commit": "f39f4413441725cbc7828702b117db46aad57ef9",
+      "blob_sha": "bf8413e31f734de02b99919ffeebd775341d282a",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f39f4413441725cbc7828702b117db46aad57ef9/n1/research/october_ym_majorana_20261124/wilson/signed_window/arbitrary_physical_time_cuts_review.md"
+    },
+    {
+      "id": "f39f4413441725cbc7828702b117db46aad57ef9:n1/research/october_ym_majorana_20261124/wilson/signed_window/full_clover_ward_force_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/full_clover_ward_force_review.md",
+      "commit": "f39f4413441725cbc7828702b117db46aad57ef9",
+      "blob_sha": "e98b412a558ab2f65d913934b5659164f5b608ae",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f39f4413441725cbc7828702b117db46aad57ef9/n1/research/october_ym_majorana_20261124/wilson/signed_window/full_clover_ward_force_review.md"
+    },
+    {
+      "id": "f39f4413441725cbc7828702b117db46aad57ef9:n1/research/october_ym_majorana_20261124/wilson/signed_window/mesoscopic_supercurrent_shells_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/mesoscopic_supercurrent_shells_review.md",
+      "commit": "f39f4413441725cbc7828702b117db46aad57ef9",
+      "blob_sha": "c788b9ed3e3b7965cff93ccb0363fc541bdcf762",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f39f4413441725cbc7828702b117db46aad57ef9/n1/research/october_ym_majorana_20261124/wilson/signed_window/mesoscopic_supercurrent_shells_review.md"
+    },
+    {
+      "id": "f39f4413441725cbc7828702b117db46aad57ef9:n1/research/october_ym_majorana_20261124/wilson/signed_window/mesoscopic_supercurrent_shells.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/mesoscopic_supercurrent_shells.md",
+      "commit": "f39f4413441725cbc7828702b117db46aad57ef9",
+      "blob_sha": "c070b0bc15d15ee9431a00cbb5f6d45e180b8037",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f39f4413441725cbc7828702b117db46aad57ef9/n1/research/october_ym_majorana_20261124/wilson/signed_window/mesoscopic_supercurrent_shells.md"
+    },
+    {
+      "id": "f39f4413441725cbc7828702b117db46aad57ef9:n1/research/october_ym_majorana_20261124/wilson/signed_window/nested_supercurrent_translation.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/nested_supercurrent_translation.md",
+      "commit": "f39f4413441725cbc7828702b117db46aad57ef9",
+      "blob_sha": "0cf9b4fa24b381a0d79194079d351df865a8bcb8",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f39f4413441725cbc7828702b117db46aad57ef9/n1/research/october_ym_majorana_20261124/wilson/signed_window/nested_supercurrent_translation.md"
+    },
+    {
+      "id": "f39f4413441725cbc7828702b117db46aad57ef9:n1/research/october_ym_majorana_20261124/wilson/signed_window/mesoscopic_stress_multiplet.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/mesoscopic_stress_multiplet.md",
+      "commit": "f39f4413441725cbc7828702b117db46aad57ef9",
+      "blob_sha": "9530993c9267b71d3b58b770041433edf321a198",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f39f4413441725cbc7828702b117db46aad57ef9/n1/research/october_ym_majorana_20261124/wilson/signed_window/mesoscopic_stress_multiplet.md"
+    },
+    {
+      "id": "f39f4413441725cbc7828702b117db46aad57ef9:n1/research/october_ym_majorana_20261124/october/EuclideanShellAlgebra.lean",
+      "path": "n1/research/october_ym_majorana_20261124/october/EuclideanShellAlgebra.lean",
+      "commit": "f39f4413441725cbc7828702b117db46aad57ef9",
+      "blob_sha": "a30a29eb05ee72c9c43a2089c2ee16b065297bb7",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "formal_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f39f4413441725cbc7828702b117db46aad57ef9/n1/research/october_ym_majorana_20261124/october/EuclideanShellAlgebra.lean"
+    },
+    {
+      "id": "f39f4413441725cbc7828702b117db46aad57ef9:n1/research/october_ym_majorana_20261124/wilson/signed_window/verify_nested_supercurrent.py",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/verify_nested_supercurrent.py",
+      "commit": "f39f4413441725cbc7828702b117db46aad57ef9",
+      "blob_sha": "69fee7f25827532b7a350105ed802d3761e89e9a",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f39f4413441725cbc7828702b117db46aad57ef9/n1/research/october_ym_majorana_20261124/wilson/signed_window/verify_nested_supercurrent.py"
     }
   ],
   "milestones": [
@@ -9123,6 +9310,16 @@
           "source": "c4e187a79eae2819c9c3ee2857993de216b94b76:n1/research/october_ym_majorana_20261124/wilson/signed_window/reflected_physical_ward_gram_review.md",
           "sections": "Full result including the source normalizations and scale hypotheses.",
           "scope": "Independent spectral, spin and scale audit of both Ward results."
+        },
+        {
+          "source": "f39f4413441725cbc7828702b117db46aad57ef9:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_ward_gram_lower.md",
+          "sections": "The theorem and its stated scale, source and mass hypotheses.",
+          "scope": "Real mass selection at true physical gaps."
+        },
+        {
+          "source": "f39f4413441725cbc7828702b117db46aad57ef9:n1/research/october_ym_majorana_20261124/wilson/signed_window/thermal_antipode_ward_rank.md",
+          "sections": "The theorem and its stated scale, source and mass hypotheses.",
+          "scope": "Exact reflection and real-analytic exceptional sets for the original projected estimator."
         }
       ],
       "dependencies": [
@@ -9131,7 +9328,7 @@
         "A09"
       ],
       "input_notes": [],
-      "current_gap": "Reflected original Wilson mass and mixing probes are linearly independent at fixed physical time in the proved signed interval. The fitted unprojected mass is positive on a shrinking physical separation, with leading coefficient 72 at inverse fourth power of the fine separation. Its sign on both sides of a critical zero at fixed physical scale remains open.",
+      "current_gap": "A reflected Wilson Gram has two-sided logarithmic bounds at all physical gaps for masses arbitrarily close to each critical-size target. The spatially summed single-spectator fit is singular exactly at the thermal antipode and generically defined at eligible off-antipodal times. Its signed physical Ward zero remains open.",
       "next_action": "Bound the sign of the unprojected Ward mass on opposite sides of a zero at the same fixed physical separation and control physically rescaled source insertions there.",
       "scope_note": "",
       "difficulty": "major nonperturbative theorem"
@@ -13617,6 +13814,36 @@
           "source": "c4e187a79eae2819c9c3ee2857993de216b94b76:n1/research/october_ym_majorana_20261124/native/extraction/massless_susceptibility_tube_review.md",
           "sections": "Full result including the source normalizations and scale hypotheses.",
           "scope": "Conditional sparse-holonomy comparison isolating the low-energy susceptibility."
+        },
+        {
+          "source": "f39f4413441725cbc7828702b117db46aad57ef9:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_anchored_normalization.md",
+          "sections": "The theorem and its stated scale, source and mass hypotheses.",
+          "scope": "At the prescribed real sea mass, includes all subextensive orders of cofactor comass."
+        },
+        {
+          "source": "f39f4413441725cbc7828702b117db46aad57ef9:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_anchored_normalization_review.md",
+          "sections": "The theorem and its stated scale, source and mass hypotheses.",
+          "scope": "Independent trace, denominator and real-mass exceptional-set check."
+        },
+        {
+          "source": "f39f4413441725cbc7828702b117db46aad57ef9:n1/research/october_ym_majorana_20261124/native/infrared/raw_quartet_mass_comparison_review.md",
+          "sections": "The theorem and its stated scale, source and mass hypotheses.",
+          "scope": "Finite raw smooth rows and four chiralities at logarithmic coupling."
+        },
+        {
+          "source": "f39f4413441725cbc7828702b117db46aad57ef9:n1/research/october_ym_majorana_20261124/native/infrared/shallow_physical_chiral_source.md",
+          "sections": "The theorem and its stated scale, source and mass hypotheses.",
+          "scope": "A separated finite quartet has positive charge-one weight after the actual terminal projection."
+        },
+        {
+          "source": "f39f4413441725cbc7828702b117db46aad57ef9:n1/research/october_ym_majorana_20261124/native/infrared/one_sided_physical_source.md",
+          "sections": "The theorem and its stated scale, source and mass hypotheses.",
+          "scope": "One unfiltered quaternionic line and filtered remaining physical rows."
+        },
+        {
+          "source": "f39f4413441725cbc7828702b117db46aad57ef9:n1/research/october_ym_majorana_20261124/native/infrared/fixed_physical_chiral_activation_review.md",
+          "sections": "The theorem and its stated scale, source and mass hypotheses.",
+          "scope": "Exact activation for fixed physical chiral rows under the cold scaling hypothesis."
         }
       ],
       "dependencies": [
@@ -13624,7 +13851,7 @@
         "C10"
       ],
       "input_notes": [],
-      "current_gap": "A fixed native fine-cell source detects charge one against the true vacuum at the instanton lower exponent. Its localized large-charge tail has a separate exponent from the complete uniform cell probe. The signed Wilson near-zero estimate and fixed physical source ratio at the critical scale are still open.",
+      "current_gap": "At every prescribed critical-size Wilson mass the log absolute-to-signed normalization is bounded by a constant times the volume times the inverse stiffness to the power 3/2, up to squared logarithms. Fixed native physical quartets capture the separated mass susceptibilities up to any prescribed superpolynomial loss. The full physical source upper bound in the massless gauge ensemble remains open.",
       "next_action": "Establish a signed cancellation or an absolute source-weighted bound on the first singular pairs at the interacting physical mass.",
       "scope_note": "",
       "difficulty": "major nonperturbative analytic bottleneck"
@@ -13768,6 +13995,11 @@
           "source": "c4e187a79eae2819c9c3ee2857993de216b94b76:n1/research/october_ym_majorana_20261124/native/infrared/smooth_terminal_massless_vacuum_review.md",
           "sections": "Full result including the source normalizations and scale hypotheses.",
           "scope": "A sufficient fixed depth for bounded intrinsic terminal plaquette curvature."
+        },
+        {
+          "source": "f39f4413441725cbc7828702b117db46aad57ef9:n1/research/october_ym_majorana_20261124/native/infrared/logarithmic_physical_charge_profile_review.md",
+          "sections": "The theorem and its stated scale, source and mass hypotheses.",
+          "scope": "Conditional physical energy and topological density profiles at growing charge for the full lifted source."
         }
       ],
       "dependencies": [
@@ -14195,6 +14427,11 @@
           "source": "c4e187a79eae2819c9c3ee2857993de216b94b76:n1/research/october_ym_majorana_20261124/wilson/signed_window/temporal_gauge_force_contact.md",
           "sections": "Full result including the source normalizations and scale hypotheses.",
           "scope": "Order-one matter contribution to the unprojected Wilson force contact."
+        },
+        {
+          "source": "f39f4413441725cbc7828702b117db46aad57ef9:n1/research/october_ym_majorana_20261124/wilson/signed_window/arbitrary_physical_time_cuts_review.md",
+          "sections": "The theorem and its stated scale, source and mass hypotheses.",
+          "scope": "Signed bounds for arbitrary joint spatial gauge readouts on finitely many time slices."
         }
       ],
       "dependencies": [
@@ -16153,6 +16390,11 @@
           "source": "c4e187a79eae2819c9c3ee2857993de216b94b76:n1/research/october_ym_majorana_20261124/wilson/signed_window/reflected_physical_ward_gram_review.md",
           "sections": "Full result including the source normalizations and scale hypotheses.",
           "scope": "Three full local Wilson current channels have a controlled reflected Gram on the stated window and scales."
+        },
+        {
+          "source": "f39f4413441725cbc7828702b117db46aad57ef9:n1/research/october_ym_majorana_20261124/wilson/signed_window/full_clover_ward_force_review.md",
+          "sections": "The theorem and its stated scale, source and mass hypotheses.",
+          "scope": "Actual Wilson gauge force, clover differences and three-gluino spectral weight."
         }
       ],
       "dependencies": [
@@ -16458,6 +16700,11 @@
           "source": "a0807675f124c27be485c4fbb7f84976ba4956c5:n1/weak_coupling_measure.md",
           "sections": "1–4",
           "scope": "Original native measure, fixed lattice size: exact small-coupling partition asymptotics and cancellation of the leading signed Ward term. No uniform physical-spacing limit is established."
+        },
+        {
+          "source": "f39f4413441725cbc7828702b117db46aad57ef9:n1/research/october_ym_majorana_20261124/wilson/signed_window/mesoscopic_supercurrent_shells_review.md",
+          "sections": "The theorem and its stated scale, source and mass hypotheses.",
+          "scope": "Separated single-shell identity for all fixed Wick polynomials of the free tangent hierarchy."
         }
       ],
       "dependencies": [
@@ -16467,7 +16714,7 @@
         "E15"
       ],
       "input_notes": [],
-      "current_gap": "The algebraic square on bosonic Fourier probes does not imply the single-variation identity on fermionic observables.",
+      "current_gap": "Original Wilson supercurrent shells act on separated gauge-invariant Wick words in the shrinking-length tangent limit. The interacting Ward identity at finite physical separations is open.",
       "next_action": "Prove the current defect tends to zero for a dense physical insertion algebra with a norm bound extending the result to its declared completion.",
       "scope_note": "The algebraic square on bosonic Fourier probes does not imply the single-variation identity on fermionic observables.",
       "difficulty": "major"
@@ -16521,6 +16768,11 @@
           "source": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a:n1/research/stage25_20261124/source_transfer_theorem.md",
           "sections": "",
           "scope": "Exact coincident coherent-source ordering supplies regulator algebra, not the renormalized supercurrent contact theorem."
+        },
+        {
+          "source": "f39f4413441725cbc7828702b117db46aad57ef9:n1/research/october_ym_majorana_20261124/wilson/signed_window/mesoscopic_supercurrent_shells.md",
+          "sections": "The theorem and its stated scale, source and mass hypotheses.",
+          "scope": "Explicit signed two-insertion shell residues in the microscopic mass window."
         }
       ],
       "dependencies": [
@@ -16529,7 +16781,7 @@
         "E11"
       ],
       "input_notes": [],
-      "current_gap": "The numerical contact coefficient for one vacuum pairing is not the normalization of every supersymmetry transformation.",
+      "current_gap": "The original split Wilson supercurrent has both nonzero opposite contacts and acts on the gauge-invariant tangent Wick algebra. The interacting transformation contacts at nonshrinking scales remain open.",
       "next_action": "Start with the gluino-curvature and gauge-invariant bilinear generators, then close their composite-product contact rules under the common local renormalization prescription.",
       "scope_note": "The numerical contact coefficient for one vacuum pairing is not the normalization of every supersymmetry transformation.",
       "difficulty": "central unresolved nonperturbative theorem"
@@ -16578,6 +16830,11 @@
           "source": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2:n1/supercurrent_contact_subtraction.md",
           "sections": "full note",
           "scope": "Only one current pairing is controlled; no complete overlapping multi-current hierarchy is proved."
+        },
+        {
+          "source": "f39f4413441725cbc7828702b117db46aad57ef9:n1/research/october_ym_majorana_20261124/wilson/signed_window/nested_supercurrent_translation.md",
+          "sections": "The theorem and its stated scale, source and mass hypotheses.",
+          "scope": "Original nested signed currents, their ordering, and their Majorana and curvature contacts."
         }
       ],
       "dependencies": [
@@ -16586,7 +16843,7 @@
         "E15"
       ],
       "input_notes": [],
-      "current_gap": "A four-fermion source bound or an ordinary classical closure calculation is not a renormalized current-current operator identity.",
+      "current_gap": "Two ordered Wilson shells have a nonzero anticommutator at separated shrinking scales. Renormalized current products and overlapping contacts on the interacting physical hierarchy remain open.",
       "next_action": "Construct the two-supercurrent source functional in the common scheme and classify/test its collision distributions before taking spatial charge limits.",
       "scope_note": "A four-fermion source bound or an ordinary classical closure calculation is not a renormalized current-current operator identity.",
       "difficulty": "central unresolved nonperturbative theorem"
@@ -16640,6 +16897,16 @@
           "source": "c4e187a79eae2819c9c3ee2857993de216b94b76:n1/research/october_ym_majorana_20261124/october/TranslationShells.lean",
           "sections": "Full result including the source normalizations and scale hypotheses.",
           "scope": "Pure Yang–Mills comparison only. Kernel-checked double stress insertion, nonvacuous nested windows and commutation on separated phase correlations. No Majorana stress normalization is inferred."
+        },
+        {
+          "source": "f39f4413441725cbc7828702b117db46aad57ef9:n1/research/october_ym_majorana_20261124/wilson/signed_window/mesoscopic_stress_multiplet.md",
+          "sections": "The theorem and its stated scale, source and mass hypotheses.",
+          "scope": "Spin-two field from variation of the original split current, including the Majorana coefficient."
+        },
+        {
+          "source": "f39f4413441725cbc7828702b117db46aad57ef9:n1/research/october_ym_majorana_20261124/october/EuclideanShellAlgebra.lean",
+          "sections": "The theorem and its stated scale, source and mass hypotheses.",
+          "scope": "Rotation–translation bracket and differentiated-field angular stress shell on the pure October quotient."
         }
       ],
       "dependencies": [
@@ -16650,7 +16917,7 @@
       "input_notes": [
         "Continuum translations and their generators from gate D"
       ],
-      "current_gap": "Kinematic translation generators and their local stress-tensor identification are distinct theorems.",
+      "current_gap": "The original Wilson shell fixes the symmetric stress projection and its full shear covariance on a shrinking-length tangent limit. The stress Ward identity at positive physical distance remains open on the Majorana route.",
       "next_action": "Define a local stress-tensor insertion through a controlled deformation or translation identity and match its continuum normalization to the physical generators.",
       "scope_note": "Kinematic translation generators and their local stress-tensor identification are distinct theorems.",
       "difficulty": "major"
@@ -17165,7 +17432,18 @@
           "next_action": "Integrate the complete current-current contact identity with two cutoff functions and control every boundary and operator-limit term."
         }
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "source": "f39f4413441725cbc7828702b117db46aad57ef9:n1/research/october_ym_majorana_20261124/wilson/signed_window/nested_supercurrent_translation.md",
+          "sections": "The theorem and its stated scale, source and mass hypotheses.",
+          "scope": "The two original supercurrents in the signed thermal hierarchy at mesoscopic separation."
+        },
+        {
+          "source": "f39f4413441725cbc7828702b117db46aad57ef9:n1/research/october_ym_majorana_20261124/wilson/signed_window/verify_nested_supercurrent.py",
+          "sections": "The theorem and its stated scale, source and mass hypotheses.",
+          "scope": "Exact Clifford and on-shell gluino calculation for all symmetric spin pairs."
+        }
+      ],
       "dependencies": [
         "F05",
         "F06",
@@ -17174,7 +17452,7 @@
         "E14"
       ],
       "input_notes": [],
-      "current_gap": "The physical operator algebra, normalization and domain-limit exchanges remain open.",
+      "current_gap": "The symmetrized two-shell action translates the free Wilson tangent Wick algebra. A renormalized charge pair with a common domain and physical four-momentum on the interacting theory remains open.",
       "next_action": "Integrate the complete current-current contact identity with two cutoff functions and control every boundary and operator-limit term.",
       "scope_note": "",
       "difficulty": "central operator-algebra theorem"
