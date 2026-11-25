@@ -32,6 +32,25 @@ python3 compare_october_object_paths.py "$RELEASE_OBJECTS" "$REBUILT_OBJECTS" \
 
 `REBUILT_SOURCE_ROOT` is the absolute source directory recorded by Lean. The full command requires all 9,470 release modules. Supplying `--in-progress` permits a partial receipt with the exact missing count.
 
+### Joint kernel replay from source
+
+The kernel accepted 22 simultaneous proof replacements, covering 17 published theorems, two committee theorems and three stationary inputs to the joint existence theorem. It replayed 100,479 declarations against 14,432 distinct external library declarations and recorded zero aliases. All 31 reconstruction modules compiled in one fresh run using the 9,470 source-built submission objects and 43 freshly compiled committee objects. The receipt records the source and object hashes, the 19 public and committee theorem pairs, and the three stationary dependency paths. [Source replay receipt](october_source_joint_kernel_replay.json) · [Replaced declarations](OctoberJointStationaryReplay.lean) · [Kernel procedure](OctoberKernelReplacement.lean)
+
+Run the following from this directory with Elan and Python 3.10 or newer. The pinned committee checkout supplies the original submitted source, its external dependency pins and the review source. The final command prints the kernel verdict. [Pinned committee package](https://github.com/yang-mills-group/YM/tree/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028) · [Replay driver](replay_october_endpoints.py)
+
+```sh
+run=$(mktemp -d)
+git clone https://github.com/yang-mills-group/YM.git "$run/YM"
+git -C "$run/YM" checkout --detach b379615f559643d30b49fb2e05e1efb83d755fc8
+kit="$run/YM/submissions/openai-20261028"
+export LEAN_NUM_THREADS=1
+python3 "$kit/scripts/verify.py" build --run-dir "$run/build"
+python3 "$kit/scripts/verify.py" review --run-dir "$run/review"
+python3 replay_october_endpoints.py "$kit/submission" "$run/review/review-objects" \
+  "$run/replacements" --joint-stationary --through OctoberJointStationaryReplay
+cat "$run/replacements/OctoberJointStationaryReplay.log"
+```
+
 ### Original verification programs
 
 Five original programs passed against the independent build: `YM.lean`, `verification/CompactCheck.lean`, `verification/Inventory.lean`, `verification/Comparator.lean` and `verification/Usage.lean`. Inventory scanned 249,713 declarations, with zero direct uses of `sorryAx` and zero project axioms. The SU(2) comparator reproduced both endpoint axiom lists. [Program inputs, outputs and hashes](october_original_source_audit_replay.json)
