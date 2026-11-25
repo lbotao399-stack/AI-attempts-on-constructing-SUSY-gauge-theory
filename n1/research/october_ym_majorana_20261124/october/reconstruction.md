@@ -14,6 +14,8 @@ The [position and parity recovery](october_position_parity.md) matches four publ
 
 The [Gram estimates](sharp_gram_roots.md) recover the three advertised theorems on fitted bases and the lowest field degrees. The proof constructs the Gram measurement on one extracted Wilson table, then bounds the incoming unit coefficient and the outgoing field functionals through degree three. [Dependency and type checks](sharp_gram_roots_replay.json)
 
+The [common Wilson table](funded_sharp_gram.md) supports the public OPE, its position and parity board and every finite-order fitted Gram limit on one extraction. At each fixed period and for each word of fields, a single kernel satisfies all five position estimates at every derivative order. [Lean receipt](funded_sharp_gram_replay.json)
+
 The official Comparator accepted the submitted `YangMills.jointExistence` proof against its frozen public challenge. Both root modules were freshly built over the 9,470 authenticated lower objects. The pinned exporter supplied the two proof environments to the Comparator’s default Lean kernel. [Compiler and verifier receipt](submission_comparator_replay.json) · [Verifier output](submission_comparator_replay.txt)
 
 The [independent source build](source_object_comparison.md) also compares recompiled public objects with the authenticated release. For files that differ at the byte level it checks every kernel declaration, including theorem bodies, binder annotations and recursor rules.

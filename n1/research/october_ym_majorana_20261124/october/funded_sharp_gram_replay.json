@@ -1,0 +1,78 @@
+{
+  "upstream_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "lean": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "source_manifest_sha256": "7b4aefb2b7554495342c87ae9123e3e4137d02f0c03a08ed3eefe5988f4d9329",
+  "release_objects_manifest_sha256": "423f27512e6533da940e4e5893034bfd713a7fbeb086dd6b5f09547f23cf7ffc",
+  "note": "funded_sharp_gram.md",
+  "note_sha256": "e9811274d36462d9b5f910de8cf74b1db372f644e9ab0d38e5531c162c28ebe1",
+  "pinned_source_links_checked": 15,
+  "modules": {
+    "FundedMargins": {
+      "source_sha256": "70e4343fac4dc46d8df697cf9c9e1ed080e66c3661d441894ac59be49741ff42",
+      "exit": 0,
+      "log_sha256": "04b237e93f8a123137c8f729423287570d94a8566e56b2aba17d62115515df79",
+      "axioms": {
+        "OctoberRecovery.Sharp.all_margins": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Sharp.funded_margins": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "d2a939387f2025c5bebce3dd065776024213eebdfccbea74ec8ff1cfec92f075",
+      "warnings": 0,
+      "direct_import_objects_sha256": {
+        "YM.R2I.Campaign.Accepted": "186df8d398d0641374295e6fbc4c431aed655d94c440fd24b6de31edf703ecad",
+        "YM.UVExtension.Poppy.Fountain": "f9697d1b744732318a9f7bfb370125caf64914f80b438929707404028b7ff081"
+      }
+    },
+    "FundedSharpGram": {
+      "source_sha256": "0d5b1eff02bfbec60fd9513070019d66dc0c36475da43d050aed3a79aa506f28",
+      "exit": 0,
+      "log_sha256": "de8ac140a8f6f90023f7fba239d0c28f55d075df3e22a7d94db9add1f0ebf484",
+      "axioms": {
+        "OctoberRecovery.Sharp.funded_table": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Sharp.public_parity_gram": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "e842263ecfdea719699003499581d766e0ec396cb3340fe067ceb578a169511c",
+      "warnings": 0,
+      "direct_import_objects_sha256": {
+        "SharpGramRoots": "c125de418458bc1f7bf01c22e45f00fedef5c6ff5c43a209273735f82097efad",
+        "FundedMargins": "d2a939387f2025c5bebce3dd065776024213eebdfccbea74ec8ff1cfec92f075",
+        "OctoberConstruction": "08c02353153d80480363610dd6b50c32e0b333018645a115bfcc433a7f745356",
+        "OctoberFinal": "858a3d97f6402216ff251fac073d5bf7f8e279fa078d28ee84725f042a601d58",
+        "OctoberPositionParity": "21fe75369baf632f3c7d854f1a60a89e8d4788f26e54e72818474b07e97ffbc4"
+      }
+    },
+    "FundedSharpGramAudit": {
+      "source_sha256": "aacdddc87b9a11a817397a90657a98d5e85135556109996ea06ea6fc43756997",
+      "exit": 0,
+      "log_sha256": "6f71d660819f520cfd2f4f81700a7526f995cfec15ad38d768ae1263a25b7cd8",
+      "axioms": {},
+      "object_sha256": "fb1b00a7c42b035fb5a7f88ffc465660b4e58077c4536c37d2db6eb66b315c50",
+      "warnings": 0,
+      "verified_checks": [
+        "OctoberRecovery.Sharp.funded_table: 5 direct suppliers, axioms [propext, Classical.choice, Quot.sound]",
+        "OctoberRecovery.Sharp.public_parity_gram: 7 direct suppliers, axioms [propext, Classical.choice, Quot.sound]",
+        "Common-table proof bypasses all 7 separately selected endpoints or assemblers"
+      ],
+      "direct_import_objects_sha256": {
+        "FundedSharpGram": "e842263ecfdea719699003499581d766e0ec396cb3340fe067ceb578a169511c",
+        "SharpGramRootsAudit": "d4221277ddf04b4c387a96badb6cef3b54ea6b492d327a950908695ae40a2c0c"
+      }
+    }
+  },
+  "status": "passed"
+}
