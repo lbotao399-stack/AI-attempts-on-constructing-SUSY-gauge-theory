@@ -5,7 +5,7 @@ $$
   Q(F,G)=\langle(\Theta F)G\rangle,\qquad
   JF=\tau_{\ell/2}\Theta F .
 $$
-Both $JF$ and $JG$ again lie on the positive half of the circle if the original supports are in its open interior. For either site or link reflection the map $J$ is antilinear and involutive. On every such regulated torus,
+Both $JF$ and $JG$ again lie on the positive half of the circle if the original supports are in its open interior. For either site or link reflection the map $J$ is antilinear and involutive. In this displayed order the bare substitution $\Theta\lambda=(\bar\lambda\gamma_0)^T$ defines the raw form. For the positive fermionic transfer normalization with the reflected word first, multiply this raw form by $(-1)^p$ at homogeneous parity $p$ (equivalently use the opposite Grassmann block order at a diagonal). The elementary identical-orientation [free transfer calibration](periodic_odd_thermodynamic_coefficient.md) gives this sign. Equation (1) holds for either normalization because both sides acquire the same parity factor. On every such regulated torus,
 $$
                        Q(JF,JG)=(-1)^p Q(G,F).                        \tag{1}
 $$
