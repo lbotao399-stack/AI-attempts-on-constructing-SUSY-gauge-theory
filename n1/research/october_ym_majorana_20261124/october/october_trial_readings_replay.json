@@ -1,0 +1,22 @@
+{
+  "source": "OctoberTrialReadings.lean",
+  "source_sha256": "84b4bf7a48c918b161233841268a5a998d9351695208e24b8f6e18cf66a9f747",
+  "object_sha256": "89c4fa8a4b6828d27b6f912a735d9967953b4e824141ace77e4fc238cafa18b9",
+  "log_sha256": "7e7e2bf0da041c97edf9629df5180ff731ad7a84eac76d389d29d97b41221dc0",
+  "axioms": {
+    "OctoberRecovery.Sharp.winter_trial_readings": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "exit": 0,
+  "warnings": 0,
+  "toolchain": "leanprover/lean4:v4.32.0",
+  "upstream_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "direct_import_objects_sha256": {
+    "OctoberReadingMetric": "b9d9309be97f2ce03c6c61a28d11654e7837ea605478cd517bc89ead422b05f6",
+    "YM.FullVolume.Glide.Vac": "911a93e1f130ad46ac562ca83a62bf62beed0ccd8fffacf4b22f44269842da17",
+    "YM.UVExtension.Limits": "8ff6a0a91cb9dd1267f5c24d1d6b4e785f7ffa79f203f918d4bfdc49c40dc18b"
+  }
+}
