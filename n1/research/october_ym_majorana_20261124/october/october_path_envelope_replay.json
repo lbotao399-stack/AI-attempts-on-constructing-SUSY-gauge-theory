@@ -1,0 +1,33 @@
+{
+  "source": "OctoberPathEnvelope.lean",
+  "source_sha256": "d53c71884c3f466281fb7f8944f20c879749ab5246355b55a19a89a81649d1b4",
+  "object_sha256": "c6d816c2fcddfda22c2ce28491c2f07b0c6c6a1ffa8720871c96fd4cea0055a9",
+  "log_sha256": "2e5b7bdfd7794a08de6bf5117f4ca1d0beacf5530626ee6b67b05886a5439b1a",
+  "axioms": {
+    "OctoberRecovery.Sharp.rios_envelope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.Sharp.cadre_reward_ends": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "exit": 0,
+  "warnings": 0,
+  "toolchain": "leanprover/lean4:v4.32.0",
+  "upstream_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "direct_import_objects_sha256": {
+    "YM.FullVolume.Artes.Vogue": "31759e2c0be4c6b58f56f52cd33ba96811d577567a0d5398c57ff6647a146fd3",
+    "YM.UVExtension.Reward.Lights": "f29f0651931e45818d40e46a789f26a4a08ed47a289449ca845cdef69cb57059",
+    "YM.Push.PRICE_COMPILER.PathBudget": "eb1875c8e9ee689a3ac14b24d9ab13d1e48eb3f5976991f76d635a9b943921a9"
+  },
+  "resource_observations": {
+    "rss_limit_mib": 4096,
+    "peak_rss_mib": 2843.84,
+    "initial_swap_mib": 12782.44,
+    "peak_swap_mib": 12782.44
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "source": "OctoberFloralCompanion.lean",
+  "source_sha256": "9688cca235c3a8c895ec08ac53b2073a39aa05a48b967f75aee740b87b8fbd38",
+  "object_sha256": "5b01b35ba108b6544355a1a25e26183e8edfe38c0d50679368cfbe4da9ca6bbf",
+  "log_sha256": "ed396b5620e29c661aae4186e73afaf3d2303febd27d6361def97a5903c0e62f",
+  "axioms": {
+    "OctoberRecovery.Sharp.calibrated_companion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "exit": 0,
+  "warnings": 0,
+  "toolchain": "leanprover/lean4:v4.32.0",
+  "upstream_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "direct_import_objects_sha256": {
+    "OctoberFiniteFloralComparison": "91f9dbdcd4730d37af791d39446830c13e179ef83542c1eb7262c5f6981e7bfe",
+    "OctoberPositiveReference": "71d92354447a2840151293c60be9392db8c49d8be4cd011b9335d7b596f0162f",
+    "YM.Spec.Closed": "592df037cd90796dd225e6d8ed6f49aba4a9e059134a575b97d3623aac19addb"
+  },
+  "resource_observations": {
+    "rss_limit_mib": 4096,
+    "peak_rss_mib": 4046.3,
+    "initial_swap_mib": 14325.56,
+    "peak_swap_mib": 14325.56
+  }
+}

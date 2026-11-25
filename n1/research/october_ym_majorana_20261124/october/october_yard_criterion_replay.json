@@ -1,0 +1,26 @@
+{
+  "source": "OctoberYardCriterion.lean",
+  "source_sha256": "ce5d0facd20b3753d2fdc49759c01d03add7458edf8672b309a0ecb4f3c45b88",
+  "object_sha256": "64959c742472b8429856662bbfde19758efe4ce565ba3ef889d12451a8d2c04a",
+  "log_sha256": "6749bb20606c1f8b32e30ff987dbae8aeba4d4992a623502cb30425eb1935f4f",
+  "axioms": {
+    "OctoberRecovery.Sharp.family_eq_yard_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "exit": 0,
+  "warnings": 0,
+  "toolchain": "leanprover/lean4:v4.32.0",
+  "upstream_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "direct_import_objects_sha256": {
+    "YM.UVExtension.Mast.Rig": "3d8465c4ba92554fbc86dbddce8729db468b57f837e20bf513d60fcd615c5624"
+  },
+  "resource_observations": {
+    "rss_limit_mib": 4096,
+    "peak_rss_mib": 3298.7,
+    "initial_swap_mib": 12184.5,
+    "peak_swap_mib": 12184.5
+  }
+}

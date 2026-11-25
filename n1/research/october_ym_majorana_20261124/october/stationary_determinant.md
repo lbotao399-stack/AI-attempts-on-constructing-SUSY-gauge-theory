@@ -88,6 +88,16 @@ $$
 
 The same bare Wilson vertices work simultaneously on every finite torus and for every positive regulator. In the full Hessian at the identity, external momenta whose sum is nonzero give zero. For an opposite pair, the Hessian is exactly the sum over all discrete internal momenta of one half the vector loop trace minus the ghost loop trace. Here the Hessian precedes both the Taylor factor and division by the lattice volume. [Finite momentum sum](OctoberFiniteLoopSum.lean)
 
+At finite side $n\ge 4$, let $F$ be the same periodic trace that gives the determinant through `Awards`. Suppose every joint external/internal momentum entry is holomorphic and bounded by $C$ on the published strip of width $\sigma>0$ (`Firm`). With $h=2\pi/n$ the error obeys
+
+$$
+\left|\operatorname{Re}\frac{\mathrm{transverseMode}(P,b,2)-2\,\mathrm{transverseMode}(P,b,1)+\mathrm{transverseMode}(P,b,0)}{h^2}
+-\mathrm{alphaPay}_b(\mathrm{profitable}(F))\right|
+\le\frac{96\pi C}{n\sigma^3}.
+$$
+
+The joint real third derivative has norm at most $64C/\sigma^3$. The external second difference contributes at most $32Ch/\sigma^3$ after the Taylor factor $1/2$. The half second derivative has internal Lipschitz constant at most $32C/\sigma^3$ in the four-coordinate sup norm. Averaging the shifted grid with normalized Haar measure gives the original zero mode. Each shift lies within $\pi/n$ of a grid point, giving the remaining $32\pi C/(n\sigma^3)$. Its real zero mode equals the published coefficient by the normalized angular-cube formula. [Finite-mesh theorem](OctoberFiniteMeshSlope.lean) · [Real strip derivatives](OctoberStripDerivatives.lean) · [Haar quadrature](OctoberMomentumQuadrature.lean) · [Coefficient normalization](OctoberTransverseQuadrature.lean)
+
 For a general top path, assume the unmasked action and the bare Wilson energy have equal Taylor derivatives through degree four at the identity in the published chart. Compose both with $(x,y)\mapsto\mathrm{input}(y)\mathrm{input}(x)$. Taking two derivatives in $y$ and setting $y=0$ gives equality through degree two in $x$ of every Hessian entry. The two regularizing matrices and the ghost operator are identical. The finite determinant is a polynomial in its entries. At $\mu>0$ the vector and ghost determinants at the identity are positive, so taking their logarithms preserves the two derivatives. Consequently every finite transverse mode agrees exactly with the bare Wilson measurement, for each torus and each mode number. [Finite Taylor proof](OctoberWilsonGerms.lean) · [Original top-path hypothesis][topjets]
 
 For any fixed clip with direct coefficient at most one, the explicit startup bed has unit metric and ellipticity bounds. Its chosen paths satisfy the published strip bound and lattice symmetries. At $L\to\infty$ the fixed-$L$ volume limits of the three-mode differences, divided by $\log L$, converge to $-G.\mathrm{slopeConstant}$. The same holds on every diagonal whose torus index eventually exceeds the threshold proved for that block. For the defining $SU(2)$ representation the value is $-11/(3\pi^2)$. [Volume limits](OctoberMeasuredSlope.lean) · [Bare Wilson and numerical SU(2) limits](OctoberBareWilsonSlope.lean)
@@ -108,10 +118,12 @@ The first limit measures the regularized determinant. The second uses the invers
 [detop]: https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Next/STATIONARY/Spectral/AuxReferences.lean#L43-L46
 [topjets]: https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/PCalc/Loop.lean#L93-L103
 
-The fresh Lean kernel replaced the published bubble coefficient, angular integral and stationary construction proofs together. It checked 2,830 project declarations over 3,947 external dependencies with zero duplicate aliases. The full stationary packet checked 20 modules and 39 printed axiom reports. [Replay receipt](stationary_replay.json)
+The fresh Lean kernel replaced the published bubble coefficient, angular integral and stationary construction proofs together. It checked 2,830 project declarations over 3,947 external dependencies with zero duplicate aliases. The full stationary packet checked 39 modules and 77 printed axiom reports. [Replay receipt](stationary_replay.json)
 
 [bubbles]: https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Next/STATIONARY/OneLoop/Bubbles.lean#L82-L141
 [angular]: https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Next/STATIONARY/OneLoop/MomentumIntegral.lean#L176-L306
 [horiz]: https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Next/STATIONARY/Level/Transition.lean#L17-L24
 [waves]: https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Next/STATIONARY/OneLoop/Bubbles.lean#L275-L292
 [fourier]: https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Next/STATIONARY/Loops/Fourier.lean#L453-L479
+
+The same regulator gives the determinant slope at every fixed or varying physical period. The finite-volume error is at most $D L^7/n$ and has an absolutely summable tail. [Derivation](physical_period_determinant.md) · [Scope review](funded_physical_scope_review.md)

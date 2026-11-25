@@ -1,0 +1,46 @@
+{
+  "source": "OctoberTransferPadding.lean",
+  "source_sha256": "6e1862033ce79202660fb0b877b814d90cfd278e6ad552c9436b9c5b00181993",
+  "object_sha256": "d7bd7f8e5c3eb95e799dc7d7ee6f46807b48b7df7c599b9cdb07338b470e9865",
+  "log_sha256": "d351bb981dcc3a888a7378cdea0d6c7f3aa942be63e68ca7bac9f30db76b7b45",
+  "axioms": {
+    "OctoberRecovery.Sharp.TransferPadding.dormant_ne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.Sharp.TransferPadding.makes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.Sharp.TransferPadding.early": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.Sharp.TransferPadding.cylinders": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.Sharp.TransferPadding.smears": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "exit": 0,
+  "warnings": 0,
+  "toolchain": "leanprover/lean4:v4.32.0",
+  "upstream_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "direct_import_objects_sha256": {
+    "YM.Extraction.Limits": "ada8859959fb6f2574962387b5e2554b3a8585c94ba386a9843f5a7eb6972d47"
+  },
+  "resource_observations": {
+    "rss_limit_mib": 4096,
+    "peak_rss_mib": 2536.03,
+    "initial_swap_mib": 12400.5,
+    "peak_swap_mib": 12400.5
+  }
+}

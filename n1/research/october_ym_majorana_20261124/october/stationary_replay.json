@@ -359,6 +359,348 @@
         ]
       },
       "object_sha256": "70798958cf9ce21f1c296ce7e85e85219077707f35e897500bdf98bd797f8261"
+    },
+    "OctoberPhysicalPeriod": {
+      "source_sha256": "866b14f3465d046d49aab931bd315bd1af7db9933d6afdd2f5ef315299e3c338",
+      "exit": 0,
+      "log_sha256": "dca520aca6534666633cf33e5d1969e06b2036b048814594e1c6a9dcba1539f5",
+      "axioms": {
+        "OctoberRecovery.Stationary.block_power_over_side": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "73810357b687063f6e9cf9909ff5b7d0906ecb8268d5d5e2a4c6daf25533af65"
+    },
+    "OctoberExternalDifference": {
+      "source_sha256": "1abaeb0f3428d26cd565ee21c76ca12ea0fc328d46c8e5b49a01e18df3cc977d",
+      "exit": 0,
+      "log_sha256": "490d110f65000ddb6f41b28cdc8509c045aad3a8c1cf3e854be0656bea4a57c7",
+      "axioms": {
+        "OctoberRecovery.Stationary.external_difference_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "f2e66a8e0be8b3fbc5a6dacddcc158c582eb64c559714be39321c909c78cb2ab"
+    },
+    "OctoberMomentumQuadrature": {
+      "source_sha256": "9ee18e91c81d2de9966cd69576e360d22f67f8dbcbeaf47e3d9a614b388ba39b",
+      "exit": 0,
+      "log_sha256": "15660ed595ceb6d1323506699ebad0ff7a842d02d413201068abd97095ec51f1",
+      "axioms": {
+        "OctoberRecovery.Stationary.momentum_quadrature_of_partials": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.momentum_quadrature": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "46f9cf6a5b54938cb11dc84ce413c1f7320c87efe8a9e19dc50a66b2e411a7ad"
+    },
+    "OctoberTransverseQuadrature": {
+      "source_sha256": "cd0746c45c675c2e2ddc9ddf795e10d503d8235a70148b273ea07876b25e6178",
+      "exit": 0,
+      "log_sha256": "40ca8125463400825e0c6528f66fb9811a856c418b56b2cc622e71d0656d925a",
+      "axioms": {
+        "OctoberRecovery.Stationary.transverse_derivative_smooth": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.transverse_stock_eq_alpha": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.transverse_grid_to_alpha": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "07bc65f3551347b6342866d2e2f8aecad33159df06227f54db3512a67fbb0264"
+    },
+    "OctoberWilsonGrid": {
+      "source_sha256": "9d2009485bfddfaddf460a93d082988af9192324f61749485ab0a7809c41f09c",
+      "exit": 0,
+      "log_sha256": "ecc8a47de703bf6de06ed139b778ee4b65ab57a930a6a4cf7c564198849a4faf",
+      "axioms": {
+        "OctoberRecovery.Stationary.transverse_mode_grid": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.bare_wilson_awards": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "9ca43a6fe2ebeb923bf920a0d2be1ffe936f5c73af226999791b20df7c65fa81"
+    },
+    "OctoberStripDerivatives": {
+      "source_sha256": "8c096952aebfd0c3683dec4fe335522b04d848d7be06775279d42f29fdc0c8e1",
+      "exit": 0,
+      "log_sha256": "b5cd82b25ca7d1e7cb7854befa38a0a9b4e3a1ee295caaba13366e569e055b6c",
+      "axioms": {
+        "OctoberRecovery.Stationary.real_trace_third": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.transverse_strip_lipschitz": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.external_strip_third": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.external_strip_third_re": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.transverse_strip_grid_to_alpha": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "7bd2f50805f062399d6db905759d22131d7e4785354e19d99ebb5cda3b2d7758"
+    },
+    "OctoberFiniteMeshSlope": {
+      "source_sha256": "fe61d999ed663ae3d666202456c5ca7d60dbdf85fbb641c7be9b23768f3d8e40",
+      "exit": 0,
+      "log_sha256": "9a2048276799f89e87c5bf1357f059101873b97e9cf037357681b2e8686e3725",
+      "axioms": {
+        "OctoberRecovery.Stationary.finite_mesh_slope": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "9d2b46af37a4b90941bcdca187b4100a646b7d9ef8a60f95d0811cd6453ecb12"
+    },
+    "OctoberVertexCharges": {
+      "source_sha256": "a950fccff949065d405e2eecf19585cdb499d841230e5d89ca3211555d1a2579",
+      "exit": 0,
+      "log_sha256": "9c5d16a7d74358b002b82576cb995cdf62921c26eb9c184e16e4c667ad29792d",
+      "axioms": {
+        "OctoberRecovery.Stationary.basic_vertex_charges": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "149f4e0543088dc45c51abffb892632f331b9fb0a75d24a8af0b429819308a75"
+    },
+    "OctoberBarePropagators": {
+      "source_sha256": "9e06b9252a5f7db7dc08e7b93c4aced93c15360f39f7a3e5a2a5603e42e34d78",
+      "exit": 0,
+      "log_sha256": "82e5aaaf5dba84210cd6cff01c254c871022fccca0d1f9e58c7b930acb2d45b0",
+      "axioms": {
+        "OctoberRecovery.Stationary.bare_cinder_coupon": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.bare_final_coupons": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "17fbc3baea811f888e4196110244daa992c90ea4a1d3b4302316a5e05392e1f8"
+    },
+    "OctoberBareComplex": {
+      "source_sha256": "0e6090851a3f94702bfd7ff7e5ad48a4234dcf5c688befa787f09067da6755df",
+      "exit": 0,
+      "log_sha256": "2d0878acf6c96784649d60d75cd1f3fabbe7b611d116b03c6c00eed8002c2598",
+      "axioms": {
+        "OctoberRecovery.Stationary.bare_dais_scalar": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.bare_final_symbols": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.bare_throne_tube": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "03cb5e7cc3c5d847b0478a3520af2a39cb22463375acabe3e56e614a74a86fba"
+    },
+    "OctoberBareFreezers": {
+      "source_sha256": "0b1bab763832f24a47fe15e9cbaadb817100e05ccfaa58965fdcd9dc2e1e013e",
+      "exit": 0,
+      "log_sha256": "60192e212c94b06e451a6adbce493e8025fd41c911ece43d65b3e675a7d26b1d",
+      "axioms": {
+        "OctoberRecovery.Stationary.bare_complex_freezers": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "0882266a85065d71e26ab8c145d56f3e5e197b10892b045c473cf53f2d1bc72f"
+    },
+    "OctoberBareCharges": {
+      "source_sha256": "7fd29cb2712676b0c12622d5e11322d9132e140758461d7eaa1c8e1d0444c6c8",
+      "exit": 0,
+      "log_sha256": "f915e3ed3612211406118e92888c71a9432795aa1d72aac96e7af691c24938db",
+      "axioms": {
+        "OctoberRecovery.Stationary.bare_amena_charge": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "eea38661322963f9b3c0181c992fb8566d0603a2bbfd43cdd55a7b3236cf29de"
+    },
+    "OctoberBareUniformStrip": {
+      "source_sha256": "f41c5bdefb2196e4c2fed06a35a5e3260faa8ae44e96b527ad25665f6a3fc6e9",
+      "exit": 0,
+      "log_sha256": "6ed2362f7b3fbc8506189055ff1dea114a5c633e0ac353e5a482723620647414",
+      "axioms": {
+        "OctoberRecovery.Stationary.bare_uniform_strip": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "971e3fca1d8c3e87e2a3f96d11783c7fb7394fd47c4dbe0488379e9436d8d51b"
+    },
+    "OctoberBareVertexOrders": {
+      "source_sha256": "24a0bf38d77817a102990f7e505961f87ee70dcb054937d0cd4212d3e5e93695",
+      "exit": 0,
+      "log_sha256": "667b0c21ee84841d42d0f67bced1aa813e901dd53ead3edc60d090ada649e522",
+      "axioms": {
+        "OctoberRecovery.Stationary.VertexOrders.back": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.VertexOrders.figure": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.VertexOrders.homogeneous_chore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "423b7e98aba5ae5ea79d8e0dc1020d0d6c0bb9a11a0597804d32fc08e3b0d148"
+    },
+    "OctoberBareRegulatorOrders": {
+      "source_sha256": "e72de8b806138f62b96b349cc7e7c873f0f0295c9182cf9aaac4e82587129ace",
+      "exit": 0,
+      "log_sha256": "77caa51918f702ee6b6f69b4777a4b69db35ac18060a641e2ef8f02990e260ab",
+      "axioms": {
+        "OctoberRecovery.Stationary.VertexOrders.regulated_inverse": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.VertexOrders.reference_with_regulator": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.VertexOrders.figure_two_legs": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "af5204fe3fef77a565550be75ef9e89e2d6ed70718a397b5771f720c2d2e3f10"
+    },
+    "OctoberBareTwoLegStrip": {
+      "source_sha256": "e45a5529d58bc058d30395b0cf32219bd35128f5ebabced4b0541db73260d50a",
+      "exit": 0,
+      "log_sha256": "8571077d094dec10db7d48f185a9ab09fb9c181cdf52e4caba6583ee2743670a",
+      "axioms": {
+        "OctoberRecovery.Stationary.bare_two_leg_strip": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "17912010b5986f29c3c3cbbb81ba092604611f7da07423fd156ce37b7fd299fd"
+    },
+    "OctoberBareSeventhPower": {
+      "source_sha256": "2673c7d2ea4542c546c0956073c2948750b01c9011f7f2d1b2a3cdc152681dae",
+      "exit": 0,
+      "log_sha256": "e847d558a943d1b5d87cf66c58f3cc9c85d7201449107b9a741db1eaa190227d",
+      "axioms": {
+        "OctoberRecovery.Stationary.bare_wilson_seventh_power": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "90f4907044211030efb00b84ab49ecaad3f8447dad0dd968ed9b1482657f5099"
+    },
+    "OctoberPhysicalPeriodTails": {
+      "source_sha256": "bf3ed36adfd0c5d913b799cc22690b6bd53bf85763d473d74070e51b31d97171",
+      "exit": 0,
+      "log_sha256": "7a4a571529c988572b2c628332ef755f066429e30c52b578fb6ec8cf10e52ff6",
+      "axioms": {
+        "OctoberRecovery.Stationary.inverse_sqrt_denominator_tail": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.physical_period_weighted_tails": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.physical_period_absolute_tails": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "6ab3caeb12a96d434d615b5d721d04630d0398200dbad923bed01056f3ae1d54"
+    },
+    "OctoberFundedPhysicalSlope": {
+      "source_sha256": "36909a922d5f1eaf52736ccf374c3e7b6ab1849a02f735e63e18a11049e14b88",
+      "exit": 0,
+      "log_sha256": "762140d618f4ce648a1f48b1bd626a6d06e1c0583802fa71580649267bb0ba1d",
+      "axioms": {
+        "OctoberRecovery.Stationary.physical_period_determinant": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.funded_all_periods_slope": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.funded_period_tails": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "23d805388e7a137d5ebb70f1a24e919a06558eaa829390b6eb3b2710e99186fb"
     }
   },
   "suite": "stationary",
