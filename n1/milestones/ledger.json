@@ -346,6 +346,17 @@
         "native_corners": 0,
         "wilson_majorana": 0
       }
+    },
+    {
+      "commit": "aabf8cfb0e449e9494fc44231fad0110e5c28a59",
+      "previous_assessment": "d35cc5ed5daa405b4c79cc6a440f55e678532955",
+      "previous_assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b",
+      "summary": "Separated native measurements detect the first quartet with an exponential loss in the squared fine side. The Wilson absolute law admits local small pairs at every prescribed critical-size mass with quantified probability. The October pure-theory trace subtraction is integrable. All three route scores retain their previous values.",
+      "route_point_deltas": {
+        "native_original": 0,
+        "native_corners": 0,
+        "wilson_majorana": 0
+      }
     }
   ],
   "evidence_branches": [
@@ -516,6 +527,12 @@
       "commit": "db72aa0ed7335c6260123fe18f1c735e80a7ee68",
       "state_at_assessment": "open",
       "branch": "work/27-october-ym-majorana"
+    },
+    {
+      "pull_request": 53,
+      "commit": "aabf8cfb0e449e9494fc44231fad0110e5c28a59",
+      "state_at_assessment": "open",
+      "branch": "work/27-october-ym-majorana"
     }
   ],
   "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with a complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
@@ -594,7 +611,7 @@
       "milestone": "C14",
       "route": "wilson_majorana",
       "deliverable": "Control the first near-zero pairs, all source degrees and composite insertions at the Ward mass on physical logarithmic running with the original signed partition.",
-      "reason": "At prescribed critical-size Wilson masses the all-degree comparison costs an exponential of order fine volume divided by beta to the power five halves. Current estimates in the absolute ensemble and the exact signed field-equation contact leave the signed physical-row norm at the Ward zero open."
+      "reason": "At prescribed negative Wilson masses, small pairs have a subextensive absolute probability cost, and separated opposite Pfaffian signs occur near action eight pi squared. The original signed normalization of all physical rows at the mass selected by the Ward condition remains open."
     },
     {
       "milestone": "C15",
@@ -618,7 +635,7 @@
       "milestone": "C14",
       "route": "native_corners",
       "deliverable": "Bound the exact finite-rank positive-mass probe partition ratio uniformly at fixed physical source resolution under this route's own gauge law.",
-      "reason": "A fixed separated four-gluino coefficient has the same bulk pressure as its true massless vacuum for the reviewed smooth witnesses. A bound on its subextensive logarithm uniform at physical resolution remains open. The unsubtracted growing list of site rows has an explicit quadratically divergent contact."
+      "reason": "On the common logarithmic sequences separated native observations compare to the optimized quartet up to an exponential in the squared fine side. Physical-resolution uniform control of its inverse-square moment and all saturated coefficients remains open."
     },
     {
       "milestone": "B02",
@@ -7987,6 +8004,226 @@
       "pull_request": 53,
       "kind": "scope_review",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/db72aa0ed7335c6260123fe18f1c735e80a7ee68/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_current_zeros_review.md"
+    },
+    {
+      "id": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/native/infrared/native_prescribed_topology_bulk_law.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/native_prescribed_topology_bulk_law.md",
+      "commit": "aabf8cfb0e449e9494fc44231fad0110e5c28a59",
+      "blob_sha": "c9a635c565456ca6f53d525100d3fb312777a230",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aabf8cfb0e449e9494fc44231fad0110e5c28a59/n1/research/october_ym_majorana_20261124/native/infrared/native_prescribed_topology_bulk_law.md"
+    },
+    {
+      "id": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/native/infrared/native_prescribed_topology_bulk_law_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/native_prescribed_topology_bulk_law_review.md",
+      "commit": "aabf8cfb0e449e9494fc44231fad0110e5c28a59",
+      "blob_sha": "375f4ac3a41eda44bf1684861df24ccef2030523",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aabf8cfb0e449e9494fc44231fad0110e5c28a59/n1/research/october_ym_majorana_20261124/native/infrared/native_prescribed_topology_bulk_law_review.md"
+    },
+    {
+      "id": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/native/infrared/first_quartet_inverse_moment.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/first_quartet_inverse_moment.md",
+      "commit": "aabf8cfb0e449e9494fc44231fad0110e5c28a59",
+      "blob_sha": "2db176ccd42b8c0abdfaac4b7cee0219a75437b6",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aabf8cfb0e449e9494fc44231fad0110e5c28a59/n1/research/october_ym_majorana_20261124/native/infrared/first_quartet_inverse_moment.md"
+    },
+    {
+      "id": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/native/infrared/first_quartet_inverse_moment_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/first_quartet_inverse_moment_review.md",
+      "commit": "aabf8cfb0e449e9494fc44231fad0110e5c28a59",
+      "blob_sha": "6b4ccdab0308f128d377ebde4aefcd39f049e79e",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aabf8cfb0e449e9494fc44231fad0110e5c28a59/n1/research/october_ym_majorana_20261124/native/infrared/first_quartet_inverse_moment_review.md"
+    },
+    {
+      "id": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/native/infrared/continuum_quartet_profile_lower.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/continuum_quartet_profile_lower.md",
+      "commit": "aabf8cfb0e449e9494fc44231fad0110e5c28a59",
+      "blob_sha": "cd8eb551d1e7311a6f03627df340a33ed27b32c8",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aabf8cfb0e449e9494fc44231fad0110e5c28a59/n1/research/october_ym_majorana_20261124/native/infrared/continuum_quartet_profile_lower.md"
+    },
+    {
+      "id": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/native/infrared/continuum_quartet_profile_lower_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/continuum_quartet_profile_lower_review.md",
+      "commit": "aabf8cfb0e449e9494fc44231fad0110e5c28a59",
+      "blob_sha": "84ec45d71c755844b84af822f1f7e923f3f95b9e",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aabf8cfb0e449e9494fc44231fad0110e5c28a59/n1/research/october_ym_majorana_20261124/native/infrared/continuum_quartet_profile_lower_review.md"
+    },
+    {
+      "id": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/native/infrared/separated_first_quartet_observability.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/separated_first_quartet_observability.md",
+      "commit": "aabf8cfb0e449e9494fc44231fad0110e5c28a59",
+      "blob_sha": "d117f8586e3625d756b91af41282f63c6f5a038e",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aabf8cfb0e449e9494fc44231fad0110e5c28a59/n1/research/october_ym_majorana_20261124/native/infrared/separated_first_quartet_observability.md"
+    },
+    {
+      "id": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/native/infrared/separated_first_quartet_observability_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/separated_first_quartet_observability_review.md",
+      "commit": "aabf8cfb0e449e9494fc44231fad0110e5c28a59",
+      "blob_sha": "25063975cd6e5ef0d6932dd1aade963e71ab9893",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aabf8cfb0e449e9494fc44231fad0110e5c28a59/n1/research/october_ym_majorana_20261124/native/infrared/separated_first_quartet_observability_review.md"
+    },
+    {
+      "id": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/native/infrared/shrinking_continuum_quartet_profiles.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/shrinking_continuum_quartet_profiles.md",
+      "commit": "aabf8cfb0e449e9494fc44231fad0110e5c28a59",
+      "blob_sha": "f3c27cd8e14c3cc8ac63490a55be17e9f996c400",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aabf8cfb0e449e9494fc44231fad0110e5c28a59/n1/research/october_ym_majorana_20261124/native/infrared/shrinking_continuum_quartet_profiles.md"
+    },
+    {
+      "id": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/native/infrared/shrinking_continuum_quartet_profiles_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/shrinking_continuum_quartet_profiles_review.md",
+      "commit": "aabf8cfb0e449e9494fc44231fad0110e5c28a59",
+      "blob_sha": "a78ca9620323d687d3a9708a908d0e9553dbd8d8",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aabf8cfb0e449e9494fc44231fad0110e5c28a59/n1/research/october_ym_majorana_20261124/native/infrared/shrinking_continuum_quartet_profiles_review.md"
+    },
+    {
+      "id": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_pinned_checkerboard.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_pinned_checkerboard.md",
+      "commit": "aabf8cfb0e449e9494fc44231fad0110e5c28a59",
+      "blob_sha": "d1d192c20f7d778b893d6a329b9c91d566e4ce34",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aabf8cfb0e449e9494fc44231fad0110e5c28a59/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_pinned_checkerboard.md"
+    },
+    {
+      "id": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_pinned_checkerboard_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_pinned_checkerboard_review.md",
+      "commit": "aabf8cfb0e449e9494fc44231fad0110e5c28a59",
+      "blob_sha": "a56fbe4ad2ad0c39d167824fe0803bfbad55effe",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aabf8cfb0e449e9494fc44231fad0110e5c28a59/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_pinned_checkerboard_review.md"
+    },
+    {
+      "id": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_bpst_spectral_flow.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_bpst_spectral_flow.md",
+      "commit": "aabf8cfb0e449e9494fc44231fad0110e5c28a59",
+      "blob_sha": "0a1e24120123098a090512c9a053dfb2d25098d4",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aabf8cfb0e449e9494fc44231fad0110e5c28a59/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_bpst_spectral_flow.md"
+    },
+    {
+      "id": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_bpst_spectral_flow_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_bpst_spectral_flow_review.md",
+      "commit": "aabf8cfb0e449e9494fc44231fad0110e5c28a59",
+      "blob_sha": "3c8795f49559ba5075b93f871a623d4954b1d51a",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aabf8cfb0e449e9494fc44231fad0110e5c28a59/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_bpst_spectral_flow_review.md"
+    },
+    {
+      "id": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_sign_action_threshold.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_sign_action_threshold.md",
+      "commit": "aabf8cfb0e449e9494fc44231fad0110e5c28a59",
+      "blob_sha": "e77d82d52b2859d7dc60c12c0f9d8f192a918695",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aabf8cfb0e449e9494fc44231fad0110e5c28a59/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_sign_action_threshold.md"
+    },
+    {
+      "id": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_sign_action_threshold_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_sign_action_threshold_review.md",
+      "commit": "aabf8cfb0e449e9494fc44231fad0110e5c28a59",
+      "blob_sha": "84dc08f52e91d6f6f365bd73a099b4538f588aec",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aabf8cfb0e449e9494fc44231fad0110e5c28a59/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_sign_action_threshold_review.md"
+    },
+    {
+      "id": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_local_pair_probability.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_local_pair_probability.md",
+      "commit": "aabf8cfb0e449e9494fc44231fad0110e5c28a59",
+      "blob_sha": "c2973b6a733362d72613029d7bd84e0f97106c0a",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aabf8cfb0e449e9494fc44231fad0110e5c28a59/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_local_pair_probability.md"
+    },
+    {
+      "id": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_local_pair_probability_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_local_pair_probability_review.md",
+      "commit": "aabf8cfb0e449e9494fc44231fad0110e5c28a59",
+      "blob_sha": "fcc8f7746b5ef353193b27f2f9af943ae2a31e8d",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aabf8cfb0e449e9494fc44231fad0110e5c28a59/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_local_pair_probability_review.md"
+    },
+    {
+      "id": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/october/trace_with_spectators.md",
+      "path": "n1/research/october_ym_majorana_20261124/october/trace_with_spectators.md",
+      "commit": "aabf8cfb0e449e9494fc44231fad0110e5c28a59",
+      "blob_sha": "fa4610afd09a54fd8a74a0053f8553f1a465a63e",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aabf8cfb0e449e9494fc44231fad0110e5c28a59/n1/research/october_ym_majorana_20261124/october/trace_with_spectators.md"
+    },
+    {
+      "id": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/october/trace_with_spectators_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/october/trace_with_spectators_review.md",
+      "commit": "aabf8cfb0e449e9494fc44231fad0110e5c28a59",
+      "blob_sha": "2f49ebca36aaac21a173e07ff66a0acfe598f4be",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aabf8cfb0e449e9494fc44231fad0110e5c28a59/n1/research/october_ym_majorana_20261124/october/trace_with_spectators_review.md"
+    },
+    {
+      "id": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/october/trace_calibration_words.md",
+      "path": "n1/research/october_ym_majorana_20261124/october/trace_calibration_words.md",
+      "commit": "aabf8cfb0e449e9494fc44231fad0110e5c28a59",
+      "blob_sha": "13bc9d8fff865bdd74fa15751623910f5c3bf8b9",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aabf8cfb0e449e9494fc44231fad0110e5c28a59/n1/research/october_ym_majorana_20261124/october/trace_calibration_words.md"
+    },
+    {
+      "id": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/october/trace_calibration_words_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/october/trace_calibration_words_review.md",
+      "commit": "aabf8cfb0e449e9494fc44231fad0110e5c28a59",
+      "blob_sha": "558058cddeaf6c3631cec686bba5f504e3219bf2",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aabf8cfb0e449e9494fc44231fad0110e5c28a59/n1/research/october_ym_majorana_20261124/october/trace_calibration_words_review.md"
     }
   ],
   "milestones": [
@@ -10213,6 +10450,16 @@
           "source": "db72aa0ed7335c6260123fe18f1c735e80a7ee68:n1/research/october_ym_majorana_20261124/wilson/signed_window/necessary_mass_for_supercharges_review.md",
           "sections": "Independent AI scope review.",
           "scope": "An explicit necessary negative mass range for an interacting superalgebra with nonzero translations."
+        },
+        {
+          "source": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_bpst_spectral_flow.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "Single-pair spectral flow and opposite signs near action eight pi squared at prescribed mass."
+        },
+        {
+          "source": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_bpst_spectral_flow_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Single-pair spectral flow and opposite signs near action eight pi squared at prescribed mass."
         }
       ],
       "dependencies": [
@@ -14327,7 +14574,7 @@
           "closure_evidence": [],
           "hypothesis_checks": [],
           "excluded_claims": [],
-          "remaining_condition": "A fixed separated four-gluino coefficient has the same bulk pressure as its true massless vacuum for the reviewed smooth witnesses. A bound on its subextensive logarithm uniform at physical resolution remains open. The unsubtracted growing list of site rows has an explicit quadratically divergent contact.",
+          "remaining_condition": "On the common logarithmic sequences separated native observations compare to the optimized quartet up to an exponential in the squared fine side. Physical-resolution uniform control of its inverse-square moment and all saturated coefficients remains open.",
           "next_action": "Bound the complete finite-rank probe partition ratio uniformly at physical resolution, or supply another full-source endpoint estimate under this route's own normalized law."
         },
         "native_corners": {
@@ -14336,7 +14583,7 @@
           "closure_evidence": [],
           "hypothesis_checks": [],
           "excluded_claims": [],
-          "remaining_condition": "A fixed separated four-gluino coefficient has the same bulk pressure as its true massless vacuum for the reviewed smooth witnesses. A bound on its subextensive logarithm uniform at physical resolution remains open. The unsubtracted growing list of site rows has an explicit quadratically divergent contact.",
+          "remaining_condition": "On the common logarithmic sequences separated native observations compare to the optimized quartet up to an exponential in the squared fine side. Physical-resolution uniform control of its inverse-square moment and all saturated coefficients remains open.",
           "next_action": "Bound the complete finite-rank probe partition ratio uniformly at physical resolution, or supply another full-source endpoint estimate under this route's own normalized law."
         },
         "wilson_majorana": {
@@ -14348,7 +14595,7 @@
             "Completion from an identity-background marginal tail, a positive auxiliary law, or a bounded-row mean-source theorem alone.",
             "An interacting critical trajectory or complete continuum hierarchy."
           ],
-          "remaining_condition": "At prescribed critical-size Wilson masses the all-degree comparison costs an exponential of order fine volume divided by beta to the power five halves. Current estimates in the absolute ensemble and the exact signed field-equation contact leave the signed physical-row norm at the Ward zero open.",
+          "remaining_condition": "At prescribed negative Wilson masses, small pairs have a subextensive absolute probability cost, and separated opposite Pfaffian signs occur near action eight pi squared. The original signed normalization of all physical rows at the mass selected by the Ward condition remains open.",
           "next_action": "Establish a signed cancellation or an absolute source-weighted bound on the first singular pairs at the interacting physical mass."
         }
       },
@@ -14942,6 +15189,96 @@
           "source": "db72aa0ed7335c6260123fe18f1c735e80a7ee68:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_current_zeros_review.md",
           "sections": "Independent AI scope review.",
           "scope": "Weak second-moment and all-order marked current bounds in the absolute ensemble."
+        },
+        {
+          "source": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/native/infrared/native_prescribed_topology_bulk_law.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "Native pressure and curvature law at prescribed positive mass and growing topological charge."
+        },
+        {
+          "source": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/native/infrared/native_prescribed_topology_bulk_law_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Native pressure and curvature law at prescribed positive mass and growing topological charge."
+        },
+        {
+          "source": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/native/infrared/first_quartet_inverse_moment.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "Exact physical first quartet and its inverse moment relative to the original vacuum."
+        },
+        {
+          "source": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/native/infrared/first_quartet_inverse_moment_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Exact physical first quartet and its inverse moment relative to the original vacuum."
+        },
+        {
+          "source": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/native/infrared/continuum_quartet_profile_lower.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "Continuum kernel mass on separated fixed balls."
+        },
+        {
+          "source": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/native/infrared/continuum_quartet_profile_lower_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Continuum kernel mass on separated fixed balls."
+        },
+        {
+          "source": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/native/infrared/separated_first_quartet_observability.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "Two-sided observation of the first quartet in continuum profiles and raw separated insertions."
+        },
+        {
+          "source": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/native/infrared/separated_first_quartet_observability_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Two-sided observation of the first quartet in continuum profiles and raw separated insertions."
+        },
+        {
+          "source": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/native/infrared/shrinking_continuum_quartet_profiles.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "Quantitative lower bound for normalized exact kernel spinors on shrinking balls."
+        },
+        {
+          "source": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/native/infrared/shrinking_continuum_quartet_profiles_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Quantitative lower bound for normalized exact kernel spinors on shrinking balls."
+        },
+        {
+          "source": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_pinned_checkerboard.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "A true pinned pole on a physical grid and its visible degrees through eight."
+        },
+        {
+          "source": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_pinned_checkerboard_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "A true pinned pole on a physical grid and its visible degrees through eight."
+        },
+        {
+          "source": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_bpst_spectral_flow.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "Single-pair spectral flow and opposite signs near action eight pi squared at prescribed mass."
+        },
+        {
+          "source": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_bpst_spectral_flow_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Single-pair spectral flow and opposite signs near action eight pi squared at prescribed mass."
+        },
+        {
+          "source": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_sign_action_threshold.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "Positive action threshold for a negative Pfaffian and its cold finite-cutoff rate."
+        },
+        {
+          "source": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_sign_action_threshold_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Positive action threshold for a negative Pfaffian and its cold finite-cutoff rate."
+        },
+        {
+          "source": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_local_pair_probability.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "Conditional absolute probability for local singular pairs at physical running."
+        },
+        {
+          "source": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_local_pair_probability_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Conditional absolute probability for local singular pairs at physical running."
         }
       ],
       "dependencies": [
@@ -14949,7 +15286,7 @@
         "C10"
       ],
       "input_notes": [],
-      "current_gap": "A fixed separated four-gluino coefficient has the same bulk pressure as its true massless vacuum for the reviewed smooth witnesses. A bound on its subextensive logarithm uniform at physical resolution remains open. The unsubtracted growing list of site rows has an explicit quadratically divergent contact. At prescribed critical-size Wilson masses the all-degree comparison costs an exponential of order fine volume divided by beta to the power five halves. Current estimates in the absolute ensemble and the exact signed field-equation contact leave the signed physical-row norm at the Ward zero open.",
+      "current_gap": "On the common logarithmic sequences separated native observations compare to the optimized quartet up to an exponential in the squared fine side. Physical-resolution uniform control of its inverse-square moment and all saturated coefficients remains open. At prescribed negative Wilson masses, small pairs have a subextensive absolute probability cost, and separated opposite Pfaffian signs occur near action eight pi squared. The original signed normalization of all physical rows at the mass selected by the Ward condition remains open.",
       "next_action": "Establish a signed cancellation or an absolute source-weighted bound on the first singular pairs at the interacting physical mass.",
       "scope_note": "",
       "difficulty": "major nonperturbative analytic bottleneck"
@@ -15369,6 +15706,16 @@
           "source": "db72aa0ed7335c6260123fe18f1c735e80a7ee68:n1/research/october_ym_majorana_20261124/native/infrared/physical_quartet_pressure_review.md",
           "sections": "Independent AI scope review.",
           "scope": "Nonempty four-gluino pressure in the topologically saturated or invertible sector, including the smooth-witness extension."
+        },
+        {
+          "source": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/native/infrared/native_prescribed_topology_bulk_law.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "Native pressure and curvature law at prescribed positive mass and growing topological charge."
+        },
+        {
+          "source": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/native/infrared/native_prescribed_topology_bulk_law_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Native pressure and curvature law at prescribed positive mass and growing topological charge."
         }
       ],
       "dependencies": [
@@ -15723,6 +16070,16 @@
           "source": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a:n1/research/stage25_20261124/source_transfer_theorem.md",
           "sections": "2, 3, 4, 5, 6, 7",
           "scope": ""
+        },
+        {
+          "source": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/october/trace_with_spectators.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "Pure trace-pair factorization before choosing the exterior word."
+        },
+        {
+          "source": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/october/trace_with_spectators_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Pure trace-pair factorization before choosing the exterior word."
         }
       ],
       "dependencies": [
@@ -15790,6 +16147,26 @@
           "source": "44cb51e63b4aa93699708c6d999fc589025ec88a:n1/research/october_ym_majorana_20261124/october/trace_invariant_mass_and_subtractions_review.md",
           "sections": "Independent AI scope review.",
           "scope": "Invariant mass spectral and Euclidean subtraction asymptotics for the selected pure SU(2) trace."
+        },
+        {
+          "source": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/october/trace_with_spectators.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "Pure trace-pair factorization before choosing the exterior word."
+        },
+        {
+          "source": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/october/trace_with_spectators_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Pure trace-pair factorization before choosing the exterior word."
+        },
+        {
+          "source": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/october/trace_calibration_words.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "An integrable pure trace-pair subtraction using 22 separated reference measurements."
+        },
+        {
+          "source": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/october/trace_calibration_words_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "An integrable pure trace-pair subtraction using 22 separated reference measurements."
         }
       ],
       "dependencies": [
@@ -18084,6 +18461,16 @@
           "source": "f39f4413441725cbc7828702b117db46aad57ef9:n1/research/october_ym_majorana_20261124/wilson/signed_window/nested_supercurrent_translation.md",
           "sections": "The theorem and its stated scale, source and mass hypotheses.",
           "scope": "Original nested signed currents, their ordering, and their Majorana and curvature contacts."
+        },
+        {
+          "source": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/october/trace_calibration_words.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "An integrable pure trace-pair subtraction using 22 separated reference measurements."
+        },
+        {
+          "source": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/october/trace_calibration_words_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "An integrable pure trace-pair subtraction using 22 separated reference measurements."
         }
       ],
       "dependencies": [
