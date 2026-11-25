@@ -31,3 +31,22 @@ python3 compare_october_object_paths.py "$RELEASE_OBJECTS" "$REBUILT_OBJECTS" \
 ```
 
 `REBUILT_SOURCE_ROOT` is the absolute source directory recorded by Lean. The full command requires all 9,470 release modules. Supplying `--in-progress` permits a partial receipt with the exact missing count.
+
+### Original verification programs
+
+Five original programs passed against the independent build: `YM.lean`, `verification/CompactCheck.lean`, `verification/Inventory.lean`, `verification/Comparator.lean` and `verification/Usage.lean`. Inventory scanned 249,713 declarations, with zero direct uses of `sorryAx` and zero project axioms. The SU(2) comparator reproduced both endpoint axiom lists. [Program inputs, outputs and hashes](october_original_source_audit_replay.json)
+
+Usage counted 250,319 declarations in 9,469 modules. The 17 headlines and 100,151 further dependencies account for 100,168 used declarations. The other 150,151 are outside the headline closure. The module table is byte-identical to the release. Every declaration, owner, status, witness, parent and row position agrees. Three source line numbers differ. Each regenerated number locates the unique lemma in the pinned source. [Usage program](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/verification/Usage.lean) · [Pinned declarations](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Work/F05/PiDensity.lean#L15-L57)
+
+| Declaration in `YM.Work.F05.PiDensity` | Release TSV | Rebuilt TSV and pinned source |
+|---|---:|---:|
+| private `lprodFin` | 17 | 19 |
+| `lprod` | 43 | 45 |
+| `piDensity` | 51 | 53 |
+
+From this directory, set `REBUILT_SOURCE_ROOT` to the pinned submission with both Lake targets built from source. With its pinned Lean 4.32.0 on the executable search path, the first command runs all seven original programs serially, including the 13-root `Verify.lean` and 17-root `VerifyJoint.lean`. Set `AUDIT_DIR` to a fresh directory name. The second command repeats the table comparison using the generated files. [Replay driver](replay_october_original_audits.py)
+
+```sh
+python3 replay_october_original_audits.py run "$REBUILT_SOURCE_ROOT" "$AUDIT_DIR"
+python3 replay_october_original_audits.py tables "$REBUILT_SOURCE_ROOT" "$AUDIT_DIR"
+```

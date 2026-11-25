@@ -1,0 +1,286 @@
+{
+  "source_revision": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "toolchain": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "release_build_platform": "x86_64-unknown-linux-gnu",
+  "input_build": {
+    "public_project_objects": 9470,
+    "object_hashes_manifest_sha256": "3ae3f2a344341cb257af73d0c9c78f2aba2e98e6a7b95b37d098dbd854353137"
+  },
+  "pinned_input_files_sha256": {
+    "verification/CompactCheck.lean": "52b1882fb70ed7e90a42107f577c79f7da807210874f278fd8efdd14de8d65b1",
+    "YM.lean": "40e93bee3db1342eac748526714f2b93edc2e5ae30deae94f17e5dd69d6625b7",
+    "verification/Comparator.lean": "447c88a86503243769beb975937cd69691ddd07f8bc2920daa4db3bd142726f6",
+    "verification/Inventory.lean": "e93ca65cc85d9843e109e31af0e2c1b47e53c06c107d5ab88580f65e83d47c6f",
+    "verification/Usage.lean": "1e43b8b0b65c317df019cb5aef227bacea14a8eedf7fa9c40e4e4c17f2141da4",
+    "Verify.lean": "54aad5cd830edb4a0bc66224a1f78c73a30974915addf13b09258bdb657e60df",
+    "VerifyJoint.lean": "f84e8b30a0dca3de42615ccca2e01f84037370f77799c77f77d206a8a54d3ec6",
+    "verification/headlines.txt": "34c278d4577c0a8d557b939a145dac1d150362c25683aaaf6a4c6948ab76c99b",
+    "verification/joint-headlines.txt": "4a5d4eba5d143858d12466aa818c4bfe202e548fc208b87264932a857f492745",
+    "verification/declaration-usage.tsv": "1f16d6cbf7cd650c7edccd08f95967ce92cd7e36ec68cfdd081621aec126c5e9",
+    "verification/module-usage.tsv": "f9db49e0d1b7bc8262ecb7f77b18f378db687e9ed87356c42010f560dac265dc",
+    "verification/compact-check.log": "40fdaf3a44a98f4eb86ddf5910b95ce5400e65609dcbea036d84c7c217a9d305",
+    "verification/su2-check.log": "f386baf399266584f288bf0ab8a989a4eda05dcee4d6486a69acd86e1b387935",
+    "verification/build.log": "fdf0d7e8f2f0c1819e52ccc62b60f70f3630ee0b3d6f8e197b21ae17e49dc7ae",
+    "verification/usage.log": "f30a24774b78df2565113ce0350de6bfd9c5ef4a8d12479d57e25de8e4e1b29e",
+    "verification/kernel.log": "cb57d6f96f2cbbd697751e4680032b24d8735d25faea2d2dbc531cdf8b9dd65c",
+    "verification/joint-check.log": "6540b07ac9a7e48fb2dddd4f45d06c0e1590bf29cc050956b10c732ce44052b7"
+  },
+  "verified_program_count": 5,
+  "distributed_program_count": 7,
+  "status": "partial",
+  "scratch_isolation": "Unmodified program sources and the two root lists in a fresh directory. Generated objects, logs and TSVs are confined to that directory. Lean resolves the scratch umbrella’s YM submodules through a directory link to the stock source build, whose objects the audit only reads. The published release-object directory is absent from LEAN_PATH. Both release TSVs and both source trees were hash-checked after execution.",
+  "log_comparison": "Match original Lean-emitted declarations, axioms, counts and duplicate-theorem type, with process exit 0. Publisher shell build/version and final CompactCheck wrapper sentinels are distinguished from program-emitted output. Progress written to stderr can be reordered relative to buffered stdout.",
+  "programs": {
+    "verification/CompactCheck": {
+      "source": "verification/CompactCheck.lean",
+      "source_sha256": "52b1882fb70ed7e90a42107f577c79f7da807210874f278fd8efdd14de8d65b1",
+      "object_sha256": "8dbfd1e1f22d7b1a0ae4d071fd2fe517ee5ba66f561a8179a3ebe2377547203b",
+      "log_sha256": "1e17482cb51be4beeffee22a3bb08bca9b5845b56f0e4f0c7d55ca640dc72e36",
+      "exit": 0,
+      "direct_input_objects_sha256": {
+        "ChallengeSpec": "53dd5a2638fcc908cc2777e6e951e0352d869924fe14d414f0034cb49211906c"
+      },
+      "comparison": {
+        "matched_semantic_lines": [
+          "COMPACT_ESTIMATE YangMills.CompactCheck.compactCoefficient [propext, Classical.choice, Quot.sound]",
+          "COMPACT_ESTIMATE YangMills.CompactCheck.compactRemainder [propext, Classical.choice, Quot.sound]"
+        ],
+        "same_order_as_release": true,
+        "duplicate_theorem_blocks": []
+      },
+      "rss_peak_mib": 2707.3,
+      "elapsed_seconds": 118.01,
+      "release_reference": "verification/compact-check.log",
+      "release_reference_sha256": "40fdaf3a44a98f4eb86ddf5910b95ce5400e65609dcbea036d84c7c217a9d305"
+    },
+    "YM": {
+      "source": "YM.lean",
+      "source_sha256": "40e93bee3db1342eac748526714f2b93edc2e5ae30deae94f17e5dd69d6625b7",
+      "object_sha256": "4bdd39e30112ba9b9e92df6cf94d60cd284c6c7497170daeab630289949b77fc",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exit": 0,
+      "direct_input_objects_sha256": {
+        "YM.Nonperturbative.Headlines": "ea3a5f36b89a8551bfd0c76d49608cd8a49b1e3724818b65c9268121b805869f"
+      },
+      "comparison": {
+        "stdout_empty": true,
+        "scope": "umbrella import"
+      },
+      "rss_peak_mib": 3075.3,
+      "elapsed_seconds": 333.61
+    },
+    "verification/Comparator": {
+      "source": "verification/Comparator.lean",
+      "source_sha256": "447c88a86503243769beb975937cd69691ddd07f8bc2920daa4db3bd142726f6",
+      "object_sha256": "02eeca7064031c8bdc4757fafa782ab2df4d5db33ea0e8d297aead6f8ae5ed89",
+      "log_sha256": "2bb7d5fe285f689946bc836634d53f73da7b6a0608d95cb6ec00cdd4e104f092",
+      "exit": 0,
+      "direct_input_objects_sha256": {
+        "YM": "4bdd39e30112ba9b9e92df6cf94d60cd284c6c7497170daeab630289949b77fc",
+        "YM.Examples.SU2": "f576f7b69a5e036ba1f79b4033ced27a6ab492c455851b7c0c033401a7201930",
+        "Lean": "1c099f2b3587535ed451498b40390f140751d66760f5831dfe92ecd198968e74"
+      },
+      "comparison": {
+        "matched_semantic_lines": [
+          "YM.Examples.SU2.simple axioms: [propext, Classical.choice, Quot.sound]",
+          "YM.Examples.SU2.existence axioms: [propext, Classical.choice, Quot.sound]",
+          "SU2_CHECK_PASS",
+          "COMPARATOR_PASS"
+        ],
+        "same_order_as_release": true,
+        "duplicate_theorem_blocks": []
+      },
+      "rss_peak_mib": 2957.6,
+      "elapsed_seconds": 467.14,
+      "release_reference": "verification/su2-check.log",
+      "release_reference_sha256": "f386baf399266584f288bf0ab8a989a4eda05dcee4d6486a69acd86e1b387935"
+    },
+    "verification/Inventory": {
+      "source": "verification/Inventory.lean",
+      "source_sha256": "e93ca65cc85d9843e109e31af0e2c1b47e53c06c107d5ab88580f65e83d47c6f",
+      "object_sha256": "e8851f87b15852c729a1cb75591f156c717b3534fe5887862488b5ddc8f26e3b",
+      "log_sha256": "05707f033cd2bd57eae998b84bd39e2dbd62632ca407e7ea6724e60b140feacc",
+      "exit": 0,
+      "direct_input_objects_sha256": {
+        "YM": "4bdd39e30112ba9b9e92df6cf94d60cd284c6c7497170daeab630289949b77fc",
+        "Lean": "1c099f2b3587535ed451498b40390f140751d66760f5831dfe92ecd198968e74"
+      },
+      "comparison": {
+        "matched_semantic_lines": [
+          "INVENTORY_PASS",
+          "DECLARATION_SCAN declarations=249713 directSorryAx=0 projectAxioms=0"
+        ],
+        "same_order_as_release": false,
+        "duplicate_theorem_blocks": []
+      },
+      "rss_peak_mib": 2836.8,
+      "elapsed_seconds": 742.05,
+      "release_reference": "verification/build.log",
+      "release_reference_sha256": "fdf0d7e8f2f0c1819e52ccc62b60f70f3630ee0b3d6f8e197b21ae17e49dc7ae",
+      "lake_dependency_scope_crosscheck": {
+        "stock_trace_root": "YM.Nonperturbative.Headlines",
+        "reachable_YM_source_modules_before_umbrella": 9456,
+        "release_YM_named_usage_modules": 9457,
+        "release_YM_named_usage_declarations": 249729,
+        "release_table_declarations_on_stock_dependency_closure": 249705,
+        "release_YM_modules_outside_umbrella": {
+          "YM.Examples.SU2": 24
+        },
+        "lake_dependency_kinds": [
+          "importAllArts"
+        ],
+        "YM_prefixed_declarations_owned_by_joint_public_wrappers": {
+          "YM.Boundary.Waves.atSlopes.eq_1": "HierarchyBridge",
+          "YM.Boundary.Fields.edits.eq_1": "PublicView",
+          "YM.Boundary.Fields.evaluates.eq_1": "PublicView",
+          "YM.Boundary.Fields.evaluates.eq_2": "PublicView",
+          "YM.Boundary.Fields.evaluates.eq_def": "PublicView",
+          "YM.Boundary.Fields.vector.eq_1": "PublicView",
+          "YM.Extraction.Order.smears.eq_1": "WilsonBridge",
+          "YM.Gauge.Simple.eq_1": "WilsonBridge"
+        },
+        "closure_module_row_total_plus_joint_public_owned_YM_names": 249713
+      }
+    },
+    "verification/Usage": {
+      "source": "verification/Usage.lean",
+      "source_sha256": "1e43b8b0b65c317df019cb5aef227bacea14a8eedf7fa9c40e4e4c17f2141da4",
+      "object_sha256": "2b0334ee711d231f3104f8e1908718e8cfaae8cd0d41a94a12aeb17867f90fb5",
+      "log_sha256": "f30a24774b78df2565113ce0350de6bfd9c5ef4a8d12479d57e25de8e4e1b29e",
+      "exit": 0,
+      "direct_input_objects_sha256": {
+        "ConcreteSU2": "b4bbb4a4ed91a6bdfe0237791247dd359596680bc772c5dedd39b28d669c4022",
+        "Lean": "1c099f2b3587535ed451498b40390f140751d66760f5831dfe92ecd198968e74",
+        "Lean.DeclarationRange": "44d3a454d1f29f4e4267606be6bb445ffb6fe9d0ae9e07b828526b5a0649c152"
+      },
+      "comparison": {
+        "matched_semantic_lines": [
+          "USAGE_PASS headlines=17 project=250319 used=100168 outside=150151 modules=9469 modulesWithNoUsedDeclaration=2946"
+        ],
+        "same_order_as_release": true,
+        "duplicate_theorem_blocks": []
+      },
+      "rss_peak_mib": 2367.0,
+      "elapsed_seconds": 937.4,
+      "release_reference": "verification/usage.log",
+      "release_reference_sha256": "f30a24774b78df2565113ce0350de6bfd9c5ef4a8d12479d57e25de8e4e1b29e",
+      "manifest": "verification/joint-headlines.txt",
+      "manifest_sha256": "4a5d4eba5d143858d12466aa818c4bfe202e548fc208b87264932a857f492745",
+      "tables": {
+        "module_usage": {
+          "release_sha256": "f9db49e0d1b7bc8262ecb7f77b18f378db687e9ed87356c42010f560dac265dc",
+          "reproduced_sha256": "f9db49e0d1b7bc8262ecb7f77b18f378db687e9ed87356c42010f560dac265dc",
+          "rows_excluding_header": 9469,
+          "same_unique_keys": true,
+          "same_row_order": true,
+          "field_mismatches": {},
+          "release_framing": {
+            "bytes": 393636,
+            "LF": 9470,
+            "CRLF": 0,
+            "utf8_bom": false,
+            "ends_in_newline": true
+          },
+          "reproduced_framing": {
+            "bytes": 393636,
+            "LF": 9470,
+            "CRLF": 0,
+            "utf8_bom": false,
+            "ends_in_newline": true
+          },
+          "examples_of_field_mismatches": {}
+        },
+        "declaration_usage": {
+          "release_sha256": "1f16d6cbf7cd650c7edccd08f95967ce92cd7e36ec68cfdd081621aec126c5e9",
+          "reproduced_sha256": "9dc9a62a163d973cb37a94abc74280e7925a83a608e26b731a124d0202be4d2a",
+          "rows_excluding_header": 250319,
+          "same_unique_keys": true,
+          "same_row_order": true,
+          "field_mismatches": {
+            "source_line": 3
+          },
+          "release_framing": {
+            "bytes": 31994696,
+            "LF": 250320,
+            "CRLF": 0,
+            "utf8_bom": false,
+            "ends_in_newline": true
+          },
+          "reproduced_framing": {
+            "bytes": 31994696,
+            "LF": 250320,
+            "CRLF": 0,
+            "utf8_bom": false,
+            "ends_in_newline": true
+          },
+          "examples_of_field_mismatches": {
+            "source_line": [
+              [
+                "YM.Work.F05.PiDensity",
+                "YM.Work.F05.lprod",
+                "43",
+                "45"
+              ],
+              [
+                "YM.Work.F05.PiDensity",
+                "YM.Work.F05.piDensity",
+                "51",
+                "53"
+              ],
+              [
+                "YM.Work.F05.PiDensity",
+                "_private.YM.Work.F05.PiDensity.0.YM.Work.F05.lprodFin",
+                "17",
+                "19"
+              ]
+            ]
+          }
+        },
+        "declaration_status_counts": {
+          "used": 100151,
+          "outside": 150151,
+          "headline": 17
+        },
+        "modules_with_no_used_declaration": 2946,
+        "distinct_manifest_headlines": 17,
+        "checked_each_parent_chain_terminates_at_a_headline": true,
+        "edges_into_another_registered_headline": {
+          "release": 16,
+          "reproduced": 16
+        },
+        "headline_row_policy": "Every registered headline is printed with itself as witness and a blank parent; a displayed chain can stop at an intermediate headline before its original traversal root.",
+        "checked_module_totals_against_declarations": true,
+        "source_line_discrepancies_checked_against_pinned_source": [
+          {
+            "module": "YM.Work.F05.PiDensity",
+            "declaration": "YM.Work.F05.lprod",
+            "source": "YM/Work/F05/PiDensity.lean",
+            "pinned_source_git_blob": "7e709b997184522fb5e14f2b1ce1fde783383262",
+            "pinned_source_sha256": "cd3ec57d549b531ae10f2693a61f19fdb0f8f8ddedebfc3fd0730170e2862741",
+            "release_tsv_line": 43,
+            "reproduced_and_pinned_source_line": 45
+          },
+          {
+            "module": "YM.Work.F05.PiDensity",
+            "declaration": "YM.Work.F05.piDensity",
+            "source": "YM/Work/F05/PiDensity.lean",
+            "pinned_source_git_blob": "7e709b997184522fb5e14f2b1ce1fde783383262",
+            "pinned_source_sha256": "cd3ec57d549b531ae10f2693a61f19fdb0f8f8ddedebfc3fd0730170e2862741",
+            "release_tsv_line": 51,
+            "reproduced_and_pinned_source_line": 53
+          },
+          {
+            "module": "YM.Work.F05.PiDensity",
+            "declaration": "_private.YM.Work.F05.PiDensity.0.YM.Work.F05.lprodFin",
+            "source": "YM/Work/F05/PiDensity.lean",
+            "pinned_source_git_blob": "7e709b997184522fb5e14f2b1ce1fde783383262",
+            "pinned_source_sha256": "cd3ec57d549b531ae10f2693a61f19fdb0f8f8ddedebfc3fd0730170e2862741",
+            "release_tsv_line": 17,
+            "reproduced_and_pinned_source_line": 19
+          }
+        ],
+        "release_tables_unmodified": true
+      }
+    }
+  }
+}
