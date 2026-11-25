@@ -1,0 +1,47 @@
+{
+  "upstream_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "toolchain": "leanprover/lean4:v4.32.0",
+  "source": "NestedEuclideanShells.lean",
+  "source_sha256": "b0b70ce3544565966763667e58135fe7cdc2be9630eb624ef907414f2c26b10e",
+  "command": "lean -j1 --root=<source-directory> -o <output>/NestedEuclideanShells.olean <source-directory>/NestedEuclideanShells.lean",
+  "review_inputs": [
+    "WardFormulationAudit"
+  ],
+  "submission_inputs": [
+    "YM.Work.A13",
+    "YM.Push.STRESS_FLUX.Annular",
+    "YM.Work.A10"
+  ],
+  "exit": 0,
+  "axiom_reports": {
+    "YM.OctoberReview.outer_rotation_inner_translation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.OctoberReview.outer_translation_inner_rotation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.OctoberReview.mixed_stress_shell_commutator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.OctoberReview.nested_rotation_shells": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.OctoberReview.rotation_stress_shell_commutator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "local_inputs": [
+    "TranslationShells",
+    "EuclideanShellAlgebra"
+  ]
+}

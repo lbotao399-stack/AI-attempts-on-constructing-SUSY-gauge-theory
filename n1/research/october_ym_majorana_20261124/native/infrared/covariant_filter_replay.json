@@ -1,0 +1,36 @@
+{
+  "certificate": "filter_fourier_cert.cpp",
+  "sha256": "bdcc6e0aefd6800a6af645edd62174dfbb43c095dd3f8a1d6a4d9d0fcafc195d",
+  "compiler": "Apple clang 17.0.0 (clang-1700.6.4.2), arm64-apple-darwin25.5.0",
+  "libraries": {
+    "MPFR": "4.2.2",
+    "GMP": "6.3.0"
+  },
+  "build_from_certificate_directory": [
+    "c++",
+    "-std=c++17",
+    "-O2",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-ffp-contract=off",
+    "-I/opt/homebrew/include",
+    "filter_fourier_cert.cpp",
+    "-L/opt/homebrew/lib",
+    "-lmpfr",
+    "-lgmp",
+    "-o",
+    "/tmp/susy_filter_fourier_cert"
+  ],
+  "run": [
+    "/tmp/susy_filter_fourier_cert"
+  ],
+  "exit_code": 0,
+  "reported": {
+    "max_symbol_error": 1.05891516888e-10,
+    "nearest_alias": -0.256560260337,
+    "positive_alias_moment": 0.980661007199,
+    "weighted_numeric_error": 0.0620818407944
+  },
+  "analytic_tail_upper": 2e-07
+}
