@@ -302,6 +302,17 @@
         "native_corners": 0,
         "wilson_majorana": 0
       }
+    },
+    {
+      "commit": "bbccc42c684b547773c7362c1375eb33316516be",
+      "previous_assessment": "d3ac00fc1b443600d5d64b0abb8e76c9a85349e1",
+      "previous_assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b",
+      "summary": "Native fixed-charge action and gluino estimates, Wilson parity and signed source bounds, and the nested-shell comparison furnish further partial evidence. The complete interacting physical-source norm, the Wilson critical mass and the physical supercharge remain open. All existing scores are preserved.",
+      "route_point_deltas": {
+        "native_original": 0,
+        "native_corners": 0,
+        "wilson_majorana": 0
+      }
     }
   ],
   "evidence_branches": [
@@ -446,6 +457,12 @@
     {
       "pull_request": 53,
       "commit": "f39f4413441725cbc7828702b117db46aad57ef9",
+      "state_at_assessment": "open",
+      "branch": "work/27-october-ym-majorana"
+    },
+    {
+      "pull_request": 53,
+      "commit": "bbccc42c684b547773c7362c1375eb33316516be",
       "state_at_assessment": "open",
       "branch": "work/27-october-ym-majorana"
     }
@@ -7169,6 +7186,216 @@
       "pull_request": 53,
       "kind": "finite_certificate",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f39f4413441725cbc7828702b117db46aad57ef9/n1/research/october_ym_majorana_20261124/wilson/signed_window/verify_nested_supercurrent.py"
+    },
+    {
+      "id": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/wilson/signed_window/ground_state_wilson_parity_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/ground_state_wilson_parity_review.md",
+      "commit": "bbccc42c684b547773c7362c1375eb33316516be",
+      "blob_sha": "4ad1a4a82241561c02bb7df5861e3c10609df5db",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bbccc42c684b547773c7362c1375eb33316516be/n1/research/october_ym_majorana_20261124/wilson/signed_window/ground_state_wilson_parity_review.md"
+    },
+    {
+      "id": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/wilson/signed_window/rare_spatial_boxes_negative_gap_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/rare_spatial_boxes_negative_gap_review.md",
+      "commit": "bbccc42c684b547773c7362c1375eb33316516be",
+      "blob_sha": "7c3f5ec12afbffbf0b9b0deb360e748514cce86c",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bbccc42c684b547773c7362c1375eb33316516be/n1/research/october_ym_majorana_20261124/wilson/signed_window/rare_spatial_boxes_negative_gap_review.md"
+    },
+    {
+      "id": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/wilson/signed_window/joint_spatial_plaquette_caps_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/joint_spatial_plaquette_caps_review.md",
+      "commit": "bbccc42c684b547773c7362c1375eb33316516be",
+      "blob_sha": "7eee2861c0d42cef2916f784c8733049aa9b955c",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bbccc42c684b547773c7362c1375eb33316516be/n1/research/october_ym_majorana_20261124/wilson/signed_window/joint_spatial_plaquette_caps_review.md"
+    },
+    {
+      "id": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/wilson/signed_window/quantitative_ground_parity_upper_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/quantitative_ground_parity_upper_review.md",
+      "commit": "bbccc42c684b547773c7362c1375eb33316516be",
+      "blob_sha": "f5fef15ca2d33edc2b8cc55a5056425e2733cb67",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bbccc42c684b547773c7362c1375eb33316516be/n1/research/october_ym_majorana_20261124/wilson/signed_window/quantitative_ground_parity_upper_review.md"
+    },
+    {
+      "id": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/wilson/signed_window/arbitrary_time_signed_cofactor_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/arbitrary_time_signed_cofactor_review.md",
+      "commit": "bbccc42c684b547773c7362c1375eb33316516be",
+      "blob_sha": "8f3c4e6cbf3c49757aa0241b906a2826dbe85678",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bbccc42c684b547773c7362c1375eb33316516be/n1/research/october_ym_majorana_20261124/wilson/signed_window/arbitrary_time_signed_cofactor_review.md"
+    },
+    {
+      "id": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/wilson/signed_window/spatial_gap_temporal_fugacity_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/spatial_gap_temporal_fugacity_review.md",
+      "commit": "bbccc42c684b547773c7362c1375eb33316516be",
+      "blob_sha": "2c26d210e91cbe50c76a7f3b8accf615995b3e82",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bbccc42c684b547773c7362c1375eb33316516be/n1/research/october_ym_majorana_20261124/wilson/signed_window/spatial_gap_temporal_fugacity_review.md"
+    },
+    {
+      "id": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/native/infrared/covariant_filter_coercivity_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/covariant_filter_coercivity_review.md",
+      "commit": "bbccc42c684b547773c7362c1375eb33316516be",
+      "blob_sha": "9ea24cf84d1881044397a0809f74d2fbbf76c494",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bbccc42c684b547773c7362c1375eb33316516be/n1/research/october_ym_majorana_20261124/native/infrared/covariant_filter_coercivity_review.md"
+    },
+    {
+      "id": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/native/infrared/filter_fourier_cert.cpp",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/filter_fourier_cert.cpp",
+      "commit": "bbccc42c684b547773c7362c1375eb33316516be",
+      "blob_sha": "5cf470bd9db7364f0d676f6bb95ff4d91b0414bf",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bbccc42c684b547773c7362c1375eb33316516be/n1/research/october_ym_majorana_20261124/native/infrared/filter_fourier_cert.cpp"
+    },
+    {
+      "id": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/native/infrared/logarithmic_plaquette_self_duality_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/logarithmic_plaquette_self_duality_review.md",
+      "commit": "bbccc42c684b547773c7362c1375eb33316516be",
+      "blob_sha": "408aeef68520ebc6873bf5011c98eea304686bce",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bbccc42c684b547773c7362c1375eb33316516be/n1/research/october_ym_majorana_20261124/native/infrared/logarithmic_plaquette_self_duality_review.md"
+    },
+    {
+      "id": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/native/infrared/ordered_site_mass_action_gap_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/ordered_site_mass_action_gap_review.md",
+      "commit": "bbccc42c684b547773c7362c1375eb33316516be",
+      "blob_sha": "29af59026c63234a4a4f003d30af3d9b0d81a32e",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bbccc42c684b547773c7362c1375eb33316516be/n1/research/october_ym_majorana_20261124/native/infrared/ordered_site_mass_action_gap_review.md"
+    },
+    {
+      "id": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/native/infrared/physical_gluino_bubble_projector_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/physical_gluino_bubble_projector_review.md",
+      "commit": "bbccc42c684b547773c7362c1375eb33316516be",
+      "blob_sha": "914a56c71bf7ca3fdcb8613c0399be05d69b6ed2",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bbccc42c684b547773c7362c1375eb33316516be/n1/research/october_ym_majorana_20261124/native/infrared/physical_gluino_bubble_projector_review.md"
+    },
+    {
+      "id": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/native/infrared/higher_charge_action_gap.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/higher_charge_action_gap.md",
+      "commit": "bbccc42c684b547773c7362c1375eb33316516be",
+      "blob_sha": "a1c1369ef15f5bccdb44b6a5c4c5ae9e35db8749",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bbccc42c684b547773c7362c1375eb33316516be/n1/research/october_ym_majorana_20261124/native/infrared/higher_charge_action_gap.md"
+    },
+    {
+      "id": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/native/infrared/higher_charge_action_gap_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/higher_charge_action_gap_review.md",
+      "commit": "bbccc42c684b547773c7362c1375eb33316516be",
+      "blob_sha": "a8092533a71cc0cfe2e6c681a410b8093836ab87",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bbccc42c684b547773c7362c1375eb33316516be/n1/research/october_ym_majorana_20261124/native/infrared/higher_charge_action_gap_review.md"
+    },
+    {
+      "id": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/native/infrared/charge_one_optimal_lattice_scale_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/charge_one_optimal_lattice_scale_review.md",
+      "commit": "bbccc42c684b547773c7362c1375eb33316516be",
+      "blob_sha": "0cc8bb102075c1a832784b45621002ee951c596a",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bbccc42c684b547773c7362c1375eb33316516be/n1/research/october_ym_majorana_20261124/native/infrared/charge_one_optimal_lattice_scale_review.md"
+    },
+    {
+      "id": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/native/infrared/simultaneous_massive_charge_one_radius.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/simultaneous_massive_charge_one_radius.md",
+      "commit": "bbccc42c684b547773c7362c1375eb33316516be",
+      "blob_sha": "11f6a3d7d3636d30576eb9b5dd1559476374ee57",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bbccc42c684b547773c7362c1375eb33316516be/n1/research/october_ym_majorana_20261124/native/infrared/simultaneous_massive_charge_one_radius.md"
+    },
+    {
+      "id": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/native/infrared/simultaneous_massive_charge_one_radius_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/simultaneous_massive_charge_one_radius_review.md",
+      "commit": "bbccc42c684b547773c7362c1375eb33316516be",
+      "blob_sha": "10b04a2c968748f4ebc1b8f287b12e0f7221b471",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bbccc42c684b547773c7362c1375eb33316516be/n1/research/october_ym_majorana_20261124/native/infrared/simultaneous_massive_charge_one_radius_review.md"
+    },
+    {
+      "id": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/native/infrared/physical_bpst_weyl_limit_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/physical_bpst_weyl_limit_review.md",
+      "commit": "bbccc42c684b547773c7362c1375eb33316516be",
+      "blob_sha": "4525a74e5df9e88f55a01f787f8dd65ff113ec81",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bbccc42c684b547773c7362c1375eb33316516be/n1/research/october_ym_majorana_20261124/native/infrared/physical_bpst_weyl_limit_review.md"
+    },
+    {
+      "id": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/wilson/signed_window/mesoscopic_shear_spectrum_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/mesoscopic_shear_spectrum_review.md",
+      "commit": "bbccc42c684b547773c7362c1375eb33316516be",
+      "blob_sha": "8c0972e498eb8cae86bf1416882bdb9cbf949ee2",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bbccc42c684b547773c7362c1375eb33316516be/n1/research/october_ym_majorana_20261124/wilson/signed_window/mesoscopic_shear_spectrum_review.md"
+    },
+    {
+      "id": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/wilson/signed_window/thermal_parity_low_energy_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/thermal_parity_low_energy_review.md",
+      "commit": "bbccc42c684b547773c7362c1375eb33316516be",
+      "blob_sha": "0127054d31e2d405837299188a60cc6dcfec904b",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bbccc42c684b547773c7362c1375eb33316516be/n1/research/october_ym_majorana_20261124/wilson/signed_window/thermal_parity_low_energy_review.md"
+    },
+    {
+      "id": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/october/NestedEuclideanShells.lean",
+      "path": "n1/research/october_ym_majorana_20261124/october/NestedEuclideanShells.lean",
+      "commit": "bbccc42c684b547773c7362c1375eb33316516be",
+      "blob_sha": "f98dd6f343d1fd70a02caceeec3020804f4ec993",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "formal_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bbccc42c684b547773c7362c1375eb33316516be/n1/research/october_ym_majorana_20261124/october/NestedEuclideanShells.lean"
+    },
+    {
+      "id": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/wilson/signed_window/mesoscopic_shear_spectrum.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/mesoscopic_shear_spectrum.md",
+      "commit": "bbccc42c684b547773c7362c1375eb33316516be",
+      "blob_sha": "912146149867c5f93776b7f676416eea12cc7d3a",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bbccc42c684b547773c7362c1375eb33316516be/n1/research/october_ym_majorana_20261124/wilson/signed_window/mesoscopic_shear_spectrum.md"
     }
   ],
   "milestones": [
@@ -8707,6 +8934,11 @@
           "source": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a:n1/research/stage25_20261124/source_transfer_theorem.md",
           "sections": "2, 3, 4, 5, 6, 7",
           "scope": ""
+        },
+        {
+          "source": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/wilson/signed_window/ground_state_wilson_parity_review.md",
+          "sections": "The result with its stated measure, normalization and scale.",
+          "scope": "Physical ground transfer in both fermion parity sectors and the strictly positive mass bound."
         }
       ],
       "dependencies": [
@@ -9320,6 +9552,26 @@
           "source": "f39f4413441725cbc7828702b117db46aad57ef9:n1/research/october_ym_majorana_20261124/wilson/signed_window/thermal_antipode_ward_rank.md",
           "sections": "The theorem and its stated scale, source and mass hypotheses.",
           "scope": "Exact reflection and real-analytic exceptional sets for the original projected estimator."
+        },
+        {
+          "source": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/wilson/signed_window/rare_spatial_boxes_negative_gap_review.md",
+          "sections": "The result with its stated measure, normalization and scale.",
+          "scope": "True negative bare-mass exclusion on the specified logarithmic interval."
+        },
+        {
+          "source": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/wilson/signed_window/joint_spatial_plaquette_caps_review.md",
+          "sections": "The result with its stated measure, normalization and scale.",
+          "scope": "Explicit sufficient constant from the joint face probability in the signed interval."
+        },
+        {
+          "source": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/wilson/signed_window/quantitative_ground_parity_upper_review.md",
+          "sections": "The result with its stated measure, normalization and scale.",
+          "scope": "Fine-unit upper bound for even and odd ground splitting and both thermal sectors at any vanishing bare mass."
+        },
+        {
+          "source": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/wilson/signed_window/spatial_gap_temporal_fugacity_review.md",
+          "sections": "The result with its stated measure, normalization and scale.",
+          "scope": "Dynamical lower bound on the odd physical energy at zero bare mass using the two temporal spin seams."
         }
       ],
       "dependencies": [
@@ -13844,6 +14096,46 @@
           "source": "f39f4413441725cbc7828702b117db46aad57ef9:n1/research/october_ym_majorana_20261124/native/infrared/fixed_physical_chiral_activation_review.md",
           "sections": "The theorem and its stated scale, source and mass hypotheses.",
           "scope": "Exact activation for fixed physical chiral rows under the cold scaling hypothesis."
+        },
+        {
+          "source": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/wilson/signed_window/arbitrary_time_signed_cofactor_review.md",
+          "sections": "The result with its stated measure, normalization and scale.",
+          "scope": "All signed complementary minors on the proved mass interval and arbitrary thermal period."
+        },
+        {
+          "source": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/native/infrared/covariant_filter_coercivity_review.md",
+          "sections": "The result with its stated measure, normalization and scale.",
+          "scope": "All unitary covariantizations of the literal scalar symbol, including the constants and reciprocal image control."
+        },
+        {
+          "source": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/native/infrared/filter_fourier_cert.cpp",
+          "sections": "The result with its stated measure, normalization and scale.",
+          "scope": "The directed-rounding numerical inequalities for the original scalar Fourier coefficients."
+        },
+        {
+          "source": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/native/infrared/logarithmic_plaquette_self_duality_review.md",
+          "sections": "The result with its stated measure, normalization and scale.",
+          "scope": "Native self-duality estimates under the paper’s stated charge and conditioning hypotheses."
+        },
+        {
+          "source": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/native/infrared/ordered_site_mass_action_gap_review.md",
+          "sections": "The result with its stated measure, normalization and scale.",
+          "scope": "Ordered low-coupling activation for two separated site-mass insertions."
+        },
+        {
+          "source": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/native/infrared/physical_gluino_bubble_projector_review.md",
+          "sections": "The result with its stated measure, normalization and scale.",
+          "scope": "The physical heat supertrace and local zero-cluster projector in a shrinking charge-one instanton."
+        },
+        {
+          "source": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/native/infrared/higher_charge_action_gap.md",
+          "sections": "The result with its stated measure, normalization and scale.",
+          "scope": "Fixed higher-charge optimal sublevels and the non-obligatory physical gluino gap on irreducible limits."
+        },
+        {
+          "source": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/native/infrared/higher_charge_action_gap_review.md",
+          "sections": "The result with its stated measure, normalization and scale.",
+          "scope": "Independent checks of higher-charge stability, compactness, energy scaling and Dirac resolvent convergence."
         }
       ],
       "dependencies": [
@@ -14201,6 +14493,21 @@
           "source": "a0807675f124c27be485c4fbb7f84976ba4956c5:n1/weak_coupling_measure.md",
           "sections": "1–4",
           "scope": "Original native measure, fixed lattice size: exact small-coupling partition asymptotics and cancellation of the leading signed Ward term. No uniform physical-spacing limit is established."
+        },
+        {
+          "source": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/native/infrared/charge_one_optimal_lattice_scale_review.md",
+          "sections": "The result with its stated measure, normalization and scale.",
+          "scope": "Two-sided sharp order of the charge-one classical action infimum and its physical core scale."
+        },
+        {
+          "source": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/native/infrared/simultaneous_massive_charge_one_radius.md",
+          "sections": "The result with its stated measure, normalization and scale.",
+          "scope": "Normalized positive massive charge-one and complete-source laws in the specified simultaneous cold regime."
+        },
+        {
+          "source": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/native/infrared/simultaneous_massive_charge_one_radius_review.md",
+          "sections": "The result with its stated measure, normalization and scale.",
+          "scope": "Independent check of the sector heat determinant and the fine-charge partition estimate."
         }
       ],
       "dependencies": [
@@ -14432,6 +14739,16 @@
           "source": "f39f4413441725cbc7828702b117db46aad57ef9:n1/research/october_ym_majorana_20261124/wilson/signed_window/arbitrary_physical_time_cuts_review.md",
           "sections": "The theorem and its stated scale, source and mass hypotheses.",
           "scope": "Signed bounds for arbitrary joint spatial gauge readouts on finitely many time slices."
+        },
+        {
+          "source": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/native/infrared/physical_bpst_weyl_limit_review.md",
+          "sections": "The result with its stated measure, normalization and scale.",
+          "scope": "Physical unshifted spectral convergence to the flat exterior and the centered charge-one core profile on minimizing sequences."
+        },
+        {
+          "source": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/wilson/signed_window/mesoscopic_shear_spectrum_review.md",
+          "sections": "The result with its stated measure, normalization and scale.",
+          "scope": "The signed stress shear spectrum at shrinking physical separations."
         }
       ],
       "dependencies": [
@@ -15210,7 +15527,13 @@
           "next_action": "Specify the vacuum-sector selection and prove the infrared condition actually needed for the charge-limit estimates."
         }
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "source": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/wilson/signed_window/thermal_parity_low_energy_review.md",
+          "sections": "The result with its stated measure, normalization and scale.",
+          "scope": "Low-energy opposite-parity thermal spectral weight and its stated fine energy scale."
+        }
+      ],
       "dependencies": [
         "D08",
         "D11"
@@ -16907,6 +17230,16 @@
           "source": "f39f4413441725cbc7828702b117db46aad57ef9:n1/research/october_ym_majorana_20261124/october/EuclideanShellAlgebra.lean",
           "sections": "The theorem and its stated scale, source and mass hypotheses.",
           "scope": "Rotation–translation bracket and differentiated-field angular stress shell on the pure October quotient."
+        },
+        {
+          "source": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/october/NestedEuclideanShells.lean",
+          "sections": "The result with its stated measure, normalization and scale.",
+          "scope": "Mixed rotation and translation stress shells and nested rotations in the external pure Yang–Mills comparison."
+        },
+        {
+          "source": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/wilson/signed_window/mesoscopic_shear_spectrum.md",
+          "sections": "The result with its stated measure, normalization and scale.",
+          "scope": "Resolved shear covariance on the free tangent limit of the original split current."
         }
       ],
       "dependencies": [
