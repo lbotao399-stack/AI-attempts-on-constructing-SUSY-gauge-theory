@@ -1,0 +1,31 @@
+{
+  "source": "MatchedTracePositivity.lean",
+  "source_sha256": "0eedcbfc449ad135e7c3672735b7cc27d78633b3d8d3fcd39e31528dc035d90c",
+  "local_object_sha256": "fa710910065d3a2342290ac8847dd3173648cf238c95a16775a199d08c802907",
+  "log_sha256": "188275a6a47b0f8a6a3958d27fb00f5f53dba1b43731e887385fa6a1cd23e452",
+  "written_proof": "matched_trace_positivity.md",
+  "written_proof_sha256": "0297c53422c6d18808c04579a73d6e11654b6e1a48a8bd2f05cb533e0f3b83fb",
+  "upstream_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "toolchain": "leanprover/lean4:v4.32.0",
+  "archive_objects_manifest_sha256": "423f27512e6533da940e4e5893034bfd713a7fbeb086dd6b5f09547f23cf7ffc",
+  "exit": 0,
+  "warnings": 0,
+  "axioms": {
+    "OctoberRecovery.trace_support_above": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.six_reflected_minors": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.matched_wilson_cutoff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "The cutoff result uses original trace labels, reflected first leg, full-mesh reads, support in radius-1/64 balls at times (j+1)/16, exact translations of the test functions and eight strictly positive mixed diagonal readings. The mixed cross-pair identities are derived using OS.sym_time and translation invariance of the actual product point volume."
+}

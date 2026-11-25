@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "source": "OctoberWeakScaleSeries.lean",
+  "source_sha256": "575abe9aedc14d0abcb7cb485d5f636b905d837231eab09603477adeca16f60f",
+  "submission_revision": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "lean_commit": "8c9756b28d64dab099da31a4c09229a9e6a2ef35",
+  "object_sha256": "5212615d5864728b4c1f93e87096dbccc40c065f5cff78648bb75c1c7fd07b21",
+  "log_sha256": "5e821b438fb14c5721a7009c7ffd8a4e2d2dab9b4c446c1ddc03e5171125f1c6",
+  "reports": [
+    "'OctoberRecovery.weak_forecast_series' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OctoberRecovery.weak_rows_across_levels' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}

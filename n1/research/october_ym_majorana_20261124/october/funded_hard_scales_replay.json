@@ -1,0 +1,46 @@
+{
+  "source": "FundedHardScales.lean",
+  "source_sha256": "b72528ac780d5579d191e3bf9204cbea42cdf96633a40550f30ff4bcbdc64080",
+  "note": "funded_hard_scales.md",
+  "note_sha256": "5fb869a2e458b10d06331f019efa4a5b6f9ff8ba581e76851ee053acdb373620",
+  "local_object_sha256": "39ae40138e5f795d84151c0fc038883c112f623282ae8f9ea56461eec476cc7b",
+  "log_sha256": "f3ed9c21674da3cde91c9af1e3c954f3ad08c7707fbf527b73d90d9e24cc9ee9",
+  "upstream_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "toolchain": "leanprover/lean4:v4.32.0",
+  "direct_import_objects_sha256": {
+    "FundedActivityTails.olean": "97a6c0c2d31f5053e9dbaec07eca0453453e09dfc981dd0439ba5daca54f5d86",
+    "Terms.olean": "833c0c282e613bfbd61faa9cbf5431d9379793833c189b40cc0ed2d7ca74a41b",
+    "Lagoon.olean": "683b2e316b057a231267556bc8034fcb346cc7c2acff3c933f8b4b3b604e146a",
+    "PSeries.olean": "4b0d7179cd1284e8a3c7142f01ea09ce8c0b399ac84962d1e37e40afaf061876"
+  },
+  "pinned_source_links_checked": 12,
+  "exit": 0,
+  "warnings": 0,
+  "axioms": {
+    "OctoberRecovery.hard_gaussian_square": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.funded_hard_cap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.hard_scale_summable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.funded_hard_supplier": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.funded_hard_series": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}
