@@ -1,0 +1,14 @@
+{
+  "status": "partial",
+  "submission_revision": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "release_manifest_sha256": "423f27512e6533da940e4e5893034bfd713a7fbeb086dd6b5f09547f23cf7ffc",
+  "present_source_objects_manifest_sha256": "bc3b385ed06053fb02451954f417604823fc28ca933cfde03550233ba4646d3f",
+  "comparer_source_sha256": "3c9c19b5031deb6193803de483c940465aacd9d75164e486be841272883c80a4",
+  "release_objects": 9470,
+  "source_objects_checked": 8348,
+  "byte_identical": 7330,
+  "byte_different_with_equal_declarations": 1018,
+  "declarations_checked_in_byte_different_objects": 32526,
+  "missing": 1122,
+  "scope": "Public .olean files. For byte-different objects, compare module and import fields, declaration names, all ConstantInfo fields, types, theorem/definition/opaque bodies and recursor rule expressions including binder names and annotations, plus extension names and entry counts. Extension payloads are outside this comparison."
+}
