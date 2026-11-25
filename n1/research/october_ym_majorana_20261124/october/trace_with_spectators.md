@@ -1,0 +1,24 @@
+# Recovering the leading October stress-trace product with separated spectators
+
+Take one final $SU(2)$ witness of the October construction and its physical OPE reader. Use the centered trace $\Theta$ of that witness in every correlation, including those in other phases. Let $s$ be any character phase or the unselected table and $B$ a fixed exterior word with all insertions separated from each other and from the origin by a positive distance. For a unit Euclidean vector $n$, set $x_\pm=\pm rn/2$. With the source's unit reference spacing, the following short-distance limit holds:
+$$
+ \lim_{r\downarrow0} r^8\log^2(1/r)\,
+       \langle\Theta(x_+)\Theta(x_-) B\rangle_s
+       =\frac{9}{\pi^4}\langle B\rangle_s .
+ \tag{1}
+$$
+The convergence is uniform in $s$ and $n$ for these fixed exterior positions. In particular the subtraction of the factorized term built from the selected vacuum two-point function removes the entire degree-three truncation. More precisely, for every $\epsilon>0$ and all sufficiently small $r>0$,
+$$
+ \left|\langle\Theta(x_+)\Theta(x_-)B\rangle_s
+   -\langle\Theta(x_+)\Theta(x_-)\rangle_{\rm selected}\langle B\rangle_s\right|
+ \le (1+|\langle B\rangle_s|)r^{-4-\epsilon}.
+ \tag{2}
+$$
+
+**Degree three.** For a simple group every physical field of filtration degree at most three is a multiple of the unit. The one-field sector is the invariant free curvature-jet quotient: the first curvature has degree two, its first derivative degree three, the adjoint has no invariant covector, and two curvatures first enter in degree four. The submitted linear comparison gives complex dimension one in each of these filtered spaces. Unit insertion has expectation one, so the physical unit spans each. In the source this is the argument of [first_grade](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Trace2/Transfer.lean#L31-L36).
+
+For the two fixed degree-four trace labels the reader assembles its truncation in the space of filtered degree three before it reads any exterior word. Thus its packet at $(x_+,x_-;0)$ equals a single scalar times the degree-three unit. Write this scalar as $z$ for the given pair. Linearity of the actual spectator evaluation and its unit identity make the truncation equal to $z\langle B\rangle_s$. The same packet evaluated without spectators in the selected phase equals $z$. Neither the pairing with a phase nor normalization of $B$ enters the choice of that scalar. [Packet assembly and evaluation](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/OPE/Orbits/System.lean#L27-L59) · [Unit identity](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/OPE/Schemes/Rearrange.lean#L25-L26)
+
+**Remainder.** The distances of the two cluster points from the center are $r/2$, and their mutual distance is $r$. Apply the submitted separated OPE with $D=3$, total weight $4+4$, and the given exterior clearance. The power of its bound is $3+1-8-\epsilon=-4-\epsilon$. Apply it again with the same cluster, empty exterior word and selected phase. Take the smaller of the two radii. The triangle inequality after multiplication of the latter bound by $|\langle B\rangle_s|$ gives (2). The exterior expectation is uniformly bounded for fixed distinct positions by character continuity and compactness. The mixed state is their probability average. Taking $0<\epsilon<4$ gives $r^{4-\epsilon}\log^2(1/r)\to0$. The selected trace law has coefficient $3\dim SU(2)/\pi^4=9/\pi^4$ and holds in all directions as a punctured-neighborhood limit. This proves (1). [Uniform OPE radius](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/checks/OPESpec.lean) · [Leading trace and common witness](reconstruction.md)
+
+Equation (1) also holds in the iterated smeared Wilson lattice limit for the unselected table. For each fixed $r$ first use smooth tests of integral one supported near these separate points with disjoint closures, including the exterior points. Choose registered representatives for the finitely many fields by surjectivity of the submitted field projection. Take the full fine-mesh limit at each volume and then the prescribed extracted volume limit for each such test. Shrinking these test supports at fixed $r$ recovers the stated separated value by smoothness. Finally take $r\downarrow0$. This order needs no pointwise lattice convergence and changes no contact prescription. [Public lattice limit and reconstruction](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/HierarchyBridge.lean)

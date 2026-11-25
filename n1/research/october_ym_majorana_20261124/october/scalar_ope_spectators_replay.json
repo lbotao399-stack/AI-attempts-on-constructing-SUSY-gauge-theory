@@ -1,0 +1,26 @@
+{
+  "upstream_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "toolchain": "leanprover/lean4:v4.32.0",
+  "stage": "Degree-three physical packet, unit evaluation and separated spectator remainder",
+  "source": "ScalarOPEWithSpectators.lean",
+  "source_sha256": "526834a814a4d54c84718f8e1b5d0a82c0d5fed21f5a84966c7cb64060d210b6",
+  "local_object_sha256": "eb0d6b65ec8bdd5bbb046952e158fea1e351b7ac4b4e64b9607a2d7b526d8ca8",
+  "exit": 0,
+  "axioms": {
+    "YM.OctoberReview.grade_three_packet_scalar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.OctoberReview.grade_three_truncated": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.OctoberReview.grade_three_factorization": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}
