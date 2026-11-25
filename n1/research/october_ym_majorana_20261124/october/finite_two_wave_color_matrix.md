@@ -34,3 +34,5 @@ $$
 $$
 
 Both momenta and both directions stay fixed throughout the calculation. [Lean proof](OctoberColorMatrix.lean)
+
+On the original top Wilson path, this color decomposition holds together with the two lattice Ward identities and descends to the quotient by site gradients. [Quotient dimension and direction dependence](finite_wilson_ward_identity.md)

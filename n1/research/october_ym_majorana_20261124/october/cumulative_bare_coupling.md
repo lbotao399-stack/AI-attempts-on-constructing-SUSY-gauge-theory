@@ -42,3 +42,5 @@ $$
 $$
 
 The clock's stage $J_{s+1}$ tends to infinity and $\mathrm{drift}_{s+1}/\log L_s\le J_{s+1}^{-2}$. Dividing the sum by $S.\mathrm{scale}(n)$ gives zero in the limit. The bounded coarse target also disappears after this division. Thus the reference determinant sum divided by the negative bare coupling of any successful trial tends to one, including when its target and torus vary with $N$. The comparison determines the common leading divergence. [Tuned trajectories](OctoberTunedBareCoupling.lean) · [Scope review](determinant_windows_and_tuning_scope_review.md)
+
+At a fixed cutoff and period, subtracting two trial recursions cancels the common one-loop entry exactly. The summable error in the physical-period measurement and the remaining change caused by the different coarse targets have separate estimates. [Finite-period error](physical_period_error_tails.md#removing-the-finite-period-error-at-every-cutoff) · [Change of target](retuned_coupling_separation.md)

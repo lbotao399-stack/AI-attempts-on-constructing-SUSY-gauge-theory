@@ -139,6 +139,12 @@ MEASUREMENT_DECLARATIONS = {
     "OctoberTunedBareCoupling": ("Stationary.tuned_bare_coupling",),
     "OctoberColorMatrix": ("Stationary.invariant_color_pair", "Stationary.finite_two_wave_color_matrix"),
     "OctoberFundedColor": ("Stationary.bare_transverse_color", "Stationary.funded_transverse_color"),
+    "OctoberDeterminantVolumeLimit": ("Stationary.determinant_volume_limit",),
+    "OctoberUniformVolume": ("Stationary.uniform_volume_intervals",),
+    "OctoberGradientKernel": ("Stationary.gradient_kernel_const", "Stationary.wilson_gauge_quotient_rank"),
+    "OctoberFiniteWard": ("Stationary.finite_wilson_hessian_ward", "Stationary.finite_wilson_plane_ward"),
+    "OctoberFinitePolarization": ("Stationary.opposite_wave_real", "Stationary.wilson_wave_permutation"),
+    "OctoberTuningSeparation": ("tuned_coupling_separation",),
 }
 STATIONARY_DECLARATIONS.update(MEASUREMENT_DECLARATIONS)
 JOINT_STATIONARY_DECLARATIONS.update(MEASUREMENT_DECLARATIONS)
