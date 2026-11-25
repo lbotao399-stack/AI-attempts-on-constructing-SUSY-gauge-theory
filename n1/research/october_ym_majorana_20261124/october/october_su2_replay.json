@@ -1,0 +1,28 @@
+{
+  "source": "OctoberSU2.lean",
+  "source_sha256": "3a2f8118ade8b717463059ef779cbd247a27cf53d6c1cd0c47ba88356d40c214",
+  "local_object_sha256": "421234fc3b36969b6d7b00ae4ac17308445c754a635445c245f6ba598e6573c5",
+  "log_sha256": "188c125c396861531543e15ab8ca846b8ef7617134039c433070066b04a2c11d",
+  "upstream_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "toolchain": "leanprover/lean4:v4.32.0",
+  "archive_objects_manifest_sha256": "423f27512e6533da940e4e5893034bfd713a7fbeb086dd6b5f09547f23cf7ffc",
+  "direct_import_objects_sha256": {
+    "OctoberEndpoints.olean": "d79d77af17f85017786f84b634fa27f7e37a57f9db737d18d43ec7b6c2ceb5c5",
+    "SU2Dimension.olean": "d8fe11ed165c1ccca636a9598c0bff7574781ebbb1f2f10a1e427d28316084fd",
+    "ConcreteSU2.olean": "b4bbb4a4ed91a6bdfe0237791247dd359596680bc772c5dedd39b28d669c4022"
+  },
+  "exit": 0,
+  "warnings": 0,
+  "axioms": {
+    "OctoberRecovery.su2_funded_observables": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.su2_theory": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

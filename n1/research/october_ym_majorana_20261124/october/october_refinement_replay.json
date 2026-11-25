@@ -1,0 +1,18 @@
+{
+  "source": "OctoberRefinement.lean",
+  "source_sha256": "613656bfab35444e12d05864a0235c00ac9969efd6be71c054fe17ab245e808a",
+  "local_object_sha256": "eee33bf14540629a45fbd050964c1ff0d8f849fe5f086f6964d775b6c85fc294",
+  "log_sha256": "9f6c3f7158f55f7414e552bab79c4fc684d175de427912fc2d2b83fb58a4cd72",
+  "upstream_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "toolchain": "leanprover/lean4:v4.32.0",
+  "archive_objects_manifest_sha256": "423f27512e6533da940e4e5893034bfd713a7fbeb086dd6b5f09547f23cf7ffc",
+  "exit": 0,
+  "warnings": 0,
+  "axioms": {
+    "OctoberRecovery.funded_refinements": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

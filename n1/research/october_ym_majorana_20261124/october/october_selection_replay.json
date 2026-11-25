@@ -1,0 +1,33 @@
+{
+  "source": "OctoberSelection.lean",
+  "source_sha256": "4f4f4f7d756c94be668a92ee7a0ec1d3a2ad7ed9e51e1678c938b9b4a61f8bd3",
+  "local_object_sha256": "511f0314797d4d6d06955444b75beb4221ef37618a732dfaa4d2463e2872540e",
+  "log_sha256": "7a1d674b055c8857f64aa46f3996e71eefe1dea6a2816ebb4be0d79d9c948b4c",
+  "upstream_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "toolchain": "leanprover/lean4:v4.32.0",
+  "archive_objects_manifest_sha256": "423f27512e6533da940e4e5893034bfd713a7fbeb086dd6b5f09547f23cf7ffc",
+  "exit": 0,
+  "warnings": 0,
+  "axioms": {
+    "OctoberRecovery.select_wilson_run": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.source_run_selection": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.source_run_selection_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.native_bill_on_history": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

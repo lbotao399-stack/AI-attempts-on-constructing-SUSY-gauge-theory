@@ -1,0 +1,26 @@
+{
+  "source_release": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "review_release": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "lean_version": "4.32.0",
+  "lean_commit": "8c9756b28d64dab099da31a4c09229a9e6a2ef35",
+  "module": "OctoberAcceptance.lean",
+  "source_sha256": "1116977bd312912b325bf414fbf32cb6bd041a063c44dd6db7ce1cb7a78c1f8e",
+  "olean_sha256": "cbd672b8cbe7c2f4c89371fa7d155c058765613dbda3232f7ea4a523181192fd",
+  "log_sha256": "bdb18b208dffbb278b4c540f7298f28f531ee4a287fbb3210e614cc23831aabc",
+  "exit_code": 0,
+  "warnings": 0,
+  "errors": 0,
+  "axiom_reports": [
+    "OctoberRecovery.finite_law_and_mass",
+    "OctoberRecovery.accepted_from_source_witness"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "direct_imports": [
+    "AcceptanceSpec"
+  ],
+  "per_witness_binders_and_type_match_committee": true
+}
