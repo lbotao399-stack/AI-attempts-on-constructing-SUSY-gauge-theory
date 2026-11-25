@@ -423,6 +423,28 @@
         "native_corners": 0,
         "wilson_majorana": 0
       }
+    },
+    {
+      "commit": "f2a2ca95816b10b25576bcfed1cb36466dc5acb1",
+      "previous_assessment": "548321c0d44bf166c895ad11d69bf25978425a54",
+      "previous_assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b",
+      "summary": "Matched positive Wilson event at physical singular resolution and four-dimensional mesoscopic spectral density.",
+      "route_point_deltas": {
+        "native_original": 0,
+        "native_corners": 0,
+        "wilson_majorana": 0
+      }
+    },
+    {
+      "commit": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52",
+      "previous_assessment": "f2a2ca95816b10b25576bcfed1cb36466dc5acb1",
+      "previous_assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b",
+      "summary": "Full physical thermal Ward numerator upper bound at every vanishing Wilson mass. A zero with controlled signed sources is still open. The all-antiperiodic sea has the unrestricted joint microscopic curvature and gluino limit. The native kernel result retains its mesoscopic resolution.",
+      "route_point_deltas": {
+        "native_original": 0,
+        "native_corners": 0,
+        "wilson_majorana": 0
+      }
     }
   ],
   "evidence_branches": [
@@ -635,6 +657,18 @@
       "commit": "8f1cf45b377987b6d524a7955705ade2403be1d7",
       "state_at_assessment": "open",
       "branch": "work/27-october-ym-majorana"
+    },
+    {
+      "pull_request": 53,
+      "commit": "f2a2ca95816b10b25576bcfed1cb36466dc5acb1",
+      "state_at_assessment": "open",
+      "branch": "work/27-october-ym-majorana"
+    },
+    {
+      "pull_request": 53,
+      "commit": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52",
+      "state_at_assessment": "open",
+      "branch": "work/27-october-ym-majorana"
     }
   ],
   "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with a complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
@@ -707,13 +741,13 @@
       "milestone": "B08",
       "route": "wilson_majorana",
       "deliverable": "Establish the gauge-invariant soft-mass zero on the interacting trajectory at fixed renormalization scale, together with the required physical-source bounds there.",
-      "reason": "Nonzero supersymmetric translations require a negative Wilson displacement at least as large as the one-loop coefficient to leading order on the proved cofinal refinements. A shrinking-distance signed mass zero can attain that coefficient with null odd physical states. An interacting fixed-physical-separation Ward zero with propagation remains open."
+      "reason": "At the physical thermal seam the signed condition-RC numerator is bounded by the positive mass-column projection times the squared gauge coupling divided by the squared lattice side. Its sign bracket and the fitting determinant at a propagating Ward mass are open."
     },
     {
       "milestone": "C14",
       "route": "wilson_majorana",
       "deliverable": "Control the first near-zero pairs, all source degrees and composite insertions at the Ward mass on physical logarithmic running with the original signed partition.",
-      "reason": "The original normalization and every original source comass are controlled on the proved cofinal refinements throughout each strict interval below the one-loop displacement. The separated odd physical words vanish there. The endpoint or further displacement selected by a propagating interacting Ward condition still requires first-pair control."
+      "reason": "The restricted matched Wilson vacuum has a uniform full source norm at fixed terminal field. The unrestricted all-antiperiodic gluino and curvature hierarchy has its microscopic limit. The full thermal normalization at the physical Ward mass, with the prescribed infrared and terminal source coefficients, remains open."
     },
     {
       "milestone": "C15",
@@ -9106,6 +9140,186 @@
       "pull_request": 53,
       "kind": "scope_review",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f1cf45b377987b6d524a7955705ade2403be1d7/n1/research/october_ym_majorana_20261124/native/infrared/optimal_action_quartet_symmetry_review.md"
+    },
+    {
+      "id": "f2a2ca95816b10b25576bcfed1cb36466dc5acb1:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_matched_first_approach.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_matched_first_approach.md",
+      "commit": "f2a2ca95816b10b25576bcfed1cb36466dc5acb1",
+      "blob_sha": "c1851d274f26bc9b29ed7f33bca546564e038f7d",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f2a2ca95816b10b25576bcfed1cb36466dc5acb1/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_matched_first_approach.md"
+    },
+    {
+      "id": "f2a2ca95816b10b25576bcfed1cb36466dc5acb1:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_matched_first_approach_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_matched_first_approach_review.md",
+      "commit": "f2a2ca95816b10b25576bcfed1cb36466dc5acb1",
+      "blob_sha": "d1029672c90b261fb86cd8247ff934e86085d9d9",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f2a2ca95816b10b25576bcfed1cb36466dc5acb1/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_matched_first_approach_review.md"
+    },
+    {
+      "id": "f2a2ca95816b10b25576bcfed1cb36466dc5acb1:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_mesoscopic_weyl.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_mesoscopic_weyl.md",
+      "commit": "f2a2ca95816b10b25576bcfed1cb36466dc5acb1",
+      "blob_sha": "a8c8b297f3a33bf6a244a5da5a9eef9f0593af08",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f2a2ca95816b10b25576bcfed1cb36466dc5acb1/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_mesoscopic_weyl.md"
+    },
+    {
+      "id": "f2a2ca95816b10b25576bcfed1cb36466dc5acb1:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_mesoscopic_weyl_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_mesoscopic_weyl_review.md",
+      "commit": "f2a2ca95816b10b25576bcfed1cb36466dc5acb1",
+      "blob_sha": "6f586888bdb43b36fc1e054c115c25136dff9fec",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f2a2ca95816b10b25576bcfed1cb36466dc5acb1/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_mesoscopic_weyl_review.md"
+    },
+    {
+      "id": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_matched_terminal_sources.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_matched_terminal_sources.md",
+      "commit": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52",
+      "blob_sha": "c6b12fc2581df28e44875173b2254c905cee6664",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e16ee1d79953cb5d66d0886d69c83c032d2dd52/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_matched_terminal_sources.md"
+    },
+    {
+      "id": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_matched_terminal_sources_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_matched_terminal_sources_review.md",
+      "commit": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52",
+      "blob_sha": "911de18c284f054f5be546d1b7ea33fe81044114",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e16ee1d79953cb5d66d0886d69c83c032d2dd52/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_matched_terminal_sources_review.md"
+    },
+    {
+      "id": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_full_current_spin_tail.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_full_current_spin_tail.md",
+      "commit": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52",
+      "blob_sha": "92ab75f842e34e0039a18d680b1f6ea64046f585",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e16ee1d79953cb5d66d0886d69c83c032d2dd52/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_full_current_spin_tail.md"
+    },
+    {
+      "id": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_full_current_spin_tail_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_full_current_spin_tail_review.md",
+      "commit": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52",
+      "blob_sha": "d3714ad1b62d0e9d8d039999840a2fc6e9734ee9",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e16ee1d79953cb5d66d0886d69c83c032d2dd52/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_full_current_spin_tail_review.md"
+    },
+    {
+      "id": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_full_current_spatial_profile.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_full_current_spatial_profile.md",
+      "commit": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52",
+      "blob_sha": "e0639d42fc359a04380f6b8f05ce33a66b6ffabd",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e16ee1d79953cb5d66d0886d69c83c032d2dd52/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_full_current_spatial_profile.md"
+    },
+    {
+      "id": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_full_current_spatial_profile_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_full_current_spatial_profile_review.md",
+      "commit": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52",
+      "blob_sha": "032e3e9d41aac38c2eb1811ab130f952750556ab",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e16ee1d79953cb5d66d0886d69c83c032d2dd52/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_full_current_spatial_profile_review.md"
+    },
+    {
+      "id": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_physical_time_momentum_lower.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_physical_time_momentum_lower.md",
+      "commit": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52",
+      "blob_sha": "7a33a560fa95248b457583d48074c798fa2378eb",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e16ee1d79953cb5d66d0886d69c83c032d2dd52/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_physical_time_momentum_lower.md"
+    },
+    {
+      "id": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_physical_time_momentum_lower_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_physical_time_momentum_lower_review.md",
+      "commit": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52",
+      "blob_sha": "9cccd8473575cbb3fa29bbe6f5e5d27ca2e14a60",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e16ee1d79953cb5d66d0886d69c83c032d2dd52/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_physical_time_momentum_lower_review.md"
+    },
+    {
+      "id": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_ward_sheet.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_ward_sheet.md",
+      "commit": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52",
+      "blob_sha": "6f688ed89bf5d2c64145f763ab8c0fa35f09755b",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e16ee1d79953cb5d66d0886d69c83c032d2dd52/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_ward_sheet.md"
+    },
+    {
+      "id": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_ward_sheet_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_ward_sheet_review.md",
+      "commit": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52",
+      "blob_sha": "798e02bfd18734b930bef1c81f7de3d790417410",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e16ee1d79953cb5d66d0886d69c83c032d2dd52/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_ward_sheet_review.md"
+    },
+    {
+      "id": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_signed_local_wick.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_signed_local_wick.md",
+      "commit": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52",
+      "blob_sha": "faf74e29b16b46cd0af513639f59a96f3597dc9c",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e16ee1d79953cb5d66d0886d69c83c032d2dd52/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_signed_local_wick.md"
+    },
+    {
+      "id": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_signed_local_wick_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_signed_local_wick_review.md",
+      "commit": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52",
+      "blob_sha": "4f78e2fa516d63deb41b31ef54d742cdd610a71a",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e16ee1d79953cb5d66d0886d69c83c032d2dd52/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_signed_local_wick_review.md"
+    },
+    {
+      "id": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52:n1/research/october_ym_majorana_20261124/native/infrared/native_mesoscopic_dirac_kernel.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/native_mesoscopic_dirac_kernel.md",
+      "commit": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52",
+      "blob_sha": "de37cc0989d9d556b5a9fb12ea7b5426e2455f19",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e16ee1d79953cb5d66d0886d69c83c032d2dd52/n1/research/october_ym_majorana_20261124/native/infrared/native_mesoscopic_dirac_kernel.md"
+    },
+    {
+      "id": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52:n1/research/october_ym_majorana_20261124/native/infrared/native_mesoscopic_dirac_kernel_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/native_mesoscopic_dirac_kernel_review.md",
+      "commit": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52",
+      "blob_sha": "735a99428344f026f21b63c403268ed0db0cb132",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e16ee1d79953cb5d66d0886d69c83c032d2dd52/n1/research/october_ym_majorana_20261124/native/infrared/native_mesoscopic_dirac_kernel_review.md"
     }
   ],
   "milestones": [
@@ -11188,8 +11402,8 @@
           "closure_evidence": [],
           "hypothesis_checks": [],
           "excluded_claims": [],
-          "remaining_condition": "Nonzero supersymmetric translations require a negative Wilson displacement at least as large as the one-loop coefficient to leading order on the proved cofinal refinements. A shrinking-distance signed mass zero can attain that coefficient with null odd physical states. An interacting fixed-physical-separation Ward zero with propagation remains open.",
-          "next_action": "Control the fitted Ward numerator near and beyond the limiting one-loop displacement with an independent physical propagation estimate."
+          "remaining_condition": "At the physical thermal seam the signed condition-RC numerator is bounded by the positive mass-column projection times the squared gauge coupling divided by the squared lattice side. Its sign bracket and the fitting determinant at a propagating Ward mass are open.",
+          "next_action": "Determine the numerator sign on both sides of a zero, with control of the fitting determinant and physical sources on that mass trajectory."
         }
       },
       "evidence": [
@@ -11572,6 +11786,56 @@
           "source": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_physical_endpoint_review.md",
           "sections": "Independent AI scope review.",
           "scope": "Necessary displacement for nonzero supersymmetric translations and an example of leading-coefficient matching with null odd states."
+        },
+        {
+          "source": "f2a2ca95816b10b25576bcfed1cb36466dc5acb1:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_matched_first_approach.md",
+          "sections": "Stated theorem and hypotheses.",
+          "scope": "Positive matched spectral event on a deterministic vanishing Wilson mass sequence with fixed physical singular resolution."
+        },
+        {
+          "source": "f2a2ca95816b10b25576bcfed1cb36466dc5acb1:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_matched_first_approach_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Positive matched spectral event on a deterministic vanishing Wilson mass sequence with fixed physical singular resolution."
+        },
+        {
+          "source": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_full_current_spin_tail.md",
+          "sections": "Stated theorem and hypotheses.",
+          "scope": "Original thermal one-bond tail closes the stated PR 105 bare-current estimate."
+        },
+        {
+          "source": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_full_current_spin_tail_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Original thermal one-bond tail closes the stated PR 105 bare-current estimate."
+        },
+        {
+          "source": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_full_current_spatial_profile.md",
+          "sections": "Stated theorem and hypotheses.",
+          "scope": "Original thermally signed condition-RC numerator upper bound at fixed physical separation, relative to its positive mass-column projection."
+        },
+        {
+          "source": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_full_current_spatial_profile_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Original thermally signed condition-RC numerator upper bound at fixed physical separation, relative to its positive mass-column projection."
+        },
+        {
+          "source": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_physical_time_momentum_lower.md",
+          "sections": "Stated theorem and hypotheses.",
+          "scope": "Complete absolute matrix cofactor at prescribed physical time and spatial momentum, before gauge averaging and spin projection."
+        },
+        {
+          "source": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_physical_time_momentum_lower_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Complete absolute matrix cofactor at prescribed physical time and spatial momentum, before gauge averaging and spin projection."
+        },
+        {
+          "source": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_ward_sheet.md",
+          "sections": "Stated theorem and hypotheses.",
+          "scope": "Two original signed parity norms have subexponential lattice-time lower and faster-than-every-power upper in the strict band."
+        },
+        {
+          "source": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_ward_sheet_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Two original signed parity norms have subexponential lattice-time lower and faster-than-every-power upper in the strict band."
         }
       ],
       "dependencies": [
@@ -15727,8 +15991,8 @@
             "Completion from an identity-background marginal tail, a positive auxiliary law, or a bounded-row mean-source theorem alone.",
             "An interacting critical trajectory or complete continuum hierarchy."
           ],
-          "remaining_condition": "The original normalization and every original source comass are controlled on the proved cofinal refinements throughout each strict interval below the one-loop displacement. The separated odd physical words vanish there. The endpoint or further displacement selected by a propagating interacting Ward condition still requires first-pair control.",
-          "next_action": "Control the first source-weighted pairs against the true signed partition at the physical Ward mass, including their separated profiles."
+          "remaining_condition": "The restricted matched Wilson vacuum has a uniform full source norm at fixed terminal field. The unrestricted all-antiperiodic gluino and curvature hierarchy has its microscopic limit. The full thermal normalization at the physical Ward mass, with the prescribed infrared and terminal source coefficients, remains open.",
+          "next_action": "Control the unrestricted prescribed-terminal coefficients and the signed low-energy sources near the mass selected by the physical Ward condition."
         }
       },
       "evidence": [
@@ -16581,6 +16845,76 @@
           "source": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/native/infrared/optimal_action_quartet_symmetry_review.md",
           "sections": "Independent AI scope review.",
           "scope": "Charge-one optimal-action sequence suppressing every fixed bounded smooth quartet relative to the maximal saturated source."
+        },
+        {
+          "source": "f2a2ca95816b10b25576bcfed1cb36466dc5acb1:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_matched_first_approach.md",
+          "sections": "Stated theorem and hypotheses.",
+          "scope": "Positive matched spectral event on a deterministic vanishing Wilson mass sequence with fixed physical singular resolution."
+        },
+        {
+          "source": "f2a2ca95816b10b25576bcfed1cb36466dc5acb1:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_matched_first_approach_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Positive matched spectral event on a deterministic vanishing Wilson mass sequence with fixed physical singular resolution."
+        },
+        {
+          "source": "f2a2ca95816b10b25576bcfed1cb36466dc5acb1:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_mesoscopic_weyl.md",
+          "sections": "Stated theorem and hypotheses.",
+          "scope": "Four-dimensional singular counting law under positive gauge laws at the specified shrinking resolution."
+        },
+        {
+          "source": "f2a2ca95816b10b25576bcfed1cb36466dc5acb1:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_mesoscopic_weyl_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Four-dimensional singular counting law under positive gauge laws at the specified shrinking resolution."
+        },
+        {
+          "source": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_matched_terminal_sources.md",
+          "sections": "Stated theorem and hypotheses.",
+          "scope": "Uniform all-degree source norm at each prescribed terminal field under the restricted matched vacuum and its actual pin."
+        },
+        {
+          "source": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_matched_terminal_sources_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Uniform all-degree source norm at each prescribed terminal field under the restricted matched vacuum and its actual pin."
+        },
+        {
+          "source": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_full_current_spin_tail.md",
+          "sections": "Stated theorem and hypotheses.",
+          "scope": "Original thermal one-bond tail closes the stated PR 105 bare-current estimate."
+        },
+        {
+          "source": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_full_current_spin_tail_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Original thermal one-bond tail closes the stated PR 105 bare-current estimate."
+        },
+        {
+          "source": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_physical_time_momentum_lower.md",
+          "sections": "Stated theorem and hypotheses.",
+          "scope": "Complete absolute matrix cofactor at prescribed physical time and spatial momentum, before gauge averaging and spin projection."
+        },
+        {
+          "source": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_physical_time_momentum_lower_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Complete absolute matrix cofactor at prescribed physical time and spatial momentum, before gauge averaging and spin projection."
+        },
+        {
+          "source": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_signed_local_wick.md",
+          "sections": "Stated theorem and hypotheses.",
+          "scope": "All-antiperiodic unrestricted signed joint microscopic Maxwell and Wick moments at every vanishing mass."
+        },
+        {
+          "source": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_signed_local_wick_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "All-antiperiodic unrestricted signed joint microscopic Maxwell and Wick moments at every vanishing mass."
+        },
+        {
+          "source": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52:n1/research/october_ym_majorana_20261124/native/infrared/native_mesoscopic_dirac_kernel.md",
+          "sections": "Stated theorem and hypotheses.",
+          "scope": "Transported native chiral kernel and curvature-row overlap at shrinking lattice resolution in the stated positive laws."
+        },
+        {
+          "source": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52:n1/research/october_ym_majorana_20261124/native/infrared/native_mesoscopic_dirac_kernel_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Transported native chiral kernel and curvature-row overlap at shrinking lattice resolution in the stated positive laws."
         }
       ],
       "dependencies": [
@@ -17048,6 +17382,16 @@
           "source": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_signed_chessboard_review.md",
           "sections": "Independent AI scope review.",
           "scope": "Full original signed normalization and all complementary source weights at every strict subpole mass on the specified cofinal sequence."
+        },
+        {
+          "source": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_matched_terminal_sources.md",
+          "sections": "Stated theorem and hypotheses.",
+          "scope": "Uniform all-degree source norm at each prescribed terminal field under the restricted matched vacuum and its actual pin."
+        },
+        {
+          "source": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_matched_terminal_sources_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Uniform all-degree source norm at each prescribed terminal field under the restricted matched vacuum and its actual pin."
         }
       ],
       "dependencies": [
@@ -17374,6 +17718,16 @@
           "source": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_separated_sources_review.md",
           "sections": "Independent AI scope review.",
           "scope": "Suppression of physically separated odd original gluino clusters on the strict mass interval."
+        },
+        {
+          "source": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_signed_local_wick.md",
+          "sections": "Stated theorem and hypotheses.",
+          "scope": "All-antiperiodic unrestricted signed joint microscopic Maxwell and Wick moments at every vanishing mass."
+        },
+        {
+          "source": "9e16ee1d79953cb5d66d0886d69c83c032d2dd52:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_signed_local_wick_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "All-antiperiodic unrestricted signed joint microscopic Maxwell and Wick moments at every vanishing mass."
         }
       ],
       "dependencies": [
