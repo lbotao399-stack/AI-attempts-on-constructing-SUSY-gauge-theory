@@ -1,0 +1,5 @@
+identity m=0 core e0: (4, 4, 4, 4) outlet: (9, 4, 4, 4) spin component: 0
+rounded Gaussian numerator / (2D): 1027592971 0
+exact integer residual sum of squares: 2059661520 rounded sqrt: 45384
+certified lower: 9248306483/18000000000000 0.0005137948046111111
+W5 ceiling < 1/69000 (full patch + outlet), separation > 35x

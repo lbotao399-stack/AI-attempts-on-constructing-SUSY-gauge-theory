@@ -29,3 +29,9 @@ The PR's Commits and Files changed tabs show what was actually published. Indepe
 ### 07:22 UTC+08 handoff
 
 The 07:20 work order was reconciled: 28 work orders, 28 receipts (5 done, 13 partial, 10 blocked). Six tracks returned artifacts or a concrete evidence gap. The on-PR W2 artifacts now include curvature, Q transport, an actual Healthy-threshold counterexample, and W5 incidence. The separate pure YM review found that `stage=all,status=passed` alone could hide a single-target run; demand all three endpoint logs. The Ward check produced a root-box slope criterion and passed exact synthetic controls, but has not evaluated the interacting measure. The next cycle prioritizes improving the W2 sufficient radius, original-label pricing, and controlled root boxes/source-recovery work rather than rereading the same blocked status.
+
+### Second-pass results
+
+- Bare W2: the revised endpoint-resolvent certificate enlarges the sufficient compact plaquette cap to `2.668113e-7` at both weighted ratios `q <= 0.90` and the same small outer two-mark bound. This remains a finite patch result at zero bare mass.
+- W5 support: with the pinned positive finite-volume conditional law, even a perfectly flat coarse field leaves positive fine-field probability outside this curvature cap. Separately, one exact raw endpoint amplitude is more than 35 times the necessary W5 allowance **if** treated unscaled as one activity with whole-patch support. Neither result rules out the properly normalized, decomposed W5 gas.
+- Pure YM: a local four-test structural receipt checker now detects incomplete single-target `all/passed` runs; the live owner replay remains unverified. Ward: a local exact interval checker passed the synthetic graph and negative cases; no validated interacting inputs yet.

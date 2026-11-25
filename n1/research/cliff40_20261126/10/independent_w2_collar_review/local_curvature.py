@@ -31,6 +31,26 @@ def transport(edge, x, y):
         out = out @ edge(u, v)
     return out
 
+def average_cell_paths(edge, c, x):
+    # All shortest paths, not just the analytic center gauge path.
+    delta = tuple(b - a for a,b in zip(c,x))
+    assert all(abs(d)<=1 for d in delta)
+    forward = np.zeros((3,3),complex)
+    reverse = np.zeros((3,3),complex)
+    count = 0
+    for axes in itertools.permutations(i for i,d in enumerate(delta) if d):
+        count += 1
+        pos, fwd, rev = c, I, I
+        for i in axes:
+            v = step(pos, i, delta[i])
+            fwd = fwd @ edge(pos,v)
+            rev = edge(v,pos) @ rev
+            pos = v
+        assert pos == x
+        forward += fwd
+        reverse += rev
+    return forward/count, reverse/count
+
 def perm_rotation(x):
     a, b, c, d = x
     r = np.array([[0, 1, 0],[0, 0, 1],[1, 0, 0]])
@@ -107,13 +127,16 @@ def main():
         transformed = lambda x,y: g[x] @ edge(x,y) @ g[y].T
         def maps(u, psi):
             centers = {x: tuple((a//3)*3+1 for a in x) for x in SITES}
-            moved = {x:transport(u,centers[x],x) for x in SITES}
+            moved = {x:average_cell_paths(u,centers[x],x) for x in SITES}
             coarse = {c: np.zeros((4,3),complex) for c in set(centers.values())}
             for x in SITES:
-                coarse[centers[x]] += psi[x] @ moved[x].T / 9
+                coarse[centers[x]] += psi[x] @ moved[x][0].T / 9
+            if marked:
+                gap = max(maxnorm(b-np.linalg.inv(a)) for a,b in moved.values())
+                assert gap > 1e-5
             inside = {}
             for x in SITES:
-                z = 4*psi[x] + coarse[centers[x]] @ np.linalg.inv(moved[x]).T/9
+                z = 4*psi[x] + coarse[centers[x]] @ moved[x][1].T/9
                 for i in range(4):
                     for s in (-1,1):
                         y = step(x,i,s)
