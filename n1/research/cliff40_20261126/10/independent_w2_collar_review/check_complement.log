@@ -1,0 +1,6 @@
+B_max=0.310000153875; internal plaquettes=31104
+critical p_R=2.71374616775e-05; p_L=4.06112164903e-05; min=2.71374616775e-05
+test p=2e-05 gives q_R=0.973698543281 q_L=0.949247399295
+worst per-plaquette union sufficient p/P=6.43004115226e-10
+unweighted complement row prefactor=2711.881346099773
+unweighted complement column prefactor=1807.920897399848

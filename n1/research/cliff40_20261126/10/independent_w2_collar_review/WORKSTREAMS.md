@@ -35,3 +35,7 @@ The 07:20 work order was reconciled: 28 work orders, 28 receipts (5 done, 13 par
 - Bare W2: the revised endpoint-resolvent certificate enlarges the sufficient compact plaquette cap to `2.668113e-7` at both weighted ratios `q <= 0.90` and the same small outer two-mark bound. This remains a finite patch result at zero bare mass.
 - W5 support: with the pinned positive finite-volume conditional law, even a perfectly flat coarse field leaves positive fine-field probability outside this curvature cap. Separately, one exact raw endpoint amplitude is more than 35 times the necessary W5 allowance **if** treated unscaled as one activity with whole-patch support. Neither result rules out the properly normalized, decomposed W5 gas.
 - Pure YM: a local four-test structural receipt checker now detects incomplete single-target `all/passed` runs; the live owner replay remains unverified. Ward: a local exact interval checker passed the synthetic graph and negative cases; no validated interacting inputs yet.
+
+### Local complement and splitting
+
+The original normalized conditional law is left unchanged. The new bare one-block estimate would keep both averaged contraction ratios below 1 if the uniform local bad-patch probability were at most `2e-5`. The probability and the rooted jointly bad tails are not established. A separate exact negative control shows that merely splitting an unweighted full-support bare source into individual outlet labels does not pay the rooted W5 bill. These are independent C15 scoping results, not a new milestone confirmation.
