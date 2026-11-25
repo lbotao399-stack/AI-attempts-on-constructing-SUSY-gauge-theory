@@ -39,6 +39,16 @@ PUBLIC_WILSON_DECLARATIONS = {
     "OctoberWilsonMovingPoints": ("public_wilson_moving_points",),
     "OctoberWilsonLatticeProbes": ("projected_lattice_probes", "physical_lattice_probes"),
     "OctoberPublicWilsonReplay": (),
+    "OctoberWilsonRawSiteBounds": ("raw_lattice_lipschitz", "raw_rows_oscillate", "raw_rows_meet", "raw_grid_uniform"),
+    "OctoberWilsonRawSites": ("projected_raw_sites", "physical_moving_raw_sites", "funded_raw_wilson_compacts"),
+    "OctoberWeightedWilsonProbes": ("weighted_lattice_probes",),
+    "ScalarOPEWithSpectators": ("grade_three_packet_scalar", "grade_three_truncated", "grade_three_factorization"),
+    "OctoberScalarSpectatorTransfer": ("crossed_spectator_remainder", "spectator_vacuum_remainder"),
+    "SU2Dimension": DECLARATIONS["SU2Dimension"],
+    "OctoberUnselectedTraceTransfer": ("su2_wilson_trace_measurements", "grade_four_two_view_bound",
+        "trace_limit_in_viewer", "two_trace_centerings", "connected_trace_limit_in_viewer", "su2_unselected_trace_limit"),
+    "OctoberWilsonCeilingSites": ("projected_ceiling_sites", "weighted_ceiling_sites"),
+    "OctoberWilsonTraceSites": ("su2_raw_trace_sites", "funded_su2_raw_trace_sites"),
 }
 PAIRS = {
     "joint": "YangMills.jointExistence",
@@ -181,6 +191,10 @@ MEASUREMENT_DECLARATIONS = {
                              "Stationary.shell_total_variation"),
     "OctoberShellVariationBound": ("Stationary.integrated_pole_error", "Stationary.weighted_pole_error"),
     "OctoberNinthRegulatorShell": ("Stationary.radial_twenty_four", "Stationary.ninth_shell_remainder"),
+    "OctoberGhostAnnulusSymbols": ("Stationary.stone_shift", "Stationary.shadeK_rectangle",
+                                  "Stationary.ninth_vertex_derivatives", "Stationary.ninth_vertex_annulus"),
+    "OctoberGhostAnnulusDerivative": ("Stationary.ghost_real_annulus",),
+    "OctoberGhostAnnulusPhysical": ("Stationary.bare_ghost_annulus",),
 }
 STATIONARY_DECLARATIONS.update(MEASUREMENT_DECLARATIONS)
 JOINT_STATIONARY_DECLARATIONS.update(MEASUREMENT_DECLARATIONS)
@@ -387,7 +401,7 @@ def replay(args, source, review, out):
             record["exercises"][name] = row
             if result.returncode or re.search(r": warning:", content):
                 raise RuntimeError(f"{name} failed its Lean or warning check: {log}")
-            namespace = {"SU2Dimension": "YM.OctoberReview",
+            namespace = {"ScalarOPEWithSpectators": "YM.OctoberReview", "SU2Dimension": "YM.OctoberReview",
                          "FundedTrueSteps": "YM.PhysicalNext.Repeat"}.get(name, "OctoberRecovery")
             if set(reports) != {f"{namespace}.{d}" for d in declarations}:
                 raise RuntimeError(f"Unexpected axiom report in {log}")

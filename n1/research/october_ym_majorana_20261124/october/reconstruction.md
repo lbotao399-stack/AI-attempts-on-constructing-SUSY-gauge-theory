@@ -16,7 +16,13 @@ On the actual finest Wilson path, the transverse determinant has the pure logari
 
 The [finite Wilson measurement calculation](public_wilson_measurements.md) follows the four ordered plaquette factors through the finite probability measure to the unselected continuum fields. Positive local probes on sufficiently large volumes and fine meshes measure arbitrary prescribed sequences of separated configurations to a chosen accuracy.
 
-The [bare vector and ghost calculation](wilson_regulator_pole_reconstruction.md) starts at the actual ninth-power regulator. The exact regulated ghost vertex and its two-vertex trace are checked in Lean. The sign of the homogeneous pole and its [absolute shell integral](wilson_shell_variation.md) also determine the logarithm in the modulus of the complex integrand.
+The [raw Wilson-site calculation](wilson_raw_sites.md) identifies individual lattice moments uniformly on every compact set of separated physical configurations. Each fixed period also admits all the prescribed spatial difference limits on its own smooth continuum row. [Seven clean-source theorem checks](wilson_raw_sites_replay.json)
+
+For the centered $SU(2)$ trace, the [same-table phase comparison](unselected_trace.md) recovers $9/\pi^4$ in the unselected hierarchy. Normalized smooth finite Wilson measurements attain this coefficient at shrinking prescribed time separations. [Six phase and smeared-probe checks](unselected_trace_replay.json)
+
+On the same funded $SU(2)$ family, [one fixed trace representative at two individual lattice sites](raw_trace_sites.md) gives $9/\pi^4$ without smearing. The full mesh cutoff is taken at fixed physical period, then the period follows the extracted order, then the separation tends to zero. [Two Lean checks](raw_trace_sites_replay.json)
+
+The [bare vector and ghost calculation](wilson_regulator_pole_reconstruction.md) starts at the actual ninth-power regulator. Lean checks the exact regulated ghost vertex, its two-vertex trace, and the bound on its second-derivative difference from the massless lattice bubble. The sign of the homogeneous pole and its [absolute shell integral](wilson_shell_variation.md) also determine the logarithm in the modulus of the complex integrand.
 
 The [three-region calculation](regulated_wilson_integral.md) recovers the absolute one-loop estimate with the original normalization. The [finite-torus calculation](continuous_wilson_regulator.md) gives the same logarithmic coefficient at a continuously variable positive regulator.
 

@@ -1,0 +1,41 @@
+{
+  "upstream": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "toolchain": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "status": "passed",
+  "compile_flags": [
+    "-j1",
+    "-M4500"
+  ],
+  "direct_existing_inputs_sha256": {
+    "YM.FullVolume.Profiles.olean": "8655d1db951a8f239c9d3c40028b25dbc360eacfc07d87042abf83a42707c8b5",
+    "YM.Dash.Regular.olean": "9896509cfa7bd2b2fa0efd460ccd96583baeb827e6148bec856841c8ed4580d7",
+    "YM.Extraction.Inherited.olean": "c91d2e93e9028384febf1055a7b363aa5fe4dcf493b9f8c0b927a11836d41b26",
+    "OctoberEndpoints.olean": "d79d77af17f85017786f84b634fa27f7e37a57f9db737d18d43ec7b6c2ceb5c5"
+  },
+  "modules": [
+    {
+      "module": "OctoberWilsonRawSiteBounds",
+      "source_sha256": "2de31a28f8ee0b476e85faab858eb3ecd010a6baee51f7e8b885fe4f7742e13f",
+      "object_sha256": "d502da1b824cb68ec954ab213523d4987d5b0b4ed658c1a6a8090a9a29a8ec2f",
+      "log_sha256": "859e1952f5eb914b715210463d448575cd8bf93332235e055e19e5e7d04e754c",
+      "axiom_audit": [
+        "'OctoberRecovery.raw_lattice_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'OctoberRecovery.raw_rows_oscillate' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'OctoberRecovery.raw_rows_meet' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'OctoberRecovery.raw_grid_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "module": "OctoberWilsonRawSites",
+      "source_sha256": "eddb00c3eb797c3f117d0b10dd3fe9cbf11a7f7e396e51b988bbbf2913c18913",
+      "object_sha256": "f7a59541fa3752a3cbc987ac2c22cf9849afd62b3389fade9e59b5a0d072d51b",
+      "log_sha256": "768d1c4594ddabdd805b0187b49b1b8d9c75f7ecfb75689ce83ded636005c5fe",
+      "axiom_audit": [
+        "'OctoberRecovery.projected_raw_sites' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'OctoberRecovery.physical_moving_raw_sites' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'OctoberRecovery.funded_raw_wilson_compacts' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    }
+  ],
+  "scope": "Full UV and its finite position differences at fixed physical period. Compact-uniform zeroth-order convergence on every separated Euclidean compact in the extracted outer period limit. The mesh floor for the approximation may depend on the period."
+}

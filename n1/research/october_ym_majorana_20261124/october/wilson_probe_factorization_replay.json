@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "lean": "4.32.0",
+  "submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "scope": "Weighted unselected probes and cancellation of the common degree-three OPE packet between viewers.",
+  "modules": {
+    "OctoberScalarSpectatorTransfer": {
+      "source_sha256": "aec5df029d60c7289638914368952918f39949285389e5646545af42a9e4d4e0",
+      "object_sha256": "34a668728a92b70d714dc049a2e283485b6aeed8e94eb1824895845d9d669eaa",
+      "log_sha256": "0c98d84c3a63b051a0e4fc5161ae217293c1f6de6a90d7bf159362ff4854e665",
+      "axioms": {
+        "OctoberRecovery.crossed_spectator_remainder": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.spectator_vacuum_remainder": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "OctoberWeightedWilsonProbes": {
+      "source_sha256": "69cc1ec3b9eddf4c396490b360fbaf119d86ae5c9117b651861ac7137459eec6",
+      "object_sha256": "33fca4e73408a1c3aea442f95590afdb8853c92bb78988d5ae8c1efc8e1bf01e",
+      "log_sha256": "73ec91a58dca97649d580df00c091c75766b1875db28d6f639c016df10429688",
+      "axioms": {
+        "OctoberRecovery.weighted_lattice_probes": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    }
+  }
+}

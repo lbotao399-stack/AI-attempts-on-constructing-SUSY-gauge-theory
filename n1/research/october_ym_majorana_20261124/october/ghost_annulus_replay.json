@@ -1,0 +1,59 @@
+{
+  "status": "passed",
+  "lean": "4.32.0",
+  "submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "scope": "Full raw second derivative of the transverse Wilson ghost bubble in the Brillouin cube, for a fixed simple gauge group.",
+  "modules": {
+    "OctoberGhostAnnulusSymbols": {
+      "source_sha256": "cdfc498419b8bb0dce6da1445a33515227019ebabb2ec88eb6b6f54d8366a4df",
+      "object_sha256": "caa4275528d8405cbbfeeb2fa9e5f61552a192ee8be2dabb0269d77af95ffd14",
+      "log_sha256": "1930f979c887c049468a79f267624bf68023d8ea733980166fc96c221383fea0",
+      "axioms": {
+        "OctoberRecovery.Stationary.stone_shift": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.shadeK_rectangle": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.ninth_vertex_derivatives": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.ninth_vertex_annulus": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "OctoberGhostAnnulusDerivative": {
+      "source_sha256": "3d6e59767588c15d33e5682d0b92ed32bc060306b83a3d3451d84bdccc3b1790",
+      "object_sha256": "66623cd2c07a16caa373324c0b56755c78182586e4582282a5d3795ae017b3c2",
+      "log_sha256": "8699507a992e445cf5aa3e8c77e18496e622b9cb9a2de53dcf7515fe3687621b",
+      "axioms": {
+        "OctoberRecovery.Stationary.ghost_real_annulus": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "OctoberGhostAnnulusPhysical": {
+      "source_sha256": "1a2faf67f177b63241def0f6946e5658fcd9f4218efd1eee748a598c1648204a",
+      "object_sha256": "36d12fe652944b7c8e050c263487229d4a65b5a65db1dc1382a679bcd5295796",
+      "log_sha256": "1250d5b3a4f85d7f9ff408982825a70f16a048c1a3a8197859c666f7788f9383",
+      "axioms": {
+        "OctoberRecovery.Stationary.bare_ghost_annulus": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    }
+  }
+}

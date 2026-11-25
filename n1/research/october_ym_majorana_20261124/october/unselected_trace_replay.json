@@ -1,0 +1,69 @@
+{
+  "status": "passed",
+  "compiler": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "module": "OctoberUnselectedTraceTransfer",
+  "input_sha256": "6f76ed2fb69c5bf949a0a728ba42192f3df0454d311ced2776834f4dad814863",
+  "olean_sha256": "425da891241a0c4613c3b328c21038ffa32df85308c8d78ad32fca35f9f894ea",
+  "log_sha256": "97387558d89b6a9311dbb8ad44f5840a5893f31de372a41c56eabb1dc033f2a6",
+  "theorems": {
+    "OctoberRecovery.su2_wilson_trace_measurements": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.grade_four_two_view_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.trace_limit_in_viewer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.two_trace_centerings": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.connected_trace_limit_in_viewer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.su2_unselected_trace_limit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "imports": [
+    {
+      "file": "work/october-ym/submissions/openai-20261028/submission/YM/Trace2/Transfer.lean",
+      "sha256": "4d0cc171ebf942905f0ea5e71b765c5b4dd737e039b3c800b10a4c4eaa110d5e"
+    },
+    {
+      "file": "work/october-ym/submissions/openai-20261028/submission/TraceBridge.lean",
+      "sha256": "b3fa347e6ab79cd69a5b0e29a3ad1a743c9cedffe727a7f13bfc6328cf125a35"
+    },
+    {
+      "file": "work/october-ym/submissions/openai-20261028/submission/ConcreteSU2.lean",
+      "sha256": "646bc0cbc0b3bd8ea3dac779f8a9dc587c5b95e8d933fcefe566178374ec4114"
+    },
+    {
+      "file": "work/october-geometry/SU2Dimension.lean",
+      "sha256": "04e751401babbc502f6af812a02442a3947b2e15041581b3f154cbb4fa2749d2"
+    },
+    {
+      "file": "work/october-ym/submissions/openai-20261028/checks/AcceptanceSpec.lean",
+      "sha256": "c303146d967bda49354b97ef6b7c6a4c94bd3952835a50aabeaa55a233b4f2e9"
+    },
+    {
+      "file": "work/october-geometry/OctoberWeightedWilsonProbes.lean",
+      "sha256": "69cc1ec3b9eddf4c396490b360fbaf119d86ae5c9117b651861ac7137459eec6"
+    }
+  ],
+  "max_rss_kib": 4162848,
+  "wall_seconds": 194.67,
+  "exit_code": 0
+}

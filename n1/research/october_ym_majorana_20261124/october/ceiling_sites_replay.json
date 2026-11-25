@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "compiler": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "module": "OctoberWilsonCeilingSites",
+  "source_sha256": "a6927d3829f1781e132a031906b9b9364c51708a5ac8eaab988fdd0abe746581",
+  "object_sha256": "76e01e2d787789b89c00999feda50f38ee0806ac6a3593c310bd2730f6a315f6",
+  "log_sha256": "bd8eb92f8a4a747349b715718d9f2f55c016df0d0f281e6175ae3d056dc9ce87",
+  "axioms": {
+    "OctoberRecovery.projected_ceiling_sites": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.weighted_ceiling_sites": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "direct_import_sha256": {
+    "OctoberWilsonRawSites": "f7a59541fa3752a3cbc987ac2c22cf9849afd62b3389fade9e59b5a0d072d51b"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "lean": "4.32.0",
+  "submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "module": "OctoberWilsonTraceSites",
+  "source_sha256": "3b3874d756d778f0c9c924abae193c801e7c31342a641069967ceaf3dd6d9ec6",
+  "object_sha256": "58d729de567cb9ab5583b5d9e18ebd1ad05e21cde1006ea9d8fbc73c65ec3dd5",
+  "log_sha256": "9604f0a5c13cfcdffb0cf3e67037e7972f345e01ff47dcdf1bf1280dee2c5d87",
+  "axioms": {
+    "OctoberRecovery.su2_raw_trace_sites": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.funded_su2_raw_trace_sites": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "direct_import_objects_sha256": {
+    "OctoberWilsonCeilingSites": "76e01e2d787789b89c00999feda50f38ee0806ac6a3593c310bd2730f6a315f6",
+    "OctoberUnselectedTraceTransfer": "425da891241a0c4613c3b328c21038ffa32df85308c8d78ad32fca35f9f894ea"
+  }
+}
