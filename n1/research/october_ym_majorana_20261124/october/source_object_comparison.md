@@ -70,4 +70,17 @@ python3 replay_october_original_audits.py run "$REBUILT_SOURCE_ROOT" "$AUDIT_DIR
 python3 replay_october_original_audits.py tables "$REBUILT_SOURCE_ROOT" "$AUDIT_DIR"
 ```
 
+#### Checking the witness edges in the project objects
+
+The 17 roots and 100,151 recorded parent edges reach all 100,168 used declarations. Reading their selected declaration records gives 1,640,827 directed edges within the project and 6,216,411 directed edges to 14,364 distinct external names. Every recorded parent edge occurs in those records. Every project dependency of a reached declaration is reached. These two inclusions identify the exact closure for the dependency rule used in `Usage.lean`. [Graph receipt](october_original_usage_graph.json) · [Object reader](ReadOctoberUsageEdges.lean) · [Closure check](check_october_usage_graph.py)
+
+Lean keeps the first owner of a theorem name and can select a later proof of the same statement. In the serialized import order of 9,469 project modules, 193 used names have 616 theorem records. All 423 later records agree with the first in name, universe parameters, statement and mutual declaration list. Five proof terms differ from the first, all for `YM.RG.leftDerivs.eq_def`. Its first owner is `YM.Work.G07.Calculus`. Its sixth and final proof is in `YM.Further.DENSE_MIXED_KERNELS.Shift` and refers to that module’s private splitter, as the usage table records. [Lean import rule](https://github.com/leanprover/lean4/blob/8c9756b28d64dab099da31a4c09229a9e6a2ef35/src/lean/Lean/Environment.lean#L2209-L2217) · [Owner and proof selection](https://github.com/leanprover/lean4/blob/8c9756b28d64dab099da31a4c09229a9e6a2ef35/src/lean/Lean/Environment.lean#L2273-L2286)
+
+```sh
+lean -j1 -c "$AUDIT_DIR/ReadOctoberUsageEdges.c" ReadOctoberUsageEdges.lean
+leanc -O1 -o "$AUDIT_DIR/read-october-usage-edges" "$AUDIT_DIR/ReadOctoberUsageEdges.c"
+python3 check_october_usage_graph.py "$REBUILT_SOURCE_ROOT/.lake/build/lib/lean" \
+  "$AUDIT_DIR/verification" "$AUDIT_DIR/read-october-usage-edges" "$AUDIT_DIR/usage-graph.json"
+```
+
 The source-built declaration graph also distinguishes the two paths to run selection. After 22 replacements, nine of the 19 public and committee roots still reach the published selection, and 11 reach the recovered selection along a path that avoids the published one. Four roots reach the recovered acceptance proof. All paths and duplicate declaration owners can be reproduced from the same objects. [Run selection and acceptance](run_acceptance/README.md)

@@ -1,0 +1,58 @@
+{
+  "source_revision": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "declaration_table_sha256": "9dc9a62a163d973cb37a94abc74280e7925a83a608e26b731a124d0202be4d2a",
+  "project_import_order_sha256": "ffe27bc4598a1382429382bb834ee2adb69b3b4b924390cce4374137cb810ab8",
+  "project_modules": 9469,
+  "root_count": 17,
+  "first_owners_verified": 100168,
+  "repeated_used_theorem_names": 193,
+  "repeated_theorem_records": 616,
+  "same_statement_comparisons": 423,
+  "proof_bodies_different_from_first": 5,
+  "differing_proof_providers": {
+    "YM.RG.leftDerivs.eq_def": [
+      "YM.Progress.DIRECTED_RECIPE.Padding",
+      "YM.Next.MULTISOURCE.Bulk",
+      "YM.Next.RANK.Insiders",
+      "YM.Next.RANK.LineBox",
+      "YM.Further.DENSE_MIXED_KERNELS.Shift"
+    ]
+  },
+  "ordered_providers_of_YM.RG.leftDerivs.eq_def": [
+    "YM.Work.G07.Calculus",
+    "YM.Progress.DIRECTED_RECIPE.Padding",
+    "YM.Next.MULTISOURCE.Bulk",
+    "YM.Next.RANK.Insiders",
+    "YM.Next.RANK.LineBox",
+    "YM.Further.DENSE_MIXED_KERNELS.Shift"
+  ],
+  "objects_supplying_effective_used_records": 6551,
+  "project_declarations_used": 100168,
+  "project_declarations_outside": 150151,
+  "external_boundary_names": 14364,
+  "distinct_project_edges": 1640827,
+  "distinct_edges_to_external_names": 6216411,
+  "actual_parent_edges_to_a_headline": 100151,
+  "verified_root_reachability_and_project_closure": true,
+  "sorted_used_names_sha256": "e80084c214a02b1a90ac746bd05f4d1945f83188aa9010682f19b3b26b8eb837",
+  "sorted_external_names_sha256": "7dab18047ce083ee2c378985628639911b795fdb73a0f774c9412865b653e574",
+  "reader_source_sha256": "50c15ac0ce06ccda6a7524adf678a5cc7796bc4fddc7f16a18bd3e341f4b760e",
+  "checker_source_sha256": "8cb8be0727ec1ff983858bf70a2f0b04596c088d9b4deca69d5d1edb150127e9",
+  "independent_source_build_objects_manifest_sha256": "3ae3f2a344341cb257af73d0c9c78f2aba2e98e6a7b95b37d098dbd854353137",
+  "native_reader_executable_sha256": "c14a4fc5846356978c18efd964072d373d88ce3ee3675490a7275b3455ba69e2",
+  "two_table_runs": {
+    "rebuilt": {
+      "table_sha256": "9dc9a62a163d973cb37a94abc74280e7925a83a608e26b731a124d0202be4d2a",
+      "raw_output_sha256": "2434ed6ed617374ae49c89c9ba0c367afa1e33d6675b3c031697326db01724fc",
+      "wall_seconds": 53.74,
+      "sampled_peak_rss_kib": 144688
+    },
+    "release": {
+      "table_sha256": "1f16d6cbf7cd650c7edccd08f95967ce92cd7e36ec68cfdd081621aec126c5e9",
+      "raw_output_sha256": "56ba1e91deb130118de7ed35d3fd80d7e7da389f0640cb1a796eec42d5050aa3",
+      "wall_seconds": 52.555,
+      "sampled_peak_rss_kib": 149568
+    },
+    "all_graph_results_and_source_hashes_identical": true
+  }
+}
