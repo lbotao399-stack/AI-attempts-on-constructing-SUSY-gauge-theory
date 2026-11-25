@@ -1,0 +1,31 @@
+{
+  "source": "OctoberMarkedSmears.lean",
+  "source_sha256": "883e73ba3f2b6822c1a46dde8b3469178f962a377ceedf6d1093e2e7e3896083",
+  "object_sha256": "8ca2244f4d4f1836a1921336b21d1f41fcb4b785e8fda9063c8f27c6a2459787",
+  "log_sha256": "97af6d9b6d287405316708b8c2546ec176f15f99bf9d1aadac326cff78e33bd1",
+  "axioms": {
+    "OctoberRecovery.Sharp.travel_stencil_derivatives": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.Sharp.jewel_physical_smears": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "exit": 0,
+  "warnings": 0,
+  "toolchain": "leanprover/lean4:v4.32.0",
+  "upstream_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "direct_import_objects_sha256": {
+    "YM.FullVolume.Finale.Program": "19d479ac0a0e5d2f4d014ca8700da216a56a6fcf2829d7e11fbd1357ed1b2ba9"
+  },
+  "resource_observations": {
+    "rss_limit_mib": 4096,
+    "peak_rss_mib": 3517.03,
+    "initial_swap_mib": 13069.75,
+    "peak_swap_mib": 13069.75
+  }
+}

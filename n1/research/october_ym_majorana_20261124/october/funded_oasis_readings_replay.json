@@ -1,0 +1,39 @@
+{
+  "source": "FundedOasisReadings.lean",
+  "source_sha256": "506bdbea515d26d98ccf01a962bf8570dbc71a1002d618a9fd390ba2cd9e8ddf",
+  "object_sha256": "8916d219c64a6dc15539c8a66d360b6bc9002868b308ad917e357bcc36827983",
+  "log_sha256": "6f09001ed607cbe85aabfe84929d3d4e618c181a732aa940872b56c76b44b7fe",
+  "axioms": {
+    "OctoberRecovery.Sharp.funded_winding": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.Sharp.funded_oasis_observables": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.Sharp.funded_reference_derivatives": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "exit": 0,
+  "warnings": 0,
+  "toolchain": "leanprover/lean4:v4.32.0",
+  "upstream_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "direct_import_objects_sha256": {
+    "OctoberTrialReadings": "89c4fa8a4b6828d27b6f912a735d9967953b4e824141ace77e4fc238cafa18b9",
+    "OctoberPhysicalReadings": "ee0dde1028cd53e1cfdc46c016f555ac01f859a3757dd7c92d4fa0be0d865b5d",
+    "FundedMargins": "d2a939387f2025c5bebce3dd065776024213eebdfccbea74ec8ff1cfec92f075",
+    "YM.UVExtension.Upland.Summit": "4b3cf90fa5fff901590410e16aca277aeba0bb0134e689baf1772f80bb2a1733"
+  },
+  "resource_observations": {
+    "rss_limit_mib": 4096,
+    "peak_rss_mib": 2821.05,
+    "initial_swap_mib": 14995.88,
+    "peak_swap_mib": 14995.88
+  }
+}
