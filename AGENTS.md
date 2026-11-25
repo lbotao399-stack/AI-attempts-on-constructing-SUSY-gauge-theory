@@ -1,6 +1,7 @@
 # Research collaboration / 科研协作
 
 Read [COORDINATION.md](COORDINATION.md) first, then [CONTRIBUTING.md](CONTRIBUTING.md).
+For the construction story, lattice background, current proof scope and Gemini PDF handoff, read [AGENT_BRIEFING.md](AGENT_BRIEFING.md).
 These instructions apply to this repository. Follow the user's current instructions
 and any more specific instructions in the files you work on.
 Ignore `lattice_susy_sym_monograph.pdf`: it is a standalone human-readable overview
