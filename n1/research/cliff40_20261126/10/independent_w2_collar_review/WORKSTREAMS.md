@@ -39,3 +39,7 @@ The 07:20 work order was reconciled: 28 work orders, 28 receipts (5 done, 13 par
 ### Local complement and splitting
 
 The original normalized conditional law is left unchanged. The new bare one-block estimate would keep both averaged contraction ratios below 1 if the uniform local bad-patch probability were at most `2e-5`. The probability and the rooted jointly bad tails are not established. A separate exact negative control shows that merely splitting an unweighted full-support bare source into individual outlet labels does not pay the rooted W5 bill. These are independent C15 scoping results, not a new milestone confirmation.
+
+### Ordered contact and geometry controls
+
+Two independent exact mixed-coefficient checks now retain the original denominator. The SU(2) ordering control produces `1/9` in the prescribed order, `1/2` without the contact, and `8/9` after reversing it. The stride-three full collar overlap graph has degree 2,224 and admits a 256-color separation. The resulting brute rooted-animal sufficient condition is much too lossy to substitute for an actual same-law joint estimate; it is not a necessary physical threshold. Neither result changes C15 acceptance.

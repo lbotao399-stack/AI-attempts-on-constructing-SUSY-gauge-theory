@@ -1,0 +1,4 @@
+sites 6561 degree 624 classes 81 overlap categories [(0, 625)]
+log10(p) threshold upper A=0: -275.1768110618413
+sites 12393 degree 2224 classes 256 overlap categories [(0, 625), (1, 1000), (2, 600)]
+log10(p) threshold upper A=0: -1010.9938622049234
