@@ -1,0 +1,26 @@
+{
+  "upstream_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "toolchain": "leanprover/lean4:v4.32.0",
+  "source": "EuclideanShellAlgebra.lean",
+  "source_sha256": "b572a831b33e779a9966a78fbca8084233d2bd2a7717be1fa69a681a90ea8c8a",
+  "command": "lean -j1 --root=<source-directory> -o <output>/EuclideanShellAlgebra.olean <source-directory>/EuclideanShellAlgebra.lean",
+  "review_inputs": [
+    "WardFormulationAudit"
+  ],
+  "submission_inputs": [
+    "YM.Work.A13"
+  ],
+  "exit": 0,
+  "axiom_reports": {
+    "YM.OctoberReview.rotation_translation_bracket": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.OctoberReview.angular_shell_on_translation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

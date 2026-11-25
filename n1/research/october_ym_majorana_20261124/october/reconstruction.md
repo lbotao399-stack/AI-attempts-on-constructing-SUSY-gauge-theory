@@ -59,3 +59,10 @@ $$
    =\langle\partial_b\partial_d B(x_0)\cdots\rangle .
 $$
 For each nonzero outer test derivative, its tensor insertion is an exterior spectator for the inner window. The inner translation law gives $-\partial_d B$ and the outer translation law gives the second minus sign. Both gradient supports are compact, separated from one another and from the field positions. The kernel is smooth on their product. The two directional actions commute on this separated correlation by symmetry of its ordinary second derivative. This calculation applies to the Euclidean pure theory and uses the original stress normalization. It supplies no coincident stress contact or supercurrent algebra. [Lean proof](TranslationShells.lean) · [Five checked declarations](translation_shells_replay.json) · [Independent compilation of the official worked examples](examples_progress.json)
+
+For a real skew Euclidean generator $g$, differentiate the submission's vector transformation law for the translation of a quotient field $B$. In its notation, for a coordinate axis $i$,
+$$
+  \mathrm{lie}(g)\,\partial_i B-\partial_i\big(\mathrm{lie}(g) B\big)
+      =g^j{}_i\,\partial_j B .
+$$
+The matrix acts on the axis by the derivative at zero of the submitted one-parameter rotations. The other product-rule term differentiates the field in its original degree space. The angular stress shell about the central point, applied to $\partial_iB$ in any phase with exterior spectators, therefore inserts the sum of these two terms. [Lean derivation](EuclideanShellAlgebra.lean) · [Both axiom reports](euclidean_shell_algebra_replay.json)
