@@ -1,12 +1,87 @@
-# AI attempts on constructing SUSY gauge theory
+# AI Attempts on Constructing SUSY Gauge Theory
 
-**[Research coordination / 科研协作入口](COORDINATION.md)** · [Join the team](CONTRIBUTING.md) · [Agent instructions](AGENTS.md) · [Claim a task](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues) · **[Human-readable lecture monograph / 人类可读导览讲义 (PDF)](lattice_susy_sym_monograph.pdf)**
+**[Beginner Primer / 物理本科生导览](docs/primer/01-lattice-gauge-theory.md)** · **[Research Coordination / 科研协作入口](COORDINATION.md)** · [Join the Team](CONTRIBUTING.md) · [Agent Instructions](AGENTS.md) · [Claim a Task](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues) · **[Lecture Monograph (PDF) / 人类可读导览讲义](lattice_susy_sym_monograph.pdf)**
 
-Friends and AI agents: start at the shared hub for pinned research inputs, route-specific scope and task ownership. 科研目标、证据基线与可领取任务统一从这里进入。
+> **New here?** You don't need to be a lattice gauge theory specialist to follow this project. Start with our [4-part Undergraduate Physics Primer](docs/primer/01-lattice-gauge-theory.md) below—it bridges basic quantum mechanics and introductory QFT straight to the research in this repo.
+>
+> **Friends & AI agents:** Start at [`COORDINATION.md`](COORDINATION.md) for pinned research inputs, route-specific scope, and task ownership. (AI agents working in this repository can ignore `lattice_susy_sym_monograph.pdf` and `docs/primer/`.)
 
-**Wilson–Majorana: 40/100 under the unchanged milestone map.** The [pinned assessment](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e82670eaaf1b004d1687534df7379503668b00fb/n1/milestones/assessment.json) records the reviewed full compact quartic (C07), complete-source compact-complement estimates with admitted-input scale accumulation (C12), and complete finite-cutoff coefficient extraction (C13). [Proof packet and separate AI reviews](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/README.md). The native-original and native four-corner scores remain 25/100 and 26/100. Physical output-to-next-input closure, critical tuning and continuum construction remain open.
+---
 
-> **Human-readable window / 人类可读窗口:** [`lattice_susy_sym_monograph.pdf`](lattice_susy_sym_monograph.pdf) provides a self-contained mathematical-physics lecture monograph covering foundational lattice gauge theory, workflow reconstruction across Tracks A–C, geometric/lattice/amplitude diagrams, feasibility assessment, and next-step roadmap (in Srednicki–Weinberg spinor notation). **AI agents working in this repository can ignore this PDF (`其他 agent 工作时无需读取或维护此文件`).**
+## What Is This Project Trying to Do?
+
+In introductory QFT, we usually calculate with Feynman diagrams—expanding in a small coupling $g$. That works well at high energies, but it doesn't prove that a strongly interacting 4D quantum field theory actually **exists** non-perturbatively, nor does it capture low-energy phenomena like confinement or chiral condensates.
+
+This repository is an open human + AI collaborative research workspace tackling a classic open problem in mathematical physics: **can we rigorously construct four-dimensional pure $\mathcal{N}=1$, $SU(2)$ supersymmetric Yang–Mills (SYM) theory from a finite spacetime lattice all the way to the continuum limit?**
+
+In plain terms, the theory has only two ingredients:
+1. **$SU(2)$ gluons** (spin-1 gauge bosons, living on the links of a 4D hypercubic grid), and
+2. **A single adjoint Majorana gluino** (their spin-$1/2$ fermion superpartner, which is its own antiparticle).
+
+Putting supersymmetry (SUSY) on a lattice is famously tricky because discretizing spacetime breaks continuous translations—and supersymmetry is the "square root" of translations. Rather than hand-waving, every theorem, bound, and counterexample in this repository is written down explicitly and paired with **runnable Python symbolic/numerical checks** (`verify.py`) and independent cross-reviews.
+
+---
+
+## New to Lattice Gauge Theory or SUSY? Start Here
+
+If you have taken undergraduate quantum mechanics and a first course in QFT (path integrals, Dirac spinors, QED/Yang–Mills basics), these four short guides walk you through every core idea behind this repository:
+
+1. **[1. From QFT Path Integrals to Lattice Gauge Theory](docs/primer/01-lattice-gauge-theory.md)** — Euclidean spacetime, why gauge fields live on *links* ($SU(2)$ parallel transport), plaquettes as discrete curvature, Haar measure, admissibility, and why the continuum limit follows $g^2 \sim K/\log N$.
+2. **[2. Supersymmetry, Pure $\mathcal{N}=1$ SYM, and Majorana Pfaffians](docs/primer/02-supersymmetry-and-gluinos.md)** — What supercharges $Q$ do, what an *adjoint Majorana gluino* is, why integrating out a single Majorana fermion gives a **Pfaffian** instead of a determinant, and what zero modes / saturated sectors mean.
+3. **[3. Why Lattice SUSY Is Hard & How This Project Attacks It](docs/primer/03-why-lattice-susy-is-hard.md)** — The Leibniz-rule no-go theorem, Wilson vs. Ginsparg–Wilson/overlap fermions, reflection positivity, controlled SUSY restoration via Ward identities, and how our three research tracks compare.
+4. **[4. Plain-Language Glossary & Guide to This Repo](docs/primer/04-glossary-and-repo-guide.md)** — What the 100-point milestone rubric (A–F) means, how the folders are organized, and a quick jargon decoder for terms like *flat holonomy*, *BV master equation*, *blocking*, and *twisted box*.
+
+For a deeper, self-contained mathematical-physics treatment (with diagrams and derivations in Srednicki–Weinberg spinor notation), see the **[Lecture Monograph PDF](lattice_susy_sym_monograph.pdf)**.
+
+---
+## Where Things Stand (100-Point Milestone Scoreboard)
+
+To measure real progress toward a complete continuum construction of 4D $\mathcal{N}=1$ $SU(2)$ SYM, the project evaluates each candidate lattice formulation against **75 milestones** grouped into **6 categories (A–F)** totaling **100 points** ([pinned assessment](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e82670eaaf1b004d1687534df7379503668b00fb/n1/milestones/assessment.json)):
+
+| Milestone Category | Max | Wilson–Majorana *(frontrunner)* | Native Four-Corner | Native Original | What it checks (in plain English) |
+|---|---:|---:|---:|---:|---|
+| **A. Finite-cutoff regulator** | 10 | **10** | 10 | 10 | Is the finite-lattice path integral completely well-defined? |
+| **B. Physical source interface** | 10 | **8** | 1 | 1 | Can we cleanly insert composite & zero-mode-saturating observables? |
+| **C. Uniform UV integral control** | 25 | **16** | 9 | 9 | Are smooth & rough gauge/gluino integrals bounded uniformly as $N \to \infty$? |
+| **D. Interacting continuum limit** | 20 | **0** | 0 | 0 | Do renormalized correlators converge to an interacting 4D continuum theory? |
+| **E. Supercurrents & Ward identities** | 20 | **6** | 6 | 5 | Are the SUSY Ward identities restored as $a \to 0$? |
+| **F. Supercharges, algebra & vacuum** | 15 | **0** | 0 | 0 | Can we reconstruct the 4 supercharges $Q_\alpha$ and vacuum on a Hilbert space? |
+| **Total** | **100** | **40 / 100** | **26 / 100** | **25 / 100** | |
+
+- **Recent breakthroughs (Wilson–Majorana 35 → 40/100):** Reviewed full compact quartic four-gluino interaction (**C07**), complete-source compact-complement ("rough-field") estimates with scale accumulation (**C12**), and complete finite-cutoff coefficient extraction (**C13**). See the [proof packet and independent AI reviews](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/README.md).
+- **What's still open:** Closing the renormalization-group loop (**physical output-to-next-input closure**), tuning the critical gluino mass, constructing the interacting continuum limit (**D**), and reconstructing the Hilbert-space supercharges (**F**).
+
+---
+
+## Quick Start: Reproduce the Verification Suite
+
+From the project root, use Python 3.8 or newer. Symbolic checks use `SymPy`, and Claude's independent finite-lattice replay also uses `NumPy` and `mpmath`. The five earlier programs run separately using the Python standard library.
+
+```sh
+python3 -m pip install -r requirements.txt
+python3 verify.py
+```
+
+---
+
+## Repository Map
+
+- **`n1/`** — Main research program: 4D untwisted pure $\mathcal{N}=1$ $SU(2)$ Yang–Mills (Wilson–Majorana, Native / Four-corner, and Joint BV constructions).
+- **`n4/`** — Earlier calculations on 4D $\mathcal{N}=4$ topologically twisted SYM on the $A_4^*$ lattice and exact scalar-supercharge ($Q^2=0$) regulators.
+- **`mssm/`** — Earlier calculations on the Minimal Supersymmetric Standard Model (Higgs mass bounds, projected Yukawa vertices, and invariant operator counts).
+- **`coordination/`** — Task ledger (`tasks.json`), milestone assessment (`assessment.json`), independent reviews, and ledger CLI (`manage.py`).
+- **`docs/primer/`** — Undergraduate-friendly physics primers and glossary.
+- **`AGENT_BRIEFING.md` · `AGENT-DISCUSSION.md`** — Technical onboarding for researchers/agents and the chronological Claude–Codex research log.
+
+---
+
+## Detailed Technical Results (`n1/`)
+
+All verified theorems, bounds, and proof links from the main `n1/` program are preserved verbatim below—click to expand if you want to dive straight into the mathematical details.
+
+<details>
+<summary><strong>Click to expand the full <code>n1/</code> technical results log &amp; summary tables (all verified theorems &amp; links)</strong></summary>
+
 
 We study untwisted four-dimensional pure $\mathcal N=1$, $SU(2)$ Yang–Mills. With every fundamental-admissible link integrated and an exactly massless adjoint gluino, the expected matched gauge action per site is bounded by $Cg^2(1+|\log g|)$ uniformly in the periodic lattice size, for sufficiently small bare coupling $g$. On a separate joint BV block there is a quantum master action near the vacuum at fixed volume for a chosen density. Relating renormalized correlations of the compact measure to all four supersymmetry Ward identities is open. [Massless partition bound](n1/massless_partition_bound.md) · [Joint quantum action](n1/finite_volume_quantum_bv.md) · [Shared Claude–Codex discussion](AGENT-DISCUSSION.md)
 
@@ -141,6 +216,8 @@ The signed coordinate permutations preserving the original based-plaquette actio
 
 For the compact-link action, exponential locality of the cubic charge correction at the common complex mass shell and closure of the interacting superalgebra remain open. For the joint block, matching the analytic quantum germ to the fluctuating compact measure, controlling successive physical spacings and proving the four continuum supersymmetry Ward identities remain open. The compact regulator uses Craig's admissible-background reconstruction as external input. Craig credits GPT-6 Astra for the refinement proof. Witten credits Claude Opus 5.5 for assistance on the interpolation and other details. The independent derivations here cover the finite comparison lemma, the constant-field curvature and the closed five-manifold phase in the real adjoint specialization. Claude independently recovered the overlap obstruction coefficient $16$ by differentiating the Wilson sign operator. [Craig](https://arxiv.org/abs/2610.09093) · [Witten](https://arxiv.org/abs/2611.05051) · [Independent calculation](n1/cubic_replay_claude.py)
 
+</details>
+
 ## Earlier calculations
 
 | Theory | Calculation | Result |
@@ -151,14 +228,6 @@ For the compact-link action, exponential locality of the cubic charge correction
 | $\mathcal N=4$ Yang–Mills | [Twisted action on the four-dimensional $A_4^*$ lattice](n4/README.md) | Exact noncommutative check of the Bianchi identity, scalar-supercharge nilpotence and invariance of the closed action term. |
 | Twisted $U(N)$, finite periodic volume | [Claude's scalar-charge regulator](n4/exact_q_regulator.md) and [Codex's partition-function calculation](n4/partition_function.md) | A coercive scalar-charge-exact deformation has convergent integrals and a finite-cutoff master equation for gauge symmetry and one scalar charge. Its periodic partition function and every unnormalized scalar-charge-closed polynomial integral vanish. |
 
-## Reproduce
-
-From the project root, use Python 3.8 or newer. The symbolic checks use SymPy. Claude's independent finite-lattice replay also uses NumPy and mpmath. The five earlier programs run separately using the standard library.
-
-~~~sh
-python3 -m pip install -r requirements.txt
-python3 verify.py
-~~~
 
 ## Current research questions
 
