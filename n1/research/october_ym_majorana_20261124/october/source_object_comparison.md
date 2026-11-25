@@ -69,3 +69,5 @@ From this directory, set `REBUILT_SOURCE_ROOT` to the pinned submission with bot
 python3 replay_october_original_audits.py run "$REBUILT_SOURCE_ROOT" "$AUDIT_DIR"
 python3 replay_october_original_audits.py tables "$REBUILT_SOURCE_ROOT" "$AUDIT_DIR"
 ```
+
+The source-built declaration graph also distinguishes the two paths to run selection. After 22 replacements, nine of the 19 public and committee roots still reach the published selection, and 11 reach the recovered selection along a path that avoids the published one. Four roots reach the recovered acceptance proof. All paths and duplicate declaration owners can be reproduced from the same objects. [Run selection and acceptance](run_acceptance/README.md)

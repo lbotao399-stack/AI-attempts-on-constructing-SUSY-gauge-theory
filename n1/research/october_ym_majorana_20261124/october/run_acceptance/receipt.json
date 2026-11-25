@@ -1,0 +1,760 @@
+{
+  "status": "passed",
+  "program_sha256": {
+    "audit.py": "dd5598349ea4d80f91ddd917568f435761cbba7693e0325d05afe76e8dbc3c3f",
+    "ReadRoutes.lean": "997fabbbc6fb0625fd7412b1fa883772ecfa55ae24fd16b986992b2abdc4cbcf",
+    "OctoberProofGraph.lean": "aa8691abcc6fcbfcd830738fc5588ade81feb132194beb1308f65836f9a2e113",
+    "check_october_release_closure.py": "d9c4e0563c135452c7839239199e4bc38ab58c32b8ee77d9e7d506a121b2f022",
+    "OctoberAdvertisedRootsAudit.lean": "31a46688eff694f34b287065300cda9f399a4c2904b8c4e961e83c8fc25d2ef3",
+    "OctoberStationaryAncestry.lean": "9470b1332931c920538ea7a2cebd554a2d3bd915c2796d60447d7304a505d62e"
+  },
+  "scope": "local serialized declaration graphs",
+  "headline_roots": 19,
+  "local_modules": 9537,
+  "duplicate_name_hashes": 497,
+  "pertinent_modules": {
+    "submitted": 25,
+    "replaced22": 107,
+    "replaced24": 107
+  },
+  "unique_pertinent_declarations": 3914,
+  "duplicate_relevant_declarations": [
+    "YM.Gauge.slopeConstant.eq_1",
+    "YM.Pert.Position.motor.eq_1",
+    "YM.RemainderComparison.Placement.numbers.congr_simp"
+  ],
+  "theorem_types": {
+    "YM.Independent.constructionRun": {
+      "alpha_equal": true,
+      "equal_including_metadata": false
+    },
+    "YMReview.Acceptance.accepted_of_source": {
+      "alpha_equal": true,
+      "equal_including_metadata": true
+    }
+  },
+  "replacement_proofs_reach_their_own_original": false,
+  "columns": [
+    {
+      "supplier": "YM.Independent.constructionRun",
+      "avoid": null
+    },
+    {
+      "supplier": "OctoberRecovery.source_run_selection",
+      "avoid": null
+    },
+    {
+      "supplier": "OctoberRecovery.source_run_selection",
+      "avoid": "YM.Independent.constructionRun"
+    },
+    {
+      "supplier": "YMReview.Acceptance.accepted_of_source",
+      "avoid": null
+    },
+    {
+      "supplier": "OctoberRecovery.accepted_from_source_witness",
+      "avoid": null
+    },
+    {
+      "supplier": "OctoberRecovery.accepted_from_source_witness",
+      "avoid": "YMReview.Acceptance.accepted_of_source"
+    }
+  ],
+  "counts": {
+    "submitted": [
+      8,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "replaced22": [
+      9,
+      11,
+      11,
+      0,
+      4,
+      4
+    ],
+    "replaced24": [
+      9,
+      11,
+      11,
+      0,
+      4,
+      4
+    ]
+  },
+  "root_path_indices": {
+    "submitted": {
+      "YangMills.jointExistence": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "YangMills.constructed": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "YangMills.su2Simple": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "YangMills.su2Theory": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "YM.Nonperturbative.existence": [
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "YM.Nonperturbative.continuum": [
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "YM.Nonperturbative.continuum_with_position_tests": [
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "YM.Contacts.Solstice.celestial": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "YM.Pert.Position.finite_leading": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "YM.Pert.Position.normalized_four": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "YM.Pert.Parity.parityEndpoint": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "YM.Pert.Parity.low_read": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "YM.Pert.Asymptotics.comparison": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "YM.SharpGram.habitat": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "YM.SharpGram.inletFirst": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "YM.SharpGram.outletFirst": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "YM.Independent.Core.point": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "YMReview.Acceptance.combined_acceptance": [
+        7,
+        0,
+        0,
+        8,
+        0,
+        0
+      ],
+      "YMReview.OPE.constructed": [
+        9,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "replaced22": {
+      "YangMills.jointExistence": [
+        10,
+        11,
+        11,
+        0,
+        12,
+        12
+      ],
+      "YangMills.constructed": [
+        0,
+        13,
+        13,
+        0,
+        0,
+        0
+      ],
+      "YangMills.su2Simple": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "YangMills.su2Theory": [
+        14,
+        15,
+        15,
+        0,
+        16,
+        16
+      ],
+      "YM.Nonperturbative.existence": [
+        0,
+        17,
+        17,
+        0,
+        0,
+        0
+      ],
+      "YM.Nonperturbative.continuum": [
+        5,
+        18,
+        18,
+        0,
+        0,
+        0
+      ],
+      "YM.Nonperturbative.continuum_with_position_tests": [
+        19,
+        20,
+        20,
+        0,
+        0,
+        0
+      ],
+      "YM.Contacts.Solstice.celestial": [
+        21,
+        22,
+        22,
+        0,
+        0,
+        0
+      ],
+      "YM.Pert.Position.finite_leading": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "YM.Pert.Position.normalized_four": [
+        23,
+        24,
+        24,
+        0,
+        0,
+        0
+      ],
+      "YM.Pert.Parity.parityEndpoint": [
+        25,
+        26,
+        26,
+        0,
+        0,
+        0
+      ],
+      "YM.Pert.Parity.low_read": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "YM.Pert.Asymptotics.comparison": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "YM.SharpGram.habitat": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "YM.SharpGram.inletFirst": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "YM.SharpGram.outletFirst": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "YM.Independent.Core.point": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "YMReview.Acceptance.combined_acceptance": [
+        27,
+        28,
+        28,
+        0,
+        29,
+        29
+      ],
+      "YMReview.OPE.constructed": [
+        30,
+        31,
+        31,
+        0,
+        32,
+        32
+      ]
+    },
+    "replaced24": {
+      "YangMills.jointExistence": [
+        10,
+        11,
+        11,
+        0,
+        12,
+        12
+      ],
+      "YangMills.constructed": [
+        0,
+        13,
+        13,
+        0,
+        0,
+        0
+      ],
+      "YangMills.su2Simple": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "YangMills.su2Theory": [
+        14,
+        15,
+        15,
+        0,
+        16,
+        16
+      ],
+      "YM.Nonperturbative.existence": [
+        0,
+        17,
+        17,
+        0,
+        0,
+        0
+      ],
+      "YM.Nonperturbative.continuum": [
+        5,
+        33,
+        18,
+        0,
+        0,
+        0
+      ],
+      "YM.Nonperturbative.continuum_with_position_tests": [
+        19,
+        20,
+        20,
+        0,
+        0,
+        0
+      ],
+      "YM.Contacts.Solstice.celestial": [
+        21,
+        22,
+        22,
+        0,
+        0,
+        0
+      ],
+      "YM.Pert.Position.finite_leading": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "YM.Pert.Position.normalized_four": [
+        23,
+        24,
+        24,
+        0,
+        0,
+        0
+      ],
+      "YM.Pert.Parity.parityEndpoint": [
+        25,
+        26,
+        26,
+        0,
+        0,
+        0
+      ],
+      "YM.Pert.Parity.low_read": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "YM.Pert.Asymptotics.comparison": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "YM.SharpGram.habitat": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "YM.SharpGram.inletFirst": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "YM.SharpGram.outletFirst": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "YM.Independent.Core.point": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "YMReview.Acceptance.combined_acceptance": [
+        27,
+        28,
+        28,
+        0,
+        29,
+        29
+      ],
+      "YMReview.OPE.constructed": [
+        30,
+        31,
+        31,
+        0,
+        32,
+        32
+      ]
+    }
+  },
+  "paths": [
+    null,
+    [
+      "YangMills.jointExistence",
+      "YangMills.constructed",
+      "YM.Nonperturbative.existence",
+      "YM.Independent.fundedRun",
+      "YM.Independent.constructionRun"
+    ],
+    [
+      "YangMills.constructed",
+      "YM.Nonperturbative.existence",
+      "YM.Independent.fundedRun",
+      "YM.Independent.constructionRun"
+    ],
+    [
+      "YangMills.su2Theory",
+      "YangMills.jointExistence",
+      "YangMills.constructed",
+      "YM.Nonperturbative.existence",
+      "YM.Independent.fundedRun",
+      "YM.Independent.constructionRun"
+    ],
+    [
+      "YM.Nonperturbative.existence",
+      "YM.Independent.fundedRun",
+      "YM.Independent.constructionRun"
+    ],
+    [
+      "YM.Nonperturbative.continuum",
+      "YM.Independent.fundedRun",
+      "YM.Independent.constructionRun"
+    ],
+    [
+      "YM.Nonperturbative.continuum_with_position_tests",
+      "YM.Independent.constructionRun"
+    ],
+    [
+      "YMReview.Acceptance.combined_acceptance",
+      "YangMills.constructed",
+      "YM.Nonperturbative.existence",
+      "YM.Independent.fundedRun",
+      "YM.Independent.constructionRun"
+    ],
+    [
+      "YMReview.Acceptance.combined_acceptance",
+      "YMReview.Acceptance.accepted_of_source"
+    ],
+    [
+      "YMReview.OPE.constructed",
+      "YangMills.jointExistence",
+      "YangMills.constructed",
+      "YM.Nonperturbative.existence",
+      "YM.Independent.fundedRun",
+      "YM.Independent.constructionRun"
+    ],
+    [
+      "YangMills.jointExistence",
+      "OctoberRecovery.joint",
+      "OctoberRecovery.public_with_contacts",
+      "YM.Independent.fundedRun",
+      "YM.Independent.constructionRun"
+    ],
+    [
+      "YangMills.jointExistence",
+      "OctoberRecovery.joint",
+      "OctoberRecovery.public_with_contacts",
+      "OctoberRecovery.from_construction_run",
+      "OctoberRecovery.source_run_selection"
+    ],
+    [
+      "YangMills.jointExistence",
+      "OctoberRecovery.joint",
+      "OctoberRecovery.public_with_contacts",
+      "OctoberRecovery.from_construction_run",
+      "OctoberRecovery.accepted_from_source_witness"
+    ],
+    [
+      "YangMills.constructed",
+      "OctoberRecovery.detailed_construction",
+      "OctoberRecovery.analytic_existence",
+      "OctoberRecovery.source_run_selection"
+    ],
+    [
+      "YangMills.su2Theory",
+      "OctoberRecovery.su2_theory",
+      "YM.Independent.fundedRun",
+      "YM.Independent.constructionRun"
+    ],
+    [
+      "YangMills.su2Theory",
+      "OctoberRecovery.su2_theory",
+      "OctoberRecovery.su2_funded_observables",
+      "OctoberRecovery.from_construction_run",
+      "OctoberRecovery.source_run_selection"
+    ],
+    [
+      "YangMills.su2Theory",
+      "OctoberRecovery.su2_theory",
+      "OctoberRecovery.su2_funded_observables",
+      "OctoberRecovery.from_construction_run",
+      "OctoberRecovery.accepted_from_source_witness"
+    ],
+    [
+      "YM.Nonperturbative.existence",
+      "OctoberRecovery.analytic_existence",
+      "OctoberRecovery.source_run_selection"
+    ],
+    [
+      "YM.Nonperturbative.continuum",
+      "OctoberRecovery.continuum",
+      "OctoberRecovery.continuum_with_position_tests",
+      "OctoberRecovery.source_run_selection"
+    ],
+    [
+      "YM.Nonperturbative.continuum_with_position_tests",
+      "YM.Independent.fundedRun",
+      "YM.Independent.constructionRun"
+    ],
+    [
+      "YM.Nonperturbative.continuum_with_position_tests",
+      "OctoberRecovery.continuum_with_position_tests",
+      "OctoberRecovery.source_run_selection"
+    ],
+    [
+      "YM.Contacts.Solstice.celestial",
+      "OctoberRecovery.celestial",
+      "YM.Independent.fundedRun",
+      "YM.Independent.constructionRun"
+    ],
+    [
+      "YM.Contacts.Solstice.celestial",
+      "OctoberRecovery.celestial",
+      "OctoberRecovery.continuum",
+      "OctoberRecovery.continuum_with_position_tests",
+      "OctoberRecovery.source_run_selection"
+    ],
+    [
+      "YM.Pert.Position.normalized_four",
+      "OctoberRecovery.normalized_four",
+      "YM.Independent.fundedRun",
+      "YM.Independent.constructionRun"
+    ],
+    [
+      "YM.Pert.Position.normalized_four",
+      "OctoberRecovery.normalized_four",
+      "OctoberRecovery.funded_position_parity",
+      "OctoberRecovery.source_run_selection"
+    ],
+    [
+      "YM.Pert.Parity.parityEndpoint",
+      "OctoberRecovery.parityEndpoint",
+      "YM.Independent.fundedRun",
+      "YM.Independent.constructionRun"
+    ],
+    [
+      "YM.Pert.Parity.parityEndpoint",
+      "OctoberRecovery.parityEndpoint",
+      "OctoberRecovery.funded_position_parity",
+      "OctoberRecovery.source_run_selection"
+    ],
+    [
+      "YMReview.Acceptance.combined_acceptance",
+      "OctoberRecovery.combined",
+      "YM.Independent.fundedRun",
+      "YM.Independent.constructionRun"
+    ],
+    [
+      "YMReview.Acceptance.combined_acceptance",
+      "OctoberRecovery.combined",
+      "OctoberRecovery.from_construction_run",
+      "OctoberRecovery.source_run_selection"
+    ],
+    [
+      "YMReview.Acceptance.combined_acceptance",
+      "OctoberRecovery.combined",
+      "OctoberRecovery.from_construction_run",
+      "OctoberRecovery.accepted_from_source_witness"
+    ],
+    [
+      "YMReview.OPE.constructed",
+      "OctoberRecovery.ope",
+      "OctoberRecovery.public_with_contacts",
+      "YM.Independent.fundedRun",
+      "YM.Independent.constructionRun"
+    ],
+    [
+      "YMReview.OPE.constructed",
+      "OctoberRecovery.ope",
+      "OctoberRecovery.public_with_contacts",
+      "OctoberRecovery.from_construction_run",
+      "OctoberRecovery.source_run_selection"
+    ],
+    [
+      "YMReview.OPE.constructed",
+      "OctoberRecovery.ope",
+      "OctoberRecovery.public_with_contacts",
+      "OctoberRecovery.from_construction_run",
+      "OctoberRecovery.accepted_from_source_witness"
+    ],
+    [
+      "YM.Nonperturbative.continuum",
+      "YM.Independent.fundedRun",
+      "YM.Independent.constructionRun",
+      "OctoberRecovery.source_run_selection"
+    ]
+  ]
+}
