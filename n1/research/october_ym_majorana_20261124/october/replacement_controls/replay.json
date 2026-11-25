@@ -1,0 +1,51 @@
+{
+  "lean": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "status": "passed",
+  "review_modules": {},
+  "exercises": {
+    "OctoberObjectEquality": {
+      "source_sha256": "3dd936aeb103ccef7f37f3c310686dc805c52365d411a08886ff187b88c59818",
+      "exit": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "axioms": {},
+      "object_sha256": "663a1bd0db0f94c1ec70f295dfb8d06ec72fc64398beb86bba38ec48a138cda9"
+    },
+    "OctoberProofGraph": {
+      "source_sha256": "aa8691abcc6fcbfcd830738fc5588ade81feb132194beb1308f65836f9a2e113",
+      "exit": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "axioms": {},
+      "object_sha256": "8dd4af778f9cb6bd2c1aa66e8700554b8f4f2e5cbbe42061ad7efd6114be0b23"
+    },
+    "OctoberKernelReplacement": {
+      "source_sha256": "fd5aae380b48ab15946e334758314e62ecbb3c50baa3a7cdaaee264cad3e67ca",
+      "exit": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "axioms": {},
+      "object_sha256": "9917a3e5e178f9e02340e202a668edf9e1eb2781062fa5de376fede8359a7a57"
+    },
+    "ReplacementControl": {
+      "source_sha256": "dfcf4470701d1cf824f10a7c42f7f2b95623025e149584e3538adde1c705811a",
+      "exit": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "axioms": {},
+      "object_sha256": "fff9c35db78bc2599fa4e4382edc3a759127b7f279fde68db82f55784f5afc37"
+    },
+    "ReplayControl": {
+      "source_sha256": "c7292942ac334e17351076cfddabeeb9d70e266f60dacf512f5ef6ff6f70bb9f",
+      "exit": 0,
+      "log_sha256": "9d4a1c6ed84fe51035219da79a07282e24e818588ada99926dc5dab047196c26",
+      "axioms": {},
+      "controls": [
+        "KERNEL_REPLACEMENTS_PASS declarations=4 external=9 replaced=2 aliases=0",
+        "Replaying 4 declarations with 2 theorem bodies replaced",
+        "Control rejected the unreplaced project axiom",
+        "Control rejected a theorem of the wrong type",
+        "Replaying 2 declarations with 1 theorem bodies replaced"
+      ],
+      "object_sha256": "3f08ab0168f032442734ceea4d94bfecb6b880588184eedc2696f6053e922cb1"
+    }
+  },
+  "suite": "replacement-controls",
+  "source_manifest_sha256": "7b4aefb2b7554495342c87ae9123e3e4137d02f0c03a08ed3eefe5988f4d9329"
+}
