@@ -1,0 +1,23 @@
+{
+  "source_release": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "lean_version": "4.32.0",
+  "lean_commit": "8c9756b28d64dab099da31a4c09229a9e6a2ef35",
+  "module": "FundedActivityTails.lean",
+  "source_sha256": "74c98f051cc75d06f738e8022a40ffff715d7b77f0d5855d69c146e9cc481b55",
+  "note_sha256": "6a7a3e369a4ed1914c1cd0e2ae8adb0ad5cd9c3297eac0180cffbb4402555023",
+  "olean_sha256": "97a6c0c2d31f5053e9dbaec07eca0453453e09dfc981dd0439ba5daca54f5d86",
+  "log_sha256": "0ddf65cf0063316f8d4aabfa118b746eae2f651988335b74e1127a72bdf25bf0",
+  "exit_code": 0,
+  "warnings": 0,
+  "errors": 0,
+  "axiom_reports": [
+    "OctoberRecovery.strong_budget_on_band",
+    "OctoberRecovery.funded_activity_tails"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "pinned_source_links_checked": 19
+}
