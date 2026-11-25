@@ -1,0 +1,209 @@
+{
+  "status": "passed",
+  "committee_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "official_verify_source_sha256": "24e71f5e379502c68b35e3b85ab4bb2ea11fe75828ecc435f641c28fa9e2680f",
+  "raw_result_sha256": "03fa8c3adf888f1e448b45abac0add02e2ab57e83d7e58449dcf15618fca2e67",
+  "started_utc": "2026-11-24T15:23:38.733356+00:00",
+  "finished_utc": "2026-11-25T22:17:36.206324+00:00",
+  "source_build_present_at_start": false,
+  "build_log_sha256": "b336a341c1578a39e17ba8446e023d45dbd426704823a7c38df2c85504087c65",
+  "integrity_before_and_after": {
+    "submission_files": 9508,
+    "review_modules": 43,
+    "submission_manifest_sha256": "7b4aefb2b7554495342c87ae9123e3e4137d02f0c03a08ed3eefe5988f4d9329",
+    "passed": true
+  },
+  "input_manifest_sha256": {
+    "provenance/package-files.json": "dbfae791e08c90190d1e4d9f26ffb15ac6729ebe78ca59abaf72c4a51935b861",
+    "provenance/review-imports.json": "f1045a64c01149afb0c0c9d97714ded36e725373ce0f127a3e477e0584860507",
+    "provenance/october-import.json": "1ee2d290dfa6786ccd7888a4db7be48cbb55aad72a53e2533b2e1834b2ff1bb8"
+  },
+  "review_modules_rebuilt": 43,
+  "review_declarations": [
+    {
+      "name": "YMReview.Acceptance.finite_law_on_family",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "YMReview.Acceptance.lattice_and_scale",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "YMReview.Acceptance.phase_and_os",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "YMReview.Acceptance.translation_ward",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "YMReview.Acceptance.operator_content",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "YMReview.Acceptance.leading_trace",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "YMReview.Acceptance.accepted_of_source",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "YMReview.Acceptance.combined_acceptance",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "YMReview.OPE.from_source",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "YMReview.OPE.phase_difference",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "YMReview.OPE.constructed",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "YMReview.OPE.channel_assembly",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "YMReview.OPE.single_field",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "comparator_mode": "upstream development launcher; no Landrun isolation or external kernel",
+  "tools": [
+    {
+      "name": "comparator",
+      "url": "https://github.com/leanprover/comparator.git",
+      "revision": "d03acab154d269c06e60e4de7e4cc85deebff94b",
+      "toolchain": "leanprover/lean4:v4.34.0",
+      "binary_sha256": "b432e7838959ae43cb013ed0bc1db58c641aab00368836308ede21c4f0ac6a8c"
+    },
+    {
+      "name": "lean4export",
+      "url": "https://github.com/leanprover/lean4export.git",
+      "revision": "4e7915201d3f9f04470d9eae002fa695f7cdc589",
+      "toolchain": "leanprover/lean4:v4.32.0",
+      "binary_sha256": "0f8da62eec908fc213ecde71d3850294ca57e84b6b911a9c9dd0c6ed396591bd"
+    }
+  ],
+  "launcher_sha256": "167507c89d8b3c7667ad78b50df7b19f89883751a01efd1457404fa34a994e8b",
+  "controls": {
+    "accept": {
+      "exit": 0,
+      "log_sha256": "c93710e76d43008063767c809854c21c2b9bf49b549f0ffc38f4a9d25efa9a5c"
+    },
+    "statement_mismatch": {
+      "exit": 1,
+      "log_sha256": "cf353f0071b8b7d821c8de65eb3d5424a1a2b2ec80a66942264946e501af405a"
+    },
+    "definition_mismatch": {
+      "exit": 1,
+      "log_sha256": "9e72e66c469fb293cba40d9a67b47e3610042bdda33768a673c637ff6519581f"
+    },
+    "forbidden_axiom": {
+      "exit": 1,
+      "log_sha256": "0a4b477f379c2325656265c7b92e00eefe1f01521a2f2aff9f2359419f41cfde"
+    }
+  },
+  "original_endpoints": {
+    "submission": {
+      "theorem": "YangMills.jointExistence",
+      "config_sha256": "999fe22d03854bd94606516c212dbf5663976ff8151b1ed7efa086947ca08237",
+      "log_sha256": "db1e2322a1fa0f9beb617b07bac2afb0e74b685c2ebaea22828960031f6a1231",
+      "started_utc": "2026-11-25T19:30:52.880524+00:00",
+      "finished_utc": "2026-11-25T20:06:43.845027+00:00",
+      "seconds": 2150.937,
+      "exit": 0,
+      "verdict": [
+        "Running Lean default kernel on solution.",
+        "Lean default kernel accepts the solution",
+        "Your solution is okay!"
+      ]
+    },
+    "acceptance": {
+      "theorem": "YMReview.Acceptance.combined_acceptance",
+      "config_sha256": "710440530a850faf6cddb2daac24d43b4ab2b94351f647ef118cd63257d211f4",
+      "log_sha256": "666abe18a713d6ddee5a178e3ab1af81e5fff480b6159aff86dff9aa99c5d88a",
+      "started_utc": "2026-11-25T20:06:43.858656+00:00",
+      "finished_utc": "2026-11-25T21:50:11.879504+00:00",
+      "seconds": 6207.966,
+      "exit": 0,
+      "verdict": [
+        "Running Lean default kernel on solution.",
+        "Lean default kernel accepts the solution",
+        "Your solution is okay!"
+      ]
+    },
+    "ope": {
+      "theorem": "YMReview.OPE.constructed",
+      "config_sha256": "60c4ac055447d037bcdf54d1f9ce8bd6be46b2571106116df16ee5fdf83946ad",
+      "log_sha256": "7358ea5e7934ff619c392f7072c94b8c0d3c2eb9578eed26630cb7de725611d8",
+      "started_utc": "2026-11-25T21:50:11.901718+00:00",
+      "finished_utc": "2026-11-25T22:17:34.188496+00:00",
+      "seconds": 1642.291,
+      "exit": 0,
+      "verdict": [
+        "Running Lean default kernel on solution.",
+        "Lean default kernel accepts the solution",
+        "Your solution is okay!"
+      ]
+    }
+  }
+}

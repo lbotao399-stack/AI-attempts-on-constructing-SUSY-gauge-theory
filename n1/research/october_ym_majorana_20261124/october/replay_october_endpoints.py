@@ -145,6 +145,19 @@ MEASUREMENT_DECLARATIONS = {
     "OctoberFiniteWard": ("Stationary.finite_wilson_hessian_ward", "Stationary.finite_wilson_plane_ward"),
     "OctoberFinitePolarization": ("Stationary.opposite_wave_real", "Stationary.wilson_wave_permutation"),
     "OctoberTuningSeparation": ("tuned_coupling_separation",),
+    "OctoberPlaquettePressure": ("wilson_partition_shell_lower", "wilson_half_partition_shell_upper", "wilson_plaquette_pressure"),
+    "OctoberFilledWilsonLoop": ("filled_wilson_loop_bound",),
+    "OctoberTunedPlaquette": ("tuned_wilson_geometry", "tuned_wilson_plaquette"),
+    "OctoberWilsonFreeEnergy": ("wilson_free_energy_bound",),
+    "OctoberWilsonScaleLimits": ("wilson_free_energy_leading", "wilson_rescaled_plaquette_lower"),
+    "OctoberTunedWilsonPressure": ("tuned_wilson_pressure_scale",),
+    "OctoberRadialCore": ("Stationary.radial_core",),
+    "OctoberOuterVolume": ("Stationary.outer_cube_volume",),
+    "OctoberAbsoluteIntegral": ("Stationary.absolute_integral", "Stationary.absoluteGeode"),
+    "OctoberAbsoluteIntegralReplay": (),
+    "OctoberContinuousRegulator": ("Stationary.wilson_real_regulator",),
+    "OctoberRegulatedGrid": ("Stationary.finite_regulated_log",),
+    "OctoberDiagonalRegulator": ("Stationary.diagonal_regulated_log",),
 }
 STATIONARY_DECLARATIONS.update(MEASUREMENT_DECLARATIONS)
 JOINT_STATIONARY_DECLARATIONS.update(MEASUREMENT_DECLARATIONS)
@@ -325,7 +338,8 @@ def replay(args, source, review, out):
             previous = {}
             checkpoint()
             options = ["-j1"]
-            if name in ("OctoberReplacementReplay", "OctoberStationaryReplay", "OctoberJointStationaryReplay"):
+            if name in ("OctoberReplacementReplay", "OctoberStationaryReplay", "OctoberJointStationaryReplay",
+                        "OctoberAbsoluteIntegralReplay"):
                 options.extend(["-DmaxHeartbeats=0", "-DmaxRecDepth=4096"])
             with log.open("w") as stream:
                 result = subprocess.run(
@@ -397,11 +411,12 @@ def replay(args, source, review, out):
                     if original in reached or reached != [root for root in expected if root in reached]:
                         raise RuntimeError(f"Invalid original dependency inventory for {replacement}")
                 row["original_roots_used_by_recovery"] = dependencies
-            if name in ("OctoberReplacementReplay", "OctoberStationaryReplay", "OctoberJointStationaryReplay"):
+            if name in ("OctoberReplacementReplay", "OctoberStationaryReplay", "OctoberJointStationaryReplay",
+                        "OctoberAbsoluteIntegralReplay"):
                 match = re.search(r"^KERNEL_REPLACEMENTS_PASS declarations=(\d+) external=(\d+) "
                                   r"replaced=(\d+) aliases=(\d+)$", content, re.M)
                 expected_count = {"OctoberReplacementReplay": 19, "OctoberStationaryReplay": 3,
-                                  "OctoberJointStationaryReplay": 22}[name]
+                                  "OctoberJointStationaryReplay": 22, "OctoberAbsoluteIntegralReplay": 1}[name]
                 if match is None or int(match[3]) != expected_count:
                     raise RuntimeError(f"Missing simultaneous kernel replacement verdict in {log}")
                 row["kernel_replay"] = dict(zip(("declarations", "external", "replaced", "aliases"),
