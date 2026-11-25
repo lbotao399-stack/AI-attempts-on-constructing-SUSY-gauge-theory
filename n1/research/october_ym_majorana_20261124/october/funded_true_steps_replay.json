@@ -145,6 +145,54 @@
           "Quot.sound"
         ]
       }
+    },
+    "OctoberCorePrices": {
+      "source_sha256": "b0555f33f5aacfc66747d96c89d297e614b218418319719662be3aaaa3c6d58c",
+      "object_sha256": "67dd6e8bdc3fc0f7b319c4baca9b7fbb40ab8fbf7db9a2d25d56b75e58998027",
+      "log_sha256": "04fb9328515880d4fed16d5ab415358e1554bdb641a4f28b24493492c8eb85f0",
+      "direct_import_objects_sha256": {
+        "YM.SharpGram.Prices.FirstFloor": "686cdab14fc8123aa2bfdcd8310345431450bceb05a7f2f448cd904c19235acf"
+      },
+      "axioms": {
+        "OctoberRecovery.Sharp.two_sided_core_step": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Sharp.core_prices_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "FundedCoreTransport": {
+      "source_sha256": "af6ea23cd0181467d9923e4f37cb7bcb7d86fd99bd3a9a751f7863a4d1326340",
+      "object_sha256": "0129615b45bff2c5904b92b08da6c5aa2d8668d0df5010d45ff5d4f136f984ab",
+      "log_sha256": "241e27edd831f916954de5ed53714a7a9a5bfe5f9c89232274767987b01736bd",
+      "direct_import_objects_sha256": {
+        "FundedTrueSteps": "03bb001d77d5b89ad5b406fe0508b994b8166102e0c8d3cab81f0b5c51245635",
+        "OctoberCoreQuota": "e0a9709bb3f43dad5ada478c4d650713cc478e59402ea17748ce3bfd0d5d06af",
+        "OctoberCorePrices": "67dd6e8bdc3fc0f7b319c4baca9b7fbb40ab8fbf7db9a2d25d56b75e58998027",
+        "YM.Independent.ConstructionRun": "a7de863c98f3f302573e433e2ac472788211f1061aa52c381a45f32a5024d25a"
+      },
+      "axioms": {
+        "OctoberRecovery.Sharp.funded_true_steps": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Sharp.funded_core_exponent": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Sharp.funded_core_comparison": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
     }
   }
 }

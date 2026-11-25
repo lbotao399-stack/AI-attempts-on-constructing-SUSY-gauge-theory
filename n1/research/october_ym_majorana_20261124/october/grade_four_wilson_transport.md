@@ -50,6 +50,29 @@ $$
 
 Both inequalities include zero coefficients. The threshold for $m$ depends on $C$ and $\epsilon$. The estimate applies to the pure Wilson labels of the fixed funded family. [Uniform interval estimate](OctoberCoreQuota.lean)
 
+For every engineering horizon $d$, write $J_k$ for the submitted product of column prices through level $k$, called `juice` in `OPE.Columns`, and $q_k=\mathrm{coreQuota}(C,d,k,N,p,x)$. For $C.\mathrm{ref}(d)\le m\le n\le N$ the original one-step inverse bound and the degree-four gap give
+
+$$
+ J_m q_m\le J_n(a_m/a_n)^{\max(d-4,0)}q_n,
+ \qquad J_m q_n\le J_nq_m .
+$$
+
+At $d=4$, let $r=C.\mathrm{ref}(4)$ and assume $v=\lVert\mathrm{core}\,x\rVert_1>0$. Terminal normalization gives $q_r=v$ for each $N\ge r$ and every $p$. Since $J_r\ge1$, for $r\le k\le N$,
+
+$$
+ \frac{v}{J_k}\le q_k\le J_k v,\qquad
+ \log v-\log J_k\le \log q_k\le\log v+\log J_k .
+$$
+
+The published bound $\log J_k/\log(1/a_k)\to0$ and $\log(1/a_k)\to\infty$ give, for every choice of cutoffs $N(k)\ge k$ eventually and every period sequence $p(k)$,
+
+$$
+ \lim_{k\to\infty}
+ \frac{\log\mathrm{coreQuota}(C,4,k,N(k),p(k),x)}{\log(1/a_k)}=0 .
+$$
+
+[Column products and both estimates](OctoberCorePrices.lean) · [Funded-run exponent](FundedCoreTransport.lean) · [Compiler receipts](funded_true_steps_replay.json)
+
 [step]: https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/SharpGram/Matrix/Leading.lean#L11-L33
 [quota]: https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/SharpGram/Prices/FirstFloor.lean#L77-L100
 [bond]: https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/UVNext/FREE_STRESS_CERTIFICATE/Couplings.lean#L14-L63

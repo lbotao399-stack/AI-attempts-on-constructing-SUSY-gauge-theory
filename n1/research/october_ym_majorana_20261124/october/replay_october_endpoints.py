@@ -60,6 +60,9 @@ TRANSPORT_DECLARATIONS = {
     "FundedTrueSteps": ("Cub.ledgerHereCalibrated", "Legato.Bandage.Boutique.capCalibrated",
                         "Legato.Campaign.calibratedColumns"),
     "OctoberCoreQuota": ("Sharp.coreQuota_relative_steps", "Sharp.coreQuota_all_intervals"),
+    "OctoberCorePrices": ("Sharp.two_sided_core_step", "Sharp.core_prices_interval"),
+    "FundedCoreTransport": ("Sharp.funded_true_steps", "Sharp.funded_core_exponent",
+                            "Sharp.funded_core_comparison"),
 }
 CONTROL_DECLARATIONS = dict.fromkeys(("OctoberObjectEquality", "OctoberProofGraph", "OctoberKernelReplacement",
                                      "ReplacementControl", "ReplayControl"), ())

@@ -1,0 +1,32 @@
+{
+  "source": "OctoberReadingLinear.lean",
+  "source_sha256": "23ab1172074e99843db890371b52e6f45928888ccc0f80220df1f96a63d99c08",
+  "object_sha256": "94adc49189c9183b66ffe45dad7a891ff5c4ae9fb29c8ef89022a7b926d617bf",
+  "log_sha256": "aafdb16dfd45db067b26ee1f5cbbfda16ab718347e8cd141e4c671a365b46e0b",
+  "axioms": {
+    "OctoberRecovery.Sharp.completedReadings_coe": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.Sharp.completedReadings_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "exit": 0,
+  "warnings": 0,
+  "toolchain": "leanprover/lean4:v4.32.0",
+  "upstream_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "direct_import_objects_sha256": {
+    "OctoberReadingMetric": "b9d9309be97f2ce03c6c61a28d11654e7837ea605478cd517bc89ead422b05f6",
+    "Mathlib.Analysis.Normed.Operator.Extend": "4a536c7edc2f83069f316b10db725096d2819972481868daf5184303bc0ad2d2"
+  },
+  "resource_observations": {
+    "rss_limit_mib": 4096,
+    "peak_rss_mib": 3920.45,
+    "initial_swap_mib": 14430.69,
+    "peak_swap_mib": 14430.69
+  }
+}
