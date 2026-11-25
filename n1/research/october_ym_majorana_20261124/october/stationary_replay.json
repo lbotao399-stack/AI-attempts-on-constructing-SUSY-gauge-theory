@@ -714,6 +714,153 @@
         ]
       },
       "object_sha256": "92e54ded57e3eecb1996badff1de141bad3aeaafeca666962ddccd4c3093da4d"
+    },
+    "OctoberWilsonGridParity": {
+      "source_sha256": "fe940aa05b0a3f58b3461dec0195313497b0775c497bf4a57b591805ac36e74f",
+      "exit": 0,
+      "log_sha256": "399504b3d01230a05cb933eb99141a55d173967b099be94baffedfd5fc50811b",
+      "axioms": {
+        "OctoberRecovery.Stationary.wilson_shop_grid_even": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.wilson_shop_integer_even": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "6d97778cb79a7b77151dbf9f2b4b923fbc902190aec4beefaf4ff47bc53f7d80"
+    },
+    "OctoberEvenDifference": {
+      "source_sha256": "931428058767c3c4579ba17cbc0aafc61f28f4022ebb829eece1364fedca27aa",
+      "exit": 0,
+      "log_sha256": "65de50bf4e56926f69931453884d25b1b6369d81a58bd5afab780194b8cf3144",
+      "axioms": {
+        "OctoberRecovery.Stationary.even_mesh_difference_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "66ae0dcdceb9ceabb827708da3c99decd8269dbd536c1190c151947d9b083521"
+    },
+    "OctoberCenteredQuadrature": {
+      "source_sha256": "cba0468b7dd968fbe8fda3c2c57ae39e910e85cb775f5e18dc66f867a8f07b72",
+      "exit": 0,
+      "log_sha256": "ff678b22d12c8b9650d99c47dedc902606c59e5ad70e00195a5a179662e243c6",
+      "axioms": {
+        "OctoberRecovery.Stationary.centered_momentum_quadrature": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "692706f006772aac87f4c85bbbbdafe7d6239fdbede2d1037551d13755bc1a40"
+    },
+    "OctoberFourthDerivatives": {
+      "source_sha256": "0e50a65bd428ec97270aa54d4e98879d9baf75eecccc391d6a2373c2697ec563",
+      "exit": 0,
+      "log_sha256": "9a4c31d54bd78304cf85d921b1d6f7163fe18f816d48d1ee875accf875bca37f",
+      "axioms": {
+        "OctoberRecovery.Stationary.real_trace_fourth": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.external_strip_fourth_re": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.transverse_strip_central": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.transverse_second_grid_to_alpha": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "9c6b0f01de79671686b329e6e4b80cdf3d71c351b5ccaa46012b2d77f2309302"
+    },
+    "OctoberSecondOrderSlope": {
+      "source_sha256": "ad6b7f38e7ec705821fb05a38ac0baa7661d9f1bd8146ac60891d83eaddfc990",
+      "exit": 0,
+      "log_sha256": "b322a7789a10d146d54f09fa052f4f814a4d610e3886dbc5a9ad60be68b8a524",
+      "axioms": {
+        "OctoberRecovery.Stationary.finite_mesh_slope_quadratic": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "156842cce06fcb777863d3836e95f3c0bb93d3daf929ab283c53e44cf912db5a"
+    },
+    "OctoberBareQuadraticSampling": {
+      "source_sha256": "53cca90deeaa364c06238919a9df538d6d8539cbc614f8ab812e49be8c65a7db",
+      "exit": 0,
+      "log_sha256": "68386f5ca63e53fc1046fd06d22fcfdddd92dc331aa914ccb779bb1de9aa1cdb",
+      "axioms": {
+        "OctoberRecovery.Stationary.bare_wilson_quadratic_sampling": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "6c3f6b759832c5e54c172eb9cf656633b0cc21749aa540cfa634609aae4c7cf6"
+    },
+    "OctoberFundedQuadratic": {
+      "source_sha256": "d876ac368ff121639d3abf32db37cb226c7aeec99d82aa1f8cec13058bfd1ad9",
+      "exit": 0,
+      "log_sha256": "d767b496cb7341596b5cd7f0ace8472565a77d90c651196b16d4c89d4e05aa3d",
+      "axioms": {
+        "OctoberRecovery.Stationary.block_eight_over_fine_square": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.physical_period_determinant_quadratic": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "ab9b664cfaaea6b270c1fa6fa193bb0964670b12e01545f9b1e8a15bcefa0df5"
+    },
+    "OctoberAbsoluteDeterminant": {
+      "source_sha256": "821f7f9221d353b49654c7738afb9c9a44f0c9f7c2587966ff60df9c452f1844",
+      "exit": 0,
+      "log_sha256": "2c243c4b9e628b1e81530070bdf7977a65f4a3c5e9753b22e8b705250775d24b",
+      "axioms": {
+        "OctoberRecovery.Stationary.absolute_determinant_step": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.absolute_determinant_intervals": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "1753a77bd6d0e6b3e6d7a4bbe74e76e7dbf778423def3d82200aba0fca9d3374"
+    },
+    "OctoberShootingOrder": {
+      "source_sha256": "3da0cbc513d4f2c4185f2899940d879ac371db4ce6e8c039613997d652ba1388",
+      "exit": 0,
+      "log_sha256": "2e879561c6cc9f598f44ae795550a229203c9dca26d3de86db3af53f1f66e1eb",
+      "axioms": {
+        "OctoberRecovery.bare_shooting_order": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "536088ea4db8e2536939c3f9325837951cb05ce2fb8e37c91fe355131b856d67"
     }
   },
   "suite": "stationary",

@@ -126,4 +126,4 @@ The fresh Lean kernel replaced the published bubble coefficient, angular integra
 [waves]: https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Next/STATIONARY/OneLoop/Bubbles.lean#L275-L292
 [fourier]: https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Next/STATIONARY/Loops/Fourier.lean#L453-L479
 
-The same regulator gives the determinant slope at every fixed or varying physical period. The finite-volume error is at most $D L^7/n$ and has an absolutely summable tail. [Derivation](physical_period_determinant.md) · [Scope review](funded_physical_scope_review.md)
+The same regulator gives the determinant slope at every fixed or varying physical period. The third-derivative estimate gives $D L^7/n$ and an absolutely summable tail. Grid parity and the fourth-derivative estimate give a separate bound $D' L^8/n^2$ on the same measured modes. [Derivation](physical_period_determinant.md) · [Second-order estimate](second_order_wilson_sampling.md) · [Scope review](funded_physical_scope_review.md)

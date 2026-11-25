@@ -42,6 +42,17 @@ $$
 
 [Finite-grid bound](OctoberFiniteMeshSlope.lean) · [Seventh-power estimate for every matching top path](OctoberBareSeventhPower.lean) · [Schedule calculation](OctoberPhysicalPeriod.lean)
 
+Exchanging the two plane waves preserves the actual finite-torus Hessian. At its sampled momenta the external profile is even. The sharp fourth-derivative stencil bound and centered integration on each internal momentum cell then give, with the same width and height,
+
+$$
+|\mathrm{sample}(s,k)-\alpha_s|
+\le \frac{5120\pi^2 K}{3b^4}\frac{L^8}{n^2}
+= \frac{5120\pi^2 K}{3b^4}
+\frac{L^6 e^{-2 S.\mathrm{scale}(s)}}{S.\mathrm{period}(k)^2}.
+$$
+
+For all sufficiently large $s$, $6\log L\le S.\mathrm{scale}(s)/2$, so the scale factor is at most $e^{-3S.\mathrm{scale}(s)/2}$. The group-dependent prefactor precedes every choice of run, color and period. [Parity, stencil and constants](second_order_wilson_sampling.md) · [Funded bound](OctoberFundedQuadratic.lean)
+
 On the selected funded family $C$, take any period sequence $k(s)$, including a constant period. The secant $C.\mathrm{path}.\beta(s+1,k(s),s+1)-C.\mathrm{path}.\beta(s+1,k(s),s)$ is the fine-minus-coarse inverse-coupling increment. The two limits are
 
 $$

@@ -120,6 +120,15 @@ MEASUREMENT_DECLARATIONS = {
     "OctoberFundedPhysicalSlope": ("Stationary.physical_period_determinant", "Stationary.funded_all_periods_slope",
                                   "Stationary.funded_period_tails"),
     "OctoberDeterminantWindows": ("Stationary.funded_determinant_windows",),
+    "OctoberWilsonGridParity": ("Stationary.wilson_shop_grid_even", "Stationary.wilson_shop_integer_even"),
+    "OctoberEvenDifference": ("Stationary.even_mesh_difference_bound",),
+    "OctoberCenteredQuadrature": ("Stationary.centered_momentum_quadrature",),
+    "OctoberFourthDerivatives": ("Stationary.real_trace_fourth", "Stationary.external_strip_fourth_re", "Stationary.transverse_strip_central", "Stationary.transverse_second_grid_to_alpha"),
+    "OctoberSecondOrderSlope": ("Stationary.finite_mesh_slope_quadratic",),
+    "OctoberBareQuadraticSampling": ("Stationary.bare_wilson_quadratic_sampling",),
+    "OctoberFundedQuadratic": ("Stationary.block_eight_over_fine_square", "Stationary.physical_period_determinant_quadratic"),
+    "OctoberAbsoluteDeterminant": ("Stationary.absolute_determinant_step", "Stationary.absolute_determinant_intervals"),
+    "OctoberShootingOrder": ("bare_shooting_order",),
 }
 STATIONARY_DECLARATIONS.update(MEASUREMENT_DECLARATIONS)
 JOINT_STATIONARY_DECLARATIONS.update(MEASUREMENT_DECLARATIONS)
