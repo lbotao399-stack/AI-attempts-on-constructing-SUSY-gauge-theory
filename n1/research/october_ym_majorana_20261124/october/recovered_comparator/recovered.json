@@ -1,0 +1,10 @@
+{
+  "challenge_module": "OctoberReconstructedChallenges",
+  "solution_module": "OctoberReconstructedSolutions",
+  "theorem_names": [
+    "YangMills.jointExistence",
+    "YMReview.Acceptance.combined_acceptance",
+    "YMReview.OPE.constructed"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

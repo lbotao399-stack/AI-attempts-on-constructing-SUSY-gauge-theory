@@ -1,0 +1,113 @@
+{
+  "status": "passed",
+  "scope": "The official Comparator checked three reconstructed proof bodies together against the frozen October challenge statements with the default Lean kernel.",
+  "execution": "October development launcher, with no Landrun sandbox or external kernel.",
+  "committee_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "source_build_manifest_sha256": "7b4aefb2b7554495342c87ae9123e3e4137d02f0c03a08ed3eefe5988f4d9329",
+  "theorems": [
+    "YangMills.jointExistence",
+    "YMReview.Acceptance.combined_acceptance",
+    "YMReview.OPE.constructed"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "verified_committee_inputs_sha256": {
+    "submission/Challenge.lean": "d31b227db6e6e1f2aa5eaa66d3b004609fe7470dc2ac3825e0dce882a5fa4fe9",
+    "verification/submission.json": "999fe22d03854bd94606516c212dbf5663976ff8151b1ed7efa086947ca08237",
+    "verification/AcceptanceChallenge.lean": "538c790f012cf2636f4f9c970b4eed9249112514ba255231ed50f1e70af4a32c",
+    "verification/acceptance.json": "710440530a850faf6cddb2daac24d43b4ab2b94351f647ef118cd63257d211f4",
+    "verification/OPEChallenge.lean": "257cb4ffe3f91bb5daad73a61cccba066e83cb650054a8528832304482d13e42",
+    "verification/ope.json": "60c4ac055447d037bcdf54d1f9ce8bd6be46b2571106116df16ee5fdf83946ad"
+  },
+  "staged_root_sources_sha256": {
+    "Challenge": "d31b227db6e6e1f2aa5eaa66d3b004609fe7470dc2ac3825e0dce882a5fa4fe9",
+    "AcceptanceChallenge": "538c790f012cf2636f4f9c970b4eed9249112514ba255231ed50f1e70af4a32c",
+    "OPEChallenge": "257cb4ffe3f91bb5daad73a61cccba066e83cb650054a8528832304482d13e42",
+    "OctoberReconstructedChallenges": "8574ca8be36f53e7aeee8230e32e04480c7473a97aaa834f8e2f0840db7e1692",
+    "OctoberReconstructedSolutions": "a1886176d6ac976eb34ec1c8f45d8b1570fce772062c33123da3a300d8fdbb09"
+  },
+  "staged_root_objects_sha256": {
+    "Challenge": "afd67fe7bc9a0631cf408e3851985c70878d90873d4ba972492dd8a8dfbd6e2b",
+    "AcceptanceChallenge": "0c5f34007737ab1fe972b055a1bb398eb55b1ae4ec005bfd264f1d71e0ae19bc",
+    "OPEChallenge": "76a41cdb99083c1ec5944a21d1415e59e9f0b4c84948d98895a60ad3c2ad236a",
+    "OctoberReconstructedChallenges": "9a178543d2601558506459d71b27732ca56d5b5e8d45e95dd9e59a67ed47c09c",
+    "OctoberReconstructedSolutions": "556910cd3eb53ed63c2fcbf967691547c77b1122589fe4adf63a99c1abcbc2a3"
+  },
+  "config_sha256": "2c17f07f13dc6f47c9fab281fdfee936f94b8ab704e462dfca90331a88512502",
+  "stage_record_sha256": "b440e6c214718f6dad405cebdce2e9745b16c527f89b9ad03efbb68ee1cd967e",
+  "build_record_sha256": "3b55f958f0e03031e2692bfae7f77a5fac17a0446749a4a0b7075542126533a6",
+  "exercise_dependencies": {
+    "OctoberEndpoints": {
+      "source_sha256": "146aed7e2a3a92738ef867b3bac99b4317e78cb178c44d85cf6cb617a916da72",
+      "object_sha256": "d79d77af17f85017786f84b634fa27f7e37a57f9db737d18d43ec7b6c2ceb5c5",
+      "log_sha256": "eb175d860aef3d278fa192d07fddfcd6f85126a94b6012a58930aa973122271e"
+    },
+    "OctoberConstruction": {
+      "source_sha256": "9128b71414f6ecec9ceee8f7c24b3d6a94b781aab0846af7a31a9c6a2a5604d8",
+      "object_sha256": "08c02353153d80480363610dd6b50c32e0b333018645a115bfcc433a7f745356",
+      "log_sha256": "d21d8f764d9e294606770b5b409c6a6d9c325ed52d6e57cf577a921eaf5e3017"
+    },
+    "OctoberRunningSecants": {
+      "source_sha256": "d1cfdb1b91b9b144ed4e8f69504f0834a022a9f603872bbe78b62ff3bfb1f581",
+      "object_sha256": "11cc10ba1927ad82aa91971747e4536129017d61636e56af6ca07736c26e2518",
+      "log_sha256": "3e5c7b048f8b73302ec75fd140c801da6baa35c09b708e8556dddeb38323d497"
+    },
+    "OctoberRefinement": {
+      "source_sha256": "613656bfab35444e12d05864a0235c00ac9969efd6be71c054fe17ab245e808a",
+      "object_sha256": "eee33bf14540629a45fbd050964c1ff0d8f849fe5f086f6964d775b6c85fc294",
+      "log_sha256": "9f6c3f7158f55f7414e552bab79c4fc684d175de427912fc2d2b83fb58a4cd72"
+    },
+    "OctoberSelection": {
+      "source_sha256": "4f4f4f7d756c94be668a92ee7a0ec1d3a2ad7ed9e51e1678c938b9b4a61f8bd3",
+      "object_sha256": "511f0314797d4d6d06955444b75beb4221ef37618a732dfaa4d2463e2872540e",
+      "log_sha256": "7a1d674b055c8857f64aa46f3996e71eefe1dea6a2816ebb4be0d79d9c948b4c"
+    },
+    "OctoberAcceptance": {
+      "source_sha256": "1116977bd312912b325bf414fbf32cb6bd041a063c44dd6db7ce1cb7a78c1f8e",
+      "object_sha256": "cbd672b8cbe7c2f4c89371fa7d155c058765613dbda3232f7ea4a523181192fd",
+      "log_sha256": "bdb18b208dffbb278b4c540f7298f28f531ee4a287fbb3210e614cc23831aabc"
+    },
+    "OctoberFinal": {
+      "source_sha256": "7646913bd2234e307969cf0ebfccc48bbb49a9565ef40435d2c4ca35abed5144",
+      "object_sha256": "858a3d97f6402216ff251fac073d5bf7f8e279fa078d28ee84725f042a601d58",
+      "log_sha256": "d2ae7b4476c6f2ba6a689fc6511a735cad68db87a5946668be2a5c6b21e10ceb"
+    }
+  },
+  "excluded_original_solution_modules": [
+    "CombinedAcceptance",
+    "ConcreteSU2",
+    "OPECheck",
+    "Solution"
+  ],
+  "lake_search_path": [
+    "staged project library",
+    "pinned Lean standard library"
+  ],
+  "tools": [
+    {
+      "name": "comparator",
+      "url": "https://github.com/leanprover/comparator.git",
+      "revision": "d03acab154d269c06e60e4de7e4cc85deebff94b",
+      "toolchain": "leanprover/lean4:v4.34.0",
+      "binary_sha256": "b432e7838959ae43cb013ed0bc1db58c641aab00368836308ede21c4f0ac6a8c"
+    },
+    {
+      "name": "lean4export",
+      "url": "https://github.com/leanprover/lean4export.git",
+      "revision": "4e7915201d3f9f04470d9eae002fa695f7cdc589",
+      "toolchain": "leanprover/lean4:v4.32.0",
+      "binary_sha256": "0f8da62eec908fc213ecde71d3850294ca57e84b6b911a9c9dd0c6ed396591bd"
+    }
+  ],
+  "launcher_sha256": "167507c89d8b3c7667ad78b50df7b19f89883751a01efd1457404fa34a994e8b",
+  "lean": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "verify_receipt_sha256": "f4fb93c2c2d75db5c560593fe720978fc9259a84488bf1c96053f7a9837acaba",
+  "raw_verifier_log_sha256": "99a0c846adb086bff8a6d5871a2ea76997bee0e39d81bc6d87bbe543add30de7",
+  "verdict_extract_sha256": "7295c2aec47e8ecb6b521b7a4aca10cc7e0c96fcffee5c8ec9cd308048978803",
+  "exit_code": 0,
+  "wall_seconds": 3299.032,
+  "peak_sampled_group_rss_kib": 9566416
+}
