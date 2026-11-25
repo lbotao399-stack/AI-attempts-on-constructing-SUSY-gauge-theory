@@ -861,6 +861,153 @@
         ]
       },
       "object_sha256": "536088ea4db8e2536939c3f9325837951cb05ce2fb8e37c91fe355131b856d67"
+    },
+    "OctoberBareCouplingRecovery": {
+      "source_sha256": "8a26a8b1091c1c0e05f40696d180cbc2889590c6f0ec1b26617222cf6a8faa71",
+      "exit": 0,
+      "log_sha256": "6b3f5a7f0a0c5980e883c252ae120d4f352d1d2a6e9490e1abab1d680825d6e4",
+      "axioms": {
+        "OctoberRecovery.Stationary.cumulative_bare_coupling": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "19d083db82adc3f12c81a40fed775ea866e5a4fbf3e35da862215a619e75c9ff"
+    },
+    "OctoberWilsonEnergyResponse": {
+      "source_sha256": "59854b3b09fa2c48c10ece2a06dafeda47b18facc7513c31958ccf2e06ef565f",
+      "exit": 0,
+      "log_sha256": "e8b79b02a3aff165f83c9e74e613a9e5e5e70c04ef7d04be676c2e7f61c59a93",
+      "axioms": {
+        "OctoberRecovery.wilson_law_as_energy_tilt": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.wilson_energy_response": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.wilson_mean_energy_antitone": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "376e51edcac906c8528fa0344242686483c1f0e485bd87e61c9c3a893daa3523"
+    },
+    "OctoberWilsonFaceResponse": {
+      "source_sha256": "8451244576c0c07a90b0579027b127171be09fff4e76e36a442b432a93de9704",
+      "exit": 0,
+      "log_sha256": "7ed0651a30ef03389555fba949b8f83a15684cb533ba36ee52e9fd69b6ba38cc",
+      "axioms": {
+        "OctoberRecovery.wilson_mean_single_face": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.wilson_single_face_response": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "7b9146f0aea901159ffd6dfcdecfbf5bedb5037aaeae795bdc8508d3558eef1a"
+    },
+    "OctoberShootingEnergy": {
+      "source_sha256": "08b56f557be25f5cb0ab072c54d41e7c515cb10b9e7b83cb6bee02c25f327fde",
+      "exit": 0,
+      "log_sha256": "dd4fa42acc4d2090adf71170d50db92cea090ab5ea0dcc998eca83b75e972e91",
+      "axioms": {
+        "OctoberRecovery.successful_wilson_energy_order": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "66cf683daf0f35aa49b0fd5acfba1e5d604d130fb040942cdfd75f729ea173e1"
+    },
+    "OctoberWilsonPositiveVariance": {
+      "source_sha256": "b95ff59ebf6aa44240d15910b996d80a9633be08e68f92cf978d9ab1946ae4ab",
+      "exit": 0,
+      "log_sha256": "9537552f57ee720ea2bb6debc3db48996a0a014f451aea81bcf432a58ffc21be",
+      "axioms": {
+        "OctoberRecovery.wilson_energy_variance_pos": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.wilson_mean_energy_strictAnti": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "ebb7508cf1a048bc78948cbce365a207f22380f63797bcb41aa7f910a12fdf1f"
+    },
+    "OctoberStrictShootingEnergy": {
+      "source_sha256": "85d33177516b6b3fae86782a761ec9b931a6b6980c7192af9b6378982e3fbba7",
+      "exit": 0,
+      "log_sha256": "1ddeac0648bc70e418c77ade76676fea00b1e253b7d505af746a90ce9b8bbcc6",
+      "axioms": {
+        "OctoberRecovery.successful_wilson_energy_strict_order": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "1538047c4e5467ff5b76edce9497601b07b5f1c004e5b94ed0e0aab86a0bf3d5"
+    },
+    "OctoberTunedBareCoupling": {
+      "source_sha256": "570f6a55793d84f77f3db37f483df85113ffbe412adac1ccb06b9d78251b5cb8",
+      "exit": 0,
+      "log_sha256": "e05d32b8ffccfad371d63c893b08802a5a77e1305218d826e542f7d16b501efe",
+      "axioms": {
+        "OctoberRecovery.Stationary.tuned_bare_coupling": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "5ee0481eb5a284c6df0fb869ce2f891c13c3b685d049e9b376457af9cfe14c82"
+    },
+    "OctoberColorMatrix": {
+      "source_sha256": "a60c2e8ab0c42937dfb384c818837c61aab353a42234e7170c8339fbd84127f5",
+      "exit": 0,
+      "log_sha256": "278edddb9e011334a9aafc6dac0a96c168e40f1cd6fb905da0981b60ed3f2b97",
+      "axioms": {
+        "OctoberRecovery.Stationary.invariant_color_pair": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.finite_two_wave_color_matrix": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "80311e03d3a70b2f0acb0506d5c3a6d9693dc1f5fab7eed8c26033a6d27d38a4"
+    },
+    "OctoberFundedColor": {
+      "source_sha256": "ad9b9d1905b3a9ce574ea4d872495fffe11aca9f9add64255db9de9fc041e826",
+      "exit": 0,
+      "log_sha256": "5f5e6e144f68845ca83bbd19cdb7b1bf224a4eb4f77a42018b590a3abb3a757e",
+      "axioms": {
+        "OctoberRecovery.Stationary.bare_transverse_color": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.funded_transverse_color": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "6637fa0b45c88cbeadc5c625aeac1342381228ebfb31a1ef64623a83681fd5bd"
     }
   },
   "suite": "stationary",

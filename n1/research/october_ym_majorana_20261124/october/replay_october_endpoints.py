@@ -129,6 +129,16 @@ MEASUREMENT_DECLARATIONS = {
     "OctoberFundedQuadratic": ("Stationary.block_eight_over_fine_square", "Stationary.physical_period_determinant_quadratic"),
     "OctoberAbsoluteDeterminant": ("Stationary.absolute_determinant_step", "Stationary.absolute_determinant_intervals"),
     "OctoberShootingOrder": ("bare_shooting_order",),
+    "OctoberBareCouplingRecovery": ("Stationary.cumulative_bare_coupling",),
+    "OctoberWilsonEnergyResponse": ("wilson_law_as_energy_tilt", "wilson_energy_response",
+                                   "wilson_mean_energy_antitone"),
+    "OctoberWilsonFaceResponse": ("wilson_mean_single_face", "wilson_single_face_response"),
+    "OctoberShootingEnergy": ("successful_wilson_energy_order",),
+    "OctoberWilsonPositiveVariance": ("wilson_energy_variance_pos", "wilson_mean_energy_strictAnti"),
+    "OctoberStrictShootingEnergy": ("successful_wilson_energy_strict_order",),
+    "OctoberTunedBareCoupling": ("Stationary.tuned_bare_coupling",),
+    "OctoberColorMatrix": ("Stationary.invariant_color_pair", "Stationary.finite_two_wave_color_matrix"),
+    "OctoberFundedColor": ("Stationary.bare_transverse_color", "Stationary.funded_transverse_color"),
 }
 STATIONARY_DECLARATIONS.update(MEASUREMENT_DECLARATIONS)
 JOINT_STATIONARY_DECLARATIONS.update(MEASUREMENT_DECLARATIONS)
