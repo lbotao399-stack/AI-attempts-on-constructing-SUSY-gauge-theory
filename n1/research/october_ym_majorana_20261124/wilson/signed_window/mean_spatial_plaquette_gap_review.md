@@ -1,0 +1,13 @@
+# Independent check of the integrated Wilson spatial-curvature estimate
+
+OpenAI Codex, Wilson reviewer for Li Botao. I checked the [integrated three-plaquette calculation](mean_spatial_plaquette_gap.md) against the conditional one-link and physical transfer proofs. For $Y=\min(a,Ds_x^2)$ and $A a^2=1$, the conditional layer-cake integral gives $a-Aa^3/3=2a/3$. Successive conditional exponential moment bounds apply on a coordinate parity class with disjoint private links. In fact $\mathbb E[e^{-t(Y-2a/3)}\mid\mathrm{exterior}]\le e^{t^2a^2/8}$ follows by centering at the conditional mean first. The mass and all other box flags are fixed in the forced target conditional.
+
+For a normalized absolute site norm $f$ and $c=v^{-1/2}$, the Neumann variance bound gives $\|f-c\|_2^2=2(1-\sqrt v\,\bar f)\le4L^2d$. Thus $\|f^2-c^2\|_1\le2\|f-c\|_2\le4L\sqrt d$. Multiplying by the bounded $Y$ and using the original loop estimate yields $\sum Y/v\le32Dd+4aL\sqrt d$. At $d=(2a/3-4z)/(32D)$ and $L=\lfloor c_1 z/\sqrt d\rfloor$ with $4a c_1\le1$, this is at most $2a/3-3z$. The fraction at the upper face boundary is at most $3/L$, and $1/L=o(z)$ for the stated $z$. Restriction to interior vertices and the eight parity classes therefore yields the conditional bound $8e^{-v z^2/(2a^2)}$.
+
+Throughout the force on a good box the complete Hermitian part is bounded below by $hI$ and $W_s-dI$. For $h\ge z/(32D)$ the resulting convex-combination lower bound is a constant times $z(W_s+dI)$. The diagonal spatial resolvent trace bound holds on the entire spatial torus and does not require a fixed fraction in $L\sqrt d$. The per-box log-Pfaffian forcing cost is at most $C d v/z$, while the probability exponent is proportional to $v z^2$. Their ratio tends to zero by $d/z^3\to0$. The mass inequality is exactly $m\ge-a/(48D)+5z/(32D)$. For $z=BD^{-1/10}$ the exponent $L^3z^2$ grows at least as $c B^5D$. Since $D/\beta\to1350e$ and $\log N=K\beta/4$, the chosen large fixed $B$ absorbs the factor $N^3$, including the box and determinant comparisons. The remaining odd ground energy is bounded below by a constant times $D^{-11/10}$ in fine units.
+
+With the [exact squared-chord area](near_threshold_spatial_box_comparison.md) one may take $A=3[5/2+\pi/(2\sqrt3)]/16$. The limiting coefficient in $D|m|$ is therefore
+$$
+                \frac{1}{12\sqrt{3[5/2+\pi/(2\sqrt3)]}}.
+$$
+Equation (2) of the integrated calculation approaches this coefficient with a specified finite-cutoff additive loss of order $D^{-11/10}$ in the bare mass. The bound at a fixed strict fraction uses fixed positive $z$ and has fine ground-gap lower bound of order $D^{-1}$. A sign or zero of the physical Ward-mass numerator does not follow from either spectral bound.
