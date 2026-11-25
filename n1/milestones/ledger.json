@@ -379,6 +379,39 @@
         "native_corners": 0,
         "wilson_majorana": 0
       }
+    },
+    {
+      "commit": "9f4788012311b7a8bee6239fdaf6a0970f21df5f",
+      "previous_assessment": "0918bc777f10017c1f872395b48a9a2738404c81",
+      "previous_assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b",
+      "summary": "The full cold rooted native hierarchy gives the physical odd sign after the ordered limits. The absolute Wilson spectrum and the full Ward transfer-energy restriction are proved in their respective laws.",
+      "route_point_deltas": {
+        "native_original": 0,
+        "native_corners": 0,
+        "wilson_majorana": 0
+      }
+    },
+    {
+      "commit": "5956000d458d8978703021176c7db427fc59a920",
+      "previous_assessment": "9f4788012311b7a8bee6239fdaf6a0970f21df5f",
+      "previous_assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b",
+      "summary": "The measured Ward time slope is strictly signed at zero spatial momentum. The mixed October stress extension is fixed by the subtracted scalar trace.",
+      "route_point_deltas": {
+        "native_original": 0,
+        "native_corners": 0,
+        "wilson_majorana": 0
+      }
+    },
+    {
+      "commit": "4495356872452197b5a78491c925bfbf2a899838",
+      "previous_assessment": "5956000d458d8978703021176c7db427fc59a920",
+      "previous_assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b",
+      "summary": "Lean checks the 22-word October degree-four OPE remainder. The Wilson near-zero spectrum reduces to local degrees of freedom retaining every source sign; its zero-momentum Gram has a quantitative positive lower at every prescribed vanishing mass.",
+      "route_point_deltas": {
+        "native_original": 0,
+        "native_corners": 0,
+        "wilson_majorana": 0
+      }
     }
   ],
   "evidence_branches": [
@@ -567,6 +600,24 @@
       "commit": "05fda723b741d38b10bd35a4e7535faa35cd4eb5",
       "state_at_assessment": "open",
       "branch": "work/27-october-ym-majorana"
+    },
+    {
+      "pull_request": 53,
+      "commit": "9f4788012311b7a8bee6239fdaf6a0970f21df5f",
+      "state_at_assessment": "open",
+      "branch": "work/27-october-ym-majorana"
+    },
+    {
+      "pull_request": 53,
+      "commit": "5956000d458d8978703021176c7db427fc59a920",
+      "state_at_assessment": "open",
+      "branch": "work/27-october-ym-majorana"
+    },
+    {
+      "pull_request": 53,
+      "commit": "4495356872452197b5a78491c925bfbf2a899838",
+      "state_at_assessment": "open",
+      "branch": "work/27-october-ym-majorana"
     }
   ],
   "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with a complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
@@ -639,7 +690,7 @@
       "milestone": "B08",
       "route": "wilson_majorana",
       "deliverable": "Establish the gauge-invariant soft-mass zero on the interacting trajectory at fixed renormalization scale, together with the required physical-source bounds there.",
-      "reason": "The original reflected three-source Gram has full rank at disjoint placements throughout a fixed bare-mass neighborhood of zero. The signed mass-fit numerator still needs an interacting sign bracket at physical resolution and control of the resulting critical trajectory. A fitted magnetic-spectator column has an infinite second moment on both Pfaffian signs at prescribed negative masses."
+      "reason": "At every prescribed vanishing bare mass the original zero-spatial-momentum three-source Gram has a subextensive quantitative lower bound at all disjoint gaps. The spin-summed Ward time slope is strictly negative at the one-third time fraction. The signed fitted mass numerator still needs a sign bracket and propagation at physical resolution on the critical sequence."
     },
     {
       "milestone": "C14",
@@ -675,7 +726,7 @@
       "milestone": "B02",
       "route": "native_corners",
       "deliverable": "Prove a normalized reflected-source lower bound with negative error tending to zero for the declared finite physical source family.",
-      "reason": "Both native routes have negative bounded fine-stencil examples on logarithmic running. At fixed periodic physical time the half-period reflected partner forces opposite odd diagonal forms. The volume-first or joint whole-space sequence still needs a vanishing reflected defect on the full compactly supported, physically normalized source algebra, including odd currents."
+      "reason": "In the ordered cold periodic theory a compact odd source has positive physical norm after infinite volume and a strictly negative antipodal partner at a sufficiently large fixed period. The logarithmic four-space trajectory still needs positivity on the full compactly supported physical source algebra."
     }
   ],
   "evidence": [
@@ -8598,6 +8649,286 @@
       "pull_request": 53,
       "kind": "scope_review",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/05fda723b741d38b10bd35a4e7535faa35cd4eb5/n1/research/october_ym_majorana_20261124/october/trace_stress_all_distances_review.md"
+    },
+    {
+      "id": "9f4788012311b7a8bee6239fdaf6a0970f21df5f:n1/research/october_ym_majorana_20261124/native/infrared/periodic_odd_reflection_identity.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/periodic_odd_reflection_identity.md",
+      "commit": "9f4788012311b7a8bee6239fdaf6a0970f21df5f",
+      "blob_sha": "945fe8e9dc6c4e566e2a11f2c38c0cdf72f5310a",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9f4788012311b7a8bee6239fdaf6a0970f21df5f/n1/research/october_ym_majorana_20261124/native/infrared/periodic_odd_reflection_identity.md"
+    },
+    {
+      "id": "9f4788012311b7a8bee6239fdaf6a0970f21df5f:n1/research/october_ym_majorana_20261124/native/infrared/periodic_odd_reflection_identity_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/periodic_odd_reflection_identity_review.md",
+      "commit": "9f4788012311b7a8bee6239fdaf6a0970f21df5f",
+      "blob_sha": "b74ce02181790a79985dd243d85a86c0d667d02d",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9f4788012311b7a8bee6239fdaf6a0970f21df5f/n1/research/october_ym_majorana_20261124/native/infrared/periodic_odd_reflection_identity_review.md"
+    },
+    {
+      "id": "9f4788012311b7a8bee6239fdaf6a0970f21df5f:n1/research/october_ym_majorana_20261124/native/infrared/periodic_odd_thermodynamic_coefficient.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/periodic_odd_thermodynamic_coefficient.md",
+      "commit": "9f4788012311b7a8bee6239fdaf6a0970f21df5f",
+      "blob_sha": "439ad1af9e221bdfc2755b11ed81fd690e5c36de",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9f4788012311b7a8bee6239fdaf6a0970f21df5f/n1/research/october_ym_majorana_20261124/native/infrared/periodic_odd_thermodynamic_coefficient.md"
+    },
+    {
+      "id": "9f4788012311b7a8bee6239fdaf6a0970f21df5f:n1/research/october_ym_majorana_20261124/native/infrared/periodic_odd_thermodynamic_coefficient_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/periodic_odd_thermodynamic_coefficient_review.md",
+      "commit": "9f4788012311b7a8bee6239fdaf6a0970f21df5f",
+      "blob_sha": "e0ad5ebfc4a8e6884e64622e4e626167ef86befe",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9f4788012311b7a8bee6239fdaf6a0970f21df5f/n1/research/october_ym_majorana_20261124/native/infrared/periodic_odd_thermodynamic_coefficient_review.md"
+    },
+    {
+      "id": "9f4788012311b7a8bee6239fdaf6a0970f21df5f:n1/research/october_ym_majorana_20261124/native/infrared/periodic_rooted_fermion_hierarchy.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/periodic_rooted_fermion_hierarchy.md",
+      "commit": "9f4788012311b7a8bee6239fdaf6a0970f21df5f",
+      "blob_sha": "044d0c44243b0bfde39b412526ca2131a041fd59",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9f4788012311b7a8bee6239fdaf6a0970f21df5f/n1/research/october_ym_majorana_20261124/native/infrared/periodic_rooted_fermion_hierarchy.md"
+    },
+    {
+      "id": "9f4788012311b7a8bee6239fdaf6a0970f21df5f:n1/research/october_ym_majorana_20261124/native/infrared/periodic_rooted_fermion_hierarchy_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/periodic_rooted_fermion_hierarchy_review.md",
+      "commit": "9f4788012311b7a8bee6239fdaf6a0970f21df5f",
+      "blob_sha": "994434e28a15d3e9f0b0efd9febf6ca98f389a4e",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9f4788012311b7a8bee6239fdaf6a0970f21df5f/n1/research/october_ym_majorana_20261124/native/infrared/periodic_rooted_fermion_hierarchy_review.md"
+    },
+    {
+      "id": "9f4788012311b7a8bee6239fdaf6a0970f21df5f:n1/research/october_ym_majorana_20261124/wilson/signed_window/wilson_absolute_infinite_volume_spectrum.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/wilson_absolute_infinite_volume_spectrum.md",
+      "commit": "9f4788012311b7a8bee6239fdaf6a0970f21df5f",
+      "blob_sha": "f42ef619a52fa7dd1450bfd616938f9efd913702",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9f4788012311b7a8bee6239fdaf6a0970f21df5f/n1/research/october_ym_majorana_20261124/wilson/signed_window/wilson_absolute_infinite_volume_spectrum.md"
+    },
+    {
+      "id": "9f4788012311b7a8bee6239fdaf6a0970f21df5f:n1/research/october_ym_majorana_20261124/wilson/signed_window/wilson_absolute_infinite_volume_spectrum_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/wilson_absolute_infinite_volume_spectrum_review.md",
+      "commit": "9f4788012311b7a8bee6239fdaf6a0970f21df5f",
+      "blob_sha": "b97b4be5860b900c8aa9ffe391b37d7f9558fa79",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9f4788012311b7a8bee6239fdaf6a0970f21df5f/n1/research/october_ym_majorana_20261124/wilson/signed_window/wilson_absolute_infinite_volume_spectrum_review.md"
+    },
+    {
+      "id": "9f4788012311b7a8bee6239fdaf6a0970f21df5f:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_full_ward_energy_tail.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_full_ward_energy_tail.md",
+      "commit": "9f4788012311b7a8bee6239fdaf6a0970f21df5f",
+      "blob_sha": "daae8e0a6e2c3547bffca5012769b0ee7ca07b1c",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9f4788012311b7a8bee6239fdaf6a0970f21df5f/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_full_ward_energy_tail.md"
+    },
+    {
+      "id": "9f4788012311b7a8bee6239fdaf6a0970f21df5f:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_full_ward_energy_tail_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_full_ward_energy_tail_review.md",
+      "commit": "9f4788012311b7a8bee6239fdaf6a0970f21df5f",
+      "blob_sha": "60010c43d185a6125860c971b92e61ce68c8f1b9",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9f4788012311b7a8bee6239fdaf6a0970f21df5f/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_full_ward_energy_tail_review.md"
+    },
+    {
+      "id": "5956000d458d8978703021176c7db427fc59a920:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_projected_ward_slope_window.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_projected_ward_slope_window.md",
+      "commit": "5956000d458d8978703021176c7db427fc59a920",
+      "blob_sha": "19388f7895446fd8031787c83db2e9935996bf00",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5956000d458d8978703021176c7db427fc59a920/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_projected_ward_slope_window.md"
+    },
+    {
+      "id": "5956000d458d8978703021176c7db427fc59a920:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_projected_ward_slope_window_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_projected_ward_slope_window_review.md",
+      "commit": "5956000d458d8978703021176c7db427fc59a920",
+      "blob_sha": "ca0fb5e0cc634664359eaeadf7322794a4b7ea17",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5956000d458d8978703021176c7db427fc59a920/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_projected_ward_slope_window_review.md"
+    },
+    {
+      "id": "5956000d458d8978703021176c7db427fc59a920:n1/research/october_ym_majorana_20261124/wilson/signed_window/wilson_absolute_spectral_concentration.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/wilson_absolute_spectral_concentration.md",
+      "commit": "5956000d458d8978703021176c7db427fc59a920",
+      "blob_sha": "30e8a77986abfa52ae2fefb8a959904a56038fd4",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5956000d458d8978703021176c7db427fc59a920/n1/research/october_ym_majorana_20261124/wilson/signed_window/wilson_absolute_spectral_concentration.md"
+    },
+    {
+      "id": "5956000d458d8978703021176c7db427fc59a920:n1/research/october_ym_majorana_20261124/wilson/signed_window/wilson_absolute_spectral_concentration_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/wilson_absolute_spectral_concentration_review.md",
+      "commit": "5956000d458d8978703021176c7db427fc59a920",
+      "blob_sha": "779fe0c0b586c85b861148b4ab310fb67dcc5dde",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5956000d458d8978703021176c7db427fc59a920/n1/research/october_ym_majorana_20261124/wilson/signed_window/wilson_absolute_spectral_concentration_review.md"
+    },
+    {
+      "id": "5956000d458d8978703021176c7db427fc59a920:n1/research/october_ym_majorana_20261124/wilson/signed_window/wilson_temporal_spectral_count.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/wilson_temporal_spectral_count.md",
+      "commit": "5956000d458d8978703021176c7db427fc59a920",
+      "blob_sha": "cd7f013f47fe3dee531a9c2fed1e05a8ba67876c",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5956000d458d8978703021176c7db427fc59a920/n1/research/october_ym_majorana_20261124/wilson/signed_window/wilson_temporal_spectral_count.md"
+    },
+    {
+      "id": "5956000d458d8978703021176c7db427fc59a920:n1/research/october_ym_majorana_20261124/wilson/signed_window/wilson_temporal_spectral_count_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/wilson_temporal_spectral_count_review.md",
+      "commit": "5956000d458d8978703021176c7db427fc59a920",
+      "blob_sha": "e67e819e9fa7a53e54a66a0cea3f8a19fbe073fa",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5956000d458d8978703021176c7db427fc59a920/n1/research/october_ym_majorana_20261124/wilson/signed_window/wilson_temporal_spectral_count_review.md"
+    },
+    {
+      "id": "5956000d458d8978703021176c7db427fc59a920:n1/research/october_ym_majorana_20261124/october/trace_scalar_stress_potential.md",
+      "path": "n1/research/october_ym_majorana_20261124/october/trace_scalar_stress_potential.md",
+      "commit": "5956000d458d8978703021176c7db427fc59a920",
+      "blob_sha": "3a7f70c41b4d8d97927141da2c93ae5fd92b8527",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5956000d458d8978703021176c7db427fc59a920/n1/research/october_ym_majorana_20261124/october/trace_scalar_stress_potential.md"
+    },
+    {
+      "id": "5956000d458d8978703021176c7db427fc59a920:n1/research/october_ym_majorana_20261124/october/trace_scalar_stress_potential_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/october/trace_scalar_stress_potential_review.md",
+      "commit": "5956000d458d8978703021176c7db427fc59a920",
+      "blob_sha": "96df6237ceaaacb84d76d7f9f891020d23eef5f4",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5956000d458d8978703021176c7db427fc59a920/n1/research/october_ym_majorana_20261124/october/trace_scalar_stress_potential_review.md"
+    },
+    {
+      "id": "4495356872452197b5a78491c925bfbf2a899838:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_local_spectral_reduction.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_local_spectral_reduction.md",
+      "commit": "4495356872452197b5a78491c925bfbf2a899838",
+      "blob_sha": "2aa436d879238ccc21e7f1f5313cf932f2c84efd",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4495356872452197b5a78491c925bfbf2a899838/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_local_spectral_reduction.md"
+    },
+    {
+      "id": "4495356872452197b5a78491c925bfbf2a899838:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_local_spectral_reduction_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_local_spectral_reduction_review.md",
+      "commit": "4495356872452197b5a78491c925bfbf2a899838",
+      "blob_sha": "c09284a00ed3a471b1ed01879873d99bd6e112c2",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4495356872452197b5a78491c925bfbf2a899838/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_local_spectral_reduction_review.md"
+    },
+    {
+      "id": "4495356872452197b5a78491c925bfbf2a899838:n1/research/october_ym_majorana_20261124/wilson/signed_window/wilson_two_winding_spectral_count.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/wilson_two_winding_spectral_count.md",
+      "commit": "4495356872452197b5a78491c925bfbf2a899838",
+      "blob_sha": "a60dc38eb785f1792b124f39139095db1c746040",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4495356872452197b5a78491c925bfbf2a899838/n1/research/october_ym_majorana_20261124/wilson/signed_window/wilson_two_winding_spectral_count.md"
+    },
+    {
+      "id": "4495356872452197b5a78491c925bfbf2a899838:n1/research/october_ym_majorana_20261124/wilson/signed_window/wilson_two_winding_spectral_count_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/wilson_two_winding_spectral_count_review.md",
+      "commit": "4495356872452197b5a78491c925bfbf2a899838",
+      "blob_sha": "58fac5102af9e6e985a69a44334283a0212885bc",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4495356872452197b5a78491c925bfbf2a899838/n1/research/october_ym_majorana_20261124/wilson/signed_window/wilson_two_winding_spectral_count_review.md"
+    },
+    {
+      "id": "4495356872452197b5a78491c925bfbf2a899838:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_zero_momentum_ward_lower.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_zero_momentum_ward_lower.md",
+      "commit": "4495356872452197b5a78491c925bfbf2a899838",
+      "blob_sha": "f549b744923c5eedb88614fc54f050a69c617490",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4495356872452197b5a78491c925bfbf2a899838/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_zero_momentum_ward_lower.md"
+    },
+    {
+      "id": "4495356872452197b5a78491c925bfbf2a899838:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_zero_momentum_ward_lower_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_zero_momentum_ward_lower_review.md",
+      "commit": "4495356872452197b5a78491c925bfbf2a899838",
+      "blob_sha": "58d1d60e09a4847982780308351983514ce1502d",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4495356872452197b5a78491c925bfbf2a899838/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_zero_momentum_ward_lower_review.md"
+    },
+    {
+      "id": "4495356872452197b5a78491c925bfbf2a899838:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_zero_momentum_ward_rate.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_zero_momentum_ward_rate.md",
+      "commit": "4495356872452197b5a78491c925bfbf2a899838",
+      "blob_sha": "d11480054908ea8c1c02097303631f3971f66e2d",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4495356872452197b5a78491c925bfbf2a899838/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_zero_momentum_ward_rate.md"
+    },
+    {
+      "id": "4495356872452197b5a78491c925bfbf2a899838:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_zero_momentum_ward_rate_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_zero_momentum_ward_rate_review.md",
+      "commit": "4495356872452197b5a78491c925bfbf2a899838",
+      "blob_sha": "72adfa05d2e66ab36caa56154448b071dacf0ec4",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4495356872452197b5a78491c925bfbf2a899838/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_zero_momentum_ward_rate_review.md"
+    },
+    {
+      "id": "4495356872452197b5a78491c925bfbf2a899838:n1/research/october_ym_majorana_20261124/october/CalibratedTraceRemainder.lean",
+      "path": "n1/research/october_ym_majorana_20261124/october/CalibratedTraceRemainder.lean",
+      "commit": "4495356872452197b5a78491c925bfbf2a899838",
+      "blob_sha": "ed62e99dbc3d34d9c2d605d062742679e442f915",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "formal_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4495356872452197b5a78491c925bfbf2a899838/n1/research/october_ym_majorana_20261124/october/CalibratedTraceRemainder.lean"
+    },
+    {
+      "id": "4495356872452197b5a78491c925bfbf2a899838:n1/research/october_ym_majorana_20261124/october/calibrated_trace_remainder_replay.json",
+      "path": "n1/research/october_ym_majorana_20261124/october/calibrated_trace_remainder_replay.json",
+      "commit": "4495356872452197b5a78491c925bfbf2a899838",
+      "blob_sha": "6e3a0dcbdea837f30c2f23333d8b14b9799ad489",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4495356872452197b5a78491c925bfbf2a899838/n1/research/october_ym_majorana_20261124/october/calibrated_trace_remainder_replay.json"
     }
   ],
   "milestones": [
@@ -9991,7 +10322,7 @@
           "closure_evidence": [],
           "hypothesis_checks": [],
           "excluded_claims": [],
-          "remaining_condition": "Both native routes have negative bounded fine-stencil examples on logarithmic running. At fixed periodic physical time the half-period reflected partner forces opposite odd diagonal forms. The volume-first or joint whole-space sequence still needs a vanishing reflected defect on the full compactly supported, physically normalized source algebra, including odd currents.",
+          "remaining_condition": "In the ordered cold periodic theory a compact odd source has positive physical norm after infinite volume and a strictly negative antipodal partner at a sufficiently large fixed period. The logarithmic four-space trajectory still needs positivity on the full compactly supported physical source algebra.",
           "next_action": "Estimate the physical source norm and reflected defect along that trajectory."
         },
         "native_corners": {
@@ -10000,7 +10331,7 @@
           "closure_evidence": [],
           "hypothesis_checks": [],
           "excluded_claims": [],
-          "remaining_condition": "Both native routes have negative bounded fine-stencil examples on logarithmic running. At fixed periodic physical time the half-period reflected partner forces opposite odd diagonal forms. The volume-first or joint whole-space sequence still needs a vanishing reflected defect on the full compactly supported, physically normalized source algebra, including odd currents.",
+          "remaining_condition": "In the ordered cold periodic theory a compact odd source has positive physical norm after infinite volume and a strictly negative antipodal partner at a sufficiently large fixed period. The logarithmic four-space trajectory still needs positivity on the full compactly supported physical source algebra.",
           "next_action": "Estimate the physical source norm and reflected defect along that trajectory."
         },
         "wilson_majorana": {
@@ -10125,6 +10456,36 @@
           "source": "05fda723b741d38b10bd35a4e7535faa35cd4eb5:n1/research/october_ym_majorana_20261124/native/infrared/physical_reflected_chiral_interference_review.md",
           "sections": "Independent AI scope review.",
           "scope": "Exact two-chirality Gram matrix and positive scalar direction on the physical time slabs."
+        },
+        {
+          "source": "9f4788012311b7a8bee6239fdaf6a0970f21df5f:n1/research/october_ym_majorana_20261124/native/infrared/periodic_odd_reflection_identity.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "Half-period pairing with the physical graded convention."
+        },
+        {
+          "source": "9f4788012311b7a8bee6239fdaf6a0970f21df5f:n1/research/october_ym_majorana_20261124/native/infrared/periodic_odd_reflection_identity_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Half-period pairing with the physical graded convention."
+        },
+        {
+          "source": "9f4788012311b7a8bee6239fdaf6a0970f21df5f:n1/research/october_ym_majorana_20261124/native/infrared/periodic_odd_thermodynamic_coefficient.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "Physical compact odd norm after cold and geometric limits."
+        },
+        {
+          "source": "9f4788012311b7a8bee6239fdaf6a0970f21df5f:n1/research/october_ym_majorana_20261124/native/infrared/periodic_odd_thermodynamic_coefficient_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Physical compact odd norm after cold and geometric limits."
+        },
+        {
+          "source": "9f4788012311b7a8bee6239fdaf6a0970f21df5f:n1/research/october_ym_majorana_20261124/native/infrared/periodic_rooted_fermion_hierarchy.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "Every fixed Grassmann degree for the ordered cold zero-mean rooted spinor tests."
+        },
+        {
+          "source": "9f4788012311b7a8bee6239fdaf6a0970f21df5f:n1/research/october_ym_majorana_20261124/native/infrared/periodic_rooted_fermion_hierarchy_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Every fixed Grassmann degree for the ordered cold zero-mean rooted spinor tests."
         }
       ],
       "dependencies": [
@@ -10640,7 +11001,7 @@
           "closure_evidence": [],
           "hypothesis_checks": [],
           "excluded_claims": [],
-          "remaining_condition": "The original reflected three-source Gram has full rank at disjoint placements throughout a fixed bare-mass neighborhood of zero. The signed mass-fit numerator still needs an interacting sign bracket at physical resolution and control of the resulting critical trajectory. A fitted magnetic-spectator column has an infinite second moment on both Pfaffian signs at prescribed negative masses.",
+          "remaining_condition": "At every prescribed vanishing bare mass the original zero-spatial-momentum three-source Gram has a subextensive quantitative lower bound at all disjoint gaps. The spin-summed Ward time slope is strictly negative at the one-third time fraction. The signed fitted mass numerator still needs a sign bracket and propagation at physical resolution on the critical sequence.",
           "next_action": "Control the signed source errors at the expected negative mass beyond the proved microscopic interval and propagate the Ward condition to fixed physical separation."
         }
       },
@@ -10954,6 +11315,46 @@
           "source": "05fda723b741d38b10bd35a4e7535faa35cd4eb5:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_full_reflected_ward_rank_review.md",
           "sections": "Independent AI scope review.",
           "scope": "Uniform bare-mass interval on which the original reflected three-source fit is strictly nondegenerate at fixed cutoff."
+        },
+        {
+          "source": "9f4788012311b7a8bee6239fdaf6a0970f21df5f:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_full_ward_energy_tail.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "Restrict the exact full signed Ward matrices to exterior transfer-energy differences below a logarithmic physical cutoff."
+        },
+        {
+          "source": "9f4788012311b7a8bee6239fdaf6a0970f21df5f:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_full_ward_energy_tail_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Restrict the exact full signed Ward matrices to exterior transfer-energy differences below a logarithmic physical cutoff."
+        },
+        {
+          "source": "5956000d458d8978703021176c7db427fc59a920:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_projected_ward_slope_window.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "Strict spin-summed time slope and endpoint conditioning requirement for a propagating, monotone mass window."
+        },
+        {
+          "source": "5956000d458d8978703021176c7db427fc59a920:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_projected_ward_slope_window_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Strict spin-summed time slope and endpoint conditioning requirement for a propagating, monotone mass window."
+        },
+        {
+          "source": "4495356872452197b5a78491c925bfbf2a899838:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_zero_momentum_ward_lower.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "Subextensive pressure cost of the true signed zero-momentum Gram at every vanishing bare mass."
+        },
+        {
+          "source": "4495356872452197b5a78491c925bfbf2a899838:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_zero_momentum_ward_lower_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Subextensive pressure cost of the true signed zero-momentum Gram at every vanishing bare mass."
+        },
+        {
+          "source": "4495356872452197b5a78491c925bfbf2a899838:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_zero_momentum_ward_rate.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "Quantitative all-gap Ward Gram lower using a small layered mass and spatial Fourier control."
+        },
+        {
+          "source": "4495356872452197b5a78491c925bfbf2a899838:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_zero_momentum_ward_rate_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Quantitative all-gap Ward Gram lower using a small layered mass and spatial Fourier control."
         }
       ],
       "dependencies": [
@@ -15843,6 +16244,56 @@
           "source": "05fda723b741d38b10bd35a4e7535faa35cd4eb5:n1/research/october_ym_majorana_20261124/native/infrared/physical_reflected_chiral_interference_review.md",
           "sections": "Independent AI scope review.",
           "scope": "Exact two-chirality Gram matrix and positive scalar direction on the physical time slabs."
+        },
+        {
+          "source": "9f4788012311b7a8bee6239fdaf6a0970f21df5f:n1/research/october_ym_majorana_20261124/wilson/signed_window/wilson_absolute_infinite_volume_spectrum.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "Full Hermitian Wilson spectral bands in fixed-stiffness absolute thermodynamic limits."
+        },
+        {
+          "source": "9f4788012311b7a8bee6239fdaf6a0970f21df5f:n1/research/october_ym_majorana_20261124/wilson/signed_window/wilson_absolute_infinite_volume_spectrum_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Full Hermitian Wilson spectral bands in fixed-stiffness absolute thermodynamic limits."
+        },
+        {
+          "source": "5956000d458d8978703021176c7db427fc59a920:n1/research/october_ym_majorana_20261124/wilson/signed_window/wilson_absolute_spectral_concentration.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "Uniform energy-window concentration under the absolute vacuum and all normalized source comasses."
+        },
+        {
+          "source": "5956000d458d8978703021176c7db427fc59a920:n1/research/october_ym_majorana_20261124/wilson/signed_window/wilson_absolute_spectral_concentration_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Uniform energy-window concentration under the absolute vacuum and all normalized source comasses."
+        },
+        {
+          "source": "5956000d458d8978703021176c7db427fc59a920:n1/research/october_ym_majorana_20261124/wilson/signed_window/wilson_temporal_spectral_count.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "All-background count and minimum support for time-confined singular trials near the physical Wilson mass."
+        },
+        {
+          "source": "5956000d458d8978703021176c7db427fc59a920:n1/research/october_ym_majorana_20261124/wilson/signed_window/wilson_temporal_spectral_count_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "All-background count and minimum support for time-confined singular trials near the physical Wilson mass."
+        },
+        {
+          "source": "4495356872452197b5a78491c925bfbf2a899838:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_local_spectral_reduction.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "Uniformly gapped complement reduces the original source integrals and small-energy crossings to block spectral subspaces."
+        },
+        {
+          "source": "4495356872452197b5a78491c925bfbf2a899838:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_local_spectral_reduction_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Uniformly gapped complement reduces the original source integrals and small-energy crossings to block spectral subspaces."
+        },
+        {
+          "source": "4495356872452197b5a78491c925bfbf2a899838:n1/research/october_ym_majorana_20261124/wilson/signed_window/wilson_two_winding_spectral_count.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "Two-direction spectral counting bound valid on all links across the entire real Wilson mass range."
+        },
+        {
+          "source": "4495356872452197b5a78491c925bfbf2a899838:n1/research/october_ym_majorana_20261124/wilson/signed_window/wilson_two_winding_spectral_count_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Two-direction spectral counting bound valid on all links across the entire real Wilson mass range."
         }
       ],
       "dependencies": [
@@ -15999,6 +16450,16 @@
           "source": "f39f4413441725cbc7828702b117db46aad57ef9:n1/research/october_ym_majorana_20261124/native/infrared/logarithmic_physical_charge_profile_review.md",
           "sections": "The theorem and its stated scale, source and mass hypotheses.",
           "scope": "Conditional physical energy and topological density profiles at growing charge for the full lifted source."
+        },
+        {
+          "source": "4495356872452197b5a78491c925bfbf2a899838:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_local_spectral_reduction.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "Uniformly gapped complement reduces the original source integrals and small-energy crossings to block spectral subspaces."
+        },
+        {
+          "source": "4495356872452197b5a78491c925bfbf2a899838:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_local_spectral_reduction_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Uniformly gapped complement reduces the original source integrals and small-energy crossings to block spectral subspaces."
         }
       ],
       "dependencies": [
@@ -16596,6 +17057,16 @@
           "source": "05fda723b741d38b10bd35a4e7535faa35cd4eb5:n1/research/october_ym_majorana_20261124/october/trace_stress_all_distances_review.md",
           "sections": "Independent AI scope review.",
           "scope": "All-distance mixed stress kernel and a strictly positive raw calibration determinant in the unselected Wilson table."
+        },
+        {
+          "source": "9f4788012311b7a8bee6239fdaf6a0970f21df5f:n1/research/october_ym_majorana_20261124/native/infrared/periodic_odd_thermodynamic_coefficient.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "Physical compact odd norm after cold and geometric limits."
+        },
+        {
+          "source": "9f4788012311b7a8bee6239fdaf6a0970f21df5f:n1/research/october_ym_majorana_20261124/native/infrared/periodic_odd_thermodynamic_coefficient_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Physical compact odd norm after cold and geometric limits."
         }
       ],
       "dependencies": [
@@ -16684,6 +17155,16 @@
           "source": "aabf8cfb0e449e9494fc44231fad0110e5c28a59:n1/research/october_ym_majorana_20261124/october/trace_with_spectators_review.md",
           "sections": "Independent AI scope review.",
           "scope": "Pure trace-pair factorization before choosing the exterior word."
+        },
+        {
+          "source": "9f4788012311b7a8bee6239fdaf6a0970f21df5f:n1/research/october_ym_majorana_20261124/native/infrared/periodic_rooted_fermion_hierarchy.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "Every fixed Grassmann degree for the ordered cold zero-mean rooted spinor tests."
+        },
+        {
+          "source": "9f4788012311b7a8bee6239fdaf6a0970f21df5f:n1/research/october_ym_majorana_20261124/native/infrared/periodic_rooted_fermion_hierarchy_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Every fixed Grassmann degree for the ordered cold zero-mean rooted spinor tests."
         }
       ],
       "dependencies": [
@@ -16791,6 +17272,26 @@
           "source": "b071cc2e88dd213956532cf56c02c0329af61aa9:n1/research/october_ym_majorana_20261124/october/trace_stress_two_point_review.md",
           "sections": "Independent AI scope review.",
           "scope": "The short-distance mixed stress-trace tensor and a concrete positive three-word determinant."
+        },
+        {
+          "source": "5956000d458d8978703021176c7db427fc59a920:n1/research/october_ym_majorana_20261124/october/trace_scalar_stress_potential.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "Pure-phase conserved contact extension and the scalar projection of the measured stress two-point function."
+        },
+        {
+          "source": "5956000d458d8978703021176c7db427fc59a920:n1/research/october_ym_majorana_20261124/october/trace_scalar_stress_potential_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Pure-phase conserved contact extension and the scalar projection of the measured stress two-point function."
+        },
+        {
+          "source": "4495356872452197b5a78491c925bfbf2a899838:n1/research/october_ym_majorana_20261124/october/CalibratedTraceRemainder.lean",
+          "sections": "Kernel-checked calibrated_centered_trace_remainder and axiom report.",
+          "scope": "Two physical centered traces against 22 actual raw measured words on the same pure October witness."
+        },
+        {
+          "source": "4495356872452197b5a78491c925bfbf2a899838:n1/research/october_ym_majorana_20261124/october/calibrated_trace_remainder_replay.json",
+          "sections": "Kernel-checked calibrated_centered_trace_remainder and axiom report.",
+          "scope": "Two physical centered traces against 22 actual raw measured words on the same pure October witness."
         }
       ],
       "dependencies": [
@@ -17149,6 +17650,16 @@
           "source": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a:n1/research/stage25_20261124/source_transfer_theorem.md",
           "sections": "2, 3, 4, 5, 6, 7",
           "scope": ""
+        },
+        {
+          "source": "9f4788012311b7a8bee6239fdaf6a0970f21df5f:n1/research/october_ym_majorana_20261124/native/infrared/periodic_odd_reflection_identity.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "Half-period pairing with the physical graded convention."
+        },
+        {
+          "source": "9f4788012311b7a8bee6239fdaf6a0970f21df5f:n1/research/october_ym_majorana_20261124/native/infrared/periodic_odd_reflection_identity_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Half-period pairing with the physical graded convention."
         }
       ],
       "dependencies": [
@@ -19105,6 +19616,16 @@
           "source": "b071cc2e88dd213956532cf56c02c0329af61aa9:n1/research/october_ym_majorana_20261124/october/trace_stress_channels_review.md",
           "sections": "Independent AI scope review.",
           "scope": "Unit, trace and longitudinal traceless stress exhaust the pure degree-four trace-pair packet."
+        },
+        {
+          "source": "4495356872452197b5a78491c925bfbf2a899838:n1/research/october_ym_majorana_20261124/october/CalibratedTraceRemainder.lean",
+          "sections": "Kernel-checked calibrated_centered_trace_remainder and axiom report.",
+          "scope": "Two physical centered traces against 22 actual raw measured words on the same pure October witness."
+        },
+        {
+          "source": "4495356872452197b5a78491c925bfbf2a899838:n1/research/october_ym_majorana_20261124/october/calibrated_trace_remainder_replay.json",
+          "sections": "Kernel-checked calibrated_centered_trace_remainder and axiom report.",
+          "scope": "Two physical centered traces against 22 actual raw measured words on the same pure October witness."
         }
       ],
       "dependencies": [
@@ -19237,6 +19758,16 @@
           "source": "05fda723b741d38b10bd35a4e7535faa35cd4eb5:n1/research/october_ym_majorana_20261124/october/trace_stress_all_distances_review.md",
           "sections": "Independent AI scope review.",
           "scope": "All-distance mixed stress kernel and a strictly positive raw calibration determinant in the unselected Wilson table."
+        },
+        {
+          "source": "5956000d458d8978703021176c7db427fc59a920:n1/research/october_ym_majorana_20261124/october/trace_scalar_stress_potential.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "Pure-phase conserved contact extension and the scalar projection of the measured stress two-point function."
+        },
+        {
+          "source": "5956000d458d8978703021176c7db427fc59a920:n1/research/october_ym_majorana_20261124/october/trace_scalar_stress_potential_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Pure-phase conserved contact extension and the scalar projection of the measured stress two-point function."
         }
       ],
       "dependencies": [
