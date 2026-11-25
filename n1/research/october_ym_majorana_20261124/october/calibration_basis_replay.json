@@ -1,0 +1,21 @@
+{
+  "upstream_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "toolchain": "leanprover/lean4:v4.32.0",
+  "source": "CalibrationBasis.lean",
+  "stage": "Complex dimension of the physical filtered space and joint calibration by 22 actual exterior replies",
+  "source_sha256": "b3f0a1f34c4a06daf3480101f0274e5d3faa0de3f7f0439be6f1f24edb65ea51",
+  "local_object_sha256": "d9d600fc564cdac376f77f4440981423daa80e9aa007c92cb62c47312dd972ff",
+  "exit": 0,
+  "axioms": {
+    "YM.OctoberReview.physical_degree_four_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.OctoberReview.physical_degree_four_calibration": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

@@ -34,7 +34,7 @@ def main():
         paths = [output]
         if not args.dimension_only:
             paths.append(str(args.review_objects.resolve()))
-            sources += [here / "OPEClusterIntegral.lean", here / "TranslationShells.lean", here / "EuclideanShellAlgebra.lean", here / "NestedEuclideanShells.lean", here / "TraceSpectrum.lean", here / "ScalarOPEWithSpectators.lean", args.common_witness.resolve(), here / "SU2TraceWitness.lean"]
+            sources += [here / "OPEClusterIntegral.lean", here / "TranslationShells.lean", here / "EuclideanShellAlgebra.lean", here / "NestedEuclideanShells.lean", here / "TraceSpectrum.lean", here / "ScalarOPEWithSpectators.lean", here / "CalibrationBasis.lean", args.common_witness.resolve(), here / "SU2TraceWitness.lean"]
         env = dict(os.environ, LEAN_PATH=os.pathsep.join(paths + [base]), LEAN_NUM_THREADS="1")
         for item in sources:
             print("Checking", item.name, flush=True)
