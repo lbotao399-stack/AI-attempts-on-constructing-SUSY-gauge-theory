@@ -64,6 +64,24 @@ TRANSPORT_DECLARATIONS = {
     "FundedCoreTransport": ("Sharp.funded_true_steps", "Sharp.funded_core_exponent",
                             "Sharp.funded_core_comparison"),
 }
+STATIONARY_DECLARATIONS = {
+    "OctoberObjectEquality": (),
+    "OctoberProofGraph": (),
+    "OctoberKernelReplacement": (),
+    "OctoberMomentumShell": ("Stationary.momentum_pole", "Stationary.momentum_pole_interval",
+                            "Stationary.lattice_shell_error", "Stationary.wilson_shell_error"),
+    "OctoberShellSlope": ("Stationary.wilson_shell_slope", "Stationary.wilson_shell_limit"),
+    "OctoberDeterminantChannels": ("Stationary.determinant_channels", "Stationary.haloRate",
+                                   "Stationary.logarithmic_channels"),
+    "OctoberStationaryConstruction": ("Stationary.stationary_construction", "Stationary.pouring"),
+    "OctoberStationaryReplay": (),
+}
+READING_DECLARATIONS = {
+    "OctoberReadingMetric": ("Sharp.tuning_norm", "Sharp.tuning_distance"),
+    "OctoberTrialReadings": ("Sharp.winter_trial_readings",),
+    "OctoberReadingLinear": ("Sharp.completedReadings_coe", "Sharp.completedReadings_norm"),
+    "OctoberAnalyticReadings": ("Sharp.analytic_trial_readings",),
+}
 CONTROL_DECLARATIONS = dict.fromkeys(("OctoberObjectEquality", "OctoberProofGraph", "OctoberKernelReplacement",
                                      "ReplacementControl", "ReplayControl"), ())
 AXIOMS = {"Classical.choice", "Quot.sound", "propext"}
@@ -105,9 +123,13 @@ def main():
                         help="Check the complete published theorem list and replay their replacement proofs together")
     suite.add_argument("--field-transport", action="store_true",
                        help="Check the field transport and its threshold bound on the funded run")
+    suite.add_argument("--stationary", action="store_true",
+                       help="Recover the stationary Wilson determinant, its interior shells and the three original theorem bodies")
+    suite.add_argument("--activity-readings", action="store_true",
+                       help="Check the normalized regular and forced activity readings")
     suite.add_argument("--replacement-controls", action="store_true",
                        help="Run the replacement replay on a two-root example and two negative controls")
-    parser.add_argument("--through", choices=tuple(DECLARATIONS | FULL_DECLARATIONS | TRANSPORT_DECLARATIONS | CONTROL_DECLARATIONS),
+    parser.add_argument("--through", choices=tuple(DECLARATIONS | FULL_DECLARATIONS | TRANSPORT_DECLARATIONS | STATIONARY_DECLARATIONS | READING_DECLARATIONS | CONTROL_DECLARATIONS),
                         help="Save a verified prefix through this module for a later --resume")
     parser.add_argument("--resume", action="store_true",
                         help="Continue an interrupted replay after verifying its completed prefix")
@@ -138,13 +160,17 @@ def replay(args, source, review, out):
     if "version 4.32.0," not in version or "8c9756b28d64dab099da31a4c09229a9e6a2ef35" not in version:
         raise RuntimeError(f"Unexpected October toolchain: {version}")
     base = lake("printenv", "LEAN_PATH")
-    uses_review = not (args.field_transport or args.replacement_controls)
+    uses_review = not (args.field_transport or args.replacement_controls or args.stationary or args.activity_readings)
     search_paths = [str(out), str(review), base] if uses_review else [str(out), base]
     env["LEAN_PATH"] = os.pathsep.join(search_paths)
     record = {"lean": version, "status": "running", "review_modules": {}, "exercises": {}}
     record["suite"] = "full-recovery" if args.full_recovery else "six-endpoints"
     if args.field_transport:
         record["suite"] = "field-transport"
+    if args.stationary:
+        record["suite"] = "stationary"
+    if args.activity_readings:
+        record["suite"] = "activity-readings"
     if args.replacement_controls:
         record["suite"] = "replacement-controls"
     if uses_review:
@@ -168,6 +194,10 @@ def replay(args, source, review, out):
         temporary.replace(receipt)
 
     modules = dict(TRANSPORT_DECLARATIONS if args.field_transport else DECLARATIONS)
+    if args.stationary:
+        modules = STATIONARY_DECLARATIONS
+    if args.activity_readings:
+        modules = READING_DECLARATIONS
     if args.replacement_controls:
         modules = CONTROL_DECLARATIONS
     if args.full_recovery:
@@ -198,7 +228,7 @@ def replay(args, source, review, out):
             previous = {}
             checkpoint()
             options = ["-j1"]
-            if name == "OctoberReplacementReplay":
+            if name in ("OctoberReplacementReplay", "OctoberStationaryReplay"):
                 options.extend(["-DmaxHeartbeats=0", "-DmaxRecDepth=4096"])
             with log.open("w") as stream:
                 result = subprocess.run(
@@ -262,10 +292,11 @@ def replay(args, source, review, out):
                     if original in reached or reached != [root for root in expected if root in reached]:
                         raise RuntimeError(f"Invalid original dependency inventory for {replacement}")
                 row["original_roots_used_by_recovery"] = dependencies
-            if name == "OctoberReplacementReplay":
+            if name in ("OctoberReplacementReplay", "OctoberStationaryReplay"):
                 match = re.search(r"^KERNEL_REPLACEMENTS_PASS declarations=(\d+) external=(\d+) "
                                   r"replaced=(\d+) aliases=(\d+)$", content, re.M)
-                if match is None or int(match[3]) != 19:
+                expected_count = 3 if name == "OctoberStationaryReplay" else 19
+                if match is None or int(match[3]) != expected_count:
                     raise RuntimeError(f"Missing simultaneous kernel replacement verdict in {log}")
                 row["kernel_replay"] = dict(zip(("declarations", "external", "replaced", "aliases"),
                                                 map(int, match.groups())))

@@ -26,7 +26,11 @@ The selected Wilson run also satisfies the exact threshold-diagonal field transf
 
 The official Comparator accepted the submitted `YangMills.jointExistence` proof against its frozen public challenge. Both root modules were freshly built over the 9,470 authenticated lower objects. The pinned exporter supplied the two proof environments to the Comparator’s default Lean kernel. [Compiler and verifier receipt](submission_comparator_replay.json) · [Verifier output](submission_comparator_replay.txt)
 
+The official Comparator also accepted the committee’s combined theorem after fresh compilation of the challenge and solution. Its reference imports the submitted construction. [Combined acceptance receipt](acceptance_comparator_replay.json) · [Verifier output](acceptance_comparator_replay.txt)
+
 The [independent source build](source_object_comparison.md) also compares recompiled public objects with the authenticated release. For files that differ at the byte level it checks every kernel declaration, including theorem bodies, binder annotations and recursor rules.
+
+The [stationary determinant calculation](stationary_determinant.md) recovers the Wilson one-loop coefficient from the separate vector and ghost vertices and bounds the error on every interior shell of the same kernel that records the finite-torus determinant.
 
 On the same nonlinear Wilson step, the [funded activity estimate](funded_activity_tails.md) retains both representatives and proves exponential tails in support size for the weak and forced-field contributions. The finite-scale estimates entering this construction also include the [all-period two-form bound](all_side_metric.md) and its [sharp empty-history eigenvalue](top_history_metric_check.md), the [signed local fluctuation remainder](polarized_annulus.md), and the [connected logarithm with repeated polymer addresses](repeated_polymer_log.md).
 

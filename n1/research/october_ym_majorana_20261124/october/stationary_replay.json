@@ -1,0 +1,130 @@
+{
+  "lean": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "status": "passed",
+  "review_modules": {},
+  "exercises": {
+    "OctoberObjectEquality": {
+      "source_sha256": "3dd936aeb103ccef7f37f3c310686dc805c52365d411a08886ff187b88c59818",
+      "exit": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "axioms": {},
+      "object_sha256": "663a1bd0db0f94c1ec70f295dfb8d06ec72fc64398beb86bba38ec48a138cda9"
+    },
+    "OctoberProofGraph": {
+      "source_sha256": "aa8691abcc6fcbfcd830738fc5588ade81feb132194beb1308f65836f9a2e113",
+      "exit": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "axioms": {},
+      "object_sha256": "8dd4af778f9cb6bd2c1aa66e8700554b8f4f2e5cbbe42061ad7efd6114be0b23"
+    },
+    "OctoberKernelReplacement": {
+      "source_sha256": "fd5aae380b48ab15946e334758314e62ecbb3c50baa3a7cdaaee264cad3e67ca",
+      "exit": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "axioms": {},
+      "object_sha256": "9917a3e5e178f9e02340e202a668edf9e1eb2781062fa5de376fede8359a7a57"
+    },
+    "OctoberMomentumShell": {
+      "source_sha256": "068f78acdafb2991685800d20854f4aa11723d2b0e51557be2e502617cbd8393",
+      "exit": 0,
+      "log_sha256": "13e82913a124683a757cb5128e08758a9544110e691acb2fdc768e103fbb84b8",
+      "axioms": {
+        "OctoberRecovery.Stationary.momentum_pole": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.momentum_pole_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.lattice_shell_error": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.wilson_shell_error": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "2e8b738f92b6509e486db22219f5245be8ca8db16949adf6c2cbf53d7777d1ba"
+    },
+    "OctoberShellSlope": {
+      "source_sha256": "8442d3f489728eddb56ae7754cd2e52bd106b3fd6ccb222a9c4ae50233191501",
+      "exit": 0,
+      "log_sha256": "c268635a500fe150d89059ac7c9894d8df21e3c44857d76823ccfd57b12f616d",
+      "axioms": {
+        "OctoberRecovery.Stationary.wilson_shell_slope": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.wilson_shell_limit": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "8271d14e109a780ac017ec20bbaf9c2432839f03fb8c4f6925f49295c5f38b1f"
+    },
+    "OctoberDeterminantChannels": {
+      "source_sha256": "e5e089a25eb499be91e5d9a63a85d2df5f614384d9bcd52946d1f21977c2ed0f",
+      "exit": 0,
+      "log_sha256": "fccfb5d40657bd82757ee98c8ba0883629e7e0e189b94831a63e9debf0e646de",
+      "axioms": {
+        "OctoberRecovery.Stationary.determinant_channels": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.haloRate": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.logarithmic_channels": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "61f9ec3a933b7de25be51a44f5f604cc8da08ebc3e174f4ea1395eff75fd6c09"
+    },
+    "OctoberStationaryConstruction": {
+      "source_sha256": "3bf5a3c4c62c4fecf6b3131584feff4d4520c238275d45efc17097338be9f8f3",
+      "exit": 0,
+      "log_sha256": "daf566382ff33ed461d3098af97f33e26841e1553fe3270ef15761697de5ff0f",
+      "axioms": {
+        "OctoberRecovery.Stationary.stationary_construction": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.pouring": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "807c7fca5120d2b16e436030392a209deb7fea95f505e0062b101619ce790e02"
+    },
+    "OctoberStationaryReplay": {
+      "source_sha256": "d7b0abd55afff33f4dba57cdc850ba0baaebe98caba0e4c79c439e0cd6cd82a8",
+      "exit": 0,
+      "log_sha256": "59c73d43831cad19631237005de34f57d2e019333740956154a3a8c23b39ffa7",
+      "axioms": {},
+      "kernel_replay": {
+        "declarations": 2819,
+        "external": 3938,
+        "replaced": 3,
+        "aliases": 0
+      },
+      "object_sha256": "8073a79fc4b83423ba037540fbd439ba1d026588931f51c02626a394647d59ed"
+    }
+  },
+  "suite": "stationary",
+  "source_manifest_sha256": "7b4aefb2b7554495342c87ae9123e3e4137d02f0c03a08ed3eefe5988f4d9329"
+}

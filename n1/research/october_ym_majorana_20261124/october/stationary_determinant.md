@@ -1,0 +1,67 @@
+# The October one-loop Wilson determinant
+
+For a simple gauge group $G$, let $G.\mathrm{casimir}$ be the adjoint Casimir in the October trace normalization. In the published transverse test the external momentum is along coordinate $0$ and the field is polarized along coordinate $1$. Write $k_0,k_1$ for those components of the internal Euclidean momentum $k\ne0$. At external momentum $t$ the translated propagator denominator is $|k|^2+2k_0t+t^2$. Taking the color trace of the two Wilson vertices gives the ghost and vector bubble traces, respectively,
+
+$$
+\frac{4G.\mathrm{casimir}\,k_1^2}
+ {|k|^2(|k|^2+2k_0t+t^2)},\qquad
+\frac{16G.\mathrm{casimir}\,k_1^2+8G.\mathrm{casimir}\,t^2}
+ {|k|^2(|k|^2+2k_0t+t^2)} .
+$$
+
+Their second derivatives at $t=0$ are
+
+$$
+ 8G.\mathrm{casimir}\left(-\frac{k_1^2}{|k|^6}
+      +4\frac{k_1^2k_0^2}{|k|^8}\right),\qquad
+ 32G.\mathrm{casimir}\left(-\frac{k_1^2}{|k|^6}
+      +4\frac{k_1^2k_0^2}{|k|^8}\right)+\frac{16G.\mathrm{casimir}}{|k|^4}.
+$$
+
+The submitted projection weights these derivatives by $1/2$ and $-1/4$. Their sum is the original $\mathrm{poleVec}(G,k)$. [Wilson vertices and trace signs][bubbles] · [Separate derivatives](OctoberDeterminantChannels.lean)
+
+On the half-open shell $0<\mu<|k|\le1$, rotation invariance and polarization give angular means $1/4$ for $k_1^2/|k|^2$ and $1/24$ for $k_0^2k_1^2/|k|^4$. The weighted coefficients of $G.\mathrm{casimir}/|k|^4$ are
+
+$$
+\tfrac12\,8\left(-\tfrac14+\tfrac4{24}\right)=-\tfrac13,
+\qquad
+-\tfrac14\left[32\left(-\tfrac14+\tfrac4{24}\right)+16\right]=-\tfrac{10}3.
+$$
+
+With the original Fourier weight $(2\pi)^{-4}$, radial integration contributes $2\pi^2\log(1/\mu)$. Thus on every $0<r\le R\le1$,
+
+$$
+ \frac{1}{(2\pi)^4}\int_{r<|k|\le R}\!\mathrm{poleVec}(G,k)\,d^4k
+ =-\frac{11G.\mathrm{casimir}}{24\pi^2}\log(R/r)
+ =-G.\mathrm{slopeConstant}\log(R/r).
+$$
+
+[Angular and radial integrals][angular] · [Reconstructed integral](OctoberMomentumShell.lean)
+
+For the finite-torus comparison, fix a strip width $\sigma>0$, ellipticity lower bound $\varepsilon>0$, metric bound $C\ge0$, upper bound $Z\ge0$ on the direct Wilson coefficient, path width $\tau>0$ and path bound $A\ge0$. At any block side $L$, the published regulator is $\mu=1/L$. The torus sides tend to infinity. The path data satisfy the published bounds at width $\tau$ and match the bed kernels, whose metric satisfies the strip bound. The bed satisfies the floor bounds on every side and the signed lattice symmetry on the chosen tori. Under these hypotheses the construction produces a determinant kernel $F$ whose integrated two-leg kernel records the finite-torus action to an error tending to zero per site. The same $F$ satisfies both the published whole-integral bound and the following shell bound. The constant $B\ge0$ depends only on the six fixed inputs and $G$. [Published hypotheses][horiz] · [Construction of the common kernel](OctoberStationaryConstruction.lean)
+
+For every tested color coordinate $i$, $\mathrm{keelRay}(F,i,k)$ is the transverse momentum derivative selected by the original projection. The lattice error against $\mathrm{poleVec}$ is bounded pointwise by $B|k|^{-3}+B\mu^2|k|^{-6}$ when $\mu\le|k|\le1$. Its radial integrals over $r<|k|\le R$ are
+
+$$
+ 2\pi^2 B(R-r),\qquad \pi^2B\mu^2(r^{-2}-R^{-2}) .
+$$
+
+For $0<\mu\le r<R\le1$, the inequalities $1-r/R\le\log(R/r)$ and $1-(r/R)^2\le2\log(R/r)$ yield
+
+$$
+\left|
+ \frac{1}{(2\pi)^4\log(R/r)}
+  \int_{r<|k|\le R}\!\operatorname{Re}\mathrm{keelRay}(F,i,k)\,d^4k
+ +G.\mathrm{slopeConstant}
+\right|
+ \le\frac{B}{8\pi^2}\left(R+\frac{\mu^2}{r^2}\right).
+$$
+
+Hence for any sequence of these data with $R\to0$ and $\mu/r\to0$, the shell coefficient tends to $-11G.\mathrm{casimir}/(24\pi^2)$, including when $R/r\to1$. For the submitted defining $SU(2)$ representation, $G.\mathrm{casimir}=8$, giving $-11/(3\pi^2)$. [Pointwise estimate][waves] · [Uniform shell limit](OctoberShellSlope.lean) · [Color normalization](SU2Dimension.lean)
+
+The fresh Lean kernel replaced the published bubble coefficient, angular integral and stationary construction proofs together. It checked 2,819 project declarations with 3,938 external dependencies and zero duplicate aliases. [Replay receipt](stationary_replay.json)
+
+[bubbles]: https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Next/STATIONARY/OneLoop/Bubbles.lean#L82-L141
+[angular]: https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Next/STATIONARY/OneLoop/MomentumIntegral.lean#L176-L306
+[horiz]: https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Next/STATIONARY/Level/Transition.lean#L17-L24
+[waves]: https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Next/STATIONARY/OneLoop/Bubbles.lean#L275-L292
