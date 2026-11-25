@@ -1,0 +1,14 @@
+{
+  "upstream_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "toolchain": "leanprover/lean4:v4.32.0",
+  "source": "OPEClusterIntegral.lean",
+  "source_sha256": "e9a27709bdc2a076dae26613eae4e5e902316c8a0895e65e8c41a40ebc61e414",
+  "exit": 0,
+  "axiom_reports": {
+    "YMReview.OPE.cluster_radial_remainder": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

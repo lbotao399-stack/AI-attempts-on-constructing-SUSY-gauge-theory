@@ -2,7 +2,7 @@
   "upstream_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
   "stage": "independent compilation of review modules with available submission dependencies",
   "toolchain": "leanprover/lean4:v4.32.0",
-  "completed": 22,
+  "completed": 35,
   "registered": 43,
   "modules": [
     {
@@ -306,6 +306,224 @@
           "Quot.sound"
         ]
       }
+    },
+    {
+      "name": "SourceScalar",
+      "source_sha256": "8c39b1a21513d5270c2dacf27857614b2e282dd292b8afe09cafa808dc39be37",
+      "exit": 0,
+      "axiom_reports": {
+        "YMOSBridge.scalarKernel_rotation": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMOSBridge.scalarKernel_real": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMOSBridge.scalarKernel_capped": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "name": "ClusterKernel",
+      "source_sha256": "dc25d6d7dc572fecdf2fabccbef8cfcd2861ef497799044259cfb791a01b4c66",
+      "exit": 0,
+      "axiom_reports": {
+        "YMOSBridge.scalarKernel_cone_cluster": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMOSBridge.scalarKernel_radial_cluster": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "name": "Coordinates",
+      "source_sha256": "58e73fa62750293ff0770f795de30485ffa79334acf7b4ca1c4daadc28e5c0e1",
+      "exit": 0,
+      "axiom_reports": {}
+    },
+    {
+      "name": "TargetKernel",
+      "source_sha256": "e8510fa51b8dd8bf19696fa8003042ecd0b1a3205088dbddee445fd6b842d685",
+      "exit": 0,
+      "axiom_reports": {
+        "YMOSBridge.targetKernel_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "name": "ClusterTarget",
+      "source_sha256": "fa4330a75ad94b410324fb943f5d7cee59164ae11c9b23995e614a85cfca9ee3",
+      "exit": 0,
+      "axiom_reports": {
+        "YMOSBridge.targetKernel_radial_cluster": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMOSBridge.targetKernel_cluster_tendsto": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "name": "Temperedness",
+      "source_sha256": "cdc87faf64a63b8070a2dcbb55097c2a4d35bee84fdcb34cfc9a7ce60fd6913a",
+      "exit": 0,
+      "axiom_reports": {
+        "YMOSBridge.schwinger_integrable": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMOSBridge.E0_linear": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMOSBridge.E0_tempered": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "name": "ClusterDomination",
+      "source_sha256": "03a2d2c42b486907a9b068d3c2c07334e2b366c143941ff3481c165d792e49c1",
+      "exit": 0,
+      "axiom_reports": {
+        "YMOSBridge.translated_kernel_majorant": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "name": "ClusterSchwartz",
+      "source_sha256": "9ac62c789edac0662fe1ebbe7af9dd16781ddf5fe4330ff6cc724869b69307f5",
+      "exit": 0,
+      "axiom_reports": {
+        "YMOSBridge.cluster_integral_product": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMOSBridge.weighted_kernel_cluster": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMOSBridge.schwinger_cluster_sequence": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "name": "Invariance",
+      "source_sha256": "2a0e8864657b99c66e0a0e864e201e71b6a70f92fcf69e087e0e53ce03599f8d",
+      "exit": 0,
+      "axiom_reports": {
+        "YMOSBridge.E0_reality": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMOSBridge.E1_translation_invariant": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMOSBridge.E1_rotation_invariant": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMOSBridge.E3_symmetric": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMOSBridge.normalized_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "name": "ReflectionTransport",
+      "source_sha256": "21c7c59a934a1eb5988d33b5b977bc39c21f6f8c9a34c08586f42c6e8b665d9c",
+      "exit": 0,
+      "axiom_reports": {}
+    },
+    {
+      "name": "ReflectionPositivity",
+      "source_sha256": "a5a1e3456b05c69d0357ceea09c9162ea38a0574099213412e7bbc5f09c88ea0",
+      "exit": 0,
+      "axiom_reports": {
+        "YMOSBridge.compact_reflection_positive": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMOSBridge.reflection_positive_family": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMOSBridge.E2_reflection_positive": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "name": "ArityGrowth",
+      "source_sha256": "cefb98ba14f6da76bb189a669a8e31f9f8ef2d8ad1ac749df9050820a8fa7a5c",
+      "exit": 0,
+      "axiom_reports": {
+        "YMOSBridge.scalarKernel_all_arity_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMOSBridge.targetKernel_all_arity_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMOSBridge.E0_prime_growth": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "name": "AFSourceBridge",
+      "source_sha256": "d018eec939692bec6c39d763c19f3544d67537f92f6308b7a5deccc7e78bb149",
+      "exit": 0,
+      "axiom_reports": {}
     }
   ]
 }

@@ -1,0 +1,11 @@
+# Independent check of the physical boundary-rank index estimate
+
+For the [original adjoint Weyl pair](physical_index_boundary_rank.md), an accuracy-$\eta$ physical step approximation followed by convolution on the unit fine scale localizes the commutator to $O_{f,\eta}(N^3)$ fine patches. The [heat-current identity](physical_gluino_heat_current_resolution.md) costs the integral of the fine derivative, bounded by $C_{f,\eta}N^3$. On each larger chart the uniform connection jets and interior elliptic estimates give the squared sum of localized order-$j$ Sobolev norms at most $C_j(1+T)^{2j}$ for a unit spectral vector below $T$. Bounded overlap holds for the larger charts as well. Projection on each fixed chart onto frequencies below $N^{1/8}$ uses at most $C N^{1/2}$ modes. Restricting the trigonometric polynomials back to their chart preserves the bound for the summation map. Thus the total rank is $O_{f,\eta}(N^{7/2})$, and the norm error $C_{j,f,\eta}(1+T)^jN^{-j/8}$ is below $N^{-A-8}$ at $T=\sqrt{8\log N}$ for fixed $j>8(A+9)$.
+
+In a paired positive singular band $[s,2s]$ both projected Weyl maps have norm at most $2s$. The corresponding compressed commutator has norm at most $4s$. Its singular values past the approximation rank are bounded by $N^{-A-8}$ by the variational characterization of approximation numbers. Dividing its trace norm by $s$ is legitimate because the two bands are unitarily identified by the polar part of the Weyl map. Summing the resulting bound at $s\ge N^{-A}$ over $O_A(\log N)$ bands costs
+
+$$
+C_{A,f,\eta}N^{7/2}\log N+C N^{-8}V(1+T)^4=o(Q_N).
+$$
+
+The full time-one tail above $T$ is bounded by $CVe^{-T^2/2}=C$. The absolute contribution from both chiralities below the cutoff is bounded by the stated full singular count. Approximating the original test costs $C\eta S_g$; take the large-volume limit before $\eta\downarrow0$. The count bound is uniform on the stated action sublevels and throughout flat boundary phases. In the massive heat integral $AK>\alpha$ makes $N^{-2A}/m_N^2\to0$ for positive finite $\alpha$, and hence the scaled logarithmic time integral tends to $2\alpha$. This verifies the extension to all finite mass coefficients, including signed profiles of total charge zero.
