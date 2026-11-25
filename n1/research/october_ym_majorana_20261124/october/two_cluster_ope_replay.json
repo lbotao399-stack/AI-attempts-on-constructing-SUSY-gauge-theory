@@ -1,0 +1,22 @@
+{
+  "upstream_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "toolchain": "leanprover/lean4:v4.32.0",
+  "source": "TwoClusterOPE.lean",
+  "stage": "Equal-radius mixed-exterior OPE on the submitted common witness and a Hilbert-space estimate from finite reflected Gram bounds",
+  "source_sha256": "0b6bb36ad246dce86e4830a9d313c2872c8c6666d0cfeb403ab9b6c034721f6f",
+  "local_object_sha256": "f63d956f0e3b61dbfe41b9a35ecac5b786955c904549de33846b3a4e9cd77a8e",
+  "log_sha256": "b88603e47b05a2737894bdecc970a2845759fdd5ff0b6302b9002a79d28008a6",
+  "exit": 0,
+  "axioms": {
+    "YM.OctoberReview.two_cluster_remainder": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.OctoberReview.hilbert_finite_grade_remainder": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

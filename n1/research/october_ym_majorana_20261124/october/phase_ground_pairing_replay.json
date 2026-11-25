@@ -1,0 +1,22 @@
+{
+  "upstream_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "toolchain": "leanprover/lean4:v4.32.0",
+  "source": "PhaseGroundPairing.lean",
+  "stage": "Polarized L2 pairing of ground compressions and phase one-word expectations on the mixed OS space",
+  "source_sha256": "0b51ba0f439a15c3693cb1f350a23e6c97cf4b2ec71922eda6d809d8b1a503bf",
+  "local_object_sha256": "65b443c3f00bed71e07ecbbef5a1e2483f57d2fe88d1a98f463e6b7dc1b63301",
+  "log_sha256": "3cd69d3a21ac0df83e88b780ef6ad84a35ae6b3fe689470b5d90c67650f5f531",
+  "exit": 0,
+  "axioms": {
+    "YM.OctoberReview.character_ground_pairing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.OctoberReview.phase_word_ground_pairing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

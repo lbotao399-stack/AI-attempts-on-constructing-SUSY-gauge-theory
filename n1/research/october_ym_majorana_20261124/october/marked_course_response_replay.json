@@ -1,0 +1,83 @@
+{
+  "committee_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "toolchain": "leanprover/lean4:v4.32.0",
+  "modules": {
+    "MarkedCourseResponse": {
+      "source_sha256": "2b3c5da09a12a8082822b4b2b6cddfc6e8570f1e04114ba71ac333057710afa2",
+      "object_sha256": "97c07a08febd02dd603d8d1d4a9a8d78d7ae203bc5551c0886cac42655bd6d63",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "PhysicalMarkedCourse": {
+      "source_sha256": "4f70fb3d75f7afb685e8e900c71e96560a08c106bb0a828ae8dd5398c3c1dbe8",
+      "object_sha256": "a1ff0598f26ed904c91b9faae9d73aff1f50b3bdaf6a358b6c35b35602f0f07d",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "MarkedCourseResponseReceipt": {
+      "source_sha256": "54b914ebe83b7515684b80d8328e7edddaec6bea836ae6c1acb2d5a01af5b492",
+      "object_sha256": "e3e6b4b585c2fd219943dd033eee632beb49680a6aed3c460ee18f5e7277ff66",
+      "log_sha256": "3a28c29a09e235bb12a9561c448758faafa025ade858171d1e8171443c9ce961"
+    }
+  },
+  "axioms": {
+    "YM.OctoberReview.cross_noise_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.OctoberReview.cross_density_pointwise": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.OctoberReview.cross_density_second_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.OctoberReview.selected_course_second_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.OctoberReview.marked_course_response": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.OctoberReview.untagged_course_variation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.OctoberReview.physical_loci_course_response": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.OctoberReview.towed_course_response": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.OctoberReview.volant_finite_source_response": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.OctoberReview.changed_push_distance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.OctoberReview.issued_mixed_source_changed_push": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.OctoberReview.actual_mixed_source_supplier": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}
