@@ -1,24 +1,7 @@
 -- SPDX-License-Identifier: Apache-2.0
-import Lean
+import OctoberObjectEquality
 
-open Lean
-
-deriving instance BEq for QuotKind
-deriving instance BEq for QuotVal
-deriving instance BEq for InductiveVal
-deriving instance BEq for ConstantInfo
-
-private def sameConstant (a b : ConstantInfo) : Bool := Id.run do
-  unless a == b && a.type.equal b.type do return false
-  match a.value? true, b.value? true with
-  | some x, some y => unless x.equal y do return false
-  | none, none => pure ()
-  | _, _ => return false
-  if let .recInfo x := a then
-    let .recInfo y := b | return false
-    for (l, r) in x.rules.zip y.rules do
-      unless l.rhs.equal r.rhs do return false
-  return true
+open Lean OctoberRecovery.ObjectComparison
 
 private def compareFiles (release build : System.FilePath) (file : String) : IO Unit := do
   let (a, _ra) ← readModuleData (release / file)

@@ -43,6 +43,7 @@ def main():
     manifest = hashlib.sha256()
     compared = hashlib.sha256()
     batch = []
+    build_hashes = {}
     batch_bytes = 0
     distinct = []
     missing = 0
@@ -60,6 +61,7 @@ def main():
         if release_hash == build_hash:
             equal += 1
         else:
+            build_hashes[name] = build_hash
             batch.append(name)
             batch_bytes += release_file.stat().st_size + build_file.stat().st_size
             if batch_bytes >= 32 * 1024**2:
@@ -68,6 +70,9 @@ def main():
                 batch_bytes = 0
     if batch:
         distinct.extend(check_declarations(args, batch).items())
+    for name, _ in distinct:
+        if digest(args.build / name) != build_hashes[name]:
+            raise ValueError(f"Source object changed during declaration comparison: {name}")
     if manifest.hexdigest() != RELEASE_MANIFEST:
         raise ValueError("October archive object manifest differs from the verified release")
     if missing and not args.in_progress:
@@ -77,6 +82,9 @@ def main():
         "submission_revision": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
         "release_manifest_sha256": manifest.hexdigest(),
         "present_source_objects_manifest_sha256": compared.hexdigest(),
+        "comparer_binary_sha256": digest(args.comparer),
+        "comparison_script_sha256": digest(Path(__file__)),
+        "equality_source_sha256": digest(Path(__file__).with_name("OctoberObjectEquality.lean")),
         "comparer_source_sha256": digest(Path(__file__).with_name("CompareOctoberDeclarations.lean")),
         "release_objects": len(objects),
         "source_objects_checked": equal + len(distinct),

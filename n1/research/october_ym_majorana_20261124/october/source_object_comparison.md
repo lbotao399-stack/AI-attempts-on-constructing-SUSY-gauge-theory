@@ -9,8 +9,9 @@ The positive control compared a module to itself. Two negative controls changed 
 With the pinned Lean binaries on the executable search path, compile the comparer and pass the two public object directories. On a source build in progress, add `--in-progress` to obtain a partial receipt.
 
 ```sh
-lean -j1 -c CompareOctoberDeclarations.c CompareOctoberDeclarations.lean
-leanc -O1 -o compare-october-declarations CompareOctoberDeclarations.c
+lean -j1 -o OctoberObjectEquality.olean -c OctoberObjectEquality.c OctoberObjectEquality.lean
+LEAN_PATH=. lean -j1 -c CompareOctoberDeclarations.c CompareOctoberDeclarations.lean
+leanc -O1 -o compare-october-declarations OctoberObjectEquality.c CompareOctoberDeclarations.c
 python3 compare_october_objects.py /path/to/release/.lake/build/lib/lean \
   /path/to/source-build/.lake/build/lib/lean ./compare-october-declarations comparison.json
 ```
