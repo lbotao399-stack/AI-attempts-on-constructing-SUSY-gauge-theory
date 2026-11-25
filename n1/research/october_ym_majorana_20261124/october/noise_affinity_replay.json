@@ -1,0 +1,32 @@
+{
+  "upstream_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "toolchain": "leanprover/lean4:v4.32.0",
+  "source": "NoiseAffinity.lean",
+  "stage": "Midpoint and Haar affinity for the submitted translated link kernel, product across bonds and sum over shared tags in one step.",
+  "source_sha256": "d45fbbfc6cab33b92eb6e4b4ccab5461349adcb1236ac02b8d49e23d544132f4",
+  "local_object_sha256": "3fae73b239d4c142f59d423f7c722e7c386b6920f2ef7d1d0672807dac49675d",
+  "exit": 0,
+  "axioms": {
+    "YM.OctoberReview.midpoint_link_density": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.OctoberReview.link_noise_affinity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.OctoberReview.noise_affinity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.OctoberReview.tagged_step_affinity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "axiom_log_sha256": "b739464d8dee893ebdc20aa588db0ddb993a87fba6ebd213b37818440a6fcfc6"
+}

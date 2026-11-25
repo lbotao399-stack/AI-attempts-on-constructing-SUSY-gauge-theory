@@ -1,0 +1,53 @@
+# A coarse plaquette separates proposed blocking courses in the original signed sea
+
+Let $V=N^4$, $3\mid N$, $\beta=4\log N/K$ with fixed $K>0$, and use the [side-three $81$-path Wilson block](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ba08d49c2c271126511cdea26f640480ad56430b/n1/research/stage35_followup_20261124/gauge/averaged_compact_block.md#1-the-paths-and-the-normalized-compact-kernel). Integrate all outgoing gluinos and the fine gauge links. At first-block stiffness $t_N/\beta\to s>0$, form on a coarse positive $\mu\nu$ plaquette $P$ the scalar
+$$
+ X_P=\exp[-\beta(1-\operatorname{tr}\bar U_P/2)].
+$$
+Its single-plaquette limiting mean in the pure gauge law and the absolute thermal Wilson–Majorana law at any $m_N\to0$ is
+$$
+ p_s=\big[1+\langle w,\Pi w\rangle+4/s\big]^{-3/2}.
+ \tag{1}
+$$
+Here $w$ is the oriented fine-face weight of the $81$ uniformly translated $3$-by-$3$ squares filling $P$, and $\Pi$ is the orthogonal projection onto the closure of exact square-summable fine two-cochains on $\mathbb Z^4$. The same limit holds in the original signed thermal vacuum on the compatible strict-subpole band and in the all-antiperiodic signed vacuum at every $m_N\to0$.
+
+On the ordinary one-antiperiodic thermal lattice at **every** $m_N\to0$, average $X_P$ over the $(N/3)^4$ coarse translates of one orientation. For each fixed $\eta>0$ the event on which this average differs from $p_s$ by more than $\eta$ has absolute original canonical source weight, divided by the signed thermal vacuum, at most $e^{-c_{\eta,s}V}$ for sufficiently large $N$. The original Majorana coefficient radius may be any fixed $h>\sqrt{2G_4(0)}$, including $14/25$. Consequently two fixed limiting stiffness ratios $s\ne s'$ give genuine opposite oriented probabilities for the *same event expressed solely in the first outgoing gauge field*. One may select the set where the average lies within $|p_s-p_{s'}|/3$ of $p_s$.
+
+**Computing the covariance.** In a fixed fine patch containing all paths and their fillings choose a common tree frame. If $\beta E_Q\le T$, where $E_Q$ is the sum of the patch's fundamental plaquette defects, each reduced link is within $C_Q\sqrt{T/\beta}$ of the identity, by its finite plaquette filling. To first order the quaternion vector of each path is the oriented sum of its links' vector parts. Normalizing their arithmetic mean to a unit quaternion preserves that first-order part. In the oriented sum around the coarse square the root-to-offset connectors cancel for each common offset. The remaining linear sum is the boundary of the $3$-by-$3$ translated square, hence is the sum of its nine oriented fine faces. These statements also follow from the closed-current identity in (6) of the cited block calculation. After multiplying by $\sqrt\beta$, the remainder is $O_Q(T/\sqrt\beta)$ at fixed $T$. The fine vectors in this calculation are the original $\sqrt\beta\,\operatorname{Im}U_p$ transported into the common frame. Their different fixed rooting paths give the same linear term.
+
+For a lower-left coarse origin take the fine root at $0$. The $\mu,\nu$ coordinates of a face lower corner have multiplicities $1,2,3,2,1$ on $0,1,2,3,4$ separately. The other two coordinates independently run once over $0,1,2$. Divide their product by $81$. Thus
+$$
+ \sum_{x\;\mathrm{fine\ faces}} w(x)=9,\qquad
+ \|w\|_2^2=\frac{9(1+4+9+4+1)^2}{81^2}=\frac{361}{729},
+ \qquad 0\le\langle w,\Pi w\rangle\le\frac{361}{729}.
+$$
+On the same bounded-action patch the norm $a$ of each path average tends uniformly to one. About its polar center the outgoing noise has Haar density proportional to $e^{t_Na\cos\theta}$, where $\theta$ is the unit-quaternion geodesic radius. In polar coordinates its angular direction is uniform and its radial density is proportional to $\sin^2\theta\,e^{-t_Na(1-\cos\theta)}d\theta$. On setting $z=\sqrt{\beta}\theta$, the density tends after normalization to the three-dimensional Gaussian radial density proportional to $z^2e^{-s z^2/2}dz$. The bounds $\sin\theta\le\theta$ and $1-\cos\theta\ge2\theta^2/\pi^2$ on $[0,\pi]$ give dominated convergence uniformly for the allowed centers. The four outgoing bonds have independent noises conditional on the fine field. The orientation signs of the square preserve their centered isotropic laws. On bounded rescaled noises their quaternion product linearizes uniformly; the Gaussian tail bound removes this restriction. Their oriented sum has independent color variances $4/s$.
+
+Write $Y$ for the weighted sum of the three-color fine vectors with face weights $w$. The conditional mean of $X_P$, uniformly when $\beta E_Q\le T$, differs by $o_{N,T}(1)$ at fixed $T$ from the following bounded Lipschitz function:
+$$
+ f_s(Y)=(1+4/s)^{-3/2}\exp[-|Y|^2/(2(1+4/s))].
+ \tag{2}
+$$
+Indeed, writing $G$ for that centered three-color noise, the limiting price in the bounded chart is $|Y+G|^2/2$. Integrating its Gaussian Laplace transform gives (2). Under the infinite fine Maxwell law each of the three independent components of $Y$ is centered Gaussian of variance $\langle w,\Pi w\rangle$. A second Gaussian integration gives (1). [Fine positive curvature law](full_absolute_curvature_law.md)
+
+The fine pure and absolute probabilities of $\beta E_Q>T$ are at most $C_Q/T$ by their uniform energy means. First let $N\to\infty$ at fixed $T$, then $T\to\infty$. The [strict-subpole sign bound](critical_mass_subpole_signed_chessboard.md) passes the bounded test to the thermal signed vacuum there. For all-antiperiodic $m_N\to0$, the [tilted local signed law](critical_mass_signed_local_wick.md) controls the fixed-box total variation on $\beta E_Q>T$ by $C_Qe^{-\alpha T}$ at fixed $0<\alpha<1$, and supplies the signed Maxwell limit of (2). This proves the local claims with their own normalizations.
+
+**Exponential pure probability.** Conditional on all fine links, the $X_P$ for disjoint sets of coarse bonds are independent and lie in $[0,1]$. Color the coarse plaquettes in this orientation by their bounded-degree bond-overlap graph. Equivalently apply the bounded-differences inequality directly to the independent outgoing bonds: changing one bond alters the translation average by at most $2/(N/3)^4$, and there are $4(N/3)^4$ output bonds. A fixed deviation from its conditional mean therefore costs $2e^{-c_\eta V}$.
+
+The pure probability of $\beta E>D V$ is at most $e^{-DV/2}Z_{\rm g}(\beta/2)/Z_{\rm g}(\beta)$, exponentially small for a sufficiently large fixed $D$ by the [pure pressure ratio](pure_su2_pressure_ratio.md). On its complement the fraction of translated patches with $\beta E_Q>T$ is at most $C_Q D/T$ by bounded overlaps. Choosing $T$ sufficiently large in terms of $\eta$ and then $N$ large in (2) bounds the discrepancy between the conditional mean and the translation average of the fine test $f_s(Y)$ by $\eta/3$.
+
+For clarity, the [pure local Maxwell pressure calculation](signed_spatial_curvature_law.md) applies to the sum of $f_s(Y)$ over just the lower corners in $3\mathbb Z^4$. Its open-box truncation removes at most $C_Q V/b$ translated tests at box boundaries, where $b=\lceil(\log\beta)^2\rceil$. The bounded-overlap Lipschitz norm of the sum of the remaining tests on the three-color face array is at most $C_s\sqrt V$. The Gaussian exponential moment of the centered sum is therefore bounded by $e^{C_s t^2V}$ at real tilt $t$. Replacing the direct sum of open-box exact curl projections by the periodic one changes the untilted Gaussian mean of the **sum** by at most $C_s V/\sqrt b$, since their squared Hilbert–Schmidt difference is $O(V/b)$. Every retained lower corner has the same periodic Gaussian mean by translation invariance, and that mean tends to $p_s$. On the small-field boxes the error from replacing the rooted fine plaquette vectors by their linear curls is $o(V)$ uniformly at fixed tilt, with the same positive open-box energy truncation and bounded local test as in the cited calculation. These estimates use only bounded local incidence and the chosen number of lower corners, which is $V/81$. Thus if $F$ denotes this unnormalized sum then for fixed real $t$
+$$
+ \limsup_N V^{-1}\log\mathbb E_{\rm g}e^{t F}
+ \le t\,p_s/81+C_s t^2 .
+$$
+Small fixed tilts of both signs give the claimed exponential concentration for the fine translation average. Together with the conditional concentration this proves an upper pure logarithmic rate strictly below zero for the joint wrong event, hence for its marginal in the outgoing links.
+
+**Original signed denominator and canonical source weight.** For a unit fine canonical polynomial of radius $h$ let $M_h(U)$ be the pointwise dual envelope of its undivided complementary Pfaffians. Arbitrary bounded coefficient dependence on both fine and outgoing links is allowed in this envelope. The [spatial lift](critical_mass_canonical_spatial_pressure.md) proves fieldwise $M_h(U)\le\operatorname{Pf}_{\rm aux}(U)$, the positive Pfaffian of $C(D_m+dP)$, where $C$ is the original charge form, $P$ is an orthogonal projection and $d=C_h(|m|+1/\beta)\to0$. If $\rho>0$ is fixed, the ordered singular values of $D_m+dP$ differ by at most $d$ from those of $D_m$. Each skew singular pair $s_j$ of $CD_m$ thus bounds the corresponding auxiliary factor by $(1+d/\rho)\max(s_j,\rho)$. The [fieldwise clipped pressure](critical_mass_disseminated_lift_cost.md) gives
+$$
+ \limsup_N\ \sup_{E/V\le\beta^{-1/2}}\, V^{-1}\log M_h(U)
+ \le 3\int_{[-\pi,\pi]^4}\log\max(D(p),\rho^2)\frac{d^4p}{(2\pi)^4}.
+$$
+Here $D(p)$ is the squared free Wilson symbol. There are $6V$ pairs, so the additional log cost per site is at most $6\log(1+d/\rho)\to0$. Sending $\rho\downarrow0$ gives precisely the limiting signed thermal pressure $f_0=\lim_N V^{-1}\log(Z_m/Z_{\rm g})$. On the complementary high-action set $M_h\le e^{C_hV}$ fieldwise and the pure probability is bounded by $e^{-V\sqrt\beta/2+O(V)}$. These estimates hold on the fine variables of any joint extension by normalized outgoing kernels. In particular any such joint pure event of upper logarithmic rate $-c<0$ per fine site has absolute canonical source weight divided by the true $Z_m$ of upper logarithmic rate at most $-c$. Taking the wrong event proved above yields the assertion after decreasing the exponent.
+
+The event is supported entirely at the first outgoing scale, whose physical mesh tends to zero. Normalized later kernels preserve an insertion made there before subsequent integration. A bounded test depending only on the final links at a fixed physical mesh, and the propagating signed Ward normalization, require further estimates.
