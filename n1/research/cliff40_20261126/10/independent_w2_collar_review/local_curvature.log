@@ -1,0 +1,6 @@
+edges=23328 collar=5832 plaquettes=31104 max_swaps=12
+analytic gap at m=0=0.195773934819; lower bound at m=-1/108=0.186514675560
+tiny=0.0e+00 marked=0 raw=2 plaquette=0 flattened=0 collar=0 covariance_error=0
+tiny=6.0e-11 marked=0 raw=2 plaquette=6e-11 flattened=2.4e-10 collar=0 covariance_error=1.07e-14
+ordered complex mark stress: order-gap=0.00045698
+tiny=6.0e-11 marked=1 raw=2 plaquette=6e-11 flattened=2.4e-10 collar=0 covariance_error=1.07e-14

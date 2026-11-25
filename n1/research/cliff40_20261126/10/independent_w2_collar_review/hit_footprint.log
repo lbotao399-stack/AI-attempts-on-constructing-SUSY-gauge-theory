@@ -1,0 +1,4 @@
+input sites per patch: 81 interior sites: 6561 collar sites: 5832
+one-hop patch incidences across residues: [81, 108, 135, 162, 189]
+single-outlet transition label hits across residues: [38263752, 38265939, 38268126, 38270313, 38272500]
+conditional one-label ceilings: [1.4015522751121697e-05, 7.421113555463616e-06]

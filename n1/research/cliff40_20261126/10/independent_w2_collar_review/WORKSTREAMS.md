@@ -1,0 +1,27 @@
+# SUSY independent review: workstream log
+
+Snapshot time: 2026-11-26 07:20 UTC+08. These are independent review tracks, not repository ownership claims. A status here is a timestamped snapshot, not a live executor dashboard.
+
+## Ten-minute follow-up
+
+On the Mac, the work-order and receipt logs were joined by slot number. From 02:53 to 07:10 UTC+08: 27 distinct expected work orders, 27 receipts, no duplicates or missing slots. Five marked done, 12 partial, 10 blocked. A receipt records work attempted, not scientific acceptance. Two selected entries:
+
+| Local time | Work order | Receipt | Checkable evidence |
+|---|---|---|---|
+| 07:00 | W2 marked residual | Partial | Exact folded weights and explicit small perturbation bound in this PR; interacting Hit estimate absent |
+| 07:10 | Pure YM replay | Blocked | [PR #113](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/113), pinned head `b865b816d77089bfe0c70fb9673bf3d4bbb92c47`: source integrity result and component progress, no complete build / axiom / comparator receipts |
+
+## Parallel work
+
+Six independent tracks were launched at about 07:19 UTC+08. This is not a claim that six processes continuously ran before this point or that six remain active after their individual checks finish.
+
+| Track | Checkpoint | Review gate |
+|---|---|---|
+| W2 local curvature | Side-9 edge/collar enumeration, pure-gauge and positive-curvature CPU fixtures | Applies on restricted compact adjoint plaquette domain and preserves the original small mark condition |
+| Q transport and marks | Review paths in the pinned W2 block, both orderings and seam conditions | Must preserve Q-sharp, local inverse and residual covariance in the original source labels |
+| Healthy chart | Compare the actual admitted chart to the independently sufficient bound | If no implication is proved, do not apply the collar bound to the full chart |
+| W5 support price | Enumerate complete read footprints and rooted occurrence counts | Separate bare resolvent majorant from original Eq. (17) label and support price |
+| Pure YM replay | Check build, named axioms, controls and comparator evidence separately | External replay remains unverified without source-matched final receipts |
+| Interacting Ward | Check identity and root/physical matching obligations on the same trajectory | Conditional finite-dimensional response is not proof of the interacting result |
+
+The PR's Commits and Files changed tabs show what was actually published. Independent source owners, formal acceptance, and the project ledger remain unchanged.
