@@ -16,6 +16,8 @@ python3 compare_october_objects.py /path/to/release/.lake/build/lib/lean \
   /path/to/source-build/.lake/build/lib/lean ./compare-october-declarations comparison.json
 ```
 
+The submitted Lake targets import 4 and 9,469 project modules, respectively. The overlap consists of `ChallengeSpec`, `PublicWilson` and `PublicTheory`, so their union has $4+9{,}469-3=9{,}470$ modules. For all 9,470 release objects the serialized import names agree with the frozen Lean sources, including the compiler’s implicit import of `Init`. [Source and object import check](check_october_release_closure.py) · [Verified sets](october_release_closure.json)
+
 ### Whole-file comparison
 
 The second check accounts for every byte of each available public `.olean`, including extension payloads and padding. For each unequal pair, the release object contains exactly one serialized string with the release source root followed by that module’s relative `.lean` path. Replacing this string shifts subsequent compact-region objects by the difference in their padded string sizes. The checker adjusts the root pointer and each affected constructor or array pointer. It preserves every scalar field, including integers whose bits equal a pointer. It verifies that the root reaches the path string and every parsed suffix object, then compares the entire predicted file with the rebuild. The receipt records only the hashes of the two source roots. [Whole-file check](compare_october_object_paths.py) · [Receipt](october_source_path_comparison.json) · [Controls](test_compare_october_object_paths.py) · [Pinned Lean object layout](https://github.com/leanprover/lean4/blob/8c9756b28d64dab099da31a4c09229a9e6a2ef35/src/include/lean/lean.h)

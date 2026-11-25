@@ -12,6 +12,8 @@ The [continuum and contact proofs](october_continuum.md) use the same table for 
 
 The [position and parity recovery](october_position_parity.md) matches four published theorem statements. On the selected Wilson family it recovers the order-zero finite-regulator limit, the degree-four determining board and its parity reversal law. The six reconstructed declarations use only the three permitted axioms. [Lean receipt](october_position_parity_replay.json)
 
+The [Gram estimates](sharp_gram_roots.md) recover the three advertised theorems on fitted bases and the lowest field degrees. The proof constructs the Gram measurement on one extracted Wilson table, then bounds the incoming unit coefficient and the outgoing field functionals through degree three. [Dependency and type checks](sharp_gram_roots_replay.json)
+
 The official Comparator accepted the submitted `YangMills.jointExistence` proof against its frozen public challenge. Both root modules were freshly built over the 9,470 authenticated lower objects. The pinned exporter supplied the two proof environments to the Comparator’s default Lean kernel. [Compiler and verifier receipt](submission_comparator_replay.json) · [Verifier output](submission_comparator_replay.txt)
 
 The [independent source build](source_object_comparison.md) also compares recompiled public objects with the authenticated release. For files that differ at the byte level it checks every kernel declaration, including theorem bodies, binder annotations and recursor rules.

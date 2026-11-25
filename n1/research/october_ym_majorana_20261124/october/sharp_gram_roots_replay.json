@@ -1,0 +1,73 @@
+{
+  "upstream_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "lean": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "source_manifest_sha256": "7b4aefb2b7554495342c87ae9123e3e4137d02f0c03a08ed3eefe5988f4d9329",
+  "release_objects_manifest_sha256": "423f27512e6533da940e4e5893034bfd713a7fbeb086dd6b5f09547f23cf7ffc",
+  "note": "sharp_gram_roots.md",
+  "note_sha256": "473ef0dda418a2e7e2265face134f2d07c30a964d52f2735f4fd847837634cee",
+  "pinned_source_links_checked": 13,
+  "modules": {
+    "SharpGramRoots": {
+      "source_sha256": "1f0ee3ea67685441f3f7c7dac08e7e416f3c074690c867a3b5ac99a271c5d04a",
+      "exit": 0,
+      "log_sha256": "e28d33d4d7687868c072ff57bc093b512acd500d3847675bef1ad56c57fe4692",
+      "axioms": {
+        "OctoberRecovery.Sharp.inlet_zero_power": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Sharp.inlet_fixed": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Sharp.inlet": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Sharp.outlet": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Sharp.for_table": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Sharp.habitat": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "c125de418458bc1f7bf01c22e45f00fedef5c6ff5c43a209273735f82097efad",
+      "warnings": 0,
+      "direct_import_objects_sha256": {
+        "YM.SharpGram.InContext": "c5917c3b03841b3a1d8730c420eb2b6cee3c305f12e233fbd6b0156cd35b8226"
+      }
+    },
+    "SharpGramRootsAudit": {
+      "source_sha256": "b8183c9392b59836d6a20ed904cced2ffbfe27dcf6f562b1b64cb9d701746b3d",
+      "exit": 0,
+      "log_sha256": "838ac3ad1c4ddd0e6ed96286c76779c1fae921b6f3a5eff9f4aef949bdbd64be",
+      "axioms": {},
+      "object_sha256": "d4221277ddf04b4c387a96badb6cef3b54ea6b492d327a950908695ae40a2c0c",
+      "warnings": 0,
+      "verified_checks": [
+        "OctoberRecovery.Sharp.habitat matches YM.SharpGram.habitat; bypassed 11 declarations and reached 9 required suppliers",
+        "OctoberRecovery.Sharp.inlet matches YM.SharpGram.inletFirst; bypassed 11 declarations and reached 4 required suppliers",
+        "OctoberRecovery.Sharp.outlet matches YM.SharpGram.outletFirst; bypassed 11 declarations and reached 3 required suppliers",
+        "Positive control found the five original assembly calls"
+      ],
+      "direct_import_objects_sha256": {
+        "SharpGramRoots": "c125de418458bc1f7bf01c22e45f00fedef5c6ff5c43a209273735f82097efad",
+        "YM.SharpGram.Measured": "4806452ffde05d873960af0ff31dfddbfcdefa70ba2ad9c471b5f3032c4b2d9a",
+        "Lean": "1c099f2b3587535ed451498b40390f140751d66760f5831dfe92ecd198968e74"
+      }
+    }
+  },
+  "status": "passed"
+}

@@ -1,0 +1,45 @@
+{
+  "status": "passed",
+  "source_modules": 9477,
+  "release_objects": 9470,
+  "source_and_compiled_module_import_sets_checked": 9470,
+  "target_roots": {
+    "WilsonReference": [
+      "Challenge"
+    ],
+    "WilsonConstruction": [
+      "PublicView",
+      "WilsonBridge",
+      "HierarchyBridge",
+      "TraceBridge",
+      "ContactSpec",
+      "ContactBridge",
+      "Construction",
+      "Solution",
+      "ConcreteSU2"
+    ]
+  },
+  "target_closure_sizes": {
+    "WilsonReference": 4,
+    "WilsonConstruction": 9469
+  },
+  "individual_solution_closure_size": 9467,
+  "individual_concrete_su2_closure_size": 9469,
+  "target_closure_overlap": 3,
+  "combined_closure_size": 9470,
+  "release_objects_outside_combined_closure": [],
+  "closure_modules_outside_release": [],
+  "local_sources_outside_release": [
+    "Verify",
+    "VerifyJoint",
+    "YM",
+    "verification.CompactCheck",
+    "verification.Comparator",
+    "verification.Inventory",
+    "verification.Usage"
+  ],
+  "release_manifest_sha256": "423f27512e6533da940e4e5893034bfd713a7fbeb086dd6b5f09547f23cf7ffc",
+  "source_manifest_sha256": "1ee2d290dfa6786ccd7888a4db7be48cbb55aad72a53e2533b2e1834b2ff1bb8",
+  "lakefile_sha256": "059b094901a965a455f46956a99f2f860aecf99b1d3e86d3eb51b8ed858bfe26",
+  "script_sha256": "d9c4e0563c135452c7839239199e4bc38ab58c32b8ee77d9e7d506a121b2f022"
+}
