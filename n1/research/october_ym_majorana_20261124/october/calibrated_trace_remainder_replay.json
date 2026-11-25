@@ -1,0 +1,17 @@
+{
+  "upstream_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "toolchain": "leanprover/lean4:v4.32.0",
+  "source": "CalibratedTraceRemainder.lean",
+  "stage": "Subtraction by 22 measured exterior words for two actual centered traces on a common Final and separated OPE reader",
+  "source_sha256": "fa8c4cce6e5220dcdad822c12d0d425669f097b5eb437699fd20298a28826105",
+  "local_object_sha256": "c3feedc7ba8bc5c7c28951aaa34b3c5f2515855dd0ea5b54ab161d36b5a58818",
+  "exit": 0,
+  "axioms": {
+    "YM.OctoberReview.calibrated_centered_trace_remainder": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "log_sha256": "fb573f4ad2dd2f2475356afed0a08140ec8e91baf22db32d4d97f00e1bfb455c"
+}
