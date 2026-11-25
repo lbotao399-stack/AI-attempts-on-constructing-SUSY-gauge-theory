@@ -1088,7 +1088,7 @@ Closure evidence:
 
 **Dependencies:** [B01](#b01), [C13](#c13), [A09](#a09)
 
-**Current gap or scope boundary:** Each native theory now has a soft-mass subtraction measured on the interacting local action and at fixed physical frequency. The nonperturbative Wilson mass zero at that resolution is open.
+**Current gap or scope boundary:** The original thermal Wilson log sign cost at critical-size bare masses is now bounded by C times the volume divided by the bare stiffness to the power 35/32. A projected two-cut Ward condition has leading zero minus two thirds divided by the stiffness. The unprojected physical mass condition is still open.
 
 **Next concrete action:** Control the original signed Wilson source coefficients at the expected negative mass and transport the axial renormalization condition to fixed physical separation.
 
@@ -1169,6 +1169,8 @@ Next route action: Control the signed source errors at the expected negative mas
 - [n1/research/october_ym_majorana_20261124/native/axial_mass/full_action_axial_mass_scoring_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d3b1d5904f6fc83cd80e54dcac5319669036044b/n1/research/october_ym_majorana_20261124/native/axial_mass/full_action_axial_mass_scoring_review.md), sections Complete derivation, calibration, independent review or finite Gaussian certificate. (open pull request #53; scope review) — Soft mass of either original native gauge-integrated action and matching with the physical-frequency normalization.
 - [n1/research/october_ym_majorana_20261124/native/axial_mass/local_counterterm_response.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d3b1d5904f6fc83cd80e54dcac5319669036044b/n1/research/october_ym_majorana_20261124/native/axial_mass/local_counterterm_response.md), sections Complete derivation, calibration, independent review or finite Gaussian certificate. (open pull request #53; proof note) — Soft mass of either original native gauge-integrated action and matching with the physical-frequency normalization.
 - [n1/research/october_ym_majorana_20261124/native/axial_mass/verify_axial_transform.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d3b1d5904f6fc83cd80e54dcac5319669036044b/n1/research/october_ym_majorana_20261124/native/axial_mass/verify_axial_transform.py), sections Complete derivation, calibration, independent review or finite Gaussian certificate. (open pull request #53; finite certificate) — Soft mass of either original native gauge-integrated action and matching with the physical-frequency normalization.
+- [n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_sign_cost_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_sign_cost_review.md), sections Full result with the measure, scaling and hypotheses stated in the source. (open pull request #53; scope review) — Wilson critical-size mass and signed partition.
+- [n1/research/october_ym_majorana_20261124/wilson/signed_window/temporal_staple_charge_response.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc/n1/research/october_ym_majorana_20261124/wilson/signed_window/temporal_staple_charge_response.md), sections Full result with the measure, scaling and hypotheses stated in the source. (open pull request #53; proof note) — Two electric cuts with a specified spin projection; the critical physical zero is not identified.
 
 ### B09
 
@@ -2773,7 +2775,7 @@ Closure evidence:
 
 **Dependencies:** [C08](#c08), [C10](#c10)
 
-**Current gap or scope boundary:** Control the first near-zero pairs, all source degrees and composite insertions at the Ward mass on physical logarithmic running with the original signed partition.
+**Current gap or scope boundary:** For native physical probes the full sector rate at charges much larger than the fine volume times squared coupling, the ordered low-coupling source action and separated mass cumulants are explicit in their respective normalizations. For Wilson the intensive sign cost and the first uncovered pair have sharper bounds, while absolute control uniformly at physical resolution on the interacting critical path remains open.
 
 **Next concrete action:** Establish a signed cancellation or an absolute source-weighted bound on the first singular pairs at the interacting physical mass.
 
@@ -2794,6 +2796,8 @@ Next route action: Bound the complete finite-rank probe partition ratio uniforml
 **Wilson–Majorana assessment.** The complete signed hierarchy obeys the previously reviewed prescribed-terminal estimates on their negative mass windows. On the explicit very weak Ward sequence every original fine source tensor is controlled against arbitrary bounded gauge spectators with its original physical denominator. At physical logarithmic running, including negative masses of order the squared coupling, a spectral-count inequality suppresses high multiplicities of small singular pairs. The first pairs and critical signed normalization on that sequence remain open.
 
 Outside this credit: Completion from an identity-background marginal tail, a positive auxiliary law, or a bounded-row mean-source theorem alone.; An interacting critical trajectory or complete continuum hierarchy.
+
+Remaining condition: Control the first near-zero pairs, all source degrees and composite insertions at the Ward mass on physical logarithmic running with the original signed partition.
 
 **Supporting or partial evidence:**
 
@@ -2854,6 +2858,14 @@ Outside this credit: Completion from an identity-background marginal tail, a pos
 - [n1/research/october_ym_majorana_20261124/wilson/signed_window/adjoint_curvature_small_ball_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b37393a9773b26c22c5ee5a0da4b7c3021dfbd19/n1/research/october_ym_majorana_20261124/wilson/signed_window/adjoint_curvature_small_ball_review.md), sections Full note, independent review, or finite certificate. (open pull request #53; scope review) — Original signed normalization of all source comasses on small-curvature configurations and quantitative center-flux bounds; the unrestricted critical infrared sector is open.
 - [n1/research/october_ym_majorana_20261124/wilson/signed_window/all_center_flux_area.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b37393a9773b26c22c5ee5a0da4b7c3021dfbd19/n1/research/october_ym_majorana_20261124/wilson/signed_window/all_center_flux_area.md), sections Full note, independent review, or finite certificate. (open pull request #53; proof note) — Original signed normalization of all source comasses on small-curvature configurations and quantitative center-flux bounds; the unrestricted critical infrared sector is open.
 - [n1/research/october_ym_majorana_20261124/wilson/signed_window/signed_maximum_plaquette_chord.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b37393a9773b26c22c5ee5a0da4b7c3021dfbd19/n1/research/october_ym_majorana_20261124/wilson/signed_window/signed_maximum_plaquette_chord.md), sections Full note, independent review, or finite certificate. (open pull request #53; proof note) — Original signed normalization of all source comasses on small-curvature configurations and quantitative center-flux bounds; the unrestricted critical infrared sector is open.
+- [n1/research/october_ym_majorana_20261124/native/infrared/stacked_flux_physical_rate_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc/n1/research/october_ym_majorana_20261124/native/infrared/stacked_flux_physical_rate_review.md), sections Full result with the measure, scaling and hypotheses stated in the source. (open pull request #53; scope review) — Every individual integer charge in the proved high-charge range with the original conditional vacuum at identity terminal links.
+- [n1/research/october_ym_majorana_20261124/native/infrared/hidden_flux_physical_log_rate.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc/n1/research/october_ym_majorana_20261124/native/infrared/hidden_flux_physical_log_rate.md), sections Full result with the measure, scaling and hypotheses stated in the source. (open pull request #53; proof note) — Uniform upper bound for arbitrary physical rows with the stated rank and cell norm on the identity terminal.
+- [n1/research/october_ym_majorana_20261124/native/infrared/finite_rank_probe_commuting_log.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc/n1/research/october_ym_majorana_20261124/native/infrared/finite_rank_probe_commuting_log.md), sections Full result with the measure, scaling and hypotheses stated in the source. (open pull request #53; proof note) — Exact ordered coefficient of the full periodic native twelve-row source probe at fixed cutoff.
+- [n1/research/october_ym_majorana_20261124/native/infrared/four_row_physical_probe_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc/n1/research/october_ym_majorana_20261124/native/infrared/four_row_physical_probe_review.md), sections Full result with the measure, scaling and hypotheses stated in the source. (open pull request #53; scope review) — Four-row positive probe and reduction to tilted quadratic expectations.
+- [n1/research/october_ym_majorana_20261124/native/infrared/conditioned_twelve_mode_action_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc/n1/research/october_ym_majorana_20261124/native/infrared/conditioned_twelve_mode_action_review.md), sections Full result with the measure, scaling and hypotheses stated in the source. (open pull request #53; scope review) — Fixed-depth, fixed-cutoff ordered limit of the full shifted source action.
+- [n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_sign_cost.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_sign_cost.md), sections Full result with the measure, scaling and hypotheses stated in the source. (open pull request #53; proof note) — Signed/absolute partition ratio, first uncovered pair and polynomial-threshold count on critical-size negative masses.
+- [n1/research/october_ym_majorana_20261124/wilson/signed_window/arbitrary_sea_rough_low_modes_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc/n1/research/october_ym_majorana_20261124/wilson/signed_window/arbitrary_sea_rough_low_modes_review.md), sections Full result with the measure, scaling and hypotheses stated in the source. (open pull request #53; scope review) — Spatial support of the entire low-singular projection under subextensive source degrees.
+- [n1/research/october_ym_majorana_20261124/native/infrared/physical_resolvent_source_comparison.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/42afabe69956051252f996b6405db4fee993f2db/n1/research/october_ym_majorana_20261124/native/infrared/physical_resolvent_source_comparison.md), sections Full result with the measure, scaling and hypotheses stated in the source. (open pull request #53; proof note) — Physical-quasilocal factorization with unchanged kernel-saturating rows; both routes.
 
 ### C15
 
@@ -2873,7 +2885,7 @@ Outside this credit: Completion from an identity-background marginal tail, a pos
 
 **Dependencies:** [C11](#c11), [C12](#c12), [C13](#c13), [C14](#c14)
 
-**Current gap or scope boundary:** Prove critical source control and show that the actual integrated output satisfies every subsequent input condition with explicit scale-dependent parameters and supported interactions.
+**Current gap or scope boundary:** Two full native integrations at factor nine satisfy a joint compact-complement estimate. Ordered fixed-depth native source limits and the Wilson physical-grid/history comparison give additional control of the real terminal fibers. The complete critical output-to-input estimates remain open.
 
 **Next concrete action:** Control the full fluctuation about the compact variational reference and the source weights along the physical tuning.
 
@@ -2893,6 +2905,8 @@ Next route action: Assemble one complete quantitative blocking inequality and ve
 
 **Wilson–Majorana assessment.** The one-edge and momentum tests rule out joint next-input membership with the specified old compact reference and its running stiffness. The complete compact history gives a replacement variational scalar. At a flat thermal resonance the actual normalized eight-gluino coefficient diverges in the ordinary retained-field norm. A partial Berezin transform gives the regular eight-mode polynomial at fixed volume and depth.
 
+Remaining condition: Prove critical source control and show that the actual integrated output satisfies every subsequent input condition with explicit scale-dependent parameters and supported interactions.
+
 **Supporting or partial evidence:**
 
 - [n1/physical_gluino_block.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/physical_gluino_block.md), sections 5 (assessed main; proof note)
@@ -2909,6 +2923,9 @@ Next route action: Assemble one complete quantitative blocking inequality and ve
 - [n1/research/october_ym_majorana_20261124/wilson/signed_window/october_all_depth_sea_pressure_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ba08ff05fd519b78b45319ae4a7d9c67e94ea4bb/n1/research/october_ym_majorana_20261124/wilson/signed_window/october_all_depth_sea_pressure_review.md), sections Entire note at the stated scope. (open pull request #53; scope review) — Independent review of the event probabilities and the typical-history scope.
 - [n1/research/october_ym_majorana_20261124/october/compact_stiffness_comparison.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/32c7c4841c4a1938cf12d1baddafeb86390ad6e9/n1/research/october_ym_majorana_20261124/october/compact_stiffness_comparison.md), sections Entire note at the stated domain. (open pull request #53; proof note) — All-field positive-mass stiffness bounds and the heavy-sea total-variation limit on selected Wilson histories.
 - [n1/research/october_ym_majorana_20261124/october/compact_stiffness_comparison_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/32c7c4841c4a1938cf12d1baddafeb86390ad6e9/n1/research/october_ym_majorana_20261124/october/compact_stiffness_comparison_review.md), sections Entire note at the stated domain. (open pull request #53; scope review) — All-field positive-mass stiffness bounds and the heavy-sea total-variation limit on selected Wilson histories.
+- [n1/research/october_ym_majorana_20261124/native/second_step/whole_second_native_step.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/42afabe69956051252f996b6405db4fee993f2db/n1/research/october_ym_majorana_20261124/native/second_step/whole_second_native_step.md), sections Full result with the measure, scaling and hypotheses stated in the source. (open pull request #53; proof note) — Actual first interacting output enters the second compact integral, with full source normalization at fixed scale factor nine.
+- [n1/research/october_ym_majorana_20261124/native/second_step/whole_second_native_step_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/42afabe69956051252f996b6405db4fee993f2db/n1/research/october_ym_majorana_20261124/native/second_step/whole_second_native_step_independent_review.md), sections Full result with the measure, scaling and hypotheses stated in the source. (open pull request #53; scope review) — Independent scope review of the two original native integrations.
+- [n1/research/october_ym_majorana_20261124/wilson/signed_window/physical_thin_grid_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc/n1/research/october_ym_majorana_20261124/wilson/signed_window/physical_thin_grid_review.md), sections Full result with the measure, scaling and hypotheses stated in the source. (open pull request #53; scope review) — Mixed original and terminal rows at prescribed compact fields on the stated signed window.
 
 ### C16
 
@@ -2928,7 +2945,7 @@ Next route action: Assemble one complete quantitative blocking inequality and ve
 
 **Dependencies:** [C09](#c09), [C13](#c13), [C15](#c15)
 
-**Current gap or scope boundary:** The coefficient six supplies a perturbative guide. It does not establish the interacting renormalization trajectory.
+**Current gap or scope boundary:** Fixing a nontrivial bare thin Wilson rectangle forces stiffness above logarithmic running on the proved pure and zero-bare-mass branches. On the selected October gauge family a heavy adjoint shifts the bare stiffness by a calculated amount and leaves the normalized history unchanged at the stated crossover. The desired massless physical renormalization condition and its recursion are open.
 
 **Next concrete action:** Solve the coupled relevant and marginal parameter recursion with fixed physical renormalization conditions, explicit remainder bounds, and a nontrivial interacting scale.
 
@@ -2936,9 +2953,24 @@ Next route action: Assemble one complete quantitative blocking inequality and ve
 
 **Scope restriction:** Existence/control of the running mass recursion is here; proving that its selected trajectory realizes the required chiral critical surface belongs to the separate mass/chirality gate.
 
+**Native original assessment.** The coefficient six supplies a perturbative guide. It does not establish the interacting renormalization trajectory.
+
+Remaining condition: The coefficient six supplies a perturbative guide. It does not establish the interacting renormalization trajectory.
+
+**Native four-corner assessment.** The coefficient six supplies a perturbative guide. It does not establish the interacting renormalization trajectory.
+
+Remaining condition: The coefficient six supplies a perturbative guide. It does not establish the interacting renormalization trajectory.
+
+**Wilson–Majorana assessment.** The coefficient six supplies a perturbative guide. It does not establish the interacting renormalization trajectory.
+
+Remaining condition: The coefficient six supplies a perturbative guide. It does not establish the interacting renormalization trajectory.
+
 **Supporting or partial evidence:**
 
 - [n1/joint_one_loop.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/joint_one_loop.md), sections 2 (assessed main; proof note)
+- [n1/research/october_ym_majorana_20261124/wilson/signed_window/loop_stiffness_condition_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc/n1/research/october_ym_majorana_20261124/wilson/signed_window/loop_stiffness_condition_review.md), sections Full result with the measure, scaling and hypotheses stated in the source. (open pull request #53; scope review) — Lower and upper restrictions on a finite bare thin-loop normalization.
+- [n1/research/october_ym_majorana_20261124/october/heavy_stiffness_match.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/42afabe69956051252f996b6405db4fee993f2db/n1/research/october_ym_majorana_20261124/october/heavy_stiffness_match.md), sections Full result with the measure, scaling and hypotheses stated in the source. (open pull request #53; proof note) — Original finite measures under a matched heavy-mass stiffness shift.
+- [n1/research/october_ym_majorana_20261124/october/heavy_stiffness_match_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/42afabe69956051252f996b6405db4fee993f2db/n1/research/october_ym_majorana_20261124/october/heavy_stiffness_match_review.md), sections Full result with the measure, scaling and hypotheses stated in the source. (open pull request #53; scope review) — Independent scope review of the settling heavy partition and full-history comparison.
 
 ### C17
 
@@ -3033,11 +3065,15 @@ Construct a common nontrivial source hierarchy on all Euclidean space and its ph
 
 **Dependencies:** [B09](#b09), [C14](#c14), [C17](#c17), [C18](#c18)
 
-**Current gap or scope boundary:** A specified original-native separated bare mass correlation has a positive cutoff-independent lower bound, and the physical curvature rows have a controlled reduction. These do not prove convergence of the complete physical two-point family or determine the retained low-energy expectation. Wilson fixed-spacing operator bounds still do not remove the spacing cutoff.
+**Current gap or scope boundary:** At fixed physical period the October source cylinders jointly factor from bare thin transports on the selected gauge family. In the signed Wilson mass window there is also a shrinking-grid Gaussian limit for the six bare trace fields. In the full native measures one has fixed-cutoff ordered six-bilinear asymptotics and physical logarithmic class-angle estimates. Convergence of the declared renormalized two-point family at the common massless trajectory is still open.
 
 **Next concrete action:** Close the complement of the current gap-opening/resampling event in the full positive inverse/source criterion, then establish a two-cutoff Cauchy estimate.
 
 **Difficulty:** major nonperturbative theorem.
+
+**Native original assessment.** A specified original-native separated bare mass correlation has a positive cutoff-independent lower bound, and the physical curvature rows have a controlled reduction. These do not prove convergence of the complete physical two-point family or determine the retained low-energy expectation. Wilson fixed-spacing operator bounds still do not remove the spacing cutoff.
+
+Remaining condition: A specified original-native separated bare mass correlation has a positive cutoff-independent lower bound, and the physical curvature rows have a controlled reduction. These do not prove convergence of the complete physical two-point family or determine the retained low-energy expectation. Wilson fixed-spacing operator bounds still do not remove the spacing cutoff.
 
 **Native four-corner assessment.** The native finite-resolution tail and resolvent reduction leave the all-field low-energy expectation unresolved; Wilson fixed-spacing operator bounds do not remove the spacing cutoff.
 
@@ -3078,6 +3114,10 @@ Remaining condition: The native finite-resolution tail and resolvent reduction l
 - [n1/research/stage35_followup_20261124/upstream_scope.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/upstream_scope.md) (open pull request #8; scope review) — Separate assessment of the incorporated native files; native scores unchanged.
 - [n1/research/october_ym_majorana_20261124/wilson/signed_window/physical_time_singlet_factorization.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/32c7c4841c4a1938cf12d1baddafeb86390ad6e9/n1/research/october_ym_majorana_20261124/wilson/signed_window/physical_time_singlet_factorization.md), sections Entire note at the stated domain. (open pull request #53; proof note) — Unscaled physical singlet correlations across fixed physical time under the signed Wilson integral at any vanishing real bare mass.
 - [n1/research/october_ym_majorana_20261124/wilson/signed_window/physical_time_singlet_factorization_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/32c7c4841c4a1938cf12d1baddafeb86390ad6e9/n1/research/october_ym_majorana_20261124/wilson/signed_window/physical_time_singlet_factorization_review.md), sections Entire note at the stated domain. (open pull request #53; scope review) — Unscaled physical singlet correlations across fixed physical time under the signed Wilson integral at any vanishing real bare mass.
+- [n1/research/october_ym_majorana_20261124/wilson/signed_window/october_grid_registered_fields.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc/n1/research/october_ym_majorana_20261124/wilson/signed_window/october_grid_registered_fields.md), sections Full result with the measure, scaling and hypotheses stated in the source. (open pull request #53; proof note) — All registered pure October smears, actual signed source factorization in its interval, and explicit decoupling exercise.
+- [n1/research/october_ym_majorana_20261124/october/RegisteredCylinder.lean](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc/n1/research/october_ym_majorana_20261124/october/RegisteredCylinder.lean), sections Full result with the measure, scaling and hypotheses stated in the source. (open pull request #53; formal certificate) — Lean-checked source size on every field and physical period, with the actual October calibration.
+- [n1/research/october_ym_majorana_20261124/wilson/signed_window/mesoscopic_grid_white_noise_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc/n1/research/october_ym_majorana_20261124/wilson/signed_window/mesoscopic_grid_white_noise_review.md), sections Full result with the measure, scaling and hypotheses stated in the source. (open pull request #53; scope review) — Six bare grid trace fields as random distributions and the mixed source comparison.
+- [n1/research/october_ym_majorana_20261124/native/extraction/macroscopic_loop_log_running_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc/n1/research/october_ym_majorana_20261124/native/extraction/macroscopic_loop_log_running_independent_review.md), sections Full result with the measure, scaling and hypotheses stated in the source. (open pull request #53; scope review) — Actual periodic native massless class angles on logarithmic refinement.
 
 ### D02
 
@@ -3184,11 +3224,15 @@ Remaining condition: The native finite-resolution tail and resolvent reduction l
 
 **Dependencies:** [D04](#d04), [C16](#c16)
 
-**Current gap or scope boundary:** The original-native separated opposite-chirality bare composite correlation is bounded below, but no common continuum limit or interaction-sensitive departure from the complete Gaussian prediction is proved. A nonzero connected composite correlation alone does not close this milestone; the intended interacting limiting witness remains unresolved.
+**Current gap or scope boundary:** The Gaussian distribution of smeared bare grid traces coexists with the pure October non-Wick witness. The exact connected cube of six bare faces and the ordered native mass cumulants do not provide a renormalized non-Wick witness for the massless gauge–gluino theory.
 
 **Next concrete action:** Choose a separated renormalized interaction witness, calculate its full Gaussian/Wick prediction from independently fixed two-point data and composite subtraction rules, and prove that the actual continuum value differs by a definite nonzero amount; alternatively justify and evaluate a physical interaction observable that vanishes in every relevant Gaussian theory.
 
 **Difficulty:** major nonperturbative theorem.
+
+**Native original assessment.** The original-native separated opposite-chirality bare composite correlation is bounded below, but no common continuum limit or interaction-sensitive departure from the complete Gaussian prediction is proved. A nonzero connected composite correlation alone does not close this milestone; the intended interacting limiting witness remains unresolved.
+
+Remaining condition: The original-native separated opposite-chirality bare composite correlation is bounded below, but no common continuum limit or interaction-sensitive departure from the complete Gaussian prediction is proved. A nonzero connected composite correlation alone does not close this milestone; the intended interacting limiting witness remains unresolved.
 
 **Native four-corner assessment.** The interacting logarithmic trajectory lacks the required nonzero separated limiting witness; the chiral-pair ratio and source-profile concentration remain dynamical.
 
@@ -3222,6 +3266,9 @@ Remaining condition: The interacting logarithmic trajectory lacks the required n
 - [n1/supercurrent_local_spectrum.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a3eea9cfaed4185718b40d410fa59f5ce72e2090/n1/supercurrent_local_spectrum.md) (assessed main; proof note) — New original-native evidence at the fixed main pin; no automatic Wilson transfer or closure of a continuum/current gate.
 - [n1/joint_one_loop.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a3eea9cfaed4185718b40d410fa59f5ce72e2090/n1/joint_one_loop.md) (assessed main; proof note) — New original-native evidence at the fixed main pin; no automatic Wilson transfer or closure of a continuum/current gate.
 - [n1/research/stage35_followup_20261124/upstream_scope.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/upstream_scope.md) (open pull request #8; scope review) — Separate assessment of the incorporated native files; native scores unchanged.
+- [n1/research/october_ym_majorana_20261124/wilson/signed_window/mesoscopic_grid_white_noise.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc/n1/research/october_ym_majorana_20261124/wilson/signed_window/mesoscopic_grid_white_noise.md), sections Full result with the measure, scaling and hypotheses stated in the source. (open pull request #53; proof note) — Exact finite cube cumulant and Gaussian smeared limit; short physical separation on the shrinking grid.
+- [n1/research/october_ym_majorana_20261124/wilson/signed_window/grid_spin_networks.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc/n1/research/october_ym_majorana_20261124/wilson/signed_window/grid_spin_networks.md), sections Full result with the measure, scaling and hypotheses stated in the source. (open pull request #53; proof note) — Bare invariant tensor contractions, double winding and commutator expectations.
+- [n1/research/october_ym_majorana_20261124/native/infrared/separated_six_mass_cumulant_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc/n1/research/october_ym_majorana_20261124/native/infrared/separated_six_mass_cumulant_review.md), sections Full result with the measure, scaling and hypotheses stated in the source. (open pull request #53; scope review) — Entire ordered separated chiral mass cumulant series at each fixed native cutoff.
 
 ### D06
 
@@ -3969,13 +4016,17 @@ Closure evidence:
 
 **Additional hypotheses to track:** Source-inclusive infrared and joint-integration bounds from gate C.
 
-**Current gap or scope boundary:** E06 now supplies the complete native regulated defect. The latest original-native estimate handles the actual growing curvature rows in a controlled reduction, but its retained signed expectation remains undetermined. The full normalized defect, collar and reconstruction contributions still lack physical-limit control. Fixed-lattice weak-coupling cancellation supplies no cutoff-uniform rate.
+**Current gap or scope boundary:** Positive full-source comass under arbitrary vanishing Wilson masses has quantitative curvature tails and a corresponding intensive bound on low-mode mass at rough sites. The signed current defect with all physically normalized terms and the first low modes remains open.
 
 **Next concrete action:** Attack the weighted eigenfunction mass in rough boxes and the signed low-energy matrix element in the exact gauge-force decomposition, using the actual gauge measure.
 
 **Difficulty:** central unresolved nonperturbative theorem.
 
 **Scope restriction:** The existing collar factor is small relative to an uncontrolled spectral majorant. Smooth/static background agreement does not control the dynamical integral.
+
+**Native original assessment.** E06 now supplies the complete native regulated defect. The latest original-native estimate handles the actual growing curvature rows in a controlled reduction, but its retained signed expectation remains undetermined. The full normalized defect, collar and reconstruction contributions still lack physical-limit control. Fixed-lattice weak-coupling cancellation supplies no cutoff-uniform rate.
+
+Remaining condition: E06 now supplies the complete native regulated defect. The latest original-native estimate handles the actual growing curvature rows in a controlled reduction, but its retained signed expectation remains undetermined. The full normalized defect, collar and reconstruction contributions still lack physical-limit control. Fixed-lattice weak-coupling cancellation supplies no cutoff-uniform rate.
 
 **Native four-corner assessment.** The existing collar factor is small relative to an uncontrolled spectral majorant. Smooth/static background agreement does not control the dynamical integral.
 
@@ -4009,6 +4060,8 @@ Remaining condition: The existing collar factor is small relative to an uncontro
 - [n1/supercurrent_local_spectrum.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a3eea9cfaed4185718b40d410fa59f5ce72e2090/n1/supercurrent_local_spectrum.md) (assessed main; proof note) — New original-native evidence at the fixed main pin; no automatic Wilson transfer or closure of a continuum/current gate.
 - [n1/joint_one_loop.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a3eea9cfaed4185718b40d410fa59f5ce72e2090/n1/joint_one_loop.md) (assessed main; proof note) — New original-native evidence at the fixed main pin; no automatic Wilson transfer or closure of a continuum/current gate.
 - [n1/research/stage35_followup_20261124/upstream_scope.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/upstream_scope.md) (open pull request #8; scope review) — Separate assessment of the incorporated native files; native scores unchanged.
+- [n1/research/october_ym_majorana_20261124/wilson/signed_window/rough_curvature_low_modes.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc/n1/research/october_ym_majorana_20261124/wilson/signed_window/rough_curvature_low_modes.md), sections Full result with the measure, scaling and hypotheses stated in the source. (open pull request #53; proof note) — Arbitrary sets and low-mode projection on the controlled sign interval.
+- [n1/research/october_ym_majorana_20261124/wilson/signed_window/arbitrary_sea_rough_low_modes.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc/n1/research/october_ym_majorana_20261124/wilson/signed_window/arbitrary_sea_rough_low_modes.md), sections Full result with the measure, scaling and hypotheses stated in the source. (open pull request #53; proof note) — Actual signed-normalized large-curvature tails and intensive low-mode localization bounds at any vanishing sea mass.
 
 ### E08
 

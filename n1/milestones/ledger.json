@@ -269,6 +269,17 @@
         "native_corners": 1,
         "wilson_majorana": 0
       }
+    },
+    {
+      "commit": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc",
+      "previous_assessment": "24eb100c26f2ac5b9c06ae5bd0cb43da7c121582",
+      "previous_assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b",
+      "summary": "New partial evidence pins the signed Wilson critical-size mass cost, all individual native high-charge sectors, two native integrations and the original October field hierarchy with bare physical grids. The existing native routes remain 34/100 each and the strongest coherent Wilson route remains 40/100.",
+      "route_point_deltas": {
+        "native_original": 0,
+        "native_corners": 0,
+        "wilson_majorana": 0
+      }
     }
   ],
   "evidence_branches": [
@@ -389,6 +400,18 @@
     {
       "pull_request": 53,
       "commit": "d3b1d5904f6fc83cd80e54dcac5319669036044b",
+      "state_at_assessment": "open",
+      "branch": "work/27-october-ym-majorana"
+    },
+    {
+      "pull_request": 53,
+      "commit": "42afabe69956051252f996b6405db4fee993f2db",
+      "state_at_assessment": "open",
+      "branch": "work/27-october-ym-majorana"
+    },
+    {
+      "pull_request": 53,
+      "commit": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc",
       "state_at_assessment": "open",
       "branch": "work/27-october-ym-majorana"
     }
@@ -6532,6 +6555,256 @@
       "pull_request": 53,
       "kind": "finite_certificate",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d3b1d5904f6fc83cd80e54dcac5319669036044b/n1/research/october_ym_majorana_20261124/native/axial_mass/verify_axial_transform.py"
+    },
+    {
+      "id": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_sign_cost_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_sign_cost_review.md",
+      "commit": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc",
+      "blob_sha": "a8e838c021422abc6cf87284124b470f62479f79",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_sign_cost_review.md"
+    },
+    {
+      "id": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc:n1/research/october_ym_majorana_20261124/wilson/signed_window/temporal_staple_charge_response.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/temporal_staple_charge_response.md",
+      "commit": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc",
+      "blob_sha": "b2ec04e7e345c83ae0c14d449be20c8ac62d68fe",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc/n1/research/october_ym_majorana_20261124/wilson/signed_window/temporal_staple_charge_response.md"
+    },
+    {
+      "id": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc:n1/research/october_ym_majorana_20261124/native/infrared/stacked_flux_physical_rate_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/stacked_flux_physical_rate_review.md",
+      "commit": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc",
+      "blob_sha": "debd56b5ab57f2ebc22333c82ad730af05387f9e",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc/n1/research/october_ym_majorana_20261124/native/infrared/stacked_flux_physical_rate_review.md"
+    },
+    {
+      "id": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc:n1/research/october_ym_majorana_20261124/native/infrared/hidden_flux_physical_log_rate.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/hidden_flux_physical_log_rate.md",
+      "commit": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc",
+      "blob_sha": "fe0c2b4430dd1f450ca64c591c1c97d209628243",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc/n1/research/october_ym_majorana_20261124/native/infrared/hidden_flux_physical_log_rate.md"
+    },
+    {
+      "id": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc:n1/research/october_ym_majorana_20261124/native/infrared/finite_rank_probe_commuting_log.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/finite_rank_probe_commuting_log.md",
+      "commit": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc",
+      "blob_sha": "980fa7d035254e46f63632f9ecfdf48272706c6d",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc/n1/research/october_ym_majorana_20261124/native/infrared/finite_rank_probe_commuting_log.md"
+    },
+    {
+      "id": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc:n1/research/october_ym_majorana_20261124/native/infrared/four_row_physical_probe_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/four_row_physical_probe_review.md",
+      "commit": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc",
+      "blob_sha": "5e6f9f98eefb50b02cd4bbe40a48e5fe3a11c07a",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc/n1/research/october_ym_majorana_20261124/native/infrared/four_row_physical_probe_review.md"
+    },
+    {
+      "id": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc:n1/research/october_ym_majorana_20261124/native/infrared/conditioned_twelve_mode_action_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/conditioned_twelve_mode_action_review.md",
+      "commit": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc",
+      "blob_sha": "e577b19d6e5790914c0dd767936ce677a88534f5",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc/n1/research/october_ym_majorana_20261124/native/infrared/conditioned_twelve_mode_action_review.md"
+    },
+    {
+      "id": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_sign_cost.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_sign_cost.md",
+      "commit": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc",
+      "blob_sha": "cdfca0b3d0c3ae5d148a2ec475ba44eb0359e6c0",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_sign_cost.md"
+    },
+    {
+      "id": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc:n1/research/october_ym_majorana_20261124/wilson/signed_window/arbitrary_sea_rough_low_modes_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/arbitrary_sea_rough_low_modes_review.md",
+      "commit": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc",
+      "blob_sha": "67ca1ede887cdb3e06501be1728363daacc912f9",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc/n1/research/october_ym_majorana_20261124/wilson/signed_window/arbitrary_sea_rough_low_modes_review.md"
+    },
+    {
+      "id": "42afabe69956051252f996b6405db4fee993f2db:n1/research/october_ym_majorana_20261124/native/infrared/physical_resolvent_source_comparison.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/physical_resolvent_source_comparison.md",
+      "commit": "42afabe69956051252f996b6405db4fee993f2db",
+      "blob_sha": "567243ee8d8dbb13dfcf5a7efa7aaeef0aace724",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/42afabe69956051252f996b6405db4fee993f2db/n1/research/october_ym_majorana_20261124/native/infrared/physical_resolvent_source_comparison.md"
+    },
+    {
+      "id": "42afabe69956051252f996b6405db4fee993f2db:n1/research/october_ym_majorana_20261124/native/second_step/whole_second_native_step.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/second_step/whole_second_native_step.md",
+      "commit": "42afabe69956051252f996b6405db4fee993f2db",
+      "blob_sha": "09a0307924305c240dc97beaaa8f1a3b12544ed0",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/42afabe69956051252f996b6405db4fee993f2db/n1/research/october_ym_majorana_20261124/native/second_step/whole_second_native_step.md"
+    },
+    {
+      "id": "42afabe69956051252f996b6405db4fee993f2db:n1/research/october_ym_majorana_20261124/native/second_step/whole_second_native_step_independent_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/second_step/whole_second_native_step_independent_review.md",
+      "commit": "42afabe69956051252f996b6405db4fee993f2db",
+      "blob_sha": "76684679cb158f151e72cc381579bd960f5c3bee",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/42afabe69956051252f996b6405db4fee993f2db/n1/research/october_ym_majorana_20261124/native/second_step/whole_second_native_step_independent_review.md"
+    },
+    {
+      "id": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc:n1/research/october_ym_majorana_20261124/wilson/signed_window/physical_thin_grid_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/physical_thin_grid_review.md",
+      "commit": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc",
+      "blob_sha": "34815eadb59cc5e1bc8d3889203f1258bb0001cf",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc/n1/research/october_ym_majorana_20261124/wilson/signed_window/physical_thin_grid_review.md"
+    },
+    {
+      "id": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc:n1/research/october_ym_majorana_20261124/wilson/signed_window/loop_stiffness_condition_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/loop_stiffness_condition_review.md",
+      "commit": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc",
+      "blob_sha": "ac3c7b0c180ffbd85210d95cb92203c496b99abd",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc/n1/research/october_ym_majorana_20261124/wilson/signed_window/loop_stiffness_condition_review.md"
+    },
+    {
+      "id": "42afabe69956051252f996b6405db4fee993f2db:n1/research/october_ym_majorana_20261124/october/heavy_stiffness_match.md",
+      "path": "n1/research/october_ym_majorana_20261124/october/heavy_stiffness_match.md",
+      "commit": "42afabe69956051252f996b6405db4fee993f2db",
+      "blob_sha": "eef23ee0d5836475c4c22981e9af5c847e221456",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/42afabe69956051252f996b6405db4fee993f2db/n1/research/october_ym_majorana_20261124/october/heavy_stiffness_match.md"
+    },
+    {
+      "id": "42afabe69956051252f996b6405db4fee993f2db:n1/research/october_ym_majorana_20261124/october/heavy_stiffness_match_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/october/heavy_stiffness_match_review.md",
+      "commit": "42afabe69956051252f996b6405db4fee993f2db",
+      "blob_sha": "93a614ae8dd3ecc18451270addc3a5515ef1f4e6",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/42afabe69956051252f996b6405db4fee993f2db/n1/research/october_ym_majorana_20261124/october/heavy_stiffness_match_review.md"
+    },
+    {
+      "id": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc:n1/research/october_ym_majorana_20261124/wilson/signed_window/october_grid_registered_fields.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/october_grid_registered_fields.md",
+      "commit": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc",
+      "blob_sha": "3bdefc8438ad2e30d7a9c623f0dec49c09f49bcd",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc/n1/research/october_ym_majorana_20261124/wilson/signed_window/october_grid_registered_fields.md"
+    },
+    {
+      "id": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc:n1/research/october_ym_majorana_20261124/october/RegisteredCylinder.lean",
+      "path": "n1/research/october_ym_majorana_20261124/october/RegisteredCylinder.lean",
+      "commit": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc",
+      "blob_sha": "8f4cff1e5139c89f29a810e42e068ea5f3896d8d",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "formal_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc/n1/research/october_ym_majorana_20261124/october/RegisteredCylinder.lean"
+    },
+    {
+      "id": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc:n1/research/october_ym_majorana_20261124/wilson/signed_window/mesoscopic_grid_white_noise_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/mesoscopic_grid_white_noise_review.md",
+      "commit": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc",
+      "blob_sha": "fd22caafa4ca397ce584ab859a1b7dca0555a3ef",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc/n1/research/october_ym_majorana_20261124/wilson/signed_window/mesoscopic_grid_white_noise_review.md"
+    },
+    {
+      "id": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc:n1/research/october_ym_majorana_20261124/native/extraction/macroscopic_loop_log_running_independent_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/extraction/macroscopic_loop_log_running_independent_review.md",
+      "commit": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc",
+      "blob_sha": "75d80cf8fcfd4e3df88e4d39757de9f2ccf356d9",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc/n1/research/october_ym_majorana_20261124/native/extraction/macroscopic_loop_log_running_independent_review.md"
+    },
+    {
+      "id": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc:n1/research/october_ym_majorana_20261124/wilson/signed_window/mesoscopic_grid_white_noise.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/mesoscopic_grid_white_noise.md",
+      "commit": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc",
+      "blob_sha": "7837ddaa9289228cee69e71946d97126c8aaab5a",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc/n1/research/october_ym_majorana_20261124/wilson/signed_window/mesoscopic_grid_white_noise.md"
+    },
+    {
+      "id": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc:n1/research/october_ym_majorana_20261124/wilson/signed_window/grid_spin_networks.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/grid_spin_networks.md",
+      "commit": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc",
+      "blob_sha": "36bcfb284efb22bc14ba6b2ee812ae081bf61e46",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc/n1/research/october_ym_majorana_20261124/wilson/signed_window/grid_spin_networks.md"
+    },
+    {
+      "id": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc:n1/research/october_ym_majorana_20261124/native/infrared/separated_six_mass_cumulant_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/separated_six_mass_cumulant_review.md",
+      "commit": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc",
+      "blob_sha": "be3cce585467b9a4c8c87cb630d11bd94fffac00",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc/n1/research/october_ym_majorana_20261124/native/infrared/separated_six_mass_cumulant_review.md"
+    },
+    {
+      "id": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc:n1/research/october_ym_majorana_20261124/wilson/signed_window/rough_curvature_low_modes.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/rough_curvature_low_modes.md",
+      "commit": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc",
+      "blob_sha": "2d079d0108af3750b0687f2fd81e4807445955ee",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc/n1/research/october_ym_majorana_20261124/wilson/signed_window/rough_curvature_low_modes.md"
+    },
+    {
+      "id": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc:n1/research/october_ym_majorana_20261124/wilson/signed_window/arbitrary_sea_rough_low_modes.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/arbitrary_sea_rough_low_modes.md",
+      "commit": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc",
+      "blob_sha": "0b1cd9d57f8611b793fa687bd4f88372bad08a60",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc/n1/research/october_ym_majorana_20261124/wilson/signed_window/arbitrary_sea_rough_low_modes.md"
     }
   ],
   "milestones": [
@@ -8648,6 +8921,16 @@
           "source": "d3b1d5904f6fc83cd80e54dcac5319669036044b:n1/research/october_ym_majorana_20261124/native/axial_mass/verify_axial_transform.py",
           "sections": "Complete derivation, calibration, independent review or finite Gaussian certificate.",
           "scope": "Soft mass of either original native gauge-integrated action and matching with the physical-frequency normalization."
+        },
+        {
+          "source": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_sign_cost_review.md",
+          "sections": "Full result with the measure, scaling and hypotheses stated in the source.",
+          "scope": "Wilson critical-size mass and signed partition."
+        },
+        {
+          "source": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc:n1/research/october_ym_majorana_20261124/wilson/signed_window/temporal_staple_charge_response.md",
+          "sections": "Full result with the measure, scaling and hypotheses stated in the source.",
+          "scope": "Two electric cuts with a specified spin projection; the critical physical zero is not identified."
         }
       ],
       "dependencies": [
@@ -8656,7 +8939,7 @@
         "A09"
       ],
       "input_notes": [],
-      "current_gap": "Each native theory now has a soft-mass subtraction measured on the interacting local action and at fixed physical frequency. The nonperturbative Wilson mass zero at that resolution is open.",
+      "current_gap": "The original thermal Wilson log sign cost at critical-size bare masses is now bounded by C times the volume divided by the bare stiffness to the power 35/32. A projected two-cut Ward condition has leading zero minus two thirds divided by the stiffness. The unprojected physical mass condition is still open.",
       "next_action": "Control the original signed Wilson source coefficients at the expected negative mass and transport the axial renormalization condition to fixed physical separation.",
       "scope_note": "",
       "difficulty": "major nonperturbative theorem"
@@ -13072,6 +13355,46 @@
           "source": "b37393a9773b26c22c5ee5a0da4b7c3021dfbd19:n1/research/october_ym_majorana_20261124/wilson/signed_window/signed_maximum_plaquette_chord.md",
           "sections": "Full note, independent review, or finite certificate.",
           "scope": "Original signed normalization of all source comasses on small-curvature configurations and quantitative center-flux bounds; the unrestricted critical infrared sector is open."
+        },
+        {
+          "source": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc:n1/research/october_ym_majorana_20261124/native/infrared/stacked_flux_physical_rate_review.md",
+          "sections": "Full result with the measure, scaling and hypotheses stated in the source.",
+          "scope": "Every individual integer charge in the proved high-charge range with the original conditional vacuum at identity terminal links."
+        },
+        {
+          "source": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc:n1/research/october_ym_majorana_20261124/native/infrared/hidden_flux_physical_log_rate.md",
+          "sections": "Full result with the measure, scaling and hypotheses stated in the source.",
+          "scope": "Uniform upper bound for arbitrary physical rows with the stated rank and cell norm on the identity terminal."
+        },
+        {
+          "source": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc:n1/research/october_ym_majorana_20261124/native/infrared/finite_rank_probe_commuting_log.md",
+          "sections": "Full result with the measure, scaling and hypotheses stated in the source.",
+          "scope": "Exact ordered coefficient of the full periodic native twelve-row source probe at fixed cutoff."
+        },
+        {
+          "source": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc:n1/research/october_ym_majorana_20261124/native/infrared/four_row_physical_probe_review.md",
+          "sections": "Full result with the measure, scaling and hypotheses stated in the source.",
+          "scope": "Four-row positive probe and reduction to tilted quadratic expectations."
+        },
+        {
+          "source": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc:n1/research/october_ym_majorana_20261124/native/infrared/conditioned_twelve_mode_action_review.md",
+          "sections": "Full result with the measure, scaling and hypotheses stated in the source.",
+          "scope": "Fixed-depth, fixed-cutoff ordered limit of the full shifted source action."
+        },
+        {
+          "source": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_sign_cost.md",
+          "sections": "Full result with the measure, scaling and hypotheses stated in the source.",
+          "scope": "Signed/absolute partition ratio, first uncovered pair and polynomial-threshold count on critical-size negative masses."
+        },
+        {
+          "source": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc:n1/research/october_ym_majorana_20261124/wilson/signed_window/arbitrary_sea_rough_low_modes_review.md",
+          "sections": "Full result with the measure, scaling and hypotheses stated in the source.",
+          "scope": "Spatial support of the entire low-singular projection under subextensive source degrees."
+        },
+        {
+          "source": "42afabe69956051252f996b6405db4fee993f2db:n1/research/october_ym_majorana_20261124/native/infrared/physical_resolvent_source_comparison.md",
+          "sections": "Full result with the measure, scaling and hypotheses stated in the source.",
+          "scope": "Physical-quasilocal factorization with unchanged kernel-saturating rows; both routes."
         }
       ],
       "dependencies": [
@@ -13079,7 +13402,7 @@
         "C10"
       ],
       "input_notes": [],
-      "current_gap": "Control the first near-zero pairs, all source degrees and composite insertions at the Ward mass on physical logarithmic running with the original signed partition.",
+      "current_gap": "For native physical probes the full sector rate at charges much larger than the fine volume times squared coupling, the ordered low-coupling source action and separated mass cumulants are explicit in their respective normalizations. For Wilson the intensive sign cost and the first uncovered pair have sharper bounds, while absolute control uniformly at physical resolution on the interacting critical path remains open.",
       "next_action": "Establish a signed cancellation or an absolute source-weighted bound on the first singular pairs at the interacting physical mass.",
       "scope_note": "",
       "difficulty": "major nonperturbative analytic bottleneck"
@@ -13193,6 +13516,21 @@
           "source": "32c7c4841c4a1938cf12d1baddafeb86390ad6e9:n1/research/october_ym_majorana_20261124/october/compact_stiffness_comparison_review.md",
           "sections": "Entire note at the stated domain.",
           "scope": "All-field positive-mass stiffness bounds and the heavy-sea total-variation limit on selected Wilson histories."
+        },
+        {
+          "source": "42afabe69956051252f996b6405db4fee993f2db:n1/research/october_ym_majorana_20261124/native/second_step/whole_second_native_step.md",
+          "sections": "Full result with the measure, scaling and hypotheses stated in the source.",
+          "scope": "Actual first interacting output enters the second compact integral, with full source normalization at fixed scale factor nine."
+        },
+        {
+          "source": "42afabe69956051252f996b6405db4fee993f2db:n1/research/october_ym_majorana_20261124/native/second_step/whole_second_native_step_independent_review.md",
+          "sections": "Full result with the measure, scaling and hypotheses stated in the source.",
+          "scope": "Independent scope review of the two original native integrations."
+        },
+        {
+          "source": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc:n1/research/october_ym_majorana_20261124/wilson/signed_window/physical_thin_grid_review.md",
+          "sections": "Full result with the measure, scaling and hypotheses stated in the source.",
+          "scope": "Mixed original and terminal rows at prescribed compact fields on the stated signed window."
         }
       ],
       "dependencies": [
@@ -13202,7 +13540,7 @@
         "C14"
       ],
       "input_notes": [],
-      "current_gap": "Prove critical source control and show that the actual integrated output satisfies every subsequent input condition with explicit scale-dependent parameters and supported interactions.",
+      "current_gap": "Two full native integrations at factor nine satisfy a joint compact-complement estimate. Ordered fixed-depth native source limits and the Wilson physical-grid/history comparison give additional control of the real terminal fibers. The complete critical output-to-input estimates remain open.",
       "next_action": "Control the full fluctuation about the compact variational reference and the source weights along the physical tuning.",
       "scope_note": "",
       "difficulty": "major nonperturbative analytic bottleneck"
@@ -13251,6 +13589,21 @@
           "source": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2:n1/joint_one_loop.md",
           "sections": "2",
           "scope": ""
+        },
+        {
+          "source": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc:n1/research/october_ym_majorana_20261124/wilson/signed_window/loop_stiffness_condition_review.md",
+          "sections": "Full result with the measure, scaling and hypotheses stated in the source.",
+          "scope": "Lower and upper restrictions on a finite bare thin-loop normalization."
+        },
+        {
+          "source": "42afabe69956051252f996b6405db4fee993f2db:n1/research/october_ym_majorana_20261124/october/heavy_stiffness_match.md",
+          "sections": "Full result with the measure, scaling and hypotheses stated in the source.",
+          "scope": "Original finite measures under a matched heavy-mass stiffness shift."
+        },
+        {
+          "source": "42afabe69956051252f996b6405db4fee993f2db:n1/research/october_ym_majorana_20261124/october/heavy_stiffness_match_review.md",
+          "sections": "Full result with the measure, scaling and hypotheses stated in the source.",
+          "scope": "Independent scope review of the settling heavy partition and full-history comparison."
         }
       ],
       "dependencies": [
@@ -13259,7 +13612,7 @@
         "C15"
       ],
       "input_notes": [],
-      "current_gap": "The coefficient six supplies a perturbative guide. It does not establish the interacting renormalization trajectory.",
+      "current_gap": "Fixing a nontrivial bare thin Wilson rectangle forces stiffness above logarithmic running on the proved pure and zero-bare-mass branches. On the selected October gauge family a heavy adjoint shifts the bare stiffness by a calculated amount and leaves the normalized history unchanged at the stated crossover. The desired massless physical renormalization condition and its recursion are open.",
       "next_action": "Solve the coupled relevant and marginal parameter recursion with fixed physical renormalization conditions, explicit remainder bounds, and a nontrivial interacting scale.",
       "scope_note": "Existence/control of the running mass recursion is here; proving that its selected trajectory realizes the required chiral critical surface belongs to the separate mass/chirality gate.",
       "difficulty": "uniform multiscale induction and normalization gate"
@@ -13575,6 +13928,26 @@
           "source": "32c7c4841c4a1938cf12d1baddafeb86390ad6e9:n1/research/october_ym_majorana_20261124/wilson/signed_window/physical_time_singlet_factorization_review.md",
           "sections": "Entire note at the stated domain.",
           "scope": "Unscaled physical singlet correlations across fixed physical time under the signed Wilson integral at any vanishing real bare mass."
+        },
+        {
+          "source": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc:n1/research/october_ym_majorana_20261124/wilson/signed_window/october_grid_registered_fields.md",
+          "sections": "Full result with the measure, scaling and hypotheses stated in the source.",
+          "scope": "All registered pure October smears, actual signed source factorization in its interval, and explicit decoupling exercise."
+        },
+        {
+          "source": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc:n1/research/october_ym_majorana_20261124/october/RegisteredCylinder.lean",
+          "sections": "Full result with the measure, scaling and hypotheses stated in the source.",
+          "scope": "Lean-checked source size on every field and physical period, with the actual October calibration."
+        },
+        {
+          "source": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc:n1/research/october_ym_majorana_20261124/wilson/signed_window/mesoscopic_grid_white_noise_review.md",
+          "sections": "Full result with the measure, scaling and hypotheses stated in the source.",
+          "scope": "Six bare grid trace fields as random distributions and the mixed source comparison."
+        },
+        {
+          "source": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc:n1/research/october_ym_majorana_20261124/native/extraction/macroscopic_loop_log_running_independent_review.md",
+          "sections": "Full result with the measure, scaling and hypotheses stated in the source.",
+          "scope": "Actual periodic native massless class angles on logarithmic refinement."
         }
       ],
       "dependencies": [
@@ -13584,7 +13957,7 @@
         "C18"
       ],
       "input_notes": [],
-      "current_gap": "A specified original-native separated bare mass correlation has a positive cutoff-independent lower bound, and the physical curvature rows have a controlled reduction. These do not prove convergence of the complete physical two-point family or determine the retained low-energy expectation. Wilson fixed-spacing operator bounds still do not remove the spacing cutoff.",
+      "current_gap": "At fixed physical period the October source cylinders jointly factor from bare thin transports on the selected gauge family. In the signed Wilson mass window there is also a shrinking-grid Gaussian limit for the six bare trace fields. In the full native measures one has fixed-cutoff ordered six-bilinear asymptotics and physical logarithmic class-angle estimates. Convergence of the declared renormalized two-point family at the common massless trajectory is still open.",
       "next_action": "Close the complement of the current gap-opening/resampling event in the full positive inverse/source criterion, then establish a two-cutoff Cauchy estimate.",
       "scope_note": "",
       "difficulty": "major nonperturbative theorem"
@@ -13925,6 +14298,21 @@
           "source": "724a2c5c7779f23ca1ae4438220ff155008e53eb:n1/research/stage35_followup_20261124/upstream_scope.md",
           "sections": "",
           "scope": "Separate assessment of the incorporated native files; native scores unchanged."
+        },
+        {
+          "source": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc:n1/research/october_ym_majorana_20261124/wilson/signed_window/mesoscopic_grid_white_noise.md",
+          "sections": "Full result with the measure, scaling and hypotheses stated in the source.",
+          "scope": "Exact finite cube cumulant and Gaussian smeared limit; short physical separation on the shrinking grid."
+        },
+        {
+          "source": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc:n1/research/october_ym_majorana_20261124/wilson/signed_window/grid_spin_networks.md",
+          "sections": "Full result with the measure, scaling and hypotheses stated in the source.",
+          "scope": "Bare invariant tensor contractions, double winding and commutator expectations."
+        },
+        {
+          "source": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc:n1/research/october_ym_majorana_20261124/native/infrared/separated_six_mass_cumulant_review.md",
+          "sections": "Full result with the measure, scaling and hypotheses stated in the source.",
+          "scope": "Entire ordered separated chiral mass cumulant series at each fixed native cutoff."
         }
       ],
       "dependencies": [
@@ -13932,7 +14320,7 @@
         "C16"
       ],
       "input_notes": [],
-      "current_gap": "The original-native separated opposite-chirality bare composite correlation is bounded below, but no common continuum limit or interaction-sensitive departure from the complete Gaussian prediction is proved. A nonzero connected composite correlation alone does not close this milestone; the intended interacting limiting witness remains unresolved.",
+      "current_gap": "The Gaussian distribution of smeared bare grid traces coexists with the pure October non-Wick witness. The exact connected cube of six bare faces and the ordered native mass cumulants do not provide a renormalized non-Wick witness for the massless gauge–gluino theory.",
       "next_action": "Choose a separated renormalized interaction witness, calculate its full Gaussian/Wick prediction from independently fixed two-point data and composite subtraction rules, and prove that the actual continuum value differs by a definite nonzero amount; alternatively justify and evaluate a physical interaction observable that vanishes in every relevant Gaussian theory.",
       "scope_note": "",
       "difficulty": "major nonperturbative theorem"
@@ -15498,6 +15886,16 @@
           "source": "724a2c5c7779f23ca1ae4438220ff155008e53eb:n1/research/stage35_followup_20261124/upstream_scope.md",
           "sections": "",
           "scope": "Separate assessment of the incorporated native files; native scores unchanged."
+        },
+        {
+          "source": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc:n1/research/october_ym_majorana_20261124/wilson/signed_window/rough_curvature_low_modes.md",
+          "sections": "Full result with the measure, scaling and hypotheses stated in the source.",
+          "scope": "Arbitrary sets and low-mode projection on the controlled sign interval."
+        },
+        {
+          "source": "0a9663478bdb7e95c6bb78cd6ab98ac3271a18dc:n1/research/october_ym_majorana_20261124/wilson/signed_window/arbitrary_sea_rough_low_modes.md",
+          "sections": "Full result with the measure, scaling and hypotheses stated in the source.",
+          "scope": "Actual signed-normalized large-curvature tails and intensive low-mode localization bounds at any vanishing sea mass."
         }
       ],
       "dependencies": [
@@ -15510,7 +15908,7 @@
       "input_notes": [
         "Source-inclusive infrared and joint-integration bounds from gate C"
       ],
-      "current_gap": "E06 now supplies the complete native regulated defect. The latest original-native estimate handles the actual growing curvature rows in a controlled reduction, but its retained signed expectation remains undetermined. The full normalized defect, collar and reconstruction contributions still lack physical-limit control. Fixed-lattice weak-coupling cancellation supplies no cutoff-uniform rate.",
+      "current_gap": "Positive full-source comass under arbitrary vanishing Wilson masses has quantitative curvature tails and a corresponding intensive bound on low-mode mass at rough sites. The signed current defect with all physically normalized terms and the first low modes remains open.",
       "next_action": "Attack the weighted eigenfunction mass in rough boxes and the signed low-energy matrix element in the exact gauge-force decomposition, using the actual gauge measure.",
       "scope_note": "The existing collar factor is small relative to an uncontrolled spectral majorant. Smooth/static background agreement does not control the dynamical integral.",
       "difficulty": "central unresolved nonperturbative theorem"
