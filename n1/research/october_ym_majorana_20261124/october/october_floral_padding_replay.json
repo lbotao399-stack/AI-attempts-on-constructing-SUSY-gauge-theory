@@ -1,0 +1,36 @@
+{
+  "source": "OctoberFloralPadding.lean",
+  "source_sha256": "81d50cb1a2a41d67a2329078c3513dbff1b973e6fca1f4945b19a4d10c08a1a4",
+  "object_sha256": "f0a4241c8ea14fb12a86ca5e56fe92ba48165a36ba3cb538c8f389fc53e9468d",
+  "log_sha256": "8717869c4e30ef9100da62f49ff75c096c9a19c97ac3b55feec6e9d30b030c9e",
+  "axioms": {
+    "OctoberRecovery.Sharp.floral_padding": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.Sharp.floral_beta_above_cutoff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.Sharp.based_entries_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "exit": 0,
+  "warnings": 0,
+  "toolchain": "leanprover/lean4:v4.32.0",
+  "upstream_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "direct_import_objects_sha256": {
+    "YM.UVExtension.Oasis.Flora": "0e7d2c32ad8ed9cda297068e53240a66fbffe8f919d5d5389eb98f49b42c7b5e"
+  },
+  "resource_observations": {
+    "rss_limit_mib": 4096,
+    "peak_rss_mib": 2777.81,
+    "initial_swap_mib": 13087.19,
+    "peak_swap_mib": 13788.06
+  }
+}

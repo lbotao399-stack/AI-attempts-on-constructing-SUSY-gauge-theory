@@ -1,0 +1,118 @@
+{
+  "status": "passed",
+  "scope": "Three original October pure Wilson Yang\u2013Mills comparisons. Lake compiled all six challenge and solution root modules afresh against authenticated October and committee dependency objects. The pinned exporter supplied the proof terms and the pinned Comparator checked the public types, axiom policy and default Lean kernel verdict for each configured theorem.",
+  "tools": [
+    {
+      "name": "comparator",
+      "url": "https://github.com/leanprover/comparator.git",
+      "revision": "d03acab154d269c06e60e4de7e4cc85deebff94b",
+      "toolchain": "leanprover/lean4:v4.34.0",
+      "binary_sha256": "b432e7838959ae43cb013ed0bc1db58c641aab00368836308ede21c4f0ac6a8c"
+    },
+    {
+      "name": "lean4export",
+      "url": "https://github.com/leanprover/lean4export.git",
+      "revision": "4e7915201d3f9f04470d9eae002fa695f7cdc589",
+      "toolchain": "leanprover/lean4:v4.32.0",
+      "binary_sha256": "0f8da62eec908fc213ecde71d3850294ca57e84b6b911a9c9dd0c6ed396591bd"
+    }
+  ],
+  "local_four_controls_sha256": "e3b2ac260fedb7e9646c62b361142f04b4b6d13dcf893839717902cce845ac30",
+  "committee_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "submitted_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "committee_git_blobs": {
+    "submissions/openai-20261028/submission/Challenge.lean": "bc4539058af0512ece71dc525f9bb80e79c99e72",
+    "submissions/openai-20261028/submission/Solution.lean": "840270835f3ef60e74d461c83631dc380a859aa4",
+    "submissions/openai-20261028/verification/AcceptanceChallenge.lean": "403c16db27cc117ec7196c3a88ae3a957c13928d",
+    "submissions/openai-20261028/checks/CombinedAcceptance.lean": "2b22d1c94ca5b21fdfaae89e97e6c05ad7096af9",
+    "submissions/openai-20261028/verification/OPEChallenge.lean": "bab22a2494382335aaa4a925cb914277628037ad",
+    "submissions/openai-20261028/checks/OPECheck.lean": "87baa3e02f36aee7b611bac2fe940c504c01c87c",
+    "submissions/openai-20261028/verification/submission.json": "dd361507433045125bef115cba83bdcdd861a8d2",
+    "submissions/openai-20261028/evidence/historical/submission-comparator/ym-comparator.log": "c2f063127c99e6371d1ff63c5bc1dbeb4f37debe",
+    "submissions/openai-20261028/verification/acceptance.json": "0628429366125be4ea5440be6b2061ead4911a06",
+    "submissions/openai-20261028/evidence/historical/acceptance-comparator/acceptance-comparator.log": "196f022f06abbff340dcfc48ed3eaa2c3784d7a8",
+    "submissions/openai-20261028/verification/ope.json": "4b6b5f92d152c2b9117ce83b3832cefca3576292",
+    "submissions/openai-20261028/evidence/release-2026-11-05/ope-comparator/comparator-ope.log": "9a8c7ee1987c3685a986e7d1c70816515ae5f56b"
+  },
+  "interruptions": [
+    {
+      "error": "RuntimeError(\"Resource reserve encountered at comparator-submission: {'free_bytes': 17096753152, 'swap_used_mib': 14159.31, 'pressure': 4, 'group_rss_kib': 125104}\")",
+      "command": "comparator-submission",
+      "resume_utc": "2026-11-25T15:32:25.348062+00:00"
+    }
+  ],
+  "archive_ready_sha256": "763e67f775601c5ce674a24530e659d84912edadeb79fd58314daee0710b8d04",
+  "compiler": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "host_memory_bytes": 25769803776,
+  "launcher_sha256": "167507c89d8b3c7667ad78b50df7b19f89883751a01efd1457404fa34a994e8b",
+  "endpoints": {
+    "submission": {
+      "theorem": "YangMills.jointExistence",
+      "source_import_modules": 4,
+      "imports_submitted_Construction": false,
+      "reference_sha256": "d31b227db6e6e1f2aa5eaa66d3b004609fe7470dc2ac3825e0dce882a5fa4fe9",
+      "solution_sha256": "1838214ba7159a2babe703000cfd9c43905fb909c1f27b73c46aae48c11ece24",
+      "configuration_sha256": "999fe22d03854bd94606516c212dbf5663976ff8151b1ed7efa086947ca08237",
+      "log_sha256": "1d5251c7c68a9ac0d814291c3fe30b57fe9e50d339ad96f92ea243fb31c1cb64",
+      "published_log_sha256": "e7a3a17020e5be52a54ed32505bf1f099a970b2684a5cb502a00c9b8efa60a59",
+      "verified_export_targets_per_module": 34,
+      "exit_code": 0,
+      "wall_seconds": 3079.63,
+      "peak_sampled_group_rss_kib": 7159568,
+      "minimum_disk_free_bytes": 17098604544,
+      "packaged_receipt_file": "submission_comparator_replay.json",
+      "packaged_receipt_sha256": "8d2a86503ca895bdb3cf771f3299b931f7498a7c3e8e6d589fce70d2635da38e",
+      "packaged_verifier_output_file": "submission_comparator_replay.txt",
+      "packaged_verifier_output_sha256": "1d5251c7c68a9ac0d814291c3fe30b57fe9e50d339ad96f92ea243fb31c1cb64"
+    },
+    "acceptance": {
+      "theorem": "YMReview.Acceptance.combined_acceptance",
+      "source_import_modules": 9506,
+      "imports_submitted_Construction": true,
+      "reference_sha256": "538c790f012cf2636f4f9c970b4eed9249112514ba255231ed50f1e70af4a32c",
+      "solution_sha256": "40f8c57aa96db688784fe57491c87ad6cc69f061d58174802b8593ac83ef0d92",
+      "configuration_sha256": "710440530a850faf6cddb2daac24d43b4ab2b94351f647ef118cd63257d211f4",
+      "log_sha256": "093102d7ec5660a9846f87f74bb3d4e07eb274a212207a9090fd5bdb7b1425c5",
+      "published_log_sha256": "61cb69eeca34f0f9bd918ea16b4362dccb3f843293bb82a335b800c2000eb207",
+      "verified_export_targets_per_module": 34,
+      "exit_code": 0,
+      "wall_seconds": 4608.17,
+      "peak_sampled_group_rss_kib": 7390480,
+      "minimum_disk_free_bytes": 11417821184,
+      "packaged_receipt_file": "acceptance_comparator_replay.json",
+      "packaged_receipt_sha256": "ae3de2b9d7fdcc306fd8a4809a1731bfcea5a715dfa5a7117f7dce35f1b2d3a5",
+      "packaged_verifier_output_file": "acceptance_comparator_replay.txt",
+      "packaged_verifier_output_sha256": "082c85eca06068ce861c48d8b128f37c143d2a4cc27d1ca9adeff521e839f187"
+    },
+    "ope": {
+      "theorem": "YMReview.OPE.constructed",
+      "source_import_modules": 5,
+      "imports_submitted_Construction": false,
+      "reference_sha256": "257cb4ffe3f91bb5daad73a61cccba066e83cb650054a8528832304482d13e42",
+      "solution_sha256": "ef5926e323e8fa47b8096a04e5a4c4cdaeba7a90545be9613e77c6eda5f75578",
+      "configuration_sha256": "60c4ac055447d037bcdf54d1f9ce8bd6be46b2571106116df16ee5fdf83946ad",
+      "log_sha256": "b3623fa505e8aaaef5f26240b31733559c11b046342f5c3021e11c38669609f6",
+      "published_log_sha256": "987a68b244cdf5a0e9e5dbc9320bab53d58d74f80bc0167abb24add8707f7d04",
+      "verified_export_targets_per_module": 34,
+      "exit_code": 0,
+      "wall_seconds": 3896.73,
+      "peak_sampled_group_rss_kib": 7368304,
+      "minimum_disk_free_bytes": 11110010880,
+      "packaged_receipt_file": "ope_comparator_replay.json",
+      "packaged_receipt_sha256": "b2efee593ccef3c9c17db68ca120115b55ba4e6fe8eab68d29a94e6a58cf2f4b",
+      "packaged_verifier_output_file": "ope_comparator_replay.txt",
+      "packaged_verifier_output_sha256": "9ce4fd18942497a76546328e03ccfd90702ae50a47063692c6c719e3e82f8275"
+    }
+  },
+  "source_worker_reserve_bytes": 6442450944,
+  "minimum_sampled_free_disk_bytes": 11110010880,
+  "peak_sampled_group_rss_kib": 7991504,
+  "peak_sampled_system_pressure": 4,
+  "samples_sha256": "3e018ba1f4251e99c07b3f2412c64f3fd69fbc9e80a85fc253cf95ac1fe64f42",
+  "operational_log_sha256": "10712faf39fa693676e949753719d4bb80c81e564c0913796d4a6981a30136c1",
+  "submitted_release_objects": 9470,
+  "freshly_rebuilt_committee_modules": 43,
+  "submitted_objects_manifest_sha256": "423f27512e6533da940e4e5893034bfd713a7fbeb086dd6b5f09547f23cf7ffc",
+  "submission_sources_manifest_sha256": "7b4aefb2b7554495342c87ae9123e3e4137d02f0c03a08ed3eefe5988f4d9329",
+  "independent_suite_validation_sha256": "6b3d38a2c90034c756fe688e7337492ed21791637e126bcce90fdd0c9cdbb597"
+}

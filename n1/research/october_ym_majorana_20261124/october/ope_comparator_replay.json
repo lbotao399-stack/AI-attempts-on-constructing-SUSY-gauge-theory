@@ -1,0 +1,103 @@
+{
+  "status": "passed",
+  "scope": "The original committee common-OPE theorem for the submitted pure Wilson Yang\u2013Mills construction. Both root modules compiled afresh by Lake against the authenticated submission and committee dependencies. The pinned Comparator used its default Lean kernel and the package macOS launcher.",
+  "submitted_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "committee_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "theorem": "YMReview.OPE.constructed",
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "compiler": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "tools": [
+    {
+      "name": "comparator",
+      "url": "https://github.com/leanprover/comparator.git",
+      "revision": "d03acab154d269c06e60e4de7e4cc85deebff94b",
+      "toolchain": "leanprover/lean4:v4.34.0",
+      "binary_sha256": "b432e7838959ae43cb013ed0bc1db58c641aab00368836308ede21c4f0ac6a8c"
+    },
+    {
+      "name": "lean4export",
+      "url": "https://github.com/leanprover/lean4export.git",
+      "revision": "4e7915201d3f9f04470d9eae002fa695f7cdc589",
+      "toolchain": "leanprover/lean4:v4.32.0",
+      "binary_sha256": "0f8da62eec908fc213ecde71d3850294ca57e84b6b911a9c9dd0c6ed396591bd"
+    }
+  ],
+  "launcher_sha256": "167507c89d8b3c7667ad78b50df7b19f89883751a01efd1457404fa34a994e8b",
+  "controls_sha256": "e3b2ac260fedb7e9646c62b361142f04b4b6d13dcf893839717902cce845ac30",
+  "submission_sources_manifest_sha256": "7b4aefb2b7554495342c87ae9123e3e4137d02f0c03a08ed3eefe5988f4d9329",
+  "submitted_objects_manifest_sha256": "423f27512e6533da940e4e5893034bfd713a7fbeb086dd6b5f09547f23cf7ffc",
+  "submitted_release_objects": 9470,
+  "compiled_committee_modules": 43,
+  "configuration_sha256": "60c4ac055447d037bcdf54d1f9ce8bd6be46b2571106116df16ee5fdf83946ad",
+  "roots": {
+    "OPEChallenge": {
+      "source_sha256": "257cb4ffe3f91bb5daad73a61cccba066e83cb650054a8528832304482d13e42",
+      "freshly_built_object_sha256": "09cd3a0e3268a132e51d43036441e24ed25cc8a8a7d83cc98a1be44cab16bbb9",
+      "build_log_sha256": "449121eaa1c674800c836c2410314c77b992ce67250f869ff0cef2a60095a42f",
+      "frozen_log_sha256": "2d82db4c45bdb0a360335fa9751a949608ac43cc33e9def834c584e6733cd114"
+    },
+    "OPECheck": {
+      "source_sha256": "ef5926e323e8fa47b8096a04e5a4c4cdaeba7a90545be9613e77c6eda5f75578",
+      "freshly_built_object_sha256": "c59dc74e3d1b84c1fc333d05f81d17a16adba07a493d5d401183e00e95fc4f06",
+      "build_log_sha256": "2fdf1e7e71974fc1fbb545e21d32fcb8095573c378c4c9712d471f6f54007d6a",
+      "frozen_log_sha256": "c7f0f6d1b32aa7c872c7ab254ab7d3894440c99d8e869d7e874900715aaf9231"
+    }
+  },
+  "challenge_source_project_closure_count": 5,
+  "challenge_source_project_closure_sha256": "81d2607df2dfc22ea778626deb1971e7d9034977fc715634dddde2f371862064",
+  "challenge_imports_submitted_Construction": false,
+  "challenge_imports_solution_module": false,
+  "published_log_sha256": "987a68b244cdf5a0e9e5dbc9320bab53d58d74f80bc0167abb24add8707f7d04",
+  "verified_export_targets_per_module": 34,
+  "endpoint_log_file": "ope_comparator_replay.txt",
+  "endpoint_log_sha256": "9ce4fd18942497a76546328e03ccfd90702ae50a47063692c6c719e3e82f8275",
+  "original_endpoint_log_sha256": "b3623fa505e8aaaef5f26240b31733559c11b046342f5c3021e11c38669609f6",
+  "log_path_replacement": "The two local absolute exporter paths are rendered from the package-relative .tools/ directory.",
+  "exit_code": 0,
+  "verdict": [
+    "Running Lean default kernel on solution.",
+    "Lean default kernel accepts the solution",
+    "Your solution is okay!"
+  ],
+  "wall_seconds": 3896.73,
+  "max_sampled_group_rss_kib": 7368304,
+  "min_free_disk_bytes": 11110010880,
+  "challenge_source_project_closure": [
+    "ChallengeSpec",
+    "OPEChallenge",
+    "OPESpec",
+    "PublicTheory",
+    "PublicWilson"
+  ],
+  "solution_build_axiom_reports": {
+    "YMReview.OPE.from_source": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YMReview.OPE.phase_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YMReview.OPE.constructed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YMReview.OPE.channel_assembly": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YMReview.OPE.single_field": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

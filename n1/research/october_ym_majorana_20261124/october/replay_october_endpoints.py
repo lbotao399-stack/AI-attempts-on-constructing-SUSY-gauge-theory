@@ -73,14 +73,44 @@ STATIONARY_DECLARATIONS = {
     "OctoberShellSlope": ("Stationary.wilson_shell_slope", "Stationary.wilson_shell_limit"),
     "OctoberDeterminantChannels": ("Stationary.determinant_channels", "Stationary.haloRate",
                                    "Stationary.logarithmic_channels"),
-    "OctoberStationaryConstruction": ("Stationary.stationary_construction", "Stationary.pouring"),
+    "OctoberFourierDifference": ("Stationary.ray_second_difference",),
+    "OctoberFiniteFourier": ("Stationary.recorded_transverse_mode", "Stationary.recorded_slope"),
+    "OctoberStationaryConstruction": ("Stationary.stationary_measured", "Stationary.stationary_construction",
+                                      "Stationary.pouring"),
     "OctoberStationaryReplay": (),
 }
+JOINT_STATIONARY_DECLARATIONS = {
+    name: declarations for name, declarations in
+    (DECLARATIONS | FULL_DECLARATIONS | STATIONARY_DECLARATIONS).items()
+    if name not in ("OctoberReplacementReplay", "OctoberStationaryReplay")
+} | {"OctoberStationaryAncestry": (), "OctoberJointStationaryReplay": ()}
+MEASUREMENT_DECLARATIONS = {
+    "OctoberMeasuredSlope": ("Stationary.measured_wilson_slope",),
+    "OctoberWilsonStartup": ("Stationary.startup_wilson_slope", "Stationary.direct_determinant"),
+    "OctoberWilsonGerms": ("Stationary.determinant_jets_of_peak", "Stationary.startup_determinant_jets",
+                          "Stationary.startup_transverse_exact"),
+    "OctoberFiniteLoopSum": ("Stationary.finite_wilson_loop_sum",),
+    "SU2Dimension": DECLARATIONS["SU2Dimension"],
+    "SU2Ideal": FULL_DECLARATIONS["SU2Ideal"],
+    "OctoberBareWilsonSlope": ("Stationary.bare_wilson_slope", "Stationary.su2_bare_wilson_slope"),
+    "OctoberRunningSecants": DECLARATIONS["OctoberRunningSecants"],
+    "OctoberCouplingStep": ("finite_running_windows", "ledger_at_mesh", "adjacent_coupling_limit"),
+    "OctoberFundedDeterminant": ("Stationary.selected_transverse_exact", "Stationary.funded_determinant_running"),
+}
+STATIONARY_DECLARATIONS.update(MEASUREMENT_DECLARATIONS)
+JOINT_STATIONARY_DECLARATIONS.update(MEASUREMENT_DECLARATIONS)
 READING_DECLARATIONS = {
+    "FundedMargins": FULL_DECLARATIONS["FundedMargins"],
     "OctoberReadingMetric": ("Sharp.tuning_norm", "Sharp.tuning_distance"),
     "OctoberTrialReadings": ("Sharp.winter_trial_readings",),
     "OctoberReadingLinear": ("Sharp.completedReadings_coe", "Sharp.completedReadings_norm"),
     "OctoberAnalyticReadings": ("Sharp.analytic_trial_readings",),
+    "OctoberPhysicalReadings": ("Sharp.physical_trial_readings", "Sharp.actual_physical_readings"),
+    "FundedOasisReadings": ("Sharp.funded_winding", "Sharp.funded_oasis_observables",
+                            "Sharp.funded_reference_derivatives"),
+    "OctoberMarkedSmears": ("Sharp.travel_stencil_derivatives", "Sharp.jewel_physical_smears"),
+    "OctoberFloralPadding": ("Sharp.floral_padding", "Sharp.floral_beta_above_cutoff",
+                             "Sharp.based_entries_injective"),
 }
 CONTROL_DECLARATIONS = dict.fromkeys(("OctoberObjectEquality", "OctoberProofGraph", "OctoberKernelReplacement",
                                      "ReplacementControl", "ReplayControl"), ())
@@ -125,11 +155,13 @@ def main():
                        help="Check the field transport and its threshold bound on the funded run")
     suite.add_argument("--stationary", action="store_true",
                        help="Recover the stationary Wilson determinant, its interior shells and the three original theorem bodies")
+    suite.add_argument("--joint-stationary", action="store_true",
+                       help="Trace the stationary inputs from public existence and replace all 22 proofs in one kernel")
     suite.add_argument("--activity-readings", action="store_true",
                        help="Check the normalized regular and forced activity readings")
     suite.add_argument("--replacement-controls", action="store_true",
                        help="Run the replacement replay on a two-root example and two negative controls")
-    parser.add_argument("--through", choices=tuple(DECLARATIONS | FULL_DECLARATIONS | TRANSPORT_DECLARATIONS | STATIONARY_DECLARATIONS | READING_DECLARATIONS | CONTROL_DECLARATIONS),
+    parser.add_argument("--through", choices=tuple(DECLARATIONS | FULL_DECLARATIONS | TRANSPORT_DECLARATIONS | JOINT_STATIONARY_DECLARATIONS | STATIONARY_DECLARATIONS | READING_DECLARATIONS | CONTROL_DECLARATIONS),
                         help="Save a verified prefix through this module for a later --resume")
     parser.add_argument("--resume", action="store_true",
                         help="Continue an interrupted replay after verifying its completed prefix")
@@ -169,6 +201,8 @@ def replay(args, source, review, out):
         record["suite"] = "field-transport"
     if args.stationary:
         record["suite"] = "stationary"
+    if args.joint_stationary:
+        record["suite"] = "joint-stationary"
     if args.activity_readings:
         record["suite"] = "activity-readings"
     if args.replacement_controls:
@@ -196,6 +230,8 @@ def replay(args, source, review, out):
     modules = dict(TRANSPORT_DECLARATIONS if args.field_transport else DECLARATIONS)
     if args.stationary:
         modules = STATIONARY_DECLARATIONS
+    if args.joint_stationary:
+        modules = JOINT_STATIONARY_DECLARATIONS
     if args.activity_readings:
         modules = READING_DECLARATIONS
     if args.replacement_controls:
@@ -228,7 +264,7 @@ def replay(args, source, review, out):
             previous = {}
             checkpoint()
             options = ["-j1"]
-            if name in ("OctoberReplacementReplay", "OctoberStationaryReplay"):
+            if name in ("OctoberReplacementReplay", "OctoberStationaryReplay", "OctoberJointStationaryReplay"):
                 options.extend(["-DmaxHeartbeats=0", "-DmaxRecDepth=4096"])
             with log.open("w") as stream:
                 result = subprocess.run(
@@ -259,6 +295,14 @@ def replay(args, source, review, out):
                 if any(line not in content for line in expected):
                     raise RuntimeError(f"Missing replacement control verdict in {log}")
                 row["controls"] = content.splitlines()
+            if name == "OctoberStationaryAncestry":
+                paths = [line.removeprefix("STATIONARY_PATH ").split(" > ")
+                         for line in content.splitlines() if line.startswith("STATIONARY_PATH ")]
+                expected = {"YM.Stationary.haloRate", "YM.Stationary.poleSpin", "YM.Stationary.pouring"}
+                if len(paths) != 3 or {p[-1] for p in paths} != expected or any(
+                        p[0] != "YangMills.jointExistence" for p in paths):
+                    raise RuntimeError(f"Missing stationary dependency path from the joint existence theorem in {log}")
+                row["dependency_paths"] = paths
             if name == "OctoberEndpointAudit":
                 matches = re.findall(r"^OctoberRecovery\.(\w+) matches ([\w.]+); .+$", content, re.M)
                 if len(matches) != len(PAIRS) or dict(matches) != PAIRS:
@@ -292,10 +336,11 @@ def replay(args, source, review, out):
                     if original in reached or reached != [root for root in expected if root in reached]:
                         raise RuntimeError(f"Invalid original dependency inventory for {replacement}")
                 row["original_roots_used_by_recovery"] = dependencies
-            if name in ("OctoberReplacementReplay", "OctoberStationaryReplay"):
+            if name in ("OctoberReplacementReplay", "OctoberStationaryReplay", "OctoberJointStationaryReplay"):
                 match = re.search(r"^KERNEL_REPLACEMENTS_PASS declarations=(\d+) external=(\d+) "
                                   r"replaced=(\d+) aliases=(\d+)$", content, re.M)
-                expected_count = 3 if name == "OctoberStationaryReplay" else 19
+                expected_count = {"OctoberReplacementReplay": 19, "OctoberStationaryReplay": 3,
+                                  "OctoberJointStationaryReplay": 22}[name]
                 if match is None or int(match[3]) != expected_count:
                     raise RuntimeError(f"Missing simultaneous kernel replacement verdict in {log}")
                 row["kernel_replay"] = dict(zip(("declarations", "external", "replaced", "aliases"),

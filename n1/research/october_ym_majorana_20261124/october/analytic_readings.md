@@ -44,3 +44,15 @@ $$
 For the empty list and sufficiently large $N$, $A_N(rs)$ equals the original `Order.smears` of the actual trial at every real $s\in[-1,1]$. At $s=0$ this is `Order.smears` of $R.\mathrm{family}$ itself. [Marked Wilson smears](OctoberMarkedSmears.lean) · [Kernel receipt](october_marked_smears_replay.json)
 
 On this same $R.\mathrm{family}$ the partition identity holds at every cutoff and period, the normalized activities and inverse coupling converge at every fixed level and period, and all suitable fixed-period Wilson smears converge. Strict `Oasis.Floral` additionally requires equality of the full family record with `Mast.Cellar.yard` for its fitted recursion, transfer certificates on that record, and a `Beach.Shoal` radius valid throughout the collision-free domain for each admitted demand. The marked theorem supplies its radius after $K$ is fixed. The literal `Floral` assertion for the selected funded family remains open. All statements here concern the pure Wilson measure. [Funded observable theorem](FundedOasisReadings.lean) · [Kernel receipt](funded_oasis_readings_replay.json) · [Upstream `Floral` definition](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/UVExtension/Oasis/Flora.lean#L60-L73)
+
+For a family $C$ satisfying `Floral`, let $C.\mathrm{ref}(d)$ be the reference level of the field of degree $d$. The fitted record fixes the transfer below its reference level and the coupling above its cutoff.
+
+$$
+\begin{aligned}
+N<C.\mathrm{ref}(d)&\quad\Longrightarrow\quad C.\mathrm{factory}(d,N,p)
+ =\mathrm{Classical.choose}\bigl(\exists T:\mathrm{TransferData},\;\mathrm{True}\bigr),\\
+N<m&\quad\Longrightarrow\quad C.\mathrm{path}.\beta(N,p,m)=0.
+\end{aligned}
+$$
+
+The transfer type in the first line uses $C$'s degree-$d$ frame, history, cutoff $N$ and period $p$. Below the reference level the defining implication of `Cellar.launch` is true for every transfer. Above the cutoff the fitted trajectory sets its coupling to zero. For two transfers satisfying `Based` at the same admitted reference level, equality of their entries implies equality of their terminal maps by `Based.reads`, and hence equality of the transfers. [Proof](OctoberFloralPadding.lean) · [Receipt](october_floral_padding_replay.json)

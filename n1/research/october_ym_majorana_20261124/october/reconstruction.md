@@ -24,11 +24,13 @@ The reconstruction matches all 17 advertised theorem types and both committee en
 
 With all 19 bodies replaced simultaneously, Lean replayed 100,454 project declarations over 14,428 external dependencies and checked the proof term stored under every original name. There were zero duplicate aliases. The initial kernel contained only Lean and the pinned external libraries. The reconstructed proofs reuse the submitted lower analytical lemmas. [Full kernel receipt](full_recovery_replay.json) · [Replacement verifier](OctoberKernelReplacement.lean)
 
+A further simultaneous replacement reaches the ghost–vector bubble coefficient, its angular integral and the stationary determinant construction from the public existence theorem itself. The fresh kernel checked all 22 replacement bodies across 100,479 project declarations and 14,432 external dependencies, with zero duplicate aliases. The three recorded dependency paths descend through the funded Wilson construction. [Kernel receipt and dependency paths](joint_stationary_replay.json) · [Lower determinant calculations](stationary_determinant.md)
+
 The selected Wilson run also satisfies the exact threshold-diagonal field transfer. At horizon four every nonunit field coefficient has bidegree $(4,2)$. Its finite-step error is bounded by the block length to the power $-3/8$ times the finer nonunit coefficient norm. [Calculation and proofs](funded_true_steps.md)
 
 The official Comparator accepted the submitted `YangMills.jointExistence` proof against its frozen public challenge. Both root modules were freshly built over the 9,470 authenticated lower objects. The pinned exporter supplied the two proof environments to the Comparator’s default Lean kernel. [Compiler and verifier receipt](submission_comparator_replay.json) · [Verifier output](submission_comparator_replay.txt)
 
-The official Comparator also accepted the committee’s combined theorem after fresh compilation of the challenge and solution. Its reference imports the submitted construction. [Combined acceptance receipt](acceptance_comparator_replay.json) · [Verifier output](acceptance_comparator_replay.txt)
+The same official Comparator accepted the committee’s combined theorem and its common OPE theorem on freshly compiled challenge and solution roots. The combined reference imports the submitted construction. The five-module OPE reference excludes both the construction and the solution check. [All three Comparator verdicts](three_endpoint_comparator_replay.json) · [OPE verifier output](ope_comparator_replay.txt) · [Combined acceptance receipt](acceptance_comparator_replay.json)
 
 The [independent source build](source_object_comparison.md) also compares recompiled public objects with the authenticated release. For files that differ at the byte level it checks every kernel declaration, including theorem bodies, binder annotations and recursor rules.
 

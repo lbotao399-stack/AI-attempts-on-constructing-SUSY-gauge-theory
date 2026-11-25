@@ -93,11 +93,47 @@
       },
       "object_sha256": "61f9ec3a933b7de25be51a44f5f604cc8da08ebc3e174f4ea1395eff75fd6c09"
     },
-    "OctoberStationaryConstruction": {
-      "source_sha256": "3bf5a3c4c62c4fecf6b3131584feff4d4520c238275d45efc17097338be9f8f3",
+    "OctoberFourierDifference": {
+      "source_sha256": "6f399122093b94159f338e269ca6ea5b7c140ea129e93c08079e3907713f6b77",
       "exit": 0,
-      "log_sha256": "daf566382ff33ed461d3098af97f33e26841e1553fe3270ef15761697de5ff0f",
+      "log_sha256": "03c56f04d7a689aab957f8e5380032bd545e00513494cd118de711b82fe4d28a",
       "axioms": {
+        "OctoberRecovery.Stationary.ray_second_difference": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "45b926426dff56350f0eec2a76e6a4a5cf8b0bc6d2e8391ae9800b9334864820"
+    },
+    "OctoberFiniteFourier": {
+      "source_sha256": "1d3fe862b39e9c9aeacd6f1ed1be10087d1bb2a3cd14119dd6375f12350a46b3",
+      "exit": 0,
+      "log_sha256": "0bb4286d1fdffac132d3bac1bee7e9bb87fe881559b42656f32a7bd997e4d86c",
+      "axioms": {
+        "OctoberRecovery.Stationary.recorded_transverse_mode": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.recorded_slope": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "fda9fff9bda788384e98021a5a9f41a2d13aaba5f281d1cf6dd1b5add5504aa1"
+    },
+    "OctoberStationaryConstruction": {
+      "source_sha256": "75b23cf56ec4436fd9157db6c82116c8b31dc5e3e91efe6d88f3613e9cc9f4e9",
+      "exit": 0,
+      "log_sha256": "bc4dc8fb16e91b96b8c79a7875404c67f0fe115ca105c803fa3890be602687c3",
+      "axioms": {
+        "OctoberRecovery.Stationary.stationary_measured": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
         "OctoberRecovery.Stationary.stationary_construction": [
           "propext",
           "Classical.choice",
@@ -109,20 +145,220 @@
           "Quot.sound"
         ]
       },
-      "object_sha256": "807c7fca5120d2b16e436030392a209deb7fea95f505e0062b101619ce790e02"
+      "object_sha256": "5b366182c72f44f834a8fbeed3f3c9b1aeeba63c87975884e6d840a54a94fcd2"
     },
     "OctoberStationaryReplay": {
       "source_sha256": "d7b0abd55afff33f4dba57cdc850ba0baaebe98caba0e4c79c439e0cd6cd82a8",
       "exit": 0,
-      "log_sha256": "59c73d43831cad19631237005de34f57d2e019333740956154a3a8c23b39ffa7",
+      "log_sha256": "003bf34311d4c61c3a5b82b2d109fe40a8c9a2ae92276dac686e8c2a220c4aa4",
       "axioms": {},
       "kernel_replay": {
-        "declarations": 2819,
-        "external": 3938,
+        "declarations": 2830,
+        "external": 3947,
         "replaced": 3,
         "aliases": 0
       },
       "object_sha256": "8073a79fc4b83423ba037540fbd439ba1d026588931f51c02626a394647d59ed"
+    },
+    "OctoberMeasuredSlope": {
+      "source_sha256": "b3184d83890fc536aa7787055fd6b95a513eaf855b171bfb1ee9898535869bd5",
+      "exit": 0,
+      "log_sha256": "41bdead10ed9fa24470278cc7b81271ce59bccded79ac1188764b0914d4ff1b8",
+      "axioms": {
+        "OctoberRecovery.Stationary.measured_wilson_slope": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "fe6bc1b497660ab768a46b48471f66199c0234ee88ca70a3d7439fc77e9b6437"
+    },
+    "OctoberWilsonStartup": {
+      "source_sha256": "b2eb240e3293287e49b32539d3ede9e2bac31e90035d8ac1803a600a4158d2af",
+      "exit": 0,
+      "log_sha256": "d21d7499e010b6c9753372d30763fe21de54b09906193daf40bea92c8d91f556",
+      "axioms": {
+        "OctoberRecovery.Stationary.startup_wilson_slope": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.direct_determinant": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "0b74e6509dc87f5be2dcb53471cc5ad620f73822202a2ad7836a8050ed9c786d"
+    },
+    "OctoberWilsonGerms": {
+      "source_sha256": "3778ca9ba31b1d5d8c7b38b1f29a4c87715a591d5ea2fc8f63aa23afa4ebd185",
+      "exit": 0,
+      "log_sha256": "683858697a7fdb7891f0ad1755d8395c010e71830301f45fc5c3f7839af1c2d7",
+      "axioms": {
+        "OctoberRecovery.Stationary.determinant_jets_of_peak": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.startup_determinant_jets": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.startup_transverse_exact": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "6dedb444f9831915a1a2ce56dc3345f7c0d3e7e6bb59b4250779286679259d8f"
+    },
+    "OctoberFiniteLoopSum": {
+      "source_sha256": "6b7082e8ad2c9e9627b22c5c27410e6a3c1d1c2dfee3ff3c2fa44c1561c52d42",
+      "exit": 0,
+      "log_sha256": "2e5e9479691ba2577505b9ae9603a68b8e1585a0c7d70c88f1d2280bf9b08dfb",
+      "axioms": {
+        "OctoberRecovery.Stationary.finite_wilson_loop_sum": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "756f9c491fd1fb9e4e4928f0f873ba425efdf4a84c1be382256ea76451a5221a"
+    },
+    "SU2Dimension": {
+      "source_sha256": "04e751401babbc502f6af812a02442a3947b2e15041581b3f154cbb4fa2749d2",
+      "exit": 0,
+      "log_sha256": "e42ef4b1ea109a266550515dcfa18d07585af88f0044b76f031a26b648f6b9a2",
+      "axioms": {
+        "YM.OctoberReview.su2_lie_dimension": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YM.OctoberReview.su2_trace_color_factor": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YM.OctoberReview.su2_trace_limit_of_color": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YM.OctoberReview.su2_casimir": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YM.OctoberReview.su2_slope_constant": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "d8fe11ed165c1ccca636a9598c0bff7574781ebbb1f2f10a1e427d28316084fd"
+    },
+    "SU2Ideal": {
+      "source_sha256": "e17ed1d2fbd0460bf48cd90dfe5a2f49d98800ffa026c92ea96d32aca5a28419",
+      "exit": 0,
+      "log_sha256": "c9d758262028d23ea6bb38fa2bda902aba0f81c93b34b8f38b6eae99c345dccd",
+      "axioms": {
+        "OctoberRecovery.SU2.matrix_double_commutator": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.SU2.ideal_of_nonzero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.SU2.defining_lie_simple": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "eb18f34e28282925b8f0064619af4dfff9cd013981b083fd3d4a2d1931f6b1dd"
+    },
+    "OctoberBareWilsonSlope": {
+      "source_sha256": "48d1724cf5db28af7cca94bce2f2e7ee2d15736165a1363577794494ed8c6cd3",
+      "exit": 0,
+      "log_sha256": "285c504c72efea45ff41b19789994b6736ee6056b2f3327e5b1ca71ad2ad0b67",
+      "axioms": {
+        "OctoberRecovery.Stationary.bare_wilson_slope": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.su2_bare_wilson_slope": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "78b9d6ed3afeab6f869ebcf3480555845ffbf8457a27c990e60b0a0b241935f5"
+    },
+    "OctoberRunningSecants": {
+      "source_sha256": "d1cfdb1b91b9b144ed4e8f69504f0834a022a9f603872bbe78b62ff3bfb1f581",
+      "exit": 0,
+      "log_sha256": "3e5c7b048f8b73302ec75fd140c801da6baa35c09b708e8556dddeb38323d497",
+      "axioms": {
+        "OctoberRecovery.finite_secant": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.extracted_secants": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "11cc10ba1927ad82aa91971747e4536129017d61636e56af6ca07736c26e2518"
+    },
+    "OctoberCouplingStep": {
+      "source_sha256": "3810e975d092bc86fb001d151ca5e6bf67a4276813a8e00a11bdfc92c18e26b2",
+      "exit": 0,
+      "log_sha256": "e9a9e4219c36625bca339bce3a5a7219a3c5a31b110e9f5c9e19d0692083a641",
+      "axioms": {
+        "OctoberRecovery.finite_running_windows": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.ledger_at_mesh": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.adjacent_coupling_limit": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "77e9700962bacf62f1a03e73f17229a7c8fd4d751a84f5e7cf28114748603fcc"
+    },
+    "OctoberFundedDeterminant": {
+      "source_sha256": "caf06c54d3fda9ac1a33ce29863c2e8e588dff1abcb49f6f7813b1179232d85c",
+      "exit": 0,
+      "log_sha256": "fd8c1b0c09e3634aa0391bc9543604beaff757b08aa1590145ae091fd10bbfed",
+      "axioms": {
+        "OctoberRecovery.Stationary.selected_transverse_exact": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.funded_determinant_running": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "70798958cf9ce21f1c296ce7e85e85219077707f35e897500bdf98bd797f8261"
     }
   },
   "suite": "stationary",

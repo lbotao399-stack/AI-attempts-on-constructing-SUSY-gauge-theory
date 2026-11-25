@@ -1,0 +1,21 @@
+Building OPEChallenge
+WARNING: THIS IS NOT REAL LANDRUN! UNSAFELY RUNNING exec lake build OPEChallenge
+⚠ [2/2] Replayed OPEChallenge
+warning: OPEChallenge.lean:8:8: declaration uses `sorry`
+Build completed successfully (2 jobs).
+WARNING: THIS IS NOT REAL LANDRUN! UNSAFELY RUNNING exec .tools/lean4export/.lake/build/bin/lean4export OPEChallenge -- Quot Quot.mk Quot.lift Quot.ind YMReview.OPE.constructed propext Quot.sound Classical.choice Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, YMReview.OPE.constructed, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OPEChallenge
+Building OPECheck
+WARNING: THIS IS NOT REAL LANDRUN! UNSAFELY RUNNING exec lake build OPECheck
+ℹ [3/3] Replayed OPECheck
+info: OPECheck.lean:85:0: 'YMReview.OPE.from_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OPECheck.lean:86:0: 'YMReview.OPE.phase_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OPECheck.lean:87:0: 'YMReview.OPE.constructed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OPECheck.lean:88:0: 'YMReview.OPE.channel_assembly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OPECheck.lean:89:0: 'YMReview.OPE.single_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3 jobs).
+WARNING: THIS IS NOT REAL LANDRUN! UNSAFELY RUNNING exec .tools/lean4export/.lake/build/bin/lean4export OPECheck -- Quot Quot.mk Quot.lift Quot.ind YMReview.OPE.constructed propext Quot.sound Classical.choice Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, YMReview.OPE.constructed, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OPECheck
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
