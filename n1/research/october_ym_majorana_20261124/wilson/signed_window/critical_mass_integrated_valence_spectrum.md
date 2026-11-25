@@ -1,0 +1,40 @@
+# A lower bound for the Wilson spectral count integrated over real mass
+
+Use the original cubic Wilson operator $D_{w,z}$ at real valence mass $w$ and four unitary spin phases $z$. Let $V=N^4$, $\beta=4\log N/K$ with $K>0$, and use the compatible cofinal periods of [the signed first-pair theorem](critical_mass_signed_half_plane.md). Fix two coefficients $0<b_{\rm sea},b_{\rm val}<b_{\rm pole}$. Set $\delta=A\sqrt{\log\beta/\beta}$ with $A$ sufficiently large as in [the mass-sweep estimate](critical_mass_twist_mass_sweep.md), and use the closed interval $I_N=[-\delta,-b_{\rm val}/\beta]$. Write $n_{w,z}(u)$ for the full number of singular values of the valence matrix at most $u$, counting multiplicities. There are fixed $c,c_0>0$ and a common event of asymptotic full weight such that simultaneously for $N^{-1}\le\eta\le c_0/\beta$,
+$$
+   \frac1V\int_{I_N}\inf_{z\in U(1)^4}n_{w,z}(\eta+4\pi/N)\,dw
+                         \ge c\eta^5 .                              \tag{1}
+$$
+The event has this weight in pure Wilson probability and in the original signed seas $-b_{\rm sea}/\beta\le m\le0$, uniformly in the sixteen real sea seams, including the weighted comass control of the signed theorem. The mass in (1) is integrated as a parameter in *one fixed gauge field*.
+
+**The smoothed trace at the negative endpoint.** Write $H=\gamma_5D_{w,z}$, which is Hermitian for unitary spin twists, and choose a smooth negative spectral step $f_\eta$ with transition in $(-\eta,\eta)$, values between zero and one, and a fixed smooth outer cutoff beyond the common spectral interval. Its matrix derivative has operator norm at most $C/\eta$ on unit perturbations by the Fourier formula in the mass-sweep proof. For $F=f_\eta(H)$ use the same Chern integral $[2(2\pi i)^2]^{-1}\int\operatorname{Tr} F(dF)^4$ on the four twist angles, with the flat ambient connection of the indicated frame. That integral need not be an integer for a smoothed step.
+
+At $w=-\delta$ the mass-sweep proof gives this integral at transition width $\delta/8$ equal to the signed free value of absolute magnitude three up to $o(1)$ in its adapted frame. We first replace that width by $\eta$. Put $e=\delta/8$ and $L=\mathbf1_{[-e,e]}(H)$. On the same event $\operatorname{rank}L\le12|B|$ with $|B|/V\le C\beta^{-50}$; $B$ consists of the bounded site neighborhoods of the hot plaquettes. In the adapted frame $W_\mu=N\partial_{\theta_\mu} H$ satisfies $\|W_\mu\|\le Ch$ and $\|W_\mu L\|\le N^{-10}$, with $h\le C\beta$. For $\eta\ge1/N$,
+$$
+              \|N\partial_{\theta_\mu}f_\eta(H)\|\le C h/e+o(1).
+ \tag{2}
+$$
+Here is the gap-independent estimate in (2). On the low-to-low block the Fourier derivative costs at most $(C/\eta)\|LW_\mu L\|$. For the high-to-high block both spectral sets lie outside the transition. Opposite signs are separated by $2e$, and the Sylvester integral costs at most $C\|W_\mu\|/e$; equal signs have zero divided difference. For a high-to-low block with high positive energy $x\ge e$, the nonzero divided difference is $-f_\eta(y)/(x-y)$ with low $y\le\eta$. The Sylvester integral with the right spectral multiplier $f_\eta(y)$ costs at most $\|W_\mu\|/(e-\eta)$. High negative energy gives the same estimate with $1-f_\eta$ and $y\ge-\eta$. Adjoints give the reverse blocks. Eventually $\eta<e/2$, uniformly in our range. This proves (2) even at an exact zero. Differences of the two smoothed steps have rank at most $12|B|$ and their differentiated differences have rank at most $24|B|$, since their simultaneous high-to-high compression vanishes. Telescoping the four-form with (2) costs at most $C(|B|/V)(1+h/e)^4=o(1)$.
+
+The same result holds in the **uniformly distributed twist frame**. The two frames differ by a site phase $U$ with generators $l_\mu/N$, where the $l_\mu$ vanish off the $2R$ collars, $\|l_\mu\|\le ChR$, and the collar fraction is at most $C R^4\beta^{-50}$. Here $R\le\beta^3$. Under the frame change, the normalized standard derivative is conjugate to $N\partial_{\theta_\mu}F-i[l_\mu,F]$ in the adapted frame, up to the equivalent choice of sign of the phase. Each commutator has rank at most twice the spin-color dimension on the collars and norm at most $2\|l_\mu\|$. The trace of the term with no commutator is invariant under the site conjugation. The remaining terms cost at most
+$$
+              C R^4\beta^{-50}(1+h/e+hR)^4=o(1).
+$$
+There are four factors $N\partial F$, so their physical trace normalization is $N^{-4}=1/V$. Thus at the negative endpoint the integral for $f_\eta$ in the standard frame still has absolute value at least two at all large $N$, simultaneously at the stated resolutions.
+
+**The count in the mass interval.** On the common [complex valence half-plane event](critical_mass_signed_half_plane.md) the singular gap at $w=-b_{\rm val}/\beta$ and along the interval from there to positive mass is at least $2c_0/\beta$, simultaneously for all twists, after choosing $c_0$ sufficiently small. At this endpoint the smoothed step is the actual negative projector and its twist bundle has zero second Chern character by the mass-positive homotopy. Use the standard distributed frame on the cylinder between the two endpoints. It has angle-independent transition matrices, $\|N\partial_{\theta_\mu}H\|\le C$, and $\|\partial_w H\|=1$. Stokes' theorem and $d\operatorname{Tr}F(dF)^4=\operatorname{Tr}(dF)^5$ therefore give a lower bound on the integrated spectral count. To see the precise power, insert the low projection $\mathbf1_{[-\eta,\eta]}(H)$ or its complement at each of the five cyclic positions in each term of the exterior product. The all-high term vanishes, as every derivative joins opposite signs there and five sign changes cannot return to the initial sign. Every other term has rank in the trace at most $n_{w,z}(\eta)$. Four angle derivatives and one mass derivative bound its modulus by $C n_{w,z}(\eta)/(V\eta^5)$. Consequently
+$$
+ 2\le \frac{C}{V\eta^5}
+      \int_{I_N}\int_{[0,2\pi]^4} n_{w,z}(\eta)\,d^4\theta\,dw.
+$$
+Changing any distributed twist to any other costs at most $4\pi/N$ in operator norm, using nearest angle representatives in each axis. Ordered singular values are 1-Lipschitz in operator norm. For each source twist and each $w$, its $n_{w,z}(\eta)$ is at most the infimum over target twists of $n_{w,z'}(\eta+4\pi/N)$. This proves (1). All counting functions used after the twist infimum are measurable: the condition for at least $j$ slots is a bound on the maximum over the compact twist torus of the continuous $j$th singular value.
+
+**A deterministic mass and a fifth moment.** For any prescribed sea sequence in the above strip and each choice $N^{-1}\le\eta_N\le c_0/\beta$ one deterministic $w_N\in I_N$ has actual signed mean of the infimum in (1) at least $c V\eta_N^5/\delta$, simultaneously at every real sea seam, after decreasing $c$. Average (1) in the positive common comparison probability, then take a mass where the count mean attains at least half the interval average. The maximum count is $12V$. The all-seam total variation comparison costs at most $CV e^{-c'\beta^2}$, negligible even at $\eta_N=N^{-1}$. At $\eta_N=c_0/\beta$ this proves a lower of order $V/(\beta^{9/2}\sqrt{\log\beta})$ in expectation for the full multiplicity. Pure gauge has the same deterministic-valence conclusion with its own choice of mass.
+
+There is also a lower bound on the same high-weight event for each physical twist:
+$$
+ \frac1V\int_{I_N}
+      \operatorname{Tr}\big(D_{w,z}^*D_{w,z}+N^{-2}I\big)^{-5/2}\,dw
+                  \ge c\log(N/\beta).
+$$
+Indeed (1) gives the mass-integrated count at most energy $u$ a lower $c V u^5$ for $(1+4\pi)/N\le u\le c_0/\beta$, by choosing $\eta=u/(1+4\pi)$. The identity $(s^2+N^{-2})^{-5/2}=\int_s^\infty5u(u^2+N^{-2})^{-7/2}\,du$ for each singular value $s$ yields the logarithm. These are estimates for the original valence singular spectrum. They retain the sea normalization and do not select a propagating Ward projection or equate $w_N$ with the sea mass.

@@ -1,0 +1,27 @@
+{
+  "upstream_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "toolchain": "leanprover/lean4:v4.32.0",
+  "source": "ChessboardCost.lean",
+  "stage": "Physical pure Wilson cell cost on the submitted tiling and the finite marked expansion",
+  "source_sha256": "48064167a59474412e3ecf834204dc17304d799b82e7ef6f2e26df594257e054",
+  "local_object_sha256": "ede9352180c35a1ae07743fe8927a16794c46edb5bf8c46cbcbbac573c687905",
+  "exit": 0,
+  "axioms": {
+    "YM.OctoberReview.wilson_cell_cost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.OctoberReview.wilson_cell_exponential_cost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.OctoberReview.marked_partition_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "log_sha256": "4af11de7f8c42a7e7115bafc6d8a499ae4d52e6e7f6b5c3fd355a609dc1fe03f"
+}
