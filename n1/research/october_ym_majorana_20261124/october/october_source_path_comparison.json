@@ -1,0 +1,15 @@
+{
+  "status": "partial",
+  "release_objects": 9470,
+  "source_objects_checked": 8804,
+  "byte_identical": 7772,
+  "different_only_by_source_path_and_pointers": 1032,
+  "missing": 666,
+  "serialized_pointer_adjustments": 167809,
+  "release_source_root_sha256": "c4227d2e63fadaafa508baf83659dc74857154064b4e847966f21f4a4bc03056",
+  "rebuilt_source_root_sha256": "8d01facc016a7a63f02b18d6c27bf1d9deae8564582c038c2027531ac9986807",
+  "release_manifest_sha256": "423f27512e6533da940e4e5893034bfd713a7fbeb086dd6b5f09547f23cf7ffc",
+  "present_source_objects_manifest_sha256": "8a8d6939ed0a658937c3b7c6377dd815980f321edcceb9cf06af7883a858bfb6",
+  "comparison_script_sha256": "ca24473914d265029e5fbfc7b30096b71e31ce41d41dc4dfd98e3b73e572fcc3",
+  "scope": "Complete public .olean bytes including every extension payload and padding. For unequal files the sole input transformation replaces one source-path string and adjusts the affected serialized constructor/array and root pointers."
+}
