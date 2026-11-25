@@ -59,6 +59,7 @@ TRANSPORT_DECLARATIONS = {
     "OctoberThresholdRate": ("Sharp.threshold_ratio_of_log_ge", "Sharp.threshold_ratio_eventually"),
     "FundedTrueSteps": ("Cub.ledgerHereCalibrated", "Legato.Bandage.Boutique.capCalibrated",
                         "Legato.Campaign.calibratedColumns"),
+    "OctoberCoreQuota": ("Sharp.coreQuota_relative_steps", "Sharp.coreQuota_all_intervals"),
 }
 CONTROL_DECLARATIONS = dict.fromkeys(("OctoberObjectEquality", "OctoberProofGraph", "OctoberKernelReplacement",
                                      "ReplacementControl", "ReplayControl"), ())

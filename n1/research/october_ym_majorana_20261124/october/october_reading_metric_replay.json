@@ -1,0 +1,26 @@
+{
+  "source": "OctoberReadingMetric.lean",
+  "source_sha256": "415868bb55000429f2eaf46cc2c68b2c41d13e9aee07e5d0cb298b9a94348132",
+  "object_sha256": "b9d9309be97f2ce03c6c61a28d11654e7837ea605478cd517bc89ead422b05f6",
+  "log_sha256": "2f825fc379c6d2fa36596e14246de4b0545daf8af18634652e867822eeffaadc",
+  "axioms": {
+    "OctoberRecovery.Sharp.tuning_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.Sharp.tuning_distance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "exit": 0,
+  "warnings": 0,
+  "toolchain": "leanprover/lean4:v4.32.0",
+  "upstream_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "direct_import_objects_sha256": {
+    "YM.FullVolume.Table.Tabs": "9b3f16214c3526b1171f0d7bcddb908a7e3ef406db681ca8656383f788d808d6",
+    "YM.UVExtension.Tabernacle.Sway": "5fe2497d9362fef3c90cd7cbd4c5011e25403b0ca34e736e6f3df3b6f6c4af8e"
+  }
+}

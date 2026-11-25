@@ -28,4 +28,6 @@ $$
 \le\frac{\widehat\beta_{m+1}}{\widehat\beta_m}.
 $$
 
-[Degree-four frame and error](OctoberFourColumns.lean) · [Threshold proof](OctoberThresholdRate.lean) · [Five-module verification](funded_true_steps_replay.json)
+[Degree-four frame and error](OctoberFourColumns.lean) · [Threshold proof](OctoberThresholdRate.lean) · [Compiler receipts](funded_true_steps_replay.json)
+
+For every positive exponent, the two nonunit coefficient norms on any sufficiently fine interval bound each other by the ratio of the two spacings raised to that exponent. The starting level is uniform in the terminal label, period and cutoff. [Two-sided interval estimate](grade_four_wilson_transport.md) · [Lean proof](OctoberCoreQuota.lean)

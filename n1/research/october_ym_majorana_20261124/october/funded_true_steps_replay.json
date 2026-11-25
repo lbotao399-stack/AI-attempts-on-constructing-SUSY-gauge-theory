@@ -123,6 +123,28 @@
           "Quot.sound"
         ]
       }
+    },
+    "OctoberCoreQuota": {
+      "source_sha256": "e3c51f3236a4f93ffb9e4ba5f7142a7c77cdcd14bd40a5d30c8efc68f5abb0f5",
+      "object_sha256": "e0a9709bb3f43dad5ada478c4d650713cc478e59402ea17748ce3bfd0d5d06af",
+      "log_sha256": "d233c010b8260cd80dec50702b414d6f42c1397c411419600397d34bd455fa0f",
+      "direct_import_objects_sha256": {
+        "OctoberFourColumns": "6dde28791f24b486126e7a6a68ceb2f6f10749f745c965a1faf3abd55a2548f6",
+        "OctoberThresholdRate": "8d4e21a453d56bbbc0cd227d18dbce094a24721253a5044983fd473a4f86c7d2",
+        "YM.Planned.CALIBRATED_MIXED_HISTORY.Bridge": "28a02a3d19c6363e5e864bf97fbb1a0f0e9ba0bc87c212145e49b456e861d458"
+      },
+      "axioms": {
+        "OctoberRecovery.Sharp.coreQuota_relative_steps": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Sharp.coreQuota_all_intervals": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
     }
   }
 }
