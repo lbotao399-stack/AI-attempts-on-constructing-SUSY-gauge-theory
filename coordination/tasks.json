@@ -92,159 +92,6 @@
       "issue_number": 10
     },
     {
-      "id": "C07-wilson",
-      "title": "C07：完整 quartic covariance 的 pair-separation audit",
-      "milestone": "C07",
-      "route": "wilson_majorana",
-      "priority": 1,
-      "entry_level": false,
-      "summary": "Where exactly does the existing full compact-law bound lose the coarse volume when summing the second response pair?",
-      "prerequisites": [
-        "Read COORDINATION.md and AGENTS.md on current main; claim the linked Issue before overlapping work.",
-        "Read the pinned milestone workflow and obstruction register; keep the Wilson measure, physical sources and mass interval explicit.",
-        "PR #8 inputs are not all present on main. Fetch the declared research base or read pinned sources in a separate worktree."
-      ],
-      "deliverables": [
-        "Expand the complete three-pairing covariance with all spin/color/position entries using the existing quartic-reduction conventions.",
-        "Derive the rooted sum produced by the current within-pair estimate and identify the missing separation factor; formulate one precise full-law inequality in the existing rooted norm.",
-        "Evaluate one proposed mixing mechanism against exceptional coarse backgrounds and the recorded central-coarse Hessian obstruction; deliver a conditional lemma with explicit unproved input, a proved restricted result, or a counterexample."
-      ],
-      "acceptance": [
-        "The conditional lifted law and the source-free physical coarse Pfaffian reweighting are kept distinct.",
-        "The full response-pair sum is displayed with all volume dependence; a restricted chart is explicitly labeled.",
-        "Reviewer verifies no omitted pairing or source component and checks every use of background uniformity."
-      ],
-      "excluded_claims": [
-        "This bounded audit closes neither C07 nor C12 unless a later full-law, volume-uniform theorem meets the original acceptance."
-      ],
-      "depends_on": [],
-      "source_commit": "a25ea6491ecb34f4d2ba52b31e75d47cc308b63a",
-      "sources": [
-        {
-          "path": "n1/research/stage35_20261124/quartic/quartic_reduction.md",
-          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
-        },
-        {
-          "path": "n1/research/stage35_20261124/quartic/central_coarse_hessian_obstruction.md",
-          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
-        },
-        {
-          "path": "n1/research/stage35_20261124/quartic/compact_mixing_theorem_audit.md",
-          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
-        },
-        {
-          "path": "n1/research/stage35_20261124/quartic/work_packet.md",
-          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
-        }
-      ],
-      "file_scope": [
-        "n1/research/team_20261124/c07/"
-      ],
-      "issue_number": 11
-    },
-    {
-      "id": "C11-wilson",
-      "title": "C11：重复 gauge reference 与 thin-path obstruction",
-      "milestone": "C11",
-      "route": "wilson_majorana",
-      "priority": 1,
-      "entry_level": false,
-      "summary": "Can one explicit proposed averaging or joint normalization mechanism handle the actual thin-path gauge covariance loss while preserving the declared physical source interface?",
-      "prerequisites": [
-        "Read COORDINATION.md and AGENTS.md on current main; claim the linked Issue before overlapping work.",
-        "Read the pinned milestone workflow and obstruction register; keep the Wilson measure, physical sources and mass interval explicit.",
-        "PR #8 inputs are not all present on main. Fetch the declared research base or read pinned sources in a separate worktree."
-      ],
-      "deliverables": [
-        "Reproduce the existing exact quadratic-reference derivation and finite check; retain the closed-current scope.",
-        "Write the actual first and second block covariance/source maps in the existing conventions, identify what changes after the first Wilson step, and track every factor.",
-        "Analyze one candidate mechanism and report a verified bound or explicit failure; list the still-needed nonlinear/background/determinant/source analytic bounds."
-      ],
-      "acceptance": [
-        "All aliases and source/contact recursions are retained; the next gauge reference is computed, not reset to the first Wilson Hessian.",
-        "If changing the block, classify it as a proposed interface change requiring an equivalence proof or map revision, not a completed current-route estimate.",
-        "Constants and their dependence on lattice volume and blocking depth are stated separately."
-      ],
-      "excluded_claims": [
-        "No C11 closure from a first-step result, free fermion locality, or a quadratic-only bound."
-      ],
-      "depends_on": [],
-      "source_commit": "a25ea6491ecb34f4d2ba52b31e75d47cc308b63a",
-      "sources": [
-        {
-          "path": "n1/research/stage35_20261124/gauge/thin_path_scale_obstruction.md",
-          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
-        },
-        {
-          "path": "n1/research/stage35_20261124/gauge/verify_thin_path_scale_obstruction.py",
-          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
-        },
-        {
-          "path": "n1/research/stage35_20261124/gauge/connected_integration/good_fiber_reduction.md",
-          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
-        },
-        {
-          "path": "n1/research/stage35_20261124/gauge/connected_integration/cluster_application.md",
-          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
-        },
-        {
-          "path": "n1/research/stage35_20261124/sources/free_blocked_fermion_family.md",
-          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
-        }
-      ],
-      "file_scope": [
-        "n1/research/team_20261124/c11/"
-      ],
-      "issue_number": 12
-    },
-    {
-      "id": "C12-wilson",
-      "title": "C12：局域 complement normalization identity",
-      "milestone": "C12",
-      "route": "wilson_majorana",
-      "priority": 2,
-      "entry_level": false,
-      "summary": "Can exterior partition factors be canceled for one explicitly specified compact bad-field support while retaining the complete fermion/source polynomial?",
-      "prerequisites": [
-        "Read COORDINATION.md and AGENTS.md on current main; claim the linked Issue before overlapping work.",
-        "Read the pinned milestone workflow and obstruction register; keep the Wilson measure, physical sources and mass interval explicit.",
-        "PR #8 inputs are not all present on main. Fetch the declared research base or read pinned sources in a separate worktree."
-      ],
-      "deliverables": [
-        "Use the existing finite-range nonnegative energy decomposition and local fine-Pfaffian/source comparisons to write a relative partition identity for a fixed connected support.",
-        "Track all outside-support normalization factors, original source tags, all retained Grassmann degrees and coarse-background dependence.",
-        "Prove the identity and the strongest local bound supported by those inputs, or identify the exact uncanceled term that prevents a volume-uniform activity estimate."
-      ],
-      "acceptance": [
-        "The identity uses the full compact fiber; any identity-coarse-background restriction is explicit.",
-        "The bound separates local support-size cost from exterior-volume cost and states which spatial/scale sums remain uncontrolled.",
-        "Review tests rough/topological configurations and rules out replacing source-weighted control by a mean-action estimate."
-      ],
-      "excluded_claims": [
-        "A one-support result does not close C12; all-background source activities and summable scale accumulation remain required."
-      ],
-      "depends_on": [],
-      "source_commit": "a25ea6491ecb34f4d2ba52b31e75d47cc308b63a",
-      "sources": [
-        {
-          "path": "n1/research/stage35_20261124/quartic/local_positive_energy.md",
-          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
-        },
-        {
-          "path": "n1/research/stage35_20261124/quartic/local_fermion_comparison.md",
-          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
-        },
-        {
-          "path": "n1/research/stage35_20261124/gauge/work_packet.md",
-          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
-        }
-      ],
-      "file_scope": [
-        "n1/research/team_20261124/c12/"
-      ],
-      "issue_number": 13
-    },
-    {
       "id": "C14-wilson",
       "title": "C14：hierarchical source 与 mass-domain audit",
       "milestone": "C14",
@@ -402,321 +249,46 @@
       "issue_number": 16
     },
     {
-      "id": "A09-corners-magnetic-box",
-      "title": "Magnetic vacuum normalization and the half-charge gluino bilinear",
-      "milestone": "A09",
-      "route": "native_corners",
-      "priority": 2,
+      "id": "repo-cleanup-20261125",
+      "title": "Repository cleanup: short README, live-only task registry, merged branches",
+      "milestone": null,
+      "route": "coordination",
+      "priority": 1,
       "entry_level": false,
-      "summary": "Determine the one-flux normalization and the two-flux mass insertion in the compact four-corner theory when weak coupling is taken before refinement.",
+      "summary": "Reduce the entry points to status, map and priorities; keep former README content verbatim in docs/results_log.md; keep only live tasks in the registry; remove remote branches of merged, unreferenced pull requests. No scientific record changes.",
       "prerequisites": [
-        "Use the square torus, periodic spinors, fixed center backgrounds, zero theta and the massless native adjoint measure.",
-        "Read the signed mass-source coefficient, the sampling estimates, the periodic vacuum integral and the revised Anber–Poppitz orbit count."
+        "Read Issue 125 and the survey recorded there."
       ],
       "deliverables": [
-        "Prove the ratio of the magnetic and periodic Gaussian coefficients and the action exponent of the charge-one-half insertion.",
-        "Derive a site determinant retaining the gapped heat weight and index selection, with an exact replay."
+        "Short README and docs/results_log.md.",
+        "Registry without tasks whose milestone is complete on their route or whose Issue is closed.",
+        "Deleted merged, unreferenced remote branches with names and head SHAs recorded on Issue 125."
       ],
       "acceptance": [
-        "Give the order of limits, the finite-spacing error, the stabilizer and the source normalization.",
-        "Obtain a separately attributed scope review of the orbit calculation, the active support of the two-flux integral and the Pfaffian minor."
+        "manage.py check and test_manage.py pass; every link in docs/results_log.md resolves; separate review of the PR."
       ],
       "excluded_claims": [
-        "The condensate prefactor, an RHMC simulation and macroscopic supersymmetry restoration are beyond this packet."
+        "No score, ledger, acceptance text, evidence branch or open pull request changes."
       ],
       "depends_on": [],
-      "source_commit": "3287c5d9ddcb8c2b53ce05b93586fa6d3d6a69bb",
+      "source_commit": "682f6360f0271a86f725d44f710d76970e974520",
       "sources": [
         {
-          "path": "n1/center_axial_response.md",
-          "ref": "3287c5d9ddcb8c2b53ce05b93586fa6d3d6a69bb"
+          "path": "README.md",
+          "ref": "682f6360f0271a86f725d44f710d76970e974520"
         },
         {
-          "path": "n1/flat_mass_correlation.md",
-          "ref": "3287c5d9ddcb8c2b53ce05b93586fa6d3d6a69bb"
-        },
-        {
-          "path": "n1/fermion_refinement.md",
-          "ref": "3287c5d9ddcb8c2b53ce05b93586fa6d3d6a69bb"
+          "path": "coordination/tasks.json",
+          "ref": "682f6360f0271a86f725d44f710d76970e974520"
         }
       ],
       "file_scope": [
-        "n1/twisted_small_volume.md",
-        "n1/twisted_small_volume.py",
-        "coordination/reviews/"
+        "README.md",
+        "docs/",
+        "coordination/tasks.json",
+        "COORDINATION.md"
       ],
-      "issue_number": 18
-    },
-    {
-      "id": "A09-corners-positive-mass",
-      "title": "Positive-mass bounds on a single chiral insertion",
-      "milestone": "A09",
-      "route": "native_corners",
-      "priority": 2,
-      "entry_level": false,
-      "summary": "Derive finite-positive-mass bounds on a two-flux single bilinear normalized by the magnetic partition, including all topological sectors.",
-      "prerequisites": [
-        "Use the positive scalar site mass with the complete heat weight and the finite-volume magnetic normalization."
-      ],
-      "deliverables": [
-        "Prove the endpoint normalization for general site profiles and bound both endpoint coefficients by positive-mass partition functions.",
-        "Verify the massive Pfaffian polynomials, reflection normalization, spectral interval and secant bounds."
-      ],
-      "acceptance": [
-        "Use the full Haar integrals, specify the site mass and both background fluxes, and separately review the finite-cutoff proof."
-      ],
-      "excluded_claims": [
-        "An estimate of statistical variance and a numerical value of the renormalized condensate remain separate questions."
-      ],
-      "depends_on": [
-        "A09-corners-magnetic-box"
-      ],
-      "source_commit": "bf4cf112121a05d4585221991d1ac4bd06c479b4",
-      "sources": [
-        {
-          "path": "n1/twisted_small_volume.md",
-          "ref": "bf4cf112121a05d4585221991d1ac4bd06c479b4"
-        },
-        {
-          "path": "n1/chiral_pair.md",
-          "ref": "bf4cf112121a05d4585221991d1ac4bd06c479b4"
-        }
-      ],
-      "file_scope": [
-        "n1/twisted_small_volume.md",
-        "n1/twisted_small_volume.py",
-        "coordination/reviews/"
-      ],
-      "issue_number": 20
-    },
-    {
-      "id": "E06-corners-rigid-qme",
-      "title": "The four global supersymmetry ghosts in the physical lattice master action",
-      "milestone": "E06",
-      "route": "native_corners",
-      "priority": 1,
-      "entry_level": false,
-      "summary": "Construct the rigid quantum master action for the native free Hessians on the complete odd-period lattice and continue its interacting coefficients with the physical compact density.",
-      "prerequisites": [
-        "Use the four-corner SU(2) action, periodic massless site gluino, trivial background flux, and the original Haar and heat factors.",
-        "Use both commuting Weyl ghosts, the odd translation ghost and the auxiliary-eliminated MPW antifield contact."
-      ],
-      "deliverables": [
-        "Eliminate the nonconstant gauge pairs and prove the Gaussian rigid quantum equation on every retained mode.",
-        "Determine the interacting coefficients supported by a proof for the native physical boundary, the compact clover defect, and the domain of a covariant logarithm of one-site transport."
-      ],
-      "acceptance": [
-        "Keep the four rigid generators, their mixed translation coefficient, the constant conjugation pair and the prescribed physical normalization.",
-        "Give a replay and a separately attributed review of the constant-mode comparison, changes of density and compact-link test."
-      ],
-      "excluded_claims": [
-        "Cutoff-uniform locality, integration over all compact gauge fields and renormalized physical source Ward identities require additional estimates."
-      ],
-      "depends_on": [],
-      "source_commit": "e8387786d2f736d44f940021a288f96c44c7aaa2",
-      "sources": [
-        {"path": "n1/joint_bv.md", "ref": "e8387786d2f736d44f940021a288f96c44c7aaa2"},
-        {"path": "n1/quartic_compatibility.md", "ref": "e8387786d2f736d44f940021a288f96c44c7aaa2"},
-        {"path": "n1/fermion_refinement.md", "ref": "e8387786d2f736d44f940021a288f96c44c7aaa2"}
-      ],
-      "file_scope": [
-        "n1/rigid_susy_qme.md",
-        "n1/rigid_susy_qme.py",
-        "coordination/reviews/"
-      ],
-      "issue_number": 25
-    },
-    {
-      "id": "E06-corners-sextic-density",
-      "title": "Evaluate the rank-two rigid supersymmetry coefficient with its physical density",
-      "milestone": "E06",
-      "route": "native_corners",
-      "priority": 1,
-      "entry_level": false,
-      "summary": "Determine the remaining rank-two constant sextic using the native flat holonomy product and trace its effect through the next rigid master equation.",
-      "prerequisites": [
-        "Use the odd-period zero-flux vacuum chart, the smooth massless site average, the two physical chiral insertions saturating the neutral spinors and the original four-corner action."
-      ],
-      "deliverables": [
-        "Choose a constant field map that matches the sixth-degree bosonic tree and the preceding gluino coupling.",
-        "Evaluate the physical rank-two coefficient, prove its range of cutoff control and identify the corresponding rigid-ghost coefficient."
-      ],
-      "acceptance": [
-        "Keep the orbit and heat determinants, all reciprocal images, and the correct charged and neutral multiplicities.",
-        "Obtain a separate scope review of the Schur calculation, normal density, period powers and contribution to the physical master equation."
-      ],
-      "excluded_claims": [
-        "A bound on one coupling coefficient does not establish summability or convergence of physical correlations."
-      ],
-      "depends_on": ["E06-corners-rigid-qme"],
-      "source_commit": "bf2772d5750caefc913e6d8ca9d45da11ea42e50",
-      "sources": [
-        {"path": "n1/rigid_susy_qme.md", "ref": "bf2772d5750caefc913e6d8ca9d45da11ea42e50"},
-        {"path": "n1/flat_mass_correlation.md", "ref": "bf2772d5750caefc913e6d8ca9d45da11ea42e50"}
-      ],
-      "file_scope": [
-        "n1/rigid_susy_qme.md",
-        "n1/rigid_susy_qme.py",
-        "coordination/reviews/"
-      ],
-      "issue_number": 32
-    },
-    {
-      "id": "B02-corners-compact-reflection",
-      "title": "Test the two time reflections with compact gauge observables",
-      "milestone": "B02",
-      "route": "native_corners",
-      "priority": 1,
-      "entry_level": false,
-      "summary": "Evaluate both reflection forms of the normalized periodic massless measure using a bounded local observable.",
-      "prerequisites": ["Use the native unit stabilizer, zero external flux and the full massless heat weight."],
-      "deliverables": ["A gauge-invariant positive-half test with the signs derived from the compact integral.", "Determine the spatial support and order of the weak-coupling and volume limits."],
-      "acceptance": ["Check both signs independently, with an explicit finite-period calculation and the uniformity domain."],
-      "excluded_claims": ["The physical running-coupling reflection estimate is a separate proof obligation."],
-      "depends_on": [],
-      "source_commit": "d8649ee02bad01a3fa28f358ae58857c7c99c3b5",
-      "sources": [
-        {"path": "n1/weak_coupling_measure.md", "ref": "d8649ee02bad01a3fa28f358ae58857c7c99c3b5"},
-        {"path": "n1/research/continuum_20261123/native_free_covariance_audit.md", "ref": "7dd2f9a1126e1532cb0ecde08b77e271f8076fa1"}
-      ],
-      "file_scope": ["n1/research/compact_reflection/", "coordination/reviews/"],
-      "issue_number": 34
-    },
-    {
-      "id": "C09-original-based-one-loop",
-      "title": "Match the two angular gauge coefficients of the original compact action",
-      "milestone": "C09", "route": "native_original", "priority": 2, "entry_level": false,
-      "summary": "Project the original compact-regulator background polarization onto the two independent kinetic tensors and evaluate the logarithm in each.",
-      "prerequisites": ["Use the physical heat subtraction and the background-covariant infrared prescription of the pinned compact one-loop proof."],
-      "deliverables": ["Compute the original-route logarithms, relevant and marginal channel inventory, and compact-fiber matching."],
-      "acceptance": ["Independently verify the angular Ward basis, lattice power counting, absence of spurious poles and the constrained fiber bridge."],
-      "excluded_claims": ["The one-loop matching does not control the nonperturbative trajectory or assign a value to either finite matching constant."],
-      "depends_on": [],
-      "source_commit": "d933ca66b78e6840c08e2a54b2b129a1c92a1389",
-      "sources": [
-        {"path": "n1/research/stage30_20261124/perturbative/compact_one_loop.md", "ref": "d933ca66b78e6840c08e2a54b2b129a1c92a1389"},
-        {"path": "n1/research/stage30_20261124/perturbative/compact_fiber_laplace.md", "ref": "d933ca66b78e6840c08e2a54b2b129a1c92a1389"}
-      ],
-      "file_scope": ["n1/research/based_one_loop/", "coordination/reviews/"],
-      "issue_number": 37
-    },
-    {
-      "id": "E06-corners-relative-obstruction",
-      "title": "Determine the relative fourth-order obstruction for the rigid ghosts",
-      "milestone": "E06", "route": "native_corners", "priority": 1, "entry_level": false,
-      "summary": "Identify the invariant one-rigid-ghost projection when the complete lower master action is fixed.",
-      "prerequisites": ["Use the native odd-period vacuum chart, the original physical boundary and nonnegative quantum powers."],
-      "deliverables": ["Test arbitrary fourth-order antifield corrections and derive a necessary and sufficient criterion at fixed lower orders."],
-      "acceptance": ["Check the free physical equations, the residual and translation ghosts, and the rank-two Weyl coefficient."],
-      "excluded_claims": ["The determinant coefficient may vanish; changing lower antifield coefficients is a different extension problem."],
-      "depends_on": ["E06-corners-sextic-density"],
-      "source_commit": "f614c19aa8f0f8ce9a736af55cea694f46f2d597",
-      "sources": [
-        {"path": "n1/rigid_susy_qme.md", "ref": "d8649ee02bad01a3fa28f358ae58857c7c99c3b5"}
-      ],
-      "file_scope": ["n1/rigid_susy_qme.md", "n1/rigid_susy_qme.py", "coordination/reviews/"],
-      "issue_number": 49
-    },
-    {
-      "id": "E06-corners-winding",
-      "title": "Cancel the fourth-order rigid supersymmetry obstruction on modified compact regulators",
-      "milestone": "E06", "route": "native_corners", "priority": 1, "entry_level": false,
-      "summary": "Continue the native obstruction calculation by varying the compact log density or the positive plaquette stabilizer.",
-      "prerequisites": ["Keep the periodic massless adjoint gluino, zero external flux and the native identity-chart conventions for the rigid ghosts."],
-      "deliverables": ["Determine the winding correction on flat and noncommuting links, the nonconstant density flow, and a cutoff-uniform compact comparison."],
-      "acceptance": ["Verify the exact fourth-order equation for the modified regulator, including all global ghosts, and distinguish its reflection properties and continuum scope."],
-      "excluded_claims": ["The native fixed-density coefficient, higher master coefficients and interacting continuum reconstruction have separate proof obligations."],
-      "depends_on": ["E06-corners-relative-obstruction"],
-      "source_commit": "bdf1a9a7eecb8344f8390f1193d0d6ed7f2e6dd3",
-      "sources": [
-        {"path": "n1/rigid_susy_qme.md", "ref": "bdf1a9a7eecb8344f8390f1193d0d6ed7f2e6dd3"},
-        {"path": "n1/flat_mass_correlation.md", "ref": "bdf1a9a7eecb8344f8390f1193d0d6ed7f2e6dd3"}
-      ],
-      "file_scope": ["n1/research/winding_density/", "n1/rigid_susy_qme.md", "coordination/reviews/"],
-      "issue_number": 55
-    },
-    {
-      "id": "stage40-wilson",
-      "title": "Actual compact averaged block, full quartic and complete coefficient extraction",
-      "milestone": "C12",
-      "route": "wilson_majorana",
-      "priority": 1,
-      "entry_level": false,
-      "summary": "The reviewed Wilson–Majorana target of 40/100 has been achieved under the unchanged C07, C12 and C13 criteria: complete compact quartic, complete-source compact complement with admitted-input scale accumulation, and full finite-cutoff coefficient extraction. Preserve the full compact gauge and Majorana/source problem. Actual output-to-next-input closure, critical tuning and continuum reconstruction remain separate obligations. Live ownership and task status remain solely on Issue 27.",
-      "prerequisites": [
-        "Read current main coordination instructions and Issue 27; the live assignee is the human owner. Preserve the separate existing task records for C07 and C12.",
-        "Use current input 3a1ef24ce9aa14136449c3935b159c9be1332f9c, preserving its native-original C09 point and totals 25/26/36. The historical 35-point start remains recorded in Issue 27 and earlier proof 724a2c5c7779f23ca1ae4438220ff155008e53eb. Read concurrent PRs 52, 54 and 57 before claiming novelty or transferring their hypotheses.",
-        "Retain all 244 nonforest links, 80 forest Haar variables per cell, the full Majorana field and every original source/contact factor. Distinguish lifted and physical Pfaffian laws."
-      ],
-      "deliverables": [
-        "Prove compact coercivity and complete source-weighted bounds for the actual 81-path averaged normalized kernel; specify exact remaining connected estimates.",
-        "Calculate the full quartic under that law, including all 495 finite-torus coefficients, complete physical-source identities and an independently different exact replay.",
-        "Fix the actual forest transformation and a complete coefficient extraction scheme; retain all scalar and higher-fermion terms.",
-        "Provide separate AI scope reviews, explicit obstructions, frozen-map accounting and blob-pinned evidence. The stage40 name denotes a target, not a score.",
-        "Construct actual compact changes with full Haar Jacobians and genuine coefficient support; prove complete connected source estimates and changing normalized-reference bounds, retaining explicit scalar compensation and later-family gates."
-      ],
-      "acceptance": [
-        "Every finite certificate states its full field count and checks only its declared finite identities; volume/scale claims have separate written arguments.",
-        "The compact proof applies to the actual 244-link normalized averaged law, including zero arithmetic path means, rough exteriors and the complete fine Pfaffian.",
-        "Quartic agreement includes every alternating coefficient and independent exact residuals; the finite-volume limit is distinguished from the finite-coupling rooted estimate.",
-        "Extraction uses the actual retained-field transformation and complete marked norm; no microscopic symmetry or connected compact norm is assumed without proof.",
-        "Scientific milestone credit requires every original acceptance clause and a separately attributed review. Partial results and bounded task completion earn zero points."
-      ],
-      "excluded_claims": [
-        "No automatic 40-point score, uniform finite-coupling clustering, interacting output induction, critical trajectory, continuum hierarchy or supercharge algebra.",
-        "No cross-route credit for preserved concurrent native research. Internal AI review is not external human refereeing."
-      ],
-      "depends_on": [],
-      "source_commit": "e82670eaaf1b004d1687534df7379503668b00fb",
-      "sources": [
-        {
-          "path": "n1/milestones/catalog.md",
-          "ref": "d64c0cdffbe046fd4fdcd7042a754d156ff189d6"
-        },
-        {
-          "path": "n1/research/stage35_followup_20261124/gauge/curved_operator_extension.md",
-          "ref": "724a2c5c7779f23ca1ae4438220ff155008e53eb"
-        },
-        {
-          "path": "n1/research/stage35_followup_20261124/gauge/averaged_compact_block.md",
-          "ref": "724a2c5c7779f23ca1ae4438220ff155008e53eb"
-        },
-        {
-          "path": "n1/research/stage35_followup_20261124/compact/loop_reference_realization.md",
-          "ref": "724a2c5c7779f23ca1ae4438220ff155008e53eb"
-        },
-        {
-          "path": "n1/milestones/ledger.json",
-          "ref": "3a1ef24ce9aa14136449c3935b159c9be1332f9c"
-        },
-        {
-          "path": "n1/research/stage40_joining_20261124/README.md",
-          "ref": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b"
-        },
-        {
-          "path": "n1/research/stage40_joining_20261124/score_audit.md",
-          "ref": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b"
-        },
-        {
-          "path": "n1/research/stage40_connected_20261124/README.md",
-          "ref": "060bbb817a775fdffec43e2393f6dc53f626bba1"
-        },
-        {
-          "path": "n1/milestones/ledger.json",
-          "ref": "e82670eaaf1b004d1687534df7379503668b00fb"
-        },
-        {
-          "path": "n1/milestones/connected40_ledger_review.md",
-          "ref": "e82670eaaf1b004d1687534df7379503668b00fb"
-        }
-      ],
-      "file_scope": [
-        "n1/research/stage40_20261124/",
-        "n1/milestones/",
-        "n1/research/stage40_joining_20261124/",
-        "n1/research/stage40_connected_20261124/"
-      ],
-      "issue_number": 27
+      "issue_number": 125
     }
   ]
 }
