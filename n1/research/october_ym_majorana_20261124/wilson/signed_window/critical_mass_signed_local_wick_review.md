@@ -1,0 +1,13 @@
+# Review of the local all-antiperiodic Wick–Maxwell limit
+
+The [joint local limit](critical_mass_signed_local_wick.md) passes for the unrestricted all-antiperiodic signed ensemble and fixed finite insertions. In a reflected box one may first gauge-average the entire even word, including its measurable bounded coefficient, good-event indicator, residual rows and root transports. The integral is unchanged. Expanding the Haar averages on the disjoint copies before bounding their undivided cofactor retains a product of contractive rows in each term; the unitary color, spin and charge changes and grading reversal preserve its absolute bound. This covers invariant contractions coupling the root indices of the fermion and curvature insertions. An open tree in a contractible box is sufficient: every remaining internal link differs from its flat rooted value by finitely many conjugated plaquettes. At fixed radius their convergence under $E_Q\le\beta^{-1/2}$ is uniform, including for paths originally specified independently of this tree.
+
+The weighted variation estimate uses $\sum E_{Q_j}\le E$ on disjoint internal face sets, so the upper comparison is exactly at stiffness $(1-\alpha)\beta$. The corresponding pure partition ratio has bounded logarithm per site, and both signed partitions have the same finite limiting pressure difference from their respective pure partitions. The rooted bound handles the supremum over gauge multipliers, hence the full signed marginal variation including an arbitrary event. Polynomial curvature tails follow from $|\operatorname{Im}U_p|^2\le2(1-\operatorname{tr}U_p/2)$ and the exponential test. The $s=L^{-8/5}/32$ choice gives $L^4 s^{5/2}=32^{-5/2}$ and costs only $C_q L^{8q/5}$ after the limit in $N$ at fixed $L$.
+
+For the skew precision $A^T=-A$ and $f_i=Av_i+r_i$, direct multiplication gives
+
+$$
+ f_i^T A^{-1}f_j=-v_i^T A v_j-v_i^T r_j+r_i^T v_j+r_i^T A^{-1}r_j .
+$$
+
+Thus the prepared pair is skew and has the same sign convention as the residual Wick pair. Expanding its Pfaffian in even residual subsets reproduces the original shuffle sign. Multiplication by the original oriented Pfaffian gives polynomial minors also at exact zeros. The free cutoff commutator is bounded by $C R^{-4}$ at each of $O(R^4)$ shell sites, hence by $C R^{-2}$ in the Euclidean norm. Every nonempty residual subset of size $2q$ costs at most $C_q R^{-4q+8q/5}$, even with the bounded prepared Pfaffian as a local coefficient. On the empty subset the prepared constant tends to the free two-point contraction as the square-summable Green columns are uncut. This preserves the free Grassmann signs and proves factorization for a fixed list of rows and any continuous polynomial-growth curvature test in the stated rooted patch.
