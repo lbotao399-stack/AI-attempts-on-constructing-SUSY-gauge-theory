@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "source": "OctoberCouplingStep.lean",
+  "source_sha256": "3810e975d092bc86fb001d151ca5e6bf67a4276813a8e00a11bdfc92c18e26b2",
+  "lean_commit": "8c9756b28d64dab099da31a4c09229a9e6a2ef35",
+  "submission_revision": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "object_sha256": "77e9700962bacf62f1a03e73f17229a7c8fd4d751a84f5e7cf28114748603fcc",
+  "log_sha256": "e9a9e4219c36625bca339bce3a5a7219a3c5a31b110e9f5c9e19d0692083a641",
+  "exit": 0,
+  "warnings": 0,
+  "reports": [
+    "'OctoberRecovery.finite_running_windows' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OctoberRecovery.ledger_at_mesh' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OctoberRecovery.adjacent_coupling_limit' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}
