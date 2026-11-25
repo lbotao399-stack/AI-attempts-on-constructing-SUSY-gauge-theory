@@ -25,6 +25,8 @@ At level $m=N$ the history evaluates exactly to the bare weight $e^{-\beta E}$. 
 
 **A1 and A2.** For separated words the integral of the phase expectation against the full-support phase probability equals the mixed table $S$. The independently defined Osterwalder–Schrader E0–E4 axioms and arity-linear growth bound E0′ apply to the selected centered stress-trace scalar on diagonal-flat Schwartz tests. Every registered gauge-invariant polynomial belongs to a finite degree, the local degree space agrees linearly with the invariant free on-shell quotient, and the same identification holds in every phase. Reconstructed field words span a dense subspace, and every nonzero quotient field acts nontrivially on at least one test. [Phase/OS and field predicates](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/checks/AcceptanceSpec.lean)
 
+The [registered stress calculation](registered_wilson_flux.md) expands the original cutoff observable using the inverse mixing matrix, identifies its degree-four quotient and derives the separated, five-test translation Ward residual in the two ordered Wilson limits.
+
 **A6. Translation.** Let $B(x_0)$ be any registered quotient field, let the spectator word have distinct positions away from $x_0$, and take a smooth compact window $\chi$ equal to one near $x_0$ whose support misses the spectators. In every character phase $i$ the shell law and the field-derivative identification give
 
 $$

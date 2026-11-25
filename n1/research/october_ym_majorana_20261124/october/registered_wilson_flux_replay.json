@@ -1,0 +1,37 @@
+{
+  "source": "RegisteredWilsonFlux.lean",
+  "source_sha256": "ecd51b08d97f03bfd44969b6a64dbf656b4af9fbe823d8d57ed85cb096357235",
+  "written_proof": "registered_wilson_flux.md",
+  "written_proof_sha256": "9d5c9d8dd1a7f1ffc5488b6a92a6df447ab0e0e6f6d3da39e5e18a8f40fbbc80",
+  "local_object_sha256": "0385688b13ed69588f5173ce5c30ad97effb6777621b2fcb104da4fdf451f64e",
+  "log_sha256": "450a0ae7326f6b434371c52afdabfc1d902760809755b3a678b47d9316c14c76",
+  "upstream_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "toolchain": "leanprover/lean4:v4.32.0",
+  "archive_objects_manifest_sha256": "423f27512e6533da940e4e5893034bfd713a7fbeb086dd6b5f09547f23cf7ffc",
+  "exit": 0,
+  "warnings": 0,
+  "axioms": {
+    "OctoberRecovery.cutoff_frame_expansion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.centered_stress_project": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.cutoff_stress_centering": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.registered_translation_shell_limit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "pinned_source_ranges_checked_locally": 19,
+  "written_corollary": "Vanishing of the iterated full-mesh then selected-period limit of the difference of four registered stress-flux smears and the central derivative-test smear, by compact separated Fubini and integration by parts."
+}
