@@ -1,5 +1,7 @@
 # The October pure Wilson construction and its SU(2) specialization
 
+The Lean adaptations use the October source at `3456e5e75cf8d4cd558955a5c7638fba2d68f464`. [Original source](https://github.com/yang-mills-group/OpenAI-YM-20261028/tree/3456e5e75cf8d4cd558955a5c7638fba2d68f464) · [Upstream license](OCTOBER-LICENSE.txt) · [Upstream notices](OCTOBER-NOTICE.txt)
+
 The [shooting and refinement calculation](selected_wilson_shooting_and_refinement.md) follows the bare Wilson integral to the two ordered limits of the inverse coupling. The [finite-step calculation](marked_course_response.md) uses the Haar-normalized kernel on the actual marked insertions. The [phase construction](phase_character_reconstruction.md) identifies products of character expectations with the mixed ground-space pairing. On the same fields, the [two-cluster calculation](reflected_two_cluster_ope.md) gives the reflected Gram bound when both clusters shrink.
 
 The [adjacent-scale calculation](adjacent_coupling_limit.md) recovers the finite-difference coefficient of the coupling at actual inverse spacings. The [funded-run exercise](funded_wilson_endpoints.md) recovers the three reviewed endpoints, the analytic and detailed construction, and the concrete $SU(2)$ theorem, together with the secant bound on the same extracted inverse coupling. The [archive review](published_object_review.json) compiled 43 committee modules. All 43 compiler logs match their published copies. The [seven worked examples](published_object_examples.json) reproduce 57 printed axiom reports.
