@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "submission_revision": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "lean": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "source": "OctoberContinuum.lean",
+  "source_sha256": "e5046cd7ccfeb804751a692603e334f45c29c96c5c098dcfaea6cd8ee448ea18",
+  "exit": 0,
+  "log_sha256": "b091e84aaf027f7f8a0169ca432e3f0a293f938e1901065422323ee2527e300f",
+  "axioms": {
+    "OctoberRecovery.continuum_with_position_tests": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.continuum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.celestial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.core_point": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.regulator_comparison": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "object_sha256": "2d61966b3a4d494322e7acaad6cedd8bdb8e916215670cb5525781fc3d0bd2b9"
+}

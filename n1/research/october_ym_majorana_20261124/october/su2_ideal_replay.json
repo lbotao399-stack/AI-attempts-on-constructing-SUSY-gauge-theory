@@ -1,0 +1,52 @@
+{
+  "status": "passed",
+  "scope": "Original defining-representation real matrix Lie ideals, noncommutativity, and the exact public YangMills.su2Simple proposition.",
+  "submitted_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "lean": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "archive_objects_manifest_sha256": "423f27512e6533da940e4e5893034bfd713a7fbeb086dd6b5f09547f23cf7ffc",
+  "source_run": "manifest-20261125T155145Z",
+  "modules": {
+    "SU2Ideal": {
+      "source_sha256": "e17ed1d2fbd0460bf48cd90dfe5a2f49d98800ffa026c92ea96d32aca5a28419",
+      "exit": 0,
+      "log_sha256": "c9d758262028d23ea6bb38fa2bda902aba0f81c93b34b8f38b6eae99c345dccd",
+      "axioms": {
+        "OctoberRecovery.SU2.matrix_double_commutator": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.SU2.ideal_of_nonzero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.SU2.defining_lie_simple": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "eb18f34e28282925b8f0064619af4dfff9cd013981b083fd3d4a2d1931f6b1dd"
+    },
+    "OctoberSU2Simple": {
+      "source_sha256": "1105158fbb36ad0495ee20725eb7c670639eebc7744a6af3fefde731778127c9",
+      "exit": 0,
+      "log_sha256": "3efc6db5ea4747fd1bb49f3cb38e13ec65fc51639d38cf0e0deab2acb577e435",
+      "axioms": {
+        "OctoberRecovery.su2_simple": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "f211f76419df96747bbe6c27da4efe9d4af500d3d261a300c44741ad328f30bb"
+    }
+  },
+  "source_checks": {
+    "upstream_simple_declarations_absent_from_foundation": true,
+    "public_type_literal_match": true,
+    "direct_public_proof_uses_local_classification": true
+  },
+  "submission_sources_manifest_sha256": "7b4aefb2b7554495342c87ae9123e3e4137d02f0c03a08ed3eefe5988f4d9329"
+}
