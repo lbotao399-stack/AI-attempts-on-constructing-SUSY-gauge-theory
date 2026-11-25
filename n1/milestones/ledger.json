@@ -313,6 +313,17 @@
         "native_corners": 0,
         "wilson_majorana": 0
       }
+    },
+    {
+      "commit": "270710e6ce458e376997b17bdf79bb1b84af8bbe",
+      "previous_assessment": "e27bc520247e9b16d5e4d74d503b0c3f41e6364c",
+      "previous_assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b",
+      "summary": "The original signed Wilson source hierarchy has a positive local polynomial approximation throughout the explicit noncritical mass window. Native physical low-mode estimates reach subextensive logarithmic charges, and the original separated site masses detect the optimal charge-one action scale at simultaneous cold coupling. The Wilson physical Ward zero and unconditioned interacting critical-source norm remain open. Route scores are 34, 34 and 40.",
+      "route_point_deltas": {
+        "native_original": 0,
+        "native_corners": 0,
+        "wilson_majorana": 0
+      }
     }
   ],
   "evidence_branches": [
@@ -465,6 +476,12 @@
       "commit": "bbccc42c684b547773c7362c1375eb33316516be",
       "state_at_assessment": "open",
       "branch": "work/27-october-ym-majorana"
+    },
+    {
+      "pull_request": 53,
+      "commit": "270710e6ce458e376997b17bdf79bb1b84af8bbe",
+      "state_at_assessment": "open",
+      "branch": "work/27-october-ym-majorana"
     }
   ],
   "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with a complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
@@ -537,13 +554,13 @@
       "milestone": "B08",
       "route": "wilson_majorana",
       "deliverable": "Establish the gauge-invariant soft-mass zero on the interacting trajectory at fixed renormalization scale, together with the required physical-source bounds there.",
-      "reason": "Reflected original Wilson mass and mixing probes are linearly independent at fixed physical time in the proved signed interval. The fitted unprojected mass is positive on a shrinking physical separation, with leading coefficient 72 at inverse fourth power of the fine separation. Its sign on both sides of a critical zero at fixed physical scale remains open."
+      "reason": "The explicit planar-link interval has a diverging physical odd gap. Controlled reflected Grams and near-critical bare-mass selection still leave the location and signs of a zero of the prescribed physical Ward estimator open."
     },
     {
       "milestone": "C14",
       "route": "wilson_majorana",
       "deliverable": "Control the first near-zero pairs, all source degrees and composite insertions at the Ward mass on physical logarithmic running with the original signed partition.",
-      "reason": "The complete signed hierarchy obeys the previously reviewed prescribed-terminal estimates on their negative mass windows. On the explicit very weak Ward sequence every original fine source tensor is controlled against arbitrary bounded gauge spectators with its original physical denominator. At physical logarithmic running, including negative masses of order the squared coupling, a spectral-count inequality suppresses high multiplicities of small singular pairs. The first pairs and critical signed normalization on that sequence remain open."
+      "reason": "The original signed theory admits a local positive polynomial gauge action for all fixed gluino degrees in its strict noncritical interval. At the actual Ward zero the signed determinant and all physical infrared source sectors need a common estimate."
     },
     {
       "milestone": "C15",
@@ -567,7 +584,7 @@
       "milestone": "C14",
       "route": "native_corners",
       "deliverable": "Bound the exact finite-rank positive-mass probe partition ratio uniformly at fixed physical source resolution under this route's own gauge law.",
-      "reason": "The new identity packages every source coefficient and saturation sector into one positive ratio, whose endpoint bound remains open."
+      "reason": "Large-charge logarithmic sector estimates and sharp separated fixed-charge activation on simultaneous cold trajectories retain the near-zero modes. The massless denominator and the full source ratio over the unconditioned logarithmic law still need control."
     },
     {
       "milestone": "B02",
@@ -7396,6 +7413,166 @@
       "pull_request": 53,
       "kind": "proof_note",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bbccc42c684b547773c7362c1375eb33316516be/n1/research/october_ym_majorana_20261124/wilson/signed_window/mesoscopic_shear_spectrum.md"
+    },
+    {
+      "id": "270710e6ce458e376997b17bdf79bb1b84af8bbe:n1/research/october_ym_majorana_20261124/wilson/signed_window/planar_wilson_link_density.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/planar_wilson_link_density.md",
+      "commit": "270710e6ce458e376997b17bdf79bb1b84af8bbe",
+      "blob_sha": "b6a31fe6f42e68f840ae04b9ef3bc471e527e996",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/270710e6ce458e376997b17bdf79bb1b84af8bbe/n1/research/october_ym_majorana_20261124/wilson/signed_window/planar_wilson_link_density.md"
+    },
+    {
+      "id": "270710e6ce458e376997b17bdf79bb1b84af8bbe:n1/research/october_ym_majorana_20261124/wilson/signed_window/planar_wilson_link_density_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/planar_wilson_link_density_review.md",
+      "commit": "270710e6ce458e376997b17bdf79bb1b84af8bbe",
+      "blob_sha": "ff6ef6bbc0e83e4b5129b86fd55b55d47f3af62c",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/270710e6ce458e376997b17bdf79bb1b84af8bbe/n1/research/october_ym_majorana_20261124/wilson/signed_window/planar_wilson_link_density_review.md"
+    },
+    {
+      "id": "270710e6ce458e376997b17bdf79bb1b84af8bbe:n1/research/october_ym_majorana_20261124/wilson/signed_window/verify_planar_link_density.py",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/verify_planar_link_density.py",
+      "commit": "270710e6ce458e376997b17bdf79bb1b84af8bbe",
+      "blob_sha": "adef5efaea0a61986e547cbcbe70b62f6d0b6777",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/270710e6ce458e376997b17bdf79bb1b84af8bbe/n1/research/october_ym_majorana_20261124/wilson/signed_window/verify_planar_link_density.py"
+    },
+    {
+      "id": "270710e6ce458e376997b17bdf79bb1b84af8bbe:n1/research/october_ym_majorana_20261124/wilson/signed_window/mean_spatial_plaquette_gap_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/mean_spatial_plaquette_gap_review.md",
+      "commit": "270710e6ce458e376997b17bdf79bb1b84af8bbe",
+      "blob_sha": "0d9703da504f68054a11e9fa42abd81c334b4fab",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/270710e6ce458e376997b17bdf79bb1b84af8bbe/n1/research/october_ym_majorana_20261124/wilson/signed_window/mean_spatial_plaquette_gap_review.md"
+    },
+    {
+      "id": "270710e6ce458e376997b17bdf79bb1b84af8bbe:n1/research/october_ym_majorana_20261124/wilson/signed_window/near_threshold_spatial_box_comparison_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/near_threshold_spatial_box_comparison_review.md",
+      "commit": "270710e6ce458e376997b17bdf79bb1b84af8bbe",
+      "blob_sha": "696b750a315a1c5468bfe7bef072243c74e32abc",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/270710e6ce458e376997b17bdf79bb1b84af8bbe/n1/research/october_ym_majorana_20261124/wilson/signed_window/near_threshold_spatial_box_comparison_review.md"
+    },
+    {
+      "id": "270710e6ce458e376997b17bdf79bb1b84af8bbe:n1/research/october_ym_majorana_20261124/wilson/signed_window/polynomial_bosonic_source_reduction.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/polynomial_bosonic_source_reduction.md",
+      "commit": "270710e6ce458e376997b17bdf79bb1b84af8bbe",
+      "blob_sha": "d18cf763538b738dbd743608aedbea3458b47ab9",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/270710e6ce458e376997b17bdf79bb1b84af8bbe/n1/research/october_ym_majorana_20261124/wilson/signed_window/polynomial_bosonic_source_reduction.md"
+    },
+    {
+      "id": "270710e6ce458e376997b17bdf79bb1b84af8bbe:n1/research/october_ym_majorana_20261124/wilson/signed_window/polynomial_bosonic_source_reduction_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/polynomial_bosonic_source_reduction_review.md",
+      "commit": "270710e6ce458e376997b17bdf79bb1b84af8bbe",
+      "blob_sha": "6d1125b5f952c06c491258d945b2c3b4c3ec9e76",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/270710e6ce458e376997b17bdf79bb1b84af8bbe/n1/research/october_ym_majorana_20261124/wilson/signed_window/polynomial_bosonic_source_reduction_review.md"
+    },
+    {
+      "id": "270710e6ce458e376997b17bdf79bb1b84af8bbe:n1/research/october_ym_majorana_20261124/wilson/signed_window/spacetime_pinned_signed_hierarchy_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/spacetime_pinned_signed_hierarchy_review.md",
+      "commit": "270710e6ce458e376997b17bdf79bb1b84af8bbe",
+      "blob_sha": "737ff63436aab9882bdfc616180d874ec0359b8c",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/270710e6ce458e376997b17bdf79bb1b84af8bbe/n1/research/october_ym_majorana_20261124/wilson/signed_window/spacetime_pinned_signed_hierarchy_review.md"
+    },
+    {
+      "id": "270710e6ce458e376997b17bdf79bb1b84af8bbe:n1/research/october_ym_majorana_20261124/native/infrared/higher_charge_phase_zero_bundles_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/higher_charge_phase_zero_bundles_review.md",
+      "commit": "270710e6ce458e376997b17bdf79bb1b84af8bbe",
+      "blob_sha": "d327012edef41c1bbcdd554764892de5299eeaad",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/270710e6ce458e376997b17bdf79bb1b84af8bbe/n1/research/october_ym_majorana_20261124/native/infrared/higher_charge_phase_zero_bundles_review.md"
+    },
+    {
+      "id": "270710e6ce458e376997b17bdf79bb1b84af8bbe:n1/research/october_ym_majorana_20261124/native/infrared/higher_charge_site_mass_gap_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/higher_charge_site_mass_gap_review.md",
+      "commit": "270710e6ce458e376997b17bdf79bb1b84af8bbe",
+      "blob_sha": "ffcec8bfff13444b77897fd7a3c06c9eb8c91e92",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/270710e6ce458e376997b17bdf79bb1b84af8bbe/n1/research/october_ym_majorana_20261124/native/infrared/higher_charge_site_mass_gap_review.md"
+    },
+    {
+      "id": "270710e6ce458e376997b17bdf79bb1b84af8bbe:n1/research/october_ym_majorana_20261124/native/infrared/logarithmic_gluino_zero_density_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/logarithmic_gluino_zero_density_review.md",
+      "commit": "270710e6ce458e376997b17bdf79bb1b84af8bbe",
+      "blob_sha": "ef482eeb0d708e184152bf75cd4b5ebbea18f562",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/270710e6ce458e376997b17bdf79bb1b84af8bbe/n1/research/october_ym_majorana_20261124/native/infrared/logarithmic_gluino_zero_density_review.md"
+    },
+    {
+      "id": "270710e6ce458e376997b17bdf79bb1b84af8bbe:n1/research/october_ym_majorana_20261124/native/infrared/logarithmic_phase_kernel_profiles_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/logarithmic_phase_kernel_profiles_review.md",
+      "commit": "270710e6ce458e376997b17bdf79bb1b84af8bbe",
+      "blob_sha": "22c580faed9655d2c37c3b0890b0100ca45ba806",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/270710e6ce458e376997b17bdf79bb1b84af8bbe/n1/research/october_ym_majorana_20261124/native/infrared/logarithmic_phase_kernel_profiles_review.md"
+    },
+    {
+      "id": "270710e6ce458e376997b17bdf79bb1b84af8bbe:n1/research/october_ym_majorana_20261124/native/infrared/subextensive_logarithmic_gluino_count_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/subextensive_logarithmic_gluino_count_review.md",
+      "commit": "270710e6ce458e376997b17bdf79bb1b84af8bbe",
+      "blob_sha": "d9c670374dc6f9b6659d1ffd61c2f56b5919bb55",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/270710e6ce458e376997b17bdf79bb1b84af8bbe/n1/research/october_ym_majorana_20261124/native/infrared/subextensive_logarithmic_gluino_count_review.md"
+    },
+    {
+      "id": "270710e6ce458e376997b17bdf79bb1b84af8bbe:n1/research/october_ym_majorana_20261124/native/infrared/simultaneous_separated_charge_one_radius.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/simultaneous_separated_charge_one_radius.md",
+      "commit": "270710e6ce458e376997b17bdf79bb1b84af8bbe",
+      "blob_sha": "3bc1c551dd4dfd2f52ae99e0caa65afeee65dd46",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/270710e6ce458e376997b17bdf79bb1b84af8bbe/n1/research/october_ym_majorana_20261124/native/infrared/simultaneous_separated_charge_one_radius.md"
+    },
+    {
+      "id": "270710e6ce458e376997b17bdf79bb1b84af8bbe:n1/research/october_ym_majorana_20261124/native/infrared/simultaneous_separated_charge_one_radius_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/simultaneous_separated_charge_one_radius_review.md",
+      "commit": "270710e6ce458e376997b17bdf79bb1b84af8bbe",
+      "blob_sha": "c576d36482d8a049795ae0a7d0d420a26944c61a",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/270710e6ce458e376997b17bdf79bb1b84af8bbe/n1/research/october_ym_majorana_20261124/native/infrared/simultaneous_separated_charge_one_radius_review.md"
+    },
+    {
+      "id": "270710e6ce458e376997b17bdf79bb1b84af8bbe:n1/research/october_ym_majorana_20261124/native/infrared/massless_charge_one_optimal_trial_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/massless_charge_one_optimal_trial_review.md",
+      "commit": "270710e6ce458e376997b17bdf79bb1b84af8bbe",
+      "blob_sha": "86bbb2e7e64166ee8172d73f5a01cb86176acc53",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/270710e6ce458e376997b17bdf79bb1b84af8bbe/n1/research/october_ym_majorana_20261124/native/infrared/massless_charge_one_optimal_trial_review.md"
     }
   ],
   "milestones": [
@@ -9364,7 +9541,7 @@
         },
         "wilson_majorana": {
           "status": "partial",
-          "closure_note": "The separated gauge-invariant two-current Ward condition has a simple zero in the original thermal measure. Its weak-coupling limit at physical time fraction one quarter has an explicitly computed negative displacement of order the fourth inverse power of the lattice extent. The same limit holds on a simultaneous sequence with doubly exponentially small coupling. Smooth physical gluino tests and contractible Wilson loops there have the free thermal limits. The separate two-hop mass has a different leading shift from the published axial and supersymmetry subtraction. At logarithmic coupling the positive three-axis singlet axial zero has an order-gauge-coupling-squared displacement from its exact free zero. On the controlled negative-mass interval, a separated pseudoscalar projection measures the same additive coefficient. The positive branch suppresses widely separated odd-gluino sources. The tested physical separation shrinks in both constructions. For the unprojected reflected full-current fit the Gram determinant is positive at fixed physical times in the established sign interval. The displacement is positive with coefficient 72 at growing fine separations on a slow sequence of vanishing physical lengths.",
+          "closure_note": "The separated gauge-invariant two-current Ward condition has a simple zero in the original thermal measure. Its weak-coupling limit at physical time fraction one quarter has an explicitly computed negative displacement of order the fourth inverse power of the lattice extent. The same limit holds on a simultaneous sequence with doubly exponentially small coupling. Smooth physical gluino tests and contractible Wilson loops there have the free thermal limits. The separate two-hop mass has a different leading shift from the published axial and supersymmetry subtraction. At logarithmic coupling the positive three-axis singlet axial zero has an order-gauge-coupling-squared displacement from its exact free zero. On the controlled negative-mass interval, a separated pseudoscalar projection measures the same additive coefficient. The positive branch suppresses widely separated odd-gluino sources. The tested physical separation shrinks in both constructions. For the unprojected reflected full-current fit the Gram determinant is positive at fixed physical times in the established sign interval. The displacement is positive with coefficient 72 at growing fine separations on a slow sequence of vanishing physical lengths. At fixed 0 ≤ −βm < 1/(72√(3(5/2+π/(2√3)))), the signed Wilson odd-sector energy has a diverging physical lower bound. The fitted Ward mass still requires a physical-scale sign bracket.",
           "closure_evidence": [],
           "hypothesis_checks": [],
           "excluded_claims": [],
@@ -9572,6 +9749,26 @@
           "source": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/wilson/signed_window/spatial_gap_temporal_fugacity_review.md",
           "sections": "The result with its stated measure, normalization and scale.",
           "scope": "Dynamical lower bound on the odd physical energy at zero bare mass using the two temporal spin seams."
+        },
+        {
+          "source": "270710e6ce458e376997b17bdf79bb1b84af8bbe:n1/research/october_ym_majorana_20261124/wilson/signed_window/planar_wilson_link_density.md",
+          "sections": "The result with its stated measure, normalization and scale.",
+          "scope": "An explicit negative bare-mass interval has a diverging physical odd-energy lower bound at logarithmic running."
+        },
+        {
+          "source": "270710e6ce458e376997b17bdf79bb1b84af8bbe:n1/research/october_ym_majorana_20261124/wilson/signed_window/planar_wilson_link_density_review.md",
+          "sections": "The result with its stated measure, normalization and scale.",
+          "scope": "Independent Gaussian evaluation, Hopf quotient, sphere-cap constant and resulting bare-mass interval."
+        },
+        {
+          "source": "270710e6ce458e376997b17bdf79bb1b84af8bbe:n1/research/october_ym_majorana_20261124/wilson/signed_window/verify_planar_link_density.py",
+          "sections": "The result with its stated measure, normalization and scale.",
+          "scope": "Exact Hermite and Sturm check for the quartic evaluation kernel."
+        },
+        {
+          "source": "270710e6ce458e376997b17bdf79bb1b84af8bbe:n1/research/october_ym_majorana_20261124/wilson/signed_window/mean_spatial_plaquette_gap_review.md",
+          "sections": "The result with its stated measure, normalization and scale.",
+          "scope": "Integrated three-face probability with an explicitly shrinking slack at the exclusion endpoint."
         }
       ],
       "dependencies": [
@@ -9580,7 +9777,7 @@
         "A09"
       ],
       "input_notes": [],
-      "current_gap": "A reflected Wilson Gram has two-sided logarithmic bounds at all physical gaps for masses arbitrarily close to each critical-size target. The spatially summed single-spectator fit is singular exactly at the thermal antipode and generically defined at eligible off-antipodal times. Its signed physical Ward zero remains open.",
+      "current_gap": "The Wilson odd excitation has divergent physical energy throughout the explicit negative bare-mass interval of the planar link estimate. The two-spectator Gram has controlled normalization near each critical-size real mass. A sign change of the fitted Ward mass at one fixed physical separation, with control at its zero, remains open.",
       "next_action": "Bound the sign of the unprojected Ward mass on opposite sides of a zero at the same fixed physical separation and control physically rescaled source insertions there.",
       "scope_note": "",
       "difficulty": "major nonperturbative theorem"
@@ -13682,7 +13879,7 @@
       "routes": {
         "native_original": {
           "status": "partial",
-          "closure_note": "The complete native exterior source norm equals a positive finite-rank-mass weight, including every exact kernel and saturated coefficient. Integration reduces the desired bound to a ratio of that probe partition function and this route's own massless partition. The strictly positive probe-mass comparison degenerates at the zero endpoint; no cutoff-uniform ratio bound is proved.",
+          "closure_note": "The complete native exterior source norm equals a positive finite-rank-mass weight, including every exact kernel and saturated coefficient. Integration reduces the desired bound to a ratio of that probe partition function and this route's own massless partition. The strictly positive probe-mass comparison degenerates at the zero endpoint; no cutoff-uniform ratio bound is proved. The complete positive cell source has quantitative low-mode counts at admitted extensive and subextensive logarithmic charges, while physical separated chiral masses detect the sharp fixed-charge scale at simultaneous cold coupling.",
           "closure_evidence": [],
           "hypothesis_checks": [],
           "excluded_claims": [],
@@ -13691,7 +13888,7 @@
         },
         "native_corners": {
           "status": "partial",
-          "closure_note": "The complete native exterior source norm equals a positive finite-rank-mass weight, including every exact kernel and saturated coefficient. Integration reduces the desired bound to a ratio of that probe partition function and this route's own massless partition. The strictly positive probe-mass comparison degenerates at the zero endpoint; no cutoff-uniform ratio bound is proved.",
+          "closure_note": "The complete native exterior source norm equals a positive finite-rank-mass weight, including every exact kernel and saturated coefficient. Integration reduces the desired bound to a ratio of that probe partition function and this route's own massless partition. The strictly positive probe-mass comparison degenerates at the zero endpoint; no cutoff-uniform ratio bound is proved. This measure separately satisfies the reviewed logarithmic high-charge gluino estimates and the simultaneous cold separated chiral-mass activation bounds.",
           "closure_evidence": [],
           "hypothesis_checks": [],
           "excluded_claims": [],
@@ -13700,7 +13897,7 @@
         },
         "wilson_majorana": {
           "status": "partial",
-          "closure_note": "The complete signed hierarchy obeys the previously reviewed prescribed-terminal estimates on their negative mass windows. On the explicit very weak Ward sequence every original fine source tensor is controlled against arbitrary bounded gauge spectators with its original physical denominator. At physical logarithmic running, including negative masses of order the squared coupling, a spectral-count inequality suppresses high multiplicities of small singular pairs. The first pairs and critical signed normalization on that sequence remain open.",
+          "closure_note": "The complete signed hierarchy obeys the previously reviewed prescribed-terminal estimates on their negative mass windows. On the explicit very weak Ward sequence every original fine source tensor is controlled against arbitrary bounded gauge spectators with its original physical denominator. At physical logarithmic running, including negative masses of order the squared coupling, a spectral-count inequality suppresses high multiplicities of small singular pairs. The first pairs and critical signed normalization on that sequence remain open. At each fixed degree in the explicit strict noncritical interval the new positive polynomial approximation controls arbitrary bounded gauge spectators and polynomially growing source rows with error smaller than every inverse power.",
           "closure_evidence": [],
           "hypothesis_checks": [],
           "excluded_claims": [
@@ -14136,6 +14333,51 @@
           "source": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/native/infrared/higher_charge_action_gap_review.md",
           "sections": "The result with its stated measure, normalization and scale.",
           "scope": "Independent checks of higher-charge stability, compactness, energy scaling and Dirac resolvent convergence."
+        },
+        {
+          "source": "270710e6ce458e376997b17bdf79bb1b84af8bbe:n1/research/october_ym_majorana_20261124/wilson/signed_window/near_threshold_spatial_box_comparison_review.md",
+          "sections": "The result with its stated measure, normalization and scale.",
+          "scope": "All signed degrees at a fixed box threshold even when the remaining accretive margin is exponentially small."
+        },
+        {
+          "source": "270710e6ce458e376997b17bdf79bb1b84af8bbe:n1/research/october_ym_majorana_20261124/wilson/signed_window/polynomial_bosonic_source_reduction.md",
+          "sections": "The result with its stated measure, normalization and scale.",
+          "scope": "Positive finite-range polynomial gauge action and integrated approximation for each fixed original source degree in the stated strict noncritical mass range."
+        },
+        {
+          "source": "270710e6ce458e376997b17bdf79bb1b84af8bbe:n1/research/october_ym_majorana_20261124/wilson/signed_window/polynomial_bosonic_source_reduction_review.md",
+          "sections": "The result with its stated measure, normalization and scale.",
+          "scope": "Review of the full signed normalization, bad set, covariance degree and arbitrary gauge spectators."
+        },
+        {
+          "source": "270710e6ce458e376997b17bdf79bb1b84af8bbe:n1/research/october_ym_majorana_20261124/wilson/signed_window/spacetime_pinned_signed_hierarchy_review.md",
+          "sections": "The result with its stated measure, normalization and scale.",
+          "scope": "Original signed hierarchy under the specified spacetime pinning or readout conditions."
+        },
+        {
+          "source": "270710e6ce458e376997b17bdf79bb1b84af8bbe:n1/research/october_ym_majorana_20261124/native/infrared/higher_charge_phase_zero_bundles_review.md",
+          "sections": "The result with its stated measure, normalization and scale.",
+          "scope": "A common complement gap over all boundary phases on fixed, nonrepresentable higher-charge optimal sublevels."
+        },
+        {
+          "source": "270710e6ce458e376997b17bdf79bb1b84af8bbe:n1/research/october_ym_majorana_20261124/native/infrared/higher_charge_site_mass_gap_review.md",
+          "sections": "The result with its stated measure, normalization and scale.",
+          "scope": "Actual separated physical site masses detect all obligatory modes in these higher-charge sublevels."
+        },
+        {
+          "source": "270710e6ce458e376997b17bdf79bb1b84af8bbe:n1/research/october_ym_majorana_20261124/native/infrared/logarithmic_gluino_zero_density_review.md",
+          "sections": "The result with its stated measure, normalization and scale.",
+          "scope": "Cellwise total variation of the actual adjoint kernel density at extensive charge and logarithmic coupling."
+        },
+        {
+          "source": "270710e6ce458e376997b17bdf79bb1b84af8bbe:n1/research/october_ym_majorana_20261124/native/infrared/logarithmic_phase_kernel_profiles_review.md",
+          "sections": "The result with its stated measure, normalization and scale.",
+          "scope": "All phases and fixed local trace-class compressions in extensive-charge sectors."
+        },
+        {
+          "source": "270710e6ce458e376997b17bdf79bb1b84af8bbe:n1/research/october_ym_majorana_20261124/native/infrared/subextensive_logarithmic_gluino_count_review.md",
+          "sections": "The result with its stated measure, normalization and scale.",
+          "scope": "Opposite-chiral low states at subextensive charges above the volume times coupling-squared scale."
         }
       ],
       "dependencies": [
@@ -14143,7 +14385,7 @@
         "C10"
       ],
       "input_notes": [],
-      "current_gap": "At every prescribed critical-size Wilson mass the log absolute-to-signed normalization is bounded by a constant times the volume times the inverse stiffness to the power 3/2, up to squared logarithms. Fixed native physical quartets capture the separated mass susceptibilities up to any prescribed superpolynomial loss. The full physical source upper bound in the massless gauge ensemble remains open.",
+      "current_gap": "The signed Wilson hierarchy at each fixed source degree has a positive local polynomial approximation with error smaller than every inverse power in its strict noncritical mass interval. Native physical zero and low modes are controlled in extensive and admitted subextensive logarithmic-charge source sectors. The physical source norm at the Wilson Ward zero and the corresponding native unconditioned massless normalization remain open.",
       "next_action": "Establish a signed cancellation or an absolute source-weighted bound on the first singular pairs at the interacting physical mass.",
       "scope_note": "",
       "difficulty": "major nonperturbative analytic bottleneck"
@@ -14508,6 +14750,21 @@
           "source": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/native/infrared/simultaneous_massive_charge_one_radius_review.md",
           "sections": "The result with its stated measure, normalization and scale.",
           "scope": "Independent check of the sector heat determinant and the fine-charge partition estimate."
+        },
+        {
+          "source": "270710e6ce458e376997b17bdf79bb1b84af8bbe:n1/research/october_ym_majorana_20261124/native/infrared/simultaneous_separated_charge_one_radius.md",
+          "sections": "The result with its stated measure, normalization and scale.",
+          "scope": "Vacuum-normalized charge-one separated site-mass activation at the optimal scale on a simultaneous cold trajectory."
+        },
+        {
+          "source": "270710e6ce458e376997b17bdf79bb1b84af8bbe:n1/research/october_ym_majorana_20261124/native/infrared/simultaneous_separated_charge_one_radius_review.md",
+          "sections": "The result with its stated measure, normalization and scale.",
+          "scope": "Independent local quantitative continuation and original site-average estimates on the trial cube."
+        },
+        {
+          "source": "270710e6ce458e376997b17bdf79bb1b84af8bbe:n1/research/october_ym_majorana_20261124/native/infrared/massless_charge_one_optimal_trial_review.md",
+          "sections": "The result with its stated measure, normalization and scale.",
+          "scope": "Uniform-site and scalar saturation with the original chiral gap at the optimal trial scale."
         }
       ],
       "dependencies": [
@@ -14749,6 +15006,11 @@
           "source": "bbccc42c684b547773c7362c1375eb33316516be:n1/research/october_ym_majorana_20261124/wilson/signed_window/mesoscopic_shear_spectrum_review.md",
           "sections": "The result with its stated measure, normalization and scale.",
           "scope": "The signed stress shear spectrum at shrinking physical separations."
+        },
+        {
+          "source": "270710e6ce458e376997b17bdf79bb1b84af8bbe:n1/research/october_ym_majorana_20261124/wilson/signed_window/polynomial_bosonic_source_reduction.md",
+          "sections": "The result with its stated measure, normalization and scale.",
+          "scope": "Every fixed source degree, polynomially bounded external rows and bounded gauge spectators, at the specified bare masses and cutoff trajectory."
         }
       ],
       "dependencies": [
