@@ -32,7 +32,7 @@ The official Comparator accepted the submitted `YangMills.jointExistence` proof 
 
 The same official Comparator accepted the committee’s combined theorem and its common OPE theorem on freshly compiled challenge and solution roots. The combined reference imports the submitted construction. The five-module OPE reference excludes both the construction and the solution check. [All three Comparator verdicts](three_endpoint_comparator_replay.json) · [OPE verifier output](ope_comparator_replay.txt) · [Combined acceptance receipt](acceptance_comparator_replay.json)
 
-The [independent source build](source_object_comparison.md) also compares recompiled public objects with the authenticated release. For files that differ at the byte level it checks every kernel declaration, including theorem bodies, binder annotations and recursor rules.
+The independent source build reproduced all 9,470 public project modules. Exactly 8,426 match the release byte for byte. Changing the recorded absolute source path and relocating the resulting pointers accounts for every byte in the other 1,044. The complete rebuilt manifest matches the digest predicted from the release. [Source comparison and receipts](source_object_comparison.md)
 
 The [stationary determinant calculation](stationary_determinant.md) recovers the Wilson one-loop coefficient from the separate vector and ghost vertices and bounds the error on every interior shell of the same kernel that records the finite-torus determinant.
 
