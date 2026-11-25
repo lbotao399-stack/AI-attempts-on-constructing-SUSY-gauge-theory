@@ -412,6 +412,17 @@
         "native_corners": 0,
         "wilson_majorana": 0
       }
+    },
+    {
+      "commit": "8f1cf45b377987b6d524a7955705ade2403be1d7",
+      "previous_assessment": "567bd132bb5453fd89f3acb4649ff4bd601e2514",
+      "previous_assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b",
+      "summary": "On cofinal even box tilings every fixed negative Wilson mass coefficient strictly below the one-loop magnitude has controlled original signed first pairs and all cofactor degrees. Its physical odd sources decouple. The mass and first-pair controls at a propagating Ward zero remain open. Native chiral transmission and quartet bounds retain their stated scope.",
+      "route_point_deltas": {
+        "native_original": 0,
+        "native_corners": 0,
+        "wilson_majorana": 0
+      }
     }
   ],
   "evidence_branches": [
@@ -618,6 +629,12 @@
       "commit": "4495356872452197b5a78491c925bfbf2a899838",
       "state_at_assessment": "open",
       "branch": "work/27-october-ym-majorana"
+    },
+    {
+      "pull_request": 53,
+      "commit": "8f1cf45b377987b6d524a7955705ade2403be1d7",
+      "state_at_assessment": "open",
+      "branch": "work/27-october-ym-majorana"
     }
   ],
   "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with a complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
@@ -690,13 +707,13 @@
       "milestone": "B08",
       "route": "wilson_majorana",
       "deliverable": "Establish the gauge-invariant soft-mass zero on the interacting trajectory at fixed renormalization scale, together with the required physical-source bounds there.",
-      "reason": "At every prescribed vanishing bare mass the original zero-spatial-momentum three-source Gram has a subextensive quantitative lower bound at all disjoint gaps. The spin-summed Ward time slope is strictly negative at the one-third time fraction. The signed fitted mass numerator still needs a sign bracket and propagation at physical resolution on the critical sequence."
+      "reason": "Nonzero supersymmetric translations require a negative Wilson displacement at least as large as the one-loop coefficient to leading order on the proved cofinal refinements. A shrinking-distance signed mass zero can attain that coefficient with null odd physical states. An interacting fixed-physical-separation Ward zero with propagation remains open."
     },
     {
       "milestone": "C14",
       "route": "wilson_majorana",
       "deliverable": "Control the first near-zero pairs, all source degrees and composite insertions at the Ward mass on physical logarithmic running with the original signed partition.",
-      "reason": "At prescribed negative Wilson masses, small pairs have a subextensive absolute probability cost, and separated opposite Pfaffian signs occur near action eight pi squared. The original signed normalization of all physical rows at the mass selected by the Ward condition remains open."
+      "reason": "The original normalization and every original source comass are controlled on the proved cofinal refinements throughout each strict interval below the one-loop displacement. The separated odd physical words vanish there. The endpoint or further displacement selected by a propagating interacting Ward condition still requires first-pair control."
     },
     {
       "milestone": "C15",
@@ -8929,6 +8946,166 @@
       "pull_request": 53,
       "kind": "verification_record",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4495356872452197b5a78491c925bfbf2a899838/n1/research/october_ym_majorana_20261124/october/calibrated_trace_remainder_replay.json"
+    },
+    {
+      "id": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_dirac_maxwell_edge.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_dirac_maxwell_edge.md",
+      "commit": "8f1cf45b377987b6d524a7955705ade2403be1d7",
+      "blob_sha": "c52ecb18a387c07ca80cf28e9cce8319d9a7f67e",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f1cf45b377987b6d524a7955705ade2403be1d7/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_dirac_maxwell_edge.md"
+    },
+    {
+      "id": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_dirac_maxwell_edge_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_dirac_maxwell_edge_review.md",
+      "commit": "8f1cf45b377987b6d524a7955705ade2403be1d7",
+      "blob_sha": "024f5dad7f426f1120f2518503c75768390fd6ad",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f1cf45b377987b6d524a7955705ade2403be1d7/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_dirac_maxwell_edge_review.md"
+    },
+    {
+      "id": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_signed_chessboard.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_signed_chessboard.md",
+      "commit": "8f1cf45b377987b6d524a7955705ade2403be1d7",
+      "blob_sha": "f2f17d338387bba7ef075c905fcffe116fae9151",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f1cf45b377987b6d524a7955705ade2403be1d7/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_signed_chessboard.md"
+    },
+    {
+      "id": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_signed_chessboard_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_signed_chessboard_review.md",
+      "commit": "8f1cf45b377987b6d524a7955705ade2403be1d7",
+      "blob_sha": "ac1c62074de335b7338d19a31d90f461d78eed5d",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f1cf45b377987b6d524a7955705ade2403be1d7/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_signed_chessboard_review.md"
+    },
+    {
+      "id": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_signed_half_plane.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_signed_half_plane.md",
+      "commit": "8f1cf45b377987b6d524a7955705ade2403be1d7",
+      "blob_sha": "b527e673dab92dc34ee41c9c456a02976f8f50c3",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f1cf45b377987b6d524a7955705ade2403be1d7/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_signed_half_plane.md"
+    },
+    {
+      "id": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_signed_half_plane_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_signed_half_plane_review.md",
+      "commit": "8f1cf45b377987b6d524a7955705ade2403be1d7",
+      "blob_sha": "39ac9310abf98655f04eacefa4c326acb6d15d68",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f1cf45b377987b6d524a7955705ade2403be1d7/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_signed_half_plane_review.md"
+    },
+    {
+      "id": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_signed_magnetic_strings.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_signed_magnetic_strings.md",
+      "commit": "8f1cf45b377987b6d524a7955705ade2403be1d7",
+      "blob_sha": "6ee311fd6e8f89c8ddd35ee8c83eff56cc616e4c",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f1cf45b377987b6d524a7955705ade2403be1d7/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_signed_magnetic_strings.md"
+    },
+    {
+      "id": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_signed_magnetic_strings_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_signed_magnetic_strings_review.md",
+      "commit": "8f1cf45b377987b6d524a7955705ade2403be1d7",
+      "blob_sha": "2e7b5b6627d3e4e5e99fcbc598ca144c842eb12d",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f1cf45b377987b6d524a7955705ade2403be1d7/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_signed_magnetic_strings_review.md"
+    },
+    {
+      "id": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_separated_sources.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_separated_sources.md",
+      "commit": "8f1cf45b377987b6d524a7955705ade2403be1d7",
+      "blob_sha": "d062cb9aca38896c799c9aab7014fcb0ee2d4127",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f1cf45b377987b6d524a7955705ade2403be1d7/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_separated_sources.md"
+    },
+    {
+      "id": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_separated_sources_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_separated_sources_review.md",
+      "commit": "8f1cf45b377987b6d524a7955705ade2403be1d7",
+      "blob_sha": "955bb47b618728a0d4cc6637a9d794dd6aaecd94",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f1cf45b377987b6d524a7955705ade2403be1d7/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_separated_sources_review.md"
+    },
+    {
+      "id": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_physical_endpoint.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_physical_endpoint.md",
+      "commit": "8f1cf45b377987b6d524a7955705ade2403be1d7",
+      "blob_sha": "a00ceab94f313d31631ca919a6272ce876516776",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f1cf45b377987b6d524a7955705ade2403be1d7/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_physical_endpoint.md"
+    },
+    {
+      "id": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_physical_endpoint_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_physical_endpoint_review.md",
+      "commit": "8f1cf45b377987b6d524a7955705ade2403be1d7",
+      "blob_sha": "5bf24fbc348d8b3d0b0438779c2c655c5496df68",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f1cf45b377987b6d524a7955705ade2403be1d7/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_physical_endpoint_review.md"
+    },
+    {
+      "id": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/native/infrared/physical_chiral_transmission_probability.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/physical_chiral_transmission_probability.md",
+      "commit": "8f1cf45b377987b6d524a7955705ade2403be1d7",
+      "blob_sha": "511cc7cd3102bba08ae22bcf5c4b06d3b76a2944",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f1cf45b377987b6d524a7955705ade2403be1d7/n1/research/october_ym_majorana_20261124/native/infrared/physical_chiral_transmission_probability.md"
+    },
+    {
+      "id": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/native/infrared/physical_chiral_transmission_probability_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/physical_chiral_transmission_probability_review.md",
+      "commit": "8f1cf45b377987b6d524a7955705ade2403be1d7",
+      "blob_sha": "3c75f0d077c8773c690e903a57c6594e2e3554ce",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f1cf45b377987b6d524a7955705ade2403be1d7/n1/research/october_ym_majorana_20261124/native/infrared/physical_chiral_transmission_probability_review.md"
+    },
+    {
+      "id": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/native/infrared/optimal_action_quartet_symmetry.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/optimal_action_quartet_symmetry.md",
+      "commit": "8f1cf45b377987b6d524a7955705ade2403be1d7",
+      "blob_sha": "9a5151bece08565e1d4d924b31e49915029e944f",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f1cf45b377987b6d524a7955705ade2403be1d7/n1/research/october_ym_majorana_20261124/native/infrared/optimal_action_quartet_symmetry.md"
+    },
+    {
+      "id": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/native/infrared/optimal_action_quartet_symmetry_review.md",
+      "path": "n1/research/october_ym_majorana_20261124/native/infrared/optimal_action_quartet_symmetry_review.md",
+      "commit": "8f1cf45b377987b6d524a7955705ade2403be1d7",
+      "blob_sha": "2bd54e9e34d21ef3b420009545e2323e9780bfef",
+      "availability": "open_pull_request",
+      "pull_request": 53,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f1cf45b377987b6d524a7955705ade2403be1d7/n1/research/october_ym_majorana_20261124/native/infrared/optimal_action_quartet_symmetry_review.md"
     }
   ],
   "milestones": [
@@ -10486,6 +10663,16 @@
           "source": "9f4788012311b7a8bee6239fdaf6a0970f21df5f:n1/research/october_ym_majorana_20261124/native/infrared/periodic_rooted_fermion_hierarchy_review.md",
           "sections": "Independent AI scope review.",
           "scope": "Every fixed Grassmann degree for the ordered cold zero-mean rooted spinor tests."
+        },
+        {
+          "source": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/native/infrared/physical_chiral_transmission_probability.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "Native positive probability for the specified physical chiral transmission and its fixed raw reflected word."
+        },
+        {
+          "source": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/native/infrared/physical_chiral_transmission_probability_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Native positive probability for the specified physical chiral transmission and its fixed raw reflected word."
         }
       ],
       "dependencies": [
@@ -11001,8 +11188,8 @@
           "closure_evidence": [],
           "hypothesis_checks": [],
           "excluded_claims": [],
-          "remaining_condition": "At every prescribed vanishing bare mass the original zero-spatial-momentum three-source Gram has a subextensive quantitative lower bound at all disjoint gaps. The spin-summed Ward time slope is strictly negative at the one-third time fraction. The signed fitted mass numerator still needs a sign bracket and propagation at physical resolution on the critical sequence.",
-          "next_action": "Control the signed source errors at the expected negative mass beyond the proved microscopic interval and propagate the Ward condition to fixed physical separation."
+          "remaining_condition": "Nonzero supersymmetric translations require a negative Wilson displacement at least as large as the one-loop coefficient to leading order on the proved cofinal refinements. A shrinking-distance signed mass zero can attain that coefficient with null odd physical states. An interacting fixed-physical-separation Ward zero with propagation remains open.",
+          "next_action": "Control the fitted Ward numerator near and beyond the limiting one-loop displacement with an independent physical propagation estimate."
         }
       },
       "evidence": [
@@ -11355,6 +11542,36 @@
           "source": "4495356872452197b5a78491c925bfbf2a899838:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_zero_momentum_ward_rate_review.md",
           "sections": "Independent AI scope review.",
           "scope": "Quantitative all-gap Ward Gram lower using a small layered mass and spatial Fourier control."
+        },
+        {
+          "source": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_signed_magnetic_strings.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "Signed shrinking-distance measurements of the original perturbative mass coefficient."
+        },
+        {
+          "source": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_signed_magnetic_strings_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Signed shrinking-distance measurements of the original perturbative mass coefficient."
+        },
+        {
+          "source": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_separated_sources.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "Suppression of physically separated odd original gluino clusters on the strict mass interval."
+        },
+        {
+          "source": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_separated_sources_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Suppression of physically separated odd original gluino clusters on the strict mass interval."
+        },
+        {
+          "source": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_physical_endpoint.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "Necessary displacement for nonzero supersymmetric translations and an example of leading-coefficient matching with null odd states."
+        },
+        {
+          "source": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_physical_endpoint_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Necessary displacement for nonzero supersymmetric translations and an example of leading-coefficient matching with null odd states."
         }
       ],
       "dependencies": [
@@ -11422,6 +11639,26 @@
           "source": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a:n1/research/stage25_20261124/source_transfer_theorem.md",
           "sections": "2, 3, 4, 5, 6, 7",
           "scope": ""
+        },
+        {
+          "source": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_signed_chessboard.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "Full original signed normalization and all complementary source weights at every strict subpole mass on the specified cofinal sequence."
+        },
+        {
+          "source": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_signed_chessboard_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Full original signed normalization and all complementary source weights at every strict subpole mass on the specified cofinal sequence."
+        },
+        {
+          "source": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_physical_endpoint.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "Necessary displacement for nonzero supersymmetric translations and an example of leading-coefficient matching with null odd states."
+        },
+        {
+          "source": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_physical_endpoint_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Necessary displacement for nonzero supersymmetric translations and an example of leading-coefficient matching with null odd states."
         }
       ],
       "dependencies": [
@@ -15490,8 +15727,8 @@
             "Completion from an identity-background marginal tail, a positive auxiliary law, or a bounded-row mean-source theorem alone.",
             "An interacting critical trajectory or complete continuum hierarchy."
           ],
-          "remaining_condition": "At prescribed negative Wilson masses, small pairs have a subextensive absolute probability cost, and separated opposite Pfaffian signs occur near action eight pi squared. The original signed normalization of all physical rows at the mass selected by the Ward condition remains open.",
-          "next_action": "Establish a signed cancellation or an absolute source-weighted bound on the first singular pairs at the interacting physical mass."
+          "remaining_condition": "The original normalization and every original source comass are controlled on the proved cofinal refinements throughout each strict interval below the one-loop displacement. The separated odd physical words vanish there. The endpoint or further displacement selected by a propagating interacting Ward condition still requires first-pair control.",
+          "next_action": "Control the first source-weighted pairs against the true signed partition at the physical Ward mass, including their separated profiles."
         }
       },
       "evidence": [
@@ -16294,6 +16531,56 @@
           "source": "4495356872452197b5a78491c925bfbf2a899838:n1/research/october_ym_majorana_20261124/wilson/signed_window/wilson_two_winding_spectral_count_review.md",
           "sections": "Independent AI scope review.",
           "scope": "Two-direction spectral counting bound valid on all links across the entire real Wilson mass range."
+        },
+        {
+          "source": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_dirac_maxwell_edge.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "Constrained four-dimensional Maxwell variational coefficient with the original spin-color factor."
+        },
+        {
+          "source": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_dirac_maxwell_edge_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Constrained four-dimensional Maxwell variational coefficient with the original spin-color factor."
+        },
+        {
+          "source": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_signed_chessboard.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "Full original signed normalization and all complementary source weights at every strict subpole mass on the specified cofinal sequence."
+        },
+        {
+          "source": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_signed_chessboard_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Full original signed normalization and all complementary source weights at every strict subpole mass on the specified cofinal sequence."
+        },
+        {
+          "source": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_signed_half_plane.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "Common exceptional all-degree comass for first singular pairs, all unitary valence twists, and complex valence masses in a strict half-plane."
+        },
+        {
+          "source": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_signed_half_plane_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Common exceptional all-degree comass for first singular pairs, all unitary valence twists, and complex valence masses in a strict half-plane."
+        },
+        {
+          "source": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/native/infrared/physical_chiral_transmission_probability.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "Native positive probability for the specified physical chiral transmission and its fixed raw reflected word."
+        },
+        {
+          "source": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/native/infrared/physical_chiral_transmission_probability_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Native positive probability for the specified physical chiral transmission and its fixed raw reflected word."
+        },
+        {
+          "source": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/native/infrared/optimal_action_quartet_symmetry.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "Charge-one optimal-action sequence suppressing every fixed bounded smooth quartet relative to the maximal saturated source."
+        },
+        {
+          "source": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/native/infrared/optimal_action_quartet_symmetry_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Charge-one optimal-action sequence suppressing every fixed bounded smooth quartet relative to the maximal saturated source."
         }
       ],
       "dependencies": [
@@ -16751,6 +17038,16 @@
           "source": "b071cc2e88dd213956532cf56c02c0329af61aa9:n1/research/october_ym_majorana_20261124/native/infrared/exponential_mass_charge_law_review.md",
           "sections": "Independent AI scope review.",
           "scope": "Exact charge and total-variation logarithmic rates for exponentially small physical mass."
+        },
+        {
+          "source": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_signed_chessboard.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "Full original signed normalization and all complementary source weights at every strict subpole mass on the specified cofinal sequence."
+        },
+        {
+          "source": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_signed_chessboard_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Full original signed normalization and all complementary source weights at every strict subpole mass on the specified cofinal sequence."
         }
       ],
       "dependencies": [
@@ -17067,6 +17364,16 @@
           "source": "9f4788012311b7a8bee6239fdaf6a0970f21df5f:n1/research/october_ym_majorana_20261124/native/infrared/periodic_odd_thermodynamic_coefficient_review.md",
           "sections": "Independent AI scope review.",
           "scope": "Physical compact odd norm after cold and geometric limits."
+        },
+        {
+          "source": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_separated_sources.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "Suppression of physically separated odd original gluino clusters on the strict mass interval."
+        },
+        {
+          "source": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_separated_sources_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Suppression of physically separated odd original gluino clusters on the strict mass interval."
         }
       ],
       "dependencies": [
@@ -20335,6 +20642,16 @@
           "source": "db72aa0ed7335c6260123fe18f1c735e80a7ee68:n1/research/october_ym_majorana_20261124/wilson/signed_window/necessary_mass_for_supercharges_review.md",
           "sections": "Independent AI scope review.",
           "scope": "An explicit necessary negative mass range for an interacting superalgebra with nonzero translations."
+        },
+        {
+          "source": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_physical_endpoint.md",
+          "sections": "Stated theorem and assumptions.",
+          "scope": "Necessary displacement for nonzero supersymmetric translations and an example of leading-coefficient matching with null odd states."
+        },
+        {
+          "source": "8f1cf45b377987b6d524a7955705ade2403be1d7:n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_physical_endpoint_review.md",
+          "sections": "Independent AI scope review.",
+          "scope": "Necessary displacement for nonzero supersymmetric translations and an example of leading-coefficient matching with null odd states."
         }
       ],
       "dependencies": [
