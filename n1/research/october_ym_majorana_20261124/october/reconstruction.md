@@ -10,6 +10,8 @@ The [weak-field sum](weak_scale_series.md) gives an explicit bound on all finer 
 
 The [continuum and contact proofs](october_continuum.md) use the same table for the nested OPE, the contact prescription and the position tests. The [defining-representation calculation](su2_simplicity.md) proves directly that every nonzero real Lie ideal contains the entire $SU(2)$ Lie algebra. The two [funding estimates](funded_rg_estimates.md) identify the finite-jet price and the eventual inverse-coupling bound used in selecting the physical run. [Five continuum proof checks](october_continuum_replay.json) · [Simplicity checks](su2_ideal_replay.json)
 
+The [position and parity recovery](october_position_parity.md) matches four published theorem statements. On the selected Wilson family it recovers the order-zero finite-regulator limit, the degree-four determining board and its parity reversal law. The six reconstructed declarations use only the three permitted axioms. [Lean receipt](october_position_parity_replay.json)
+
 The official Comparator accepted the submitted `YangMills.jointExistence` proof against its frozen public challenge. Both root modules were freshly built over the 9,470 authenticated lower objects. The pinned exporter supplied the two proof environments to the Comparator’s default Lean kernel. [Compiler and verifier receipt](submission_comparator_replay.json) · [Verifier output](submission_comparator_replay.txt)
 
 The [independent source build](source_object_comparison.md) also compares recompiled public objects with the authenticated release. For files that differ at the byte level it checks every kernel declaration, including theorem bodies, binder annotations and recursor rules.

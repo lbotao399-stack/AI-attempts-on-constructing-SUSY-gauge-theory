@@ -1,0 +1,57 @@
+{
+  "source": "OctoberPositionParity.lean",
+  "source_sha256": "11028ad950342821c159f1e8ee0db6dc9aa7f56d98b3717f35734a8e2a63b1a0",
+  "note": "october_position_parity.md",
+  "note_sha256": "4053f54d689eee71c2335238d575a7fd378712f06b9e53063e15f03a17f96c60",
+  "local_object_sha256": "21fe75369baf632f3c7d854f1a60a89e8d4788f26e54e72818474b07e97ffbc4",
+  "log_sha256": "cd2c339c211c7ffe8aa4d60783101ed61b5b32431e9542332f06f4d886717717",
+  "upstream_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "toolchain": "leanprover/lean4:v4.32.0",
+  "direct_import_objects_sha256": {
+    "OctoberRefinement": "eee33bf14540629a45fbd050964c1ff0d8f849fe5f086f6964d775b6c85fc294",
+    "OctoberSelection": "511f0314797d4d6d06955444b75beb4221ef37618a732dfaa4d2463e2872540e",
+    "YM.Pert.Parity.End": "785541f169801e5a23fc591f3f1f2ad348e86c4545198c992fbe662b1305fc87",
+    "Lean": "1c099f2b3587535ed451498b40390f140751d66760f5831dfe92ecd198968e74"
+  },
+  "pinned_source_links_checked": 15,
+  "exit": 0,
+  "warnings": 0,
+  "exact_statement_matches": {
+    "OctoberRecovery.finite_leading": "YM.Pert.Position.finite_leading",
+    "OctoberRecovery.low_read": "YM.Pert.Parity.low_read",
+    "OctoberRecovery.normalized_four": "YM.Pert.Position.normalized_four",
+    "OctoberRecovery.parityEndpoint": "YM.Pert.Parity.parityEndpoint"
+  },
+  "axioms": {
+    "OctoberRecovery.finite_leading": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.low_read": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.parity_board_on": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.funded_position_parity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.normalized_four": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.parityEndpoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}
