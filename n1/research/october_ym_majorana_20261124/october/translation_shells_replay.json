@@ -1,0 +1,41 @@
+{
+  "upstream_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "toolchain": "leanprover/lean4:v4.32.0",
+  "source": "TranslationShells.lean",
+  "source_sha256": "ea3ac2a7f3f6626c2b8e360c0c0a0fba8d2c5f6b4ebef42bd5a8fbef775df937",
+  "command": "lean -j1 --root=<source-directory> -o <output>/TranslationShells.olean <source-directory>/TranslationShells.lean",
+  "review_inputs": [
+    "WardFormulationAudit"
+  ],
+  "submission_inputs": [
+    "YM.Push.STRESS_FLUX.Annular"
+  ],
+  "exit": 0,
+  "axiom_reports": {
+    "YM.OctoberReview.translation_shell_germ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.OctoberReview.translation_shell_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.OctoberReview.translation_shell_commutes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.OctoberReview.nested_translation_shells": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.OctoberReview.nested_translation_windows": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

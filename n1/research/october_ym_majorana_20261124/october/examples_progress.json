@@ -1,0 +1,77 @@
+{
+  "upstream_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "toolchain": "leanprover/lean4:v4.32.0",
+  "stage": "Independent compilation of the official examples with available review objects",
+  "completed": 2,
+  "registered": 7,
+  "printed_declarations": 11,
+  "examples": {
+    "OperatorContent-20261028.lean": {
+      "sha256": "3c0cb1eb1efee12313f2a645ea7fd9bc8e6c5f629f511607e6531057021d4897",
+      "exit": 0,
+      "axiom_reports": {
+        "YMReview.Examples.OperatorContent.every_registered_polynomial_appears": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMReview.Examples.OperatorContent.free_sector_dictionary": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMReview.Examples.OperatorContent.free_residual_vanishes": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMReview.Examples.OperatorContent.interacting_field_dictionary": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMReview.Examples.OperatorContent.each_phase_retains_the_dictionary": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMReview.Examples.OperatorContent.full_word_domain_is_dense": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMReview.Examples.OperatorContent.surviving_field_has_nonzero_operator": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "TranslationWard-20261028.lean": {
+      "sha256": "5d5da9a434a31e277f251e3607dd6937ec7268869f22cda4707a891028a89e22",
+      "exit": 0,
+      "axiom_reports": {
+        "YMReview.Examples.TranslationWard.admissible_shell_exists": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMReview.Examples.TranslationWard.tensor_generates_translations": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMReview.Examples.TranslationWard.shell_integrand_is_integrable": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YMReview.Examples.TranslationWard.shell_charge_is_window_independent": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    }
+  }
+}

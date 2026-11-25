@@ -48,3 +48,14 @@ $$
 $$
 
 The [independent Lean specialization](su2_dimension_and_trace.md) kernel-checks the pure Casimir and coupling coefficient in the original source definitions. The last computation compares logarithmic coefficients. An all-scale bound on the Majorana remainder is a further requirement. [October color metric and Casimir](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Gauge/Colors.lean) · [Compact Wilson–Majorana one-loop matching, equations (1)–(3)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a25ea6491ecb34f4d2ba52b31e75d47cc308b63a/n1/research/stage30_20261124/wilson/ward/compact_one_loop.md)
+
+## Two stress insertions in the same phase
+
+In any character phase of the same final table let $B(x_0)$ be the central quotient field and keep its finite list of exterior spectator fields fixed. Write $T_{ab}$ for the submitted Euclidean stress field and raise the gradient index with its Euclidean metric. Choose an outer window $\chi$ equal to one near $x_0$ and supported away from the spectators. An inner window $\psi$ can be chosen inside that plateau. In the following correlation brackets the exterior spectators and the phase are the same in every term:
+$$
+ \int d^4y\,d^4v\;
+   \partial^a\chi(y)\,\partial^c\psi(v)
+   \langle T_{ab}(y)T_{cd}(v)B(x_0)\cdots\rangle
+   =\langle\partial_b\partial_d B(x_0)\cdots\rangle .
+$$
+For each nonzero outer test derivative, its tensor insertion is an exterior spectator for the inner window. The inner translation law gives $-\partial_d B$ and the outer translation law gives the second minus sign. Both gradient supports are compact, separated from one another and from the field positions. The kernel is smooth on their product. The two directional actions commute on this separated correlation by symmetry of its ordinary second derivative. This calculation applies to the Euclidean pure theory and uses the original stress normalization. It supplies no coincident stress contact or supercurrent algebra. [Lean proof](TranslationShells.lean) · [Five checked declarations](translation_shells_replay.json) · [Independent compilation of the official worked examples](examples_progress.json)
