@@ -1,0 +1,128 @@
+{
+  "status": "passed",
+  "lean": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "source_manifest_sha256": "7b4aefb2b7554495342c87ae9123e3e4137d02f0c03a08ed3eefe5988f4d9329",
+  "upstream_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "modules": {
+    "OctoberGradeTransport": {
+      "source_sha256": "a58a7961c9b7617d02943509feaba32999aa59922373e1f88800e5874aaee24c",
+      "object_sha256": "c858e2110db60d45245f301aef66b5ab13cc6be7d6b619d7d8debacdb18e6322",
+      "log_sha256": "4dd40bea5acdd55b2ae7edb67ed725e5a348be4861befd6aba534219c5303724",
+      "direct_import_objects_sha256": {
+        "YM.SharpGram.Matrix.Leading": "2c13e2bb83e822c42edf6d1b46f08eee8df5b3724fc6e40a374bca463769e44c"
+      },
+      "axioms": {
+        "OctoberRecovery.Sharp.leading_coordinate": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Sharp.leading_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Sharp.factory_coordinate": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "OctoberGradeFour": {
+      "source_sha256": "5e88c96648d3c986c3c6b8ffdcd2d2ee9aa36165453a6918d9fb7898da2e37d4",
+      "object_sha256": "111a6c6564ca0564447373f4abca9c707eaee0b6991b2821596bc374cc91bf5b",
+      "log_sha256": "af701d9f38e8d4287bddaf217e72dd70e574751047339658dcc067b61c22602f",
+      "direct_import_objects_sha256": {
+        "OctoberGradeTransport": "c858e2110db60d45245f301aef66b5ab13cc6be7d6b619d7d8debacdb18e6322",
+        "YM.SharpGram.Prices.FirstFloor": "686cdab14fc8123aa2bfdcd8310345431450bceb05a7f2f448cd904c19235acf"
+      },
+      "axioms": {
+        "OctoberRecovery.Sharp.grade_four_coordinate": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Sharp.grade_four_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "OctoberFourColumns": {
+      "source_sha256": "506d0cac10a5d6fc735d355b9ea2860c834ac46a6149a1998a7943ce55fdf61f",
+      "object_sha256": "6dde28791f24b486126e7a6a68ceb2f6f10749f745c965a1faf3abd55a2548f6",
+      "log_sha256": "a1aaf520e7b173b5687564990fb38d9ee42424a14b0ad792aa1efdec564a40f7",
+      "direct_import_objects_sha256": {
+        "OctoberGradeFour": "111a6c6564ca0564447373f4abca9c707eaee0b6991b2821596bc374cc91bf5b"
+      },
+      "axioms": {
+        "OctoberRecovery.Sharp.four_bidegree": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Sharp.four_core": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Sharp.four_step": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "OctoberThresholdRate": {
+      "source_sha256": "dcb818f4b9dacbdd7c3f565b91fd632a15ed160e08dfde7e47c9f88e9147cb65",
+      "object_sha256": "8d4e21a453d56bbbc0cd227d18dbce094a24721253a5044983fd473a4f86c7d2",
+      "log_sha256": "ca13f95c1f19021707854a4397e272dbac876aca689d0c44cf70529d9422dfa4",
+      "direct_import_objects_sha256": {
+        "YM.RG.History": "324b0542a7ac83a891ca76f114f3599b851c7c8e679f6eba90777a9b5e6a32eb",
+        "Mathlib.Analysis.Calculus.Deriv.MeanValue": "5aeaada578c426e721da218cc5f017835fe85a3b5a6104c8f23dbc1a90be5512",
+        "Mathlib.Analysis.SpecialFunctions.Log.Deriv": "b40f20e7d894add807b5c1b80f980a19b9cba61a62365726ed1f270940ecd4ae"
+      },
+      "axioms": {
+        "OctoberRecovery.Sharp.threshold_ratio_of_log_ge": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Sharp.threshold_ratio_eventually": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "FundedTrueSteps": {
+      "source_sha256": "5994e2c66b66b2f4dc28e098aa68f711053c2c7007e374ebfd86fbd81f803a93",
+      "object_sha256": "03bb001d77d5b89ad5b406fe0508b994b8166102e0c8d3cab81f0b5c51245635",
+      "log_sha256": "e415f5a16fb3fb697ecdfe6a72c7856b5171dcf7a33ff947923cd8c3e3577ed3",
+      "direct_import_objects_sha256": {
+        "YM.RG17.Columns": "75def02f8ec2be67b73cba2f41e9bc37739e7e183ca21431b8106b0141ab67d7",
+        "YM.SharpGram.Matrix.Leading": "2c13e2bb83e822c42edf6d1b46f08eee8df5b3724fc6e40a374bca463769e44c",
+        "YM.Planned.PRIMARY_INTEGRAL_295.East": "4791a70197d74f3eea6a1c8e691e84614072126197b87d85b165207ed81b2e5e"
+      },
+      "axioms": {
+        "YM.PhysicalNext.Repeat.Cub.ledgerHereCalibrated": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YM.PhysicalNext.Repeat.Legato.Bandage.Boutique.capCalibrated": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YM.PhysicalNext.Repeat.Legato.Campaign.calibratedColumns": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    }
+  }
+}

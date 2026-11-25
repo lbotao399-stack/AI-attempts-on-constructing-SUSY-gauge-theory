@@ -48,3 +48,5 @@ python3 replay_october_endpoints.py /path/to/submission /path/to/review-objects 
 ```
 
 After an interrupted run, pass the same three directories and `--resume`. The runner checks the Lean version, review object hashes and the hashes of each saved source, object and compiler log before reusing the completed prefix.
+
+For the 17 original headline statements and the two committee statements, add `--full-recovery`. The first audit checks each statement and its transitive dependencies. The final module substitutes all 19 proof bodies together and submits their combined dependencies to a fresh kernel. Each run writes its verdict to `result.json`. The `--replacement-controls` suite exercises the same verifier on two small dependent theorems, an unreplaced axiom and a proof with the wrong type. The `--field-transport` suite checks the Gaussian diagonal on the funded Wilson family. Use a separate output directory for each suite.

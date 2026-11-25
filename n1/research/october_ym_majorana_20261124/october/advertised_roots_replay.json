@@ -1,0 +1,89 @@
+{
+  "status": "passed",
+  "scope": "Equality of closed statements and transitive proof dependencies in the effective imported environment.",
+  "lean": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "source_manifest_sha256": "7b4aefb2b7554495342c87ae9123e3e4137d02f0c03a08ed3eefe5988f4d9329",
+  "review_modules": {
+    "CombinedAcceptance": "b9c606b7b74d72b8f12c6da9ecde6884ee39d5dd2af32d397165cd56f94f7692",
+    "AcceptanceSpec": "e80ba4844a6a4ae4155cc858e0464a44d919409f3379ce5a92f6d03d8bcbef82",
+    "OPECheck": "4b88cf4208bd8a9dd750e5cdae240298bf693691f72099ce326d814345be31c9",
+    "OPESpec": "5f849af5543f40dc9961f3fd1b5af6a00e8bfc1d97722ad3ba90c83a38f1972d"
+  },
+  "declarations": 191846,
+  "edges": 10474925,
+  "source_sha256": "31a46688eff694f34b287065300cda9f399a4c2904b8c4e961e83c8fc25d2ef3",
+  "exit": 0,
+  "log_sha256": "d87729daf2b9694268b97f28d52fb0b31dcd52a07d80b342ee5cc56eddca41c9",
+  "axioms": {},
+  "original_to_recovery": {
+    "YangMills.jointExistence": "OctoberRecovery.joint",
+    "YangMills.constructed": "OctoberRecovery.detailed_construction",
+    "YangMills.su2Simple": "OctoberRecovery.su2_simple",
+    "YangMills.su2Theory": "OctoberRecovery.su2_theory",
+    "YM.Nonperturbative.existence": "OctoberRecovery.analytic_existence",
+    "YM.Nonperturbative.continuum": "OctoberRecovery.continuum",
+    "YM.Nonperturbative.continuum_with_position_tests": "OctoberRecovery.continuum_with_position_tests",
+    "YM.Contacts.Solstice.celestial": "OctoberRecovery.celestial",
+    "YM.Pert.Position.finite_leading": "OctoberRecovery.finite_leading",
+    "YM.Pert.Position.normalized_four": "OctoberRecovery.normalized_four",
+    "YM.Pert.Parity.parityEndpoint": "OctoberRecovery.parityEndpoint",
+    "YM.Pert.Parity.low_read": "OctoberRecovery.low_read",
+    "YM.Pert.Asymptotics.comparison": "OctoberRecovery.regulator_comparison",
+    "YM.SharpGram.habitat": "OctoberRecovery.Sharp.habitat",
+    "YM.SharpGram.inletFirst": "OctoberRecovery.Sharp.inlet",
+    "YM.SharpGram.outletFirst": "OctoberRecovery.Sharp.outlet",
+    "YM.Independent.Core.point": "OctoberRecovery.core_point",
+    "YMReview.Acceptance.combined_acceptance": "OctoberRecovery.combined",
+    "YMReview.OPE.constructed": "OctoberRecovery.ope"
+  },
+  "original_roots_used_by_recovery": {
+    "OctoberRecovery.joint": [
+      "YM.Pert.Position.finite_leading",
+      "YM.Independent.Core.point"
+    ],
+    "OctoberRecovery.detailed_construction": [
+      "YM.Pert.Position.finite_leading",
+      "YM.Independent.Core.point"
+    ],
+    "OctoberRecovery.su2_simple": [],
+    "OctoberRecovery.su2_theory": [
+      "YangMills.su2Simple",
+      "YM.Pert.Position.finite_leading",
+      "YM.Independent.Core.point"
+    ],
+    "OctoberRecovery.analytic_existence": [
+      "YM.Pert.Position.finite_leading",
+      "YM.Independent.Core.point"
+    ],
+    "OctoberRecovery.continuum": [
+      "YM.Pert.Position.finite_leading",
+      "YM.Independent.Core.point"
+    ],
+    "OctoberRecovery.continuum_with_position_tests": [
+      "YM.Pert.Position.finite_leading",
+      "YM.Independent.Core.point"
+    ],
+    "OctoberRecovery.celestial": [
+      "YM.Pert.Position.finite_leading",
+      "YM.Independent.Core.point"
+    ],
+    "OctoberRecovery.finite_leading": [],
+    "OctoberRecovery.normalized_four": [],
+    "OctoberRecovery.parityEndpoint": [],
+    "OctoberRecovery.low_read": [],
+    "OctoberRecovery.regulator_comparison": [],
+    "OctoberRecovery.Sharp.habitat": [],
+    "OctoberRecovery.Sharp.inlet": [],
+    "OctoberRecovery.Sharp.outlet": [],
+    "OctoberRecovery.core_point": [],
+    "OctoberRecovery.combined": [
+      "YM.Pert.Position.finite_leading",
+      "YM.Independent.Core.point"
+    ],
+    "OctoberRecovery.ope": [
+      "YM.Pert.Position.finite_leading",
+      "YM.Independent.Core.point"
+    ]
+  },
+  "object_sha256": "e33b4563e42aa05333d6cdbeed531d129568fbfea6fbfcac1d879b8edc734d5a"
+}

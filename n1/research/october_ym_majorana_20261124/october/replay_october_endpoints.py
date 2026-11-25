@@ -33,6 +33,35 @@ PAIRS = {
     "detailed_construction": "YangMills.constructed",
     "su2_theory": "YangMills.su2Theory",
 }
+FULL_DECLARATIONS = {
+    "OctoberObjectEquality": (),
+    "OctoberProofGraph": (),
+    "OctoberKernelReplacement": (),
+    "OctoberContinuum": ("continuum_with_position_tests", "continuum", "celestial", "core_point",
+                        "regulator_comparison"),
+    "SU2Ideal": ("SU2.matrix_double_commutator", "SU2.ideal_of_nonzero", "SU2.defining_lie_simple"),
+    "OctoberSU2Simple": ("su2_simple",),
+    "OctoberPositionParity": ("finite_leading", "low_read", "parity_board_on", "funded_position_parity",
+                             "normalized_four", "parityEndpoint"),
+    "SharpGramRoots": ("Sharp.inlet_zero_power", "Sharp.inlet_fixed", "Sharp.inlet", "Sharp.outlet",
+                       "Sharp.for_table", "Sharp.habitat"),
+    "SharpGramRootsAudit": (),
+    "FundedMargins": ("Sharp.all_margins", "Sharp.funded_margins"),
+    "FundedSharpGram": ("Sharp.funded_table", "Sharp.public_parity_gram"),
+    "FundedSharpGramAudit": (),
+    "OctoberAdvertisedRootsAudit": (),
+    "OctoberReplacementReplay": (),
+}
+TRANSPORT_DECLARATIONS = {
+    "OctoberGradeTransport": ("Sharp.leading_coordinate", "Sharp.leading_interval", "Sharp.factory_coordinate"),
+    "OctoberGradeFour": ("Sharp.grade_four_coordinate", "Sharp.grade_four_interval"),
+    "OctoberFourColumns": ("Sharp.four_bidegree", "Sharp.four_core", "Sharp.four_step"),
+    "OctoberThresholdRate": ("Sharp.threshold_ratio_of_log_ge", "Sharp.threshold_ratio_eventually"),
+    "FundedTrueSteps": ("Cub.ledgerHereCalibrated", "Legato.Bandage.Boutique.capCalibrated",
+                        "Legato.Campaign.calibratedColumns"),
+}
+CONTROL_DECLARATIONS = dict.fromkeys(("OctoberObjectEquality", "OctoberProofGraph", "OctoberKernelReplacement",
+                                     "ReplacementControl", "ReplayControl"), ())
 AXIOMS = {"Classical.choice", "Quot.sound", "propext"}
 HERE = Path(__file__).resolve().parent
 
@@ -67,6 +96,15 @@ def main():
     parser.add_argument("review_objects", type=Path, help="Compiled committee review-objects directory")
     parser.add_argument("output", type=Path, help="New directory for local objects, logs and receipt")
     parser.add_argument("--lake", default=shutil.which("lake") or "lake")
+    suite = parser.add_mutually_exclusive_group()
+    suite.add_argument("--full-recovery", action="store_true",
+                        help="Check the complete published theorem list and replay their replacement proofs together")
+    suite.add_argument("--field-transport", action="store_true",
+                       help="Check the field transport and its threshold bound on the funded run")
+    suite.add_argument("--replacement-controls", action="store_true",
+                       help="Run the replacement replay on a two-root example and two negative controls")
+    parser.add_argument("--through", choices=tuple(DECLARATIONS | FULL_DECLARATIONS | TRANSPORT_DECLARATIONS | CONTROL_DECLARATIONS),
+                        help="Save a verified prefix through this module for a later --resume")
     parser.add_argument("--resume", action="store_true",
                         help="Continue an interrupted replay after verifying its completed prefix")
     args = parser.parse_args()
@@ -96,10 +134,18 @@ def replay(args, source, review, out):
     if "version 4.32.0," not in version or "8c9756b28d64dab099da31a4c09229a9e6a2ef35" not in version:
         raise RuntimeError(f"Unexpected October toolchain: {version}")
     base = lake("printenv", "LEAN_PATH")
-    env["LEAN_PATH"] = os.pathsep.join([str(out), str(review), base])
+    uses_review = not (args.field_transport or args.replacement_controls)
+    search_paths = [str(out), str(review), base] if uses_review else [str(out), base]
+    env["LEAN_PATH"] = os.pathsep.join(search_paths)
     record = {"lean": version, "status": "running", "review_modules": {}, "exercises": {}}
-    for name in ("CombinedAcceptance", "AcceptanceSpec", "OPECheck", "OPESpec"):
-        record["review_modules"][name] = sha256(review / (name + ".olean"))
+    record["suite"] = "full-recovery" if args.full_recovery else "six-endpoints"
+    if args.field_transport:
+        record["suite"] = "field-transport"
+    if args.replacement_controls:
+        record["suite"] = "replacement-controls"
+    if uses_review:
+        for name in ("CombinedAcceptance", "AcceptanceSpec", "OPECheck", "OPESpec"):
+            record["review_modules"][name] = sha256(review / (name + ".olean"))
     receipt = out / "result.json"
     previous = {}
     if args.resume:
@@ -117,9 +163,22 @@ def replay(args, source, review, out):
         temporary.write_text(json.dumps(record, indent=2) + "\n")
         temporary.replace(receipt)
 
+    modules = dict(TRANSPORT_DECLARATIONS if args.field_transport else DECLARATIONS)
+    if args.replacement_controls:
+        modules = CONTROL_DECLARATIONS
+    if args.full_recovery:
+        modules.update(FULL_DECLARATIONS)
+    names = list(modules)
+    if args.through and args.through not in modules:
+        raise ValueError(f"{args.through} is outside the selected suite {record['suite']}")
+    end = names.index(args.through) + 1 if args.through else len(names)
+    if any(name in previous for name in names[end:]):
+        raise ValueError("This output already contains a later module than --through")
     try:
-        for name, declarations in DECLARATIONS.items():
-            src = HERE / (name + ".lean")
+        for name in names[:end]:
+            declarations = modules[name]
+            directory = HERE / "replacement_controls" if name in ("ReplacementControl", "ReplayControl") else HERE
+            src = directory / (name + ".lean")
             obj = out / (name + ".olean")
             log = out / (name + ".log")
             source_hash = sha256(src)
@@ -134,9 +193,12 @@ def replay(args, source, review, out):
             # Re-elaborate each later module against the new dependency prefix.
             previous = {}
             checkpoint()
+            options = ["-j1"]
+            if name == "OctoberReplacementReplay":
+                options.extend(["-DmaxHeartbeats=0", "-DmaxRecDepth=4096"])
             with log.open("w") as stream:
                 result = subprocess.run(
-                    [lean, "-j1", "--root=" + str(HERE), "-o", str(obj), str(src)],
+                    [lean, *options, "--root=" + str(directory), "-o", str(obj), str(src)],
                     cwd=source, env=env, stdout=stream, stderr=subprocess.STDOUT,
                 )
             content = log.read_text()
@@ -151,11 +213,18 @@ def replay(args, source, review, out):
             record["exercises"][name] = row
             if result.returncode or re.search(r": warning:", content):
                 raise RuntimeError(f"{name} failed its Lean or warning check: {log}")
-            namespace = "YM.OctoberReview" if name == "SU2Dimension" else "OctoberRecovery"
+            namespace = {"SU2Dimension": "YM.OctoberReview",
+                         "FundedTrueSteps": "YM.PhysicalNext.Repeat"}.get(name, "OctoberRecovery")
             if set(reports) != {f"{namespace}.{d}" for d in declarations}:
                 raise RuntimeError(f"Unexpected axiom report in {log}")
             if any(set(axioms) - AXIOMS for axioms in reports.values()):
                 raise RuntimeError(f"Unapproved axiom in {log}")
+            if name == "ReplayControl":
+                expected = ("replaced=2 aliases=0", "Control rejected the unreplaced project axiom",
+                            "Control rejected a theorem of the wrong type")
+                if any(line not in content for line in expected):
+                    raise RuntimeError(f"Missing replacement control verdict in {log}")
+                row["controls"] = content.splitlines()
             if name == "OctoberEndpointAudit":
                 matches = re.findall(r"^OctoberRecovery\.(\w+) matches ([\w.]+); .+$", content, re.M)
                 if len(matches) != len(PAIRS) or dict(matches) != PAIRS:
@@ -163,10 +232,46 @@ def replay(args, source, review, out):
                 if "Positive control found the original joint" not in content:
                     raise RuntimeError(f"Missing positive control in {log}")
                 row["dependency_checks"] = content.splitlines()
+            if name == "OctoberAdvertisedRootsAudit":
+                manifest = (source / "verification/joint-headlines.txt").read_text().splitlines()
+                expected = manifest + [PAIRS["combined"], PAIRS["ope"]]
+                matches = re.findall(r"^Recovered ([\w.]+) as ([\w.]+); same closed type, "
+                                     r"no reference to original; axioms \[[^\]]*\]$", content, re.M)
+                if ([reference for reference, _ in matches] != expected
+                        or len({name for _, name in matches}) != len(expected)
+                        or "Checked 17 October manifest roots and 2 committee roots" not in content):
+                    raise RuntimeError(f"Incomplete original theorem checks in {log}")
+                six = re.findall(r"^OctoberRecovery\.(\w+) matches ([\w.]+); reached (\d+) suppliers "
+                                 r"and bypassed (\d+) endpoints and assemblers$", content, re.M)
+                if (len(six) != len(PAIRS) or {r: o for r, o, _, _ in six} != PAIRS
+                        or any(int(avoided) != 12 or int(suppliers) !=
+                               (8 if r in {"analytic_existence", "detailed_construction"} else 10)
+                               for r, _, suppliers, avoided in six)):
+                    raise RuntimeError(f"Unpruned six-endpoint dependency check failed in {log}")
+                row["original_to_recovery"] = dict(matches)
+                uses = re.findall(r"^OCTOBER_ORIGINAL_ROOTS ([\w.]+) \[([\w.,]*)\]$", content, re.M)
+                if [name for name, _ in uses] != [name for _, name in matches]:
+                    raise RuntimeError(f"Incomplete original dependency inventory in {log}")
+                dependencies = {name: words.split(",") if words else [] for name, words in uses}
+                for original, replacement in matches:
+                    reached = dependencies[replacement]
+                    if original in reached or reached != [root for root in expected if root in reached]:
+                        raise RuntimeError(f"Invalid original dependency inventory for {replacement}")
+                row["original_roots_used_by_recovery"] = dependencies
+            if name == "OctoberReplacementReplay":
+                match = re.search(r"^KERNEL_REPLACEMENTS_PASS declarations=(\d+) external=(\d+) "
+                                  r"replaced=(\d+) aliases=(\d+)$", content, re.M)
+                if match is None or int(match[3]) != 19:
+                    raise RuntimeError(f"Missing simultaneous kernel replacement verdict in {log}")
+                row["kernel_replay"] = dict(zip(("declarations", "external", "replaced", "aliases"),
+                                                map(int, match.groups())))
             row["object_sha256"] = sha256(obj)
             checkpoint()
             print(f"{name} passed", flush=True)
-        record["status"] = "passed"
+        if end < len(names):
+            record.update(status="checkpoint", next_module=names[end])
+        else:
+            record["status"] = "passed"
     except BaseException as error:
         record.update(status="failed", error=str(error))
         raise

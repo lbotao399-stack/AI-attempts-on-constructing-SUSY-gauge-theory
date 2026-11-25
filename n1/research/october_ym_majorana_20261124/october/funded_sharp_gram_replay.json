@@ -4,7 +4,7 @@
   "source_manifest_sha256": "7b4aefb2b7554495342c87ae9123e3e4137d02f0c03a08ed3eefe5988f4d9329",
   "release_objects_manifest_sha256": "423f27512e6533da940e4e5893034bfd713a7fbeb086dd6b5f09547f23cf7ffc",
   "note": "funded_sharp_gram.md",
-  "note_sha256": "e9811274d36462d9b5f910de8cf74b1db372f644e9ab0d38e5531c162c28ebe1",
+  "note_sha256": "5d658fc16a3852fea77169f81f627461778cdf7c92902c0b0c8d0400249efe26",
   "pinned_source_links_checked": 15,
   "modules": {
     "FundedMargins": {

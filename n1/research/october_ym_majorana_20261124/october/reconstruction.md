@@ -16,6 +16,10 @@ The [Gram estimates](sharp_gram_roots.md) recover the three advertised theorems 
 
 The [common Wilson table](funded_sharp_gram.md) supports the public OPE, its position and parity board and every finite-order fitted Gram limit on one extraction. At each fixed period and for each word of fields, a single kernel satisfies all five position estimates at every derivative order. [Lean receipt](funded_sharp_gram_replay.json)
 
+The reconstruction matches all 17 advertised theorem types and both committee endpoint types. The full dependency check covered 191,846 declarations and 10,474,925 direct edges. Ten reconstructed roots use none of the 19 original endpoints. The remaining nine use the original finite position limit and independent core analysis, with the original simplicity of $SU(2)$ also used by the concrete theory. Each of these three lower endpoints has its own reconstructed proof. [All nineteen matches and their dependencies](advertised_roots_replay.json) · [Lean check](OctoberAdvertisedRootsAudit.lean)
+
+The selected Wilson run also satisfies the exact threshold-diagonal field transfer. At horizon four every nonunit field coefficient has bidegree $(4,2)$. Its finite-step error is bounded by the block length to the power $-3/8$ times the finer nonunit coefficient norm. [Calculation and proofs](funded_true_steps.md)
+
 The official Comparator accepted the submitted `YangMills.jointExistence` proof against its frozen public challenge. Both root modules were freshly built over the 9,470 authenticated lower objects. The pinned exporter supplied the two proof environments to the Comparator’s default Lean kernel. [Compiler and verifier receipt](submission_comparator_replay.json) · [Verifier output](submission_comparator_replay.txt)
 
 The [independent source build](source_object_comparison.md) also compares recompiled public objects with the authenticated release. For files that differ at the byte level it checks every kernel declaration, including theorem bodies, binder annotations and recursor rules.
