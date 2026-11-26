@@ -1,0 +1,4 @@
+share-edge degree: 20; six colors, optimal by six-plaquette bond clique
+incidences m of clique: [54, 54, 54, 81, 81, 81]
+log10 p at A=0: all-joint -7.418013633453645 edge-disjoint joint -44.50808180072187 patch-disjoint conditional -1010.9938622049234
+edge-disjoint sufficient p 3.103974889701713e-45

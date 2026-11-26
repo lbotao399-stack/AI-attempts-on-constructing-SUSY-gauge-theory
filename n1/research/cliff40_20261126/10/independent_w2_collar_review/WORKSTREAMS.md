@@ -47,3 +47,7 @@ Two independent exact mixed-coefficient checks now retain the original denominat
 ### Truncation and witness graph
 
 The original positive normalization and a separate signed amplitude normalization are different. With the original positive denominator, a fixed-event cut has an exact complement term. A signed quotient instead also needs a nonzero signed denominator and weighted error relative to it; an exact bounded three-atom example gives a log-derivative gap of 10,000 despite bad mass 1e-4. The separate geometric witness count can avoid the 256-color patch loss only if a stronger joint distinct-plaquette estimate (including neighbors) is supplied; that input is still unproved.
+
+### Edge-disjoint witness refinement
+
+A six-coloring is optimal for elementary plaquettes sharing a fine link. Extracting one of these colors yields link-read disjoint witnesses without coarsening all the way to disjoint patches. A conditional product tail only for these edge-disjoint lists is enough for an intermediate sufficient animal threshold. Link-disjoint events are not known to be independent under the actual conditioned gauge law; no probabilistic or support-price closure is inferred.
