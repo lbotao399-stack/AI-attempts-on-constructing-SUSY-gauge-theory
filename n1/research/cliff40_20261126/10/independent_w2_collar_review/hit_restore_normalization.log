@@ -1,0 +1,6 @@
+nonnegative strata moments [('G', (2, 2, 4, 4)), ('A_only', (3, 9, -3, -3)), ('AB', (5, -10, 20, -45))]
+signed restore rows (G,+A,+B,-AB) [(2, 2, 4, 4), (8, -1, 17, -48), (5, -10, 20, -45), (-5, 10, -20, 45)]
+positive original Z00 10 correct mixed -461/100
+cut-only mixed 0 sector-renormalized restore -367/64
+omit intersection -322/75
+intersection label complete support [0, 1, 2]

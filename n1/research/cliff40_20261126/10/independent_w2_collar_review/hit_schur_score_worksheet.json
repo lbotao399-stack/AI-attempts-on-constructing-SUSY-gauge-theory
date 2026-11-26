@@ -1,0 +1,29 @@
+{
+  "scope": "fillable one-Schur one-score worksheet; unfilled is not evidence",
+  "pin": "99659dfc3f2bd752fd64dc763bc05c4aa2155a59",
+  "case": {
+    "case_id": null, "volume_boundary": null, "admitted_odd_L": null,
+    "calendar_entry": null, "fine_coarse_field_certificate": null,
+    "physical_source_basis_weights": null, "incoming_bare_mass": null,
+    "one_full_schur_source_leg": null, "one_ordered_coarse_bond_direction": null,
+    "same_law_tagged_integrand_identity": null,
+    "source_stable_gas_identity_certificate": null
+  },
+  "numerators": {
+    "Z00": null, "Z10_schur": null, "Z01_score": null,
+    "Z11_product": null, "Z11_direct_contact": null
+  },
+  "checks": {
+    "bare_components_all_pinned": null, "near_reference_kept": null,
+    "ordered_jet_certificate": null, "forced_restoration_certificate": null,
+    "healthy_coefficient_certificate": null, "row_hit_replay_receipt": null
+  },
+  "budget": {
+    "B": null, "a": null, "delta": null, "epsilon_jet": null,
+    "epsilon_origin_to_hit": null, "tau_schur": null, "zeta_score": null,
+    "physical_radii_unchanged": null
+  },
+  "original_labels": [],
+  "gamma": {"00": null, "10": null, "01": null, "11": null,
+            "all_higher_polydisc_weighted_remainder": null}
+}
