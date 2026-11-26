@@ -42,3 +42,5 @@ $$
  =\epsilon^d(d/s)^d\frac{2^d}{d!}.
 $$
 Since $d!\ge(d/e)^d$, one has $s\le2e\epsilon$ independently of degree. Taking the union for the three polynomials bounds its total length by $12e\exp(-A_N/96)$. At every remaining real mass in the disk the undivided numerator and denominator retain their signs, and their ratio, wherever used as the signed Ward fit, changes by a relative $O(e^{-VA_N/6})$. This total-length estimate does not require the individual roots to be separated. [Independent AI review of the measure and spectral estimates](all_mass_ward_weyl_review.md)
+
+On the even cofinal refinements the price restriction can be chosen to retain the original reflection Gram forms at temporal boundaries of a tiling whose physical spacing vanishes. [Reflection-positive comparison](reflection_positive_ward_cut.md)

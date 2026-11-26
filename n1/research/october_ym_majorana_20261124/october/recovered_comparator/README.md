@@ -1,5 +1,7 @@
 # The three reconstructed October solutions
 
+The original committee Comparator accepted the three frozen targets with 45 simultaneous replacements. Their exported graph reaches 27 recovered proofs among 95,599 project declarations. The new reached proof pulls a bounded outgoing mark through the gauge transition and preserves the integral of any integrable Banach-valued incoming source. The standalone object imports 1,468 pinned library modules. [Frozen comparison and tool hashes](packed-45-replay.json) · [Verdict](packed-45-verdict.txt) · [Marked source identity](../OctoberMarkedPushIntegral.lean)
+
 The original October Comparator accepted the three frozen theorems with 44 simultaneous reconstructed proof bodies. The standalone graph reaches 26 replacements among 95,596 project declarations. The new identity sums the bond predictor labels independently after fixing their shared site frames, retaining a different observable on each bond. [Verdict](packed-44-verdict.txt) · [Hashes and launcher](packed-44-replay.json)
 
 `OctoberReconstructedChallenges.lean` imports the three frozen reference modules. `OctoberReconstructedSolutions.lean` gives the three original theorem names the proofs from `OctoberEndpoints.lean`. The configuration concatenates the published target lists and uses their common axiom policy. The combined acceptance specification imports the submitted lower construction.
