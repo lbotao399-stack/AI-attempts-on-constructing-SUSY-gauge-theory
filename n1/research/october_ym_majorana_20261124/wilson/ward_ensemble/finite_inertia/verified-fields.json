@@ -1,0 +1,34 @@
+[
+  {
+    "seed": 810019,
+    "mass": "-3/4",
+    "negative": 3890,
+    "sign": -1,
+    "margin": "253318441/1099511627776",
+    "field_sha256": "f2098782c584c1c3c3a8b77c3efa15faa7c2c0ded04f00d7b8531d0ea3c72df1",
+    "float64_sha256": "1864c7edea9340528088ff5734c2173f54d54a4c63eeb71c231b50b7c8b5fe4c",
+    "link_chord_radius": "1/1048576",
+    "mass_radius": "1/65536",
+    "schur_gap_in_box": "77157417/1099511627776",
+    "action_ceiling_in_box": 770,
+    "curvature_lower": "69244041/16777216",
+    "wilson_accretivity_lower": "23081347/1073741824",
+    "wilson_action_upper": "6451279575/8388608"
+  },
+  {
+    "seed": 810011,
+    "mass": "-7/8",
+    "negative": 3886,
+    "sign": -1,
+    "margin": "62648813/274877906944",
+    "field_sha256": "eeed5c7ce36ca574708e1e126f8f4343f97ec269e2c33285fbd0eaf556db61cb",
+    "float64_sha256": "1322dfa1dc5c784d92fab24a85194f2a4a420de70c88397cca39fb53ee42a916",
+    "link_chord_radius": "1/1048576",
+    "mass_radius": "1/65536",
+    "schur_gap_in_box": "19657133/274877906944",
+    "action_ceiling_in_box": 777,
+    "curvature_lower": "31612707/8388608",
+    "wilson_accretivity_lower": "10537569/536870912",
+    "wilson_action_upper": "13029476759/16777216"
+  }
+]
