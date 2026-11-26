@@ -1,0 +1,80 @@
+{
+  "status": "passed",
+  "submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "lean": "4.32.0",
+  "source_objects": {
+    "objects": 9470,
+    "manifest_sha256": "3ae3f2a344341cb257af73d0c9c78f2aba2e98e6a7b95b37d098dbd854353137"
+  },
+  "modules": {
+    "OctoberActualShooting": {
+      "source_sha256": "899aa23af8c5ff0313210af1a00459ccbbdad59a09b33f63d1df04b9b5d9a49e",
+      "object_sha256": "ab158e182d093dc6ddc70dbcbb999ef892b69a24d84555b452c608c1af21f518",
+      "log_sha256": "8c5f822039d8c34742221dbba0303fdbb6d2b36926691dde5459cbd20adbb179",
+      "axioms": {
+        "OctoberRecovery.Shooting.actual_nonneg": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Shooting.actual_charge": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Shooting.actual_price": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Shooting.actual_relative": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Shooting.actual_campaign_pay": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Shooting.actual_summable": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Shooting.actual_funded_run": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "log": [
+        "'OctoberRecovery.Shooting.actual_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'OctoberRecovery.Shooting.actual_charge' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'OctoberRecovery.Shooting.actual_price' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'OctoberRecovery.Shooting.actual_relative' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'OctoberRecovery.Shooting.actual_campaign_pay' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'OctoberRecovery.Shooting.actual_summable' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'OctoberRecovery.Shooting.actual_funded_run' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "imports": {
+        "YM.Independent.ConstructionRun": {
+          "source_sha256": "6e58a11542db2742fc0fd6e2efaca343499168642dde8ed62f7db5fe4fcd4b38",
+          "object_sha256": "9a18201711e9f1f45f6d9636cb0906bd87a84e60a6783c530515869ec03c6b24"
+        },
+        "YM.FullVolume.Gain.Quotes": {
+          "source_sha256": "284cf064f4b778f2816d3aa33f130b949c1b23d1f124cd2d503dd70bb43fbd80",
+          "object_sha256": "9270dc98960443e1b76db8cea6a0fbca1793382838238482bc5dd8121cd8ce64"
+        },
+        "YM.UVExtension.Tide.Lagoon": {
+          "source_sha256": "9e0c78c19d371d0bec24ffd53913246229213f1398cb6b70f668c272c4c37cc5",
+          "object_sha256": "683b2e316b057a231267556bc8034fcb346cc7c2acff3c933f8b4b3b604e146a"
+        },
+        "Mathlib.Analysis.PSeries": {
+          "source_sha256": "c0e6ae581e5cb107b3ea724c6dc8b4de535cb03150d096dcaede8d0271766ffe",
+          "object_sha256": "4b0d7179cd1284e8a3c7142f01ea09ce8c0b399ac84962d1e37e40afaf061876"
+        }
+      }
+    }
+  }
+}

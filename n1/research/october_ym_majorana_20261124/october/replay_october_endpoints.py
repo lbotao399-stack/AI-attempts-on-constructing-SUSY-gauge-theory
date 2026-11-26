@@ -253,6 +253,9 @@ SHOOTING_DECLARATIONS = {
 INVERSE_SHOOTING_DECLARATIONS = SHOOTING_DECLARATIONS | {
     "OctoberSelection": DECLARATIONS["OctoberSelection"],
     "OctoberSummableShooting": ("Shooting.unit_stage", "Shooting.unit_paid", "Shooting.funded"),
+    "OctoberActualShooting": ("Shooting.actual_nonneg", "Shooting.actual_charge", "Shooting.actual_price",
+                              "Shooting.actual_relative", "Shooting.actual_campaign_pay", "Shooting.actual_summable",
+                              "Shooting.actual_funded_run"),
 }
 JOINT35_DECLARATIONS = JOINT32_DECLARATIONS | SHOOTING_DECLARATIONS | {"OctoberJoint35Replay": ()}
 FINITE_REPLAYS = {"OctoberHaarReplay", "OctoberChronologicalReplay", "OctoberJoint32Replay", "OctoberJoint35Replay"}
@@ -384,7 +387,7 @@ def main():
     suite.add_argument("--joint-32", action="store_true",
                        help="Replay all thirty-two public, stationary, Haar and chronological proof replacements")
     suite.add_argument("--inverse-shooting", action="store_true",
-                       help="Recover trial comparison, inverse iteration and a funded run with summable relative scalar changes")
+                       help="Recover trial comparison, inverse iteration and summable scalar changes on the published Wilson run")
     suite.add_argument("--joint-35", action="store_true",
                        help="Replay the three inverse shooting inputs together with the previous thirty-two proofs")
     suite.add_argument("--activity-readings", action="store_true",
