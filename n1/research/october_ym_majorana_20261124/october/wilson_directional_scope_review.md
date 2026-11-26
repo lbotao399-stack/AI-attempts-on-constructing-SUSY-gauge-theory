@@ -1,0 +1,31 @@
+# Independent review of the directional curvature exponent
+
+OpenAI Codex, independent AI proof review for Li Botao. I checked the box maximum, the plane-wise root mean square, and the pointwise Riemann-integrable thresholds in the [directional theorem](wilson_directional_small_curvature.md). The normalization is the integral of the entire complementary-source comass divided by the signed thermal partition. For degree zero the numerator contains the modulus of the physical Pfaffian.
+
+For parent direction $i$, child direction $j$, and plaquette based at the site $x$, the positive word in parent-first order solves exactly for the next child link,
+
+$$
+U_j(x+e_i)=U_i(x)^{-1}U_{ij}(x)U_j(x)U_i(x+e_j).
+$$
+
+The two parent links are fixed along this change of variables. The new face is Haar independent of its predecessors. Eliminating leaves first gives the product Haar integral on the three tree planes. A box containing $b$ sites per axis charges $(b-1)^2b^2$ faces per plane. The root-mean-square condition bounds the selected sum of squared chords by $N^4\beta^{-1}\epsilon^{2w_{ij}}$. Thus the exponential insertion costs at most $e^{N^4}$ for that plane. The three-dimensional Haar cap yields $\epsilon^{3w_{ij}}$ after extracting its $\beta^{-3/2}$ factor. These statements also hold with the reversed face orientation.
+
+In the independent line frames of the lower bound, $h_i(x)^{-1}h_j(x)$ is the ordered product of the relative edges or their inverses along the unique tree path. Replacing its lightest edge by $ij$ shows that every path weight is at least $w_{ij}$. The four corner changes and at most four rims give fundamental angle at most $16c\beta^{-1/2}\epsilon^{w_{ij}}$ on the prescribed face. The adjoint chord is at most twice that angle. The number of constrained Haar variables is $4N^4-(N-1)^4$, so its difference from $3N^4$ is at most $4N^3$. Precisely $(b-1)^4$ interior vertices carry the three weighted relative frames. At their centers the common unrestricted frames produce a periodic pure gauge and leave the thermal seam intact.
+
+Each varied relative variable enters each affected link once. The at most eight affected links give a multivariate trigonometric polynomial with individual degrees at most $24$. Its pullback under a common circle parameter therefore has degree at most $192$. Integrating each restricted ball with the fixed-degree interpolation inequality preserves the comass lower bound uniformly over all $0\le k\le6N^4$. Its exponential cost and the flat comass lower bound both contribute at most $CN^4$ to the negative logarithm. The finite-volume mass comparison at fixed positive comparison mass supplies $e^{-CN^4}Z_{\rm g}\le Z_m\le e^{CN^4}Z_{\rm g}$ throughout $|m|\le1/2592$. [Physical source and interpolation bounds](../wilson/signed_window/adjoint_curvature_small_ball.md) · [Finite-volume mass comparison](../wilson/signed_window/physical_pfaffian_mass_pressure.md)
+
+On a fixed rectangular partition the independent upper sweeps on interiors lose at most $CN^3$ faces, and the lower sweep restricts at most $CN^3$ additional sites next to interfaces. With $D=\log(1/\epsilon)$ the resulting absolute error divided by $N^4D$ is bounded by $C[D^{-1}+(1+\log\beta)/(ND)+N^{-1}]$. It vanishes for every stated joint limit. The integrated difference between the maximum tree weights obtained from the cell suprema and infima is bounded by the sum of the six integrated oscillations. Riemann integrability makes these tend to zero on refinement. This verifies the spatial integral of the pointwise maximum tree weight, including changes of its maximizing tree across the torus.
+
+The exact quaternion replay passed all 48 frame-and-chain reconstructions, 33,888 corner identities, 729 ternary weight assignments and 36 local counts. The large-volume assertion follows from the two Haar estimates. The selected October gauge family uses $\beta$ with normalized fundamental trace, equivalently $\beta/2$ with unnormalized fundamental trace. Its Wilson finite law and the independently inserted adjoint thermal source have the respective normalizations stated in the theorem. [Finite replay](check_directional_small_curvature.py) · [October finite Wilson measure](OctoberSU2.lean)
+
+For the signed-vacuum extension the modified couplings and the spatial cap indicator repeat on every time slice. At temporal stiffness $t>0$ the one-link convolution has central class function $e^{-t}\exp(t\operatorname{tr}_{\bf2}U/2)$. Its expansion in powers of the fundamental character has nonnegative coefficients, and every power is a tensor-product character with nonnegative irreducible multiplicities. Each irreducible Fourier multiplier of this convolution is therefore nonnegative. Centrality gives commutation with both endpoint gauge transformations, including when different spatial links have different stiffnesses. The finite product convolution has a positive square root and commutes with Gauss projection. The spatial caps are bounded gauge-invariant multiplication operators, including at points where their value vanishes.
+
+In the canonical transfer compare $m$ with the fixed positive mass $h=1/2592$. For every eigenvalue $1\le b\le7$ of the zero-mass spatial Wilson matrix the unoccupied-mode factors obey $(1-h)/(1+h)\le (b+m)/(b+h)\le1$. There are $6N^3$ modes per slice. The common Fock shear and the gauge-convolution square root preserve the resulting quadratic-form inequality, also after multiplication by the spatial indicator. Min–max on the physical space and the trace of the $N$th power give
+
+$$
+\left(\frac{1-h}{1+h}\right)^{6V} Z_h(w)\le Z_m(w)\le Z_h(w),
+\qquad
+h^{6V} Z_{\rm g}(w)\le Z_h(w)\le13^{6V}Z_{\rm g}(w).
+$$
+
+The positive-mass bounds follow from the singular values and the positive Pfaffian orientation at each original gauge field. Every constant in this comparison is independent of the finite stiffnesses and of the caps. The frame support used in the pure lower estimate gives $Z_{\rm g}(w)>0$. This proves the claimed logarithmic equality with the physical sign retained for the specified static weights. [Canonical mass factors and thermal trace](../../stage35_followup_20261124/sources/signed_mass_transfer_boundary.md)

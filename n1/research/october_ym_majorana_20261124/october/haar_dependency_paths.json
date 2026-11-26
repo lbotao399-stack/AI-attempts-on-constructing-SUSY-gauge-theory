@@ -1,0 +1,279 @@
+{
+  "status": "passed",
+  "submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "reader_sha256": "c14a4fc5846356978c18efd964072d373d88ce3ee3675490a7275b3455ba69e2",
+  "usage_table_sha256": "1f16d6cbf7cd650c7edccd08f95967ce92cd7e36ec68cfdd081621aec126c5e9",
+  "paths": {
+    "YM.Next.Rank.integral_budget": [
+      "YangMills.jointExistence",
+      "YangMills.constructed",
+      "YM.Nonperturbative.existence",
+      "YM.Nonperturbative.continuum_with_position_tests",
+      "YM.Independent.constructionRun",
+      "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.selectRunWithTreasuryPeriod_preselected_quote_orders_postnumeric",
+      "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.selectRunWithTreasuryPeriod_preselected_quote_orders_postnumeric_of_prediction",
+      "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.allFactorWithTreasuryPeriod_preselected_quote_orders_postnumeric_of_prediction",
+      "YM.Next.Rank.exists_budget",
+      "YM.Next.Rank.integral_budget"
+    ],
+    "YM.Next.Rank.determinant": [
+      "YangMills.jointExistence",
+      "YangMills.constructed",
+      "YM.Nonperturbative.existence",
+      "YM.Nonperturbative.continuum_with_position_tests",
+      "YM.Independent.constructionRun",
+      "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.selectRunWithTreasuryPeriod_preselected_quote_orders_postnumeric",
+      "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.selectRunWithTreasuryPeriod_preselected_quote_orders_postnumeric_of_prediction",
+      "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.allFactorWithTreasuryPeriod_preselected_quote_orders_postnumeric_of_prediction",
+      "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.plentifulWithPrediction",
+      "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.richFaresWithPrediction",
+      "YM.MergeProof.Accent.warrant",
+      "YM.PhysicalNext.InteractingRank.Soft.wheeled",
+      "YM.PhysicalNext.InteractingRank.Soft.v_obtain_purchases",
+      "YM.PhysicalNext.InteractingRank.Soft.coupon",
+      "YM.PhysicalNext.InteractingRank.Soft.s_postage",
+      "YM.PhysicalNext.InteractingRank.Soft.denture",
+      "YM.Next.Rank.determinant"
+    ],
+    "YM.Next.Rank.Axial.elimination": [
+      "YangMills.jointExistence",
+      "YangMills.constructed",
+      "YM.Nonperturbative.existence",
+      "YM.Nonperturbative.continuum_with_position_tests",
+      "YM.R2IGoals.fromFunded",
+      "YM.PhysicalNext.Repeat.Legato.R2I.Funded.jewel",
+      "YM.FullVolume.Final.jewelOf17",
+      "YM.FullVolume.field_independent",
+      "YM.FullVolume.raw_lost",
+      "YM.FullVolume.ceiling",
+      "YM.Next.Rank.Axial.elimination"
+    ],
+    "YM.Next.Rank.Axial.charged_integral": [
+      "YangMills.jointExistence",
+      "YangMills.constructed",
+      "YM.Nonperturbative.existence",
+      "YM.Nonperturbative.continuum_with_position_tests",
+      "YM.R2IGoals.fromFunded",
+      "YM.PhysicalNext.Repeat.Legato.R2I.Funded.jewel",
+      "YM.FullVolume.Final.jewelOf17",
+      "YM.FullVolume.field_independent",
+      "YM.FullVolume.raw_lost",
+      "YM.FullVolume.ceiling",
+      "YM.Next.Rank.Axial.elimination",
+      "YM.Next.Rank.Axial.charged_integral"
+    ]
+  },
+  "within_determinant": [
+    "YM.Next.Rank.determinant",
+    "YM.Next.Rank.numerator",
+    "YM.Next.Rank.Axial.elimination",
+    "YM.Next.Rank.Axial.charged_integral"
+  ],
+  "distinct_direct_edges": 28,
+  "module_objects_sha256": {
+    "Solution": "45def755cbbea29bc7e1d99e321ac3913f9e698018e76d24b621270d6fe2b71a",
+    "Construction": "e95a59b754206ba49aaeda8d58593f8264d304898aafb37d82bec3137c6034b1",
+    "YM.Nonperturbative.Headlines": "ea3a5f36b89a8551bfd0c76d49608cd8a49b1e3724818b65c9268121b805869f",
+    "YM.Nonperturbative.Continuum": "30f82e85d8cdcfb3a15ac8ae4d0c7f12766a6f18c7e93cfb6a47c4b7af820f1f",
+    "YM.Independent.ConstructionRun": "9a18201711e9f1f45f6d9636cb0906bd87a84e60a6783c530515869ec03c6b24",
+    "YM.Integration.NativePreselectedPostnumericPeriodRun": "61e1342ef003719440d4a104ce514ac365594b7f3dd337f30ffc4987a644f7fa",
+    "YM.Integration.NativePreselectedPostnumericPeriodClock": "c86179d2aefb2e88999214c395a6dd816dd34bd0764b31d136dab12cc3563cf4",
+    "YM.Next.RANK.Determinant": "c83843e98dea1d5a15ae9441595fb72258cf74437253fd0eb4ec9646bcb31153",
+    "YM.Integration.RG05Preconstruction.Bardo": "c9f96ec17cf0fb78c8883fb1f35b7fd42a636dc41c8f2b6a93c5c84596dea924",
+    "YM.Integration.RG05Preconstruction.Fares": "f7fd9ac0cbbeee2812c8501f8b6fa5ecb799fd836d2e2960c5f3cdc8d41aca13",
+    "YM.FullVolume.Warrant": "c1391562b0d2b4783bcc3cef3cb64158e730b4cc146f50c0934929c43d611edf",
+    "YM.PhysicalNext.AFTERNOON_INTERACTING_RANK_COMPARISON.Soft.Star": "aa98eb6552c6b509b56fc499f0fd304ed24fefa922b482adb83522de353273f6",
+    "YM.PhysicalNext.AFTERNOON_INTERACTING_RANK_COMPARISON.Soft.Supra": "5ac2cef7bf9afba6c60e873d7dd06c27488300cb369041863e0bfa19d616bed7",
+    "YM.PhysicalNext.AFTERNOON_INTERACTING_RANK_COMPARISON.Soft.Denarii": "21bc90a8cfa2d27698994d42d908494356fc9821c1ac2bb58b14b0a9018710c5",
+    "YM.R2I.Campaign.Accepted": "186df8d398d0641374295e6fbc4c431aed655d94c440fd24b6de31edf703ecad",
+    "YM.RG17.Joint": "5f00d0cf85054914a17857668b00bbc6c8ccc168f5ed122e140661ad2bd2438c",
+    "YM.FullVolume.Scalar": "26ab85b8eb184306a7d536fffb705cca2c27d5cfbb1e30526e646f203c57e54d",
+    "YM.Next.RANK.Axial": "290e33f962545a3106fbb76bd38f67beaa39b1cc9dda58914ca6daaabaf475d8"
+  },
+  "checked_parents": {
+    "YangMills.jointExistence": {
+      "module": "Solution",
+      "line": 4,
+      "verified_dependencies": [
+        "YangMills.constructed"
+      ]
+    },
+    "YangMills.constructed": {
+      "module": "Construction",
+      "line": 15,
+      "verified_dependencies": [
+        "YM.Nonperturbative.existence"
+      ]
+    },
+    "YM.Nonperturbative.existence": {
+      "module": "YM.Nonperturbative.Headlines",
+      "line": 19,
+      "verified_dependencies": [
+        "YM.Nonperturbative.continuum_with_position_tests"
+      ]
+    },
+    "YM.Nonperturbative.continuum_with_position_tests": {
+      "module": "YM.Nonperturbative.Continuum",
+      "line": 28,
+      "verified_dependencies": [
+        "YM.Independent.constructionRun",
+        "YM.R2IGoals.fromFunded"
+      ]
+    },
+    "YM.Independent.constructionRun": {
+      "module": "YM.Independent.ConstructionRun",
+      "line": 14,
+      "verified_dependencies": [
+        "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.selectRunWithTreasuryPeriod_preselected_quote_orders_postnumeric"
+      ]
+    },
+    "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.selectRunWithTreasuryPeriod_preselected_quote_orders_postnumeric": {
+      "module": "YM.Integration.NativePreselectedPostnumericPeriodRun",
+      "line": 99,
+      "verified_dependencies": [
+        "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.selectRunWithTreasuryPeriod_preselected_quote_orders_postnumeric_of_prediction"
+      ]
+    },
+    "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.selectRunWithTreasuryPeriod_preselected_quote_orders_postnumeric_of_prediction": {
+      "module": "YM.Integration.NativePreselectedPostnumericPeriodRun",
+      "line": 49,
+      "verified_dependencies": [
+        "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.allFactorWithTreasuryPeriod_preselected_quote_orders_postnumeric_of_prediction"
+      ]
+    },
+    "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.allFactorWithTreasuryPeriod_preselected_quote_orders_postnumeric_of_prediction": {
+      "module": "YM.Integration.NativePreselectedPostnumericPeriodClock",
+      "line": 44,
+      "verified_dependencies": [
+        "YM.Next.Rank.exists_budget",
+        "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.plentifulWithPrediction"
+      ]
+    },
+    "YM.Next.Rank.exists_budget": {
+      "module": "YM.Next.RANK.Determinant",
+      "line": 35,
+      "verified_dependencies": [
+        "YM.Next.Rank.integral_budget"
+      ]
+    },
+    "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.plentifulWithPrediction": {
+      "module": "YM.Integration.RG05Preconstruction.Bardo",
+      "line": 26,
+      "verified_dependencies": [
+        "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.richFaresWithPrediction"
+      ]
+    },
+    "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.richFaresWithPrediction": {
+      "module": "YM.Integration.RG05Preconstruction.Fares",
+      "line": 26,
+      "verified_dependencies": [
+        "YM.MergeProof.Accent.warrant"
+      ]
+    },
+    "YM.MergeProof.Accent.warrant": {
+      "module": "YM.FullVolume.Warrant",
+      "line": 19,
+      "verified_dependencies": [
+        "YM.PhysicalNext.InteractingRank.Soft.wheeled"
+      ]
+    },
+    "YM.PhysicalNext.InteractingRank.Soft.wheeled": {
+      "module": "YM.PhysicalNext.AFTERNOON_INTERACTING_RANK_COMPARISON.Soft.Star",
+      "line": 68,
+      "verified_dependencies": [
+        "YM.PhysicalNext.InteractingRank.Soft.v_obtain_purchases"
+      ]
+    },
+    "YM.PhysicalNext.InteractingRank.Soft.v_obtain_purchases": {
+      "module": "YM.PhysicalNext.AFTERNOON_INTERACTING_RANK_COMPARISON.Soft.Supra",
+      "line": 177,
+      "verified_dependencies": [
+        "YM.PhysicalNext.InteractingRank.Soft.coupon"
+      ]
+    },
+    "YM.PhysicalNext.InteractingRank.Soft.coupon": {
+      "module": "YM.PhysicalNext.AFTERNOON_INTERACTING_RANK_COMPARISON.Soft.Denarii",
+      "line": 90,
+      "verified_dependencies": [
+        "YM.PhysicalNext.InteractingRank.Soft.s_postage"
+      ]
+    },
+    "YM.PhysicalNext.InteractingRank.Soft.s_postage": {
+      "module": "YM.PhysicalNext.AFTERNOON_INTERACTING_RANK_COMPARISON.Soft.Denarii",
+      "line": 49,
+      "verified_dependencies": [
+        "YM.PhysicalNext.InteractingRank.Soft.denture"
+      ]
+    },
+    "YM.PhysicalNext.InteractingRank.Soft.denture": {
+      "module": "YM.PhysicalNext.AFTERNOON_INTERACTING_RANK_COMPARISON.Soft.Denarii",
+      "line": 27,
+      "verified_dependencies": [
+        "YM.Next.Rank.determinant"
+      ]
+    },
+    "YM.R2IGoals.fromFunded": {
+      "module": "YM.R2I.Campaign.Accepted",
+      "line": 150,
+      "verified_dependencies": [
+        "YM.PhysicalNext.Repeat.Legato.R2I.Funded.jewel"
+      ]
+    },
+    "YM.PhysicalNext.Repeat.Legato.R2I.Funded.jewel": {
+      "module": "YM.R2I.Campaign.Accepted",
+      "line": 89,
+      "verified_dependencies": [
+        "YM.FullVolume.Final.jewelOf17"
+      ]
+    },
+    "YM.FullVolume.Final.jewelOf17": {
+      "module": "YM.RG17.Joint",
+      "line": 102,
+      "verified_dependencies": [
+        "YM.FullVolume.field_independent"
+      ]
+    },
+    "YM.FullVolume.field_independent": {
+      "module": "YM.FullVolume.Scalar",
+      "line": 130,
+      "verified_dependencies": [
+        "YM.FullVolume.raw_lost"
+      ]
+    },
+    "YM.FullVolume.raw_lost": {
+      "module": "YM.FullVolume.Scalar",
+      "line": 68,
+      "verified_dependencies": [
+        "YM.FullVolume.ceiling"
+      ]
+    },
+    "YM.FullVolume.ceiling": {
+      "module": "YM.FullVolume.Scalar",
+      "line": 44,
+      "verified_dependencies": [
+        "YM.Next.Rank.Axial.elimination"
+      ]
+    },
+    "YM.Next.Rank.Axial.elimination": {
+      "module": "YM.Next.RANK.Axial",
+      "line": 368,
+      "verified_dependencies": [
+        "YM.Next.Rank.Axial.charged_integral"
+      ]
+    },
+    "YM.Next.Rank.determinant": {
+      "module": "YM.Next.RANK.Determinant",
+      "line": 240,
+      "verified_dependencies": [
+        "YM.Next.Rank.numerator"
+      ]
+    },
+    "YM.Next.Rank.numerator": {
+      "module": "YM.Next.RANK.Determinant",
+      "line": 189,
+      "verified_dependencies": [
+        "YM.Next.Rank.Axial.elimination"
+      ]
+    }
+  }
+}

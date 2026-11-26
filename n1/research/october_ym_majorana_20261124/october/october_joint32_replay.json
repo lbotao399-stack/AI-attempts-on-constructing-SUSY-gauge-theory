@@ -1,0 +1,352 @@
+{
+  "status": "passed",
+  "submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "lean": "4.32.0",
+  "source_objects": {
+    "submission": {
+      "objects": 9470,
+      "manifest_sha256": "3ae3f2a344341cb257af73d0c9c78f2aba2e98e6a7b95b37d098dbd854353137"
+    },
+    "committee": {
+      "objects": 43,
+      "manifest_sha256": "d37e55de3692d0bde7678d11ffb3b8b6a6c6dd9f1073f420c7b62c7662b91d89"
+    }
+  },
+  "joint25_receipt_sha256": "43de6d983fcb20e6a3e5ebe0a66255fa62f8c1ca88612cc81fbaf6a333bc6ba6",
+  "kernel_replacement_source_sha256": "fd5aae380b48ab15946e334758314e62ecbb3c50baa3a7cdaaee264cad3e67ca",
+  "modules": {
+    "OctoberHaarLaplace": {
+      "source_sha256": "35c760cfe2c23abf69065fe4d6db5ecad2880d55f68ceab128559595f4c9b840",
+      "object_sha256": "7ffab6aa98da2f3f36ca86b47871b987b36bd9b302defc8ce71aeaabbef8188b",
+      "log_sha256": "bbc06c9707cda8592402253e5b1bd118d46a360a0beee65c16dd80bd54a63709",
+      "local_import_objects_sha256": {},
+      "axioms": {
+        "OctoberRecovery.Rank.chord_layer": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Rank.chord_factorial": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Rank.integral_budget": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "OctoberAxialHaar": {
+      "source_sha256": "737a9c21c7a0de819035157e70af0a584b4b97da4a9143db5006062c6db0ed56",
+      "object_sha256": "b73c4a01bb6f5d015b6f9606b0f5ff4a68f866c43a955183d404f77e44869186",
+      "log_sha256": "e9f1af0d9366fe5bd05a5d807baeb86cbf92d6d016b287ec7c68c6c672f0e58e",
+      "local_import_objects_sha256": {},
+      "axioms": {
+        "OctoberRecovery.Axial.charged_product": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Axial.charged_integral": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Axial.weighted_elimination": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Axial.elimination": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "OctoberTreeHaarInputs": {
+      "source_sha256": "9c8d0922ab9fac4d69095a65d0c4d60d17faff004fdb7984b2d67e4e02103420",
+      "object_sha256": "93c50f98823f1d68a7230d73ded0921a77b7540e57c8c80577677052f478f995",
+      "log_sha256": "06f5ae40f4418b00acde9bfeec2905fad4ac5615d0e1fb1c56ef6c4f05ff3e94",
+      "local_import_objects_sha256": {
+        "OctoberAxialHaar": "b73c4a01bb6f5d015b6f9606b0f5ff4a68f866c43a955183d404f77e44869186"
+      },
+      "axioms": {
+        "OctoberRecovery.Rank.vacuum_shell": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Rank.vacuum_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Rank.numerator_chord": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Rank.numerator": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "OctoberTerminalHaar": {
+      "source_sha256": "0e80f776fe209e8e0da01c4674bc3f7446ee7a59efc4977d96349f928a44dc18",
+      "object_sha256": "85555862a15c7a43dd20d875bbda09623eb4c2d7d0ad7f173fb08e54fc8a49ae",
+      "log_sha256": "73e6ca56ff1c68f531d21da8589e9ae229d1130c26cbd20b095d6ae2286fee5b",
+      "local_import_objects_sha256": {
+        "OctoberHaarLaplace": "7ffab6aa98da2f3f36ca86b47871b987b36bd9b302defc8ce71aeaabbef8188b"
+      },
+      "axioms": {
+        "OctoberRecovery.Rank.exact_tree_ratio": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Rank.determinant": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "OctoberChronologicalTrace": {
+      "source_sha256": "996e9814d1c344648dde4e412ae5a41092e0d6a8581ec6117d4405d0afe839ff",
+      "object_sha256": "5018302abc95477299e5af0c136612c029debd00d782956779b5740aba989e8c",
+      "log_sha256": "364dbe2d9617a0f12b0fb49899c9bc439dea0c1235eb7a7c91ab9684cacaddca",
+      "local_import_objects_sha256": {},
+      "axioms": {
+        "OctoberRecovery.Chronological.two_gap_trace": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Chronological.finite_lip": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "OctoberHaarReplay": {
+      "source_sha256": "5215c7e60a25b1df44b75f9e349664cde44fc2c7373c087a1be3d578f0e83899",
+      "object_sha256": "37b9fb2ed05596afe24792dedaad5568648fccfa1329d7123a9d0ebb6f76cafb",
+      "log_sha256": "56011c425ed3df9d271b8d9d69608ff83edc6c804d9632b28533966ac92036d2",
+      "local_import_objects_sha256": {
+        "OctoberKernelReplacement": "9917a3e5e178f9e02340e202a668edf9e1eb2781062fa5de376fede8359a7a57",
+        "OctoberHaarLaplace": "7ffab6aa98da2f3f36ca86b47871b987b36bd9b302defc8ce71aeaabbef8188b",
+        "OctoberTerminalHaar": "85555862a15c7a43dd20d875bbda09623eb4c2d7d0ad7f173fb08e54fc8a49ae",
+        "OctoberAxialHaar": "b73c4a01bb6f5d015b6f9606b0f5ff4a68f866c43a955183d404f77e44869186",
+        "OctoberTreeHaarInputs": "93c50f98823f1d68a7230d73ded0921a77b7540e57c8c80577677052f478f995"
+      },
+      "axioms": {},
+      "kernel": {
+        "declarations": 790,
+        "external": 2471,
+        "replaced": 6,
+        "aliases": 0
+      },
+      "matched_originals": [
+        [
+          "YM.Next.Rank.integral_budget",
+          "OctoberRecovery.Rank.integral_budget"
+        ],
+        [
+          "YM.Next.Rank.Axial.charged_integral",
+          "OctoberRecovery.Axial.charged_integral"
+        ],
+        [
+          "YM.Next.Rank.Axial.elimination",
+          "OctoberRecovery.Axial.elimination"
+        ],
+        [
+          "YM.Next.Rank.numerator",
+          "OctoberRecovery.Rank.numerator"
+        ],
+        [
+          "YM.Next.Rank.vacuum_bound",
+          "OctoberRecovery.Rank.vacuum_bound"
+        ],
+        [
+          "YM.Next.Rank.determinant",
+          "OctoberRecovery.Rank.determinant"
+        ]
+      ]
+    },
+    "OctoberChronologicalReplay": {
+      "source_sha256": "a24e4dccfd4c4aab035e1ad8f4acad84007e6a50185e6d98c9408028dd2e3a91",
+      "object_sha256": "f31a8243a003ac9845138c9fbb105db187a435375fe4d82628499f72383b4379",
+      "log_sha256": "caba2ebdd8aebac1012e9b23b42755f5d0f732eb9e4033d16693e6ae1f06eafe",
+      "local_import_objects_sha256": {
+        "OctoberChronologicalTrace": "5018302abc95477299e5af0c136612c029debd00d782956779b5740aba989e8c",
+        "OctoberKernelReplacement": "9917a3e5e178f9e02340e202a668edf9e1eb2781062fa5de376fede8359a7a57"
+      },
+      "axioms": {},
+      "kernel": {
+        "declarations": 83,
+        "external": 1038,
+        "replaced": 1,
+        "aliases": 0
+      },
+      "matched_originals": [
+        [
+          "YM.Holder.finite_lip",
+          "OctoberRecovery.Chronological.finite_lip"
+        ]
+      ]
+    },
+    "OctoberJoint32Replay": {
+      "source_sha256": "338efd1750412b1213e2c3f96f1148ea8e9a97488c9eaae7477fc41264312794",
+      "object_sha256": "adf1928d0ed4e25d7174c686da7ae9329882e0f4c1be55cacc2733d63401c032",
+      "log_sha256": "9c5ecccc71690dab25ddcccb1792fb179ae51a145b1d57ac12c9e078944812b7",
+      "local_import_objects_sha256": {
+        "OctoberRunAcceptanceInventory": "13c4fbdec5b33c51804f0d4c8df27c2fd616cc4003979706dccae58840c6b60b",
+        "OctoberHaarReplay": "37b9fb2ed05596afe24792dedaad5568648fccfa1329d7123a9d0ebb6f76cafb",
+        "OctoberChronologicalTrace": "5018302abc95477299e5af0c136612c029debd00d782956779b5740aba989e8c"
+      },
+      "axioms": {},
+      "kernel": {
+        "declarations": 100489,
+        "external": 14441,
+        "replaced": 32,
+        "aliases": 0
+      },
+      "matched_originals": [
+        [
+          "YangMills.jointExistence",
+          "OctoberRecovery.joint"
+        ],
+        [
+          "YangMills.constructed",
+          "OctoberRecovery.detailed_construction"
+        ],
+        [
+          "YangMills.su2Simple",
+          "OctoberRecovery.su2_simple"
+        ],
+        [
+          "YangMills.su2Theory",
+          "OctoberRecovery.su2_theory"
+        ],
+        [
+          "YM.Nonperturbative.existence",
+          "OctoberRecovery.analytic_existence"
+        ],
+        [
+          "YM.Nonperturbative.continuum",
+          "OctoberRecovery.continuum"
+        ],
+        [
+          "YM.Nonperturbative.continuum_with_position_tests",
+          "OctoberRecovery.continuum_with_position_tests"
+        ],
+        [
+          "YM.Contacts.Solstice.celestial",
+          "OctoberRecovery.celestial"
+        ],
+        [
+          "YM.Pert.Position.finite_leading",
+          "OctoberRecovery.finite_leading"
+        ],
+        [
+          "YM.Pert.Position.normalized_four",
+          "OctoberRecovery.normalized_four"
+        ],
+        [
+          "YM.Pert.Parity.parityEndpoint",
+          "OctoberRecovery.parityEndpoint"
+        ],
+        [
+          "YM.Pert.Parity.low_read",
+          "OctoberRecovery.low_read"
+        ],
+        [
+          "YM.Pert.Asymptotics.comparison",
+          "OctoberRecovery.regulator_comparison"
+        ],
+        [
+          "YM.SharpGram.habitat",
+          "OctoberRecovery.Sharp.habitat"
+        ],
+        [
+          "YM.SharpGram.inletFirst",
+          "OctoberRecovery.Sharp.inlet"
+        ],
+        [
+          "YM.SharpGram.outletFirst",
+          "OctoberRecovery.Sharp.outlet"
+        ],
+        [
+          "YM.Independent.Core.point",
+          "OctoberRecovery.core_point"
+        ],
+        [
+          "YMReview.Acceptance.combined_acceptance",
+          "OctoberRecovery.combined"
+        ],
+        [
+          "YMReview.OPE.constructed",
+          "OctoberRecovery.ope"
+        ],
+        [
+          "YM.Stationary.haloRate",
+          "OctoberRecovery.Stationary.haloRate"
+        ],
+        [
+          "YM.Stationary.poleSpin",
+          "OctoberRecovery.Stationary.momentum_pole"
+        ],
+        [
+          "YM.Stationary.pouring",
+          "OctoberRecovery.Stationary.pouring"
+        ],
+        [
+          "YM.Independent.constructionRun",
+          "OctoberRecovery.source_run_selection"
+        ],
+        [
+          "YMReview.Acceptance.accepted_of_source",
+          "OctoberRecovery.accepted_from_source_witness"
+        ],
+        [
+          "YM.Stationary.absoluteGeode",
+          "OctoberRecovery.Stationary.absoluteGeode"
+        ],
+        [
+          "YM.Next.Rank.integral_budget",
+          "OctoberRecovery.Rank.integral_budget"
+        ],
+        [
+          "YM.Next.Rank.Axial.charged_integral",
+          "OctoberRecovery.Axial.charged_integral"
+        ],
+        [
+          "YM.Next.Rank.Axial.elimination",
+          "OctoberRecovery.Axial.elimination"
+        ],
+        [
+          "YM.Next.Rank.numerator",
+          "OctoberRecovery.Rank.numerator"
+        ],
+        [
+          "YM.Next.Rank.vacuum_bound",
+          "OctoberRecovery.Rank.vacuum_bound"
+        ],
+        [
+          "YM.Next.Rank.determinant",
+          "OctoberRecovery.Rank.determinant"
+        ],
+        [
+          "YM.Holder.finite_lip",
+          "OctoberRecovery.Chronological.finite_lip"
+        ]
+      ]
+    }
+  }
+}

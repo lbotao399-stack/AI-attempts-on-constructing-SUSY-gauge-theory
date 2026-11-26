@@ -1,0 +1,74 @@
+{
+  "status": "passed",
+  "lean": "4.32.0",
+  "submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "module": "OctoberTreeHaarInputs",
+  "checked_module_sha256": {
+    "lean": "9c8d0922ab9fac4d69095a65d0c4d60d17faff004fdb7984b2d67e4e02103420",
+    "olean": "93c50f98823f1d68a7230d73ded0921a77b7540e57c8c80577677052f478f995",
+    "log": "06f5ae40f4418b00acde9bfeec2905fad4ac5615d0e1fb1c56ef6c4f05ff3e94"
+  },
+  "axial_source_sha256": "737a9c21c7a0de819035157e70af0a584b4b97da4a9143db5006062c6db0ed56",
+  "axial_import_compiled_object_sha256": "b73c4a01bb6f5d015b6f9606b0f5ff4a68f866c43a955183d404f77e44869186",
+  "axioms": {
+    "OctoberRecovery.Rank.vacuum_shell": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.Rank.vacuum_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.Rank.numerator_chord": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.Rank.numerator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "original_type_definitional_equality_and_binder_positions": {
+    "YM.Next.Rank.vacuum_bound": 15,
+    "YM.Next.Rank.numerator": 21
+  },
+  "selected_direct_dependencies": {
+    "OctoberRecovery.Rank.vacuum_shell": [
+      "YM.Next.Rank.Axial.axle",
+      "YM.Next.Rank.Axial.free_count",
+      "YM.Next.Rank.Axial.whole",
+      "YM.Next.Rank.gauge_eval",
+      "YM.RG.Rep.exponent_lo",
+      "YM.Tree.Forest.pack"
+    ],
+    "OctoberRecovery.Rank.vacuum_bound": [
+      "OctoberRecovery.Rank.vacuum_shell",
+      "YM.Next.Rank.HaarBudget",
+      "YM.Next.Rank.HaarBudget.low",
+      "YM.Next.Rank.HaarBudget.positive",
+      "YM.Next.Rank.HaarBudget.small"
+    ],
+    "OctoberRecovery.Rank.numerator_chord": [
+      "OctoberRecovery.Axial.weighted_elimination",
+      "YM.Next.Rank.Axial.swept",
+      "YM.Next.Rank.Axial.swept_count",
+      "YM.Next.Rank.exponent_retains",
+      "YM.Next.Rank.strength",
+      "YM.Next.Rank.strength_pos"
+    ],
+    "OctoberRecovery.Rank.numerator": [
+      "OctoberRecovery.Rank.numerator_chord",
+      "YM.Next.Rank.Axial.swept",
+      "YM.Next.Rank.HaarBudget",
+      "YM.Next.Rank.HaarBudget.big",
+      "YM.Next.Rank.HaarBudget.high",
+      "YM.Next.Rank.strength",
+      "YM.Next.Rank.strength_pos"
+    ]
+  },
+  "source_sha256": "9c8d0922ab9fac4d69095a65d0c4d60d17faff004fdb7984b2d67e4e02103420"
+}

@@ -1,5 +1,20 @@
 # The October pure Wilson construction and its SU(2) specialization
 
+The joint recovery replaces 32 original proof bodies in one fresh Lean kernel. Its 100,489 project declarations and 14,441 external dependencies cover the public existence, combined acceptance and OPE targets. The seven newest replacements recover the Haar budget, the charged plaquette integral and its elimination bound, the upper numerator and lower vacuum estimates, their terminal quotient, and the chronological trace estimate. Each of the three public targets uses six of these seven original names after substitution. Its proof reaches the stronger heterogeneous charged-plaquette identity directly. [All 32 proof terms](october_joint32_verdict.txt) · [Source and object hashes](october_joint32_replay.json) · [Dependency paths](joint32_dependency_routes.md)
+
+On a periodic lattice of $V$ sites, the axial tree leaves four handles and $3V-3$ independent charged Haar coordinates. The vacuum estimate retains the actual Haar ball probability on $3V+1$ free links, with an independently chosen test radius. In the chronological trace the Schwarz estimate needs clearance only at the two gaps that change. [Axial coordinates](axial_haar_coordinates.md) · [Optimized partition bound](tree_haar_inputs.md) · [Temporal estimate](chronological_trace.md)
+
+With Lean 4.32.0 and the source and committee locations used in the [clean build](source_object_comparison.md), the following commands reproduce the smaller Haar and chronological suite and the full joint replay in separate new directories.
+
+```sh
+python3 replay_october_endpoints.py "$submission" "$committee" "$out/finite" --finite-haar
+python3 replay_october_endpoints.py "$submission" "$committee" "$out/joint32" --joint-32
+```
+
+The actual three-mode Wilson measurement has a strictly positive leading finite-mesh correction. The adjoint Wilson loop of an induced rectangle is also an exact mass-source coefficient of the finite Wilson–Majorana integral when divided by complete saturation. [Mesh coefficient](funded_wilson_leading_mesh.md) · [Finite part](funded_wilson_finite_part.md) · [Exact octave](wilson_exact_octave.md) · [Majorana loop calculation](saturated_wilson_contours.md)
+
+For every compact matrix group admitted by the submission, the leading change of pressure under six spacetime-dependent positive Wilson coefficients is determined by a maximum spanning tree on the four directions. The funded inverse-coupling recursion also gives a larger holomorphic neighborhood with a finite-iteration error bound. [Pressure and hypotheses](compact_gauge_directional_pressure.md) · [Thermal Majorana application](wilson_directional_small_curvature.md) · [Inverse trajectory](wilson_inverse_trajectory_disk.md)
+
 The Lean adaptations use the October source at `3456e5e75cf8d4cd558955a5c7638fba2d68f464`. [Original source](https://github.com/yang-mills-group/OpenAI-YM-20261028/tree/3456e5e75cf8d4cd558955a5c7638fba2d68f464) · [Upstream license](OCTOBER-LICENSE.txt) · [Upstream notices](OCTOBER-NOTICE.txt)
 
 The [shooting and refinement calculation](selected_wilson_shooting_and_refinement.md) follows the bare Wilson integral to the two ordered limits of the inverse coupling. The [finite-step calculation](marked_course_response.md) uses the Haar-normalized kernel on the actual marked insertions. The [phase construction](phase_character_reconstruction.md) identifies products of character expectations with the mixed ground-space pairing. On the same fields, the [two-cluster calculation](reflected_two_cluster_ope.md) gives the reflected Gram bound when both clusters shrink.

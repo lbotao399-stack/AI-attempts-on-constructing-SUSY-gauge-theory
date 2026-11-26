@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "lean": "4.32.0",
+  "submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "modules": {
+    "OctoberWilsonHaarPrice": {
+      "source_sha256": "5559bc642cd1abf19c6aef0fec40ece1cefafa0b769af1a2d8bbb1f3b73ebbb4",
+      "object_sha256": "0a9c5b6af603386160bf81aa13f7234fe2152fd43a6fce4a20a97987295659da",
+      "log_sha256": "b40a2d1da4b0fecf448209ec8eee0e73984448d0629390cab74a83827ead2b21",
+      "local_import_objects_sha256": {
+        "OctoberHaarLaplace": "7ffab6aa98da2f3f36ca86b47871b987b36bd9b302defc8ce71aeaabbef8188b"
+      },
+      "axioms": {
+        "OctoberRecovery.Rank.wilson_face_sandwich": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Rank.wilson_face_power": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Rank.wilson_face_layer": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Rank.wilson_face_gamma": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    }
+  }
+}

@@ -230,6 +230,22 @@ JOINT25_DECLARATIONS = JOINT_STATIONARY_DECLARATIONS | {
     "OctoberRunAcceptanceInventory": (),
     "OctoberJoint25Replay": (),
 }
+FINITE_HAAR_DECLARATIONS = {
+    "OctoberObjectEquality": (), "OctoberProofGraph": (), "OctoberKernelReplacement": (),
+    "OctoberHaarLaplace": ("Rank.chord_layer", "Rank.chord_factorial", "Rank.integral_budget"),
+    "OctoberAxialHaar": ("Axial.charged_product", "Axial.charged_integral",
+                         "Axial.weighted_elimination", "Axial.elimination"),
+    "OctoberTreeHaarInputs": ("Rank.vacuum_shell", "Rank.vacuum_bound", "Rank.numerator_chord", "Rank.numerator"),
+    "OctoberTerminalHaar": ("Rank.exact_tree_ratio", "Rank.determinant"),
+    "OctoberChronologicalTrace": ("Chronological.two_gap_trace", "Chronological.finite_lip"),
+    "OctoberHaarReplay": (), "OctoberChronologicalReplay": (),
+}
+JOINT32_DECLARATIONS = JOINT25_DECLARATIONS | FINITE_HAAR_DECLARATIONS | {"OctoberJoint32Replay": ()}
+FINITE_HAAR_DECLARATIONS = FINITE_HAAR_DECLARATIONS | {
+    "OctoberWilsonHaarPrice": ("Rank.wilson_face_sandwich", "Rank.wilson_face_power",
+                               "Rank.wilson_face_layer", "Rank.wilson_face_gamma"),
+}
+FINITE_REPLAYS = {"OctoberHaarReplay", "OctoberChronologicalReplay", "OctoberJoint32Replay"}
 JOINT_STATIONARY_DECLARATIONS.update(MEASUREMENT_DECLARATIONS)
 READING_DECLARATIONS = {
     "FundedMargins": FULL_DECLARATIONS["FundedMargins"],
@@ -264,6 +280,20 @@ HERE = Path(__file__).resolve().parent
 
 def sha256(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def check_finite_replay(name, content):
+    reference = json.loads((HERE / "october_joint32_replay.json").read_text())["modules"][name]
+    kernel = reference["kernel"]
+    verdict = "KERNEL_REPLACEMENTS_PASS " + " ".join(
+        f"{k}={kernel[k]}" for k in ("declarations", "external", "replaced", "aliases"))
+    if [line for line in content.splitlines() if line.startswith("KERNEL_REPLACEMENTS_PASS")] != [verdict]:
+        raise ValueError(f"Unexpected fresh-kernel verdict for {name}")
+    if name == "OctoberJoint32Replay":
+        names = [line.split()[1:] for line in content.splitlines() if line.startswith("KERNEL_REPLACED ")]
+        if names != [[o, "BY", a] for o, a in reference["matched_originals"]]:
+            raise ValueError("The thirty-two original names or replacement proofs differ")
+    return {"kernel_replay": kernel}
 
 
 def check_joint25_log(name, content):
@@ -338,11 +368,15 @@ def main():
                        help="Trace the stationary inputs from public existence and replace all 22 proofs in one kernel")
     suite.add_argument("--joint-25", action="store_true",
                       help="Reuse the 31-module joint prefix, check four supplier graphs, and replay 25 proof replacements")
+    suite.add_argument("--finite-haar", action="store_true",
+                       help="Recover the axial Haar, partition and chronological transfer estimates")
+    suite.add_argument("--joint-32", action="store_true",
+                       help="Replay all thirty-two public, stationary, Haar and chronological proof replacements")
     suite.add_argument("--activity-readings", action="store_true",
                        help="Check the normalized regular and forced activity readings")
     suite.add_argument("--replacement-controls", action="store_true",
                        help="Run the replacement replay on a two-root example and two negative controls")
-    parser.add_argument("--through", choices=tuple(DECLARATIONS | PUBLIC_WILSON_DECLARATIONS | FULL_DECLARATIONS | TRANSPORT_DECLARATIONS | JOINT_STATIONARY_DECLARATIONS | JOINT25_DECLARATIONS | STATIONARY_DECLARATIONS | READING_DECLARATIONS | CONTROL_DECLARATIONS),
+    parser.add_argument("--through", choices=tuple(DECLARATIONS | PUBLIC_WILSON_DECLARATIONS | FULL_DECLARATIONS | TRANSPORT_DECLARATIONS | JOINT_STATIONARY_DECLARATIONS | JOINT32_DECLARATIONS | FINITE_HAAR_DECLARATIONS | STATIONARY_DECLARATIONS | READING_DECLARATIONS | CONTROL_DECLARATIONS),
                         help="Save a verified prefix through this module for a later --resume")
     parser.add_argument("--resume", action="store_true",
                         help="Continue an interrupted replay after verifying its completed prefix")
@@ -373,7 +407,8 @@ def replay(args, source, review, out):
     if "version 4.32.0," not in version or "8c9756b28d64dab099da31a4c09229a9e6a2ef35" not in version:
         raise RuntimeError(f"Unexpected October toolchain: {version}")
     base = lake("printenv", "LEAN_PATH")
-    uses_review = not (args.field_transport or args.replacement_controls or args.stationary or args.activity_readings)
+    uses_review = not (args.field_transport or args.replacement_controls or args.stationary or
+                       args.activity_readings or args.finite_haar)
     search_paths = [str(out), str(review), base] if uses_review else [str(out), base]
     env["LEAN_PATH"] = os.pathsep.join(search_paths)
     record = {"lean": version, "status": "running", "review_modules": {}, "exercises": {}}
@@ -388,6 +423,10 @@ def replay(args, source, review, out):
         record["suite"] = "joint-stationary"
     if args.joint_25:
         record["suite"] = "joint-25"
+    if args.finite_haar:
+        record["suite"] = "finite-haar"
+    if args.joint_32:
+        record["suite"] = "joint-32"
     if args.activity_readings:
         record["suite"] = "activity-readings"
     if args.replacement_controls:
@@ -421,6 +460,10 @@ def replay(args, source, review, out):
         modules = JOINT_STATIONARY_DECLARATIONS
     if args.joint_25:
         modules = JOINT25_DECLARATIONS
+    if args.finite_haar:
+        modules = FINITE_HAAR_DECLARATIONS
+    if args.joint_32:
+        modules = JOINT32_DECLARATIONS
     if args.activity_readings:
         modules = READING_DECLARATIONS
     if args.replacement_controls:
@@ -448,6 +491,8 @@ def replay(args, source, review, out):
                     and cached.get("log_sha256") == sha256(log)):
                 if name in ("OctoberRunAcceptanceInventory", "OctoberJoint25Replay"):
                     cached.update(check_joint25_log(name, log.read_text()))
+                if name in FINITE_REPLAYS:
+                    cached.update(check_finite_replay(name, log.read_text()))
                 record["exercises"][name] = cached
                 print(f"{name} already verified", flush=True)
                 continue
@@ -456,7 +501,7 @@ def replay(args, source, review, out):
             checkpoint()
             options = ["-j1"]
             if name in ("OctoberReplacementReplay", "OctoberStationaryReplay", "OctoberJointStationaryReplay", "OctoberJoint25Replay",
-                        "OctoberAbsoluteIntegralReplay", "OctoberGhostVertexReplay"):
+                        "OctoberAbsoluteIntegralReplay", "OctoberGhostVertexReplay") or name in FINITE_REPLAYS:
                 options.extend(["-DmaxHeartbeats=0", "-DmaxRecDepth=4096"])
             with log.open("w") as stream:
                 result = subprocess.run(
@@ -484,6 +529,8 @@ def replay(args, source, review, out):
                 raise RuntimeError(f"Unapproved axiom in {log}")
             if name in ("OctoberRunAcceptanceInventory", "OctoberJoint25Replay"):
                 row.update(check_joint25_log(name, content))
+            if name in FINITE_REPLAYS:
+                row.update(check_finite_replay(name, content))
             if name == "ReplayControl":
                 expected = ("replaced=2 aliases=0", "Control rejected the unreplaced project axiom",
                             "Control rejected a theorem of the wrong type")

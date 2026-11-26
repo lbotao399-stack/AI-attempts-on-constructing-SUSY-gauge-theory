@@ -1,0 +1,162 @@
+{
+  "submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "reader_sha256": "c14a4fc5846356978c18efd964072d373d88ce3ee3675490a7275b3455ba69e2",
+  "usage_table_sha256": "1f16d6cbf7cd650c7edccd08f95967ce92cd7e36ec68cfdd081621aec126c5e9",
+  "path": [
+    "YangMills.jointExistence",
+    "YangMills.constructed",
+    "YM.Nonperturbative.existence",
+    "YM.Nonperturbative.continuum_with_position_tests",
+    "YM.Independent.constructionRun",
+    "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.selectRunWithTreasuryPeriod_preselected_quote_orders_postnumeric",
+    "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.selectRunWithTreasuryPeriod_preselected_quote_orders_postnumeric_of_prediction",
+    "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.allFactorWithTreasuryPeriod_preselected_quote_orders_postnumeric_of_prediction",
+    "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.plentifulWithPrediction",
+    "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.richFaresWithPrediction",
+    "YM.MergeProof.Accent.rated",
+    "YM.Extraction.crops",
+    "YM.Extraction.Difference.completed",
+    "_private.YM.Extraction.Equicontinuity.0.YM.Extraction.Difference.comparable",
+    "YM.Extraction.Difference.stepTotal",
+    "YM.Extraction.Difference.primitive",
+    "YM.Slice.Time.organized",
+    "YM.Slice.Time.powering",
+    "YM.TimeKernel.passage",
+    "YM.Holder.finite_lip"
+  ],
+  "edges": [
+    {
+      "parent": "YangMills.jointExistence",
+      "child": "YangMills.constructed",
+      "module": "Solution",
+      "module_object_sha256": "45def755cbbea29bc7e1d99e321ac3913f9e698018e76d24b621270d6fe2b71a",
+      "parent_source_line": 4
+    },
+    {
+      "parent": "YangMills.constructed",
+      "child": "YM.Nonperturbative.existence",
+      "module": "Construction",
+      "module_object_sha256": "e95a59b754206ba49aaeda8d58593f8264d304898aafb37d82bec3137c6034b1",
+      "parent_source_line": 15
+    },
+    {
+      "parent": "YM.Nonperturbative.existence",
+      "child": "YM.Nonperturbative.continuum_with_position_tests",
+      "module": "YM.Nonperturbative.Headlines",
+      "module_object_sha256": "ea3a5f36b89a8551bfd0c76d49608cd8a49b1e3724818b65c9268121b805869f",
+      "parent_source_line": 19
+    },
+    {
+      "parent": "YM.Nonperturbative.continuum_with_position_tests",
+      "child": "YM.Independent.constructionRun",
+      "module": "YM.Nonperturbative.Continuum",
+      "module_object_sha256": "30f82e85d8cdcfb3a15ac8ae4d0c7f12766a6f18c7e93cfb6a47c4b7af820f1f",
+      "parent_source_line": 28
+    },
+    {
+      "parent": "YM.Independent.constructionRun",
+      "child": "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.selectRunWithTreasuryPeriod_preselected_quote_orders_postnumeric",
+      "module": "YM.Independent.ConstructionRun",
+      "module_object_sha256": "9a18201711e9f1f45f6d9636cb0906bd87a84e60a6783c530515869ec03c6b24",
+      "parent_source_line": 14
+    },
+    {
+      "parent": "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.selectRunWithTreasuryPeriod_preselected_quote_orders_postnumeric",
+      "child": "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.selectRunWithTreasuryPeriod_preselected_quote_orders_postnumeric_of_prediction",
+      "module": "YM.Integration.NativePreselectedPostnumericPeriodRun",
+      "module_object_sha256": "61e1342ef003719440d4a104ce514ac365594b7f3dd337f30ffc4987a644f7fa",
+      "parent_source_line": 99
+    },
+    {
+      "parent": "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.selectRunWithTreasuryPeriod_preselected_quote_orders_postnumeric_of_prediction",
+      "child": "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.allFactorWithTreasuryPeriod_preselected_quote_orders_postnumeric_of_prediction",
+      "module": "YM.Integration.NativePreselectedPostnumericPeriodRun",
+      "module_object_sha256": "61e1342ef003719440d4a104ce514ac365594b7f3dd337f30ffc4987a644f7fa",
+      "parent_source_line": 49
+    },
+    {
+      "parent": "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.allFactorWithTreasuryPeriod_preselected_quote_orders_postnumeric_of_prediction",
+      "child": "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.plentifulWithPrediction",
+      "module": "YM.Integration.NativePreselectedPostnumericPeriodClock",
+      "module_object_sha256": "c86179d2aefb2e88999214c395a6dd816dd34bd0764b31d136dab12cc3563cf4",
+      "parent_source_line": 44
+    },
+    {
+      "parent": "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.plentifulWithPrediction",
+      "child": "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.richFaresWithPrediction",
+      "module": "YM.Integration.RG05Preconstruction.Bardo",
+      "module_object_sha256": "c9f96ec17cf0fb78c8883fb1f35b7fd42a636dc41c8f2b6a93c5c84596dea924",
+      "parent_source_line": 26
+    },
+    {
+      "parent": "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.richFaresWithPrediction",
+      "child": "YM.MergeProof.Accent.rated",
+      "module": "YM.Integration.RG05Preconstruction.Fares",
+      "module_object_sha256": "f7fd9ac0cbbeee2812c8501f8b6fa5ecb799fd836d2e2960c5f3cdc8d41aca13",
+      "parent_source_line": 26
+    },
+    {
+      "parent": "YM.MergeProof.Accent.rated",
+      "child": "YM.Extraction.crops",
+      "module": "YM.MergeProof.Powder",
+      "module_object_sha256": "1f8bfcef4cfedef76130d6ce719a9845d85a0f29698728ddacfa675207e9b518",
+      "parent_source_line": 48
+    },
+    {
+      "parent": "YM.Extraction.crops",
+      "child": "YM.Extraction.Difference.completed",
+      "module": "YM.Extraction.Held",
+      "module_object_sha256": "126539353b90dde851e66811eb4510f0f2d1e8df4b0c145ee2266252470a0516",
+      "parent_source_line": 136
+    },
+    {
+      "parent": "YM.Extraction.Difference.completed",
+      "child": "_private.YM.Extraction.Equicontinuity.0.YM.Extraction.Difference.comparable",
+      "module": "YM.Extraction.Equicontinuity",
+      "module_object_sha256": "1d3cf487e8090396e2a96a9f036ae08b2a9b98a5b81a1da7d2d0b8350ab434fe",
+      "parent_source_line": 181
+    },
+    {
+      "parent": "_private.YM.Extraction.Equicontinuity.0.YM.Extraction.Difference.comparable",
+      "child": "YM.Extraction.Difference.stepTotal",
+      "module": "YM.Extraction.Equicontinuity",
+      "module_object_sha256": "1d3cf487e8090396e2a96a9f036ae08b2a9b98a5b81a1da7d2d0b8350ab434fe",
+      "parent_source_line": 115
+    },
+    {
+      "parent": "YM.Extraction.Difference.stepTotal",
+      "child": "YM.Extraction.Difference.primitive",
+      "module": "YM.Extraction.Equicontinuity",
+      "module_object_sha256": "1d3cf487e8090396e2a96a9f036ae08b2a9b98a5b81a1da7d2d0b8350ab434fe",
+      "parent_source_line": 66
+    },
+    {
+      "parent": "YM.Extraction.Difference.primitive",
+      "child": "YM.Slice.Time.organized",
+      "module": "YM.Extraction.Difference",
+      "module_object_sha256": "7ef77a9b81b9c2479d78a05cdaab5ac981606483c1f2f223eaf8c579caa9953d",
+      "parent_source_line": 90
+    },
+    {
+      "parent": "YM.Slice.Time.organized",
+      "child": "YM.Slice.Time.powering",
+      "module": "YM.Slice.Ordered",
+      "module_object_sha256": "03a0a0a41e5360382354b0f3fb0842e0c7e38ea9e4a7d0e24f13b4e4c14c5ce3",
+      "parent_source_line": 68
+    },
+    {
+      "parent": "YM.Slice.Time.powering",
+      "child": "YM.TimeKernel.passage",
+      "module": "YM.Slice.Calendar",
+      "module_object_sha256": "196c0ab0aceb0ef9f29ba2149d6197d7a989af4bdba3335ce493e82f96da1518",
+      "parent_source_line": 72
+    },
+    {
+      "parent": "YM.TimeKernel.passage",
+      "child": "YM.Holder.finite_lip",
+      "module": "YM.TimeKernel.Unit",
+      "module_object_sha256": "45ee4d6cc34083c005385a1ae5d1e528445b1e9ebb8469333a547d19e4e040d5",
+      "parent_source_line": 76
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "lean": "4.32.0",
+  "submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "target": "YM.Holder.finite_lip",
+  "replacement": "OctoberRecovery.Chronological.finite_lip",
+  "stronger_theorem": "OctoberRecovery.Chronological.two_gap_trace",
+  "modules": {
+    "OctoberChronologicalTrace": {
+      "source_sha256": "996e9814d1c344648dde4e412ae5a41092e0d6a8581ec6117d4405d0afe839ff",
+      "object_sha256": "5018302abc95477299e5af0c136612c029debd00d782956779b5740aba989e8c",
+      "log_sha256": "364dbe2d9617a0f12b0fb49899c9bc439dea0c1235eb7a7c91ab9684cacaddca"
+    },
+    "OctoberChronologicalReplay": {
+      "source_sha256": "a24e4dccfd4c4aab035e1ad8f4acad84007e6a50185e6d98c9408028dd2e3a91",
+      "object_sha256": "f31a8243a003ac9845138c9fbb105db187a435375fe4d82628499f72383b4379",
+      "log_sha256": "caba2ebdd8aebac1012e9b23b42755f5d0f732eb9e4033d16693e6ae1f06eafe"
+    }
+  },
+  "theorem_axioms": {
+    "OctoberRecovery.Chronological.two_gap_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OctoberRecovery.Chronological.finite_lip": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "kernel": {
+    "declarations": 83,
+    "external": 1038,
+    "replaced": 1,
+    "aliases": 0
+  },
+  "original_chain": {
+    "direct_object_edges": 19,
+    "receipt_sha256": "7501b2b0fade39cf6b94bb58022112429f2abc30de9489da244e822815ff403e"
+  },
+  "worker": {
+    "elapsed_seconds": 50.71,
+    "peak_rss_kib": 4490336,
+    "lease_released": true
+  }
+}
