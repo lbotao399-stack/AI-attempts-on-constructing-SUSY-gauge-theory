@@ -1,0 +1,28 @@
+{
+  "phases": 18,
+  "signs": [
+    1,
+    1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    1,
+    1,
+    1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    1,
+    1,
+    -1
+  ],
+  "maximum_log_pf_difference": 4.001776687800884e-11,
+  "maximum_channel_difference": 3.722675501194317e-10,
+  "maximum_direct_residual": 1.610017616314628e-11,
+  "baseline_residual": 1.751301188540264e-12,
+  "elapsed_seconds": 8.758377666992601
+}

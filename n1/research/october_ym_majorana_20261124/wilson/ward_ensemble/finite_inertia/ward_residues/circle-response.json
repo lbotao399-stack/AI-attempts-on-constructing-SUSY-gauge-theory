@@ -1,0 +1,38 @@
+{
+  "job": "5804776",
+  "link": 4257,
+  "beta": 8,
+  "mass": "-3/4",
+  "roots": [
+    0.41727411849052215,
+    2.400240136156042,
+    3.5588667720803153,
+    5.541832789745835
+  ],
+  "scaled_pf_and_log_weight_residual": [
+    9.322265182021283e-12,
+    1.9610979506978765e-12
+  ],
+  "angular_normalization": 9359875.039125036,
+  "force_tail_coefficient": 0.00013877459796009028,
+  "hellinger_coefficient": 6.938729898004514e-05,
+  "deterministic_flip_coefficient": 6.938729898004514e-05,
+  "accepted_flip_coefficient": 3.469364949002257e-05,
+  "finite_rotations": [
+    {
+      "rotation": 0.015625,
+      "flip_over_rotation_squared": 6.814370427215362e-05,
+      "accepted_flip_over_rotation_squared": 3.457352634662442e-05
+    },
+    {
+      "rotation": 0.00390625,
+      "flip_over_rotation_squared": 6.901998170447663e-05,
+      "accepted_flip_over_rotation_squared": 3.4686121070540156e-05
+    },
+    {
+      "rotation": 0.0009765625,
+      "flip_over_rotation_squared": 6.929192200402102e-05,
+      "accepted_flip_over_rotation_squared": 3.4693178267238165e-05
+    }
+  ]
+}

@@ -56,3 +56,16 @@ $$
 \le\frac{2}{2-p}\left[\frac{C(1+6\beta)}4\right]^{p/2}\varepsilon^{1-p/2}.
 $$
 Thus these force moments are bounded independently of the cutoff for every fixed $p<2$ throughout each strict interval above. Jensen transfers the uniform $L^p$ estimate, $1\le p<2$, to the pushed signed force mark at every finite October depth. The interval lies on the light-mass side of the necessary bound for a trajectory with all four supercharges. Its endpoint and the interacting physical Ward zero remain open.
+
+**Finite rotations.** On a subgroup coset use the preceding fundamental angle $\theta$ and let $Z$ be the integral of $e^{T\cos\theta}|P(\theta)|$ in ordinary angular length. Sum $e^{T\cos\theta}|P'(\theta)|/Z$ over its simple real zeros, then average over the exterior and coset marginal of the absolute measure. Denote this original-measure average by $\overline A$. For the translated incoming law $\mu_\epsilon$ and the original incoming law $\mu$, define $H^2$ as the squared $L^2$ difference of their square-root densities. For the original physical generator $X_e$,
+$$
+\begin{aligned}
+\lim_{y\to\infty}y^2\Pr_\mu(|X_e\log|P||>y)&=\overline A/4,\\
+\lim_{\epsilon\to0}\frac{H^2(\mu,\mu_\epsilon)}{\epsilon^2\log(1/|\epsilon|)}&=\overline A/8,\\
+\lim_{\epsilon\to0}\frac{\Pr_\mu(\text{sign changes under a proposed rotation})}{\epsilon^2}&=\overline A/8,\\
+\lim_{\epsilon\to0}\frac{\Pr_\mu(\text{sign changes in an accepted rotation})}{\epsilon^2}&=\overline A/16 .
+\end{aligned}
+$$
+Here the Metropolis proposal chooses either rotation sign symmetrically and tests the actual absolute target. A simple fiber zero contributes a density proportional to $|\theta-\theta_0|$. Its square root yields the logarithm. Higher multiplicities give zero in these normalized limits. The uniform fiber estimates above and the rotation estimates in the [proof](finite_rotation_force_review.md) justify dominated convergence. A common October push contracts $H^2$.
+
+The cluster circle on physical link 4257 at $m=-3/4$ gives an individual-fiber accepted-flip coefficient between $0.00003469$ and $0.00003470$ on replay of its binary64 interpolant. At physical rotation $1/1024$ the integrated acceptance divided by the squared rotation lies in the same interval. The ensemble coefficient requires integration over the other links. [Record](circle-response.json) · [Phase and Wilson-weight replay](analyze_circle_response.py)

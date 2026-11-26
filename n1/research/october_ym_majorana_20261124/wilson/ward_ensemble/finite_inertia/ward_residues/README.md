@@ -49,3 +49,30 @@ The four replays recompute the quantities and compare them with the archived rec
 [Independent mixed-mass receipt](ward_mixed_independent.jsonl) · [Endpoint and sampler scope review](endpoint_bounded_ward_scope_review.md)
 
 All these elementary marks have finite absolute moments of order $p<5/4$ for $p>0$. The exterior-independent patch theorem and its one-link Haar-refresh minorization control the positive three-mass envelope. The local fermion force has an optimal weak second-moment tail and uniformly bounded subquadratic moments along the proved logarithmic-running interval. [Patch proof](patch_moments.md) · [Force proof and applicable mass interval](local_fermion_force.md)
+
+### Full temporal-link sign at the two certified masses
+
+Let $D$ be the thermal Wilson operator at the archived mass and field. At site zero and its forward temporal neighbor 216, let $O$ inject the output spin spaces $(-,+)$ and $J$ the input spaces $(+,-)$, in the original temporal gamma-matrix basis. The change at any single temporal link quaternion has the form $O T J^*$ with $\|T\|\le2$ and $\operatorname{rank}T\le8$. The dyadic witness $Y$ has twelve columns, one per output source.
+
+| Mass | Upper bound on $\|DY-O\|_F$ | Upper bound on $\|J^*D^{-1}O\|$ |
+|---:|---:|---:|
+| $-3/4$ | $3543/2^{42}$ | $1/8$ |
+| $-7/8$ | $55/2^{36}$ | $5/32$ |
+
+Each integer check floors the onsite and eight rational hopping contributions in units of $2^{-42}$. Adding nine units to the lower residual encloses each exact real or imaginary component from above. The checker sums squared integer envelopes and uses the archived shifted Schur gap to bound the error in $Y$. Run `python3 -B certify_full_link.py` in this directory. [Exact residual checker](certify_full_link.py) · [Two receipts](full-link-results.json) · [First witness](link-columns-810019.i64.gz) · [Second witness](link-columns-810011.i64.gz)
+
+At both masses, all other links may move by quaternion chord $2^{-20}$ and the mass by $2^{-16}$. For every marked quaternion the full Wilson singular gap then exceeds $2^{-18}$ and the conditional probability of negative sign under the absolute law is exactly one. At a flat exterior on any even thermal torus with each periodic spatial extent at least three, replacing one temporal quaternion gives a bare Pfaffian at least $2^{-16}$ times its positive free value at every real mass. On the $6^4$ torus the ratio exceeds $(2/5)^4$, and the sign stays positive when all other links have chord at most $1/256$ from identity. Conditioning further on the outgoing field of a finite compatible October gauge history preserves the deterministic sign on each such fiber, since its kernel is strictly positive there. [Proof and independent integer-grid review](full_link_scope_review.md) · [Six-site rational Fourier check](check_flat_temporal_link.py) · [Interval receipt](flat-temporal-link.json)
+
+### Signed integrals on the marked subgroup circle
+
+At site 1064 in direction one, keep the exact archived rational prefix field and the axis of the first varying link. Here both orientations occur on the same circle. Write $E$ for the injection of its two complete endpoint sites, $D$ for the baseline Wilson operator, $C$ for charge conjugation, and $\Delta$ for the 24-dimensional hopping change. The point-source inverse updates by
+$$
+D^{-1}-D^{-1}E(I+\Delta E^*D^{-1}E)^{-1}\Delta E^*D^{-1}.
+$$
+In the quotient of skew Pfaffians the rank update has the $48$-dimensional matrix
+$$
+\begin{pmatrix}E^*(CD)^{-1}E&I_{24}\\-I_{24}&C\Delta\end{pmatrix}.
+$$
+Its Pfaffian equals one at zero update. Skew block elimination, first for invertible skew diagonal blocks and then by polynomial continuation, gives its Pfaffian as the signed ratio. The direct four-origin Wilson residual was below $2\cdot10^{-11}$ and all 18 phases matched the original cluster orientations. [Rank update](one_link_ward.py) · [Independent full-matrix phase records](circle.rows) · [Replay](check_circle_update.py) · [Numerical residuals](fast-circle.json)
+
+The Wilson weight is proportional to $\exp(T\cos(\theta-\phi))$ for the measured staple strength $T$ and angle $\phi$. At each of the three masses the signed Pfaffian has even frequencies through four. Each marked Pfaffian has frequencies through six. Sixteen equispaced phases fix the Fourier coefficients and two additional phases check them. The harmonic $e^{ij\theta}$ integrates against the normalized staple to $e^{ij\phi}I_{|j|}(T)/I_0(T)$, where $I_j$ is the modified Bessel function. For the absolute denominator the numerical integration splits at the four reconstructed sign changes at each mass. The archived binary64 negative conditional probabilities on this single circle lie in $(0.99999975,0.99999976)$, $(0.99999832,0.99999833)$ and $(0.99999085,0.99999086)$ in increasing mass order. [Three-mass integration](integrate_circle_masses.py) · [All 54 physical marks](fiber-masses.json) · [Finite rotations and sign changes](finite_rotation_force_review.md)
