@@ -81,6 +81,10 @@ A bad cell that shares a face with a good cell can also be eliminated. The full 
 
 On the event that all fine enclosing patches satisfy the curvature test, the negative joint sign requires nine disjoint intermediate bond errors. A one-link polynomial Haar bound controls their joint probability. It gives a normalized signed Hermitian mean above $I/72$ in the stated volume and noise-stiffness regime, including the fixed-final-field version. [Conditional signed theorem](noise_clusters.md) · [Independent AI scope review](noise_cluster_review.md)
 
+At $\beta=4\log N/K$, $z_1=b\beta$ and every vanishing bare mass, the unconditional negative joint-sign probability is bounded by $C_dN^{-d}$ for every fixed $d>0$ with the final link field integrated. The signed mean exceeds $I/72$. The original two-block complementary source tensors have uniform comass bounds at every degree, and the absolute first inverse moment is bounded uniformly in the cutoff. [Logarithmic-coupling proof and independent reviews](logarithmic_joint_sign.md) · [Source and inverse bounds](logarithmic_joint_sources.md)
+
+At sufficiently large fixed inverse coupling, the expected fraction of low singular values has a stretched-exponential bound in the inverse threshold. At zero mass any limiting expected density has finite inverse moments of every fixed order. The finite-torus bound includes the side-length cutoff. [Density estimate](logarithmic_joint_tail.md) · [Independent AI scope review](joint_spectral_tail_review.md)
+
 ### Replay
 
 The local pilots used Python with NumPy 2.2.6 and SciPy 1.16.1. The exact cell certificate uses SymPy 1.14.0. The high-precision null-mode check uses mpmath 1.3.0. Each invocation below writes to a new output path or prints a check result.
