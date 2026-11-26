@@ -1,0 +1,4 @@
+PASS occupancy fractions for 2,3,4 low legs: [Fraction(256, 625), Fraction(288, 625), Fraction(81, 625)]
+PASS exact cofactor at epsilon=1/144: 163/75 normalized high product: 163/450
+PASS same 4-source degree, low-complete overlap gives 54/25 at zero; absent overlap gives zero
+Exact complex congruence: column source uses transpose and left singular projector.
