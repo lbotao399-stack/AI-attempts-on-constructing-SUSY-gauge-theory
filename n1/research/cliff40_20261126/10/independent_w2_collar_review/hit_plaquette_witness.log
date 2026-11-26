@@ -1,0 +1,5 @@
+witnesses per patch 31104
+patch incidences -> exact witness graph degrees [(36, [5374952]), (54, [5931791]), (81, [6545663])]
+max witness degree 6545663 sufficient p < 3.819322809622188e-08 at zero deterministic weight
+fine-site root candidate witness union upper 5878656
+adjacent witness multiplicities (rows/cols 36, 54, 81): [{36: 519920, 54: 2303640, 81: 2551392}, {36: 575910, 54: 2544857, 81: 2811024}, {36: 637848, 54: 2811024, 81: 3096791}]

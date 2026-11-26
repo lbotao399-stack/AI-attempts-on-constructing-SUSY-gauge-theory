@@ -43,3 +43,7 @@ The original normalized conditional law is left unchanged. The new bare one-bloc
 ### Ordered contact and geometry controls
 
 Two independent exact mixed-coefficient checks now retain the original denominator. The SU(2) ordering control produces `1/9` in the prescribed order, `1/2` without the contact, and `8/9` after reversing it. The stride-three full collar overlap graph has degree 2,224 and admits a 256-color separation. The resulting brute rooted-animal sufficient condition is much too lossy to substitute for an actual same-law joint estimate; it is not a necessary physical threshold. Neither result changes C15 acceptance.
+
+### Truncation and witness graph
+
+The original positive normalization and a separate signed amplitude normalization are different. With the original positive denominator, a fixed-event cut has an exact complement term. A signed quotient instead also needs a nonzero signed denominator and weighted error relative to it; an exact bounded three-atom example gives a log-derivative gap of 10,000 despite bad mass 1e-4. The separate geometric witness count can avoid the 256-color patch loss only if a stronger joint distinct-plaquette estimate (including neighbors) is supplied; that input is still unproved.

@@ -1,0 +1,3 @@
+p=1/10000, positive-law cut error=1/10000, signed D=1/100000000, cut D_G=10001/100000000
+signed ratio gap=500000005000/10001, log-derivative gap=10000
+bounded signs permit actual D=0; affine D has zero at z=-p, while E(R)=1
