@@ -64,14 +64,14 @@ def form(geo, walk, rot, m):
     return h, even
 
 
-def projections(field, prop, geo):
+def projections(field, prop, geo, origin=0):
     # Source gamma(F)^T C = -C gamma(F), on both the electric and magnetic planes.
     n = 1 + geo[0][:, 0].max()
     allchi = np.einsum("xpi,pab->xaib", field, BIVECTOR)
     mix = np.einsum("xpi,pab->xaib", field[:, :3], GAMMA[1:])
     sup = np.einsum("xaib,bc->xaic", allchi, GAMMA[0])
-    source = np.einsum("pi,pab->iab", field[0, :3], BIVECTOR[:3])
-    magnetic = np.einsum("pi,pab->iab", field[0, 3:], BIVECTOR[3:])
+    source = np.einsum("pi,pab->iab", field[origin, :3], BIVECTOR[:3])
+    magnetic = np.einsum("pi,pab->iab", field[origin, 3:], BIVECTOR[3:])
     p = prop.reshape(len(field), 4, 3, 4, 3)
     date = geo[0][:, 0]
     t = n // 3
@@ -89,26 +89,38 @@ def projections(field, prop, geo):
     return channels.real
 
 
-def measure(u, geo, m):
+def measure(u, geo, m, origins=(0,)):
+    if not len(origins) or len(set(origins)) != len(origins):
+        raise ValueError("Expected distinct source origins")
     walk, rot = shifts(u, geo)
     h, even = form(geo, walk, rot, m)
-    rhs = np.zeros((len(h), 12), order="F", dtype=complex)
-    rhs[:12] = np.kron(G5, np.eye(3))
+    rhs = np.zeros((len(h), 12 * len(origins)), order="F", dtype=complex)
+    for i, origin in enumerate(origins):
+        site = np.flatnonzero(even == origin)
+        if len(site) != 1 or geo[0][origin, 0] != 0:
+            raise ValueError("Source must be even and at time zero")
+        start = 12 * site[0]
+        rhs[start:start+12, 12*i:12*(i+1)] = np.kron(G5, np.eye(3))
     inverse, negative, logdet, pivot = factor_solve(h, rhs)
     offset = negative - 6 * len(even)
     if offset % 2:
         raise ArithmeticError("Unpaired negative inertia")
-    prop = np.zeros((len(u), 4, 3, 12), complex)
-    prop[even] = inverse.reshape(-1, 4, 3, 12)
     odd = geo[0].sum(axis=1) % 2 == 1
-    prop[odd] = -hop(prop, walk, rot)[odd]
-    prop[even] *= 4 + m
-    error = (4 + m) * prop + hop(prop, walk, rot)
-    error[0] -= np.eye(12).reshape(4, 3, 12)
-    residual = float(np.linalg.norm(error.reshape(-1, 12), axis=0).max())
-    if not np.isfinite(residual) or residual > 1e-8:
-        raise ArithmeticError("Point-source residual " + str(residual))
     field, energy = curvature(u, geo)
+    residual = 0.0
+    channels = np.zeros((3, 3, 2))
+    for i, origin in enumerate(origins):
+        prop = np.zeros((len(u), 4, 3, 12), complex)
+        prop[even] = inverse[:, 12*i:12*(i+1)].reshape(-1, 4, 3, 12)
+        prop[odd] = -hop(prop, walk, rot)[odd]
+        prop[even] *= 4 + m
+        error = (4 + m) * prop + hop(prop, walk, rot)
+        error[origin] -= np.eye(12).reshape(4, 3, 12)
+        current = float(np.linalg.norm(error.reshape(-1, 12), axis=0).max())
+        if not np.isfinite(current) or current > 1e-8:
+            raise ArithmeticError("Point-source residual " + str(current))
+        residual = max(residual, current)
+        channels += projections(field, prop, geo, origin)
     return {
         "m": m,
         "sign": 1 if (offset // 2) % 2 == 0 else -1,
@@ -117,5 +129,5 @@ def measure(u, geo, m):
         "minimum_abs_pivot": pivot,
         "source_residual": residual,
         "plaquette_price": energy / (6 * len(u)),
-        "channels": projections(field, prop, geo).tolist(),
+        "channels": (channels / len(origins)).tolist(),
     }

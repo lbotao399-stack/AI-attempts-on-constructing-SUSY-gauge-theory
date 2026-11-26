@@ -50,6 +50,18 @@ On the $72^4$ fine lattice, 20 independent draws per stiffness gave counts of lo
 |---|---:|---:|---:|---:|---:|---:|
 | Subthreshold Ritz values out of 20 | 20 | 20 | 18 | 0 | 0 | 0 |
 
+On the $144^4$ fine lattice, all 48 prespecified pilot seeds were recovered. Eight independent draws per column gave the following counts. The largest direct residual was below $2.50\,10^{-9}$. [Both original streams, all seeds and checksums](b08-a8-crossover144.json)
+
+| $z$ | 3.45 | 3.55 | 3.65 | 3.75 | 3.85 | 4.00 |
+|---|---:|---:|---:|---:|---:|---:|
+| Subthreshold Ritz values out of 8 | 8 | 8 | 8 | 0 | 0 | 0 |
+
+A second $144^4$ run produced 625 complete records before its allocations ended simultaneously. Counts include every complete record. The amount completed on each rank depends on runtime. [Original CRC-checked records](b08-a8-crossover144-first.rows.gz)
+
+| $z$ | 3.60 | 3.62 | 3.64 | 3.66 | 3.68 | 3.70 | 3.72 | 3.74 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Subthreshold / recorded | 86/86 | 75/75 | 82/82 | 36/77 | 0/78 | 0/78 | 0/76 | 0/73 |
+
 At each fixed finite stiffness and $-1/2592\le m<0$, the local periodic witnesses give
 $$
 \lambda_{\min}(\operatorname{Re}L_2)\longrightarrow\frac{3m}{1+m},
@@ -64,6 +76,10 @@ The original signed two-projection Ward estimator has a separate four-chain fini
 Deleting the embedded final centers leaves 80 of every 81 intermediate sites. For every pair of compact gauge fields on the admitted tori, the Hermitian part of the second lift compressed to those sites exceeds $I/4608$ throughout the mass cap. The eliminated inverses are exponentially local and have positive oriented Pfaffian factors. The remaining twelve-component-per-final-site Schur matrix carries the complete joint sign and all possible zeros. [Proof](anchor_complement.md) · [6,561-site integer certificate](certify_anchor_complement.py) · [Independent AI scope review](anchor_complement_review.md)
 
 At a sampled pair of fields and an admissible October tag, all zeros and the oriented joint sign reduce further to twelve coordinates per bad nine-cell. The number of singular values at or below $1/4608$ is at most twelve per bad cell. At $1/72$ the count is at most 972 per bad cell, and the entire low singular subspace decays exponentially in distance from their union with volume-independent constants. The absolute joint law gives a vanishing expected local spectral weight at weak coupling. [Counts, sign and local traces](rare_centers.md) · [Spatial estimate](rare_localization.md)
+
+A bad cell that shares a face with a good cell can also be eliminated. The full sign and all possible zeros reduce to twelve coordinates per bad cell whose eight face-neighbors are all bad. The complete singular subspaces below $1/4608$ decay exponentially away from these cells. [Local estimate and explicit constants](deep_bad_cells.md) · [Independent AI scope review](deep_bad_review.md)
+
+On the event that all fine enclosing patches satisfy the curvature test, the negative joint sign requires nine disjoint intermediate bond errors. A one-link polynomial Haar bound controls their joint probability. It gives a normalized signed Hermitian mean above $I/72$ in the stated volume and noise-stiffness regime, including the fixed-final-field version. [Conditional signed theorem](noise_clusters.md) · [Independent AI scope review](noise_cluster_review.md)
 
 ### Replay
 

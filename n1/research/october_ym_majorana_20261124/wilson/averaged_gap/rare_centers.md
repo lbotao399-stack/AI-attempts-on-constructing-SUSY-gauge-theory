@@ -1,6 +1,6 @@
 # Reduction to bad cells in the sampled October transition
 
-Use the two ratio-three blocks, boundary conditions and fixed patch of the [absolute joint estimate](absolute_joint_mean.md). On the admitted tori let $\mathcal B$ be the set of fine nine-cells containing an enclosing-patch plaquette of chord greater than $\epsilon/2$ or an internal intermediate bond of chord error greater than $\eta=\kappa/64$ relative to its own tagged prediction. The patch tolerances and $\kappa=173/2052000$ are those of the [Wilson-law estimate](wilson_mean_gap.md). Fix the fine and intermediate gauge fields, a positive-likelihood tag and $|m|\le1/2592$.
+Use the two ratio-three blocks, boundary conditions and fixed patch of the [absolute joint estimate](absolute_joint_mean.md). On the admitted tori let $\mathcal B$ be the set of fine nine-cells for which a plaquette anywhere in the enclosing patch has chord greater than $\epsilon/2$, or an intermediate bond internal to the cell has chord error greater than $\eta=\kappa/64$ relative to its own tagged prediction. The patch tolerances and $\kappa=173/2052000$ are those of the [Wilson-law estimate](wilson_mean_gap.md). Fix the fine and intermediate gauge fields, a positive-likelihood tag and $|m|\le1/2592$.
 
 For the second lift $L_2$, the numbers of singular values in $[0,h]$ and eigenvalues of its Hermitian part in $(-\infty,h]$ each satisfy
 

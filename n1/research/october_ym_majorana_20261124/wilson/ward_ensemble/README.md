@@ -26,3 +26,22 @@ A single production-format chain can be replayed with the same worker inputs.
 ~~~sh
 WARD_SEED=700000 WARD_WARM=256 WARD_STEPS=32 WARD_STRIDE=32 WARD_FRACTION=0.5 OPENBLAS_NUM_THREADS=4 python3 -B markov.py
 ~~~
+
+### The first 64 independent chains
+
+The 64 seeds returned 1,722 complete checkpoints with 53,056 residence-weighted base-mass states. Every recorded base sign was positive. Successive states belong to the same Markov chain. All seeds reached step 448, and the longest reached step 1,120. For common steps 225–448, the full clover probe gave the following at $m=-1/5184$. The parenthesized number is the delete-one-chain jackknife dispersion of the ratio, with the elementary channel means recomputed after each deletion.
+
+| $\beta$ | Start | Chains | Ward denominator $\delta$ | Ward mass (dispersion) |
+|---:|---|---:|---:|---:|
+| 4 | Cold | 16 | $-0.000181716$ | $4.745\ (1.277)$ |
+| 4 | Hot | 16 | $-0.000163734$ | $5.721\ (1.263)$ |
+| 8 | Cold | 16 | $-0.000042474$ | $4.210\ (3.570)$ |
+| 8 | Hot | 16 | $-0.000035691$ | $7.261\ (3.891)$ |
+
+At each coupling the pooled full-probe numerator was negative at all three sampled masses in both common windows, steps 1–224 and 225–448. The pooled magnetic-minus-electric Ward mass on the second window was $0.206$ at $\beta=4$ and $0.164$ at $\beta=8$, with corresponding chain dispersions $0.262$ and $0.243$. The measurements give no resolved splitting or bracket for the critical mass. The replay reports all three probes, both evaluation windows, both initializations, the endpoints and the leave-one-chain denominator extrema. [Raw checkpoints](ward-a8-first.rows.gz) · [Replay](analyze_first_chains.py)
+
+### Four translated sources and a wider bare-mass scan
+
+With `WARD_SOURCES=4`, a single Hermitian factorization solves the 48 original point-source columns at spatial positions $(0,0,0),(0,3,3),(3,0,3),(3,3,0)$ on time slice zero. Each even/odd reconstruction uses its own source clover. The four positions form a translation subgroup. Their equally weighted mean preserves each elementary signed channel, and they count as one observation of the gauge field.
+
+With `WARD_MASS_SCAN=yes`, successive groups of four seeds use $m=-1/5184$, $\beta m=-2$, $\beta m=-3$, and $\beta m=-4$. Every base mass has its own determinant-corrected dynamics. The two reweighted endpoint masses are $m\pm1/5184$. At $\beta=4$ the lowest center is $m=-1$, the boundary of the strict transfer-positivity condition $m>-1$ cited in the original construction. The wider mass measurements use the finite Grassmann observables. [Independent 48-column check](check_four_origin_ward.py) · [Independent AI scope review](four_origin_ward_review.md)

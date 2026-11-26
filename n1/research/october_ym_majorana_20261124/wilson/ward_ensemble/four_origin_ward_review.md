@@ -1,0 +1,32 @@
+# Four spatial sources and independent bare-mass ensembles
+
+**Sources.** On the $6^4$ thermal torus the four spatial displacements $000,033,303,330$ at time zero form a subgroup under addition modulo six. Each displacement has even parity. They preserve the temporal seam, the source clover support and the sink slices $2,1,3$ of the separated identity. A spatial translation of the links by a source displacement conjugates the original $D_W$ by the site permutation. Its inverse transforms by the same conjugation. The clover simply translates and the sum over all spatial sinks is invariant. Thus the four source measurements have the same expectation under the Wilson law multiplied by any of the base or endpoint Pfaffian weights.
+
+**Propagator.** Let $q=4+m>0$, let $E_y$ inject the twelve spin-color basis columns at the even source $y$, and let $K_{eo},K_{oe}$ denote the two Wilson hopping blocks. The implementation uses one factorization per field and mass and solves four disjoint groups of twelve columns:
+
+$$
+H=\gamma_5(q^2I-K_{eo}K_{oe}),\qquad
+H X_y=\gamma_5 E_y,\qquad
+(D_W^{-1}E_y)_e=qX_y,\qquad
+(D_W^{-1}E_y)_o=-K_{oe}X_y .
+$$
+
+Inserting the last two expressions in $D_W$ gives $E_y$ on the even sublattice and zero on the odd sublattice. The code checks the full residual for each of the twelve columns of each source and records the largest. The same factorization gives the original signed Pfaffian once per field and mass. The block columns are contracted against the clover at their own source. In the literal spin trace the final source matrix is transposed, and moving both charge matrices through the trace gives the single minus sign of the original two-gluino contraction. The program averages the four complete elementary projection arrays with factor $1/4$.
+
+**Variance.** For a square-integrable linear combination $X$ of elementary signed channels or signed endpoint weights, denote its four-translation average by $\overline X$. The average is an orthogonal projection under a translation-invariant positive measure, because the group consists of the identity and three involutions. Consequently
+
+$$
+\mathbb E\,\overline X=\mathbb E X,\qquad
+\operatorname{Var}(X)-\operatorname{Var}(\overline X)
+=\mathbb E|X-\overline X|^2\ge0 .
+$$
+
+The four-origin version gives one measurement per configuration. This projection also applies to the whole path under simultaneous translation of its fields since the even-parity displacements preserve each proposal block, and the acceptance factors are translation-invariant. The inequality then applies to the variance of a finite time average. A numerical gain for the nonlinear quotient or a factor of four in effective statistics does not follow. On a regular patch of a simple base-Pfaffian zero with a nonvanishing source minor, take the transverse coordinate $t$ to be the base Pfaffian. The absolute second-moment integral on a smaller patch is bounded below by $c\int_0^\epsilon dt/t=+\infty$ for some $c,\epsilon>0$. The signed first moments remain finite by the compact-integral minor formula.
+
+**Masses.** The bare centers besides the cap center $-1/5184$ are $(-1/2,-3/4,-1)$ at $\beta=4$ and $(-1/4,-3/8,-1/2)$ at $\beta=8$. Consecutive seed residues modulo 16 cover the four mass choices, both couplings and both starting conditions. The global Metropolis test at each center uses precisely that center's absolute Pfaffian. Its local reweighted masses are the center plus or minus $1/5184$ in bare-mass units. Each endpoint channel uses the endpoint inverse, the endpoint sign and the ratio of absolute endpoint to absolute base Pfaffian. A mass-zero sign check applies at the cap's upper endpoint. None of the wider-mass endpoints is zero. The centered signed sum and negative-state count include the chain's residence on rejected proposals. Endpoint records retain the base measurement of the very same field.
+
+Keep distinct couplings and distinct base laws separate in estimation. Form weighted means of elementary channels, then the two products in each Ward determinant, then their quotient. The common signed vacuum normalization cancels in the quotient. The endpoint and base channels share samples, and the channels within a source share propagator columns. Joint uncertainties require accounting for this covariance as well as chain autocorrelation, equilibration and sign cancellation. Finite estimates of the channel determinant should accompany the ratios; a denominator compatible with zero can permit an unbounded confidence set.
+
+The three scaled centers and their local intervals lie beyond the cap $|m|\le1/2592$ in [PR 75](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/41bcb5fb/n1/research/team_20261124/b08/README.md). At $\beta=4$, the center $m=-1$ and its lower endpoint are also beyond the strict hypothesis $\kappa=1/[2(4+m)]<1/6$ of the [thermal transfer normalization](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/41bcb5fb/n1/research/stage30_20261124/wilson/axial_mass/thermal_mass_endpoint.md). At all scan points $q>0$ still holds, and the original absolute sampling law and unnormalized signed minors are well-defined. These finite-volume measurements alone establish neither a cap root nor a critical trajectory.
+
+**Independent replay.** On a fixed Haar $4^4$ field at $m=-3/4$, construct the unreduced Wilson operator from fundamental $2\times2$ links and solve its 48 point-source equations. Contract its full spin-color blocks with the two literal traces $C,C\gamma_0$ and the transposed source at the matching site. On each of the four explicitly translated gauge fields also run the single-source solver. The maximum discrepancy over 72 translated channel comparisons was below $4.04\times10^{-13}$. All 18 elementary channel means agreed with the four-source Schur solve to within $1.19\times10^{-13}$. The largest direct column residual was below $3.78\times10^{-13}$ and the largest Schur column residual was below $1.10\times10^{-15}$. A separate driver check substituted signed test measurements for the factorization and replayed all 16 seed residues. It checked both starts and couplings at all centers, both local endpoint mass arguments, the four source coordinates, and acceptance of negative signs at negative endpoints. The test period exercises solver algebra and spatial covariance. Physical source separation uses $N=6$. [Independent check](check_four_origin_ward.py)
