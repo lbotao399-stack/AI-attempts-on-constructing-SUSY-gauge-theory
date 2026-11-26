@@ -63,6 +63,8 @@ The original signed two-projection Ward estimator has a separate four-chain fini
 
 Deleting the embedded final centers leaves 80 of every 81 intermediate sites. For every pair of compact gauge fields on the admitted tori, the Hermitian part of the second lift compressed to those sites exceeds $I/4608$ throughout the mass cap. The eliminated inverses are exponentially local and have positive oriented Pfaffian factors. The remaining twelve-component-per-final-site Schur matrix carries the complete joint sign and all possible zeros. [Proof](anchor_complement.md) · [6,561-site integer certificate](certify_anchor_complement.py) · [Independent AI scope review](anchor_complement_review.md)
 
+At a sampled pair of fields and an admissible October tag, all zeros and the oriented joint sign reduce further to twelve coordinates per bad nine-cell. The number of singular values at or below $1/4608$ is at most twelve per bad cell. At $1/72$ the count is at most 972 per bad cell, and the entire low singular subspace decays exponentially in distance from their union with volume-independent constants. The absolute joint law gives a vanishing expected local spectral weight at weak coupling. [Counts, sign and local traces](rare_centers.md) · [Spatial estimate](rare_localization.md)
+
 ### Replay
 
 The local pilots used Python with NumPy 2.2.6 and SciPy 1.16.1. The exact cell certificate uses SymPy 1.14.0. The high-precision null-mode check uses mpmath 1.3.0. Each invocation below writes to a new output path or prints a check result.
