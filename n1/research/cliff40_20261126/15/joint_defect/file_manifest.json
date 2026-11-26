@@ -1,0 +1,90 @@
+{
+  "input_main": "aac65b7e7e20d09d761487254c62fb962c06301c",
+  "scope": "Review and exact finite replay bytes; manifest excludes itself. No scientific acceptance inferred.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 7404,
+      "sha256": "a1a7c4b7e5d2dd3e3c613e19eda971cac482d9c8db7297201132e0e824f0c123",
+      "git_blob_sha": "f70ec5e36ae752c8c8e63618c0478fc9479f5849"
+    },
+    {
+      "path": "blocked_determinant.md",
+      "bytes": 18139,
+      "sha256": "9dc790142c09cf7eec2c85a8cf08dfaacde7e4d4f34865f5c4a5685f23e18beb",
+      "git_blob_sha": "3c7cc8b3be2412554cdae25f5e6d866660f58a09"
+    },
+    {
+      "path": "blocked_determinant_certificate.json",
+      "bytes": 1867,
+      "sha256": "24fbd6d716eee3cdcf68ca08a41718d6adc241248f86db156375f3c5e9e5abd2",
+      "git_blob_sha": "f4e6fd3e2ef8590f32ff7002b222a99acf5f5988"
+    },
+    {
+      "path": "marked_local_ward_certificate.json",
+      "bytes": 1749,
+      "sha256": "f01a05b964b07d21a05715b714cfa4c4d861f134321d9c1d0e7d27c6e800b206",
+      "git_blob_sha": "b19dcee2d598968e2bc42e6279d11ad3105f383e"
+    },
+    {
+      "path": "marked_local_ward_closure.md",
+      "bytes": 15422,
+      "sha256": "00578930666bec7394a1fc6ca1ea99d5279577380594993f3cefd9dd224a625b",
+      "git_blob_sha": "c862f27858151db14696a90bbcac6e6bcba6c1a0"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 12,
+      "sha256": "8c358809309f990b8cbb77987651b61adfe0d55c95ce73a3b7c1212d2bd3ca45",
+      "git_blob_sha": "2bd6c19006d93fccdf0cac56c2f4dd0cf4677e34"
+    },
+    {
+      "path": "reviews/determinant_review.md",
+      "bytes": 6566,
+      "sha256": "6fa5a897b7110a4c1765fe700084f2429254b3ea8e1b2a9ffe79a39df949c2a7",
+      "git_blob_sha": "5c3ee08e341ac308e24827f734eea8bddd6d5cd3"
+    },
+    {
+      "path": "reviews/integration_review.md",
+      "bytes": 3617,
+      "sha256": "74db410e4b3e35ee7f92e758a854d1dff6b9bbc023a1fb4bac16526a44a8843f",
+      "git_blob_sha": "fe43e9e468db2b8416ee713e418aa32f0ef9bd2a"
+    },
+    {
+      "path": "reviews/ward_review.md",
+      "bytes": 5282,
+      "sha256": "e158c5ec64cd7f4242d38008209639476b0fd355468d9185da1f897b4a4a58f4",
+      "git_blob_sha": "179c8f344677da588497c1e734ff176537f2147e"
+    },
+    {
+      "path": "source_registry.json",
+      "bytes": 1447,
+      "sha256": "33ad7ff1874db844c7446d7ed9e47bc8e7c553114fe644513d08e86b2115de2e",
+      "git_blob_sha": "54ed668a6e9ea1ec13d577cf820d77b1e00030c8"
+    },
+    {
+      "path": "verification.json",
+      "bytes": 4885,
+      "sha256": "c938f0a9c3d9efe9c1a60adc4bc3a5d6d958581b9296eb7f1faedb068102abba",
+      "git_blob_sha": "573bee2cf197f1e96a50dc7221d86af784a839c7"
+    },
+    {
+      "path": "verify_blocked_determinant.py",
+      "bytes": 9125,
+      "sha256": "46cf13a48b8aff8d9b5d3c0bdee1af546f16b1905fb2280ad952be51a82a9891",
+      "git_blob_sha": "756923aa35869eb52c465f0b84631774d6dd945d"
+    },
+    {
+      "path": "verify_marked_local_ward.py",
+      "bytes": 8830,
+      "sha256": "f44627c044b599e45a6833dceaa3301abe3e536edd3c16f9d985422278725434",
+      "git_blob_sha": "f84f3544490a4fd3d6b3b627b542e1f22dae821b"
+    },
+    {
+      "path": "work_packet.md",
+      "bytes": 4527,
+      "sha256": "1fa19e5191a838b776334265cf7eb21d6009c530ba7ccaee40d4deaf8cb703b1",
+      "git_blob_sha": "8a17a848786c74f468d8475d3de9efd7d6184f1d"
+    }
+  ]
+}

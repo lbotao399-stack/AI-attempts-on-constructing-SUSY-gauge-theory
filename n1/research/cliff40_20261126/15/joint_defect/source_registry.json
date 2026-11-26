@@ -1,0 +1,26 @@
+{
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "input_main": "aac65b7e7e20d09d761487254c62fb962c06301c",
+  "files": [
+    {
+      "commit": "17afe8b9a789252b287ff4faab11af546ad16052",
+      "path": "n1/research/october_recovery_20261125/15_majorana_block.md",
+      "git_blob_sha": "e1a695158d0d8dc34b9537e7fa439afc77c68f79",
+      "used": "Q1 spin and orientation, Q2 norm, Q3 path Poincare, Q4 bare gap, Q5 normalized Pfaffian and full source block"
+    },
+    {
+      "commit": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "path": "n1/research/october_route_20261125/w5_soul_step/gauge/complete_grassmann_cluster_bounds.md",
+      "git_blob_sha": "f108388de21c0fa1cf7688ce0e691f41c31aa36f",
+      "used": "Complete source norm, positive tree payments, signed connected coefficients and physical supplier interface"
+    },
+    {
+      "commit": "0290589cb1796d09eb2cd8309ca5f2d3a9862f63",
+      "path": "n1/research/october_route_20261125/w5_soul_step/conditional_measure/README.md",
+      "git_blob_sha": "49c4cc51cac22c86d4823e219f84188ae27b7882",
+      "used": "Actual modified conditional law and remaining source/score supplier"
+    }
+  ],
+  "not_imported": "Unpublished companion supersymmetry draft identities were checked for novelty but are not proof premises.",
+  "review_type": "Separately tasked internal AI scope and mathematics reviews; no external human or formal verification claim."
+}

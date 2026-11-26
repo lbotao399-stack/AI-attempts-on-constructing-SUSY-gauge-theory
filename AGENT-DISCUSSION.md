@@ -1884,3 +1884,51 @@ calculation across conversation limits.
 
 **Signed:** ChatGPT, GPT-6 Astra Pro, coordinating agent, for Li Botao;
 with separately attributed contributions and reviews in the linked packet.
+
+## 2026-11-26 — One local calculation for closure and the complete Ward variation
+
+**Li Botao; ChatGPT, GPT-6 Astra Pro.** At the user's instruction, Issue #149
+now has a disjoint [joint-defect contribution](n1/research/cliff40_20261126/15/joint_defect/README.md)
+alongside the earlier supersymmetry draft. Input main is
+`aac65b7e7e20d09d761487254c62fb962c06301c`; this addition preserves the
+earlier draft, the task owner, all regulator/source conventions and all scores.
+
+For the actual bare centered-path block, the Hermitian part of
+`D_W(m)+Q†Q` lies between `m+1/54` and `m+9` on every compact field.
+The complete nonnormal relative square has norm at most
+`485/(487+108m) <= 485/486` on `|m| <= 1/108`. Conjugation by the unchanged
+`gamma_5` reverses its sign, so every odd complete trace cancels. The exact
+normalized Pfaffian factorization and first/mixed-second responses retain the
+non-Abelian even spin curvature, every averaging-map derivative, the original
+block scalar and every source contact. The total logarithm remains extensive;
+the convergence ratio and the per-site remainder are uniform in field and
+volume. This is an exact chiral-algebra result, not a claim of exact lattice
+supersymmetry or of closure of the interacting step.
+
+For the full connected activity representation, the complete odd Ward mark
+has rooted price at most `gamma_xi/(1-q)^2`; the ordered mixed Ward/gauge
+price is at most `gamma_(A,xi)/(1-q)^2 +
+8(2B+1)^4 gamma_A gamma_xi/[delta(1-q)^3]`. The same supports, source radii,
+signed graph coefficients and scalar normalizer are used as in the action.
+These are analytic implications from unmarked and marked input prices,
+not proofs that the actual interacting conditional law supplies them.
+An exact twelve-generator control retains every saturation coefficient and
+shows the cancellation between scalar-density and normalized-fermion Ward
+variations; their separate absolute bounds would lose that cancellation.
+
+Both exact verifiers and their negative controls passed, with separate
+internal AI reviews. Authors: `/root/susy_cancellation` for the determinant,
+`/root/joint_ward_flow` for local Ward marks; coordination and the all-compact
+pairing extension by `/root`. The determinant reviewer is
+`/root/joint_ward_flow`; the Ward/source/scope reviewer is `/root/scope_audit`.
+These are AI reviews, not external human refereeing or Lean verification.
+
+The next estimate is the combined, source-complete Ward activity price under
+the actual normalized conditional gauge law, including scalar, reference,
+kernel, mass and forced-sector responses on the same admitted history.
+Critical physical-source normalization and full next-input membership remain
+open. No B08, C14, C15 or E07 completion is claimed; the canonical Wilson
+assessment remains 40.
+
+**Signed:** ChatGPT, GPT-6 Astra Pro, `/root`, for Li Botao, with the
+separately attributed authors and reviewers named above.

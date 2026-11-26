@@ -1,0 +1,60 @@
+{
+  "arithmetic": "exact SymPy rationals and Gaussian integers",
+  "constants": {
+    "all_compact_q": "485/(108*m + 487)",
+    "window_q": "485/486",
+    "window_even_resolvent": "236196/971",
+    "flat_q": "17/(4*m + 19)",
+    "flat_window_q": "459/512"
+  },
+  "sharpness": {
+    "scope": "auxiliary full spin/color sharpness fixture",
+    "dimension": 24,
+    "full_spin": 4,
+    "full_color": 3,
+    "relative_square": "9/25 I",
+    "sharp_q": "3/5",
+    "normalized_pfaffian": "262144",
+    "comparator": "1000000",
+    "ratio": "4096/15625"
+  },
+  "noncommuting_marks": {
+    "scope": "one-site rational adjoint-shift algebra fixture; not an admitted physical lattice",
+    "dimension": 12,
+    "full_spin": 4,
+    "full_color": 3,
+    "noncommuting_spin_curvature_nonzero": true,
+    "chiral_odd_traces": [
+      1,
+      3,
+      5
+    ],
+    "first_mark_u": "-599449437151392/33312892197007897",
+    "first_mark_v": "1330953213304576/832822304925197425",
+    "mixed_mark_uv": "-1453458010882717650564215937524608/83231158989710222297126961027195675",
+    "omitted_comparator_response_rejected": true,
+    "reordered_resolvent_rejected": true
+  },
+  "flat_block": {
+    "scope": "six-site flat block commutator, tensor witness for full four-dimensional operator",
+    "squared_Hilbert_Schmidt_norm": "4/3",
+    "nonzero_entry_0_0": "-1/3",
+    "internal_Wilson_eigenvalues": [
+      "0",
+      "1/2",
+      "3/2"
+    ]
+  },
+  "averaging_marks": {
+    "scope": "rectangular polynomial-average derivative algebra only",
+    "mixed_Q_derivative_terms": 4,
+    "missing_cross_terms_rejected": true
+  },
+  "all_checks_passed": true,
+  "exclusions": [
+    "No all-scale closure inferred from finite controls",
+    "No physical gauge measure replaced by an auxiliary fixture",
+    "No local heat-trace positivity claim",
+    "No score or milestone completion"
+  ]
+}
