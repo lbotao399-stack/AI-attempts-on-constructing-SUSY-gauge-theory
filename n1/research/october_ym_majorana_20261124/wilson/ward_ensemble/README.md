@@ -62,3 +62,5 @@ The pooled denominator was negative in every leave-one-chain deletion in this wi
 ~~~sh
 python3 -B analyze_mass_scan.py ward-a8-four-origin-512.rows.gz
 ~~~
+
+The follow-up at $\beta=8$ uses three additional mass centers, $\beta m=-5,-6,-7$, with four independent initializations per center, two hot and two cold. The seed pairs start at 810002, 810006, 810010, 810014, 810018 and 810022, in this order repeated over the three mass centers. Set `WARD_SCALED_MASS` to the chosen integer. The proposal, four source positions, endpoint displacements and sign normalization are those of the first mass scan. These centers were selected after the first 512-step comparison.

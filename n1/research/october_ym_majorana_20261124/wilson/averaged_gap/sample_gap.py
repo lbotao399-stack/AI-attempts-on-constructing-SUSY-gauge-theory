@@ -1,6 +1,7 @@
 """Independent October transition draws on the flat thermal input of PR 167."""
 import argparse
 from fractions import Fraction
+from itertools import combinations_with_replacement, permutations
 import json
 from pathlib import Path
 
@@ -74,15 +75,30 @@ def site_indices(side):
 
 def first_symbols(side, mass):
     length = 3*side
-    grid = 2*np.pi*np.fft.fftfreq(length)
-    indices = np.moveaxis(np.indices((length,)*4), 0, -1).reshape(-1, 4)
-    values = np.empty((len(indices), 2))
-    for begin in range(0, len(indices), 2048):
-        p = grid[indices[begin:begin+2048]]
-        values[begin:begin+len(p), 0] = first_hermitian(p, mass)
-        p[:, 3] += np.pi/length
-        values[begin:begin+len(p), 1] = first_hermitian(p, mass)
-    return values.reshape((length,)*4 + (2,))
+    half = length // 2
+    representatives = np.array(list(combinations_with_replacement(range(half+1), 3)))
+    # Signed permutations of the spatial axes only permute the 81 aliases
+    # and the four components of the sine vector in the Hermitian symbol.
+    lookup = np.empty((half+1,)*3, dtype=np.intp)
+    labels = np.arange(len(representatives))
+    for order in permutations(range(3)):
+        lookup[tuple(representatives[:, i] for i in order)] = labels
+    axis = np.arange(length)
+    folded = np.minimum(axis, length-axis)
+    spatial = lookup[np.ix_(folded, folded, folded)]
+    values = np.empty((length,)*4 + (2,))
+    for sector in range(2):
+        # Neutral time momenta are (n+1/2)*2π/length, reflected by n↦length-1-n.
+        time = folded if sector == 0 else np.minimum(axis, length-1-axis)
+        width = int(time.max())+1
+        table = np.empty((len(representatives), width))
+        for begin in range(0, table.size, 2048):
+            indices = np.arange(begin, min(begin+2048, table.size))
+            rows, cols = np.divmod(indices, width)
+            momenta = np.column_stack((representatives[rows], cols+sector/2))
+            table.flat[begin:begin+len(indices)] = first_hermitian(2*np.pi*momenta/length, mass)
+        values[..., sector] = table[spatial[..., None], time]
+    return values
 
 
 def realization_action(q, sites, symbols, fftn, ifftn):
@@ -93,10 +109,18 @@ def realization_action(q, sites, symbols, fftn, ifftn):
     def apply(vector):
         field = vector.reshape((length,)*4 + (3,))
         lifted = np.empty_like(field)
-        charged = fftn(field[..., :2], axes=axes)
-        lifted[..., :2] = ifftn(charged*symbols[..., :1], axes=axes).real
+        # The even, real charged symbol acts by the same real map on both
+        # charged components, so one complex transform carries the two fields.
+        charged = fftn(field[..., 0]+1j*field[..., 1], axes=axes)
+        charged *= symbols[..., 0]
+        charged = ifftn(charged, axes=axes)
+        lifted[..., 0] = charged.real
+        lifted[..., 1] = charged.imag
+        del charged
         neutral = fftn(twist*field[..., 2], axes=axes)
-        lifted[..., 2] = (twist.conj()*ifftn(neutral*symbols[..., 1], axes=axes)).real
+        neutral *= symbols[..., 1]
+        lifted[..., 2] = (twist.conj()*ifftn(neutral, axes=axes)).real
+        del neutral
         cell_in = field.reshape(-1, 3)[sites]
         blocked = np.einsum('bxij,bxj->bi', q, cell_in)
         lifted.reshape(-1, 3)[sites] += np.einsum('bxij,bi->bxj', q, blocked)

@@ -1,0 +1,5 @@
+{"radius": 6, "relative_W_times_radius_squared": 27.822082019466507, "relative_K_times_radius_squared": 10.53064566327997, "relative_D_times_radius_squared": 29.748323414664547}
+{"radius": 10, "relative_W_times_radius_squared": 29.772917145310824, "relative_K_times_radius_squared": 7.723742051409406, "relative_D_times_radius_squared": 30.75845878158158}
+{"radius": 14, "relative_W_times_radius_squared": 30.386939832151647, "relative_K_times_radius_squared": 5.858820959732979, "relative_D_times_radius_squared": 30.946597476960385}
+{"radius": 18, "relative_W_times_radius_squared": 30.654382654114578, "relative_K_times_radius_squared": 4.6751336577168185, "relative_D_times_radius_squared": 31.008838266249143}
+{"radius": 24, "relative_W_times_radius_squared": 30.83924146881233, "relative_K_times_radius_squared": 3.5678411974045363, "relative_D_times_radius_squared": 31.044940089837684}

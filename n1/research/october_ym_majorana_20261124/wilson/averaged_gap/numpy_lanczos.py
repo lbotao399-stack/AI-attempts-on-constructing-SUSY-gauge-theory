@@ -7,6 +7,7 @@ import time
 
 import numpy as np
 
+from a8_fourier import fourier_transforms
 from sample_gap import first_symbols, realization_action, site_indices, transports
 
 
@@ -62,7 +63,7 @@ def lowest(apply, start, tol, limit):
     return value, residual, len(diagonal)
 
 
-def run(side, mass, z, seed, tol, limit):
+def run(side, mass, z, seed, tol, limit, fft_workers=1):
     if side < 4 or side % 4 or not np.isfinite(z) or z < 0 or not 0 < tol < 1 or limit < 2:
         raise ValueError("Invalid pilot parameters")
     begin = time.monotonic()
@@ -70,9 +71,10 @@ def run(side, mass, z, seed, tol, limit):
     symbols = first_symbols(side, mass)
     rng = np.random.default_rng(seed)
     q = transports(rng, z, side**4)
-    apply = realization_action(q, sites, symbols, np.fft.fftn, np.fft.ifftn)
     start = rng.standard_normal(3*(3*side)**4)
-    value, residual, steps = lowest(apply, start, tol, limit)
+    with fourier_transforms(fft_workers) as transforms:
+        apply = realization_action(q, sites, symbols, *transforms)
+        value, residual, steps = lowest(apply, start, tol, limit)
     constant = 3*mass/(1+mass) + np.sum(np.sum(q[:, :, :, 0], axis=1)**2)/sites.size
     if value > constant + tol or value < 3*mass/(1+mass) - tol:
         raise ArithmeticError("Rayleigh bound failed")
@@ -93,7 +95,8 @@ if __name__ == '__main__':
     parser.add_argument('--seed', required=True, type=int)
     parser.add_argument('--tol', type=float, default=1e-8)
     parser.add_argument('--max-steps', type=int, default=512)
+    parser.add_argument('--fft-workers', type=int, default=1)
     parser.add_argument('--output', required=True, type=Path)
     args = parser.parse_args()
-    result = run(args.final_side, float(args.mass), args.coupling, args.seed, args.tol, args.max_steps)
+    result = run(args.final_side, float(args.mass), args.coupling, args.seed, args.tol, args.max_steps, args.fft_workers)
     args.output.write_text(json.dumps(result, indent=2, allow_nan=False)+'\n')

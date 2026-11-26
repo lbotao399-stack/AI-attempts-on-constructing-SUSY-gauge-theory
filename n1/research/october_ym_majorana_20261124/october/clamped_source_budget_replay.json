@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "lean": "4.32.0",
+  "source_sha256": "58e8d46b0d99955f995b0e23a5b62a2578fd5bd09efe60635a902a7266bb4ead",
+  "runs": {
+    "source": {
+      "exit": 0,
+      "elapsed_seconds": 31.1,
+      "peak_rss_kib": 1826576,
+      "object_sha256": "c08b638bd4c34e8bbafc1bf58045db36d42c378751f5d5fb568ce64e32eacc24",
+      "axioms": [
+        "'OctoberRecovery.clamped_pair_budget' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'OctoberRecovery.clamped_absorption' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'OctoberRecovery.clamped_signed_source' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "release": {
+      "exit": 0,
+      "elapsed_seconds": 26.4,
+      "peak_rss_kib": 2037488,
+      "object_sha256": "c08b638bd4c34e8bbafc1bf58045db36d42c378751f5d5fb568ce64e32eacc24",
+      "axioms": [
+        "'OctoberRecovery.clamped_pair_budget' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'OctoberRecovery.clamped_absorption' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'OctoberRecovery.clamped_signed_source' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    }
+  }
+}

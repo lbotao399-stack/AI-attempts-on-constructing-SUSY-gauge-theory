@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "lean": "4.32.0",
+  "source_sha256": "c96a9b273a305bdc64a49ac9ca97823237ddbb5638cd1e99ae593f3b7f4147ab",
+  "runs": {
+    "source": {
+      "exit": 0,
+      "elapsed_seconds": 40.8,
+      "peak_rss_kib": 1869504,
+      "object_sha256": "999f80f3713098d9334411460080aade8952b4ef3881837b8d4546cced823a83",
+      "axioms": [
+        "'OctoberRecovery.fitted_stage_log_two' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'OctoberRecovery.fitted_log_factor_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "release": {
+      "exit": 0,
+      "elapsed_seconds": 27.7,
+      "peak_rss_kib": 1971248,
+      "object_sha256": "999f80f3713098d9334411460080aade8952b4ef3881837b8d4546cced823a83",
+      "axioms": [
+        "'OctoberRecovery.fitted_stage_log_two' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'OctoberRecovery.fitted_log_factor_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    }
+  }
+}

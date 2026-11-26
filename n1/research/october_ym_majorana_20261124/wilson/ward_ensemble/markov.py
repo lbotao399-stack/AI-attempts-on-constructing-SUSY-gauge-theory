@@ -27,6 +27,11 @@ def main():
         scaled_mass = (None, -2, -3, -4)[(seed // 4) % 4]
         if scaled_mass is not None:
             base_mass = scaled_mass / beta
+    targeted_mass = os.environ.get("WARD_SCALED_MASS")
+    if targeted_mass is not None:
+        if beta != 8 or targeted_mass not in ("-5", "-6", "-7"):
+            raise ValueError("The extended scan uses beta=8 and beta*m in {-5,-6,-7}")
+        base_mass = int(targeted_mass) / beta
     masses = (base_mass - 1 / 5184, base_mass + 1 / 5184)
     sources = int(os.environ.get("WARD_SOURCES", "1"))
     if sources not in (1, 4):
