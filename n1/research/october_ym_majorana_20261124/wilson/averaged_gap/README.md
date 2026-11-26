@@ -100,3 +100,11 @@ python3 -B sample_gap.py --final-side 4 --coupling 0 --samples 12 --seed 1670 --
 python3 -B sample_gap.py --final-side 4 --coupling 4 --samples 12 --seed 1671 --output sample-z4-replay.json
 python3 -B sample_gap.py --final-side 4 --coupling 16 --samples 12 --seed 1672 --output sample-z16-replay.json
 ```
+
+### Massless inverse moments and prescribed final connections
+
+At zero bare mass every fixed inverse moment of the second Schur operator norm is bounded at logarithmic Wilson running, uniformly under the absolute joint body and each nonzero complementary-source comass law. At fixed sufficiently large stiffness the normalized spectral measures converge in every inverse moment along weakly converging subsequences. [Microscopic plaquette estimate and volume limit](massless_joint_inverse_moments.md) · [Independent AI review](zero_mass_inverse_second_review.md)
+
+At logarithmic running the massless joint inverse decays exponentially in expectation between arbitrary deterministically prescribed separated sets. At fixed sufficiently large stiffness the corresponding estimate holds between individual nine-cells under the translation-invariant integrated law. [Distance estimate](massless_joint_exponential_decay.md)
+
+The logarithmic sign, source and massless inverse estimates also hold at a prescribed final gauge field for sufficiently small second stiffness relative to the Wilson stiffness. For flat final connections, any fixed upper bound on that ratio suffices. For final fundamental plaquette chord tending uniformly to zero, the physical-running conclusions still hold. [Conditional estimate](prescribed_terminal_joint_gap.md) · [Independent AI review](prescribed_terminal_joint_review.md)

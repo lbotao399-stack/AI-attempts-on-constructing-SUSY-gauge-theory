@@ -45,3 +45,20 @@ At each coupling the pooled full-probe numerator was negative at all three sampl
 With `WARD_SOURCES=4`, a single Hermitian factorization solves the 48 original point-source columns at spatial positions $(0,0,0),(0,3,3),(3,0,3),(3,3,0)$ on time slice zero. Each even/odd reconstruction uses its own source clover. The four positions form a translation subgroup. Their equally weighted mean preserves each elementary signed channel, and they count as one observation of the gauge field.
 
 With `WARD_MASS_SCAN=yes`, successive groups of four seeds use $m=-1/5184$, $\beta m=-2$, $\beta m=-3$, and $\beta m=-4$. Every base mass has its own determinant-corrected dynamics. The two reweighted endpoint masses are $m\pm1/5184$. At $\beta=4$ the lowest center is $m=-1$, the boundary of the strict transfer-positivity condition $m>-1$ cited in the original construction. The wider mass measurements use the finite Grassmann observables. [Independent 48-column check](check_four_origin_ward.py) · [Independent AI scope review](four_origin_ward_review.md)
+
+### Bare inverse moments and the 64-chain mass scan
+
+In the physical unblocked Wilson ensemble, a pair of disjoint plaquettes gives an extreme-value estimate for the Hermitian part of the massless bare operator. For every fixed positive power, the corresponding inverse operator moment grows at most as that power of $1+\beta$ at logarithmic running. The separated-source bound extends to the negative mass interval in the proof. The Ward numerator and denominator each require control at the critical mass. [Two-plaquette estimate](bare_wilson_plaquette_gap.md) · [Massless inverse moments](bare_wilson_inverse_moments.md) · [Independent AI review](bare_wilson_plaquette_review.md)
+
+The first 512 steps from each of the 64 four-origin chains give exactly 32,768 residence-weighted base states. All recorded base signs were positive. Eight chains contribute to each coupling and base-mass group, including four hot and four cold starts. For steps 257–512 the **full-probe numerator** in the pooled signed estimate was negative at all eight tested centers. The points at the widest mass separation are from different chains at different bare masses. The source solves on all proposed and retained fields in this checkpoint had residuals below $4.81\times10^{-15}$. Each parenthesis below gives the delete-one-chain jackknife dispersion of the pooled full-probe Ward mass.
+
+| $\beta$ | $m=-1/5184$ | $\beta m=-2$ | $\beta m=-3$ | $\beta m=-4$ |
+|---:|---:|---:|---:|---:|
+| 4 | 4.197 (0.557) | 3.654 (1.435) | 1.430 (0.765) | 0.730 (0.381) |
+| 8 | 3.529 (0.628) | 8.482 (5.742) | 1.691 (0.387) | 0.586 (0.521) |
+
+The pooled denominator was negative in every leave-one-chain deletion in this window. The sign of the numerator gives no bracket between these centers. Equilibration and a cutoff-uniform Ward denominator remain open. The replay retains both initializations, the first 256 steps, both reweighted endpoints, all three probes and the magnetic–electric splitting. [Original CRC-checked records](ward-a8-four-origin-512.rows.gz) · [Replay](analyze_mass_scan.py)
+
+~~~sh
+python3 -B analyze_mass_scan.py ward-a8-four-origin-512.rows.gz
+~~~
