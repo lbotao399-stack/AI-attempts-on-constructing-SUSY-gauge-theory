@@ -73,3 +73,16 @@ Added an exact Z4 shell kernel and cover-center separation check, and exact sign
 The mixed-source work order is **partial**: the pinned #156 source (head `99659dfc3f2bd752fd64dc763bc05c4aa2155a59`) and the signed ordered/normalizer controls were replayed. The new [label-dependent W5 pricing criterion](hit_weighted_branching.md) is sufficient under the inherited signed-tree hypotheses. Exact positive and negative star fixtures passed. They do not price any actual one-Schur/one-score activity; that still requires the source-stable chart, the original normalized ledger with ordered contact jets and the forced-restoration price.
 
 Six independent tracks have concrete artifacts or gaps: W2/Healthy remains scoped to the bare restricted collar; E07 has a finite anisotropic link-update control; W5 has the alternate type-specific sufficient test; pure YM still lacks actual full build and comparator receipts; B08 has a noncentral-flat obstruction to a blanket exponential complement; and C14 has a fixed-volume actual average-sign bound (see the [companion evidence docket](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/163)). Entries are evidence snapshots, not an assertion that six processes continuously run.
+
+### 11:50 UTC+08 snapshot: independent outcomes and current next checks
+
+| Track | Verified output | Next evidence required |
+|---|---|---|
+| Bare W2 | Compact massless collar sufficient bound remains 2.668113e−7 at q ≤ .90 | Actual source-compatible history with uniform reserves |
+| Q / E07 | [Exact original-angle cubic four-corner increment](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/163/commits/49bf1505ce65e32d30f653b9312658527cadc6c9) confirmed independently over a second prime | Magnitude and original Haar integration; no signal inferred from nonzero point value |
+| Healthy / C14 | [Original-law reflected low-four criterion replayed](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/163/commits/96f6b36f965b25ca87def88f078c6c9ebab0bc83) | Actual tilted spectral tail and pressure on the same trajectory |
+| W5 | Fixed-flag remote tag-mass dependence plus new nonzero moving-flag flux on a matched exact control | Real flag regularity, complete original reads, signed trace invoices and original-support price |
+| Pure YM | [Historical committee type and endpoint axiom audit recovered](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/163/commits/076cd646d1f2fa9463b32bf0a37eff73b7a4033a) | Fresh source-matched stage reports and all three Comparator endpoints for #113 |
+| Ward / B08 | N42 original fixed-bare full-probe root; independently checked finite bare sensitivities and conditional two-variable cell | Actual same-history terminal coupling extractor and coupling-face brackets; no fixed-output or cutoff claim |
+
+The 11:40 Mac task has a partial research receipt, independently of chat delivery. The 11:50 task produced a conditional restored-row identity and exact flux witness, not a physical W5 estimate. These are timestamped checkpoints, not a claim of uninterrupted six-process execution.

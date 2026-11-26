@@ -1,0 +1,2 @@
+exact common-denominator jet: Z (Fraction(1, 1), Fraction(-1, 2), Fraction(-1, 2), Fraction(1, 1)) response 3/4 boundary derivative 2
+smooth-only and Z11-only derivatives give 0; restored common tag trace control gives 0
