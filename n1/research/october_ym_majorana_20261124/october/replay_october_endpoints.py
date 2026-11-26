@@ -293,6 +293,10 @@ JOINT43_DECLARATIONS = JOINT41_DECLARATIONS | {
     "OctoberMarkedNoiseLaw": ("marked_density_product", "recovered_density_total", "marked_noise_product", "recovered_noise_mass"),
     "OctoberJoint43Replay": (),
 }
+JOINT44_DECLARATIONS = JOINT43_DECLARATIONS | {
+    "OctoberMarkedTagLaw": ("marked_tag_product", "recovered_chosen", "density_given_frames"),
+    "OctoberJoint44Replay": (),
+}
 PHASE_DECLARATIONS = {
     "OctoberPhaseTrains": ("character_train", "prepared_reading", "character_distance"),
     "OctoberPhaseMoments": ("all_phase_bounds", "phase_edge"),
@@ -318,6 +322,7 @@ JOINT_RECEIPTS = {
     "OctoberJoint40Replay": "october_joint40_replay.json",
     "OctoberJoint41Replay": "october_joint41_replay.json",
     "OctoberJoint43Replay": "october_joint43_replay.json",
+    "OctoberJoint44Replay": "october_joint44_replay.json",
 }
 FINITE_REPLAYS = {"OctoberHaarReplay", "OctoberChronologicalReplay"} | JOINT_RECEIPTS.keys()
 JOINT_STATIONARY_DECLARATIONS.update(MEASUREMENT_DECLARATIONS)
@@ -465,6 +470,8 @@ def main():
                        help="Include the reconstructed contraction on positive-time word vectors")
     suite.add_argument("--joint-41", action="store_true",
                        help="Include the explicit Haar-normalized bound on the original October gauge kernel")
+    suite.add_argument("--joint-44", action="store_true",
+                        help="Integrate the predictor tags independently after the shared frames are fixed")
     suite.add_argument("--joint-43", action="store_true",
                        help="Recover both October normalizers from the marked-link product law")
     suite.add_argument("--positive-preparation", action="store_true",
@@ -544,7 +551,9 @@ def replay(args, source, review, out):
         record["suite"] = "joint-39"
     if args.joint_40:
         record["suite"] = "joint-40"
-    if args.joint_43:
+    if args.joint_44:
+        record["suite"] = "joint-44"
+    elif args.joint_43:
         record["suite"] = "joint-43"
     elif args.joint_41:
         record["suite"] = "joint-41"
@@ -607,7 +616,9 @@ def replay(args, source, review, out):
         modules = JOINT39_DECLARATIONS
     if args.joint_40:
         modules = JOINT40_DECLARATIONS
-    if args.joint_43:
+    if args.joint_44:
+        modules = JOINT44_DECLARATIONS
+    elif args.joint_43:
         modules = JOINT43_DECLARATIONS
     elif args.joint_41:
         modules = JOINT41_DECLARATIONS

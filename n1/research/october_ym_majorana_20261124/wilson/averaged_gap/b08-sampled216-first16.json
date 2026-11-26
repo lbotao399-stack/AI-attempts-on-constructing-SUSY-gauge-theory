@@ -1,0 +1,34 @@
+[
+  {
+    "z": 3.64,
+    "seeds": 4,
+    "subthreshold": 4,
+    "minimum_ritz": 0.013723264750302446,
+    "maximum_ritz": 0.01375217471104287,
+    "maximum_residual": 9.757607033203302e-09
+  },
+  {
+    "z": 3.66,
+    "seeds": 4,
+    "subthreshold": 0,
+    "minimum_ritz": 0.013911857868486591,
+    "maximum_ritz": 0.013926175377221756,
+    "maximum_residual": 6.496513791390242e-09
+  },
+  {
+    "z": 3.68,
+    "seeds": 4,
+    "subthreshold": 0,
+    "minimum_ritz": 0.014069397052249778,
+    "maximum_ritz": 0.014086758712694623,
+    "maximum_residual": 9.362679482923576e-09
+  },
+  {
+    "z": 3.7,
+    "seeds": 4,
+    "subthreshold": 0,
+    "minimum_ritz": 0.014249314446626216,
+    "maximum_ritz": 0.014279121991075158,
+    "maximum_residual": 8.6944542411427e-09
+  }
+]

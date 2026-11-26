@@ -34,3 +34,18 @@ $$
 =\left[\frac1{w(q)}+\frac{T(q)/w(q)-1}{h}\right]^{-1}.
 $$
 The function $w$ increases. The ratio $T/w$ decreases up to $q=17/18$ and increases thereafter, as differentiation gives its derivative the sign of $q-17/18$. Its value at one is below its value at $21/50$ by rational comparison. Thus the displayed gain is bounded below by its value at $21/50$. After adding the original $-3/2591$ and subtracting $1/72$, the remaining margin is $328085615451319380962/4502582554292963591668275>0$. This covers the full interval from $q(4)$ to one. All spin directions have the same Hermitian first symbol; the argument applies independently to every color twist.
+
+### The cluster stiffness interval
+
+For every flat fine holonomy and every $-1/2592\le m\le0$, the conditional Hermitian mean exceeds $I/72$ for $z\ge339/100$ and exceeds $I/64$ for $z\ge91/25$. At $m=-1/2592$ the charged sector of the original thermal fine field gives an eigenvalue below $1/72$ for $0\le z\le1669/500$. At every compatible finite volume there is at least one crossing between these two bounds by continuity of the finite matrix. The calculation uses the Euclidean length of the central alias, subtracts its component from the high-block coupling, and retains the Bessel-series remainder. [Exact certificate](sharp_flat_crossover.py) · [Rational margins](sharp-flat-crossover.json) · [Independent proof and two-component trial](sharp_crossover_review.md)
+
+On $216^4\to72^4\to24^4$ the mean-first calculation used 1,820 charged and 5,460 neutral Bloch representatives. The second and third columns below are binary64 results. The last column counts individual sampled Rayleigh quotients below $1/72$ in the first complete seed quartets from two production jobs, four draws per stiffness.
+
+| $z$ | Smallest eigenvalue of the conditional Hermitian mean, rounded | Mean eigenpair residual, upper bound | Individual draws below $1/72$ |
+|---:|---:|---:|---:|
+| 3.64 | 0.016610212 | $2\cdot10^{-15}$ | 4/4 |
+| 3.66 | 0.016809859 | $3\cdot10^{-15}$ | 0/4 |
+| 3.68 | 0.017011386 | $5\cdot10^{-15}$ | 0/4 |
+| 3.70 | 0.017214794 | $3\cdot10^{-15}$ | 0/4 |
+
+A sampled Rayleigh quotient supplies a trial upper bound. For this same fixed fine field, at any fixed finite stiffness in the table the least sampled Hermitian eigenvalue tends in probability and in mean to $-3/2591$ as the volume grows. Thus the lower limit of the difference between the mean-first minimum and the expected individual minimum is at least $1/64+3/2591$. [Mean-first matrix and outputs](b08-mean216.json) · [CRC-checked samples](b08-sampled216-first16.rows) · [Sample replay](check_crossover216.py) · [Thermodynamic edge proof](rare_box_review.md)

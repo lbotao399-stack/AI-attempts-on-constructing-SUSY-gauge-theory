@@ -1,0 +1,48 @@
+[
+  {
+    "seed": 810019,
+    "center": "-3/4",
+    "mass_radius": "1/512",
+    "exterior_chord_radius": "1/8192",
+    "central_schur_gap": "34342972173/1099511627776",
+    "baseline_tube_schur_gap_lower": "11790199565/1099511627776",
+    "arbitrary_link_tube_singular_gap_lower": "5266638966755300240148160476110842287242427302674630125/6422157115498739972997141612774494037313036300458838377472",
+    "baseline_tube_projected_upper": "247559089920635412895043606522221059025772345380807457/1759111531862542883425645727311044266989727243403526144",
+    "gauge_action_ceiling": 785,
+    "mixed_temporal_site": 830,
+    "mixed_tube_chord_radius": "1/8388608",
+    "mixed_tube_mass_radius": "1/524288",
+    "mixed_tube_schur_gap_lower": "222252661/1099511627776",
+    "mixed_prefix_gaps": [
+      "1953407/8589934592",
+      "244272761/1099511627776"
+    ],
+    "mixed_negative_inertias": [
+      3888,
+      3890
+    ]
+  },
+  {
+    "seed": 810011,
+    "center": "-7/8",
+    "mass_radius": "1/512",
+    "exterior_chord_radius": "1/8192",
+    "central_schur_gap": "34343294529/1099511627776",
+    "baseline_tube_schur_gap_lower": "12327392833/1099511627776",
+    "arbitrary_link_tube_singular_gap_lower": "399839819148100573073460326920772882130791895033780543/525052096038842584310244729862224444703386226063133879296",
+    "baseline_tube_projected_upper": "75973116799212522366489345698162451277704178423450859/418506113030492093448618909343506823975936286869422080",
+    "gauge_action_ceiling": 793,
+    "mixed_temporal_site": 576,
+    "mixed_tube_chord_radius": "1/8388608",
+    "mixed_tube_mass_radius": "1/524288",
+    "mixed_tube_schur_gap_lower": "4780857/274877906944",
+    "mixed_prefix_gaps": [
+      "242138527/1099511627776",
+      "5077405/137438953472"
+    ],
+    "mixed_negative_inertias": [
+      3888,
+      3886
+    ]
+  }
+]

@@ -1,0 +1,98 @@
+{
+  "fine_side": 216,
+  "intermediate_side": 72,
+  "final_side": 24,
+  "mass": -0.00038580246913580245,
+  "symmetry_representatives": {
+    "charged_periodic": 1820,
+    "neutral_thermal": 5460
+  },
+  "quantity": "min eigenvalue of Re E[L2 | fixed flat fine U and October gauge transition]",
+  "haar_constant_lift": "1/243",
+  "observations": [
+    {
+      "gap": 0.013753111917905741,
+      "index": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "charged_periodic",
+      "eigenpair_residual": 2.137384517765294e-15,
+      "beta_times_penalty": 3.33,
+      "adjoint_mean": 0.27717910957222464,
+      "charged_constant_rayleigh": 0.013874050930172745
+    },
+    {
+      "gap": 0.014271665321716767,
+      "index": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "charged_periodic",
+      "eigenpair_residual": 2.21712299951753e-15,
+      "beta_times_penalty": 3.39,
+      "adjoint_mean": 0.28327289628976376,
+      "charged_constant_rayleigh": 0.01439996212607027
+    },
+    {
+      "gap": 0.01661021173460439,
+      "index": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "charged_periodic",
+      "eigenpair_residual": 1.919862537713e-15,
+      "beta_times_penalty": 3.64,
+      "adjoint_mean": 0.3080632503095655,
+      "charged_constant_rayleigh": 0.01677300681816615
+    },
+    {
+      "gap": 0.01680985914957222,
+      "index": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "charged_periodic",
+      "eigenpair_residual": 2.9522190457983732e-15,
+      "beta_times_penalty": 3.66,
+      "adjoint_mean": 0.31000307262701426,
+      "charged_constant_rayleigh": 0.01697569063174991
+    },
+    {
+      "gap": 0.01701138559508107,
+      "index": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "charged_periodic",
+      "eigenpair_residual": 4.497996497914012e-15,
+      "beta_times_penalty": 3.68,
+      "adjoint_mean": 0.31193629871865386,
+      "charged_constant_rayleigh": 0.01718029548667935
+    },
+    {
+      "gap": 0.017214793992984673,
+      "index": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "charged_periodic",
+      "eigenpair_residual": 2.169739165947818e-15,
+      "beta_times_penalty": 3.7,
+      "adjoint_mean": 0.3138629008572058,
+      "charged_constant_rayleigh": 0.01738682449771897
+    }
+  ]
+}

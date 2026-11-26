@@ -1,0 +1,223 @@
+{
+  "submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "lean": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "source_objects": {
+    "submission": {
+      "objects": 9470,
+      "manifest_sha256": "3ae3f2a344341cb257af73d0c9c78f2aba2e98e6a7b95b37d098dbd854353137"
+    },
+    "committee": {
+      "objects": 43,
+      "manifest_sha256": "d37e55de3692d0bde7678d11ffb3b8b6a6c6dd9f1073f420c7b62c7662b91d89"
+    }
+  },
+  "joint43_receipt_sha256": "fd20ade52c59f2839c51778163c54ec8ff41017c7c58201cf9c7a94c65e5c528",
+  "modules": {
+    "OctoberMarkedTagLaw": {
+      "source_sha256": "6708260e290e6730b6695bd969f6e5d3fd379b1b10fdba7396e72fd8e558ff67",
+      "object_sha256": "360e070fc004ee89d1bd7abcafb46959c4a39ffa6def2e37a0a3a904e8b70f74",
+      "log_sha256": "218c7678900f7679faf6b9c2771e4e716680ff3325eddff3d661571ec6a56c0d"
+    },
+    "OctoberJoint44Replay": {
+      "source_sha256": "aecae1dc17cf651a1a75603c9a2e081dd61cce3832319a5e440a2e540ecc08d4",
+      "object_sha256": "dd1f953768b92314c88322237b9550465bea77a7ea8a114819530e73be7cf07e",
+      "log_sha256": "0b8abba031ff0841bee3e19320c6d485b79d217a6b9888c47623685828e7b85e",
+      "kernel": {
+        "declarations": 100513,
+        "external": 14441,
+        "replaced": 44,
+        "aliases": 0
+      },
+      "matched_originals": [
+        [
+          "YangMills.jointExistence",
+          "OctoberRecovery.joint"
+        ],
+        [
+          "YangMills.constructed",
+          "OctoberRecovery.detailed_construction"
+        ],
+        [
+          "YangMills.su2Simple",
+          "OctoberRecovery.su2_simple"
+        ],
+        [
+          "YangMills.su2Theory",
+          "OctoberRecovery.su2_theory"
+        ],
+        [
+          "YM.Nonperturbative.existence",
+          "OctoberRecovery.analytic_existence"
+        ],
+        [
+          "YM.Nonperturbative.continuum",
+          "OctoberRecovery.continuum"
+        ],
+        [
+          "YM.Nonperturbative.continuum_with_position_tests",
+          "OctoberRecovery.continuum_with_position_tests"
+        ],
+        [
+          "YM.Contacts.Solstice.celestial",
+          "OctoberRecovery.celestial"
+        ],
+        [
+          "YM.Pert.Position.finite_leading",
+          "OctoberRecovery.finite_leading"
+        ],
+        [
+          "YM.Pert.Position.normalized_four",
+          "OctoberRecovery.normalized_four"
+        ],
+        [
+          "YM.Pert.Parity.parityEndpoint",
+          "OctoberRecovery.parityEndpoint"
+        ],
+        [
+          "YM.Pert.Parity.low_read",
+          "OctoberRecovery.low_read"
+        ],
+        [
+          "YM.Pert.Asymptotics.comparison",
+          "OctoberRecovery.regulator_comparison"
+        ],
+        [
+          "YM.SharpGram.habitat",
+          "OctoberRecovery.Sharp.habitat"
+        ],
+        [
+          "YM.SharpGram.inletFirst",
+          "OctoberRecovery.Sharp.inlet"
+        ],
+        [
+          "YM.SharpGram.outletFirst",
+          "OctoberRecovery.Sharp.outlet"
+        ],
+        [
+          "YM.Independent.Core.point",
+          "OctoberRecovery.core_point"
+        ],
+        [
+          "YMReview.Acceptance.combined_acceptance",
+          "OctoberRecovery.combined"
+        ],
+        [
+          "YMReview.OPE.constructed",
+          "OctoberRecovery.ope"
+        ],
+        [
+          "YM.Stationary.haloRate",
+          "OctoberRecovery.Stationary.haloRate"
+        ],
+        [
+          "YM.Stationary.poleSpin",
+          "OctoberRecovery.Stationary.momentum_pole"
+        ],
+        [
+          "YM.Stationary.pouring",
+          "OctoberRecovery.Stationary.pouring"
+        ],
+        [
+          "YM.Independent.constructionRun",
+          "OctoberRecovery.source_run_selection"
+        ],
+        [
+          "YMReview.Acceptance.accepted_of_source",
+          "OctoberRecovery.accepted_from_source_witness"
+        ],
+        [
+          "YM.Stationary.absoluteGeode",
+          "OctoberRecovery.Stationary.absoluteGeode"
+        ],
+        [
+          "YM.Next.Rank.integral_budget",
+          "OctoberRecovery.Rank.integral_budget"
+        ],
+        [
+          "YM.Next.Rank.Axial.charged_integral",
+          "OctoberRecovery.Axial.charged_integral"
+        ],
+        [
+          "YM.Next.Rank.Axial.elimination",
+          "OctoberRecovery.Axial.elimination"
+        ],
+        [
+          "YM.Next.Rank.numerator",
+          "OctoberRecovery.Rank.numerator"
+        ],
+        [
+          "YM.Next.Rank.vacuum_bound",
+          "OctoberRecovery.Rank.vacuum_bound"
+        ],
+        [
+          "YM.Next.Rank.determinant",
+          "OctoberRecovery.Rank.determinant"
+        ],
+        [
+          "YM.Holder.finite_lip",
+          "OctoberRecovery.Chronological.finite_lip"
+        ],
+        [
+          "YM.PhysicalNext.Repeat.Muse.Contest.track",
+          "YM.PhysicalNext.Repeat.Muse.Contest.OctoberInverse.track"
+        ],
+        [
+          "YM.PhysicalNext.Repeat.Muse.Contest.one",
+          "YM.PhysicalNext.Repeat.Muse.Contest.OctoberInverse.one"
+        ],
+        [
+          "YM.FullVolume.Amp.Rally.payable",
+          "YM.FullVolume.Amp.Rally.OctoberInverse.payable"
+        ],
+        [
+          "YM.PhysicalNext.Repeat.Rain.glazing",
+          "YM.PhysicalNext.Repeat.Rain.OctoberRecovery.interval_offering"
+        ],
+        [
+          "YM.PhysicalNext.Repeat.Meadow.cashier",
+          "YM.PhysicalNext.Repeat.Meadow.OctoberRecovery.cashier"
+        ],
+        [
+          "YM.PhysicalNext.Repeat.Meadow.limits",
+          "YM.PhysicalNext.Repeat.Meadow.OctoberRecovery.limits"
+        ],
+        [
+          "YM.PhysicalNext.Repeat.Meadow.exceeded",
+          "YM.PhysicalNext.Repeat.Meadow.OctoberRecovery.exceeded"
+        ],
+        [
+          "YM.OS.contract",
+          "YM.OctoberReview.dyadic_contract"
+        ],
+        [
+          "YM.RG.StepData.density_bound",
+          "OctoberRecovery.kernel_price_bound"
+        ],
+        [
+          "YM.RG.StepData.noise_mass",
+          "OctoberRecovery.recovered_noise_mass"
+        ],
+        [
+          "YM.RG.StepData.density_total",
+          "OctoberRecovery.recovered_density_total"
+        ],
+        [
+          "YM.RG.StepData.chosen",
+          "OctoberRecovery.recovered_chosen"
+        ]
+      ]
+    }
+  },
+  "kernel": {
+    "declarations": 100513,
+    "external": 14441,
+    "replaced": 44,
+    "aliases": 0
+  },
+  "runtime": {
+    "exit": 0,
+    "elapsed_seconds": 1024.3,
+    "peak_rss_kib": 5716464
+  },
+  "status": "passed"
+}

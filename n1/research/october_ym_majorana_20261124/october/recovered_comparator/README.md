@@ -1,5 +1,7 @@
 # The three reconstructed October solutions
 
+The original October Comparator accepted the three frozen theorems with 44 simultaneous reconstructed proof bodies. The standalone graph reaches 26 replacements among 95,596 project declarations. The new identity sums the bond predictor labels independently after fixing their shared site frames, retaining a different observable on each bond. [Verdict](packed-44-verdict.txt) · [Hashes and launcher](packed-44-replay.json)
+
 `OctoberReconstructedChallenges.lean` imports the three frozen reference modules. `OctoberReconstructedSolutions.lean` gives the three original theorem names the proofs from `OctoberEndpoints.lean`. The configuration concatenates the published target lists and uses their common axiom policy. The combined acceptance specification imports the submitted lower construction.
 
 The default Lean kernel accepted all three reconstructed targets in one comparison. The check took 3,299.032 seconds using the October development launcher. [Comparator verdict](verdict.txt) · [Hash-checked inputs and execution record](replay.json)

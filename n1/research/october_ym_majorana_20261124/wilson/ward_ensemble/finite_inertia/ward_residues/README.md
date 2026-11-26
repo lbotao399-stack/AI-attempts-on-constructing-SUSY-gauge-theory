@@ -76,3 +76,24 @@ $$
 Its Pfaffian equals one at zero update. Skew block elimination, first for invertible skew diagonal blocks and then by polynomial continuation, gives its Pfaffian as the signed ratio. The direct four-origin Wilson residual was below $2\cdot10^{-11}$ and all 18 phases matched the original cluster orientations. [Rank update](one_link_ward.py) · [Independent full-matrix phase records](circle.rows) · [Replay](check_circle_update.py) · [Numerical residuals](fast-circle.json)
 
 The Wilson weight is proportional to $\exp(T\cos(\theta-\phi))$ for the measured staple strength $T$ and angle $\phi$. At each of the three masses the signed Pfaffian has even frequencies through four. Each marked Pfaffian has frequencies through six. Sixteen equispaced phases fix the Fourier coefficients and two additional phases check them. The harmonic $e^{ij\theta}$ integrates against the normalized staple to $e^{ij\phi}I_{|j|}(T)/I_0(T)$, where $I_j$ is the modified Bessel function. For the absolute denominator the numerical integration splits at the four reconstructed sign changes at each mass. The archived binary64 negative conditional probabilities on this single circle lie in $(0.99999975,0.99999976)$, $(0.99999832,0.99999833)$ and $(0.99999085,0.99999086)$ in increasing mass order. [Three-mass integration](integrate_circle_masses.py) · [All 54 physical marks](fiber-masses.json) · [Finite rotations and sign changes](finite_rotation_force_review.md)
+
+### Integrating one complete physical link
+
+The shifted Schur comparisons at $\pm1/32$ gave the same negative inertias, 3890 and 3886, at masses $-3/4$ and $-7/8$. The central Schur gaps exceed $31/1000$. In each field every mass within $1/512$ of the center and every exterior within quaternion chord $1/8192$ retains the negative sign over the entire marked temporal link. Its full Dirac singular gap exceeds $1/2048$. In particular this holds at both measured endpoints $m\pm1/5184$. [Four shifted factorizations](wider-inertia.jsonl) · [Replay the factorizations](widen_full_link.py) · [Exact bounds](temporal-margins.json)
+
+At each central mass there is also a mixed-sign temporal fiber. Retain all archived spatial links, keep the first indicated number of temporal links in flattened site order, and set the other temporal links to identity.
+
+| Central mass | Two prefix lengths | Certified negative inertias | Pfaffian signs |
+|---:|---:|---:|---:|
+| $-3/4$ | 830, 831 | 3888, 3890 | $+1,-1$ |
+| $-7/8$ | 576, 577 | 3888, 3886 | $+1,-1$ |
+
+The signs persist for quaternion chord $2^{-23}$ about each endpoint and mass displacement $2^{-19}$. Translation carries each marked link to site zero with the same thermal spin structure. [Eight comparison factorizations](mixed-temporal.jsonl) · [Prefix generator](certify_mixed_temporal.py) · [Independent scalar replay](check_temporal_margins.py)
+
+Write $\nu$ for the unnormalized signed bare Wilson–Majorana measure, and $\pi$ for forgetting one temporal link. For every finite $\beta\ge0$ throughout those two smaller mass intervals,
+$$
+ |\nu(1)| < \|\pi_*\nu\|_{\rm TV} < \|\nu\|_{\rm TV}.
+$$
+The first strict inequality uses the open positive and negative whole-link fibers. On the mixed exterior, integrating over either endpoint ball gives positive mass of the corresponding sign. The loss of total variation is twice the integral of the smaller of these two signed-part masses over the exterior. Taking the two explicit tube radii gives a strictly positive lower bound. The pointwise positivity of finite October gauge histories gives the same strict inequalities for the incoming measure reweighted by the likelihood of any fixed compatible output. [Proof and separate AI review](marginal_scope_review.md)
+
+The signed vacuum and each marked Pfaffian restrict to spherical polynomials on the marked unit quaternion of degrees at most four and six respectively. Relative to the staple axis, a 26-point spherical rule integrates the transverse two-sphere. At seven radial nodes the degree-six polynomial is expanded in the $SU(2)$ characters. Its character of degree $j$ integrates against normalized Wilson link noise of strength $T$ to $(j+1)I_{j+1}(T)/I_1(T)$. At $T=0$ only the constant survives. Seven radial nodes and a second, rotated eight-node calculation agreed on all 19 integrals to absolute difference below $3\cdot10^{-13}$ at each of the six field–mass pairs. The numerical comparison divides by the archived absolute Pfaffian at the corresponding mass. The source inverses had direct residual below $2\cdot10^{-14}$. [Full physical-link integration](integrate_su2_link.py) · [Six sets of signed marks](three-mass-haar.json)
