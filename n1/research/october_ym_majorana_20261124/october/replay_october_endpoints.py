@@ -306,6 +306,11 @@ JOINT46_DECLARATIONS = JOINT45_DECLARATIONS | {
                              "recovered_push_integrand", "push_norm_integral_le"),
     "OctoberJoint46Replay": (),
 }
+JOINT50_DECLARATIONS = JOINT46_DECLARATIONS | {
+    "OctoberPushAlgebra": ("recovered_push_slice", "recovered_push_integrable",
+                           "recovered_push_add", "recovered_push_smul", "push_difference_norm"),
+    "OctoberJoint50Replay": (),
+}
 PHASE_DECLARATIONS = {
     "OctoberPhaseTrains": ("character_train", "prepared_reading", "character_distance"),
     "OctoberPhaseMoments": ("all_phase_bounds", "phase_edge"),
@@ -332,6 +337,7 @@ JOINT_RECEIPTS = {
     "OctoberJoint41Replay": "october_joint41_replay.json",
     "OctoberJoint43Replay": "october_joint43_replay.json",
     "OctoberJoint46Replay": "october_joint46_replay.json",
+    "OctoberJoint50Replay": "october_joint50_replay.json",
     "OctoberJoint45Replay": "october_joint45_replay.json",
     "OctoberJoint44Replay": "october_joint44_replay.json",
 }
@@ -481,6 +487,8 @@ def main():
                        help="Include the reconstructed contraction on positive-time word vectors")
     suite.add_argument("--joint-41", action="store_true",
                        help="Include the explicit Haar-normalized bound on the original October gauge kernel")
+    suite.add_argument("--joint-50", action="store_true",
+                       help="Recover all six public theorems of the October RG.Push module together")
     suite.add_argument("--joint-46", action="store_true",
                        help="Recover joint integrability from the exact normalized row norm")
     suite.add_argument("--joint-45", action="store_true",
@@ -566,7 +574,9 @@ def replay(args, source, review, out):
         record["suite"] = "joint-39"
     if args.joint_40:
         record["suite"] = "joint-40"
-    if args.joint_46:
+    if args.joint_50:
+        record["suite"] = "joint-50"
+    elif args.joint_46:
         record["suite"] = "joint-46"
     elif args.joint_45:
         record["suite"] = "joint-45"
@@ -635,7 +645,9 @@ def replay(args, source, review, out):
         modules = JOINT39_DECLARATIONS
     if args.joint_40:
         modules = JOINT40_DECLARATIONS
-    if args.joint_46:
+    if args.joint_50:
+        modules = JOINT50_DECLARATIONS
+    elif args.joint_46:
         modules = JOINT46_DECLARATIONS
     elif args.joint_45:
         modules = JOINT45_DECLARATIONS
