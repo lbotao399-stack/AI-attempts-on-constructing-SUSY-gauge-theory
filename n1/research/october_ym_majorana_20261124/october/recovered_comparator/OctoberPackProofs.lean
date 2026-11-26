@@ -36,6 +36,7 @@ run_cmd do
     | "39" => pure (39, #[{module := `OctoberJoint39Replay}])
     | "40" => pure (40, #[{module := `OctoberJoint40Replay}])
     | "41" => pure (41, #[{module := `OctoberJoint41Replay}])
+    | "43" => pure (43, #[{module := `OctoberJoint43Replay}])
     | _ => throwError "Unknown October kernel suite: {selection}"
   let replacements ← pairsFromVerdict count ((← IO.FS.readFile verdict).splitOn "\n")
   let imported ← liftIO <| importModules imports {}
