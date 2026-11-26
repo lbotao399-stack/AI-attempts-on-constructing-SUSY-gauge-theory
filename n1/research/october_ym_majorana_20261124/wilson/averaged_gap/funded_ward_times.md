@@ -24,3 +24,5 @@ Choose a fixed disjoint starting gap, then a sufficiently large second fixed gap
 For each of the three polynomials at each such $t$, divide the original by its leading coefficient. A regular modulus level between $e^{-dA_N/2016}$ and $(2 e^{-A_N/2016})^d$, where $d$ is its degree, has components of diameter at most $8e^{-A_N/2016}$. Its boundary has original polynomial modulus at least $\exp[-o(N)-VA_N/168]$ since $d\le12V$. The disk can be enlarged by one to contain each component meeting it. The pure failure estimate absorbs the cofactor cost, so Rouché gives equal full and restricted zero counts with multiplicity on each component meeting that disk. At a **given** $t$ the total exceptional real length for its three polynomials is at most $12e\,e^{-A_N/2016}$. [Projected Chebyshev and real sublevel calculations](physical_ward_plaquette_zeros.md)
 
 The signed Ward mass still requires a real numerator crossing in the physical window and a nonzero fitting determinant there.
+
+[Simultaneous control at all interior times on the running mass disk](funded_ward_rooted_pressure.md) · [Independent AI review](funded_ward_sector_review.md)
