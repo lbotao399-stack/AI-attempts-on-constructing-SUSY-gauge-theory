@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "lean": "4.32.0",
+  "submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "modules": {
+    "OctoberTraceSpectatorSites": {
+      "source_sha256": "13144cdb7d01aeffb3e60733a6309ec8b8dd8fd232941112fd45f779ab964087",
+      "object_sha256": "809b42b619955b2da4fa3f5b3f3be9dd0a7c0109271c3051b3db2e405d768070",
+      "log_sha256": "8e7c8134fbfe6af3467a2efbca30c14a46ba0866bd43b898cc266921e9e43ea6",
+      "local_import_objects_sha256": {
+        "OctoberTraceSpectatorBounds": "59beacafc59cd989dc8d16d0602fbfdd7832604fb965660da9658fd93e6c8bab",
+        "OctoberTraceWeight": "01ade057cdbff3afb7946d196571dc356b8b6e9883d0a4a28be969631c317de6"
+      },
+      "axioms": {
+        "OctoberRecovery.trace_with_cleared_word": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    }
+  }
+}

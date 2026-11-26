@@ -41,6 +41,9 @@ PUBLIC_WILSON_DECLARATIONS = {
     "OctoberPublicWilsonReplay": (),
     "OctoberWilsonRawSiteBounds": ("raw_lattice_lipschitz", "raw_rows_oscillate", "raw_rows_meet", "raw_grid_uniform"),
     "OctoberWilsonRawSites": ("projected_raw_sites", "physical_moving_raw_sites", "funded_raw_wilson_compacts"),
+    "OctoberWilsonDirectionEstimate": ("directional_step",),
+    "OctoberWilsonRawDerivatives": ("raw_derivative_rows_meet",),
+    "OctoberWilsonDifferentiatedSites": ("projected_differentiated_sites", "funded_differentiated_sites"),
     "OctoberWeightedWilsonProbes": ("weighted_lattice_probes",),
     "ScalarOPEWithSpectators": ("grade_three_packet_scalar", "grade_three_truncated", "grade_three_factorization"),
     "OctoberScalarSpectatorTransfer": ("crossed_spectator_remainder", "spectator_vacuum_remainder"),
@@ -52,6 +55,10 @@ PUBLIC_WILSON_DECLARATIONS = {
     "OctoberWilsonReflectedSiteGram": ("raw_site_gram", "sharp_reflected_probe_bound"),
     "OctoberTraceSpectatorBounds": ("pair_width_room", "selected_trace_pair", "trace_pair_spectator_error"),
     "OctoberTraceWeight": ("trace_weighted_product",),
+    "OctoberTraceSpectatorSites": ("trace_with_cleared_word",),
+    "OctoberRawSpectatorTrace": ("raw_spectator_trace",),
+    "TwoClusterOPE": ("two_cluster_remainder", "hilbert_finite_grade_remainder"),
+    "OctoberTraceWordGram": ("separated_word_gram_remainder",),
 }
 PAIRS = {
     "joint": "YangMills.jointExistence",
@@ -206,8 +213,16 @@ MEASUREMENT_DECLARATIONS = {
     "OctoberBareRegulatorTadpoleTrace": ("Stationary.chisel_tadpole_trace",),
     "OctoberBareRegulatorTadpoleDerivative": ("Stationary.bare_tadpole_second", "Stationary.bare_tadpole_annulus"),
     "OctoberBareVectorTadpole": ("Stationary.bare_vector_direct_annulus", "Stationary.bare_vector_tadpole_annulus"),
+    "OctoberBareTadpoleShell": ("Stationary.tadpole_shell_price", "Stationary.bare_tadpole_shell_zero"),
+    "OctoberBareVectorLogarithm": ("Stationary.bare_vector_bubble_log",),
 }
 STATIONARY_DECLARATIONS.update(MEASUREMENT_DECLARATIONS)
+JOINT25_DECLARATIONS = JOINT_STATIONARY_DECLARATIONS | {
+    "OctoberRadialCore": MEASUREMENT_DECLARATIONS["OctoberRadialCore"],
+    "OctoberAbsoluteIntegral": MEASUREMENT_DECLARATIONS["OctoberAbsoluteIntegral"],
+    "OctoberRunAcceptanceInventory": (),
+    "OctoberJoint25Replay": (),
+}
 JOINT_STATIONARY_DECLARATIONS.update(MEASUREMENT_DECLARATIONS)
 READING_DECLARATIONS = {
     "FundedMargins": FULL_DECLARATIONS["FundedMargins"],
@@ -242,6 +257,39 @@ HERE = Path(__file__).resolve().parent
 
 def sha256(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def check_joint25_log(name, content):
+    expected = json.loads((HERE / "run_acceptance" / "joint25_replay.json").read_text())
+    if name == "OctoberJoint25Replay":
+        pairs = expected["matched_originals"]
+        recorded = [line for line in content.splitlines() if line.startswith("KERNEL_REPLACED")]
+        if len(pairs) != 25 or recorded != [f"KERNEL_REPLACED {original} BY {alternative}" for original, alternative in pairs]:
+            raise ValueError("The 25 original/replacement theorem pairs differ")
+        summary = "KERNEL_REPLACEMENTS_PASS " + " ".join(
+            f"{key}={expected['kernel'][key]}" for key in ("declarations", "external", "replaced", "aliases"))
+        if [line for line in content.splitlines() if line.startswith("KERNEL_REPLACEMENTS_PASS")] != [summary]:
+            raise ValueError("The 25-body kernel verdict differs")
+        return {"kernel_replay": expected["kernel"], "matched_originals": pairs}
+
+    inventory = expected["inventory"]
+    observations = []
+    for mode, roots in inventory["root_path_indices"].items():
+        for root, indices in roots.items():
+            for column, index in zip(inventory["columns"], indices, strict=True):
+                group = "BYPASS" if column["avoid"] else "SUPPLIER"
+                target = column["supplier"]
+                path = inventory["paths"][index]
+                if path is None:
+                    observations.append(f"{group}_ABSENT {mode} {root} {target}")
+                else:
+                    observations.append(f"{group}_PATH {mode} {root} {target} {' > '.join(path)}")
+    for mode, size in inventory["retained_declarations"].items():
+        observations.append(f"SUPPLIER_GRAPH {mode} relevant_declarations={size}")
+    actual = [line for line in content.splitlines() if line.startswith(("SUPPLIER_", "BYPASS_"))]
+    if sorted(actual) != sorted(observations):
+        raise ValueError("The 456 ancestry observations or their four graph sizes differ")
+    return {"observations": inventory["observations"], "retained_declarations": inventory["retained_declarations"]}
 
 
 @contextmanager
@@ -281,11 +329,13 @@ def main():
                        help="Recover the stationary Wilson determinant, its interior shells and the three original theorem bodies")
     suite.add_argument("--joint-stationary", action="store_true",
                        help="Trace the stationary inputs from public existence and replace all 22 proofs in one kernel")
+    suite.add_argument("--joint-25", action="store_true",
+                      help="Reuse the 31-module joint prefix, check four supplier graphs, and replay 25 proof replacements")
     suite.add_argument("--activity-readings", action="store_true",
                        help="Check the normalized regular and forced activity readings")
     suite.add_argument("--replacement-controls", action="store_true",
                        help="Run the replacement replay on a two-root example and two negative controls")
-    parser.add_argument("--through", choices=tuple(DECLARATIONS | PUBLIC_WILSON_DECLARATIONS | FULL_DECLARATIONS | TRANSPORT_DECLARATIONS | JOINT_STATIONARY_DECLARATIONS | STATIONARY_DECLARATIONS | READING_DECLARATIONS | CONTROL_DECLARATIONS),
+    parser.add_argument("--through", choices=tuple(DECLARATIONS | PUBLIC_WILSON_DECLARATIONS | FULL_DECLARATIONS | TRANSPORT_DECLARATIONS | JOINT_STATIONARY_DECLARATIONS | JOINT25_DECLARATIONS | STATIONARY_DECLARATIONS | READING_DECLARATIONS | CONTROL_DECLARATIONS),
                         help="Save a verified prefix through this module for a later --resume")
     parser.add_argument("--resume", action="store_true",
                         help="Continue an interrupted replay after verifying its completed prefix")
@@ -329,6 +379,8 @@ def replay(args, source, review, out):
         record["suite"] = "stationary"
     if args.joint_stationary:
         record["suite"] = "joint-stationary"
+    if args.joint_25:
+        record["suite"] = "joint-25"
     if args.activity_readings:
         record["suite"] = "activity-readings"
     if args.replacement_controls:
@@ -360,6 +412,8 @@ def replay(args, source, review, out):
         modules = STATIONARY_DECLARATIONS
     if args.joint_stationary:
         modules = JOINT_STATIONARY_DECLARATIONS
+    if args.joint_25:
+        modules = JOINT25_DECLARATIONS
     if args.activity_readings:
         modules = READING_DECLARATIONS
     if args.replacement_controls:
@@ -385,6 +439,8 @@ def replay(args, source, review, out):
                     and cached.get("source_sha256") == source_hash
                     and cached.get("object_sha256") == sha256(obj)
                     and cached.get("log_sha256") == sha256(log)):
+                if name in ("OctoberRunAcceptanceInventory", "OctoberJoint25Replay"):
+                    cached.update(check_joint25_log(name, log.read_text()))
                 record["exercises"][name] = cached
                 print(f"{name} already verified", flush=True)
                 continue
@@ -392,7 +448,7 @@ def replay(args, source, review, out):
             previous = {}
             checkpoint()
             options = ["-j1"]
-            if name in ("OctoberReplacementReplay", "OctoberStationaryReplay", "OctoberJointStationaryReplay",
+            if name in ("OctoberReplacementReplay", "OctoberStationaryReplay", "OctoberJointStationaryReplay", "OctoberJoint25Replay",
                         "OctoberAbsoluteIntegralReplay", "OctoberGhostVertexReplay"):
                 options.extend(["-DmaxHeartbeats=0", "-DmaxRecDepth=4096"])
             with log.open("w") as stream:
@@ -412,12 +468,15 @@ def replay(args, source, review, out):
             record["exercises"][name] = row
             if result.returncode or re.search(r": warning:", content):
                 raise RuntimeError(f"{name} failed its Lean or warning check: {log}")
-            namespace = {"ScalarOPEWithSpectators": "YM.OctoberReview", "SU2Dimension": "YM.OctoberReview",
+            namespace = {"TwoClusterOPE": "YM.OctoberReview", "OctoberTraceWordGram": "YM.OctoberReview",
+                         "ScalarOPEWithSpectators": "YM.OctoberReview", "SU2Dimension": "YM.OctoberReview",
                          "FundedTrueSteps": "YM.PhysicalNext.Repeat"}.get(name, "OctoberRecovery")
             if set(reports) != {f"{namespace}.{d}" for d in declarations}:
                 raise RuntimeError(f"Unexpected axiom report in {log}")
             if any(set(axioms) - AXIOMS for axioms in reports.values()):
                 raise RuntimeError(f"Unapproved axiom in {log}")
+            if name in ("OctoberRunAcceptanceInventory", "OctoberJoint25Replay"):
+                row.update(check_joint25_log(name, content))
             if name == "ReplayControl":
                 expected = ("replaced=2 aliases=0", "Control rejected the unreplaced project axiom",
                             "Control rejected a theorem of the wrong type")

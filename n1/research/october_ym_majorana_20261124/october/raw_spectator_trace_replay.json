@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "lean": "4.32.0",
+  "submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "modules": {
+    "OctoberRawSpectatorTrace": {
+      "source_sha256": "986d394a53914c9ee7ddc9528aa47a78c0323db8f7e02ef76f233d874dcd714d",
+      "object_sha256": "f9f000164e354022bea41b0d8e41f8e499168b1ea6074cd8a5e3f6fd498b1651",
+      "log_sha256": "8bca130029c33d5a681eb7bc1589ee9069608fc564bbf292bbddda7f0ddda7b2",
+      "local_import_objects_sha256": {
+        "OctoberTraceSpectatorSites": "809b42b619955b2da4fa3f5b3f3be9dd0a7c0109271c3051b3db2e405d768070",
+        "OctoberWilsonCeilingSites": "76e01e2d787789b89c00999feda50f38ee0806ac6a3593c310bd2730f6a315f6",
+        "SU2Dimension": "d8fe11ed165c1ccca636a9598c0bff7574781ebbb1f2f10a1e427d28316084fd"
+      },
+      "axioms": {
+        "OctoberRecovery.raw_spectator_trace": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    }
+  }
+}

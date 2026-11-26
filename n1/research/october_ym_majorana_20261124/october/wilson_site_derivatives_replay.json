@@ -1,0 +1,63 @@
+{
+  "upstream": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "toolchain": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "status": "passed",
+  "modules": [
+    {
+      "module": "OctoberWilsonDirectionEstimate",
+      "compile_flags": [
+        "-j1",
+        "-M4500"
+      ],
+      "source_sha256": "7e7c827e55c0fdd16f2881de15ec928d49e222011acc4e9b04301393c2c22c7b",
+      "object_sha256": "1a3a6b06f71c18e93bf0214f7b9a5220eb6ccf03fbfe0aab0fea48c6cfe83fde",
+      "direct_input_objects_sha256": {
+        "YM.Extraction.Tame": "1c63ffc3bd4988a77e97816a851ac1efe3e89379a44082b70f87714002a5143a",
+        "Mathlib.Analysis.Calculus.MeanValue": "95dcb0d3b9771455903187704d4a2fe145277af13382ec260cf0c2c2f47937fd",
+        "Mathlib.Analysis.Calculus.Deriv.Slope": "7854e0d0e8c107987f708ba5438254b26da11fd48e6c9218614bbf530a7d4d7b",
+        "Mathlib.Analysis.Calculus.Deriv.Mul": "84b06e0d4ca0d1931ebab4a28fe00546fe0a605fc1a236a0e178915db5c91717",
+        "Mathlib.Analysis.Calculus.Deriv.Comp": "cb7cc9fb1268277b1bf6371433b6122c8c9c01b515454651946ec4d54824aaef"
+      },
+      "log_sha256": "252da3ec0978eeba8734cdf163a96442a544ad90ccb4f2a6ee9886ad87e55494",
+      "axiom_audit": [
+        "'OctoberRecovery.directional_step' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "module": "OctoberWilsonRawDerivatives",
+      "compile_flags": [
+        "-j1",
+        "-M4500"
+      ],
+      "source_sha256": "6c6aad1a1f26bfed76e02a48c9794a6583500fa238caf692c8ede5794d82e5fc",
+      "object_sha256": "1fafe71d80961c45f3a1cd37ac83377e40f00e65f92b3a4c86bb8feddaeb5f6b",
+      "direct_input_objects_sha256": {
+        "YM.FullVolume.Strings": "c4cfa00dcfc4a88ea41129a6f7c103e36e76338990217c075a61ed33fe42efbb",
+        "OctoberWilsonDirectionEstimate": "1a3a6b06f71c18e93bf0214f7b9a5220eb6ccf03fbfe0aab0fea48c6cfe83fde"
+      },
+      "log_sha256": "8e27892d69d1d81733c5e541845596b059cebe53e031a61492fcdf2d9f7e1a9c",
+      "axiom_audit": [
+        "'OctoberRecovery.raw_derivative_rows_meet' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "module": "OctoberWilsonDifferentiatedSites",
+      "compile_flags": [
+        "-j1",
+        "-M8000"
+      ],
+      "source_sha256": "01c39bae9f0fbd20e0c8d13114eec88aff98499425efa1076ba806a5037e4116",
+      "object_sha256": "0ff294345b821e737dc8d2bea2ff0b135422e3adaeabc4dc4fa8d0218b3bd744",
+      "direct_input_objects_sha256": {
+        "OctoberWilsonRawDerivatives": "1fafe71d80961c45f3a1cd37ac83377e40f00e65f92b3a4c86bb8feddaeb5f6b",
+        "OctoberWilsonRawSites": "f7a59541fa3752a3cbc987ac2c22cf9849afd62b3389fade9e59b5a0d072d51b"
+      },
+      "log_sha256": "3476d4df1fb066b1e3b35613b0103e8cf925da8d5c0f9fa965a8946435070eee",
+      "axiom_audit": [
+        "'OctoberRecovery.projected_differentiated_sites' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'OctoberRecovery.funded_differentiated_sites' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    }
+  ],
+  "scope": "One funded hierarchy and one representative for each physical field word. All finite ordered forward/backward/centered difference words. Full UV at each fixed noncollision torus period followed by the original extracted outer order on all separated Euclidean compacts. Thresholds may depend on the fixed word, compact, tolerance, and period."
+}

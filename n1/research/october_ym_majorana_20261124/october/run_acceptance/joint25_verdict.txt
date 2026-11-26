@@ -1,0 +1,27 @@
+KERNEL_REPLACEMENTS_PASS declarations=100478 external=14432 replaced=25 aliases=0
+KERNEL_REPLACED YangMills.jointExistence BY OctoberRecovery.joint
+KERNEL_REPLACED YangMills.constructed BY OctoberRecovery.detailed_construction
+KERNEL_REPLACED YangMills.su2Simple BY OctoberRecovery.su2_simple
+KERNEL_REPLACED YangMills.su2Theory BY OctoberRecovery.su2_theory
+KERNEL_REPLACED YM.Nonperturbative.existence BY OctoberRecovery.analytic_existence
+KERNEL_REPLACED YM.Nonperturbative.continuum BY OctoberRecovery.continuum
+KERNEL_REPLACED YM.Nonperturbative.continuum_with_position_tests BY OctoberRecovery.continuum_with_position_tests
+KERNEL_REPLACED YM.Contacts.Solstice.celestial BY OctoberRecovery.celestial
+KERNEL_REPLACED YM.Pert.Position.finite_leading BY OctoberRecovery.finite_leading
+KERNEL_REPLACED YM.Pert.Position.normalized_four BY OctoberRecovery.normalized_four
+KERNEL_REPLACED YM.Pert.Parity.parityEndpoint BY OctoberRecovery.parityEndpoint
+KERNEL_REPLACED YM.Pert.Parity.low_read BY OctoberRecovery.low_read
+KERNEL_REPLACED YM.Pert.Asymptotics.comparison BY OctoberRecovery.regulator_comparison
+KERNEL_REPLACED YM.SharpGram.habitat BY OctoberRecovery.Sharp.habitat
+KERNEL_REPLACED YM.SharpGram.inletFirst BY OctoberRecovery.Sharp.inlet
+KERNEL_REPLACED YM.SharpGram.outletFirst BY OctoberRecovery.Sharp.outlet
+KERNEL_REPLACED YM.Independent.Core.point BY OctoberRecovery.core_point
+KERNEL_REPLACED YMReview.Acceptance.combined_acceptance BY OctoberRecovery.combined
+KERNEL_REPLACED YMReview.OPE.constructed BY OctoberRecovery.ope
+KERNEL_REPLACED YM.Stationary.haloRate BY OctoberRecovery.Stationary.haloRate
+KERNEL_REPLACED YM.Stationary.poleSpin BY OctoberRecovery.Stationary.momentum_pole
+KERNEL_REPLACED YM.Stationary.pouring BY OctoberRecovery.Stationary.pouring
+KERNEL_REPLACED YM.Independent.constructionRun BY OctoberRecovery.source_run_selection
+KERNEL_REPLACED YMReview.Acceptance.accepted_of_source BY OctoberRecovery.accepted_from_source_witness
+KERNEL_REPLACED YM.Stationary.absoluteGeode BY OctoberRecovery.Stationary.absoluteGeode
+Replaying 100478 declarations with 25 theorem bodies replaced

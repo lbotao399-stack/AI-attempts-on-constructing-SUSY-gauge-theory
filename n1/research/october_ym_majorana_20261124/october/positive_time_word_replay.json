@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "lean": "4.32.0",
+  "submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "modules": {
+    "OctoberTraceWordGram": {
+      "source_sha256": "fddde9e1fd372701691504c164345c837f0c2eea983259178fe397c217a3a211",
+      "object_sha256": "b09e16bd1eea9e48d344913242e810d0c3935696b316ba21b0406400d4443b96",
+      "log_sha256": "cdea96dd63ecf53082753ec568e7fa55e98164b2c9fc6f5428bf78e8ce4d1c51",
+      "local_import_objects_sha256": {
+        "TwoClusterOPE": "f63d956f0e3b61dbfe41b9a35ecac5b786955c904549de33846b3a4e9cd77a8e"
+      },
+      "axioms": {
+        "YM.OctoberReview.separated_word_gram_remainder": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    }
+  }
+}

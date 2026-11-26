@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "lean": "4.32.0",
+  "submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "modules": {
+    "OctoberBareVectorLogarithm": {
+      "source_sha256": "4f54e94852c0cd9cf181212c6ecbac25cf1d0df8abcd42f3fa900665ab6b7507",
+      "object_sha256": "8d00c228e2c3ecce1e20d6b2b99a45b94624e6cef34378b22e599d0e38e93e46",
+      "log_sha256": "ec0d7b2d67df76e723cab56291ba16b30664c98f01f832b754f9dd4612594bdf",
+      "local_import_objects_sha256": {
+        "OctoberBareTadpoleShell": "4c90a354896ef92843e14e231557989ada1b07ac18a5e5910ae3058e9c5234c9",
+        "OctoberGhostContinuum": "1e365caade8ec15462290a39f8601f8d89f2ccac397dd7bd6b9415986ffc559b",
+        "OctoberContinuousRegulator": "182281f24548c48926997ab20b16132e658bcb1cb6ca17538924da2e745ca7f7"
+      },
+      "axioms": {
+        "OctoberRecovery.Stationary.bare_vector_bubble_log": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    }
+  }
+}

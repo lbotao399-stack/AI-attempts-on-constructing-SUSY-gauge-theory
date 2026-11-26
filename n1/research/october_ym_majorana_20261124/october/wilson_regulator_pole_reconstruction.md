@@ -222,3 +222,24 @@ $$
 Here $\mathrm{tad}_{\mathrm{vector}}''$ is the fixed unregulated vector arch, differentiated twice and multiplied by the common vacuum inverse, plus $4\mathrm{tad}_{\mathrm{ghost}}''$. The second derivative kills the constant direct ghost arch. `OctoberBareVectorTadpole.lean` proves both full vector bounds for the original `upperJet` and the fixed-vector-arch bound. Its clean kernel replay and the scalar derivative replay use only propositional extensionality, classical choice and quotient soundness.
 
 [Four kernel checks](regulator_tadpole_derivative_replay.json) · [Exact truncated-polynomial check](check_wilson_tadpole_derivative.py)
+
+On the submitted annulus $\mathrm{orbShell}(\mu)=\{k:\mu<|k|\le1\}$, the source measure is $\mathrm{cartWeight}\,d^4k=(2\pi)^{-4}d^4k$. The two radial majorants have the exact integrals
+
+$$
+\frac{2\pi^2}{(2\pi)^4}\int_\mu^1 r^3 r^{-2}\,dr
+=\frac{1-\mu^2}{16\pi^2},
+\qquad
+\frac{2\pi^2}{(2\pi)^4}\int_\mu^1 r^3\mu^{20} r^{-24}\,dr
+=\frac{1-\mu^{20}}{160\pi^2}.
+$$
+
+The norm of the normalized determinant-weighted tadpole integral is at most
+
+$$
+\frac{B(1-\mu^2)}{64\pi^2}+
+\frac{K_G(1-\mu^{20})}{320\pi^2}.
+$$
+
+The vector, ghost and determinant-weighted tadpole shell integrals therefore each have coefficient zero after division by $\log(\mu^{-1})$ and passage to $\mu\downarrow0$. The kernel proof in `OctoberBareTadpoleShell.lean` establishes Bochner integrability of both original channels and all three limits for the half-open annulus used in the frozen determinant. [Source radial measure and annulus](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Next/STATIONARY/OneLoop/MomentumIntegral.lean#L169-L215)
+
+[Annular tadpole proof](OctoberBareTadpoleShell.lean) · [Kernel receipt](tadpole_shell_replay.json)
