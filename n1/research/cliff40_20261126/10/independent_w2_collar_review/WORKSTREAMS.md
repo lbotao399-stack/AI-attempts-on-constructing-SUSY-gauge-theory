@@ -59,3 +59,7 @@ For a separately factored signed weight on the original normalized law, the veri
 ### Testing the conditional-envelope shortcut
 
 In the finite pure Wilson benchmark there are exterior configurations with three positive and three negative staples at a chosen link. The resulting conditional density is Haar, and full support makes the near-canceling cases relevant to the uniform essential supremum for any finite coupling. This does not disprove typical-history bounds or the actual W5 law. A separate crossing-weight result relates the exact Pfaffian sign partition to a sufficient signed collar reserve; the required weighted probabilities have not been supplied by either benchmark.
+
+### Rooted coefficient summability
+
+A weighted tree bound now gives an explicit sufficient price for the bad contribution, provided the actual labelled connected coefficients and complete root/connector reads are supplied. The exact order-two common-latent counterexample shows why a volume-uniform total-mark collar does not give spatial rooted summability. A separate finite pure-Wilson calculation bounds the favorable, nearly aligned staple case but leaves an exceptional-history probability to control. None is an estimate of the complete interacting tagged law.
