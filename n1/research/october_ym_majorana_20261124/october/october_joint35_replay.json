@@ -1,0 +1,244 @@
+{
+  "status": "passed",
+  "submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "lean": "4.32.0",
+  "source_objects": {
+    "submission": {
+      "objects": 9470,
+      "manifest_sha256": "3ae3f2a344341cb257af73d0c9c78f2aba2e98e6a7b95b37d098dbd854353137"
+    },
+    "committee": {
+      "objects": 43,
+      "manifest_sha256": "d37e55de3692d0bde7678d11ffb3b8b6a6c6dd9f1073f420c7b62c7662b91d89"
+    }
+  },
+  "kernel_replacement_source_sha256": "fd5aae380b48ab15946e334758314e62ecbb3c50baa3a7cdaaee264cad3e67ca",
+  "joint32_receipt_sha256": "8a3d9209d1a4a4e07d6f2aeecdcea736c43c50936e0bb79cd749813a62e09b62",
+  "modules": {
+    "OctoberInverseTrialDistance": {
+      "source_sha256": "a05d471a07c2a6ba8dbb325b1c6afe425700b8f79c82ff9a0d93d9662fa60c19",
+      "object_sha256": "6793509dabf06e7262f42e280145c7bbc38801feea47880c0ca452b9b5534731",
+      "log_sha256": "452b8feba62df310a9aaa81d82819b8dd61704ebe89c908b49403724132c7cab",
+      "local_import_objects_sha256": {},
+      "axioms": {
+        "YM.PhysicalNext.Repeat.Muse.Contest.OctoberInverse.scalar_distance": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YM.PhysicalNext.Repeat.Muse.Contest.OctoberInverse.track_sharp": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YM.PhysicalNext.Repeat.Muse.Contest.OctoberInverse.track": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "OctoberInverseTrialUniqueness": {
+      "source_sha256": "974a5be5458028fd6644e8d1d68ded71ca2757bacb3b3473baa3c94bcbab33e9",
+      "object_sha256": "a934d758f712e914d47331c65e3720f9ba9efceb9cde558bad1cfe51bd53acaf",
+      "log_sha256": "223a7dac5bba62c7ed242adcb99d2fded3e3a7f86d7d0e5771b851d761266789",
+      "local_import_objects_sha256": {
+        "OctoberInverseTrialDistance": "6793509dabf06e7262f42e280145c7bbc38801feea47880c0ca452b9b5534731"
+      },
+      "axioms": {
+        "YM.PhysicalNext.Repeat.Muse.Contest.OctoberInverse.transported_residual": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YM.PhysicalNext.Repeat.Muse.Contest.OctoberInverse.one": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "OctoberRallyPicard": {
+      "source_sha256": "5b679370abb8ec78e73f37b393243aa6ec9ef819ea921c20c25a9a13b6c4f6a2",
+      "object_sha256": "36911c82dbe4321d2342771aa45c2d2d0c9deca4df2dd831ae449c6d21682071",
+      "log_sha256": "efb6d7b4f406607a6dd0afac987a510dff4df467a506d5c098f2a9ee4381459d",
+      "local_import_objects_sha256": {},
+      "axioms": {
+        "YM.FullVolume.Amp.Rally.OctoberInverse.payable": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YM.FullVolume.Amp.Rally.OctoberInverse.errors": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YM.FullVolume.Amp.Rally.OctoberInverse.picard": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "OctoberJoint35Replay": {
+      "source_sha256": "2b65ed8c6a82b3428bff5620e42cc5fd20a480d4f5bd3b5775490c1657ed059c",
+      "object_sha256": "9b6c9b6090a35cd44009efe3b62f1a05c0124f1a2049ecd3d6ccaac3afaaf889",
+      "log_sha256": "cfd2fbd10a1694f24c0785d7f288d28810cff2d7108f12ae2011205073e0f44a",
+      "local_import_objects_sha256": {
+        "OctoberJoint32Replay": "adf1928d0ed4e25d7174c686da7ae9329882e0f4c1be55cacc2733d63401c032",
+        "OctoberInverseTrialUniqueness": "a934d758f712e914d47331c65e3720f9ba9efceb9cde558bad1cfe51bd53acaf",
+        "OctoberRallyPicard": "36911c82dbe4321d2342771aa45c2d2d0c9deca4df2dd831ae449c6d21682071"
+      },
+      "axioms": {},
+      "kernel": {
+        "declarations": 100494,
+        "external": 14441,
+        "replaced": 35,
+        "aliases": 0
+      },
+      "matched_originals": [
+        [
+          "YangMills.jointExistence",
+          "OctoberRecovery.joint"
+        ],
+        [
+          "YangMills.constructed",
+          "OctoberRecovery.detailed_construction"
+        ],
+        [
+          "YangMills.su2Simple",
+          "OctoberRecovery.su2_simple"
+        ],
+        [
+          "YangMills.su2Theory",
+          "OctoberRecovery.su2_theory"
+        ],
+        [
+          "YM.Nonperturbative.existence",
+          "OctoberRecovery.analytic_existence"
+        ],
+        [
+          "YM.Nonperturbative.continuum",
+          "OctoberRecovery.continuum"
+        ],
+        [
+          "YM.Nonperturbative.continuum_with_position_tests",
+          "OctoberRecovery.continuum_with_position_tests"
+        ],
+        [
+          "YM.Contacts.Solstice.celestial",
+          "OctoberRecovery.celestial"
+        ],
+        [
+          "YM.Pert.Position.finite_leading",
+          "OctoberRecovery.finite_leading"
+        ],
+        [
+          "YM.Pert.Position.normalized_four",
+          "OctoberRecovery.normalized_four"
+        ],
+        [
+          "YM.Pert.Parity.parityEndpoint",
+          "OctoberRecovery.parityEndpoint"
+        ],
+        [
+          "YM.Pert.Parity.low_read",
+          "OctoberRecovery.low_read"
+        ],
+        [
+          "YM.Pert.Asymptotics.comparison",
+          "OctoberRecovery.regulator_comparison"
+        ],
+        [
+          "YM.SharpGram.habitat",
+          "OctoberRecovery.Sharp.habitat"
+        ],
+        [
+          "YM.SharpGram.inletFirst",
+          "OctoberRecovery.Sharp.inlet"
+        ],
+        [
+          "YM.SharpGram.outletFirst",
+          "OctoberRecovery.Sharp.outlet"
+        ],
+        [
+          "YM.Independent.Core.point",
+          "OctoberRecovery.core_point"
+        ],
+        [
+          "YMReview.Acceptance.combined_acceptance",
+          "OctoberRecovery.combined"
+        ],
+        [
+          "YMReview.OPE.constructed",
+          "OctoberRecovery.ope"
+        ],
+        [
+          "YM.Stationary.haloRate",
+          "OctoberRecovery.Stationary.haloRate"
+        ],
+        [
+          "YM.Stationary.poleSpin",
+          "OctoberRecovery.Stationary.momentum_pole"
+        ],
+        [
+          "YM.Stationary.pouring",
+          "OctoberRecovery.Stationary.pouring"
+        ],
+        [
+          "YM.Independent.constructionRun",
+          "OctoberRecovery.source_run_selection"
+        ],
+        [
+          "YMReview.Acceptance.accepted_of_source",
+          "OctoberRecovery.accepted_from_source_witness"
+        ],
+        [
+          "YM.Stationary.absoluteGeode",
+          "OctoberRecovery.Stationary.absoluteGeode"
+        ],
+        [
+          "YM.Next.Rank.integral_budget",
+          "OctoberRecovery.Rank.integral_budget"
+        ],
+        [
+          "YM.Next.Rank.Axial.charged_integral",
+          "OctoberRecovery.Axial.charged_integral"
+        ],
+        [
+          "YM.Next.Rank.Axial.elimination",
+          "OctoberRecovery.Axial.elimination"
+        ],
+        [
+          "YM.Next.Rank.numerator",
+          "OctoberRecovery.Rank.numerator"
+        ],
+        [
+          "YM.Next.Rank.vacuum_bound",
+          "OctoberRecovery.Rank.vacuum_bound"
+        ],
+        [
+          "YM.Next.Rank.determinant",
+          "OctoberRecovery.Rank.determinant"
+        ],
+        [
+          "YM.Holder.finite_lip",
+          "OctoberRecovery.Chronological.finite_lip"
+        ],
+        [
+          "YM.PhysicalNext.Repeat.Muse.Contest.track",
+          "YM.PhysicalNext.Repeat.Muse.Contest.OctoberInverse.track"
+        ],
+        [
+          "YM.PhysicalNext.Repeat.Muse.Contest.one",
+          "YM.PhysicalNext.Repeat.Muse.Contest.OctoberInverse.one"
+        ],
+        [
+          "YM.FullVolume.Amp.Rally.payable",
+          "YM.FullVolume.Amp.Rally.OctoberInverse.payable"
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "status": "passed",
+  "submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "lean": "4.32.0",
+  "source_objects": {
+    "submission": {
+      "objects": 9470,
+      "manifest_sha256": "3ae3f2a344341cb257af73d0c9c78f2aba2e98e6a7b95b37d098dbd854353137"
+    },
+    "committee": {
+      "objects": 43,
+      "manifest_sha256": "d37e55de3692d0bde7678d11ffb3b8b6a6c6dd9f1073f420c7b62c7662b91d89"
+    }
+  },
+  "modules": {
+    "OctoberSummableShooting": {
+      "source_sha256": "4a1272f560cb5f76cec4c60b169dc6b82dd6d272296962fd97f0c681b28deb51",
+      "object_sha256": "19675864f1496741a44540bc39c9c03212c5edc160ae23e4bc5e5befdd7f9898",
+      "log_sha256": "b4894caf6ea659933de874c1a7544e8cb85178e77a1a3b0e4450c45cc465f163",
+      "axioms": {
+        "OctoberRecovery.Shooting.unit_stage": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Shooting.unit_paid": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Shooting.funded": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "log": [
+        "'OctoberRecovery.Shooting.unit_stage' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'OctoberRecovery.Shooting.unit_paid' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'OctoberRecovery.Shooting.funded' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "local_import_objects_sha256": {
+        "OctoberSelection": "511f0314797d4d6d06955444b75beb4221ef37618a732dfaa4d2463e2872540e"
+      },
+      "submission_import_objects_sha256": {
+        "YM.FullVolume.Gain.Quotes": "9270dc98960443e1b76db8cea6a0fbca1793382838238482bc5dd8121cd8ce64"
+      }
+    }
+  }
+}
