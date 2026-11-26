@@ -161,3 +161,5 @@ $$
  \le (2\alpha^\theta)^{|X|}
 $$
 eventually, since $\alpha\le1$. Replacing $\alpha$ by $2\alpha^\theta$ in the rooted bound yields the corresponding uniform $L^p$ statement for these activities and their normalized pushes.
+
+Lean checks both the original order-and-power purchase and the lower bound on the forecast credit at every funded stage. [Funded inequalities](OctoberFundedMinorSlots.lean)
