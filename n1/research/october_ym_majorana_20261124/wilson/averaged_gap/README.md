@@ -8,6 +8,8 @@ With $z=b\beta$ and $-k/\beta\le m\le0$, the full conditional joint inverse has 
 
 For the sampled joint theory at $\beta=4\log N/K$ and $z_1=b\beta$, the first absolute moment of the projected propagator at separation $l$ is bounded by $C(e^{-cl}+e^{-c\beta^3})$ for every fixed $b,k>0$ and $-k/\beta\le m\le0$. At $m=-k/\beta$ the negative logarithm of the probability of a negative eigenvalue of the Hermitian second Schur part lies between $c\beta^3$ and $C\beta^3$. [Sampled source and rare-event proofs](sampled_running_source.md) · [Independent AI review](sampled_running_source_review.md)
 
+Expanding on-site mass pairs on the actual defective rectangles removes the distance-independent term from the sampled propagator and every fixed odd–odd source bound. At physical logarithmic running the result is $C_j e^{-cl}$ on a fixed mass interval containing zero. [Pfaffian path proof](sampled_defect_expansion.md) · [Exact sign replay](check_defect_paths.py) · [Independent AI review](sampled_defect_expansion_review.md)
+
 ### Operator averaged before diagonalization
 
 On the $144^4\to48^4\to16^4$ torus, the one-link adjoint mean is the ratio $I_3(z)/I_1(z)$ of modified Bessel functions, continued by zero at the origin. A pair of shortest paths contributes this ratio to the power of the number of links belonging to exactly one path. This integrates the gauge law exactly. Numerical diagonalization uses both sets of 81 aliases, 495 charged and 1,320 neutral momentum representatives. The smallest Hermitian eigenvalues below are rounded to nine decimal places. The largest retained eigenpair residual was below $5\,10^{-15}$. [Path integral and cell certificate](conditional_coarse_gap_review.md) · [Full numerical record](b08-flat144.json)
