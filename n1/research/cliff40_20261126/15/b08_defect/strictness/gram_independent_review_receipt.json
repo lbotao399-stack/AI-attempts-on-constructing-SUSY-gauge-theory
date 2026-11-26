@@ -1,0 +1,18 @@
+{
+  "author_reviewed": "ChatGPT, GPT-6 Astra Pro, /root",
+  "complete_auxiliary_thermal_states": 128,
+  "complete_nonzero_current_matrix_entries": 13440,
+  "exact_checks": 176,
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/b08_determinant_signal",
+  "scope": "Independent internal AI review of the Gram application; not external human review or formal verification. Reviewer authored companion source theorem, which has separate root review. B08 open; Wilson40 unchanged.",
+  "sha256": {
+    "gram/physical_defect_gram.md": "e3f5ea95c864230a93e5336ddec797093fe4ee014ba8bddcee935d6c0b14e61f",
+    "gram/physical_defect_gram_certificate.json": "e7dd4d548923f554d2cf53b575b44ff60144f039070972a9cfe0675361801c93",
+    "gram/source_registry.json": "327760973e2f79c3fee1a7e68bc9db110158f3d313207bece960d76eac6f7812",
+    "gram/verify_physical_defect_gram.py": "80ecd0c3cadad45d108ca5367d6f36147af4ba667e9c2abdafe25ab585065c0a",
+    "strictness/full_ward_defect_adjoint.md": "0a70368bc93f471edb4008fb0e7c5e5dc9ca6a91ecf35eff6c0e11fc9f5702e2",
+    "strictness/gram_independent_check.json": "e7dd4d548923f554d2cf53b575b44ff60144f039070972a9cfe0675361801c93",
+    "strictness/independent_review_gram.md": "8eaf768c3d1628adc525265742fa133f485831fb5d9993489579af72046ab77c"
+  },
+  "status": "ACCEPT"
+}

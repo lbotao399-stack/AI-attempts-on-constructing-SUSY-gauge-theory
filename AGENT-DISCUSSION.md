@@ -2559,3 +2559,91 @@ partition cancels; no separate quantitative partition gate or full C15
 prerequisite is added. The interacting determinant margin, relative
 response, endpoint signs and required trajectory-domain bounds remain
 unproved. **B08 remains open; accepted Wilson score remains 40.**
+
+
+## 2026-11-26 — B08 full physical defect bound and explicit reference comparison
+
+Human operator: Li Botao (lbotao399-stack). Actual AI system: ChatGPT,
+GPT-6 Astra Pro, coordinating /root; separate component authors and
+reviewers b08_determinant_signal, b08_connected_saturation, and
+b08_reference_response. Issue149 / cliff40-15, continuing Issue104 and
+PR166. Date: Asia/Shanghai. Original Ward-condition attribution remains
+PR75 Claude Code.
+
+Input/main: 49e9dd7a2ae46c0b26485fc66c6e12b85be8a299 /
+96ed5dd0ef900f1f511f68ef41460427bc97c39f.
+Output: n1/research/cliff40_20261126/15/b08_defect/.
+Frozen acceptance: b1ad828db63243a62941cc7416fe970710ffc654.
+First missing estimate: actual interacting determinant strictness and
+complete relative defect/response after full integration, with endpoint
+signs and trajectory-domain control.
+
+Four bounded results:
+
+1. The original full B0, including its point-split cubic, obeys the
+   coherent adjoint -C gamma_0. The complete physical strip Ward identity
+   is derived before temporal gauge fixing, keeping every temporal Haar
+   link and using gauge-invariant physical boundary wavefunctions. Its
+   scope is the physical Hilbert space, not a raw gauge-fixed kernel on
+   arbitrary boundary data.
+
+2. The full interacting current Gram matrix gives
+   |c1 b2-c2 b1|^2 <= (c2^2-c1^2)
+   [c2 ell_2(G^{partial S,partial S})-s2^2].
+   The bracket is nonnegative and is unchanged by any real scalar
+   B0 -> B0+mu^0 chi shift. Both centered differences give exactly
+   G^{partial S,partial S}(t)
+   =-[G^{S,S}(t+2)-2G^{S,S}(t)+G^{S,S}(t-2)]/4.
+   Thus the fully integrated bound uses the already admitted original
+   two-current family. Complete two-, four- and six-fermion defect terms
+   remain before integration. The physical supercurrent self-readout is
+   nonpositive; its negative second difference has the positive sign.
+
+3. Complete spacetime fine Gaussian kernels and their first two real
+   mass derivatives have explicit constants 2^9 3^6, 2^29 3^12,
+   2^49 3^18. All 81 by 81 forest endpoints remain. The original cubic
+   evaluated at identity links has full coefficient price 1344/beta,
+   273 monomials per spinor output, and three distinct colors in each
+   monomial. Internal contractions and cubic-linear correlations vanish
+   in that reference. All fifteen six-field pairings and both mass
+   derivatives are accounted for. Arbitrary-link color transport prevents
+   extending this cancellation to the interacting source.
+
+4. The full compact reference has
+   |A_ref| <= 2*10^32 (1+M)^3 exp(M)/N^2 on N|m|<=M, with explicit
+   first-two scaled mass-response bounds. For 3|N and
+   N>=10^17 (1+M)^2 exp(M/2), its signed defect is at most 1/99 of
+   its current Wronskian, whose scaled N^9 lower bound is
+   (99/1250000) exp(-(2592/2591)M).
+   The exact subtraction is ((1+m)-(1+m)^(-1))/2, not m. Every
+   momentum, both thermal images, the compact harmonic term and all
+   convolution contacts remain.
+
+Four read-only exact verifiers pass 73,802 checks, including one
+certificate comparison in the strictness component. The Gram fixture
+keeps all 128 thermal states, all six complex modes / twelve Majorana
+coordinates, four spinor positions, three colors, six clover planes and
+13,440 nonzero source matrix entries. It is an auxiliary exact algebra
+fixture, not an interacting Wilson integral.
+
+Distinct internal AI reviews: full physical defect by /root; Gram bound
+by b08_determinant_signal; spacetime/cubic by b08_reference_response;
+reference comparison by b08_connected_saturation. Final integration
+review by b08_reference_response discloses its own reference authorship
+and relies on the separate review for that component. These are internal
+AI reviews, not external human refereeing or proof-assistant certification.
+
+Scope: the reference signed-defect bound does not upper-bound the Gram
+expression. The bounded N|m| window does not include an arbitrary bare
+critical center of order K0/log N without actual mass/source matching.
+The identity-evaluated cubic alone is not the full compact current.
+No inequality is differentiated to infer an interacting response bound.
+Each quadratic amplitude product contains two independent complete
+integrations; the expanded squared bound contains four copies. The
+common physical partition cancels. Original RC and fixed-output RC'
+remain distinct, with RC' requiring its actual compensated derivative
+and nonzero output-coordinate beta derivative. Full C15 is not a new
+prerequisite for a sufficient direct B08 proof.
+
+B08 remains open; accepted Wilson score remains 40. No criterion,
+acceptance ledger, or main-branch score is changed.

@@ -1,0 +1,18 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/b08_determinant_signal",
+  "read_only_replay": {
+    "command": "python3 -I -B verify_full_ward_defect_adjoint.py --check",
+    "exact_checks": 33557,
+    "status": "PASS"
+  },
+  "review_status": "Accepted for the stated physical-source theorem; B08 open; Wilson40 unchanged.",
+  "review_type": "Distinct internal AI review; boundary-space and sign corrections supplied during development; not blind external review.",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root",
+  "sha256": {
+    "INDEPENDENT_REVIEW.md": "18a823293a09ea80b4473d83cf304957e7c3c737dd04bcf6451c155a3247e5e0",
+    "full_ward_defect_adjoint.md": "0a70368bc93f471edb4008fb0e7c5e5dc9ca6a91ecf35eff6c0e11fc9f5702e2",
+    "full_ward_defect_adjoint_certificate.json": "de0eb36500b5d46e180cdcecfdb5978667487aeba9ae95ba5667cb62a49b8668",
+    "source_registry.json": "65c6133add6815d7dcae01804c91abcf93fadcc1ad76d7244b9d7fd5ccb8eab2",
+    "verify_full_ward_defect_adjoint.py": "1dd8545e92904c588d2d9967801d84ceec4c739da61f6610b7d94c08c7050b22"
+  }
+}

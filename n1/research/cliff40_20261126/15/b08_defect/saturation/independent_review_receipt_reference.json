@@ -1,0 +1,47 @@
+{
+  "accepted_wilson_score": 40,
+  "analytic_review": [
+    "signed-mass dispersion and spatial periodic thermal denominator",
+    "all momenta and coincident contacts",
+    "full torus convolution constants and first two real mass derivatives",
+    "all 81 by 81 original forest endpoints",
+    "original cubic coefficient and full six-field Wick/color identity",
+    "all mass-product derivative placements and exact bare-beta prefactor",
+    "identity-background versus full compact and interacting two-coarse scope"
+  ],
+  "author_of_reviewed_component": "ChatGPT, GPT-6 Astra Pro, /root/b08_connected_saturation",
+  "authorship_disclosure": "Reviewer authored the preceding imported reference_mass_jets.md, which had separate prior reviews; reviewer did not author this new saturation component. This receipt is not a review of the reviewer-authored new reference component.",
+  "b08_status": "open",
+  "decision": "accepted within stated scope; no corrections required",
+  "human_operator": "Li Botao",
+  "published_input": "49e9dd7a2ae46c0b26485fc66c6e12b85be8a299",
+  "read_only_replay": {
+    "command": "python3 -I -B b08-defect-20261126/saturation/verify_spacetime_two_jet_sources.py --check",
+    "exact_checks": 39051,
+    "exit_code": 0,
+    "pinned_sources": 6,
+    "six_field_pairings": {
+      "all": 15,
+      "all_crossing": 6,
+      "color_allowed": 1
+    },
+    "status": "PASS"
+  },
+  "review_sha256": {
+    "independent_review_reference.md": "bb24b9c6b2855e2b66f3adcd7e38a63282c0aaf0f1d5e466a7551150bc237606"
+  },
+  "reviewed_sha256": {
+    "source_registry.json": "1cd0a96b3908e8ac0df525f93579ac59c4e9ecbe1d85e439d5fe00d3e3652377",
+    "sources/all_slab_majorana_transfer.md": "f8501a10badae173cfc3708bfc841ac4042108e7fca0bc33caf35f2a36cd6656",
+    "sources/complete_nonlinear_source_domain.md": "90208520ec4fb236063b515709ca109f388a2cb2f9c9dff2fb257e9a4f1b489f",
+    "sources/current_and_ward.md": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+    "sources/reference_mass_jets.md": "658963b817d21a49384f8fae78bd546b55cef484e7e3cc40c3a74543c803926e",
+    "sources/relative_gaussian_ward_response.md": "e5e61b677f626bfea75e84738d240e0a7359c1e6292e2e1d3cf031d43650e919",
+    "sources/thermal_gram_bounds.md": "3f05c0374ab8a8b46cedecb363a84ca8b610840f4da47133adc5e0515b43b6f8",
+    "spacetime_two_jet_sources.md": "cc035f3e4bc5c29e288b13356a5d58009d2448ff71b6ed5ffdc923f9365c8c18",
+    "spacetime_two_jet_sources_certificate.json": "bf3097de8c0d1637f51f00d4759c9692951020febaff5fddb4721e1f8242a8c3",
+    "verify_spacetime_two_jet_sources.py": "e6e8d0cf489dacc870ee24a5ba76282bf9beb95b5099e7f6d804c4e6142f6a2e"
+  },
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/b08_reference_response",
+  "scope": "Complete identity-reference kernels and identity-evaluated original cubic; no full interacting defect Gram bracket, determinant margin, output-coupling slope, trajectory-domain or B08 closure."
+}

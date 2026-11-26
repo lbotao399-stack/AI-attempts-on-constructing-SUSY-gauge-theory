@@ -1,0 +1,200 @@
+{
+  "accepted_wilson_score": 40,
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/b08_connected_saturation",
+  "b08_status": "open",
+  "checks": {
+    "actual_axis_dispersion": 3,
+    "all_eighty_one_forest_aliases": 1,
+    "all_forest_endpoint_pairs": 1,
+    "all_linear_source_cubic_correlations_zero": 3,
+    "all_original_gamma_rows": 16,
+    "all_site_complete_23_convolution": 2258,
+    "all_site_complete_33_convolution": 2258,
+    "charge_clifford": 4,
+    "charge_skew": 1,
+    "charge_unitary": 1,
+    "coincident_full_thermal_price": 1,
+    "complete_12_coordinate_axis_inverse": 18,
+    "complete_axis_real_mass_jet": 36,
+    "complete_cubic_color_content": 6552,
+    "complete_fourier_reality_cancellation": 243,
+    "complete_one_direction_forest_alias_sum": 1,
+    "complete_six_field_signal_constant": 3,
+    "complete_transverse_modulus": 1,
+    "dispersion_gap_identity": 1,
+    "entire_four_spinor_cubic_price": 6,
+    "entire_torus_12_coordinate_inverse_and_jets": 243,
+    "entire_torus_majorana_orientation": 243,
+    "every_actual_thermal_mode_retained": 6561,
+    "every_forest_coordinate_endpoint_distance": 702,
+    "every_internal_cubic_contraction_zero": 19656,
+    "every_original_cubic_monomial": 24,
+    "every_original_cubic_row_norm": 24,
+    "exact_four_dimensional_shell": 24,
+    "first_real_jet_constant": 1,
+    "full_adjoint_entry_price": 3,
+    "full_axis_numerator": 3,
+    "full_clifford": 16,
+    "full_cubic_spin_entry_price": 8,
+    "full_original_color_bracket": 9,
+    "full_six_field_pairing_inventory": 1,
+    "full_six_field_wick_sign": 1,
+    "full_spacetime_constant": 1,
+    "nonidentity_original_source_scope_negative_control": 1,
+    "original_cubic_beta_prefactor": 5,
+    "original_forest_distance": 64,
+    "periodic_denominator_constant": 1,
+    "published_input_revision": 6,
+    "second_real_jet_constant": 1,
+    "shell_majorant": 24,
+    "signed_mass_gap_identity": 1,
+    "source_bytes": 6,
+    "source_git_blob": 6,
+    "source_sha256": 6,
+    "three_region_constants": 1,
+    "transverse_gap_constant": 1
+  },
+  "details": {
+    "complete_fourier_fixture": {
+      "fine_modes": 81,
+      "fine_period": 3,
+      "fine_sites": 81,
+      "full_majorana_coordinates": 972,
+      "mass_orders": [
+        0,
+        1,
+        2
+      ],
+      "scope": "Complete finite algebra fixture; source-signal theorem uses N>=12."
+    },
+    "complete_original_cubic_fixtures": [
+      {
+        "center_time": 0,
+        "full_majorana_coordinates": 972,
+        "period": 3,
+        "source_monomials_per_output_row": [
+          273,
+          273,
+          273,
+          273
+        ]
+      },
+      {
+        "center_time": 2,
+        "full_majorana_coordinates": 972,
+        "period": 3,
+        "source_monomials_per_output_row": [
+          273,
+          273,
+          273,
+          273
+        ]
+      },
+      {
+        "center_time": 0,
+        "full_majorana_coordinates": 15552,
+        "period": 6,
+        "source_monomials_per_output_row": [
+          273,
+          273,
+          273,
+          273
+        ]
+      },
+      {
+        "center_time": 5,
+        "full_majorana_coordinates": 15552,
+        "period": 6,
+        "source_monomials_per_output_row": [
+          273,
+          273,
+          273,
+          273
+        ]
+      },
+      {
+        "center_time": 0,
+        "full_majorana_coordinates": 248832,
+        "period": 12,
+        "source_monomials_per_output_row": [
+          273,
+          273,
+          273,
+          273
+        ]
+      },
+      {
+        "center_time": 11,
+        "full_majorana_coordinates": 248832,
+        "period": 12,
+        "source_monomials_per_output_row": [
+          273,
+          273,
+          273,
+          273
+        ]
+      }
+    ],
+    "full_torus_convolution_fixtures": [
+      {
+        "all_pairs_per_convolution": 6561,
+        "all_sites": 81,
+        "period": 3
+      },
+      {
+        "all_pairs_per_convolution": 65536,
+        "all_sites": 256,
+        "period": 4
+      },
+      {
+        "all_pairs_per_convolution": 390625,
+        "all_sites": 625,
+        "period": 5
+      },
+      {
+        "all_pairs_per_convolution": 1679616,
+        "all_sites": 1296,
+        "period": 6
+      }
+    ],
+    "nonidentity_repeated_color_monomials": 112,
+    "original_one_axis_fixtures": [
+      {
+        "axis": 0,
+        "b": "2593/2592",
+        "boundary_sign": -1,
+        "exp_negative_energy": "2592/2593",
+        "period": 6
+      },
+      {
+        "axis": 0,
+        "b": "2591/2592",
+        "boundary_sign": -1,
+        "exp_negative_energy": "2591/2592",
+        "period": 6
+      },
+      {
+        "axis": 1,
+        "b": "2",
+        "boundary_sign": 1,
+        "exp_negative_energy": "3/2 - sqrt(5)/2",
+        "period": 6
+      }
+    ],
+    "pinned_sources": 6,
+    "six_field_pairings": {
+      "all": 15,
+      "all_crossing": 6,
+      "color_allowed": 1
+    }
+  },
+  "exact_checks": 39051,
+  "human_operator": "Li Botao",
+  "scope": "Complete identity-reference spacetime kernels, first two real mass jets, and original identity-evaluated cubic source; no full interacting coarse defect bracket bound.",
+  "sha256": {
+    "source_registry.json": "1cd0a96b3908e8ac0df525f93579ac59c4e9ecbe1d85e439d5fe00d3e3652377",
+    "spacetime_two_jet_sources.md": "cc035f3e4bc5c29e288b13356a5d58009d2448ff71b6ed5ffdc923f9365c8c18",
+    "verify_spacetime_two_jet_sources.py": "e6e8d0cf489dacc870ee24a5ba76282bf9beb95b5099e7f6d804c4e6142f6a2e"
+  },
+  "status": "PASS"
+}

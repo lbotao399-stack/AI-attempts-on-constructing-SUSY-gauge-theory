@@ -1,0 +1,50 @@
+[
+  {
+    "file": "sources/reference_mass_jets.md",
+    "path": "n1/research/cliff40_20261126/15/b08_signal/reference/reference_mass_jets.md",
+    "ref": "49e9dd7a2ae46c0b26485fc66c6e12b85be8a299",
+    "git_blob": "45467a8107fa3cdcc4e1845bd714068482acca85",
+    "bytes": 19685,
+    "sha256": "658963b817d21a49384f8fae78bd546b55cef484e7e3cc40c3a74543c803926e"
+  },
+  {
+    "file": "sources/thermal_gram_bounds.md",
+    "path": "n1/research/cliff40_20261126/15/b08_relative/free_gram/thermal_gram_bounds.md",
+    "ref": "49e9dd7a2ae46c0b26485fc66c6e12b85be8a299",
+    "git_blob": "97ad2d209a40d53f2419a73fef257c0ac46afa58",
+    "bytes": 13463,
+    "sha256": "3f05c0374ab8a8b46cedecb363a84ca8b610840f4da47133adc5e0515b43b6f8"
+  },
+  {
+    "file": "sources/relative_gaussian_ward_response.md",
+    "path": "n1/research/cliff40_20261126/15/b08_relative/relative/relative_gaussian_ward_response.md",
+    "ref": "49e9dd7a2ae46c0b26485fc66c6e12b85be8a299",
+    "git_blob": "267fb8eaeb3b962bd78bcf6d3f77daf4fcbb401a",
+    "bytes": 23476,
+    "sha256": "e5e61b677f626bfea75e84738d240e0a7359c1e6292e2e1d3cf031d43650e919"
+  },
+  {
+    "file": "sources/complete_nonlinear_source_domain.md",
+    "path": "n1/research/cliff40_20261126/15/b08_full/nonlinear/complete_nonlinear_source_domain.md",
+    "ref": "49e9dd7a2ae46c0b26485fc66c6e12b85be8a299",
+    "git_blob": "e179c5c7ce6c6007727ac2aed8ff59747e905983",
+    "bytes": 22866,
+    "sha256": "90208520ec4fb236063b515709ca109f388a2cb2f9c9dff2fb257e9a4f1b489f"
+  },
+  {
+    "file": "sources/current_and_ward.md",
+    "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+    "ref": "49e9dd7a2ae46c0b26485fc66c6e12b85be8a299",
+    "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+    "bytes": 17273,
+    "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+  },
+  {
+    "file": "sources/all_slab_majorana_transfer.md",
+    "path": "n1/research/cliff40_20261126/15/b08_signal/determinant/sources/all_slab_majorana_transfer.md",
+    "ref": "49e9dd7a2ae46c0b26485fc66c6e12b85be8a299",
+    "git_blob": "e43f6139774cd87ca54f764fa8f9705667c8726c",
+    "bytes": 17998,
+    "sha256": "f8501a10badae173cfc3708bfc841ac4042108e7fca0bc33caf35f2a36cd6656"
+  }
+]

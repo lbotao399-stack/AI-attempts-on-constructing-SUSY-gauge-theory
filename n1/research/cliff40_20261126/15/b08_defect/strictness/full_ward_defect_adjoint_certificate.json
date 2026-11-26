@@ -1,0 +1,148 @@
+{
+  "all_coherent_cubic_monomials": 4,
+  "all_coherent_source_monomials": 16,
+  "arithmetic": "Exact integer, rational and Gaussian-rational SymPy operations; no floating-point decisions",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/b08_determinant_signal; human operator Li Botao",
+  "complete_coherent_complex_modes": 2,
+  "complete_coherent_fock_states": 4,
+  "counts": {
+    "all_four_original_spinor_positions": 1,
+    "all_nine_original_cubic_support_sites": 1,
+    "all_three_original_adjoint_colors": 1,
+    "coherent_reflection_is_signed_permutation": 4,
+    "complete_coherent_density_hermitian_entries": 16,
+    "complete_coherent_density_hermitian_shape": 1,
+    "complete_coherent_density_positive": 4,
+    "complete_cubic_source_contact_nonzero": 1,
+    "complete_joint_coherent_source_adjoint_entries": 256,
+    "complete_joint_coherent_source_adjoint_shape": 16,
+    "complete_original_force_skew_matrix_entries": 15552,
+    "complete_original_force_skew_matrix_shape": 12,
+    "complete_point_split_force_reflection_entries": 15552,
+    "complete_point_split_force_reflection_shape": 12,
+    "entire_original_cubic_polynomial_reflection": 1820,
+    "exact_adjoint_link_determinant": 2,
+    "exact_adjoint_link_orthogonality_entries": 18,
+    "exact_adjoint_link_orthogonality_shape": 2,
+    "fermion_action_reflection_entries": 16,
+    "fermion_action_reflection_shape": 1,
+    "fixed_boundary_centered_difference_eigenfactor": 1,
+    "four_direction_dirac_reflection_entries": 64,
+    "four_direction_dirac_reflection_shape": 4,
+    "full_current_readout_one_sign_entries": 16,
+    "full_current_readout_one_sign_shape": 1,
+    "full_current_readout_two_sign_entries": 16,
+    "full_current_readout_two_sign_shape": 1,
+    "full_fixed_boundary_ward_word_adjoint": 12,
+    "full_physical_mass_cancellation": 1,
+    "immutable_source_bytes": 6,
+    "immutable_source_git_blob": 6,
+    "immutable_source_sha256": 6,
+    "noncommuting_original_link_fixture": 1,
+    "nonzero_point_split_cubic_term_retained": 1,
+    "original_incoming_force_is_right_derivative_entries": 27,
+    "original_incoming_force_is_right_derivative_shape": 3,
+    "six_plane_clover_reflection_entries": 96,
+    "six_plane_clover_reflection_shape": 6
+  },
+  "full_coherent_cubic_contact": [
+    [
+      "0",
+      "3/23",
+      "-1/46",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "-2*I/115",
+      "0",
+      "0",
+      "1/46"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "full_cubic_coefficient_sha256": "9159803511f6fb835c3753dd4aad2d2111d0de5c9a27f248fda1dfb2c13b676e",
+  "nonzero_cubic_monomials_by_output_spinor": [
+    455,
+    455,
+    455,
+    455
+  ],
+  "original_adjoint_colors": 3,
+  "original_cubic_support_sites": 9,
+  "original_hopping_directions": 4,
+  "original_majorana_coordinates_on_support": 108,
+  "original_output_spinor_positions": 4,
+  "proof_sha256": "0a70368bc93f471edb4008fb0e7c5e5dc9ca6a91ecf35eff6c0e11fc9f5702e2",
+  "scope": "Exact full-spinor/color local Wilson cubic reflection, complete coherent-source adjoints and contacts, fixed-boundary transfer-word algebra and mass cancellation. The analytic open-strip Ward proof is separate; no fixture establishes a uniform B08 estimate. Wilson40 unchanged.",
+  "source_registry_sha256": "65c6133add6815d7dcae01804c91abcf93fadcc1ad76d7244b9d7fd5ccb8eab2",
+  "sources": [
+    {
+      "bytes": 16773,
+      "file": "sources/physical_reflection.md",
+      "git_blob": "559730c22753e2559903b381b06d4f3cdb5af2f7",
+      "label": "physical_reflection",
+      "path": "n1/research/stage41_physical_20261125/mass/physical_ward_reflection_and_spectrum.md",
+      "ref": "96ed5dd0ef900f1f511f68ef41460427bc97c39f",
+      "sha256": "aa2a8bceea2a7e4cd742820abcd86bb15d84f74126b8be89b7c3e31b9524c53a"
+    },
+    {
+      "bytes": 17273,
+      "file": "sources/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "label": "current_and_ward",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "ref": "96ed5dd0ef900f1f511f68ef41460427bc97c39f",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 15791,
+      "file": "sources/original_b08_current.md",
+      "git_blob": "d816ea77ee0583dfcd8c400ff978b31adf7b27d1",
+      "label": "original_b08_current",
+      "path": "n1/research/team_20261124/b08/README.md",
+      "ref": "f88b6b493c9b0122facf9e8e0f131d9263e2319d",
+      "sha256": "4a4ef4451d67302acd0459a3a5a7083e6d8e35c72a7d69c22b1edf696b361f38"
+    },
+    {
+      "bytes": 23939,
+      "file": "sources/source_transfer_theorem.md",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "label": "source_transfer_theorem",
+      "path": "n1/research/stage25_20261124/source_transfer_theorem.md",
+      "ref": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "bytes": 17998,
+      "file": "sources/all_slab_majorana_transfer.md",
+      "git_blob": "e43f6139774cd87ca54f764fa8f9705667c8726c",
+      "label": "all_slab_majorana_transfer",
+      "path": "n1/research/continuum_20261124/all_slab_majorana_transfer.md",
+      "ref": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a",
+      "sha256": "f8501a10badae173cfc3708bfc841ac4042108e7fca0bc33caf35f2a36cd6656"
+    },
+    {
+      "bytes": 17900,
+      "file": "sources/physical_current_discrete_wronskian.md",
+      "git_blob": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+      "label": "published_full_current_wronskian",
+      "path": "n1/research/cliff40_20261126/15/b08_signal/determinant/physical_current_discrete_wronskian.md",
+      "ref": "49e9dd7a2ae46c0b26485fc66c6e12b85be8a299",
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528"
+    }
+  ],
+  "status": "PASS",
+  "sympy_version": "1.14.0",
+  "verifier_sha256": "1dd8545e92904c588d2d9967801d84ceec4c739da61f6610b7d94c08c7050b22"
+}

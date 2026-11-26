@@ -1,0 +1,29 @@
+{
+  "details": {
+    "all_current_matrix_elements": 13440,
+    "clover_planes": 6,
+    "colors": 3,
+    "complex_fermion_modes": 6,
+    "current_only_positive_bracket": "11635721408737052858752399100331135231799948810353722754153671545520060985701296515203644063270656/668239682399425720829926070268238388270802270627592238439631673442650600897437496642560791015625",
+    "fixture_scope": "Auxiliary complete finite thermal algebra, not an interacting Wilson integral.",
+    "full_auxiliary_gauge_states": 2,
+    "full_occupation_states": 64,
+    "immutable_sources": 4,
+    "nonzero_three_bit_source_transitions_retained": true,
+    "original_majorana_coordinates": 12,
+    "period": 15,
+    "source_gram_determinant": "8020736390404725433333897343874205367444588704227905141793000060957032405792211969532700312813433617950162572900470148731606973940321293235519488/546258732887510933465339917088587405679964760370035865374832598271178077305082960319894953410248523983075316193130298333053928727977752685546875",
+    "spinor_entries": 4,
+    "time": 5,
+    "total_thermal_states": 128
+  },
+  "exact_checks": 176,
+  "scope": "Actual-model analytic Gram inequality with an auxiliary exact finite algebra replay; B08 open, Wilson40 unchanged.",
+  "sha256": {
+    "../strictness/full_ward_defect_adjoint.md": "0a70368bc93f471edb4008fb0e7c5e5dc9ca6a91ecf35eff6c0e11fc9f5702e2",
+    "physical_defect_gram.md": "e3f5ea95c864230a93e5336ddec797093fe4ee014ba8bddcee935d6c0b14e61f",
+    "source_registry.json": "327760973e2f79c3fee1a7e68bc9db110158f3d313207bece960d76eac6f7812",
+    "verify_physical_defect_gram.py": "80ecd0c3cadad45d108ca5367d6f36147af4ba667e9c2abdafe25ab585065c0a"
+  },
+  "status": "PASS"
+}

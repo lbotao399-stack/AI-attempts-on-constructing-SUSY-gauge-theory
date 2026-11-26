@@ -1,0 +1,21 @@
+{
+  "accepted_wilson_score": 40,
+  "author_reviewed": "ChatGPT, GPT-6 Astra Pro, /root/b08_reference_response",
+  "b08_status": "open",
+  "command": "python3 -I -B verify_reference_transverse_defect.py --check",
+  "corrections_requested": [],
+  "decision": "PASS within stated complete compact-reference scope",
+  "exact_checks": 1018,
+  "human_operator": "Li Botao",
+  "interacting_coarse_comparison_proved": false,
+  "review_date_utc": "2026-11-26",
+  "review_type": "Distinct internal AI analytic review and read-only exact verifier replay",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/b08_connected_saturation",
+  "sha256_review": "12f2a12f9d746861ea5d08c973300f4c7e5ef98ce9f8b3fbc0bbe428b289614f",
+  "sha256_reviewed": {
+    "reference_transverse_defect.md": "06eb500c820c978abd74502ac9e91728c209cfc3476624b80294660ff17ebb23",
+    "reference_transverse_defect_certificate.json": "a989964e2a3899ceeb3b6d659ecba5564b286462b9e98dae05b7e4e995d83b95",
+    "source_registry.json": "bf0e616adc737caddccf35f3be8d5e080295da82f269af14a65da4f77e67c370",
+    "verify_reference_transverse_defect.py": "36547b5f5fdd9c0d044bc173fea013b0aa00c7b90490e2ad5f1cb81385e10e25"
+  }
+}
