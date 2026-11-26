@@ -1,0 +1,114 @@
+{
+  "analytic_decision": "Accept complete deterministic compact-atom mass prices, same-exterior differences, analytic displacement and spatial mass gradients at the original forest-block scope.",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/b08_source_domain",
+  "certificate_comparison": "Default check mode regenerated the complete rendered certificate and required exact byte equality to the frozen file.",
+  "command": "python3 -I -B /workspace/scratch/c0513c546d32/b08-source-domain/verify_complete_source_mass_jets.py",
+  "counts": {
+    "all_fermion_and_source_degrees_retained": true,
+    "complete_source_coefficient_sha256": {
+      "-1/2592": "8745c7c93102534d0ce865a79994ecbb9ee1ff536946845dfd9bb8043567f1c0",
+      "0": "9736362215019d5fe6a2d321766461a35f031cdd5ccce97ce4123ffe74019c23",
+      "1/2592": "81dd9c39d9edfbc64e78409540a5cb14032d5a1a1357ac74c3f96f2ac8587d1a"
+    },
+    "contact_omission_negative_controls": [
+      {
+        "different_coefficients": 29,
+        "first_mask": 80,
+        "mass": "-1/2592"
+      },
+      {
+        "different_coefficients": 29,
+        "first_mask": 80,
+        "mass": "0"
+      },
+      {
+        "different_coefficients": 29,
+        "first_mask": 80,
+        "mass": "1/2592"
+      }
+    ],
+    "fine_majorana_generators": 4,
+    "full_source_coefficients_compared": 768,
+    "generating_sums": "exact symbolic rational identities",
+    "inverse_mass_derivatives": 6,
+    "mass_values": [
+      "-1/2592",
+      "0",
+      "1/2592"
+    ],
+    "missing_ordered_insertion_negative_controls": 18,
+    "mixed_link_mass_derivative_orders": 7,
+    "mixed_link_mass_exact_rational_cases": 21,
+    "original_source_generators": 4,
+    "pfaffian_log_mass_derivatives": 6,
+    "retained_generators": 4,
+    "root_placement_orders_checked": 40,
+    "scope": "Exact complete finite Gaussian algebra; auxiliary nonnormal charge-compatible fixture, not a physical lattice or trajectory test.",
+    "status": "passed"
+  },
+  "date": "2026-11-25",
+  "development_observation": "An earlier unoptimized replay was interrupted for expression-growth cost; the final frozen checker differentiates in the link first and compares all mixed matrices at three exact rational masses. No failed mathematical identity was observed.",
+  "executed": true,
+  "exit_code": 0,
+  "frozen_files": [
+    {
+      "bytes": 17892,
+      "file": "complete_source_mass_jets.md",
+      "sha256": "61a8f9c3a8f47167e9b8ae53e2f41df2e901d2a665b33655c845ecb3e88c5312"
+    },
+    {
+      "bytes": 7904,
+      "file": "verify_complete_source_mass_jets.py",
+      "sha256": "79b2927e55043802cee24254ff648bdcc71fa04a4b7b70daa042bdb6166f2de2"
+    },
+    {
+      "bytes": 1349,
+      "file": "complete_source_mass_jets_certificate.json",
+      "sha256": "c86797377e281d69a496f99109f34affa33291d0319a0c0d8b97388c9d0e0dc8"
+    }
+  ],
+  "gate_decision": "Does not establish the interacting B08 trajectory or normalized physical source admission; no score change.",
+  "human_operator": "Li Botao",
+  "python": "3.12.14",
+  "review_type": "Separately tasked internal AI review, same model family; no external human or Lean certification",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/b08_scope_review",
+  "source_blobs_verified": [
+    {
+      "bytes": 17343,
+      "file": "global_compact_inverse_logarithm.md",
+      "git_blob": "26922ad399eb3af3e6b6218646b56d5688234a32"
+    },
+    {
+      "bytes": 11260,
+      "file": "global_compact_sources_and_surgery.md",
+      "git_blob": "e41927593f558cfb36b433cc26692d759b018342"
+    },
+    {
+      "bytes": 15237,
+      "file": "complete_compact_quartic.md",
+      "git_blob": "c428aceae088a078e41fa41fa555a8aead83b132"
+    },
+    {
+      "bytes": 14370,
+      "file": "finite_range_whitening_and_actual_law.md",
+      "git_blob": "6acfb3b93f7eb81027cc1a3a44627203b7ce51e5"
+    },
+    {
+      "bytes": 10004,
+      "file": "gap_and_locality.md",
+      "git_blob": "7c673e29fe984e0714495bbea9691dc089ea9be0"
+    },
+    {
+      "bytes": 11514,
+      "file": "one_step_mass.md",
+      "git_blob": "85e68972e77c939b29108a3137c704b42b267049"
+    },
+    {
+      "bytes": 10130,
+      "file": "replica_swap_percolation.md",
+      "git_blob": "c9db9cd7a42cb2d58c61f27532d07cdc54209645"
+    }
+  ],
+  "sympy": "1.14.0",
+  "timezone": "America/Los_Angeles"
+}

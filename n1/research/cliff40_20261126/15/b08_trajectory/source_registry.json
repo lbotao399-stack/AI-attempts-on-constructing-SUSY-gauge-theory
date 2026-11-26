@@ -1,0 +1,102 @@
+{
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "scientific_sources": [
+    {
+      "ref": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "path": "n1/research/stage40_followup_20261124/quartic/replica_swap_percolation.md",
+      "bytes": 10130,
+      "sha256": "dc06bfc5fb18f585ac1f11a6d6fb1068efd9266649466468d5a9ffe38a5df94f",
+      "git_blob_sha1": "c9db9cd7a42cb2d58c61f27532d07cdc54209645"
+    },
+    {
+      "ref": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "path": "n1/research/stage40_followup_20261124/quartic/complete_compact_quartic.md",
+      "bytes": 15237,
+      "sha256": "bd174b47c26afe3e5bb4a408d350c01afd12f51969ce443b31258c51984e46bf",
+      "git_blob_sha1": "c428aceae088a078e41fa41fa555a8aead83b132"
+    },
+    {
+      "ref": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "path": "n1/research/stage40_followup_20261124/quartic/finite_range_whitening_and_actual_law.md",
+      "bytes": 14370,
+      "sha256": "70bba6c9aa3f18159a47a8456a1dbdd7e212521ed2d48c4017907775761b086a",
+      "git_blob_sha1": "6acfb3b93f7eb81027cc1a3a44627203b7ce51e5"
+    },
+    {
+      "ref": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/mass_root/one_step_mass.md",
+      "bytes": 11514,
+      "sha256": "14877056470c711c579cf93405f70b2e57cb750dba5ce746ec60640f854f900e",
+      "git_blob_sha1": "85e68972e77c939b29108a3137c704b42b267049"
+    },
+    {
+      "ref": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "path": "n1/research/stage40_followup_20261124/compact/global_compact_sources_and_surgery.md",
+      "bytes": 11260,
+      "sha256": "f52bcf4010894cc1f4e5fb46bd2ed4162682abcbdf6b6f4b780b46b10b749222",
+      "git_blob_sha1": "e41927593f558cfb36b433cc26692d759b018342"
+    },
+    {
+      "ref": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "path": "n1/research/stage40_followup_20261124/compact/global_compact_inverse_logarithm.md",
+      "bytes": 17343,
+      "sha256": "872f705e8708da0e433f3998a4784864b30c91e9ec428e243b204ce0b4c47a20",
+      "git_blob_sha1": "26922ad399eb3af3e6b6218646b56d5688234a32"
+    },
+    {
+      "ref": "f0f07b0b6490e98152d8af00b6ee3eeb6829008b",
+      "path": "n1/research/stage41_ward_20261124/joint_rg_ward_20261126/study/joint_density_defect_transport.md",
+      "bytes": 14957,
+      "sha256": "6c98434020661e200c1715a47321694a883febc6dfb0f61042c21b3b9af6d9f5",
+      "git_blob_sha1": "b8f16688ca7e242175fb38ed9183ecd30001c527"
+    },
+    {
+      "ref": "f0f07b0b6490e98152d8af00b6ee3eeb6829008b",
+      "path": "n1/research/stage41_ward_20261124/joint_rg_ward_20261126/audit/README.md",
+      "bytes": 14452,
+      "sha256": "67de73c33c23a03c4010f0fac37e59609cee0a5af68f31cda5ebce1f9e30a40f",
+      "git_blob_sha1": "a4efb0b817292387bdea490fc8a793bb55c436ba"
+    },
+    {
+      "ref": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "path": "n1/research/stage30_20261124/wilson/fine/gap_and_locality.md",
+      "bytes": 10004,
+      "sha256": "0d0dbab28640198e25a0c88f170f1231afd731d625da465b04310dae36ee9756",
+      "git_blob_sha1": "7c673e29fe984e0714495bbea9691dc089ea9be0"
+    }
+  ],
+  "additional_source_pins": [
+    {
+      "ref": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "path": "n1/research/stage45_20261124/mass/complete_mass_response.md",
+      "git_blob_sha1": "859a71d8eee3431494a4d19118f40ade409e2609",
+      "use": "Prior exact normalized mass-cumulant algebra, not claimed as new."
+    },
+    {
+      "ref": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "path": "n1/research/stage41_ward_20261124/mass_marks/complete_mass_mark_bounds.md",
+      "git_blob_sha1": "be6aca4101d45a3e0580ba484cd4b27219efadf1",
+      "use": "Prior complete physical mass-mark algebra, not claimed as new."
+    },
+    {
+      "ref": "b1ad828db63243a62941cc7416fe970710ffc654",
+      "path": "n1/milestones/catalog.md",
+      "git_blob_sha1": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "use": "Frozen complete B08 criterion."
+    },
+    {
+      "ref": "b1ad828db63243a62941cc7416fe970710ffc654",
+      "path": "n1/milestones/obstructions.md",
+      "git_blob_sha1": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "use": "Canonical obstruction register."
+    }
+  ],
+  "external_context": [
+    {
+      "url": "https://arxiv.org/abs/1110.6034",
+      "authors": "L. Bertini, E. N. M. Cirillo, E. Olivieri",
+      "title": "A combinatorial proof of tree decay of semi-invariants",
+      "use": "Background comparison only; its theorem is not imported into the compact Majorana law."
+    }
+  ]
+}

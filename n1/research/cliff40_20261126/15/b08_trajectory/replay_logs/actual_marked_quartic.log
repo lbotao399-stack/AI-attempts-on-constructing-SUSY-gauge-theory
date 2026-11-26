@@ -1,0 +1,54 @@
+{
+  "analytic_uniformity": "Proved separately in actual_marked_quartic.md, under the pinned actual first-block law.",
+  "fixtures": [
+    {
+      "all_three_centered_covariance_cuts": true,
+      "averaged_density_nonzero_even_coefficients": 128,
+      "complete_quadratic_terms_per_state": 28,
+      "complete_quartic_digest": "a77637beac4581cbdf8686b14eb27149c55e560b08f7a8d3d60bb6ab5159c99f",
+      "generators": 8,
+      "mass": "0",
+      "omit_original_contacts_detected": true,
+      "omit_score_detected": true,
+      "original_source_quartic_coefficients": 69,
+      "quartic_mass_derivative_coefficients": 70,
+      "retained_quartic_mass_derivative": "-808048/21744547",
+      "states": 8
+    },
+    {
+      "all_three_centered_covariance_cuts": true,
+      "averaged_density_nonzero_even_coefficients": 128,
+      "complete_quadratic_terms_per_state": 28,
+      "complete_quartic_digest": "f3dd702ade08aa4ddd79059faa2b84626a8c40cecdb6032bde91ca1c4cc9c894",
+      "generators": 8,
+      "mass": "1/7",
+      "omit_original_contacts_detected": true,
+      "omit_score_detected": true,
+      "original_source_quartic_coefficients": 69,
+      "quartic_mass_derivative_coefficients": 70,
+      "retained_quartic_mass_derivative": "-18780764389/295260643125",
+      "states": 8
+    },
+    {
+      "all_three_centered_covariance_cuts": true,
+      "averaged_density_nonzero_even_coefficients": 128,
+      "complete_quadratic_terms_per_state": 28,
+      "complete_quartic_digest": "89c975806397f5b56117a99d8edc0fc4ab53d866160a45c7c9802629ab128d9c",
+      "generators": 8,
+      "mass": "-1/9",
+      "omit_original_contacts_detected": true,
+      "omit_score_detected": true,
+      "original_source_quartic_coefficients": 69,
+      "quartic_mass_derivative_coefficients": 70,
+      "retained_quartic_mass_derivative": "-112723217459/5880559692357",
+      "states": 8
+    }
+  ],
+  "geometry": {
+    "full_source_triple_constant": 4000,
+    "rational_three_distance_cases": 2916,
+    "smooth_direct_pair_constant": 150,
+    "smooth_triple_constant": 4500
+  },
+  "scope": "Exact auxiliary finite exterior-algebra and geometric identities; no physical uniformity or B08 certificate."
+}

@@ -1992,3 +1992,69 @@ plus its opposite compensation and normalized mass/source response on
 that trajectory, joined with the rough complement and the actual
 changing conditional history. No criterion, ledger, assessment, ownership
 or score is changed; accepted route totals remain **25/26/40**.
+
+## 25 November 2026, America/Los_Angeles — actual connected mass responses toward B08
+
+**Human operator:** Li Botao (`lbotao399-stack`). **AI system:** ChatGPT,
+GPT-6 Astra Pro. Coordinating author `/root`; complete source mass-derivative
+author `/root/b08_source_domain`; actual marked-quartic author
+`/root/b08_mass_flow`; independent criterion/source/integration reviewer
+`/root/b08_scope_review`. Cross-reviews are separately tasked internal
+AI reviews, not external human refereeing or formal verification.
+
+The user requested continued contribution and a proof of B08. Live Issues104
+and149 and current PR164/167 were read. Continue the existing PR166 branch
+from `fe36a1e907970591eebf7bf74ef593c8575279b0`, with main input
+`aac65b7e7e20d09d761487254c62fb962c06301c`. New scientific scope:
+[`n1/research/cliff40_20261126/15/b08_trajectory/`](n1/research/cliff40_20261126/15/b08_trajectory/README.md).
+
+The new calculation pays the connected three-observable term in the mass
+derivative of the full generated quartic, which the PR164 audit identified
+as missing. It uses all three covariance cuts, giving two summable spatial
+connections. The original-source bound has constants 80/3 and 4000 and rate
+kappa/2; the separate complete retained coefficient bound has constants 150
+and 4500, rate kappa/4 and an explicit quadratic coupling factor. The full
+normalized score Tr(G)/2 is retained and summed locally, with price
+6 root(G). No original-source Haar contact is assigned a false coupling
+gain.
+
+The compatible source theorem proves rooted bounds for every mass
+derivative, all three source kernels, same-exterior locality, and the
+complete analytic mass displacement. Mixed link/mass responses retain
+the original spatial exponent and cost n!(n+1)(4M)^n times the existing
+gradient price. The every-degree theorem then derives explicit actual
+connected and mass-response bounds at each fixed degree, paying all
+partition, repeated-label, root and source multiplicities.
+
+All of these actual-law bounds use PR53
+`dd8b8f0bfa02826bef7d94f874f9f5609e1be24b`, its canonical normalized
+81-path gauge kernel and forest Majorana average, the original thermal
+sign and mass cap 1/2592. The complete compact complement is included.
+This is not identified with PR166's different raw centered-path average.
+Prior exact inverse and normalized mass-insertion identities are credited;
+the new claims are their local prices and actual connected spatial bounds.
+
+All three frozen exact programs passed on the integrated files and were
+separately replayed. Checks include 768 complete Gaussian source coefficients,
+21 mixed matrix cases, all 128 even coefficients and 70 quartic mass
+coefficients in each complete auxiliary exterior fixture, score/contact
+negative controls, 84 partition multiplicities, 120 independent cuts,
+896 support-tree cases and 50,068 root placements. These are exact finite
+auxiliary checks; analytic uniformity is established separately in the
+proofs. The documentation records corrected CLI flags and symbolic-check
+development, with no altered theorem or numerical tolerance.
+
+**B08 is not proved. Wilson score remains 40.** The fixed-degree rates
+kappa/(n-1) and kappa/n do not provide one common positive all-degree
+exponent, and the coefficient majorants have not been summed at fixed
+source radius. That is a limitation of these bounds, not a no-go result.
+The actual later laws, generated mass with its opposite compensation,
+signed physical normalization and original Ward trajectory at fixed output
+coupling remain open. A direct B08 proof could bypass this particular
+all-degree norm; it still must prove the full required physical domain.
+
+The previous `joint_defect/` and `joint_domain/` packets, frozen criteria,
+route records, scores, task registry and ownership remain unchanged.
+The independent integration review accepts this bounded publication only.
+
+— Li Botao (operator); ChatGPT, GPT-6 Astra Pro, coordinating `/root`.

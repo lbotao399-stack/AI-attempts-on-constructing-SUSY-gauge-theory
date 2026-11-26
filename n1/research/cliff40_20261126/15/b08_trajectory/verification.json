@@ -1,0 +1,115 @@
+{
+  "accepted_wilson_score": 40,
+  "author_development_record": [
+    "An initial rational generating-function assertion used structural SymPy equality; changed to exact rational cancellation after it rejected an algebraically equal expression.",
+    "The first mixed-matrix checker formed high-order bivariate rational derivatives and was stopped without a completed result. The replacement differentiates the link parameter, sets it to zero, then takes mass derivatives and compares at three exact rational masses.",
+    "The final program retains all requested fixture generators and checks mixed orders zero through six at all three masses."
+  ],
+  "b08_status": "open",
+  "date": "2026-11-25",
+  "human_operator": "Li Botao",
+  "independent_reviews": [
+    "reviews/source_mass_jets_review.md",
+    "reviews/marked_quartic_independent_review.md",
+    "reviews/every_order_review.md",
+    "reviews/criterion_audit.md"
+  ],
+  "initial_integration_cli_failures": [
+    {
+      "argument": "--check",
+      "exit_code": 2,
+      "reason": "Program uses default check mode; unsupported explicit flag rejected before checks. README corrected and frozen program rerun without flag.",
+      "script": "verify_complete_source_mass_jets.py"
+    },
+    {
+      "argument": "--check",
+      "exit_code": 2,
+      "reason": "Program uses default check mode; unsupported explicit flag rejected before checks. README corrected and frozen program rerun without flag.",
+      "script": "verify_actual_marked_quartic.py"
+    }
+  ],
+  "main_input": "aac65b7e7e20d09d761487254c62fb962c06301c",
+  "publication_parent": "fe36a1e907970591eebf7bf74ef593c8575279b0",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "runs": [
+    {
+      "command": "python3 -I -B verify_complete_source_mass_jets.py",
+      "exit_code": 0,
+      "finite_scope": true,
+      "frozen_certificate_compared_by_program": true,
+      "log": "replay_logs/source_mass_jets.log",
+      "script": "verify_complete_source_mass_jets.py",
+      "stdout_sha256": "c86797377e281d69a496f99109f34affa33291d0319a0c0d8b97388c9d0e0dc8"
+    },
+    {
+      "command": "python3 -I -B verify_actual_marked_quartic.py",
+      "exit_code": 0,
+      "finite_scope": true,
+      "frozen_certificate_compared_by_program": true,
+      "log": "replay_logs/actual_marked_quartic.log",
+      "script": "verify_actual_marked_quartic.py",
+      "stdout_sha256": "aef944a7bd9b21d65d75ac88b04208277b08ec1de84bc799e6ac2ec14d85b92a"
+    },
+    {
+      "command": "python3 -I -B verify_every_order_connected_mass_response.py --check",
+      "exit_code": 0,
+      "finite_scope": true,
+      "frozen_certificate_compared_by_program": true,
+      "log": "replay_logs/every_order_connected_mass_response.log",
+      "script": "verify_every_order_connected_mass_response.py",
+      "stdout_sha256": "c293cd59b10dd4c2fea159191db18668ec54d22c8b4b7b5d357a1ba79d284a6f"
+    }
+  ],
+  "scientific_file_hashes": {
+    "actual_marked_quartic.md": {
+      "bytes": 17886,
+      "git_blob_sha1": "abd85d9b43695a93feb8bb16645234464b21f7b4",
+      "sha256": "505c46f8bb10c04c9986d312175e14a73f7e5961b243b2b04758cfa35398a92e"
+    },
+    "actual_marked_quartic_certificate.json": {
+      "bytes": 2186,
+      "git_blob_sha1": "8b4fea74fe702fcf7c50de41635e3a9314968ac4",
+      "sha256": "aef944a7bd9b21d65d75ac88b04208277b08ec1de84bc799e6ac2ec14d85b92a"
+    },
+    "complete_source_mass_jets.md": {
+      "bytes": 17892,
+      "git_blob_sha1": "14ddee4801e9b11c5226dbef6ee916856d439765",
+      "sha256": "61a8f9c3a8f47167e9b8ae53e2f41df2e901d2a665b33655c845ecb3e88c5312"
+    },
+    "complete_source_mass_jets_certificate.json": {
+      "bytes": 1349,
+      "git_blob_sha1": "c30cc8e8722868f3732d0b79f9da5e18cd21ae3d",
+      "sha256": "c86797377e281d69a496f99109f34affa33291d0319a0c0d8b97388c9d0e0dc8"
+    },
+    "every_order_connected_mass_response.md": {
+      "bytes": 17140,
+      "git_blob_sha1": "fcad0f10c41a9e3ce146cd424914a1d0daf4452f",
+      "sha256": "d9f0116f4af130dc014248bcb1b84cc2c2995f344536572cc19ad734645bcda8"
+    },
+    "every_order_connected_mass_response_certificate.json": {
+      "bytes": 4165,
+      "git_blob_sha1": "c3ce78a3f37d11be4cb279051967414f10bdcc4f",
+      "sha256": "c0ffd20d6aca134d87937f43b383a1ce568d345e22e90085f88949928572fb82"
+    },
+    "verify_actual_marked_quartic.py": {
+      "bytes": 8534,
+      "git_blob_sha1": "56e91fc0424ae680e6f8a922f2d439f6cb0717f1",
+      "sha256": "2187bcad871b6d4f5b5e1f8d180362171d1051a743d14a20b42f32be6d18fb18"
+    },
+    "verify_complete_source_mass_jets.py": {
+      "bytes": 7904,
+      "git_blob_sha1": "dd39fd1930f356137ae4f943445f70b48e5beedc",
+      "sha256": "79b2927e55043802cee24254ff648bdcc71fa04a4b7b70daa042bdb6166f2de2"
+    },
+    "verify_every_order_connected_mass_response.py": {
+      "bytes": 12199,
+      "git_blob_sha1": "622524b581a72148705239ad23c0acaef352de19",
+      "sha256": "22af3adab87777a94beadb5a4bb8016536346efbfd23b4430d72aa7c233e6e6a"
+    }
+  },
+  "scope": "Finite exact algebra and geometry checks only. Analytic uniformity at the actual first-block/fixed-degree scope is established in the proof papers. No B08 trajectory or formal verification claim.",
+  "source_registry": "source_registry.json",
+  "sympy": "1.14.0",
+  "system": "ChatGPT, GPT-6 Astra Pro",
+  "timezone": "America/Los_Angeles"
+}

@@ -1,0 +1,13 @@
+{
+  "command": "python3 -I -B verify_actual_marked_quartic.py",
+  "exit_code": 0,
+  "files": {
+    "actual_marked_quartic.md": "505c46f8bb10c04c9986d312175e14a73f7e5961b243b2b04758cfa35398a92e",
+    "actual_marked_quartic_certificate.json": "aef944a7bd9b21d65d75ac88b04208277b08ec1de84bc799e6ac2ec14d85b92a",
+    "verify_actual_marked_quartic.py": "2187bcad871b6d4f5b5e1f8d180362171d1051a743d14a20b42f32be6d18fb18"
+  },
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/b08_source_domain",
+  "source_unchanged_during_replay": true,
+  "stdout_sha256": "aef944a7bd9b21d65d75ac88b04208277b08ec1de84bc799e6ac2ec14d85b92a"
+}

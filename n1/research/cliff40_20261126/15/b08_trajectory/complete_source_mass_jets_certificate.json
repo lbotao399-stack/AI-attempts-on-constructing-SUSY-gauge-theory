@@ -1,0 +1,43 @@
+{
+  "all_fermion_and_source_degrees_retained": true,
+  "complete_source_coefficient_sha256": {
+    "-1/2592": "8745c7c93102534d0ce865a79994ecbb9ee1ff536946845dfd9bb8043567f1c0",
+    "0": "9736362215019d5fe6a2d321766461a35f031cdd5ccce97ce4123ffe74019c23",
+    "1/2592": "81dd9c39d9edfbc64e78409540a5cb14032d5a1a1357ac74c3f96f2ac8587d1a"
+  },
+  "contact_omission_negative_controls": [
+    {
+      "different_coefficients": 29,
+      "first_mask": 80,
+      "mass": "-1/2592"
+    },
+    {
+      "different_coefficients": 29,
+      "first_mask": 80,
+      "mass": "0"
+    },
+    {
+      "different_coefficients": 29,
+      "first_mask": 80,
+      "mass": "1/2592"
+    }
+  ],
+  "fine_majorana_generators": 4,
+  "full_source_coefficients_compared": 768,
+  "generating_sums": "exact symbolic rational identities",
+  "inverse_mass_derivatives": 6,
+  "mass_values": [
+    "-1/2592",
+    "0",
+    "1/2592"
+  ],
+  "missing_ordered_insertion_negative_controls": 18,
+  "mixed_link_mass_derivative_orders": 7,
+  "mixed_link_mass_exact_rational_cases": 21,
+  "original_source_generators": 4,
+  "pfaffian_log_mass_derivatives": 6,
+  "retained_generators": 4,
+  "root_placement_orders_checked": 40,
+  "scope": "Exact complete finite Gaussian algebra; auxiliary nonnormal charge-compatible fixture, not a physical lattice or trajectory test.",
+  "status": "passed"
+}
