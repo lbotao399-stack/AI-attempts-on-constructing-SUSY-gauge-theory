@@ -1,0 +1,2 @@
+PASS sliced Pf minors saturate X*epsilon^(4-k); k=4 still survives at exact zero
+verified #167 scaled receipt: g=1/72, epsilon=1/144, bare near-zero multiplier 1/16
