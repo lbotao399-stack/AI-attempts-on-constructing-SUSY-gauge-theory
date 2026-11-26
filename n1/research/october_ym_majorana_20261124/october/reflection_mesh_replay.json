@@ -1,0 +1,25 @@
+{
+  "submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "lean": "4.32.0",
+  "modules": {
+    "OctoberReflectionMesh": {
+      "source_sha256": "e81d24eb48187ec9529ddb007abc00e4fdfb7a0234d8a6a2336f8b970b33942c",
+      "axioms": [
+        "'OctoberRecovery.reflection_mesh' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "runs": {
+        "source": {
+          "exit": 0,
+          "object_sha256": "ce1d14e9f67cee20ebc837acb3ca4dfdb8ce336c074a3a03f99ed2800a2f74b6",
+          "log_sha256": "befa3baa4b5e9526ddb7737a25e2220bcbf3b0dc5ade5590593ce90b9bcba0f6"
+        },
+        "release": {
+          "exit": 0,
+          "object_sha256": "ce1d14e9f67cee20ebc837acb3ca4dfdb8ce336c074a3a03f99ed2800a2f74b6",
+          "log_sha256": "befa3baa4b5e9526ddb7737a25e2220bcbf3b0dc5ade5590593ce90b9bcba0f6"
+        }
+      }
+    }
+  },
+  "status": "passed"
+}
