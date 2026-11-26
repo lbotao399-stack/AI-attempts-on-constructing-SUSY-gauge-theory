@@ -10,25 +10,28 @@ import zlib
 import numpy as np
 
 
-def read_chains(path):
+def read_chains(path, *, all_origins=False):
     raw = (
         gzip.decompress(path.read_bytes())
         if path.suffix == ".gz"
         else path.read_bytes()
     )
     chains = {seed: [] for seed in range(819000, 819004)}
+    expected_sites = list(range(6**3)) if all_origins else [0, 21, 111, 126]
+    jobs = set()
     for line in raw.splitlines():
         payload, crc = line.rsplit(b" ", 1)
         if zlib.crc32(payload) != int(crc):
             raise ValueError("Corrupt pilot record")
         row = json.loads(payload)
         seed = row["seed"]
+        jobs.add(row["job"])
         chain = chains[seed]
         center = Fraction(-3, 4) if seed < 819002 else Fraction(-7, 8)
         assert row["masses"] == [str(center + Fraction(i, 5184)) for i in (-1, 0, 1)]
         assert row["step"] == len(chain) and row["kind"] == "bounded_ward"
         assert (
-            row["source_sites"] == [0, 21, 111, 126]
+            row["source_sites"] == expected_sites
             and row["beta"] == 8
             and row["side"] == 6
         )
@@ -54,7 +57,7 @@ def read_chains(path):
             ):
                 assert row[key] == chain[-1][key]
         chain.append(row)
-    assert all(chains.values()) and len({r[0]["job"] for r in chains.values()}) == 1
+    assert all(chains.values()) and len(jobs) == 1
     return chains, hashlib.sha256(raw).hexdigest()
 
 
@@ -67,8 +70,8 @@ def products(left, right):
     return np.stack([denominator, numerator], axis=-1)
 
 
-def replay(path, end):
-    chains, digest = read_chains(path)
+def replay(path, end, *, all_origins=False):
+    chains, digest = read_chains(path, all_origins=all_origins)
     common = min(len(rows) - 1 for rows in chains.values())
     end = common - common % 2 if end is None else end
     if end <= 0 or end % 2 or end > common:
@@ -81,6 +84,8 @@ def replay(path, end):
         determinant_order=["denominator", "numerator"],
         groups=[],
     )
+    if all_origins:
+        report["source_sites"] = chains[819000][0]["source_sites"]
     for first in (819000, 819002):
         pair = [chains[first], chains[first + 1]]
         for start, stop in ((0, end // 2), (end // 2, end)):
@@ -119,5 +124,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("checkpoint", type=Path)
     parser.add_argument("--end", type=int)
+    parser.add_argument("--all-origins", action="store_true")
     args = parser.parse_args()
-    print(json.dumps(replay(args.checkpoint, args.end), indent=2, allow_nan=False))
+    print(json.dumps(replay(args.checkpoint, args.end, all_origins=args.all_origins), indent=2, allow_nan=False))

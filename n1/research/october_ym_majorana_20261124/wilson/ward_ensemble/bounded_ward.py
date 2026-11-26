@@ -32,8 +32,8 @@ def reweight(measurements):
     return float(reference + log_sum), bounded
 
 
-def observation(u, geo, masses, origins):
-    records = [measure(u, geo, float(m), origins) for m in masses]
+def observation(u, geo, masses, origins, measurement=measure):
+    records = [measurement(u, geo, float(m), origins) for m in masses]
     log_envelope, bounded = reweight(records)
     action = 6 * len(u) * records[0]["plaquette_price"]
     return log_envelope, bounded, action, max(r["source_residual"] for r in records)
@@ -48,6 +48,7 @@ def main():
     parser.add_argument("--warmup", type=int, default=256)
     parser.add_argument("--beta", type=float, default=8.0)
     parser.add_argument("--haar-probability", type=float, default=1 / 64)
+    parser.add_argument("--all-origins", action="store_true", help="Contract the full time-zero spatial slice in eight columns")
     args = parser.parse_args()
     if not (
         0 < args.haar_probability <= 1
@@ -64,10 +65,15 @@ def main():
     seed = args.seed + int(os.environ.get("SLURM_PROCID", 0))
     rng = np.random.default_rng(seed)
     geo = geometry(side)
+    measurement = measure
+    if args.all_origins:
+        from spatial_ward import measure_spatial_average
+        measurement = measure_spatial_average
+        origins = tuple(map(int, np.flatnonzero(geo[0][:, 0] == 0)))
     u = initial(side, rng, hot=bool(seed % 2))
     for _ in range(args.warmup):
         sweep(u, geo, args.beta, rng)
-    current = observation(u, geo, masses, origins)
+    current = observation(u, geo, masses, origins, measurement)
     meta = dict(
         job=os.environ.get("SLURM_JOB_ID", "local"),
         seed=seed,
@@ -92,7 +98,7 @@ def main():
                 proposal = "wilson"
                 candidate = u.copy()
                 sweep(candidate, geo, args.beta, rng, fraction=args.fraction)
-            trial = observation(candidate, geo, masses, origins)
+            trial = observation(candidate, geo, masses, origins, measurement)
             delta = trial[0] - current[0]
             if independent:
                 delta -= args.beta * (trial[2] - current[2])

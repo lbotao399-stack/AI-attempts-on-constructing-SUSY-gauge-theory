@@ -45,8 +45,8 @@ def sign_margin(first, second):
                 first_error_permitting_zero=[str(left), str(right)])
 
 
-def replay(path):
-    chains, digest = read_chains(path)
+def replay(path, *, all_origins=False):
+    chains, digest = read_chains(path, all_origins=all_origins)
     end = min(len(records)-1 for records in chains.values())
     if end <= 0 or end % 2:
         raise ValueError("The common checkpoint must end on two complete equal windows")
@@ -80,4 +80,6 @@ def replay(path):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("checkpoint", type=Path)
-    print(json.dumps(replay(parser.parse_args().checkpoint), indent=2))
+    parser.add_argument("--all-origins", action="store_true")
+    args = parser.parse_args()
+    print(json.dumps(replay(args.checkpoint, all_origins=args.all_origins), indent=2))

@@ -1,5 +1,7 @@
 # The October pure Wilson construction and its SU(2) specialization
 
+The 51-proof standalone reconstruction recovers the selected-history partition identity from the signed residuals of any integrable source. The committee Comparator accepted all three frozen public targets. A 55-body kernel run also recovered positivity, integrability and the normalized transition at each scale. Its output comparison bounds changes of conditional Ward signs when outgoing links or a terminal plaquette class are prescribed. [Standalone verdict](recovered_comparator/packed-51-verdict.txt) · [Joint kernel check](october_joint55_replay.json) · [Conditional and integrated signs](terminal_ward_sign.md)
+
 The original committee Comparator accepted the [45-body standalone reconstruction](recovered_comparator/packed-45-replay.json). For one simple outgoing plaquette, the [sharp signed-mark variance comparison](binary_loop_variance.md) uses the same normalized October link noise and includes an exact rational check.
 
 The frozen committee Comparator accepted existence, combined acceptance and the common OPE from the standalone 40-body reconstruction. The public export reaches 22 replacements in 95,589 project declarations and imports 1,468 libraries. The joint kernel replayed 100,506 declarations with zero duplicate aliases. [Verifier verdict](recovered_comparator/packed-40-verdict.txt) · [Reproducibility record](recovered_comparator/packed-40-replay.json)

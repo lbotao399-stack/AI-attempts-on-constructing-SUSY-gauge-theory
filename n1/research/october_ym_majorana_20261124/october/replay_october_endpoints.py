@@ -315,6 +315,12 @@ JOINT51_DECLARATIONS = JOINT50_DECLARATIONS | {
     "OctoberHistoryBalance": ("history_source_balance", "history_integral_error_le", "recovered_partition_eq"),
     "OctoberJoint51Replay": (),
 }
+JOINT55_DECLARATIONS = JOINT51_DECLARATIONS | {
+    "OctoberOutputComparison": ("noise_strict_pos", "recovered_density_positive", "density_continuous_out",
+                                "recovered_density_integrable", "density_output_le", "recovered_step_kernel",
+                                "recovered_transition_mass"),
+    "OctoberJoint55Replay": (),
+}
 PHASE_DECLARATIONS = {
     "OctoberPhaseTrains": ("character_train", "prepared_reading", "character_distance"),
     "OctoberPhaseMoments": ("all_phase_bounds", "phase_edge"),
@@ -343,6 +349,7 @@ JOINT_RECEIPTS = {
     "OctoberJoint46Replay": "october_joint46_replay.json",
     "OctoberJoint50Replay": "october_joint50_replay.json",
     "OctoberJoint51Replay": "october_joint51_replay.json",
+    "OctoberJoint55Replay": "october_joint55_replay.json",
     "OctoberJoint45Replay": "october_joint45_replay.json",
     "OctoberJoint44Replay": "october_joint44_replay.json",
 }
@@ -492,6 +499,8 @@ def main():
                        help="Include the reconstructed contraction on positive-time word vectors")
     suite.add_argument("--joint-41", action="store_true",
                        help="Include the explicit Haar-normalized bound on the original October gauge kernel")
+    suite.add_argument("--joint-55", action="store_true",
+                       help="Recover the positive conditional October transition at each history level")
     suite.add_argument("--joint-51", action="store_true",
                        help="Recover the partition theorem from signed source transport through every October scale")
     suite.add_argument("--joint-50", action="store_true",
@@ -581,7 +590,9 @@ def replay(args, source, review, out):
         record["suite"] = "joint-39"
     if args.joint_40:
         record["suite"] = "joint-40"
-    if args.joint_51:
+    if args.joint_55:
+        record["suite"] = "joint-55"
+    elif args.joint_51:
         record["suite"] = "joint-51"
     elif args.joint_50:
         record["suite"] = "joint-50"
@@ -654,7 +665,9 @@ def replay(args, source, review, out):
         modules = JOINT39_DECLARATIONS
     if args.joint_40:
         modules = JOINT40_DECLARATIONS
-    if args.joint_51:
+    if args.joint_55:
+        modules = JOINT55_DECLARATIONS
+    elif args.joint_51:
         modules = JOINT51_DECLARATIONS
     elif args.joint_50:
         modules = JOINT50_DECLARATIONS

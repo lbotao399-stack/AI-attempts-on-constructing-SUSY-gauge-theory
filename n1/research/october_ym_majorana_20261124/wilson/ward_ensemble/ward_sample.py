@@ -64,19 +64,23 @@ def form(geo, walk, rot, m):
     return h, even
 
 
-def projections(field, prop, geo, origin=0):
-    # Source gamma(F)^T C = -C gamma(F), on both the electric and magnetic planes.
-    n = 1 + geo[0][:, 0].max()
+def sink_rows(field):
     allchi = np.einsum("xpi,pab->xaib", field, BIVECTOR)
     mix = np.einsum("xpi,pab->xaib", field[:, :3], GAMMA[1:])
     sup = np.einsum("xaib,bc->xaic", allchi, GAMMA[0])
+    return allchi, mix, sup
+
+
+def projections(field, prop, geo, origin=0):
+    # Source gamma(F)^T C = -C gamma(F), on both the electric and magnetic planes.
+    n = 1 + geo[0][:, 0].max()
     source = np.einsum("pi,pab->iab", field[origin, :3], BIVECTOR[:3])
     magnetic = np.einsum("pi,pab->iab", field[origin, 3:], BIVECTOR[3:])
     p = prop.reshape(len(field), 4, 3, 4, 3)
     date = geo[0][:, 0]
     t = n // 3
     channels = np.zeros((3, 3, 2), complex)
-    for k, row in enumerate((allchi, mix, sup)):
+    for k, row in enumerate(sink_rows(field)):
         times = ((t, 1),) if k == 0 else ((t + 1, 0.5), (t - 1, -0.5))
         for time, weight in times:
             sl = date == time
