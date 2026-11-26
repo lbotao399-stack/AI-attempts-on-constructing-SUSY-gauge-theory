@@ -285,6 +285,10 @@ JOINT40_DECLARATIONS = JOINT39_DECLARATIONS | {
     "OctoberDyadicHeatContraction": ("dyadic_contract",),
     "OctoberJoint40Replay": (),
 }
+JOINT41_DECLARATIONS = JOINT40_DECLARATIONS | {
+    "OctoberKernelPriceBound": ("kernel_price_bound",),
+    "OctoberJoint41Replay": (),
+}
 PHASE_DECLARATIONS = {
     "OctoberPhaseTrains": ("character_train", "prepared_reading", "character_distance"),
     "OctoberPhaseMoments": ("all_phase_bounds", "phase_edge"),
@@ -308,6 +312,7 @@ JOINT_RECEIPTS = {
     "OctoberJoint38Replay": "october_joint38_replay.json",
     "OctoberJoint39Replay": "october_joint39_replay.json",
     "OctoberJoint40Replay": "october_joint40_replay.json",
+    "OctoberJoint41Replay": "october_joint41_replay.json",
 }
 FINITE_REPLAYS = {"OctoberHaarReplay", "OctoberChronologicalReplay"} | JOINT_RECEIPTS.keys()
 JOINT_STATIONARY_DECLARATIONS.update(MEASUREMENT_DECLARATIONS)
@@ -453,6 +458,8 @@ def main():
                        help="Include the sharp cover surcharge on regular-address deviations")
     suite.add_argument("--joint-40", action="store_true",
                        help="Include the reconstructed contraction on positive-time word vectors")
+    suite.add_argument("--joint-41", action="store_true",
+                       help="Include the explicit Haar-normalized bound on the original October gauge kernel")
     suite.add_argument("--positive-preparation", action="store_true",
                        help="Check the same-family Maker, positive Wilson form and two-grid chessboard estimates")
     suite.add_argument("--phase-mixtures", action="store_true",
@@ -530,6 +537,8 @@ def replay(args, source, review, out):
         record["suite"] = "joint-39"
     if args.joint_40:
         record["suite"] = "joint-40"
+    if args.joint_41:
+        record["suite"] = "joint-41"
     if args.phase_mixtures:
         record["suite"] = "phase-mixtures"
     if args.positive_preparation:
@@ -589,6 +598,8 @@ def replay(args, source, review, out):
         modules = JOINT39_DECLARATIONS
     if args.joint_40:
         modules = JOINT40_DECLARATIONS
+    if args.joint_41:
+        modules = JOINT41_DECLARATIONS
     if args.phase_mixtures:
         modules = MIXTURE_DECLARATIONS
     if args.positive_preparation:

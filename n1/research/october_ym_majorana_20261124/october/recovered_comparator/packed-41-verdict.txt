@@ -1,0 +1,28 @@
+PACKED_PUBLIC_ROOTS roots=3 declarations=95590 library_imports=1468 effective_replacements=23
+PACKED_REPLACED YM.Independent.Core.point BY OctoberRecovery.core_point
+PACKED_REPLACED YM.Holder.finite_lip BY OctoberRecovery.Chronological.finite_lip
+PACKED_REPLACED YM.PhysicalNext.Repeat.Meadow.exceeded BY YM.PhysicalNext.Repeat.Meadow.OctoberRecovery.exceeded
+PACKED_REPLACED YM.Pert.Position.finite_leading BY OctoberRecovery.finite_leading
+PACKED_REPLACED YM.PhysicalNext.Repeat.Muse.Contest.one BY YM.PhysicalNext.Repeat.Muse.Contest.OctoberInverse.one
+PACKED_REPLACED YM.Stationary.haloRate BY OctoberRecovery.Stationary.haloRate
+PACKED_REPLACED YM.Next.Rank.numerator BY OctoberRecovery.Rank.numerator
+PACKED_REPLACED YM.Next.Rank.Axial.elimination BY OctoberRecovery.Axial.elimination
+PACKED_REPLACED YM.PhysicalNext.Repeat.Muse.Contest.track BY YM.PhysicalNext.Repeat.Muse.Contest.OctoberInverse.track
+PACKED_REPLACED YM.Stationary.pouring BY OctoberRecovery.Stationary.pouring
+PACKED_REPLACED YangMills.jointExistence BY OctoberRecovery.joint
+PACKED_REPLACED YMReview.OPE.constructed BY OctoberRecovery.ope
+PACKED_REPLACED YM.Next.Rank.determinant BY OctoberRecovery.Rank.determinant
+PACKED_REPLACED YM.RG.StepData.density_bound BY OctoberRecovery.kernel_price_bound
+PACKED_REPLACED YM.Next.Rank.vacuum_bound BY OctoberRecovery.Rank.vacuum_bound
+PACKED_REPLACED YM.PhysicalNext.Repeat.Meadow.cashier BY YM.PhysicalNext.Repeat.Meadow.OctoberRecovery.cashier
+PACKED_REPLACED YM.PhysicalNext.Repeat.Rain.glazing BY YM.PhysicalNext.Repeat.Rain.OctoberRecovery.interval_offering
+PACKED_REPLACED YM.Stationary.absoluteGeode BY OctoberRecovery.Stationary.absoluteGeode
+PACKED_REPLACED YM.FullVolume.Amp.Rally.payable BY YM.FullVolume.Amp.Rally.OctoberInverse.payable
+PACKED_REPLACED YM.Next.Rank.integral_budget BY OctoberRecovery.Rank.integral_budget
+PACKED_REPLACED YMReview.Acceptance.combined_acceptance BY OctoberRecovery.combined
+PACKED_REPLACED YM.OS.contract BY YM.OctoberReview.dyadic_contract
+PACKED_REPLACED YM.Independent.constructionRun BY OctoberRecovery.source_run_selection
+
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!

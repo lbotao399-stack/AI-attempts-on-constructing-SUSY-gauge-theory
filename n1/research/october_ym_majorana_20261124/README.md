@@ -1,5 +1,7 @@
 # The October Yang–Mills construction and the adjoint Majorana field
 
+The original October Comparator has accepted all three frozen targets with 41 simultaneous reconstructed proof bodies. Its standalone graph reaches 23 of those bodies, including the gauge transition density bound used in conditioning incoming Ward marks. [Comparator receipt](october/recovered_comparator/packed-41-replay.json) · [Kernel replay](october/october_joint41_replay.json) · [Physical marked integrands](wilson/ward_ensemble/finite_inertia/ward_residues/README.md)
+
 Li Botao, operator. Proofs and separately attributed AI scope reviews by OpenAI Codex. This packet continues [issue 27](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/27) from scientific-ledger commit `ba08d49c2c271126511cdea26f640480ad56430b`. The pure Wilson source is the group's [October 28 submission package](https://github.com/yang-mills-group/YM/tree/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028).
 
 The [second Majorana lift](wilson/averaged_gap/README.md) now has an exact conditional cell certificate, full thermal Bloch spectra and finite random samples under the original October gauge kernel. Two periodic witnesses determine the thermodynamic Hermitian and singular spectral edges at fixed negative mass, including under the absolute joint two-block Pfaffian.
