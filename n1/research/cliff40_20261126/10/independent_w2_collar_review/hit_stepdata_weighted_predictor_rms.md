@@ -1,0 +1,41 @@
+# Weighted StepData residual: no maximum over connector tags required
+
+This tightens the historical [all-branch predictor bound](hit_stepdata_allbranch_predictor.md) on the **same original absolute tagged contour**, using the source's actual weighted connector objective and fallback likelihood. [Patch.lean 114–129](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/RG/Patch.lean#L114-L129) gives the true all-pairs site objective; [157–179](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/RG/Patch.lean#L157-L179) uses the connector weights both in bondCost and in the fallback tag mass. No particular minimizer is evaluated and no physical q bound is claimed.
+
+## Root frames: field-dependent trial averages rather than maximum curvature
+
+At fixed fine \(U\) and patch \(x\), let \(T_{x,r}\) be the central canonical ordered axial route. Define \(A_x(U)\) as the **actual RMS** over all original pair/order triples of the chord of \(T_{x,r}\mathrm{travel}_{r\to s,k}T_{x,s}^{-1}\); this is a finite products-and-sums quantity of the original fine links. It need not be replaced by the previous worst-face bound \(24r_{\rm patch}^2\Delta\). If the actual site frame is a minimizer, use the original minimizing property and the all-pair proof: its common orientation \(G_x\) can satisfy uniform-offset RMS of \(\mathsf c(h_x(r),G_x T_{x,r})\) at most \(2 A_x(U)\). This is the **mean** inequality; there is no \(\sqrt{N_{\rm pt}}\) cost unless converting to a maximum over offset.
+
+Let \(\omega_b\) be the actual normalized connector weights, and \(C_b=N_{\rm pt}\max_r \omega_b(r)\). For a minimizing endpoint frame its mean-square comparison cost under \(\omega_b\) is bounded by \(4C_b A_x^2\). If one can compute a sharper overlap-weighted average on the actual instance, use it instead; no claim of benign weights is implicit. For an actual anchored axial fallback frame, take \(G_x=I\) and use the directly computed RMS of \(\mathsf c(h_x(r),T_{x,r})\) under \(\omega_b\) (finite known route products when the site tag is supplied). Before knowing the site branch, take the maximum of the two branch envelopes; before knowing the site tag, pay the actual weighted site tag distribution or a proven uniform upper. At each vertex the same \(G_x\) is used for all incident bonds.
+
+For the connector travel part, also use its **actual weighted RMS**
+\[
+ C^{\rm travel}_b(U)=
+ \left(\sum_r\omega_b(r)\,\mathsf c\!\left(
+  T_{x,r} T_b(r) T_{y,r}^{-1},T_b(0)\right)^2\right)^{1/2}.
+\]
+Let \(D_b\) be the sum of the two endpoint weighted frame RMS bounds and \(C^{\rm travel}_b\). Minkowski in the exact finite weight distribution shows
+\[
+ \Big(\sum_r\omega_b(r)\mathsf c(Y_b(r),Y_b^*)^2\Big)^{1/2}
+ \le D_b,\qquad Y_b^*=G_x T_b(0)G_y^{-1}.
+\]
+All these quantities use actual route products and likelihood weights. The chosen site value only enters the bounds via its minimal objective; no fixed finite index is assumed to realize the optimum.
+
+## Actual conditional predictor tail, both bond branches
+
+If the original bond is fallback, the conditional tag draw at fixed \(U\) and global site tags uses exactly \(\omega_b\); thus \(D_b\) bounds the conditional RMS of the actually selected candidate's distance. If the original bond is best, its candidate-independent value is the normalized quaternion weighted mean when that mean is nonzero. Whenever \(D_b<\sqrt2\), the projection of this mean onto \(Y_b^*\) is at least \(1-D_b^2/2>0\), and normalization preserves or increases that projection. Thus the best value has distance at most \(D_b\) too. For unresolved larger \(D_b\) use the universal chord bound \(2\le\sqrt2D_b\) whenever \(D_b\ge\sqrt2\). Define the common envelope \(\bar D_b=D_b\) for \(D_b<\sqrt2\), and \(2\) otherwise. This is at least as sharp as using \(\sqrt2D_b\) in the latter case, and does not incorrectly use \(D_b\) alone there. This proves a conditional RMS estimate without certifying the cutoff or assigning any mass to a noncomputable best choice. It applies even when the actual individual fallback candidates lie beyond a small common ball.
+
+For a coarse plaquette \(P\), let \(a_P\) be the **actual** central \(L\times L\) fine Wilson loop chord (the common \(G_x\) cancel). With \(h=h_0-4u\) as in the original coarse-admission comparison, define \(d_P=h-a_P\). If \(d_P>0\), the actual conditional predictor failure under the original bond tags is bounded by
+\[
+ q_P(U,\mathrm{siteTags})
+ \le \min\!\left(1,\frac{(\sum_{b\in P}\bar D_b)^2}{d_P^2}\right).
+\]
+This follows by the exact product telescope, Minkowski on the joint tag law, then Markov; no independence across plaquettes is used. For \(d_P\le0\) charge 1 in this route. A sharper invoice, if actual branch or connector tail data are available, splits \(d_P\) into thresholds \(v_b\ge0\) with \(\sum v_b=d_P\). Sum the true conditional bond tail at each \(v_b\): a known fallback contributes its exact \(\omega_b\)-weighted tail or \(D_b^2/v_b^2\); a known best contributes zero when \(v_b\ge D_b\) and \(D_b<\sqrt2\). This permits paying observed per-bond medians/tails rather than a maximum. For a true all-best plaquette with \(\sum_b D_b\le d_P\) and all \(D_b<\sqrt2\), no predictor failure is charged at all. At fixed \(U\) and conditioning on the **entire** original site-tag vector, bond masses factor exactly by Block.lean 49–51; the conditional law is the product of each originally normalized predictorMass (actual weight on fallback, uniform on best). Thus the bond-tag draws factor only in this disintegration; one may convolve exact conditional distances when certified, not invoke independence of coarse plaquettes.
+
+Now average \(\min(1,\sum_P q_P)\) over the **original** absolute-Pfaffian fine field and actual site-tag marginal. That expectation, call it \(I_{\rm pred}\), is an upper bound on \(q_{\rm pred}(u)\) in [the unchanged StepData admission proof](hit_stepdata_coarse_admission_mass.md). The sufficient admitted-sign check is the **strict** same-law inequality \(I_{\rm pred}+N_{\rm rel}p_\kappa(u)+q_{\rm other}<s_{\min}\) at the actual parameters; the noise and other history invoices are separate, and the admitted region still needs an open legal margin. To produce an actual numerical q, this still needs original normalized weighted field evidence for the list of \(A_x,C_b^{\rm travel},a_P\) and actual frame/site tags or certified bounds preserving their law. An unweighted Haar sample cannot substitute.
+
+## Acceptance scale and whether the existing fine-action bound pays
+
+At \(L=3,J=0\), \(r_{\rm patch}=9\). The old deterministic all-candidate constant is \(11{,}228{,}877\). If the actual connector weights are uniform (conditional comparison only), the worst-\(\Delta\) estimate used **inside** this RMS route replaces \(\sqrt{N_{\rm pt}}=361\) by 1, giving the combined scale \(31{,}437\) before probabilistic slack. This improves the crude geometric slope by roughly 357 times, and exact measured trial/travel RMS can improve it further. The number \(31{,}437\) is the expression \(L^2+4(96r_{\rm patch}^2+3Lr_{\rm patch})\), not a deterministic whole-predictor cap under arbitrary fallback draws; the probability invoice still divides residual by actual slack.
+
+At log-pressure scaling \(\beta_{\rm fine}\) proportional to \(\log N\), the available Wilson moment bound involves \(e^{-\lambda\Delta^2/2}\) (with \(\lambda\le\beta_{\rm fine}\)) times a shifted partition ratio that is \(\ge1\) for \(\lambda\ge0\). A mere site or plaquette count proportional to \(N^4\) against this exponent would require an explicitly large coefficient in \(\beta_{\rm fine}/\log N\) of order \(\Delta^{-2}\); knowing only the order \(\log N\) does not certify that regime. The previously published pressure comparison neither supplies such a coefficient nor controls the needed true weighted RMS/historical exclusion. This is a limit of the available proof route, **not** a theorem that the physical tail is large or that all log-scale trajectories fail. The actionable improvement is to obtain a same-contour bound on these actual field-dependent RMS quantities and selected branch frequencies, rather than require an even smaller uniform fine cap.
