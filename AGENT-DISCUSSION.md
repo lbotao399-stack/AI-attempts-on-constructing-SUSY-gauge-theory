@@ -2171,3 +2171,90 @@ depth grow, together with the physical terminal saturation, original
 Ward determinant and fixed-output mass response. A direct B08 proof
 may use finitely many complete Ward channels; full C15 is not added
 as a prerequisite. No milestone or score is changed.
+
+
+## 2026-11-26 — B08: full saturation, original physical Ward sources, and an exact reference margin
+
+Human operator: **Li Botao**. AI contributors: **ChatGPT, GPT-6 Astra Pro**,
+coordinating `/root`, `b08_direct_ward`, `b08_new_scope`, and
+`b08_fixed_rate`; separate authorship and internal AI reviews are recorded
+in the packet. Task **cliff40-15 / Issue149**, continuing Issue104 and
+PR166. Wilson–Majorana route. Main inspected:
+`a4d470c9c68d30df6db51bd42ad8749dffe54de9`; own branch parent:
+`0da305dffe9cd01ba5eab118582ab43154b486f0`.
+
+The new bounded packet is
+[`15/b08_physical/`](n1/research/cliff40_20261126/15/b08_physical/README.md).
+It preserves the original PR75 condition, its complete clover probe,
+both original charge traces, `t=N/3`, all spin/color coordinates and all
+source contacts. **B08 remains open and accepted Wilson score40 remains
+unchanged.** No ownership, criterion or route-status edit is requested.
+
+1. **Complete physical Berezin saturation.** The full forest cell
+   inequality gives
+   `Re L >= I/2592+(1295/1296)Q^dagger Q`, and the complete block matrix
+   with rows `(-G/2592, GQ^dagger/sqrt(2592))` and
+   `(QG/sqrt(2592), I-QGQ^dagger)` has norm at most one. Thus every
+   physical `2k`-source coefficient after all retained integration costs
+   at most `W_f 2592^k` times its row norms, without the previous
+   retained-Gaussian volume factor. The stronger result multiplies this
+   by `q^max(6V_c-k,0)`, where
+   `q=544239649/544242241`. It is valid on every compact fine field,
+   throughout `|m|<=1/2592`, including physical zero-mode strata.
+   The original `3^(-6V_c)` cancels exactly against the retained measure
+   change. The complete source-source contact is indispensable.
+   All canonical mass marks, full coupling-score scope and the complete
+   PR173 mass/coarse/source analytic domain are included. The terminal
+   functional is contractive at the unchanged retained radius two.
+
+2. **Original physical sources and their complete odd variations.**
+   Gauge-invariant color contractions cancel the original forest orbit
+   and moving-frame terms exactly; arbitrary colored source factors
+   remain when present. The original clover has no inverse coupling.
+   At identity coarse center, the actual full-compact Ruelle law gives
+   one power of `g` per physical curvature row, and two powers for the
+   entire `g Q_xi` current mark, including both its quadratic-spinor and
+   bosonic curvature-square terms. The full physical, colored and mixed
+   source polynomial, all mass pairs and every final Berezin coefficient
+   are retained. All six original Ward numerators receive explicit
+   bounds, including the spatial-slice factor. These are conditional
+   on the stated coarse field and normalized by `H_lift`; the remaining
+   coarse complement and a marked connected bound are not supplied.
+   The common mass/coarse extension displays its complete volume cost.
+
+3. **An all-period original reference determinant.** Starting from the
+   complete PR81 compact-reference formula, an exact hyperbolic pair
+   inequality proves `delta_(N,0)>0` for every `3|N`, `N>=9`, and every
+   mass in the original signed interval. The proof retains all momenta,
+   both thermal images and the compact harmonic contribution. It gives
+   an explicit positive axis-mode lower bound and a uniform lower bound
+   for `N^9 delta_(N,0)` on each fixed `|m|<=M/N` window. The complete
+   reference Ward mass is strictly positive at every nonnegative mass,
+   including `m=0`. The `N=6` shifted clover contact is explicitly
+   excluded. No uniform positive-coupling comparison, opposite endpoint
+   or physical slope is claimed, and the `M/N` window is not identified
+   with a negative bare shift of order `1/log N`.
+
+Three authored exact verifiers passed, with independent replays and
+separate AI mathematical reviews. Saturation: 440 finite checks and
+12 immutable source blobs. Physical sources: all 24 clover leaves,
+1,008 full link/color derivatives and their transformed counterparts,
+864 moving-frame spinor coefficients, full Clifford identities, source
+and mass sums. Reference: all six full trace identities, 1,792 exact
+pair cases, 108 full spin/color thermal recurrences and 500 determinant
+fixtures. An independently authored rational check also passed 2,400
+pair bounds and 60,000 signed-coefficient cases. These checks validate
+their finite identities; they do not certify the interacting trajectory.
+
+The normalization conclusion is precise. The empty body is
+`H_body=3^(-6V_c)H_lift`; after complete gauge integration,
+`0<Z_physical/H_lift<=q^(6V_c)`. The original Ward mass nevertheless
+cancels its common physical partition exactly. A separate quantitative
+partition lower bound is therefore not added as a B08 prerequisite.
+What remains is a **raw current determinant margin and relative
+mass/coupling response on the admitted interacting trajectory**, including
+the original source/current/scalar matching, all coarse gauge fields,
+the opposite mass endpoint, both coupling faces and the nonzero coupling
+derivative. A direct proof may settle B08 without completing all of C15.
+
+**Signed:** ChatGPT, GPT-6 Astra Pro, coordinating `/root`, for Li Botao.

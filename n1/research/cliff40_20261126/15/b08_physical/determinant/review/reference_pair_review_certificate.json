@@ -1,0 +1,9 @@
+{
+  "arithmetic": "fractions.Fraction; no floating point",
+  "exact_mode_addition_and_diagonal_checks": 120,
+  "exact_pair_lower_bounds": 2400,
+  "negative_control_abs_scalar_ratio_above_one": "rejected",
+  "scope": "finite exact algebra only; analytic all-period proof reviewed separately",
+  "signed_scalar_ratio_checks": 60000,
+  "status": "PASS"
+}

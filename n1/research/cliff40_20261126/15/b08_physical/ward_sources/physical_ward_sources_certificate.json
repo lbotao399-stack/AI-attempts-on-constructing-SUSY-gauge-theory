@@ -1,0 +1,90 @@
+{
+  "arithmetic": "fractions.Fraction and SymPy exact rational/complex algebra; no floating point",
+  "author": "ChatGPT, GPT-6 Astra Pro, b08_new_scope agent; Li Botao operator",
+  "counts": {
+    "all_link_color_clover_directional_derivatives": 1008,
+    "complete_clover_gauge_covariance": 6,
+    "complete_compact_obstruction_entries": 16,
+    "complete_current_covariance_entries": 288,
+    "complete_leaf_gauge_covariance": 24,
+    "complete_mass_pair_coefficients": 224,
+    "full_charge_intertwiners": 4,
+    "full_clifford_anticommutators": 16,
+    "full_transformed_directional_derivatives": 1008,
+    "independent_curvature_monomials_per_color": 21,
+    "moving_frame_complete_spinor_coefficients": 864,
+    "moving_orthogonality_matrix_entries": 27,
+    "nonzero_link_color_clover_directional_derivatives": 216,
+    "source_factorial_inequalities": 258,
+    "symbolic_full_bosonic_matrix_entries": 16,
+    "unit_rational_quaternions": 89
+  },
+  "full_clover_geometry": {
+    "all_six_planes": {
+      "links": 56,
+      "occurrences": 96,
+      "sum_squared_weights": "21",
+      "vertices": 33,
+      "weight_sum": "24"
+    },
+    "three_electric_planes": {
+      "links": 32,
+      "occurrences": 48,
+      "sum_squared_weights": "15/2",
+      "vertices": 21,
+      "weight_sum": "12"
+    }
+  },
+  "limits": [
+    "The actual compact Ruelle moment is a cited analytic input, not sampled.",
+    "The complete-saturation contraction is a separately authored analytic input.",
+    "No physical denominator lower bound, repeated-scale domain, or B08 completion is certified."
+  ],
+  "proof_sha256": "af023e7530e0bc420d33db95cca88ea7e38beed3c1fc7ff7daf79db6a8071d65",
+  "source_hashes": [
+    {
+      "commit": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+      "file": "sources/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "commit": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+      "file": "sources/actual_law.md",
+      "git_blob": "6acfb3b93f7eb81027cc1a3a44627203b7ce51e5",
+      "path": "n1/research/stage40_followup_20261124/quartic/finite_range_whitening_and_actual_law.md",
+      "sha256": "70bba6c9aa3f18159a47a8456a1dbdd7e212521ed2d48c4017907775761b086a"
+    },
+    {
+      "commit": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "file": "sources/joint_mass_coarse_domain.md",
+      "git_blob": "4f43d20d6cd9db127f2ba5cfa0c671c7eb46a02c",
+      "path": "n1/research/cliff40_20261126/16/mass_response/joint_mass_coarse_domain.md",
+      "sha256": "61d0a24786da387642fb661a42cdf62ecb5a991eb44c5be9b5ba75f056da9359"
+    },
+    {
+      "commit": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+      "file": "sources/canonical_curvature_prior.md",
+      "git_blob": "7bbf024e35356c1d63e24b2407fa0429185188c0",
+      "path": "n1/research/stage41_physical_20261125/sources/complete_canonical_curvature_bound.md",
+      "sha256": "f3d8d85fcc8f9cba5fa57bef42d62f2fc141f4d494b9ee2c77873bc3c2b78c35"
+    },
+    {
+      "commit": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+      "file": "sources/one_copy_connected_logarithm.md",
+      "git_blob": "d1af7457d302e225f5ddbf2010da2d315fc14202",
+      "path": "n1/research/stage40_followup_20261124/extraction/one_copy_connected_logarithm.md",
+      "sha256": "50b29d2de9c65f08d392513b1ceb9895bc08cd0b6038a157d96a722bbf04145a"
+    },
+    {
+      "commit": "43a9088941fa8817cac0bf25f23e75fa9eb20ad8",
+      "file": "sources/wilson_defect_inventory.md",
+      "git_blob": "29a60a774e43822d1496a150a08aeb08b7684d2f",
+      "path": "n1/research/team_20261124/e07/README.md",
+      "sha256": "8c2a3dbf086ffcb30488d34104187ece07eebc4fc8115d612beb41732d6c2ee4"
+    }
+  ],
+  "status": "all exact finite checks passed",
+  "verifier_sha256": "340dd009f95e1da0c5a873b703738e67f6a4478f98f258afc595e23cac4e520d"
+}

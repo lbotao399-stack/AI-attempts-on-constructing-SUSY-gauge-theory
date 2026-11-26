@@ -1,0 +1,41 @@
+{
+  "main_scientific_base": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+  "sources": [
+    {
+      "file": "sources/current_and_ward.md",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "commit": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5"
+    },
+    {
+      "file": "sources/actual_law.md",
+      "path": "n1/research/stage40_followup_20261124/quartic/finite_range_whitening_and_actual_law.md",
+      "commit": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+      "git_blob": "6acfb3b93f7eb81027cc1a3a44627203b7ce51e5"
+    },
+    {
+      "file": "sources/joint_mass_coarse_domain.md",
+      "path": "n1/research/cliff40_20261126/16/mass_response/joint_mass_coarse_domain.md",
+      "commit": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "git_blob": "4f43d20d6cd9db127f2ba5cfa0c671c7eb46a02c"
+    },
+    {
+      "file": "sources/canonical_curvature_prior.md",
+      "path": "n1/research/stage41_physical_20261125/sources/complete_canonical_curvature_bound.md",
+      "commit": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+      "git_blob": "7bbf024e35356c1d63e24b2407fa0429185188c0"
+    },
+    {
+      "file": "sources/one_copy_connected_logarithm.md",
+      "path": "n1/research/stage40_followup_20261124/extraction/one_copy_connected_logarithm.md",
+      "commit": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+      "git_blob": "d1af7457d302e225f5ddbf2010da2d315fc14202"
+    },
+    {
+      "file": "sources/wilson_defect_inventory.md",
+      "path": "n1/research/team_20261124/e07/README.md",
+      "commit": "43a9088941fa8817cac0bf25f23e75fa9eb20ad8",
+      "git_blob": "29a60a774e43822d1496a150a08aeb08b7684d2f"
+    }
+  ]
+}

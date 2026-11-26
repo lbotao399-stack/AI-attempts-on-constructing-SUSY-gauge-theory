@@ -1,0 +1,19 @@
+{
+  "command": "python3 -I -B verify_complete_physical_saturation.py --check",
+  "exact_checks": 440,
+  "files": {
+    "complete_physical_saturation.md": "c55c237992c93abf40dc8e98b99c9daea2108d4a6d7f0ee64060f6d6e06f6327",
+    "complete_physical_saturation_certificate.json": "e90577bcecb6faee5f28fae17b2ef6cfbe6650687ff5553441bde1df509d0fcb",
+    "source_registry.json": "79c685925c3aa694b19c681485c24e401ba15d746b20b3668482012a7f60712f",
+    "verify_complete_physical_saturation.py": "4de6f888b7edeb1b90c715e24328fbdf3b39a3a20d9d368878297ec3c4ee240c"
+  },
+  "immutable_source_blobs": 12,
+  "limitations": [
+    "No actual-gauge numerical simulation",
+    "No physical Ward determinant lower bound",
+    "No B08 completion or score change"
+  ],
+  "result": "accepted at stated scope; isolated --check replay passed",
+  "review_sha256": "7e646a47b92bd3574f08170a4a0a2959a926b18e4efc1937dc01543a1c243e6e",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, b08_new_scope; distinct from saturation authors"
+}

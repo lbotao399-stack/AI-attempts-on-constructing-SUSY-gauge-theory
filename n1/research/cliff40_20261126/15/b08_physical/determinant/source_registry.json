@@ -1,0 +1,98 @@
+[
+  {
+    "file": "original_b08.md",
+    "ref": "0e7deca4718a7fcbb4238abc500a4d9f281e9d37",
+    "path": "n1/research/team_20261124/b08/README.md",
+    "git_blob": "d816ea77ee0583dfcd8c400ff978b31adf7b27d1",
+    "bytes": 15791,
+    "sha256": "4a4ef4451d67302acd0459a3a5a7083e6d8e35c72a7d69c22b1edf696b361f38"
+  },
+  {
+    "file": "original_b08_verify.py",
+    "ref": "0e7deca4718a7fcbb4238abc500a4d9f281e9d37",
+    "path": "n1/research/team_20261124/b08/verify_b08.py",
+    "git_blob": "04cac4dd92daf863d16e46e4b6230ea83b702948",
+    "bytes": 14067,
+    "sha256": "e9a1306f70cf764694cc7a74e175994f36502812a1f675dbb392435349d4014d"
+  },
+  {
+    "file": "compact_ward_root.md",
+    "ref": "43e9be571916c970549ea327bff3f362dd98b2b1",
+    "path": "n1/research/wilson_compact_ward_root/README.md",
+    "git_blob": "8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5",
+    "bytes": 29345,
+    "sha256": "30c660d449399a152378a47e540893f78cef1e4fcf55fe7f5ec86e0edd699e62"
+  },
+  {
+    "file": "compact_ward_verify.py",
+    "ref": "43e9be571916c970549ea327bff3f362dd98b2b1",
+    "path": "n1/research/wilson_compact_ward_root/verify_ward.py",
+    "git_blob": "6effd630050cf8504db9a401c5c075ea4543adbb",
+    "bytes": 8690,
+    "sha256": "18c9972babe69cc1655f17fafca78ae7206860bb5f362214f6f425f079c480e8"
+  },
+  {
+    "file": "thermal_mass_root.md",
+    "ref": "eb2eda478c50c07ba5a786666c6a0be128151c60",
+    "path": "n1/research/wilson_thermal_mass_root/README.md",
+    "git_blob": "e6828b86d42b4f9b2b3f33d1103c8f7bcbf0c371",
+    "bytes": 17955,
+    "sha256": "ceeecf07420dd95406101be88033443f4d0b5d67835e123f066b4584a1d30e76"
+  },
+  {
+    "file": "local_plaquette.md",
+    "ref": "eb2eda478c50c07ba5a786666c6a0be128151c60",
+    "path": "n1/research/wilson_thermal_mass_root/local_plaquette.md",
+    "git_blob": "cce1e12159c94d112a8cd261641fcd7944cec2bf",
+    "bytes": 13798,
+    "sha256": "749f2fa73e987745a0625486af1e5d24d390eeae8467e7e32000897c922697c3"
+  },
+  {
+    "file": "terminal_ward_root_stability.md",
+    "ref": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+    "path": "n1/research/stage41_ward_20261124/mass/terminal_ward_root_stability.md",
+    "git_blob": "84eda33e5ca98db9aefcb8361030e9efc2cc6ecb",
+    "bytes": 20029,
+    "sha256": "9147d7ea6864d03fc409ef03374ee8b5d2e41ec0ee8f36888ebe1e7a49053b81"
+  },
+  {
+    "file": "physical_ward_reflection_and_spectrum.md",
+    "ref": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+    "path": "n1/research/stage41_physical_20261125/mass/physical_ward_reflection_and_spectrum.md",
+    "git_blob": "559730c22753e2559903b381b06d4f3cdb5af2f7",
+    "bytes": 16773,
+    "sha256": "aa2a8bceea2a7e4cd742820abcd86bb15d84f74126b8be89b7c3e31b9524c53a"
+  },
+  {
+    "file": "thermal_state_mass_response.md",
+    "ref": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+    "path": "n1/research/stage41_physical_20261125/mass/thermal_state_mass_response.md",
+    "git_blob": "23fdfe029212e1ea07a638a82aeb67a2a63dc7e4",
+    "bytes": 8683,
+    "sha256": "698530ada155de378f8d253223a01626a196038f6cdda30c37fde86f7c2e4e31"
+  },
+  {
+    "file": "coupled_physical_response.md",
+    "ref": "9e1e1902bcf11ccf742f343225146f2ba6a837b8",
+    "path": "n1/research/cliff40_20261126/13/coupled_physical_response.md",
+    "git_blob": "4c32c93fbb9aa86f740e7f27ea96af07aa9c3f98",
+    "bytes": 20760,
+    "sha256": "2ac570f51d3c40dd34c72081d8c91b630321a509493e376757d68add900ef4ac"
+  },
+  {
+    "file": "ward_mass_tail.md",
+    "ref": "94e92ae5657274ee132779de563dae700ac32a1a",
+    "path": "n1/research/cliff40_20261126/16/ward_mass_tail/ward_mass_tail.md",
+    "git_blob": "b76074cd08556c933ce9cc989f2ac9df7c6b0726",
+    "bytes": 23804,
+    "sha256": "c47dbce24454e494b38bf2dea5b3554cf54646405a51afa2aa11f53e7b5b846b"
+  },
+  {
+    "file": "joint_mass_coarse_domain.md",
+    "ref": "94e92ae5657274ee132779de563dae700ac32a1a",
+    "path": "n1/research/cliff40_20261126/16/mass_response/joint_mass_coarse_domain.md",
+    "git_blob": "4f43d20d6cd9db127f2ba5cfa0c671c7eb46a02c",
+    "bytes": 21151,
+    "sha256": "61d0a24786da387642fb661a42cdf62ecb5a991eb44c5be9b5ba75f056da9359"
+  }
+]

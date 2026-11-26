@@ -1,0 +1,67 @@
+{
+  "date": "26 November 2026 UTC",
+  "exact_scalar_arithmetic": {
+    "23329_squared": 544242241,
+    "four_trace_rows_times_12_times_24_times_2592": 2985984,
+    "four_trace_rows_times_24_times_24_times_2592": 5971968,
+    "q_numerator": 544239649
+  },
+  "files_sha256": {
+    "INTEGRATION_REVIEW.md": "3e2d3440c6727a9d4fa7e83d8ec1e120176806bc71e37c4b570d4e6bea289387",
+    "README.md": "bfbb9a92432d0a20f719fbe6f692771a434ea056e8f26287b712bc17ff6d2da5",
+    "determinant/all_period_reference_determinant.md": "1da27522828a69b7a6988551099ed02d12f4751f4fc34330364bf175acca893f",
+    "determinant/all_period_reference_determinant_certificate.json": "b14ea18ac4367f23422a018d140e8698e9a5fcb8fd63798f6274995edd9f83bd",
+    "determinant/review/INDEPENDENT_REVIEW.md": "f13a649497f05d135a3d0c7b8400cd36b87c9968d0ff623822fe8a786c28b4de",
+    "determinant/review/reference_pair_review_certificate.json": "861db9420053986c965aef37f085edb43fd40245de2b94e33b2173a6002f379b",
+    "determinant/review/verify_reference_pair_review.py": "11a200b32f77a4b1735b3506aec0afb8dca36045f49a05733eea1393b0d6f137",
+    "determinant/source_registry.json": "5bc00f5a630c60a78d17c79d95a524723432a0d374c517045684b2f4cf663c1c",
+    "determinant/verify_all_period_reference_determinant.py": "a094332ff3b9391cf5581a84b70e51610d6529156acd5c077422904cc73064cf",
+    "saturation/complete_physical_saturation.md": "c55c237992c93abf40dc8e98b99c9daea2108d4a6d7f0ee64060f6d6e06f6327",
+    "saturation/complete_physical_saturation_certificate.json": "e90577bcecb6faee5f28fae17b2ef6cfbe6650687ff5553441bde1df509d0fcb",
+    "saturation/source_registry.json": "79c685925c3aa694b19c681485c24e401ba15d746b20b3668482012a7f60712f",
+    "saturation/verify_complete_physical_saturation.py": "4de6f888b7edeb1b90c715e24328fbdf3b39a3a20d9d368878297ec3c4ee240c",
+    "ward_sources/physical_ward_sources.md": "af023e7530e0bc420d33db95cca88ea7e38beed3c1fc7ff7daf79db6a8071d65",
+    "ward_sources/physical_ward_sources_certificate.json": "8389c7d422381f85fa77859d38c02a384fa86156b216c239e851e7ac3dbf59c2",
+    "ward_sources/source_registry.json": "790a0da18ab51cb36578c326dd0af44f9b93f3f7890f0c18403f4d0c283759a8",
+    "ward_sources/verify_physical_ward_sources.py": "340dd009f95e1da0c5a873b703738e67f6a4478f98f258afc595e23cac4e520d"
+  },
+  "finite_evidence_limit": "Replays certify only the finite algebra and immutable bytes that they actually check; analytic operator, compact-moment and all-period claims rest on the written proofs and their cited inputs.",
+  "independence": "Reviewer is distinct from saturation and Ward-source authors. Determinant mathematical review is separately attributed to /root; this receipt does not claim independent review of the reviewer's own determinant proof.",
+  "independently_executed_author_replays": [
+    {
+      "command": "python3 -I -B verify_complete_physical_saturation.py --check",
+      "directory": "saturation",
+      "exit_code": 0,
+      "number_of_exact_checks": 440,
+      "proof_sha256_at_replay": "c55c237992c93abf40dc8e98b99c9daea2108d4a6d7f0ee64060f6d6e06f6327",
+      "source_blobs": 12
+    },
+    {
+      "command": "python3 -I -B verify_physical_ward_sources.py --check",
+      "counts": {
+        "all_link_color_clover_directional_derivatives": 1008,
+        "complete_clover_gauge_covariance": 6,
+        "complete_compact_obstruction_entries": 16,
+        "complete_current_covariance_entries": 288,
+        "complete_leaf_gauge_covariance": 24,
+        "complete_mass_pair_coefficients": 224,
+        "full_charge_intertwiners": 4,
+        "full_clifford_anticommutators": 16,
+        "full_transformed_directional_derivatives": 1008,
+        "independent_curvature_monomials_per_color": 21,
+        "moving_frame_complete_spinor_coefficients": 864,
+        "moving_orthogonality_matrix_entries": 27,
+        "nonzero_link_color_clover_directional_derivatives": 216,
+        "source_factorial_inequalities": 258,
+        "symbolic_full_bosonic_matrix_entries": 16,
+        "unit_rational_quaternions": 89
+      },
+      "directory": "ward_sources",
+      "exit_code": 0,
+      "proof_sha256_at_replay": "af023e7530e0bc420d33db95cca88ea7e38beed3c1fc7ff7daf79db6a8071d65"
+    }
+  ],
+  "publication_boundary": "Intended owned b08_physical directory and substantive AGENT-DISCUSSION.md append only; actual outgoing remote diff remains the coordinating agent's verification responsibility.",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/b08_fixed_rate",
+  "verdict": "accepted at the exact actual/conditional/reference scopes in INTEGRATION_REVIEW.md; B08 remains open; score40 unchanged"
+}

@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "scope": "Complete first canonical forest block; exact original source saturation and signed mass interval. No frozen B08 closure.",
+  "human_operator": "Li Botao (lbotao399-stack)",
+  "authors": [
+    "ChatGPT GPT-6 Astra Pro /root/b08_direct_ward",
+    "ChatGPT GPT-6 Astra Pro /root"
+  ],
+  "date": "2026-11-26",
+  "timezone": "America/Los_Angeles",
+  "main": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+  "sources": [
+    {
+      "label": "fine_gap",
+      "path": "n1/research/stage30_20261124/wilson/fine/gap_and_locality.md",
+      "ref": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "git_blob": "7c673e29fe984e0714495bbea9691dc089ea9be0",
+      "local": "sources/fine_gap.md",
+      "sha256": "0d0dbab28640198e25a0c88f170f1231afd731d625da465b04310dae36ee9756"
+    },
+    {
+      "label": "full_gaussian",
+      "path": "n1/research/stage40_followup_20261124/quartic/complete_compact_quartic.md",
+      "ref": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "git_blob": "c428aceae088a078e41fa41fa555a8aead83b132",
+      "local": "sources/full_gaussian.md",
+      "sha256": "bd174b47c26afe3e5bb4a408d350c01afd12f51969ce443b31258c51984e46bf"
+    },
+    {
+      "label": "canonical_current",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "ref": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "local": "sources/canonical_current.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "label": "source_module",
+      "path": "n1/research/stage30_20261124/wilson/fine/source_module.md",
+      "ref": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+      "git_blob": "03ee916de014086ce360bfb059052bba4f720940",
+      "local": "sources/source_module.md",
+      "sha256": "be954dd639594af07aea6d0b12496a3db6b50dec33ae205e38c447feb66b2338"
+    },
+    {
+      "label": "physical_determinant",
+      "path": "n1/research/stage30_20261124/wilson/fine/determinant_local_norm.md",
+      "ref": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+      "git_blob": "240dbd6d61fdbe3d84da75565791b6ac650df6e1",
+      "local": "sources/physical_determinant.md",
+      "sha256": "d55c4ac04abe29360bd6d4b68163ac551312755169555e901bdb06eb450e12c3"
+    },
+    {
+      "label": "joint_mass_domain",
+      "path": "n1/research/cliff40_20261126/16/mass_response/joint_mass_coarse_domain.md",
+      "ref": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "git_blob": "4f43d20d6cd9db127f2ba5cfa0c671c7eb46a02c",
+      "local": "sources/joint_mass_domain.md",
+      "sha256": "61d0a24786da387642fb661a42cdf62ecb5a991eb44c5be9b5ba75f056da9359"
+    },
+    {
+      "label": "ward_tail",
+      "path": "n1/research/cliff40_20261126/16/ward_mass_tail/ward_mass_tail.md",
+      "ref": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "git_blob": "b76074cd08556c933ce9cc989f2ac9df7c6b0726",
+      "local": "sources/ward_tail.md",
+      "sha256": "c47dbce24454e494b38bf2dea5b3554cf54646405a51afa2aa11f53e7b5b846b"
+    },
+    {
+      "label": "one_copy",
+      "path": "n1/research/stage40_followup_20261124/extraction/one_copy_connected_logarithm.md",
+      "ref": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+      "git_blob": "d1af7457d302e225f5ddbf2010da2d315fc14202",
+      "local": "sources/one_copy.md",
+      "sha256": "50b29d2de9c65f08d392513b1ceb9895bc08cd0b6038a157d96a722bbf04145a"
+    },
+    {
+      "label": "parameters",
+      "path": "n1/research/stage40_followup_20261124/quartic/one_copy_parameter_selection.md",
+      "ref": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+      "git_blob": "583aba028e232960196da86dc281e7c1a6c74dd0",
+      "local": "sources/parameters.md",
+      "sha256": "82b06b5fb2ba672a5a452132ac04dc9a0806998777874167232f360bd7cf8ddd"
+    },
+    {
+      "label": "coarse",
+      "path": "n1/research/stage40_followup_20261124/extraction/original_variable_coarse_response.md",
+      "ref": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+      "git_blob": "e6337105657d6c2ff1d58329535c3d97aaca9f5d",
+      "local": "sources/coarse.md",
+      "sha256": "adf3f907e91b69a3a9b6c88939c4667737368113c4194c0838a31eb5574ea28c"
+    },
+    {
+      "label": "original_b08",
+      "path": "n1/research/team_20261124/b08/README.md",
+      "ref": "437bce05fdfb2d49052d14d78b1ffa0555028145",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "local": "sources/original_b08.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "label": "coupled_physical",
+      "path": "n1/research/cliff40_20261126/13/coupled_physical_response.md",
+      "ref": "9e1e1902bcf11ccf742f343225146f2ba6a837b8",
+      "git_blob": "4c32c93fbb9aa86f740e7f27ea96af07aa9c3f98",
+      "local": "sources/coupled_physical.md",
+      "sha256": "2ac570f51d3c40dd34c72081d8c91b630321a509493e376757d68add900ef4ac"
+    }
+  ]
+}

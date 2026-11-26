@@ -1,0 +1,177 @@
+{
+  "arithmetic": "Exact SymPy polynomials and fractions.Fraction; no floating-point decisions.",
+  "claim": "All prescribed periods N>=9: positive complete PR81 reference Ward determinant and one reference endpoint; no interacting B08 conclusion.",
+  "determinant_and_negative_controls": {
+    "complete_three_mode_determinants_and_lower_bounds": 500,
+    "harmonic_deletion_changes_original_zero_mode": {
+      "correct_c1": "40993701852631720038397251146219520/183504036075251071899001739351222435942017",
+      "incorrect_c1": "122981105557895160115191753438658560/183504036075251071899001739351222435942017",
+      "mass": "-1/2592",
+      "period": 12,
+      "time": 4
+    },
+    "nonnegative_mass_scalar_ratio_numerators_checked": true,
+    "oppositely_signed_scalar_ratio_cases": 288,
+    "reversed_time_difference_gives_negative_determinant": true
+  },
+  "not_claimed": [
+    "A determinant lower bound for the interacting compact integral at fixed output coupling.",
+    "A uniform-in-period positive-coupling error bound relative to the PR81 reference.",
+    "An opposite physical mass endpoint or fixed-output-coupling mass slope.",
+    "A mass-coordinate comparison admitting a shifted negative bare trajectory in |m|<=M/N.",
+    "The N=6 central-difference clover-contact case.",
+    "B08 completion or a scientific score change."
+  ],
+  "pair_inequality": {
+    "central_difference_identities": 336,
+    "diagonal_identities": 112,
+    "minimum_tested_ratio_to_proved_lower_bound": "1",
+    "negative_second_bracket_cases": 56,
+    "rational_energy_pairs_per_separation": 256,
+    "symmetrized_pair_identities_and_inequalities": 1792,
+    "twice_h_values": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      9,
+      12
+    ],
+    "zero_energy_and_half_integer_separations_included": true
+  },
+  "proof_sha256": "1da27522828a69b7a6988551099ed02d12f4751f4fc34330364bf175acca893f",
+  "sources": [
+    {
+      "bytes": 15791,
+      "file": "original_b08.md",
+      "git_blob": "d816ea77ee0583dfcd8c400ff978b31adf7b27d1",
+      "path": "n1/research/team_20261124/b08/README.md",
+      "ref": "0e7deca4718a7fcbb4238abc500a4d9f281e9d37",
+      "sha256": "4a4ef4451d67302acd0459a3a5a7083e6d8e35c72a7d69c22b1edf696b361f38"
+    },
+    {
+      "bytes": 14067,
+      "file": "original_b08_verify.py",
+      "git_blob": "04cac4dd92daf863d16e46e4b6230ea83b702948",
+      "path": "n1/research/team_20261124/b08/verify_b08.py",
+      "ref": "0e7deca4718a7fcbb4238abc500a4d9f281e9d37",
+      "sha256": "e9a1306f70cf764694cc7a74e175994f36502812a1f675dbb392435349d4014d"
+    },
+    {
+      "bytes": 29345,
+      "file": "compact_ward_root.md",
+      "git_blob": "8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5",
+      "path": "n1/research/wilson_compact_ward_root/README.md",
+      "ref": "43e9be571916c970549ea327bff3f362dd98b2b1",
+      "sha256": "30c660d449399a152378a47e540893f78cef1e4fcf55fe7f5ec86e0edd699e62"
+    },
+    {
+      "bytes": 8690,
+      "file": "compact_ward_verify.py",
+      "git_blob": "6effd630050cf8504db9a401c5c075ea4543adbb",
+      "path": "n1/research/wilson_compact_ward_root/verify_ward.py",
+      "ref": "43e9be571916c970549ea327bff3f362dd98b2b1",
+      "sha256": "18c9972babe69cc1655f17fafca78ae7206860bb5f362214f6f425f079c480e8"
+    },
+    {
+      "bytes": 17955,
+      "file": "thermal_mass_root.md",
+      "git_blob": "e6828b86d42b4f9b2b3f33d1103c8f7bcbf0c371",
+      "path": "n1/research/wilson_thermal_mass_root/README.md",
+      "ref": "eb2eda478c50c07ba5a786666c6a0be128151c60",
+      "sha256": "ceeecf07420dd95406101be88033443f4d0b5d67835e123f066b4584a1d30e76"
+    },
+    {
+      "bytes": 13798,
+      "file": "local_plaquette.md",
+      "git_blob": "cce1e12159c94d112a8cd261641fcd7944cec2bf",
+      "path": "n1/research/wilson_thermal_mass_root/local_plaquette.md",
+      "ref": "eb2eda478c50c07ba5a786666c6a0be128151c60",
+      "sha256": "749f2fa73e987745a0625486af1e5d24d390eeae8467e7e32000897c922697c3"
+    },
+    {
+      "bytes": 20029,
+      "file": "terminal_ward_root_stability.md",
+      "git_blob": "84eda33e5ca98db9aefcb8361030e9efc2cc6ecb",
+      "path": "n1/research/stage41_ward_20261124/mass/terminal_ward_root_stability.md",
+      "ref": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+      "sha256": "9147d7ea6864d03fc409ef03374ee8b5d2e41ec0ee8f36888ebe1e7a49053b81"
+    },
+    {
+      "bytes": 16773,
+      "file": "physical_ward_reflection_and_spectrum.md",
+      "git_blob": "559730c22753e2559903b381b06d4f3cdb5af2f7",
+      "path": "n1/research/stage41_physical_20261125/mass/physical_ward_reflection_and_spectrum.md",
+      "ref": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+      "sha256": "aa2a8bceea2a7e4cd742820abcd86bb15d84f74126b8be89b7c3e31b9524c53a"
+    },
+    {
+      "bytes": 8683,
+      "file": "thermal_state_mass_response.md",
+      "git_blob": "23fdfe029212e1ea07a638a82aeb67a2a63dc7e4",
+      "path": "n1/research/stage41_physical_20261125/mass/thermal_state_mass_response.md",
+      "ref": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+      "sha256": "698530ada155de378f8d253223a01626a196038f6cdda30c37fde86f7c2e4e31"
+    },
+    {
+      "bytes": 20760,
+      "file": "coupled_physical_response.md",
+      "git_blob": "4c32c93fbb9aa86f740e7f27ea96af07aa9c3f98",
+      "path": "n1/research/cliff40_20261126/13/coupled_physical_response.md",
+      "ref": "9e1e1902bcf11ccf742f343225146f2ba6a837b8",
+      "sha256": "2ac570f51d3c40dd34c72081d8c91b630321a509493e376757d68add900ef4ac"
+    },
+    {
+      "bytes": 23804,
+      "file": "ward_mass_tail.md",
+      "git_blob": "b76074cd08556c933ce9cc989f2ac9df7c6b0726",
+      "path": "n1/research/cliff40_20261126/16/ward_mass_tail/ward_mass_tail.md",
+      "ref": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "sha256": "c47dbce24454e494b38bf2dea5b3554cf54646405a51afa2aa11f53e7b5b846b"
+    },
+    {
+      "bytes": 21151,
+      "file": "joint_mass_coarse_domain.md",
+      "git_blob": "4f43d20d6cd9db127f2ba5cfa0c671c7eb46a02c",
+      "path": "n1/research/cliff40_20261126/16/mass_response/joint_mass_coarse_domain.md",
+      "ref": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "sha256": "61d0a24786da387642fb661a42cdf62ecb5a991eb44c5be9b5ba75f056da9359"
+    }
+  ],
+  "status": "PASS",
+  "symbolic": {
+    "N6_shifted_contact_coefficient": "3/4",
+    "adjoint_color_factor": 3,
+    "axis_lower_bound_prefactor_18": true,
+    "complete_mass_scalar_numerator_identity": true,
+    "electric_clover_complete_pole_division": true,
+    "electric_minus_magnetic_identity": true,
+    "fermion_scalar_identity": true,
+    "full_probe_trace_identities": 6,
+    "full_spinor_clifford_identities": 16,
+    "plane_pairs_per_trace": 36,
+    "planes_in_each_sink_and_probe": 6,
+    "scaled_margin_integer": 1152,
+    "three_mode_complete_ward_numerator_identity": true,
+    "two_axis_strength_identities": true
+  },
+  "sympy_version": "1.14.0",
+  "temporal_images": {
+    "full_four_spinor_three_color_thermal_recurrences": 108,
+    "masses": [
+      "-1/2592",
+      "0",
+      "1/2592"
+    ],
+    "periodic_boson_recurrences": 108,
+    "periods": [
+      9,
+      12,
+      15
+    ],
+    "positive_minus_image_central_differences": 99,
+    "zero_separation_contact_retained": true
+  },
+  "verifier_sha256": "a094332ff3b9391cf5581a84b70e51610d6529156acd5c077422904cc73064cf"
+}

@@ -1,0 +1,8 @@
+{
+  "addendum_sha256": "f286789af307b17f49200fb672a8c0914f2912ea3fe709dbb77b0507f143421f",
+  "old_proof_verifier_certificate_unchanged": true,
+  "old_verifier_rerun": false,
+  "result": "accepted without correction",
+  "review_sha256": "09ac3da6c5dc11289c045fdc59a3e59c9e1210637258f7080d011317fa06612c",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, b08_new_scope"
+}
