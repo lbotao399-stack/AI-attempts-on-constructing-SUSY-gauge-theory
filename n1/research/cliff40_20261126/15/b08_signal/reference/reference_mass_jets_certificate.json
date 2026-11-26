@@ -1,0 +1,52 @@
+{
+  "details": {
+    "auxiliary_nonzero_spatial_fixture": "b=1, all sin(k_j)=2/3, exp(-omega_f)=1/3",
+    "clover_pairs_per_trace": 36,
+    "clover_planes": 6,
+    "color_coordinates": 3,
+    "complete_mass_series_radius": "1/(4*N)",
+    "continued_Ward_value_at_upper_pole": "I*sin(pi/N)",
+    "current_signal_series_constants": [
+      4000000000,
+      300000000000000
+    ],
+    "determinant_double_pole_coefficient_without_N_power": "144*sqrt(3)*sin(pi/N)",
+    "determinant_signal_series_constant": 3000000000000000000000000,
+    "exact_temporal_contact_blocks": 30,
+    "full_12_coordinate_inverse_blocks": 30,
+    "harmonic_deletion_zero_double_pole_negative_control": true,
+    "mass_coefficient_identities_through_order_three": 264,
+    "nearest_current_pole_residues": [
+      "-6",
+      "-18*sqrt(3)*I",
+      "-12*I*sine",
+      "12*sqrt(3)*sine",
+      "6*I*sine",
+      "-18*sqrt(3)*sine"
+    ],
+    "nonzero_omitted_contact_errors": 9,
+    "original_zero_spatial_mass_fixtures": [
+      "N=12,m=1/2592",
+      "N=9,m=0"
+    ],
+    "pinned_source_blobs": 5,
+    "root_of_unity_periods": [
+      9,
+      12,
+      15,
+      18,
+      24,
+      30,
+      42
+    ],
+    "spinor_coordinates": 4
+  },
+  "exact_checks": 797,
+  "scope": "Complete fixed-period compact weak-coupling reference; B08 open, Wilson score 40.",
+  "sha256": {
+    "proof": "658963b817d21a49384f8fae78bd546b55cef484e7e3cc40c3a74543c803926e",
+    "source_registry": "379c67152a90dc95d7a821a63e3f047ad40c4253a52328e3305ed333bfa0af62",
+    "verifier": "2e41f81b5dc35148871287c1e02df0041d77fe2ff2ac64c8ac0f0d9c17f85032"
+  },
+  "status": "PASS"
+}

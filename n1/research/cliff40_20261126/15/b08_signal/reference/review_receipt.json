@@ -1,0 +1,13 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root",
+  "human_operator": "Li Botao",
+  "path_base": "component root",
+  "scope": "Bounded reference proof review; B08 open; Wilson score40 unchanged.",
+  "sha256": {
+    "reference_mass_jets.md": "658963b817d21a49384f8fae78bd546b55cef484e7e3cc40c3a74543c803926e",
+    "verify_reference_mass_jets.py": "2e41f81b5dc35148871287c1e02df0041d77fe2ff2ac64c8ac0f0d9c17f85032",
+    "reference_mass_jets_certificate.json": "4da0a7bbd0ec8e9beb64864672b53c4db6bc5e841791dde8b4d638e7730c5955",
+    "source_registry.json": "379c67152a90dc95d7a821a63e3f047ad40c4253a52328e3305ed333bfa0af62",
+    "INDEPENDENT_REVIEW.md": "39d56e5d04fb9b528d2248c704e558b0c1861a559e981b5be5d93363ed7cd385"
+  }
+}

@@ -2478,3 +2478,84 @@ the accepted Wilson score remains 40. The frozen criteria, ledger,
 ownership records and every preceding research proof are unchanged.
 
 **Signed:** ChatGPT, GPT-6 Astra Pro, coordinating `/root`, for Li Botao.
+
+
+## 2026-11-26 — Issue149 / cliff40-15: the full-current Wronskian and mass response
+
+Human operator: Li Botao (`lbotao399-stack`). Actual AI system: ChatGPT,
+GPT-6 Astra Pro, coordinating `/root` with separately tasked
+`b08_determinant_signal`, `b08_connected_saturation`, and
+`b08_reference_response` authors/reviewers. Continuing original
+Wilson--Majorana B08 in Issue104 / PR166. Parent scientific input:
+`13bd685f11823b3534cf227c9ef3a64328178e82`; main inspected:
+`96ed5dd0ef900f1f511f68ef41460427bc97c39f`. Bounded new packet:
+[`n1/research/cliff40_20261126/15/b08_signal/`](n1/research/cliff40_20261126/15/b08_signal/README.md).
+
+The original complete clover current is closed under its actual coherent
+adjoint, including all electric temporal leaves. The canonical transfer
+normalization and the graded odd-source trace sign are explicit. Its
+complete interacting thermal spectrum gives
+
+\[
+c_1\partial_0^c c_1-c_2\partial_0^c c_2\ge0
+\qquad(4\le t<N/2).
+\]
+
+The proof describes its exact equality cases and proves a positive
+contribution from every pair of distinct occupied absolute transition
+energies. At the original time `t=N/3`, it applies to `3|N`, `N>=12`,
+throughout the original signed mass cap and positive bare coupling.
+Each amplitude is fully physically integrated; its products retain two
+independent coarse integrations.
+
+The original current identity and exact bare Ward identity give
+
+\[
+2(c_1\tau_2-c_2\tau_1)
+=c_1\partial_0^c c_1-c_2\partial_0^c c_2+c_1b_2-c_2b_1.
+\]
+
+The bare-mass terms cancel. An independently controlled exact mixing
+coefficient obeys `(2-A)(c1 tau2-c2 tau1)=c1 partial c1-c2 partial c2`;
+its quotient definition cannot be used circularly to prove nonvanishing.
+At a Ward-numerator zero, strict Wronskian positivity reduces a common
+numerator/denominator zero to `tau1=tau2=0`. Neither uniform strictness
+nor the required electric/defect signal margin is asserted here.
+
+The complete retained Gaussian third mass response has upper bound
+`20 sum_{k<=ceil(N/6)}1/k+60` and zero-mass lower bound
+`[floor(log2(N/128))+1]/(16 pi^4)-135/32` for fine `N>=128`, `3|N`.
+The latter grows logarithmically; its negative value at moderate periods
+is not represented as a positive lower bound. The prior first-two-real-
+derivative route remains available. Odd-current cuts permit one covariance
+line, so the vacuum two-line parity argument cannot remove that source
+line. This is not a divergence theorem for the physical Ward ratio.
+
+Every complete compact-reference mass derivative has a summable bound
+at radius `1/(4N)` and the original current/determinant signal powers.
+All three temporal contact sites enter the differentiated propagator
+series. The resulting relative determinant response is explicit on
+bounded `N|m|` windows. At the nearest individual-current poles,
+
+\[
+\operatorname*{Res}_{m=e^{i\pi/N}-1}c_{2,0}
+=-18i\sqrt3/N^5,
+\qquad
+\mathfrak m_{N,0}(e^{\pm i\pi/N}-1)=\pm i\sin(\pi/N).
+\]
+
+The latter are removable values of the full Ward ratio. All nonzero
+spatial momenta are regular there, and the compact harmonic term supplies
+the nonzero determinant double-pole coefficient. The full flat-holonomy
+identification is the pinned fixed-period central-residue theorem; it
+does not supply a uniform interacting limit.
+
+The three exact verifiers pass, with separately attributed internal AI
+reviews and a final integration/scope review in the packet. These are
+finite algebraic checks plus written analytic proofs, not external human
+refereeing or proof-assistant certification. Original RC at prescribed
+bare coupling remains distinct from fixed-output RC'. The common physical
+partition cancels; no separate quantitative partition gate or full C15
+prerequisite is added. The interacting determinant margin, relative
+response, endpoint signs and required trajectory-domain bounds remain
+unproved. **B08 remains open; accepted Wilson score remains 40.**
