@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-26",
+  "timezone": "America/Los_Angeles",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, b08_connected_transfer",
+  "human_operator": "Li Botao",
+  "author_of_reviewed_consequence": "ChatGPT, GPT-6 Astra Pro, coordinating root",
+  "disclosure": "Reviewer authored the separate current-admission input; this review covers the root-authored saturation, normalization, readout and scope consequence, not independent validation of that input.",
+  "disposition": "Accepted at the stated finite-volume conditional scope; B08 open; accepted Wilson score40.",
+  "independent_replay": {
+    "directory": "saturation",
+    "command": "python3 -I -B verify_physical_current_saturation.py --check",
+    "exit_code": 0,
+    "exact_checks": 81495,
+    "source_identities": 4
+  },
+  "sha256": {
+    "physical_current_saturation.md": "e33b5203f16b41694bf803ccef39fc428946964c6f5c66e0491224d950ad316a",
+    "verify_physical_current_saturation.py": "48f7c4236e9b6a5f5c1e14e0005ffd64465803fb3abd741dbf8f0e9f2b14da04",
+    "source_registry.json": "3f0757930efcc48a1ec011a8e54eb13985b630beb92f8b95b6a79147c12c174f",
+    "physical_current_saturation_certificate.json": "6db6b9c937c147077a7be592db8563c5d6a2327550665272ab3dd07ddda8c8c7",
+    "review/INDEPENDENT_REVIEW.md": "7be2056de36f36f19f39f9355786880bb7cadc233f771fc88e06c64c291a41c0"
+  }
+}

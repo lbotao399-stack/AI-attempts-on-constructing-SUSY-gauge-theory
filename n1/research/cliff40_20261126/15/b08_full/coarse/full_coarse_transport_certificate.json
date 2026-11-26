@@ -1,0 +1,33 @@
+{
+  "counts": {
+    "admission": 16,
+    "complete_sources": 12289,
+    "constants": 6,
+    "gaussian_fiber": 8192,
+    "mass_marks": 98304,
+    "negative_controls": 3,
+    "normalized_scores": 1,
+    "oscillation": 4,
+    "physical_masks": 65577,
+    "sources": 25,
+    "tag_coupling": 513,
+    "tail_marks": 31,
+    "ward_ratio": 2
+  },
+  "fixture": {
+    "fixture_downstream_polynomial_even_terms": 64,
+    "fixture_full_source_coefficients": 4096,
+    "fixture_mask_probability": "13/17",
+    "support_bound_per_link_at_51": 27060804
+  },
+  "immutable_git_sources": 8,
+  "non_git_review_snapshots": 1,
+  "scope": "Exact finite identities plus the separately written analytic proof; no B08 closure.",
+  "sha256": {
+    "full_coarse_transport.md": "4a8c85a8b655c4fcc2d0c8a01d21094c8f26b42731e5b8c7250d80600e82db12",
+    "source_registry.json": "33ec6c8e236eb8e269f00bf5fda40baca308e0a88f16ce74185551feac5bbfb0",
+    "verify_full_coarse_transport.py": "7342eb740a1b51327e0ad1e3a6f7bc098a918dd8cccf47f403503cb001fd95d3"
+  },
+  "status": "PASS",
+  "total_exact_checks": 184963
+}

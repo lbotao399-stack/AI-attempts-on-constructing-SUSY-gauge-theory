@@ -1,0 +1,22 @@
+{
+  "date": "26 November 2026 America/Los_Angeles",
+  "decision": "Accepted at stated connected physical-source domain and finite conditional saturation scope; B08 remains open, Wilson score 40.",
+  "human_operator": "Li Botao",
+  "independent_execution": {
+    "command": "python3 -I -B verify_physical_current_joint_domain.py --check",
+    "cwd": "connected",
+    "exact_checks": 15549,
+    "exit_code": 0,
+    "source_identities": 11
+  },
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/b08_coarse_integral",
+  "saturation_review_scope": "Analytic source-family and scope compatibility only; no separate saturation replay claimed.",
+  "sha256": {
+    "../saturation/physical_current_saturation.md": "e33b5203f16b41694bf803ccef39fc428946964c6f5c66e0491224d950ad316a",
+    "physical_current_joint_domain.md": "ab1b31f6fa3c5a813ae06954b47047e0ea653d0abef48169cda4cb42cfb72d6b",
+    "physical_current_joint_domain_certificate.json": "a1862de91f8bff58ece31d5e696de68e7c3e34a08968b90776194d24c15ab097",
+    "review/secondary_scope_review.md": "d2ebfe61afbbcb6dee08a10e71f2b62a6e8fa50ad04a0b5a47f21c5eb3499f7a",
+    "source_registry.json": "52a0c4b95e9721c883e2307196373e8064b3faa7062e5de4e8e55cabce035014",
+    "verify_physical_current_joint_domain.py": "0421d6ddf4170b1efd026488518d67e074d6632d78bdb66aa19015777f111a43"
+  }
+}

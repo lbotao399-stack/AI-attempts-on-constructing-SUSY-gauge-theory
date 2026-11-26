@@ -1,0 +1,17 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, coordinating /root",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/b08_physical_slope",
+  "date": "26 November 2026, America/Los_Angeles",
+  "decision": "Accepted for the full compact reference signal-window theorem; no interacting B08 inference.",
+  "prior_authorship_disclosed": "Reviewer authored the imported preceding reference lower bound; the new upper-bound calculation has a distinct author.",
+  "command": "python3 -I -B verify_reference_signal_mass_window.py --check",
+  "exit_code": 0,
+  "exact_checks": 2349,
+  "sha256": {
+    "reference_signal_mass_window.md": "4da30cfa1354ac758e7032102fd0ec8f88843572695be531b97b3d3b156bccaa",
+    "verify_reference_signal_mass_window.py": "7bd2d4cdc84b94fbb1884895388ce06b9c0f05dc0c6e18a65afe0cdc27878697",
+    "source_registry.json": "0bccebd2e14fc160b7bd3d2d6eb72493b678558bdb5b0808e62a46dad5f6b813",
+    "reference_signal_mass_window_certificate.json": "6fafe90b861e083ec971dff72d0f1c48d2d7d0b6810fc1273e4c4df1ad1fc798",
+    "INDEPENDENT_REVIEW.md": "63164e5fd837720aae789a5512b54227ccb7377246fdad21a8b5bff6969e63ab"
+  }
+}

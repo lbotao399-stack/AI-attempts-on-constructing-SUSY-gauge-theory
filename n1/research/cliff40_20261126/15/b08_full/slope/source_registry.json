@@ -1,0 +1,34 @@
+[
+  {
+    "file": "sources/all_period_reference_determinant.md",
+    "ref": "ccb6a64cf2389a91575fad98a52d820d5fbf77ad",
+    "path": "n1/research/cliff40_20261126/15/b08_physical/determinant/all_period_reference_determinant.md",
+    "bytes": 21197,
+    "sha256": "1da27522828a69b7a6988551099ed02d12f4751f4fc34330364bf175acca893f",
+    "git_blob": "c239929abce5b30522320ee2889c30b3a3b1fab8"
+  },
+  {
+    "file": "sources/compact_ward_root.md",
+    "ref": "43e9be571916c970549ea327bff3f362dd98b2b1",
+    "path": "n1/research/wilson_compact_ward_root/README.md",
+    "bytes": 29345,
+    "sha256": "30c660d449399a152378a47e540893f78cef1e4fcf55fe7f5ec86e0edd699e62",
+    "git_blob": "8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5"
+  },
+  {
+    "file": "sources/original_b08.md",
+    "ref": "f88b6b493c9b0122facf9e8e0f131d9263e2319d",
+    "path": "n1/research/team_20261124/b08/README.md",
+    "bytes": 15791,
+    "sha256": "4a4ef4451d67302acd0459a3a5a7083e6d8e35c72a7d69c22b1edf696b361f38",
+    "git_blob": "d816ea77ee0583dfcd8c400ff978b31adf7b27d1"
+  },
+  {
+    "file": "sources/thermal_alignment_obstruction.md",
+    "ref": "ccb6a64cf2389a91575fad98a52d820d5fbf77ad",
+    "path": "n1/research/cliff40_20261126/15/b08_relative/determinant/thermal_alignment_obstruction.md",
+    "bytes": 18213,
+    "sha256": "e645174438445758d2ba3c6bfdede16f7f8fc54382b8a6d836a6d24f12987c17",
+    "git_blob": "e267b43b8887da3f2611f3da83f61df422ae1289"
+  }
+]

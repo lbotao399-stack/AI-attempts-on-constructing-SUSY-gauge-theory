@@ -1,0 +1,17 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/b08_connected_transfer",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, coordinating /root",
+  "date": "26 November 2026, America/Los_Angeles",
+  "decision": "Accepted for complete physical current-source admission and simultaneous conditional mass/bare-coupling/coarse response; no full coarse integral or B08 closure.",
+  "command": "python3 -I -B verify_physical_current_joint_domain.py --check",
+  "exit_code": 0,
+  "exact_checks": 15549,
+  "source_identities": 11,
+  "sha256": {
+    "physical_current_joint_domain.md": "ab1b31f6fa3c5a813ae06954b47047e0ea653d0abef48169cda4cb42cfb72d6b",
+    "verify_physical_current_joint_domain.py": "0421d6ddf4170b1efd026488518d67e074d6632d78bdb66aa19015777f111a43",
+    "source_registry.json": "52a0c4b95e9721c883e2307196373e8064b3faa7062e5de4e8e55cabce035014",
+    "physical_current_joint_domain_certificate.json": "a1862de91f8bff58ece31d5e696de68e7c3e34a08968b90776194d24c15ab097",
+    "INDEPENDENT_REVIEW.md": "12c617e04a1000f9d51e2a21a98b5c4220c117d58be9990bd330aea7bf8bb845"
+  }
+}

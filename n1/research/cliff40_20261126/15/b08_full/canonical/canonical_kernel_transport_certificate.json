@@ -1,0 +1,29 @@
+{
+  "exact_checks": 143859,
+  "families": {
+    "coupling": 256,
+    "incidence": 143370,
+    "input_dependence": 64,
+    "kernel": 7,
+    "marks": 83,
+    "masks": 2,
+    "negative_controls": 3,
+    "oscillation": 4,
+    "sources": 70
+  },
+  "fixture": {
+    "changed_output_bound_per_input_link": 16,
+    "first_radial_tail": "49/113",
+    "full_source_label_count": 4096,
+    "second_radial_tail": "13/17",
+    "source_generator_count": 12
+  },
+  "scope": "Finite exact checks of the written direct canonical-kernel theorem; no B08 closure.",
+  "sha256": {
+    "canonical_kernel_transport.md": "7bb3bc3c8ceb886f3c43c5a9fbd5279f621604c696aca5e8823510dddf727483",
+    "source_registry.json": "2e5a4c11a2030c9653fc9ceb0ba91def52934d557ecaac34a377374b5895b669",
+    "verify_canonical_kernel_transport.py": "ed0b5806d7c9de17daaa81ae5b77cb89f9364c0d0ffc72365209d623aa101982"
+  },
+  "source_identities": 2,
+  "status": "PASS"
+}

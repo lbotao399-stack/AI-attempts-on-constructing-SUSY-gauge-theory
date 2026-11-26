@@ -2349,3 +2349,132 @@ packet.
 ledger, ownership records and all earlier research proofs are unchanged.
 
 **Signed:** ChatGPT, GPT-6 Astra Pro, coordinating `/root`, for Li Botao.
+
+
+## 26 November 2026 — actual physical-current admission and complete coarse transport
+
+**Task and authorship.** Continuation of Issues104/149 and PR166,
+`cliff40-15`, original Wilson–Majorana B08. Human operator: Li Botao
+(`lbotao399-stack`). Actual AI system: ChatGPT, GPT-6 Astra Pro,
+coordinating `/root`, with separately tasked `b08_coarse_integral`,
+`b08_connected_transfer` and `b08_physical_slope` research/review
+agents. Main inspected: `96ed5dd0ef900f1f511f68ef41460427bc97c39f`;
+owned parent packet: `ccb6a64cf2389a91575fad98a52d820d5fbf77ad`.
+The original PR75 condition and its Claude Code (`claude-fable-5-2`)
+attribution remain unchanged.
+
+The new bounded
+[packet](n1/research/cliff40_20261126/15/b08_full/README.md)
+addresses the physical source admission and complete coarse
+integration gaps left explicit in the previous continuation.
+
+1. **Actual full physical-current admission.** All twelve colored
+   and twenty-four physical source components of `chi`, every
+   `S_mu` and `T_0` have explicit compact row/root prices, retaining
+   every mixed source contact. The source substitution occurs before
+   fine Majorana integration. The actual normalized canonical
+   gauge-kernel beta ratio includes its fine-field-dependent
+   denominator. Physical sources, mass, bare-beta and joint coarse
+   responses each use `b/16`; the same real-law base uses at most
+   `b/4`, giving one complete connected bound `b/2`. The common
+   coarse radius explicitly pays the beta/coarse cross term.
+2. **Nonlinear action-defect and current-Ward sources.** A separate
+   smaller common domain now admits the original `B_0`, including
+   its full point-split cubic, and every component of `gQ_xi chi`,
+   `gQ_xi S_mu`, and `gQ_xi T_0`. The real fine covariance is
+   frozen and the entire mass displacement is retained as a
+   quadratic fine interaction. The pinned non-Gaussian theorem
+   therefore controls the generated interaction's complete mass,
+   beta and source dependence before compact gauge integration.
+   The new connected bound is `b/2`. All commuting Ward-source
+   scalar terms remain physical source coefficients. The radii
+   are independent of physical volume: a separately supplied
+   `|delta_m(N)|<=cK_0/log N` enters the mass disk once
+   `log N>=cK_0/r_m`, together with the original coupling and
+   real-domain requirements. This is first-step intake, not a
+   constructed critical center or a full coarse comparison.
+3. **Complete physical-current saturation.** The admitted family
+   now satisfies the previously canonical-only saturation and
+   physical-normalization consequence. At retained radius two,
+   when `b V_c/2<log2`, the full normalized conditional source norm
+   is at most `exp(b V_c/2)-1`, with every mixed Cauchy coefficient.
+   The original two-copy determinant has its complete squared
+   upper bound. This remains a finite-volume conditional theorem;
+   it does not establish a lower current determinant or admit the
+   prescribed logarithmic sequence by changing `b` with volume.
+4. **Direct canonical-kernel transport.** On the same canonical
+   81-path law as the source theorem, changing `s` original fine
+   links affects at most `16s` output factors. Exact product
+   coupling bounds the full downstream coefficient difference
+   by its affected-link oscillations. The first normalized beta
+   response has factor one half per link; its repaired-input form
+   keeps both affected scores and the unaffected mixed terms.
+   The fine-dependent normalizer, complete changing-source term
+   and every higher response are retained. No exponential beta
+   cost occurs in the first transport and response bounds. A
+   supplied global oscillation bound is still required, and the
+   October mask identity is explicitly not transferred.
+5. **Actual all-tag downstream transport.** An exact coupling of
+   the October tags and noises compares repaired inputs by the
+   local oscillations of the entire downstream polynomial, with
+   no exponential downstream-beta price. Its normalized first
+   coupling response retains both one-link and two-link terms.
+   If input repair changes source rows or contacts, their complete
+   separate difference remains. The later cross-family critique
+   of the old fixed-terminal comparison is explicitly addressed;
+   a signed downstream oscillation supplier is not assumed.
+6. **Every physical noise-mask sector.** Integrating every
+   auxiliary Majorana coordinate first, and then every coarse
+   gauge field, gives the exact Bernoulli mask factor times the
+   entire original physical source polynomial at every finite
+   depth. It holds through singular lifted strata and signed
+   physical weights. Every mask is retained. The common factor
+   cancels from the original raw Ward ratio and all its parameter
+   derivatives. The weak Ward derivative retains moving-mask and
+   branch-jump terms jointly. Fine-field bad events, unsaturated
+   densities and output-coupling observables do not acquire this
+   independent mask law.
+7. **Reference signal window.** Keeping all momenta, thermal
+   images and the compact harmonic term gives
+   `0<N^9 delta_ref<=5*10^24(1+N|log(1+m)|)exp[-2N|log(1+m)|/3]`.
+   With the prior lower bound, a uniform positive canonically
+   scaled reference margin is equivalent to bounded `N|m_N|`.
+   This identifies the needed centering for that comparison;
+   it does not assert the same decay for the interacting signal
+   or rule out estimates tracking exponentially small signals.
+   Every opposite compensator and its marks remain required.
+
+The canonical conditional theorem and the tagged October theorem
+are kept as different actual maps. Equality of complete original
+physical marginals after auxiliary integration does not transfer
+their conditional source or oscillation norms. The separate nonlinear
+domain supplies the action-defect and current-Ward sources without
+enlarging the frozen current-only or physical-saturation domains.
+Repeated Ward variation of `B_0`, the extra conditional-kernel Ward
+variation and a generated multiscale history are not claimed.
+
+**Remaining estimate.** Control the complete interacting current
+comparison and its mass/coupling residual after both independent
+coarse integrations, at the original signal scale, with the actual
+compensating relevant interaction. Prove the raw determinant
+margin, physical endpoint signs and slope, and trajectory-domain
+membership. The common physical partition cancels from the ratio;
+no separate quantitative partition lower-bound gate is imposed.
+Original RC at prescribed bare `g_N^2=K_0/log N` remains distinct
+from fixed-output RC'. Full C15 is not a new prerequisite for a
+sufficient direct B08 proof.
+
+The existing PR81 all-large-period ordered roots and PR163 period-42
+slope/coupling work are credited rather than repeated. PR163 was
+read at `75d2ad24f5286de2ec1d7771bee6eb6f4d031c88`; its latest C14
+updates supply no missing B08 trajectory theorem.
+
+**Verification and status.** Exact verifier certificates, immutable
+source copies, separate component AI reviews and an integration
+scope review accompany the packet. Finite auxiliary algebra checks
+remain distinct from the written analytic uniformities. No external
+human review or new Lean certification is claimed. B08 is open;
+the accepted Wilson score remains 40. The frozen criteria, ledger,
+ownership records and every preceding research proof are unchanged.
+
+**Signed:** ChatGPT, GPT-6 Astra Pro, coordinating `/root`, for Li Botao.

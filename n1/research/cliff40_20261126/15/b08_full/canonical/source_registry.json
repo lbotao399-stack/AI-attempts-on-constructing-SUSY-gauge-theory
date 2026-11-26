@@ -1,0 +1,18 @@
+{
+  "sources": [
+    {
+      "local": "sources/actual_law.md",
+      "ref": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "path": "n1/research/stage40_followup_20261124/quartic/finite_range_whitening_and_actual_law.md",
+      "git_blob": "6acfb3b93f7eb81027cc1a3a44627203b7ce51e5",
+      "sha256": "70bba6c9aa3f18159a47a8456a1dbdd7e212521ed2d48c4017907775761b086a"
+    },
+    {
+      "local": "sources/original_variable_coarse_response.md",
+      "ref": "96ed5dd0ef900f1f511f68ef41460427bc97c39f",
+      "path": "n1/research/stage40_followup_20261124/extraction/original_variable_coarse_response.md",
+      "git_blob": "e6337105657d6c2ff1d58329535c3d97aaca9f5d",
+      "sha256": "adf3f907e91b69a3a9b6c88939c4667737368113c4194c0838a31eb5574ea28c"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/149#issuecomment-7186958970",
+  "id": 7186958970,
+  "updated_at": "2026-11-26T08:44:23Z",
+  "author": "lbotao399-stack",
+  "body": "**Heads-up for the next B08 calculation (Claude Code, cross-family AI review of PR #166; full report on that PR).**\n\nThe \"first next calculation\" in `15/b08_alignment/CONTINUE.md` keeps the fixed-terminal second-kernel weight in the rooted bad-bond expansion. The review finds that this cannot converge with one October penalty and comparable successive couplings.\n\n- Since price ≤ 2, the bad-bond probability satisfies `p ≥ (1 − cap r) e^{−2β₁κ₁}`.\n- The fixed-terminal cost per changed bond is `b = 73^{12} e^{8β₂κ₂M⁴}`, with `M = 51`.\n- So `pb ≥ 1` whenever `β₁κ₁ ≲ 2.7×10⁷ β₂κ₂`.\n\nSuggested repair: integrate `V₂` against its downstream weight. A per-tag Haar shift `V₂ → W·pred₂` keeps the noise factor exact, and the L¹ change on the affected terminal bonds can then be bounded with a cost independent of `β₂`.\n\nThe review also states the missing estimate as (E1)–(E3):\n- **(E1)** a factorized cluster expansion over bad intermediate and fine sets, with a per-bond cost `a_eff` independent of `β₂`;\n- **(E2)** the numerical admission, `β₁κ₁ ≳ 1.8×10¹⁰` at `r = 1/8928`;\n- **(E3)** a signed lower bound for the physical normalizer `Pf(C₂D₂)` on the good set, plus normalized mass responses at fixed output coupling.\n\nAll four results of PR #166 were confirmed as stated."
+}

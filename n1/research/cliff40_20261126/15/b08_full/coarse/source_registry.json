@@ -1,0 +1,86 @@
+{
+  "sources": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "0da305dffe9cd01ba5eab118582ab43154b486f0",
+      "path": "n1/research/cliff40_20261126/15/b08_alignment/actual_kernel_alignment.md",
+      "local": "sources/actual_kernel_alignment.md",
+      "bytes": 13401,
+      "sha256": "5a0e96c018873aa153932023ae3d408beefe38864c734a7b95c19eb283babcbe",
+      "git_blob": "e15dd1a8094589b31c1d46132aa7a8b461a27bd9"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "0da305dffe9cd01ba5eab118582ab43154b486f0",
+      "path": "n1/research/cliff40_20261126/15/b08_alignment/bad_alignment_pfaffian_repair.md",
+      "local": "sources/bad_alignment_pfaffian_repair.md",
+      "bytes": 22123,
+      "sha256": "0676dad1d46df04cf704e4b43d442f13cc870050e11a1679f1919f036e495633",
+      "git_blob": "2ce8087ff7bda57765014ddb2a15d609928877e4"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "0b83f55fcd615546352215349b2bf361a5dc6a58",
+      "path": "n1/research/cliff40_20261126/15/b08_physical/saturation/complete_physical_saturation.md",
+      "local": "sources/complete_physical_saturation.md",
+      "bytes": 21211,
+      "sha256": "c55c237992c93abf40dc8e98b99c9daea2108d4a6d7f0ee64060f6d6e06f6327",
+      "git_blob": "26779c0d8b84adc4b8f4812c65e94453a588825e"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "ccb6a64cf2389a91575fad98a52d820d5fbf77ad",
+      "path": "n1/research/cliff40_20261126/15/b08_relative/relative/relative_gaussian_ward_response.md",
+      "local": "sources/relative_gaussian_ward_response.md",
+      "bytes": 23476,
+      "sha256": "e5e61b677f626bfea75e84738d240e0a7359c1e6292e2e1d3cf031d43650e919",
+      "git_blob": "267fb8eaeb3b962bd78bcf6d3f77daf4fcbb401a"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "f88b6b493c9b0122facf9e8e0f131d9263e2319d",
+      "path": "n1/research/team_20261124/b08/README.md",
+      "local": "sources/original_b08_current.md",
+      "bytes": 15791,
+      "sha256": "4a4ef4451d67302acd0459a3a5a7083e6d8e35c72a7d69c22b1edf696b361f38",
+      "git_blob": "d816ea77ee0583dfcd8c400ff978b31adf7b27d1"
+    },
+    {
+      "repository": "yang-mills-group/YM",
+      "commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+      "path": "submissions/openai-20261028/submission/YM/RG/Block.lean",
+      "local": "sources/Block.lean",
+      "bytes": 9856,
+      "sha256": "f6c75b9e072cf30c89a7a5974d62584d37e429cc575f0c2203dea0a6a7a3c341",
+      "git_blob": "b5b53828c5fb3fe94e1a69a4b0a24625371290ad"
+    },
+    {
+      "repository": "yang-mills-group/YM",
+      "commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+      "path": "submissions/openai-20261028/submission/YM/RG/Patch.lean",
+      "local": "sources/Patch.lean",
+      "bytes": 7151,
+      "sha256": "c85cca3ad0fe6c6394a1396f076121f38e254a45b1573126c9560d4c39577e2a",
+      "git_blob": "1ba0ee683120d9355e9501b8139a31e8b8b752b8"
+    },
+    {
+      "repository": "yang-mills-group/YM",
+      "commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+      "path": "submissions/openai-20261028/submission/YM/Gauge/MatrixGroup.lean",
+      "local": "sources/MatrixGroup.lean",
+      "bytes": 9015,
+      "sha256": "6f711c96a30764ead7e4ceced4fd76a18c3ee307879945699b5059f3361a59d8",
+      "git_blob": "9db6c958d7502f354bb0562cec862ac6b7fd2364"
+    }
+  ],
+  "non_git_sources": [
+    {
+      "kind": "github_comment_snapshot",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/149#issuecomment-7186958970",
+      "comment_id": 7186958970,
+      "updated_at": "2026-11-26T08:44:23Z",
+      "local": "sources/issue149_review_comment.json",
+      "sha256": "74c1420585382f0623429bc6aac6c7b85783d7277b833e3bc6f4dc258f7c10ee"
+    }
+  ]
+}

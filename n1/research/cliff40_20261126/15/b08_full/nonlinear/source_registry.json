@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "human_operator": "Li Botao (lbotao399-stack)",
+  "author": "ChatGPT, GPT-6 Astra Pro, b08_connected_transfer",
+  "main": "96ed5dd0ef900f1f511f68ef41460427bc97c39f",
+  "parent": "ccb6a64cf2389a91575fad98a52d820d5fbf77ad",
+  "sources": [
+    {
+      "local": "sources/physical_ward_sources.md",
+      "ref": "0b83f55fcd615546352215349b2bf361a5dc6a58",
+      "path": "n1/research/cliff40_20261126/15/b08_physical/ward_sources/physical_ward_sources.md",
+      "git_blob": "53418f887537f2b5730b60baf80b07a02cf311fd",
+      "sha256": "af023e7530e0bc420d33db95cca88ea7e38beed3c1fc7ff7daf79db6a8071d65"
+    },
+    {
+      "local": "sources/current_and_ward.md",
+      "ref": "96ed5dd0ef900f1f511f68ef41460427bc97c39f",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "local": "sources/global_compact_sources_and_surgery.md",
+      "ref": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "path": "n1/research/stage40_followup_20261124/compact/global_compact_sources_and_surgery.md",
+      "git_blob": "e41927593f558cfb36b433cc26692d759b018342",
+      "sha256": "f52bcf4010894cc1f4e5fb46bd2ed4162682abcbdf6b6f4b780b46b10b749222"
+    },
+    {
+      "local": "sources/global_compact_inverse_logarithm.md",
+      "ref": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "path": "n1/research/stage40_followup_20261124/compact/global_compact_inverse_logarithm.md",
+      "git_blob": "26922ad399eb3af3e6b6218646b56d5688234a32",
+      "sha256": "872f705e8708da0e433f3998a4784864b30c91e9ec428e243b204ce0b4c47a20"
+    },
+    {
+      "local": "sources/one_copy_connected_logarithm.md",
+      "ref": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+      "path": "n1/research/stage40_followup_20261124/extraction/one_copy_connected_logarithm.md",
+      "git_blob": "d1af7457d302e225f5ddbf2010da2d315fc14202",
+      "sha256": "50b29d2de9c65f08d392513b1ceb9895bc08cd0b6038a157d96a722bbf04145a"
+    },
+    {
+      "local": "sources/original_b08.md",
+      "ref": "f88b6b493c9b0122facf9e8e0f131d9263e2319d",
+      "path": "n1/research/team_20261124/b08/README.md",
+      "git_blob": "d816ea77ee0583dfcd8c400ff978b31adf7b27d1",
+      "sha256": "4a4ef4451d67302acd0459a3a5a7083e6d8e35c72a7d69c22b1edf696b361f38"
+    },
+    {
+      "local": "sources/one_copy_parameter_selection.md",
+      "ref": "96ed5dd0ef900f1f511f68ef41460427bc97c39f",
+      "path": "n1/research/stage40_followup_20261124/quartic/one_copy_parameter_selection.md",
+      "git_blob": "583aba028e232960196da86dc281e7c1a6c74dd0",
+      "sha256": "82b06b5fb2ba672a5a452132ac04dc9a0806998777874167232f360bd7cf8ddd"
+    },
+    {
+      "local": "sources/original_variable_coarse_response.md",
+      "ref": "96ed5dd0ef900f1f511f68ef41460427bc97c39f",
+      "path": "n1/research/stage40_followup_20261124/extraction/original_variable_coarse_response.md",
+      "git_blob": "e6337105657d6c2ff1d58329535c3d97aaca9f5d",
+      "sha256": "adf3f907e91b69a3a9b6c88939c4667737368113c4194c0838a31eb5574ea28c"
+    },
+    {
+      "local": "sources/global_compact_interaction_algebra.md",
+      "ref": "96ed5dd0ef900f1f511f68ef41460427bc97c39f",
+      "path": "n1/research/stage40_followup_20261124/extraction/global_compact_interaction_algebra.md",
+      "git_blob": "71a2075f796c443a08c8cc71f704ff73daaaed13",
+      "sha256": "d14c3418e4e3934b87f34b7953a5da3c86634c56e02b54767fc5b19230ccb382"
+    },
+    {
+      "local": "sources/complete_ward_remainder.md",
+      "ref": "ccb6a64cf2389a91575fad98a52d820d5fbf77ad",
+      "path": "n1/research/cliff40_20261126/15/b08_relative/ward/complete_ward_remainder.md",
+      "git_blob": "b709577b8b2512e99172455315918e644a24b23b",
+      "sha256": "b6dd0e3d70843b3cb157ee5e05c9ba950f3a9010b6b3e132318f00e5829220a9"
+    },
+    {
+      "local": "sources/physical_current_joint_domain.md",
+      "same_packet_path": "../connected/physical_current_joint_domain.md",
+      "git_blob": "67277146f56cd981170ec3efd79e39dcbb50d3e3",
+      "sha256": "ab1b31f6fa3c5a813ae06954b47047e0ea653d0abef48169cda4cb42cfb72d6b"
+    }
+  ]
+}

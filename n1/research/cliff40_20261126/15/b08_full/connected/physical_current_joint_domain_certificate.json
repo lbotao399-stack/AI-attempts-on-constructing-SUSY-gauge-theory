@@ -1,0 +1,138 @@
+{
+  "accepted_wilson_score": 40,
+  "author": "ChatGPT, GPT-6 Astra Pro, b08_connected_transfer",
+  "b08_status": "open",
+  "current_support_edges": 56,
+  "current_support_vertices": 33,
+  "exact_checks": 15549,
+  "families": {
+    "all_mixed_source_mass_entries": 2598,
+    "all_source_contact_mass_entries": 7782,
+    "bare_beta_radius_budget": 288,
+    "beta_exponential_majorant": 257,
+    "beta_geometry_prices": 4,
+    "beta_log_derivative_budget": 257,
+    "beta_support_counts": 4,
+    "charge_matrix": 34,
+    "closed_clovers": 24,
+    "clover_length": 24,
+    "complete_beta_log_ratio": 66,
+    "complete_contact_mass_price": 2,
+    "complete_curvature": 180,
+    "complete_joint_budget": 6,
+    "complete_mixed_mass_price": 3,
+    "exact_beta_normalizer_inverse": 22,
+    "forest_orbit": 20,
+    "full_clifford": 340,
+    "full_clifford_unitarity": 510,
+    "full_mass_inverse": 870,
+    "full_physical_forest_identity": 578,
+    "full_su2": 24,
+    "joint_beta_coarse_coefficients": 84,
+    "joint_coarse_radius_budget": 144,
+    "joint_mass_radius_budget": 288,
+    "mass_geometric_budget": 514,
+    "mass_geometric_identity": 257,
+    "mixed_contact_negative_control": 2,
+    "normalized_beta_marks": 22,
+    "omitted_beta_coarse_negative_control": 22,
+    "omitted_normalizer_negative_control": 2,
+    "source_dimensions": 4,
+    "source_git_blobs": 11,
+    "source_prices": 2,
+    "source_radius_budget": 288,
+    "source_sha256": 11,
+    "support_counts": 5
+  },
+  "human_operator": "Li Botao",
+  "physical_current_components_per_fine_site": 24,
+  "schema": 1,
+  "scope": "Exact finite algebra and pinned source identities for the complete conditional physical-current joint domain; not a B08 proof.",
+  "sha256": {
+    "physical_current_joint_domain.md": "ab1b31f6fa3c5a813ae06954b47047e0ea653d0abef48169cda4cb42cfb72d6b",
+    "source_registry.json": "52a0c4b95e9721c883e2307196373e8064b3faa7062e5de4e8e55cabce035014",
+    "verify_physical_current_joint_domain.py": "0421d6ddf4170b1efd026488518d67e074d6632d78bdb66aa19015777f111a43"
+  },
+  "source_components_per_fine_site": 36,
+  "source_records": 11,
+  "sources": [
+    {
+      "git_blob": "53418f887537f2b5730b60baf80b07a02cf311fd",
+      "local": "sources/physical_ward_sources.md",
+      "path": "n1/research/cliff40_20261126/15/b08_physical/ward_sources/physical_ward_sources.md",
+      "ref": "0b83f55fcd615546352215349b2bf361a5dc6a58",
+      "sha256": "af023e7530e0bc420d33db95cca88ea7e38beed3c1fc7ff7daf79db6a8071d65"
+    },
+    {
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "local": "sources/current_and_ward.md",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "ref": "96ed5dd0ef900f1f511f68ef41460427bc97c39f",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "git_blob": "e41927593f558cfb36b433cc26692d759b018342",
+      "local": "sources/global_compact_sources_and_surgery.md",
+      "path": "n1/research/stage40_followup_20261124/compact/global_compact_sources_and_surgery.md",
+      "ref": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "sha256": "f52bcf4010894cc1f4e5fb46bd2ed4162682abcbdf6b6f4b780b46b10b749222"
+    },
+    {
+      "git_blob": "26922ad399eb3af3e6b6218646b56d5688234a32",
+      "local": "sources/global_compact_inverse_logarithm.md",
+      "path": "n1/research/stage40_followup_20261124/compact/global_compact_inverse_logarithm.md",
+      "ref": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "sha256": "872f705e8708da0e433f3998a4784864b30c91e9ec428e243b204ce0b4c47a20"
+    },
+    {
+      "git_blob": "14ddee4801e9b11c5226dbef6ee916856d439765",
+      "local": "sources/complete_source_mass_jets.md",
+      "path": "n1/research/cliff40_20261126/15/b08_trajectory/complete_source_mass_jets.md",
+      "ref": "ba1906d3a787dd9e1a6137e9a1fffe980f33e77b",
+      "sha256": "61a8f9c3a8f47167e9b8ae53e2f41df2e901d2a665b33655c845ecb3e88c5312"
+    },
+    {
+      "git_blob": "4f43d20d6cd9db127f2ba5cfa0c671c7eb46a02c",
+      "local": "sources/joint_mass_coarse_domain.md",
+      "path": "n1/research/cliff40_20261126/16/mass_response/joint_mass_coarse_domain.md",
+      "ref": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "sha256": "61d0a24786da387642fb661a42cdf62ecb5a991eb44c5be9b5ba75f056da9359"
+    },
+    {
+      "git_blob": "d1af7457d302e225f5ddbf2010da2d315fc14202",
+      "local": "sources/one_copy_connected_logarithm.md",
+      "path": "n1/research/stage40_followup_20261124/extraction/one_copy_connected_logarithm.md",
+      "ref": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+      "sha256": "50b29d2de9c65f08d392513b1ceb9895bc08cd0b6038a157d96a722bbf04145a"
+    },
+    {
+      "git_blob": "d816ea77ee0583dfcd8c400ff978b31adf7b27d1",
+      "local": "sources/original_b08.md",
+      "path": "n1/research/team_20261124/b08/README.md",
+      "ref": "f88b6b493c9b0122facf9e8e0f131d9263e2319d",
+      "sha256": "4a4ef4451d67302acd0459a3a5a7083e6d8e35c72a7d69c22b1edf696b361f38"
+    },
+    {
+      "git_blob": "6acfb3b93f7eb81027cc1a3a44627203b7ce51e5",
+      "local": "sources/actual_law.md",
+      "path": "n1/research/stage40_followup_20261124/quartic/finite_range_whitening_and_actual_law.md",
+      "ref": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "sha256": "70bba6c9aa3f18159a47a8456a1dbdd7e212521ed2d48c4017907775761b086a"
+    },
+    {
+      "git_blob": "583aba028e232960196da86dc281e7c1a6c74dd0",
+      "local": "sources/one_copy_parameter_selection.md",
+      "path": "n1/research/stage40_followup_20261124/quartic/one_copy_parameter_selection.md",
+      "ref": "96ed5dd0ef900f1f511f68ef41460427bc97c39f",
+      "sha256": "82b06b5fb2ba672a5a452132ac04dc9a0806998777874167232f360bd7cf8ddd"
+    },
+    {
+      "git_blob": "e6337105657d6c2ff1d58329535c3d97aaca9f5d",
+      "local": "sources/original_variable_coarse_response.md",
+      "path": "n1/research/stage40_followup_20261124/extraction/original_variable_coarse_response.md",
+      "ref": "96ed5dd0ef900f1f511f68ef41460427bc97c39f",
+      "sha256": "adf3f907e91b69a3a9b6c88939c4667737368113c4194c0838a31eb5574ea28c"
+    }
+  ],
+  "status": "PASS"
+}

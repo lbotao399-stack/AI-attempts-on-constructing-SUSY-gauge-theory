@@ -1,0 +1,40 @@
+{
+  "author_reviewed": "ChatGPT, GPT-6 Astra Pro, /root/b08_connected_transfer",
+  "date": "2026-11-26",
+  "decision": "Accepted at the newly selected conditional nonlinear-source domain. B08 remains open; Wilson score remains 40.",
+  "exclusions": [
+    "No full coarse integral or physical determinant margin",
+    "No critical compensator, endpoint signs, physical slope or interacting trajectory",
+    "No arbitrary additional Ward-source dictionary or physical supersymmetry closure"
+  ],
+  "human_operator": "Li Botao",
+  "independent_execution": {
+    "command": "python3 -I -B verify_complete_nonlinear_source_domain.py --check",
+    "cwd": "nonlinear/",
+    "exact_checks": 90093,
+    "exit_code": 0,
+    "frozen_certificate_match": true,
+    "same_packet_sources": 1,
+    "source_records": 11,
+    "upstream_revision_sources": 10
+  },
+  "path_base": "nonlinear/; every sha256 key is relative to this component directory",
+  "review_scope": [
+    "Complete original B0 including both point-split cubic hopping blocks",
+    "Correct commuting xi and parity of all new source tags",
+    "Full current-Ward scalar and quadratic terms and complete mixed contacts",
+    "Frozen lifted covariance with exact signed mass insertion, including all generated mass dependence",
+    "Full beta series, compact support and source-mean hypotheses, fine-interaction and one-copy budgets",
+    "Smaller conditional domain and exact compensator-radius intake scope"
+  ],
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/b08_coarse_integral",
+  "schema": 1,
+  "sha256": {
+    "../connected/physical_current_joint_domain.md": "ab1b31f6fa3c5a813ae06954b47047e0ea653d0abef48169cda4cb42cfb72d6b",
+    "INDEPENDENT_REVIEW.md": "bb1187538ce243a8c011c315cdd0b906f577b763331e7be3d33188a990c558ba",
+    "complete_nonlinear_source_domain.md": "90208520ec4fb236063b515709ca109f388a2cb2f9c9dff2fb257e9a4f1b489f",
+    "complete_nonlinear_source_domain_certificate.json": "10bdfeeb4095096d6a301b69ba85303fb73776e0d51f537b0418d33d09742184",
+    "source_registry.json": "87b164bf86b0d7a125432f983899492c34737b267f4caf47ba5d0ed710ecb7d7",
+    "verify_complete_nonlinear_source_domain.py": "a6d994e280e3b28faa1cc9cbcd8a0fcb4d193ec761efeb76d40b6a7874532218"
+  }
+}

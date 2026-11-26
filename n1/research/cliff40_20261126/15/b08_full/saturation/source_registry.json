@@ -1,0 +1,33 @@
+[
+  {
+    "file": "sources/relative_gaussian_ward_response.md",
+    "ref": "ccb6a64cf2389a91575fad98a52d820d5fbf77ad",
+    "path": "n1/research/cliff40_20261126/15/b08_relative/relative/relative_gaussian_ward_response.md",
+    "bytes": 23476,
+    "sha256": "e5e61b677f626bfea75e84738d240e0a7359c1e6292e2e1d3cf031d43650e919",
+    "git_blob": "267fb8eaeb3b962bd78bcf6d3f77daf4fcbb401a"
+  },
+  {
+    "file": "sources/thermal_gram_bounds.md",
+    "ref": "ccb6a64cf2389a91575fad98a52d820d5fbf77ad",
+    "path": "n1/research/cliff40_20261126/15/b08_relative/free_gram/thermal_gram_bounds.md",
+    "bytes": 13463,
+    "sha256": "3f05c0374ab8a8b46cedecb363a84ca8b610840f4da47133adc5e0515b43b6f8",
+    "git_blob": "97ad2d209a40d53f2419a73fef257c0ac46afa58"
+  },
+  {
+    "file": "sources/original_b08.md",
+    "ref": "f88b6b493c9b0122facf9e8e0f131d9263e2319d",
+    "path": "n1/research/team_20261124/b08/README.md",
+    "bytes": 15791,
+    "sha256": "4a4ef4451d67302acd0459a3a5a7083e6d8e35c72a7d69c22b1edf696b361f38",
+    "git_blob": "d816ea77ee0583dfcd8c400ff978b31adf7b27d1"
+  },
+  {
+    "file": "sources/physical_current_joint_domain.md",
+    "same_packet_path": "../connected/physical_current_joint_domain.md",
+    "bytes": 20364,
+    "sha256": "ab1b31f6fa3c5a813ae06954b47047e0ea653d0abef48169cda4cb42cfb72d6b",
+    "git_blob": "67277146f56cd981170ec3efd79e39dcbb50d3e3"
+  }
+]

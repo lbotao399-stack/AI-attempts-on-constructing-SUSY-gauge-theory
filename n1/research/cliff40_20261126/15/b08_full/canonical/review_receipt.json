@@ -1,0 +1,17 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/b08_coarse_integral",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, coordinating /root",
+  "date": "26 November 2026, America/Los_Angeles",
+  "decision": "Accepted for exact canonical-kernel transport, complete downstream coefficient comparison, and normalized mass/bare-coupling marks; no global downstream oscillation supplier, October mask transfer, or B08 closure.",
+  "command": "python3 -I -B verify_canonical_kernel_transport.py --check",
+  "exit_code": 0,
+  "exact_checks": 143859,
+  "source_identities": 2,
+  "sha256": {
+    "canonical_kernel_transport.md": "7bb3bc3c8ceb886f3c43c5a9fbd5279f621604c696aca5e8823510dddf727483",
+    "verify_canonical_kernel_transport.py": "ed0b5806d7c9de17daaa81ae5b77cb89f9364c0d0ffc72365209d623aa101982",
+    "source_registry.json": "2e5a4c11a2030c9653fc9ceb0ba91def52934d557ecaac34a377374b5895b669",
+    "canonical_kernel_transport_certificate.json": "2733f72786ee51662b9f53c5a79032b8857dfcf4d300f79a35a6541e08d9ac19",
+    "INDEPENDENT_REVIEW.md": "6ad9dde090a4609041d04daaf78a60cbde46ef78fd6ea14164edf454822b00e7"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "complete_exterior_fixture": {
+    "integration_coordinates": 12,
+    "nonempty_norm": "476508125018353/17205707707252736",
+    "nonzero_coefficients": 256,
+    "source_coordinates": 16,
+    "source_labels_checked": 65536
+  },
+  "exact_checks": 81495,
+  "full_spinor_determinant_cases": 256,
+  "mixed_jet_cases": 125,
+  "scope": "Finite normalization/readout algebra; actual conditional physical source admission is a separately proved input. B08 open; Wilson score 40.",
+  "sha256": {
+    "proof": "e33b5203f16b41694bf803ccef39fc428946964c6f5c66e0491224d950ad316a",
+    "source_registry": "3f0757930efcc48a1ec011a8e54eb13985b630beb92f8b95b6a79147c12c174f",
+    "verifier": "48f7c4236e9b6a5f5c1e14e0005ffd64465803fb3abd741dbf8f0e9f2b14da04"
+  },
+  "shared_budget_cases": 1023,
+  "source_identities": 4,
+  "status": "PASS"
+}

@@ -1,0 +1,25 @@
+{
+  "complete_clifford_dimension": 4,
+  "complete_clover_planes": 6,
+  "complete_thermal_image_cases": 144,
+  "exact_checks": 2349,
+  "integer_shell_moments": [
+    6,
+    30,
+    222,
+    2190
+  ],
+  "scope": "Complete compact weak-coupling reference only; B08 open, Wilson score 40.",
+  "sha256": {
+    "proof": "4da30cfa1354ac758e7032102fd0ec8f88843572695be531b97b3d3b156bccaa",
+    "source_registry": "0bccebd2e14fc160b7bd3d2d6eb72493b678558bdb5b0808e62a46dad5f6b813",
+    "verifier": "7bd2d4cdc84b94fbb1884895388ce06b9c0f05dc0c6e18a65afe0cdc27878697"
+  },
+  "source_blobs": 4,
+  "spatial_shell_budgets": [
+    10680,
+    210480
+  ],
+  "status": "PASS",
+  "wilson_dispersion_fixtures": 320
+}
