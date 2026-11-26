@@ -1,0 +1,153 @@
+{
+  "task_id": "stage45-complete-interface-20261124",
+  "issue": 74,
+  "parent_issue": 72,
+  "human_operator": "Li Botao",
+  "ai_system": "ChatGPT GPT-6 Astra Pro",
+  "date": "2026-11-24",
+  "timezone": "America/Los_Angeles",
+  "input_commit": "a573a6a4aab8412655530317e6e4fae2dac7e617",
+  "input_tree": "c938d6df1f4907cc62a864e23e037947d3389358",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "commands": [
+    {
+      "command": "python3 -I -B n1/research/stage45_interface_20261124/background/verify_positive_clover_completion.py",
+      "exit_code": 0,
+      "stdout": "{\n  \"all_residuals_exactly_zero\": true,\n  \"periods\": [\n    1,\n    2,\n    3\n  ],\n  \"coupling_identity_checks\": 144,\n  \"geometry\": {\n    \"leaf_sites\": 4,\n    \"leaf_links\": 4,\n    \"two_leaves_sites\": 7,\n    \"two_leaves_links\": 8,\n    \"clover_sites\": 9,\n    \"clover_links\": 12,\n    \"two_clovers_sites\": 17,\n    \"two_clovers_links\": 24\n  },\n  \"certificate\": \"positive_clover_completion_certificate.json\"\n}\n"
+    },
+    {
+      "command": "python3 -I -B n1/research/stage45_interface_20261124/sources/verify_polynomial_source_interface.py",
+      "exit_code": 0,
+      "stdout": "{\n  \"status\": \"passed\",\n  \"individual_original_source_coefficients\": 4096,\n  \"individual_two_level_factor_coefficients\": 1152,\n  \"full_tensor_source_tags\": 36,\n  \"binomial_identity_checks\": 774,\n  \"pointwise_rational_inequalities\": 2210,\n  \"haar_witnesses\": 17,\n  \"certificate\": \"/workspace/scratch/645bdb54005f/susy-stage45/n1/research/stage45_interface_20261124/sources/polynomial_source_interface_certificate.json\"\n}\n"
+    },
+    {
+      "command": "python3 -I -B n1/milestones/manage.py check",
+      "exit_code": 0,
+      "stdout": "{\"valid\": true, \"milestones\": 75, \"total_points\": 100, \"route_scores\": {\"native_original\": 25, \"native_corners\": 26, \"wilson_majorana\": 40}, \"main_only_route_scores\": {\"native_original\": 20, \"native_corners\": 21, \"wilson_majorana\": 0}, \"headline\": 40, \"cross_route_coverage\": 40}\n"
+    },
+    {
+      "command": "python3 -I -B coordination/manage.py check",
+      "exit_code": 0,
+      "stdout": "Coordination check passed: 11 tasks, 12 PR snapshots, pinned assessment intact. No scientific proof certification.\n"
+    }
+  ],
+  "source_integrity": {
+    "all_inherited_non_pdf_blobs_unchanged": 602,
+    "monograph": "not read or modified",
+    "frozen_milestones": 75,
+    "frozen_route_statuses": 225,
+    "frozen_core_fields": [
+      "map_version",
+      "scoring",
+      "categories",
+      "milestones[id,category,title,weight,acceptance,dependencies,scope_note]"
+    ],
+    "frozen_core_sha256": "0c0056bd5155cd9e9f9f86e0c83ae608388f4a18d7750526cb9a2856b974f68d"
+  },
+  "scores": {
+    "native_original": 25,
+    "native_corners": 26,
+    "wilson_majorana": 40
+  },
+  "files": [
+    {
+      "path": "n1/research/stage45_interface_20261124/README.md",
+      "bytes": 9511,
+      "git_blob_sha": "dc1cb9cdce34006760cf42a4080c688601bc3072",
+      "sha256": "ee17ebee61b3519a19f2ed1842f716a224741c85bdc2c85a2c6aeb88bf9520ab"
+    },
+    {
+      "path": "n1/research/stage45_interface_20261124/background/exact_next_input_bounds.md",
+      "bytes": 20913,
+      "git_blob_sha": "ff044059867dce8e3473b547aad5b858b9ba84cb",
+      "sha256": "824c0b352a5cc99968d95adce4863d8a282b5373820c9115c3f8419c79ef00db"
+    },
+    {
+      "path": "n1/research/stage45_interface_20261124/background/positive_clover_completion.md",
+      "bytes": 22628,
+      "git_blob_sha": "c89661cbb70eda6a002a46799058e9fbecacef1b",
+      "sha256": "2c72500040071ae340113bbbb1adf5ada3d7b661325e42873ecc78486c011772"
+    },
+    {
+      "path": "n1/research/stage45_interface_20261124/background/positive_clover_completion_certificate.json",
+      "bytes": 20642,
+      "git_blob_sha": "71c045e0d40e3d28fe6cf1b75e8b210c52b1a0cd",
+      "sha256": "2cace15839ee23f1d7485c49007563d46f7150f763cdeee1ea80968d23fe6c12"
+    },
+    {
+      "path": "n1/research/stage45_interface_20261124/background/verify_positive_clover_completion.py",
+      "bytes": 12809,
+      "git_blob_sha": "5ee3881a68f5323b5e62e1cc2808ba798e286fb7",
+      "sha256": "5158ad820b1b13f0577b808d8e57205203edb08de0948b1c074fad63a76608f1"
+    },
+    {
+      "path": "n1/research/stage45_interface_20261124/compact/coupling_scaled_global_envelope.md",
+      "bytes": 11737,
+      "git_blob_sha": "8736fbe3e609aff552e72079d5e5958ff9fb6397",
+      "sha256": "e5fe230f48af196b48a80956a0fc42880ec946230e10e8c74cfb012f8ffe759d"
+    },
+    {
+      "path": "n1/research/stage45_interface_20261124/reviews/accepted40_and_dependency_audit.md",
+      "bytes": 10306,
+      "git_blob_sha": "1657999d2190a98d9869ead732c7e1a8fcccfeb6",
+      "sha256": "be3cf1197d9ac5af63bf341575e328fdae85bd8056523993bc773d1dbdb30e24"
+    },
+    {
+      "path": "n1/research/stage45_interface_20261124/reviews/coupling_scaled_envelope_review.md",
+      "bytes": 6769,
+      "git_blob_sha": "1934df9f9f303ec8713a148e04e018f824b7e933",
+      "sha256": "592e3f6f5c843586fb497ef41783a263af7e44f84491a9e3557665202adf76ac"
+    },
+    {
+      "path": "n1/research/stage45_interface_20261124/reviews/exact_next_input_review.md",
+      "bytes": 9350,
+      "git_blob_sha": "225e92484e7de1402511b9b9b06c7cffc1a88130",
+      "sha256": "00a5a6e804623673cb5adfbe8d7c7cae2d502999af0475541c1f45beeee28e1a"
+    },
+    {
+      "path": "n1/research/stage45_interface_20261124/reviews/full_source_interface_review.md",
+      "bytes": 8375,
+      "git_blob_sha": "07757f02f5af0144016baa745c99c7f9d4495795",
+      "sha256": "dc3b548dfbb673b1af1efb08b2ab86d01b2e7b6968efa4a88305468c21d74caf"
+    },
+    {
+      "path": "n1/research/stage45_interface_20261124/reviews/positive_clover_completion_review.md",
+      "bytes": 8289,
+      "git_blob_sha": "fdd20c0230a715ac860b6b85e9b7e1b47ab26e66",
+      "sha256": "ae234bda7c07acf551d90b22a995d80314566b26ff32255fda25ec891443f638"
+    },
+    {
+      "path": "n1/research/stage45_interface_20261124/sources/README.md",
+      "bytes": 10187,
+      "git_blob_sha": "b4c630ed599b1f4849c6d732f06f54cc0bc611e6",
+      "sha256": "fbd3fb6cd0cbf5e1dfd1a8b916fbf1d166c89b884847eb52d85684d2eddfe269"
+    },
+    {
+      "path": "n1/research/stage45_interface_20261124/sources/complete_history_transport.md",
+      "bytes": 16719,
+      "git_blob_sha": "9701523a3500f6146f6075e9622a3b5d26c4af8c",
+      "sha256": "304e32372eb05ff1233a691bcb8bd91d35d046f7bed8cbd8a30b331809b54d73"
+    },
+    {
+      "path": "n1/research/stage45_interface_20261124/sources/polynomial_source_interface_certificate.json",
+      "bytes": 9120,
+      "git_blob_sha": "494ff0927b7ca9a4ca027033abb0ccf2a5216a2c",
+      "sha256": "a7a68cd9176c23018e8d7ab0bb7d69169cb54673493d934bcef1608d0037ebe1"
+    },
+    {
+      "path": "n1/research/stage45_interface_20261124/sources/polynomial_spectator_duality.md",
+      "bytes": 13121,
+      "git_blob_sha": "59071f676a0a5b7673281f39bdb097f2fd8385fb",
+      "sha256": "4e491d419da0de10acd6c88793127d6eef03e195156809c134af9a00d55e281c"
+    },
+    {
+      "path": "n1/research/stage45_interface_20261124/sources/verify_polynomial_source_interface.py",
+      "bytes": 18469,
+      "git_blob_sha": "b26500b23792b3d4c2e8b6927e98d7615e49a567",
+      "sha256": "f1a2dde27f9cc179a21243d1a3450e4dd9cd41c908f16658e336ca79c070c2b9"
+    }
+  ],
+  "finite_scope": "Exact finite compact algebra, full source coefficients and contact tensor identities. Written analytic proofs and separate AI reviews establish only their expressly stated scopes. No physical critical trajectory, full C14/C15 closure or new completion points.",
+  "manifest_scope": "Hashes cover the final proof files before this manifest. Later evidence-only integration is recorded separately; this file does not hash itself."
+}

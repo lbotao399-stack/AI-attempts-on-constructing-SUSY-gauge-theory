@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "task": "stage41-physical-20261125",
+  "issue": 107,
+  "parent_issue": 104,
+  "date": "2026-11-25",
+  "timezone": "America/Los_Angeles",
+  "human_operator": "Li Botao",
+  "ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "input_commit": "2f0b265f2b170a2c7c3f354fbc8b1d03f88c86bb",
+  "input_tree": "31587ec76d6ec217afda33809b1576a5ffdf16d3",
+  "initial_checkpoint": "c61d0de085d47a0e41ef09345b3e9d5fa0b418a2",
+  "input_ledger_blob": "47038024e95207477da1de454c85d6418089e63a",
+  "assessment_blob_both_locations": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+  "map_version": "1.0.0",
+  "route_totals": {
+    "native_original": 25,
+    "native_corners": 26,
+    "wilson_majorana": 40
+  },
+  "milestone_credit_change": 0,
+  "goal_41_established": false,
+  "scientific_scope": "Entire original canonical source functional at h=2 with explicit curvature powers and all mass marks; actual physical Ward reflection and full transfer-state mass response; complete first-output scalar estimate on the stated moving flat tube. Critical physical source norms, the original separated determinant lower bound and actual repeated output membership remain open.",
+  "environment": {
+    "python": "3.12.14",
+    "arithmetic": "Python standard-library fractions.Fraction, exact Gaussian rationals and complete rational number fields; no floating point in the recorded finite checks"
+  },
+  "executed_checks": [
+    {
+      "command": "python3 -I -B n1/research/stage41_physical_20261125/sources/verify_complete_canonical_curvature.py",
+      "author_executor": "/root/sources",
+      "independent_executor": "/root/curved_scalar",
+      "result": "passed",
+      "certificate": "n1/research/stage41_physical_20261125/sources/complete_canonical_curvature_certificate.json",
+      "counts": {
+        "beyond_source_saturation_zero_coefficients": 36864,
+        "canonical_radius_two_bounds": 24576,
+        "complete_fourier_momenta": 29491,
+        "complete_mass_coefficient_bounds": 86016,
+        "curvature_second_moment_bounds": 12,
+        "fourier_green_sums": 21,
+        "full_external_contact_coefficients": 49152,
+        "full_external_contact_derivative_coefficients": 49152,
+        "independent_exponential_pfaffian_coefficients": 57344,
+        "odd_source_zero_coefficients": 86016,
+        "partition_mass_coefficients": 21,
+        "pointwise_paired_source_bounds": 12288,
+        "signed_integrated_derivative_bounds": 49152,
+        "signed_integrated_value_bounds": 49152,
+        "small_period_rational_bounds": 5,
+        "source_labels_across_families_and_centers": 24576
+      },
+      "source_digest_sha256": "b3e4e34ddf5fea84f9054f9dd5f06d11b177c6f07d17e18ed9ee7ff5b4a0a14e",
+      "scope": [
+        "Every scalar Fourier mode at all seven stated periods is counted.",
+        "Every source label of each 12-generator auxiliary family is retained.",
+        "The affine skew families have nonzero pairing and noncommuting kinetic and hopping parts.",
+        "The signed family includes a negative vacuum, an exact kernel, and full saturation.",
+        "Every mass coefficient through order six is checked; all higher unnormalized orders vanish by exact degree.",
+        "The signed two-fiber controls retain a joint signed spectator and coincident or distinct clover factors.",
+        "Every coefficient of the complete twelve-tag contact product and its mass derivative is checked.",
+        "The auxiliary fibers are not asserted to be a Wilson gauge ensemble.",
+        "The full compact Wilson theorem is proved analytically in the companion document.",
+        "No physical-resolution primal source norm, actual repeated-output membership, critical mass or Ward determinant lower bound is certified.",
+        "No milestone point is awarded."
+      ]
+    },
+    {
+      "command": "python3 -I -B n1/research/stage41_physical_20261125/mass/verify_physical_ward_reflection.py",
+      "author_executor": "/root/mass",
+      "independent_executor": "/root",
+      "result": "passed; independently reproduced certificate JSON",
+      "certificate": "n1/research/stage41_physical_20261125/mass/physical_ward_reflection_certificate.json",
+      "counts": {
+        "actual_compact_link_sites": 256,
+        "central_difference_and_commutator_entries": 480,
+        "clifford_charge_and_reflection_identities": 28,
+        "complete_majorana_coordinates": 12,
+        "complete_spin_color_source_equalities": 49152,
+        "full_fock_occupation_mass_order_checks": 256,
+        "full_fock_states_per_response_case": 64,
+        "full_spectral_determinants": 10,
+        "full_spinor_transfer_entries": 240,
+        "independent_thermal_seam_checks": 66,
+        "literal_compact_clover_color_equalities": 4608,
+        "literal_full_wilson_hopping_entries": 294912,
+        "noncommuting_clover_path_identities": 24,
+        "noncommuting_full_state_response_cases": 16,
+        "sharp_interval_factor_half_cases": 16
+      },
+      "scope": [
+        "Exact actual Wilson spin, color, link, seam and clover transformation identities on the complete stated rational-link lattice.",
+        "Complete finite spinor and transfer-word algebra; its transfer matrices are auxiliary algebra checks, not the interacting Wilson integral.",
+        "All 64 Fock occupations are included in the canonical middle-factor checks and full-state response checks.",
+        "The 64-state positive-transfer velocity examples test the general exact inequality and its constant, not a physical gauge transfer or mass trajectory.",
+        "No physical spectral sum, Ward determinant sign, shifted critical interval, repeated physical membership or milestone completion is certified."
+      ]
+    },
+    {
+      "command": "python3 -I -B n1/research/stage41_physical_20261125/scalar/verify_complete_first_output_scalar.py --check",
+      "author_executor": "/root/curved_scalar",
+      "independent_executor": "/root/mass",
+      "result": "passed; independently reproduced certificate bytes",
+      "certificate": "n1/research/stage41_physical_20261125/scalar/complete_first_output_scalar_certificate.json",
+      "counts": {
+        "marked_coefficient_inequalities": 65073,
+        "complete_Haar_Gaussian_cases": 8,
+        "all_gauge_coordinates_per_case": 12,
+        "retained_Hessian_entries_per_case": 144,
+        "scalar_reference_identities": 12,
+        "unequal_width_energy_identities": 18,
+        "prescribed_sequence_ratios": 63,
+        "negative_control_families": 6
+      },
+      "scope": "Exact finite coefficient bookkeeping, actual SU(2) Haar coordinate Jacobians, scalar reference reconstruction, and unequal-width energy identities. No numerical physical compact integration or analytic uniformity certification."
+    }
+  ],
+  "additional_root_checks": [
+    "Proof and verifier hashes match all three deterministic certificates.",
+    "The source and scalar separate review hashes match the frozen reviewer records.",
+    "The final review contains all 12 B08/C14/C15/C18 acceptance clauses verbatim from the unchanged canonical ledger.",
+    "Root independently replayed the mass certificate and checked the original current definitions, reflection, seam and transfer normalization."
+  ],
+  "reviews": [
+    {
+      "author": "/root/sources",
+      "reviewer": "/root/curved_scalar",
+      "path": "n1/research/stage41_physical_20261125/sources/independent_review.md"
+    },
+    {
+      "author": "/root/mass",
+      "reviewer": "/root",
+      "path": "n1/research/stage41_physical_20261125/mass/independent_review.md"
+    },
+    {
+      "author": "/root/curved_scalar",
+      "reviewer": "/root/mass",
+      "path": "n1/research/stage41_physical_20261125/scalar/independent_review.md"
+    },
+    {
+      "reviewer": "/root/sources",
+      "path": "n1/research/stage41_physical_20261125/final_criterion_review.md",
+      "own_work_rule": "Relies on the distinct curved_scalar source review for the reviewer's authored source theorem."
+    }
+  ],
+  "review_type": "Separately attributed internal AI mathematical and scope reviews; no external human refereeing or formal proof certification.",
+  "external_pinned_inputs": {
+    "original_physical_Ward_condition_PR75": "437bce05fdfb2d49052d14d78b1ffa0555028145",
+    "compact_supercurrent_root_PR81": "43e9be571916c970549ea327bff3f362dd98b2b1",
+    "local_mass_sources_PR93": "0990c20ef270141628cdc9ca697c9189cbf3075d",
+    "exact_force_pair_compiler_PR94": "9231e7600fb85f9d1bb5622f612910ef1f317d0f",
+    "displaced_mass_source_comparison_PR97": "c409b8fa5bf52ef2bbd29daca1b1a30074f4010b",
+    "scalar_reference_factor_PR102": "9dd3e380b1cff43d048212a8c84503d99237a958",
+    "transfer_current_context_PR105": "b4a66ceb81c213c5c6a01308e2c49afa52611745",
+    "physical_compiler_PR80_science": "0026f50474b004681839f3a75f8305cb3d27def9",
+    "PR80_later_metadata_observed_not_imported": "ca8a0a34d805cc979ed80cfa4d59d40296209ef6"
+  },
+  "manifest_scope": "Hashes all other 17 files in the 18-file scientific packet. Excludes itself to avoid self-reference; its Git blob and the scientific commit are pinned by subsequent evidence and publication review.",
+  "files": [
+    {
+      "path": "n1/research/stage41_physical_20261125/CONTINUE.md",
+      "size_bytes": 9801,
+      "sha256": "e4d514efb466b76f2ac1880f03cdb6cca1ac8f53aaca3007e78622de27d97717",
+      "git_blob_sha": "7a7fec67c8f32fdcf46db24e625633ee014f8220"
+    },
+    {
+      "path": "n1/research/stage41_physical_20261125/README.md",
+      "size_bytes": 7168,
+      "sha256": "ca8e6056c183cb49f6df2cbf7de41f38743d249bc422a7d2bd5d2a4e882bdbb7",
+      "git_blob_sha": "c6391f0e299dc6e0cfee9d09236092685dfeec17"
+    },
+    {
+      "path": "n1/research/stage41_physical_20261125/final_criterion_review.md",
+      "size_bytes": 15019,
+      "sha256": "91a800233592c89276cbef0924669498f2f3493746af346d078b15ae2cf2847c",
+      "git_blob_sha": "0a67a644a549d46a3f26879bac083de0032b21c0"
+    },
+    {
+      "path": "n1/research/stage41_physical_20261125/mass/independent_review.md",
+      "size_bytes": 7986,
+      "sha256": "cdfbfbc88e8a8b7caf304eb6c69d40feaff4bd1f36bb8d8b22ec25d4a3715be3",
+      "git_blob_sha": "689685083d82ac2aed5714c7fdc02359ab37212d"
+    },
+    {
+      "path": "n1/research/stage41_physical_20261125/mass/physical_ward_reflection_and_spectrum.md",
+      "size_bytes": 16773,
+      "sha256": "aa2a8bceea2a7e4cd742820abcd86bb15d84f74126b8be89b7c3e31b9524c53a",
+      "git_blob_sha": "559730c22753e2559903b381b06d4f3cdb5af2f7"
+    },
+    {
+      "path": "n1/research/stage41_physical_20261125/mass/physical_ward_reflection_certificate.json",
+      "size_bytes": 2068,
+      "sha256": "82c7f91f2c38ffad7221e9052ca5e9d74bad176ac69d170e11236c20b3ecf931",
+      "git_blob_sha": "ad651c8d66873da280f5eab463a7ddd97fdaeed5"
+    },
+    {
+      "path": "n1/research/stage41_physical_20261125/mass/thermal_state_mass_response.md",
+      "size_bytes": 8683,
+      "sha256": "698530ada155de378f8d253223a01626a196038f6cdda30c37fde86f7c2e4e31",
+      "git_blob_sha": "23fdfe029212e1ea07a638a82aeb67a2a63dc7e4"
+    },
+    {
+      "path": "n1/research/stage41_physical_20261125/mass/verify_physical_ward_reflection.py",
+      "size_bytes": 21901,
+      "sha256": "cd2eb4549fd91e6f7c6d11e50cd72ebc58cc397176978ef348fd35b091c5ae6f",
+      "git_blob_sha": "4c88ac448965fade7afb0568ed45cc46f0fa69d2"
+    },
+    {
+      "path": "n1/research/stage41_physical_20261125/scalar/complete_first_output_scalar.md",
+      "size_bytes": 31068,
+      "sha256": "e1ea9c345946961794075a7dc91454774da07e48a1c5bcb83e69a11739d97fa1",
+      "git_blob_sha": "f5b9dfb3d20198900464a84953d4f3872adce46f"
+    },
+    {
+      "path": "n1/research/stage41_physical_20261125/scalar/complete_first_output_scalar_certificate.json",
+      "size_bytes": 20335,
+      "sha256": "bd6f7ffa42059362321e86661471ba87ace6005bd539ced5df6286f5e6586591",
+      "git_blob_sha": "20284cb71704c57a314a7cf9017a7dcfe77199e1"
+    },
+    {
+      "path": "n1/research/stage41_physical_20261125/scalar/independent_review.md",
+      "size_bytes": 12155,
+      "sha256": "2014d7a66d5f8dc9bbaee8d08498a17456d0d6eda914d6eace75960649f9b152",
+      "git_blob_sha": "cb59b5cd8e84357a3f0eb9e3c6d9db4f5e355a5a"
+    },
+    {
+      "path": "n1/research/stage41_physical_20261125/scalar/verify_complete_first_output_scalar.py",
+      "size_bytes": 17471,
+      "sha256": "2fcd5547dbe11a03e60cee449fcc08002fb2cab4908129bab778dd4394771cd9",
+      "git_blob_sha": "e53d269c731ad9bf611e185121fba8a632e315dd"
+    },
+    {
+      "path": "n1/research/stage41_physical_20261125/sources/complete_canonical_curvature_bound.md",
+      "size_bytes": 28158,
+      "sha256": "f3d8d85fcc8f9cba5fa57bef42d62f2fc141f4d494b9ee2c77873bc3c2b78c35",
+      "git_blob_sha": "7bbf024e35356c1d63e24b2407fa0429185188c0"
+    },
+    {
+      "path": "n1/research/stage41_physical_20261125/sources/complete_canonical_curvature_certificate.json",
+      "size_bytes": 10855,
+      "sha256": "b72aacf70faf062a2087fe9e421a6523280b4bbbad3fc6b4557397af1cbfc13a",
+      "git_blob_sha": "77285a60c547d5cdc2fc5571ef0793bed37f977a"
+    },
+    {
+      "path": "n1/research/stage41_physical_20261125/sources/independent_review.md",
+      "size_bytes": 13962,
+      "sha256": "ce564dc52f881a633a044e711e67006510fb613dc8961bcb8f2c59f593e8e202",
+      "git_blob_sha": "34af52165fdf3aafe7ad7d721e09f31a330bb1d9"
+    },
+    {
+      "path": "n1/research/stage41_physical_20261125/sources/verify_complete_canonical_curvature.py",
+      "size_bytes": 28423,
+      "sha256": "1bcc26ad0e7cd2bfbf1f39839edaeaf81887f4a4bf78b7598e4ee9d6d4ea749c",
+      "git_blob_sha": "77adfe3c212a0e498539745eac3bf15b7cb5207c"
+    },
+    {
+      "path": "n1/research/stage41_physical_20261125/work_packet.md",
+      "size_bytes": 5698,
+      "sha256": "06145ba93000c6402292cf673f72cb138e87c5fd9de9dbccb9bb04910532478c",
+      "git_blob_sha": "044fd660500bec5bee18a3c183b02c43bcb205c5"
+    }
+  ]
+}

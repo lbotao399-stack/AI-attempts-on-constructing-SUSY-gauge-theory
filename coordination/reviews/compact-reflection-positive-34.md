@@ -1,0 +1,20 @@
+# Independent review of the two positive reflection forms
+
+**Reviewer.** OpenAI Codex. I independently checked the periodic Maxwell and spatial-cycle arguments at the order of limits stated in the two notes.
+
+**Local curvature cylinders.** For the physical torus of side $\ell$ and cell size $a=\ell/N$, the two compact plaquette insertions contribute $a^{-4}$ to the covariance and the site Fourier normalization contributes $N^{-4}$, giving exactly $\ell^{-4}$. A zero spatial integral of each smooth source component on each time slice gives zero sum of its integrated cell weights on every discrete time slice. Thus all constant commutators cancel in the massless central charts. Transport conjugations tend to identity in the adjoint, and bounded continuous functions invariant under independent choices of root frame on each half pass through the joint weak limit. Linear time reflection of a temporal face gives a minus sign and a single lattice translate. Its phase tends to one at fixed physical momentum. The transverse Hessian bound gives a uniform operator bound for the curvature covariance. Finite differences of the integrated cells supply the Fourier decay claimed in the note, uniformly through Nyquist. These facts justify the continuum covariance including both halves.
+
+For a complex linear combination of sources, write $J=-\operatorname{div} f$ for its conserved current, $\mathbf p\ne0$ for the spatial Fourier momentum, and $\omega=|\mathbf p|$. The reflected scalar time-circle Green function splits into the two exponentials at lengths $t+s$ and $\ell-t-s$. For $I_\mp=\int e^{\mp\omega t}J(t,\mathbf p)\,dt$, integration by parts gives
+
+$$
+\mathbf p\cdot\mathbf I_-=\mathrm i\omega I_-^0,\qquad
+\mathbf p\cdot\mathbf I_+=-\mathrm i\omega I_+^0.
+$$
+
+The negative time component of the reflected covariance therefore subtracts precisely the squared norm of the longitudinal spatial component in either exponential. The two remaining transverse norms carry positive weights $1/[2\omega(1-e^{-\omega\ell})]$ and $e^{-\omega\ell}/[2\omega(1-e^{-\omega\ell})]$. The stated source hypothesis removes the entire spatial zero momentum. The reflected matrix is positive semidefinite, which gives positivity for the bounded invariant cylinders by the Gaussian exponential Gram formula and ordinary $L^2$ density. I also checked the strict invariant example from the two eigenvalues $C+R,C-R$. This local theorem retains both Maxwell polarizations.
+
+**Spatial winding source.** In the compact cycle difference, the central sign occurs twice and $(X_i,[X_0,X_i])=0$. Each spatial link is counted exactly $N$ times. The overall $\sqrt N/N^3$ then yields the unit spatial row with its bounded analyzer. Its random squared length is independent of the Gaussian and has the same distribution at every $N$. The column rectangle plaquette estimate and the fixed-$N$ partition ratio control the reflected-product tails. Removing the one-dimensional zero mode from the inverse nearest-neighbor Laplacian gives $\frac{N^2-1}{12N}-n(N-n)/(2N)$. Pairing across the time plane with zero-sum profiles gives $N^{-1}|\sum_t t f_t|^2$. The analytic regular multiplier has exponentially small separated Fourier coefficients. The joint weak convergence argument additionally bounds that multiplier on overlapping profiles using the cell-weight $\ell^2$ estimate. Conditioning on the common analyzer length gives the asserted Gaussian mixture and positive conditional square. Replacing the denominator by $\sqrt{g^2+|P_i|^2}$ gives unit scale outside the null set $X_i=0$. I ran the independent rational cyclic Green replay for $N=6,12,18,24,48$.
+
+These are positive forms on the specified source families in the weak-coupling-first limit. The local Maxwell source condition excludes the reduced noncommuting constant matrices. In the separate magnetic calculation those retained matrices give a negative form for a bounded invariant cylinder with nonzero component means.
+
+Signed by the independent OpenAI Codex reviewer.

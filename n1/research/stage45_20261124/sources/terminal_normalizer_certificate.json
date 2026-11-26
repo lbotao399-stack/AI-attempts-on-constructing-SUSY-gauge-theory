@@ -1,0 +1,87 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, source subagent /root/quartic",
+  "human_operator": "Li Botao",
+  "scope": "Finite exact checks only; the uniform theorem is the analytic proof.",
+  "algebra": {
+    "exact_quaternion_commutator_checks": 729,
+    "half_angle_Haar_checks": [
+      {
+        "cos_half_angle": "1/5",
+        "Jacobian": "25/8"
+      },
+      {
+        "cos_half_angle": "1/3",
+        "Jacobian": "9/8"
+      },
+      {
+        "cos_half_angle": "1/2",
+        "Jacobian": "1/2"
+      },
+      {
+        "cos_half_angle": "2/3",
+        "Jacobian": "9/32"
+      },
+      {
+        "cos_half_angle": "4/5",
+        "Jacobian": "25/128"
+      },
+      {
+        "cos_half_angle": "1",
+        "Jacobian": "1/8"
+      }
+    ],
+    "complete_spinor_determinant_identity": true,
+    "g_star_substitution": true,
+    "all_contact_recursions": true
+  },
+  "lattices": [
+    {
+      "periods": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed": 1,
+      "sites": 1,
+      "independent_Haar_factors": 4,
+      "residual_Haar_factors": 0,
+      "Haar_contraction_dimension": 12,
+      "comparison_energy": "2479637504/150997275",
+      "Wilson_action": "4959275008/150997275",
+      "both_energy_comparisons": true
+    },
+    {
+      "periods": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "seed": 2,
+      "sites": 8,
+      "independent_Haar_factors": 25,
+      "residual_Haar_factors": 21,
+      "Haar_contraction_dimension": 75,
+      "comparison_energy": "1140351947474823104/19368266737408875",
+      "Wilson_action": "477856486982528/2400101686125",
+      "both_energy_comparisons": true
+    },
+    {
+      "periods": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "seed": 3,
+      "sites": 16,
+      "independent_Haar_factors": 49,
+      "residual_Haar_factors": 45,
+      "Haar_contraction_dimension": 147,
+      "comparison_energy": "4266649832815468434592/41963125869532456875",
+      "Wilson_action": "10983242012317312/26401118547375",
+      "both_energy_comparisons": true
+    }
+  ]
+}

@@ -1,0 +1,708 @@
+{
+  "schema_version": 1,
+  "task": "W5 / Issue 119",
+  "operator": "Li Botao",
+  "author": "ChatGPT, GPT-6 Astra Pro, sources agent",
+  "canonical_input": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f",
+  "original_repository": "yang-mills-group/YM",
+  "original_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "archive_repository": "yang-mills-group/OpenAI-YM-20261028",
+  "archive_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "provided_source_manifest_sha256": "7b4aefb2b7554495342c87ae9123e3e4137d02f0c03a08ed3eefe5988f4d9329",
+  "verification_scope": "Source statements and the mathematical arguments used in the analytic extension were inspected. All listed original-file hashes match the provided pinned-source manifest. No fresh Lean replay or actual Majorana conditional-measure invoices are asserted.",
+  "original_sources": [
+    {
+      "path": "submissions/openai-20261028/submission/YM/Lattice/Support.lean",
+      "sha256": "19e62f803b78e583503cab5c5074f1b2b883a5ef6e282eedee409b60eecc1cfe",
+      "manifest_match": true,
+      "line_count": 85,
+      "anchors": [
+        {
+          "declaration": "halo",
+          "declaration_lines": [
+            43
+          ],
+          "exact_token_lines": [
+            43,
+            46,
+            47,
+            49,
+            53
+          ]
+        },
+        {
+          "declaration": "coverNumber",
+          "declaration_lines": [
+            71
+          ],
+          "exact_token_lines": [
+            71,
+            74
+          ]
+        }
+      ],
+      "use_and_limit": "Literal connected B-cover and periodic support geometry.",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Lattice/Support.lean"
+    },
+    {
+      "path": "submissions/openai-20261028/submission/YM/RG/Masks.lean",
+      "sha256": "4f2a9b761b1a170ec4527dad7c1cc0062c0385d871c8831c54e684a13ef87a5f",
+      "manifest_match": true,
+      "line_count": 168,
+      "anchors": [
+        {
+          "declaration": "BudgetPoint",
+          "declaration_lines": [
+            125
+          ],
+          "exact_token_lines": [
+            125,
+            138,
+            139,
+            167
+          ]
+        },
+        {
+          "declaration": "dirBound",
+          "declaration_lines": [
+            141
+          ],
+          "exact_token_lines": [
+            141,
+            166
+          ]
+        },
+        {
+          "declaration": "Regular",
+          "declaration_lines": [
+            154
+          ],
+          "exact_token_lines": [
+            12,
+            154
+          ]
+        },
+        {
+          "declaration": "supBounds",
+          "declaration_lines": [
+            164
+          ],
+          "exact_token_lines": [
+            164
+          ]
+        }
+      ],
+      "use_and_limit": "Original ordered real derivatives and Healthy-boundary regularity.",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/RG/Masks.lean"
+    },
+    {
+      "path": "submissions/openai-20261028/submission/YM/RG/Activities.lean",
+      "sha256": "211d39efa8b42d83ac10953da13ff83de8a7540b0555938d6beda2e72563c1ce",
+      "manifest_match": true,
+      "line_count": 149,
+      "anchors": [
+        {
+          "declaration": "SumBudget",
+          "declaration_lines": [
+            59
+          ],
+          "exact_token_lines": [
+            59,
+            100,
+            104
+          ]
+        },
+        {
+          "declaration": "EBound",
+          "declaration_lines": [
+            98
+          ],
+          "exact_token_lines": [
+            98,
+            110
+          ]
+        },
+        {
+          "declaration": "KBound",
+          "declaration_lines": [
+            102
+          ],
+          "exact_token_lines": [
+            102,
+            111
+          ]
+        },
+        {
+          "declaration": "ForcedFamily",
+          "declaration_lines": [
+            77
+          ],
+          "exact_token_lines": [
+            77,
+            108
+          ]
+        }
+      ],
+      "use_and_limit": "Origin-based regular budget, support-hit forced budget and actual eligibility.",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/RG/Activities.lean"
+    },
+    {
+      "path": "submissions/openai-20261028/submission/YM/Ac/Tree.lean",
+      "sha256": "f381388e580ae35f5ab93517e01677de1f28bdeea9fa1170695e1c3903776d43",
+      "manifest_match": true,
+      "line_count": 128,
+      "anchors": [
+        {
+          "declaration": "Hit",
+          "declaration_lines": [
+            12
+          ],
+          "exact_token_lines": [
+            12,
+            16,
+            29,
+            48,
+            89
+          ]
+        }
+      ],
+      "use_and_limit": "Literal support-hit weighted norm.",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Ac/Tree.lean"
+    },
+    {
+      "path": "submissions/openai-20261028/submission/YM/Push/ABSOLUTE_SUMS/Animals.lean",
+      "sha256": "04aca5c0f6d3f69443097246fdb9d14434db83db99f8f0b690e4a05fb2ee918c",
+      "manifest_match": true,
+      "line_count": 198,
+      "anchors": [
+        {
+          "declaration": "ballCost",
+          "declaration_lines": [
+            148
+          ],
+          "exact_token_lines": [
+            148,
+            157,
+            158,
+            160,
+            161
+          ]
+        }
+      ],
+      "use_and_limit": "Exact four-dimensional ball cost.",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Push/ABSOLUTE_SUMS/Animals.lean"
+    },
+    {
+      "path": "submissions/openai-20261028/submission/YM/Push/ABSOLUTE_SUMS/Weigh.lean",
+      "sha256": "64112a660e104e2e428986c09533734f0028f67035c3836a12b4000ceb663e2c",
+      "manifest_match": true,
+      "line_count": 229,
+      "anchors": [
+        {
+          "declaration": "kernel_sum",
+          "declaration_lines": [
+            141
+          ],
+          "exact_token_lines": [
+            141,
+            205
+          ]
+        },
+        {
+          "declaration": "pays_fan",
+          "declaration_lines": [
+            71
+          ],
+          "exact_token_lines": [
+            71,
+            133
+          ]
+        }
+      ],
+      "use_and_limit": "Substochastic child prices and exact fan factorial.",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Push/ABSOLUTE_SUMS/Weigh.lean"
+    },
+    {
+      "path": "submissions/openai-20261028/submission/YM/Push/ABSOLUTE_SUMS/Parent.lean",
+      "sha256": "d3c2706c6c9d3275d1c25ee0a2a2d470118edeeed0f3301dbb4d3fc400cdfff4",
+      "manifest_match": true,
+      "line_count": 196,
+      "anchors": [
+        {
+          "declaration": "total_fanout",
+          "declaration_lines": [
+            168
+          ],
+          "exact_token_lines": [
+            168,
+            186
+          ]
+        },
+        {
+          "declaration": "parent_fanout",
+          "declaration_lines": [
+            191
+          ],
+          "exact_token_lines": [
+            191
+          ]
+        },
+        {
+          "declaration": "substochastic",
+          "declaration_lines": [
+            44
+          ],
+          "exact_token_lines": [
+            16,
+            44
+          ]
+        }
+      ],
+      "use_and_limit": "All repeated-occurrence parent maps and factorial payments.",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Push/ABSOLUTE_SUMS/Parent.lean"
+    },
+    {
+      "path": "submissions/openai-20261028/submission/YM/Push/ABSOLUTE_SUMS/Forest.lean",
+      "sha256": "321c5829667d8e890ab005df9aada504ea83eac896665f1287ea2a9cc1d67179",
+      "manifest_match": true,
+      "line_count": 159,
+      "anchors": [
+        {
+          "declaration": "Ready",
+          "declaration_lines": [
+            31
+          ],
+          "exact_token_lines": [
+            31,
+            34,
+            47,
+            61,
+            152
+          ]
+        }
+      ],
+      "use_and_limit": "Complete positive prices and support reserves.",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Push/ABSOLUTE_SUMS/Forest.lean"
+    },
+    {
+      "path": "submissions/openai-20261028/submission/YM/Push/ABSOLUTE_SUMS/Graph.lean",
+      "sha256": "8bc83aa8b972e0287bc2d37198288ee442723c7417c801d14672be2f97084431",
+      "manifest_match": true,
+      "line_count": 150,
+      "anchors": [
+        {
+          "declaration": "pay",
+          "declaration_lines": [
+            113
+          ],
+          "exact_token_lines": [
+            7,
+            113
+          ]
+        }
+      ],
+      "use_and_limit": "Signed connected-graph cancellation in breadth-first intervals.",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Push/ABSOLUTE_SUMS/Graph.lean"
+    },
+    {
+      "path": "submissions/openai-20261028/submission/YM/Push/ABSOLUTE_SUMS/Ursell.lean",
+      "sha256": "dfe0a42906030d4a02de2b93b973884bd4d6d644cdc2e6181871a4161eb88118",
+      "manifest_match": true,
+      "line_count": 98,
+      "anchors": [
+        {
+          "declaration": "coefficient",
+          "declaration_lines": [
+            35
+          ],
+          "exact_token_lines": [
+            12,
+            35,
+            94,
+            95
+          ]
+        }
+      ],
+      "use_and_limit": "Original signed occurrence-graph coefficient.",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Push/ABSOLUTE_SUMS/Ursell.lean"
+    },
+    {
+      "path": "submissions/openai-20261028/submission/YM/Push/ABSOLUTE_SUMS/Clusters.lean",
+      "sha256": "9def1cfc20d0be3ef4b765258ba5dd150fe4ac2f81e8c33ea7e7713d6cf2eda4",
+      "manifest_match": true,
+      "line_count": 244,
+      "anchors": [
+        {
+          "declaration": "Tests",
+          "declaration_lines": [
+            59
+          ],
+          "exact_token_lines": [
+            59,
+            61,
+            69,
+            77,
+            107,
+            121,
+            148,
+            185,
+            194,
+            213,
+            224
+          ]
+        },
+        {
+          "declaration": "log_hit_tail",
+          "declaration_lines": [
+            224
+          ],
+          "exact_token_lines": [
+            224
+          ]
+        }
+      ],
+      "use_and_limit": "Actual conflict-to-overlap assumption and full-support log tail.",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Push/ABSOLUTE_SUMS/Clusters.lean"
+    },
+    {
+      "path": "submissions/openai-20261028/submission/YM/Push/ABSOLUTE_SUMS/Coef.lean",
+      "sha256": "31932db2544009a847c40c9fec9cec6bdfcd8b061cd984d384c01b8cfb694963",
+      "manifest_match": true,
+      "line_count": 139,
+      "anchors": [
+        {
+          "declaration": "recurrence",
+          "declaration_lines": [
+            129
+          ],
+          "exact_token_lines": [
+            3,
+            129
+          ]
+        }
+      ],
+      "use_and_limit": "Exact occurrence-factorial gas/log coefficient recurrence.",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Push/ABSOLUTE_SUMS/Coef.lean"
+    },
+    {
+      "path": "submissions/openai-20261028/submission/YM/Push/ABSOLUTE_SUMS/FiniteLog.lean",
+      "sha256": "6a119387402ed401998ee2d520aa96feb06ddf914e5c7267fe9a2e5a95542350",
+      "manifest_match": true,
+      "line_count": 147,
+      "anchors": [
+        {
+          "declaration": "exact_polynomial",
+          "declaration_lines": [
+            66
+          ],
+          "exact_token_lines": [
+            66
+          ]
+        }
+      ],
+      "use_and_limit": "Finite-label gas exponential identity from absolute convergence.",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Push/ABSOLUTE_SUMS/FiniteLog.lean"
+    },
+    {
+      "path": "submissions/openai-20261028/submission/YM/Push/ABSOLUTE_SUMS/Log.lean",
+      "sha256": "045e1e4a4bdf21597fdf63d62a852b05c7fcac8f37378a54f9419cb2bea2c9d4",
+      "manifest_match": true,
+      "line_count": 150,
+      "anchors": [
+        {
+          "declaration": "price_log",
+          "declaration_lines": [
+            114
+          ],
+          "exact_token_lines": [
+            114
+          ]
+        }
+      ],
+      "use_and_limit": "Countable-label logarithm and scalar positivity.",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Push/ABSOLUTE_SUMS/Log.lean"
+    },
+    {
+      "path": "submissions/openai-20261028/submission/YM/Push/ABSOLUTE_SUMS/Absence.lean",
+      "sha256": "b5a647d35f1b14b3e78f46fcfea3dc78efaefe6f0269b03bb8666ee883483823",
+      "manifest_match": true,
+      "line_count": 96,
+      "anchors": [
+        {
+          "declaration": "opens",
+          "declaration_lines": [
+            27
+          ],
+          "exact_token_lines": [
+            27,
+            90
+          ]
+        },
+        {
+          "declaration": "missing_tail",
+          "declaration_lines": [
+            40
+          ],
+          "exact_token_lines": [
+            40,
+            86
+          ]
+        },
+        {
+          "declaration": "restores_log",
+          "declaration_lines": [
+            69
+          ],
+          "exact_token_lines": [
+            69
+          ]
+        }
+      ],
+      "use_and_limit": "Complete missing-cluster correction, without independent absence.",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Push/ABSOLUTE_SUMS/Absence.lean"
+    },
+    {
+      "path": "submissions/openai-20261028/submission/YM/Push/ABSOLUTE_SUMS/Omissions.lean",
+      "sha256": "cfa98870e68853735bc8fd19f56d411ce4f0cdfdfa18000e023b3d129759e060",
+      "manifest_match": true,
+      "line_count": 101,
+      "anchors": [
+        {
+          "declaration": "restore",
+          "declaration_lines": [
+            48
+          ],
+          "exact_token_lines": [
+            48
+          ]
+        }
+      ],
+      "use_and_limit": "Every positive copy multiplicity and two separate tree reserves.",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Push/ABSOLUTE_SUMS/Omissions.lean"
+    },
+    {
+      "path": "submissions/openai-20261028/submission/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Issue.lean",
+      "sha256": "12e1ad73885c95ecd62f5392c209de6b546a94fdfc38445ef1801e301d6abe36",
+      "manifest_match": true,
+      "line_count": 187,
+      "anchors": [
+        {
+          "declaration": "GrantBodies",
+          "declaration_lines": [
+            51
+          ],
+          "exact_token_lines": [
+            51,
+            76,
+            98,
+            145
+          ]
+        },
+        {
+          "declaration": "Invoices",
+          "declaration_lines": [
+            73
+          ],
+          "exact_token_lines": [
+            73,
+            99
+          ]
+        },
+        {
+          "declaration": "issue",
+          "declaration_lines": [
+            94
+          ],
+          "exact_token_lines": [
+            94
+          ]
+        }
+      ],
+      "use_and_limit": "Actual pure-gauge physical intake and same-configuration catastrophe bounds; not new invoices for the modified Majorana conditional law.",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Issue.lean"
+    },
+    {
+      "path": "submissions/openai-20261028/submission/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Batch.lean",
+      "sha256": "2377965f5dc2e52c83a82eb157d58bae836424dc137940951b1026a3551b6aa3",
+      "manifest_match": true,
+      "line_count": 103,
+      "anchors": [
+        {
+          "declaration": "Cash",
+          "declaration_lines": [
+            82
+          ],
+          "exact_token_lines": [
+            82,
+            100
+          ]
+        },
+        {
+          "declaration": "circulates",
+          "declaration_lines": [
+            99
+          ],
+          "exact_token_lines": [
+            99
+          ]
+        }
+      ],
+      "use_and_limit": "Packaging of the original physical invoices.",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Batch.lean"
+    },
+    {
+      "path": "submissions/openai-20261028/submission/YM/MergeProof/Switch.lean",
+      "sha256": "5f7903acfb90173b026f52291463e2fd654b2b293628fe09578ff182ff4426a2",
+      "manifest_match": true,
+      "line_count": 120,
+      "anchors": [
+        {
+          "declaration": "Paid",
+          "declaration_lines": [
+            56,
+            67,
+            68,
+            77,
+            88,
+            116
+          ],
+          "exact_token_lines": [
+            56,
+            67,
+            68,
+            77,
+            88,
+            108,
+            113,
+            115,
+            116,
+            119
+          ]
+        }
+      ],
+      "use_and_limit": "Original scalar switched-source family, not automatically the Majorana source family.",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/MergeProof/Switch.lean"
+    },
+    {
+      "path": "submissions/openai-20261028/submission/YM/MergeProof/Garden.lean",
+      "sha256": "f3dd285611ef9747301072ffb995330169e82877c4f35db8749993cc5bf36f71",
+      "manifest_match": true,
+      "line_count": 85,
+      "anchors": [
+        {
+          "declaration": "Plot",
+          "declaration_lines": [
+            22
+          ],
+          "exact_token_lines": [
+            22,
+            26
+          ]
+        },
+        {
+          "declaration": "accrued",
+          "declaration_lines": [
+            40
+          ],
+          "exact_token_lines": [
+            40,
+            48,
+            54
+          ]
+        },
+        {
+          "declaration": "field",
+          "declaration_lines": [
+            62
+          ],
+          "exact_token_lines": [
+            62
+          ]
+        }
+      ],
+      "use_and_limit": "Account-to-Hit chain and literal pledge budgets.",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/MergeProof/Garden.lean"
+    },
+    {
+      "path": "submissions/openai-20261028/submission/YM/MergeProof/Dreams.lean",
+      "sha256": "0ebba2cb01103afa7d23ca0779290e28657e680521668304fadf2071f7e1a913",
+      "manifest_match": true,
+      "line_count": 84,
+      "anchors": [
+        {
+          "declaration": "fair",
+          "declaration_lines": [
+            37
+          ],
+          "exact_token_lines": [
+            37,
+            47
+          ]
+        },
+        {
+          "declaration": "fairs",
+          "declaration_lines": [
+            48
+          ],
+          "exact_token_lines": [
+            48,
+            77
+          ]
+        },
+        {
+          "declaration": "bright",
+          "declaration_lines": [
+            70
+          ],
+          "exact_token_lines": [
+            70
+          ]
+        }
+      ],
+      "use_and_limit": "Complete signed-log and copy factorials in source and forced estimates.",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/MergeProof/Dreams.lean"
+    }
+  ],
+  "related_primary_repository_inputs": [
+    {
+      "commit": "42404cfdde804e3fbac854066dbb43e9c1c7cae3",
+      "path": "research/october_ym_reproduction_20261125/rg_closure/derivation/absolute_sums_rg_closure.md",
+      "attribution": "ChatGPT, GPT-6 Astra Pro, rg_closure_derivation; operator Li Botao",
+      "scope": "Prior scalar reconstruction; not a new physical Majorana supplier.",
+      "sha256": "0ecd3f3b9ef7ed4e4f41211f73a3c2efabdb408ba746747b7ded340b52c2c2be",
+      "immutable_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/42404cfdde804e3fbac854066dbb43e9c1c7cae3/research/october_ym_reproduction_20261125/rg_closure/derivation/absolute_sums_rg_closure.md"
+    },
+    {
+      "commit": "17afe8b9a789252b287ff4faab11af546ad16052",
+      "path": "n1/research/october_recovery_20261125/ROUTE.md",
+      "attribution": "Claude Code (Anthropic), original attribution retained",
+      "scope": "Original route, actual nu_V and unchanged W5 obligations.",
+      "sha256": "b26ee84abc33a5df179f63d24d0a8242db9a237b72981664947542d78856a321",
+      "immutable_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/17afe8b9a789252b287ff4faab11af546ad16052/n1/research/october_recovery_20261125/ROUTE.md"
+    },
+    {
+      "commit": "f01793f6d1f7635210d5a1b0de8629b5596e675c",
+      "path": "n1/research/october_route_20261125/w1_body_soul/README.md",
+      "blob": "f39236ae0ceb8008c12fcfa7235fa62fb7f955bc",
+      "attribution": "Claude Code (Anthropic), original attribution retained",
+      "scope": "Exact normalization and global-versus-rooted distinction S.6-S.7; its numerical checks are not promoted to independent review.",
+      "sha256": "1baf6c668b36cebe05db8a8e3e159e06bf909a9c18b5fd97268ef65828fafa91",
+      "immutable_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f01793f6d1f7635210d5a1b0de8629b5596e675c/n1/research/october_route_20261125/w1_body_soul/README.md",
+      "provided_git_blob_verified": true
+    },
+    {
+      "commit": "0d6283ea26755b4393ee75194c68b03fc33a6427",
+      "path": "n1/research/october_rg_inheritance_audit_20261125/symmetry/symmetry_audit.md",
+      "blob": "c57e84eb8d5eb7f3d4800fb9d7584274dc68afe2",
+      "immutable_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0d6283ea26755b4393ee75194c68b03fc33a6427/n1/research/october_rg_inheritance_audit_20261125/symmetry/symmetry_audit.md",
+      "scope": "Prior global-tag locality obstruction is cited without duplicating it; positivity alone is not mixing."
+    }
+  ],
+  "physical_supplier_status": {
+    "conditional_measure": "nu_V = K^g(U,V) rho_k(U) f_k(U) dU / rho_{k-1}(V)",
+    "exact_representation_and_complete_prices": "unproved along the actual repeated interacting trajectory",
+    "positive_kernel": "separate companion supplies finite-volume positivity/integrability only",
+    "mixing": "not inferred from positivity",
+    "score_change": 0
+  }
+}

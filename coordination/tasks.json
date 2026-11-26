@@ -92,159 +92,6 @@
       "issue_number": 10
     },
     {
-      "id": "C07-wilson",
-      "title": "C07：完整 quartic covariance 的 pair-separation audit",
-      "milestone": "C07",
-      "route": "wilson_majorana",
-      "priority": 1,
-      "entry_level": false,
-      "summary": "Where exactly does the existing full compact-law bound lose the coarse volume when summing the second response pair?",
-      "prerequisites": [
-        "Read COORDINATION.md and AGENTS.md on current main; claim the linked Issue before overlapping work.",
-        "Read the pinned milestone workflow and obstruction register; keep the Wilson measure, physical sources and mass interval explicit.",
-        "PR #8 inputs are not all present on main. Fetch the declared research base or read pinned sources in a separate worktree."
-      ],
-      "deliverables": [
-        "Expand the complete three-pairing covariance with all spin/color/position entries using the existing quartic-reduction conventions.",
-        "Derive the rooted sum produced by the current within-pair estimate and identify the missing separation factor; formulate one precise full-law inequality in the existing rooted norm.",
-        "Evaluate one proposed mixing mechanism against exceptional coarse backgrounds and the recorded central-coarse Hessian obstruction; deliver a conditional lemma with explicit unproved input, a proved restricted result, or a counterexample."
-      ],
-      "acceptance": [
-        "The conditional lifted law and the source-free physical coarse Pfaffian reweighting are kept distinct.",
-        "The full response-pair sum is displayed with all volume dependence; a restricted chart is explicitly labeled.",
-        "Reviewer verifies no omitted pairing or source component and checks every use of background uniformity."
-      ],
-      "excluded_claims": [
-        "This bounded audit closes neither C07 nor C12 unless a later full-law, volume-uniform theorem meets the original acceptance."
-      ],
-      "depends_on": [],
-      "source_commit": "a25ea6491ecb34f4d2ba52b31e75d47cc308b63a",
-      "sources": [
-        {
-          "path": "n1/research/stage35_20261124/quartic/quartic_reduction.md",
-          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
-        },
-        {
-          "path": "n1/research/stage35_20261124/quartic/central_coarse_hessian_obstruction.md",
-          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
-        },
-        {
-          "path": "n1/research/stage35_20261124/quartic/compact_mixing_theorem_audit.md",
-          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
-        },
-        {
-          "path": "n1/research/stage35_20261124/quartic/work_packet.md",
-          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
-        }
-      ],
-      "file_scope": [
-        "n1/research/team_20261124/c07/"
-      ],
-      "issue_number": 11
-    },
-    {
-      "id": "C11-wilson",
-      "title": "C11：重复 gauge reference 与 thin-path obstruction",
-      "milestone": "C11",
-      "route": "wilson_majorana",
-      "priority": 1,
-      "entry_level": false,
-      "summary": "Can one explicit proposed averaging or joint normalization mechanism handle the actual thin-path gauge covariance loss while preserving the declared physical source interface?",
-      "prerequisites": [
-        "Read COORDINATION.md and AGENTS.md on current main; claim the linked Issue before overlapping work.",
-        "Read the pinned milestone workflow and obstruction register; keep the Wilson measure, physical sources and mass interval explicit.",
-        "PR #8 inputs are not all present on main. Fetch the declared research base or read pinned sources in a separate worktree."
-      ],
-      "deliverables": [
-        "Reproduce the existing exact quadratic-reference derivation and finite check; retain the closed-current scope.",
-        "Write the actual first and second block covariance/source maps in the existing conventions, identify what changes after the first Wilson step, and track every factor.",
-        "Analyze one candidate mechanism and report a verified bound or explicit failure; list the still-needed nonlinear/background/determinant/source analytic bounds."
-      ],
-      "acceptance": [
-        "All aliases and source/contact recursions are retained; the next gauge reference is computed, not reset to the first Wilson Hessian.",
-        "If changing the block, classify it as a proposed interface change requiring an equivalence proof or map revision, not a completed current-route estimate.",
-        "Constants and their dependence on lattice volume and blocking depth are stated separately."
-      ],
-      "excluded_claims": [
-        "No C11 closure from a first-step result, free fermion locality, or a quadratic-only bound."
-      ],
-      "depends_on": [],
-      "source_commit": "a25ea6491ecb34f4d2ba52b31e75d47cc308b63a",
-      "sources": [
-        {
-          "path": "n1/research/stage35_20261124/gauge/thin_path_scale_obstruction.md",
-          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
-        },
-        {
-          "path": "n1/research/stage35_20261124/gauge/verify_thin_path_scale_obstruction.py",
-          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
-        },
-        {
-          "path": "n1/research/stage35_20261124/gauge/connected_integration/good_fiber_reduction.md",
-          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
-        },
-        {
-          "path": "n1/research/stage35_20261124/gauge/connected_integration/cluster_application.md",
-          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
-        },
-        {
-          "path": "n1/research/stage35_20261124/sources/free_blocked_fermion_family.md",
-          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
-        }
-      ],
-      "file_scope": [
-        "n1/research/team_20261124/c11/"
-      ],
-      "issue_number": 12
-    },
-    {
-      "id": "C12-wilson",
-      "title": "C12：局域 complement normalization identity",
-      "milestone": "C12",
-      "route": "wilson_majorana",
-      "priority": 2,
-      "entry_level": false,
-      "summary": "Can exterior partition factors be canceled for one explicitly specified compact bad-field support while retaining the complete fermion/source polynomial?",
-      "prerequisites": [
-        "Read COORDINATION.md and AGENTS.md on current main; claim the linked Issue before overlapping work.",
-        "Read the pinned milestone workflow and obstruction register; keep the Wilson measure, physical sources and mass interval explicit.",
-        "PR #8 inputs are not all present on main. Fetch the declared research base or read pinned sources in a separate worktree."
-      ],
-      "deliverables": [
-        "Use the existing finite-range nonnegative energy decomposition and local fine-Pfaffian/source comparisons to write a relative partition identity for a fixed connected support.",
-        "Track all outside-support normalization factors, original source tags, all retained Grassmann degrees and coarse-background dependence.",
-        "Prove the identity and the strongest local bound supported by those inputs, or identify the exact uncanceled term that prevents a volume-uniform activity estimate."
-      ],
-      "acceptance": [
-        "The identity uses the full compact fiber; any identity-coarse-background restriction is explicit.",
-        "The bound separates local support-size cost from exterior-volume cost and states which spatial/scale sums remain uncontrolled.",
-        "Review tests rough/topological configurations and rules out replacing source-weighted control by a mean-action estimate."
-      ],
-      "excluded_claims": [
-        "A one-support result does not close C12; all-background source activities and summable scale accumulation remain required."
-      ],
-      "depends_on": [],
-      "source_commit": "a25ea6491ecb34f4d2ba52b31e75d47cc308b63a",
-      "sources": [
-        {
-          "path": "n1/research/stage35_20261124/quartic/local_positive_energy.md",
-          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
-        },
-        {
-          "path": "n1/research/stage35_20261124/quartic/local_fermion_comparison.md",
-          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
-        },
-        {
-          "path": "n1/research/stage35_20261124/gauge/work_packet.md",
-          "ref": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
-        }
-      ],
-      "file_scope": [
-        "n1/research/team_20261124/c12/"
-      ],
-      "issue_number": 13
-    },
-    {
       "id": "C14-wilson",
       "title": "C14：hierarchical source 与 mass-domain audit",
       "milestone": "C14",
@@ -402,175 +249,702 @@
       "issue_number": 16
     },
     {
-      "id": "A09-corners-magnetic-box",
-      "title": "Magnetic vacuum normalization and the half-charge gluino bilinear",
-      "milestone": "A09",
-      "route": "native_corners",
-      "priority": 2,
-      "entry_level": false,
-      "summary": "Determine the one-flux normalization and the two-flux mass insertion in the compact four-corner theory when weak coupling is taken before refinement.",
-      "prerequisites": [
-        "Use the square torus, periodic spinors, fixed center backgrounds, zero theta and the massless native adjoint measure.",
-        "Read the signed mass-source coefficient, the sampling estimates, the periodic vacuum integral and the revised Anber–Poppitz orbit count."
-      ],
-      "deliverables": [
-        "Prove the ratio of the magnetic and periodic Gaussian coefficients and the action exponent of the charge-one-half insertion.",
-        "Derive a site determinant retaining the gapped heat weight and index selection, with an exact replay."
-      ],
-      "acceptance": [
-        "Give the order of limits, the finite-spacing error, the stabilizer and the source normalization.",
-        "Obtain a separately attributed scope review of the orbit calculation, the active support of the two-flux integral and the Pfaffian minor."
-      ],
-      "excluded_claims": [
-        "The condensate prefactor, an RHMC simulation and macroscopic supersymmetry restoration are beyond this packet."
-      ],
-      "depends_on": [],
-      "source_commit": "3287c5d9ddcb8c2b53ce05b93586fa6d3d6a69bb",
-      "sources": [
-        {
-          "path": "n1/center_axial_response.md",
-          "ref": "3287c5d9ddcb8c2b53ce05b93586fa6d3d6a69bb"
-        },
-        {
-          "path": "n1/flat_mass_correlation.md",
-          "ref": "3287c5d9ddcb8c2b53ce05b93586fa6d3d6a69bb"
-        },
-        {
-          "path": "n1/fermion_refinement.md",
-          "ref": "3287c5d9ddcb8c2b53ce05b93586fa6d3d6a69bb"
-        }
-      ],
-      "file_scope": [
-        "n1/twisted_small_volume.md",
-        "n1/twisted_small_volume.py",
-        "coordination/reviews/"
-      ],
-      "issue_number": 18
-    },
-    {
-      "id": "A09-corners-positive-mass",
-      "title": "Positive-mass bounds on a single chiral insertion",
-      "milestone": "A09",
-      "route": "native_corners",
-      "priority": 2,
-      "entry_level": false,
-      "summary": "Derive finite-positive-mass bounds on a two-flux single bilinear normalized by the magnetic partition, including all topological sectors.",
-      "prerequisites": [
-        "Use the positive scalar site mass with the complete heat weight and the finite-volume magnetic normalization."
-      ],
-      "deliverables": [
-        "Prove the endpoint normalization for general site profiles and bound both endpoint coefficients by positive-mass partition functions.",
-        "Verify the massive Pfaffian polynomials, reflection normalization, spectral interval and secant bounds."
-      ],
-      "acceptance": [
-        "Use the full Haar integrals, specify the site mass and both background fluxes, and separately review the finite-cutoff proof."
-      ],
-      "excluded_claims": [
-        "An estimate of statistical variance and a numerical value of the renormalized condensate remain separate questions."
-      ],
-      "depends_on": [
-        "A09-corners-magnetic-box"
-      ],
-      "source_commit": "bf4cf112121a05d4585221991d1ac4bd06c479b4",
-      "sources": [
-        {
-          "path": "n1/twisted_small_volume.md",
-          "ref": "bf4cf112121a05d4585221991d1ac4bd06c479b4"
-        },
-        {
-          "path": "n1/chiral_pair.md",
-          "ref": "bf4cf112121a05d4585221991d1ac4bd06c479b4"
-        }
-      ],
-      "file_scope": [
-        "n1/twisted_small_volume.md",
-        "n1/twisted_small_volume.py",
-        "coordination/reviews/"
-      ],
-      "issue_number": 20
-    },
-    {
-      "id": "stage40-wilson",
-      "title": "Actual compact averaged block, full quartic and complete coefficient extraction",
-      "milestone": "C12",
+      "id": "stage45-physical-closure-20261124",
+      "title": "Stage 45: complete physical sources, mass tuning and next-input closure",
+      "milestone": "C15",
       "route": "wilson_majorana",
       "priority": 1,
       "entry_level": false,
-      "summary": "The reviewed Wilson–Majorana target of 40/100 has been achieved under the unchanged C07, C12 and C13 criteria: complete compact quartic, complete-source compact complement with admitted-input scale accumulation, and full finite-cutoff coefficient extraction. Preserve the full compact gauge and Majorana/source problem. Actual output-to-next-input closure, critical tuning and continuum reconstruction remain separate obligations. Live ownership and task status remain solely on Issue 27.",
+      "summary": "Continue the accepted Wilson score 40 toward 45 by proving the unchanged B08, C14 and C15 physical interfaces. The target is not an awarded score.",
       "prerequisites": [
-        "Read current main coordination instructions and Issue 27; the live assignee is the human owner. Preserve the separate existing task records for C07 and C12.",
-        "Use current input 3a1ef24ce9aa14136449c3935b159c9be1332f9c, preserving its native-original C09 point and totals 25/26/36. The historical 35-point start remains recorded in Issue 27 and earlier proof 724a2c5c7779f23ca1ae4438220ff155008e53eb. Read concurrent PRs 52, 54 and 57 before claiming novelty or transferring their hypotheses.",
-        "Retain all 244 nonforest links, 80 forest Haar variables per cell, the full Majorana field and every original source/contact factor. Distinguish lifted and physical Pfaffian laws."
+        "Read live Issue 72, current main instructions and the immutable canonical input a573a6a4aab8412655530317e6e4fae2dac7e617. Human operator: Li Botao; AI system: ChatGPT, GPT-6 Astra Pro, with separately attributed authoring and review agents.",
+        "Preserve the concurrent bounded scopes of Issues 68, 69 and 74. The canonical assessment remains e82670eaaf1b004d1687534df7379503668b00fb, with route totals 25, 26 and 40.",
+        "Retain the actual complete averaged gauge kernels, all Majorana coordinates, original physical sources and contacts, every higher fermion degree, compact field and saturated sector."
       ],
       "deliverables": [
-        "Prove compact coercivity and complete source-weighted bounds for the actual 81-path averaged normalized kernel; specify exact remaining connected estimates.",
-        "Calculate the full quartic under that law, including all 495 finite-torus coefficients, complete physical-source identities and an independently different exact replay.",
-        "Fix the actual forest transformation and a complete coefficient extraction scheme; retain all scalar and higher-fermion terms.",
-        "Provide separate AI scope reviews, explicit obstructions, frozen-map accounting and blob-pinned evidence. The stage40 name denotes a target, not a score.",
-        "Construct actual compact changes with full Haar Jacobians and genuine coefficient support; prove complete connected source estimates and changing normalized-reference bounds, retaining explicit scalar compensation and later-family gates."
+        "Prove grouped complete-reference covariance and mean estimates with physical source scaling, followed by the actual curved and interacting output estimates required for iteration.",
+        "Prove a signed terminal normalizer under explicit all-depth scalar comparison and a complete density/source interface; establish the actual physical output matching before claiming C14.",
+        "Derive the complete mass response, a compatible gauge-invariant physical mass condition and quantitative interacting trajectory control.",
+        "Supply explicit scalar and fermion output-to-input bounds, independent AI scope reviews, exact finite certificates and a pinned handoff."
       ],
       "acceptance": [
-        "Every finite certificate states its full field count and checks only its declared finite identities; volume/scale claims have separate written arguments.",
-        "The compact proof applies to the actual 244-link normalized averaged law, including zero arithmetic path means, rough exteriors and the complete fine Pfaffian.",
-        "Quartic agreement includes every alternating coefficient and independent exact residuals; the finite-volume limit is distinguished from the finite-coupling rooted estimate.",
-        "Extraction uses the actual retained-field transformation and complete marked norm; no microscopic symmetry or connected compact norm is assumed without proof.",
-        "Scientific milestone credit requires every original acceptance clause and a separately attributed review. Partial results and bounded task completion earn zero points."
+        "The full existing B08, C14 and C15 criteria remain unchanged. Partial lemmas and reference-only results earn no completion credit.",
+        "All constants state cutoff, volume and depth dependence. Every use of a reference requires the exact opposite compensator and actual output membership.",
+        "The physical mass and source family are the same through the whole proof. Signed normalization, physical rescalings, composite insertions and all contacts are checked.",
+        "Scientific status changes require separate attributed review and the existing milestone validator. Finite replay, internal AI review and metadata consistency are not analytic or external proof certification."
       ],
       "excluded_claims": [
-        "No automatic 40-point score, uniform finite-coupling clustering, interacting output induction, critical trajectory, continuum hierarchy or supercharge algebra.",
-        "No cross-route credit for preserved concurrent native research. Internal AI review is not external human refereeing."
+        "No automatic score 45 from the directory name, task completion or publication.",
+        "No interacting critical trajectory, C14/C15 closure, continuum construction or thermodynamic uniformity from a free or fixed-terminal reference theorem alone."
       ],
       "depends_on": [],
-      "source_commit": "e82670eaaf1b004d1687534df7379503668b00fb",
+      "source_commit": "a573a6a4aab8412655530317e6e4fae2dac7e617",
       "sources": [
         {
-          "path": "n1/milestones/catalog.md",
-          "ref": "d64c0cdffbe046fd4fdcd7042a754d156ff189d6"
-        },
-        {
-          "path": "n1/research/stage35_followup_20261124/gauge/curved_operator_extension.md",
-          "ref": "724a2c5c7779f23ca1ae4438220ff155008e53eb"
-        },
-        {
-          "path": "n1/research/stage35_followup_20261124/gauge/averaged_compact_block.md",
-          "ref": "724a2c5c7779f23ca1ae4438220ff155008e53eb"
-        },
-        {
-          "path": "n1/research/stage35_followup_20261124/compact/loop_reference_realization.md",
-          "ref": "724a2c5c7779f23ca1ae4438220ff155008e53eb"
-        },
-        {
           "path": "n1/milestones/ledger.json",
-          "ref": "3a1ef24ce9aa14136449c3935b159c9be1332f9c"
+          "ref": "e82670eaaf1b004d1687534df7379503668b00fb"
         },
         {
-          "path": "n1/research/stage40_joining_20261124/README.md",
-          "ref": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b"
-        },
-        {
-          "path": "n1/research/stage40_joining_20261124/score_audit.md",
-          "ref": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b"
+          "path": "n1/milestones/obstructions.md",
+          "ref": "a573a6a4aab8412655530317e6e4fae2dac7e617"
         },
         {
           "path": "n1/research/stage40_connected_20261124/README.md",
           "ref": "060bbb817a775fdffec43e2393f6dc53f626bba1"
-        },
-        {
-          "path": "n1/milestones/ledger.json",
-          "ref": "e82670eaaf1b004d1687534df7379503668b00fb"
-        },
-        {
-          "path": "n1/milestones/connected40_ledger_review.md",
-          "ref": "e82670eaaf1b004d1687534df7379503668b00fb"
         }
       ],
       "file_scope": [
-        "n1/research/stage40_20261124/",
-        "n1/milestones/",
-        "n1/research/stage40_joining_20261124/",
-        "n1/research/stage40_connected_20261124/"
+        "n1/research/stage45_20261124/"
       ],
-      "issue_number": 27
+      "issue_number": 72
+    },
+    {
+      "id": "stage41-ward-20261124",
+      "title": "Complete physical Ward conditioning toward Wilson score 41",
+      "milestone": "B08",
+      "route": "wilson_majorana",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Issue 104 continues the accepted Wilson score 40 toward the requested next complete point 41, under Issues 72 and 15. The bounded packet sharpens the complete original mass/source/scalar inputs and records an exact continuation state. The numerical goal remains unfulfilled until a whole unchanged criterion is proved.",
+      "prerequisites": [
+        "Read the live Issue 104, parent Issues 72 and 15, and current repository instructions. Human operator Li Botao; AI system ChatGPT, GPT-6 Astra Pro, with distinct authoring and reviewing agents.",
+        "Use scientific input 510b290145227725715cff8cd36b0842652beb48, tree 9d97f9168ab792f576f2e443339454315cbdbb07, and the frozen original B08 criterion. Preserve the concurrent PR75/76/80/81, Issue96/PR102 and Issue103 scopes.",
+        "Keep the original Wilson regulator, every Majorana coordinate and source degree, all mass marks, contacts and saturation, signed normalization, exact kernel scalar and opposite reference compensation."
+      ],
+      "deliverables": [
+        "An exact all-order bound on complete original Wilson source mass marks and their normalized derivatives, with arbitrary joint gauge coefficients and physical denominator retained.",
+        "A full density/source norm comparison giving all six original physical Ward amplitudes and first mass derivatives, explicit C10 reference conversion, and quantitative terminal root/backward graph margins.",
+        "Explicit finite constants for the separation of the fixed-period ordered root from the prescribed logarithmic coupling trajectory, retaining the original mass condition.",
+        "A complete stationary scalar action theorem with exact Schur quadratic, all-degree rooted coupling-small remainder, common-center force and nonlinear cut terms.",
+        "Distinct internal AI reviews, meaningful exact finite certificates, a complete criterion audit and a durable continuation file specifying the actual next missing physical theorem."
+      ],
+      "acceptance": [
+        "Retain every original physical source coefficient and specify all mass, volume, coupling, grouping, chart and reference hypotheses. Do not replace transported fine currents by bare terminal currents without an exact comparison.",
+        "Distinguish fixed-terminal comparison and fixed-flat-chart scalar statements from actual repeated physical output membership. Retain all exponential normalization and reference-conversion costs.",
+        "Preserve all 75 criteria, 225 complete route objects, 598 earlier evidence objects, both assessment files and map version unless an entire unchanged criterion is separately proved and reviewed.",
+        "A checkpoint, finite replay or bounded component theorem grants no completion credit. Keep Issue 104 open while the declared 41-point continuation remains incomplete."
+      ],
+      "excluded_claims": [
+        "No score 41 from publication, a reference root, a positive partition, a conditional perturbation theorem or a small classical chart remainder.",
+        "No actual interacting critical trajectory, repeated physical output inclusion, complete critical conditional/composite source estimate or continuum theory is claimed."
+      ],
+      "depends_on": [],
+      "source_commit": "510b290145227725715cff8cd36b0842652beb48",
+      "sources": [
+        {
+          "path": "n1/milestones/ledger.json",
+          "ref": "510b290145227725715cff8cd36b0842652beb48"
+        },
+        {
+          "path": "n1/research/stage41_ward_20261124/README.md",
+          "ref": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9"
+        },
+        {
+          "path": "n1/research/stage41_ward_20261124/CONTINUE.md",
+          "ref": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9"
+        },
+        {
+          "path": "n1/research/stage41_ward_20261124/final_criterion_review.md",
+          "ref": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9"
+        },
+        {
+          "path": "n1/research/stage41_ward_20261124/verification_manifest.json",
+          "ref": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9"
+        }
+      ],
+      "file_scope": [
+        "n1/research/stage41_ward_20261124/"
+      ],
+      "issue_number": 104
+    },
+    {
+      "id": "stage41-physical-20261125",
+      "title": "Complete physical source, Ward and scalar bounds toward Wilson score 41",
+      "milestone": "B08",
+      "route": "wilson_majorana",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Issue 107 continues Issue 104 and the accepted Wilson score 40 toward the requested complete point 41. The bounded packet improves the actual complete source functional, physical Ward mass response and full scalar first-output component, with a durable continuation record. The numerical goal remains unfulfilled until a whole unchanged criterion is proved.",
+      "prerequisites": [
+        "Read live Issue 107, parent Issue 104, and current repository instructions. Human operator Li Botao; AI system ChatGPT, GPT-6 Astra Pro, with distinct authoring and reviewing agents.",
+        "Use canonical input 2f0b265f2b170a2c7c3f354fbc8b1d03f88c86bb, tree 31587ec76d6ec217afda33809b1576a5ffdf16d3, and the unchanged B08/C14/C15/C18 criteria. Preserve the separately pinned concurrent PR75/80/81/93/94/97/100/102/105 scopes and histories.",
+        "Retain the original Wilson regulator, all 12 Majorana coordinates per site, every source degree, contacts, saturation, original clovers and thermal seam, exact scalar vacuum and opposite reference compensation.",
+        "For the separately scoped continuation declared on live Issue107, use reviewed PR108 merge c07f0fe5eb3d2a9029e6c3fa2d4a5cfa141ec824, tree 17bd1bb5d99f1c4ee05af472a19928c35d880276, with immutable mathematical input e381edb5441c9ff0dd4d900a9e31cf32453f075a. Preserve all eighteen files of that initial scientific packet."
+      ],
+      "deliverables": [
+        "A bound for the entire original canonical source functional at h=2 with arbitrary joint gauge coefficients, exact original curvature powers, every mass mark and the physical zero-free disk.",
+        "The original full physical Ward reflection and signed mixed spectral determinant, with the actual transfer-state mass response on the fixed complete physical Hilbert space.",
+        "A complete first-output scalar theorem with frozen Gaussian and stationary fermion factors, Haar/guard density, full interacting logarithm, exact vacuum/holonomies, and unequal-coupling force and pair costs.",
+        "Distinct internal AI mathematical reviews and independent exact finite replays, a full unchanged-criterion audit, and a persistent continuation file specifying the next missing actual theorem.",
+        "Separately reviewed exact tests of the Ward positivity/symmetry inference and intrinsic-to-flat-domain inclusion, retaining the complete auxiliary source hierarchy, all compact plaquettes, arbitrary gauge frames and flat holonomies, and both displacement slots."
+      ],
+      "acceptance": [
+        "Keep the complete physical source polynomial, original signed normalization and all mass/coupling/volume/reference domains. Additional physical-resolution source factors pay their actual primal norms.",
+        "Separate the proved shallow or nonnegative mass windows from the displaced critical window; retain the original t=N/3 prescription and all source jets and contacts.",
+        "Distinguish the entire scalar component on its stated flat-background link tube from the intrinsic curved domain, global compact envelope, and every actual repeated-input condition.",
+        "Preserve all 75 criteria, 225 complete route objects, 622 previous evidence records, both assessment files and map version unless an entire unchanged criterion is separately proved and reviewed.",
+        "A finite certificate, bounded component theorem, evidence append or publication adds no completion points. Keep the 41-point continuation open until the full unchanged criterion is established.",
+        "Keep the auxiliary Ward counterexample distinct from the actual Wilson clover/Bianchi dynamics, and keep the background-domain noninclusion distinct from a statement about the stationary-output graph. Register their exact proof scope and award no completion credit from either failed inference."
+      ],
+      "excluded_claims": [
+        "No score 41 from an upper bound, positive partition or transfer, shallow mass window, scalar component or exact finite replay.",
+        "No interacting critical trajectory, physical separated determinant lower bound, complete critical conditional/composite source estimate, actual repeated output inclusion or continuum theory is claimed.",
+        "The auxiliary singular Ward quotient does not disprove an original Wilson critical trajectory; the compact background witness does not identify the actual stationary-output image or remove its complement."
+      ],
+      "depends_on": [
+        "stage41-ward-20261124"
+      ],
+      "source_commit": "2f0b265f2b170a2c7c3f354fbc8b1d03f88c86bb",
+      "sources": [
+        {
+          "path": "n1/milestones/ledger.json",
+          "ref": "2f0b265f2b170a2c7c3f354fbc8b1d03f88c86bb"
+        },
+        {
+          "path": "n1/research/stage41_physical_20261125/README.md",
+          "ref": "e381edb5441c9ff0dd4d900a9e31cf32453f075a"
+        },
+        {
+          "path": "n1/research/stage41_physical_20261125/CONTINUE.md",
+          "ref": "e381edb5441c9ff0dd4d900a9e31cf32453f075a"
+        },
+        {
+          "path": "n1/research/stage41_physical_20261125/final_criterion_review.md",
+          "ref": "e381edb5441c9ff0dd4d900a9e31cf32453f075a"
+        },
+        {
+          "path": "n1/research/stage41_physical_20261125/verification_manifest.json",
+          "ref": "e381edb5441c9ff0dd4d900a9e31cf32453f075a"
+        },
+        {
+          "path": "n1/research/stage41_domain_20261125/README.md",
+          "ref": "38750b16933fdfb1198d8f589f0586d5e6f6af02"
+        },
+        {
+          "path": "n1/research/stage41_domain_20261125/mass/symmetry_complete_ward_counterexample.md",
+          "ref": "38750b16933fdfb1198d8f589f0586d5e6f6af02"
+        },
+        {
+          "path": "n1/research/stage41_domain_20261125/scalar/intrinsic_flat_tube_noninclusion.md",
+          "ref": "38750b16933fdfb1198d8f589f0586d5e6f6af02"
+        },
+        {
+          "path": "n1/research/stage41_domain_20261125/verification_manifest.json",
+          "ref": "38750b16933fdfb1198d8f589f0586d5e6f6af02"
+        }
+      ],
+      "file_scope": [
+        "n1/research/stage41_physical_20261125/",
+        "n1/research/stage41_domain_20261125/"
+      ],
+      "issue_number": 107
+    },
+    {
+      "id": "october-recovery",
+      "title": "Recover the October Yang–Mills construction and map its ultraviolet induction to the Wilson–Majorana gates",
+      "milestone": "C15",
+      "route": "wilson_majorana",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Independent goal: recover, with exact Lean source pointers, the proof architecture of the pure Yang–Mills construction submitted on 28 October 2026 (yang-mills-group/YM at b379615f559643d30b49fb2e05e1efb83d755fc8, package submissions/openai-20261028), and determine stage by stage what its fixed-volume ultraviolet induction, infinite-volume extraction and reconstruction require in order to hold for the Wilson–Majorana regulator. C15 is the first gate interfaced; B08, C14–C18, D01–D12 and E09–E14 are also interfaced. Live ownership and status remain on Issue 85.",
+      "prerequisites": [
+        "Read COORDINATION.md and AGENTS.md on current main and Issue 85. The October source is external and read-only; cite it by path, declaration and line at the pinned commit.",
+        "Read the existing reproduction in PR 53, directory n1/research/october_ym_majorana_20261124/october/, before claiming novelty.",
+        "Keep the pure-gauge theorem and every statement about the Majorana measure separate; a recovered description is not a proof for the supersymmetric regulator."
+      ],
+      "deliverables": [
+        "A recovery map of the October construction: lattice family and schedules, the renormalization-group step, norms and inductive hypotheses, small/large-field treatment, running coupling, renormalized insertions and the ultraviolet Cauchy argument, infinite-volume extraction, reflection positivity and reconstruction, stress tensor and trace law, operator product expansion; each item with source pointers and a separately attributed pointer check.",
+        "A stage-by-stage extension table for one Wilson adjoint Majorana field: what transfers unchanged, what needs a fermion fluctuation integral, what needs the mass coordinate and its tuning, and every identified obstruction, tied to the Wilson packets C01–C13 and to the open gates.",
+        "Bounded follow-up packets for the first transferable statements."
+      ],
+      "acceptance": [
+        "No statement about the October proof is asserted without a source pointer; formal statements, derived readings and unread parts are distinguished.",
+        "The extension table separates proved, conditional and open items and is reviewed by a separately attributed reviewer."
+      ],
+      "excluded_claims": [
+        "No milestone or score change follows from recovering or describing the pure Yang–Mills proof."
+      ],
+      "depends_on": [],
+      "source_commit": "e84f30c9a18faff5fc6a338fc7219607f3def18f",
+      "sources": [
+        {
+          "path": "n1/milestones/catalog.md",
+          "ref": "e82670eaaf1b004d1687534df7379503668b00fb"
+        },
+        {
+          "path": "n1/research/october_ym_majorana_20261124/october/reconstruction.md",
+          "ref": "44cb51e63b4aa93699708c6d999fc589025ec88a"
+        }
+      ],
+      "file_scope": [
+        "n1/research/october_recovery_20261125/"
+      ],
+      "issue_number": 85
+    },
+    {
+      "id": "october-route-w1-body-soul",
+      "title": "W1: exact body–soul step and positivity of the body",
+      "milestone": "C15",
+      "route": "wilson_majorana",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Complete Proposition P of ROUTE.md: prove the reality hypothesis (R) through an antilinear involution and the smallness hypothesis (S) through a Gram-type Grassmann norm, for the exact step with the coarse Majorana field retained.",
+      "prerequisites": [
+        "Read Issue 85, ROUTE.md (Proposition P, Theorem T, work packages) and the live work-package Issue; claim by assignment and comment.",
+        "Use the canonical Wilson packets on codex/n1-milestone-map-20261124 and the October source yang-mills-group/YM@b379615 read-only; cite October statements by path, declaration and line."
+      ],
+      "deliverables": [
+        "Reality of Berezin expectations for the invariant Grassmann class preserved by the step.",
+        "Gram-type bound giving |<e^{-W}>-1| <= e^{||W||_h}-1 with explicit constants.",
+        "Composition of ratio-3 fermion sub-steps at fixed fine gauge field with positivity at each sub-step.",
+        "Exact finite replay of the step identity and of body positivity."
+      ],
+      "acceptance": [
+        "Every hypothesis of Proposition P is either proved or stated as a named condition with its constants.",
+        "Separately attributed review."
+      ],
+      "excluded_claims": [
+        "No milestone or score change follows; the packet supplies one interface of Theorem T of ROUTE.md."
+      ],
+      "depends_on": [],
+      "source_commit": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+      "sources": [
+        {
+          "path": "n1/research/october_recovery_20261125/ROUTE.md",
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3"
+        },
+        {
+          "path": "n1/milestones/catalog.md",
+          "ref": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f"
+        },
+        {
+          "path": "n1/research/october_recovery_20261125/15_majorana_block.md",
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3"
+        }
+      ],
+      "file_scope": [
+        "n1/research/october_route_20261125/w1_body_soul/"
+      ],
+      "issue_number": 115
+    },
+    {
+      "id": "october-route-w2-fermion-block",
+      "title": "W2: covariant ratio-3 Majorana block, uniform decay and covariance",
+      "milestone": "C15",
+      "route": "wilson_majorana",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Review note 15 and complete the covariant centred ratio-3 fermion block: composition over sub-steps, decay of (D+aQ^TQ)^{-1} uniform in sub-steps, level and volume on every compact field, and its covariance group under the antiperiodic seam compatible with the October BlockControl.",
+      "prerequisites": [
+        "Read Issue 85, ROUTE.md (Proposition P, Theorem T, work packages) and the live work-package Issue; claim by assignment and comment.",
+        "Use the canonical Wilson packets on codex/n1-milestone-map-20261124 and the October source yang-mills-group/YM@b379615 read-only; cite October statements by path, declaration and line."
+      ],
+      "deliverables": [
+        "Independent review and replay of note 15.",
+        "Uniform exponential decay of the fluctuation propagator in coarse units.",
+        "Covariance group under thermal boundary conditions and compatibility with Calendar.BlockControl."
+      ],
+      "acceptance": [
+        "Constants independent of the number of sub-steps, the level and the volume.",
+        "Separately attributed review."
+      ],
+      "excluded_claims": [
+        "No milestone or score change follows; the packet supplies one interface of Theorem T of ROUTE.md."
+      ],
+      "depends_on": [],
+      "source_commit": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+      "sources": [
+        {
+          "path": "n1/research/october_recovery_20261125/ROUTE.md",
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3"
+        },
+        {
+          "path": "n1/milestones/catalog.md",
+          "ref": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f"
+        },
+        {
+          "path": "n1/research/october_recovery_20261125/15_majorana_block.md",
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3"
+        },
+        {
+          "path": "n1/research/october_recovery_20261125/verify_majorana_block.py",
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3"
+        }
+      ],
+      "file_scope": [
+        "n1/research/october_route_20261125/w2_fermion_block/"
+      ],
+      "issue_number": 116
+    },
+    {
+      "id": "october-route-w3-body-in-rep",
+      "title": "W3: fermion body factor in the October Rep class",
+      "milestone": "C15",
+      "route": "wilson_majorana",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Show that log f_k (fine Pfaffian of the gapped operator and the fermion cumulant factor) is carried by the October Rep: vacuum scalar, coupling shift with the lattice fermion slope, regular activities within the allowance on the small-field set, and a large-field bound; review and continue note 16.",
+      "prerequisites": [
+        "Read Issue 85, ROUTE.md (Proposition P, Theorem T, work packages) and the live work-package Issue; claim by assignment and comment.",
+        "Use the canonical Wilson packets on codex/n1-milestone-map-20261124 and the October source yang-mills-group/YM@b379615 read-only; cite October statements by path, declaration and line."
+      ],
+      "deliverables": [
+        "Independent review of note 16.",
+        "Gauge-covariant localization of the log Pfaffian into valid activities.",
+        "Lattice one-loop fermion coefficient in the October reset normalization."
+      ],
+      "acceptance": [
+        "Every requirement of Rep/Lawful/Valid checked against the Lean definitions with pointers.",
+        "Separately attributed review."
+      ],
+      "excluded_claims": [
+        "No milestone or score change follows; the packet supplies one interface of Theorem T of ROUTE.md."
+      ],
+      "depends_on": [
+        "october-route-w2-fermion-block"
+      ],
+      "source_commit": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+      "sources": [
+        {
+          "path": "n1/research/october_recovery_20261125/ROUTE.md",
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3"
+        },
+        {
+          "path": "n1/milestones/catalog.md",
+          "ref": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f"
+        },
+        {
+          "path": "n1/research/october_recovery_20261125/16_determinant_in_rep.md",
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3"
+        },
+        {
+          "path": "n1/research/october_recovery_20261125/03_norms_induction.md",
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3"
+        }
+      ],
+      "file_scope": [
+        "n1/research/october_route_20261125/w3_body_in_rep/"
+      ],
+      "issue_number": 117
+    },
+    {
+      "id": "october-route-w4-fermion-rg-map",
+      "title": "W4: free and covariant fermion renormalization map and mass map",
+      "milestone": "C16",
+      "route": "wilson_majorana",
+      "priority": 1,
+      "entry_level": true,
+      "summary": "For the covariant ratio-3^j block, determine the invariant manifold of the map D -> a - a^2 Q (D + aQ^TQ)^{-1} Q^T with rescaling at U = 1 under thermal boundary conditions, contraction of irrelevant bilinears, the mass and normalization maps and the gap along the manifold; then slowly varying backgrounds.",
+      "prerequisites": [
+        "Read Issue 85, ROUTE.md (Proposition P, Theorem T, work packages) and the live work-package Issue; claim by assignment and comment.",
+        "Use the canonical Wilson packets on codex/n1-milestone-map-20261124 and the October source yang-mills-group/YM@b379615 read-only; cite October statements by path, declaration and line."
+      ],
+      "deliverables": [
+        "Invariant manifold and contraction rate in an explicit norm uniform in j.",
+        "Mass and normalization maps with remainders; gap bound along the manifold.",
+        "Covariant extension on the October small-field set.",
+        "Finite replay in momentum space."
+      ],
+      "acceptance": [
+        "Explicit constants; separately attributed review."
+      ],
+      "excluded_claims": [
+        "No milestone or score change follows; the packet supplies one interface of Theorem T of ROUTE.md."
+      ],
+      "depends_on": [],
+      "source_commit": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+      "sources": [
+        {
+          "path": "n1/research/october_recovery_20261125/ROUTE.md",
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3"
+        },
+        {
+          "path": "n1/milestones/catalog.md",
+          "ref": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f"
+        },
+        {
+          "path": "n1/research/october_recovery_20261125/15_majorana_block.md",
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3"
+        }
+      ],
+      "file_scope": [
+        "n1/research/october_route_20261125/w4_fermion_rg_map/"
+      ],
+      "issue_number": 118
+    },
+    {
+      "id": "october-route-w5-soul-step",
+      "title": "W5: Grassmann soul step under the October conditional gauge measure",
+      "milestone": "C15",
+      "route": "wilson_majorana",
+      "priority": 2,
+      "entry_level": false,
+      "summary": "Bound the cumulant expansion of the Grassmann soul under the conditional gauge measures of Proposition P with October weights, extract the mass and normalization coordinates, and close the irrelevant remainder with level-only constants.",
+      "prerequisites": [
+        "Read Issue 85, ROUTE.md (Proposition P, Theorem T, work packages) and the live work-package Issue; claim by assignment and comment.",
+        "Use the canonical Wilson packets on codex/n1-milestone-map-20261124 and the October source yang-mills-group/YM@b379615 read-only; cite October statements by path, declaration and line."
+      ],
+      "deliverables": [
+        "Decay of truncated correlations of the conditional measure for Grassmann-valued local functions.",
+        "Cumulant expansion with explicit constants.",
+        "Next-input conditions (Gamma), (R), (S)."
+      ],
+      "acceptance": [
+        "Level-only constants; separately attributed review."
+      ],
+      "excluded_claims": [
+        "No milestone or score change follows; the packet supplies one interface of Theorem T of ROUTE.md."
+      ],
+      "depends_on": [
+        "october-route-w1-body-soul",
+        "october-route-w2-fermion-block",
+        "october-route-w3-body-in-rep",
+        "october-route-w4-fermion-rg-map"
+      ],
+      "source_commit": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+      "sources": [
+        {
+          "path": "n1/research/october_recovery_20261125/ROUTE.md",
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3"
+        },
+        {
+          "path": "n1/milestones/catalog.md",
+          "ref": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f"
+        },
+        {
+          "path": "n1/research/october_recovery_20261125/04_large_field.md",
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3"
+        },
+        {
+          "path": "n1/research/october_route_20261125/w5_soul_step/README.md",
+          "ref": "8014eea95b68db9e201be6f1b2e8929e86e68a15"
+        },
+        {
+          "path": "n1/research/october_route_20261125/w5_soul_step/verification_manifest.json",
+          "ref": "8014eea95b68db9e201be6f1b2e8929e86e68a15"
+        },
+        {
+          "path": "n1/research/october_route_20261125/w5_soul_step/review/criterion_scope.md",
+          "ref": "8014eea95b68db9e201be6f1b2e8929e86e68a15"
+        }
+      ],
+      "file_scope": [
+        "n1/research/october_route_20261125/w5_soul_step/"
+      ],
+      "issue_number": 119
+    },
+    {
+      "id": "october-route-w6-two-parameter-shooting",
+      "title": "W6: two-parameter one-step theorem and shooting for (beta, mu)",
+      "milestone": "B08",
+      "route": "wilson_majorana",
+      "priority": 2,
+      "entry_level": false,
+      "summary": "Extend the October scalar reset to two unknowns on every nonempty compact parameter set and assemble the trajectory with Corollary S2 of note 14; mass gate from the fermion renormalization map; condition mu(0) = 0 at the reference scale.",
+      "prerequisites": [
+        "Read Issue 85, ROUTE.md (Proposition P, Theorem T, work packages) and the live work-package Issue; claim by assignment and comment.",
+        "Use the canonical Wilson packets on codex/n1-milestone-map-20261124 and the October source yang-mills-group/YM@b379615 read-only; cite October statements by path, declaration and line."
+      ],
+      "deliverables": [
+        "Two-unknown reset with continuity on compact parameter sets.",
+        "Mass gate with explicit sigma_k and windows below the fermion gap."
+      ],
+      "acceptance": [
+        "Separately attributed review."
+      ],
+      "excluded_claims": [
+        "No milestone or score change follows; the packet supplies one interface of Theorem T of ROUTE.md."
+      ],
+      "depends_on": [
+        "october-route-w4-fermion-rg-map",
+        "october-route-w5-soul-step"
+      ],
+      "source_commit": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+      "sources": [
+        {
+          "path": "n1/research/october_recovery_20261125/ROUTE.md",
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3"
+        },
+        {
+          "path": "n1/milestones/catalog.md",
+          "ref": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f"
+        },
+        {
+          "path": "n1/research/october_recovery_20261125/14_coupled_shooting.md",
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3"
+        },
+        {
+          "path": "n1/research/october_recovery_20261125/05_running_coupling.md",
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3"
+        }
+      ],
+      "file_scope": [
+        "n1/research/october_route_20261125/w6_two_parameter_shooting/"
+      ],
+      "issue_number": 120
+    },
+    {
+      "id": "october-route-w7-final-normalization",
+      "title": "W7: level-0 Berezin integral and normalized source ratios",
+      "milestone": "C18",
+      "route": "wilson_majorana",
+      "priority": 2,
+      "entry_level": false,
+      "summary": "At fixed period, bound the level-0 Berezin integral away from zero uniformly in the cutoff and bound the normalized source functionals of C14 through the same representation.",
+      "prerequisites": [
+        "Read Issue 85, ROUTE.md (Proposition P, Theorem T, work packages) and the live work-package Issue; claim by assignment and comment.",
+        "Use the canonical Wilson packets on codex/n1-milestone-map-20261124 and the October source yang-mills-group/YM@b379615 read-only; cite October statements by path, declaration and line."
+      ],
+      "deliverables": [
+        "Uniform lower bound for the level-0 partition factor.",
+        "Normalized source ratios with explicit constants."
+      ],
+      "acceptance": [
+        "Separately attributed review."
+      ],
+      "excluded_claims": [
+        "No milestone or score change follows; the packet supplies one interface of Theorem T of ROUTE.md."
+      ],
+      "depends_on": [
+        "october-route-w5-soul-step"
+      ],
+      "source_commit": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+      "sources": [
+        {
+          "path": "n1/research/october_recovery_20261125/ROUTE.md",
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3"
+        },
+        {
+          "path": "n1/milestones/catalog.md",
+          "ref": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f"
+        }
+      ],
+      "file_scope": [
+        "n1/research/october_route_20261125/w7_final_normalization/"
+      ],
+      "issue_number": 121
+    },
+    {
+      "id": "october-route-w8-scope-decision",
+      "title": "W8: scope of the frozen B08, B09, C14–C18 acceptance for the October route",
+      "milestone": null,
+      "route": "coordination",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Decide clause by clause whether the unchanged acceptance texts admit the October lattice family with ratio 3^j blocks, the October gauge kernel as blocking device, the retained Grassmann representation and the reference-scale mass condition; no acceptance text is changed.",
+      "prerequisites": [
+        "Read Issue 85, ROUTE.md (Proposition P, Theorem T, work packages) and the live work-package Issue; claim by assignment and comment.",
+        "Use the canonical Wilson packets on codex/n1-milestone-map-20261124 and the October source yang-mills-group/YM@b379615 read-only; cite October statements by path, declaration and line."
+      ],
+      "deliverables": [
+        "Clause-by-clause reading with yes, no or condition for each clause of B08, B09, C14–C18."
+      ],
+      "acceptance": [
+        "Reviewer separate from the route author."
+      ],
+      "excluded_claims": [
+        "A scope decision changes no acceptance text and awards no points."
+      ],
+      "depends_on": [],
+      "source_commit": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+      "sources": [
+        {
+          "path": "n1/research/october_recovery_20261125/ROUTE.md",
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3"
+        },
+        {
+          "path": "n1/milestones/catalog.md",
+          "ref": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f"
+        }
+      ],
+      "file_scope": [
+        "coordination/reviews/"
+      ],
+      "issue_number": 122
+    },
+    {
+      "id": "october-route-l1-lean-interface",
+      "title": "L1: Lean statements of two-parameter shooting and the body–soul interface",
+      "milestone": "C16",
+      "route": "wilson_majorana",
+      "priority": 3,
+      "entry_level": false,
+      "summary": "State in Lean 4 over the October library a two-parameter Curve on compact sets, Theorem S and Corollary S2 of note 14 and the body–soul representation; prove what Mathlib permits.",
+      "prerequisites": [
+        "Read Issue 85, ROUTE.md (Proposition P, Theorem T, work packages) and the live work-package Issue; claim by assignment and comment.",
+        "Use the canonical Wilson packets on codex/n1-milestone-map-20261124 and the October source yang-mills-group/YM@b379615 read-only; cite October statements by path, declaration and line."
+      ],
+      "deliverables": [
+        "Lean statements compiling against the October library at b379615, with proofs or an exact list of missing lemmas."
+      ],
+      "acceptance": [
+        "Recorded toolchain and commands; separately attributed review."
+      ],
+      "excluded_claims": [
+        "No milestone or score change follows; the packet supplies one interface of Theorem T of ROUTE.md."
+      ],
+      "depends_on": [],
+      "source_commit": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+      "sources": [
+        {
+          "path": "n1/research/october_recovery_20261125/ROUTE.md",
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3"
+        },
+        {
+          "path": "n1/milestones/catalog.md",
+          "ref": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f"
+        },
+        {
+          "path": "n1/research/october_recovery_20261125/14_coupled_shooting.md",
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3"
+        }
+      ],
+      "file_scope": [
+        "n1/research/october_route_20261125/l1_lean_interface/"
+      ],
+      "issue_number": 123
+    },
+    {
+      "id": "repo-cleanup-20261125",
+      "title": "Repository cleanup: short README, live-only task registry, merged branches",
+      "milestone": null,
+      "route": "coordination",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Reduce the entry points to status, map and priorities; keep former README content verbatim in docs/results_log.md; keep only live tasks in the registry; remove remote branches of merged, unreferenced pull requests. No scientific record changes.",
+      "prerequisites": [
+        "Read Issue 125 and the survey recorded there."
+      ],
+      "deliverables": [
+        "Short README and docs/results_log.md.",
+        "Registry without tasks whose milestone is complete on their route or whose Issue is closed.",
+        "Deleted merged, unreferenced remote branches with names and head SHAs recorded on Issue 125."
+      ],
+      "acceptance": [
+        "manage.py check and test_manage.py pass; every link in docs/results_log.md resolves; separate review of the PR."
+      ],
+      "excluded_claims": [
+        "No score, ledger, acceptance text, evidence branch or open pull request changes."
+      ],
+      "depends_on": [],
+      "source_commit": "682f6360f0271a86f725d44f710d76970e974520",
+      "sources": [
+        {
+          "path": "README.md",
+          "ref": "682f6360f0271a86f725d44f710d76970e974520"
+        },
+        {
+          "path": "coordination/tasks.json",
+          "ref": "682f6360f0271a86f725d44f710d76970e974520"
+        }
+      ],
+      "file_scope": [
+        "README.md",
+        "docs/",
+        "coordination/tasks.json",
+        "COORDINATION.md"
+      ],
+      "issue_number": 125
     }
   ]
 }

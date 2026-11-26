@@ -1,0 +1,123 @@
+{
+  "actual_ancestry_geometry": [
+    {
+      "ancestry_relative_chord_occurrences": 244,
+      "complete_nonforest_starting_links": 244,
+      "group_steps": 1,
+      "levels": [
+        {
+          "ancestry_column_load": 1,
+          "level": 0,
+          "nonforest_links": 244
+        }
+      ],
+      "maximum_chain_length": 1,
+      "terminal_period": 1
+    },
+    {
+      "ancestry_relative_chord_occurrences": 3904,
+      "complete_nonforest_starting_links": 3904,
+      "group_steps": 1,
+      "levels": [
+        {
+          "ancestry_column_load": 1,
+          "level": 0,
+          "nonforest_links": 3904
+        }
+      ],
+      "maximum_chain_length": 1,
+      "terminal_period": 2
+    },
+    {
+      "ancestry_relative_chord_occurrences": 26596,
+      "complete_nonforest_starting_links": 20008,
+      "group_steps": 2,
+      "levels": [
+        {
+          "ancestry_column_load": 1,
+          "level": 0,
+          "nonforest_links": 19764
+        },
+        {
+          "ancestry_column_load": 28,
+          "level": 1,
+          "nonforest_links": 244
+        }
+      ],
+      "maximum_chain_length": 2,
+      "terminal_period": 1
+    }
+  ],
+  "ai_author": "ChatGPT GPT-6 Astra Pro",
+  "arithmetic": "integers, rational fractions, formal noncommuting words",
+  "date": "2026-11-24",
+  "exact_rational_allocations": {
+    "actual_three_cell_forest_links": 80,
+    "actual_three_cell_nonforest_links": 244,
+    "ancestor_nonnegative_coefficient_cases": 210,
+    "compact_transfer_kernel_coefficient": 96,
+    "compact_transfer_wilson_coefficient": 2706,
+    "hessian_denominator_geometric_base": 146124,
+    "hessian_denominator_prefactor": 9842304,
+    "history_allocation_cases": 20,
+    "kernel_potential_reserve_lower_bound": "435/902"
+  },
+  "human_operator": "Li Botao",
+  "input_commit": "8316bf4e302d1e3c734f433907e174c983628666",
+  "issue": 91,
+  "not_certified": [
+    "an all-volume theorem by finite enumeration",
+    "a curved stationary or analytic coefficient theorem",
+    "a Majorana/source coefficient enumeration",
+    "C15 or C16 or any score change"
+  ],
+  "parent_issue": 72,
+  "passed": true,
+  "periodic_geometry": [
+    {
+      "boundary_children_per_coarse_edge": 27,
+      "coarse_edge_plaquette_occurrences": 6,
+      "coarse_period": 1,
+      "fine_edge_path_column_multiplicity": 3,
+      "fine_face_occurrences": 54,
+      "fine_period": 3,
+      "maximum_tile_column_multiplicity": 1,
+      "ordered_noncommuting_rectangle_words": 6,
+      "straight_path_edge_occurrences": 972
+    },
+    {
+      "boundary_children_per_coarse_edge": 27,
+      "coarse_edge_plaquette_occurrences": 6,
+      "coarse_period": 2,
+      "fine_edge_path_column_multiplicity": 3,
+      "fine_face_occurrences": 864,
+      "fine_period": 6,
+      "maximum_tile_column_multiplicity": 1,
+      "ordered_noncommuting_rectangle_words": 96,
+      "straight_path_edge_occurrences": 15552
+    },
+    {
+      "boundary_children_per_coarse_edge": 27,
+      "coarse_edge_plaquette_occurrences": 6,
+      "coarse_period": 3,
+      "fine_edge_path_column_multiplicity": 3,
+      "fine_face_occurrences": 4374,
+      "fine_period": 9,
+      "maximum_tile_column_multiplicity": 1,
+      "ordered_noncommuting_rectangle_words": 486,
+      "straight_path_edge_occurrences": 78732
+    }
+  ],
+  "physical_scope": "actual four-dimensional compact gauge paths and complete nonforest history coordinates in the stated finite cases",
+  "proof_sha256": "d109e15d0631cfb800dea7fdd0d5ca84cd60a7950536d9d76746e4e21f6d1d97",
+  "task_id": "stage45-energy-rough-20261124",
+  "timezone": "America/Los_Angeles",
+  "totals": {
+    "ancestry_relative_chord_occurrences": 30744,
+    "complete_nonforest_ancestry_starts": 24156,
+    "fine_face_occurrences": 5292,
+    "ordered_noncommuting_rectangle_words": 588,
+    "straight_path_edge_occurrences": 95256
+  },
+  "verifier_sha256": "236b97f1a5179cd63398e47ffc928b645c8c7ddf567d741ece4308dfaa9de50b"
+}

@@ -1,0 +1,33 @@
+{
+  "scope": "Exact finite algebra and counting; no analytic-uniformity certification",
+  "alias_count": 81,
+  "Clifford_coefficients_retained": 16,
+  "spinor_dimension": 4,
+  "adjoint_color_dimension": 3,
+  "fine_spin_color_coordinates_per_Bloch_cell": 972,
+  "coarse_momentum_each_coordinate": "pi/2",
+  "coarse_covariance_Clifford_coefficients": {
+    "0": "31737172103146579/69002980090522335",
+    "1": "-13966526490379532/207008940271567005",
+    "2": "-13966526490379532/207008940271567005",
+    "4": "-13966526490379532/207008940271567005",
+    "8": "-13966526490379532/207008940271567005"
+  },
+  "coarse_Dirac_Clifford_coefficients": {
+    "0": "244339367667094009494972820989/122054029464682351290281193241",
+    "1": "35842011380998386986445308604/122054029464682351290281193241",
+    "2": "35842011380998386986445308604/122054029464682351290281193241",
+    "4": "35842011380998386986445308604/122054029464682351290281193241",
+    "8": "35842011380998386986445308604/122054029464682351290281193241"
+  },
+  "complete_inverse_residual": {},
+  "all_alias_mean_identities": true,
+  "composed_sites": 6561,
+  "tested_internal_edges": 216,
+  "alias_series_bound": 1608,
+  "nonzero_alias_numerator_bound": 8232960,
+  "full_numerator_bound": 8237072,
+  "chosen_grouping": "3^64",
+  "canonical_weighted_row_upper_bound": "3/128",
+  "same_radius_ratio": "17/32"
+}

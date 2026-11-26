@@ -1,0 +1,1759 @@
+{
+  "schema_version": 1,
+  "task": "stage41-ward-20261124",
+  "issue": 104,
+  "human_operator": "Li Botao",
+  "ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "author_agent": "sources",
+  "input_commit": "510b290145227725715cff8cd36b0842652beb48",
+  "input_tree": "9d97f9168ab792f576f2e443339454315cbdbb07",
+  "ledger_blob": "31fbb957081002731fb73ab039fc95714fb9db8d",
+  "map_version": "1.0.0",
+  "route": "wilson_majorana",
+  "accepted_route_totals": {
+    "native_original": 25,
+    "native_corners": 26,
+    "wilson_majorana": 40
+  },
+  "point_award": 0,
+  "candidate_selection": "All milestones of weight exactly one whose Wilson route status is not complete. Original acceptance strings and complete Wilson route records are copied without editing.",
+  "dependency_rule_scope": "Complete immediate dependencies identify the present frontier, not a logical prohibition on an independent proof. Each alternative was also checked against its actual physical acceptance and pinned evidence.",
+  "candidate_count": 18,
+  "immediate_prerequisite_frontier": [
+    "B08"
+  ],
+  "conclusion": "No complete new one-point criterion is proved by this audit. B08 is the only immediate-prerequisite frontier and remains the selected substantive target.",
+  "candidates": [
+    {
+      "id": "B08",
+      "title": "Nonperturbative zero soft-gluino-mass trajectory",
+      "weight": 1,
+      "acceptance": [
+        "Specify a gauge-invariant renormalization condition defining the soft gluino mass and prove the required bare trajectory exists in the interacting theory.",
+        "Wilson: control additive tuning and show the critical hopping trajectory stays in a domain where the needed locality and physical-source estimates apply.",
+        "Native: prove that the exact axial source symmetry fixes the soft-mass coefficient of the full renormalized local output, including induced higher-fermion terms. Merely setting the bare scalar mass to zero or studying a free pole does not qualify."
+      ],
+      "dependencies": [
+        {
+          "id": "B01",
+          "title": "Microscopic locality and faithful physical field content",
+          "weight": 1,
+          "wilson_status": "complete"
+        },
+        {
+          "id": "C13",
+          "title": "Extract and control all relevant, marginal, and higher fermion terms",
+          "weight": 2,
+          "wilson_status": "complete"
+        },
+        {
+          "id": "A09",
+          "title": "Record the exact regulator axial and center-background laws",
+          "weight": 1,
+          "wilson_status": "complete"
+        }
+      ],
+      "wilson_route_record": {
+        "status": "open",
+        "closure_note": "The fine native massless measure and strong same-cutoff mass-removal bounds exist; the critical renormalized trajectory and its common local continuum identification remain unproved.",
+        "closure_evidence": [],
+        "hypothesis_checks": [],
+        "excluded_claims": [],
+        "remaining_condition": "The fine native massless measure and strong same-cutoff mass-removal bounds exist; the critical renormalized trajectory and its common local continuum identification remain unproved.",
+        "next_action": "Fix one nonperturbative soft-mass renormalization condition and derive its response under the actual joint blocking, retaining the four-gluino terms."
+      },
+      "all_immediate_dependencies_complete": true,
+      "unclosed_distinction": "The complete gauge-invariant Ward condition is available, but its physical determinant, relative mass response, endpoint signs and critical trajectory in the admitted locality/source domain are not proved.",
+      "pinned_evidence": [
+        {
+          "reference": {
+            "source": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2:n1/physical_gluino_block.md",
+            "sections": "1, 2, 4, 5",
+            "scope": ""
+          },
+          "record": {
+            "id": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2:n1/physical_gluino_block.md",
+            "path": "n1/physical_gluino_block.md",
+            "commit": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2",
+            "blob_sha": "ac383f9eb543604a720af3d26d9771002d42f04f",
+            "availability": "assessed_main",
+            "pull_request": null,
+            "kind": "proof_note",
+            "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/physical_gluino_block.md"
+          }
+        },
+        {
+          "reference": {
+            "source": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2:n1/supercurrent_channels.md",
+            "sections": "",
+            "scope": ""
+          },
+          "record": {
+            "id": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2:n1/supercurrent_channels.md",
+            "path": "n1/supercurrent_channels.md",
+            "commit": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2",
+            "blob_sha": "794a34674a8dba779f9f45be1216c1909e85b6a4",
+            "availability": "assessed_main",
+            "pull_request": null,
+            "kind": "proof_note",
+            "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_channels.md"
+          }
+        },
+        {
+          "reference": {
+            "source": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2:n1/gluino_source_mass_endpoint.md",
+            "sections": "",
+            "scope": ""
+          },
+          "record": {
+            "id": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2:n1/gluino_source_mass_endpoint.md",
+            "path": "n1/gluino_source_mass_endpoint.md",
+            "commit": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2",
+            "blob_sha": "8c1e72cfabf4e6bccfc523e05b679d7bb2705864",
+            "availability": "assessed_main",
+            "pull_request": null,
+            "kind": "proof_note",
+            "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/gluino_source_mass_endpoint.md"
+          }
+        },
+        {
+          "reference": {
+            "source": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a:n1/research/stage25_20261124/source_transfer_theorem.md",
+            "sections": "2, 3, 4, 5, 6, 7",
+            "scope": ""
+          },
+          "record": {
+            "id": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a:n1/research/stage25_20261124/source_transfer_theorem.md",
+            "path": "n1/research/stage25_20261124/source_transfer_theorem.md",
+            "commit": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a",
+            "blob_sha": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+            "availability": "open_pull_request",
+            "pull_request": 7,
+            "kind": "proof_note",
+            "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md"
+          }
+        },
+        {
+          "reference": {
+            "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/final_criterion_review.md",
+            "sections": "",
+            "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+          },
+          "record": {
+            "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/final_criterion_review.md",
+            "path": "n1/research/stage45_curved_20261124/final_criterion_review.md",
+            "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+            "blob_sha": "7de54b05244fc0d29afcdb914ba7796c33d7ddea",
+            "availability": "open_pull_request",
+            "pull_request": 101,
+            "kind": "scope_review",
+            "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/final_criterion_review.md"
+          }
+        },
+        {
+          "reference": {
+            "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/mass/independent_review.md",
+            "sections": "",
+            "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+          },
+          "record": {
+            "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/mass/independent_review.md",
+            "path": "n1/research/stage45_curved_20261124/mass/independent_review.md",
+            "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+            "blob_sha": "3093a1842c80c8fad04d6a2d9fba79f0e6520bbf",
+            "availability": "open_pull_request",
+            "pull_request": 101,
+            "kind": "scope_review",
+            "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/mass/independent_review.md"
+          }
+        },
+        {
+          "reference": {
+            "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/mass/verify_ward_residual.py",
+            "sections": "",
+            "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+          },
+          "record": {
+            "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/mass/verify_ward_residual.py",
+            "path": "n1/research/stage45_curved_20261124/mass/verify_ward_residual.py",
+            "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+            "blob_sha": "70105aafdfabaf9f6fe94be7e5a5583ec9f054dd",
+            "availability": "open_pull_request",
+            "pull_request": 101,
+            "kind": "verification_script",
+            "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/mass/verify_ward_residual.py"
+          }
+        },
+        {
+          "reference": {
+            "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/mass/ward_residual_and_conditioning.md",
+            "sections": "",
+            "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+          },
+          "record": {
+            "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/mass/ward_residual_and_conditioning.md",
+            "path": "n1/research/stage45_curved_20261124/mass/ward_residual_and_conditioning.md",
+            "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+            "blob_sha": "8fe9fc004ccb3df0d2483dd6ba31a15496e06bea",
+            "availability": "open_pull_request",
+            "pull_request": 101,
+            "kind": "proof_note",
+            "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/mass/ward_residual_and_conditioning.md"
+          }
+        },
+        {
+          "reference": {
+            "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/mass/ward_residual_certificate.json",
+            "sections": "",
+            "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+          },
+          "record": {
+            "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/mass/ward_residual_certificate.json",
+            "path": "n1/research/stage45_curved_20261124/mass/ward_residual_certificate.json",
+            "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+            "blob_sha": "312d09a462b0fb1f69bb37a86d3abb252e8cb8da",
+            "availability": "open_pull_request",
+            "pull_request": 101,
+            "kind": "finite_certificate",
+            "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/mass/ward_residual_certificate.json"
+          }
+        },
+        {
+          "reference": {
+            "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+            "sections": "",
+            "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+          },
+          "record": {
+            "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+            "path": "n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+            "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+            "blob_sha": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+            "availability": "open_pull_request",
+            "pull_request": 101,
+            "kind": "proof_note",
+            "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md"
+          }
+        }
+      ]
+    },
+    {
+      "id": "B09",
+      "title": "A common admissible trajectory for chirality, positivity and source control",
+      "weight": 1,
+      "acceptance": [
+        "Prove the massless/coupling trajectory simultaneously satisfies the actual locality, source, positivity or asymptotic positivity, and quantum chiral-identity hypotheses used downstream.",
+        "Track the chosen finite-volume, infinite-volume, antiperiodic thermal and periodic parity-trace prescriptions explicitly. Establish the boundary/limit prescription actually used for the declared whole-space target; nonvanishing of a periodic supertrace is not required.",
+        "For a native positive comparison, show its error stays small after the physical source rescalings and mass endpoint needed by the target theory."
+      ],
+      "dependencies": [
+        {
+          "id": "B02",
+          "title": "Physical reflection-positivity estimate at the regulator interface",
+          "weight": 1,
+          "wilson_status": "complete"
+        },
+        {
+          "id": "B05",
+          "title": "Volume-independent local physical source bounds",
+          "weight": 1,
+          "wilson_status": "complete"
+        },
+        {
+          "id": "B08",
+          "title": "Nonperturbative zero soft-gluino-mass trajectory",
+          "weight": 1,
+          "wilson_status": "open"
+        },
+        {
+          "id": "C16",
+          "title": "Construct the ultraviolet running-parameter trajectory",
+          "weight": 2,
+          "wilson_status": "open"
+        }
+      ],
+      "wilson_route_record": {
+        "status": "open",
+        "closure_note": "No common physical critical family with this conjunction is established on any route.",
+        "closure_evidence": [],
+        "hypothesis_checks": [],
+        "excluded_claims": [],
+        "remaining_condition": "No common physical critical family with this conjunction is established on any route.",
+        "next_action": "Intersect the explicit parameter ranges and compare source norms after the actual physical rescaling; estimate any mismatch rather than assuming the intervals overlap."
+      },
+      "all_immediate_dependencies_complete": false,
+      "unclosed_distinction": "A common mass/coupling trajectory is not available. Exact finite thermal positivity and source identities do not establish its conjunction of critical locality, source, chiral and limiting hypotheses.",
+      "pinned_evidence": [
+        {
+          "reference": {
+            "source": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2:n1/gluino_source_mass_endpoint.md",
+            "sections": "",
+            "scope": ""
+          },
+          "record": {
+            "id": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2:n1/gluino_source_mass_endpoint.md",
+            "path": "n1/gluino_source_mass_endpoint.md",
+            "commit": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2",
+            "blob_sha": "8c1e72cfabf4e6bccfc523e05b679d7bb2705864",
+            "availability": "assessed_main",
+            "pull_request": null,
+            "kind": "proof_note",
+            "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/gluino_source_mass_endpoint.md"
+          }
+        },
+        {
+          "reference": {
+            "source": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2:n1/plaquette_rotations.md",
+            "sections": "2, 3",
+            "scope": ""
+          },
+          "record": {
+            "id": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2:n1/plaquette_rotations.md",
+            "path": "n1/plaquette_rotations.md",
+            "commit": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2",
+            "blob_sha": "8ac2b5168893015958e9bc5085cf5b22cc1bbe1d",
+            "availability": "assessed_main",
+            "pull_request": null,
+            "kind": "proof_note",
+            "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/plaquette_rotations.md"
+          }
+        },
+        {
+          "reference": {
+            "source": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a:n1/research/stage25_20261124/source_transfer_theorem.md",
+            "sections": "2, 3, 4, 5, 6, 7",
+            "scope": ""
+          },
+          "record": {
+            "id": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a:n1/research/stage25_20261124/source_transfer_theorem.md",
+            "path": "n1/research/stage25_20261124/source_transfer_theorem.md",
+            "commit": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a",
+            "blob_sha": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+            "availability": "open_pull_request",
+            "pull_request": 7,
+            "kind": "proof_note",
+            "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md"
+          }
+        }
+      ]
+    },
+    {
+      "id": "C18",
+      "title": "Control vacuum normalization and normalized source ratios along the induction",
+      "weight": 1,
+      "acceptance": [
+        "Extract the extensive vacuum contribution and bound the remaining normalization in the same scale induction.",
+        "Show that normalized retained source functionals inherit the stated uniform bounds after all gauge and fermion integrations.",
+        "Prevent an uncontrolled exponential-in-volume numerator/denominator loss from re-entering physical observables."
+      ],
+      "dependencies": [
+        {
+          "id": "C14",
+          "title": "Control the retained massless source sectors under the full gauge law",
+          "weight": 2,
+          "wilson_status": "partial"
+        },
+        {
+          "id": "C17",
+          "title": "Prove uniform analytic induction through arbitrarily many ultraviolet steps",
+          "weight": 2,
+          "wilson_status": "open"
+        }
+      ],
+      "wilson_route_record": {
+        "status": "open",
+        "closure_note": "Existing partition and local-sector estimates are valuable inputs but do not by themselves yield normalized continuum source control.",
+        "closure_evidence": [],
+        "hypothesis_checks": [],
+        "excluded_claims": [],
+        "remaining_condition": "Existing partition and local-sector estimates are valuable inputs but do not by themselves yield normalized continuum source control.",
+        "next_action": "Prove the numerator/partition cancellation or ratio estimates that preserve normalized physical source bounds along the full scale induction."
+      },
+      "all_immediate_dependencies_complete": false,
+      "unclosed_distinction": "The complete normalized retained-source bounds and vacuum cancellation are required along the same actual scale induction. The new original Wilson normalization and integrated source bounds do not supply C17 or the full conditional/composite source norm.",
+      "pinned_evidence": [
+        {
+          "reference": {
+            "source": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2:n1/sector_normalization.md",
+            "sections": "",
+            "scope": ""
+          },
+          "record": {
+            "id": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2:n1/sector_normalization.md",
+            "path": "n1/sector_normalization.md",
+            "commit": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2",
+            "blob_sha": "8941e6d1c25d2d2c75560ffb9d08ad0f051cfbb0",
+            "availability": "assessed_main",
+            "pull_request": null,
+            "kind": "proof_note",
+            "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/sector_normalization.md"
+          }
+        },
+        {
+          "reference": {
+            "source": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2:n1/local_sector_comparison.md",
+            "sections": "",
+            "scope": ""
+          },
+          "record": {
+            "id": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2:n1/local_sector_comparison.md",
+            "path": "n1/local_sector_comparison.md",
+            "commit": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2",
+            "blob_sha": "49246a1d8da3931f0e2a8a9f4743b43bd7cc6627",
+            "availability": "assessed_main",
+            "pull_request": null,
+            "kind": "proof_note",
+            "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/local_sector_comparison.md"
+          }
+        },
+        {
+          "reference": {
+            "source": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2:n1/gluino_source_mass_endpoint.md",
+            "sections": "",
+            "scope": ""
+          },
+          "record": {
+            "id": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2:n1/gluino_source_mass_endpoint.md",
+            "path": "n1/gluino_source_mass_endpoint.md",
+            "commit": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2",
+            "blob_sha": "8c1e72cfabf4e6bccfc523e05b679d7bb2705864",
+            "availability": "assessed_main",
+            "pull_request": null,
+            "kind": "proof_note",
+            "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/gluino_source_mass_endpoint.md"
+          }
+        },
+        {
+          "reference": {
+            "source": "a0807675f124c27be485c4fbb7f84976ba4956c5:n1/weak_coupling_measure.md",
+            "sections": "1–4",
+            "scope": "Original native measure, fixed lattice size: exact small-coupling partition asymptotics and cancellation of the leading signed Ward term. No uniform physical-spacing limit is established."
+          },
+          "record": {
+            "id": "a0807675f124c27be485c4fbb7f84976ba4956c5:n1/weak_coupling_measure.md",
+            "path": "n1/weak_coupling_measure.md",
+            "commit": "a0807675f124c27be485c4fbb7f84976ba4956c5",
+            "blob_sha": "e8cad80c9063503c3b8e531c43d4edc611559bfd",
+            "availability": "assessed_main",
+            "pull_request": null,
+            "kind": "proof_note",
+            "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a0807675f124c27be485c4fbb7f84976ba4956c5/n1/weak_coupling_measure.md"
+          }
+        }
+      ]
+    },
+    {
+      "id": "D04",
+      "title": "One common continuum hierarchy with consistent source identities",
+      "weight": 1,
+      "acceptance": [
+        "Choose a single regulator sequence/subsequence on which every coefficient in a countable dense test family and every fixed source degree converges.",
+        "Extend by the D03 bounds and prove normalization, multilinearity, graded permutation relations, adjoints, and compatibility of overlapping source lists.",
+        "If only subsequential existence is proved, say so explicitly; uniqueness of every possible regulator sequence is not silently assumed."
+      ],
+      "dependencies": [
+        {
+          "id": "D01",
+          "title": "Physical two-point convergence after the actual gauge integral",
+          "weight": 2,
+          "wilson_status": "partial"
+        },
+        {
+          "id": "D02",
+          "title": "Higher joint source coefficients at physical resolution",
+          "weight": 2,
+          "wilson_status": "partial"
+        },
+        {
+          "id": "D03",
+          "title": "Distributional regularity and coincident extension of the generating hierarchy",
+          "weight": 2,
+          "wilson_status": "open"
+        }
+      ],
+      "wilson_route_record": {
+        "status": "open",
+        "closure_note": "No common physical-spacing continuum hierarchy has been established.",
+        "closure_evidence": [],
+        "hypothesis_checks": [],
+        "excluded_claims": [],
+        "remaining_condition": "No common physical-spacing continuum hierarchy has been established.",
+        "next_action": "Build the countable hierarchy and demonstrate that all algebraic source identities pass to the same limiting sequence."
+      },
+      "all_immediate_dependencies_complete": false,
+      "unclosed_distinction": "The complete physical continuum hierarchy, its test-space bounds and one common coincident extension are missing. Fixed-positive-spacing compactness and the new integrated gluino-row bounds do not supply all physical gauge/composite source coefficients.",
+      "pinned_evidence": []
+    },
+    {
+      "id": "D06",
+      "title": "Full Euclidean covariance of the continuum source hierarchy",
+      "weight": 1,
+      "acceptance": [
+        "On the full Euclidean four-space hierarchy obtained in D10, prove continuous translations and Spin(4) covariance with the correct gluino spinor law in the limiting source distributions. A fixed finite torus does not have full Euclidean rotation symmetry.",
+        "For native_original eliminate the symmetry-breaking channels allowed by its actual permutation subgroup; for native_corners do not confuse a finite proper-hypercubic group with full continuous rotations.",
+        "Track any anisotropy counterterms and source mixing in the actual normalized measure."
+      ],
+      "dependencies": [
+        {
+          "id": "D04",
+          "title": "One common continuum hierarchy with consistent source identities",
+          "weight": 1,
+          "wilson_status": "open"
+        },
+        {
+          "id": "D10",
+          "title": "Full Euclidean four-space hierarchy from controlled physical-volume limits",
+          "weight": 2,
+          "wilson_status": "partial"
+        },
+        {
+          "id": "C13",
+          "title": "Extract and control all relevant, marginal, and higher fermion terms",
+          "weight": 2,
+          "wilson_status": "complete"
+        },
+        {
+          "id": "E01",
+          "title": "Classify the complete current-breaking operator basis for the actual regulator symmetry",
+          "weight": 1,
+          "wilson_status": "complete"
+        }
+      ],
+      "wilson_route_record": {
+        "status": "partial",
+        "closure_note": "Lattice covariance and smooth-background errors do not establish rotational covariance of the fluctuating continuum hierarchy.",
+        "closure_evidence": [],
+        "hypothesis_checks": [],
+        "excluded_claims": [],
+        "remaining_condition": "Lattice covariance and smooth-background errors do not establish rotational covariance of the fluctuating continuum hierarchy.",
+        "next_action": "Bound the difference of the renormalized source functional and its rotated copy under arbitrary fixed physical rotations."
+      },
+      "all_immediate_dependencies_complete": false,
+      "unclosed_distinction": "Finite lattice rotations and formal channel classification do not prove continuous Spin(4) covariance of a whole-space continuum hierarchy.",
+      "pinned_evidence": [
+        {
+          "reference": {
+            "source": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2:n1/plaquette_rotations.md",
+            "sections": "2, 3",
+            "scope": ""
+          },
+          "record": {
+            "id": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2:n1/plaquette_rotations.md",
+            "path": "n1/plaquette_rotations.md",
+            "commit": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2",
+            "blob_sha": "8ac2b5168893015958e9bc5085cf5b22cc1bbe1d",
+            "availability": "assessed_main",
+            "pull_request": null,
+            "kind": "proof_note",
+            "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/plaquette_rotations.md"
+          }
+        },
+        {
+          "reference": {
+            "source": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2:n1/supercurrent_channels.md",
+            "sections": "",
+            "scope": ""
+          },
+          "record": {
+            "id": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2:n1/supercurrent_channels.md",
+            "path": "n1/supercurrent_channels.md",
+            "commit": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2",
+            "blob_sha": "794a34674a8dba779f9f45be1216c1909e85b6a4",
+            "availability": "assessed_main",
+            "pull_request": null,
+            "kind": "proof_note",
+            "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_channels.md"
+          }
+        },
+        {
+          "reference": {
+            "source": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a:n1/research/stage25_20261124/source_transfer_theorem.md",
+            "sections": "2, 3, 4, 5, 6, 7",
+            "scope": ""
+          },
+          "record": {
+            "id": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a:n1/research/stage25_20261124/source_transfer_theorem.md",
+            "path": "n1/research/stage25_20261124/source_transfer_theorem.md",
+            "commit": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a",
+            "blob_sha": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+            "availability": "open_pull_request",
+            "pull_request": 7,
+            "kind": "proof_note",
+            "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md"
+          }
+        }
+      ]
+    },
+    {
+      "id": "D07",
+      "title": "Reflection positivity of the complete continuum hierarchy",
+      "weight": 1,
+      "acceptance": [
+        "On the full Euclidean four-space hierarchy obtained in D10, pass the proved exact or asymptotic reflection-positivity estimate through the declared cutoff/mass/physical-volume limits for every finite linear combination of positive-time physical source words. Use one common limiting hierarchy throughout.",
+        "Retain odd-spinor reflection signs, contacts, and zero-mode-saturated coefficients; positivity of a scalar gauge density is insufficient."
+      ],
+      "dependencies": [
+        {
+          "id": "B02",
+          "title": "Physical reflection-positivity estimate at the regulator interface",
+          "weight": 1,
+          "wilson_status": "complete"
+        },
+        {
+          "id": "D03",
+          "title": "Distributional regularity and coincident extension of the generating hierarchy",
+          "weight": 2,
+          "wilson_status": "open"
+        },
+        {
+          "id": "D04",
+          "title": "One common continuum hierarchy with consistent source identities",
+          "weight": 1,
+          "wilson_status": "open"
+        },
+        {
+          "id": "D10",
+          "title": "Full Euclidean four-space hierarchy from controlled physical-volume limits",
+          "weight": 2,
+          "wilson_status": "partial"
+        }
+      ],
+      "wilson_route_record": {
+        "status": "partial",
+        "closure_note": "Wilson supplies a finite-spacing input, but no continuum hierarchy is yet available; neither native measure has the needed positivity input.",
+        "closure_evidence": [],
+        "hypothesis_checks": [],
+        "excluded_claims": [],
+        "remaining_condition": "Wilson supplies a finite-spacing input, but no continuum hierarchy is yet available; neither native measure has the needed positivity input.",
+        "next_action": "Prove convergence of each reflected quadratic form and uniform control of any error before taking the limit."
+      },
+      "all_immediate_dependencies_complete": false,
+      "unclosed_distinction": "The exact Wilson positivity input exists, but its passage through the cutoff, mass and physical-volume limits requires one actual complete limiting hierarchy that has not been constructed.",
+      "pinned_evidence": [
+        {
+          "reference": {
+            "source": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a:n1/research/stage25_20261124/source_transfer_theorem.md",
+            "sections": "2, 3, 4, 5, 6, 7",
+            "scope": ""
+          },
+          "record": {
+            "id": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a:n1/research/stage25_20261124/source_transfer_theorem.md",
+            "path": "n1/research/stage25_20261124/source_transfer_theorem.md",
+            "commit": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a",
+            "blob_sha": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+            "availability": "open_pull_request",
+            "pull_request": 7,
+            "kind": "proof_note",
+            "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md"
+          }
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "title": "A specified extremal vacuum sector for the charge problem",
+      "weight": 1,
+      "acceptance": [
+        "Select a positive-energy physical vacuum representation and establish the chosen cluster/extremality axiom for its local algebra, allowing several inequivalent vacua.",
+        "Give the infrared and boundary conditions in which spatial charges will be defined; distinguish finite-energy vacuum states from domain-wall or string sectors.",
+        "This does not require a mass gap, confinement, a unique vacuum, or an exact condensate value."
+      ],
+      "dependencies": [
+        {
+          "id": "D08",
+          "title": "Positive continuum Hilbert-space and spacetime reconstruction",
+          "weight": 2,
+          "wilson_status": "open"
+        },
+        {
+          "id": "D11",
+          "title": "Preservation of target-theory data through the chosen limits",
+          "weight": 2,
+          "wilson_status": "open"
+        }
+      ],
+      "wilson_route_record": {
+        "status": "open",
+        "closure_note": "The required physical continuum vacuum representation has not been constructed.",
+        "closure_evidence": [],
+        "hypothesis_checks": [],
+        "excluded_claims": [],
+        "remaining_condition": "The required physical continuum vacuum representation has not been constructed.",
+        "next_action": "Specify the vacuum-sector selection and prove the infrared condition actually needed for the charge-limit estimates."
+      },
+      "all_immediate_dependencies_complete": false,
+      "unclosed_distinction": "No physical continuum vacuum representation has been reconstructed in which the required extremality and infrared charge-sector conditions can be verified.",
+      "pinned_evidence": []
+    },
+    {
+      "id": "E09",
+      "title": "Construct and normalize the renormalized supercurrent distribution",
+      "weight": 1,
+      "acceptance": [
+        "Specify a common mixing/normalization prescription for the current and prove convergence of all its smeared correlations with the declared physical observable algebra.",
+        "Fix its overall normalization by a physical transformation identity, including allowed improvement terms, rather than a vacuum energy subtraction.",
+        "Prove that the local prescription is independent of which spectator was used to determine its coefficients."
+      ],
+      "dependencies": [
+        {
+          "id": "E05",
+          "title": "Construct a local high-energy subtraction for the actual current pairing",
+          "weight": 1,
+          "wilson_status": "complete"
+        },
+        {
+          "id": "E08",
+          "title": "Establish local nonperturbative renormalizability of the full supersymmetry-breaking insertion",
+          "weight": 2,
+          "wilson_status": "open"
+        },
+        {
+          "id": "D04",
+          "title": "One common continuum hierarchy with consistent source identities",
+          "weight": 1,
+          "wilson_status": "open"
+        }
+      ],
+      "wilson_route_record": {
+        "status": "open",
+        "closure_note": "A finite-spacing bounded source operator is not a physically rescaled continuum current.",
+        "closure_evidence": [],
+        "hypothesis_checks": [],
+        "excluded_claims": [],
+        "remaining_condition": "A finite-spacing bounded source operator is not a physically rescaled continuum current.",
+        "next_action": "Match the existing local pairing counterterms to a spectator-independent current mixing prescription and prove low-energy convergence under that same prescription."
+      },
+      "all_immediate_dependencies_complete": false,
+      "unclosed_distinction": "Selected bare pairings and local subtractions do not construct a common spectator-independent, normalized continuum supercurrent distribution.",
+      "pinned_evidence": [
+        {
+          "reference": {
+            "source": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2:n1/supercurrent_contact_subtraction.md",
+            "sections": "4-6",
+            "scope": "Local subtractions for a specified bare pairing do not yet give the full renormalized current distribution."
+          },
+          "record": {
+            "id": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2:n1/supercurrent_contact_subtraction.md",
+            "path": "n1/supercurrent_contact_subtraction.md",
+            "commit": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2",
+            "blob_sha": "c6db9e797ce9f6e7ae43fbd5364da3d980aef021",
+            "availability": "assessed_main",
+            "pull_request": null,
+            "kind": "proof_note",
+            "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_contact_subtraction.md"
+          }
+        },
+        {
+          "reference": {
+            "source": "a3eea9cfaed4185718b40d410fa59f5ce72e2090:n1/time_slab_propagator.md",
+            "sections": "",
+            "scope": "New original-native evidence at the fixed main pin; no automatic Wilson transfer or closure of a continuum/current gate."
+          },
+          "record": {
+            "id": "a3eea9cfaed4185718b40d410fa59f5ce72e2090:n1/time_slab_propagator.md",
+            "path": "n1/time_slab_propagator.md",
+            "commit": "a3eea9cfaed4185718b40d410fa59f5ce72e2090",
+            "blob_sha": "4b198d7c99c4032d768357566634d0232d03b7a8",
+            "availability": "assessed_main",
+            "pull_request": null,
+            "kind": "proof_note",
+            "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a3eea9cfaed4185718b40d410fa59f5ce72e2090/n1/time_slab_propagator.md"
+          }
+        },
+        {
+          "reference": {
+            "source": "a3eea9cfaed4185718b40d410fa59f5ce72e2090:n1/flat_supercurrent_measure.md",
+            "sections": "",
+            "scope": "New original-native evidence at the fixed main pin; no automatic Wilson transfer or closure of a continuum/current gate."
+          },
+          "record": {
+            "id": "a3eea9cfaed4185718b40d410fa59f5ce72e2090:n1/flat_supercurrent_measure.md",
+            "path": "n1/flat_supercurrent_measure.md",
+            "commit": "a3eea9cfaed4185718b40d410fa59f5ce72e2090",
+            "blob_sha": "5dffd292aea719dd84dcb7d2e11892596131785c",
+            "availability": "assessed_main",
+            "pull_request": null,
+            "kind": "proof_note",
+            "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a3eea9cfaed4185718b40d410fa59f5ce72e2090/n1/flat_supercurrent_measure.md"
+          }
+        },
+        {
+          "reference": {
+            "source": "a3eea9cfaed4185718b40d410fa59f5ce72e2090:n1/supercurrent_local_spectrum.md",
+            "sections": "",
+            "scope": "New original-native evidence at the fixed main pin; no automatic Wilson transfer or closure of a continuum/current gate."
+          },
+          "record": {
+            "id": "a3eea9cfaed4185718b40d410fa59f5ce72e2090:n1/supercurrent_local_spectrum.md",
+            "path": "n1/supercurrent_local_spectrum.md",
+            "commit": "a3eea9cfaed4185718b40d410fa59f5ce72e2090",
+            "blob_sha": "cc62350fdb14cd2b761b9c346f07bc48c83cdf95",
+            "availability": "assessed_main",
+            "pull_request": null,
+            "kind": "proof_note",
+            "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a3eea9cfaed4185718b40d410fa59f5ce72e2090/n1/supercurrent_local_spectrum.md"
+          }
+        },
+        {
+          "reference": {
+            "source": "a3eea9cfaed4185718b40d410fa59f5ce72e2090:n1/joint_one_loop.md",
+            "sections": "",
+            "scope": "New original-native evidence at the fixed main pin; no automatic Wilson transfer or closure of a continuum/current gate."
+          },
+          "record": {
+            "id": "a3eea9cfaed4185718b40d410fa59f5ce72e2090:n1/joint_one_loop.md",
+            "path": "n1/joint_one_loop.md",
+            "commit": "a3eea9cfaed4185718b40d410fa59f5ce72e2090",
+            "blob_sha": "76caa4168c231c2e5cb621ed4755a1bce1f64db3",
+            "availability": "assessed_main",
+            "pull_request": null,
+            "kind": "proof_note",
+            "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a3eea9cfaed4185718b40d410fa59f5ce72e2090/n1/joint_one_loop.md"
+          }
+        },
+        {
+          "reference": {
+            "source": "724a2c5c7779f23ca1ae4438220ff155008e53eb:n1/research/stage35_followup_20261124/upstream_scope.md",
+            "sections": "",
+            "scope": "Separate assessment of the incorporated native files; native scores unchanged."
+          },
+          "record": {
+            "id": "724a2c5c7779f23ca1ae4438220ff155008e53eb:n1/research/stage35_followup_20261124/upstream_scope.md",
+            "path": "n1/research/stage35_followup_20261124/upstream_scope.md",
+            "commit": "724a2c5c7779f23ca1ae4438220ff155008e53eb",
+            "blob_sha": "fb3e15c0dc1a98ed268b7014ab97d00e39c91531",
+            "availability": "open_pull_request",
+            "pull_request": 8,
+            "kind": "scope_review",
+            "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/upstream_scope.md"
+          }
+        }
+      ]
+    },
+    {
+      "id": "E10",
+      "title": "Prove renormalized gauge and gluino equations of motion with their source contacts",
+      "weight": 1,
+      "acceptance": [
+        "Prove the renormalized Schwinger-Dyson identities for the gauge and Majorana fields in the same continuum source functional.",
+        "Identify every contact term when these equations are inserted beside an arbitrary physical composite observable.",
+        "Show that replacing an equation-of-motion term in the current-channel classification produces only those prescribed contacts."
+      ],
+      "dependencies": [
+        {
+          "id": "E06",
+          "title": "Write the full regulated supersymmetry Ward functional for arbitrary physical sources",
+          "weight": 1,
+          "wilson_status": "complete"
+        },
+        {
+          "id": "E08",
+          "title": "Establish local nonperturbative renormalizability of the full supersymmetry-breaking insertion",
+          "weight": 2,
+          "wilson_status": "open"
+        },
+        {
+          "id": "D04",
+          "title": "One common continuum hierarchy with consistent source identities",
+          "weight": 1,
+          "wilson_status": "open"
+        }
+      ],
+      "wilson_route_record": {
+        "status": "partial",
+        "closure_note": "Classical equations of motion cannot be substituted inside a renormalized quantum product without this contact theorem.",
+        "closure_evidence": [],
+        "hypothesis_checks": [],
+        "excluded_claims": [],
+        "remaining_condition": "Classical equations of motion cannot be substituted inside a renormalized quantum product without this contact theorem.",
+        "next_action": "Carry the exact source derivative identities through one common renormalization scheme and bound the contact remainders on arbitrary additional insertions."
+      },
+      "all_immediate_dependencies_complete": false,
+      "unclosed_distinction": "Exact finite-cutoff source differentiation does not prove the renormalized Schwinger-Dyson identities and every composite contact in one continuum functional.",
+      "pinned_evidence": [
+        {
+          "reference": {
+            "source": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2:n1/supercurrent_channels.md",
+            "sections": "3-5,8",
+            "scope": "Selected bare equations and contacts are established; the renormalized arbitrary-insertion assertion remains open."
+          },
+          "record": {
+            "id": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2:n1/supercurrent_channels.md",
+            "path": "n1/supercurrent_channels.md",
+            "commit": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2",
+            "blob_sha": "794a34674a8dba779f9f45be1216c1909e85b6a4",
+            "availability": "assessed_main",
+            "pull_request": null,
+            "kind": "proof_note",
+            "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_channels.md"
+          }
+        },
+        {
+          "reference": {
+            "source": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a:n1/research/stage25_20261124/source_transfer_theorem.md",
+            "sections": "",
+            "scope": "Wilson coherent-source contact map is finite-cutoff evidence only."
+          },
+          "record": {
+            "id": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a:n1/research/stage25_20261124/source_transfer_theorem.md",
+            "path": "n1/research/stage25_20261124/source_transfer_theorem.md",
+            "commit": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a",
+            "blob_sha": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+            "availability": "open_pull_request",
+            "pull_request": 7,
+            "kind": "proof_note",
+            "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md"
+          }
+        }
+      ]
+    },
+    {
+      "id": "E11",
+      "title": "Prove separated supersymmetry Ward identities for every physical insertion",
+      "weight": 1,
+      "acceptance": [
+        "Show that the divergence of the renormalized current vanishes against every finite collection of physically separated gauge-invariant observables in the common continuum theory.",
+        "Retain both chiralities of the full supersymmetry parameter and all source-saturated topological sectors.",
+        "Prove the required limit exchanges and distributional continuity; a single zero-momentum or two-source test is insufficient."
+      ],
+      "dependencies": [
+        {
+          "id": "E07",
+          "title": "Control every source-weighted regulator defect in the physical current limit",
+          "weight": 2,
+          "wilson_status": "open"
+        },
+        {
+          "id": "E09",
+          "title": "Construct and normalize the renormalized supercurrent distribution",
+          "weight": 1,
+          "wilson_status": "open"
+        },
+        {
+          "id": "E10",
+          "title": "Prove renormalized gauge and gluino equations of motion with their source contacts",
+          "weight": 1,
+          "wilson_status": "partial"
+        },
+        {
+          "id": "E15",
+          "title": "Resolve supersymmetry consistency and possible quantum anomalies on the physical measure",
+          "weight": 1,
+          "wilson_status": "open"
+        }
+      ],
+      "wilson_route_record": {
+        "status": "open",
+        "closure_note": "The algebraic square on bosonic Fourier probes does not imply the single-variation identity on fermionic observables.",
+        "closure_evidence": [],
+        "hypothesis_checks": [],
+        "excluded_claims": [],
+        "remaining_condition": "The algebraic square on bosonic Fourier probes does not imply the single-variation identity on fermionic observables.",
+        "next_action": "Prove the current defect tends to zero for a dense physical insertion algebra with a norm bound extending the result to its declared completion."
+      },
+      "all_immediate_dependencies_complete": false,
+      "unclosed_distinction": "Selected finite-cutoff Ward identities and fixed-volume cancellations do not prove vanishing current divergence for all separated physical insertions in the common continuum theory.",
+      "pinned_evidence": [
+        {
+          "reference": {
+            "source": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2:n1/supercurrent_channels.md",
+            "sections": "4,7",
+            "scope": "Selected finite-cutoff identities reduce the problem to dynamical source integrals but do not prove conservation."
+          },
+          "record": {
+            "id": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2:n1/supercurrent_channels.md",
+            "path": "n1/supercurrent_channels.md",
+            "commit": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2",
+            "blob_sha": "794a34674a8dba779f9f45be1216c1909e85b6a4",
+            "availability": "assessed_main",
+            "pull_request": null,
+            "kind": "proof_note",
+            "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_channels.md"
+          }
+        },
+        {
+          "reference": {
+            "source": "a0807675f124c27be485c4fbb7f84976ba4956c5:n1/weak_coupling_measure.md",
+            "sections": "1–4",
+            "scope": "Original native measure, fixed lattice size: exact small-coupling partition asymptotics and cancellation of the leading signed Ward term. No uniform physical-spacing limit is established."
+          },
+          "record": {
+            "id": "a0807675f124c27be485c4fbb7f84976ba4956c5:n1/weak_coupling_measure.md",
+            "path": "n1/weak_coupling_measure.md",
+            "commit": "a0807675f124c27be485c4fbb7f84976ba4956c5",
+            "blob_sha": "e8cad80c9063503c3b8e531c43d4edc611559bfd",
+            "availability": "assessed_main",
+            "pull_request": null,
+            "kind": "proof_note",
+            "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a0807675f124c27be485c4fbb7f84976ba4956c5/n1/weak_coupling_measure.md"
+          }
+        }
+      ]
+    },
+    {
+      "id": "E14",
+      "title": "Identify the renormalized stress tensor and its translation Ward identities",
+      "weight": 1,
+      "acceptance": [
+        "Construct the local renormalized stress tensor with a fixed normalization in the same continuum theory.",
+        "Prove its insertion translation Ward identities, including contacts and allowed improvement terms, and identify its integrated action with the translation generators reconstructed in gate D.",
+        "Specify the physical vacuum-energy normalization needed by the supersymmetry algebra. A finite-volume Hamiltonian shifted to have zero ground energy does not establish this identification."
+      ],
+      "dependencies": [
+        {
+          "id": "D08",
+          "title": "Positive continuum Hilbert-space and spacetime reconstruction",
+          "weight": 2,
+          "wilson_status": "open"
+        },
+        {
+          "id": "E08",
+          "title": "Establish local nonperturbative renormalizability of the full supersymmetry-breaking insertion",
+          "weight": 2,
+          "wilson_status": "open"
+        },
+        {
+          "id": "E10",
+          "title": "Prove renormalized gauge and gluino equations of motion with their source contacts",
+          "weight": 1,
+          "wilson_status": "partial"
+        }
+      ],
+      "wilson_route_record": {
+        "status": "open",
+        "closure_note": "Kinematic translation generators and their local stress-tensor identification are distinct theorems.",
+        "closure_evidence": [],
+        "hypothesis_checks": [],
+        "excluded_claims": [],
+        "remaining_condition": "Kinematic translation generators and their local stress-tensor identification are distinct theorems.",
+        "next_action": "Define a local stress-tensor insertion through a controlled deformation or translation identity and match its continuum normalization to the physical generators."
+      },
+      "all_immediate_dependencies_complete": false,
+      "unclosed_distinction": "An existing finite-volume Hamiltonian does not identify a renormalized local stress tensor, its complete translation contacts and its physical vacuum-energy normalization.",
+      "pinned_evidence": [
+        {
+          "reference": {
+            "source": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a:n1/research/stage25_20261124/source_transfer_theorem.md",
+            "sections": "6-7",
+            "scope": "A Wilson finite-volume Hamiltonian exists, but a renormalized local stress tensor is not constructed."
+          },
+          "record": {
+            "id": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a:n1/research/stage25_20261124/source_transfer_theorem.md",
+            "path": "n1/research/stage25_20261124/source_transfer_theorem.md",
+            "commit": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a",
+            "blob_sha": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+            "availability": "open_pull_request",
+            "pull_request": 7,
+            "kind": "proof_note",
+            "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md"
+          }
+        }
+      ]
+    },
+    {
+      "id": "E15",
+      "title": "Resolve supersymmetry consistency and possible quantum anomalies on the physical measure",
+      "weight": 1,
+      "acceptance": [
+        "Establish the quantum consistency identities among the full supersymmetry, gauge, and translation variations for the physical renormalized source functional.",
+        "Prove that any allowed residual supersymmetry breaking is removable by the permitted local counterterms, or show it vanishes directly, while preserving physical gauge invariance and the established global anomaly data.",
+        "Apply the argument on fluctuating configurations and source sectors, including strata where the vacuum density vanishes; a formal local-functional assumption cannot stand in for that step."
+      ],
+      "dependencies": [
+        {
+          "id": "E06",
+          "title": "Write the full regulated supersymmetry Ward functional for arbitrary physical sources",
+          "weight": 1,
+          "wilson_status": "complete"
+        },
+        {
+          "id": "E08",
+          "title": "Establish local nonperturbative renormalizability of the full supersymmetry-breaking insertion",
+          "weight": 2,
+          "wilson_status": "open"
+        },
+        {
+          "id": "E10",
+          "title": "Prove renormalized gauge and gluino equations of motion with their source contacts",
+          "weight": 1,
+          "wilson_status": "partial"
+        },
+        {
+          "id": "E14",
+          "title": "Identify the renormalized stress tensor and its translation Ward identities",
+          "weight": 1,
+          "wilson_status": "open"
+        },
+        {
+          "id": "A09",
+          "title": "Record the exact regulator axial and center-background laws",
+          "weight": 1,
+          "wilson_status": "complete"
+        }
+      ],
+      "wilson_route_record": {
+        "status": "open",
+        "closure_note": "Do not demand an exact beta function in a particular scheme here, and do not award the already counted mixed chiral-center anomaly a second point.",
+        "closure_evidence": [],
+        "hypothesis_checks": [],
+        "excluded_claims": [],
+        "remaining_condition": "Do not demand an exact beta function in a particular scheme here, and do not award the already counted mixed chiral-center anomaly a second point.",
+        "next_action": "Prove the consistency identity for the actual renormalized defect, then test every allowed channel from E01 instead of assuming the hypotheses of its conditional exclusion argument."
+      },
+      "all_immediate_dependencies_complete": false,
+      "unclosed_distinction": "The local quantum-BV solution chooses a residual quantum density and is not matched to the actual compact physical measure. The local-functional consistency test assumes the missing renormalized expansion and consistency law.",
+      "pinned_evidence": [
+        {
+          "reference": {
+            "source": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2:n1/supercurrent_channels.md",
+            "sections": "6",
+            "scope": "Two relevant original-action coefficients vanish only under explicit unproved local-expansion and consistency hypotheses."
+          },
+          "record": {
+            "id": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2:n1/supercurrent_channels.md",
+            "path": "n1/supercurrent_channels.md",
+            "commit": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2",
+            "blob_sha": "794a34674a8dba779f9f45be1216c1909e85b6a4",
+            "availability": "assessed_main",
+            "pull_request": null,
+            "kind": "proof_note",
+            "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_channels.md"
+          }
+        },
+        {
+          "reference": {
+            "source": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2:n1/finite_volume_quantum_bv.md",
+            "sections": "full note",
+            "scope": "The local chosen-density quantum master solution is not matched to the global physical compact measure."
+          },
+          "record": {
+            "id": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2:n1/finite_volume_quantum_bv.md",
+            "path": "n1/finite_volume_quantum_bv.md",
+            "commit": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2",
+            "blob_sha": "acab60ad474ea3705e1be3e651ffa492fde6d361",
+            "availability": "assessed_main",
+            "pull_request": null,
+            "kind": "proof_note",
+            "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/finite_volume_quantum_bv.md"
+          }
+        }
+      ]
+    },
+    {
+      "id": "E16",
+      "title": "Close one compatible renormalized supersymmetry source functional",
+      "weight": 1,
+      "acceptance": [
+        "Assemble the current, stress tensor, single-insertion and multi-current contacts into one local renormalized generating functional or equivalent complete compatible hierarchy.",
+        "Prove compatibility with restriction to fewer sources, conjugation, fermionic permutation signs, and all already fixed physical normalization conditions.",
+        "Show that all four real supersymmetries act in this same functional, with no spectator-dependent subtraction, change of regulator, discarded sector, or reliance on a twisted subsector."
+      ],
+      "dependencies": [
+        {
+          "id": "E11",
+          "title": "Prove separated supersymmetry Ward identities for every physical insertion",
+          "weight": 1,
+          "wilson_status": "open"
+        },
+        {
+          "id": "E12",
+          "title": "Fix all single-supercurrent transformation contacts",
+          "weight": 2,
+          "wilson_status": "partial"
+        },
+        {
+          "id": "E13",
+          "title": "Construct overlapping multi-current products and their local algebra contacts",
+          "weight": 2,
+          "wilson_status": "open"
+        },
+        {
+          "id": "E14",
+          "title": "Identify the renormalized stress tensor and its translation Ward identities",
+          "weight": 1,
+          "wilson_status": "open"
+        },
+        {
+          "id": "E15",
+          "title": "Resolve supersymmetry consistency and possible quantum anomalies on the physical measure",
+          "weight": 1,
+          "wilson_status": "open"
+        }
+      ],
+      "wilson_route_record": {
+        "status": "open",
+        "closure_note": "Several separately normalized selected correlators do not constitute the complete quantum symmetry structure.",
+        "closure_evidence": [],
+        "hypothesis_checks": [],
+        "excluded_claims": [],
+        "remaining_condition": "Several separately normalized selected correlators do not constitute the complete quantum symmetry structure.",
+        "next_action": "Check the full family of Ward identities and their consistency on a generating physical observable algebra, producing the exact local input needed for the charge/domain construction in gate F."
+      },
+      "all_immediate_dependencies_complete": false,
+      "unclosed_distinction": "The current, stress tensor, all contacts and all four supersymmetries have not been assembled into one compatible renormalized source hierarchy.",
+      "pinned_evidence": []
+    },
+    {
+      "id": "F01",
+      "title": "Well-defined localized supercharge approximants",
+      "weight": 1,
+      "acceptance": [
+        "Starting from the renormalized physical supercurrent supplied by E, define its time-smeared spatial integrals with explicit smooth cutoff functions and full spinor indices.",
+        "Prove these operators act on a specified dense physical domain with quantitative energy/domain estimates; do not introduce a truncated state space."
+      ],
+      "dependencies": [
+        {
+          "id": "D09",
+          "title": "Physical local operators, locality and energy-controlled domains",
+          "weight": 2,
+          "wilson_status": "open"
+        },
+        {
+          "id": "D12",
+          "title": "A specified extremal vacuum sector for the charge problem",
+          "weight": 1,
+          "wilson_status": "open"
+        },
+        {
+          "id": "E09",
+          "title": "Construct and normalize the renormalized supercurrent distribution",
+          "weight": 1,
+          "wilson_status": "open"
+        }
+      ],
+      "wilson_route_record": {
+        "status": "open",
+        "closure_note": "A local current Ward identity does not by itself define an unbounded spatial charge.",
+        "closure_evidence": [],
+        "hypothesis_checks": [],
+        "excluded_claims": [],
+        "remaining_condition": "A local current Ward identity does not by itself define an unbounded spatial charge.",
+        "next_action": "Prove one energy-bound estimate for a spatially localized supercurrent integral on the physical domain."
+      },
+      "all_immediate_dependencies_complete": false,
+      "unclosed_distinction": "The renormalized physical current, reconstructed vacuum/domain and quantitative operator energy bounds are not available for the required localized supercharge integrals.",
+      "pinned_evidence": []
+    },
+    {
+      "id": "F03",
+      "title": "Time independence and absence of charge leakage",
+      "weight": 1,
+      "acceptance": [
+        "Prove the limiting charges are independent of time and commute with physical time translations, or their Hamiltonian generator, on the stated domain in the required sense.",
+        "Pass the local current conservation equation to the global charge only after estimating the spatial boundary flux."
+      ],
+      "dependencies": [
+        {
+          "id": "F02",
+          "title": "Infrared limit of the supercharge operators",
+          "weight": 2,
+          "wilson_status": "open"
+        },
+        {
+          "id": "E11",
+          "title": "Prove separated supersymmetry Ward identities for every physical insertion",
+          "weight": 1,
+          "wilson_status": "open"
+        },
+        {
+          "id": "D08",
+          "title": "Positive continuum Hilbert-space and spacetime reconstruction",
+          "weight": 2,
+          "wilson_status": "open"
+        }
+      ],
+      "wilson_route_record": {
+        "status": "open",
+        "closure_note": "Local divergence identities leave possible surface contributions and domain-limit exchanges.",
+        "closure_evidence": [],
+        "hypothesis_checks": [],
+        "excluded_claims": [],
+        "remaining_condition": "Local divergence identities leave possible surface contributions and domain-limit exchanges.",
+        "next_action": "Bound the large-radius integrated flux between two time slices and pass the charge cutoff limit."
+      },
+      "all_immediate_dependencies_complete": false,
+      "unclosed_distinction": "No physical limiting charge and spatial-flux bound are available; formal local conservation does not establish the global charge-domain limit.",
+      "pinned_evidence": []
+    },
+    {
+      "id": "F04",
+      "title": "Closability and Majorana adjoint relations",
+      "weight": 1,
+      "acceptance": [
+        "Show every charge and conjugate charge is densely defined and closable, and prove the physical adjoint relation between the two spinor chiralities.",
+        "Identify domains of the closed operators and do not infer an adjoint relation solely from formal Euclidean Grassmann conjugation."
+      ],
+      "dependencies": [
+        {
+          "id": "F02",
+          "title": "Infrared limit of the supercharge operators",
+          "weight": 2,
+          "wilson_status": "open"
+        },
+        {
+          "id": "D09",
+          "title": "Physical local operators, locality and energy-controlled domains",
+          "weight": 2,
+          "wilson_status": "open"
+        }
+      ],
+      "wilson_route_record": {
+        "status": "open",
+        "closure_note": "There are no constructed physical charge operators whose adjoints can yet be controlled.",
+        "closure_evidence": [],
+        "hypothesis_checks": [],
+        "excluded_claims": [],
+        "remaining_condition": "There are no constructed physical charge operators whose adjoints can yet be controlled.",
+        "next_action": "Use current reflection/Hermiticity and uniform approximant estimates to prove graph convergence and adjoint-domain inclusion."
+      },
+      "all_immediate_dependencies_complete": false,
+      "unclosed_distinction": "There are no constructed limiting physical charges whose graph closures, domains and Majorana adjoints could satisfy this criterion.",
+      "pinned_evidence": []
+    },
+    {
+      "id": "F06",
+      "title": "Correct supersymmetry action on the physical observable algebra",
+      "weight": 1,
+      "acceptance": [
+        "Prove the graded commutators of the limiting charges with a generating family of renormalized physical local operators equal their prescribed supersymmetry variations.",
+        "Retain equations-of-motion contacts only where justified by the quantum insertion identities; show extension to the generated algebra.",
+        "The statement concerns the physical Hilbert space, not merely a cohomology class or a local formal master action."
+      ],
+      "dependencies": [
+        {
+          "id": "F05",
+          "title": "One dense invariant domain for charge products",
+          "weight": 2,
+          "wilson_status": "open"
+        },
+        {
+          "id": "E12",
+          "title": "Fix all single-supercurrent transformation contacts",
+          "weight": 2,
+          "wilson_status": "partial"
+        },
+        {
+          "id": "E16",
+          "title": "Close one compatible renormalized supersymmetry source functional",
+          "weight": 1,
+          "wilson_status": "open"
+        }
+      ],
+      "wilson_route_record": {
+        "status": "open",
+        "closure_note": "The physical charge representation and its action on renormalized operators are unproved.",
+        "closure_evidence": [],
+        "hypothesis_checks": [],
+        "excluded_claims": [],
+        "remaining_condition": "The physical charge representation and its action on renormalized operators are unproved.",
+        "next_action": "Integrate one complete Ward identity, including its contacts, and prove convergence to the graded operator commutator."
+      },
+      "all_immediate_dependencies_complete": false,
+      "unclosed_distinction": "The physical charge representation, complete renormalized Ward contacts and compatible source algebra are missing.",
+      "pinned_evidence": []
+    },
+    {
+      "id": "F07",
+      "title": "Spinor covariance and translation compatibility of the charges",
+      "weight": 1,
+      "acceptance": [
+        "Prove that the charge operators transform in the required Weyl-spinor representations under the reconstructed Lorentz group.",
+        "Prove their commutators with physical translations and their covariance domains, retaining the full spinor indices."
+      ],
+      "dependencies": [
+        {
+          "id": "F05",
+          "title": "One dense invariant domain for charge products",
+          "weight": 2,
+          "wilson_status": "open"
+        },
+        {
+          "id": "D08",
+          "title": "Positive continuum Hilbert-space and spacetime reconstruction",
+          "weight": 2,
+          "wilson_status": "open"
+        },
+        {
+          "id": "E14",
+          "title": "Identify the renormalized stress tensor and its translation Ward identities",
+          "weight": 1,
+          "wilson_status": "open"
+        }
+      ],
+      "wilson_route_record": {
+        "status": "open",
+        "closure_note": "Correct spinor transformation of a formal current is insufficient for the global unbounded operators.",
+        "closure_evidence": [],
+        "hypothesis_checks": [],
+        "excluded_claims": [],
+        "remaining_condition": "Correct spinor transformation of a formal current is insufficient for the global unbounded operators.",
+        "next_action": "Pass current covariance and domain estimates through the spatial charge limit."
+      },
+      "all_immediate_dependencies_complete": false,
+      "unclosed_distinction": "Formal spinor covariance of a local expression does not supply Lorentz covariance of the unbounded physical charge operators and their domains.",
+      "pinned_evidence": []
+    }
+  ],
+  "pinned_evidence_scope_checks": [
+    {
+      "path": "n1/sector_normalization.md",
+      "commit": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2",
+      "sections": "5",
+      "finding": "The normalized sector ratio retains the explicit extensive error CV after the leading coupling powers cancel."
+    },
+    {
+      "path": "n1/local_sector_comparison.md",
+      "commit": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2",
+      "sections": "1-5",
+      "finding": "The sector comparison uses positive mass N^(-p) in the native regulator and is not a Wilson critical full-source induction."
+    },
+    {
+      "path": "n1/weak_coupling_measure.md",
+      "commit": "a0807675f124c27be485c4fbb7f84976ba4956c5",
+      "sections": "opening theorem and 4",
+      "finding": "The exact native partition coefficient and Ward cancellation take g to zero at fixed N. The note explicitly distinguishes the physical logarithmic sequence, on which its small flat tube has vanishing probability."
+    },
+    {
+      "path": "n1/research/stage25_20261124/source_transfer_theorem.md",
+      "commit": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a",
+      "sections": "1-8, especially 7",
+      "finding": "All-degree thermal source bounds, the physical Hamiltonian and common spatial subsequence are at fixed positive lattice spacings. No continuum hierarchy or continuum rotational invariance is asserted."
+    },
+    {
+      "path": "n1/gluino_source_mass_endpoint.md",
+      "commit": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2",
+      "sections": "1-3",
+      "finding": "The full native mass endpoint retains an exponential volume comparison and leaves common continuum convergence and Ward identities open."
+    },
+    {
+      "path": "n1/physical_gluino_block.md",
+      "commit": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2",
+      "sections": "1-5",
+      "finding": "The exact native source transport retains higher fermion terms. Its high-energy estimate explicitly leaves the low-energy physical source integrals uncontrolled."
+    },
+    {
+      "path": "n1/plaquette_rotations.md",
+      "commit": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2",
+      "sections": "1-3",
+      "finding": "The actual finite coordinate group of the native action is identified. This neither transfers that regulator to Wilson nor proves continuous continuum covariance."
+    },
+    {
+      "path": "n1/supercurrent_channels.md",
+      "commit": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2",
+      "sections": "1-8, especially 6 and 8",
+      "finding": "The relevant-spinor exclusion is explicitly conditional on a physical local renormalized insertion and consistency law. A selected vacuum contact subtraction leaves additional insertions and the separated gauge-force sum open."
+    },
+    {
+      "path": "n1/supercurrent_contact_subtraction.md",
+      "commit": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2",
+      "sections": "1-8",
+      "finding": "The subtraction applies to the specified native bare pairing; the low-energy force retains its original physical inverse and the complete renormalized hierarchy is not supplied."
+    },
+    {
+      "path": "n1/time_slab_propagator.md",
+      "commit": "a3eea9cfaed4185718b40d410fa59f5ce72e2090",
+      "sections": "1-5",
+      "finding": "The actual native slab and row estimates explicitly leave the signed Ward expectation, renormalized continuum correlations and four Ward identities unresolved."
+    },
+    {
+      "path": "n1/flat_supercurrent_measure.md",
+      "commit": "a3eea9cfaed4185718b40d410fa59f5ce72e2090",
+      "sections": "1-7",
+      "finding": "Selected spin traces and polarized coefficients do not provide spectator-independent current renormalization or every physical insertion identity."
+    },
+    {
+      "path": "n1/supercurrent_local_spectrum.md",
+      "commit": "a3eea9cfaed4185718b40d410fa59f5ce72e2090",
+      "sections": "1-4",
+      "finding": "The full native probability and row-concentration results do not bound the complete signed current or establish its continuum renormalization."
+    },
+    {
+      "path": "n1/joint_one_loop.md",
+      "commit": "a3eea9cfaed4185718b40d410fa59f5ce72e2090",
+      "sections": "1-4",
+      "finding": "The perturbative running coefficients and per-site entropy comparison do not solve the nonperturbative parameter recursion or control the normalized signed physical current."
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/upstream_scope.md",
+      "commit": "724a2c5c7779f23ca1ae4438220ff155008e53eb",
+      "sections": "1-5",
+      "finding": "The prior separate scope assessment preserves native attribution and expressly does not transfer these statements to Wilson or close continuum/current gates."
+    },
+    {
+      "path": "n1/finite_volume_quantum_bv.md",
+      "commit": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2",
+      "sections": "1-4",
+      "finding": "The local full-field quantum master solution chooses its residual density; uniform volume control and matching its Schwinger functions to the physical gauge integral remain open."
+    },
+    {
+      "path": "n1/research/continuum_20261124/all_slab_majorana_transfer.md",
+      "commit": "11cdc3207decc85fb4fb053057bf122dde6e9be2",
+      "sections": "1-7",
+      "finding": "B01 uses the complete actual Wilson Majorana model. The positive transfer interval contains the free massless point and negative bare masses but proves no interacting critical hopping value."
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/c13_criterion_review.md",
+      "commit": "fd2e772273019d38b7fade7874e8a5e14ffa5e39",
+      "sections": "all three clauses and acceptance boundary",
+      "finding": "C13 is complete for the actual first-step output, all 68 channels and full higher-fermion/source remainder. Its review excludes critical mass tuning and actual repeated output membership."
+    },
+    {
+      "path": "n1/research/stage30_20261124/wilson/axial_mass/center_axial_law.md",
+      "commit": "8dacbdc8b7edef99362347318f66de3fa810fbcd",
+      "sections": "1-4",
+      "finding": "A09 supplies the full finite center and explicitly broken axial laws. It imports no exact native chiral mass protection."
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/final_criterion_review.md",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "sections": "1-5",
+      "finding": "The full original B08/C14/C15 acceptance clauses remain unfulfilled after the new scalar, source, partition and residual Ward components."
+    }
+  ],
+  "B08_dependency_verification": [
+    {
+      "id": "B01",
+      "title": "Microscopic locality and faithful physical field content",
+      "weight": 1,
+      "acceptance": [
+        "State the complete gauge and one-adjoint-Majorana action, physical source convention, locality domain, and volume-independent range or exponential decay constants.",
+        "Verify that all spinor and color components, topological sectors, and zero-mode source coefficients of that regulator are retained; a finite toy sector does not qualify."
+      ],
+      "dependencies": [],
+      "wilson_route_record": {
+        "status": "complete",
+        "closure_note": "The complete Wilson plaquette action and nearest-neighbor adjoint Wilson-Majorana action are specified on the full compact SU(2) link space. The coherent change of variables is invertible and retains one four-component Majorana field: 6 complex canonical modes per spatial site, without replacing the Majorana Pfaffian by an unspecified determinant square root. The downstream physical source class and the open/periodic temporal closures are explicit.",
+        "closure_evidence": [
+          {
+            "source": "11cdc3207decc85fb4fb053057bf122dde6e9be2:n1/research/continuum_20261124/all_slab_majorana_transfer.md",
+            "sections": "Sections 1–4; equations (2)–(9), (11)–(15)",
+            "scope": ""
+          },
+          {
+            "source": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a:n1/research/stage25_20261124/source_transfer_theorem.md",
+            "sections": "Sections 1–2 and 5; equations (4)–(10), (21)–(23)",
+            "scope": ""
+          }
+        ],
+        "hypothesis_checks": [
+          "Finite periodic spatial lattice; all links integrated with normalized Haar measure; Wilson parameter one; adjoint hopping matrices real unitary; Berezin orientation fixed at zero hopping.",
+          "For the common B01–B07 implementation choose ordinary Wilson plaquette weight with beta>0 and 0<kappa<1/6. Open-slab normalization has wider endpoint scope, but the exact inverse-square-root source map does not.",
+          "A physical insertion is a finite-degree Grassmann polynomial with bounded continuous spatial-link coefficients on its slice and is individually gauge invariant. Arbitrary finite spinor/color source components are retained before the stated physical invariance condition."
+        ],
+        "excluded_claims": [
+          "No identification with the native or four-corner measure, no native index-sector theorem, no exact lattice chiral symmetry, and no interacting critical-mass trajectory.",
+          "No normalized theorem for isolated colored insertions, arbitrary inter-time Wilson-line dressings, temporal-link coefficient insertions outside the stated representation, or unbounded electric fields."
+        ],
+        "next_action": "Use the closed statement within its recorded hypotheses; no further credit is available for restating the same conclusion."
+      }
+    },
+    {
+      "id": "C13",
+      "title": "Extract and control all relevant, marginal, and higher fermion terms",
+      "weight": 2,
+      "acceptance": [
+        "List the operators allowed by the actual finite-cutoff symmetries of the chosen route, with the extraction prescription fixed.",
+        "Bound the running coefficients of the relevant/marginal terms and the remaining interaction in the joint norm after gauge integration.",
+        "Control all generated higher fermion terms; the effective action cannot be replaced by its conditional mean Dirac operator."
+      ],
+      "dependencies": [
+        "C07",
+        "C09",
+        "C10",
+        "C11"
+      ],
+      "wilson_route_record": {
+        "status": "complete",
+        "closure_note": "The actual complete compact first Wilson output is bounded in one rooted coarse-Taylor/retained-Majorana/original-source coefficient norm, with its exact measure baseline, stationary scalar action, frozen staircase Gaussian determinant, lifted fine Pfaffian and retained reference quadratic. A fixed prescription extracts all68 conservative local channels allowed by the actual gauge, translation, Majorana and thermal symmetries:1 vacuum,6 mass,40 covariant derivative and21 curvature pairs. The gauge response includes the orientation-odd fourth-order test, and a separate exact dependent-basis prescription handles small periodic tori. Summed Ward identities and genuine cover coefficients exclude only the four bulk Chern--Simons channels; all finite-volume and topological artifacts remain in the bounded remainder. Explicit bounds hold for every extracted coefficient and the complete higher-fermion/source remainder. No atomwise gauge covariance of the contour expansion is assumed.",
+        "closure_evidence": [
+          {
+            "source": "fd2e772273019d38b7fade7874e8a5e14ffa5e39:n1/research/stage40_connected_20261124/compact/complete_coarse_analytic_first_step.md",
+            "sections": "",
+            "scope": "Complete first-step physical coarse-analytic output, extraction, classification or separate scope review."
+          },
+          {
+            "source": "fd2e772273019d38b7fade7874e8a5e14ffa5e39:n1/research/stage40_connected_20261124/compact/analytic_first_step_independent_review.md",
+            "sections": "",
+            "scope": "Complete first-step physical coarse-analytic output, extraction, classification or separate scope review."
+          },
+          {
+            "source": "fd2e772273019d38b7fade7874e8a5e14ffa5e39:n1/research/stage40_connected_20261124/quartic/coarse_analytic_first_step_review.md",
+            "sections": "",
+            "scope": "Complete first-step physical coarse-analytic output, extraction, classification or separate scope review."
+          },
+          {
+            "source": "fd2e772273019d38b7fade7874e8a5e14ffa5e39:n1/research/stage40_connected_20261124/compact/compact_cycle_homotopy.md",
+            "sections": "",
+            "scope": "Complete first-step physical coarse-analytic output, extraction, classification or separate scope review."
+          },
+          {
+            "source": "fd2e772273019d38b7fade7874e8a5e14ffa5e39:n1/research/stage40_connected_20261124/compact/local_staircase_analytic_reference.md",
+            "sections": "",
+            "scope": "Complete first-step physical coarse-analytic output, extraction, classification or separate scope review."
+          },
+          {
+            "source": "fd2e772273019d38b7fade7874e8a5e14ffa5e39:n1/research/stage40_connected_20261124/compact/analytic_scalar_independent_review.md",
+            "sections": "",
+            "scope": "Complete first-step physical coarse-analytic output, extraction, classification or separate scope review."
+          },
+          {
+            "source": "fd2e772273019d38b7fade7874e8a5e14ffa5e39:n1/research/stage40_connected_20261124/quartic/finite_collar_gaussian_coefficients.md",
+            "sections": "",
+            "scope": "Complete first-step physical coarse-analytic output, extraction, classification or separate scope review."
+          },
+          {
+            "source": "fd2e772273019d38b7fade7874e8a5e14ffa5e39:n1/research/stage40_connected_20261124/quartic/finite_collar_gaussian_review.md",
+            "sections": "",
+            "scope": "Complete first-step physical coarse-analytic output, extraction, classification or separate scope review."
+          },
+          {
+            "source": "fd2e772273019d38b7fade7874e8a5e14ffa5e39:n1/research/stage40_connected_20261124/extraction/coarse_composition_and_guard_support.md",
+            "sections": "",
+            "scope": "Complete first-step physical coarse-analytic output, extraction, classification or separate scope review."
+          },
+          {
+            "source": "fd2e772273019d38b7fade7874e8a5e14ffa5e39:n1/research/stage40_connected_20261124/extraction/guarded_compact_majorana_atoms.md",
+            "sections": "",
+            "scope": "Complete first-step physical coarse-analytic output, extraction, classification or separate scope review."
+          },
+          {
+            "source": "fd2e772273019d38b7fade7874e8a5e14ffa5e39:n1/research/stage40_connected_20261124/extraction/complete_reference_budget.md",
+            "sections": "",
+            "scope": "Complete first-step physical coarse-analytic output, extraction, classification or separate scope review."
+          },
+          {
+            "source": "fd2e772273019d38b7fade7874e8a5e14ffa5e39:n1/research/stage40_connected_20261124/extraction/full_output_finite_cutoff_extraction.md",
+            "sections": "",
+            "scope": "Complete first-step physical coarse-analytic output, extraction, classification or separate scope review."
+          },
+          {
+            "source": "fd2e772273019d38b7fade7874e8a5e14ffa5e39:n1/research/stage40_connected_20261124/extraction/full_output_extraction_independent_review.md",
+            "sections": "",
+            "scope": "Complete first-step physical coarse-analytic output, extraction, classification or separate scope review."
+          },
+          {
+            "source": "fd2e772273019d38b7fade7874e8a5e14ffa5e39:n1/research/stage40_connected_20261124/extraction/cover_templates_and_bulk_jets.md",
+            "sections": "",
+            "scope": "Complete first-step physical coarse-analytic output, extraction, classification or separate scope review."
+          },
+          {
+            "source": "fd2e772273019d38b7fade7874e8a5e14ffa5e39:n1/research/stage40_connected_20261124/extraction/cover_templates_review.md",
+            "sections": "",
+            "scope": "Complete first-step physical coarse-analytic output, extraction, classification or separate scope review."
+          },
+          {
+            "source": "fd2e772273019d38b7fade7874e8a5e14ffa5e39:n1/research/stage40_connected_20261124/extraction/summed_scalar_ward_and_chern_simons.md",
+            "sections": "",
+            "scope": "Complete first-step physical coarse-analytic output, extraction, classification or separate scope review."
+          },
+          {
+            "source": "fd2e772273019d38b7fade7874e8a5e14ffa5e39:n1/research/stage40_connected_20261124/extraction/ward_classification_independent_review.md",
+            "sections": "",
+            "scope": "Complete first-step physical coarse-analytic output, extraction, classification or separate scope review."
+          },
+          {
+            "source": "fd2e772273019d38b7fade7874e8a5e14ffa5e39:n1/research/stage40_connected_20261124/extraction/c13_criterion_review.md",
+            "sections": "",
+            "scope": "Complete first-step physical coarse-analytic output, extraction, classification or separate scope review."
+          },
+          {
+            "source": "fd2e772273019d38b7fade7874e8a5e14ffa5e39:n1/research/stage40_connected_20261124/extraction/finite_cutoff_gauge_probes_certificate.json",
+            "sections": "",
+            "scope": "Complete first-step physical coarse-analytic output, extraction, classification or separate scope review."
+          },
+          {
+            "source": "fd2e772273019d38b7fade7874e8a5e14ffa5e39:n1/research/stage40_connected_20261124/quartic/finite_cutoff_clover_independent_certificate.json",
+            "sections": "",
+            "scope": "Complete first-step physical coarse-analytic output, extraction, classification or separate scope review."
+          },
+          {
+            "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/compact/auxiliary_gaussian_extensions.md",
+            "sections": "",
+            "scope": "Exact auxiliary Gaussian-domain completion for the already credited complete analytic first step."
+          },
+          {
+            "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/quartic/summed_ward_second_review.md",
+            "sections": "",
+            "scope": "Second independent review of the complete summed Ward and bulk large-gauge classification."
+          },
+          {
+            "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/extraction/all_depth_reference_budget.md",
+            "sections": "",
+            "scope": "Full reference budget for each admitted later-depth input; actual successive-input membership remains C15."
+          },
+          {
+            "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/compact/crosspacket_scope_review.md",
+            "sections": "",
+            "scope": "Exact comparison of the concurrent normalized-kernel pole with the actual fixed-base guarded contour."
+          }
+        ],
+        "hypothesis_checks": [
+          "Two separate assembly reviews verify the actual full compact coarse-analytic output, including constant stationary atoms and every normalization factor exactly once.",
+          "The guarded compact contour protects the original normalized averaged-kernel denominators while retaining the full compact integration cycle and every topological configuration.",
+          "The Gaussian is frozen at the real local staircase base. Whole finite covariance collars and the full constant covariance tail have actual functional support, while all varying coarse-degree action terms remain in the activities.",
+          "The conservative finite-cutoff list does not assign an unproved coordinate symmetry to the asymmetric blocking forest. All spinors and colors are retained.",
+          "Twenty quadratic gauge tests plus one fourth-order test have exact nonzero determinant -10742059174401492185948648034777600 and orientation-odd response -13/128, independently replayed with oriented words.",
+          "The separate small-period Cayley prescription clears every actual denominator, detects dependencies with finite jets, and sets only dependent coefficient labels by convention.",
+          "The summed Ward calculation allows the four possible degree-three channels before the global test. Independently reviewed cover templates give a common bulk coefficient; a smooth degree-one pure gauge excludes it with a bounded remainder.",
+          "The exact full reference budget supplies epsilon. Each mass coefficient is bounded by epsilon/2, each derivative coefficient by epsilon/(2a), and the total curvature coefficient norm by81 epsilon(462/rho^2+30/rho^4). The complete remainder has its explicit same-norm bound.",
+          "All original-source coefficients and retained degrees at least three are unchanged by the source-free degree-at-most-two subtraction. Source-free degrees at least four retain the exact radius factor(h_chi/2)^4.",
+          "The separately reviewed fixed auxiliary Gaussian extensions complete the full-domain definition without changing the physical integral. The all-depth reference budget is available for every admitted current input; actual output-to-next-input membership is not inferred."
+        ],
+        "excluded_claims": [
+          "A vanishing finite-volume winding jet, deletion of an orientation-odd curvature term, or atomwise gauge invariance of frozen-base contour atoms.",
+          "An irrelevance improvement or a contraction of the extracted remainder solely from its bounded norm.",
+          "The all-depth C12 complementary-region scale theorem, C15 actual next-input membership, or C16 critical running trajectory.",
+          "A normalized critical physical-source hierarchy, continuum construction, conserved supersymmetry current or supercharge algebra."
+        ],
+        "next_action": "Use the fixed complete extraction with the proved C12 component and actual all-depth reference budgets in C15; establish every next-input condition and the separate C16 physical recursion."
+      }
+    },
+    {
+      "id": "A09",
+      "title": "Record the exact regulator axial and center-background laws",
+      "weight": 1,
+      "acceptance": [
+        "Define the external one-form-center background and prove the finite-cutoff change-of-variables law and gauge consistency.",
+        "State the regulated axial Ward law including any explicit regulator breaking; when the regulator has exact chirality, prove its index/zero-mode source selection and the mixed center-axial response.",
+        "For a chirality-breaking route, keep its breaking term explicit and defer its removal to the mass/chirality and quantum Ward milestones."
+      ],
+      "dependencies": [
+        "A03",
+        "A04"
+      ],
+      "wilson_route_record": {
+        "status": "complete",
+        "closure_note": "The closed Z2 plaquette background and one-form change of fundamental links have an exact Haar/action/source covariance law. The full finite axial change has unit Berezin Jacobian and retains the mass and Wilson anticommutator insertion. Local axial parameters retain their derivative terms. No native index selection or exact finite Wilson axial symmetry is imported.",
+        "closure_evidence": [
+          {
+            "source": "8dacbdc8b7edef99362347318f66de3fa810fbcd:n1/research/stage30_20261124/wilson/axial_mass/center_axial_law.md",
+            "sections": "full note",
+            "scope": ""
+          },
+          {
+            "source": "8dacbdc8b7edef99362347318f66de3fa810fbcd:n1/research/stage30_20261124/wilson/fine/axial_mass_independent_review.md",
+            "sections": "full note",
+            "scope": "Independent center/axial and thermal mass-endpoint review."
+          },
+          {
+            "source": "8dacbdc8b7edef99362347318f66de3fa810fbcd:n1/research/stage30_20261124/wilson/scope_and_packets.md",
+            "sections": "One common model throughout",
+            "scope": "Same compact Wilson model and physical normalization for every new Wilson point."
+          }
+        ],
+        "hypothesis_checks": [
+          "All compact SU(2) links, one complete adjoint Majorana field, Wilson parameter one, periodic gauge fields and antiperiodic temporal fermions on spatially cubic thermal boxes.",
+          "The common bare-mass interval is |m| <= 1/2592. Hopping and canonical field normalizations, including every source factor, are retained.",
+          "No native result is credited to this route without a separate proof. Every fine and coarse field and all original source coefficients remain present.",
+          "External center backgrounds are permitted for the covariance law; physical positivity and normalization statements use background one."
+        ],
+        "excluded_claims": [
+          "No quantized native mixed anomaly is asserted for the chirality-breaking Wilson regulator.",
+          "No removal of the axial breaking or interacting critical-mass theorem."
+        ],
+        "next_action": "Control the explicit breaking on the interacting massless trajectory in B08 and the quantum Ward milestones."
+      }
+    }
+  ],
+  "B08_missing_test": "On the actual admitted physical critical interval prove nonvanishing of the Ward determinant, the complete residual bound by theta times its absolute value for one theta below one, endpoint signs, and compatibility with the required locality and complete physical-source domain. Absolute source bounds and positive normalization do not imply this relative estimate."
+}

@@ -1,0 +1,64 @@
+{
+  "arithmetic": "integers and fractions only",
+  "author": "ChatGPT, GPT-6 Astra Pro, coordinating agent; operator Li Botao",
+  "complete_tables_sha256": "62965ffd36406088a14797e88bafd39f723f3f899f0b33a38b8756b572d12bf8",
+  "compressed_tables_sha256": "fc4cdcd2d730d96d67a5b762eee7453ecafb1cc9821b4d55f7034affaf9dccea",
+  "exterior_checks": {
+    "basis_generator_checks": 49152,
+    "dense_log_coefficients": 2046,
+    "dense_power_nonzero_coefficients": [
+      65,
+      495,
+      924,
+      495,
+      66,
+      1
+    ],
+    "full_saturation_nonzero": true
+  },
+  "exterior_generators": 12,
+  "formal_order": 6,
+  "hard_core_graphs": 75,
+  "nonzero_log_coefficients": 18096,
+  "nonzero_normalized_coefficients": 10996,
+  "ordered_jet_checks": {
+    "bracket_checks": 7,
+    "exact_submultiplicativity_margin": "30870967/17694720",
+    "factorial_jet_norms": [
+      "201221/15360",
+      "24971/1152",
+      "67733/240"
+    ],
+    "noncommuting_derivations": true,
+    "ordered_unshuffles": 55987,
+    "ordered_words": 1093
+  },
+  "repeated_occurrence_multisets": 13077,
+  "schema_version": 1,
+  "scope": "Finite even-exterior algebra identities, complete normalized coefficients through formal order six, full twelve-generator dense saturation, and ordered SU(2) gauge-derivative identities. No physical conditional-measure bound, infinite expansion, or milestone credit is certified.",
+  "source_inputs": {
+    "canonical": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f",
+    "cluster_reproduction": "42404cfdde804e3fbac854066dbb43e9c1c7cae3",
+    "october_archive": "3456e5e75cf8d4cd558955a5c7638fba2d68f464"
+  },
+  "status": "passed",
+  "support_reserve_checks": {
+    "all_coefficients_of_tail_polynomial": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "omitting_repeated_occurrence_factorial_fails": true,
+    "origin_to_hit_generating_numerator": [
+      1,
+      76,
+      230,
+      76,
+      1
+    ],
+    "signed_triangle_weight": 2,
+    "unsigned_connected_triangle_count": 4
+  }
+}

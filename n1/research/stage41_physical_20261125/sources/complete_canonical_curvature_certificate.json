@@ -1,0 +1,221 @@
+{
+  "arithmetic": "fractions.Fraction; full rational number fields; no floating point",
+  "author": "ChatGPT, GPT-6 Astra Pro, sources agent",
+  "canonical_input": "2f0b265f2b170a2c7c3f354fbc8b1d03f88c86bb",
+  "counts": {
+    "beyond_source_saturation_zero_coefficients": 36864,
+    "canonical_radius_two_bounds": 24576,
+    "complete_fourier_momenta": 29491,
+    "complete_mass_coefficient_bounds": 86016,
+    "curvature_second_moment_bounds": 12,
+    "fourier_green_sums": 21,
+    "full_external_contact_coefficients": 49152,
+    "full_external_contact_derivative_coefficients": 49152,
+    "independent_exponential_pfaffian_coefficients": 57344,
+    "odd_source_zero_coefficients": 86016,
+    "partition_mass_coefficients": 21,
+    "pointwise_paired_source_bounds": 12288,
+    "signed_integrated_derivative_bounds": 49152,
+    "signed_integrated_value_bounds": 49152,
+    "small_period_rational_bounds": 5,
+    "source_labels_across_families_and_centers": 24576
+  },
+  "fourier_results": [
+    {
+      "all_momenta": 81,
+      "full_green_mass_2_over_volume": "4236405543/5411614390",
+      "full_green_mass_64_over_volume": "413501928723/1717931230400",
+      "nonzero_green": "208/729",
+      "period": 3
+    },
+    {
+      "all_momenta": 256,
+      "full_green_mass_2_over_volume": "7473295915968625024/9420870895388313075",
+      "full_green_mass_64_over_volume": "4518092/15862275",
+      "nonzero_green": "63253/215040",
+      "period": 4
+    },
+    {
+      "all_momenta": 625,
+      "full_green_mass_2_over_volume": "553118470682985329635149964681092654316370630625/692367828599263959671119022258825358628480846018",
+      "full_green_mass_64_over_volume": "11636824018845843258993964093103636483290871681875/38393132447159560895203127602602776888820992300224",
+      "nonzero_green": "586384/1959375",
+      "period": 5
+    },
+    {
+      "all_momenta": 1296,
+      "full_green_mass_2_over_volume": "1998814553520139854943541435580715485674332124904/2491861926470129264359620791179982652549246393325",
+      "full_green_mass_64_over_volume": "346444657350112292981551920925165879749/1111433552626200202319214527289675819200",
+      "nonzero_green": "141200561/467026560",
+      "period": 6
+    },
+    {
+      "all_momenta": 2401,
+      "full_green_mass_2_over_volume": "9177437348327657217237100430043006650893925230385047873783669364995902526950920261047583893229955600010416488478819010191892424098444783/11412495453591645414887357930813518235654793426783020964601762170432740597768918116119377830140864489972844650837736966118938350508671358",
+      "full_green_mass_64_over_volume": "729090084128454472747414122154982812311676224220579563965962541654892525076509247625230396223582819671051099135358259724185036160815017941/2305207289863066177167063675864058195129967702374141813284343540635228348604940059333453190120507679292959550092144138652012015796074706240",
+      "nonzero_green": "3854075282144/12666519531939",
+      "period": 7
+    },
+    {
+      "all_momenta": 4096,
+      "full_green_mass_2_over_volume": "88432086619732869375793891163743727976330006707744093890386876551346106487454157636937609270746507552437536701625290014497736348055334000936960/109787471527985668756940321941488096466013196367292582534501530425376802768197191849913835577129655414574025683024417824726333560108374593473993",
+      "full_green_mass_64_over_volume": "8376009002328495530415436996595881874143083382233366087843883119485796653913524032/26261885582071661833393941486576761795277316654692802924845338010163697502424877085",
+      "nonzero_green": "8395728635508087/27476942838661120",
+      "period": 8
+    },
+    {
+      "all_momenta": 20736,
+      "full_green_mass_2_over_volume": "356721474737266080228985195106201301318321151949395110694228569380571899782584519657421626101505374268628266598903108596478468277328407601597445514648346357855788961942903972796711294203237623064904405205114909287464476257261627328921115431501835665101521924445126314219879229272955863249454840104632979072/441533806261456992988205201471527414004687816297442498175293688662545022368698282649894933001569735780210467554768673508651836286028756567570118933475913222466966074410105201464437964674274277607527830657613532936482607778959060803578328118203528061340761829670538696064225954166209318685461835668200504845",
+      "full_green_mass_64_over_volume": "1101358568238725728015194695636404696990015307596165051406077523824714405932736135926514300373713399906223753414921615423347679713889698861827052939516871440077734739409717414233866560929762119280228/3409297270907074248409041161356310994205713098356317620204168835214642970363961241341576874362498536905809450360846354907628175622409484965488829559840060468651691505481143732019114346219769718320825",
+      "nonzero_green": "151675698360989381046598423/492565008571515377543485440",
+      "period": 12
+    }
+  ],
+  "human_operator": "Li Botao",
+  "majorana_results": [
+    {
+      "auxiliary_comparison_mass": "53/80",
+      "comparison_pfaffian": "209619846058722321599/223046369280000000000",
+      "family": "signed_kernel",
+      "mass": "-1/10",
+      "saturated_coefficient": "-1",
+      "vacuum_pfaffian": "-559636009637/6806835000000000"
+    },
+    {
+      "auxiliary_comparison_mass": "9/16",
+      "comparison_pfaffian": "159993091874715461/330439065600000000",
+      "family": "signed_kernel",
+      "mass": "0",
+      "saturated_coefficient": "-1",
+      "vacuum_pfaffian": "0"
+    },
+    {
+      "auxiliary_comparison_mass": "53/80",
+      "comparison_pfaffian": "209619846058722321599/223046369280000000000",
+      "family": "signed_kernel",
+      "mass": "1/10",
+      "saturated_coefficient": "-1",
+      "vacuum_pfaffian": "18647552981503/6806835000000000"
+    },
+    {
+      "auxiliary_comparison_mass": "53/80",
+      "comparison_pfaffian": "4146341250868909976403223/5576159232000000000000",
+      "family": "positive_mixed",
+      "mass": "-1/10",
+      "saturated_coefficient": "-1",
+      "vacuum_pfaffian": "679175961849899623/5317839843750000"
+    },
+    {
+      "auxiliary_comparison_mass": "9/16",
+      "comparison_pfaffian": "125301754824328904094149/206524416000000000000",
+      "family": "positive_mixed",
+      "mass": "0",
+      "saturated_coefficient": "-1",
+      "vacuum_pfaffian": "174519776836786403/1050437500000000"
+    },
+    {
+      "auxiliary_comparison_mass": "53/80",
+      "comparison_pfaffian": "4146341250868909976403223/5576159232000000000000",
+      "family": "positive_mixed",
+      "mass": "1/10",
+      "saturated_coefficient": "-1",
+      "vacuum_pfaffian": "649458935020642231/3038765625000000"
+    }
+  ],
+  "proof_sha256": "f3d8d85fcc8f9cba5fa57bef42d62f2fc141f4d494b9ee2c77873bc3c2b78c35",
+  "result": "passed",
+  "scope": [
+    "Every scalar Fourier mode at all seven stated periods is counted.",
+    "Every source label of each 12-generator auxiliary family is retained.",
+    "The affine skew families have nonzero pairing and noncommuting kinetic and hopping parts.",
+    "The signed family includes a negative vacuum, an exact kernel, and full saturation.",
+    "Every mass coefficient through order six is checked; all higher unnormalized orders vanish by exact degree.",
+    "The signed two-fiber controls retain a joint signed spectator and coincident or distinct clover factors.",
+    "Every coefficient of the complete twelve-tag contact product and its mass derivative is checked.",
+    "The auxiliary fibers are not asserted to be a Wilson gauge ensemble.",
+    "The full compact Wilson theorem is proved analytically in the companion document.",
+    "No physical-resolution primal source norm, actual repeated-output membership, critical mass or Ward determinant lower bound is certified.",
+    "No milestone point is awarded."
+  ],
+  "signed_curvature_and_contact_results": [
+    {
+      "actual_auxiliary_partition_ratio": "3111066062189549496812411/534125595416085486657536",
+      "all_external_source_coefficients": 4096,
+      "complete_external_primal_factor_is_retained": true,
+      "coupling": "1/8",
+      "mass": "-1/10",
+      "positive_comparison_partition": "3111066062189549496812411/5576159232000000000000",
+      "signed_partition": "9314411192384303269/97240500000000000"
+    },
+    {
+      "actual_auxiliary_partition_ratio": "3111066062189549496812411/534125595416085486657536",
+      "all_external_source_coefficients": 4096,
+      "complete_external_primal_factor_is_retained": true,
+      "coupling": "1/16",
+      "mass": "-1/10",
+      "positive_comparison_partition": "3111066062189549496812411/5576159232000000000000",
+      "signed_partition": "9314411192384303269/97240500000000000"
+    },
+    {
+      "actual_auxiliary_partition_ratio": "94001315038852102361393/25733988213245175840768",
+      "all_external_source_coefficients": 4096,
+      "complete_external_primal_factor_is_retained": true,
+      "coupling": "1/8",
+      "mass": "0",
+      "positive_comparison_partition": "94001315038852102361393/206524416000000000000",
+      "signed_partition": "523559330510359209/4201750000000000"
+    },
+    {
+      "actual_auxiliary_partition_ratio": "94001315038852102361393/25733988213245175840768",
+      "all_external_source_coefficients": 4096,
+      "complete_external_primal_factor_is_retained": true,
+      "coupling": "1/16",
+      "mass": "0",
+      "positive_comparison_partition": "94001315038852102361393/206524416000000000000",
+      "signed_partition": "523559330510359209/4201750000000000"
+    },
+    {
+      "actual_auxiliary_partition_ratio": "3111066062189549496812411/893825575094619606081536",
+      "all_external_source_coefficients": 4096,
+      "complete_external_primal_factor_is_retained": true,
+      "coupling": "1/8",
+      "mass": "1/10",
+      "positive_comparison_partition": "3111066062189549496812411/5576159232000000000000",
+      "signed_partition": "109109567272292432383/680683500000000000"
+    },
+    {
+      "actual_auxiliary_partition_ratio": "3111066062189549496812411/893825575094619606081536",
+      "all_external_source_coefficients": 4096,
+      "complete_external_primal_factor_is_retained": true,
+      "coupling": "1/16",
+      "mass": "1/10",
+      "positive_comparison_partition": "3111066062189549496812411/5576159232000000000000",
+      "signed_partition": "109109567272292432383/680683500000000000"
+    }
+  ],
+  "small_period_shell_bounds": [
+    {
+      "bound": "13/27",
+      "period": 3
+    },
+    {
+      "bound": "381/512",
+      "period": 4
+    },
+    {
+      "bound": "16/15",
+      "period": 5
+    },
+    {
+      "bound": "5015/7776",
+      "period": 6
+    },
+    {
+      "bound": "124/147",
+      "period": 7
+    }
+  ],
+  "source_digest_sha256": "b3e4e34ddf5fea84f9054f9dd5f06d11b177c6f07d17e18ed9ee7ff5b4a0a14e",
+  "task": "stage41-physical-20261125",
+  "verifier_sha256": "1bcc26ad0e7cd2bfbf1f39839edaeaf81887f4a4bf78b7598e4ee9d6d4ea749c"
+}

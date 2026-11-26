@@ -1,0 +1,248 @@
+{
+  "ai_author": "ChatGPT, GPT-6 Astra Pro, operator-extraction agent",
+  "arithmetic": "exact Python Fraction; no floating-point comparisons",
+  "binomial_checks": {
+    "pointwise_scope": "n=0..16, t=0/64..64/64; analytic proof is separate",
+    "rational_pointwise_inequalities": 2210,
+    "recurrence_and_induction_equalities_inequalities": 774
+  },
+  "complete_two_level_control": {
+    "all_source_tags": 36,
+    "canonical_pair_factors": 6,
+    "complete_tensor_source_subsets_covered_per_control": 68719476736,
+    "composed_contact": "40/81",
+    "composed_mean": "1/9",
+    "controls": {
+      "positive": {
+        "full_thirty_six_source_top_coefficient": "16777216/282429536481",
+        "full_twelve_coordinate_vacuum": "720/117649",
+        "nonzero_coefficients_in_each_six_tag_factor": [
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ],
+        "six_pair_masses": [
+          "1/7",
+          "2/7",
+          "3/7",
+          "4/7",
+          "5/7",
+          "6/7"
+        ]
+      },
+      "signed": {
+        "full_thirty_six_source_top_coefficient": "16777216/282429536481",
+        "full_twelve_coordinate_vacuum": "-6/4199",
+        "nonzero_coefficients_in_each_six_tag_factor": [
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ],
+        "six_pair_masses": [
+          "-1/5",
+          "2/7",
+          "-3/11",
+          "5/13",
+          "7/17",
+          "-11/19"
+        ]
+      },
+      "singular": {
+        "full_thirty_six_source_top_coefficient": "16777216/282429536481",
+        "full_twelve_coordinate_vacuum": "0",
+        "nonzero_coefficients_in_each_six_tag_factor": [
+          17,
+          18,
+          17,
+          18,
+          18,
+          18
+        ],
+        "six_pair_masses": [
+          "0",
+          "2/7",
+          "0",
+          "5/13",
+          "7/17",
+          "11/19"
+        ]
+      }
+    },
+    "coverage": "six exact complete factor identities; not individual enumeration of 2**36 coefficients",
+    "cross_contact": "4/27",
+    "difference_if_cross_contact_is_dropped": "4/27",
+    "full_top_source_coefficient": "16777216/282429536481",
+    "individual_local_source_coefficients_checked": 1152,
+    "majorana_coordinates_per_level": 12,
+    "mass_controls": 3,
+    "one_block_contact": "4/9",
+    "one_block_mean": "1/3",
+    "original_and_retained_levels": 3,
+    "source_subsets_per_factor": 64
+  },
+  "exact_contact_recursion_depths_checked": 24,
+  "haar_polynomial_witnesses": [
+    {
+      "complete_twelve_source_pairing_at_unit_radii": "256/3",
+      "n": 0,
+      "normalized_error_upper_bound": "3/2",
+      "normalized_polynomial_spectator_pairing": "2/3",
+      "witness_total_degree": 1
+    },
+    {
+      "complete_twelve_source_pairing_at_unit_radii": "272/3",
+      "n": 1,
+      "normalized_error_upper_bound": "9/8",
+      "normalized_polynomial_spectator_pairing": "5/6",
+      "witness_total_degree": 3
+    },
+    {
+      "complete_twelve_source_pairing_at_unit_radii": "2516/27",
+      "n": 2,
+      "normalized_error_upper_bound": "15/16",
+      "normalized_polynomial_spectator_pairing": "197/216",
+      "witness_total_degree": 5
+    },
+    {
+      "complete_twelve_source_pairing_at_unit_radii": "207046/2187",
+      "n": 3,
+      "normalized_error_upper_bound": "105/128",
+      "normalized_polynomial_spectator_pairing": "33539/34992",
+      "witness_total_degree": 7
+    },
+    {
+      "complete_twelve_source_pairing_at_unit_radii": "1882874/19683",
+      "n": 4,
+      "normalized_error_upper_bound": "189/256",
+      "normalized_polynomial_spectator_pairing": "311581/314928",
+      "witness_total_degree": 9
+    },
+    {
+      "complete_twelve_source_pairing_at_unit_radii": "2529121/26244",
+      "n": 5,
+      "normalized_error_upper_bound": "693/1024",
+      "normalized_polynomial_spectator_pairing": "849505/839808",
+      "witness_total_degree": 11
+    },
+    {
+      "complete_twelve_source_pairing_at_unit_radii": "183110725/1889568",
+      "n": 6,
+      "normalized_error_upper_bound": "1287/2048",
+      "normalized_polynomial_spectator_pairing": "62178373/60466176",
+      "witness_total_degree": 13
+    },
+    {
+      "complete_twelve_source_pairing_at_unit_radii": "9931003703/102036672",
+      "n": 7,
+      "normalized_error_upper_bound": "19305/32768",
+      "normalized_polynomial_spectator_pairing": "3400656695/3265173504",
+      "witness_total_degree": 15
+    },
+    {
+      "complete_twelve_source_pairing_at_unit_radii": "119589692381/1224440064",
+      "n": 8,
+      "normalized_error_upper_bound": "36465/65536",
+      "normalized_polynomial_spectator_pairing": "41225528285/39182082048",
+      "witness_total_degree": 17
+    },
+    {
+      "complete_twelve_source_pairing_at_unit_radii": "38859051214019/396718580736",
+      "n": 9,
+      "normalized_error_upper_bound": "138567/262144",
+      "normalized_polynomial_spectator_pairing": "13469062046915/12694994583552",
+      "witness_total_degree": 19
+    },
+    {
+      "complete_twelve_source_pairing_at_unit_radii": "467441441317139/4760622968832",
+      "n": 10,
+      "normalized_error_upper_bound": "264537/524288",
+      "normalized_polynomial_spectator_pairing": "162761571311891/152339935002624",
+      "witness_total_degree": 21
+    },
+    {
+      "complete_twelve_source_pairing_at_unit_radii": "2810465033297563/28563737812992",
+      "n": 11,
+      "normalized_error_upper_bound": "2028117/4194304",
+      "normalized_polynomial_spectator_pairing": "982385813266075/914039610015744",
+      "witness_total_degree": 23
+    },
+    {
+      "complete_twelve_source_pairing_at_unit_radii": "42760485127822373/433811768034816",
+      "n": 12,
+      "normalized_error_upper_bound": "3900225/8388608",
+      "normalized_polynomial_spectator_pairing": "14996531973594149/13881976577114112",
+      "witness_total_degree": 25
+    },
+    {
+      "complete_twelve_source_pairing_at_unit_radii": "49337308855647489671/499751156776108032",
+      "n": 13,
+      "normalized_error_upper_bound": "15043725/33554432",
+      "normalized_polynomial_spectator_pairing": "17353234821976575623/15992037016835457024",
+      "witness_total_degree": 27
+    },
+    {
+      "complete_twelve_source_pairing_at_unit_radii": "790489028246518122611/7996018508417728512",
+      "n": 14,
+      "normalized_error_upper_bound": "29084535/67108864",
+      "normalized_polynomial_spectator_pairing": "278743843707783497843/255872592269367312384",
+      "witness_total_degree": 29
+    },
+    {
+      "complete_twelve_source_pairing_at_unit_radii": "4748770986094880868581/47976111050506371072",
+      "n": 15,
+      "normalized_error_upper_bound": "901620585/2147483648",
+      "normalized_polynomial_spectator_pairing": "1678299878862473119973/1535235553616203874304",
+      "witness_total_degree": 31
+    },
+    {
+      "complete_twelve_source_pairing_at_unit_radii": "1026865323707638142001181/10362839986909376151552",
+      "n": 16,
+      "normalized_error_upper_bound": "1750204665/4294967296",
+      "normalized_polynomial_spectator_pairing": "363643564545438068301853/331610879581100036849664",
+      "witness_total_degree": 33
+    }
+  ],
+  "human_operator": "Li Botao",
+  "input_commit": "a573a6a4aab8412655530317e6e4fae2dac7e617",
+  "issue": 74,
+  "milestone": "C14",
+  "not_certified": [
+    "Wilson critical mass or any physical lattice realization of the algebraic mass control",
+    "cutoff, volume or depth uniformity of physical signed-source estimates",
+    "bounded absolute-to-signed physical partition ratio",
+    "uniform physical-word membership of actual compact output",
+    "C14 or C15 milestone completion"
+  ],
+  "original_source_control": {
+    "complete_source_absolute_norm_unit_radii": "224/3+48*sqrt(3)/pi",
+    "exact_absolute_to_signed_ratio": "1/3+3*sqrt(3)/(2*pi)",
+    "individual_coefficients_checked": 4096,
+    "majorana_coordinates": 12,
+    "nonzero_coefficients": 64,
+    "positive_integrated_scalar": "1/2",
+    "ratio_rigorous_rational_interval": [
+      "235794929437521463822013505137181514823413082624568671360407185034538303046270915375496340331677927/203214262172853179598673104405566409076372115735186025734639184253110967221437609464928199461830656",
+      "2748743298857278272444333352436938920155050842893441636226981804911775952242997132498173264494662451/2368939157056233973848123754438848731618780663129530186464443344961593273341547762904025744411721728"
+    ],
+    "saturated_first_pair_coefficient_at_scalar_zero": "1",
+    "scalar_coefficient": "x_0+1/2",
+    "scalar_zero_at": "-1/2",
+    "source_tags": 12,
+    "zero_coefficients": 4032
+  },
+  "parent_issue": 72,
+  "physical_row_squared_identities_checked": 9,
+  "proof_sha256": {
+    "complete_history_transport.md": "304e32372eb05ff1233a691bcb8bd91d35d046f7bed8cbd8a30b331809b54d73",
+    "polynomial_spectator_duality.md": "4e491d419da0de10acd6c88793127d6eef03e195156809c134af9a00d55e281c"
+  },
+  "route": "wilson_majorana",
+  "script_sha256": "f1a2dde27f9cc179a21243d1a3450e4dd9cd41c908f16658e336ca79c070c2b9",
+  "task_id": "stage45-complete-interface-20261124"
+}

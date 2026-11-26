@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "task": "stage41-physical-20261125",
+  "issue": 107,
+  "parent_issue": 104,
+  "date": "2026-11-25",
+  "timezone": "America/Los_Angeles",
+  "human_operator": "Li Botao",
+  "ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "publication_input_commit": "c07f0fe5eb3d2a9029e6c3fa2d4a5cfa141ec824",
+  "publication_input_tree": "17bd1bb5d99f1c4ee05af472a19928c35d880276",
+  "scientific_input_commit": "e381edb5441c9ff0dd4d900a9e31cf32453f075a",
+  "initial_checkpoint": "91d7e96e66d450f297eda11043ecbaac924d1c12",
+  "input_ledger_blob": "bb9d6b06f57135f4299474e643c4a1a5838dafcc",
+  "assessment_blob_both_locations": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+  "map_version": "1.0.0",
+  "route_totals": {
+    "native_original": 25,
+    "native_corners": 26,
+    "wilson_majorana": 40
+  },
+  "milestone_credit_change": 0,
+  "goal_41_established": false,
+  "scientific_scope": "An auxiliary complete-state counterexample to the Ward sign/root inference from the stated spinor, contact, spectral and positive mass-order properties; and an actual compact background-domain noninclusion for shrinking flat tubes with both original slots. Neither is a counterexample to the actual Wilson critical trajectory or a proof about its stationary-output graph.",
+  "environment": {
+    "python": "3.12.14",
+    "arithmetic": "Python standard-library fractions.Fraction, exact polynomial quotient algebra and Gaussian rational matrix products; no floating point in the finite checks"
+  },
+  "executed_checks": [
+    {
+      "command": "python3 -I -B n1/research/stage41_domain_20261125/mass/verify_symmetry_complete_ward.py --check",
+      "author_executor": "/root/mass",
+      "independent_executor": "/root/sources",
+      "result": "passed; independent complete deterministic replay",
+      "certificate": "n1/research/stage41_domain_20261125/mass/symmetry_complete_ward_certificate.json",
+      "counts": {
+        "all_state_positive_mass_order_inequalities": 320,
+        "canonical_anticommutator_identities": 72,
+        "charge_parity_reflection_congruences": 3,
+        "complete_coincident_source_coefficients": 20480,
+        "complete_coincident_source_reflection_coefficients": 20480,
+        "complete_contact_jump_matrix_entries": 192,
+        "complete_normalized_mass_derivative_identities": 7,
+        "complete_original_separation_period_determinants": 24,
+        "complete_partition_identities": 19,
+        "complete_singular_mass_operator_identities": 4,
+        "complete_twelve_generator_identities": 288,
+        "exact_complete_mass_family_determinants": 10,
+        "exact_nonzero_mass_quotients": 4,
+        "full_electric_magnetic_contact_identities": 192,
+        "full_spinor_rotation_generator_identities": 36,
+        "independent_closed_six_amplitude_identities": 18,
+        "literal_parity_matrix_entries": 384,
+        "literal_six_amplitude_determinants": 6,
+        "literal_two_step_commutator_entries": 96,
+        "literal_two_step_strip_entries": 288,
+        "majorana_adjoint_identities": 12,
+        "majorana_thermal_reflection_parity_matrix_entries": 6336,
+        "original_six_amplitude_reflection_identities": 18,
+        "period_independent_exact_quotients": 8,
+        "positive_family_spectral_matrices": 9,
+        "rotation_transfer_commutators": 3
+      },
+      "scope": [
+        "Auxiliary complete finite positive Fock transfer, with all 64 states.",
+        "All 12 source generators, full four-spinor identities, contacts, and all 4096 coincident coefficients are retained.",
+        "The checked properties are spatial spinor covariance, parity, Majorana exchange and adjoint identities, thermal reflection, contact/spectral Gram positivity, and positive mass order.",
+        "The auxiliary gauge action is the identity on the entire Hilbert space.",
+        "No original SU(2) clover, Bianchi, or electric/magnetic dynamical identity is realized by this example.",
+        "This refutes a sign or nonvanishing inference from the checked properties alone; it does not refute existence of an original Wilson Ward root.",
+        "No milestone completion or score change is certified."
+      ],
+      "complete_source_qualification": "The finite audit includes all 4096 coincident primitive-tag coefficients at each of five masses. Arbitrary additional time-labelled tags and all their contacts are retained analytically through the full ordered quasifree identity; no degree-twelve cutoff is imposed on that hierarchy."
+    },
+    {
+      "command": "python3 -I -B n1/research/stage41_domain_20261125/scalar/verify_intrinsic_flat_tube.py --check",
+      "author_executor": "/root/curved_scalar",
+      "independent_executor": "/root",
+      "result": "passed; independently reproduced certificate bytes",
+      "certificate": "n1/research/stage41_domain_20261125/scalar/intrinsic_flat_tube_certificate.json",
+      "counts": {
+        "complete_noncentral_flat_winding_checks": 324,
+        "complete_period_three_positive_link_checks": 648,
+        "complete_signed_plaquette_conjugacy_and_chord_checks": 7776,
+        "curved_identity_signed_plaquettes": 3240,
+        "curved_nonzero_signed_plaquettes": 648,
+        "exact_one_and_two_slot_chord_constants": 2,
+        "explicit_false_shortcut_controls": 3,
+        "flat_identity_signed_plaquettes": 3888,
+        "formal_complete_four_factor_telescoping_identities": 1,
+        "independent_full_complex_matrix_products": 169,
+        "strict_logarithmic_sequence_threshold_checks": 24,
+        "strict_single_and_double_slot_noninclusion_power_checks": 24,
+        "universal_signed_link_unitarity_checks": 8,
+        "universal_signed_plaquette_matrix_checks": 48
+      },
+      "scope": "Exact full SU(2) matrix, periodic gauge-field, toron, telescoping, and power-inequality controls. The proof supplies arbitrary-period and arbitrary-gauge uniformity. Sample delta values test universal algebra; they do not numerically instantiate the inherited intrinsic constants. The two-slot negative control uses the exact alternating sine inequality, with its displayed rational squared bound."
+    }
+  ],
+  "additional_checks": [
+    "Both author proof/verifier/certificate sets match the frozen hashes.",
+    "All eighteen files of the preceding PR108 scientific packet retain their exact inherited Git blobs.",
+    "Root independently retrieved the original fixed intrinsic-domain and stationary-radius definitions and checked their coupling/period/depth uniformities.",
+    "Curved_scalar supplied a bounded read-only structural review of the mass spinor/parity/Majorana/thermal assertions, including ordered coincidence contacts; it performed no additional numerical replay."
+  ],
+  "reviews": [
+    {
+      "author": "/root/mass",
+      "reviewer": "/root/sources",
+      "path": "n1/research/stage41_domain_20261125/mass/independent_review.md",
+      "additional_read_only_reviewer": "/root/curved_scalar"
+    },
+    {
+      "author": "/root/curved_scalar",
+      "reviewer": "/root",
+      "path": "n1/research/stage41_domain_20261125/scalar/independent_review.md"
+    }
+  ],
+  "review_type": "Distinct internal AI mathematical reviews; no external human refereeing or formal proof certification.",
+  "original_Ward_condition_PR75": "437bce05fdfb2d49052d14d78b1ffa0555028145",
+  "scalar_external_pins": {
+    "PR80_composition_audit": "0026f50474b004681839f3a75f8305cb3d27def9",
+    "PR94_stationary_and_force": "9231e7600fb85f9d1bb5622f612910ef1f317d0f",
+    "PR102_curved_precision_and_history": "9dd3e380b1cff43d048212a8c84503d99237a958"
+  },
+  "unchanged_complete_criterion_review": "n1/research/stage41_physical_20261125/final_criterion_review.md",
+  "manifest_scope": "Hashes the other nine files of this ten-file follow-up. It does not replace the preceding eighteen-file scientific manifest. Its own Git blob and publication commit are recorded by subsequent immutable evidence and publication review.",
+  "files": [
+    {
+      "path": "n1/research/stage41_domain_20261125/README.md",
+      "size_bytes": 9161,
+      "sha256": "d15957aae5e61b75399d8fd0250e67958132a6c0b39a5ed44530e64a903d4cc0",
+      "git_blob_sha": "086b791eba3cbb0daefdbefebc48bfe56b27f729"
+    },
+    {
+      "path": "n1/research/stage41_domain_20261125/mass/independent_review.md",
+      "size_bytes": 14675,
+      "sha256": "ff33ad73cc6f8015c7cb8a3245f798965ed4e92c6db108ab839f452277e997d9",
+      "git_blob_sha": "5a570de560c4672d745182f42a983408db272944"
+    },
+    {
+      "path": "n1/research/stage41_domain_20261125/mass/symmetry_complete_ward_certificate.json",
+      "size_bytes": 15736,
+      "sha256": "865ac619f1c4a3d66455b50849e6d0648d4833e85c3ee2a0d0f71a6e6c84f94b",
+      "git_blob_sha": "f5d6edd97abdd5fe2f3f2b019ea6e07cc1ff6b65"
+    },
+    {
+      "path": "n1/research/stage41_domain_20261125/mass/symmetry_complete_ward_counterexample.md",
+      "size_bytes": 21001,
+      "sha256": "0985e7ad5884996b3964f658a20ffdae87e659eb8d8a3f54f1c96e4b886793b0",
+      "git_blob_sha": "80e11a1e4c3ca2351252ae17593a5bc12ed84ee8"
+    },
+    {
+      "path": "n1/research/stage41_domain_20261125/mass/verify_symmetry_complete_ward.py",
+      "size_bytes": 28653,
+      "sha256": "44aa50f80b40228d2f5c178f979205a440a0a23d8bfa582935bed310cde2abfc",
+      "git_blob_sha": "2334da2c7ebdb42240a09d8e510456ce6e061cdf"
+    },
+    {
+      "path": "n1/research/stage41_domain_20261125/scalar/independent_review.md",
+      "size_bytes": 8844,
+      "sha256": "caa1448f97914751b2f0058db7481ac1f6f5a06cb531b38d875dc3e725172aa0",
+      "git_blob_sha": "931fea116d3f71a39bbe50694b0a12c2839620e0"
+    },
+    {
+      "path": "n1/research/stage41_domain_20261125/scalar/intrinsic_flat_tube_certificate.json",
+      "size_bytes": 5262,
+      "sha256": "7d14866e2f99998ae95edcefd724be0e8c17265fd2e49b6ad801851c9ebe5040",
+      "git_blob_sha": "4a2278d817ab67ed57ed4dd4b4b63325833e4fe9"
+    },
+    {
+      "path": "n1/research/stage41_domain_20261125/scalar/intrinsic_flat_tube_noninclusion.md",
+      "size_bytes": 18262,
+      "sha256": "a4f17bf4f1ded5630b877f94d4d9840a54bb515c468b9444b1ea4ee26671fa5e",
+      "git_blob_sha": "7cad6e83b78746986d7e494a32ad081a5e3094d3"
+    },
+    {
+      "path": "n1/research/stage41_domain_20261125/scalar/verify_intrinsic_flat_tube.py",
+      "size_bytes": 17213,
+      "sha256": "60cdd3239881a10e89d2b99f171d858fbc74a450a76d00157289e264d7a3e20d",
+      "git_blob_sha": "a5c1a397cda0fc9275888b93bc25859f359ed155"
+    }
+  ]
+}

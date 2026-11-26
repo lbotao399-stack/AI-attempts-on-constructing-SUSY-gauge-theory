@@ -1,0 +1,37 @@
+{
+  "arithmetic": "fractions.Fraction and exact Gaussian rationals; no floating point",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/mass",
+  "counts": {
+    "actual_compact_link_sites": 256,
+    "central_difference_and_commutator_entries": 480,
+    "clifford_charge_and_reflection_identities": 28,
+    "complete_majorana_coordinates": 12,
+    "complete_spin_color_source_equalities": 49152,
+    "full_fock_occupation_mass_order_checks": 256,
+    "full_fock_states_per_response_case": 64,
+    "full_spectral_determinants": 10,
+    "full_spinor_transfer_entries": 240,
+    "independent_thermal_seam_checks": 66,
+    "literal_compact_clover_color_equalities": 4608,
+    "literal_full_wilson_hopping_entries": 294912,
+    "noncommuting_clover_path_identities": 24,
+    "noncommuting_full_state_response_cases": 16,
+    "sharp_interval_factor_half_cases": 16
+  },
+  "human_operator": "Li Botao",
+  "input_commit": "2f0b265f2b170a2c7c3f354fbc8b1d03f88c86bb",
+  "proof_sha256": {
+    "physical_ward_reflection_and_spectrum.md": "aa2a8bceea2a7e4cd742820abcd86bb15d84f74126b8be89b7c3e31b9524c53a",
+    "thermal_state_mass_response.md": "698530ada155de378f8d253223a01626a196038f6cdda30c37fde86f7c2e4e31"
+  },
+  "scope": [
+    "Exact actual Wilson spin, color, link, seam and clover transformation identities on the complete stated rational-link lattice.",
+    "Complete finite spinor and transfer-word algebra; its transfer matrices are auxiliary algebra checks, not the interacting Wilson integral.",
+    "All 64 Fock occupations are included in the canonical middle-factor checks and full-state response checks.",
+    "The 64-state positive-transfer velocity examples test the general exact inequality and its constant, not a physical gauge transfer or mass trajectory.",
+    "No physical spectral sum, Ward determinant sign, shifted critical interval, repeated physical membership or milestone completion is certified."
+  ],
+  "script_sha256": "cd2eb4549fd91e6f7c6d11e50cd72ebc58cc397176978ef348fd35b091c5ae6f",
+  "status": "passed",
+  "task": "stage41-physical-20261125"
+}

@@ -1,0 +1,372 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-25",
+  "timezone": "Asia/Shanghai",
+  "task": "C14-intrinsic-linear-covariance-20261125",
+  "issue": 92,
+  "human_operator": "Li Botao",
+  "ai_system": "ChatGPT GPT-6 Astra Pro",
+  "base_commit": "8316bf4e302d1e3c734f433907e174c983628666",
+  "base_tree": "14cf174860b37f6849d2dcc1cd18ddabf35d5ee9",
+  "branch": "work/92-intrinsic-covariance",
+  "scientific_status": "Bounded conditional intrinsic covariance and physical local mass-source results; no B08/C14/C15 completion.",
+  "score_change": 0,
+  "checks": [
+    {
+      "name": "intrinsic_covariance",
+      "command": "python3 -I -B n1/research/intrinsic_covariance_20261125/verify_intrinsic_covariance.py",
+      "cwd": "repository root",
+      "exit_code": 0,
+      "wall_time_seconds": 0.054092747,
+      "result": {
+        "input_commit": "8316bf4e302d1e3c734f433907e174c983628666",
+        "task": "C14-intrinsic-linear-covariance-20261125",
+        "human_operator": "Li Botao",
+        "ai_author": "ChatGPT GPT-6 Astra Pro, closure_research",
+        "status": "all declared exact finite checks passed",
+        "arithmetic": "Python unbounded integers and fractions.Fraction",
+        "counts": {
+          "one_dimensional_normalizations": 24,
+          "one_dimensional_difference_identities": 24,
+          "complete_translation_inequalities": 408,
+          "four_dimensional_tensor_translation_inequalities": 3750,
+          "complete_cell_sites": 81,
+          "retained_internal_gram_entries": 144,
+          "fine_majorana_coordinates_in_cell": 972,
+          "ordered_complete_cell_pairs": 6561,
+          "complete_oriented_coordinate_word_checks": 5000,
+          "full_interlevel_count_depths": 64,
+          "weighted_history_exact_geometric_sums": 64,
+          "lattice_moment_generating_coefficients": 82,
+          "exact_constant_budget_instances": 16
+        },
+        "analytic_scope": "The written proof, not this finite replay, establishes all-depth, all-volume and all-group-size uniformity.",
+        "source_scope": "No physical coordinate or source degree is deleted by the theorem; this finite program does not enumerate the complete physical exterior algebra.",
+        "score_change": 0
+      }
+    },
+    {
+      "name": "local_mass_sources",
+      "command": "python3 -I -B n1/research/intrinsic_covariance_20261125/verify_local_mass_sources.py --write",
+      "cwd": "repository root",
+      "exit_code": 0,
+      "wall_time_seconds": 2.9253561,
+      "result": {
+        "arithmetic": "exact rational SymPy",
+        "canonical_mass_source_coefficients": 64,
+        "canonical_mass_source_matrix_entries": 262144,
+        "car_matrix_identities": 72,
+        "cauchy_binet_positive_coefficients": 64,
+        "cauchy_binet_rank_one_terms": 247,
+        "coherent_modes": 6,
+        "coincident_bilinear_mass_coefficient_identities": 384,
+        "full_fock_dimension": 64,
+        "noncommuting_time_word_checks": [
+          {
+            "binomial_budget": 6,
+            "bound_verified_exactly": true,
+            "degrees": [
+              0,
+              1,
+              6
+            ]
+          },
+          {
+            "binomial_budget": 1800,
+            "bound_verified_exactly": true,
+            "degrees": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "binomial_budget": 1,
+            "bound_verified_exactly": true,
+            "degrees": [
+              6,
+              6,
+              0
+            ]
+          },
+          {
+            "binomial_budget": 1350,
+            "bound_verified_exactly": true,
+            "degrees": [
+              2,
+              1,
+              2
+            ]
+          },
+          {
+            "binomial_budget": 225,
+            "bound_verified_exactly": true,
+            "degrees": [
+              4,
+              2,
+              0
+            ]
+          }
+        ],
+        "nonnegative_binomial_weights": 448,
+        "nonzero_pairing_blocks": 3,
+        "one_particle_positive_factor_rank": 2,
+        "original_real_grassmann_generators": 12,
+        "physical_site_scalar_degrees": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "proof_sha256": "64878b8b104f2fb50bb86ee2108def0a451ca90deca360361dc779c6c8ca8119",
+        "saturated_coefficient": "vacuum rank-one projector, trace 1",
+        "scope": "Finite algebraic identities only. The specimen is not a Wilson gauge measure; analytic uniformity uses the written proof and pinned physical transfer inputs.",
+        "shifted_polynomial_coefficients": 64,
+        "status": "passed",
+        "three_positive_factors_full_fermion_tensor_trace": "-64",
+        "three_positive_factors_trace": "-1",
+        "verifier_sha256": "1b9e035d37e4382010b9bbecdec467f68f481433c72d872e7bf116655ce768e9"
+      }
+    },
+    {
+      "name": "independent_complex_mass_sources",
+      "command": "python3 -I -B n1/research/intrinsic_covariance_20261125/reviews/verify_mass_source_complex.py",
+      "cwd": "repository root",
+      "exit_code": 0,
+      "wall_time_seconds": 1.000447308,
+      "result": {
+        "arithmetic": "exact rational complex SymPy",
+        "coherent_modes_in_review_specimen": 3,
+        "complete_source_coefficients": 8,
+        "full_fock_dimension_in_review_specimen": 8,
+        "inverse_conjugation_car_identities": 9,
+        "one_particle_matrix_is_nonreal_hermitian": true,
+        "pairing_is_nonreal_skew_and_noncommuting": true,
+        "proof_sha256": "64878b8b104f2fb50bb86ee2108def0a451ca90deca360361dc779c6c8ca8119",
+        "reviewer": "ChatGPT GPT-6 Astra Pro, bottleneck_audit",
+        "scope": "Independent finite complex-convention check only; no physical lattice, full-site substitute, analytic uniformity or score assertion.",
+        "status": "passed",
+        "three_positive_factors_trace": "1 + I",
+        "verifier_sha256": "ff5098c15b5cb0eca83500efbdbab486a30197c0c686417c59cd5fae0df8a3ff"
+      }
+    },
+    {
+      "name": "inherited_grouped_free_mean",
+      "command": "python3 -I -B n1/research/stage45_20261124/verify_grouped_free_mean.py",
+      "cwd": "repository root",
+      "exit_code": 0,
+      "wall_time_seconds": 0.617563769,
+      "result": {
+        "scope": "Exact finite algebra and counting; no analytic-uniformity certification",
+        "alias_count": 81,
+        "Clifford_coefficients_retained": 16,
+        "spinor_dimension": 4,
+        "adjoint_color_dimension": 3,
+        "fine_spin_color_coordinates_per_Bloch_cell": 972,
+        "coarse_momentum_each_coordinate": "pi/2",
+        "coarse_covariance_Clifford_coefficients": {
+          "0": "31737172103146579/69002980090522335",
+          "1": "-13966526490379532/207008940271567005",
+          "2": "-13966526490379532/207008940271567005",
+          "4": "-13966526490379532/207008940271567005",
+          "8": "-13966526490379532/207008940271567005"
+        },
+        "coarse_Dirac_Clifford_coefficients": {
+          "0": "244339367667094009494972820989/122054029464682351290281193241",
+          "1": "35842011380998386986445308604/122054029464682351290281193241",
+          "2": "35842011380998386986445308604/122054029464682351290281193241",
+          "4": "35842011380998386986445308604/122054029464682351290281193241",
+          "8": "35842011380998386986445308604/122054029464682351290281193241"
+        },
+        "complete_inverse_residual": {},
+        "all_alias_mean_identities": true,
+        "composed_sites": 6561,
+        "tested_internal_edges": 216,
+        "alias_series_bound": 1608,
+        "nonzero_alias_numerator_bound": 8232960,
+        "full_numerator_bound": 8237072,
+        "chosen_grouping": "3^64",
+        "canonical_weighted_row_upper_bound": "3/128",
+        "same_radius_ratio": "17/32"
+      }
+    }
+  ],
+  "scope": "Finite computations certify the executed algebra and counts. Analytic uniformities use the complete written proofs and separately attributed AI reviews; no external human refereeing or formal proof-assistant verification is claimed.",
+  "runtime": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0"
+  },
+  "input_files": [
+    {
+      "path": "n1/research/stage45_20261124/sources/grouped_covariance_and_original_sources.md",
+      "commit": "8316bf4e302d1e3c734f433907e174c983628666",
+      "git_blob_sha": "d8141b76eaedde151da3d72bfeeb5946086b76ab",
+      "sha256": "5339d88a36d80f6f19ebe5daf59060301f8a3a674ddfe8a5475c526ad59a3580"
+    },
+    {
+      "path": "n1/research/stage45_20261124/curved_grouped_fermion_mean.md",
+      "commit": "8316bf4e302d1e3c734f433907e174c983628666",
+      "git_blob_sha": "5d0866b4ab63c1b625005de600d26494272c51c6",
+      "sha256": "4412c894a2d17aaa62f796b95c99ae22f324a7ae86f765133ef70cbaaee14b9a"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/gauge/curved_fermion_reference.md",
+      "commit": "8316bf4e302d1e3c734f433907e174c983628666",
+      "git_blob_sha": "f48ec5f0d8fe66dd541bceff5869ac7cfb942d92",
+      "sha256": "10747cb2bdeff595d7c1b18064bd56c3bbdcc6eb914f369528fe6d00da439aa8"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/gauge/cover_quotient_gap.md",
+      "commit": "8316bf4e302d1e3c734f433907e174c983628666",
+      "git_blob_sha": "38420d1e7756ca57b8ce4465931f4950d56363f4",
+      "sha256": "7b9caeefd54a0c39d4f88712b62f37c46d939190d65488586c05a5ca776fadc4"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/sources/signed_mass_transfer_boundary.md",
+      "commit": "8316bf4e302d1e3c734f433907e174c983628666",
+      "git_blob_sha": "5505e61ed4326ebadd3e537e5408bbbfdee324da",
+      "sha256": "4c9edde331c89a889dc235e0963b2a290614afae04bac08ee0ce5c687c359a0b"
+    },
+    {
+      "path": "n1/research/stage35_20261124/sources/physical_resolution_transfer_bound.md",
+      "commit": "8316bf4e302d1e3c734f433907e174c983628666",
+      "git_blob_sha": "f80e63cbe3f457d5cfd8ad9bb3bb58cbdbe28d77",
+      "sha256": "030031e77ae065ef327995b33f41fd7e6f8adb1e8db74401051299b868ddc3ad"
+    },
+    {
+      "path": "n1/research/stage30_20261124/wilson/joint_density_norm.md",
+      "commit": "8316bf4e302d1e3c734f433907e174c983628666",
+      "git_blob_sha": "e76e609360bb4f870dbfb05d60d320cd97fd4436",
+      "sha256": "519cba02d55478eddc33fc834816ceb3ccf560a2da960c753a080d8459b2f6c9"
+    },
+    {
+      "path": "n1/milestones/ledger.json",
+      "commit": "8316bf4e302d1e3c734f433907e174c983628666",
+      "git_blob_sha": "03127643a50d92eb1a24c614a22dd9025984aeef",
+      "sha256": "6e01af332a8c3c067a93c082a4c5cfdfabf4907b8f35ac3c85dbb84f49ec96bc"
+    },
+    {
+      "path": "n1/milestones/assessment.json",
+      "commit": "8316bf4e302d1e3c734f433907e174c983628666",
+      "git_blob_sha": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+      "sha256": "6a9e4cefec6867c4ae4bc31e42ff22d46e797bd94849980e7b77d2b5278f8847"
+    },
+    {
+      "path": "coordination/assessment.json",
+      "commit": "8316bf4e302d1e3c734f433907e174c983628666",
+      "git_blob_sha": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+      "sha256": "6a9e4cefec6867c4ae4bc31e42ff22d46e797bd94849980e7b77d2b5278f8847"
+    },
+    {
+      "path": "n1/research/stage25_20261124/source_transfer_theorem.md",
+      "commit": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a",
+      "git_blob_sha": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "retrieval": "Authenticated GitHub file tool; exact blob verified."
+    },
+    {
+      "path": "n1/research/team_20261124/b08/mass_convexity.md",
+      "commit": "437bce05fdfb2d49052d14d78b1ffa0555028145",
+      "git_blob_sha": "fff2a65b9b06e07de6a0fae4e316beab04e764ea",
+      "retrieval": "Authenticated GitHub file tool; prior Claude Code result explicitly attributed."
+    }
+  ],
+  "output_files": [
+    {
+      "path": "n1/research/intrinsic_covariance_20261125/README.md",
+      "bytes": 9085,
+      "sha256": "7925341d2f9df07a052f877cf6e4257147911e0388af2b070a75d1336b74dffb",
+      "git_blob_sha": "a4666ab7c56535023101370637e91b94724b6677"
+    },
+    {
+      "path": "n1/research/intrinsic_covariance_20261125/complex_mass_locality.md",
+      "bytes": 8625,
+      "sha256": "99fbd44eee81b8736be5d0daa7c6d8bf1339ca57e97aa9d88dd2ddca79c7fbd1",
+      "git_blob_sha": "11020e551b8e36a29e24dc7318557befad0b07a9"
+    },
+    {
+      "path": "n1/research/intrinsic_covariance_20261125/intrinsic_covariance_certificate.json",
+      "bytes": 1267,
+      "sha256": "7d478a14637e767d3a14d17fba1fbf8539f4b0722470f4199976135d0cebfeb7",
+      "git_blob_sha": "24d4e0d290139832fb59d54351388c265583bd03"
+    },
+    {
+      "path": "n1/research/intrinsic_covariance_20261125/intrinsic_geometry.md",
+      "bytes": 15871,
+      "sha256": "90464bb9158a25c5549ff46291c3ba76a985c8682a702d6a7f36a66a19df69d9",
+      "git_blob_sha": "4bae77ace1f7ad76f762b9883931cd874cbe8713"
+    },
+    {
+      "path": "n1/research/intrinsic_covariance_20261125/intrinsic_linear_covariance.md",
+      "bytes": 20271,
+      "sha256": "90e061baac9d382bef7e91ff7b977a9e3beb4a075e674006470d85af42c691ba",
+      "git_blob_sha": "ace7c987129b448455abaaf5666ed260b95d5515"
+    },
+    {
+      "path": "n1/research/intrinsic_covariance_20261125/local_mass_sources.md",
+      "bytes": 19112,
+      "sha256": "64878b8b104f2fb50bb86ee2108def0a451ca90deca360361dc779c6c8ca8119",
+      "git_blob_sha": "e6b20fe67c6b3eb77cd533cd5a42bbae62d88544"
+    },
+    {
+      "path": "n1/research/intrinsic_covariance_20261125/local_mass_sources_certificate.json",
+      "bytes": 1920,
+      "sha256": "6d76f3340b13bda16b69f47c3f39c622aca06f6e465e90d344859160a1620d12",
+      "git_blob_sha": "cd794416af0fca23674de7b3bbcc701c9c7fbbce"
+    },
+    {
+      "path": "n1/research/intrinsic_covariance_20261125/reviews/covariance_scope_review.md",
+      "bytes": 9511,
+      "sha256": "9e3c755c7d3c15e813745315072a04ba9a1e3f655b1e4a1cf1d2ed4a7edd7833",
+      "git_blob_sha": "824e80303195630495363193a34dea7fae6efb10"
+    },
+    {
+      "path": "n1/research/intrinsic_covariance_20261125/reviews/mass_source_complex_certificate.json",
+      "bytes": 770,
+      "sha256": "309d6e2ffeda08294331e77b6175355dd767cac120b8200dd8f42f74a9e247d4",
+      "git_blob_sha": "c227499c6edc79468568700f3f757a74d47cc4e4"
+    },
+    {
+      "path": "n1/research/intrinsic_covariance_20261125/reviews/mass_source_scope_review.md",
+      "bytes": 8773,
+      "sha256": "78c386120a3aba270194a95a906bed447d2f47f9e4aa32d14a0c332ed5024cf5",
+      "git_blob_sha": "982d5903b7f56336d99625e2e8771f666948e48d"
+    },
+    {
+      "path": "n1/research/intrinsic_covariance_20261125/reviews/verify_mass_source_complex.py",
+      "bytes": 5309,
+      "sha256": "ff5098c15b5cb0eca83500efbdbab486a30197c0c686417c59cd5fae0df8a3ff",
+      "git_blob_sha": "4a0147b8654f084cb71e305a6594303e3ec334ee"
+    },
+    {
+      "path": "n1/research/intrinsic_covariance_20261125/verify_intrinsic_covariance.py",
+      "bytes": 8221,
+      "sha256": "2f0e6d2fdd1c0557af4394bf1226a6e47b162f587d7cfbbfed3ee4acf14f0b02",
+      "git_blob_sha": "da5cc5e31cbc42703c99236c2a79a04c76378e11"
+    },
+    {
+      "path": "n1/research/intrinsic_covariance_20261125/verify_local_mass_sources.py",
+      "bytes": 11383,
+      "sha256": "1b9e035d37e4382010b9bbecdec467f68f481433c72d872e7bf116655ce768e9",
+      "git_blob_sha": "44f1ef642f10236d7d8a3aa4fac21727ac64d263"
+    },
+    {
+      "path": "n1/research/intrinsic_covariance_20261125/work_packet.md",
+      "bytes": 6927,
+      "sha256": "1c1ae94b640397472921f1e0dabcb4182829dc5182c22684e905bf297d51323a",
+      "git_blob_sha": "855d4389f0f1aea4edc1aff837b89c996d01a1ea"
+    }
+  ],
+  "integration_clarification": {
+    "proof_commit": "0990c20ef270141628cdc9ca697c9189cbf3075d",
+    "scope": "README and work packet explicitly state fixed terminal h and the open interacting admission/preservation obligation. Mathematical proofs, mathematical reviews, verifiers and certificates are unchanged.",
+    "refreshed_output_hashes": [
+      "n1/research/intrinsic_covariance_20261125/README.md",
+      "n1/research/intrinsic_covariance_20261125/work_packet.md"
+    ]
+  }
+}

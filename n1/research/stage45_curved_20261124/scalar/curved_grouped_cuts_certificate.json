@@ -1,0 +1,257 @@
+{
+  "actual_curved_plaquettes": [
+    {
+      "complete_coordinate_dimension": 12,
+      "complete_hessian_rank": 6,
+      "curved_plaquette_value": "32768/83521",
+      "negative_full_vector_quadratic_value": "-512/289",
+      "positive_full_vector_quadratic_value": "312832/83521",
+      "rational_half_angle_parameter": "1/4"
+    },
+    {
+      "complete_coordinate_dimension": 12,
+      "complete_hessian_rank": 6,
+      "curved_plaquette_value": "8388608/4362470401",
+      "negative_full_vector_quadratic_value": "-8192/66049",
+      "positive_full_vector_quadratic_value": "1589665792/4362470401",
+      "rational_half_angle_parameter": "1/16"
+    },
+    {
+      "complete_coordinate_dimension": 12,
+      "complete_hessian_rank": 6,
+      "curved_plaquette_value": "549755813888/18447869999386460161",
+      "negative_full_vector_quadratic_value": "-2097152/4295098369",
+      "positive_full_vector_quadratic_value": "27020223380979712/18447869999386460161",
+      "rational_half_angle_parameter": "1/256"
+    }
+  ],
+  "budget_arithmetic": {
+    "cauchy_binomial_checks": 252,
+    "group_dimension_checks": [
+      {
+        "cells": 1,
+        "complete_real_coordinates": 732,
+        "steps": 1
+      },
+      {
+        "cells": 82,
+        "complete_real_coordinates": 60024,
+        "steps": 2
+      },
+      {
+        "cells": 6643,
+        "complete_real_coordinates": 4862676,
+        "steps": 3
+      },
+      {
+        "cells": 538084,
+        "complete_real_coordinates": 393877488,
+        "steps": 4
+      },
+      {
+        "cells": 43584805,
+        "complete_real_coordinates": 31904077260,
+        "steps": 5
+      },
+      {
+        "cells": 3530369206,
+        "complete_real_coordinates": 2584230258792,
+        "steps": 6
+      },
+      {
+        "cells": 285959905687,
+        "complete_real_coordinates": 209322650962884,
+        "steps": 7
+      },
+      {
+        "cells": 23162752360648,
+        "complete_real_coordinates": 16955134727994336,
+        "steps": 8
+      },
+      {
+        "cells": 1876182941212489,
+        "complete_real_coordinates": 1373365912967541948,
+        "steps": 9
+      },
+      {
+        "cells": 151970818238211610,
+        "complete_real_coordinates": 111242638950370898520,
+        "steps": 10
+      },
+      {
+        "cells": 12309636277295140411,
+        "complete_real_coordinates": 9010653754980042780852,
+        "steps": 11
+      },
+      {
+        "cells": 997080538460906373292,
+        "complete_real_coordinates": 729862954153383465249744,
+        "steps": 12
+      }
+    ],
+    "one_step_distance_coefficient_bound": "265843/213",
+    "positive_overcount_polynomial_coefficients": [
+      5249619,
+      16777216,
+      8388364
+    ],
+    "transfer_distance_sum": 3133740,
+    "transfer_distance_terms": [
+      420,
+      1968,
+      1920,
+      499200,
+      2630232
+    ]
+  },
+  "complete_gaussian_controls": [
+    {
+      "all_coordinate_dimension": 12,
+      "atom_coefficient": "1",
+      "difference_rank": 6,
+      "exact_completed_square_cost": "608012474774565068767232/287915545358060069679898851",
+      "external_components_kept": 0,
+      "force_support_components": 2,
+      "full_determinant_ratio": "132648284003312734097325094079897925221895642133354297279815689/131637664616112852289075512678937533223317679059458528877063750",
+      "positive_lower_bound": "21262336/83521",
+      "positive_upper_bound": "43159105/167042",
+      "retained_constant_difference": "32768/83521"
+    },
+    {
+      "all_coordinate_dimension": 12,
+      "atom_coefficient": "7/3",
+      "difference_rank": 6,
+      "exact_completed_square_cost": "4256087323421955481370624/370177129746077232445584237",
+      "external_components_kept": 0,
+      "force_support_components": 2,
+      "full_determinant_ratio": "73829095058785091617851699845865903317093578904318349563988367/72535039686429530853164058006761497898562802747048577136341250",
+      "positive_lower_bound": "21103616/83521",
+      "positive_upper_bound": "130728643/501126",
+      "retained_constant_difference": "229376/250563"
+    },
+    {
+      "all_coordinate_dimension": 24,
+      "atom_coefficient": "1",
+      "difference_rank": 6,
+      "exact_completed_square_cost": "10738101896382468072565732700671983616/5084873406180827825047715847848813338851",
+      "external_components_kept": 12,
+      "force_support_components": 2,
+      "full_determinant_ratio": "40595156834758042445725552534500518023680628241510215423874211081661521381529162487022490471527110423/40285870869757532643864530006363249096431474379046371474539608816161089217406086267786472707039347500",
+      "positive_lower_bound": "21262336/83521",
+      "positive_upper_bound": "43159105/167042",
+      "retained_constant_difference": "32768/83521"
+    },
+    {
+      "all_coordinate_dimension": 24,
+      "atom_coefficient": "7/3",
+      "difference_rank": 6,
+      "exact_completed_square_cost": "75166713274677276507960128904703885312/6537694379375350060775634661519902864237",
+      "external_components_kept": 12,
+      "force_support_components": 2,
+      "full_determinant_ratio": "203349281436939850539820185738933854946729769959295181729609552500579418719231621776599132671553371921/199785033088797559846103689623393255723119352532821801394145406986268258772034264552492099343072682500",
+      "positive_lower_bound": "21103616/83521",
+      "positive_upper_bound": "130728643/501126",
+      "retained_constant_difference": "229376/250563"
+    },
+    {
+      "all_coordinate_dimension": 12,
+      "atom_coefficient": "1",
+      "difference_rank": 6,
+      "exact_completed_square_cost": "719731118939542752762798276608/785486508302332598055926200662995811",
+      "external_components_kept": 0,
+      "force_support_components": 2,
+      "full_determinant_ratio": "5853421436399455946844603315729163167044290256700720598823453837651867611051717093007387/5847936069097262864550368818303494872641949129982469460627031394100296257353974532431875",
+      "positive_lower_bound": "1116459233536/4362470401",
+      "positive_upper_bound": "2239536981505/8724940802",
+      "retained_constant_difference": "8388608/4362470401"
+    },
+    {
+      "all_coordinate_dimension": 12,
+      "atom_coefficient": "7/3",
+      "difference_rank": 6,
+      "exact_completed_square_cost": "5038117832576799269339587936256/1009911224960141911786190829423851757",
+      "external_components_kept": 0,
+      "force_support_components": 2,
+      "full_determinant_ratio": "3229385156925411529790871313632170375698273633552890462477657030857290697990258338663561/3222332119706655047813468532534578807374135234888299498712854033483836713235863517870625",
+      "positive_lower_bound": "1116014981376/4362470401",
+      "positive_upper_bound": "6724969607683/26174822406",
+      "retained_constant_difference": "58720256/13087411203"
+    },
+    {
+      "all_coordinate_dimension": 24,
+      "atom_coefficient": "1",
+      "difference_rank": 6,
+      "exact_completed_square_cost": "12711163691231368286091250690024256573538304/13872468928390753828141779491926545943035898835811",
+      "external_components_kept": 12,
+      "force_support_components": 2,
+      "full_determinant_ratio": "8061110881094122850723171317832777549307288868734221887828302225529350308650561940277311259673201976261610075113107232548569103/8053556640462902224751367973703982718536124672219942065825316428379448649715875874836833742804293412199025208053692236932431875",
+      "positive_lower_bound": "1116459233536/4362470401",
+      "positive_upper_bound": "2239536981505/8724940802",
+      "retained_constant_difference": "8388608/4362470401"
+    },
+    {
+      "all_coordinate_dimension": 24,
+      "atom_coefficient": "7/3",
+      "difference_rank": 6,
+      "exact_completed_square_cost": "88978145838619578002638754830169796014768128/17836031479359540636182287918191273355331869931757",
+      "external_components_kept": 12,
+      "force_support_components": 2,
+      "full_determinant_ratio": "64454887588597824599516849444258740884737669979975021156971524214735256699152172874347343683459161045649405544786258365738961/64314116915852812797482086746526924992746337222696964145898711495488054877943995451225824033042272147108453303001978821998125",
+      "positive_lower_bound": "1116014981376/4362470401",
+      "positive_upper_bound": "6724969607683/26174822406",
+      "retained_constant_difference": "58720256/13087411203"
+    },
+    {
+      "all_coordinate_dimension": 12,
+      "atom_coefficient": "1",
+      "difference_rank": 6,
+      "exact_completed_square_cost": "797547252466220530071692654880393707651072/14046437861278127993328471495913436518822886008961932131",
+      "external_components_kept": 0,
+      "force_support_components": 2,
+      "full_determinant_ratio": "514256535974013621251762617015066373702345447770046270209907004368009241351344296040936585660522031604080020496932209277735434838954488313347/514254576467693838715950684311743414173549076896057193157159267818562996656495999909619199546251683411112738030230532524623803232080137231875",
+      "positive_lower_bound": "4722650146013073899776/18447869999386460161",
+      "positive_upper_bound": "9463784329908635042305/36895739998772920322",
+      "retained_constant_difference": "549755813888/18447869999386460161"
+    },
+    {
+      "all_coordinate_dimension": 12,
+      "atom_coefficient": "7/3",
+      "difference_rank": 6,
+      "exact_completed_square_cost": "5582830767263543710501848584162755953557504/18059705821643307419993749066174418381343710582951055597",
+      "external_components_kept": 0,
+      "force_support_components": 2,
+      "full_determinant_ratio": "283367285991123311711516584300902707078133642527059108945458859890880496405142681862522504223479873897487461865866637940417412582909543697441/283364766625055788680217724008511677197669899514153963576393882267371447137252897909382007913240723512245794424820905676833524229921708270625",
+      "positive_lower_bound": "4722644047573260697856/18447869999386460161",
+      "positive_upper_bound": "28391461070619429045763/110687219996318760966",
+      "retained_constant_difference": "3848290697216/55343609998159380483"
+    },
+    {
+      "all_coordinate_dimension": 24,
+      "atom_coefficient": "1",
+      "difference_rank": 6,
+      "exact_completed_square_cost": "14085473603707732285559832596139573466953262620303425536/248073990737663249831003803668661533984537264471119251613596658572131",
+      "external_components_kept": 12,
+      "force_support_components": 2,
+      "full_determinant_ratio": "236071558196445790266653391529681501089479023211794426356594134153632448508419260757020317052235642743491407423430554734449299271036386714479029486618143809767286583618711225249281/236070658677085611981104832366142844519508792853586490361680319129194945996485921088574544546133740758453585637813148313792094602674854757257994434102862177898043362373431512410625",
+      "positive_lower_bound": "4722650146013073899776/18447869999386460161",
+      "positive_upper_bound": "9463784329908635042305/36895739998772920322",
+      "retained_constant_difference": "549755813888/18447869999386460161"
+    },
+    {
+      "all_coordinate_dimension": 24,
+      "atom_coefficient": "7/3",
+      "difference_rank": 6,
+      "exact_completed_square_cost": "98598315225954125998918828172977014268672838342123978752/318952273805567035497004890431136257980119340034296180646052846735597",
+      "external_components_kept": 12,
+      "force_support_components": 2,
+      "full_determinant_ratio": "20539090614454286945455673667740338259021935627514001180215952304878983268382111448193656558261609737050707675748879057655881075096512062066505756265538986197502377140032397735291/20538908005202937240031677144637562197723106574801832136730511116503534506676003875590266496494987112174801757962261024078581807536695204444573092548154496680710539583510153066875",
+      "positive_lower_bound": "4722644047573260697856/18447869999386460161",
+      "positive_upper_bound": "28391461070619429045763/110687219996318760966",
+      "retained_constant_difference": "3848290697216/55343609998159380483"
+    }
+  ],
+  "input_commit": "22fc7463f74da9aeb68d1882bbc27232365b4a8d",
+  "program_sha256": "7bdd2ebe7b0c0cc0054a52174802f1338a1e75ced106f8c461bc8449eec887bb",
+  "scope": "Exact finite coefficient arithmetic; complete twelve-coordinate actual noncommuting SU(2) plaquette Hessians; auxiliary complete Gaussian comparisons with an indefinite local difference. Not a certificate of the analytic all-volume theorem, compact normalization, interacting trajectory, or milestone closure.",
+  "status": "passed"
+}

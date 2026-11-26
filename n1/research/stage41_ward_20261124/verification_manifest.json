@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "task": "stage41-ward-20261124",
+  "issue": 104,
+  "date": "2026-11-24",
+  "timezone": "America/Los_Angeles",
+  "human_operator": "Li Botao",
+  "ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "input_commit": "510b290145227725715cff8cd36b0842652beb48",
+  "input_tree": "9d97f9168ab792f576f2e443339454315cbdbb07",
+  "initial_checkpoint": "72e68167a985e53974e9eda9281e5df6587fb627",
+  "input_ledger_blob": "31fbb957081002731fb73ab039fc95714fb9db8d",
+  "assessment_blob_both_locations": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+  "map_version": "1.0.0",
+  "route_totals": {
+    "native_original": 25,
+    "native_corners": 26,
+    "wilson_majorana": 40
+  },
+  "milestone_credit_change": 0,
+  "goal_41_established": false,
+  "scientific_scope": "Complete original mass-mark polynomial bounds; conditional finite-terminal full density/source comparison and Ward-root stability; explicit ordered-limit separation; complete fixed-flat-chart stationary scalar action. Actual repeated physical membership and interacting critical trajectory remain open.",
+  "environment": {
+    "python": "3.12.14",
+    "arithmetic": "Python standard-library fractions.Fraction; no floating point in finite verifiers"
+  },
+  "executed_checks": [
+    {
+      "command": "python3 -I -B n1/research/stage41_ward_20261124/mass_marks/verify_complete_mass_marks.py",
+      "author_executor": "/root",
+      "independent_executor": "/root/sources",
+      "result": "passed",
+      "certificate": "n1/research/stage41_ward_20261124/mass_marks/complete_mass_marks_certificate.json",
+      "counters": {
+        "complete_source_labels": 16384,
+        "degree_vanishing": 8192,
+        "derivative_bounds": 131072,
+        "determinant_identities": 52,
+        "odd_coefficients": 8192,
+        "sharp_equalities": 768,
+        "zero_partition_saturation_controls": 2
+      },
+      "scope": "Complete finite skew-matrix algebra. Not a Wilson ensemble or trajectory certificate."
+    },
+    {
+      "command": "python3 -I -B n1/research/stage41_ward_20261124/mass/verify_terminal_ward_algebra.py",
+      "author_executor": "/root/mass",
+      "independent_executor": "/root",
+      "result": "passed",
+      "certificate": "n1/research/stage41_ward_20261124/mass/terminal_ward_algebra_certificate.json",
+      "counters": {
+        "symbolic_identities": 21,
+        "complete_rational_assignments": 768,
+        "both_sign_root_cases": 4,
+        "strict_margin_rejections": 4
+      },
+      "scope": "Exact complete six-channel scalar algebra and rational constants only; no physical gauge integral, Wilson root or uniform-output certificate."
+    },
+    {
+      "command": "python3 -I -B n1/research/stage41_ward_20261124/scalar/verify_stationary_action.py",
+      "author_executor": "/root/curved_scalar",
+      "independent_executor": "/root/mass",
+      "result": "passed",
+      "certificate": "n1/research/stage41_ward_20261124/scalar/stationary_action_certificate.json",
+      "counters": {
+        "complete_stationary_cases": 9,
+        "stationarity_coefficients": 648,
+        "common_center_cut_comparisons": 6,
+        "retained_common_center_hessian_entries": 864,
+        "exact_jet_degree": 6,
+        "geometric_sum_cases": 24
+      },
+      "scope": "Exact finite jets of a complete 24-coordinate compact SU(2) scalar example; not a verification of the grouped physical 81-path reference, uniform analytic proof, or milestone closure."
+    },
+    {
+      "command": "python3 -I -B n1/research/stage41_ward_20261124/sources/verify_canonical_ward_comparison.py",
+      "author_executor": "/root/sources",
+      "independent_executor": "/root/curved_scalar",
+      "result": "passed",
+      "certificate": "n1/research/stage41_ward_20261124/sources/canonical_ward_comparison_certificate.json",
+      "counters": {
+        "all_external_labels": 589824,
+        "common_vacuum_value_and_derivative_checks": 786432,
+        "complete_canonical_basis_bound_checks": 24576,
+        "complete_reference_inverse_controls": 10,
+        "full_source_saturation_controls": 12,
+        "independent_pfaffian_derivative_checks": 12288,
+        "independent_pfaffian_value_checks": 12288,
+        "normalization_and_derivative_identities": 786432,
+        "six_amplitude_bound_checks": 234,
+        "source_only_matching_counterexamples": 3,
+        "whole_polynomial_norm_bounds": 45
+      },
+      "scope": "Exact finite all-source algebra at the three stated masses. The analytic theorem supplies general bounds. No actual repeated-output smallness, reference Ward-root margin, ultraviolet uniformity or milestone completion is certified."
+    }
+  ],
+  "additional_root_checks": [
+    "All 18 frontier candidates, original acceptance strings, complete Wilson records and immediate dependency statuses match the frozen input ledger.",
+    "All 12 B08/C14/C15/C18 acceptance clauses in the final criterion review match the frozen input exactly.",
+    "Mass-mark proof/script/certificate and independent-review hashes match.",
+    "Scalar proof/script/certificate hashes match the independently executed review."
+  ],
+  "reviews": [
+    {
+      "author": "/root",
+      "reviewer": "/root/sources",
+      "path": "n1/research/stage41_ward_20261124/mass_marks/independent_review.md"
+    },
+    {
+      "author": "/root/mass",
+      "reviewer": "/root",
+      "path": "n1/research/stage41_ward_20261124/mass/independent_review.md"
+    },
+    {
+      "author": "/root/curved_scalar",
+      "reviewer": "/root/mass",
+      "path": "n1/research/stage41_ward_20261124/scalar/independent_review.md"
+    },
+    {
+      "author": "/root/sources",
+      "reviewer": "/root/curved_scalar",
+      "path": "n1/research/stage41_ward_20261124/sources/independent_review.md"
+    }
+  ],
+  "review_type": "Separately attributed internal AI mathematical and scope review; no external human refereeing or formal proof certification.",
+  "external_pinned_inputs": {
+    "original_physical_Ward_condition_PR75": "437bce05fdfb2d49052d14d78b1ffa0555028145",
+    "ordered_conditions_PR76": "eb2eda478c50c07ba5a786666c6a0be128151c60",
+    "compact_supercurrent_root_PR81": "43e9be571916c970549ea327bff3f362dd98b2b1",
+    "source_compiler_context_PR80": "142bad0080b4ea32ebae6426d870f1d0d2dc4c07",
+    "physical_compiler_proof": "a8af6b60d3882775820939d081c5f858db3c3177",
+    "complex_skew_normal_form": "https://doi.org/10.4153/CJM-1961-059-8"
+  },
+  "manifest_scope": "Hashes all other 23 files in the 24-file scientific packet; excludes itself to avoid self-reference. Its Git blob and future scientific commit are pinned by subsequent immutable ledger evidence and publication review.",
+  "files": [
+    {
+      "path": "n1/research/stage41_ward_20261124/CONTINUE.md",
+      "size_bytes": 9507,
+      "sha256": "f131811bbb3ed36db96fdc5a3c574525e301b854493acfa2bb147b921e3353d6",
+      "git_blob_sha": "56cd3e3560a0a34b4c31c55327bd96a304098693"
+    },
+    {
+      "path": "n1/research/stage41_ward_20261124/README.md",
+      "size_bytes": 7460,
+      "sha256": "5d8ee747684f2e98a052605543692988694cbd912c2f1693e03402479718b9d4",
+      "git_blob_sha": "0f161e23bc8bc99126a46cffba1aa228bcb0cf5a"
+    },
+    {
+      "path": "n1/research/stage41_ward_20261124/final_criterion_review.md",
+      "size_bytes": 9626,
+      "sha256": "dfd25e45936c38c4cf38333bb1cc0ad2684f94661d298e0281ea3fbf8f0e93d9",
+      "git_blob_sha": "b9ced6b23c27a4df96ca721ad45375145433b7cc"
+    },
+    {
+      "path": "n1/research/stage41_ward_20261124/frontier_audit.json",
+      "size_bytes": 98575,
+      "sha256": "9a02062615a83ce66e03c082c7a8de061e7d9db2cb6f352295583c48e01d397e",
+      "git_blob_sha": "6d8dc580722e64594fbd2a750280151f58acfc17"
+    },
+    {
+      "path": "n1/research/stage41_ward_20261124/frontier_audit.md",
+      "size_bytes": 24778,
+      "sha256": "4cc042338487ea7f22c40304ce58d985ff56954185133468813f276b603763d5",
+      "git_blob_sha": "262a2382499b39d3a404168cf6a86c7dad6ab8b5"
+    },
+    {
+      "path": "n1/research/stage41_ward_20261124/mass/independent_review.md",
+      "size_bytes": 6069,
+      "sha256": "12433982960a52acb9f8e394f2456af437c21852a5779941eab6f7a573e5a5b6",
+      "git_blob_sha": "99c40e198359bd25a9184d21ed6328f05fd296cd"
+    },
+    {
+      "path": "n1/research/stage41_ward_20261124/mass/ordered_limit_separation.md",
+      "size_bytes": 12292,
+      "sha256": "aa66d83478fd950933cb2404a724788be2046acdaf8e92660d07dc63105b6912",
+      "git_blob_sha": "dd2e4c2235934d39fe77fcbc179fa676a7e36273"
+    },
+    {
+      "path": "n1/research/stage41_ward_20261124/mass/terminal_ward_algebra_certificate.json",
+      "size_bytes": 5370,
+      "sha256": "f645ba6a7d8ad17cef66c8b17d1fcc040e2e7c6fdd6f860f115fafa15608de10",
+      "git_blob_sha": "2fa0c9baed79975d06515b84b5dc65530f320790"
+    },
+    {
+      "path": "n1/research/stage41_ward_20261124/mass/terminal_ward_root_stability.md",
+      "size_bytes": 20029,
+      "sha256": "9147d7ea6864d03fc409ef03374ee8b5d2e41ec0ee8f36888ebe1e7a49053b81",
+      "git_blob_sha": "84eda33e5ca98db9aefcb8361030e9efc2cc6ecb"
+    },
+    {
+      "path": "n1/research/stage41_ward_20261124/mass/verify_terminal_ward_algebra.py",
+      "size_bytes": 18097,
+      "sha256": "cff233dfc34f21a2d2f0d0162f554ddab486f60157baf4aaf6696ad7bdeaf1ce",
+      "git_blob_sha": "68fc8a429c5935561a60f10ad5171bff522a3a52"
+    },
+    {
+      "path": "n1/research/stage41_ward_20261124/mass_marks/complete_mass_mark_bounds.md",
+      "size_bytes": 11087,
+      "sha256": "82d9a3fd43f5b66bb167e147f6bbe08fee37309909e790ebd0ead6d3cb6f0391",
+      "git_blob_sha": "be6aca4101d45a3e0580ba484cd4b27219efadf1"
+    },
+    {
+      "path": "n1/research/stage41_ward_20261124/mass_marks/complete_mass_marks_certificate.json",
+      "size_bytes": 1619,
+      "sha256": "31305f756294f94aeebc09c0ce43b45fb41a18182c0b8807ee2710fb6184fb18",
+      "git_blob_sha": "7dd622ae676546da73ce488a785dec1441afec88"
+    },
+    {
+      "path": "n1/research/stage41_ward_20261124/mass_marks/independent_review.md",
+      "size_bytes": 7820,
+      "sha256": "8b81bed5852cfe9724fc28d3e6d6b45ba761b3b80b8e6af1edf49b96aabcc985",
+      "git_blob_sha": "e8f0eccf6d4afcb3ce13460949767a58f2e17a51"
+    },
+    {
+      "path": "n1/research/stage41_ward_20261124/mass_marks/verify_complete_mass_marks.py",
+      "size_bytes": 7903,
+      "sha256": "bf34f390c22aaa9559e498dc24256bbd510cd79d51872958aef4d9d7aaae2167",
+      "git_blob_sha": "95fb235725fed01e0beca333c569bc39e71cecc2"
+    },
+    {
+      "path": "n1/research/stage41_ward_20261124/scalar/independent_review.md",
+      "size_bytes": 12965,
+      "sha256": "b20ccfd14a52b5fd6b212e44caaabc272be7d9d5bc4aef4bb150a3aa38195ca0",
+      "git_blob_sha": "eb849cbbafb5f8c56e3a9471225d267d12a55650"
+    },
+    {
+      "path": "n1/research/stage41_ward_20261124/scalar/stationary_action_certificate.json",
+      "size_bytes": 10312,
+      "sha256": "843db1d05bcbb7996439a19b300b7b595771dcaa7307da28b6d83f44ba24daf7",
+      "git_blob_sha": "823299401bf3b083cebd92e27ebe3620cc48558a"
+    },
+    {
+      "path": "n1/research/stage41_ward_20261124/scalar/stationary_action_remainder.md",
+      "size_bytes": 25799,
+      "sha256": "7de47f0fb665ed4b851003ce76007a31d417827a2352b02672b24f8af59866e7",
+      "git_blob_sha": "3b83aa8add80d385e0fa2dc8161e7995587aec4d"
+    },
+    {
+      "path": "n1/research/stage41_ward_20261124/scalar/verify_stationary_action.py",
+      "size_bytes": 17543,
+      "sha256": "804c8ba7325b8902e5430d29fe7a3a1fe6a14e6b278e73345dc18750a3304112",
+      "git_blob_sha": "0cd3833cff4d7c295c137543f495105b27fa33af"
+    },
+    {
+      "path": "n1/research/stage41_ward_20261124/sources/canonical_norm_ward_comparison.md",
+      "size_bytes": 25408,
+      "sha256": "777e387e73df57af26ab4f3b3371b395e7f26207be99ae4d4e7cd97c877b92ee",
+      "git_blob_sha": "199a36e0716d3f4803c012cdbc018e0fbc19f637"
+    },
+    {
+      "path": "n1/research/stage41_ward_20261124/sources/canonical_ward_comparison_certificate.json",
+      "size_bytes": 3724,
+      "sha256": "532130c1e049819c6a0ab83ea3446100e52f5e17a5ca326c39b47c8d3afddc29",
+      "git_blob_sha": "39b34984ca2b685f7da0d442398c07ce38e9da83"
+    },
+    {
+      "path": "n1/research/stage41_ward_20261124/sources/independent_review.md",
+      "size_bytes": 13711,
+      "sha256": "912330b16625246f7540074c5d82b32704e6d40ca258a2c62ffec71c0c4ecfd1",
+      "git_blob_sha": "5b41fc84c95dcf8c9644241600c5ec55ab5ddc88"
+    },
+    {
+      "path": "n1/research/stage41_ward_20261124/sources/verify_canonical_ward_comparison.py",
+      "size_bytes": 23698,
+      "sha256": "d7d17edf767d37720cf5670dce99a04c0ec888c354b39877173f469bf4ff37aa",
+      "git_blob_sha": "8cac031f80992fe459072f4bffe32c76e37cd953"
+    },
+    {
+      "path": "n1/research/stage41_ward_20261124/work_packet.md",
+      "size_bytes": 1438,
+      "sha256": "fc0d14f9bf4ffcfdd6c39f635cbb8d9f93cadfb86b9e7d95fd38f9d34f81ac6e",
+      "git_blob_sha": "8e4f0f56a45204099dee7100ea48bd3150f687de"
+    }
+  ]
+}

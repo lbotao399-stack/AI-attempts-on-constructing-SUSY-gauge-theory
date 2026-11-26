@@ -1,0 +1,149 @@
+{
+  "all_compact_history": {
+    "all_fundamental_plaquettes_checked": 39852,
+    "all_grouped_fine_site_entries_checked": 6561,
+    "coisometry_checked_on_all_internal_coordinates": 12,
+    "constant_color_row_sum": [
+      "0",
+      "0",
+      "81"
+    ],
+    "fine_periods": [
+      9,
+      9,
+      9,
+      9
+    ],
+    "fine_sites": 6561,
+    "first_interlevel_defect_counts": {
+      "0": 216,
+      "3": 81,
+      "4": 27
+    },
+    "first_interlevel_total_chord_square": 351,
+    "full_fine_spinor_color_coordinates": 78732,
+    "grouped_contact": "4/9",
+    "grouped_lift": "1/4",
+    "intermediate_periods": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "intermediate_sites": 81,
+    "original_first_forest_edges_checked": 26244,
+    "terminal_interlevel_words_checked": 4,
+    "terminal_periods": [
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "arithmetic": "Python integers and Fraction; exact Q(sqrt(3)) and Gaussian integers",
+  "author": "ChatGPT GPT-6 Astra Pro, background/locality agent",
+  "complete_source_polynomial": {
+    "canonical_source_masks_per_parameter_case": 4096,
+    "complete_local_spinor_color_dimension": 12,
+    "empty_coefficient": "m^6",
+    "full_source_coefficients_checked": 49152,
+    "identity": "Full reference Gaussian times its exact opposite quadratic equals the unnormalized physical polynomial, also at m=0.",
+    "nonsingular_reference_scalars": [
+      "1",
+      "2",
+      "3"
+    ],
+    "physical_masses": [
+      "0",
+      "1/2592",
+      "-1/2592",
+      "2/7"
+    ],
+    "saturated_coefficient_in_original_orientation": "-1",
+    "scope": "Complete twelve-coordinate coefficient identity, not enumeration of the full 9^4 exterior algebra."
+  },
+  "date": "2026-11-24",
+  "date_timezone": "America/Los_Angeles",
+  "fermionic_and_overlap_tree_counts": {
+    "enumerated_trees": [
+      {
+        "all_labelled_trees": 1,
+        "incidence_factorial_sum": 1,
+        "rooted_child_factorial_sum": 1,
+        "vertices": 2
+      },
+      {
+        "all_labelled_trees": 3,
+        "incidence_factorial_sum": 6,
+        "rooted_child_factorial_sum": 4,
+        "vertices": 3
+      },
+      {
+        "all_labelled_trees": 16,
+        "incidence_factorial_sum": 72,
+        "rooted_child_factorial_sum": 30,
+        "vertices": 4
+      },
+      {
+        "all_labelled_trees": 125,
+        "incidence_factorial_sum": 1320,
+        "rooted_child_factorial_sum": 336,
+        "vertices": 5
+      },
+      {
+        "all_labelled_trees": 1296,
+        "incidence_factorial_sum": 32760,
+        "rooted_child_factorial_sum": 5040,
+        "vertices": 6
+      },
+      {
+        "all_labelled_trees": 16807,
+        "incidence_factorial_sum": 1028160,
+        "rooted_child_factorial_sum": 95040,
+        "vertices": 7
+      }
+    ],
+    "exact_rational_charge_cases": 3
+  },
+  "full_cell_history_path_counts": [
+    {
+      "L": 3,
+      "all_cell_positions": 81,
+      "k": 1,
+      "maximum_actual_history_edges": 8,
+      "maximum_interlevel_error_coefficient": 0,
+      "maximum_unfolded_edges": 8
+    },
+    {
+      "L": 9,
+      "all_cell_positions": 6561,
+      "k": 2,
+      "maximum_actual_history_edges": 16,
+      "maximum_interlevel_error_coefficient": 8,
+      "maximum_unfolded_edges": 32
+    },
+    {
+      "L": 27,
+      "all_cell_positions": 531441,
+      "k": 3,
+      "maximum_actual_history_edges": 24,
+      "maximum_interlevel_error_coefficient": 40,
+      "maximum_unfolded_edges": 104
+    }
+  ],
+  "full_pinned_wilson_action": {
+    "charged_zero_directions_with_every_spinor_retained": 8,
+    "clifford_entries_checked": 256,
+    "exact_zero_direction_coordinate_equations": 629856,
+    "full_fine_constant_test_directions": 12,
+    "full_wilson_complex_matrix_action_entries_checked": 944784,
+    "physical_grouped_precision_on_these_directions": "zero",
+    "scope": "Full-operator test directions; no coordinates or sources are removed."
+  },
+  "human_operator": "Li Botao",
+  "input_commit": "8316bf4e302d1e3c734f433907e174c983628666",
+  "issue": 91,
+  "scientific_scope": "Finite identities and complete declared test families only. The analytic all-volume gap and coefficient/forest estimates are separate proofs. No scalar history precision, generated input admission, physical denominator or milestone closure is certified.",
+  "task": "stage45-energy-rough-20261124",
+  "verifier_sha256": "1678275f21d8ca47e9bffa2e10c4f452fdf796dfdff05e556ac6b1cfecc3fd3b"
+}

@@ -1,0 +1,119 @@
+{
+  "task_id": "stage45-mean-row-20261124",
+  "issue": 83,
+  "parent_issue": 72,
+  "human_operator": "Li Botao",
+  "ai_system": "ChatGPT GPT-6 Astra Pro",
+  "date": "2026-11-24",
+  "timezone": "America/Los_Angeles",
+  "route": "wilson_majorana",
+  "input_commit": "dc83e119eb1fd5ed4f85ca69f6e56087546cc824",
+  "input_tree": "d981585c0d3f04f38ff74783b019e559af300e13",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "commands": [
+    {
+      "command": "python3 -I -B n1/research/stage45_mean_row_20261124/background/verify_thermal_row_exact.py",
+      "exit_code": 0,
+      "stdout": "{\n  \"task_id\": \"stage45-mean-row-20261124\",\n  \"issue\": 83,\n  \"input_commit\": \"dc83e119eb1fd5ed4f85ca69f6e56087546cc824\",\n  \"pr73_commit\": \"666f5a0dbfa2b79e97d8958f76fa791bce7504b5\",\n  \"human_operator\": \"Li Botao\",\n  \"ai_author\": \"ChatGPT GPT-6 Astra Pro, background-locality agent\",\n  \"arithmetic\": \"Python unbounded integers and fractions.Fraction only\",\n  \"candidate_file_sha256\": \"e4ddf46023c62ab7c0aad653bb3d54e19532cce1cc9c396d223e566ae105f376\",\n  \"candidate_raw_sha256\": \"46148569d628d55c82448ea3e0a76c651be75f5a952012e08767c0377e8cab33\",\n  \"pinned_gamma_charge_identities\": true,\n  \"complete_cell_modes_checked\": 81,\n  \"fine_sites\": 20736,\n  \"coarse_sites\": 256,\n  \"spin_components_per_site\": 4,\n  \"color_components_per_site\": 3,\n  \"full_complex_rows_checked\": 248832,\n  \"full_real_integer_residual_entries_checked\": 497664,\n  \"retained_coarse_test_components_checked\": 3072,\n  \"all_retained_test_component_moduli_at_most_one\": true,\n  \"all_retained_test_components_nonzero\": true,\n  \"internal_positive_links_fixed\": 55296,\n  \"directed_temporal_seam_hops\": 3456,\n  \"physical_candidate_denominator\": 3145776,\n  \"physical_residual_denominator\": 509615712,\n  \"residual_squared_integer_numerator\": 195450037992,\n  \"residual_integer_component_maximum\": 2206,\n  \"residual_sqrt_integer_ceiling\": 442098,\n  \"residual_hilbert_norm_upper\": \"2729/3145776\",\n  \"full_solution_error_upper\": \"2729/1572888\",\n  \"selected_candidate_real_value\": \"1904363/3145776\",\n  \"selected_exact_solution_real_lower\": \"1898905/3145776\",\n  \"selected_exact_solution_exceeds_7_over_12\": true,\n  \"canonical_physical_mean_row_lower\": \"7*sqrt(3)/12\",\n  \"square_of_claimed_lower_bound\": \"49/48\",\n  \"strictly_greater_than_one\": true,\n  \"verifier_sha256\": \"8523d4d188aae4f18b44682a5ccce2549409a834e1e88fb97d71f3ea87d35e17\",\n  \"scope\": \"Exact finite first-step canonical-row obstruction on the full thermal 12^4 Wilson system at m=0 and a cell-tree-preserving flat pure gauge. No C15 no-go, invariant block-row obstruction, all-volume upper bound, physical source normalization, or score change.\"\n}\n"
+    },
+    {
+      "command": "python3 -I -B n1/research/stage45_mean_row_20261124/sources/verify_source_norm_obstructions.py --check",
+      "exit_code": 0,
+      "stdout": "{\"binomial_checks\": 1648, \"certificate\": \"source_norm_obstructions_certificate.json\", \"complete_car_matrices\": 144, \"complete_wedge_coefficients\": 22620, \"histories\": 9840, \"precision_coordinate_equalities\": 34992, \"status\": \"passed\", \"wilson_coordinate_equalities\": 34992}\n"
+    },
+    {
+      "command": "python3 -I -B n1/milestones/manage.py check",
+      "exit_code": 0,
+      "stdout": "{\"valid\": true, \"milestones\": 75, \"total_points\": 100, \"route_scores\": {\"native_original\": 25, \"native_corners\": 26, \"wilson_majorana\": 40}, \"main_only_route_scores\": {\"native_original\": 20, \"native_corners\": 21, \"wilson_majorana\": 0}, \"headline\": 40, \"cross_route_coverage\": 40}\n"
+    },
+    {
+      "command": "python3 -I -B coordination/manage.py check",
+      "exit_code": 0,
+      "stdout": "Coordination check passed: 13 tasks, 13 PR snapshots, pinned assessment intact. No scientific proof certification.\n"
+    }
+  ],
+  "source_integrity": {
+    "base_inherited_blob_count": 621,
+    "baseline_non_pdf_files": 620,
+    "baseline_files_unchanged_except_prepared_coordination": 618,
+    "prepared_integration_changes": [
+      "COORDINATION.md",
+      "coordination/tasks.json"
+    ],
+    "monograph": "not read or modified",
+    "prior_evidence_records": 542,
+    "frozen_milestones": 75,
+    "frozen_route_records": 225,
+    "frozen_core_sha256": "0c0056bd5155cd9e9f9f86e0c83ae608388f4a18d7750526cb9a2856b974f68d"
+  },
+  "scores": {
+    "native_original": 25,
+    "native_corners": 26,
+    "wilson_majorana": 40
+  },
+  "files": [
+    {
+      "path": "n1/research/stage45_mean_row_20261124/README.md",
+      "bytes": 7926,
+      "git_blob_sha": "0ae9653125b0d4237c1d44b0d328f9facc669044",
+      "sha256": "c83305c9c5b6c699893144ac47a9379ff6e940ef7a6903558e4fc5b1a5217f65"
+    },
+    {
+      "path": "n1/research/stage45_mean_row_20261124/background/generate_thermal_row_candidate.py",
+      "bytes": 6961,
+      "git_blob_sha": "5499e4f2c24909ee90b6db652a381eaf0df43558",
+      "sha256": "a7352a13b9ba81851d8d46f4193b797102915e00cea812b174a3de7fe903dfa5"
+    },
+    {
+      "path": "n1/research/stage45_mean_row_20261124/background/thermal_canonical_mean_row.md",
+      "bytes": 20586,
+      "git_blob_sha": "b30b8ae5fa5f4d30a82aa76056dd26e73d18c28e",
+      "sha256": "35ce8f21abca9d473511a8ef4b28ffafad9781ac70a528c60665ef43a63f20de"
+    },
+    {
+      "path": "n1/research/stage45_mean_row_20261124/background/thermal_row_exact_certificate.json",
+      "bytes": 2065,
+      "git_blob_sha": "49bcdd0eec5f793530cf01bf3b1fc5afb600d1c6",
+      "sha256": "cc028f3018d9fcde1cd52b972ff5cde13178be8a9c27153e012488c0854012de"
+    },
+    {
+      "path": "n1/research/stage45_mean_row_20261124/background/thermal_row_rational_candidate.json",
+      "bytes": 1198217,
+      "git_blob_sha": "3221cf9f3a123708f178a1cd27edc524ab11c403",
+      "sha256": "e4ddf46023c62ab7c0aad653bb3d54e19532cce1cc9c396d223e566ae105f376"
+    },
+    {
+      "path": "n1/research/stage45_mean_row_20261124/background/verify_thermal_row_exact.py",
+      "bytes": 14691,
+      "git_blob_sha": "338da320ccafa97230ad89decfffb50b7f19936e",
+      "sha256": "8523d4d188aae4f18b44682a5ccce2549409a834e1e88fb97d71f3ea87d35e17"
+    },
+    {
+      "path": "n1/research/stage45_mean_row_20261124/reviews/scope_review.md",
+      "bytes": 14773,
+      "git_blob_sha": "f517b92c831d7e88b58778a239eddcb3c597a1eb",
+      "sha256": "6c447ff6f251e491c867dcdeb2838feaad882396485ff3b54214ea03960f4167"
+    },
+    {
+      "path": "n1/research/stage45_mean_row_20261124/sources/source_norm_obstructions.md",
+      "bytes": 23275,
+      "git_blob_sha": "b574772ce6a51f569c2ac2f8242feac4e726e143",
+      "sha256": "20bd10bb0cdf60792a1bdbdc6fdfe3f041f24d142147c005cb4797493ff60c2c"
+    },
+    {
+      "path": "n1/research/stage45_mean_row_20261124/sources/source_norm_obstructions_certificate.json",
+      "bytes": 5732,
+      "git_blob_sha": "912c0a24124d35ada6dec8382b7c138fb622caa2",
+      "sha256": "6a2f795acab1eebc8ac5b8187c29ac705c7364d9b26e32afa4a3a953935be1ab"
+    },
+    {
+      "path": "n1/research/stage45_mean_row_20261124/sources/verify_source_norm_obstructions.py",
+      "bytes": 21407,
+      "git_blob_sha": "8ef242f3ba992464768d4fa7ca7be9198c2a6d3c",
+      "sha256": "86532bde6300a5af479f860513247368e7858cca6a8e79e3769ad8e6db69a099"
+    }
+  ],
+  "scope": "A complete finite thermal Wilson residual proves failure of the specified canonical mean-row contraction. Written proofs and separate AI review establish the stated nearby domain, global Hilbert mean witness, abstract transfer counterexample and qualified norm comparisons. No interacting critical trajectory, Wilson average-sign divergence, full C14/C15 closure or added score is claimed.",
+  "manifest_scope": "Hashes cover the ten listed frozen proof/program/candidate/certificate/review files. This manifest does not hash itself. Subsequent evidence/coordination integration and its provenance review are recorded separately."
+}

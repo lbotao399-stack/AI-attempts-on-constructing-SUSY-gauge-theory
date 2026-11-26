@@ -1,0 +1,15 @@
+{
+  "arithmetic": "exact rational complex SymPy",
+  "coherent_modes_in_review_specimen": 3,
+  "complete_source_coefficients": 8,
+  "full_fock_dimension_in_review_specimen": 8,
+  "inverse_conjugation_car_identities": 9,
+  "one_particle_matrix_is_nonreal_hermitian": true,
+  "pairing_is_nonreal_skew_and_noncommuting": true,
+  "proof_sha256": "64878b8b104f2fb50bb86ee2108def0a451ca90deca360361dc779c6c8ca8119",
+  "reviewer": "ChatGPT GPT-6 Astra Pro, bottleneck_audit",
+  "scope": "Independent finite complex-convention check only; no physical lattice, full-site substitute, analytic uniformity or score assertion.",
+  "status": "passed",
+  "three_positive_factors_trace": "1 + I",
+  "verifier_sha256": "ff5098c15b5cb0eca83500efbdbab486a30197c0c686417c59cd5fae0df8a3ff"
+}

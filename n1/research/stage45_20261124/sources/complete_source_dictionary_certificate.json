@@ -1,0 +1,73 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, source subagent /root/quartic",
+  "human_operator": "Li Botao",
+  "scope": "Exact finite source and complete-alias checks; no interacting or critical-mass proof.",
+  "source_dictionary": {
+    "universal_charge_pair_checks": [
+      {
+        "blocking_factor": 3,
+        "contact": "1/3",
+        "physical_scaling_test": "2/5",
+        "universal_forward_kernel_identity": true,
+        "actual_C10_density_translation": true,
+        "original_contact_sign": "positive only after the final Berezin translation"
+      },
+      {
+        "blocking_factor": 9,
+        "contact": "4/9",
+        "physical_scaling_test": "2/5",
+        "universal_forward_kernel_identity": true,
+        "actual_C10_density_translation": true,
+        "original_contact_sign": "positive only after the final Berezin translation"
+      },
+      {
+        "blocking_factor": 27,
+        "contact": "13/27",
+        "physical_scaling_test": "2/5",
+        "universal_forward_kernel_identity": true,
+        "actual_C10_density_translation": true,
+        "original_contact_sign": "positive only after the final Berezin translation"
+      },
+      {
+        "blocking_factor": 81,
+        "contact": "40/81",
+        "physical_scaling_test": "2/5",
+        "universal_forward_kernel_identity": true,
+        "actual_C10_density_translation": true,
+        "original_contact_sign": "positive only after the final Berezin translation"
+      }
+    ],
+    "complete_Majorana_extension": {
+      "charge_pairs": 6,
+      "Majorana_coordinates": 12,
+      "source_monomials_in_full_tensor_identity": 4096,
+      "reason": "The six exact pair identities tensor without omitting any pair or degree."
+    }
+  },
+  "full_alias_checks": [
+    {
+      "grouping": 3,
+      "coarse_temporal_momentum": "0",
+      "all_aliases": 81,
+      "spinor_coordinates": 4,
+      "adjoint_colors": 3,
+      "complete_operator_dimension": 972,
+      "all_full_block_inverse_residuals_zero": true,
+      "conditional_Hilbert_Schmidt_square": "127516/1365",
+      "mean_Hilbert_Schmidt_square": "36",
+      "physical_zero_kept": true
+    },
+    {
+      "grouping": 3,
+      "coarse_temporal_momentum": "pi",
+      "all_aliases": 81,
+      "spinor_coordinates": 4,
+      "adjoint_colors": 3,
+      "complete_operator_dimension": 972,
+      "all_full_block_inverse_residuals_zero": true,
+      "conditional_Hilbert_Schmidt_square": "333400828660/3697104411",
+      "mean_Hilbert_Schmidt_square": "44/3",
+      "physical_zero_kept": false
+    }
+  ]
+}

@@ -1,0 +1,675 @@
+{
+  "ai_author": "ChatGPT GPT-6 Astra Pro",
+  "arithmetic": "Python standard-library integers and Fraction; no floating point",
+  "complete_cycle_controls": {
+    "case_count": 18,
+    "cases": [
+      {
+        "complete_coordinate_count": 36,
+        "determinant_of_I_minus_adjacency_over_8": "42391158275216203514294433201/79228162514264337593543950336",
+        "holonomy": "identity",
+        "log_determinant_coefficients_by_positive_degree": [
+          "0",
+          "-9/16",
+          "-3/64",
+          "-27/2048",
+          "-9/4096",
+          "-33/65536",
+          "-27/262144",
+          "-387/16777216"
+        ],
+        "period": 3,
+        "temporal_character": 1,
+        "traces_by_degree": [
+          36,
+          0,
+          72,
+          72,
+          216,
+          360,
+          792,
+          1512,
+          3096
+        ]
+      },
+      {
+        "complete_coordinate_count": 36,
+        "determinant_of_I_minus_adjacency_over_8": "668442068516543946213681/1208925819614629174706176",
+        "holonomy": "quarter_turn",
+        "log_determinant_coefficients_by_positive_degree": [
+          "0",
+          "-9/16",
+          "-1/64",
+          "-27/2048",
+          "-3/4096",
+          "-29/65536",
+          "-9/262144",
+          "-291/16777216"
+        ],
+        "period": 3,
+        "temporal_character": 1,
+        "traces_by_degree": [
+          36,
+          0,
+          72,
+          24,
+          216,
+          120,
+          696,
+          504,
+          2328
+        ]
+      },
+      {
+        "complete_coordinate_count": 36,
+        "determinant_of_I_minus_adjacency_over_8": "45264087464687817028906640625/79228162514264337593543950336",
+        "holonomy": "half_turn",
+        "log_determinant_coefficients_by_positive_degree": [
+          "0",
+          "-9/16",
+          "1/64",
+          "-27/2048",
+          "3/4096",
+          "-33/65536",
+          "9/262144",
+          "-387/16777216"
+        ],
+        "period": 3,
+        "temporal_character": 1,
+        "traces_by_degree": [
+          36,
+          0,
+          72,
+          -24,
+          216,
+          -120,
+          792,
+          -504,
+          3096
+        ]
+      },
+      {
+        "complete_coordinate_count": 36,
+        "determinant_of_I_minus_adjacency_over_8": "46772761567521097265869140625/79228162514264337593543950336",
+        "holonomy": "identity",
+        "log_determinant_coefficients_by_positive_degree": [
+          "0",
+          "-9/16",
+          "3/64",
+          "-27/2048",
+          "9/4096",
+          "-33/65536",
+          "27/262144",
+          "-387/16777216"
+        ],
+        "period": 3,
+        "temporal_character": -1,
+        "traces_by_degree": [
+          36,
+          0,
+          72,
+          -72,
+          216,
+          -360,
+          792,
+          -1512,
+          3096
+        ]
+      },
+      {
+        "complete_coordinate_count": 36,
+        "determinant_of_I_minus_adjacency_over_8": "690721568546274066300625/1208925819614629174706176",
+        "holonomy": "quarter_turn",
+        "log_determinant_coefficients_by_positive_degree": [
+          "0",
+          "-9/16",
+          "1/64",
+          "-27/2048",
+          "3/4096",
+          "-29/65536",
+          "9/262144",
+          "-291/16777216"
+        ],
+        "period": 3,
+        "temporal_character": -1,
+        "traces_by_degree": [
+          36,
+          0,
+          72,
+          -24,
+          216,
+          -120,
+          696,
+          -504,
+          2328
+        ]
+      },
+      {
+        "complete_coordinate_count": 36,
+        "determinant_of_I_minus_adjacency_over_8": "43804076247523026380583500625/79228162514264337593543950336",
+        "holonomy": "half_turn",
+        "log_determinant_coefficients_by_positive_degree": [
+          "0",
+          "-9/16",
+          "-1/64",
+          "-27/2048",
+          "-3/4096",
+          "-33/65536",
+          "-9/262144",
+          "-387/16777216"
+        ],
+        "period": 3,
+        "temporal_character": -1,
+        "traces_by_degree": [
+          36,
+          0,
+          72,
+          24,
+          216,
+          120,
+          792,
+          504,
+          3096
+        ]
+      },
+      {
+        "complete_coordinate_count": 48,
+        "determinant_of_I_minus_adjacency_over_8": "129746337890625/281474976710656",
+        "holonomy": "identity",
+        "log_determinant_coefficients_by_positive_degree": [
+          "0",
+          "-3/4",
+          "0",
+          "-3/128",
+          "0",
+          "-1/1024",
+          "0",
+          "-3/65536",
+          "0",
+          "-3/1310720"
+        ],
+        "period": 4,
+        "temporal_character": 1,
+        "traces_by_degree": [
+          48,
+          0,
+          96,
+          0,
+          384,
+          0,
+          1536,
+          0,
+          6144,
+          0,
+          24576
+        ]
+      },
+      {
+        "complete_coordinate_count": 48,
+        "determinant_of_I_minus_adjacency_over_8": "9388235066701080838782729650625/20282409603651670423947251286016",
+        "holonomy": "quarter_turn",
+        "log_determinant_coefficients_by_positive_degree": [
+          "0",
+          "-3/4",
+          "0",
+          "-5/256",
+          "0",
+          "-3/4096",
+          "0",
+          "-33/1048576",
+          "0",
+          "-61/41943040"
+        ],
+        "period": 4,
+        "temporal_character": 1,
+        "traces_by_degree": [
+          48,
+          0,
+          96,
+          0,
+          320,
+          0,
+          1152,
+          0,
+          4224,
+          0,
+          15616
+        ]
+      },
+      {
+        "complete_coordinate_count": 48,
+        "determinant_of_I_minus_adjacency_over_8": "36825795538451253981316850625/79228162514264337593543950336",
+        "holonomy": "half_turn",
+        "log_determinant_coefficients_by_positive_degree": [
+          "0",
+          "-3/4",
+          "0",
+          "-1/64",
+          "0",
+          "-1/2048",
+          "0",
+          "-5/262144",
+          "0",
+          "-9/10485760"
+        ],
+        "period": 4,
+        "temporal_character": 1,
+        "traces_by_degree": [
+          48,
+          0,
+          96,
+          0,
+          256,
+          0,
+          768,
+          0,
+          2560,
+          0,
+          9216
+        ]
+      },
+      {
+        "complete_coordinate_count": 48,
+        "determinant_of_I_minus_adjacency_over_8": "620412660965527688188300451573157121/1329227995784915872903807060280344576",
+        "holonomy": "identity",
+        "log_determinant_coefficients_by_positive_degree": [
+          "0",
+          "-3/4",
+          "0",
+          "-3/256",
+          "0",
+          "-1/4096",
+          "0",
+          "-3/524288",
+          "0",
+          "-3/20971520"
+        ],
+        "period": 4,
+        "temporal_character": -1,
+        "traces_by_degree": [
+          48,
+          0,
+          96,
+          0,
+          192,
+          0,
+          384,
+          0,
+          768,
+          0,
+          1536
+        ]
+      },
+      {
+        "complete_coordinate_count": 48,
+        "determinant_of_I_minus_adjacency_over_8": "158165758928961198420254987838328646401/340282366920938463463374607431768211456",
+        "holonomy": "quarter_turn",
+        "log_determinant_coefficients_by_positive_degree": [
+          "0",
+          "-3/4",
+          "0",
+          "-1/64",
+          "0",
+          "-1/2048",
+          "0",
+          "-19/1048576",
+          "0",
+          "-31/41943040"
+        ],
+        "period": 4,
+        "temporal_character": -1,
+        "traces_by_degree": [
+          48,
+          0,
+          96,
+          0,
+          256,
+          0,
+          768,
+          0,
+          2432,
+          0,
+          7936
+        ]
+      },
+      {
+        "complete_coordinate_count": 48,
+        "determinant_of_I_minus_adjacency_over_8": "2185866444004062890625/4722366482869645213696",
+        "holonomy": "half_turn",
+        "log_determinant_coefficients_by_positive_degree": [
+          "0",
+          "-3/4",
+          "0",
+          "-5/256",
+          "0",
+          "-3/4096",
+          "0",
+          "-17/524288",
+          "0",
+          "-33/20971520"
+        ],
+        "period": 4,
+        "temporal_character": -1,
+        "traces_by_degree": [
+          48,
+          0,
+          96,
+          0,
+          320,
+          0,
+          1152,
+          0,
+          4352,
+          0,
+          16896
+        ]
+      },
+      {
+        "complete_coordinate_count": 60,
+        "determinant_of_I_minus_adjacency_over_8": "143105203601598475655126635562744390037407955932721/374144419156711147060143317175368453031918731001856",
+        "holonomy": "identity",
+        "log_determinant_coefficients_by_positive_degree": [
+          "0",
+          "-15/16",
+          "0",
+          "-45/2048",
+          "-3/4096",
+          "-25/32768",
+          "-15/262144",
+          "-525/16777216",
+          "-15/4194304",
+          "-381/268435456",
+          "-225/1073741824",
+          "-1185/17179869184"
+        ],
+        "period": 5,
+        "temporal_character": 1,
+        "traces_by_degree": [
+          60,
+          0,
+          120,
+          0,
+          360,
+          120,
+          1200,
+          840,
+          4200,
+          4320,
+          15240,
+          19800,
+          56880
+        ]
+      },
+      {
+        "complete_coordinate_count": 60,
+        "determinant_of_I_minus_adjacency_over_8": "2184767504009334519506094965910618795347325681/5708990770823839524233143877797980545530986496",
+        "holonomy": "quarter_turn",
+        "log_determinant_coefficients_by_positive_degree": [
+          "0",
+          "-15/16",
+          "0",
+          "-45/2048",
+          "-1/4096",
+          "-25/32768",
+          "-5/262144",
+          "-525/16777216",
+          "-5/4194304",
+          "-377/268435456",
+          "-75/1073741824",
+          "-1145/17179869184"
+        ],
+        "period": 5,
+        "temporal_character": 1,
+        "traces_by_degree": [
+          60,
+          0,
+          120,
+          0,
+          360,
+          40,
+          1200,
+          280,
+          4200,
+          1440,
+          15080,
+          6600,
+          54960
+        ]
+      },
+      {
+        "complete_coordinate_count": 60,
+        "determinant_of_I_minus_adjacency_over_8": "143256677738096257853758320666623175144195556640625/374144419156711147060143317175368453031918731001856",
+        "holonomy": "half_turn",
+        "log_determinant_coefficients_by_positive_degree": [
+          "0",
+          "-15/16",
+          "0",
+          "-45/2048",
+          "1/4096",
+          "-25/32768",
+          "5/262144",
+          "-525/16777216",
+          "5/4194304",
+          "-381/268435456",
+          "75/1073741824",
+          "-1185/17179869184"
+        ],
+        "period": 5,
+        "temporal_character": 1,
+        "traces_by_degree": [
+          60,
+          0,
+          120,
+          0,
+          360,
+          -40,
+          1200,
+          -280,
+          4200,
+          -1440,
+          15240,
+          -6600,
+          56880
+        ]
+      },
+      {
+        "complete_coordinate_count": 60,
+        "determinant_of_I_minus_adjacency_over_8": "143332474920427355314486208953894674777984619140625/374144419156711147060143317175368453031918731001856",
+        "holonomy": "identity",
+        "log_determinant_coefficients_by_positive_degree": [
+          "0",
+          "-15/16",
+          "0",
+          "-45/2048",
+          "3/4096",
+          "-25/32768",
+          "15/262144",
+          "-525/16777216",
+          "15/4194304",
+          "-381/268435456",
+          "225/1073741824",
+          "-1185/17179869184"
+        ],
+        "period": 5,
+        "temporal_character": -1,
+        "traces_by_degree": [
+          60,
+          0,
+          120,
+          0,
+          360,
+          -120,
+          1200,
+          -840,
+          4200,
+          -4320,
+          15240,
+          -19800,
+          56880
+        ]
+      },
+      {
+        "complete_coordinate_count": 60,
+        "determinant_of_I_minus_adjacency_over_8": "2185923465626392280013546014424278203369140625/5708990770823839524233143877797980545530986496",
+        "holonomy": "quarter_turn",
+        "log_determinant_coefficients_by_positive_degree": [
+          "0",
+          "-15/16",
+          "0",
+          "-45/2048",
+          "1/4096",
+          "-25/32768",
+          "5/262144",
+          "-525/16777216",
+          "5/4194304",
+          "-377/268435456",
+          "75/1073741824",
+          "-1145/17179869184"
+        ],
+        "period": 5,
+        "temporal_character": -1,
+        "traces_by_degree": [
+          60,
+          0,
+          120,
+          0,
+          360,
+          -40,
+          1200,
+          -280,
+          4200,
+          -1440,
+          15080,
+          -6600,
+          54960
+        ]
+      },
+      {
+        "complete_coordinate_count": 60,
+        "determinant_of_I_minus_adjacency_over_8": "143180920638885559473231817916084271932656494140625/374144419156711147060143317175368453031918731001856",
+        "holonomy": "half_turn",
+        "log_determinant_coefficients_by_positive_degree": [
+          "0",
+          "-15/16",
+          "0",
+          "-45/2048",
+          "-1/4096",
+          "-25/32768",
+          "-5/262144",
+          "-525/16777216",
+          "-5/4194304",
+          "-381/268435456",
+          "-75/1073741824",
+          "-1185/17179869184"
+        ],
+        "period": 5,
+        "temporal_character": -1,
+        "traces_by_degree": [
+          60,
+          0,
+          120,
+          0,
+          360,
+          40,
+          1200,
+          280,
+          4200,
+          1440,
+          15240,
+          6600,
+          56880
+        ]
+      }
+    ],
+    "closed_trace_coefficients": 180,
+    "endpoint_covariance_entries": 43200,
+    "first_nonzero_winding_differences": 12,
+    "full_determinant_evaluations": 36,
+    "positive_gap_gram_entries": 43200,
+    "scope": "Exact covariant cycle controls, not a physical four-dimensional Wilson computation. Full 4-spinor times 3-color tensors are retained."
+  },
+  "human_operator": "Li Botao",
+  "input_commit": "8316bf4e302d1e3c734f433907e174c983628666",
+  "input_tree": "14cf174860b37f6849d2dcc1cd18ddabf35d5ee9",
+  "issue": 91,
+  "lacunary_controls": {
+    "distinct_rational_arguments": 16,
+    "factor": 29160,
+    "finite_lacunary_controls": 208,
+    "geometric_sums": 65,
+    "positive_series_controls": 208,
+    "scope": "Exact rational lower polynomials for exp, and exact finite geometric sums; no floating-point exponential is used."
+  },
+  "limits": [
+    "Finite controls do not prove cutoff or scale uniformity.",
+    "Cycle controls are not an additional physical Wilson calculation.",
+    "No source degree is discarded by the analytic theorem; this program does not claim a new finite physical source certificate.",
+    "The generated off-flat scalar and complete radius-H interaction envelopes remain separate missing estimates.",
+    "No C14 or C15 completion or score change is asserted."
+  ],
+  "parent_issue": 72,
+  "proof_sha256": {
+    "complete_terminal_energy_bound.md": "d9bbe944c3b4e23917ce0f5ee2bf9a791d66f5aecda69339a3550ee3160970a1",
+    "gaussian_holonomy_factor.md": "60bcd3095a0cfd7c8ddcf63f3324c78c9cd2cf1c2db01e56c86ed8fec9e64adf"
+  },
+  "status": "all finite exact checks passed",
+  "task": "stage45-energy-rough-20261124",
+  "task_date": "2026-11-24",
+  "terminal_weight_controls": {
+    "bounded_multiplier_cases": 12320,
+    "cases_with_negative_scalar": 6600,
+    "cases_with_zero_scalar": 6600,
+    "energy_moment_critical_point_signs": 90,
+    "scope": "Finite signed scalar controls for the unnormalized event/error estimate; not physical partition functions. Zero and negative scalar values are retained."
+  },
+  "verifier_sha256": "bcab1623202c16a3cf3bc260227e83770e2b262d13176f25dbce2a5e7eae45ea",
+  "winding_support_controls": {
+    "all_words": 149796,
+    "closed_words": 4376,
+    "nonzero_winding_words": 3668,
+    "period_cases": [
+      {
+        "closed_words_through_length_five": 2829,
+        "nonzero_winding_words_through_length_five": 2652,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "closed_words_through_length_five": 657,
+        "nonzero_winding_words_through_length_five": 480,
+        "periods": [
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "closed_words_through_length_five": 705,
+        "nonzero_winding_words_through_length_five": 528,
+        "periods": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      {
+        "closed_words_through_length_five": 185,
+        "nonzero_winding_words_through_length_five": 8,
+        "periods": [
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    ],
+    "scope": "Every directed four-dimensional word through length five.",
+    "shortest_period_equal_support_cases": 158
+  }
+}

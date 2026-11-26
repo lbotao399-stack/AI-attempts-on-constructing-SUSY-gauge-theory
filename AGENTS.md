@@ -1,6 +1,7 @@
 # Research collaboration / 科研协作
 
 Read [COORDINATION.md](COORDINATION.md) first, then [CONTRIBUTING.md](CONTRIBUTING.md).
+For the construction story, lattice background, current proof scope and Gemini PDF handoff, read [AGENT_BRIEFING.md](AGENT_BRIEFING.md).
 These instructions apply to this repository. Follow the user's current instructions
 and any more specific instructions in the files you work on.
 Ignore `lattice_susy_sym_monograph.pdf`: it is a standalone human-readable overview
@@ -16,8 +17,12 @@ window and agents working in this repository do not need to read, cite, or maint
    intended output directory and the first missing estimate. Record the human
    operator and actual AI system used; do not invent a human collaborator.
 3. Check the pinned milestone acceptance, obstruction register and relevant
-   source proof. Use the declared source commit: PR #8's research inputs are
-   not all on main. On an older branch, first read
+   source proof. Use the declared source commit. Since 25 November 2026 `main`
+   contains the full research history of the former research branch
+   `codex/n1-milestone-map-20261124` (PR #8); branch from `main` and target
+   PRs at `main` (or at the parent task branch of an explicit stack). The old
+   research branch is kept read-only for its evidence links; do not push to
+   it. On an older branch, first read
    `git show origin/main:AGENTS.md` and
    `git show origin/main:COORDINATION.md` after fetching.
 4. Use one task branch and a bounded file scope. Before editing shared

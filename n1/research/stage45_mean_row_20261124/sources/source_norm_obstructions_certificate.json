@@ -1,0 +1,178 @@
+{
+  "ai_author": "ChatGPT, GPT-6 Astra Pro, operator-extraction agent",
+  "complete_exterior_norm_controls": {
+    "binomial_dimension_bound_checks": 1648,
+    "complete_wedge_coefficients_sites_1_through_4": 22620,
+    "one_site_sharp_radius_factor_squared": "12/1",
+    "scope": "The wedge family tests the complete exterior algebra. It is not claimed to be an actual gauge-invariant Wilson interaction.",
+    "site_counts_for_binomial_bound": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "wedge_controls": {
+      "1": {
+        "full_coefficients": 12,
+        "normalized_canonical_norm_squared": "12/1",
+        "normalized_projective_norm_squared": "1/1"
+      },
+      "2": {
+        "full_coefficients": 144,
+        "normalized_canonical_norm_squared": "144/1",
+        "normalized_projective_norm_squared": "1/1"
+      },
+      "3": {
+        "full_coefficients": 1728,
+        "normalized_canonical_norm_squared": "1728/1",
+        "normalized_projective_norm_squared": "1/1"
+      },
+      "4": {
+        "full_coefficients": 20736,
+        "normalized_canonical_norm_squared": "20736/1",
+        "normalized_projective_norm_squared": "1/1"
+      }
+    }
+  },
+  "complete_fock_car": {
+    "all_occupations": 64,
+    "complete_ordered_car_matrix_identities": 144,
+    "complex_modes": 6,
+    "fock_identity_trace": 64,
+    "full_tensor_transfer_dimension": 192,
+    "majorana_coordinates": 12,
+    "scope": "All CAR matrices on the whole Fock space; no enumeration of arbitrarily long source histories is claimed."
+  },
+  "date": "2026-11-24",
+  "exact_arithmetic": "Python standard-library integer and Fraction arithmetic only",
+  "excluded_claims": [
+    "No actual Wilson absolute-to-signed partition divergence is proved.",
+    "No uniform shared-gauge replica estimate is proved.",
+    "No site-block invariant analytic/local closure theorem is proved.",
+    "No C14 or C15 acceptance, criterion change or new completion credit."
+  ],
+  "full_thermal_wilson_stencil": {
+    "adjoint_seam_signs": [
+      -1,
+      -1,
+      1
+    ],
+    "antiperiodic_sign": -1,
+    "block_average_coefficient": "1/9",
+    "coarse_sites": 1,
+    "complete_clifford_matrix_identities": 16,
+    "complete_coarse_basis_vectors": 12,
+    "constant_transverse_mass_probes": 24,
+    "exact_fundamental_plaquettes": 486,
+    "fine_periods": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "fine_sites": 81,
+    "full_coarse_fermion_dimension": 12,
+    "full_fine_fermion_dimension": 972,
+    "full_precision_coordinate_equalities": 34992,
+    "full_wilson_coordinate_equalities": 34992,
+    "physical_mean_test_gain_squared": {
+      "-1/2592": "20155392/6713281",
+      "0/1": "3/1",
+      "1/2592": "20155392/6723649"
+    },
+    "retained_third_color_mass_probes": 12,
+    "scope": "Full stencil and full coordinate tests. The inverse identity uses the cited fine-gap theorem; the 972 by 972 inverse is not numerically constructed. No field, source or occupation is removed.",
+    "tested_masses": [
+      "0/1",
+      "1/2592",
+      "-1/2592"
+    ],
+    "third_color_residual_norm_squared": "4/3"
+  },
+  "human_operator": "Li Botao",
+  "input_commit": "dc83e119eb1fd5ed4f85ca69f6e56087546cc824",
+  "input_tree": "d981585c0d3f04f38ff74783b019e559af300e13",
+  "issue": 83,
+  "proof_sha256": "20bd10bb0cdf60792a1bdbdc6fdfe3f041f24d142147c005cb4797493ff60c2c",
+  "route": "wilson_majorana",
+  "schema": "stage45-mean-row-source-certificate-v1",
+  "task_id": "stage45-mean-row-20261124",
+  "transfer": {
+    "complete_histories_steps_1_through_8": 9840,
+    "entrywise_absolute_normalized_eigenvalues": [
+      "1/2",
+      "1/4",
+      "1/4"
+    ],
+    "exact_controls": {
+      "1": {
+        "absolute_partition": "64/1",
+        "lower_bound": "2/5",
+        "ratio": "1/1",
+        "signed_partition": "64/1"
+      },
+      "12": {
+        "absolute_partition": "2049/131072",
+        "lower_bound": "725594112/244140625",
+        "ratio": "362974203/81380891",
+        "signed_partition": "81380891/23219011584"
+      },
+      "2": {
+        "absolute_partition": "24/1",
+        "lower_bound": "12/25",
+        "ratio": "1/1",
+        "signed_partition": "24/1"
+      },
+      "24": {
+        "absolute_partition": "8388609/2199023255552",
+        "lower_bound": "1579460446107205632/59604644775390625",
+        "ratio": "789730317196781643/19868214927926411",
+        "signed_partition": "19868214927926411/207023039592163656597504"
+      },
+      "3": {
+        "absolute_partition": "10/1",
+        "lower_bound": "72/125",
+        "ratio": "45/43",
+        "signed_partition": "86/9"
+      },
+      "48": {
+        "absolute_partition": "140737488355329/618970019642690137449562112",
+        "lower_bound": "7484085902451519080029070374597558272/3552713678800500929355621337890625",
+        "ratio": "3742042951225786128828894144802066923/1184237892933500309832119608748651",
+        "signed_partition": "1184237892933500309832119608748651/16457678946039767385213370361947638753123467526144"
+      },
+      "6": {
+        "absolute_partition": "33/32",
+        "lower_bound": "15552/15625",
+        "ratio": "8019/5219",
+        "signed_partition": "5219/7776"
+      },
+      "9": {
+        "absolute_partition": "257/2048",
+        "lower_bound": "3359232/1953125",
+        "ratio": "1686177/651127",
+        "signed_partition": "651127/13436928"
+      }
+    },
+    "matrix_dimension": 3,
+    "matrix_power_steps": 48,
+    "strictly_positive_normalized_eigenvalues": [
+      "1/6",
+      "5/12",
+      "5/12"
+    ]
+  },
+  "verifier_sha256": "86532bde6300a5af479f860513247368e7858cca6a8e79e3769ad8e6db69a099"
+}

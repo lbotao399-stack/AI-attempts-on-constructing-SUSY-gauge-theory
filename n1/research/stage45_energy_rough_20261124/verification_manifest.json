@@ -1,0 +1,190 @@
+{
+  "task_id": "stage45-energy-rough-20261124",
+  "issue": 91,
+  "parent_issue": 72,
+  "human_operator": "Li Botao",
+  "ai_system": "ChatGPT GPT-6 Astra Pro",
+  "date": "2026-11-24",
+  "timezone": "America/Los_Angeles",
+  "route": "wilson_majorana",
+  "input_commit": "8316bf4e302d1e3c734f433907e174c983628666",
+  "input_tree": "14cf174860b37f6849d2dcc1cd18ddabf35d5ee9",
+  "publication_base": "6ff25ddf413ac4525122118588276d11563001b6",
+  "publication_base_tree": "f42e0aa14c199b64110e6b02c757c056000b4324",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "commands": [
+    {
+      "command": "python3 -I -B n1/research/stage45_energy_rough_20261124/background/verify_grouped_history_reference.py",
+      "exit_code": 0,
+      "stdout": "{\"all_compact_history\": \"full thermal 9^4 to 3^4 to 1^4\", \"certificate\": \"/workspace/scratch/645bdb54005f/susy-next45/n1/research/stage45_energy_rough_20261124/background/grouped_history_reference_certificate.json\", \"complete_local_source_coefficients\": 49152, \"full_cell_positions_checked\": 538083, \"passed\": true, \"physical_zero_directions_retained\": 8}\n"
+    },
+    {
+      "command": "python3 -I -B n1/research/stage45_energy_rough_20261124/background/verify_fixed_group_scalar_precision.py",
+      "exit_code": 0,
+      "stdout": "{\"ancestry_relative_chord_occurrences\": 30744, \"certificate\": \"/workspace/scratch/645bdb54005f/susy-next45/n1/research/stage45_energy_rough_20261124/background/fixed_group_scalar_precision_certificate.json\", \"complete_nonforest_ancestry_starts\": 24156, \"fine_face_occurrences\": 5292, \"ordered_noncommuting_rectangle_words\": 588, \"passed\": true, \"straight_path_edge_occurrences\": 95256}\n"
+    },
+    {
+      "command": "python3 -I -B n1/research/stage45_energy_rough_20261124/sources/verify_gaussian_holonomy.py --check",
+      "exit_code": 0,
+      "stdout": "{\"action\": \"checked\", \"bounded_multiplier_cases\": 12320, \"certificate\": \"gaussian_holonomy_certificate.json\", \"certificate_sha256\": \"17cca71eed774a48ce8e5c62d31117e4e60825b8bd40cfd5832590e669714466\", \"complete_closed_trace_coefficients\": 180, \"cycle_cases\": 18, \"four_dimensional_words\": 149796, \"full_determinant_evaluations\": 36, \"nonzero_winding_words\": 3668}\n"
+    },
+    {
+      "command": "python3 -I -B n1/milestones/manage.py check",
+      "exit_code": 0,
+      "stdout": "{\"valid\": true, \"milestones\": 75, \"total_points\": 100, \"route_scores\": {\"native_original\": 25, \"native_corners\": 26, \"wilson_majorana\": 40}, \"main_only_route_scores\": {\"native_original\": 20, \"native_corners\": 21, \"wilson_majorana\": 0}, \"headline\": 40, \"cross_route_coverage\": 40}\n"
+    }
+  ],
+  "source_integrity": {
+    "scientific_input_blobs": 699,
+    "publication_base_blobs": 715,
+    "publication_base_non_pdf_files": 714,
+    "concurrent_pr93_new_files": 16,
+    "prepared_integration_changes": [
+      "COORDINATION.md",
+      "coordination/tasks.json"
+    ],
+    "all_other_inherited_local_files_unchanged": true,
+    "monograph": "not read or modified; Git blob identity compared by metadata only",
+    "prior_evidence_records": 553,
+    "frozen_milestones": 75,
+    "frozen_entire_route_records": 225,
+    "frozen_core_sha256": "0c0056bd5155cd9e9f9f86e0c83ae608388f4a18d7750526cb9a2856b974f68d",
+    "frozen_core_definition": "Map version, scoring rules, category records, and each milestone's id/category/title/weight/acceptance/dependencies/scope_note; sorted compact UTF-8 JSON with unescaped Unicode. Entire route records are compared separately."
+  },
+  "scores": {
+    "native_original": 25,
+    "native_corners": 26,
+    "wilson_majorana": 40
+  },
+  "scope": "Complete compact-history fermion reference and charged forest, admitted centered/linear coefficient-energy scalar components, exact fixed-group scalar positive decomposition and flat-terminal cut precision, actual depth-uniform flat Gaussian variation and complete conditional terminal source/C10 interface. Three finite replays check only their stated exact identities. No curved generated-input closure, critically normalized full source hierarchy, interacting soft-mass trajectory or added score is claimed.",
+  "manifest_scope": "Hashes cover the twenty-one listed scientific, program, certificate and separately attributed review files. This manifest does not hash itself. Subsequent evidence/coordination integration and its independent provenance review are recorded separately. The earlier four reviews retain their original scope; the fifth is the explicit scalar-precision addendum.",
+  "files": [
+    {
+      "path": "n1/research/stage45_energy_rough_20261124/README.md",
+      "bytes": 11502,
+      "git_blob_sha": "cefec2e1e6ad480c00b332cf7d206dd18de6186b",
+      "sha256": "9c3b0766fcba56b01a7a84daf15715778ebc06e52e7a51ecf9c2f79c7af4bdec"
+    },
+    {
+      "path": "n1/research/stage45_energy_rough_20261124/background/energy_membership_and_failed_transfers.md",
+      "bytes": 10928,
+      "git_blob_sha": "4c5fa13f24eb71752c76d600a2f02dafa5611588",
+      "sha256": "a1f59c00b8f024ab41e59f351adc75de2ebf3c6038fc74e68ebfd671f9f3dd55"
+    },
+    {
+      "path": "n1/research/stage45_energy_rough_20261124/background/fixed_group_scalar_precision.md",
+      "bytes": 21009,
+      "git_blob_sha": "8b54bcd60edc88d5c80dd086cfe93aed899e6999",
+      "sha256": "d109e15d0631cfb800dea7fdd0d5ca84cd60a7950536d9d76746e4e21f6d1d97"
+    },
+    {
+      "path": "n1/research/stage45_energy_rough_20261124/background/fixed_group_scalar_precision_certificate.json",
+      "bytes": 3944,
+      "git_blob_sha": "7e059e3c58b094281d8bb572c59ef44b06008b16",
+      "sha256": "f029094dce4e5ea2728c48d5318cf734a72f9cb6b10e53b01ae5f4cb74cc9fd2"
+    },
+    {
+      "path": "n1/research/stage45_energy_rough_20261124/background/grouped_history_majorana_reference.md",
+      "bytes": 18180,
+      "git_blob_sha": "f8a03ff76ab3bbfc1e102f05cfc3afb7c0f11d83",
+      "sha256": "2b42afe478afb11c6940457c716e7d8eb053b6def7dbf6792a2d7eba92a28f66"
+    },
+    {
+      "path": "n1/research/stage45_energy_rough_20261124/background/grouped_history_reference_certificate.json",
+      "bytes": 4450,
+      "git_blob_sha": "3ae5e9c74747b64c060eca6eae64443ea33237a6",
+      "sha256": "c9f090c73af992859b2253d350e40ee65ad76b7e38aaf7000ef0cff1dcdcad7f"
+    },
+    {
+      "path": "n1/research/stage45_energy_rough_20261124/background/mixed_grouped_majorana_forest.md",
+      "bytes": 16957,
+      "git_blob_sha": "cb1c2c7f45a93b739cb830bb3f5d79a279f000af",
+      "sha256": "3ff9829c3147a8cb7283b3e25ef53e974ac7cc5a8bd1b58211b07ecd8380f6d7"
+    },
+    {
+      "path": "n1/research/stage45_energy_rough_20261124/background/verify_fixed_group_scalar_precision.py",
+      "bytes": 12947,
+      "git_blob_sha": "5768a08f7e51312b1cadde11d350f80fd734e9fc",
+      "sha256": "236b97f1a5179cd63398e47ffc928b645c8c7ddf567d741ece4308dfaa9de50b"
+    },
+    {
+      "path": "n1/research/stage45_energy_rough_20261124/background/verify_grouped_history_reference.py",
+      "bytes": 18966,
+      "git_blob_sha": "de69d547cca70977f2f2a94c946c821e08f7be56",
+      "sha256": "1678275f21d8ca47e9bffa2e10c4f452fdf796dfdff05e556ac6b1cfecc3fd3b"
+    },
+    {
+      "path": "n1/research/stage45_energy_rough_20261124/reviews/fixed_group_scalar_precision_review.md",
+      "bytes": 11058,
+      "git_blob_sha": "ffa0c530f2b5c8ddcb19ac7774a0b6cabe66fa2f",
+      "sha256": "59c261eb373ddd8e43bba3b8b7240667b4997fff8a4e5f41b4152a2d8be42edb"
+    },
+    {
+      "path": "n1/research/stage45_energy_rough_20261124/reviews/gate_and_packet_review.md",
+      "bytes": 9189,
+      "git_blob_sha": "6fc0e9469843b3833550ee19874195d09497b26c",
+      "sha256": "db12136d340f5bbf53cc973b0cac4b7a249b944ddf58bf19cbf90fb966c794b9"
+    },
+    {
+      "path": "n1/research/stage45_energy_rough_20261124/reviews/grouped_history_review.md",
+      "bytes": 10407,
+      "git_blob_sha": "43a0b5b3795b041793c98e57538157785fa0acf4",
+      "sha256": "1be8b8069f0f3f30a06613935d0b9df5e2493f6f8dab27c39beeaf6e12c968cc"
+    },
+    {
+      "path": "n1/research/stage45_energy_rough_20261124/reviews/scalar_energy_review.md",
+      "bytes": 7816,
+      "git_blob_sha": "968d4ae4ec9db58ca04c41d7eab9bf57ec95d4d6",
+      "sha256": "d9a203f81e751e1ed854aa85e159cefa7c6e2125c5afdc927615127ece463f8e"
+    },
+    {
+      "path": "n1/research/stage45_energy_rough_20261124/reviews/terminal_source_review.md",
+      "bytes": 8606,
+      "git_blob_sha": "6d353ca8382fe6f9a01b551dd28ce3f6dc3f91fa",
+      "sha256": "a3f75dd2c76ffb719fc658e7ac437cec690a5ee3961330d062d7a9e5a1aa3b8f"
+    },
+    {
+      "path": "n1/research/stage45_energy_rough_20261124/scalar/classical_energy_component.md",
+      "bytes": 17284,
+      "git_blob_sha": "0bb7a67d282028d4d8a25048b85c048a28994859",
+      "sha256": "35c71297ba8ec048200a903016ed5866cc49808aa69628d3754aa6036cf4f9b2"
+    },
+    {
+      "path": "n1/research/stage45_energy_rough_20261124/scalar/linear_classical_energy.md",
+      "bytes": 10420,
+      "git_blob_sha": "5a0d5040dc8301c7c74dd20c68a008a49c21b3ab",
+      "sha256": "96169d4d45dd8e3777a75c4c9908a16dc797c2dcfdb322b53a654e0af36fc6ed"
+    },
+    {
+      "path": "n1/research/stage45_energy_rough_20261124/sources/README.md",
+      "bytes": 6409,
+      "git_blob_sha": "fb2377cc5b249ee111ca0d88341b643162556397",
+      "sha256": "cf1529f7064fe06942bd6eace4fd8c1862c2441c98cd02fa726f8ad4b209865d"
+    },
+    {
+      "path": "n1/research/stage45_energy_rough_20261124/sources/complete_terminal_energy_bound.md",
+      "bytes": 15579,
+      "git_blob_sha": "1229ae6af8d470e8c2e8b9170324b4988f116cef",
+      "sha256": "d9bbe944c3b4e23917ce0f5ee2bf9a791d66f5aecda69339a3550ee3160970a1"
+    },
+    {
+      "path": "n1/research/stage45_energy_rough_20261124/sources/gaussian_holonomy_certificate.json",
+      "bytes": 17017,
+      "git_blob_sha": "6c99e921689b9fcbd3ef252cab1d11343d7543ef",
+      "sha256": "17cca71eed774a48ce8e5c62d31117e4e60825b8bd40cfd5832590e669714466"
+    },
+    {
+      "path": "n1/research/stage45_energy_rough_20261124/sources/gaussian_holonomy_factor.md",
+      "bytes": 13871,
+      "git_blob_sha": "113f1b846bb23ce3802d860f9010b59a3c34c9cd",
+      "sha256": "60bcd3095a0cfd7c8ddcf63f3324c78c9cd2cf1c2db01e56c86ed8fec9e64adf"
+    },
+    {
+      "path": "n1/research/stage45_energy_rough_20261124/sources/verify_gaussian_holonomy.py",
+      "bytes": 21190,
+      "git_blob_sha": "bf8f7ef7cc5230475fad8c6cfdc769f401a5af1d",
+      "sha256": "bcab1623202c16a3cf3bc260227e83770e2b262d13176f25dbce2a5e7eae45ea"
+    }
+  ]
+}

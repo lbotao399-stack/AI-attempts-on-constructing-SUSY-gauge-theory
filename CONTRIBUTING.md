@@ -61,20 +61,21 @@ scientific authority. Rebalance as the first missing estimate becomes clearer.
 The hub records **observed main** separately from **assessed main**.
 The historical score does not silently become an assessment of later commits.
 
-- For coordination work and new native-main work, branch from current main.
-- Wilson packets currently depend on PR #8. Fetch the named research branch,
-  verify the task's full input SHA and start from that SHA when its files are
-  needed locally. State the actual PR base; a dependent PR should target the
-  research branch, keeping the stack explicit.
+- Branch from current `main` for every route. Since 25 November 2026 `main`
+  contains the full history of the former research branch
+  `codex/n1-milestone-map-20261124` (PR #8: milestone map, ledger, all Wilson
+  packets). That branch is kept read-only for its evidence links; do not push
+  to it. Verify the task's full input SHA and state the actual PR base; a
+  dependent PR may target its parent task branch, keeping the stack explicit.
 - A reproducibility receipt may be committed on main while reading an older
   revision in a detached worktree. It must link that immutable input.
 - Before work on an older research branch, read the coordination instructions
   from `origin/main`; the old branch may not contain these new files.
 
-Example for the pinned PR #8 research input:
+Example for a pinned research input:
 
 ```sh
-git fetch origin main codex/n1-milestone-map-20261124
+git fetch origin main
 git show origin/main:AGENTS.md
 git show origin/main:COORDINATION.md
 git show --no-patch --format=fuller a25ea6491ecb34f4d2ba52b31e75d47cc308b63a

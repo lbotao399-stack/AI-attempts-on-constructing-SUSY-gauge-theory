@@ -1,0 +1,40 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, source subagent /root/quartic",
+  "human_operator": "Li Botao",
+  "scope": "Exact auxiliary counterexample; no Wilson counterexample or C14 credit.",
+  "results": [
+    {
+      "branches": 1,
+      "complete_dimension": 8,
+      "thermal_steps": 11,
+      "vacuum_matrix_element": "3/32",
+      "full_trace_numerator": "56159/524288",
+      "full_trace_denominator": "4271/4096",
+      "full_normalized_word": "56159/546688",
+      "proved_lower_bound": "3/64",
+      "all_exact_checks": true
+    },
+    {
+      "branches": 2,
+      "complete_dimension": 32,
+      "thermal_steps": 19,
+      "vacuum_matrix_element": "1/8",
+      "full_trace_numerator": "34768747817/274877906944",
+      "full_trace_denominator": "138601477097/137438953472",
+      "full_normalized_word": "34768747817/277202954194",
+      "proved_lower_bound": "1/16",
+      "all_exact_checks": true
+    },
+    {
+      "branches": 3,
+      "complete_dimension": 128,
+      "thermal_steps": 27,
+      "vacuum_matrix_element": "5/32",
+      "full_trace_numerator": "1408857647008497/9007199254740992",
+      "full_trace_denominator": "4509318859038699/4503599627370496",
+      "full_normalized_word": "469619215669499/3006212572692466",
+      "proved_lower_bound": "5/64",
+      "all_exact_checks": true
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "author": "GPT-6 Astra Pro, compact agent",
+  "operator": "Li Botao",
+  "date": "2026-11-24 Pacific",
+  "parent_issue": 72,
+  "arithmetic": "exact rational Hamilton quaternions",
+  "complete_scalar_word_checks": 9,
+  "zero_hessian_family_matrix": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "zero_hessian_nonlinear_value": "-112/351",
+  "complete_noncommuting_lattice_fillings": [
+    {
+      "length": 4,
+      "interchanges": 3,
+      "nontrivial": true
+    },
+    {
+      "length": 4,
+      "interchanges": 1,
+      "nontrivial": true
+    },
+    {
+      "length": 4,
+      "interchanges": 1,
+      "nontrivial": true
+    },
+    {
+      "length": 6,
+      "interchanges": 9,
+      "nontrivial": true
+    },
+    {
+      "length": 6,
+      "interchanges": 7,
+      "nontrivial": true
+    },
+    {
+      "length": 6,
+      "interchanges": 9,
+      "nontrivial": true
+    },
+    {
+      "length": 8,
+      "interchanges": 18,
+      "nontrivial": true
+    },
+    {
+      "length": 8,
+      "interchanges": 6,
+      "nontrivial": true
+    },
+    {
+      "length": 8,
+      "interchanges": 9,
+      "nontrivial": true
+    },
+    {
+      "length": 8,
+      "interchanges": 14,
+      "nontrivial": true
+    }
+  ],
+  "identities": [
+    "all ordered terms after the third mark remain in the suffix",
+    "full SU(2) scalar quadratic subtraction and radial terms",
+    "zero-Hessian four-word family, with a nonzero full remainder",
+    "each elementary interchange is the actual based plaquette",
+    "every complete filling suffix equals its intermediate boundary",
+    "first-order and three-mark filling identities"
+  ],
+  "scope": "Finite noncommuting identities only. This certificate does not prove uniform regrouping, nonlinear stationary contraction, compact-history locality, or C15 closure."
+}

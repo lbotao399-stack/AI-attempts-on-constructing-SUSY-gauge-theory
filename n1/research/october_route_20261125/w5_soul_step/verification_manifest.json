@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "task": "october-route-w5-soul-step",
+  "issue_number": 119,
+  "route": "wilson_majorana",
+  "human_operator": "Li Botao",
+  "ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "review_type": "Distinctly tasked internal AI reviews; same model family; no external human refereeing or new Lean kernel verification",
+  "date": "2026-11-25",
+  "timezone": "America/Los_Angeles",
+  "python": "3.12.14",
+  "scientific_input_commit": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f",
+  "initial_work_packet_commit": "31811dd92d10b999c2924fcfb9f8b3c689ded0fe",
+  "integration_main_commit": "ad5882333d1cbb930646d2eec663f409511173ac",
+  "integration_main_tree": "75ba289c90a4ce06aa7c31d01d900942e9f7eff7",
+  "original_october_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "original_october_prefix": "submissions/openai-20261028/submission/",
+  "input_pr_heads": {
+    "124": "17afe8b9a789252b287ff4faab11af546ad16052",
+    "129": "f01793f6d1f7635210d5a1b0de8629b5596e675c",
+    "128": "6214ef4bd12e1bfae8d15e0c5611489f4ca7ee4f",
+    "114": "42404cfdde804e3fbac854066dbb43e9c1c7cae3",
+    "111": "0d6283ea26755b4393ee75194c68b03fc33a6427"
+  },
+  "scope": "Analytic conditional connected expansions, actual bare covariance and finite-volume October kernel suppliers, actual critical free-orbit spatial contraction, and exact finite controls. Full interacting conditional-gauge supplier remains open.",
+  "review_records": [
+    {
+      "contribution": "Complete Majorana connected logarithm, bare covariance supplier and exact finite verifier",
+      "author": "mass",
+      "reviewer": "curved_scalar",
+      "record": "review/majorana_independent_review.md"
+    },
+    {
+      "contribution": "Complete October even-algebra analytic extension",
+      "author": "sources",
+      "reviewer": "coordinating agent",
+      "record": "gauge/independent_analytic_review.md"
+    },
+    {
+      "contribution": "Exact Grassmann clusters and ordered gauge derivatives",
+      "author": "coordinating agent",
+      "reviewer": "sources",
+      "record": "gauge/independent_finite_review.md"
+    },
+    {
+      "contribution": "Complete free Dirac spatial bridge and exact verifier",
+      "author": "curved_scalar",
+      "reviewer": "sources",
+      "record": "gauge/free_reference_independent_review.md"
+    },
+    {
+      "contribution": "Actual October kernel condition (K)",
+      "author": "curved_scalar",
+      "reviewer": "coordinating agent",
+      "record": "review/kernel_independent_review.md"
+    }
+  ],
+  "executed_checks": [
+    {
+      "command": "python3 -I -B n1/research/october_route_20261125/w5_soul_step/verify_grassmann_clusters.py --check",
+      "author": "coordinating agent",
+      "independent_replay": "sources",
+      "result": "PASS; full certificate and compressed tables byte-identical",
+      "finite_scope": "75 hard-core graphs, occurrence orders through six, all twelve-generator coefficients, 1093 noncommuting derivative words, 55987 unshuffles, exact all-tail generating polynomial",
+      "outputs": [
+        "grassmann_cluster_certificate.json",
+        "grassmann_cluster_tables.json.gz"
+      ]
+    },
+    {
+      "command": "python3 -I -B n1/research/october_route_20261125/w5_soul_step/fermion/verify_connected_majorana_log.py --check",
+      "author": "mass",
+      "independent_replay": "curved_scalar",
+      "result": "PASS; entire exact certificate identical",
+      "finite_scope": "Complete twelve-generator and twelve-source algebra; all 4096 coefficients for each declared identity; twelve additional odd probes tested individually; exact labelled trees, forest identities, cumulants and radius inequalities",
+      "outputs": [
+        "fermion/connected_majorana_log_certificate.json"
+      ]
+    },
+    {
+      "command": "python3 -I -B n1/research/october_route_20261125/w5_soul_step/review/free_reference_bridge_checks.py --check",
+      "author": "curved_scalar",
+      "independent_replay": "sources",
+      "result": "PASS; entire exact certificate identical",
+      "finite_scope": "Exact rational margins, centred-filter identities, declared finite complete four-dimensional aliases, every oriented edge relabelling and full twelve-coordinate light-cone matrices",
+      "outputs": [
+        "review/free_reference_bridge_certificate.json"
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "CONTINUE.md",
+      "bytes": 6203,
+      "sha256": "293e5fd4a757195f59a8f0316d7bbb2db02ca2b73928b0c1e58a0b65c2a8b186",
+      "git_blob": "1ce50bada60b9cf1669d6e2157ac9350ef4ea79d"
+    },
+    {
+      "path": "README.md",
+      "bytes": 10677,
+      "sha256": "facb4a0f57eacd1e82d1037beb5f84ed8218a06fc221f59240a7fe7525ef89b5",
+      "git_blob": "a13b52020bf42c55090f9875a9370ecf9b158761"
+    },
+    {
+      "path": "fermion/connected_majorana_log.md",
+      "bytes": 30301,
+      "sha256": "9f2e4bc0e446621ded14bdb0c104daba9cfed36add88636a797a58912ec342c4",
+      "git_blob": "af77280d8d0ade43317527efff910db81137d688"
+    },
+    {
+      "path": "fermion/connected_majorana_log_certificate.json",
+      "bytes": 18736,
+      "sha256": "b1f5e29ef4da389faabb9b388219f64f8ade860894ace4b2635b5387e81dd75b",
+      "git_blob": "1b7147a1a353ce19d7bb32367eeb2a110186894c"
+    },
+    {
+      "path": "fermion/verify_connected_majorana_log.py",
+      "bytes": 37533,
+      "sha256": "551d966df2dc91537a6add10bf4ec53a9a32f29b8f54ea9197477fcec84cb650",
+      "git_blob": "8d0b27cd60a0919109a8b6b02a70d4ae95d25758"
+    },
+    {
+      "path": "gauge/complete_grassmann_cluster_bounds.md",
+      "bytes": 32698,
+      "sha256": "f36bb29479378e8fd97a854d7270c796edd9f5a99eb799aef70e3b2b1e2eed1a",
+      "git_blob": "f108388de21c0fa1cf7688ce0e691f41c31aa36f"
+    },
+    {
+      "path": "gauge/free_reference_independent_review.md",
+      "bytes": 10309,
+      "sha256": "02043da30c4d264882099a23f02643951162e122a29b5e26fec5837812b9d2d8",
+      "git_blob": "d4d468ee21378e9e276f99dadb655d6b11b7f4d5"
+    },
+    {
+      "path": "gauge/independent_analytic_review.md",
+      "bytes": 7401,
+      "sha256": "5faa1b899cba995ae834f0e335d29e9687bfe36b35308e6d318d97f9c680dd5f",
+      "git_blob": "c86e4f9a77fe5b87d4a05100a93f689c569d8aa7"
+    },
+    {
+      "path": "gauge/independent_finite_review.md",
+      "bytes": 6704,
+      "sha256": "c959b3c0135a93d8282d3965c2c4b83e93cfe1fbcbb61bab15f693ea8e91a867",
+      "git_blob": "4cc092af0eefc5f29c4d7d8d9ff24f2d8e16b905"
+    },
+    {
+      "path": "gauge/source_registry.json",
+      "bytes": 23698,
+      "sha256": "8ce16010fbaf1ac072957fbd6eab61fcee28f4acbf7aa10c77dbbd5536182d0a",
+      "git_blob": "634cb34d8231b533d054a5d5cb55737a61d6a57a"
+    },
+    {
+      "path": "grassmann_cluster_certificate.json",
+      "bytes": 2007,
+      "sha256": "446504757002e7a005e78cc43f22836f26b0ca0b06379f6031d7f0e1988a9364",
+      "git_blob": "a8fd54d19af0f98f62befe33ee8cf63264f155f2"
+    },
+    {
+      "path": "grassmann_cluster_tables.json.gz",
+      "bytes": 207528,
+      "sha256": "fc4cdcd2d730d96d67a5b762eee7453ecafb1cc9821b4d55f7034affaf9dccea",
+      "git_blob": "c3e4238038b454a39fc5f453dbd2ea3cfecd64c4"
+    },
+    {
+      "path": "review/criterion_scope.md",
+      "bytes": 4164,
+      "sha256": "24f3125f74810a138598908bfaf04a17939e5ee9a8e76170f3e51034566e7e5a",
+      "git_blob": "2840362bfb5bd6e8f89c79ef2b126d5926429434"
+    },
+    {
+      "path": "review/free_reference_bridge.md",
+      "bytes": 21309,
+      "sha256": "d9511c1f2c49e1ae20aa59ac51476defd64f2c28953878870459875be41be0ab",
+      "git_blob": "96e4f88f2e2c52479e133e58e20f41558b168fe1"
+    },
+    {
+      "path": "review/free_reference_bridge_certificate.json",
+      "bytes": 5992,
+      "sha256": "00b15e418db2cfec27a6bf2da6b8c1f4043a79ae1e945a941ebd39a35fc202dd",
+      "git_blob": "f0e7db38b1bef6512d5fe524f0aed70e0dcb62c3"
+    },
+    {
+      "path": "review/free_reference_bridge_checks.py",
+      "bytes": 21489,
+      "sha256": "9ea9ea115fa9021762253a702b0a001583d33ed565cef3ca7c23f3fc055cdfe2",
+      "git_blob": "ee58939c3380f62f013b96b3cf4380537e3ef3b2"
+    },
+    {
+      "path": "review/kernel_independent_review.md",
+      "bytes": 2649,
+      "sha256": "a1ccd6b18059d2d1dd7b789455129b2f4e4b8060b3fa7eb7fb3ac42537897f66",
+      "git_blob": "323405968194553e9a52a63365bc87f0ca72d360"
+    },
+    {
+      "path": "review/majorana_independent_review.md",
+      "bytes": 10809,
+      "sha256": "f560bd839590258c37bd6eca5d17a3783c02634bbc9f9441955d0a56de1ccde4",
+      "git_blob": "4b4025467a0797734d513880e9bacec83ebf0747"
+    },
+    {
+      "path": "review/october_kernel_positivity.md",
+      "bytes": 5956,
+      "sha256": "4e385e4f251c80f460647561b68102a22275fd9851a5bdf5b0aea53229e2a51c",
+      "git_blob": "f22a60237ec92e9b301f1b787cf8e20698ebbf99"
+    },
+    {
+      "path": "verify_grassmann_clusters.py",
+      "bytes": 15580,
+      "sha256": "ed16eda79f2218ed16aa53ffa2e9c54b6b254bce262438772c7a5be9380d87ba",
+      "git_blob": "b4a3b176bf27687deb52b9a856b5b761947fc670"
+    },
+    {
+      "path": "work_packet.md",
+      "bytes": 3184,
+      "sha256": "6a6d8e08cc7349d7722b2e9327a9e88321eb720fd3ff747cc7f5f95da46ba14d",
+      "git_blob": "f88b25482867751891152618de650fd335d26ef4"
+    }
+  ],
+  "unchanged_assessment_blob": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+  "unchanged_ledger_blob": "e4de9bd123cb27b6aa89fdc5f597a5df0b913d74",
+  "milestone_credit_change": 0,
+  "route_scores": {
+    "native_original": 25,
+    "native_corners": 26,
+    "wilson_majorana": 40
+  },
+  "continuation": "CONTINUE.md; latest Issue 119 comment records final publication and merge pins",
+  "manifest_scope": "Lists the complete scientific packet except this self-describing manifest. A later separately pinned publication review can be added without changing these scientific bytes."
+}

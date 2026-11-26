@@ -1,0 +1,79 @@
+{
+  "arithmetic": "exact rational SymPy",
+  "canonical_mass_source_coefficients": 64,
+  "canonical_mass_source_matrix_entries": 262144,
+  "car_matrix_identities": 72,
+  "cauchy_binet_positive_coefficients": 64,
+  "cauchy_binet_rank_one_terms": 247,
+  "coherent_modes": 6,
+  "coincident_bilinear_mass_coefficient_identities": 384,
+  "full_fock_dimension": 64,
+  "noncommuting_time_word_checks": [
+    {
+      "binomial_budget": 6,
+      "bound_verified_exactly": true,
+      "degrees": [
+        0,
+        1,
+        6
+      ]
+    },
+    {
+      "binomial_budget": 1800,
+      "bound_verified_exactly": true,
+      "degrees": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "binomial_budget": 1,
+      "bound_verified_exactly": true,
+      "degrees": [
+        6,
+        6,
+        0
+      ]
+    },
+    {
+      "binomial_budget": 1350,
+      "bound_verified_exactly": true,
+      "degrees": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "binomial_budget": 225,
+      "bound_verified_exactly": true,
+      "degrees": [
+        4,
+        2,
+        0
+      ]
+    }
+  ],
+  "nonnegative_binomial_weights": 448,
+  "nonzero_pairing_blocks": 3,
+  "one_particle_positive_factor_rank": 2,
+  "original_real_grassmann_generators": 12,
+  "physical_site_scalar_degrees": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "proof_sha256": "64878b8b104f2fb50bb86ee2108def0a451ca90deca360361dc779c6c8ca8119",
+  "saturated_coefficient": "vacuum rank-one projector, trace 1",
+  "scope": "Finite algebraic identities only. The specimen is not a Wilson gauge measure; analytic uniformity uses the written proof and pinned physical transfer inputs.",
+  "shifted_polynomial_coefficients": 64,
+  "status": "passed",
+  "three_positive_factors_full_fermion_tensor_trace": "-64",
+  "three_positive_factors_trace": "-1",
+  "verifier_sha256": "1b9e035d37e4382010b9bbecdec467f68f481433c72d872e7bf116655ce768e9"
+}

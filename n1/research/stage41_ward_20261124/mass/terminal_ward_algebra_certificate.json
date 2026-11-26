@@ -1,0 +1,185 @@
+{
+  "ai_author": "ChatGPT, GPT-6 Astra Pro, /root/mass",
+  "all_checks_passed": true,
+  "both_sign_root_cases": [
+    {
+      "determinant_sign": -1,
+      "exact_root": "-1/4096",
+      "root_shift_upper_bound": "2/1023"
+    },
+    {
+      "determinant_sign": -1,
+      "exact_root": "1/4096",
+      "root_shift_upper_bound": "2/1023"
+    },
+    {
+      "determinant_sign": 1,
+      "exact_root": "-1/4096",
+      "root_shift_upper_bound": "2/1023"
+    },
+    {
+      "determinant_sign": 1,
+      "exact_root": "1/4096",
+      "root_shift_upper_bound": "2/1023"
+    }
+  ],
+  "canonical_input": "510b290145227725715cff8cd36b0842652beb48",
+  "coefficient_bounds": {
+    "antisymmetric_derivative_product_difference": 64,
+    "determinant_square_difference": 16,
+    "first_derivative_difference": 8,
+    "quadratic_difference": 4
+  },
+  "complete_rational_assignments": 768,
+  "human_operator": "Li Botao",
+  "independent_channel_and_mass_derivative_indeterminates": 24,
+  "ordered_limit_constants": {
+    "bad_channel_prefactor": 13824,
+    "exponent_lower_bound": "29403/4010",
+    "exponent_margin_over_29_over_4": "661/8020",
+    "good_channel_prefactor": 1152,
+    "normalization_prefactor": "16/3",
+    "ordered_full_determinant_first_shell_coefficient": 10368,
+    "scaled_channel_constant": "1/15910068081600",
+    "scaled_determinant_constant": "1/126565133180573552129280000",
+    "visibility_prefactor": 73728
+  },
+  "ordered_limit_input": "43e9be571916c970549ea327bff3f362dd98b2b1",
+  "physical_condition_input": "437bce05fdfb2d49052d14d78b1ffa0555028145",
+  "scope": "Exact complete six-channel scalar algebra and rational constants only; no physical gauge integral, Wilson root or uniform-output certificate.",
+  "strict_margin_rejections": {
+    "endpoint margin equality": true,
+    "nonpositive desired slope": true,
+    "slope margin equality": true,
+    "zero determinant margin": true
+  },
+  "symbolic_identities": [
+    {
+      "difference_monomials": 0,
+      "left_monomials": 4,
+      "name": "complete determinant difference",
+      "right_monomials": 4
+    },
+    {
+      "difference_monomials": 0,
+      "left_monomials": 4,
+      "name": "complete numerator difference",
+      "right_monomials": 4
+    },
+    {
+      "difference_monomials": 0,
+      "left_monomials": 4,
+      "name": "all determinant mass marks",
+      "right_monomials": 4
+    },
+    {
+      "difference_monomials": 0,
+      "left_monomials": 4,
+      "name": "all numerator mass marks",
+      "right_monomials": 4
+    },
+    {
+      "difference_monomials": 0,
+      "left_monomials": 8,
+      "name": "differentiated determinant comparison",
+      "right_monomials": 8
+    },
+    {
+      "difference_monomials": 0,
+      "left_monomials": 8,
+      "name": "differentiated numerator comparison",
+      "right_monomials": 8
+    },
+    {
+      "difference_monomials": 0,
+      "left_monomials": 30,
+      "name": "complete positive-slope polynomial comparison",
+      "right_monomials": 30
+    },
+    {
+      "difference_monomials": 0,
+      "left_monomials": 2,
+      "name": "full determinant scalar normalization",
+      "right_monomials": 2
+    },
+    {
+      "difference_monomials": 0,
+      "left_monomials": 2,
+      "name": "full numerator scalar normalization",
+      "right_monomials": 2
+    },
+    {
+      "difference_monomials": 0,
+      "left_monomials": 15,
+      "name": "all common-scalar mass derivatives cancel",
+      "right_monomials": 15
+    },
+    {
+      "difference_monomials": 0,
+      "left_monomials": 2,
+      "name": "complete Ward defect numerator",
+      "right_monomials": 2
+    },
+    {
+      "difference_monomials": 0,
+      "left_monomials": 4,
+      "name": "complete differentiated Ward defect numerator",
+      "right_monomials": 4
+    },
+    {
+      "difference_monomials": 0,
+      "left_monomials": 1,
+      "name": "oriented scalar reference numerator (-1, Fraction(-1, 4096))",
+      "right_monomials": 1
+    },
+    {
+      "difference_monomials": 0,
+      "left_monomials": 2,
+      "name": "oriented scalar shifted numerator (-1, Fraction(-1, 4096))",
+      "right_monomials": 2
+    },
+    {
+      "difference_monomials": 0,
+      "left_monomials": 1,
+      "name": "oriented scalar reference numerator (-1, Fraction(1, 4096))",
+      "right_monomials": 1
+    },
+    {
+      "difference_monomials": 0,
+      "left_monomials": 2,
+      "name": "oriented scalar shifted numerator (-1, Fraction(1, 4096))",
+      "right_monomials": 2
+    },
+    {
+      "difference_monomials": 0,
+      "left_monomials": 1,
+      "name": "oriented scalar reference numerator (1, Fraction(-1, 4096))",
+      "right_monomials": 1
+    },
+    {
+      "difference_monomials": 0,
+      "left_monomials": 2,
+      "name": "oriented scalar shifted numerator (1, Fraction(-1, 4096))",
+      "right_monomials": 2
+    },
+    {
+      "difference_monomials": 0,
+      "left_monomials": 1,
+      "name": "oriented scalar reference numerator (1, Fraction(1, 4096))",
+      "right_monomials": 1
+    },
+    {
+      "difference_monomials": 0,
+      "left_monomials": 2,
+      "name": "oriented scalar shifted numerator (1, Fraction(1, 4096))",
+      "right_monomials": 2
+    },
+    {
+      "difference_monomials": 0,
+      "left_monomials": 3,
+      "name": "complete nonlinear free mass reparameterization",
+      "right_monomials": 3
+    }
+  ],
+  "task_issue": 104
+}

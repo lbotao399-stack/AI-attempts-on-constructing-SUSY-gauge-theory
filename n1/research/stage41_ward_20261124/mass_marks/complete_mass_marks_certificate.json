@@ -1,0 +1,50 @@
+{
+  "arithmetic": "fractions.Fraction; no floating point",
+  "complete_polynomial_digest": "2263f91631c91f750b7a7c966cb710b3aa948c8467b324e25d4cd32d4b5a26b1",
+  "counters": {
+    "complete_source_labels": 16384,
+    "degree_vanishing": 8192,
+    "derivative_bounds": 131072,
+    "determinant_identities": 52,
+    "odd_coefficients": 8192,
+    "sharp_equalities": 768,
+    "zero_partition_saturation_controls": 2
+  },
+  "families": [
+    {
+      "all_original_generators": 12,
+      "all_source_subsets": 4096,
+      "constant_norm": "6/7",
+      "family": "complete noncommuting full rank",
+      "mass_direction_norm": "1"
+    },
+    {
+      "all_original_generators": 12,
+      "all_source_subsets": 4096,
+      "constant_norm": "5/7",
+      "family": "complete noncommuting kernel pair",
+      "mass_direction_norm": "1"
+    },
+    {
+      "all_original_generators": 12,
+      "all_source_subsets": 4096,
+      "constant_norm": "2",
+      "family": "sharp aligned bound",
+      "mass_direction_norm": "1"
+    },
+    {
+      "all_original_generators": 12,
+      "all_source_subsets": 4096,
+      "constant_norm": "0",
+      "family": "full kernel and saturation",
+      "mass_direction_norm": "1"
+    }
+  ],
+  "input_commit": "510b290145227725715cff8cd36b0842652beb48",
+  "issue": 104,
+  "proof_sha256": "82d9a3fd43f5b66bb167e147f6bbe08fee37309909e790ebd0ead6d3cb6f0391",
+  "scope": "Complete finite skew-matrix algebra. Not a Wilson ensemble or trajectory certificate.",
+  "script_sha256": "bf34f390c22aaa9559e498dc24256bbd510cd79d51872958aef4d9d7aaae2167",
+  "status": "passed",
+  "task": "stage41-ward-20261124"
+}

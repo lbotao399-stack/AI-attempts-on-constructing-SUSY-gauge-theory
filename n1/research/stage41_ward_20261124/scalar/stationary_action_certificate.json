@@ -1,0 +1,378 @@
+{
+  "scientific_input": "510b290145227725715cff8cd36b0842652beb48",
+  "human_operator": "Li Botao",
+  "AI_author": "ChatGPT, GPT-6 Astra Pro, curved_scalar agent",
+  "scope": "Exact finite jets of a complete 24-coordinate compact SU(2) scalar example; not a verification of the grouped physical 81-path reference, uniform analytic proof, or milestone closure.",
+  "arithmetic": "fractions.Fraction; no floating-point arithmetic",
+  "exact_jet_degree": 6,
+  "stationary_cases": [
+    {
+      "terminal_direction": [
+        "-23/47",
+        "-25/47",
+        "27/47",
+        "-35/47",
+        "29/47",
+        "-1/47",
+        "5/47",
+        "21/47",
+        "35/47",
+        "15/47",
+        "19/47",
+        "1/47"
+      ],
+      "plaquette_cut_coefficient": "1",
+      "intermediate_coordinates": 12,
+      "terminal_coordinates": 12,
+      "stationarity_coefficients_checked": 72,
+      "quadratic_stationary_coefficient": "29278/46389",
+      "cubic_stationary_coefficient": "-286208/6540849",
+      "quartic_error_if_stationary_map_is_replaced_by_its_linear_part": "154946432/19367453889"
+    },
+    {
+      "terminal_direction": [
+        "-23/47",
+        "-25/47",
+        "27/47",
+        "-35/47",
+        "29/47",
+        "-1/47",
+        "5/47",
+        "21/47",
+        "35/47",
+        "15/47",
+        "19/47",
+        "1/47"
+      ],
+      "plaquette_cut_coefficient": "1/2",
+      "intermediate_coordinates": 12,
+      "terminal_coordinates": 12,
+      "stationarity_coefficients_checked": 72,
+      "quadratic_stationary_coefficient": "3862/6627",
+      "cubic_stationary_coefficient": "-143104/4672035",
+      "quartic_error_if_stationary_map_is_replaced_by_its_linear_part": "33093952/9881354025"
+    },
+    {
+      "terminal_direction": [
+        "-23/47",
+        "-25/47",
+        "27/47",
+        "-35/47",
+        "29/47",
+        "-1/47",
+        "5/47",
+        "21/47",
+        "35/47",
+        "15/47",
+        "19/47",
+        "1/47"
+      ],
+      "plaquette_cut_coefficient": "0",
+      "intermediate_coordinates": 12,
+      "terminal_coordinates": 12,
+      "stationarity_coefficients_checked": 72,
+      "quadratic_stationary_coefficient": "1038/2209",
+      "cubic_stationary_coefficient": "0",
+      "quartic_error_if_stationary_map_is_replaced_by_its_linear_part": "0"
+    },
+    {
+      "terminal_direction": [
+        "-9/47",
+        "41/47",
+        "31/47",
+        "33/47",
+        "-19/47",
+        "-43/47",
+        "-21/47",
+        "9/47",
+        "3/47",
+        "-13/47",
+        "-27/47",
+        "-7/47"
+      ],
+      "plaquette_cut_coefficient": "1",
+      "intermediate_coordinates": 12,
+      "terminal_coordinates": 12,
+      "stationarity_coefficients_checked": 72,
+      "quadratic_stationary_coefficient": "10426/15463",
+      "cubic_stationary_coefficient": "90128/6540849",
+      "quartic_error_if_stationary_map_is_replaced_by_its_linear_part": "83924480/19367453889"
+    },
+    {
+      "terminal_direction": [
+        "-9/47",
+        "41/47",
+        "31/47",
+        "33/47",
+        "-19/47",
+        "-43/47",
+        "-21/47",
+        "9/47",
+        "3/47",
+        "-13/47",
+        "-27/47",
+        "-7/47"
+      ],
+      "plaquette_cut_coefficient": "1/2",
+      "intermediate_coordinates": 12,
+      "terminal_coordinates": 12,
+      "stationarity_coefficients_checked": 72,
+      "quadratic_stationary_coefficient": "7088/11045",
+      "cubic_stationary_coefficient": "45064/4672035",
+      "quartic_error_if_stationary_map_is_replaced_by_its_linear_part": "20134672/9881354025"
+    },
+    {
+      "terminal_direction": [
+        "-9/47",
+        "41/47",
+        "31/47",
+        "33/47",
+        "-19/47",
+        "-43/47",
+        "-21/47",
+        "9/47",
+        "3/47",
+        "-13/47",
+        "-27/47",
+        "-7/47"
+      ],
+      "plaquette_cut_coefficient": "0",
+      "intermediate_coordinates": 12,
+      "terminal_coordinates": 12,
+      "stationarity_coefficients_checked": 72,
+      "quadratic_stationary_coefficient": "1250/2209",
+      "cubic_stationary_coefficient": "0",
+      "quartic_error_if_stationary_map_is_replaced_by_its_linear_part": "0"
+    },
+    {
+      "terminal_direction": [
+        "19/47",
+        "1/47",
+        "39/47",
+        "-3/47",
+        "-29/47",
+        "-41/47",
+        "13/47",
+        "-15/47",
+        "25/47",
+        "17/47",
+        "-33/47",
+        "-23/47"
+      ],
+      "plaquette_cut_coefficient": "1",
+      "intermediate_coordinates": 12,
+      "terminal_coordinates": 12,
+      "stationarity_coefficients_checked": 72,
+      "quadratic_stationary_coefficient": "26302/46389",
+      "cubic_stationary_coefficient": "688/2180283",
+      "quartic_error_if_stationary_map_is_replaced_by_its_linear_part": "257465984/19367453889"
+    },
+    {
+      "terminal_direction": [
+        "19/47",
+        "1/47",
+        "39/47",
+        "-3/47",
+        "-29/47",
+        "-41/47",
+        "13/47",
+        "-15/47",
+        "25/47",
+        "17/47",
+        "-33/47",
+        "-23/47"
+      ],
+      "plaquette_cut_coefficient": "1/2",
+      "intermediate_coordinates": 12,
+      "terminal_coordinates": 12,
+      "stationarity_coefficients_checked": 72,
+      "quadratic_stationary_coefficient": "18656/33135",
+      "cubic_stationary_coefficient": "344/1557345",
+      "quartic_error_if_stationary_map_is_replaced_by_its_linear_part": "46605208/9881354025"
+    },
+    {
+      "terminal_direction": [
+        "19/47",
+        "1/47",
+        "39/47",
+        "-3/47",
+        "-29/47",
+        "-41/47",
+        "13/47",
+        "-15/47",
+        "25/47",
+        "17/47",
+        "-33/47",
+        "-23/47"
+      ],
+      "plaquette_cut_coefficient": "0",
+      "intermediate_coordinates": 12,
+      "terminal_coordinates": 12,
+      "stationarity_coefficients_checked": 72,
+      "quadratic_stationary_coefficient": "3670/6627",
+      "cubic_stationary_coefficient": "0",
+      "quartic_error_if_stationary_map_is_replaced_by_its_linear_part": "0"
+    }
+  ],
+  "common_center_cut_comparisons": [
+    {
+      "seed": 5,
+      "plaquette_cut_coefficient": "1/2",
+      "complete_common_center_hessian_entries": 144,
+      "identity_checked_through_degree": 6,
+      "deleted_scalar_quadratic_coefficient": "3740/108241",
+      "force_square_quadratic_coefficient": "1496/108241",
+      "full_cubic_remainder_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "-419628/8368652915",
+        "53520896/1966633435025",
+        "-13586537623439/7704095718267240075"
+      ],
+      "nonlinear_completed_square_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "119355926008/262044072049906125"
+      ]
+    },
+    {
+      "seed": 5,
+      "plaquette_cut_coefficient": "0",
+      "complete_common_center_hessian_entries": 144,
+      "identity_checked_through_degree": 6,
+      "deleted_scalar_quadratic_coefficient": "7480/108241",
+      "force_square_quadratic_coefficient": "29920/324723",
+      "full_cubic_remainder_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "55950400/316335080187",
+        "-4281671680/44603246306367",
+        "108761643254512/19414321210033444989"
+      ],
+      "nonlinear_completed_square_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1674035968000/2773474458576206427"
+      ]
+    },
+    {
+      "seed": 13,
+      "plaquette_cut_coefficient": "1/2",
+      "complete_common_center_hessian_entries": 144,
+      "identity_checked_through_degree": 6,
+      "deleted_scalar_quadratic_coefficient": "2514/108241",
+      "force_square_quadratic_coefficient": "5028/541205",
+      "full_cubic_remainder_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "-4740147/209216322875",
+        "-56645448/9833167175125",
+        "16561013775594443/6420079765222700062500"
+      ],
+      "nonlinear_completed_square_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "940342537873/6551101801247653125"
+      ]
+    },
+    {
+      "seed": 13,
+      "plaquette_cut_coefficient": "0",
+      "complete_common_center_hessian_entries": 144,
+      "identity_checked_through_degree": 6,
+      "deleted_scalar_quadratic_coefficient": "5028/108241",
+      "force_square_quadratic_coefficient": "6704/108241",
+      "full_cubic_remainder_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "2808976/35148342243",
+        "302109056/14867748768789",
+        "-7607432278108/1198414889508237345"
+      ],
+      "nonlinear_completed_square_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "18831375104/102721276243563201"
+      ]
+    },
+    {
+      "seed": 29,
+      "plaquette_cut_coefficient": "1/2",
+      "complete_common_center_hessian_entries": 144,
+      "identity_checked_through_degree": 6,
+      "deleted_scalar_quadratic_coefficient": "306/108241",
+      "force_square_quadratic_coefficient": "612/541205",
+      "full_cubic_remainder_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "-70227/209216322875",
+        "-157896/9833167175125",
+        "-21134987627153/45532480604416312500"
+      ],
+      "nonlinear_completed_square_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "798682219/2183700600415884375"
+      ]
+    },
+    {
+      "seed": 29,
+      "plaquette_cut_coefficient": "0",
+      "complete_common_center_hessian_entries": 144,
+      "identity_checked_through_degree": 6,
+      "deleted_scalar_quadratic_coefficient": "612/108241",
+      "force_square_quadratic_coefficient": "816/108241",
+      "full_cubic_remainder_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "13872/11716114081",
+        "93568/1651972085421",
+        "1994200235396/1198414889508237345"
+      ],
+      "nonlinear_completed_square_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1257728/3804491712724563"
+      ]
+    }
+  ],
+  "rational_periodic_geometric_sum_cases": 24,
+  "verifier_sha256": "804c8ba7325b8902e5430d29fe7a3a1fe6a14e6b278e73345dc18750a3304112",
+  "all_checks_passed": true
+}

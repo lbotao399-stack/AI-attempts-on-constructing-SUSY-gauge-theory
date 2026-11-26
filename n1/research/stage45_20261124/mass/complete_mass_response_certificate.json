@@ -1,0 +1,23 @@
+{
+  "status": "exact finite identities passed; no uniform interacting or B08 claim",
+  "input_commit": "a573a6a4aab8412655530317e6e4fae2dac7e617",
+  "full_spin_color_dimension": 12,
+  "mass_two_form_terms": 6,
+  "complete_quartic_terms": 15,
+  "complete_conditional_output_terms": 22,
+  "conditional_covariance_scalar": "121/243",
+  "conditional_mean_square": "1/243",
+  "per_cell_quartic_response": "1/729",
+  "per_cell_mass_response": "-1210/729",
+  "per_cell_scalar_response": "146410/243",
+  "clifford_mass_reflection_checks": 24,
+  "five_nonscalar_mass_channels_are_reflection_odd": true,
+  "cell_sites": 81,
+  "tree_edges": 80,
+  "normalized_reflection_labels": 16,
+  "distinct_unrooted_reflected_trees": 8,
+  "maximum_center_path_length": 10,
+  "proof_path_length_upper_bound": 12,
+  "complete_path_reflection_checks": 5184,
+  "no_field_coordinate_removed": true
+}

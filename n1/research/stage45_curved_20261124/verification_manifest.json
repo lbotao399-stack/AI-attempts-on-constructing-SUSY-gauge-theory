@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "task": "stage45-curved-20261124",
+  "issue": 99,
+  "parent_issue": 72,
+  "date": "2026-11-24",
+  "timezone": "America/Los_Angeles",
+  "human_operator": "Li Botao",
+  "ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "input_commit": "22fc7463f74da9aeb68d1882bbc27232365b4a8d",
+  "input_tree": "e8a8545bd20b04b725e2041ca9bc21eda8d198a9",
+  "input_route_totals": {
+    "native_original": 25,
+    "native_corners": 26,
+    "wilson_majorana": 40
+  },
+  "milestone_credit_change": 0,
+  "scope": "Complete bounded analytic components; no B08/C14/C15 completion. Finite exact replays do not certify analytic or physical uniformity.",
+  "files": [
+    {
+      "path": "n1/research/stage45_curved_20261124/README.md",
+      "size_bytes": 7084,
+      "sha256": "15431d87c3c5de3eff8ac922fd6cefe4d8d44b17476f5ef2339b675ec6e8a48c",
+      "git_blob_sha": "502173ff724037bb7157680a0bd35f99e122516f"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/final_criterion_review.md",
+      "size_bytes": 14119,
+      "sha256": "238eeca470dd9bcc5dbba88bbba017484eb3ec732ad9af6ebc214521ef7804eb",
+      "git_blob_sha": "7de54b05244fc0d29afcdb914ba7796c33d7ddea"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/kernel/coupling_uniform_normalizer.md",
+      "size_bytes": 12094,
+      "sha256": "38cb6536a35b9798f03a4084ba85833035f7a431b947114dbe08e4ae7ef79b50",
+      "git_blob_sha": "ace12a8bb1de19e27f27c08d763688c3a75c1466"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/kernel/coupling_uniform_normalizer_certificate.json",
+      "size_bytes": 2184,
+      "sha256": "cedfdc4d4420a4faaf09ac6cc86d95f262762553cd92786ad2562c5e9ac9672c",
+      "git_blob_sha": "7fd1837f7fd929703f69c34b6886e409e936010b"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/kernel/independent_review.md",
+      "size_bytes": 6408,
+      "sha256": "93054c3b84c4d75bc56224dc32e8b341ecbdd2ff56602c5866d94f670595b725",
+      "git_blob_sha": "590d54284ba320bf65ed18bbb604e863e0572535"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/kernel/verify_coupling_uniform_normalizer.py",
+      "size_bytes": 6720,
+      "sha256": "7b530c8c6d9b7500175acdc596beabf841c98f3d7b243728e7827c9885e6f406",
+      "git_blob_sha": "c85cd7a17e086870da6760337818758b11d96188"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/mass/independent_review.md",
+      "size_bytes": 5356,
+      "sha256": "0a92fad905215063a9eac7acfa68e8fed035e8ffb33a7757ca128582f4a38b02",
+      "git_blob_sha": "3093a1842c80c8fad04d6a2d9fba79f0e6520bbf"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/mass/verify_ward_residual.py",
+      "size_bytes": 12018,
+      "sha256": "3b73bc2300cce3c9be139ede6c1622cdac493a3c88803fa451a6505d8a39403a",
+      "git_blob_sha": "70105aafdfabaf9f6fe94be7e5a5583ec9f054dd"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/mass/ward_residual_and_conditioning.md",
+      "size_bytes": 13359,
+      "sha256": "6fe13c468722a9b95ca26d299ab8e86ca777e816dc3deda6c42bfb716b973f12",
+      "git_blob_sha": "8fe9fc004ccb3df0d2483dd6ba31a15496e06bea"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/mass/ward_residual_certificate.json",
+      "size_bytes": 5466,
+      "sha256": "1b92473a2e06681ae3b62a09987709e6acfe0045de363b9fd9153d8319fc1f65",
+      "git_blob_sha": "312d09a462b0fb1f69bb37a86d3abb252e8cb8da"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+      "size_bytes": 9511,
+      "sha256": "89bee8ace296063319cd807623e1bc6b8660e6a94cd988baa5f1a67ae5eb0e9c",
+      "git_blob_sha": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/scalar/curved_grouped_cut_precision.md",
+      "size_bytes": 23171,
+      "sha256": "3af0edc3a15c09cd747e016043019af200610944ba3da9d1b2e227155abd6606",
+      "git_blob_sha": "80f7863ab4bd8a96fc9cc7a17819658ae48578e3"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/scalar/curved_grouped_cuts_certificate.json",
+      "size_bytes": 12615,
+      "sha256": "d45b082295e30d0e6898d6487e065b85b6a3f823eb55d1fbbfc9008f47b3bca8",
+      "git_blob_sha": "a933c980b21454e7307bb77b15e382f1da1cc57a"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/scalar/independent_review.md",
+      "size_bytes": 8702,
+      "sha256": "fa0325fe07b82eff4da18f2b48efe1d701a7f034057174b344c5fdbcf0cd16a7",
+      "git_blob_sha": "7b242927335a8303ecb0c85c0b5588dac043d4a4"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/scalar/kernel_independent_review.md",
+      "size_bytes": 3405,
+      "sha256": "6bfe36684b992d73dd2c588b1f3db7d2883aee71b3f22849fec8005e5f39d6c3",
+      "git_blob_sha": "4da2d0d0daabeff4304f2b009c359b460dc66e9e"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/scalar/verify_curved_grouped_cuts.py",
+      "size_bytes": 12294,
+      "sha256": "7bdd2ebe7b0c0cc0054a52174802f1338a1e75ced106f8c461bc8449eec887bb",
+      "git_blob_sha": "a3834b7500e87194f9ae61eeab020dbdf595839c"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/sources/complete_subset_review.md",
+      "size_bytes": 3517,
+      "sha256": "64a38e1da0b5aab511f021f66c3c528a8697266c1d9f13b22f7f932fcdfd20ff",
+      "git_blob_sha": "f19fbdaeff5205820ddbcee4b321abb6aa6e18f7"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/sources/independent_review.md",
+      "size_bytes": 4638,
+      "sha256": "9b8618d181141ca1c74f43c88e7ac7c88e411fafdfc9755b06dfdbc74a131c69",
+      "git_blob_sha": "d3d578c1889dd253dfcfa36c9bf3e9a93fce911f"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/sources/pairing_independent_source_bound.md",
+      "size_bytes": 16567,
+      "sha256": "770fb7927f6ac6b9f4272d329683b14e28d358c90f0a5fccb980ea462908941a",
+      "git_blob_sha": "02c746c30b2d75027695ab7f3a3ad22b2a82e80b"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/sources/pairing_independent_sources_certificate.json",
+      "size_bytes": 2408,
+      "sha256": "78f9c7fcdc13f7a652ea53ec6c59a7cb242915cecd87d9efb6c40693d1fdc55e",
+      "git_blob_sha": "927372b029b14397c0fc64e4dd0459a019147ee6"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/sources/verify_pairing_independent_sources.py",
+      "size_bytes": 13698,
+      "sha256": "d81fa0a318755a069be7001940ae2f614b7fcbd488499742826efd988d510c71",
+      "git_blob_sha": "ee99708bbd7467f059ab7a35875fb2836272fd80"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/work_packet.md",
+      "size_bytes": 2326,
+      "sha256": "4e1b4a5740d6a376a7831db2e160c40b5eb2b1fa8aceb9b0c9cc6fabb41b2cd1",
+      "git_blob_sha": "4d37f4fb13ef1c79f8fb66be39d448df36badff0"
+    }
+  ],
+  "executed_checks": [
+    {
+      "command": "python3 -I -B n1/research/stage45_curved_20261124/kernel/verify_coupling_uniform_normalizer.py",
+      "status": "passed",
+      "executed_by": [
+        "root author"
+      ],
+      "independent_review": [
+        "kernel/independent_review.md",
+        "scalar/kernel_independent_review.md"
+      ],
+      "certificate": "kernel/coupling_uniform_normalizer_certificate.json"
+    },
+    {
+      "command": "python3 -I -B n1/research/stage45_curved_20261124/scalar/verify_curved_grouped_cuts.py",
+      "status": "passed",
+      "executed_by": [
+        "curved_scalar author",
+        "root independent replay"
+      ],
+      "independent_review": [
+        "scalar/independent_review.md"
+      ],
+      "certificate": "scalar/curved_grouped_cuts_certificate.json"
+    },
+    {
+      "command": "python3 -I -B n1/research/stage45_curved_20261124/sources/verify_pairing_independent_sources.py --write",
+      "status": "passed",
+      "executed_by": [
+        "sources author, final version",
+        "root independent replay of complete Fock/source algebra before addition of the subset-sum check"
+      ],
+      "independent_review": [
+        "sources/independent_review.md",
+        "sources/complete_subset_review.md"
+      ],
+      "additional_independent_check": "curved_scalar directly enumerated 18 complete source families and 1022 subsets for equation (13a), independently of the author program",
+      "certificate": "sources/pairing_independent_sources_certificate.json",
+      "reference_correction": "After the final replay only a reference URL and its proof hash changed; the source algebra and verifier are unchanged."
+    },
+    {
+      "command": "python3 -I -B n1/research/stage45_curved_20261124/mass/verify_ward_residual.py",
+      "status": "passed",
+      "executed_by": [
+        "mass author",
+        "root independent replay"
+      ],
+      "independent_review": [
+        "mass/independent_review.md"
+      ],
+      "certificate": "mass/ward_residual_certificate.json"
+    }
+  ],
+  "attribution": {
+    "kernel": "root author; sources and curved_scalar reviewers",
+    "scalar": "curved_scalar author; sources reviewer",
+    "sources": "sources author; root reviewer; root-contributed equation (13a) separately reviewed by curved_scalar",
+    "mass": "mass author; root reviewer; original physical Ward condition by Claude Code claude-fable-5-2 in PR75 retained",
+    "criterion_gate": "curved_scalar; excludes independent review of own scalar proof"
+  },
+  "source_pins": [
+    {
+      "description": "canonical mathematical and metadata input",
+      "commit": "22fc7463f74da9aeb68d1882bbc27232365b4a8d"
+    },
+    {
+      "description": "original physical Ward mass condition, PR75",
+      "commit": "437bce05fdfb2d49052d14d78b1ffa0555028145",
+      "path": "n1/research/team_20261124/b08/README.md",
+      "blob_sha": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba"
+    },
+    {
+      "description": "original complete coherent transfer theorem",
+      "commit": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a",
+      "path": "n1/research/stage25_20261124/source_transfer_theorem.md",
+      "blob_sha": "75324f1cb1179284b54652d2eb2dc8f16e2087a5"
+    },
+    {
+      "description": "Bessel infinite product used in kernel analytic proof",
+      "url": "https://dlmf.nist.gov/10.21.E15"
+    }
+  ],
+  "remaining_gate": "final_criterion_review.md",
+  "manifest_note": "This manifest excludes itself to avoid a self-referential content hash. The scientific commit and integration record pin this file separately."
+}

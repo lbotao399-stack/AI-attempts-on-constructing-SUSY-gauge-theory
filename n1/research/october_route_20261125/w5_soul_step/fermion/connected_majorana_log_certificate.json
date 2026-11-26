@@ -1,0 +1,942 @@
+{
+  "October_reviewed_source": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "W1_README_blob": "f39236ae0ceb8008c12fcfa7235fa62fb7f955bc",
+  "W1_source": "f01793f6d1f7635210d5a1b0de8629b5596e675c",
+  "author": "ChatGPT, GPT-6 Astra Pro, mass agent",
+  "bare_Wilson_constant_algebra": [
+    {
+      "a": "1/10",
+      "exp_minus_alpha": "1/2",
+      "q_at_declared_threshold": "1/2"
+    },
+    {
+      "a": "1",
+      "exp_minus_alpha": "1/2",
+      "q_at_declared_threshold": "1/2"
+    },
+    {
+      "a": "3",
+      "exp_minus_alpha": "1/2",
+      "q_at_declared_threshold": "1/2"
+    },
+    {
+      "a": "1/10",
+      "exp_minus_alpha": "3/4",
+      "q_at_declared_threshold": "1/2"
+    },
+    {
+      "a": "1",
+      "exp_minus_alpha": "3/4",
+      "q_at_declared_threshold": "1/2"
+    },
+    {
+      "a": "3",
+      "exp_minus_alpha": "3/4",
+      "q_at_declared_threshold": "1/2"
+    },
+    {
+      "a": "1/10",
+      "exp_minus_alpha": "31/32",
+      "q_at_declared_threshold": "1/2"
+    },
+    {
+      "a": "1",
+      "exp_minus_alpha": "31/32",
+      "q_at_declared_threshold": "1/2"
+    },
+    {
+      "a": "3",
+      "exp_minus_alpha": "31/32",
+      "q_at_declared_threshold": "1/2"
+    },
+    {
+      "a": "1/10",
+      "exp_minus_alpha": "63/64",
+      "q_at_declared_threshold": "1/2"
+    },
+    {
+      "a": "1",
+      "exp_minus_alpha": "63/64",
+      "q_at_declared_threshold": "1/2"
+    },
+    {
+      "a": "3",
+      "exp_minus_alpha": "63/64",
+      "q_at_declared_threshold": "1/2"
+    },
+    {
+      "a": "1/10",
+      "exp_minus_alpha": "255/256",
+      "q_at_declared_threshold": "1/2"
+    },
+    {
+      "a": "1",
+      "exp_minus_alpha": "255/256",
+      "q_at_declared_threshold": "1/2"
+    },
+    {
+      "a": "3",
+      "exp_minus_alpha": "255/256",
+      "q_at_declared_threshold": "1/2"
+    }
+  ],
+  "canonical_input": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f",
+  "complete_Majorana_source_algebra": {
+    "C": [
+      [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "Gamma": "1",
+    "Gaussian_source_exponential_order": 6,
+    "M": [
+      [
+        "2",
+        "0",
+        "0",
+        "0",
+        "1/4",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "2",
+        "0",
+        "0",
+        "0",
+        "1/4",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "2",
+        "0",
+        "0",
+        "0",
+        "1/4",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "2",
+        "0",
+        "0",
+        "0",
+        "1/4",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "1/4",
+        "0",
+        "0",
+        "0",
+        "2",
+        "0",
+        "0",
+        "0",
+        "1/4",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1/4",
+        "0",
+        "0",
+        "0",
+        "2",
+        "0",
+        "0",
+        "0",
+        "1/4",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1/4",
+        "0",
+        "0",
+        "0",
+        "2",
+        "0",
+        "0",
+        "0",
+        "1/4",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "1/4",
+        "0",
+        "0",
+        "0",
+        "2",
+        "0",
+        "0",
+        "0",
+        "1/4"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/4",
+        "0",
+        "0",
+        "0",
+        "2",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/4",
+        "0",
+        "0",
+        "0",
+        "2",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/4",
+        "0",
+        "0",
+        "0",
+        "2",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/4",
+        "0",
+        "0",
+        "0",
+        "2"
+      ]
+    ],
+    "Pf_C": "-1",
+    "Pf_CM": "-961/16",
+    "S": [
+      [
+        "0",
+        "0",
+        "0",
+        "-63/124",
+        "0",
+        "0",
+        "0",
+        "2/31",
+        "0",
+        "0",
+        "0",
+        "-1/124"
+      ],
+      [
+        "0",
+        "0",
+        "63/124",
+        "0",
+        "0",
+        "0",
+        "-2/31",
+        "0",
+        "0",
+        "0",
+        "1/124",
+        "0"
+      ],
+      [
+        "0",
+        "-63/124",
+        "0",
+        "0",
+        "0",
+        "2/31",
+        "0",
+        "0",
+        "0",
+        "-1/124",
+        "0",
+        "0"
+      ],
+      [
+        "63/124",
+        "0",
+        "0",
+        "0",
+        "-2/31",
+        "0",
+        "0",
+        "0",
+        "1/124",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "2/31",
+        "0",
+        "0",
+        "0",
+        "-16/31",
+        "0",
+        "0",
+        "0",
+        "2/31"
+      ],
+      [
+        "0",
+        "0",
+        "-2/31",
+        "0",
+        "0",
+        "0",
+        "16/31",
+        "0",
+        "0",
+        "0",
+        "-2/31",
+        "0"
+      ],
+      [
+        "0",
+        "2/31",
+        "0",
+        "0",
+        "0",
+        "-16/31",
+        "0",
+        "0",
+        "0",
+        "2/31",
+        "0",
+        "0"
+      ],
+      [
+        "-2/31",
+        "0",
+        "0",
+        "0",
+        "16/31",
+        "0",
+        "0",
+        "0",
+        "-2/31",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "-1/124",
+        "0",
+        "0",
+        "0",
+        "2/31",
+        "0",
+        "0",
+        "0",
+        "-63/124"
+      ],
+      [
+        "0",
+        "0",
+        "1/124",
+        "0",
+        "0",
+        "0",
+        "-2/31",
+        "0",
+        "0",
+        "0",
+        "63/124",
+        "0"
+      ],
+      [
+        "0",
+        "-1/124",
+        "0",
+        "0",
+        "0",
+        "2/31",
+        "0",
+        "0",
+        "0",
+        "-63/124",
+        "0",
+        "0"
+      ],
+      [
+        "1/124",
+        "0",
+        "0",
+        "0",
+        "-2/31",
+        "0",
+        "0",
+        "0",
+        "63/124",
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "additional_odd_probe_tags_checked_one_at_a_time": 12,
+    "all_external_labels": 4096,
+    "all_internal_labels": 4096,
+    "body_connected_coefficients_1_to_8": [
+      "39871/8453045394341888",
+      "9787190271/142907952877609209606889262809088",
+      "-663602112030209/1812011119330353133789373836665745464035918217216",
+      "-28596426355740936193/20422682995668974372716464064501959272820252695742283080735391744",
+      "5066971201471657237796351/215792333045805020017522775173430115251466590364407949950370463740389110935715840",
+      "-16552687090460221633059221163/729640954794853169856625152261444725386316995467134725004587312922788977228072785505772390842368",
+      "-27287204207696196046439758189260289/21586908393581479511905116754854335579190668972005907236833129099323152360912973087020047160597054397646576287744",
+      "1449106744737760330606629246194738720767/208542990370793336558491085962308440075076166496104672620119662506316967341125744802798383290654650113869762129013292028571680768"
+    ],
+    "body_expectation": "19959189124302020141092064650600644095/19959189124207877404071227889522049024",
+    "body_log_rational_upper_bound": "94142737020836761078595071/19959189124207877404071227889522049024",
+    "body_polynomial_coefficients": [
+      "1",
+      "39871/8453045394341888",
+      "92489/1161777712649658636892635136",
+      "-513/19959189124207877404071227889522049024"
+    ],
+    "complete_source_coefficients_sha256": "1dc1d99c0c6776b848380fcb279cab6cc78c8fa23124907c963844b09de31b56",
+    "diagonal_dominance_gap": "3/2",
+    "epsilon_W": "29841/34359738368",
+    "epsilon_complete_joint": "6442480785/34359738368",
+    "external_odd_tags": 12,
+    "full_covariance_row_sum": "20/31",
+    "h": "2",
+    "highest_body_connected_order_checked": 64,
+    "interaction_coefficient_denominator": 1099511627776,
+    "internal_generators": 12,
+    "joint_log_upper_bound": "199716904335/807452658008",
+    "nonzero_external_coefficients": 1945,
+    "nonzero_interaction_monomials": 1778,
+    "nonzero_interaction_monomials_by_degree": {
+      "10": 62,
+      "12": 1,
+      "4": 443,
+      "6": 828,
+      "8": 444
+    },
+    "nonzero_source_log_coefficients": 2047,
+    "normalized_source_log_order": 6,
+    "q_complete_joint": "32212403925/133143986176",
+    "recovery_exponential_order": 6,
+    "scope": "Auxiliary one-site full 12-generator Majorana algebra; not a Wilson lattice.",
+    "source_log_weighted_norm": "2788198860650279235007692815723127309679635730222731558557292063406303627312847794773821663466940872868441325444133870827170236328690605944597355966048673361335214565575167672743300754691310572145104840287156018908146688/12644083518789490020987380582627488537309042571589366962875851755475446041514241661363971414886491143065405849578879666776319223059533740057914124862746931044459559875567104196241569036524013867008080046998504362406103378125",
+    "source_radius_each_tag": "1/128"
+  },
+  "complete_path_supports": [
+    {
+      "all_sites": 81,
+      "bound": 81,
+      "exact_exp_minus_distance_sum": "16",
+      "periods": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "all_sites": 256,
+      "bound": 81,
+      "exact_exp_minus_distance_sum": "6561/256",
+      "periods": [
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "all_sites": 625,
+      "bound": 81,
+      "exact_exp_minus_distance_sum": "625/16",
+      "periods": [
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "all_sites": 360,
+      "bound": 81,
+      "exact_exp_minus_distance_sum": "945/32",
+      "periods": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "all_sites": 945,
+      "bound": 81,
+      "exact_exp_minus_distance_sum": "1265/32",
+      "periods": [
+        3,
+        5,
+        7,
+        9
+      ]
+    }
+  ],
+  "connected_cumulants": {
+    "additional_orders": [
+      5,
+      6
+    ],
+    "complete_ordered_grammars": "all 6^n tuples for 1<=n<=4",
+    "repeated_vertices_retained": true,
+    "six_bilinears_covering_all_twelve_generators": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        8,
+        11
+      ],
+      [
+        9,
+        10
+      ]
+    ],
+    "total_cases": 1722
+  },
+  "exact_labelled_trees": [
+    {
+      "child_factorial_sum": 1,
+      "exact_target": 1,
+      "trees": 1,
+      "vertices": 1
+    },
+    {
+      "child_factorial_sum": 1,
+      "exact_target": 1,
+      "trees": 1,
+      "vertices": 2
+    },
+    {
+      "child_factorial_sum": 4,
+      "exact_target": 4,
+      "trees": 3,
+      "vertices": 3
+    },
+    {
+      "child_factorial_sum": 30,
+      "exact_target": 30,
+      "trees": 16,
+      "vertices": 4
+    },
+    {
+      "child_factorial_sum": 336,
+      "exact_target": 336,
+      "trees": 125,
+      "vertices": 5
+    },
+    {
+      "child_factorial_sum": 5040,
+      "exact_target": 5040,
+      "trees": 1296,
+      "vertices": 6
+    },
+    {
+      "child_factorial_sum": 95040,
+      "exact_target": 95040,
+      "trees": 16807,
+      "vertices": 7
+    },
+    {
+      "child_factorial_sum": 2162160,
+      "exact_target": 2162160,
+      "trees": 262144,
+      "vertices": 8
+    }
+  ],
+  "executed_counts": {
+    "Majorana_orientation": 2,
+    "all_12_odd_probes_all_4096_source_coefficients": 49152,
+    "all_4096_Gaussian_moments": 4096,
+    "all_4096_Gram_minor_bounds": 4096,
+    "all_4096_J_square": 4096,
+    "all_4096_complete_source_J_reality": 4096,
+    "all_4096_full_even_source_shift": 4096,
+    "all_4096_interacting_source_coefficients": 4096,
+    "all_4096_normalized_log_exponential": 4096,
+    "all_4096_original_source_contacts": 4096,
+    "all_Pruefer_tree_counts": 8,
+    "all_allowed_interaction_degrees_present": 5,
+    "all_labelled_tree_child_factorials": 8,
+    "auxiliary_matrix_gap": 2,
+    "body_polynomial_identity": 1,
+    "complete_interaction_J_reality": 1,
+    "complete_joint_norm_smallness": 1,
+    "complete_multigraph_forest_identities": 815,
+    "complete_path_support_sizes": 60,
+    "complete_source_log_norm_bound": 1,
+    "connected_body_orders_1_to_64": 64,
+    "connected_coefficients_exact_rationals": 64,
+    "exact_PSD_interpolation_decomposition": 20,
+    "exact_Wilson_conjugation_constant": 15,
+    "exact_interacting_body_positive": 1,
+    "exact_interaction_nilpotence": 1,
+    "exact_one_over_96_threshold": 15,
+    "forest_ordering_chambers": 69293,
+    "full_B_reality": 144,
+    "full_C_invariance": 144,
+    "full_colour_extensive_example": 1,
+    "full_colour_positive_all_volumes": 4,
+    "full_covariance_antisymmetry": 144,
+    "full_four_torus_convolution_bounds": 5,
+    "full_inverse_identity": 144,
+    "full_matrix_antisymmetry": 144,
+    "highest_external_degree_retained": 2,
+    "incoming_fixed_radius_inequalities_through_96": 13968,
+    "interior_path_root_cover_payments": 1056,
+    "interior_root_path_distances": 4872,
+    "negative_controls": 8,
+    "nonzero_Wick_pairings_evaluated": 22956,
+    "repeated_label_Mobius_vs_connected_Wick": 1722,
+    "repeated_occurrences_not_truncated": 1,
+    "replicated_Gram_Pfaffian_checks": 480,
+    "root_radius_inequalities_through_96": 14259,
+    "spanning_forests_integrated": 5746
+  },
+  "forest_polynomial_identity": {
+    "complete_multigraph_cases": 815,
+    "five_vertex_complete_graph_cases": 16,
+    "three_full_grammars": [
+      {
+        "edge_multiplicities": "0 through 5",
+        "vertices": 2
+      },
+      {
+        "edge_multiplicities": "0 through 3",
+        "vertices": 3
+      },
+      {
+        "edge_multiplicities": "0 through 2",
+        "vertices": 4
+      }
+    ]
+  },
+  "full_colour_extensive_zero_free_example": {
+    "Gamma": 1,
+    "h": 2,
+    "mu": 1,
+    "q": "3/16",
+    "quartic_coefficient_each_colour": "1/512",
+    "rooted_epsilon": "3/32",
+    "rooted_log_bound": "3/26",
+    "volumes": [
+      {
+        "closeness_less_than_one": true,
+        "complete_internal_generators": 12,
+        "expectation_exact": "(513/512)^3",
+        "expectation_positive": true,
+        "volume": 1
+      },
+      {
+        "closeness_less_than_one": true,
+        "complete_internal_generators": 96,
+        "expectation_exact": "(513/512)^24",
+        "expectation_positive": true,
+        "volume": 8
+      },
+      {
+        "closeness_less_than_one": false,
+        "complete_internal_generators": 1536,
+        "expectation_exact": "(513/512)^384",
+        "expectation_positive": true,
+        "volume": 128
+      },
+      {
+        "closeness_less_than_one": false,
+        "complete_internal_generators": 6144,
+        "expectation_exact": "(513/512)^1536",
+        "expectation_positive": true,
+        "volume": 512
+      }
+    ]
+  },
+  "human_operator": "Li Botao",
+  "milestone_credit_change": 0,
+  "negative_controls": [
+    "Reversing the sign of the full Gaussian source contact fails.",
+    "Dropping every coincident quadratic source contact fails.",
+    "Changing the source shift from plus S*eta to minus S*eta fails on an odd probe.",
+    "Omitting the Catalan factor already fails at three vertices.",
+    "Charging a second incoming h denominator fails at p=1,c=0.",
+    "Keeping only one of the three triangle spanning trees fails.",
+    "Rooting only original field sites misses an interior covariance-path site.",
+    "Full-colour positive zero-free example violates |expectation-1|<1 at V=128."
+  ],
+  "proof_sha256": "9f2e4bc0e446621ded14bdb0c104daba9cfed36add88636a797a58912ec342c4",
+  "root_and_incoming_radius_payments": {
+    "maximum_internal_degree": 96,
+    "radii": [
+      [
+        "1",
+        "2"
+      ],
+      [
+        "2/3",
+        "7/4"
+      ],
+      [
+        "3/2",
+        "5/2"
+      ]
+    ]
+  },
+  "scope": "Exact finite auxiliary algebra/combinatorics; no physical trajectory or score certification.",
+  "script_sha256": "551d966df2dc91537a6add10bf4ec53a9a32f29b8f54ea9197477fcec84cb650",
+  "stable_Gram_interpolation": {
+    "repeated_physical_labels_allowed": true,
+    "replicated_selected_Pfaffians": 480,
+    "selected_even_degrees": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12
+    ]
+  },
+  "status": "passed",
+  "task": "W5 / Issue119"
+}

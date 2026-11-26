@@ -1,0 +1,156 @@
+{
+  "arithmetic": "Python integers and fractions; exact eight-coordinate radical algebra",
+  "author_files": {
+    "free_reference_bridge.md": "d9511c1f2c49e1ae20aa59ac51476defd64f2c28953878870459875be41be0ab",
+    "free_reference_bridge_checks.py": "9ea9ea115fa9021762253a702b0a001583d33ed565cef3ca7c23f3fc055cdfe2"
+  },
+  "canonical_project_input": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f",
+  "character_and_filter_checks": [
+    {
+      "L": 3,
+      "four_dimensional_aliases_in_tensor_identity": 81,
+      "one_dimensional_aliases": 3,
+      "one_dimensional_ordered_digit_pairs": 9
+    },
+    {
+      "L": 9,
+      "four_dimensional_aliases_in_tensor_identity": 6561,
+      "one_dimensional_aliases": 9,
+      "one_dimensional_ordered_digit_pairs": 81
+    },
+    {
+      "L": 27,
+      "four_dimensional_aliases_in_tensor_identity": 531441,
+      "one_dimensional_aliases": 27,
+      "one_dimensional_ordered_digit_pairs": 729
+    },
+    {
+      "L": 81,
+      "four_dimensional_aliases_in_tensor_identity": 43046721,
+      "one_dimensional_aliases": 81,
+      "one_dimensional_ordered_digit_pairs": 6561
+    }
+  ],
+  "complete_alias_edge_checks": [
+    {
+      "L": 3,
+      "enumerated_four_dimensional_aliases": 81,
+      "enumerated_nonprincipal_aliases": 80,
+      "oriented_torus_edge_relabellings": 648,
+      "real_representative_grid_checks": 1620
+    },
+    {
+      "L": 9,
+      "enumerated_four_dimensional_aliases": 6561,
+      "enumerated_nonprincipal_aliases": 6560,
+      "oriented_torus_edge_relabellings": 52488,
+      "real_representative_grid_checks": 131220
+    },
+    {
+      "L": 27,
+      "enumerated_four_dimensional_aliases": 531441,
+      "enumerated_nonprincipal_aliases": 531440,
+      "oriented_torus_edge_relabellings": 4251528,
+      "real_representative_grid_checks": 10628820
+    }
+  ],
+  "complete_light_cone_checks": [
+    {
+      "L": 3,
+      "coarse_spatial_square_upper_bound": "72/10376293541461622783",
+      "coarse_temporal_imaginary_square_upper_bound": "1/576460752303423488",
+      "full_matrix_dimension": 12,
+      "nonzero_scalar_part": "1/107667467658578185694832078341246287872",
+      "retained_adjoint_colours": 3,
+      "retained_spinor_coordinates": 4
+    },
+    {
+      "L": 9,
+      "coarse_spatial_square_upper_bound": "648/93386641873154605055",
+      "coarse_temporal_imaginary_square_upper_bound": "1/576460752303423488",
+      "full_matrix_dimension": 12,
+      "nonzero_scalar_part": "1/8721064880344833042028491480626186158080",
+      "retained_adjoint_colours": 3,
+      "retained_spinor_coordinates": 4
+    },
+    {
+      "L": 27,
+      "coarse_spatial_square_upper_bound": "5832/840479776858391445503",
+      "coarse_temporal_imaginary_square_upper_bound": "1/576460752303423488",
+      "full_matrix_dimension": 12,
+      "nonzero_scalar_part": "1/706406255307931476411031648145588210368512",
+      "retained_adjoint_colours": 3,
+      "retained_spinor_coordinates": 4
+    },
+    {
+      "L": 81,
+      "coarse_spatial_square_upper_bound": "52488/7564317991725523009535",
+      "coarse_temporal_imaginary_square_upper_bound": "1/576460752303423488",
+      "full_matrix_dimension": 12,
+      "nonzero_scalar_part": "1/57218906679942449589354078043726449223925760",
+      "retained_adjoint_colours": 3,
+      "retained_spinor_coordinates": 4
+    }
+  ],
+  "counts": {
+    "analytic_square_normalizations": 4,
+    "budget_equalities": 11,
+    "complete_absolute_square_identities": 4,
+    "complete_bilinear_colour_spin_count": 4,
+    "complete_character_sums": 236,
+    "exact_light_cone_scalar_identities": 4,
+    "filter_pair_orthogonality": 14760,
+    "filter_parity": 4,
+    "fine_principal_cube_checks": 10761660,
+    "fine_representative_length_checks": 10761660,
+    "full_alias_cardinalities": 3,
+    "full_charge_unitarity_entries": 576,
+    "full_clifford_anticommutator_entries": 9216,
+    "full_clifford_hermiticity_entries": 2304,
+    "full_four_dimensional_aliases": 538083,
+    "full_wilson_light_cone_zero_entries": 1152,
+    "light_cone_coordinate_equalities": 4,
+    "light_cone_inside_cancellation_polydisc": 4,
+    "light_cone_inside_common_strip": 8,
+    "matrix_dimension_checks": 92,
+    "nonprincipal_alias_separations": 538080,
+    "nonzero_full_light_cone_matrices": 8,
+    "rooted_bilinear_count": 2,
+    "strict_budget_inequalities": 10,
+    "torus_edge_alias_bijections": 4304664
+  },
+  "exclusions": [
+    "No approximate spectrum or quadrature.",
+    "No field, colour, spinor or momentum-alias deletion.",
+    "No gauge-dependent interacting or signed-mass spatial theorem.",
+    "No conditional-gauge mixing or physical source-normalization claim.",
+    "No milestone or score change."
+  ],
+  "rational_budgets": {
+    "cancellation_matrix_change": "5381/20832",
+    "contact_plus_nonprincipal_bound": "37/42",
+    "fine_inverse_relative_change": "1024/16777215",
+    "full_covariance_change": "1101659111296/70368723206145",
+    "full_dirac_bound": "96/29",
+    "near_zero_dirac_bound": "195/992",
+    "nonprincipal_inverse_margin_times_L": "3681/992",
+    "principal_operator_bound": "65/496",
+    "strip_width": "1/16777216",
+    "zero_alias_weight_change": "1/7"
+  },
+  "result": "PASS",
+  "route_input": "17afe8b9a789252b287ff4faab11af546ad16052",
+  "scope": "Exact finite identities and rational inequalities only; all-step holomorphy, Fourier convergence and physical scope are proved in the companion note.",
+  "w1_norm_input": {
+    "commit": "f01793f6d1f7635210d5a1b0de8629b5596e675c",
+    "definition": "Definition N",
+    "git_blob": "f39236ae0ceb8008c12fcfa7235fa62fb7f955bc",
+    "path": "n1/research/october_route_20261125/w1_body_soul/README.md"
+  },
+  "w4_input": {
+    "commit": "6214ef4bd12e1bfae8d15e0c5611489f4ca7ee4f",
+    "git_blob": "90f291c7c02118caeefe61dd9f6e2abd41f908fa",
+    "path": "n1/research/october_route_20261125/w4_fermion_rg_map/free/free_invariant_family.md",
+    "sha256": "7a056952a99fd13145af35b82d5aa468bd80ee69598a092e9a1db077ad959237"
+  }
+}

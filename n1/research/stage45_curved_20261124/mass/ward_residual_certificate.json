@@ -1,0 +1,247 @@
+{
+  "claim": "Exact auxiliary affine-mass control, not a Wilson lattice certificate",
+  "arithmetic": "fractions.Fraction; no floating point",
+  "majorana_generators": 12,
+  "colors": 3,
+  "external_source_subsets_per_case": 4096,
+  "even_external_source_subsets_per_case": 2048,
+  "odd_external_source_subsets": "All identically zero; none discarded",
+  "full_affine_polynomial_families": 6,
+  "rational_positive_domain_cases": 18,
+  "gap_lower_bound": "13/8",
+  "inverse_upper_bound": "8/13",
+  "normalizer_lower_bound": "(13/8)^6",
+  "counters": {
+    "polynomial_source_identities": 12288,
+    "odd_source_identities": 12288,
+    "full_mass_mark_identities": 12288,
+    "normalized_source_identities": 36864,
+    "normalized_mass_identities": 36864,
+    "complete_minor_bounds": 73728,
+    "ward_identities": 54,
+    "determinant_zero_controls": 6,
+    "kernel_saturated_controls": 4
+  },
+  "polynomial_families": [
+    {
+      "epsilon": "1/16",
+      "v": "0",
+      "normalizer_coefficients": [
+        "1070599167/16777216",
+        "3139587/16384",
+        "15710211/65536",
+        "5117/32",
+        "15357/256",
+        "12",
+        "1"
+      ]
+    },
+    {
+      "epsilon": "1/16",
+      "v": "-1/16",
+      "normalizer_coefficients": [
+        "64",
+        "192",
+        "240",
+        "160",
+        "60",
+        "12",
+        "1"
+      ]
+    },
+    {
+      "epsilon": "1/16",
+      "v": "-1/8",
+      "normalizer_coefficients": [
+        "1070599167/16777216",
+        "3139587/16384",
+        "15710211/65536",
+        "5117/32",
+        "15357/256",
+        "12",
+        "1"
+      ]
+    },
+    {
+      "epsilon": "1/257",
+      "v": "0",
+      "normalizer_coefficients": [
+        "18440546283214875/288136807515649",
+        "837587976300/4362470401",
+        "1046988140715/4362470401",
+        "10567816/66049",
+        "3962937/66049",
+        "12",
+        "1"
+      ]
+    },
+    {
+      "epsilon": "1/257",
+      "v": "-1/257",
+      "normalizer_coefficients": [
+        "64",
+        "192",
+        "240",
+        "160",
+        "60",
+        "12",
+        "1"
+      ]
+    },
+    {
+      "epsilon": "1/257",
+      "v": "-2/257",
+      "normalizer_coefficients": [
+        "18440546283214875/288136807515649",
+        "837587976300/4362470401",
+        "1046988140715/4362470401",
+        "10567816/66049",
+        "3962937/66049",
+        "12",
+        "1"
+      ]
+    }
+  ],
+  "ward_cases": [
+    {
+      "epsilon": "1/16",
+      "v": "0",
+      "m": "-1/4",
+      "ward_mass": "-1/4",
+      "derivative": "1",
+      "normalizer": "480048687/16777216"
+    },
+    {
+      "epsilon": "1/16",
+      "v": "0",
+      "m": "0",
+      "ward_mass": "0",
+      "derivative": "1",
+      "normalizer": "1070599167/16777216"
+    },
+    {
+      "epsilon": "1/16",
+      "v": "0",
+      "m": "1/4",
+      "ward_mass": "1/4",
+      "derivative": "1",
+      "normalizer": "2171747375/16777216"
+    },
+    {
+      "epsilon": "1/16",
+      "v": "-1/16",
+      "m": "-1/4",
+      "determinant": "0",
+      "normalizer": "117649/4096"
+    },
+    {
+      "epsilon": "1/16",
+      "v": "-1/16",
+      "m": "0",
+      "determinant": "0",
+      "normalizer": "64"
+    },
+    {
+      "epsilon": "1/16",
+      "v": "-1/16",
+      "m": "1/4",
+      "determinant": "0",
+      "normalizer": "531441/4096"
+    },
+    {
+      "epsilon": "1/16",
+      "v": "-1/8",
+      "m": "-1/4",
+      "ward_mass": "-15/4",
+      "derivative": "-1",
+      "normalizer": "480048687/16777216"
+    },
+    {
+      "epsilon": "1/16",
+      "v": "-1/8",
+      "m": "0",
+      "ward_mass": "-4",
+      "derivative": "-1",
+      "normalizer": "1070599167/16777216"
+    },
+    {
+      "epsilon": "1/16",
+      "v": "-1/8",
+      "m": "1/4",
+      "ward_mass": "-17/4",
+      "derivative": "-1",
+      "normalizer": "2171747375/16777216"
+    },
+    {
+      "epsilon": "1/257",
+      "v": "0",
+      "m": "-1/4",
+      "ward_mass": "-1/4",
+      "derivative": "1",
+      "normalizer": "33898504503905366625/1180208363584098304"
+    },
+    {
+      "epsilon": "1/257",
+      "v": "0",
+      "m": "0",
+      "ward_mass": "0",
+      "derivative": "1",
+      "normalizer": "18440546283214875/288136807515649"
+    },
+    {
+      "epsilon": "1/257",
+      "v": "0",
+      "m": "1/4",
+      "ward_mass": "1/4",
+      "derivative": "1",
+      "normalizer": "153126339262954346177/1180208363584098304"
+    },
+    {
+      "epsilon": "1/257",
+      "v": "-1/257",
+      "m": "-1/4",
+      "determinant": "0",
+      "normalizer": "117649/4096"
+    },
+    {
+      "epsilon": "1/257",
+      "v": "-1/257",
+      "m": "0",
+      "determinant": "0",
+      "normalizer": "64"
+    },
+    {
+      "epsilon": "1/257",
+      "v": "-1/257",
+      "m": "1/4",
+      "determinant": "0",
+      "normalizer": "531441/4096"
+    },
+    {
+      "epsilon": "1/257",
+      "v": "-2/257",
+      "m": "-1/4",
+      "ward_mass": "-15/4",
+      "derivative": "-1",
+      "normalizer": "33898504503905366625/1180208363584098304"
+    },
+    {
+      "epsilon": "1/257",
+      "v": "-2/257",
+      "m": "0",
+      "ward_mass": "-4",
+      "derivative": "-1",
+      "normalizer": "18440546283214875/288136807515649"
+    },
+    {
+      "epsilon": "1/257",
+      "v": "-2/257",
+      "m": "1/4",
+      "ward_mass": "-17/4",
+      "derivative": "-1",
+      "normalizer": "153126339262954346177/1180208363584098304"
+    }
+  ],
+  "physical_scope": "Finite algebraic identities and conditioning obstruction only",
+  "status": "passed"
+}

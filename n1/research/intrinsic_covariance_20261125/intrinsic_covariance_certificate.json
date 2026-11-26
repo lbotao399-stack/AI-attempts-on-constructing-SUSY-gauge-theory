@@ -1,0 +1,26 @@
+{
+  "input_commit": "8316bf4e302d1e3c734f433907e174c983628666",
+  "task": "C14-intrinsic-linear-covariance-20261125",
+  "human_operator": "Li Botao",
+  "ai_author": "ChatGPT GPT-6 Astra Pro, closure_research",
+  "status": "all declared exact finite checks passed",
+  "arithmetic": "Python unbounded integers and fractions.Fraction",
+  "counts": {
+    "one_dimensional_normalizations": 24,
+    "one_dimensional_difference_identities": 24,
+    "complete_translation_inequalities": 408,
+    "four_dimensional_tensor_translation_inequalities": 3750,
+    "complete_cell_sites": 81,
+    "retained_internal_gram_entries": 144,
+    "fine_majorana_coordinates_in_cell": 972,
+    "ordered_complete_cell_pairs": 6561,
+    "complete_oriented_coordinate_word_checks": 5000,
+    "full_interlevel_count_depths": 64,
+    "weighted_history_exact_geometric_sums": 64,
+    "lattice_moment_generating_coefficients": 82,
+    "exact_constant_budget_instances": 16
+  },
+  "analytic_scope": "The written proof, not this finite replay, establishes all-depth, all-volume and all-group-size uniformity.",
+  "source_scope": "No physical coordinate or source degree is deleted by the theorem; this finite program does not enumerate the complete physical exterior algebra.",
+  "score_change": 0
+}

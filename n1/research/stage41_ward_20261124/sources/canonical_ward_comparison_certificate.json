@@ -1,0 +1,74 @@
+{
+  "actual_complete_source_norm": "3119415582609/7516192768",
+  "all_original_external_generators": 16,
+  "all_original_majorana_generators": 12,
+  "arithmetic": "fractions.Fraction; no floating point",
+  "complete_normalized_source_digest": "dfbfe7df4514dbe8d48417a47aba1743772c44174a95721b0c2be64732d7298f",
+  "constant_perturbation_source_monomials": 34881,
+  "counters": {
+    "all_external_labels": 589824,
+    "common_vacuum_value_and_derivative_checks": 786432,
+    "complete_canonical_basis_bound_checks": 24576,
+    "complete_reference_inverse_controls": 10,
+    "full_source_saturation_controls": 12,
+    "independent_pfaffian_derivative_checks": 12288,
+    "independent_pfaffian_value_checks": 12288,
+    "normalization_and_derivative_identities": 786432,
+    "six_amplitude_bound_checks": 234,
+    "source_only_matching_counterexamples": 3,
+    "whole_polynomial_norm_bounds": 45
+  },
+  "coupling_scope": "finite exterior algebra only, not a compact Wilson gauge ensemble",
+  "denominator_lower_bound": "113276307789939006841106193431/113284298381096787576398807040",
+  "density_error_budget": "7990591157780735292613609/113284298381096787576398807040",
+  "derivative_perturbation_source_monomials": 69305,
+  "external_labels_per_complete_family": 65536,
+  "input_commit": "510b290145227725715cff8cd36b0842652beb48",
+  "issue": 104,
+  "mass_derivative_error_budget": "1047529076104113853/172748466520727790551040",
+  "perturbation_amplitude": "1/1048576",
+  "proof_sha256": "777e387e73df57af26ab4f3b3371b395e7f26207be99ae4d4e7cd97c877b92ee",
+  "records": [
+    {
+      "complete_source_saturation": "-116166976496150840294031360/4334372553272438807358046169",
+      "mass": "-1/2592",
+      "reference_partition": "4334372553272438807358046169/4336816787366607164591308800",
+      "reference_partition_derivative": "1671874237059786261830407/278859104125939246694400",
+      "source_only_first_amplitude_error": "2591/2717908992",
+      "source_only_first_derivative_error": "1/1048576"
+    },
+    {
+      "complete_source_saturation": "-661923900/24755112671",
+      "mass": "0",
+      "reference_partition": "24755112671/24711825600",
+      "reference_partition_derivative": "1099581361/183050560",
+      "source_only_first_amplitude_error": "1/1048576",
+      "source_only_first_derivative_error": "1/1048576"
+    },
+    {
+      "complete_source_saturation": "-116162494831977387698995200/4354473781605215192845196633",
+      "mass": "1/2592",
+      "reference_partition": "622067683086459313263599519/619545255338086737798758400",
+      "reference_partition_derivative": "335666761347016258609573/55771820825187849338880",
+      "source_only_first_amplitude_error": "2593/2717908992",
+      "source_only_first_derivative_error": "1/1048576"
+    }
+  ],
+  "reference_derivative_bound": "12",
+  "reference_functional_bound": "1",
+  "reference_source_monomials": 47424,
+  "retained_interactions": [
+    "mass-dependent scalar",
+    "quadratic, quartic and sixth fermion degrees",
+    "complete twelfth-degree fermion saturation",
+    "mixed fermion/source degrees",
+    "quadratic and fourth-degree pure source contacts",
+    "complete sixteenth-degree external saturation"
+  ],
+  "scope": "Exact finite all-source algebra at the three stated masses. The analytic theorem supplies general bounds. No actual repeated-output smallness, reference Ward-root margin, ultraviolet uniformity or milestone completion is certified.",
+  "script_sha256": "d7d17edf767d37720cf5670dce99a04c0ec888c354b39877173f469bf4ff37aa",
+  "source_radius": "1/4",
+  "source_row_assignment": "three full disjoint spinors and one full coincident spinor; every generator retained",
+  "status": "passed",
+  "task": "stage41-ward-20261124"
+}
