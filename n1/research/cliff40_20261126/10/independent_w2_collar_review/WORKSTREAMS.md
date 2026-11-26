@@ -55,3 +55,7 @@ A six-coloring is optimal for elementary plaquettes sharing a fine link. Extract
 ### Signed orientation reserve
 
 For a separately factored signed weight on the original normalized law, the verified collar test requires base average-sign magnitude strictly larger than the sum of complex perturbation and trimmed weighted mass. A finite unweighted Haar benchmark shows why mere edge-disjointness is not enough at the working curvature cap (single-plaquette good mass `1.008e-21`). The pure-Wilson benchmark is not the Pfaffian-weighted tagged law.
+
+### Testing the conditional-envelope shortcut
+
+In the finite pure Wilson benchmark there are exterior configurations with three positive and three negative staples at a chosen link. The resulting conditional density is Haar, and full support makes the near-canceling cases relevant to the uniform essential supremum for any finite coupling. This does not disprove typical-history bounds or the actual W5 law. A separate crossing-weight result relates the exact Pfaffian sign partition to a sufficient signed collar reserve; the required weighted probabilities have not been supplied by either benchmark.
