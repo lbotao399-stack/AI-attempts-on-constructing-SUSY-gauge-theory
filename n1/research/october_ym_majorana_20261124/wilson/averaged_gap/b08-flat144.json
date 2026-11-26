@@ -1,0 +1,84 @@
+{
+  "fine_side": 144,
+  "intermediate_side": 48,
+  "final_side": 16,
+  "mass": -0.00038580246913580245,
+  "symmetry_representatives": {
+    "charged_periodic": 495,
+    "neutral_thermal": 1320
+  },
+  "quantity": "min eigenvalue of Re E[L2 | fixed flat fine U and October gauge transition]",
+  "haar_constant_lift": "1/243",
+  "observations": [
+    {
+      "gap": 0.0029489192760997667,
+      "index": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "charged_periodic",
+      "eigenpair_residual": 3.565801329232239e-15,
+      "beta_times_penalty": 0.0,
+      "adjoint_mean": 0.0,
+      "charged_constant_rayleigh": 0.0029573722270664683
+    },
+    {
+      "gap": 0.0036184252552234255,
+      "index": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "charged_periodic",
+      "eigenpair_residual": 4.308148543861865e-15,
+      "beta_times_penalty": 1.0,
+      "adjoint_mean": 0.03922510451964104,
+      "charged_constant_rayleigh": 0.0036303682968820013
+    },
+    {
+      "gap": 0.020493155947836614,
+      "index": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "charged_periodic",
+      "eigenpair_residual": 4.2973190870914e-15,
+      "beta_times_penalty": 4.0,
+      "adjoint_mean": 0.3419527326406404,
+      "charged_constant_rayleigh": 0.020717172286120383
+    },
+    {
+      "gap": 0.29076783451721355,
+      "index": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "charged_periodic",
+      "eigenpair_residual": 3.4568585753037984e-15,
+      "beta_times_penalty": 16.0,
+      "adjoint_mean": 0.7730462885298124,
+      "charged_constant_rayleigh": 0.2948930873002807
+    },
+    {
+      "gap": 0.5054368538900309,
+      "index": [
+        0.0,
+        0.0,
+        0.0,
+        8.0
+      ],
+      "color": "charged_periodic",
+      "eigenpair_residual": 1.2137654772789446e-15,
+      "beta_times_penalty": 64.0,
+      "adjoint_mean": 0.938959030412718,
+      "charged_constant_rayleigh": 0.729927810599887
+    }
+  ]
+}

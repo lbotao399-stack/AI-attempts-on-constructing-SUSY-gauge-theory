@@ -1,0 +1,206 @@
+{
+  "submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "lean": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "source_objects": {
+    "submission": {
+      "objects": 9470,
+      "manifest_sha256": "3ae3f2a344341cb257af73d0c9c78f2aba2e98e6a7b95b37d098dbd854353137"
+    },
+    "committee": {
+      "objects": 43,
+      "manifest_sha256": "d37e55de3692d0bde7678d11ffb3b8b6a6c6dd9f1073f420c7b62c7662b91d89"
+    }
+  },
+  "joint39_receipt_sha256": "2b9434df1a0f06380e3c95f92caac6206da0f416c1db797550286a7ae842af65",
+  "modules": {
+    "OctoberDyadicHeatContraction": {
+      "source_sha256": "fb09b65274ea1933eff7ebf35a783c4202f6fd54b7a9e987e2f44a409edaf3ea",
+      "object_sha256": "e33fba1772c4ffe63011df171420caa8fb178290dff95b857bfda1343da0a7a2",
+      "log_sha256": "d215e0cac35ca8b3970e9326f46bb668719e2aa8d5fd688e9d3a9f2a07e2d8a6"
+    },
+    "OctoberJoint40Replay": {
+      "source_sha256": "53ee37ec47edf55ebe467c5f572318a149848521ce398b97f50d4771381c2053",
+      "object_sha256": "c7791a3c630b46a6d7fec6474513d022a07220d2317d3c1fe4add633244f7e0c",
+      "log_sha256": "0cb003bdc5413250d9fe315cc5f574dfc372bf4c7003db48714340ce92116310",
+      "kernel": {
+        "declarations": 100506,
+        "external": 14441,
+        "replaced": 40,
+        "aliases": 0
+      },
+      "matched_originals": [
+        [
+          "YangMills.jointExistence",
+          "OctoberRecovery.joint"
+        ],
+        [
+          "YangMills.constructed",
+          "OctoberRecovery.detailed_construction"
+        ],
+        [
+          "YangMills.su2Simple",
+          "OctoberRecovery.su2_simple"
+        ],
+        [
+          "YangMills.su2Theory",
+          "OctoberRecovery.su2_theory"
+        ],
+        [
+          "YM.Nonperturbative.existence",
+          "OctoberRecovery.analytic_existence"
+        ],
+        [
+          "YM.Nonperturbative.continuum",
+          "OctoberRecovery.continuum"
+        ],
+        [
+          "YM.Nonperturbative.continuum_with_position_tests",
+          "OctoberRecovery.continuum_with_position_tests"
+        ],
+        [
+          "YM.Contacts.Solstice.celestial",
+          "OctoberRecovery.celestial"
+        ],
+        [
+          "YM.Pert.Position.finite_leading",
+          "OctoberRecovery.finite_leading"
+        ],
+        [
+          "YM.Pert.Position.normalized_four",
+          "OctoberRecovery.normalized_four"
+        ],
+        [
+          "YM.Pert.Parity.parityEndpoint",
+          "OctoberRecovery.parityEndpoint"
+        ],
+        [
+          "YM.Pert.Parity.low_read",
+          "OctoberRecovery.low_read"
+        ],
+        [
+          "YM.Pert.Asymptotics.comparison",
+          "OctoberRecovery.regulator_comparison"
+        ],
+        [
+          "YM.SharpGram.habitat",
+          "OctoberRecovery.Sharp.habitat"
+        ],
+        [
+          "YM.SharpGram.inletFirst",
+          "OctoberRecovery.Sharp.inlet"
+        ],
+        [
+          "YM.SharpGram.outletFirst",
+          "OctoberRecovery.Sharp.outlet"
+        ],
+        [
+          "YM.Independent.Core.point",
+          "OctoberRecovery.core_point"
+        ],
+        [
+          "YMReview.Acceptance.combined_acceptance",
+          "OctoberRecovery.combined"
+        ],
+        [
+          "YMReview.OPE.constructed",
+          "OctoberRecovery.ope"
+        ],
+        [
+          "YM.Stationary.haloRate",
+          "OctoberRecovery.Stationary.haloRate"
+        ],
+        [
+          "YM.Stationary.poleSpin",
+          "OctoberRecovery.Stationary.momentum_pole"
+        ],
+        [
+          "YM.Stationary.pouring",
+          "OctoberRecovery.Stationary.pouring"
+        ],
+        [
+          "YM.Independent.constructionRun",
+          "OctoberRecovery.source_run_selection"
+        ],
+        [
+          "YMReview.Acceptance.accepted_of_source",
+          "OctoberRecovery.accepted_from_source_witness"
+        ],
+        [
+          "YM.Stationary.absoluteGeode",
+          "OctoberRecovery.Stationary.absoluteGeode"
+        ],
+        [
+          "YM.Next.Rank.integral_budget",
+          "OctoberRecovery.Rank.integral_budget"
+        ],
+        [
+          "YM.Next.Rank.Axial.charged_integral",
+          "OctoberRecovery.Axial.charged_integral"
+        ],
+        [
+          "YM.Next.Rank.Axial.elimination",
+          "OctoberRecovery.Axial.elimination"
+        ],
+        [
+          "YM.Next.Rank.numerator",
+          "OctoberRecovery.Rank.numerator"
+        ],
+        [
+          "YM.Next.Rank.vacuum_bound",
+          "OctoberRecovery.Rank.vacuum_bound"
+        ],
+        [
+          "YM.Next.Rank.determinant",
+          "OctoberRecovery.Rank.determinant"
+        ],
+        [
+          "YM.Holder.finite_lip",
+          "OctoberRecovery.Chronological.finite_lip"
+        ],
+        [
+          "YM.PhysicalNext.Repeat.Muse.Contest.track",
+          "YM.PhysicalNext.Repeat.Muse.Contest.OctoberInverse.track"
+        ],
+        [
+          "YM.PhysicalNext.Repeat.Muse.Contest.one",
+          "YM.PhysicalNext.Repeat.Muse.Contest.OctoberInverse.one"
+        ],
+        [
+          "YM.FullVolume.Amp.Rally.payable",
+          "YM.FullVolume.Amp.Rally.OctoberInverse.payable"
+        ],
+        [
+          "YM.PhysicalNext.Repeat.Rain.glazing",
+          "YM.PhysicalNext.Repeat.Rain.OctoberRecovery.interval_offering"
+        ],
+        [
+          "YM.PhysicalNext.Repeat.Meadow.cashier",
+          "YM.PhysicalNext.Repeat.Meadow.OctoberRecovery.cashier"
+        ],
+        [
+          "YM.PhysicalNext.Repeat.Meadow.limits",
+          "YM.PhysicalNext.Repeat.Meadow.OctoberRecovery.limits"
+        ],
+        [
+          "YM.PhysicalNext.Repeat.Meadow.exceeded",
+          "YM.PhysicalNext.Repeat.Meadow.OctoberRecovery.exceeded"
+        ],
+        [
+          "YM.OS.contract",
+          "YM.OctoberReview.dyadic_contract"
+        ]
+      ]
+    }
+  },
+  "kernel": {
+    "declarations": 100506,
+    "external": 14441,
+    "replaced": 40,
+    "aliases": 0
+  },
+  "runtime": {
+    "exit": 0,
+    "note": "Recorded from the completed Lean run after validating the placement of its stderr progress line."
+  },
+  "status": "passed"
+}

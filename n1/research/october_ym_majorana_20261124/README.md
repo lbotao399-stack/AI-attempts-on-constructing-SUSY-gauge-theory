@@ -2,6 +2,8 @@
 
 Li Botao, operator. Proofs and separately attributed AI scope reviews by OpenAI Codex. This packet continues [issue 27](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/27) from scientific-ledger commit `ba08d49c2c271126511cdea26f640480ad56430b`. The pure Wilson source is the group's [October 28 submission package](https://github.com/yang-mills-group/YM/tree/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028).
 
+The [second Majorana lift](wilson/averaged_gap/README.md) now has an exact conditional cell certificate, full thermal Bloch spectra and finite random samples under the original October gauge kernel. Two periodic witnesses determine the thermodynamic Hermitian and singular spectral edges at fixed negative mass, including under the absolute joint two-block Pfaffian.
+
 ## From the pure Wilson law to the gauge response
 
 The [reconstruction](october/reconstruction.md) follows the submitted finite law, scale history, volume subsequence, reconstruction, translation Ward identity and trace coefficient. It tracks the choice of one hierarchy through the group's eight checks. The [Lean corollary](october/CommonWitness.lean) chooses the OPE reader inside the accepted witness to obtain the explicit OPE radius on the same hierarchy. The [local integrity replay](october/integrity.json) covers 9,508 submitted files, 43 review modules and four source-declaration comparisons. This receipt records source integrity. The group's [build and Comparator evidence](https://github.com/yang-mills-group/YM/tree/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/evidence) records its kernel checks.

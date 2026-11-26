@@ -1,0 +1,84 @@
+{
+  "fine_side": 36,
+  "intermediate_side": 12,
+  "final_side": 4,
+  "mass": -0.00038580246913580245,
+  "symmetry_representatives": {
+    "charged_periodic": 15,
+    "neutral_thermal": 20
+  },
+  "quantity": "min eigenvalue of Re E[L2 | fixed flat fine U and October gauge transition]",
+  "haar_constant_lift": "1/243",
+  "observations": [
+    {
+      "gap": 0.0029489192761004653,
+      "index": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "charged_periodic",
+      "eigenpair_residual": 2.9228321235182138e-15,
+      "beta_times_penalty": 0,
+      "adjoint_mean": 0.0,
+      "charged_constant_rayleigh": 0.0029573722270664683
+    },
+    {
+      "gap": 0.003618425255223509,
+      "index": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "charged_periodic",
+      "eigenpair_residual": 5.047855262960438e-15,
+      "beta_times_penalty": 1,
+      "adjoint_mean": 0.03922510451964104,
+      "charged_constant_rayleigh": 0.0036303682968820013
+    },
+    {
+      "gap": 0.02049315594783744,
+      "index": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "charged_periodic",
+      "eigenpair_residual": 3.725586345174804e-15,
+      "beta_times_penalty": 4,
+      "adjoint_mean": 0.3419527326406404,
+      "charged_constant_rayleigh": 0.020717172286120383
+    },
+    {
+      "gap": 0.29076783451721294,
+      "index": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "charged_periodic",
+      "eigenpair_residual": 1.350191153872538e-15,
+      "beta_times_penalty": 16,
+      "adjoint_mean": 0.7730462885298124,
+      "charged_constant_rayleigh": 0.2948930873002807
+    },
+    {
+      "gap": 0.5054368538900309,
+      "index": [
+        0.0,
+        0.0,
+        0.0,
+        2.0
+      ],
+      "color": "charged_periodic",
+      "eigenpair_residual": 1.1224219942269069e-15,
+      "beta_times_penalty": 64,
+      "adjoint_mean": 0.938959030412718,
+      "charged_constant_rayleigh": 0.729927810599887
+    }
+  ]
+}

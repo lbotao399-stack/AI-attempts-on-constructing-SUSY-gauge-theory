@@ -24,10 +24,12 @@ The [historical packing source for that 37-body receipt](https://github.com/lbot
 
 The same unmodified Comparator subsequently accepted the 39-substitution reconstruction. Its exported public closure contains 95,587 project declarations, 1,468 pinned library imports and 21 reached replacements. Both runs used identical challenge sources, compiled challenge objects, tool executables and target configuration. The packed module SHA-256 is `2df455e6917e9eb7bb81b0d24bc568fb89c62a9ba3ed9f399a2c1d1783e97447`. [39-body standalone verdict](packed-39-verdict.txt) · [Object and executable hashes](packed-39-replay.json)
 
-Starting from the source-built submission and a finished public joint-39 replay, the following commands regenerate the standalone object and check it. Set `packed` and `project` to new directories. Use the tool locations in the preceding section.
+The 40-body recovery also passes the frozen three-target comparison with the default Lean kernel. The joint replay covered 100,506 project declarations with zero duplicate aliases. The standalone export reaches 22 reconstructed bodies in 95,589 project declarations and imports 1,468 Lean library modules. Its raw object SHA-256 is `6a10f92c5d66c297ee5d65ec4aaaf74ce432429b91727b9fda4e5d8843aaf42f`. The three challenge sources, their compiled objects and the comparison configuration match the earlier run. [40-body verdict](packed-40-verdict.txt) · [Object and executable hashes](packed-40-replay.json) · [Earlier packing source for the 39-body record](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/25d0c094b04b1ee35c99c80dfc0c4a959e606cc7/n1/research/october_ym_majorana_20261124/october/recovered_comparator/OctoberPackProofs.lean)
+
+Starting from the source-built submission and a finished public joint-40 replay, the following commands regenerate the standalone object and check it. Set `packed` and `project` to new directories. Use the tool locations in the preceding section.
 
 ```sh
-python3 pack.py "$package/submission" "$review" "$joint39" "$packed"
+python3 pack.py "$package/submission" "$review" "$joint40" "$packed"
 python3 stage.py "$package" "$review" "$packed" "$project" --packed
 cd "$project"
 export COMPARATOR_LANDRUN="$package/.tools/comparator/scripts/fake-landrun.sh"

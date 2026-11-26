@@ -1,0 +1,28 @@
+{
+  "submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "lean": "4.32.0",
+  "modules": {
+    "OctoberHigherTrace": {
+      "source_sha256": "aa292451c31d012d448824812ab57329b08b3e9971ba37fbe93a75f101212141",
+      "object_sha256": "80905569d86682430cde6ba3115f32d151c8c6f7edaff7c32997cd56d90c80c3",
+      "log_sha256": "086e0369cc6238665a8df0d1d42df63db17c52e10b51bd5911c45163dc3d7c71",
+      "axiom_reports": [
+        "'YM.OctoberReview.log_trace_label' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'YM.OctoberReview.stress_trace_jets_at_all_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'YM.OctoberReview.trace_jets_at_all_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "source_build": {
+        "exit": 0,
+        "elapsed_seconds": 50.1,
+        "peak_rss_kib": 6459168
+      },
+      "release_objects": {
+        "exit": 0,
+        "elapsed_seconds": 104.4,
+        "peak_rss_kib": 5286368
+      }
+    }
+  },
+  "status": "passed",
+  "scope": "Only upstream imports. Source-build and release-object runs matched byte for byte."
+}

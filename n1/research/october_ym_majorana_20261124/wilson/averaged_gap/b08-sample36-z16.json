@@ -1,0 +1,85 @@
+{
+  "quantity": "sampled minimum of Re L2 before averaging at fixed flat fine U",
+  "fine_side": 36,
+  "intermediate_side": 12,
+  "final_side": 4,
+  "mass": -0.00038580246913580245,
+  "beta_times_penalty": 16.0,
+  "seed": 1672,
+  "samples": 12,
+  "eigensolver_tolerance": 1e-08,
+  "observations": [
+    {
+      "draw": 0,
+      "gap": 0.24426150453234546,
+      "eigenpair_residual": 2.422934979134368e-10,
+      "charged_constant_rayleigh": 0.2935383694987368
+    },
+    {
+      "draw": 1,
+      "gap": 0.24096226951856128,
+      "eigenpair_residual": 1.4368680186414335e-09,
+      "charged_constant_rayleigh": 0.29467900697913163
+    },
+    {
+      "draw": 2,
+      "gap": 0.2456884371331501,
+      "eigenpair_residual": 2.0229417747017052e-09,
+      "charged_constant_rayleigh": 0.2970737146088976
+    },
+    {
+      "draw": 3,
+      "gap": 0.24562314514798989,
+      "eigenpair_residual": 8.6134322566275e-11,
+      "charged_constant_rayleigh": 0.295026007066228
+    },
+    {
+      "draw": 4,
+      "gap": 0.24296442699105344,
+      "eigenpair_residual": 4.1268261733325563e-10,
+      "charged_constant_rayleigh": 0.2924618203526175
+    },
+    {
+      "draw": 5,
+      "gap": 0.2441414794982993,
+      "eigenpair_residual": 1.2746605826814806e-10,
+      "charged_constant_rayleigh": 0.2941632896501158
+    },
+    {
+      "draw": 6,
+      "gap": 0.2449241055148768,
+      "eigenpair_residual": 8.498147258363847e-11,
+      "charged_constant_rayleigh": 0.2991663394804052
+    },
+    {
+      "draw": 7,
+      "gap": 0.2492393648156541,
+      "eigenpair_residual": 4.75363849883241e-10,
+      "charged_constant_rayleigh": 0.3015449638898358
+    },
+    {
+      "draw": 8,
+      "gap": 0.244188250441156,
+      "eigenpair_residual": 5.086506844710118e-10,
+      "charged_constant_rayleigh": 0.2996227862502614
+    },
+    {
+      "draw": 9,
+      "gap": 0.24668784458361728,
+      "eigenpair_residual": 1.605074726944149e-10,
+      "charged_constant_rayleigh": 0.2961741891429007
+    },
+    {
+      "draw": 10,
+      "gap": 0.24651466509080236,
+      "eigenpair_residual": 1.2750258246950485e-10,
+      "charged_constant_rayleigh": 0.3002625757741712
+    },
+    {
+      "draw": 11,
+      "gap": 0.24325389643030296,
+      "eigenpair_residual": 1.3394050868150288e-09,
+      "charged_constant_rayleigh": 0.29441219710789446
+    }
+  ]
+}

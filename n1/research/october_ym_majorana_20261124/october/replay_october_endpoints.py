@@ -281,6 +281,10 @@ JOINT39_DECLARATIONS = JOINT38_DECLARATIONS | {
     "OctoberSupportPrice": ("transfer_price", "transfer_price_iff", "cover_le_full", "at_deviation", "exceeded"),
     "OctoberJoint39Replay": (),
 }
+JOINT40_DECLARATIONS = JOINT39_DECLARATIONS | {
+    "OctoberDyadicHeatContraction": ("dyadic_contract",),
+    "OctoberJoint40Replay": (),
+}
 PHASE_DECLARATIONS = {
     "OctoberPhaseTrains": ("character_train", "prepared_reading", "character_distance"),
     "OctoberPhaseMoments": ("all_phase_bounds", "phase_edge"),
@@ -303,6 +307,7 @@ JOINT_RECEIPTS = {
     "OctoberJoint37Replay": "october_joint37_replay.json",
     "OctoberJoint38Replay": "october_joint38_replay.json",
     "OctoberJoint39Replay": "october_joint39_replay.json",
+    "OctoberJoint40Replay": "october_joint40_replay.json",
 }
 FINITE_REPLAYS = {"OctoberHaarReplay", "OctoberChronologicalReplay"} | JOINT_RECEIPTS.keys()
 JOINT_STATIONARY_DECLARATIONS.update(MEASUREMENT_DECLARATIONS)
@@ -446,6 +451,8 @@ def main():
                        help="Check the fixed-parameter dominated source estimate inside the compact step")
     suite.add_argument("--joint-39", action="store_true",
                        help="Include the sharp cover surcharge on regular-address deviations")
+    suite.add_argument("--joint-40", action="store_true",
+                       help="Include the reconstructed contraction on positive-time word vectors")
     suite.add_argument("--positive-preparation", action="store_true",
                        help="Check the same-family Maker, positive Wilson form and two-grid chessboard estimates")
     suite.add_argument("--phase-mixtures", action="store_true",
@@ -521,6 +528,8 @@ def replay(args, source, review, out):
         record["suite"] = "joint-38"
     if args.joint_39:
         record["suite"] = "joint-39"
+    if args.joint_40:
+        record["suite"] = "joint-40"
     if args.phase_mixtures:
         record["suite"] = "phase-mixtures"
     if args.positive_preparation:
@@ -578,6 +587,8 @@ def replay(args, source, review, out):
         modules = JOINT38_DECLARATIONS
     if args.joint_39:
         modules = JOINT39_DECLARATIONS
+    if args.joint_40:
+        modules = JOINT40_DECLARATIONS
     if args.phase_mixtures:
         modules = MIXTURE_DECLARATIONS
     if args.positive_preparation:
@@ -641,6 +652,7 @@ def replay(args, source, review, out):
             if result.returncode or re.search(r": warning:", content):
                 raise RuntimeError(f"{name} failed its Lean or warning check: {log}")
             namespace = {"TwoClusterOPE": "YM.OctoberReview", "OctoberTraceWordGram": "YM.OctoberReview",
+                         "OctoberDyadicHeatContraction": "YM.OctoberReview",
                          "ScalarOPEWithSpectators": "YM.OctoberReview", "SU2Dimension": "YM.OctoberReview",
                          "FundedTrueSteps": "YM.PhysicalNext.Repeat",
                          "OctoberSupportPrice": "YM.PhysicalNext.Repeat.Meadow.OctoberRecovery",
