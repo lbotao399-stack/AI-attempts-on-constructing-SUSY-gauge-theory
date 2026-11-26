@@ -16,27 +16,7 @@ def sha(path):
         return hashlib.file_digest(stream, "sha256").hexdigest()
 
 
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("package", type=Path, help="Pinned committee package containing submission/ and verification/")
-    parser.add_argument("review", type=Path, help="Freshly compiled committee object directory")
-    parser.add_argument("exercises", type=Path, help="Replay directory with a checked OctoberEndpoints.olean")
-    parser.add_argument("project", type=Path, help="New directory for the isolated Lake project")
-    args = parser.parse_args()
-    package, review, exercises, project = (p.resolve() for p in
-        (args.package, args.review, args.exercises, args.project))
-    source = package / "submission"
-    verification = package / "verification"
-    roots = {"Challenge": source, "AcceptanceChallenge": verification, "OPEChallenge": verification,
-             "OctoberReconstructedChallenges": HERE, "OctoberReconstructedSolutions": HERE}
-    excluded = set(roots) | {"Solution", "CombinedAcceptance", "OPECheck", "ConcreteSU2"}
-    configs = [json.loads((verification / (name + ".json")).read_text())
-               for name in ("submission", "acceptance", "ope")]
-    joined = json.loads((HERE / "recovered.json").read_text())
-    if (joined["theorem_names"] != [cfg["theorem_names"][0] for cfg in configs] or
-            any(cfg["permitted_axioms"] != joined["permitted_axioms"] for cfg in configs)):
-        raise ValueError("The three original target names or axiom policies differ.")
-
+def check_exercises(exercises):
     # The solution receives only the exercise modules transitively imported by its root.
     replay = json.loads((exercises / "result.json").read_text())["exercises"]
     pending = ["OctoberEndpoints"]
@@ -56,6 +36,37 @@ def main():
         for dep in re.findall(r"^import\s+([\w.]+)", path.read_text(), re.M):
             if (HERE.parent / (dep + ".lean")).is_file():
                 pending.append(dep)
+    return checked
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("package", type=Path, help="Pinned committee package containing submission/ and verification/")
+    parser.add_argument("review", type=Path, help="Freshly compiled committee object directory")
+    parser.add_argument("exercises", type=Path, help="Replay directory with a checked OctoberEndpoints.olean")
+    parser.add_argument("project", type=Path, help="New directory for the isolated Lake project")
+    parser.add_argument("--packed", action="store_true",
+                        help="Use a standalone OctoberRecoveredProofs.olean from the exercise directory")
+    args = parser.parse_args()
+    package, review, exercises, project = (p.resolve() for p in
+        (args.package, args.review, args.exercises, args.project))
+    source = package / "submission"
+    verification = package / "verification"
+    roots = {"Challenge": source, "AcceptanceChallenge": verification, "OPEChallenge": verification,
+             "OctoberReconstructedChallenges": HERE, "OctoberReconstructedSolutions": HERE}
+    excluded = set(roots) | {"Solution", "CombinedAcceptance", "OPECheck", "ConcreteSU2"}
+    configs = [json.loads((verification / (name + ".json")).read_text())
+               for name in ("submission", "acceptance", "ope")]
+    joined = json.loads((HERE / "recovered.json").read_text())
+    if (joined["theorem_names"] != [cfg["theorem_names"][0] for cfg in configs] or
+            any(cfg["permitted_axioms"] != joined["permitted_axioms"] for cfg in configs)):
+        raise ValueError("The three original target names or axiom policies differ.")
+
+    if args.packed:
+        packed = exercises / "OctoberRecoveredProofs.olean"
+        checked = {"OctoberRecoveredProofs": sha(packed)}
+    else:
+        checked = check_exercises(exercises)
 
     project.mkdir(parents=True, exist_ok=False)
     lib = project / ".lake/build/lib/lean"
@@ -64,6 +75,9 @@ def main():
     shutil.copyfile(HERE / "recovered.json", project / "recovered.json")
     for name, parent in roots.items():
         shutil.copyfile(parent / (name + ".lean"), project / (name + ".lean"))
+    if args.packed:
+        (project / "OctoberReconstructedSolutions.lean").write_text(
+            "-- SPDX-License-Identifier: Apache-2.0\nimport OctoberRecoveredProofs\n")
     (project / "lakefile.toml").write_text(
         'name = "october_reconstructed"\nversion = "0.1.0"\n[leanOptions]\n'
         'maxHeartbeats = 0\nmaxRecDepth = 4096\n[[lean_lib]]\nname = "OctoberReconstruction"\n'

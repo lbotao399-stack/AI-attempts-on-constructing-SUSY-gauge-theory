@@ -15,3 +15,20 @@ lake env "$package/.tools/comparator/.lake/build/bin/comparator" recovered.json
 ```
 
 Supply absolute paths for the four directory variables. The stage checks the source, object and log hashes of all seven imported exercises. It omits the original `Solution`, `CombinedAcceptance`, `OPECheck` and `ConcreteSU2` modules from the project. The command uses the October package's development launcher and the default Lean kernel. [Source build and tool pins](https://github.com/yang-mills-group/YM/tree/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028) · [Exercise driver](../replay_october_endpoints.py)
+
+## Standalone proof object
+
+The unmodified committee Comparator also accepted a single solution module containing all three effective project proof graphs and importing 1,468 modules of the pinned Lean libraries. The joint kernel first checked 37 replacements. The three public targets together reach 20 of them and 95,583 project declarations after substitution. The stored object includes original lower-level proofs and reconstructed proof bodies under the original theorem names. The compiler is Lean 4.32.0. The default kernel checked the frozen statements using the committee development launcher and its original three-axiom policy. [Packed verdict](packed-verdict.txt) · [Source, object and executable hashes](packed-replay.json)
+
+Starting from the source-built submission and a finished public joint-37 replay, the following commands regenerate the standalone object and check it. Set `packed` and `project` to new directories. Use the tool locations in the preceding section.
+
+```sh
+python3 pack.py "$package/submission" "$review" "$joint37" "$packed"
+python3 stage.py "$package" "$review" "$packed" "$project" --packed
+cd "$project"
+export COMPARATOR_LANDRUN="$package/.tools/comparator/scripts/fake-landrun.sh"
+export COMPARATOR_LEAN4EXPORT="$package/.tools/lean4export/.lake/build/bin/lean4export"
+lake env "$package/.tools/comparator/.lake/build/bin/comparator" recovered.json
+```
+
+The pack includes every recursor of each reached mutual inductive block, as required by the October exporter. A preliminary pack following proof-term references alone omitted unused recursors, and the exporter stopped before kernel comparison. The recorded object includes the full blocks. [Packing source](OctoberPackProofs.lean) · [Original exporter](https://github.com/yang-mills-group/YM/tree/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028)

@@ -1,0 +1,92 @@
+-- SPDX-License-Identifier: Apache-2.0
+import OctoberProofGraph
+
+/-! Serialize only the effective declarations reached by the three public
+answers. The output is input to the committee's unmodified exporter and
+Comparator. Writing a module does not certify any declaration. -/
+namespace OctoberRecovery.Packed
+open Lean Elab Command
+
+private def library (moduleName : Name) : Bool :=
+  [`Init, `Std, `Lean, `Lake, `Mathlib, `Batteries, `Qq, `Aesop,
+   `ProofWidgets, `ImportGraph, `LeanSearchClient, `Plausible, `Cli].any
+    (·.isPrefixOf moduleName)
+
+private def pairsFromVerdict (lines : List String) : CommandElabM (Std.HashMap Name Name) := do
+  let mut pairs := {}
+  let mut proofs : NameSet := {}
+  for line in lines do
+    if line.startsWith "KERNEL_REPLACED " then
+      let ["KERNEL_REPLACED", original, "BY", proof] := line.splitOn " "
+        | throwError "Malformed replacement row: {line}"
+      if pairs.contains original.toName || proofs.contains proof.toName then
+        throwError "Duplicate replacement: {line}"
+      pairs := pairs.insert original.toName proof.toName
+      proofs := proofs.insert proof.toName
+  unless pairs.size == 37 do throwError "Expected the 37-body kernel verdict"
+  return pairs
+
+run_cmd do
+  let some verdict ← IO.getEnv "OCTOBER_KERNEL_VERDICT" | throwError "Missing kernel verdict path"
+  let some target ← IO.getEnv "OCTOBER_PACKED_OBJECT" | throwError "Missing output object path"
+  if ← System.FilePath.pathExists target then throwError "Output object already exists"
+  let replacements ← pairsFromVerdict ((← IO.FS.readFile verdict).splitOn "\n")
+  let imported ← liftIO <| importModules #[{module := `OctoberJoint36Replay}, {module := `OctoberMeadowCashier}] {}
+  let env := imported.setExporting false
+  -- The committee exporter emits each inductive together with every recursor
+  -- belonging to its mutual block, including recursors unused by the roots.
+  let mut recursors : NameMap NameSet := {}
+  for (_, ci) in env.constants do
+    if let .recInfo recVal := ci then
+      for ind in recVal.all do
+        recursors := recursors.alter ind fun names =>
+          some ((names.getD {}).insert recVal.name)
+  let roots := #[`YangMills.jointExistence, `YMReview.Acceptance.combined_acceptance,
+                 `YMReview.OPE.constructed]
+  let mut pending := roots
+  let mut visited : NameSet := {}
+  let mut boundary : NameSet := {}
+  let mut applied : NameSet := {}
+  let mut constants := #[]
+  while !pending.isEmpty do
+    let n := pending.back!
+    pending := pending.pop
+    if visited.contains n then continue
+    visited := visited.insert n
+    let some ix := env.getModuleIdxFor? n | throwError "Missing owner of {n}"
+    let owner := env.header.modules[ix]!.module
+    if library owner then
+      boundary := boundary.insert owner
+      continue
+    let some ci := env.checked.get.find? n | throwError "Missing declaration {n}"
+    if ci.isUnsafe || ci.isPartial || ci.isAxiom then throwError "Unsupported project declaration {n}"
+    let effective ← match replacements[n]? with
+      | none => pure ci
+      | some alt => do
+        let .thmInfo original := ci | throwError "Expected a theorem at {n}"
+        let some (.thmInfo proof) := env.checked.get.find? alt | throwError "No proof for {n}"
+        unless proof.levelParams.length == original.levelParams.length do
+          throwError "Universe mismatch at {n}"
+        pure (.thmInfo {original with value := mkConst alt (original.levelParams.map Level.param)})
+    if replacements.contains n then applied := applied.insert n
+    constants := constants.push effective
+    pending := pending ++ (ProofGraph.references effective).toArray
+    if let .inductInfo ind := effective then
+      let rules := (recursors.find? ind.name).getD {}
+      if !ind.ctors.isEmpty && rules.isEmpty then
+        throwError "Missing October exporter recursors for {ind.name}"
+      pending := pending ++ rules.toArray
+  let imports := boundary.toArray.map fun n => ({module := n} : Import)
+  let data : ModuleData := {
+    isModule := false
+    imports := imports
+    constants := constants
+    constNames := constants.map (·.name)
+    extraConstNames := #[]
+    entries := #[]
+  }
+  liftIO <| saveModuleData target `OctoberRecoveredProofs data
+  logInfo m!"PACKED_PUBLIC_ROOTS roots={roots.size} declarations={constants.size} library_imports={imports.size} effective_replacements={applied.size}"
+  for n in applied do logInfo m!"PACKED_REPLACED {n} BY {replacements[n]!}"
+
+end OctoberRecovery.Packed

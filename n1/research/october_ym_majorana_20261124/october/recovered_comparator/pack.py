@@ -1,0 +1,62 @@
+"""Build a standalone three-root proof object on the October joint-37 replay."""
+import argparse
+import json
+import os
+from pathlib import Path
+import subprocess
+
+from stage import sha
+
+HERE = Path(__file__).resolve().parent
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("submission", type=Path, help="Built October submission")
+    parser.add_argument("review", type=Path, help="Committee object directory")
+    parser.add_argument("exercises", type=Path, help="Completed public --joint-37 replay")
+    parser.add_argument("output", type=Path, help="New directory for the standalone object")
+    parser.add_argument("--lake", default="lake")
+    args = parser.parse_args()
+    exercise = args.exercises.resolve()
+    packet = HERE.parent
+    suite = json.loads((exercise / "result.json").read_text())
+    if suite.get("suite") != "joint-37" or suite["status"] != "passed":
+        raise ValueError("A completed joint-37 kernel run is required")
+    verdict = exercise / "OctoberJoint37Replay.log"
+    reference = json.loads((packet / "october_joint37_replay.json").read_text())
+    if (verdict.read_bytes() != (packet / "october_joint37_verdict.txt").read_bytes()
+            or suite["exercises"]["OctoberJoint37Replay"]["kernel_replay"] != reference["kernel"]):
+        raise ValueError("Kernel transcript differs from the recorded 37-body replay")
+    for name, row in suite["exercises"].items():
+        if sha(exercise / (name + ".olean")) != row["object_sha256"] or sha(packet / (name + ".lean")) != row["source_sha256"]:
+            raise ValueError(f"Exercise input mismatch for {name}")
+    out = args.output.resolve()
+    out.mkdir(parents=True, exist_ok=False)
+    source = args.submission.resolve()
+    env = os.environ.copy()
+    for key in ("LEAN_PATH", "LEAN_SRC_PATH"):
+        env.pop(key, None)
+    def lake(*command):
+        return subprocess.check_output([args.lake, "env", *command], cwd=source, env=env, text=True).strip()
+    lean = lake("which", "lean")
+    if lake("lean", "--version") != suite["lean"]:
+        raise ValueError("Proof-pack compiler differs from the exercise compiler")
+    base_path = lake("printenv", "LEAN_PATH")
+    env.update(LEAN_PATH=os.pathsep.join([str(exercise), str(args.review.resolve()), base_path]),
+               LEAN_NUM_THREADS="1", OCTOBER_KERNEL_VERDICT=str(verdict),
+               OCTOBER_PACKED_OBJECT=str(out / "OctoberRecoveredProofs.olean"))
+    log = out / "OctoberPackProofs.log"
+    with log.open("w") as stream:
+        subprocess.run([lean, "-j1", "-M12000", "-DmaxRecDepth=4096", "-DmaxHeartbeats=0",
+                        HERE / "OctoberPackProofs.lean"], cwd=source, env=env, check=True,
+                       stdout=stream, stderr=subprocess.STDOUT)
+    transcript = log.read_text()
+    if "PACKED_PUBLIC_ROOTS roots=3 " not in transcript:
+        raise ValueError("Missing standalone proof graph")
+    print(transcript, end="")
+    print("Standalone object SHA-256", sha(out / "OctoberRecoveredProofs.olean"))
+
+
+if __name__ == "__main__":
+    main()
