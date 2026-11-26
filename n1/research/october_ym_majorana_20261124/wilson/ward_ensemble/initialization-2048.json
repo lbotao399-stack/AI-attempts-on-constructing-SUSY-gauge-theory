@@ -1,0 +1,427 @@
+{
+  "raw_sha256": "cfebdcf2371902be7e3ec94297971c9c5cae6641d686574287367053dfdd7981",
+  "base_states": 24576,
+  "negative_base_states": 340,
+  "windows": [
+    {
+      "window": [
+        1,
+        1024
+      ],
+      "mass": "-5/8",
+      "negative_by_seed": {
+        "810002": 0,
+        "810003": 0,
+        "810014": 0,
+        "810015": 0
+      },
+      "probes": {
+        "electric": {
+          "denominator": {
+            "sign_cold": -1,
+            "sign_equal": -1,
+            "sign_hot": -1,
+            "roots": []
+          },
+          "numerator": {
+            "sign_cold": -1,
+            "sign_equal": -1,
+            "sign_hot": -1,
+            "roots": []
+          }
+        },
+        "magnetic": {
+          "denominator": {
+            "sign_cold": 1,
+            "sign_equal": 1,
+            "sign_hot": 1,
+            "roots": []
+          },
+          "numerator": {
+            "sign_cold": 1,
+            "sign_equal": 1,
+            "sign_hot": 1,
+            "roots": []
+          }
+        },
+        "full": {
+          "denominator": {
+            "sign_cold": 1,
+            "sign_equal": -1,
+            "sign_hot": -1,
+            "roots": [
+              [
+                "117/703",
+                "118/709",
+                1
+              ]
+            ]
+          },
+          "numerator": {
+            "sign_cold": -1,
+            "sign_equal": -1,
+            "sign_hot": -1,
+            "roots": []
+          }
+        }
+      },
+      "magnetic_minus_electric_sign": {
+        "sign_cold": -1,
+        "sign_equal": -1,
+        "sign_hot": -1,
+        "roots": []
+      }
+    },
+    {
+      "window": [
+        1,
+        1024
+      ],
+      "mass": "-3/4",
+      "negative_by_seed": {
+        "810006": 0,
+        "810007": 0,
+        "810018": 0,
+        "810019": 121
+      },
+      "probes": {
+        "electric": {
+          "denominator": {
+            "sign_cold": -1,
+            "sign_equal": -1,
+            "sign_hot": -1,
+            "roots": []
+          },
+          "numerator": {
+            "sign_cold": -1,
+            "sign_equal": -1,
+            "sign_hot": -1,
+            "roots": []
+          }
+        },
+        "magnetic": {
+          "denominator": {
+            "sign_cold": 1,
+            "sign_equal": 1,
+            "sign_hot": 1,
+            "roots": []
+          },
+          "numerator": {
+            "sign_cold": -1,
+            "sign_equal": 1,
+            "sign_hot": 1,
+            "roots": [
+              [
+                "33/98",
+                "362/1075",
+                1
+              ]
+            ]
+          }
+        },
+        "full": {
+          "denominator": {
+            "sign_cold": -1,
+            "sign_equal": -1,
+            "sign_hot": -1,
+            "roots": []
+          },
+          "numerator": {
+            "sign_cold": -1,
+            "sign_equal": -1,
+            "sign_hot": 1,
+            "roots": [
+              [
+                "293/432",
+                "371/547",
+                1
+              ]
+            ]
+          }
+        }
+      },
+      "magnetic_minus_electric_sign": {
+        "sign_cold": -1,
+        "sign_equal": -1,
+        "sign_hot": 1,
+        "roots": [
+          [
+            "52/93",
+            "553/989",
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "window": [
+        1,
+        1024
+      ],
+      "mass": "-7/8",
+      "negative_by_seed": {
+        "810010": 0,
+        "810011": 219,
+        "810022": 0,
+        "810023": 0
+      },
+      "probes": {
+        "electric": {
+          "denominator": {
+            "sign_cold": -1,
+            "sign_equal": -1,
+            "sign_hot": -1,
+            "roots": []
+          },
+          "numerator": {
+            "sign_cold": -1,
+            "sign_equal": 1,
+            "sign_hot": 1,
+            "roots": [
+              [
+                "37/325",
+                "23/202",
+                1
+              ]
+            ]
+          }
+        },
+        "magnetic": {
+          "denominator": {
+            "sign_cold": 1,
+            "sign_equal": 1,
+            "sign_hot": 1,
+            "roots": []
+          },
+          "numerator": {
+            "sign_cold": -1,
+            "sign_equal": -1,
+            "sign_hot": -1,
+            "roots": []
+          }
+        },
+        "full": {
+          "denominator": {
+            "sign_cold": -1,
+            "sign_equal": -1,
+            "sign_hot": 1,
+            "roots": [
+              [
+                "76/87",
+                "843/965",
+                1
+              ]
+            ]
+          },
+          "numerator": {
+            "sign_cold": 1,
+            "sign_equal": 1,
+            "sign_hot": 1,
+            "roots": []
+          }
+        }
+      },
+      "magnetic_minus_electric_sign": {
+        "sign_cold": -1,
+        "sign_equal": -1,
+        "sign_hot": -1,
+        "roots": []
+      }
+    },
+    {
+      "window": [
+        1025,
+        2048
+      ],
+      "mass": "-5/8",
+      "negative_by_seed": {
+        "810002": 0,
+        "810003": 0,
+        "810014": 0,
+        "810015": 0
+      },
+      "probes": {
+        "electric": {
+          "denominator": {
+            "sign_cold": -1,
+            "sign_equal": -1,
+            "sign_hot": -1,
+            "roots": []
+          },
+          "numerator": {
+            "sign_cold": -1,
+            "sign_equal": -1,
+            "sign_hot": -1,
+            "roots": []
+          }
+        },
+        "magnetic": {
+          "denominator": {
+            "sign_cold": 1,
+            "sign_equal": 1,
+            "sign_hot": 1,
+            "roots": []
+          },
+          "numerator": {
+            "sign_cold": 1,
+            "sign_equal": 1,
+            "sign_hot": 1,
+            "roots": []
+          }
+        },
+        "full": {
+          "denominator": {
+            "sign_cold": -1,
+            "sign_equal": -1,
+            "sign_hot": -1,
+            "roots": []
+          },
+          "numerator": {
+            "sign_cold": -1,
+            "sign_equal": -1,
+            "sign_hot": -1,
+            "roots": []
+          }
+        }
+      },
+      "magnetic_minus_electric_sign": {
+        "sign_cold": -1,
+        "sign_equal": -1,
+        "sign_hot": -1,
+        "roots": []
+      }
+    },
+    {
+      "window": [
+        1025,
+        2048
+      ],
+      "mass": "-3/4",
+      "negative_by_seed": {
+        "810006": 0,
+        "810007": 0,
+        "810018": 0,
+        "810019": 0
+      },
+      "probes": {
+        "electric": {
+          "denominator": {
+            "sign_cold": -1,
+            "sign_equal": -1,
+            "sign_hot": -1,
+            "roots": []
+          },
+          "numerator": {
+            "sign_cold": -1,
+            "sign_equal": -1,
+            "sign_hot": -1,
+            "roots": []
+          }
+        },
+        "magnetic": {
+          "denominator": {
+            "sign_cold": 1,
+            "sign_equal": 1,
+            "sign_hot": 1,
+            "roots": []
+          },
+          "numerator": {
+            "sign_cold": -1,
+            "sign_equal": -1,
+            "sign_hot": -1,
+            "roots": []
+          }
+        },
+        "full": {
+          "denominator": {
+            "sign_cold": -1,
+            "sign_equal": -1,
+            "sign_hot": -1,
+            "roots": []
+          },
+          "numerator": {
+            "sign_cold": -1,
+            "sign_equal": -1,
+            "sign_hot": -1,
+            "roots": []
+          }
+        }
+      },
+      "magnetic_minus_electric_sign": {
+        "sign_cold": -1,
+        "sign_equal": -1,
+        "sign_hot": -1,
+        "roots": []
+      }
+    },
+    {
+      "window": [
+        1025,
+        2048
+      ],
+      "mass": "-7/8",
+      "negative_by_seed": {
+        "810010": 0,
+        "810011": 0,
+        "810022": 0,
+        "810023": 0
+      },
+      "probes": {
+        "electric": {
+          "denominator": {
+            "sign_cold": -1,
+            "sign_equal": -1,
+            "sign_hot": -1,
+            "roots": []
+          },
+          "numerator": {
+            "sign_cold": 1,
+            "sign_equal": 1,
+            "sign_hot": 1,
+            "roots": []
+          }
+        },
+        "magnetic": {
+          "denominator": {
+            "sign_cold": 1,
+            "sign_equal": 1,
+            "sign_hot": 1,
+            "roots": []
+          },
+          "numerator": {
+            "sign_cold": -1,
+            "sign_equal": -1,
+            "sign_hot": -1,
+            "roots": []
+          }
+        },
+        "full": {
+          "denominator": {
+            "sign_cold": -1,
+            "sign_equal": -1,
+            "sign_hot": -1,
+            "roots": []
+          },
+          "numerator": {
+            "sign_cold": 1,
+            "sign_equal": 1,
+            "sign_hot": -1,
+            "roots": [
+              [
+                "1148/1531",
+                "1151/1535",
+                1
+              ]
+            ]
+          }
+        }
+      },
+      "magnetic_minus_electric_sign": {
+        "sign_cold": -1,
+        "sign_equal": -1,
+        "sign_hot": -1,
+        "roots": []
+      }
+    }
+  ]
+}
