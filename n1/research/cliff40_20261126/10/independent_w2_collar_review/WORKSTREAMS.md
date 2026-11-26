@@ -86,3 +86,21 @@ Six independent tracks have concrete artifacts or gaps: W2/Healthy remains scope
 | Ward / B08 | N42 original fixed-bare full-probe root; independently checked finite bare sensitivities and conditional two-variable cell | Actual same-history terminal coupling extractor and coupling-face brackets; no fixed-output or cutoff claim |
 
 The 11:40 Mac task has a partial research receipt, independently of chat delivery. The 11:50 task produced a conditional restored-row identity and exact flux witness, not a physical W5 estimate. These are timestamped checkpoints, not a claim of uninterrupted six-process execution.
+
+
+### 06:50–06:52 UTC+08 parallel audit (2026-11-27)
+
+At 22:50 UTC on November 26, six distinct internal research turns were observed running concurrently. This is a point-in-time observation, not evidence that workers were continuously active between wakes. Routine Mac ticket receipts were counted separately. The unchanged original YM #113 replay is **waiting for evidence**, not a seventh worker.
+
+| Independent line | Fixed input | Verified scope or stop condition |
+|---|---|---|
+| Literal tagged chart | #156 `99659dfc`, #53 `ecb8d89d` | #156 `03/admitted_curved_history.md` L553–572 integrates fine (U) at fixed coarse (V); the positive product test in `OctoberMarkedNoiseLaw.lean` L13–21, L39–47 integrates the outgoing field after fixing prediction. These are different operations. Supply the same fixed terminal, tag, centered score and direct contact. |
+| Ward initialization | #53 `3b8e762f` | Exact CRC/Fraction replay at mass −7/8: steps 1–1024 have the uncancelled denominator pole at w≈0.873570; steps 1025–2048 have no pole or stationary point and the ratio increases from −0.414664 to 0.531099, crossing at w≈0.749837. This is hot-start weight, not a mass bracket. |
+| Sampled Schur threshold | #53 `e0b56c62` | `sampled_running_source.md` L18–28 and the review L20–28: the Schur lift transfers joint accretivity to the second complement. An exact nonsymmetric matrix check gives energy 17/2 by both routes. The probability bound integrates the final gauge law; prove a matching tagged fixed-terminal conditioning estimate before reuse. |
+| Rooted Ward comparison | #53 `7e3dc229`, #106 `811584c9` | The tiled/full comparison preserves signs outside exceptional mass sets; it does not supply opposite signs. Need certified opposite numerator margins exceeding the comparison error on the same cutoff and source protocol, and a nonzero matching denominator on the bracket (or covered root). |
+| Multiple observed loops | #53 `8346a65d` | An exact rational control refutes reusing a single-loop constant under pooled observations. For two adjoint square loops each with four private once-used edges at z=183/50, positive-envelope variance fraction is below 0.001829 (exact Bessel series and tail bound). This does not control an entire fixed terminal. |
+| Signed thermal source transfer | #53 `5fcc16b39` | `funded_wilson_pfaffian_sandwich.md` L35–66 gives an exponentially priced normalized source comparison and entropy for the positive comass law. An exact two-point control leaves the absolute/signed ratio exponentially large despite small entropy. Need a same-trajectory signed denominator or matched cancellation bound. |
+
+No B08, C14, or C15 promotion; no official or exploration score changed in this audit.
+
+UTC intervals, November 26: chart 22:50:15–22:51:26; initialization 22:50:20–22:51:48; Schur 22:50:27–22:51:07; zeros 22:50:29–22:51:23; loops 22:50:33–22:51:25; thermal 22:50:41–22:51:35. Source-only readbacks use GitHub Contents at the recorded commits. The initialization replay independently checked the decompressed SHA and raw record CRCs before extracting exact decimal sums. Exact controls are distinct from any physical certificate.
