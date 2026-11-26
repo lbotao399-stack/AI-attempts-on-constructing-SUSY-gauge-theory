@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "lean": "4.32.0",
+  "source_sha256": "22281859ac345f695dbd30e502de002c0e06adc3ec5e7b51a9f0c2b0ae53ce46",
+  "runs": {
+    "source": {
+      "exit": 0,
+      "elapsed_seconds": 11.4,
+      "peak_rss_kib": 2094992,
+      "object_sha256": "e5f9036f417e28326d702f750345136338f347a88694489bde27c9729694e8c0",
+      "axioms": [
+        "'OctoberRecovery.paired_spectrum_log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'OctoberRecovery.strict_forest_mass_witness' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "release": {
+      "exit": 0,
+      "elapsed_seconds": 1.8,
+      "peak_rss_kib": 1200,
+      "object_sha256": "e5f9036f417e28326d702f750345136338f347a88694489bde27c9729694e8c0",
+      "axioms": [
+        "'OctoberRecovery.paired_spectrum_log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'OctoberRecovery.strict_forest_mass_witness' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    }
+  }
+}

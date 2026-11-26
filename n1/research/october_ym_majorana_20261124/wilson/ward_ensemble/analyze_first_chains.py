@@ -60,11 +60,18 @@ def one_chain(rows, start, end):
 
 
 def ward(weights, totals):
-    mean = totals/weights[:,None,None,None]
+    normalization = weights[:, None, None, None]
+    mean = np.divide(totals, normalization, out=np.full_like(totals, np.nan), where=normalization != 0)
     c, tau, s = (mean[:,:,i] for i in range(3))
     delta = c[:,:,0]*tau[:,:,1] - c[:,:,1]*tau[:,:,0]
     numerator = s[:,:,1]*tau[:,:,0] - s[:,:,0]*tau[:,:,1]
-    return np.stack([delta,numerator,numerator/delta],axis=-1)
+    mass = np.divide(numerator, delta, out=np.full_like(delta, np.nan), where=delta != 0)
+    return np.stack([delta,numerator,mass],axis=-1)
+
+
+def finite_list(array):
+    """JSON null marks an undefined signed normalization or fit."""
+    return np.where(np.isfinite(array), array, None).tolist()
 
 
 def group_summary(group, start, end):
@@ -75,17 +82,17 @@ def group_summary(group, start, end):
     total = sums.sum(axis=0)
     observed = ward(w,total)
     leave = np.array([ward(w-ws[i],total-sums[i]) for i in range(len(group))])
-    scatter = np.sqrt(len(group)-1)*leave.std(axis=0)
+    scatter = np.where(np.isfinite(observed), np.sqrt(len(group)-1)*leave.std(axis=0), np.nan)
     split = observed[:,1,2]-observed[:,0,2]
     leave_split = leave[:,:,1,2]-leave[:,:,0,2]
     return dict(chains=len(group),base_states=len(group)*(end-start),
                 accepted=sum(p[3] for p in parts),negative_base_states=sum(p[4] for p in parts),
                 mean_batch_endpoint_price=np.mean([p[2] for p in parts]),
-                ward=observed.tolist(),chain_jackknife=scatter.tolist(),
-                leave_one_denominator_min=leave[:,:,:,0].min(axis=0).tolist(),
-                leave_one_denominator_max=leave[:,:,:,0].max(axis=0).tolist(),
-                magnetic_minus_electric_mass=split.tolist(),
-                split_chain_jackknife=(np.sqrt(len(group)-1)*leave_split.std(axis=0)).tolist())
+                ward=finite_list(observed),chain_jackknife=finite_list(scatter),
+                leave_one_denominator_min=finite_list(leave[:,:,:,0].min(axis=0)),
+                leave_one_denominator_max=finite_list(leave[:,:,:,0].max(axis=0)),
+                magnetic_minus_electric_mass=finite_list(split),
+                split_chain_jackknife=finite_list(np.where(np.isfinite(split), np.sqrt(len(group)-1)*leave_split.std(axis=0), np.nan)))
 
 
 def analyze():
