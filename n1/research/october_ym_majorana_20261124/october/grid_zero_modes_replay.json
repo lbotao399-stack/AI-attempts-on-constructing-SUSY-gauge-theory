@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "lean": "4.32.0",
+  "submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "modules": {
+    "OctoberGridZeroModes": {
+      "source_sha256": "2d9248f16cb454c21be384b88c3188cf28e55f6b5d5a9aeb0de75d2eaa6d1471",
+      "object_sha256": "6622592822b373ad6e09d096986ae2988c45a49cc14b268b3aeb5b0fef6fee58",
+      "log_sha256": "b300225d7287e9694ef7cd2cfb578e46002614c0cca003a4ae1917e4568eeca5",
+      "local_import_objects_sha256": {
+        "OctoberBareBlochCube": "f8b1930a6a4e020e9a39de65ea004a39376b99e4d075b8a78a8548d68507eeba"
+      },
+      "axioms": {
+        "OctoberRecovery.Stationary.bare_ghost_origin_jets": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.bare_vector_origin_bubble": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.bare_vector_origin_tadpole": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    }
+  }
+}

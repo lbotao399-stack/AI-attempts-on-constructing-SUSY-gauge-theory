@@ -2,7 +2,7 @@
 
 Fix a simple October gauge group $G$, its adjoint Casimir $C_A=G.\mathrm{casimir}>0$, one color $b$, and a fixed bare Wilson action $H$ satisfying $H.\mathrm{grey}$ and $H.\mathrm{fees}(\sigma,M)$ with $\sigma>0$. Use continuous external momentum $t e_0$, polarization $(\mathrm{coord}(1),b)$, and the ordinary second derivative at $t=0$. In the notation of the [bare-channel calculation](bare_vector_bubble_logarithm.md), the determinant weights for $B_v,B_g,T_v,T_g$ are $-1/4,1/2,1/4,-1/2$. Every sum below takes real parts and uses the actual grid weight $1/n^4$ on the torus of side $n$.
 
-Let $h=2\pi/n$ and $\rho=\max(\mu,h)$, where $0<\mu\le1/4$ and $n\ge26$. Write $S_{n,\mu}$ for the sum of the four weighted channels. The fixed number $d$ is one quarter of the real second derivative of the unregulated vector arch in the [zero-mode calculation](bare_grid_zero_modes.md). There exists a finite constant $K$, independent of $n,\mu$, such that
+Let $h=2\pi/n$ and $\rho=\max(\mu,h)$, where $0<\mu\le1/4$ and $n\ge26$. Write $S_{n,\mu}$ for the sum of the four weighted channels. The fixed number $d=-C_A/2$ is one quarter of the real second derivative of the unregulated vector arch in the [zero-mode calculation](axial_zero_tadpole_review.md). There exists a finite constant $K$, independent of $n,\mu$, such that
 
 $$
 \left|S_{n,\mu}
@@ -62,4 +62,4 @@ $$
 \frac{S_{n,\mu}}{\log(1/\mu)}\longrightarrow-\frac{11 C_A}{24\pi^2}
 \quad\Longleftrightarrow\quad (n\mu)^4\log(1/\mu)\longrightarrow\infty.
 $$
-At $x\to x_0<\infty$ the limiting coefficient is $-11C_A/(24\pi^2)-4C_A x_0$. At $x\to\infty$ the normalized total tends to $-\infty$. For the source's block regulator $\mu=1/L_{\rm block}$ and $n=L_{\rm block}\to\infty$, the unshifted coefficient is recovered. This calculation concerns the internal grid of the continuous external Taylor derivative. The three-external-mode observable has a distinct difference quotient. [Finite external-mode definition](continuous_wilson_regulator.md)
+At $x\to x_0<\infty$ the limiting coefficient is $-11C_A/(24\pi^2)-4C_A x_0$. At $x\to\infty$ the normalized total tends to $-\infty$. For illustration, with the source's block regulator $\mu=1/L_{\rm block}$ and $n=L_{\rm block}\to\infty$, the unshifted coefficient is recovered. This calculation concerns the internal grid of the continuous external Taylor derivative. The three-external-mode observable has a distinct difference quotient. [Sharp three-mode result](measured_fourier_crossover.md)

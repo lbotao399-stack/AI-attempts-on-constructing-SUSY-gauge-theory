@@ -220,6 +220,8 @@ MEASUREMENT_DECLARATIONS = {
     "OctoberContinuousBlochGrid": ("Stationary.continuous_bloch_grid",),
     "OctoberBareJetGrid": ("Stationary.bare_fixed_mass_grid", "Stationary.bare_ordered_grid_logarithms"),
     "OctoberFixedGridGhost": ("Stationary.fixed_grid_ghost_bound", "Stationary.fixed_grid_ghost_log_zero"),
+    "OctoberGridZeroModes": ("Stationary.bare_ghost_origin_jets", "Stationary.bare_vector_origin_bubble",
+                             "Stationary.bare_vector_origin_tadpole"),
 }
 STATIONARY_DECLARATIONS.update(MEASUREMENT_DECLARATIONS)
 JOINT25_DECLARATIONS = JOINT_STATIONARY_DECLARATIONS | {
