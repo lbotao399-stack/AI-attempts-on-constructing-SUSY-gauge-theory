@@ -115,3 +115,10 @@ All three checks use #53 `9862aa2a5fe6493ebf35960501100dab6570dc5f`.
 - **Source curvature** (23:10:36–23:11:04 UTC): `funded_source_curvature_rate.md` L3–50 broadens the positive comass estimate to all fine orders and real mass sequences tending to zero. The two-sided rate concerns the fine plaquette observables, not fixed terminal conditioning. The signed-to-absolute vacuum comparison still permits exp[O(V/beta)] loss in the critical window, so it does not meet C14.
 
 No new chains were launched, and these checks do not change B08/C14/C15 or the score.
+
+
+### 07:48 UTC+08 R&D cycle (2026-11-27)
+
+Six research turns were observed concurrently during dispatch. First new verification packet: `B08_ACTUAL_COUPLING.md` and `endpoint_margin.py`, checked by running `python -B endpoint_margin.py` (8/8 exact controls). This is a sufficient sign certificate, not actual physical moments or a root. No merge, deletion, or score change.
+
+C15 exact work: in the fixed-terminal joint incoming-field/tag law with nonzero Z, take a=∂b log ω, h=∂η log ω and k=∂b∂η log ω where defined. Differentiating E[O] twice gives E[O_bη]+Cov(O_b,h)+Cov(O_η,a)+Cov(O,k)+E[(O−EO)(a−Ea)(h−Eh)]. Equivalently differentiate N/Z at the raw-jet level, requiring only the total Z nonzero. In a four-state, two-tag exact control the D jets (34,32,30,51) and N jets (88,141,222,773) give 65575/4913 by both independent calculations. This fixture is not an observation of the physical law; the real tagged source/contact supplier is still missing (fixed #156 99659dfc, admitted_curved_history.md L553–572).
