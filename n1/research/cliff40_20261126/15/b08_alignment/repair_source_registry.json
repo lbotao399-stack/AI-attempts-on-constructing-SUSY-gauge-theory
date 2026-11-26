@@ -1,0 +1,56 @@
+{
+  "prepared_for": "bad_alignment_pfaffian_repair.md",
+  "project_main": "d7bd2c16ec772371aa3fbef24efab61c61e97b0a",
+  "sources": [
+    {
+      "label": "alignment",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb",
+      "path": "n1/research/cliff40_20261126/14/coarse_alignment/coarse_alignment.md",
+      "git_blob": "be9721c5c36e09b591f08b652e76715d6674fee1"
+    },
+    {
+      "label": "coupled",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "9e1e1902bcf11ccf742f343225146f2ba6a837b8",
+      "path": "n1/research/cliff40_20261126/13/coupled_physical_response.md",
+      "git_blob": "4c32c93fbb9aa86f740e7f27ea96af07aa9c3f98"
+    },
+    {
+      "label": "compat",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "d7bd2c16ec772371aa3fbef24efab61c61e97b0a",
+      "path": "n1/research/stage35_followup_20261124/sources/wilson_source_compatibility.md",
+      "git_blob": "50b42ec89ef245ab6de16727ec9f6831679ddab8"
+    },
+    {
+      "label": "actual_october_block",
+      "repository": "yang-mills-group/YM",
+      "commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+      "path": "submissions/openai-20261028/submission/YM/RG/Block.lean",
+      "git_blob": "b5b53828c5fb3fe94e1a69a4b0a24625371290ad"
+    },
+    {
+      "label": "actual_october_patch",
+      "repository": "yang-mills-group/YM",
+      "commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+      "path": "submissions/openai-20261028/submission/YM/RG/Patch.lean",
+      "git_blob": "1ba0ee683120d9355e9501b8139a31e8b8b752b8"
+    },
+    {
+      "label": "actual_october_matrix_group",
+      "repository": "yang-mills-group/YM",
+      "commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+      "path": "submissions/openai-20261028/submission/YM/Gauge/MatrixGroup.lean",
+      "git_blob": "9db6c958d7502f354bb0562cec862ac6b7fd2364"
+    },
+    {
+      "label": "complex_skew_congruence",
+      "author": "D. C. Youla",
+      "title": "A Normal form for a Matrix under the Unitary Congruence Group",
+      "year": 1961,
+      "url": "https://doi.org/10.4153/CJM-1961-059-8",
+      "note": "Primary mathematical source; only skew congruence decomposition is imported."
+    }
+  ]
+}

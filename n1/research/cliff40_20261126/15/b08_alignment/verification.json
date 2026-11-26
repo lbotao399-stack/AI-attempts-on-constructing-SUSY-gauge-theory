@@ -1,0 +1,101 @@
+{
+  "packet": "b08_alignment",
+  "status": "PASS",
+  "human_operator": "Li Botao",
+  "system": "ChatGPT, GPT-6 Astra Pro",
+  "date": "2026-11-25",
+  "timezone": "America/Los_Angeles",
+  "python": "3.12.14",
+  "sympy": "1.14.0",
+  "parent_commit": "ba1906d3a787dd9e1a6137e9a1fffe980f33e77b",
+  "observed_main": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+  "checks": [
+    {
+      "name": "actual_kernel_alignment",
+      "command": "python verify_actual_kernel_alignment.py",
+      "exit_code": 0,
+      "mode": "compare exact deterministic certificate",
+      "log": "replays/alignment.log",
+      "certificate": "actual_kernel_alignment_certificate.json",
+      "log_sha256": "31358b48f237f6e3ca3a786e56a79f54c075e891854fcf1365bd3f00cdfc89fd",
+      "certificate_sha256": "b55d2c5e7f3ed8563759f4634bcf8a69103409b8a17a0e83d66e94d6c5c99c7c"
+    },
+    {
+      "name": "bad_alignment_pfaffian_repair",
+      "command": "python verify_bad_alignment_pfaffian_repair.py --output /tmp/b08-repair-replay.json",
+      "executed_output_path": "/workspace/scratch/c0513c546d32/b08-next-alignment/integrated_repair_certificate.json",
+      "exit_code": 0,
+      "mode": "independently recompute and compare exact certificate bytes",
+      "log": "replays/repair.log",
+      "certificate": "bad_alignment_pfaffian_repair_certificate.json",
+      "byte_identical": true,
+      "log_sha256": "6a87f369c19277631dff07c5d4556b576df7ee6306414fab983a94fef8728874",
+      "certificate_sha256": "6a87f369c19277631dff07c5d4556b576df7ee6306414fab983a94fef8728874"
+    },
+    {
+      "name": "exact_original_haar_sources",
+      "command": "python verify_exact_original_haar_sources.py --check",
+      "exit_code": 0,
+      "mode": "compare exact deterministic certificate and immutable source hashes",
+      "log": "replays/haar.log",
+      "certificate": "exact_original_haar_sources_certificate.json",
+      "log_sha256": "1dcc463d68b8d5d153750b2f97980777e6f509f6d7cbb5a4b441d3144e8bc61f",
+      "certificate_sha256": "5ec427df7a2e3afc947f0d7eb31c244e5a48c258dfbf6a2c58c156c2b56a4a8e"
+    },
+    {
+      "name": "actual_cluster_cardinality",
+      "command": "python verify_actual_cluster_cardinality.py --source-dir sources --check",
+      "exit_code": 0,
+      "mode": "compare exact deterministic certificate and immutable source hashes",
+      "log": "replays/cluster.log",
+      "certificate": "cluster_cardinality_certificate.json",
+      "log_sha256": "440fbffdd5030099fc95c4b13a84a0feb2f8cdbfe54d1703943ed00de2265e7f",
+      "certificate_sha256": "84333a792aa0b2ef1db37a00c3f4c285e4ad22b6726996cfae97469312b268ba"
+    }
+  ],
+  "proofs": [
+    {
+      "file": "actual_kernel_alignment.md",
+      "sha256": "5a0e96c018873aa153932023ae3d408beefe38864c734a7b95c19eb283babcbe",
+      "review": "reviews/actual_kernel_alignment_independent_review.md",
+      "review_sha256": "834e57bd05942d941e1b2654990f49689d3f9ca902c629174a60e9f44fd821d3"
+    },
+    {
+      "file": "bad_alignment_pfaffian_repair.md",
+      "sha256": "0676dad1d46df04cf704e4b43d442f13cc870050e11a1679f1919f036e495633",
+      "review": "reviews/bad_alignment_pfaffian_repair_independent_review.md",
+      "review_sha256": "c6f41ab8ae3fd3b2c1d8a2c11cad18a853f595a794273a1ea363e575130537e1"
+    },
+    {
+      "file": "exact_original_haar_sources.md",
+      "sha256": "acf1d7efbd041815f9611b48056a3f31db9e4357e6b972f460f6941b099dff75",
+      "review": "reviews/original_haar_sources_independent_review.md",
+      "review_sha256": "619500f6b798a82f21b101cb763e356bc1f3b849b5c0148e1e31c891f61e9bc9"
+    },
+    {
+      "file": "actual_cluster_cardinality.md",
+      "sha256": "591f90bfe4059f5418c5872523bfa4c97ede45eab0e59d85c55aad798f40b02b",
+      "review": "reviews/cluster_cardinality_independent_review.md",
+      "review_sha256": "cef0679af595fdfb94cc6ee696ed96500cbe4610afa784553aacdc3666025d2a"
+    }
+  ],
+  "scope_audit": {
+    "file": "reviews/b08_scope_audit.md",
+    "sha256": "4d5e788d8609f0f52d4e6c432c50b304bb4b70196745d202c277eed9014d3696"
+  },
+  "limits": [
+    "Finite auxiliary algebra and graph fixtures are not physical Wilson-lattice or growing-trajectory computations.",
+    "All four analytical claims retain their stated domains and conditional hypotheses.",
+    "No source-cumulant theorem follows solely from the replica connectivity estimate.",
+    "The empty blocked coefficient is not the physically saturated partition function.",
+    "The source radius two is a pre-Berezin fine-field coefficient radius.",
+    "Separate AI review is not human refereeing or formal verification."
+  ],
+  "scientific_status": {
+    "B08": "open",
+    "C15": "open",
+    "wilson_majorana_score": 40,
+    "milestone_credit_added": 0,
+    "criteria_ledger_task_ownership_changed": false
+  }
+}

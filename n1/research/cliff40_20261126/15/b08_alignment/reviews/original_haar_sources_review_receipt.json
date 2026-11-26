@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, b08_fixed_rate research agent",
+  "human_operator": "Li Botao",
+  "review_scope": "Separate AI review of complete local original-Haar source polynomial and logarithm, not B08 closure.",
+  "command": "python3 -I -B verify_exact_original_haar_sources.py --check",
+  "exit_code": 0,
+  "reviewed_artifacts": {
+    "exact_original_haar_sources.md": {
+      "sha256": "acf1d7efbd041815f9611b48056a3f31db9e4357e6b972f460f6941b099dff75",
+      "git_blob_sha1": "6760fd58cbe2a2d077712698ba6b3df45a4f0828"
+    },
+    "verify_exact_original_haar_sources.py": {
+      "sha256": "3d729d2891310d2b0ba88c1072559638da85b01c44f0f327d43c1bc2e406e895",
+      "git_blob_sha1": "d3633cc31812fa0e17d654d1b666985227d9126e"
+    },
+    "exact_original_haar_sources_certificate.json": {
+      "sha256": "5ec427df7a2e3afc947f0d7eb31c244e5a48c258dfbf6a2c58c156c2b56a4a8e",
+      "git_blob_sha1": "457ac5bd6902a87bc2cea5fd34017f806c8b6dad"
+    }
+  },
+  "review_file": {
+    "name": "original_haar_sources_independent_review.md",
+    "sha256": "619500f6b798a82f21b101cb763e356bc1f3b849b5c0148e1e31c891f61e9bc9",
+    "git_blob_sha1": "46a4c1a9d3fc705f96694b6cb3d3c83fa54251d5"
+  },
+  "checks": {
+    "unordered_haar_moments": 715,
+    "ordered_haar_moments": 7381,
+    "integral_monomials": 10240,
+    "logarithm_monomials": 10239,
+    "canonical_and_fine_generators": 24,
+    "derivative_anticommuting_pairs": 276
+  },
+  "author_correction_incorporated": "Differentiating the already averaged polynomial requires orbit-independent coefficients acting on eta and psi and fixing Omega; actual orbit-dependent Ward marks stay inside the Haar integral.",
+  "limitations": [
+    "No connected expansion after the remaining integrations.",
+    "No actual varying-frame Ward constant.",
+    "No later-block or interacting bare trajectory theorem.",
+    "No score or frozen criterion change."
+  ]
+}

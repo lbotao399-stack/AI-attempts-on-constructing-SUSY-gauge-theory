@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "scope": "Exact finite exterior-algebra and mask identities; no physical trajectory claim.",
+  "source_fixture": {
+    "good": {
+      "nonzero_coefficients_checked": 15625,
+      "nonzero_first_mass_derivatives_checked": 30279,
+      "union_of_nonzero_labels_checked": 34375,
+      "all_external_labels_covered_by_factorization": 16777216,
+      "retained_generators": 12,
+      "original_source_generators": 12,
+      "eliminated_generators": 24
+    },
+    "singular_bad": {
+      "nonzero_coefficients_checked": 64,
+      "nonzero_first_mass_derivatives_checked": 384,
+      "union_of_nonzero_labels_checked": 448,
+      "all_external_labels_covered_by_factorization": 16777216,
+      "retained_generators": 12,
+      "original_source_generators": 12,
+      "eliminated_generators": 24
+    },
+    "good_gap": "1/40",
+    "bad_zero_modes": 12,
+    "exact_perturbation_rank": 12,
+    "exact_perturbation_norm": "1/3",
+    "pair_mass_polynomial_degree": 1,
+    "full_mass_polynomial_degree": 6
+  },
+  "mask_checks": [
+    {
+      "bonds": 1,
+      "cost": "3",
+      "bad_probability": "1/1000",
+      "signed_lower_bound_positive": true,
+      "mask_count": 2
+    },
+    {
+      "bonds": 4,
+      "cost": "5",
+      "bad_probability": "1/1000",
+      "signed_lower_bound_positive": true,
+      "mask_count": 16
+    },
+    {
+      "bonds": 8,
+      "cost": "7",
+      "bad_probability": "1/1000",
+      "signed_lower_bound_positive": true,
+      "mask_count": 256
+    },
+    {
+      "bonds": 4,
+      "cost": "22902048046490258711521",
+      "bad_probability": "1/2290204804649025871152100",
+      "signed_lower_bound_positive": true,
+      "mask_count": 16
+    }
+  ],
+  "hopping_conversion": {
+    "exact_checks": 130,
+    "nonzero_hopping_derivatives_above_canonical_degree": 36
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "task": "cliff40-15",
+  "issue": 149,
+  "criterion": "B08",
+  "route": "wilson_majorana",
+  "main": "d7bd2c16ec772371aa3fbef24efab61c61e97b0a",
+  "parent_science": "ba1906d3a787dd9e1a6137e9a1fffe980f33e77b",
+  "sources": [
+    {
+      "local": "sources/source_module.md",
+      "path": "n1/research/stage30_20261124/wilson/fine/source_module.md",
+      "ref": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "git_blob": "03ee916de014086ce360bfb059052bba4f720940",
+      "sha256": "be954dd639594af07aea6d0b12496a3db6b50dec33ae205e38c447feb66b2338"
+    },
+    {
+      "local": "sources/gap_and_locality.md",
+      "path": "n1/research/stage30_20261124/wilson/fine/gap_and_locality.md",
+      "ref": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "git_blob": "7c673e29fe984e0714495bbea9691dc089ea9be0",
+      "sha256": "0d0dbab28640198e25a0c88f170f1231afd731d625da465b04310dae36ee9756"
+    },
+    {
+      "local": "sources/global_compact_sources_and_surgery.md",
+      "path": "n1/research/stage40_followup_20261124/compact/global_compact_sources_and_surgery.md",
+      "ref": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "git_blob": "e41927593f558cfb36b433cc26692d759b018342",
+      "sha256": "f52bcf4010894cc1f4e5fb46bd2ed4162682abcbdf6b6f4b780b46b10b749222"
+    },
+    {
+      "local": "sources/complete_compact_quartic.md",
+      "path": "n1/research/stage40_followup_20261124/quartic/complete_compact_quartic.md",
+      "ref": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "git_blob": "c428aceae088a078e41fa41fa555a8aead83b132",
+      "sha256": "bd174b47c26afe3e5bb4a408d350c01afd12f51969ce443b31258c51984e46bf"
+    }
+  ]
+}

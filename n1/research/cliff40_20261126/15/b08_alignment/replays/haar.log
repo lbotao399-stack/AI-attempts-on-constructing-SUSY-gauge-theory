@@ -1,0 +1,21 @@
+{
+  "fixed_radii": {
+    "difference_below_one_quarter": true,
+    "difference_norm": "7529171725733/44580502241280",
+    "fine": "2",
+    "logarithm_below_one_sixth": true,
+    "logarithm_norm": "15515585509783/94036996915200",
+    "smaller_source_radius_logarithm_bound": "96 r_eta^2",
+    "source": "1/24"
+  },
+  "logarithm_monomials": 10239,
+  "mode": "check",
+  "moments": {
+    "independent_quaternion_integration": true,
+    "ordered_count": 7381,
+    "unordered_count": 715
+  },
+  "scientific_scope": "complete local original-Haar source polynomial and logarithm; no B08 completion",
+  "source_monomials": 10240,
+  "status": "passed"
+}

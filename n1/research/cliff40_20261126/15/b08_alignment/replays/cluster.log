@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "mode": "check",
+  "cases": 4,
+  "joint_occurrence_checks": 176,
+  "witness_encoding_checks": 864,
+  "pointwise_connection_checks": 3014,
+  "connected_geometry_checks": 10500,
+  "certificate": "/workspace/scratch/c0513c546d32/susy-joint/n1/research/cliff40_20261126/15/b08_alignment/cluster_cardinality_certificate.json"
+}

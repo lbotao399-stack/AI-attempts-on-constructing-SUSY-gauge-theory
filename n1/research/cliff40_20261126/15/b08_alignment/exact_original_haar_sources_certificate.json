@@ -1,0 +1,151 @@
+{
+  "all_generator_derivatives": {
+    "anticommuting_pairs": 276,
+    "coefficient_norm_checks": 24,
+    "first_derivatives": 24,
+    "nilpotent_derivative_checks": 24
+  },
+  "arithmetic": "Python standard library exact integers and fractions; no floating point",
+  "author": "ChatGPT, GPT-6 Astra Pro, b08_new_scope research agent",
+  "claim": "complete local original-Haar source polynomial and logarithm; no B08 completion",
+  "color_ward_identities": {
+    "checked_for_complete_polynomial_and_logarithm": true,
+    "independent_fine_rotations": 3,
+    "independent_source_rotations": 3
+  },
+  "fixed_radii": {
+    "difference_below_one_quarter": true,
+    "difference_norm": "7529171725733/44580502241280",
+    "fine": "2",
+    "logarithm_below_one_sixth": true,
+    "logarithm_norm": "15515585509783/94036996915200",
+    "smaller_source_radius_logarithm_bound": "96 r_eta^2",
+    "source": "1/24"
+  },
+  "full_polynomial": {
+    "absolute_coefficients_by_source_degree": {
+      "0": "1",
+      "2": "18",
+      "3": "64",
+      "4": "603/5",
+      "5": "1152/5",
+      "6": "1548/5",
+      "7": "1152/5",
+      "8": "603/5",
+      "9": "64",
+      "10": "18",
+      "12": "1"
+    },
+    "all_spinor_copies": 4,
+    "candidate_monomials": 160000,
+    "canonical_coefficient_sha256": "672773da7a25474eb3eebbab75d05fadd595915ef153df24ce4756001bf20c4c",
+    "counts_by_source_degree": {
+      "0": 1,
+      "2": 54,
+      "3": 256,
+      "4": 927,
+      "5": 2304,
+      "6": 3156,
+      "7": 2304,
+      "8": 927,
+      "9": 256,
+      "10": 54,
+      "12": 1
+    },
+    "fine_generators": 12,
+    "nonzero_monomials": 10240,
+    "source_generators": 12
+  },
+  "haar_moments": {
+    "independent_quaternion_integration": true,
+    "ordered_count": 7381,
+    "unordered_count": 715
+  },
+  "human_operator": "Li Botao",
+  "limitations": [
+    "actual interacting bare mass trajectory not proved",
+    "orbit-dependent marked source rows remain inside their original Haar integrals",
+    "actual induced Ward-frame and normalized-law bounds remain separate",
+    "original forest / normalized 81-path block not identified with centered October block"
+  ],
+  "logarithm": {
+    "absolute_coefficients_by_source_degree": {
+      "2": "18",
+      "3": "64",
+      "4": "228/5",
+      "5": "768/5",
+      "6": "2038/5",
+      "7": "128",
+      "8": "9511/25",
+      "9": "640",
+      "10": "100/3",
+      "12": "20096/135"
+    },
+    "canonical_coefficient_sha256": "4524d615434cbc756285f1df1a46b296a0dce8a01ea657bc74dfe8536aa8e2c1",
+    "counts_by_source_degree": {
+      "2": 54,
+      "3": 256,
+      "4": 927,
+      "5": 2304,
+      "6": 3156,
+      "7": 2304,
+      "8": 927,
+      "9": 256,
+      "10": 54,
+      "12": 1
+    },
+    "difference_powers_supports": [
+      10239,
+      9713,
+      5834,
+      1238,
+      55,
+      1
+    ],
+    "exponential_of_logarithm_restores_entire_polynomial": true,
+    "full_inverse_product_is_one": true,
+    "nonzero_monomials": 10239,
+    "seventh_power_zero": true
+  },
+  "negative_controls": {
+    "exponential_of_mean_source_exponent_loses_quadratic_coefficient": "-1/3",
+    "full_reflection_average_explicitly_compared": true,
+    "single_spinor_top_coefficient_retained": true,
+    "unoriented_rotation_average_loses_cubic_coefficient": "-1"
+  },
+  "proof_sha256": "acf1d7efbd041815f9611b48056a3f31db9e4357e6b972f460f6941b099dff75",
+  "single_spinor": {
+    "cofactor_identities": 9,
+    "determinant_identity": true,
+    "fourth_bilinear_power_zero": true,
+    "full_single_spinor_terms": 20,
+    "orthogonality_identities": 9
+  },
+  "source_inputs": [
+    {
+      "git_blob": "03ee916de014086ce360bfb059052bba4f720940",
+      "path": "n1/research/stage30_20261124/wilson/fine/source_module.md",
+      "ref": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "sha256": "be954dd639594af07aea6d0b12496a3db6b50dec33ae205e38c447feb66b2338"
+    },
+    {
+      "git_blob": "7c673e29fe984e0714495bbea9691dc089ea9be0",
+      "path": "n1/research/stage30_20261124/wilson/fine/gap_and_locality.md",
+      "ref": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "sha256": "0d0dbab28640198e25a0c88f170f1231afd731d625da465b04310dae36ee9756"
+    },
+    {
+      "git_blob": "e41927593f558cfb36b433cc26692d759b018342",
+      "path": "n1/research/stage40_followup_20261124/compact/global_compact_sources_and_surgery.md",
+      "ref": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "sha256": "f52bcf4010894cc1f4e5fb46bd2ed4162682abcbdf6b6f4b780b46b10b749222"
+    },
+    {
+      "git_blob": "c428aceae088a078e41fa41fa555a8aead83b132",
+      "path": "n1/research/stage40_followup_20261124/quartic/complete_compact_quartic.md",
+      "ref": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "sha256": "bd174b47c26afe3e5bb4a408d350c01afd12f51969ce443b31258c51984e46bf"
+    }
+  ],
+  "verifier_sha256": "3d729d2891310d2b0ba88c1072559638da85b01c44f0f327d43c1bc2e406e895"
+}

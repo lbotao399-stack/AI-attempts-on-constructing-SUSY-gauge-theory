@@ -1,0 +1,642 @@
+{
+  "status": "PASS",
+  "claim": "Exact finite checks for a first-block connected-cover supplier; B08 remains open.",
+  "source_ref": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+  "artifact_hashes": {
+    "actual_cluster_cardinality.md": "591f90bfe4059f5418c5872523bfa4c97ede45eab0e59d85c55aad798f40b02b",
+    "verify_actual_cluster_cardinality.py": "1a5545efbc8d575e79c4f514ab16fda5fd35543cdecd47a657ffb440033ba931"
+  },
+  "pinned_sources": [
+    {
+      "file": "replica_swap_percolation.md",
+      "path": "n1/research/stage40_followup_20261124/quartic/replica_swap_percolation.md",
+      "bytes": 10130,
+      "git_blob": "c9db9cd7a42cb2d58c61f27532d07cdc54209645",
+      "sha256": "dc06bfc5fb18f585ac1f11a6d6fb1068efd9266649466468d5a9ffe38a5df94f"
+    },
+    {
+      "file": "finite_range_whitening_and_actual_law.md",
+      "path": "n1/research/stage40_followup_20261124/quartic/finite_range_whitening_and_actual_law.md",
+      "bytes": 14370,
+      "git_blob": "6acfb3b93f7eb81027cc1a3a44627203b7ce51e5",
+      "sha256": "70bba6c9aa3f18159a47a8456a1dbdd7e212521ed2d48c4017907775761b086a"
+    },
+    {
+      "file": "global_compact_inverse_logarithm.md",
+      "path": "n1/research/stage40_followup_20261124/compact/global_compact_inverse_logarithm.md",
+      "bytes": 17343,
+      "git_blob": "26922ad399eb3af3e6b6218646b56d5688234a32",
+      "sha256": "872f705e8708da0e433f3998a4784864b30c91e9ec428e243b204ce0b4c47a20"
+    }
+  ],
+  "arithmetic": "Python integers and fractions.Fraction; no floating-point decisions.",
+  "parameter": "vartheta = 4 log(9/8), 4/9 <= vartheta <= 1/2",
+  "cases": [
+    {
+      "name": "overlap_cycle_parallel_labels",
+      "vertices": 6,
+      "labeled_supports": 6,
+      "probability_states": 64,
+      "joint_occurrence_checks": 64,
+      "witness_encoding_checks": 384,
+      "pointwise_connection_checks": 1554,
+      "connected_geometry_checks": 5668,
+      "maximum_row_sum": "4771942665344907187097587072257/2596148429267413814265248164610048",
+      "rational_sufficient_threshold": "4/9",
+      "component_moments": [
+        "299663419472770970430640877476648628187915000169023/187072209578355573530071658587684226515959365500928",
+        "299696265645579606393498617535815182741375684201023/187072209578355573530071658587684226515959365500928",
+        "299696265645579606393498617535815182741375684201023/187072209578355573530071658587684226515959365500928",
+        "299696265645579606393498617535815182741375684201023/187072209578355573530071658587684226515959365500928",
+        "299689106551278068497065963203969531050662658921023/187072209578355573530071658587684226515959365500928",
+        "299663419645323067602020500615495188659085643369023/187072209578355573530071658587684226515959365500928"
+      ],
+      "component_moment_bound": "43046721/16777216",
+      "all_mark_sums": [
+        {
+          "root": 0,
+          "n": 1,
+          "exact_sum": "1",
+          "stricter_rational_bound": "531441/262144"
+        },
+        {
+          "root": 0,
+          "n": 2,
+          "exact_sum": "40566995363430727691174947779479/40564819207303340847894502572032",
+          "stricter_rational_bound": "531441/65536"
+        },
+        {
+          "root": 0,
+          "n": 3,
+          "exact_sum": "81145829803060307946466364421661/81129638414606681695789005144064",
+          "stricter_rational_bound": "531441/8192"
+        },
+        {
+          "root": 0,
+          "n": 4,
+          "exact_sum": "81178913206813584816830846553163/81129638414606681695789005144064",
+          "stricter_rational_bound": "1594323/2048"
+        },
+        {
+          "root": 1,
+          "n": 1,
+          "exact_sum": "1",
+          "stricter_rational_bound": "531441/262144"
+        },
+        {
+          "root": 1,
+          "n": 2,
+          "exact_sum": "40572413627504449867962237253079/40564819207303340847894502572032",
+          "stricter_rational_bound": "531441/65536"
+        },
+        {
+          "root": 1,
+          "n": 3,
+          "exact_sum": "81201840720884212547701363221961/81129638414606681695789005144064",
+          "stricter_rational_bound": "531441/8192"
+        },
+        {
+          "root": 1,
+          "n": 4,
+          "exact_sum": "162833858759265383703632145897551/162259276829213363391578010288128",
+          "stricter_rational_bound": "1594323/2048"
+        },
+        {
+          "root": 2,
+          "n": 1,
+          "exact_sum": "1",
+          "stricter_rational_bound": "531441/262144"
+        },
+        {
+          "root": 2,
+          "n": 2,
+          "exact_sum": "40572043706164864257562322859479/40564819207303340847894502572032",
+          "stricter_rational_bound": "531441/65536"
+        },
+        {
+          "root": 2,
+          "n": 3,
+          "exact_sum": "81198837808169441630133532566661/81129638414606681695789005144064",
+          "stricter_rational_bound": "531441/8192"
+        },
+        {
+          "root": 2,
+          "n": 4,
+          "exact_sum": "40703525056151587965210605228069/40564819207303340847894502572032",
+          "stricter_rational_bound": "1594323/2048"
+        },
+        {
+          "root": 3,
+          "n": 1,
+          "exact_sum": "1",
+          "stricter_rational_bound": "531441/262144"
+        },
+        {
+          "root": 3,
+          "n": 2,
+          "exact_sum": "40572130744839440589227370411479/40564819207303340847894502572032",
+          "stricter_rational_bound": "531441/65536"
+        },
+        {
+          "root": 3,
+          "n": 3,
+          "exact_sum": "81199360046940521240518248932161/81129638414606681695789005144064",
+          "stricter_rational_bound": "531441/8192"
+        },
+        {
+          "root": 3,
+          "n": 4,
+          "exact_sum": "162816537388178564149792140765401/162259276829213363391578010288128",
+          "stricter_rational_bound": "1594323/2048"
+        },
+        {
+          "root": 4,
+          "n": 1,
+          "exact_sum": "1",
+          "stricter_rational_bound": "531441/262144"
+        },
+        {
+          "root": 4,
+          "n": 2,
+          "exact_sum": "40570933958083547126732995885079/40564819207303340847894502572032",
+          "stricter_rational_bound": "531441/65536"
+        },
+        {
+          "root": 4,
+          "n": 3,
+          "exact_sum": "81189829197771751063936397300461/81129638414606681695789005144064",
+          "stricter_rational_bound": "531441/8192"
+        },
+        {
+          "root": 4,
+          "n": 4,
+          "exact_sum": "81377412786674767266060615152713/81129638414606681695789005144064",
+          "stricter_rational_bound": "1594323/2048"
+        },
+        {
+          "root": 5,
+          "n": 1,
+          "exact_sum": "1",
+          "stricter_rational_bound": "531441/262144"
+        },
+        {
+          "root": 5,
+          "n": 2,
+          "exact_sum": "40566995375383508549768390571479/40564819207303340847894502572032",
+          "stricter_rational_bound": "531441/65536"
+        },
+        {
+          "root": 5,
+          "n": 3,
+          "exact_sum": "81145830042862882728279500694661/81129638414606681695789005144064",
+          "stricter_rational_bound": "531441/8192"
+        },
+        {
+          "root": 5,
+          "n": 4,
+          "exact_sum": "40589457463632908465361222111269/40564819207303340847894502572032",
+          "stricter_rational_bound": "1594323/2048"
+        }
+      ]
+    },
+    {
+      "name": "cycle_with_long_cover",
+      "vertices": 5,
+      "labeled_supports": 6,
+      "probability_states": 64,
+      "joint_occurrence_checks": 64,
+      "witness_encoding_checks": 320,
+      "pointwise_connection_checks": 780,
+      "connected_geometry_checks": 3250,
+      "maximum_row_sum": "707849817056887628308750316979376215105/87112285931760246646623899502532662132736",
+      "rational_sufficient_threshold": "4/9",
+      "component_moments": [
+        "1090867241612411107671565628547659042337/680564733841876926926749214863536422912",
+        "1090867241612411107671565628547659042337/680564733841876926926749214863536422912",
+        "1090867241612411107671565628547659042337/680564733841876926926749214863536422912",
+        "1090867241612411107671565628547659042337/680564733841876926926749214863536422912",
+        "1090867241612411107671565628547659042337/680564733841876926926749214863536422912"
+      ],
+      "component_moment_bound": "43046721/16777216",
+      "all_mark_sums": [
+        {
+          "root": 0,
+          "n": 1,
+          "exact_sum": "1",
+          "stricter_rational_bound": "531441/262144"
+        },
+        {
+          "root": 0,
+          "n": 2,
+          "exact_sum": "75646430834077389340825/75557863725914323419136",
+          "stricter_rational_bound": "531441/65536"
+        },
+        {
+          "root": 0,
+          "n": 3,
+          "exact_sum": "303369225462418282851151/302231454903657293676544",
+          "stricter_rational_bound": "531441/8192"
+        },
+        {
+          "root": 0,
+          "n": 4,
+          "exact_sum": "19082419791204200865997/18889465931478580854784",
+          "stricter_rational_bound": "1594323/2048"
+        },
+        {
+          "root": 1,
+          "n": 1,
+          "exact_sum": "1",
+          "stricter_rational_bound": "531441/262144"
+        },
+        {
+          "root": 1,
+          "n": 2,
+          "exact_sum": "75646430834077389340825/75557863725914323419136",
+          "stricter_rational_bound": "531441/65536"
+        },
+        {
+          "root": 1,
+          "n": 3,
+          "exact_sum": "303369225462418282851151/302231454903657293676544",
+          "stricter_rational_bound": "531441/8192"
+        },
+        {
+          "root": 1,
+          "n": 4,
+          "exact_sum": "19082419791204200865997/18889465931478580854784",
+          "stricter_rational_bound": "1594323/2048"
+        },
+        {
+          "root": 2,
+          "n": 1,
+          "exact_sum": "1",
+          "stricter_rational_bound": "531441/262144"
+        },
+        {
+          "root": 2,
+          "n": 2,
+          "exact_sum": "75646430834077389340825/75557863725914323419136",
+          "stricter_rational_bound": "531441/65536"
+        },
+        {
+          "root": 2,
+          "n": 3,
+          "exact_sum": "303369225462418282851151/302231454903657293676544",
+          "stricter_rational_bound": "531441/8192"
+        },
+        {
+          "root": 2,
+          "n": 4,
+          "exact_sum": "19082419791204200865997/18889465931478580854784",
+          "stricter_rational_bound": "1594323/2048"
+        },
+        {
+          "root": 3,
+          "n": 1,
+          "exact_sum": "1",
+          "stricter_rational_bound": "531441/262144"
+        },
+        {
+          "root": 3,
+          "n": 2,
+          "exact_sum": "75646430834077389340825/75557863725914323419136",
+          "stricter_rational_bound": "531441/65536"
+        },
+        {
+          "root": 3,
+          "n": 3,
+          "exact_sum": "303369225462418282851151/302231454903657293676544",
+          "stricter_rational_bound": "531441/8192"
+        },
+        {
+          "root": 3,
+          "n": 4,
+          "exact_sum": "19082419791204200865997/18889465931478580854784",
+          "stricter_rational_bound": "1594323/2048"
+        },
+        {
+          "root": 4,
+          "n": 1,
+          "exact_sum": "1",
+          "stricter_rational_bound": "531441/262144"
+        },
+        {
+          "root": 4,
+          "n": 2,
+          "exact_sum": "75646430834077389340825/75557863725914323419136",
+          "stricter_rational_bound": "531441/65536"
+        },
+        {
+          "root": 4,
+          "n": 3,
+          "exact_sum": "303369225462418282851151/302231454903657293676544",
+          "stricter_rational_bound": "531441/8192"
+        },
+        {
+          "root": 4,
+          "n": 4,
+          "exact_sum": "19082419791204200865997/18889465931478580854784",
+          "stricter_rational_bound": "1594323/2048"
+        }
+      ]
+    },
+    {
+      "name": "star_with_overlapping_cover",
+      "vertices": 4,
+      "labeled_supports": 4,
+      "probability_states": 16,
+      "joint_occurrence_checks": 16,
+      "witness_encoding_checks": 64,
+      "pointwise_connection_checks": 340,
+      "connected_geometry_checks": 806,
+      "maximum_row_sum": "1572015401191822675686849/19342813113834066795298816",
+      "rational_sufficient_threshold": "4/9",
+      "component_moments": [
+        "31214305139062882684961151/19342813113834066795298816",
+        "31069066866003657582113151/19342813113834066795298816",
+        "31069066866003657582113151/19342813113834066795298816",
+        "31057269040017875730362751/19342813113834066795298816"
+      ],
+      "component_moment_bound": "43046721/16777216",
+      "all_mark_sums": [
+        {
+          "root": 0,
+          "n": 1,
+          "exact_sum": "1",
+          "stricter_rational_bound": "531441/262144"
+        },
+        {
+          "root": 0,
+          "n": 2,
+          "exact_sum": "4251895/4194304",
+          "stricter_rational_bound": "531441/65536"
+        },
+        {
+          "root": 0,
+          "n": 3,
+          "exact_sum": "8950118669/8589934592",
+          "stricter_rational_bound": "531441/8192"
+        },
+        {
+          "root": 0,
+          "n": 4,
+          "exact_sum": "19361184487285/17592186044416",
+          "stricter_rational_bound": "1594323/2048"
+        },
+        {
+          "root": 1,
+          "n": 1,
+          "exact_sum": "1",
+          "stricter_rational_bound": "531441/262144"
+        },
+        {
+          "root": 1,
+          "n": 2,
+          "exact_sum": "8633029679/8589934592",
+          "stricter_rational_bound": "531441/65536"
+        },
+        {
+          "root": 1,
+          "n": 3,
+          "exact_sum": "142954336728671/140737488355328",
+          "stricter_rational_bound": "531441/8192"
+        },
+        {
+          "root": 1,
+          "n": 4,
+          "exact_sum": "73136513949937/70368744177664",
+          "stricter_rational_bound": "1594323/2048"
+        },
+        {
+          "root": 2,
+          "n": 1,
+          "exact_sum": "1",
+          "stricter_rational_bound": "531441/262144"
+        },
+        {
+          "root": 2,
+          "n": 2,
+          "exact_sum": "8633029679/8589934592",
+          "stricter_rational_bound": "531441/65536"
+        },
+        {
+          "root": 2,
+          "n": 3,
+          "exact_sum": "142954336728671/140737488355328",
+          "stricter_rational_bound": "531441/8192"
+        },
+        {
+          "root": 2,
+          "n": 4,
+          "exact_sum": "73136513949937/70368744177664",
+          "stricter_rational_bound": "1594323/2048"
+        },
+        {
+          "root": 3,
+          "n": 1,
+          "exact_sum": "1",
+          "stricter_rational_bound": "531441/262144"
+        },
+        {
+          "root": 3,
+          "n": 2,
+          "exact_sum": "8628035759/8589934592",
+          "stricter_rational_bound": "531441/65536"
+        },
+        {
+          "root": 3,
+          "n": 3,
+          "exact_sum": "142622242223711/140737488355328",
+          "stricter_rational_bound": "531441/8192"
+        },
+        {
+          "root": 3,
+          "n": 4,
+          "exact_sum": "72590242554097/70368744177664",
+          "stricter_rational_bound": "1594323/2048"
+        }
+      ]
+    },
+    {
+      "name": "dependent_bad_balls_independent_uniforms",
+      "vertices": 4,
+      "labeled_supports": 5,
+      "probability_states": 24,
+      "joint_occurrence_checks": 32,
+      "witness_encoding_checks": 96,
+      "pointwise_connection_checks": 340,
+      "connected_geometry_checks": 776,
+      "maximum_row_sum": "103082833047418606204353/9671406556917033397649408",
+      "rational_sufficient_threshold": "4/9",
+      "component_moments": [
+        "254006749800107134346543636097/158456325028528675187087900672",
+        "254066457162950835091907808897/158456325028528675187087900672",
+        "254010529031932088402901462657/158456325028528675187087900672",
+        "253950821660414221572062842497/158456325028528675187087900672"
+      ],
+      "component_moment_bound": "43046721/16777216",
+      "all_mark_sums": [
+        {
+          "root": 0,
+          "n": 1,
+          "exact_sum": "1",
+          "stricter_rational_bound": "531441/262144"
+        },
+        {
+          "root": 0,
+          "n": 2,
+          "exact_sum": "36074572190105825/36028797018963968",
+          "stricter_rational_bound": "531441/65536"
+        },
+        {
+          "root": 0,
+          "n": 3,
+          "exact_sum": "36188447424243149/36028797018963968",
+          "stricter_rational_bound": "531441/8192"
+        },
+        {
+          "root": 0,
+          "n": 4,
+          "exact_sum": "145932947078884631/144115188075855872",
+          "stricter_rational_bound": "1594323/2048"
+        },
+        {
+          "root": 1,
+          "n": 1,
+          "exact_sum": "1",
+          "stricter_rational_bound": "531441/262144"
+        },
+        {
+          "root": 1,
+          "n": 2,
+          "exact_sum": "18042232085530741/18014398509481984",
+          "stricter_rational_bound": "531441/65536"
+        },
+        {
+          "root": 1,
+          "n": 3,
+          "exact_sum": "18120187445340835/18014398509481984",
+          "stricter_rational_bound": "531441/8192"
+        },
+        {
+          "root": 1,
+          "n": 4,
+          "exact_sum": "146743959111360227/144115188075855872",
+          "stricter_rational_bound": "1594323/2048"
+        },
+        {
+          "root": 2,
+          "n": 1,
+          "exact_sum": "1",
+          "stricter_rational_bound": "531441/262144"
+        },
+        {
+          "root": 2,
+          "n": 2,
+          "exact_sum": "36069625597509713/36028797018963968",
+          "stricter_rational_bound": "531441/65536"
+        },
+        {
+          "root": 2,
+          "n": 3,
+          "exact_sum": "36195851020943927/36028797018963968",
+          "stricter_rational_bound": "531441/8192"
+        },
+        {
+          "root": 2,
+          "n": 4,
+          "exact_sum": "146328283473932231/144115188075855872",
+          "stricter_rational_bound": "1594323/2048"
+        },
+        {
+          "root": 3,
+          "n": 1,
+          "exact_sum": "1",
+          "stricter_rational_bound": "531441/262144"
+        },
+        {
+          "root": 3,
+          "n": 2,
+          "exact_sum": "18029866807281781/18014398509481984",
+          "stricter_rational_bound": "531441/65536"
+        },
+        {
+          "root": 3,
+          "n": 3,
+          "exact_sum": "18071961773271715/18014398509481984",
+          "stricter_rational_bound": "531441/8192"
+        },
+        {
+          "root": 3,
+          "n": 4,
+          "exact_sum": "145517271337950947/144115188075855872",
+          "stricter_rational_bound": "1594323/2048"
+        }
+      ]
+    }
+  ],
+  "negative_controls": {
+    "single_marginals_are_insufficient": {
+      "construction": "All 59 path edges are active together with probability 1/100.",
+      "vertices": 60,
+      "single_marginal_row_sum": "1853020188851841/14073748835532800",
+      "two_label_joint_probability": "1/100",
+      "invalid_product_upper_bound": "1/10000",
+      "component_moment": "2085605969126836645374411613004457224758326159238200399388844060960641826187945280928293637643896029158847081087685286400017064538346521802751955219934937974330575275755344142297698177727749627870251610932218203072058917859543117/110313045262039745974574564148618275912162262181702247057945387924323977748484316402573200038876171756675697871026718616332941283823374646391662230019021332282452972323543598459868440331746231551709271854641973842411520",
+      "violated_moment_bound": "43046721/16777216"
+    },
+    "tree_factor_one_is_false": {
+      "unit_star_vertices": 4,
+      "three_leaf_metric_tree_length": 4,
+      "connected_cover_edges": 3
+    },
+    "conditional_domination_is_not_used": {
+      "exclusive_bad_weight": "1/4096",
+      "conditional_probability_given_other_bad_absent": "1/4095"
+    }
+  },
+  "many_replica_opening_growth": {
+    "exp_of_potential_bound": "3/2",
+    "rows": [
+      {
+        "replicas": 2,
+        "distinct_second_site_permutations": 2,
+        "maximum_exponent": 2,
+        "minimum_exponent": -2,
+        "exact_opening_probability": "65/81"
+      },
+      {
+        "replicas": 4,
+        "distinct_second_site_permutations": 6,
+        "maximum_exponent": 4,
+        "minimum_exponent": -4,
+        "exact_opening_probability": "6305/6561"
+      },
+      {
+        "replicas": 6,
+        "distinct_second_site_permutations": 20,
+        "maximum_exponent": 6,
+        "minimum_exponent": -6,
+        "exact_opening_probability": "527345/531441"
+      },
+      {
+        "replicas": 8,
+        "distinct_second_site_permutations": 70,
+        "maximum_exponent": 8,
+        "minimum_exponent": -8,
+        "exact_opening_probability": "42981185/43046721"
+      }
+    ],
+    "four_replica_bad_union": "3994003999/1000000000000",
+    "two_replica_union_bound_not_valid_for_four": "1/500"
+  },
+  "budget_sum": "13/64",
+  "limit_coefficient_integer_factor": "67108864",
+  "not_verified": [
+    "Numerical evaluation of the full compact integral or its whitening constants.",
+    "A cumulant identity from two-replica all-mark connectivity.",
+    "Any later-block spectral gap or trajectory domain.",
+    "A score increase or closure of B08."
+  ]
+}

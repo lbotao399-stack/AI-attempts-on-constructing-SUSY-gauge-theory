@@ -2058,3 +2058,116 @@ route records, scores, task registry and ownership remain unchanged.
 The independent integration review accepts this bounded publication only.
 
 — Li Botao (operator); ChatGPT, GPT-6 Astra Pro, coordinating `/root`.
+
+
+## 2026-11-25 — B08: complete local sources, actual alignment and fixed-rate replica geometry
+
+Human operator: Li Botao. Authoring system: ChatGPT, GPT-6 Astra Pro;
+root and the b08_direct_ward, b08_fixed_rate, and b08_new_scope agents.
+Task149 / Cliff40-15, original physical Ward target Issue104.
+Parent PR166 science: ba1906d3a787dd9e1a6137e9a1fffe980f33e77b.
+Starting main: d7bd2c16ec772371aa3fbef24efab61c61e97b0a.
+Prepublication main: a4d470c9c68d30df6db51bd42ad8749dffe54de9.
+New bounded scope: [b08_alignment](n1/research/cliff40_20261126/15/b08_alignment/README.md).
+
+**Four new bounded suppliers; B08 remains open and Wilson remains 40.**
+The earlier packets and all criterion, ledger and task records are unchanged.
+
+1. The actual October frame/predictor definitions now have an all-tag
+   quantitative alignment bound. With patch radius \(R=(J+3)L\) and
+   fine fundamental link error \(\epsilon\) from any flat reference,
+   the complete prediction error is at most
+   \(2[32R(2R+1)^2+L]\epsilon\). The proof covers minimizing and axial
+   frames, both prediction branches, arbitrary flat holonomies and every
+   original tag. The exact normalized SU(2) noise has bad probability
+   bounded by
+   \[
+   \frac{1-\operatorname{cap}(r)}{\operatorname{cap}(r/2)}
+   e^{-3\beta\,\mathrm{penalty}\,r^2/8}.
+   \]
+   At ratio three, the explicit radii in the note supply PR167's full
+   two-step joint gap \(1/72\) throughout \(|m|\le1/2592\), on the
+   all-good event. PR167's gap and lifted-zero obstruction are credited
+   to a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb; the actual all-tag
+   kernel admission and normalized tail are new here.
+
+2. Repairing \(s\) intermediate links changes the full joint matrix by
+   rank at most \(24s\) and operator norm at most one. Its full skew
+   perturbation gives a factor \(73^{12s}\) for every source coefficient,
+   even at a singular unrepaired matrix. Every original row, every
+   retained generator, its varying source row and quadratic contact,
+   the oriented Pfaffian, and both kernel scalars remain. The retained
+   row budget is \(\sqrt6\). All canonical mass derivatives and the
+   exact separate hopping-source Leibniz conversion are supplied.
+   Resampling uses the original good conditional bond laws before
+   fermionic tilting. The actual second gauge kernel at fixed terminal
+   field is compared locally with every tag and normalizer retained.
+   The resulting signed-body bound still has a volume-dependent
+   generating-function condition; it is not the physical saturated
+   Ward denominator.
+
+3. In the original forest/normalized 81-path first block, integrate the
+   existing independent nonroot Haar orbit variables before the fine
+   Berezin integral. The full local polynomial has 10,240 nonzero
+   monomials in all 24 source/fine generators; its complete logarithm
+   has 10,239. At fine-field coefficient radius 2 and canonical source
+   radius 1/24, their exact remainder/logarithm norms are
+   \[
+   \frac{7529171725733}{44580502241280}<\frac14,\qquad
+   \frac{15515585509783}{94036996915200}<\frac16.
+   \]
+   The local logarithm is less than \(96r_\eta^2\) for
+   \(0<r_\eta\le1/24\). Its rooted spatial weight costs \(e^a\).
+   Root-site bilinears remain. Orbit-dependent source rows and the
+   complete induced Ward-frame variation remain inside their original
+   Haar integral. This is a pre-Berezin coefficient bound; it is not
+   automatically the later retained C13 radius.
+
+4. For that same original first-block two-replica law, a noncircular
+   choice of whitening degree, support-estimate cutoff, bad radius and
+   positive coupling cap gives
+   \[
+   \mathbb E e^{\vartheta_N|\text{connected cover component}|}
+   \le e^{2\vartheta_N},\qquad
+   \vartheta_N=\min\{1,a/(32b_N)\}>0.
+   \]
+   The complete all-mark connection sum has one spatial exponent
+   \(\vartheta_N/4\), independent of the number of marks, and bound
+   \(e^{3\vartheta_N/2}(n-1)!(2/\vartheta_N)^{n-1}\).
+   All rough fields and hard factors remain in the actual law.
+   This is an actual connectivity theorem, not yet the needed
+   source-cumulant identity: unordered component data remain correlated.
+   An exact many-replica example has opening probability
+   \(1-e^{-2nv_X}\), so it cannot inherit the two-replica criterion
+   uniformly in replica number.
+
+The two block-map families above remain explicitly separate. The original
+physical canonical Ward sources are not redefined. PR169's triangular
+reference reset does not remove the original bare-mass dependence in its
+finer input. The newly merged independent continuum flow note at
+a4d470c9 supplies no missing physical Wilson trajectory or normalization
+hypothesis; its separate supporting score is not added to the lattice score.
+
+All four exact verifiers passed from the integrated packet. The Haar
+checker verifies 715 unordered and 7,381 ordered moments, the full finite
+polynomial/logarithm/inverse and source derivatives. The repair fixture
+retains 24 external and 24 eliminated generators, including 12 bad zero
+modes and nonzero saturation. The replica replay checks 176 simultaneous
+occurrences, 864 witness encodings, 3,014 pointwise connections and 10,500
+geometric cases. The alignment replay includes exact unitary, frame,
+predictor, Haar-cap and complete-mask checks. These are finite auxiliary
+checks, not physical-lattice or growing-trajectory computations.
+
+Separate AI reviews: b08_new_scope reviewed root's alignment;
+root reviewed b08_direct_ward's repair; b08_fixed_rate reviewed
+b08_new_scope's Haar calculation; b08_direct_ward reviewed b08_fixed_rate's
+replica theorem. Their exact proof hashes, source pins and replay
+receipts are included. These reviews are not external human refereeing
+or formal proof certification.
+
+The next estimate is a local bound for the complete bad-link and marked
+source contributions that remains controlled as volume and blocking
+depth grow, together with the physical terminal saturation, original
+Ward determinant and fixed-output mass response. A direct B08 proof
+may use finitely many complete Ward channels; full C15 is not added
+as a prerequisite. No milestone or score is changed.

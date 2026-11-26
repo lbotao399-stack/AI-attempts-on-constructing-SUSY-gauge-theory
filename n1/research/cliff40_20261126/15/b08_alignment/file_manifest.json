@@ -1,0 +1,228 @@
+{
+  "scope": "All packet files except this self-referential manifest.",
+  "parent_commit": "ba1906d3a787dd9e1a6137e9a1fffe980f33e77b",
+  "files": [
+    {
+      "path": "CONTINUE.md",
+      "bytes": 3651,
+      "sha256": "49e1604ba78c30909d6963762dab34a5ec1091952e261efa6c7853ae150e9896",
+      "git_blob": "bddf8ad504a4276df17a6fcead32b196cf13770d"
+    },
+    {
+      "path": "README.md",
+      "bytes": 8532,
+      "sha256": "498de0f974ea6197b0990906422020a5e91dba5f277ba1e9ae7a7cb03dba00ba",
+      "git_blob": "2aa39eda55bfa64f8319a9e2c417ff3dcb45e326"
+    },
+    {
+      "path": "actual_cluster_cardinality.md",
+      "bytes": 20021,
+      "sha256": "591f90bfe4059f5418c5872523bfa4c97ede45eab0e59d85c55aad798f40b02b",
+      "git_blob": "5a71eef4c5e7b9a9569d04bfbbfcbb0b3f09606a"
+    },
+    {
+      "path": "actual_kernel_alignment.md",
+      "bytes": 13401,
+      "sha256": "5a0e96c018873aa153932023ae3d408beefe38864c734a7b95c19eb283babcbe",
+      "git_blob": "e15dd1a8094589b31c1d46132aa7a8b461a27bd9"
+    },
+    {
+      "path": "actual_kernel_alignment_certificate.json",
+      "bytes": 2523,
+      "sha256": "b55d2c5e7f3ed8563759f4634bcf8a69103409b8a17a0e83d66e94d6c5c99c7c",
+      "git_blob": "1f7d78495062d49ed4b1b6206ef851f8fb460e18"
+    },
+    {
+      "path": "bad_alignment_pfaffian_repair.md",
+      "bytes": 22123,
+      "sha256": "0676dad1d46df04cf704e4b43d442f13cc870050e11a1679f1919f036e495633",
+      "git_blob": "2ce8087ff7bda57765014ddb2a15d609928877e4"
+    },
+    {
+      "path": "bad_alignment_pfaffian_repair_certificate.json",
+      "bytes": 1811,
+      "sha256": "6a87f369c19277631dff07c5d4556b576df7ee6306414fab983a94fef8728874",
+      "git_blob": "f9be535eb37aa107dc587353d1e485f70c339f57"
+    },
+    {
+      "path": "cluster_cardinality_certificate.json",
+      "bytes": 21314,
+      "sha256": "84333a792aa0b2ef1db37a00c3f4c285e4ad22b6726996cfae97469312b268ba",
+      "git_blob": "1fa1e29e48cfece5f6736ddb2d2e89cf7e32cd8b"
+    },
+    {
+      "path": "exact_original_haar_sources.md",
+      "bytes": 20553,
+      "sha256": "acf1d7efbd041815f9611b48056a3f31db9e4357e6b972f460f6941b099dff75",
+      "git_blob": "6760fd58cbe2a2d077712698ba6b3df45a4f0828"
+    },
+    {
+      "path": "exact_original_haar_sources_certificate.json",
+      "bytes": 4904,
+      "sha256": "5ec427df7a2e3afc947f0d7eb31c244e5a48c258dfbf6a2c58c156c2b56a4a8e",
+      "git_blob": "457ac5bd6902a87bc2cea5fd34017f806c8b6dad"
+    },
+    {
+      "path": "input_registry.json",
+      "bytes": 4337,
+      "sha256": "58a7762c098e1e203881694321f9ea9371f8a2c7438c17a926dc7809b5ee90e7",
+      "git_blob": "f34c5ab272b0b5ec508a9858669220122c79342d"
+    },
+    {
+      "path": "repair_source_registry.json",
+      "bytes": 2349,
+      "sha256": "b801d8f6dda84ef80c904d3257faf606ba4051b80b0fb431d8d6df601b5ea0d5",
+      "git_blob": "8b535d41f9377da122364c2627398963718339b6"
+    },
+    {
+      "path": "replays/alignment.log",
+      "bytes": 1610,
+      "sha256": "31358b48f237f6e3ca3a786e56a79f54c075e891854fcf1365bd3f00cdfc89fd",
+      "git_blob": "c06fe5674d9eb0865875e9f26844d89065f4803e"
+    },
+    {
+      "path": "replays/cluster.log",
+      "bytes": 347,
+      "sha256": "440fbffdd5030099fc95c4b13a84a0feb2f8cdbfe54d1703943ed00de2265e7f",
+      "git_blob": "610b243198347f1c94ad21bbad0a89d198619334"
+    },
+    {
+      "path": "replays/haar.log",
+      "bytes": 644,
+      "sha256": "1dcc463d68b8d5d153750b2f97980777e6f509f6d7cbb5a4b441d3144e8bc61f",
+      "git_blob": "f8495ee32da5683a98a592f6c04305fb509317d8"
+    },
+    {
+      "path": "replays/repair.log",
+      "bytes": 1811,
+      "sha256": "6a87f369c19277631dff07c5d4556b576df7ee6306414fab983a94fef8728874",
+      "git_blob": "f9be535eb37aa107dc587353d1e485f70c339f57"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 14,
+      "sha256": "25f9f1fb1988b230147a1d3092d34e09c069eb7a6c6d6df46b3973b9f2d36efc",
+      "git_blob": "1ca5fd06160543f8bd736f1b51db6f42372c66f4"
+    },
+    {
+      "path": "reviews/actual_kernel_alignment_independent_review.md",
+      "bytes": 6806,
+      "sha256": "834e57bd05942d941e1b2654990f49689d3f9ca902c629174a60e9f44fd821d3",
+      "git_blob": "15ff830224c8e547d961dda89461da21b8a2455b"
+    },
+    {
+      "path": "reviews/b08_scope_audit.md",
+      "bytes": 19083,
+      "sha256": "4d5e788d8609f0f52d4e6c432c50b304bb4b70196745d202c277eed9014d3696",
+      "git_blob": "725dd83977b8868eb840dae370debd4d5cbee29e"
+    },
+    {
+      "path": "reviews/bad_alignment_pfaffian_repair_independent_review.md",
+      "bytes": 7575,
+      "sha256": "c6f41ab8ae3fd3b2c1d8a2c11cad18a853f595a794273a1ea363e575130537e1",
+      "git_blob": "fb5f7ebc7e968a260877e8784f2774dc73e5a495"
+    },
+    {
+      "path": "reviews/cluster_cardinality_independent_review.md",
+      "bytes": 9110,
+      "sha256": "cef0679af595fdfb94cc6ee696ed96500cbe4610afa784553aacdc3666025d2a",
+      "git_blob": "d4aad1883a6358621d0bc5ec0530c092ce82dff4"
+    },
+    {
+      "path": "reviews/original_haar_sources_independent_review.md",
+      "bytes": 6027,
+      "sha256": "619500f6b798a82f21b101cb763e356bc1f3b849b5c0148e1e31c891f61e9bc9",
+      "git_blob": "46a4c1a9d3fc705f96694b6cb3d3c83fa54251d5"
+    },
+    {
+      "path": "reviews/original_haar_sources_review_receipt.json",
+      "bytes": 1924,
+      "sha256": "fee38bca083b9b016c9a3448f6fb7ba544438fb13ac0875224a815e0eff7d1ec",
+      "git_blob": "0e410247d664e460f0c66ec03bb0915c9e28dde6"
+    },
+    {
+      "path": "source_registry.json",
+      "bytes": 1725,
+      "sha256": "0c03525a5db4ded2694779045952cfd2aa7d8b7c2c557a34ec32241b78936741",
+      "git_blob": "3240b22fe6bbf407b855070bbd1822dd93126118"
+    },
+    {
+      "path": "sources/complete_compact_quartic.md",
+      "bytes": 15237,
+      "sha256": "bd174b47c26afe3e5bb4a408d350c01afd12f51969ce443b31258c51984e46bf",
+      "git_blob": "c428aceae088a078e41fa41fa555a8aead83b132"
+    },
+    {
+      "path": "sources/finite_range_whitening_and_actual_law.md",
+      "bytes": 14370,
+      "sha256": "70bba6c9aa3f18159a47a8456a1dbdd7e212521ed2d48c4017907775761b086a",
+      "git_blob": "6acfb3b93f7eb81027cc1a3a44627203b7ce51e5"
+    },
+    {
+      "path": "sources/gap_and_locality.md",
+      "bytes": 10004,
+      "sha256": "0d0dbab28640198e25a0c88f170f1231afd731d625da465b04310dae36ee9756",
+      "git_blob": "7c673e29fe984e0714495bbea9691dc089ea9be0"
+    },
+    {
+      "path": "sources/global_compact_inverse_logarithm.md",
+      "bytes": 17343,
+      "sha256": "872f705e8708da0e433f3998a4784864b30c91e9ec428e243b204ce0b4c47a20",
+      "git_blob": "26922ad399eb3af3e6b6218646b56d5688234a32"
+    },
+    {
+      "path": "sources/global_compact_sources_and_surgery.md",
+      "bytes": 11260,
+      "sha256": "f52bcf4010894cc1f4e5fb46bd2ed4162682abcbdf6b6f4b780b46b10b749222",
+      "git_blob": "e41927593f558cfb36b433cc26692d759b018342"
+    },
+    {
+      "path": "sources/replica_swap_percolation.md",
+      "bytes": 10130,
+      "sha256": "dc06bfc5fb18f585ac1f11a6d6fb1068efd9266649466468d5a9ffe38a5df94f",
+      "git_blob": "c9db9cd7a42cb2d58c61f27532d07cdc54209645"
+    },
+    {
+      "path": "sources/source_module.md",
+      "bytes": 8218,
+      "sha256": "be954dd639594af07aea6d0b12496a3db6b50dec33ae205e38c447feb66b2338",
+      "git_blob": "03ee916de014086ce360bfb059052bba4f720940"
+    },
+    {
+      "path": "verification.json",
+      "bytes": 4750,
+      "sha256": "21a9bdea30e396d923e7f999f3ddd0a69f6175f77f06fc3fbbef498e5774c030",
+      "git_blob": "15909b9068e1f62f54206997ef295a3361ef6bb1"
+    },
+    {
+      "path": "verify_actual_cluster_cardinality.py",
+      "bytes": 18767,
+      "sha256": "1a5545efbc8d575e79c4f514ab16fda5fd35543cdecd47a657ffb440033ba931",
+      "git_blob": "8eafb4995e690ec249043a2f28c67ca150e1da1c"
+    },
+    {
+      "path": "verify_actual_kernel_alignment.py",
+      "bytes": 9078,
+      "sha256": "182b5b5804ba2c17267e89ed2dd64040d78a3f63e3f23802ee2311247bdcfa05",
+      "git_blob": "ff84b0a56bd71e39eb08183f371cf3488af76ced"
+    },
+    {
+      "path": "verify_bad_alignment_pfaffian_repair.py",
+      "bytes": 8446,
+      "sha256": "44ab94f0630676a29bbc10f62a3e189aeb9c29b6ada3a9566bb24c4ebe80a223",
+      "git_blob": "b51b7ce61f96dff859905ff0e36e2d59e507eff5"
+    },
+    {
+      "path": "verify_exact_original_haar_sources.py",
+      "bytes": 18401,
+      "sha256": "3d729d2891310d2b0ba88c1072559638da85b01c44f0f327d43c1bc2e406e895",
+      "git_blob": "d3633cc31812fa0e17d654d1b666985227d9126e"
+    },
+    {
+      "path": "work_packet.md",
+      "bytes": 5577,
+      "sha256": "4bc404ac14c4997f9ec623354ab0497b2edd8aa48808da7c0c03bed236312ed5",
+      "git_blob": "e49a86278c510c86c74f3f9befd2e535c3887bc5"
+    }
+  ]
+}

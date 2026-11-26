@@ -1,0 +1,102 @@
+{
+  "task": "cliff40-15",
+  "issue": 149,
+  "physical_ward_issue": 104,
+  "criterion": "B08",
+  "route": "wilson_majorana",
+  "human_operator": "Li Botao",
+  "system": "ChatGPT, GPT-6 Astra Pro",
+  "parent_pr": 166,
+  "parent_commit": "ba1906d3a787dd9e1a6137e9a1fffe980f33e77b",
+  "parent_tree": "3ce1eb2bf738ab9612c8fa12f886c31bdc1c068b",
+  "start_main": "d7bd2c16ec772371aa3fbef24efab61c61e97b0a",
+  "prepublication_main": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+  "main_refresh": {
+    "changed_paths": [
+      "n1/research/functional_20261126/exact_wilsonian_flow.md"
+    ],
+    "agents_blob": "f3cfa403b37fea17207dea9300386b74529fda82",
+    "coordination_blob": "f301f39b4ac8347dc512c3e01e0a6533e7b80129",
+    "scope": "Independent continuum support route; no B08 criterion or Wilson score change."
+  },
+  "canonical_assessment": {
+    "commit": "b1ad828db63243a62941cc7416fe970710ffc654",
+    "native_original": 25,
+    "native_four_corner": 26,
+    "wilson": 40,
+    "b08": "open",
+    "assessment_path": "n1/milestones/assessment.json",
+    "assessment_blob": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+    "ledger_path": "n1/milestones/ledger.json",
+    "ledger_blob": "e4de9bd123cb27b6aa89fdc5f597a5df0b913d74",
+    "catalog_path": "n1/milestones/catalog.md",
+    "catalog_blob": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886"
+  },
+  "source_registries": {
+    "original_haar": "source_registry.json",
+    "repair": "repair_source_registry.json",
+    "replica": "verify_actual_cluster_cardinality.py:SOURCE_PINS"
+  },
+  "sources": [
+    {
+      "label": "october_patch",
+      "repository": "yang-mills-group/YM",
+      "commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+      "path": "submissions/openai-20261028/submission/YM/RG/Patch.lean",
+      "git_blob": "1ba0ee683120d9355e9501b8139a31e8b8b752b8"
+    },
+    {
+      "label": "october_block",
+      "repository": "yang-mills-group/YM",
+      "commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+      "path": "submissions/openai-20261028/submission/YM/RG/Block.lean",
+      "git_blob": "b5b53828c5fb3fe94e1a69a4b0a24625371290ad"
+    },
+    {
+      "label": "october_group",
+      "repository": "yang-mills-group/YM",
+      "commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+      "path": "submissions/openai-20261028/submission/YM/Gauge/MatrixGroup.lean",
+      "git_blob": "9db6c958d7502f354bb0562cec862ac6b7fd2364"
+    },
+    {
+      "label": "alignment",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb",
+      "path": "n1/research/cliff40_20261126/14/coarse_alignment/coarse_alignment.md",
+      "git_blob": "be9721c5c36e09b591f08b652e76715d6674fee1"
+    },
+    {
+      "label": "canonical_source_compatibility",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "d7bd2c16ec772371aa3fbef24efab61c61e97b0a",
+      "path": "n1/research/stage35_followup_20261124/sources/wilson_source_compatibility.md",
+      "git_blob": "50b42ec89ef245ab6de16727ec9f6831679ddab8"
+    },
+    {
+      "label": "physical_coupled_response",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "9e1e1902bcf11ccf742f343225146f2ba6a837b8",
+      "path": "n1/research/cliff40_20261126/13/coupled_physical_response.md",
+      "git_blob": "4c32c93fbb9aa86f740e7f27ea96af07aa9c3f98"
+    }
+  ],
+  "additional_observed_sources": [
+    {
+      "label": "conditional_W6_reset",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "6cc8edebc458bf817b5332e6231cea9f8f771eb0",
+      "path": "n1/research/october_route_20261125/w6_two_parameter_shooting/README.md",
+      "scope": "Actual interacting hypotheses remain unproved.",
+      "git_blob": "10b4c08494055fb777690534cb217f6c1725a60f"
+    },
+    {
+      "label": "independent_continuum_route",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+      "path": "n1/research/functional_20261126/exact_wilsonian_flow.md",
+      "git_blob": "7d6717ecd10c5b0d5a5226ae618eb8169065711f",
+      "scope": "Generic integration theorem; no automatic transfer to original Wilson physical trajectory."
+    }
+  ]
+}
