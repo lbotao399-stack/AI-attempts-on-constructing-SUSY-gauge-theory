@@ -57,6 +57,10 @@ $$
 $$
 in probability as the torus grows. The second quantity is the least singular value. Separate local witnesses realize the two limits. Both extend to actual Wilson-distributed fine links. With both October kernels and the absolute joint Pfaffian, the same limits hold uniformly in the fixed final gauge field for fixed patches and stiffnesses satisfying the source branch hypotheses. The interacting signed Ward condition at logarithmic running remains open. [Flat fine field](rare_box_review.md) · [Wilson fine fields](wilson_rare_support_review.md) · [Full absolute joint density](joint_pfaffian_boxes.md)
 
+### Exact elimination at fixed gauge fields
+
+Deleting the embedded final centers leaves 80 of every 81 intermediate sites. For every pair of compact gauge fields on the admitted tori, the Hermitian part of the second lift compressed to those sites exceeds $I/4608$ throughout the mass cap. The eliminated inverses are exponentially local and have positive oriented Pfaffian factors. The remaining twelve-component-per-final-site Schur matrix carries the complete joint sign and all possible zeros. [Proof](anchor_complement.md) · [6,561-site integer certificate](certify_anchor_complement.py) · [Independent AI scope review](anchor_complement_review.md)
+
 ### Replay
 
 The local pilots used Python with NumPy 2.2.6 and SciPy 1.16.1. The exact cell certificate uses SymPy 1.14.0. The high-precision null-mode check uses mpmath 1.3.0. Each invocation below writes to a new output path or prints a check result.
