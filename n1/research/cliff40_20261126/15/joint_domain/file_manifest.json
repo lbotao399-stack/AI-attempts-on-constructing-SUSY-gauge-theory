@@ -1,0 +1,126 @@
+{
+  "scope": "Only this new directory; prior joint_defect files are unchanged.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 6161,
+      "sha256": "d93f62b26888272725051361515fc84db34987251e2f0150e10533510cc399a0",
+      "git_blob": "539c3d5d6bdb158978e5ab4822530961f89f8426"
+    },
+    {
+      "path": "canonical_gate_audit.json",
+      "bytes": 31949,
+      "sha256": "1fab0157a3d36312a1439f53026f4813398ae05db61462a8ddfb9220b3c2a9d9",
+      "git_blob": "2b86c2f06d4b119b9d4354402b216034346b7c4f"
+    },
+    {
+      "path": "centered_hessian_certificate.json",
+      "bytes": 2190,
+      "sha256": "2e2786a3a83900fa9e524dd33e9406e14cb6268a6b606c99bcd8de17e73f1ac5",
+      "git_blob": "552243567238cbdf5e8fc04a1b3cf1e62a48c9b9"
+    },
+    {
+      "path": "centered_pfaffian_hessian.md",
+      "bytes": 23916,
+      "sha256": "421956f50020716c8d796e98c7002699229f31bbcff31aa8fa56f0a09c4ad6b0",
+      "git_blob": "242d31936956607fd129ac875e962e6afb24b2cf"
+    },
+    {
+      "path": "complete_mass_recentering.md",
+      "bytes": 16528,
+      "sha256": "2edd2dc9cc175d04d76d7a5963eb8f3570935b39d43730170349aefe034f3f80",
+      "git_blob": "17ac6f29e29976770db3f989dff9f553c019c93e"
+    },
+    {
+      "path": "complete_mass_recentering_certificate.json",
+      "bytes": 3665,
+      "sha256": "c284423a35e0c90145ac5594945f0bd2ddd8265d5de1e8a250d46de920e92cfd",
+      "git_blob": "ccd9488b71cba0251f45e430c8e0ebcd7b724acd"
+    },
+    {
+      "path": "enlarged_free_mass_chart.md",
+      "bytes": 12821,
+      "sha256": "506f46931b963ebf37e4e45aae1b84419d3c8cc35d6ac210019c595531cf6679",
+      "git_blob": "f642dacedb54f5535840065c81de9e64be54f9fc"
+    },
+    {
+      "path": "enlarged_free_mass_chart_certificate.json",
+      "bytes": 3356,
+      "sha256": "4636afe35e03c45f4500bef0ecc53b4020009aa808c14e196df1f44901960e6b",
+      "git_blob": "a874e9b157f10402aab1218b14f3feb46679d906"
+    },
+    {
+      "path": "gate_audit.md",
+      "bytes": 10627,
+      "sha256": "c2b94a5e33560a8deb7fcbaed33a9014a91c0406933e937d1ef9a19d4b4e9388",
+      "git_blob": "5c6b3f924f800916ff0da0cbbccfd08d26ba0ed7"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 12,
+      "sha256": "8c358809309f990b8cbb77987651b61adfe0d55c95ce73a3b7c1212d2bd3ca45",
+      "git_blob": "2bd6c19006d93fccdf0cac56c2f4dd0cf4677e34"
+    },
+    {
+      "path": "reviews/centered_hessian_review.md",
+      "bytes": 7152,
+      "sha256": "1fa0dfc6e28b4a39887bdd6c53a0683e979ee00de368b8ac4247646d848db132",
+      "git_blob": "53f6dd519b020e79ab52c7b88cd3bfd1d7c57833"
+    },
+    {
+      "path": "reviews/free_chart_review.md",
+      "bytes": 6617,
+      "sha256": "305dd6ab54c7c891cadb28bbb3b8f02809051a9cbe09c25d2e059154e214b774",
+      "git_blob": "0968f64df2f068c16d71ce0517f882b4ce92e3ed"
+    },
+    {
+      "path": "reviews/integration_review.md",
+      "bytes": 5810,
+      "sha256": "387c790e18270d1f1235638bc84786d246d7e6d728e9bf7d26a82666088b642a",
+      "git_blob": "3f368359917b5e85bf408a9ded1483c045da6740"
+    },
+    {
+      "path": "reviews/recentering_review.md",
+      "bytes": 7463,
+      "sha256": "23f58841f459b5c24fb9d2024ecf5a0cc5c77519d22eb21278ba5f3d595716fb",
+      "git_blob": "58a59f75015f8764e58b9da3db687849b00a03b0"
+    },
+    {
+      "path": "source_registry.json",
+      "bytes": 6419,
+      "sha256": "d194d52ca177373b929c47caa812896e4e4e724469bebdd0adb86359f8ab1ee5",
+      "git_blob": "eee88e36af89fa7c0da4f3482e6c43957cbc45ce"
+    },
+    {
+      "path": "verification.json",
+      "bytes": 3181,
+      "sha256": "d1eef111645b12b31fac6b27f4210c49a34eb8ba7a67f500db6c1df49b6690bf",
+      "git_blob": "83f0d9f9ca88a7c7eb0dab7addc038fc56c93243"
+    },
+    {
+      "path": "verify_centered_hessian.py",
+      "bytes": 6440,
+      "sha256": "d70db18a3fdf797fd8db86b486426e8ce0c344b7754a781f40b579d6292f50ba",
+      "git_blob": "de49c2bdf268b0e71d08c43bd51bbafa634511de"
+    },
+    {
+      "path": "verify_complete_mass_recentering.py",
+      "bytes": 13135,
+      "sha256": "136ff87a9bd63ce5e33b3da5b4996eb60f7c3573342272519266031ff970d9c4",
+      "git_blob": "c462a6668b77921b580be166b1e261da1c91b457"
+    },
+    {
+      "path": "verify_enlarged_free_mass_chart.py",
+      "bytes": 9831,
+      "sha256": "9c4f80f5c0fb3cd14fd6f5645af49216dd4295d9618dfcdfe7dadd9c495e45aa",
+      "git_blob": "8606dc7dcdec1a4a2d77edde7e1f28c9aecc9a7e"
+    },
+    {
+      "path": "work_packet.md",
+      "bytes": 5908,
+      "sha256": "6e8cb38e43bd4c7048a9481ac5d0bfa34f5ec590f46c8c40b78b19ce5c75111a",
+      "git_blob": "95fff277e10bcdd4671b567f2eef6aa7c876bb1b"
+    }
+  ],
+  "self_excluded": true
+}

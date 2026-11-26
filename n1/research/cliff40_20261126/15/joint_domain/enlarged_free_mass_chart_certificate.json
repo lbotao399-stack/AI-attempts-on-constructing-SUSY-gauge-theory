@@ -1,0 +1,129 @@
+{
+  "arithmetic": "exact integers, rationals and quadratic algebraic numbers",
+  "centered_box_controls": [
+    {
+      "b": 3,
+      "complete_alias_sum": "1",
+      "second_moment": "4/27"
+    },
+    {
+      "b": 5,
+      "complete_alias_sum": "1",
+      "second_moment": "4/25"
+    },
+    {
+      "b": 9,
+      "complete_alias_sum": "1",
+      "second_moment": "40/243"
+    },
+    {
+      "b": 27,
+      "complete_alias_sum": "1",
+      "second_moment": "364/2187"
+    }
+  ],
+  "full_alias_controls": [
+    {
+      "aliases_retained": 81,
+      "b": 3,
+      "covariance_scalar_exact": "1662215811350811082579685144/3939931716116784440580598077",
+      "mass": "-1/64",
+      "spin_color_dimension": 12
+    },
+    {
+      "aliases_retained": 81,
+      "b": 3,
+      "covariance_scalar_exact": "42154141/99929592",
+      "mass": "0",
+      "spin_color_dimension": 12
+    },
+    {
+      "aliases_retained": 81,
+      "b": 3,
+      "covariance_scalar_exact": "2159750033911397806996969208/5120481470505444782551580625",
+      "mass": "1/64",
+      "spin_color_dimension": 12
+    },
+    {
+      "aliases_retained": 81,
+      "b": 3,
+      "covariance_scalar_exact": "56590871570670952785927779483626131350625160563455992/134152827019478321071137988071465925044465582377512425 - 2302358129686098203918137057440251565861629071552*I/44717609006492773690379329357155308348155194125837475",
+      "mass": "I/64",
+      "spin_color_dimension": 12
+    }
+  ],
+  "mass_and_contact_composition": "exact symbolic identities passed",
+  "near_physical_zero_control": {
+    "all_aliases_enumerated": 81,
+    "contact_deletion_detected": true,
+    "full_spinor_matrix_sha256": "0a08fc5a0016a595042d2e11d6c82acbb0e1208371aa5a245969264430ee5cd8",
+    "mass": "-1/128",
+    "nonzero_weights": 3,
+    "t_exact": "1073741825/1073741824"
+  },
+  "rational_margins": {
+    "all_bare_symbol_bound": {
+      "left": "4105/512",
+      "right": "9",
+      "strict": true
+    },
+    "far_complex_neumann": {
+      "left": "12661/227584",
+      "right": "1/2",
+      "strict": true
+    },
+    "far_inverse_bound": {
+      "left": "1/8",
+      "right": "16369/122880",
+      "strict": true
+    },
+    "far_mass_covariance_change": {
+      "left": "64/381",
+      "right": "1/5",
+      "strict": true
+    },
+    "far_mass_neumann_using_pi_upper": {
+      "left": "44/889",
+      "right": "1/16",
+      "strict": true
+    },
+    "near_all_other_weights": {
+      "left": "94/1023",
+      "right": "1/10",
+      "strict": true
+    },
+    "near_centered_weight": {
+      "left": "1050625/12570624",
+      "right": "1/11",
+      "strict": true
+    },
+    "near_full_A": {
+      "left": "396667/390017",
+      "right": "33/32",
+      "strict": true
+    },
+    "near_full_D": {
+      "left": "99/32",
+      "right": "4",
+      "strict": true
+    },
+    "near_full_bracket": {
+      "left": "4633/7040",
+      "right": "2/3",
+      "strict": true
+    },
+    "near_other_alias_neumann": {
+      "left": "1151/195072",
+      "right": "1/3",
+      "strict": true
+    },
+    "original_cap_after_three": {
+      "left": "3/2591",
+      "right": "1/64",
+      "strict": true
+    }
+  },
+  "source_scope": "matrix identities; no physical interacting gauge integral or source norm is certified",
+  "status": "passed",
+  "uniformity": "the finite program does not prove the analytic uniformity theorem"
+}

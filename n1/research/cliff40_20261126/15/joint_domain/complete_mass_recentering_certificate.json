@@ -1,0 +1,111 @@
+{
+  "arithmetic": "exact SymPy rational and algebraic arithmetic; no floating point",
+  "density_and_mass_contacts": {
+    "quadratic_identity": true,
+    "logarithmic_mass_contact": "-fine_quad/2",
+    "mass_derivative_orders_checked": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "missing_scalar_derivative_rejected": true,
+    "missing_fine_compensation_rejected": true
+  },
+  "constants": {
+    "mass_interval": [
+      "-1/108",
+      "1/108"
+    ],
+    "fine_gap": "1/108",
+    "negative_mass_Wilson_remainder": "1/2",
+    "row_price_upper_bound": "653/(216*sqrt(3)) < 7/4",
+    "squared_price_margin": "2243/139968",
+    "complete_fermionic_differential_price": 4,
+    "coarse_mass_endpoints": [
+      "-3/107",
+      "3/109"
+    ],
+    "local_mass_quadratic_price": "72/107"
+  },
+  "full_spin_color_source_fixture": {
+    "scope": "auxiliary exact matrix fixture, not an admitted physical lattice",
+    "full_spin": 4,
+    "full_color": 3,
+    "fine_dimension": 36,
+    "coarse_dimension": 24,
+    "original_source_generators": 36,
+    "retained_plus_source_generators": 60,
+    "complete_quadratic_matrix_entries": 3600,
+    "Q_not_coisometric": true,
+    "I_minus_QdaggerQ_positive_minors": [
+      "3/4",
+      "341/576",
+      "2701/5184"
+    ],
+    "masses": [
+      {
+        "mass": "-1/108",
+        "recentered_site_positive_minors": [
+          "169/3600",
+          "1613809/839808000",
+          "2019690343/28570268160000"
+        ],
+        "one_spin_determinant": "101838725933643337/7156859316647040000",
+        "normalized_full_pfaffian": "one_spin_determinant**6 > 0",
+        "complete_square_identity": true,
+        "fine_non_normal": true,
+        "coarse_non_Hermitian": true,
+        "full_bordered_source_matrix_equal": true,
+        "all_original_source_rows_and_contacts_equal": true
+      },
+      {
+        "mass": "0",
+        "recentered_site_positive_minors": [
+          "97/1800",
+          "548281/209952000",
+          "419524921/3571283520000"
+        ],
+        "one_spin_determinant": "55710531910671961/3578429658323520000",
+        "normalized_full_pfaffian": "one_spin_determinant**6 > 0",
+        "complete_square_identity": true,
+        "fine_non_normal": true,
+        "coarse_non_Hermitian": true,
+        "full_bordered_source_matrix_equal": true,
+        "all_original_source_rows_and_contacts_equal": true
+      },
+      {
+        "mass": "1/108",
+        "recentered_site_positive_minors": [
+          "73/1200",
+          "317521/93312000",
+          "191437759/1058158080000"
+        ],
+        "one_spin_determinant": "40613558683082269/2385619772215680000",
+        "normalized_full_pfaffian": "one_spin_determinant**6 > 0",
+        "complete_square_identity": true,
+        "fine_non_normal": true,
+        "coarse_non_Hermitian": true,
+        "full_bordered_source_matrix_equal": true,
+        "all_original_source_rows_and_contacts_equal": true
+      }
+    ],
+    "omitted_compensation_changes_physical_source_map": true,
+    "unchanged_precision_negative_control_rejected": true
+  },
+  "same_law_and_Q_marks": {
+    "law_change": "identically zero at the same m",
+    "field_independent_body_factor": "(1+m)**(6*V_c)",
+    "all_Q_compensation_derivatives_cancel": true,
+    "full_mixed_Q_derivative_terms": 4,
+    "omitted_crossed_Q_terms_rejected": true,
+    "no_connected_mass_score_discarded": true
+  },
+  "all_checks_passed": true,
+  "excluded_claims": [
+    "No identification of the free reference mass with the physical Ward mass",
+    "No normalized interacting source bound",
+    "No next-scale Dirichlet-form or local activity closure",
+    "No B08 acceptance or score change"
+  ]
+}

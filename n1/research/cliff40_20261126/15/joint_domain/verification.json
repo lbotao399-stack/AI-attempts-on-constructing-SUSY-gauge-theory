@@ -1,0 +1,54 @@
+{
+  "recorded_at": "2026-11-26T11:42:10.006478+08:00",
+  "route": "wilson_majorana",
+  "main_input": "aac65b7e7e20d09d761487254c62fb962c06301c",
+  "publication_parent": "4431ec4aa3720baa5f53a97e5db98acaca3b3c4f",
+  "environment": {
+    "python": "3.12.14",
+    "sympy": "1.14.0"
+  },
+  "integrated_runs": [
+    {
+      "command": "python3 -I -B n1/research/cliff40_20261126/15/joint_domain/verify_enlarged_free_mass_chart.py",
+      "exit_code": 0,
+      "stdout_sha256": "7b50ffc06bf7c171b57f99d1ccd9f6de338f86c88b8413de72a26816317ff9a9",
+      "result": "passed",
+      "certificate_byte_identical_to_reviewed": true
+    },
+    {
+      "command": "python3 -I -B n1/research/cliff40_20261126/15/joint_domain/verify_complete_mass_recentering.py",
+      "exit_code": 0,
+      "stdout_sha256": "cadaf0f9e56280f37169fca2ca13a5ff5f5e84eef039a3f0faf4a19f663df4b4",
+      "result": "passed",
+      "certificate_byte_identical_to_reviewed": true
+    },
+    {
+      "command": "python3 -I -B n1/research/cliff40_20261126/15/joint_domain/verify_centered_hessian.py",
+      "exit_code": 0,
+      "stdout_sha256": "4f9043d668c6b9d9187c5a7d04a79fe84e82dbeab7dd489367179b0bf0aad64c",
+      "result": "passed",
+      "certificate_byte_identical_to_reviewed": true
+    }
+  ],
+  "frozen_hashes": {
+    "enlarged_free_mass_chart.md": "506f46931b963ebf37e4e45aae1b84419d3c8cc35d6ac210019c595531cf6679",
+    "verify_enlarged_free_mass_chart.py": "9c4f80f5c0fb3cd14fd6f5645af49216dd4295d9618dfcdfe7dadd9c495e45aa",
+    "enlarged_free_mass_chart_certificate.json": "4636afe35e03c45f4500bef0ecc53b4020009aa808c14e196df1f44901960e6b",
+    "complete_mass_recentering.md": "2edd2dc9cc175d04d76d7a5963eb8f3570935b39d43730170349aefe034f3f80",
+    "verify_complete_mass_recentering.py": "136ff87a9bd63ce5e33b3da5b4996eb60f7c3573342272519266031ff970d9c4",
+    "complete_mass_recentering_certificate.json": "c284423a35e0c90145ac5594945f0bd2ddd8265d5de1e8a250d46de920e92cfd",
+    "centered_pfaffian_hessian.md": "421956f50020716c8d796e98c7002699229f31bbcff31aa8fa56f0a09c4ad6b0",
+    "verify_centered_hessian.py": "d70db18a3fdf797fd8db86b486426e8ce0c344b7754a781f40b579d6292f50ba",
+    "centered_hessian_certificate.json": "2e2786a3a83900fa9e524dd33e9406e14cb6268a6b606c99bcd8de17e73f1ac5",
+    "README.md": "d93f62b26888272725051361515fc84db34987251e2f0150e10533510cc399a0",
+    "work_packet.md": "6e8cb38e43bd4c7048a9481ac5d0bfa34f5ec590f46c8c40b78b19ce5c75111a",
+    "source_registry.json": "d194d52ca177373b929c47caa812896e4e4e724469bebdd0adb86359f8ab1ee5",
+    "reviews/integration_review.md": "387c790e18270d1f1235638bc84786d246d7e6d728e9bf7d26a82666088b642a"
+  },
+  "review_type": "separately tasked internal AI review, same model family",
+  "uniformity": "The analytic proofs establish their stated uniformities. The executable checks establish only their exact finite statements.",
+  "formal_lean_verification": false,
+  "development_correction": "The initial path-census checker used a wrong expected total. Exact endpoint enumeration gives total length-weighted load648 and maximal load27; the final assertions and certificates use these exact values.",
+  "canonical_score": 40,
+  "score_change": 0
+}

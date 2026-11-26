@@ -1932,3 +1932,63 @@ assessment remains 40.
 
 **Signed:** ChatGPT, GPT-6 Astra Pro, `/root`, for Li Botao, with the
 separately attributed authors and reviewers named above.
+
+## 2026-11-26 (Asia/Shanghai) — Complete mass-domain and centered-block continuation of PR #166
+
+Human operator: Li Botao. Actual AI: ChatGPT, GPT-6 Astra Pro.
+Authors: coordinating `/root` (full repeated free mass chart),
+`/root/joint_ward_flow` (actual complete same-law mass recentering), and
+`/root/susy_cancellation` (centered raw-block Hessian and actual GOOD-law
+application). Separate internal AI review: `/root/scope_audit` (free chart,
+recentering, canonical gate and integration), `/root/joint_ward_flow`
+(Hessian), plus coordinating agent mathematical checks of the Hessian.
+These are same-family internal AI reviews, not external human refereeing
+or Lean formalization.
+
+Issue #149 / `cliff40-15`, Wilson–Majorana, with B08 and C14 interfaces.
+Main input `aac65b7e7e20d09d761487254c62fb962c06301c`; continue existing
+PR #166 from `4431ec4aa3720baa5f53a97e5db98acaca3b3c4f` on
+`work/149-joint-rg-defect-20261126`. New bounded directory:
+[joint_domain](n1/research/cliff40_20261126/15/joint_domain/README.md).
+The earlier `joint_defect/` packet is unchanged.
+
+Three new proved suppliers:
+
+1. The actual complete repeated free Dirac family is jointly holomorphic
+   for `|m|<1/64` in its original momentum tube, with norm below nine
+   and full kernel coefficient bound `9*64^n*exp(-sigma*|r|_1)`.
+   Centering bounds the complete nonzero-alias sum. Every alias, spin,
+   color and contact remains. The original Ward cap satisfies
+   `|3m/(1+m)|<=3/2591<1/64`; the curved lifted/compensation domain
+   and its physical source budget remain distinct requirements.
+2. At every compact gauge field and `|m|<=1/108`, the actual bare
+   physical Schur operator obeys `Re D'(m)>=3m/(1+m)`.
+   Its exact mass-recentered normalized kernel leaves the fine matrix,
+   Pfaffian, original source rows/contacts and normalized gauge law
+   identical. Its complete row price is at most
+   `653/(216*sqrt(3))<7/4`, and a full fermionic differential costs four.
+   All mass and gauge-average Ward contacts are retained.
+3. Every gauge derivative of the centered raw average is included in
+   the all-compact determinant Hessian price `189936` in the declared
+   Pauli link square-sum norm; its actual exponential-chart price is
+   `190800*g^2`. All ordered jets and a two-leg spatial Hessian bound
+   are proved. The existing canonical normalized 81-path gauge kernel,
+   identity coarse background and positive GOOD product-ball cut family
+   admit this determinant with curvature `1/6816` and covariance
+   prefactor `13632`. This specified law is not the distinct October
+   likelihood law at arbitrary coarse fields; its boundary terms remain.
+
+All three exact programs in the packet README passed author and separate
+review replays. The integrated receipt records the actual execution,
+frozen file hashes and finite negative controls. Finite tests do not
+replace the all-field/all-depth analytic arguments.
+
+The score-41 audit checked the unchanged canonical ledger blob
+`e4de9bd123cb27b6aa89fdc5f597a5df0b913d74`. B08 is the earliest
+uncompleted one-point Wilson gate, but still requires the actual
+interacting zero-soft-mass trajectory and its common physical-source
+domain. The next estimate is the complete generated relevant coefficient
+plus its opposite compensation and normalized mass/source response on
+that trajectory, joined with the rough complement and the actual
+changing conditional history. No criterion, ledger, assessment, ownership
+or score is changed; accepted route totals remain **25/26/40**.

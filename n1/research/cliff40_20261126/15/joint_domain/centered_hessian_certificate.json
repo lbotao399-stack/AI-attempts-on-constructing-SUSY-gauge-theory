@@ -1,0 +1,62 @@
+{
+  "arithmetic": "exact rational and Gaussian-integer arithmetic",
+  "path_census": {
+    "endpoints": 81,
+    "shortest_paths": 633,
+    "internal_positive_edges": 216,
+    "maximum_length_weighted_load": "27",
+    "total_length_weighted_load": "648",
+    "root_edges_attain_27": 8,
+    "all_path_weights_rational": true
+  },
+  "spin_color": {
+    "complete_spin": 4,
+    "complete_adjoint_color": 3,
+    "hopping_endpoint_dimension": 24,
+    "Pauli_unit_adjoint_HS_squared": 2,
+    "Wilson_scalar_derivative_HS_squared": 4,
+    "Wilson_Clifford_derivative_HS_squared": 4,
+    "Wilson_total_derivative_HS_squared": 8,
+    "Wilson_single_link_derivative_rank": 8,
+    "spin_scalar_Clifford_inner_product": 0
+  },
+  "matrix_jets": {
+    "Q_first_HS_squared": "8/3",
+    "Q_second_trace_norm": "24",
+    "Q_Gram_second_trace_norm": "160/3",
+    "L_second_trace_norm": "184/3",
+    "L_first_HS_squared_bound": 32,
+    "log_Pfaffian_Hessian": "189936",
+    "single_link_gradient": "1728",
+    "exponential_chart_Hessian": "190800",
+    "ordered_partition_counts_checked_through": 7,
+    "ordered_jet_bounds": {
+      "2": "189936",
+      "3": "653708160",
+      "4": "3389301070848",
+      "5": "23455539245408256",
+      "6": "202992127456141836288",
+      "7": "2108572609436318682316800"
+    }
+  },
+  "spatial_and_GOOD_payment": {
+    "two_set_Hessian_prefactor": "746496",
+    "weighted_block_Hessian_price": "1276372654901597421056897281/11943936",
+    "four_dimensional_geometric_sum": "142822791820801",
+    "pure_gauge_payment_integer": "42212524032000000000",
+    "chart_price_paid_by_pure_gauge_domain": true,
+    "spatial_price_paid_by_pure_gauge_domain": true,
+    "GOOD_curvature": "1/6816",
+    "GOOD_covariance_prefactor": "13632",
+    "GOOD_coarse_cell_exponent": "1/6979584000",
+    "gauge_commutator_exact_budget": "1/27264"
+  },
+  "all_checks_passed": true,
+  "scope": [
+    "All-compact actual centered raw-Q determinant supplier",
+    "Actual canonical81-path-kernel GOOD law at identity coarse background",
+    "No identification with the distinct October likelihood kernel",
+    "No uncontrolled GOOD/full normalization comparison",
+    "No B08 or C15 completion"
+  ]
+}

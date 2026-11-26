@@ -1,0 +1,94 @@
+{
+  "date": "2026-11-26",
+  "timezone": "Asia/Shanghai",
+  "route": "wilson_majorana",
+  "main": "aac65b7e7e20d09d761487254c62fb962c06301c",
+  "publication_parent": "4431ec4aa3720baa5f53a97e5db98acaca3b3c4f",
+  "inputs": [
+    {
+      "path": "n1/research/stage35_20261124/sources/free_blocked_fermion_family.md",
+      "ref": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "git_blob": "9e596906aea8cd1d31d27ef8b5eb45adb2042c75",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aac65b7e7e20d09d761487254c62fb962c06301c/n1/research/stage35_20261124/sources/free_blocked_fermion_family.md"
+    },
+    {
+      "path": "n1/research/stage45_20261124/mass/complete_mass_chart.md",
+      "ref": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "git_blob": "657f3f4e7ece9d08b34e65a90891ef9b35eb1960",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aac65b7e7e20d09d761487254c62fb962c06301c/n1/research/stage45_20261124/mass/complete_mass_chart.md"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/global_stabilized_majorana_reference.md",
+      "ref": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "git_blob": "0e7fc3774222a5a8788a9968fc5ae6239abe91a5",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aac65b7e7e20d09d761487254c62fb962c06301c/n1/research/stage40_connected_20261124/extraction/global_stabilized_majorana_reference.md"
+    },
+    {
+      "path": "n1/research/stage40_20261124/compact/nonlinear_cut_partition.md",
+      "ref": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "git_blob": "6647d4791a78f2fd8932c9a2c41b238492b1f093",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aac65b7e7e20d09d761487254c62fb962c06301c/n1/research/stage40_20261124/compact/nonlinear_cut_partition.md"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/quartic/weighted_good_covariance.md",
+      "ref": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "git_blob": "ce9e73aa15e18d4780490967bf06beb6aca9f64b",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aac65b7e7e20d09d761487254c62fb962c06301c/n1/research/stage40_connected_20261124/quartic/weighted_good_covariance.md"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/compact/all_compact_pfaffian_hessian.md",
+      "ref": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "git_blob": "c529766a770ad8a44bceff70879640b7f66ede86",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aac65b7e7e20d09d761487254c62fb962c06301c/n1/research/stage35_followup_20261124/compact/all_compact_pfaffian_hessian.md"
+    },
+    {
+      "path": "n1/research/october_route_20261125/w2_fermion_block/uniform_block/gap_decay_and_calendar.md",
+      "ref": "2e390def809a24cfd56b12b5516429b48633099e",
+      "git_blob": "63ea5adf6a056187cce8ae06a28c12813acff48f",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2e390def809a24cfd56b12b5516429b48633099e/n1/research/october_route_20261125/w2_fermion_block/uniform_block/gap_decay_and_calendar.md"
+    },
+    {
+      "path": "n1/research/stage30_20261124/wilson/joint_density_norm.md",
+      "ref": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "git_blob": "e76e609360bb4f870dbfb05d60d320cd97fd4436",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aac65b7e7e20d09d761487254c62fb962c06301c/n1/research/stage30_20261124/wilson/joint_density_norm.md"
+    },
+    {
+      "path": "n1/research/stage30_20261124/wilson/exact_blocking.md",
+      "ref": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "git_blob": "e002bf79664cbee709479407f7ae9a9728935fc1",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aac65b7e7e20d09d761487254c62fb962c06301c/n1/research/stage30_20261124/wilson/exact_blocking.md"
+    },
+    {
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "ref": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aac65b7e7e20d09d761487254c62fb962c06301c/n1/research/stage30_20261124/wilson/ward/current_and_ward.md"
+    },
+    {
+      "path": "n1/research/october_recovery_20261125/15_majorana_block.md",
+      "ref": "17afe8b9a789252b287ff4faab11af546ad16052",
+      "git_blob": "e1a695158d0d8dc34b9537e7fa439afc77c68f79",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/17afe8b9a789252b287ff4faab11af546ad16052/n1/research/october_recovery_20261125/15_majorana_block.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/joint_defect/blocked_determinant.md",
+      "ref": "4431ec4aa3720baa5f53a97e5db98acaca3b3c4f",
+      "sha256": "9dc790142c09cf7eec2c85a8cf08dfaacde7e4d4f34865f5c4a5685f23e18beb",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4431ec4aa3720baa5f53a97e5db98acaca3b3c4f/n1/research/cliff40_20261126/15/joint_defect/blocked_determinant.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/14/ward_period/ward_period_conditioning.md",
+      "ref": "9ce8a0d8426c15488b61b60059a7ffa06b4021a0",
+      "git_blob": "66b037def6b842bd9be252cda2fd65161324dc80",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9ce8a0d8426c15488b61b60059a7ffa06b4021a0/n1/research/cliff40_20261126/14/ward_period/ward_period_conditioning.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/14/ward_period/ward_period_certificate.json",
+      "ref": "9ce8a0d8426c15488b61b60059a7ffa06b4021a0",
+      "git_blob": "86b51e7b19ea1a1ac9379d1e40c07e7c30b677c6",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9ce8a0d8426c15488b61b60059a7ffa06b4021a0/n1/research/cliff40_20261126/14/ward_period/ward_period_certificate.json"
+    }
+  ],
+  "rule": "Imported claims retain their original regulator, source, normalization, domain and review scope. An open PR is not a canonical gate acceptance."
+}
