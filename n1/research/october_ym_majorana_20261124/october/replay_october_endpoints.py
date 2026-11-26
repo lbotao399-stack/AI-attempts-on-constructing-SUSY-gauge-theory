@@ -269,7 +269,17 @@ JOINT36_DECLARATIONS = JOINT35_DECLARATIONS | {
     "OctoberCompactOffering": COMPACT_RESET_DECLARATIONS["OctoberCompactOffering"],
     "OctoberJoint36Replay": (),
 }
-FINITE_REPLAYS = {"OctoberHaarReplay", "OctoberChronologicalReplay", "OctoberJoint32Replay", "OctoberJoint35Replay", "OctoberJoint36Replay"}
+JOINT37_DECLARATIONS = JOINT36_DECLARATIONS | {
+    "OctoberMeadowCashier": ("OctoberRecovery.uniform_weighted_tail", "OctoberRecovery.cashier", "cashier"),
+    "OctoberJoint37Replay": (),
+}
+JOINT_RECEIPTS = {
+    "OctoberJoint32Replay": "october_joint32_replay.json",
+    "OctoberJoint35Replay": "october_joint35_replay.json",
+    "OctoberJoint36Replay": "october_joint36_replay.json",
+    "OctoberJoint37Replay": "october_joint37_replay.json",
+}
+FINITE_REPLAYS = {"OctoberHaarReplay", "OctoberChronologicalReplay"} | JOINT_RECEIPTS.keys()
 JOINT_STATIONARY_DECLARATIONS.update(MEASUREMENT_DECLARATIONS)
 READING_DECLARATIONS = {
     "FundedMargins": FULL_DECLARATIONS["FundedMargins"],
@@ -307,17 +317,14 @@ def sha256(path):
 
 
 def check_finite_replay(name, content):
-    receipt = {
-        "OctoberJoint36Replay": "october_joint36_replay.json",
-        "OctoberJoint35Replay": "october_joint35_replay.json",
-    }.get(name, "october_joint32_replay.json")
+    receipt = JOINT_RECEIPTS.get(name, "october_joint32_replay.json")
     reference = json.loads((HERE / receipt).read_text())["modules"][name]
     kernel = reference["kernel"]
     verdict = "KERNEL_REPLACEMENTS_PASS " + " ".join(
         f"{k}={kernel[k]}" for k in ("declarations", "external", "replaced", "aliases"))
     if [line for line in content.splitlines() if line.startswith("KERNEL_REPLACEMENTS_PASS")] != [verdict]:
         raise ValueError(f"Unexpected fresh-kernel verdict for {name}")
-    if name in {"OctoberJoint32Replay", "OctoberJoint35Replay", "OctoberJoint36Replay"}:
+    if name in JOINT_RECEIPTS:
         names = [line.split()[1:] for line in content.splitlines() if line.startswith("KERNEL_REPLACED ")]
         if names != [[o, "BY", a] for o, a in reference["matched_originals"]]:
             raise ValueError(f"The original names or replacement proofs differ in {name}")
@@ -408,11 +415,13 @@ def main():
                        help="Replay the three inverse shooting inputs together with the previous thirty-two proofs")
     suite.add_argument("--joint-36", action="store_true",
                        help="Check the original October supplier together with the other thirty-five proof replacements")
+    suite.add_argument("--joint-37", action="store_true",
+                       help="Include the weighted tail estimate used in the original October compact gauge step")
     suite.add_argument("--activity-readings", action="store_true",
                        help="Check the normalized regular and forced activity readings")
     suite.add_argument("--replacement-controls", action="store_true",
                        help="Run the replacement replay on a two-root example and two negative controls")
-    parser.add_argument("--through", choices=tuple(DECLARATIONS | PUBLIC_WILSON_DECLARATIONS | FULL_DECLARATIONS | TRANSPORT_DECLARATIONS | JOINT_STATIONARY_DECLARATIONS | JOINT36_DECLARATIONS | INVERSE_SHOOTING_DECLARATIONS | COMPACT_RESET_DECLARATIONS | FINITE_HAAR_DECLARATIONS | STATIONARY_DECLARATIONS | READING_DECLARATIONS | CONTROL_DECLARATIONS),
+    parser.add_argument("--through", choices=tuple(DECLARATIONS | PUBLIC_WILSON_DECLARATIONS | FULL_DECLARATIONS | TRANSPORT_DECLARATIONS | JOINT_STATIONARY_DECLARATIONS | JOINT37_DECLARATIONS | INVERSE_SHOOTING_DECLARATIONS | COMPACT_RESET_DECLARATIONS | FINITE_HAAR_DECLARATIONS | STATIONARY_DECLARATIONS | READING_DECLARATIONS | CONTROL_DECLARATIONS),
                         help="Save a verified prefix through this module for a later --resume")
     parser.add_argument("--resume", action="store_true",
                         help="Continue an interrupted replay after verifying its completed prefix")
@@ -471,6 +480,8 @@ def replay(args, source, review, out):
         record["suite"] = "joint-35"
     if args.joint_36:
         record["suite"] = "joint-36"
+    if args.joint_37:
+        record["suite"] = "joint-37"
     if args.activity_readings:
         record["suite"] = "activity-readings"
     if args.replacement_controls:
@@ -516,6 +527,8 @@ def replay(args, source, review, out):
         modules = JOINT35_DECLARATIONS
     if args.joint_36:
         modules = JOINT36_DECLARATIONS
+    if args.joint_37:
+        modules = JOINT37_DECLARATIONS
     if args.activity_readings:
         modules = READING_DECLARATIONS
     if args.replacement_controls:
@@ -575,6 +588,7 @@ def replay(args, source, review, out):
             namespace = {"TwoClusterOPE": "YM.OctoberReview", "OctoberTraceWordGram": "YM.OctoberReview",
                          "ScalarOPEWithSpectators": "YM.OctoberReview", "SU2Dimension": "YM.OctoberReview",
                          "FundedTrueSteps": "YM.PhysicalNext.Repeat",
+                         "OctoberMeadowCashier": "YM.PhysicalNext.Repeat.Meadow",
                          "OctoberRallyPicard": "YM.FullVolume.Amp.Rally.OctoberInverse",
                          "OctoberInverseTrialDistance": "YM.PhysicalNext.Repeat.Muse.Contest.OctoberInverse",
                          "OctoberInverseTrialUniqueness": "YM.PhysicalNext.Repeat.Muse.Contest.OctoberInverse"
