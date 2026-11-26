@@ -1,5 +1,7 @@
 # Two original projections determine a one-bond coarse noise multiplier
 
+**Source update:** the historical predictor implementation was subsequently authenticated; see [the endpoint-patch-window readback](hit_prediction_historical_readback.md). The projection algebra below is unchanged. The actual minimal source-specific reads and original W5 prices remain open.
+
 This is an exact reduction of the original score formula, not a newly constructed W5 chart. Cloud-local source inventory found pinned analytical readbacks but no program implementation for the tagged \(S.\mathrm{prediction}(U,t)_b\) read set (nor a generated dependency manifest). The pin references `YM/RG/Patch.lean` for the kernel penalty hypothesis, but that file and transitive tag/prediction modules are not present in the available bundles. Read-only public fetch of the pinned pages did not supply them. As a result no individual fine-link footprint or original activity price is computed here.
 
 ## Exact incidence and two real projections
