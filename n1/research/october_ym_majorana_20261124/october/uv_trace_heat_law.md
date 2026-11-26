@@ -73,3 +73,5 @@ $$
 Every nonzero polynomial has positive squared integral. Hence every fixed such matrix has full rank for all sufficiently small $s$, and sufficiently accurate finite Wilson Gram entries preserve this rank. For $t>s>0$ the normalized spectral measures of the **unscaled** energy $h$ in $v_t$ and $v_s$ have Radon–Nikodym derivative $C(s)e^{-(t-s)h}/C(t)$. They have the same support. A finite upper bound $M$ on it would put $Y\le sM$, contradicting the limiting positive mass above one. Thus this single-trace energy support is unbounded at every positive separation. The interacting light-gluino theory requires its own renormalized trace and uniform estimates.
 
 [Independent AI scope review](uv_trace_heat_review.md) · [Lean replay of the translated words and trace ratio](heat_word_replay.json)
+
+Spatial translates of the same word recover the joint momentum density and the October coefficient on the entire forward cone, including for the unselected table. [Four-momentum calculation and positive finite measurements](trace_cone_from_wilson_grams.md)

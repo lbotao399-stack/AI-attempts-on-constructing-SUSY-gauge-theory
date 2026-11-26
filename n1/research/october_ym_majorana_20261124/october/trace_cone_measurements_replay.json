@@ -1,0 +1,27 @@
+{
+  "submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "lean": "4.32.0",
+  "modules": {
+    "OctoberTraceConeMeasurements": {
+      "source_sha256": "ff47bd63cb1854ce6a8aec8fa8883130d9f74b83bbe5c8376f473731e98cd884",
+      "object_sha256": "6bc946d314f52e71a2e8e5cc61a1c8d64d118a705fc2161710043050f14ef6e4",
+      "log_sha256": "ddf59d84110e73e45467155fa5cd71ee7f11cafe6f17461dc579962ef63a8a80",
+      "axiom_reports": [
+        "'YM.OctoberReview.space_heat_gram' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'YM.OctoberReview.support_of_bounded_exponential' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "source_build": {
+        "exit": 0,
+        "elapsed_seconds": 19.4,
+        "peak_rss_kib": 2557040
+      },
+      "release_objects": {
+        "exit": 0,
+        "elapsed_seconds": 2.1,
+        "peak_rss_kib": 320
+      }
+    }
+  },
+  "status": "passed",
+  "scope": "Only upstream imports. Source-build and release-object runs matched byte for byte."
+}
