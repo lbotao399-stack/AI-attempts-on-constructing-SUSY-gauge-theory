@@ -104,3 +104,14 @@ At 22:50 UTC on November 26, six distinct internal research turns were observed 
 No B08, C14, or C15 promotion; no official or exploration score changed in this audit.
 
 UTC intervals, November 26: chart 22:50:15–22:51:26; initialization 22:50:20–22:51:48; Schur 22:50:27–22:51:07; zeros 22:50:29–22:51:23; loops 22:50:33–22:51:25; thermal 22:50:41–22:51:35. Source-only readbacks use GitHub Contents at the recorded commits. The initialization replay independently checked the decompressed SHA and raw record CRCs before extracting exact decimal sums. Exact controls are distinct from any physical certificate.
+
+
+### 07:10 UTC+08 follow-up: three independent checks (2026-11-27)
+
+All three checks use #53 `9862aa2a5fe6493ebf35960501100dab6570dc5f`.
+
+- **Ward raw replay** (23:10:31–23:11:44 UTC): read the Git blob `e679bf80caf690d87c4d2702c7757551c039c9cc` and validated the decompressed SHA-256 `1a206b7050da79d3410791aa82dc4e93304eead3d65b5663985f7a03c8303ff6`. Exact decimal/Fraction replay with CRC checks, retained rejections and all 16 determinant corners produced 1,180 records (four chains including initial fields), exit 0. At minimal common hot/cold coordinate error, 63/72 determinant boxes strictly allow both signs; late full numerator/denominator remain unresolved at both centers. The early full denominator at −3/4 admits zero at a radius in [0.006770542608948318, 0.006770542608955399]. This common-error box is not a confidence interval.
+- **Cube Ward comparison** (23:10:33–23:11:01 UTC): `funded_ward_cube_rate.md` L3–12,24–31,39–43 gives an exponentially small relative error for nonzero signs at almost every fixed mass offset and preselected interior times. For L=floor(N beta^(-1/8)), the cost/decay ratio is O(beta^(-1/6) (1+log beta)^6). The relative estimate cannot be inverted at a root and adds no denominator margin or independent matching of roots.
+- **Source curvature** (23:10:36–23:11:04 UTC): `funded_source_curvature_rate.md` L3–50 broadens the positive comass estimate to all fine orders and real mass sequences tending to zero. The two-sided rate concerns the fine plaquette observables, not fixed terminal conditioning. The signed-to-absolute vacuum comparison still permits exp[O(V/beta)] loss in the critical window, so it does not meet C14.
+
+No new chains were launched, and these checks do not change B08/C14/C15 or the score.
