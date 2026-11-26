@@ -1,0 +1,61 @@
+{
+  "status": "passed",
+  "lean": "4.32.0",
+  "submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "modules": {
+    "OctoberContinuousBlochGrid": {
+      "source_sha256": "dbe0b9b6b0682c8ca948d86fd9d74c423b3282a0ee90f1ad11f0bd3f0beca836",
+      "object_sha256": "22a736b76b31fd6bbc0599e9bba2180c2414acdeb1788edf75c33aa8b21d84d6",
+      "log_sha256": "16129b78f340c097ea10a747b2f41c2b3eb473dd3a37160ecf4129c0e3aad612",
+      "local_import_objects_sha256": {},
+      "axioms": {
+        "OctoberRecovery.Stationary.continuous_bloch_grid": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "OctoberBareJetGrid": {
+      "source_sha256": "051c47cb695f88db3707f02335a10b56131528dfb6c59e05cf48b91bc1c9a6cd",
+      "object_sha256": "22320dc0e51a51452667948f119c9058e5defb9d91b214c55a70148e69197f59",
+      "log_sha256": "556429ab0b73dba1dc3af11a6fb892411b6c81def0112c4c893fa016b4fb9d19",
+      "local_import_objects_sha256": {
+        "OctoberContinuousBlochGrid": "22a736b76b31fd6bbc0599e9bba2180c2414acdeb1788edf75c33aa8b21d84d6",
+        "OctoberBareBlochCube": "f8b1930a6a4e020e9a39de65ea004a39376b99e4d075b8a78a8548d68507eeba"
+      },
+      "axioms": {
+        "OctoberRecovery.Stationary.bare_fixed_mass_grid": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.bare_ordered_grid_logarithms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "OctoberFixedGridGhost": {
+      "source_sha256": "26e744e451db05960d80133a457e8f68fdc2decc15aacdce86612bec1858f4e8",
+      "object_sha256": "7e09a3f7e837004b54c73474ca57c5ed28e36df4647a9703aeffb0bbc70e4516",
+      "log_sha256": "4d5ea1b54c7e2c0b676f7d9832e90349358d62a4d36216c0353f302923a7cb45",
+      "local_import_objects_sha256": {
+        "OctoberBareBlochCube": "f8b1930a6a4e020e9a39de65ea004a39376b99e4d075b8a78a8548d68507eeba"
+      },
+      "axioms": {
+        "OctoberRecovery.Stationary.fixed_grid_ghost_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Stationary.fixed_grid_ghost_log_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    }
+  }
+}

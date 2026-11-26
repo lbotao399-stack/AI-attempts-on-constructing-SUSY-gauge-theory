@@ -215,6 +215,11 @@ MEASUREMENT_DECLARATIONS = {
     "OctoberBareVectorTadpole": ("Stationary.bare_vector_direct_annulus", "Stationary.bare_vector_tadpole_annulus"),
     "OctoberBareTadpoleShell": ("Stationary.tadpole_shell_price", "Stationary.bare_tadpole_shell_zero"),
     "OctoberBareVectorLogarithm": ("Stationary.bare_vector_bubble_log",),
+    "OctoberBareBlochCube": ("Stationary.bare_bloch_cube", "Stationary.bare_all_cell_jet_bounds",
+                             "Stationary.bare_jet_continuity"),
+    "OctoberContinuousBlochGrid": ("Stationary.continuous_bloch_grid",),
+    "OctoberBareJetGrid": ("Stationary.bare_fixed_mass_grid", "Stationary.bare_ordered_grid_logarithms"),
+    "OctoberFixedGridGhost": ("Stationary.fixed_grid_ghost_bound", "Stationary.fixed_grid_ghost_log_zero"),
 }
 STATIONARY_DECLARATIONS.update(MEASUREMENT_DECLARATIONS)
 JOINT25_DECLARATIONS = JOINT_STATIONARY_DECLARATIONS | {
