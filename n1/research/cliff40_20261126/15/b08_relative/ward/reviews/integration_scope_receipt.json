@@ -1,0 +1,65 @@
+{
+  "accepted_wilson_score": 40,
+  "b08_status": "open",
+  "criterion_sources": [
+    {
+      "commit": "96ed5dd0ef900f1f511f68ef41460427bc97c39f",
+      "git_blob": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "path": "n1/milestones/catalog.md"
+    },
+    {
+      "commit": "96ed5dd0ef900f1f511f68ef41460427bc97c39f",
+      "git_blob": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+      "path": "n1/milestones/assessment.json"
+    },
+    {
+      "commit": "f88b6b493c9b0122facf9e8e0f131d9263e2319d",
+      "git_blob": "d816ea77ee0583dfcd8c400ff978b31adf7b27d1",
+      "path": "n1/research/team_20261124/b08/README.md"
+    },
+    {
+      "commit": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "git_blob": "4f43d20d6cd9db127f2ba5cfa0c671c7eb46a02c",
+      "path": "n1/research/cliff40_20261126/16/mass_response/joint_mass_coarse_domain.md"
+    }
+  ],
+  "date_utc": "2026-11-26",
+  "formal_assistant_declarations": 0,
+  "live_issues": [
+    {
+      "number": 104,
+      "state": "open",
+      "updated_at": "2026-11-25T10:21:50Z"
+    },
+    {
+      "number": 149,
+      "state": "open",
+      "updated_at": "2026-11-26T08:44:23Z"
+    }
+  ],
+  "main": "96ed5dd0ef900f1f511f68ef41460427bc97c39f",
+  "previous_packet": "0b83f55fcd615546352215349b2bf361a5dc6a58",
+  "proofs": [
+    {
+      "file": "../../free_gram/thermal_gram_bounds.md",
+      "sha256": "3f05c0374ab8a8b46cedecb363a84ca8b610840f4da47133adc5e0515b43b6f8"
+    },
+    {
+      "file": "../../relative/relative_gaussian_ward_response.md",
+      "sha256": "e5e61b677f626bfea75e84738d240e0a7359c1e6292e2e1d3cf031d43650e919"
+    },
+    {
+      "file": "../../determinant/thermal_alignment_obstruction.md",
+      "sha256": "e645174438445758d2ba3c6bfdede16f7f8fc54382b8a6d836a6d24f12987c17"
+    },
+    {
+      "file": "../../ward/complete_ward_remainder.md",
+      "sha256": "b6dd0e3d70843b3cb157ee5e05c9ba950f3a9010b6b3e132318f00e5829220a9"
+    }
+  ],
+  "review_sha256": "ea2cb1014d208a476b64fb3826279db250688e90ba3e8c89df1f565d3952ac7c",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, b08_new_scope",
+  "scope": "Bounded criterion, source-family, normalization and domain audit; not a mathematical self-review of the authored Ward component.",
+  "score_change": 0,
+  "status": "accepted_at_declared_scopes"
+}

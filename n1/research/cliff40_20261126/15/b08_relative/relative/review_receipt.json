@@ -1,0 +1,31 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/b08_direct_ward; Gram input and replica observation separately attributed to /root",
+  "date": "26 November 2026 UTC",
+  "decision": "Accepted for complete identity-reference response and the finite-volume conditional canonical-source specialization; no B08 closure.",
+  "evidence_limit": "Exact finite algebra is checked as stated. Uniform response relies on the written Gram/affine-marker proof; the actual conditional theorem requires the already admitted PR173 canonical source map and b V_c/2<log2. No interacting Ward-source admission or determinant margin is inferred.",
+  "independently_executed_command": {
+    "command": "python3 -I -B verify_relative_gaussian_response.py --check",
+    "directory": "relative",
+    "exit_code": 0,
+    "output": "PASS: 28892 exact checks; 9 immutable or same-packet source identities."
+  },
+  "number_of_exact_checks": 28892,
+  "review_scope": [
+    "affine markers 9/8 and 201/32",
+    "all independent complete replicas",
+    "exact scalar/reference factor and mass contact",
+    "raw original determinant readout and marked error transfer",
+    "fixed-bare and fixed-output prescriptions distinguished",
+    "finite-volume PR173 source normalization with the shared coefficient budget",
+    "source-map admission, coarse complement, volume/coupling and complex-mass restrictions"
+  ],
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/b08_fixed_rate",
+  "sha256": {
+    "determinant/relative_gaussian_independent_review.md": "50eba0e7e7719efd062044eae602af753b66e63c5dd14cb27898701ac241172b",
+    "relative/relative_gaussian_response_certificate.json": "93a01eb21a1a82c7989f18ea2501940183861704cdba7752a3535df6aa71f6d5",
+    "relative/relative_gaussian_ward_response.md": "e5e61b677f626bfea75e84738d240e0a7359c1e6292e2e1d3cf031d43650e919",
+    "relative/source_registry.json": "477259911964974b6e49e8194b81bcfc4e93ce84ccae9bbcf5a2e5350bf8c967",
+    "relative/verify_relative_gaussian_response.py": "2d4b74ff63e0145db9e042a598415358a766c215d379610cda879ac7d235a7b8"
+  },
+  "source_identities": 9
+}

@@ -1,0 +1,145 @@
+{
+  "schema": 1,
+  "scope": "Exact finite algebra checks. The written proof and thermal Gram input supply all-period bounds. No interacting determinant margin, Ward-tag connected admission or B08 completion is certified.",
+  "number_of_exact_checks": 28892,
+  "sympy_version": "1.14.0",
+  "proof_sha256": "e5e61b677f626bfea75e84738d240e0a7359c1e6292e2e1d3cf031d43650e919",
+  "verifier_sha256": "2d4b74ff63e0145db9e042a598415358a766c215d379610cda879ac7d235a7b8",
+  "registry_sha256": "477259911964974b6e49e8194b81bcfc4e93ce84ccae9bbcf5a2e5350bf8c967",
+  "sources": [
+    {
+      "label": "published_saturation",
+      "ref": "0b83f55fcd615546352215349b2bf361a5dc6a58",
+      "path": "n1/research/cliff40_20261126/15/b08_physical/saturation/complete_physical_saturation.md",
+      "git_blob": "26779c0d8b84adc4b8f4812c65e94453a588825e",
+      "local": "sources/published_saturation.md",
+      "sha256": "c55c237992c93abf40dc8e98b99c9daea2108d4a6d7f0ee64060f6d6e06f6327"
+    },
+    {
+      "label": "published_strict",
+      "ref": "0b83f55fcd615546352215349b2bf361a5dc6a58",
+      "path": "n1/research/cliff40_20261126/15/b08_physical/saturation/strict_terminal_corollary.md",
+      "git_blob": "61d2fa30ab08c2926c5c94753068ac8fc8c4de44",
+      "local": "sources/published_strict.md",
+      "sha256": "f286789af307b17f49200fb672a8c0914f2912ea3fe709dbb77b0507f143421f"
+    },
+    {
+      "label": "joint",
+      "ref": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "path": "n1/research/cliff40_20261126/16/mass_response/joint_mass_coarse_domain.md",
+      "git_blob": "4f43d20d6cd9db127f2ba5cfa0c671c7eb46a02c",
+      "local": "sources/joint.md",
+      "sha256": "61d0a24786da387642fb661a42cdf62ecb5a991eb44c5be9b5ba75f056da9359"
+    },
+    {
+      "label": "original_b08",
+      "ref": "f88b6b493c9b0122facf9e8e0f131d9263e2319d",
+      "path": "n1/research/team_20261124/b08/README.md",
+      "git_blob": "d816ea77ee0583dfcd8c400ff978b31adf7b27d1",
+      "local": "sources/original_b08.md",
+      "sha256": "4a4ef4451d67302acd0459a3a5a7083e6d8e35c72a7d69c22b1edf696b361f38"
+    },
+    {
+      "label": "fine_gap",
+      "ref": "96ed5dd0ef900f1f511f68ef41460427bc97c39f",
+      "path": "n1/research/stage30_20261124/wilson/fine/gap_and_locality.md",
+      "git_blob": "7c673e29fe984e0714495bbea9691dc089ea9be0",
+      "local": "sources/fine_gap.md",
+      "sha256": "0d0dbab28640198e25a0c88f170f1231afd731d625da465b04310dae36ee9756"
+    },
+    {
+      "label": "source_module",
+      "ref": "96ed5dd0ef900f1f511f68ef41460427bc97c39f",
+      "path": "n1/research/stage30_20261124/wilson/fine/source_module.md",
+      "git_blob": "03ee916de014086ce360bfb059052bba4f720940",
+      "local": "sources/source_module.md",
+      "sha256": "be954dd639594af07aea6d0b12496a3db6b50dec33ae205e38c447feb66b2338"
+    },
+    {
+      "label": "canonical_current",
+      "ref": "96ed5dd0ef900f1f511f68ef41460427bc97c39f",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "local": "sources/canonical_current.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "label": "coupled_physical",
+      "ref": "9e1e1902bcf11ccf742f343225146f2ba6a837b8",
+      "path": "n1/research/cliff40_20261126/13/coupled_physical_response.md",
+      "git_blob": "4c32c93fbb9aa86f740e7f27ea96af07aa9c3f98",
+      "local": "sources/coupled_physical.md",
+      "sha256": "2ac570f51d3c40dd34c72081d8c91b630321a509493e376757d68add900ef4ac"
+    },
+    {
+      "label": "same_packet_thermal_gram",
+      "same_packet_path": "../free_gram/thermal_gram_bounds.md",
+      "sha256": "3f05c0374ab8a8b46cedecb363a84ca8b610840f4da47133adc5e0515b43b6f8",
+      "local": "sources/thermal_gram_bounds.md"
+    }
+  ],
+  "constants": {
+    "first_marker_radius": "8/9",
+    "second_covariance_marker_radius": "4/15",
+    "first_jet": "9/8",
+    "second_jet": "201/32",
+    "direct_minor_first_jet": "3/2"
+  },
+  "complete_alias_fixture": {
+    "fine_period": 3,
+    "retained_period": 1,
+    "all_aliases_traversed": 81,
+    "exact_zero_filter_weights": 78,
+    "full_retained_spin_color_coordinates": 12,
+    "scalar_covariance": "(3*m**3 + 12*m**2 + 16*m + 9)/(9*m**3 + 27*m**2 + 27*m + 18)",
+    "value_first_second_at_zero": [
+      "1/2",
+      "5/36",
+      "-7/12"
+    ],
+    "scope": "Full reference algebra fixture; original B08 requires fine N>=6."
+  },
+  "complete_source_replicas": [
+    {
+      "copies": 1,
+      "retained_generators": 12,
+      "source_generators": 12,
+      "all_nonzero_charge_pair_terms": 64
+    },
+    {
+      "copies": 2,
+      "retained_generators": 24,
+      "source_generators": 24,
+      "all_nonzero_charge_pair_terms": 4096
+    }
+  ],
+  "generic_even_minor_chain_identities": 32,
+  "full_spinor_determinant": {
+    "full_retained_coordinates": 12,
+    "full_output_spinors": 4,
+    "color_weights": [
+      1,
+      2,
+      3
+    ],
+    "source_tags": 16,
+    "six_readouts": [
+      "(168*m**3 + 672*m**2 + 896*m + 504)/(9*m**3 + 27*m**2 + 27*m + 18)",
+      "0",
+      "0",
+      "(168*m**3 + 672*m**2 + 896*m + 504)/(9*m**3 + 27*m**2 + 27*m + 18)",
+      "(-168*beta*m**4 - 672*beta*m**3 - 896*beta*m**2 - 504*beta*m - 168*m**3 - 672*m**2 - 896*m - 504)/(9*beta*m**3 + 27*beta*m**2 + 27*beta*m + 18*beta)",
+      "(168*beta*m**4 + 672*beta*m**3 + 896*beta*m**2 + 504*beta*m)/(9*m**3 + 27*m**2 + 27*m + 18)"
+    ],
+    "determinant": "(28224*m**6 + 225792*m**5 + 752640*m**4 + 1373568*m**3 + 1480192*m**2 + 903168*m + 254016)/(81*m**6 + 486*m**5 + 1215*m**4 + 1782*m**3 + 1701*m**2 + 972*m + 324)",
+    "quotient": "m + 1/beta",
+    "scope": "Synthetic complete source-factor derivative fixture; not the interacting Ward currents."
+  },
+  "joint_normalization": {
+    "example_joint_empty_error": "1/2",
+    "example_nonempty_source_budget": "1/4",
+    "example_normalized_complete_source_norm": "1/2",
+    "actual_law_volume_condition": "b V_c/2 < log(2)",
+    "source_scope": "Exactly the already admitted PR173 source map and radii."
+  }
+}

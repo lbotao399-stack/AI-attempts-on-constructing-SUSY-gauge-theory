@@ -1,0 +1,16 @@
+{
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/b08_fixed_rate",
+  "authors": [
+    "ChatGPT GPT-6 Astra Pro /root",
+    "ChatGPT GPT-6 Astra Pro /root/b08_direct_ward (alias argument)"
+  ],
+  "review_type": "distinct internal AI mathematical review and exact replay",
+  "decision": "accepted at identity-link reference scope; no interacting B08 certificate",
+  "sha256": {
+    "thermal_gram_bounds.md": "3f05c0374ab8a8b46cedecb363a84ca8b610840f4da47133adc5e0515b43b6f8",
+    "verify_thermal_gram_bounds.py": "793df7c8b01bd9cb0a8756e2c495927a435ea3b84c1f04cc45b3a2c9bfab65f1",
+    "thermal_gram_bounds_certificate.json": "42957a8dad8dd0838236424065143203378dfc42e0472d7b27091fd7aff28e73",
+    "source_registry.json": "ca26a6f64e430d46aaeea87098e350113e3260be28338257ff24de58327373fb",
+    "INDEPENDENT_REVIEW.md": "374fca835b8bc491997eb81dc7625d83a5e43e593d308ed206ff38fa78717929"
+  }
+}

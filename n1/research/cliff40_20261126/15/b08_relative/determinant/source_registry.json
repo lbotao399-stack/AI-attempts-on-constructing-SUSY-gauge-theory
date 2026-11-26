@@ -1,0 +1,56 @@
+[
+  {
+    "label": "physical_reflection",
+    "path": "n1/research/stage41_physical_20261125/mass/physical_ward_reflection_and_spectrum.md",
+    "ref": "96ed5dd0ef900f1f511f68ef41460427bc97c39f",
+    "file": "sources/physical_reflection.md",
+    "git_blob": "559730c22753e2559903b381b06d4f3cdb5af2f7",
+    "bytes": 16773,
+    "sha256": "aa2a8bceea2a7e4cd742820abcd86bb15d84f74126b8be89b7c3e31b9524c53a"
+  },
+  {
+    "label": "thermal_response",
+    "path": "n1/research/stage41_physical_20261125/mass/thermal_state_mass_response.md",
+    "ref": "96ed5dd0ef900f1f511f68ef41460427bc97c39f",
+    "file": "sources/thermal_response.md",
+    "git_blob": "23fdfe029212e1ea07a638a82aeb67a2a63dc7e4",
+    "bytes": 8683,
+    "sha256": "698530ada155de378f8d253223a01626a196038f6cdda30c37fde86f7c2e4e31"
+  },
+  {
+    "label": "current_and_ward",
+    "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+    "ref": "96ed5dd0ef900f1f511f68ef41460427bc97c39f",
+    "file": "sources/current_and_ward.md",
+    "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+    "bytes": 17273,
+    "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+  },
+  {
+    "label": "original_b08_current",
+    "path": "n1/research/team_20261124/b08/README.md",
+    "ref": "f88b6b493c9b0122facf9e8e0f131d9263e2319d",
+    "file": "sources/original_b08_current.md",
+    "git_blob": "d816ea77ee0583dfcd8c400ff978b31adf7b27d1",
+    "bytes": 15791,
+    "sha256": "4a4ef4451d67302acd0459a3a5a7083e6d8e35c72a7d69c22b1edf696b361f38"
+  },
+  {
+    "label": "physical_flux_current",
+    "path": "n1/research/wilson_physical_flux_current/README.md",
+    "ref": "f9f766ed7f5649b8df767512e0050915d6aaf50a",
+    "file": "sources/physical_flux_current.md",
+    "git_blob": "c2a84bc917f15cd111be9e6de3195f445fdcfe12",
+    "bytes": 44905,
+    "sha256": "c487ec638d2bc6473ea87fdb9e15e2dc883326c40e09b5a99c4b91c2003a0c60"
+  },
+  {
+    "label": "physical_current_review",
+    "path": "n1/research/wilson_physical_flux_current/current_review.md",
+    "ref": "f9f766ed7f5649b8df767512e0050915d6aaf50a",
+    "file": "sources/physical_current_review.md",
+    "git_blob": "a9f846c6c9024805c4ebe89c2d0fe30ca42f233d",
+    "bytes": 20969,
+    "sha256": "4b5a941cc7548e8b244b2679e7d980d17f0ef4074dd65ede4ad51128a52b771e"
+  }
+]

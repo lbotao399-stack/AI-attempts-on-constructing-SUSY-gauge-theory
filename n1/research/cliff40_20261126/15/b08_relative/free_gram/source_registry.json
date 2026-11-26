@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "human_operator": "Li Botao (lbotao399-stack)",
+  "authors": [
+    "ChatGPT GPT-6 Astra Pro /root",
+    "ChatGPT GPT-6 Astra Pro /root/b08_direct_ward (alias argument)"
+  ],
+  "date": "2026-11-26",
+  "timezone": "America/Los_Angeles",
+  "main": "96ed5dd0ef900f1f511f68ef41460427bc97c39f",
+  "parent_science": "0b83f55fcd615546352215349b2bf361a5dc6a58",
+  "scope": "Identity-link canonical forest reference, all thermal modes and signed bare mass cap. Uniform covariance Gram constants and first two mass derivatives; no interacting B08 margin.",
+  "sources": [
+    {
+      "label": "fine_gap",
+      "path": "n1/research/stage30_20261124/wilson/fine/gap_and_locality.md",
+      "ref": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "git_blob": "7c673e29fe984e0714495bbea9691dc089ea9be0",
+      "local": "sources/fine_gap.md",
+      "sha256": "0d0dbab28640198e25a0c88f170f1231afd731d625da465b04310dae36ee9756"
+    },
+    {
+      "label": "full_gaussian",
+      "path": "n1/research/stage40_followup_20261124/quartic/complete_compact_quartic.md",
+      "ref": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "git_blob": "c428aceae088a078e41fa41fa555a8aead83b132",
+      "local": "sources/full_gaussian.md",
+      "sha256": "bd174b47c26afe3e5bb4a408d350c01afd12f51969ce443b31258c51984e46bf"
+    },
+    {
+      "label": "joint_mass_domain",
+      "path": "n1/research/cliff40_20261126/16/mass_response/joint_mass_coarse_domain.md",
+      "ref": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "git_blob": "4f43d20d6cd9db127f2ba5cfa0c671c7eb46a02c",
+      "local": "sources/joint_mass_domain.md",
+      "sha256": "61d0a24786da387642fb661a42cdf62ecb5a991eb44c5be9b5ba75f056da9359"
+    },
+    {
+      "label": "one_copy",
+      "path": "n1/research/stage40_followup_20261124/extraction/one_copy_connected_logarithm.md",
+      "ref": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+      "git_blob": "d1af7457d302e225f5ddbf2010da2d315fc14202",
+      "local": "sources/one_copy.md",
+      "sha256": "50b29d2de9c65f08d392513b1ceb9895bc08cd0b6038a157d96a722bbf04145a"
+    }
+  ]
+}

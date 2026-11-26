@@ -1,0 +1,114 @@
+{
+  "status": "passed",
+  "scope": "Exact finite algebra and shell checks supporting the analytic all-period reference Gram theorem; no interacting Ward certificate.",
+  "sources": [
+    "fine_gap",
+    "full_gaussian",
+    "joint_mass_domain",
+    "one_copy"
+  ],
+  "complete_shifted_cube_counts": [
+    {
+      "period": 1,
+      "full_cube_points": 2,
+      "thermal_points": 1
+    },
+    {
+      "period": 2,
+      "full_cube_points": 54,
+      "thermal_points": 16
+    },
+    {
+      "period": 3,
+      "full_cube_points": 108,
+      "thermal_points": 81
+    },
+    {
+      "period": 4,
+      "full_cube_points": 500,
+      "thermal_points": 256
+    },
+    {
+      "period": 5,
+      "full_cube_points": 750,
+      "thermal_points": 625
+    },
+    {
+      "period": 6,
+      "full_cube_points": 2058,
+      "thermal_points": 1296
+    },
+    {
+      "period": 7,
+      "full_cube_points": 2744,
+      "thermal_points": 2401
+    },
+    {
+      "period": 8,
+      "full_cube_points": 5832,
+      "thermal_points": 4096
+    },
+    {
+      "period": 9,
+      "full_cube_points": 7290,
+      "thermal_points": 6561
+    },
+    {
+      "period": 10,
+      "full_cube_points": 13310,
+      "thermal_points": 10000
+    },
+    {
+      "period": 11,
+      "full_cube_points": 15972,
+      "thermal_points": 14641
+    },
+    {
+      "period": 12,
+      "full_cube_points": 26364,
+      "thermal_points": 20736
+    },
+    {
+      "period": 13,
+      "full_cube_points": 30758,
+      "thermal_points": 28561
+    },
+    {
+      "period": 14,
+      "full_cube_points": 47250,
+      "thermal_points": 38416
+    },
+    {
+      "period": 15,
+      "full_cube_points": 54000,
+      "thermal_points": 50625
+    },
+    {
+      "period": 16,
+      "full_cube_points": 78608,
+      "thermal_points": 65536
+    }
+  ],
+  "thermal_budgets": {
+    "period_budgets": 513,
+    "symbolic_shell_identities": 4
+  },
+  "wilson_symbol": {
+    "clifford_pairs": 16,
+    "full_spin_color_entries": 144,
+    "wilson_polynomial_identity": true
+  },
+  "alias_and_gram": {
+    "full_alias_count": 81,
+    "mass_gram_bounds": [
+      "1/3+sqrt(2430/2591)<4/3",
+      "7290/2591<3",
+      "(153/16)*(2592/2591)^(3/2)<10"
+    ],
+    "negative_controls": [
+      "incomplete_alias_polynomial",
+      "periodic_zero_mode",
+      "noncentral_flat_holonomy_kernel"
+    ]
+  }
+}

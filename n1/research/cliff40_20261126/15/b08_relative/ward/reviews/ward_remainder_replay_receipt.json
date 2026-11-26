@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-26",
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/b08_direct_ward",
+  "author": "/root/b08_new_scope",
+  "status": "PASS",
+  "command": "python verify_complete_ward_remainder.py --check",
+  "isolated_copy": true,
+  "exact_checks": 4253,
+  "source_blobs": 10,
+  "sha256": {
+    "complete_ward_remainder.md": "b6dd0e3d70843b3cb157ee5e05c9ba950f3a9010b6b3e132318f00e5829220a9",
+    "verify_complete_ward_remainder.py": "52e46bdeadce2eb2a9441af42b948607029a4aabba1ea26ab6162119c9538789",
+    "source_registry.json": "45acad8ea6892191a2e5dfa3ffaf763aacd705938610c14d6b23ead1efa9648a",
+    "complete_ward_remainder_certificate.json": "d34e5ec3925fbe80f0d063fb010afa3d68b41bbdb5d559b1fafdc75dcb352936"
+  },
+  "review_sha256": "19e8dee5da98c3c5968ba8c1d5dfa2dd79d17e5e1384c1c90d71cda5da92b3b2",
+  "scope": "Separate AI review of full local Ward algebra, conditional absolute bounds, all-source and mark bookkeeping; no relative current or B08 certification."
+}

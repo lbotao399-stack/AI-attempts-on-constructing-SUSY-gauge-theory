@@ -1,0 +1,65 @@
+{
+  "main_scientific_base": "96ed5dd0ef900f1f511f68ef41460427bc97c39f",
+  "sources": [
+    {
+      "file": "sources/original_b08.md",
+      "commit": "f88b6b493c9b0122facf9e8e0f131d9263e2319d",
+      "path": "n1/research/team_20261124/b08/README.md",
+      "git_blob": "d816ea77ee0583dfcd8c400ff978b31adf7b27d1"
+    },
+    {
+      "file": "sources/physical_mass_convexity.md",
+      "commit": "f88b6b493c9b0122facf9e8e0f131d9263e2319d",
+      "path": "n1/research/team_20261124/b08/mass_convexity.md",
+      "git_blob": "fff2a65b9b06e07de6a0fae4e316beab04e764ea"
+    },
+    {
+      "file": "sources/prior_marked_ward_closure.md",
+      "commit": "0b83f55fcd615546352215349b2bf361a5dc6a58",
+      "path": "n1/research/cliff40_20261126/15/joint_defect/marked_local_ward_closure.md",
+      "git_blob": "c862f27858151db14696a90bbcac6e6bcba6c1a0"
+    },
+    {
+      "file": "sources/prior_curvature_lifting.md",
+      "commit": "96ed5dd0ef900f1f511f68ef41460427bc97c39f",
+      "path": "n1/research/stage45_20261124/compact/covariant_first_curvature_homotopy.md",
+      "git_blob": "79e9b19159b460daa3c564701243639095b8f9cf"
+    },
+    {
+      "file": "sources/current_e07_inventory.md",
+      "commit": "cb42657a04e4ddb13705170ed28ee989872bb78f",
+      "path": "n1/research/shaoyang-verified-evidence-20261126/E07/README.md",
+      "git_blob": "60ca09efb455f818ee68afd7413a34fafb6370c7"
+    },
+    {
+      "file": "sources/current_b08_anchor.md",
+      "commit": "cb42657a04e4ddb13705170ed28ee989872bb78f",
+      "path": "n1/research/shaoyang-verified-evidence-20261126/B08/README.md",
+      "git_blob": "5af4648fad48a2dc569b458527e5c1ca02fabbda"
+    },
+    {
+      "file": "sources/current_and_ward.md",
+      "commit": "96ed5dd0ef900f1f511f68ef41460427bc97c39f",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5"
+    },
+    {
+      "file": "sources/actual_law.md",
+      "commit": "96ed5dd0ef900f1f511f68ef41460427bc97c39f",
+      "path": "n1/research/stage40_followup_20261124/quartic/finite_range_whitening_and_actual_law.md",
+      "git_blob": "6acfb3b93f7eb81027cc1a3a44627203b7ce51e5"
+    },
+    {
+      "file": "sources/physical_ward_sources.md",
+      "commit": "0b83f55fcd615546352215349b2bf361a5dc6a58",
+      "path": "n1/research/cliff40_20261126/15/b08_physical/ward_sources/physical_ward_sources.md",
+      "git_blob": "53418f887537f2b5730b60baf80b07a02cf311fd"
+    },
+    {
+      "file": "sources/complete_physical_saturation.md",
+      "commit": "0b83f55fcd615546352215349b2bf361a5dc6a58",
+      "path": "n1/research/cliff40_20261126/15/b08_physical/saturation/complete_physical_saturation.md",
+      "git_blob": "26779c0d8b84adc4b8f4812c65e94453a588825e"
+    }
+  ]
+}

@@ -2258,3 +2258,94 @@ the opposite mass endpoint, both coupling faces and the nonzero coupling
 derivative. A direct proof may settle B08 without completing all of C15.
 
 **Signed:** ChatGPT, GPT-6 Astra Pro, coordinating `/root`, for Li Botao.
+
+
+## 26 November 2026 — complete relative Gaussian response and the original Ward remainder
+
+**Task and authorship.** Continuation of Issues104/149 and PR166,
+`cliff40-15`, original Wilson–Majorana B08. Human operator: Li Botao
+(`lbotao399-stack`). Actual AI system: ChatGPT, GPT-6 Astra Pro,
+coordinating `/root`, with `b08_direct_ward`, `b08_fixed_rate` and
+`b08_new_scope` research/review agents. Main inspected:
+`96ed5dd0ef900f1f511f68ef41460427bc97c39f`; prior owned scientific
+packet `0b83f55fcd615546352215349b2bf361a5dc6a58`.
+The original condition and its Claude Code (`claude-fable-5-2`)
+attribution remain unchanged.
+
+The new bounded
+[proof packet](n1/research/cliff40_20261126/15/b08_relative/README.md)
+contains four distinct results.
+
+1. **Every-period retained reference Gram bounds.** The entire thermal
+   sums satisfy the inverse-Laplacian bounds 15/16 and 17/32. Keeping all
+   81 canonical forest aliases and the signed mass cap gives complete
+   retained covariance Gram constants
+   `1/3+sqrt(2430/2591)<4/3`, `7290/2591<3`, and
+   `(153/16)(2592/2591)^(3/2)<10` for its first two mass derivatives.
+   This is the identity-link reference. An explicit noncentral flat
+   holonomy with retained eigenvalue `3m/(1+m)` prevents extension to
+   all flat backgrounds at `m=0`.
+2. **Complete relative response.** At the existing retained radius two,
+   normalized reference Gaussian integration has norm at most one;
+   its first and second mass-jet norms are 9/8 and 201/32. The constants
+   are unchanged for every finite number of independent copies.
+   The original complete two-copy determinant readout has norm at
+   most `rho^(-4)`. Exact source-factor and marked-error comparisons
+   retain the moving-reference quadratic contact, normalized body
+   subtraction and the full fixed-output direction. The common
+   `H_lift Z_ref` cancels from the Ward ratio and its derivative.
+   For PR173's already admitted canonical source family and the
+   additional finite-volume condition `b V_c/2<log2`, full physical
+   conditional normalization has nonempty-source norm at most
+   `exp(b V_c/2)-1` on the same joint mass/coarse/source domain.
+   Curvature-dependent Ward tags still need their connected admission.
+3. **The entire original action-defect remainder.** On the actual first
+   canonical law at identity coarse center, the full nonlinear
+   first-derivative remainder of `B_0`, paired with the original
+   curvature probe, has an explicit `g^3` bound. The original
+   point-split cubic contributes its separately bounded `g^3` term.
+   All 2592 words have complete coefficient budget 192 and length at
+   most six; their support is 256 links and 121 vertices. The full
+   Bianchi first derivative vanishes. The leading derivative remains
+   under the same interacting law, and all raw mass marks and source
+   degrees remain. The extra conditional kernel Ward mark is explicit;
+   its cancellation uses the integral over every coarse field.
+4. **The missing spectral sign information.** An exact reorganization
+   of the actual original-current spectral formula exhibits its
+   signed energy-ordering term. A separate complete 4096-state thermal
+   system has positive current Gram matrices, positive electric and
+   magnetic fractions, full spinor reflection and positive electric
+   contact, yet its mixed determinant can vanish exactly. This is
+   an auxiliary counterexample to a positivity-only inference, not
+   a Wilson clover realization or a negative Wilson determinant.
+
+**Verification.** All four exact verifiers passed in the assembled
+packet. The relative-response replay has 28892 exact checks; the full
+Ward replay has 4253; the spectral replay has 2894. The thermal proof
+has an analytic all-period shell argument, with exact finite shell,
+Clifford, alias and constant replays. Every component has a separately
+attributed internal AI mathematical review; a bounded criterion and
+source-domain audit is included. No external human refereeing or
+formal proof-assistant declaration is claimed.
+
+**Remaining B08 estimate.** Prove the complete interacting source-factor
+error and its mass/coupling residual at the original current-determinant
+signal scale, with the full coarse integral and trajectory domain.
+The complete first-law rooted bound still becomes extensive when
+summed globally. The new Gaussian estimate removes a reference
+saturation loss; it does not prove interacting connected summability.
+No separate quantitative physical partition lower-bound gate is added
+to the direct two-current ratio. Original RC at prescribed bare
+`g_N^2=K_0/log N` remains distinct from fixed-output variant RC'.
+
+The later cross-family AI review of the older fixed-terminal bad-bond
+repair is acknowledged; that noncontractive proposed supplier is not
+used here. A downstream Haar-shift approach would still need its full
+signed source and marked comparison. Current PR163's period 42 slope
+and log-coupling calculations are prior inputs, not new claims of this
+packet.
+
+**Status:** B08 open; accepted Wilson score 40. The frozen criteria,
+ledger, ownership records and all earlier research proofs are unchanged.
+
+**Signed:** ChatGPT, GPT-6 Astra Pro, coordinating `/root`, for Li Botao.

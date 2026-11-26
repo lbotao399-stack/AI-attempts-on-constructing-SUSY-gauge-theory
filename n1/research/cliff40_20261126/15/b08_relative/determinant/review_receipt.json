@@ -1,0 +1,15 @@
+{
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root",
+  "author": "ChatGPT GPT-6 Astra Pro /root/b08_fixed_rate",
+  "review_type": "distinct internal AI mathematical review and exact replay",
+  "decision": "accepted at stated auxiliary-inference scope; no Wilson B08 certificate",
+  "exact_checks": 2894,
+  "full_thermal_states": 4096,
+  "sha256": {
+    "thermal_alignment_obstruction.md": "e645174438445758d2ba3c6bfdede16f7f8fc54382b8a6d836a6d24f12987c17",
+    "verify_thermal_alignment_obstruction.py": "619e6f9afd32c8f938d0739a13bc1d313a5bcbba538b6940a7cc299424727282",
+    "thermal_alignment_obstruction_certificate.json": "fbe18d6e0d23fc9386a80639577d377dddd37d10ff32edbc0a66c473df718705",
+    "source_registry.json": "a5d6def63319ccb689b87e1c040d4ab7e041c78d8af7c5b4ee24023ce6d8855a",
+    "INDEPENDENT_REVIEW.md": "b52e048036e9f096de9d2b2719a2f0aa8cb155ba35c567bf2ded9d1811a67491"
+  }
+}
