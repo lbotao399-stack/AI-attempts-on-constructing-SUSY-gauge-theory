@@ -63,3 +63,7 @@ In the finite pure Wilson benchmark there are exterior configurations with three
 ### Rooted coefficient summability
 
 A weighted tree bound now gives an explicit sufficient price for the bad contribution, provided the actual labelled connected coefficients and complete root/connector reads are supplied. The exact order-two common-latent counterexample shows why a volume-uniform total-mark collar does not give spatial rooted summability. A separate finite pure-Wilson calculation bounds the favorable, nearly aligned staple case but leaves an exceptional-history probability to control. None is an estimate of the complete interacting tagged law.
+
+### Exact shells and signed controls
+
+Added an exact Z4 shell kernel and cover-center separation check, and exact signed Ursell/cumulant counterexamples. A vanishing two-source covariance can hide a nonzero four-source response. Spatial shell summability requires a decay exponent that pays the cover cost and an independent small kernel row sum. The actual connected, normalized activity inputs remain open.

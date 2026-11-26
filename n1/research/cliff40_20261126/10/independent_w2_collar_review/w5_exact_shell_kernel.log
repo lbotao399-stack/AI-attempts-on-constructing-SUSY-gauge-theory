@@ -1,0 +1,5 @@
+S(log 2) = 1697
+B=0; anchor-to-hit factor at exp(-epsilon)=1/2: 1697/2
+B=1; anchor-to-hit factor at exp(-epsilon)=1/2: 6705/2
+B=4; anchor-to-hit factor at exp(-epsilon)=1/2: 151905/2
+B=5; anchor-to-hit factor at exp(-epsilon)=1/2: 310257/2
