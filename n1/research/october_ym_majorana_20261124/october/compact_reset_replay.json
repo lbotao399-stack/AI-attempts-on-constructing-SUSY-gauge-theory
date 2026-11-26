@@ -1,0 +1,104 @@
+{
+  "lean": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "status": "passed",
+  "review_modules": {},
+  "exercises": {
+    "OctoberCompactOffering": {
+      "source_sha256": "e4782f324ec3d0b0a2564b701161197c481a9312422604ff9c94ab6348d2fb39",
+      "exit": 0,
+      "log_sha256": "4ff97cf87dd84dd0c50a634d90354066519d7a58bf90e31066b0e11178c98d5a",
+      "axioms": {
+        "YM.PhysicalNext.Repeat.Rain.OctoberRecovery.compact_offering": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YM.PhysicalNext.Repeat.Rain.OctoberRecovery.interval_offering": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "70252efefc38d6e16fc97a17e61e4a88cd10b1b0340982a8946f8a217b93501b"
+    },
+    "OctoberCompactDescent": {
+      "source_sha256": "9453c57935d52241afaaba9e3379e29552548099c090b690917ee4495556e59f",
+      "exit": 0,
+      "log_sha256": "a6eb924e6e0f472f71e23f35717672143eed1d7c0c71b67f745d929cff03df35",
+      "axioms": {
+        "YM.PhysicalNext.Repeat.Rain.OctoberRecovery.compact_offering_factors": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "277be102685b9215542acc85853533767fdc7a2227b42d1c3a7fd55a342f3d66"
+    },
+    "OctoberCompactGaugeStep": {
+      "source_sha256": "2da564513ab010c85b2913d8b0d8bdea7f8b631f550fad179196e16461f651e9",
+      "exit": 0,
+      "log_sha256": "77c3e7f6083f50650d569b8954068cbd4f549110e2efdd8239ae0eac91cf5ee9",
+      "axioms": {
+        "YM.PhysicalNext.Repeat.Rain.OctoberRecovery.Surface.pullback": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YM.PhysicalNext.Repeat.Rain.OctoberRecovery.Surface.descend": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YM.PhysicalNext.Repeat.Rain.OctoberRecovery.compact_metric_step": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "f33b8ce922683828aeddc4e02fc64a511e0aa7eb33af1e145150386f4a55ddb5"
+    },
+    "OctoberFundedCompactStep": {
+      "source_sha256": "57110a84ab620dec77b84be4bf8987bd73be434e641f41d35c3a711ae3da12ed",
+      "exit": 0,
+      "log_sha256": "70f7d1a121fbba2e063b3408be5f93620a9fecb336443d4c231b104a715f8dfc",
+      "axioms": {
+        "OctoberRecovery.Shooting.funded_compact_starter": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Shooting.funded_compact_step": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "3e87a4df1bd9c56905ee7807cdb26e717ca75c7f91a0a099eb7e6b06a0e45de5"
+    },
+    "OctoberCoupledResponse": {
+      "source_sha256": "23aa51204ed432c1ac805108580751d63471599d592a8ffc93692cdeba77aecf",
+      "exit": 0,
+      "log_sha256": "39c44c7966698c63bc6f6ed10cfd2dd90399933342b25310b48593c91dc4ab43",
+      "axioms": {
+        "OctoberRecovery.Shooting.coupled_inverse": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Shooting.coupled_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.Shooting.coupled_solve": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "20b6fbe3f68550ec6c5beacd79508e062fcb489f5a1e37af436ee471c0f480cf"
+    }
+  },
+  "suite": "compact-reset",
+  "source_manifest_sha256": "7b4aefb2b7554495342c87ae9123e3e4137d02f0c03a08ed3eefe5988f4d9329"
+}

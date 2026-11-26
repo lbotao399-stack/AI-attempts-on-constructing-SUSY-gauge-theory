@@ -1,0 +1,367 @@
+{
+  "status": "passed",
+  "submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "project_objects": 9551,
+  "project_declarations": 251549,
+  "first_record_references": 3105293,
+  "duplicate_names": 497,
+  "different_duplicate_references": 7,
+  "ordered_kernel_logs": {
+    "35": {
+      "verdict": "KERNEL_REPLACEMENTS_PASS declarations=100494 external=14441 replaced=35 aliases=0",
+      "sha256": "cfd2fbd10a1694f24c0785d7f288d28810cff2d7108f12ae2011205073e0f44a"
+    },
+    "36": {
+      "verdict": "KERNEL_REPLACEMENTS_PASS declarations=100496 external=14441 replaced=36 aliases=0",
+      "sha256": "aa572ec4d6dd3fdce4f9c9b28955711948bfe871749a00e2850132d3281de454"
+    }
+  },
+  "queries_target_and_exclusions": [
+    [
+      "YM.PhysicalNext.Repeat.Rain.glazing",
+      []
+    ],
+    [
+      "YM.PhysicalNext.Repeat.Rain.OctoberRecovery.interval_offering",
+      []
+    ],
+    [
+      "YM.PhysicalNext.Repeat.Rain.OctoberRecovery.compact_offering",
+      []
+    ],
+    [
+      "YM.PhysicalNext.Repeat.Rain.OctoberRecovery.interval_offering",
+      [
+        "YM.PhysicalNext.Repeat.Rain.glazing"
+      ]
+    ],
+    [
+      "YM.PhysicalNext.Repeat.Rain.OctoberRecovery.compact_offering",
+      [
+        "YM.PhysicalNext.Repeat.Rain.OctoberRecovery.interval_offering"
+      ]
+    ],
+    [
+      "YM.PhysicalNext.Repeat.Rain.OctoberRecovery.compact_offering",
+      [
+        "YM.PhysicalNext.Repeat.Rain.glazing"
+      ]
+    ]
+  ],
+  "routes": {
+    "submitted": {
+      "YangMills.jointExistence": [
+        [
+          "YangMills.jointExistence",
+          "YangMills.constructed",
+          "YM.Nonperturbative.existence",
+          "YM.Nonperturbative.continuum_with_position_tests",
+          "YM.Independent.constructionRun",
+          "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.selectRunWithTreasuryPeriod_preselected_quote_orders_postnumeric",
+          "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.selectRunWithTreasuryPeriod_preselected_quote_orders_postnumeric_of_prediction",
+          "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.engageWithCustodyFactor",
+          "YM.FullVolume.rodB",
+          "YM.PhysicalNext.Repeat.Roost.Factor.worksNow",
+          "YM.PhysicalNext.Repeat.Roost.Factor.offering",
+          "YM.PhysicalNext.Repeat.Rain.glazing"
+        ],
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "YMReview.Acceptance.combined_acceptance": [
+        [
+          "YMReview.Acceptance.combined_acceptance",
+          "YangMills.constructed",
+          "YM.Nonperturbative.existence",
+          "YM.Nonperturbative.continuum_with_position_tests",
+          "YM.Independent.constructionRun",
+          "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.selectRunWithTreasuryPeriod_preselected_quote_orders_postnumeric",
+          "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.selectRunWithTreasuryPeriod_preselected_quote_orders_postnumeric_of_prediction",
+          "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.engageWithCustodyFactor",
+          "YM.FullVolume.rodB",
+          "YM.PhysicalNext.Repeat.Roost.Factor.worksNow",
+          "YM.PhysicalNext.Repeat.Roost.Factor.offering",
+          "YM.PhysicalNext.Repeat.Rain.glazing"
+        ],
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "YMReview.OPE.constructed": [
+        [
+          "YMReview.OPE.constructed",
+          "YangMills.jointExistence",
+          "YangMills.constructed",
+          "YM.Nonperturbative.existence",
+          "YM.Nonperturbative.continuum_with_position_tests",
+          "YM.Independent.constructionRun",
+          "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.selectRunWithTreasuryPeriod_preselected_quote_orders_postnumeric",
+          "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.selectRunWithTreasuryPeriod_preselected_quote_orders_postnumeric_of_prediction",
+          "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.engageWithCustodyFactor",
+          "YM.FullVolume.rodB",
+          "YM.PhysicalNext.Repeat.Roost.Factor.worksNow",
+          "YM.PhysicalNext.Repeat.Roost.Factor.offering",
+          "YM.PhysicalNext.Repeat.Rain.glazing"
+        ],
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "replaced35": {
+      "YangMills.jointExistence": [
+        [
+          "YangMills.jointExistence",
+          "OctoberRecovery.joint",
+          "OctoberRecovery.public_with_contacts",
+          "OctoberRecovery.from_construction_run",
+          "OctoberRecovery.source_run_selection",
+          "OctoberRecovery.select_wilson_run",
+          "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.engageWithCustodyMetals",
+          "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.engageWithCustodyFactor",
+          "YM.FullVolume.rodB",
+          "YM.PhysicalNext.Repeat.Roost.Factor.worksNow",
+          "YM.PhysicalNext.Repeat.Roost.Factor.offering",
+          "YM.PhysicalNext.Repeat.Rain.glazing"
+        ],
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "YMReview.Acceptance.combined_acceptance": [
+        [
+          "YMReview.Acceptance.combined_acceptance",
+          "OctoberRecovery.combined",
+          "OctoberRecovery.from_construction_run",
+          "OctoberRecovery.source_run_selection",
+          "OctoberRecovery.select_wilson_run",
+          "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.engageWithCustodyMetals",
+          "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.engageWithCustodyFactor",
+          "YM.FullVolume.rodB",
+          "YM.PhysicalNext.Repeat.Roost.Factor.worksNow",
+          "YM.PhysicalNext.Repeat.Roost.Factor.offering",
+          "YM.PhysicalNext.Repeat.Rain.glazing"
+        ],
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "YMReview.OPE.constructed": [
+        [
+          "YMReview.OPE.constructed",
+          "OctoberRecovery.ope",
+          "OctoberRecovery.public_with_contacts",
+          "OctoberRecovery.from_construction_run",
+          "OctoberRecovery.source_run_selection",
+          "OctoberRecovery.select_wilson_run",
+          "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.engageWithCustodyMetals",
+          "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.engageWithCustodyFactor",
+          "YM.FullVolume.rodB",
+          "YM.PhysicalNext.Repeat.Roost.Factor.worksNow",
+          "YM.PhysicalNext.Repeat.Roost.Factor.offering",
+          "YM.PhysicalNext.Repeat.Rain.glazing"
+        ],
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "replaced36": {
+      "YangMills.jointExistence": [
+        [
+          "YangMills.jointExistence",
+          "OctoberRecovery.joint",
+          "OctoberRecovery.public_with_contacts",
+          "OctoberRecovery.from_construction_run",
+          "OctoberRecovery.source_run_selection",
+          "OctoberRecovery.select_wilson_run",
+          "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.engageWithCustodyMetals",
+          "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.engageWithCustodyFactor",
+          "YM.FullVolume.rodB",
+          "YM.PhysicalNext.Repeat.Roost.Factor.worksNow",
+          "YM.PhysicalNext.Repeat.Roost.Factor.offering",
+          "YM.PhysicalNext.Repeat.Rain.glazing"
+        ],
+        [
+          "YangMills.jointExistence",
+          "OctoberRecovery.joint",
+          "OctoberRecovery.public_with_contacts",
+          "OctoberRecovery.from_construction_run",
+          "OctoberRecovery.source_run_selection",
+          "OctoberRecovery.select_wilson_run",
+          "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.engageWithCustodyMetals",
+          "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.engageWithCustodyFactor",
+          "YM.FullVolume.rodB",
+          "YM.PhysicalNext.Repeat.Roost.Factor.worksNow",
+          "YM.PhysicalNext.Repeat.Roost.Factor.offering",
+          "YM.PhysicalNext.Repeat.Rain.glazing",
+          "YM.PhysicalNext.Repeat.Rain.OctoberRecovery.interval_offering"
+        ],
+        [
+          "YangMills.jointExistence",
+          "OctoberRecovery.joint",
+          "OctoberRecovery.public_with_contacts",
+          "OctoberRecovery.from_construction_run",
+          "OctoberRecovery.source_run_selection",
+          "OctoberRecovery.select_wilson_run",
+          "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.engageWithCustodyMetals",
+          "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.engageWithCustodyFactor",
+          "YM.FullVolume.rodB",
+          "YM.PhysicalNext.Repeat.Roost.Factor.worksNow",
+          "YM.PhysicalNext.Repeat.Roost.Factor.offering",
+          "YM.PhysicalNext.Repeat.Rain.glazing",
+          "YM.PhysicalNext.Repeat.Rain.OctoberRecovery.interval_offering",
+          "YM.PhysicalNext.Repeat.Rain.OctoberRecovery.compact_offering"
+        ],
+        null,
+        null,
+        null
+      ],
+      "YMReview.Acceptance.combined_acceptance": [
+        [
+          "YMReview.Acceptance.combined_acceptance",
+          "OctoberRecovery.combined",
+          "OctoberRecovery.from_construction_run",
+          "OctoberRecovery.source_run_selection",
+          "OctoberRecovery.select_wilson_run",
+          "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.engageWithCustodyMetals",
+          "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.engageWithCustodyFactor",
+          "YM.FullVolume.rodB",
+          "YM.PhysicalNext.Repeat.Roost.Factor.worksNow",
+          "YM.PhysicalNext.Repeat.Roost.Factor.offering",
+          "YM.PhysicalNext.Repeat.Rain.glazing"
+        ],
+        [
+          "YMReview.Acceptance.combined_acceptance",
+          "OctoberRecovery.combined",
+          "OctoberRecovery.from_construction_run",
+          "OctoberRecovery.source_run_selection",
+          "OctoberRecovery.select_wilson_run",
+          "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.engageWithCustodyMetals",
+          "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.engageWithCustodyFactor",
+          "YM.FullVolume.rodB",
+          "YM.PhysicalNext.Repeat.Roost.Factor.worksNow",
+          "YM.PhysicalNext.Repeat.Roost.Factor.offering",
+          "YM.PhysicalNext.Repeat.Rain.glazing",
+          "YM.PhysicalNext.Repeat.Rain.OctoberRecovery.interval_offering"
+        ],
+        [
+          "YMReview.Acceptance.combined_acceptance",
+          "OctoberRecovery.combined",
+          "OctoberRecovery.from_construction_run",
+          "OctoberRecovery.source_run_selection",
+          "OctoberRecovery.select_wilson_run",
+          "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.engageWithCustodyMetals",
+          "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.engageWithCustodyFactor",
+          "YM.FullVolume.rodB",
+          "YM.PhysicalNext.Repeat.Roost.Factor.worksNow",
+          "YM.PhysicalNext.Repeat.Roost.Factor.offering",
+          "YM.PhysicalNext.Repeat.Rain.glazing",
+          "YM.PhysicalNext.Repeat.Rain.OctoberRecovery.interval_offering",
+          "YM.PhysicalNext.Repeat.Rain.OctoberRecovery.compact_offering"
+        ],
+        null,
+        null,
+        null
+      ],
+      "YMReview.OPE.constructed": [
+        [
+          "YMReview.OPE.constructed",
+          "OctoberRecovery.ope",
+          "OctoberRecovery.public_with_contacts",
+          "OctoberRecovery.from_construction_run",
+          "OctoberRecovery.source_run_selection",
+          "OctoberRecovery.select_wilson_run",
+          "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.engageWithCustodyMetals",
+          "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.engageWithCustodyFactor",
+          "YM.FullVolume.rodB",
+          "YM.PhysicalNext.Repeat.Roost.Factor.worksNow",
+          "YM.PhysicalNext.Repeat.Roost.Factor.offering",
+          "YM.PhysicalNext.Repeat.Rain.glazing"
+        ],
+        [
+          "YMReview.OPE.constructed",
+          "OctoberRecovery.ope",
+          "OctoberRecovery.public_with_contacts",
+          "OctoberRecovery.from_construction_run",
+          "OctoberRecovery.source_run_selection",
+          "OctoberRecovery.select_wilson_run",
+          "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.engageWithCustodyMetals",
+          "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.engageWithCustodyFactor",
+          "YM.FullVolume.rodB",
+          "YM.PhysicalNext.Repeat.Roost.Factor.worksNow",
+          "YM.PhysicalNext.Repeat.Roost.Factor.offering",
+          "YM.PhysicalNext.Repeat.Rain.glazing",
+          "YM.PhysicalNext.Repeat.Rain.OctoberRecovery.interval_offering"
+        ],
+        [
+          "YMReview.OPE.constructed",
+          "OctoberRecovery.ope",
+          "OctoberRecovery.public_with_contacts",
+          "OctoberRecovery.from_construction_run",
+          "OctoberRecovery.source_run_selection",
+          "OctoberRecovery.select_wilson_run",
+          "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.engageWithCustodyMetals",
+          "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.engageWithCustodyFactor",
+          "YM.FullVolume.rodB",
+          "YM.PhysicalNext.Repeat.Roost.Factor.worksNow",
+          "YM.PhysicalNext.Repeat.Roost.Factor.offering",
+          "YM.PhysicalNext.Repeat.Rain.glazing",
+          "YM.PhysicalNext.Repeat.Rain.OctoberRecovery.interval_offering",
+          "YM.PhysicalNext.Repeat.Rain.OctoberRecovery.compact_offering"
+        ],
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "exact_name_witnesses": {
+    "submitted": {
+      "declarations": 14,
+      "objects": 12,
+      "edges": 13
+    },
+    "replaced35": {
+      "declarations": 16,
+      "objects": 9,
+      "edges": 15
+    },
+    "replaced36": {
+      "declarations": 18,
+      "objects": 10,
+      "edges": 17
+    }
+  },
+  "bound_driver_inputs": {
+    "OctoberCompactOffering": {
+      "source_sha256": "e4782f324ec3d0b0a2564b701161197c481a9312422604ff9c94ab6348d2fb39",
+      "object_sha256": "70252efefc38d6e16fc97a17e61e4a88cd10b1b0340982a8946f8a217b93501b",
+      "log_sha256": "4ff97cf87dd84dd0c50a634d90354066519d7a58bf90e31066b0e11178c98d5a"
+    },
+    "OctoberJoint36Replay": {
+      "source_sha256": "d45f14e1f9320213339853a7054283005fafcb981704b08f7e203163939f4648",
+      "object_sha256": "f6f35c19d46b3bb6df831647b4baca132450412c59cca59bd23ac50d5fd7bf9c",
+      "log_sha256": "aa572ec4d6dd3fdce4f9c9b28955711948bfe871749a00e2850132d3281de454"
+    }
+  },
+  "portable_replay_sha256": "e3df84830db50aaca8c4c2996fbae109206993c7e8b61d4c5474e6d17337d2f3",
+  "prior_receipt_sha256": "12069ad7cf2524aaddabe8e5abd67ec060465ecf70fd6b5b23eb91c056e69c1a",
+  "reader_source_sha256": "5d7a377a3606ebf7789ed4446d0c80e64065ee77f91f912a80eca8046c8cdd19",
+  "graph_reader_sha256": "b84e31906308ce99d9c4f9381d401fc7d083e5f391c1ae28678c147f407b83c4",
+  "prior_checker_sha256": "0f27d9b05e272f23f213519825de40e7eda3bf86b9dbd570c3e3676518a9a9ef",
+  "checker_sha256": "b8c397ca3bc9a54369a84f4b6aa5ee6b586ed5266855dfe14a0c2aeda3ecbd85"
+}

@@ -257,8 +257,19 @@ INVERSE_SHOOTING_DECLARATIONS = SHOOTING_DECLARATIONS | {
                               "Shooting.actual_relative", "Shooting.actual_campaign_pay", "Shooting.actual_summable",
                               "Shooting.actual_funded_run"),
 }
+COMPACT_RESET_DECLARATIONS = {
+    "OctoberCompactOffering": ("compact_offering", "interval_offering"),
+    "OctoberCompactDescent": ("compact_offering_factors",),
+    "OctoberCompactGaugeStep": ("Surface.pullback", "Surface.descend", "compact_metric_step"),
+    "OctoberFundedCompactStep": ("Shooting.funded_compact_starter", "Shooting.funded_compact_step"),
+    "OctoberCoupledResponse": ("Shooting.coupled_inverse", "Shooting.coupled_zero", "Shooting.coupled_solve"),
+}
 JOINT35_DECLARATIONS = JOINT32_DECLARATIONS | SHOOTING_DECLARATIONS | {"OctoberJoint35Replay": ()}
-FINITE_REPLAYS = {"OctoberHaarReplay", "OctoberChronologicalReplay", "OctoberJoint32Replay", "OctoberJoint35Replay"}
+JOINT36_DECLARATIONS = JOINT35_DECLARATIONS | {
+    "OctoberCompactOffering": COMPACT_RESET_DECLARATIONS["OctoberCompactOffering"],
+    "OctoberJoint36Replay": (),
+}
+FINITE_REPLAYS = {"OctoberHaarReplay", "OctoberChronologicalReplay", "OctoberJoint32Replay", "OctoberJoint35Replay", "OctoberJoint36Replay"}
 JOINT_STATIONARY_DECLARATIONS.update(MEASUREMENT_DECLARATIONS)
 READING_DECLARATIONS = {
     "FundedMargins": FULL_DECLARATIONS["FundedMargins"],
@@ -296,14 +307,17 @@ def sha256(path):
 
 
 def check_finite_replay(name, content):
-    receipt = "october_joint35_replay.json" if name == "OctoberJoint35Replay" else "october_joint32_replay.json"
+    receipt = {
+        "OctoberJoint36Replay": "october_joint36_replay.json",
+        "OctoberJoint35Replay": "october_joint35_replay.json",
+    }.get(name, "october_joint32_replay.json")
     reference = json.loads((HERE / receipt).read_text())["modules"][name]
     kernel = reference["kernel"]
     verdict = "KERNEL_REPLACEMENTS_PASS " + " ".join(
         f"{k}={kernel[k]}" for k in ("declarations", "external", "replaced", "aliases"))
     if [line for line in content.splitlines() if line.startswith("KERNEL_REPLACEMENTS_PASS")] != [verdict]:
         raise ValueError(f"Unexpected fresh-kernel verdict for {name}")
-    if name in {"OctoberJoint32Replay", "OctoberJoint35Replay"}:
+    if name in {"OctoberJoint32Replay", "OctoberJoint35Replay", "OctoberJoint36Replay"}:
         names = [line.split()[1:] for line in content.splitlines() if line.startswith("KERNEL_REPLACED ")]
         if names != [[o, "BY", a] for o, a in reference["matched_originals"]]:
             raise ValueError(f"The original names or replacement proofs differ in {name}")
@@ -388,13 +402,17 @@ def main():
                        help="Replay all thirty-two public, stationary, Haar and chronological proof replacements")
     suite.add_argument("--inverse-shooting", action="store_true",
                        help="Recover trial comparison, inverse iteration and summable scalar changes on the published Wilson run")
+    suite.add_argument("--compact-reset", action="store_true",
+                       help="Recover the October gauge step on compact metric families and check the coupled scalar solver")
     suite.add_argument("--joint-35", action="store_true",
                        help="Replay the three inverse shooting inputs together with the previous thirty-two proofs")
+    suite.add_argument("--joint-36", action="store_true",
+                       help="Check the original October supplier together with the other thirty-five proof replacements")
     suite.add_argument("--activity-readings", action="store_true",
                        help="Check the normalized regular and forced activity readings")
     suite.add_argument("--replacement-controls", action="store_true",
                        help="Run the replacement replay on a two-root example and two negative controls")
-    parser.add_argument("--through", choices=tuple(DECLARATIONS | PUBLIC_WILSON_DECLARATIONS | FULL_DECLARATIONS | TRANSPORT_DECLARATIONS | JOINT_STATIONARY_DECLARATIONS | JOINT35_DECLARATIONS | INVERSE_SHOOTING_DECLARATIONS | FINITE_HAAR_DECLARATIONS | STATIONARY_DECLARATIONS | READING_DECLARATIONS | CONTROL_DECLARATIONS),
+    parser.add_argument("--through", choices=tuple(DECLARATIONS | PUBLIC_WILSON_DECLARATIONS | FULL_DECLARATIONS | TRANSPORT_DECLARATIONS | JOINT_STATIONARY_DECLARATIONS | JOINT36_DECLARATIONS | INVERSE_SHOOTING_DECLARATIONS | COMPACT_RESET_DECLARATIONS | FINITE_HAAR_DECLARATIONS | STATIONARY_DECLARATIONS | READING_DECLARATIONS | CONTROL_DECLARATIONS),
                         help="Save a verified prefix through this module for a later --resume")
     parser.add_argument("--resume", action="store_true",
                         help="Continue an interrupted replay after verifying its completed prefix")
@@ -426,7 +444,7 @@ def replay(args, source, review, out):
         raise RuntimeError(f"Unexpected October toolchain: {version}")
     base = lake("printenv", "LEAN_PATH")
     uses_review = not (args.field_transport or args.replacement_controls or args.stationary or
-                       args.activity_readings or args.finite_haar or args.inverse_shooting)
+                       args.activity_readings or args.finite_haar or args.inverse_shooting or args.compact_reset)
     search_paths = [str(out), str(review), base] if uses_review else [str(out), base]
     env["LEAN_PATH"] = os.pathsep.join(search_paths)
     record = {"lean": version, "status": "running", "review_modules": {}, "exercises": {}}
@@ -447,8 +465,12 @@ def replay(args, source, review, out):
         record["suite"] = "joint-32"
     if args.inverse_shooting:
         record["suite"] = "inverse-shooting"
+    if args.compact_reset:
+        record["suite"] = "compact-reset"
     if args.joint_35:
         record["suite"] = "joint-35"
+    if args.joint_36:
+        record["suite"] = "joint-36"
     if args.activity_readings:
         record["suite"] = "activity-readings"
     if args.replacement_controls:
@@ -488,8 +510,12 @@ def replay(args, source, review, out):
         modules = JOINT32_DECLARATIONS
     if args.inverse_shooting:
         modules = INVERSE_SHOOTING_DECLARATIONS
+    if args.compact_reset:
+        modules = COMPACT_RESET_DECLARATIONS
     if args.joint_35:
         modules = JOINT35_DECLARATIONS
+    if args.joint_36:
+        modules = JOINT36_DECLARATIONS
     if args.activity_readings:
         modules = READING_DECLARATIONS
     if args.replacement_controls:
@@ -553,6 +579,8 @@ def replay(args, source, review, out):
                          "OctoberInverseTrialDistance": "YM.PhysicalNext.Repeat.Muse.Contest.OctoberInverse",
                          "OctoberInverseTrialUniqueness": "YM.PhysicalNext.Repeat.Muse.Contest.OctoberInverse"
                          }.get(name, "OctoberRecovery")
+            if name in ("OctoberCompactOffering", "OctoberCompactDescent", "OctoberCompactGaugeStep"):
+                namespace = "YM.PhysicalNext.Repeat.Rain.OctoberRecovery"
             if set(reports) != {f"{namespace}.{d}" for d in declarations}:
                 raise RuntimeError(f"Unexpected axiom report in {log}")
             if any(set(axioms) - AXIOMS for axioms in reports.values()):

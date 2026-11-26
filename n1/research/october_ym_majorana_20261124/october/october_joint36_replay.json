@@ -1,0 +1,201 @@
+{
+  "status": "passed",
+  "submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "lean": "4.32.0",
+  "source_objects": {
+    "submission": {
+      "objects": 9470,
+      "manifest_sha256": "3ae3f2a344341cb257af73d0c9c78f2aba2e98e6a7b95b37d098dbd854353137"
+    },
+    "committee": {
+      "objects": 43,
+      "manifest_sha256": "d37e55de3692d0bde7678d11ffb3b8b6a6c6dd9f1073f420c7b62c7662b91d89"
+    }
+  },
+  "kernel_replacement_source_sha256": "fd5aae380b48ab15946e334758314e62ecbb3c50baa3a7cdaaee264cad3e67ca",
+  "joint35_receipt_sha256": "503a55bc23234d31d1daa54b3c685ad165efbf2af9efe74fc8f2edf8b185ef0f",
+  "modules": {
+    "OctoberCompactOffering": {
+      "source_sha256": "e4782f324ec3d0b0a2564b701161197c481a9312422604ff9c94ab6348d2fb39",
+      "object_sha256": "70252efefc38d6e16fc97a17e61e4a88cd10b1b0340982a8946f8a217b93501b",
+      "log_sha256": "4ff97cf87dd84dd0c50a634d90354066519d7a58bf90e31066b0e11178c98d5a",
+      "local_import_objects_sha256": {},
+      "axioms": {
+        "YM.PhysicalNext.Repeat.Rain.OctoberRecovery.compact_offering": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YM.PhysicalNext.Repeat.Rain.OctoberRecovery.interval_offering": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "OctoberJoint36Replay": {
+      "source_sha256": "d45f14e1f9320213339853a7054283005fafcb981704b08f7e203163939f4648",
+      "object_sha256": "f6f35c19d46b3bb6df831647b4baca132450412c59cca59bd23ac50d5fd7bf9c",
+      "log_sha256": "aa572ec4d6dd3fdce4f9c9b28955711948bfe871749a00e2850132d3281de454",
+      "local_import_objects_sha256": {
+        "OctoberJoint32Replay": "adf1928d0ed4e25d7174c686da7ae9329882e0f4c1be55cacc2733d63401c032",
+        "OctoberInverseTrialUniqueness": "a934d758f712e914d47331c65e3720f9ba9efceb9cde558bad1cfe51bd53acaf",
+        "OctoberRallyPicard": "36911c82dbe4321d2342771aa45c2d2d0c9deca4df2dd831ae449c6d21682071",
+        "OctoberCompactOffering": "70252efefc38d6e16fc97a17e61e4a88cd10b1b0340982a8946f8a217b93501b"
+      },
+      "axioms": {},
+      "kernel": {
+        "declarations": 100496,
+        "external": 14441,
+        "replaced": 36,
+        "aliases": 0
+      },
+      "matched_originals": [
+        [
+          "YangMills.jointExistence",
+          "OctoberRecovery.joint"
+        ],
+        [
+          "YangMills.constructed",
+          "OctoberRecovery.detailed_construction"
+        ],
+        [
+          "YangMills.su2Simple",
+          "OctoberRecovery.su2_simple"
+        ],
+        [
+          "YangMills.su2Theory",
+          "OctoberRecovery.su2_theory"
+        ],
+        [
+          "YM.Nonperturbative.existence",
+          "OctoberRecovery.analytic_existence"
+        ],
+        [
+          "YM.Nonperturbative.continuum",
+          "OctoberRecovery.continuum"
+        ],
+        [
+          "YM.Nonperturbative.continuum_with_position_tests",
+          "OctoberRecovery.continuum_with_position_tests"
+        ],
+        [
+          "YM.Contacts.Solstice.celestial",
+          "OctoberRecovery.celestial"
+        ],
+        [
+          "YM.Pert.Position.finite_leading",
+          "OctoberRecovery.finite_leading"
+        ],
+        [
+          "YM.Pert.Position.normalized_four",
+          "OctoberRecovery.normalized_four"
+        ],
+        [
+          "YM.Pert.Parity.parityEndpoint",
+          "OctoberRecovery.parityEndpoint"
+        ],
+        [
+          "YM.Pert.Parity.low_read",
+          "OctoberRecovery.low_read"
+        ],
+        [
+          "YM.Pert.Asymptotics.comparison",
+          "OctoberRecovery.regulator_comparison"
+        ],
+        [
+          "YM.SharpGram.habitat",
+          "OctoberRecovery.Sharp.habitat"
+        ],
+        [
+          "YM.SharpGram.inletFirst",
+          "OctoberRecovery.Sharp.inlet"
+        ],
+        [
+          "YM.SharpGram.outletFirst",
+          "OctoberRecovery.Sharp.outlet"
+        ],
+        [
+          "YM.Independent.Core.point",
+          "OctoberRecovery.core_point"
+        ],
+        [
+          "YMReview.Acceptance.combined_acceptance",
+          "OctoberRecovery.combined"
+        ],
+        [
+          "YMReview.OPE.constructed",
+          "OctoberRecovery.ope"
+        ],
+        [
+          "YM.Stationary.haloRate",
+          "OctoberRecovery.Stationary.haloRate"
+        ],
+        [
+          "YM.Stationary.poleSpin",
+          "OctoberRecovery.Stationary.momentum_pole"
+        ],
+        [
+          "YM.Stationary.pouring",
+          "OctoberRecovery.Stationary.pouring"
+        ],
+        [
+          "YM.Independent.constructionRun",
+          "OctoberRecovery.source_run_selection"
+        ],
+        [
+          "YMReview.Acceptance.accepted_of_source",
+          "OctoberRecovery.accepted_from_source_witness"
+        ],
+        [
+          "YM.Stationary.absoluteGeode",
+          "OctoberRecovery.Stationary.absoluteGeode"
+        ],
+        [
+          "YM.Next.Rank.integral_budget",
+          "OctoberRecovery.Rank.integral_budget"
+        ],
+        [
+          "YM.Next.Rank.Axial.charged_integral",
+          "OctoberRecovery.Axial.charged_integral"
+        ],
+        [
+          "YM.Next.Rank.Axial.elimination",
+          "OctoberRecovery.Axial.elimination"
+        ],
+        [
+          "YM.Next.Rank.numerator",
+          "OctoberRecovery.Rank.numerator"
+        ],
+        [
+          "YM.Next.Rank.vacuum_bound",
+          "OctoberRecovery.Rank.vacuum_bound"
+        ],
+        [
+          "YM.Next.Rank.determinant",
+          "OctoberRecovery.Rank.determinant"
+        ],
+        [
+          "YM.Holder.finite_lip",
+          "OctoberRecovery.Chronological.finite_lip"
+        ],
+        [
+          "YM.PhysicalNext.Repeat.Muse.Contest.track",
+          "YM.PhysicalNext.Repeat.Muse.Contest.OctoberInverse.track"
+        ],
+        [
+          "YM.PhysicalNext.Repeat.Muse.Contest.one",
+          "YM.PhysicalNext.Repeat.Muse.Contest.OctoberInverse.one"
+        ],
+        [
+          "YM.FullVolume.Amp.Rally.payable",
+          "YM.FullVolume.Amp.Rally.OctoberInverse.payable"
+        ],
+        [
+          "YM.PhysicalNext.Repeat.Rain.glazing",
+          "YM.PhysicalNext.Repeat.Rain.OctoberRecovery.interval_offering"
+        ]
+      ]
+    }
+  }
+}
