@@ -47,3 +47,5 @@ python3 -B check_ward_mixed_independent.py
 The four replays recompute the quantities and compare them with the archived receipts. Operator and AI attribution follow issue #85. A separate Codex reviewer reconstructed the center calculation using the second prime and checked the passage to real Haar integration. [AI scope review](ward_resultant_scope_review.md)
 
 [Independent mixed-mass receipt](ward_mixed_independent.jsonl) · [Endpoint and sampler scope review](endpoint_bounded_ward_scope_review.md)
+
+All these elementary marks have finite absolute moments of order $p<5/4$ for $p>0$. The exterior-independent patch theorem and its one-link Haar-refresh minorization control the positive three-mass envelope. The local fermion force has an optimal weak second-moment tail and uniformly bounded subquadratic moments along the proved logarithmic-running interval. [Patch proof](patch_moments.md) · [Force proof and applicable mass interval](local_fermion_force.md)
