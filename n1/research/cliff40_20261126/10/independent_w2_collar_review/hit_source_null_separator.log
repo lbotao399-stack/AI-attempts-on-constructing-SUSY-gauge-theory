@@ -1,0 +1,4 @@
+F(w=1) 571/260 F(w=2) 112/51
+exact remote-bond Schur derivatives -1/25350 -1/7803
+correct common-denominator mixed response -1/26520
+fake endpoints-only projection gives zero (not the full observable)

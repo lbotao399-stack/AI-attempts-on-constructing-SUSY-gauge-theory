@@ -1,0 +1,3 @@
+separator mixture: local covariance 0, full covariance 1/15, product-width bound 1/15
+independent sites: full covariance 0, local gate plus same denominator 1/2, renormalized 1
+omit signed overlap: numerator product -1/4; restored to 0

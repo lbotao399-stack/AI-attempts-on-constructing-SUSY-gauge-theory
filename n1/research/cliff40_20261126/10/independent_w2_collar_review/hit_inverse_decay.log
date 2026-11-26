@@ -1,0 +1,7 @@
+F(w=1) 571/260 F(w=2) 112/51
+exact remote-bond Schur derivatives -1/25350 -1/7803
+correct common-denominator mixed response -1/26520
+fake endpoints-only projection gives zero (not the full observable)
+chain w 1 q 1/2 exact |dSchur/dw| 1/25350 legal analytic bound 3/256
+chain w 2 q 3/4 exact |dSchur/dw| 1/7803 legal analytic bound 6561/8192
+endpoint finite expansion: exact read prefix agrees through j=7, remote bond first affects j=8 by 3/65536
