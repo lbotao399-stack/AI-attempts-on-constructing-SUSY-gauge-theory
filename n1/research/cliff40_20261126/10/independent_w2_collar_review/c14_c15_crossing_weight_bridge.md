@@ -1,6 +1,6 @@
 # C14 crossing attenuation to the C15 marked signed collar
 
-Conditional quantitative bridge, not a proof of an actual average-sign bound. It uses the [physical reduced massless Wilson singular-gap gate](c14_sharper_spectral_flow_gate.md), not the compressed W2 inverse, and the [fixed-base sign collar](pfaffian_orientation_collar.md). The comparisons apply only if the signed amplitude is in fact the same oriented, endpoint-mass Pfaffian in the target W5 conditional expectation. A global thermal signed partition bound and a local conditional bound are different inputs.
+Conditional quantitative bridge, not a proof of an actual average-sign bound. It uses the [physical reduced massless Wilson singular-gap gate](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/262feedb2d12e8ae6676dddfa031e02259bdeffa/n1/research/shaoyang-verified-evidence-20261126/C14/c14_sharper_spectral_flow_gate.md), not the compressed W2 inverse, and the [fixed-base sign collar](pfaffian_orientation_collar.md). The comparisons apply only if the signed amplitude is in fact the same oriented, endpoint-mass Pfaffian in the target W5 conditional expectation. A global thermal signed partition bound and a local conditional bound are different inputs.
 
 ## Pointwise finite attenuation and the correct event
 
