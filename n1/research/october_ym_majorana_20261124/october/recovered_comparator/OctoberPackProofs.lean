@@ -12,7 +12,7 @@ private def library (moduleName : Name) : Bool :=
    `ProofWidgets, `ImportGraph, `LeanSearchClient, `Plausible, `Cli].any
     (·.isPrefixOf moduleName)
 
-private def pairsFromVerdict (lines : List String) : CommandElabM (Std.HashMap Name Name) := do
+private def pairsFromVerdict (count : Nat) (lines : List String) : CommandElabM (Std.HashMap Name Name) := do
   let mut pairs := {}
   let mut proofs : NameSet := {}
   for line in lines do
@@ -23,15 +23,20 @@ private def pairsFromVerdict (lines : List String) : CommandElabM (Std.HashMap N
         throwError "Duplicate replacement: {line}"
       pairs := pairs.insert original.toName proof.toName
       proofs := proofs.insert proof.toName
-  unless pairs.size == 37 do throwError "Expected the 37-body kernel verdict"
+  unless pairs.size == count do throwError "Expected {count} distinct replacement pairs"
   return pairs
 
 run_cmd do
   let some verdict ← IO.getEnv "OCTOBER_KERNEL_VERDICT" | throwError "Missing kernel verdict path"
   let some target ← IO.getEnv "OCTOBER_PACKED_OBJECT" | throwError "Missing output object path"
   if ← System.FilePath.pathExists target then throwError "Output object already exists"
-  let replacements ← pairsFromVerdict ((← IO.FS.readFile verdict).splitOn "\n")
-  let imported ← liftIO <| importModules #[{module := `OctoberJoint36Replay}, {module := `OctoberMeadowCashier}] {}
+  let selection := (← IO.getEnv "OCTOBER_PACK_SUITE").getD "37"
+  let (count, imports) : Nat × Array Import ← match selection with
+    | "37" => pure (37, #[{module := `OctoberJoint36Replay}, {module := `OctoberMeadowCashier}])
+    | "39" => pure (39, #[{module := `OctoberJoint39Replay}])
+    | _ => throwError "Unknown October kernel suite: {selection}"
+  let replacements ← pairsFromVerdict count ((← IO.FS.readFile verdict).splitOn "\n")
+  let imported ← liftIO <| importModules imports {}
   let env := imported.setExporting false
   -- The committee exporter emits each inductive together with every recursor
   -- belonging to its mutual block, including recursors unused by the roots.

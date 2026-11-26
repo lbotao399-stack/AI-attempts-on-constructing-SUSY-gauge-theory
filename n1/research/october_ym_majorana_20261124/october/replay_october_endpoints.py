@@ -273,11 +273,36 @@ JOINT37_DECLARATIONS = JOINT36_DECLARATIONS | {
     "OctoberMeadowCashier": ("OctoberRecovery.uniform_weighted_tail", "OctoberRecovery.cashier", "cashier"),
     "OctoberJoint37Replay": (),
 }
+JOINT38_DECLARATIONS = JOINT37_DECLARATIONS | {
+    "OctoberDominatedSlots": ("dominated_slots", "limits"),
+    "OctoberJoint38Replay": (),
+}
+JOINT39_DECLARATIONS = JOINT38_DECLARATIONS | {
+    "OctoberSupportPrice": ("transfer_price", "transfer_price_iff", "cover_le_full", "at_deviation", "exceeded"),
+    "OctoberJoint39Replay": (),
+}
+PHASE_DECLARATIONS = {
+    "OctoberPhaseTrains": ("character_train", "prepared_reading", "character_distance"),
+    "OctoberPhaseMoments": ("all_phase_bounds", "phase_edge"),
+    "OctoberPhaseRatio": ("phase_moment_ratio",),
+    "OctoberJointPhaseError": ("joint_phase_error",),
+}
+PROBABILITY_DECLARATIONS = {
+    "OctoberFundedMaker": ("funded_maker",),
+    "OctoberProbabilityForms": ("positive_reflected_weight", "collision_budget"),
+    "OctoberNestedChess": ("common_cut_copy", "nested_cell_price"),
+}
+MIXTURE_DECLARATIONS = PHASE_DECLARATIONS | {
+    "OctoberDirectionalReadings": ("directional_reading",),
+    "OctoberUniformTrainBound": ("uniform_train_bound",),
+}
 JOINT_RECEIPTS = {
     "OctoberJoint32Replay": "october_joint32_replay.json",
     "OctoberJoint35Replay": "october_joint35_replay.json",
     "OctoberJoint36Replay": "october_joint36_replay.json",
     "OctoberJoint37Replay": "october_joint37_replay.json",
+    "OctoberJoint38Replay": "october_joint38_replay.json",
+    "OctoberJoint39Replay": "october_joint39_replay.json",
 }
 FINITE_REPLAYS = {"OctoberHaarReplay", "OctoberChronologicalReplay"} | JOINT_RECEIPTS.keys()
 JOINT_STATIONARY_DECLARATIONS.update(MEASUREMENT_DECLARATIONS)
@@ -417,11 +442,21 @@ def main():
                        help="Check the original October supplier together with the other thirty-five proof replacements")
     suite.add_argument("--joint-37", action="store_true",
                        help="Include the weighted tail estimate used in the original October compact gauge step")
+    suite.add_argument("--joint-38", action="store_true",
+                       help="Check the fixed-parameter dominated source estimate inside the compact step")
+    suite.add_argument("--joint-39", action="store_true",
+                       help="Include the sharp cover surcharge on regular-address deviations")
+    suite.add_argument("--positive-preparation", action="store_true",
+                       help="Check the same-family Maker, positive Wilson form and two-grid chessboard estimates")
+    suite.add_argument("--phase-mixtures", action="store_true",
+                       help="Check directional moment ratios and uniform train bounds on the October resolution")
+    suite.add_argument("--phase-preparation", action="store_true",
+                       help="Recover finite phase readings through unselected Wilson train moments")
     suite.add_argument("--activity-readings", action="store_true",
                        help="Check the normalized regular and forced activity readings")
     suite.add_argument("--replacement-controls", action="store_true",
                        help="Run the replacement replay on a two-root example and two negative controls")
-    parser.add_argument("--through", choices=tuple(DECLARATIONS | PUBLIC_WILSON_DECLARATIONS | FULL_DECLARATIONS | TRANSPORT_DECLARATIONS | JOINT_STATIONARY_DECLARATIONS | JOINT37_DECLARATIONS | INVERSE_SHOOTING_DECLARATIONS | COMPACT_RESET_DECLARATIONS | FINITE_HAAR_DECLARATIONS | STATIONARY_DECLARATIONS | READING_DECLARATIONS | CONTROL_DECLARATIONS),
+    parser.add_argument("--through", choices=tuple(DECLARATIONS | PUBLIC_WILSON_DECLARATIONS | FULL_DECLARATIONS | TRANSPORT_DECLARATIONS | JOINT_STATIONARY_DECLARATIONS | JOINT39_DECLARATIONS | INVERSE_SHOOTING_DECLARATIONS | COMPACT_RESET_DECLARATIONS | FINITE_HAAR_DECLARATIONS | STATIONARY_DECLARATIONS | PHASE_DECLARATIONS | PROBABILITY_DECLARATIONS | MIXTURE_DECLARATIONS | READING_DECLARATIONS | CONTROL_DECLARATIONS),
                         help="Save a verified prefix through this module for a later --resume")
     parser.add_argument("--resume", action="store_true",
                         help="Continue an interrupted replay after verifying its completed prefix")
@@ -453,7 +488,7 @@ def replay(args, source, review, out):
         raise RuntimeError(f"Unexpected October toolchain: {version}")
     base = lake("printenv", "LEAN_PATH")
     uses_review = not (args.field_transport or args.replacement_controls or args.stationary or
-                       args.activity_readings or args.finite_haar or args.inverse_shooting or args.compact_reset)
+                       args.activity_readings or args.phase_preparation or args.positive_preparation or args.phase_mixtures or args.finite_haar or args.inverse_shooting or args.compact_reset)
     search_paths = [str(out), str(review), base] if uses_review else [str(out), base]
     env["LEAN_PATH"] = os.pathsep.join(search_paths)
     record = {"lean": version, "status": "running", "review_modules": {}, "exercises": {}}
@@ -482,6 +517,16 @@ def replay(args, source, review, out):
         record["suite"] = "joint-36"
     if args.joint_37:
         record["suite"] = "joint-37"
+    if args.joint_38:
+        record["suite"] = "joint-38"
+    if args.joint_39:
+        record["suite"] = "joint-39"
+    if args.phase_mixtures:
+        record["suite"] = "phase-mixtures"
+    if args.positive_preparation:
+        record["suite"] = "positive-preparation"
+    if args.phase_preparation:
+        record["suite"] = "phase-preparation"
     if args.activity_readings:
         record["suite"] = "activity-readings"
     if args.replacement_controls:
@@ -529,6 +574,16 @@ def replay(args, source, review, out):
         modules = JOINT36_DECLARATIONS
     if args.joint_37:
         modules = JOINT37_DECLARATIONS
+    if args.joint_38:
+        modules = JOINT38_DECLARATIONS
+    if args.joint_39:
+        modules = JOINT39_DECLARATIONS
+    if args.phase_mixtures:
+        modules = MIXTURE_DECLARATIONS
+    if args.positive_preparation:
+        modules = PROBABILITY_DECLARATIONS
+    if args.phase_preparation:
+        modules = PHASE_DECLARATIONS
     if args.activity_readings:
         modules = READING_DECLARATIONS
     if args.replacement_controls:
@@ -588,11 +643,15 @@ def replay(args, source, review, out):
             namespace = {"TwoClusterOPE": "YM.OctoberReview", "OctoberTraceWordGram": "YM.OctoberReview",
                          "ScalarOPEWithSpectators": "YM.OctoberReview", "SU2Dimension": "YM.OctoberReview",
                          "FundedTrueSteps": "YM.PhysicalNext.Repeat",
+                         "OctoberSupportPrice": "YM.PhysicalNext.Repeat.Meadow.OctoberRecovery",
+                         "OctoberDominatedSlots": "YM.PhysicalNext.Repeat.Meadow.OctoberRecovery",
                          "OctoberMeadowCashier": "YM.PhysicalNext.Repeat.Meadow",
                          "OctoberRallyPicard": "YM.FullVolume.Amp.Rally.OctoberInverse",
                          "OctoberInverseTrialDistance": "YM.PhysicalNext.Repeat.Muse.Contest.OctoberInverse",
                          "OctoberInverseTrialUniqueness": "YM.PhysicalNext.Repeat.Muse.Contest.OctoberInverse"
                          }.get(name, "OctoberRecovery")
+            if name in MIXTURE_DECLARATIONS or name in PROBABILITY_DECLARATIONS:
+                namespace = "YM.OctoberReview"
             if name in ("OctoberCompactOffering", "OctoberCompactDescent", "OctoberCompactGaugeStep"):
                 namespace = "YM.PhysicalNext.Repeat.Rain.OctoberRecovery"
             if set(reports) != {f"{namespace}.{d}" for d in declarations}:

@@ -1,0 +1,200 @@
+{
+  "status": "passed",
+  "submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "lean": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "source_objects": {
+    "submission": {
+      "objects": 9470,
+      "manifest_sha256": "3ae3f2a344341cb257af73d0c9c78f2aba2e98e6a7b95b37d098dbd854353137"
+    },
+    "committee": {
+      "objects": 43,
+      "manifest_sha256": "d37e55de3692d0bde7678d11ffb3b8b6a6c6dd9f1073f420c7b62c7662b91d89"
+    }
+  },
+  "joint37_receipt_sha256": "9c16d6dea74f35404c00aa00766a8b6d2a44f6b60089518672dd5be4fb4db65a",
+  "kernel_replacement_source_sha256": "fd5aae380b48ab15946e334758314e62ecbb3c50baa3a7cdaaee264cad3e67ca",
+  "kernel": {
+    "declarations": 100500,
+    "external": 14441,
+    "replaced": 38,
+    "aliases": 0
+  },
+  "runtime": {
+    "exit": 0,
+    "elapsed_seconds": 1286.1,
+    "peak_rss_kib": 4706176
+  },
+  "modules": {
+    "OctoberDominatedSlots": {
+      "source_sha256": "9b96b63c83e2fea4f2e2e356678520ee544a3cc73928cf463699c17f45a79f75",
+      "log_sha256": "aa0077180c9c175cdb754b771c3324e9644a2bb4b63adfb0715e68c5fbe954c9",
+      "object_sha256": "42811056c382c44e24684a1b2cdb801f1420dabd83def2964acfb6e56d378a46"
+    },
+    "OctoberJoint38Replay": {
+      "source_sha256": "4b63cb6d3899e928e510e7ca1fb12c748751be2bfabe71b52ac623de4020c5eb",
+      "log_sha256": "2947d8a35c7a08c24cbc6ef3b9f57b69b967e6a1eba7e199d16bf2064d4a505f",
+      "object_sha256": "db25cbd93632b22568ab8f50b7d457cc28f0e82467707590b026d37f2e7f58a5",
+      "kernel": {
+        "declarations": 100500,
+        "external": 14441,
+        "replaced": 38,
+        "aliases": 0
+      },
+      "matched_originals": [
+        [
+          "YangMills.jointExistence",
+          "OctoberRecovery.joint"
+        ],
+        [
+          "YangMills.constructed",
+          "OctoberRecovery.detailed_construction"
+        ],
+        [
+          "YangMills.su2Simple",
+          "OctoberRecovery.su2_simple"
+        ],
+        [
+          "YangMills.su2Theory",
+          "OctoberRecovery.su2_theory"
+        ],
+        [
+          "YM.Nonperturbative.existence",
+          "OctoberRecovery.analytic_existence"
+        ],
+        [
+          "YM.Nonperturbative.continuum",
+          "OctoberRecovery.continuum"
+        ],
+        [
+          "YM.Nonperturbative.continuum_with_position_tests",
+          "OctoberRecovery.continuum_with_position_tests"
+        ],
+        [
+          "YM.Contacts.Solstice.celestial",
+          "OctoberRecovery.celestial"
+        ],
+        [
+          "YM.Pert.Position.finite_leading",
+          "OctoberRecovery.finite_leading"
+        ],
+        [
+          "YM.Pert.Position.normalized_four",
+          "OctoberRecovery.normalized_four"
+        ],
+        [
+          "YM.Pert.Parity.parityEndpoint",
+          "OctoberRecovery.parityEndpoint"
+        ],
+        [
+          "YM.Pert.Parity.low_read",
+          "OctoberRecovery.low_read"
+        ],
+        [
+          "YM.Pert.Asymptotics.comparison",
+          "OctoberRecovery.regulator_comparison"
+        ],
+        [
+          "YM.SharpGram.habitat",
+          "OctoberRecovery.Sharp.habitat"
+        ],
+        [
+          "YM.SharpGram.inletFirst",
+          "OctoberRecovery.Sharp.inlet"
+        ],
+        [
+          "YM.SharpGram.outletFirst",
+          "OctoberRecovery.Sharp.outlet"
+        ],
+        [
+          "YM.Independent.Core.point",
+          "OctoberRecovery.core_point"
+        ],
+        [
+          "YMReview.Acceptance.combined_acceptance",
+          "OctoberRecovery.combined"
+        ],
+        [
+          "YMReview.OPE.constructed",
+          "OctoberRecovery.ope"
+        ],
+        [
+          "YM.Stationary.haloRate",
+          "OctoberRecovery.Stationary.haloRate"
+        ],
+        [
+          "YM.Stationary.poleSpin",
+          "OctoberRecovery.Stationary.momentum_pole"
+        ],
+        [
+          "YM.Stationary.pouring",
+          "OctoberRecovery.Stationary.pouring"
+        ],
+        [
+          "YM.Independent.constructionRun",
+          "OctoberRecovery.source_run_selection"
+        ],
+        [
+          "YMReview.Acceptance.accepted_of_source",
+          "OctoberRecovery.accepted_from_source_witness"
+        ],
+        [
+          "YM.Stationary.absoluteGeode",
+          "OctoberRecovery.Stationary.absoluteGeode"
+        ],
+        [
+          "YM.Next.Rank.integral_budget",
+          "OctoberRecovery.Rank.integral_budget"
+        ],
+        [
+          "YM.Next.Rank.Axial.charged_integral",
+          "OctoberRecovery.Axial.charged_integral"
+        ],
+        [
+          "YM.Next.Rank.Axial.elimination",
+          "OctoberRecovery.Axial.elimination"
+        ],
+        [
+          "YM.Next.Rank.numerator",
+          "OctoberRecovery.Rank.numerator"
+        ],
+        [
+          "YM.Next.Rank.vacuum_bound",
+          "OctoberRecovery.Rank.vacuum_bound"
+        ],
+        [
+          "YM.Next.Rank.determinant",
+          "OctoberRecovery.Rank.determinant"
+        ],
+        [
+          "YM.Holder.finite_lip",
+          "OctoberRecovery.Chronological.finite_lip"
+        ],
+        [
+          "YM.PhysicalNext.Repeat.Muse.Contest.track",
+          "YM.PhysicalNext.Repeat.Muse.Contest.OctoberInverse.track"
+        ],
+        [
+          "YM.PhysicalNext.Repeat.Muse.Contest.one",
+          "YM.PhysicalNext.Repeat.Muse.Contest.OctoberInverse.one"
+        ],
+        [
+          "YM.FullVolume.Amp.Rally.payable",
+          "YM.FullVolume.Amp.Rally.OctoberInverse.payable"
+        ],
+        [
+          "YM.PhysicalNext.Repeat.Rain.glazing",
+          "YM.PhysicalNext.Repeat.Rain.OctoberRecovery.interval_offering"
+        ],
+        [
+          "YM.PhysicalNext.Repeat.Meadow.cashier",
+          "YM.PhysicalNext.Repeat.Meadow.OctoberRecovery.cashier"
+        ],
+        [
+          "YM.PhysicalNext.Repeat.Meadow.limits",
+          "YM.PhysicalNext.Repeat.Meadow.OctoberRecovery.limits"
+        ]
+      ]
+    }
+  }
+}

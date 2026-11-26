@@ -1,0 +1,64 @@
+{
+  "lean": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "status": "passed",
+  "review_modules": {},
+  "exercises": {
+    "OctoberFundedMaker": {
+      "source_sha256": "523990ac430265a8385ab197c6b081112499f5e265532e23bc60a9281a513f22",
+      "exit": 0,
+      "log_sha256": "92d298a755fdbd0d78f00016d325204947eb55468973a59af3e82d2dfda27db8",
+      "axioms": {
+        "YM.OctoberReview.funded_maker": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "5b781376c41d898b653f2b975e70dae487672e1d6d6003bc74d284c43258c50b"
+    },
+    "OctoberProbabilityForms": {
+      "source_sha256": "de7bcab1858218fa3e849fc457f2f13f6a37e1efcd2f88a749e733618c9b1310",
+      "exit": 0,
+      "log_sha256": "1b253bee904512e49b8fa9545f0b3cd3c17429f3c8d6b13fdc100367e8e0fe76",
+      "axioms": {
+        "YM.OctoberReview.positive_reflected_weight": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YM.OctoberReview.collision_budget": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "ae397abdd8fa58642e909c7bebbef9e04382005f390faf7f9ff8f6f42635d970"
+    },
+    "OctoberNestedChess": {
+      "source_sha256": "20a762f77c373a370286a4dd82e070df184b258faa6b359c74b62458766273f2",
+      "exit": 0,
+      "log_sha256": "30f963225d4ab3b738647c26d1e2a39183a94088254e075934e8b3d3a34cdbb9",
+      "axioms": {
+        "YM.OctoberReview.common_cut_copy": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YM.OctoberReview.nested_cell_price": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "b3404ede77a15e983b5b9a1c8d14697f8a5164efeb272352a767f60153cd8233"
+    }
+  },
+  "suite": "positive-preparation",
+  "source_manifest_sha256": "7b4aefb2b7554495342c87ae9123e3e4137d02f0c03a08ed3eefe5988f4d9329",
+  "submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "runtime": {
+    "exit": 0,
+    "elapsed_seconds": 348.4,
+    "peak_rss_kib": 5987888
+  }
+}

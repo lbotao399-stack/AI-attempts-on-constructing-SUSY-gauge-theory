@@ -1,0 +1,33 @@
+# Independent review of the October support-price conversion
+
+OpenAI Codex, independent AI scope review for Li Botao, on the October submission `3456e5e75cf8d4cd558955a5c7638fba2d68f464`. Fix its budget $X$ and regular listing $P$. At address $i$, write $c_i$ for the cover number of its listed support at radius $X.B$. The input `SumBudget` charges $e^{X.\mathrm{supportExponent}\,c_i}d_i$ globally; the output `early` charges $r_i d_i e^{(X.\mathrm{supportExponent}+3)c_i}$ at the original anchor. All coordinates in these prices are nonnegative. [Original early definition](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/AnalyticBridge/VERIFIED_RESET_STEP/Quotes.lean) · [Input mass](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/RG/Masks.lean)
+
+For $M\ge0$, the conversion from every input budget $z$ to early price $Mz$ holds precisely when $r_i e^{3c_i}\le M$ at every address. Multiplying the coordinate inequalities by their nonnegative input masses and restricting the sum to one anchor proves sufficiency. For necessity fix $i$, set $d_i=1$ and all other entries to zero. The exact input total is $z=e^{X.\mathrm{supportExponent}\,c_i}>0$. Reading the output budget at this address's anchor gives $r_i e^{(X.\mathrm{supportExponent}+3)c_i}\le Mz$. Division by $z$ gives the required inequality. Repeated addresses do not affect the single-coordinate test. This is an equivalence on the cone of all nonnegative budget data. A specified family of physical source deviations can impose extra restrictions on the data it realizes. The theorem `transfer_price_iff` checks both directions in Lean. [Formal proof](OctoberSupportPrice.lean)
+
+For multipliers $0\le r_{mi}\le e^{-3c_i}$ the same choice $M=1$ gives the deviation tolerance $a/2$ at every period and for every support. At a reference parameter $x$, the sequence $r_{mi}$ must also tend to zero at each address, and the derivative majorants of the reference reading must be summable. Once the reference price is at most $a/2$, a comparison reading at $y$ with deviation at most $a/2$ contributes at most another $a/2$. For every allowed signed multiplier at that $(m,y)$, the per-address bound is $r_{mi}(f_i+d_i)$. The displayed tolerance is in the source's deviation relation. Its conversion to a neighborhood in the real parameter uses the modulus of `Compared.deviation_at` for the given torus and family. Compactness takes the largest threshold over finitely many neighborhoods at that fixed period. Regularity at $y$ is supplied separately by `exceeded`'s original hypotheses. [Deviation proof](OctoberSupportPrice.lean) · [Compactness input](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Meadow/Loft.lean)
+
+The reference onset need not be uniform over periods. Already on the scalar budget data choose singleton supports, so $c_i=1$, and at period label $N$ put the entire input mass one at address $i=N$. Set $r_{mi}=e^{-3}\mathbf1_{m\le i}$. At each fixed address this sequence eventually vanishes. Its cap is one on every period. Yet for every $m$ and every $N\ge m$, the attenuated early price at the active anchor is exactly one. Uniform onset over varying periods therefore requires an additional uniform condition on the reference tails. The original unattenuated moving-mask estimate recovered by `exceeded` takes $M=\exp[3\,\mathrm{coverNumber}(X.B,\mathrm{univ})]$, which can itself depend on the period. [Reference dominated convergence](OctoberDominatedSlots.lean) · [Reconstructed neighborhood theorem](OctoberSupportPrice.lean)
+
+## Compiled providers and public reachability
+
+The original provider is `Meadow/Blox.lean`. Its `Meadow.exceeded` proof directly uses `Meadow.limits` and `Yearling.bounty`. The recovered `exceeded` body instead calls `OctoberRecovery.cover_le_full` and `OctoberRecovery.at_deviation`. The latter calls `OctoberRecovery.dominated_slots` and `OctoberRecovery.transfer_price`. I checked these six exact Lean-name references in compiled proof bodies and verified their absence from the corresponding declaration types. The separate converse theorem `transfer_price_iff` also directly calls `transfer_price`. [Original provider](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Meadow/Blox.lean) · [Recovered provider](OctoberSupportPrice.lean)
+
+The 38-body transcript checks 100,500 project declarations and 14,441 external dependencies with zero aliases. Keeping that map fixed, I changed only the proof assigned to `Meadow.exceeded` in the graph of compiled declarations. The entries below are shortest path lengths, with the public roots ordered by joint existence, combined acceptance and OPE. A dash means unreachable from every one of the three roots.
+
+| Destination | Verified 38-body map | With `exceeded` replaced |
+|---|---|---|
+| `Meadow.exceeded` | 14, 13, 14 | 14, 13, 14 |
+| `OctoberRecovery.exceeded` | — | 15, 14, 15 |
+| `Meadow.limits` | 15, 14, 15 | — |
+| `OctoberRecovery.limits` | 16, 15, 16 | — |
+| `OctoberRecovery.dominated_slots` | 17, 16, 17 | 17, 16, 17 |
+| `OctoberRecovery.at_deviation` | — | 16, 15, 16 |
+| `OctoberRecovery.transfer_price` | — | 17, 16, 17 |
+
+Among the 9,556 compiled objects in the import closure, the only direct reader of `Meadow.limits` in the 38-body graph is `Meadow.exceeded`. Replacing the latter leaves zero direct readers of the former. Each public root reaches 19 assigned originals under either map. In each reachable set `Meadow.exceeded` takes the place of `Meadow.limits`. The union over the three roots contains 21 assigned originals, with 18 in their intersection. The union and intersection of references across duplicate declarations give identical answers to all the queries. The joint kernel replay starts with every assigned original and can therefore certify substitutions that the three public roots no longer reach. [Compiled graph and transcripts](support_price_routes.json) · [Graph checker](check_support_price_routes.py)
+
+The graph comparison can be reproduced using the native exact-name reader from the [35-body audit](joint35_dependency_routes.md), the public joint-37 exercise directory and a directory containing `OctoberDominatedSlots.olean` and `OctoberSupportPrice.olean`:
+
+```sh
+python3 -B check_support_price_routes.py . "$submission" "$committee" "$joint37" "$supplements" "$reader" paths.json --joint38-log "$joint38/OctoberJoint38Replay.log"
+```

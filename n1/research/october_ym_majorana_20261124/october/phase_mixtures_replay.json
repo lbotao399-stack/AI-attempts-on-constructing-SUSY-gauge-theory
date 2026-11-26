@@ -1,0 +1,108 @@
+{
+  "lean": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "status": "passed",
+  "review_modules": {},
+  "exercises": {
+    "OctoberPhaseTrains": {
+      "source_sha256": "85d5e9c456145b5242f1fe6b3d5f3b3389a109b69c4c63b19d97f982a2df5732",
+      "exit": 0,
+      "log_sha256": "8632284664ab2ddb9a3bf2c94c08f2d41e02fa09de292d494705e59423f354b7",
+      "axioms": {
+        "YM.OctoberReview.character_train": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YM.OctoberReview.prepared_reading": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YM.OctoberReview.character_distance": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "f9fa913afae1a40fa29fac102e3fe80f0902e15ff4e58b032b50f4fc4953f127"
+    },
+    "OctoberPhaseMoments": {
+      "source_sha256": "025e5d4e1cf4dc68ba40b8b9d495079034570dd681e4df7bb60e1356bd2f44a0",
+      "exit": 0,
+      "log_sha256": "6cc23293d2d1b325be3ef0f9460ee0c1366d49c5f2a2cc62102926e4efe384c9",
+      "axioms": {
+        "YM.OctoberReview.all_phase_bounds": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "YM.OctoberReview.phase_edge": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "ddfa384d2faea2d042789a07c8c2bf7d986d8a9aeb5fd4ad56fb9200444dffaf"
+    },
+    "OctoberPhaseRatio": {
+      "source_sha256": "ff6b4d1edc2fa95232d1b47ac76e36a7a08105f74388a7ac9a6a63e6cdc5e2da",
+      "exit": 0,
+      "log_sha256": "0c32747939df41c5b1bb0135b8275c2f7e571a59afbf0262b31a2d8e69fe8911",
+      "axioms": {
+        "YM.OctoberReview.phase_moment_ratio": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "b9989f6413d5471dcf4dae537d85247c942be9c6396c212c191520d1b232e62f"
+    },
+    "OctoberJointPhaseError": {
+      "source_sha256": "d894988a7b0fae7dad3e0826515cf81d79a7e11e1207ea6a760acd62f3e2c7a3",
+      "exit": 0,
+      "log_sha256": "221b25a2b6ce69b1ae6d041ee115e7b3dad84fb851f393aca71bbcf7461ba0cc",
+      "axioms": {
+        "YM.OctoberReview.joint_phase_error": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "b4187a8a51ecf992598e266d07858cea5fc065899251d49d06f5543ff993df1a"
+    },
+    "OctoberDirectionalReadings": {
+      "source_sha256": "5ce0e22054b48725e888c4d601e1b789e68e0090c0d88d2a3c0c77d950f9b079",
+      "exit": 0,
+      "log_sha256": "39d324f5c568e833aae8c8c493c9739348ffddcd4c157f3f6dae072ea93849b5",
+      "axioms": {
+        "YM.OctoberReview.directional_reading": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "fdb71a5568dcc9a7202d4db60842410088b48c56c7279125dc6d2649dcc7fda0"
+    },
+    "OctoberUniformTrainBound": {
+      "source_sha256": "7022da6b726386411acb3e6e8132a57e1ebee932bb417a0096b5bb14c7f1b231",
+      "exit": 0,
+      "log_sha256": "d9c9d81855b184db1bae2fe44e7a83b6fea663ff4eb68fb29b7836921d85d6f7",
+      "axioms": {
+        "YM.OctoberReview.uniform_train_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "05817168c013434b43a96fbd0242c5cfe12f1afff2e12691c211e9b2b002ab56"
+    }
+  },
+  "suite": "phase-mixtures",
+  "source_manifest_sha256": "7b4aefb2b7554495342c87ae9123e3e4137d02f0c03a08ed3eefe5988f4d9329",
+  "submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "runtime": {
+    "exit": 0,
+    "elapsed_seconds": 399.2,
+    "peak_rss_kib": 2169024
+  }
+}

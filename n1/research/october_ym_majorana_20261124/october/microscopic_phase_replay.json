@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "source": "OctoberFundedPositionJets.lean",
+  "source_sha256": "344e6848d968e5d3ac9a0e786c531034602dcadf1bc337d7334a09c6f87e22d9",
+  "object_sha256": "306ae1e1799d67c689e62777ca53b9b1675f1536af9feaaa4747bda4fefea568",
+  "log_sha256": "83589403df71a0a2b7f4373691a77ac5fcc2f4feb372060d63db0392071f3a22",
+  "axiom_report": "'YM.OctoberReview.funded_position_jet_root' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "lean": "4.32.0",
+  "runtime": {
+    "exit": 0,
+    "elapsed_seconds": 137.1,
+    "peak_rss_kib": 5972288
+  },
+  "comparison": "Fresh upstream-only build matches the separate checked object and log byte for byte."
+}

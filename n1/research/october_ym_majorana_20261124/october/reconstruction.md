@@ -1,5 +1,16 @@
 # The October pure Wilson construction and its SU(2) specialization
 
+The October committee’s original exporter and default-kernel Comparator accepted a standalone proof module for all three frozen targets. The public closure uses 21 of the 39 jointly checked replacements, 95,587 project declarations and 1,468 pinned library imports. The recovered module includes original lower proof bodies. [Verdict for the three statements](recovered_comparator/packed-39-verdict.txt) · [Reproduction and hashes](recovered_comparator/README.md#standalone-proof-object)
+
+On the unweighted periodic Wilson tori, joint measurements of bounded whole-word averages recover the entire original character probability. In an individual prescribed phase the prepared positive Wilson laws also give every original normalized one-site position difference uniformly on separated compact sets. The choice of mass for transferring microscopic derivatives to the heavy adjoint ensemble includes the additional large-side suppression. [Unweighted phase distribution](empirical_character_measure.md) · [Microscopic derivative estimate](microscopic_phase_derivatives.md) · [Independent derivative review](microscopic_phase_derivatives_review.md)
+
+
+On the original funded Wilson tori one sequence of positive probabilities recovers all the registered separated correlations of any chosen October phase, uniformly on compact position sets. Its boundary factor lives outside a growing central box. It preserves finite reflection positivity and the exact conditional Wilson action inside. Conditioning on a gauge-invariant reflected event gives the same central expectations. Arbitrary probability mixtures on the same character resolution have the same realization. [Construction](compact_phase_preparation.md) · [Same-run Lean checks](positive_preparation_replay.json) · [Exact conditioning](phase_conditioning_on_two_links.md) · [Mixed readings](phase_mixture_measurements.md) · [Independent scope review](compact_phase_preparation_review.md)
+
+Lean accepted 39 simultaneous proof substitutions in the October construction, checking 100,504 project declarations and 14,441 external dependencies with zero duplicate aliases. The preceding 38-body replay checked 100,500 declarations. The three public roots reach the new cover-price supplier through the original gauge step. For nonnegative multipliers the support estimate for all source budgets is equivalent to the pointwise bound with the original exponential cover price. [39-body verdict](october_joint39_verdict.txt) · [38-body verdict](october_joint38_verdict.txt) · [Exact price and compiled routes](support_price_review.md)
+
+Finite Wilson reflection forms recover simultaneous separated readings from any prescribed October phase. Ratios of consecutive Wilson moments determine the attained minimum joint squared error for any proposed readings. The same heavy-gluino trajectory reproduces these bosonic ratios. [Calculation](phase_preparation.md) · [Seven Lean declarations](phase_preparation_replay.json) · [Separate AI review](phase_preparation_review.md)
+
 The committee's unmodified Comparator accepted all three frozen October statements from one standalone proof object. Its effective project closure contains 95,583 declarations, including 20 reached replacements from the simultaneous 37-body replay. The default kernel used the original three-axiom policy. [Packing and replay](recovered_comparator/README.md#standalone-proof-object) · [Verdict](recovered_comparator/packed-verdict.txt)
 
 Complete thermal lines covering a fraction $(2\lfloor N/2\rfloor/N)^3/2$ of an original side-$N$ lattice can be integrated with all exterior fields and source contacts retained. The gauge-dependent vacuum logarithm costs at most $9e^{103}/(2^N-1)$ per line in the original growing derivative order and cover price. The three induced source and exterior kernels have endpoint bounds $(3/2)9^j e^{103}$ for $j=0,1,2$ exterior hops. [Thermal partial integral](thermal_line_integration.md) · [Independent AI review](thermal_line_integration_review.md)
@@ -40,6 +51,11 @@ python3 replay_october_endpoints.py "$submission" "$committee" "$out/inverse" --
 python3 replay_october_endpoints.py "$submission" "$committee" "$out/compact-reset" --compact-reset
 python3 replay_october_endpoints.py "$submission" "$committee" "$out/joint36" --joint-36
 python3 replay_october_endpoints.py "$submission" "$committee" "$out/joint37" --joint-37
+python3 replay_october_endpoints.py "$submission" "$committee" "$out/joint38" --joint-38
+python3 replay_october_endpoints.py "$submission" "$committee" "$out/joint39" --joint-39
+python3 replay_october_endpoints.py "$submission" "$committee" "$out/phase" --phase-preparation
+python3 replay_october_endpoints.py "$submission" "$committee" "$out/positive" --positive-preparation
+python3 replay_october_endpoints.py "$submission" "$committee" "$out/mixtures" --phase-mixtures
 ```
 
 The actual three-mode Wilson measurement has a strictly positive leading finite-mesh correction. The adjoint Wilson loop of an induced rectangle is also an exact mass-source coefficient of the finite Wilson–Majorana integral when divided by complete saturation. [Mesh coefficient](funded_wilson_leading_mesh.md) · [Finite part](funded_wilson_finite_part.md) · [Exact octave](wilson_exact_octave.md) · [Majorana loop calculation](saturated_wilson_contours.md)

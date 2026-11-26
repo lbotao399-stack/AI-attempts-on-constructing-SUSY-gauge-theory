@@ -1,4 +1,4 @@
-"""Build a standalone three-root proof object on the October joint-37 replay."""
+"""Build a standalone three-root proof object from a checked October kernel replay."""
 import argparse
 import json
 import os
@@ -14,20 +14,23 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("submission", type=Path, help="Built October submission")
     parser.add_argument("review", type=Path, help="Committee object directory")
-    parser.add_argument("exercises", type=Path, help="Completed public --joint-37 replay")
+    parser.add_argument("exercises", type=Path, help="Completed public --joint-37 or --joint-39 replay")
     parser.add_argument("output", type=Path, help="New directory for the standalone object")
     parser.add_argument("--lake", default="lake")
     args = parser.parse_args()
     exercise = args.exercises.resolve()
     packet = HERE.parent
     suite = json.loads((exercise / "result.json").read_text())
-    if suite.get("suite") != "joint-37" or suite["status"] != "passed":
-        raise ValueError("A completed joint-37 kernel run is required")
-    verdict = exercise / "OctoberJoint37Replay.log"
-    reference = json.loads((packet / "october_joint37_replay.json").read_text())
-    if (verdict.read_bytes() != (packet / "october_joint37_verdict.txt").read_bytes()
-            or suite["exercises"]["OctoberJoint37Replay"]["kernel_replay"] != reference["kernel"]):
-        raise ValueError("Kernel transcript differs from the recorded 37-body replay")
+    supported = {"joint-37": 37, "joint-39": 39}
+    number = supported.get(suite.get("suite"))
+    if number is None or suite["status"] != "passed":
+        raise ValueError("Expected a completed joint-37 or joint-39 kernel replay")
+    module = f"OctoberJoint{number}Replay"
+    verdict = exercise / (module + ".log")
+    reference = json.loads((packet / f"october_joint{number}_replay.json").read_text())
+    if (verdict.read_bytes() != (packet / f"october_joint{number}_verdict.txt").read_bytes()
+            or suite["exercises"][module]["kernel_replay"] != reference["kernel"]):
+        raise ValueError(f"Kernel transcript differs from the recorded {number}-body replay")
     for name, row in suite["exercises"].items():
         if sha(exercise / (name + ".olean")) != row["object_sha256"] or sha(packet / (name + ".lean")) != row["source_sha256"]:
             raise ValueError(f"Exercise input mismatch for {name}")
@@ -44,7 +47,7 @@ def main():
         raise ValueError("Proof-pack compiler differs from the exercise compiler")
     base_path = lake("printenv", "LEAN_PATH")
     env.update(LEAN_PATH=os.pathsep.join([str(exercise), str(args.review.resolve()), base_path]),
-               LEAN_NUM_THREADS="1", OCTOBER_KERNEL_VERDICT=str(verdict),
+               LEAN_NUM_THREADS="1", OCTOBER_PACK_SUITE=str(number), OCTOBER_KERNEL_VERDICT=str(verdict),
                OCTOBER_PACKED_OBJECT=str(out / "OctoberRecoveredProofs.olean"))
     log = out / "OctoberPackProofs.log"
     with log.open("w") as stream:

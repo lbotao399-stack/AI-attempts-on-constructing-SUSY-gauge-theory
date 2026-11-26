@@ -20,10 +20,14 @@ Supply absolute paths for the four directory variables. The stage checks the sou
 
 The unmodified committee Comparator also accepted a single solution module containing all three effective project proof graphs and importing 1,468 modules of the pinned Lean libraries. The joint kernel first checked 37 replacements. The three public targets together reach 20 of them and 95,583 project declarations after substitution. The stored object includes original lower-level proofs and reconstructed proof bodies under the original theorem names. The compiler is Lean 4.32.0. The default kernel checked the frozen statements using the committee development launcher and its original three-axiom policy. [Packed verdict](packed-verdict.txt) · [Source, object and executable hashes](packed-replay.json)
 
-Starting from the source-built submission and a finished public joint-37 replay, the following commands regenerate the standalone object and check it. Set `packed` and `project` to new directories. Use the tool locations in the preceding section.
+The [historical packing source for that 37-body receipt](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/51a500c9f82959ce1c3f4a1240b8be98f7401eb1/n1/research/october_ym_majorana_20261124/october/recovered_comparator/OctoberPackProofs.lean) is pinned to its original commit.
+
+The same unmodified Comparator subsequently accepted the 39-substitution reconstruction. Its exported public closure contains 95,587 project declarations, 1,468 pinned library imports and 21 reached replacements. Both runs used identical challenge sources, compiled challenge objects, tool executables and target configuration. The packed module SHA-256 is `2df455e6917e9eb7bb81b0d24bc568fb89c62a9ba3ed9f399a2c1d1783e97447`. [39-body standalone verdict](packed-39-verdict.txt) · [Object and executable hashes](packed-39-replay.json)
+
+Starting from the source-built submission and a finished public joint-39 replay, the following commands regenerate the standalone object and check it. Set `packed` and `project` to new directories. Use the tool locations in the preceding section.
 
 ```sh
-python3 pack.py "$package/submission" "$review" "$joint37" "$packed"
+python3 pack.py "$package/submission" "$review" "$joint39" "$packed"
 python3 stage.py "$package" "$review" "$packed" "$project" --packed
 cd "$project"
 export COMPARATOR_LANDRUN="$package/.tools/comparator/scripts/fake-landrun.sh"
