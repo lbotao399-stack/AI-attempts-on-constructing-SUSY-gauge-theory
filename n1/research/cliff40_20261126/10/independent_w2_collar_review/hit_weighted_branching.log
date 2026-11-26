@@ -1,0 +1,5 @@
+defect certified lhs < 1.880438218566 budget 2.0
+regular certified lhs < 0.278200477177 budget 0.4
+restoration certified lhs < 0.108150477768 budget 0.2
+all exact positive-vector inequalities passed; max rooted H < 0.26
+uniform Eq17 and common-A branching both ruled out for this fixture

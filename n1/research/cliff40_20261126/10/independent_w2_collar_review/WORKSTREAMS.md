@@ -67,3 +67,9 @@ A weighted tree bound now gives an explicit sufficient price for the bad contrib
 ### Exact shells and signed controls
 
 Added an exact Z4 shell kernel and cover-center separation check, and exact signed Ursell/cumulant counterexamples. A vanishing two-source covariance can hide a nonzero four-source response. Spatial shell summability requires a decay exponent that pays the cover cost and an independent small kernel row sum. The actual connected, normalized activity inputs remain open.
+
+### 09:20 UTC+08 selected exact receipts
+
+The mixed-source work order is **partial**: the pinned #156 source (head `99659dfc3f2bd752fd64dc763bc05c4aa2155a59`) and the signed ordered/normalizer controls were replayed. The new [label-dependent W5 pricing criterion](hit_weighted_branching.md) is sufficient under the inherited signed-tree hypotheses. Exact positive and negative star fixtures passed. They do not price any actual one-Schur/one-score activity; that still requires the source-stable chart, the original normalized ledger with ordered contact jets and the forced-restoration price.
+
+Six independent tracks have concrete artifacts or gaps: W2/Healthy remains scoped to the bare restricted collar; E07 has a finite anisotropic link-update control; W5 has the alternate type-specific sufficient test; pure YM still lacks actual full build and comparator receipts; B08 has a noncentral-flat obstruction to a blanket exponential complement; and C14 has a fixed-volume actual average-sign bound (see the [companion evidence docket](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/163)). Entries are evidence snapshots, not an assertion that six processes continuously run.
