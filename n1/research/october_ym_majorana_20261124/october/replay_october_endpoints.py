@@ -297,6 +297,10 @@ JOINT44_DECLARATIONS = JOINT43_DECLARATIONS | {
     "OctoberMarkedTagLaw": ("marked_tag_product", "recovered_chosen", "density_given_frames"),
     "OctoberJoint44Replay": (),
 }
+JOINT45_DECLARATIONS = JOINT44_DECLARATIONS | {
+    "OctoberMarkedPushIntegral": ("marked_push_integral", "recovered_push_integral"),
+    "OctoberJoint45Replay": (),
+}
 PHASE_DECLARATIONS = {
     "OctoberPhaseTrains": ("character_train", "prepared_reading", "character_distance"),
     "OctoberPhaseMoments": ("all_phase_bounds", "phase_edge"),
@@ -322,6 +326,7 @@ JOINT_RECEIPTS = {
     "OctoberJoint40Replay": "october_joint40_replay.json",
     "OctoberJoint41Replay": "october_joint41_replay.json",
     "OctoberJoint43Replay": "october_joint43_replay.json",
+    "OctoberJoint45Replay": "october_joint45_replay.json",
     "OctoberJoint44Replay": "october_joint44_replay.json",
 }
 FINITE_REPLAYS = {"OctoberHaarReplay", "OctoberChronologicalReplay"} | JOINT_RECEIPTS.keys()
@@ -470,6 +475,8 @@ def main():
                        help="Include the reconstructed contraction on positive-time word vectors")
     suite.add_argument("--joint-41", action="store_true",
                        help="Include the explicit Haar-normalized bound on the original October gauge kernel")
+    suite.add_argument("--joint-45", action="store_true",
+                       help="Recover preservation of the source integral from an outgoing bounded mark")
     suite.add_argument("--joint-44", action="store_true",
                         help="Integrate the predictor tags independently after the shared frames are fixed")
     suite.add_argument("--joint-43", action="store_true",
@@ -551,7 +558,9 @@ def replay(args, source, review, out):
         record["suite"] = "joint-39"
     if args.joint_40:
         record["suite"] = "joint-40"
-    if args.joint_44:
+    if args.joint_45:
+        record["suite"] = "joint-45"
+    elif args.joint_44:
         record["suite"] = "joint-44"
     elif args.joint_43:
         record["suite"] = "joint-43"
@@ -616,7 +625,9 @@ def replay(args, source, review, out):
         modules = JOINT39_DECLARATIONS
     if args.joint_40:
         modules = JOINT40_DECLARATIONS
-    if args.joint_44:
+    if args.joint_45:
+        modules = JOINT45_DECLARATIONS
+    elif args.joint_44:
         modules = JOINT44_DECLARATIONS
     elif args.joint_43:
         modules = JOINT43_DECLARATIONS

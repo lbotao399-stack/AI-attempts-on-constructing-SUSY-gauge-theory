@@ -49,3 +49,12 @@ On $216^4\to72^4\to24^4$ the mean-first calculation used 1,820 charged and 5,460
 | 3.70 | 0.017214794 | $3\cdot10^{-15}$ | 0/4 |
 
 A sampled Rayleigh quotient supplies a trial upper bound. For this same fixed fine field, at any fixed finite stiffness in the table the least sampled Hermitian eigenvalue tends in probability and in mean to $-3/2591$ as the volume grows. Thus the lower limit of the difference between the mean-first minimum and the expected individual minimum is at least $1/64+3/2591$. [Mean-first matrix and outputs](b08-mean216.json) · [CRC-checked samples](b08-sampled216-first16.rows) · [Sample replay](check_crossover216.py) · [Thermodynamic edge proof](rare_box_review.md)
+
+A larger cluster checkpoint contains the first 128 seeds of each of the 16 original $144^4$ shards and complete seed quartets from three $216^4$ jobs. For the same flat incoming field and $m=-1/2592$, the table counts recorded individual Rayleigh quotients below $1/72$. Every retained pair has residual at most $10^{-8}$ and its distance from the threshold exceeds its reported residual.
+
+| Fine side | $z=3.64$ | $z=3.66$ | $z=3.68$ | $z=3.70$ |
+|---:|---:|---:|---:|---:|
+| 144 | 256/256 | 117/256 | 0/256 | 0/256 |
+| 216 | 10/10 | 2/10 | 0/10 | 0/10 |
+
+At $z=3.66$ both sizes now exhibit draws on each side. The rigorous bound for the lowest eigenvalue of the conditional **mean** in this parameter range is $1/64$ from below. The recorded Ritz values concern single draws; a Ritz value above the threshold cannot exclude an undetected lower mode. [Matched raw rows](b08-gap-144-216-matched.rows.gz) · [Seed, residual and decimal comparisons](check_matched_gap.py)
