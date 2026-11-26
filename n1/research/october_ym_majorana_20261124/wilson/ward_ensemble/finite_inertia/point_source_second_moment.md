@@ -6,7 +6,7 @@ $$
 \qquad
 \mathbb E_{|P|}\|D_W^{-1}J_x\|_F^2=\infty.
 $$
-Both statements continue to hold after prescribing the output of any finite sequence of compatible October gauge steps at finite stiffness. The Frobenius norm sums over all sinks and all twelve source columns. A particular clover-projected Ward contraction can remove the singular directions and requires its own overlap calculation.
+Both statements continue to hold after prescribing the output of any finite sequence of compatible October gauge steps at finite stiffness. The Frobenius norm sums over all sinks and all twelve source columns. The [projected residue proof](ward_residues/README.md) tests the overlap for the actual four-origin clover contractions.
 
 **Regular zero in field space.** The [certified sign balls](README.md) give open sets of both signs at this same mass. Fix a spanning tree to the identity. Translate each of the 3889 independent remaining Haar coordinates of the identity ball to the corresponding negative center by left multiplication, one link at a time. The sweep here is a path in field space. The rooted Pfaffian is real analytic and nonzero at identity, so its zero set has Haar measure zero. Each of the finitely many intermediate endpoint maps preserves Haar measure. Some path with all endpoints nonsingular therefore has consecutive endpoints of opposite sign.
 

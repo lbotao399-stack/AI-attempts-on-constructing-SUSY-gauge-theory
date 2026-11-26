@@ -84,3 +84,5 @@ PYTHONPATH=.. OPENBLAS_NUM_THREADS=4 OMP_NUM_THREADS=4 python3 -B read_certifica
 To compile the four Lean statements, run `lake env lean /absolute/path/to/OctoberSignSectors.lean` from the October submission pinned above with Lean 4.32.0. The matrix arithmetic and its physical interpretation are separate from these four Lean statements.
 
 [Simple Pfaffian zero and the full point-source second moment](point_source_second_moment.md) · [Independent AI arithmetic review](completed_inertia_review.md) · [Independent AI geometry review](finite_sector_geometry_review.md)
+
+The cluster independently regenerated both integer fields and repeated all four shifted factorizations. The integer-field SHA-256 hashes and the negative inertias 3890 and 3886 agree with the Mac. The binary64 input hashes differ. In the listed seed order the cluster's margins are $63329485/274877906944$ and $125308135/549755813888$. Run `PYTHONPATH=.. python3 -B read_certificate.py cluster.rows.gz` to verify its factor enclosures, plaquette bounds and both neighborhoods. [Cluster receipt](cluster.rows.gz) · [Physical Ward projections and endpoint reweighting](ward_residues/README.md)

@@ -1,0 +1,36 @@
+[
+  {
+    "seed": 818003,
+    "masses": [
+      "-3889/5184",
+      "-3/4",
+      "-3887/5184"
+    ],
+    "beta": 0,
+    "N": 6,
+    "steps": 8,
+    "counts": {
+      "haar": 6,
+      "wilson": 0
+    },
+    "max_trial_residual": 2.5732921254414845e-15,
+    "sha256": "59190b20d342ad5e0336af0b29306246f14e0d9c15f9c7df05facaf539fef8a3"
+  },
+  {
+    "seed": 818004,
+    "masses": [
+      "-4537/5184",
+      "-7/8",
+      "-4535/5184"
+    ],
+    "beta": 8,
+    "N": 6,
+    "steps": 8,
+    "counts": {
+      "haar": 0,
+      "wilson": 8
+    },
+    "max_trial_residual": 1.0421174056559509e-13,
+    "sha256": "74e0b8dab4515e06797921672a168d0efcd6d5381bd69fec78006541dcf9aa54"
+  }
+]

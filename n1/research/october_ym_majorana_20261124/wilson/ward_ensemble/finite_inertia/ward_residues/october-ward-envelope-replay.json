@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "lean": "4.32.0",
+  "source_sha256": "286cd08d11977796662f416aabdfa4f5b69c0f0f6057354e94f2b2bafa2204d3",
+  "runs": {
+    "source": {
+      "exit": 0,
+      "elapsed_seconds": 2.3,
+      "peak_rss_kib": 400,
+      "object_sha256": "2882da257b73160dd1e3e5558a1064febe994d59f57ec7c4f9edb809cadeeeec",
+      "axioms": [
+        "'OctoberRecovery.ward_envelope_push' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'OctoberRecovery.ward_envelope_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'OctoberRecovery.ward_envelope_integral' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "release": {
+      "exit": 0,
+      "elapsed_seconds": 2.0,
+      "peak_rss_kib": 1152,
+      "object_sha256": "2882da257b73160dd1e3e5558a1064febe994d59f57ec7c4f9edb809cadeeeec",
+      "axioms": [
+        "'OctoberRecovery.ward_envelope_push' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'OctoberRecovery.ward_envelope_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'OctoberRecovery.ward_envelope_integral' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    }
+  }
+}
