@@ -1,0 +1,50 @@
+[
+  {
+    "bytes": 29345,
+    "file": "sources/compact_ward_root.md",
+    "git_blob": "8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5",
+    "path": "n1/research/cliff40_20261126/15/b08_defect/reference/sources/compact_ward_root.md",
+    "ref": "e73b5f462ca661f3fee0d7b365915e79d7c921d9",
+    "sha256": "30c660d449399a152378a47e540893f78cef1e4fcf55fe7f5ec86e0edd699e62"
+  },
+  {
+    "bytes": 21197,
+    "file": "sources/all_period_reference_determinant.md",
+    "git_blob": "c239929abce5b30522320ee2889c30b3a3b1fab8",
+    "path": "n1/research/cliff40_20261126/15/b08_defect/reference/sources/all_period_reference_determinant.md",
+    "ref": "e73b5f462ca661f3fee0d7b365915e79d7c921d9",
+    "sha256": "1da27522828a69b7a6988551099ed02d12f4751f4fc34330364bf175acca893f"
+  },
+  {
+    "bytes": 19685,
+    "file": "sources/reference_mass_jets.md",
+    "git_blob": "45467a8107fa3cdcc4e1845bd714068482acca85",
+    "path": "n1/research/cliff40_20261126/15/b08_defect/reference/sources/reference_mass_jets.md",
+    "ref": "e73b5f462ca661f3fee0d7b365915e79d7c921d9",
+    "sha256": "658963b817d21a49384f8fae78bd546b55cef484e7e3cc40c3a74543c803926e"
+  },
+  {
+    "bytes": 13867,
+    "file": "sources/reference_signal_mass_window.md",
+    "git_blob": "79eb6109fdd60de3c5904808a0f2ef90b31fe0c1",
+    "path": "n1/research/cliff40_20261126/15/b08_defect/reference/sources/reference_signal_mass_window.md",
+    "ref": "e73b5f462ca661f3fee0d7b365915e79d7c921d9",
+    "sha256": "4da30cfa1354ac758e7032102fd0ec8f88843572695be531b97b3d3b156bccaa"
+  },
+  {
+    "bytes": 20058,
+    "file": "sources/reference_transverse_defect.md",
+    "git_blob": "571e8ef852e2fbd00f7f145c0939c51f4fddc778",
+    "path": "n1/research/cliff40_20261126/15/b08_defect/reference/reference_transverse_defect.md",
+    "ref": "e73b5f462ca661f3fee0d7b365915e79d7c921d9",
+    "sha256": "06eb500c820c978abd74502ac9e91728c209cfc3476624b80294660ff17ebb23"
+  },
+  {
+    "bytes": 12966,
+    "file": "sources/physical_defect_gram.md",
+    "git_blob": "b514eea78ffacb05182cb03a4b7942662cfb247e",
+    "path": "n1/research/cliff40_20261126/15/b08_defect/gram/physical_defect_gram.md",
+    "ref": "e73b5f462ca661f3fee0d7b365915e79d7c921d9",
+    "sha256": "e3f5ea95c864230a93e5336ddec797093fe4ee014ba8bddcee935d6c0b14e61f"
+  }
+]

@@ -1,0 +1,3953 @@
+{
+  "accepted_wilson_score": 40,
+  "arithmetic": "Exact integer, rational, Gaussian-rational and Q(sqrt(3)) arithmetic; no floating-point decisions",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/b08_reference_response",
+  "b08_status": "open",
+  "checks": {
+    "all_36_plane_pairs_both_source_readouts": 8,
+    "all_antiperiodic_scalar_inverse_mass_coefficients": 9072,
+    "all_four_second_quotient_terms": 1,
+    "all_original_spatial_momenta": 1,
+    "all_period_mass_denominator_series_domain": 1,
+    "all_periodic_boson_time_contacts": 2988,
+    "both_centered_differences_Gminus_H": 1,
+    "both_centered_differences_Gplus_U": 1,
+    "charge_skew": 16,
+    "charge_unitary": 16,
+    "complete_actual_grid_residual_and_mass_coefficients": 747,
+    "complete_clifford": 256,
+    "complete_cube_power_bound": 7,
+    "complete_denominator_series_budget": 2,
+    "complete_electric_strength": 1,
+    "complete_gram_coefficient_product": 1,
+    "complete_harmonic_mixed_cancellation": 9,
+    "complete_harmonic_selfnorm_mass_cancellation": 9,
+    "complete_magnetic_strength": 1,
+    "complete_mass_polynomial_domain": 1,
+    "complete_polynomial_monomial_count": 2,
+    "complete_positive_gram_ratio_constant": 1,
+    "complete_positive_limiting_cross_coefficient": 1,
+    "complete_rational_denominator": 2,
+    "complete_reference_fixture_gram_inequality": 1,
+    "complete_reference_fixture_positive_quantity": 6,
+    "complete_shifted_divergence_selfcorrelation": 1,
+    "complete_spatial_moment_constant": 8,
+    "complete_square_power_bound": 1,
+    "complete_symmetry_multiplicities": 1,
+    "complete_wronskian_coefficient_product": 1,
+    "every_exact_coefficient_row": 2,
+    "every_global_spatial_power": 420,
+    "every_numerator_monomial_weight": 420,
+    "exact_zero_mass_leading_numerator": 2,
+    "explicit_gram_threshold": 1,
+    "first_quotient_complete_price": 1,
+    "full_dirac_mixed_clifford_coefficient_all_modes": 9072,
+    "full_dirac_scalar_coefficient_all_modes": 9072,
+    "full_dirac_spatial_coefficient_all_modes": 9072,
+    "full_dirac_temporal_coefficient_all_modes": 9072,
+    "full_first_quotient_rule": 1,
+    "full_four_copy_partition_homogeneity": 1,
+    "full_reference_shift_invariance": 1,
+    "full_residual_integer_constant": 1,
+    "full_residual_outward_bound": 1,
+    "full_twelve_coordinate_harmonic_trace": 8,
+    "gram_ratio_outward_bound": 1,
+    "new_exact_shell_moments": 1,
+    "omitted_inverse_contact_negative_control": 1,
+    "original_bivector_transpose": 96,
+    "original_supercurrent_probe_transpose": 96,
+    "outward_coefficient_rounding": 6,
+    "published_parent": 6,
+    "quotient_response_numerator_price": 1,
+    "real_mass_exponent_price": 1,
+    "relative_wronskian_exponent_price": 1,
+    "relative_wronskian_series_price": 1,
+    "second_quotient_complete_price": 1,
+    "second_quotient_outward_price": 1,
+    "source_bytes": 6,
+    "source_git_blob": 6,
+    "source_sha256": 6,
+    "strict_positive_axial_limit_contribution": 1,
+    "threshold_contains_previous_wronskian_domain": 1,
+    "wrong_second_difference_sign_negative_control": 1,
+    "zero_mass_mixed_response_bound": 1,
+    "zero_mass_mixed_response_exact_constant": 1
+  },
+  "details": {
+    "complete_shell_constants": {
+      "1": 170880,
+      "2": 53882880,
+      "3": 21252931584,
+      "4": 10061611008000,
+      "5": 5557831965081600,
+      "6": 3508782788121722880,
+      "7": 2492136802948516675584,
+      "8": 1966762164543753604300800
+    },
+    "complete_source_trace_inventory": {
+      "color_coordinates": 3,
+      "harmonic_endpoint_coordinates": 12,
+      "plane_pairs_per_readout": 36,
+      "readouts_per_pair": 2,
+      "source_pairs": 4,
+      "spinor_coordinates": 4
+    },
+    "complete_spatial_grid_fixture": {
+      "all_spatial_mode_multiplicities_retained": true,
+      "all_temporal_contacts": true,
+      "complete_symmetry_classes": 84,
+      "exact_full_gram_ratio_less_than_one_quarter": true,
+      "full_fine_majorana_coordinates": 248832,
+      "mass_centers": [
+        "-1/2592",
+        "0",
+        "1/2592"
+      ],
+      "mass_coefficient_orders": [
+        0,
+        1,
+        2
+      ],
+      "period": 12,
+      "scope": "Complete N=12,t=5 separated reference algebra; not the N/3 theorem or an interacting estimate.",
+      "spatial_modes": 1728,
+      "thermal_modes_per_spatial_mode": 12,
+      "time": 5
+    },
+    "exact_rational_coefficient_inventory": [
+      {
+        "coefficient": 1,
+        "full_numerator_monomials": [
+          {
+            "coefficient": -2,
+            "powers": [
+              6,
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -2,
+            "powers": [
+              6,
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 4,
+            "powers": [
+              6,
+              3,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 32,
+            "powers": [
+              6,
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 4,
+            "powers": [
+              6,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": -2,
+            "powers": [
+              6,
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 32,
+            "powers": [
+              6,
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -2,
+            "powers": [
+              6,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": -8,
+            "powers": [
+              5,
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -6,
+            "powers": [
+              5,
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 8,
+            "powers": [
+              5,
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 100,
+            "powers": [
+              5,
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 36,
+            "powers": [
+              5,
+              3,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 192,
+            "powers": [
+              5,
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 56,
+            "powers": [
+              5,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 2,
+            "powers": [
+              5,
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 64,
+            "powers": [
+              5,
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 32,
+            "powers": [
+              5,
+              1,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 4,
+            "powers": [
+              5,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": -12,
+            "powers": [
+              4,
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -18,
+            "powers": [
+              4,
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 4,
+            "powers": [
+              4,
+              5,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 123,
+            "powers": [
+              4,
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 78,
+            "powers": [
+              4,
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 12,
+            "powers": [
+              4,
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 454,
+            "powers": [
+              4,
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -8,
+            "powers": [
+              4,
+              3,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": 198,
+            "powers": [
+              4,
+              3,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 46,
+            "powers": [
+              4,
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 432,
+            "powers": [
+              4,
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -20,
+            "powers": [
+              4,
+              2,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": 4,
+            "powers": [
+              4,
+              2,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": 180,
+            "powers": [
+              4,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 67,
+            "powers": [
+              4,
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 32,
+            "powers": [
+              4,
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -8,
+            "powers": [
+              4,
+              1,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": 10,
+            "powers": [
+              4,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": 96,
+            "powers": [
+              4,
+              1,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 38,
+            "powers": [
+              4,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 4,
+            "powers": [
+              4,
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": -8,
+            "powers": [
+              3,
+              8,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -30,
+            "powers": [
+              3,
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 82,
+            "powers": [
+              3,
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 38,
+            "powers": [
+              3,
+              5,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 16,
+            "powers": [
+              3,
+              5,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 476,
+            "powers": [
+              3,
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -8,
+            "powers": [
+              3,
+              4,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": 274,
+            "powers": [
+              3,
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 106,
+            "powers": [
+              3,
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 664,
+            "powers": [
+              3,
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -60,
+            "powers": [
+              3,
+              3,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": 576,
+            "powers": [
+              3,
+              3,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 250,
+            "powers": [
+              3,
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 352,
+            "powers": [
+              3,
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -124,
+            "powers": [
+              3,
+              2,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": 10,
+            "powers": [
+              3,
+              2,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": 368,
+            "powers": [
+              3,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 244,
+            "powers": [
+              3,
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": -64,
+            "powers": [
+              3,
+              1,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": 30,
+            "powers": [
+              3,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": 96,
+            "powers": [
+              3,
+              1,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 88,
+            "powers": [
+              3,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 16,
+            "powers": [
+              3,
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": -2,
+            "powers": [
+              2,
+              9,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -20,
+            "powers": [
+              2,
+              8,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 5,
+            "powers": [
+              2,
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 6,
+            "powers": [
+              2,
+              6,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 256,
+            "powers": [
+              2,
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -2,
+            "powers": [
+              2,
+              5,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": 122,
+            "powers": [
+              2,
+              5,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 76,
+            "powers": [
+              2,
+              5,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 576,
+            "powers": [
+              2,
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -52,
+            "powers": [
+              2,
+              4,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": -4,
+            "powers": [
+              2,
+              4,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": 504,
+            "powers": [
+              2,
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 293,
+            "powers": [
+              2,
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 424,
+            "powers": [
+              2,
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 4,
+            "powers": [
+              2,
+              3,
+              3,
+              0
+            ]
+          },
+          {
+            "coefficient": -177,
+            "powers": [
+              2,
+              3,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": -8,
+            "powers": [
+              2,
+              3,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": 752,
+            "powers": [
+              2,
+              3,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 496,
+            "powers": [
+              2,
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 96,
+            "powers": [
+              2,
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 8,
+            "powers": [
+              2,
+              2,
+              3,
+              0
+            ]
+          },
+          {
+            "coefficient": -2,
+            "powers": [
+              2,
+              2,
+              2,
+              1
+            ]
+          },
+          {
+            "coefficient": -240,
+            "powers": [
+              2,
+              2,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": 12,
+            "powers": [
+              2,
+              2,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": 400,
+            "powers": [
+              2,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 376,
+            "powers": [
+              2,
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 2,
+            "powers": [
+              2,
+              1,
+              3,
+              0
+            ]
+          },
+          {
+            "coefficient": -4,
+            "powers": [
+              2,
+              1,
+              2,
+              1
+            ]
+          },
+          {
+            "coefficient": -128,
+            "powers": [
+              2,
+              1,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": 40,
+            "powers": [
+              2,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": 32,
+            "powers": [
+              2,
+              1,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 104,
+            "powers": [
+              2,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": -1,
+            "powers": [
+              2,
+              0,
+              2,
+              1
+            ]
+          },
+          {
+            "coefficient": 24,
+            "powers": [
+              2,
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": -4,
+            "powers": [
+              1,
+              9,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -16,
+            "powers": [
+              1,
+              8,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 50,
+            "powers": [
+              1,
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 12,
+            "powers": [
+              1,
+              6,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 236,
+            "powers": [
+              1,
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -4,
+            "powers": [
+              1,
+              5,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": 148,
+            "powers": [
+              1,
+              5,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 104,
+            "powers": [
+              1,
+              5,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 272,
+            "powers": [
+              1,
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -80,
+            "powers": [
+              1,
+              4,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": -8,
+            "powers": [
+              1,
+              4,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": 452,
+            "powers": [
+              1,
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 314,
+            "powers": [
+              1,
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 128,
+            "powers": [
+              1,
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 8,
+            "powers": [
+              1,
+              3,
+              3,
+              0
+            ]
+          },
+          {
+            "coefficient": -202,
+            "powers": [
+              1,
+              3,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": -16,
+            "powers": [
+              1,
+              3,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": 432,
+            "powers": [
+              1,
+              3,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 428,
+            "powers": [
+              1,
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 16,
+            "powers": [
+              1,
+              2,
+              3,
+              0
+            ]
+          },
+          {
+            "coefficient": -4,
+            "powers": [
+              1,
+              2,
+              2,
+              1
+            ]
+          },
+          {
+            "coefficient": -184,
+            "powers": [
+              1,
+              2,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": 8,
+            "powers": [
+              1,
+              2,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": 192,
+            "powers": [
+              1,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 272,
+            "powers": [
+              1,
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 4,
+            "powers": [
+              1,
+              1,
+              3,
+              0
+            ]
+          },
+          {
+            "coefficient": -8,
+            "powers": [
+              1,
+              1,
+              2,
+              1
+            ]
+          },
+          {
+            "coefficient": -96,
+            "powers": [
+              1,
+              1,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": 28,
+            "powers": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": 64,
+            "powers": [
+              1,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": -2,
+            "powers": [
+              1,
+              0,
+              2,
+              1
+            ]
+          },
+          {
+            "coefficient": 16,
+            "powers": [
+              1,
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": -2,
+            "powers": [
+              0,
+              9,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -4,
+            "powers": [
+              0,
+              8,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 27,
+            "powers": [
+              0,
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 6,
+            "powers": [
+              0,
+              6,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 72,
+            "powers": [
+              0,
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -2,
+            "powers": [
+              0,
+              5,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": 60,
+            "powers": [
+              0,
+              5,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 44,
+            "powers": [
+              0,
+              5,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 44,
+            "powers": [
+              0,
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -36,
+            "powers": [
+              0,
+              4,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": -4,
+            "powers": [
+              0,
+              4,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": 152,
+            "powers": [
+              0,
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 115,
+            "powers": [
+              0,
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 16,
+            "powers": [
+              0,
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 4,
+            "powers": [
+              0,
+              3,
+              3,
+              0
+            ]
+          },
+          {
+            "coefficient": -77,
+            "powers": [
+              0,
+              3,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": -8,
+            "powers": [
+              0,
+              3,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": 92,
+            "powers": [
+              0,
+              3,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 136,
+            "powers": [
+              0,
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 8,
+            "powers": [
+              0,
+              2,
+              3,
+              0
+            ]
+          },
+          {
+            "coefficient": -2,
+            "powers": [
+              0,
+              2,
+              2,
+              1
+            ]
+          },
+          {
+            "coefficient": -48,
+            "powers": [
+              0,
+              2,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": 2,
+            "powers": [
+              0,
+              2,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": 32,
+            "powers": [
+              0,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 76,
+            "powers": [
+              0,
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 2,
+            "powers": [
+              0,
+              1,
+              3,
+              0
+            ]
+          },
+          {
+            "coefficient": -4,
+            "powers": [
+              0,
+              1,
+              2,
+              1
+            ]
+          },
+          {
+            "coefficient": -24,
+            "powers": [
+              0,
+              1,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": 8,
+            "powers": [
+              0,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": 16,
+            "powers": [
+              0,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": -1,
+            "powers": [
+              0,
+              0,
+              2,
+              1
+            ]
+          },
+          {
+            "coefficient": 4,
+            "powers": [
+              0,
+              0,
+              1,
+              1
+            ]
+          }
+        ],
+        "mass_row_budgets": [
+          368128,
+          834048,
+          3436928,
+          785920,
+          647744,
+          37408,
+          2240,
+          0,
+          0
+        ],
+        "post_denominator_budgets": [
+          2404352,
+          8445696,
+          1374784
+        ]
+      },
+      {
+        "coefficient": 2,
+        "full_numerator_monomials": [
+          {
+            "coefficient": -1,
+            "powers": [
+              8,
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 2,
+            "powers": [
+              8,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 16,
+            "powers": [
+              8,
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -1,
+            "powers": [
+              8,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": -6,
+            "powers": [
+              7,
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -1,
+            "powers": [
+              7,
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 8,
+            "powers": [
+              7,
+              3,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 80,
+            "powers": [
+              7,
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 18,
+            "powers": [
+              7,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": -2,
+            "powers": [
+              7,
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 80,
+            "powers": [
+              7,
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 16,
+            "powers": [
+              7,
+              1,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": -1,
+            "powers": [
+              7,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": -15,
+            "powers": [
+              6,
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -13,
+            "powers": [
+              6,
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 13,
+            "powers": [
+              6,
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 176,
+            "powers": [
+              6,
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 81,
+            "powers": [
+              6,
+              3,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 5,
+            "powers": [
+              6,
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 424,
+            "powers": [
+              6,
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -6,
+            "powers": [
+              6,
+              2,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": 108,
+            "powers": [
+              6,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 15,
+            "powers": [
+              6,
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 160,
+            "powers": [
+              6,
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -6,
+            "powers": [
+              6,
+              1,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": 3,
+            "powers": [
+              6,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": 72,
+            "powers": [
+              6,
+              1,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 20,
+            "powers": [
+              6,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 3,
+            "powers": [
+              6,
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": -20,
+            "powers": [
+              5,
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -44,
+            "powers": [
+              5,
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 12,
+            "powers": [
+              5,
+              5,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 220,
+            "powers": [
+              5,
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 126,
+            "powers": [
+              5,
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 20,
+            "powers": [
+              5,
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 888,
+            "powers": [
+              5,
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -16,
+            "powers": [
+              5,
+              3,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": 344,
+            "powers": [
+              5,
+              3,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 92,
+            "powers": [
+              5,
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 832,
+            "powers": [
+              5,
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -60,
+            "powers": [
+              5,
+              2,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": 4,
+            "powers": [
+              5,
+              2,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": 396,
+            "powers": [
+              5,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 158,
+            "powers": [
+              5,
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 128,
+            "powers": [
+              5,
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -64,
+            "powers": [
+              5,
+              1,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": 14,
+            "powers": [
+              5,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": 144,
+            "powers": [
+              5,
+              1,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 92,
+            "powers": [
+              5,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": -8,
+            "powers": [
+              5,
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": 14,
+            "powers": [
+              5,
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": -15,
+            "powers": [
+              4,
+              8,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -66,
+            "powers": [
+              4,
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 8,
+            "powers": [
+              4,
+              6,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 139,
+            "powers": [
+              4,
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 86,
+            "powers": [
+              4,
+              5,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 25,
+            "powers": [
+              4,
+              5,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 1001,
+            "powers": [
+              4,
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -15,
+            "powers": [
+              4,
+              4,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": 487,
+            "powers": [
+              4,
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 182,
+            "powers": [
+              4,
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 1636,
+            "powers": [
+              4,
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -144,
+            "powers": [
+              4,
+              3,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": -6,
+            "powers": [
+              4,
+              3,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": 921,
+            "powers": [
+              4,
+              3,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 457,
+            "powers": [
+              4,
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 792,
+            "powers": [
+              4,
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 6,
+            "powers": [
+              4,
+              2,
+              3,
+              0
+            ]
+          },
+          {
+            "coefficient": -282,
+            "powers": [
+              4,
+              2,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": 2,
+            "powers": [
+              4,
+              2,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": 720,
+            "powers": [
+              4,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 495,
+            "powers": [
+              4,
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 32,
+            "powers": [
+              4,
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 8,
+            "powers": [
+              4,
+              1,
+              3,
+              0
+            ]
+          },
+          {
+            "coefficient": -3,
+            "powers": [
+              4,
+              1,
+              2,
+              1
+            ]
+          },
+          {
+            "coefficient": -198,
+            "powers": [
+              4,
+              1,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": 31,
+            "powers": [
+              4,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": 136,
+            "powers": [
+              4,
+              1,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 188,
+            "powers": [
+              4,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": -4,
+            "powers": [
+              4,
+              0,
+              2,
+              1
+            ]
+          },
+          {
+            "coefficient": -40,
+            "powers": [
+              4,
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": 29,
+            "powers": [
+              4,
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": -6,
+            "powers": [
+              3,
+              9,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -49,
+            "powers": [
+              3,
+              8,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 4,
+            "powers": [
+              3,
+              7,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 4,
+            "powers": [
+              3,
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 30,
+            "powers": [
+              3,
+              6,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 14,
+            "powers": [
+              3,
+              6,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 658,
+            "powers": [
+              3,
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -6,
+            "powers": [
+              3,
+              5,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": 270,
+            "powers": [
+              3,
+              5,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 159,
+            "powers": [
+              3,
+              5,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 1616,
+            "powers": [
+              3,
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -115,
+            "powers": [
+              3,
+              4,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": -12,
+            "powers": [
+              3,
+              4,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": 1042,
+            "powers": [
+              3,
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 606,
+            "powers": [
+              3,
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 1348,
+            "powers": [
+              3,
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 8,
+            "powers": [
+              3,
+              3,
+              3,
+              0
+            ]
+          },
+          {
+            "coefficient": -476,
+            "powers": [
+              3,
+              3,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": -52,
+            "powers": [
+              3,
+              3,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": 1560,
+            "powers": [
+              3,
+              3,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 1038,
+            "powers": [
+              3,
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 368,
+            "powers": [
+              3,
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 38,
+            "powers": [
+              3,
+              2,
+              3,
+              0
+            ]
+          },
+          {
+            "coefficient": -2,
+            "powers": [
+              3,
+              2,
+              2,
+              1
+            ]
+          },
+          {
+            "coefficient": -688,
+            "powers": [
+              3,
+              2,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": -52,
+            "powers": [
+              3,
+              2,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": 720,
+            "powers": [
+              3,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 804,
+            "powers": [
+              3,
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 46,
+            "powers": [
+              3,
+              1,
+              3,
+              0
+            ]
+          },
+          {
+            "coefficient": -11,
+            "powers": [
+              3,
+              1,
+              2,
+              1
+            ]
+          },
+          {
+            "coefficient": -332,
+            "powers": [
+              3,
+              1,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": 26,
+            "powers": [
+              3,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": 48,
+            "powers": [
+              3,
+              1,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 228,
+            "powers": [
+              3,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 4,
+            "powers": [
+              3,
+              0,
+              3,
+              0
+            ]
+          },
+          {
+            "coefficient": -14,
+            "powers": [
+              3,
+              0,
+              2,
+              1
+            ]
+          },
+          {
+            "coefficient": -88,
+            "powers": [
+              3,
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": 32,
+            "powers": [
+              3,
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": -1,
+            "powers": [
+              2,
+              10,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -17,
+            "powers": [
+              2,
+              9,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 1,
+            "powers": [
+              2,
+              8,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": -42,
+            "powers": [
+              2,
+              8,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 9,
+            "powers": [
+              2,
+              7,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 3,
+            "powers": [
+              2,
+              7,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 200,
+            "powers": [
+              2,
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -1,
+            "powers": [
+              2,
+              6,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": 52,
+            "powers": [
+              2,
+              6,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 59,
+            "powers": [
+              2,
+              6,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 886,
+            "powers": [
+              2,
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -33,
+            "powers": [
+              2,
+              5,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": -5,
+            "powers": [
+              2,
+              5,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": 468,
+            "powers": [
+              2,
+              5,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 360,
+            "powers": [
+              2,
+              5,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 1186,
+            "powers": [
+              2,
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 3,
+            "powers": [
+              2,
+              4,
+              3,
+              0
+            ]
+          },
+          {
+            "coefficient": -304,
+            "powers": [
+              2,
+              4,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": -53,
+            "powers": [
+              2,
+              4,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": 1282,
+            "powers": [
+              2,
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 954,
+            "powers": [
+              2,
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 520,
+            "powers": [
+              2,
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 43,
+            "powers": [
+              2,
+              3,
+              3,
+              0
+            ]
+          },
+          {
+            "coefficient": 1,
+            "powers": [
+              2,
+              3,
+              2,
+              1
+            ]
+          },
+          {
+            "coefficient": -758,
+            "powers": [
+              2,
+              3,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": -138,
+            "powers": [
+              2,
+              3,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": 1414,
+            "powers": [
+              2,
+              3,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 1238,
+            "powers": [
+              2,
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 64,
+            "powers": [
+              2,
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -2,
+            "powers": [
+              2,
+              2,
+              4,
+              0
+            ]
+          },
+          {
+            "coefficient": 94,
+            "powers": [
+              2,
+              2,
+              3,
+              0
+            ]
+          },
+          {
+            "coefficient": -7,
+            "powers": [
+              2,
+              2,
+              2,
+              1
+            ]
+          },
+          {
+            "coefficient": -820,
+            "powers": [
+              2,
+              2,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": -126,
+            "powers": [
+              2,
+              2,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": 400,
+            "powers": [
+              2,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 758,
+            "powers": [
+              2,
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": -2,
+            "powers": [
+              2,
+              1,
+              4,
+              0
+            ]
+          },
+          {
+            "coefficient": 1,
+            "powers": [
+              2,
+              1,
+              3,
+              1
+            ]
+          },
+          {
+            "coefficient": 82,
+            "powers": [
+              2,
+              1,
+              3,
+              0
+            ]
+          },
+          {
+            "coefficient": -22,
+            "powers": [
+              2,
+              1,
+              2,
+              1
+            ]
+          },
+          {
+            "coefficient": -336,
+            "powers": [
+              2,
+              1,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": -6,
+            "powers": [
+              2,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": 176,
+            "powers": [
+              2,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 1,
+            "powers": [
+              2,
+              0,
+              3,
+              1
+            ]
+          },
+          {
+            "coefficient": 12,
+            "powers": [
+              2,
+              0,
+              3,
+              0
+            ]
+          },
+          {
+            "coefficient": -20,
+            "powers": [
+              2,
+              0,
+              2,
+              1
+            ]
+          },
+          {
+            "coefficient": -104,
+            "powers": [
+              2,
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": 18,
+            "powers": [
+              2,
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": -2,
+            "powers": [
+              1,
+              10,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -16,
+            "powers": [
+              1,
+              9,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 2,
+            "powers": [
+              1,
+              8,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 2,
+            "powers": [
+              1,
+              8,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 6,
+            "powers": [
+              1,
+              7,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 6,
+            "powers": [
+              1,
+              7,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 224,
+            "powers": [
+              1,
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -2,
+            "powers": [
+              1,
+              6,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": 48,
+            "powers": [
+              1,
+              6,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 76,
+            "powers": [
+              1,
+              6,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 504,
+            "powers": [
+              1,
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -48,
+            "powers": [
+              1,
+              5,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": -10,
+            "powers": [
+              1,
+              5,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": 406,
+            "powers": [
+              1,
+              5,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 342,
+            "powers": [
+              1,
+              5,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 396,
+            "powers": [
+              1,
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 6,
+            "powers": [
+              1,
+              4,
+              3,
+              0
+            ]
+          },
+          {
+            "coefficient": -322,
+            "powers": [
+              1,
+              4,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": -70,
+            "powers": [
+              1,
+              4,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": 824,
+            "powers": [
+              1,
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 718,
+            "powers": [
+              1,
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 80,
+            "powers": [
+              1,
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 62,
+            "powers": [
+              1,
+              3,
+              3,
+              0
+            ]
+          },
+          {
+            "coefficient": 2,
+            "powers": [
+              1,
+              3,
+              2,
+              1
+            ]
+          },
+          {
+            "coefficient": -576,
+            "powers": [
+              1,
+              3,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": -144,
+            "powers": [
+              1,
+              3,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": 604,
+            "powers": [
+              1,
+              3,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 764,
+            "powers": [
+              1,
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": -4,
+            "powers": [
+              1,
+              2,
+              4,
+              0
+            ]
+          },
+          {
+            "coefficient": 96,
+            "powers": [
+              1,
+              2,
+              3,
+              0
+            ]
+          },
+          {
+            "coefficient": -8,
+            "powers": [
+              1,
+              2,
+              2,
+              1
+            ]
+          },
+          {
+            "coefficient": -452,
+            "powers": [
+              1,
+              2,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": -112,
+            "powers": [
+              1,
+              2,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": 96,
+            "powers": [
+              1,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 396,
+            "powers": [
+              1,
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": -4,
+            "powers": [
+              1,
+              1,
+              4,
+              0
+            ]
+          },
+          {
+            "coefficient": 2,
+            "powers": [
+              1,
+              1,
+              3,
+              1
+            ]
+          },
+          {
+            "coefficient": 58,
+            "powers": [
+              1,
+              1,
+              3,
+              0
+            ]
+          },
+          {
+            "coefficient": -22,
+            "powers": [
+              1,
+              1,
+              2,
+              1
+            ]
+          },
+          {
+            "coefficient": -184,
+            "powers": [
+              1,
+              1,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": -20,
+            "powers": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": 80,
+            "powers": [
+              1,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 2,
+            "powers": [
+              1,
+              0,
+              3,
+              1
+            ]
+          },
+          {
+            "coefficient": 12,
+            "powers": [
+              1,
+              0,
+              3,
+              0
+            ]
+          },
+          {
+            "coefficient": -14,
+            "powers": [
+              1,
+              0,
+              2,
+              1
+            ]
+          },
+          {
+            "coefficient": -64,
+            "powers": [
+              1,
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": 4,
+            "powers": [
+              1,
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": -1,
+            "powers": [
+              0,
+              10,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -5,
+            "powers": [
+              0,
+              9,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 1,
+            "powers": [
+              0,
+              8,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 10,
+            "powers": [
+              0,
+              8,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 1,
+            "powers": [
+              0,
+              7,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 3,
+            "powers": [
+              0,
+              7,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 74,
+            "powers": [
+              0,
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -1,
+            "powers": [
+              0,
+              6,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": 18,
+            "powers": [
+              0,
+              6,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 31,
+            "powers": [
+              0,
+              6,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 108,
+            "powers": [
+              0,
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": -21,
+            "powers": [
+              0,
+              5,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": -5,
+            "powers": [
+              0,
+              5,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": 134,
+            "powers": [
+              0,
+              5,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 116,
+            "powers": [
+              0,
+              5,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 48,
+            "powers": [
+              0,
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": 3,
+            "powers": [
+              0,
+              4,
+              3,
+              0
+            ]
+          },
+          {
+            "coefficient": -118,
+            "powers": [
+              0,
+              4,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": -29,
+            "powers": [
+              0,
+              4,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": 212,
+            "powers": [
+              0,
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 208,
+            "powers": [
+              0,
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 27,
+            "powers": [
+              0,
+              3,
+              3,
+              0
+            ]
+          },
+          {
+            "coefficient": 1,
+            "powers": [
+              0,
+              3,
+              2,
+              1
+            ]
+          },
+          {
+            "coefficient": -166,
+            "powers": [
+              0,
+              3,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": -52,
+            "powers": [
+              0,
+              3,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": 96,
+            "powers": [
+              0,
+              3,
+              1,
+              0
+            ]
+          },
+          {
+            "coefficient": 192,
+            "powers": [
+              0,
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": -2,
+            "powers": [
+              0,
+              2,
+              4,
+              0
+            ]
+          },
+          {
+            "coefficient": 34,
+            "powers": [
+              0,
+              2,
+              3,
+              0
+            ]
+          },
+          {
+            "coefficient": -3,
+            "powers": [
+              0,
+              2,
+              2,
+              1
+            ]
+          },
+          {
+            "coefficient": -92,
+            "powers": [
+              0,
+              2,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": -36,
+            "powers": [
+              0,
+              2,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": 88,
+            "powers": [
+              0,
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": -2,
+            "powers": [
+              0,
+              1,
+              4,
+              0
+            ]
+          },
+          {
+            "coefficient": 1,
+            "powers": [
+              0,
+              1,
+              3,
+              1
+            ]
+          },
+          {
+            "coefficient": 14,
+            "powers": [
+              0,
+              1,
+              3,
+              0
+            ]
+          },
+          {
+            "coefficient": -8,
+            "powers": [
+              0,
+              1,
+              2,
+              1
+            ]
+          },
+          {
+            "coefficient": -40,
+            "powers": [
+              0,
+              1,
+              2,
+              0
+            ]
+          },
+          {
+            "coefficient": -8,
+            "powers": [
+              0,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "coefficient": 16,
+            "powers": [
+              0,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": 1,
+            "powers": [
+              0,
+              0,
+              3,
+              1
+            ]
+          },
+          {
+            "coefficient": 4,
+            "powers": [
+              0,
+              0,
+              3,
+              0
+            ]
+          },
+          {
+            "coefficient": -4,
+            "powers": [
+              0,
+              0,
+              2,
+              1
+            ]
+          },
+          {
+            "coefficient": -16,
+            "powers": [
+              0,
+              0,
+              2,
+              0
+            ]
+          }
+        ],
+        "mass_row_budgets": [
+          2395520,
+          5772992,
+          27796672,
+          8776544,
+          9943904,
+          1223936,
+          94000,
+          4832,
+          160
+        ],
+        "post_denominator_budgets": [
+          16337024,
+          73146432,
+          22533664
+        ]
+      }
+    ],
+    "pinned_sources": 6,
+    "residual_integer_constant": 4720395566034104947782451200000000
+  },
+  "exact_checks": 50547,
+  "human_operator": "Li Botao",
+  "scope": "Complete fixed-period compact-reference Gram comparison and two real mass responses; no interacting spectral gap, clustering, coarse comparison or critical trajectory.",
+  "sha256": {
+    "complete_reference_gram.md": "4ce4082e0809af70e843f8b74074bef4ec9259fda1b3a55d075ec85173fc3d3d",
+    "source_registry.json": "51988e7f47f19bb7a4567736dde1a4c8b7b8bdbd83491221b3354418b0bcb525",
+    "verify_complete_reference_gram.py": "058e40c61a3705b8bcb5a8eb20641be91d93c5f35b5bdc479c471f2941f545d7"
+  },
+  "status": "PASS"
+}

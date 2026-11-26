@@ -1,0 +1,34 @@
+{
+  "accepted_wilson_score": 40,
+  "additional_independent_review_checks": {
+    "counted_in_author_total": false,
+    "status": "PASS",
+    "symmetrized_clifford_tensor_entries": 256
+  },
+  "author_reviewed": "ChatGPT, GPT-6 Astra Pro, /root",
+  "b08_status": "open",
+  "date": "2026-11-27 Asia/Shanghai",
+  "frozen_core_files_unchanged": true,
+  "human_operator": "Li Botao",
+  "replay": {
+    "certificate_regenerated": false,
+    "command": "python3 -I -B b08-local-20261127/cubic/verify_covariant_cubic_difference.py --check",
+    "exact_checks": 17259,
+    "status": "PASS"
+  },
+  "review_type": "Distinct internal AI analytic review and read-only exact verifier replay; not independent human or proof-assistant certification.",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/b08_reference_response",
+  "scope": "Complete arbitrary-link local source polynomial identity, both covariant difference parts and exact unexpanded-row coefficient price; no interacting bound, physical spectral gap or B08 completion.",
+  "sha256": {
+    "cubic/covariant_cubic_difference.md": "6f9afc4513d1b4b3899a1b9727b2b998e21be2d2e95a2627988d41172ed1b05a",
+    "cubic/covariant_cubic_difference_certificate.json": "101a4015f8fd364e7a40d0cb5b5553a0479e279da647e5f51a62d8e88607ea33",
+    "cubic/independent_review_reference.md": "4390a9a5b1df969f609708367c173b6a246902cb1c2db12f025f128f03107849",
+    "cubic/source_registry.json": "4cf12f911545d859a0c93ab5af4b04070cfb2f1c4ec128bcca7e70c23fea89a4",
+    "cubic/sources/current_and_ward.md": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+    "cubic/sources/e07_inventory.md": "8c2a3dbf086ffcb30488d34104187ece07eebc4fc8115d612beb41732d6c2ee4",
+    "cubic/sources/full_ward_defect_adjoint.md": "0a70368bc93f471edb4008fb0e7c5e5dc9ca6a91ecf35eff6c0e11fc9f5702e2",
+    "cubic/sources/spacetime_two_jet_sources.md": "cc035f3e4bc5c29e288b13356a5d58009d2448ff71b6ed5ffdc923f9365c8c18",
+    "cubic/verify_covariant_cubic_difference.py": "81939a38882235a7c0389312c9072f418acb89b9fc9a182f6b36cc4bb9fe991a"
+  },
+  "status": "accepted_without_correction"
+}

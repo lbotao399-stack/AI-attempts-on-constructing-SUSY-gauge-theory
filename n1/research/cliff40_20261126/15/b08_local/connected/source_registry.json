@@ -1,0 +1,66 @@
+[
+  {
+    "bytes": 18472,
+    "file": "sources/spacetime_two_jet_sources.md",
+    "git_blob": "fa613d96fb4e3d226af9a9ee44cfe68e449c3551",
+    "path": "n1/research/cliff40_20261126/15/b08_defect/saturation/spacetime_two_jet_sources.md",
+    "ref": "e73b5f462ca661f3fee0d7b365915e79d7c921d9",
+    "sha256": "cc035f3e4bc5c29e288b13356a5d58009d2448ff71b6ed5ffdc923f9365c8c18"
+  },
+  {
+    "bytes": 20058,
+    "file": "sources/reference_transverse_defect.md",
+    "git_blob": "571e8ef852e2fbd00f7f145c0939c51f4fddc778",
+    "path": "n1/research/cliff40_20261126/15/b08_defect/reference/reference_transverse_defect.md",
+    "ref": "e73b5f462ca661f3fee0d7b365915e79d7c921d9",
+    "sha256": "06eb500c820c978abd74502ac9e91728c209cfc3476624b80294660ff17ebb23"
+  },
+  {
+    "bytes": 19685,
+    "file": "sources/reference_mass_jets.md",
+    "git_blob": "45467a8107fa3cdcc4e1845bd714068482acca85",
+    "path": "n1/research/cliff40_20261126/15/b08_signal/reference/reference_mass_jets.md",
+    "ref": "e73b5f462ca661f3fee0d7b365915e79d7c921d9",
+    "sha256": "658963b817d21a49384f8fae78bd546b55cef484e7e3cc40c3a74543c803926e"
+  },
+  {
+    "bytes": 20364,
+    "file": "sources/physical_current_joint_domain.md",
+    "git_blob": "67277146f56cd981170ec3efd79e39dcbb50d3e3",
+    "path": "n1/research/cliff40_20261126/15/b08_full/connected/physical_current_joint_domain.md",
+    "ref": "e73b5f462ca661f3fee0d7b365915e79d7c921d9",
+    "sha256": "ab1b31f6fa3c5a813ae06954b47047e0ea653d0abef48169cda4cb42cfb72d6b"
+  },
+  {
+    "bytes": 21211,
+    "file": "sources/complete_physical_saturation.md",
+    "git_blob": "26779c0d8b84adc4b8f4812c65e94453a588825e",
+    "path": "n1/research/cliff40_20261126/15/b08_physical/saturation/complete_physical_saturation.md",
+    "ref": "e73b5f462ca661f3fee0d7b365915e79d7c921d9",
+    "sha256": "c55c237992c93abf40dc8e98b99c9daea2108d4a6d7f0ee64060f6d6e06f6327"
+  },
+  {
+    "bytes": 17273,
+    "file": "sources/current_and_ward.md",
+    "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+    "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+    "ref": "e73b5f462ca661f3fee0d7b365915e79d7c921d9",
+    "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+  },
+  {
+    "bytes": 17998,
+    "file": "sources/all_slab_majorana_transfer.md",
+    "git_blob": "e43f6139774cd87ca54f764fa8f9705667c8726c",
+    "path": "n1/research/cliff40_20261126/15/b08_defect/saturation/sources/all_slab_majorana_transfer.md",
+    "ref": "e73b5f462ca661f3fee0d7b365915e79d7c921d9",
+    "sha256": "f8501a10badae173cfc3708bfc841ac4042108e7fca0bc33caf35f2a36cd6656"
+  },
+  {
+    "bytes": 17202,
+    "file": "sources/wilson_defect_inventory.md",
+    "git_blob": "29a60a774e43822d1496a150a08aeb08b7684d2f",
+    "path": "n1/research/team_20261124/e07/README.md",
+    "ref": "d752d60d42443378ada25f04e6d5d80e5b13b9bc",
+    "sha256": "8c2a3dbf086ffcb30488d34104187ece07eebc4fc8115d612beb41732d6c2ee4"
+  }
+]

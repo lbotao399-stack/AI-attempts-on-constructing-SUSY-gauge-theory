@@ -1,0 +1,123 @@
+{
+  "accepted_wilson_score": 40,
+  "author": "ChatGPT, GPT-6 Astra Pro, /root",
+  "b08_status": "open",
+  "checks": {
+    "all_difference_row_monomials": 4,
+    "all_difference_row_price": 4,
+    "all_eight_adjoint_orientations": 8,
+    "all_eight_compact_adjoint_links_entry": 72,
+    "all_eight_compact_adjoint_links_shape": 8,
+    "all_endpoint_transport_coefficients": 3276,
+    "all_four_original_spinors": 1,
+    "all_local_cubic_coefficients": 880,
+    "all_nine_original_sites": 1,
+    "all_three_original_colors": 1,
+    "both_difference_parts_retained": 1,
+    "complete_adjoint_skew_entry": 27,
+    "complete_adjoint_skew_shape": 3,
+    "complete_antiperiodic_source_seams": 5460,
+    "complete_charge_skew_entry": 16,
+    "complete_charge_skew_shape": 1,
+    "complete_clifford_entry": 256,
+    "complete_clifford_shape": 16,
+    "complete_color_lie_algebra_entry": 81,
+    "complete_color_lie_algebra_shape": 9,
+    "complete_majorana_clifford_entry": 64,
+    "complete_majorana_clifford_shape": 4,
+    "complete_noncommuting_centered_second": 1820,
+    "complete_noncommuting_source_difference": 1820,
+    "complete_source_coordinates_and_original_hopping_zeros": 1,
+    "complete_transport_coefficient_count": 1,
+    "difference_row_all_three_colors": 1092,
+    "dropping_second_difference_fails": 1,
+    "entire_identity_source_difference": 1092,
+    "exact_explicit_source_coupling_response": 4,
+    "full_centered_and_second_difference": 1092,
+    "full_four_spinor_difference_price": 1,
+    "noncommuting_compact_links_retained": 1,
+    "nonidentity_colors_do_not_cancel_internally": 1,
+    "ordinary_constant_not_covariantly_constant": 1,
+    "original_incoming_right_derivative_entry": 108,
+    "original_incoming_right_derivative_shape": 12,
+    "seam_keeps_original_nonzero_coordinates": 3,
+    "single_direction_not_zero": 4,
+    "source_bytes": 4,
+    "source_git_blob": 4,
+    "source_sha256": 4
+  },
+  "details": {
+    "ambient_majorana_coordinates": 108,
+    "complete_noncommuting_monomials_per_output": [
+      455,
+      455,
+      455,
+      455
+    ],
+    "exact_temporal_hopping_zero_coordinates": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "formal_transport_coefficients": 72,
+    "immutable_source_records": 4,
+    "individual_direction_monomials_per_output": [
+      [
+        9,
+        9,
+        9,
+        9
+      ],
+      [
+        10,
+        10,
+        10,
+        10
+      ],
+      [
+        10,
+        10,
+        10,
+        10
+      ],
+      [
+        9,
+        9,
+        9,
+        9
+      ]
+    ],
+    "nonidentity_repeated_color_monomials": 728,
+    "nonzero_source_coordinates_in_fixture": 96,
+    "unexpanded_difference_monomials_per_output": [
+      273,
+      273,
+      273,
+      273
+    ],
+    "unexpanded_difference_price_per_output": [
+      "336",
+      "336",
+      "336",
+      "336"
+    ]
+  },
+  "exact_checks": 17259,
+  "human_operator": "Li Botao",
+  "scope": "Complete arbitrary-link local source identity and full coefficient enumeration; no interacting response bound or physical spectral-gap assertion.",
+  "sha256": {
+    "covariant_cubic_difference.md": "6f9afc4513d1b4b3899a1b9727b2b998e21be2d2e95a2627988d41172ed1b05a",
+    "source_registry.json": "4cf12f911545d859a0c93ab5af4b04070cfb2f1c4ec128bcca7e70c23fea89a4",
+    "verify_covariant_cubic_difference.py": "81939a38882235a7c0389312c9072f418acb89b9fc9a182f6b36cc4bb9fe991a"
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "file": "../cubic/covariant_cubic_difference.md",
+    "scope": "Same-packet exact finite-lattice cubic identity, separately reviewed; no remote commit claimed.",
+    "sha256": "6f9afc4513d1b4b3899a1b9727b2b998e21be2d2e95a2627988d41172ed1b05a"
+  },
+  {
+    "file": "../cubic/verify_covariant_cubic_difference.py",
+    "scope": "Same-packet exact finite-lattice cubic identity, separately reviewed; no remote commit claimed.",
+    "sha256": "81939a38882235a7c0389312c9072f418acb89b9fc9a182f6b36cc4bb9fe991a"
+  },
+  {
+    "file": "../cubic/covariant_cubic_difference_certificate.json",
+    "scope": "Same-packet exact finite-lattice cubic identity, separately reviewed; no remote commit claimed.",
+    "sha256": "101a4015f8fd364e7a40d0cb5b5553a0479e279da647e5f51a62d8e88607ea33"
+  }
+]

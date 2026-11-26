@@ -1,0 +1,26 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root",
+  "author_reviewed": "ChatGPT, GPT-6 Astra Pro, /root/b08_determinant_signal",
+  "human_operator": "Li Botao",
+  "review_date": "2026-11-27",
+  "timezone": "Asia/Shanghai",
+  "review_type": "Distinct internal AI analytic review and separate read-only exact verifier replay",
+  "contribution_disclosure": "Reviewer required the real full-column formulation, complete source derivatives, and an actual kinetic square-root coupling differentiability proof during development. Author supplied the frozen proof.",
+  "command": "python3 -I -B verify_physical_connected_first_response.py --check",
+  "decision": "PASS as an exact finite-regulator physical first-response inequality",
+  "certificate_checks": 1519,
+  "read_only_checks_including_certificate_match": 1520,
+  "corrections_to_frozen_files": [],
+  "sha256_reviewed": {
+    "physical_connected_first_response.md": "e8b13042f7e36a627ea78816793bd983df5d5536b6e90738ef42526378cd4d57",
+    "verify_physical_connected_first_response.py": "9a8498098e2fce3e59c2946bfdc167a4e949c0539496822c1aebfe7e63fed8a8",
+    "physical_connected_first_response_certificate.json": "40befda02da308878dbb7d4cc7b13c53edcef734fd88c2bbc602cc6fa1644346",
+    "source_registry.json": "35b1d275e8ecf76de656840157ac3d8c03b02e4021461b92b822ba4642640b99"
+  },
+  "review_file": "independent_review_root.md",
+  "sha256_review": "bc7d4a214e0056c7815ffa4431f796cdc70d8492bdfb12dc8e1588d63ccd5c6e",
+  "b08_status": "open",
+  "accepted_wilson_score": 40,
+  "physical_mass_gap_assumed": false,
+  "uniform_physical_first_response_bound_proved": false
+}

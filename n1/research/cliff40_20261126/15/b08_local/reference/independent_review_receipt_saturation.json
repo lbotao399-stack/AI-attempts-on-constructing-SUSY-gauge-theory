@@ -1,0 +1,44 @@
+{
+  "accepted_wilson_score": 40,
+  "analytic_corrections_requested": [],
+  "author_reviewed": "ChatGPT, GPT-6 Astra Pro, /root/b08_reference_response",
+  "b08_status": "open",
+  "command": "python3 -I -B verify_complete_reference_gram.py --check",
+  "corrections_requested": [
+    "Equation (3) left-parenthesis rendering typo; corrected before reviewed freeze."
+  ],
+  "decision": "PASS within stated complete compact-reference scope",
+  "exact_checks": 50547,
+  "full_grid_fixture": {
+    "fine_majorana_coordinates": 248832,
+    "mass_coefficients": [
+      0,
+      1,
+      2
+    ],
+    "period": 12,
+    "scope": "Exact finite separated algebra, distinct from the N/3 theorem and uniform threshold.",
+    "signed_mass_centers": [
+      "-1/2592",
+      "0",
+      "1/2592"
+    ],
+    "spatial_modes": 1728,
+    "thermal_positions": 12,
+    "time": 5
+  },
+  "human_operator": "Li Botao",
+  "interacting_coarse_comparison_proved": false,
+  "physical_exponential_clustering_assumed": false,
+  "physical_mass_gap_assumed": false,
+  "review_date_utc": "2026-11-27",
+  "review_type": "Distinct internal AI analytic review and read-only exact verifier replay",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/b08_connected_saturation",
+  "sha256_review": "a237d6b73115c0ce9a2dbe3d1a91dcdd5703788a76797f72990d635dd41708d7",
+  "sha256_reviewed": {
+    "complete_reference_gram.md": "4ce4082e0809af70e843f8b74074bef4ec9259fda1b3a55d075ec85173fc3d3d",
+    "complete_reference_gram_certificate.json": "151c95e9a0444cf5d8a6c3002fa6500eb7ca576fd67bc7de9526957728817ebc",
+    "source_registry.json": "51988e7f47f19bb7a4567736dde1a4c8b7b8bdbd83491221b3354418b0bcb525",
+    "verify_complete_reference_gram.py": "058e40c61a3705b8bcb5a8eb20641be91d93c5f35b5bdc479c471f2941f545d7"
+  }
+}
