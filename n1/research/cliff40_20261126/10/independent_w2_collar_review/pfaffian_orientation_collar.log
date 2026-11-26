@@ -1,0 +1,3 @@
+strict fixture: average sign=4/5, complex perturbation=9/200, bad absolute mass=21/200
+strict fixture: trimmed floor=13/20, relative loss bound=21/151
+failure: average sign=1/100000000, perturbation=1/100000000, bad absolute mass=10001/100000000, D(-p)=0

@@ -1,0 +1,14 @@
+edge-disjoint animal sufficient p: 3.1039748897017130800671013434491063082336878657052965311986737786269047477937360187783457011247E-45
+Wilson conditional max-density coefficient C: 19.170265458008876450001668245448079526882834687228300850073628084765872444885367097307500269021
+adjoint cap: 8e-10
+  Haar good mass interval: 2.716244362101680397122282894891E-29 2.716244362101680397339582443859E-29
+  Haar good mass: 2.7162443621016803972526626E-29
+  required upper density ratio, at least: 3.6815538909255390E+28
+  necessary beta from normalized conditional upper bound: 2.5750407522021681E+17
+adjoint cap: 2.668113e-7
+  Haar good mass interval: 1.007654232874361606880941371116E-21 1.007654232874370573526116711354E-21
+  Haar good mass: 1.0076542328743669868680466E-21
+  required upper density ratio, at least: 9.9240390937222921E+20
+  necessary beta from normalized conditional upper bound: 2.3150247728472710E+12
+rational obstruction: beta <= 2e17 implies conditional good probability < 4/5
+rational obstruction: current cap and beta <= 1e12 imply conditional good probability < 0.33

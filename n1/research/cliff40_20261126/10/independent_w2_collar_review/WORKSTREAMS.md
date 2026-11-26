@@ -51,3 +51,7 @@ The original positive normalization and a separate signed amplitude normalizatio
 ### Edge-disjoint witness refinement
 
 A six-coloring is optimal for elementary plaquettes sharing a fine link. Extracting one of these colors yields link-read disjoint witnesses without coarsening all the way to disjoint patches. A conditional product tail only for these edge-disjoint lists is enough for an intermediate sufficient animal threshold. Link-disjoint events are not known to be independent under the actual conditioned gauge law; no probabilistic or support-price closure is inferred.
+
+### Signed orientation reserve
+
+For a separately factored signed weight on the original normalized law, the verified collar test requires base average-sign magnitude strictly larger than the sum of complex perturbation and trimmed weighted mass. A finite unweighted Haar benchmark shows why mere edge-disjointness is not enough at the working curvature cap (single-plaquette good mass `1.008e-21`). The pure-Wilson benchmark is not the Pfaffian-weighted tagged law.
