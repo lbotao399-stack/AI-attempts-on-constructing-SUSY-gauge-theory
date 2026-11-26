@@ -32,6 +32,16 @@ On $36^4\to12^4\to4^4$, each draw samples all 216 internal links per second cell
 | [4](b08-sample36-z4.json) | 1671 | 0.015866460 | 0.016603150 | 0.017491968 | $5.18\,10^{-11}$ |
 | [16](b08-sample36-z16.json) | 1672 | 0.240962270 | 0.244870782 | 0.249239365 | $2.03\,10^{-9}$ |
 
+On Beijing A8, the same seed 1671 at $z=4$ gave the following two-pass Lanczos observations. Each residual was computed by applying the original operator to the reconstructed unit vector. The three draws use the same seed at different volumes. They supply one observation per volume. [Cluster receipts](b08-a8-replays.json)
+
+| Fine side | Intermediate side | Final side | Lowest Ritz value | Direct residual |
+|---:|---:|---:|---:|---:|
+| 36 | 12 | 4 | 0.017422129246308645 | $3.49\,10^{-10}$ |
+| 72 | 24 | 8 | 0.017087267665668367 | $1.18\,10^{-9}$ |
+| 144 | 48 | 16 | 0.016980392534580533 | $1.33\,10^{-9}$ |
+
+The independent NumPy conditional-mean replay on the $144^4$ fine torus covered all 495 charged and 1,320 neutral representatives at each of the five stiffnesses. The five minima agreed with the SciPy record to within $2.45\,10^{-15}$, including the recorded minimizing momenta. Both job checkpoints passed their CRC32 checks. [Mean replay](replay_mean_numpy.py) · [Sampled replay](numpy_lanczos.py)
+
 At each fixed finite stiffness and $-1/2592\le m<0$, the local periodic witnesses give
 $$
 \lambda_{\min}(\operatorname{Re}L_2)\longrightarrow\frac{3m}{1+m},

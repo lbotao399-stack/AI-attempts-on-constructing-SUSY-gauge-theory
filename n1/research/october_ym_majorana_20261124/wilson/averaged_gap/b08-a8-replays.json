@@ -1,0 +1,122 @@
+{
+  "input_commit": "3edefc6c293e92c7f82f6f2c3e5cf6f7b8b33a4a",
+  "mass": "-1/2592",
+  "fine_field": "PR 167 flat thermal seam",
+  "numpy": "2.4.6",
+  "sampled": {
+    "job": "5783004",
+    "state": "COMPLETED",
+    "exit_code": "0:0",
+    "elapsed": "00:21:36",
+    "allocated_cpus": 4,
+    "checkpoint_json": {
+      "crc32": 2362737208,
+      "sha256": "92999e559b6d5df17d2402579b3e92bc50206e8fae92ef924ff60826db009629"
+    },
+    "stiffness": 4,
+    "seed": 1671,
+    "rows": [
+      {
+        "fine_side": 36,
+        "intermediate_side": 12,
+        "final_side": 4,
+        "lanczos_steps": 80,
+        "ritz_value": 0.017422129246308645,
+        "direct_residual": 3.4873965996162943e-10,
+        "charged_constant_rayleigh": 0.021290479931704173,
+        "wall_seconds": 2.2143427822738886
+      },
+      {
+        "fine_side": 72,
+        "intermediate_side": 24,
+        "final_side": 8,
+        "lanczos_steps": 144,
+        "ritz_value": 0.017087267665668367,
+        "direct_residual": 1.1753077770915939e-09,
+        "charged_constant_rayleigh": 0.020891853370802776,
+        "wall_seconds": 39.303586676716805
+      },
+      {
+        "fine_side": 144,
+        "intermediate_side": 48,
+        "final_side": 16,
+        "lanczos_steps": 288,
+        "ritz_value": 0.016980392534580533,
+        "direct_residual": 1.3274465472150265e-09,
+        "charged_constant_rayleigh": 0.020753338337943315,
+        "wall_seconds": 1253.8531592357904
+      }
+    ]
+  },
+  "conditional_mean": {
+    "job": "5783613",
+    "state": "COMPLETED",
+    "exit_code": "0:0",
+    "elapsed": "00:00:10",
+    "allocated_cpus": 1,
+    "checkpoint_json": {
+      "crc32": 1983797769,
+      "sha256": "9b20c291cd6d8e43a4ada44e358babf440858fb7efb2fc0ee9e74faaa46872d5"
+    },
+    "fine_side": 144,
+    "charged_representatives": 495,
+    "neutral_representatives": 1320,
+    "rows": [
+      {
+        "stiffness": 0,
+        "gap": 0.0029489192760996374,
+        "residual": 2.6241462713635395e-15,
+        "index": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "stiffness": 1,
+        "gap": 0.0036184252552233787,
+        "residual": 1.345071703440493e-15,
+        "index": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "stiffness": 4,
+        "gap": 0.020493155947837405,
+        "residual": 1.14047120582084e-15,
+        "index": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "stiffness": 16,
+        "gap": 0.29076783451721333,
+        "residual": 2.4198285864434024e-15,
+        "index": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "stiffness": 64,
+        "gap": 0.5054368538900333,
+        "residual": 2.678655896560458e-15,
+        "index": [
+          0.0,
+          0.0,
+          0.0,
+          8.0
+        ]
+      }
+    ]
+  }
+}
