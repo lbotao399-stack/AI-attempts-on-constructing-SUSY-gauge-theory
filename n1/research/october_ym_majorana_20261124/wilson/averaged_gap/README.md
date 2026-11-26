@@ -22,6 +22,8 @@ For the original Wilson-distributed fine field, all sufficiently large Wilson in
 
 Along $z=b\beta$ with fixed $b>0$, the weak-coupling lower limit of the smallest eigenvalue of the mean is at least $643/21600>1/72$. This holds under the pure Wilson law, the absolute bare Majorana Pfaffian, and the absolute joint two-block Pfaffian with the final gauge field integrated. A relative-entropy estimate controls both fine plaquettes and tagged outgoing-link errors. [Absolute Majorana-weighted mean](absolute_joint_mean.md)
 
+For the Wilson law with both October kernels and the absolute joint Majorana weight, one can hold the final gauge field fixed and integrate the intermediate and fine fields. Residual gauge symmetry and a deterministic estimate on the embedded final sites give $\mathbb E[\operatorname{Re}L_2\mid V_2]\ge(139/864)I$ at every stiffness throughout the mass cap. For the signed mean a negative-weight fraction below $127/3571$ suffices to retain a gap above $1/72$. [Proof](gauge_orbit_mean.md) · [Independent AI scope review](gauge_orbit_review.md)
+
 ### Operator diagonalized separately on each draw
 
 On $36^4\to12^4\to4^4$, each draw samples all 216 internal links per second cell and averages the ordered adjoint transports along every shortest path. The matrix-free eigensolver targets the smallest Hermitian eigenvalue. The last column is a residual norm. The following decimals summarize the 12 observations per row.
@@ -41,6 +43,12 @@ On Beijing A8, the same seed 1671 at $z=4$ gave the following two-pass Lanczos o
 | 144 | 48 | 16 | 0.016980392534580533 | $1.33\,10^{-9}$ |
 
 The independent NumPy conditional-mean replay on the $144^4$ fine torus covered all 495 charged and 1,320 neutral representatives at each of the five stiffnesses. The five minima agreed with the SciPy record to within $2.45\,10^{-15}$, including the recorded minimizing momenta. Both job checkpoints passed their CRC32 checks. [Mean replay](replay_mean_numpy.py) · [Sampled replay](numpy_lanczos.py)
+
+On the $72^4$ fine lattice, 20 independent draws per stiffness gave counts of lowest Ritz values below $1/72$ as follows. Every retained residual is below $2.44\,10^{-9}$. A subthreshold Rayleigh quotient supplies an upper bound on the true minimum. A Ritz value above threshold alone gives no lower spectral enclosure. [All 120 seeds and residuals](b08-a8-crossover72.json)
+
+| $z$ | 3.45 | 3.55 | 3.65 | 3.75 | 3.85 | 4.00 |
+|---|---:|---:|---:|---:|---:|---:|
+| Subthreshold Ritz values out of 20 | 20 | 20 | 18 | 0 | 0 | 0 |
 
 At each fixed finite stiffness and $-1/2592\le m<0$, the local periodic witnesses give
 $$
