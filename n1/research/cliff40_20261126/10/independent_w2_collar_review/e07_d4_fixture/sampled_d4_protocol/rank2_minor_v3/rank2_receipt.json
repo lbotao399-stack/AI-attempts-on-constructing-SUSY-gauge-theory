@@ -1,0 +1,37 @@
+{
+  "scope": "native N2 Wilson-Majorana selected cofactor columns; no Ward times, no chains; finite numeric rank indication only",
+  "q": 0.9684269642853783,
+  "mass": -3.0315730357146218,
+  "Msmall_singular": [
+    0.0597561957101365,
+    4.675424867820784e-16,
+    1.3186322813561257e-16
+  ],
+  "tail_abs": 4.214828324739676e-15,
+  "independent_minor_relative": 1.6770584364512861e-15,
+  "alternate_chart_relative": 2.7197596508541342e-14,
+  "selected_source_norm": 1.7504508080670566e+16,
+  "selected_root_source_relative_residual": 2.6395119941530243e-15,
+  "original_seed": 173,
+  "opposite_sides": [
+    {
+      "q": 0.9683269642853783,
+      "relative_source": 1.8198458622433582e-11,
+      "relative_pf": 1.6983829325354168e-11,
+      "oriented_sign": -1
+    },
+    {
+      "q": 0.9685269642853783,
+      "relative_source": 1.9566369403286933e-11,
+      "relative_pf": 1.514060607563809e-11,
+      "oriented_sign": 1
+    },
+    {
+      "q": 4.0,
+      "relative_source": 6.548237429848242e-16,
+      "relative_pf": 2.220792919413293e-16,
+      "oriented_sign": 1
+    }
+  ],
+  "exact_integer_minor_checks": 15
+}
