@@ -1,0 +1,179 @@
+{
+  "scientific_parent": "441e3e58991506885146b25f1708432528c0c093",
+  "repository_prefix": "n1/research/cliff40_20261126/15/b08_theta_family/",
+  "evidence": [
+    {
+      "path": "theta/integer_theta_extension.md",
+      "kind": "proof_note",
+      "sections": "Complete stated result, proof and verification boundary",
+      "scope": "Reviewed bounded theta extension and complete source/current/Ward results. All original fields and source degrees remain. The original critical-domain absolute determinant anchor, tuning residual and compatible trajectory are not proved. The historical theta-zero assessment remains 40.3; the general-theta family has no newly assigned construction score.",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2"
+      ]
+    },
+    {
+      "path": "theta/verify_integer_theta_extension.py",
+      "kind": "verification_script",
+      "sections": "Complete stated result, proof and verification boundary",
+      "scope": "Reviewed bounded theta extension and complete source/current/Ward results. All original fields and source degrees remain. The original critical-domain absolute determinant anchor, tuning residual and compatible trajectory are not proved. The historical theta-zero assessment remains 40.3; the general-theta family has no newly assigned construction score.",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2"
+      ]
+    },
+    {
+      "path": "theta/integer_theta_certificate.json",
+      "kind": "finite_certificate",
+      "sections": "Complete stated result, proof and verification boundary",
+      "scope": "Reviewed bounded theta extension and complete source/current/Ward results. All original fields and source degrees remain. The original critical-domain absolute determinant anchor, tuning residual and compatible trajectory are not proved. The historical theta-zero assessment remains 40.3; the general-theta family has no newly assigned construction score.",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2"
+      ]
+    },
+    {
+      "path": "theta/reviews/charge_review.md",
+      "kind": "scope_review",
+      "sections": "Complete stated result, proof and verification boundary",
+      "scope": "Reviewed bounded theta extension and complete source/current/Ward results. All original fields and source degrees remain. The original critical-domain absolute determinant anchor, tuning residual and compatible trajectory are not proved. The historical theta-zero assessment remains 40.3; the general-theta family has no newly assigned construction score.",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2"
+      ]
+    },
+    {
+      "path": "response/joint_theta_full_source_domain.md",
+      "kind": "proof_note",
+      "sections": "Complete stated result, proof and verification boundary",
+      "scope": "Reviewed bounded theta extension and complete source/current/Ward results. All original fields and source degrees remain. The original critical-domain absolute determinant anchor, tuning residual and compatible trajectory are not proved. The historical theta-zero assessment remains 40.3; the general-theta family has no newly assigned construction score.",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.5"
+      ]
+    },
+    {
+      "path": "response/reviews/full_source_theta_review.md",
+      "kind": "scope_review",
+      "sections": "Complete stated result, proof and verification boundary",
+      "scope": "Reviewed bounded theta extension and complete source/current/Ward results. All original fields and source degrees remain. The original critical-domain absolute determinant anchor, tuning residual and compatible trajectory are not proved. The historical theta-zero assessment remains 40.3; the general-theta family has no newly assigned construction score.",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.5"
+      ]
+    },
+    {
+      "path": "scope/full_current_theta_transport.md",
+      "kind": "proof_note",
+      "sections": "Complete stated result, proof and verification boundary",
+      "scope": "Reviewed bounded theta extension and complete source/current/Ward results. All original fields and source degrees remain. The original critical-domain absolute determinant anchor, tuning residual and compatible trajectory are not proved. The historical theta-zero assessment remains 40.3; the general-theta family has no newly assigned construction score.",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.3"
+      ]
+    },
+    {
+      "path": "scope/reviews/full_current_theta_transport_review.md",
+      "kind": "scope_review",
+      "sections": "Complete stated result, proof and verification boundary",
+      "scope": "Reviewed bounded theta extension and complete source/current/Ward results. All original fields and source degrees remain. The original critical-domain absolute determinant anchor, tuning residual and compatible trajectory are not proved. The historical theta-zero assessment remains 40.3; the general-theta family has no newly assigned construction score.",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.3"
+      ]
+    },
+    {
+      "path": "ward/original_theta_ward_interfaces.md",
+      "kind": "proof_note",
+      "sections": "Complete stated result, proof and verification boundary",
+      "scope": "Reviewed bounded theta extension and complete source/current/Ward results. All original fields and source degrees remain. The original critical-domain absolute determinant anchor, tuning residual and compatible trajectory are not proved. The historical theta-zero assessment remains 40.3; the general-theta family has no newly assigned construction score.",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.3"
+      ]
+    },
+    {
+      "path": "ward/reviews/theta_ward_interface_review.md",
+      "kind": "scope_review",
+      "sections": "Complete stated result, proof and verification boundary",
+      "scope": "Reviewed bounded theta extension and complete source/current/Ward results. All original fields and source degrees remain. The original critical-domain absolute determinant anchor, tuning residual and compatible trajectory are not proved. The historical theta-zero assessment remains 40.3; the general-theta family has no newly assigned construction score.",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.3"
+      ]
+    },
+    {
+      "path": "scope/score_and_theta_scope.md",
+      "kind": "scope_review",
+      "sections": "Complete stated result, proof and verification boundary",
+      "scope": "Reviewed bounded theta extension and complete source/current/Ward results. All original fields and source degrees remain. The original critical-domain absolute determinant anchor, tuning residual and compatible trajectory are not proved. The historical theta-zero assessment remains 40.3; the general-theta family has no newly assigned construction score.",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.5"
+      ]
+    },
+    {
+      "path": "reviews/packet_scope_review.md",
+      "kind": "scope_review",
+      "sections": "Complete stated result, proof and verification boundary",
+      "scope": "Reviewed bounded theta extension and complete source/current/Ward results. All original fields and source degrees remain. The original critical-domain absolute determinant anchor, tuning residual and compatible trajectory are not proved. The historical theta-zero assessment remains 40.3; the general-theta family has no newly assigned construction score.",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.5"
+      ]
+    },
+    {
+      "path": "verification_manifest.json",
+      "kind": "finite_certificate",
+      "sections": "Complete stated result, proof and verification boundary",
+      "scope": "Reviewed bounded theta extension and complete source/current/Ward results. All original fields and source degrees remain. The original critical-domain absolute determinant anchor, tuning residual and compatible trajectory are not proved. The historical theta-zero assessment remains 40.3; the general-theta family has no newly assigned construction score.",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2"
+      ]
+    },
+    {
+      "path": "reviews/finite_verifier_review.md",
+      "kind": "scope_review",
+      "sections": "Complete stated result, proof and verification boundary",
+      "scope": "Reviewed bounded theta extension and complete source/current/Ward results. All original fields and source degrees remain. The original critical-domain absolute determinant anchor, tuning residual and compatible trajectory are not proved. The historical theta-zero assessment remains 40.3; the general-theta family has no newly assigned construction score.",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2"
+      ]
+    },
+    {
+      "path": "reviews/evidence_preparation_review.md",
+      "kind": "scope_review",
+      "sections": "Complete stated result, proof and verification boundary",
+      "scope": "Static implementation review of the guarded evidence preparation helper. It does not grant mathematical acceptance or certify any later execution, output, commit or publication. Historical theta-zero scores remain unchanged; the general-theta family has no newly assigned construction score.",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "input_commit": "441e3e58991506885146b25f1708432528c0c093",
+  "science_commit": "53e47dee5a33162463f244271b50302561c5b44d",
+  "ledger_commit": "8aa70aa87d62f6865a695b447ff0f06bfc653c53",
+  "assessment_git_blob": "31342505a427260131edb07610cb201881d35b39",
+  "assessment_bytes_unchanged": true,
+  "whole_project_restored_after_declared_provenance_edits": true,
+  "other_pr_rows_routes_tasks_and_historical_assessments_preserved": true,
+  "historical_theta_zero_wilson_score_rational": "403/10",
+  "expanded_theta_family_assessment": "unassessed",
+  "requested_40_35_established": false,
+  "commands": [
+    {
+      "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python -I -B coordination/manage.py render",
+      "exit_code": 0,
+      "stdout": "Rendered COORDINATION.md; scientific status is unchanged."
+    },
+    {
+      "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python -I -B coordination/manage.py check",
+      "exit_code": 0,
+      "stdout": "Coordination check passed: 19 tasks, 22 PR snapshots, pinned assessment intact. No scientific proof certification."
+    }
+  ]
+}

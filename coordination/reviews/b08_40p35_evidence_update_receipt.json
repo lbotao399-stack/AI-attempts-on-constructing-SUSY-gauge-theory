@@ -1,0 +1,251 @@
+{
+  "input_commit": "441e3e58991506885146b25f1708432528c0c093",
+  "science_commit": "53e47dee5a33162463f244271b50302561c5b44d",
+  "prior_evidence_count": 685,
+  "new_evidence_count": 15,
+  "total_evidence_count": 700,
+  "whole_original_ledger_restored_after_removing_declared_appends": true,
+  "assessment_byte_identical": true,
+  "assessment_git_blob": "31342505a427260131edb07610cb201881d35b39",
+  "historical_assessment_scope": "Original theta-zero routes only.",
+  "expanded_theta_family_assessment": "unassessed",
+  "requested_40_35_established": false,
+  "route_scores_rational": {
+    "native_original": {
+      "numerator": 25,
+      "denominator": 1
+    },
+    "native_corners": {
+      "numerator": 26,
+      "denominator": 1
+    },
+    "wilson_majorana": {
+      "numerator": 403,
+      "denominator": 10
+    }
+  },
+  "all_criteria_weights_route_records_unchanged": true,
+  "appended_reference_counts": {
+    "B08": 15,
+    "B08.2": 15,
+    "B08.2.2": 15,
+    "B08.3": 4,
+    "B08.5": 4
+  },
+  "evidence_manifest_pin": {
+    "bytes": 9664,
+    "sha256": "aa7899b4ad44b7a47823d2556d4552f32aecc54fa026f5814edd497f2f9466bc",
+    "git_blob": "f876cec3d6d6dccb25090923aa2d9430076257b1"
+  },
+  "baseline_receipt_pin": {
+    "bytes": 214521,
+    "sha256": "68f4e1bbe7e81f09c112f78a8a75c2da35b7b9b392fc063d725e97467991c904",
+    "git_blob": "94568919f740faaa09571dd3852d56356fd0e240"
+  },
+  "science_receipt_pin": {
+    "bytes": 220998,
+    "sha256": "81e4893bc6a6ad4e818c50d3c386b9aeec6743ec4b47cc814d4c77b27df0b6e2",
+    "git_blob": "9b3d310858eea11efcb95e6308ddcb289af70c18"
+  },
+  "helper_pin": {
+    "bytes": 17055,
+    "sha256": "a7fd5ead5034546d6fc42d6006252d4a8808e7864145d21472957f01f56817e0",
+    "git_blob": "0f20b43ef2c94e17033a3689d48106c1346fbcad"
+  },
+  "evidence_pins": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_theta_family/theta/integer_theta_extension.md",
+      "kind": "proof_note",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2"
+      ],
+      "bytes": 19868,
+      "sha256": "d5388e93a18d8e1332f7d6728238b0ed0ed6c170ca68638077bc847d0898b4de",
+      "git_blob": "bbc8bc523cfed2927ad08a4f21efa2e515e6c59a"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_theta_family/theta/verify_integer_theta_extension.py",
+      "kind": "verification_script",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2"
+      ],
+      "bytes": 17135,
+      "sha256": "f735fb158a3b3b8b236a930b063b60b08770213830d4de97936ca688c53960a6",
+      "git_blob": "4ad49a3847a56725c2c358069dda3875708a218b"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_theta_family/theta/integer_theta_certificate.json",
+      "kind": "finite_certificate",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2"
+      ],
+      "bytes": 5171,
+      "sha256": "9f3c58378903cde3df94c5af30a07bbb881dc865cd084df264d47ef34c93590c",
+      "git_blob": "c60090231b1e3654507116142bcd8f11b797032e"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_theta_family/theta/reviews/charge_review.md",
+      "kind": "scope_review",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2"
+      ],
+      "bytes": 7908,
+      "sha256": "2edc3fc4d2b9e016a34c38d67fdd355bf84a28722370ae1215c7839f2598b975",
+      "git_blob": "b4281048aa9c0b7c09b9452b26f4052d3cf7aa68"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_theta_family/response/joint_theta_full_source_domain.md",
+      "kind": "proof_note",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.5"
+      ],
+      "bytes": 16691,
+      "sha256": "3180442c123e21692a05b78567192733463a63ffe5ec1ff830d3c1a08e7f07d3",
+      "git_blob": "e0da2b2f623f16b1214f7c6d3ceea086e37b809d"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_theta_family/response/reviews/full_source_theta_review.md",
+      "kind": "scope_review",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.5"
+      ],
+      "bytes": 7784,
+      "sha256": "6ed769ea872e08f3ab50aec482cdba0e6daf723c29dd60a124032d70301879e6",
+      "git_blob": "3bbe3fbe6f792f49fd7e0da39358e29c65891676"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_theta_family/scope/full_current_theta_transport.md",
+      "kind": "proof_note",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.3"
+      ],
+      "bytes": 20001,
+      "sha256": "99e4298fe53547b666c39f0f88f6febc4b2170e5a277ace521106999a9ad1af5",
+      "git_blob": "1015aa933b31e253b71ea1b0d349be4c51fc62f5"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_theta_family/scope/reviews/full_current_theta_transport_review.md",
+      "kind": "scope_review",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.3"
+      ],
+      "bytes": 6668,
+      "sha256": "a23a321e6e56b1180f10c2926b1139fa674a89b175d7111bdbf120cdfed54625",
+      "git_blob": "66403d3591318dd4de4fe7ce1f95b3082b57f062"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_theta_family/ward/original_theta_ward_interfaces.md",
+      "kind": "proof_note",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.3"
+      ],
+      "bytes": 13898,
+      "sha256": "49e84c961f77c38681fea86f5fe0c51866e18b3fca52032838cbe0a514533cd9",
+      "git_blob": "ae36beabd2885d7de925663d67308d7786835431"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_theta_family/ward/reviews/theta_ward_interface_review.md",
+      "kind": "scope_review",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.3"
+      ],
+      "bytes": 7662,
+      "sha256": "f6e51ff94589a29e3a846de8fae1eb20a606dc211c37f8d818a019c2d4e51162",
+      "git_blob": "c2ce72df4203cb92b209a34bf48929a81cd9c84a"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_theta_family/scope/score_and_theta_scope.md",
+      "kind": "scope_review",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.5"
+      ],
+      "bytes": 14838,
+      "sha256": "6619ae380b687c170fd5401986a0abd637bd05c363d6ddac5c60e7851349d896",
+      "git_blob": "7f855366967647b78b22a4a587ccc71833dbf3cf"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_theta_family/reviews/packet_scope_review.md",
+      "kind": "scope_review",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.5"
+      ],
+      "bytes": 13089,
+      "sha256": "c2a9df83daaa53d558c6d2f993d28faef7fdbb26e2b93e57765607a54a15b838",
+      "git_blob": "00231346109aadd5d28ff5f85b22ec7d4e53b0af"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_theta_family/verification_manifest.json",
+      "kind": "finite_certificate",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2"
+      ],
+      "bytes": 34276,
+      "sha256": "33a09d04d21c22cdc4856fcfa23c28b4063fc2e9c45f11c69493ee5b50ec5e71",
+      "git_blob": "df05739684d8ad174d35cf2c68d485c26c147f2b"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_theta_family/reviews/finite_verifier_review.md",
+      "kind": "scope_review",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2"
+      ],
+      "bytes": 5049,
+      "sha256": "49d47bfcbfc75fe3a4de2c0d32ba457d6661042a2ef1113c85f7f04fd548a57c",
+      "git_blob": "98818a538b09d69f01278b17c5e5e160bd628859"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_theta_family/reviews/evidence_preparation_review.md",
+      "kind": "scope_review",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2"
+      ],
+      "bytes": 5948,
+      "sha256": "ca185568809b94f23fc6443071b6cf18e08805900a6aba5276ab4a651d8f43aa",
+      "git_blob": "8d740c57eb8bba050770c92108e311d09a5fb7fa"
+    }
+  ],
+  "manager_check_stdout": "{\"valid\": true, \"milestones\": 75, \"total_points\": 100, \"route_scores\": {\"native_original\": 25, \"native_corners\": 26, \"wilson_majorana\": 40.3}, \"main_only_route_scores\": {\"native_original\": 20, \"native_corners\": 21, \"wilson_majorana\": 0}, \"headline\": 40.3, \"cross_route_coverage\": 40.3, \"atomic_gates\": 80, \"assessment_state\": \"reviewed\"}",
+  "changed_canonical_files": [
+    "ledger.json",
+    "README.md",
+    "catalog.md"
+  ]
+}
