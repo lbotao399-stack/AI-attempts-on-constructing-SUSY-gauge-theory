@@ -1,0 +1,14 @@
+python3 -I -B -W error e07_global/check.py | diff -u e07_global/receipt.json -
+python3 -I -B -W error b08_path/witness.py | diff -u b08_path/witness.out -
+python3 -I -B -W error c15_kernel2/verify_c15_native_pair_event_k2.py | diff -u c15_kernel2/replay.txt -
+With NumPy:
+(cd b08_opened; OPENBLAS_NUM_THREADS=1 python -I -B -W error reg.py)
+(cd c14_three; OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -B -W error e07_full_three_link_haar.py ../../native_seams_2547/legacy 2)
+(cd c16_core; PYTHONPATH=../../weighted_native_2555/c16_arcs python3 -B -W error native48_ladder_Wblock.py --core | diff -u native48_ladder_core00.json -)
+In c16_l0:
+python3 -I -B -W error native48_ladder_core_nodes.py >native48_ladder_core_nodes.txt
+clang++ -O2 -ffp-contract=off -std=c++17 native48_ladder_core_l0.cpp -o l0
+./l0 native48_ladder_core_nodes.txt >native48_ladder_core_l0_raw.csv 2>native48_ladder_core_l0_raw.txt
+python3 -I -B -W error native48_ladder_core_tail.py
+python3 -I -B -W error native48_ladder_core_finalize.py
+Do not assume floating-directed replay and runtime hashes from distinct architectures are byte-identical; compare receipts and scientific bounds.

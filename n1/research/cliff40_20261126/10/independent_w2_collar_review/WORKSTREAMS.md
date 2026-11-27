@@ -389,3 +389,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [True joint native Haar and open nonstatic Gauss neighborhood](native_joint_2628/README.md): original C14 joint directed sign; B08 true reflected pooling and arbitrary nonanchor holonomy conditional; C15 off-axis full one-link probability; E07 true full-holonomy nonstatic positive neighborhoods. No ambient score.
 
 - [D-safe native conditional root and full projection guards](native_d_safe_2631/README.md): actual Cartan conditioned simple B08 mass root with D<-11.5, not original full negative-mass chart; true singular endpoint counterexample; C14 third-link response, C15 full-angle paired lift odds, C16 degree11 atomic and physical rung coefficients, E07 proper cap obstruction.
+
+- [Full original finite AP adjacent-row lower](native_global_trial_2635/README.md): E07 nonlocalized analytic G1,row>1e-8866 under full physical finite ensemble (target 1e-187 remains unmet); genuine C14 three-link conditional; B08 actual regulator transition obstruction; C15 weighted pair moments; real C16 scalar far block.

@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "actual_global_spatial_Wilson_Zs_lower": "1e-1345",
+  "actual_full_Fock_analytic_trial_first_moment_over_Zs_lower": "1e-69",
+  "actual_normalized_thermal_magnetic_trial_overlap_lower": "1e-8866",
+  "true_global_native_G1_row_lower": "1e-8866",
+  "required_G1_row": "1e-187",
+  "sharp_same_law_variance_lower": "m6 >= m2^5/m1^4",
+  "legal_rank_one_K_carrier_half_localized_in_static_spatial_cap_weight_upper": "1e-115000",
+  "target_closed": false
+}

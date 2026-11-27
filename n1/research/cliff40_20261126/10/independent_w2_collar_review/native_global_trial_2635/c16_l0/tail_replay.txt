@@ -1,0 +1,2 @@
+eps_v,eps_k 1.863320291403871e-10 2.23818786039785e-08
+pure scalar endpoint far arc omitted angular absolute relative excursion budget 0.004933967514618289
