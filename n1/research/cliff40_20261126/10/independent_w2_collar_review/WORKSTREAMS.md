@@ -122,3 +122,23 @@ No new chains were launched, and these checks do not change B08/C14/C15 or the s
 Six research turns were observed concurrently during dispatch. First new verification packet: `B08_ACTUAL_COUPLING.md` and `endpoint_margin.py`, checked by running `python -B endpoint_margin.py` (8/8 exact controls). This is a sufficient sign certificate, not actual physical moments or a root. No merge, deletion, or score change.
 
 C15 exact work: in the fixed-terminal joint incoming-field/tag law with nonzero Z, take a=∂b log ω, h=∂η log ω and k=∂b∂η log ω where defined. Differentiating E[O] twice gives E[O_bη]+Cov(O_b,h)+Cov(O_η,a)+Cov(O,k)+E[(O−EO)(a−Ea)(h−Eh)]. Equivalently differentiate N/Z at the raw-jet level, requiring only the total Z nonzero. In a four-state, two-tag exact control the D jets (34,32,30,51) and N jets (88,141,222,773) give 65575/4913 by both independent calculations. This fixture is not an observation of the physical law; the real tagged source/contact supplier is still missing (fixed #156 99659dfc, admitted_curved_history.md L553–572).
+
+## 2026-11-27 09:15–09:18 Beijing independent replay ladder
+
+B08: pinned N4 37 interpolating + 3 exact withheld circle nodes, two
+negative-test-mass nodes, original N6 holonomy sign domain and weighted
+sparse pointwise sign section. Still need actual simultaneous signed
+same-ensemble Ward endpoints and certified bracket-wide denominators.
+C14: fixed-volume exact stationary C projection and finite charged-sector
+bound, no uniform charge-vacancy gap or continuum control.
+C15: complete bond tags at fixed site tags, exact site rescoping and first/
+second common beta=0 local derivatives at fixed U,V; physical signed D0
+and same-law next-input membership still missing.
+C16: actual 20 second-order coarse paths for electric/magnetic projection,
+plus odd row for full extraction. Need signed real response tapes and
+bounded remainder, not injected calibration.
+E07: now one deterministic N6 scene across all 216 source positions is
+measured and independently reproduced; still no multiple physical gauge
+histories, Ward expectation or cutoff-uniform scaling certificate.
+Ordinary native YM #113 stays OPEN with no new full recorded replay.
+This is scoped reviewer evidence, no official points changed.

@@ -1,0 +1,30 @@
+BATCH 0/11 origins 0..17 elapsed 7.925s
+BATCH 1/11 origins 18..35 elapsed 7.641s
+BATCH 2/11 origins 36..53 elapsed 8.045s
+BATCH 3/11 origins 54..71 elapsed 7.817s
+BATCH 4/11 origins 72..89 elapsed 8.067s
+BATCH 5/11 origins 90..107 elapsed 8.004s
+BATCH 6/11 origins 108..125 elapsed 7.702s
+BATCH 7/11 origins 126..143 elapsed 7.589s
+BATCH 8/11 origins 144..161 elapsed 7.795s
+BATCH 9/11 origins 162..179 elapsed 8.042s
+BATCH 10/11 origins 180..197 elapsed 7.552s
+BATCH 11/11 origins 198..215 elapsed 7.963s
+      104.05 real       174.60 user        47.36 sys
+          1113997312  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               70958  page reclaims
+                   4  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   3  voluntary context switches
+             3053550  involuntary context switches
+        911052884382  instructions retired
+        634555190719  cycles elapsed
+          1049364184  peak memory footprint

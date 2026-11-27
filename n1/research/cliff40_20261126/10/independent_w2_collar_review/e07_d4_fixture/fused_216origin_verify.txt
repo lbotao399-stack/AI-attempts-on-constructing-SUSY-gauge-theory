@@ -1,0 +1,4 @@
+PASS 216 unique origins, 12 ordered RHS/source hashes, one factor and RSS guard
+receipt_sha256 720342b22bc07f478b00c3d0b4c2689c650180b487af3e91cc3c5ec13e82c6fd partition_key 393aea60a450623b47ad17abe51c58a6bd0ca8333cda02608d99d07f5b60aa90
+elapsed_seconds 103.78693683398888 peak_rss_bytes 1112997888 max_residual 6.583521371388011e-15
+batch seconds min median max 7.551787874894217 7.871106437523849 8.067289083031937
