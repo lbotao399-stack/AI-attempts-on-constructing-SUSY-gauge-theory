@@ -299,3 +299,7 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 ### 2026-11-27 22:50 UTC+08:00: matched-source controls and finite tail routes
 
 - [Six scoped gates replayed](physical_gates_2250/README.md): original 36→12 flat AP Schur endpoints, deterministic magnetic trace truncation, same-terminal disjoint star obstruction, period-specific actual probe matrices, native Gauss heat correction tail, and fixed-site sparse determinant calibration. No new full coupled witness or canonical points.
+
+### 2026-11-27 22:55 UTC+08:00: actual source and guard tests
+
+- [Scoped exact and calibrated controls](physical_gates_2255/README.md): true nonflat six-mark transport and electric-only zero numerator, magnetic representation buffer, native center sign sum, 48→16 projected conditional signs, original AP heat ratio, and guarded packed arithmetic. No scoring promotion.

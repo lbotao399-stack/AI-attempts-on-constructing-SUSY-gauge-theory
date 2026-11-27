@@ -1,0 +1,10 @@
+# Actual nonflat source transport and bounded native controls
+
+- [B08 nonflat N36](b08_nonflat/RESULT.md): two rational SU2 mass endpoints on a genuine AP electric-curvature field. Full native χ deck, all six marks exactly agree before and after Schur contact plus exchange. Fixed-field D=1024/625 at m=0, but the electric-only family forces original numerator zero; it cannot bracket a root or certify the integrated denominator. Next exact deterministic control needs magnetic curvature.
+- [B08 magnetic band buffer](b08_bandlimit/proof.md): in the native ordered marker, per clover leaf expand only its four representation labels by one and keep the intermediate adjoint sector. A native constant magnetic leaf control gives Haar norm² 1/4 and heat-dressed e1^4/4. The bulk unmarked multiplier is still not band-limited.
+- [C15 two-center sign sum](c15_orbit/c15_w5_two_center_sign_orbit.md): integrate both native discrete center labels at fixed output; the normalization itself still couples two external angular directions. Nonzero genuine mixed contact does not imply nonzero final full normalized aggregate.
+- [C16 actual 48→16 controls](c16_native48/NATIVE48_POSITION_PILOT.md): identical total predictor half-trace, two physical probe placements and opposite conditional slope signs after joint global orbit integration. Not full local gauge averaging or actual partition/full β_W calibration.
+- [C14 AP heat ratio](c14_quotient/E07_NATIVE_HEAT_QUOTIENT.md): express the required original ratio as two positive norms without an inverse. One actual low-representation output mass certificate would bound it; not implied by a vacuum control.
+- [E07 packed LU](e07_packed/README.md): approximate log-modulus path with verified stored-block accretivity and exact symbolic allocation, isolated N2 AP/P plus small Wilson control. N6 planning only; no global outward logdet or Pf sign from determinant.
+
+[Replay](replay.txt); E07 uses NumPy/SciPy and `python3 -B -W error e07_packed/check.py e07_packed e07_packed/native`. No sampling, direct N6 factor, or global rubric promotion.

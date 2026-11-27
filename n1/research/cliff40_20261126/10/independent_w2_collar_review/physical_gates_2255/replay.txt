@@ -1,0 +1,15 @@
+PASS actual N6 clover four disjoint label supports, exact norm² 1/4 per color; e1^4 weighted
+PASS native N6→2 two shared labels, exact sign average, nonzero angular contact, true marginalized zero
+r 4 Wilson min 0.4504686270888269 eta required 0.017221958276726877
+r 8 Wilson min 0.2029219839912926 eta required 0.038231204663517926
+r 16 Wilson min 0.041177331586962414 eta required 0.18840346379206716
+r 20 Wilson min 0.018549096027160344 eta required 0.41823881278843483
+r 24 Wilson min 0.008355785821093734 eta required 0.9284526993396218
+r 32 Wilson min 0.0016955726366226524 eta required 4.575417020264605
+two-sector native-Wilson interval midpoint / non-native-V control B 1.3462917700988617 eta0 0.5319303436994655
+README.md: OK
+check.py: OK
+packed_lu.py: OK
+receipt.json: OK
+PASS B08 nonflat and C16 two positions: provisional exact results match staged receipts.
+PASS E07 isolated packed bundle with native dependencies, N6 plan only.
