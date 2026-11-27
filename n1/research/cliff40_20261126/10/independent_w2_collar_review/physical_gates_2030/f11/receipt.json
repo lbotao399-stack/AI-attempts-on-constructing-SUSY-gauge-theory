@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "m": 0,
+  "raw_pf_scaling_exponent": 7776,
+  "normalized_temporal_plaquettes": 3888,
+  "trace_over_native_partition_factor": [
+    "1e1050",
+    "1e1052"
+  ],
+  "current_source_floor_certificate_ceiling": "1e-180",
+  "exact_one_particle_dual_route": "J11^4/M^2",
+  "actual_thermal_ratio_certified": false
+}

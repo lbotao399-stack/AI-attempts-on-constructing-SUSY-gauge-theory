@@ -1,0 +1,1 @@
+actual two shortest paths Gram loss 32/25; open center-fixing projection distinguishes cancellation

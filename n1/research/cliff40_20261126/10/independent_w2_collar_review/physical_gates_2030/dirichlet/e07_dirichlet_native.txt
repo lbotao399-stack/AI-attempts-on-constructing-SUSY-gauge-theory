@@ -1,0 +1,5 @@
+actual central Wilson multiplier spin2 beta 8 ['0.213907355583211482656313', '0.213907355583211482656313'] Dirichlet eigenvalue ['0.786092644416788517343687', '0.786092644416788517343687']
+actual central Wilson multiplier spin2 beta 48 ['0.776922125208081339926792', '0.776922125208081339926792'] Dirichlet eigenvalue ['0.223077874791918660073208', '0.223077874791918660073208']
+positive exact AP trace Z 65/64 opposite defect crosses 32/65 -32/65
+singleton actual spin2 increment via genuine character decomposition ['1.21013495573929241707657E-10', '3.44091418371855716439964E-10']
+triple actual spin2 increment via genuine character decomposition ['-2.28192315166260006923043E-10', '-5.11432849750944030657595E-12']

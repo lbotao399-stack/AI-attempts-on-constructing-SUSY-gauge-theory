@@ -1,0 +1,18 @@
+{
+  "frozen_source": "441e3e58991506885146b25f1708432528c0c093",
+  "strict_correlated_control": {
+    "lambda_": "3/2",
+    "scaled_residual_upper": "2",
+    "D_positive_lower": "1/12"
+  },
+  "lessequal_correlation_reject": true,
+  "zero_W_reject": true,
+  "chart_example": {
+    "N": 36,
+    "beta": 4,
+    "explicit_x_center": "1/1000000",
+    "fixed_beta_x_radius": "91424860651578767/3275917962296426496000000"
+  },
+  "actual_physical_compound_traces": null,
+  "status": "EXACT_CONDITIONAL_THRESHOLD_ANCHOR; ORIGINAL TUNING COVER UNRESOLVED"
+}

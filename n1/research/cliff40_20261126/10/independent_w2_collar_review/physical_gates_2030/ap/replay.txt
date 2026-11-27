@@ -1,0 +1,1 @@
+PASS AP mirror, t2 actual T/S gamma0 t3 zero, midpoint determinant degeneration
