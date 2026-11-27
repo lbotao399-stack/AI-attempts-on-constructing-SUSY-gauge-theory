@@ -375,3 +375,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [Original electric marked positive trace and diagnostic seven-star bounds](electric_mark_2600/README.md): replaces B08 short-time partition ratio by two positive same-Z36 electric traces; native C15 conditional bad-star event and complement both positive at one actual exterior. No endpoint or ensemble sign.
 
 - [Directed true adjacent BB and native refinements](directed_adjacent_2602/README.md): full E07 two-link conditional certified on positive-measure exterior neighborhood; C14 exact arbitrary exterior nine-correlation fiber; B08 mixed far-tail at widened native slab; C15 actual Pf modulation; genuine C16 two-ring angular gate. No full-ensemble sign or score change.
+
+- [Native full center-orbit obstruction and nonaxial seam](center_and_nonaxial_2604/README.md): exact E07 full weighted center orbit does not force pointwise sign; B08 matched source polarization and native norm caps; nonaxial C14 nine coefficient replay (bound straddles zero).

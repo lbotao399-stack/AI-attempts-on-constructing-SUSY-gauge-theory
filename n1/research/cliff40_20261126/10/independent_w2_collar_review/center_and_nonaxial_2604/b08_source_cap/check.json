@@ -1,0 +1,10 @@
+{
+  "casimir_hi_float": 409.96784769528966,
+  "electric_local_RMS_hi": 120,
+  "magnetic_local_RMS_hi": 4,
+  "U_chi_hi": 103303102464,
+  "U_electric_hi": 96745881600,
+  "required_delta_display": 3.0250785556890978e-27,
+  "exact_native_sign_control_required": true,
+  "actual_U_measured": false
+}

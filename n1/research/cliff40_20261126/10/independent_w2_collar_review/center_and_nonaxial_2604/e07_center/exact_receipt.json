@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "original_center_sign_exterior_all_plaquette_lower": "0.99",
+  "minimum_nonzero_center_face_support": 6,
+  "full_orientation_orbit_relative_excited_weight_upper": "1e-18",
+  "negative_actual_BB_orbit_average_strict_upper": "-1.98 * native_F12_squared",
+  "actual_global_AP_BB_positive_bound_proven": false
+}

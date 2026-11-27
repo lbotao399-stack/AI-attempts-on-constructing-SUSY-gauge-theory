@@ -1,0 +1,6 @@
+python3 -I -B -W error e07_center/exact.py | diff -u e07_center/exact_receipt.json -
+python3 -I -B -W error b08_source_cap/check.py | diff -u b08_source_cap/check.json -
+python3 -I -B -W error b08_mid/check.py | diff -u b08_mid/replay.txt -
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -B -W error e07_center/fold.py ../native_periodic_ring_2558/e07_solver/solver.py ../native_seams_2547/legacy
+(cd c14_nonaxial && OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -B -W error e07_seam_nonaxial_defect.py ../../native_seams_2547/legacy)
+Compare numerical outputs to the guaranteed intervals and recorded native scopes.

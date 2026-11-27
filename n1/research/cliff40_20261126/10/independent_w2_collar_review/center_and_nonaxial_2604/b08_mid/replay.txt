@@ -1,0 +1,1 @@
+PASS native arc polarization and order checks; exact Laurent hard-window obstruction

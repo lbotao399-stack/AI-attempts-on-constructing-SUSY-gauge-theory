@@ -1,0 +1,7 @@
+# Native exact center-sign obstruction, polarized source, and nonaxial seam
+
+E07: exact average over the center signs of all 5,184 original links is still strictly negative on an actual native external field with positive Pf, below -1.98 times its squared magnetic clover. The legal nonidentity plaquette coboundary needs at least six faces, enabling a rigorous weighted tail bound; no equal-weight simplification. For the earlier positive two-link measurement, same-law folding reduces 8,000 to 2,000 ordinates and agrees to recorded precision. Global adjacent BB remains open.
+
+B08: source-norm upper caps use the actual original AP thermal state, both time orders and complete magnetic/electric source insertions. Order 1e11 is mathematically compatible with existing gate but far too loose for the desired projected norm, and these are not source measurements. The signed middle has an exact same-time-arc M+E versus M−E polarization identity with original Z; approved separation data alone cannot reconstruct a hard spectral window (exact counterexample included). No final signed Ward endpoints.
+
+C14: a genuine nonaxial original exterior with a real one-link spatial defect requires all nine allowed coefficients, with even mixed terms demonstrably present. Independently checked native AP inverse residual and the fixed-measure high spectral tail; final conditional interval [-7.665e-11,+4.457e-12] includes zero, so no sign claimed even on this exterior. It is distinct from the sign-resolved axial pair.
