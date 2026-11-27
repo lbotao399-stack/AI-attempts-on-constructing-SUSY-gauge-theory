@@ -1,0 +1,3 @@
+# C15: true compatible intercell directions, same conditional body
+
+Replayed the exact 1,691-link certificate in a separate workspace with warning-fatal Python. The three spatial classes contain 428 true links each. The temporal class contributes 407 compatible links, split 216 and 191; 2,206 cap links remain. The seven-column genuine winding probability on this one original, positive lifted conditional law satisfies 5e-206 < p < .989; the replay prints .9889330389650189 versus the older .9929095319200588 on this body. No independence across the seven columns. No unconditioned probability, original unlifted signed-mass claim, marked numerator closure or official C15 passage.

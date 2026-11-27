@@ -1,0 +1,5 @@
+cd c15
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 -I -B -W error verify_1691_native_fold.py
+Compare final PASS in independent.out; wall time observed 54 s. Upstream commits and fixed coefficient identities are listed in the corresponding note/script.
+c83734af854d111be163356246769ad4088e3aebfa543c3a82dc002e1d520390  c15/verify_1691_native_fold.py
+a43e67f84a4338e520a8923b0be92b70c5b1ee60d9e71e3d012b529c62c66bc5  c15/independent.out
