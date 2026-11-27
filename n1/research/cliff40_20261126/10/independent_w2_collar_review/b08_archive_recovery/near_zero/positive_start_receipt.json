@@ -1,0 +1,34 @@
+{
+  "seed": 700050,
+  "field_sha256": "f4dfe913167fb602347fab4a075cc0e635a1828f8ac57e833af2c316688cbe5d",
+  "normalized_holonomy_min_squared": "8345006423927092458444701372690046989136757145039238408130982964707606686328652421208949684552643864323706360763198420662447845919883743724796519325287178013135828490123199319643001572031416928/241619481467869369789348249180971028058368805489071648783602419834892541909061226135934936233295872119929347996156568375899108022682389133389988546453761360956320331621877579218097975753364985831",
+  "sufficient_rational_threshold_squared": "1/36",
+  "masses": [
+    {
+      "m": "-1/2592",
+      "sign": 1,
+      "source_residual": 1.2663082545937496e-15,
+      "D_single_field": 0.00028803994726935565,
+      "N_single_field": -4.614573567144335e-06,
+      "log_abs_pf": 10834.994770752875
+    },
+    {
+      "m": "-1/5184",
+      "sign": 1,
+      "source_residual": 1.4853016258004357e-15,
+      "D_single_field": 0.0002879845814699729,
+      "N_single_field": -4.587212064035998e-06,
+      "log_abs_pf": 10835.355669081386,
+      "archive_center_max_error": 1.8189894035458565e-12
+    },
+    {
+      "m": "0",
+      "sign": 1,
+      "source_residual": 1.6114598600536918e-15,
+      "D_single_field": 0.00028792918097144673,
+      "N_single_field": -4.559891028479496e-06,
+      "log_abs_pf": 10835.716554175808
+    }
+  ],
+  "scope": "Single reconstructed initialization, not stabilized signed Wilson distribution. Exact holonomy test is on normalized dyadic input; measured native marks are binary64."
+}

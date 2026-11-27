@@ -1,0 +1,19 @@
+# B08 heavy AP limitation and distinct near-zero data
+#53 frozen 9862aa2a5fe6493ebf35960501100dab6570dc5f, ward_ensemble/README.md and ward_sample.py.
+
+At each spatial line the adjoint temporal holonomy is SO(3), hence always has an eigenvector of eigenvalue +1. The antiperiodic shift spectrum on that line has a phase π/6 in that color, and the exact minimum of W_0=I−(T_0+T_0*)/2 is at most δ=1−cos(π/6)=0.1339746 (in a nontrivial holonomy sector it can be even lower). Spatial W_j are nonnegative but not uniformly positive: at identity, the spatially constant thermal mode gives λmin(sum W)=δ. Thus an accretivity bound m+λmin(W)>0 at −3/4 or −7/8 cannot possibly hold universally even on flat fields. If attempting temporal-floor plus spatial-floor, the spatial floor must exceed 3/4−δ=0.6160254 or 7/8−δ=0.7410254 respectively; a separate measured positive bound is necessary.
+
+More quantitatively, choose any sitewise gauge (rotation) and let d_{x,j}=||R_{x,j}−I||. Use trial plane wave exp(iπ x0/6) constant in space and average over 3 color basis vectors. The AP sign on the wrapping link is absorbed by the time phase. Since tr R=3−d² for SO(3), the Rayleigh min principle gives
+ λmin(W) ≤ δ + [Σ_{x,j>0}d_{x,j}²+cos(π/6)Σ_x d_{x,0}²]/(3V).
+Valid in every gauge. In particular in a representative with uniform d below sqrt[3(|m|−δ)/(3+cos(π/6))], even joint accretivity fails, no matter how one attempts a spatial sum lower bound. This upper bound does not prove anything about σmin of a nonnormal D.
+
+Importantly this doesn't rule out local heavy stability through singular values. For free periodic-spatial/AP-time Wilson operator with w_j=1−cos p_j, W=Σw_j, K spin symbol iγ·sin p:
+ σ²(D_free(m,p))=(m+W)²+Σsin²p_j
+ =m²+2(m+1)W+2Σ_{j<k}w_jw_k.
+For m>−1 the exact min is m²+2(m+1)δ, attained with zero spatial momentum and lowest AP time. On [−7/8,0] it is at least sin²(π/6)=1/4 (m=−δ gives equality). A gauge near identity with Σ_j max_x d_{x,j}<1/2 still has a positive singular floor on this whole interval. The Wilson hop perturbation bound uses the complementary spin projectors for ± hops on each axis: each orientation maps its own orthogonal block, hence norm at most max d for that axis, summed over axes. This is a sufficient neighbourhood, not generic Wilson weight; for a continuous link path maintaining the bound the Pfaffian remains on the free orientation. Archived negative-Pf neighborhoods at heavy mass mean that a common path on such a safe branch cannot cover all fields.
+
+Separate near-zero data exist, and are not the recently recovered deep-state archive:
+* README L3,13: ward-pilot.json, N=6,t=2, m∈{−1/2592,−1/5184,0}, β 4/8, 4 seed chains, 20 CRC checkpoints, 36 mass evaluations, raw residual worst 1.759e−15. Small, convenient traversal validation.
+* README L15,30–41: ward-a8-first.rows.gz, analyze_first_chains.py, seeds 700000–700063. 1,722 complete checkpoints/53,056 residence-weight states, 32 stride, common step 448, positive base signs. Central cumulative elementary sums represent all residence states; endpoint measurements are checkpoint fields only, not 53k paired endpoint solves. Late −1/5184 full denominator estimates at β4 cold/hot −1.81716e−4/−1.63734e−4; β8 −4.2474e−5/−3.5691e−5. Full numerator remains negative at all three sampled masses in both common windows. No bracket or stationarity certificate.
+* README L43–74: separate four-origin data included in ward-a8-four-origin-{512,1536}.rows.gz, near-zero center m=−1/5184 is a tagged group among the larger scan, with original center±1/5184, 4 hot+4 cold per coupling and separate equilibration. Same files include other masses, so filter by center and beta before comparing. Archived seed/implied format and files located through the already frozen README; this pass did not regenerate or re-read raw data.
+
