@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "scope": "original N6 beta8 all 18 native linear mark channels; not sign/calibration of Ward determinant",
+  "mass_abs_cap": "1/41472",
+  "rho": "1/10000000",
+  "enlarged_bad_threshold": "78449/3240000000",
+  "verified_Haar_negative_support_upper": "10^-14777",
+  "verified_Haar_enlarged_bad_upper": "10^-14770",
+  "max_original_O_good": "1412/rho",
+  "global_raw_signed_mark_cap": "10^5062",
+  "promoted_negative_mark_over_Pplus": "10^-491",
+  "bad_mark_over_Pplus_upper": "10^-484",
+  "absolute_ensemble_mean_upper": "1.413e10",
+  "negative_vacuum_over_Pplus_upper": "10^-494",
+  "signed_minus_absolute_upper": "2.825e-484",
+  "native_D_and_B_difference_upper": "2e-473",
+  "signed_minus_absolute_bound_in_e_minus_484": 2.8240002,
+  "det_difference_bound_in_e_minus_473": 1.59499531296
+}
