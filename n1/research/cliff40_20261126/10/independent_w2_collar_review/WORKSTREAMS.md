@@ -425,3 +425,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [Canonical AP intercell gap and 560-link same-law lift](native_intercell_gap_560/README.md): exact local Wilson energy releases arbitrary cross-cell orientations for the gap; independent 560 applied geometry and whole-law chord support.
 
 - [Native 588 released links via physical temporal latitude](native_588_latitude/README.md): true whole determinant, original angular behavior, independently replayed pressure and support.
+
+- [Native 652 actual overlap and 852 axis-class release](native_652_852_intercell_axis/README.md): genuine endpoint overlap, one full q-compatible axis, iterated full-conditional upper with all positive lifted weights.

@@ -1,0 +1,1 @@
+Run Python 3.10 with NumPy and single-thread OpenBLAS/Accelerate, -I -B -W error, on c15_652/verify_overlap.py and c15/verify_allk1.py from those directories. Native source Git bytes and proofs included, and the scripts independently verify both projected charges and exact intercell-gap reuse. See independently produced per-scope stdout.
