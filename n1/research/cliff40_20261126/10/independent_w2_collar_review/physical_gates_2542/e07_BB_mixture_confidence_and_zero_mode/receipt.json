@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "proposal": "two genuine raw oriented marks plus two Pf weights",
+  "no_normalizer_required_for_ratio_sign": true,
+  "operator_norm_D_second": 16,
+  "marked_source_second_derivative_upper": 3490464,
+  "log_weight_second_bound": 5847552,
+  "zero_mean_symmetric_perturbation_radius": "1/1208925819614629174706176",
+  "paired_raw_ratio_relative_error_lt": "1e-4",
+  "actual_iid_confidence_run": false,
+  "actual_ensemble_sign": false
+}

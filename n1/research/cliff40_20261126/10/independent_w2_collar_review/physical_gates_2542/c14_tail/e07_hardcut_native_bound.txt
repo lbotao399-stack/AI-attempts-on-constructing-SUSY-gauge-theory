@@ -1,0 +1,8 @@
+marked highest-weight N 44 one replaced gap Schatten cap 7134621503.845819 fixed site spin tail / ||B|| 14947032050556.992 raw all-site/spin conservative 9.556534411844119e+17
+marked highest-weight N 64 one replaced gap Schatten cap 16500648.698756494 fixed site spin tail / ||B|| 34568859023.89485 raw all-site/spin conservative 2210194570551741.2
+marked highest-weight N 84 one replaced gap Schatten cap 2096.909608194173 fixed site spin tail / ||B|| 4393025.629166792 raw all-site/spin conservative 280872486626.408
+marked highest-weight N 104 one replaced gap Schatten cap 0.030678617586283183 fixed site spin tail / ||B|| 64.27170384326327 raw all-site/spin conservative 4109275.6569228806
+marked highest-weight N 124 one replaced gap Schatten cap 8.040735337123973e-08 fixed site spin tail / ||B|| 0.00016845340531274723 raw all-site/spin conservative 10.770236922075807
+marked highest-weight N 134 one replaced gap Schatten cap 7.516645999954189e-11 fixed site spin tail / ||B|| 1.5747373369904029e-07 raw all-site/spin conservative 0.010068240637781839
+marked highest-weight N 144 one replaced gap Schatten cap 5.0660187330844086e-14 fixed site spin tail / ||B|| 1.0613309245811836e-10 raw all-site/spin conservative 6.7857253994022555e-06
+marked highest-weight N 164 one replaced gap Schatten cap 9.460166897456944e-21 fixed site spin tail / ||B|| 1.98190496501723e-17 raw all-site/spin conservative 1.2671507584334163e-12

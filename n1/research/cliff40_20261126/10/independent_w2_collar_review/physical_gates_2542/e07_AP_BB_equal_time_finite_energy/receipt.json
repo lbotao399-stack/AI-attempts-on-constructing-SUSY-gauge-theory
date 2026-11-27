@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "single_outer_link_multiplicity": [
+    1,
+    0,
+    0,
+    0
+  ],
+  "quaternion_Pf_degree_max": 12,
+  "spherical_reproducing_dim": 819,
+  "conditional_clover_abs_cut": "1/6552",
+  "normalized_native_equal_time_E_lower": "1e-55",
+  "needed_physical_log_transition_mean_cap": 395,
+  "alternative_physical_low_log_390_mass_floor": "1/100",
+  "midpoint_margin_directly_proven": false
+}

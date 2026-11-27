@@ -1,0 +1,4 @@
+PASS full genuine fallback anchor K(q_j)/K(I) enclosure (0.4815803599020598, 0.5090574571375892) classified keys 5718
+actual strict normalized Best squared margin 0.00030498838692034176 counts Counter({1: 121936, 0: 1968})
+classes [44, 44, 44, 44, 44, 44, 44, 44, 44, 44, 44, 44, 44, 44, 44, 44]
+PASS ACTUAL nonflat full-orientation disjoint band 6 2e-06 coefficient bounds 0.2599495708463616 0.4440371713685488

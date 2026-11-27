@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "shared_gauge_tree_links": 1295,
+  "cotree_links": 3889,
+  "screw_seam_cycle_count": 36,
+  "conditional_Haar_drifts": 180,
+  "plaintext_Haar_absolute_pair_variance_upper": "1e2473",
+  "single_quotient_box_absolute_pair_moment_upper": "1e-2626",
+  "optimistic_boxes_1e1278_still_insufficient": true,
+  "true_common_law_phase_bound_found": false
+}

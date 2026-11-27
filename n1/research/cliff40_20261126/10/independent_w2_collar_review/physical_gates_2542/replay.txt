@@ -1,0 +1,26 @@
+PASS full genuine fallback anchor K(q_j)/K(I) enclosure (0.4815803599020598, 0.5090574571375892) classified keys 5718
+actual strict normalized Best squared margin 0.00030498838692034176 counts Counter({1: 121936, 0: 1968})
+classes [44, 44, 44, 44, 44, 44, 44, 44, 44, 44, 44, 44, 44, 44, 44, 44]
+PASS ACTUAL nonflat full-orientation disjoint band 6 2e-06 coefficient bounds 0.2599495708463616 0.4440371713685488
+PASS full genuine fallback anchor K(q_j)/K(I) enclosure (0.5500118537513893, 0.5965345239592387) classified keys 10236
+actual strict normalized Best squared margin 0.005359147949286189 counts Counter({1: 215200, 0: 96})
+classes [58, 58, 58, 58, 58, 58, 58, 58, 58, 58, 58, 58, 58, 58, 58, 58]
+PASS ACTUAL nonflat full-orientation disjoint band 12 1e-05 coefficient bounds 0.10342210202115829 0.18980384801349673
+check.py: OK
+README.md: OK
+receipt.json: OK
+check.py: OK
+README.md: OK
+receipt.json: OK
+check.py: OK
+README.md: OK
+receipt.json: OK
+PASS all eight independent clang compiled outputs and final exact interval replay
+sum effective physical defect count numbers 6370027109283538865/272113951510012329 23.409410189867298 7508020044825998063/816341854530036987 9.197151907822146 8
+marks [Fraction(376332057540309031, 272113951510012329), Fraction(376332057540309031, 272113951510012329)] [1.3829943501682678, 1.3829943501682678]
+residual [ 0.0007232856312736763 0.005155245564548293 ] bands [ 1.611192635815127e-09 3.2223852686103063e-09 ] total 0.0007232872424663121 0.005155248786933561
+tail 1.045156759562101e-09 1.4450092552417448e-06 three band mass 3.1253440957085114e-07 4.455194394999152e-06
+PASS true exhaustive nonflat conditional-row integral and rigorous anchor coverage fraction
+check.py: OK
+README.md: OK
+receipt.json: OK

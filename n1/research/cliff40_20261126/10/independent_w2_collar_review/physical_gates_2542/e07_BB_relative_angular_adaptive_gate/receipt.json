@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "epsilon_B": "7.06e-571",
+  "positive_odd_partition_discards_partition_ratio_from_lower_gate": true,
+  "adaptive_marked_k0_route": "exact LP from r2,r3, then p0 if irresolvable",
+  "native_BB_mass_abs_derivative_cap": "2e21",
+  "real_same_partial_moments_measured": false
+}
