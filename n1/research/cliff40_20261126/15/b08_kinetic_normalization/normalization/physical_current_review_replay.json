@@ -1,0 +1,205 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/physical_ward_research",
+  "human_operator": "Li Botao",
+  "input_commit": "2ff35ee69e7c133c65a9efdfd465145e667ff2aa",
+  "scope": "Exact complete 3^4 Wilson configuration; all 972 physical and 976 augmented rows retained. Arbitrary-N proof and mass limit are analytic, not inferred from this fixture.",
+  "arithmetic": "Gaussian rational identities and exact modular elimination over F_65537; all actual entry denominators invertible modulo65537 and i sent to256. No map on all of Q(i) or numerical tolerances claimed.",
+  "declared_grouped_checks": 33,
+  "passed_grouped_checks": 33,
+  "all_passed": true,
+  "checks": [
+    {
+      "name": "four_complete_euclidean_clifford_matrices",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original_charge_is_real_skew_unitary",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "exact_finite_field_and_gaussian_rational_image",
+      "passed": true,
+      "detail": {
+        "prime": 65537,
+        "image_of_i": 256
+      }
+    },
+    {
+      "name": "complete_fundamental_links_are_special_unitary",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all_original_fundamental_links_are_present",
+      "passed": true,
+      "detail": 324
+    },
+    {
+      "name": "all_retained_links_are_unitary_of_determinant_one",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete_axial_adjoint_matrix",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "temporal_adjoint_and_original_thermal_sign",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "transverse_parallel_color_equations_are_nondegenerate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "four_original_clover_leaves_0_1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "four_original_clover_leaves_0_2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "four_original_clover_leaves_0_3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "four_original_clover_leaves_1_2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "four_original_clover_leaves_1_3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "four_original_clover_leaves_2_3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete_four_leaf_curvature_value",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete_four_spinor_current_with_all_three_colors",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "every_original_current_direction_is_invertible_on_kernel",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "every_physical_wilson_row_is_retained",
+      "passed": true,
+      "detail": [
+        972,
+        972
+      ]
+    },
+    {
+      "name": "four_explicit_full_thermal_wilson_kernel_fields",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "full_constant_kernel_gram",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete_original_charge_dirac_skewness",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "full_972_row_wilson_rank",
+      "passed": true,
+      "detail": {
+        "rank": 968,
+        "exact_kernel_dimension": 4
+      }
+    },
+    {
+      "name": "complete_current_action_on_four_kernel_fields",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "full_source_augmented_matrix_is_skew",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all_976_augmented_rows_have_full_rank",
+      "passed": true,
+      "detail": {
+        "rank": 976,
+        "physical_rows": 972,
+        "source_rows": 4
+      }
+    },
+    {
+      "name": "complete_four_spinor_covariance_residue_is_skew",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "exact_nonzero_four_current_residue",
+      "passed": true,
+      "detail": "4096/4100625"
+    },
+    {
+      "name": "declared_exact_N3_residue",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "canonical_physical_rescaling_of_four_full_current_rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete_flat_fixture_identity_links_all_color_momenta",
+      "passed": true,
+      "detail": {
+        "complete_color_momenta": 243,
+        "complete_spinor_rows": 972,
+        "kernel_dimension": 0
+      }
+    },
+    {
+      "name": "complete_flat_fixture_flat_half_turn_seam_all_color_momenta",
+      "passed": true,
+      "detail": {
+        "complete_color_momenta": 243,
+        "complete_spinor_rows": 972,
+        "kernel_dimension": 8
+      }
+    },
+    {
+      "name": "both_possible_fundamental_central_plaquettes_have_zero_clover",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "matrix_residue_sha256": {
+    "full_dirac": "cf2bc7adf51c1e370ba961c27e336e637969ab6c369f5f876d9c8882d5ebe6b4",
+    "full_source_augmented": "3abc57c71b54bb166a4317ce6b6ec4c42b9d4863ee7c33ed15c826f805168b6a"
+  },
+  "proof_sha256": "1f0af59469e5290eefd9f41ce897e881e8edf5fc0f5f297bfef48b3b4d466dc9",
+  "verifier_sha256": "09e06e6c1eed53c61a8c7061012cb0f18b20f03d1a264ca7a7d344f234507788",
+  "status": "Scoped obstruction; no accepted gate, no assigned credit, no external human review or formal verification."
+}

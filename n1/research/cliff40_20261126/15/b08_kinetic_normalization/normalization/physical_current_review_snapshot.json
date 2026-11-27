@@ -1,0 +1,74 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/normalization_research",
+  "human_operator": "Li Botao",
+  "input_commit": "2ff35ee69e7c133c65a9efdfd465145e667ff2aa",
+  "decision": "Accept the bounded full physical current obstruction, exact residue, and kernel classification. No new milestone completion.",
+  "internal_ai_review": true,
+  "external_human_review": false,
+  "formal_verification": false,
+  "reviewer_not_author_of_this_proof": true,
+  "primary_replay_checks": 33,
+  "separate_scope_reviewer_sign_controls": 2,
+  "sign_controls_not_added_to_primary_count": true,
+  "author_certificate_equals_replay": true,
+  "files": [
+    {
+      "path": "physical_ward/clover_current_kernel_obstruction.md",
+      "byte_count": 14973,
+      "sha256": "1f0af59469e5290eefd9f41ce897e881e8edf5fc0f5f297bfef48b3b4d466dc9"
+    },
+    {
+      "path": "physical_ward/verify_clover_current_kernel_obstruction.py",
+      "byte_count": 15142,
+      "sha256": "09e06e6c1eed53c61a8c7061012cb0f18b20f03d1a264ca7a7d344f234507788"
+    },
+    {
+      "path": "physical_ward/clover_current_kernel_certificate.json",
+      "byte_count": 5421,
+      "sha256": "331ff03b74a2fa6458dc45d0d08bdd4a4860acaf890eb40e7cd4edd0ef72f2dc"
+    },
+    {
+      "path": "physical_ward/source_registry.json",
+      "byte_count": 1394,
+      "sha256": "551b7cc6058856da6e2db379eae097755382d032b7d38207685ca7c864048f83"
+    },
+    {
+      "path": "normalization/physical_current_review.md",
+      "byte_count": 7795,
+      "sha256": "7f4d1a8c02793334e916b3de4c830219f5a6ec150ffd59bdfb8c5fac3bf6ec11"
+    },
+    {
+      "path": "normalization/physical_current_review_replay.json",
+      "byte_count": 5421,
+      "sha256": "331ff03b74a2fa6458dc45d0d08bdd4a4860acaf890eb40e7cd4edd0ef72f2dc"
+    },
+    {
+      "path": "scope/verify_augmented_pfaffian_sign.py",
+      "byte_count": 4082,
+      "sha256": "ce0f81f52b39ec7ab9d097f6f82578f858ef1b99561dff93ad19e8a30ddeb986"
+    },
+    {
+      "path": "scope/augmented_pfaffian_sign_certificate.json",
+      "byte_count": 938,
+      "sha256": "46e81a6a9c1a6d055a11d7726e9d30e08ce364c6855c06b21b9189331952028d"
+    }
+  ],
+  "source_imports": [
+    {
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "input_commit": "2ff35ee69e7c133c65a9efdfd465145e667ff2aa",
+      "git_blob_sha": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "byte_count": 17273,
+      "verification": "Reviewer fresh GitHub contents read at input2ff returned the same Git blob as the complete local bytes independently read and hashed."
+    },
+    {
+      "path": "n1/research/stage35_20261124/sources/full_block_source_probe.md",
+      "input_commit": "2ff35ee69e7c133c65a9efdfd465145e667ff2aa",
+      "git_blob_sha": "ff60d94a8f9a5c9ef51224e83d31c4b307867a80",
+      "sha256": "854d4dfb10dddf0eeb27b31caf4a5b61ec6ec7f52ae2253e0928a68cbea9cc65",
+      "byte_count": 20912,
+      "verification": "Reviewer fresh GitHub contents read at input2ff returned the same Git blob as the complete local bytes independently read and hashed."
+    }
+  ]
+}

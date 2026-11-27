@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "input_commit": "2ff35ee69e7c133c65a9efdfd465145e667ff2aa",
+  "additional_credit": "0",
+  "accepted_map": "1.3.0",
+  "accepted_wilson_score": "1008/25 = 40.32",
+  "target_40p33_established": false,
+  "evidence": [
+    {
+      "path": "normalization/complete_kinetic_coefficient_normalization.md",
+      "kind": "proof",
+      "attach_to": [
+        "B08",
+        "B08.5",
+        "C14"
+      ],
+      "scope": "Nonnegative full kinetic/source polynomial coefficients and exact original signed partition parity balance. The necessary actual-domain odd/even and full positive-source bounds remain unproved.",
+      "sha256": "dd21ce6bf17b8781aaacedcffdb9ccf07f541d921f4cd8d14dfa4c01328d9396",
+      "git_blob": "bee0744e9a8c4ca4b50f22fd19e7e466c6534bef",
+      "byte_count": 15571
+    },
+    {
+      "path": "scope/normalization_analytic_review.md",
+      "kind": "review",
+      "attach_to": [
+        "B08",
+        "B08.5",
+        "C14"
+      ],
+      "scope": "Distinct internal AI review of bivariate positivity, original normalization and full twelve-coordinate auxiliary counterexample; all24primary checks replayed.",
+      "sha256": "e992cc1fc79a9d02679c64bf6f415d509f188dff5ded343df948c193833c596a",
+      "git_blob": "46119f605ac4b765b1ee0cceb0c38ae263edb9bc",
+      "byte_count": 8075
+    },
+    {
+      "path": "spectral/full_kinetic_degree_and_mass_roots.md",
+      "kind": "proof",
+      "attach_to": [
+        "B08",
+        "B08.5",
+        "C14"
+      ],
+      "scope": "Uniform heat bound for the complete interpolation degree and fixed-background vacuum Pfaffian mass-zero count, including nonnormal matrices and multiplicities. This does not count physical Ward numerator roots.",
+      "sha256": "b76ed9ac5ce0a49c1038d6619f8925adb311d52f8301c05b761a104b9a9fd30e",
+      "git_blob": "519417d8ecc3590b26a9236f1c4bfcc53325685a",
+      "byte_count": 9769
+    },
+    {
+      "path": "physical_ward/spectral_review.md",
+      "kind": "review",
+      "attach_to": [
+        "B08",
+        "B08.5",
+        "C14"
+      ],
+      "scope": "Distinct internal AI review and41check replay of the degree/root heat estimate; shared kernel-classification contribution disclosed.",
+      "sha256": "8fed781cdb66a5aaf2c3cc968050cb18c98f6a0db53485665370c74d0ae8b961",
+      "git_blob": "0b48f7ee13528e32ae6d5d8e8cdf93ed67380f63",
+      "byte_count": 7930
+    },
+    {
+      "path": "spectral/thermal_holonomy_heat_bound.md",
+      "kind": "proof",
+      "attach_to": [
+        "B08",
+        "B08.5",
+        "C14"
+      ],
+      "scope": "Sharp full thermal heat supremum, ninth kinetic eigenvalue >1/(36864N^2), degree at most4 and exact correction-trace supremum16|m| on the stated negative tube. This is not a normalized source domain or a physical mass gap.",
+      "sha256": "43483bebf0f803af4f7b0b2fe45205db4c9f1bbf0217fa031f0f36a198ab0346",
+      "git_blob": "eaaf63fe09fbbb960dab0f979eb8c749b3d36413",
+      "byte_count": 11775
+    },
+    {
+      "path": "normalization/thermal_heat_review.md",
+      "kind": "review",
+      "attach_to": [
+        "B08",
+        "B08.5",
+        "C14"
+      ],
+      "scope": "Distinct internal AI heat-proof review and25check replay; reviewer-suggested trace corollary is disclosed and separately checked in the packet scope review.",
+      "sha256": "589baf24655c3928a16c29af1fda3322ad49c5b9463d1286abfcea319b0f058f",
+      "git_blob": "86d1cd443c805d5c00259171412e218018627d25",
+      "byte_count": 7635
+    },
+    {
+      "path": "physical_ward/clover_current_kernel_obstruction.md",
+      "kind": "proof",
+      "attach_to": [
+        "B08",
+        "B08.5",
+        "C14"
+      ],
+      "scope": "Actual complete thermal Wilson field with a four-dimensional kernel saturated by all four original clover-current outputs; exact residue4096/(625N^8). Pointwise obstruction, not failure of a gauge-integrated estimate.",
+      "sha256": "1f0af59469e5290eefd9f41ce897e881e8edf5fc0f5f297bfef48b3b4d466dc9",
+      "git_blob": "1be0fe7fc8281a3d6bdd513479e41d69b85f79c3",
+      "byte_count": 14973
+    },
+    {
+      "path": "normalization/physical_current_review.md",
+      "kind": "review",
+      "attach_to": [
+        "B08",
+        "B08.5",
+        "C14"
+      ],
+      "scope": "Distinct full-current analytic review and33check replay retaining all972physical and976augmented rows, exact thermal signs, all clovers and source orientation.",
+      "sha256": "7f4d1a8c02793334e916b3de4c830219f5a6ec150ffd59bdfb8c5fac3bf6ec11",
+      "git_blob": "e193293bc7841f810eeb7d53d3902d90ded10700",
+      "byte_count": 7795
+    },
+    {
+      "path": "physical_ward/complete_current_mass_pole_bound.md",
+      "kind": "proof",
+      "attach_to": [
+        "B08",
+        "B08.5",
+        "C14"
+      ],
+      "scope": "Every degree2k normalized coefficient of a finite complete pure clover-current family has pole order at most min(k,2) at bare zero, at each fixed gauge field. No gauge-uniform constant or integral exchange.",
+      "sha256": "4dd56c830f7009d33e7a3fa588a608336c695a9403edf00e112ce5d7aef8eb75",
+      "git_blob": "768090e8b04ed3c08641ad15be1cd60706b252bd",
+      "byte_count": 5785
+    },
+    {
+      "path": "normalization/physical_current_mass_pole_review.md",
+      "kind": "review",
+      "attach_to": [
+        "B08",
+        "B08.5",
+        "C14"
+      ],
+      "scope": "Distinct internal AI review of the complete fixed-field pole corollary; no additional finite check count or normalization claim.",
+      "sha256": "399c88e7be7c596eec3c14bb802b5ee0a00b2483dcb0694339915b6797ca3298",
+      "git_blob": "f619e5b6d00191a62a547d9ffe18c57edac7cb2e",
+      "byte_count": 3581
+    },
+    {
+      "path": "scope/continuation_scope_review.md",
+      "kind": "review",
+      "attach_to": [
+        "B08",
+        "B08.5",
+        "C14"
+      ],
+      "scope": "Separate comparison with all unchanged original acceptance: no new completed gate or justified score refinement; Wilson1008/25=40.32 remains, actual tuned normalization and trajectory open.",
+      "sha256": "9bd917ff9af71c7d4d782335c0074a843e727d09a2163d45adfdc4139e87ef2b",
+      "git_blob": "c1f1d014bb4c32455d71cfedd698ff76633507b0",
+      "byte_count": 11683
+    },
+    {
+      "path": "verification_manifest.json",
+      "kind": "certificate",
+      "attach_to": [
+        "B08",
+        "B08.5",
+        "C14"
+      ],
+      "scope": "Frozen inputs, five bounded proof notes, four primary exact programs with123declared grouped checks, separate internal AI reviews and explicitly separate auxiliary review controls.",
+      "sha256": "56d475bfbcee21c1a3d339f3259fa1e2260bc4dfa1e0e7e78f728fe0a44dfc8a",
+      "git_blob": "d024f49c6d9d9719227431428e467fa89be6154a",
+      "byte_count": 12217
+    }
+  ]
+}

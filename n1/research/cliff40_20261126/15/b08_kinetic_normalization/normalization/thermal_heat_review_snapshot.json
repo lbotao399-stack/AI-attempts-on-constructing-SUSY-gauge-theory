@@ -1,0 +1,58 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/normalization_research",
+  "human_operator": "Li Botao",
+  "input_commit": "2ff35ee69e7c133c65a9efdfd465145e667ff2aa",
+  "decision": "Accept the sharp full thermal heat theorem and bounded eigenvalue/degree/zero-count conclusions; no physical-normalization or milestone completion.",
+  "internal_ai_review": true,
+  "external_human_review": false,
+  "formal_verification": false,
+  "reviewer_contribution_disclosed": "Reviewer observed flat-field sharpness and suggested section5 exact trace supremum; distinct corollary check supplied by /root/acceptance_strategy.",
+  "distinct_corollary_review": "/root/acceptance_strategy independently confirmed rank<=8, exact sup16|m|, and full degree-four equality in review communications; final scope record separately attributed.",
+  "declared_primary_replay_checks": 25,
+  "author_certificate_equals_replay": true,
+  "files": [
+    {
+      "path": "spectral/thermal_holonomy_heat_bound.md",
+      "byte_count": 11775,
+      "sha256": "43483bebf0f803af4f7b0b2fe45205db4c9f1bbf0217fa031f0f36a198ab0346"
+    },
+    {
+      "path": "spectral/verify_thermal_holonomy_heat_bound.py",
+      "byte_count": 9238,
+      "sha256": "d02c9662a3ce532a694f3f6c69072d7eee2897c2e43bbc20d8b8a353d33fba06"
+    },
+    {
+      "path": "spectral/thermal_holonomy_heat_bound_certificate.json",
+      "byte_count": 7540,
+      "sha256": "18c9e90ac6faadaf5c282caa7f2478f72ab10c587b0915f8c9195c6334a35fbf"
+    },
+    {
+      "path": "spectral/full_kinetic_degree_and_mass_roots.md",
+      "byte_count": 9769,
+      "sha256": "b76ed9ac5ce0a49c1038d6619f8925adb311d52f8301c05b761a104b9a9fd30e"
+    },
+    {
+      "path": "normalization/thermal_heat_review.md",
+      "byte_count": 7635,
+      "sha256": "589baf24655c3928a16c29af1fda3322ad49c5b9463d1286abfcea319b0f058f"
+    },
+    {
+      "path": "normalization/thermal_heat_review_replay.json",
+      "byte_count": 7540,
+      "sha256": "18c9e90ac6faadaf5c282caa7f2478f72ab10c587b0915f8c9195c6334a35fbf"
+    }
+  ],
+  "external_theorem_checked": {
+    "title": "The Golden-Thompson inequality — historical aspects and random matrix applications",
+    "authors": [
+      "Peter J. Forrester",
+      "Colin J. Thompson"
+    ],
+    "version": "arXiv:1408.2008v1",
+    "equation": "1.1",
+    "url": "https://arxiv.org/html/1408.2008v1",
+    "bibliographic_url": "https://arxiv.org/abs/1408.2008v1",
+    "journal_reference": "J. Math. Phys. 55, 023503 (2014)",
+    "verification": "Fresh primary-author arXiv full HTML and abstract page read by reviewer; finite Hermitian assumptions and trace inequality checked."
+  }
+}

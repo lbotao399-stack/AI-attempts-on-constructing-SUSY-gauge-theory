@@ -1,0 +1,34 @@
+{
+  "human_operator": "Li Botao",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root",
+  "input_commit": "2ff35ee69e7c133c65a9efdfd465145e667ff2aa",
+  "programs": [
+    {
+      "proof": "full_kinetic_degree_and_mass_roots.md",
+      "script": "verify_full_kinetic_degree_and_mass_roots.py",
+      "certificate": "full_kinetic_degree_and_mass_roots_certificate.json",
+      "declared_exact_checks": 41,
+      "proof_sha256": "b76ed9ac5ce0a49c1038d6619f8925adb311d52f8301c05b761a104b9a9fd30e",
+      "verifier_sha256": "7235763292823a3c1614ab7a43aadb502f0de5efbb44dac1af2b8a3f47556fd2",
+      "repository_command": "python3 -I -B verify_full_kinetic_degree_and_mass_roots.py --heat-source ../../b08_kinetic_source_control/kinetic_budget/full_kinetic_reflection_budget.md",
+      "executed_command": "python3 -I -B b08-next40p33b/spectral/verify_full_kinetic_degree_and_mass_roots.py --heat-source b08-next40p33/kinetic_budget/full_kinetic_reflection_budget.md",
+      "executed_working_directory": "/workspace/scratch/a15222d884fb"
+    },
+    {
+      "proof": "thermal_holonomy_heat_bound.md",
+      "script": "verify_thermal_holonomy_heat_bound.py",
+      "certificate": "thermal_holonomy_heat_bound_certificate.json",
+      "declared_exact_checks": 25,
+      "proof_sha256": "43483bebf0f803af4f7b0b2fe45205db4c9f1bbf0217fa031f0f36a198ab0346",
+      "verifier_sha256": "d02c9662a3ce532a694f3f6c69072d7eee2897c2e43bbc20d8b8a353d33fba06",
+      "repository_command": "python3 -I -B verify_thermal_holonomy_heat_bound.py",
+      "executed_command": "python3 -I -B b08-next40p33b/spectral/verify_thermal_holonomy_heat_bound.py",
+      "executed_working_directory": "/workspace/scratch/a15222d884fb"
+    }
+  ],
+  "development_record": [
+    "The first degree-check run reached the correction-rank count and raised TypeError because a SymPy BooleanAtom was added as an integer; explicit bool/int conversion repaired that finite counting expression. The completed run passed41checks.",
+    "The first thermal-check run compared expanded and factored equal polynomial expressions with structural equality; expanding their exact difference repaired that verifier expression. The analytic inequality was unchanged. The completed run passed25checks."
+  ],
+  "scope": "Exact finite verification only; arbitrary-period claims are analytic and require the separate reviews."
+}

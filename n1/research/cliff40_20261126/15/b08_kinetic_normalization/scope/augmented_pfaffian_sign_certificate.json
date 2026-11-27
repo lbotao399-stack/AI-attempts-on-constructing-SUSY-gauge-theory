@@ -1,0 +1,28 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/acceptance_strategy",
+  "human_operator": "Li Botao",
+  "scope": "Independent auxiliary full Grassmann sign controls; no physical Wilson realization or arbitrary-volume claim.",
+  "declared_grouped_checks": 2,
+  "all_passed": true,
+  "checks": [
+    {
+      "name": "full nonsingular physical matrix",
+      "passed": true,
+      "physical_rows": 8,
+      "source_rows": 4,
+      "direct_full_grassmann_coefficient": "399",
+      "complete_augmented_pfaffian": "399",
+      "after_one_source_transposition": "-399"
+    },
+    {
+      "name": "full corank-four physical matrix",
+      "passed": true,
+      "physical_rows": 8,
+      "source_rows": 4,
+      "direct_full_grassmann_coefficient": "48",
+      "complete_augmented_pfaffian": "48",
+      "after_one_source_transposition": "-48"
+    }
+  ],
+  "verifier_sha256": "ce0f81f52b39ec7ab9d097f6f82578f858ef1b99561dff93ad19e8a30ddeb986"
+}

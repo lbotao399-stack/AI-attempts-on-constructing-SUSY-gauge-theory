@@ -1,0 +1,312 @@
+{
+  "analytic_boundary": "Finite fixtures do not prove the arbitrary-gauge heat theorem, original normalization, actual tuning, physical mass gap or a new milestone.",
+  "checks": [
+    {
+      "detail": null,
+      "name": "whole_proper_orthogonal_color_transports",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "full_original_covariant_shift_0",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "full_original_covariant_shift_1",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "full_original_covariant_shift_2",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "full_original_covariant_shift_3",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "noncommuting_complete_temporal_spatial_terms",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "complete_positive_covariant_forms",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "all_192_coordinates_in_full_spinor_trace",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "all_25_full_trace_product_diagonal_identities",
+      "passed": true
+    },
+    {
+      "detail": {
+        "eigenvalues_below_threshold": 0,
+        "full_spinor_dimension": 192,
+        "threshold": "1/147456"
+      },
+      "name": "full_noncommuting_fixture_inertia_at_threshold",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "entire_flat_thermal_spectrum_2",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "sharp_full_thermal_heat_equality_2",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "all_flat_eigenvalues_above_eight_low_positions_2",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "entire_flat_thermal_spectrum_3",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "sharp_full_thermal_heat_equality_3",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "all_flat_eigenvalues_above_eight_low_positions_3",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "rational_sharp_trace_values",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "periodic_gaussian_constant",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "whole_odd_gaussian_exponent_identity",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "paired_geometric_bound_indices",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "exact_thermal_exponential_rational_upper_bound",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "exact_full_heat_threshold",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "exact_ninth_eigenvalue_and_zero_count_constants",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "strict_logarithmic_lower_bound_derivative",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "geometric_exponential_upper_bound_derivative",
+      "passed": true
+    }
+  ],
+  "complete_flat_fixtures": [
+    {
+      "exact_trace": "875/32",
+      "full_dimension": 192,
+      "heat_parameter": "1 log(2)",
+      "improvement": "125/64",
+      "old_periodic_bound": "1875/64",
+      "period": 2
+    },
+    {
+      "exact_trace": "7125/256",
+      "full_dimension": 972,
+      "heat_parameter": "2 log(2)",
+      "improvement": "375/256",
+      "old_periodic_bound": "1875/64",
+      "period": 3
+    }
+  ],
+  "declared_exact_checks": 25,
+  "finite_scope": "Complete noncommuting 2^4 covariant kinetic matrices, all spin multiplicities, exact rational inertia and diagonal trace product, sharp full 2^4/3^4 thermal spectra, exact rational constants.",
+  "full_trace_product_records": [
+    {
+      "diagonal_block_trace": "192",
+      "spatial_power": 0,
+      "temporal_power": 0,
+      "whole_spinor_trace": "192"
+    },
+    {
+      "diagonal_block_trace": "576",
+      "spatial_power": 1,
+      "temporal_power": 0,
+      "whole_spinor_trace": "576"
+    },
+    {
+      "diagonal_block_trace": "2048",
+      "spatial_power": 2,
+      "temporal_power": 0,
+      "whole_spinor_trace": "2048"
+    },
+    {
+      "diagonal_block_trace": "8064",
+      "spatial_power": 3,
+      "temporal_power": 0,
+      "whole_spinor_trace": "8064"
+    },
+    {
+      "diagonal_block_trace": "33936",
+      "spatial_power": 4,
+      "temporal_power": 0,
+      "whole_spinor_trace": "33936"
+    },
+    {
+      "diagonal_block_trace": "192",
+      "spatial_power": 0,
+      "temporal_power": 1,
+      "whole_spinor_trace": "192"
+    },
+    {
+      "diagonal_block_trace": "576",
+      "spatial_power": 1,
+      "temporal_power": 1,
+      "whole_spinor_trace": "576"
+    },
+    {
+      "diagonal_block_trace": "2048",
+      "spatial_power": 2,
+      "temporal_power": 1,
+      "whole_spinor_trace": "2048"
+    },
+    {
+      "diagonal_block_trace": "8064",
+      "spatial_power": 3,
+      "temporal_power": 1,
+      "whole_spinor_trace": "8064"
+    },
+    {
+      "diagonal_block_trace": "33936",
+      "spatial_power": 4,
+      "temporal_power": 1,
+      "whole_spinor_trace": "33936"
+    },
+    {
+      "diagonal_block_trace": "272",
+      "spatial_power": 0,
+      "temporal_power": 2,
+      "whole_spinor_trace": "272"
+    },
+    {
+      "diagonal_block_trace": "816",
+      "spatial_power": 1,
+      "temporal_power": 2,
+      "whole_spinor_trace": "816"
+    },
+    {
+      "diagonal_block_trace": "2902",
+      "spatial_power": 2,
+      "temporal_power": 2,
+      "whole_spinor_trace": "2902"
+    },
+    {
+      "diagonal_block_trace": "11430",
+      "spatial_power": 3,
+      "temporal_power": 2,
+      "whole_spinor_trace": "11430"
+    },
+    {
+      "diagonal_block_trace": "48126",
+      "spatial_power": 4,
+      "temporal_power": 2,
+      "whole_spinor_trace": "48126"
+    },
+    {
+      "diagonal_block_trace": "432",
+      "spatial_power": 0,
+      "temporal_power": 3,
+      "whole_spinor_trace": "432"
+    },
+    {
+      "diagonal_block_trace": "1296",
+      "spatial_power": 1,
+      "temporal_power": 3,
+      "whole_spinor_trace": "1296"
+    },
+    {
+      "diagonal_block_trace": "4610",
+      "spatial_power": 2,
+      "temporal_power": 3,
+      "whole_spinor_trace": "4610"
+    },
+    {
+      "diagonal_block_trace": "18162",
+      "spatial_power": 3,
+      "temporal_power": 3,
+      "whole_spinor_trace": "18162"
+    },
+    {
+      "diagonal_block_trace": "76506",
+      "spatial_power": 4,
+      "temporal_power": 3,
+      "whole_spinor_trace": "76506"
+    },
+    {
+      "diagonal_block_trace": "724",
+      "spatial_power": 0,
+      "temporal_power": 4,
+      "whole_spinor_trace": "724"
+    },
+    {
+      "diagonal_block_trace": "2172",
+      "spatial_power": 1,
+      "temporal_power": 4,
+      "whole_spinor_trace": "2172"
+    },
+    {
+      "diagonal_block_trace": "15455/2",
+      "spatial_power": 2,
+      "temporal_power": 4,
+      "whole_spinor_trace": "15455/2"
+    },
+    {
+      "diagonal_block_trace": "60903/2",
+      "spatial_power": 3,
+      "temporal_power": 4,
+      "whole_spinor_trace": "60903/2"
+    },
+    {
+      "diagonal_block_trace": "513281/4",
+      "spatial_power": 4,
+      "temporal_power": 4,
+      "whole_spinor_trace": "513281/4"
+    }
+  ],
+  "proof_sha256": "43483bebf0f803af4f7b0b2fe45205db4c9f1bbf0217fa031f0f36a198ab0346",
+  "python": "3.12.14",
+  "schema_version": 1,
+  "status": "passed",
+  "sympy": "1.14.0",
+  "verifier_sha256": "d02c9662a3ce532a694f3f6c69072d7eee2897c2e43bbc20d8b8a353d33fba06"
+}

@@ -1,0 +1,45 @@
+{
+  "input_commit": "2ff35ee69e7c133c65a9efdfd465145e667ff2aa",
+  "input_tree": "aebfcb67107daee5ca2e6eb0834bb2410a7074d7",
+  "date": "2026-11-27",
+  "timezone": "America/Los_Angeles",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/acceptance_strategy",
+  "human_operator": "Li Botao",
+  "input_files": [
+    {
+      "path": "n1/milestones/ledger.json",
+      "git_blob": "419de1e02ed3086afd77c1ce88640b3a58defd34",
+      "sha256": "d340fb9ca4a65f9514cbeac4d74053fe0532900a0c622a058af8fd614e7ad04f",
+      "bytes": 1480540
+    },
+    {
+      "path": "n1/milestones/workflow.md",
+      "git_blob": "fd6c2e6c981165bc3db5016d7ed1c90620a805bb",
+      "sha256": "cfd871de5f76f4c5ee6b9f0d8f33c19e61b88204f71cc376172b3e0637edf3f8",
+      "bytes": 13158
+    },
+    {
+      "path": "n1/milestones/obstructions.md",
+      "git_blob": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "sha256": "a7642c0968860bdae97099cbf697e9c44e0ca7486a31ee5de0695bf3540dc710",
+      "bytes": 43674
+    },
+    {
+      "path": "n1/milestones/assessment.json",
+      "git_blob": "efe7d86769937538b82d1cd830a215503d104969",
+      "sha256": "8ce8b18550c245744eb0ceacec519b886a0a4e9fb87710c486727098e4ca2fb3",
+      "bytes": 15329
+    }
+  ],
+  "map_version": "1.3.0",
+  "original_milestones": 75,
+  "atomic_gates": 81,
+  "total_weight": 100,
+  "accepted_wilson_score": {
+    "numerator": 1008,
+    "denominator": 25
+  },
+  "open_wilson_gate_count": 42,
+  "no_uncompleted_hundredth_leaf": true,
+  "scope": "Input acceptance audit; no future proof, publication or CI claim."
+}

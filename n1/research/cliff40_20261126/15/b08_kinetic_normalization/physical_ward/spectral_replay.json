@@ -1,0 +1,252 @@
+{
+  "analytic_boundary": "The finite period is not an admitted B08 period. The program does not prove arbitrary-volume heat bounds, signed normalization, critical tuning or any milestone completion.",
+  "checks": [
+    {
+      "detail": null,
+      "name": "exact_imported_complete_heat_proof",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "exact_imported_git_blob",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "whole_four_spinor_clifford_algebra",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "whole_original_charge_relation",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "actual_adjoint_of_fundamental_i_sigma3",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "full_thermal_covariant_shift_0",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "full_thermal_covariant_shift_1",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "full_thermal_covariant_shift_2",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "full_thermal_covariant_shift_3",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "complete_kinetic_energy_identity",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "all_192_original_coordinates_and_full_skew_matrix",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "complete_invertible_color_site_basis",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "all_48_shift_eigenrelations_0",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "all_48_shift_eigenrelations_1",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "all_48_shift_eigenrelations_2",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "all_48_shift_eigenrelations_3",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "all_192_full_Wilson_eigenblock_relations",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "whole_kernel_has_eight_coordinates",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "entire_monic_Pfaffian_square",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "entire_Pfaffian_degree_96",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "exact_mass_zero_order_four",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "all_real_roots_and_all_remaining_complex_roots",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "complete_heat_trace_at_log_two",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "original_thermal_vs_scalar_periodic_heat",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "full_interpolation_endpoints_1",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "full_interpolation_degree_rank_1",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "full_rank_and_mass_root_heat_bounds_1",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "full_interpolation_endpoints_3",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "full_interpolation_degree_rank_3",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "full_rank_and_mass_root_heat_bounds_3",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "full_interpolation_endpoints_5",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "full_interpolation_degree_rank_5",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "full_rank_and_mass_root_heat_bounds_5",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "full_interpolation_endpoints_7",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "full_interpolation_degree_rank_7",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "full_rank_and_mass_root_heat_bounds_7",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "full_interpolation_endpoints_9",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "full_interpolation_degree_rank_9",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "full_rank_and_mass_root_heat_bounds_9",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "exact_heat_parameter_substitution",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "exact_bulk_count_constant",
+      "passed": true
+    }
+  ],
+  "declared_exact_checks": 41,
+  "finite_scope": "Complete original 2^4 thermal Wilson matrix, full Fourier basis and spinor blocks, whole Pfaffian and kinetic interpolation; rational heat comparisons and exact constants.",
+  "full_matrix_dimension": 192,
+  "input_commit": "2ff35ee69e7c133c65a9efdfd465145e667ff2aa",
+  "interpolation_records": [
+    {
+      "correction_rank": 8,
+      "degree": 4,
+      "negative_mass": -1,
+      "real_Pfaffian_zeros_with_multiplicity": 4
+    },
+    {
+      "correction_rank": 48,
+      "degree": 24,
+      "negative_mass": -3,
+      "real_Pfaffian_zeros_with_multiplicity": 20
+    },
+    {
+      "correction_rank": 120,
+      "degree": 60,
+      "negative_mass": -5,
+      "real_Pfaffian_zeros_with_multiplicity": 44
+    },
+    {
+      "correction_rank": 176,
+      "degree": 88,
+      "negative_mass": -7,
+      "real_Pfaffian_zeros_with_multiplicity": 60
+    },
+    {
+      "correction_rank": 192,
+      "degree": 96,
+      "negative_mass": -9,
+      "real_Pfaffian_zeros_with_multiplicity": 64
+    }
+  ],
+  "proof_sha256": "b76ed9ac5ce0a49c1038d6619f8925adb311d52f8301c05b761a104b9a9fd30e",
+  "python": "3.12.14",
+  "schema_version": 1,
+  "status": "passed",
+  "sympy": "1.14.0",
+  "verifier_sha256": "7235763292823a3c1614ab7a43aadb502f0de5efbb44dac1af2b8a3f47556fd2"
+}

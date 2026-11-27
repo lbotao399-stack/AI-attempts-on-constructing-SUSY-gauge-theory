@@ -1,0 +1,43 @@
+{
+  "human_operator": "Li Botao",
+  "actual_ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "author_agent": "/root/physical_ward_research",
+  "coordinator_contribution": "/root proposed the complete bare-zero kernel classification {0,4,8} and the corank-eight vanishing of all clovers; section6 supplies the proof and attributes that proposal.",
+  "task": "cliff40-15, Issue149",
+  "issue_read_live": true,
+  "observed_issue_state": "open",
+  "observed_human_assignee": "lbotao399-stack",
+  "input_commit": "2ff35ee69e7c133c65a9efdfd465145e667ff2aa",
+  "branch": "work/149-joint-rg-defect-20261126",
+  "publication_scope": "n1/research/cliff40_20261126/15/",
+  "local_scope": "b08-next40p33b/physical_ward/",
+  "first_missing_estimate": "Pointwise physical clover-current source domination by a physical vacuum factor or by the mass-zero kinetic quadratic form; test whether raw-adjoint cancellation could extend to the actual gauge-singlet current.",
+  "outcome": "Both proposed pointwise shortcuts are disproved on an explicitly specified original thermal Wilson field. Exact classification of every bare-zero kernel dimension and an explicit four-current saturation residue are supplied. Integrated normalized bounds remain open.",
+  "command_run": "python3 -I -B b08-next40p33b/physical_ward/verify_clover_current_kernel_obstruction.py",
+  "observed_output": {
+    "all_passed": true,
+    "declared_grouped_checks": 33,
+    "full_dirac_rank": 968,
+    "full_source_augmented_rank": 976,
+    "four_current_residue": "4096/4100625"
+  },
+  "finite_arithmetic": "Gaussian rational identities and exact modular elimination over F_65537; all actual entry denominators invertible modulo65537 and i sent to256. No map on all of Q(i) or numerical tolerances claimed.",
+  "lean_status": "No Lean implementation or build; no formal verification claimed.",
+  "review_status": "Distinct internal AI analytic review requested from /root/acceptance_strategy; not yet claimed passed by this author receipt.",
+  "score_change": "0; no complete gate or criterion revision claimed.",
+  "source_verification": "Fresh GitHub connector reads at the exact input commit matched the two local source blob hashes in source_registry.json.",
+  "files": {
+    "clover_current_kernel_obstruction.md": "1f0af59469e5290eefd9f41ce897e881e8edf5fc0f5f297bfef48b3b4d466dc9",
+    "verify_clover_current_kernel_obstruction.py": "09e06e6c1eed53c61a8c7061012cb0f18b20f03d1a264ca7a7d344f234507788",
+    "clover_current_kernel_certificate.json": "331ff03b74a2fa6458dc45d0d08bdd4a4860acaf890eb40e7cd4edd0ef72f2dc",
+    "source_registry.json": "551b7cc6058856da6e2db379eae097755382d032b7d38207685ca7c864048f83",
+    "complete_current_mass_pole_bound.md": "4dd56c830f7009d33e7a3fa588a608336c695a9403edf00e112ce5d7aef8eb75"
+  },
+  "additional_analytic_corollary": {
+    "claim": "Every full normalized pure original clover-current coefficient of degree2k has fixed-gauge bare-zero mass-pole order at most min(k,2); odddegreeszero and vacuumone.",
+    "coordinator_contribution": "/root proposed recording the complete degree-refined consequence.",
+    "additional_finite_checks": 0,
+    "review_requested_from": "/root/normalization_research",
+    "scope": "Fixed lattice and full fixed gauge field only; no gauge-uniform constant or normalized-integral estimate."
+  }
+}

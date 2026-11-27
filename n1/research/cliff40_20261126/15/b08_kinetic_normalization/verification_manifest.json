@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "input_commit": "2ff35ee69e7c133c65a9efdfd465145e667ff2aa",
+  "human_operator": "Li Botao",
+  "actual_ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "lanes": [
+    {
+      "name": "normalization",
+      "author": "/root/normalization_research",
+      "reviewer": "/root/acceptance_strategy",
+      "proof": "normalization/complete_kinetic_coefficient_normalization.md",
+      "verifier": "normalization/verify_kinetic_coefficient_normalization.py",
+      "certificate": "normalization/kinetic_coefficient_normalization_certificate.json",
+      "review": "scope/normalization_analytic_review.md",
+      "replay": "scope/normalization_replay.json",
+      "checks": 24,
+      "artifacts": [
+        {
+          "path": "normalization/complete_kinetic_coefficient_normalization.md",
+          "sha256": "dd21ce6bf17b8781aaacedcffdb9ccf07f541d921f4cd8d14dfa4c01328d9396",
+          "git_blob": "bee0744e9a8c4ca4b50f22fd19e7e466c6534bef",
+          "byte_count": 15571
+        },
+        {
+          "path": "normalization/verify_kinetic_coefficient_normalization.py",
+          "sha256": "04be71e27124e7ee8e27f96440ba0b9b5724d2ba3d915dc552baf7f9c4753666",
+          "git_blob": "cd1df21cf85ca3091b37dc1b80ef6a0120e46024",
+          "byte_count": 13986
+        },
+        {
+          "path": "normalization/kinetic_coefficient_normalization_certificate.json",
+          "sha256": "54728db189ce2f8e2c3e8ad793c0fb62f41601f1a76fd42111f4f1afa2c13781",
+          "git_blob": "cf25b2f8fc0cc50eb8ab1a92fbe3ef69e8b35ac3",
+          "byte_count": 6296
+        },
+        {
+          "path": "scope/normalization_analytic_review.md",
+          "sha256": "e992cc1fc79a9d02679c64bf6f415d509f188dff5ded343df948c193833c596a",
+          "git_blob": "46119f605ac4b765b1ee0cceb0c38ae263edb9bc",
+          "byte_count": 8075
+        },
+        {
+          "path": "scope/normalization_replay.json",
+          "sha256": "54728db189ce2f8e2c3e8ad793c0fb62f41601f1a76fd42111f4f1afa2c13781",
+          "git_blob": "cf25b2f8fc0cc50eb8ab1a92fbe3ef69e8b35ac3",
+          "byte_count": 6296
+        }
+      ]
+    },
+    {
+      "name": "spectral",
+      "author": "/root",
+      "reviewer": "/root/physical_ward_research",
+      "proof": "spectral/full_kinetic_degree_and_mass_roots.md",
+      "verifier": "spectral/verify_full_kinetic_degree_and_mass_roots.py",
+      "certificate": "spectral/full_kinetic_degree_and_mass_roots_certificate.json",
+      "review": "physical_ward/spectral_review.md",
+      "replay": "physical_ward/spectral_replay.json",
+      "checks": 41,
+      "artifacts": [
+        {
+          "path": "spectral/full_kinetic_degree_and_mass_roots.md",
+          "sha256": "b76ed9ac5ce0a49c1038d6619f8925adb311d52f8301c05b761a104b9a9fd30e",
+          "git_blob": "519417d8ecc3590b26a9236f1c4bfcc53325685a",
+          "byte_count": 9769
+        },
+        {
+          "path": "spectral/verify_full_kinetic_degree_and_mass_roots.py",
+          "sha256": "7235763292823a3c1614ab7a43aadb502f0de5efbb44dac1af2b8a3f47556fd2",
+          "git_blob": "dde519f925e8e1ebd6df00db988c0681c718385a",
+          "byte_count": 9232
+        },
+        {
+          "path": "spectral/full_kinetic_degree_and_mass_roots_certificate.json",
+          "sha256": "093b4ceeee35451457dcea05e2d15a8e6c6ac0cc8eda3f261ddbab57c225ab67",
+          "git_blob": "27e429cdb35b5cf7b80c8c4ab5420b32493607e6",
+          "byte_count": 5898
+        },
+        {
+          "path": "physical_ward/spectral_review.md",
+          "sha256": "8fed781cdb66a5aaf2c3cc968050cb18c98f6a0db53485665370c74d0ae8b961",
+          "git_blob": "0b48f7ee13528e32ae6d5d8e8cdf93ed67380f63",
+          "byte_count": 7930
+        },
+        {
+          "path": "physical_ward/spectral_replay.json",
+          "sha256": "093b4ceeee35451457dcea05e2d15a8e6c6ac0cc8eda3f261ddbab57c225ab67",
+          "git_blob": "27e429cdb35b5cf7b80c8c4ab5420b32493607e6",
+          "byte_count": 5898
+        }
+      ]
+    },
+    {
+      "name": "physical_ward",
+      "author": "/root/physical_ward_research",
+      "reviewer": "/root/normalization_research",
+      "proof": "physical_ward/clover_current_kernel_obstruction.md",
+      "verifier": "physical_ward/verify_clover_current_kernel_obstruction.py",
+      "certificate": "physical_ward/clover_current_kernel_certificate.json",
+      "review": "normalization/physical_current_review.md",
+      "replay": "normalization/physical_current_review_replay.json",
+      "checks": 33,
+      "artifacts": [
+        {
+          "path": "physical_ward/clover_current_kernel_obstruction.md",
+          "sha256": "1f0af59469e5290eefd9f41ce897e881e8edf5fc0f5f297bfef48b3b4d466dc9",
+          "git_blob": "1be0fe7fc8281a3d6bdd513479e41d69b85f79c3",
+          "byte_count": 14973
+        },
+        {
+          "path": "physical_ward/verify_clover_current_kernel_obstruction.py",
+          "sha256": "09e06e6c1eed53c61a8c7061012cb0f18b20f03d1a264ca7a7d344f234507788",
+          "git_blob": "284a229c93614ff38e5bd0803735893b3a54191b",
+          "byte_count": 15142
+        },
+        {
+          "path": "physical_ward/clover_current_kernel_certificate.json",
+          "sha256": "331ff03b74a2fa6458dc45d0d08bdd4a4860acaf890eb40e7cd4edd0ef72f2dc",
+          "git_blob": "040d58945d5c8b6a0b40a9b418d9fa23597f9471",
+          "byte_count": 5421
+        },
+        {
+          "path": "normalization/physical_current_review.md",
+          "sha256": "7f4d1a8c02793334e916b3de4c830219f5a6ec150ffd59bdfb8c5fac3bf6ec11",
+          "git_blob": "e193293bc7841f810eeb7d53d3902d90ded10700",
+          "byte_count": 7795
+        },
+        {
+          "path": "normalization/physical_current_review_replay.json",
+          "sha256": "331ff03b74a2fa6458dc45d0d08bdd4a4860acaf890eb40e7cd4edd0ef72f2dc",
+          "git_blob": "040d58945d5c8b6a0b40a9b418d9fa23597f9471",
+          "byte_count": 5421
+        }
+      ]
+    },
+    {
+      "name": "thermal_heat",
+      "author": "/root",
+      "reviewer": "/root/normalization_research",
+      "proof": "spectral/thermal_holonomy_heat_bound.md",
+      "verifier": "spectral/verify_thermal_holonomy_heat_bound.py",
+      "certificate": "spectral/thermal_holonomy_heat_bound_certificate.json",
+      "review": "normalization/thermal_heat_review.md",
+      "replay": "normalization/thermal_heat_review_replay.json",
+      "checks": 25,
+      "artifacts": [
+        {
+          "path": "spectral/thermal_holonomy_heat_bound.md",
+          "sha256": "43483bebf0f803af4f7b0b2fe45205db4c9f1bbf0217fa031f0f36a198ab0346",
+          "git_blob": "eaaf63fe09fbbb960dab0f979eb8c749b3d36413",
+          "byte_count": 11775
+        },
+        {
+          "path": "spectral/verify_thermal_holonomy_heat_bound.py",
+          "sha256": "d02c9662a3ce532a694f3f6c69072d7eee2897c2e43bbc20d8b8a353d33fba06",
+          "git_blob": "46b8d16ae9a77bfa49916ccbe33791b123d12317",
+          "byte_count": 9238
+        },
+        {
+          "path": "spectral/thermal_holonomy_heat_bound_certificate.json",
+          "sha256": "18c9e90ac6faadaf5c282caa7f2478f72ab10c587b0915f8c9195c6334a35fbf",
+          "git_blob": "4f5cb557abd2addb7f2faa7077acf9e3350cee2a",
+          "byte_count": 7540
+        },
+        {
+          "path": "normalization/thermal_heat_review.md",
+          "sha256": "589baf24655c3928a16c29af1fda3322ad49c5b9463d1286abfcea319b0f058f",
+          "git_blob": "86d1cd443c805d5c00259171412e218018627d25",
+          "byte_count": 7635
+        },
+        {
+          "path": "normalization/thermal_heat_review_replay.json",
+          "sha256": "18c9e90ac6faadaf5c282caa7f2478f72ab10c587b0915f8c9195c6334a35fbf",
+          "git_blob": "4f5cb557abd2addb7f2faa7077acf9e3350cee2a",
+          "byte_count": 7540
+        }
+      ]
+    }
+  ],
+  "total_declared_exact_grouped_checks": 123,
+  "current_pole_corollary": {
+    "proof": {
+      "path": "physical_ward/complete_current_mass_pole_bound.md",
+      "sha256": "4dd56c830f7009d33e7a3fa588a608336c695a9403edf00e112ce5d7aef8eb75",
+      "git_blob": "768090e8b04ed3c08641ad15be1cd60706b252bd",
+      "byte_count": 5785
+    },
+    "review": {
+      "path": "normalization/physical_current_mass_pole_review.md",
+      "sha256": "399c88e7be7c596eec3c14bb802b5ee0a00b2483dcb0694339915b6797ca3298",
+      "git_blob": "f619e5b6d00191a62a547d9ffe18c57edac7cb2e",
+      "byte_count": 3581
+    },
+    "additional_scope_review": {
+      "path": "scope/current_pole_analytic_review.md",
+      "sha256": "84bde282ec6653aa99a0a387425224e332904a6539890cd0284290d3001cacdd",
+      "git_blob": "44f368c673b39d12b8fe1e64f7160ac4555f4ca0",
+      "byte_count": 4358
+    },
+    "additional_finite_check_count": 0
+  },
+  "scope_review": {
+    "path": "scope/continuation_scope_review.md",
+    "sha256": "9bd917ff9af71c7d4d782335c0074a843e727d09a2163d45adfdc4139e87ef2b",
+    "git_blob": "c1f1d014bb4c32455d71cfedd698ff76633507b0",
+    "byte_count": 11683
+  },
+  "scope_snapshot": {
+    "path": "scope/continuation_scope_review_snapshot.json",
+    "sha256": "136b335dc72257c4e6fd1c0b975dc4a2e008cf4f5bd1c509bf185908a0675978",
+    "git_blob": "5c49228b9072e1e6592c41850371d04a2ff00d0a",
+    "byte_count": 8342
+  },
+  "input_source_records": [
+    {
+      "registry": "normalization/source_registry.json",
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_source_control/signed_source/full_kinetic_comparison.md",
+      "git_blob": "53369ce597d1efc9c92486d8e43b3d4755b907f7"
+    },
+    {
+      "registry": "normalization/source_registry.json",
+      "path": "n1/research/stage35_followup_20261124/sources/signed_mass_transfer_boundary.md",
+      "git_blob": "5505e61ed4326ebadd3e537e5408bbbfdee324da"
+    },
+    {
+      "registry": "spectral/source_registry.json",
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_source_control/kinetic_budget/full_kinetic_reflection_budget.md",
+      "git_blob": "827c6414bbd730e5a1d6b7727d2b5e5f691d445c"
+    },
+    {
+      "registry": "spectral/source_registry.json",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5"
+    },
+    {
+      "registry": "physical_ward/source_registry.json",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5"
+    },
+    {
+      "registry": "physical_ward/source_registry.json",
+      "path": "n1/research/stage35_20261124/sources/full_block_source_probe.md",
+      "git_blob": "ff60d94a8f9a5c9ef51224e83d31c4b307867a80"
+    }
+  ],
+  "external_primary_input": {
+    "title": "The Golden-Thompson inequality: historical aspects and random matrix applications",
+    "authors": [
+      "Peter J. Forrester",
+      "Colin J. Thompson"
+    ],
+    "version_url": "https://arxiv.org/abs/1408.2008v1",
+    "full_text_url": "https://arxiv.org/html/1408.2008v1",
+    "imported_statement": "Equation (1.1): Tr exp(A+B) <= Tr(exp A exp B) for finite Hermitian matrices.",
+    "access_date": "2026-11-27"
+  },
+  "separate_review_controls": {
+    "verifier": {
+      "path": "scope/verify_augmented_pfaffian_sign.py",
+      "sha256": "ce0f81f52b39ec7ab9d097f6f82578f858ef1b99561dff93ad19e8a30ddeb986",
+      "git_blob": "8ec5ebbfe4a44630d02b89a1ae12f2a2e88638c8",
+      "byte_count": 4082
+    },
+    "certificate": {
+      "path": "scope/augmented_pfaffian_sign_certificate.json",
+      "sha256": "46e81a6a9c1a6d055a11d7726e9d30e08ce364c6855c06b21b9189331952028d",
+      "git_blob": "bb936033ffde182782a8a513210158345814e230",
+      "byte_count": 938
+    },
+    "included_in_primary_check_count": false
+  },
+  "attribution_boundary": "Internal AI analytic reviews and replays only. Shared kernel classification and the reviewer-suggested exact trace corollary are disclosed; the scope reviewer separately checks the latter. No external human refereeing or formal verification.",
+  "finite_check_boundary": "Programs certify only their stated finite identities. The analytic arguments, with the explicitly cited finite Hermitian trace theorem, supply the arbitrary-period conclusions.",
+  "accepted_map": "1.3.0",
+  "accepted_wilson_score": {
+    "numerator": 1008,
+    "denominator": 25
+  },
+  "new_completion_credit": "0",
+  "target_40p33_established": false
+}

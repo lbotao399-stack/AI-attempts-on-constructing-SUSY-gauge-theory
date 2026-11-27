@@ -1,0 +1,36 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/normalization_research",
+  "human_operator": "Li Botao",
+  "input_commit": "2ff35ee69e7c133c65a9efdfd465145e667ff2aa",
+  "decision": "Accepted as a fixed-gauge complete current mass-pole theorem only; no new gate or normalization closure.",
+  "internal_ai_review": true,
+  "formal_verification": false,
+  "new_finite_checks": 0,
+  "files": [
+    {
+      "path": "physical_ward/complete_current_mass_pole_bound.md",
+      "byte_count": 5785,
+      "sha256": "4dd56c830f7009d33e7a3fa588a608336c695a9403edf00e112ce5d7aef8eb75"
+    },
+    {
+      "path": "physical_ward/clover_current_kernel_obstruction.md",
+      "byte_count": 14973,
+      "sha256": "1f0af59469e5290eefd9f41ce897e881e8edf5fc0f5f297bfef48b3b4d466dc9"
+    },
+    {
+      "path": "normalization/physical_current_review.md",
+      "byte_count": 7795,
+      "sha256": "7f4d1a8c02793334e916b3de4c830219f5a6ec150ffd59bdfb8c5fac3bf6ec11"
+    },
+    {
+      "path": "normalization/physical_current_review_snapshot.json",
+      "byte_count": 3143,
+      "sha256": "20fb7be7acbbc7592eea62930042cfbeb269d252a6b93d40c65f6f5fcf4cfdd9"
+    },
+    {
+      "path": "normalization/physical_current_mass_pole_review.md",
+      "byte_count": 3581,
+      "sha256": "399c88e7be7c596eec3c14bb802b5ee0a00b2483dcb0694339915b6797ca3298"
+    }
+  ]
+}

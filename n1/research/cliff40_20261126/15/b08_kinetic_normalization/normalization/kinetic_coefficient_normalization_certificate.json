@@ -1,0 +1,150 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/normalization_research",
+  "human_operator": "Li Botao",
+  "input_commit": "2ff35ee69e7c133c65a9efdfd465145e667ff2aa",
+  "scope": "Exact finite auxiliary full-matrix and entire-source algebra. No assertion of compact Wilson realization, arbitrary-volume certification, or milestone closure.",
+  "development_record": "The initial author replay exposed a transcription error in the verifier's expected factor for the ratio minus r^(-4). The exact symbolic difference corrected it to (r^2+1)(r^4+3r^2+4)/(r^2(r^2+2)^2). The analytic inequality and matrix fixture were unchanged; only the completed replay is certified.",
+  "declared_grouped_checks": 24,
+  "all_passed": true,
+  "complete_source_subsets": 4096,
+  "source_nonzero_coefficients": 144,
+  "fixture": {
+    "mass": "-1/4096",
+    "source_probe": "1/17",
+    "physical_vacuum": "67125249/4722366482869645213696",
+    "reflected_vacuum": "1126449796890625/4722366482869645213696",
+    "kinetic_trace": "1/512",
+    "vacuum_comparison_ratio": "1126449796890625/67125249",
+    "complete_source_norm_squared": "39470641439060097871275485711297983849878048459390625/3248227514864690571321275574758638115260239759021539590144",
+    "complete_source_majorant": "125942677727689612567739025/28496611705888344837776736256",
+    "saturation_coefficient": "1",
+    "positive_mixture_physical_vacuum": "604258337/16528282690043758247936",
+    "positive_mixture_comparison_ratio": "3943399661256737/604258337"
+  },
+  "sha256": {
+    "complete_kinetic_coefficient_normalization.md": "dd21ce6bf17b8781aaacedcffdb9ccf07f541d921f4cd8d14dfa4c01328d9396",
+    "verify_kinetic_coefficient_normalization.py": "04be71e27124e7ee8e27f96440ba0b9b5724d2ba3d915dc552baf7f9c4753666"
+  },
+  "checks": [
+    {
+      "name": "complete Clifford and charge algebra",
+      "passed": true,
+      "detail": "All four spinors and all four Clifford generators are checked."
+    },
+    {
+      "name": "full twelve-coordinate auxiliary structure",
+      "passed": true,
+      "detail": "A complete auxiliary 4-spinor by 3-color algebra; no claim of compact Wilson realizability."
+    },
+    {
+      "name": "full spin-independent positive kinetic form",
+      "passed": true,
+      "detail": "Every original spinor occurs with the same complete color kinetic matrix."
+    },
+    {
+      "name": "complete absolute value and correction",
+      "passed": true,
+      "detail": "The exact reflection correction has trace 8 r² and rank four."
+    },
+    {
+      "name": "exact interpolation endpoints",
+      "passed": true,
+      "detail": "The original vacuum and complete kinetic majorant are the actual endpoints."
+    },
+    {
+      "name": "complete Pfaffian polynomial identity",
+      "passed": true,
+      "detail": "Direct 12-coordinate Pfaffian recursion proves the entire z,t polynomial."
+    },
+    {
+      "name": "every mixed kinetic and source coefficient",
+      "passed": true,
+      "detail": "All mixed coefficients are exact nonnegative integer polynomials in the positive r."
+    },
+    {
+      "name": "exact parity identity with original denominator",
+      "passed": true,
+      "detail": "The original signed vacuum is the even sum minus the odd sum."
+    },
+    {
+      "name": "strictly positive small original vacuum",
+      "passed": true,
+      "detail": "The reflection excess persists even when the original auxiliary vacuum is positive."
+    },
+    {
+      "name": "trace-small normalization divergence",
+      "passed": true,
+      "detail": "Exact nonnegative factorization proves majorant/physical >= r^(-4)."
+    },
+    {
+      "name": "exact parity imbalance gap",
+      "passed": true,
+      "detail": "The odd/even ratio tends to one while trace and rank budgets remain small."
+    },
+    {
+      "name": "complete noncommuting compatible source rows",
+      "passed": true,
+      "detail": "All twelve source rows remain; their Gram does not commute with the kinetic form."
+    },
+    {
+      "name": "all noncommuting mixed coefficients",
+      "passed": true,
+      "detail": "A second entire 12-coordinate polynomial has nonnegative coefficients without commutation."
+    },
+    {
+      "name": "complete 4096-subset source enumeration",
+      "passed": true,
+      "detail": "Every original subset is included, with vacuum, parity zeros, contacts and saturation."
+    },
+    {
+      "name": "exact imaginary chirality norm identity",
+      "passed": true,
+      "detail": "The entire source norm is computed independently from complementary Pfaffian minors."
+    },
+    {
+      "name": "complete original-normalized source majorant",
+      "passed": true,
+      "detail": "The whole source norm is compared while retaining the original positive auxiliary vacuum denominator."
+    },
+    {
+      "name": "negative fixture lies in original signed cap",
+      "passed": true,
+      "detail": "This is only an auxiliary matrix in the cap, not a Wilson gauge background."
+    },
+    {
+      "name": "positive coefficient fixture 0",
+      "passed": true,
+      "detail": "A fixed-mass full twelve-coordinate auxiliary integral specimen."
+    },
+    {
+      "name": "entire original kernel fixture retained",
+      "passed": true,
+      "detail": "Four original kernel coordinates remain in the full matrix; reflection coefficients are still defined."
+    },
+    {
+      "name": "positive coefficient fixture 1",
+      "passed": true,
+      "detail": "A fixed-mass full twelve-coordinate auxiliary integral specimen."
+    },
+    {
+      "name": "positive coefficient fixture 2",
+      "passed": true,
+      "detail": "A fixed-mass full twelve-coordinate auxiliary integral specimen."
+    },
+    {
+      "name": "independent positive weighted integral parity identity",
+      "passed": true,
+      "detail": "Finite positive integration preserves the exact original-denominator even/odd formula."
+    },
+    {
+      "name": "bounded-cost four criterion",
+      "passed": true,
+      "detail": "The inequality threshold is exactly odd <= (3/5) even."
+    },
+    {
+      "name": "positive-values-only inference negative control",
+      "passed": true,
+      "detail": "Positive real-axis values alone do not give coefficient positivity; this polynomial has a right-half-plane root."
+    }
+  ]
+}

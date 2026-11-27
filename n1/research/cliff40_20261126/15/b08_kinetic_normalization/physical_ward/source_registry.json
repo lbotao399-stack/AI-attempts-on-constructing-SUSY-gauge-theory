@@ -1,0 +1,23 @@
+{
+  "input_commit": "2ff35ee69e7c133c65a9efdfd465145e667ff2aa",
+  "sources": [
+    {
+      "commit": "2ff35ee69e7c133c65a9efdfd465145e667ff2aa",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2ff35ee69e7c133c65a9efdfd465145e667ff2aa/n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "byte_count": 17273,
+      "verification": "Local exact bytes hashed here; paired fresh immutable GitHub connector read reported the same blob."
+    },
+    {
+      "commit": "2ff35ee69e7c133c65a9efdfd465145e667ff2aa",
+      "path": "n1/research/stage35_20261124/sources/full_block_source_probe.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2ff35ee69e7c133c65a9efdfd465145e667ff2aa/n1/research/stage35_20261124/sources/full_block_source_probe.md",
+      "git_blob": "ff60d94a8f9a5c9ef51224e83d31c4b307867a80",
+      "sha256": "854d4dfb10dddf0eeb27b31caf4a5b61ec6ec7f52ae2253e0928a68cbea9cc65",
+      "byte_count": 20912,
+      "verification": "Local exact bytes hashed here; paired fresh immutable GitHub connector read reported the same blob."
+    }
+  ]
+}

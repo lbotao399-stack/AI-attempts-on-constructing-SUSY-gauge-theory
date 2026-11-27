@@ -1,0 +1,18 @@
+[
+  {
+    "path": "n1/research/cliff40_20261126/15/b08_kinetic_source_control/kinetic_budget/full_kinetic_reflection_budget.md",
+    "input_commit": "2ff35ee69e7c133c65a9efdfd465145e667ff2aa",
+    "original_science_pin": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59",
+    "git_blob_sha": "827c6414bbd730e5a1d6b7727d2b5e5f691d445c",
+    "sha256": "f29a7a0ba6fe2515f62059a5907532d651b383e5bf98a5ec8c4c5d38693c1c3a",
+    "byte_count": 9384
+  },
+  {
+    "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+    "input_commit": "2ff35ee69e7c133c65a9efdfd465145e667ff2aa",
+    "original_science_pin": "2ff35ee69e7c133c65a9efdfd465145e667ff2aa",
+    "git_blob_sha": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+    "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+    "byte_count": 17273
+  }
+]
