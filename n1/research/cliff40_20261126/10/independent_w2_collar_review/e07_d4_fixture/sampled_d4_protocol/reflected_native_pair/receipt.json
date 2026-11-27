@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "start": "2026-11-27T02:43:15.607252+00:00",
+  "end": "2026-11-27T02:43:15.732768+00:00",
+  "elapsed_s": 0.12531570787541568,
+  "field_raw_sha256": "f4dfe913167fb602347fab4a075cc0e635a1828f8ac57e833af2c316688cbe5d",
+  "reflected_field_raw_sha256": "59a2b7f8decd09421f55449e9d8ff5d045c8804859de599ca710b79d35d4c15a",
+  "source_receipt_sha256": "a58cda21a77291c045463e319d055757c3bf6a2ec376d4993cd8bd7924019a67",
+  "clover_covariance_max": 3.469446951953614e-16,
+  "signed_hop_covariance_max": 0.0,
+  "original_literal_wilson_price_delta": 1.1368683772161603e-13,
+  "trial_projected_pin_max": 2.0507499257379623e-13,
+  "wrong_no_AP_sign_delta": 137.06578280131956,
+  "reflected_archived_J_against_B": [
+    [
+      -0.02330242931082313,
+      0.2798589529402763
+    ],
+    [
+      -0.027956638497830234,
+      -0.003723655390356651
+    ],
+    [
+      0.001006411969164607,
+      0.007976364538460576
+    ],
+    [
+      -0.000356529701817112,
+      2.7350929974953776e-05
+    ],
+    [
+      -0.005839169709088151,
+      -0.01338725908296724
+    ],
+    [
+      -0.01576677875263388,
+      -0.28704585315330305
+    ]
+  ],
+  "new_solves": 0,
+  "limits": "same field deterministic partner only; archived source B projected with J, no B\u2013B or independent trace evidence"
+}
