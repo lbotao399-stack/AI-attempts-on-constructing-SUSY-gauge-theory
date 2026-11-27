@@ -1,0 +1,23 @@
+[
+  {
+    "m": -0.00019290123456790122,
+    "actual_sign": 1,
+    "same_sign": true,
+    "max_mark_discrepancy": 4.85722573273506e-17,
+    "logpf_discrepancy": 1.8189894035458565e-12
+  },
+  {
+    "m": -0.00038580246913580245,
+    "actual_sign": 1,
+    "same_sign": true,
+    "max_mark_discrepancy": 5.204170427930421e-17,
+    "logpf_discrepancy": 0.0
+  },
+  {
+    "m": 0.0,
+    "actual_sign": 1,
+    "same_sign": true,
+    "max_mark_discrepancy": 8.673617379884035e-17,
+    "logpf_discrepancy": 0.0
+  }
+]

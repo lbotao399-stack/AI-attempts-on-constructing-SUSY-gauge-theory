@@ -1,0 +1,296 @@
+{
+  "scope": "Recorded decisions logically forced by counts in leading blocks; one ambiguous 31/32 block completely enumerated, numerical price used to identify unique candidate. No comparison against original raw field hash or independent accept dynamics.",
+  "leading_checkpoints": [
+    {
+      "seed": 700000,
+      "step": 32,
+      "all_accepted": true,
+      "price_disp": 0.0,
+      "field_sha256": "80a1b79d702fe3894e7419f1225d78e1cb6ba2e2f06011f559209865b5a27c07"
+    },
+    {
+      "seed": 700007,
+      "step": 32,
+      "all_accepted": true,
+      "price_disp": 1.3877787807814457e-17,
+      "field_sha256": "c4299783ca858dc7576b4643951ec8d45e0bf350eec1cecdd8695b139365fe5b"
+    },
+    {
+      "seed": 700007,
+      "step": 64,
+      "all_accepted": true,
+      "price_disp": 0.0,
+      "field_sha256": "483b0498afa38bf519c616e8e0d63e1d6da921883b75ed740777116789c40a06"
+    },
+    {
+      "seed": 700007,
+      "step": 96,
+      "all_accepted": true,
+      "price_disp": 1.3877787807814457e-17,
+      "field_sha256": "5e7c576b0a5e9ca35cbc2a75759d500a0ac5d6b617d13e0b743d03d4f03ba2b7"
+    },
+    {
+      "seed": 700011,
+      "step": 32,
+      "all_accepted": true,
+      "price_disp": 0.0,
+      "field_sha256": "190858f2dd8c22726fc7ae5797c3e92569b7002b62ef63d2c7bb1c75e1a4cf2a"
+    },
+    {
+      "seed": 700018,
+      "step": 32,
+      "all_accepted": true,
+      "price_disp": 4.163336342344337e-17,
+      "field_sha256": "0323d1746aba64b4fcffb1d4c157c970c1577439eca8564d0de6c84996ab1b6e"
+    },
+    {
+      "seed": 700022,
+      "step": 32,
+      "all_accepted": true,
+      "price_disp": 0.0,
+      "field_sha256": "b7ceb311f2d85d34170146e1b9ce19843e193ea2939db194fcc76b4579ed5ddd"
+    },
+    {
+      "seed": 700022,
+      "step": 64,
+      "all_accepted": true,
+      "price_disp": 0.0,
+      "field_sha256": "87e236d0c8b192b03eebfe49c4db1e9979b00ba3be778323550a9a37c843b555"
+    },
+    {
+      "seed": 700023,
+      "step": 32,
+      "all_accepted": true,
+      "price_disp": 1.3877787807814457e-17,
+      "field_sha256": "b38108dd369cf0935af41842aa584ff984e715bff6641a6f39431465a4feacf8"
+    },
+    {
+      "seed": 700023,
+      "step": 64,
+      "all_accepted": true,
+      "price_disp": 0.0,
+      "field_sha256": "d87a848fa36e5874a9b7a9bed242c2be51c7dc325e42467ee9e4a1af652484b7"
+    },
+    {
+      "seed": 700023,
+      "step": 96,
+      "all_accepted": true,
+      "price_disp": 0.0,
+      "field_sha256": "478e5b9c538b7abd33fd2ddd59bf3e365363acde5b056cfe00e02d2c9362d264"
+    },
+    {
+      "seed": 700024,
+      "step": 32,
+      "all_accepted": true,
+      "price_disp": 2.7755575615628914e-17,
+      "field_sha256": "264050fd58eb02c30bafb54fa2e1b6a1309c5ec0c8d0bc90a0aeb4aeab0acebb"
+    },
+    {
+      "seed": 700024,
+      "step": 64,
+      "all_accepted": true,
+      "price_disp": 2.7755575615628914e-17,
+      "field_sha256": "090bef6a0c586d003f101abb830a077a593e93f36b83c53a5d07aea9469f6013"
+    },
+    {
+      "seed": 700025,
+      "step": 32,
+      "all_accepted": true,
+      "price_disp": 5.551115123125783e-17,
+      "field_sha256": "08442d39ea4b728e5532e8e0d9b8485726dd1f779992effbdf0753d9bccefcd1"
+    },
+    {
+      "seed": 700027,
+      "step": 32,
+      "all_accepted": true,
+      "price_disp": 2.7755575615628914e-17,
+      "field_sha256": "cbc47e387a2c64a474278ffc0759fac8c11d739c76c83525e6f2617e62c294d4"
+    },
+    {
+      "seed": 700035,
+      "step": 32,
+      "all_accepted": true,
+      "price_disp": 0.0,
+      "field_sha256": "dd33b33a5c96b5441c9c6f662a8753c573b763ae94eacb3a71a22bdd9b50af5b"
+    },
+    {
+      "seed": 700037,
+      "step": 32,
+      "all_accepted": true,
+      "price_disp": 5.551115123125783e-17,
+      "field_sha256": "09c9d6de7de2269493de97eb830e66e0ed248315ab3756e51304181d3f491438"
+    }
+  ],
+  "leading_transitions": 544,
+  "ambiguity": {
+    "seed": 700002,
+    "step": 32,
+    "possibilities": 32,
+    "best_price_discrepancy": 2.7755575615628914e-17,
+    "selected_rejection_step": 3,
+    "field_sha": "9daf58c787b731fc1337d69ba4016f64331a8c6b0282ebf2c66a15bbd848b42b",
+    "second_best_price_discrepancy": 3.196542318784079e-06,
+    "all_candidates": [
+      [
+        2.7755575615628914e-17,
+        3,
+        "9daf58c787b731fc1337d69ba4016f64331a8c6b0282ebf2c66a15bbd848b42b"
+      ],
+      [
+        3.196542318784079e-06,
+        21,
+        "296dcede002f4748a308c0d1fb53838dc631c63f0afa65cb3274ca75740e5e93"
+      ],
+      [
+        8.48799860575511e-06,
+        32,
+        "6cd779488fc58b414e3b81b3dca46cd4f2432982596f8f1ab8675117606629ad"
+      ],
+      [
+        6.4357083316674e-05,
+        22,
+        "fff74588664bce2e97cb1bff2ede4923a83f5b0688a87ff1a23ddb2a1d351df2"
+      ],
+      [
+        0.0001749700599375792,
+        31,
+        "194e281c0e0293b61af5d1ee8359bc3b4315cbaf80972e983eee46519b48b4ff"
+      ],
+      [
+        0.00027452776366919396,
+        28,
+        "8508d042533e60c7410d7ff90a2f4f5f0289b6ce4aa7e2791e19fea1221758b7"
+      ],
+      [
+        0.0003028038175102582,
+        7,
+        "4c906b49e749d1346337ab91c37b0a36c21497637c3f3cd85f001cd1648b4fba"
+      ],
+      [
+        0.000398110139841798,
+        8,
+        "c552a3326c5368155d5b76d568a281469b77584358c38ce6fc0fc442ef0c92ad"
+      ],
+      [
+        0.00044491900750906477,
+        25,
+        "da4e6b1ae4cfab9a013233f52e7288e2713dc994e36123dbe135fab228e54fe2"
+      ],
+      [
+        0.0004484740346989563,
+        24,
+        "6aa791daa748af98821bf9af093a31dd254b6c225c99f8ac92756a57b4e3fc3f"
+      ],
+      [
+        0.000782469709331296,
+        18,
+        "4b697a4281fe6662b1db1f786e9210fbff8b79a1979542ff49a866ec3d53aa69"
+      ],
+      [
+        0.0007850303984593826,
+        23,
+        "91c6a7ae2e126c0259da1cec3709e92a8deafdebacca5072999176fea35487f8"
+      ],
+      [
+        0.0007946639346303047,
+        10,
+        "89d68001a78276f7a790589f13c4c8e5f7c9be2d0f9a1cfebabc98d6b9a7e63a"
+      ],
+      [
+        0.0007971342019505723,
+        16,
+        "0acfd617810882c4a914239395044de46a723e4ba22e0c23eb215e849a2cff23"
+      ],
+      [
+        0.0008076043023683421,
+        11,
+        "e5105bd2c58fc692e78e54ca64b0bf8c18feeb4c28794aa3e27a8449dcc176cb"
+      ],
+      [
+        0.0008714459060384372,
+        13,
+        "c2276338901d9003c7ff9c8a7808fe460f4d6c4b77b851f014afeb2a4f4a7205"
+      ],
+      [
+        0.0009716115130645325,
+        20,
+        "fad5a8e0de9a7e068d061d76c9ab1f1ebc68519e2593ce1786bf269e36340559"
+      ],
+      [
+        0.000983458072357446,
+        29,
+        "56038ed0990b12f71b6c93a4fe92960b47b060c780e4c83f9d29cc03c458508e"
+      ],
+      [
+        0.0010336138050461297,
+        19,
+        "98ab31cca5c0d43d22e791ea24c5fbb363d2d38cc794e0fd3073ce1cd6af7e57"
+      ],
+      [
+        0.0011462595311577534,
+        9,
+        "cab9167a676406193c360a6f45e498fa0ab007f036b74d85ca907a5c4d4d4575"
+      ],
+      [
+        0.001173641900327066,
+        26,
+        "708c3b57b56e37cf1c73ec3cd0f4dacfdd89c991f3f56116b9f1979529cc534f"
+      ],
+      [
+        0.001211237619900607,
+        2,
+        "1f12c7b7c066f2f2252b3df6c660e395abfb1a6d1f1be2f456f42ded7c85b119"
+      ],
+      [
+        0.0014571871496817657,
+        12,
+        "bea5d75efdcf40f47ca5852749bc1a56483504a99fe918dd90203a54b4047b3c"
+      ],
+      [
+        0.0016088597809222754,
+        15,
+        "410a4a080c76bb29d6a3a09471995cada8aca7ce8d3891cddf63a21d36d0d400"
+      ],
+      [
+        0.0016294943894020197,
+        14,
+        "195cff847baf32c8ebab72ceb338990623c246402aec1150bc5361154af3b05f"
+      ],
+      [
+        0.0017430876003336482,
+        4,
+        "2ecf7008ddd5beb46a7f7d833e4c3cbebe69e5458a8830ab93ebadcf6d5ba259"
+      ],
+      [
+        0.001848721765693645,
+        6,
+        "e72d43046c2f5bf4ca848b535474bac7a3c3da0cef6a2ce0c559f0ed35d8ee32"
+      ],
+      [
+        0.001895611867188382,
+        17,
+        "046148eff759a90cc291a73d7ef4086175de8022c56b4ddf13ea5206604c3b58"
+      ],
+      [
+        0.0019898545745010987,
+        1,
+        "0c18735111585027fcd4f765f43676aea0b1ce02fd1035199514bc118048ef24"
+      ],
+      [
+        0.0022798018692648386,
+        27,
+        "a01ae62f3499383abe1b95fd217506a53d980a191ec59bdadee01b18ead68119"
+      ],
+      [
+        0.0022961869872167168,
+        5,
+        "f3a76be816e48810d22d271fb0882d87d84c84690356f6225bfb534331b64e2a"
+      ],
+      [
+        0.0024283181933980047,
+        30,
+        "cad03b4ac33a78bdfaa83b1b3c5de111f70dfe12134627d9837c8467968c35d9"
+      ]
+    ]
+  }
+}
