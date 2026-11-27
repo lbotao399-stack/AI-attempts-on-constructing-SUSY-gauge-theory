@@ -1,0 +1,21 @@
+# Full exterior E07 F11 source lower, and true negative cross terms
+
+Actual original β8,N_s=N_t=6 AP Wilson–Majorana, bare m=0 (a=2κ=1/4), full native magnetic one-particle f and all 648-link K from e07_one_particle_gaussian, e07_rank24_verified, e07_fractional_tree_bound. Z_s below is the scalar spatial Wilson normalization ONLY, not the physical time-interleaved thermal Z.
+
+## A positive source pairing which survives complete exterior summation
+With v=original spatial Wilson weight, define h=v F11 f, g=K h, M=<f,h>>0. The full physical Gauss-invariant f (sum all spatial positions with native coefficients, keeping coherent interference) is exact K eigenvector λ=q1⁴ with ||f||²=486. Positive K therefore gives
+  J=<h,K h> >= λ M²/486.
+This is one mathematically safe source projection of a same-law full operator, not a one-link compression or off-diagonal sign assumption. Cauchy in the actual spatial metric v gives
+  L_g=∫v||g||² >= J² / D_src,
+  D_src=∫v||F11 f||² = M C_eff.
+Here C_eff is the exact *source-weighted* quadratic/Fock ratio, no hard v^-1 cap. Combining, L_g≥λ² M³/(486² C_eff). The shared denominator for normalized source metrics is Z_s³, not sampled independently: M/Z_s and C_eff are expectations in the actual full spatial Wilson law, and K still integrates all outside links. This projection retains original f and no center twirl. No local conditional independence is assumed. Sharper true deterministic evaluation can use J directly instead of this eigenvector lower.
+
+## Uniform exact cap on C_eff using the native doubled trace
+Let ℳ=[[B,A],[-A†,B]], H_s=Σ(T_i+T_i†), B=I−aH_s/2, A=i(a/2)Σ(εσ_i)(T_i−T_i†), q=1296. The literal native adjacency gives Tr H_s=0 and Tr H_s²=6q, while Tr A†A=(a²/4) 6q: cross terms for differently directed hops have zero trace (no two-step return between distinct directions), same-direction pair uses unitary links and spin norm identity. Hence Tr(ℳ†ℳ)/(2q)=1+3a²=19/16 for **every** field. AM–GM on squared singular values gives sqrt(det ℳ)≤(19/16)^(q/2) <1e49 (det ℳ positive by Schur). Since S=B+A†B^-1 A ≥ I/4 and F11=a sqrt(det ℳ) S^-1, ||F11||≤1e49 (prior rough bound 1e391). Positivity gives F11²≤1e49 F11, hence C_eff≤1e49 without an exterior weight or low-hop approximation.
+
+From the native determinant lower and conditional clover variance in e07_fractional_tree_bound, M/Z_s >=486/54 · d_free(.25)·a/(1+3a)>1e−31. With q1>.8, exact comparison gives L_g/Z_s³>1e−149. This is an actual fully summed, time-interleaved positive source norm lower. It is not a useful BB margin: still missing the extra outer Fock factor and matched thermal denominator, and it need not outperform the prior scalar m1 Jensen gate. The purpose is eliminating the artificial outside-flat/tiny-cylinder condition and identifying the exact pair J, C_eff for a practical same-source contraction.
+
+## Literal negative cross terms forbid dropping unknown exterior cross interference
+Keep all outside links identity and take the original single link U_e=(w,v) with v≠0. Compare U'_e=(w,−v). Global SU(2) rotation by π about an axis perpendicular to v maps the two spatial fields into each other; all other links stay identity. The native f(U) has color only parallel to v, since each affected clover is linear in v with exact same spin rows. Both B and A preserve the parallel color sector (adjoint single-link rotation about v and identity elsewhere), so F11 f remains in that sector, with covariance and identical scalar determinant prefactor at U and U'. Thus h(U')=−h(U) exactly, h(U)≠0 by F11>0 and f≠0. The genuine normalized Wilson kernel K(U',U) has strictly positive value. Hence Re h(U')† K(U',U) h(U)=−K(U',U)||h(U)||²<0. This exact original field counterexample persists in an open neighborhood by finite-regulator continuity. It does not contradict J≥0 after integration, but rules out trying to lower J by keeping arbitrary positive fixed-exterior cross terms and discarding the remainder. Full K projection or a verified weighted block is needed.
+
+The checker uses native rank24 link update geometry, original Pauli entries and exact bound arithmetic with deterministic U and U', not a thermal sample or dense Fock solve. No new thermal Z, BB target or ABS sign; no Git.

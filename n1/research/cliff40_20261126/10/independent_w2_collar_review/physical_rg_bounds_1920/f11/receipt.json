@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "q": 1296,
+  "trace_doubled_over_2q": "19/16",
+  "F11_uniform_cap": "1e49",
+  "full_source_norm_over_Zs3_floor": "1e-149",
+  "original_negative_cross_configuration": true,
+  "original_thermal_Z_certified": false
+}

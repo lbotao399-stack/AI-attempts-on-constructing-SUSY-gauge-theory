@@ -1,0 +1,19 @@
+{
+  "source_sha256": "30c660d449399a152378a47e540893f78cef1e4fcf55fe7f5ec86e0edd699e62",
+  "rho": "1/3",
+  "ordered_full_z0_lower_strict": "2187/32",
+  "comparison": {
+    "N": 3802951800684688204490109616128,
+    "theta": "1/2",
+    "illustrative_K": "1",
+    "logN_bounds": [
+      "51",
+      "102"
+    ],
+    "prefactor_two_exponent": 1045,
+    "negative_decay_base2_exponent_floor": 12744017995052,
+    "normalized_D_upper_over_unknown_source_C_sq": "<1e-60"
+  },
+  "simultaneous_limit": "faster than every inverse power on m>=-theta*g_N^2/A, theta<1",
+  "status": "ORDERED_ANCHOR_NONDEGENERATE_BUT_CANNOT_TRANSFER_ON_THIS_MASS_BAND"
+}
