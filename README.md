@@ -4,7 +4,19 @@
 
 Target: one interacting untwisted four-dimensional $\mathcal N=1$, $SU(2)$ supersymmetric Yang–Mills theory from an exact lattice or nonperturbative construction. Later targets: $\mathcal N=4$ super Yang–Mills and an MSSM-like theory.
 
-## Current continuation: kinetic normalization and the complete current
+## Current continuation: original-normalized negative-mass sources and uniform currents
+
+**The accepted Wilson score remains 1008/25 = 40.32; requested 40.35 is not established.** The [reviewed packet](n1/research/cliff40_20261126/15/b08_integrated_kinetic_20261128/README.md) proves new complete-source and kinetic bounds with the original signed physical normalization.
+
+The [integrated comparison](n1/research/cliff40_20261126/15/b08_integrated_kinetic_20261128/averaging/integrated_kinetic_comparison.md), [adjustable threshold](n1/research/cliff40_20261126/15/b08_integrated_kinetic_20261128/normalization/tunable_kinetic_threshold.md) and [adaptive interval](n1/research/cliff40_20261126/15/b08_integrated_kinetic_20261128/averaging/adaptive_mass_tube.md) give a kinetic-comparison cost between one and one plus 2N^3462 exp[-N^2 sqrt(log N)/8] on -1/[1000N(log N)^(1/4)] <= m <= 0, under their explicit finite admission conditions. The original compact fields, full thermal spinor space and all source coefficients remain.
+
+The [direct complete-source theorem](n1/research/cliff40_20261126/15/b08_integrated_kinetic_20261128/normalization/direct_negative_source_domain.md) reaches the wider interval -g_N^2/292559545958400 <= m <= 0 on g_N^2=K_0/log N. It gives exact coefficient and exterior-norm estimates and uniform vanishing for the original fixed physical bounded-row source family. The actual critical domain and physically rescaled composite rows still require their own bounds.
+
+The [uniform complete-current theorem](n1/research/cliff40_20261126/15/b08_integrated_kinetic_20261128/physical_current/uniform_clover_current_bound.md) proves that only inverse moments one and two are required at every nonnegative mass, including zero, independently of the finite number of complete four-spinor currents. All mixed raw sources, N powers, row factors and negative-mass losses are retained. The [actual Wilson crossing](n1/research/cliff40_20261126/15/b08_integrated_kinetic_20261128/normalization/original_wilson_kinetic_crossing.md) proves that the corresponding pointwise comparison cost has infinite Haar essential supremum, while the integrated bounds above remain valid.
+
+Three primary programs passed **95 grouped exact checks (17+41+37)** with distinct internal AI reviews and replays. [Verification and attribution](n1/research/cliff40_20261126/15/b08_integrated_kinetic_20261128/verification_manifest.json); [unchanged acceptance audit](n1/research/cliff40_20261126/15/b08_integrated_kinetic_20261128/review/input_acceptance_audit.md). Actual tuned-mass inclusion, the complete physical Ward residual and a compatible interacting trajectory remain open. Original map, criteria, route records and assessment bytes are preserved.
+
+## Previous continuation: kinetic normalization and the complete current
 
 **The accepted Wilson score remains 1008/25 = 40.32; requested 40.33 is not established.** The [reviewed packet](n1/research/cliff40_20261126/15/b08_kinetic_normalization/README.md) gives exact positive kinetic/source coefficients, a sharp thermal heat bound and a complete physical clover-current kernel calculation.
 
