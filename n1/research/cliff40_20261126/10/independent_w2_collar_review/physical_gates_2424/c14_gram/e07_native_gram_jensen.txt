@@ -1,0 +1,4 @@
+actual tree plaquette free-link counts: [(1, 40), (2, 350), (3, 40), (4, 218)]
+beta=8 strict native Gram log lower -2409.988682533076 > -2410 (γ=29 independent Haar-Wilson variational tilt)
+common rank-one projected AP lower exp(-14460); log gain vs former exp(-30300): 15840
+actual one-free-edge plaquette Wilson check: Jensen exactly matches native Haar integral, .03353562332317455

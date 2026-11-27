@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "AP_null_section_verified_sites": 1296,
+  "conditional_unconstrained_spatial_links": 3673,
+  "combined_loop_controls": 216,
+  "open_gap_floor": "56699/2997000",
+  "raw_Haar_positive_region_lower": "1e-192",
+  "remaining_Wilson_plaquettes": 4536,
+  "sign_of_normalized_law_certified": false
+}

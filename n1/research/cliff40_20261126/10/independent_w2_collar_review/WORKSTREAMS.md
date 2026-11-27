@@ -335,3 +335,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 00:12 UTC+08: [Remaining signed-measure gates](physical_gates_2412/README.md): no signed matrix PSD premise, no hard tube overlap shortcut, backward physical leaf/same-AP receipt, genuine three-center sign contrast, and E07 rare raw-Haar weak-loop witness. No accepted score change.
 
 - 00:19 UTC+08: [Native proof bottlenecks](physical_gates_2419/README.md): B08 reflection-safe versus original spectra; C14 frozen source columns; C15 complete four-center mixed contacts of either sign; C16 complete mark receipt gate; E07 native weighted negative and cofactor upper bounds. No scientific score credit.
+
+- 00:24 UTC+08: [Native denominator and source contracts](physical_gates_2424/README.md): non-diagonal near/far resolvent, original AP Gram lower bound, normalized C15 raw marked controls, exact C16 gauge optimum, E07 same-law denominator gap and joint closed-loop constraint. No score change.

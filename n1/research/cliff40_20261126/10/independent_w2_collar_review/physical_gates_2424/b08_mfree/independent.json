@@ -1,0 +1,14 @@
+{
+  "scope": "auxiliary exact rational non-diagonal matrix-free test; actual source/transfer work unexecuted",
+  "near_low_sum_relative_factor": "2^-64",
+  "regularization": "1/8",
+  "cheb_degree": 64,
+  "per_source_residual_bound_relative": 1.3817869688151112e-12,
+  "test_matrix_dim": 5,
+  "physical_source_spin_ports": 12,
+  "transfer_applies_solves_only": 1536,
+  "transfer_applies_conservative_with_powers": 3864,
+  "exact_double_trace_moments_agree": true,
+  "near_far_dominance_tests_pass": true,
+  "raw_actual_chi_source_error_available": false
+}

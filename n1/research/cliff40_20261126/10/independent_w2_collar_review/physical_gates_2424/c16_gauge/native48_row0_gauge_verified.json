@@ -1,0 +1,18 @@
+{
+  "certified_global_support": 82,
+  "certified_global_L1": 83,
+  "cycle_length_histogram": {
+    "4": 76,
+    "6": 4,
+    "8": 1,
+    "10": 1
+  },
+  "absolute_circulation_histogram": {
+    "1": 81,
+    "2": 1
+  },
+  "support_before": 85,
+  "support_after": 82,
+  "sum_of_squared_mark_weights": 85,
+  "dual_edges": 194
+}

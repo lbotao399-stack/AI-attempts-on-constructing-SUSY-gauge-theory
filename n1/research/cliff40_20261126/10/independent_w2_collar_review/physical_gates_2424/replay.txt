@@ -1,0 +1,9 @@
+PASS periodic clipping preserves conditional law, signed ratio bound, native packing constants
+PASS actual exterior label odds multiplier 2^-48, odds bounds 3.574428342660896e-16 3.580854394963159e-16 strict coefficient 0.22849999799999993 0.270400002
+POSITIVE 8.542355459539191e-17 8.979066296468187e-17 NEGATIVE -0.004507003962438557 -0.000812996015548291
+check.py: OK
+README.md: OK
+receipt.json: OK
+check.py: OK
+README.md: OK
+receipt.json: OK
