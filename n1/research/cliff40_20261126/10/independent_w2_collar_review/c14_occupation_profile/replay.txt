@@ -1,0 +1,1 @@
+exact local positive complement identity PASS, off-diagonal nonzero, tail 4.049197317126663e-15 < 3.538981658571521e-14 active slopes (Fraction(0, 1), Fraction(2, 1))

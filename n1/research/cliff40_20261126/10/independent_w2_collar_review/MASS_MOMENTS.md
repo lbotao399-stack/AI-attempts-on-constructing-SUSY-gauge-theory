@@ -1,0 +1,25 @@
+# Fixed-beta mass transport of the exact #53 marked moments
+
+Frozen input: 9862aa2a5fe6493ebf35960501100dab6570dc5f, ward_ensemble/ward_sample.py L17–42 (nearest-neighbour projector/adjoint Wilson hop), L67–89 (18 signed contractions: three sinks × three sources × two spin projections, sink time t=n//3 or t±1), L103–132 (propagator and Pf). Only the physical full operator D(m) = mI + D(0) is differentiated, not the scaled even–odd representation.
+
+## Exact derivative and sparse comparison
+Let mu_m be normalized on a fixed field domain Omega with mass-independent base density (Wilson beta fixed), positive oriented Pf p_m and D singular gap gamma > 0 on Omega × I. F may be any real polynomial of the native channels. Compactness/uniform nonzero gap and bounded fields justify differentiation under the integral. With R_m=D(m)^-1 and L=Tr R_m/2, p'_m=p_m L and
+  mu'_m(F)=mu_m(F') + Cov_m(F,L).
+No ensemble sign claim: if using signed Pf, this becomes an algebraic identity only where Z!=0 and no probability covariance bounds follow. Changing cutoffs with mass requires separate boundary terms.
+
+Pick reference U* with the same gap. Resolvent identity, cyclic trace bound:
+  |L(U)-L(U*)| <= ||D_U-D_*||_1/(2 gamma²).
+For one undirected SU(2) link the two off-diagonal Wilson blocks are a spin rank-2 orthoprojector times adjoint SO(3) rotation difference (AP orientation does not change singular norms). If d_l=||R_l-R*_l||, the relative rotation has singular differences (d_l,d_l,0), so each block costs 4d_l in trace norm and both cost 8d_l. Triangle handles N=2 coincident shift targets. Thus
+  |mu'_m(F)| <= mu_m(|F'|) + (4/gamma²) mu_m(|F-mu_m(F)| sum_l d_l).
+The comparison can be optimized over gauge representatives since trace is gauge invariant. If not sparse, use iid U,V drawn from mu_m:
+  |Cov_m(F,L)| <= (2/gamma²) E[|F(U)-F(V)| sum_l ||R_l(U)-R_l(V)||].
+The first is uniformly volume-independent only for bounded total link discrepancy; the pair inequality asks for a covariance-weighted integral, not merely a pointwise gap. At bounded defect amplitude and Θ(N^4/beta) pockets the geometric prefactor alone still scales as N^4/beta, BEFORE gamma loss.
+
+## Actual mark: preserve separated geometry instead of paying full volume
+By L67–89 each native channel is a finite sum of matrix elements/trace of the form tr[C(U,o) B_t(U) P_t R_m P_o], possibly multiplied by fixed spin Gamma_0, where P_o includes 12 source coordinates and P_t denotes the full sink slice. Absorb contractions into B/C or directly take Frobenius norm of their combined rectangular coefficient. Each slice coefficient has Frobenius norm at most c N^(3/2): site-local field/spin/color tensors have bounded entries and the sink slice has N³ sites; c depends only on the channel and clover normalization. Origin averaging does not enlarge the bound. Every mark derivative is obtained by replacing R by -R². For real a>0 set rho(x)=periodic lattice graph distance from the origin (AP signs are harmless) and W_a=diag(exp(a rho)); each of the 8 nearest-neighbor hop orientations changes by norm <=exp(a)-1, since the spin projectors and rotations have norm <=1. Choose a=log(1+gamma/16). Then W_a D W_a^-1 differs from D by <=gamma/2 and its inverse norm <=2/gamma. Consequently
+   ||P_s R^j P_o|| <= (2/gamma)^j exp[-a dist(o,s)], j=1,2.
+The block has at most 12 columns, so multiplying this operator bound by sqrt(12) gives its Frobenius bound. Cauchy–Schwarz with the native coefficients yields |channel| <= const N^(3/2)(2/gamma)e^(-a d_min), |channel'| <= const N^(3/2)(2/gamma)^2 e^(-a d_min), d_min=min over each channel's actual time slices. At N=6 t=2 gives d_min=1 for derivative sinks. For large N, d_min ≥ floor(N/3)-1; if gamma≥c/beta and beta is logarithmic, unrescaled marks are exponentially small in N/beta, even after polynomial factors. For a product of r marks use product rule: bound derivative by sum over one differentiated factor; for polynomial determinants use term-by-term bounds. Absolute smallness does not certify the sign, lower bounds on conditioning or a useful Ward ratio: the denominator can be comparably tiny or cross zero. Frozen candidate normalization factors, if present, must be multiplied in explicitly.
+
+## Rigorous limitation
+Uniform invertibility, finite range, a fixed positive Pf branch, and bounded marks alone do not imply N-free normalized mass Lipschitz. For K independent blocks, take real antisymmetric Majorana kernel diag[(m+c_j)J] repeated K times with J=[[0,1],[-1,0]], equivalently D_j=(m+c_j)I_(2K). Two sectors c=1,2 both gap ≥3/4 on [-1/4,1/4], weights 1 and 2^-K in the mass-independent base law, so both have probability 1/2 at m=0. Bounded constant-in-m sector mark F=1 for c=1 and 0 otherwise has derivative K/8 at m=0. This is a countermodel to a gap-only estimate, not a counterexample for the physical Wilson measure. Actual full-domain improvement requires field mixing / connected score correlations or another bound on the weighted discrepancy, and nonzero Ward denominator evidence.
+
