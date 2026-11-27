@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "native_N6_sites": 648,
+  "native_N6_dense_factor_run": false,
+  "N2_AP_P_calibration": [
+    {
+      "AP": true,
+      "orient_from_nonparallel_W": 1,
+      "log_pf_sparse": 125.46716090855223,
+      "direct_skew_log_error": 1.4210854715202004e-14,
+      "fixed_site_pivot_logdet_error": 1.4210854715202004e-14,
+      "min_pivot_accretivity_engineering": 3.0962146694468107,
+      "sparse_scipy_numeric_LU_nnz": 1723
+    },
+    {
+      "AP": false,
+      "orient_from_nonparallel_W": 1,
+      "log_pf_sparse": 113.90939550827409,
+      "direct_skew_log_error": 5.684341886080802e-14,
+      "fixed_site_pivot_logdet_error": 1.4210854715202004e-14,
+      "min_pivot_accretivity_engineering": 1.234132944691745,
+      "sparse_scipy_numeric_LU_nnz": 1723
+    }
+  ],
+  "N6_exact_symbolic_fixed_order": {
+    "natural": {
+      "symmetric_LU_slot_blocks": 358576,
+      "initial_blocks": 26568,
+      "byte_bound_value_storage": 826159104,
+      "max_active_schur_value_bytes": 445077504,
+      "max_front_blocks": 433,
+      "block_GEMM_update_count": 62032832,
+      "naive_complex_multiply_adds": 107192733696,
+      "order_sha256": "8e1da725f746ec3b4b64a64bf0783656e408f09f175aa64eaeb2e64b0448d315"
+    },
+    "RCM": {
+      "symmetric_LU_slot_blocks": 261322,
+      "initial_blocks": 26568,
+      "byte_bound_value_storage": 602085888,
+      "max_active_schur_value_bytes": 229925376,
+      "max_front_blocks": 305,
+      "block_GEMM_update_count": 31125343,
+      "naive_complex_multiply_adds": 53784592704,
+      "order_sha256": "5eed9079c1276734fa8c487e3e6d77f75f30edef6c588759717fba1539220d23"
+    },
+    "greedy_min_degree": {
+      "symmetric_LU_slot_blocks": 296870,
+      "initial_blocks": 26568,
+      "byte_bound_value_storage": 683988480,
+      "max_active_schur_value_bytes": 592303104,
+      "max_front_blocks": 482,
+      "block_GEMM_update_count": 47524219,
+      "naive_complex_multiply_adds": 82121850432,
+      "order_sha256": "14f1db4f62f67255cfeea85ab641e354c555f90a78f4746752ceccbe1e83c41a"
+    }
+  },
+  "orientation": "m0 W positive, no determinant sign recovery"
+}

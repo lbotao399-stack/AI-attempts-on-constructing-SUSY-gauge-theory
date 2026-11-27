@@ -1,0 +1,10 @@
+# Native coarse endpoints and projected remainder controls
+
+- [B08 36→12 endpoints](b08_36/ENDPOINTS.md): exact two AP bare-flat source-sector Schur inverses at the first candidate masses, retaining contact 1/6 + coarse exchange 1/3 at zero mass. Original curvature marks vanish on this control. No physical two-point bracket or same-output coupling.
+- [B08 rigorous tail route](b08_tail/proof.md): original t1 magnetic trace admits a deterministic Peter–Weyl cutoff rather than relying on chain mixing. The conservative existence cutoff J=32768 is not a practicable matrix or a decision about sign.
+- [C15 genuine disjoint stars](c15_blocks/c15_w5_disjoint_star_center_gate.md): common fixed coarse edges couple disjoint fine center rotations despite unchanged bare gauge action, Pfaffian and label priors. On tested geometries the exact log four-corner difference is 8z or 4z; a true Haar marginal of all shared edges cancels that control. Not a mixing impossibility theorem.
+- [C16 native scale matrices](c16_shapes/C16_NATIVE_SCALE_TRANSFER.md): independent exact recalibration at 36→12, 48→16 and 144→48, plus 12→4 period folding reversal despite matching divisibility/rank. Same-history normalization and A/B/S moments still needed.
+- [C14 actual Gauss heat tail](c14_heat/E07_NATIVE_GAUSS_HEAT.md): under original AP trace and required seam topology, beyond spin-label n=64 the correction to the unmarked partition is bounded by 3.087e-13 times the unmeasured original positive trace ratio. Signed source requires its own positive majorants.
+- [E07 sparse determinant plan](e07_fill/README.md): N2 oriented sign from native accretivity, independent determinant modulus agrees with direct Pf; N6 RCM symbolic allocation ~602 MB factor value slots, ~230 MB active Schur values, not measured total memory or time. No N6 factor, negative-mass Pf sign, thermal integral or sampling.
+
+[Checks](replay.txt). E07 uses NumPy/SciPy and the [earlier N2 source and fixture](../physical_gates_2242/e07_odd_screw/README.md); invoke checker with that native source directory and its check.py. No scoring change.

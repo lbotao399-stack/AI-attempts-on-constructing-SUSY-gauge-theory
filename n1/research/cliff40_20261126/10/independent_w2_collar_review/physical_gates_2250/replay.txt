@@ -1,0 +1,19 @@
+PASS original coefficient/norm caps and explicit J=32768 (infeasible dense) AP trace tail recipe
+PASS 6->2, disjoint stars, m=2, exact delta/z=[8, 0]
+PASS 9->3, disjoint stars, m=1, exact delta/z=[4, 0]
+relative mode 2 ['0.008704134406537935688722757', '0.008704134406537935688722757']
+relative mode 3 ['0.02549652563624832792103633', '0.02549652563624832792103633']
+relative mode 4 ['0.01434197236890309668559332', '0.01434197236890309668559332']
+n> 8 ell 1 normalized bare tail d_N <  0.002917011225260129272960838 B threshold at 1e-6 budget 0.0003428166444271476382564459
+n> 16 ell 3 normalized bare tail d_N <  0.0003422073347173901243413942 B threshold at 1e-6 budget 0.002922205045154406186121163
+n> 24 ell 5 normalized bare tail d_N <  0.00001989081391702558661808892 B threshold at 1e-6 budget 0.05027446358763870218054275
+n> 32 ell 6 normalized bare tail d_N <  0.000003231822331672509494990484 B threshold at 1e-6 budget 0.3094229500798353534562987
+n> 44 ell 9 normalized bare tail d_N <  7.755016823357429573670756E-9 B threshold at 1e-6 budget 128.9487853834291921580580
+n> 64 ell 13 normalized bare tail d_N <  3.086869912202362912851584E-13 B threshold at 1e-6 budget 3239527.509879865574600175
+n> 84 ell 17 normalized bare tail d_N <  1.896938887822422300478260E-18 B threshold at 1e-6 budget 527165111337.8475731578217
+README.md: OK
+check.py: OK
+receipt.json: OK
+PASS B08 exact flat AP endpoints, receipts equal
+PASS C16 exact matrices/gains per period, receipts equal
+PASS E07 sparse determinant N2 amplitude and exact N6 symbolic cost; no N6 factor

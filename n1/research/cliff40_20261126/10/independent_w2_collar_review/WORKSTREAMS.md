@@ -295,3 +295,7 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 ### 2026-11-27 22:45 UTC+08:00: native sparse checks and two-step route restriction
 
 - [Replayed exact and scoped observations](physical_gates_2245/README.md): effective first and second period geometry, archive dependence, first-contact four-corner bound, exact low-rank C16, corrected AP comparison and N6 odd-screw sparse assembly. Repaired and re-ran previous N2 bundled import closure. No new accepted score.
+
+### 2026-11-27 22:50 UTC+08:00: matched-source controls and finite tail routes
+
+- [Six scoped gates replayed](physical_gates_2250/README.md): original 36→12 flat AP Schur endpoints, deterministic magnetic trace truncation, same-terminal disjoint star obstruction, period-specific actual probe matrices, native Gauss heat correction tail, and fixed-site sparse determinant calibration. No new full coupled witness or canonical points.
