@@ -204,3 +204,17 @@ branch deletion or score change in this work; index is not a proof packet.
 
 Ordinary YM #113 remains parked pending native same-version endpoint/build
 evidence. No GPU or new ensemble in the checked products.
+
+## 2026-11-27 14:14 Beijing: new native evidence
+
+| Line | Verified evidence | Remaining mathematical gate |
+|---|---|---|
+| B08 fixed field | [N6 witness](b08_native_ranktwo_near_zero/witness/NATIVE_NEAR_ZERO_RANK_TWO.md), [larger deformation](b08_native_ranktwo_near_zero/finite/FINITE.md), two simple rank-two roots near −1.6e−5 with a negative interval. | Same regulated weighted law and fixed-output trajectory. |
+| B08 source | [Native magnetic/chi cofactor](b08_native_ranktwo_near_zero/native_mark/README.md) and [pointwise projected D](b08_native_ranktwo_near_zero/ward_determinants/README.md) nonzero at both ε=2^-40 roots. | Do not extrapolate to ε=1/64. Numerator B needs a certified oriented off-diagonal contraction. Quadratic products at one field do not imply a ratio of ensemble means. |
+| C14 | [Certified original N6 spatial cut](c14_second_law/native_n6_matrixfree/N6_CERTIFIED_SIGN.md), rectangle [−.000168729784,−.000168729383], 48 columns with exact-error check. | Not whole AP signed law or uniform covariance. |
+| C15 | [Actual center seam](c15_native_center_seam_body_ratio.md) changes original tag-weighted law at identical adjoint data. | Same-law marked covariance and Calendar. |
+| C16 | [Cross-orbit Walsh](c16_cross_orbit/proof.md) eight exact 2×2 characters, no PSD assumption. | Actual full-history moments and uniform cutoff bound. |
+| E07 | [Full mass window](e07_midpoint_mass_interval/README.md) and [three-link box](e07_joint_link_mass_box/README.md) preserve literal signs at original U700050. | Retuned curve, scaled signed averages. |
+
+No formal acceptance or merge; A=40, E=50.5. Original YM comparator still
+needs native same-version endpoint receipts.

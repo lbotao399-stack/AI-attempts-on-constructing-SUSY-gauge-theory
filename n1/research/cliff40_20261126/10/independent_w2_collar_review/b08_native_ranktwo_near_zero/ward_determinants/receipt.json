@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "scope": "literal native magnetic source only; fixed U at both already certified split roots, no solve",
+  "original_formula": {
+    "D": "c1*tau2-c2*tau1",
+    "B": "s2*tau1-s1*tau2"
+  },
+  "AP_central_derivative_factor": -1,
+  "offdiag": "c2,tau1,s1",
+  "diag": "c1,tau2,s2",
+  "native_tau2_value_cartan": -0.14004887242580455,
+  "C2_and_T1_bound": [
+    2,
+    0.142
+  ],
+  "minor_to_major_chiral_norm_strict_upper": "1/5",
+  "denominator_abs_over_kappa_squared_floor": "1/5000",
+  "actual_directed_floor_rounded": 0.00024954671148169584,
+  "numerator_pure_chiral_nominal_zero": true,
+  "numerator_finite_pair_sign": "UNKNOWN: orientation-sensitive cross residue",
+  "pins": {
+    "field": "15e090c165278ac72f795782d407a59e6a5e5efd8054828549b2a61b82e55190",
+    "certificate": "5ca5a538b4ca21a8db1e7262ebf011ab01abbd7ab4ea07a3c214ee876392919c",
+    "epsilon": "348c25d6e57eb1fe42a8bb3d84b5e84f1088968e946f77f86cfcb02171bf7c59"
+  }
+}
