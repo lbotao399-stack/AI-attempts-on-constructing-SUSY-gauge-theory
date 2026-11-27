@@ -1,0 +1,19 @@
+# Certified actual-Z high-matter tail with a low angular-support restriction, native N6 AP beta8 m=0
+
+Keep physical 216-site Gauss projection, q=1296 creation modes, original X=K^{1/2}v_W F K^{1/2}, Z=Tr X^6. Let P_(r,k) impose at most r nonzero raw-link heat labels and at least k creation occupations in the **original** Fock basis. These commute with K and Gauss; neither is asserted to commute with V. For r<=3 use the earlier exact low-support Gauss packet: all labels even n=2j<=8. On the retained Hilbert this equals the finite spectral projection with gauge diagonal bound b_r=sum_{s<=r} binom(648,s)164^s, since q_n<=1 and 164=sum_(n=2,4,6,8)(n+1)^2; b_0=1 and b_3=199115191682785. Before evaluating at a gauge point, project to Gauss; its positive quadratic form is no larger than dropping that last projection (commutation with the cut). There is no restriction to 649 spectator states.
+
+## Exact positive Fock generating function
+Native centered coherent Gaussian has G=F/F00=E_Q Γ(Y) E_Q^*, where E_Q is pair-exponential exterior multiplication, Y positive, Q skew. Unitary change to the eigenbasis of Y preserves total occupation; denote eigenvalues y_i. In that basis diagonal G on subset I is the sum over S subset I of prod_{j in S} y_j times |Pf Q_(I minus S)|^2, by orthogonality of input wedges. Thus
+Tr(z^N G) = det(1+zY) sum_T z^|T| |Pf Q_T|^2 / prod_{i in T}(1+z y_i).
+For B_z=(1+zY)^(-1/2) z Q (1+zY)^(-T/2), the sum is sqrt(det(1+B_z^* B_z)): this follows by unitary congruence to two-mode skew blocks, where a pair contributes 1+|b|². Therefore the centered pairing factor is <=exp(||B_z||_F²/2). No pinching across physical time slices and no scalar pressure substitution.
+
+Native Y>=7/85, Y<=M=(4(1-H/8))^-1 and previous actual all-field bound ||Q||_F²<24 (e07_AP_Fock_covariant_trace_sharpened). The spatial Wilson H is bipartite with ||H||<=6 and Tr H²/q=6 (no length-two winding for N=6). Odd traces vanish and Tr H^(2j)<=6^(2j-2) Tr H² for j>=1; yields Tr M/q<=17/56. AM-GM then yields det(1+8Y)<=(24/7)^1296. At z=8 the pairing exponential cost is <280 nats, e<11/4. Consequently uniformly in the original gauge field
+Tr(P_>=k G) < 8^-k (24/7)^1296 (11/4)^280.
+The exact four-mode rational identity fixture compares full occupation-diagonal summation with the resummed principal Pfaffian formula; production inequality constants are rational.
+
+## Actual normalization, including native adjacent mark
+Take V=v_W F, B=V^(1/2)K^(1/2). Then Tr(P X^6 P)<=||B P||_12^2 Z^(5/6) by X=B*B and Schatten Hölder. The positive pointwise kernel decomposition of (B P)^*(B P), the Schatten-6 triangle inequality, and each component norm <= its positive trace give ||BP||_12² <= b_r int v_W Tr(P_>=k F) dU. Use Z^(1/6)>=S1=int v_W F00 from actual zero-link singlet vacuum Ritz and scalar Jensen. This yields actual-Z normalized discarded mass <=b_r times the displayed bound, not an upper bound from an independent scalar pressure.
+
+For actual adjacent magnetic row Y_resp=K^(1/2) l V K^(1/2) X², its output discarded piece is ||P Y_resp||_HS²/(216 Z). Apply Schatten to Y_resp^*P = X² B^* V^(1/2) l^* K^(1/2)P: X² B^* costs Z^(5/12) in S_(12/5). Same positive kernel integral for the other factor uses l F l^*. Native row is an annihilator linear in actual clover, so l^* P_>=k l<=2592 P_>=k+1. This yields bound 12 b_r times the k+1 displayed bound. It preserves all source phases; it is the positive output discard, not a sign of an isolated raw Pfaffian.
+
+Exact checks: for r=0, occupation >=1200 has normalized discarded unmarked **and** adjacent native marked mass <1e-267; for r=3 both <1e-252. At occupation >=1120 the same pair is <1e-194 for r=0 and <1e-180 for r=3. Thus this rectangle removal retains the entire remote Fock basis below 1120 or 1200, rather than projecting to 649. It does not bound complement at moderate occupation or the rest of gauge support, and proves no E07 physical target.

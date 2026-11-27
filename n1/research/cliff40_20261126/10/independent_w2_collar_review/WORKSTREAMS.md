@@ -431,3 +431,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [Native 1068/1284 intercell axes and true root conditional](native_three_intercell_axes1284/README.md): all q-compatible native spatial directions fully Haar, no false independence or global promotion.
 
 - [Native opposite temporal plane, four axial attachments, 28 Haar, true grouped tangent](native_1500_4ax_28_group/README.md): independently replayed original local signatures, ambient domains still explicit.
+
+- [Native C16 axial-81, B08 transfer pressure, E07 bounded occupation](native-axial81-transfer18-occupation/README.md): independent CPU replays; no formal milestone promotion.

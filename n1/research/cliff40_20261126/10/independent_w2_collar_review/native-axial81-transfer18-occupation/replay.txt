@@ -1,0 +1,8 @@
+pressure: python3 -B -W error REF.py ; compare independent.out
+e07: python3 -B -W error check.py ; compare independent.out
+c16: use fixed native dependency tree from the earlier four-axis packet and actual upstream inputs in c16 note. Restore the raw .csv.txt files to .csv to replay the exact subcertificate. Independently recompiled with clang++ -std=c++17 -O3 -ffp-contract=off -fno-fast-math, Accelerate; VECLIB_MAXIMUM_THREADS=1 for both branches. The original C++ warnings (legacy included function return path and Accelerate deprecation) were observed; both native outputs and complete Python exact JSON compared byte for byte. This does not claim warning-free compiler or affine extrapolation.
+1755f34a221e380a7978097cb00d8891bc9d6037c16a2189cbd775daac1a2754  c16/native48_orbit_shell_sixth_81_exact.json
+1a070ca2d6464136a23a922bc557907a275bcc0baeabf0505df377bfe82f2170  c16/native48_orbit_shell_sixth_81_raw_125.csv.txt
+b9197e6f23a0732d54b62b6c4c6b76b7f2026d8c8c7e733abf8ebccd496c2a50  c16/native48_orbit_shell_sixth_81_raw_131.csv.txt
+945e881cf94fafcdb44635f8da19119f0b5019c44ea910c5dc56f0d6e57ffac4  pressure/independent.out
+52ef074d08dce908a12ddfa8f7971e510132a970143657c1f21d250d9d17b26e  e07/independent.out

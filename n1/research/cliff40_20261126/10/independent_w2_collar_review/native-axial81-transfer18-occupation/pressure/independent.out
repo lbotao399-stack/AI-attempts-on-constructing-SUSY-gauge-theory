@@ -1,0 +1,11 @@
+{1: 340, 4: 5834, 2: 10982, 3: 340}
+{
+  "p_fundamental_lower": 4.425607701056677,
+  "p_minus_1p5_adjoint_upper": 3.6097690554539277,
+  "ambient_adjoint_plaquette_lower": 0.5438924304018329,
+  "ambient_v_upper": 0.6140268923995418,
+  "corresponding_B_upper": 7.368324171097534,
+  "gate_rejected": false
+}
+{'beta': 8, 'layer': 18, 'plaquette_matching': 162, 'z0': 99.96828419564002, 'M': 2.638445701497054, 'periodic_S_upper_excess': 8.847662389737643e-29, 'true_p0_lower': 4.766551310029957, 'gain': 0.20651911962995723}
+{'combined_ambient_chi2': 0.9486114771391726, 'combined_ambient_B_upper': 6.1541667899262436, 'remaining_pressure_separation': 0.6298258169700428, 'thermal_gate': False}
