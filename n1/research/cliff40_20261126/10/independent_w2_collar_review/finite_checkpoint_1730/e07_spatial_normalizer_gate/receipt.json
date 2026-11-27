@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "max_spatial_staple_t": 32,
+  "perp_variance_lower": "1/260",
+  "m1_over_Zspatial_lower": "1e-44",
+  "sufficient_thermal_ratio_upper": "1e-106",
+  "ratio_vacuum_floor": ">1e-240",
+  "one_slice_ALT_upper_floor": ">1e29",
+  "actual_thermal_ratio_upper_verified": false,
+  "actual_ABS_sign": false
+}

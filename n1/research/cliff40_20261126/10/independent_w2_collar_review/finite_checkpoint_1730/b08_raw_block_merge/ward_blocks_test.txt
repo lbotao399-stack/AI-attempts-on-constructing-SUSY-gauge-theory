@@ -1,0 +1,12 @@
+test_empty_execution_has_zero_evidence (__main__.Tst.test_empty_execution_has_zero_evidence) ... ok
+test_native_split_and_exact (__main__.Tst.test_native_split_and_exact) ... ok
+test_negative_sign_sum_incompatible_even_within_basic_cap (__main__.Tst.test_negative_sign_sum_incompatible_even_within_basic_cap) ... ok
+test_no_hash_or_partial_substitution (__main__.Tst.test_no_hash_or_partial_substitution) ... ok
+test_no_old_corner_mass_or_qualification (__main__.Tst.test_no_old_corner_mass_or_qualification) ... ok
+test_no_prior_authority (__main__.Tst.test_no_prior_authority) ... ok
+test_no_snapshot_overlap (__main__.Tst.test_no_snapshot_overlap) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.058s
+
+OK

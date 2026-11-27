@@ -1,0 +1,1 @@
+PASS strict fixed-stratum negative pair contribution below -1e-537105

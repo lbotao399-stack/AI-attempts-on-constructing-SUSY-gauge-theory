@@ -1,0 +1,27 @@
+# C15 E05 exact shared-frame graph elimination (64 native positive edge labels)
+
+Scope: finite original N6→N2 StepData as c15_e05_joint_replica_cost.md, same pinned October Block.lean b5b53828c5fb3fe94e1a69a4b0a24625371290ad likelihood/noise_mass, original AP/unlifted #160 signed evidence separate. This is an exact **conditional-on-fine-U** inference plan and tiny synthetic deterministic graph benchmark. It performs no original 18 aggregate or actual native label solve.
+
+There are 16 coarse sites, one bit per coordinate, with 64 positively oriented labelled edges. At site x, axis a, endpoint is x xor (1<<(3−a)). Each undirected pair is represented by **two distinct** original positive labels, potentially different fixed terminal values and connector/score factors; keep both. Merge only by multiplying those exact factors, never by averaging directions. The graph on shared site-frame latent variables is the 4-cube when all 64 are retained. Marginalized terminal factors disappear (with unit Haar/true tag normalization). Holding a frame fixed can shorten a graph, but changes the query unless the imposed frame evidence is part of the original target; adding its exact indicator gives a valid posterior query. The existing manifest must independently bind every retained/marginalized label, original predictor/likelihood pin, and phase of the shared frame.
+
+## Exact dual arithmetic and variable elimination
+
+For fixed U and adjacent original frame labels x,y, sum each original conditional bond law into L_e(x,y)=Σ_b p_e(b|x,y)K_e and J_e=Σ_b p_e(b|x,y)K_e r_e. Leaf accumulation is particularly direct in original Best (all supported tags have the same predicted Q) and fallback (retain only positive Patch.weight support and actual connectors). Convolution support for this specific L_patch=3,J=4 is [-4,4]^4; zero-weight positions do not contribute in fallback. In Best the exact weighted connector mean for the scalar product still uses original weights. Arbitrarily changing that support or frame assignment is not an approximation licensed by this document.
+
+Store pair (L,J) and multiply over edges as (L,J)⊗(L',J')=(LL',JL'+LJ'), add componentwise; unary factor (ℓ_x,0) is exact original frame prior. The O(f) slot derives each partial first jet without dividing by L. On a tree, pass messages leaf→root by summing the site variable against its prior and child products. For cycles eliminate variables in an independently recorded exact elimination order, summing their product into a separator factor; use the same operations for graphs of reduced active edge subset. Add a unary indicator for posterior site evidence and compute ratio of first components only after positive normalizer known. Normalized common-z derivative is J−f mW; original connected E05 formula cancels the common known m-term only at raw quotient numerator. One U and its 18 raw source/cofactor readings share this native W,J.
+
+A per-site compression is valid only under auditable equivalence: two frame tags may be grouped when all retained incident factor **pairs** (L,J) match against every possible neighboring class member, including both positive edge orientations, or if aggregate quotient classes are otherwise independently certified lumpable. Keep exact class prior mass and respect posterior evidence that splits a class. Merely matching trace/values at current neighbor assignments, sign, benchmark sample, or W but not J is insufficient; materialize residual sup bounds if anything approximate. Exact fixed-U tag partition alone does not handle the remaining signed fine integration. Optionally encode these certified finite classes as categorical variables in an exact weighted model counter dual semiring; a plain SAT yes/no answer or unchecked bounded projection cannot replace weighted sums. No feasible full native count is currently claimed.
+
+## Deterministic benchmark on actual labelled topology, synthetic small tables
+
+Replay command: python3 -I -B verify_c15_e05_shared_frame_elimination.py. The tiny table payload is synthetic integer (L,J), the edge graph is literal N2. Width below is achieved separator width for supplied deterministic greedy order, not an optimality proof; peak is largest candidate assignment table size (can stream), rows are candidate bucket assignments across elimination.
+
+| Mode | Retained positive labels | Labels/site | Width | Peak | Rows |
+|---|---:|---:|---:|---:|---:|
+| local spanning tree | 15 | 3 | 1 | 9 | 138 |
+| square with both orientations | 8 | 3 | 2 | 27 | 102 |
+| one complete 3D face | 24 | 3 | 3 | 81 | 468 |
+| whole 64 | 64 | 2 | 6 | 128 | 638 |
+| whole 64 | 64 | 3 | 6 | 2187 | 7410 |
+
+The checker brute-force compares both raw moments on square, 3D face, and full size-2 label domain, keeps parallel labels, verifies partition splitting by exact posterior evidence on every mode. The production data gap is explicit: the original frame label count can be 82,051,224/site, so even worst allowed width-1 has huge unreduced pair tables and full width-6 is infeasible without a **proved** compression or certified supported local exact oracle. These synthetic throughput/cost results cannot authorize silently dropping supported labels or changing retained scope. Next concrete input: an immutable real U plus native per-site class/factor signature witness against every active neighboring class and original site masses, or independent true raw acquisition with certified error. No samples, official score changes, Calendar admission, GPU or Git.
