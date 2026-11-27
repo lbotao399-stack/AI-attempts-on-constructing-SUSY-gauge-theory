@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "scope": "same archived normalized U700050, exact frozen compressed determinants and certified forward propagation; no Wilson solve",
+  "exact_frozen_ratio_numerator_digits": 411,
+  "exact_frozen_ratio_denominator_digits": 411,
+  "frozen_ratio": [
+    1.0010313396701738,
+    1.0010313396701742
+  ],
+  "max_absolute_log_perturbation": 1.305238843366877e-09,
+  "sharp_ratio": [
+    1.001031338363589,
+    1.0010313409767593
+  ],
+  "absolute_width": 2.613169977635592e-09,
+  "controls": {
+    "same_onsite_ratio": 1,
+    "same_full_inverse_determinant": "225/256",
+    "opposite_offsite_mark": [
+      "1/4",
+      "-1/4"
+    ],
+    "not_realized_as_native_gauge_family": true
+  }
+}

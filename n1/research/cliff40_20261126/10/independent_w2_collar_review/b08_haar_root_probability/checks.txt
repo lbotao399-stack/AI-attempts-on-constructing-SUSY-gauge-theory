@@ -1,0 +1,2 @@
+a 1/60 eps 1/256 log10 -8716.536807728473 hard bound requested 8716 passes True
+a 1/59 eps 59/15552 log10 -8773.36105384246 hard bound requested 8773 passes True

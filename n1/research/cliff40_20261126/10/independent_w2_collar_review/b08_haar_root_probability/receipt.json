@@ -1,0 +1,30 @@
+{
+  "volume": 1296,
+  "links": 5184,
+  "laplacian_double_degree_histogram": {
+    "1": 8,
+    "2": 24,
+    "3": 40,
+    "4": 68,
+    "5": 120,
+    "6": 136,
+    "7": 152,
+    "8": 198,
+    "9": 152,
+    "10": 136,
+    "11": 120,
+    "12": 68,
+    "13": 40,
+    "14": 24,
+    "15": 8,
+    "16": 1
+  },
+  "green_diagonal": "141200561/467026560",
+  "a": "1/59",
+  "mass_cap": "1/2592",
+  "net_radius": "59/15552",
+  "net_size_upper": 1111702,
+  "sum_squared_defect_bound": "3481/729",
+  "probability_log10_upper_diagnostic": -8773.36105384246,
+  "exact_probability_strictly_below_10_to_minus": 8773
+}
