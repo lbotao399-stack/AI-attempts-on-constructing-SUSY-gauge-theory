@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "native_spin_sha": "888cec547a95f981cd3a5c0354cffbf869ae9494aabff84e66dbe8b682046a5d",
+  "swapped_odd": true,
+  "sink_first": "-50/7813",
+  "ascending_coherent": "50/7813",
+  "scope": "exact spin/ordering controls, no gauge measurement"
+}

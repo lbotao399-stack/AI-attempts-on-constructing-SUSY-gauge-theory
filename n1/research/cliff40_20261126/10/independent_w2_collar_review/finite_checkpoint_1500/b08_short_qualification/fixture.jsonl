@@ -1,0 +1,4 @@
+{"mass": "0", "qualification_only": true, "gate": 8, "receipt": 32, "full_verifier_rejected": true}
+{"mass": "-1/82944", "qualification_only": true, "gate": 8, "receipt": 32, "full_verifier_rejected": true}
+{"mass": "-1/41472", "qualification_only": true, "gate": 8, "receipt": 32, "full_verifier_rejected": true}
+{"passed": 3, "rejects": 27, "native_sampling_started": false}
