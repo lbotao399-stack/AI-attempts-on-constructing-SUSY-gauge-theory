@@ -403,3 +403,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [Native unprojected frozen mixed sign and source obstructions](native_unprojected32_haar_six_ap/README.md): C16 all angular sectors restored for fixed 32-spin cut; C14 six-link sign, B08 nonzero-width conditional zero and full physical seed, C15 tightened odds, E07 exact two-link thermal inverse transfer.
 
 - [Seven-star finite .99 gate and genuine exterior-shell bridges](native_c15_finite99_and_orbit_shell/README.md): independent peer replay, opposite six-link signs, 1504+1 physical exterior shell, B08 orbit covariance, E07 native occupied frame. No portfolio milestone added.
+
+- [Positive-volume winding, exterior gradient, and physical shell/sector](native_outer_winding_shell_sector/README.md): genuine matched normalizations and exact receipts; no official milestone asserted.

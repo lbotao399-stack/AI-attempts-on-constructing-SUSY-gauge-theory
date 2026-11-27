@@ -1,0 +1,1 @@
+PASS exact four native marked labels, 60 unrestricted Haar marginals, .186<p<.749

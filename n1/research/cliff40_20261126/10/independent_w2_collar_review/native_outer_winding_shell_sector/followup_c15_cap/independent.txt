@@ -1,0 +1,1 @@
+PASS positive full outer independent caps and true winding event .0080<p<.9887

@@ -1,0 +1,5 @@
+C15 Python 3.10+ in followup_c15_cap; run both exact scripts. Dependency scripts with fixed hashes are also in the preceding packet.
+B08 follow followup_b08_refine/refined.md, then gradient.md; use Python with scipy/numpy and one CPU. Norm/occupation independent followup_b08_pole/check.py has its own scope.
+C14 run followup_c14_outer/e07_outer_patch_ports.py and e07_outer_patch_mass.py once for each argument "legacy 1" and "legacy 2"; then e07_outer_patch_gate.py. Generated NPZ are not committed.
+C16 follow followup_c16_shell2/NATIVE48_ORBIT_SHELL2_ODD_CROSS.md. Restore pinned Block.lean/Patch.lean from supplied exact .txt or preceding fixed-source packet.
+E07 followup_e07_sector/check.py exact Rational; physical low trace in 649 frame remains a distinct acceptance step.

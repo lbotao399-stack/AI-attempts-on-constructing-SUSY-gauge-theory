@@ -1,0 +1,1 @@
+{"trace_law": "original AP, beta8, N6, bare m=0", "fundamental_center_cuts": 3, "Nambu_norm_exact_upper": "92/7", "endpoint_CAR_square_cost_upper": "184/7", "actual_normalized_odd_trivial_center_trace_lower": "1/465197896024320477523121360", "conservative_decimal_lower_power": -27, "required_internal_649_trace_threshold": "1e-160"}
