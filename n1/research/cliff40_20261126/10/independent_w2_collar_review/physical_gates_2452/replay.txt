@@ -1,0 +1,3 @@
+PASS expanded low-W cutoff, literal volume constants, complete Wick cofactors, signed ratio
+PASS true N6 inter-cell temporal choice, rank-8 Pf cost, exact radius 2^(-44466)
+C16 native relative ring comparison byte-identical.

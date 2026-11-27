@@ -347,3 +347,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 00:47 UTC+08: [Genuine composite insertions and cross-chart limits](physical_gates_2447/README.md): E07 true fourth-order Wick only, B08 N36 phase bound not closed, C15 exact coarse minor, C16 common-exterior compatibility. No accepted score change.
 
 - 00:50 UTC+08: [Near-zero denominator and composite map](physical_gates_2450/README.md): matched ORIGINAL N36 temporal AP denominator, separate signed C15 saturation cut, exact D4/BB composite-map refusal, and native C16 ring obstruction. No formal score change.
+
+- 00:52 UTC+08: [Original finite signed transfer](physical_gates_2452/README.md): B08 original N36 normalized finite signed error; C15 sharpened true saturation radius; C16 genuine native ring feedback. No score change.
