@@ -1,0 +1,1 @@
+From c15 run Python 3.10 NumPy -I -B -W error verify_c15_forest_588_direct_physical_support.py with one OpenBLAS/Accelerate thread. Includes original source Git blob pin, actual intercell Wilson/Q gap, both charged/neutral native projection residuals, directed probability and conditional actual physical support gates. Local independent.txt is isolated exit-zero replay.

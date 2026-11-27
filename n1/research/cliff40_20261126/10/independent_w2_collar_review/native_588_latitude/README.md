@@ -1,0 +1,3 @@
+# Original full conditional latitude bound at 588 released native links
+
+Keep the original positive AP lower gap under arbitrary physical intercell rotations, all 588 real endpoint-disjoint releases and actual whole determinant. Inclusion maximal for this current admissible roster, not every graph. Direct original folded temporal-coordinate conditional bound controls upper without replacing 468-cut interactions; actual lower by direct temporal Wilson/L drift. Certified .000004<p<.966; physical support >99.999994% with at least 559 original distinct face chords over .025 and at least 481 genuinely shared. Same original positive conditioned law and 3,309 external caps. Neither signed original full exterior closure nor scientific milestone asserted.
