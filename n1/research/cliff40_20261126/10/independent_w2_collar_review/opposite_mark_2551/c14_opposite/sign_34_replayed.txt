@@ -1,0 +1,11 @@
+verified repair-negative retained bins 72 [2, 3, 4, 8, 9, 10, 13, 14, 15, 19, 20, 21, 25, 26, 27, 31, 32, 33, 37, 38, 39, 43, 44, 45, 49, 50, 51, 55, 56, 57, 61, 62, 63, 67, 68, 69, 73, 74, 75, 79, 80, 81, 85, 86, 87, 91, 92, 93, 97, 98, 99, 103, 104, 105, 109, 110, 111, 115, 116, 117, 121, 122, 123, 127, 128, 129, 133, 134, 135, 139, 140, 141]
+native low marked bin 2 normalized positive repair coefficient 0.005138705916431799 relative-to-original ratio 0.008704134406537936
+native low marked bin 3 normalized positive repair coefficient 0.009598624464032186 relative-to-original ratio 0.025496525636248327
+native low marked bin 4 normalized positive repair coefficient 0.0030678533832795485 relative-to-original ratio 0.014341972368903097
+raw spatial spin all error at absolute spectral coefficient cap 1e-26: 2.368435106088e-09
+actual native seam conditional h nodes [array([4.85617036e-08, 8.74634104e-01]), array([2.52297403e-08, 9.36267899e-01]), array([2.23123534e-10, 1.00000000e+00])]
+retained signed weights [-1.27276713e-06  5.56672324e-06  3.70107797e-05] original weights [-0.00011566  0.00051962  0.00197644]
+restricted-only paired same denominator 8.689721724955209e-14 0.0023617796560147144 3.6793109394541546e-11
+certified conditional hard-repair retained local ratio: 3.307978133994811e-11 4.050643827039396e-11
+same exterior eps 1/200 conditional all n>144 signed tail / same uncut mass < 1.216921158635633e-81
+certified TOTAL local seam repair: 3.307978133994811e-11 4.050643827039396e-11

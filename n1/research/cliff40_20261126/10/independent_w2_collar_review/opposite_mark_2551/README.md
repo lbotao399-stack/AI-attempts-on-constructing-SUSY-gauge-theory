@@ -1,0 +1,7 @@
+# Original AP conditional sign change and source-visible reductions
+
+**C14.** The same marked seam hard filter has both signs on original AP positive-measure exteriors. Only internal spatial time-slice signs change. Two positive frozen-exterior intervals are enclosed in [4.7057,5.4485]e-11 and [3.3079,4.0507]e-11; their omitted all-mode tails are below 1.217e-81. Reparametrizing the same retained plaquette extends the larger witness to a product neighborhood of all remaining links with conditional value >4.4e-11. Compare the prior strict negative neighborhood in the [accompanying native seam packet](../native_seams_2547/c14_seam/E07_NATIVE_SEAM_NEIGHBORHOOD.md). Neither side controls the full original integral.
+
+**B08.** A single same-law axis twist bounds all seven omitted nontrivial sectors for the cubic spin-summed E/M source; positivity and symmetry give one-half to three-halves of the twist difference. Physical Z normalization is shared, and only 1,296 Wilson seam factors change. The underlying source trace or projected window is still missing; no sector is dropped.
+
+**E07.** For two native opposite-time bond links we isolate the exact shared Wilson plaquette in the adjacent BB integration; the genuine normalized conditionally integrated two-end clover strength is positive, but the spin-marked Pfaffian coefficient tensor is still needed for G1. This does not prove adjacent BB positivity or endpoint RG closure.

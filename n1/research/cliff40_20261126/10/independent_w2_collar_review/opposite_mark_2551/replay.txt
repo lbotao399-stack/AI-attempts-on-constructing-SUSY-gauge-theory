@@ -1,0 +1,10 @@
+From this packet root:
+legacy=../native_seams_2547/legacy
+python3 -I -B -W error b08_window/check.py | diff -u b08_window/receipt.txt -
+python3 -I -B -W error b08_flux_source/check.py | diff -u b08_flux_source/check.json -
+python3 -I -B -W error e07_two_link/check.py "$legacy/wilson_gauge.py" "$legacy/ward_sample.py" | diff -u e07_two_link/receipt.json -
+(cd c14_opposite && python3 -I -B -W error e07_seam_positive_mass.py | diff -u e07_seam_positive_mass.txt -)
+For the genuine two numerical seam evaluations, from c14_opposite with NumPy/SciPy:
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -B -W error e07_native_seam_sign_search.py ../../native_seams_2547/legacy 200 134
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -B -W error e07_native_seam_sign_search.py ../../native_seams_2547/legacy 200 34
+Compare the enclosed intervals and tail bounds; last-bit floating output need not match.

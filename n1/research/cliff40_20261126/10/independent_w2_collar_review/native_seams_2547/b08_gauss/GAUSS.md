@@ -1,6 +1,6 @@
 # B08: native N36 AP exact-layer rank survives Gauss and all one-form blocks
 
-Follow the actual beta_W=8 N36 periodic-space/AP-time character transfer from /tmp/ward-beta8-peter36.xrQKGz/TRACE.md. The original canonical/complete source pin is aac65b7e7e20d09d761487254c62fb962c06301c n1/research/stage41_physical_20261125/mass/physical_ward_reflection_and_spectrum.md §4; PR105 b4a66ceb81c213c5c6a01308e2c49afa52611745 current_review.md specifies K, the canonical spatial Fock factor, and the electric leaf derivative. No sampling, GPU or Git.
+Follow the actual beta_W=8 N36 periodic-space/AP-time character transfer from the companion original character-layer construction. The original canonical/complete source pin is aac65b7e7e20d09d761487254c62fb962c06301c n1/research/stage41_physical_20261125/mass/physical_ward_reflection_and_spectrum.md §4; PR105 b4a66ceb81c213c5c6a01308e2c49afa52611745 current_review.md specifies K, the canonical spatial Fock factor, and the electric leaf derivative. No sampling, GPU or Git.
 
 ## What truly decouples
 

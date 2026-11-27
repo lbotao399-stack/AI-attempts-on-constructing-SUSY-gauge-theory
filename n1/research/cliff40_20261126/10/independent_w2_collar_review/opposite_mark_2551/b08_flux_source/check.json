@@ -1,0 +1,21 @@
+{
+  "symmetric_fixture": [
+    "19/123",
+    "6/41",
+    "10001/123",
+    "10001/123",
+    "10001/123"
+  ],
+  "anisotropic_fixture": [
+    "1",
+    "2/3",
+    "1",
+    "1",
+    "-1"
+  ],
+  "difference_gate_exact": "1/4800000000000000",
+  "difference_gate_display": 2.0833333333333332e-16,
+  "l70_upper_nt_error": 4.8216e-18,
+  "one_axis_without_cubic_invalid": true,
+  "actual_same_law_source_measurement": false
+}

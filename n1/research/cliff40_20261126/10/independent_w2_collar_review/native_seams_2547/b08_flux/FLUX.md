@@ -1,6 +1,6 @@
 # Native beta8 N36: exact flux-sector kinetic energies, rigorous but too wide full transfer windows, and positive physical twist traces
 
-Original periodic-spatial/AP-time Wilson–Majorana transfer, |m|<=1/(12*36^4), beta_W=8. Distinct from a fixed configuration or a generic spectral filter. Use original T=K^{1/2}vF K^{1/2} (aac65b7e7e20d09d761487254c62fb962c06301c signed_mass_transfer_boundary.md; PR105 b4a66ceb81c213c5c6a01308e2c49afa52611745 current_review.md); prior exact Z2^3 source neutrality /tmp/ward-beta8-gauss36.GsN4Xt; matched signed native N36 partition 680b44b7 with r=Z_-/Z_+<10^-839808.
+Original periodic-spatial/AP-time Wilson–Majorana transfer, |m|<=1/(12*36^4), beta_W=8. Distinct from a fixed configuration or a generic spectral filter. Use original T=K^{1/2}vF K^{1/2} (aac65b7e7e20d09d761487254c62fb962c06301c signed_mass_transfer_boundary.md; PR105 b4a66ceb81c213c5c6a01308e2c49afa52611745 current_review.md); prior exact Z2^3 source neutrality [companion Gauss-sector proof](../b08_gauss/GAUSS.md); matched signed native N36 partition 680b44b7 with r=Z_-/Z_+<10^-839808.
 
 ## Sector-resolved energy bounds using actual Wilson kinetic action
 

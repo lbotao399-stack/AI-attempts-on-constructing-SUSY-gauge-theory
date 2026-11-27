@@ -1,0 +1,2 @@
+native t1,3,4-flip positive repair ball: conditional >4.4e-11 and original AP contribution >exp(-1040024)
+native t3,4-flip corroboration: positive conditional >3.0e-11 on the same-radius exterior ball

@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "native_selected_endpoints": [
+    "t0",
+    "t1"
+  ],
+  "private_plaquettes": [
+    5,
+    5
+  ],
+  "shared_temporal_plaquettes": 1,
+  "unmarked_even_harmonic_basis_each": 455,
+  "marked_full_harmonic_basis_each": 1015,
+  "cofactor_bidegree_cap": [
+    13,
+    13
+  ],
+  "same_native_both_end_squared_flux_moment_strict_lower": "1e-100",
+  "degree1024_local_weight_uniform_absolute_tail": "1e-300",
+  "local_positive_partition_relative_tail": "1e-223",
+  "actual_adjacent_BB_margin_proven": false
+}
