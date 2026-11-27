@@ -1,0 +1,487 @@
+{
+  "schema_version": 1,
+  "scope": "Exact finite auxiliary full-algebra checks; not a proof of arbitrary-volume analysis.",
+  "declared_grouped_checks": 70,
+  "all_passed": true,
+  "sympy_version": "1.14.0",
+  "fixtures": {
+    "four-coordinate negative": {
+      "physical_coordinates": 4,
+      "external_tags": 4,
+      "all_subsets": 16,
+      "nonzero_coefficients": 7,
+      "mass": "-1/2592",
+      "probe_radius": "1/864",
+      "norm_squared": "28597/11284439629824",
+      "new_probe": "175/3359232",
+      "old_probe": "217/3359232",
+      "strict_improvement": true,
+      "vacuum_coefficient": "7/3359232",
+      "saturation_coefficient": "36"
+    },
+    "four-coordinate zero": {
+      "physical_coordinates": 4,
+      "external_tags": 4,
+      "all_subsets": 16,
+      "nonzero_coefficients": 8,
+      "mass": "0",
+      "probe_radius": "1/864",
+      "norm_squared": "115609/45137758519296",
+      "new_probe": "391/6718464",
+      "old_probe": "391/6718464",
+      "strict_improvement": false,
+      "vacuum_coefficient": "1/419904",
+      "saturation_coefficient": "36"
+    },
+    "four-coordinate positive": {
+      "physical_coordinates": 4,
+      "external_tags": 4,
+      "all_subsets": 16,
+      "nonzero_coefficients": 8,
+      "mass": "1/2592",
+      "probe_radius": "1/864",
+      "norm_squared": "29665/11284439629824",
+      "new_probe": "217/3359232",
+      "old_probe": "217/3359232",
+      "strict_improvement": false,
+      "vacuum_coefficient": "5/1679616",
+      "saturation_coefficient": "36"
+    },
+    "negative mass exact kernel": {
+      "physical_coordinates": 4,
+      "external_tags": 4,
+      "all_subsets": 16,
+      "nonzero_coefficients": 5,
+      "mass": "-1/2592",
+      "probe_radius": "1/864",
+      "norm_squared": "11833/5015306502144",
+      "new_probe": "365/6718464",
+      "old_probe": "391/6718464",
+      "strict_improvement": true,
+      "vacuum_coefficient": "0",
+      "saturation_coefficient": "36"
+    },
+    "complete zero mass kernel": {
+      "physical_coordinates": 4,
+      "external_tags": 4,
+      "all_subsets": 16,
+      "nonzero_coefficients": 1,
+      "mass": "0",
+      "probe_radius": "1/7",
+      "norm_squared": "1296/2401",
+      "new_probe": "36/49",
+      "old_probe": "36/49",
+      "strict_improvement": false,
+      "vacuum_coefficient": "0",
+      "saturation_coefficient": "36"
+    },
+    "eight-coordinate noncommuting full source Gram": {
+      "physical_coordinates": 8,
+      "external_tags": 8,
+      "all_subsets": 256,
+      "nonzero_coefficients": 115,
+      "mass": "-4",
+      "probe_radius": "2/7",
+      "norm_squared": "6598694608852/58368610125",
+      "new_probe": "24537682/540225",
+      "old_probe": "179120946/60025",
+      "strict_improvement": true,
+      "vacuum_coefficient": "-38/75",
+      "saturation_coefficient": "4"
+    },
+    "four tags on all eight physical coordinates": {
+      "physical_coordinates": 8,
+      "external_tags": 4,
+      "all_subsets": 16,
+      "nonzero_coefficients": 8,
+      "mass": "-4",
+      "probe_radius": "2/7",
+      "norm_squared": "339115652/121550625",
+      "new_probe": "294382/11025",
+      "old_probe": "26199742/11025",
+      "strict_improvement": true,
+      "vacuum_coefficient": "-38/75",
+      "saturation_coefficient": "-32/9"
+    },
+    "nondiagonal full kinetic absolute value": {
+      "physical_coordinates": 8,
+      "external_tags": 8,
+      "all_subsets": 256,
+      "nonzero_coefficients": 122,
+      "mass": "-4",
+      "probe_radius": "2/7",
+      "norm_squared": "623161256133288069236/4560047666015625",
+      "new_probe": "64741816046/67528125",
+      "old_probe": "718370397806/67528125",
+      "strict_improvement": true,
+      "vacuum_coefficient": "-38/75",
+      "saturation_coefficient": "14400"
+    },
+    "complete twelve-coordinate source algebra": {
+      "physical_coordinates": 12,
+      "external_tags": 12,
+      "all_subsets": 4096,
+      "nonzero_coefficients": 216,
+      "mass": "-1/2592",
+      "probe_radius": "1/12960",
+      "norm_squared": "187278326833/138594183378731834815353155085139968000000000000",
+      "new_probe": "2883421/789730223053602816000000",
+      "old_probe": "17778239/1184595334580404224000000",
+      "strict_improvement": true,
+      "vacuum_coefficient": "5/8423789045905096704",
+      "saturation_coefficient": "20736"
+    }
+  },
+  "checks": [
+    {
+      "name": "independent two-pair source ordering",
+      "passed": true,
+      "detail": "Direct Berezin expansion independently fixes the complementary-minor signs."
+    },
+    {
+      "name": "four-coordinate negative: complete original structure",
+      "passed": true,
+      "detail": "Every physical coordinate and every chosen external tag is retained."
+    },
+    {
+      "name": "four-coordinate negative: full kinetic absolute value",
+      "passed": true,
+      "detail": "The supplied complete eigenbasis is verified; every absolute eigenvalue is nonnegative."
+    },
+    {
+      "name": "four-coordinate negative: new comparison structure",
+      "passed": true,
+      "detail": "The same charge, chirality and whole positive Hermitian part remain."
+    },
+    {
+      "name": "four-coordinate negative: all exterior coefficients",
+      "passed": true,
+      "detail": "All subsets are enumerated, including parity zeros and complete saturation."
+    },
+    {
+      "name": "four-coordinate negative: exact imaginary chirality norm",
+      "passed": true,
+      "detail": "Independent complementary Pfaffian minors equal the full imaginary-probe norm."
+    },
+    {
+      "name": "four-coordinate negative: refined and old comparison chain",
+      "passed": true,
+      "detail": "Both comparisons and the complete norm inequality use exact rational arithmetic."
+    },
+    {
+      "name": "four-coordinate negative: exact Hermitian improvement",
+      "passed": true,
+      "detail": "The full source Gram and anti-Hermitian kinetic matrix cancel from the difference."
+    },
+    {
+      "name": "four-coordinate zero: complete original structure",
+      "passed": true,
+      "detail": "Every physical coordinate and every chosen external tag is retained."
+    },
+    {
+      "name": "four-coordinate zero: full kinetic absolute value",
+      "passed": true,
+      "detail": "The supplied complete eigenbasis is verified; every absolute eigenvalue is nonnegative."
+    },
+    {
+      "name": "four-coordinate zero: new comparison structure",
+      "passed": true,
+      "detail": "The same charge, chirality and whole positive Hermitian part remain."
+    },
+    {
+      "name": "four-coordinate zero: all exterior coefficients",
+      "passed": true,
+      "detail": "All subsets are enumerated, including parity zeros and complete saturation."
+    },
+    {
+      "name": "four-coordinate zero: exact imaginary chirality norm",
+      "passed": true,
+      "detail": "Independent complementary Pfaffian minors equal the full imaginary-probe norm."
+    },
+    {
+      "name": "four-coordinate zero: refined and old comparison chain",
+      "passed": true,
+      "detail": "Both comparisons and the complete norm inequality use exact rational arithmetic."
+    },
+    {
+      "name": "four-coordinate zero: exact Hermitian improvement",
+      "passed": true,
+      "detail": "The full source Gram and anti-Hermitian kinetic matrix cancel from the difference."
+    },
+    {
+      "name": "four-coordinate positive: complete original structure",
+      "passed": true,
+      "detail": "Every physical coordinate and every chosen external tag is retained."
+    },
+    {
+      "name": "four-coordinate positive: full kinetic absolute value",
+      "passed": true,
+      "detail": "The supplied complete eigenbasis is verified; every absolute eigenvalue is nonnegative."
+    },
+    {
+      "name": "four-coordinate positive: new comparison structure",
+      "passed": true,
+      "detail": "The same charge, chirality and whole positive Hermitian part remain."
+    },
+    {
+      "name": "four-coordinate positive: all exterior coefficients",
+      "passed": true,
+      "detail": "All subsets are enumerated, including parity zeros and complete saturation."
+    },
+    {
+      "name": "four-coordinate positive: exact imaginary chirality norm",
+      "passed": true,
+      "detail": "Independent complementary Pfaffian minors equal the full imaginary-probe norm."
+    },
+    {
+      "name": "four-coordinate positive: refined and old comparison chain",
+      "passed": true,
+      "detail": "Both comparisons and the complete norm inequality use exact rational arithmetic."
+    },
+    {
+      "name": "four-coordinate positive: exact Hermitian improvement",
+      "passed": true,
+      "detail": "The full source Gram and anti-Hermitian kinetic matrix cancel from the difference."
+    },
+    {
+      "name": "negative mass exact kernel: complete original structure",
+      "passed": true,
+      "detail": "Every physical coordinate and every chosen external tag is retained."
+    },
+    {
+      "name": "negative mass exact kernel: full kinetic absolute value",
+      "passed": true,
+      "detail": "The supplied complete eigenbasis is verified; every absolute eigenvalue is nonnegative."
+    },
+    {
+      "name": "negative mass exact kernel: new comparison structure",
+      "passed": true,
+      "detail": "The same charge, chirality and whole positive Hermitian part remain."
+    },
+    {
+      "name": "negative mass exact kernel: all exterior coefficients",
+      "passed": true,
+      "detail": "All subsets are enumerated, including parity zeros and complete saturation."
+    },
+    {
+      "name": "negative mass exact kernel: exact imaginary chirality norm",
+      "passed": true,
+      "detail": "Independent complementary Pfaffian minors equal the full imaginary-probe norm."
+    },
+    {
+      "name": "negative mass exact kernel: refined and old comparison chain",
+      "passed": true,
+      "detail": "Both comparisons and the complete norm inequality use exact rational arithmetic."
+    },
+    {
+      "name": "negative mass exact kernel: exact Hermitian improvement",
+      "passed": true,
+      "detail": "The full source Gram and anti-Hermitian kinetic matrix cancel from the difference."
+    },
+    {
+      "name": "negative kernel saturation retained",
+      "passed": true,
+      "detail": "The original vacuum vanishes but pair and full-saturation coefficients survive."
+    },
+    {
+      "name": "strict gain at the singular negative mass",
+      "passed": true,
+      "detail": "The new exact positive majorant is 365 s\u00b2, versus 391 s\u00b2, with s=1/2592."
+    },
+    {
+      "name": "complete zero mass kernel: complete original structure",
+      "passed": true,
+      "detail": "Every physical coordinate and every chosen external tag is retained."
+    },
+    {
+      "name": "complete zero mass kernel: full kinetic absolute value",
+      "passed": true,
+      "detail": "The supplied complete eigenbasis is verified; every absolute eigenvalue is nonnegative."
+    },
+    {
+      "name": "complete zero mass kernel: new comparison structure",
+      "passed": true,
+      "detail": "The same charge, chirality and whole positive Hermitian part remain."
+    },
+    {
+      "name": "complete zero mass kernel: all exterior coefficients",
+      "passed": true,
+      "detail": "All subsets are enumerated, including parity zeros and complete saturation."
+    },
+    {
+      "name": "complete zero mass kernel: exact imaginary chirality norm",
+      "passed": true,
+      "detail": "Independent complementary Pfaffian minors equal the full imaginary-probe norm."
+    },
+    {
+      "name": "complete zero mass kernel: refined and old comparison chain",
+      "passed": true,
+      "detail": "Both comparisons and the complete norm inequality use exact rational arithmetic."
+    },
+    {
+      "name": "complete zero mass kernel: exact Hermitian improvement",
+      "passed": true,
+      "detail": "The full source Gram and anti-Hermitian kinetic matrix cancel from the difference."
+    },
+    {
+      "name": "complete kernel saturation equality",
+      "passed": true,
+      "detail": "The entire norm is carried by the retained top source coefficient."
+    },
+    {
+      "name": "eight-coordinate noncommuting full source Gram: complete original structure",
+      "passed": true,
+      "detail": "Every physical coordinate and every chosen external tag is retained."
+    },
+    {
+      "name": "eight-coordinate noncommuting full source Gram: full kinetic absolute value",
+      "passed": true,
+      "detail": "The supplied complete eigenbasis is verified; every absolute eigenvalue is nonnegative."
+    },
+    {
+      "name": "eight-coordinate noncommuting full source Gram: new comparison structure",
+      "passed": true,
+      "detail": "The same charge, chirality and whole positive Hermitian part remain."
+    },
+    {
+      "name": "eight-coordinate noncommuting full source Gram: all exterior coefficients",
+      "passed": true,
+      "detail": "All subsets are enumerated, including parity zeros and complete saturation."
+    },
+    {
+      "name": "eight-coordinate noncommuting full source Gram: exact imaginary chirality norm",
+      "passed": true,
+      "detail": "Independent complementary Pfaffian minors equal the full imaginary-probe norm."
+    },
+    {
+      "name": "eight-coordinate noncommuting full source Gram: refined and old comparison chain",
+      "passed": true,
+      "detail": "Both comparisons and the complete norm inequality use exact rational arithmetic."
+    },
+    {
+      "name": "eight-coordinate noncommuting full source Gram: exact Hermitian improvement",
+      "passed": true,
+      "detail": "The full source Gram and anti-Hermitian kinetic matrix cancel from the difference."
+    },
+    {
+      "name": "noncommuting source and kinetic forms",
+      "passed": true,
+      "detail": "The complete comparison does not assume simultaneous diagonalization with F\u2020F."
+    },
+    {
+      "name": "four tags on all eight physical coordinates: complete original structure",
+      "passed": true,
+      "detail": "Every physical coordinate and every chosen external tag is retained."
+    },
+    {
+      "name": "four tags on all eight physical coordinates: full kinetic absolute value",
+      "passed": true,
+      "detail": "The supplied complete eigenbasis is verified; every absolute eigenvalue is nonnegative."
+    },
+    {
+      "name": "four tags on all eight physical coordinates: new comparison structure",
+      "passed": true,
+      "detail": "The same charge, chirality and whole positive Hermitian part remain."
+    },
+    {
+      "name": "four tags on all eight physical coordinates: all exterior coefficients",
+      "passed": true,
+      "detail": "All subsets are enumerated, including parity zeros and complete saturation."
+    },
+    {
+      "name": "four tags on all eight physical coordinates: exact imaginary chirality norm",
+      "passed": true,
+      "detail": "Independent complementary Pfaffian minors equal the full imaginary-probe norm."
+    },
+    {
+      "name": "four tags on all eight physical coordinates: refined and old comparison chain",
+      "passed": true,
+      "detail": "Both comparisons and the complete norm inequality use exact rational arithmetic."
+    },
+    {
+      "name": "four tags on all eight physical coordinates: exact Hermitian improvement",
+      "passed": true,
+      "detail": "The full source Gram and anti-Hermitian kinetic matrix cancel from the difference."
+    },
+    {
+      "name": "nondiagonal full kinetic absolute value: complete original structure",
+      "passed": true,
+      "detail": "Every physical coordinate and every chosen external tag is retained."
+    },
+    {
+      "name": "nondiagonal full kinetic absolute value: full kinetic absolute value",
+      "passed": true,
+      "detail": "The supplied complete eigenbasis is verified; every absolute eigenvalue is nonnegative."
+    },
+    {
+      "name": "nondiagonal full kinetic absolute value: new comparison structure",
+      "passed": true,
+      "detail": "The same charge, chirality and whole positive Hermitian part remain."
+    },
+    {
+      "name": "nondiagonal full kinetic absolute value: all exterior coefficients",
+      "passed": true,
+      "detail": "All subsets are enumerated, including parity zeros and complete saturation."
+    },
+    {
+      "name": "nondiagonal full kinetic absolute value: exact imaginary chirality norm",
+      "passed": true,
+      "detail": "Independent complementary Pfaffian minors equal the full imaginary-probe norm."
+    },
+    {
+      "name": "nondiagonal full kinetic absolute value: refined and old comparison chain",
+      "passed": true,
+      "detail": "Both comparisons and the complete norm inequality use exact rational arithmetic."
+    },
+    {
+      "name": "nondiagonal full kinetic absolute value: exact Hermitian improvement",
+      "passed": true,
+      "detail": "The full source Gram and anti-Hermitian kinetic matrix cancel from the difference."
+    },
+    {
+      "name": "nondiagonal kinetic fixture is not a scalar shift",
+      "passed": true,
+      "detail": "The absolute-value matrix is tested after an invertible change of every physical coordinate."
+    },
+    {
+      "name": "complete twelve-coordinate source algebra: complete original structure",
+      "passed": true,
+      "detail": "Every physical coordinate and every chosen external tag is retained."
+    },
+    {
+      "name": "complete twelve-coordinate source algebra: full kinetic absolute value",
+      "passed": true,
+      "detail": "The supplied complete eigenbasis is verified; every absolute eigenvalue is nonnegative."
+    },
+    {
+      "name": "complete twelve-coordinate source algebra: new comparison structure",
+      "passed": true,
+      "detail": "The same charge, chirality and whole positive Hermitian part remain."
+    },
+    {
+      "name": "complete twelve-coordinate source algebra: all exterior coefficients",
+      "passed": true,
+      "detail": "All subsets are enumerated, including parity zeros and complete saturation."
+    },
+    {
+      "name": "complete twelve-coordinate source algebra: exact imaginary chirality norm",
+      "passed": true,
+      "detail": "Independent complementary Pfaffian minors equal the full imaginary-probe norm."
+    },
+    {
+      "name": "complete twelve-coordinate source algebra: refined and old comparison chain",
+      "passed": true,
+      "detail": "Both comparisons and the complete norm inequality use exact rational arithmetic."
+    },
+    {
+      "name": "complete twelve-coordinate source algebra: exact Hermitian improvement",
+      "passed": true,
+      "detail": "The full source Gram and anti-Hermitian kinetic matrix cancel from the difference."
+    },
+    {
+      "name": "complete twelve-coordinate enumeration size",
+      "passed": true,
+      "detail": "Every subset of a twelve-generator auxiliary algebra is included; no physical simulation is claimed."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "input_commit": "3c2b94788222790c91d29f72d5ddf5cd53e147ea",
+  "sources": [
+    {
+      "commit": "3c2b94788222790c91d29f72d5ddf5cd53e147ea",
+      "path": "n1/research/cliff40_20261126/15/b08_numerator_conditioning/sources/summed_theta_interface_sources.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3c2b94788222790c91d29f72d5ddf5cd53e147ea/n1/research/cliff40_20261126/15/b08_numerator_conditioning/sources/summed_theta_interface_sources.md",
+      "git_blob": "91157bb0b112129f330bfdd17aa19f322c33279c",
+      "sha256": "45c4d6615940a51ec3acd9fc2d2e2e3a643b0be6da7b67c000ad5b1dfa73ab26",
+      "byte_count": 13334,
+      "scope": "Full normalized interface bound, actual full tag sums and physical parameter conversion.",
+      "verification": "Exact local bytes matched the complete immutable remote tree recorded in the preceding published continuation. No fresh content fetch is claimed for this item."
+    },
+    {
+      "commit": "3c2b94788222790c91d29f72d5ddf5cd53e147ea",
+      "path": "n1/research/cliff40_20261126/15/b08_numerator_conditioning/sources/reflected_mass_full_sources.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3c2b94788222790c91d29f72d5ddf5cd53e147ea/n1/research/cliff40_20261126/15/b08_numerator_conditioning/sources/reflected_mass_full_sources.md",
+      "git_blob": "d84d6d226d90fee9895eba210477e2a20c49d38d",
+      "sha256": "8347a3cc4fe92bd884dbf5429fc74bd2540f65349e277fd62c4ccc2111280e18",
+      "byte_count": 14765,
+      "scope": "Full source comparison, exact mass cost and fixed external radii.",
+      "verification": "Exact local bytes matched the complete immutable remote tree recorded in the preceding published continuation. No fresh content fetch is claimed for this item."
+    },
+    {
+      "commit": "3c2b94788222790c91d29f72d5ddf5cd53e147ea",
+      "path": "n1/research/stage35_20261124/sources/full_block_source_probe.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3c2b94788222790c91d29f72d5ddf5cd53e147ea/n1/research/stage35_20261124/sources/full_block_source_probe.md",
+      "git_blob": "ff60d94a8f9a5c9ef51224e83d31c4b307867a80",
+      "sha256": "854d4dfb10dddf0eeb27b31caf4a5b61ec6ec7f52ae2253e0928a68cbea9cc65",
+      "byte_count": 20912,
+      "scope": "Original ordered Berezin source polynomial and complete output conventions.",
+      "verification": "Exact local bytes matched the complete immutable remote tree recorded in the preceding published continuation. No fresh content fetch is claimed for this item."
+    },
+    {
+      "commit": "3c2b94788222790c91d29f72d5ddf5cd53e147ea",
+      "path": "n1/research/stage35_followup_20261124/sources/conditional_density_and_full_sources.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3c2b94788222790c91d29f72d5ddf5cd53e147ea/n1/research/stage35_followup_20261124/sources/conditional_density_and_full_sources.md",
+      "git_blob": "2195f5cb7f72078265f789f89a6d5d365b467ab4",
+      "sha256": "19c47cd330c32ec8ac94aec2d494fd48c3585c1e0c57f03f3726c17575c2bebb",
+      "byte_count": 20024,
+      "scope": "Actual hierarchical rows, Gram budget and moment constants.",
+      "verification": "Exact local bytes matched the complete immutable remote tree recorded in the preceding published continuation. No fresh content fetch is claimed for this item."
+    },
+    {
+      "commit": "3c2b94788222790c91d29f72d5ddf5cd53e147ea",
+      "path": "n1/research/stage35_20261124/sources/hierarchical_majorant_obstruction.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3c2b94788222790c91d29f72d5ddf5cd53e147ea/n1/research/stage35_20261124/sources/hierarchical_majorant_obstruction.md",
+      "git_blob": "176c0787c02d0ac666129d51816c5837896601bb",
+      "sha256": "8ad3a60bc82eb3cc03f7c610abf20e4ac6e72e84368bf1a8f92e11d5585fc7d5",
+      "byte_count": 11176,
+      "scope": "Exact actual hierarchical path and full source normalization.",
+      "verification": "Exact local bytes matched the complete immutable remote tree recorded in the preceding published continuation. No fresh content fetch is claimed for this item."
+    },
+    {
+      "commit": "3c2b94788222790c91d29f72d5ddf5cd53e147ea",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3c2b94788222790c91d29f72d5ddf5cd53e147ea/n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "byte_count": 17273,
+      "scope": "Full Wilson action, oriented measure, original tangent and physical xi conversion.",
+      "verification": "Exact local bytes matched the complete immutable remote tree recorded in the preceding published continuation. No fresh content fetch is claimed for this item."
+    },
+    {
+      "commit": "3c2b94788222790c91d29f72d5ddf5cd53e147ea",
+      "path": "n1/research/cliff40_20261126/15/b08_theta_family/ward/original_theta_ward_interfaces.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3c2b94788222790c91d29f72d5ddf5cd53e147ea/n1/research/cliff40_20261126/15/b08_theta_family/ward/original_theta_ward_interfaces.md",
+      "git_blob": "ae36beabd2885d7de925663d67308d7786835431",
+      "sha256": "49e84c961f77c38681fea86f5fe0c51866e18b3fca52032838cbe0a514533cd9",
+      "byte_count": 13898,
+      "scope": "Distributional full Ward identity and original interface conventions.",
+      "verification": "Exact local bytes matched the complete immutable remote tree recorded in the preceding published continuation. No fresh content fetch is claimed for this item."
+    },
+    {
+      "commit": "3c2b94788222790c91d29f72d5ddf5cd53e147ea",
+      "path": "n1/research/cliff40_20261126/15/b08_theta_family/theta/integer_theta_extension.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3c2b94788222790c91d29f72d5ddf5cd53e147ea/n1/research/cliff40_20261126/15/b08_theta_family/theta/integer_theta_extension.md",
+      "git_blob": "bbc8bc523cfed2927ad08a4f21efa2e515e6c59a",
+      "sha256": "d5388e93a18d8e1332f7d6728238b0ed0ed6c170ca68638077bc847d0898b4de",
+      "byte_count": 19868,
+      "scope": "Gauge invariant integer charge, including declared diagnostic kernel values.",
+      "verification": "Exact local bytes matched the complete immutable remote tree recorded in the preceding published continuation. No fresh content fetch is claimed for this item."
+    }
+  ]
+}

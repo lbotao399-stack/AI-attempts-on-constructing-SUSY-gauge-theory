@@ -1,0 +1,68 @@
+{
+  "input_commit": "3c2b94788222790c91d29f72d5ddf5cd53e147ea",
+  "author": "/root/signed_source",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/linear_ward",
+  "human_operator": "Li Botao",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-I",
+    "-B",
+    "/workspace/scratch/a15222d884fb/b08-next40p33/signed_source/verify_full_kinetic_comparison.py",
+    "--output",
+    "/workspace/scratch/a15222d884fb/b08-next40p33/reviews/signed_source_replay.json"
+  ],
+  "exit_code": 0,
+  "stdout": "{\"declared_grouped_checks\": 70, \"all_passed\": true, \"fixture_count\": 9, \"output\": \"/workspace/scratch/a15222d884fb/b08-next40p33/reviews/signed_source_replay.json\"}\n",
+  "stderr": "",
+  "python_version": "3.12.14",
+  "sympy_version": "1.14.0",
+  "declared_grouped_checks": 70,
+  "fixture_count": 9,
+  "all_passed": true,
+  "author_files": {
+    "full_kinetic_comparison.md": {
+      "sha256": "3c188e2073c8b8e4accd6740ca5c68c7fcb792fc23272641aec985300ffd29d5",
+      "byte_count": 12486
+    },
+    "author_receipt.json": {
+      "sha256": "3a4b27df10b1acc28d687ff07fb748dc76b592cb5ad293250227836915da19fe",
+      "byte_count": 1199
+    },
+    "verification_certificate.json": {
+      "sha256": "8960f84f0f4bfca508a086a0a7d00c5a8c60fe03aa4ef784dba0f16bd55bcc26",
+      "byte_count": 18975
+    },
+    "source_registry.json": {
+      "sha256": "fc3c368b58f8c7806aed3894a4be3e05d8c7512ca447cc64003a0f264b83768e",
+      "byte_count": 1886
+    },
+    "verify_full_kinetic_comparison.py": {
+      "sha256": "2df06315fdae953f98e18860b4ad6e7b6d333542abd3630d857c76066b4d58de",
+      "byte_count": 12194
+    }
+  },
+  "all_author_files_unchanged": true,
+  "replay_sha256": "8960f84f0f4bfca508a086a0a7d00c5a8c60fe03aa4ef784dba0f16bd55bcc26",
+  "dependency_checks": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_numerator_conditioning/sources/reflected_mass_full_sources.md",
+      "sha256": "8347a3cc4fe92bd884dbf5429fc74bd2540f65349e277fd62c4ccc2111280e18",
+      "git_blob": "d84d6d226d90fee9895eba210477e2a20c49d38d",
+      "matches_exact_input_tree": true
+    },
+    {
+      "path": "n1/research/stage35_20261124/sources/full_block_source_probe.md",
+      "sha256": "854d4dfb10dddf0eeb27b31caf4a5b61ec6ec7f52ae2253e0928a68cbea9cc65",
+      "git_blob": "ff60d94a8f9a5c9ef51224e83d31c4b307867a80",
+      "matches_exact_input_tree": true
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/sources/conditional_density_and_full_sources.md",
+      "sha256": "19c47cd330c32ec8ac94aec2d494fd48c3585c1e0c57f03f3726c17575c2bebb",
+      "git_blob": "2195f5cb7f72078265f789f89a6d5d365b467ab4",
+      "matches_exact_input_tree": true
+    }
+  ],
+  "replay_matches_author_certificate_bytes": true,
+  "review_sha256": "07110af5f9c6ac0e9eb40146451d901c67bf82e22ab427dd9b803dba12b43f2f"
+}

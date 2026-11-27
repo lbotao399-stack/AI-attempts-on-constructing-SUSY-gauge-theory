@@ -1,0 +1,236 @@
+{
+  "analytic_boundary": "No finite check proves arbitrary-volume heat bounds, a physical source normalization bound, critical mass tuning or milestone closure.",
+  "checks": [
+    {
+      "name": "proper_adjoint_rotation_0",
+      "passed": true
+    },
+    {
+      "name": "proper_adjoint_rotation_1",
+      "passed": true
+    },
+    {
+      "name": "proper_adjoint_rotation_2",
+      "passed": true
+    },
+    {
+      "name": "proper_adjoint_rotation_3",
+      "passed": true
+    },
+    {
+      "name": "noncommuting_link_rotations",
+      "passed": true
+    },
+    {
+      "name": "complete_color_shift_unitarity_0",
+      "passed": true
+    },
+    {
+      "name": "complete_color_shift_unitarity_1",
+      "passed": true
+    },
+    {
+      "name": "complete_color_shift_unitarity_2",
+      "passed": true
+    },
+    {
+      "name": "complete_color_shift_unitarity_3",
+      "passed": true
+    },
+    {
+      "name": "exact_complete_covariant_form",
+      "passed": true
+    },
+    {
+      "name": "complete_hermitian_kinetic_matrix",
+      "passed": true
+    },
+    {
+      "name": "all_192_spinor_color_site_coordinates_retained",
+      "passed": true
+    },
+    {
+      "name": "full_closed_walk_trace_coefficient_0",
+      "passed": true
+    },
+    {
+      "name": "full_closed_walk_trace_coefficient_1",
+      "passed": true
+    },
+    {
+      "name": "full_closed_walk_trace_coefficient_2",
+      "passed": true
+    },
+    {
+      "name": "full_closed_walk_trace_coefficient_3",
+      "passed": true
+    },
+    {
+      "name": "full_closed_walk_trace_coefficient_4",
+      "passed": true
+    },
+    {
+      "name": "full_closed_walk_trace_coefficient_5",
+      "passed": true
+    },
+    {
+      "name": "full_closed_walk_trace_coefficient_6",
+      "passed": true
+    },
+    {
+      "name": "full_closed_walk_trace_coefficient_7",
+      "passed": true
+    },
+    {
+      "name": "full_closed_walk_trace_coefficient_8",
+      "passed": true
+    },
+    {
+      "name": "full_closed_walk_trace_coefficient_9",
+      "passed": true
+    },
+    {
+      "name": "full_closed_walk_trace_coefficient_10",
+      "passed": true
+    },
+    {
+      "name": "full_closed_walk_trace_coefficient_11",
+      "passed": true
+    },
+    {
+      "name": "full_closed_walk_trace_coefficient_12",
+      "passed": true
+    },
+    {
+      "name": "antiperiodic_thermal_seam_retained",
+      "passed": true
+    },
+    {
+      "name": "full_972_coordinate_spectrum",
+      "passed": true
+    },
+    {
+      "name": "full_zero_eigenvalue_multiplicity_eight",
+      "passed": true
+    },
+    {
+      "name": "exact_kinetic_surplus_one_over_162",
+      "passed": true
+    },
+    {
+      "name": "exact_uniform_surplus_three_over_four",
+      "passed": true
+    },
+    {
+      "name": "strict_full_matrix_improvement_ratio",
+      "passed": true
+    },
+    {
+      "name": "all_eigenvalue_majorant_comparisons",
+      "passed": true
+    },
+    {
+      "name": "exact_bulk_constant_one_over_72",
+      "passed": true
+    },
+    {
+      "name": "exact_uniform_comparison_ratio",
+      "passed": true
+    },
+    {
+      "name": "exact_heat_parameter_substitution",
+      "passed": true
+    },
+    {
+      "name": "scalar_exponential_majorant_derivative",
+      "passed": true
+    },
+    {
+      "name": "near_kernel_fixture_fixed_trace_perturbation",
+      "passed": true
+    },
+    {
+      "name": "near_kernel_fixture_exact_pfaffian_ratio",
+      "passed": true
+    },
+    {
+      "name": "trace_budget_does_not_bound_relative_pfaffian",
+      "passed": true
+    }
+  ],
+  "declared_exact_checks": 39,
+  "finite_scope": "Complete 2^4 covariant kinetic matrix with all four spinors; full 972-eigenvalue 3^4 thermal-holonomy fixture; scalar identities and near-kernel normalization negative control.",
+  "full_walk_coefficients": [
+    {
+      "full_actual_trace": "192",
+      "full_periodic_comparison": "192",
+      "power": 0
+    },
+    {
+      "full_actual_trace": "0",
+      "full_periodic_comparison": "0",
+      "power": 1
+    },
+    {
+      "full_actual_trace": "1600",
+      "full_periodic_comparison": "3072",
+      "power": 2
+    },
+    {
+      "full_actual_trace": "0",
+      "full_periodic_comparison": "0",
+      "power": 3
+    },
+    {
+      "full_actual_trace": "27968",
+      "full_periodic_comparison": "122880",
+      "power": 4
+    },
+    {
+      "full_actual_trace": "0",
+      "full_periodic_comparison": "0",
+      "power": 5
+    },
+    {
+      "full_actual_trace": "639424",
+      "full_periodic_comparison": "6684672",
+      "power": 6
+    },
+    {
+      "full_actual_trace": "0",
+      "full_periodic_comparison": "0",
+      "power": 7
+    },
+    {
+      "full_actual_trace": "16727104",
+      "full_periodic_comparison": "408944640",
+      "power": 8
+    },
+    {
+      "full_actual_trace": "0",
+      "full_periodic_comparison": "0",
+      "power": 9
+    },
+    {
+      "full_actual_trace": "471975360",
+      "full_periodic_comparison": "25870467072",
+      "power": 10
+    },
+    {
+      "full_actual_trace": "0",
+      "full_periodic_comparison": "0",
+      "power": 11
+    },
+    {
+      "full_actual_trace": "13947225152",
+      "full_periodic_comparison": "1650878054400",
+      "power": 12
+    }
+  ],
+  "proof_sha256": "f29a7a0ba6fe2515f62059a5907532d651b383e5bf98a5ec8c4c5d38693c1c3a",
+  "python": "3.12.14",
+  "schema_version": 1,
+  "status": "passed",
+  "sympy": "1.14.0",
+  "verifier_sha256": "3b1b83ec40e5fb34e8adec5603ea9cf1b8cb92d21d376d586ea5aaea98030de9"
+}

@@ -1,0 +1,29 @@
+{
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/acceptance_research",
+  "input_commit": "3c2b94788222790c91d29f72d5ddf5cd53e147ea",
+  "scope": "Read-only frozen input acceptance extraction, not acceptance of new science.",
+  "inputs": [
+    {
+      "repository_path": "n1/milestones/ledger.json",
+      "git_blob": "0e5d519b107fc38cfa2737c1d87789f9413c4c0f",
+      "sha256": "19c97dad242794430eac37953b09780a9d93f515bbb5bf654c0c5debcc45e8df",
+      "bytes": 1458013,
+      "matches_frozen_tree": true
+    },
+    {
+      "repository_path": "n1/milestones/B08_refinement_1_3.md",
+      "git_blob": "8a7bf9d5e893eb5ee23648cd69c10d1bc56d7bda",
+      "sha256": "53658bb787954b7245161effb444d292d1dd7cc58554ede26dc513134a247a26",
+      "bytes": 12482,
+      "matches_frozen_tree": true
+    },
+    {
+      "repository_path": "n1/milestones/assessment.json",
+      "git_blob": "efe7d86769937538b82d1cd830a215503d104969",
+      "sha256": "8ce8b18550c245744eb0ceacec519b886a0a4e9fb87710c486727098e4ca2fb3",
+      "bytes": 15329,
+      "matches_frozen_tree": true
+    }
+  ]
+}

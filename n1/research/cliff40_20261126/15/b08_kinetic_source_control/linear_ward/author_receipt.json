@@ -1,0 +1,47 @@
+{
+  "task": "cliff40-15 / Issue149",
+  "route": "wilson_majorana",
+  "human_operator": "Li Botao",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/linear_ward",
+  "input_commit": "3c2b94788222790c91d29f72d5ddf5cd53e147ea",
+  "live_issue": "149 open, assigned to lbotao399-stack; fetched by author on 2026-11-27",
+  "command": "python3 -I -B b08-next40p33/linear_ward/verify_gauge_covariant_linear_theta_ward.py --write-certificate",
+  "exit_code": 0,
+  "declared_exact_checks": 37,
+  "python_version": "3.12.14",
+  "sympy_version": "1.14.0",
+  "files": [
+    {
+      "path": "gauge_covariant_linear_theta_ward.md",
+      "sha256": "013186e1602476ae3d9c67857b16e31028f18e055f6330c83817657c17f67605",
+      "byte_count": 15142
+    },
+    {
+      "path": "verify_gauge_covariant_linear_theta_ward.py",
+      "sha256": "e963c3c8749d6ea81b0ac3f4dc2e02a84b317bfcef5db82ffcca1272aef2b3c2",
+      "byte_count": 10736
+    },
+    {
+      "path": "gauge_covariant_linear_theta_ward_certificate.json",
+      "sha256": "e1949e900f48563ef70a9084b37335d830334f03607d0eeb91f664906b09ba35",
+      "byte_count": 2967
+    },
+    {
+      "path": "source_registry.json",
+      "sha256": "42bfd45b867a3c49d34ef1f8d0a3972b408a6ae2a93029df93e9b01ff5a59998",
+      "byte_count": 6839
+    }
+  ],
+  "development_history": [
+    "First verifier execution stopped at a structural SymPy equality on rational complex SU(2) matrices. The equality was changed to exact simplify(matrix difference)==0; fixture values and theorem were unchanged.",
+    "Second execution stopped at structural equality of two polynomial representations of the same moment exponent. The assertion was changed to exact expand(difference)==0; the claimed exponent was unchanged.",
+    "Third execution passed all 37 declared exact checks and wrote the frozen certificate."
+  ],
+  "proof_scope": "Complete raw-tag polynomial after all gauge integrations, invariant scalar gauge spectator, fixed physical xi, narrow signed mass tube and theta disk.",
+  "excluded_claims": [
+    "No cancellation of absolute gauge-L1 or fixed coarse-field conditional norm.",
+    "No arbitrary gauge-spectator or gauge-invariant dressed-gluino linear cancellation.",
+    "No fixed nonzero theta limit, actual tuning-domain inclusion or B08 closure.",
+    "No new score credit and no formal verification."
+  ]
+}

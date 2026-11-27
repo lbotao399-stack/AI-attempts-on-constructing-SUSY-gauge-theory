@@ -1,0 +1,32 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/signed_source",
+  "input_head": "3c2b94788222790c91d29f72d5ddf5cd53e147ea",
+  "command": "python3 -I -B b08-next40p33/signed_source/verify_full_kinetic_comparison.py --output b08-next40p33/signed_source/verification_certificate.json",
+  "exit_code": 0,
+  "python_version": "3.12.14",
+  "declared_grouped_checks": 70,
+  "all_passed": true,
+  "files": [
+    {
+      "path": "full_kinetic_comparison.md",
+      "byte_count": 12486,
+      "sha256": "3c188e2073c8b8e4accd6740ca5c68c7fcb792fc23272641aec985300ffd29d5"
+    },
+    {
+      "path": "verify_full_kinetic_comparison.py",
+      "byte_count": 12194,
+      "sha256": "2df06315fdae953f98e18860b4ad6e7b6d333542abd3630d857c76066b4d58de"
+    },
+    {
+      "path": "verification_certificate.json",
+      "byte_count": 18975,
+      "sha256": "8960f84f0f4bfca508a086a0a7d00c5a8c60fe03aa4ef784dba0f16bd55bcc26"
+    },
+    {
+      "path": "source_registry.json",
+      "byte_count": 1886,
+      "sha256": "fc3c368b58f8c7806aed3894a4be3e05d8c7512ca447cc64003a0f264b83768e"
+    }
+  ],
+  "limits": "No normalized critical-domain estimate, actual tuned mass, physical Ward limit or B08 completion is claimed."
+}

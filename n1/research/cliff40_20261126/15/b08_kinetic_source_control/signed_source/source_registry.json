@@ -1,0 +1,29 @@
+[
+  {
+    "path": "n1/research/cliff40_20261126/15/b08_numerator_conditioning/sources/reflected_mass_full_sources.md",
+    "published_ref": "f8a66b7bac4860f046683220c4a23f2fb3bf5db2",
+    "input_head": "3c2b94788222790c91d29f72d5ddf5cd53e147ea",
+    "byte_count": 14765,
+    "sha256": "8347a3cc4fe92bd884dbf5429fc74bd2540f65349e277fd62c4ccc2111280e18",
+    "git_blob_sha": "d84d6d226d90fee9895eba210477e2a20c49d38d",
+    "verification": "Read complete local bytes of the previously published dependency; these hashes are independently checkable against the immutable cited tree. No fresh connector content fetch is claimed by this author."
+  },
+  {
+    "path": "n1/research/stage35_20261124/sources/full_block_source_probe.md",
+    "published_ref": "30810e06fc34b9fec1fdde22d1fe6f96723cf292",
+    "input_head": "3c2b94788222790c91d29f72d5ddf5cd53e147ea",
+    "byte_count": 20912,
+    "sha256": "854d4dfb10dddf0eeb27b31caf4a5b61ec6ec7f52ae2253e0928a68cbea9cc65",
+    "git_blob_sha": "ff60d94a8f9a5c9ef51224e83d31c4b307867a80",
+    "verification": "Read complete local bytes of the previously published dependency; these hashes are independently checkable against the immutable cited tree. No fresh connector content fetch is claimed by this author."
+  },
+  {
+    "path": "n1/research/stage35_followup_20261124/sources/conditional_density_and_full_sources.md",
+    "published_ref": "30810e06fc34b9fec1fdde22d1fe6f96723cf292",
+    "input_head": "3c2b94788222790c91d29f72d5ddf5cd53e147ea",
+    "byte_count": 20024,
+    "sha256": "19c47cd330c32ec8ac94aec2d494fd48c3585c1e0c57f03f3726c17575c2bebb",
+    "git_blob_sha": "2195f5cb7f72078265f789f89a6d5d365b467ab4",
+    "verification": "Read complete local bytes of the previously published dependency; these hashes are independently checkable against the immutable cited tree. No fresh connector content fetch is claimed by this author."
+  }
+]

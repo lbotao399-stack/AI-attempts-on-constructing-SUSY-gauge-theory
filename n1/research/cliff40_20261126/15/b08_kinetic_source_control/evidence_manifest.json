@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "input_commit": "3c2b94788222790c91d29f72d5ddf5cd53e147ea",
+  "additional_credit": "0",
+  "accepted_map": "1.3.0",
+  "accepted_wilson_score": "1008/25 = 40.32",
+  "target_40p33_established": false,
+  "evidence": [
+    {
+      "path": "linear_ward/gauge_covariant_linear_theta_ward.md",
+      "kind": "proof",
+      "attach_to": [
+        "B08",
+        "B08.5",
+        "E07"
+      ],
+      "scope": "Exact degree-one theta Ward cancellation for fully gauge-integrated raw adjoint block sources with pointwise invariant scalar spectators; complete physical-test-spinor vanishing on the previous narrow mass and shrinking theta domains. Does not cover clover-dressed gauge-singlet currents, arbitrary spectators, absolute norms or fixed coarse gauge data; no theta-zero credit.",
+      "sha256": "013186e1602476ae3d9c67857b16e31028f18e055f6330c83817657c17f67605",
+      "git_blob": "c2bd1b01a632345703d20075eb4fd88a0f73580e",
+      "byte_count": 15142
+    },
+    {
+      "path": "scope/linear_ward_analytic_review.md",
+      "kind": "review",
+      "attach_to": [
+        "B08",
+        "B08.5",
+        "E07"
+      ],
+      "scope": "Distinct internal AI analytic review and read-only replay of all 37 declared exact grouped checks, accepting only the explicit raw-adjoint and complete-gauge-integration scope.",
+      "sha256": "4932512e8df4e80778d746c6802f2c6c47b99f3576f43586023c8dec14171552",
+      "git_blob": "8036676211dc4c194b4090dbeccd2a9ed350502a",
+      "byte_count": 6834
+    },
+    {
+      "path": "signed_source/full_kinetic_comparison.md",
+      "kind": "proof",
+      "attach_to": [
+        "B08",
+        "B08.5",
+        "C14"
+      ],
+      "scope": "Complete pointwise source norm bounded by the full absolute-Hermitian-kinetic comparison, itself no larger than the prior reflected-mass probe. All source coefficients and kernels retained; the original-normalized critical-domain integral remains unbounded by this theorem.",
+      "sha256": "3c188e2073c8b8e4accd6740ca5c68c7fcb792fc23272641aec985300ffd29d5",
+      "git_blob": "53369ce597d1efc9c92486d8e43b3d4755b907f7",
+      "byte_count": 12486
+    },
+    {
+      "path": "reviews/signed_source_review.md",
+      "kind": "review",
+      "attach_to": [
+        "B08",
+        "B08.5",
+        "C14"
+      ],
+      "scope": "Distinct internal AI review of positive orientation, noncommuting source Grams, complete kinetic blocks, all kernels and normalized scope, with 70 exact grouped checks replayed.",
+      "sha256": "07110af5f9c6ac0e9eb40146451d901c67bf82e22ab427dd9b803dba12b43f2f",
+      "git_blob": "abaec4b14e38138403d24f05c8dbb2ed401a455e",
+      "byte_count": 8352
+    },
+    {
+      "path": "kinetic_budget/full_kinetic_reflection_budget.md",
+      "kind": "proof",
+      "attach_to": [
+        "B08",
+        "B08.5",
+        "C14"
+      ],
+      "scope": "Gauge-uniform complete kinetic-reflection trace budget 8 exp(2)|m|(1+N sqrt(pi|m|/24))^4, retaining all thermal walks and spinor/color coordinates. No relative Pfaffian or original physical partition-ratio control follows from the trace alone.",
+      "sha256": "f29a7a0ba6fe2515f62059a5907532d651b383e5bf98a5ec8c4c5d38693c1c3a",
+      "git_blob": "827c6414bbd730e5a1d6b7727d2b5e5f691d445c",
+      "byte_count": 9384
+    },
+    {
+      "path": "scope/kinetic_budget_analytic_review.md",
+      "kind": "review",
+      "attach_to": [
+        "B08",
+        "B08.5",
+        "C14"
+      ],
+      "scope": "Distinct internal AI analytic review of the full heat-trace proof and constants, with 39 exact finite checks independently replayed and the normalized-kernel boundary retained.",
+      "sha256": "417fa3d3e3c1d1e7a85ea479715d056cfb3500adea5e04c8c5ab4ade64fa9e55",
+      "git_blob": "2a9a9bec68d859d7d05357682c33df185adb7b2f",
+      "byte_count": 6775
+    },
+    {
+      "path": "scope/continuation_scope_review.md",
+      "kind": "review",
+      "attach_to": [
+        "B08",
+        "B08.5",
+        "C14",
+        "E07"
+      ],
+      "scope": "Separate comparison with unchanged original acceptance: no new complete atomic gate and no new subdivision; original Wilson score remains 1008/25=40.32, native25/26, general theta unassessed.",
+      "sha256": "2f12a7205cab2d12df88fa0217e08c4052c93743c08d41cfafffff7f1aa26242",
+      "git_blob": "6479bc270a02c72a76aa979a2876d8de18fecd03",
+      "byte_count": 8463
+    },
+    {
+      "path": "verification_manifest.json",
+      "kind": "certificate",
+      "attach_to": [
+        "B08",
+        "B08.5",
+        "C14",
+        "E07"
+      ],
+      "scope": "Frozen proof, exact finite certificate, dependency and separately attributed review/replay inventory: 146 declared exact grouped checks. It does not assert arbitrary-volume formal verification or gate closure.",
+      "sha256": "569164ae37966ef31fcad5348d0b1fe7259734eed96c075ec62f38f232682db8",
+      "git_blob": "e24a1ab7bc72bfcc98fc61ad206b67dceace0f3b",
+      "byte_count": 10004
+    }
+  ]
+}
