@@ -1,0 +1,7 @@
+# Open-word truncation and ordered direct contact
+
+Pinned supplier `a9013875`, `conditional_measure/operator/open_covariance_supplier.md` L50–77, L103–155, L208–233, L260–377; crosswalk #156 `99659dfc`, `cliff40_20261126/10/README.md` L596–615. In the positive row majorant with a=81 exp(kappa) rho^s<1, p=qr and lower omitted order N, the tail of the complete nonnegative majorant is at most C a^N (N+2)^p p!/(1-a)^(p+1). Expand n=N+j, use (N+j+2)^p<=(N+2)^p (j+1)^p and the negative-binomial majorant. The coefficient C retains the original prefactor separately from this geometric sum. The packet must still account for anchor/origin conversion, the true normalization and all contact/mark paths.
+
+For an ordered same-link derivative of the bare open-word coefficient, allocate half of the per-link radius to each direction. If the literal link is read, Cauchy gives 4 M_w a_e b_e/s0^2. The direct diagonal bill is the sum over shared links read by both directions, not the all-link-pairs bill. Distinct links do not incur this same-link half-radius factor; inverse occurrences reverse the matrix order. This is a kinematic direct-jet bound, not a bound on differentiation of the physical measure or the #156 signed denominator.
+
+Run `python3 check_contact_jet.py` and `python3 check_truncation.py`. Parent replay verified noncommuting forward/reverse ordered products, exact inverse-pair cancellation, same-link bill 32768 versus all-pair 184320, and a finite tail 65/108 under envelope 50/27. The fixtures are not a physical marked admission.
