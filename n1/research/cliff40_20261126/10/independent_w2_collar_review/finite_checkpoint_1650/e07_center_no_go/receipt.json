@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "native_e_plaquettes": 4,
+  "unique_link_per_incident_plaquette": true,
+  "n": 80,
+  "weighted_K_form_ratios_strict_lower": {
+    "1/2": "43046721/16",
+    "1": "43046721/4",
+    "-1": "43046721/4"
+  },
+  "actual_adjacent_mass_certified": false
+}
