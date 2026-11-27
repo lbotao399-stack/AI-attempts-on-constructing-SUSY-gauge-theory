@@ -397,3 +397,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [Original noncommuting sheet, cap complement and matched cut evidence](native_sheet_2640/README.md): B08 true full dimensional radius .016 on one whole marked sheet with D-safe negative bracket, isolated native normalization pole; C14 cap+complement strict on true fiber; C15 coupled odds; C16 actual directed far bound; E07 three-body band. No full physical milestone.
 
 - [Original four-link weighted resummation and source-sector checks](native_four_link_2646/README.md): C14 signed actual four-link full/cap/complement; B08 coherent adjoint proposal; C15 weighted broad expectation; C16 near true Haar value/non-Haar mixed; E07 exact 109-sector physical center variance. No ambient acceptance.
+
+- [Directed five-link, seven-star, near mixed Haar, and one-link inverse heat](native_directed5_near720_inverseheat/README.md): actual native conditional certificates and independent CPU replays; no whole-system proof claim.

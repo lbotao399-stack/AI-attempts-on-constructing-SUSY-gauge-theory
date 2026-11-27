@@ -1,0 +1,49 @@
+support spectral norm 0.268686567471388
+support row col 0.3264929864642574 0.32649298646425756
+raw I moments [0.002380396344231899, 0.004612809386590298, 0.00656458785937191, 0.00813152079661861, 0.009246912932990972, 0.009885552961680172, 0.010062391825697311, 0.009826606673674458] [1.0, 0.9689162474492768, 0.9394427345344202, 0.9114626862380752, 0.8848702150283405, 0.8595690802679339]
+3 radial nodes and positive mass [(0.9861934184363835, 0.6399205325728594), (0.9419702417440975, 0.3446425617909249), (0.8543028615252907, 0.015436905636215706)] max EXACT moment residual 8.020378234766266e-35
+radial coefficient amplification 1357/16 full finite moment replacement cap <1e-17 by bounded Dirac/cofactor
+verified repair-negative retained bins 72 [2, 3, 4, 8, 9, 10, 13, 14, 15, 19, 20, 21, 25, 26, 27, 31, 32, 33, 37, 38, 39, 43, 44, 45, 49, 50, 51, 55, 56, 57, 61, 62, 63, 67, 68, 69, 73, 74, 75, 79, 80, 81, 85, 86, 87, 91, 92, 93, 97, 98, 99, 103, 104, 105, 109, 110, 111, 115, 116, 117, 121, 122, 123, 127, 128, 129, 133, 134, 135, 139, 140, 141]
+native low marked bin 2 normalized positive repair coefficient 0.005138705916431799 relative-to-original ratio 0.008704134406537936
+native low marked bin 3 normalized positive repair coefficient 0.009598624464032186 relative-to-original ratio 0.025496525636248327
+native low marked bin 4 normalized positive repair coefficient 0.0030678533832795485 relative-to-original ratio 0.014341972368903097
+raw spatial spin all error at absolute spectral coefficient cap 1e-26: 2.368435106088e-09
+proposed nodes [('0', '-1/4'), ('0', '-1/8'), ('1/8', '-7/8'), ('1/8', '-3/4'), ('7/8', '-3/8'), ('7/8', '0'), ('7/8', '1/8'), ('7/8', '3/8'), ('1', '0')]
+original paired remote coordinates [0 3 3 3] [0 3 3 4] [0 3 3 0] [0 3 3 1]
+actual remote pair (both links active) Pf cross contrast -0.00024861373337881076
+remote true positive multiinput moments Z_B E(e_s²+e_t²) cap, || M || upper 0.9860622278714909 0.482311744088515 0.07857859844594273
+direct true 108 x 108 with both remote links: Q/P -8.202996594211245e-08 0.7502051946072339 vs no remote -8.201103270500237e-08 0.7760382730540888
+completed q row 0
+completed q row 1
+completed q row 2
+completed q row 3
+completed q row 4
+completed q row 5
+completed q row 6
+completed q row 7
+completed q row 8
+true five link centered and remainder budgets [-8.44223910e-14  2.32589248e-03  1.68239715e-16  2.82198898e-10
+ -8.44021661e-14  2.32589117e-03] live source/density ranges [2.34493108e-11 1.20281435e-06 1.29866165e-11 4.06940129e-06
+ 7.81391974e-05 1.69723209e-06 3.31383061e-03]
+actual five-link ratio -4.2682885312991366e-11 -2.991066726442044e-11 center -3.629677284588492e-11 N/Z radii 1.4853357449451004e-14 1.2539139867551124e-09
+actual native uncut five-link denominator interval in common bare Wilson normalization scale 0.002293472089640896 0.002293477353586312
+real 141.35
+user 138.41
+sys 2.62
+           417349632  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               81785  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+               28137  involuntary context switches
+       2343497121164  instructions retired
+        612177871217  cycles elapsed
+           220791624  peak memory footprint

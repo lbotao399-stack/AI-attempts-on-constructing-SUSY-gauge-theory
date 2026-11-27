@@ -1,0 +1,14 @@
+C14 and E07 require Python with numpy/scipy and, for E07, mpmath. Independent C14:
+  cd c14_five
+  OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 python -B -W error e07_two_remote_moment_five.py legacy 2
+  OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 python -B -W error e07_two_remote_error_audit.py legacy 2
+Independent C15:
+  cd c15_odds
+  python3 -B -W error verify_c15_native_black_tangent_lower.py
+  python3 -B -W error verify_c15_seven_wilson_star.py
+  OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 python -I -B -W error verify_c15_seven_weighted_strict.py
+Independent C16: regenerate degree-19 group counts, raw directed values and both jet intervals using the Clang flags in the two proof notes; node, raw and result bytes compared to the supplied payload. No precomputed matrix dependency.
+Independent E07:
+  cd e07_gram/e07_AP_native_single_edge_inverse_heat
+  shasum -a 256 -c SHA256SUMS
+  OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 python -B -W error check.py

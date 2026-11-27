@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "/private/tmp/susy-directed-verify.BWdZUL/c15_odds/verify_c15_seven_weighted.py", line 5, in <module>
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'
+        0.02 real         0.01 user         0.00 sys
+            11960320  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                1889  page reclaims
+                  31  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  12  voluntary context switches
+                  22  involuntary context switches
+           341762952  instructions retired
+           108333486  cycles elapsed
+             7700744  peak memory footprint

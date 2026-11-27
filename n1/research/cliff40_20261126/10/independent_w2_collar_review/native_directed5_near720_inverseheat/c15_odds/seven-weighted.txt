@@ -1,0 +1,7 @@
+strict interpreter 3.10.9 NumPy 2.2.6 macOS-26.5.1-arm64-arm-64bit
+residual 18475/11399736556781568 matrix projected inverse error 5.148127031056805e-08
+PASS exact compressed Wilson lift norm <2/5
+residual 1519/949978046398464 matrix projected inverse error 5.079299568178806e-08
+PASS exact compressed Wilson lift norm <2/5
+PASS shared-tag exact incidence and multiplicity, native Wilson conditional Kbar floor, both weighted odds bounds
+PASS actual seven-star original weighted joint bounds and revised .99 threshold

@@ -1,0 +1,17 @@
+# Improved native complementary Kbar lower via finite exact supporting bound
+
+Scope: actual all-T two-link neighboring diagnostic N6→2 AP m=−1/2592, Wilson β=8 and independently original fixed-output noise z=log2. Keep same fixed marked V, all fundamental native shared tags, genuine 16-center gauge Haar and varying lifted Pf. Same pinned source as c15_native_black_log_lower.md (ad31196115833da25e046d04c92992846ca66d482e6959c2963fda6cdfdf3a8e) and original cross_attn upstream. This is NOT exact probability or an ambient/whole seven-star sign.
+
+The previous analytically proved local log Bessel lower is f(u)=log Z(sqrt(u))≥u/8−u²/384 at all true local s. Improve it near the radius-weighted mean relevant to the exact fourth-moment inequality by the verified supporting bound
+     f(u) ≥ (239/2000) u − (1337/10^6) u²     for 0≤u≤31.
+For u≤1 this follows directly by subtraction from the previous analytic lower. On u∈[1,31], use subintervals [i/1024,(i+1)/1024]. Z(sqrt(u)) increases, and the target exponent a u−b u² also increases on that domain. Verify the even stronger inequality comparing a positive Bessel series lower on the left endpoint with positive exponential series upper on the right endpoint. All terms rounded in rigorous dyadic integer arithmetic at scale 2^78; exponential positive tail costs at most twice next term (ratio bound exact). No floating acceptance or extrapolated numerical curvature. Actual black local u≤(8z)^2<31, so one finite replay covers every genuine local tag radius. This is a global bound for actual Black integrals, not assigning a single typical radius.
+
+With original 16-center disintegration and full native tag prior, fix the true label outcome first, so white Haar points independent under the exact conditional reference, not after summing native edges. For its actual each black field u_b=z²||Σ M g||² use the previously proved E u_b²≤22 z² E u_b (all signed matrices retained; they need not commute). Jensen in the exact black product and then the original shared tag/white law now gives
+     Kbar(q,r) ≥ exp[(4a z²−88b z^4) E(H²|q,r)],
+with coefficient >.20249. Reuse exact actual physical event H2 bounds 24.943 on A' and 23.16 on complement, and actual coupled Wilson conditioning (ν(A')>.84, ν(A^c)>.1161). Another Jensen and positive finite exponential sums certify
+      E_ν[Kbar|A']>156,    E_ν[Kbar|A^c]>108.
+The previous exact complete conditional upper estimates 7700 and 8563 remain unchanged; no estimate of actual K from that scalar comparator is assumed. Same original positive lift .78 to 25/24 and matched A/A^c raw numerator bounds then give
+            .066 < Pr_native(A) < .99863.
+The latter bound is still above .99. With the existing checked Wilson/Pf units, reaching .99 just from these positive raw mass boxes requires E_ν[Kbar|A] upper below 1051.608 if the complement floor stays 108, or a complementary conditional mean floor exceeding 790.789 if the A upper stays 7700. Exact replay checks thresholds lie between 1051/1052 and 790/791. A tighter actual joint ratio, rather than independent intervals, could also pay the gap. This calculation identifies a quantitative target, not a claim that either required expectation has been evaluated.
+
+Run python3 -I -B verify_c15_native_black_tangent_lower.py (stdlib, exact directed arithmetic). Prior source pins/actual raw event masses in cross_attn unchanged. No samples, GPU, Git writes or publication.

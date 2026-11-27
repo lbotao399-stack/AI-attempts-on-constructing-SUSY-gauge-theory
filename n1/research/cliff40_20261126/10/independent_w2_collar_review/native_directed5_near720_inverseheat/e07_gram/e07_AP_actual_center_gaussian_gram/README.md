@@ -1,0 +1,9 @@
+# Original N6 magnetic v: actual Gaussian coefficients for all 109 center sectors
+
+Freeze the actual native N6 deterministic nonflat spatial deck from e07_AP_actual_clover_center_sectors/check.py (pinned via argv). Keep β8 and original zero bare mass (a=1/4). Build original adjoint shifts and Kato transfer matrices B,P directly; the positive one-particle Cholesky yields A_s^-1 on 109 spin/color source columns and Q=A_s^-1P† M. The source columns use the original native upper magnetic row γ_jγ_k and conjugated coefficients for l†, normalized by sqrt486; all entries use actual clover leaves and native N6 geometry. The squeezed three-particle coefficient per sector is omega(Q) wedge (F00 A_s^-1 phi_e); evaluate its squared norm through the wedge identity. F00 computed from .5(log det B +1296 log(.25)+log det A_s). No Fock matrix or enumeration of three-particle components.
+
+Actual conditional normalized coefficient: E_W(||v||²|exterior,projective)/F00² = .39607389217614114; positively split into .37866291047223655 mean and .017410981703904597 covariance. Haar-center counterpart .447193566245694, true local Wilson-vs-uniform-center ratio .8856878141188036. Retains product cosh in the analytical outer measure from prior packet; neither outer projective nor exterior measure is evaluated. Four active signs independently enumerated validate actual v conditional Gram at absolute residual 5.55e-17. Fixed-field numeric result, not interval-certified and not a global lower bound. Physical thermal normalization and nonzero D/I at useful scale remain unmeasured.
+
+Replay 2 CPUs, Mac measured .52 s elapsed / 348946432 B maximum RSS:
+  OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 python -B -W error check.py 7baed7503142b7dfd55cd11777357ad70e1354b21f41d0d8df6b6f77daac5f53
+No samples, GPU or publishing.
