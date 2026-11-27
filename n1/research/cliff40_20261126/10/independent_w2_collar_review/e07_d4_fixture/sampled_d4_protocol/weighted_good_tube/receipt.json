@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "scope": "same measured N6 and exact normalized local product perturbations only; no solve",
+  "field_specific_directed_upper": {
+    "B_source": 1.158863,
+    "B_sink_t3": 17.601929,
+    "DeltaF_t2": 31.448084,
+    "DeltaF_t3": 30.786393,
+    "X_cache_fro": 1.016034
+  },
+  "weighted_actual_row_bounds": {
+    "BB": 20.398224246727,
+    "D4_B": 54.09092453973825
+  },
+  "local_product_radius": "1/536870912",
+  "same_field_tube_floors_BBneg_D4": [
+    0.013400019145904458,
+    0.001419554092650452
+  ],
+  "next_dyadic_radius_formula_fails": [
+    0.012437470203898848,
+    -0.001135383159449841
+  ],
+  "rho_improvement": 8388608,
+  "exact_gauge_only_upper_power_of_two": -191808,
+  "haar_log10_upper_approx": -133293.5396999541,
+  "gauge_only_log10_upper_approx": -79260.35743947912,
+  "weighted_ensemble_good_mass": "not bounded: Wilson-gauge-only bound is not Pf/envelope reweighting"
+}
