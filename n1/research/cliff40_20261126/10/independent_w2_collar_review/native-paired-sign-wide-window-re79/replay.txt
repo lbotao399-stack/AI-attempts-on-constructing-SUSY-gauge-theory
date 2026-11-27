@@ -1,0 +1,12 @@
+C14: warning-strict original source tree with pinned October input; run e07_marked_num_ports_t1.py ORIGINAL_ARCHIVE then e07_marked_pair_positive_complement.py.
+C15: one BLAS thread, python3 -I -B -W error verify_windows8_wider.py; python3 -B -W error verify_wider_window_mark.py.
+C16: restore csv.txt files to .csv and use original axial tree; recompile both native kernels from note then exact Fraction/interval certificate. JSON and both raw outputs reproduced byte for byte.
+Pressure: python3 -B -W error cover.py; byte-identical original check.out.
+B08 signed: native conditional geometry, actual holonomy, radial and gate checks, plus both real orientations; see commands in original proof.
+E07: separately python3 -B -W error check.py; check stdout and direct SHA.
+81776dbe4980af8a112507db88c16cf157ac30c721d5d418358106021231e9e1  c14/independent.out
+42a5058cbac54835751cda736c110086c98039c3ea5b439a3e7f520a02aef14b  c15/independent.out
+3560be508b2e3eb93c48b22fbf22bc8ccabce731c2083503b06136b0a6bd5902  c16/independent.json
+d094e8fb8d08a869031c1c52f8b3210f53272662217631a0b7ef91b85f86d6a3  pressure/independent.out
+25dd25b5d695b652eb49745310afb298f33b778df60531340a375a101ef08e80  e07/independent.out
+c10583d05ecbb7f62f401d8c0b7e9b620fdde337e9067d0af980d4911ea525cd  b08/independent-check.out

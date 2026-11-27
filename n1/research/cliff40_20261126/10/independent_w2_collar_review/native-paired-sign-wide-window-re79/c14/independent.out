@@ -1,0 +1,10 @@
+actual full exterior 4234 busy+941 quiet; gauge tree excludes marked e; residual 804 quiet 3075 ordinary busy, 1 marked
+source perturbation bound 6.869356006535386e-11 Pf log 2.3794033829764596e-07 Wilson log 1.392e-13 weighted positive P*abs H*W upper 0.00016231747524073057
+physical all-link collar raw N drift 1.7020906273193876e-14 raw N upper -1.3769647884142078e-14 true D_upper 0.002300002934102292 ratio upper -5.986795790552534e-12
+literal full-coordinates AP mass >10^-398014 with all 5175 links independently moved
+tube true Haar lower 4.4444444444444446e-39 original positive AP whole quotient collar probability >10^-334497 negative signed mass magnitude >10^-334509
+t1 theta genuine paired cofactor drift and full exterior collar drift 7.343421715236173e-16 7.831393643376406e-16 raw N bounds 8.378106634138743e-15 5.478294863586126e-14 true D bounds 0.0022264675194437105 0.0022335440113940416
+t2 theta genuine paired cofactor drift and full exterior collar drift 7.434743989072867e-16 7.867326495644762e-16 raw N bounds -1.0593606704847176e-13 -5.605815045152824e-14 true D bounds 0.0022264826607130946 0.002233529509653452
+uniform conditional signs of distinct rooted Haar collar pieces 3.75103718189535e-12 -2.5098459728981173e-11
+same-law t1/t2 physical AP mass ratio lies 0.9968361439708424 1.0031735889767208 matched joint integrated signed ratio relative t2 probability <= -5.708853301122373e-13
+strict positive t1 complement component within original uncut AP >10^-209391 and true matched union negative magnitude >10^-209392

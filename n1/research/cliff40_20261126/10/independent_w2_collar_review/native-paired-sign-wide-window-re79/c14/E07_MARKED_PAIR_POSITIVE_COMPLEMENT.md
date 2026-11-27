@@ -1,0 +1,24 @@
+# Genuine positive t1 complement and quantitative original-AP comparison with t2
+
+At actual t1 and t2 fixed exteriors use the same central marked move e=U0(5,0,0,1) in color2, with physical q=w exp(theta e2), and identical true three-dimensional marked tube: theta between 1e-6 and 5e-6, two transverse coordinates each <1e-18/3. Open all other coordinates by real chord cap 1e-18 on 3075 ordinary busy rooted coordinates and 5e-15 on 804 quiet rooted coordinates; actual frozen exterior tree excludes e. Haar and the exterior corrective chart are those in E07_MARKED_POSITIVE_HAAR_COLLAR; all original nine Haar coordinates remain integrated. The signs below prove the two original physical collars are disjoint after gauge quotient. They are not complements exhausting the whole field space.
+
+## New genuine t1 native replay and uniform sign bracket
+
+Reran the actual t1 original AP residual/Fourier and literal signed D4 x B0 projection on 252 native columns under strict warnings. Correctly changes the negative U1 time sheet from t2 to t1 in the canonical direct residual, not just its label. t1 projected active connector <.044 and P48 all-active inverse cap .458964913; its actual uniform source bounds g0<1.497806e-4, left arm <.328642, right arm <.000269238 (the distinct t2 control remains separately pinned). Native nonflat t1 Pf/Green source relative replay passes real reflection: fixed field g(+.001)−g(−.001) is nonzero, actual reflected counterpart agrees. Old exact y-axis/color/spin proof applies to both true exteriors and gives zero integrated first derivative. The same 48-port two genuine marked-rank16 derivatives, true q24 original Pf bound and uncut AP conditioning are used for each, with its own measured t1/t2 parameters. Off-section all real exterior derivative and physical Pf drift are separately bounded on the same chart.
+
+Raw physical intervals in original same-anchor bare conventions:
+* t1 N in [8.37810e-15,5.47830e-14], D in [.00222646751944,.00223354401140], hence signed conditional ratio >3.75103e-12.
+* t2 N in [−1.05937e-13,−5.60581e-14], D in [.00222648266071,.00223352950966], hence signed conditional ratio <−2.50984e-11.
+
+This is a true positive-mass complement to the negative regime and hence a direct countercertificate to declaring the original outer integrand nonpositive everywhere. It is not an isolated positive field or synthetic surrogate.
+
+## Quantitative match in the original AP law
+
+Identify equal-Haar residual boxes in their literal physical representatives (with each frozen anchor's tree held fixed): on an ordinary edge left-multiply by the target anchor times the inverse source anchor; on the marked edge use the identity because both physical centers are I. Compose with each anchor's fixed endpoint gauge frames to obtain the corresponding quotient map. It is a product of Haar-preserving left/right isometries; the marked tube transfers the same physical theta and transverse coordinates, not a possibly rotated chart in an arbitrary gauge. The ratio of physical pointwise uncut marginal densities is exactly phi1/phi2 × W_*1/W_*2 × D_bare1/D_bare2; fixed original h48^8 cancels and the two actual signs are not normalized by distinct Z values. The actual original anchor inactive Wilson histograms agree; at central marked angles each inactive log is even and moves by ≤20 theta², and real transverse plus remaining all-link change costs ≤40r+8·7722·4R per anchor. Genuine archived native rank24 point Pf log phi1/phi2 is 1.851621e-6 ±2e-7 (lower positive). Thus the local physical t1/t2 marginal ratio is in [.99683614,1.00317359]. Integrating this over equal-Haar mapped regions gives the same actual probability mass ratio, so the positive collar is comparable in mass to its negative partner, not negligible by construction.
+
+For the joint signed integral, do not compare merely the separate normalized upper/lower ratios. Its uniform relative upper against t2 physical probability is
+    [(phi1/phi2)(W_*1/W_*2) N_bare1 + N_bare2]/D_bare2
+    < −5.70885e-13.
+The actual positive/negative pair therefore has negative combined signed mass, while the t1 portion is strictly positive. Using exact analytic native φ/Z and fixed physical prefactors, each collar AP probability exceeds 10^-209379. The nonzero positive signed component exceeds 10^-209391; the negative joint magnitude exceeds 10^-209392. No global sign: the much greater unpaired exterior remains, and any known-normalized complementary positive integral greater than this pair's actual deficit can reverse this pair's contribution to the total. No assertion that the paired tube dominates.
+
+Exact replay e07_marked_pair_positive_complement.py, plus original t1 native CPU e07_marked_num_ports_t1.py /tmp/susy-near-zero-archive.FvCEaK, all warning-strict. File e07_marked_pair_positive_complement.json records the exact rational values. Local only.

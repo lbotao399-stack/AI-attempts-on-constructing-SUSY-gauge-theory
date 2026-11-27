@@ -1,0 +1,44 @@
+{1: 340, 4: 5834, 2: 10982, 3: 340}
+{
+  "active_exact_integrations": 2916,
+  "prior_p_bound": 4.425607701056677,
+  "improved_p_bound": 4.425620554430101,
+  "delta_p": 1.2853373424402452e-05,
+  "certificate_tilt": "25/16",
+  "adjoint_plaquette_lower": 0.5462387274527735,
+  "B_upper": 7.361285278547787,
+  "unclosed_adjoint_gate": 1.3517
+}
+{
+  "lower_true_fluctuation_correction": 0.11290099504275279,
+  "upper_true_fluctuation_correction": 0.12989463029956724,
+  "variance_uses_true_staple_rosters": true,
+  "corrected_native_p0_lower": 4.538521549472854,
+  "adjoint_plaquette_lower": 0.6184953642801353,
+  "B_upper": 7.144515325045965,
+  "reaches_point_one": true
+}
+{
+  "s": "25/16",
+  "cube_factor_upper": 1.164023004832882,
+  "native_cube_aux_pressure_upper": 3.3956337778728143,
+  "chi2_lower": 0.7314481738240256,
+  "B_upper": 6.805656829165108,
+  "native_variable_link_multiplicity": 4
+}
+3/4 3.8864152359385686 1.1735147654419085
+7/8 3.7128168905738863 1.2042679079384155
+15/16 3.6338899831033324 1.2081720820444455
+1 3.5602516249790463 1.2062996850409538
+17/16 3.4919367390961686 1.1996372432224294
+{
+  "graph_cover": "three axis \u00d7 two checkerboard phase",
+  "native_link_multiplicity": 6,
+  "native_face_multiplicity": 5,
+  "tube_measure_gamma": "6/5",
+  "tilt": "15/16",
+  "aux_pressure_upper": 3.6338899831033324,
+  "chi2_lower": 1.2081720820444455,
+  "B_upper": 5.3754848206747425,
+  "residual": 0.13455742308333235
+}

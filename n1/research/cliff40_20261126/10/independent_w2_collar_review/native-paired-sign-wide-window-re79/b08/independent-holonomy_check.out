@@ -1,0 +1,5 @@
+40824 disjoint original link center coordinates; 244944 Wilson plaquettes; exact common factor [(1+exp(-96))/2]^40824
+thirty promoted coordinates belong to exact disjoint-plaquette center family
+disjoint temporal plaquettes 36 bad-to-good injective spatial matching [((15, 21, 19), (16, 21, 19)), ((17, 17, 17), (18, 17, 17)), ((19, 23, 17), (20, 23, 17)), ((21, 15, 21), (22, 15, 21))]
+disjoint temporal plaquettes 36 bad-to-good injective spatial matching [((15, 21, 19), (16, 21, 19)), ((17, 17, 17), (18, 17, 17)), ((19, 23, 17), (20, 23, 17)), ((21, 15, 21), (22, 15, 21))]
+same fundamental temporal holonomy different physical signed Wilson/Pf weight: exp(-192); unchanged adjoint Dirac and local marks

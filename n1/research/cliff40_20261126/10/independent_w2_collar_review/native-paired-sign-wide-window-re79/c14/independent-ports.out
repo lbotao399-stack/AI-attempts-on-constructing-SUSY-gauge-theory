@@ -1,0 +1,12 @@
+full original AP port bounds P48←P48, P48←A216, A216←P48: [np.float64(0.3020720586913239), np.float64(0.3061593572532323), np.float64(0.30182217027157887)]
+all-nine Haar frozen inverse P compression via full literal cross arms 0.7444952380952381
+independently checked exact Wilson rank-108 projected connector norm upper 0.04308381856726233
+tight actually projected cross arms 0.25360645051624775 0.27908618501613314
+tight all-nine P bound 0.45896491228070174
+actual source anchor AF maps G0 origin,P,L [0.020368694, 0.057278674, 0.441933477] G0 S P and projected A [0.000194858, 0.000133531]
+all-nine absolute source g, YP, PGS bounds 0.00014978057802913816 0.3286413353157895 0.0002692371096491228
+true nonflat source, reflected Pf/cofactor node check 0.0 (np.float64(-2.868090019928864e-10), np.float64(-0.09259158332423675)) (np.float64(-2.868090019928864e-10), np.float64(-0.09259158332423675))
+true nonflat source, reflected Pf/cofactor node check 0.001 (np.float64(-2.87149879412627e-10), np.float64(-0.09259165068759051)) (np.float64(-2.87149879412627e-10), np.float64(-0.09259165068759051))
+true nonflat source, reflected Pf/cofactor node check -0.001 (np.float64(-2.861201573047835e-10), np.float64(-0.09259321148907926)) (np.float64(-2.861201573047835e-10), np.float64(-0.09259321148907926))
+true nonflat source, reflected Pf/cofactor node check 2e-05 (np.float64(-2.868192296477312e-10), np.float64(-0.09259156805528448)) (np.float64(-2.868192296477312e-10), np.float64(-0.09259156805528448))
+true nonflat source, reflected Pf/cofactor node check -2e-05 (np.float64(-2.8679863515087454e-10), np.float64(-0.09259159927140284)) (np.float64(-2.8679863515087454e-10), np.float64(-0.09259159927140284))

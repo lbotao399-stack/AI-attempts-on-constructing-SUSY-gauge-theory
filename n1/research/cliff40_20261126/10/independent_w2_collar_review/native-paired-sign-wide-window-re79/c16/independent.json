@@ -1,0 +1,37 @@
+{
+  "prior69": "f54d03ec113757758b63aa08b10e492dfedf93be51a0df1e49e41c0beaa48be0",
+  "neutral9_released_total78_log_kss_unchanged": [
+    -10.028966943423,
+    -2.29152276933
+  ],
+  "whole10_haar_actual_detached_log_kss": [
+    -2.860195264401,
+    -2.860192470114
+  ],
+  "same_marked_factor_all_fixed_log_kss": [
+    -2.852415222146,
+    -2.852415125835
+  ],
+  "detached_release_minus_same_fixed_marks": [
+    -0.007780138566,
+    -0.007777247968
+  ],
+  "marked_right_total79_all81_log_kss": [
+    -12.889162207824,
+    -5.151715239444
+  ],
+  "total_native_marks_on_active_79": 10,
+  "added_36_C1": 36,
+  "remaining_11_interface_odds_pinned": true,
+  "actual_unreleased_bridge_nonfactorization_lower_floor": "1e-27",
+  "isolated_true_theta_length_4_4_2": true,
+  "original_81_anchors_no_recount": true,
+  "raw_interval_overlap_count": 8,
+  "both_three_marked_fixed_and_now_integrated_laws_distinguished": true,
+  "raw_model_pads": [
+    1.00588806248e-15,
+    4.859305464763482e-09,
+    4.858886944763482e-09,
+    4.864068544763482e-09
+  ]
+}
