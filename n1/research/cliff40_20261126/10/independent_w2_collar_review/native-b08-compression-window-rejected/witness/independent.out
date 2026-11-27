@@ -1,0 +1,41 @@
+{
+  "B_coefficients": [
+    "3*(1+m)",
+    "3",
+    "3/2"
+  ],
+  "parallel": {
+    "links": 17,
+    "max_link_degree": 4
+  },
+  "perp": {
+    "links": 25,
+    "max_link_degree": 2
+  },
+  "direct_original_beta8_measurement": false
+}
+{
+  "native_N": 18,
+  "nonwrapping_even_column_centers": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16
+  ],
+  "orientation_exact": true,
+  "native_chi2_lower": 1.20817208204,
+  "B_coeff": 10.687502381496722,
+  "true_B_upper": 4.787541285107454,
+  "compression_window_lower_B": 4.94485046,
+  "window_excluded_for_two_state_trial": true,
+  "full_thermal_excluded": false
+}
+{
+  "verified_compressed_d1_d0_upper": 0.9585053999259701,
+  "rejection_excludes_full_thermal": false
+}

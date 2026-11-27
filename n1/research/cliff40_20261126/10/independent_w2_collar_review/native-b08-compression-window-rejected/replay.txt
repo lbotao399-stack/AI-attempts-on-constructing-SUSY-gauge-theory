@@ -1,0 +1,6 @@
+cd witness && python3 -B -W error witness.py
+Compare the direct geometry/fraction receipt independent.out. It uses the earlier independently verified spatial checkerboard pressure bound; refer to the linked native-paired-sign-wide-window-re79 packet for its replay. Analytic reflected transfer and PSD argument appears in WITNESS.md.
+42a6972e14c662dbf27c9665e348565cf3f332de8410f0ca1e8a0e192545c329  witness/geometry.py
+fa6557007e84096c4ba42a30d4dc969bdc827ad4cc27f645791a3660b2cc29c9  witness/independent.out
+5a8d86f2442f5ffce359a9c47e74437269f674fbafb28e13c3ce8e19ff75955f  witness/WITNESS.md
+6b8b5b59313e4699e25d16e3ac51622042c16aefb9a500c1b90d508fec65106a  witness/witness.py

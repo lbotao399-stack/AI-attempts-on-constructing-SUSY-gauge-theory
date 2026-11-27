@@ -1,0 +1,3 @@
+# Native B08 two-state compressed .99 window excluded
+
+Independent warning-strict replay and original output compare passed. Under the true periodic spatial N18 β8 Wilson gauge law, the native slab reflection has an orientation reversal for each literal leaf. Consequently charged correlators are negative; a nonwrapping nine-mark common color-frame PSD inequality yields b2 >= -9V/16. In the admitted mass cap this proves B < 4.787541286 and original compressed d1/d0 < .958506. The original .99 compression window is excluded without the unfinished stronger p0 bound. Does not control omitted spectral mass or full thermal AP trace; no official B08 pass.
