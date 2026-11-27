@@ -1,0 +1,25 @@
+{1: 340, 4: 5834, 2: 10982, 3: 340}
+{
+  "p_fundamental_lower": 4.425607701056677,
+  "p_minus_1p5_adjoint_upper": 3.6097690554539277,
+  "ambient_adjoint_plaquette_lower": 0.5438924304018329,
+  "ambient_v_upper": 0.6140268923995418,
+  "corresponding_B_upper": 7.368324171097534,
+  "gate_rejected": false
+}
+{
+  "p0_lower": 4.558323975594386,
+  "prior": 4.538521549472854,
+  "pair_marginal_mean": 0.9441527066025266,
+  "pair_corr": 0.9199672635648675,
+  "pair_marginal_second_multiplier": 0.8579927600076931,
+  "pair_blocks": 2610,
+  "free_unpaired": 3529,
+  "integrated": 2916
+}
+{
+  "native_strip_aux_pinned_upper": 3.284345877,
+  "combined_chi2_lower": 0.8153459831004075,
+  "combined_B_upper": 6.553963351385373,
+  "ambient_spectral_gate": false
+}

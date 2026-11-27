@@ -1,0 +1,48 @@
+support spectral norm 0.2771550686244054
+support row col 0.36324044189513527 0.3632404418951352
+directed Gram row bound 0.28952031473442286
+raw I moments [0.002380396344231899, 0.004612809386590298, 0.00656458785937191, 0.00813152079661861, 0.009246912932990972, 0.009885552961680172, 0.010062391825697311, 0.009826606673674458] [1.0, 0.9689162474492768, 0.9394427345344202, 0.9114626862380752, 0.8848702150283405, 0.8595690802679339]
+3 radial nodes and positive mass [(0.9861934184363835, 0.6399205325728594), (0.9419702417440975, 0.3446425617909249), (0.8543028615252907, 0.015436905636215706)] max EXACT moment residual 8.020378234766266e-35
+radial coefficient amplification 1357/16 full finite moment replacement cap <1e-17 by bounded Dirac/cofactor
+literal signed rule done row 2 even9 0 nodes so far 10368 current raw 1.1517730826369092e-15
+literal signed rule done row 2 even9 1 nodes so far 20736 current raw 5.341378998164324e-15
+literal signed rule done row 2 even9 2 nodes so far 31104 current raw 7.301784280019589e-15
+literal signed rule done row 2 even9 3 nodes so far 41472 current raw 1.4874476246328942e-14
+literal signed rule done row 2 even9 4 nodes so far 51840 current raw -1.7804031394965904e-14
+literal signed rule done row 2 even9 5 nodes so far 62208 current raw -4.8663190977122634e-14
+literal signed rule done row 2 even9 6 nodes so far 72576 current raw -4.883106355858584e-14
+literal signed rule done row 2 even9 7 nodes so far 82944 current raw -7.789178633452585e-14
+literal signed rule done row 2 even9 8 nodes so far 84240 current raw -8.440216612462059e-14
+ROOT TRUE A 2 even9 raw -8.440216612462059e-14 outward -1.2627393108172834e-13 -4.2530401167512815e-14 actual TV after explicit derivative factor 4.187176495510777e-05 q nodes 9 A records 84240 native G/P max 8.349780263681408e-08 0.9936722639831866 seconds 15.782889166846871
+literal signed rule done row 2 derivative9 0 nodes so far 10368 current raw -3.721784998186254e-14
+literal signed rule done row 2 derivative9 1 nodes so far 20736 current raw -7.372131993987425e-14
+literal signed rule done row 2 derivative9 2 nodes so far 31104 current raw -8.767379729640835e-14
+literal signed rule done row 2 derivative9 3 nodes so far 41472 current raw -2.7595876785687912e-14
+literal signed rule done row 2 derivative9 4 nodes so far 51840 current raw 2.849543281759171e-14
+literal signed rule done row 2 derivative9 5 nodes so far 62208 current raw 4.988844099440393e-14
+literal signed rule done row 2 derivative9 6 nodes so far 72576 current raw 1.2269445184553135e-13
+literal signed rule done row 2 derivative9 7 nodes so far 82944 current raw -1.0614581185578317e-14
+literal signed rule done row 2 derivative9 8 nodes so far 84240 current raw -1.1279793424946662e-14
+ROOT TRUE A 2 derivative9 raw -1.1279793424946662e-14 outward -3.397704186132206e-14 1.1417455011428734e-14 actual TV after explicit derivative factor 2.2697248434375393e-05 q nodes 9 A records 84240 native G/P max 7.795138274716876e-08 0.9936722639831866 seconds 16.146894374862313
+literal signed rule done row 2 odd21 0 nodes so far 1296 current raw 3.3226293230224064e-18
+literal signed rule done row 2 odd21 1 nodes so far 11664 current raw 3.2586293800973213e-15
+literal signed rule done row 2 odd21 2 nodes so far 22032 current raw -7.723422726524041e-16
+literal signed rule done row 2 odd21 3 nodes so far 32400 current raw -4.796825441565713e-15
+literal signed rule done row 2 odd21 4 nodes so far 42768 current raw 1.6578866266500056e-15
+literal signed rule done row 2 odd21 5 nodes so far 53136 current raw 1.1616957338478152e-14
+literal signed rule done row 2 odd21 6 nodes so far 63504 current raw 3.3875853877526756e-14
+literal signed rule done row 2 odd21 7 nodes so far 73872 current raw 1.0011654385083661e-14
+literal signed rule done row 2 odd21 8 nodes so far 84240 current raw 3.143931796694657e-15
+literal signed rule done row 2 odd21 9 nodes so far 94608 current raw -1.69582269480338e-14
+literal signed rule done row 2 odd21 10 nodes so far 104976 current raw -4.919158761492695e-14
+literal signed rule done row 2 odd21 11 nodes so far 115344 current raw -4.460984413101549e-15
+literal signed rule done row 2 odd21 12 nodes so far 125712 current raw 1.873472800357126e-14
+literal signed rule done row 2 odd21 13 nodes so far 136080 current raw 2.2802289964916704e-14
+literal signed rule done row 2 odd21 14 nodes so far 146448 current raw -5.897936519482131e-15
+literal signed rule done row 2 odd21 15 nodes so far 156816 current raw 6.323928368607296e-14
+literal signed rule done row 2 odd21 16 nodes so far 167184 current raw 1.0149524888156965e-13
+literal signed rule done row 2 odd21 17 nodes so far 177552 current raw 9.90575832747942e-14
+literal signed rule done row 2 odd21 18 nodes so far 187920 current raw 6.233082099274894e-14
+literal signed rule done row 2 odd21 19 nodes so far 198288 current raw -1.0252383460103035e-14
+literal signed rule done row 2 odd21 20 nodes so far 199584 current raw -1.1279793424946654e-14
+ROOT TRUE A 2 odd21 raw -1.1279793424946654e-14 outward -3.916323259419086e-14 1.6603645744297547e-14 actual TV after explicit derivative factor 2.7883439167244194e-05 q nodes 21 A records 199584 native G/P max 7.813001761016218e-08 0.9936722639831866 seconds 38.57428920874372

@@ -1,0 +1,4 @@
+t2 actual full nine original Wilson-only normalized-B derivative base + first correction -1.1279793424946737E-14 -1.0249297717684368E-17 coverage 0.00002148858667974351
+actual t2 full nine Wilson-only source derivative first/quad/high/raw radius 6.283277615553903540954667558E-16 1.922917724438174704760244282E-15 1.345491684034990029651485E-17 2.292422101871914693E-14
+t2 full-nine B-normalized signed tangent outward interval -3.677896414421748325715222589E-14 1.419887869888864052115222589E-14 uniform absolute cap for named one true derivative 3.677896414421748325715222589E-14
+multiplying by same positive archived Z_B translates to absolute bare source derivative, not derivative of Z_B or total quotient

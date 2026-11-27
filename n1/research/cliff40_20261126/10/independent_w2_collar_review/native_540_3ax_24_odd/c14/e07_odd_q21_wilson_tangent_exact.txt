@@ -1,0 +1,6 @@
+actual derivative physical Wilson word [([((5, 0, 0, 0), 0), ((0, 0, 0, 0), 1), ((5, 1, 0, 0), 0), ((5, 0, 0, 0), 1)], [1, 1, -1, -1])] probe ((5, 0, 0, 0), 1) delta ell_W coeffs [Fraction(255993600, 1600080001), Fraction(12798080008, 1600080001), Fraction(0, 1), Fraction(0, 1)] [0.1599880004999825, 7.998400079997, 0.0, 0.0]
+exact original Wilson insertion Cayley control case 1 q (Fraction(1, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)) unit-angle slope 255993600/1600080001
+exact original Wilson insertion Cayley control case 1 q (Fraction(1, 2), Fraction(1, 2), Fraction(1, 2), Fraction(1, 2)) unit-angle slope 6527036804/1600080001
+exact original Wilson insertion Cayley control case 2 q (Fraction(1, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)) unit-angle slope 255993600/1600080001
+exact original Wilson insertion Cayley control case 2 q (Fraction(1, 2), Fraction(1, 2), Fraction(1, 2), Fraction(1, 2)) unit-angle slope 6527036804/1600080001
+true Wilson factor local uniform directional cap <=8. No Green/clover term included.
