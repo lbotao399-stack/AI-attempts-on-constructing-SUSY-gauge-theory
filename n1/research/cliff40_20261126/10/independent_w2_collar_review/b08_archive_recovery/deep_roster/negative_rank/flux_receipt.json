@@ -1,0 +1,28 @@
+{
+  "integer_roots": {
+    "0": 4,
+    "-2": 24,
+    "-4": 40,
+    "-6": 24,
+    "-8": 4
+  },
+  "irrational_roots": [
+    {
+      "form": "-2\u00b1sqrt(2)",
+      "multiplicity_each": 8
+    },
+    {
+      "form": "-4\u00b1sqrt(2)",
+      "multiplicity_each": 16
+    },
+    {
+      "form": "-6\u00b1sqrt(2)",
+      "multiplicity_each": 8
+    }
+  ],
+  "case_in_minus1_to_0": {
+    "mass": "-2+sqrt(2)",
+    "corank": 8
+  },
+  "scope": "Exact independent 2x2 block identities under actual pinned N2 shifts, no native solve"
+}

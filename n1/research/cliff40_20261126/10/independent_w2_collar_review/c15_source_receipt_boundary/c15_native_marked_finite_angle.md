@@ -1,0 +1,17 @@
+# Full finite-angle original charge numerator with exact orbital Rao–Blackwellization
+
+Use the same native 48→16 positive lifted law and complete original fine-coordinate ηη source projection A_x=ReTr(P_x L^-1)/2 as in c15_native_original_pair.md. Pins: branches c633a43e8738d6b037cee617f82e84cb646ef742; #173 6f35f9b6f6f9a4b23df8cd97ceab08ab6ab3e5f8, n1/research/cliff40_20261126/16/native_body_face/native_body_face.md, blob d42c12a2a43e0742bb74f7b75b735a17bd27109f; lines 173–210 are the genuine same-I tagged numerator comparison and lines 352–379 the original contact. No borrowed canonical source representation.
+
+Hold fixed U/tag body definition, m=0, β_W=4, incoming β_noise=1 and penalty=1 (z=1), AP thermal fermions; fix all outgoing V links at I except one designated spatial origin bond, now V_e=exp(θ iσ3). θ is a **finite terminal change**, not a derivative of the physical history. Let μ=original full Haar×native-tag measure at I divided by D0=H(I)>0. Set r=ReTr(Q_e^-1)/2 and s=ReTr(iσ3 Q_e^-1)/2. The exact body density ratio on each U,t is exp[z((cosθ−1)r+sinθ s)]; every other kernel, body, original source and normalization remains fixed. Thus raw Nθ>0 at every such compact terminal since A_x>0 pointwise and every native factor is positive.
+
+Global conjugation of full U and predictions preserves μ, r, and A_x. One may integrate over that same common color orbit inside both integrals. The vector part of Q_e has length sqrt(1−r²), and Haar SU(2) adjoint makes its projection on axis 3 uniformly distributed on the interval [−sqrt(1−r²),sqrt(1−r²)]. Consequently define
+  wθ(r)=exp[z(cosθ−1)r]·sinhc(z sinθ sqrt(1−r²)),  sinhc(0)=1.
+Then Dθ/D0=E_μ wθ, Nθ/D0=E_μ(A_x wθ), exactly. The orientation integral is a conditional expectation over a genuine symmetry; it drops no tags and cannot increase the variance of either original numerator or denominator integrand. It is not a replacement joint gauge law.
+
+For the **signed shift of the unnormalized charge numerator after removing the trivial body change**, use Sθ=Nθ−(N0/D0)Dθ. Its sign is the sign of E_μ[(A_x−E A_x)wθ], and equivalently of the normalized response difference. The one reduced paired integrand
+  Yθ = (A_1−A_2)(wθ(r_1)−wθ(r_2))/2
+has E_μ×μ Yθ=Sθ/D0, for independent histories. This cancels both additive constants exactly and retains real sign even though the raw marked law is positive. With Δ_A,Δ_w the oscillations, a variance-sensitive bound is
+  Var(Yθ) ≤ min(Δ_A² Var_μ(wθ), Δ_w² Var_μ(A_x))/2,
+and |Sθ|/D0≤sqrt(Var_μ(A_x) Var_μ(wθ)). This follows directly from the two-copy difference-square identity, not an asymptotic estimator assumption. For a realized iid native μ acquisition, sign is certified only when a variance-aware/deviation-valid interval for E Yθ excludes zero. No actual sampler or moment estimates assumed.
+
+A clean nonzero terminal route is θ=π, V_e=−I, so wπ(r)=exp(−2r); Dπ/D0 lies in [e^-2,e^2] and all pair signs are opposite to those of (A_1−A_2)(r_1−r_2). This is an exact, falsifiable sign acquisition: a proved strictly increasing conditional mean E[A_x|r] would force Sπ<0 on its nonconstant support, but neither current positivity nor group covariance establishes it. Even the angularly reduced integrand needs same-law r, A_x or a monotonicity proof. These finite compact terminals are legal for the fixed first lifted theorem, not necessarily intrinsic small-field or any Calendar. The sign of Sθ is a contrast, not signed saturated normalization; the latter remains a separate obligation.

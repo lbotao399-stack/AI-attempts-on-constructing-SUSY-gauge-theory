@@ -1,0 +1,103 @@
+{
+  "results": [
+    {
+      "case": "free",
+      "color_seam_products": [
+        [
+          -1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "corank_by_real_mass": {
+        "0": 0,
+        "-2": 0,
+        "-4": 0,
+        "-6": 0,
+        "-8": 0
+      }
+    },
+    {
+      "case": "AP_cancel",
+      "color_seam_products": [
+        [
+          -1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "corank_by_real_mass": {
+        "0": 8,
+        "-2": 32,
+        "-4": 48,
+        "-6": 32,
+        "-8": 8
+      }
+    },
+    {
+      "case": "AP_cancel_spatial_half_turn",
+      "color_seam_products": [
+        [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1,
+          1
+        ]
+      ],
+      "corank_by_real_mass": {
+        "0": 4,
+        "-2": 16,
+        "-4": 24,
+        "-6": 16,
+        "-8": 4
+      }
+    }
+  ],
+  "next_nonflat": {
+    "plaquette01_adjoint_diagonal": [
+      -1,
+      1,
+      -1
+    ],
+    "scope": "no rank evaluated on this fixture"
+  },
+  "scope": "exact integer shift/Fourier audit, no Wilson solve"
+}

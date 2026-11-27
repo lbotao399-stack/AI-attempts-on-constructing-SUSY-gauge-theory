@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "scope": "exact geometric cost and gap premises, no allocation or solve",
+  "N24_conditional_example": {
+    "N": 24,
+    "full_slice_spin_dim": 165888,
+    "physical_half_interface_dim": 82944,
+    "slabs": [
+      {
+        "left": 0,
+        "right": 6,
+        "gap_sites": 5,
+        "physical_half_interface_dim": 82944,
+        "worst_materialized_complex128_bytes": 440301256704,
+        "slab_native_dim": 829440,
+        "max_columns_to_materialize": 165888
+      },
+      {
+        "left": 6,
+        "right": 11,
+        "gap_sites": 4,
+        "physical_half_interface_dim": 82944,
+        "worst_materialized_complex128_bytes": 440301256704,
+        "slab_native_dim": 663552,
+        "max_columns_to_materialize": 165888
+      },
+      {
+        "left": 13,
+        "right": 18,
+        "gap_sites": 4,
+        "physical_half_interface_dim": 82944,
+        "worst_materialized_complex128_bytes": 440301256704,
+        "slab_native_dim": 663552,
+        "max_columns_to_materialize": 165888
+      },
+      {
+        "left": 18,
+        "right": 0,
+        "gap_sites": 5,
+        "physical_half_interface_dim": 82944,
+        "worst_materialized_complex128_bytes": 440301256704,
+        "slab_native_dim": 829440,
+        "max_columns_to_materialize": 165888
+      }
+    ],
+    "open_slab_count": 4,
+    "ap_wrap_slab": {
+      "left": 18,
+      "right": 0,
+      "gap_sites": 5,
+      "physical_half_interface_dim": 82944,
+      "worst_materialized_complex128_bytes": 440301256704,
+      "slab_native_dim": 829440,
+      "max_columns_to_materialize": 165888
+    }
+  },
+  "normalized_trace_bound": 4,
+  "coarse_schur_correction_bound": 4
+}
