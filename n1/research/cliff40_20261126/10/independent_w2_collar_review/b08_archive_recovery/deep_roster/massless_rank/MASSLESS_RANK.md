@@ -1,0 +1,11 @@
+# Exact rank obstruction at mass zero, native N2 Wilson–Majorana
+Pinned source 9862aa2a5fe6493ebf35960501100dab6570dc5f, ward_sample.py L20,23–43. Let T_mu be each forward adjoint shift with its anti-periodic sign on the wrap, unitary on color×site. In original Wilson convention
+ D(0) = Σ[1−(T_mu+T_mu*)/2] + Σ γ_mu(T_mu−T_mu*)/2
+(up to the sign of the second skew term, immaterial here). Hence Re⟨v,D(0)v⟩ = 1/2 Σ ||(I−T_mu)v||². If D(0)v=0 then each T_mu v=v; conversely each such v also has D(0)v=0. Shifts are spin-independent; kernel = C^4 tensor the common fixed color×site sections. Rank does not change under invertible charge C. Consequently no physical N2 or even-side field at m=0 can have exact corank two. This does not rule out a negative-mass corank two: positivity argument does not transfer through negative m.
+
+Explicit valid SU2 quaternions: links identity except temporal wrap can be (0,1,0,0) (adjoint diag(+,-,-)), and spatial coordinate-1 wrap can be (0,0,1,0) (adjoint diag(-,+,-)); native forward time wrap additionally has AP sign. The fixed color space for temporal twist alone is colors 1,2 zero-based (dimension 2; corank 8). Added spatial half turn selects only zero-based color 1 (dimension 1; corank 4). Free identity and spatial-only have no fixed section due to trivial SO3 temporal holonomy and AP sign. The check enumerates exact signed transport constraints over all 16 sites and 8 shifts; all link coefficients are integer unit quaternions and resulting SO3/shift signs are exact. No D formed/factored. These are actual native coefficient fields, not the previous synthetic inserted Gaussian block. Corank-4/8 points imply zero vacuum and all first complementary Pf minors, regardless of whether a clover direction happens to vanish; they cannot validate nonzero singular insertion marks.
+
+Next genuine corank-two route: choose a physical field with proved opposite Pf orientations at a negative mass and at a positive reference along continuous mass; isolate zeros exactly and certify the defect at a zero by a nonzero oriented (n−2) minor. Opposite signs force at least one zero, not exact corank two or a useful interval denominator. No negative-mass fixture or new solve produced here.
+
+
+Offline replay: python -W error -B test_transport_rank.py PATH_TO_FROZEN_53_WARD_SOURCE; result should match result.json.

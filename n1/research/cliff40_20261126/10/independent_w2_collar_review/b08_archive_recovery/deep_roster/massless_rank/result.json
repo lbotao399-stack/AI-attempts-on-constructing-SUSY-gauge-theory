@@ -1,0 +1,45 @@
+{
+  "rows": [
+    {
+      "case": "free",
+      "color_fixed_sections": [
+        0,
+        0,
+        0
+      ],
+      "exact_massless_corank": 0,
+      "exact_massless_rank": 192
+    },
+    {
+      "case": "AP_cancel_only",
+      "color_fixed_sections": [
+        0,
+        1,
+        1
+      ],
+      "exact_massless_corank": 8,
+      "exact_massless_rank": 184
+    },
+    {
+      "case": "AP_cancel_spatial_half_turn",
+      "color_fixed_sections": [
+        0,
+        1,
+        0
+      ],
+      "exact_massless_corank": 4,
+      "exact_massless_rank": 188
+    },
+    {
+      "case": "spatial_only",
+      "color_fixed_sections": [
+        0,
+        0,
+        0
+      ],
+      "exact_massless_corank": 0,
+      "exact_massless_rank": 192
+    }
+  ],
+  "scope": "Exact signed transport from native shifts on integer SU2 links; no Dirac matrix formed/factored; algebraic positive-form rank proof."
+}
