@@ -1,0 +1,30 @@
+{
+  "source": "99659dfc3f2bd752fd64dc763bc05c4aa2155a59",
+  "native_shape_rows": 21,
+  "nonzero_projected_rows": 20,
+  "projector_row_rank": 20,
+  "links": 324,
+  "offdiag_ordered_nonzero": 77476,
+  "trace_K": "-27097399892680795586514167232/21518548025644014795570208403",
+  "maximal_exact_offdiag": [
+    [
+      4,
+      3,
+      5,
+      5,
+      0
+    ],
+    [
+      5,
+      4,
+      5,
+      4,
+      2
+    ],
+    "-803407664594312416005872058464/322778220384660221933553126045"
+  ],
+  "same_scalar_opposed_vector_difference_exact": "-51418090534035994624375811741696/8069455509616505548338828151125",
+  "genuine_geometry": true,
+  "actual_full_predictor_moment_admission": "UNKNOWN_SAME_LAW_MOMENTS",
+  "negative_control_scope": "legal coarse SU2 predictor tuples only, not proven as fine/tag images"
+}

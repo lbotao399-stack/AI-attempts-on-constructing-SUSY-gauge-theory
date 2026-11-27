@@ -1,0 +1,77 @@
+PASS shell count, exact reserve/majorant, and outer covariance obstruction
+native site Fock multiplicities j=0/1/2: {0: 8, 2: 12, 4: 4}
+screened edge j=1 multiplicity at each end =12; shortened flagged plaquette endpoints multiplicity =16.
+bare physical trace correction >.20604 from verified orthogonal sectors; no norm rescaling applied.
+README.md: OK
+check.py: OK
+receipt.json: OK
+{
+  "status": "PASS",
+  "N": 2,
+  "full_skew_dimension": 192,
+  "reduced_skew_dimension": 96,
+  "odd_reject_original_form": true,
+  "physical_N6_factor_not_run": true,
+  "checks": [
+    {
+      "shift": [
+        0,
+        0,
+        0
+      ],
+      "AP": true,
+      "action_exact": "168/25",
+      "Pf_sign": 1,
+      "log_abs_pf_engineering": 127.7660066402667,
+      "full_reduced_modular_Pf": {
+        "65537": 10204,
+        "65521": 28276
+      }
+    },
+    {
+      "shift": [
+        0,
+        0,
+        0
+      ],
+      "AP": false,
+      "action_exact": "168/25",
+      "Pf_sign": 1,
+      "log_abs_pf_engineering": 111.29908831411383,
+      "full_reduced_modular_Pf": {
+        "65537": 13463,
+        "65521": 10883
+      }
+    },
+    {
+      "shift": [
+        1,
+        0,
+        0
+      ],
+      "AP": true,
+      "action_exact": "172/25",
+      "Pf_sign": 1,
+      "log_abs_pf_engineering": 125.46716090855224,
+      "full_reduced_modular_Pf": {
+        "65537": 51248,
+        "65521": 26610
+      }
+    },
+    {
+      "shift": [
+        1,
+        0,
+        0
+      ],
+      "AP": false,
+      "action_exact": "172/25",
+      "Pf_sign": 1,
+      "log_abs_pf_engineering": 113.90939550827414,
+      "full_reduced_modular_Pf": {
+        "65537": 35086,
+        "65521": 50477
+      }
+    }
+  ]
+}

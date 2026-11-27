@@ -1,0 +1,22 @@
+bounded-first294.rows.gz 1a206b7050da79d3410791aa82dc4e93304eead3d65b5663985f7a03c8303ff6
+bounded center (819000, '-3/4') 294 magnitude sign fraction 1 TS/W ratio -0.0041462564884689
+bounded center (819001, '-3/4') 294 magnitude sign fraction 1 TS/W ratio 0.01112297944500947
+bounded center (819002, '-7/8') 294 magnitude sign fraction 1 TS/W ratio -0.0034613586752364
+bounded center (819003, '-7/8') 294 magnitude sign fraction -0.8464531332688167 TS/W ratio 0.11423531660165549
+ward-a8-first.rows.gz 2291c8b663eb2d171957ebadaa1867a51ca1c5b8758de1529df5fd541473ed00
+ward-a8-four-origin-4096.rows.gz 109a969cc231a7fe30fc54d1bea6abd163c2163e984fa329a2f32b7682c2ca81
+base ('ward-a8-first.rows.gz', (0,), Decimal('-0.00019290123456790122')) 802 25664 25664 TS -0.0051964328247266
+base ('ward-a8-four-origin-4096.rows.gz', (0, 21, 111, 126), Decimal('-0.00019290123456790122')) 1024 32768 32768 TS -0.0047602446845694
+base ('ward-a8-four-origin-4096.rows.gz', (0, 21, 111, 126), Decimal('-0.25')) 1024 32768 32768 TS -0.0040926148988090
+base ('ward-a8-four-origin-4096.rows.gz', (0, 21, 111, 126), Decimal('-0.375')) 1024 32768 32768 TS -0.0033581761896576
+base ('ward-a8-four-origin-4096.rows.gz', (0, 21, 111, 126), Decimal('-0.5')) 1024 32768 32768 TS -0.0018500579653829
+endpoint ('ward-a8-first.rows.gz', (0,), Decimal('-0.00019290123456790122'), Decimal('-0.00038580246913580245')) 802 signed ratio -0.0053986358729901
+endpoint ('ward-a8-first.rows.gz', (0,), Decimal('-0.00019290123456790122'), Decimal('0.0')) 802 signed ratio -0.0053991620722267
+endpoint ('ward-a8-four-origin-4096.rows.gz', (0, 21, 111, 126), Decimal('-0.00019290123456790122'), Decimal('-0.00038580246913580245')) 1024 signed ratio -0.0047546795518828
+endpoint ('ward-a8-four-origin-4096.rows.gz', (0, 21, 111, 126), Decimal('-0.00019290123456790122'), Decimal('0.0')) 1024 signed ratio -0.0047552116160493
+endpoint ('ward-a8-four-origin-4096.rows.gz', (0, 21, 111, 126), Decimal('-0.25'), Decimal('-0.2501929012345679')) 1024 signed ratio -0.0039896360899043
+endpoint ('ward-a8-four-origin-4096.rows.gz', (0, 21, 111, 126), Decimal('-0.25'), Decimal('-0.2498070987654321')) 1024 signed ratio -0.0039917410446759
+endpoint ('ward-a8-four-origin-4096.rows.gz', (0, 21, 111, 126), Decimal('-0.375'), Decimal('-0.3751929012345679')) 1024 signed ratio -0.0033779563765364
+endpoint ('ward-a8-four-origin-4096.rows.gz', (0, 21, 111, 126), Decimal('-0.375'), Decimal('-0.3748070987654321')) 1024 signed ratio -0.0033819338222329
+endpoint ('ward-a8-four-origin-4096.rows.gz', (0, 21, 111, 126), Decimal('-0.5'), Decimal('-0.5001929012345679')) 1024 signed ratio -0.0018542743494977
+endpoint ('ward-a8-four-origin-4096.rows.gz', (0, 21, 111, 126), Decimal('-0.5'), Decimal('-0.4998070987654321')) 1024 signed ratio -0.0018597757853053

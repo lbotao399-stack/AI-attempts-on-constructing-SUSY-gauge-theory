@@ -287,3 +287,7 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 ### 2026-11-27 22:37 UTC+08:00: native routing and source-bound controls
 
 - [Six new scopes](physical_gates_2237/README.md) including physical-route schema, measured archived screw perturbations, original C15 norm-caller countercontrols, and exact typed C16 weak coupling probe. No global score promotion.
+
+### 2026-11-27 22:42 UTC+08:00: six native gates and archive readbacks
+
+- [Evidence package](physical_gates_2242/README.md): true 21-probe compression, C15 native inner mixing and outer obstruction, C14 local corrected positive operator, odd screw N2 calibrated skew reference, 48→16 bounded pilot contract and original Ward archive calculations. None changes the accepted score.
