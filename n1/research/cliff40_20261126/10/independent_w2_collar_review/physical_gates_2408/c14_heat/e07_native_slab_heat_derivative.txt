@@ -1,0 +1,3 @@
+native far leaf incidences [((2, 0, 0, 0), 0), ((2, 1, 0, 0), 3)]
+physical marked Hessian-K½ norm squared: ['123.2106368159298140100360', '123.2106368159298140100360'] attained n4
+physical β8 marked Hessian-K½ divided by beta squared <1.926

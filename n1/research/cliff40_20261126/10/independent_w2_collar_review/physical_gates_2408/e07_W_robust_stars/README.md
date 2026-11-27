@@ -1,0 +1,14 @@
+# Native E07 robust incoming-star tubes: exact larger Haar volume, no Gibbs-weight claim
+
+Odd screw δ=(1,0,0) N6 only, original raw U700050 and U819000-0 pinned by e07_N6_W_plaquette_sign. Projective SU2 distance d_e=min_±||q'_e∓q_e|| as in e07_W_projective_tube. Pointwise proof for true native archive negative mass, AP and P. Wider tubes constructed for this one targeted odd chart; no untested assertion that their same adaptive radii also work for another chart.
+
+The exact integer plaquette Gram Q_x retains all 24 rooted native loops. Prior W>1/48 proof retains a stronger *diagonal* inequality W≥diag(μ_x/192) with μ_x≤λ_min(Q_x) for each x, because for arbitrary ψ the same per-link incidence 24 bounds sum of site-specific Gram energies. Here certify all μ_x=4 and set μ_x=8 when directed integer Sylvester proves Q_x>8I (entry accumulated error ≤72/2^48). No numerical λ estimate. Choose an incoming-edge cap r_y=1/16 for robust μ_y=8 sites and r0=1/22 for remaining. Every column site y has exactly four incoming positive-link endpoints, including twisted temporal glue, and 4 r_y²≤μ_y r0². Adjoint perturbation gives
+ ||(∇'−∇)ψ||² ≤4 Σ_e r_e²||ψ(endpoint e)||² ≤4 r0²Σ_x μ_x||ψ_x||²,
+ while ||∇ψ||²≥Σ_x μ_x||ψ_x||²/96. By triangle, W'≥1/2(1/√96−2r0)² diag(μ_x), and since min μ=4,
+   W' > 3721/15125000; Re D(m=−1/5184)>1/20000.
+Thus all links in robust stars can move beyond uniform radius concurrently while retaining exact pointwise + Pf orientation on the original mass chart. This does not rely on independence of physical links. Covariance under moving both center field and perturbation by the same gauge (on original odd-edge endpoints) and independent link center signs remains exact.
+
+Raw Haar comparison and overlap: in S³ chord metric, single cap volume V(r)=(2/π)∫_0^r t²√(1−t²/4) dt. For r1>r0, V(r1)/V(r0)≥(r1/r0)^3(1−r1²/4), by numerator square-root floor and denominator≤(2/π)r0³/3. Both center balls disjoint; the projected link-cap ratio is unchanged by factor2. Robust tube contains old uniform tube; their intersection is exactly the uniform tube, so count only set difference volume. If k robust sites, expanded links exactly 4k and ratio >[(22/16)^3(1−1/(4·16²))]^(4k), computed exactly without floats. Product Haar independent coordinates is the **reference** measure here, not Wilson/Pf thermal weighting.
+
+The two canonical product robust tubes are disjoint by an exact projective single-link separation >1/8 (their two corresponding radius sums ≤1/8). Check normalized cosine inequality directly on raw integer quaternions to avoid square root; projective metric triangle inequality valid since quotient by isometric reflection. This disjointness is for canonical product sets, not their gauge orbit saturations; no orbit volume double-counting, no weighted complement or normalized sign-fraction bound. No staged numeric factor, sample, GPU, repo write or Git. The larger raw support does not certify E07 thermal denominator.
+

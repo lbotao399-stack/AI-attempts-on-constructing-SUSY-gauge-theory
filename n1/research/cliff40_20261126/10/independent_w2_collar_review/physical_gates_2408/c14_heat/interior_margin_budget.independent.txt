@@ -1,0 +1,4 @@
+N 24 allowed L*R max 2262.3508614437415 symmetric gradient maxima 47.56 uniform primitive cap 11.84
+N 32 allowed L*R max 21350.18355550864 symmetric gradient maxima 146.11 uniform primitive cap 36.38
+N 44 allowed L*R max 14313315.17756064 symmetric gradient maxima 3783.29 uniform primitive cap 942.18
+N 64 allowed L*R max 617129990632.1144 symmetric gradient maxima 785576.21 uniform primitive cap 195638.43

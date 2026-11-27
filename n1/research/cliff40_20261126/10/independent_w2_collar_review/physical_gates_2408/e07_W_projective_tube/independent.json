@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "per_link_metric": "min_{\u00b1} Euclidean distance of unit quaternions",
+  "verified_both_anchor_seam_covariances": [
+    {
+      "anchor": "U700050",
+      "raw_sha": "f4dfe913167fb602347fab4a075cc0e635a1828f8ac57e833af2c316688cbe5d",
+      "screw_temporal_edge": [
+        [
+          5,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ]
+      ],
+      "exact_gauge_center_equal_distance_squared": "4/10001"
+    },
+    {
+      "anchor": "U819000-0",
+      "raw_sha": "dfbc1f758c478ced98739b92e58d440b8faa3d7dae791b76a1ee37e20c551ee8",
+      "screw_temporal_edge": [
+        [
+          5,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ]
+      ],
+      "exact_gauge_center_equal_distance_squared": "4/10001"
+    }
+  ],
+  "wide": {
+    "radius": "1/22",
+    "W_strict_floor": "3721/15125000",
+    "native_negative_mass": "-1/5184",
+    "accretivity_strict_floor_at_native_mass": "1/20000",
+    "product_Haar_lower": "1e-31104",
+    "unnormalized_signed_tube_weight_floor": "1e-31104 exp(-124416) (1/20000)^7776"
+  },
+  "narrow": {
+    "radius": "1/128",
+    "W_strict_floor": "729/51200",
+    "contains_mass": "-1/80",
+    "product_Haar_lower": "1e-46656"
+  },
+  "normalized_ensemble_mass_claimed": false,
+  "N6_factor_run": false
+}

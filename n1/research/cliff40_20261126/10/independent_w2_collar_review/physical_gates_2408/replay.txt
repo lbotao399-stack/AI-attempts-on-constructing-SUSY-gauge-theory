@@ -1,0 +1,5 @@
+(5, 1) 0.00861330722893135 0.00861330728250573 2.4600824813843507e-10
+(3, -1) 0.013883606371482813 0.013883606492168936 2.4600824813843507e-10
+PASS exact native cutoffs and normalized two-sided contact margins; moved full chi-chi floor 1/100000000000000000000000000000000000000000000
+PASS paired original contact 0.008612244442553903 0.00861224449613197 pair flip probability 0.00010076921166935133 0.00010076921167594898 weighted within-contact 0.008611040232670534 0.008611040286251823
+PASS: B08 three replay scopes; C14 native heat and interior margins byte-identical; C15 all normalized center/weighted controls; C16 complete eight-spin and four exact crossing controls byte-identical; E07 raw projective and robust-star fields both pass.

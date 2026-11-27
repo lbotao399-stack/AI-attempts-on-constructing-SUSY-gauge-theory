@@ -1,0 +1,21 @@
+{
+  "scope": "new actual native positive-cell radius only; no ambient measure or P claim",
+  "pins": {
+    "native-cell.json": "57f8d629fed621845d9ee8bf663f7c87b3310311edaa4d85962ccba90ef5af2c",
+    "projective.json": "ac102d74a9730730b527b55fe2e678ba0e9ac37f75c62e940722299452e94035"
+  },
+  "delta": "1/17592186044416",
+  "radius_expansion": 268435456,
+  "source_port_bound": "31/10",
+  "perturbed_port_bound": "16/5",
+  "whole_field_inverse_bound": 700,
+  "full_projective_normalized_mark_upper": 7.09209591195309e-08,
+  "source_port_only_upper": "418643450348801229/5902958103587056517120000",
+  "action_exponent_delta": 2.291402779519558e-06,
+  "even_character_defect_error_upper": "2^-1000",
+  "gated_sensitive_target": "3/40000000",
+  "next_double_radius_bound": 1.418419182480668e-07,
+  "Haar_measure_strict_lower_exp": 690322276,
+  "Haar_measure_strict_upper_exp": 660089182,
+  "Haar_measure_ratio_to_prior_cell_strict_lower_exp": 393030222
+}

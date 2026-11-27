@@ -1,0 +1,9 @@
+# Native symmetry and interpolation gates, 2026-11-28 00:08 UTC+08
+
+- B08 exact 36 time origins and reflection enlarge the original positive-Haar restricted domain. Endpoints preserve opposite signs with margin >1.36e−8 and D<−0.422872, but domain Haar volume <2^-660089176. A separate truly spacetime invariant complement eliminates antisymmetric source-order raw terms; not its symmetric moments. Independent aligned-chart analysis shows odd mode amplitudes can appear at first order, but their weighted means are cubic because the first derivative of all Wilson fields H_t vanishes; no combined physical sign or mass calibration.
+- C14 native tagged heat derivative identifies two genuine leaves and certifies the heat factors. Interior same-AP source-norm gate is explicit, but those norms are not measured.
+- C15 preserves opposite normalized contacts after integrating both centers in genuine nonflat fields and proves the original discrete exterior pair has positive weighted contact, without dropping its between-score term. The paired gauge-invariant χχ mark is constant across that orbit, so no claim about aggregate χχ response.
+- C16 exact native isolated four-/eight-spin interpolation changes sign when six real unmarked edges are restored, with a certified crossing in (0.981700,0.981727), uniqueness not asserted. The fixed endpoint-dot bin approximation even has the wrong sign on this induced law. This is not the full stripe marginal.
+- E07 projective open tubes around both archived N6 samples preserve the negative-mass sign. On larger robust stars the prescribed axis twist certifies 3,792/3,812 expanded inward links, actual Haar volume gains and disjoint unsaturated products. No ambient normalized fraction, N6 factor or score claim.
+
+Strict independent replay was performed on the CPU. E07 uses the two original hash-pinned archive inputs from the 23:50 packet; these are not copied here.

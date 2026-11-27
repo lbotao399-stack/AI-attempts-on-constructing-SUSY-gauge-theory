@@ -329,3 +329,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 23:50 UTC+08: [Native cut and complement gates](physical_gates_2350/README.md): exact B08 two-orbit and projective gates; C15 favorable slab mass <0.8%; C14 minimal signed queries; C16 Gram/cavity reduction; E07 coefficient and seekable arena independent replay. No score credit.
 
 - 23:54 UTC+08: [Native source-local bounds](physical_gates_2354/README.md): B08 larger certified but tiny restricted tube; C14 physical smoothing and energy receipts; C16 deterministic Gram and multipath evidence; E07 direct ambient-excluded original negative-mass pointwise sign. No score credit.
+
+- 00:08 UTC+08: [Native symmetry and interpolation gates](physical_gates_2408/README.md): exact source-order symmetry and cubic odd means; native C14 heat derivative; C15 both-center and correctly weighted nonflat pair; C16 exact induced sign crossing; E07 positive native tubes. No accepted score change.

@@ -1,0 +1,1 @@
+PASS exact native quaternion quadratic field; positive 36-spin correlation; rational paired identity
