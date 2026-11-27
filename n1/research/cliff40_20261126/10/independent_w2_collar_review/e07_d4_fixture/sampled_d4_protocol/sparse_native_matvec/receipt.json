@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "start_utc": "2026-11-27T03:42:23.451698+00:00",
+  "end_utc": "2026-11-27T03:42:23.982215+00:00",
+  "elapsed_s": 0.5305280000902712,
+  "scope": "deterministic N4 generated gauge trial; no solve or Pf sign",
+  "N": 4,
+  "native_sources_sha256": {
+    "hermitian.py": "3acd0ccd95faa98a573c05b463e140453ea22a5877bffae565df560af04f0013",
+    "wilson_gauge.py": "fabb8375936d438db9a049852797ba37261e5b5bb55451ccdc4399c04bb8dc9e",
+    "ward_sample.py": "888cec547a95f981cd3a5c0354cffbf869ae9494aabff84e66dbe8b682046a5d"
+  },
+  "raw_field_sha256": "e470d5af8e0db726dcf03cf230a3fc6f75d45b4521b54e5c8f7a3d93d69f048d",
+  "mass": "-1/5184",
+  "seed": 73,
+  "RHS": 12,
+  "tile": 47,
+  "rotations_match": 0.0,
+  "errors": {
+    "matrix_free_vs_original_dense_max": 1.2434497875801753e-14,
+    "matrix_free_vs_native_hop_max": 7.160723346098895e-15,
+    "adjoint_vs_original_dense_max": 1.2436480258895385e-14,
+    "periodic_wrong_boundary_max": 8.161889537083056,
+    "periodic_nonboundary_max": 0.0,
+    "even_schur_action_max": 1.1368683772161603e-13
+  }
+}

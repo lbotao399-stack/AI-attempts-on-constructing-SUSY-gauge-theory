@@ -1,0 +1,9 @@
+# Original AP Wilson matrix-free matvec
+Review implementation, no solver or Pfaffian inference. Allows even N>=4, literal native full geometry order and complex128 [site,4 spin,3 adjoint color,RHS]. Store only four forward real 3x3 rotations/site, computed directly from original f64 U quaternion convention; use computed site strides and a transpose at the inverse base for backwards hops. Apply minus only to temporal wrap in both directions. Hop loops over active spin entries and tiles the site dimension so no full neighbor table or full link-expanded matrix is required. D=qI+H, q=4+m. D† uses Γ5 D Γ5 for real m with original gauge conventions. This review implementation is not memory or throughput benchmarked at N12/N24; preconditioner, Krylov vectors, sign/normalization and forward-error certificates are separate.
+
+Reproduce with Python 3.10+ and NumPy/SciPy:
+
+    python -B replay.py --native-dir PATH/untouched_upstream_53_sources > receipt.json
+
+Launcher 2-thread env and 29-second timeout, no outbound or runs beyond local deterministic validation. It checksum-validates and executes original ward_sample.py, wilson_gauge.py and hermitian.py at #53 9862aa2a5fe6493ebf35960501100dab6570dc5f. Test generates deterministic N4 seed73 from original gauge initial (not archived data), mass −1/5184, 12 arbitrary trial columns, tile47. Independently assembles entire 3072x3072 D from original signed neighbors and original Kronecker 12x12 blocks and applies it to the input. Tests D† against dense conjugate transpose and reconstructs the original even Hermitian Schur action (on even data set odd entries to zero and apply H twice). Replacing AP with periodic is an explicit negative: only boundary output changes. Reference time/hashes of generated data may vary by backend; compare direct identities and thresholds, not timed figures. No solve, no ensemble, no acceptance claim.
+

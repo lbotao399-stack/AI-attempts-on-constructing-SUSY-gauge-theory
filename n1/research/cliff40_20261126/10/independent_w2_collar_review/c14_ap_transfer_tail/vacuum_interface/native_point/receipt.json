@@ -1,0 +1,16 @@
+{
+  "field_raw_sha256": "f4dfe913167fb602347fab4a075cc0e635a1828f8ac57e833af2c316688cbe5d",
+  "timeslice": 0,
+  "spatial_size": 6,
+  "m": "-1/5184",
+  "kappa": "2592/20735",
+  "beta": 8,
+  "plaquette_sum": 581.5455791747397,
+  "logdetB": -69.19028901003477,
+  "logPair": 72.76789182475711,
+  "logVacuumWithoutV": 3.57760281472234,
+  "logM00_unshifted": 4655.94223621264,
+  "logM00_shifted": -528.0577637873599,
+  "max_gauge_delta": 1.4210854715202004e-14,
+  "elapsed_sec": 0.44721575011499226
+}

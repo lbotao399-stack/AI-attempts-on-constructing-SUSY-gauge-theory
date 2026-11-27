@@ -1,0 +1,11 @@
+# Conditional denominator interval control (stdlib, offline)
+
+Consumes the prior explicit-roster analyzer report bytes and a prospective deterministic envelope (format illustrated in test_denominator_control.py, not a populated physical envelope). Run:
+  python -W error -B denominator_control.py analyzer_report.json declared_envelope.json
+
+The report must hash exactly as declared, carry a matching canonical joint mass-roster SHA and law SHA, and supply adjacent mass rows in the same order. Use exactly one cold/hot/balanced stratum, raw_D in common positive-envelope units (not D/Z²). Each node supplies an absolute error around its observed raw_D and a proof hash; each adjacent edge supplies a uniform absolute Lipschitz slope in bare mass for the represented contribution, a derivative-proof hash, and a whole-edge absolute tail bound with proof hash or explicit unresolved status. Scope is window_estimator or target_signed_law_conditional; the latter requires independent evidence bridging archive estimates to the target. Merely typing a SHA does not verify the proof. No synthetic assumptions are treated as measurements.
+
+The exact rational calculation first propagates endpoint intervals forward/back along the chain with |D_j-D_i|≤L_i h_i, rejecting inconsistent global premises. For one edge it minimizes max(lower_left−L t,lower_right−L(h−t)) over the edge (clamped intersection); upper bound by sign reflection. Then it enlarges the represented interval by the omitted uniform tail. If the tail is unresolved, any enclosure touching zero remains unresolved, or edge signs differ, no uniform sign is emitted. Unknown endpoint-to-law discrepancy must not be represented as zero observation error. Normalized D also needs a separate same-law signed Z≠0 certificate; not supplied here.
+
+Boundary: No genuine common-law explicit-roster archive or validated deterministic edge/tail inputs are currently available for the selected deep bracket. Existing legacy narrow triplets have different mass grids/proposals and may not be substituted. The tool accepts the exact raw estimator schema but makes no stationary, ensemble, or physical B08 confidence claim. Ten checked fixture cases include endpoint-only false sign, unresolved/broad tail, cross-law and cross-report binding, inconsistent whole chain and positive/negative controls.
+
