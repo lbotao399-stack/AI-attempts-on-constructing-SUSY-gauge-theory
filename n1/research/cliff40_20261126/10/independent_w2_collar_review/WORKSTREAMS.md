@@ -349,3 +349,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 00:50 UTC+08: [Near-zero denominator and composite map](physical_gates_2450/README.md): matched ORIGINAL N36 temporal AP denominator, separate signed C15 saturation cut, exact D4/BB composite-map refusal, and native C16 ring obstruction. No formal score change.
 
 - 00:52 UTC+08: [Original finite signed transfer](physical_gates_2452/README.md): B08 original N36 normalized finite signed error; C15 sharpened true saturation radius; C16 genuine native ring feedback. No score change.
+
+- 01:00 UTC+08: [Original Ward evaluation contracts](physical_gates_2500/README.md): absolute six-moment margin, Ward source/Pf polynomial costs, true C15 K angular bounds and E07 physical BB sector LP. No accepted score change.

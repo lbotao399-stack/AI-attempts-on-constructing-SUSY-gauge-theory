@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "same_V_n0_n2_n3_but_twist1_opposite": [
+    "-9/2",
+    "9/2"
+  ],
+  "twisted_positive_Z_negative_BB_fixture": [
+    62,
+    -2
+  ],
+  "native_BB_transfer_epsilon": "7.06e-571",
+  "native_M_BB_signed_sufficient_positive_margin": "7.06e-1348",
+  "actual_BB_margin_found": false
+}

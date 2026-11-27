@@ -1,0 +1,9 @@
+PASS native m modulus, source-product intervals, non-odd endpoint and staggered mass center
+PASS native AP mass pole radius, Chebyshev coefficient count, raw polynomial degree 1/324991861338931200 1/32248627200 8000000000000
+PASS true native geometric degree, exact rank-2 shift and Bernstein uncertainty/split
+PASS source-star degrees, contact shared probe, Pf-zero raw continuation, bordering and physical sizes
+PASS temporal AP determinant, true N36 rate and memory, odd-walk cancellation
+PASS exact Wilson-Pf sphere degree and majority event, strict signed denominator radius 2^-20844
+PASS true orbit cap reference constants and original intercell flat sheet telescope
+PASS exact S² contraction, deterministic signed angular error, conditional mass-radius arithmetic
+PASS exact E07 native midpoint sector envelope and opposite-sign controls.

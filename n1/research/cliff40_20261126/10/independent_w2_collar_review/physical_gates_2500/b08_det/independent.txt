@@ -1,0 +1,1 @@
+PASS temporal AP determinant, true N36 rate and memory, odd-walk cancellation

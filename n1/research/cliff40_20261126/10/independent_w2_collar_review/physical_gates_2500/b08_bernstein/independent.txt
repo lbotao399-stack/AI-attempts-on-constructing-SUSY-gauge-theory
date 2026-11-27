@@ -1,0 +1,1 @@
+PASS true native geometric degree, exact rank-2 shift and Bernstein uncertainty/split

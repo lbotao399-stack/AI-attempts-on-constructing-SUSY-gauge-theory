@@ -1,0 +1,1 @@
+PASS native m modulus, source-product intervals, non-odd endpoint and staggered mass center

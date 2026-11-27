@@ -1,0 +1,1 @@
+PASS native AP mass pole radius, Chebyshev coefficient count, raw polynomial degree 1/324991861338931200 1/32248627200 8000000000000
