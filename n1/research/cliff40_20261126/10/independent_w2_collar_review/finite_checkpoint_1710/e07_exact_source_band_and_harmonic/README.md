@@ -1,0 +1,19 @@
+# E07 adjacent thermal BB source has a strict four-link character band
+
+This is a tractability improvement to e07_two_projector_gate, not a measured normalized lower. Use original N_s=N_t=6 AP β8 Wilson, true full finite-a Fock matrix V=v_W Fκ, original zero-momentum magnetic lower annihilator l, and physical normalized K. Keep the same signed denominator; no change in plaquette links, spatial action, or right test source.
+
+Write X=K^(1/2) V K^(1/2), C=X³ (exact), so Z=||C||_HS². On finite representation inputs define S=K^(-1/2) l† K^(1/2); the inverse is only a finite exact diagonal rescaling on a certified source band, never an all-state inverse. Then the adjacent source matrix is K^(1/2) B l† K^(1/2)=C S, B=V K V K V. One native spin row gives 216 G1,row=||C S||_HS²/Z. Let P_J retain n<=J on every link, commuting with Gauss. Every original magnetic clover leaf is degree one in the fundamental entries on its four distinct links, identity on all spectators. Thus multiplication changes n by ±1 on those four links only (Clebsch–Gordan n tensor 1); the Fock creator does not alter K. Consequently S P_J=P_(J+1) S P_J exactly. This preserves coherent addition of every leaf and cross term in the genuine zero-momentum source; it is not plaquette diagonalization.
+
+## Quantitative local rescaling, independent of spectator count
+For q_n=I_(n+1)(8)/I_1(8), positive Bessel terms t_k=4^(m+2k)/(k!(m+k)!), m=n+1, obey k t_k=16/(m+k) t_(k−1). Under normalized weights t, E k<=16/(m+1), and q_(n+1)/q_n=4 E[1/(m+k+1)] >= 4/(n+2+16/(n+2)) by Jensen. Also q_(n+1)<=q_n (standard positive symmetric Wilson character eigenvalue monotonicity; for the support needed here up to J+1 this is confirmed directly by outward rational series in check.py). For J<=20 a uniform upper on shifting inverse ratios is R=125/22, using max(n+2+16/(n+2)) over 0<=n<=20. For a fixed ± shift pattern on four edges, input labels map injectively to target labels; the corresponding compressed source block norm is at most the multiplication norm (the k coordinate blocks are orthogonal). Applying K half-weights per block costs at most R²; untouched 644 link eigenvalues cancel exactly, including very remote high-n states. At most 16 sign patterns.
+
+Group l† as 648 physical plaquette contributions q_P. Each has four based leaf contributions on distinct Fock positions and coefficient magnitude at most 1/2 per site for a fixed lower spin row (genuine quaternion |v|<=1). CAR gives ||q_P||<=1. Hence at J<=20,
+   ||S P_J|| <= 648*16*(125/22)^2 < 335000,
+with no factors q_J^-648 and no Fock-dimensional exponent. This is a global coherent sum bound; it does not erase zero-momentum interference. Larger J can choose the maximum form at known finite exact ratios; no claim S is bounded on its untruncated domain.
+
+## Residual and resource gate
+For any finite output projection P_I and independently approximated block D≈P_I C P_(J+1) in HS norm error e_D:
+  ||P_I (C S) P_J||_HS >= [||D S P_J||_HS − e_D ||S P_J||]_+.
+No source remainder from inputs going beyond J+1 occurs. For numeric spin-network contractions, cuts can also be assigned per link (J_l+1 only on the support of each grouped q_P before summing), avoiding indiscriminate extra rank on spectators. If a compatible full thermal norm upper Z_UB is certified, then
+    [lower_norm]^2 /(216 Z_UB) > 1e−158
+proves the adjacent target, hence the e07_short_time_bb_gate midpoint sign transfer. Neither D nor Z_UB is known numerically from pinned evidence. Standard analytic character-growth controls one local source factor; they don't bound the actual thermal block mass. Do not use the inverse weight on all U modes or allocate dense retained bases (J1 alone already has >=2^54 orthogonal physical gauge-vacuum states). This identifies an implementable sparse band and error scale for a tensor-certified contraction keeping exact finite Fock matrices or separately certified approximations. No sampling, solve or Git.

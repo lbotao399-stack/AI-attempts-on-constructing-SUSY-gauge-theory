@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "source_terms": 648,
+  "links_shifted_at_most": 4,
+  "cutoff": "20->21",
+  "conjugation_ratio": "125/22",
+  "conservative_source_residual_amp": "40500000/121",
+  "actual_thermal_C_projected_norm_computed": false,
+  "actual_ABS_sign": false
+}
