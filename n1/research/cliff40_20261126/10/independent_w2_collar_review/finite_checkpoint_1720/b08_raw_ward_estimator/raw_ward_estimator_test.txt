@@ -1,0 +1,15 @@
+test_D_inside_error_gate (__main__.Tests.test_D_inside_error_gate) ... ok
+test_empirical_correct_weight_and_zero_pf (__main__.Tests.test_empirical_correct_weight_and_zero_pf) ... ok
+test_joint_interval_consistency (__main__.Tests.test_joint_interval_consistency) ... ok
+test_law_mismatch (__main__.Tests.test_law_mismatch) ... ok
+test_no_perfield_ratio (__main__.Tests.test_no_perfield_ratio) ... ok
+test_no_unweighted_fallback (__main__.Tests.test_no_unweighted_fallback) ... ok
+test_normalization_unknown_while_raw_ratio_exists (__main__.Tests.test_normalization_unknown_while_raw_ratio_exists) ... ok
+test_sign_bound_certificate_identity (__main__.Tests.test_sign_bound_certificate_identity) ... ok
+test_wrong_origin_or_duplicate (__main__.Tests.test_wrong_origin_or_duplicate) ... ok
+test_z_zero_in_box (__main__.Tests.test_z_zero_in_box) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.004s
+
+OK

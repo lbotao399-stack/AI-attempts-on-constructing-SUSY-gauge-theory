@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "q": 1296,
+  "bipartite_native_trace_H2": 7776,
+  "pointwise_det_exponent": 108,
+  "actual_first_moment_over_scalar_spatial_normalizer_lower": "1e-74",
+  "cubic_compression_counterexample_quadratic": -11,
+  "thermal_participation_certified": false
+}
