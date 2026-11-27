@@ -1,0 +1,19 @@
+{
+  "original_matched_seed_count": 8,
+  "late_window": [
+    2048,
+    4096
+  ],
+  "seconds_per_historical_step": {
+    "min": "3.114163916015625",
+    "median": "3.4934606689453125",
+    "max": "4.402022607421875"
+  },
+  "future_plan_target_proposals": 104448,
+  "mechanical_slot_hour_proxy_min_median_max": [
+    "90.352275750000000",
+    "101.3569388750000000",
+    "127.717349250000000"
+  ],
+  "scope": "Historical old-base durations including its evaluation protocol; no hardware equivalence or current throughput claimed."
+}

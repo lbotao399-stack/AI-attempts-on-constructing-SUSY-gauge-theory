@@ -56,3 +56,25 @@ the original protocol and direct-target clipped method label. It tests
 only algebra/protocol consistency. It cannot authenticate claimed
 confidence bounds, infer sample mixing, or launch jobs. Returns no Ward
 bracket until an actual whole-interval denominator proof is separately supplied.
+
+The runner also records `sum_signed_clipped` under the direct absolute law.
+One may enter certified intervals for their normalized-by-residence means in
+`direct_target_absolute_law_sign_weighted_clipped_bounds` mode. In this mode
+do NOT divide early by the empirical sign: with q=E_abs sign>0 and
+a_O=E_abs[sign·O], signed O equals a_O/q, and both D and B carry exactly the
+same q^-2 factor. Thus determinant signs and ratio are unchanged, although
+magnitudes must be labeled in this scale. Per-channel clipping error of
+a_O is <10^-484 before this division. Mind that the signed and plain modes
+are views of one trajectory, not separate independent replicates.
+
+Original archive real timing (not modern hardware): the late 2048
+transitions on the eight matched chains span 3.114–4.402 wall seconds
+per transition (median 3.493). Mechanically multiplying the proposed 24
+chains × 4352 trial steps yields ~90–128 slot-hours, median proxy ~101.
+This proxy is neither current ETA nor CPU-core/GPU hours. Old endpoint
+reevaluations, actual host configuration and burn behavior differ.
+Use a separate authorized qualification first: 8 steps for end-to-end
+plumbing, 32 for one native batch boundary, with both hot and cold and
+the intended target mass tags. Such short runs are not a production
+receipt or statistical result and must not pass the full-run verifier.
+Run `archive_slot_proxy.py` with the pinned gzip from the matched archive.

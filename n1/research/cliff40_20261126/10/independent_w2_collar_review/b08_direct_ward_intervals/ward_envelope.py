@@ -5,7 +5,13 @@ from fractions import Fraction as F
 import json
 
 CAP = F(1,41472)
-INFLATE = F(4, 10**484) # absolute clipping + signed-vs-absolute
+# First mode returns normalized signed intervals. The second returns sign-weighted
+# absolute-law mean combinations; signs and B/D are unchanged by the common q^-2.
+MODES = {
+    "direct_target_abs_clipped_bounds": (F(4,10**484), "signed-normalized"),
+    "direct_target_absolute_law_sign_weighted_clipped_bounds":
+        (F(1,10**484), "unnormalized-sign-weighted; divide D,B by E_abs[sign]^2 for signed magnitudes"),
+}
 PROTOCOL = {"N":6,"beta":8,"boundary":"AP-time","sink_t":2,
             "origins":[0,21,111,126],"clip_cap":14120000000,"channel_protocol":"markov-53-unmodified-18"}
 
@@ -32,27 +38,29 @@ def rat(v):
     if type(v) not in (str,int):raise ValueError("use rational strings, not floats")
     return F(v)
 
-def interval(pair):
+def interval(pair, inflate):
     if type(pair) is not list or len(pair)!=2:raise ValueError("expect [lo,hi]")
     z=I(*map(rat,pair))
-    return I(z.lo-INFLATE,z.hi+INFLATE)
+    return I(z.lo-inflate,z.hi+inflate)
 
 def evaluate(record):
     if record["protocol"]!=PROTOCOL:
         raise ValueError("unmatched original protocol")
-    if record["estimator"]!="direct_target_abs_clipped_bounds":
+    selected=record["estimator"]
+    if selected not in MODES:
         raise ValueError("old base reweight and raw point archives are not interval input")
+    inflate, scale = MODES[selected]
     m=rat(record["mass"])
     if abs(m)>CAP:raise ValueError("outside proved signed-transfer box")
     methods=record["probes"]
     if set(methods)!=set(("electric","magnetic","full")):
         raise ValueError("expected all original probes")
-    out={"mass":str(m),"mode":"exact propagation of supplied intervals; does not authenticate sampling"}
+    out={"mass":str(m),"mode":"exact propagation of supplied intervals; does not authenticate sampling","scale":scale}
     for name in ("electric","magnetic","full"):
         rows=methods[name]
         if set(rows)!=set(("chi","tau","s")) or any(len(rows[k])!=2 for k in rows):
             raise ValueError("original two-projection row shape required")
-        c,t,s=([interval(q) for q in rows[k]] for k in ("chi","tau","s"))
+        c,t,s=([interval(q,inflate) for q in rows[k]] for k in ("chi","tau","s"))
         d=c[0]*t[1]-c[1]*t[0]
         b=s[1]*t[0]-s[0]*t[1]
         out[name]={"D":d.view(),"B":b.view(),"D_sign":d.sign(),"B_sign":b.sign(),
@@ -61,6 +69,7 @@ def evaluate(record):
 
 def endpoints(first,second,probe):
     if probe not in ("electric","magnetic","full"):raise ValueError("unknown probe")
+    if first["estimator"]!=second["estimator"]:raise ValueError("fixed envelope mode required")
     a,b=evaluate(first),evaluate(second)
     if F(a["mass"])>=F(b["mass"]):raise ValueError("ordered distinct masses required")
     k=a[probe]["B_sign"]*b[probe]["B_sign"]==-1

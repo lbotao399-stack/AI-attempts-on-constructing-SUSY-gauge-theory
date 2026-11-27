@@ -24,6 +24,12 @@ class Test(unittest.TestCase):
     f=fixture("0",1);f["protocol"]["clip_cap"]=1
     with self.assertRaises(ValueError):evaluate(f)
 
+ def test_sign_weighted_scale_does_not_claim_normalized(self):
+    a=fixture("0",1); a["estimator"]="direct_target_absolute_law_sign_weighted_clipped_bounds"
+    b=evaluate(a)
+    self.assertIn("divide",b["scale"])
+    self.assertEqual(b["full"]["B_sign"],-1)
+    with self.assertRaises(ValueError):endpoints(fixture("-1/41472",1),a,"full")
  def test_protocol_changed(self):
     f=fixture("0",1);f["protocol"]["origins"]=[0]
     with self.assertRaises(ValueError):evaluate(f)
