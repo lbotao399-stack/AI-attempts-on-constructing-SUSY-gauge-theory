@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "N2_actual": [
+    {
+      "AP": true,
+      "exact_residual": 3.676718963316165e-15,
+      "hilo_bound": 4.527589177233367e-15,
+      "prior_EFT_bound": 4.526109409276836e-15,
+      "direct_CRT_contained": true,
+      "positive_native_orientation_independent": true,
+      "logpf_width": 7.1503730309458596e-12,
+      "absolute_logpf": [
+        "125.46716090854866519783",
+        "125.46716090855581557087"
+      ],
+      "fixture_hilo_seconds": 0.1791886668652296,
+      "fixture_eft_seconds": 0.1929635419510305,
+      "block_products": 204,
+      "real_gemm_calls": 2716,
+      "exact_structural_zero_real_GEMMs_omitted": 548,
+      "generic_nonzero_rounded_gemm_outputs": 2716
+    },
+    {
+      "AP": false,
+      "exact_residual": 5.135082873827141e-15,
+      "hilo_bound": 5.176956177352162e-15,
+      "prior_EFT_bound": 5.1748846609940895e-15,
+      "direct_CRT_contained": true,
+      "positive_native_orientation_independent": true,
+      "logpf_width": 3.911230799056743e-11,
+      "absolute_logpf": [
+        "113.90939550825454633523",
+        "113.90939550829365864323"
+      ],
+      "fixture_hilo_seconds": 0.17858679220080376,
+      "fixture_eft_seconds": 0.1900897091254592,
+      "block_products": 204,
+      "real_gemm_calls": 2716,
+      "exact_structural_zero_real_GEMMs_omitted": 548,
+      "generic_nonzero_rounded_gemm_outputs": 2716
+    }
+  ],
+  "N6_PLANNED": {
+    "no_factor_or_residual_run": true,
+    "block_products": 31386665,
+    "worst_real_GEMMs": 502186640,
+    "worst_real_MACs": 867778513920,
+    "old_scalar_EFT_ops": 4121947941120
+  },
+  "no_extrapolated_sparsity": true,
+  "thermal_trace_error_certified": false
+}

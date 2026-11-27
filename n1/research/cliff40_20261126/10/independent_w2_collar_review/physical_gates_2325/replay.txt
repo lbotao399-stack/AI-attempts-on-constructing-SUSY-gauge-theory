@@ -1,0 +1,10 @@
+PASS exact Pin -i gamma0; crossed Fock/spatial parity; two 2-step strips, commutator and nonzero orientation
+PASS actual flat orbit data, opposite cumulant sign, strict total margin: 3.5156770417716933e-12 2.5517062157559673e-11
+u2^4: [0.1214822149972935, 0.1214822149972935]
+two-face cross center-only: [-1.186679869951283, -1.186679869951283] true trivial 1
+same-cut diagonal-normalized cross: [-0.3723875376190281, -0.3723875376190281] true trivial 1
+true n=0 share one-step weighted positive: [0.31380623119048595, 0.31380623119048595] center-only share 1
+native true SU2 Haar face overlap verified: 1 shared, 3 private edges each
+README.md: OK
+check.py: OK
+receipt.json: OK

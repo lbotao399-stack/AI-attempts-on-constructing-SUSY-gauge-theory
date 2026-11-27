@@ -319,3 +319,7 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 ### 2026-11-27 23:20 UTC+08:00: native symmetry and certified two-patch response
 
 - [Five replayed scopes](physical_gates_2320/README.md): genuine AP reflection pairing at fixed scale, real complete local C15 sign, C16 conditional positive/negative orientation at k=1, strict local C14 Gram, compensated E07 residual. No full-law acceptance.
+
+### 2026-11-27 23:25 UTC+08:00: same-law center disintegration and full local χχ response
+
+- [Six checked scopes](physical_gates_2325/README.md): original 36-bit Haar orbit Ising factorization, two-step AP source/parity rule, strict complete local C15 contact+cumulant result, C16 original k1 pair jets, true SU2/center projection countercontrol and exact hi/lo residual. No global closure or scoring claim.
