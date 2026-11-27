@@ -1,0 +1,2 @@
+exact original via word scalar intervals [0.7171438914710219, 0.7171438914710219] [0.5646867003074805, 0.5646867003074805]
+usesMin mask both false; Wilson local price new-old interval [0.15245719116354134, 0.15245719116354134]

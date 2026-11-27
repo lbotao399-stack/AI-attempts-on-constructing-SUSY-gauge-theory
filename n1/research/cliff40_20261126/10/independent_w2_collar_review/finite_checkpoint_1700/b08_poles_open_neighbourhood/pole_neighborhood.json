@@ -1,0 +1,12 @@
+{
+  "native_links": 5184,
+  "radius_exponent": 54,
+  "haar_strict_lower_exponent": 844992,
+  "fixed_point_D_margin": "814957/20000000000000000",
+  "B_margin": "43697717/100000000000000000",
+  "D_derivative_margin": "69339669023/20000000000000000",
+  "W_change_upper": 5.485592674900051e-17,
+  "Wprime_change_upper": 1.5024172685281678e-06,
+  "continuity_through_negative_Pf": "certified by gap and radial Cap path",
+  "scope": "Pointwise poles on open fixed-geometry link product neighborhood, no ensemble sign inference"
+}
