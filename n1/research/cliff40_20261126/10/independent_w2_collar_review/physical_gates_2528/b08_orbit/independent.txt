@@ -1,0 +1,1 @@
+PASS original H,J sparse traces; retained orbit tiny tail and exact periodic spin insertion

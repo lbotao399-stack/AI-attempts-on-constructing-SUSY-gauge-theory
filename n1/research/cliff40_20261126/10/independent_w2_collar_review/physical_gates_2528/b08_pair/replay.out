@@ -1,0 +1,3 @@
+averaged domain P,D (outward raw computed) (1.1644723948736344e-11, 1.6938686023840417e-11) (1.2421154670493466e-08, 1.2630240413747846e-08)
+averaged domain P,D (outward raw computed) (1.1619288922751387e-11, 1.696469823580222e-11) (1.2421045431702551e-08, 1.2630350745813243e-08)
+PASS true matched-AP R24 positive union NOT cancelled

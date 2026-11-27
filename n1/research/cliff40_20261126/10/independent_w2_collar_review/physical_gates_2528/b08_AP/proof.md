@@ -1,0 +1,20 @@
+# B08 operational reduction of the 18 AP relative harmonics
+
+Pins original #53 9862aa2a Ward blob 6ba66af49d6d1b7c92b030c2ca137bc2cb092a71 L67–132, native stage41 Eq.1–16 and previous AP twirl /tmp/susy-b08-translation-proj.8GIRUh. N=36 no-screw, space-periodic/AP temporal, beta_W=8, true endpoints m±=±1/20155392. No measured Wilson cofactor or spectral data supplied.
+
+For actual X=χE or χB, use the original ordered linear Grassmann source with FULL χ at point probe and complete spatial SUM sink. Raw F_{Xi}(d)=N^-1 Σ_t ∫dHaar f e^-βS [Pf·ell_i actual X(t+d),χ(t)] using the actual inverse-free Pf complementary form including C or Cgamma0 and AP representative signs. Source terms and weights must come from same true signed ensemble. For f=1 or physical R/T invariant f, Z is the same actual original Pf partition and F1 even, F2 odd in integer relative d with AP extension. For a noninvariant cut, use true pushforward fbar and optionally reflected average including transported source; cannot apply parity to a merely translated single hard union. Complete spatial source average, if used instead of literal fixed point, uses 1/Vs with both sums; do not apply twice. Local cuts' normalized coefficients also not full measure. Bare endpoints require matched but independent mass receipts, not AP-derived endpoint parity.
+
+Define raw cosine/sine Fourier amplitudes (no division by Z yet)
+ a_{X,n}=2/N Σ_{d=0}^{N−1} F_{X1}(d) cos(p_n d),
+ b_{X,n}=2/N Σ_{d=0}^{N−1} F_{X2}(d) sin(p_n d),
+ p_n=n*pi/36, n=1,3,...,35.
+These 18 basis vectors per parity span the exact original AP relative-time responses. By linearity coefficients for χ are sums of E and B. Let for group g=n mod6∈{1,3,5}, A_{Xg}=Σ_g a, B_{Xg}=Σ_g b and tilde versions with factor sin p_n. Then the exact requested raw moments at d=12 are
+ c1_hat=(A_{χ1}+A_{χ5})/2−A_{χ3},
+ c2_hat=(sqrt3/2)(B_{χ1}−B_{χ5}),
+ tau1_hat=(Btilde_{E1}+Btilde_{E5})/2−Btilde_{E3},
+ tau2_hat=−(sqrt3/2)(Atilde_{E1}−Atilde_{E5}).
+R1_hat,R2_hat follow last two lines replacing E by B (because T0=γ0χE and s+tau from γ0χB, hence swapped tests). Exactly six odd indices in residue g=3 have zero coefficient in c2,τ2,R2; remaining nonzero weighted coefficients need not have common signs. The trigonometric coefficients are fixed algebraic cyclotomic numbers ζ=e^(iπ/36), Φ_72(ζ)=ζ^24−ζ^12+1. R1 and tau1 use all 18 sine amplitudes unless further genuine data. No division by individual spectral weights. A Fourier producer may output these six exact weighted contractions directly instead of 18× source tables; only their outward intervals are necessary for original D,P.
+
+Simpler exact inverse-free minimal one-copy receipt: produce jointly translated raw 2-vectors C=(F_{χ1}(12),F_{χ2}(12)); T=( [F_E2(13)−F_E2(11)]/2, [F_E1(13)−F_E1(11)]/2 ); R analog B, and common actual Z. This needs only rational ±1/2 stencil in representation, no cyclotomic rounding. Apply source order, sum over all t in each raw integral before dividing by Z; Fourier formulas are equivalent and useful when already receiving momentum-block data. D_hat=C1*T2−C2*T1, P_hat=T1 R2−T2 R1; normalized D,P divide by Z². If only certifying P at the two natural endpoints, minimum standard one-copy scalar input is (T1,T2,R1,R2,Z) per endpoint (10 scalars total); include C1,C2 for D endpoint test (14), and independently require D-separated over intermediate masses for actual root claim. This minimality is about independent native linear moments with no extra proven relations; alternative two-copy direct wedge integrations also possible but are not one-copy contractions or reduction from symmetry. If receiving endpoint raw margins directly, certify matching physical normalization and Z interval. Joint block source may carry multiple weights in the same calculation; costs are dominated by actual integrated cofactor and error control, not number of output scalar fields.
+
+Replay check.py uses exact Q(ζ) arithmetic to prove grouped AP symbols, exact transform inversion/derivative, and equivalence to original rational t=11/12/13 readout on a finite rational AP parity control. No measurements/samples/GPU/Git.

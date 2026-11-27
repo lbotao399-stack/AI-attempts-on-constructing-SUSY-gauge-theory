@@ -1,0 +1,4 @@
+PASS original H,J sparse traces; retained orbit tiny tail and exact periodic spin insertion
+PASS inverse-free AP twirl (including wraps), derivative and exact Frobenius imbalance identities
+PASS exact Q(zeta72), native grouped symbols, mass-agnostic raw t11/12/13 stencil
+PASS true native Wilson polynomial relative pad, Pf/Ward degree and deterministic cubature cost

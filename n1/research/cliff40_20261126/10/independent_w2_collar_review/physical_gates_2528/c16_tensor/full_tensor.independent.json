@@ -1,0 +1,20 @@
+{
+  "total_edges": 262144,
+  "full_probe_row0_marks": 85,
+  "max_active_mark_count": 99,
+  "minimal_degree_in_conservative_error_gate": 32,
+  "edge_harmonic_rank_bound": 12529,
+  "hypothetically_exact_full_tensor_projected_response_error": "1515343092044507/44824190520538804157153280000",
+  "strict_error_below": "1e-12",
+  "ordinary_time_slice_edge_cut": 4096,
+  "c4_native_boundary_induced_replay": {
+    "degree": 6,
+    "hessian": "398334652098935084/29652054634594871727",
+    "flow": "4888288316723587598453812252650847744/97693816005888801317200637578620440281",
+    "descriptive": [
+      0.01343362734918883,
+      0.05003682440277418
+    ]
+  },
+  "full_tensor_not_executed": true
+}

@@ -1,0 +1,20 @@
+{
+  "harmonic_degree": 27,
+  "edge_rank": 7714,
+  "original_poly_degree_and_rank": [
+    32,
+    12529
+  ],
+  "whole_projected_error_strict_bound": "512007818658335897204940683/5509635174490259347045572357251923968000",
+  "uniform_raw_jet_tail": "14507145975869/1234158279085818093738208208024430968832000000",
+  "ordered_local_8_spin_label_tuples": 377801998336,
+  "passes_parity": 188900999168,
+  "passes_polygon_and_parity": 188837916928,
+  "four_site_exact_invariant_dim": 14945266,
+  "boundary_sites": 4096,
+  "full_layer_rank_log10_descriptive": 15922.297383034975,
+  "invariant_layer_rank_log10_lower_descriptive": 15894.795392560716,
+  "exact_invariant_rank_lower_denominator": 3176804390396605779340929025,
+  "certified_layer_full_rank": true,
+  "full_contraction_not_done": true
+}

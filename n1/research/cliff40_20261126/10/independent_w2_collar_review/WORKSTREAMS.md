@@ -357,3 +357,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 01:13 UTC+08: [Matched original source and sector certificates](physical_gates_2513/README.md): native B08 positive trace recipe, C14 48-term coherent magnetic bound, C16 true signed plaquette conditional, and original E07 relative twist ports. No accepted score change.
 
 - 01:19 UTC+08: [Native restricted sign counterchecks](physical_gates_2519/README.md): B08 actual fixed β8 unequal-amplitude opposite P under equal physical weights and C16 true conditional opposite exteriors. No ambient or score claim.
+
+- 01:28 UTC+08: [Original conditional coverage and full tensor budgets](physical_gates_2528/README.md): true native R24 orbit-integral noncancellation, finite AP raw witness interface, actual whole-probe C16 tensor with controlled harmonic tail. No accepted score change.

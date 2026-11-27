@@ -1,0 +1,6 @@
+# Original conditional coverage and full tensor error budgets, 2026-11-28 01:28 UTC+08
+
+- B08: actual R24-matched fixed-source pair changes one real time link. Equal physical weights do not force cancellation: true two-orbit Wilson integration via periodic 2×2 traces, then six-row averaging, gives P>1.16e-11 and D>1.24e-8 through the restricted original bare region. Real outside mass/periodic integration and whole endpoints remain open. Exact AP direct projection and 18-frequency grouping reduce endpoint evidence to original τ1,τ2,R1,R2,Z per mass (c1,c2 and continuous mass for D), inverse-free. Native naive product cubature is quantified as impractical, not executed.
+- C16: finite full native polynomial tensor preserves 85-mark whole row, not isolated sparse cells. O4 harmonics reduce rank and true two-vertex angular selection provides J=24 rank 5525 with analytic output truncation error <7.563e-15 conditional on exact finite contraction; even invariant dense layer remains exponentially large. Independent C4 controls block deletion of low j=1, which flips response sign. No contracted full law.
+
+CPU replay outputs and portable exact dependencies included. No score change, large native factors or samples.
