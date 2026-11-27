@@ -1,0 +1,29 @@
+{
+  "q_pin": "97cfadb3465e60b4f51cf4e91f440904a9eb8fe2c6b2be8243bde2867c47f0f8",
+  "candidate": [
+    [
+      5,
+      2,
+      0,
+      1
+    ],
+    [
+      8,
+      2,
+      1,
+      -1
+    ]
+  ],
+  "transverse_gap_approx": 0.19240411293614412,
+  "transverse_gap_strict_lower": "1/50",
+  "exact_relative_residual_l1_approx": 5.692885149831908e-15,
+  "error_Frob_approx": 1.3265551434923407e-13,
+  "mean_approx": 0.06548145163647993,
+  "half_chirality_approx": -0.0006832670848853765,
+  "B2_approx": 5.7853611878519294e-08,
+  "half_abs_chirality_floor": "1/1500",
+  "B_fro_scaled_upper": "1/4000",
+  "Delta_lower": "11/28800000",
+  "Delta_lower_approx": 3.8194444444444445e-07,
+  "saved_four_rhs_sha": "defbb01306241ef64c9f463d58f5c10c9d379554b609024ad31b41d3840633dc"
+}

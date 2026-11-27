@@ -1,0 +1,12 @@
+[
+  {
+    "rational_path_parameter": "0",
+    "all_signed_adjoint_hops_coincide": true,
+    "max_hop_intertwiner_error": 2.237726045655905e-16
+  },
+  {
+    "rational_path_parameter": "1/13",
+    "all_signed_adjoint_hops_coincide": true,
+    "max_hop_intertwiner_error": 2.237726045655905e-16
+  }
+]

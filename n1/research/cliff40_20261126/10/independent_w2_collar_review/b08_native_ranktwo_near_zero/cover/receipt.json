@@ -1,0 +1,17 @@
+[
+  {
+    "N": 2,
+    "cells": 1,
+    "links_verified": 64
+  },
+  {
+    "N": 6,
+    "cells": 81,
+    "links_verified": 5184
+  },
+  {
+    "N": 10,
+    "cells": 625,
+    "links_verified": 40000
+  }
+]

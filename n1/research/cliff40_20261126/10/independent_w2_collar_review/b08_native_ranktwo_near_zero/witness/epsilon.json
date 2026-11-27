@@ -1,0 +1,28 @@
+{
+  "epsilon": "1/1099511627776",
+  "margin_scaled_F": "125/17179869184",
+  "selected_rational_roots_bracket": [
+    [
+      "-163/3022314549036572936765440000",
+      "-1/18889465931478580854784000"
+    ],
+    [
+      "-67/1208925819614629174706176000",
+      "-329/6044629098073145873530880000"
+    ]
+  ],
+  "g_signs": [
+    1,
+    1,
+    -1,
+    -1,
+    1
+  ],
+  "negative_pf_test_masses": [
+    "-163/3022314549036572936765440000",
+    "-329/6044629098073145873530880000"
+  ],
+  "rank_defect_each": 2,
+  "pf_root_order_each": 1,
+  "scope": "Exact bound arithmetic derived from chosen physical tangent K certificate; no matrix factor"
+}
