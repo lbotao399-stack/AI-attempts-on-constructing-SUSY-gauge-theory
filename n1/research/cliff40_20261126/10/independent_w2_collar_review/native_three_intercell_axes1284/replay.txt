@@ -1,0 +1,1 @@
+From c15_1068 run verify_axis12.py, and from c15 run verify_axis123.py. Python 3.10 NumPy -I -B -W error, with OPENBLAS_NUM_THREADS=1, VECLIB_MAXIMUM_THREADS=1. Original NOTE15 proof bytes, true native charge geometry and complete independent logs included. No GPUs or sampling.

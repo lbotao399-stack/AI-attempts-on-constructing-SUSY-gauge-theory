@@ -1,0 +1,26 @@
+complete axis1 all-time release 264
+axis1 true full class, star-incompatible, old within class 432 4 164
+residual 20279/11399736556781568 matrix projected inverse error 4.873830782363508e-07
+residual 611/356241767399424 matrix projected inverse error 4.699104465544224e-07
+native extra projected squared Frobenius upper 0.012755791386183917 0.04302341755929682 0.04317610452331837 0.040709022804552034 0.04078527709833369 0.040733422492532416 0.04076244675213869
+all actual overlapping endpoints: 480
+complete axis2 all-time release 216
+axis2 true full class, star-incompatible, old within class 432 4 212
+residual 20279/11399736556781568 matrix projected inverse error 4.873830782363508e-07
+residual 611/356241767399424 matrix projected inverse error 4.699104465544224e-07
+native extra projected squared Frobenius upper 0.011477130084436894 0.0360998423066725 0.036989989176367165 0.039777543708261295 0.03907822752715208 0.03615630175883317 0.03692605324579413
+all actual overlapping endpoints: 384
+true full two axial classes 428/432 each; 1068 total, residual caps 2829
+true good groups histogram [0, 48, 0, 0, 0]
+actual private/shared witness 78 510
+true cut degree buckets [0, 71, 257, 140]
+residual 20279/11399736556781568 matrix projected inverse error 4.873830782363508e-07
+strict root, leaf and spatial common-lift certificate verify_c15_star_projected_green.py
+residual 611/356241767399424 matrix projected inverse error 4.699104465544224e-07
+strict root, leaf and spatial common-lift certificate verify_c15_star_projected_green0.py
+cross [0.04717298209431264, 0.12722749360506513, 0.12795534413050136, 0.12673443963609843, 0.12739427084267463, 0.12681608741474137, 0.12735627515536707] TS 0.8105221685540039
+all color sum bounds root/leaf/spatial max/sum 0.14709100215509782 0.15545342753899125 0.17982308380738207 92.66201006436293
+outward projection data {"T":[47173,127228,127956,126735,127395,126817,127357],"TSroot":[8,17679,8,8,8],"TSleaf":[5742,21228,9,9,9],"TScut":[14,438550,180753,147081,14],"G":[[[459,826,674,1004,928,980,951],[1202,2470,4531,3657,2969,2875,3635],[3,3,3,3,3,3,3],[3,3,3,3,3,3,3],[3,3,3,3,3,3,3]],[[3,3,3,3,3,3,3],[1081,3993,1932,2325,3013,3107,2347],[3,3,3,3,3,3,3],[3,3,3,3,3,3,3],[3,3,3,3,3,3,3]],[[3,3,3,3,3,3,3],[19886,74400,64316,68024,68760,74555,68661],[12906,16803,27202,35490,29193,29489,29765],[11769,28864,29430,16362,22660,15939,22126],[3,3,3,3,3,3,3]]],"local":18667,"localst":18667,"row":179824,"good_drift":157148,"cost":[147092,155454,179824,92662011]}
+PASS actual canonical flat-interior AP cells and all intercell rotations; gap 1295/2592, inverse<2.002, original cap log<.005
+1068 genuine overlap common law: leaf floor, lower, upper, t 0.006537888347440914 0.016793700121221656 5.0354777038354e-19 0.9625179129621285 0.9468365524221911 4/5
+PASS genuine complete two-axial original 1068: 5e-19<p<.947
