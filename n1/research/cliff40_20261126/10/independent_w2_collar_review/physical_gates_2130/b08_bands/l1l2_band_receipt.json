@@ -1,0 +1,17 @@
+{
+  "provenance": "9b4dac37de58729ce0734963ab47e287e1cfee33",
+  "true_transition_bands_scaled_by_N": [
+    [
+      1,
+      2
+    ],
+    [
+      3,
+      4
+    ]
+  ],
+  "certified_coefficient_of_mu1_mu2_over_N": "1/18",
+  "both_actual_normalized_band_floors": null,
+  "both_actual_energies_verified": null,
+  "acceptance": "UNKNOWN_TRUE_NORMALIZED_SPECTRAL_WEIGHT"
+}

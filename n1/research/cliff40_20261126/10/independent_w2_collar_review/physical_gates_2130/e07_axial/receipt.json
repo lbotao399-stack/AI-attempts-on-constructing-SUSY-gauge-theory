@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "retained_plaquettes_by_axis": [
+    [
+      3240,
+      215
+    ],
+    [
+      360,
+      35
+    ],
+    [
+      30,
+      5
+    ]
+  ],
+  "native_abs_partition_upper": "1e-670",
+  "same_coherent_thermal_upper": "1e382",
+  "current_certified_source_L_bound_magnitude_below": "1e-6800",
+  "source_L_required_with_this_Z_upper_above": "1e110",
+  "actual_BB1_lower_certified": false
+}

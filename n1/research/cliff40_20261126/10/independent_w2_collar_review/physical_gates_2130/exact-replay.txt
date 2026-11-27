@@ -1,0 +1,46 @@
+actual two shortest paths Gram loss 32/25; open center-fixing projection distinguishes cancellation
+exact W5 path Gram h=43/25, raw mean=-29/75, var=1024/28125; fixed-orbit normalization cancels
+PASS AP mirror, t2 actual T/S gamma0 t3 zero, midpoint determinant degeneration
+PASS exact native Clifford sum and fixed-volume explicit prefactor
+{
+  "provenance": "9b4dac37de58729ce0734963ab47e287e1cfee33",
+  "true_transition_bands_scaled_by_N": [
+    [
+      1,
+      2
+    ],
+    [
+      3,
+      4
+    ]
+  ],
+  "certified_coefficient_of_mu1_mu2_over_N": "1/18",
+  "both_actual_normalized_band_floors": null,
+  "both_actual_energies_verified": null,
+  "acceptance": "UNKNOWN_TRUE_NORMALIZED_SPECTRAL_WEIGHT"
+}
+soft sharpened, original beta8 delta=.5, spin2 coefficient: ['-0.00007956432719978009103500075', '-0.00007956432719978009103500075']
+hard w<=1/2 8 spin2 coefficient: ['-0.0005144118773619478326476353', '-0.0005144118773619478326476353']
+hard w<=1/2 48 spin2 coefficient: ['-3.983251586627613847035575E-13', '-3.983251586627613847035575E-13']
+{
+  "status": "PASS",
+  "retained_plaquettes_by_axis": [
+    [
+      3240,
+      215
+    ],
+    [
+      360,
+      35
+    ],
+    [
+      30,
+      5
+    ]
+  ],
+  "native_abs_partition_upper": "1e-670",
+  "same_coherent_thermal_upper": "1e382",
+  "current_certified_source_L_bound_magnitude_below": "1e-6800",
+  "source_L_required_with_this_Z_upper_above": "1e110",
+  "actual_BB1_lower_certified": false
+}
