@@ -1,0 +1,12 @@
+{
+  "mass_cap": "1/41472",
+  "tree_fixed_cotree_links": 3889,
+  "chord_cap": "39/200",
+  "AP_floor": "3894938948255/1041593891185152",
+  "Haar_event_upper": "10^-14767",
+  "positive_abs_weight_lower": "10^-9224",
+  "negative_abs_weight_upper": "10^-9708",
+  "signed_partition_lower": "10^-9225",
+  "signed_over_absolute_lower": "1-2*10^-484",
+  "scope": "original finite N6 beta8 unconditioned Wilson e^-8S native vacuum Pf; no Ward D/B or continuum claim"
+}
