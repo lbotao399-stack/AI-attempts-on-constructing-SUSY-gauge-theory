@@ -1,6 +1,6 @@
 # Complete milestone catalog
 
-**Map 1.2.0 · 75 milestones · 100 points · assessed 2026-11-27.**
+**Map 1.3.0 · 75 milestones · 100 points · assessed 2026-11-27.**
 
 Generated from [ledger.json](ledger.json). Read [the scoring and revision rules](workflow.md) and [the scope audit](scope_audit.md) before interpreting completion.
 
@@ -8,11 +8,11 @@ Each atomic gate receives its whole weight only on routes marked complete. Parti
 
 [A: Complete finite-regulator definition](#a) | [B: Regulator and physical source interface](#b) | [C: Uniform ultraviolet construction](#c) | [D: Interacting continuum quantum theory](#d) | [E: Renormalized supersymmetry currents and contacts](#e) | [F: Supercharges, algebra, and vacuum](#f)
 
-**80 atomic gates within 75 stable milestone identifiers.**
+**81 atomic gates within 75 stable milestone identifiers.**
 
-**Assessment state:** reviewed. Map 1.2.0 preserves the full B08.2 fifth and divides it into two complete-or-zero tenths. The previous assessment and the revised-map old-evidence baseline both remain exactly Wilson 201/5=40.2, so the subdivision adds zero accounting credit. The new, separately reviewed original running-domain theorem at f93e673a00254e362fda297b2ba8ff8b993837d1 completes only Wilson B08.2.1 and adds exactly 1/10 of new mathematical credit, giving 403/10=40.3. The original map-1.0 Wilson score 40 and map-1.1 retrospective increase remain explicitly historical. B08.2 stays partial, B08.4 and original B08 stay open; both native totals are unchanged.
+**Assessment state:** proposed. Pending map 1.3.0 preserves the complete B08.2.2 tenth and subdivides it into absolute physical calibration of weight 1/50 and remaining actual-domain conditioning of weight 4/50. The prior assessment and new-map old-evidence baseline both remain exactly Wilson 403/10=40.3. The subdivision adds zero points. Both new leaves remain incomplete until separately accepted new proof and actual immutable review evidence justify completion. The proposed absolute-anchor theorem could earn only the first 1/50; critical-domain placement, sufficient conditioning there, tuning and the trajectory remain open. Both native scores stay unchanged. This is the historical theta-zero route; the general-theta family remains unassessed.
 
-[Original map 1.0.0 assessment](history/map_1_0_0/assessment.json) · [Previous map 1.1.0 assessment](history/map_1_1_0/assessment.json) · [B08.2 refinement and scope](B08_refinement_1_2.md)
+[Original map 1.0.0 assessment](history/map_1_0_0/assessment.json) · [Previous map 1.1.0 assessment](history/map_1_1_0/assessment.json) · [Previous map 1.2.0 assessment](history/map_1_2_0/assessment.json) · [Absolute-anchor refinement and scope](B08_refinement_1_3.md)
 
 ## A
 
@@ -1438,6 +1438,10 @@ Supporting evidence:
 | Native four-corner | partial | 0/0.1 |
 | Wilson–Majorana | partial | 0/0.1 |
 
+**Retained non-atomic group:** its budget is distributed over the nested atoms below; the group adds no separate credit. Its original acceptance and route records remain in force.
+
+The unchanged B08.2.2 statement is the conjunction of a quantitative absolute calibration of the original physical prescription on an admitted same-family domain (B08.2.2.1), and every remaining original conditioning requirement on the actual domains used for tuning and the trajectory (B08.2.2.2). The latter must establish the applicability and sufficiency of the physical margin there. Neither a finite candidate domain nor a very small anchor alone supplies that remaining statement. A full proof of the unchanged parent supplies both leaves; an equivalent physical prescription keeps its own sufficient well-posedness theorem. No prescribed coefficient method, every-coupling claim, global mass strip, power-law rate, physical spectral gap, exact-root condition or additional continuum milestone is imposed. Parent credit is the sum of complete leaves, without a second award.
+
 **Full part acceptance:**
 
 1. Supply the remaining original B08.2 nondegeneracy and conditioning on the actual parameter domains used by the mass-tuning argument and the required trajectory, with cutoff dependence sufficient for those uses. Establish the relation of those domains to the same physical prescription and simultaneous coupling data from B08.2.1.
@@ -1514,6 +1518,109 @@ Supporting evidence:
 - [n1/research/cliff40_20261126/15/b08_theta_family/verification_manifest.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53e47dee5a33162463f244271b50302561c5b44d/n1/research/cliff40_20261126/15/b08_theta_family/verification_manifest.json), sections Complete stated result, proof and verification boundary (open pull request #166; finite certificate) — Reviewed bounded theta extension and complete source/current/Ward results. All original fields and source degrees remain. The original critical-domain absolute determinant anchor, tuning residual and compatible trajectory are not proved. The historical theta-zero assessment remains 40.3; the general-theta family has no newly assigned construction score.
 - [n1/research/cliff40_20261126/15/b08_theta_family/reviews/finite_verifier_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53e47dee5a33162463f244271b50302561c5b44d/n1/research/cliff40_20261126/15/b08_theta_family/reviews/finite_verifier_review.md), sections Complete stated result, proof and verification boundary (open pull request #166; scope review) — Reviewed bounded theta extension and complete source/current/Ward results. All original fields and source degrees remain. The original critical-domain absolute determinant anchor, tuning residual and compatible trajectory are not proved. The historical theta-zero assessment remains 40.3; the general-theta family has no newly assigned construction score.
 - [n1/research/cliff40_20261126/15/b08_theta_family/reviews/evidence_preparation_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53e47dee5a33162463f244271b50302561c5b44d/n1/research/cliff40_20261126/15/b08_theta_family/reviews/evidence_preparation_review.md), sections Complete stated result, proof and verification boundary (open pull request #166; scope review) — Static implementation review of the guarded evidence preparation helper. It does not grant mathematical acceptance or certify any later execution, output, commit or publication. Historical theta-zero scores remain unchanged; the general-theta family has no newly assigned construction score.
+###### B08.2.2.1
+
+**Quantitative absolute calibration of the physical mass prescription — 1/50 point (0.02).**
+
+| Route | Part status | Earned |
+|---|---|---:|
+| Native original | partial | 0/0.02 |
+| Native four-corner | partial | 0/0.02 |
+| Wilson–Majorana | partial | 0/0.02 |
+
+**Full part acceptance:**
+
+1. Prove a quantitative absolute scale for the nondegeneracy required by the same original physical mass prescription, on a nonempty admitted parameter domain at each required cutoff of one allowed simultaneous coupling family. State its cutoff dependence and retain the original physical normalization and complete source conventions.
+2. For the original Wilson prescription, supply a proved positive lower bound for the modulus of the original normalized Ward determinant at its original separation on the stated domain, after all required independent integrations. A bound only relative to an unknown determinant value, generic nonvanishing, a source-free partition bound or positivity of an auxiliary kernel does not supply this absolute calibration.
+3. A proved equivalent physical mass prescription may supply the corresponding absolute well-posedness scale it actually needs. No particular closed-form expression, coefficient-extraction argument, all-coupling theorem, every-interval theorem, or prescribed decay rate is required. Relating the calibrated domain to actual critical tuning and proving that its losses suffice there remain in B08.2.2.2.
+
+**Scope boundary:** Only the necessary quantitative absolute physical calibration. This leaf does not locate a critical mass, certify sufficient conditioning on an actual critical domain, or establish a tuning residual, trajectory, renormalized source norm or general-theta construction.
+
+**Part dependencies:** B08.1, B08.2.1
+
+**Native original part acceptance:**
+
+- Use this native route's own normalized physical prescription and complete source family. Supply its necessary quantitative absolute well-posedness scale on an admitted same-family domain; do not assume the Wilson determinant or import the other native measure without a proved comparison.
+
+**Assessment:** A separately accepted quantitative absolute calibration is not yet recorded for this route.
+
+Remaining condition: A separately accepted quantitative absolute calibration is not yet recorded for this route.
+
+Next action: Supply and separately review this exact physical obligation at immutable proof and review pins.
+
+**Native four-corner part acceptance:**
+
+- Use this native route's own normalized physical prescription and complete source family. Supply its necessary quantitative absolute well-posedness scale on an admitted same-family domain; do not assume the Wilson determinant or import the other native measure without a proved comparison.
+
+**Assessment:** A separately accepted quantitative absolute calibration is not yet recorded for this route.
+
+Remaining condition: A separately accepted quantitative absolute calibration is not yet recorded for this route.
+
+Next action: Supply and separately review this exact physical obligation at immutable proof and review pins.
+
+**Wilson–Majorana part acceptance:**
+
+- Use the original Wilson normalized determinant, original physical separation and one allowed simultaneous coupling family, with all clovers, spinor/color positions, thermal signs and independent integrated histories retained, or prove a genuinely equivalent physical prescription with its sufficient absolute calibration.
+- The finite domain must belong to that same physical law. An auxiliary normalized transfer or contact form is not the physical determinant. Critical-domain placement and adequate rates there are not inferred from this leaf.
+
+**Assessment:** A separately accepted quantitative absolute calibration is not yet recorded for this route.
+
+Remaining condition: A separately accepted quantitative absolute calibration is not yet recorded for this route.
+
+Next action: Supply and separately review this exact physical obligation at immutable proof and review pins.
+###### B08.2.2.2
+
+**Sufficient physical conditioning on the actual tuning and trajectory domains — 2/25 point (0.08).**
+
+| Route | Part status | Earned |
+|---|---|---:|
+| Native original | partial | 0/0.08 |
+| Native four-corner | partial | 0/0.08 |
+| Wilson–Majorana | partial | 0/0.08 |
+
+**Full part acceptance:**
+
+1. Supply every remaining unchanged B08.2.2 acceptance clause. Establish that the absolute calibration and complete physical response bounds apply on the actual parameter domains used by the original mass-tuning argument and compatible trajectory, with cutoff dependence sufficient for those uses.
+2. Relate these actual domains to the same physical prescription and simultaneous coupling data from B08.2.1. For the Wilson quotient, control the original normalized determinant and every necessary complete coefficient comparison on those domains after all independent integrations. A denominator-selected candidate interval, even with an absolute lower bound, does not establish this relation or sufficiency.
+3. Retain all original parent route restrictions and equivalent-prescription options. No physical spectral gap, arbitrary global strip, compulsory bracket, exact root at every cutoff, fixed-terminal coordinate or extra C14/C15 theorem is added. The critical-root or physical-residual and trajectory conclusions remain assigned to B08.3-B08.5.
+
+**Scope boundary:** The full remainder of original B08.2.2, including actual-domain applicability and sufficient physical losses. Completion together with B08.2.2.1 must be a proof of every unchanged parent condition.
+
+**Part dependencies:** B08.1, B08.2.1, B08.2.2.1
+
+**Native original part acceptance:**
+
+- Supply all remaining original B08.2 well-posedness and conditioning required by this native physical mass prescription on the actual tuning and trajectory domains, using this route's own normalized measure and full source family.
+- Nonempty regular domains alone do not identify the tuning domain. A Wilson formula or a result for the other native measure transfers only through a proved application or comparison.
+
+**Assessment:** Actual-domain applicability and sufficient conditioning for the original tuning and trajectory remain unproved.
+
+Remaining condition: Actual-domain applicability and sufficient conditioning for the original tuning and trajectory remain unproved.
+
+Next action: Supply and separately review this exact physical obligation at immutable proof and review pins.
+
+**Native four-corner part acceptance:**
+
+- Supply all remaining original B08.2 well-posedness and conditioning required by this native physical mass prescription on the actual tuning and trajectory domains, using this route's own normalized measure and full source family.
+- Nonempty regular domains alone do not identify the tuning domain. A Wilson formula or a result for the other native measure transfers only through a proved application or comparison.
+
+**Assessment:** Actual-domain applicability and sufficient conditioning for the original tuning and trajectory remain unproved.
+
+Remaining condition: Actual-domain applicability and sufficient conditioning for the original tuning and trajectory remain unproved.
+
+Next action: Supply and separately review this exact physical obligation at immutable proof and review pins.
+
+**Wilson–Majorana part acceptance:**
+
+- Establish the original Ward determinant nondegeneracy with the conditioning needed on the actual interacting mass/coupling domains used for the original prescribed physical sequence. An ordered limit at one fixed period does not establish this coupled domain.
+- Preserve the full original common normalization and full transported source coefficients after every required independent integral; positivity of a contact Gram matrix or an auxiliary normalized kernel does not supply the determinant bound.
+- The noncritical intervals supplied by B08.2.1 must be related to the actual domain used in tuning, and the necessary physical normalized determinant margin there must be established. Genericity, finite exclusion of masses, a source-free partition lower bound or relative conditioning alone is insufficient.
+
+**Assessment:** Actual-domain applicability and sufficient conditioning for the original tuning and trajectory remain unproved.
+
+Remaining condition: Actual-domain applicability and sufficient conditioning for the original tuning and trajectory remain unproved.
+
+Next action: Supply and separately review this exact physical obligation at immutable proof and review pins.
 #### B08.3
 
 **Actual physical mass tuning at each required regulator — 1/5 point (0.2).**

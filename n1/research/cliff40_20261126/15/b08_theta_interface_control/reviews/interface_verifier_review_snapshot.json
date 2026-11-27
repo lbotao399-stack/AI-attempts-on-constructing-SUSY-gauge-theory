@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-27",
+  "scientific_parent": "9b4dac37de58729ce0734963ab47e287e1cfee33",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/theta_lattice",
+  "review_type": "Separate internal AI implementation review and independent read-only replay",
+  "command": "python -I -B b08-next40p32/interface/verify_full_link_theta_variation.py",
+  "exit_code": 0,
+  "declared_grouped_checks": 13,
+  "complete_even_source_positions": 2048,
+  "certificate_written_by_reviewer": false,
+  "new_completion_credit": 0,
+  "files": {
+    "interface/verify_full_link_theta_variation.py": {
+      "bytes": 14663,
+      "sha256": "b4a96b078770b9bc176e7361bf49c12e568d047efa3ec1faddf74b3a764feafb",
+      "git_blob": "1bf63c0b044a262599dcc1d07b015aa26cc1b4b3"
+    },
+    "interface/full_link_theta_variation.md": {
+      "bytes": 19131,
+      "sha256": "48cd8a44717a332ab94c3c0b9bbfb74e708f4931595619cd9335bc49bc6d30c9",
+      "git_blob": "cea3d6b8f469f4e7086ef125ea5567df6bb6111b"
+    },
+    "interface/full_link_theta_variation_certificate.json": {
+      "bytes": 8995,
+      "sha256": "3fff511e74ce9b571db5c5f974053c5680683186880d25b970e672cb322e638d",
+      "git_blob": "e49a3e4bcd5ffad8a693ba66a71e13b2fc943c55"
+    },
+    "interface/finite_checks.md": {
+      "bytes": 4540,
+      "sha256": "13d88ac4bae211dd06cf3219a5584f12e85f3311de8908aa43198eeda29b8487",
+      "git_blob": "533bf2c9354538c3c592191f198f842e3250fe5e"
+    },
+    "interface/author_receipt.json": {
+      "bytes": 1719,
+      "sha256": "e162e586506d0c97df5239fa881d59acbc4655bb569180b911f46559004f5234",
+      "git_blob": "c6079bcd2131da7991bc2d0a78afe3eaecd51aa9"
+    },
+    "reviews/interface_verifier_review.md": {
+      "bytes": 4108,
+      "sha256": "1db4b4d16548300b74c6c28ab1535cbc7bf4a64b823b8058a961311c0bc325c2",
+      "git_blob": "9af17aff6ff37bc3b32fc6721bd85c4389e59492"
+    }
+  }
+}

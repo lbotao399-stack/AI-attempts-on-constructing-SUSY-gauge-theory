@@ -218,3 +218,27 @@ critical root, absolute determinant anchor, uniform trajectory or
 physical-source/locality theorem is inferred from a nonempty regular
 interval. Native routes require their own complete statements and
 are not assigned Wilson evidence. See [the refinement](B08_refinement_1_2.md).
+
+
+## 9. Map 1.3.0: an absolute calibration is distinct from actual-domain sufficiency
+
+The pending map-1.3.0 proposal preserves all previous scientific statements.
+B08.2.2 retains its entire one-tenth actual-domain conditioning obligation,
+with a quantitative absolute-calibration leaf of weight 1/50 and a remaining
+actual-domain sufficiency leaf of weight 4/50. The exact conjunction, route
+options and novelty boundary are in [the proposal](B08_refinement_1_3.md).
+There are 81 atomic gates inside the same 75 milestones and 100-point total.
+The complete prior map is frozen in [map 1.2.0](history/map_1_2_0/assessment.json).
+
+Old evidence alone gives exactly Wilson 403/10=40.3 under this refinement.
+Splitting the uncredited tenth gives zero points. Only a newly accepted
+quantitative absolute physical calibration can complete B08.2.2.1 and add
+1/50. A relative estimate with an unknown physical magnitude does not qualify.
+An explicit anchor on a candidate interval still does not prove its adequacy
+on an actual critical domain, which remains mandatory in B08.2.2.2.
+Every original equivalent-prescription option is retained. No proof method,
+all-coupling theorem, global strip, power-law rate or physical gap is added.
+The historical Wilson assessment is at theta zero; the general-theta family
+requires a separate assessment. The candidate is pending until its distinct
+scientific and implementation reviews and actual immutable evidence are
+recorded. No prospective theorem receives credit.

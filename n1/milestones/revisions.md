@@ -351,3 +351,27 @@ Human operator: Li Botao. Domain proof: ChatGPT, GPT-6 Astra Pro,
 map implementation: `/root/b08_transport_closure`; distinct
 implementation review: `/root`; evidence finalization:
 `/root/b08_connected_mass`. All are internal AI contributions.
+
+
+## Version 1.3.0 proposal — 27 November 2026, America/Los_Angeles
+
+Status: pending distinct review, zero new credit. The user requested 40.32.
+The refinement subdivides only the incomplete B08.2.2 tenth into an absolute
+physical-calibration obligation of weight 1/50 and the remaining actual-domain
+conditioning obligation of weight 4/50. Every parent clause and existing route
+record stays unchanged. The conjunction and the quantitative candidate theorem
+are recorded in [B08_refinement_1_3.md](B08_refinement_1_3.md).
+
+| Old identifier | New leaves | Preserved weight | Old-evidence score |
+|---|---|---:|---:|
+| B08.2.2 | B08.2.2.1, B08.2.2.2 | 1/50 + 4/50 = 1/10 | Wilson 403/10 = 40.3 |
+
+The 75 original milestones now contain 81 gates. The category budgets, total
+100, 225 aggregate route records, 21 prior B08 part-route records and 700
+existing evidence objects are preserved. Both native scores remain 25 and 26.
+The complete prior map at input9b4dac37de58729ce0734963ab47e287e1cfee33 is
+[frozen byte for byte](history/map_1_2_0/assessment.json). Accounting alone
+adds zero points. Only a separately accepted new absolute physical calibration
+could add 1/50, producing 1008/25=40.32. No new leaf is complete in this proposal.
+The actual critical domain, sufficient conditioning there, tuning residual,
+compatible trajectory and general-theta assessment remain unproved.

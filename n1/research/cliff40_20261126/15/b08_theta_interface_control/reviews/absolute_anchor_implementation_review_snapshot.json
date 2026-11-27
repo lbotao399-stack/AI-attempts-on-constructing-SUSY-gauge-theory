@@ -1,0 +1,341 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/theta_response",
+  "scope": "Static implementation, independent local accounting replay, current pending-candidate and immutable prior-map preservation; no future output or science-commit acceptance.",
+  "actual_input_commit": "9b4dac37de58729ce0734963ab47e287e1cfee33",
+  "actual_input_tree": "f0808d388ad53b93b9640ec47db1f702fec5a1a1",
+  "actual_input_tree_independently_retrieved": true,
+  "actual_input_tree_truncated": false,
+  "versioned_prior_map_files": [
+    {
+      "input_path": "n1/milestones/B08_refinement_1_1.md",
+      "local_snapshot": "work/n1/milestones/history/map_1_2_0/B08_refinement_1_1.md",
+      "git_blob": "2384df47c50fca978b1f5a03385b9224c5fd1b9a"
+    },
+    {
+      "input_path": "n1/milestones/B08_refinement_1_2.md",
+      "local_snapshot": "work/n1/milestones/history/map_1_2_0/B08_refinement_1_2.md",
+      "git_blob": "47442def32a9b0d5ce287534647073acaca0d75a"
+    },
+    {
+      "input_path": "n1/milestones/README.md",
+      "local_snapshot": "work/n1/milestones/history/map_1_2_0/README.md",
+      "git_blob": "8e9c2940f6c0052bcbc2a73a20d33ba1338ef091"
+    },
+    {
+      "input_path": "n1/milestones/assessment.json",
+      "local_snapshot": "work/n1/milestones/history/map_1_2_0/assessment.json",
+      "git_blob": "31342505a427260131edb07610cb201881d35b39"
+    },
+    {
+      "input_path": "n1/milestones/catalog.md",
+      "local_snapshot": "work/n1/milestones/history/map_1_2_0/catalog.md",
+      "git_blob": "2f340131bea986344da4d2c6df2e3f8f7fab4c04"
+    },
+    {
+      "input_path": "n1/milestones/history/map_1_0_0/README.md",
+      "local_snapshot": "work/n1/milestones/history/map_1_2_0/history/map_1_0_0/README.md",
+      "git_blob": "583117085ef38910345c8d7e402803b261f6cab6"
+    },
+    {
+      "input_path": "n1/milestones/history/map_1_0_0/assessment.json",
+      "local_snapshot": "work/n1/milestones/history/map_1_2_0/history/map_1_0_0/assessment.json",
+      "git_blob": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729"
+    },
+    {
+      "input_path": "n1/milestones/history/map_1_0_0/catalog.md",
+      "local_snapshot": "work/n1/milestones/history/map_1_2_0/history/map_1_0_0/catalog.md",
+      "git_blob": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886"
+    },
+    {
+      "input_path": "n1/milestones/history/map_1_0_0/ledger.json",
+      "local_snapshot": "work/n1/milestones/history/map_1_2_0/history/map_1_0_0/ledger.json",
+      "git_blob": "e4de9bd123cb27b6aa89fdc5f597a5df0b913d74"
+    },
+    {
+      "input_path": "n1/milestones/history/map_1_0_0/manage.py",
+      "local_snapshot": "work/n1/milestones/history/map_1_2_0/history/map_1_0_0/manage.py",
+      "git_blob": "cc41678f81f75af08e8f921c6f98e110260cda5e"
+    },
+    {
+      "input_path": "n1/milestones/history/map_1_0_0/obstructions.md",
+      "local_snapshot": "work/n1/milestones/history/map_1_2_0/history/map_1_0_0/obstructions.md",
+      "git_blob": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab"
+    },
+    {
+      "input_path": "n1/milestones/history/map_1_0_0/revisions.md",
+      "local_snapshot": "work/n1/milestones/history/map_1_2_0/history/map_1_0_0/revisions.md",
+      "git_blob": "9bc4ce23d62048f1a7bc4653965ecc346aab5555"
+    },
+    {
+      "input_path": "n1/milestones/history/map_1_0_0/scope_audit.md",
+      "local_snapshot": "work/n1/milestones/history/map_1_2_0/history/map_1_0_0/scope_audit.md",
+      "git_blob": "120f23f7ca2931b0760c97fbe806e1658027b04b"
+    },
+    {
+      "input_path": "n1/milestones/history/map_1_0_0/workflow.md",
+      "local_snapshot": "work/n1/milestones/history/map_1_2_0/history/map_1_0_0/workflow.md",
+      "git_blob": "3f735d72c96156543597a3ac50c9511bd0bf2d4c"
+    },
+    {
+      "input_path": "n1/milestones/history/map_1_1_0/B08_refinement_1_1.md",
+      "local_snapshot": "work/n1/milestones/history/map_1_2_0/history/map_1_1_0/B08_refinement_1_1.md",
+      "git_blob": "2384df47c50fca978b1f5a03385b9224c5fd1b9a"
+    },
+    {
+      "input_path": "n1/milestones/history/map_1_1_0/README.md",
+      "local_snapshot": "work/n1/milestones/history/map_1_2_0/history/map_1_1_0/README.md",
+      "git_blob": "a7992be7851745eb056ee1082bd3886d8eff9cf0"
+    },
+    {
+      "input_path": "n1/milestones/history/map_1_1_0/assessment.json",
+      "local_snapshot": "work/n1/milestones/history/map_1_2_0/history/map_1_1_0/assessment.json",
+      "git_blob": "2a6eacb1dc0dfa3342c822e8299da2c5d8d4ebfd"
+    },
+    {
+      "input_path": "n1/milestones/history/map_1_1_0/catalog.md",
+      "local_snapshot": "work/n1/milestones/history/map_1_2_0/history/map_1_1_0/catalog.md",
+      "git_blob": "84a08c5e81f1d09e4de873e7c340a5428299a986"
+    },
+    {
+      "input_path": "n1/milestones/history/map_1_1_0/history/map_1_0_0/README.md",
+      "local_snapshot": "work/n1/milestones/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/README.md",
+      "git_blob": "583117085ef38910345c8d7e402803b261f6cab6"
+    },
+    {
+      "input_path": "n1/milestones/history/map_1_1_0/history/map_1_0_0/assessment.json",
+      "local_snapshot": "work/n1/milestones/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/assessment.json",
+      "git_blob": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729"
+    },
+    {
+      "input_path": "n1/milestones/history/map_1_1_0/history/map_1_0_0/catalog.md",
+      "local_snapshot": "work/n1/milestones/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/catalog.md",
+      "git_blob": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886"
+    },
+    {
+      "input_path": "n1/milestones/history/map_1_1_0/history/map_1_0_0/ledger.json",
+      "local_snapshot": "work/n1/milestones/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/ledger.json",
+      "git_blob": "e4de9bd123cb27b6aa89fdc5f597a5df0b913d74"
+    },
+    {
+      "input_path": "n1/milestones/history/map_1_1_0/history/map_1_0_0/manage.py",
+      "local_snapshot": "work/n1/milestones/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/manage.py",
+      "git_blob": "cc41678f81f75af08e8f921c6f98e110260cda5e"
+    },
+    {
+      "input_path": "n1/milestones/history/map_1_1_0/history/map_1_0_0/obstructions.md",
+      "local_snapshot": "work/n1/milestones/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/obstructions.md",
+      "git_blob": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab"
+    },
+    {
+      "input_path": "n1/milestones/history/map_1_1_0/history/map_1_0_0/revisions.md",
+      "local_snapshot": "work/n1/milestones/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/revisions.md",
+      "git_blob": "9bc4ce23d62048f1a7bc4653965ecc346aab5555"
+    },
+    {
+      "input_path": "n1/milestones/history/map_1_1_0/history/map_1_0_0/scope_audit.md",
+      "local_snapshot": "work/n1/milestones/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/scope_audit.md",
+      "git_blob": "120f23f7ca2931b0760c97fbe806e1658027b04b"
+    },
+    {
+      "input_path": "n1/milestones/history/map_1_1_0/history/map_1_0_0/workflow.md",
+      "local_snapshot": "work/n1/milestones/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/workflow.md",
+      "git_blob": "3f735d72c96156543597a3ac50c9511bd0bf2d4c"
+    },
+    {
+      "input_path": "n1/milestones/history/map_1_1_0/ledger.json",
+      "local_snapshot": "work/n1/milestones/history/map_1_2_0/history/map_1_1_0/ledger.json",
+      "git_blob": "96e842a10d61d49bfd4afbf0053baa0eb655fbe2"
+    },
+    {
+      "input_path": "n1/milestones/history/map_1_1_0/manage.py",
+      "local_snapshot": "work/n1/milestones/history/map_1_2_0/history/map_1_1_0/manage.py",
+      "git_blob": "974d7b80e2d1e32cd54a8b4dc060ea9e1af18532"
+    },
+    {
+      "input_path": "n1/milestones/history/map_1_1_0/obstructions.md",
+      "local_snapshot": "work/n1/milestones/history/map_1_2_0/history/map_1_1_0/obstructions.md",
+      "git_blob": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab"
+    },
+    {
+      "input_path": "n1/milestones/history/map_1_1_0/revisions.md",
+      "local_snapshot": "work/n1/milestones/history/map_1_2_0/history/map_1_1_0/revisions.md",
+      "git_blob": "8a4bb7b6683c6f1f9f1961f8e07f7d03c2a5d306"
+    },
+    {
+      "input_path": "n1/milestones/history/map_1_1_0/scope_audit.md",
+      "local_snapshot": "work/n1/milestones/history/map_1_2_0/history/map_1_1_0/scope_audit.md",
+      "git_blob": "5f2beab4e40a737bf6781a6168f4a3a773819314"
+    },
+    {
+      "input_path": "n1/milestones/history/map_1_1_0/test_refined_scoring.py",
+      "local_snapshot": "work/n1/milestones/history/map_1_2_0/history/map_1_1_0/test_refined_scoring.py",
+      "git_blob": "b29dd592ed17c35170f9bada65196402dbd5afb4"
+    },
+    {
+      "input_path": "n1/milestones/history/map_1_1_0/workflow.md",
+      "local_snapshot": "work/n1/milestones/history/map_1_2_0/history/map_1_1_0/workflow.md",
+      "git_blob": "588ffe4d9add2dd17b6031c7775ecf4c41ef80c5"
+    },
+    {
+      "input_path": "n1/milestones/ledger.json",
+      "local_snapshot": "work/n1/milestones/history/map_1_2_0/ledger.json",
+      "git_blob": "6c82c249e379c9e29f08b926dbdea348078cf593"
+    },
+    {
+      "input_path": "n1/milestones/manage.py",
+      "local_snapshot": "work/n1/milestones/history/map_1_2_0/manage.py",
+      "git_blob": "e07b183d9d53a7da847794e8061e19da24818a91"
+    },
+    {
+      "input_path": "n1/milestones/obstructions.md",
+      "local_snapshot": "work/n1/milestones/history/map_1_2_0/obstructions.md",
+      "git_blob": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab"
+    },
+    {
+      "input_path": "n1/milestones/revisions.md",
+      "local_snapshot": "work/n1/milestones/history/map_1_2_0/revisions.md",
+      "git_blob": "e0def3a474db4fc2cec28b5304d8cd350f55eba0"
+    },
+    {
+      "input_path": "n1/milestones/scope_audit.md",
+      "local_snapshot": "work/n1/milestones/history/map_1_2_0/scope_audit.md",
+      "git_blob": "60abec1e5d9c2cded2b44fb6f3363892da8b632f"
+    },
+    {
+      "input_path": "n1/milestones/test_refined_scoring.py",
+      "local_snapshot": "work/n1/milestones/history/map_1_2_0/test_refined_scoring.py",
+      "git_blob": "3de1cc21e0fa403d3e7244b67de8314810ab39bb"
+    },
+    {
+      "input_path": "n1/milestones/test_running_domain_scoring.py",
+      "local_snapshot": "work/n1/milestones/history/map_1_2_0/test_running_domain_scoring.py",
+      "git_blob": "b34ab0782433c7a2b17f1ed0db2c76b11575819c"
+    },
+    {
+      "input_path": "n1/milestones/workflow.md",
+      "local_snapshot": "work/n1/milestones/history/map_1_2_0/workflow.md",
+      "git_blob": "8a940171943b04c0c84ba1660e29f92fe6a071bb"
+    }
+  ],
+  "full_prior_ledger_recovered_exactly": true,
+  "retained_prior_evidence_objects": 700,
+  "prior_maps_byte_identical_render_count": 3,
+  "prior_rendered_product_count": 12,
+  "pending_regeneration": {
+    "byte_identical_generated_files": [
+      "ledger.json",
+      "README.md",
+      "catalog.md",
+      "assessment.json",
+      "obstructions.md"
+    ],
+    "receipt_byte_identical": true,
+    "stdout_exact_json": "{\"pending\": true, \"atomic_gates\": 81, \"route_scores\": {\"native_original\": 25, \"native_corners\": 26, \"wilson_majorana\": 40.3}}"
+  },
+  "safe_receipt_rejections": [
+    {
+      "case": "missing_receipt",
+      "exception": "FileNotFoundError",
+      "message": "[Errno 2] No such file or directory: '/tmp/map13_rejection_review_clbvylag/science_tree_verified.json'",
+      "all_fixture_bytes_unchanged": true
+    },
+    {
+      "case": "receipt_not_verified",
+      "exception": "RuntimeError",
+      "message": "Actual science commit and parent not verified",
+      "all_fixture_bytes_unchanged": true
+    },
+    {
+      "case": "receipt_commit_mismatch",
+      "exception": "RuntimeError",
+      "message": "Actual science commit and parent not verified",
+      "all_fixture_bytes_unchanged": true
+    },
+    {
+      "case": "receipt_parent_mismatch",
+      "exception": "RuntimeError",
+      "message": "Actual science commit and parent not verified",
+      "all_fixture_bytes_unchanged": true
+    }
+  ],
+  "real_stage_bytes_unchanged_by_rejections": true,
+  "regression_replay": {
+    "command": "python submission40p32/work/n1/milestones/test_absolute_anchor_scoring.py",
+    "tests": 8,
+    "passed": 8,
+    "unequal_leaf_subsets": 128
+  },
+  "pending_scores_rational": {
+    "native_original": {
+      "numerator": 25,
+      "denominator": 1
+    },
+    "native_corners": {
+      "numerator": 26,
+      "denominator": 1
+    },
+    "wilson_majorana": {
+      "numerator": 403,
+      "denominator": 10
+    }
+  },
+  "pending_atomic_gates": 81,
+  "reviewed_files": {
+    "submission40p32/prepare_pending_refinement.py": {
+      "bytes": 12286,
+      "sha256": "b11c04ced34f56278df8718f3bdf4a49bd30b8676cabd4e38328d1dc8e2986db",
+      "git_blob": "5dfbb617946e86ade037e69645761d55ddf3388c"
+    },
+    "submission40p32/finalize_evidence.py": {
+      "bytes": 15756,
+      "sha256": "ea7df2bf177a003dc04ba4ebf4eebfc8b888c62312532daf88d401e1fe39ab6d",
+      "git_blob": "c22872e2fafb6a1e2e33ad8f1db5b3222e853e07"
+    },
+    "submission40p32/work/n1/milestones/manage.py": {
+      "bytes": 48545,
+      "sha256": "baeb0d5182c727c9b1dcdf8e5e3386e198c7b18a31ca2d3705ef310f51feb26c",
+      "git_blob": "f9b25c88e35b2e55a599de898f1416526d1f334c"
+    },
+    "submission40p32/work/n1/milestones/test_absolute_anchor_scoring.py": {
+      "bytes": 10147,
+      "sha256": "81cd7c155e6a96e9e1c43f130567ccf30f9730a537830f921c184418f506b2ce",
+      "git_blob": "42df4cf6a5a035a0ae4139f9a581e0e2a52c695b"
+    },
+    "submission40p32/work/n1/milestones/ledger.json": {
+      "bytes": 1381846,
+      "sha256": "d9400e0205fbe3ba755c1629bf52dcf559b11e944d84d5ca20a30bbdf4831610",
+      "git_blob": "873dd1470b640f61b69d849cd9be6b82aa49503b"
+    },
+    "submission40p32/work/n1/milestones/assessment.json": {
+      "bytes": 12745,
+      "sha256": "32bd68c9bd05d9888af6050e1b410c48286fe66956adffa0ac4293f845a8fe06",
+      "git_blob": "d7d353569618e8c2bcd9d67cfef5d6a528dd8856"
+    },
+    "submission40p32/work/n1/milestones/B08_refinement_1_3.md": {
+      "bytes": 10593,
+      "sha256": "79c3e204afe7c25a1957a78d340a925807a59640a62875f2d6fe3a4621bdb435",
+      "git_blob": "4d3b59e280e43550dde48eaab4835e262acff9be"
+    },
+    "submission40p32/prior_map_1_2_0_snapshot.json": {
+      "bytes": 4159,
+      "sha256": "fc702c3ae2654aef4ea6ffec9028eae4983a303f7e837669e32a50022d00315f",
+      "git_blob": "4cffe173c028599f403b3fab6edd3abf6ed3004f"
+    },
+    "submission40p32/pending_refinement_receipt.json": {
+      "bytes": 542,
+      "sha256": "016b6896920f8c05cb0f46f73924c0d12e5a0a9feedb602f1a90d29c1cb0ad87",
+      "git_blob": "207506555ed664b5364e0438390948940f376a56"
+    }
+  },
+  "decision": "accepted_at_stated_implementation_boundary",
+  "accepting_finalizer_path_executed": false,
+  "actual_new_science_commit_certified": false,
+  "actual_new_score_certified": false,
+  "manager_and_executing_finalizer_actual_tree_guards_reviewed": true,
+  "review_file": {
+    "path": "reviews/absolute_anchor_implementation_review.md",
+    "bytes": 11138,
+    "sha256": "fa74f5ccb322e51e5e8148f953004a06436730f67acb15334224367f9383ebf4",
+    "git_blob": "5d93c1b63ffbc13450c0acbc95996f2772148be8"
+  }
+}

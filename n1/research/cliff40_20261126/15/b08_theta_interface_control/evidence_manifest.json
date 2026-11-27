@@ -1,0 +1,215 @@
+{
+  "scientific_parent": "9b4dac37de58729ce0734963ab47e287e1cfee33",
+  "repository_prefix": "n1/research/cliff40_20261126/15/b08_theta_interface_control/",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root",
+  "evidence": [
+    {
+      "path": "scope/absolute_original_determinant_anchor.md",
+      "kind": "proof_note",
+      "scope": "New separately reviewed quantitative absolute calibration of the original theta-zero normalized determinant, with exact degree and explicit positive margin on admitted same-family candidate subintervals. Actual tuned-mass inclusion and sufficient conditioning there remain unproved. This supports only B08.2.2.1 after the reviewed refinement; it does not close original B08.",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.2.2.1"
+      ],
+      "bytes": 27274,
+      "sha256": "a1085223da7cb504a152643c4ad9adec068eaeaba69ea4be6e68ec2afeda328a",
+      "git_blob": "78763b28c179c38dea01e473f99fcab8df8c4a31"
+    },
+    {
+      "path": "scope/verify_absolute_original_determinant_anchor.py",
+      "kind": "verification_script",
+      "scope": "New separately reviewed quantitative absolute calibration of the original theta-zero normalized determinant, with exact degree and explicit positive margin on admitted same-family candidate subintervals. Actual tuned-mass inclusion and sufficient conditioning there remain unproved. This supports only B08.2.2.1 after the reviewed refinement; it does not close original B08.",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.2.2.1"
+      ],
+      "bytes": 19408,
+      "sha256": "4a7ebddb1f16564bc130ae6855c2723aa112d3d58d99314c73d9c6fea9a5faaf",
+      "git_blob": "eeeb4813df8326460a1e0e60e287c2fcadcdc318"
+    },
+    {
+      "path": "scope/absolute_original_determinant_anchor_certificate.json",
+      "kind": "finite_certificate",
+      "scope": "New separately reviewed quantitative absolute calibration of the original theta-zero normalized determinant, with exact degree and explicit positive margin on admitted same-family candidate subintervals. Actual tuned-mass inclusion and sufficient conditioning there remain unproved. This supports only B08.2.2.1 after the reviewed refinement; it does not close original B08.",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.2.2.1"
+      ],
+      "bytes": 4752,
+      "sha256": "33f04d7f8fe7b3d6c02145c8f0aa0c1028bc4e59e5ca7b0aa9f009d05b8c647e",
+      "git_blob": "89d53bd56a29d9ea5ed7e3cc8c4fdebc71c06941"
+    },
+    {
+      "path": "response/reviews/absolute_determinant_anchor_review.md",
+      "kind": "scope_review",
+      "scope": "New separately reviewed quantitative absolute calibration of the original theta-zero normalized determinant, with exact degree and explicit positive margin on admitted same-family candidate subintervals. Actual tuned-mass inclusion and sufficient conditioning there remain unproved. This supports only B08.2.2.1 after the reviewed refinement; it does not close original B08.",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.2.2.1"
+      ],
+      "bytes": 14175,
+      "sha256": "163a3eb5f0657a0f2d0252d779f921e945b530388d58b6f7748b7db407c832ff",
+      "git_blob": "bb0567a15b10203c3a37c71778d41f913142d49d"
+    },
+    {
+      "path": "reviews/absolute_anchor_verifier_review.md",
+      "kind": "scope_review",
+      "scope": "New separately reviewed quantitative absolute calibration of the original theta-zero normalized determinant, with exact degree and explicit positive margin on admitted same-family candidate subintervals. Actual tuned-mass inclusion and sufficient conditioning there remain unproved. This supports only B08.2.2.1 after the reviewed refinement; it does not close original B08.",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.2.2.1"
+      ],
+      "bytes": 3817,
+      "sha256": "979cb0428dacddb5771d328f95698184c69c5a4feadd637204a748571446237d",
+      "git_blob": "a56c84abc70bf4e897b74361721d9cd6fae25e51"
+    },
+    {
+      "path": "reviews/absolute_anchor_scope_review.md",
+      "kind": "scope_review",
+      "scope": "New separately reviewed quantitative absolute calibration of the original theta-zero normalized determinant, with exact degree and explicit positive margin on admitted same-family candidate subintervals. Actual tuned-mass inclusion and sufficient conditioning there remain unproved. This supports only B08.2.2.1 after the reviewed refinement; it does not close original B08.",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.2.2.1"
+      ],
+      "bytes": 14449,
+      "sha256": "925210a9d05216fc9146a2088099af6f4b14f7b2536b55e8ccbd19c1af9c7e6b",
+      "git_blob": "3bb3e9a418ee41ee38d967a01517e35c1a02c07c"
+    },
+    {
+      "path": "interface/full_link_theta_variation.md",
+      "kind": "proof_note",
+      "scope": "New complete lattice theta-interface variation or normalized source theorem at its explicit domain and coefficientwise scope. All original fields, complete sources, interface measures and pointwise spectator requirements are retained. No renormalized summed source norm, critical-domain inclusion, general-theta construction score or separate historical theta-zero credit is supplied.",
+      "attach_to": [
+        "B08"
+      ],
+      "bytes": 19131,
+      "sha256": "48cd8a44717a332ab94c3c0b9bbfb74e708f4931595619cd9335bc49bc6d30c9",
+      "git_blob": "cea3d6b8f469f4e7086ef125ea5567df6bb6111b"
+    },
+    {
+      "path": "interface/verify_full_link_theta_variation.py",
+      "kind": "verification_script",
+      "scope": "New complete lattice theta-interface variation or normalized source theorem at its explicit domain and coefficientwise scope. All original fields, complete sources, interface measures and pointwise spectator requirements are retained. No renormalized summed source norm, critical-domain inclusion, general-theta construction score or separate historical theta-zero credit is supplied.",
+      "attach_to": [
+        "B08"
+      ],
+      "bytes": 14663,
+      "sha256": "b4a96b078770b9bc176e7361bf49c12e568d047efa3ec1faddf74b3a764feafb",
+      "git_blob": "1bf63c0b044a262599dcc1d07b015aa26cc1b4b3"
+    },
+    {
+      "path": "interface/full_link_theta_variation_certificate.json",
+      "kind": "finite_certificate",
+      "scope": "New complete lattice theta-interface variation or normalized source theorem at its explicit domain and coefficientwise scope. All original fields, complete sources, interface measures and pointwise spectator requirements are retained. No renormalized summed source norm, critical-domain inclusion, general-theta construction score or separate historical theta-zero credit is supplied.",
+      "attach_to": [
+        "B08"
+      ],
+      "bytes": 8995,
+      "sha256": "3fff511e74ce9b571db5c5f974053c5680683186880d25b970e672cb322e638d",
+      "git_blob": "e49a3e4bcd5ffad8a693ba66a71e13b2fc943c55"
+    },
+    {
+      "path": "response/reviews/full_link_variation_review.md",
+      "kind": "scope_review",
+      "scope": "New complete lattice theta-interface variation or normalized source theorem at its explicit domain and coefficientwise scope. All original fields, complete sources, interface measures and pointwise spectator requirements are retained. No renormalized summed source norm, critical-domain inclusion, general-theta construction score or separate historical theta-zero credit is supplied.",
+      "attach_to": [
+        "B08"
+      ],
+      "bytes": 8974,
+      "sha256": "b44c50ea163c2881b8dbcf9d38e4a5b9faf7f6252327b59f0e9c7bdd500c281c",
+      "git_blob": "bf51e797f83a071cd79d8a7d7c4beedf4c71e8ec"
+    },
+    {
+      "path": "reviews/interface_verifier_review.md",
+      "kind": "scope_review",
+      "scope": "New complete lattice theta-interface variation or normalized source theorem at its explicit domain and coefficientwise scope. All original fields, complete sources, interface measures and pointwise spectator requirements are retained. No renormalized summed source norm, critical-domain inclusion, general-theta construction score or separate historical theta-zero credit is supplied.",
+      "attach_to": [
+        "B08"
+      ],
+      "bytes": 4108,
+      "sha256": "1db4b4d16548300b74c6c28ab1535cbc7bf4a64b823b8058a961311c0bc325c2",
+      "git_blob": "9af17aff6ff37bc3b32fc6721bd85c4389e59492"
+    },
+    {
+      "path": "response/normalized_theta_interface_sources.md",
+      "kind": "proof_note",
+      "scope": "New complete lattice theta-interface variation or normalized source theorem at its explicit domain and coefficientwise scope. All original fields, complete sources, interface measures and pointwise spectator requirements are retained. No renormalized summed source norm, critical-domain inclusion, general-theta construction score or separate historical theta-zero credit is supplied.",
+      "attach_to": [
+        "B08"
+      ],
+      "bytes": 21933,
+      "sha256": "af3154c8f098a20bfc07de814e9a21500d05ce3b8af5f3926fb1443bf7b60ff4",
+      "git_blob": "96520b700ef94c6a710f3fc9d82fb880172dce0e"
+    },
+    {
+      "path": "interface/reviews/normalized_source_review.md",
+      "kind": "scope_review",
+      "scope": "New complete lattice theta-interface variation or normalized source theorem at its explicit domain and coefficientwise scope. All original fields, complete sources, interface measures and pointwise spectator requirements are retained. No renormalized summed source norm, critical-domain inclusion, general-theta construction score or separate historical theta-zero credit is supplied.",
+      "attach_to": [
+        "B08"
+      ],
+      "bytes": 11209,
+      "sha256": "66d46eff1d07416bfe5d53b3151bd612c4f4bf26d57fe8fbdba11c3b9b8607f4",
+      "git_blob": "7cd5f2f4f9407d8454805378b8ea742fba05107c"
+    },
+    {
+      "path": "reviews/absolute_anchor_implementation_review.md",
+      "kind": "scope_review",
+      "scope": "Distinct static implementation, isolated pending preparation and accounting review; no actual later accepting execution or remote publication is certified by this review.",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.2.2.1"
+      ],
+      "bytes": 11138,
+      "sha256": "fa74f5ccb322e51e5e8148f953004a06436730f67acb15334224367f9383ebf4",
+      "git_blob": "5d93c1b63ffbc13450c0acbc95996f2772148be8"
+    },
+    {
+      "path": "verification_manifest.json",
+      "kind": "finite_certificate",
+      "scope": "Exact frozen proof/review/source hashes and actual finite replays. Declared scientific/provenance finite total59;8 accounting tests are separate. Finite checks do not prove critical tuning, an interacting continuum limit or general-theta assessment.",
+      "attach_to": [
+        "B08"
+      ],
+      "bytes": 15114,
+      "sha256": "684d9dfdf837ddb3c474db6f0b49f6829f8f00879adfccffb05ea9d3edb5b261",
+      "git_blob": "4e45ce0f09ba98dea289c1d5d9ee77e2c328886d"
+    },
+    {
+      "path": "README.md",
+      "kind": "status_note",
+      "scope": "Integrated scope, exact results and verification boundaries of the new absolute-calibration and theta-interface packet. Canonical acceptance is separately pinned; no original B08 closure is asserted.",
+      "attach_to": [
+        "B08"
+      ],
+      "bytes": 10627,
+      "sha256": "3d8cd8a961be78bc00347106641e3dd4b7ccc6dd8637614d14e11a1ce11f999c",
+      "git_blob": "4c0e251784399c6be52a16866cbd93a4e93c5784"
+    },
+    {
+      "path": "scoring/finalize_evidence.py",
+      "kind": "verification_script",
+      "scope": "Reviewed guarded accounting implementation. It requires actual published pending and proof/review bytes before applying the single accepted absolute-calibration leaf; its execution and actual output require separate verification.",
+      "attach_to": [
+        "B08"
+      ],
+      "bytes": 15756,
+      "sha256": "ea7df2bf177a003dc04ba4ebf4eebfc8b888c62312532daf88d401e1fe39ab6d",
+      "git_blob": "c22872e2fafb6a1e2e33ad8f1db5b3222e853e07"
+    }
+  ]
+}

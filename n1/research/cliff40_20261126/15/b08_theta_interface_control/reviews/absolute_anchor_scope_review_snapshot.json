@@ -1,0 +1,503 @@
+{
+  "date_utc": "2026-11-27",
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/theta_lattice",
+  "proof_author": "ChatGPT, GPT-6 Astra Pro, /root/b08_scope_35",
+  "distinct_analytic_reviewer": "ChatGPT, GPT-6 Astra Pro, /root/theta_response",
+  "map_proposal_and_implementation_author": "ChatGPT, GPT-6 Astra Pro, /root",
+  "scientific_input": "9b4dac37de58729ce0734963ab47e287e1cfee33",
+  "scientific_input_tree": "f0808d388ad53b93b9640ec47db1f702fec5a1a1",
+  "decision": "Accept the unchanged-parent necessary conjunction and accept the separately analytically reviewed original theta-zero determinant theorem as satisfying only Wilson B08.2.2.1 under the pinned scientific acceptance contract. This is not implementation, publication or actual-output acceptance.",
+  "review": {
+    "path": "reviews/absolute_anchor_scope_review.md",
+    "bytes": 14449,
+    "sha256": "925210a9d05216fc9146a2088099af6f4b14f7b2536b55e8ccbd19c1af9c7e6b",
+    "git_blob": "3bb3e9a418ee41ee38d967a01517e35c1a02c07c"
+  },
+  "reviewed_pending_files": [
+    {
+      "path": "submission40p32/work/n1/milestones/ledger.json",
+      "bytes": 1381846,
+      "sha256": "d9400e0205fbe3ba755c1629bf52dcf559b11e944d84d5ca20a30bbdf4831610",
+      "git_blob": "873dd1470b640f61b69d849cd9be6b82aa49503b"
+    },
+    {
+      "path": "submission40p32/work/n1/milestones/B08_refinement_1_3.md",
+      "bytes": 10593,
+      "sha256": "79c3e204afe7c25a1957a78d340a925807a59640a62875f2d6fe3a4621bdb435",
+      "git_blob": "4d3b59e280e43550dde48eaab4835e262acff9be"
+    },
+    {
+      "path": "submission40p32/work/n1/milestones/assessment.json",
+      "bytes": 12745,
+      "sha256": "32bd68c9bd05d9888af6050e1b410c48286fe66956adffa0ac4293f845a8fe06",
+      "git_blob": "d7d353569618e8c2bcd9d67cfef5d6a528dd8856"
+    }
+  ],
+  "historical_inputs_verified_against_actual_parent": [
+    {
+      "local": {
+        "path": "submission40p32/work/n1/milestones/history/map_1_2_0/ledger.json",
+        "bytes": 1364895,
+        "sha256": "733f1edd3477fbb12cff5aa7b39ea4481fc4e7bc7e741d4794b48b115f3f87fe",
+        "git_blob": "6c82c249e379c9e29f08b926dbdea348078cf593"
+      },
+      "repository_path": "n1/milestones/ledger.json",
+      "matches_actual_parent_tree": true
+    },
+    {
+      "local": {
+        "path": "submission40p32/work/n1/milestones/history/map_1_2_0/B08_refinement_1_2.md",
+        "bytes": 16469,
+        "sha256": "7f5f9887dca45293d7e53200f0b0b85d72b9aefae260f61d4527217711ec2cd6",
+        "git_blob": "47442def32a9b0d5ce287534647073acaca0d75a"
+      },
+      "repository_path": "n1/milestones/B08_refinement_1_2.md",
+      "matches_actual_parent_tree": true
+    },
+    {
+      "local": {
+        "path": "submission40p32/work/n1/milestones/history/map_1_2_0/workflow.md",
+        "bytes": 11656,
+        "sha256": "5f6eb7ba3850ed7b956ce50d9fe3d06ecd68c59d5fd3cf0fbbdcadf46d101b65",
+        "git_blob": "8a940171943b04c0c84ba1660e29f92fe6a071bb"
+      },
+      "repository_path": "n1/milestones/workflow.md",
+      "matches_actual_parent_tree": true
+    },
+    {
+      "local": {
+        "path": "submission40p32/work/n1/milestones/history/map_1_2_0/assessment.json",
+        "bytes": 14264,
+        "sha256": "d4c352249613ccf2afcb08d1b723005cd19a2dfe8123fec9163606cf0ba6bb69",
+        "git_blob": "31342505a427260131edb07610cb201881d35b39"
+      },
+      "repository_path": "n1/milestones/assessment.json",
+      "matches_actual_parent_tree": true
+    }
+  ],
+  "proof": {
+    "path": "scope/absolute_original_determinant_anchor.md",
+    "bytes": 27274,
+    "sha256": "a1085223da7cb504a152643c4ad9adec068eaeaba69ea4be6e68ec2afeda328a",
+    "git_blob": "78763b28c179c38dea01e473f99fcab8df8c4a31"
+  },
+  "distinct_analytic_review": {
+    "path": "response/reviews/absolute_determinant_anchor_review.md",
+    "bytes": 14175,
+    "sha256": "163a3eb5f0657a0f2d0252d779f921e945b530388d58b6f7748b7db407c832ff",
+    "git_blob": "bb0567a15b10203c3a37c71778d41f913142d49d"
+  },
+  "distinct_analytic_review_snapshot": {
+    "path": "response/reviews/absolute_determinant_anchor_review_snapshot.json",
+    "bytes": 10874,
+    "sha256": "ea7d3ac597bdc82a069608dd56d8015cb9d63bd3c2b02df0eed2eabe2bdc3230",
+    "git_blob": "ef6d3253c26574f785580c8c63ffccf4b6c3a598"
+  },
+  "source_registry": {
+    "path": "scope/source_registry.json",
+    "bytes": 7930,
+    "sha256": "54b3f1c0459aaa4ee532fb2bb5e28453e5b96d3875ccaa33ea76c8804acf1545",
+    "git_blob": "d36300ab6411dfe4fe2857c31a1e5a320fbf0bc1"
+  },
+  "source_pins": [
+    {
+      "local": {
+        "path": "scope/sources/original_condition.md",
+        "bytes": 15030,
+        "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+        "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba"
+      },
+      "commit": "437bce05fdfb2d49052d14d78b1ffa0555028145",
+      "repository_path": "n1/research/team_20261124/b08/README.md",
+      "network_refetched_by_analytic_reviewer": true,
+      "local_pin_verified_by_this_scope_reviewer": true
+    },
+    {
+      "local": {
+        "path": "scope/sources/original_ward_running_domains.md",
+        "bytes": 16519,
+        "sha256": "47e33f068067932de9860ce8d143e4ebbbb8987b3070fc57e64cb389355363ec",
+        "git_blob": "626d2445972c01ab453408c283616ad4609cd0c2"
+      },
+      "commit": "f93e673a00254e362fda297b2ba8ff8b993837d1",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_running_domain/domain/original_ward_running_domains.md",
+      "network_refetched_by_analytic_reviewer": true,
+      "local_pin_verified_by_this_scope_reviewer": true
+    },
+    {
+      "local": {
+        "path": "scope/sources/full_physical_chi_faithfulness.md",
+        "bytes": 16185,
+        "sha256": "e3b314c69a94f438107aa726cf397376010fc1cad520c7f49825f6e467a03c17",
+        "git_blob": "ee95a1b141c71ea87b3517a13e53c56088ebb60c"
+      },
+      "commit": "f93e673a00254e362fda297b2ba8ff8b993837d1",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_running_domain/signal/full_physical_chi_faithfulness.md",
+      "network_refetched_by_analytic_reviewer": true,
+      "local_pin_verified_by_this_scope_reviewer": true
+    },
+    {
+      "local": {
+        "path": "scope/sources/compact_ward_root.md",
+        "bytes": 29345,
+        "sha256": "30c660d449399a152378a47e540893f78cef1e4fcf55fe7f5ec86e0edd699e62",
+        "git_blob": "8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5"
+      },
+      "commit": "43e9be571916c970549ea327bff3f362dd98b2b1",
+      "repository_path": "n1/research/wilson_compact_ward_root/README.md",
+      "network_refetched_by_analytic_reviewer": true,
+      "local_pin_verified_by_this_scope_reviewer": true
+    },
+    {
+      "local": {
+        "path": "scope/sources/wilson_mass_normalization.md",
+        "bytes": 9511,
+        "sha256": "89bee8ace296063319cd807623e1bc6b8660e6a94cd988baa5f1a67ae5eb0e9c",
+        "git_blob": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901"
+      },
+      "commit": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+      "repository_path": "n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+      "network_refetched_by_analytic_reviewer": true,
+      "local_pin_verified_by_this_scope_reviewer": true
+    },
+    {
+      "local": {
+        "path": "scope/sources/source_transfer_theorem.md",
+        "bytes": 23939,
+        "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+        "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5"
+      },
+      "commit": "f93e673a00254e362fda297b2ba8ff8b993837d1",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_running_domain/response/sources/source_transfer_theorem.md",
+      "network_refetched_by_analytic_reviewer": true,
+      "local_pin_verified_by_this_scope_reviewer": true
+    },
+    {
+      "local": {
+        "path": "scope/sources/strictness_attempt.md",
+        "bytes": 5871,
+        "sha256": "d8a3c154fc2dd97a4f05f3637ee7db9b2e5580a33dcc3db13f836e8750d16081",
+        "git_blob": "58a611663e0aef125dfcf72f80cb6bd404e9ffbb"
+      },
+      "commit": "1dec137e4844d857daa04947614ccaa66dc733da",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_signal/determinant/strictness_attempt.md",
+      "network_refetched_by_analytic_reviewer": true,
+      "local_pin_verified_by_this_scope_reviewer": true
+    },
+    {
+      "local": {
+        "path": "scope/sources/current_and_ward.md",
+        "bytes": 17273,
+        "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+        "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5"
+      },
+      "commit": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_signal/determinant/sources/current_and_ward.md",
+      "network_refetched_by_analytic_reviewer": true,
+      "local_pin_verified_by_this_scope_reviewer": true
+    },
+    {
+      "local": {
+        "path": "scope/sources/B08_refinement_1_2.md",
+        "bytes": 16469,
+        "sha256": "7f5f9887dca45293d7e53200f0b0b85d72b9aefae260f61d4527217711ec2cd6",
+        "git_blob": "47442def32a9b0d5ce287534647073acaca0d75a"
+      },
+      "commit": "1dec137e4844d857daa04947614ccaa66dc733da",
+      "repository_path": "n1/milestones/B08_refinement_1_2.md",
+      "network_refetched_by_analytic_reviewer": true,
+      "local_pin_verified_by_this_scope_reviewer": true
+    }
+  ],
+  "source_verification_scope": "This scope reviewer checked the nine local source files against the completed analytic-review snapshot. The distinct analytic reviewer independently fetched all nine immutable original sources. No fresh network refetch or analytic-verifier replay was performed by this scope reviewer.",
+  "acceptance_contract_fields": [
+    "id",
+    "title",
+    "weight",
+    "credit_units",
+    "credit_divisor",
+    "acceptance",
+    "route_acceptance",
+    "scope_boundary",
+    "depends_on_parts",
+    "dependencies",
+    "credit_conjunction",
+    "credit_refinement_conjunction"
+  ],
+  "acceptance_contract_identifiers": [
+    "B08",
+    "B08.2",
+    "B08.2.1",
+    "B08.2.2",
+    "B08.2.2.1",
+    "B08.2.2.2"
+  ],
+  "acceptance_contract_serialization": "UTF-8 bytes of json.dumps(acceptance_contract, sort_keys=True, separators=(\",\", \":\"), ensure_ascii=False), with no final newline",
+  "acceptance_contract_sha256": "273787d80b26ef6240bf00793add745eb8e64e25dc60ecb08b20a00593326c7e",
+  "acceptance_contract": {
+    "map_version": "1.3.0",
+    "records": {
+      "B08": {
+        "id": "B08",
+        "title": "Nonperturbative zero soft-gluino-mass trajectory",
+        "weight": 1,
+        "credit_divisor": 5,
+        "acceptance": [
+          "Specify a gauge-invariant renormalization condition defining the soft gluino mass and prove the required bare trajectory exists in the interacting theory.",
+          "Wilson: control additive tuning and show the critical hopping trajectory stays in a domain where the needed locality and physical-source estimates apply.",
+          "Native: prove that the exact axial source symmetry fixes the soft-mass coefficient of the full renormalized local output, including induced higher-fermion terms. Merely setting the bare scalar mass to zero or studying a free pole does not qualify."
+        ],
+        "dependencies": [
+          "B01",
+          "C13",
+          "A09"
+        ],
+        "credit_conjunction": "The five complete parts together must meet every unchanged original B08 acceptance clause on the same regulator route. They separate the physical prescription and exact finite response; well-posedness; actual tuning or quantitatively sufficient physical residuals at each required regulator; one compatible interacting trajectory with additive tuning; and its required locality/full-source domain with physical soft-mass identification. Exact roots, endpoint brackets, a particular coupled blocking map and any specific comparison norm are proof methods, not new universal requirements. For the original Wilson RC, a quantitatively controlled residual with N times the original Ward mass tending to zero is allowed throughout parts 3-5. The original B01/C13/A09 dependency links are retained. No complete C14/C15 theorem, physical mass gap or extra continuum theorem is added. The whole original parent is complete only when every part and the original aggregate scope are complete. While the parent is incomplete, complete parts receive their declared whole weights under map 1.1 only; the parent is never counted again.",
+        "credit_refinement_conjunction": "All five original B08 part records and their full acceptance statements remain in force. Map 1.2.0 refines only the uncompleted B08.2 fifth into B08.2.1 and B08.2.2, each one tenth. The original five-part scientific conjunction is unchanged. The complete atomic leaves earn their whole declared weights; no B08.2 or B08 parent credit is added. The full original parent remains open until all original parts and their aggregate scope are complete. Exact roots are sufficient but controlled residuals satisfying the original physical N times Ward mass limit remain admissible. No global strip, physical gap, RC-prime coordinate or extra C14/C15 condition is added. The original map-1.1 conjunction is preserved in credit_conjunction as historical accounting text."
+      },
+      "B08.2": {
+        "id": "B08.2",
+        "title": "Physical well-posedness and required Ward determinant conditioning",
+        "credit_units": 1,
+        "credit_divisor": 10,
+        "acceptance": [
+          "Prove actual physical normalization and the nondegeneracy needed to evaluate the declared mass prescription on the parameter domains used for tuning and the required trajectory, with cutoff dependence sufficient for those uses.",
+          "For the original Wilson Ward quotient, control its original normalized determinant at the original physical separation and scale. Any reference comparison must establish the actual complete physical coefficient comparison on the same domain.",
+          "A proved equivalent physical prescription may use its own necessary well-posedness statement; this part does not require a physical spectral gap, an arbitrarily larger parameter strip or a particular proof method."
+        ],
+        "route_acceptance": {
+          "native_original": [
+            "Establish the normalization and well-posedness required by this native physical mass prescription on the construction domains. The Wilson determinant formula is not imposed on the native regulator."
+          ],
+          "native_corners": [
+            "Establish the normalization and well-posedness required by this native physical mass prescription on the construction domains. The Wilson determinant formula is not imposed on the native regulator."
+          ],
+          "wilson_majorana": [
+            "Establish the original Ward determinant nondegeneracy with the conditioning needed on the actual interacting mass/coupling domains used for the original prescribed physical sequence. An ordered limit at one fixed period does not establish this coupled domain.",
+            "Preserve the full original common normalization and full transported source coefficients after every required independent integral; positivity of a contact Gram matrix or an auxiliary normalized kernel does not supply the determinant bound."
+          ]
+        },
+        "scope_boundary": "Well-posedness of the physical mass condition, not the sign of its numerator or existence of a zero. Required lower bounds may have explicit cutoff dependence; no unrelated physical gap is imposed.",
+        "depends_on_parts": [
+          "B08.1"
+        ],
+        "credit_conjunction": "The two complete atoms together must satisfy every unchanged original B08.2 acceptance and route-specific clause. B08.2.1 supplies finite nonvacuity and regularity on one allowed simultaneous family; B08.2.2 supplies the remaining actual tuning-domain conditioning. The parent record, its original one-fifth weight and route assessments are retained. Equivalent full well-posedness proofs remain admissible. The parent receives only its complete leaf weights and no separate credit; it becomes complete only when both atoms and its original full scope are complete."
+      },
+      "B08.2.1": {
+        "id": "B08.2.1",
+        "title": "Finite physical domains on one allowed simultaneous coupling family",
+        "credit_units": 1,
+        "acceptance": [
+          "Prove actual physical normalization and nonempty regular domains of the declared mass prescription at every required cutoff on one allowed simultaneous coupling family. A coupling threshold chosen independently at each fixed period is insufficient. State any exceptional parameter set and the quantifiers for choosing one family.",
+          "Give the finite parameter-neighborhood and relative-response control needed to evaluate the complete normalized prescription, with explicit cutoff dependence. For the original Wilson quotient this includes a positive-width mass interval, relative mass conditioning, and a nonempty complex mass neighborhood for the complete finite physical source hierarchy. Equivalent methods may supply the same necessary finite-domain conclusion; no particular polynomial factorization, universal strip, or cutoff-independent radius is mandatory. A proved equivalent physical prescription may instead supply its own necessary domain and regularity theorem; a complex disk is not mandatory for that alternative.",
+          "Retain the original physical source, every contact and source degree, and all independent integrations in products of amplitudes. Distinguish a regular domain from an actual critical domain; no absolute physical determinant scale, mass zero, physical residual limit, trajectory or continuum identification is inferred from nonvacuity alone."
+        ],
+        "route_acceptance": {
+          "native_original": [
+            "For this native normalized measure and its declared physical mass prescription, prove that the prescription has nonempty regular parameter domains at every required cutoff on one allowed simultaneous coupling family, retaining the complete physical source functional and its normalization.",
+            "State the neighborhood and finite-response control needed by that prescription with their actual cutoff dependence. The Wilson Ward determinant, its polynomial degree, a particular logarithmic coupling formula, and a complex analyticity method are not imposed on the native regulator; a proved equivalent native well-posedness argument is admissible."
+          ],
+          "native_corners": [
+            "For this native normalized measure and its declared physical mass prescription, prove that the prescription has nonempty regular parameter domains at every required cutoff on one allowed simultaneous coupling family, retaining the complete physical source functional and its normalization.",
+            "State the neighborhood and finite-response control needed by that prescription with their actual cutoff dependence. The Wilson Ward determinant, its polynomial degree, a particular logarithmic coupling formula, and a complex analyticity method are not imposed on the native regulator; a proved equivalent native well-posedness argument is admissible."
+          ],
+          "wilson_majorana": [
+            "Use the original RC at t=N/3, 3 dividing N, on g_N^2=K_0/log N with one allowed fixed positive K_0 and all sufficiently large required periods. Preserve the original signed mass cap, full clover and common normalization. A theorem for all K_0 outside a stated countable exceptional set is sufficient for existence of one allowed family; it does not certify an arbitrary preassigned numerical K_0.",
+            "Prove nonempty real mass intervals on this actual family with explicit positive widths and relative response bounds for the original normalized determinant, and complex mass neighborhoods on which the original partition, Ward denominator and every finite normalized source coefficient are well defined. A proved equivalent construction can use its own sufficient finite-domain bounds; neither a particular width formula nor a larger strip is an additional universal condition. A proved equivalent physical mass prescription may use its own necessary regularity statement without a complex disk or polynomial-root method.",
+            "Keep both independent copies in a product of integrated amplitudes, every full source degree and coincident contact, and the complete cubic Ward defect. Original RC-prime at fixed terminal coupling is not substituted. This atom supplies neither the physical absolute determinant anchor nor a location in the critical tuning window."
+          ]
+        },
+        "scope_boundary": "Finite nonvacuity and usable regularity on one allowed simultaneous family only. The interval may depend on the interacting integral and need not contain a critical mass. Absolute conditioning on the actual tuning domain remains in B08.2.2. The native route uses its own necessary regularity statement, without importing a Wilson-specific method.",
+        "depends_on_parts": [
+          "B08.1"
+        ]
+      },
+      "B08.2.2": {
+        "id": "B08.2.2",
+        "title": "Required physical conditioning on the actual tuning domains",
+        "credit_units": 1,
+        "credit_divisor": 50,
+        "acceptance": [
+          "Supply the remaining original B08.2 nondegeneracy and conditioning on the actual parameter domains used by the mass-tuning argument and the required trajectory, with cutoff dependence sufficient for those uses. Establish the relation of those domains to the same physical prescription and simultaneous coupling data from B08.2.1.",
+          "For the original Wilson quotient, establish the original normalized determinant scale and conditioning needed by the chosen tuning argument at the original physical separation. A relative logarithmic response bound without its necessary physical absolute anchor does not suffice. Every reference comparison must control the actual complete physical coefficients on that same domain after all required independent integrals.",
+          "Retain all unchanged original B08.2 acceptance and route restrictions in the parent record. No physical spectral gap, arbitrarily enlarged strip, compulsory endpoint bracket, exact root at every cutoff, fixed-terminal-coupling coordinate, or extra C14/C15 theorem is imposed. A proved equivalent physical mass prescription may use its own sufficient well-posedness theorem."
+        ],
+        "route_acceptance": {
+          "native_original": [
+            "Supply all remaining original B08.2 well-posedness and conditioning required by this native physical mass prescription on the actual tuning and trajectory domains, using this route's own normalized measure and full source family.",
+            "Nonempty regular domains alone do not identify the tuning domain. A Wilson formula or a result for the other native measure transfers only through a proved application or comparison."
+          ],
+          "native_corners": [
+            "Supply all remaining original B08.2 well-posedness and conditioning required by this native physical mass prescription on the actual tuning and trajectory domains, using this route's own normalized measure and full source family.",
+            "Nonempty regular domains alone do not identify the tuning domain. A Wilson formula or a result for the other native measure transfers only through a proved application or comparison."
+          ],
+          "wilson_majorana": [
+            "Establish the original Ward determinant nondegeneracy with the conditioning needed on the actual interacting mass/coupling domains used for the original prescribed physical sequence. An ordered limit at one fixed period does not establish this coupled domain.",
+            "Preserve the full original common normalization and full transported source coefficients after every required independent integral; positivity of a contact Gram matrix or an auxiliary normalized kernel does not supply the determinant bound.",
+            "The noncritical intervals supplied by B08.2.1 must be related to the actual domain used in tuning, and the necessary physical normalized determinant margin there must be established. Genericity, finite exclusion of masses, a source-free partition lower bound or relative conditioning alone is insufficient."
+          ]
+        },
+        "scope_boundary": "The rest of original B08.2 conditioning on the actual tuning and trajectory domains. It does not itself require numerator signs, critical-root existence or the physical residual limit assigned to B08.3-B08.5. A small-domain theorem alone cannot close this atom.",
+        "depends_on_parts": [
+          "B08.1",
+          "B08.2.1"
+        ],
+        "credit_conjunction": "The unchanged B08.2.2 statement is the conjunction of a quantitative absolute calibration of the original physical prescription on an admitted same-family domain (B08.2.2.1), and every remaining original conditioning requirement on the actual domains used for tuning and the trajectory (B08.2.2.2). The latter must establish the applicability and sufficiency of the physical margin there. Neither a finite candidate domain nor a very small anchor alone supplies that remaining statement. A full proof of the unchanged parent supplies both leaves; an equivalent physical prescription keeps its own sufficient well-posedness theorem. No prescribed coefficient method, every-coupling claim, global mass strip, power-law rate, physical spectral gap, exact-root condition or additional continuum milestone is imposed. Parent credit is the sum of complete leaves, without a second award."
+      },
+      "B08.2.2.1": {
+        "id": "B08.2.2.1",
+        "title": "Quantitative absolute calibration of the physical mass prescription",
+        "credit_units": 1,
+        "acceptance": [
+          "Prove a quantitative absolute scale for the nondegeneracy required by the same original physical mass prescription, on a nonempty admitted parameter domain at each required cutoff of one allowed simultaneous coupling family. State its cutoff dependence and retain the original physical normalization and complete source conventions.",
+          "For the original Wilson prescription, supply a proved positive lower bound for the modulus of the original normalized Ward determinant at its original separation on the stated domain, after all required independent integrations. A bound only relative to an unknown determinant value, generic nonvanishing, a source-free partition bound or positivity of an auxiliary kernel does not supply this absolute calibration.",
+          "A proved equivalent physical mass prescription may supply the corresponding absolute well-posedness scale it actually needs. No particular closed-form expression, coefficient-extraction argument, all-coupling theorem, every-interval theorem, or prescribed decay rate is required. Relating the calibrated domain to actual critical tuning and proving that its losses suffice there remain in B08.2.2.2."
+        ],
+        "route_acceptance": {
+          "native_original": [
+            "Use this native route's own normalized physical prescription and complete source family. Supply its necessary quantitative absolute well-posedness scale on an admitted same-family domain; do not assume the Wilson determinant or import the other native measure without a proved comparison."
+          ],
+          "native_corners": [
+            "Use this native route's own normalized physical prescription and complete source family. Supply its necessary quantitative absolute well-posedness scale on an admitted same-family domain; do not assume the Wilson determinant or import the other native measure without a proved comparison."
+          ],
+          "wilson_majorana": [
+            "Use the original Wilson normalized determinant, original physical separation and one allowed simultaneous coupling family, with all clovers, spinor/color positions, thermal signs and independent integrated histories retained, or prove a genuinely equivalent physical prescription with its sufficient absolute calibration.",
+            "The finite domain must belong to that same physical law. An auxiliary normalized transfer or contact form is not the physical determinant. Critical-domain placement and adequate rates there are not inferred from this leaf."
+          ]
+        },
+        "scope_boundary": "Only the necessary quantitative absolute physical calibration. This leaf does not locate a critical mass, certify sufficient conditioning on an actual critical domain, or establish a tuning residual, trajectory, renormalized source norm or general-theta construction.",
+        "depends_on_parts": [
+          "B08.1",
+          "B08.2.1"
+        ]
+      },
+      "B08.2.2.2": {
+        "id": "B08.2.2.2",
+        "title": "Sufficient physical conditioning on the actual tuning and trajectory domains",
+        "credit_units": 4,
+        "acceptance": [
+          "Supply every remaining unchanged B08.2.2 acceptance clause. Establish that the absolute calibration and complete physical response bounds apply on the actual parameter domains used by the original mass-tuning argument and compatible trajectory, with cutoff dependence sufficient for those uses.",
+          "Relate these actual domains to the same physical prescription and simultaneous coupling data from B08.2.1. For the Wilson quotient, control the original normalized determinant and every necessary complete coefficient comparison on those domains after all independent integrations. A denominator-selected candidate interval, even with an absolute lower bound, does not establish this relation or sufficiency.",
+          "Retain all original parent route restrictions and equivalent-prescription options. No physical spectral gap, arbitrary global strip, compulsory bracket, exact root at every cutoff, fixed-terminal coordinate or extra C14/C15 theorem is added. The critical-root or physical-residual and trajectory conclusions remain assigned to B08.3-B08.5."
+        ],
+        "route_acceptance": {
+          "native_original": [
+            "Supply all remaining original B08.2 well-posedness and conditioning required by this native physical mass prescription on the actual tuning and trajectory domains, using this route's own normalized measure and full source family.",
+            "Nonempty regular domains alone do not identify the tuning domain. A Wilson formula or a result for the other native measure transfers only through a proved application or comparison."
+          ],
+          "native_corners": [
+            "Supply all remaining original B08.2 well-posedness and conditioning required by this native physical mass prescription on the actual tuning and trajectory domains, using this route's own normalized measure and full source family.",
+            "Nonempty regular domains alone do not identify the tuning domain. A Wilson formula or a result for the other native measure transfers only through a proved application or comparison."
+          ],
+          "wilson_majorana": [
+            "Establish the original Ward determinant nondegeneracy with the conditioning needed on the actual interacting mass/coupling domains used for the original prescribed physical sequence. An ordered limit at one fixed period does not establish this coupled domain.",
+            "Preserve the full original common normalization and full transported source coefficients after every required independent integral; positivity of a contact Gram matrix or an auxiliary normalized kernel does not supply the determinant bound.",
+            "The noncritical intervals supplied by B08.2.1 must be related to the actual domain used in tuning, and the necessary physical normalized determinant margin there must be established. Genericity, finite exclusion of masses, a source-free partition lower bound or relative conditioning alone is insufficient."
+          ]
+        },
+        "scope_boundary": "The full remainder of original B08.2.2, including actual-domain applicability and sufficient physical losses. Completion together with B08.2.2.1 must be a proof of every unchanged parent condition.",
+        "depends_on_parts": [
+          "B08.1",
+          "B08.2.1",
+          "B08.2.2.1"
+        ]
+      }
+    }
+  },
+  "contract_excludes": "Route statuses, closure evidence, general evidence, revision and publication metadata, input notes, current gaps and next actions. Those may change only under separate guarded finalization; the pinned scientific acceptance contract must not change.",
+  "preservation_checks": {
+    "removed_only_from_B08_2_2": [
+      "credit_divisor",
+      "credit_conjunction",
+      "credit_parts"
+    ],
+    "all_original_milestone_objects_restored_exactly": true,
+    "original_milestone_count": 75,
+    "all_existing_global_evidence_objects_equal": true,
+    "existing_global_evidence_count": 700,
+    "both_new_route_leaves_partial": true,
+    "reviewed_route_states": {
+      "B08.2.2.1": {
+        "native_original": "partial",
+        "native_corners": "partial",
+        "wilson_majorana": "partial"
+      },
+      "B08.2.2.2": {
+        "native_original": "partial",
+        "native_corners": "partial",
+        "wilson_majorana": "partial"
+      }
+    },
+    "old_evidence_route_scores_rational": {
+      "native_original": {
+        "numerator": 25,
+        "denominator": 1
+      },
+      "native_corners": {
+        "numerator": 26,
+        "denominator": 1
+      },
+      "wilson_majorana": {
+        "numerator": 403,
+        "denominator": 10
+      }
+    },
+    "pending_atomic_gate_count": 81,
+    "all_42_historical_files_independently_checked_by_this_reviewer": false,
+    "historical_files_checked_against_parent_count": 4
+  },
+  "criterion_fulfillment": {
+    "accepted_leaf": "B08.2.2.1",
+    "accepted_route": "wilson_majorana",
+    "accepted_scope": "Quantitative absolute original normalized determinant calibration on admitted same-family candidate intervals, at the stated original separation and cutoff domain, with full fields, source conventions and two independent integrations retained.",
+    "stronger_sufficient_theorem_features_not_added_gates": [
+      "every beta >= 4",
+      "a calibrated subinterval inside every positive-length signed-cap interval",
+      "explicit closed coefficient and determinant bounds"
+    ],
+    "equivalent_physical_prescriptions_preserved": true,
+    "no_duplicate_credit_for_B08_2_1": true,
+    "uncompleted_actual_domain_leaf": "B08.2.2.2",
+    "actual_tuned_mass_containment_proved": false,
+    "actual_domain_conditioning_rate_sufficiency_proved": false,
+    "native_route_completion": false,
+    "general_theta_completion": false,
+    "original_B08_completion": false
+  },
+  "finite_evidence_observed": {
+    "author_receipt": {
+      "path": "scope/author_verification_receipt.json",
+      "bytes": 2737,
+      "sha256": "e6cbb7277c1e32259ded43656208bc63de0edd1ff053762f2d2dcb1c9f0737d3",
+      "git_blob": "0f2663cc740e932b1bcbfe3ba019bbb9245145d6"
+    },
+    "command_recorded_by_author": "python -I -B b08-next40p32/scope/verify_absolute_original_determinant_anchor.py",
+    "recorded_exit_code": 0,
+    "declared_grouped_checks": 46,
+    "verifier_executed_by_this_scope_reviewer": false,
+    "arbitrary_volume_analytic_proof_inferred_from_finite_checks": false,
+    "code_review_and_read_only_replay": "Separate coordinator-owned records; not performed or claimed by this scientific scope review."
+  },
+  "scope_review_checks_executed": [
+    "Read exact pending map proposal, acceptance fields, retained original criteria, final determinant theorem and completed distinct analytic review.",
+    "Canonical SHA256/Git-blob byte verification of cited local proof, reviews and nine source pins.",
+    "Deep equality of all 75 prior milestone objects after removing only the three declared B08.2.2 nesting keys.",
+    "Exact equality of 700 prior global evidence objects and checks of both new leaves remaining partial.",
+    "Canonical serialization and SHA256 of the exact scientific acceptance contract, independently of later status/evidence metadata."
+  ],
+  "conditional_accounting": {
+    "parent_weight": "1/10",
+    "accepted_leaf_weight": "1/50",
+    "remaining_leaf_weight": "4/50",
+    "old_evidence_wilson": "403/10",
+    "possible_after_guarded_finalization": "1008/25",
+    "bookkeeping_weights_are_not_physical_constants": true,
+    "status_or_score_edited_by_this_reviewer": false,
+    "actual_score_assigned_by_this_review": false,
+    "implementation_review_performed": false,
+    "publication_review_performed": false
+  },
+  "finalization_guard": "Complete at most Wilson B08.2.2.1 only after the separately accepted implementation and actual immutable science/review publication. Preserve the exact scientific acceptance contract, every earlier record under its declared evidence-only updates, the old-evidence baseline, all native route statuses and the incomplete actual-domain leaf. Do not transfer this theta-zero coefficient theorem to the unassessed general-theta family.",
+  "disclosed_independence": "The reviewer authored the separate link-variation theorem and an earlier conditional subdivision opinion. The proof and map have different authors. The accepted analytic review is separately authored. All review is internal AI review, not blind review, external human refereeing or formal proof verification."
+}

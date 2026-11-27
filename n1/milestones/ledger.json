@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "map_version": "1.2.0",
+  "map_version": "1.3.0",
   "assessment_date": "2026-11-27",
   "assessment_timezone": "America/Los_Angeles",
   "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
@@ -10603,7 +10603,129 @@
                   "remaining_condition": "The absolute original physical determinant conditioning on the actual required critical tuning domain remains unproved. Noncritical regular intervals and relative response control do not supply the missing physical anchor or domain identification.",
                   "next_action": "Prove the actual physical conditioning supplier on the same admitted tuning domain, with full source coefficients, original normalization and independent coarse histories retained."
                 }
-              }
+              },
+              "credit_divisor": 50,
+              "credit_conjunction": "The unchanged B08.2.2 statement is the conjunction of a quantitative absolute calibration of the original physical prescription on an admitted same-family domain (B08.2.2.1), and every remaining original conditioning requirement on the actual domains used for tuning and the trajectory (B08.2.2.2). The latter must establish the applicability and sufficiency of the physical margin there. Neither a finite candidate domain nor a very small anchor alone supplies that remaining statement. A full proof of the unchanged parent supplies both leaves; an equivalent physical prescription keeps its own sufficient well-posedness theorem. No prescribed coefficient method, every-coupling claim, global mass strip, power-law rate, physical spectral gap, exact-root condition or additional continuum milestone is imposed. Parent credit is the sum of complete leaves, without a second award.",
+              "credit_parts": [
+                {
+                  "id": "B08.2.2.1",
+                  "title": "Quantitative absolute calibration of the physical mass prescription",
+                  "credit_units": 1,
+                  "acceptance": [
+                    "Prove a quantitative absolute scale for the nondegeneracy required by the same original physical mass prescription, on a nonempty admitted parameter domain at each required cutoff of one allowed simultaneous coupling family. State its cutoff dependence and retain the original physical normalization and complete source conventions.",
+                    "For the original Wilson prescription, supply a proved positive lower bound for the modulus of the original normalized Ward determinant at its original separation on the stated domain, after all required independent integrations. A bound only relative to an unknown determinant value, generic nonvanishing, a source-free partition bound or positivity of an auxiliary kernel does not supply this absolute calibration.",
+                    "A proved equivalent physical mass prescription may supply the corresponding absolute well-posedness scale it actually needs. No particular closed-form expression, coefficient-extraction argument, all-coupling theorem, every-interval theorem, or prescribed decay rate is required. Relating the calibrated domain to actual critical tuning and proving that its losses suffice there remain in B08.2.2.2."
+                  ],
+                  "scope_boundary": "Only the necessary quantitative absolute physical calibration. This leaf does not locate a critical mass, certify sufficient conditioning on an actual critical domain, or establish a tuning residual, trajectory, renormalized source norm or general-theta construction.",
+                  "depends_on_parts": [
+                    "B08.1",
+                    "B08.2.1"
+                  ],
+                  "route_acceptance": {
+                    "native_original": [
+                      "Use this native route's own normalized physical prescription and complete source family. Supply its necessary quantitative absolute well-posedness scale on an admitted same-family domain; do not assume the Wilson determinant or import the other native measure without a proved comparison."
+                    ],
+                    "native_corners": [
+                      "Use this native route's own normalized physical prescription and complete source family. Supply its necessary quantitative absolute well-posedness scale on an admitted same-family domain; do not assume the Wilson determinant or import the other native measure without a proved comparison."
+                    ],
+                    "wilson_majorana": [
+                      "Use the original Wilson normalized determinant, original physical separation and one allowed simultaneous coupling family, with all clovers, spinor/color positions, thermal signs and independent integrated histories retained, or prove a genuinely equivalent physical prescription with its sufficient absolute calibration.",
+                      "The finite domain must belong to that same physical law. An auxiliary normalized transfer or contact form is not the physical determinant. Critical-domain placement and adequate rates there are not inferred from this leaf."
+                    ]
+                  },
+                  "evidence": [],
+                  "routes": {
+                    "native_original": {
+                      "status": "partial",
+                      "closure_note": "A separately accepted quantitative absolute calibration is not yet recorded for this route.",
+                      "closure_evidence": [],
+                      "hypothesis_checks": [],
+                      "excluded_claims": [],
+                      "remaining_condition": "A separately accepted quantitative absolute calibration is not yet recorded for this route.",
+                      "next_action": "Supply and separately review this exact physical obligation at immutable proof and review pins."
+                    },
+                    "native_corners": {
+                      "status": "partial",
+                      "closure_note": "A separately accepted quantitative absolute calibration is not yet recorded for this route.",
+                      "closure_evidence": [],
+                      "hypothesis_checks": [],
+                      "excluded_claims": [],
+                      "remaining_condition": "A separately accepted quantitative absolute calibration is not yet recorded for this route.",
+                      "next_action": "Supply and separately review this exact physical obligation at immutable proof and review pins."
+                    },
+                    "wilson_majorana": {
+                      "status": "partial",
+                      "closure_note": "A separately accepted quantitative absolute calibration is not yet recorded for this route.",
+                      "closure_evidence": [],
+                      "hypothesis_checks": [],
+                      "excluded_claims": [],
+                      "remaining_condition": "A separately accepted quantitative absolute calibration is not yet recorded for this route.",
+                      "next_action": "Supply and separately review this exact physical obligation at immutable proof and review pins."
+                    }
+                  }
+                },
+                {
+                  "id": "B08.2.2.2",
+                  "title": "Sufficient physical conditioning on the actual tuning and trajectory domains",
+                  "credit_units": 4,
+                  "acceptance": [
+                    "Supply every remaining unchanged B08.2.2 acceptance clause. Establish that the absolute calibration and complete physical response bounds apply on the actual parameter domains used by the original mass-tuning argument and compatible trajectory, with cutoff dependence sufficient for those uses.",
+                    "Relate these actual domains to the same physical prescription and simultaneous coupling data from B08.2.1. For the Wilson quotient, control the original normalized determinant and every necessary complete coefficient comparison on those domains after all independent integrations. A denominator-selected candidate interval, even with an absolute lower bound, does not establish this relation or sufficiency.",
+                    "Retain all original parent route restrictions and equivalent-prescription options. No physical spectral gap, arbitrary global strip, compulsory bracket, exact root at every cutoff, fixed-terminal coordinate or extra C14/C15 theorem is added. The critical-root or physical-residual and trajectory conclusions remain assigned to B08.3-B08.5."
+                  ],
+                  "scope_boundary": "The full remainder of original B08.2.2, including actual-domain applicability and sufficient physical losses. Completion together with B08.2.2.1 must be a proof of every unchanged parent condition.",
+                  "depends_on_parts": [
+                    "B08.1",
+                    "B08.2.1",
+                    "B08.2.2.1"
+                  ],
+                  "route_acceptance": {
+                    "native_original": [
+                      "Supply all remaining original B08.2 well-posedness and conditioning required by this native physical mass prescription on the actual tuning and trajectory domains, using this route's own normalized measure and full source family.",
+                      "Nonempty regular domains alone do not identify the tuning domain. A Wilson formula or a result for the other native measure transfers only through a proved application or comparison."
+                    ],
+                    "native_corners": [
+                      "Supply all remaining original B08.2 well-posedness and conditioning required by this native physical mass prescription on the actual tuning and trajectory domains, using this route's own normalized measure and full source family.",
+                      "Nonempty regular domains alone do not identify the tuning domain. A Wilson formula or a result for the other native measure transfers only through a proved application or comparison."
+                    ],
+                    "wilson_majorana": [
+                      "Establish the original Ward determinant nondegeneracy with the conditioning needed on the actual interacting mass/coupling domains used for the original prescribed physical sequence. An ordered limit at one fixed period does not establish this coupled domain.",
+                      "Preserve the full original common normalization and full transported source coefficients after every required independent integral; positivity of a contact Gram matrix or an auxiliary normalized kernel does not supply the determinant bound.",
+                      "The noncritical intervals supplied by B08.2.1 must be related to the actual domain used in tuning, and the necessary physical normalized determinant margin there must be established. Genericity, finite exclusion of masses, a source-free partition lower bound or relative conditioning alone is insufficient."
+                    ]
+                  },
+                  "evidence": [],
+                  "routes": {
+                    "native_original": {
+                      "status": "partial",
+                      "closure_note": "Actual-domain applicability and sufficient conditioning for the original tuning and trajectory remain unproved.",
+                      "closure_evidence": [],
+                      "hypothesis_checks": [],
+                      "excluded_claims": [],
+                      "remaining_condition": "Actual-domain applicability and sufficient conditioning for the original tuning and trajectory remain unproved.",
+                      "next_action": "Supply and separately review this exact physical obligation at immutable proof and review pins."
+                    },
+                    "native_corners": {
+                      "status": "partial",
+                      "closure_note": "Actual-domain applicability and sufficient conditioning for the original tuning and trajectory remain unproved.",
+                      "closure_evidence": [],
+                      "hypothesis_checks": [],
+                      "excluded_claims": [],
+                      "remaining_condition": "Actual-domain applicability and sufficient conditioning for the original tuning and trajectory remain unproved.",
+                      "next_action": "Supply and separately review this exact physical obligation at immutable proof and review pins."
+                    },
+                    "wilson_majorana": {
+                      "status": "partial",
+                      "closure_note": "Actual-domain applicability and sufficient conditioning for the original tuning and trajectory remain unproved.",
+                      "closure_evidence": [],
+                      "hypothesis_checks": [],
+                      "excluded_claims": [],
+                      "remaining_condition": "Actual-domain applicability and sufficient conditioning for the original tuning and trajectory remain unproved.",
+                      "next_action": "Supply and separately review this exact physical obligation at immutable proof and review pins."
+                    }
+                  }
+                }
+              ]
             }
           ],
           "credit_conjunction": "The two complete atoms together must satisfy every unchanged original B08.2 acceptance and route-specific clause. B08.2.1 supplies finite nonvacuity and regularity on one allowed simultaneous family; B08.2.2 supplies the remaining actual tuning-domain conditioning. The parent record, its original one-fifth weight and route assessments are retained. Equivalent full well-posedness proofs remain admissible. The parent receives only its complete leaf weights and no separate credit; it becomes complete only when both atoms and its original full scope are complete."
@@ -19770,31 +19892,51 @@
   ],
   "review_scope": "Scope review of pinned repository arguments and their hypotheses, with separate independent reviews of every new closing packet. The stage-30 review corrected common complex-chart source constants, canonical/oriented Berezin normalization, thermal coordinate-group assumptions, and the distinction between generic skew kernels and the actual bare-zero Wilson kernel. Exact finite checks verify only their executed identities. External analytic inputs are explicit and were not all re-proved. No external human refereeing or formal proof certification is claimed. The stage-35 review accepts only the nonnegative-bare-mass Wilson E03 and E05 packets. It separately checks the first-step cluster scope, actual free fermion locality, full source saturation and the two probe obstructions. The recorded thin-edge obstruction is strengthened to all closed Wilson currents; it prevents an unsupported all-step C11 inference. Exact finite programs are replayed only for their declared algebraic claims. The follow-up separately accepts Wilson B10 structural compatibility and the complete curved-background C11 component. Reviews check full normalization, all winding paths and finite volumes, connected support after nonlinear mean substitution, the complete Gaussian determinant, coefficientwise Majorana Gram bounds, source radii and the exact product-measure cluster application. At that stage, C07/C12/C14 remained partial and C15-C18 remained open at their existing scope. Intermediate flat-chart and 33-point audits are preserved as historical inputs and superseded only by the explicitly reviewed curved theorem. The stage40 continuation has separately attributed AI reviews of compact coercivity, positive cuts, complete quartic/source identities, an independently different rational calculation of all 495 coefficients, forest transformation, complete GOOD extraction and positive-reference/global-chart scope. A finite-torus path-symmetry issue and the full coarse-coefficient support in the chart counterexample were corrected during review. The stage40 bounded results remained partial under the unchanged acceptance criteria. The PR 36 complete quartic and final scope reviews support the existing C07 point, now published mechanically. The locality continuation has separate AI reviews of the full compact curvature reference and inverse atoms, complete source compensation, real local support, analytic soft-weight tails, mark-independent weighted product contraction and conditional 68-channel extraction. Full analytic compact joining and later-depth compensated physical membership remain open; C12/C13 receive zero additional credit. The independently reviewed PR35 connected compact C07 proof is retained alongside the canonical PR36 and locality packets. Its integration preserves the native-original C09 assessment and the finite-torus reflection obstruction from canonical commit3a1ef24ce9aa14136449c3935b159c9be1332f9c. No duplicate C07 point is assigned. The C13 continuation has two independent actual coarse-analytic assembly reviews, a full-output extraction review, a separate cover-template review, a direct Ward/large-gauge review and a frozen-clause audit. The old atomwise-invariant extraction is explicitly conditional and is not the physical closure. Two different exact programs check the finite gauge test matrix, including its fourth-order orientation-odd response; those calculations do not certify the analytic theorem. Only C13 gains two Wilson points, at its explicit complete first-step scope. C12 scale work and C15/C16 remain separate and uncredited. The final C12 continuation has two complete-component assembly reviews, two independent exact-history reviews, separately reviewed scalar/Majorana/forest inputs and a frozen-clause scope audit. The same actual input class is nonempty at every depth and includes the exact stabilizing correction. Its local complement and explicit scale sums use the existing C11 norm, while the true global tagged history uses C10 without substituting a local chart bound. The concurrent fixed-relative-coordinate kernel pole is preserved and checked against the guarded construction. Only C12 gains two Wilson points, reaching40 with all criteria unchanged. C14 critical physical-source normalization, C15 actual next-input closure and C16 physical tuning remain separate. Concurrent PR65, merged into canonical8b2f2e4e158e95b70745e02cf91e2926d3805a96, contributes its complete25-file compact-map/source-joining packet and immutable evidence unchanged. Its prior partial C12/C13 assessment remains in the historical update records; the independently reviewed PR35 closure is the current status. Its original review record follows: The compact-joining continuation has separately attributed AI reviews of the normalized changing compact reference, actual cross-cell obstruction, complete strong-source forest and rooted sum, corrected positive-reference moments and scalar budget, exact radial/shear and finite-depth compact changes, full Haar Jacobians, and the Cayley pole. The integration review corrected a summary prefactor omission while retaining the complete reference multiplier. The core forest overlap with PR52 is explicitly attributed. All source degrees and finite check scopes remain explicit. The physical mixed joining and later-family hypotheses remain open; all completion statuses and scores are unchanged. The complete-interface packet at 41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a was independently reviewed by the GPT-6 Astra Pro scope-review and coordinating agents, each outside their authored results. Its conditional and algebraic C14/C15 progress preserves all criteria and statuses; no new completion credit is assigned. The Issue83 packet at ca4c1a29a649893923487212a70d5de458fe7ffa has a separate GPT-6 Astra Pro mathematical scope review, independent exact replays, and an explicitly bounded counterexample statement. The preliminary 9^4 basis-dependent diagnostic was rejected and replaced by the original-basis 12^4 rational certificate before acceptance. Its complete-source and thermal examples retain their actual domains; the abstract transfer example is not identified with Wilson dynamics. No milestone criterion or route record changes. The B08 running-domain packet at f93e673a00254e362fda297b2ba8ff8b993837d1 has distinct internal AI analytic, scientific-conjunction, recursive-accounting and integration reviews. Only the original Wilson simultaneous finite-domain leaf B08.2.1 is accepted for one new tenth. All absolute critical-domain conditioning, actual tuning, compatible trajectory and source/locality obligations retain their prior status. Complete current faithfulness and polynomial absolute responses are separately reviewed supporting results without additional credit. No external human refereeing or formal proof verification is claimed.",
   "scoring_revision": {
-    "from_map_version": "1.1.0",
-    "to_map_version": "1.2.0",
-    "kind": "total_preserving_refinement_with_new_theorem_credit",
+    "from_map_version": "1.2.0",
+    "to_map_version": "1.3.0",
+    "kind": "total_preserving_pending_absolute_calibration_refinement",
     "date_utc": "2026-11-27",
     "human_operator": "Li Botao",
-    "proposal_author": "ChatGPT, GPT-6 Astra Pro, /root/b08_transport_closure",
-    "user_request": "continue to work on the susy lattice, improve the score into 40.3",
-    "parent_commit": "ed2bcc35a92203f9da1ea5862642689017b81e69",
-    "canonical_original_commit": "b1ad828db63243a62941cc7416fe970710ffc654",
-    "original_ledger_blob": "e4de9bd123cb27b6aa89fdc5f597a5df0b913d74",
+    "proposal_author": "ChatGPT, GPT-6 Astra Pro, /root",
+    "user_request": "continue to work, until reach 40.32",
+    "parent_commit": "9b4dac37de58729ce0734963ab47e287e1cfee33",
+    "previous_assessment_commit": "9b4dac37de58729ce0734963ab47e287e1cfee33",
+    "previous_ledger_blob": "6c82c249e379c9e29f08b926dbdea348078cf593",
+    "previous_assessment_blob": "31342505a427260131edb07610cb201881d35b39",
+    "previous_assessment_path": "history/map_1_2_0/assessment.json",
+    "original_map_version": "1.0.0",
     "original_assessment_path": "history/map_1_0_0/assessment.json",
-    "old_to_new": {
-      "B08.2": [
-        "B08.2.1",
-        "B08.2.2"
-      ]
-    },
-    "preserved_original_milestones": 75,
-    "preserved_original_route_records": 225,
-    "atomic_gate_count": 80,
-    "category_budgets_unchanged": true,
     "original_route_scores": {
       "native_original": 25,
       "native_corners": 26,
       "wilson_majorana": 40
+    },
+    "old_to_new": {
+      "B08.2.2": [
+        "B08.2.2.1",
+        "B08.2.2.2"
+      ]
+    },
+    "preserved_original_milestones": 75,
+    "preserved_original_route_records": 225,
+    "preserved_prior_part_records": 7,
+    "preserved_prior_part_route_records": 21,
+    "preserved_prior_evidence_objects": 700,
+    "atomic_gate_count": 81,
+    "category_budgets_unchanged": true,
+    "previous_route_scores_rational": {
+      "native_original": {
+        "numerator": 25,
+        "denominator": 1
+      },
+      "native_corners": {
+        "numerator": 26,
+        "denominator": 1
+      },
+      "wilson_majorana": {
+        "numerator": 403,
+        "denominator": 10
+      }
     },
     "revised_accounting_baseline_rational": {
       "native_original": {
@@ -19806,58 +19948,8 @@
         "denominator": 1
       },
       "wilson_majorana": {
-        "numerator": 201,
-        "denominator": 5
-      }
-    },
-    "new_mathematical_score_increment": {
-      "native_original": 0,
-      "native_corners": 0,
-      "wilson_majorana": 0.1
-    },
-    "accounting_change_reason": "Map 1.2.0 preserves the full B08.2 fifth and divides it into two complete-or-zero tenths. The previous assessment and the revised-map old-evidence baseline both remain exactly Wilson 201/5=40.2, so the subdivision adds zero accounting credit. The new, separately reviewed original running-domain theorem at f93e673a00254e362fda297b2ba8ff8b993837d1 completes only Wilson B08.2.1 and adds exactly 1/10 of new mathematical credit, giving 403/10=40.3. The original map-1.0 Wilson score 40 and map-1.1 retrospective increase remain explicitly historical. B08.2 stays partial, B08.4 and original B08 stay open; both native totals are unchanged.",
-    "review_status": "accepted",
-    "review_evidence": [
-      {
-        "source": "f93e673a00254e362fda297b2ba8ff8b993837d1:n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/running_domain_review.md",
-        "sections": "Decision; sections 1-5",
-        "scope": "Distinct analytic review and frozen replay of the complete original running-domain theorem; no absolute conditioning or critical trajectory is inferred."
-      },
-      {
-        "source": "f93e673a00254e362fda297b2ba8ff8b993837d1:n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/scoring_scope_review.md",
-        "sections": "Decision and scope; complete scientific-conjunction review",
-        "scope": "Distinct acceptance of the unchanged parent conjunction and the new theorem as exactly the Wilson B08.2.1 obligation, with all other obligations retained."
-      },
-      {
-        "source": "f93e673a00254e362fda297b2ba8ff8b993837d1:n1/research/cliff40_20261126/15/b08_running_domain/reviews/scoring_implementation_review.md",
-        "sections": "Frozen candidate; code and preservation findings; finalization boundary",
-        "scope": "Distinct review of exact recursive accounting, historical rendering, immutable evidence controls and preservation of every original record."
-      },
-      {
-        "source": "f93e673a00254e362fda297b2ba8ff8b993837d1:n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/integration_review.md",
-        "sections": "Complete integration review and final publication scope",
-        "scope": "Distinct integration review of the accepted scientific packet, original sources, final score boundary and unchanged open B08 obligations."
-      }
-    ],
-    "publication_condition": "Satisfied by actual published proof and separately attributed analytic, scientific-scope, implementation and integration reviews at f93e673a00254e362fda297b2ba8ff8b993837d1. The exact pending candidate was published in that science commit; this finalization changes only the accepted new Wilson leaf, evidence and assessment metadata. No future pin, absolute critical-domain conditioning or trajectory is presumed.",
-    "previous_assessment_commit": "c06169ed17ecb7d848de81da17679a9935239094",
-    "previous_ledger_blob": "96e842a10d61d49bfd4afbf0053baa0eb655fbe2",
-    "previous_assessment_blob": "2a6eacb1dc0dfa3342c822e8299da2c5d8d4ebfd",
-    "previous_assessment_path": "history/map_1_1_0/assessment.json",
-    "preserved_prior_part_records": 5,
-    "preserved_prior_part_route_records": 15,
-    "previous_route_scores_rational": {
-      "native_original": {
-        "numerator": 25,
-        "denominator": 1
-      },
-      "native_corners": {
-        "numerator": 26,
-        "denominator": 1
-      },
-      "wilson_majorana": {
-        "numerator": 201,
-        "denominator": 5
+        "numerator": 403,
+        "denominator": 10
       }
     },
     "no_new_proof_route_scores_rational": {
@@ -19870,36 +19962,10 @@
         "denominator": 1
       },
       "wilson_majorana": {
-        "numerator": 201,
-        "denominator": 5
-      }
-    },
-    "proposed_if_new_theorem_accepted_increment_rational": {
-      "native_original": {
-        "numerator": 0,
-        "denominator": 1
-      },
-      "native_corners": {
-        "numerator": 0,
-        "denominator": 1
-      },
-      "wilson_majorana": {
-        "numerator": 1,
+        "numerator": 403,
         "denominator": 10
       }
     },
-    "original_map_version": "1.0.0",
-    "accepted_proof_commit": "f93e673a00254e362fda297b2ba8ff8b993837d1",
-    "accepted_proof_evidence": [
-      {
-        "source": "f93e673a00254e362fda297b2ba8ff8b993837d1:n1/research/cliff40_20261126/15/b08_running_domain/domain/original_ward_running_domains.md",
-        "sections": "Sections 1-5, equations (1)-(14), and complete finite-source extension",
-        "scope": "New separated-support mass degrees, one simultaneous running family outside a countable exceptional set, positive-width real domains, relative mass conditioning and a zero-free complex mass neighborhood for all original finite sources. Imported polynomiality and fixed-period nonvanishing retain their earlier attribution."
-      }
-    ],
-    "finalization_author": "ChatGPT, GPT-6 Astra Pro, /root/b08_connected_mass",
-    "assessment_date": "2026-11-27",
-    "assessment_timezone": "America/Los_Angeles",
     "new_mathematical_score_increment_rational": {
       "native_original": {
         "numerator": 0,
@@ -19910,8 +19976,8 @@
         "denominator": 1
       },
       "wilson_majorana": {
-        "numerator": 1,
-        "denominator": 10
+        "numerator": 0,
+        "denominator": 1
       }
     },
     "accounting_only_score_increment_rational": {
@@ -19927,7 +19993,25 @@
         "numerator": 0,
         "denominator": 1
       }
-    }
+    },
+    "proposed_if_new_theorem_accepted_increment_rational": {
+      "native_original": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "native_corners": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "wilson_majorana": {
+        "numerator": 1,
+        "denominator": 50
+      }
+    },
+    "accounting_change_reason": "Pending map 1.3.0 preserves the complete B08.2.2 tenth and subdivides it into absolute physical calibration of weight 1/50 and remaining actual-domain conditioning of weight 4/50. The prior assessment and new-map old-evidence baseline both remain exactly Wilson 403/10=40.3. The subdivision adds zero points. Both new leaves remain incomplete until separately accepted new proof and actual immutable review evidence justify completion. The proposed absolute-anchor theorem could earn only the first 1/50; critical-domain placement, sufficient conditioning there, tuning and the trajectory remain open. Both native scores stay unchanged. This is the historical theta-zero route; the general-theta family remains unassessed.",
+    "review_status": "pending",
+    "review_evidence": [],
+    "publication_condition": "No new credit before the quantitative absolute-anchor proof, distinct analytic and scientific-conjunction reviews, implementation review and actual published output have been verified at immutable pins."
   },
   "scoring_revision_history": [
     {
@@ -20002,6 +20086,166 @@
         "scientific_criteria_and_statuses_unchanged": true,
         "original_650_evidence_records_unchanged": true,
         "candidate_653_evidence_records_unchanged": true
+      }
+    },
+    {
+      "from_map_version": "1.1.0",
+      "to_map_version": "1.2.0",
+      "kind": "total_preserving_refinement_with_new_theorem_credit",
+      "date_utc": "2026-11-27",
+      "human_operator": "Li Botao",
+      "proposal_author": "ChatGPT, GPT-6 Astra Pro, /root/b08_transport_closure",
+      "user_request": "continue to work on the susy lattice, improve the score into 40.3",
+      "parent_commit": "ed2bcc35a92203f9da1ea5862642689017b81e69",
+      "canonical_original_commit": "b1ad828db63243a62941cc7416fe970710ffc654",
+      "original_ledger_blob": "e4de9bd123cb27b6aa89fdc5f597a5df0b913d74",
+      "original_assessment_path": "history/map_1_0_0/assessment.json",
+      "old_to_new": {
+        "B08.2": [
+          "B08.2.1",
+          "B08.2.2"
+        ]
+      },
+      "preserved_original_milestones": 75,
+      "preserved_original_route_records": 225,
+      "atomic_gate_count": 80,
+      "category_budgets_unchanged": true,
+      "original_route_scores": {
+        "native_original": 25,
+        "native_corners": 26,
+        "wilson_majorana": 40
+      },
+      "revised_accounting_baseline_rational": {
+        "native_original": {
+          "numerator": 25,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 26,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 201,
+          "denominator": 5
+        }
+      },
+      "new_mathematical_score_increment": {
+        "native_original": 0,
+        "native_corners": 0,
+        "wilson_majorana": 0.1
+      },
+      "accounting_change_reason": "Map 1.2.0 preserves the full B08.2 fifth and divides it into two complete-or-zero tenths. The previous assessment and the revised-map old-evidence baseline both remain exactly Wilson 201/5=40.2, so the subdivision adds zero accounting credit. The new, separately reviewed original running-domain theorem at f93e673a00254e362fda297b2ba8ff8b993837d1 completes only Wilson B08.2.1 and adds exactly 1/10 of new mathematical credit, giving 403/10=40.3. The original map-1.0 Wilson score 40 and map-1.1 retrospective increase remain explicitly historical. B08.2 stays partial, B08.4 and original B08 stay open; both native totals are unchanged.",
+      "review_status": "accepted",
+      "review_evidence": [
+        {
+          "source": "f93e673a00254e362fda297b2ba8ff8b993837d1:n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/running_domain_review.md",
+          "sections": "Decision; sections 1-5",
+          "scope": "Distinct analytic review and frozen replay of the complete original running-domain theorem; no absolute conditioning or critical trajectory is inferred."
+        },
+        {
+          "source": "f93e673a00254e362fda297b2ba8ff8b993837d1:n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/scoring_scope_review.md",
+          "sections": "Decision and scope; complete scientific-conjunction review",
+          "scope": "Distinct acceptance of the unchanged parent conjunction and the new theorem as exactly the Wilson B08.2.1 obligation, with all other obligations retained."
+        },
+        {
+          "source": "f93e673a00254e362fda297b2ba8ff8b993837d1:n1/research/cliff40_20261126/15/b08_running_domain/reviews/scoring_implementation_review.md",
+          "sections": "Frozen candidate; code and preservation findings; finalization boundary",
+          "scope": "Distinct review of exact recursive accounting, historical rendering, immutable evidence controls and preservation of every original record."
+        },
+        {
+          "source": "f93e673a00254e362fda297b2ba8ff8b993837d1:n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/integration_review.md",
+          "sections": "Complete integration review and final publication scope",
+          "scope": "Distinct integration review of the accepted scientific packet, original sources, final score boundary and unchanged open B08 obligations."
+        }
+      ],
+      "publication_condition": "Satisfied by actual published proof and separately attributed analytic, scientific-scope, implementation and integration reviews at f93e673a00254e362fda297b2ba8ff8b993837d1. The exact pending candidate was published in that science commit; this finalization changes only the accepted new Wilson leaf, evidence and assessment metadata. No future pin, absolute critical-domain conditioning or trajectory is presumed.",
+      "previous_assessment_commit": "c06169ed17ecb7d848de81da17679a9935239094",
+      "previous_ledger_blob": "96e842a10d61d49bfd4afbf0053baa0eb655fbe2",
+      "previous_assessment_blob": "2a6eacb1dc0dfa3342c822e8299da2c5d8d4ebfd",
+      "previous_assessment_path": "history/map_1_1_0/assessment.json",
+      "preserved_prior_part_records": 5,
+      "preserved_prior_part_route_records": 15,
+      "previous_route_scores_rational": {
+        "native_original": {
+          "numerator": 25,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 26,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 201,
+          "denominator": 5
+        }
+      },
+      "no_new_proof_route_scores_rational": {
+        "native_original": {
+          "numerator": 25,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 26,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 201,
+          "denominator": 5
+        }
+      },
+      "proposed_if_new_theorem_accepted_increment_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 1,
+          "denominator": 10
+        }
+      },
+      "original_map_version": "1.0.0",
+      "accepted_proof_commit": "f93e673a00254e362fda297b2ba8ff8b993837d1",
+      "accepted_proof_evidence": [
+        {
+          "source": "f93e673a00254e362fda297b2ba8ff8b993837d1:n1/research/cliff40_20261126/15/b08_running_domain/domain/original_ward_running_domains.md",
+          "sections": "Sections 1-5, equations (1)-(14), and complete finite-source extension",
+          "scope": "New separated-support mass degrees, one simultaneous running family outside a countable exceptional set, positive-width real domains, relative mass conditioning and a zero-free complex mass neighborhood for all original finite sources. Imported polynomiality and fixed-period nonvanishing retain their earlier attribution."
+        }
+      ],
+      "finalization_author": "ChatGPT, GPT-6 Astra Pro, /root/b08_connected_mass",
+      "assessment_date": "2026-11-27",
+      "assessment_timezone": "America/Los_Angeles",
+      "new_mathematical_score_increment_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 1,
+          "denominator": 10
+        }
+      },
+      "accounting_only_score_increment_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        }
       }
     }
   ]

@@ -1,0 +1,37 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/theta_response",
+  "human_operator": "Li Botao",
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "input_commit": "9b4dac37de58729ce0734963ab47e287e1cfee33",
+  "live_issue": 149,
+  "sources": [
+    {
+      "local_path": "sources/previous_source_domain.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_theta_family/response/joint_theta_full_source_domain.md",
+      "commit": "9b4dac37de58729ce0734963ab47e287e1cfee33",
+      "blob_sha": "e0da2b2f623f16b1214f7c6d3ceea086e37b809d",
+      "bytes": 16691,
+      "sha256": "3180442c123e21692a05b78567192733463a63ffe5ec1ff830d3c1a08e7f07d3",
+      "independently_retrieved": true
+    },
+    {
+      "local_path": "sources/previous_theta_ward_interfaces.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_theta_family/ward/original_theta_ward_interfaces.md",
+      "commit": "9b4dac37de58729ce0734963ab47e287e1cfee33",
+      "blob_sha": "ae36beabd2885d7de925663d67308d7786835431",
+      "bytes": 13898,
+      "sha256": "49e84c961f77c38681fea86f5fe0c51866e18b3fca52032838cbe0a514533cd9",
+      "independently_retrieved": true
+    },
+    {
+      "local_path": "sources/current_and_ward.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_theta_family/response/sources/current_and_ward.md",
+      "commit": "9b4dac37de58729ce0734963ab47e287e1cfee33",
+      "blob_sha": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "independently_retrieved": true
+    }
+  ],
+  "companion_dependency": "../interface/full_link_theta_variation.md; new same-packet analytic input; distinct review required"
+}

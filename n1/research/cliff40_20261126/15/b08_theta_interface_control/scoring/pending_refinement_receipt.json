@@ -1,0 +1,23 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root",
+  "scientific_parent": "9b4dac37de58729ce0734963ab47e287e1cfee33",
+  "prior_records_recovered_exactly": true,
+  "evidence_count": 700,
+  "review_status": "pending",
+  "atomic_gate_count": 81,
+  "old_evidence_route_scores_rational": {
+    "native_original": {
+      "numerator": 25,
+      "denominator": 1
+    },
+    "native_corners": {
+      "numerator": 26,
+      "denominator": 1
+    },
+    "wilson_majorana": {
+      "numerator": 403,
+      "denominator": 10
+    }
+  },
+  "new_credit": 0
+}

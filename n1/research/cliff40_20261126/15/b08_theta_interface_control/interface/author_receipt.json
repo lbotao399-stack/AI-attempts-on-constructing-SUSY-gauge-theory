@@ -1,0 +1,40 @@
+{
+  "scientific_parent": "9b4dac37de58729ce0734963ab47e287e1cfee33",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/theta_lattice",
+  "human_operator": "Li Botao",
+  "python": "3.12.14",
+  "sympy": "1.14.0",
+  "command": "python -I -B b08-next40p32/interface/verify_full_link_theta_variation.py --write",
+  "exit_code": 0,
+  "declared_grouped_checks": 13,
+  "complete_even_source_positions": 2048,
+  "earlier_author_attempt": {
+    "exit_code": 1,
+    "stage": "Exact circle pairing comparison",
+    "reason": "SymPy simplify retained exact exponentials instead of rewriting them to sine; explicit expand_complex proved the same identities. No mathematical expected value changed.",
+    "certificate_written": false
+  },
+  "files": {
+    "full_link_theta_variation.md": {
+      "bytes": 19131,
+      "sha256": "48cd8a44717a332ab94c3c0b9bbfb74e708f4931595619cd9335bc49bc6d30c9",
+      "git_blob": "cea3d6b8f469f4e7086ef125ea5567df6bb6111b"
+    },
+    "verify_full_link_theta_variation.py": {
+      "bytes": 14663,
+      "sha256": "b4a96b078770b9bc176e7361bf49c12e568d047efa3ec1faddf74b3a764feafb",
+      "git_blob": "1bf63c0b044a262599dcc1d07b015aa26cc1b4b3"
+    },
+    "full_link_theta_variation_certificate.json": {
+      "bytes": 8995,
+      "sha256": "3fff511e74ce9b571db5c5f974053c5680683186880d25b970e672cb322e638d",
+      "git_blob": "e49a3e4bcd5ffad8a693ba66a71e13b2fc943c55"
+    },
+    "source_registry.json": {
+      "bytes": 2294,
+      "sha256": "c3649bc798ad0cc5a806847cc420972cb1d2c5aa2eddb1f26fac7fa8abeb3302",
+      "git_blob": "26bc6156f1242769d9306e50bf7766bb44abdd8a"
+    }
+  },
+  "scope": "Author finite certificate only; separate review and read-only replay have not been performed by this author."
+}

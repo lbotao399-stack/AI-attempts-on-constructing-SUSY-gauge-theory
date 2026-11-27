@@ -1,16 +1,16 @@
 # N=1 SU(2): a revisable 100-point construction map
 
-**75 concrete milestones · 100 points · version 1.2.0 · assessed 2026-11-27.**
+**75 concrete milestones · 100 points · version 1.3.0 · assessed 2026-11-27.**
 
-**Versioned B08.2 refinement; assessment state: reviewed.**
+**Versioned B08.2.2 refinement; assessment state: proposed.**
 
-Map 1.2.0 preserves the full B08.2 fifth and divides it into two complete-or-zero tenths. The previous assessment and the revised-map old-evidence baseline both remain exactly Wilson 201/5=40.2, so the subdivision adds zero accounting credit. The new, separately reviewed original running-domain theorem at f93e673a00254e362fda297b2ba8ff8b993837d1 completes only Wilson B08.2.1 and adds exactly 1/10 of new mathematical credit, giving 403/10=40.3. The original map-1.0 Wilson score 40 and map-1.1 retrospective increase remain explicitly historical. B08.2 stays partial, B08.4 and original B08 stay open; both native totals are unchanged.
+Pending map 1.3.0 preserves the complete B08.2.2 tenth and subdivides it into absolute physical calibration of weight 1/50 and remaining actual-domain conditioning of weight 4/50. The prior assessment and new-map old-evidence baseline both remain exactly Wilson 403/10=40.3. The subdivision adds zero points. Both new leaves remain incomplete until separately accepted new proof and actual immutable review evidence justify completion. The proposed absolute-anchor theorem could earn only the first 1/50; critical-domain placement, sufficient conditioning there, tuning and the trajectory remain open. Both native scores stay unchanged. This is the historical theta-zero route; the general-theta family remains unassessed.
 
-The 75 stable milestone identifiers contain 80 atomic gates. All five previous B08 part records remain. B08.2 keeps its one-fifth budget and complete acceptance, now divided into two atomic tenths. Only complete leaves earn credit; neither B08.2 nor B08 is counted again. Original Wilson B08 is open; B08.2 is partial. Complete Wilson atoms: B08.1, B08.2.1.
+The 75 stable milestone identifiers contain 81 atomic gates. Every prior B08 acceptance and route record remains. B08.2.2 keeps its one-tenth budget and full actual-domain conditioning statement. Its absolute-calibration leaf has weight 1/50; its remaining actual-domain leaf has weight 4/50. Only complete leaves earn credit, without a separate parent award. Original Wilson B08 is open. Complete Wilson atoms: B08.1, B08.2.1.
 
-The exact current Wilson total is 403/10 = 40.3. Native totals are 25 and 26. The prior map-1.1.0 assessment and the revised-map old-evidence baseline both equal 201/5 = 40.2. This subdivision alone adds zero points. A new 1/10 requires a separately accepted new theorem and actual immutable proof/review evidence; no prospective result receives credit.
+The exact current Wilson total is 403/10 = 40.3. Native totals are 25 and 26. The prior map-1.2.0 assessment and revised-map old-evidence baseline both equal 403/10 = 40.3. The subdivision itself adds zero points. Any new 1/50 requires accepted absolute physical calibration, with actual proof and distinct review evidence. Actual critical-domain inclusion and sufficient conditioning there remain separate obligations. This historical assessment concerns theta zero; the general-theta family remains unassessed.
 
-[Original map 1.0.0](history/map_1_0_0/assessment.json) · [Previous map 1.1.0](history/map_1_1_0/assessment.json) · [B08.2 refinement and evidence](B08_refinement_1_2.md)
+[Original map 1.0.0](history/map_1_0_0/assessment.json) · [Previous map 1.1.0](history/map_1_1_0/assessment.json) · [Previous map 1.2.0](history/map_1_2_0/assessment.json) · [Absolute-anchor refinement and evidence](B08_refinement_1_3.md)
 
 [Full milestone catalog](catalog.md) · [Machine-readable ledger](ledger.json) · [How to work and revise the map](workflow.md) · [Scope audit](scope_audit.md) · [Known obstructions](obstructions.md) · [Revision history](revisions.md)
 

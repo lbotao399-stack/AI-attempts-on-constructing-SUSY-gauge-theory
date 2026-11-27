@@ -1,0 +1,494 @@
+{
+  "scientific_parent": "9b4dac37de58729ce0734963ab47e287e1cfee33",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/theta_lattice",
+  "scope": "Exact finite complete-matrix, crossing and polynomial-evaluation fixtures only; no arbitrary-volume proof or score is certified.",
+  "complete_wilson_circle": {
+    "fundamental_rows": 8,
+    "physical_majorana_rows": 12,
+    "probe_boundary_choices": 16,
+    "rank_cases_per_representation": 12,
+    "fundamental_frequency_ranks": [
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "adjoint_frequency_ranks": [
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "probe_determinant_supports": [
+      {
+        "boundary_signs": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "support": [
+          -4,
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "boundary_signs": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "support": [
+          -4,
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "boundary_signs": [
+          -1,
+          -1,
+          1,
+          -1
+        ],
+        "support": [
+          -4,
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "boundary_signs": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "support": [
+          -4,
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "boundary_signs": [
+          -1,
+          1,
+          -1,
+          -1
+        ],
+        "support": [
+          -4,
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "boundary_signs": [
+          -1,
+          1,
+          -1,
+          1
+        ],
+        "support": [
+          -4,
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "boundary_signs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "support": [
+          -4,
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "boundary_signs": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "support": [
+          -4,
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "boundary_signs": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "support": [
+          -4,
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "boundary_signs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "support": [
+          -4,
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "boundary_signs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "support": [
+          -4,
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "boundary_signs": [
+          1,
+          -1,
+          1,
+          1
+        ],
+        "support": [
+          -4,
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "boundary_signs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "support": [
+          -4,
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "boundary_signs": [
+          1,
+          1,
+          -1,
+          1
+        ],
+        "support": [
+          -4,
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "boundary_signs": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "support": [
+          -4,
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "boundary_signs": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "support": [
+          -4,
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "complete_even_source_positions": 2048,
+    "physical_source_degree_histogram": {
+      "0": 293,
+      "2": 852,
+      "4": 667,
+      "zero": 236
+    },
+    "physical_vacuum_frequency_support": [
+      -4,
+      -2,
+      0,
+      2,
+      4
+    ],
+    "full_periodic_probe_determinant_coefficients": {
+      "-4": "48321590514089/23854432810000 - 3680691*I/30525625",
+      "-3": "-21112505912223/596360820250 + 1642179588*I/1349232625",
+      "-2": "1390320662343099/5963608202500 - 3429154525322*I/1490902050625",
+      "-1": "-434547097597473/596360820250 + 1642179588*I/1349232625",
+      "0": "13692365504192907/11927216405000",
+      "1": "-434547097597473/596360820250 - 1642179588*I/1349232625",
+      "2": "1390320662343099/5963608202500 + 3429154525322*I/1490902050625",
+      "3": "-21112505912223/596360820250 - 1642179588*I/1349232625",
+      "4": "48321590514089/23854432810000 + 3680691*I/30525625"
+    }
+  },
+  "multiple_crossings_and_spikes": {
+    "fixture_type": "Complete eight-row algebraic Hermitian stress fixtures, not Wilson configurations",
+    "crossing_polynomial": "(z - 1)**4*(z + 1)**4/16",
+    "circle_roots": {
+      "1": 4,
+      "-1": 4
+    },
+    "one_sided_charges": [
+      "-2",
+      "2"
+    ],
+    "essential_charge_variation": 8,
+    "spike_assigned_charge": 0,
+    "spike_charge_on_both_open_sides": -4,
+    "spike_essential_variation": 0,
+    "spike_pointwise_variation": 8,
+    "identically_singular_declared_charge": 0,
+    "test_pairing_at_theta_pi_over_three": "I*sqrt(3)/(2*pi)"
+  },
+  "weighted_evaluation_kernels": {
+    "4": {
+      "polynomial": "945*x**4/128 - 525*x**2/64 + 225/128",
+      "evaluation_constant": "225/128",
+      "moment_count": 5,
+      "extremizer_squared_norm": "225/128"
+    },
+    "8": {
+      "polynomial": "3828825*x**8/32768 - 2027025*x**6/8192 + 2837835*x**4/16384 - 363825*x**2/8192 + 99225/32768",
+      "evaluation_constant": "99225/32768",
+      "moment_count": 9,
+      "extremizer_squared_norm": "99225/32768"
+    },
+    "octic_legendre_triangle_constant": "1995/256"
+  },
+  "checks": [
+    "complete Clifford matrices and unchanged Majorana pairing",
+    "complete compact noncommuting link fixture",
+    "all three generators and four complete hops obey both rank-four bounds",
+    "all sixteen complete eight-row Wilson determinants have degree at most four",
+    "complete twelve-row physical matrix remains skew at complex mass",
+    "all 2048 even source positions have only even frequencies from minus four to four",
+    "full physical Pfaffian square equals the complete determinant",
+    "full eight-row multiple crossing attains eight total determinant multiplicities",
+    "complete crossing sign counts give four at each wall and essential variation eight",
+    "assigned-zero spike and identically singular full fiber are distinct from crossing jumps",
+    "seam-inclusive interface pairing has the original minus sign and four-pi normalization",
+    "complete quartic and octic evaluation kernels reproduce every coefficient and their exact extremizers",
+    "octic kernel Legendre triangle constant is exactly 1995 over 256 and below eight"
+  ],
+  "declared_check_count": 13,
+  "program_sha256": "b4a96b078770b9bc176e7361bf49c12e568d047efa3ec1faddf74b3a764feafb",
+  "proof_sha256": "48cd8a44717a332ab94c3c0b9bbfb74e708f4931595619cd9335bc49bc6d30c9"
+}

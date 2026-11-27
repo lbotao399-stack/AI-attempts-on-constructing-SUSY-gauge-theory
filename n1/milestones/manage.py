@@ -191,8 +191,8 @@ def validate(ledger):
             return
         if schema != 2:
             errors.append(f'{owner}: nested credit requires schema 2.')
-        if '.' in owner and ledger['map_version'] != '1.2.0':
-            errors.append(f'{owner}: recursively refined parts require map 1.2.0.')
+        if '.' in owner and ledger['map_version'] not in {'1.2.0', '1.3.0'}:
+            errors.append(f'{owner}: recursively refined parts require map 1.2.0 or 1.3.0.')
         divisor = parent.get('credit_divisor')
         valid_divisor = type(divisor) is int and divisor > 0
         if not valid_divisor:
@@ -290,8 +290,8 @@ def validate(ledger):
     if schema == 2:
         revision = ledger.get('scoring_revision', {})
         if (revision.get('from_map_version'), ledger['map_version']) not in {
-                ('1.0.0', '1.1.0'), ('1.1.0', '1.2.0')}:
-            errors.append('Schema 2 supports the declared map 1.1.0 and 1.2.0 refinements.')
+                ('1.0.0', '1.1.0'), ('1.1.0', '1.2.0'), ('1.2.0', '1.3.0')}:
+            errors.append('Schema 2 supports the declared map 1.1.0, 1.2.0 and 1.3.0 refinements.')
         if revision.get('to_map_version') != ledger['map_version']:
             errors.append('The scoring revision must name the current target map.')
         if revision.get('review_status') not in {'pending', 'accepted'}:
@@ -416,7 +416,7 @@ def assess(ledger):
                 } for m in ledger['milestones'] if 'credit_parts' in m
             },
         })
-        if ledger['map_version'] == '1.2.0':
+        if ledger['map_version'] in {'1.2.0', '1.3.0'}:
             for m in ledger['milestones']:
                 if 'credit_parts' not in m:
                     continue
@@ -513,6 +513,11 @@ def render_catalog(ledger, result):
             out[-2] = ('[Original map 1.0.0 assessment](history/map_1_0_0/assessment.json) · '
                        '[Previous map 1.1.0 assessment](history/map_1_1_0/assessment.json) · '
                        '[B08.2 refinement and scope](B08_refinement_1_2.md)')
+        elif ledger['map_version'] == '1.3.0':
+            out[-2] = ('[Original map 1.0.0 assessment](history/map_1_0_0/assessment.json) · '
+                       '[Previous map 1.1.0 assessment](history/map_1_1_0/assessment.json) · '
+                       '[Previous map 1.2.0 assessment](history/map_1_2_0/assessment.json) · '
+                       '[Absolute-anchor refinement and scope](B08_refinement_1_3.md)')
     for group in ledger['categories']:
         out += [f'## {group["id"]}', '', f'**{group["title"]} — {group["weight"]} points.**', '', group['purpose'], '']
         for m in [m for m in ledger['milestones'] if m['category'] == group['id']]:
@@ -658,6 +663,30 @@ def render_readme(ledger, result):
                 '[Original map 1.0.0](history/map_1_0_0/assessment.json) · '
                 '[Previous map 1.1.0](history/map_1_1_0/assessment.json) · '
                 '[B08.2 refinement and evidence](B08_refinement_1_2.md)', '',
+            ]
+        elif ledger['map_version'] == '1.3.0':
+            banner = [
+                '**Versioned B08.2.2 refinement; assessment state: ' + result['assessment_state'] + '.**', '',
+                ledger['scoring_revision']['accounting_change_reason'], '',
+                f'The {result["milestone_count"]} stable milestone identifiers contain '
+                f'{result["atomic_gate_count"]} atomic gates. Every prior B08 acceptance and route record remains. '
+                'B08.2.2 keeps its one-tenth budget and full actual-domain conditioning statement. '
+                'Its absolute-calibration leaf has weight 1/50; its remaining actual-domain leaf has weight 4/50. '
+                'Only complete leaves earn credit, without a separate parent award. '
+                f'Original Wilson B08 is {b08["routes"]["wilson_majorana"]["status"]}. '
+                'Complete Wilson atoms: ' + (', '.join(complete_parts) or 'none') + '.', '',
+                f'The exact current Wilson total is {wilson.numerator}/{wilson.denominator} = {exact_decimal(wilson)}. '
+                f'Native totals are {exact_decimal(result["route_scores"]["native_original"])} and '
+                f'{exact_decimal(result["route_scores"]["native_corners"])}. '
+                'The prior map-1.2.0 assessment and revised-map old-evidence baseline both equal 403/10 = 40.3. '
+                'The subdivision itself adds zero points. Any new 1/50 requires accepted absolute physical '
+                'calibration, with actual proof and distinct review evidence. '
+                'Actual critical-domain inclusion and sufficient conditioning there remain separate obligations. '
+                'This historical assessment concerns theta zero; the general-theta family remains unassessed.', '',
+                '[Original map 1.0.0](history/map_1_0_0/assessment.json) · '
+                '[Previous map 1.1.0](history/map_1_1_0/assessment.json) · '
+                '[Previous map 1.2.0](history/map_1_2_0/assessment.json) · '
+                '[Absolute-anchor refinement and evidence](B08_refinement_1_3.md)', '',
             ]
         out[4:4] = banner
     return '\n'.join(out)

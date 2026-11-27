@@ -1,0 +1,54 @@
+{
+  "scientific_parent": "9b4dac37de58729ce0734963ab47e287e1cfee33",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/theta_lattice",
+  "human_operator": "Li Botao",
+  "sources": [
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_theta_family/theta/integer_theta_extension.md",
+      "local_path": "sources/integer_theta_extension.md",
+      "git_blob": "bbc8bc523cfed2927ad08a4f21efa2e515e6c59a",
+      "commit": "9b4dac37de58729ce0734963ab47e287e1cfee33",
+      "bytes": 19868,
+      "sha256": "d5388e93a18d8e1332f7d6728238b0ed0ed6c170ca68638077bc847d0898b4de",
+      "independent_connector_refetch_matched": true
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_theta_family/ward/original_theta_ward_interfaces.md",
+      "local_path": "sources/original_theta_ward_interfaces.md",
+      "git_blob": "ae36beabd2885d7de925663d67308d7786835431",
+      "commit": "9b4dac37de58729ce0734963ab47e287e1cfee33",
+      "bytes": 13898,
+      "sha256": "49e84c961f77c38681fea86f5fe0c51866e18b3fca52032838cbe0a514533cd9",
+      "independent_connector_refetch_matched": true
+    },
+    {
+      "repository_path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "local_path": "sources/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "commit": "9b4dac37de58729ce0734963ab47e287e1cfee33",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "independent_connector_refetch_matched": true
+    }
+  ],
+  "instructions_read": [
+    {
+      "repository_path": "AGENTS.md",
+      "local_path": null,
+      "git_blob": "f3cfa403b37fea17207dea9300386b74529fda82",
+      "commit": "9b4dac37de58729ce0734963ab47e287e1cfee33",
+      "bytes": 4245,
+      "sha256": "4544f09295f8b96f58993c9e2569111b55ee20ae84eb92cad6c024106b818e95",
+      "independent_connector_refetch_matched": true
+    },
+    {
+      "repository_path": "n1/AGENTS.md",
+      "local_path": null,
+      "git_blob": "5efce59c0aca3b59c59d8708c23d299310c2145a",
+      "commit": "9b4dac37de58729ce0734963ab47e287e1cfee33",
+      "bytes": 2605,
+      "sha256": "70861fffc481c9ec5d34b57e9c88fc104ea01758cc621043b66a16cb5b3151ba",
+      "independent_connector_refetch_matched": true
+    }
+  ]
+}

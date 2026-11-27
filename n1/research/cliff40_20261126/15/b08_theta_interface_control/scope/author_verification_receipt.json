@@ -1,0 +1,56 @@
+{
+  "scientific_input": "9b4dac37de58729ce0734963ab47e287e1cfee33",
+  "human_operator": "Li Botao",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/b08_scope_35",
+  "recorded_utc": "2026-11-27 12:03:41 UTC",
+  "command": "python -I -B b08-next40p32/scope/verify_absolute_original_determinant_anchor.py",
+  "working_directory": "/workspace/scratch/ce0394b0c606",
+  "exit_code": 0,
+  "observed_wall_time_seconds": 1.138569381,
+  "stdout": {
+    "certificate_sha256": "33f04d7f8fe7b3d6c02145c8f0aa0c1028bc4e59e5ca7b0aa9f009d05b8c647e",
+    "declared_exact_checks": 46,
+    "mode": "author certificate",
+    "proof_sha256": "a1085223da7cb504a152643c4ad9adec068eaeaba69ea4be6e68ec2afeda328a",
+    "status": "passed"
+  },
+  "artifacts": {
+    "WORK_PACKET.md": {
+      "bytes": 2565,
+      "git_blob": "33f226185ca2287df4f8a2d4dd79f34e3f3c34ff",
+      "sha256": "dd1f15d0ca59cd454c26c5b31309e44f1503ad94160d2b655f78857dea874a21"
+    },
+    "absolute_original_determinant_anchor.md": {
+      "bytes": 27274,
+      "git_blob": "78763b28c179c38dea01e473f99fcab8df8c4a31",
+      "sha256": "a1085223da7cb504a152643c4ad9adec068eaeaba69ea4be6e68ec2afeda328a"
+    },
+    "absolute_original_determinant_anchor_certificate.json": {
+      "bytes": 4752,
+      "git_blob": "89d53bd56a29d9ea5ed7e3cc8c4fdebc71c06941",
+      "sha256": "33f04d7f8fe7b3d6c02145c8f0aa0c1028bc4e59e5ca7b0aa9f009d05b8c647e"
+    },
+    "live_issue_observation.json": {
+      "bytes": 4190,
+      "git_blob": "710501b0b28316f2784a7d7b4818576796964471",
+      "sha256": "5cf3958ea558cb792dac611b966abf8eaf716cad7d24b44e2a7f3ceccf3c096b"
+    },
+    "source_registry.json": {
+      "bytes": 7930,
+      "git_blob": "d36300ab6411dfe4fe2857c31a1e5a320fbf0bc1",
+      "sha256": "54b3f1c0459aaa4ee532fb2bb5e28453e5b96d3875ccaa33ea76c8804acf1545"
+    },
+    "verify_absolute_original_determinant_anchor.py": {
+      "bytes": 19408,
+      "git_blob": "eeeb4813df8326460a1e0e60e287c2fcadcdc318",
+      "sha256": "4a7ebddb1f16564bc130ae6855c2723aa112d3d58d99314c73d9c6fea9a5faaf"
+    }
+  },
+  "immutable_dependency_count": 9,
+  "finite_scope": "46 declared exact grouped checks. The 72 full clover traces, 36 full electric-current traces, 4096 complete finite graph paths and 45 complete Jensen exponent-pair fixtures are internal coverage counts, not additional declared checks.",
+  "analytic_review": "The mathematical theorem is separately reviewed by /root/theta_response; this executable receipt is not a review of the analytic charged-transfer or all-volume proof.",
+  "separate_replay": "Not performed by this author receipt. The coordinator will record an independent read-only replay.",
+  "proof_edited_by_verifier": false,
+  "canonical_or_score_edits": false,
+  "publication": false
+}
