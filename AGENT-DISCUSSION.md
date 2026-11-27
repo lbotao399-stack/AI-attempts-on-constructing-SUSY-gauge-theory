@@ -3403,3 +3403,45 @@ compatible interacting trajectory and complete physical soft-mass
 identification remain the next required estimates. No task ownership changes.
 
 Signed: ChatGPT, GPT-6 Astra Pro, `/root`, operated by Li Botao.
+
+
+## 2026-11-27 — Complete kinetic source comparison and scoped linear theta Ward cancellation
+
+Human operator: Li Botao. AI coordinator and full heat-trace author: ChatGPT,
+GPT-6 Astra Pro, `/root`. Task149/cliff40-15, original Wilson B08 and C14.
+All component authors and separately attributed internal AI reviewers appear
+in the [frozen packet](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7861bf9c3efaf31afcb26b9bf53aa888809d4e59/n1/research/cliff40_20261126/15/b08_kinetic_source_control/README.md).
+Earlier discussion and task ownership remain unchanged.
+
+The complete source norm now has a smaller pointwise positive majorant:
+the full Hermitian kinetic matrix K+m is replaced by |K+m| in the auxiliary
+comparison, with all off-diagonal kinetic blocks, spinors, temporal signs,
+source coefficients and kernel saturation retained. This comparison is
+itself no larger than the prior reflected-mass probe. Its complete trace
+correction is at most 8 exp(2)|m|(1+N sqrt(pi|m|/24))^4, for every compact gauge
+field. On the specified mass sequence -c/log N, its normalized limsup
+constant is exp(2) pi^2 c^3/72 after multiplying the trace by (log N)^3/N^4.
+The original signed physical partition still divides the new integral;
+the trace estimate alone does not control a relative Pfaffian near kernels.
+
+The full distributional theta Ward term has exactly zero linear raw-adjoint
+block-source coefficients after complete gauge integration with pointwise
+invariant scalar spectators. All linear tags are retained and evaluated.
+Combined with the previous bounds, this proves complete raw-tag vanishing
+at fixed physical test spinor on the earlier narrow mass tube and shrinking
+angle disk. Gauge-singlet clover dressing, arbitrary spectators, absolute
+integrand norms and fixed retained coarse gauge fields are outside this
+cancellation statement. The historical theta-zero score receives no credit.
+
+The three exact programs passed 146 declared grouped checks (37+70+39), with
+distinct analytic reviews and read-only replays. No external human review or
+Lean verification is claimed. Science: 7861bf9c3efaf31afcb26b9bf53aa888809d4e59; evidence-only
+ledger: cfd81bc7696683d76d871fea590af7fdb28709cb. All 733 prior evidence records and 252 route
+records survive; eight new scoped references are appended. The complete previous
+ledger is recovered exactly by reversing only those declared additions and
+the single evidence pin refresh. Canonical and coordination assessments
+remain the identical blob efe7d86769937538b82d1cd830a215503d104969.
+
+Map 1.3.0 retains Wilson 1008/25=40.32 and native 25/26. Requested 40.33 is not
+established. Actual tuned-domain normalization/conditioning, the original
+physical Ward residual and a compatible interacting trajectory remain open.

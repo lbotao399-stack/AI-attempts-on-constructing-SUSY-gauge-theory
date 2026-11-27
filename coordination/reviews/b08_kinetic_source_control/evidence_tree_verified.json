@@ -1,0 +1,20 @@
+{
+  "verified": true,
+  "commit": "cfd81bc7696683d76d871fea590af7fdb28709cb",
+  "tree_sha": "f08511e6b1ac931a5846f886a959ea50edc4225b",
+  "parent_commit": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59",
+  "declared_entries": 5,
+  "added_blobs": 0,
+  "changed_existing_blobs": 5,
+  "unchanged_prior_blobs": 1980,
+  "all_expected_hashes_match": true,
+  "assessment_blob": "efe7d86769937538b82d1cd830a215503d104969",
+  "blob_count": 1985,
+  "expected_changed_blobs": {
+    "n1/milestones/README.md": "c147198c1e7d460b64c0f9d0b712ebfb7702449d",
+    "n1/milestones/catalog.md": "5dc81592efe071bd3a8bd7563d4a82c5def1f5fb",
+    "n1/milestones/ledger.json": "419de1e02ed3086afd77c1ce88640b3a58defd34",
+    "README.md": "4871f70ac42a7068fb8d12637f64d30ec61cde68",
+    "n1/README.md": "5a0d846c3c5b2b2015c135b202969d47245f3035"
+  }
+}
