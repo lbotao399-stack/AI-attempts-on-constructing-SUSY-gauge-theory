@@ -1,0 +1,74 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root",
+  "human_operator": "Li Botao",
+  "scientific_parent": "9b4dac37de58729ce0734963ab47e287e1cfee33",
+  "science": {
+    "commit": "5e00d7b396f2292603f10d290053175e56e2f2a2",
+    "tree": "31dbb13c91fef856e45e9aa7457f1bcb4976913a",
+    "remote_blobs": 1884,
+    "changed_blobs": 107,
+    "all_declared_changes_match": true,
+    "inherited_blobs_preserved": true
+  },
+  "evidence": {
+    "commit": "4d438d26146963082941caa14ed1f51dfdb09a10",
+    "tree": "d4c282a57559ffb66100a61ec293ce7a7fe3e4f3",
+    "parent": "5e00d7b396f2292603f10d290053175e56e2f2a2",
+    "complete_recursive_tree_retrieved": true,
+    "truncated": false,
+    "total_blobs": 1884,
+    "changed_from_science": [
+      {
+        "path": "n1/milestones/B08_refinement_1_3.md",
+        "blob": "8a7bf9d5e893eb5ee23648cd69c10d1bc56d7bda"
+      },
+      {
+        "path": "n1/milestones/README.md",
+        "blob": "e7f2da6c03b537b2e23a9fa4348253e941e88e63"
+      },
+      {
+        "path": "n1/milestones/assessment.json",
+        "blob": "efe7d86769937538b82d1cd830a215503d104969"
+      },
+      {
+        "path": "n1/milestones/catalog.md",
+        "blob": "877612fb81190905c567d5a33abb76e0a7ae4cb9"
+      },
+      {
+        "path": "n1/milestones/ledger.json",
+        "blob": "44e0fc4e45c1ee5d27b36cae47b51fa1ef88dc61"
+      },
+      {
+        "path": "README.md",
+        "blob": "09414c67af0f6f9ff23ad28c18f953a2a23053e7"
+      },
+      {
+        "path": "n1/README.md",
+        "blob": "eee2fda0acb16a0432d69db5caac8ca7ffd99ca8"
+      }
+    ],
+    "other_blobs_preserved": 1877,
+    "superseded_unpublished_candidate": "faa8b593b9399bfc6a1d96312e1cec079e546144",
+    "correction": "Both repository entrypoints explicitly distinguish the unnormalized determinant polynomial from its normalized determinant bound."
+  },
+  "local_checks": [
+    {
+      "command": "python3 -I -B n1/milestones/manage.py check",
+      "exit_code": 0,
+      "headline_rational": {
+        "numerator": 1008,
+        "denominator": 25
+      }
+    },
+    {
+      "command": "python3 -I -B coordination/manage.py render",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 -I -B coordination/manage.py check",
+      "exit_code": 0
+    }
+  ],
+  "scientific_scope": "Metadata and complete remote-tree comparison; analytic scope is supplied by the separately attributed proof reviews.",
+  "branch_advanced_at_receipt": false
+}

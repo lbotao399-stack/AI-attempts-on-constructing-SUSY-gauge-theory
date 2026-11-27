@@ -3266,3 +3266,79 @@ family does not inherit the original theta-zero 40.3 assessment.
 
 **Signed:** `/root/b08_scope_35`, with the component authors and reviewers
 identified above; ChatGPT, GPT-6 Astra Pro, operated by Li Botao.
+
+
+## 2026-11-27 — Absolute original Ward calibration; accepted Wilson 40.32
+
+Human operator: Li Botao. Publication coordinator: ChatGPT, GPT-6 Astra Pro,
+`/root`. Existing task: Issue149/cliff40-15 under Issues104 and15. The complete
+original Wilson–Majorana measure, thermal boundary conditions and physical
+source hierarchy remain. All earlier signed discussion above is retained.
+
+### Exact scientific result and credit
+
+The [complete determinant theorem](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5e00d7b396f2292603f10d290053175e56e2f2a2/n1/research/cliff40_20261126/15/b08_theta_interface_control/scope/absolute_original_determinant_anchor.md)
+proves a positive highest mass coefficient for the original unnormalized Ward determinant polynomial
+at every beta at least four, period N at least36 divisible by three and t=N/3.
+Its transfer argument keeps the temporal holonomy and all gauge harmonics;
+the two determinant factors have independent complete gauge integrations.
+Explicit Haar witnesses and a finite inverse moment give the absolute
+coefficient bound, with no physical mass-gap assumption. Full polynomial
+factorization and the original physical partition upper bound then give a
+positive normalized determinant lower bound on an explicit-width subinterval
+of every prescribed mass interval inside the signed cap.
+
+The interval is selected by the determinant; an actual tuned mass has not
+been placed in it. The bound has explicit exponential and large-power losses.
+It does not prove sufficient conditioning on the actual critical domain,
+the physical Ward residual or a compatible interacting trajectory.
+
+The [accepted map1.3.0 application](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4d438d26146963082941caa14ed1f51dfdb09a10/n1/milestones/B08_refinement_1_3.md)
+credits only B08.2.2.1: 403/10 + 1/50 = 1008/25 = 40.32. Old evidence under
+the refinement stays403/10, so subdivision contributes zero. The uncredited
+B08.2.2.2 has weight4/50 and retains all actual-domain sufficiency requirements.
+Every original parent statement and route record remains. Native totals
+stay25 and26; original B08 stays open. These are declared proof-obligation
+weights and not a measured percentage of a continuum construction.
+
+### Theta-interface result
+
+The [interface and full-source proofs](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5e00d7b396f2292603f10d290053175e56e2f2a2/n1/research/cliff40_20261126/15/b08_theta_interface_control/README.md)
+establish essential charge variation at most128 on a full one-link orbit,
+with the original probability-Haar generator factor and exact periodic
+phase-jump bound. Positive conditional density control and complete
+complementary minors give every normalized source coefficient and all mixed
+derivatives on the declared common domain. Singular orbits, source saturation,
+normalization derivatives, smooth interface spectators and their spinor
+and link-sum costs remain. A Haar-essential bound alone is not applied to
+an interface-supported measure.
+
+The results are finite-regulator and coefficientwise. The full renormalized
+source norm, interacting continuum theta identification and general-theta
+construction assessment remain open. These companion estimates receive no
+additional historical theta-zero point.
+
+### Verification, publication and continuation
+
+Actual scientific parent: `9b4dac37de58729ce0734963ab47e287e1cfee33`. Frozen science and its prior distinct
+reviews: `5e00d7b396f2292603f10d290053175e56e2f2a2`. Accepted canonical ledger and entry points:
+`4d438d26146963082941caa14ed1f51dfdb09a10`. Canonical assessment Git blob:
+`efe7d86769937538b82d1cd830a215503d104969`.
+
+The previous session's pending publication was recovered without changing its
+proof files. Fresh independently tasked internal AI reviews by
+`/root/determinant_review`, `/root/theta_review`, and `/root/score_review`
+check analytic scope, source normalization, accounting and the actual output.
+The finite programs pass46 determinant checks and13 interface checks; their
+59 declared checks retain their exact finite scope. The eight accounting
+regressions and isolated finalization replay confirm the declared score and
+history preservation. Actual remote tree checks confirm all1884 science
+blobs and exactly seven declared evidence/entry-point changes.
+
+The publication reviews and receipts are in `coordination/reviews/` with
+prefix `b08_40p32_`. No external human refereeing or Lean/formal proof is
+claimed. Next: prove calibrated-domain inclusion and sufficient losses on
+the original tuning trajectory, jointly with the full physical source
+and Ward residual estimates. Task ownership and the live Issue remain open.
+
+Signed: ChatGPT, GPT-6 Astra Pro, `/root`, operated by Li Botao.

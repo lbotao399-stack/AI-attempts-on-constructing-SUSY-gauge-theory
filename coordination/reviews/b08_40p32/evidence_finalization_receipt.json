@@ -1,0 +1,76 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root",
+  "scientific_parent": "9b4dac37de58729ce0734963ab47e287e1cfee33",
+  "actual_science_commit": "5e00d7b396f2292603f10d290053175e56e2f2a2",
+  "actual_science_tree": "31dbb13c91fef856e45e9aa7457f1bcb4976913a",
+  "pending_ledger": {
+    "bytes": 1381846,
+    "sha256": "d9400e0205fbe3ba755c1629bf52dcf559b11e944d84d5ca20a30bbdf4831610",
+    "git_blob": "873dd1470b640f61b69d849cd9be6b82aa49503b"
+  },
+  "evidence_manifest": {
+    "bytes": 12086,
+    "sha256": "e46d36024af08d9256a73393448aff211edb62689b1daa6046a358ad55ede50f",
+    "git_blob": "a6b04dea2dc00f832df565c180e963f76caefdbc"
+  },
+  "retained_prior_evidence": 700,
+  "added_evidence": 17,
+  "old_pending_candidate_recovered_exactly": true,
+  "completed_atom": "wilson_majorana:B08.2.2.1",
+  "route_scores_rational": {
+    "native_original": {
+      "numerator": 25,
+      "denominator": 1
+    },
+    "native_corners": {
+      "numerator": 26,
+      "denominator": 1
+    },
+    "wilson_majorana": {
+      "numerator": 1008,
+      "denominator": 25
+    }
+  },
+  "accounting_only_increment_rational": {
+    "native_original": {
+      "numerator": 0,
+      "denominator": 1
+    },
+    "native_corners": {
+      "numerator": 0,
+      "denominator": 1
+    },
+    "wilson_majorana": {
+      "numerator": 0,
+      "denominator": 1
+    }
+  },
+  "output_files": {
+    "ledger.json": {
+      "bytes": 1428849,
+      "sha256": "2c13cb400594ce9c566713eb3827ca5a28f3f3ea1542d9724fbd2ef86b4f2972",
+      "git_blob": "44e0fc4e45c1ee5d27b36cae47b51fa1ef88dc61"
+    },
+    "assessment.json": {
+      "bytes": 15329,
+      "sha256": "8ce8b18550c245744eb0ceacec519b886a0a4e9fb87710c486727098e4ca2fb3",
+      "git_blob": "efe7d86769937538b82d1cd830a215503d104969"
+    },
+    "README.md": {
+      "bytes": 42493,
+      "sha256": "1dde1b1bc0d2bd6d504fe6b49fd1550686fe7f1708f54df8cbacfbc8a85f68d4",
+      "git_blob": "e7f2da6c03b537b2e23a9fa4348253e941e88e63"
+    },
+    "catalog.md": {
+      "bytes": 865478,
+      "sha256": "13b146df6ba7be7c5a91ce435305a017185e711eeb9dc82721810c002b83de7e",
+      "git_blob": "877612fb81190905c567d5a33abb76e0a7ae4cb9"
+    },
+    "B08_refinement_1_3.md": {
+      "bytes": 12482,
+      "sha256": "53658bb787954b7245161effb444d292d1dd7cc58554ede26dc513134a247a26",
+      "git_blob": "8a7bf9d5e893eb5ee23648cd69c10d1bc56d7bda"
+    }
+  },
+  "scope": "Actual execution receipt. Distinct output and remote-tree audit still required before submission."
+}

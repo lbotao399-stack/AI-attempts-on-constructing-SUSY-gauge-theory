@@ -1,0 +1,67 @@
+{
+  "files": {
+    "interface/full_link_theta_variation.md": {
+      "bytes": 19131,
+      "sha256": "48cd8a44717a332ab94c3c0b9bbfb74e708f4931595619cd9335bc49bc6d30c9"
+    },
+    "response/normalized_theta_interface_sources.md": {
+      "bytes": 21933,
+      "sha256": "af3154c8f098a20bfc07de814e9a21500d05ce3b8af5f3926fb1443bf7b60ff4"
+    },
+    "interface/verify_full_link_theta_variation.py": {
+      "bytes": 14663,
+      "sha256": "b4a96b078770b9bc176e7361bf49c12e568d047efa3ec1faddf74b3a764feafb"
+    },
+    "interface/full_link_theta_variation_certificate.json": {
+      "bytes": 8995,
+      "sha256": "3fff511e74ce9b571db5c5f974053c5680683186880d25b970e672cb322e638d"
+    },
+    "interface/source_registry.json": {
+      "bytes": 2294,
+      "sha256": "c3649bc798ad0cc5a806847cc420972cb1d2c5aa2eddb1f26fac7fa8abeb3302"
+    },
+    "response/source_registry.json": {
+      "bytes": 1769,
+      "sha256": "97685c51a9a10da6f834aa6eae1b62b52caa23f7a774404989f6a016366ad541"
+    },
+    "interface/sources/integer_theta_extension.md": {
+      "bytes": 19868,
+      "sha256": "d5388e93a18d8e1332f7d6728238b0ed0ed6c170ca68638077bc847d0898b4de"
+    },
+    "interface/sources/original_theta_ward_interfaces.md": {
+      "bytes": 13898,
+      "sha256": "49e84c961f77c38681fea86f5fe0c51866e18b3fca52032838cbe0a514533cd9"
+    },
+    "interface/sources/current_and_ward.md": {
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    "response/sources/previous_source_domain.md": {
+      "bytes": 16691,
+      "sha256": "3180442c123e21692a05b78567192733463a63ffe5ec1ff830d3c1a08e7f07d3"
+    },
+    "interface/reviews/normalized_source_review.md": {
+      "bytes": 11209,
+      "sha256": "66d46eff1d07416bfe5d53b3151bd612c4f4bf26d57fe8fbdba11c3b9b8607f4"
+    },
+    "response/reviews/full_link_variation_review.md": {
+      "bytes": 8974,
+      "sha256": "b44c50ea163c2881b8dbcf9d38e4a5b9faf7f6252327b59f0e9c7bdd500c281c"
+    },
+    "reviews/interface_verifier_review.md": {
+      "bytes": 4108,
+      "sha256": "1db4b4d16548300b74c6c28ab1535cbc7bf4a64b823b8058a961311c0bc325c2"
+    }
+  },
+  "reviewer_exact_constant_checks": {
+    "weighted_quartic_constant": true,
+    "comparison_partition_constant": true,
+    "partition_constant_lt10": true,
+    "signed_tube_interface_factor": true,
+    "theta_derivative_factor": true,
+    "phase_haar_constant": true,
+    "normalized_phase_constant": true,
+    "normalized_linear_constant": true,
+    "octic_triangle_constant": true
+  }
+}

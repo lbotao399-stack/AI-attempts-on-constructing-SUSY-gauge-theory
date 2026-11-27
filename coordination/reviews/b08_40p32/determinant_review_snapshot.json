@@ -1,0 +1,100 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/determinant_review",
+  "human_operator": "Li Botao",
+  "role": "separately attributed internal AI review; no authorship of reviewed theorem",
+  "scientific_input": "9b4dac37de58729ce0734963ab47e287e1cfee33",
+  "source_root": "/workspace/scratch/ce0394b0c606/b08-next40p32",
+  "verdict": "accepted at explicit finite theta-zero determinant-anchor scope",
+  "read_files": [
+    {
+      "path": "WORK_PACKET.md",
+      "bytes": 3477,
+      "sha256": "090103e04dcb3b55242f1950e26b3e5d9c733e998564a8df848de412b19a5c6b"
+    },
+    {
+      "path": "scope/absolute_original_determinant_anchor.md",
+      "bytes": 27274,
+      "sha256": "a1085223da7cb504a152643c4ad9adec068eaeaba69ea4be6e68ec2afeda328a"
+    },
+    {
+      "path": "scope/source_registry.json",
+      "bytes": 7930,
+      "sha256": "54b3f1c0459aaa4ee532fb2bb5e28453e5b96d3875ccaa33ea76c8804acf1545"
+    },
+    {
+      "path": "scope/verify_absolute_original_determinant_anchor.py",
+      "bytes": 19408,
+      "sha256": "4a7ebddb1f16564bc130ae6855c2723aa112d3d58d99314c73d9c6fea9a5faaf"
+    },
+    {
+      "path": "scope/absolute_original_determinant_anchor_certificate.json",
+      "bytes": 4752,
+      "sha256": "33f04d7f8fe7b3d6c02145c8f0aa0c1028bc4e59e5ca7b0aa9f009d05b8c647e"
+    },
+    {
+      "path": "scope/sources/original_condition.md",
+      "bytes": 15030,
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "path": "scope/sources/current_and_ward.md",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "path": "scope/sources/original_ward_running_domains.md",
+      "bytes": 16519,
+      "sha256": "47e33f068067932de9860ce8d143e4ebbbb8987b3070fc57e64cb389355363ec"
+    },
+    {
+      "path": "scope/sources/full_physical_chi_faithfulness.md",
+      "bytes": 16185,
+      "sha256": "e3b314c69a94f438107aa726cf397376010fc1cad520c7f49825f6e467a03c17"
+    },
+    {
+      "path": "scope/sources/strictness_attempt.md",
+      "bytes": 5871,
+      "sha256": "d8a3c154fc2dd97a4f05f3637ee7db9b2e5580a33dcc3db13f836e8750d16081"
+    },
+    {
+      "path": "scope/sources/wilson_mass_normalization.md",
+      "bytes": 9511,
+      "sha256": "89bee8ace296063319cd807623e1bc6b8660e6a94cd988baa5f1a67ae5eb0e9c"
+    },
+    {
+      "path": "scope/sources/source_transfer_theorem.md",
+      "bytes": 23939,
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "path": "scope/sources/compact_ward_root.md",
+      "bytes": 29345,
+      "sha256": "30c660d449399a152378a47e540893f78cef1e4fcf55fe7f5ec86e0edd699e62"
+    },
+    {
+      "path": "scope/sources/B08_refinement_1_2.md",
+      "bytes": 16469,
+      "sha256": "7f5f9887dca45293d7e53200f0b0b85d72b9aefae260f61d4527217711ec2cd6"
+    }
+  ],
+  "verification": {
+    "read_only_author_verifier": {
+      "command": "python3 -I -B /workspace/scratch/ce0394b0c606/b08-next40p32/scope/verify_absolute_original_determinant_anchor.py --check",
+      "declared_exact_grouped_checks": 46,
+      "status": "passed",
+      "exit_code": 0
+    },
+    "independent_algebra": {
+      "description": "Alternative exact four-spinor Kronecker Clifford frame; complete plane/readout table and direct constants",
+      "clifford_table_entries": 108,
+      "constant_specializations": 10,
+      "status": "passed",
+      "exit_code": 0
+    },
+    "not_verified": [
+      "No physical compact gauge integration was numerically executed.",
+      "No interacting critical mass was located.",
+      "No continuum, volume-uniform conditioning or general-theta determinant positivity was certified."
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root",
+  "parent_commit": "9b4dac37de58729ce0734963ab47e287e1cfee33",
+  "science_commit": "5e00d7b396f2292603f10d290053175e56e2f2a2",
+  "evidence_commit": "4d438d26146963082941caa14ed1f51dfdb09a10",
+  "evidence_tree": "d4c282a57559ffb66100a61ec293ce7a7fe3e4f3",
+  "assessment_blob": "efe7d86769937538b82d1cd830a215503d104969",
+  "tasks_unchanged": true,
+  "other_pull_request_records_unchanged": true,
+  "prior_refresh_preserved": true,
+  "prior_pr166_record_preserved": true,
+  "score_rational": {
+    "numerator": 1008,
+    "denominator": 25
+  },
+  "new_mathematical_credit_rational": {
+    "numerator": 1,
+    "denominator": 50
+  },
+  "accounting_only_credit_rational": {
+    "numerator": 0,
+    "denominator": 1
+  },
+  "original_B08": "open",
+  "general_theta_assessment": "unassessed"
+}
