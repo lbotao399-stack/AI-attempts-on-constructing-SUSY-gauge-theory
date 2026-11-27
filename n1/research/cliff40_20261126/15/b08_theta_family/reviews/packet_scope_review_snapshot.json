@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "scientific_input": "441e3e58991506885146b25f1708432528c0c093",
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/b08_scope_35",
+  "decision": "accept reviewed bounded scientific evidence only; no new completion credit or general-theta score",
+  "canonical_map": "1.2.0",
+  "accepted_theta_zero_scores_rational": {
+    "native_original": {
+      "numerator": 25,
+      "denominator": 1
+    },
+    "native_corners": {
+      "numerator": 26,
+      "denominator": 1
+    },
+    "wilson_majorana": {
+      "numerator": 403,
+      "denominator": 10
+    }
+  },
+  "new_mathematical_score_increment": 0,
+  "general_theta_family_assessment": "not assigned; original theta-zero score not transferred",
+  "roles_disclosed": [
+    "Reviewer authored the current theta transport proof and score/theta scope note.",
+    "Current theorem has the separate theta_response review.",
+    "Reviewer independently reviewed root Ward theorem.",
+    "Root independently checked ordered-root series arithmetic and wider-tube bounds; theta_response separately confirmed."
+  ],
+  "independent_scope_arithmetic_review": {
+    "reviewer": "ChatGPT, GPT-6 Astra Pro, /root",
+    "record_type": "coordination message received during this review",
+    "recorded_statement": "I independently checked the D(1/3) formula against compact_ward_root section3 and the full series: A>32/27, numerator>162A, 162(32/27)/(18+32/27)=2592/259, and the generalized logarithmic price31104(D+1)/2591 and theta half exponent15552(D+1)/2591 are correct. Preserve its ordered-limit qualifier and the wider-tube repair.",
+    "second_reviewer": "ChatGPT, GPT-6 Astra Pro, /root/theta_response",
+    "second_confirmation": "Read new scope and checked constants: six q=2pi terms imply B>32/27, L>162, hence D>2592/259; wider-tube log ratio31104(D+1)/2591 and half15552 correct. This correctly distinguishes convenient tube from general method and ordered root from running trajectory."
+  },
+  "finite_verifier_scope": {
+    "declared_grouped_checks": 52,
+    "complete_even_source_positions": 2048,
+    "complete_complementary_minor_positions": 2048,
+    "root_read_only_replay_record_read": true,
+    "replayed_by_packet_reviewer": false,
+    "analytic_review_is_not_finite_replay": true
+  },
+  "read_only_input_hashes_unchanged": true,
+  "publication_verified": false,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "d0748874c7272a469c236288d75ecce1ce312e795eb5249bccf5f548464ff193",
+      "bytes": 9403,
+      "git_blob": "76835dc6cec9c5ab751ab3edbcd9570052d2cbb8"
+    },
+    {
+      "path": "WORK_PACKET.md",
+      "sha256": "96e6f430fe1028be1780fa87e81d4fe5d295334b523e65cc8a439cd99bb17802",
+      "bytes": 4352,
+      "git_blob": "a6f056b9160e28cea03b1c7da3eaeee2a6099520"
+    },
+    {
+      "path": "theta/integer_theta_extension.md",
+      "sha256": "d5388e93a18d8e1332f7d6728238b0ed0ed6c170ca68638077bc847d0898b4de",
+      "bytes": 19868,
+      "git_blob": "bbc8bc523cfed2927ad08a4f21efa2e515e6c59a"
+    },
+    {
+      "path": "theta/verify_integer_theta_extension.py",
+      "sha256": "f735fb158a3b3b8b236a930b063b60b08770213830d4de97936ca688c53960a6",
+      "bytes": 17135,
+      "git_blob": "4ad49a3847a56725c2c358069dda3875708a218b"
+    },
+    {
+      "path": "theta/integer_theta_certificate.json",
+      "sha256": "9f3c58378903cde3df94c5af30a07bbb881dc865cd084df264d47ef34c93590c",
+      "bytes": 5171,
+      "git_blob": "c60090231b1e3654507116142bcd8f11b797032e"
+    },
+    {
+      "path": "theta/reviews/charge_review.md",
+      "sha256": "2edc3fc4d2b9e016a34c38d67fdd355bf84a28722370ae1215c7839f2598b975",
+      "bytes": 7908,
+      "git_blob": "b4281048aa9c0b7c09b9452b26f4052d3cf7aa68"
+    },
+    {
+      "path": "theta/reviews/charge_review_snapshot.json",
+      "sha256": "64b0ecfaa21adb86c195408fa2dd1d7f0e9273b2a5c8884eeaccd275b218c6b2",
+      "bytes": 3246,
+      "git_blob": "11ccf8e8fb2f05ce00dd8dfd306978be7d968958"
+    },
+    {
+      "path": "response/joint_theta_full_source_domain.md",
+      "sha256": "3180442c123e21692a05b78567192733463a63ffe5ec1ff830d3c1a08e7f07d3",
+      "bytes": 16691,
+      "git_blob": "e0da2b2f623f16b1214f7c6d3ceea086e37b809d"
+    },
+    {
+      "path": "response/reviews/full_source_theta_review.md",
+      "sha256": "6ed769ea872e08f3ab50aec482cdba0e6daf723c29dd60a124032d70301879e6",
+      "bytes": 7784,
+      "git_blob": "3bbe3fbe6f792f49fd7e0da39358e29c65891676"
+    },
+    {
+      "path": "response/reviews/full_source_theta_review_snapshot.json",
+      "sha256": "013171ac28f74cab4676f7bede1ea36496b9a7de388239d67318b6a4fd477f0a",
+      "bytes": 955,
+      "git_blob": "417bafc5d315cd5c5bdf2ecb9120cc5d10fcf607"
+    },
+    {
+      "path": "ward/original_theta_ward_interfaces.md",
+      "sha256": "49e84c961f77c38681fea86f5fe0c51866e18b3fca52032838cbe0a514533cd9",
+      "bytes": 13898,
+      "git_blob": "ae36beabd2885d7de925663d67308d7786835431"
+    },
+    {
+      "path": "ward/reviews/theta_ward_interface_review.md",
+      "sha256": "f6e51ff94589a29e3a846de8fae1eb20a606dc211c37f8d818a019c2d4e51162",
+      "bytes": 7662,
+      "git_blob": "c2ce72df4203cb92b209a34bf48929a81cd9c84a"
+    },
+    {
+      "path": "ward/reviews/theta_ward_interface_review_snapshot.json",
+      "sha256": "f68ef9c2519781dfaffb97843bb4e7a8fa2b711859906db2558201a86bd99606",
+      "bytes": 3160,
+      "git_blob": "de0243de25d22ef97b3eae9b72b3de37bcd158ce"
+    },
+    {
+      "path": "scope/full_current_theta_transport.md",
+      "sha256": "99e4298fe53547b666c39f0f88f6febc4b2170e5a277ace521106999a9ad1af5",
+      "bytes": 20001,
+      "git_blob": "1015aa933b31e253b71ea1b0d349be4c51fc62f5"
+    },
+    {
+      "path": "scope/reviews/full_current_theta_transport_review.md",
+      "sha256": "a23a321e6e56b1180f10c2926b1139fa674a89b175d7111bdbf120cdfed54625",
+      "bytes": 6668,
+      "git_blob": "66403d3591318dd4de4fe7ce1f95b3082b57f062"
+    },
+    {
+      "path": "scope/reviews/full_current_theta_transport_review_snapshot.json",
+      "sha256": "9e815c4455860291ed54368f217f7d0d262ebf63cf843cb4bbd82be4117217e5",
+      "bytes": 2266,
+      "git_blob": "3f89747e76e1a56fe3bc5fc588781575829282e2"
+    },
+    {
+      "path": "scope/score_and_theta_scope.md",
+      "sha256": "6619ae380b687c170fd5401986a0abd637bd05c363d6ddac5c60e7851349d896",
+      "bytes": 14838,
+      "git_blob": "7f855366967647b78b22a4a587ccc71833dbf3cf"
+    },
+    {
+      "path": "reviews/finite_verifier_review.md",
+      "sha256": "49d47bfcbfc75fe3a4de2c0d32ba457d6661042a2ef1113c85f7f04fd548a57c",
+      "bytes": 5049,
+      "git_blob": "98818a538b09d69f01278b17c5e5e160bd628859"
+    },
+    {
+      "path": "reviews/finite_verifier_review_snapshot.json",
+      "sha256": "36ec7918d191b7961b1a1e34a032c5fdfd71175af1843fc0b15f1e87c831cc37",
+      "bytes": 1366,
+      "git_blob": "3ffbd73393e413d101d6cdaddc7f25ec16da95a5"
+    },
+    {
+      "path": "theta/source_registry.json",
+      "bytes": 2955,
+      "sha256": "4fc23fb11b2aeb199a73c3cd519def205bc1afd7375b83111742aa41cbdff00d",
+      "git_blob": "3e6c71d8902e104de7bc294e35713715475f0dc9"
+    },
+    {
+      "path": "response/source_registry.json",
+      "bytes": 1647,
+      "sha256": "d332e7ab9025ffd138f761dec3efc93c2ad7bccc7f444fc3b72c80600ef3f969",
+      "git_blob": "9adb559853bfad4787276eecdb6804625bb67f95"
+    },
+    {
+      "path": "ward/source_registry.json",
+      "bytes": 1378,
+      "sha256": "c2b4b0dcb125bf1ad64597c2814d390da6c4e18c66a94ce73d2578571221b5db",
+      "git_blob": "48ea1aa63826a7361f14bef9acb1b184736ffaa8"
+    },
+    {
+      "path": "scope/source_registry.json",
+      "bytes": 6154,
+      "sha256": "8fb1ba44d98e5f7543694826c4a8296763bc9515a95ac4f6322591f42af94dc0",
+      "git_blob": "81df6a8cf1b5c23b6e322af868c6217af6d82a9d"
+    },
+    {
+      "path": "reviews/packet_scope_review.md",
+      "bytes": 13089,
+      "sha256": "c2a9df83daaa53d558c6d2f993d28faef7fdbb26e2b93e57765607a54a15b838",
+      "git_blob": "00231346109aadd5d28ff5f85b22ec7d4e53b0af"
+    }
+  ]
+}

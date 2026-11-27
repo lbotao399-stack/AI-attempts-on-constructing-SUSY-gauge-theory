@@ -1,0 +1,36 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root",
+  "program_author": "ChatGPT, GPT-6 Astra Pro, /root/theta_lattice",
+  "command": "python -I -B b08-next40p35/theta/verify_integer_theta_extension.py",
+  "exit_code": 0,
+  "mode": "read-only replay",
+  "declared_checks": 52,
+  "complete_even_source_coefficients": 2048,
+  "minor_domination_coefficient_count": 2048,
+  "certificate_unchanged": true,
+  "scope": "Exact finite fixture identities only; no arbitrary-volume analytic or critical-domain certification",
+  "python": "3.12.14",
+  "sympy": "1.14.0",
+  "files": {
+    "theta/integer_theta_extension.md": {
+      "bytes": 19868,
+      "sha256": "d5388e93a18d8e1332f7d6728238b0ed0ed6c170ca68638077bc847d0898b4de"
+    },
+    "theta/verify_integer_theta_extension.py": {
+      "bytes": 17135,
+      "sha256": "f735fb158a3b3b8b236a930b063b60b08770213830d4de97936ca688c53960a6"
+    },
+    "theta/integer_theta_certificate.json": {
+      "bytes": 5171,
+      "sha256": "9f3c58378903cde3df94c5af30a07bbb881dc865cd084df264d47ef34c93590c"
+    },
+    "reviews/finite_verifier_review.md": {
+      "bytes": 5049,
+      "sha256": "49d47bfcbfc75fe3a4de2c0d32ba457d6661042a2ef1113c85f7f04fd548a57c"
+    },
+    "response/joint_theta_full_source_domain.md": {
+      "bytes": 16691,
+      "sha256": "3180442c123e21692a05b78567192733463a63ffe5ec1ff830d3c1a08e7f07d3"
+    }
+  }
+}

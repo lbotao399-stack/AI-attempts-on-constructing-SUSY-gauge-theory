@@ -1,0 +1,32 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/theta_response",
+  "sources": [
+    {
+      "local_path": "sources/full_complex_coupling_response.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_critical_control/coupling/full_complex_coupling_response.md",
+      "commit": "441e3e58991506885146b25f1708432528c0c093",
+      "git_blob": "b5405ecafcc294b106fe1048409053ad2eeb832f",
+      "bytes": 20854,
+      "sha256": "7c1330c2a8b888dbe0033658e2cfd70ab2540ace63af345cd2fa63063575d9ba",
+      "retrieval": "Independently fetched from GitHub connector in this agent turn; exact blob verified."
+    },
+    {
+      "local_path": "sources/current_and_ward.md",
+      "repository_path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "commit": "441e3e58991506885146b25f1708432528c0c093",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "retrieval": "Independently fetched from GitHub connector in this agent turn; exact blob verified."
+    },
+    {
+      "local_path": "sources/all_order_full_current_mass_jets.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_critical_control/response/all_order_full_current_mass_jets.md",
+      "commit": "441e3e58991506885146b25f1708432528c0c093",
+      "git_blob": "6e86f5e8e26474f11afa0abf7e01cda51a86f7ff",
+      "bytes": 17826,
+      "sha256": "2586d7a08278e48fd62ef7164f876aa5e1a0466bcddd6c4cea21de4f42c75d8e",
+      "retrieval": "Independently fetched from GitHub connector in this agent turn; exact blob verified."
+    }
+  ]
+}

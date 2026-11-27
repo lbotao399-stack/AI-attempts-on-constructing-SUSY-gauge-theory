@@ -1,0 +1,78 @@
+{
+  "README.md": {
+    "sha256": "d0748874c7272a469c236288d75ecce1ce312e795eb5249bccf5f548464ff193",
+    "bytes": 9403
+  },
+  "WORK_PACKET.md": {
+    "sha256": "96e6f430fe1028be1780fa87e81d4fe5d295334b523e65cc8a439cd99bb17802",
+    "bytes": 4352
+  },
+  "theta/integer_theta_extension.md": {
+    "sha256": "d5388e93a18d8e1332f7d6728238b0ed0ed6c170ca68638077bc847d0898b4de",
+    "bytes": 19868
+  },
+  "theta/verify_integer_theta_extension.py": {
+    "sha256": "f735fb158a3b3b8b236a930b063b60b08770213830d4de97936ca688c53960a6",
+    "bytes": 17135
+  },
+  "theta/integer_theta_certificate.json": {
+    "sha256": "9f3c58378903cde3df94c5af30a07bbb881dc865cd084df264d47ef34c93590c",
+    "bytes": 5171
+  },
+  "theta/reviews/charge_review.md": {
+    "sha256": "2edc3fc4d2b9e016a34c38d67fdd355bf84a28722370ae1215c7839f2598b975",
+    "bytes": 7908
+  },
+  "theta/reviews/charge_review_snapshot.json": {
+    "sha256": "64b0ecfaa21adb86c195408fa2dd1d7f0e9273b2a5c8884eeaccd275b218c6b2",
+    "bytes": 3246
+  },
+  "response/joint_theta_full_source_domain.md": {
+    "sha256": "3180442c123e21692a05b78567192733463a63ffe5ec1ff830d3c1a08e7f07d3",
+    "bytes": 16691
+  },
+  "response/reviews/full_source_theta_review.md": {
+    "sha256": "6ed769ea872e08f3ab50aec482cdba0e6daf723c29dd60a124032d70301879e6",
+    "bytes": 7784
+  },
+  "response/reviews/full_source_theta_review_snapshot.json": {
+    "sha256": "013171ac28f74cab4676f7bede1ea36496b9a7de388239d67318b6a4fd477f0a",
+    "bytes": 955
+  },
+  "ward/original_theta_ward_interfaces.md": {
+    "sha256": "49e84c961f77c38681fea86f5fe0c51866e18b3fca52032838cbe0a514533cd9",
+    "bytes": 13898
+  },
+  "ward/reviews/theta_ward_interface_review.md": {
+    "sha256": "f6e51ff94589a29e3a846de8fae1eb20a606dc211c37f8d818a019c2d4e51162",
+    "bytes": 7662
+  },
+  "ward/reviews/theta_ward_interface_review_snapshot.json": {
+    "sha256": "f68ef9c2519781dfaffb97843bb4e7a8fa2b711859906db2558201a86bd99606",
+    "bytes": 3160
+  },
+  "scope/full_current_theta_transport.md": {
+    "sha256": "99e4298fe53547b666c39f0f88f6febc4b2170e5a277ace521106999a9ad1af5",
+    "bytes": 20001
+  },
+  "scope/reviews/full_current_theta_transport_review.md": {
+    "sha256": "a23a321e6e56b1180f10c2926b1139fa674a89b175d7111bdbf120cdfed54625",
+    "bytes": 6668
+  },
+  "scope/reviews/full_current_theta_transport_review_snapshot.json": {
+    "sha256": "9e815c4455860291ed54368f217f7d0d262ebf63cf843cb4bbd82be4117217e5",
+    "bytes": 2266
+  },
+  "scope/score_and_theta_scope.md": {
+    "sha256": "6619ae380b687c170fd5401986a0abd637bd05c363d6ddac5c60e7851349d896",
+    "bytes": 14838
+  },
+  "reviews/finite_verifier_review.md": {
+    "sha256": "49d47bfcbfc75fe3a4de2c0d32ba457d6661042a2ef1113c85f7f04fd548a57c",
+    "bytes": 5049
+  },
+  "reviews/finite_verifier_review_snapshot.json": {
+    "sha256": "36ec7918d191b7961b1a1e34a032c5fdfd71175af1843fc0b15f1e87c831cc37",
+    "bytes": 1366
+  }
+}

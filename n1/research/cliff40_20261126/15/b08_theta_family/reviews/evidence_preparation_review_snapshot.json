@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "review_type": "Static implementation review only",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/theta_response",
+  "helper_author": "/root/theta_lattice",
+  "human_operator": "Li Botao",
+  "input_commit": "441e3e58991506885146b25f1708432528c0c093",
+  "input_tree": "e662dc5aba0c85ba995213b81be9b49ce498dc6e",
+  "helper": {
+    "path": "submission40p35/prepare_evidence.py",
+    "bytes": 17055,
+    "sha256": "a7fd5ead5034546d6fc42d6006252d4a8808e7864145d21472957f01f56817e0"
+  },
+  "review": {
+    "path": "evidence_preparation_review.md",
+    "bytes": 5948,
+    "sha256": "ca185568809b94f23fc6443071b6cf18e08805900a6aba5276ab4a651d8f43aa"
+  },
+  "canonical_input_files_verified": [
+    {
+      "path": "n1/milestones/ledger.json",
+      "bytes": 1317139,
+      "git_blob": "4156b8fd7f5e8a92969d622111e8b27803101ed1",
+      "sha256": "355af14bf65a8439c2ea51bcbfaf006207df0302ac497103c508209f911b934f"
+    },
+    {
+      "path": "n1/milestones/assessment.json",
+      "bytes": 14264,
+      "git_blob": "31342505a427260131edb07610cb201881d35b39",
+      "sha256": "d4c352249613ccf2afcb08d1b723005cd19a2dfe8123fec9163606cf0ba6bb69"
+    },
+    {
+      "path": "n1/milestones/manage.py",
+      "bytes": 45941,
+      "git_blob": "e07b183d9d53a7da847794e8061e19da24818a91",
+      "sha256": "6432b68e7a5adeb5691ebb20513a98698c578054ac34b9dfe5f7a48d97594587"
+    },
+    {
+      "path": "n1/milestones/README.md",
+      "bytes": 40253,
+      "git_blob": "4d6e515e736bd896ed00b6d8d3a3050ed50c498a",
+      "sha256": "498385016d15e91e1346b640cbbf4b3a387c67ff581e89a2befcb997de8b857f"
+    },
+    {
+      "path": "n1/milestones/catalog.md",
+      "bytes": 779406,
+      "git_blob": "b7ffc300fbf730855104365334900a32d4582192",
+      "sha256": "d45e255fbc9c609010f7b6ff8f26ec718996d5375ae9c2acb32049dda33db03f"
+    },
+    {
+      "path": "n1/milestones/obstructions.md",
+      "bytes": 43674,
+      "git_blob": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "sha256": "a7642c0968860bdae97099cbf697e9c44e0ca7486a31ee5de0695bf3540dc710"
+    }
+  ],
+  "helper_executed": false,
+  "python_ast_parse_passed": true,
+  "decision": "Accept for evidence-only preparation after actual science publication and independently verified receipt; later actual-output audit remains required.",
+  "future_output_certified": false,
+  "new_completion_credit": 0,
+  "historical_route_scores_rational": {
+    "native_original": {
+      "numerator": 25,
+      "denominator": 1
+    },
+    "native_corners": {
+      "numerator": 26,
+      "denominator": 1
+    },
+    "wilson_majorana": {
+      "numerator": 403,
+      "denominator": 10
+    }
+  },
+  "expanded_theta_family_assessment": "unassessed"
+}

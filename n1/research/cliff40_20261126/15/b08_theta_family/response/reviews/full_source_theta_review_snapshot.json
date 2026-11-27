@@ -1,0 +1,25 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/theta_response",
+  "scientific_parent": "441e3e58991506885146b25f1708432528c0c093",
+  "decision": "accept_stated_finite_analytic_scope_only",
+  "proof": {
+    "path": "joint_theta_full_source_domain.md",
+    "bytes": 16691,
+    "sha256": "3180442c123e21692a05b78567192733463a63ffe5ec1ff830d3c1a08e7f07d3",
+    "git_blob": "e0da2b2f623f16b1214f7c6d3ceea086e37b809d"
+  },
+  "review": {
+    "path": "reviews/full_source_theta_review.md",
+    "bytes": 7784,
+    "sha256": "6ed769ea872e08f3ab50aec482cdba0e6daf723c29dd60a124032d70301879e6",
+    "git_blob": "3bbe3fbe6f792f49fd7e0da39358e29c65891676"
+  },
+  "source_files_checked_against_actual_parent_tree": [
+    "sources/full_complex_coupling_response.md",
+    "sources/current_and_ward.md",
+    "sources/all_order_full_current_mass_jets.md"
+  ],
+  "finite_replay_claimed": false,
+  "new_completion_credit": 0
+}

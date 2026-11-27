@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/theta_response",
+  "author_reviewed": "/root/theta_lattice",
+  "human_operator": "Li Botao",
+  "input_commit": "441e3e58991506885146b25f1708432528c0c093",
+  "decision": "Accept explicit finite-lattice theta extension and qualified classical matching; no new B08 gate.",
+  "proof": {
+    "path": "../integer_theta_extension.md",
+    "bytes": 19868,
+    "sha256": "d5388e93a18d8e1332f7d6728238b0ed0ed6c170ca68638077bc847d0898b4de"
+  },
+  "review": {
+    "path": "charge_review.md",
+    "bytes": 7908,
+    "sha256": "2edc3fc4d2b9e016a34c38d67fdd355bf84a28722370ae1215c7839f2598b975"
+  },
+  "sources_independently_refetched": [
+    {
+      "local_path": "sources/scope_and_packets.md",
+      "repository_path": "n1/research/stage30_20261124/wilson/scope_and_packets.md",
+      "commit": "441e3e58991506885146b25f1708432528c0c093",
+      "git_blob": "c845963c19bcebc787cc6ddb26e0b7c98f6037ce",
+      "bytes": 4459,
+      "sha256": "7d3bea354e4f4b6ec1b4b08587b83ae1db9b24a4d4c0ea85f2c2c474af7f372b",
+      "independent_github_refetch_matched": true
+    },
+    {
+      "local_path": "sources/current_and_ward.md",
+      "repository_path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "commit": "441e3e58991506885146b25f1708432528c0c093",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "independent_github_refetch_matched": true
+    },
+    {
+      "local_path": "sources/center_axial_law.md",
+      "repository_path": "n1/research/stage30_20261124/wilson/axial_mass/center_axial_law.md",
+      "commit": "441e3e58991506885146b25f1708432528c0c093",
+      "git_blob": "32ae3aa3873b45c9a7826f49e846921b4034e075",
+      "bytes": 8999,
+      "sha256": "997692d343366f78148b3b023641011e7fa93a119f78b13f373ad81567835c82",
+      "independent_github_refetch_matched": true
+    },
+    {
+      "local_path": "sources/full_complex_coupling_response.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_critical_control/coupling/full_complex_coupling_response.md",
+      "commit": "441e3e58991506885146b25f1708432528c0c093",
+      "git_blob": "b5405ecafcc294b106fe1048409053ad2eeb832f",
+      "bytes": 20854,
+      "sha256": "7c1330c2a8b888dbe0033658e2cfd70ab2540ace63af345cd2fa63063575d9ba",
+      "independent_github_refetch_matched": true
+    }
+  ],
+  "primary_sources_independently_opened": [
+    {
+      "url": "https://arxiv.org/html/hep-lat/0009026v2",
+      "equations": "2, 14-18; surrounding nested-refinement assumptions",
+      "tool_ref": "turn691005801view0"
+    },
+    {
+      "url": "https://arxiv.org/pdf/hep-lat/9707022",
+      "equations": "8-9",
+      "tool_ref": "turn691005801view1"
+    }
+  ],
+  "finite_checker_replayed_by_this_reviewer": false,
+  "correction_before_acceptance": "Classical matching explicitly restricted to cited nested refinement sequence.",
+  "limitations": [
+    "No interacting continuum theta universality.",
+    "No full rough-field locality or additive charge theorem.",
+    "No physical adjoint Wilson anomaly identity.",
+    "No original determinant margin or tuned mass."
+  ]
+}

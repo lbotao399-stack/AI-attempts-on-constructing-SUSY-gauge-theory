@@ -1,0 +1,72 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/b08_scope_35",
+  "human_operator": "Li Botao",
+  "scientific_input": "441e3e58991506885146b25f1708432528c0c093",
+  "decision": "accept finite-regulator distributional Ward identity and stated scope; no score or critical-mass credit",
+  "review_kind": "separate internal AI analytic review; not blind, external human or formal verification",
+  "read_only_proof_review": true,
+  "proof_unchanged_sha256": "49e84c961f77c38681fea86f5fe0c51866e18b3fca52032838cbe0a514533cd9",
+  "independent_remote_source_blob_fetches": [
+    {
+      "commit": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+      "path": "n1/research/cliff40_20261126/15/b08_signal/determinant/sources/current_and_ward.md",
+      "expected_git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "observed_git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "matched": true
+    },
+    {
+      "commit": "f93e673a00254e362fda297b2ba8ff8b993837d1",
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/response/sources/full_ward_defect_adjoint.md",
+      "expected_git_blob": "fe4608211f6a5f446ec334451e326bb1cb7d63e3",
+      "observed_git_blob": "fe4608211f6a5f446ec334451e326bb1cb7d63e3",
+      "matched": true
+    },
+    {
+      "commit": "8dacbdc8b7edef99362347318f66de3fa810fbcd",
+      "path": "n1/research/stage30_20261124/wilson/axial_mass/center_axial_law.md",
+      "expected_git_blob": "32ae3aa3873b45c9a7826f49e846921b4034e075",
+      "observed_git_blob": "32ae3aa3873b45c9a7826f49e846921b4034e075",
+      "matched": true
+    }
+  ],
+  "declared_executable_checks": 0,
+  "reason_no_finite_program": "The circle identity and graded signs were evaluated analytically; no numerical surrogate is needed for the distributional theorem.",
+  "files": [
+    {
+      "path": "original_theta_ward_interfaces.md",
+      "bytes": 13898,
+      "sha256": "49e84c961f77c38681fea86f5fe0c51866e18b3fca52032838cbe0a514533cd9",
+      "git_blob": "ae36beabd2885d7de925663d67308d7786835431"
+    },
+    {
+      "path": "source_registry.json",
+      "bytes": 1378,
+      "sha256": "c2b4b0dcb125bf1ad64597c2814d390da6c4e18c66a94ce73d2578571221b5db",
+      "git_blob": "48ea1aa63826a7361f14bef9acb1b184736ffaa8"
+    },
+    {
+      "path": "sources/current_and_ward.md",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5"
+    },
+    {
+      "path": "sources/full_ward_defect_adjoint.md",
+      "bytes": 17087,
+      "sha256": "0a70368bc93f471edb4008fb0e7c5e5dc9ca6a91ecf35eff6c0e11fc9f5702e2",
+      "git_blob": "fe4608211f6a5f446ec334451e326bb1cb7d63e3"
+    },
+    {
+      "path": "sources/center_axial_law.md",
+      "bytes": 8999,
+      "sha256": "997692d343366f78148b3b023641011e7fa93a119f78b13f373ad81567835c82",
+      "git_blob": "32ae3aa3873b45c9a7826f49e846921b4034e075"
+    },
+    {
+      "path": "reviews/theta_ward_interface_review.md",
+      "bytes": 7662,
+      "sha256": "f6e51ff94589a29e3a846de8fae1eb20a606dc211c37f8d818a019c2d4e51162",
+      "git_blob": "c2ce72df4203cb92b209a34bf48929a81cd9c84a"
+    }
+  ]
+}

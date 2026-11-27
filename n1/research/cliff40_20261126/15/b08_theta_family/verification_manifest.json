@@ -1,0 +1,695 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-27",
+  "human_operator": "Li Botao",
+  "ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "coordinator": "/root",
+  "manifest_preparer": "/root/theta_lattice",
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "scientific_input": {
+    "commit": "441e3e58991506885146b25f1708432528c0c093",
+    "tree": "e662dc5aba0c85ba995213b81be9b49ce498dc6e",
+    "verified_blob_count": 1731,
+    "verification_receipt": "submission40p35/parent_tree_verified.json"
+  },
+  "repository_prefix": "n1/research/cliff40_20261126/15/b08_theta_family/",
+  "scope": "Reviewed bounded evidence for an explicit complete Wilson theta family; no new completion credit.",
+  "files": {
+    "README.md": {
+      "bytes": 9403,
+      "sha256": "d0748874c7272a469c236288d75ecce1ce312e795eb5249bccf5f548464ff193",
+      "git_blob": "76835dc6cec9c5ab751ab3edbcd9570052d2cbb8"
+    },
+    "WORK_PACKET.md": {
+      "bytes": 4352,
+      "sha256": "96e6f430fe1028be1780fa87e81d4fe5d295334b523e65cc8a439cd99bb17802",
+      "git_blob": "a6f056b9160e28cea03b1c7da3eaeee2a6099520"
+    },
+    "response/joint_theta_full_source_domain.md": {
+      "bytes": 16691,
+      "sha256": "3180442c123e21692a05b78567192733463a63ffe5ec1ff830d3c1a08e7f07d3",
+      "git_blob": "e0da2b2f623f16b1214f7c6d3ceea086e37b809d"
+    },
+    "response/reviews/full_source_theta_review.md": {
+      "bytes": 7784,
+      "sha256": "6ed769ea872e08f3ab50aec482cdba0e6daf723c29dd60a124032d70301879e6",
+      "git_blob": "3bbe3fbe6f792f49fd7e0da39358e29c65891676"
+    },
+    "response/reviews/full_source_theta_review_snapshot.json": {
+      "bytes": 955,
+      "sha256": "013171ac28f74cab4676f7bede1ea36496b9a7de388239d67318b6a4fd477f0a",
+      "git_blob": "417bafc5d315cd5c5bdf2ecb9120cc5d10fcf607"
+    },
+    "response/source_registry.json": {
+      "bytes": 1647,
+      "sha256": "d332e7ab9025ffd138f761dec3efc93c2ad7bccc7f444fc3b72c80600ef3f969",
+      "git_blob": "9adb559853bfad4787276eecdb6804625bb67f95"
+    },
+    "response/sources/all_order_full_current_mass_jets.md": {
+      "bytes": 17826,
+      "sha256": "2586d7a08278e48fd62ef7164f876aa5e1a0466bcddd6c4cea21de4f42c75d8e",
+      "git_blob": "6e86f5e8e26474f11afa0abf7e01cda51a86f7ff"
+    },
+    "response/sources/current_and_ward.md": {
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5"
+    },
+    "response/sources/full_complex_coupling_response.md": {
+      "bytes": 20854,
+      "sha256": "7c1330c2a8b888dbe0033658e2cfd70ab2540ace63af345cd2fa63063575d9ba",
+      "git_blob": "b5405ecafcc294b106fe1048409053ad2eeb832f"
+    },
+    "reviews/evidence_preparation_review.md": {
+      "bytes": 5948,
+      "sha256": "ca185568809b94f23fc6443071b6cf18e08805900a6aba5276ab4a651d8f43aa",
+      "git_blob": "8d740c57eb8bba050770c92108e311d09a5fb7fa"
+    },
+    "reviews/evidence_preparation_review_snapshot.json": {
+      "bytes": 2689,
+      "sha256": "491e69807e2bd9a67c14e4d35f8c0b75230c6a57d37ad22f91d93de59d3f7ed8",
+      "git_blob": "2355eee64d0c2d0f43ebb17b63763a30e2d548be"
+    },
+    "reviews/finite_verifier_review.md": {
+      "bytes": 5049,
+      "sha256": "49d47bfcbfc75fe3a4de2c0d32ba457d6661042a2ef1113c85f7f04fd548a57c",
+      "git_blob": "98818a538b09d69f01278b17c5e5e160bd628859"
+    },
+    "reviews/finite_verifier_review_snapshot.json": {
+      "bytes": 1366,
+      "sha256": "36ec7918d191b7961b1a1e34a032c5fdfd71175af1843fc0b15f1e87c831cc37",
+      "git_blob": "3ffbd73393e413d101d6cdaddc7f25ec16da95a5"
+    },
+    "reviews/packet_scope_inputs.json": {
+      "bytes": 2891,
+      "sha256": "6f1987aadf889ebdcf60d46baa8e6bb7d404eae576858e94b55147f17273d054",
+      "git_blob": "6e064c8279aeedb661410fa4e9295f47791c389a"
+    },
+    "reviews/packet_scope_review.md": {
+      "bytes": 13089,
+      "sha256": "c2a9df83daaa53d558c6d2f993d28faef7fdbb26e2b93e57765607a54a15b838",
+      "git_blob": "00231346109aadd5d28ff5f85b22ec7d4e53b0af"
+    },
+    "reviews/packet_scope_review_snapshot.json": {
+      "bytes": 7997,
+      "sha256": "9b10ad6d9181c2d11e8a838ab8cbb713f738fc3ee689e567557805632b779ae1",
+      "git_blob": "f933bb7d85f1529660a1058bb440ff94c4c059aa"
+    },
+    "scope/full_current_theta_transport.md": {
+      "bytes": 20001,
+      "sha256": "99e4298fe53547b666c39f0f88f6febc4b2170e5a277ace521106999a9ad1af5",
+      "git_blob": "1015aa933b31e253b71ea1b0d349be4c51fc62f5"
+    },
+    "scope/reviews/full_current_theta_transport_review.md": {
+      "bytes": 6668,
+      "sha256": "a23a321e6e56b1180f10c2926b1139fa674a89b175d7111bdbf120cdfed54625",
+      "git_blob": "66403d3591318dd4de4fe7ce1f95b3082b57f062"
+    },
+    "scope/reviews/full_current_theta_transport_review_snapshot.json": {
+      "bytes": 2266,
+      "sha256": "9e815c4455860291ed54368f217f7d0d262ebf63cf843cb4bbd82be4117217e5",
+      "git_blob": "3f89747e76e1a56fe3bc5fc588781575829282e2"
+    },
+    "scope/score_and_theta_scope.md": {
+      "bytes": 14838,
+      "sha256": "6619ae380b687c170fd5401986a0abd637bd05c363d6ddac5c60e7851349d896",
+      "git_blob": "7f855366967647b78b22a4a587ccc71833dbf3cf"
+    },
+    "scope/source_registry.json": {
+      "bytes": 6154,
+      "sha256": "8fb1ba44d98e5f7543694826c4a8296763bc9515a95ac4f6322591f42af94dc0",
+      "git_blob": "81df6a8cf1b5c23b6e322af868c6217af6d82a9d"
+    },
+    "scope/sources/B08_refinement_1_2.md": {
+      "bytes": 16469,
+      "sha256": "7f5f9887dca45293d7e53200f0b0b85d72b9aefae260f61d4527217711ec2cd6",
+      "git_blob": "47442def32a9b0d5ce287534647073acaca0d75a"
+    },
+    "scope/sources/compact_ward_root.md": {
+      "bytes": 29345,
+      "sha256": "30c660d449399a152378a47e540893f78cef1e4fcf55fe7f5ec86e0edd699e62",
+      "git_blob": "8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5"
+    },
+    "scope/sources/coupled_physical_response.md": {
+      "bytes": 20760,
+      "sha256": "2ac570f51d3c40dd34c72081d8c91b630321a509493e376757d68add900ef4ac",
+      "git_blob": "4c32c93fbb9aa86f740e7f27ea96af07aa9c3f98"
+    },
+    "scope/sources/original_condition.md": {
+      "bytes": 15030,
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba"
+    },
+    "scope/sources/ward_review.md": {
+      "bytes": 34346,
+      "sha256": "b2384c63165c38c161c600f3aa6366c11a0f611622a4075432a65d4f4894a0bb",
+      "git_blob": "d58fd458775213a96ae3a30b89496309d873fd09"
+    },
+    "scope/sources/workflow.md": {
+      "bytes": 11656,
+      "sha256": "5f6eb7ba3850ed7b956ce50d9fe3d06ecd68c59d5fd3cf0fbbdcadf46d101b65",
+      "git_blob": "8a940171943b04c0c84ba1660e29f92fe6a071bb"
+    },
+    "theta/integer_theta_certificate.json": {
+      "bytes": 5171,
+      "sha256": "9f3c58378903cde3df94c5af30a07bbb881dc865cd084df264d47ef34c93590c",
+      "git_blob": "c60090231b1e3654507116142bcd8f11b797032e"
+    },
+    "theta/integer_theta_extension.md": {
+      "bytes": 19868,
+      "sha256": "d5388e93a18d8e1332f7d6728238b0ed0ed6c170ca68638077bc847d0898b4de",
+      "git_blob": "bbc8bc523cfed2927ad08a4f21efa2e515e6c59a"
+    },
+    "theta/reviews/charge_review.md": {
+      "bytes": 7908,
+      "sha256": "2edc3fc4d2b9e016a34c38d67fdd355bf84a28722370ae1215c7839f2598b975",
+      "git_blob": "b4281048aa9c0b7c09b9452b26f4052d3cf7aa68"
+    },
+    "theta/reviews/charge_review_snapshot.json": {
+      "bytes": 3246,
+      "sha256": "64b0ecfaa21adb86c195408fa2dd1d7f0e9273b2a5c8884eeaccd275b218c6b2",
+      "git_blob": "11ccf8e8fb2f05ce00dd8dfd306978be7d968958"
+    },
+    "theta/source_registry.json": {
+      "bytes": 2955,
+      "sha256": "4fc23fb11b2aeb199a73c3cd519def205bc1afd7375b83111742aa41cbdff00d",
+      "git_blob": "3e6c71d8902e104de7bc294e35713715475f0dc9"
+    },
+    "theta/sources/center_axial_law.md": {
+      "bytes": 8999,
+      "sha256": "997692d343366f78148b3b023641011e7fa93a119f78b13f373ad81567835c82",
+      "git_blob": "32ae3aa3873b45c9a7826f49e846921b4034e075"
+    },
+    "theta/sources/current_and_ward.md": {
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5"
+    },
+    "theta/sources/full_complex_coupling_response.md": {
+      "bytes": 20854,
+      "sha256": "7c1330c2a8b888dbe0033658e2cfd70ab2540ace63af345cd2fa63063575d9ba",
+      "git_blob": "b5405ecafcc294b106fe1048409053ad2eeb832f"
+    },
+    "theta/sources/scope_and_packets.md": {
+      "bytes": 4459,
+      "sha256": "7d3bea354e4f4b6ec1b4b08587b83ae1db9b24a4d4c0ea85f2c2c474af7f372b",
+      "git_blob": "c845963c19bcebc787cc6ddb26e0b7c98f6037ce"
+    },
+    "theta/verify_integer_theta_extension.py": {
+      "bytes": 17135,
+      "sha256": "f735fb158a3b3b8b236a930b063b60b08770213830d4de97936ca688c53960a6",
+      "git_blob": "4ad49a3847a56725c2c358069dda3875708a218b"
+    },
+    "ward/original_theta_ward_interfaces.md": {
+      "bytes": 13898,
+      "sha256": "49e84c961f77c38681fea86f5fe0c51866e18b3fca52032838cbe0a514533cd9",
+      "git_blob": "ae36beabd2885d7de925663d67308d7786835431"
+    },
+    "ward/reviews/theta_ward_interface_review.md": {
+      "bytes": 7662,
+      "sha256": "f6e51ff94589a29e3a846de8fae1eb20a606dc211c37f8d818a019c2d4e51162",
+      "git_blob": "c2ce72df4203cb92b209a34bf48929a81cd9c84a"
+    },
+    "ward/reviews/theta_ward_interface_review_snapshot.json": {
+      "bytes": 3160,
+      "sha256": "f68ef9c2519781dfaffb97843bb4e7a8fa2b711859906db2558201a86bd99606",
+      "git_blob": "de0243de25d22ef97b3eae9b72b3de37bcd158ce"
+    },
+    "ward/source_registry.json": {
+      "bytes": 1378,
+      "sha256": "c2b4b0dcb125bf1ad64597c2814d390da6c4e18c66a94ce73d2578571221b5db",
+      "git_blob": "48ea1aa63826a7361f14bef9acb1b184736ffaa8"
+    },
+    "ward/sources/center_axial_law.md": {
+      "bytes": 8999,
+      "sha256": "997692d343366f78148b3b023641011e7fa93a119f78b13f373ad81567835c82",
+      "git_blob": "32ae3aa3873b45c9a7826f49e846921b4034e075"
+    },
+    "ward/sources/current_and_ward.md": {
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5"
+    },
+    "ward/sources/full_ward_defect_adjoint.md": {
+      "bytes": 17087,
+      "sha256": "0a70368bc93f471edb4008fb0e7c5e5dc9ca6a91ecf35eff6c0e11fc9f5702e2",
+      "git_blob": "fe4608211f6a5f446ec334451e326bb1cb7d63e3"
+    }
+  },
+  "file_manifest_scope": {
+    "included_file_count": 44,
+    "excluded_self": "verification_manifest.json",
+    "frozen_inputs_unchanged": true,
+    "note": "Includes all current science files other than this manifest, including every copied source, review, snapshot, README, WORK_PACKET and the retained packet_scope_inputs.json."
+  },
+  "commands_actually_executed": [
+    {
+      "executor": "/root/theta_lattice",
+      "command": "python -I -B b08-next40p35/theta/verify_integer_theta_extension.py --write",
+      "working_directory": "workspace root",
+      "exit_code": 0,
+      "mode": "author certificate generation",
+      "declared_grouped_checks": 52
+    },
+    {
+      "executor": "/root",
+      "command": "python -I -B b08-next40p35/theta/verify_integer_theta_extension.py",
+      "working_directory": "workspace root",
+      "exit_code": 0,
+      "mode": "read-only replay",
+      "declared_grouped_checks": 52,
+      "certificate_unchanged": true,
+      "python": "3.12.14",
+      "sympy": "1.14.0",
+      "record": "reviews/finite_verifier_review_snapshot.json"
+    }
+  ],
+  "actual_finite_result": {
+    "distinct_declared_grouped_checks": 52,
+    "author_generation_and_replay_are_not_added_as_separate_tests": true,
+    "complete_fundamental_probe_rows": 8,
+    "boundary_sign_choices": 16,
+    "complete_physical_majorana_rows": 12,
+    "even_source_positions": 2048,
+    "complementary_minor_positions": 2048,
+    "source_positions_are_contents_of_grouped_checks_not_extra_check_count": true,
+    "full_two_to_the_four_lattice_link_count": 64,
+    "clover_charge": "-9/(128*pi^2)",
+    "all_compact_one_cell_probe_fixture_indices_zero": true,
+    "nonzero_inertia_example_is_not_advertised_as_a_Wilson_gauge_configuration": true,
+    "certificate": "theta/integer_theta_certificate.json",
+    "limitation": "Finite exact algebraic fixtures do not establish arbitrary-volume analytic estimates, interacting Haar integrals, continuum universality, a physical critical mass, anomaly restoration or a score increment."
+  },
+  "source_validation": {
+    "registry_count": 4,
+    "copied_entries": 16,
+    "exact_parent_path_matches": 13,
+    "immutable_original_refetch_matches": 3,
+    "copied_sources": [
+      {
+        "registry": "theta/source_registry.json",
+        "local_path": "theta/sources/scope_and_packets.md",
+        "repository_path": "n1/research/stage30_20261124/wilson/scope_and_packets.md",
+        "pinned_commit": "441e3e58991506885146b25f1708432528c0c093",
+        "bytes": 4459,
+        "sha256": "7d3bea354e4f4b6ec1b4b08587b83ae1db9b24a4d4c0ea85f2c2c474af7f372b",
+        "git_blob": "c845963c19bcebc787cc6ddb26e0b7c98f6037ce",
+        "validation": "Exact repository path and blob in the verified input tree",
+        "matches_current_parent_at_original_path": true,
+        "existing_parent_blob_path": "n1/research/stage30_20261124/wilson/scope_and_packets.md"
+      },
+      {
+        "registry": "theta/source_registry.json",
+        "local_path": "theta/sources/current_and_ward.md",
+        "repository_path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+        "pinned_commit": "441e3e58991506885146b25f1708432528c0c093",
+        "bytes": 17273,
+        "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+        "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+        "validation": "Exact repository path and blob in the verified input tree",
+        "matches_current_parent_at_original_path": true,
+        "existing_parent_blob_path": "n1/research/cliff40_20261126/15/b08_defect/gram/sources/current_and_ward.md"
+      },
+      {
+        "registry": "theta/source_registry.json",
+        "local_path": "theta/sources/center_axial_law.md",
+        "repository_path": "n1/research/stage30_20261124/wilson/axial_mass/center_axial_law.md",
+        "pinned_commit": "441e3e58991506885146b25f1708432528c0c093",
+        "bytes": 8999,
+        "sha256": "997692d343366f78148b3b023641011e7fa93a119f78b13f373ad81567835c82",
+        "git_blob": "32ae3aa3873b45c9a7826f49e846921b4034e075",
+        "validation": "Exact repository path and blob in the verified input tree",
+        "matches_current_parent_at_original_path": true,
+        "existing_parent_blob_path": "n1/research/stage30_20261124/wilson/axial_mass/center_axial_law.md"
+      },
+      {
+        "registry": "theta/source_registry.json",
+        "local_path": "theta/sources/full_complex_coupling_response.md",
+        "repository_path": "n1/research/cliff40_20261126/15/b08_critical_control/coupling/full_complex_coupling_response.md",
+        "pinned_commit": "441e3e58991506885146b25f1708432528c0c093",
+        "bytes": 20854,
+        "sha256": "7c1330c2a8b888dbe0033658e2cfd70ab2540ace63af345cd2fa63063575d9ba",
+        "git_blob": "b5405ecafcc294b106fe1048409053ad2eeb832f",
+        "validation": "Exact repository path and blob in the verified input tree",
+        "matches_current_parent_at_original_path": true,
+        "existing_parent_blob_path": "n1/research/cliff40_20261126/15/b08_critical_control/coupling/full_complex_coupling_response.md"
+      },
+      {
+        "registry": "response/source_registry.json",
+        "local_path": "response/sources/full_complex_coupling_response.md",
+        "repository_path": "n1/research/cliff40_20261126/15/b08_critical_control/coupling/full_complex_coupling_response.md",
+        "pinned_commit": "441e3e58991506885146b25f1708432528c0c093",
+        "bytes": 20854,
+        "sha256": "7c1330c2a8b888dbe0033658e2cfd70ab2540ace63af345cd2fa63063575d9ba",
+        "git_blob": "b5405ecafcc294b106fe1048409053ad2eeb832f",
+        "validation": "Exact repository path and blob in the verified input tree",
+        "matches_current_parent_at_original_path": true,
+        "existing_parent_blob_path": "n1/research/cliff40_20261126/15/b08_critical_control/coupling/full_complex_coupling_response.md"
+      },
+      {
+        "registry": "response/source_registry.json",
+        "local_path": "response/sources/current_and_ward.md",
+        "repository_path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+        "pinned_commit": "441e3e58991506885146b25f1708432528c0c093",
+        "bytes": 17273,
+        "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+        "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+        "validation": "Exact repository path and blob in the verified input tree",
+        "matches_current_parent_at_original_path": true,
+        "existing_parent_blob_path": "n1/research/cliff40_20261126/15/b08_defect/gram/sources/current_and_ward.md"
+      },
+      {
+        "registry": "response/source_registry.json",
+        "local_path": "response/sources/all_order_full_current_mass_jets.md",
+        "repository_path": "n1/research/cliff40_20261126/15/b08_critical_control/response/all_order_full_current_mass_jets.md",
+        "pinned_commit": "441e3e58991506885146b25f1708432528c0c093",
+        "bytes": 17826,
+        "sha256": "2586d7a08278e48fd62ef7164f876aa5e1a0466bcddd6c4cea21de4f42c75d8e",
+        "git_blob": "6e86f5e8e26474f11afa0abf7e01cda51a86f7ff",
+        "validation": "Exact repository path and blob in the verified input tree",
+        "matches_current_parent_at_original_path": true,
+        "existing_parent_blob_path": "n1/research/cliff40_20261126/15/b08_critical_control/response/all_order_full_current_mass_jets.md"
+      },
+      {
+        "registry": "ward/source_registry.json",
+        "local_path": "ward/sources/current_and_ward.md",
+        "repository_path": "n1/research/cliff40_20261126/15/b08_signal/determinant/sources/current_and_ward.md",
+        "pinned_commit": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+        "bytes": 17273,
+        "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+        "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+        "validation": "Exact repository path and blob in the verified input tree",
+        "matches_current_parent_at_original_path": true,
+        "existing_parent_blob_path": "n1/research/cliff40_20261126/15/b08_defect/gram/sources/current_and_ward.md"
+      },
+      {
+        "registry": "ward/source_registry.json",
+        "local_path": "ward/sources/full_ward_defect_adjoint.md",
+        "repository_path": "n1/research/cliff40_20261126/15/b08_running_domain/response/sources/full_ward_defect_adjoint.md",
+        "pinned_commit": "f93e673a00254e362fda297b2ba8ff8b993837d1",
+        "bytes": 17087,
+        "sha256": "0a70368bc93f471edb4008fb0e7c5e5dc9ca6a91ecf35eff6c0e11fc9f5702e2",
+        "git_blob": "fe4608211f6a5f446ec334451e326bb1cb7d63e3",
+        "validation": "Exact repository path and blob in the verified input tree",
+        "matches_current_parent_at_original_path": true,
+        "existing_parent_blob_path": "n1/research/cliff40_20261126/15/b08_critical_control/coupling/sources/full_ward_defect_adjoint.md"
+      },
+      {
+        "registry": "ward/source_registry.json",
+        "local_path": "ward/sources/center_axial_law.md",
+        "repository_path": "n1/research/stage30_20261124/wilson/axial_mass/center_axial_law.md",
+        "pinned_commit": "8dacbdc8b7edef99362347318f66de3fa810fbcd",
+        "bytes": 8999,
+        "sha256": "997692d343366f78148b3b023641011e7fa93a119f78b13f373ad81567835c82",
+        "git_blob": "32ae3aa3873b45c9a7826f49e846921b4034e075",
+        "validation": "Exact repository path and blob in the verified input tree",
+        "matches_current_parent_at_original_path": true,
+        "existing_parent_blob_path": "n1/research/stage30_20261124/wilson/axial_mass/center_axial_law.md"
+      },
+      {
+        "registry": "scope/source_registry.json",
+        "local_path": "scope/sources/workflow.md",
+        "repository_path": "n1/milestones/workflow.md",
+        "pinned_commit": "441e3e58991506885146b25f1708432528c0c093",
+        "bytes": 11656,
+        "sha256": "5f6eb7ba3850ed7b956ce50d9fe3d06ecd68c59d5fd3cf0fbbdcadf46d101b65",
+        "git_blob": "8a940171943b04c0c84ba1660e29f92fe6a071bb",
+        "validation": "Exact repository path and blob in the verified input tree",
+        "matches_current_parent_at_original_path": true,
+        "existing_parent_blob_path": "n1/milestones/workflow.md"
+      },
+      {
+        "registry": "scope/source_registry.json",
+        "local_path": "scope/sources/original_condition.md",
+        "repository_path": "n1/research/team_20261124/b08/README.md",
+        "pinned_commit": "437bce05fdfb2d49052d14d78b1ffa0555028145",
+        "bytes": 15030,
+        "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+        "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+        "validation": "Immutable original independently fetched during manifest preparation; local bytes and blob matched",
+        "matches_current_parent_at_original_path": false,
+        "existing_parent_blob_path": "n1/research/cliff40_20261126/15/b08_critical_control/scope/sources/original_condition.md"
+      },
+      {
+        "registry": "scope/source_registry.json",
+        "local_path": "scope/sources/compact_ward_root.md",
+        "repository_path": "n1/research/wilson_compact_ward_root/README.md",
+        "pinned_commit": "43e9be571916c970549ea327bff3f362dd98b2b1",
+        "bytes": 29345,
+        "sha256": "30c660d449399a152378a47e540893f78cef1e4fcf55fe7f5ec86e0edd699e62",
+        "git_blob": "8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5",
+        "validation": "Immutable original independently fetched during manifest preparation; local bytes and blob matched",
+        "matches_current_parent_at_original_path": false,
+        "existing_parent_blob_path": "n1/research/cliff40_20261126/15/b08_critical_control/scope/sources/compact_ward_root.md"
+      },
+      {
+        "registry": "scope/source_registry.json",
+        "local_path": "scope/sources/coupled_physical_response.md",
+        "repository_path": "n1/research/cliff40_20261126/13/coupled_physical_response.md",
+        "pinned_commit": "9e1e1902bcf11ccf742f343225146f2ba6a837b8",
+        "bytes": 20760,
+        "sha256": "2ac570f51d3c40dd34c72081d8c91b630321a509493e376757d68add900ef4ac",
+        "git_blob": "4c32c93fbb9aa86f740e7f27ea96af07aa9c3f98",
+        "validation": "Immutable original independently fetched during manifest preparation; local bytes and blob matched",
+        "matches_current_parent_at_original_path": false,
+        "existing_parent_blob_path": "n1/research/cliff40_20261126/15/b08_critical_control/scope/sources/coupled_physical_response.md"
+      },
+      {
+        "registry": "scope/source_registry.json",
+        "local_path": "scope/sources/ward_review.md",
+        "repository_path": "n1/research/cliff40_20261126/15/b08_running_domain/domain/sources/ward_review.md",
+        "pinned_commit": "1dec137e4844d857daa04947614ccaa66dc733da",
+        "bytes": 34346,
+        "sha256": "b2384c63165c38c161c600f3aa6366c11a0f611622a4075432a65d4f4894a0bb",
+        "git_blob": "d58fd458775213a96ae3a30b89496309d873fd09",
+        "validation": "Exact repository path and blob in the verified input tree",
+        "matches_current_parent_at_original_path": true,
+        "existing_parent_blob_path": "n1/research/cliff40_20261126/15/b08_critical_control/signal/sources/ward_review.md"
+      },
+      {
+        "registry": "scope/source_registry.json",
+        "local_path": "scope/sources/B08_refinement_1_2.md",
+        "repository_path": "n1/milestones/B08_refinement_1_2.md",
+        "pinned_commit": "441e3e58991506885146b25f1708432528c0c093",
+        "bytes": 16469,
+        "sha256": "7f5f9887dca45293d7e53200f0b0b85d72b9aefae260f61d4527217711ec2cd6",
+        "git_blob": "47442def32a9b0d5ce287534647073acaca0d75a",
+        "validation": "Exact repository path and blob in the verified input tree",
+        "matches_current_parent_at_original_path": true,
+        "existing_parent_blob_path": "n1/milestones/B08_refinement_1_2.md"
+      }
+    ],
+    "pinned_canonical_sources_not_copied": [
+      {
+        "path": "n1/milestones/ledger.json",
+        "bytes": 1317139,
+        "sha256": "355af14bf65a8439c2ea51bcbfaf006207df0302ac497103c508209f911b934f",
+        "git_blob": "4156b8fd7f5e8a92969d622111e8b27803101ed1"
+      },
+      {
+        "path": "n1/milestones/assessment.json",
+        "bytes": 14264,
+        "sha256": "d4c352249613ccf2afcb08d1b723005cd19a2dfe8123fec9163606cf0ba6bb69",
+        "git_blob": "31342505a427260131edb07610cb201881d35b39"
+      }
+    ],
+    "primary_external_sources": [
+      {
+        "author": "David H. Adams",
+        "title": "On the continuum limit of fermionic topological charge in lattice gauge theory",
+        "version": "hep-lat/0009026v2",
+        "url": "https://arxiv.org/html/hep-lat/0009026v2",
+        "doi": "10.1063/1.1415087",
+        "read": "equations (2), (14)-(18), surrounding assumptions including nested refinement",
+        "scope": "Classical matching for each fixed smooth SU(2) connection, negative Wilson mass parameter one; no interacting ensemble theorem."
+      },
+      {
+        "author": "Herbert Neuberger",
+        "title": "Exactly massless quarks on the lattice",
+        "version": "hep-lat/9707022v3",
+        "url": "https://arxiv.org/pdf/hep-lat/9707022",
+        "read": "equations (8)-(9) and spectral-sign construction",
+        "scope": "Historical fundamental spectral-sign diagnostic, not substitution of physical adjoint Wilson fermions."
+      }
+    ],
+    "refetch_record": [
+      {
+        "file": "sources/original_condition.md",
+        "commit": "437bce05fdfb2d49052d14d78b1ffa0555028145",
+        "path": "n1/research/team_20261124/b08/README.md",
+        "observed_sha": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+        "matched": true
+      },
+      {
+        "file": "sources/compact_ward_root.md",
+        "commit": "43e9be571916c970549ea327bff3f362dd98b2b1",
+        "path": "n1/research/wilson_compact_ward_root/README.md",
+        "observed_sha": "8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5",
+        "matched": true
+      },
+      {
+        "file": "sources/coupled_physical_response.md",
+        "commit": "9e1e1902bcf11ccf742f343225146f2ba6a837b8",
+        "path": "n1/research/cliff40_20261126/13/coupled_physical_response.md",
+        "observed_sha": "4c32c93fbb9aa86f740e7f27ea96af07aa9c3f98",
+        "matched": true
+      }
+    ]
+  },
+  "review_scope": {
+    "type": "Separate internal AI analytic, code and scope reviews; not external human review, blind review or formal proof verification.",
+    "component_authors_and_reviewers_differ": true,
+    "reviews": [
+      {
+        "scope": "Integer charge, complete source Fourier identity and qualified classical matching",
+        "author": "/root/theta_lattice",
+        "reviewer": "/root/theta_response",
+        "proof": "theta/integer_theta_extension.md",
+        "review": "theta/reviews/charge_review.md",
+        "snapshot": "theta/reviews/charge_review_snapshot.json",
+        "qualification": "Separate analytic review; no finite replay by this reviewer; nested refinement restriction checked."
+      },
+      {
+        "scope": "Complete source mass, coupling and theta domain, positive-shift complementary-Pfaffian bound",
+        "author": "/root/theta_response",
+        "reviewer": "/root",
+        "proof": "response/joint_theta_full_source_domain.md",
+        "review": "response/reviews/full_source_theta_review.md",
+        "snapshot": "response/reviews/full_source_theta_review_snapshot.json",
+        "qualification": "Separate analytic review; finite fixtures do not certify arbitrary-volume integration."
+      },
+      {
+        "scope": "Full graded Ward identity with distributional charge-interface contributions",
+        "author": "/root",
+        "reviewer": "/root/b08_scope_35",
+        "proof": "ward/original_theta_ward_interfaces.md",
+        "review": "ward/reviews/theta_ward_interface_review.md",
+        "snapshot": "ward/reviews/theta_ward_interface_review_snapshot.json",
+        "qualification": "Separate analytic review; no finite executable checks claimed for this theorem."
+      },
+      {
+        "scope": "All six current readouts, parity, conditional absolute-margin transport and local root continuation",
+        "author": "/root/b08_scope_35",
+        "reviewer": "/root/theta_response",
+        "proof": "scope/full_current_theta_transport.md",
+        "review": "scope/reviews/full_current_theta_transport_review.md",
+        "snapshot": "scope/reviews/full_current_theta_transport_review_snapshot.json",
+        "qualification": "Separate analytic review; absolute determinant anchor and actual running critical domain remain missing."
+      },
+      {
+        "scope": "Complete finite verifier code and actual read-only replay",
+        "author": "/root/theta_lattice",
+        "reviewer": "/root",
+        "proof": "theta/verify_integer_theta_extension.py",
+        "review": "reviews/finite_verifier_review.md",
+        "snapshot": "reviews/finite_verifier_review_snapshot.json",
+        "qualification": "Reviewer requested focused source-minor checks but did not author the verifier; 52 grouped checks passed."
+      },
+      {
+        "scope": "Whole-packet scope, ordered-limit qualifications and score preservation",
+        "author": "Multiple component authors; /root coordinator",
+        "reviewer": "/root/b08_scope_35",
+        "proof": "README.md; WORK_PACKET.md; scope/score_and_theta_scope.md",
+        "review": "reviews/packet_scope_review.md",
+        "snapshot": "reviews/packet_scope_review_snapshot.json",
+        "qualification": "Reviewer authored the current proof and scope note; current proof has a separate response-agent review, while root and response separately checked ordered-root arithmetic. Not a blind review."
+      },
+      {
+        "scope": "Evidence-only publication helper, static implementation review",
+        "author": "/root/theta_lattice",
+        "reviewer": "/root/theta_response",
+        "proof_external": "submission40p35/prepare_evidence.py",
+        "review": "reviews/evidence_preparation_review.md",
+        "snapshot": "reviews/evidence_preparation_review_snapshot.json",
+        "qualification": "Static review and Python syntax-tree parse only. Helper has not been executed; no future publication output is certified."
+      }
+    ],
+    "snapshot_validation": [
+      {
+        "snapshot": "theta/reviews/charge_review_snapshot.json",
+        "records_checked": 6,
+        "all_pins_matched": true,
+        "snapshot_sha256": "64b0ecfaa21adb86c195408fa2dd1d7f0e9273b2a5c8884eeaccd275b218c6b2"
+      },
+      {
+        "snapshot": "response/reviews/full_source_theta_review_snapshot.json",
+        "records_checked": 2,
+        "all_pins_matched": true,
+        "snapshot_sha256": "013171ac28f74cab4676f7bede1ea36496b9a7de388239d67318b6a4fd477f0a"
+      },
+      {
+        "snapshot": "ward/reviews/theta_ward_interface_review_snapshot.json",
+        "records_checked": 6,
+        "all_pins_matched": true,
+        "snapshot_sha256": "f68ef9c2519781dfaffb97843bb4e7a8fa2b711859906db2558201a86bd99606"
+      },
+      {
+        "snapshot": "scope/reviews/full_current_theta_transport_review_snapshot.json",
+        "records_checked": 5,
+        "all_pins_matched": true,
+        "snapshot_sha256": "9e815c4455860291ed54368f217f7d0d262ebf63cf843cb4bbd82be4117217e5"
+      },
+      {
+        "snapshot": "reviews/finite_verifier_review_snapshot.json",
+        "records_checked": 5,
+        "all_pins_matched": true,
+        "snapshot_sha256": "36ec7918d191b7961b1a1e34a032c5fdfd71175af1843fc0b15f1e87c831cc37"
+      },
+      {
+        "snapshot": "reviews/packet_scope_review_snapshot.json",
+        "records_checked": 24,
+        "all_pins_matched": true,
+        "snapshot_sha256": "9b10ad6d9181c2d11e8a838ab8cbb713f738fc3ee689e567557805632b779ae1"
+      },
+      {
+        "snapshot": "reviews/evidence_preparation_review_snapshot.json",
+        "records_checked": 8,
+        "all_pins_matched": true,
+        "snapshot_sha256": "491e69807e2bd9a67c14e4d35f8c0b75230c6a57d37ad22f91d93de59d3f7ed8"
+      }
+    ],
+    "packet_scope_input_record_count": 19,
+    "finite_replay_frozen_input_record_count": 6,
+    "all_referenced_frozen_file_pins_matched": true
+  },
+  "external_helper": {
+    "path": "submission40p35/prepare_evidence.py",
+    "bytes": 17055,
+    "sha256": "a7fd5ead5034546d6fc42d6006252d4a8808e7864145d21472957f01f56817e0",
+    "git_blob": "0f20b43ef2c94e17033a3689d48106c1346fbcad",
+    "static_review": "reviews/evidence_preparation_review.md",
+    "executed": false,
+    "future_actual_output_audit_required": true
+  },
+  "assessment": {
+    "map_version": "1.2.0",
+    "existing_evidence_count": 685,
+    "historical_theta_zero_scores_rational": {
+      "native_original": {
+        "numerator": 25,
+        "denominator": 1
+      },
+      "native_corners": {
+        "numerator": 26,
+        "denominator": 1
+      },
+      "wilson_majorana": {
+        "numerator": 403,
+        "denominator": 10
+      }
+    },
+    "expanded_theta_family": "unassessed",
+    "new_completion_credit": 0,
+    "requested_40_35_claimed": false,
+    "all_criteria_weights_statuses_and_routes_preserved": true,
+    "absolute_original_current_determinant_bound_on_actual_tuned_domain": "not established",
+    "actual_running_critical_mass_location": "not established",
+    "finite_theta_continuum_universality_and_center_background_anomaly": "not established"
+  },
+  "publication_status": {
+    "published_science_commit": null,
+    "publication_verified": false,
+    "canonical_files_modified": false,
+    "note": "This manifest records completed science preparation and review. Git object publication, actual science-tree verification, evidence-helper execution and canonical manager checks are later separate operations and are not claimed here."
+  }
+}
