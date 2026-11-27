@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "scope": "one exact normalized dyadic field, conditional only on separately pinned directed primal cap/gap, no solve",
+  "midpoint_projection": "C gamma0, D4 \u00d7 B and BB",
+  "BB_saved_X": [
+    -0.014362574000674679,
+    -0.014362574000523817
+  ],
+  "D4_saved_X": [
+    0.003974506804086719,
+    0.003974506804398903
+  ],
+  "BB_exact_solution": [
+    -0.01437264833744268,
+    -0.014352499663755815
+  ],
+  "D4_exact_solution": [
+    0.003893912109942719,
+    0.004055101498542903
+  ],
+  "negative_ratio": [
+    -0.28253625455802667,
+    -0.2709251641396216
+  ],
+  "primal_cap": 2.9990000000000004e-12,
+  "gap_exact": "5/7776",
+  "conditioning_direction": "physical bare ratio = positive a^-1 \u00d7 raw ratio; separate mixing/renormalization not implied"
+}
