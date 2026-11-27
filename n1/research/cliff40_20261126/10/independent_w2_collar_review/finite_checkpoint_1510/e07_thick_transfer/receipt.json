@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "curvature_source": "fabb8375936d438db9a049852797ba37261e5b5bb55451ccdc4399c04bb8dc9e",
+  "all_B_zero": true,
+  "F01_t3_color3": 0.8,
+  "J2_norm": 0.8,
+  "J3_norm": 0.0,
+  "scope": "deterministic operator obstruction, no solver or ensemble"
+}

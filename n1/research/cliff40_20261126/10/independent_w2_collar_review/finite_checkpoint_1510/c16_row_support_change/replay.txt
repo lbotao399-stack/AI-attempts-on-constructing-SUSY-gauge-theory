@@ -1,0 +1,1 @@
+PASS same terminal law, nonzero changed-score covariance: 1/2 3/10

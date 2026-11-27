@@ -1,0 +1,6 @@
+# 15:10 checked supplements and limits
+
+- B08 source-local resolvent improves a certified-center mass-cell radius to 4.8e-26, still far too short for whole-window coverage. The assumed center |D|>4e-6 is not certified by the archived measurements. The independent-chain check refuses stationarity inference without explicit mixing/transient inputs; no native sampling.
+- C15/C16: exact replay of retained tag-cache mismatch and three-edge score-change countercontrol; supports and fixed restrictions matter, no Calendar transfer.
+- E07: independent source-level audit of the previous BB sign explicitly checked native Wick sign, the positive forward coherent overlap, CAR map, and AP projection. Original #53 defaults to t=2; the same literal contraction at t=3 (all-time helper) supplies the midpoint. A periodic abelian spatial flux supplies a nonzero gauge-invariant source on the physical sector. This establishes a strictly positive normalized signed finite-volume midpoint BB under the pinned positive transfer construction, without a usable numeric margin or absolute-law lower bound.
+- E07 D4 uses a three-step marked transfer and is not the local B time derivative. The original native curvature fixture separates them; the suggested BB polynomial matrix-element lower bound is not yet evaluated. No positivity claim for D4, full Ward D, or continuum.

@@ -1,0 +1,11 @@
+{
+  "rho": "17/2500000",
+  "R_upper": "235852377125887/2030931302400",
+  "M_upper": "5860000",
+  "normalized_channel_good_Lipschitz_upper": "59966739520000/17",
+  "determinant_Lipschitz_upper_rounded": 8.268355143228236e+19,
+  "all_low_W_tail_effect_D_rounded": 2.7476368e-12,
+  "illustrative_verified_center_floor": "4e-6",
+  "sufficient_cell_radius": "3/62500000000000000000000000",
+  "scope": "requires verified same-law center; no archival anchor promotion"
+}
