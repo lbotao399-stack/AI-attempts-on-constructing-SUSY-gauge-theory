@@ -1,0 +1,114 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/conditioning_research",
+  "human_operator": "Li Botao",
+  "review_type": "Independent internal AI publication-integrity review; not external human refereeing or formal verification",
+  "decision": "Accept actual science and evidence outputs for evidence-only publication; no concrete defect found",
+  "remote_reads": "Actual GitHub commit objects and untruncated recursive trees fetched independently during this review",
+  "science": {
+    "commit": "f8a66b7bac4860f046683220c4a23f2fb3bf5db2",
+    "parent": "30810e06fc34b9fec1fdde22d1fe6f96723cf292",
+    "tree": "05f9e69261c0415dd00fca32d8e256860668513a",
+    "remote_input_blob_count": 1896,
+    "remote_science_blob_count": 1946,
+    "unchanged_prior_blobs": 1896,
+    "added_files": 50,
+    "all_local_frozen_packet_blobs_match": true,
+    "truncated": false
+  },
+  "evidence": {
+    "input_commit": "30810e06fc34b9fec1fdde22d1fe6f96723cf292",
+    "science_commit": "f8a66b7bac4860f046683220c4a23f2fb3bf5db2",
+    "prior_evidence": 717,
+    "new_evidence": 16,
+    "total_evidence": 733,
+    "all_prior_evidence_objects_unchanged": true,
+    "all_route_records_unchanged": true,
+    "record_count": 84,
+    "route_record_count": 252,
+    "exact_full_input_ledger_reconstruction": true,
+    "root_entrypoint_history_preserved": {
+      "README.md": true,
+      "n1/README.md": true
+    },
+    "new_attachment_counts": {
+      "B08": 16,
+      "B08.2.2.1": 2,
+      "B08.2.2.2": 2,
+      "B08.3": 3,
+      "B08.5": 4,
+      "C14": 3
+    },
+    "assessment_blob": "efe7d86769937538b82d1cd830a215503d104969",
+    "assessment_bytes_identical": true,
+    "milestone_validation": {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "n1/milestones/manage.py",
+        "check"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"valid\": true, \"milestones\": 75, \"total_points\": 100, \"route_scores\": {\"native_original\": 25, \"native_corners\": 26, \"wilson_majorana\": 40.32}, \"main_only_route_scores\": {\"native_original\": 20, \"native_corners\": 21, \"wilson_majorana\": 0}, \"headline\": 40.32, \"cross_route_coverage\": 40.32, \"atomic_gates\": 81, \"assessment_state\": \"reviewed\"}\n",
+      "stderr": ""
+    },
+    "local_output_blobs": {
+      "README.md": "f04efaace8fb0c578b29697fef9cb991a055ed32",
+      "n1/README.md": "2c7926c0f0f9ae4d9b030c0b13c38812e85a2b46",
+      "n1/milestones/README.md": "a3e68fbadc454e1dcb964d8a54e8d18ed1b67c58",
+      "n1/milestones/catalog.md": "d28f0b53f609fb8c55e5a8645f6cc3a3888601b6",
+      "n1/milestones/ledger.json": "0e5d519b107fc38cfa2737c1d87789f9413c4c0f",
+      "n1/milestones/assessment.json": "efe7d86769937538b82d1cd830a215503d104969",
+      "coordination/assessment.json": "efe7d86769937538b82d1cd830a215503d104969"
+    },
+    "local_input_blobs": {
+      "README.md": "09414c67af0f6f9ff23ad28c18f953a2a23053e7",
+      "n1/README.md": "eee2fda0acb16a0432d69db5caac8ca7ffd99ca8",
+      "n1/milestones/README.md": "e7f2da6c03b537b2e23a9fa4348253e941e88e63",
+      "n1/milestones/catalog.md": "877612fb81190905c567d5a33abb76e0a7ae4cb9",
+      "n1/milestones/ledger.json": "44e0fc4e45c1ee5d27b36cae47b51fa1ef88dc61",
+      "n1/milestones/assessment.json": "efe7d86769937538b82d1cd830a215503d104969",
+      "coordination/assessment.json": "efe7d86769937538b82d1cd830a215503d104969"
+    },
+    "evidence_commit": "7fd92afcab8636190846287b24fc88d8d291c4bd",
+    "evidence_tree": "4543fecc29fe304a64ec862ea65dc26be3b8c5f9",
+    "evidence_parent": "f8a66b7bac4860f046683220c4a23f2fb3bf5db2",
+    "remote_blob_count": 1946,
+    "remote_changed_files": [
+      {
+        "path": "README.md",
+        "git_blob": "f04efaace8fb0c578b29697fef9cb991a055ed32"
+      },
+      {
+        "path": "n1/README.md",
+        "git_blob": "2c7926c0f0f9ae4d9b030c0b13c38812e85a2b46"
+      },
+      {
+        "path": "n1/milestones/README.md",
+        "git_blob": "a3e68fbadc454e1dcb964d8a54e8d18ed1b67c58"
+      },
+      {
+        "path": "n1/milestones/catalog.md",
+        "git_blob": "d28f0b53f609fb8c55e5a8645f6cc3a3888601b6"
+      },
+      {
+        "path": "n1/milestones/ledger.json",
+        "git_blob": "0e5d519b107fc38cfa2737c1d87789f9413c4c0f"
+      }
+    ],
+    "remote_unchanged_prior_blobs": 1941,
+    "remote_tree_truncated": false,
+    "all_changed_local_files_match_remote": true,
+    "full_science_packet_unchanged": true
+  },
+  "sha256": {
+    "publication_actual_output_review.md": "44c8335c0c36832b9ab499583728b205e8ab3101de72438dacece628283bbee5",
+    "publication_preparation_review.md": "410064798e76f65499307f8f55b6ed2dacceb31153005fb32c8eaa3947e2ba2f",
+    "append_reviewed_evidence.py": "e5c8d9dc4fd8877efda5103e16f8b6160873d3824ee607bc0e38f98f37b1c420",
+    "prepare_publication.py": "eae7040fd032ba5285479a626904608a2e715637af8c0fe9dc0055839efa079c",
+    "prepare_coordination.py": "66505dedfebf86a6cbeddb57316773d655ee0e3ccbf627e668f204d5dec8d64f"
+  },
+  "remote_writes_by_reviewer": false,
+  "author_or_publication_script_edits_by_reviewer": false,
+  "subsequent_provenance_commit_or_branch_update_claimed": false
+}

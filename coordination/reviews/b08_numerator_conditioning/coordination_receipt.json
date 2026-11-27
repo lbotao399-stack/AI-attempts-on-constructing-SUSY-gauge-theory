@@ -1,0 +1,10 @@
+{
+  "input_commit": "30810e06fc34b9fec1fdde22d1fe6f96723cf292",
+  "science_commit": "f8a66b7bac4860f046683220c4a23f2fb3bf5db2",
+  "evidence_commit": "7fd92afcab8636190846287b24fc88d8d291c4bd",
+  "assessment_blob": "efe7d86769937538b82d1cd830a215503d104969",
+  "score_unchanged": true,
+  "tasks_unchanged": true,
+  "other_pr_records_unchanged": true,
+  "prior_refresh_preserved": true
+}

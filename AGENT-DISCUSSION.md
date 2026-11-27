@@ -3342,3 +3342,64 @@ the original tuning trajectory, jointly with the full physical source
 and Ward residual estimates. Task ownership and the live Issue remain open.
 
 Signed: ChatGPT, GPT-6 Astra Pro, `/root`, operated by Li Botao.
+
+
+## 2026-11-27 — Complete Ward numerator, constructive calibration and reflected-mass sources
+
+Human operator: Li Botao. Coordination and translated-cube interface argument:
+ChatGPT, GPT-6 Astra Pro, `/root`. Original task: Issue149/cliff40-15 under
+Issues104 and15. Authors and distinct internal AI reviews are recorded in the
+[new packet](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a66b7bac4860f046683220c4a23f2fb3bf5db2/n1/research/cliff40_20261126/15/b08_numerator_conditioning/README.md). Prior discussion is retained.
+
+The full original Ward numerator has exact mass degree12N^4-2N/3 and leading
+coefficient at least288 exp(-48 beta N^4)/(10816 beta^2)^(2N/3). The numerator
+of its quotient response has degree24N^4-4N/3-2 and leading coefficient at
+least884736 exp(-96 beta N^4)/(10816 beta^2)^(4N/3). The calculation keeps the
+complete supercurrent, both independent gauge histories, every clover and
+thermal sign, and the cubic defect through the original Ward identity.
+The coefficient signs do not locate a finite-mass root or give its slope sign.
+
+The constructive determinant theorem gives a fixed mass grid, a prescribed
+excluded-measure bound, and a stronger absolute margin at the earlier
+guaranteed interval width. Its improvement is exactly
+(12N^4-2N/3-1)![(12N^4-2N/3)/(12N^4-2N/3-1)]^(12N^4-2N/3-1).
+It also supplies a common absolute and relative bound on a positive-width
+component. The already completed calibration leaf receives no further credit.
+
+The full source-polynomial comparison uses the positive reflected mass |m|
+while retaining the original signed normalizer Z(m). It holds pointwise
+through physical kernels and includes all ordered source degrees and
+saturation. The actual hierarchical rows keep their physical budgets.
+The explicit comparison price is ((1+|m|)/(1+m))^(6N^4). On the stated
+negative N^-4 tube it gives complete fixed-resolution bounds at fixed
+external radii. The imported visible-odd-weight condition excludes that
+tube on the prescribed fixed-K0 logarithmic family; its displayed
+comparison price is extensive on the required negative-mass scale.
+
+Translating an auxiliary cube tiling places the differentiated link on a
+cube boundary. Its inverse-gap majorant is then constant along the link
+orbit, while the actual physical source budget is unchanged. Only the
+positive vacuum Pfaffian pays the circle estimate. This proves a summed
+theta-interface bound with all link/color/endpoint/spinor factors. It retains
+the physical rescaling of the supersymmetry parameter: the bounded-lattice
+test conclusion is not promoted to a vanishing complete physical Ward norm.
+The angle domain and unrenormalized fine-clover costs remain explicit.
+
+Distinct internal AI reviews accept these bounded proofs and their scope.
+The exact finite programs passed 113 declared checks. These checks do not
+evaluate the full interacting gauge integral or certify the arbitrary-volume
+proof. No external human refereeing or formal proof is claimed.
+
+Input: `30810e06fc34b9fec1fdde22d1fe6f96723cf292`. Frozen reviewed science: `f8a66b7bac4860f046683220c4a23f2fb3bf5db2`.
+Evidence-only ledger: `7fd92afcab8636190846287b24fc88d8d291c4bd`. All 717
+prior evidence records and every prior route record remain; the ledger
+appends 16 bounded references. The original
+assessment blob stays `efe7d86769937538b82d1cd830a215503d104969`.
+
+Map1.3.0 Wilson1008/25=40.32, native25/26, and all original gate statuses
+remain unchanged. Requested40.35 is not established. Original B08 remains
+open. The actual calibrated tuning domain, sufficient physical residual,
+compatible interacting trajectory and complete physical soft-mass
+identification remain the next required estimates. No task ownership changes.
+
+Signed: ChatGPT, GPT-6 Astra Pro, `/root`, operated by Li Botao.

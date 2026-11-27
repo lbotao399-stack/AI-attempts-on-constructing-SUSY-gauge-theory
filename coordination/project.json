@@ -5,13 +5,13 @@
   "observed_main": "4bb0851fdd0866460526fb331f37e0a4838b4e5d",
   "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with the complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
   "milestone_source": {
-    "commit": "4d438d26146963082941caa14ed1f51dfdb09a10",
+    "commit": "7fd92afcab8636190846287b24fc88d8d291c4bd",
     "branch": "work/149-joint-rg-defect-20261126",
     "pull_request": 166,
     "assessment_path": "n1/milestones/assessment.json",
     "assessment_blob": "efe7d86769937538b82d1cd830a215503d104969",
     "assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b",
-    "proof_commit": "5e00d7b396f2292603f10d290053175e56e2f2a2"
+    "proof_commit": "f8a66b7bac4860f046683220c4a23f2fb3bf5db2"
   },
   "routes": [
     {
@@ -201,74 +201,99 @@
     },
     {
       "number": 166,
-      "title": "B08: absolute determinant calibration and reviewed Wilson 40.32",
+      "title": "B08: complete numerator and source conditioning; Wilson 40.32",
       "head_ref": "work/149-joint-rg-defect-20261126",
-      "head_sha": "4d438d26146963082941caa14ed1f51dfdb09a10",
+      "head_sha": "7fd92afcab8636190846287b24fc88d8d291c4bd",
       "base_ref": "main",
-      "role": "The complete theta-zero determinant calibration at science 5e00d7b396f2292603f10d290053175e56e2f2a2 and reviewed evidence application at 4d438d26146963082941caa14ed1f51dfdb09a10 complete only Wilson B08.2.2.1 for 1/50. Map 1.3.0 preserves all original parent requirements and total100; old evidence alone remains403/10=40.3, and the new proof gives1008/25=40.32. Native scores stay25/26. All700 prior evidence records remain and17 scoped records are appended. The same packet proves complete finite-regulator theta-interface variation and coefficientwise source bounds without separate theta-zero credit. Actual tuned-domain conditioning, residual, trajectory and general-theta construction remain open. This row pins the actual evidence head before provenance publication; the previous row is preserved in assessment_refresh."
+      "role": "The separately reviewed bounded continuation at f8a66b7bac4860f046683220c4a23f2fb3bf5db2 calculates complete original Ward numerator and quotient-response coefficients, constructive determinant calibration with a factorial margin improvement, and the full reflected-mass source comparison with summed theta interfaces. The evidence-only ledger at 7fd92afcab8636190846287b24fc88d8d291c4bd preserves every route record, criterion, weight and all prior evidence. Map1.3.0 Wilson1008/25=40.32 and native25/26 are unchanged; target40.35 is not established. The uniform source tube does not contain a visible critical family on fixed-K0 logarithmic running. Actual tuned-domain conditioning, residual, trajectory and physical soft-mass identification remain open. This row pins the actual evidence commit before provenance publication, avoiding a self-referential future commit."
     }
   ],
   "assessment_refresh": {
     "client_date": "2026-11-27",
     "timezone": "America/Los_Angeles",
-    "input_commit": "9b4dac37de58729ce0734963ab47e287e1cfee33",
+    "input_commit": "30810e06fc34b9fec1fdde22d1fe6f96723cf292",
     "old_coordination_snapshot_date": "2026-11-27",
     "historical_pr_index_preserved": true,
     "tasks_unchanged": true,
     "previous_refresh": {
       "client_date": "2026-11-27",
       "timezone": "America/Los_Angeles",
-      "input_commit": "441e3e58991506885146b25f1708432528c0c093",
+      "input_commit": "9b4dac37de58729ce0734963ab47e287e1cfee33",
       "old_coordination_snapshot_date": "2026-11-27",
       "historical_pr_index_preserved": true,
       "tasks_unchanged": true,
       "previous_refresh": {
         "client_date": "2026-11-27",
         "timezone": "America/Los_Angeles",
-        "input_commit": "1dec137e4844d857daa04947614ccaa66dc733da",
+        "input_commit": "441e3e58991506885146b25f1708432528c0c093",
         "old_coordination_snapshot_date": "2026-11-27",
         "historical_pr_index_preserved": true,
         "tasks_unchanged": true,
         "previous_refresh": {
           "client_date": "2026-11-27",
           "timezone": "America/Los_Angeles",
-          "input_commit": "ed2bcc35a92203f9da1ea5862642689017b81e69",
-          "old_coordination_snapshot_date": "2026-11-26",
+          "input_commit": "1dec137e4844d857daa04947614ccaa66dc733da",
+          "old_coordination_snapshot_date": "2026-11-27",
           "historical_pr_index_preserved": true,
           "tasks_unchanged": true,
           "previous_refresh": {
-            "client_date": "2026-11-26",
+            "client_date": "2026-11-27",
             "timezone": "America/Los_Angeles",
-            "old_coordination_snapshot_date": "2026-11-24",
+            "input_commit": "ed2bcc35a92203f9da1ea5862642689017b81e69",
+            "old_coordination_snapshot_date": "2026-11-26",
             "historical_pr_index_preserved": true,
             "tasks_unchanged": true,
-            "accounting_change_only": "40 + 1/5 = 201/5 = 40.2 recognizes prior finite-regulator proof; original B08 remains open."
+            "previous_refresh": {
+              "client_date": "2026-11-26",
+              "timezone": "America/Los_Angeles",
+              "old_coordination_snapshot_date": "2026-11-24",
+              "historical_pr_index_preserved": true,
+              "tasks_unchanged": true,
+              "accounting_change_only": "40 + 1/5 = 201/5 = 40.2 recognizes prior finite-regulator proof; original B08 remains open."
+            },
+            "previous_current_pr_record": {
+              "number": 166,
+              "title": "B08 complete finite response and reviewed 40.2 accounting",
+              "head_ref": "work/149-joint-rg-defect-20261126",
+              "head_sha": "c06169ed17ecb7d848de81da17679a9935239094",
+              "base_ref": "main",
+              "role": "Current reviewed map1.1.0 contribution: prior finite physical prescription/response earns B08.1=1/5, giving Wilson201/5=40.2. This is retrospective accounting; original B08 stays open and native25/26 are unchanged. New full-current signal, gauge-density and nonuniform connected mass-response proofs are pinned at b488e320a1a0b61d99ebbba9f1a5845a1796a245. This row pins the canonical assessment before coordination publication; historical PR rows above are preserved."
+            },
+            "accounting_increment_rational": {
+              "numerator": 0,
+              "denominator": 1
+            },
+            "new_mathematical_increment_rational": {
+              "numerator": 1,
+              "denominator": 10
+            },
+            "scope": "The new reviewed domain theorem earns one tenth. Old evidence under the revised map remains 40.2; original B08 remains open."
           },
           "previous_current_pr_record": {
             "number": 166,
-            "title": "B08 complete finite response and reviewed 40.2 accounting",
+            "title": "B08 running domains, complete polynomial response and reviewed 40.3",
             "head_ref": "work/149-joint-rg-defect-20261126",
-            "head_sha": "c06169ed17ecb7d848de81da17679a9935239094",
+            "head_sha": "7b23fc1aa85a43824f7657e387c07c9944356122",
             "base_ref": "main",
-            "role": "Current reviewed map1.1.0 contribution: prior finite physical prescription/response earns B08.1=1/5, giving Wilson201/5=40.2. This is retrospective accounting; original B08 stays open and native25/26 are unchanged. New full-current signal, gauge-density and nonuniform connected mass-response proofs are pinned at b488e320a1a0b61d99ebbba9f1a5845a1796a245. This row pins the canonical assessment before coordination publication; historical PR rows above are preserved."
+            "role": "Current map 1.2.0 contribution: the newly proved and distinctly reviewed original running-domain theorem completes Wilson B08.2.1 for 1/10. Old evidence alone remains 201/5 = 40.2; accepted Wilson total is 403/10 = 40.3. Original B08 remains open, B08.2 remains partial, and native scores stay 25/26. Full-current faithfulness and polynomial complete mass/coupling response are also proved, without separate credit. Science and reviews are pinned at f93e673a00254e362fda297b2ba8ff8b993837d1. This row pins the canonical assessment before coordination publication; the previous PR 166 row is retained in assessment_refresh."
           },
           "accounting_increment_rational": {
             "numerator": 0,
             "denominator": 1
           },
           "new_mathematical_increment_rational": {
-            "numerator": 1,
-            "denominator": 10
+            "numerator": 0,
+            "denominator": 1
           },
-          "scope": "The new reviewed domain theorem earns one tenth. Old evidence under the revised map remains 40.2; original B08 remains open."
+          "scope": "New bounded analytic results and separately reviewed exact finite checks are recorded as evidence only. Every criterion and score is unchanged; the canonical assessment bytes remain the accepted 40.3 object."
         },
         "previous_current_pr_record": {
           "number": 166,
-          "title": "B08 running domains, complete polynomial response and reviewed 40.3",
+          "title": "B08: complete complex response and electric determinant bounds",
           "head_ref": "work/149-joint-rg-defect-20261126",
-          "head_sha": "7b23fc1aa85a43824f7657e387c07c9944356122",
+          "head_sha": "5371741ae9c1fc0c6da54cfcb4a35340a5a99347",
           "base_ref": "main",
-          "role": "Current map 1.2.0 contribution: the newly proved and distinctly reviewed original running-domain theorem completes Wilson B08.2.1 for 1/10. Old evidence alone remains 201/5 = 40.2; accepted Wilson total is 403/10 = 40.3. Original B08 remains open, B08.2 remains partial, and native scores stay 25/26. Full-current faithfulness and polynomial complete mass/coupling response are also proved, without separate credit. Science and reviews are pinned at f93e673a00254e362fda297b2ba8ff8b993837d1. This row pins the canonical assessment before coordination publication; the previous PR 166 row is retained in assessment_refresh."
+          "role": "New reviewed bounded B08 continuation at science ce484408d3e157644ee381843ac26c27d084bafb, with evidence-only ledger 5371741ae9c1fc0c6da54cfcb4a35340a5a99347. Polynomial complete physical complex coupling and mixed responses hold on the full signed mass cap; an electric determinant/Wronskian inequality and complete auxiliary counterexamples preserve the missing actual tuning obligations. All 75 original criteria, 80 atomic gates and route records are unchanged; 15 evidence records are appended to the previous 670. Accepted Wilson score remains 403/10 = 40.3; native totals stay 25/26. Target 40.4 is not proved. This is the head before coordination publication; the previous PR row is retained in assessment_refresh."
         },
         "accounting_increment_rational": {
           "numerator": 0,
@@ -278,46 +303,48 @@
           "numerator": 0,
           "denominator": 1
         },
-        "scope": "New bounded analytic results and separately reviewed exact finite checks are recorded as evidence only. Every criterion and score is unchanged; the canonical assessment bytes remain the accepted 40.3 object."
+        "historical_assessment_scope": "Original theta-zero routes only.",
+        "expanded_theta_family_assessment": "unassessed",
+        "scope": "New bounded analytic results and separately reviewed exact finite checks are recorded as evidence only. Every criterion and score is unchanged. The assessment bytes remain the historical theta-zero 40.3 object; the angle-dependent family is not assigned that score. Actual tuned critical-domain conditioning and the theta Ward-interface control remain open."
       },
       "previous_current_pr_record": {
         "number": 166,
-        "title": "B08: complete complex response and electric determinant bounds",
+        "title": "B08: integer vacuum angle and complete source bounds",
         "head_ref": "work/149-joint-rg-defect-20261126",
-        "head_sha": "5371741ae9c1fc0c6da54cfcb4a35340a5a99347",
+        "head_sha": "8aa70aa87d62f6865a695b447ff0f06bfc653c53",
         "base_ref": "main",
-        "role": "New reviewed bounded B08 continuation at science ce484408d3e157644ee381843ac26c27d084bafb, with evidence-only ledger 5371741ae9c1fc0c6da54cfcb4a35340a5a99347. Polynomial complete physical complex coupling and mixed responses hold on the full signed mass cap; an electric determinant/Wronskian inequality and complete auxiliary counterexamples preserve the missing actual tuning obligations. All 75 original criteria, 80 atomic gates and route records are unchanged; 15 evidence records are appended to the previous 670. Accepted Wilson score remains 403/10 = 40.3; native totals stay 25/26. Target 40.4 is not proved. This is the head before coordination publication; the previous PR row is retained in assessment_refresh."
+        "role": "Reviewed vacuum-angle continuation at science 53e47dee5a33162463f244271b50302561c5b44d, with evidence-only ledger 8aa70aa87d62f6865a695b447ff0f06bfc653c53. The complete integer theta family is exactly periodic; new joint mass/coupling/theta bounds cover every original source coefficient, and the full Ward identity retains its distributional charge-interface term. Current determinant transport assumes an existing absolute margin. All 75 criteria, 80 atomic gates and route records are unchanged; 15 evidence records are appended to the previous 685. The historical theta-zero scores remain 25, 26, 403/10 = 40.3. The expanded theta family is unassessed, and target 40.35 is not established. This row pins the head before coordination publication; the previous row is retained in assessment_refresh."
       },
       "accounting_increment_rational": {
         "numerator": 0,
         "denominator": 1
       },
       "new_mathematical_increment_rational": {
-        "numerator": 0,
-        "denominator": 1
+        "numerator": 1,
+        "denominator": 50
       },
       "historical_assessment_scope": "Original theta-zero routes only.",
       "expanded_theta_family_assessment": "unassessed",
-      "scope": "New bounded analytic results and separately reviewed exact finite checks are recorded as evidence only. Every criterion and score is unchanged. The assessment bytes remain the historical theta-zero 40.3 object; the angle-dependent family is not assigned that score. Actual tuned critical-domain conditioning and the theta Ward-interface control remain open."
+      "scope": "Only the separately reviewed absolute physical calibration earns new credit. Actual-domain sufficiency remains in B08.2.2.2. Original B08 remains open. The full theta-interface bounds retain their finite-regulator coefficientwise scope and do not supply the missing renormalized hierarchy or interacting continuum theta identification."
     },
     "previous_current_pr_record": {
       "number": 166,
-      "title": "B08: integer vacuum angle and complete source bounds",
+      "title": "B08: absolute determinant calibration and reviewed Wilson 40.32",
       "head_ref": "work/149-joint-rg-defect-20261126",
-      "head_sha": "8aa70aa87d62f6865a695b447ff0f06bfc653c53",
+      "head_sha": "4d438d26146963082941caa14ed1f51dfdb09a10",
       "base_ref": "main",
-      "role": "Reviewed vacuum-angle continuation at science 53e47dee5a33162463f244271b50302561c5b44d, with evidence-only ledger 8aa70aa87d62f6865a695b447ff0f06bfc653c53. The complete integer theta family is exactly periodic; new joint mass/coupling/theta bounds cover every original source coefficient, and the full Ward identity retains its distributional charge-interface term. Current determinant transport assumes an existing absolute margin. All 75 criteria, 80 atomic gates and route records are unchanged; 15 evidence records are appended to the previous 685. The historical theta-zero scores remain 25, 26, 403/10 = 40.3. The expanded theta family is unassessed, and target 40.35 is not established. This row pins the head before coordination publication; the previous row is retained in assessment_refresh."
+      "role": "The complete theta-zero determinant calibration at science 5e00d7b396f2292603f10d290053175e56e2f2a2 and reviewed evidence application at 4d438d26146963082941caa14ed1f51dfdb09a10 complete only Wilson B08.2.2.1 for 1/50. Map 1.3.0 preserves all original parent requirements and total100; old evidence alone remains403/10=40.3, and the new proof gives1008/25=40.32. Native scores stay25/26. All700 prior evidence records remain and17 scoped records are appended. The same packet proves complete finite-regulator theta-interface variation and coefficientwise source bounds without separate theta-zero credit. Actual tuned-domain conditioning, residual, trajectory and general-theta construction remain open. This row pins the actual evidence head before provenance publication; the previous row is preserved in assessment_refresh."
     },
     "accounting_increment_rational": {
       "numerator": 0,
       "denominator": 1
     },
     "new_mathematical_increment_rational": {
-      "numerator": 1,
-      "denominator": 50
+      "numerator": 0,
+      "denominator": 1
     },
     "historical_assessment_scope": "Original theta-zero routes only.",
     "expanded_theta_family_assessment": "unassessed",
-    "scope": "Only the separately reviewed absolute physical calibration earns new credit. Actual-domain sufficiency remains in B08.2.2.2. Original B08 remains open. The full theta-interface bounds retain their finite-regulator coefficientwise scope and do not supply the missing renormalized hierarchy or interacting continuum theta identification."
+    "scope": "New bounded evidence, no newly completed gate. All original status records and exact assessment bytes are preserved."
   }
 }

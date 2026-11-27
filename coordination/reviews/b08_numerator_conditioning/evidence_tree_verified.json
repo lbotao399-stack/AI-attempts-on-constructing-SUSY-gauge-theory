@@ -1,0 +1,12 @@
+{
+  "verified": true,
+  "commit": "7fd92afcab8636190846287b24fc88d8d291c4bd",
+  "tree_sha": "4543fecc29fe304a64ec862ea65dc26be3b8c5f9",
+  "parent_commit": "f8a66b7bac4860f046683220c4a23f2fb3bf5db2",
+  "changed_entries": 5,
+  "prior_blob_count": 1946,
+  "unchanged_blobs": 1941,
+  "all_expected_hashes_match": true,
+  "assessment_blob": "efe7d86769937538b82d1cd830a215503d104969",
+  "blob_count": 1946
+}

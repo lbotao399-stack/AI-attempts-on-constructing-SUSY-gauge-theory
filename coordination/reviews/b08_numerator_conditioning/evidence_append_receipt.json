@@ -1,0 +1,12 @@
+{
+  "input_commit": "30810e06fc34b9fec1fdde22d1fe6f96723cf292",
+  "science_commit": "f8a66b7bac4860f046683220c4a23f2fb3bf5db2",
+  "prior_evidence_records": 717,
+  "appended_evidence_records": 16,
+  "all_previous_evidence_preserved": true,
+  "all_route_records_unchanged": true,
+  "all_criteria_weights_and_map_metadata_unchanged": true,
+  "exact_reconstruction_of_input_ledger": true,
+  "additional_credit": "0",
+  "headline_score": "1008/25 = 40.32"
+}
