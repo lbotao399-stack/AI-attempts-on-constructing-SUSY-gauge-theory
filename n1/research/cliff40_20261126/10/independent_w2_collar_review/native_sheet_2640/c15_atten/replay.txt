@@ -1,0 +1,2 @@
+PASS shared-tag exact incidence and multiplicity, native Wilson conditional Kbar floor, both weighted odds bounds
+PASS true event-conditioned marked/temporal attenuation, strict upper on both native event weights 11170.083318338733

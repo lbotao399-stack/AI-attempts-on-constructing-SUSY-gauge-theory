@@ -1,0 +1,7 @@
+{
+  "status": "PASS_NUMERIC_NATIVE_STATIC_LOCAL_SANITY",
+  "paired_skew_max_error": 1.5700924586837752e-16,
+  "static_native_P_frobenius_sq": 1944.0,
+  "static_true_three_to_one_norm2_ratio": 7.216447768665639,
+  "actual_global_normalized_Gram": false
+}

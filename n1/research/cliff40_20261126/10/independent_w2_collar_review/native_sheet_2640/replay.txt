@@ -1,0 +1,11 @@
+python3 -I -B -W error b08_tube/check.py | diff -u b08_tube/check.json -
+python3 -I -B -W error b08_tube/geometry.py | diff -u b08_tube/geometry.txt -
+python3 -I -B -W error c15_odds/verify_c15_pair_wilson_marginal_odds.py | diff -u c15_odds/replay.txt -
+python3 -I -B -W error c15_atten/verify_c15_native_q4_event_atten.py | diff -u c15_atten/replay.txt -
+python3 -I -B -W error e07_gram/check.py ../native_seams_2547/legacy/ward_sample.py | diff -u e07_gram/receipt.json -
+With NumPy/SciPy:
+(cd b08_schur; OPENBLAS_NUM_THREADS=1 python -B -W error w.py; OPENBLAS_NUM_THREADS=1 python -B -W error schur.py 1/2116 1/2114)
+(cd b08_intermediate; OPENBLAS_NUM_THREADS=1 python -B -W error mid.py 1/345 1/351)
+(cd c14_compact; for cap in "full" 47/50; do if [ "$cap" = full ]; then OPENBLAS_NUM_THREADS=1 python -B -W error e07_three_haar_cubature36.py ../../native_seams_2547/legacy 2; else OPENBLAS_NUM_THREADS=1 python -B -W error e07_three_haar_cubature36.py ../../native_seams_2547/legacy 2 "$cap"; fi; done)
+OPENBLAS_NUM_THREADS=1 python -I -B -W error e07_lowband/check.py ../native_seams_2547/legacy/ward_sample.py | diff -u e07_lowband/receipt.json -
+For C16, follow c16_l01/NATIVE48_LADDER_CORE_L01_TRACE.md. Generated binary intentionally omitted; trace_replay.json is independently regenerated.

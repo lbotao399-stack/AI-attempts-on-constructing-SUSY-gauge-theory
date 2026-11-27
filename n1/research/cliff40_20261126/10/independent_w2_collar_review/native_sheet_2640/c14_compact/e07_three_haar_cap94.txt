@@ -1,0 +1,48 @@
+support spectral norm 0.26196250940878835
+raw I moments [0.002380396344231899, 0.004612809386590298, 0.00656458785937191, 0.00813152079661861, 0.009246912932990972, 0.009885552961680172] [1.0, 0.9689162474492768, 0.9394427345344202, 0.9114626862380752, 0.8848702150283405, 0.8595690802679339]
+positive Haar cap p0,r0>= 0.94 single bare Wilson tilted mass 0.8777597592665369 uniform pre-normalized moment error 6.565139347890742e-66
+3 radial nodes and positive mass [(0.9927521299826205, 0.36850333936041574), (0.9727681322860245, 0.46762789486798195), (0.9485906482784564, 0.1638687657716023)] max EXACT moment residual 4.2473796127211676e-36
+radial coefficient amplification 1357/16 full finite moment replacement cap <1e-17 by bounded Dirac/cofactor
+verified repair-negative retained bins 72 [2, 3, 4, 8, 9, 10, 13, 14, 15, 19, 20, 21, 25, 26, 27, 31, 32, 33, 37, 38, 39, 43, 44, 45, 49, 50, 51, 55, 56, 57, 61, 62, 63, 67, 68, 69, 73, 74, 75, 79, 80, 81, 85, 86, 87, 91, 92, 93, 97, 98, 99, 103, 104, 105, 109, 110, 111, 115, 116, 117, 121, 122, 123, 127, 128, 129, 133, 134, 135, 139, 140, 141]
+native low marked bin 2 normalized positive repair coefficient 0.005138705916431799 relative-to-original ratio 0.008704134406537936
+native low marked bin 3 normalized positive repair coefficient 0.009598624464032186 relative-to-original ratio 0.025496525636248327
+native low marked bin 4 normalized positive repair coefficient 0.0030678533832795485 relative-to-original ratio 0.014341972368903097
+raw spatial spin all error at absolute spectral coefficient cap 1e-26: 2.368435106088e-09
+proposed nodes [('0', '-1/4'), ('0', '-1/8'), ('1/8', '-7/8'), ('1/8', '-3/4'), ('7/8', '-3/8'), ('7/8', '0'), ('7/8', '1/8'), ('7/8', '3/8'), ('1', '0')]
+completed q row 0
+completed q row 1
+completed q row 2
+completed q row 3
+completed q row 4
+completed q row 5
+completed q row 6
+completed q row 7
+completed q row 8
+physical full/sep raw Q Pf diff and max rhs/source [-8.45667547e-14  2.33327480e-03 -8.45870688e-14  2.33327400e-03
+  2.03141071e-17  6.24169410e-17  7.94811713e-10] max [9.75643927e-01 4.62869543e-03 1.85881143e-01 9.96663490e-01
+ 6.28950610e-11 2.33318440e-05 6.23160329e-02] nodes 36 36
+full actual three-link ratio center -3.624380408251288e-11 interval -4.0738759406926585e-11 -3.1748851098058703e-11
+separated local contrast center -3.625252269595211e-11 interval -4.0747479553807275e-11 -3.1757568178058065e-11
+global within tested fiber actual signed connector cap 8.998628455748572e-12 8.98119122886852e-12 true uncut Z 0.0023332741915076667 0.002333275406151553
+uncertainties N,Z 1.0487941238776943e-14 6.073219432589359e-10
+original AP cap probability within named fiber 0.7729080551970419
+real 29.80
+user 28.91
+sys 0.87
+           294764544  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               49501  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                6283  involuntary context switches
+        641448380036  instructions retired
+        129103355749  cycles elapsed
+           158728984  peak memory footprint

@@ -1,0 +1,1 @@
+native quaternion center symmetry, actual generic full-SU2 tube links, and retained source clover profile: PASS

@@ -1,0 +1,30 @@
+{
+  "r": "2/125",
+  "tube_Haar_log10": -167577.15617841034,
+  "full_sheet_individual_variables": 46656,
+  "normalized_secondary_bound": 8.957861013173645,
+  "D_hi_over_chart": -7.542138986826356,
+  "rows": [
+    {
+      "m": "-1/26873856",
+      "D_base": -17.000004582150073,
+      "P_base": 2.9977348344445844e-07,
+      "absolute_P_drift_upper": 2.3156361189211592e-07,
+      "conditional_P_interval": [
+        6.82098715523425e-08,
+        5.313370953365744e-07
+      ]
+    },
+    {
+      "m": "-1/80621568",
+      "D_base": -17.000000786643515,
+      "P_base": -1.9637186600897553e-07,
+      "absolute_P_drift_upper": 1.5220679032654487e-07,
+      "conditional_P_interval": [
+        -3.485786563355204e-07,
+        -4.416507568243065e-08
+      ]
+    }
+  ],
+  "ambient_claim": false
+}

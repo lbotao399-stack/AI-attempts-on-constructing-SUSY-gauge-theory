@@ -1,0 +1,24 @@
+# Native two-link event-specific Kbar upper using marked and temporal pair attenuation
+
+Use the actual neighboring q,r, N6→2 AP, same fixed marked V and gauge-averaged complete labels as c15_native_pair_event_k2.md (713c20a501e2e1881a890d088e5a543bcb8f499489031070848b77d118c75491) and c15_native_q4_upper.md (7ec4972f2dfb0e285e67da7103cf92a38933ad6bb64f4546a0a90ae63f48fe84), all original pins there. Wilson β=8 independent of z=log2, m=−1/2592. Denote ν the true coupled W-only angular probability and A the event both absolute real traces ≤1/4. No ambient seven-star inference.
+
+**Tighter positive black-site envelope.** The same Wick circuit argument bounds pointwise per genuine complete tag by the scalar graph with the INDIVIDUAL edge couplings λ_e=z||M_e||, not all λ_e substituted by 2z. Integrate the native eight black Haar centers first. Their local field radii satisfy s≤8z hence s²/4<8. Exact directed interval arithmetic on 8192 intervals of u=s²/4, checking Bessel upper at the right and exponential lower at the left, verifies
+   Z(s) ≤ exp(.229 + .085 s²)
+throughout their full local support. The integral is therefore at most exp(8·.229+.085 Σ_e λ_e²) times a positive scalar white graph. Only in the off-diagonal graph replace all λ_eλ_f by (2z)²; scalar positivity permits this. The resulting graph remains the exact K8-minus-matching topology with c≤4·.085(2z)²<.654. Use prior common 4D Gaussian radial representation at rational .654, same certified 256×3072 outward mesh and tail. The same mesh yields white integral <9.597; times exp(8·.229+32·.085(2z)²)<1164 gives combined upper U=11171 (actual directed witness 11170.083319). The uniform original Kbar upper falls by >48× relative to 546000, before any native norm information. At no point does the reference replace correlated white radii by independent radii.
+
+**True attenuation before original tag marginal.** At the actual flat anchor (q,r)=(T,T), all eight temporal bidirected pairs and two genuine marked spatial pairs have norm sqrt(2). More precisely when the two original orthogonal terms are O1,O2, their relative O1^T O2 at anchor is skew (quarter-turn right for temporal or left for marked). At arbitrary fine q,r the same positive label pair satisfies
+ ||M_e||² = 2+2 λ_max(sym(O1^TO2))
+        ≤ 2+2(||pred_f−W_f^0||+||pred_b−W_b^0||).
+This uses exact original predictors before bond marginal and operator distance under left/right unit multiplication, not replacing random norm by norm of expected predictor. Define D=Σ over these 10 pairs (4−||M_e||²)∈[0,40]. For actual H4 wiring, all the other normalized degrees remain dominated as above, so Kbar≤U E_native_tags exp(−.085 z² D) for every q,r, even across branches. For 0≤D≤40 the exact convex secant gives exp(−.085 z² D)≤1−D/50 since exp(40·.085 z²)>5. This expectation may therefore use lower mean deficit without assuming independent pair norms.
+
+Use the predecessor's exact axial region C^c, excluding only the true two-link chord box C with ν(C)<10^−30. On C^c, for genuine fallback labels expected predictor distance equals the weighted mean chord cost; for Best the deterministic normalized connector uses ≤sqrt(2) times the same weighted cost. Count the EXACT original path incidence only for the 20 directed labels in these special pairs; all 43-box roots, axis permutations, quantized offset multiplicities and actual global shared tags retained. The same rational path census gives F_sp=212805522622/67292260083 and N_sp=3940570125338/605630340747 (sum of true route hit probabilities and expected visit multiplicities). It follows
+ E_tags D ≥20−2 sqrt(2) Σ_e min(2F_e,N_e,q d_q+N_e,r d_r)
+on the actual axial domain. Thus it exceeds 2.1 on A^c, which lies entirely there. On A\C (true Wilson mass>.2624), earlier E_ν d_i²≤3/40 and Cauchy give average deficit >10.1. On C use D≥0, so conditional mean deficit >10 over all A. These estimates condition on true q,r/W and preserve original common labels; no factorization by individual edge.
+
+**Separate actual bounds and remaining scope.** Integrating the secant with those native marks gives
+ E_ν[Kbar|A] < 8937,      E_ν[Kbar|A^c] < 10702.
+Use prior actual event lower numerators, full Pf ratio .78 to 25/24, and normalize each against its matching complement bound, not a second surrogate denominator. This gives
+     2^-12 < Pr_native(A) < 1−2^-24.
+Both event uppers use genuinely different native path/marginal information, yet the overall odds are still weak. No claim of computing the exact joint event-conditioned Kbar or a seven-star mass/sign. Nonuniform scalar white correlations and original higher orientation moments remain genuine sources of slack. No sampling/GPU/publish.
+
+Replay python3 -I -B verify_c15_native_q4_event_atten.py. It replays exact black envelope/white geometric integration and uses the original exact route census file by SHA before checking all deficit and probability inequalities.

@@ -1,0 +1,2 @@
+exact true coupled-W one-column complement 0.08287462841133615 0.08334643554491418
+PASS actual weighted neighboring probability .0056 < p < 1−.000085

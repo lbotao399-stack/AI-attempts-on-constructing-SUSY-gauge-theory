@@ -393,3 +393,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [Full original finite AP adjacent-row lower](native_global_trial_2635/README.md): E07 nonlocalized analytic G1,row>1e-8866 under full physical finite ensemble (target 1e-187 remains unmet); genuine C14 three-link conditional; B08 actual regulator transition obstruction; C15 weighted pair moments; real C16 scalar far block.
 
 - [Strictly negative endpoints for native B08 conditional root](native_negative_2637/README.md): true original noncommuting marked normalizer circle family, D<-16.5 across negative bracket, unique P root near -2.22222e-8; not full Haar. Also provides complete independently verified C14 three-link stdout.
+
+- [Original noncommuting sheet, cap complement and matched cut evidence](native_sheet_2640/README.md): B08 true full dimensional radius .016 on one whole marked sheet with D-safe negative bracket, isolated native normalization pole; C14 cap+complement strict on true fiber; C15 coupled odds; C16 actual directed far bound; E07 three-body band. No full physical milestone.

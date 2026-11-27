@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "full_native_one_slice_Fock_modes": 1296,
+  "native_pair_matrix_Frobenius_sq": 1944,
+  "uniform_three_to_one_output_norm2_lower": "963/614656",
+  "actual_orthogonal_physical_output_fock_particles": 3,
+  "exact_per_link_Peter_Weyl_n_max": 25,
+  "relative_gram_data_needed": [
+    "I=\u222bv_W||P3F\u03c6||\u00b2",
+    "D=\u3008P3F\u03c6,K^-1 P3F\u03c6\u3009",
+    "m=\u3008\u03c6,X\u03c6\u3009"
+  ],
+  "variance_gain_to_replace_old_floor_log10": "1735.8",
+  "actual_normalized_gram_evaluated": false,
+  "global_target_proven": false
+}
