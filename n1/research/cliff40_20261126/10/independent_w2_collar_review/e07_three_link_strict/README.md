@@ -1,0 +1,4 @@
+# Fixed native 3-link Haar test
+Use "python -B -W error e07_three_link_radau_strict.py native 1" and then "2" in the same folder. Both original exterior replays were independently run by the reviewing process, warning-strict, in ~66 CPU seconds per exterior on Apple arm64. Frozen source names and native SHA-256 pins are in the helper. Optional second backend is the OpenBLAS script. Run "python -B -W error e07_compare_runtimes.py" to check all archived comparison values. Status-flag minimal reproducer and operands mentioned in the runtime note are investigative material, not required for verifying the three-link result.
+
+Scope: original conditional signed mark at two fixed exteriors only. Gross signs opposite; standalone third-link increment has no certified sign and no remaining-exterior tail claim. No production jobs, native stochastic samples, or scoring credit.
