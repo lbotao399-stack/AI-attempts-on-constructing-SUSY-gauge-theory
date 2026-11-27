@@ -1,0 +1,33 @@
+{
+  "input_commit": "c8445b5a2f305f4a6599b312748db00fc878ce47",
+  "science_commit": "deedd063a2ae0dec8ce26feb6a41ccf8dbd15fe8",
+  "evidence_commit": "e7333ced5c514b019e4473d0e218d16433e60652",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root",
+  "runs": [
+    {
+      "command": "python3 -I -B coordination/manage.py check",
+      "exit_code": 0,
+      "output": "Coordination check passed: 19 tasks, 22 PR snapshots, pinned assessment intact. No scientific proof certification.\n",
+      "unit_test_count": null
+    },
+    {
+      "command": "python3 -I -B coordination/test_manage.py",
+      "exit_code": 0,
+      "output": "..........\n----------------------------------------------------------------------\nRan 10 tests in 0.004s\n\nOK\n",
+      "unit_test_count": 10
+    },
+    {
+      "command": "python3 -I -B n1/milestones/manage.py check",
+      "exit_code": 0,
+      "output": "{\"valid\": true, \"milestones\": 75, \"total_points\": 100, \"route_scores\": {\"native_original\": 25, \"native_corners\": 26, \"wilson_majorana\": 40.32}, \"main_only_route_scores\": {\"native_original\": 20, \"native_corners\": 21, \"wilson_majorana\": 0}, \"headline\": 40.32, \"cross_route_coverage\": 40.32, \"atomic_gates\": 81, \"assessment_state\": \"reviewed\"}\n",
+      "unit_test_count": null
+    }
+  ],
+  "additional_completed_suite": {
+    "command": "python3 -I -B n1/milestones/test_refined_scoring.py",
+    "exit_code": 0,
+    "tests": 7
+  },
+  "historical_suite_result": "Two historical milestone snapshot suites retain the exact same failed test names and exit codes as the verified input; see legacy_test_baseline_comparison.json. They are not reported as passing.",
+  "scientific_proof_boundary": "These are metadata consistency checks; they add no mathematical check count or completion credit."
+}

@@ -1,0 +1,13 @@
+{
+  "input_commit": "c8445b5a2f305f4a6599b312748db00fc878ce47",
+  "science_commit": "deedd063a2ae0dec8ce26feb6a41ccf8dbd15fe8",
+  "evidence_commit": "e7333ced5c514b019e4473d0e218d16433e60652",
+  "observed_main": "61b897890d484965342668166e09c36be137a77f",
+  "assessment_blob": "efe7d86769937538b82d1cd830a215503d104969",
+  "score_unchanged": true,
+  "tasks_unchanged": true,
+  "all_other_pr_records_unchanged": true,
+  "complete_original_project_reconstruction": true,
+  "prior_discussion_bytes_preserved_as_prefix": 310253,
+  "preserved_pr_count": 22
+}

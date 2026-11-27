@@ -3496,3 +3496,70 @@ efe7d86769937538b82d1cd830a215503d104969. Map 1.3.0 Wilson 1008/25=40.32 and nat
 Requested 40.33 is not established. Original B08 remains open: actual tuned-domain
 normalization/conditioning, sufficient original physical Ward residual and a
 compatible interacting trajectory are still missing.
+
+
+## 2026-11-28 — Original-normalized negative-mass sources and uniform complete currents
+
+Human operator: Li Botao. Coordinator: ChatGPT, GPT-6 Astra Pro, `/root`.
+Asia/Shanghai. Existing Issue149 / cliff40-15, original Wilson B08/C14.
+The user authorized continuation and submission toward 40.35. Original
+criteria and the complete physical problem remain. The [reviewed proof
+packet](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/deedd063a2ae0dec8ce26feb6a41ccf8dbd15fe8/n1/research/cliff40_20261126/15/b08_integrated_kinetic_20261128/README.md) records component
+authorship, distinct internal AI reviewers, shared inputs and exact scope.
+
+The original absolute-minor probability theorem and the complete Pfaffian
+addition identity now control the kinetic comparison after division by the
+original signed partition. All coordinate minors and all source degrees are
+retained. An adjustable threshold and the full thermal eigenvalue count give
+the interval -1/[1000N(log N)^(1/4)] <= m <= 0 and the explicit vacuum cost
+error 2N^3462 exp[-N^2 sqrt(log N)/8], under the displayed finite admission
+conditions. Those conditions hold for all sufficiently large required periods
+on each fixed family g_N^2=K_0/log N. The complete source good contribution,
+all output dimensions and the finite complex-theta restrictions remain.
+
+A direct source Cauchy--Binet expansion uses the same exact original-minor
+bound without a kinetic-rank cost. It gives every coefficient and the complete
+exterior norm on -g_N^2/292559545958400 <= m <= 0. For the unchanged fixed
+physical bounded-row family, each positive degree has the explicit
+(log N/N)^k bound and the full exponentially small correction. This controls
+the original signed-normalized functional. Additional physical composite
+rescalings and growing output families retain their actual budgets.
+
+For every original plaquette, the complete kinetic matrix obeys
+1-(tr_2 U_p/2)^2 <= 16N^5 lambda_5(K). All four outputs of each complete
+clover current remain. The uniform Gram bound gives an original-normalized
+integral at every nonnegative mass, including zero, requiring only inverse
+moments one and two independently of the finite current count. The fixed
+side-three cube suffices for that estimate. All mixed raw tags, N powers,
+local-density factors, source rescalings and negative-mass losses remain.
+
+An exact original compact Wilson field also has a negative Pfaffian crossing
+where the kinetic majorant stays positive. Every other Fourier factor remains
+and is evaluated. The pointwise ratio has infinite Haar essential supremum
+for each specified negative mass on odd admitted periods. This establishes
+an actual-regulator obstruction while remaining consistent with the positive
+gauge-integrated results above.
+
+Three primary programs pass 95 grouped exact checks (17+41+37). Complete
+source-subset counts, physical matrix dimensions and reviewer replays are
+not additional checks. Arbitrary-period probability and analytic conclusions
+come from the written proofs and pinned inputs, not finite checking. All
+components have distinct internal AI analytic review with prior contributions
+disclosed; no external human refereeing or formal verification is asserted.
+
+Actual science: deedd063a2ae0dec8ce26feb6a41ccf8dbd15fe8. Evidence ledger: e7333ced5c514b019e4473d0e218d16433e60652.
+All 2048 input blobs are inherited by the 34-file science addition. The
+evidence commit changes exactly five metadata files. All 753 prior evidence
+records and 252 route records are preserved; 16 references are appended.
+Both assessment copies retain blob efe7d86769937538b82d1cd830a215503d104969. The independently
+reviewed actual objects and exact reconstruction checks are recorded in
+coordination/reviews/b08_integrated_kinetic_20261128/.
+
+Map 1.3.0; Wilson 1008/25=40.32; native 25 and 26; new credit zero. Requested
+40.35 is not established. The next unchanged B08 leaf has weight 2/25 and
+would give 40.40, but its actual tuned-domain requirement is still unproved.
+C14 still needs the complete physical source and composite bounds on a domain
+containing the interacting critical trajectory. E07 still needs the complete
+physically normalized regulator defect to vanish or have the required signed
+cancellation. The physical Ward residual and compatible interacting trajectory
+remain open. General theta remains unassessed.

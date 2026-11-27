@@ -1,0 +1,163 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/physical_current",
+  "human_operator": "Li Botao",
+  "date": "2026-11-28",
+  "timezone": "Asia/Shanghai",
+  "scope": "Independent publication metadata and preservation review of the actual immutable science and evidence objects; not certification of a later provenance commit or branch update.",
+  "prior_contributions": "The reviewer authored the complete-current theorem and the averaging finite verifier. This audit does not independently accept the reviewer's mathematics. Distinct component analytic reviews and their attributions remain in the frozen science packet.",
+  "actual_objects": {
+    "input": {
+      "commit": "c8445b5a2f305f4a6599b312748db00fc878ce47",
+      "tree": "afd34390c83f5ede7ad2a4e407c534a618387d8d",
+      "blobs": 2048
+    },
+    "science": {
+      "commit": "deedd063a2ae0dec8ce26feb6a41ccf8dbd15fe8",
+      "tree": "f0951ace089190e67a758e6538deab473dc953e8",
+      "parent": "c8445b5a2f305f4a6599b312748db00fc878ce47",
+      "blobs": 2082,
+      "unchanged_input_blobs": 2048,
+      "added_blobs": 34
+    },
+    "evidence": {
+      "commit": "e7333ced5c514b019e4473d0e218d16433e60652",
+      "tree": "a87f9cf8f467556faf7e83fcced6496956717d7b",
+      "parent": "deedd063a2ae0dec8ce26feb6a41ccf8dbd15fe8",
+      "blobs": 2082,
+      "changed_blobs": {
+        "README.md": "1fdca3583fea8f4f5d104b2508dbc480a45fe01d",
+        "n1/README.md": "d34da32930994ad3df33d75bf0ad56b04a0733d9",
+        "n1/milestones/README.md": "7a3333742c8d4258a7b80f9fdc1874a4367452ae",
+        "n1/milestones/catalog.md": "967e3f5a2edf646a2e585e60b5a535480eeb288d",
+        "n1/milestones/ledger.json": "263379052de7b2c03ce39afdf33997628013fb37"
+      },
+      "unchanged_science_blobs": 2077,
+      "new_paths": [],
+      "deleted_paths": []
+    }
+  },
+  "independent_retrieval": "Reviewer independently fetched all three complete nontruncated GitHub Git trees and both new Git commit objects via the connected GitHub GET tool. All 34 published science blobs were independently matched to the prepared bytes. All 16 new evidence references match those immutable blobs.",
+  "preservation": {
+    "exact_input_ledger_reconstructed": true,
+    "previous_global_evidence_objects_unchanged": 753,
+    "appended_global_evidence_objects": 16,
+    "total_global_evidence_objects": 769,
+    "all_252_entire_route_records_unchanged": true,
+    "all_previous_per_milestone_evidence_prefixes_preserved": true,
+    "all_75_original_milestones_and_81_atomic_gates_preserved": true,
+    "all_criteria_dependencies_weights_and_map_fields_unchanged": true,
+    "both_assessment_copies_byte_identical": true,
+    "assessment_blob": "efe7d86769937538b82d1cd830a215503d104969",
+    "tasks_blob_unchanged": "0e6ee676d6251e8d88ed59bc87d25c401012cfb4",
+    "original_entrypoint_text_reconstructed": true,
+    "allowed_ledger_changes": "Sixteen global and corresponding per-milestone evidence appends; one B08 input-note append; one zero-credit assessment-update append; current PR166 evidence pin refreshed. Reversing exactly these operations reconstructs the complete input ledger.",
+    "allowed_metadata_changes": "Five declared files only: the milestone ledger and its generated README/catalog, plus new root/n1 README sections. The previous README body is preserved with its former current heading relabeled previous."
+  },
+  "scientific_accounting": {
+    "map_version": "1.3.0",
+    "total_weight": 100,
+    "wilson_score": {
+      "numerator": 1008,
+      "denominator": 25
+    },
+    "native_original": 25,
+    "native_corners": 26,
+    "new_credit": 0,
+    "new_complete_route_atoms": [],
+    "requested_40p35_established": false,
+    "general_theta": "unassessed",
+    "primary_grouped_checks": 95,
+    "check_decomposition": [
+      17,
+      41,
+      37
+    ],
+    "fixtures_and_replays_not_extra_counts": true
+  },
+  "reference_roles_checked": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_integrated_kinetic_20261128/averaging/integrated_kinetic_comparison.md",
+      "blob": "fb840ddc90a090cc4927bc274df6c988542abd57",
+      "kind": "proof_note"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_integrated_kinetic_20261128/averaging/adaptive_mass_tube.md",
+      "blob": "d7f2f59cce8c6d20ec771432f551368a2d1e1c86",
+      "kind": "proof_note"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_integrated_kinetic_20261128/normalization/tunable_kinetic_threshold.md",
+      "blob": "255eb4c0baddfdf134abfa700e70ec28b2e71553",
+      "kind": "proof_note"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_integrated_kinetic_20261128/normalization/direct_negative_source_domain.md",
+      "blob": "0f97d359a178c0a4466ece9372da3a35f7a1d59c",
+      "kind": "proof_note"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_integrated_kinetic_20261128/physical_current/uniform_clover_current_bound.md",
+      "blob": "a291b039e16f9888bf2688dedbe6e8b5ff55ca81",
+      "kind": "proof_note"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_integrated_kinetic_20261128/normalization/original_wilson_kinetic_crossing.md",
+      "blob": "3024d8985ed7d6766d585f70365876999251c168",
+      "kind": "proof_note"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_integrated_kinetic_20261128/averaging/integrated_kinetic_comparison_certificate.json",
+      "blob": "f6406028f3ebd9b467f6221762ab0bdf526fbffb",
+      "kind": "exact_certificate"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_integrated_kinetic_20261128/physical_current/uniform_clover_current_certificate.json",
+      "blob": "bb43144357642f81cf70f04ff39b7cae79a993f9",
+      "kind": "exact_certificate"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_integrated_kinetic_20261128/normalization/original_wilson_kinetic_crossing_certificate.json",
+      "blob": "fffd3a939910ea159e0a5740dcad58ed491b39a4",
+      "kind": "exact_certificate"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_integrated_kinetic_20261128/normalization/reviews/integrated_kinetic_analytic_review.md",
+      "blob": "06793f5b2928f1f3f4744f481f873a5e0be8cfc3",
+      "kind": "scope_review"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_integrated_kinetic_20261128/review/adaptive_analytic_review.md",
+      "blob": "23d5023f9e2aebafb9673bef0a87bbef3ccb8ae9",
+      "kind": "scope_review"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_integrated_kinetic_20261128/review/direct_source_analytic_review.md",
+      "blob": "8f3c22fa9fb9599ae402b841e0fe0273d26a00d6",
+      "kind": "scope_review"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_integrated_kinetic_20261128/review/current_analytic_review.md",
+      "blob": "8b07134d60401b54e390c4ef40f638659dabb6f8",
+      "kind": "scope_review"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_integrated_kinetic_20261128/review/normalization_analytic_review.md",
+      "blob": "4471278b2b4b5339ed33ca6c5a538660f45b1c09",
+      "kind": "scope_review"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_integrated_kinetic_20261128/review/input_acceptance_audit.md",
+      "blob": "1d4e75942d894992e7ff1c1f16f5c0a6de5a880c",
+      "kind": "scope_review"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_integrated_kinetic_20261128/verification_manifest.json",
+      "blob": "01eeeef573842f9007f23e4369b0de990d028bd2",
+      "kind": "exact_certificate"
+    }
+  ],
+  "excluded_local_intermediate": "averaging/logarithmic_mass_tube.md is an obsolete unpublished intermediate explicitly excluded by prepare_science.py. It is not one of the 34 science blobs or 16 evidence references. The published replacement is averaging/adaptive_mass_tube.md.",
+  "decision": "Accept the two actual immutable objects for the stated bounded publication and preservation scope. No scientific gate closure or score increase is approved.",
+  "publication_boundary": "The branch update, current main observation, later coordination pin refresh, hosted CI and any future commit require their own actual outcomes. This snapshot claims none of them."
+}
+

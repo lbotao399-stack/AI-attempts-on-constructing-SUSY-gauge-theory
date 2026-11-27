@@ -1,0 +1,58 @@
+{
+  "input_commit": "c8445b5a2f305f4a6599b312748db00fc878ce47",
+  "candidate_evidence_commit": "e7333ced5c514b019e4473d0e218d16433e60652",
+  "same_failed_test_names_and_exit_codes_as_verified_input": true,
+  "reason": "Historical snapshot assertions expect earlier map/evidence states. Their code and assertions are unchanged. No failed test is relabeled as passed.",
+  "runs": [
+    {
+      "snapshot": "input",
+      "test_file": "test_running_domain_scoring.py",
+      "exit_code": 1,
+      "failure_names": [
+        "test_all_64_leaf_subsets_without_double_count (__main__.RunningDomainAccounting.test_all_64_leaf_subsets_without_double_count)",
+        "test_full_child_completion_requires_retained_parent_scope (__main__.RunningDomainAccounting.test_full_child_completion_requires_retained_parent_scope)",
+        "test_incomplete_leaves_are_zero_regardless_of_partial_parent (__main__.RunningDomainAccounting.test_incomplete_leaves_are_zero_regardless_of_partial_parent)",
+        "test_old_evidence_baseline_and_current_gate_counts (__main__.RunningDomainAccounting.test_old_evidence_baseline_and_current_gate_counts)",
+        "test_only_one_new_completed_tenth_yields_exact_40_3 (__main__.RunningDomainAccounting.test_only_one_new_completed_tenth_yields_exact_40_3)",
+        "test_preserve_all_prior_milestones_parts_and_evidence (__main__.RunningDomainAccounting.test_preserve_all_prior_milestones_parts_and_evidence)"
+      ],
+      "failure_count": 6,
+      "test_summary": "----------------------------------------------------------------------\nRan 8 tests in 0.581s\n\nFAILED (failures=6)"
+    },
+    {
+      "snapshot": "candidate",
+      "test_file": "test_running_domain_scoring.py",
+      "exit_code": 1,
+      "failure_names": [
+        "test_all_64_leaf_subsets_without_double_count (__main__.RunningDomainAccounting.test_all_64_leaf_subsets_without_double_count)",
+        "test_full_child_completion_requires_retained_parent_scope (__main__.RunningDomainAccounting.test_full_child_completion_requires_retained_parent_scope)",
+        "test_incomplete_leaves_are_zero_regardless_of_partial_parent (__main__.RunningDomainAccounting.test_incomplete_leaves_are_zero_regardless_of_partial_parent)",
+        "test_old_evidence_baseline_and_current_gate_counts (__main__.RunningDomainAccounting.test_old_evidence_baseline_and_current_gate_counts)",
+        "test_only_one_new_completed_tenth_yields_exact_40_3 (__main__.RunningDomainAccounting.test_only_one_new_completed_tenth_yields_exact_40_3)",
+        "test_preserve_all_prior_milestones_parts_and_evidence (__main__.RunningDomainAccounting.test_preserve_all_prior_milestones_parts_and_evidence)"
+      ],
+      "failure_count": 6,
+      "test_summary": "----------------------------------------------------------------------\nRan 8 tests in 0.524s\n\nFAILED (failures=6)"
+    },
+    {
+      "snapshot": "input",
+      "test_file": "test_absolute_anchor_scoring.py",
+      "exit_code": 1,
+      "failure_names": [
+        "test_all_prior_scientific_records_and_evidence_are_retained (__main__.AbsoluteAnchorAccounting.test_all_prior_scientific_records_and_evidence_are_retained)"
+      ],
+      "failure_count": 1,
+      "test_summary": "----------------------------------------------------------------------\nRan 8 tests in 3.286s\n\nFAILED (failures=1)"
+    },
+    {
+      "snapshot": "candidate",
+      "test_file": "test_absolute_anchor_scoring.py",
+      "exit_code": 1,
+      "failure_names": [
+        "test_all_prior_scientific_records_and_evidence_are_retained (__main__.AbsoluteAnchorAccounting.test_all_prior_scientific_records_and_evidence_are_retained)"
+      ],
+      "failure_count": 1,
+      "test_summary": "----------------------------------------------------------------------\nRan 8 tests in 2.819s\n\nFAILED (failures=1)"
+    }
+  ]
+}

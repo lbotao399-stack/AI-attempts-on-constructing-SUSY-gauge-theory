@@ -1,0 +1,16 @@
+{
+  "verified": true,
+  "parent_commit": "deedd063a2ae0dec8ce26feb6a41ccf8dbd15fe8",
+  "commit": "e7333ced5c514b019e4473d0e218d16433e60652",
+  "tree_sha": "a87f9cf8f467556faf7e83fcced6496956717d7b",
+  "changed_blobs": 5,
+  "preserved_other_blobs": 2077,
+  "blob_count": 2082,
+  "expected_changed_blobs": {
+    "n1/milestones/README.md": "7a3333742c8d4258a7b80f9fdc1874a4367452ae",
+    "n1/milestones/catalog.md": "967e3f5a2edf646a2e585e60b5a535480eeb288d",
+    "n1/milestones/ledger.json": "263379052de7b2c03ce39afdf33997628013fb37",
+    "README.md": "1fdca3583fea8f4f5d104b2508dbc480a45fe01d",
+    "n1/README.md": "d34da32930994ad3df33d75bf0ad56b04a0733d9"
+  }
+}

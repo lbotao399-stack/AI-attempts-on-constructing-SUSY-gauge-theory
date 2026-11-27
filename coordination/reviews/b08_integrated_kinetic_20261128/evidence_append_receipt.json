@@ -1,0 +1,15 @@
+{
+  "input_commit": "c8445b5a2f305f4a6599b312748db00fc878ce47",
+  "science_commit": "deedd063a2ae0dec8ce26feb6a41ccf8dbd15fe8",
+  "prior_evidence_records": 753,
+  "appended_evidence_records": 16,
+  "resulting_evidence_records": 769,
+  "preserved_route_records": 252,
+  "all_previous_evidence_preserved": true,
+  "all_route_records_unchanged": true,
+  "all_criteria_weights_and_map_metadata_unchanged": true,
+  "exact_reconstruction_of_input_ledger": true,
+  "additional_credit": "0",
+  "headline_score": "1008/25 = 40.32",
+  "target_40p35_established": false
+}
