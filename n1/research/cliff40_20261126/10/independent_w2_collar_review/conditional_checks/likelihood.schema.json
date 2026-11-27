@@ -1,0 +1,70 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "L",
+    "mode",
+    "observed",
+    "z",
+    "tag",
+    "p",
+    "p_target",
+    "invariant"
+  ],
+  "properties": {
+    "L": {
+      "type": "integer",
+      "minimum": 3
+    },
+    "mode": {
+      "enum": [
+        "full",
+        "su2_loop",
+        "adjoint_loop"
+      ]
+    },
+    "observed": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "z": {
+      "$ref": "#/$defs/rational"
+    },
+    "p": {
+      "$ref": "#/$defs/rational"
+    },
+    "p_target": {
+      "$ref": "#/$defs/rational"
+    },
+    "invariant": {
+      "type": "boolean",
+      "description": "True requires independent proof of the same marked joint law being invariant after fixing tags; never self-authorizes a physical claim."
+    },
+    "tag": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "support",
+        "sup",
+        "mean"
+      ],
+      "properties": {
+        "support": {
+          "const": "verified"
+        },
+        "sup": {
+          "$ref": "#/$defs/rational"
+        },
+        "mean": {
+          "$ref": "#/$defs/rational"
+        }
+      }
+    }
+  },
+  "$defs": {
+    "rational": {
+      "type": "string",
+      "pattern": "^[0-9]+(/[1-9][0-9]*)?$"
+    }
+  }
+}
