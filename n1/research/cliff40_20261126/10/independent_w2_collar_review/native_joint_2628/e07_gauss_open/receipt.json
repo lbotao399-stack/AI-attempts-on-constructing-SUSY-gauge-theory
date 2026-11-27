@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "history_chord_radius": "1/401734511064747568885490523085290650630550748445698208825344",
+  "uniform_native_conditional_untwisted_G1_row_lower": "1e-53",
+  "all_216_h_exactly_retained": true,
+  "independent_spatial_history_links": 3888,
+  "raw_physical_temporal_gauge_history_probability_lower": "1e-758000",
+  "positive_nonstatic_history_neighborhood": true,
+  "global_G1_claim": false
+}

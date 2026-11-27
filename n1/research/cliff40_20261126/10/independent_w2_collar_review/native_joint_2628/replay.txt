@@ -1,0 +1,7 @@
+(cd b08_pair; python3 -I -B -W error combine.py | diff -u summary.out -)
+python3 -I -B -W error b08_holonomy/check.py | diff -u b08_holonomy/check.json -
+python3 -I -B -W error e07_gauss_open/check.py ../native_fibres_2625/e07_full_gauss/receipt.json | diff -u e07_gauss_open/receipt.json -
+With NumPy/SciPy:
+(cd c14_joint; OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -B -W error e07_joint_quiet_t2_haar.py ../../native_seams_2547/legacy 2)
+(cd b08_pair; OPENBLAS_NUM_THREADS=1 python -B -W error bound.py > f.out; B08_REFLECTED=yes OPENBLAS_NUM_THREADS=1 python -B -W error bound.py > r.out; python3 -I -B -W error combine.py)
+OPENBLAS_NUM_THREADS=1 python -B -W error c15_root_pf/verify_c15_native_root_pf_integral.py

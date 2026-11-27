@@ -1,0 +1,3 @@
+residual 5693/3799912185593856 matrix projected inverse error 1.7846724268623647e-08
+ratio 0.9543886619480938 radius 4.4820438901061275e-06 imag 0.0
+PASS exact true half-angle lift, off-axis native cap, and full one-link positive conditional bounds

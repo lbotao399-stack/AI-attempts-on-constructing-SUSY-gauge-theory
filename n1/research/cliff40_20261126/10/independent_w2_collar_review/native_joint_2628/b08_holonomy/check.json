@@ -1,0 +1,15 @@
+{
+  "N": 36,
+  "Vs": 46656,
+  "all_but_anchor_holonomies": 46655,
+  "anchor_Haar_lo": "1/750",
+  "temporal_gauge_Haar_variables": 1632960,
+  "free_spatial_variables": 3639168,
+  "max_path_hops": 54,
+  "max_edge_uses": 23328,
+  "space_coefficient": 15116544,
+  "temporal_gap_display": 0.002852963129604227,
+  "accretive_lower_display": 1.3429025174763022e-09,
+  "raw_identity_all_holonomies": true,
+  "ambient_claim": false
+}

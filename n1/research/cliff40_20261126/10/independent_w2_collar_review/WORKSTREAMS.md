@@ -385,3 +385,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [Exact original covariance and independently replayed native cut data](native_covariance_2622/README.md): C14 two-slice true Pf nonfactorization, C15 497 exact original branch angles, C16 near-marked cut ranks, B08 full frozen Gaussian spectator trace, E07 real Gauss-cell carrier obstruction. No global ensemble sign.
 
 - [True AP conditional integration and full discrete cyclic control](native_fibres_2625/README.md): original B08 full two-link signs and zero-mass large Haar fiber; C14 partial block average; C15 full fourth moment and window; C16 full 32-spin discrete-only control; E07 all-216 Gauss conditional positive fixed history. No ambient acceptance.
+
+- [True joint native Haar and open nonstatic Gauss neighborhood](native_joint_2628/README.md): original C14 joint directed sign; B08 true reflected pooling and arbitrary nonanchor holonomy conditional; C15 off-axis full one-link probability; E07 true full-holonomy nonstatic positive neighborhoods. No ambient score.
