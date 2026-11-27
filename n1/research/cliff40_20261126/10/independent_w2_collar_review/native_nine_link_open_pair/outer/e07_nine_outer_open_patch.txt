@@ -1,0 +1,7 @@
+geometry exact 54 active Wilson plaquettes, 53 unmarked; source ports 4134 q absent True original exterior 5175 tree quotient 3880
+marked ordered AP plaquette (((5, 0, 0, 0), 0), ((0, 0, 0, 0), 3), ((5, 0, 0, 1), 0), ((5, 0, 0, 0), 3)) tree count 1295
+open chord r 1/100000000000000000000000000000 original base Green 38.22 P_rel upper 14179311.07195342 log joint Lipschitz 7283424.0
+safe Lipschitz N,D 377944691949366.5 103273934564931.27 radius drift 4e-15 1.04e-15
+throughout patches: t1 strictly > 2.4992939130423483e-12 and t2 strictly < -1.2002165217385878e-11
+each Haar >= (r^3/24)^3880; true uncut AP >= (r^3/24)^3880 * exp(-124416) * 480^-7776 > 10^-493064
+not whole exterior, paired union sign not claimed

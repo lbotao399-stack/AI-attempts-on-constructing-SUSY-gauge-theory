@@ -1,0 +1,1 @@
+Exact mass floor exponent (using e<3<10, 24<100, 480<1000): 493064

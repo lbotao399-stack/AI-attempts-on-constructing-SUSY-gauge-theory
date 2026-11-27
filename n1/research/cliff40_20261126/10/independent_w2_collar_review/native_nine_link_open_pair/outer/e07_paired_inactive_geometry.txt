@@ -1,0 +1,2 @@
+same exact inactive Wilson plaquette histogram [('1599760001/1600080001', 435), ('2559744035199840001/2560256009600160001', 2), ('2560255958400160001/2560256009600160001', 1294), ('1', 5991)] count 7722
+paired exact anchor map matches all 5184 fields, inverts 432 entirely exterior links, active plaquette scalars also match at base

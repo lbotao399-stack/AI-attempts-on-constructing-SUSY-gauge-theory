@@ -413,3 +413,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [Native four-leg, 471-link and temporal alias evidence](native_fourleg471_temporal_alias/README.md): real restricted body contraction, 471-link original positive conditional law, two strict temporal sign controls, and independent complete C-at-anchor replay.
 
 - [Independent original nine-Haar opposite exteriors](native_opposite_nine506_loop/README.md): reproducible same-law t1/t2 fixed exterior signs; native 506-link positive lift, first C16 loop and actual phase Gram.
+
+- [Native opposite neighborhoods and strict negative matched pair](native_nine_link_open_pair/README.md): source normalization, independent native tightened t2, and physical pairing with actual Wilson/Pf.

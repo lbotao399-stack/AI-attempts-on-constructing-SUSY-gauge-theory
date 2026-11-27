@@ -1,0 +1,6 @@
+original anchor raw t1/t2 absolute-bare N [9.895588184826267e-15, 5.326546694837251e-14] [-1.0440585835399849e-13, -5.758835757240368e-14]
+exact paired upper center/raw patch/normalized by CURRENT original t2 uncut marginal -4.322781343264818e-15 -3.5227805226147977e-15 -1.5316437054846253e-12 strict negative
+ratio restores original fixed Pf AND nearby inactive Wilson positive change, delta exponent 4.94208e-25 upper physical multiplier 1.0000020516250512
+matched uncut AP density relative signed bound is <-1e-12 on full paired literal open boxes; negative union mass magnitude >1e-623856 via literal mass
+even with independent broad bare bridge: paired raw maximum -2.277838815658576e-15 normalized -9.903647024602055e-13
+equivalent matched rooted-gauge boxes under coordinatewise residual Haar translations: negative AP signed mass magnitude >1e-504716
