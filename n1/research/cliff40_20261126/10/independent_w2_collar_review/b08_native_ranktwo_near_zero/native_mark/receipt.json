@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "scope": "already-certified exact rational original fixed-epsilon N6 split vacuum roots; no new solve",
+  "source0_magnetic_color2": [
+    "-754626/1392725",
+    "-462070/101970409",
+    "44891/51530825"
+  ],
+  "norm2_rounded": 0.2936055647267654,
+  "source0_field_identical_after_move": true,
+  "chart_chirality_cross_ratio_upper": "2/5",
+  "original_channels_1_0_0_source_B_fullchi_sink_C": {
+    "chiral_coefficients_unperturbed": [
+      1.515043452379562,
+      2.8976180771424676
+    ],
+    "raw_per_mode_abs_floor": "17/1000",
+    "normalized_phi_cofactor_trace_abs_over_kappa_floor": "17/500",
+    "AP_cover_period2_sign_source_to_t2": -1,
+    "row_perturbation_bound_rounded": 1.6816193241502742e-07
+  },
+  "separated_magnetic_BB_point_C_abs_over_kappa_floor": "1/5000",
+  "pins": {
+    "field": "15e090c165278ac72f795782d407a59e6a5e5efd8054828549b2a61b82e55190",
+    "certificate": "5ca5a538b4ca21a8db1e7262ebf011ab01abbd7ab4ea07a3c214ee876392919c",
+    "epsilon": "348c25d6e57eb1fe42a8bb3d84b5e84f1088968e946f77f86cfcb02171bf7c59"
+  },
+  "b08_ward_determinant": "UNKNOWN; only one actual atom projection"
+}
