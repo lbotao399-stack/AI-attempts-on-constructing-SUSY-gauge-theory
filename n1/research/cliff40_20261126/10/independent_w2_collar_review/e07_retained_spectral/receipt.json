@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "scope": "exact graph and direct Pf toy; no new solves or field sign beyond prior N6 certificate",
+  "native_N6": {
+    "point_refined_kept_dim": 7788,
+    "determinant_port_dim": 5196,
+    "hidden_center_plane_dim": 2592,
+    "right_slice_safe_floor": "5183/5184",
+    "uneliminated_reference_safe_floor": "1295/5184",
+    "prior_same_field_global_and_schur_floor": "5/7776"
+  },
+  "insufficient_inertia_probe": {
+    "probe": [
+      1,
+      1
+    ],
+    "unchanged_abs_det": 4,
+    "known_kramers_pair_pf": [
+      2,
+      -2
+    ]
+  }
+}

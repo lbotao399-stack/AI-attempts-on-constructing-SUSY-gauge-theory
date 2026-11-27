@@ -1,0 +1,91 @@
+{
+  "status": "PASS",
+  "scope": "original fixed normalized U700050, source origin0, no solve, raw response only",
+  "source_error_upper": 4.664044800000001e-09,
+  "input_sha256": {
+    "anchors": "7953ccdccd497f6a646e2db392fb6ec228658fe3aee83b815aa0b1506b1263d9",
+    "hermitian.py": "3acd0ccd95faa98a573c05b463e140453ea22a5877bffae565df560af04f0013",
+    "wilson_gauge.py": "fabb8375936d438db9a049852797ba37261e5b5bb55451ccdc4399c04bb8dc9e",
+    "ward_sample.py": "888cec547a95f981cd3a5c0354cffbf869ae9494aabff84e66dbe8b682046a5d"
+  },
+  "lambda_plus": [
+    0.23951927423422167,
+    0.24375050581871618
+  ],
+  "lambda_minus": [
+    0.23913740771017494,
+    0.24386367870883963
+  ],
+  "mixed_fro_squared": [
+    6.0261945349626506e-05,
+    6.026209017497621e-05
+  ],
+  "full_same_site_gauge_invariant_det_ratio": [
+    1.0010137958305843,
+    1.0010532061046755
+  ],
+  "invariant_trace_plus_over_minus": [
+    0.9999959908824997,
+    0.9999960681897301
+  ],
+  "fixed_adjoint_color_frame_pairs": [
+    {
+      "color_frame": 0,
+      "a": [
+        0.24036242120759402,
+        0.24036243053568368
+      ],
+      "b": [
+        0.24035166396683266,
+        0.24035167329492232
+      ],
+      "mixed_normalized_squared_ratio": [
+        1.529415027919219e-07,
+        1.5296297956119567e-07
+      ],
+      "determinant_ratio": [
+        1.0000003058830287,
+        1.0000003059259828
+      ]
+    },
+    {
+      "color_frame": 1,
+      "a": [
+        0.24125141846090978,
+        0.24125142778899944
+      ],
+      "b": [
+        0.24125529463900874,
+        0.2412553039670984
+      ],
+      "mixed_normalized_squared_ratio": [
+        1.19192284620871e-07,
+        1.1921117269403887e-07
+      ],
+      "determinant_ratio": [
+        1.0000002383845832,
+        1.0000002384223599
+      ]
+    },
+    {
+      "color_frame": 2,
+      "a": [
+        0.24235729560265074,
+        0.2423573049307404
+      ],
+      "b": [
+        0.24236705117802884,
+        0.2423670605061185
+      ],
+      "mixed_normalized_squared_ratio": [
+        2.6330287758189797e-07,
+        2.6333082857775297e-07
+      ],
+      "determinant_ratio": [
+        1.0000005266058243,
+        1.0000005266617267
+      ]
+    }
+  ],
+  "Pf_positivity": "same-field orientation from prior holonomy proof only; not full retained determinant or a signed law"
+}
