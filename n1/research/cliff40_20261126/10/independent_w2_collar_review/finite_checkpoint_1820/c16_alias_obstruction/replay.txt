@@ -1,0 +1,5 @@
+after False coarse spatial (1, 1, 0) base/next-time trace (-0.4800296994255527, -0.4800296994255527) (-0.8287754510109281, -0.8287754510109281)
+after False coarse spatial (1, 0, 1) base/next-time trace (-0.6128026099701978, -0.6128026099701978) (-0.6756127156425943, -0.6756127156425943)
+after True coarse spatial (1, 1, 0) base/next-time trace (-0.4800296994255527, -0.4800296994255527) (-0.8287754510109281, -0.8287754510109281)
+after True coarse spatial (1, 0, 1) base/next-time trace (-0.6128026099701978, -0.6128026099701978) (-0.6756127156425943, -0.6756127156425943)
+PASS opposite same-root winding traces, worst complement requires coverage > 1-1e-13 even if covered odds 0

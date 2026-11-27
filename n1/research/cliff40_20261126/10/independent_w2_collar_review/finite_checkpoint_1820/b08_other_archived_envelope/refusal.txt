@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/tmp/ward-env-810019.do3G2e/quartic.py", line 112, in <module>
+    if __name__=="__main__":print(json.dumps(main(*[Path(x).read_bytes() for x in sys.argv[1:]]),sort_keys=True))
+  File "/tmp/ward-env-810019.do3G2e/quartic.py", line 66, in main
+    if hashlib.sha256(p).hexdigest()!=PIV or hashlib.sha256(raw).hexdigest()!=PIN:raise ValueError("not the frozen 810019 m0 pivot/raw")
+ValueError: not the frozen 810019 m0 pivot/raw
+Traceback (most recent call last):
+  File "/tmp/ward-env-810019.do3G2e/quartic.py", line 112, in <module>
+    if __name__=="__main__":print(json.dumps(main(*[Path(x).read_bytes() for x in sys.argv[1:]]),sort_keys=True))
+  File "/tmp/ward-env-810019.do3G2e/quartic.py", line 66, in main
+    if hashlib.sha256(p).hexdigest()!=PIV or hashlib.sha256(raw).hexdigest()!=PIN:raise ValueError("not the frozen 810019 m0 pivot/raw")
+ValueError: not the frozen 810019 m0 pivot/raw

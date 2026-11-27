@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "native_spatial_touch": 4,
+  "source_real_gram": [
+    [
+      2.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      2.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      2.0
+    ]
+  ],
+  "conditional_retained_integral_lower": "1e-96",
+  "gaussian_local_update_rank_upper": 24,
+  "pinned_outside": "all other spatial links identity",
+  "actual_global_thermal_Z_certified": false
+}

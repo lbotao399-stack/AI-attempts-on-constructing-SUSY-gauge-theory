@@ -1,0 +1,12 @@
+# C16 exact directional winding alias criterion and obstruction on the actual exterior
+Scope and physical law: /tmp/susy-c16-two-exterior.BbW2Iz/proof.md; original N6→N2 conditional V=I all64 z=1, two actual 810019/AP/m=0 fields. Original Patch.lean L102–110,148–155 (axial/fallback), Block.lean L32–51,68–72. No ensemble.
+
+Fix one fallback axis order, root r and r'=r+6e_j when both are in the cover. Split the original path P_r(x) into prefix A_x through earlier axes, axis-j leg, and remaining suffix. Periodic lift makes the prefix unchanged after the root shift. The changed j-leg adds a left inverse of the six-step winding H_x along that line. Thus P_r'(x)=K_x^-1 P_r(x), K_x=A_x H_x A_x^-1. For the actual normalized fallback,
+  h_r'(x)=P_r(0)^-1 K_0 K_x^-1 P_r(x);
+it equals h_r(x) on all predictor support iff K_x=K_0 on that support. This is an exact test for aggregating whole posterior frame classes without changing their weights. The first-axis alias passes (no x-dependent prefix or earlier-coordinate winding); shifting a later root by a full period alone does not imply an alias.
+
+Replay uses exact dyadic products plus an integer sqrt enclosure to test second-axis root shifts for order (0,1,2,3) at exterior vertices e1+e2 and e1+e3. Compare x=0 and x=e0, both in native weighted support. Their normalized winding half-traces differ strictly, in both before and after fields. The corresponding K matrices cannot be equal because conjugation preserves trace. Therefore this proposed additional root group action is not a frame alias on either actual exterior vertex. No inference that some scalar predictor after averaging cannot coincidentally coincide, or no other label coincidences exist.
+
+A separate coverage obstruction for the current worst-complement certificate: for centered posterior weight p of covered classes, covered ratio upper a<1, and omitted-bound B=I exp(32), the mixture bound proves alt/center<1 only if p>(B-1)/(B-a). Both actual I>.16, so B>10^13. Even optimistically taking a=0, this method needs coverage >1-1e-13. Current known outside subgroup does not even certify a<1 because ten boundary labels remain uncertain there. This threshold is an obstruction to the present certificate, not a lower bound on true coverage or a statement that actual posterior ordering is intrinsically impossible. Major pruning must come from certifying much better complement odds, not merely adding more equivalent aliases.
+
+Replay /usr/bin/python3 -I -B check.py. No sampling/Git.
