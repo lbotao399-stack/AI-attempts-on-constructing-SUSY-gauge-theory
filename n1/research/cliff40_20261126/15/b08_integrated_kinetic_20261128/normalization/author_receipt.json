@@ -1,0 +1,49 @@
+{
+  "human_operator": "Li Botao",
+  "actual_ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "author": "/root/normalization",
+  "date": "2026-11-28",
+  "timezone": "Asia/Shanghai",
+  "task": "cliff40-15",
+  "issue": 149,
+  "route": "wilson_majorana",
+  "input_commit": "c8445b5a2f305f4a6599b312748db00fc878ce47",
+  "command_actually_run": "python3 -I -B verify_original_wilson_kinetic_crossing.py",
+  "all_passed": true,
+  "declared_grouped_check_count": 17,
+  "finite_scope": "Complete original N=3 Fourier lattice (972 coordinates), direct full12 Pfaffian identities, all-mode charge pairing and exact admitted N39 scalar-domain controls. No finite-test claim of arbitrary-volume theorem.",
+  "new_gate_credit": 0,
+  "new_claims": [
+    "Original Wilson kinetic comparison has infinite Haar essential supremum relative to positive background Pfaffian at each fixed mass in the degree-four negative tube on every odd admitted period.",
+    "The inherited all-minor rare-event estimate holds for every smaller u satisfying its explicit geometric conditions, enabling the separately authored wider integrated theorem.",
+    "Every coefficient and the complete fixed finite original source norm are bounded with the original signed normalization on -g²/292559545958400 <= m <= 0; actual physical hierarchical rows have an explicit vanishing bound on this interval."
+  ],
+  "files": [
+    {
+      "path": "original_wilson_kinetic_crossing.md",
+      "sha256": "40e8dd3f01323f233eaadfbb410e5802537d1b00d4025de5c03e2023ada67552"
+    },
+    {
+      "path": "verify_original_wilson_kinetic_crossing.py",
+      "sha256": "af05bb533562e7fc48556ad5d312364291238a966b21c2314daaa618de42b358"
+    },
+    {
+      "path": "original_wilson_kinetic_crossing_certificate.json",
+      "sha256": "c44d1516176d5c65a0bd3537d7e1281278e38aab77c7e79d081c520faddf8cad"
+    },
+    {
+      "path": "tunable_kinetic_threshold.md",
+      "sha256": "f6a66c5cbb1cfced8336bed81002068b5f33f20f2ac214a8f9ae8f58783543b5"
+    },
+    {
+      "path": "source_registry.json",
+      "sha256": "9940e6605276b220f60c9d08843232e00e9ab40da509ba184ff91cb3449df59a"
+    },
+    {
+      "path": "direct_negative_source_domain.md",
+      "sha256": "f01a99953f690e691797e92f1faf1e2df7e7d4cca58859a94cdff0c0867b6b63"
+    }
+  ],
+  "direct_source_contributions": "Strategy by /root/scope_review; direct coefficient and norm proof by /root/normalization; original-minor normalization by /root; independent proof review by /root. Source Cauchy–Binet verification belongs to the existing 37-check averaging verifier and adds no new check count.",
+  "integration_note": "Root repaired the missing TeX backslash before quad in direct-note equation (7) and refreshed only that file hash after the distinct analytic review."
+}

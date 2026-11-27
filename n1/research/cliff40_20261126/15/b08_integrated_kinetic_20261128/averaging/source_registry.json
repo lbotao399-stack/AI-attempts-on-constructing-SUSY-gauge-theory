@@ -1,0 +1,47 @@
+{
+  "sources": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_source_control/signed_source/full_kinetic_comparison.md",
+      "input_commit": "c8445b5a2f305f4a6599b312748db00fc878ce47",
+      "git_blob": "53369ce597d1efc9c92486d8e43b3d4755b907f7",
+      "sha256": "3c188e2073c8b8e4accd6740ca5c68c7fcb792fc23272641aec985300ffd29d5",
+      "bytes": 12486
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/spectral/thermal_holonomy_heat_bound.md",
+      "input_commit": "c8445b5a2f305f4a6599b312748db00fc878ce47",
+      "git_blob": "eaaf63fe09fbbb960dab0f979eb8c749b3d36413",
+      "sha256": "43483bebf0f803af4f7b0b2fe45205db4c9f1bbf0217fa031f0f36a198ab0346",
+      "bytes": 11775
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/spectral/full_kinetic_degree_and_mass_roots.md",
+      "input_commit": "c8445b5a2f305f4a6599b312748db00fc878ce47",
+      "git_blob": "519417d8ecc3590b26a9236f1c4bfcc53325685a",
+      "sha256": "b76ed9ac5ce0a49c1038d6619f8925adb311d52f8301c05b761a104b9a9fd30e",
+      "bytes": 9769
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_numerator_conditioning/mass/sources/compact_ward_root.md",
+      "input_commit": "c8445b5a2f305f4a6599b312748db00fc878ce47",
+      "git_blob": "8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5",
+      "sha256": "30c660d449399a152378a47e540893f78cef1e4fcf55fe7f5ec86e0edd699e62",
+      "bytes": 29345
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_theta_family/theta/integer_theta_extension.md",
+      "input_commit": "c8445b5a2f305f4a6599b312748db00fc878ce47",
+      "git_blob": "bbc8bc523cfed2927ad08a4f21efa2e515e6c59a",
+      "sha256": "d5388e93a18d8e1332f7d6728238b0ed0ed6c170ca68638077bc847d0898b4de",
+      "bytes": 19868
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/normalization/complete_kinetic_coefficient_normalization.md",
+      "input_commit": "c8445b5a2f305f4a6599b312748db00fc878ce47",
+      "git_blob": "bee0744e9a8c4ca4b50f22fd19e7e466c6534bef",
+      "sha256": "dd21ce6bf17b8781aaacedcffdb9ccf07f541d921f4cd8d14dfa4c01328d9396",
+      "bytes": 15571
+    }
+  ],
+  "verification": "Local bytes independently match the complete live input tree; no source proof is silently modified."
+}

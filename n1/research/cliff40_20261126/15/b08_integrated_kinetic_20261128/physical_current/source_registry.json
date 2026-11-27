@@ -1,0 +1,40 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/physical_current",
+  "sources": [
+    {
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "ref": "c8445b5a2f305f4a6599b312748db00fc878ce47",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c8445b5a2f305f4a6599b312748db00fc878ce47/n1/research/stage30_20261124/wilson/ward/current_and_ward.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_source_control/signed_source/full_kinetic_comparison.md",
+      "ref": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59",
+      "sha256": "3c188e2073c8b8e4accd6740ca5c68c7fcb792fc23272641aec985300ffd29d5",
+      "git_blob": "53369ce597d1efc9c92486d8e43b3d4755b907f7",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7861bf9c3efaf31afcb26b9bf53aa888809d4e59/n1/research/cliff40_20261126/15/b08_kinetic_source_control/signed_source/full_kinetic_comparison.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_numerator_conditioning/sources/reflected_mass_full_sources.md",
+      "ref": "f8a66b7bac4860f046683220c4a23f2fb3bf5db2",
+      "sha256": "8347a3cc4fe92bd884dbf5429fc74bd2540f65349e277fd62c4ccc2111280e18",
+      "git_blob": "d84d6d226d90fee9895eba210477e2a20c49d38d",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a66b7bac4860f046683220c4a23f2fb3bf5db2/n1/research/cliff40_20261126/15/b08_numerator_conditioning/sources/reflected_mass_full_sources.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/physical_ward/clover_current_kernel_obstruction.md",
+      "ref": "f40e1a042583e055d7984f66e99c9099a55288df",
+      "sha256": "1f0af59469e5290eefd9f41ce897e881e8edf5fc0f5f297bfef48b3b4d466dc9",
+      "git_blob": "1be0fe7fc8281a3d6bdd513479e41d69b85f79c3",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f40e1a042583e055d7984f66e99c9099a55288df/n1/research/cliff40_20261126/15/b08_kinetic_normalization/physical_ward/clover_current_kernel_obstruction.md"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/sources/conditional_density_and_full_sources.md",
+      "ref": "c8445b5a2f305f4a6599b312748db00fc878ce47",
+      "sha256": "19c47cd330c32ec8ac94aec2d494fd48c3585c1e0c57f03f3726c17575c2bebb",
+      "git_blob": "2195f5cb7f72078265f789f89a6d5d365b467ab4",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c8445b5a2f305f4a6599b312748db00fc878ce47/n1/research/stage35_followup_20261124/sources/conditional_density_and_full_sources.md"
+    }
+  ]
+}

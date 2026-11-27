@@ -1,0 +1,64 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root",
+  "human_operator": "Li Botao",
+  "date": "2026-11-28",
+  "timezone": "Asia/Shanghai",
+  "author": "/root/normalization",
+  "strategy_contributor": "/root/scope_review",
+  "input_commit": "c8445b5a2f305f4a6599b312748db00fc878ce47",
+  "decision": "accept_stated_complete_fixed_finite_source_estimates",
+  "independence_boundary": "Distinct review of the direct-source argument; reviewer authored its imported original-minor normalization input, itself separately reviewed. Internal AI review only.",
+  "files": [
+    {
+      "path": "normalization/direct_negative_source_domain.md",
+      "bytes": 11773,
+      "sha256": "f01a99953f690e691797e92f1faf1e2df7e7d4cca58859a94cdff0c0867b6b63",
+      "git_blob": "0f97d359a178c0a4466ece9372da3a35f7a1d59c"
+    },
+    {
+      "path": "review/direct_source_analytic_review.md",
+      "bytes": 5949,
+      "sha256": "5e6f1091df3c92e97ec5b2b1bb98dca43791159d49aef142642e974848ca7aeb",
+      "git_blob": "8f3c22fa9fb9599ae402b841e0fe0273d26a00d6"
+    },
+    {
+      "path": "averaging/verify_integrated_kinetic_comparison.py",
+      "bytes": 20747,
+      "sha256": "47a5d811c87a70818e4ca5e9a8a81e5fd63bc13f4c8963a539f9c20db08a0124",
+      "git_blob": "52a7480add99c727dc5eebfc99f4474d0210536f"
+    },
+    {
+      "path": "averaging/integrated_kinetic_comparison_certificate.json",
+      "bytes": 9348,
+      "sha256": "367d0c4d8586642a5e086f5a7a0969292b61413346d6352cad461a2beb6af359",
+      "git_blob": "f6406028f3ebd9b467f6221762ab0bdf526fbffb"
+    },
+    {
+      "path": "normalization/source_registry.json",
+      "bytes": 2083,
+      "sha256": "9940e6605276b220f60c9d08843232e00e9ab40da509ba184ff91cb3449df59a",
+      "git_blob": "9b04c717e5cace654a27bb473ac0e78bb6c10077"
+    }
+  ],
+  "replay": {
+    "command": "python3 -I -B /workspace/scratch/6b268efce3cf/research/averaging/verify_integrated_kinetic_comparison.py --check",
+    "exit_code": 0,
+    "all_checks_passed": true,
+    "declared_grouped_check_count": 37,
+    "frozen_certificate_exact_match": true,
+    "additional_check_credit": 0
+  },
+  "excluded_claims": [
+    "actual tuned-mass inclusion",
+    "physical Ward residual",
+    "compatible interacting trajectory",
+    "complete renormalized C14 source acceptance",
+    "unrestricted growing output dimension",
+    "pointwise uniform conditional coarse-field norm"
+  ],
+  "new_gate_credit": 0,
+  "score_rational": {
+    "numerator": 1008,
+    "denominator": 25
+  }
+}

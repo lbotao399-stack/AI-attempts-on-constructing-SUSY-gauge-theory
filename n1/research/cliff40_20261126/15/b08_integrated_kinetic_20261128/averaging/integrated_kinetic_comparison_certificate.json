@@ -1,0 +1,303 @@
+{
+  "human_operator": "Li Botao",
+  "actual_ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "computation_author": "/root/physical_current",
+  "analytic_proof_author": "/root",
+  "input_commit": "c8445b5a2f305f4a6599b312748db00fc878ce47",
+  "all_checks_passed": true,
+  "declared_grouped_check_count": 37,
+  "finite_scope": "Exact full twelve-coordinate Pfaffian algebra, every even coordinate subset, complete eight-output source fixtures including actual matrix-kernel saturation, signed-normalization scalar algebra, and rational constants. These auxiliary matrices are not asserted to be original Wilson fields. No rare-event or arbitrary-cutoff analytic conclusion is inferred from finite checking.",
+  "dependencies": [
+    {
+      "path": "integrated_kinetic_comparison.md",
+      "sha256": "28c915cb671304ba93945fe2742d8fa01d32c31b4cbdf974eb851a935908c9b5",
+      "bytes": 15654
+    },
+    {
+      "path": "adaptive_mass_tube.md",
+      "sha256": "cbf53b6451d35eeda4761829afbcfe140f946340f1edbdac83a971226866e0e5",
+      "bytes": 8380
+    },
+    {
+      "path": "verify_integrated_kinetic_comparison.py",
+      "sha256": "47a5d811c87a70818e4ca5e9a8a81e5fd63bc13f4c8963a539f9c20db08a0124",
+      "bytes": 20747
+    }
+  ],
+  "checks": [
+    {
+      "name": "full twelve-coordinate original and rank-eight correction are skew",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete invertible basis changes and exact correction rank",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "correction has nontrivial cross-coordinate couplings",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all 2048 even subsets of the full original dimension are present",
+      "passed": true,
+      "detail": {
+        "0": 1,
+        "2": 66,
+        "4": 495,
+        "6": 924,
+        "8": 495,
+        "10": 66,
+        "12": 1
+      }
+    },
+    {
+      "name": "complete signed Pfaffian addition identity",
+      "passed": true,
+      "detail": {
+        "left_pfaffian": "110723766220512/111962435585",
+        "sum": "110723766220512/111962435585"
+      }
+    },
+    {
+      "name": "every complementary-minor inverse identity including both endpoints",
+      "passed": true,
+      "detail": "The exact subset permutation sign and (-1)^j are included."
+    },
+    {
+      "name": "all 67 degree-ten and degree-twelve correction Pfaffians vanish",
+      "passed": true,
+      "detail": {
+        "0": 1,
+        "2": 60,
+        "4": 150,
+        "6": 124,
+        "8": 33,
+        "10": 0,
+        "12": 0
+      }
+    },
+    {
+      "name": "every correction Pfaffian obeys the sharp available operator norm bound",
+      "passed": true,
+      "detail": {
+        "operator_norm": "4/11",
+        "frobenius_norm_squared": "60/121"
+      }
+    },
+    {
+      "name": "every correction Pfaffian obeys the requested full Frobenius norm bound",
+      "passed": true,
+      "detail": "|Pf(B_J)|^2 <= ||B||_F^(2j) is checked on every size-2j subset."
+    },
+    {
+      "name": "complete source fixture Clifford charge and all-eight-output compatibility",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_mass_rank_eight_correction: all original twelve physical rows and structural relations",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_mass_rank_eight_correction: all 256 ordered source subsets including every parity zero",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_mass_rank_eight_correction: independent complete minor sum equals imaginary-chirality norm",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_mass_rank_eight_correction: full kinetic real probe bounds all-source norm",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_mass_rank_eight_correction: correction has exactly the advertised rank and norm",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "zero_mass_complete_kernel_saturation: all original twelve physical rows and structural relations",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "zero_mass_complete_kernel_saturation: all 256 ordered source subsets including every parity zero",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "zero_mass_complete_kernel_saturation: independent complete minor sum equals imaginary-chirality norm",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "zero_mass_complete_kernel_saturation: full kinetic real probe bounds all-source norm",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "zero_mass_complete_kernel_saturation: zero original vacuum with retained nonzero four-tag saturation",
+      "passed": true,
+      "detail": {
+        "saturation_tags": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "coefficient": "-121/81"
+      }
+    },
+    {
+      "name": "complete source Cauchy–Binet coordinate-minor identity including singular saturation",
+      "passed": true,
+      "detail": "For both full noncommuting compatible source fixtures, all 256 output subsets and every coordinate subset at the same even degree are retained; no inverse at the singular fixture is used."
+    },
+    {
+      "name": "negative bad vacuum saturates the original signed normalization bound",
+      "passed": true,
+      "detail": {
+        "good_vacuum": "7",
+        "bad_signed_vacuum": "-7/4",
+        "original_signed_normalizer": "21/4",
+        "bad_ratio": "1/3"
+      }
+    },
+    {
+      "name": "all four retained correction degrees have eta over one-minus-two-eta",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "eta cap produces the exact factor at most two",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "exact adjustable microbox constant A divided by four",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "exact uniform microbox admission bound",
+      "passed": true,
+      "detail": {
+        "microbox_bound": "17/4294967296",
+        "r_over_eight": "1/8128512",
+        "positive_margin": "2029679/17046725197824"
+      }
+    },
+    {
+      "name": "original degree-four logarithmic error coefficient is exactly one sixty-fourth",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "widened degree-four tube first strictly beats old cap at period 57",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete quartic heat-count inequality is an exact nonnegative factorization",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "rational exponential tail supports e-squared less than eight",
+      "passed": true,
+      "detail": {
+        "exp_two_upper_bound": "20948/2835",
+        "tail_ratio_upper_bound": "1/5"
+      }
+    },
+    {
+      "name": "adaptive complete rank constants 384 and 24",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finite adaptive endpoint admits the claimed degree and entropy comparisons",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "adaptive equation ten exact positive rational difference",
+      "passed": true,
+      "detail": "119895049/992250000"
+    },
+    {
+      "name": "adaptive equation sixteen exact positive rational difference",
+      "passed": true,
+      "detail": "23974247/198450000"
+    },
+    {
+      "name": "vacuum entropy 3462 retains every polynomial contribution",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all-source entropy 3846 and five-times-output-count are exact",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "parity error at most three iff cost at most four with original signed denominator",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "fixtures": [
+    {
+      "name": "complete_rank_eight_addition",
+      "physical_coordinates": 12,
+      "even_coordinate_subsets": 2048,
+      "correction_rank": 8,
+      "nonzero_correction_minors_by_size": {
+        "0": 1,
+        "2": 60,
+        "4": 150,
+        "6": 124,
+        "8": 33,
+        "10": 0,
+        "12": 0
+      },
+      "original_pfaffian": "720",
+      "sum_pfaffian": "110723766220512/111962435585"
+    },
+    {
+      "name": "negative_mass_rank_eight_correction",
+      "physical_coordinates": 12,
+      "external_tags": 8,
+      "all_source_subsets": 256,
+      "mass": "-1/2",
+      "radius": "1/10",
+      "vacuum": "4070567601/143986855936",
+      "full_norm_squared": "315398284976906123818475462845561/348614789508809898092140953600000000",
+      "positive_kinetic_probe": "71567860728841/1338857372160000",
+      "nonzero_source_coefficients": 62,
+      "correction_rank": 8,
+      "cauchy_binet_coordinate_subsets_visited": 62866
+    },
+    {
+      "name": "zero_mass_complete_kernel_saturation",
+      "physical_coordinates": 12,
+      "external_tags": 8,
+      "all_source_subsets": 256,
+      "mass": "0",
+      "radius": "1/17",
+      "vacuum": "0",
+      "full_norm_squared": "1771183838634339481/21371290502818772671281",
+      "positive_kinetic_probe": "1409476849/146189228409",
+      "nonzero_source_coefficients": 25,
+      "correction_rank": 0,
+      "cauchy_binet_coordinate_subsets_visited": 62866
+    }
+  ]
+}

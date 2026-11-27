@@ -1,0 +1,54 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/scope_review",
+  "human_operator": "Li Botao",
+  "input_commit": "c8445b5a2f305f4a6599b312748db00fc878ce47",
+  "review_type": "Distinct internal AI analytic review, not external human refereeing or formal verification",
+  "decision": "accept_both_extensions_with_explicit_finite_admission",
+  "files": [
+    {
+      "path": "normalization/tunable_kinetic_threshold.md",
+      "bytes": 5537,
+      "sha256": "f6a66c5cbb1cfced8336bed81002068b5f33f20f2ac214a8f9ae8f58783543b5",
+      "git_blob": "255eb4c0baddfdf134abfa700e70ec28b2e71553"
+    },
+    {
+      "path": "averaging/adaptive_mass_tube.md",
+      "bytes": 8380,
+      "sha256": "cbf53b6451d35eeda4761829afbcfe140f946340f1edbdac83a971226866e0e5",
+      "git_blob": "d7f2f59cce8c6d20ec771432f551368a2d1e1c86"
+    },
+    {
+      "path": "averaging/integrated_kinetic_comparison.md",
+      "bytes": 15654,
+      "sha256": "28c915cb671304ba93945fe2742d8fa01d32c31b4cbdf974eb851a935908c9b5",
+      "git_blob": "fb840ddc90a090cc4927bc274df6c988542abd57"
+    }
+  ],
+  "independent_rational_checks": {
+    "local_angular_factor": "36569943244800",
+    "microbox_cap": true,
+    "geometric_cap": true,
+    "vacuum_exponent_margin": "119895049/992250000",
+    "source_exponent_margin": "23974247/198450000",
+    "vacuum_polynomial_power": 3462,
+    "source_base_power": 3846,
+    "degree_bound_at_288": true
+  },
+  "primary_check_count_increment": 0,
+  "credit_change": 0,
+  "excluded_claims": [
+    "No actual critical-domain inclusion",
+    "No physical Ward residual",
+    "No compatible interacting trajectory",
+    "No full C14 completion",
+    "No acceptance here of reviewer-suggested direct-source corollary"
+  ],
+  "scope_notes": [
+    "Full signed original partition preserved",
+    "Full field and source spaces retained",
+    "Variable threshold keeps the enlarged localization box admission",
+    "Full source expression includes its explicitly retained good contribution",
+    "Parity bound concerns integrated kinetic coefficient degrees, not physical fermion parity"
+  ],
+  "source_pin_note": "Original-minor source exact blob8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5 is present in immutable input source copies; reviewed same text. Base theorem reviewed separately by normalization agent."
+}

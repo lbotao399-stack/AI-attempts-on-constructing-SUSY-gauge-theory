@@ -1,0 +1,325 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-28",
+  "timezone": "Asia/Shanghai",
+  "human_operator": "Li Botao",
+  "actual_ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "input_commit": "c8445b5a2f305f4a6599b312748db00fc878ce47",
+  "primary_programs": [
+    {
+      "author": "/root/normalization",
+      "reviewer": "/root/scope_review",
+      "checks": 17,
+      "proof": "normalization/original_wilson_kinetic_crossing.md",
+      "verifier": "normalization/verify_original_wilson_kinetic_crossing.py",
+      "certificate": "normalization/original_wilson_kinetic_crossing_certificate.json",
+      "review": "review/normalization_analytic_review.md",
+      "review_snapshot": "review/normalization_review_snapshot.json",
+      "artifacts": [
+        {
+          "path": "normalization/original_wilson_kinetic_crossing.md",
+          "bytes": 11518,
+          "sha256": "40e8dd3f01323f233eaadfbb410e5802537d1b00d4025de5c03e2023ada67552",
+          "git_blob": "3024d8985ed7d6766d585f70365876999251c168"
+        },
+        {
+          "path": "normalization/verify_original_wilson_kinetic_crossing.py",
+          "bytes": 12857,
+          "sha256": "af05bb533562e7fc48556ad5d312364291238a966b21c2314daaa618de42b358",
+          "git_blob": "4e25124686d6885d07894f46bce4343a5687e2b5"
+        },
+        {
+          "path": "normalization/original_wilson_kinetic_crossing_certificate.json",
+          "bytes": 28720,
+          "sha256": "c44d1516176d5c65a0bd3537d7e1281278e38aab77c7e79d081c520faddf8cad",
+          "git_blob": "fffd3a939910ea159e0a5740dcad58ed491b39a4"
+        },
+        {
+          "path": "review/normalization_analytic_review.md",
+          "bytes": 5307,
+          "sha256": "0c44e5e76ab3e7d49fea7ac6c1ff0be7dabca2d003ad0758cc3d88f7e583de44",
+          "git_blob": "4471278b2b4b5339ed33ca6c5a538660f45b1c09"
+        },
+        {
+          "path": "review/normalization_review_snapshot.json",
+          "bytes": 1963,
+          "sha256": "9807d951cc20673f1b3f675056f465a03a6ee75db2f0ccf08456233e721245ac",
+          "git_blob": "1d9f16bd4263edf3dd4a627a2c0014bec5fa3309"
+        }
+      ]
+    },
+    {
+      "author": "/root/physical_current",
+      "reviewer": "/root/scope_review",
+      "checks": 41,
+      "proof": "physical_current/uniform_clover_current_bound.md",
+      "verifier": "physical_current/verify_uniform_clover_current_bound.py",
+      "certificate": "physical_current/uniform_clover_current_certificate.json",
+      "review": "review/current_analytic_review.md",
+      "review_snapshot": "review/current_review_snapshot.json",
+      "artifacts": [
+        {
+          "path": "physical_current/uniform_clover_current_bound.md",
+          "bytes": 21051,
+          "sha256": "f83fa6e289458a1b437a12d35b6aca685a7c65d31a64ceea72941b0a7839ac17",
+          "git_blob": "a291b039e16f9888bf2688dedbe6e8b5ff55ca81"
+        },
+        {
+          "path": "physical_current/verify_uniform_clover_current_bound.py",
+          "bytes": 13633,
+          "sha256": "d648acedc169e63ddfc87d1e9803b798373067277024ff9a5eab01dff187abdb",
+          "git_blob": "3ba076f3b2970a718f697ce2227a28ca0e82e889"
+        },
+        {
+          "path": "physical_current/uniform_clover_current_certificate.json",
+          "bytes": 7515,
+          "sha256": "0a8c147232a38e7371293228daa05e1459fba6c684b5c4f9086462d9746c2f89",
+          "git_blob": "bb43144357642f81cf70f04ff39b7cae79a993f9"
+        },
+        {
+          "path": "review/current_analytic_review.md",
+          "bytes": 9464,
+          "sha256": "e4c6e069360be06daf278b011867737c6e2f04c391654c40325668e69911810b",
+          "git_blob": "8b07134d60401b54e390c4ef40f638659dabb6f8"
+        },
+        {
+          "path": "review/current_review_snapshot.json",
+          "bytes": 2882,
+          "sha256": "14f59f6f1a22c5ce1ade4d8634a9d015883c3c78bc6d44e2952a5bceb7959d16",
+          "git_blob": "1a6773655681589b5d936a2d03bc1adae23ca102"
+        }
+      ]
+    },
+    {
+      "author": "/root",
+      "computation_author": "/root/physical_current",
+      "reviewer": "/root/normalization",
+      "additional_replay": "/root",
+      "checks": 37,
+      "proof": "averaging/integrated_kinetic_comparison.md",
+      "verifier": "averaging/verify_integrated_kinetic_comparison.py",
+      "certificate": "averaging/integrated_kinetic_comparison_certificate.json",
+      "review": "normalization/reviews/integrated_kinetic_analytic_review.md",
+      "review_snapshot": "normalization/reviews/integrated_kinetic_review_snapshot.json",
+      "artifacts": [
+        {
+          "path": "averaging/integrated_kinetic_comparison.md",
+          "bytes": 15654,
+          "sha256": "28c915cb671304ba93945fe2742d8fa01d32c31b4cbdf974eb851a935908c9b5",
+          "git_blob": "fb840ddc90a090cc4927bc274df6c988542abd57"
+        },
+        {
+          "path": "averaging/verify_integrated_kinetic_comparison.py",
+          "bytes": 20747,
+          "sha256": "47a5d811c87a70818e4ca5e9a8a81e5fd63bc13f4c8963a539f9c20db08a0124",
+          "git_blob": "52a7480add99c727dc5eebfc99f4474d0210536f"
+        },
+        {
+          "path": "averaging/integrated_kinetic_comparison_certificate.json",
+          "bytes": 9348,
+          "sha256": "367d0c4d8586642a5e086f5a7a0969292b61413346d6352cad461a2beb6af359",
+          "git_blob": "f6406028f3ebd9b467f6221762ab0bdf526fbffb"
+        },
+        {
+          "path": "normalization/reviews/integrated_kinetic_analytic_review.md",
+          "bytes": 8745,
+          "sha256": "6f6cdcb58776b170f79ed85e78fc6e5b6e978dfa3a28026a596daa24bc33c71b",
+          "git_blob": "06793f5b2928f1f3f4744f481f873a5e0be8cfc3"
+        },
+        {
+          "path": "normalization/reviews/integrated_kinetic_review_snapshot.json",
+          "bytes": 2309,
+          "sha256": "dcd31922b27402aac5547b55ac4c4917365c8732152e2136374d358b5cff0160",
+          "git_blob": "d56d44b6e19b0cbdcf8c989d98433ddf8d77e51b"
+        }
+      ]
+    }
+  ],
+  "analytic_extensions": [
+    {
+      "name": "tunable_threshold_and_adaptive_mass_interval",
+      "authors": [
+        "/root",
+        "/root/normalization"
+      ],
+      "reviewer": "/root/scope_review",
+      "proofs": [
+        "normalization/tunable_kinetic_threshold.md",
+        "averaging/adaptive_mass_tube.md"
+      ],
+      "review": "review/adaptive_analytic_review.md",
+      "snapshot": "review/adaptive_review_snapshot.json",
+      "additional_check_count": 0,
+      "artifacts": [
+        {
+          "path": "normalization/tunable_kinetic_threshold.md",
+          "bytes": 5537,
+          "sha256": "f6a66c5cbb1cfced8336bed81002068b5f33f20f2ac214a8f9ae8f58783543b5",
+          "git_blob": "255eb4c0baddfdf134abfa700e70ec28b2e71553"
+        },
+        {
+          "path": "averaging/adaptive_mass_tube.md",
+          "bytes": 8380,
+          "sha256": "cbf53b6451d35eeda4761829afbcfe140f946340f1edbdac83a971226866e0e5",
+          "git_blob": "d7f2f59cce8c6d20ec771432f551368a2d1e1c86"
+        },
+        {
+          "path": "review/adaptive_analytic_review.md",
+          "bytes": 7359,
+          "sha256": "22530d3d93e4b4afca55aedfb9bf0fcd5048263e5ebe39a3b1348c7626197994",
+          "git_blob": "23d5023f9e2aebafb9673bef0a87bbef3ccb8ae9"
+        },
+        {
+          "path": "review/adaptive_review_snapshot.json",
+          "bytes": 2303,
+          "sha256": "2fac95ecbcc258ee766295c65ed915374e08f26e6d35e124e452bcb40e80ff3d",
+          "git_blob": "679ddffdc7503781cd309ea1d51ae1f7d15b774a"
+        }
+      ]
+    },
+    {
+      "name": "direct_complete_original_negative_mass_sources",
+      "author": "/root/normalization",
+      "strategy_contributor": "/root/scope_review",
+      "reviewer": "/root",
+      "imported_normalization_author": "/root",
+      "proofs": [
+        "normalization/direct_negative_source_domain.md"
+      ],
+      "review": "review/direct_source_analytic_review.md",
+      "snapshot": "review/direct_source_review_snapshot.json",
+      "additional_check_count": 0,
+      "artifacts": [
+        {
+          "path": "normalization/direct_negative_source_domain.md",
+          "bytes": 11773,
+          "sha256": "f01a99953f690e691797e92f1faf1e2df7e7d4cca58859a94cdff0c0867b6b63",
+          "git_blob": "0f97d359a178c0a4466ece9372da3a35f7a1d59c"
+        },
+        {
+          "path": "review/direct_source_analytic_review.md",
+          "bytes": 5949,
+          "sha256": "5e6f1091df3c92e97ec5b2b1bb98dca43791159d49aef142642e974848ca7aeb",
+          "git_blob": "8f3c22fa9fb9599ae402b841e0fe0273d26a00d6"
+        },
+        {
+          "path": "review/direct_source_review_snapshot.json",
+          "bytes": 2477,
+          "sha256": "5a1fee2468e6c3d1391d8cf39a5c4aa4a9452a0c75372e3a7fc74460c61f5416",
+          "git_blob": "d4ffd1a21b5fe76ee8fc33b176c63437d70f7d39"
+        }
+      ]
+    }
+  ],
+  "total_declared_exact_grouped_checks": 95,
+  "scope_review": {
+    "path": "review/input_acceptance_audit.md",
+    "bytes": 12587,
+    "sha256": "cfef9142769f342a47266b5edb18ab078110665b9830c9a322c62c29041b43b7",
+    "git_blob": "1d4e75942d894992e7ff1c1f16f5c0a6de5a880c"
+  },
+  "scope_snapshot": {
+    "path": "review/input_acceptance_audit.json",
+    "bytes": 42989,
+    "sha256": "0ad176563b78ac7ffcb0be18428afb1273990b3b8a5b40eaed36b1a781771ec7",
+    "git_blob": "fa6cd795ecb8d5adc4f292ef90c77d8cc55e5f56"
+  },
+  "input_source_records": [
+    {
+      "registry": "averaging/source_registry.json",
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_source_control/signed_source/full_kinetic_comparison.md",
+      "git_blob": "53369ce597d1efc9c92486d8e43b3d4755b907f7"
+    },
+    {
+      "registry": "averaging/source_registry.json",
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/spectral/thermal_holonomy_heat_bound.md",
+      "git_blob": "eaaf63fe09fbbb960dab0f979eb8c749b3d36413"
+    },
+    {
+      "registry": "averaging/source_registry.json",
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/spectral/full_kinetic_degree_and_mass_roots.md",
+      "git_blob": "519417d8ecc3590b26a9236f1c4bfcc53325685a"
+    },
+    {
+      "registry": "averaging/source_registry.json",
+      "path": "n1/research/cliff40_20261126/15/b08_numerator_conditioning/mass/sources/compact_ward_root.md",
+      "git_blob": "8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5"
+    },
+    {
+      "registry": "averaging/source_registry.json",
+      "path": "n1/research/cliff40_20261126/15/b08_theta_family/theta/integer_theta_extension.md",
+      "git_blob": "bbc8bc523cfed2927ad08a4f21efa2e515e6c59a"
+    },
+    {
+      "registry": "averaging/source_registry.json",
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/normalization/complete_kinetic_coefficient_normalization.md",
+      "git_blob": "bee0744e9a8c4ca4b50f22fd19e7e466c6534bef"
+    },
+    {
+      "registry": "normalization/source_registry.json",
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_source_control/signed_source/full_kinetic_comparison.md",
+      "git_blob": "53369ce597d1efc9c92486d8e43b3d4755b907f7"
+    },
+    {
+      "registry": "normalization/source_registry.json",
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/normalization/complete_kinetic_coefficient_normalization.md",
+      "git_blob": "bee0744e9a8c4ca4b50f22fd19e7e466c6534bef"
+    },
+    {
+      "registry": "normalization/source_registry.json",
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/physical_ward/verify_clover_current_kernel_obstruction.py",
+      "git_blob": "284a229c93614ff38e5bd0803735893b3a54191b"
+    },
+    {
+      "registry": "normalization/source_registry.json",
+      "path": "n1/research/cliff40_20261126/15/b08_numerator_conditioning/mass/sources/compact_ward_root.md",
+      "git_blob": "8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5"
+    },
+    {
+      "registry": "normalization/source_registry.json",
+      "path": "n1/research/stage35_followup_20261124/sources/conditional_density_and_full_sources.md",
+      "git_blob": "2195f5cb7f72078265f789f89a6d5d365b467ab4"
+    },
+    {
+      "registry": "physical_current/source_registry.json",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5"
+    },
+    {
+      "registry": "physical_current/source_registry.json",
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_source_control/signed_source/full_kinetic_comparison.md",
+      "git_blob": "53369ce597d1efc9c92486d8e43b3d4755b907f7"
+    },
+    {
+      "registry": "physical_current/source_registry.json",
+      "path": "n1/research/cliff40_20261126/15/b08_numerator_conditioning/sources/reflected_mass_full_sources.md",
+      "git_blob": "d84d6d226d90fee9895eba210477e2a20c49d38d"
+    },
+    {
+      "registry": "physical_current/source_registry.json",
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/physical_ward/clover_current_kernel_obstruction.md",
+      "git_blob": "1be0fe7fc8281a3d6bdd513479e41d69b85f79c3"
+    },
+    {
+      "registry": "physical_current/source_registry.json",
+      "path": "n1/research/stage35_followup_20261124/sources/conditional_density_and_full_sources.md",
+      "git_blob": "2195f5cb7f72078265f789f89a6d5d365b467ab4"
+    }
+  ],
+  "replay_accounting": "17+41+37=95 primary grouped checks. Replays, fixture dimensions and source-subset counts add no checks.",
+  "review_boundary": "Separately attributed internal AI analytic reviews with disclosed prior contributions. No external human referee or formal proof-kernel verification.",
+  "finite_check_boundary": "Finite exact checks establish only the stated polynomial identities and scalar constants. Arbitrary-period and probability claims rely on the written analytic proofs and pinned original-minor input.",
+  "accepted_map": "1.3.0",
+  "accepted_wilson_score": {
+    "numerator": 1008,
+    "denominator": 25
+  },
+  "new_completion_credit": "0",
+  "target_40p35_established": false,
+  "remaining_obligations": [
+    "actual tuned-mass domain inclusion",
+    "complete physical Ward residual",
+    "compatible interacting trajectory",
+    "full renormalized C14 source and composite acceptance"
+  ]
+}

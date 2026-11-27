@@ -1,0 +1,41 @@
+{
+  "human_operator": "Li Botao",
+  "actual_ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "author": "/root/physical_current",
+  "date": "2026-11-28",
+  "timezone": "Asia/Shanghai",
+  "task": "cliff40-15",
+  "issue": 149,
+  "milestones": [
+    "B08",
+    "C14"
+  ],
+  "route": "wilson_majorana",
+  "input_commit": "c8445b5a2f305f4a6599b312748db00fc878ce47",
+  "command_actually_run": "python3 -I -B verify_uniform_clover_current_bound.py",
+  "grouped_check_count": 41,
+  "all_passed": true,
+  "finite_scope": "Exact rotation, transport, clover and Clifford identities; complete auxiliary twelve-coordinate determinants with all declared source subsets. No arbitrary-volume theorem follows from these finite tests.",
+  "new_gate_credit": 0,
+  "remaining_gap": "Original-normalized control on the actual negative tuned domain; physical Ward residual and compatible interacting trajectory.",
+  "files": [
+    {
+      "path": "uniform_clover_current_bound.md",
+      "sha256": "f83fa6e289458a1b437a12d35b6aca685a7c65d31a64ceea72941b0a7839ac17"
+    },
+    {
+      "path": "verify_uniform_clover_current_bound.py",
+      "sha256": "d648acedc169e63ddfc87d1e9803b798373067277024ff9a5eab01dff187abdb"
+    },
+    {
+      "path": "uniform_clover_current_certificate.json",
+      "sha256": "0a8c147232a38e7371293228daa05e1459fba6c684b5c4f9086462d9746c2f89"
+    },
+    {
+      "path": "source_registry.json",
+      "sha256": "6f65f11c374008a0e16b14f84227a0dea4a49e9392da99fa53f3dfc320f71eea"
+    }
+  ],
+  "new_claim": "Uniform all-gauge second-order complete-current source bound; only first and second local inverse moments needed for arbitrarily many complete current rows, with explicit additional raw-source dependence.",
+  "integration_note": "Root corrected the cited density-source cache metadata to the actual inherited Git blob; proof and verifier bytes are unchanged."
+}

@@ -1,0 +1,270 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/physical_current",
+  "human_operator": "Li Botao",
+  "input_commit": "c8445b5a2f305f4a6599b312748db00fc878ce47",
+  "finite_scope": "Exact rotation, transport, clover and Clifford identities; complete auxiliary twelve-coordinate determinants with all declared source subsets. No arbitrary-volume theorem follows from these finite tests.",
+  "all_checks_passed": true,
+  "grouped_check_count": 41,
+  "checks": [
+    {
+      "name": "complete Clifford and charge conventions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all fundamental rotation fixtures are SU(2)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "full adjoint singular-value polynomial",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "two-column rotation lower bound attained exactly",
+      "passed": true,
+      "detail": {
+        "sum_squared_transport_defects": "16/25"
+      }
+    },
+    {
+      "name": "one-column shortcut fails on a noncentral plaquette",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "nonscalar column Gram lower bound",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete path telescoping with both thermal seam signs",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "four-edge exact energy bound",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all shortest torus coordinate distances obey the diameter bound",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "fixed side-three inverse-moment constants and second moment admission",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "parallel: complete clover normalization",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "parallel: four-leaf coefficient bound",
+      "passed": true,
+      "detail": {
+        "clover_coefficient_norm_squared": "64/25",
+        "four_leaf_bound": "64/25"
+      }
+    },
+    {
+      "name": "noncommuting: complete clover normalization",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "noncommuting: four-leaf coefficient bound",
+      "passed": true,
+      "detail": {
+        "clover_coefficient_norm_squared": "86/225",
+        "four_leaf_bound": "344/225"
+      }
+    },
+    {
+      "name": "central: complete clover normalization",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "central: four-leaf coefficient bound",
+      "passed": true,
+      "detail": {
+        "clover_coefficient_norm_squared": "0",
+        "four_leaf_bound": "0"
+      }
+    },
+    {
+      "name": "all-six-plane complete current charge/chirality 0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all-six-plane full-spinor Gram inequality 0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all-six-plane complete current charge/chirality 1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all-six-plane full-spinor Gram inequality 1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all-six-plane complete current charge/chirality 2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all-six-plane full-spinor Gram inequality 2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all-six-plane complete current charge/chirality 3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all-six-plane full-spinor Gram inequality 3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete auxiliary algebra has original charge and kinetic structure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all current and raw output rows retain compatibility",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source Gram does not commute with the full kinetic matrix",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "exact auxiliary Gram constants and source rank",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "additional raw rows really retain fourth-order kernel saturation",
+      "passed": true,
+      "detail": "Complete twelve-coordinate algebra; raw tags cannot inherit the current-only second-order bound."
+    },
+    {
+      "name": "full source covariance is skew 1/13 raw=False",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "mass=1/13, raw=False: every exterior subset and imaginary-probe identity",
+      "passed": true,
+      "detail": {
+        "subsets": 256,
+        "nonzero": 62
+      }
+    },
+    {
+      "name": "mass=1/13, raw=False: exact full determinant comparison",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "mass=1/13, raw=False: uniform two-pole spectral bound",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "full source covariance is skew 1/97 raw=False",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "mass=1/97, raw=False: every exterior subset and imaginary-probe identity",
+      "passed": true,
+      "detail": {
+        "subsets": 256,
+        "nonzero": 62
+      }
+    },
+    {
+      "name": "mass=1/97, raw=False: exact full determinant comparison",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "mass=1/97, raw=False: uniform two-pole spectral bound",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "full source covariance is skew 1/13 raw=True",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "mass=1/13, raw=True: every exterior subset and imaginary-probe identity",
+      "passed": true,
+      "detail": {
+        "subsets": 4096,
+        "nonzero": 666
+      }
+    },
+    {
+      "name": "mass=1/13, raw=True: exact full determinant comparison",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "mass=1/13, raw=True: uniform two-pole spectral bound",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "fixtures": [
+    {
+      "mass": "1/13",
+      "raw_tags_retained": false,
+      "physical_coordinates": 12,
+      "source_tags": 8,
+      "all_subsets": 256,
+      "norm_squared": "974402106855056255635934914103636641/909563113292925121306017152815011204",
+      "real_probe_ratio": "676758134456753449/476855091535396401",
+      "kinetic_determinant_ratio": "43170147802451604496/12157665459056928801",
+      "bound": "1638400/531441"
+    },
+    {
+      "mass": "1/97",
+      "raw_tags_retained": false,
+      "physical_coordinates": 12,
+      "source_tags": 8,
+      "all_subsets": 256,
+      "norm_squared": "23925623998037738733643360326542916485649619441/20962469428581989821619012002995994181599544964",
+      "real_probe_ratio": "112468273378433806861225/72392108389972297141329",
+      "kinetic_determinant_ratio": "1933459815133868947210000/12536054034640663585041",
+      "bound": "15745024/531441"
+    },
+    {
+      "mass": "1/13",
+      "raw_tags_retained": true,
+      "physical_coordinates": 12,
+      "source_tags": 12,
+      "all_subsets": 4096,
+      "norm_squared": "809790983239724782046405982024882155952099628609/755279891392977217799986033920566201976506250000",
+      "real_probe_ratio": "1280966468713664159955889/869068404323259940822500",
+      "kinetic_determinant_ratio": "9672467708455770384140159942656/2523860112979169257395406640625",
+      "bound": "94633984/13286025"
+    }
+  ]
+}

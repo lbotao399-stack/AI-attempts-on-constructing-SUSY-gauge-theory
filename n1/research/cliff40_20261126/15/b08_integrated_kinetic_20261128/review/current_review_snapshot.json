@@ -1,0 +1,65 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/scope_review",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/physical_current",
+  "human_operator": "Li Botao",
+  "input_commit": "c8445b5a2f305f4a6599b312748db00fc878ce47",
+  "review_type": "Distinct internal AI analytic review and exact replay; not external human review or formal verification",
+  "decision": "accept_at_stated_scope",
+  "command": "python -I -B /workspace/scratch/6b268efce3cf/research/physical_current/verify_uniform_clover_current_bound.py --check",
+  "exit_code": 0,
+  "declared_grouped_check_count": 41,
+  "all_checks_passed": true,
+  "source_fixture_subsets": [
+    256,
+    256,
+    4096
+  ],
+  "all_five_source_blobs_match_live_input_tree": true,
+  "author_hashes_match": true,
+  "files": [
+    {
+      "path": "physical_current/uniform_clover_current_bound.md",
+      "bytes": 21051,
+      "sha256": "f83fa6e289458a1b437a12d35b6aca685a7c65d31a64ceea72941b0a7839ac17",
+      "git_blob": "a291b039e16f9888bf2688dedbe6e8b5ff55ca81"
+    },
+    {
+      "path": "physical_current/verify_uniform_clover_current_bound.py",
+      "bytes": 13633,
+      "sha256": "d648acedc169e63ddfc87d1e9803b798373067277024ff9a5eab01dff187abdb",
+      "git_blob": "3ba076f3b2970a718f697ce2227a28ca0e82e889"
+    },
+    {
+      "path": "physical_current/uniform_clover_current_certificate.json",
+      "bytes": 7515,
+      "sha256": "0a8c147232a38e7371293228daa05e1459fba6c684b5c4f9086462d9746c2f89",
+      "git_blob": "bb43144357642f81cf70f04ff39b7cae79a993f9"
+    },
+    {
+      "path": "physical_current/source_registry.json",
+      "bytes": 2869,
+      "sha256": "6f65f11c374008a0e16b14f84227a0dea4a49e9392da99fa53f3dfc320f71eea",
+      "git_blob": "8c395b1570c26338a7fddf198646e7ed896ea649"
+    },
+    {
+      "path": "physical_current/author_receipt.json",
+      "bytes": 1863,
+      "sha256": "f554fb513d9e8757216ec57ef3d7516b905c42c7b84a13de8dda602aca72ff72",
+      "git_blob": "4a8aadb6a6ebdd64c8abc742a2f99187db988d2c"
+    }
+  ],
+  "credit_change": 0,
+  "accepted_new_claims": [
+    "All-field two-low-eigenfield plaquette and full-current Gram estimates",
+    "Full noncommuting determinant comparison with uniform second-order positive-mass pole",
+    "Original-normalized all-current integral with only two local inverse moments, including zero mass",
+    "Complete mixed raw-source extension with explicit moment condition and retained negative-mass loss"
+  ],
+  "excluded_claims": [
+    "No actual negative tuned-domain inclusion",
+    "No cutoff-uniform physical-current bound",
+    "No Ward residual or compatible interacting trajectory",
+    "No new B08 or C14 completion"
+  ],
+  "provenance_note": "Fifth source checked through direct fetch_file and fetch_blob. Cached local source contained one extra trailing newline; coordinator corrected source registry to actual live blob. Mathematical text is unchanged."
+}

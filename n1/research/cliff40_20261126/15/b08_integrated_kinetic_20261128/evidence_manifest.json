@@ -1,0 +1,208 @@
+{
+  "input_commit": "c8445b5a2f305f4a6599b312748db00fc878ce47",
+  "additional_credit": "0",
+  "accepted_map": "1.3.0",
+  "headline_score": "1008/25 = 40.32",
+  "evidence": [
+    {
+      "path": "averaging/integrated_kinetic_comparison.md",
+      "bytes": 15654,
+      "sha256": "28c915cb671304ba93945fe2742d8fa01d32c31b4cbdf974eb851a935908c9b5",
+      "git_blob": "fb840ddc90a090cc4927bc274df6c988542abd57",
+      "kind": "proof",
+      "attach_to": [
+        "B08",
+        "B08.5",
+        "C14"
+      ],
+      "scope": "Original signed-normalized kinetic and complete-source bounds on the explicit degree-four mass interval; every coordinate minor and source retained. No actual tuned-domain inclusion."
+    },
+    {
+      "path": "averaging/adaptive_mass_tube.md",
+      "bytes": 8380,
+      "sha256": "cbf53b6451d35eeda4761829afbcfe140f946340f1edbdac83a971226866e0e5",
+      "git_blob": "d7f2f59cce8c6d20ec771432f551368a2d1e1c86",
+      "kind": "proof",
+      "attach_to": [
+        "B08",
+        "B08.5",
+        "C14"
+      ],
+      "scope": "Original-normalized kinetic comparison on -1/[1000N(log N)^(1/4)]<=m<=0 with finite admission and error 2N^3462 exp[-N^2 sqrt(log N)/8]; full source and parity bounds. No tuned-domain claim."
+    },
+    {
+      "path": "normalization/tunable_kinetic_threshold.md",
+      "bytes": 5537,
+      "sha256": "f6a66c5cbb1cfced8336bed81002068b5f33f20f2ac214a8f9ae8f58783543b5",
+      "git_blob": "255eb4c0baddfdf134abfa700e70ec28b2e71553",
+      "kind": "proof",
+      "attach_to": [
+        "B08",
+        "B08.5"
+      ],
+      "scope": "Original all-minor rare-event input extended to every smaller threshold with the enlarged localization box and exact constants retained."
+    },
+    {
+      "path": "normalization/direct_negative_source_domain.md",
+      "bytes": 11773,
+      "sha256": "f01a99953f690e691797e92f1faf1e2df7e7d4cca58859a94cdff0c0867b6b63",
+      "git_blob": "0f97d359a178c0a4466ece9372da3a35f7a1d59c",
+      "kind": "proof",
+      "attach_to": [
+        "B08",
+        "B08.5",
+        "C14"
+      ],
+      "scope": "Direct complete original source coefficients and exterior norm with signed physical normalization on -g_N^2/292559545958400<=m<=0. Fixed physical bounded-row coefficients vanish there; actual critical-domain and renormalized composite inclusion remain open."
+    },
+    {
+      "path": "physical_current/uniform_clover_current_bound.md",
+      "bytes": 21051,
+      "sha256": "f83fa6e289458a1b437a12d35b6aca685a7c65d31a64ceea72941b0a7839ac17",
+      "git_blob": "a291b039e16f9888bf2688dedbe6e8b5ff55ca81",
+      "kind": "proof",
+      "attach_to": [
+        "C14",
+        "E07"
+      ],
+      "scope": "Uniform full-clover-current Gram inequality and original-normalized integral at nonnegative mass using only inverse moments one and two for every complete fixed current family. All raw mixed sources, N factors and negative-mass losses retained; no complete physical-defect cancellation."
+    },
+    {
+      "path": "normalization/original_wilson_kinetic_crossing.md",
+      "bytes": 11518,
+      "sha256": "40e8dd3f01323f233eaadfbb410e5802537d1b00d4025de5c03e2023ada67552",
+      "git_blob": "3024d8985ed7d6766d585f70365876999251c168",
+      "kind": "proof",
+      "attach_to": [
+        "B08",
+        "B08.5"
+      ],
+      "scope": "Actual full original thermal Wilson construction proves infinite Haar essential supremum of pointwise kinetic-comparison cost at negative crossings. Every other Fourier factor retained; no obstruction to the new gauge-integrated bounds."
+    },
+    {
+      "path": "averaging/integrated_kinetic_comparison_certificate.json",
+      "bytes": 9348,
+      "sha256": "367d0c4d8586642a5e086f5a7a0969292b61413346d6352cad461a2beb6af359",
+      "git_blob": "f6406028f3ebd9b467f6221762ab0bdf526fbffb",
+      "kind": "certificate",
+      "attach_to": [
+        "B08",
+        "C14"
+      ],
+      "scope": "37 grouped exact checks of full Pfaffian addition, complete-source Cauchy-Binet identities including kernels, signed-normalization algebra and adaptive constants; no arbitrary-volume inference from fixtures."
+    },
+    {
+      "path": "physical_current/uniform_clover_current_certificate.json",
+      "bytes": 7515,
+      "sha256": "0a8c147232a38e7371293228daa05e1459fba6c684b5c4f9086462d9746c2f89",
+      "git_blob": "bb43144357642f81cf70f04ff39b7cae79a993f9",
+      "kind": "certificate",
+      "attach_to": [
+        "C14",
+        "E07"
+      ],
+      "scope": "41 grouped exact checks of the complete geometric/current inequalities, noncommuting source comparisons and inverse-moment constants; all256/256/4096 fixture source subsets kept."
+    },
+    {
+      "path": "normalization/original_wilson_kinetic_crossing_certificate.json",
+      "bytes": 28720,
+      "sha256": "c44d1516176d5c65a0bd3537d7e1281278e38aab77c7e79d081c520faddf8cad",
+      "git_blob": "fffd3a939910ea159e0a5740dcad58ed491b39a4",
+      "kind": "certificate",
+      "attach_to": [
+        "B08",
+        "B08.5"
+      ],
+      "scope": "17 grouped exact checks including all972 original N=3 coordinates, every thermal Fourier label and rational admitted-period crossing constants."
+    },
+    {
+      "path": "normalization/reviews/integrated_kinetic_analytic_review.md",
+      "bytes": 8745,
+      "sha256": "6f6cdcb58776b170f79ed85e78fc6e5b6e978dfa3a28026a596daa24bc33c71b",
+      "git_blob": "06793f5b2928f1f3f4744f481f873a5e0be8cfc3",
+      "kind": "review",
+      "attach_to": [
+        "B08",
+        "B08.5",
+        "C14"
+      ],
+      "scope": "Distinct internal AI analytic review of the base integrated proof with the prior norm-bound suggestion disclosed;37checks replayed. Own threshold and direct-source contributions excluded from independent acceptance."
+    },
+    {
+      "path": "review/adaptive_analytic_review.md",
+      "bytes": 7359,
+      "sha256": "22530d3d93e4b4afca55aedfb9bf0fcd5048263e5ebe39a3b1348c7626197994",
+      "git_blob": "23d5023f9e2aebafb9673bef0a87bbef3ccb8ae9",
+      "kind": "review",
+      "attach_to": [
+        "B08",
+        "B08.5",
+        "C14"
+      ],
+      "scope": "Distinct internal AI review of adjustable thresholds, all finite admission conditions, exact entropy exponents and retained full-source good contribution."
+    },
+    {
+      "path": "review/direct_source_analytic_review.md",
+      "bytes": 5949,
+      "sha256": "5e6f1091df3c92e97ec5b2b1bb98dca43791159d49aef142642e974848ca7aeb",
+      "git_blob": "8f3c22fa9fb9599ae402b841e0fe0273d26a00d6",
+      "kind": "review",
+      "attach_to": [
+        "B08",
+        "B08.5",
+        "C14"
+      ],
+      "scope": "Distinct review of direct-source coefficient signs, all output and coordinate subsets, original signed normalization, running interval and unchanged physical row budget; imported-normalization authorship disclosed."
+    },
+    {
+      "path": "review/current_analytic_review.md",
+      "bytes": 9464,
+      "sha256": "e4c6e069360be06daf278b011867737c6e2f04c391654c40325668e69911810b",
+      "git_blob": "8b07134d60401b54e390c4ef40f638659dabb6f8",
+      "kind": "review",
+      "attach_to": [
+        "C14",
+        "E07"
+      ],
+      "scope": "Distinct internal AI analytic review and41check replay of uniform complete currents, mass-zero endpoint and all mixed raw tags; physical rescaling and negative-mass losses retained."
+    },
+    {
+      "path": "review/normalization_analytic_review.md",
+      "bytes": 5307,
+      "sha256": "0c44e5e76ab3e7d49fea7ac6c1ff0be7dabca2d003ad0758cc3d88f7e583de44",
+      "git_blob": "4471278b2b4b5339ed33ca6c5a538660f45b1c09",
+      "kind": "review",
+      "attach_to": [
+        "B08",
+        "B08.5"
+      ],
+      "scope": "Distinct internal AI review and17check replay of the actual Wilson pointwise obstruction; all full Fourier factors and admitted finite conditions checked."
+    },
+    {
+      "path": "review/input_acceptance_audit.md",
+      "bytes": 12587,
+      "sha256": "cfef9142769f342a47266b5edb18ab078110665b9830c9a322c62c29041b43b7",
+      "git_blob": "1d4e75942d894992e7ff1c1f16f5c0a6de5a880c",
+      "kind": "review",
+      "attach_to": [
+        "B08",
+        "B08.5",
+        "C14",
+        "E07"
+      ],
+      "scope": "Unchanged original acceptance and exact frozen component receipts;95primarychecks. No new complete gate, score refinement or accounting credit; actual critical-domain and full defect conditions remain unmet."
+    },
+    {
+      "path": "verification_manifest.json",
+      "bytes": 14131,
+      "sha256": "f88ba8edc1b4645b8997ccac07030b386ddd265a989c8c6568d2a2570c6b7ed4",
+      "git_blob": "01eeeef573842f9007f23e4369b0de990d028bd2",
+      "kind": "certificate",
+      "attach_to": [
+        "B08",
+        "C14"
+      ],
+      "scope": "Exact95primary grouped-check accounting, frozen file hashes, immutable input blobs and distinct AI author/reviewer attribution; finite-check and original acceptance boundaries explicit."
+    }
+  ]
+}

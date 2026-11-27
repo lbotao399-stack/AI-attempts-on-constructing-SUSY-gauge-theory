@@ -1,0 +1,51 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/normalization",
+  "human_operator": "Li Botao",
+  "author": "/root",
+  "review_type": "Distinct internal AI analytic review with disclosed prior norm-bound suggestion; not external human or formal verification",
+  "decision": "accept_base_integrated_theorem_at_stated_scope",
+  "input_commit": "c8445b5a2f305f4a6599b312748db00fc878ce47",
+  "command": "python3 -I -B /workspace/scratch/6b268efce3cf/research/averaging/verify_integrated_kinetic_comparison.py --check",
+  "exit_code": 0,
+  "declared_grouped_check_count": 37,
+  "all_checks_passed": true,
+  "frozen_certificate_exact_match": true,
+  "files": [
+    {
+      "path": "averaging/integrated_kinetic_comparison.md",
+      "bytes": 15654,
+      "sha256": "28c915cb671304ba93945fe2742d8fa01d32c31b4cbdf974eb851a935908c9b5",
+      "git_blob": "fb840ddc90a090cc4927bc274df6c988542abd57"
+    },
+    {
+      "path": "averaging/verify_integrated_kinetic_comparison.py",
+      "bytes": 20747,
+      "sha256": "47a5d811c87a70818e4ca5e9a8a81e5fd63bc13f4c8963a539f9c20db08a0124",
+      "git_blob": "52a7480add99c727dc5eebfc99f4474d0210536f"
+    },
+    {
+      "path": "averaging/integrated_kinetic_comparison_certificate.json",
+      "bytes": 9348,
+      "sha256": "367d0c4d8586642a5e086f5a7a0969292b61413346d6352cad461a2beb6af359",
+      "git_blob": "f6406028f3ebd9b467f6221762ab0bdf526fbffb"
+    },
+    {
+      "path": "normalization/reviews/integrated_kinetic_analytic_review.md",
+      "bytes": 8745,
+      "sha256": "6f6cdcb58776b170f79ed85e78fc6e5b6e978dfa3a28026a596daa24bc33c71b",
+      "git_blob": "06793f5b2928f1f3f4744f481f873a5e0be8cfc3"
+    }
+  ],
+  "new_gate_credit": 0,
+  "independence_boundary": [
+    "Reviewer suggested sharper principal-Pfaffian operator-norm estimate before review.",
+    "Reviewer authored threshold supplement and proposed adaptive tube; those are independently reviewed by /root/scope_review, not by this receipt.",
+    "Reviewer authored direct-source proof after /root/scope_review strategy; /root is its independent analytic reviewer."
+  ],
+  "excluded_claims": [
+    "No actual tuned-mass inclusion",
+    "No physical Ward residual or compatible interacting trajectory",
+    "No complete C14 or new B08 leaf",
+    "No formal proof-kernel or external human review"
+  ]
+}
