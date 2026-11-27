@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "tested_twist": [
+    1,
+    1,
+    0
+  ],
+  "native_majorana_size": 15552,
+  "pf_hop_scaling_exponent": 7776,
+  "odd_shift_preserves_checkerboard": false,
+  "odd_shift_invalid_forward_two_hop_examples": 648,
+  "logabs_pf_factored": false,
+  "absolute_thermal_normalization_verified": false,
+  "anchors": [
+    {
+      "anchor": "U700050",
+      "raw_sha256": "f4dfe913167fb602347fab4a075cc0e635a1828f8ac57e833af2c316688cbe5d",
+      "source_file_sha256": "86409fbaf506a5d7e13a878cee713bf7631785331bec6e5dbdcef8f27c713049",
+      "exact_raw_loop_cross_abs_floor": 0.1444909703985323,
+      "literal_twisted_action_minus_untwisted": [
+        489.2858859465,
+        489.2858859466
+      ],
+      "mass": "0",
+      "orig_AP_Pf_sign": 1,
+      "screw_AP_Pf_sign": 1,
+      "orig_P_Pf_sign": 1,
+      "screw_P_Pf_sign": 1
+    },
+    {
+      "anchor": "U819000-0",
+      "raw_sha256": "dfbc1f758c478ced98739b92e58d440b8faa3d7dae791b76a1ee37e20c551ee8",
+      "source_file_sha256": "39c786e4a30b070afc7ceec50d6d2733ff6dc32d8f72df62d7bbc7c73c8689ec",
+      "exact_raw_loop_cross_abs_floor": 0.0711770329844268,
+      "literal_twisted_action_minus_untwisted": [
+        528.2432888839,
+        528.243288884
+      ],
+      "mass": "0",
+      "orig_AP_Pf_sign": 1,
+      "screw_AP_Pf_sign": 1,
+      "orig_P_Pf_sign": 1,
+      "screw_P_Pf_sign": 1
+    }
+  ]
+}

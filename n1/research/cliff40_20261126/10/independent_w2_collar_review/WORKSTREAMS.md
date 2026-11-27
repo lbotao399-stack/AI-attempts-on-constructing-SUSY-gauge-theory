@@ -283,3 +283,7 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 ### 2026-11-27 22:30 UTC+08:00: source-preserving reductions and native acquisition precheck
 
 - [Six checked lanes](physical_gates_2230/README.md), including audit of 8,256 original Ward rows and the exact first proposed jointly calibrated endpoint packet. No new native calibrated pair and no score promotion.
+
+### 2026-11-27 22:37 UTC+08:00: native routing and source-bound controls
+
+- [Six new scopes](physical_gates_2237/README.md) including physical-route schema, measured archived screw perturbations, original C15 norm-caller countercontrols, and exact typed C16 weak coupling probe. No global score promotion.

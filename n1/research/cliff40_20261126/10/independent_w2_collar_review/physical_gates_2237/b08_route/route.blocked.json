@@ -1,0 +1,1 @@
+{"K0": null, "N": 36, "first_coarse_side": 12, "geometry_only": true, "mass_endpoints": ["-1/20155392", "0"], "missing": ["native_stepdata_36_to_12", "H3_initializer", "H4_same_history_route", "terminal_beta0_calibration", "raw_signed_endpoint_intervals", "connected_source_guard"], "scope": "NO_ELIGIBLE_TWO_ENDPOINT_PACKET", "t": 12}

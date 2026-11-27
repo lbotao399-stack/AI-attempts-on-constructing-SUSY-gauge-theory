@@ -1,0 +1,51 @@
+{
+  "scope": "actual native independent SU2 noise kernel; predicted full fine law expectation X not evaluated",
+  "noise_zero_push_Haar": true,
+  "typed_beta_arguments_independent": true,
+  "table": {
+    "0": {
+      "a": [
+        "0",
+        "0"
+      ],
+      "variance": [
+        "1/4",
+        "1/4"
+      ],
+      "loop_attenuation": [
+        "0",
+        "0"
+      ]
+    },
+    "1": {
+      "a": [
+        "375302693547/1562500000000",
+        "24019372387009/100000000000000"
+      ],
+      "variance": [
+        "11086290170157/50000000000000",
+        "4434516068063/20000000000000"
+      ],
+      "loop_attenuation": [
+        "33284851321/10000000000000",
+        "332848513211/100000000000000"
+      ]
+    },
+    "2": {
+      "a": [
+        "43312742672231/100000000000000",
+        "5414092834029/12500000000000"
+      ],
+      "variance": [
+        "1016934325859/6250000000000",
+        "3254189842749/20000000000000"
+      ],
+      "loop_attenuation": [
+        "3519352279111/100000000000000",
+        "439919034889/12500000000000"
+      ]
+    }
+  },
+  "physical_C16_projection_equivalence": false,
+  "X_margin": null
+}

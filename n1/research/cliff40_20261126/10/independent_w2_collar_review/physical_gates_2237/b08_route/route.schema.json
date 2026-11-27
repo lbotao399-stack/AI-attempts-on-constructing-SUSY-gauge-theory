@@ -1,0 +1,411 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "K0_bookkeeping": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "bare_calendar_only": {
+              "const": true
+            },
+            "evidence_digest": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            "number_description": {
+              "minLength": 1,
+              "type": "string"
+            }
+          },
+          "required": [
+            "number_description",
+            "bare_calendar_only",
+            "evidence_digest"
+          ],
+          "type": "object"
+        }
+      ]
+    },
+    "N": {
+      "const": 36
+    },
+    "bare_beta_convention": {
+      "const": "4/g^2"
+    },
+    "connected_chart_partition_denominator_and_original_matching_evidence": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "first_coarse_side": {
+      "const": 12
+    },
+    "full_chart_same_history_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "native_stepdata_36_to_12_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "physical_scale_id": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "pr173_reference_head": {
+      "const": "6f35f9b6f6f9a4b23df8cd97ceab08ab6ab3e5f8"
+    },
+    "scope": {
+      "const": "CAPTURED_FOR_REVIEW_NOT_ADMITTED"
+    },
+    "source_current_trace_contact_normalization_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "surface_Lives_Starter_and_input_coordinates_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "t": {
+      "const": 12
+    },
+    "terminal_beta0_definition_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "terminal_beta0_target": {
+      "pattern": "^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$",
+      "type": "string"
+    },
+    "theta": {
+      "const": "0"
+    },
+    "two_endpoint_payload": {
+      "items": false,
+      "maxItems": 2,
+      "minItems": 2,
+      "prefixItems": [
+        {
+          "additionalProperties": false,
+          "properties": {
+            "bare_beta_W_interval": {
+              "items": {
+                "pattern": "^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$",
+                "type": "string"
+              },
+              "maxItems": 2,
+              "minItems": 2,
+              "type": "array"
+            },
+            "beta_noise_interval": {
+              "items": {
+                "pattern": "^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$",
+                "type": "string"
+              },
+              "maxItems": 2,
+              "minItems": 2,
+              "type": "array"
+            },
+            "calibrated_C_level_evidence": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            "coupling_source_regulator_matching_error_budget_digest": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            "endpoint_operator_evidence": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            "label": {
+              "const": "left"
+            },
+            "mass_exact": {
+              "const": "-1/20155392"
+            },
+            "raw_signed_independent_integrals": {
+              "additionalProperties": false,
+              "properties": {
+                "Z": {
+                  "items": {
+                    "pattern": "^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$",
+                    "type": "string"
+                  },
+                  "maxItems": 2,
+                  "minItems": 2,
+                  "type": "array"
+                },
+                "c1": {
+                  "items": {
+                    "pattern": "^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$",
+                    "type": "string"
+                  },
+                  "maxItems": 2,
+                  "minItems": 2,
+                  "type": "array"
+                },
+                "c2": {
+                  "items": {
+                    "pattern": "^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$",
+                    "type": "string"
+                  },
+                  "maxItems": 2,
+                  "minItems": 2,
+                  "type": "array"
+                },
+                "s1": {
+                  "items": {
+                    "pattern": "^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$",
+                    "type": "string"
+                  },
+                  "maxItems": 2,
+                  "minItems": 2,
+                  "type": "array"
+                },
+                "s2": {
+                  "items": {
+                    "pattern": "^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$",
+                    "type": "string"
+                  },
+                  "maxItems": 2,
+                  "minItems": 2,
+                  "type": "array"
+                },
+                "tau1": {
+                  "items": {
+                    "pattern": "^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$",
+                    "type": "string"
+                  },
+                  "maxItems": 2,
+                  "minItems": 2,
+                  "type": "array"
+                },
+                "tau2": {
+                  "items": {
+                    "pattern": "^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$",
+                    "type": "string"
+                  },
+                  "maxItems": 2,
+                  "minItems": 2,
+                  "type": "array"
+                }
+              },
+              "required": [
+                "Z",
+                "c1",
+                "c2",
+                "tau1",
+                "tau2",
+                "s1",
+                "s2"
+              ],
+              "type": "object"
+            },
+            "same_history_digest": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            "terminal_beta0_interval": {
+              "items": {
+                "pattern": "^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$",
+                "type": "string"
+              },
+              "maxItems": 2,
+              "minItems": 2,
+              "type": "array"
+            }
+          },
+          "required": [
+            "label",
+            "mass_exact",
+            "same_history_digest",
+            "bare_beta_W_interval",
+            "beta_noise_interval",
+            "terminal_beta0_interval",
+            "calibrated_C_level_evidence",
+            "endpoint_operator_evidence",
+            "raw_signed_independent_integrals",
+            "coupling_source_regulator_matching_error_budget_digest"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "bare_beta_W_interval": {
+              "items": {
+                "pattern": "^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$",
+                "type": "string"
+              },
+              "maxItems": 2,
+              "minItems": 2,
+              "type": "array"
+            },
+            "beta_noise_interval": {
+              "items": {
+                "pattern": "^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$",
+                "type": "string"
+              },
+              "maxItems": 2,
+              "minItems": 2,
+              "type": "array"
+            },
+            "calibrated_C_level_evidence": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            "coupling_source_regulator_matching_error_budget_digest": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            "endpoint_operator_evidence": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            "label": {
+              "const": "right"
+            },
+            "mass_exact": {
+              "const": "0"
+            },
+            "raw_signed_independent_integrals": {
+              "additionalProperties": false,
+              "properties": {
+                "Z": {
+                  "items": {
+                    "pattern": "^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$",
+                    "type": "string"
+                  },
+                  "maxItems": 2,
+                  "minItems": 2,
+                  "type": "array"
+                },
+                "c1": {
+                  "items": {
+                    "pattern": "^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$",
+                    "type": "string"
+                  },
+                  "maxItems": 2,
+                  "minItems": 2,
+                  "type": "array"
+                },
+                "c2": {
+                  "items": {
+                    "pattern": "^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$",
+                    "type": "string"
+                  },
+                  "maxItems": 2,
+                  "minItems": 2,
+                  "type": "array"
+                },
+                "s1": {
+                  "items": {
+                    "pattern": "^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$",
+                    "type": "string"
+                  },
+                  "maxItems": 2,
+                  "minItems": 2,
+                  "type": "array"
+                },
+                "s2": {
+                  "items": {
+                    "pattern": "^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$",
+                    "type": "string"
+                  },
+                  "maxItems": 2,
+                  "minItems": 2,
+                  "type": "array"
+                },
+                "tau1": {
+                  "items": {
+                    "pattern": "^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$",
+                    "type": "string"
+                  },
+                  "maxItems": 2,
+                  "minItems": 2,
+                  "type": "array"
+                },
+                "tau2": {
+                  "items": {
+                    "pattern": "^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$",
+                    "type": "string"
+                  },
+                  "maxItems": 2,
+                  "minItems": 2,
+                  "type": "array"
+                }
+              },
+              "required": [
+                "Z",
+                "c1",
+                "c2",
+                "tau1",
+                "tau2",
+                "s1",
+                "s2"
+              ],
+              "type": "object"
+            },
+            "same_history_digest": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            "terminal_beta0_interval": {
+              "items": {
+                "pattern": "^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$",
+                "type": "string"
+              },
+              "maxItems": 2,
+              "minItems": 2,
+              "type": "array"
+            }
+          },
+          "required": [
+            "label",
+            "mass_exact",
+            "same_history_digest",
+            "bare_beta_W_interval",
+            "beta_noise_interval",
+            "terminal_beta0_interval",
+            "calibrated_C_level_evidence",
+            "endpoint_operator_evidence",
+            "raw_signed_independent_integrals",
+            "coupling_source_regulator_matching_error_budget_digest"
+          ],
+          "type": "object"
+        }
+      ],
+      "type": "array"
+    },
+    "two_output_response_H4_evidence": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    }
+  },
+  "required": [
+    "scope",
+    "N",
+    "t",
+    "first_coarse_side",
+    "physical_scale_id",
+    "theta",
+    "pr173_reference_head",
+    "K0_bookkeeping",
+    "bare_beta_convention",
+    "terminal_beta0_definition_digest",
+    "terminal_beta0_target",
+    "native_stepdata_36_to_12_digest",
+    "surface_Lives_Starter_and_input_coordinates_digest",
+    "two_output_response_H4_evidence",
+    "source_current_trace_contact_normalization_digest",
+    "full_chart_same_history_digest",
+    "two_endpoint_payload",
+    "connected_chart_partition_denominator_and_original_matching_evidence"
+  ],
+  "type": "object"
+}
