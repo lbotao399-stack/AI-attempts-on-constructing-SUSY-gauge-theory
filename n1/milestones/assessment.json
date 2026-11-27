@@ -6,16 +6,16 @@
   "route_scores": {
     "native_original": 25,
     "native_corners": 26,
-    "wilson_majorana": 40.3
+    "wilson_majorana": 40.32
   },
   "main_only_route_scores": {
     "native_original": 20,
     "native_corners": 21,
     "wilson_majorana": 0
   },
-  "headline_score": 40.3,
+  "headline_score": 40.32,
   "main_only_headline_score": 21,
-  "cross_route_coverage": 40.3,
+  "cross_route_coverage": 40.32,
   "main_only_cross_route_coverage": 21,
   "categories": [
     {
@@ -38,7 +38,7 @@
       "scores": {
         "native_original": 1,
         "native_corners": 1,
-        "wilson_majorana": 8.3
+        "wilson_majorana": 8.32
       },
       "atomic_gate_count": 16
     },
@@ -129,9 +129,9 @@
     },
     "wilson_majorana": {
       "blocked": 0,
-      "complete": 38,
+      "complete": 39,
       "open": 31,
-      "partial": 12
+      "partial": 11
     }
   },
   "route_scores_rational": {
@@ -144,19 +144,19 @@
       "denominator": 1
     },
     "wilson_majorana": {
-      "numerator": 403,
-      "denominator": 10
+      "numerator": 1008,
+      "denominator": 25
     }
   },
   "headline_score_rational": {
-    "numerator": 403,
-    "denominator": 10
+    "numerator": 1008,
+    "denominator": 25
   },
-  "assessment_state": "proposed",
+  "assessment_state": "reviewed",
   "scoring_revision": {
     "from_map_version": "1.2.0",
     "to_map_version": "1.3.0",
-    "kind": "total_preserving_pending_absolute_calibration_refinement",
+    "kind": "total_preserving_refinement_with_new_absolute_calibration_credit",
     "date_utc": "2026-11-27",
     "human_operator": "Li Botao",
     "proposal_author": "ChatGPT, GPT-6 Astra Pro, /root",
@@ -238,8 +238,8 @@
         "denominator": 1
       },
       "wilson_majorana": {
-        "numerator": 0,
-        "denominator": 1
+        "numerator": 1,
+        "denominator": 50
       }
     },
     "accounting_only_score_increment_rational": {
@@ -270,10 +270,35 @@
         "denominator": 50
       }
     },
-    "accounting_change_reason": "Pending map 1.3.0 preserves the complete B08.2.2 tenth and subdivides it into absolute physical calibration of weight 1/50 and remaining actual-domain conditioning of weight 4/50. The prior assessment and new-map old-evidence baseline both remain exactly Wilson 403/10=40.3. The subdivision adds zero points. Both new leaves remain incomplete until separately accepted new proof and actual immutable review evidence justify completion. The proposed absolute-anchor theorem could earn only the first 1/50; critical-domain placement, sufficient conditioning there, tuning and the trajectory remain open. Both native scores stay unchanged. This is the historical theta-zero route; the general-theta family remains unassessed.",
-    "review_status": "pending",
-    "review_evidence": [],
-    "publication_condition": "No new credit before the quantitative absolute-anchor proof, distinct analytic and scientific-conjunction reviews, implementation review and actual published output have been verified at immutable pins."
+    "accounting_change_reason": "Map 1.3.0 preserves the complete B08.2.2 tenth and all earlier scientific criteria. Old evidence under the new subdivision remains exactly Wilson 403/10=40.3, so accounting alone adds zero. The newly proved and separately reviewed quantitative absolute calibration completes only Wilson B08.2.2.1, adding 1/50 and giving 1008/25=40.32. The residual actual-domain leaf B08.2.2.2 stays partial. Original B08 stays open, and actual critical-domain adequacy, tuning, trajectory and renormalized source obligations remain unproved. Native 25/26 remain unchanged; the general-theta family is unassessed.",
+    "review_status": "accepted",
+    "review_evidence": [
+      {
+        "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/response/reviews/absolute_determinant_anchor_review.md",
+        "sections": "Complete stated proof and verification boundary",
+        "scope": "New separately reviewed quantitative absolute calibration of the original theta-zero normalized determinant, with exact degree and explicit positive margin on admitted same-family candidate subintervals. Actual tuned-mass inclusion and sufficient conditioning there remain unproved. This supports only B08.2.2.1 after the reviewed refinement; it does not close original B08."
+      },
+      {
+        "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/reviews/absolute_anchor_scope_review.md",
+        "sections": "Complete stated proof and verification boundary",
+        "scope": "New separately reviewed quantitative absolute calibration of the original theta-zero normalized determinant, with exact degree and explicit positive margin on admitted same-family candidate subintervals. Actual tuned-mass inclusion and sufficient conditioning there remain unproved. This supports only B08.2.2.1 after the reviewed refinement; it does not close original B08."
+      },
+      {
+        "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/reviews/absolute_anchor_implementation_review.md",
+        "sections": "Complete stated proof and verification boundary",
+        "scope": "Distinct static implementation, isolated pending preparation and accounting review; no actual later accepting execution or remote publication is certified by this review."
+      }
+    ],
+    "publication_condition": "The complete proof, distinct analytic and scientific-conjunction reviews, implementation review and exact pending candidate are pinned at actual science commit 5e00d7b396f2292603f10d290053175e56e2f2a2. This evidence application requires a further distinct actual-output audit before the branch is submitted.",
+    "accepted_proof_commit": "5e00d7b396f2292603f10d290053175e56e2f2a2",
+    "accepted_proof_evidence": [
+      {
+        "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/scope/absolute_original_determinant_anchor.md",
+        "sections": "Complete stated proof and verification boundary",
+        "scope": "New separately reviewed quantitative absolute calibration of the original theta-zero normalized determinant, with exact degree and explicit positive margin on admitted same-family candidate subintervals. Actual tuned-mass inclusion and sufficient conditioning there remain unproved. This supports only B08.2.2.1 after the reviewed refinement; it does not close original B08."
+      }
+    ],
+    "finalization_author": "ChatGPT, GPT-6 Astra Pro, /root"
   },
   "refined_milestones": {
     "B08": {
@@ -287,7 +312,7 @@
       "route_credit": {
         "native_original": 0,
         "native_corners": 0,
-        "wilson_majorana": 0.3
+        "wilson_majorana": 0.32
       },
       "route_credit_rational": {
         "native_original": {
@@ -299,8 +324,8 @@
           "denominator": 1
         },
         "wilson_majorana": {
-          "numerator": 3,
-          "denominator": 10
+          "numerator": 8,
+          "denominator": 25
         }
       },
       "part_route_statuses": {
@@ -344,7 +369,7 @@
         "B08.2.2.1": {
           "native_original": "partial",
           "native_corners": "partial",
-          "wilson_majorana": "partial"
+          "wilson_majorana": "complete"
         },
         "B08.2.2.2": {
           "native_original": "partial",
@@ -382,7 +407,7 @@
           "route_credit": {
             "native_original": 0,
             "native_corners": 0,
-            "wilson_majorana": 0.1
+            "wilson_majorana": 0.12
           },
           "route_credit_rational": {
             "native_original": {
@@ -394,8 +419,8 @@
               "denominator": 1
             },
             "wilson_majorana": {
-              "numerator": 1,
-              "denominator": 10
+              "numerator": 3,
+              "denominator": 25
             }
           },
           "part_route_statuses": {
@@ -425,7 +450,7 @@
           "route_credit": {
             "native_original": 0,
             "native_corners": 0,
-            "wilson_majorana": 0
+            "wilson_majorana": 0.02
           },
           "route_credit_rational": {
             "native_original": {
@@ -437,15 +462,15 @@
               "denominator": 1
             },
             "wilson_majorana": {
-              "numerator": 0,
-              "denominator": 1
+              "numerator": 1,
+              "denominator": 50
             }
           },
           "part_route_statuses": {
             "B08.2.2.1": {
               "native_original": "partial",
               "native_corners": "partial",
-              "wilson_majorana": "partial"
+              "wilson_majorana": "complete"
             },
             "B08.2.2.2": {
               "native_original": "partial",

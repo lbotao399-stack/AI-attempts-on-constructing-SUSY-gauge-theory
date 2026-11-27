@@ -428,6 +428,43 @@
       },
       "completed_route_atoms": [],
       "proof_and_review_commit": "53e47dee5a33162463f244271b50302561c5b44d"
+    },
+    {
+      "commit": "5e00d7b396f2292603f10d290053175e56e2f2a2",
+      "previous_assessment": "9b4dac37de58729ce0734963ab47e287e1cfee33",
+      "change_type": "reviewed_absolute_calibration_with_total_preserving_map_refinement",
+      "summary": "Map 1.3.0 preserves the complete B08.2.2 tenth and all earlier scientific criteria. Old evidence under the new subdivision remains exactly Wilson 403/10=40.3, so accounting alone adds zero. The newly proved and separately reviewed quantitative absolute calibration completes only Wilson B08.2.2.1, adding 1/50 and giving 1008/25=40.32. The residual actual-domain leaf B08.2.2.2 stays partial. Original B08 stays open, and actual critical-domain adequacy, tuning, trajectory and renormalized source obligations remain unproved. Native 25/26 remain unchanged; the general-theta family is unassessed.",
+      "route_point_deltas_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 1,
+          "denominator": 50
+        }
+      },
+      "accounting_only_point_deltas_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        }
+      },
+      "completed_route_atoms": [
+        "wilson_majorana:B08.2.2.1"
+      ]
     }
   ],
   "evidence_branches": [
@@ -554,6 +591,11 @@
     {
       "pull_request": 166,
       "commit": "f93e673a00254e362fda297b2ba8ff8b993837d1",
+      "state_at_assessment": "open"
+    },
+    {
+      "pull_request": 166,
+      "commit": "5e00d7b396f2292603f10d290053175e56e2f2a2",
       "state_at_assessment": "open"
     }
   ],
@@ -7667,6 +7709,176 @@
       "pull_request": 166,
       "kind": "scope_review",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53e47dee5a33162463f244271b50302561c5b44d/n1/research/cliff40_20261126/15/b08_theta_family/reviews/evidence_preparation_review.md"
+    },
+    {
+      "id": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/scope/absolute_original_determinant_anchor.md",
+      "path": "n1/research/cliff40_20261126/15/b08_theta_interface_control/scope/absolute_original_determinant_anchor.md",
+      "commit": "5e00d7b396f2292603f10d290053175e56e2f2a2",
+      "blob_sha": "78763b28c179c38dea01e473f99fcab8df8c4a31",
+      "availability": "open_pull_request",
+      "pull_request": 166,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5e00d7b396f2292603f10d290053175e56e2f2a2/n1/research/cliff40_20261126/15/b08_theta_interface_control/scope/absolute_original_determinant_anchor.md"
+    },
+    {
+      "id": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/scope/verify_absolute_original_determinant_anchor.py",
+      "path": "n1/research/cliff40_20261126/15/b08_theta_interface_control/scope/verify_absolute_original_determinant_anchor.py",
+      "commit": "5e00d7b396f2292603f10d290053175e56e2f2a2",
+      "blob_sha": "eeeb4813df8326460a1e0e60e287c2fcadcdc318",
+      "availability": "open_pull_request",
+      "pull_request": 166,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5e00d7b396f2292603f10d290053175e56e2f2a2/n1/research/cliff40_20261126/15/b08_theta_interface_control/scope/verify_absolute_original_determinant_anchor.py"
+    },
+    {
+      "id": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/scope/absolute_original_determinant_anchor_certificate.json",
+      "path": "n1/research/cliff40_20261126/15/b08_theta_interface_control/scope/absolute_original_determinant_anchor_certificate.json",
+      "commit": "5e00d7b396f2292603f10d290053175e56e2f2a2",
+      "blob_sha": "89d53bd56a29d9ea5ed7e3cc8c4fdebc71c06941",
+      "availability": "open_pull_request",
+      "pull_request": 166,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5e00d7b396f2292603f10d290053175e56e2f2a2/n1/research/cliff40_20261126/15/b08_theta_interface_control/scope/absolute_original_determinant_anchor_certificate.json"
+    },
+    {
+      "id": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/response/reviews/absolute_determinant_anchor_review.md",
+      "path": "n1/research/cliff40_20261126/15/b08_theta_interface_control/response/reviews/absolute_determinant_anchor_review.md",
+      "commit": "5e00d7b396f2292603f10d290053175e56e2f2a2",
+      "blob_sha": "bb0567a15b10203c3a37c71778d41f913142d49d",
+      "availability": "open_pull_request",
+      "pull_request": 166,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5e00d7b396f2292603f10d290053175e56e2f2a2/n1/research/cliff40_20261126/15/b08_theta_interface_control/response/reviews/absolute_determinant_anchor_review.md"
+    },
+    {
+      "id": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/reviews/absolute_anchor_verifier_review.md",
+      "path": "n1/research/cliff40_20261126/15/b08_theta_interface_control/reviews/absolute_anchor_verifier_review.md",
+      "commit": "5e00d7b396f2292603f10d290053175e56e2f2a2",
+      "blob_sha": "a56c84abc70bf4e897b74361721d9cd6fae25e51",
+      "availability": "open_pull_request",
+      "pull_request": 166,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5e00d7b396f2292603f10d290053175e56e2f2a2/n1/research/cliff40_20261126/15/b08_theta_interface_control/reviews/absolute_anchor_verifier_review.md"
+    },
+    {
+      "id": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/reviews/absolute_anchor_scope_review.md",
+      "path": "n1/research/cliff40_20261126/15/b08_theta_interface_control/reviews/absolute_anchor_scope_review.md",
+      "commit": "5e00d7b396f2292603f10d290053175e56e2f2a2",
+      "blob_sha": "3bb3e9a418ee41ee38d967a01517e35c1a02c07c",
+      "availability": "open_pull_request",
+      "pull_request": 166,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5e00d7b396f2292603f10d290053175e56e2f2a2/n1/research/cliff40_20261126/15/b08_theta_interface_control/reviews/absolute_anchor_scope_review.md"
+    },
+    {
+      "id": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/interface/full_link_theta_variation.md",
+      "path": "n1/research/cliff40_20261126/15/b08_theta_interface_control/interface/full_link_theta_variation.md",
+      "commit": "5e00d7b396f2292603f10d290053175e56e2f2a2",
+      "blob_sha": "cea3d6b8f469f4e7086ef125ea5567df6bb6111b",
+      "availability": "open_pull_request",
+      "pull_request": 166,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5e00d7b396f2292603f10d290053175e56e2f2a2/n1/research/cliff40_20261126/15/b08_theta_interface_control/interface/full_link_theta_variation.md"
+    },
+    {
+      "id": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/interface/verify_full_link_theta_variation.py",
+      "path": "n1/research/cliff40_20261126/15/b08_theta_interface_control/interface/verify_full_link_theta_variation.py",
+      "commit": "5e00d7b396f2292603f10d290053175e56e2f2a2",
+      "blob_sha": "1bf63c0b044a262599dcc1d07b015aa26cc1b4b3",
+      "availability": "open_pull_request",
+      "pull_request": 166,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5e00d7b396f2292603f10d290053175e56e2f2a2/n1/research/cliff40_20261126/15/b08_theta_interface_control/interface/verify_full_link_theta_variation.py"
+    },
+    {
+      "id": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/interface/full_link_theta_variation_certificate.json",
+      "path": "n1/research/cliff40_20261126/15/b08_theta_interface_control/interface/full_link_theta_variation_certificate.json",
+      "commit": "5e00d7b396f2292603f10d290053175e56e2f2a2",
+      "blob_sha": "e49a3e4bcd5ffad8a693ba66a71e13b2fc943c55",
+      "availability": "open_pull_request",
+      "pull_request": 166,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5e00d7b396f2292603f10d290053175e56e2f2a2/n1/research/cliff40_20261126/15/b08_theta_interface_control/interface/full_link_theta_variation_certificate.json"
+    },
+    {
+      "id": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/response/reviews/full_link_variation_review.md",
+      "path": "n1/research/cliff40_20261126/15/b08_theta_interface_control/response/reviews/full_link_variation_review.md",
+      "commit": "5e00d7b396f2292603f10d290053175e56e2f2a2",
+      "blob_sha": "bf51e797f83a071cd79d8a7d7c4beedf4c71e8ec",
+      "availability": "open_pull_request",
+      "pull_request": 166,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5e00d7b396f2292603f10d290053175e56e2f2a2/n1/research/cliff40_20261126/15/b08_theta_interface_control/response/reviews/full_link_variation_review.md"
+    },
+    {
+      "id": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/reviews/interface_verifier_review.md",
+      "path": "n1/research/cliff40_20261126/15/b08_theta_interface_control/reviews/interface_verifier_review.md",
+      "commit": "5e00d7b396f2292603f10d290053175e56e2f2a2",
+      "blob_sha": "9af17aff6ff37bc3b32fc6721bd85c4389e59492",
+      "availability": "open_pull_request",
+      "pull_request": 166,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5e00d7b396f2292603f10d290053175e56e2f2a2/n1/research/cliff40_20261126/15/b08_theta_interface_control/reviews/interface_verifier_review.md"
+    },
+    {
+      "id": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/response/normalized_theta_interface_sources.md",
+      "path": "n1/research/cliff40_20261126/15/b08_theta_interface_control/response/normalized_theta_interface_sources.md",
+      "commit": "5e00d7b396f2292603f10d290053175e56e2f2a2",
+      "blob_sha": "96520b700ef94c6a710f3fc9d82fb880172dce0e",
+      "availability": "open_pull_request",
+      "pull_request": 166,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5e00d7b396f2292603f10d290053175e56e2f2a2/n1/research/cliff40_20261126/15/b08_theta_interface_control/response/normalized_theta_interface_sources.md"
+    },
+    {
+      "id": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/interface/reviews/normalized_source_review.md",
+      "path": "n1/research/cliff40_20261126/15/b08_theta_interface_control/interface/reviews/normalized_source_review.md",
+      "commit": "5e00d7b396f2292603f10d290053175e56e2f2a2",
+      "blob_sha": "7cd5f2f4f9407d8454805378b8ea742fba05107c",
+      "availability": "open_pull_request",
+      "pull_request": 166,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5e00d7b396f2292603f10d290053175e56e2f2a2/n1/research/cliff40_20261126/15/b08_theta_interface_control/interface/reviews/normalized_source_review.md"
+    },
+    {
+      "id": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/reviews/absolute_anchor_implementation_review.md",
+      "path": "n1/research/cliff40_20261126/15/b08_theta_interface_control/reviews/absolute_anchor_implementation_review.md",
+      "commit": "5e00d7b396f2292603f10d290053175e56e2f2a2",
+      "blob_sha": "5d93c1b63ffbc13450c0acbc95996f2772148be8",
+      "availability": "open_pull_request",
+      "pull_request": 166,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5e00d7b396f2292603f10d290053175e56e2f2a2/n1/research/cliff40_20261126/15/b08_theta_interface_control/reviews/absolute_anchor_implementation_review.md"
+    },
+    {
+      "id": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/verification_manifest.json",
+      "path": "n1/research/cliff40_20261126/15/b08_theta_interface_control/verification_manifest.json",
+      "commit": "5e00d7b396f2292603f10d290053175e56e2f2a2",
+      "blob_sha": "4e45ce0f09ba98dea289c1d5d9ee77e2c328886d",
+      "availability": "open_pull_request",
+      "pull_request": 166,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5e00d7b396f2292603f10d290053175e56e2f2a2/n1/research/cliff40_20261126/15/b08_theta_interface_control/verification_manifest.json"
+    },
+    {
+      "id": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/README.md",
+      "path": "n1/research/cliff40_20261126/15/b08_theta_interface_control/README.md",
+      "commit": "5e00d7b396f2292603f10d290053175e56e2f2a2",
+      "blob_sha": "4c0e251784399c6be52a16866cbd93a4e93c5784",
+      "availability": "open_pull_request",
+      "pull_request": 166,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5e00d7b396f2292603f10d290053175e56e2f2a2/n1/research/cliff40_20261126/15/b08_theta_interface_control/README.md"
+    },
+    {
+      "id": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/scoring/finalize_evidence.py",
+      "path": "n1/research/cliff40_20261126/15/b08_theta_interface_control/scoring/finalize_evidence.py",
+      "commit": "5e00d7b396f2292603f10d290053175e56e2f2a2",
+      "blob_sha": "c22872e2fafb6a1e2e33ad8f1db5b3222e853e07",
+      "availability": "open_pull_request",
+      "pull_request": 166,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5e00d7b396f2292603f10d290053175e56e2f2a2/n1/research/cliff40_20261126/15/b08_theta_interface_control/scoring/finalize_evidence.py"
     }
   ],
   "milestones": [
@@ -9908,6 +10120,91 @@
           "source": "53e47dee5a33162463f244271b50302561c5b44d:n1/research/cliff40_20261126/15/b08_theta_family/reviews/evidence_preparation_review.md",
           "sections": "Complete stated result, proof and verification boundary",
           "scope": "Static implementation review of the guarded evidence preparation helper. It does not grant mathematical acceptance or certify any later execution, output, commit or publication. Historical theta-zero scores remain unchanged; the general-theta family has no newly assigned construction score."
+        },
+        {
+          "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/scope/absolute_original_determinant_anchor.md",
+          "sections": "Complete stated proof and verification boundary",
+          "scope": "New separately reviewed quantitative absolute calibration of the original theta-zero normalized determinant, with exact degree and explicit positive margin on admitted same-family candidate subintervals. Actual tuned-mass inclusion and sufficient conditioning there remain unproved. This supports only B08.2.2.1 after the reviewed refinement; it does not close original B08."
+        },
+        {
+          "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/scope/verify_absolute_original_determinant_anchor.py",
+          "sections": "Complete stated proof and verification boundary",
+          "scope": "New separately reviewed quantitative absolute calibration of the original theta-zero normalized determinant, with exact degree and explicit positive margin on admitted same-family candidate subintervals. Actual tuned-mass inclusion and sufficient conditioning there remain unproved. This supports only B08.2.2.1 after the reviewed refinement; it does not close original B08."
+        },
+        {
+          "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/scope/absolute_original_determinant_anchor_certificate.json",
+          "sections": "Complete stated proof and verification boundary",
+          "scope": "New separately reviewed quantitative absolute calibration of the original theta-zero normalized determinant, with exact degree and explicit positive margin on admitted same-family candidate subintervals. Actual tuned-mass inclusion and sufficient conditioning there remain unproved. This supports only B08.2.2.1 after the reviewed refinement; it does not close original B08."
+        },
+        {
+          "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/response/reviews/absolute_determinant_anchor_review.md",
+          "sections": "Complete stated proof and verification boundary",
+          "scope": "New separately reviewed quantitative absolute calibration of the original theta-zero normalized determinant, with exact degree and explicit positive margin on admitted same-family candidate subintervals. Actual tuned-mass inclusion and sufficient conditioning there remain unproved. This supports only B08.2.2.1 after the reviewed refinement; it does not close original B08."
+        },
+        {
+          "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/reviews/absolute_anchor_verifier_review.md",
+          "sections": "Complete stated proof and verification boundary",
+          "scope": "New separately reviewed quantitative absolute calibration of the original theta-zero normalized determinant, with exact degree and explicit positive margin on admitted same-family candidate subintervals. Actual tuned-mass inclusion and sufficient conditioning there remain unproved. This supports only B08.2.2.1 after the reviewed refinement; it does not close original B08."
+        },
+        {
+          "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/reviews/absolute_anchor_scope_review.md",
+          "sections": "Complete stated proof and verification boundary",
+          "scope": "New separately reviewed quantitative absolute calibration of the original theta-zero normalized determinant, with exact degree and explicit positive margin on admitted same-family candidate subintervals. Actual tuned-mass inclusion and sufficient conditioning there remain unproved. This supports only B08.2.2.1 after the reviewed refinement; it does not close original B08."
+        },
+        {
+          "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/interface/full_link_theta_variation.md",
+          "sections": "Complete stated proof and verification boundary",
+          "scope": "New complete lattice theta-interface variation or normalized source theorem at its explicit domain and coefficientwise scope. All original fields, complete sources, interface measures and pointwise spectator requirements are retained. No renormalized summed source norm, critical-domain inclusion, general-theta construction score or separate historical theta-zero credit is supplied."
+        },
+        {
+          "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/interface/verify_full_link_theta_variation.py",
+          "sections": "Complete stated proof and verification boundary",
+          "scope": "New complete lattice theta-interface variation or normalized source theorem at its explicit domain and coefficientwise scope. All original fields, complete sources, interface measures and pointwise spectator requirements are retained. No renormalized summed source norm, critical-domain inclusion, general-theta construction score or separate historical theta-zero credit is supplied."
+        },
+        {
+          "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/interface/full_link_theta_variation_certificate.json",
+          "sections": "Complete stated proof and verification boundary",
+          "scope": "New complete lattice theta-interface variation or normalized source theorem at its explicit domain and coefficientwise scope. All original fields, complete sources, interface measures and pointwise spectator requirements are retained. No renormalized summed source norm, critical-domain inclusion, general-theta construction score or separate historical theta-zero credit is supplied."
+        },
+        {
+          "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/response/reviews/full_link_variation_review.md",
+          "sections": "Complete stated proof and verification boundary",
+          "scope": "New complete lattice theta-interface variation or normalized source theorem at its explicit domain and coefficientwise scope. All original fields, complete sources, interface measures and pointwise spectator requirements are retained. No renormalized summed source norm, critical-domain inclusion, general-theta construction score or separate historical theta-zero credit is supplied."
+        },
+        {
+          "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/reviews/interface_verifier_review.md",
+          "sections": "Complete stated proof and verification boundary",
+          "scope": "New complete lattice theta-interface variation or normalized source theorem at its explicit domain and coefficientwise scope. All original fields, complete sources, interface measures and pointwise spectator requirements are retained. No renormalized summed source norm, critical-domain inclusion, general-theta construction score or separate historical theta-zero credit is supplied."
+        },
+        {
+          "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/response/normalized_theta_interface_sources.md",
+          "sections": "Complete stated proof and verification boundary",
+          "scope": "New complete lattice theta-interface variation or normalized source theorem at its explicit domain and coefficientwise scope. All original fields, complete sources, interface measures and pointwise spectator requirements are retained. No renormalized summed source norm, critical-domain inclusion, general-theta construction score or separate historical theta-zero credit is supplied."
+        },
+        {
+          "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/interface/reviews/normalized_source_review.md",
+          "sections": "Complete stated proof and verification boundary",
+          "scope": "New complete lattice theta-interface variation or normalized source theorem at its explicit domain and coefficientwise scope. All original fields, complete sources, interface measures and pointwise spectator requirements are retained. No renormalized summed source norm, critical-domain inclusion, general-theta construction score or separate historical theta-zero credit is supplied."
+        },
+        {
+          "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/reviews/absolute_anchor_implementation_review.md",
+          "sections": "Complete stated proof and verification boundary",
+          "scope": "Distinct static implementation, isolated pending preparation and accounting review; no actual later accepting execution or remote publication is certified by this review."
+        },
+        {
+          "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/verification_manifest.json",
+          "sections": "Complete stated proof and verification boundary",
+          "scope": "Exact frozen proof/review/source hashes and actual finite replays. Declared scientific/provenance finite total59;8 accounting tests are separate. Finite checks do not prove critical tuning, an interacting continuum limit or general-theta assessment."
+        },
+        {
+          "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/README.md",
+          "sections": "Complete stated proof and verification boundary",
+          "scope": "Integrated scope, exact results and verification boundaries of the new absolute-calibration and theta-interface packet. Canonical acceptance is separately pinned; no original B08 closure is asserted."
+        },
+        {
+          "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/scoring/finalize_evidence.py",
+          "sections": "Complete stated proof and verification boundary",
+          "scope": "Reviewed guarded accounting implementation. It requires actual published pending and proof/review bytes before applying the single accepted absolute-calibration leaf; its execution and actual output require separate verification."
         }
       ],
       "dependencies": [
@@ -10270,6 +10567,41 @@
               "source": "53e47dee5a33162463f244271b50302561c5b44d:n1/research/cliff40_20261126/15/b08_theta_family/reviews/evidence_preparation_review.md",
               "sections": "Complete stated result, proof and verification boundary",
               "scope": "Static implementation review of the guarded evidence preparation helper. It does not grant mathematical acceptance or certify any later execution, output, commit or publication. Historical theta-zero scores remain unchanged; the general-theta family has no newly assigned construction score."
+            },
+            {
+              "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/scope/absolute_original_determinant_anchor.md",
+              "sections": "Complete stated proof and verification boundary",
+              "scope": "New separately reviewed quantitative absolute calibration of the original theta-zero normalized determinant, with exact degree and explicit positive margin on admitted same-family candidate subintervals. Actual tuned-mass inclusion and sufficient conditioning there remain unproved. This supports only B08.2.2.1 after the reviewed refinement; it does not close original B08."
+            },
+            {
+              "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/scope/verify_absolute_original_determinant_anchor.py",
+              "sections": "Complete stated proof and verification boundary",
+              "scope": "New separately reviewed quantitative absolute calibration of the original theta-zero normalized determinant, with exact degree and explicit positive margin on admitted same-family candidate subintervals. Actual tuned-mass inclusion and sufficient conditioning there remain unproved. This supports only B08.2.2.1 after the reviewed refinement; it does not close original B08."
+            },
+            {
+              "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/scope/absolute_original_determinant_anchor_certificate.json",
+              "sections": "Complete stated proof and verification boundary",
+              "scope": "New separately reviewed quantitative absolute calibration of the original theta-zero normalized determinant, with exact degree and explicit positive margin on admitted same-family candidate subintervals. Actual tuned-mass inclusion and sufficient conditioning there remain unproved. This supports only B08.2.2.1 after the reviewed refinement; it does not close original B08."
+            },
+            {
+              "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/response/reviews/absolute_determinant_anchor_review.md",
+              "sections": "Complete stated proof and verification boundary",
+              "scope": "New separately reviewed quantitative absolute calibration of the original theta-zero normalized determinant, with exact degree and explicit positive margin on admitted same-family candidate subintervals. Actual tuned-mass inclusion and sufficient conditioning there remain unproved. This supports only B08.2.2.1 after the reviewed refinement; it does not close original B08."
+            },
+            {
+              "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/reviews/absolute_anchor_verifier_review.md",
+              "sections": "Complete stated proof and verification boundary",
+              "scope": "New separately reviewed quantitative absolute calibration of the original theta-zero normalized determinant, with exact degree and explicit positive margin on admitted same-family candidate subintervals. Actual tuned-mass inclusion and sufficient conditioning there remain unproved. This supports only B08.2.2.1 after the reviewed refinement; it does not close original B08."
+            },
+            {
+              "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/reviews/absolute_anchor_scope_review.md",
+              "sections": "Complete stated proof and verification boundary",
+              "scope": "New separately reviewed quantitative absolute calibration of the original theta-zero normalized determinant, with exact degree and explicit positive margin on admitted same-family candidate subintervals. Actual tuned-mass inclusion and sufficient conditioning there remain unproved. This supports only B08.2.2.1 after the reviewed refinement; it does not close original B08."
+            },
+            {
+              "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/reviews/absolute_anchor_implementation_review.md",
+              "sections": "Complete stated proof and verification boundary",
+              "scope": "Distinct static implementation, isolated pending preparation and accounting review; no actual later accepting execution or remote publication is certified by this review."
             }
           ],
           "credit_divisor": 10,
@@ -10573,6 +10905,41 @@
                   "source": "53e47dee5a33162463f244271b50302561c5b44d:n1/research/cliff40_20261126/15/b08_theta_family/reviews/evidence_preparation_review.md",
                   "sections": "Complete stated result, proof and verification boundary",
                   "scope": "Static implementation review of the guarded evidence preparation helper. It does not grant mathematical acceptance or certify any later execution, output, commit or publication. Historical theta-zero scores remain unchanged; the general-theta family has no newly assigned construction score."
+                },
+                {
+                  "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/scope/absolute_original_determinant_anchor.md",
+                  "sections": "Complete stated proof and verification boundary",
+                  "scope": "New separately reviewed quantitative absolute calibration of the original theta-zero normalized determinant, with exact degree and explicit positive margin on admitted same-family candidate subintervals. Actual tuned-mass inclusion and sufficient conditioning there remain unproved. This supports only B08.2.2.1 after the reviewed refinement; it does not close original B08."
+                },
+                {
+                  "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/scope/verify_absolute_original_determinant_anchor.py",
+                  "sections": "Complete stated proof and verification boundary",
+                  "scope": "New separately reviewed quantitative absolute calibration of the original theta-zero normalized determinant, with exact degree and explicit positive margin on admitted same-family candidate subintervals. Actual tuned-mass inclusion and sufficient conditioning there remain unproved. This supports only B08.2.2.1 after the reviewed refinement; it does not close original B08."
+                },
+                {
+                  "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/scope/absolute_original_determinant_anchor_certificate.json",
+                  "sections": "Complete stated proof and verification boundary",
+                  "scope": "New separately reviewed quantitative absolute calibration of the original theta-zero normalized determinant, with exact degree and explicit positive margin on admitted same-family candidate subintervals. Actual tuned-mass inclusion and sufficient conditioning there remain unproved. This supports only B08.2.2.1 after the reviewed refinement; it does not close original B08."
+                },
+                {
+                  "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/response/reviews/absolute_determinant_anchor_review.md",
+                  "sections": "Complete stated proof and verification boundary",
+                  "scope": "New separately reviewed quantitative absolute calibration of the original theta-zero normalized determinant, with exact degree and explicit positive margin on admitted same-family candidate subintervals. Actual tuned-mass inclusion and sufficient conditioning there remain unproved. This supports only B08.2.2.1 after the reviewed refinement; it does not close original B08."
+                },
+                {
+                  "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/reviews/absolute_anchor_verifier_review.md",
+                  "sections": "Complete stated proof and verification boundary",
+                  "scope": "New separately reviewed quantitative absolute calibration of the original theta-zero normalized determinant, with exact degree and explicit positive margin on admitted same-family candidate subintervals. Actual tuned-mass inclusion and sufficient conditioning there remain unproved. This supports only B08.2.2.1 after the reviewed refinement; it does not close original B08."
+                },
+                {
+                  "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/reviews/absolute_anchor_scope_review.md",
+                  "sections": "Complete stated proof and verification boundary",
+                  "scope": "New separately reviewed quantitative absolute calibration of the original theta-zero normalized determinant, with exact degree and explicit positive margin on admitted same-family candidate subintervals. Actual tuned-mass inclusion and sufficient conditioning there remain unproved. This supports only B08.2.2.1 after the reviewed refinement; it does not close original B08."
+                },
+                {
+                  "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/reviews/absolute_anchor_implementation_review.md",
+                  "sections": "Complete stated proof and verification boundary",
+                  "scope": "Distinct static implementation, isolated pending preparation and accounting review; no actual later accepting execution or remote publication is certified by this review."
                 }
               ],
               "routes": {
@@ -10633,7 +11000,43 @@
                       "The finite domain must belong to that same physical law. An auxiliary normalized transfer or contact form is not the physical determinant. Critical-domain placement and adequate rates there are not inferred from this leaf."
                     ]
                   },
-                  "evidence": [],
+                  "evidence": [
+                    {
+                      "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/scope/absolute_original_determinant_anchor.md",
+                      "sections": "Complete stated proof and verification boundary",
+                      "scope": "New separately reviewed quantitative absolute calibration of the original theta-zero normalized determinant, with exact degree and explicit positive margin on admitted same-family candidate subintervals. Actual tuned-mass inclusion and sufficient conditioning there remain unproved. This supports only B08.2.2.1 after the reviewed refinement; it does not close original B08."
+                    },
+                    {
+                      "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/scope/verify_absolute_original_determinant_anchor.py",
+                      "sections": "Complete stated proof and verification boundary",
+                      "scope": "New separately reviewed quantitative absolute calibration of the original theta-zero normalized determinant, with exact degree and explicit positive margin on admitted same-family candidate subintervals. Actual tuned-mass inclusion and sufficient conditioning there remain unproved. This supports only B08.2.2.1 after the reviewed refinement; it does not close original B08."
+                    },
+                    {
+                      "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/scope/absolute_original_determinant_anchor_certificate.json",
+                      "sections": "Complete stated proof and verification boundary",
+                      "scope": "New separately reviewed quantitative absolute calibration of the original theta-zero normalized determinant, with exact degree and explicit positive margin on admitted same-family candidate subintervals. Actual tuned-mass inclusion and sufficient conditioning there remain unproved. This supports only B08.2.2.1 after the reviewed refinement; it does not close original B08."
+                    },
+                    {
+                      "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/response/reviews/absolute_determinant_anchor_review.md",
+                      "sections": "Complete stated proof and verification boundary",
+                      "scope": "New separately reviewed quantitative absolute calibration of the original theta-zero normalized determinant, with exact degree and explicit positive margin on admitted same-family candidate subintervals. Actual tuned-mass inclusion and sufficient conditioning there remain unproved. This supports only B08.2.2.1 after the reviewed refinement; it does not close original B08."
+                    },
+                    {
+                      "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/reviews/absolute_anchor_verifier_review.md",
+                      "sections": "Complete stated proof and verification boundary",
+                      "scope": "New separately reviewed quantitative absolute calibration of the original theta-zero normalized determinant, with exact degree and explicit positive margin on admitted same-family candidate subintervals. Actual tuned-mass inclusion and sufficient conditioning there remain unproved. This supports only B08.2.2.1 after the reviewed refinement; it does not close original B08."
+                    },
+                    {
+                      "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/reviews/absolute_anchor_scope_review.md",
+                      "sections": "Complete stated proof and verification boundary",
+                      "scope": "New separately reviewed quantitative absolute calibration of the original theta-zero normalized determinant, with exact degree and explicit positive margin on admitted same-family candidate subintervals. Actual tuned-mass inclusion and sufficient conditioning there remain unproved. This supports only B08.2.2.1 after the reviewed refinement; it does not close original B08."
+                    },
+                    {
+                      "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/reviews/absolute_anchor_implementation_review.md",
+                      "sections": "Complete stated proof and verification boundary",
+                      "scope": "Distinct static implementation, isolated pending preparation and accounting review; no actual later accepting execution or remote publication is certified by this review."
+                    }
+                  ],
                   "routes": {
                     "native_original": {
                       "status": "partial",
@@ -10654,13 +11057,44 @@
                       "next_action": "Supply and separately review this exact physical obligation at immutable proof and review pins."
                     },
                     "wilson_majorana": {
-                      "status": "partial",
-                      "closure_note": "A separately accepted quantitative absolute calibration is not yet recorded for this route.",
-                      "closure_evidence": [],
-                      "hypothesis_checks": [],
-                      "excluded_claims": [],
-                      "remaining_condition": "A separately accepted quantitative absolute calibration is not yet recorded for this route.",
-                      "next_action": "Supply and separately review this exact physical obligation at immutable proof and review pins."
+                      "status": "complete",
+                      "closure_note": "The separately reviewed exact leading mass coefficient and complete charged-line transfer bound give an explicit positive absolute lower bound for the original normalized Ward determinant on explicit-width admitted subintervals at every required cutoff of one allowed simultaneous running family. The stronger theorem holds at every beta at least four and therefore removes the old exceptional-coupling condition. This closes only absolute physical calibration; it does not place an actual critical mass in those intervals or show sufficient conditioning for tuning.",
+                      "closure_evidence": [
+                        {
+                          "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/scope/absolute_original_determinant_anchor.md",
+                          "sections": "Complete stated proof and verification boundary",
+                          "scope": "New separately reviewed quantitative absolute calibration of the original theta-zero normalized determinant, with exact degree and explicit positive margin on admitted same-family candidate subintervals. Actual tuned-mass inclusion and sufficient conditioning there remain unproved. This supports only B08.2.2.1 after the reviewed refinement; it does not close original B08."
+                        },
+                        {
+                          "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/response/reviews/absolute_determinant_anchor_review.md",
+                          "sections": "Complete stated proof and verification boundary",
+                          "scope": "New separately reviewed quantitative absolute calibration of the original theta-zero normalized determinant, with exact degree and explicit positive margin on admitted same-family candidate subintervals. Actual tuned-mass inclusion and sufficient conditioning there remain unproved. This supports only B08.2.2.1 after the reviewed refinement; it does not close original B08."
+                        },
+                        {
+                          "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/reviews/absolute_anchor_scope_review.md",
+                          "sections": "Complete stated proof and verification boundary",
+                          "scope": "New separately reviewed quantitative absolute calibration of the original theta-zero normalized determinant, with exact degree and explicit positive margin on admitted same-family candidate subintervals. Actual tuned-mass inclusion and sufficient conditioning there remain unproved. This supports only B08.2.2.1 after the reviewed refinement; it does not close original B08."
+                        },
+                        {
+                          "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/reviews/absolute_anchor_implementation_review.md",
+                          "sections": "Complete stated proof and verification boundary",
+                          "scope": "Distinct static implementation, isolated pending preparation and accounting review; no actual later accepting execution or remote publication is certified by this review."
+                        }
+                      ],
+                      "hypothesis_checks": [
+                        "Original theta-zero compact Wilson gauge law and physical adjoint Majorana field, complete clovers, original spinor/color positions and independent integrated histories are retained.",
+                        "Three divides N, N at least 36, t=N/3, beta at least4 and the full signed mass cap |m| at most1/2592.",
+                        "The normalized margin includes the original physical Z_N squared, with explicit cutoff and coupling dependence and no unknown interacting determinant value.",
+                        "One fixed positive allowed running constant is used at all sufficiently large required periods; the proof holds for every such fixed constant.",
+                        "Distinct analytic and scientific criterion reviews accept this finite absolute-calibration scope. Finite symbolic checks alone are not used as the analytic supplier."
+                      ],
+                      "excluded_claims": [
+                        "No actual tuned-mass inclusion or sufficient conditioning on its critical domain.",
+                        "No numerator sign, physical residual limit, compatible critical trajectory or renormalized full-source norm.",
+                        "No physical mass gap, cutoff-independent determinant floor, power-law signal, native-route transfer or general-theta construction score."
+                      ],
+                      "remaining_condition": "",
+                      "next_action": "Use the absolute calibration to address the actual-domain applicability and sufficient losses retained in B08.2.2.2; construct the original tuning and trajectory under B08.3-B08.5."
                     }
                   }
                 },
@@ -19890,11 +20324,11 @@
       ]
     }
   ],
-  "review_scope": "Scope review of pinned repository arguments and their hypotheses, with separate independent reviews of every new closing packet. The stage-30 review corrected common complex-chart source constants, canonical/oriented Berezin normalization, thermal coordinate-group assumptions, and the distinction between generic skew kernels and the actual bare-zero Wilson kernel. Exact finite checks verify only their executed identities. External analytic inputs are explicit and were not all re-proved. No external human refereeing or formal proof certification is claimed. The stage-35 review accepts only the nonnegative-bare-mass Wilson E03 and E05 packets. It separately checks the first-step cluster scope, actual free fermion locality, full source saturation and the two probe obstructions. The recorded thin-edge obstruction is strengthened to all closed Wilson currents; it prevents an unsupported all-step C11 inference. Exact finite programs are replayed only for their declared algebraic claims. The follow-up separately accepts Wilson B10 structural compatibility and the complete curved-background C11 component. Reviews check full normalization, all winding paths and finite volumes, connected support after nonlinear mean substitution, the complete Gaussian determinant, coefficientwise Majorana Gram bounds, source radii and the exact product-measure cluster application. At that stage, C07/C12/C14 remained partial and C15-C18 remained open at their existing scope. Intermediate flat-chart and 33-point audits are preserved as historical inputs and superseded only by the explicitly reviewed curved theorem. The stage40 continuation has separately attributed AI reviews of compact coercivity, positive cuts, complete quartic/source identities, an independently different rational calculation of all 495 coefficients, forest transformation, complete GOOD extraction and positive-reference/global-chart scope. A finite-torus path-symmetry issue and the full coarse-coefficient support in the chart counterexample were corrected during review. The stage40 bounded results remained partial under the unchanged acceptance criteria. The PR 36 complete quartic and final scope reviews support the existing C07 point, now published mechanically. The locality continuation has separate AI reviews of the full compact curvature reference and inverse atoms, complete source compensation, real local support, analytic soft-weight tails, mark-independent weighted product contraction and conditional 68-channel extraction. Full analytic compact joining and later-depth compensated physical membership remain open; C12/C13 receive zero additional credit. The independently reviewed PR35 connected compact C07 proof is retained alongside the canonical PR36 and locality packets. Its integration preserves the native-original C09 assessment and the finite-torus reflection obstruction from canonical commit3a1ef24ce9aa14136449c3935b159c9be1332f9c. No duplicate C07 point is assigned. The C13 continuation has two independent actual coarse-analytic assembly reviews, a full-output extraction review, a separate cover-template review, a direct Ward/large-gauge review and a frozen-clause audit. The old atomwise-invariant extraction is explicitly conditional and is not the physical closure. Two different exact programs check the finite gauge test matrix, including its fourth-order orientation-odd response; those calculations do not certify the analytic theorem. Only C13 gains two Wilson points, at its explicit complete first-step scope. C12 scale work and C15/C16 remain separate and uncredited. The final C12 continuation has two complete-component assembly reviews, two independent exact-history reviews, separately reviewed scalar/Majorana/forest inputs and a frozen-clause scope audit. The same actual input class is nonempty at every depth and includes the exact stabilizing correction. Its local complement and explicit scale sums use the existing C11 norm, while the true global tagged history uses C10 without substituting a local chart bound. The concurrent fixed-relative-coordinate kernel pole is preserved and checked against the guarded construction. Only C12 gains two Wilson points, reaching40 with all criteria unchanged. C14 critical physical-source normalization, C15 actual next-input closure and C16 physical tuning remain separate. Concurrent PR65, merged into canonical8b2f2e4e158e95b70745e02cf91e2926d3805a96, contributes its complete25-file compact-map/source-joining packet and immutable evidence unchanged. Its prior partial C12/C13 assessment remains in the historical update records; the independently reviewed PR35 closure is the current status. Its original review record follows: The compact-joining continuation has separately attributed AI reviews of the normalized changing compact reference, actual cross-cell obstruction, complete strong-source forest and rooted sum, corrected positive-reference moments and scalar budget, exact radial/shear and finite-depth compact changes, full Haar Jacobians, and the Cayley pole. The integration review corrected a summary prefactor omission while retaining the complete reference multiplier. The core forest overlap with PR52 is explicitly attributed. All source degrees and finite check scopes remain explicit. The physical mixed joining and later-family hypotheses remain open; all completion statuses and scores are unchanged. The complete-interface packet at 41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a was independently reviewed by the GPT-6 Astra Pro scope-review and coordinating agents, each outside their authored results. Its conditional and algebraic C14/C15 progress preserves all criteria and statuses; no new completion credit is assigned. The Issue83 packet at ca4c1a29a649893923487212a70d5de458fe7ffa has a separate GPT-6 Astra Pro mathematical scope review, independent exact replays, and an explicitly bounded counterexample statement. The preliminary 9^4 basis-dependent diagnostic was rejected and replaced by the original-basis 12^4 rational certificate before acceptance. Its complete-source and thermal examples retain their actual domains; the abstract transfer example is not identified with Wilson dynamics. No milestone criterion or route record changes. The B08 running-domain packet at f93e673a00254e362fda297b2ba8ff8b993837d1 has distinct internal AI analytic, scientific-conjunction, recursive-accounting and integration reviews. Only the original Wilson simultaneous finite-domain leaf B08.2.1 is accepted for one new tenth. All absolute critical-domain conditioning, actual tuning, compatible trajectory and source/locality obligations retain their prior status. Complete current faithfulness and polynomial absolute responses are separately reviewed supporting results without additional credit. No external human refereeing or formal proof verification is claimed.",
+  "review_scope": "Scope review of pinned repository arguments and their hypotheses, with separate independent reviews of every new closing packet. The stage-30 review corrected common complex-chart source constants, canonical/oriented Berezin normalization, thermal coordinate-group assumptions, and the distinction between generic skew kernels and the actual bare-zero Wilson kernel. Exact finite checks verify only their executed identities. External analytic inputs are explicit and were not all re-proved. No external human refereeing or formal proof certification is claimed. The stage-35 review accepts only the nonnegative-bare-mass Wilson E03 and E05 packets. It separately checks the first-step cluster scope, actual free fermion locality, full source saturation and the two probe obstructions. The recorded thin-edge obstruction is strengthened to all closed Wilson currents; it prevents an unsupported all-step C11 inference. Exact finite programs are replayed only for their declared algebraic claims. The follow-up separately accepts Wilson B10 structural compatibility and the complete curved-background C11 component. Reviews check full normalization, all winding paths and finite volumes, connected support after nonlinear mean substitution, the complete Gaussian determinant, coefficientwise Majorana Gram bounds, source radii and the exact product-measure cluster application. At that stage, C07/C12/C14 remained partial and C15-C18 remained open at their existing scope. Intermediate flat-chart and 33-point audits are preserved as historical inputs and superseded only by the explicitly reviewed curved theorem. The stage40 continuation has separately attributed AI reviews of compact coercivity, positive cuts, complete quartic/source identities, an independently different rational calculation of all 495 coefficients, forest transformation, complete GOOD extraction and positive-reference/global-chart scope. A finite-torus path-symmetry issue and the full coarse-coefficient support in the chart counterexample were corrected during review. The stage40 bounded results remained partial under the unchanged acceptance criteria. The PR 36 complete quartic and final scope reviews support the existing C07 point, now published mechanically. The locality continuation has separate AI reviews of the full compact curvature reference and inverse atoms, complete source compensation, real local support, analytic soft-weight tails, mark-independent weighted product contraction and conditional 68-channel extraction. Full analytic compact joining and later-depth compensated physical membership remain open; C12/C13 receive zero additional credit. The independently reviewed PR35 connected compact C07 proof is retained alongside the canonical PR36 and locality packets. Its integration preserves the native-original C09 assessment and the finite-torus reflection obstruction from canonical commit3a1ef24ce9aa14136449c3935b159c9be1332f9c. No duplicate C07 point is assigned. The C13 continuation has two independent actual coarse-analytic assembly reviews, a full-output extraction review, a separate cover-template review, a direct Ward/large-gauge review and a frozen-clause audit. The old atomwise-invariant extraction is explicitly conditional and is not the physical closure. Two different exact programs check the finite gauge test matrix, including its fourth-order orientation-odd response; those calculations do not certify the analytic theorem. Only C13 gains two Wilson points, at its explicit complete first-step scope. C12 scale work and C15/C16 remain separate and uncredited. The final C12 continuation has two complete-component assembly reviews, two independent exact-history reviews, separately reviewed scalar/Majorana/forest inputs and a frozen-clause scope audit. The same actual input class is nonempty at every depth and includes the exact stabilizing correction. Its local complement and explicit scale sums use the existing C11 norm, while the true global tagged history uses C10 without substituting a local chart bound. The concurrent fixed-relative-coordinate kernel pole is preserved and checked against the guarded construction. Only C12 gains two Wilson points, reaching40 with all criteria unchanged. C14 critical physical-source normalization, C15 actual next-input closure and C16 physical tuning remain separate. Concurrent PR65, merged into canonical8b2f2e4e158e95b70745e02cf91e2926d3805a96, contributes its complete25-file compact-map/source-joining packet and immutable evidence unchanged. Its prior partial C12/C13 assessment remains in the historical update records; the independently reviewed PR35 closure is the current status. Its original review record follows: The compact-joining continuation has separately attributed AI reviews of the normalized changing compact reference, actual cross-cell obstruction, complete strong-source forest and rooted sum, corrected positive-reference moments and scalar budget, exact radial/shear and finite-depth compact changes, full Haar Jacobians, and the Cayley pole. The integration review corrected a summary prefactor omission while retaining the complete reference multiplier. The core forest overlap with PR52 is explicitly attributed. All source degrees and finite check scopes remain explicit. The physical mixed joining and later-family hypotheses remain open; all completion statuses and scores are unchanged. The complete-interface packet at 41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a was independently reviewed by the GPT-6 Astra Pro scope-review and coordinating agents, each outside their authored results. Its conditional and algebraic C14/C15 progress preserves all criteria and statuses; no new completion credit is assigned. The Issue83 packet at ca4c1a29a649893923487212a70d5de458fe7ffa has a separate GPT-6 Astra Pro mathematical scope review, independent exact replays, and an explicitly bounded counterexample statement. The preliminary 9^4 basis-dependent diagnostic was rejected and replaced by the original-basis 12^4 rational certificate before acceptance. Its complete-source and thermal examples retain their actual domains; the abstract transfer example is not identified with Wilson dynamics. No milestone criterion or route record changes. The B08 running-domain packet at f93e673a00254e362fda297b2ba8ff8b993837d1 has distinct internal AI analytic, scientific-conjunction, recursive-accounting and integration reviews. Only the original Wilson simultaneous finite-domain leaf B08.2.1 is accepted for one new tenth. All absolute critical-domain conditioning, actual tuning, compatible trajectory and source/locality obligations retain their prior status. Complete current faithfulness and polynomial absolute responses are separately reviewed supporting results without additional credit. No external human refereeing or formal proof verification is claimed. The absolute-anchor packet at 5e00d7b396f2292603f10d290053175e56e2f2a2 has distinct internal AI analytic, criterion and implementation reviews. Only the newly quantified absolute calibration is credited as B08.2.2.1. Candidate intervals do not locate actual critical masses. The complete theta-interface source estimates are supporting unscored results. No external human refereeing or formal proof verification is claimed.",
   "scoring_revision": {
     "from_map_version": "1.2.0",
     "to_map_version": "1.3.0",
-    "kind": "total_preserving_pending_absolute_calibration_refinement",
+    "kind": "total_preserving_refinement_with_new_absolute_calibration_credit",
     "date_utc": "2026-11-27",
     "human_operator": "Li Botao",
     "proposal_author": "ChatGPT, GPT-6 Astra Pro, /root",
@@ -19976,8 +20410,8 @@
         "denominator": 1
       },
       "wilson_majorana": {
-        "numerator": 0,
-        "denominator": 1
+        "numerator": 1,
+        "denominator": 50
       }
     },
     "accounting_only_score_increment_rational": {
@@ -20008,10 +20442,35 @@
         "denominator": 50
       }
     },
-    "accounting_change_reason": "Pending map 1.3.0 preserves the complete B08.2.2 tenth and subdivides it into absolute physical calibration of weight 1/50 and remaining actual-domain conditioning of weight 4/50. The prior assessment and new-map old-evidence baseline both remain exactly Wilson 403/10=40.3. The subdivision adds zero points. Both new leaves remain incomplete until separately accepted new proof and actual immutable review evidence justify completion. The proposed absolute-anchor theorem could earn only the first 1/50; critical-domain placement, sufficient conditioning there, tuning and the trajectory remain open. Both native scores stay unchanged. This is the historical theta-zero route; the general-theta family remains unassessed.",
-    "review_status": "pending",
-    "review_evidence": [],
-    "publication_condition": "No new credit before the quantitative absolute-anchor proof, distinct analytic and scientific-conjunction reviews, implementation review and actual published output have been verified at immutable pins."
+    "accounting_change_reason": "Map 1.3.0 preserves the complete B08.2.2 tenth and all earlier scientific criteria. Old evidence under the new subdivision remains exactly Wilson 403/10=40.3, so accounting alone adds zero. The newly proved and separately reviewed quantitative absolute calibration completes only Wilson B08.2.2.1, adding 1/50 and giving 1008/25=40.32. The residual actual-domain leaf B08.2.2.2 stays partial. Original B08 stays open, and actual critical-domain adequacy, tuning, trajectory and renormalized source obligations remain unproved. Native 25/26 remain unchanged; the general-theta family is unassessed.",
+    "review_status": "accepted",
+    "review_evidence": [
+      {
+        "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/response/reviews/absolute_determinant_anchor_review.md",
+        "sections": "Complete stated proof and verification boundary",
+        "scope": "New separately reviewed quantitative absolute calibration of the original theta-zero normalized determinant, with exact degree and explicit positive margin on admitted same-family candidate subintervals. Actual tuned-mass inclusion and sufficient conditioning there remain unproved. This supports only B08.2.2.1 after the reviewed refinement; it does not close original B08."
+      },
+      {
+        "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/reviews/absolute_anchor_scope_review.md",
+        "sections": "Complete stated proof and verification boundary",
+        "scope": "New separately reviewed quantitative absolute calibration of the original theta-zero normalized determinant, with exact degree and explicit positive margin on admitted same-family candidate subintervals. Actual tuned-mass inclusion and sufficient conditioning there remain unproved. This supports only B08.2.2.1 after the reviewed refinement; it does not close original B08."
+      },
+      {
+        "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/reviews/absolute_anchor_implementation_review.md",
+        "sections": "Complete stated proof and verification boundary",
+        "scope": "Distinct static implementation, isolated pending preparation and accounting review; no actual later accepting execution or remote publication is certified by this review."
+      }
+    ],
+    "publication_condition": "The complete proof, distinct analytic and scientific-conjunction reviews, implementation review and exact pending candidate are pinned at actual science commit 5e00d7b396f2292603f10d290053175e56e2f2a2. This evidence application requires a further distinct actual-output audit before the branch is submitted.",
+    "accepted_proof_commit": "5e00d7b396f2292603f10d290053175e56e2f2a2",
+    "accepted_proof_evidence": [
+      {
+        "source": "5e00d7b396f2292603f10d290053175e56e2f2a2:n1/research/cliff40_20261126/15/b08_theta_interface_control/scope/absolute_original_determinant_anchor.md",
+        "sections": "Complete stated proof and verification boundary",
+        "scope": "New separately reviewed quantitative absolute calibration of the original theta-zero normalized determinant, with exact degree and explicit positive margin on admitted same-family candidate subintervals. Actual tuned-mass inclusion and sufficient conditioning there remain unproved. This supports only B08.2.2.1 after the reviewed refinement; it does not close original B08."
+      }
+    ],
+    "finalization_author": "ChatGPT, GPT-6 Astra Pro, /root"
   },
   "scoring_revision_history": [
     {

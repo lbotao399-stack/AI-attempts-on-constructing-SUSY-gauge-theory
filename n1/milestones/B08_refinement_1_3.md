@@ -1,8 +1,6 @@
 # Map 1.3.0 proposal: absolute calibration and actual tuning domains
 
-**Status: pending distinct scientific and implementation review; no new
-completion credit.** The pending assessment remains Wilson
-\(403/10=40.3\), native original 25 and native corners 26.
+**Status: accepted after distinct analytic, scientific-conjunction and implementation review.** Only Wilson B08.2.2.1 is newly complete. The exact score is \(1008/25=40.32\); native scores remain 25 and 26. The pending proposal and its 40.3 baseline below are preserved as the publication history.
 
 27 November 2026, America/Los_Angeles. Human operator: Li Botao.
 Proposal and accounting implementation author: ChatGPT, GPT-6 Astra Pro,
@@ -214,3 +212,15 @@ may a separately reviewed evidence update mark Wilson B08.2.2.1
 complete, cite those real objects, and recompute the assessment.
 An independent output review must verify the resulting actual
 commit and preservation. Until then this is a proposal at 40.3.
+
+
+## 6. Accepted evidence application
+
+The exact pending candidate, complete determinant theorem and separately attributed reviews are published at actual commit 5e00d7b396f2292603f10d290053175e56e2f2a2. Only Wilson B08.2.2.1 is changed to complete.
+
+- [scope/absolute_original_determinant_anchor.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5e00d7b396f2292603f10d290053175e56e2f2a2/n1/research/cliff40_20261126/15/b08_theta_interface_control/scope/absolute_original_determinant_anchor.md)
+- [response/reviews/absolute_determinant_anchor_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5e00d7b396f2292603f10d290053175e56e2f2a2/n1/research/cliff40_20261126/15/b08_theta_interface_control/response/reviews/absolute_determinant_anchor_review.md)
+- [reviews/absolute_anchor_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5e00d7b396f2292603f10d290053175e56e2f2a2/n1/research/cliff40_20261126/15/b08_theta_interface_control/reviews/absolute_anchor_scope_review.md)
+- [reviews/absolute_anchor_implementation_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5e00d7b396f2292603f10d290053175e56e2f2a2/n1/research/cliff40_20261126/15/b08_theta_interface_control/reviews/absolute_anchor_implementation_review.md)
+
+The exact accounting is 403/10 + 1/50 = 1008/25 = 40.32; accounting-only credit is zero. All 700 prior evidence objects and every prior route record remain. B08.2.2.2 and both conditioning parents remain partial; original B08 remains open. No actual critical-domain inclusion or general-theta score is inferred. The separate output audit is recorded with the published assessment.

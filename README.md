@@ -4,7 +4,21 @@
 
 Target: one interacting untwisted four-dimensional $\mathcal N=1$, $SU(2)$ supersymmetric Yang–Mills theory from an exact lattice or nonperturbative construction. Later targets: $\mathcal N=4$ super Yang–Mills and an MSSM-like theory.
 
-## Latest B08 continuation: the vacuum angle
+## Latest accepted B08 advance: 40.32
+
+**The reviewed theta-zero Wilson–Majorana score is 1008/25 = 40.32 under map 1.3.0.** The [absolute determinant theorem](n1/research/cliff40_20261126/15/b08_theta_interface_control/scope/absolute_original_determinant_anchor.md) completes only B08.2.2.1, worth 1/50. Native scores remain 25 and 26. Original B08 remains open; the general-theta construction has no assigned score.
+
+For every beta at least four and every required period N at least 36 divisible by three, with t=N/3, the original unnormalized Ward determinant polynomial has a strictly positive highest mass coefficient. The theorem gives an explicit absolute normalized lower bound on a closed subinterval of every prescribed interval inside the original signed mass cap. It keeps every physical field, original source, complete clover, thermal sign, and the two independent gauge histories. It uses no physical mass-gap assumption. The selected interval is not proved to contain an actual tuned mass; sufficient conditioning there, the physical residual and a compatible interacting trajectory remain open.
+
+The same [scientific packet](n1/research/cliff40_20261126/15/b08_theta_interface_control/README.md) also proves finite variation of the integer-charge interface and normalized bounds for every original interface source coefficient and derivative. Those estimates retain the distributional Ward term and its probability-Haar normalization. They receive no separate theta-zero points and do not establish the full renormalized general-theta source norm.
+
+The [reviewed map refinement](n1/milestones/B08_refinement_1_3.md) splits the previously uncredited B08.2.2 tenth into absolute calibration of weight 1/50 and remaining actual-domain conditioning of weight 4/50. All original parent requirements remain. Old evidence under the new map still scores 403/10, so the subdivision adds zero points; the new separately reviewed proof adds exactly 1/50. The prior [map-1.2.0 assessment](n1/milestones/history/map_1_2_0/assessment.json) is preserved byte for byte.
+
+**Verification:** 59 declared exact finite checks passed with separate replays. Distinct internal AI reviews cover the proofs, their scope, accounting, and publication. Finite checks and AI reviews are not formal verification or external human refereeing. [Verification manifest](n1/research/cliff40_20261126/15/b08_theta_interface_control/verification_manifest.json) · [Current assessment](n1/milestones/assessment.json).
+
+The earlier continuation summaries below retain their original dates and scope. Their historical 40.3 statements are superseded only by the accepted 1/50 calibration result above.
+
+## Previous B08 continuation: the vacuum angle
 
 **The requested 40.35 is not established. The accepted theta-zero Wilson score remains 403/10 = 40.3; the general-theta extension has no assigned construction score.** The [new reviewed packet](n1/research/cliff40_20261126/15/b08_theta_family/README.md) incorporates the user's coupling convention
 
@@ -27,23 +41,23 @@ The complete Ward identity retains the distributional contribution from charge i
 
 The assessment and score table below retain their original theta-zero scope. Original B08 remains open; all criteria, weights and route states are preserved.
 
-## Status
+## Current assessment
 
-Milestone map 1.2.0: 75 stable milestones, 80 atomic gates, 100 points. Each atomic gate earns its whole declared weight only when its full acceptance is met and separately reviewed. Scores include scoped reviewed evidence in open pull requests.
+Milestone map 1.3.0: 75 stable milestones, 81 atomic gates, 100 points. Each atomic gate earns its whole declared weight only when its full acceptance is met and separately reviewed. Scores include scoped reviewed evidence in open pull requests.
 
-B08 retains its original one-point acceptance and remains open. The [reviewed refinement](n1/milestones/B08_refinement_1_2.md) separates finite regular domains on one allowed simultaneous coupling family from the remaining conditioning on the actual critical domain. The new original running-domain theorem completes B08.2.1: **201/5 + 1/10 = 403/10 = 40.3**. Old evidence alone still scores 40.2 under this map; the accounting-only change is zero. The [previous map 1.1.0 assessment](n1/milestones/history/map_1_1_0/assessment.json) remains 40.2, and the [original map 1.0.0 assessment](n1/milestones/history/map_1_0_0/assessment.json) remains 40.
+B08 retains its original one-point acceptance and remains open. Its reviewed contributions are B08.1 = 1/5, B08.2.1 = 1/10, and the new absolute-calibration leaf B08.2.2.1 = 1/50. Thus **40 + 1/5 + 1/10 + 1/50 = 1008/25 = 40.32**. The [reviewed refinement](n1/milestones/B08_refinement_1_3.md) preserves all actual-domain conditioning and tuning requirements. Old evidence under map 1.3.0 still gives 40.3; accounting alone adds zero. Earlier map assessments remain reproducible in the milestone history.
 
 | Route | Regulator | Score |
 |---|---|---:|
-| Wilson–Majorana | compact Wilson gauge action, one adjoint Wilson–Majorana gluino, thermal boundary conditions | 40.3 |
+| Wilson–Majorana | compact Wilson gauge action, one adjoint Wilson–Majorana gluino, thermal boundary conditions | 40.32 |
 | Native four-corner | four-corner gauge action, native fermion geometry | 26 |
 | Native original | original based-plaquette action, native blocked gluino | 25 |
 
-The [new scientific packet](n1/research/cliff40_20261126/15/b08_running_domain/README.md) also proves full-current faithfulness and polynomial complete mass/coupling response bounds, with no separate points. The absolute determinant conditioning, critical tuning, compatible interacting trajectory and required locality/full-source domain remain open.
+The [new scientific packet](n1/research/cliff40_20261126/15/b08_running_domain/README.md) also proves full-current faithfulness and polynomial complete mass/coupling response bounds, with no separate points. Sufficient determinant conditioning on the actual tuning domain, critical tuning, the compatible interacting trajectory and required locality/full-source domain remain open.
 
-**Further B08 progress toward 40.4:** the [new reviewed packet](n1/research/cliff40_20261126/15/b08_critical_control/README.md) proves a polynomial complex mass/coupling domain for the original physical normalization on the full signed cap, complete all-order current responses, and electric determinant control by the full-current Wronskian. Its exact counterexamples retain the missing absolute determinant conditioning and actual tuning obligations. No additional criterion is complete; **the accepted Wilson score remains 40.3**.
+**Earlier B08 progress toward 40.4, before this calibration result:** the [new reviewed packet](n1/research/cliff40_20261126/15/b08_critical_control/README.md) proves a polynomial complex mass/coupling domain for the original physical normalization on the full signed cap, complete all-order current responses, and electric determinant control by the full-current Wronskian. Its exact counterexamples retain the missing absolute determinant conditioning and actual tuning obligations. No additional criterion is complete; **the accepted Wilson score remains 40.3**.
 
-Scores, evidence pins and acceptance texts: [`n1/milestones/ledger.json`](n1/milestones/ledger.json), [`n1/milestones/catalog.md`](n1/milestones/catalog.md), overview [`n1/milestones/README.md`](n1/milestones/README.md). The open Wilson–Majorana milestones are B08, B09, C14–C18 (original weight 11, with 107/10 points still uncredited: critical mass trajectory and the multiscale ultraviolet induction), then D (continuum limit, 20), E (supersymmetry Ward identities, 14), F (supercharges, 15).
+Scores, evidence pins and acceptance texts: [`n1/milestones/ledger.json`](n1/milestones/ledger.json), [`n1/milestones/catalog.md`](n1/milestones/catalog.md), overview [`n1/milestones/README.md`](n1/milestones/README.md). The open Wilson–Majorana milestones are B08, B09, C14–C18 (original weight 11, with 267/25 points still uncredited: critical mass trajectory and the multiscale ultraviolet induction), then D (continuum limit, 20), E (supersymmetry Ward identities, 14), F (supercharges, 15).
 
 ## Where things are
 
@@ -62,7 +76,7 @@ Live ownership is the GitHub Issue assignee; open work is listed in [COORDINATIO
 ## Current priorities
 
 1. Reproduce and understand the 28 October 2026 pure Yang–Mills construction: [#112](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/112) (full replay and supplier chain), [#85](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/85) (source-pointed digests), [#110](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/110) (inheritance audit).
-2. Wilson–Majorana 40.3 → 51 through the October ultraviolet induction with a retained Majorana field: route document in [PR #124](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/124), work packages [#115](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/115)–[#123](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/123).
+2. Wilson–Majorana 40.32 → 51 through the October ultraviolet induction with a retained Majorana field: route document in [PR #124](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/124), work packages [#115](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/115)–[#123](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/123).
 3. Stage 45 physical-source packets: [#72](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/72).
 
 ## Reproduce
