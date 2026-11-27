@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "same_C_column_threshold": "p_phi > (216/486)*lambda*1e-158",
+  "finite_svd_threshold": "sigma_min^2*p_Q > 216e-158",
+  "fixed_plus_counterexample": {
+    "plus": 0,
+    "minus": 100
+  },
+  "physical_Gibbs_mass_certified": false,
+  "actual_ABS_sign": false
+}

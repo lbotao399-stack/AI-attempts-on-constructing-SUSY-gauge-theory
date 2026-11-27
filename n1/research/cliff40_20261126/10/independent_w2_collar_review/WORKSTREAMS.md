@@ -275,3 +275,7 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 ### 2026-11-27 21:30 UTC+08:00: six scoped native checks
 
 - [Replayed evidence](physical_gates_2130/README.md): original AP magnetic trace, marked spectral bands, W5 linked Gram, native Haar mixture, Wilson reflection mask and axial partition bound. No global same-history certificate or rubric promotion.
+
+### 2026-11-27 22:20 UTC+08:00: six independently scoped exact checks
+
+- [Joint audit packet](physical_gates_2220/README.md): safe original mass root certificate, native AP spin sign distinguisher, C15 raw-label reflected cancellation, C16 signed mixture gate, C14 sharp cutoff costs and E07 direct source ratio. No canonical promotion.

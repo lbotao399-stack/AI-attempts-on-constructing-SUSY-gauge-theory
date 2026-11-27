@@ -1,0 +1,36 @@
+native pure-gauge determinant +/-64/125; reflected spatial orbit cancels only unsigned-even weighted sum
+{
+  "threshold_prior_aligned_over_opposed_odds": "1/41472",
+  "proved_posterior_aligned_at_most": "1/512",
+  "primitive_linked_slope_strict_lower": "1/10",
+  "equal_prior_primitive_is_negative": true,
+  "full_physical_jets": null,
+  "status": "exact sufficient dominating-block criterion; full native fixed-output still UNKNOWN"
+}
+hard beta8 mu0 ['0.001337682329116716019227707', '0.001337682329116716019227707']
+checked n0..4 [['0.001337682329116716019227707', '0.001337682329116716019227707'], ['0.0004955388308299239652905513', '0.0004955388308299239652905513'], ['-0.0001723297059820252677994277', '-0.0001723297059820252677994277'], ['-0.0003218958544463915621462726', '-0.0003218958544463915621462726'], ['-0.0001028823754723895665295271', '-0.0001028823754723895665295271']]
+n>=5 absolute eig bound ['0', '0.0002429187054190161326916890']
+exact best operator error ['0.0003218958544463915621462726', '0.0003218958544463915621462726']
+best error target-unit-mass ['0.2406369938810078802659874', '0.2406369938810078802659874']
+best error original-W-normalized ['0.009598624464032186681600136', '0.009598624464032186681600136']
+exact best uniform pointwise error ['0.009157819444367090146859011', '0.009157819444367090146859011']
+L1 certified lower raw / simple upper from zero ['0.0003218958544463915621462726', '0.001337682329116716019227707']
+fixed mass stronger certified L1 lower ['0.0003733370421825863454110361', '0.0003733370421825863454110361']
+fixed mass target-unit-normalized L1 lower ['0.2790924527119261850800773', '0.2790924527119261850800773']
+even/odd weights 2 1 positive component squares [2, 2, 32, 32] native scalar numerator 60
+even/odd weights 1 2 positive component squares [32, 32, 2, 2] native scalar numerator -60
+{"frozen_sha": "a1085223da7cb504a152643c4ad9adec068eaeaba69ea4be6e68ec2afeda328a", "hold_beta_not_physical_chart": true, "native_B_coefficients_available": false, "near_resonant_resultant_fails": "-99/1000000000000", "no_samples": true, "safe_fixture_absolute_raw_D_lower": "1294703/1296000", "same_chart_high_degree_counterexample": true, "source_degree": 20155367}
+README.md: OK
+check.py: OK
+receipt.json: OK
+{
+  "status": "PASS",
+  "same_C_column_threshold": "p_phi > (216/486)*lambda*1e-158",
+  "finite_svd_threshold": "sigma_min^2*p_Q > 216e-158",
+  "fixed_plus_counterexample": {
+    "plus": 0,
+    "minus": 100
+  },
+  "physical_Gibbs_mass_certified": false,
+  "actual_ABS_sign": false
+}

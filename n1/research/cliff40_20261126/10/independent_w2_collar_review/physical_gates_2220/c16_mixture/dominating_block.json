@@ -1,0 +1,8 @@
+{
+  "threshold_prior_aligned_over_opposed_odds": "1/41472",
+  "proved_posterior_aligned_at_most": "1/512",
+  "primitive_linked_slope_strict_lower": "1/10",
+  "equal_prior_primitive_is_negative": true,
+  "full_physical_jets": null,
+  "status": "exact sufficient dominating-block criterion; full native fixed-output still UNKNOWN"
+}
