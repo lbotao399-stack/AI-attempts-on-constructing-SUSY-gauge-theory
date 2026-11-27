@@ -1,0 +1,9 @@
+residual 20279/11399736556781568 matrix projected inverse error 4.3793841812541667e-07
+strict root, leaf and spatial common-lift certificate verify_c15_star_projected_green.py
+residual 611/356241767399424 matrix projected inverse error 4.2223837226629257e-07
+strict root, leaf and spatial common-lift certificate verify_c15_star_projected_green0.py
+cross [0.03467828900709117, 0.09442669141815112, 0.09401995613977614, 0.09547488070772796, 0.11099050259024205, 0.10189814653374323, 0.10479209954307715] TS 0.6360877036953022
+all color sum bounds root/leaf/spatial max/sum 0.13465104372903428 0.13854407180065012 0.15228356800093737 58.99136529001838
+true TS weighted degree bounds [0.026627751742809905, 0.21722597010030154, 0.10249285955947125, 0.012215281424400783, 0.0002779044817277735] 0.2775265297544217 local cross,row 0.018669390709670695 0.15228356800093737
+PASS 471 true compact releases, independent SS gate and heterogeneous center budget: .0064<p<.9895
+PASS actual 471 support >99.999% with >=406 marked chords>.025, >=107 are genuinely coupled faces

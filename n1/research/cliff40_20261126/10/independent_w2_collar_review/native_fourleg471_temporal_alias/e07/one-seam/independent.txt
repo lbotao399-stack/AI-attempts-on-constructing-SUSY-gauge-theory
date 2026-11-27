@@ -1,0 +1,4 @@
+README.md: OK
+check.py: OK
+receipt.json: OK
+{"native_temporal_seam_site": [5, 3, 3, 3], "native_AP_one_link_wilson_staples": 6, "conditional_raw_BB_over_F_squared_strict_interval": [-2.3, -1.7], "free_source_port_norm_upper": 0.0009275315801248498, "local_all_q_BB_perturbation_upper": 0.25996633450038764, "scalar_raw_seam_heat_aligned_t_display": 48.0, "native_Pf_positive_for_all_q": true, "entire_conditional_Haar_integral_with_same_Pf_and_heat_negative": true, "not_a_positive_global_G1_or_AP_pressure_claim": true}

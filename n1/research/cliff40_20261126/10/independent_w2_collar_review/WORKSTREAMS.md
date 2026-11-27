@@ -409,3 +409,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [Full seventh-link Haar, 36 physical C15 links, and 225-odd shell](native_full7_spatial36_shell225/README.md): separately normalized true native integrations/controls; no full RG acceptance.
 
 - [Native 451/256/16 convergence evidence](native_spatial451_fifth256_sixteenHaar/README.md): native C15 same-law with 162 coupled groups; complete fifth-color C16 roster, B08 strict conditional pair and AP separated pressure obstruction.
+
+- [Native four-leg, 471-link and temporal alias evidence](native_fourleg471_temporal_alias/README.md): real restricted body contraction, 471-link original positive conditional law, two strict temporal sign controls, and independent complete C-at-anchor replay.

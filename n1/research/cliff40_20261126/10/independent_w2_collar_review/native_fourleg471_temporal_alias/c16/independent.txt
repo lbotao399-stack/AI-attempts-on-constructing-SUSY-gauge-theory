@@ -1,0 +1,9 @@
+In file included from native48_orbit_shell_sixth_4leg.cpp:2:
+./native48_orbit_shell_fifth_star.cpp:142:1: warning: non-void function does not return a value in all control paths [-Wreturn-type]
+}
+^
+1 warning generated.
+shift=106 cached_subtrees=243 state=999
+shift=106 cached_subtrees=243 state=1170
+root-exact-four.json native48_orbit_shell_sixth_4leg_exact.json differ: char 28101, line 1497
+Independent geometry and 486 raw interval inputs match, final checker pinned and replayed.
