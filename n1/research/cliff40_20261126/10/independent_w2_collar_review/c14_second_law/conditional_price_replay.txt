@@ -1,0 +1,1 @@
+exact dyadic SU2 projected one-link Wilson log in [-24.457401280,-24.457401279]; Wilson rectangle exactly zero

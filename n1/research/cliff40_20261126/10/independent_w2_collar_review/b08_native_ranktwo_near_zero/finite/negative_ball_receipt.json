@@ -1,0 +1,12 @@
+{
+  "mass": "-163/10240000",
+  "radius": "1/1000000000",
+  "reference_action_rounded": 7946.783860388352,
+  "bound_action_rounded": 7946.783891492352,
+  "gap_original_schur": "3/51200000",
+  "schur_perturb_bound": "994009/95047993024000",
+  "ball_complement_gap_floor": "1/10",
+  "ball_schur_gap_floor": "1/25000000",
+  "Haar_perlink_floor": "49/330000000000000000000000000000",
+  "negative_unnormalized_abs_weight_log10_lower_diagnostic": -179660.7508090987
+}

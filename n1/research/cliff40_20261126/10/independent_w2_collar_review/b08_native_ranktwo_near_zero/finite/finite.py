@@ -24,6 +24,7 @@ def roots_up(z):
 def main():
  ap=argparse.ArgumentParser(description=__doc__)
  ap.add_argument("source",type=Path);ap.add_argument("--epsilon",type=Q,default=Q(1,64));ap.add_argument("--anchors",type=Path)
+ ap.add_argument("--strict-ball-anchor",action="store_true")
  a=ap.parse_args();eps=a.epsilon
  assert 0<eps<=Q(1,32)
  geometry,_=native(a.source);geo=geometry(2);coords,fw,bw=geo
@@ -121,6 +122,12 @@ def main():
   mn=max(0,aa-ferr)**2-(hh+ferr)**2
   mx=(aa+ferr)**2-max(0,hh-ferr)**2+bu**2
   out.append(dict(t=t,m=m,al=al,dh=dh,bu=bu,res=res,err=ferr,f_lo=mn,f_hi=mx))
+ if a.strict_ball_anchor:
+  x=out[1]
+  assert eps==Q(1,64) and a.anchors is not None
+  assert x['m']==Q(-163,10240000) and x['f_hi'] < -Q(3,10**7)
+  assert abs(x['al'])+abs(x['dh'])+2*x['err']+x['bu']<Q(1,800)
+  assert gap>Q(109,1000)
  # Signs and monotonicity verified with exact rational bounds.
  assert out[0]['f_lo']>0 and out[1]['f_hi']<0 and out[2]['f_hi']<0 and out[3]['f_lo']>0
  # Bound alpha using monotone derivative; h,b can move only with non-scalar derivative error.
