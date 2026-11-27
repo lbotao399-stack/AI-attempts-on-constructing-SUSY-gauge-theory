@@ -1,6 +1,18 @@
 # Four-dimensional pure supersymmetric Yang–Mills
 
-## Current continuation: full kinetic and theta-source bounds
+## Current continuation: kinetic normalization and the complete current
+
+**The accepted Wilson score remains 1008/25 = 40.32; requested 40.33 is not established.** The [reviewed packet](research/cliff40_20261126/15/b08_kinetic_normalization/README.md) gives exact positive kinetic/source coefficients, a sharp thermal heat bound and a complete physical clover-current kernel calculation.
+
+The [normalization theorem](research/cliff40_20261126/15/b08_kinetic_normalization/normalization/complete_kinetic_coefficient_normalization.md) expresses the comparison cost as the sum of the integrated even and odd coefficients divided by their difference, retaining the original signed partition. The needed uniform balance at the actual tuned masses remains unproved.
+
+The [thermal theorem](research/cliff40_20261126/15/b08_kinetic_normalization/spectral/thermal_holonomy_heat_bound.md) proves that the ninth eigenvalue of the full Hermitian kinetic matrix exceeds 1/(36864N^2). On -1/(36864N^2) <= m < 0 the complete interpolation has degree at most four and its gauge-uniform correction-trace supremum is exactly 16|m|. All possible lowest eight modes remain. This is a degree/trace domain, not a new normalized-source domain.
+
+The [actual clover-current field](research/cliff40_20261126/15/b08_kinetic_normalization/physical_ward/clover_current_kernel_obstruction.md) has four Wilson zero modes saturated by all four current outputs, with exact source/vacuum residue 4096/(625N^8). The [complete current corollary](research/cliff40_20261126/15/b08_kinetic_normalization/physical_ward/complete_current_mass_pole_bound.md) bounds every fixed-field degree 2k coefficient's bare-zero mass pole by min(k,2); its constants are not gauge uniform.
+
+Four primary exact programs passed 123 declared grouped checks, with distinct internal AI reviews and replay records. Original physical tuning, normalization and the compatible interacting trajectory remain open. [Scope review](research/cliff40_20261126/15/b08_kinetic_normalization/scope/continuation_scope_review.md).
+
+## Previous continuation: full kinetic and theta-source bounds
 
 **The accepted theta-zero Wilson score remains 1008/25 = 40.32; requested 40.33 is not established.** The [new reviewed packet](research/cliff40_20261126/15/b08_kinetic_source_control/README.md) proves a smaller complete source majorant at signed mass and an exact, explicitly scoped linear theta-Ward cancellation. Every original field, spinor output, source coefficient and physical kernel remains.
 
