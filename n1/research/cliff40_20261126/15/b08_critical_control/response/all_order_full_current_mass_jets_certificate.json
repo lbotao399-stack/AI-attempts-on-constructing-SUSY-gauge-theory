@@ -1,0 +1,122 @@
+{
+  "check_count": 869,
+  "check_groups": {
+    "boundary": 11,
+    "complex_density": 17,
+    "complex_source": 62,
+    "constants": 28,
+    "exterior": 10,
+    "heat": 675,
+    "source_bytes": 6,
+    "source_git_blob": 6,
+    "source_sha256": 6,
+    "thermal": 48
+  },
+  "claim": "Exact declared finite algebra checks for polynomial full-current bounds on the existing complex mass disk and all analytic mass derivatives. No score award or critical conditioning is certified.",
+  "complete_complex_density": {
+    "all_density_mass_coefficients": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "canonical_contacts": 36,
+    "coherent_degrees": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "coherent_words_per_degree": 1,
+    "complex_mass": "i/97",
+    "gauge_direction": "Noncommuting within three complete two-mode blocks, with nonreal pairing.",
+    "modes": 6,
+    "states": 64
+  },
+  "complete_exterior": {
+    "all_exterior_degrees": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "complete_minor_positions": 924,
+    "fock_states": 64,
+    "one_particle_modes": 6
+  },
+  "complete_thermal_fixture": {
+    "auxiliary_gauge_labels": 2,
+    "coherent_modes": 2,
+    "complex_mass": "i/101",
+    "period_checks": [
+      {
+        "exact_normalized_orders_checked": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "numerator_coefficients_retained": 13,
+        "partition_coefficients_retained": 13,
+        "period": 6,
+        "source_separation": 2
+      },
+      {
+        "exact_normalized_orders_checked": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "numerator_coefficients_retained": 19,
+        "partition_coefficients_retained": 19,
+        "period": 9,
+        "source_separation": 3
+      }
+    ],
+    "scope": "Complete auxiliary matrices and exact polynomial coefficients. No SU(2) quadrature, physical representation selection, or physical-period simulation.",
+    "spinor_outputs": 4,
+    "states": 8
+  },
+  "heat_allocation": {
+    "complete_orientation_cases": 135,
+    "electric_and_bounded_terms": true,
+    "mass_and_companion_kinetic_boundary_allocations": true,
+    "periods": [
+      36,
+      39,
+      48,
+      63,
+      96
+    ],
+    "source_shifts": [
+      -1,
+      0,
+      1
+    ]
+  },
+  "schema_version": 1,
+  "scientific_parent": "1dec137e4844d857daa04947614ccaa66dc733da",
+  "source_files_checked": 6
+}

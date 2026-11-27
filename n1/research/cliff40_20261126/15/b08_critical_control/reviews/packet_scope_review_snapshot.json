@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/b08_transport_closure",
+  "human_operator": "Li Botao",
+  "date_utc": "2026-11-27",
+  "scientific_parent": "1dec137e4844d857daa04947614ccaa66dc733da",
+  "review_scope": "Scientific integration of the three frozen bounded results and their distinct reviews; not an audit of future prepared canonical output.",
+  "verdict": "Accept evidence-only integration; no score, criterion, map, status, route or completed-leaf change.",
+  "map_version_unchanged": "1.2.0",
+  "route_totals_unchanged": {
+    "native_original": {
+      "numerator": 25,
+      "denominator": 1
+    },
+    "native_corners": {
+      "numerator": 26,
+      "denominator": 1
+    },
+    "wilson_majorana": {
+      "numerator": 403,
+      "denominator": 10
+    }
+  },
+  "prior_scope_note_is_frozen_preproof_audit": true,
+  "new_coupling_acceptance": "coupling/reviews/complex_coupling_review.md",
+  "root_exit_independent_review": "scope/root_exit_review.md",
+  "evidence_preparation_review_is_static_only": true,
+  "actual_canonical_output_audit": "Pending actual verified science commit and prepared output; not claimed by this review.",
+  "scientific_replays": {
+    "coupling": {
+      "reviewer": "/root/b08_transport_closure",
+      "declared_checks": 111,
+      "performed_by_this_reviewer": true
+    },
+    "mass": {
+      "reviewer": "/root",
+      "declared_checks": 869,
+      "performed_by_this_reviewer": false
+    },
+    "signal": {
+      "reviewer": "/root/b08_connected_mass",
+      "declared_checks": 125,
+      "performed_by_this_reviewer": false
+    }
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 7936,
+      "sha256": "ef1cae520beddbaa3353bbee83b1a95990547464a1366323cada67ad16b69775",
+      "git_blob": "6514b080e24ad511ff1b4c798e93a7d46025f249"
+    },
+    {
+      "path": "WORK_PACKET.md",
+      "bytes": 3413,
+      "sha256": "6d2e2dcaf530981b6b9a36b60e1833400807f1cd6557c54a405dcfd9d5d367e2",
+      "git_blob": "6e8f1a944dd36cd68deb674776bc44329a655f31"
+    },
+    {
+      "path": "coupling/full_complex_coupling_response.md",
+      "bytes": 20854,
+      "sha256": "7c1330c2a8b888dbe0033658e2cfd70ab2540ace63af345cd2fa63063575d9ba",
+      "git_blob": "b5405ecafcc294b106fe1048409053ad2eeb832f"
+    },
+    {
+      "path": "coupling/source_registry.json",
+      "bytes": 3607,
+      "sha256": "cf160843cfc24ae7f3f3428a737824f2d470d652ba747b2990c1d645a6d543a1",
+      "git_blob": "d945527a6f90e5321b8e350cd88363b72d11df0b"
+    },
+    {
+      "path": "coupling/reviews/complex_coupling_review.md",
+      "bytes": 12512,
+      "sha256": "036e19fef068025629ee7b396e15388ee549be1ec611a6d2e8207c1a0e12d9c0",
+      "git_blob": "7f9f581072318a3d37fba8ce532798523e295867"
+    },
+    {
+      "path": "coupling/reviews/complex_coupling_review_snapshot.json",
+      "bytes": 6701,
+      "sha256": "710c6c73e3370fafd13fd380117aa649860f9a8af65bcfaf4037dc4e8ce68d39",
+      "git_blob": "27253ccecbe1c7e5830f11fcda69cf39e1ab1402"
+    },
+    {
+      "path": "coupling/reviews/verifier_review.md",
+      "bytes": 3910,
+      "sha256": "f783244eff13b6f5764d25f49cfbe041bf7154b66719eb5a348f87af60010f16",
+      "git_blob": "3d3296b576658ea4acf45ceb9871d775738068e3"
+    },
+    {
+      "path": "coupling/reviews/verifier_review_snapshot.json",
+      "bytes": 1512,
+      "sha256": "edc16ff665257272f227c311cea886abe0d7c1e30e46715787511c6d6a70a2e9",
+      "git_blob": "df9b4bdb1aefe1663d50ed3d812967aad839370d"
+    },
+    {
+      "path": "response/all_order_full_current_mass_jets.md",
+      "bytes": 17826,
+      "sha256": "2586d7a08278e48fd62ef7164f876aa5e1a0466bcddd6c4cea21de4f42c75d8e",
+      "git_blob": "6e86f5e8e26474f11afa0abf7e01cda51a86f7ff"
+    },
+    {
+      "path": "response/source_registry.json",
+      "bytes": 2874,
+      "sha256": "43425905b6b760a0e9a781394b73ead192429c496ea3d6ef9e730c161503390c",
+      "git_blob": "29384f180ca4d69d7861342337487601f09a4294"
+    },
+    {
+      "path": "response/reviews/mass_jet_review.md",
+      "bytes": 5746,
+      "sha256": "3d19bc08ab86ff145b4f2fe99fcecaf34f690e966a9ec0b27c0839de15115bab",
+      "git_blob": "92785f82744e0d4cf552ce8e5d3d4d8e93f31ada"
+    },
+    {
+      "path": "response/reviews/mass_jet_review_snapshot.json",
+      "bytes": 2896,
+      "sha256": "4253234c425544948a981452c35146f7370c26cdf314f534d9d819399583763d",
+      "git_blob": "179265aa2d13c2b1370408525c6a36c8cc8bfd2c"
+    },
+    {
+      "path": "signal/full_electric_wronskian_control.md",
+      "bytes": 19760,
+      "sha256": "d2675396204dd1fd382b820fc09691776aa7c02344f1dd0ff1622749f9e3c56b",
+      "git_blob": "139a31fd2e2d88c5f52b09393a306757fc59adee"
+    },
+    {
+      "path": "signal/source_registry.json",
+      "bytes": 6736,
+      "sha256": "ee16bdc43d0bf09c9e4e981767883931d5d6fe42b1b7f57a70675d7dcb5e8d5e",
+      "git_blob": "0d1c7de29971d8faf657078d765f18c101d0852b"
+    },
+    {
+      "path": "signal/reviews/electric_wronskian_review.md",
+      "bytes": 7537,
+      "sha256": "5592007db7eeaa981f8471b559b545bd3e820f318cce5dabc4d772640e2fb79c",
+      "git_blob": "d6958a62eec9d37dc67470e9e63e0455591690e7"
+    },
+    {
+      "path": "signal/reviews/electric_wronskian_review_snapshot.json",
+      "bytes": 9843,
+      "sha256": "6f0b9c9faaee5ec2f006f664f0328d032141b514888de99d7ebc6a12f088928a",
+      "git_blob": "b8ea45546244fd6a90a6f1cd74c00cc35a451714"
+    },
+    {
+      "path": "scope/WORK_PACKET.md",
+      "bytes": 3114,
+      "sha256": "49e7238f688029f326a84f6f5ef5685117ea69de1eb1b495eea5afd300f08ab2",
+      "git_blob": "1dff4dd69f5df7b1b7a76c4f65f1fe8618271ae9"
+    },
+    {
+      "path": "scope/source_scope_and_strategy.md",
+      "bytes": 16285,
+      "sha256": "280f10490535b8bc56792e6b7033bfbd0055a585584f1588e2e5724ee3726446",
+      "git_blob": "dda42e8e48422d35abae2eab04502575fede8ef9"
+    },
+    {
+      "path": "scope/source_registry.json",
+      "bytes": 12862,
+      "sha256": "7c87fce29247a136652247cec0957b61bb734e33f5e6dfaeb7615eacaddb7f99",
+      "git_blob": "d8a9387d623d1a67953828279f405fae8f2b8339"
+    },
+    {
+      "path": "scope/snapshot.json",
+      "bytes": 9241,
+      "sha256": "2bc90ba721098d34e972da9d048674aeeb8a373f0b398a48a5e18a46f4788c90",
+      "git_blob": "d2b102764c574de4b0d0e2deda3b31f713ce21fc"
+    },
+    {
+      "path": "scope/root_exit_review.md",
+      "bytes": 4015,
+      "sha256": "1ec0a33231f645507605e418ec4fd2fb63e838918396ff1344536b8d375d4904",
+      "git_blob": "c377ca63398cf754295f747176967020bda22a35"
+    },
+    {
+      "path": "scope/root_exit_review_snapshot.json",
+      "bytes": 3504,
+      "sha256": "04485c2232c8231bc3c365d9c18bc2f3f23bd57108caa55b254e6b7322400d70",
+      "git_blob": "d2762c00ebfc92fc8138bca82496698d0581218c"
+    },
+    {
+      "path": "scope/sources/current_ledger.json",
+      "bytes": 1269968,
+      "sha256": "3bbb93bd96c4810bc026cc07ece3630165ca60654d9803ef1e47f48468e24bb2",
+      "git_blob": "ff68919c75610b6f5b3b3f43ef334c146e469646"
+    },
+    {
+      "path": "scope/sources/current_assessment.json",
+      "bytes": 14264,
+      "sha256": "d4c352249613ccf2afcb08d1b723005cd19a2dfe8123fec9163606cf0ba6bb69",
+      "git_blob": "31342505a427260131edb07610cb201881d35b39"
+    },
+    {
+      "path": "scope/sources/original_condition.md",
+      "bytes": 15030,
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba"
+    },
+    {
+      "path": "scope/sources/condition_updated.md",
+      "bytes": 15791,
+      "sha256": "4a4ef4451d67302acd0459a3a5a7083e6d8e35c72a7d69c22b1edf696b361f38",
+      "git_blob": "d816ea77ee0583dfcd8c400ff978b31adf7b27d1"
+    },
+    {
+      "path": "reviews/evidence_preparation_review.md",
+      "bytes": 5794,
+      "sha256": "d7b50f7128db36c835a613b0a00793d2c189b991af9dbaa6ef9142533610053a",
+      "git_blob": "1fd1a7ababdfd36a1d45562bae30f04042b3df3f"
+    },
+    {
+      "path": "reviews/evidence_preparation_review_snapshot.json",
+      "bytes": 5471,
+      "sha256": "de4daa824c831ddaeec98c71e3f1ad694a13d7a1912d1b1eec7cc888f4bd6bf4",
+      "git_blob": "49b22af344e50ee64daf51bd17c4dd3fa139039f"
+    },
+    {
+      "path": "reviews/packet_scope_review.md",
+      "bytes": 11049,
+      "sha256": "82ee5ca250d7d44d17fd5586a0beaa7f6e5e0a0cc7c5af9a264640d164323163",
+      "git_blob": "4e221f96cd16ab1ee0a1eef15632f6c4419baa98"
+    }
+  ]
+}

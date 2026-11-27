@@ -1,0 +1,62 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/b08_force_signal",
+  "human_operator": "Li Botao",
+  "date": "2026-11-27",
+  "timezone": "America/Los_Angeles",
+  "scientific_parent": "1dec137e4844d857daa04947614ccaa66dc733da",
+  "working_directory": "/workspace/scratch/ce0394b0c606/b08-next40p4/signal",
+  "commands_executed": [
+    {
+      "command": "python3 -I -B verify_full_electric_wronskian_control.py --write",
+      "exit_code": 0,
+      "result": "WROTE: 125 named exact checks."
+    },
+    {
+      "command": "python3 -I -B verify_full_electric_wronskian_control.py --check",
+      "exit_code": 0,
+      "result": "PASS: 125 named exact checks; certificate unchanged."
+    }
+  ],
+  "files": [
+    {
+      "path": "full_electric_wronskian_control.md",
+      "bytes": 19760,
+      "sha256": "d2675396204dd1fd382b820fc09691776aa7c02344f1dd0ff1622749f9e3c56b",
+      "git_blob": "139a31fd2e2d88c5f52b09393a306757fc59adee"
+    },
+    {
+      "path": "verify_full_electric_wronskian_control.py",
+      "bytes": 18752,
+      "sha256": "1cf0c0575511785114f1b755554ceac694bdb80a180f6562d859d700df5784e6",
+      "git_blob": "77474c25697ea9cb0794db1ed9ebd0e313fa6553"
+    },
+    {
+      "path": "full_electric_wronskian_control_certificate.json",
+      "bytes": 20064,
+      "sha256": "3013f888d6b5e066ce47a5c62fbdf04e9b33e243688307e423476a5f2b3b3830",
+      "git_blob": "dbf7e423473987f3b1a79e78394cb4c3dc3b0364"
+    },
+    {
+      "path": "source_registry.json",
+      "bytes": 6736,
+      "sha256": "ee16bdc43d0bf09c9e4e981767883931d5d6fe42b1b7f57a70675d7dcb5e8d5e",
+      "git_blob": "0d1c7de29971d8faf657078d765f18c101d0852b"
+    },
+    {
+      "path": "source_observation.json",
+      "bytes": 8421,
+      "sha256": "987f81a0840442827a45dd6a49141124329a6ad4fe654ae3b6e78ead35ec9e39",
+      "git_blob": "b78a89219188f2d608cda5bda96d134d36dc97bf"
+    },
+    {
+      "path": "WORK_PACKET.md",
+      "bytes": 2071,
+      "sha256": "9309df32895c6263868a27fa897270b77377795f9c262886ce49283cba8edac6",
+      "git_blob": "55513607e5257debba63132152e6cecc648ce7a2"
+    }
+  ],
+  "analytic_result": "Original physical determinant square bounded above by (N/2-t) times c2, the full-current Wronskian and the complete electric commutator trace with the same original partition. Thus nonzero physical denominator implies strict Wronskian. No converse or absolute determinant anchor.",
+  "finite_scope": "Full sixteen-position spinor tensor algebra; complete64-state six-mode traces at even and odd periods18,21; exact determinant/Wronskian ratios -2/7,0,2/7; complete dense odd-source matrix fixture; physical-reality, centered-difference, magnetic-term and thermal-image negative controls. No Wilson gauge quadrature.",
+  "remaining_gap": "No actual-model all-parameter strict Wronskian, absolute original mixed determinant margin on the tuning domains, critical mass residual or compatible trajectory. No completed B08.2.2 or new score.",
+  "review_status": "Author generation and read-only replay. Distinct review is recorded separately; it is not supplied by this receipt."
+}

@@ -1,0 +1,79 @@
+{
+  "scientific_parent": "1dec137e4844d857daa04947614ccaa66dc733da",
+  "sources": [
+    {
+      "local_path": "sources/polynomial_full_current_response.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_running_domain/response/polynomial_full_current_response.md",
+      "commit": "f93e673a00254e362fda297b2ba8ff8b993837d1",
+      "git_blob": "30eacc3a0a63b289689f6081e673376358205ea8",
+      "bytes": 25730,
+      "sha256": "acd1864c37695048a1fb5bde78cb8810b98f31a8a1c46aa3d080da81a05feb60"
+    },
+    {
+      "local_path": "sources/local_mass_sources.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_running_domain/response/sources/local_mass_sources.md",
+      "commit": "f93e673a00254e362fda297b2ba8ff8b993837d1",
+      "git_blob": "e6b20fe67c6b3eb77cd533cd5a42bbae62d88544",
+      "bytes": 19112,
+      "sha256": "64878b8b104f2fb50bb86ee2108def0a451ca90deca360361dc779c6c8ca8119"
+    },
+    {
+      "local_path": "sources/complete_gauge_density_response.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_running_domain/response/sources/complete_gauge_density_response.md",
+      "commit": "f93e673a00254e362fda297b2ba8ff8b993837d1",
+      "git_blob": "b863e1bc51d06ee654e4aa1a3c180a0ce3cee2eb",
+      "bytes": 11659,
+      "sha256": "e170a78224347b4c785e669642daf80e0f5383ff6a120d61b449f943cf38c651"
+    },
+    {
+      "local_path": "sources/source_transfer_theorem.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_running_domain/response/sources/source_transfer_theorem.md",
+      "commit": "f93e673a00254e362fda297b2ba8ff8b993837d1",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "bytes": 23939,
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "local_path": "sources/physical_current_review.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_running_domain/response/sources/physical_current_review.md",
+      "commit": "f93e673a00254e362fda297b2ba8ff8b993837d1",
+      "git_blob": "a9f846c6c9024805c4ebe89c2d0fe30ca42f233d",
+      "bytes": 20969,
+      "sha256": "4b5a941cc7548e8b244b2679e7d980d17f0ef4074dd65ede4ad51128a52b771e"
+    },
+    {
+      "local_path": "sources/full_ward_defect_adjoint.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_running_domain/response/sources/full_ward_defect_adjoint.md",
+      "commit": "f93e673a00254e362fda297b2ba8ff8b993837d1",
+      "git_blob": "fe4608211f6a5f446ec334451e326bb1cb7d63e3",
+      "bytes": 17087,
+      "sha256": "0a70368bc93f471edb4008fb0e7c5e5dc9ca6a91ecf35eff6c0e11fc9f5702e2"
+    }
+  ],
+  "companion_dependency": {
+    "local_path": "../response/all_order_full_current_mass_jets.md",
+    "sha256": "2586d7a08278e48fd62ef7164f876aa5e1a0466bcddd6c4cea21de4f42c75d8e",
+    "git_blob": "6e86f5e8e26474f11afa0abf7e01cda51a86f7ff",
+    "bytes": 17826,
+    "scope": "New complete mass-density, gauge-mark and source-word theorem in this same reviewed packet."
+  },
+  "external_primary_references": [
+    {
+      "title": "NIST DLMF, modified Bessel Poisson integral",
+      "url": "https://dlmf.nist.gov/10.32.E2",
+      "retrieved_utc": "2026-11-27"
+    },
+    {
+      "title": "NIST DLMF, modified Bessel derivative identities",
+      "url": "https://dlmf.nist.gov/10.29.E2",
+      "retrieved_utc": "2026-11-27"
+    },
+    {
+      "author": "Huzihiro Araki",
+      "title": "On an inequality of Lieb and Thirring",
+      "doi": "10.1007/BF01045887",
+      "url": "https://link.springer.com/article/10.1007/BF01045887",
+      "retrieved_utc": "2026-11-27"
+    }
+  ]
+}

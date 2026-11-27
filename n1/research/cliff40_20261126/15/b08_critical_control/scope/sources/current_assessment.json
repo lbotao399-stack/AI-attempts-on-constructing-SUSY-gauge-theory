@@ -1,0 +1,450 @@
+{
+  "map_version": "1.2.0",
+  "assessment_date": "2026-11-27",
+  "milestone_count": 75,
+  "total_points": 100,
+  "route_scores": {
+    "native_original": 25,
+    "native_corners": 26,
+    "wilson_majorana": 40.3
+  },
+  "main_only_route_scores": {
+    "native_original": 20,
+    "native_corners": 21,
+    "wilson_majorana": 0
+  },
+  "headline_score": 40.3,
+  "main_only_headline_score": 21,
+  "cross_route_coverage": 40.3,
+  "main_only_cross_route_coverage": 21,
+  "categories": [
+    {
+      "id": "A",
+      "title": "Complete finite-regulator definition",
+      "count": 9,
+      "budget": 10,
+      "scores": {
+        "native_original": 10,
+        "native_corners": 10,
+        "wilson_majorana": 10
+      },
+      "atomic_gate_count": 9
+    },
+    {
+      "id": "B",
+      "title": "Regulator and physical source interface",
+      "count": 10,
+      "budget": 10,
+      "scores": {
+        "native_original": 1,
+        "native_corners": 1,
+        "wilson_majorana": 8.3
+      },
+      "atomic_gate_count": 15
+    },
+    {
+      "id": "C",
+      "title": "Uniform ultraviolet construction",
+      "count": 18,
+      "budget": 25,
+      "scores": {
+        "native_original": 9,
+        "native_corners": 9,
+        "wilson_majorana": 16
+      },
+      "atomic_gate_count": 18
+    },
+    {
+      "id": "D",
+      "title": "Interacting continuum quantum theory",
+      "count": 12,
+      "budget": 20,
+      "scores": {
+        "native_original": 0,
+        "native_corners": 0,
+        "wilson_majorana": 0
+      },
+      "atomic_gate_count": 12
+    },
+    {
+      "id": "E",
+      "title": "Renormalized supersymmetry currents and contacts",
+      "count": 16,
+      "budget": 20,
+      "scores": {
+        "native_original": 5,
+        "native_corners": 6,
+        "wilson_majorana": 6
+      },
+      "atomic_gate_count": 16
+    },
+    {
+      "id": "F",
+      "title": "Supercharges, algebra, and vacuum",
+      "count": 10,
+      "budget": 15,
+      "scores": {
+        "native_original": 0,
+        "native_corners": 0,
+        "wilson_majorana": 0
+      },
+      "atomic_gate_count": 10
+    }
+  ],
+  "status_counts": {
+    "native_original": {
+      "blocked": 0,
+      "complete": 24,
+      "open": 30,
+      "partial": 21
+    },
+    "native_corners": {
+      "blocked": 0,
+      "complete": 25,
+      "open": 33,
+      "partial": 17
+    },
+    "wilson_majorana": {
+      "blocked": 0,
+      "complete": 36,
+      "open": 31,
+      "partial": 8
+    }
+  },
+  "scope": "Proof-obligation accounting under this map; no probability, duration, or fraction of known proof length is inferred.",
+  "schema_version": 2,
+  "atomic_gate_count": 80,
+  "atomic_status_counts": {
+    "native_original": {
+      "blocked": 0,
+      "complete": 24,
+      "open": 32,
+      "partial": 24
+    },
+    "native_corners": {
+      "blocked": 0,
+      "complete": 25,
+      "open": 35,
+      "partial": 20
+    },
+    "wilson_majorana": {
+      "blocked": 0,
+      "complete": 38,
+      "open": 31,
+      "partial": 11
+    }
+  },
+  "route_scores_rational": {
+    "native_original": {
+      "numerator": 25,
+      "denominator": 1
+    },
+    "native_corners": {
+      "numerator": 26,
+      "denominator": 1
+    },
+    "wilson_majorana": {
+      "numerator": 403,
+      "denominator": 10
+    }
+  },
+  "headline_score_rational": {
+    "numerator": 403,
+    "denominator": 10
+  },
+  "assessment_state": "reviewed",
+  "scoring_revision": {
+    "from_map_version": "1.1.0",
+    "to_map_version": "1.2.0",
+    "kind": "total_preserving_refinement_with_new_theorem_credit",
+    "date_utc": "2026-11-27",
+    "human_operator": "Li Botao",
+    "proposal_author": "ChatGPT, GPT-6 Astra Pro, /root/b08_transport_closure",
+    "user_request": "continue to work on the susy lattice, improve the score into 40.3",
+    "parent_commit": "ed2bcc35a92203f9da1ea5862642689017b81e69",
+    "canonical_original_commit": "b1ad828db63243a62941cc7416fe970710ffc654",
+    "original_ledger_blob": "e4de9bd123cb27b6aa89fdc5f597a5df0b913d74",
+    "original_assessment_path": "history/map_1_0_0/assessment.json",
+    "old_to_new": {
+      "B08.2": [
+        "B08.2.1",
+        "B08.2.2"
+      ]
+    },
+    "preserved_original_milestones": 75,
+    "preserved_original_route_records": 225,
+    "atomic_gate_count": 80,
+    "category_budgets_unchanged": true,
+    "original_route_scores": {
+      "native_original": 25,
+      "native_corners": 26,
+      "wilson_majorana": 40
+    },
+    "revised_accounting_baseline_rational": {
+      "native_original": {
+        "numerator": 25,
+        "denominator": 1
+      },
+      "native_corners": {
+        "numerator": 26,
+        "denominator": 1
+      },
+      "wilson_majorana": {
+        "numerator": 201,
+        "denominator": 5
+      }
+    },
+    "new_mathematical_score_increment": {
+      "native_original": 0,
+      "native_corners": 0,
+      "wilson_majorana": 0.1
+    },
+    "accounting_change_reason": "Map 1.2.0 preserves the full B08.2 fifth and divides it into two complete-or-zero tenths. The previous assessment and the revised-map old-evidence baseline both remain exactly Wilson 201/5=40.2, so the subdivision adds zero accounting credit. The new, separately reviewed original running-domain theorem at f93e673a00254e362fda297b2ba8ff8b993837d1 completes only Wilson B08.2.1 and adds exactly 1/10 of new mathematical credit, giving 403/10=40.3. The original map-1.0 Wilson score 40 and map-1.1 retrospective increase remain explicitly historical. B08.2 stays partial, B08.4 and original B08 stay open; both native totals are unchanged.",
+    "review_status": "accepted",
+    "review_evidence": [
+      {
+        "source": "f93e673a00254e362fda297b2ba8ff8b993837d1:n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/running_domain_review.md",
+        "sections": "Decision; sections 1-5",
+        "scope": "Distinct analytic review and frozen replay of the complete original running-domain theorem; no absolute conditioning or critical trajectory is inferred."
+      },
+      {
+        "source": "f93e673a00254e362fda297b2ba8ff8b993837d1:n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/scoring_scope_review.md",
+        "sections": "Decision and scope; complete scientific-conjunction review",
+        "scope": "Distinct acceptance of the unchanged parent conjunction and the new theorem as exactly the Wilson B08.2.1 obligation, with all other obligations retained."
+      },
+      {
+        "source": "f93e673a00254e362fda297b2ba8ff8b993837d1:n1/research/cliff40_20261126/15/b08_running_domain/reviews/scoring_implementation_review.md",
+        "sections": "Frozen candidate; code and preservation findings; finalization boundary",
+        "scope": "Distinct review of exact recursive accounting, historical rendering, immutable evidence controls and preservation of every original record."
+      },
+      {
+        "source": "f93e673a00254e362fda297b2ba8ff8b993837d1:n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/integration_review.md",
+        "sections": "Complete integration review and final publication scope",
+        "scope": "Distinct integration review of the accepted scientific packet, original sources, final score boundary and unchanged open B08 obligations."
+      }
+    ],
+    "publication_condition": "Satisfied by actual published proof and separately attributed analytic, scientific-scope, implementation and integration reviews at f93e673a00254e362fda297b2ba8ff8b993837d1. The exact pending candidate was published in that science commit; this finalization changes only the accepted new Wilson leaf, evidence and assessment metadata. No future pin, absolute critical-domain conditioning or trajectory is presumed.",
+    "previous_assessment_commit": "c06169ed17ecb7d848de81da17679a9935239094",
+    "previous_ledger_blob": "96e842a10d61d49bfd4afbf0053baa0eb655fbe2",
+    "previous_assessment_blob": "2a6eacb1dc0dfa3342c822e8299da2c5d8d4ebfd",
+    "previous_assessment_path": "history/map_1_1_0/assessment.json",
+    "preserved_prior_part_records": 5,
+    "preserved_prior_part_route_records": 15,
+    "previous_route_scores_rational": {
+      "native_original": {
+        "numerator": 25,
+        "denominator": 1
+      },
+      "native_corners": {
+        "numerator": 26,
+        "denominator": 1
+      },
+      "wilson_majorana": {
+        "numerator": 201,
+        "denominator": 5
+      }
+    },
+    "no_new_proof_route_scores_rational": {
+      "native_original": {
+        "numerator": 25,
+        "denominator": 1
+      },
+      "native_corners": {
+        "numerator": 26,
+        "denominator": 1
+      },
+      "wilson_majorana": {
+        "numerator": 201,
+        "denominator": 5
+      }
+    },
+    "proposed_if_new_theorem_accepted_increment_rational": {
+      "native_original": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "native_corners": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "wilson_majorana": {
+        "numerator": 1,
+        "denominator": 10
+      }
+    },
+    "original_map_version": "1.0.0",
+    "accepted_proof_commit": "f93e673a00254e362fda297b2ba8ff8b993837d1",
+    "accepted_proof_evidence": [
+      {
+        "source": "f93e673a00254e362fda297b2ba8ff8b993837d1:n1/research/cliff40_20261126/15/b08_running_domain/domain/original_ward_running_domains.md",
+        "sections": "Sections 1-5, equations (1)-(14), and complete finite-source extension",
+        "scope": "New separated-support mass degrees, one simultaneous running family outside a countable exceptional set, positive-width real domains, relative mass conditioning and a zero-free complex mass neighborhood for all original finite sources. Imported polynomiality and fixed-period nonvanishing retain their earlier attribution."
+      }
+    ],
+    "finalization_author": "ChatGPT, GPT-6 Astra Pro, /root/b08_connected_mass",
+    "assessment_date": "2026-11-27",
+    "assessment_timezone": "America/Los_Angeles",
+    "new_mathematical_score_increment_rational": {
+      "native_original": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "native_corners": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "wilson_majorana": {
+        "numerator": 1,
+        "denominator": 10
+      }
+    },
+    "accounting_only_score_increment_rational": {
+      "native_original": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "native_corners": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "wilson_majorana": {
+        "numerator": 0,
+        "denominator": 1
+      }
+    }
+  },
+  "refined_milestones": {
+    "B08": {
+      "unchanged_parent_weight": 1,
+      "credit_divisor": 5,
+      "parent_route_statuses": {
+        "native_original": "partial",
+        "native_corners": "partial",
+        "wilson_majorana": "open"
+      },
+      "route_credit": {
+        "native_original": 0,
+        "native_corners": 0,
+        "wilson_majorana": 0.3
+      },
+      "route_credit_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 3,
+          "denominator": 10
+        }
+      },
+      "part_route_statuses": {
+        "B08.1": {
+          "native_original": "partial",
+          "native_corners": "partial",
+          "wilson_majorana": "complete"
+        },
+        "B08.2": {
+          "native_original": "partial",
+          "native_corners": "partial",
+          "wilson_majorana": "partial"
+        },
+        "B08.3": {
+          "native_original": "open",
+          "native_corners": "open",
+          "wilson_majorana": "partial"
+        },
+        "B08.4": {
+          "native_original": "open",
+          "native_corners": "open",
+          "wilson_majorana": "open"
+        },
+        "B08.5": {
+          "native_original": "partial",
+          "native_corners": "partial",
+          "wilson_majorana": "partial"
+        }
+      },
+      "atomic_part_route_statuses": {
+        "B08.1": {
+          "native_original": "partial",
+          "native_corners": "partial",
+          "wilson_majorana": "complete"
+        },
+        "B08.2.1": {
+          "native_original": "partial",
+          "native_corners": "partial",
+          "wilson_majorana": "complete"
+        },
+        "B08.2.2": {
+          "native_original": "partial",
+          "native_corners": "partial",
+          "wilson_majorana": "partial"
+        },
+        "B08.3": {
+          "native_original": "open",
+          "native_corners": "open",
+          "wilson_majorana": "partial"
+        },
+        "B08.4": {
+          "native_original": "open",
+          "native_corners": "open",
+          "wilson_majorana": "open"
+        },
+        "B08.5": {
+          "native_original": "partial",
+          "native_corners": "partial",
+          "wilson_majorana": "partial"
+        }
+      },
+      "nested_refinements": {
+        "B08.2": {
+          "unchanged_parent_weight_rational": {
+            "numerator": 1,
+            "denominator": 5
+          },
+          "credit_divisor": 10,
+          "parent_route_statuses": {
+            "native_original": "partial",
+            "native_corners": "partial",
+            "wilson_majorana": "partial"
+          },
+          "route_credit": {
+            "native_original": 0,
+            "native_corners": 0,
+            "wilson_majorana": 0.1
+          },
+          "route_credit_rational": {
+            "native_original": {
+              "numerator": 0,
+              "denominator": 1
+            },
+            "native_corners": {
+              "numerator": 0,
+              "denominator": 1
+            },
+            "wilson_majorana": {
+              "numerator": 1,
+              "denominator": 10
+            }
+          },
+          "part_route_statuses": {
+            "B08.2.1": {
+              "native_original": "partial",
+              "native_corners": "partial",
+              "wilson_majorana": "complete"
+            },
+            "B08.2.2": {
+              "native_original": "partial",
+              "native_corners": "partial",
+              "wilson_majorana": "partial"
+            }
+          }
+        }
+      }
+    }
+  }
+}

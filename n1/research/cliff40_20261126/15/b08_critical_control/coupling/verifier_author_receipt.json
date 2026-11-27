@@ -1,0 +1,56 @@
+{
+  "verifier_author": "ChatGPT, GPT-6 Astra Pro, /root/b08_force_signal",
+  "theorem_author": "ChatGPT, GPT-6 Astra Pro, /root",
+  "human_operator": "Li Botao",
+  "date": "2026-11-27",
+  "timezone": "America/Los_Angeles",
+  "scientific_parent": "1dec137e4844d857daa04947614ccaa66dc733da",
+  "working_directory": "/workspace/scratch/ce0394b0c606/b08-next40p4/coupling",
+  "independence": "Verifier independently designed and implemented by an agent distinct from the mathematical theorem author. This is verifier authorship, not its own independent code review or an independent theorem acceptance. Transport reviews the proof and root reviews the verifier.",
+  "commands_executed": [
+    {
+      "command": "python3 -I -B verify_full_complex_coupling_response.py --write",
+      "exit_code": 0,
+      "result": "Complete eight-state complex placement and all four sources checked. WROTE: 111 named exact checks."
+    }
+  ],
+  "development_correction": "An initial author run stopped during DomainMatrix conversion because a rational-complex Kronecker-product entry was not expanded. The constructor now expands exact constant entries before conversion to QQ_I. No floating point was introduced. The successful complete run used the final code below.",
+  "files": [
+    {
+      "path": "full_complex_coupling_response.md",
+      "bytes": 20854,
+      "sha256": "7c1330c2a8b888dbe0033658e2cfd70ab2540ace63af345cd2fa63063575d9ba",
+      "git_blob": "b5405ecafcc294b106fe1048409053ad2eeb832f"
+    },
+    {
+      "path": "verify_full_complex_coupling_response.py",
+      "bytes": 31820,
+      "sha256": "e6dd29724fd4d219c3bc14a1bc6d4c14c369c223a882a6cfec822124b854f7a9",
+      "git_blob": "b1d5d5cc61f55232092bc87cd575f484bd557878"
+    },
+    {
+      "path": "full_complex_coupling_response_certificate.json",
+      "bytes": 96040,
+      "sha256": "b502885f3cf7aa5d3cdf1b5bd017987864bad3068bdc75a6acb94d31461dc6d9",
+      "git_blob": "d53527f8b4abd2ad048eb113284ec84f61a68d08"
+    },
+    {
+      "path": "source_registry.json",
+      "bytes": 3607,
+      "sha256": "cf160843cfc24ae7f3f3428a737824f2d470d652ba747b2990c1d645a6d543a1",
+      "git_blob": "d945527a6f90e5321b8e350cd88363b72d11df0b"
+    }
+  ],
+  "verification_scope": {
+    "arithmetic": "Exact Gaussian rational arithmetic over QQ_I; exact rational scalar constants. No floating point.",
+    "auxiliary_space": "All eight states: two auxiliary gauge states tensor the complete four-state Fock space of two complex modes. This is a separate auxiliary system, not a physical Wilson approximation.",
+    "polar_identity": "Explicit rational nontrivial real-base polar unitary; complete noncommuting density/K/ratio placement in all three partition trace representations.",
+    "complex_sources": "All four spinor outputs and all sixteen complete source pairs. Original two-order electric identity and both magnetic/electric terms. Holomorphic backward source equals adjoint at conjugate parameters, with same-complex-parameter adjoint detected as wrong.",
+    "kinetic_ratio": "Normal complex ratio commutes K and each current generator/adjoint but not the density. Exact full-source-boundary ratio placement and a missing-ratio negative control. Exponent-four normal-ratio Holder/positive trace comparison checked with rational absolute values.",
+    "mixed_responses": "All sixteen normalized source-pair derivative tables for 0<=p,q<=2. Independent labeled Duhamel sums for vacuum orders (1,0),(0,1),(1,1),(2,1),(1,2), every spinor pair at (1,1), and all four diagonal outputs at (2,1). Full quotient cross subtractions, connected log responses, explicit 1/(beta+w) source response, m+z Ward identity and independent-history product rule.",
+    "constants": "Exact larger-disk bounds, two-variable nonconstant geometric sum62/225, physical floor163/225, log price62/163, current/product budgets and uniform full-signed-cap radii1/(769N^4),1/(49152N^7).",
+    "coefficient_meaning": "The finite coefficient arrays compute specified derivatives exactly and are not evaluated as source or parameter approximations. Infinite-order Cauchy, Bessel, physical moment and trace-domain claims remain analytic.",
+    "not_claimed": "No physical gauge integral, complete-volume proof from a finite fixture, determinant lower margin, critical trajectory, new gate completion or score increase."
+  },
+  "replay_status": "Author generation completed. Distinct frozen --check replays and code/theorem review are recorded separately; not claimed by this receipt."
+}

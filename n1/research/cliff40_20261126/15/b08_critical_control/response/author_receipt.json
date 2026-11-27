@@ -1,0 +1,38 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/b08_connected_mass",
+  "human_operator": "Li Botao",
+  "scientific_parent": "1dec137e4844d857daa04947614ccaa66dc733da",
+  "date": "27 November 2026, America/Los_Angeles",
+  "command_executed": "python3 -I -B /workspace/scratch/ce0394b0c606/b08-next40p4/response/verify_all_order_full_current_mass_jets.py",
+  "result": "PASS: 869 exact declared checks; certificate written.",
+  "finite_scope": "Complete six-mode 64-state exterior/density/source identities, complete eight-state auxiliary complex-current and normal kinetic-ratio words, full finite mass-polynomial coefficients and normalized orders0 through6,135 temporal orientation cases. No physical cutoff or simulation.",
+  "analytic_scope": "Every complete original current mass derivative with explicit polynomial finite-volume prices on the existing PR93 complex mass disk. The old disk and source analyticity are imported inputs, not new results. No relative physical signal anchor, critical tuning, trajectory or score closure follows.",
+  "development_note": "An initial full run reached the complete exterior and density checks, then was interrupted during expensive unexpanded exact complex thermal products. Expanding exact Gaussian-rational matrix products at each multiplication resolved the runtime issue. The complete thermal fixture passed separately, then the full final generation above passed. No failed mathematical assertion occurred.",
+  "files": [
+    {
+      "path": "all_order_full_current_mass_jets.md",
+      "bytes": 17826,
+      "sha256": "2586d7a08278e48fd62ef7164f876aa5e1a0466bcddd6c4cea21de4f42c75d8e",
+      "git_blob": "6e86f5e8e26474f11afa0abf7e01cda51a86f7ff"
+    },
+    {
+      "path": "verify_all_order_full_current_mass_jets.py",
+      "bytes": 20077,
+      "sha256": "cfdac515da27bf776da4b174fe67161fb3c95903e9a7b33f4fbcbcff157c7983",
+      "git_blob": "205416749cfaac61609349aa3b75a6af0e922288"
+    },
+    {
+      "path": "all_order_full_current_mass_jets_certificate.json",
+      "bytes": 2616,
+      "sha256": "31d6f6a1995373980e1342fd17a0cfed03b9ff0ca2a1dbe6995f3880462c913c",
+      "git_blob": "8659b97960a229951e069e3729c1fef29d65d56f"
+    },
+    {
+      "path": "source_registry.json",
+      "bytes": 2874,
+      "sha256": "43425905b6b760a0e9a781394b73ead192429c496ea3d6ef9e730c161503390c",
+      "git_blob": "29384f180ca4d69d7861342337487601f09a4294"
+    }
+  ],
+  "review_scope": "Author generation receipt only. A distinct frozen replay and analytic review are separate; no independent self-review claimed."
+}

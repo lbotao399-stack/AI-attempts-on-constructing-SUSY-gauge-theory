@@ -1,0 +1,37 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root",
+  "verifier_author": "ChatGPT, GPT-6 Astra Pro, /root/b08_force_signal",
+  "review_scope": "Distinct verifier code review and read-only replay. Root authored theorem; separate analytic review is by transport.",
+  "input_commit": "1dec137e4844d857daa04947614ccaa66dc733da",
+  "command": "python3 -I -B b08-next40p4/coupling/verify_full_complex_coupling_response.py --check",
+  "working_directory": "/workspace/scratch/ce0394b0c606",
+  "exit_code": 0,
+  "named_exact_checks": 111,
+  "certificate_unchanged": true,
+  "files": [
+    {
+      "path": "full_complex_coupling_response.md",
+      "bytes": 20854,
+      "sha256": "7c1330c2a8b888dbe0033658e2cfd70ab2540ace63af345cd2fa63063575d9ba",
+      "git_blob": "b5405ecafcc294b106fe1048409053ad2eeb832f"
+    },
+    {
+      "path": "verify_full_complex_coupling_response.py",
+      "bytes": 31820,
+      "sha256": "e6dd29724fd4d219c3bc14a1bc6d4c14c369c223a882a6cfec822124b854f7a9",
+      "git_blob": "b1d5d5cc61f55232092bc87cd575f484bd557878"
+    },
+    {
+      "path": "full_complex_coupling_response_certificate.json",
+      "bytes": 96040,
+      "sha256": "b502885f3cf7aa5d3cdf1b5bd017987864bad3068bdc75a6acb94d31461dc6d9",
+      "git_blob": "d53527f8b4abd2ad048eb113284ec84f61a68d08"
+    },
+    {
+      "path": "source_registry.json",
+      "bytes": 3607,
+      "sha256": "cf160843cfc24ae7f3f3428a737824f2d470d652ba747b2990c1d645a6d543a1",
+      "git_blob": "d945527a6f90e5321b8e350cd88363b72d11df0b"
+    }
+  ]
+}

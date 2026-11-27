@@ -1,0 +1,70 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/b08_connected_mass",
+  "human_operator": "Li Botao",
+  "input_commit": "1dec137e4844d857daa04947614ccaa66dc733da",
+  "decision": "Accepted at bounded stated scope; no new criterion or score credit.",
+  "files": [
+    {
+      "path": "all_order_full_current_mass_jets.md",
+      "bytes": 17826,
+      "sha256": "2586d7a08278e48fd62ef7164f876aa5e1a0466bcddd6c4cea21de4f42c75d8e",
+      "git_blob": "6e86f5e8e26474f11afa0abf7e01cda51a86f7ff"
+    },
+    {
+      "path": "verify_all_order_full_current_mass_jets.py",
+      "bytes": 20077,
+      "sha256": "cfdac515da27bf776da4b174fe67161fb3c95903e9a7b33f4fbcbcff157c7983",
+      "git_blob": "205416749cfaac61609349aa3b75a6af0e922288"
+    },
+    {
+      "path": "all_order_full_current_mass_jets_certificate.json",
+      "bytes": 2616,
+      "sha256": "31d6f6a1995373980e1342fd17a0cfed03b9ff0ca2a1dbe6995f3880462c913c",
+      "git_blob": "8659b97960a229951e069e3729c1fef29d65d56f"
+    },
+    {
+      "path": "source_registry.json",
+      "bytes": 2874,
+      "sha256": "43425905b6b760a0e9a781394b73ead192429c496ea3d6ef9e730c161503390c",
+      "git_blob": "29384f180ca4d69d7861342337487601f09a4294"
+    }
+  ],
+  "source_checks": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/response/polynomial_full_current_response.md",
+      "git_blob": "30eacc3a0a63b289689f6081e673376358205ea8",
+      "verified_against_input_tree": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/response/sources/local_mass_sources.md",
+      "git_blob": "e6b20fe67c6b3eb77cd533cd5a42bbae62d88544",
+      "verified_against_input_tree": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/response/sources/full_ward_defect_adjoint.md",
+      "git_blob": "fe4608211f6a5f446ec334451e326bb1cb7d63e3",
+      "verified_against_input_tree": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/response/sources/complete_gauge_density_response.md",
+      "git_blob": "b863e1bc51d06ee654e4aa1a3c180a0ce3cee2eb",
+      "verified_against_input_tree": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/response/sources/source_transfer_theorem.md",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "verified_against_input_tree": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/response/sources/physical_current_review.md",
+      "git_blob": "a9f846c6c9024805c4ebe89c2d0fe30ca42f233d",
+      "verified_against_input_tree": true
+    }
+  ],
+  "command": "python b08-next40p4/response/verify_all_order_full_current_mass_jets.py --check",
+  "working_directory": "/workspace/scratch/ce0394b0c606",
+  "exit_code": 0,
+  "exact_declared_check_count": 869,
+  "certificate_unchanged": true
+}

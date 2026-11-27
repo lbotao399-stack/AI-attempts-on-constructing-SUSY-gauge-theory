@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/b08_transport_closure",
+  "date_utc": "2026-11-27",
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "commit": "f93e673a00254e362fda297b2ba8ff8b993837d1",
+  "method": "Six independent immutable GitHub connector fetch_file calls; no remote mutation.",
+  "sources": [
+    {
+      "name": "polynomial_full_current_response.md",
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/response/polynomial_full_current_response.md",
+      "expected": "30eacc3a0a63b289689f6081e673376358205ea8",
+      "actual": "30eacc3a0a63b289689f6081e673376358205ea8",
+      "matched": true
+    },
+    {
+      "name": "local_mass_sources.md",
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/response/sources/local_mass_sources.md",
+      "expected": "e6b20fe67c6b3eb77cd533cd5a42bbae62d88544",
+      "actual": "e6b20fe67c6b3eb77cd533cd5a42bbae62d88544",
+      "matched": true
+    },
+    {
+      "name": "complete_gauge_density_response.md",
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/response/sources/complete_gauge_density_response.md",
+      "expected": "b863e1bc51d06ee654e4aa1a3c180a0ce3cee2eb",
+      "actual": "b863e1bc51d06ee654e4aa1a3c180a0ce3cee2eb",
+      "matched": true
+    },
+    {
+      "name": "source_transfer_theorem.md",
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/response/sources/source_transfer_theorem.md",
+      "expected": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "actual": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "matched": true
+    },
+    {
+      "name": "physical_current_review.md",
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/response/sources/physical_current_review.md",
+      "expected": "a9f846c6c9024805c4ebe89c2d0fe30ca42f233d",
+      "actual": "a9f846c6c9024805c4ebe89c2d0fe30ca42f233d",
+      "matched": true
+    },
+    {
+      "name": "full_ward_defect_adjoint.md",
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/response/sources/full_ward_defect_adjoint.md",
+      "expected": "fe4608211f6a5f446ec334451e326bb1cb7d63e3",
+      "actual": "fe4608211f6a5f446ec334451e326bb1cb7d63e3",
+      "matched": true
+    }
+  ],
+  "external_primary_references": [
+    {
+      "url": "https://dlmf.nist.gov/10.32.E2",
+      "independently_opened": true,
+      "scope": "Exact Poisson integral including its Gamma normalization and n>-1/2 domain."
+    },
+    {
+      "url": "https://dlmf.nist.gov/10.29.E2",
+      "independently_opened": true,
+      "scope": "Modified Bessel derivative recurrence."
+    },
+    {
+      "url": "https://link.springer.com/article/10.1007/BF01045887",
+      "independently_opened": true,
+      "scope": "Primary abstract states the trace inequality for positive selfadjoint operators and powers q>1, k>0."
+    }
+  ]
+}

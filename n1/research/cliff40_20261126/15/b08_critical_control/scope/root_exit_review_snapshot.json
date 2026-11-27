@@ -1,0 +1,79 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/b08_connected_mass",
+  "human_operator": "Li Botao",
+  "date": "2026-11-27",
+  "timezone": "America/Los_Angeles",
+  "review": {
+    "path": "scope/root_exit_review.md",
+    "bytes": 4015,
+    "sha256": "1ec0a33231f645507605e418ec4fd2fb63e838918396ff1344536b8d375d4904",
+    "git_blob": "c377ca63398cf754295f747176967020bda22a35"
+  },
+  "reviewed_note": {
+    "path": "scope/source_scope_and_strategy.md",
+    "bytes": 16285,
+    "sha256": "280f10490535b8bc56792e6b7033bfbd0055a585584f1588e2e5724ee3726446",
+    "git_blob": "dda42e8e48422d35abae2eab04502575fede8ef9"
+  },
+  "reviewed_section": {
+    "heading": "2. Fixed-period weak coupling does not select the running family",
+    "equations": "(1)-(5)",
+    "bytes": 4580,
+    "sha256": "173baaff55ec77c66d0b4c40bd2bd862a4868c3c3f346254c7442f11329d4575"
+  },
+  "checked_copied_sources": [
+    {
+      "file": "sources/compact_ward_root.md",
+      "commit": "43e9be571916c970549ea327bff3f362dd98b2b1",
+      "path": "n1/research/wilson_compact_ward_root/README.md",
+      "bytes": 29345,
+      "sha256": "30c660d449399a152378a47e540893f78cef1e4fcf55fe7f5ec86e0edd699e62",
+      "git_blob": "8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5"
+    },
+    {
+      "file": "sources/ordered_limit_separation.md",
+      "commit": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9",
+      "path": "n1/research/stage41_ward_20261124/mass/ordered_limit_separation.md",
+      "bytes": 12292,
+      "sha256": "aa66d83478fd950933cb2404a724788be2046acdaf8e92660d07dc63105b6912",
+      "git_blob": "dd2e4c2235934d39fe77fcbc179fa676a7e36273"
+    },
+    {
+      "file": "sources/terminal_ward_root_stability.md",
+      "commit": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9",
+      "path": "n1/research/stage41_ward_20261124/mass/terminal_ward_root_stability.md",
+      "bytes": 20029,
+      "sha256": "9147d7ea6864d03fc409ef03374ee8b5d2e41ec0ee8f36888ebe1e7a49053b81",
+      "git_blob": "84eda33e5ca98db9aefcb8361030e9efc2cc6ecb"
+    },
+    {
+      "file": "sources/current_ledger.json",
+      "commit": "1dec137e4844d857daa04947614ccaa66dc733da",
+      "path": "n1/milestones/ledger.json",
+      "bytes": 1269968,
+      "sha256": "3bbb93bd96c4810bc026cc07ece3630165ca60654d9803ef1e47f48468e24bb2",
+      "git_blob": "ff68919c75610b6f5b3b3f43ef334c146e469646"
+    },
+    {
+      "file": "sources/current_assessment.json",
+      "commit": "1dec137e4844d857daa04947614ccaa66dc733da",
+      "path": "n1/milestones/assessment.json",
+      "bytes": 14264,
+      "sha256": "d4c352249613ccf2afcb08d1b723005cd19a2dfe8123fec9163606cf0ba6bb69",
+      "git_blob": "31342505a427260131edb07610cb201881d35b39"
+    }
+  ],
+  "scope": "Auxiliary scalar analytic counterexample to a continuation inference, not a Wilson gauge family.",
+  "checks": [
+    "All mass and coupling derivatives at every order",
+    "Unique simple root and exact finite threshold for the N^-4 interval",
+    "Both ordered C1 limits with nonzero beta_chi/N^4 shift",
+    "Exact running threshold for each positive K0 and periods divisible by three",
+    "Strict cap exit and uniform positive residual throughout cap",
+    "Countable exceptional-set removal does not repair failure for every K0"
+  ],
+  "finite_test_executed": false,
+  "reason_no_finite_test": "The complete derivative, limit and inequality calculations are explicit analytic identities.",
+  "author_files_modified": false,
+  "verdict": "accepted at stated auxiliary scope; no correction and no additional score"
+}

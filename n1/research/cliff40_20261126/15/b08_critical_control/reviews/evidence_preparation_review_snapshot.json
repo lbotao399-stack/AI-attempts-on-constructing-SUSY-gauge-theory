@@ -1,0 +1,160 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/b08_connected_mass",
+  "human_operator": "Li Botao",
+  "date": "2026-11-27",
+  "timezone": "America/Los_Angeles",
+  "review": {
+    "path": "reviews/evidence_preparation_review.md",
+    "bytes": 5794,
+    "sha256": "d7b50f7128db36c835a613b0a00793d2c189b991af9dbaa6ef9142533610053a",
+    "git_blob": "1fd1a7ababdfd36a1d45562bae30f04042b3df3f"
+  },
+  "helper": {
+    "path": "submission40p4/prepare_evidence.py",
+    "bytes": 11051,
+    "sha256": "5bf6b437ce1d2c7648c50b91b2c6b1f0b48c3dddbb8c0c0899987394e6e1c67d",
+    "git_blob": "d7f30fc9998aea1baf4a9cd68be0353bf18bac45"
+  },
+  "input_commit": "1dec137e4844d857daa04947614ccaa66dc733da",
+  "input_tree": "161871e4d76542fd9dfdb4786c190fd0fe990f17",
+  "verified_baseline_inputs": {
+    "n1/milestones/ledger.json": {
+      "bytes": 1269968,
+      "sha256": "3bbb93bd96c4810bc026cc07ece3630165ca60654d9803ef1e47f48468e24bb2",
+      "git_blob": "ff68919c75610b6f5b3b3f43ef334c146e469646"
+    },
+    "n1/milestones/assessment.json": {
+      "bytes": 14264,
+      "sha256": "d4c352249613ccf2afcb08d1b723005cd19a2dfe8123fec9163606cf0ba6bb69",
+      "git_blob": "31342505a427260131edb07610cb201881d35b39"
+    },
+    "n1/milestones/manage.py": {
+      "bytes": 45941,
+      "sha256": "6432b68e7a5adeb5691ebb20513a98698c578054ac34b9dfe5f7a48d97594587",
+      "git_blob": "e07b183d9d53a7da847794e8061e19da24818a91"
+    },
+    "n1/milestones/README.md": {
+      "bytes": 39718,
+      "sha256": "f8827c807a2c9e4553787cd5c67f71b410c32d538eb61f38ea8f64f9a3140cd4",
+      "git_blob": "27f400aa703737f486b100ed335842e68847797d"
+    },
+    "n1/milestones/catalog.md": {
+      "bytes": 738149,
+      "sha256": "7ae2640671aa895a2c48cc6251418100d1a1c47b8e4052e5a55e834d2c103f5c",
+      "git_blob": "fcc17240f68c85302449e02598597f04b629a7f3"
+    },
+    "n1/milestones/obstructions.md": {
+      "bytes": 43674,
+      "sha256": "a7642c0968860bdae97099cbf697e9c44e0ca7486a31ee5de0695bf3540dc710",
+      "git_blob": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab"
+    },
+    "n1/milestones/B08_refinement_1_2.md": {
+      "bytes": 16469,
+      "sha256": "7f5f9887dca45293d7e53200f0b0b85d72b9aefae260f61d4527217711ec2cd6",
+      "git_blob": "47442def32a9b0d5ce287534647073acaca0d75a"
+    },
+    "n1/milestones/scope_audit.md": {
+      "bytes": 32189,
+      "sha256": "1c5f8cde040b7d1e26ee2dc74055ed0e099a92b085ca4b8493b05f9ffc9954e1",
+      "git_blob": "60abec1e5d9c2cded2b44fb6f3363892da8b632f"
+    }
+  },
+  "review_type": "static complete code review and read-only exact baseline audit; main not invoked",
+  "canonical_mutation_executed": false,
+  "actual_science_commit_at_review": null,
+  "prepared_output_audited": false,
+  "required_later_step": "Read-only comparison of actual prepared output and actual independently verified science commit before publication.",
+  "required_evidence_objects": [
+    {
+      "path": "coupling/full_complex_coupling_response.md",
+      "kind": "proof_note"
+    },
+    {
+      "path": "coupling/verify_full_complex_coupling_response.py",
+      "kind": "verification_script"
+    },
+    {
+      "path": "coupling/full_complex_coupling_response_certificate.json",
+      "kind": "finite_certificate"
+    },
+    {
+      "path": "coupling/reviews/complex_coupling_review.md",
+      "kind": "scope_review"
+    },
+    {
+      "path": "response/all_order_full_current_mass_jets.md",
+      "kind": "proof_note"
+    },
+    {
+      "path": "response/verify_all_order_full_current_mass_jets.py",
+      "kind": "verification_script"
+    },
+    {
+      "path": "response/all_order_full_current_mass_jets_certificate.json",
+      "kind": "finite_certificate"
+    },
+    {
+      "path": "response/reviews/mass_jet_review.md",
+      "kind": "scope_review"
+    },
+    {
+      "path": "signal/full_electric_wronskian_control.md",
+      "kind": "proof_note"
+    },
+    {
+      "path": "signal/verify_full_electric_wronskian_control.py",
+      "kind": "verification_script"
+    },
+    {
+      "path": "signal/full_electric_wronskian_control_certificate.json",
+      "kind": "finite_certificate"
+    },
+    {
+      "path": "signal/reviews/electric_wronskian_review.md",
+      "kind": "scope_review"
+    },
+    {
+      "path": "scope/source_scope_and_strategy.md",
+      "kind": "scope_review"
+    },
+    {
+      "path": "reviews/packet_scope_review.md",
+      "kind": "scope_review"
+    },
+    {
+      "path": "verification_manifest.json",
+      "kind": "finite_certificate"
+    }
+  ],
+  "declared_appends": {
+    "global_evidence": 15,
+    "B08_evidence": 15,
+    "B08_input_notes": 1,
+    "B08.2_evidence": 15,
+    "B08.2.2_evidence": 15,
+    "B08.3_evidence": 4,
+    "B08.5_evidence": 4,
+    "assessment_updates": 1
+  },
+  "independent_exact_leaf_sum": {
+    "atomic_gates": 80,
+    "native_original": {
+      "numerator": 25,
+      "denominator": 1
+    },
+    "native_corners": {
+      "numerator": 26,
+      "denominator": 1
+    },
+    "wilson_majorana": {
+      "numerator": 403,
+      "denominator": 10
+    }
+  },
+  "preservation_method_reviewed": "Undo only all declared append operations, compare entire parsed ledger, canonical validate, and require generated assessment byte-identical before first write.",
+  "review_hardening_applied": [
+    "Require actual verified baseline commit",
+    "Require baseline assessment and manager Git blobs before importing manager"
+  ],
+  "verdict": "accepted for evidence-only execution after actual science publication; no score change"
+}

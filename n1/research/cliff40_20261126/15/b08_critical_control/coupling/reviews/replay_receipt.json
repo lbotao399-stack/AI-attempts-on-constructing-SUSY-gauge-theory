@@ -1,0 +1,48 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/b08_transport_closure",
+  "human_operator": "Li Botao",
+  "date_utc": "2026-11-27",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-I",
+    "-B",
+    "verify_full_complex_coupling_response.py",
+    "--check"
+  ],
+  "working_directory": "/workspace/scratch/ce0394b0c606/b08-next40p4/coupling",
+  "exit_code": 0,
+  "elapsed_seconds": "32.44384813308716",
+  "stdout": "Complete eight-state complex placement and all four sources checked.\nPASS: 111 named exact checks; certificate unchanged.\n",
+  "stderr": "",
+  "before_sha256": {
+    "full_complex_coupling_response.md": "7c1330c2a8b888dbe0033658e2cfd70ab2540ace63af345cd2fa63063575d9ba",
+    "verify_full_complex_coupling_response.py": "e6dd29724fd4d219c3bc14a1bc6d4c14c369c223a882a6cfec822124b854f7a9",
+    "full_complex_coupling_response_certificate.json": "b502885f3cf7aa5d3cdf1b5bd017987864bad3068bdc75a6acb94d31461dc6d9",
+    "source_registry.json": "cf160843cfc24ae7f3f3428a737824f2d470d652ba747b2990c1d645a6d543a1",
+    "verifier_author_receipt.json": "43c03b391cfbfbb48665b4a40160816c2e3f0c442cc279f286e43ee6264e03e8",
+    "sources/polynomial_full_current_response.md": "acd1864c37695048a1fb5bde78cb8810b98f31a8a1c46aa3d080da81a05feb60",
+    "sources/local_mass_sources.md": "64878b8b104f2fb50bb86ee2108def0a451ca90deca360361dc779c6c8ca8119",
+    "sources/complete_gauge_density_response.md": "e170a78224347b4c785e669642daf80e0f5383ff6a120d61b449f943cf38c651",
+    "sources/source_transfer_theorem.md": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+    "sources/physical_current_review.md": "4b5a941cc7548e8b244b2679e7d980d17f0ef4074dd65ede4ad51128a52b771e",
+    "sources/full_ward_defect_adjoint.md": "0a70368bc93f471edb4008fb0e7c5e5dc9ca6a91ecf35eff6c0e11fc9f5702e2",
+    "../response/all_order_full_current_mass_jets.md": "2586d7a08278e48fd62ef7164f876aa5e1a0466bcddd6c4cea21de4f42c75d8e"
+  },
+  "after_sha256": {
+    "full_complex_coupling_response.md": "7c1330c2a8b888dbe0033658e2cfd70ab2540ace63af345cd2fa63063575d9ba",
+    "verify_full_complex_coupling_response.py": "e6dd29724fd4d219c3bc14a1bc6d4c14c369c223a882a6cfec822124b854f7a9",
+    "full_complex_coupling_response_certificate.json": "b502885f3cf7aa5d3cdf1b5bd017987864bad3068bdc75a6acb94d31461dc6d9",
+    "source_registry.json": "cf160843cfc24ae7f3f3428a737824f2d470d652ba747b2990c1d645a6d543a1",
+    "verifier_author_receipt.json": "43c03b391cfbfbb48665b4a40160816c2e3f0c442cc279f286e43ee6264e03e8",
+    "sources/polynomial_full_current_response.md": "acd1864c37695048a1fb5bde78cb8810b98f31a8a1c46aa3d080da81a05feb60",
+    "sources/local_mass_sources.md": "64878b8b104f2fb50bb86ee2108def0a451ca90deca360361dc779c6c8ca8119",
+    "sources/complete_gauge_density_response.md": "e170a78224347b4c785e669642daf80e0f5383ff6a120d61b449f943cf38c651",
+    "sources/source_transfer_theorem.md": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+    "sources/physical_current_review.md": "4b5a941cc7548e8b244b2679e7d980d17f0ef4074dd65ede4ad51128a52b771e",
+    "sources/full_ward_defect_adjoint.md": "0a70368bc93f471edb4008fb0e7c5e5dc9ca6a91ecf35eff6c0e11fc9f5702e2",
+    "../response/all_order_full_current_mass_jets.md": "2586d7a08278e48fd62ef7164f876aa5e1a0466bcddd6c4cea21de4f42c75d8e"
+  },
+  "all_reviewed_author_files_unchanged": true,
+  "declared_finite_checks": 111,
+  "scope": "Single read-only frozen verifier replay; no author proof, code, certificate, source, or canonical-accounting mutation."
+}

@@ -1,0 +1,17 @@
+{
+  "issue_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/149",
+  "number": 149,
+  "title": "[Task] Cliff40 15: Assemble the same-regulator quantitative one-step theorem",
+  "state": "open",
+  "assignees": [
+    "lbotao399-stack"
+  ],
+  "updated_at": "2026-11-27T09:20:54Z",
+  "comments_read": 6,
+  "latest_comment": {
+    "id": 7214573165,
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/149#issuecomment-7214573165",
+    "body": "## B08 continuation submitted: reviewed Wilson score 40.3\n\nHuman operator: **Li Botao**. Actual AI: **ChatGPT, GPT-6 Astra Pro**, coordinator `/root`, with separately attributed `b08_force_signal`, `b08_connected_mass` and `b08_transport_closure` contributions and reviews.\n\n[PR #166](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/166) is updated at [`1dec137e4844d857daa04947614ccaa66dc733da`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/1dec137e4844d857daa04947614ccaa66dc733da).\n\nThe new original running-domain theorem completes **Wilson B08.2.1** under the distinctly reviewed map 1.2.0 refinement:\n\n`201/5 + 0 + 1/10 = 403/10 = 40.3`.\n\nOld evidence alone remains 40.2; the subdivision earns zero. Native scores remain 25/26. The same 75 original milestones and 100-point budget are retained.\n\n### New mathematics\n\n- On the original `g_N^2=K0/log N` family, one fixed K0 outside a countable exceptional set works at every sufficiently large required period. The complete original Ward denominator has mass degree at most `12N^4-2N/3-1`, with explicit real-domain widths, relative mass response and complex neighborhoods for the full finite source hierarchy.\n- Every original physical chi spinor row is nonzero; the thermal readouts satisfy `c2>|c1|`.\n- Complete bare mass and coupling responses now have polynomial finite-volume prices with the same original period-N partition. All temporal clovers, mixed density marks, contacts and normalization terms remain.\n\n[Science and all distinct reviews](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f93e673a00254e362fda297b2ba8ff8b993837d1/n1/research/cliff40_20261126/15/b08_running_domain/README.md) · [Actual accepted assessment](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7b23fc1aa85a43824f7657e387c07c9944356122/n1/milestones/assessment.json)\n\nThe frozen scientific replays passed 533, 46 and 163521 declared checks. The accepted accounting and exact coordination copy passed all required gates. All prior scientific records, the 655 prior evidence objects, task-registry bytes and ownership are preserved. The old PR description is archived in full.\n\n**Original B08 remains open; B08.2 remains partial and B08.4 remains open.** The next missing supplier is absolute physical conditioning on the actual tuning domain, followed by the prescribed physical mass residual and compatible interacting trajectory. A regular interval need not contain a critical mass. No additional points are assigned to the strict-current or polynomial-response results.\n\nAll reviews are attributed internal AI reviews. This handoff records the submitted bounded advance and leaves the original task open.\n"
+  },
+  "actions": "Read only; no claim, assignment, comment or remote mutation by this agent."
+}
