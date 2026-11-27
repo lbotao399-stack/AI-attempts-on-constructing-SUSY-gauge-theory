@@ -307,3 +307,7 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 ### 2026-11-27 23:00 UTC+08:00: exact bare bracket and orbit controls
 
 - [Six checked scopes](physical_gates_2300/README.md): actual fixed-field sign bracket with determinant margin, four-leaf modified AP reference, original exterior covariance limitations, C16 subgroup/full-orbit separation, native parity filter, and exact N2 outward Pf log. No full witness or rubric promotion.
+
+### 2026-11-27 23:06 UTC+08:00: positive-measure restricted original Ward bracket
+
+- [Six checked gates](physical_gates_2306/README.md), including an honest original N36 restricted Haar bracket with explicit determinant margin and missing complement, two nonflat full gauge-orbit controls, and exact residual validation. No full fixed-output witness or canonical promotion.

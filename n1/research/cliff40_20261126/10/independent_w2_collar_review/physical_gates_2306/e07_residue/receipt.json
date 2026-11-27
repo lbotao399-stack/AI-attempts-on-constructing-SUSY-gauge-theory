@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "N2": [
+    {
+      "AP": true,
+      "log_pf_enclosure": [
+        "125.46716090855199657834",
+        "125.46716090855248419036"
+      ],
+      "contains_exact_CRT": true,
+      "residual_linf_upper": 1.3899260133424538e-15,
+      "rho_upper": 5.079291671197493e-15,
+      "triangular_inv_norm_upper": [
+        2.9805203094529555,
+        1.2260816247362036
+      ],
+      "phase_disk_radius_upper": 4.876120004351971e-13,
+      "width": 4.876120004349605e-13,
+      "residual_block_pairs_checked": 64,
+      "perturbation_rejections": {
+        "1e-05": "WIDTH_EXCEEDED",
+        "1.0": "RHO_GE_ONE"
+      }
+    },
+    {
+      "AP": false,
+      "log_pf_enclosure": [
+        "113.90939550827100552529",
+        "113.90939550827719945318"
+      ],
+      "contains_exact_CRT": true,
+      "residual_linf_upper": 2.0480915569756365e-15,
+      "rho_upper": 6.4520082161514e-14,
+      "triangular_inv_norm_upper": [
+        8.702659981801352,
+        3.61987462400835
+      ],
+      "phase_disk_radius_upper": 6.193927887543709e-12,
+      "width": 6.193927887505544e-12,
+      "residual_block_pairs_checked": 64,
+      "perturbation_rejections": {
+        "1e-05": "WIDTH_EXCEEDED",
+        "1.0": "RHO_GE_ONE"
+      }
+    }
+  ],
+  "N6_factor_run": false,
+  "N6_storage_plan_upper_value_bytes": 602085888,
+  "orientation_independent_W": true,
+  "negative_mass_orientation_certified": false,
+  "thermal_trace_uncertainty_certified": false
+}

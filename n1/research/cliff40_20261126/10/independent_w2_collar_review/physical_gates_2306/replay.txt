@@ -1,0 +1,14 @@
+PASS unique original one-plaquette center selection, positive interacting Fock coefficient floor
+PASS exact native adjoint two-shortest-path insertion and matched-tube mass bound
+648 actual unique spatial plaquette center boundaries; each bond touches exactly 4
+lowest Taylor support: fundamental plaquette 1; adjacent two-plaquette boundary 2
+actual beta8 Wilson plaquette a1/a0 1.638498820711241
+m=0 lower first coefficient <-> 0.5*4^-1296 = 2^-2593 >0
+actual no distinct 3/4-face relation; all 209628 two-face xor labels distinct
+for one pinned elementary parity, β¹: 3 time slots; β²: 0; β³ ordered plaquette triples: 1942
+beta=1e-4 raw norm cubic remainder < 0.0012869876644944292 times B0 (not relative to actual amplitude)
+native parity-filtered absolute cubic remainder bound at beta=1e-4: 1.242902400436544e-08 times input contraction scale
+GF2 native spatial face boundary rank 430 actual beta8 majorant < (1+1e-18)*2^-430 per endpoint parity
+README.md: OK
+check.py: OK
+receipt.json: OK
