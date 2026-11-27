@@ -1,0 +1,5 @@
+# Eliminate the unmarked short-time partition ratio from the mixed far tail
+
+B08: for the original AP time arcs 11/21 and 9/23, absorb the source-local rails and apply Cauchy with the native electric insertion and its complete reverse adjoint. The normalized positive marked trace uses exactly the original Z36. Thus no separate lambda Z35/Z36 is required. With the stated u bound, actual marked electric heat no bigger than 0.4647 at width 256 suffices for the 9.375e-9 mixed far budget. See the directed exact arithmetic and arc-order check. No measured native marked electric heat or signed intermediate window is provided.
+
+C15: preserve the actual lifted Pfaffian and all-label outward K on one fixed true seven-column exterior at m=-1/2592. The rigorously positive qualified conditional event and complement satisfy 2^-381 < p < 1-2^-485; because the bound is so wide, it does not help certify the negative-Pfaffian probability or any ensemble diagnostic sign. The exact proof reduces the Wilson part to six leaf transfers without dropping the operator response of the positive lift.

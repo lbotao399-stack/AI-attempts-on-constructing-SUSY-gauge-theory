@@ -1,0 +1,2 @@
+python3 -I -B -W error b08_electric/check.py | diff -u b08_electric/replay.txt -
+python3 -I -B -W error c15_bounds/verify_c15_w5_native_joint_star_strict_bounds.py | diff -u c15_bounds/replay.txt -

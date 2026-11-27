@@ -1,0 +1,4 @@
+b and electric heat cap 64 1.1077158998288196e-07
+b and electric heat cap 256 0.46471606205533933
+b and electric heat cap 1024 1949188.3208800901
+PASS exact native rails, reverse electric necessity, actual h36 scale and Cauchy caps
