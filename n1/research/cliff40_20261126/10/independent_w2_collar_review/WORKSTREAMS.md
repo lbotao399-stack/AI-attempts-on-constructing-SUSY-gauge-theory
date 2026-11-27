@@ -395,3 +395,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [Strictly negative endpoints for native B08 conditional root](native_negative_2637/README.md): true original noncommuting marked normalizer circle family, D<-16.5 across negative bracket, unique P root near -2.22222e-8; not full Haar. Also provides complete independently verified C14 three-link stdout.
 
 - [Original noncommuting sheet, cap complement and matched cut evidence](native_sheet_2640/README.md): B08 true full dimensional radius .016 on one whole marked sheet with D-safe negative bracket, isolated native normalization pole; C14 cap+complement strict on true fiber; C15 coupled odds; C16 actual directed far bound; E07 three-body band. No full physical milestone.
+
+- [Original four-link weighted resummation and source-sector checks](native_four_link_2646/README.md): C14 signed actual four-link full/cap/complement; B08 coherent adjoint proposal; C15 weighted broad expectation; C16 near true Haar value/non-Haar mixed; E07 exact 109-sector physical center variance. No ambient acceptance.

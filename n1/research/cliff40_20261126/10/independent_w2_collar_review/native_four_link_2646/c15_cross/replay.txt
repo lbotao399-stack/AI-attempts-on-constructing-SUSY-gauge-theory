@@ -1,0 +1,3 @@
+exact true coupled-W one-column complement 0.08287462841133615 0.08334643554491418
+upper d_good d_bad x²_good cross d² 0.0309099784459048 0.20312441593040323 0.008056789845480954 0.005572352568758122
+PASS joint native Wilson cross moment, distinct event-conditioned Kbar bounds, .0072 < p < 1-.000179

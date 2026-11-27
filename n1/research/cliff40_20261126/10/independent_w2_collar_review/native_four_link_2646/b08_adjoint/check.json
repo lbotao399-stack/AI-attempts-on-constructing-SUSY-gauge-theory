@@ -1,0 +1,8 @@
+{
+  "actual_gamma_blob_verified": true,
+  "native_bivectors": 6,
+  "coherent_reflection_spin_identity": true,
+  "contract_positive_D_requires_measured_slope_cone": true,
+  "ambient_source_data_measured": false,
+  "absolute_convention_sign_calibrated": false
+}

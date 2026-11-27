@@ -1,0 +1,12 @@
+python3 -I -B -W error b08_adjoint/check.py | diff -u b08_adjoint/check.json -
+python3 -I -B -W error c15_black/verify_c15_native_black_log_lower.py | diff -u c15_black/replay.txt -
+python3 -I -B -W error c15_cross/verify_c15_pair_wilson_cross_attn.py | diff -u c15_cross/replay.txt -
+python3 -I -B -W error e07_wilson/check.py | diff -u e07_wilson/receipt.json -
+OPENBLAS_NUM_THREADS=1 python -B -W error e07_center_sectors/check.py ../native_seams_2547/legacy/wilson_gauge.py
+With NumPy/SciPy:
+(cd c14_full4; OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -B -W error e07_fourth_resum_cert.py ../../native_seams_2547/legacy 2; OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -B -W error e07_fourth_resum_tail_receipt.py ../../native_seams_2547/legacy 2)
+In c16_near:
+clang++ -O3 -ffp-contract=off -fno-fast-math -std=c++17 native48_ladder_near_block.cpp -o near
+for n in 48 120; do ./near "$n" native48_ladder_discrete_input.txt >near_replayed_$n.txt; done
+python3 -I -B -W error native48_ladder_near_block_finalize.py | diff -u native48_ladder_near_block_final.json -
+python3 -I -B -W error native48_ladder_near_atomic_haar_value.py | diff -u haar_replay.txt -
