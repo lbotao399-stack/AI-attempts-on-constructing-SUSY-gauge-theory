@@ -1,0 +1,3 @@
+native backward endpoint incidences [((1, 0, 0, 0), 1), ((1, 1, 0, 0), 2)]
+actual backward scalar kernel derivatives +beta times the imaginary quaternion component
+native one-leaf color-singlet CAR pulled-back normalized norms: 1/8 1

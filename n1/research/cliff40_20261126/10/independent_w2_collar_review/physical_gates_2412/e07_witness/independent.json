@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "odd_screw": [
+    1,
+    0,
+    0
+  ],
+  "V": 1296,
+  "unique_Haar_closure_variables_per_site": 6,
+  "independent_color_classes": 16,
+  "sites_per_class": 81,
+  "negative_sign_necessary_local_weak_sites": 1055,
+  "required_weak_sites_in_some_class": 66,
+  "distinct_links_per_witness_site": 16,
+  "ambient_eta": "353/1620000",
+  "local_Qmin_threshold": "1/4",
+  "site_Haar_upper": 0.0034928830583488535,
+  "raw_Haar_union_upper": "1e-145",
+  "flat_AP_false_positive_for_weak_loop_witness": true,
+  "normalized_signed_weight_certified": false
+}

@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "m0": "-1/5184",
+  "mass_interval": [
+    "-353/1620000",
+    "-17/101250"
+  ],
+  "min_accretivity": "137779/4900500000",
+  "log_pf_uniform_lip": "38106288000000/137779",
+  "pointwise_integrated_positive_ratio_base": "382804/137779",
+  "pointwise_ratio_exponent": 7776,
+  "primitive_Haar_union_floor": "1e-29524",
+  "signed_tube_raw_lower": "1e-29524 exp(-124416) alpha^7776",
+  "raw_upper_gap_certificate_below": "1e-102000",
+  "ambient_remainder_support_condition": "lambda_min(W)<=353/1620000",
+  "ambient_threshold": "353/1620000",
+  "normalized_ensemble_remainder_certified": false,
+  "N6_factor_run": false
+}

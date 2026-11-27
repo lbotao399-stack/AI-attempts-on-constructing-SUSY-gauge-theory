@@ -331,3 +331,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 23:54 UTC+08: [Native source-local bounds](physical_gates_2354/README.md): B08 larger certified but tiny restricted tube; C14 physical smoothing and energy receipts; C16 deterministic Gram and multipath evidence; E07 direct ambient-excluded original negative-mass pointwise sign. No score credit.
 
 - 00:08 UTC+08: [Native symmetry and interpolation gates](physical_gates_2408/README.md): exact source-order symmetry and cubic odd means; native C14 heat derivative; C15 both-center and correctly weighted nonflat pair; C16 exact induced sign crossing; E07 positive native tubes. No accepted score change.
+
+- 00:12 UTC+08: [Remaining signed-measure gates](physical_gates_2412/README.md): no signed matrix PSD premise, no hard tube overlap shortcut, backward physical leaf/same-AP receipt, genuine three-center sign contrast, and E07 rare raw-Haar weak-loop witness. No accepted score change.

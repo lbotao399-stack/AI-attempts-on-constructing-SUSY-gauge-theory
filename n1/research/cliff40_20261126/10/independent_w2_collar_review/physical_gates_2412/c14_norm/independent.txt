@@ -1,0 +1,2 @@
+native screened n4 physical heat u4 0.21390735558321147 one-cut same-port joint norm 59/4
+noncommuting Gram control: P M (I-P_R)=0, but P M (I-P) != 0
