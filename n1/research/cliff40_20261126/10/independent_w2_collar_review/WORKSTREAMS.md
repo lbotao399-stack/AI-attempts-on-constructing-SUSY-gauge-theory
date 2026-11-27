@@ -315,3 +315,7 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 ### 2026-11-27 23:10 UTC+08:00: original orbit support and exact Schur contact
 
 - [Six replayed physical scopes](physical_gates_2310/README.md): expanded restricted actual Ward bracket / rigorously failed absolute-complement shortcut, original AP source parity, nonzero full local C15 Schur variation, true local-orbit C16 polymer response, signed contour countercontrol, and native sparse cost. No full-law or score claim.
+
+### 2026-11-27 23:20 UTC+08:00: native symmetry and certified two-patch response
+
+- [Five replayed scopes](physical_gates_2320/README.md): genuine AP reflection pairing at fixed scale, real complete local C15 sign, C16 conditional positive/negative orientation at k=1, strict local C14 Gram, compensated E07 residual. No full-law acceptance.

@@ -1,0 +1,9 @@
+candidate 31/1266637395197952 31/1266637395197952 35/1266637395197952 3.0372543986029794e-11 3.0372543986029794e-11 4.164957564019763e-09
+PASS exact direct residual upper bounds 31/1266637395197952 31/1266637395197952 35/1266637395197952
+certified interval inside (2.526,2.527); approximate 2.526086468096947 error <= 5.494691837768264e-05
+native cube face parity basis 32 local configurations by count [1, 0, 15, 0, 15, 0, 1]
+cube-local center-only ||F-P_I|| bound 8.102521675950788e-06 eta0 certified 0.031149738605650436 0.03135028089360235
+odd plaquette center fiber relative temporal multiplier lower 0.9999990997190075
+README.md: OK
+check.py: OK
+receipt.json: OK

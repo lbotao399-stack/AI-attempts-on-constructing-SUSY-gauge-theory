@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "N2_scaled_native": [
+    {
+      "AP": true,
+      "EFT_bound": 4.526109409276836e-15,
+      "exact_bound": 3.676718963316165e-15,
+      "prior_BLAS_bound": 1.9469509496012844e-12,
+      "relative_to_exact_bound": 1.231018594142038,
+      "log_pf_width": 7.1480360492820545e-12,
+      "actual_outward_log_pf_interval": [
+        "125.46716090854866636632",
+        "125.46716090855581440238"
+      ],
+      "contains_independent_CRT": true,
+      "pointwise_original_orientation": true,
+      "phase_disk_radius_upper": 7.1480360493328825e-12,
+      "real_scalar_products": 1410048
+    },
+    {
+      "AP": false,
+      "EFT_bound": 5.1748846609940895e-15,
+      "exact_bound": 5.135082873827141e-15,
+      "prior_BLAS_bound": 2.279533557543739e-12,
+      "relative_to_exact_bound": 1.0077509532260547,
+      "log_pf_width": 3.909665752279664e-11,
+      "actual_outward_log_pf_interval": [
+        "113.90939550825455416047",
+        "113.90939550829365081800"
+      ],
+      "contains_independent_CRT": true,
+      "pointwise_original_orientation": true,
+      "phase_disk_radius_upper": 3.909665752431722e-11,
+      "real_scalar_products": 1410048
+    }
+  ],
+  "N6_PLAN_ONLY": {
+    "block_products": 31386665,
+    "real_products": 216944628480,
+    "scalar_fp_ops_est_pre_split": 4121947941120,
+    "factor_or_residual_execution": false
+  },
+  "thermal_trace_error_certified": false,
+  "negative_mass_sign_certified": false
+}
