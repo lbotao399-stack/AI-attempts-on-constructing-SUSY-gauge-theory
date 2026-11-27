@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "scope": "same original signed \u03b28 N6 law, bare |m|<=1/41472; both native spin projections",
+  "signed_transfer_commit_prefix": "1f9df8b3",
+  "pointwise_sign_not_ensemble": true,
+  "rows": {
+    "BB": {
+      "physical_operator": "raw original projected thermal point-spectator, not coherent Gram",
+      "exact_row_product_squared_bound": "497664",
+      "rounded_C_good": 706,
+      "raw_pf_mark_cap": "10^5061",
+      "negative_mark_over_Zplus_cap": "10^-492",
+      "bad_mark_over_Zplus_cap": "10^-485",
+      "signed_minus_abs_cap_times_1e484": 1.413,
+      "proved_mantissa_times_1e484": 1.41200002
+    },
+    "D4_x_B": {
+      "physical_operator": "raw original projected thermal point-spectator, not coherent Gram",
+      "exact_row_product_squared_bound": "5971968",
+      "rounded_C_good": 2444,
+      "raw_pf_mark_cap": "10^5062",
+      "negative_mark_over_Zplus_cap": "10^-491",
+      "bad_mark_over_Zplus_cap": "10^-484",
+      "signed_minus_abs_cap_times_1e484": 4.889,
+      "proved_mantissa_times_1e484": 4.8880002
+    }
+  }
+}

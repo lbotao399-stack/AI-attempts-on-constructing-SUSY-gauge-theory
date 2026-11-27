@@ -1,0 +1,38 @@
+[
+  {
+    "beta": 0,
+    "eta": "63/1250000",
+    "r": "131/625",
+    "negative_upper": "10^-8225",
+    "positive_lower": "10^-8221",
+    "negative_over_positive_upper": "10^-4",
+    "Jensen_cost": 0
+  },
+  {
+    "beta": 1,
+    "eta": "471/10000000",
+    "r": "417/2000",
+    "negative_upper": "10^-8358",
+    "positive_lower": "10^-8354",
+    "negative_over_positive_upper": "10^-4",
+    "Jensen_cost": 133
+  },
+  {
+    "beta": 4,
+    "eta": "771/20000000",
+    "r": "509/2500",
+    "negative_upper": "10^-8747",
+    "positive_lower": "10^-8742",
+    "negative_over_positive_upper": "10^-5",
+    "Jensen_cost": 505
+  },
+  {
+    "beta": 8,
+    "eta": "599/20000000",
+    "r": "387/2000",
+    "negative_upper": "10^-9228",
+    "positive_lower": "10^-9224",
+    "negative_over_positive_upper": "10^-4",
+    "Jensen_cost": 912
+  }
+]
