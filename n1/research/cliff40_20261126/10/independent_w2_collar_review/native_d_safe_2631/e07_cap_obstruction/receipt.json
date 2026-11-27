@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "actual_local_Wilson_heat_q1_lower": ".81",
+  "actual_local_Wilson_heat_q2_upper": ".6",
+  "actual_magnetic_decorated_leaf_cut_cross_strict_upper": "-1/800",
+  "nonzero_positive_operator_supported_in_a_proper_open_complement_cap_below_K_or_T_exists": false,
+  "valid_rank_one_carrier_requires_K_inverse_half_domain": true,
+  "global_G1_lower_proven": false
+}

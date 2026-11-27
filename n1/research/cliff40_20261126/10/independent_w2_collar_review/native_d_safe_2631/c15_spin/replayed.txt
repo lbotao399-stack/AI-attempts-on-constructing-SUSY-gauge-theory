@@ -1,0 +1,9 @@
+residual 18475/11399736556781568 matrix projected inverse error 5.148127031056805e-08
+PASS exact compressed Wilson lift norm <2/5
+charge 1 link 0 certified trace coefficient signed approx 0.04668860351830517
+charge 1 link 1 certified trace coefficient signed approx 0.04552904926731571
+residual 1519/949978046398464 matrix projected inverse error 5.079299568178806e-08
+PASS exact compressed Wilson lift norm <2/5
+charge -1 link 0 certified trace coefficient signed approx -0.04840360710386449
+charge -1 link 1 certified trace coefficient signed approx -0.04909878525086242
+PASS: exact spin-hop projection, global original two-link positive lift in (.78,25/24), true full conditional bracket

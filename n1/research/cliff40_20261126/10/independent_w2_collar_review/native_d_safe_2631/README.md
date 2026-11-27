@@ -1,0 +1,11 @@
+# D-safe native conditional mass crossing and real response controls
+
+**B08:** A true native conditional case with both real time-dependent electric source coefficients gives D<-11.5, D(0)=-12 and P'(0)=-16; P changes sign through an actual simple root, not via a pole. Robust under true Cartan profile variation and with original matched positive vacuum on remote Cartan variables. This is not the full SU2 chart: the conditioning pins support/fixes subgroup and the positive endpoint is outside the original negative-mass chart. An older time-flat source family forces D(0)=0; an actual different geometry with protected native zero modes gives false mass-crossing evidence because Z(m)=m²H and both P and D diverge with residues 4/81 and 16/27. Paired physical derivative bounds are independently replayed and straddle zero; no parity argument promotes them.
+
+**C14:** Adding a true fixed third link while keeping native p/q full Haar yields [-6.170,-5.397]e-11 versus the distinct r=I interval. Native rank-8 Schur route agrees with direct order on true support; source/propagator and Pf interaction are separate. Third link is not integrated.
+
+**C15:** Exact original adjacent-pair spin-hop projection makes the retained lift factor between .78 and 25/24 over all angles, limiting its conditional odds distortion to 1.336. The shared-label K weights still dominate the full event estimate; two-link is not seven-star.
+
+**C16:** Rebuilt the actual full cyclic 120-point degree-11 positive *atomic* rule, true 176 factors and 3,612 symmetry-reduced columns. Measured -2.5633010106976144, no Haar sign, existing .172 different approximation. Strictly validate 28 Haar-projected coefficients of one native far rung, not the full matrix. An early core[0,0] replay failed an asserted rational bound and is excluded pending a fresh independent replay.
+
+**E07:** A true proper spatial cap cannot support a nonzero positive operator dominated by K or the interacting T: the range of K^1/2 is analytic and a function in that range cannot vanish on an open complement. A concrete gauge-physical decorated magnetic leaf shows strict negative cross-sector K contribution. This blocks the cap shortcut, not the original full G1.

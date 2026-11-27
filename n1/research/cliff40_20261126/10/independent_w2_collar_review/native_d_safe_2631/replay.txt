@@ -1,0 +1,13 @@
+python3 -I -B -W error b08_d_safe/check.py | diff -u b08_d_safe/check.json -
+python3 -I -B -W error b08_source_family/check.py | diff -u b08_source_family/check.json -
+python3 -I -B -W error b08_pole/replay.py | diff -u b08_pole/replay.out -
+(cd b08_derivative; python3 -I -B -W error combine.py | diff -u summary.out -)
+python3 -I -B -W error e07_cap_obstruction/check.py ../native_seams_2547/legacy/ward_sample.py | diff -u e07_cap_obstruction/receipt.json -
+python3 -I -B -W error c15_coupled/verify_c15_native_root_neighbor_positive_pair.py | diff -u c15_coupled/replayed.txt -
+PYTHONPATH=../weighted_native_2555/c16_arcs python3 -B -W error c16_600cell/native48_ladder_Wblock.py | diff -u c16_600cell/native48_ladder_Wblock.json -
+python3 -I -B -W error c16_600cell/native48_ladder_600cell_gate.py | diff -u c16_600cell/gate.txt -
+On macOS with Accelerate:
+(cd c16_600cell; clang++ -w -std=c++17 -O3 -ffp-contract=off -framework Accelerate native48_ladder_blocked.cpp -o ladder; VECLIB_MAXIMUM_THREADS=1 ./ladder 120 256 orbit <native48_ladder_discrete_input.txt)
+With NumPy/SciPy:
+(cd c14_third; OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -B -W error e07_joint_third_schur.py ../../native_seams_2547/legacy 2)
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -I -B -W error c15_spin/verify_c15_pair_spin_hop_lift.py

@@ -387,3 +387,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [True AP conditional integration and full discrete cyclic control](native_fibres_2625/README.md): original B08 full two-link signs and zero-mass large Haar fiber; C14 partial block average; C15 full fourth moment and window; C16 full 32-spin discrete-only control; E07 all-216 Gauss conditional positive fixed history. No ambient acceptance.
 
 - [True joint native Haar and open nonstatic Gauss neighborhood](native_joint_2628/README.md): original C14 joint directed sign; B08 true reflected pooling and arbitrary nonanchor holonomy conditional; C15 off-axis full one-link probability; E07 true full-holonomy nonstatic positive neighborhoods. No ambient score.
+
+- [D-safe native conditional root and full projection guards](native_d_safe_2631/README.md): actual Cartan conditioned simple B08 mass root with D<-11.5, not original full negative-mass chart; true singular endpoint counterexample; C14 third-link response, C15 full-angle paired lift odds, C16 degree11 atomic and physical rung coefficients, E07 proper cap obstruction.
