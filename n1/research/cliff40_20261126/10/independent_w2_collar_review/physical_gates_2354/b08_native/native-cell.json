@@ -1,0 +1,13 @@
+{
+  "scope": "native positive Haar orbit-saturated cell, not outer integrals",
+  "delta": "1/4722366482869645213696",
+  "marks_drift": 4.146060370024962e-08,
+  "action_exponent_L1_drift": 8.536140544412874e-15,
+  "uniform_conditional_mark_drift": 4.1460706133936154e-08,
+  "Haar_cell_count": 137438953472,
+  "Haar_lower_power_exp": 1113585592,
+  "older_measure_ratio_strict_lower_power": 90699319,
+  "exact_uniform_weight_spin_component_count": 1,
+  "sensitive_even_characters_annihilated": false,
+  "lower_mark_radius_pass": true
+}

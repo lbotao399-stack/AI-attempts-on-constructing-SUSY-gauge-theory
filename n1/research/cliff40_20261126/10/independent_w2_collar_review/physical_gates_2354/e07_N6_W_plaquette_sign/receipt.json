@@ -1,0 +1,148 @@
+{
+  "status": "PASS",
+  "native_N6": [
+    {
+      "anchor": "U700050",
+      "raw_sha256": "f4dfe913167fb602347fab4a075cc0e635a1828f8ac57e833af2c316688cbe5d",
+      "geometries": [
+        {
+          "geometry_shift": [
+            1,
+            0,
+            0
+          ],
+          "exact_sites": 1296,
+          "all_rooted_loops": 31104,
+          "min_max_link_traversals": [
+            24,
+            24
+          ],
+          "plaquette_AP_phase_even_every_loop": true,
+          "all_site_Q_gt": "4",
+          "local_Gram_floor_failures": 0,
+          "Sylvester_data_sha256": "a1451ac33c3e7cf8ccc7bf48c63d8130930156c43b2246e13de3f5f9ef7b4208",
+          "certificate_seconds": 0.19153291685506701
+        },
+        {
+          "geometry_shift": [
+            1,
+            1,
+            0
+          ],
+          "exact_sites": 1296,
+          "all_rooted_loops": 31104,
+          "min_max_link_traversals": [
+            24,
+            24
+          ],
+          "plaquette_AP_phase_even_every_loop": true,
+          "all_site_Q_gt": "4",
+          "local_Gram_floor_failures": 0,
+          "Sylvester_data_sha256": "5dc06e799b91d421150be43f50ab3cb3f45807cfdc1d28a47685a896242f5858",
+          "certificate_seconds": 0.1896621659398079
+        },
+        {
+          "geometry_shift": [
+            0,
+            0,
+            0
+          ],
+          "exact_sites": 1296,
+          "all_rooted_loops": 31104,
+          "min_max_link_traversals": [
+            24,
+            24
+          ],
+          "plaquette_AP_phase_even_every_loop": true,
+          "all_site_Q_gt": "4",
+          "local_Gram_floor_failures": 0,
+          "Sylvester_data_sha256": "f8c082f67f2c3438b99c7f2a0d494ff5342b4bf7a36fc8a2af913c8d5acea58e",
+          "certificate_seconds": 0.19028083328157663
+        }
+      ]
+    },
+    {
+      "anchor": "U819000-0",
+      "raw_sha256": "dfbc1f758c478ced98739b92e58d440b8faa3d7dae791b76a1ee37e20c551ee8",
+      "geometries": [
+        {
+          "geometry_shift": [
+            1,
+            0,
+            0
+          ],
+          "exact_sites": 1296,
+          "all_rooted_loops": 31104,
+          "min_max_link_traversals": [
+            24,
+            24
+          ],
+          "plaquette_AP_phase_even_every_loop": true,
+          "all_site_Q_gt": "4",
+          "local_Gram_floor_failures": 0,
+          "Sylvester_data_sha256": "66cf2fb913bca67e913d6dd5ccc41936397fac25acf39f7af8903d7bc2ebd288",
+          "certificate_seconds": 0.1896815411746502
+        },
+        {
+          "geometry_shift": [
+            1,
+            1,
+            0
+          ],
+          "exact_sites": 1296,
+          "all_rooted_loops": 31104,
+          "min_max_link_traversals": [
+            24,
+            24
+          ],
+          "plaquette_AP_phase_even_every_loop": true,
+          "all_site_Q_gt": "4",
+          "local_Gram_floor_failures": 0,
+          "Sylvester_data_sha256": "5892d8e54c00bf7fac2b867735f2f0626fbc20071ab6dd8aabb0c7d999cdcf68",
+          "certificate_seconds": 0.18857920775189996
+        },
+        {
+          "geometry_shift": [
+            0,
+            0,
+            0
+          ],
+          "exact_sites": 1296,
+          "all_rooted_loops": 31104,
+          "min_max_link_traversals": [
+            24,
+            24
+          ],
+          "plaquette_AP_phase_even_every_loop": true,
+          "all_site_Q_gt": "4",
+          "local_Gram_floor_failures": 0,
+          "Sylvester_data_sha256": "2bffd6d64606f6fe5b9aa83c59bf494f5cb1b399d7893f80b16d4b84b7903d29",
+          "certificate_seconds": 0.18840216705575585
+        }
+      ]
+    }
+  ],
+  "negative_native_mass": "-1/5184",
+  "W_strict_lower": "1/48",
+  "archived_mass_accretivity_floor": "107/5184",
+  "independent_pointwise_Pf_sign": "+ through m>-1/48 on tested fields/charts only",
+  "N2_same_local_criterion_does_not_certify": {
+    "geometry_shift": [
+      1,
+      0,
+      0
+    ],
+    "exact_sites": 16,
+    "all_rooted_loops": 384,
+    "min_max_link_traversals": [
+      24,
+      24
+    ],
+    "plaquette_AP_phase_even_every_loop": true,
+    "all_site_Q_gt": null,
+    "local_Gram_floor_failures": 8,
+    "Sylvester_data_sha256": "6edb97d9c6e3802af5bb4b78bd351ef400da062b5c910b33c3ce041437cbf77d"
+  },
+  "N6_numeric_factor_run": false,
+  "full_ensemble_orientation_certified": false
+}

@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "orig_N2": [
+    {
+      "AP": true,
+      "forbidden_factor_max": 0.0,
+      "any_skips_int_masks": [
+        0,
+        36,
+        0,
+        36
+      ]
+    },
+    {
+      "AP": false,
+      "forbidden_factor_max": 0.0,
+      "any_skips_int_masks": [
+        0,
+        36,
+        0,
+        36
+      ]
+    }
+  ],
+  "N6_SYMBOLIC_ONLY": {
+    "trace_matrix_size": 648,
+    "residual_block_products": 31386665,
+    "skip_real_pairs_rr_ii_ri_ir": [
+      41,
+      192699,
+      61628,
+      131464
+    ],
+    "guaranteed_constituent_gemm_savings": 1543328,
+    "total_remaining_constituent_gemm_bound": 500643312,
+    "mask_sha256": "8034b47222c72a08ce9457ab80129b64e03b08c15c9d815cc16e57fdb292b87b",
+    "elapsed_symbolic_s": 2.1525048329494894,
+    "symbolic_masks_core_bytes": 1679616,
+    "actual_numeric_factor_run": false
+  },
+  "Pf_orientation_not_derived_from_masks": true
+}

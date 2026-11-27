@@ -1,0 +1,5 @@
+N 24 boundary energy 30 31 d_N bound 1.9890813917025585e-05 allowed geom energy at arm tau=1e-6 1.508233907629161
+N 32 boundary energy 46 47 d_N bound 3.2318223316725094e-06 allowed geom energy at arm tau=1e-6 14.233455703672426
+N 44 boundary energy 74 75 d_N bound 7.75501682335743e-09 allowed geom energy at arm tau=1e-6 9542.21011837376
+N 64 boundary energy 127 128 d_N bound 3.0868699122023627e-13 allowed geom energy at arm tau=1e-6 411419993.7547429
+N 84 boundary energy 186 187 d_N bound 1.8969388878224225e-18 allowed geom energy at arm tau=1e-6 98052710708839.66

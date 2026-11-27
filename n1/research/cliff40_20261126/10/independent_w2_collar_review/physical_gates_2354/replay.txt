@@ -1,0 +1,1 @@
+Strict independent CPU replay: B08 port/native controls byte-identical; Gram and tube pass; C14 energy and Casimir byte-identical; C16 Gram bin, C4, C8 byte-identical; N6 Wilson sign and symbolic-zero receipts pass. No N6 factor.

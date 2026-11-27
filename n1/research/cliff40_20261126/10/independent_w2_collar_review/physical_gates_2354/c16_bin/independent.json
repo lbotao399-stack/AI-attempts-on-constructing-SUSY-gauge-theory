@@ -1,0 +1,62 @@
+{
+  "aligned_high_centered_transfer": {
+    "direct": [
+      0.22227998905775542,
+      0.22266165664966256
+    ],
+    "between": [
+      0.041265114210239956,
+      0.04126597131109185
+    ],
+    "within": [
+      0.0,
+      0.0
+    ],
+    "total": [
+      0.26354510326799535,
+      0.2639276279607544
+    ],
+    "sign": "positive"
+  },
+  "aligned_low_centered_transfer": {
+    "direct": [
+      0.22227998905775542,
+      0.22266165664966256
+    ],
+    "between": [
+      -1.2444701909652287,
+      -1.244457450728183
+    ],
+    "within": [
+      0.0,
+      0.0
+    ],
+    "total": [
+      -1.0221902019074731,
+      -1.0217957940785203
+    ],
+    "sign": "negative"
+  },
+  "broad_residual": {
+    "direct": [
+      0.22227998905775542,
+      0.22266165664966256
+    ],
+    "between": [
+      0.041265114210239956,
+      0.04126597131109185
+    ],
+    "within": [
+      -1.0,
+      1.0
+    ],
+    "total": [
+      -0.7364548967320046,
+      1.2639276279607543
+    ],
+    "sign": "unknown"
+  },
+  "same_f_and_G_marginals": true,
+  "constant_shift_invariant": true,
+  "hypothetical_same_law_export_values_not_native_measure": true
+}

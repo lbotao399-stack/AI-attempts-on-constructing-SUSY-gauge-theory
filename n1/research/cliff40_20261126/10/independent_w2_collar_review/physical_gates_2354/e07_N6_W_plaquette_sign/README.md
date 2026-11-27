@@ -1,0 +1,14 @@
+# Physical W accretivity and a genuine negative-mass pointwise Pf sign
+
+Original Wilson–Majorana N6 link graph, β8 raw archives U700050, U819000-0, odd screw δ=(1,0,0) plus even screw (1,1,0) and base. Near-zero mass chart tested algebraically with AP and P: boundary spin phases are ± per edge but every closed elementary Wilson plaquette has even wrap parity, verified on all three geometries. No N6 numerical factor.
+
+At every site x retain all 24 based plaquette leaves (all six oriented axis pairs, four cyclic starting positions, original path glue). Let unnormalized exact integer loop quaternion be (w,v) from stored binary64 converted to common integer coordinates per edge. Per-link unit normalization only changes positive radial scalar, so adjoint Gram of the path is exactly
+    (I−Ad P)^T (I−Ad P)=4[(v·v)I−v v^T]/(w²+v·v).
+No sqrt needed, AP leaf phase is +. Sum these matrices into Q_x. Each entry is enclosed by flooring scaled exact rational loop Gram at 2^-48 and accumulating. The dropped errors have entry magnitude <24/2^48, hence symmetric spectral error <72/2^48. Integer Sylvester for floor matrix minus (4·2^48+72)I verifies Q_x>4I for every x, including the twisted seam and both archives. All loop facts are directed on exact raw integers, not inferred from a float eigenvalue.
+
+For any field ψ, telescoping transported differences around leaf gives ||(I−Ad P)ψ(x)||² ≤4 Σ_leaf edge ||∇ψ||² by Cauchy and norm-preserving transport (also spin/AP). Each literal undirected oriented-positive lattice edge is traversed exactly 24 times in this full leaf ledger, with repetitions accounted; checked on all graphs. Therefore
+    4||ψ||² < Σ_x <ψ,Q_x ψ> ≤ 96 Σ_edges ||∇ψ||² = 192 <ψ,Wψ>.
+The factor 1/2 is native Wilson Hermitian part W=1/2∇†∇. Thus W>1/48 and Re D(m)>m+1/48. For real m>−1/48 Pf orientation is constant from native large positive mass, proven + for AP/P in both archived fields and these three twists. At original archived m_b=−1/5184, strict accretivity >107/5184 protects zero-free orientation independently of any determinant modulus approximation. This is NOT a full gauge-ensemble sign statement, and not a proof for all screw-orbit representatives or m≤−1/48.
+
+Exact negative control: the original 16-site N2 noncommuting small fixture used by the CRT controls does not pass the uniform local Q>4I criterion, despite global nonparallel spatial-loop connectivity proving W>0 at m=0 by a different certificate. Failure of this sufficient local bound is not a negative Pf sign. Likewise this proof does not replace sparse residual/modulus certificates, although it supplies the needed physical zero-free condition for these exact raw fields at negative m. Actual sign on pointwise fields is not a thermal integration or phase-space error estimate. No factor, samples, GPU or Git.
+

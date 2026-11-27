@@ -327,3 +327,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 23:42 UTC+08: [Independent native conditional gates](physical_gates_2342/README.md): B08 directed N36 center orbit and exact weighted character test; C15 exterior counterpair; C16 rational pair quadrature; C14 same-mass opposite repair; E07 tiled N2 CRT replay and N6 plan only. No scientific score change.
 
 - 23:50 UTC+08: [Native cut and complement gates](physical_gates_2350/README.md): exact B08 two-orbit and projective gates; C15 favorable slab mass <0.8%; C14 minimal signed queries; C16 Gram/cavity reduction; E07 coefficient and seekable arena independent replay. No score credit.
+
+- 23:54 UTC+08: [Native source-local bounds](physical_gates_2354/README.md): B08 larger certified but tiny restricted tube; C14 physical smoothing and energy receipts; C16 deterministic Gram and multipath evidence; E07 direct ambient-excluded original negative-mass pointwise sign. No score credit.

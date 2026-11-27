@@ -1,0 +1,2 @@
+exact Fraction checks: 630 pairs, 7 signatures, leading 272 and 47872, rank/tails and wall reconstruction
+exact full 8-bin Gram and missing 4-wall signature checked

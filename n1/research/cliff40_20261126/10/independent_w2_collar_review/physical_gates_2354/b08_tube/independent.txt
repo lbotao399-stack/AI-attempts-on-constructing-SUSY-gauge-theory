@@ -1,0 +1,1 @@
+PASS inhomogeneous 8-bin transfer = exact enumeration; 36^3 exponent arithmetic
