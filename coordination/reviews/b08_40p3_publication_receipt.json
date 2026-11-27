@@ -1,0 +1,49 @@
+{
+  "human_operator": "Li Botao",
+  "actual_ai_system": "ChatGPT, GPT-6 Astra Pro, /root",
+  "scientific_parent": "ed2bcc35a92203f9da1ea5862642689017b81e69",
+  "scientific_proof_and_reviews_commit": "f93e673a00254e362fda297b2ba8ff8b993837d1",
+  "canonical_assessment_commit": "7b23fc1aa85a43824f7657e387c07c9944356122",
+  "canonical_assessment_blob": "31342505a427260131edb07610cb201881d35b39",
+  "canonical_assessment_bytes": 14264,
+  "coordination_assessment_blob": "31342505a427260131edb07610cb201881d35b39",
+  "assessment_copy_exact": true,
+  "task_registry_blob": "0e6ee676d6251e8d88ed59bc87d25c401012cfb4",
+  "task_registry_unchanged": true,
+  "historical_pr_records_preserved": 21,
+  "previous_pr166_record_archived": true,
+  "routes_and_completion_target_preserved": true,
+  "score_rational": {
+    "numerator": 403,
+    "denominator": 10
+  },
+  "old_evidence_baseline_rational": {
+    "numerator": 201,
+    "denominator": 5
+  },
+  "accounting_increment_rational": {
+    "numerator": 0,
+    "denominator": 1
+  },
+  "new_mathematical_increment_rational": {
+    "numerator": 1,
+    "denominator": 10
+  },
+  "atomic_gates": 80,
+  "original_milestones": 75,
+  "total_points": 100,
+  "original_B08_status": "open",
+  "B08_2_status": "partial",
+  "B08_4_status": "open",
+  "actual_commands_passed": [
+    "python3 -I -B coordination/manage.py render",
+    "python3 -I -B coordination/manage.py check",
+    "python3 -I -B coordination/test_manage.py",
+    "python3 -I -B coordination/test_fractional_assessment.py"
+  ],
+  "coordination_tests": {
+    "original": 10,
+    "exact_fraction_and_successive_map": 8
+  },
+  "scope": "Exact registration of an actual reviewed open-PR assessment. No independent credit, task ownership change, main merge or B08 closure."
+}

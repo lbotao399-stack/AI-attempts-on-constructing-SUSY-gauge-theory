@@ -1,0 +1,331 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/b08_connected_mass",
+  "human_operator": "Li Botao",
+  "assessment_date": "2026-11-27",
+  "assessment_timezone": "America/Los_Angeles",
+  "science_commit": "f93e673a00254e362fda297b2ba8ff8b993837d1",
+  "scientific_parent": "ed2bcc35a92203f9da1ea5862642689017b81e69",
+  "candidate_ledger_sha256": "7a34848d2f1b9c8c9a2d4e66aae24966709fc878d03e0d28d8610d3e33ce2923",
+  "candidate_inventory_sha256": "4f9ac0178e7bc0d116bbfad0303b49ef40de717555b27ac622f894f4825c7b14",
+  "actual_science_expected_sha256": "b921a31e8d1bc3ffcf4ba69956bf4f4a352a0f34a8c3f3e0bfa2977cf7148274",
+  "verified_science_tree_sha256": "6f1d55a03c2bb2a4a8017f614fffc87e5cd9bbbe75f6ff4ebacb20831fca98ee",
+  "preservation": {
+    "prior_evidence_objects_preserved_exactly": 655,
+    "appended_actual_pinned_evidence_objects": 15,
+    "original_milestones_preserved_outside_declared_new_leaf": 75,
+    "original_complete_aggregate_route_records_unchanged": 225,
+    "old_B08_part_records_unchanged_outside_new_children": 5,
+    "old_B08_part_route_records_unchanged": 15,
+    "only_changed_route": "B08.2.1/wilson_majorana",
+    "every_other_new_leaf_route_unchanged": true,
+    "all_acceptance_dependencies_weights_manager_and_tests_unchanged": true,
+    "historical_assessments_evidence_and_snapshots_preserved": true,
+    "B08": "open",
+    "B08.2": "partial",
+    "B08.4": "open"
+  },
+  "changed_canonical_files": [
+    {
+      "path": "n1/milestones/B08_refinement_1_2.md",
+      "before": {
+        "bytes": 12652,
+        "sha256": "d309adeb41db9746817890826e481861021c10cf37a15c577bddc7a982626eef",
+        "git_blob": "38b4db594423e0042d689122c62f0162f7a7e717"
+      },
+      "after": {
+        "bytes": 16469,
+        "sha256": "7f5f9887dca45293d7e53200f0b0b85d72b9aefae260f61d4527217711ec2cd6",
+        "git_blob": "47442def32a9b0d5ce287534647073acaca0d75a"
+      }
+    },
+    {
+      "path": "n1/milestones/README.md",
+      "before": {
+        "bytes": 38090,
+        "sha256": "01e0e05dcf6541e4bed38680a25c686a5d3781f49e1cbe375a962468da06e559",
+        "git_blob": "27acf997570c692893f6b30ec126ffab8d6f6677"
+      },
+      "after": {
+        "bytes": 39718,
+        "sha256": "f8827c807a2c9e4553787cd5c67f71b410c32d538eb61f38ea8f64f9a3140cd4",
+        "git_blob": "27f400aa703737f486b100ed335842e68847797d"
+      }
+    },
+    {
+      "path": "n1/milestones/assessment.json",
+      "before": {
+        "bytes": 10884,
+        "sha256": "5aa380d13373288ee2a95dae6916206b12d28821efe2278238d571ec928f9b5c",
+        "git_blob": "f56773e1e6e68cde95b097a780e3d6b3f479ff75"
+      },
+      "after": {
+        "bytes": 14264,
+        "sha256": "d4c352249613ccf2afcb08d1b723005cd19a2dfe8123fec9163606cf0ba6bb69",
+        "git_blob": "31342505a427260131edb07610cb201881d35b39"
+      }
+    },
+    {
+      "path": "n1/milestones/catalog.md",
+      "before": {
+        "bytes": 730655,
+        "sha256": "80f308176ecda14b66f6baba36c083a7a468901e0193d6559905ccadc6c96bb0",
+        "git_blob": "4e5c5a8fd4ebcc7e72b18fdfaf34ed9152938434"
+      },
+      "after": {
+        "bytes": 738149,
+        "sha256": "7ae2640671aa895a2c48cc6251418100d1a1c47b8e4052e5a55e834d2c103f5c",
+        "git_blob": "fcc17240f68c85302449e02598597f04b629a7f3"
+      }
+    },
+    {
+      "path": "n1/milestones/ledger.json",
+      "before": {
+        "bytes": 1245883,
+        "sha256": "7a34848d2f1b9c8c9a2d4e66aae24966709fc878d03e0d28d8610d3e33ce2923",
+        "git_blob": "3b9933a551d879acd7e1b510ebc770e91c519b4f"
+      },
+      "after": {
+        "bytes": 1269968,
+        "sha256": "3bbb93bd96c4810bc026cc07ece3630165ca60654d9803ef1e47f48468e24bb2",
+        "git_blob": "ff68919c75610b6f5b3b3f43ef334c146e469646"
+      }
+    },
+    {
+      "path": "n1/milestones/revisions.md",
+      "before": {
+        "bytes": 18928,
+        "sha256": "0a53e360f3baedcebda77a5b1d89f7fa041b7576ec84d3122c207e7b28c63f7c",
+        "git_blob": "5431a39e0f4837481edfe3bbd7b1f6178ec8bf41"
+      },
+      "after": {
+        "bytes": 20646,
+        "sha256": "47527410bed02e581d35280be3e7053887bff5d2bdfbc72c57c02d7bcba7b809",
+        "git_blob": "e0def3a474db4fc2cec28b5304d8cd350f55eba0"
+      }
+    }
+  ],
+  "new_evidence_pins": [
+    {
+      "relative": "domain/original_ward_running_domains.md",
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/domain/original_ward_running_domains.md",
+      "kind": "proof_note",
+      "bytes": 16519,
+      "sha256": "47e33f068067932de9860ce8d143e4ebbbb8987b3070fc57e64cb389355363ec",
+      "git_blob": "626d2445972c01ab453408c283616ad4609cd0c2"
+    },
+    {
+      "relative": "domain/verify_original_ward_running_domains.py",
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/domain/verify_original_ward_running_domains.py",
+      "kind": "verification_script",
+      "bytes": 12367,
+      "sha256": "6a55235323afff050b7c6e4dfdfa407c9d92ba78ae6f4ae5d1366c76354fd24e",
+      "git_blob": "cb4bedc6c33344d3841f55d428ddf957b48bd887"
+    },
+    {
+      "relative": "domain/original_ward_running_domains_certificate.json",
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/domain/original_ward_running_domains_certificate.json",
+      "kind": "finite_certificate",
+      "bytes": 30553,
+      "sha256": "0b1566df7c3cd184fcc96fed684f2d6376f0ef66632f325310be75821b69202d",
+      "git_blob": "528a1201fe55ac14013c1f2bae921f42cc3ddeed"
+    },
+    {
+      "relative": "signal/reviews/running_domain_review.md",
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/running_domain_review.md",
+      "kind": "scope_review",
+      "bytes": 9184,
+      "sha256": "adfe980f04f5ae2c86e0edb2416027be89eea817735ee8bbee8c42de71068ba4",
+      "git_blob": "bab26f23de4ef93698c643c4fae920f3c44e60bd"
+    },
+    {
+      "relative": "signal/reviews/scoring_scope_review.md",
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/scoring_scope_review.md",
+      "kind": "scope_review",
+      "bytes": 10435,
+      "sha256": "f3f05b558944e212abbf6187bd14045fda3916fcfd0e2f0e8c53c50aa021f495",
+      "git_blob": "c4242302c669fe3908b97d2fc23ea5dde996c43a"
+    },
+    {
+      "relative": "reviews/scoring_implementation_review.md",
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/reviews/scoring_implementation_review.md",
+      "kind": "scope_review",
+      "bytes": 5483,
+      "sha256": "244a9b0915ae43f2d06456b9f78908039eb5fcd358f3fea348b15ea73ea8d738",
+      "git_blob": "f4c5813baa6d381604b9e2e82d8536e19e63c7cd"
+    },
+    {
+      "relative": "signal/reviews/integration_review.md",
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/integration_review.md",
+      "kind": "scope_review",
+      "bytes": 11904,
+      "sha256": "c80117e832c9ba257772e85793cc11ecb38221074586f6dcd3f25bd75c9913e7",
+      "git_blob": "a263e75b7d4a357b50fe78bfd4384013019165e3"
+    },
+    {
+      "relative": "signal/full_physical_chi_faithfulness.md",
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/signal/full_physical_chi_faithfulness.md",
+      "kind": "proof_note",
+      "bytes": 16185,
+      "sha256": "e3b314c69a94f438107aa726cf397376010fc1cad520c7f49825f6e467a03c17",
+      "git_blob": "ee95a1b141c71ea87b3517a13e53c56088ebb60c"
+    },
+    {
+      "relative": "signal/verify_full_physical_chi_faithfulness.py",
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/signal/verify_full_physical_chi_faithfulness.py",
+      "kind": "verification_script",
+      "bytes": 12409,
+      "sha256": "56e01db751811cd2d4e0296715cab165411de5a57f8745782b72fa5d9ea3dd32",
+      "git_blob": "fc4f2cd3d3df073f7951cf06706e51078a5fdc38"
+    },
+    {
+      "relative": "signal/full_physical_chi_faithfulness_certificate.json",
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/signal/full_physical_chi_faithfulness_certificate.json",
+      "kind": "finite_certificate",
+      "bytes": 9262,
+      "sha256": "062ed04a1e067b5d9fa48a4545d40a8cfdd6ad9580c8d637fe5eeaf7b24c4a43",
+      "git_blob": "ee8988a913fad900ce1a88246c6e89f11f64f0b5"
+    },
+    {
+      "relative": "reviews/signal_review.md",
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/reviews/signal_review.md",
+      "kind": "scope_review",
+      "bytes": 5766,
+      "sha256": "8598c064050a283b6770c80899a9471bbe2882b63ed610b1d2b97a64f47b24db",
+      "git_blob": "02778a2cc6d36a9f8b68ff16278a35e743629c4f"
+    },
+    {
+      "relative": "response/polynomial_full_current_response.md",
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/response/polynomial_full_current_response.md",
+      "kind": "proof_note",
+      "bytes": 25730,
+      "sha256": "acd1864c37695048a1fb5bde78cb8810b98f31a8a1c46aa3d080da81a05feb60",
+      "git_blob": "30eacc3a0a63b289689f6081e673376358205ea8"
+    },
+    {
+      "relative": "response/verify_polynomial_full_current_response.py",
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/response/verify_polynomial_full_current_response.py",
+      "kind": "verification_script",
+      "bytes": 18304,
+      "sha256": "310d674f6b8ce445ab46676827ff5066d129f12d9bad33cb0b748ded21fd498a",
+      "git_blob": "e97ddb131ab50ee118424ea8352537bf883f8959"
+    },
+    {
+      "relative": "response/polynomial_full_current_response_certificate.json",
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/response/polynomial_full_current_response_certificate.json",
+      "kind": "finite_certificate",
+      "bytes": 2456,
+      "sha256": "53ecf0306ed0bd65773cf88c58285583463dbcb2cd78c37584a74a6f0cca99cc",
+      "git_blob": "75b77e0348b51999f50cf3212048ddbd40a656ac"
+    },
+    {
+      "relative": "response/reviews/polynomial_response_review.md",
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/response/reviews/polynomial_response_review.md",
+      "kind": "scope_review",
+      "bytes": 13229,
+      "sha256": "dd8c79ac94e4fc59394d1fb0e0469ff9779b3d8838678de0c69af7b12656ff20",
+      "git_blob": "b931f69b3879073f2670410d4560fd2a8cdb15c6"
+    }
+  ],
+  "commands_executed": [
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "n1/milestones/manage.py",
+        "render"
+      ],
+      "cwd": "/workspace/scratch/ce0394b0c606/b08-next40p3/scoring-work",
+      "exit_code": 0,
+      "stdout": "{\"valid\": true, \"milestones\": 75, \"total_points\": 100, \"route_scores\": {\"native_original\": 25, \"native_corners\": 26, \"wilson_majorana\": 40.3}, \"main_only_route_scores\": {\"native_original\": 20, \"native_corners\": 21, \"wilson_majorana\": 0}, \"headline\": 40.3, \"cross_route_coverage\": 40.3, \"atomic_gates\": 80, \"assessment_state\": \"reviewed\"}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "n1/milestones/manage.py",
+        "check"
+      ],
+      "cwd": "/workspace/scratch/ce0394b0c606/b08-next40p3/scoring-work",
+      "exit_code": 0,
+      "stdout": "{\"valid\": true, \"milestones\": 75, \"total_points\": 100, \"route_scores\": {\"native_original\": 25, \"native_corners\": 26, \"wilson_majorana\": 40.3}, \"main_only_route_scores\": {\"native_original\": 20, \"native_corners\": 21, \"wilson_majorana\": 0}, \"headline\": 40.3, \"cross_route_coverage\": 40.3, \"atomic_gates\": 80, \"assessment_state\": \"reviewed\"}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "n1/milestones/test_refined_scoring.py"
+      ],
+      "cwd": "/workspace/scratch/ce0394b0c606/b08-next40p3/scoring-work",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "test_current_exact_score_and_domain_counts (__main__.ExactAccounting.test_current_exact_score_and_domain_counts) ... ok\ntest_every_subset_and_no_parent_double_count (__main__.ExactAccounting.test_every_subset_and_no_parent_double_count) ... ok\ntest_exact_decimal_and_json_round_trip (__main__.ExactAccounting.test_exact_decimal_and_json_round_trip) ... ok\ntest_frozen_original_and_all_route_records (__main__.ExactAccounting.test_frozen_original_and_all_route_records) ... ok\ntest_incomplete_parts_always_receive_zero (__main__.ExactAccounting.test_incomplete_parts_always_receive_zero) ... ok\ntest_invalid_credit_and_review_controls (__main__.ExactAccounting.test_invalid_credit_and_review_controls) ... ok\ntest_old_schema_products_are_byte_identical (__main__.ExactAccounting.test_old_schema_products_are_byte_identical) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 0.514s\n\nOK\n"
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "n1/milestones/test_running_domain_scoring.py"
+      ],
+      "cwd": "/workspace/scratch/ce0394b0c606/b08-next40p3/scoring-work",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "test_all_64_leaf_subsets_without_double_count (__main__.RunningDomainAccounting.test_all_64_leaf_subsets_without_double_count) ... ok\ntest_both_previous_maps_render_byte_identically (__main__.RunningDomainAccounting.test_both_previous_maps_render_byte_identically) ... ok\ntest_full_child_completion_requires_retained_parent_scope (__main__.RunningDomainAccounting.test_full_child_completion_requires_retained_parent_scope) ... ok\ntest_incomplete_leaves_are_zero_regardless_of_partial_parent (__main__.RunningDomainAccounting.test_incomplete_leaves_are_zero_regardless_of_partial_parent) ... ok\ntest_invalid_nested_budgets_dependencies_and_review_records (__main__.RunningDomainAccounting.test_invalid_nested_budgets_dependencies_and_review_records) ... ok\ntest_old_evidence_baseline_and_current_gate_counts (__main__.RunningDomainAccounting.test_old_evidence_baseline_and_current_gate_counts) ... ok\ntest_only_one_new_completed_tenth_yields_exact_40_3 (__main__.RunningDomainAccounting.test_only_one_new_completed_tenth_yields_exact_40_3) ... ok\ntest_preserve_all_prior_milestones_parts_and_evidence (__main__.RunningDomainAccounting.test_preserve_all_prior_milestones_parts_and_evidence) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 1.024s\n\nOK\n"
+    }
+  ],
+  "legacy_tests_passed": 7,
+  "recursive_tests_passed": 8,
+  "leaf_subsets_checked": 64,
+  "route_scores_rational": {
+    "native_original": {
+      "numerator": 25,
+      "denominator": 1
+    },
+    "native_corners": {
+      "numerator": 26,
+      "denominator": 1
+    },
+    "wilson_majorana": {
+      "numerator": 403,
+      "denominator": 10
+    }
+  },
+  "headline_score_rational": {
+    "numerator": 403,
+    "denominator": 10
+  },
+  "accounting_only_increment_rational": {
+    "native_original": {
+      "numerator": 0,
+      "denominator": 1
+    },
+    "native_corners": {
+      "numerator": 0,
+      "denominator": 1
+    },
+    "wilson_majorana": {
+      "numerator": 0,
+      "denominator": 1
+    }
+  },
+  "new_mathematical_increment_rational": {
+    "native_original": {
+      "numerator": 0,
+      "denominator": 1
+    },
+    "native_corners": {
+      "numerator": 0,
+      "denominator": 1
+    },
+    "wilson_majorana": {
+      "numerator": 1,
+      "denominator": 10
+    }
+  },
+  "review_scope": "Mechanical finalization receipt by the polynomial-response author; the credited domain theorem and its analytic/scientific review were authored separately. This receipt does not replace the separately attributed scientific, implementation or integration reviews."
+}

@@ -199,6 +199,8 @@ def validate(project, assessment, task_document, assessment_bytes, published=Fal
         fields(revision, ("from_map_version", "original_route_scores", "original_assessment_path",
                           "revised_accounting_baseline_rational", "accounting_change_reason"), "scoring_revision")
         string(revision["from_map_version"], "scoring_revision.from_map_version")
+        if "original_map_version" in revision:
+            string(revision["original_map_version"], "scoring_revision.original_map_version")
         string(revision["accounting_change_reason"], "scoring_revision.accounting_change_reason")
         path(revision["original_assessment_path"], "scoring_revision.original_assessment_path")
         require(set(revision["original_route_scores"]) == route_ids
@@ -210,6 +212,23 @@ def validate(project, assessment, task_document, assessment_bytes, published=Fal
             rational_score(revision["revised_accounting_baseline_rational"][route],
                            "scoring_revision.revised_accounting_baseline_rational." + route,
                            assessment["total_points"])
+        if "previous_route_scores_rational" in revision:
+            fields(revision, ("original_map_version", "previous_assessment_path", "no_new_proof_route_scores_rational",
+                              "new_mathematical_score_increment_rational"), "successive scoring revision")
+            path(revision["previous_assessment_path"], "scoring_revision.previous_assessment_path")
+            for name in ("previous_route_scores_rational", "no_new_proof_route_scores_rational",
+                         "new_mathematical_score_increment_rational"):
+                require(set(revision[name]) == route_ids, "scoring_revision." + name + ": routes disagree")
+                for route in route_ids:
+                    rational_score(revision[name][route], "scoring_revision." + name + "." + route,
+                                   assessment["total_points"])
+            for route in route_ids:
+                baseline = rational_score(revision["no_new_proof_route_scores_rational"][route],
+                                          "successive baseline", assessment["total_points"])
+                increment = rational_score(revision["new_mathematical_score_increment_rational"][route],
+                                           "successive increment", assessment["total_points"])
+                require(baseline + increment == assessment["route_scores"][route],
+                        "assessment: successive baseline plus new mathematical increment disagrees")
 
     require(isinstance(project["pull_requests"], list), "project.pull_requests: expected list")
     pr_numbers = set()
@@ -348,12 +367,34 @@ def render(project, assessment, task_document):
             assessment["atomic_gate_count"], assessment["milestone_count"]), "",
             "Source assessment state: **{}**. ".format(assessment.get("assessment_state", "recorded"))
             + revision["accounting_change_reason"], "",
-            "Original map {} route scores: {}. ".format(revision["from_map_version"],
+            "Original map {} route scores: {}. ".format(
+                revision.get("original_map_version", revision["from_map_version"]),
                 "; ".join(route["title"] + " " + score_text(revision["original_route_scores"][route["id"]])
                           for route in project["routes"]))
             + file_link(project, historical, source["commit"], "Original assessment")
             + ". The initial decimal increase is retrospective accounting for existing proof, not new mathematical credit. "
             + "This coordination page copies the pinned assessment and assigns no independent credit.", ""]
+        if "previous_route_scores_rational" in revision:
+            previous = str(PurePosixPath(source["assessment_path"]).parent / revision["previous_assessment_path"])
+            def revision_scores(name):
+                return "; ".join(route["title"] + " " + score_text(rational_score(
+                    revision[name][route["id"]], name, assessment["total_points"]))
+                    for route in project["routes"])
+            accounting = "; ".join(route["title"] + " " + score_text(
+                rational_score(revision["no_new_proof_route_scores_rational"][route["id"]],
+                               "old evidence baseline", assessment["total_points"])
+                - rational_score(revision["previous_route_scores_rational"][route["id"]],
+                                 "previous score", assessment["total_points"]))
+                for route in project["routes"])
+            lines += [
+                "Previous map {} route scores: {}. ".format(
+                    revision["from_map_version"], revision_scores("previous_route_scores_rational"))
+                + file_link(project, previous, source["commit"], "Previous assessment") + ". "
+                + "Applying map {} to the old evidence gives {}. ".format(
+                    assessment["map_version"], revision_scores("no_new_proof_route_scores_rational"))
+                + "Accounting increase for this revision: {}. ".format(accounting)
+                + "New mathematical increase: {}.".format(
+                    revision_scores("new_mathematical_score_increment_rational")), ""]
     lines += [
         "## Task queue · 可领取任务", "",
         "Priority 1 is the first wave; 2–3 are queued extensions. 每个 issue 只有一位 human owner，可使用多个明确署名的 AI agents。",

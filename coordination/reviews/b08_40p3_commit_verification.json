@@ -1,0 +1,14 @@
+{
+  "scientific_parent": "ed2bcc35a92203f9da1ea5862642689017b81e69",
+  "science_commit": "f93e673a00254e362fda297b2ba8ff8b993837d1",
+  "science_tree": "3293ce0fd98d5ba8d6c5565fbdd6c26e461bbdbd",
+  "science_changed_paths": 113,
+  "science_preserved_inherited_blobs": 1522,
+  "actual_complete_packet_replay": "PASS: manifest and all 533, 46, 163521 frozen checks",
+  "assessment_commit": "7b23fc1aa85a43824f7657e387c07c9944356122",
+  "assessment_tree": "74d81ba0063eae3751b40680707aaf508fc6b651",
+  "assessment_changed_paths": 6,
+  "assessment_preserved_inherited_blobs": 1629,
+  "assessment_blob": "31342505a427260131edb07610cb201881d35b39",
+  "verification": "Both remote recursive trees and both actual commit parents/tree identities were checked before the branch update; exact authored/compiled blobs match all expected paths. All inherited blobs outside each edit set remain unchanged."
+}

@@ -28,7 +28,8 @@ def old_inputs():
 def fixture_bytes(assessment):
     # These two exact decimal tokens are independently specified expectations.
     text = json.dumps(assessment, ensure_ascii=False, indent=2, default=str)
-    return (text.replace('"201/5"', '40.2').replace('"41/5"', '8.2') + '\n').encode()
+    return (text.replace('"201/5"', '40.2').replace('"41/5"', '8.2')
+            .replace('"403/10"', '40.3').replace('"83/10"', '8.3') + '\n').encode()
 
 
 def repin_fixture(project, assessment):
@@ -62,6 +63,35 @@ def refined_inputs():
         'revised_accounting_baseline_rational': copy.deepcopy(assessment['route_scores_rational']),
         'accounting_change_reason': 'The initial 40.2 is revised accounting for existing finite-regulator proof; new mathematical credit is zero.',
     }
+    raw = repin_fixture(project, assessment)
+    return project, assessment, tasks, raw
+
+
+def successive_inputs():
+    project, assessment, tasks, _ = refined_inputs()
+    previous = copy.deepcopy(assessment['route_scores_rational'])
+    assessment['map_version'] = '1.2.0'
+    assessment['atomic_gate_count'] = 80
+    assessment['assessment_state'] = 'reviewed'
+    assessment['route_scores']['wilson_majorana'] = Fraction(403, 10)
+    assessment['route_scores_rational']['wilson_majorana'] = {'numerator': 403, 'denominator': 10}
+    assessment['headline_score'] = assessment['cross_route_coverage'] = Fraction(403, 10)
+    assessment['headline_score_rational'] = {'numerator': 403, 'denominator': 10}
+    category = next(c for c in assessment['categories'] if c['id'] == 'B')
+    category['atomic_gate_count'] += 1
+    category['scores']['wilson_majorana'] = Fraction(83, 10)
+    assessment['scoring_revision'].update({
+        'original_map_version': '1.0.0', 'from_map_version': '1.1.0',
+        'previous_assessment_path': 'history/map_1_1_0/assessment.json',
+        'previous_route_scores_rational': previous,
+        'no_new_proof_route_scores_rational': copy.deepcopy(previous),
+        'new_mathematical_score_increment_rational': {
+            route: {'numerator': int(route == 'wilson_majorana'),
+                    'denominator': 10 if route == 'wilson_majorana' else 1}
+            for route in previous
+        },
+        'accounting_change_reason': 'Old evidence remains 40.2; the new reviewed theorem earns 1/10.',
+    })
     raw = repin_fixture(project, assessment)
     return project, assessment, tasks, raw
 
@@ -134,6 +164,32 @@ class CopiedFractionalAssessment(unittest.TestCase):
         assessment['route_scores']['wilson_majorana'] = 41
         with self.assertRaisesRegex(manage.Invalid, 'copied source bytes'):
             manage.validate(project, assessment, tasks, raw, published=True)
+
+    def test_successive_map_distinguishes_original_previous_and_new_credit(self):
+        project, assessment, tasks, raw = successive_inputs()
+        manage.validate(project, assessment, tasks, raw, published=True)
+        text = manage.render(project, assessment, tasks)
+        self.assertIn('40.3/100', text)
+        self.assertIn('80 atomic gates', text)
+        self.assertIn('Original map 1.0.0 route scores: Native original 25; Native four-corner 26; Wilson–Majorana 40.', text)
+        self.assertIn('Previous map 1.1.0 route scores: Native original 25; Native four-corner 26; Wilson–Majorana 40.2.', text)
+        self.assertIn('Applying map 1.2.0 to the old evidence gives Native original 25; Native four-corner 26; Wilson–Majorana 40.2.', text)
+        self.assertIn('Accounting increase for this revision: Native original 0; Native four-corner 0; Wilson–Majorana 0.', text)
+        self.assertIn('New mathematical increase: Native original 0; Native four-corner 0; Wilson–Majorana 0.1.', text)
+        self.assertNotIn('Original map 1.1.0 route scores', text)
+
+    def test_successive_metadata_missing_or_inconsistent_is_rejected(self):
+        for mutate in (
+            lambda a: a['scoring_revision'].pop('original_map_version'),
+            lambda a: a['scoring_revision'].pop('new_mathematical_score_increment_rational'),
+            lambda a: a['scoring_revision']['new_mathematical_score_increment_rational']['wilson_majorana'].__setitem__('numerator', 0),
+            lambda a: a['scoring_revision']['previous_route_scores_rational'].pop('native_original'),
+        ):
+            project, assessment, tasks, _ = successive_inputs()
+            mutate(assessment)
+            raw = repin_fixture(project, assessment)
+            with self.assertRaises(manage.Invalid):
+                manage.validate(project, assessment, tasks, raw, published=True)
 
 
 if __name__ == '__main__':

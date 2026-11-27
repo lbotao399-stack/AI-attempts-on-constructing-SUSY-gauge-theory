@@ -1,0 +1,41 @@
+{
+  "science_commit": "f93e673a00254e362fda297b2ba8ff8b993837d1",
+  "files": [
+    {
+      "path": "n1/milestones/B08_refinement_1_2.md",
+      "bytes": 16469,
+      "sha256": "7f5f9887dca45293d7e53200f0b0b85d72b9aefae260f61d4527217711ec2cd6",
+      "git_blob": "47442def32a9b0d5ce287534647073acaca0d75a"
+    },
+    {
+      "path": "n1/milestones/README.md",
+      "bytes": 39718,
+      "sha256": "f8827c807a2c9e4553787cd5c67f71b410c32d538eb61f38ea8f64f9a3140cd4",
+      "git_blob": "27f400aa703737f486b100ed335842e68847797d"
+    },
+    {
+      "path": "n1/milestones/assessment.json",
+      "bytes": 14264,
+      "sha256": "d4c352249613ccf2afcb08d1b723005cd19a2dfe8123fec9163606cf0ba6bb69",
+      "git_blob": "31342505a427260131edb07610cb201881d35b39"
+    },
+    {
+      "path": "n1/milestones/catalog.md",
+      "bytes": 738149,
+      "sha256": "7ae2640671aa895a2c48cc6251418100d1a1c47b8e4052e5a55e834d2c103f5c",
+      "git_blob": "fcc17240f68c85302449e02598597f04b629a7f3"
+    },
+    {
+      "path": "n1/milestones/ledger.json",
+      "bytes": 1269968,
+      "sha256": "3bbb93bd96c4810bc026cc07ece3630165ca60654d9803ef1e47f48468e24bb2",
+      "git_blob": "ff68919c75610b6f5b3b3f43ef334c146e469646"
+    },
+    {
+      "path": "n1/milestones/revisions.md",
+      "bytes": 20646,
+      "sha256": "47527410bed02e581d35280be3e7053887bff5d2bdfbc72c57c02d7bcba7b809",
+      "git_blob": "e0def3a474db4fc2cec28b5304d8cd350f55eba0"
+    }
+  ]
+}
