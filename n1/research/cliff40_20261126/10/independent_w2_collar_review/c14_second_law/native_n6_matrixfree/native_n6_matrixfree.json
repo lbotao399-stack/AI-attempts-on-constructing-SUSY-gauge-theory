@@ -1,0 +1,108 @@
+{
+  "field_raw_sha256": "f4dfe913167fb602347fab4a075cc0e635a1828f8ac57e833af2c316688cbe5d",
+  "slice": 0,
+  "n": 6,
+  "beta": 8,
+  "kappa": "2592/20735",
+  "moves": [
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      108,
+      1,
+      2
+    ]
+  ],
+  "support": 48,
+  "powers": 84,
+  "terms": 85,
+  "residual_frobenius_binary64": 7.122244457804002e-15,
+  "trunc_inverse_norm_ideal": 9.64074289165642e-11,
+  "base_log_v": -531.6353666020832,
+  "base_log_gauss_archived_numeric": 3.57760281472234,
+  "records": [
+    {
+      "bits": [
+        0,
+        0
+      ],
+      "v_changed_ids": [],
+      "delta_log_v": 0.0,
+      "relative_log_gauss": 0.0,
+      "compressed_sigma_min": 1.0,
+      "E_norm": 0.0,
+      "trunc_log_envelope_ideal": 0.0,
+      "relative_log_m00": 0.0,
+      "shifted_log_m00": -528.0577637873608
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "v_changed_ids": [
+        72,
+        108,
+        540,
+        545
+      ],
+      "delta_log_v": -33.42126252178311,
+      "relative_log_gauss": -0.0372068262430373,
+      "compressed_sigma_min": 0.7774595694453464,
+      "E_norm": 0.5000241138172173,
+      "trunc_log_envelope_ideal": 1.4881094612892683e-09,
+      "relative_log_m00": -33.45846934802615,
+      "shifted_log_m00": -561.516233135387
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "v_changed_ids": [
+        0,
+        30,
+        216,
+        221
+      ],
+      "delta_log_v": -24.45740127988293,
+      "relative_log_gauss": -0.03424541101854333,
+      "compressed_sigma_min": 0.7772105586731711,
+      "E_norm": 0.5000241138172173,
+      "trunc_log_envelope_ideal": 1.488586237218151e-09,
+      "relative_log_m00": -24.491646690901472,
+      "shifted_log_m00": -552.5494104782623
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "v_changed_ids": [
+        0,
+        30,
+        72,
+        108,
+        216,
+        221,
+        540,
+        545
+      ],
+      "delta_log_v": -57.87866380166604,
+      "relative_log_gauss": -0.07162096684506222,
+      "compressed_sigma_min": 0.7717197072116038,
+      "E_norm": 0.5000241138172175,
+      "trunc_log_envelope_ideal": 1.4991776551127217e-09,
+      "relative_log_m00": -57.9502847685111,
+      "shifted_log_m00": -586.0080485558719
+    }
+  ],
+  "rectangle_log_v": 0.0,
+  "rectangle_log_gauss": -0.00016872958348159578,
+  "rectangle_log_full": -0.00016872958348201905,
+  "rectangle_trunc_error_ideal": 4.475873353620141e-09,
+  "seconds": 1.6248762921895832
+}
