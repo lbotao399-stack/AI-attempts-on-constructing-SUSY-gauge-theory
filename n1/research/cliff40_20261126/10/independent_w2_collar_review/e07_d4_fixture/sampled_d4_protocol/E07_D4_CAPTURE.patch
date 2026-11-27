@@ -1,0 +1,184 @@
+--- a/ward_sample.py
++++ b/ward_sample.py
+@@ -89,7 +89,7 @@
+     return channels.real
+ 
+ 
+-def measure(u, geo, m, origins=(0,)):
++def measure(u, geo, m, origins=(0,), *, d4_hook=None):
+     if not len(origins) or len(set(origins)) != len(origins):
+         raise ValueError("Expected distinct source origins")
+     walk, rot = shifts(u, geo)
+@@ -109,6 +109,7 @@
+     field, energy = curvature(u, geo)
+     residual = 0.0
+     channels = np.zeros((3, 3, 2))
++    d4 = [] if d4_hook is not None else None
+     for i, origin in enumerate(origins):
+         prop = np.zeros((len(u), 4, 3, 12), complex)
+         prop[even] = inverse[:, 12*i:12*(i+1)].reshape(-1, 4, 3, 12)
+@@ -121,6 +122,8 @@
+             raise ArithmeticError("Point-source residual " + str(current))
+         residual = max(residual, current)
+         channels += projections(field, prop, geo, origin)
++        if d4 is not None:
++            d4.append(d4_hook(u, field, prop, origin))
+     return {
+         "m": m,
+         "sign": 1 if (offset // 2) % 2 == 0 else -1,
+@@ -130,4 +133,5 @@
+         "source_residual": residual,
+         "plaquette_price": energy / (6 * len(u)),
+         "channels": (channels / len(origins)).tolist(),
++        **({"d4_links": np.mean(d4, axis=0).tolist()} if d4 is not None else {}),
+     }
+--- a/bounded_ward.py
++++ b/bounded_ward.py
+@@ -32,11 +32,22 @@
+     return float(reference + log_sum), bounded
+ 
+ 
+-def observation(u, geo, masses, origins):
+-    records = [measure(u, geo, float(m), origins) for m in masses]
++def observation(u, geo, masses, origins, *, d4_anchor=None):
++    if d4_anchor is None:
++        records = [measure(u, geo, float(m), origins) for m in masses]
++    else:
++        from d4_capture import capture_context
++        if list(origins) != d4_anchor['origins'] or list(map(str, masses)) != d4_anchor['masses']:
++            raise ValueError('D4 observation origin/mass differs from anchor')
++        field_sha, hook = capture_context(u, geo, d4_anchor)
++        records = [measure(u, geo, float(m), origins, d4_hook=hook) for m in masses]
+     log_envelope, bounded = reweight(records)
+     action = 6 * len(u) * records[0]["plaquette_price"]
+-    return log_envelope, bounded, action, max(r["source_residual"] for r in records)
++    original = log_envelope, bounded, action, max(r["source_residual"] for r in records)
++    if d4_anchor is None:
++        return original
++    from d4_capture import make_sidecar
++    return (*original, make_sidecar(d4_anchor, field_sha, records, bounded))
+ 
+ 
+ def main():
+@@ -48,7 +59,11 @@
+     parser.add_argument("--warmup", type=int, default=256)
+     parser.add_argument("--beta", type=float, default=8.0)
+     parser.add_argument("--haar-probability", type=float, default=1 / 64)
++    parser.add_argument("--capture-d4", action="store_true")
++    parser.add_argument("--d4-anchor")
+     args = parser.parse_args()
++    if args.capture_d4 != bool(args.d4_anchor):
++        parser.error("--capture-d4 requires --d4-anchor, and vice versa")
+     if not (
+         0 < args.haar_probability <= 1
+         and 0 < args.fraction <= 1
+@@ -61,13 +76,17 @@
+     side = 6
+     origins = (0, 21, 111, 126)
+     masses = tuple(args.center + Fraction(s, 5184) for s in (-1, 0, 1))
++    d4_anchor = None
++    if args.capture_d4:
++        from d4_capture import load_anchor
++        d4_anchor = load_anchor(args.d4_anchor, side, origins, masses)
+     seed = args.seed + int(os.environ.get("SLURM_PROCID", 0))
+     rng = np.random.default_rng(seed)
+     geo = geometry(side)
+     u = initial(side, rng, hot=bool(seed % 2))
+     for _ in range(args.warmup):
+         sweep(u, geo, args.beta, rng)
+-    current = observation(u, geo, masses, origins)
++    current = observation(u, geo, masses, origins, d4_anchor=d4_anchor)
+     meta = dict(
+         job=os.environ.get("SLURM_JOB_ID", "local"),
+         seed=seed,
+@@ -92,7 +111,7 @@
+                 proposal = "wilson"
+                 candidate = u.copy()
+                 sweep(candidate, geo, args.beta, rng, fraction=args.fraction)
+-            trial = observation(candidate, geo, masses, origins)
++            trial = observation(candidate, geo, masses, origins, d4_anchor=d4_anchor)
+             delta = trial[0] - current[0]
+             if independent:
+                 delta -= args.beta * (trial[2] - current[2])
+@@ -111,6 +130,7 @@
+                 trial_residual=trial[3],
+                 signed_weight=current[1][:, 0].tolist(),
+                 signed_channels=current[1][:, 1:].reshape(3, 3, 3, 2).tolist(),
++                **({"d4_capture": current[4]} if d4_anchor is not None else {}),
+             )
+         )
+ 
+--- /dev/null
++++ b/d4_capture.py
+@@ -0,0 +1,71 @@
++"""Optional engineering D4 side data; does not change the bounded Ward envelope."""
++import json,hashlib
++from pathlib import Path
++import numpy as np
++
++PIN='9862aa2a5fe6493ebf35960501100dab6570dc5f'
++FORMAT='e07-d4-link-capture-v1'
++RUNTIME=('d4_capture.py','ward_sample.py','bounded_ward.py','wilson_gauge.py','hermitian.py','markov.py')
++def sha(x):return hashlib.sha256(x).hexdigest()
++def canon(x):return json.dumps(x,sort_keys=True,separators=(',',':')).encode()
++def load_anchor(path,side,origins,masses):
++    if not path:raise ValueError('D4 capture requires explicit --d4-anchor')
++    a=json.loads(Path(path).read_text())
++    expected=dict(format=FORMAT,upstream=PIN,side=side,origins=list(origins),
++                  masses=list(map(str,masses)),cuts=[side//3-1,side//3],spin='AP time')
++    if set(a)!=set(expected)|{'runtime'} or any(a[k]!=v for k,v in expected.items()):
++        raise ValueError('D4 anchor geometry/masses/order/protocol mismatch')
++    here=Path(__file__).resolve().parent
++    if a['runtime']!={f:sha((here/f).read_bytes()) for f in RUNTIME}:
++        raise ValueError('D4 anchor runtime SHA mismatch')
++    return a
++def capture_context(u,geo,anchor):
++    from ward_sample import shifts,BIVECTOR,GAMMA
++    from wilson_gauge import adjoint,curvature
++    if anchor is None: raise ValueError('D4 context requires validated anchor')
++    d=geo[0][:,0]; n=int(d.max())+1
++    if n!=anchor['side'] or list(anchor['cuts'])!=[n//3-1,n//3]:
++        raise ValueError('D4 field/cut mismatch')
++    if any(not 0<=o<len(d) or d[o]!=0 for o in anchor['origins']):
++        raise ValueError('D4 original source origin not on slice zero')
++    walk,rot=shifts(u,geo); A=adjoint(u); F,_=curvature(u,geo)
++    cache=[]
++    for t in anchor['cuts']:
++        ix=np.flatnonzero(d==t); y=walk[0,ix]
++        R=rot[0,ix]; G=A[ix,0]
++        if not np.array_equal(R,(-1 if t==n-1 else 1)*G):
++            raise ValueError('D4 spin seam mismatch')
++        df=np.einsum('xij,xpj->xpi',G,F[y])-F[ix]
++        L=np.einsum('xpi,pab,bc->xaic',df,BIVECTOR,GAMMA[0],optimize=True)
++        cache.append((ix,y,R,L))
++    field=np.ascontiguousarray(u,dtype='<f8')
++    field_sha=sha(canon({'shape':list(field.shape),'dtype':field.dtype.str})+b'\0'+field.tobytes())
++    def hook(field_u,field_result,prop,origin):
++        if field_u is not u or origin not in anchor['origins'] or not np.array_equal(field_result,F):
++            raise ValueError('D4 mark lacks exact same-field/origin anchor')
++        p=prop.reshape(len(d),4,3,4,3)
++        source=tuple(np.einsum('pi,pab->iab',F[origin,rr],BIVECTOR[rr]) for rr in (slice(0,3),slice(3,6),slice(0,6)))
++        out=[]
++        for ix,y,R,L in cache:
++            dp=np.einsum('xij,xbjdq->xbidq',R,p[y])-p[ix]
++            at=np.einsum('xaib,xbidj->adj',L,dp,optimize=True)
++            corr=[-np.einsum('adj,jdb->ab',at,S,optimize=True) for S in source]
++            out.append([[np.trace(x),np.trace(GAMMA[0]@x)] for x in corr])
++        out=np.asarray(out)
++        if not np.isfinite(out).all() or np.max(abs(out.imag))>2e-9*max(1,np.max(abs(out.real))):
++            raise ArithmeticError('invalid D4 projections')
++        return out.real
++    return field_sha,hook
++def make_sidecar(anchor,field_sha,records,bounded):
++    J=np.asarray([r['d4_links'] for r in records])
++    if J.shape!=(len(anchor['masses']),2,3,2):raise ValueError('D4 link-shape mismatch')
++    weighted=bounded[:,0,None,None,None]*J
++    if not np.isfinite(weighted).all():raise ArithmeticError('nonfinite D4 marked quotient')
++    return dict(protocol=FORMAT,anchor_sha256=sha(canon(anchor)),field_sha256=field_sha,
++                cuts=anchor['cuts'],source_origins=anchor['origins'],
++                masses=anchor['masses'],projectors=['C','Cgamma0'],probes=['E','B','full'],
++                normalization='engineering J raw; signed_weighted_links uses unchanged legacy W and is not bounded',
++                raw_links=J.tolist(),signed_weighted_links=weighted.tolist(),
++                raw_D4=(-(J[:,1]-J[:,0])/2).tolist(),
++                signed_weighted_D4=(-(weighted[:,1]-weighted[:,0])/2).tolist())
++

@@ -1,0 +1,37 @@
+{
+  "fail_closed_tests": 6,
+  "fields": [
+    {
+      "d4_max": 1.617833216632851,
+      "field_sha256": "f7a056187d743f700d4fce30ff0b82ab2c629274a70b43a2245f6d64ed4a1ae6",
+      "legacy_crc_packet_sha256": "1d10ad2813343452b5fbaa083f605eda6bc53641445fe2228e9bb331875cec66",
+      "legacy_packet_byte_equal": true,
+      "no_envelope_change": true,
+      "origins": [
+        0,
+        2,
+        5
+      ],
+      "raw_link_max": 3.1033343782243494,
+      "seed": 173,
+      "side": 4
+    },
+    {
+      "d4_max": 1.0592073487809712,
+      "field_sha256": "780f1b85f9171c9415b54a348c96c5c023298bb1527f555101ac827e80ba8370",
+      "legacy_crc_packet_sha256": "2f70536d4d7096861221f68b4560758fe4c8c72d33abd6722c9067daff9a47dd",
+      "legacy_packet_byte_equal": true,
+      "no_envelope_change": true,
+      "origins": [
+        0,
+        2,
+        5
+      ],
+      "raw_link_max": 2.1136125595617963,
+      "seed": 174,
+      "side": 4
+    }
+  ],
+  "scope": "two deterministic fields; no chain; N4 finite protocol validation only",
+  "status": "PASS"
+}

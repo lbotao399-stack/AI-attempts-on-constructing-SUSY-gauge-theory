@@ -1,0 +1,29 @@
+{
+  "cuts": [
+    1,
+    2
+  ],
+  "format": "e07-d4-link-capture-v1",
+  "masses": [
+    "-1/2592",
+    "-1/5184",
+    "0"
+  ],
+  "origins": [
+    0,
+    21,
+    111,
+    126
+  ],
+  "runtime": {
+    "bounded_ward.py": "5735b81bd5da8110f4e5bc30896740bccd7d270b4b7e34bd0aa745447cbd8ca2",
+    "d4_capture.py": "3f862e5a26e81d8e59e210fcc11e2a2e64dd71ebf26a2055ea2d9015e78d8a6e",
+    "hermitian.py": "3acd0ccd95faa98a573c05b463e140453ea22a5877bffae565df560af04f0013",
+    "markov.py": "5b70cee3e99be983ebc1793683accf4db98872d710723442e2e2643b67d23134",
+    "ward_sample.py": "f2e280528d70b8883e6ce398d67da4e0851f2bb990fd465731e786b6a12cbc66",
+    "wilson_gauge.py": "fabb8375936d438db9a049852797ba37261e5b5bb55451ccdc4399c04bb8dc9e"
+  },
+  "side": 6,
+  "spin": "AP time",
+  "upstream": "9862aa2a5fe6493ebf35960501100dab6570dc5f"
+}
