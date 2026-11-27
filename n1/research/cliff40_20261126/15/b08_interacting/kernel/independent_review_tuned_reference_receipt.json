@@ -1,0 +1,57 @@
+{
+  "accepted_wilson_score": 40,
+  "author_reviewed": "ChatGPT, GPT-6 Astra Pro, /root",
+  "b08_status": "open",
+  "clarifications_incorporated": [
+    "Finite-regulator locally dominated complete source derivatives justify differentiation under integration.",
+    "Prescribed-coupling constants are tested by exact symbolic substitutions."
+  ],
+  "command": [
+    "python3",
+    "-I",
+    "-B",
+    "b08-next-20261127/kernel/verify_normalized_coupling_response.py",
+    "--check"
+  ],
+  "date_local": "2026-11-27",
+  "exit_code": 0,
+  "frozen_core_files_unchanged": true,
+  "frozen_sha256_before_and_after_replay": {
+    "normalized_coupling_response.md": "af2f62b789f83fb39f74f77da397b1fa00ae409c3c1abfefb8c6ed3aef60a335",
+    "normalized_coupling_response_certificate.json": "e269380c3f5fc16ccca3871166f394d7ebc326ea40c4f7615a9f058026b923eb",
+    "source_registry.json": "9b483e908e1202eac69c2a8ca3feae0d30beb31c153a27d7ba89847a37649fbb",
+    "verify_normalized_coupling_response.py": "3dbaff4112c2b526ecfd0f4df5983fcaa98a7814ec40369d3d8eee2132172733"
+  },
+  "human_operator": "Li Botao",
+  "imported_sources_independently_checked": 4,
+  "main_inspected": "d752d60d42443378ada25f04e6d5d80e5b13b9bc",
+  "observed_result": {
+    "accepted_wilson_score": 40,
+    "b08_status": "open",
+    "complete_source_coefficients": 4096,
+    "exact_checks": 8618,
+    "full_haar_couplings": 9,
+    "status": "PASS"
+  },
+  "review_file": "independent_review_tuned_reference.md",
+  "review_sha256": "99f12c88064ded3fceb882812d0a5ad62d5c8843e04abdcb11c3d83c1896bba6",
+  "review_type": "Distinct internal AI analytic review and read-only exact replay; not external peer review or formal proof-assistant verification.",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/b08_tuned_reference",
+  "scientific_parent": "85a71d868a5a6b88578bade39c07d9ea1f82cf40",
+  "scope_limits": [
+    "No volume-uniform downstream oscillation summability is inferred.",
+    "No interacting determinant or physical first-mark Gram margin is proved.",
+    "No interacting critical-mass matching, endpoint signs or trajectory-domain control is proved.",
+    "Canonical 81-path and October fixed-penalty tag kernels remain distinct.",
+    "No physical fine-measure positivity, spectral gap, physical clustering or quantitative physical partition floor is assumed."
+  ],
+  "source_checks": [
+    "byte count",
+    "SHA256",
+    "Git blob identity",
+    "scientific parent"
+  ],
+  "status": "PASS_FOR_STATED_NORMALIZED_KERNEL_THEOREM",
+  "timezone": "Asia/Shanghai",
+  "working_directory": "/workspace/scratch/c0513c546d32"
+}

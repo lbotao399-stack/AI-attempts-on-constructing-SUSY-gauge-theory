@@ -1,0 +1,158 @@
+{
+  "accepted_wilson_score": 40,
+  "arithmetic": "Exact rational/symbolic decisions and rigorous rational full-Haar enclosures.",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root",
+  "b08_status": "open",
+  "date_local": "2026-11-27",
+  "details": {
+    "auxiliary_product_fixture": {
+      "complete_source_coefficients": 4096,
+      "configurations": 8,
+      "first_kernel_coefficient_norm": "304780272/7225",
+      "first_oscillation_upper_bound": "492206232/7225",
+      "independent_copy_configurations": 64,
+      "noise_coordinates": 3,
+      "scope": "Complete auxiliary coefficient algebra; no discrete-to-Haar or physical-lattice replacement.",
+      "second_kernel_coefficient_norm": "24842469072/614125",
+      "second_oscillation_upper_bound": "48734540232/614125",
+      "source_generators": 12,
+      "source_response_orders": [
+        0,
+        1,
+        2
+      ]
+    },
+    "full_haar_rational_enclosures": [
+      {
+        "all_unwritten_tail_terms_bounded": true,
+        "beta_squared_variance_upper": "16377/16777216",
+        "coupling": "1/16",
+        "positive_series_terms": 41
+      },
+      {
+        "all_unwritten_tail_terms_bounded": true,
+        "beta_squared_variance_upper": "130055/8388608",
+        "coupling": "1/4",
+        "positive_series_terms": 41
+      },
+      {
+        "all_unwritten_tail_terms_bounded": true,
+        "beta_squared_variance_upper": "1859971/8388608",
+        "coupling": "1",
+        "positive_series_terms": 41
+      },
+      {
+        "all_unwritten_tail_terms_bounded": true,
+        "beta_squared_variance_upper": "5459625/8388608",
+        "coupling": "2",
+        "positive_series_terms": 41
+      },
+      {
+        "all_unwritten_tail_terms_bounded": true,
+        "beta_squared_variance_upper": "1232091/1048576",
+        "coupling": "4",
+        "positive_series_terms": 41
+      },
+      {
+        "all_unwritten_tail_terms_bounded": true,
+        "beta_squared_variance_upper": "11602787/8388608",
+        "coupling": "8",
+        "positive_series_terms": 41
+      },
+      {
+        "all_unwritten_tail_terms_bounded": true,
+        "beta_squared_variance_upper": "24296295/16777216",
+        "coupling": "16",
+        "positive_series_terms": 49
+      },
+      {
+        "all_unwritten_tail_terms_bounded": true,
+        "beta_squared_variance_upper": "24753095/16777216",
+        "coupling": "32",
+        "positive_series_terms": 81
+      },
+      {
+        "all_unwritten_tail_terms_bounded": true,
+        "beta_squared_variance_upper": "12482239/8388608",
+        "coupling": "64",
+        "positive_series_terms": 145
+      }
+    ],
+    "full_original_average_terms": 81,
+    "symbolic_score_orders": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "exact_checks": 8618,
+  "families": {
+    "all_81_group_terms": 81,
+    "all_marked_subsets_multinomial": 45,
+    "all_normalized_score_contacts": 9,
+    "all_ordered_two_link_contacts": 8,
+    "all_source_first_quotient_responses": 4096,
+    "all_source_second_quotient_responses": 4096,
+    "arbitrarily_small_average_no_polar_division": 5,
+    "bare_distinct_link_second_price": 1,
+    "bare_first_inverse_coupling_factor": 1,
+    "bare_same_link_second_price": 1,
+    "centered_variance_differentiation": 1,
+    "complete_complex_disk_strict_constant": 1,
+    "complete_mixed_source_oscillation_nonzero": 7,
+    "complete_positive_composition_count": 45,
+    "complete_positive_haar_tail_ratio": 63,
+    "complete_twelve_source_basis": 1,
+    "complex_density_total_variation_price": 1,
+    "distinct_first_mark_half_variations": 1,
+    "each_full_normalized_first_mark": 3,
+    "each_full_normalized_second_mark": 3,
+    "every_original_average_term_retained": 1,
+    "every_original_source_generator_retained": 12,
+    "first_full_centered_score": 1,
+    "first_half_variation_square": 1,
+    "full_81_zero_average": 1,
+    "full_average_quaternion_norm": 1,
+    "full_coefficient_first_oscillation_bound": 1,
+    "full_coefficient_second_oscillation_bound": 1,
+    "full_haar_first_gap_moment": 9,
+    "full_haar_higher_gap_moment": 54,
+    "full_haar_moment_recurrence": 16,
+    "full_haar_partition_positive": 9,
+    "full_haar_uniform_centered_variance": 9,
+    "full_haar_variance_positive": 9,
+    "full_joint_first_normalization": 1,
+    "full_joint_second_normalization": 1,
+    "full_two_copy_covariance_sign": 1,
+    "immutable_source_bytes": 4,
+    "immutable_source_git_blob": 4,
+    "immutable_source_sha256": 4,
+    "moving_source_second_mark_square": 1,
+    "nonzero_complete_fixture_determinant": 1,
+    "omitted_second_contact_negative_control": 1,
+    "same_copy_substitution_negative_control": 1,
+    "same_link_second_half_variation": 1,
+    "second_full_centered_score": 1,
+    "two_complete_independent_integrations_first": 1,
+    "two_complete_independent_integrations_value": 1,
+    "uncentered_first_score_negative_control": 1
+  },
+  "human_operator": "Li Botao",
+  "main_inspected": "d752d60d42443378ada25f04e6d5d80e5b13b9bc",
+  "physical_mass_gap_assumed": false,
+  "scientific_parent": "85a71d868a5a6b88578bade39c07d9ea1f82cf40",
+  "sha256": {
+    "normalized_coupling_response.md": "af2f62b789f83fb39f74f77da397b1fa00ae409c3c1abfefb8c6ed3aef60a335",
+    "source_registry.json": "9b483e908e1202eac69c2a8ca3feae0d30beb31c153a27d7ba89847a37649fbb",
+    "verify_normalized_coupling_response.py": "3dbaff4112c2b526ecfd0f4df5983fcaa98a7814ec40369d3d8eee2132172733"
+  },
+  "status": "PASS",
+  "timezone": "Asia/Shanghai",
+  "uniform_downstream_oscillation_sum_proved": false
+}

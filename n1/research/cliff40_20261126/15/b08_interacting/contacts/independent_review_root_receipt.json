@@ -1,0 +1,64 @@
+{
+  "accepted_wilson_score": 40,
+  "author_reviewed": "ChatGPT, GPT-6 Astra Pro, /root/b08_interacting_contacts",
+  "b08_status": "open",
+  "command": [
+    "python3",
+    "-I",
+    "-B",
+    "b08-next-20261127/contacts/verify_complete_cubic_force_contacts.py",
+    "--check"
+  ],
+  "date_local": "2026-11-27",
+  "exit_code": 0,
+  "frozen_core_files_unchanged": true,
+  "frozen_sha256_before_and_after_replay": {
+    "complete_cubic_force_contacts.md": "11531572e5b836a7167262dc969f2624159af1e775b349f8990034c621427221",
+    "complete_cubic_force_contacts_certificate.json": "dad3e48e5c9c81a8a196bfd0dbe2ec256fed91a22f20ca39770964f245465a31",
+    "source_registry.json": "d556bc391b4b93ff38bbbceea1f2acf0034942b7863b58f6aaf54a1f1f85803d",
+    "verify_complete_cubic_force_contacts.py": "671cf03b8a068bf55d91f3e6cf99bed912a474da7b49089a08bd52b3be2dd5a0"
+  },
+  "human_operator": "Li Botao",
+  "main_inspected": "d752d60d42443378ada25f04e6d5d80e5b13b9bc",
+  "observed_result": {
+    "details": {
+      "adjoint_colors": 3,
+      "all_hopping_directions": 4,
+      "auxiliary_chiral_onsite_value": "1/2; negative control only, absent from the physical theorem",
+      "auxiliary_majorana_coordinates": 24,
+      "complete_plaquettes": 1536,
+      "complete_second_local_mass_covariance_responses": 13248,
+      "full_local_mass_covariance_responses": 6624,
+      "haar_beta_orders": 18,
+      "nonzero_cubic_contact_entries": 176,
+      "recursive_wick_pairing_terms_visited_through_six_fields": 1608666,
+      "source_pair_site_placements": 4,
+      "spinor_outputs": 4,
+      "support_period": 4,
+      "support_sites": 256
+    },
+    "exact_checks": 152571,
+    "status": "PASS"
+  },
+  "review_file": "independent_review_root.md",
+  "review_sha256": "86776fcdf5f81f98595c09d40ac5ff50d631ada3ba4662c99c061ef2a92c741f",
+  "review_type": "Distinct internal AI analytic review and read-only exact replay; not external peer review or formal proof-assistant verification.",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root",
+  "scientific_parent": "85a71d868a5a6b88578bade39c07d9ea1f82cf40",
+  "scope_limits": [
+    "Original complete interacting contact identities and normalized response are proved.",
+    "The new force coefficient is obtained only in the fixed-N weak-coupling limit.",
+    "No uniform finite-coupling remainder or coupling derivative of that limit is inferred.",
+    "Both complete coarse integrations and final Berezin saturation remain.",
+    "The auxiliary chiral onsite fixture is a contact-sign check, absent from the original physical theorem.",
+    "No physical gap, physical clustering, quantitative partition floor or completed B08 is claimed."
+  ],
+  "source_checks": [
+    "byte count",
+    "SHA256",
+    "Git blob identity"
+  ],
+  "status": "PASS_FOR_STATED_INTERACTING_CONTACT_THEOREM",
+  "timezone": "Asia/Shanghai",
+  "working_directory": "/workspace/scratch/c0513c546d32"
+}

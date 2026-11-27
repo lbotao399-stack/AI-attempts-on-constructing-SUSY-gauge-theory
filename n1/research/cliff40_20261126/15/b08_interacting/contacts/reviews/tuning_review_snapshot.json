@@ -1,0 +1,14 @@
+{
+  "constructed_reference_mass_chart.md": "2a669659cfcf29f80a6d8e91a05e28b5234007577ec7a3958578be18afb2f6b9",
+  "constructed_reference_mass_chart_certificate.json": "4b77b82ffb32074c10c8e91f1e0fae156917d208555a0d05bc68b91d8419cea1",
+  "source_registry.json": "5de9cb3a654df092c399acb69e5724721f34eac7ca4b50f25c06e5bc80c1e3a2",
+  "sources/all_period.md": "1da27522828a69b7a6988551099ed02d12f4751f4fc34330364bf175acca893f",
+  "sources/current_ward.md": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+  "sources/mass_jets.md": "658963b817d21a49384f8fae78bd546b55cef484e7e3cc40c3a74543c803926e",
+  "sources/reference_defect.md": "06eb500c820c978abd74502ac9e91728c209cfc3476624b80294660ff17ebb23",
+  "sources/reference_gram.md": "4ce4082e0809af70e843f8b74074bef4ec9259fda1b3a55d075ec85173fc3d3d",
+  "sources/reference_root.md": "30c660d449399a152378a47e540893f78cef1e4fcf55fe7f5ec86e0edd699e62",
+  "sources/signal_window.md": "4da30cfa1354ac758e7032102fd0ec8f88843572695be531b97b3d3b156bccaa",
+  "sources/verify_complete_reference_gram.py": "058e40c61a3705b8bcb5a8eb20641be91d93c5f35b5bdc479c471f2941f545d7",
+  "verify_constructed_reference_mass_chart.py": "d028cb0cdd5f38638e57802b7993cdef9fb2c438f2092a013b871c4f8d080812"
+}

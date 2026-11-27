@@ -1,0 +1,50 @@
+{
+  "accepted_wilson_score": 40,
+  "author_reviewed": "ChatGPT, GPT-6 Astra Pro, /root/b08_response_comparison",
+  "b08_status": "open",
+  "command": [
+    "python3",
+    "-I",
+    "-B",
+    "b08-next-20261127/response/verify_full_local_mass_response.py",
+    "--check"
+  ],
+  "date_local": "2026-11-27",
+  "exit_code": 0,
+  "human_operator": "Li Botao",
+  "main_inspected": "d752d60d42443378ada25f04e6d5d80e5b13b9bc",
+  "matches_author_frozen_hashes_after_read_only_replay": true,
+  "observed_result": {
+    "complete_coherent_matrix_entries_visited_not_extra_checks": 335212,
+    "complete_coherent_source_words": 4096,
+    "complete_two_site_fock_states": 4096,
+    "exact_checks": 17016,
+    "status": "PASS"
+  },
+  "review_file": "independent_review_root.md",
+  "review_sha256": "d4873730850106ade512dcd309dfe4158e98d28ba35cc529af9b6272306178e9",
+  "review_type": "Distinct internal AI analytic review and read-only exact replay; not external peer review or formal proof-assistant verification.",
+  "reviewed_frozen_sha256": {
+    "full_local_mass_response.md": "7f757c127e041c6083e6f3329cea67a71b392e942b855bbb8cf990819d47c441",
+    "full_local_mass_response_certificate.json": "7beb265a5186c620be965735439e86948d59b28a21dd880f684cefeb3fef0bcf",
+    "source_registry.json": "93d135b31c5f5050cc95260e3191b8e078aa2c31e8e775fd23b84834c41aa852",
+    "verify_full_local_mass_response.py": "472203231a5dd3f0ffa45bfa11546d9dad456e731a116339ece3424d8f43030e"
+  },
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root",
+  "scientific_parent": "85a71d868a5a6b88578bade39c07d9ea1f82cf40",
+  "scope_limits": [
+    "Local static-column physical response is proved, not a volume-uniform global mass response.",
+    "Complete source-matrix order is not entrywise Grassmann coefficient positivity.",
+    "No false higher-transfer-power Loewner order is used.",
+    "The physical current first-mark Gram and both complete coarse integrations still need the signal-scale comparison.",
+    "No interacting critical-mass matching, endpoint signs, trajectory-domain membership, physical spectral gap or quantitative partition floor is supplied."
+  ],
+  "source_checks": [
+    "byte count",
+    "SHA256",
+    "Git blob identity"
+  ],
+  "status": "PASS_FOR_STATED_LOCAL_MASS_THEOREM",
+  "timezone": "Asia/Shanghai",
+  "working_directory": "/workspace/scratch/c0513c546d32"
+}

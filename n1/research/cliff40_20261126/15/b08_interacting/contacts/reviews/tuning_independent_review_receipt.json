@@ -1,0 +1,32 @@
+{
+  "accepted_wilson_score": 40,
+  "analytic_status": "PASS: complete quotient jets; full zero-mass tau2 bound; slope and bias constants; unique critical center; endpoint containment; reference/interacting scope",
+  "author_reviewed": "ChatGPT, GPT-6 Astra Pro, /root/b08_tuned_reference",
+  "b08_status": "open",
+  "command": "python3 -I -B b08-next-20261127/tuning/verify_constructed_reference_mass_chart.py --check",
+  "corrections_requested": [],
+  "current_packet_checks": 13827,
+  "date": "2026-11-27",
+  "exact_checks": 14323,
+  "human_operator": "Li Botao",
+  "physical_mass_gap_assumed": false,
+  "pinned_complete_trace_checks": 496,
+  "read_only_replay_exit_code": 0,
+  "review_artifact_sha256": {
+    "tuning_independent_review.md": "d369c46f4c05d791ecd5ee1e14798124f36882e19250d516538f66224bdcb824",
+    "tuning_readonly_replay.log": "1b1aaf8ad0af12eb6d9250ee7d82a86d9b6daf5df27d1652220561895bd7d647",
+    "tuning_review_snapshot.json": "f9fcd786872c48163811dbe97c9898b878a2aed519836b266566acb63c47a5cf"
+  },
+  "review_type": "Distinct internal AI analytic review plus read-only exact certificate replay; not external peer review",
+  "reviewed_directory": "b08-next-20261127/tuning",
+  "reviewed_sha256": {
+    "constructed_reference_mass_chart.md": "2a669659cfcf29f80a6d8e91a05e28b5234007577ec7a3958578be18afb2f6b9",
+    "constructed_reference_mass_chart_certificate.json": "4b77b82ffb32074c10c8e91f1e0fae156917d208555a0d05bc68b91d8419cea1",
+    "source_registry.json": "5de9cb3a654df092c399acb69e5724721f34eac7ca4b50f25c06e5bc80c1e3a2",
+    "verify_constructed_reference_mass_chart.py": "d028cb0cdd5f38638e57802b7993cdef9fb2c438f2092a013b871c4f8d080812"
+  },
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/b08_interacting_contacts",
+  "status": "PASS",
+  "timezone": "Asia/Shanghai",
+  "unchanged_reviewed_files": 12
+}

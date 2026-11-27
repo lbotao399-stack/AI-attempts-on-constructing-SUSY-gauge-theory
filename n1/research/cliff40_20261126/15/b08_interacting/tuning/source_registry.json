@@ -1,0 +1,66 @@
+[
+  {
+    "file": "sources/reference_gram.md",
+    "path": "n1/research/cliff40_20261126/15/b08_local/reference/complete_reference_gram.md",
+    "ref": "85a71d868a5a6b88578bade39c07d9ea1f82cf40",
+    "git_blob": "15abc32913733f7b3f5e43962007f04e8b971194",
+    "bytes": 20373,
+    "sha256": "4ce4082e0809af70e843f8b74074bef4ec9259fda1b3a55d075ec85173fc3d3d"
+  },
+  {
+    "file": "sources/reference_defect.md",
+    "path": "n1/research/cliff40_20261126/15/b08_defect/reference/reference_transverse_defect.md",
+    "ref": "85a71d868a5a6b88578bade39c07d9ea1f82cf40",
+    "git_blob": "571e8ef852e2fbd00f7f145c0939c51f4fddc778",
+    "bytes": 20058,
+    "sha256": "06eb500c820c978abd74502ac9e91728c209cfc3476624b80294660ff17ebb23"
+  },
+  {
+    "file": "sources/reference_root.md",
+    "path": "n1/research/cliff40_20261126/15/b08_local/reference/sources/compact_ward_root.md",
+    "ref": "85a71d868a5a6b88578bade39c07d9ea1f82cf40",
+    "git_blob": "8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5",
+    "bytes": 29345,
+    "sha256": "30c660d449399a152378a47e540893f78cef1e4fcf55fe7f5ec86e0edd699e62"
+  },
+  {
+    "file": "sources/current_ward.md",
+    "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+    "ref": "85a71d868a5a6b88578bade39c07d9ea1f82cf40",
+    "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+    "bytes": 17273,
+    "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+  },
+  {
+    "file": "sources/mass_jets.md",
+    "path": "n1/research/cliff40_20261126/15/b08_local/reference/sources/reference_mass_jets.md",
+    "ref": "85a71d868a5a6b88578bade39c07d9ea1f82cf40",
+    "git_blob": "45467a8107fa3cdcc4e1845bd714068482acca85",
+    "bytes": 19685,
+    "sha256": "658963b817d21a49384f8fae78bd546b55cef484e7e3cc40c3a74543c803926e"
+  },
+  {
+    "file": "sources/all_period.md",
+    "path": "n1/research/cliff40_20261126/15/b08_local/reference/sources/all_period_reference_determinant.md",
+    "ref": "85a71d868a5a6b88578bade39c07d9ea1f82cf40",
+    "git_blob": "c239929abce5b30522320ee2889c30b3a3b1fab8",
+    "bytes": 21197,
+    "sha256": "1da27522828a69b7a6988551099ed02d12f4751f4fc34330364bf175acca893f"
+  },
+  {
+    "file": "sources/signal_window.md",
+    "path": "n1/research/cliff40_20261126/15/b08_local/reference/sources/reference_signal_mass_window.md",
+    "ref": "85a71d868a5a6b88578bade39c07d9ea1f82cf40",
+    "git_blob": "79eb6109fdd60de3c5904808a0f2ef90b31fe0c1",
+    "bytes": 13867,
+    "sha256": "4da30cfa1354ac758e7032102fd0ec8f88843572695be531b97b3d3b156bccaa"
+  },
+  {
+    "file": "sources/verify_complete_reference_gram.py",
+    "path": "n1/research/cliff40_20261126/15/b08_local/reference/verify_complete_reference_gram.py",
+    "ref": "85a71d868a5a6b88578bade39c07d9ea1f82cf40",
+    "git_blob": "7bae1a69daf3137c5ea64d925ecfc943e809e37a",
+    "bytes": 25725,
+    "sha256": "058e40c61a3705b8bcb5a8eb20641be91d93c5f35b5bdc479c471f2941f545d7"
+  }
+]

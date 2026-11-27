@@ -1,0 +1,42 @@
+[
+  {
+    "bytes": 17273,
+    "file": "sources/current_and_ward.md",
+    "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+    "immutable_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/85a71d868a5a6b88578bade39c07d9ea1f82cf40/n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+    "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+    "ref": "85a71d868a5a6b88578bade39c07d9ea1f82cf40",
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+  },
+  {
+    "bytes": 17955,
+    "file": "sources/compact_central_residue.md",
+    "git_blob": "e6828b86d42b4f9b2b3f33d1103c8f7bcbf0c371",
+    "immutable_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/43e9be571916c970549ea327bff3f362dd98b2b1/n1/research/wilson_thermal_mass_root/README.md",
+    "path": "n1/research/wilson_thermal_mass_root/README.md",
+    "ref": "43e9be571916c970549ea327bff3f362dd98b2b1",
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "sha256": "ceeecf07420dd95406101be88033443f4d0b5d67835e123f066b4584a1d30e76"
+  },
+  {
+    "bytes": 19328,
+    "file": "sources/local_cubic_difference_response.md",
+    "git_blob": "39898a151b6a03ba3b9e70346a9cc1df7238a53b",
+    "immutable_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/85a71d868a5a6b88578bade39c07d9ea1f82cf40/n1/research/cliff40_20261126/15/b08_local/connected/local_cubic_difference_response.md",
+    "path": "n1/research/cliff40_20261126/15/b08_local/connected/local_cubic_difference_response.md",
+    "ref": "85a71d868a5a6b88578bade39c07d9ea1f82cf40",
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "sha256": "b08306d9729a04717ccd57fd74fc7e918752e56a4923ab1de2d2f94621712105"
+  },
+  {
+    "bytes": 11249,
+    "file": "sources/source_link_derivative.md",
+    "git_blob": "8261e7faf6e091ec349537aafd12b888e89cb17b",
+    "immutable_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/85a71d868a5a6b88578bade39c07d9ea1f82cf40/n1/research/stage30_20261124/wilson/ward/source_link_derivative.md",
+    "path": "n1/research/stage30_20261124/wilson/ward/source_link_derivative.md",
+    "ref": "85a71d868a5a6b88578bade39c07d9ea1f82cf40",
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "sha256": "2596485c502986323b703267e1dd90e0053a6be8c09a3d4edcea6ba0fdf8154f"
+  }
+]

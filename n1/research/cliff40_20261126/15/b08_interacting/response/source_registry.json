@@ -1,0 +1,34 @@
+[
+  {
+    "file": "sources/physical_connected_first_response.md",
+    "path": "n1/research/cliff40_20261126/15/b08_local/response/physical_connected_first_response.md",
+    "ref": "85a71d868a5a6b88578bade39c07d9ea1f82cf40",
+    "git_blob": "a07c2584044b5cae288cbcd79a0fce237f5bdcc1",
+    "bytes": 21447,
+    "sha256": "e8b13042f7e36a627ea78816793bd983df5d5536b6e90738ef42526378cd4d57"
+  },
+  {
+    "file": "sources/thermal_state_mass_response.md",
+    "path": "n1/research/cliff40_20261126/15/b08_local/response/sources/thermal_state_mass_response.md",
+    "ref": "85a71d868a5a6b88578bade39c07d9ea1f82cf40",
+    "git_blob": "23fdfe029212e1ea07a638a82aeb67a2a63dc7e4",
+    "bytes": 8683,
+    "sha256": "698530ada155de378f8d253223a01626a196038f6cdda30c37fde86f7c2e4e31"
+  },
+  {
+    "file": "sources/physical_defect_gram.md",
+    "path": "n1/research/cliff40_20261126/15/b08_local/response/sources/physical_defect_gram.md",
+    "ref": "85a71d868a5a6b88578bade39c07d9ea1f82cf40",
+    "git_blob": "b514eea78ffacb05182cb03a4b7942662cfb247e",
+    "bytes": 12966,
+    "sha256": "e3f5ea95c864230a93e5336ddec797093fe4ee014ba8bddcee935d6c0b14e61f"
+  },
+  {
+    "file": "sources/full_ward_defect_adjoint.md",
+    "path": "n1/research/cliff40_20261126/15/b08_local/response/sources/full_ward_defect_adjoint.md",
+    "ref": "85a71d868a5a6b88578bade39c07d9ea1f82cf40",
+    "git_blob": "fe4608211f6a5f446ec334451e326bb1cb7d63e3",
+    "bytes": 17087,
+    "sha256": "0a70368bc93f471edb4008fb0e7c5e5dc9ca6a91ecf35eff6c0e11fc9f5702e2"
+  }
+]
