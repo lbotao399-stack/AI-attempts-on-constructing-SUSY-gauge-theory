@@ -1,0 +1,10 @@
+PASS original 12 leaf supports, Haar contractions, signed reduced AP block 0.5066936235961997 0.5066936235961997
+PASS exterior-paired seam labels and exact positive/zero angle contacts; exact flat density quotient 210125/13745586176
+648 actual unique spatial plaquette center boundaries; each bond touches exactly 4
+lowest Taylor support: fundamental plaquette 1; adjacent two-plaquette boundary 2
+actual beta8 Wilson plaquette a1/a0 1.638498820711241
+m=0 lower first coefficient <-> 0.5*4^-1296 = 2^-2593 >0
+README.md: OK
+check.py: OK
+receipt.json: OK
+PASS exact receipt semantic equality B08 mixed, C16 four center lifts and E07 direct outward intervals.

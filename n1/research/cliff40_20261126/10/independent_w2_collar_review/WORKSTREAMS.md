@@ -303,3 +303,7 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 ### 2026-11-27 22:55 UTC+08:00: actual source and guard tests
 
 - [Scoped exact and calibrated controls](physical_gates_2255/README.md): true nonflat six-mark transport and electric-only zero numerator, magnetic representation buffer, native center sign sum, 48→16 projected conditional signs, original AP heat ratio, and guarded packed arithmetic. No scoring promotion.
+
+### 2026-11-27 23:00 UTC+08:00: exact bare bracket and orbit controls
+
+- [Six checked scopes](physical_gates_2300/README.md): actual fixed-field sign bracket with determinant margin, four-leaf modified AP reference, original exterior covariance limitations, C16 subgroup/full-orbit separation, native parity filter, and exact N2 outward Pf log. No full witness or rubric promotion.

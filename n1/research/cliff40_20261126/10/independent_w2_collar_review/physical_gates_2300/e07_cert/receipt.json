@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "small_native_N2_m0_odd_AP_P": [
+    {
+      "AP": true,
+      "certified_positive_independent_W": true,
+      "raw_exact_integer_Pf_numerator_sha256": "c946ef6221f8a7b560332ed34f3c0d563b9ac61cd1eeca358ca92ef5d753de2d",
+      "CRT_prime_count": 44,
+      "CRT_bound_bit_length": 860,
+      "unused_prime": 1001081,
+      "first_residues": [
+        [
+          1000033,
+          798794
+        ],
+        [
+          1000037,
+          376519
+        ]
+      ],
+      "log_abs_native_Pf": [
+        "125.46716090855224164081870471448316",
+        "125.46716090855224164081870471448317"
+      ],
+      "engineering_float_difference": 0.0
+    },
+    {
+      "AP": false,
+      "certified_positive_independent_W": true,
+      "raw_exact_integer_Pf_numerator_sha256": "bad30d8af6bfd4b48ec3d5bf1b68c964673ebd7a5002885bb2e5b37d5d7e1ae9",
+      "CRT_prime_count": 44,
+      "CRT_bound_bit_length": 860,
+      "unused_prime": 1001081,
+      "first_residues": [
+        [
+          1000033,
+          677654
+        ],
+        [
+          1000037,
+          837117
+        ]
+      ],
+      "log_abs_native_Pf": [
+        "113.90939550827410095596514838689814",
+        "113.90939550827410095596514838689815"
+      ],
+      "engineering_float_difference": 4.263256414560601e-14
+    }
+  ],
+  "native_N6_factor_run": false,
+  "negative_mass_sign_proved": false,
+  "thermal_trace_error_certified": false
+}
