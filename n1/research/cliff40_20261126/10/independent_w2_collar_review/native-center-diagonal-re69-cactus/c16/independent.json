@@ -1,0 +1,63 @@
+{
+  "base81_receipt": "1755f34a221e380a7978097cb00d8891bc9d6037c16a2189cbd775daac1a2754",
+  "literal_released_right_remainder_odds": 26,
+  "right_odd_count_after_this_release": 69,
+  "remaining_other_right_odds_pinned": 21,
+  "additional_actual_source_free_C1": 82,
+  "actual_original_marks_unchanged": 7,
+  "physical_pipe_lengths": [
+    6,
+    6
+  ],
+  "bivariate_Bernstein_degree": 24,
+  "independent_125_131_two_pipe_coefficient_bound_computations": [
+    [
+      2.3313263716066554e-12,
+      9.404309479053793e-10,
+      164.1942951118909
+    ],
+    [
+      2.3313263716066554e-12,
+      9.404309479053793e-10,
+      164.1942951118909
+    ],
+    [
+      2.34767955915773e-12,
+      9.471052631969172e-10,
+      164.19429511189225
+    ],
+    [
+      2.34767955915773e-12,
+      9.471052631969172e-10,
+      164.19429511189225
+    ]
+  ],
+  "uniform_one_pipe_angular_value_relative_cap": 1.2826232817510873e-06,
+  "uniform_pipe_sep_relative_value_cap": 1.2826262817549352e-06,
+  "uniform_pipe_sep_k_ratio_error_cap": 0.0014301275441623881,
+  "distal_conditioned_coupled_score_cap": 4000,
+  "whole_relative_value_k_error": [
+    5.130521578372169e-06,
+    0.04676494474285004
+  ],
+  "original_six_raw_errors": [
+    5.130521578372169e-06,
+    3.5913651048605184e-05,
+    0.00028730920838884147,
+    0.05543039568872063,
+    0.38804868347209304,
+    3.1046408633340845
+  ],
+  "new69_all81_log_Kss_envelope": [
+    -10.028966943423,
+    -2.29152276933
+  ],
+  "new69_allplus_log_kss": [
+    -10.027911224252,
+    -2.293877557394
+  ],
+  "sign_proved": true,
+  "same_81_anchors_not_new_runs": true,
+  "actual_26_Haar_release_covered_as_arbitrarily_coupled_positive_distal_law": true,
+  "absolute_69_partition_not_numerically_claimed": true
+}

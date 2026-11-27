@@ -441,3 +441,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [C14 true moving marked local signed window](native-c14-signed-window/README.md): negative ratio certified on one-dimensional physical section, not ambient Haar.
 
 - [Native positive Haar collar, C15 1697, C16 continuous checks, B08 pressure, E07 5/6](native-open-collar-cycle-wide-tube/README.md): independent strict replays; no official proof closure.
+
+- [Native center signs, 1701 free, RE69, cactus and four temporal columns](native-center-diagonal-re69-cactus/README.md): five separately reproducible scoped results.

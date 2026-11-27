@@ -1,0 +1,12 @@
+actual full exterior 4234 busy+941 quiet; gauge tree excludes marked e; residual 804 quiet 3075 ordinary busy, 1 marked
+source perturbation bound 6.869356006535386e-11 Pf log 2.3794033829764596e-07 Wilson log 1.392e-13 weighted positive P*abs H*W upper 0.00016231747524073057
+physical all-link collar raw N drift 1.7020906273193876e-14 raw N upper -1.3769647884142078e-14 true D_upper 0.002300002934102292 ratio upper -5.986795790552534e-12
+literal full-coordinates AP mass >10^-398014 with all 5175 links independently moved
+tube true Haar lower 4.4444444444444446e-39 original positive AP whole quotient collar probability >10^-334497 negative signed mass magnitude >10^-334509
+all 16 diagonal one-form center seams have distinct actual ordinary busy residual sign patterns
+exact free paired-mode Pf floor exponent, native frozen Pf/Z ratio exponent 4718 930
+original frozen inactive Wilson log loss 0.6993717406402482 outward loss with actual all-link collar 0.7005717653506522 density log10 loss less than 1
+16 mutually disjoint exact one-form images each full collar physical AP probability >10^-187708
+native conditional ratio on every one-form image stays -5.986795790552534e-12
+explicit disjoint sign-box components 2^808
+strict negative whole constructed union signed magnitude >10^-187719 (16 physical symmetry copies only, ignore positive-mass quiet flips in magnitude floor)

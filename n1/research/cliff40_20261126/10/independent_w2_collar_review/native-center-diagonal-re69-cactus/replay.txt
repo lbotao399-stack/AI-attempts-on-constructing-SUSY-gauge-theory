@@ -1,0 +1,10 @@
+c14: run with pinned earlier true C14 proof tree, python with set_int_max_str_digits, -B -W error e07_marked_center_components.py.
+c15: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 -I -B -W error verify_diagonal4_uncapped.py ; python3 -B -W error verify_diagonal_mark.py
+c16: original axial81 dependency tree, restore *.csv.txt to *.csv, compile and verify as in note; reproduced both raw ids and exact JSON byte for byte.
+pressure: python3 -B -W error cactus.py ; byte-identical exact stdout.
+b08: one BLAS thread, run proof recipe; read independent forward, reflection and quantitative gate logs. These are conditional domains, not official gate passage.
+9e9919da2888508edf9009a8ece04a81688ec04660b81e07b368a9870bc1e763  c14/independent.out
+45ed0ef1e4187a730e197c4c6b4168b3877abee4e3aca3530fd5b1376639feb4  c15/independent.out
+f54d03ec113757758b63aa08b10e492dfedf93be51a0df1e49e41c0beaa48be0  c16/independent.json
+291de0ea5796ca1484cb7e443ee4c0eb052b70234a6449d82836a6f3aed7503c  pressure/independent.out
+14fbdcc436ca55ce085e8290c8f7b8aa97f92c89e0667087ffe3a248b94e4cfc  b08/independent-check.out
