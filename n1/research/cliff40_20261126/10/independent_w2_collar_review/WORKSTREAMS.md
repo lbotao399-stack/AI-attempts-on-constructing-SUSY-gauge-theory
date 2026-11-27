@@ -291,3 +291,7 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 ### 2026-11-27 22:42 UTC+08:00: six native gates and archive readbacks
 
 - [Evidence package](physical_gates_2242/README.md): true 21-probe compression, C15 native inner mixing and outer obstruction, C14 local corrected positive operator, odd screw N2 calibrated skew reference, 48→16 bounded pilot contract and original Ward archive calculations. None changes the accepted score.
+
+### 2026-11-27 22:45 UTC+08:00: native sparse checks and two-step route restriction
+
+- [Replayed exact and scoped observations](physical_gates_2245/README.md): effective first and second period geometry, archive dependence, first-contact four-corner bound, exact low-rank C16, corrected AP comparison and N6 odd-screw sparse assembly. Repaired and re-ran previous N2 bundled import closure. No new accepted score.

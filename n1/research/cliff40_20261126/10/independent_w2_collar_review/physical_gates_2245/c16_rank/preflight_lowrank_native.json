@@ -1,0 +1,19 @@
+{
+  "coarse_native_period": 9,
+  "fine_native_period": 27,
+  "L": 3,
+  "J": 4,
+  "branch": "usesMin and usesBest exactly; center + lexical axis order tag, all positive tags same Q",
+  "whole_field_construction": "U(x,i)=F(x)F(x+ei)^-1 on original compact torus",
+  "nonidentity_probe_links": 15,
+  "actual_exact_A": "16134859892633092385624270799488/20980584325002914425680953192925",
+  "actual_exact_B": "-248870877765935484143115715039424/272747596225037887533852391508025",
+  "actual_whole_S": "1705332/65",
+  "B_cert_error_2pow_minus20_quantization": "1012107312193060330916655151680733441109/74972288374345650132404615322774751779225600",
+  "A_cert_error_2pow_minus20_quantization": "4447365573215536137641756200677/916655716215593999867617965634355200",
+  "row_nonzeros": 1655,
+  "lowrank_vector_components": 60,
+  "lowrank_component_multiply_adds": 4965,
+  "dense_nonzero_ordered_entries": 77800,
+  "scope": "genuine legal pure-gauge U/tag provider fixture; not an integrated input law, no C16 slope"
+}

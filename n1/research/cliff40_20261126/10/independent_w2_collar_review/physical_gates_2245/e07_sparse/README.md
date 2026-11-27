@@ -1,0 +1,7 @@
+# N6 odd screw sparse native assembly preflight on two archived fields
+
+Original #53 native gamma/projectors, shifts and raw N6 fields U700050 and U819000-0 pinned by SHA. Odd screw δ=(1,0,0), original gauge screw geometry, AP m=0. Retain nominal even sites with *correct* odd-dimer elimination established by e07_odd_screw_full_pf; do not invoke the old native form. For b=4, odd D_oo=bI+N_o, N_o²=0. Assemble C times
+  D_ee−D_eo (I/b−N_o/b²) D_oe
+via one-step even seam edges, ordinary two-step paths, and three-step seam dimer paths. All paths and reversed signs verified exactly in native dyadic Clifford blocks. Normalized binary64 link transports give numerical matrix comparison only; geometry and path identities exact. Gauge glue paths include screw and original AP phases in the native Shifts. Never divide by a source-derived coefficient.
+
+Implementation stores only 12×12 blocks in CSR block pattern built from symbolic paths; streams each matrix row into one BSR buffer. Independent original full native hop action (matrix-free on complete 1296 sites) verifies Schur matvec for each raw field; second check compares transposed coordinate block and errors. No dense 7776x7776 factor or full N6 Pf computed. Memory report is direct BSR plus actual Mac RSS (includes Python/NumPy/copies); no fabricated future factor fill/time. Raw fields from e07_archive_twist_prefight, original code hashes enforced. Rerun under two-thread cap with explicit native dir and raw two NPY filenames. No sample, GPU, repository write or Git.

@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "N": 6,
+  "twist": [
+    1,
+    0,
+    0
+  ],
+  "boundary": "AP",
+  "m": 0,
+  "block_shape": [
+    648,
+    648,
+    12,
+    12
+  ],
+  "scalar_shape": [
+    7776,
+    7776
+  ],
+  "structural_blocks": 26568,
+  "paths_1_2_3": [
+    216,
+    33264,
+    10584
+  ],
+  "exact_symbolic_reversal": true,
+  "preflight_assembly": true,
+  "dense_factor_run": false,
+  "peak_process_RSS_bytes": 161464320,
+  "anchors": [
+    {
+      "anchor": "U700050",
+      "raw_sha256": "f4dfe913167fb602347fab4a075cc0e635a1828f8ac57e833af2c316688cbe5d",
+      "assembly_seconds": 0.2664194577373564,
+      "nonzero_blocks_float_exact": 26568,
+      "skew_error": 2.220446049250313e-16,
+      "native_matrixfree_schur_abs_error": 1.897149936107019e-15,
+      "bsr_bytes": 61321540
+    },
+    {
+      "anchor": "U819000-0",
+      "raw_sha256": "dfbc1f758c478ced98739b92e58d440b8faa3d7dae791b76a1ee37e20c551ee8",
+      "assembly_seconds": 0.2702509998343885,
+      "nonzero_blocks_float_exact": 26568,
+      "skew_error": 1.1102230246251565e-16,
+      "native_matrixfree_schur_abs_error": 2.808666774861361e-15,
+      "bsr_bytes": 61321540
+    }
+  ]
+}

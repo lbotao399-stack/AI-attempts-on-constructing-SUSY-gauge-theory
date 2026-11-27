@@ -1,0 +1,153 @@
+{
+  "sources": {
+    "Scale.lean": "d395395835175af3aa44016340d78419345d5c92fcda42a1f6be7c8d11efd6b1",
+    "period.md": "4bd79e9daf0cf210f93b95e10a1e71c21120c58400b60e380354bcc67f31eacf",
+    "fine.md": "0d0dbab28640198e25a0c88f170f1231afd731d625da465b04310dae36ee9756",
+    "block.md": "c59fe23cdfb0d054e952ed1a1dc447b1242fb057580f432ad06dd1033822d3b2",
+    "root.md": "9147d7ea6864d03fc409ef03374ee8b5d2e41ec0ee8f36888ebe1e7a49053b81"
+  },
+  "policy": "geometric and exact resource scaling only; no sampled output, verifier qualification, H4, or terminal chart",
+  "rows": [
+    {
+      "N": 48,
+      "sides": [
+        48,
+        16
+      ],
+      "t_transport": [
+        "16",
+        "16/3"
+      ],
+      "period_four": [
+        true,
+        true
+      ],
+      "output_floor": [
+        true
+      ],
+      "overlap_bare_degrees": [
+        63700959,
+        null
+      ],
+      "V": 5308416,
+      "bonds": 21233664,
+      "fermion_dim": 63700992,
+      "fermion_conservative_block_slot_upper": 6879707136,
+      "vector_real64_bytes": 509607936,
+      "complex128_dense_bytes": 64925062108545024,
+      "block_first_q_entries": 63700992,
+      "lift_first_Pf_exponents": [
+        393216,
+        31850496
+      ],
+      "stricter_reflected_negative_endpoint": "-1/63700992",
+      "beta_thresholds": {
+        "D_fixed_bare": 4,
+        "first_mass_tail_coupling_restriction": 64
+      },
+      "thermal_mass_tail_exponents_b": [
+        "-4"
+      ],
+      "formal_two_step_geometry_only": false,
+      "volume_vs_48": "1"
+    },
+    {
+      "N": 81,
+      "sides": [
+        81,
+        27,
+        9
+      ],
+      "t_transport": [
+        "27",
+        "9",
+        "3"
+      ],
+      "period_four": [
+        false,
+        false,
+        false
+      ],
+      "output_floor": [
+        true,
+        true
+      ],
+      "overlap_bare_degrees": [
+        516560597,
+        null,
+        null
+      ],
+      "V": 43046721,
+      "bonds": 172186884,
+      "fermion_dim": 516560652,
+      "fermion_conservative_block_slot_upper": 55788550416,
+      "vector_real64_bytes": 4132485216,
+      "complex128_dense_bytes": 4269358515114641664,
+      "block_first_q_entries": 516560652,
+      "lift_first_Pf_exponents": [
+        3188646,
+        258280326
+      ],
+      "stricter_reflected_negative_endpoint": "-1/516560652",
+      "beta_thresholds": {
+        "D_fixed_bare": 4,
+        "first_mass_tail_coupling_restriction": 64
+      },
+      "thermal_mass_tail_exponents_b": [
+        "-27/4",
+        "-9/4"
+      ],
+      "formal_two_step_geometry_only": false,
+      "volume_vs_48": "531441/65536"
+    },
+    {
+      "N": 108,
+      "sides": [
+        108,
+        36,
+        12
+      ],
+      "t_transport": [
+        "36",
+        "12",
+        "4"
+      ],
+      "period_four": [
+        true,
+        true,
+        true
+      ],
+      "output_floor": [
+        true,
+        true
+      ],
+      "overlap_bare_degrees": [
+        1632586679,
+        20155367,
+        null
+      ],
+      "V": 136048896,
+      "bonds": 544195584,
+      "fermion_dim": 1632586752,
+      "fermion_conservative_block_slot_upper": 176319369216,
+      "vector_real64_bytes": 13060694016,
+      "complex128_dense_bytes": 42645432044894552064,
+      "block_first_q_entries": 1632586752,
+      "lift_first_Pf_exponents": [
+        10077696,
+        816293376
+      ],
+      "stricter_reflected_negative_endpoint": "-1/1632586752",
+      "beta_thresholds": {
+        "D_fixed_bare": 4,
+        "first_mass_tail_coupling_restriction": 64
+      },
+      "thermal_mass_tail_exponents_b": [
+        "-9",
+        "-3"
+      ],
+      "formal_two_step_geometry_only": true,
+      "volume_vs_48": "6561/256"
+    }
+  ]
+}
