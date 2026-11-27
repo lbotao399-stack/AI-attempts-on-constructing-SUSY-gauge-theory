@@ -1,0 +1,2 @@
+python3 -I -B -W error b08_negative/check.py | diff -u b08_negative/check.json -
+For C14 full independent replay, use the prior native_global_trial_2635/c14_three relative command; the final independent stdout is c14_replay/strict_native_three.txt.

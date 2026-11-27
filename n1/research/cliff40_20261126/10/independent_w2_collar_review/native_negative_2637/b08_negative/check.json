@@ -1,0 +1,32 @@
+{
+  "real_transverse_marked_F02": true,
+  "independent_transverse_normalizer_marked_angles": 46656,
+  "same_based_holonomies_noncommuting": true,
+  "rows": {
+    "-1/20155392": {
+      "D": -17.000007591013695,
+      "P": 5.478462606351974e-07
+    },
+    "-1/26873856": {
+      "D": -17.000005693261606,
+      "P": 2.9977348344445844e-07
+    },
+    "-1/80621568": {
+      "D": -17.000001897754757,
+      "P": -1.9637186600897553e-07
+    },
+    "0": {
+      "D": -17.0,
+      "P": -4.44444438271605e-07
+    }
+  },
+  "negative_root_bracket_display": [
+    -2.222221991236433e-08,
+    -2.2222218433736557e-08
+  ],
+  "P_derivative_interval_display": [
+    -20.000553676046888,
+    -19.999462354896043
+  ],
+  "ambient_claim": false
+}

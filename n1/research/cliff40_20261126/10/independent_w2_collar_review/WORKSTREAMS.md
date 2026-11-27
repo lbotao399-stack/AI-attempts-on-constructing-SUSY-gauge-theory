@@ -391,3 +391,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [D-safe native conditional root and full projection guards](native_d_safe_2631/README.md): actual Cartan conditioned simple B08 mass root with D<-11.5, not original full negative-mass chart; true singular endpoint counterexample; C14 third-link response, C15 full-angle paired lift odds, C16 degree11 atomic and physical rung coefficients, E07 proper cap obstruction.
 
 - [Full original finite AP adjacent-row lower](native_global_trial_2635/README.md): E07 nonlocalized analytic G1,row>1e-8866 under full physical finite ensemble (target 1e-187 remains unmet); genuine C14 three-link conditional; B08 actual regulator transition obstruction; C15 weighted pair moments; real C16 scalar far block.
+
+- [Strictly negative endpoints for native B08 conditional root](native_negative_2637/README.md): true original noncommuting marked normalizer circle family, D<-16.5 across negative bracket, unique P root near -2.22222e-8; not full Haar. Also provides complete independently verified C14 three-link stdout.
