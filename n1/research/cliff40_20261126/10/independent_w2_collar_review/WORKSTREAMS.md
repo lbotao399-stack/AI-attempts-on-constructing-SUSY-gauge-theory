@@ -351,3 +351,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 00:52 UTC+08: [Original finite signed transfer](physical_gates_2452/README.md): B08 original N36 normalized finite signed error; C15 sharpened true saturation radius; C16 genuine native ring feedback. No score change.
 
 - 01:00 UTC+08: [Original Ward evaluation contracts](physical_gates_2500/README.md): absolute six-moment margin, Ward source/Pf polynomial costs, true C15 K angular bounds and E07 physical BB sector LP. No accepted score change.
+
+- 01:09 UTC+08: [Native spatial propagation and physical fallback](physical_gates_2508/README.md): B08 native holonomy limits, C15 genuine large-angle K, E07 nonzero negative-phase BB sectors. No score change.

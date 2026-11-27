@@ -1,0 +1,1 @@
+PASS native local spin gate, AP angle lower and >27/28 independent-reference acceptance

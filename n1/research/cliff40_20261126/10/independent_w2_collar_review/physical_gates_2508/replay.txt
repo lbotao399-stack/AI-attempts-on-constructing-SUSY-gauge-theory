@@ -1,0 +1,21 @@
+PASS literal spatial backtrack vs plaquette spin traces, strict AP temporal B and improved rate
+PASS native local spin gate, AP angle lower and >27/28 independent-reference acceptance
+PASS actual wrapped Wilson exterior, five-band amplification >18, local Pf degree/dimension
+PASS native all-five positivity gap, Wilson tail, degree compression and nonfactorization
+[(Fraction(374205184, 380279516283), (3, 3, 3)), (Fraction(420523168, 380279516283), (2, 3, 3)), (Fraction(420523168, 380279516283), (3, 2, 3)), (Fraction(420523168, 380279516283), (3, 3, 2))] [(Fraction(5920292741, 380279516283), (0, 1, 0)), (Fraction(5920292741, 380279516283), (0, 5, 0)), (Fraction(5920292741, 380279516283), (1, 0, 0)), (Fraction(5920292741, 380279516283), (5, 0, 0)), (Fraction(60712681349, 380279516283), (0, 0, 0))]
+60712681349/380279516283 1
+PASS exact original single-link route derivative, strict local mixed orientation bounds, bisection loss
+[(Fraction(374205184, 380279516283), (3, 3, 3)), (Fraction(420523168, 380279516283), (2, 3, 3)), (Fraction(420523168, 380279516283), (3, 2, 3)), (Fraction(420523168, 380279516283), (3, 3, 2))] [(Fraction(5920292741, 380279516283), (0, 1, 0)), (Fraction(5920292741, 380279516283), (0, 5, 0)), (Fraction(5920292741, 380279516283), (1, 0, 0)), (Fraction(5920292741, 380279516283), (5, 0, 0)), (Fraction(60712681349, 380279516283), (0, 0, 0))]
+60712681349/380279516283 1
+marks [Fraction(80517227371, 1140838548849), Fraction(-80517227371, 1140838548849)] 0
+Q 127690999418161738628203/1301512594539892159224801 0.09810969171858284
+maxabs 60712681349/380279516283
+strict t, actual log(K/K0)/(z*t^2) endpoints 2.0887785903862848e-17 -0.04905484585929142 -0.04905484585929142 dimensionless log interval width 3.807146818603053e-59
+strict t, actual log(K/K0)/(z*t^2) endpoints 1.8566920803433643e-17 -0.04905484585929142 -0.04905484585929142 dimensionless log interval width 2.3767830161557846e-59
+PASS two true native strict-branch row evaluations, verified remainder and charge-reflection geometry inputs
+check.py: OK
+README.md: OK
+receipt.json: OK
+PASS full genuine fallback K(T)/K(I) enclosure (0.4894571344127487, 0.5151754104536229) classified keys 2611
+actual strict normalized Best squared margin 0.004762993446121018 counts Counter({1: 56592, 0: 1008})
+PASS native axial fallback and strict local Best/fallback selection at physical quarter turn

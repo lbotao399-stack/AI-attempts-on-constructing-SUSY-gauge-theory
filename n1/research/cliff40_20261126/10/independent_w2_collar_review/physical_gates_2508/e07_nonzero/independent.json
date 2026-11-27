@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "native_selected_yz_plaquette_slice_deficit": [
+    -2,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "all_six_spatial_fourier_witness_values": [
+    -2,
+    -2,
+    -2,
+    -2,
+    -2,
+    -2
+  ],
+  "nonflat_native_magnetic_clover_nonzero": true,
+  "complete_BB_numerator_still_unresolved": true
+}
