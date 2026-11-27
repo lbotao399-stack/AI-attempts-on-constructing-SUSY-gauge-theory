@@ -339,3 +339,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 00:24 UTC+08: [Native denominator and source contracts](physical_gates_2424/README.md): non-diagonal near/far resolvent, original AP Gram lower bound, normalized C15 raw marked controls, exact C16 gauge optimum, E07 same-law denominator gap and joint closed-loop constraint. No score change.
 
 - 00:29 UTC+08: [Signed normalization and true transfer scope](physical_gates_2429/README.md): B08 exact native projected N2 / signed clipping, C15 exact forest and signed Jordan gate, C16 invariant composite bins, E07 spatial base-reference no-go. No accepted score change.
+
+- 00:36 UTC+08: [Original oriented sources and checkerboard integration](physical_gates_2436/README.md): axial contacts, original oriented source projection, exact checkerboard and coupled C16 kernel, E07 adjacent-chain scope. No accepted score change.

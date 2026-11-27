@@ -1,0 +1,1 @@
+PASS oriented exact arc, overlap Cauchy, spin projection, reversal and true-denominator controls

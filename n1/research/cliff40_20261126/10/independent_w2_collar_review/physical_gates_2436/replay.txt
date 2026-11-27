@@ -1,0 +1,5 @@
+PASS native AP arc algebra, antisymmetric signed companion and raw-symmetrization countercontrol -3144960/68719476737
+PASS oriented exact arc, overlap Cauchy, spin projection, reversal and true-denominator controls
+check.py: OK
+README.md: OK
+receipt.json: OK

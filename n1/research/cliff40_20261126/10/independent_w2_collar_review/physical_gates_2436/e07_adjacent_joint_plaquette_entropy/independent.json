@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "max_log_gain_per_touched_chain_upper": 200,
+  "min_conditional_chains_needed_to_beat_previous_lower": 5,
+  "adjacent_native_plaquette_log_gain_lower": "51/20000000",
+  "joint_reweight_on_first_transitions": 4,
+  "threshold_claim_scope": "unchanged base/L and all untargeted conditional chains; reference certificate only"
+}

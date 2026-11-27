@@ -1,0 +1,27 @@
+{
+  "odd_sites": 32768,
+  "even_sites": 32768,
+  "original_edges": 262144,
+  "active_rows": 20,
+  "union_marked_links": 324,
+  "union_marked_odd_sites": 96,
+  "mark_neighborhood_count": {
+    "7": 16,
+    "8": 8,
+    "1": 56,
+    "6": 12,
+    "5": 4
+  },
+  "row0_marked_links": 85,
+  "row0_marked_odd_sites": 50,
+  "row0_max_marks_in_local_factor": 6,
+  "evaluated_scalar_series_terms_at_degree48": 1605632,
+  "ordinary_open_time_sweep_pair_even_slices": 4096,
+  "transfer_D2_log10_state_lower_proxy": 1233.014,
+  "series_jet_eps": "81129638414606681695789005144064/15772370170583420933037798949070492198697701858740722577329138999767127966088221073150634765625",
+  "full_row_score_jet_epsilon": "1115037259926531157076785913632418075299020800000/6615411529595872475312417228328216171096656569692364766898191702327926389667569",
+  "projected_full_response_numerical_series_error_bound": "1/100000000000",
+  "original_dobrushin_single_edge_TV_lower": "49/132",
+  "original_eight_link_influence_lower": "98/33",
+  "still_no_remaining_integral": true
+}

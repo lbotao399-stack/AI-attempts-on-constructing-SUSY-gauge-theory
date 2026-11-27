@@ -1,0 +1,7 @@
+# Original oriented sources and checkerboard integration, 2026-11-28 00:36 UTC+08
+
+- B08: the original finite-volume axial identity rewrites the same two-step mark with Wilson/contact terms, including at Pf zeros. Actual kinetic and Wilson pieces reinforce and each exceeds the previous mark budget on original N36 control; they cannot be omitted as small terms. A conditional commutator route requires the genuine physical [T²,Q] plus a measured residual. Oriented spin projection replays original AP arcs and rejects plain transpose, raw symmetrization or substitute normalizer.
+- C16: all 32,768 odd spins can be integrated analytically with true signed marks and same-source cross terms. Local jet truncation is rigorously small, but the retained actual full law does not satisfy weighted single-site Dobrushin contraction at k=1. Native two-site factors have a verified degree-16 conditional cubature (<6.8e−11 TV), while separable uniform multiplicative approximation needs factor >1.59. The retained integration, joint block controls and full physical sign remain open.
+- E07: a rigorous adjacent time-slice conditional perturbation yields a small actual entropy gain; arbitrary changes to four or fewer chains cannot improve the existing same-law denominator under the declared unmodified-reference conditions. This is not a universal lower-bound obstruction.
+
+Independently rerun on CPU. No actual spectrum or large native production run, no score change.
