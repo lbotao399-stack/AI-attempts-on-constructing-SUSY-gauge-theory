@@ -5,13 +5,13 @@
   "observed_main": "4bb0851fdd0866460526fb331f37e0a4838b4e5d",
   "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with the complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
   "milestone_source": {
-    "commit": "7b23fc1aa85a43824f7657e387c07c9944356122",
+    "commit": "5371741ae9c1fc0c6da54cfcb4a35340a5a99347",
     "branch": "work/149-joint-rg-defect-20261126",
     "pull_request": 166,
     "assessment_path": "n1/milestones/assessment.json",
     "assessment_blob": "31342505a427260131edb07610cb201881d35b39",
     "assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b",
-    "proof_commit": "f93e673a00254e362fda297b2ba8ff8b993837d1"
+    "proof_commit": "ce484408d3e157644ee381843ac26c27d084bafb"
   },
   "routes": [
     {
@@ -201,44 +201,69 @@
     },
     {
       "number": 166,
-      "title": "B08 running domains, complete polynomial response and reviewed 40.3",
+      "title": "B08: complete complex response and electric determinant bounds",
       "head_ref": "work/149-joint-rg-defect-20261126",
-      "head_sha": "7b23fc1aa85a43824f7657e387c07c9944356122",
+      "head_sha": "5371741ae9c1fc0c6da54cfcb4a35340a5a99347",
       "base_ref": "main",
-      "role": "Current map 1.2.0 contribution: the newly proved and distinctly reviewed original running-domain theorem completes Wilson B08.2.1 for 1/10. Old evidence alone remains 201/5 = 40.2; accepted Wilson total is 403/10 = 40.3. Original B08 remains open, B08.2 remains partial, and native scores stay 25/26. Full-current faithfulness and polynomial complete mass/coupling response are also proved, without separate credit. Science and reviews are pinned at f93e673a00254e362fda297b2ba8ff8b993837d1. This row pins the canonical assessment before coordination publication; the previous PR 166 row is retained in assessment_refresh."
+      "role": "New reviewed bounded B08 continuation at science ce484408d3e157644ee381843ac26c27d084bafb, with evidence-only ledger 5371741ae9c1fc0c6da54cfcb4a35340a5a99347. Polynomial complete physical complex coupling and mixed responses hold on the full signed mass cap; an electric determinant/Wronskian inequality and complete auxiliary counterexamples preserve the missing actual tuning obligations. All 75 original criteria, 80 atomic gates and route records are unchanged; 15 evidence records are appended to the previous 670. Accepted Wilson score remains 403/10 = 40.3; native totals stay 25/26. Target 40.4 is not proved. This is the head before coordination publication; the previous PR row is retained in assessment_refresh."
     }
   ],
   "assessment_refresh": {
     "client_date": "2026-11-27",
     "timezone": "America/Los_Angeles",
-    "input_commit": "ed2bcc35a92203f9da1ea5862642689017b81e69",
-    "old_coordination_snapshot_date": "2026-11-26",
+    "input_commit": "1dec137e4844d857daa04947614ccaa66dc733da",
+    "old_coordination_snapshot_date": "2026-11-27",
     "historical_pr_index_preserved": true,
     "tasks_unchanged": true,
     "previous_refresh": {
-      "client_date": "2026-11-26",
+      "client_date": "2026-11-27",
       "timezone": "America/Los_Angeles",
-      "old_coordination_snapshot_date": "2026-11-24",
+      "input_commit": "ed2bcc35a92203f9da1ea5862642689017b81e69",
+      "old_coordination_snapshot_date": "2026-11-26",
       "historical_pr_index_preserved": true,
       "tasks_unchanged": true,
-      "accounting_change_only": "40 + 1/5 = 201/5 = 40.2 recognizes prior finite-regulator proof; original B08 remains open."
+      "previous_refresh": {
+        "client_date": "2026-11-26",
+        "timezone": "America/Los_Angeles",
+        "old_coordination_snapshot_date": "2026-11-24",
+        "historical_pr_index_preserved": true,
+        "tasks_unchanged": true,
+        "accounting_change_only": "40 + 1/5 = 201/5 = 40.2 recognizes prior finite-regulator proof; original B08 remains open."
+      },
+      "previous_current_pr_record": {
+        "number": 166,
+        "title": "B08 complete finite response and reviewed 40.2 accounting",
+        "head_ref": "work/149-joint-rg-defect-20261126",
+        "head_sha": "c06169ed17ecb7d848de81da17679a9935239094",
+        "base_ref": "main",
+        "role": "Current reviewed map1.1.0 contribution: prior finite physical prescription/response earns B08.1=1/5, giving Wilson201/5=40.2. This is retrospective accounting; original B08 stays open and native25/26 are unchanged. New full-current signal, gauge-density and nonuniform connected mass-response proofs are pinned at b488e320a1a0b61d99ebbba9f1a5845a1796a245. This row pins the canonical assessment before coordination publication; historical PR rows above are preserved."
+      },
+      "accounting_increment_rational": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "new_mathematical_increment_rational": {
+        "numerator": 1,
+        "denominator": 10
+      },
+      "scope": "The new reviewed domain theorem earns one tenth. Old evidence under the revised map remains 40.2; original B08 remains open."
     },
     "previous_current_pr_record": {
       "number": 166,
-      "title": "B08 complete finite response and reviewed 40.2 accounting",
+      "title": "B08 running domains, complete polynomial response and reviewed 40.3",
       "head_ref": "work/149-joint-rg-defect-20261126",
-      "head_sha": "c06169ed17ecb7d848de81da17679a9935239094",
+      "head_sha": "7b23fc1aa85a43824f7657e387c07c9944356122",
       "base_ref": "main",
-      "role": "Current reviewed map1.1.0 contribution: prior finite physical prescription/response earns B08.1=1/5, giving Wilson201/5=40.2. This is retrospective accounting; original B08 stays open and native25/26 are unchanged. New full-current signal, gauge-density and nonuniform connected mass-response proofs are pinned at b488e320a1a0b61d99ebbba9f1a5845a1796a245. This row pins the canonical assessment before coordination publication; historical PR rows above are preserved."
+      "role": "Current map 1.2.0 contribution: the newly proved and distinctly reviewed original running-domain theorem completes Wilson B08.2.1 for 1/10. Old evidence alone remains 201/5 = 40.2; accepted Wilson total is 403/10 = 40.3. Original B08 remains open, B08.2 remains partial, and native scores stay 25/26. Full-current faithfulness and polynomial complete mass/coupling response are also proved, without separate credit. Science and reviews are pinned at f93e673a00254e362fda297b2ba8ff8b993837d1. This row pins the canonical assessment before coordination publication; the previous PR 166 row is retained in assessment_refresh."
     },
     "accounting_increment_rational": {
       "numerator": 0,
       "denominator": 1
     },
     "new_mathematical_increment_rational": {
-      "numerator": 1,
-      "denominator": 10
+      "numerator": 0,
+      "denominator": 1
     },
-    "scope": "The new reviewed domain theorem earns one tenth. Old evidence under the revised map remains 40.2; original B08 remains open."
+    "scope": "New bounded analytic results and separately reviewed exact finite checks are recorded as evidence only. Every criterion and score is unchanged; the canonical assessment bytes remain the accepted 40.3 object."
   }
 }

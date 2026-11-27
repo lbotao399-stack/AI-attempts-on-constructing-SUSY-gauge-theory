@@ -3045,7 +3045,8 @@ The original physical fields, all compact characters, canonical source
 normalization, every spinor output and the prescribed running coupling remain.
 
 1. [Complete complex coupling and mixed-current theorem](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ce484408d3e157644ee381843ac26c27d084bafb/n1/research/cliff40_20261126/15/b08_critical_control/coupling/full_complex_coupling_response.md):
-   for the original signed cap and beta at least 4, the mass/coupling disks of
+   for the original signed cap, beta at least 4, `3 | N`, `N >= 36` and
+   `t=N/3`, the mass/coupling disks of
    radii `1/(769N^4)` and `1/(49152N^7)` have original partition ratio within
    `62/225` of one and modulus at least `163/225` of the real partition.
    The complete mixed-current derivative bound is
@@ -3062,7 +3063,8 @@ normalization, every spinor output and the prescribed running coupling remain.
    examples give determinant/Wronskian ratios exactly `-2/7`, `0`, `2/7`;
    the converse is invalid even with nonzero electric and magnetic terms.
 4. [Original acceptance and continuation audit](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ce484408d3e157644ee381843ac26c27d084bafb/n1/research/cliff40_20261126/15/b08_critical_control/scope/source_scope_and_strategy.md):
-   a bounded entire auxiliary numerator with denominator and slope identically
+   an auxiliary numerator, entire in coupling and bounded on the stated real
+   cap, with denominator and slope identically
    one retains the exact weak-limit root shift but exits the mass cap at the
    required running coupling for every fixed positive K0. It is an inference
    counterexample, not a Wilson integral.

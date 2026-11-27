@@ -1,0 +1,138 @@
+{
+  "input_commit": "1dec137e4844d857daa04947614ccaa66dc733da",
+  "science_commit": "ce484408d3e157644ee381843ac26c27d084bafb",
+  "prior_evidence_count": 670,
+  "new_evidence_count": 15,
+  "total_evidence_count": 685,
+  "whole_original_ledger_restored_after_removing_declared_appends": true,
+  "assessment_byte_identical": true,
+  "assessment_git_blob": "31342505a427260131edb07610cb201881d35b39",
+  "route_scores_rational": {
+    "native_original": {
+      "numerator": 25,
+      "denominator": 1
+    },
+    "native_corners": {
+      "numerator": 26,
+      "denominator": 1
+    },
+    "wilson_majorana": {
+      "numerator": 403,
+      "denominator": 10
+    }
+  },
+  "all_criteria_weights_route_records_unchanged": true,
+  "evidence_pins": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_critical_control/coupling/full_complex_coupling_response.md",
+      "kind": "proof_note",
+      "bytes": 20854,
+      "sha256": "7c1330c2a8b888dbe0033658e2cfd70ab2540ace63af345cd2fa63063575d9ba",
+      "git_blob": "b5405ecafcc294b106fe1048409053ad2eeb832f"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_critical_control/coupling/verify_full_complex_coupling_response.py",
+      "kind": "verification_script",
+      "bytes": 31820,
+      "sha256": "e6dd29724fd4d219c3bc14a1bc6d4c14c369c223a882a6cfec822124b854f7a9",
+      "git_blob": "b1d5d5cc61f55232092bc87cd575f484bd557878"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_critical_control/coupling/full_complex_coupling_response_certificate.json",
+      "kind": "finite_certificate",
+      "bytes": 96040,
+      "sha256": "b502885f3cf7aa5d3cdf1b5bd017987864bad3068bdc75a6acb94d31461dc6d9",
+      "git_blob": "d53527f8b4abd2ad048eb113284ec84f61a68d08"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_critical_control/coupling/reviews/complex_coupling_review.md",
+      "kind": "scope_review",
+      "bytes": 12512,
+      "sha256": "036e19fef068025629ee7b396e15388ee549be1ec611a6d2e8207c1a0e12d9c0",
+      "git_blob": "7f9f581072318a3d37fba8ce532798523e295867"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_critical_control/response/all_order_full_current_mass_jets.md",
+      "kind": "proof_note",
+      "bytes": 17826,
+      "sha256": "2586d7a08278e48fd62ef7164f876aa5e1a0466bcddd6c4cea21de4f42c75d8e",
+      "git_blob": "6e86f5e8e26474f11afa0abf7e01cda51a86f7ff"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_critical_control/response/verify_all_order_full_current_mass_jets.py",
+      "kind": "verification_script",
+      "bytes": 20077,
+      "sha256": "cfdac515da27bf776da4b174fe67161fb3c95903e9a7b33f4fbcbcff157c7983",
+      "git_blob": "205416749cfaac61609349aa3b75a6af0e922288"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_critical_control/response/all_order_full_current_mass_jets_certificate.json",
+      "kind": "finite_certificate",
+      "bytes": 2616,
+      "sha256": "31d6f6a1995373980e1342fd17a0cfed03b9ff0ca2a1dbe6995f3880462c913c",
+      "git_blob": "8659b97960a229951e069e3729c1fef29d65d56f"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_critical_control/response/reviews/mass_jet_review.md",
+      "kind": "scope_review",
+      "bytes": 5746,
+      "sha256": "3d19bc08ab86ff145b4f2fe99fcecaf34f690e966a9ec0b27c0839de15115bab",
+      "git_blob": "92785f82744e0d4cf552ce8e5d3d4d8e93f31ada"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_critical_control/signal/full_electric_wronskian_control.md",
+      "kind": "proof_note",
+      "bytes": 19760,
+      "sha256": "d2675396204dd1fd382b820fc09691776aa7c02344f1dd0ff1622749f9e3c56b",
+      "git_blob": "139a31fd2e2d88c5f52b09393a306757fc59adee"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_critical_control/signal/verify_full_electric_wronskian_control.py",
+      "kind": "verification_script",
+      "bytes": 18752,
+      "sha256": "1cf0c0575511785114f1b755554ceac694bdb80a180f6562d859d700df5784e6",
+      "git_blob": "77474c25697ea9cb0794db1ed9ebd0e313fa6553"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_critical_control/signal/full_electric_wronskian_control_certificate.json",
+      "kind": "finite_certificate",
+      "bytes": 20064,
+      "sha256": "3013f888d6b5e066ce47a5c62fbdf04e9b33e243688307e423476a5f2b3b3830",
+      "git_blob": "dbf7e423473987f3b1a79e78394cb4c3dc3b0364"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_critical_control/signal/reviews/electric_wronskian_review.md",
+      "kind": "scope_review",
+      "bytes": 7537,
+      "sha256": "5592007db7eeaa981f8471b559b545bd3e820f318cce5dabc4d772640e2fb79c",
+      "git_blob": "d6958a62eec9d37dc67470e9e63e0455591690e7"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_critical_control/scope/source_scope_and_strategy.md",
+      "kind": "scope_review",
+      "bytes": 16285,
+      "sha256": "280f10490535b8bc56792e6b7033bfbd0055a585584f1588e2e5724ee3726446",
+      "git_blob": "dda42e8e48422d35abae2eab04502575fede8ef9"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_critical_control/reviews/packet_scope_review.md",
+      "kind": "scope_review",
+      "bytes": 11049,
+      "sha256": "82ee5ca250d7d44d17fd5586a0beaa7f6e5e0a0cc7c5af9a264640d164323163",
+      "git_blob": "4e221f96cd16ab1ee0a1eef15632f6c4419baa98"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_critical_control/verification_manifest.json",
+      "kind": "finite_certificate",
+      "bytes": 22163,
+      "sha256": "1951a261357df635301ca998c6395bf3b5e6038a78d2f6a0b6ea7064122b2e28",
+      "git_blob": "83cbf02eaac01119a257637911330efd5382d78b"
+    }
+  ],
+  "manager_check_stdout": "{\"valid\": true, \"milestones\": 75, \"total_points\": 100, \"route_scores\": {\"native_original\": 25, \"native_corners\": 26, \"wilson_majorana\": 40.3}, \"main_only_route_scores\": {\"native_original\": 20, \"native_corners\": 21, \"wilson_majorana\": 0}, \"headline\": 40.3, \"cross_route_coverage\": 40.3, \"atomic_gates\": 80, \"assessment_state\": \"reviewed\"}",
+  "changed_canonical_files": [
+    "ledger.json",
+    "README.md",
+    "catalog.md"
+  ]
+}

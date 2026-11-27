@@ -1,0 +1,661 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/b08_connected_mass",
+  "human_operator": "Li Botao",
+  "date": "2026-11-27",
+  "timezone": "America/Los_Angeles",
+  "verdict": "accepted actual evidence-only integration, including the separately pinned final discussion wording clarification",
+  "authorship_disclosure": "Reviewer authored the mass-current component and reviewed the signal, root-exit and preparation components; reviewer did not prepare or mutate canonical output.",
+  "review": {
+    "path": "submission40p4/reviews/evidence_output_review.md",
+    "local_path": "submission40p4/reviews/evidence_output_review.md",
+    "bytes": 7265,
+    "sha256": "51b7a06ca9703a63a72347b05f3acd5c62339fa01ce481108d8ea0342e3f1303",
+    "git_blob": "195998c427745fff3bec7327d760c6a3a2e43a3e"
+  },
+  "independent_github_observations": {
+    "mechanism": "Read-only GitHub connector GET of exact Git commits and nontruncated recursive trees.",
+    "input_commit": {
+      "commit": "1dec137e4844d857daa04947614ccaa66dc733da",
+      "tree": "161871e4d76542fd9dfdb4786c190fd0fe990f17",
+      "parents": [
+        "7b23fc1aa85a43824f7657e387c07c9944356122"
+      ],
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/1dec137e4844d857daa04947614ccaa66dc733da"
+    },
+    "science_commit": {
+      "commit": "ce484408d3e157644ee381843ac26c27d084bafb",
+      "tree": "011dd8059774ae919c594faada06eb5923e739d5",
+      "parents": [
+        "1dec137e4844d857daa04947614ccaa66dc733da"
+      ],
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ce484408d3e157644ee381843ac26c27d084bafb"
+    },
+    "ledger_commit": {
+      "commit": "5371741ae9c1fc0c6da54cfcb4a35340a5a99347",
+      "tree": "5e50b509e250504caf92e1f6cf28b8eebe4c99c8",
+      "parents": [
+        "ce484408d3e157644ee381843ac26c27d084bafb"
+      ],
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/5371741ae9c1fc0c6da54cfcb4a35340a5a99347"
+    },
+    "commit": {
+      "commit": "ce484408d3e157644ee381843ac26c27d084bafb",
+      "tree": "011dd8059774ae919c594faada06eb5923e739d5",
+      "parents": [
+        "1dec137e4844d857daa04947614ccaa66dc733da"
+      ],
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ce484408d3e157644ee381843ac26c27d084bafb"
+    },
+    "parent_tree": "161871e4d76542fd9dfdb4786c190fd0fe990f17",
+    "science_tree": "011dd8059774ae919c594faada06eb5923e739d5",
+    "prepared_tree": "5e50b509e250504caf92e1f6cf28b8eebe4c99c8",
+    "parent_blob_count": 1642,
+    "science_blob_count": 1726,
+    "prepared_blob_count": 1726,
+    "inherited_changed": [],
+    "added_packet_count": 84,
+    "prepared_changes": [
+      {
+        "path": "AGENT-DISCUSSION.md",
+        "science_blob": "b8b544e84c201ea12a533d203e0cd797fb5a78e9",
+        "prepared_blob": "aa3a56a9d37fd7fac55dad938de0308c35538c19"
+      },
+      {
+        "path": "README.md",
+        "science_blob": "ee955939aae8371f2506b74c2f15e3b8e0c738d9",
+        "prepared_blob": "5af40d5e0f156fae7e27d1908bcb99b36bd69de0"
+      },
+      {
+        "path": "n1/README.md",
+        "science_blob": "9088717563c9924125a57d5d03f798222060e9e4",
+        "prepared_blob": "6b93559ec11b46a6950bde90bac09a99d57da1e3"
+      },
+      {
+        "path": "n1/milestones/README.md",
+        "science_blob": "27f400aa703737f486b100ed335842e68847797d",
+        "prepared_blob": "4d6e515e736bd896ed00b6d8d3a3050ed50c498a"
+      },
+      {
+        "path": "n1/milestones/catalog.md",
+        "science_blob": "fcc17240f68c85302449e02598597f04b629a7f3",
+        "prepared_blob": "b7ffc300fbf730855104365334900a32d4582192"
+      },
+      {
+        "path": "n1/milestones/ledger.json",
+        "science_blob": "ff68919c75610b6f5b3b3f43ef334c146e469646",
+        "prepared_blob": "4156b8fd7f5e8a92969d622111e8b27803101ed1"
+      }
+    ],
+    "prepared_deletions": [],
+    "evidence_entries": [
+      {
+        "relative": "coupling/full_complex_coupling_response.md",
+        "path": "n1/research/cliff40_20261126/15/b08_critical_control/coupling/full_complex_coupling_response.md",
+        "science_blob": "b5405ecafcc294b106fe1048409053ad2eeb832f",
+        "prepared_blob": "b5405ecafcc294b106fe1048409053ad2eeb832f"
+      },
+      {
+        "relative": "coupling/verify_full_complex_coupling_response.py",
+        "path": "n1/research/cliff40_20261126/15/b08_critical_control/coupling/verify_full_complex_coupling_response.py",
+        "science_blob": "b1d5d5cc61f55232092bc87cd575f484bd557878",
+        "prepared_blob": "b1d5d5cc61f55232092bc87cd575f484bd557878"
+      },
+      {
+        "relative": "coupling/full_complex_coupling_response_certificate.json",
+        "path": "n1/research/cliff40_20261126/15/b08_critical_control/coupling/full_complex_coupling_response_certificate.json",
+        "science_blob": "d53527f8b4abd2ad048eb113284ec84f61a68d08",
+        "prepared_blob": "d53527f8b4abd2ad048eb113284ec84f61a68d08"
+      },
+      {
+        "relative": "coupling/reviews/complex_coupling_review.md",
+        "path": "n1/research/cliff40_20261126/15/b08_critical_control/coupling/reviews/complex_coupling_review.md",
+        "science_blob": "7f9f581072318a3d37fba8ce532798523e295867",
+        "prepared_blob": "7f9f581072318a3d37fba8ce532798523e295867"
+      },
+      {
+        "relative": "response/all_order_full_current_mass_jets.md",
+        "path": "n1/research/cliff40_20261126/15/b08_critical_control/response/all_order_full_current_mass_jets.md",
+        "science_blob": "6e86f5e8e26474f11afa0abf7e01cda51a86f7ff",
+        "prepared_blob": "6e86f5e8e26474f11afa0abf7e01cda51a86f7ff"
+      },
+      {
+        "relative": "response/verify_all_order_full_current_mass_jets.py",
+        "path": "n1/research/cliff40_20261126/15/b08_critical_control/response/verify_all_order_full_current_mass_jets.py",
+        "science_blob": "205416749cfaac61609349aa3b75a6af0e922288",
+        "prepared_blob": "205416749cfaac61609349aa3b75a6af0e922288"
+      },
+      {
+        "relative": "response/all_order_full_current_mass_jets_certificate.json",
+        "path": "n1/research/cliff40_20261126/15/b08_critical_control/response/all_order_full_current_mass_jets_certificate.json",
+        "science_blob": "8659b97960a229951e069e3729c1fef29d65d56f",
+        "prepared_blob": "8659b97960a229951e069e3729c1fef29d65d56f"
+      },
+      {
+        "relative": "response/reviews/mass_jet_review.md",
+        "path": "n1/research/cliff40_20261126/15/b08_critical_control/response/reviews/mass_jet_review.md",
+        "science_blob": "92785f82744e0d4cf552ce8e5d3d4d8e93f31ada",
+        "prepared_blob": "92785f82744e0d4cf552ce8e5d3d4d8e93f31ada"
+      },
+      {
+        "relative": "signal/full_electric_wronskian_control.md",
+        "path": "n1/research/cliff40_20261126/15/b08_critical_control/signal/full_electric_wronskian_control.md",
+        "science_blob": "139a31fd2e2d88c5f52b09393a306757fc59adee",
+        "prepared_blob": "139a31fd2e2d88c5f52b09393a306757fc59adee"
+      },
+      {
+        "relative": "signal/verify_full_electric_wronskian_control.py",
+        "path": "n1/research/cliff40_20261126/15/b08_critical_control/signal/verify_full_electric_wronskian_control.py",
+        "science_blob": "77474c25697ea9cb0794db1ed9ebd0e313fa6553",
+        "prepared_blob": "77474c25697ea9cb0794db1ed9ebd0e313fa6553"
+      },
+      {
+        "relative": "signal/full_electric_wronskian_control_certificate.json",
+        "path": "n1/research/cliff40_20261126/15/b08_critical_control/signal/full_electric_wronskian_control_certificate.json",
+        "science_blob": "dbf7e423473987f3b1a79e78394cb4c3dc3b0364",
+        "prepared_blob": "dbf7e423473987f3b1a79e78394cb4c3dc3b0364"
+      },
+      {
+        "relative": "signal/reviews/electric_wronskian_review.md",
+        "path": "n1/research/cliff40_20261126/15/b08_critical_control/signal/reviews/electric_wronskian_review.md",
+        "science_blob": "d6958a62eec9d37dc67470e9e63e0455591690e7",
+        "prepared_blob": "d6958a62eec9d37dc67470e9e63e0455591690e7"
+      },
+      {
+        "relative": "scope/source_scope_and_strategy.md",
+        "path": "n1/research/cliff40_20261126/15/b08_critical_control/scope/source_scope_and_strategy.md",
+        "science_blob": "dda42e8e48422d35abae2eab04502575fede8ef9",
+        "prepared_blob": "dda42e8e48422d35abae2eab04502575fede8ef9"
+      },
+      {
+        "relative": "reviews/packet_scope_review.md",
+        "path": "n1/research/cliff40_20261126/15/b08_critical_control/reviews/packet_scope_review.md",
+        "science_blob": "4e221f96cd16ab1ee0a1eef15632f6c4419baa98",
+        "prepared_blob": "4e221f96cd16ab1ee0a1eef15632f6c4419baa98"
+      },
+      {
+        "relative": "verification_manifest.json",
+        "path": "n1/research/cliff40_20261126/15/b08_critical_control/verification_manifest.json",
+        "science_blob": "83cbf02eaac01119a257637911330efd5382d78b",
+        "prepared_blob": "83cbf02eaac01119a257637911330efd5382d78b"
+      }
+    ],
+    "baseline_canonical": {
+      "AGENT-DISCUSSION.md": "b8b544e84c201ea12a533d203e0cd797fb5a78e9",
+      "README.md": "ee955939aae8371f2506b74c2f15e3b8e0c738d9",
+      "n1/README.md": "9088717563c9924125a57d5d03f798222060e9e4",
+      "n1/milestones/B08_refinement_1_1.md": "2384df47c50fca978b1f5a03385b9224c5fd1b9a",
+      "n1/milestones/B08_refinement_1_2.md": "47442def32a9b0d5ce287534647073acaca0d75a",
+      "n1/milestones/README.md": "27f400aa703737f486b100ed335842e68847797d",
+      "n1/milestones/assessment.json": "31342505a427260131edb07610cb201881d35b39",
+      "n1/milestones/catalog.md": "fcc17240f68c85302449e02598597f04b629a7f3",
+      "n1/milestones/connected36_integrity_certificate.json": "592beb12124fe7d602a2a981e83f3e84f7e79498",
+      "n1/milestones/connected38_integrity_certificate.json": "c9fb475f2ddb848f3548f9fa82b4c9a3101bfb54",
+      "n1/milestones/connected38_ledger_review.md": "b8c8a7310949d71703efcc9bfa37f495ff301ee9",
+      "n1/milestones/connected40_integrity_certificate.json": "4bcf32bda447b4f109f7a145882f1e1c80da9a02",
+      "n1/milestones/connected40_ledger_review.md": "bed07a08caedf6b7a9958c030f95225780b7589d",
+      "n1/milestones/connected40_upstream_integration.json": "6f223a934e2d8d29dd509bcdf7167f10d1a5503d",
+      "n1/milestones/connected40_upstream_review.md": "29bd09dad48af1eb741c71e0e389a482501912b0",
+      "n1/milestones/exploration_rubric/INTEGRATION.md": "6a9213d140996e0de8046320935aa227a66d710b",
+      "n1/milestones/exploration_rubric/README.md": "84886349d7ac7e267ab22fe5a2d410541cdd9bfc",
+      "n1/milestones/exploration_rubric/check_receipt.py": "fba9e6619d7f1807e9a9d8370c5f377fb5c66906",
+      "n1/milestones/exploration_rubric/example.json": "cd980c8fb50447bc7b41b6fe3c7283d51a7d6dff",
+      "n1/milestones/exploration_rubric/test_check_receipt.py": "3b922a51d216a5fdc27ce7b1f0aac476a5ef6426",
+      "n1/milestones/history/map_1_0_0/README.md": "583117085ef38910345c8d7e402803b261f6cab6",
+      "n1/milestones/history/map_1_0_0/assessment.json": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+      "n1/milestones/history/map_1_0_0/catalog.md": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "n1/milestones/history/map_1_0_0/ledger.json": "e4de9bd123cb27b6aa89fdc5f597a5df0b913d74",
+      "n1/milestones/history/map_1_0_0/manage.py": "cc41678f81f75af08e8f921c6f98e110260cda5e",
+      "n1/milestones/history/map_1_0_0/obstructions.md": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "n1/milestones/history/map_1_0_0/revisions.md": "9bc4ce23d62048f1a7bc4653965ecc346aab5555",
+      "n1/milestones/history/map_1_0_0/scope_audit.md": "120f23f7ca2931b0760c97fbe806e1658027b04b",
+      "n1/milestones/history/map_1_0_0/workflow.md": "3f735d72c96156543597a3ac50c9511bd0bf2d4c",
+      "n1/milestones/history/map_1_1_0/B08_refinement_1_1.md": "2384df47c50fca978b1f5a03385b9224c5fd1b9a",
+      "n1/milestones/history/map_1_1_0/README.md": "a7992be7851745eb056ee1082bd3886d8eff9cf0",
+      "n1/milestones/history/map_1_1_0/assessment.json": "2a6eacb1dc0dfa3342c822e8299da2c5d8d4ebfd",
+      "n1/milestones/history/map_1_1_0/catalog.md": "84a08c5e81f1d09e4de873e7c340a5428299a986",
+      "n1/milestones/history/map_1_1_0/history/map_1_0_0/README.md": "583117085ef38910345c8d7e402803b261f6cab6",
+      "n1/milestones/history/map_1_1_0/history/map_1_0_0/assessment.json": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+      "n1/milestones/history/map_1_1_0/history/map_1_0_0/catalog.md": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "n1/milestones/history/map_1_1_0/history/map_1_0_0/ledger.json": "e4de9bd123cb27b6aa89fdc5f597a5df0b913d74",
+      "n1/milestones/history/map_1_1_0/history/map_1_0_0/manage.py": "cc41678f81f75af08e8f921c6f98e110260cda5e",
+      "n1/milestones/history/map_1_1_0/history/map_1_0_0/obstructions.md": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "n1/milestones/history/map_1_1_0/history/map_1_0_0/revisions.md": "9bc4ce23d62048f1a7bc4653965ecc346aab5555",
+      "n1/milestones/history/map_1_1_0/history/map_1_0_0/scope_audit.md": "120f23f7ca2931b0760c97fbe806e1658027b04b",
+      "n1/milestones/history/map_1_1_0/history/map_1_0_0/workflow.md": "3f735d72c96156543597a3ac50c9511bd0bf2d4c",
+      "n1/milestones/history/map_1_1_0/ledger.json": "96e842a10d61d49bfd4afbf0053baa0eb655fbe2",
+      "n1/milestones/history/map_1_1_0/manage.py": "974d7b80e2d1e32cd54a8b4dc060ea9e1af18532",
+      "n1/milestones/history/map_1_1_0/obstructions.md": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "n1/milestones/history/map_1_1_0/revisions.md": "8a4bb7b6683c6f1f9f1961f8e07f7d03c2a5d306",
+      "n1/milestones/history/map_1_1_0/scope_audit.md": "5f2beab4e40a737bf6781a6168f4a3a773819314",
+      "n1/milestones/history/map_1_1_0/test_refined_scoring.py": "b29dd592ed17c35170f9bada65196402dbd5afb4",
+      "n1/milestones/history/map_1_1_0/workflow.md": "588ffe4d9add2dd17b6031c7775ecf4c41ef80c5",
+      "n1/milestones/ledger.json": "ff68919c75610b6f5b3b3f43ef334c146e469646",
+      "n1/milestones/manage.py": "e07b183d9d53a7da847794e8061e19da24818a91",
+      "n1/milestones/obstructions.md": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "n1/milestones/revisions.md": "e0def3a474db4fc2cec28b5304d8cd350f55eba0",
+      "n1/milestones/scope_audit.md": "60abec1e5d9c2cded2b44fb6f3363892da8b632f",
+      "n1/milestones/stage35_followup_integrity_certificate.json": "1be691f8885d4e2bf96fc2eff8060d9158f633cf",
+      "n1/milestones/stage35_integrity_certificate.json": "04d24360b643558effd6791860d643ce7ec26fe5",
+      "n1/milestones/stage40_integrity_certificate.json": "eeed72d255ccb750db55b7b9c7f94e730fc2a956",
+      "n1/milestones/stage40_joining_integrity_certificate.json": "91356a171095d1724b0be496c54b87b8b65e5373",
+      "n1/milestones/stage40_locality_integrity_certificate.json": "a8f6e0e9fe0bfba98f28c64589bb2599d44d7e65",
+      "n1/milestones/stage40_locality_ledger_review.md": "4a87ee80fc959047ccea9a84f6b32c2baf36f9cd",
+      "n1/milestones/test_refined_scoring.py": "3de1cc21e0fa403d3e7244b67de8314810ab39bb",
+      "n1/milestones/test_running_domain_scoring.py": "b34ab0782433c7a2b17f1ed0db2c76b11575819c",
+      "n1/milestones/workflow.md": "8a940171943b04c0c84ba1660e29f92fe6a071bb"
+    },
+    "all_recursive_trees_nontruncated": true,
+    "additional_remote_mutations_by_reviewer": false
+  },
+  "actual_output_readonly_audit": {
+    "input_commit": "1dec137e4844d857daa04947614ccaa66dc733da",
+    "science_commit": "ce484408d3e157644ee381843ac26c27d084bafb",
+    "independent_remote_science_tree": "011dd8059774ae919c594faada06eb5923e739d5",
+    "independent_remote_prepared_tree": "5e50b509e250504caf92e1f6cf28b8eebe4c99c8",
+    "all_original_ledger_restored": true,
+    "prior_evidence": 670,
+    "new_evidence": 15,
+    "total_evidence": 685,
+    "added_reference_counts": {
+      "B08": 15,
+      "B08.2": 15,
+      "B08.2.2": 15,
+      "B08.3": 4,
+      "B08.5": 4
+    },
+    "milestones": 75,
+    "atomic_gates": 80,
+    "independent_scores": {
+      "native_original": {
+        "numerator": 25,
+        "denominator": 1
+      },
+      "native_corners": {
+        "numerator": 26,
+        "denominator": 1
+      },
+      "wilson_majorana": {
+        "numerator": 403,
+        "denominator": 10
+      }
+    },
+    "assessment": {
+      "bytes": 14264,
+      "sha256": "d4c352249613ccf2afcb08d1b723005cd19a2dfe8123fec9163606cf0ba6bb69",
+      "git_blob": "31342505a427260131edb07610cb201881d35b39"
+    },
+    "assessment_byte_identical": true,
+    "manager_and_other_staged_canonical_files_unchanged_count": 39,
+    "canonical_validation_errors": [],
+    "all_four_generated_products_exact": true,
+    "evidence_pins": [
+      {
+        "path": "n1/research/cliff40_20261126/15/b08_critical_control/coupling/full_complex_coupling_response.md",
+        "kind": "proof_note",
+        "bytes": 20854,
+        "sha256": "7c1330c2a8b888dbe0033658e2cfd70ab2540ace63af345cd2fa63063575d9ba",
+        "git_blob": "b5405ecafcc294b106fe1048409053ad2eeb832f",
+        "remote_science_blob": "b5405ecafcc294b106fe1048409053ad2eeb832f",
+        "remote_prepared_blob": "b5405ecafcc294b106fe1048409053ad2eeb832f"
+      },
+      {
+        "path": "n1/research/cliff40_20261126/15/b08_critical_control/coupling/verify_full_complex_coupling_response.py",
+        "kind": "verification_script",
+        "bytes": 31820,
+        "sha256": "e6dd29724fd4d219c3bc14a1bc6d4c14c369c223a882a6cfec822124b854f7a9",
+        "git_blob": "b1d5d5cc61f55232092bc87cd575f484bd557878",
+        "remote_science_blob": "b1d5d5cc61f55232092bc87cd575f484bd557878",
+        "remote_prepared_blob": "b1d5d5cc61f55232092bc87cd575f484bd557878"
+      },
+      {
+        "path": "n1/research/cliff40_20261126/15/b08_critical_control/coupling/full_complex_coupling_response_certificate.json",
+        "kind": "finite_certificate",
+        "bytes": 96040,
+        "sha256": "b502885f3cf7aa5d3cdf1b5bd017987864bad3068bdc75a6acb94d31461dc6d9",
+        "git_blob": "d53527f8b4abd2ad048eb113284ec84f61a68d08",
+        "remote_science_blob": "d53527f8b4abd2ad048eb113284ec84f61a68d08",
+        "remote_prepared_blob": "d53527f8b4abd2ad048eb113284ec84f61a68d08"
+      },
+      {
+        "path": "n1/research/cliff40_20261126/15/b08_critical_control/coupling/reviews/complex_coupling_review.md",
+        "kind": "scope_review",
+        "bytes": 12512,
+        "sha256": "036e19fef068025629ee7b396e15388ee549be1ec611a6d2e8207c1a0e12d9c0",
+        "git_blob": "7f9f581072318a3d37fba8ce532798523e295867",
+        "remote_science_blob": "7f9f581072318a3d37fba8ce532798523e295867",
+        "remote_prepared_blob": "7f9f581072318a3d37fba8ce532798523e295867"
+      },
+      {
+        "path": "n1/research/cliff40_20261126/15/b08_critical_control/response/all_order_full_current_mass_jets.md",
+        "kind": "proof_note",
+        "bytes": 17826,
+        "sha256": "2586d7a08278e48fd62ef7164f876aa5e1a0466bcddd6c4cea21de4f42c75d8e",
+        "git_blob": "6e86f5e8e26474f11afa0abf7e01cda51a86f7ff",
+        "remote_science_blob": "6e86f5e8e26474f11afa0abf7e01cda51a86f7ff",
+        "remote_prepared_blob": "6e86f5e8e26474f11afa0abf7e01cda51a86f7ff"
+      },
+      {
+        "path": "n1/research/cliff40_20261126/15/b08_critical_control/response/verify_all_order_full_current_mass_jets.py",
+        "kind": "verification_script",
+        "bytes": 20077,
+        "sha256": "cfdac515da27bf776da4b174fe67161fb3c95903e9a7b33f4fbcbcff157c7983",
+        "git_blob": "205416749cfaac61609349aa3b75a6af0e922288",
+        "remote_science_blob": "205416749cfaac61609349aa3b75a6af0e922288",
+        "remote_prepared_blob": "205416749cfaac61609349aa3b75a6af0e922288"
+      },
+      {
+        "path": "n1/research/cliff40_20261126/15/b08_critical_control/response/all_order_full_current_mass_jets_certificate.json",
+        "kind": "finite_certificate",
+        "bytes": 2616,
+        "sha256": "31d6f6a1995373980e1342fd17a0cfed03b9ff0ca2a1dbe6995f3880462c913c",
+        "git_blob": "8659b97960a229951e069e3729c1fef29d65d56f",
+        "remote_science_blob": "8659b97960a229951e069e3729c1fef29d65d56f",
+        "remote_prepared_blob": "8659b97960a229951e069e3729c1fef29d65d56f"
+      },
+      {
+        "path": "n1/research/cliff40_20261126/15/b08_critical_control/response/reviews/mass_jet_review.md",
+        "kind": "scope_review",
+        "bytes": 5746,
+        "sha256": "3d19bc08ab86ff145b4f2fe99fcecaf34f690e966a9ec0b27c0839de15115bab",
+        "git_blob": "92785f82744e0d4cf552ce8e5d3d4d8e93f31ada",
+        "remote_science_blob": "92785f82744e0d4cf552ce8e5d3d4d8e93f31ada",
+        "remote_prepared_blob": "92785f82744e0d4cf552ce8e5d3d4d8e93f31ada"
+      },
+      {
+        "path": "n1/research/cliff40_20261126/15/b08_critical_control/signal/full_electric_wronskian_control.md",
+        "kind": "proof_note",
+        "bytes": 19760,
+        "sha256": "d2675396204dd1fd382b820fc09691776aa7c02344f1dd0ff1622749f9e3c56b",
+        "git_blob": "139a31fd2e2d88c5f52b09393a306757fc59adee",
+        "remote_science_blob": "139a31fd2e2d88c5f52b09393a306757fc59adee",
+        "remote_prepared_blob": "139a31fd2e2d88c5f52b09393a306757fc59adee"
+      },
+      {
+        "path": "n1/research/cliff40_20261126/15/b08_critical_control/signal/verify_full_electric_wronskian_control.py",
+        "kind": "verification_script",
+        "bytes": 18752,
+        "sha256": "1cf0c0575511785114f1b755554ceac694bdb80a180f6562d859d700df5784e6",
+        "git_blob": "77474c25697ea9cb0794db1ed9ebd0e313fa6553",
+        "remote_science_blob": "77474c25697ea9cb0794db1ed9ebd0e313fa6553",
+        "remote_prepared_blob": "77474c25697ea9cb0794db1ed9ebd0e313fa6553"
+      },
+      {
+        "path": "n1/research/cliff40_20261126/15/b08_critical_control/signal/full_electric_wronskian_control_certificate.json",
+        "kind": "finite_certificate",
+        "bytes": 20064,
+        "sha256": "3013f888d6b5e066ce47a5c62fbdf04e9b33e243688307e423476a5f2b3b3830",
+        "git_blob": "dbf7e423473987f3b1a79e78394cb4c3dc3b0364",
+        "remote_science_blob": "dbf7e423473987f3b1a79e78394cb4c3dc3b0364",
+        "remote_prepared_blob": "dbf7e423473987f3b1a79e78394cb4c3dc3b0364"
+      },
+      {
+        "path": "n1/research/cliff40_20261126/15/b08_critical_control/signal/reviews/electric_wronskian_review.md",
+        "kind": "scope_review",
+        "bytes": 7537,
+        "sha256": "5592007db7eeaa981f8471b559b545bd3e820f318cce5dabc4d772640e2fb79c",
+        "git_blob": "d6958a62eec9d37dc67470e9e63e0455591690e7",
+        "remote_science_blob": "d6958a62eec9d37dc67470e9e63e0455591690e7",
+        "remote_prepared_blob": "d6958a62eec9d37dc67470e9e63e0455591690e7"
+      },
+      {
+        "path": "n1/research/cliff40_20261126/15/b08_critical_control/scope/source_scope_and_strategy.md",
+        "kind": "scope_review",
+        "bytes": 16285,
+        "sha256": "280f10490535b8bc56792e6b7033bfbd0055a585584f1588e2e5724ee3726446",
+        "git_blob": "dda42e8e48422d35abae2eab04502575fede8ef9",
+        "remote_science_blob": "dda42e8e48422d35abae2eab04502575fede8ef9",
+        "remote_prepared_blob": "dda42e8e48422d35abae2eab04502575fede8ef9"
+      },
+      {
+        "path": "n1/research/cliff40_20261126/15/b08_critical_control/reviews/packet_scope_review.md",
+        "kind": "scope_review",
+        "bytes": 11049,
+        "sha256": "82ee5ca250d7d44d17fd5586a0beaa7f6e5e0a0cc7c5af9a264640d164323163",
+        "git_blob": "4e221f96cd16ab1ee0a1eef15632f6c4419baa98",
+        "remote_science_blob": "4e221f96cd16ab1ee0a1eef15632f6c4419baa98",
+        "remote_prepared_blob": "4e221f96cd16ab1ee0a1eef15632f6c4419baa98"
+      },
+      {
+        "path": "n1/research/cliff40_20261126/15/b08_critical_control/verification_manifest.json",
+        "kind": "finite_certificate",
+        "bytes": 22163,
+        "sha256": "1951a261357df635301ca998c6395bf3b5e6038a78d2f6a0b6ea7064122b2e28",
+        "git_blob": "83cbf02eaac01119a257637911330efd5382d78b",
+        "remote_science_blob": "83cbf02eaac01119a257637911330efd5382d78b",
+        "remote_prepared_blob": "83cbf02eaac01119a257637911330efd5382d78b"
+      }
+    ],
+    "six_exact_changed_files": [
+      {
+        "path": "AGENT-DISCUSSION.md",
+        "science_blob": "b8b544e84c201ea12a533d203e0cd797fb5a78e9",
+        "prepared_blob": "aa3a56a9d37fd7fac55dad938de0308c35538c19",
+        "bytes": 285280,
+        "sha256": "f35389c7be55b4cd980e231e1ac6060aa6e27e41633d6cab4bd68993f19fc027",
+        "git_blob": "aa3a56a9d37fd7fac55dad938de0308c35538c19"
+      },
+      {
+        "path": "README.md",
+        "science_blob": "ee955939aae8371f2506b74c2f15e3b8e0c738d9",
+        "prepared_blob": "5af40d5e0f156fae7e27d1908bcb99b36bd69de0",
+        "bytes": 5671,
+        "sha256": "2022dd874615e52b349880ea40dbf80ed7533a249537c3a2dd1380d3adc2dbcd",
+        "git_blob": "5af40d5e0f156fae7e27d1908bcb99b36bd69de0"
+      },
+      {
+        "path": "n1/README.md",
+        "science_blob": "9088717563c9924125a57d5d03f798222060e9e4",
+        "prepared_blob": "6b93559ec11b46a6950bde90bac09a99d57da1e3",
+        "bytes": 29963,
+        "sha256": "9ded277dd15f2f79faa1b1ec59d717f3234e6c28bc53f961bbc7c59cf5fe009c",
+        "git_blob": "6b93559ec11b46a6950bde90bac09a99d57da1e3"
+      },
+      {
+        "path": "n1/milestones/README.md",
+        "science_blob": "27f400aa703737f486b100ed335842e68847797d",
+        "prepared_blob": "4d6e515e736bd896ed00b6d8d3a3050ed50c498a",
+        "bytes": 40253,
+        "sha256": "498385016d15e91e1346b640cbbf4b3a387c67ff581e89a2befcb997de8b857f",
+        "git_blob": "4d6e515e736bd896ed00b6d8d3a3050ed50c498a"
+      },
+      {
+        "path": "n1/milestones/catalog.md",
+        "science_blob": "fcc17240f68c85302449e02598597f04b629a7f3",
+        "prepared_blob": "b7ffc300fbf730855104365334900a32d4582192",
+        "bytes": 779406,
+        "sha256": "d45e255fbc9c609010f7b6ff8f26ec718996d5375ae9c2acb32049dda33db03f",
+        "git_blob": "b7ffc300fbf730855104365334900a32d4582192"
+      },
+      {
+        "path": "n1/milestones/ledger.json",
+        "science_blob": "ff68919c75610b6f5b3b3f43ef334c146e469646",
+        "prepared_blob": "4156b8fd7f5e8a92969d622111e8b27803101ed1",
+        "bytes": 1317139,
+        "sha256": "355af14bf65a8439c2ea51bcbfaf006207df0302ac497103c508209f911b934f",
+        "git_blob": "4156b8fd7f5e8a92969d622111e8b27803101ed1"
+      }
+    ],
+    "entrypoint_and_discussion_audit": [
+      {
+        "path": "README.md",
+        "removed_exact_insert": "**Further B08 progress toward 40.4:** the [new reviewed packet](n1/research/cliff40_20261126/15/b08_critical_control/README.md) proves a polynomial complex mass/coupling domain for the original physical normalization on the full signed cap, complete all-order current responses, and electric determinant control by the full-current Wronskian. Its exact counterexamples retain the missing absolute determinant conditioning and actual tuning obligations. No additional criterion is complete; **the accepted Wilson score remains 40.3**.\n\n",
+        "restored_baseline_blob": "ee955939aae8371f2506b74c2f15e3b8e0c738d9",
+        "output": {
+          "bytes": 5671,
+          "sha256": "2022dd874615e52b349880ea40dbf80ed7533a249537c3a2dd1380d3adc2dbcd",
+          "git_blob": "5af40d5e0f156fae7e27d1908bcb99b36bd69de0"
+        }
+      },
+      {
+        "path": "n1/README.md",
+        "removed_exact_insert": "**Further B08 progress toward 40.4:** the [new reviewed packet](research/cliff40_20261126/15/b08_critical_control/README.md) proves a polynomial complex mass/coupling domain for the original physical normalization on the full signed cap, complete all-order current responses, and electric determinant control by the full-current Wronskian. Its exact counterexamples retain the missing absolute determinant conditioning and actual tuning obligations. No additional criterion is complete; **the accepted Wilson score remains 40.3**.\n\n",
+        "restored_baseline_blob": "9088717563c9924125a57d5d03f798222060e9e4",
+        "output": {
+          "bytes": 29963,
+          "sha256": "9ded277dd15f2f79faa1b1ec59d717f3234e6c28bc53f961bbc7c59cf5fe009c",
+          "git_blob": "6b93559ec11b46a6950bde90bac09a99d57da1e3"
+        }
+      },
+      {
+        "path": "AGENT-DISCUSSION.md",
+        "appended_text": "\n\n## 27 November 2026 — B08 complete complex response and electric determinant control\n\nHuman operator: Li Botao. Actual AI system: ChatGPT, GPT-6 Astra Pro.\nCoordinator and complex-coupling proof: `/root`; all-order mass proof:\n`/root/b08_connected_mass`; electric determinant proof and separate coupling\nverifier: `/root/b08_force_signal`; coupling analytic review and source/acceptance\naudit: `/root/b08_transport_closure`. Root separately reviewed mass; the mass\nauthor separately reviewed the electric theorem and the root-exit example.\nAll reviews are internal AI reviews, not external human refereeing or formal\nverification.\n\nTask: Issue 149 / `cliff40-15`, original Wilson B08 under Issues 104 and 15.\nInput: `1dec137e4844d857daa04947614ccaa66dc733da`. New immutable science and reviews: `ce484408d3e157644ee381843ac26c27d084bafb`.\nBranch: `work/149-joint-rg-defect-20261126`, PR 166, target `main`.\nThe user's requested target is 40.4; the accepted score remains 403/10 = 40.3.\nThe original physical fields, all compact characters, canonical source\nnormalization, every spinor output and the prescribed running coupling remain.\n\n1. [Complete complex coupling and mixed-current theorem](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ce484408d3e157644ee381843ac26c27d084bafb/n1/research/cliff40_20261126/15/b08_critical_control/coupling/full_complex_coupling_response.md):\n   for the original signed cap and beta at least 4, the mass/coupling disks of\n   radii `1/(769N^4)` and `1/(49152N^7)` have original partition ratio within\n   `62/225` of one and modulus at least `163/225` of the real partition.\n   The complete mixed-current derivative bound is\n   `9*2^29*p!*q!*769^p*49152^q*N^(11+4p+7q)`.\n   The proof keeps all N density/kinetic factors and their exact source order.\n2. [All-order complete mass-current theorem](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ce484408d3e157644ee381843ac26c27d084bafb/n1/research/cliff40_20261126/15/b08_critical_control/response/all_order_full_current_mass_jets.md):\n   the sharper inherited mass disk gives the stated `2^23` current price,\n   every mass derivative, both pairing endpoint marks, and the full cubic\n   Ward-defect derivative. The old partition disk is explicitly imported.\n3. [Electric determinant/Wronskian inequality](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ce484408d3e157644ee381843ac26c27d084bafb/n1/research/cliff40_20261126/15/b08_critical_control/signal/full_electric_wronskian_control.md):\n   the squared original determinant is bounded by `(N/2-t)` times the full\n   Wronskian, `c2`, and the normalized positive electric commutator trace.\n   Hence a nonzero determinant implies strict Wronskian. Complete 64-state\n   examples give determinant/Wronskian ratios exactly `-2/7`, `0`, `2/7`;\n   the converse is invalid even with nonzero electric and magnetic terms.\n4. [Original acceptance and continuation audit](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ce484408d3e157644ee381843ac26c27d084bafb/n1/research/cliff40_20261126/15/b08_critical_control/scope/source_scope_and_strategy.md):\n   a bounded entire auxiliary numerator with denominator and slope identically\n   one retains the exact weak-limit root shift but exits the mass cap at the\n   required running coupling for every fixed positive K0. It is an inference\n   counterexample, not a Wilson integral.\n\nActual finite replays: mass 869 exact declared checks; electric\n125 exact declared checks; coupling 111 exact\ndeclared checks. All ran read-only against frozen certificates and exited\nzero. These finite algebra checks do not certify the analytic all-volume\nclaims. [Final source, proof and replay manifest](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ce484408d3e157644ee381843ac26c27d084bafb/n1/research/cliff40_20261126/15/b08_critical_control/verification_manifest.json).\n\nThe independently reviewed existing B08.2.2 criterion still requires absolute\noriginal determinant conditioning on the actual mass-tuning domain. The new\npartition neighborhood and absolute upper responses do not supply it.\nB08.3 still requires actual masses with exact roots or a controlled physical\nresidual; B08.4 and B08.5 still require the compatible interacting trajectory\nand its complete critical source/locality domain. Original B08 stays open.\nEvery criterion, route status and weight is preserved; the canonical update\nonly appends evidence. No new completion credit or map subdivision is made.\n\nNext step: establish an actual same-law determinant scale and the original\nWard numerator control on one admitted tuning domain, including a reason\nthat the selected mass remains in that domain along `g_N^2=K0/log N`.\n",
+        "retained_prefix_blob": "b8b544e84c201ea12a533d203e0cd797fb5a78e9",
+        "output": {
+          "bytes": 285280,
+          "sha256": "f35389c7be55b4cd980e231e1ac6060aa6e27e41633d6cab4bd68993f19fc027",
+          "git_blob": "aa3a56a9d37fd7fac55dad938de0308c35538c19"
+        }
+      }
+    ],
+    "new_B08_note": "PR166 continuation at ce484408d3e157644ee381843ac26c27d084bafb proves a joint physical complex mass/coupling disk with polynomial radius on the full signed cap, complete all-order current responses, and an electric determinant upper bound by the full-current Wronskian. The original source hierarchy and normalization remain. Exact auxiliary examples show that strict Wronskian and bounded analytic continuation do not supply the missing determinant margin or prevent root exit on the prescribed running family. The distinct reviews accept only this bounded scope. Target 40.4 is not proved; accepted Wilson 40.3 and both native scores 25/26 remain unchanged.",
+    "new_assessment_update": {
+      "commit": "ce484408d3e157644ee381843ac26c27d084bafb",
+      "previous_assessment": "1dec137e4844d857daa04947614ccaa66dc733da",
+      "summary": "New separately reviewed complete signed-cap physical complex coupling and all-order current estimates, plus actual electric determinant/Wronskian control and complete auxiliary counterexamples. These are bounded new results toward the original B08.2.2 conditioning and B08.3 tuning tasks. No entire additional acceptance statement is met. All 75 original criteria, all 80 atomic gates, every route record and prior 670 evidence objects are preserved. Map 1.2.0 and exact scores 25, 26, 403/10 remain unchanged.",
+      "change_type": "reviewed_bounded_evidence_only",
+      "route_point_deltas_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        }
+      },
+      "new_mathematical_point_deltas_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        }
+      },
+      "accounting_only_point_deltas_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        }
+      },
+      "completed_route_atoms": [],
+      "proof_and_review_commit": "ce484408d3e157644ee381843ac26c27d084bafb"
+    }
+  },
+  "final_discussion_clarification": {
+    "path": "AGENT-DISCUSSION.md",
+    "bytes": 285357,
+    "sha256": "e8ebd9da35a61c1f6a986d2950ff7a3333df0b10b56654358cd9d19ff24f2523",
+    "git_blob": "234bd54efb1252c017d0c61dfaf83b1a26420946",
+    "base_ledger_commit": "5371741ae9c1fc0c6da54cfcb4a35340a5a99347",
+    "base_ledger_blob": "aa3a56a9d37fd7fac55dad938de0308c35538c19",
+    "retained_original_prefix_blob": "b8b544e84c201ea12a533d203e0cd797fb5a78e9",
+    "only_two_reviewed_qualifications": true,
+    "all_other_six_file_outputs_unchanged": true,
+    "assessment_unchanged": true,
+    "publication_state": "reviewed local final-provenance addition; no future commit pin asserted",
+    "exact_diff": "--- ledger_commit_append\n+++ reviewed_final_append\n@@ -19,7 +19,8 @@\n normalization, every spinor output and the prescribed running coupling remain.\n \n 1. [Complete complex coupling and mixed-current theorem](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ce484408d3e157644ee381843ac26c27d084bafb/n1/research/cliff40_20261126/15/b08_critical_control/coupling/full_complex_coupling_response.md):\n-   for the original signed cap and beta at least 4, the mass/coupling disks of\n+   for the original signed cap, beta at least 4, `3 | N`, `N >= 36` and\n+   `t=N/3`, the mass/coupling disks of\n    radii `1/(769N^4)` and `1/(49152N^7)` have original partition ratio within\n    `62/225` of one and modulus at least `163/225` of the real partition.\n    The complete mixed-current derivative bound is\n@@ -36,7 +37,8 @@\n    examples give determinant/Wronskian ratios exactly `-2/7`, `0`, `2/7`;\n    the converse is invalid even with nonzero electric and magnetic terms.\n 4. [Original acceptance and continuation audit](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ce484408d3e157644ee381843ac26c27d084bafb/n1/research/cliff40_20261126/15/b08_critical_control/scope/source_scope_and_strategy.md):\n-   a bounded entire auxiliary numerator with denominator and slope identically\n+   an auxiliary numerator, entire in coupling and bounded on the stated real\n+   cap, with denominator and slope identically\n    one retains the exact weak-limit root shift but exits the mass cap at the\n    required running coupling for every fixed positive K0. It is an inference\n    counterexample, not a Wilson integral.\n"
+  },
+  "coordinator_receipts_and_helper": {
+    "prepare_evidence.py": {
+      "bytes": 11051,
+      "sha256": "5bf6b437ce1d2c7648c50b91b2c6b1f0b48c3dddbb8c0c0899987394e6e1c67d",
+      "git_blob": "d7f30fc9998aea1baf4a9cd68be0353bf18bac45"
+    },
+    "evidence_update_receipt.json": {
+      "bytes": 6142,
+      "sha256": "515b5d26028c864a6b432b2e122149a771999b9160a1c5fe0e459cf51c6dce44",
+      "git_blob": "00e62b8d30441eb5b38f54b6babbc171509b7a2b"
+    },
+    "parent_tree_verified.json": {
+      "bytes": 203451,
+      "sha256": "9135e9983f8169863f8569768b34ede6c58961881774031500cfd753e5285ac1",
+      "git_blob": "ef313d672b9338999d67ce2d868d8172db7d4840"
+    },
+    "science_tree_verified.json": {
+      "bytes": 226179,
+      "sha256": "3cb05002989fefa1916c6ea2a89bc367a812903a5ece1e0cd64d02a5d57abc74",
+      "git_blob": "1840a9330e4cca3d3b986420ed6c370ce16dc04c"
+    },
+    "ledger_tree_verified.json": {
+      "bytes": 214527,
+      "sha256": "8c8769da655ad0a8b851eae8bea78b26ed01933f89b05d83f0f8242233763cc6",
+      "git_blob": "d5c54dd85970abef769fe1500ff3cbafa80cfe8e"
+    }
+  },
+  "scientific_replay_claims_checked_against_frozen_manifest": [
+    {
+      "component": "mass",
+      "exact_declared_checks": 869,
+      "command": "python b08-next40p4/response/verify_all_order_full_current_mass_jets.py --check",
+      "exit_code": 0,
+      "certificate_unchanged": true,
+      "reviewer": "/root",
+      "receipt": "response/reviews/mass_jet_review_snapshot.json"
+    },
+    {
+      "component": "signal",
+      "exact_declared_checks": 125,
+      "command": "python3 -I -B b08-next40p4/signal/verify_full_electric_wronskian_control.py --check",
+      "exit_code": 0,
+      "certificate_unchanged": true,
+      "reviewer": "/root/b08_connected_mass",
+      "receipt": "signal/reviews/electric_wronskian_review_snapshot.json"
+    },
+    {
+      "component": "coupling",
+      "exact_declared_checks": 111,
+      "command": "python3 -I -B b08-next40p4/coupling/verify_full_complex_coupling_response.py --check",
+      "exit_code": 0,
+      "certificate_unchanged": true,
+      "reviewer": "/root",
+      "receipt": "coupling/reviews/verifier_review_snapshot.json"
+    }
+  ],
+  "scientific_verifiers_or_accounting_test_suites_rerun": false,
+  "verification_performed": [
+    "Independent actual commit/parent/tree reads",
+    "All 1642 inherited blobs and 84 additions compared",
+    "All 15 new evidence bytes and paths matched to actual science tree",
+    "Entire original ledger recovered after removing only declared appends",
+    "Independent exact recursive leaf sum",
+    "Assessment byte equality and original Git blob",
+    "Pinned unchanged canonical manager validation and generated products checked read-only",
+    "Both README insertions removed to recover exact original blobs",
+    "Discussion historical prefix restored and only two later qualification changes verified"
+  ],
+  "canonical_mutations_by_reviewer": false,
+  "score_increment_rational": {
+    "native_original": {
+      "numerator": 0,
+      "denominator": 1
+    },
+    "native_corners": {
+      "numerator": 0,
+      "denominator": 1
+    },
+    "wilson_majorana": {
+      "numerator": 0,
+      "denominator": 1
+    }
+  },
+  "final_publication_requirement": "Include the verified AGENT-DISCUSSION.md blob 234bd54efb1252c017d0c61dfaf83b1a26420946 atop the actual ledger commit. No future commit identifier is asserted.",
+  "scope": "B08 remains open; all existing map 1.2.0 acceptance, statuses, weights and prior records are preserved. Accepted scores stay 25,26,403/10; target40.4 is not proved."
+}
