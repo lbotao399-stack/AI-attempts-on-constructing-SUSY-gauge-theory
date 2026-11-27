@@ -1,0 +1,15 @@
+{
+  "free_Pf_lower": "10^4700",
+  "abs_partition_upper": "10^4132",
+  "sharp_Haar_refresh_minorization_upper": "10^-568",
+  "raw_proposal_diagnostics": {
+    "8": {
+      "proposal_mean": "1/8",
+      "no_proposal_probability": 0.8816264350298333
+    },
+    "32": {
+      "proposal_mean": "1/2",
+      "no_proposal_probability": 0.6041411459616928
+    }
+  }
+}

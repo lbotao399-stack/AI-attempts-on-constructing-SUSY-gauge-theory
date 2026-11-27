@@ -1,0 +1,134 @@
+{
+  "blob": "255a915ed4e4f3d0443c83a619596054cf137558",
+  "groups": [
+    {
+      "beta": 4,
+      "m_base": "-0.00019290123456790122",
+      "reason": "different beta",
+      "seeds": [
+        720000,
+        720001,
+        720016,
+        720017,
+        720032,
+        720033,
+        720048,
+        720049
+      ],
+      "selected": false
+    },
+    {
+      "beta": 4,
+      "m_base": "-0.5",
+      "reason": "different beta and base mass; no cap target",
+      "seeds": [
+        720004,
+        720005,
+        720020,
+        720021,
+        720036,
+        720037,
+        720052,
+        720053
+      ],
+      "selected": false
+    },
+    {
+      "beta": 4,
+      "m_base": "-0.75",
+      "reason": "different beta and base mass; no cap target",
+      "seeds": [
+        720008,
+        720009,
+        720024,
+        720025,
+        720040,
+        720041,
+        720056,
+        720057
+      ],
+      "selected": false
+    },
+    {
+      "beta": 4,
+      "m_base": "-1.0",
+      "reason": "different beta and base mass; no cap target",
+      "seeds": [
+        720012,
+        720013,
+        720028,
+        720029,
+        720044,
+        720045,
+        720060,
+        720061
+      ],
+      "selected": false
+    },
+    {
+      "beta": 8,
+      "m_base": "-0.00019290123456790122",
+      "reason": "exact protocol",
+      "seeds": [
+        720002,
+        720003,
+        720018,
+        720019,
+        720034,
+        720035,
+        720050,
+        720051
+      ],
+      "selected": true
+    },
+    {
+      "beta": 8,
+      "m_base": "-0.25",
+      "reason": "different base mass and no cap target",
+      "seeds": [
+        720006,
+        720007,
+        720022,
+        720023,
+        720038,
+        720039,
+        720054,
+        720055
+      ],
+      "selected": false
+    },
+    {
+      "beta": 8,
+      "m_base": "-0.375",
+      "reason": "different base mass and no cap target",
+      "seeds": [
+        720010,
+        720011,
+        720026,
+        720027,
+        720042,
+        720043,
+        720058,
+        720059
+      ],
+      "selected": false
+    },
+    {
+      "beta": 8,
+      "m_base": "-0.5",
+      "reason": "different base mass and no cap target",
+      "seeds": [
+        720014,
+        720015,
+        720030,
+        720031,
+        720046,
+        720047,
+        720062,
+        720063
+      ],
+      "selected": false
+    }
+  ],
+  "sha256": "022f2d3b67d24305f4e997787d1d562782e800c046acc57e4837ca64a23ce809"
+}

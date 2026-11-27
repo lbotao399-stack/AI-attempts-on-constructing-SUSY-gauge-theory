@@ -1,0 +1,24 @@
+{
+  "scope": "fixed bare native ABS target; no samples",
+  "haar": "1e-14297",
+  "m": [
+    "-1/65536",
+    "0",
+    "1/65536"
+  ],
+  "caps": {
+    "B": {
+      "H": "706000000/7",
+      "clipping_bias": "1e-12"
+    },
+    "J2_or_J3": {
+      "H": "2822000000/7",
+      "clipping_bias": "1e-11"
+    },
+    "A": {
+      "H": "2444000000/7",
+      "clipping_bias": "1e-11"
+    }
+  },
+  "interval_fixtures": "2 PASS"
+}
