@@ -1,0 +1,19 @@
+PASS exact six-source polarization, spin Gram blocks, and nonzero reflected anti rail
+PASS matched projection, strict separate-Cauchy counterexample, singular/regular Schur and scaling
+PASS shared same Z, six coefficients, spin/flavour twists, electric adjoint and reversed probe checks
+PASS exact S3 charge counts and genuine labeled external centralizer countercontrol
+degree 8 uniform two-leaf relative Jordan error 0.001941781927614796
+degree 9 uniform two-leaf relative Jordan error 0.0001734895624404553
+degree 10 uniform two-leaf relative Jordan error 1.2844215599894342e-05
+degree 11 uniform two-leaf relative Jordan error 8.003776950429502e-07
+degree 12 uniform two-leaf relative Jordan error 4.254394070044484e-08
+degree 13 uniform two-leaf relative Jordan error 1.951342502098069e-09
+PASS exact root/leaf degree and signed remainder budget; true leaf σ range -0.7070467454825776 -0.7070467454660719
+check.py: OK
+README.md: OK
+receipt.json: OK
+check.py: OK
+README.md: OK
+receipt.json: OK
+
+PASS source block receipt including negative cases; C14 original AP relative heat; C15 transverse charge; E07 exact arithmetic and independent 3885 signed axial leaf eliminations.

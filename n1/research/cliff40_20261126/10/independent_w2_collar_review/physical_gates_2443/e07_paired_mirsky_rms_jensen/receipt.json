@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "same_law_Zplus_lower": "1e-8731",
+  "prior": "1e-9065",
+  "improvement_decades": 334,
+  "certified_pairs": 7680,
+  "paired_rms_upper": "418917/1000000",
+  "cap_integral_ceiling_even_with_perfect_spectral_control": "1e-6075",
+  "negative_upper": "1e-780"
+}

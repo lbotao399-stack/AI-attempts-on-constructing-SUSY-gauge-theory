@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "mass_cap": "353/1620000",
+  "positive_partition_strict_lower": "1e-9065",
+  "prior": "1e-9254",
+  "improvement_decades": 189,
+  "mirsky_bad_pair_cap": 3109,
+  "low_free_pair_count": 12,
+  "proved_improved_pairs": 4655,
+  "threshold": "17/20",
+  "per_pair_gain": "11/10",
+  "jensen_exponent": 879
+}

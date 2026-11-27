@@ -1,0 +1,33 @@
+{
+  "scope": "true fixed original magnetic path and analytic full-T number-charge obstruction, no interacting commutator recovery",
+  "pins": {
+    "current.md": "4b5a941cc7548e8b244b2679e7d980d17f0ef4074dd65ede4ad51128a52b771e",
+    "boundary.md": "4c9edde331c89a889dc235e0963b2a290614afae04bac08ee0ce5c687c359a0b",
+    "compat.md": "7f19453568c437c36a0aaac38290764ddd7e4c3f5772f10f05c30b27b151ae7a"
+  },
+  "field_stencil_check_N": 4,
+  "field_native_clover12_color3": "2",
+  "exact_gauss_top_pair_hole_norm2_at_N36": 209952,
+  "exact_gauss_top_number_commutator_density_two_hole_norm2_N36": 839808,
+  "physical_transfer_signed_overlap_prefix": "-2 lambda0^(B/2) (lambda2 lambda0^(B-1))^(1/2) \u00b7 (9 V_s/2) \u222bv(U)dU",
+  "fixed_path_neutral_zero_mode_masses": [
+    {
+      "m": "-1/20155392",
+      "contact": "8187921733900334441471/18953525353286467584",
+      "squared_path_gap": "16375843874040455245823/165030796775848568738751184896",
+      "necessary_frozen_Q_element_abs": 4353564563.999997
+    },
+    {
+      "m": "0",
+      "contact": "432",
+      "squared_path_gap": "0",
+      "necessary_frozen_Q_element_abs": null
+    },
+    {
+      "m": "1/20155392",
+      "contact": "8187924171339294483457/18953525353286467584",
+      "squared_path_gap": "-16375847936438721982465/165030796775848568738751184896",
+      "necessary_frozen_Q_element_abs": 4353564779.999997
+    }
+  ]
+}

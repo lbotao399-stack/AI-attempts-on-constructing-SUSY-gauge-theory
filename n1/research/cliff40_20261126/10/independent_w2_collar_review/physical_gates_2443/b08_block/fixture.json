@@ -1,0 +1,117 @@
+{
+  "manifest": {
+    "kind": "fixture",
+    "pins": {
+      "ward_blob": "6ba66af49d6d1b7c92b030c2ca137bc2cb092a71",
+      "stage41_sha256": "aa2a8bceea2a7e4cd742820abcd86bb15d84f74126b8be89b7c3e31b9524c53a",
+      "stage25_sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    "words": {
+      "boundary": "temporal_AP_spatial_P",
+      "phase": "original_oriented_Majorana_Berezin",
+      "projection": "tr_CG_and_tr_Cgamma0G",
+      "physical_trace": "Gauss_ordinary_trace",
+      "source": "chi=E+M",
+      "magnetic_order": "canonical_one_slice_TBT",
+      "electric_order": "two_full_steps_original_temporal_halves_CAR_rows_original_order",
+      "electric_adjoint": "reverse_conjugate_complete_electric_tape_no_magnetic_alias",
+      "separated": "complete_separated_marks_no_shared_boundary"
+    },
+    "mq_native_bare": "0",
+    "beta_native": "8",
+    "Z": "500000000000000000000000000000000001/500000000000000000000000000000000000",
+    "source_origin": 0,
+    "sink_center": 12,
+    "width": 2,
+    "Nt": 36,
+    "normalization": "sum_sum_divide_Vs_once",
+    "Vs": 216,
+    "artifacts": {
+      "transfer_hash": "b8b20d4058d030b961f3161fd1093f746cc1ad2e6c8023ea3ea6f6b5439f556d",
+      "normalizer_hash": "544b630db4ae31b2965d272b869b66fe783661b2e6ba46c96eeff2784b7917bd",
+      "CAR_tape_hash": "46284e23526a1681756bb7ca9c59b38f3c07732da4a29470c8a2be6020ff1240",
+      "E_hash": "553f0c90592b7986b543aad24b148317c5389457f131432c39a2e06326caaeb7",
+      "Eadj_hash": "5edfff4c3d0f8f2a47f6aba159fcfa910b8eab5433126b3664518fec1d106e38",
+      "M_hash": "e68159599b32e4643271cadd539262175428654ce7bba7a5a3ccf2f3bee7b221",
+      "Madj_hash": "f584e60d13af45b430ec43e56f567df2ce397abc1b083a6e6152af01311d6f10",
+      "mask_hash": "e994df1e4765f68104bc2de6138655732e26d699495ee1bf05e444020d281bad",
+      "mask_transpose_hash": "df864f638373c1fbe92ae6b6950dfc76754b33e5a1acfb0e6ba2828d54ac2f4d",
+      "producer_trace_hash": "3912ca3fb963974f0a66cd80a5eea8e707398e8bdc6939df76c7d9158dbfe824"
+    },
+    "block_payload_hash": "d45453e12babe868e83d00b879806587d99c3894b6208836e2d8b2eb403495f2"
+  },
+  "blocks": [
+    {
+      "binding": "53374d801b7097731d7febf9192548475afc3aea842d2fa645cbc0f0f8706d77",
+      "k_l": [
+        11,
+        21
+      ],
+      "mask": "e994df1e4765f68104bc2de6138655732e26d699495ee1bf05e444020d281bad",
+      "I": [
+        "0",
+        "0",
+        "3750000000375000000000000/166666666666666666666666666666666667"
+      ],
+      "gamma0": [
+        "0",
+        "0",
+        "3749999999625000000000000/166666666666666666666666666666666667"
+      ]
+    },
+    {
+      "binding": "53374d801b7097731d7febf9192548475afc3aea842d2fa645cbc0f0f8706d77",
+      "k_l": [
+        9,
+        23
+      ],
+      "mask": "e994df1e4765f68104bc2de6138655732e26d699495ee1bf05e444020d281bad",
+      "I": [
+        "0",
+        "0",
+        "375000000000003750000000000/166666666666666666666666666666666667"
+      ],
+      "gamma0": [
+        "0",
+        "0",
+        "374999999999996250000000000/166666666666666666666666666666666667"
+      ]
+    },
+    {
+      "binding": "53374d801b7097731d7febf9192548475afc3aea842d2fa645cbc0f0f8706d77",
+      "k_l": [
+        21,
+        11
+      ],
+      "mask": "df864f638373c1fbe92ae6b6950dfc76754b33e5a1acfb0e6ba2828d54ac2f4d",
+      "I": [
+        "0",
+        "0",
+        "3750000000375000000000000/166666666666666666666666666666666667"
+      ],
+      "gamma0": [
+        "0",
+        "0",
+        "-3749999999625000000000000/166666666666666666666666666666666667"
+      ]
+    },
+    {
+      "binding": "53374d801b7097731d7febf9192548475afc3aea842d2fa645cbc0f0f8706d77",
+      "k_l": [
+        23,
+        9
+      ],
+      "mask": "df864f638373c1fbe92ae6b6950dfc76754b33e5a1acfb0e6ba2828d54ac2f4d",
+      "I": [
+        "0",
+        "0",
+        "375000000000003750000000000/166666666666666666666666666666666667"
+      ],
+      "gamma0": [
+        "0",
+        "0",
+        "-374999999999996250000000000/166666666666666666666666666666666667"
+      ]
+    }
+  ]
+}

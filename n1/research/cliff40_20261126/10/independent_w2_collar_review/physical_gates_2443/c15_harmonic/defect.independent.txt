@@ -1,0 +1,4 @@
+0 7.62946001537507e-06
+1 7.27601620973586e-12
+2 3.0839771103309213e-18
+PASS nonflat external defect bounds, native independent two exterior fibers, strict charge remainder and cylinder probability

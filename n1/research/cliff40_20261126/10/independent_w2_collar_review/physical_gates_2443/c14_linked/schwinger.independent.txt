@@ -1,0 +1,3 @@
+native beta8 Casimir one-cut polynomial point upper 24, noncentral w=3/5 value -664/25
+native beta8 second-Casimir Bernstein upper 4388.765504 <4390
+first derivative heat-side CAR row leaf upper relative to original AP Z 126

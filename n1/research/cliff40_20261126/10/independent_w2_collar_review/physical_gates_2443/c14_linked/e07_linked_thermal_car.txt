@@ -1,0 +1,4 @@
+native physical plaquette highest weight 2 heat eigen 0.1214822149972935 uncompensated two-sided relative norm sq 1/8
+native physical plaquette highest weight 4 heat eigen 0.0020936441851016844 uncompensated two-sided relative norm sq 3/8
+native physical plaquette highest weight 20 heat eigen 3.7684904027643375e-38 uncompensated two-sided relative norm sq 55/8
+native physical plaquette highest weight 64 heat eigen 7.637717017848934e-218 uncompensated two-sided relative norm sq 66

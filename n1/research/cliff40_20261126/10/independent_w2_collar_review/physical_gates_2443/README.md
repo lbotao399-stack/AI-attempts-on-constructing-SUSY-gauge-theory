@@ -1,0 +1,7 @@
+# An original finite signed denominator certificate, 2026-11-28 00:43 UTC+08
+
+**E07**: same original β8, N6, AP odd-screw, (-353/1620000\le m\le0). The positive-part lower (Z_+>10^{-8731}) and the matching Fubini/normalizer-phase negative tail (Z_-<10^{-9313}) prove (Z_{signed}>10^{-8732}) and (Z_-/Z_{signed}<10^{-581}). On the same finite bare chart, a normalized linear mark with a pinned source nuclear-norm upper bound C differs under signed vs absolute weights by < C·10^-573. No nonlinear Ward-root, coupled composite limit, physical tuning, or continuum conclusion. The independent phase audit checks the 1295-link axial tree and all 3885 ±1 circle leaves through the actual screw and AP seam, separate from the original interval receipt.
+
+**Other independent replays:** B08 genuine CAR charge is not conserved; native zero-gap magnetic creation contact rejects a pointwise division-by-gap argument. Joint positive and negative oriented source trace blocks have a validated one-receipt schema, not measured N36 spectra. C14 original AP m=0 matched heat-output normalized Casimir moments bound a genuine leaf relatively, but do not reorder the interior source. C15 with an aligned true root chart gains exact charge sparsity and strictly bounded small transverse input; its demonstrated narrow input class does not cover ambient. C16 true 14-factor frustrated native m4 conditional crosses the universal block transport bound; classwise overlap route remains possible.
+
+All finite results independently replayed. No GPU, N6 factor, or accepted rubric score revision.

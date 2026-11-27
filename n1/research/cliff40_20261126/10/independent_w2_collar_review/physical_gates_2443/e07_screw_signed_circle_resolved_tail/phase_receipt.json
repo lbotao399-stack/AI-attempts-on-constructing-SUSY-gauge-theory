@@ -1,0 +1,11 @@
+{
+  "label": "N6 odd screw AP original signed normalizer",
+  "axial_tree_links": 1295,
+  "unit_phase_eliminations_by_axis": [
+    3455,
+    395,
+    35
+  ],
+  "total": 3885,
+  "fixed_plaquette_offsets_irrelevant": true
+}
