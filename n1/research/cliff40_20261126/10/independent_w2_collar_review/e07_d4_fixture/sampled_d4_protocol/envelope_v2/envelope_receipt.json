@@ -1,0 +1,25 @@
+{
+  "exact_tests": "PASS",
+  "fields": [
+    {
+      "W0_over_W1": 0.49507089688322864,
+      "field_sha256": "f7a056187d743f700d4fce30ff0b82ab2c629274a70b43a2245f6d64ed4a1ae6",
+      "max_abs_D4_over_W1": 0.1867954422280135,
+      "max_abs_J_over_W1": 0.35831314531254904,
+      "seed": 173
+    },
+    {
+      "W0_over_W1": 0.7122922255362045,
+      "field_sha256": "780f1b85f9171c9415b54a348c96c5c023298bb1527f555101ac827e80ba8370",
+      "max_abs_D4_over_W1": 0.17955216979888128,
+      "max_abs_J_over_W1": 0.35829598314307126,
+      "seed": 174
+    }
+  ],
+  "native_log_delta": {
+    "haar": 97.38922646462561,
+    "wilson": -0.08323925534386944
+  },
+  "scope": "two finite native deterministic fields; exact cofactor algebra fixture separate; no chain",
+  "upstream": "9862aa2a5fe6493ebf35960501100dab6570dc5f"
+}

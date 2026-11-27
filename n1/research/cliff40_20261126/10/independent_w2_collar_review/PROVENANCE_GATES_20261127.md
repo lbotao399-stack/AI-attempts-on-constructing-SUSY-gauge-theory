@@ -24,3 +24,11 @@ per history. Uses synthetic values on original path geometries, allowing
 exact 20 response recomputations; tested seed/path/denominator/independent
 normalizer/width mismatches. Matching declared metadata alone is not
 acceptable provenance. No physical response or score recorded.
+
+**Axis binding correction:** use the later
+`c16_native_projector/check_score_tape_axis_binding.py` for the
+coarse-angle synthetic replay. The original fixture validator alone
+did not check score-axis semantics or physical SU(2) trace-pair bounds.
+Even a trusted externally pinned header must declare which variables
+are held fixed. The negative cases here do not validate any actual
+signed histories.

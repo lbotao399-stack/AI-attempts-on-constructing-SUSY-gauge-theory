@@ -1,0 +1,57 @@
+{
+  "protocol": "phase-cofactor-envelope-v2",
+  "legacy": {
+    "kind": "bounded_ward",
+    "law": "q0=e^-betaS W0/Z0",
+    "archive": "legacy packet unchanged in legacy mode; no conversion of prior archived side rows"
+  },
+  "extended": {
+    "kind": "bounded_ward_d4_cofactor_v2",
+    "law": "q1=e^-betaS W1/Z1",
+    "pf_zero": "evaluate signed polynomial with anchored Pf orientation; no clamp/drop",
+    "weights": "signed original targets divided by W1",
+    "base_ratios": "W0_over_W1",
+    "raw_shape": [
+      3,
+      2,
+      3,
+      2
+    ],
+    "mass_axis": "ordered exact rational masses",
+    "cuts": "ordered native adjacent actual times",
+    "probes": [
+      "E",
+      "B",
+      "full"
+    ],
+    "projectors": [
+      "C",
+      "Cgamma0"
+    ],
+    "required": [
+      "kind",
+      "protocol_sha256",
+      "anchor_sha256",
+      "field_sha256",
+      "exact_beta",
+      "exact_masses",
+      "old_log_W0",
+      "log_W1",
+      "W0_over_W1",
+      "signed_pf_over_W1",
+      "signed_legacy_over_W1",
+      "signed_canonical_J_over_W1",
+      "signed_D4_over_W1",
+      "proposal",
+      "accepted",
+      "step",
+      "same_kernel_sha256"
+    ],
+    "zero_W0": "old_log_W0=null and W0_over_W1=0; never JSON Infinity",
+    "zero_W1": "no target mass; reject trial, do not emit retained sample; initialization fail closed"
+  },
+  "same_law_only": "new streams do not append to or merge with legacy uncorrected streams",
+  "baseline": {
+    "anchor": "same raw gauge field, native piece/sign and source support exact; no ratio sample if denominator enclosure contains zero"
+  }
+}
