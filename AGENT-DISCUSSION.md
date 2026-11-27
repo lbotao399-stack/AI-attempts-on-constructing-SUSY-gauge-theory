@@ -3445,3 +3445,54 @@ remain the identical blob efe7d86769937538b82d1cd830a215503d104969.
 Map 1.3.0 retains Wilson 1008/25=40.32 and native 25/26. Requested 40.33 is not
 established. Actual tuned-domain normalization/conditioning, the original
 physical Ward residual and a compatible interacting trajectory remain open.
+
+
+## 2026-11-27 — Full kinetic normalization, sharp thermal heat bound and complete clover current
+
+Human operator: Li Botao. Coordinator: ChatGPT, GPT-6 Astra Pro, `/root`.
+Existing Issue149 / cliff40-15, original Wilson B08/C14. All prior discussion,
+task ownership and source conventions remain. Component author/reviewer
+attribution and shared contributions are in the [frozen packet](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f40e1a042583e055d7984f66e99c9099a55288df/n1/research/cliff40_20261126/15/b08_kinetic_normalization/README.md).
+
+Every mixed coefficient of the complete kinetic/source Pfaffian interpolation
+is nonnegative. Its value at z=-1,t=0 is the original signed vacuum, and at
+z=1 it is the positive kinetic comparison. The normalized vacuum cost is
+exactly (even+odd)/(even-odd) for the fully gauge-integrated kinetic coefficient
+sums. The actual-domain balance and the complete positive source costs remain
+unproved; the original physical partition is never replaced. A full compatible
+auxiliary twelve-coordinate example has trace correction 8|m| but cost at least 1/m^2.
+
+The original thermal SO(3) holonomy gives the sharp heat supremum: four
+times the cube of the scalar periodic heat trace, multiplied by twice that
+periodic trace plus the scalar antiperiodic trace. The full sums appear in
+the proof. The ninth complete kinetic eigenvalue exceeds 1/(36864N^2), with every
+lowest mode retained. On -1/(36864N^2)<=m<0 the full interpolation has degree
+at most four and the exact full correction-trace supremum is 16|m|. This is
+a degree/trace tube, not a bounded physical normalization tube. The general
+heat count concerns fixed-background vacuum zeros, never integrated Ward roots.
+
+An explicitly specified original thermal Wilson field has exactly four zero
+modes at bare zero mass, all saturated by the four original clover-current
+outputs. Its exact m^2 times source/vacuum residue is 4096/(625N^8). All clovers
+and thermal signs are evaluated. The complete kernel dimensions are 0, 4 or 8;
+dimension eight forces all original clovers to vanish. Consequently every
+degree 2k coefficient of a fixed-field complete pure-current source family has
+mass pole at most min(k,2). The bound is sharp and has no gauge-uniform constant
+or unproved exchange with the physical gauge integral.
+
+Four primary programs passed 123 declared grouped exact checks (24+41+33+25),
+including all 4096 source subsets and full 972/976 row physical/augmented matrices.
+Those sizes and distinct replays are not additional checks. Separate internal
+AI reviews accept only the stated analytic scopes; no external human refereeing
+or formal verification is asserted. The thermal heat theorem imports the
+explicitly cited finite Hermitian Golden--Thompson trace inequality only where
+used, with its hypotheses checked.
+
+Actual science: f40e1a042583e055d7984f66e99c9099a55288df. Evidence ledger: 6b86b9c1a9034e12a5cede2a4168a7097d697cc6.
+All 741previous evidence objects and 252 route records remain; 12 scoped references
+are appended. The old ledger reconstructs exactly by reversing those additions
+and the declared evidence pin refresh. Both assessment copies retain blob
+efe7d86769937538b82d1cd830a215503d104969. Map 1.3.0 Wilson 1008/25=40.32 and native 25/26 remain.
+Requested 40.33 is not established. Original B08 remains open: actual tuned-domain
+normalization/conditioning, sufficient original physical Ward residual and a
+compatible interacting trajectory are still missing.

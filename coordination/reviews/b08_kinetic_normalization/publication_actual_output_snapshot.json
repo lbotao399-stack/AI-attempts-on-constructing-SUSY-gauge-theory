@@ -1,0 +1,533 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-11-27 16:44:14 UTC",
+  "reviewer": "/root/normalization_research",
+  "human_operator": "Li Botao",
+  "actual_ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "review_type": "Read-only actual immutable GitHub output audit",
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "input_commit": "2ff35ee69e7c133c65a9efdfd465145e667ff2aa",
+  "input_tree": "aebfcb67107daee5ca2e6eb0834bb2410a7074d7",
+  "science_commit": {
+    "sha": "f40e1a042583e055d7984f66e99c9099a55288df",
+    "tree": "35ac0140568532b47fc5b0a5ab43b03ff90934f4",
+    "parent": "2ff35ee69e7c133c65a9efdfd465145e667ff2aa"
+  },
+  "evidence_commit": {
+    "sha": "6b86b9c1a9034e12a5cede2a4168a7097d697cc6",
+    "tree": "385969ad8f8b4bd5374c01101d8845549e127bd2",
+    "parent": "f40e1a042583e055d7984f66e99c9099a55288df"
+  },
+  "method": [
+    "Fresh GitHub GETs of both actual commit objects and untruncated recursive input, science and evidence trees.",
+    "Fresh file reads for all 45 science blobs, compared byte for byte with the frozen local packet.",
+    "Fresh reads of the five changed evidence files and both assessment files; the two large ledger files were read through Git blob endpoints after Contents returned empty content.",
+    "Both complete 2041-entry local tree receipt maps and both expected change maps compared with freshly returned remote trees.",
+    "Manifest, scope snapshot, source pins, certificate counts and byte-identical replay pins checked against actual science contents and preserved input blobs.",
+    "Actual old and new ledgers parsed, append records checked against the actual science manifest, and the entire input ledger reconstructed exactly."
+  ],
+  "trees": {
+    "parent_blob_count": 1996,
+    "science_blob_count": 2041,
+    "science_new_files": 45,
+    "all_parent_blobs_unchanged": true,
+    "science_expected_matches": true,
+    "evidence_changed_files": [
+      "README.md",
+      "n1/README.md",
+      "n1/milestones/README.md",
+      "n1/milestones/catalog.md",
+      "n1/milestones/ledger.json"
+    ],
+    "all_other_science_blobs_unchanged": true,
+    "evidence_expected_matches": true,
+    "assessment_blob": "efe7d86769937538b82d1cd830a215503d104969",
+    "untruncated": true
+  },
+  "tree_receipt_maps": {
+    "entries": 2041,
+    "science": true,
+    "evidence": true
+  },
+  "actual_evidence_changes": [
+    {
+      "path": "README.md",
+      "input_blob": "4871f70ac42a7068fb8d12637f64d30ec61cde68",
+      "science_blob": "4871f70ac42a7068fb8d12637f64d30ec61cde68",
+      "evidence_blob": "cb29a6c2618a5e185f3ee15d9121b6239651a251"
+    },
+    {
+      "path": "n1/README.md",
+      "input_blob": "5a0d846c3c5b2b2015c135b202969d47245f3035",
+      "science_blob": "5a0d846c3c5b2b2015c135b202969d47245f3035",
+      "evidence_blob": "f459eb0c0fd94a7c4dc13c38d92f530d6a41dfee"
+    },
+    {
+      "path": "n1/milestones/README.md",
+      "input_blob": "c147198c1e7d460b64c0f9d0b712ebfb7702449d",
+      "science_blob": "c147198c1e7d460b64c0f9d0b712ebfb7702449d",
+      "evidence_blob": "2570184cd7615896bae7e9c9c971d315329b82ec"
+    },
+    {
+      "path": "n1/milestones/catalog.md",
+      "input_blob": "5dc81592efe071bd3a8bd7563d4a82c5def1f5fb",
+      "science_blob": "5dc81592efe071bd3a8bd7563d4a82c5def1f5fb",
+      "evidence_blob": "3c01623f28132124f8330aa832743fc05f98244f"
+    },
+    {
+      "path": "n1/milestones/ledger.json",
+      "input_blob": "419de1e02ed3086afd77c1ce88640b3a58defd34",
+      "science_blob": "419de1e02ed3086afd77c1ce88640b3a58defd34",
+      "evidence_blob": "c4a1be69804025ad6b73b26571d83e04d5527199"
+    }
+  ],
+  "assessment": {
+    "map_version": "1.3.0",
+    "milestone_count": 75,
+    "atomic_gate_count": 81,
+    "total_points": 100,
+    "headline_score_rational": {
+      "numerator": 1008,
+      "denominator": 25
+    },
+    "route_scores_rational": {
+      "native_original": {
+        "numerator": 25,
+        "denominator": 1
+      },
+      "native_corners": {
+        "numerator": 26,
+        "denominator": 1
+      },
+      "wilson_majorana": {
+        "numerator": 1008,
+        "denominator": 25
+      }
+    },
+    "headline_score": 40.32,
+    "both_assessment_paths": [
+      "n1/milestones/assessment.json",
+      "coordination/assessment.json"
+    ],
+    "both_actual_blobs": "efe7d86769937538b82d1cd830a215503d104969",
+    "unchanged_from_input": true
+  },
+  "actual_ledger_audit": {
+    "fresh_remote_old_and_new_ledger_blobs": true,
+    "prior_evidence_count": 741,
+    "appended_evidence_count": 12,
+    "resulting_evidence_count": 753,
+    "route_records_preserved": 252,
+    "record_ids_preserved": 84,
+    "old_updates": 34,
+    "new_updates": 35,
+    "attachment_targets": [
+      "B08",
+      "B08.5",
+      "C14"
+    ],
+    "append_only_prior_evidence": true,
+    "all_route_records_unchanged": true,
+    "exact_input_reconstruction": true,
+    "old_ledger_blob": "419de1e02ed3086afd77c1ce88640b3a58defd34",
+    "new_ledger_blob": "c4a1be69804025ad6b73b26571d83e04d5527199"
+  },
+  "manifest_and_review_pin_checks": {
+    "all_manifest_pin_occurrences": 76,
+    "scope_pin_count": 37,
+    "source_records": [
+      {
+        "registry": "normalization/source_registry.json",
+        "path": "n1/research/cliff40_20261126/15/b08_kinetic_source_control/signed_source/full_kinetic_comparison.md",
+        "git_blob": "53369ce597d1efc9c92486d8e43b3d4755b907f7"
+      },
+      {
+        "registry": "normalization/source_registry.json",
+        "path": "n1/research/stage35_followup_20261124/sources/signed_mass_transfer_boundary.md",
+        "git_blob": "5505e61ed4326ebadd3e537e5408bbbfdee324da"
+      },
+      {
+        "registry": "spectral/source_registry.json",
+        "path": "n1/research/cliff40_20261126/15/b08_kinetic_source_control/kinetic_budget/full_kinetic_reflection_budget.md",
+        "git_blob": "827c6414bbd730e5a1d6b7727d2b5e5f691d445c"
+      },
+      {
+        "registry": "spectral/source_registry.json",
+        "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+        "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5"
+      },
+      {
+        "registry": "physical_ward/source_registry.json",
+        "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+        "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5"
+      },
+      {
+        "registry": "physical_ward/source_registry.json",
+        "path": "n1/research/stage35_20261124/sources/full_block_source_probe.md",
+        "git_blob": "ff60d94a8f9a5c9ef51224e83d31c4b307867a80"
+      }
+    ],
+    "all_source_blobs_unchanged_at_both_commits": true,
+    "lanes": [
+      {
+        "name": "normalization",
+        "declared_checks": 24,
+        "certificate_count": 24,
+        "proof": "normalization/complete_kinetic_coefficient_normalization.md",
+        "review": "scope/normalization_analytic_review.md",
+        "certificate_sha256": "54728db189ce2f8e2c3e8ad793c0fb62f41601f1a76fd42111f4f1afa2c13781",
+        "author": "/root/normalization_research",
+        "reviewer": "/root/acceptance_strategy",
+        "byte_identical_replay": true,
+        "all_certificate_checks_passed": true,
+        "recorded_status": "all_passed: true"
+      },
+      {
+        "name": "spectral",
+        "declared_checks": 41,
+        "certificate_count": 41,
+        "proof": "spectral/full_kinetic_degree_and_mass_roots.md",
+        "review": "physical_ward/spectral_review.md",
+        "certificate_sha256": "093b4ceeee35451457dcea05e2d15a8e6c6ac0cc8eda3f261ddbab57c225ab67",
+        "author": "/root",
+        "reviewer": "/root/physical_ward_research",
+        "byte_identical_replay": true,
+        "all_certificate_checks_passed": true,
+        "recorded_status": "passed"
+      },
+      {
+        "name": "physical_ward",
+        "declared_checks": 33,
+        "certificate_count": 33,
+        "proof": "physical_ward/clover_current_kernel_obstruction.md",
+        "review": "normalization/physical_current_review.md",
+        "certificate_sha256": "331ff03b74a2fa6458dc45d0d08bdd4a4860acaf890eb40e7cd4edd0ef72f2dc",
+        "author": "/root/physical_ward_research",
+        "reviewer": "/root/normalization_research",
+        "byte_identical_replay": true,
+        "all_certificate_checks_passed": true,
+        "recorded_status": "Scoped obstruction; no accepted gate, no assigned credit, no external human review or formal verification."
+      },
+      {
+        "name": "thermal_heat",
+        "declared_checks": 25,
+        "certificate_count": 25,
+        "proof": "spectral/thermal_holonomy_heat_bound.md",
+        "review": "normalization/thermal_heat_review.md",
+        "certificate_sha256": "18c9e90ac6faadaf5c282caa7f2478f72ab10c587b0915f8c9195c6334a35fbf",
+        "author": "/root",
+        "reviewer": "/root/normalization_research",
+        "byte_identical_replay": true,
+        "all_certificate_checks_passed": true,
+        "recorded_status": "passed"
+      }
+    ],
+    "primary_declared_exact_checks": 123,
+    "separate_review_controls_count": 2,
+    "separate_controls_added_to_primary_count": false,
+    "scope_corollary_disclosure": "The scope reviewer independently verified the sharp complete correction trace supremum16|m| and degree-four attainment, which had been suggested by the normalization reviewer. The five proof-note authorship and shared kernel classification are disclosed in component reviews."
+  },
+  "scope_review": {
+    "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/scope/continuation_scope_review.md",
+    "sha256": "9bd917ff9af71c7d4d782335c0074a843e727d09a2163d45adfdc4139e87ef2b",
+    "git_blob_sha": "c1f1d014bb4c32455d71cfedd698ff76633507b0",
+    "byte_count": 11683
+  },
+  "scope_snapshot": {
+    "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/scope/continuation_scope_review_snapshot.json",
+    "sha256": "136b335dc72257c4e6fd1c0b975dc4a2e008cf4f5bd1c509bf185908a0675978",
+    "git_blob_sha": "5c49228b9072e1e6592c41850371d04a2ff00d0a",
+    "byte_count": 8342
+  },
+  "verification_manifest": {
+    "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/verification_manifest.json",
+    "sha256": "56d475bfbcee21c1a3d339f3259fa1e2260bc4dfa1e0e7e78f728fe0a44dfc8a",
+    "git_blob_sha": "d024f49c6d9d9719227431428e467fa89be6154a",
+    "byte_count": 12217
+  },
+  "actual_science_files": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/README.md",
+      "sha256": "55d2c5b9f0424df701137d7791595fca27d6a7601813bdf9e8a1f2a1f2db9bcf",
+      "git_blob_sha": "adb567aeaad93721deed98a5a3d412cbb13a7f14",
+      "byte_count": 5822
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/WORK_PACKET.md",
+      "sha256": "ca394cadb92d8ff0778eca3c7848a68e12999ae3db7f7ad9c9c55f4219281592",
+      "git_blob_sha": "3e9ecb67151a6b92ef0e564701eb1c39e9051f3c",
+      "byte_count": 3566
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/evidence_manifest.json",
+      "sha256": "25ddab404ccb5c3f79effc2148a8e2160633cb1dac079c9d9eb45947b34c1765",
+      "git_blob_sha": "75279689e8df7a5d97a64635f33026fbebc0c851",
+      "byte_count": 6752
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/normalization/complete_kinetic_coefficient_normalization.md",
+      "sha256": "dd21ce6bf17b8781aaacedcffdb9ccf07f541d921f4cd8d14dfa4c01328d9396",
+      "git_blob_sha": "bee0744e9a8c4ca4b50f22fd19e7e466c6534bef",
+      "byte_count": 15571
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/normalization/kinetic_coefficient_normalization_certificate.json",
+      "sha256": "54728db189ce2f8e2c3e8ad793c0fb62f41601f1a76fd42111f4f1afa2c13781",
+      "git_blob_sha": "cf25b2f8fc0cc50eb8ab1a92fbe3ef69e8b35ac3",
+      "byte_count": 6296
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/normalization/physical_current_mass_pole_review.md",
+      "sha256": "399c88e7be7c596eec3c14bb802b5ee0a00b2483dcb0694339915b6797ca3298",
+      "git_blob_sha": "f619e5b6d00191a62a547d9ffe18c57edac7cb2e",
+      "byte_count": 3581
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/normalization/physical_current_mass_pole_review_snapshot.json",
+      "sha256": "2dca096b458603237e05f1b39375f562e21b5952b7fcba12817e4bcc3d46e297",
+      "git_blob_sha": "d239a5d80258187e22cdeb99ffe6684cfa00a579",
+      "byte_count": 1337
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/normalization/physical_current_review.md",
+      "sha256": "7f4d1a8c02793334e916b3de4c830219f5a6ec150ffd59bdfb8c5fac3bf6ec11",
+      "git_blob_sha": "e193293bc7841f810eeb7d53d3902d90ded10700",
+      "byte_count": 7795
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/normalization/physical_current_review_replay.json",
+      "sha256": "331ff03b74a2fa6458dc45d0d08bdd4a4860acaf890eb40e7cd4edd0ef72f2dc",
+      "git_blob_sha": "040d58945d5c8b6a0b40a9b418d9fa23597f9471",
+      "byte_count": 5421
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/normalization/physical_current_review_snapshot.json",
+      "sha256": "20fb7be7acbbc7592eea62930042cfbeb269d252a6b93d40c65f6f5fcf4cfdd9",
+      "git_blob_sha": "d4b6231ea73ffa15e5091e38e317c4085d3859bd",
+      "byte_count": 3143
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/normalization/source_registry.json",
+      "sha256": "29eb8288311ea17f8f60776c82c0779bd262914b173fdfd558862f245680a8ed",
+      "git_blob_sha": "aa77c2b40dec18f312b8d5f9ac96c8e9cc86411f",
+      "byte_count": 1011
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/normalization/thermal_heat_review.md",
+      "sha256": "589baf24655c3928a16c29af1fda3322ad49c5b9463d1286abfcea319b0f058f",
+      "git_blob_sha": "86d1cd443c805d5c00259171412e218018627d25",
+      "byte_count": 7635
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/normalization/thermal_heat_review_replay.json",
+      "sha256": "18c9e90ac6faadaf5c282caa7f2478f72ab10c587b0915f8c9195c6334a35fbf",
+      "git_blob_sha": "4f5cb557abd2addb7f2faa7077acf9e3350cee2a",
+      "byte_count": 7540
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/normalization/thermal_heat_review_snapshot.json",
+      "sha256": "e671a50b131f53b614f75206bc7524c05fdd188e79b88f6d9b5a91a7739f836e",
+      "git_blob_sha": "fdc3510bd1fea6803e5f0ab1b81442685310bf50",
+      "byte_count": 2633
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/normalization/verify_kinetic_coefficient_normalization.py",
+      "sha256": "04be71e27124e7ee8e27f96440ba0b9b5724d2ba3d915dc552baf7f9c4753666",
+      "git_blob_sha": "cd1df21cf85ca3091b37dc1b80ef6a0120e46024",
+      "byte_count": 13986
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/physical_ward/author_receipt.json",
+      "sha256": "d56c09eac16127c3d38fa1762df32ef7a3d6f14dc134e38874dd4eba263b8fdb",
+      "git_blob_sha": "b22fefe046ee8445fd8ddf1ec632805657ad1945",
+      "byte_count": 3323
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/physical_ward/clover_current_kernel_certificate.json",
+      "sha256": "331ff03b74a2fa6458dc45d0d08bdd4a4860acaf890eb40e7cd4edd0ef72f2dc",
+      "git_blob_sha": "040d58945d5c8b6a0b40a9b418d9fa23597f9471",
+      "byte_count": 5421
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/physical_ward/clover_current_kernel_obstruction.md",
+      "sha256": "1f0af59469e5290eefd9f41ce897e881e8edf5fc0f5f297bfef48b3b4d466dc9",
+      "git_blob_sha": "1be0fe7fc8281a3d6bdd513479e41d69b85f79c3",
+      "byte_count": 14973
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/physical_ward/complete_current_mass_pole_bound.md",
+      "sha256": "4dd56c830f7009d33e7a3fa588a608336c695a9403edf00e112ce5d7aef8eb75",
+      "git_blob_sha": "768090e8b04ed3c08641ad15be1cd60706b252bd",
+      "byte_count": 5785
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/physical_ward/source_registry.json",
+      "sha256": "551b7cc6058856da6e2db379eae097755382d032b7d38207685ca7c864048f83",
+      "git_blob_sha": "04cecf293c0e329ce9486186599d61ee24338a00",
+      "byte_count": 1394
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/physical_ward/spectral_replay.json",
+      "sha256": "093b4ceeee35451457dcea05e2d15a8e6c6ac0cc8eda3f261ddbab57c225ab67",
+      "git_blob_sha": "27e429cdb35b5cf7b80c8c4ab5420b32493607e6",
+      "byte_count": 5898
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/physical_ward/spectral_review.md",
+      "sha256": "8fed781cdb66a5aaf2c3cc968050cb18c98f6a0db53485665370c74d0ae8b961",
+      "git_blob_sha": "0b48f7ee13528e32ae6d5d8e8cdf93ed67380f63",
+      "byte_count": 7930
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/physical_ward/spectral_review_snapshot.json",
+      "sha256": "43914bf806caa11d7531f2a90d6d9f73ef6aae7b078e8b0e39b79ba07a9032e4",
+      "git_blob_sha": "afdb9c480a6080f30ab4b5ff1125121dfb77db3c",
+      "byte_count": 1838
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/physical_ward/verify_clover_current_kernel_obstruction.py",
+      "sha256": "09e06e6c1eed53c61a8c7061012cb0f18b20f03d1a264ca7a7d344f234507788",
+      "git_blob_sha": "284a229c93614ff38e5bd0803735893b3a54191b",
+      "byte_count": 15142
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/scope/augmented_pfaffian_sign_certificate.json",
+      "sha256": "46e81a6a9c1a6d055a11d7726e9d30e08ce364c6855c06b21b9189331952028d",
+      "git_blob_sha": "bb936033ffde182782a8a513210158345814e230",
+      "byte_count": 938
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/scope/continuation_scope_review.md",
+      "sha256": "9bd917ff9af71c7d4d782335c0074a843e727d09a2163d45adfdc4139e87ef2b",
+      "git_blob_sha": "c1f1d014bb4c32455d71cfedd698ff76633507b0",
+      "byte_count": 11683
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/scope/continuation_scope_review_snapshot.json",
+      "sha256": "136b335dc72257c4e6fd1c0b975dc4a2e008cf4f5bd1c509bf185908a0675978",
+      "git_blob_sha": "5c49228b9072e1e6592c41850371d04a2ff00d0a",
+      "byte_count": 8342
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/scope/current_pole_analytic_review.md",
+      "sha256": "84bde282ec6653aa99a0a387425224e332904a6539890cd0284290d3001cacdd",
+      "git_blob_sha": "44f368c673b39d12b8fe1e64f7160ac4555f4ca0",
+      "byte_count": 4358
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/scope/current_pole_analytic_review_snapshot.json",
+      "sha256": "eb06e4af6af8f57b2592be02f2b2b9976b1d7c2d770473c9a03fdbd423d4daf3",
+      "git_blob_sha": "c96ddb9e708f01306ce06dd8f47530c03ef8d027",
+      "byte_count": 1270
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/scope/input_acceptance_audit.md",
+      "sha256": "af1de108aeb2214cfdc965ccfbaf77de0a24f76d38dceef9aa1280bbcfef0650",
+      "git_blob_sha": "51f33e3b456b39d8a93e8e45fc15428285153a6a",
+      "byte_count": 7370
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/scope/input_acceptance_extract.json",
+      "sha256": "159907be9fd9c7b5ef6bd1c2dfdcf385b0433f2ee9439715c11f9fd53b46cec7",
+      "git_blob_sha": "3fe146c8b5bd8167956108dfd5aa93e488e96d4d",
+      "byte_count": 109756
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/scope/input_acceptance_manifest.json",
+      "sha256": "571eec03c68601a3a1ae33b7fce5bcf69c6d890bc655ae6a31d54454d6e5adfd",
+      "git_blob_sha": "7f60e8e4d7cf31f683f366e84cd742753bd29d47",
+      "byte_count": 1544
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/scope/normalization_analytic_review.md",
+      "sha256": "e992cc1fc79a9d02679c64bf6f415d509f188dff5ded343df948c193833c596a",
+      "git_blob_sha": "46119f605ac4b765b1ee0cceb0c38ae263edb9bc",
+      "byte_count": 8075
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/scope/normalization_analytic_review_snapshot.json",
+      "sha256": "ec4f22eaf665ad2bcde3069ca07fabf980b1bc8e6672d2509c047b2b1b2a33cc",
+      "git_blob_sha": "a90da66c7cb7100827363af733d70424051b13ae",
+      "byte_count": 2831
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/scope/normalization_replay.json",
+      "sha256": "54728db189ce2f8e2c3e8ad793c0fb62f41601f1a76fd42111f4f1afa2c13781",
+      "git_blob_sha": "cf25b2f8fc0cc50eb8ab1a92fbe3ef69e8b35ac3",
+      "byte_count": 6296
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/scope/verify_augmented_pfaffian_sign.py",
+      "sha256": "ce0f81f52b39ec7ab9d097f6f82578f858ef1b99561dff93ad19e8a30ddeb986",
+      "git_blob_sha": "8ec5ebbfe4a44630d02b89a1ae12f2a2e88638c8",
+      "byte_count": 4082
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/spectral/author_receipt.json",
+      "sha256": "f33b272019415f3317f30ba3e54181f2de5b2caafa8ef1ea1864f09eedb2eade",
+      "git_blob_sha": "4f26e405b6ad72516df5e388f0fc9972cc4b246d",
+      "byte_count": 2356
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/spectral/full_kinetic_degree_and_mass_roots.md",
+      "sha256": "b76ed9ac5ce0a49c1038d6619f8925adb311d52f8301c05b761a104b9a9fd30e",
+      "git_blob_sha": "519417d8ecc3590b26a9236f1c4bfcc53325685a",
+      "byte_count": 9769
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/spectral/full_kinetic_degree_and_mass_roots_certificate.json",
+      "sha256": "093b4ceeee35451457dcea05e2d15a8e6c6ac0cc8eda3f261ddbab57c225ab67",
+      "git_blob_sha": "27e429cdb35b5cf7b80c8c4ab5420b32493607e6",
+      "byte_count": 5898
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/spectral/source_registry.json",
+      "sha256": "a92e5d4dd9f589a2515edeaa872268be4c9e9e7e2151c4df35e6bd536ddbb96b",
+      "git_blob_sha": "ab71bce11637655be3552d6d3396c980801c477b",
+      "byte_count": 831
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/spectral/thermal_holonomy_heat_bound.md",
+      "sha256": "43483bebf0f803af4f7b0b2fe45205db4c9f1bbf0217fa031f0f36a198ab0346",
+      "git_blob_sha": "eaaf63fe09fbbb960dab0f979eb8c749b3d36413",
+      "byte_count": 11775
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/spectral/thermal_holonomy_heat_bound_certificate.json",
+      "sha256": "18c9e90ac6faadaf5c282caa7f2478f72ab10c587b0915f8c9195c6334a35fbf",
+      "git_blob_sha": "4f5cb557abd2addb7f2faa7077acf9e3350cee2a",
+      "byte_count": 7540
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/spectral/verify_full_kinetic_degree_and_mass_roots.py",
+      "sha256": "7235763292823a3c1614ab7a43aadb502f0de5efbb44dac1af2b8a3f47556fd2",
+      "git_blob_sha": "dde519f925e8e1ebd6df00db988c0681c718385a",
+      "byte_count": 9232
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/spectral/verify_thermal_holonomy_heat_bound.py",
+      "sha256": "d02c9662a3ce532a694f3f6c69072d7eee2897c2e43bbc20d8b8a353d33fba06",
+      "git_blob_sha": "46b8d16ae9a77bfa49916ccbe33791b123d12317",
+      "byte_count": 9238
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_normalization/verification_manifest.json",
+      "sha256": "56d475bfbcee21c1a3d339f3259fa1e2260bc4dfa1e0e7e78f728fe0a44dfc8a",
+      "git_blob_sha": "d024f49c6d9d9719227431428e467fa89be6154a",
+      "byte_count": 12217
+    }
+  ],
+  "attribution": "The reviewer authored the normalization proof and suggested the thermal exact-trace corollary. Distinct internal AI analytic reviews of that proof and corollary are present in the committed packet. This audit independently verifies actual committed bytes and preservation; it is not a claim of authorship-independent review of every mathematical result.",
+  "verification_boundary": "No mathematical verifier was rerun for this publication audit. The 123 passing primary checks and four exact replays are identified through their actually committed certificates and separately attributed analytic reviews. The two auxiliary review controls are excluded from 123.",
+  "acceptance": {
+    "new_completed_gates": [],
+    "new_credit": "0",
+    "requested_target": "40.33",
+    "requested_target_established": false,
+    "actual_tuned_domain_normalization_open": true,
+    "physical_ward_residual_open": true,
+    "compatible_interacting_trajectory_open": true
+  },
+  "result": "PASS at the stated bounded research and publication scope; no publication mismatch or blocker found.",
+  "boundary": "This audit concerns only the immutable science and evidence commits named above. It does not certify a future branch update, pull-request head, provenance commit, CI run or merge."
+}
