@@ -1,0 +1,21 @@
+{
+  "first_order_link_compression": "identically zero for any physical SU2 tangent",
+  "reference_mass": "-2+sqrt(2)",
+  "second_order": [
+    {
+      "lambda1": -1,
+      "scalar": "sqrt(2)",
+      "imaginary_pair_exact": "\u00b1i*sqrt(2)/4",
+      "multiplicity_each": 2,
+      "real_local_mass_tie_break": false
+    },
+    {
+      "lambda1": 1,
+      "scalar": "1/2 + 3*sqrt(2)/4",
+      "imaginary_pair_exact": "\u00b1i*sqrt(2)/4",
+      "multiplicity_each": 2,
+      "real_local_mass_tie_break": false
+    }
+  ],
+  "scope": "exact Clifford blocks and analytic local negative result on one noncommuting perturbation; no field solve"
+}

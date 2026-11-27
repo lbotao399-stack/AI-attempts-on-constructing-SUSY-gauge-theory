@@ -1,0 +1,19 @@
+# Native C15 V_e=−I: exact center cavity, control, and remaining signed contrast
+
+Use the pinned original 48→16 finite positive lifted law from c15_native_marked_finite_angle.md (m=0, β_W=4, β_noise=penalty=1, AP seam). Keep the original neutral source A and charge-normalized lifted Pf. In the same law, choose a coarse site v incident to marked edge e and apply the fine gauge transform g=−I at embed(v), identity elsewhere. It is periodic/site-local and does not alter thermal boundary conditions. The fine action, original adjoint charge operator/Pf and A are invariant, and the Branches proof c633a43e8738d6b037cee617f82e84cb646ef742 §Local gauge covariance proves that original gauge predictions pick up sign − on the eight incident coarse edges, with tag indices and likelihood unchanged. This is NOT invariance of fixed-I posterior μ: its kernel weight changes.
+
+Write x=ReTr(Q_e^-1)/2 and b=sum of ReTr(Q_f^-1)/2 over the seven other incident links (incoming and outgoing both pick up −). At fixed V=I the changing part of the unnormalized fine Haar/tag density for the two histories on this center orbit is e^(x+b), e^(-x-b), respectively. With V_e=−I it is e^(b−x), e^(x−b). Therefore the exact likelihood ratio on the pushforward of μ onto these orbits is
+  W = cosh(b−x)/cosh(b+x) = (1−T)/(1+T), T=tanh(x)tanh(b).
+Equivalently W=E_mu[exp(−2x)|center orbit], with pair probabilities logistic(2(x+b)) and its complement. The same applies when multiplying by A, since A is orbit-constant. In particular Sπ/D0=Cov_mu(A,W). Pairing is an exact Rao–Blackwellization; neither labels nor fine fields were dropped. The score is no longer a function of x alone, and the statistic Dπ/D0−1 measures −2E[T/(1+T)], not E[x] or one-link response.
+
+## Authentic no-solve control for the one-link heuristic
+
+Begin with U=I. Any periodic fine pure gauge gives Q_f=g(embed(tail))g(embed(head))^-1 for every positive-likelihood native tag, since all connectors coincide; this follows either directly from the literal centered frames or from pinned local gauge covariance. Pure gauges have the same A_x, original Pf and Wilson action because the adjoint operator is conjugated; in the following examples g is central, hence the adjoint underlying links are literally identical. The coarse lattice side 16 makes all eight incident neighbors distinct.
+- All sites identity: x=1 and b=7, W+=cosh(6)/cosh(8)<1.
+- Keep v and the other marked endpoint identity; set g=−I only at the seven other incident coarse centers, with identity at all unmentioned fine sites: x=1, b=−7, W−=cosh(8)/cosh(6)>1.
+
+These are actual compact fine fields, not synthetic signed mixtures. The field assemblies are flat and occupy Haar-null sets, so this control is not a sign result about the full measure. It proves that even at fixed x=1 and identical A, the integrated center-orbit likelihood can be above or below one; in particular sign(x) and ambient positivity are not legitimate one-site conditions toward the signed source contrast. Full conditional monotonicity of E[A|x] is neither proved nor disproved by these fields.
+
+## Quantified next acquisition
+
+Acquire the three same-I moments E[A], E[W], E[AW] with A tied to the original lift. A sufficient sign certificate is simultaneous intervals and an interval for E[AW]−E[A]E[W] excluding 0. The informative paired estimator instead uses independent orbit draws and Y=(A1−A2)(W1−W2)/2; E[Y]=Sπ/D0, Var(Y) ≤ Δ_A² Var(W)/2 and Var(W) ≤ Var(exp(−2x)) by total variance. W lies between cosh(6)/cosh(8) and its reciprocal, since |x|≤1, |b|≤7, and |T|≤tanh(1)tanh(7). On any certifiable region |b|≤B the same ratio tightens to the cosh(B−1)/cosh(B+1) interval and its reciprocal. Any use of a truncated region must separately bound its contribution using actual same-law mass. Uniform A∈(0,15552] follows from the pinned original 12-coordinate bound and h=1/2592. No field sampling, lattice solve, signed saturation, or Calendar claim.

@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "scope": "raw Frobenius bilinear test x=y=archived X on retained slices; original AP and exact normalized dyadic U; no solve",
+  "retained": [
+    0,
+    2,
+    3,
+    4
+  ],
+  "gamma_exact": "5183/5184",
+  "slabs": [
+    {
+      "slab_site": 1,
+      "left": 0,
+      "right": 2,
+      "native_residual_Fro_upper": 6.1553919111420565e-15,
+      "output_dual_port_Fro_upper": 0.6780448104164025,
+      "face_split_upper": 1.7410077444917494e-14,
+      "generic_face_error_upper": 1.2311971376796338e-14
+    },
+    {
+      "slab_site": 5,
+      "left": 4,
+      "right": 0,
+      "native_residual_Fro_upper": 7.49000115559717e-15,
+      "output_dual_port_Fro_upper": 0.6759913797289445,
+      "face_split_upper": 2.1184922432871356e-14,
+      "generic_face_error_upper": 1.4981447350729973e-14
+    }
+  ],
+  "support_local_sum_generic_upper": 1.8475397562988548e-14,
+  "support_local_sum_face_split_upper": 2.612563760532135e-14,
+  "global_energy_aggregation_upper": 1.8662050622374177e-14,
+  "cache_source_sha256": "7953ccdccd497f6a646e2db392fb6ec228658fe3aee83b815aa0b1506b1263d9",
+  "field_npy_sha256": "86409fbaf506a5d7e13a878cee713bf7631785331bec6e5dbdcef8f27c713049"
+}
