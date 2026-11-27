@@ -1,0 +1,3 @@
+singlet multiplicities by number: [1, 0, 1, 4, 1, 0, 1]
+lower dimension of even zero-momentum cubic scalar grade-0 sector: >=10^ 126.33029313397734
+neutral electric J0 tail = e2; four-edge odd-loop e1^4 ~ 0.4504686270888268
