@@ -1,0 +1,46 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root",
+  "author_reviewed": "/root/b08_force_signal",
+  "review_type": "internal AI analytic review and independent exact read-only replay",
+  "scientific_parent": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+  "command": "python3 -I -B verify_interacting_time_smoothing.py --check",
+  "observed_result": "PASS: 124 named exact assertions; frozen certificate matches.",
+  "files": [
+    {
+      "path": "interacting_time_smoothing.md",
+      "bytes": 15585,
+      "sha256": "167bbb065bc31036c5584d86a335c1be618b7523c649e545feefa236d8c9ea4b",
+      "git_blob": "4976e641bcdcabd642dc5ee9e1d52b8b48081ad7"
+    },
+    {
+      "path": "verify_interacting_time_smoothing.py",
+      "bytes": 11826,
+      "sha256": "aad823697d668ff0bfa8ef6582a6c7c92ca192e40a513a1614ad5f937fd818d8",
+      "git_blob": "815b229d1f75f1baef187c6fb2c5aec08a5e9f3e"
+    },
+    {
+      "path": "interacting_time_smoothing_certificate.json",
+      "bytes": 2050,
+      "sha256": "87cc2b8f3f401bb6f38b52c5a46c0292804975c1b3efd20251f350e1d46460a1",
+      "git_blob": "45d3651d6c34b0e099b366cb1a186b1bb3e61438"
+    },
+    {
+      "path": "source_registry.json",
+      "bytes": 929,
+      "sha256": "edda8a2b06817ccea83e84643e5ac0d0a3ae3b9a83b77617000a6db947f24230",
+      "git_blob": "33ea4b5164152d8393ada16d053c9f68d4b3a15f"
+    },
+    {
+      "path": "sources/physical_defect_gram.md",
+      "bytes": 12966,
+      "sha256": "e3f5ea95c864230a93e5336ddec797093fe4ee014ba8bddcee935d6c0b14e61f",
+      "git_blob": "b514eea78ffacb05182cb03a4b7942662cfb247e"
+    },
+    {
+      "path": "sources/full_ward_defect_adjoint.md",
+      "bytes": 17087,
+      "sha256": "0a70368bc93f471edb4008fb0e7c5e5dc9ca6a91ecf35eff6c0e11fc9f5702e2",
+      "git_blob": "fe4608211f6a5f446ec334451e326bb1cb7d63e3"
+    }
+  ]
+}

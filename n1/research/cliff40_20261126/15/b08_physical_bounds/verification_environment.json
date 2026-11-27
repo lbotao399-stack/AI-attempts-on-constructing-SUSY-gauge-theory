@@ -1,0 +1,26 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "sympy": "1.14.0",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "exact_arithmetic": "fractions.Fraction, SymPy rational/algebraic matrices, and declared finite fields; no floating-point certificate comparisons",
+  "scientific_parent": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+  "root_commands_observed": [
+    {
+      "cwd": "force",
+      "command": "python3 -I -B verify_interacting_time_smoothing.py --check",
+      "result": "PASS: 124 named exact assertions; frozen certificate matches."
+    },
+    {
+      "cwd": "mass",
+      "command": "python3 -I -B verify_polar_source_mass_derivatives.py --check",
+      "result": "PASS: 25013 declared checks; exact rational full-mode derivatives and complete finite-field source coefficients."
+    },
+    {
+      "cwd": "transport",
+      "command": "python3 -I -B verify_physical_scale_kernel_comparison.py --check",
+      "result": "PASS: 71720 declared exact checks; complete 81-path counts and 4096 source coefficients."
+    }
+  ],
+  "status": "Three independent root finite replays passed; analytic estimates have separately attributed internal AI reviews; B08 remains open."
+}

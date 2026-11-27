@@ -1,0 +1,53 @@
+{
+  "scientific_parent": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+  "sources": [
+    {
+      "local_path": "sources/signed_mass_transfer_boundary.md",
+      "repository_path": "n1/research/stage35_followup_20261124/sources/signed_mass_transfer_boundary.md",
+      "commit": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+      "git_blob": "5505e61ed4326ebadd3e537e5408bbbfdee324da",
+      "bytes": 8495,
+      "sha256": "4c9edde331c89a889dc235e0963b2a290614afae04bac08ee0ce5c687c359a0b"
+    },
+    {
+      "local_path": "sources/local_mass_sources.md",
+      "repository_path": "n1/research/intrinsic_covariance_20261125/local_mass_sources.md",
+      "commit": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+      "git_blob": "e6b20fe67c6b3eb77cd533cd5a42bbae62d88544",
+      "bytes": 19112,
+      "sha256": "64878b8b104f2fb50bb86ee2108def0a451ca90deca360361dc779c6c8ca8119"
+    },
+    {
+      "local_path": "sources/pairing_independent_source_bound.md",
+      "repository_path": "n1/research/stage45_curved_20261124/sources/pairing_independent_source_bound.md",
+      "commit": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+      "git_blob": "02c746c30b2d75027695ab7f3a3ad22b2a82e80b",
+      "bytes": 16567,
+      "sha256": "770fb7927f6ac6b9f4272d329683b14e28d358c90f0a5fccb980ea462908941a"
+    },
+    {
+      "local_path": "sources/full_local_mass_response.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_interacting/response/full_local_mass_response.md",
+      "commit": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+      "git_blob": "a9c66f0fa537cd5c53f799e0b53724f01900d29f",
+      "bytes": 17671,
+      "sha256": "7f757c127e041c6083e6f3329cea67a71b392e942b855bbb8cf990819d47c441"
+    },
+    {
+      "local_path": "sources/physical_connected_first_response.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_local/response/physical_connected_first_response.md",
+      "commit": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+      "git_blob": "a07c2584044b5cae288cbcd79a0fce237f5bdcc1",
+      "bytes": 21447,
+      "sha256": "e8b13042f7e36a627ea78816793bd983df5d5536b6e90738ef42526378cd4d57"
+    },
+    {
+      "local_path": "sources/full_ward_defect_adjoint.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_defect/strictness/full_ward_defect_adjoint.md",
+      "commit": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+      "git_blob": "fe4608211f6a5f446ec334451e326bb1cb7d63e3",
+      "bytes": 17087,
+      "sha256": "0a70368bc93f471edb4008fb0e7c5e5dc9ca6a91ecf35eff6c0e11fc9f5702e2"
+    }
+  ]
+}

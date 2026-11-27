@@ -1,0 +1,26 @@
+{
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/b08_force_signal",
+  "scope": "Analytic review including equations27a,b; no transport verifier executed by this reviewer.",
+  "files": [
+    {
+      "path": "transport/physical_scale_kernel_comparison.md",
+      "bytes": 20794,
+      "sha256": "ad3901fc228ff26993b41280f85c6ab0204b19f3e59f85c59a16422fa99c99aa"
+    },
+    {
+      "path": "transport/sources/averaged_compact_block.md",
+      "bytes": 12491,
+      "sha256": "963d20c9dfb122736063557a3f6686348d5250abf2ffa54c885865911f0d99ce"
+    },
+    {
+      "path": "transport/sources/canonical_kernel_transport.md",
+      "bytes": 10504,
+      "sha256": "7bb3bc3c8ceb886f3c43c5a9fbd5279f621604c696aca5e8823510dddf727483"
+    },
+    {
+      "path": "transport/sources/normalized_coupling_response.md",
+      "bytes": 15708,
+      "sha256": "af2f62b789f83fb39f74f77da397b1fa00ae409c3c1abfefb8c6ed3aef60a335"
+    }
+  ]
+}

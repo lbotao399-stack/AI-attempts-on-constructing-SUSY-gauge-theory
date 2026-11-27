@@ -1,0 +1,72 @@
+{
+  "accepted_wilson_score": 40,
+  "analytic_scope": "Complete interacting long-time estimate (2)-(4); no gap assumption.",
+  "assertion_names_sha256": "91ec1a44fed128f3f6d7d1cbc43f2a8ae1ccdfcf2dbfff4e9ab7197cacc2c366",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/b08_force_signal",
+  "b08_status": "open",
+  "chebyshev": {
+    "arbitrary_degree_proof": "equations (10)-(11)",
+    "checked_degrees": [
+      2,
+      32
+    ]
+  },
+  "counting_policy": "One named assertion per declared identity/domain check; no entry/transition visit inflation. Certificate comparison is reported separately.",
+  "full_fock": {
+    "all_period_finite_range": [
+      18,
+      3000,
+      3
+    ],
+    "canonical_complex_modes": 6,
+    "complete_states": 64,
+    "full_spinor_entries": 4,
+    "periods": [
+      {
+        "N": 18,
+        "complete_trace_checks": 10,
+        "long_step": 3,
+        "nonzero_entries_per_source": 8192,
+        "source_states": 64,
+        "t": 6
+      },
+      {
+        "N": 21,
+        "complete_trace_checks": 10,
+        "long_step": 3,
+        "nonzero_entries_per_source": 8192,
+        "source_states": 64,
+        "t": 7
+      },
+      {
+        "N": 24,
+        "complete_trace_checks": 10,
+        "long_step": 4,
+        "nonzero_entries_per_source": 8192,
+        "source_states": 64,
+        "t": 8
+      },
+      {
+        "N": 27,
+        "complete_trace_checks": 10,
+        "long_step": 4,
+        "nonzero_entries_per_source": 8192,
+        "source_states": 64,
+        "t": 9
+      }
+    ],
+    "same_time_divergence_ratio": "9/16"
+  },
+  "human_operator": "Li Botao",
+  "named_assertions": 124,
+  "response_negative_control": {
+    "complete_graded_states": 4,
+    "graded_derivative": "-2739529/524288",
+    "graded_trace": "8193/524288",
+    "scope": "Auxiliary noncommuting-product obstruction, not a Wilson counterexample.",
+    "two_state_derivative": "-2739529/1048576",
+    "two_state_trace": "8193/1048576"
+  },
+  "schema_version": 1,
+  "scientific_parent": "74550a0e38db543b07de0ee34fc4efd85aec0222"
+}

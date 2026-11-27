@@ -1,0 +1,52 @@
+{
+  "author_reviewed": "/root/b08_force_signal",
+  "conclusion": "Accept bounded complete interacting time-smoothing result; no B08 closure.",
+  "disclosed_component_authorship": "mass/polar_source_mass_derivatives.md",
+  "existing_replay_receipt_sha256": "dfb59afe6ad6ca6ceb5973ac31982fb02876621acf41cd6e433375a9a803f3c6",
+  "existing_replay_result": "PASS: 124 named exact assertions; frozen certificate matches.",
+  "existing_replay_reviewer": "/root",
+  "files": [
+    {
+      "bytes": 15585,
+      "git_blob": "4976e641bcdcabd642dc5ee9e1d52b8b48081ad7",
+      "path": "force/interacting_time_smoothing.md",
+      "sha256": "167bbb065bc31036c5584d86a335c1be618b7523c649e545feefa236d8c9ea4b"
+    },
+    {
+      "bytes": 11826,
+      "git_blob": "815b229d1f75f1baef187c6fb2c5aec08a5e9f3e",
+      "path": "force/verify_interacting_time_smoothing.py",
+      "sha256": "aad823697d668ff0bfa8ef6582a6c7c92ca192e40a513a1614ad5f937fd818d8"
+    },
+    {
+      "bytes": 2050,
+      "git_blob": "45d3651d6c34b0e099b366cb1a186b1bb3e61438",
+      "path": "force/interacting_time_smoothing_certificate.json",
+      "sha256": "87cc2b8f3f401bb6f38b52c5a46c0292804975c1b3efd20251f350e1d46460a1"
+    },
+    {
+      "bytes": 929,
+      "git_blob": "33ea4b5164152d8393ada16d053c9f68d4b3a15f",
+      "path": "force/source_registry.json",
+      "sha256": "edda8a2b06817ccea83e84643e5ac0d0a3ae3b9a83b77617000a6db947f24230"
+    },
+    {
+      "bytes": 12966,
+      "git_blob": "b514eea78ffacb05182cb03a4b7942662cfb247e",
+      "path": "force/sources/physical_defect_gram.md",
+      "sha256": "e3f5ea95c864230a93e5336ddec797093fe4ee014ba8bddcee935d6c0b14e61f"
+    },
+    {
+      "bytes": 17087,
+      "git_blob": "fe4608211f6a5f446ec334451e326bb1cb7d63e3",
+      "path": "force/sources/full_ward_defect_adjoint.md",
+      "sha256": "0a70368bc93f471edb4008fb0e7c5e5dc9ca6a91ecf35eff6c0e11fc9f5702e2"
+    }
+  ],
+  "human_operator": "Li Botao",
+  "review_sha256": "0e121564f5169738487d4fcc079286a2095cbf9546740598a3caa713ca2a4efd",
+  "review_type": "separately tasked internal AI analytic review; source and root-replay snapshot integrity check",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/b08_connected_mass",
+  "scientific_parent": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+  "scientific_replay_executed_by_this_reviewer": false
+}

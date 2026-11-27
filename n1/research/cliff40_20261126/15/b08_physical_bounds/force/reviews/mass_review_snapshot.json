@@ -1,0 +1,36 @@
+{
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/b08_force_signal",
+  "scope": "Final analytic review and verifier scope inspection, including corrected four-state negative controls; no mass verifier executed by this reviewer.",
+  "files": [
+    {
+      "path": "mass/polar_source_mass_derivatives.md",
+      "bytes": 17764,
+      "sha256": "c720631f69393651214b40047b22d1d8cba9bc13ea55ecc84a4e5f78e1bb6c2f"
+    },
+    {
+      "path": "mass/sources/local_mass_sources.md",
+      "bytes": 19112,
+      "sha256": "64878b8b104f2fb50bb86ee2108def0a451ca90deca360361dc779c6c8ca8119"
+    },
+    {
+      "path": "mass/sources/pairing_independent_source_bound.md",
+      "bytes": 16567,
+      "sha256": "770fb7927f6ac6b9f4272d329683b14e28d358c90f0a5fccb980ea462908941a"
+    },
+    {
+      "path": "mass/sources/physical_connected_first_response.md",
+      "bytes": 21447,
+      "sha256": "e8b13042f7e36a627ea78816793bd983df5d5536b6e90738ef42526378cd4d57"
+    },
+    {
+      "path": "mass/verify_polar_source_mass_derivatives.py",
+      "bytes": 17127,
+      "sha256": "01ce25b43a9fe95b4c7c6477a64cd4888847064a4f024df67e4118085ccff33e"
+    },
+    {
+      "path": "mass/polar_source_mass_derivatives_certificate.json",
+      "bytes": 2226,
+      "sha256": "e0b7ef2df4570bf236da92397ff1832e907dde207b975e8593b2900276d4d7ca"
+    }
+  ]
+}

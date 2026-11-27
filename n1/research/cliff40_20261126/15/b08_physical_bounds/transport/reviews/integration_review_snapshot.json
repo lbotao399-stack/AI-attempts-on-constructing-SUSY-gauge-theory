@@ -1,0 +1,58 @@
+{
+  "actual_ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "date_local": "2026-11-27",
+  "decision": "Accept bounded scientific integration; B08 open; accepted Wilson score 40 unchanged.",
+  "excluded_claims": [
+    "B08 completion",
+    "determinant lower margin",
+    "connected physical mass/coupling response",
+    "critical mass and endpoint signs",
+    "physical trajectory-domain intake",
+    "external human refereeing",
+    "formal proof-assistant verification"
+  ],
+  "frozen_criterion": {
+    "commit": "b1ad828db63243a62941cc7416fe970710ffc654",
+    "git_blob": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+    "path": "n1/milestones/catalog.md",
+    "section": "B08"
+  },
+  "human_operator": "Li Botao",
+  "review_record": {
+    "bytes": 9163,
+    "git_blob": "94f0cd38dd4fdceadd844fd0e0b2ffdc3a1e5c84",
+    "path": "transport/reviews/integration_review.md",
+    "sha256": "478e91af1f727bbaf4835cc721d39157ffe58475efb1a812e3c2b93ac4f97ecf"
+  },
+  "reviewed_integrator": "/root",
+  "reviewed_root_documents": [
+    {
+      "bytes": 10039,
+      "git_blob": "0196c1e6f13a709444160a1dae64b4ae760ee65f",
+      "path": "README.md",
+      "sha256": "bc280770bd6919484b6f5b9418ec9cd9460ed3720dcb8294afc67c3bf1739d5c"
+    },
+    {
+      "bytes": 7610,
+      "git_blob": "f016f179e601349c7e51552d8988c78d5ff14bb7",
+      "path": "INTEGRATION_REVIEW.md",
+      "sha256": "f91eb660f93711340a3542164823ba199555eac807f7d5650537adbf8f38ecda"
+    },
+    {
+      "bytes": 2412,
+      "git_blob": "233f2dae9b51bd58e572475290243711ae48071c",
+      "path": "WORK_PACKET.md",
+      "sha256": "938343e25a60379756250758c5f1476d3f1600388ea119e6f823775660a56655"
+    }
+  ],
+  "reviewer": "/root/b08_transport_closure",
+  "reviewer_authorship_disclosure": "Reviewer authored transport component; this record does not independently accept that component. Root and force agent reviewed it separately.",
+  "scientific_parent": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+  "scientific_tests_run": [],
+  "scope": "Scientific integration of three root-authored documents only; no reproduction-wrapper audit and no verifier run.",
+  "timezone": "Asia/Shanghai",
+  "wording_corrections_confirmed": [
+    "Mass-independent external coefficient rows explicitly required for displayed source-map formulas.",
+    "Static profile base itself lies in the full signed profile cap."
+  ]
+}

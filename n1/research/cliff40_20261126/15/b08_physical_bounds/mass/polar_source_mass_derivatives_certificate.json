@@ -1,0 +1,70 @@
+{
+  "accepted_wilson_score": 40,
+  "actual_ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "author": "/root/b08_connected_mass",
+  "b08_status": "open",
+  "check_counts": {
+    "analytic_constants": 5,
+    "finite_field_complete_contacts": 216,
+    "finite_field_complete_sources": 24576,
+    "rational_direction_commutator_fixture": 3,
+    "rational_full_pair_intertwiner": 36,
+    "rational_nambu_hermitian": 9,
+    "rational_nambu_positive": 12,
+    "rational_nambu_sqrt": 9,
+    "rational_pair_direction": 6,
+    "rational_pair_inverse": 9,
+    "rational_pair_positive": 12,
+    "rational_pair_sqrt": 9,
+    "rational_polar_negative_control": 3,
+    "rational_six_mode_car": 72,
+    "rational_six_mode_intertwiner": 18,
+    "source_pin": 18
+  },
+  "claim": "Complete polar source-map first and second mass derivatives; thermal covariance unbounded here.",
+  "declared_checks_total": 25013,
+  "finite_fields": [
+    {
+      "fock_states": 64,
+      "image_of_i": 469,
+      "matrix_equalities": 12396,
+      "ordinary_derivative_orders": [
+        0,
+        1,
+        2
+      ],
+      "prime": 1009,
+      "source_coefficients": 4096
+    },
+    {
+      "fock_states": 64,
+      "image_of_i": 45,
+      "matrix_equalities": 12396,
+      "ordinary_derivative_orders": [
+        0,
+        1,
+        2
+      ],
+      "prime": 1013,
+      "source_coefficients": 4096
+    }
+  ],
+  "frozen_polar_negative_controls_squared_hilbert_schmidt": [
+    "26/625",
+    "12493/78125000",
+    "205946/2197265625"
+  ],
+  "human_operator": "Li Botao",
+  "schema_version": 1,
+  "scientific_parent": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+  "verification_scope": {
+    "finite_fields": "Every one of 4096 coherent source coefficients, including saturation, and derivative orders 0,1,2, over each declared prime; not a rational identity certificate for those 4096 coefficients.",
+    "not_claimed": [
+      "Wilson gauge integration",
+      "signal-scale interacting covariance",
+      "B08 closure",
+      "formal proof-assistant verification"
+    ],
+    "rational": "Full 64-state CAR and ordinary differentiated polar intertwiners; complete two-mode square roots and noncommuting directions; exact rounded constants and source pins."
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "checks": {
+    "all_exterior_degrees_retained": 2,
+    "complete_banach_cauchy_schwarz": 1,
+    "complete_changing_source_coefficients": 4096,
+    "complete_fine_links": 2,
+    "complete_source_ratio_coefficients": 4096,
+    "depth_independent_second_moment": 4,
+    "exact_normalizer_second_difference": 1,
+    "haar_even_moment_recurrence": 49,
+    "haar_transverse_ibp_coefficients": 49,
+    "history_likelihood_cancellation": 120,
+    "independent_copy_product": 1,
+    "likelihood_chi_square_identity": 1,
+    "likelihood_normalization": 1,
+    "nonzero_normalization_contacts": 4,
+    "normalization_contact_mass_zero": 4,
+    "normalized_input_scores": 12,
+    "normalized_mixed_scores": 12,
+    "path_column_maximum": 2,
+    "path_column_residue_counts": 31428,
+    "path_endpoints": 31428,
+    "path_row_counts": 388,
+    "physical_beta_chain_constant": 1,
+    "real_domain_constants": 4,
+    "schur_constant": 2,
+    "source_git_blob": 4,
+    "source_sha256": 4,
+    "terminal_conditional_second_moment": 4
+  },
+  "complete_source_fixture": {
+    "coefficient_count": 4096,
+    "degree_multiplicities": [
+      1,
+      12,
+      66,
+      220,
+      495,
+      792,
+      924,
+      792,
+      495,
+      220,
+      66,
+      12,
+      1
+    ],
+    "generators": 12
+  },
+  "exact_constants": {
+    "fine_link_exponent": "6380/27",
+    "path_column_norm": "145/27",
+    "path_row_norm": "11",
+    "path_square_norm": "1595/27",
+    "second_moment_fixture": "5/4"
+  },
+  "path_incidence": [
+    {
+      "coarse_bonds": 64,
+      "column_histogram": {
+        "11": 432,
+        "147": 48,
+        "19": 432,
+        "219": 16,
+        "27": 144,
+        "3": 3904,
+        "435": 16,
+        "51": 144,
+        "75": 48
+      },
+      "fine_bonds": 5184,
+      "maximum_column_traversals": 435,
+      "original_paths": 5184,
+      "period": 6,
+      "row_traversals": 891
+    },
+    {
+      "coarse_bonds": 324,
+      "column_histogram": {
+        "11": 2187,
+        "147": 243,
+        "19": 2187,
+        "219": 81,
+        "27": 729,
+        "3": 19764,
+        "435": 81,
+        "51": 729,
+        "75": 243
+      },
+      "fine_bonds": 26244,
+      "maximum_column_traversals": 435,
+      "original_paths": 26244,
+      "period": 9,
+      "row_traversals": 891
+    }
+  ],
+  "scientific_parent": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+  "scope": "Finite exact identities and source-pin checks; analytic uniformities require companion proof. No physical interacting lattice integral or B08 closure is asserted.",
+  "status": "passed",
+  "total_declared_checks": 71720
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "file": "sources/physical_defect_gram.md",
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "ref": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+    "path": "n1/research/cliff40_20261126/15/b08_interacting/response/sources/physical_defect_gram.md",
+    "bytes": 12966,
+    "sha256": "e3f5ea95c864230a93e5336ddec797093fe4ee014ba8bddcee935d6c0b14e61f",
+    "git_blob": "b514eea78ffacb05182cb03a4b7942662cfb247e"
+  },
+  {
+    "file": "sources/full_ward_defect_adjoint.md",
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "ref": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+    "path": "n1/research/cliff40_20261126/15/b08_interacting/response/sources/full_ward_defect_adjoint.md",
+    "bytes": 17087,
+    "sha256": "0a70368bc93f471edb4008fb0e7c5e5dc9ca6a91ecf35eff6c0e11fc9f5702e2",
+    "git_blob": "fe4608211f6a5f446ec334451e326bb1cb7d63e3"
+  }
+]
