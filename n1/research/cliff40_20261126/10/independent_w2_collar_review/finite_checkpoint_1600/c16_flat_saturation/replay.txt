@@ -1,0 +1,2 @@
+PASS tree edges/fundamental loops and exact gauge-saturated probability <1e-2740
+log10 conservative cap about -2741.63341487668

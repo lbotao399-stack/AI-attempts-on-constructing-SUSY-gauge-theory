@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "beta": 8,
+  "full_spatial_plaquettes_each_factor": 648,
+  "alpha_leading_lower": "486*q1^12*exp(-114048)",
+  "conservative_lower": "486/16 * 10^-57024",
+  "external_polynomial_degree_cap": 2399992,
+  "polynomial_only_truncation": "delta < 1e-100000",
+  "finite_hopping_certified": false
+}

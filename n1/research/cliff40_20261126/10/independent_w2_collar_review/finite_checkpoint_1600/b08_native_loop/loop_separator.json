@@ -1,0 +1,39 @@
+{
+  "native_shared_cycle": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "sole_flipped_shared_pair": [
+    0,
+    1
+  ],
+  "solo_counts": {
+    "0": 4,
+    "3": 4,
+    "1": 4,
+    "2": 4
+  },
+  "loop_moment": "1/64",
+  "two_native_R00_loop_moment": "1/576",
+  "local_unmarked_frustration_difference_lower": "128 exp(-160) > 128\u00b710^-80",
+  "shared_exp_all_edges_degree200_absolute_error_upper": "10^-190",
+  "strict_conditional_ratio_Z_all_plus_over_frustrated_rounded": [
+    7706.953134800847,
+    7706.953134800847
+  ],
+  "scope": "fixed spatial spectator boundary, four-link loop only; no marked sign or full integral"
+}

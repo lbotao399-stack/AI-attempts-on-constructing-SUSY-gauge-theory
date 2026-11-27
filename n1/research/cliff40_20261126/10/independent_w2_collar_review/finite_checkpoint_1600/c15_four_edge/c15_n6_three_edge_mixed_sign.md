@@ -1,0 +1,19 @@
+# Actual N6 three-edge frame subset: omitted stale weight flips retained mixed response
+
+Use original N6 one-defect field, exact October label law, L=3,J=4 compact cover, and eligible axial origin orders A=(0,1,2,3) and B=(1,0,2,3) from c15_n6_minimal_tag_cache_identity.md. This is an exact conditional tag observable under the original finite law at fixed U, not a global integrated Ward sign, no #173 or Calendar.
+
+On native positive coarse labels choose retained e1 from origin along axis0 to center (3,0,0,0), retained e2 from origin along axis1 to center (0,3,0,0), and an omitted e3 from center (3,0,0,0) along positive axis0 across the seam to original origin, recognizing these are distinct oriented edge labels. Condition on two positive native shared-site-frame events A,B: both neighbor root frames use order A, origin uses either A or B, roots centered. All other site labels and unused bond labels sum according to original probability. Choose V_e1=I and V_e2=−I. All other terminal edges including e3 have been truly Haar-marginalized now. For the stale old posterior, e3 had V_e3=−I and noise z3=1; its old likelihood is carried as a frozen erroneous factor, not differentiated in z1,z2.
+
+At both retained e1 and omitted e3 authentic predictor counts are from c15_n6_shared_frame_marginal_error.md; at retained e2 the exact new four-roll means are
+  A {A_defect^0:43046721}; B {A_defect^0:39792465,A_defect^1:3254256},
+for original defect A_defect=(3/5,4/5,0,0). All three edges use actual strict Best because real part of every quaternion mean exceeds 1/2. Thus every supported bond label agrees exactly in each case; every retained weight has its true native K normalization. Use d_j=trace score(A)−trace score(B) at actual chosen V_j. Rational squared bounds verify
+   .00226 < d1 < .00227,
+  −.00195 < d2 < −.00193,
+  −.00170 < d3 < −.00168.
+The priors of conditioned events are equal since only one eligible frame order changes. The exact conditional native indicator mark h=1_{A} has normalized expectation p=logistic(q), q=z1 d1+z2 d2. The old posterior retained erroneously with e3 factor has p_stale=logistic(q+d3). All −logZ(z) cancel only within these normalized conditional odds; the partition is not replaced. These are conditional probabilities within the A∪B event, not a fictitious approximation to its tiny full tag probability.
+
+For the two **independent retained** angular noise scales z1,z2 (a diagnostic extension allowing individual normalized K factors), direct differentiation gives
+  ∂1∂2 E[h] = d1 d2 p(1−p)(1−2p).
+This equals the true conditional centered triple moment Cum(h,r1,r2); omitted e3 and its true Haar derivative contribute zero. At z1=z2=1, q is positive in (.00031,.00034), q+d3 is negative in (−.00139,−.00134). Since d1d2<0, the correct normalized retained mixed response is STRICTLY POSITIVE, while the stale response is STRICTLY NEGATIVE. This is a genuine native shared-frame conditional cross-mark witness, not only a stale-odds difference or a physical Ward mark claim. The actual common native z setting equals 1 for evaluation, while mixed partial deliberately asks an independent variation of two normalized factors. If old cache is differentiated with the new z's, additional chain-rule terms apply and this comparison is no longer the stated frozen cache.
+
+The exact response mismatch is bounded by |d1d2||d3|/8: logistic'''(q)=x(1−6x) with x=p(1−p)∈[0,1/4], so absolute ≤1/8. More generally any bounded fixed-A/B mark h multiplies by h(A)−h(B) if it is constant across each event. A full priors and broader fields computation can write Cum(h,r1,r2) on true shared posterior, but this conditional sign need not survive summing (nor does h equal an original fine Ward projection). Exact native connector arithmetic and rational sign enclosure below. No sampling, Git changes, or result on integrated physical C15.
