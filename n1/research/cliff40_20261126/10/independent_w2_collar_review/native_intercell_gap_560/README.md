@@ -1,0 +1,5 @@
+# Actual canonical AP intercell coercivity releases 560 native physical Haar directions
+
+In the canonical original lifted operator, independent exact shortest-path, AP seam and local Neumann checks show Re L>=1295/2592, with arbitrary physical cross-cell rotations on these fixed flat interiors. This gives the compression of the actual changed inverse <2.002 and replaces the earlier poor SS small-norm gap. The intercell positivity does not require pairwise endpoint disjointness; the projected proof here still uses disjoint sites for its own norms.
+
+Same original positive conditional law with 560 fully released links, including the prior complete 540 + physical 20. Real 358 compact cut links retain six components/390 shared faces/38 genuine cycles. Strict .049<p<.928, all temporal angles accounted for, no spatial tail cutoff needed. Whole-law physical support gives >99.999994% mass with >=532 genuine original marked plaquettes of chord>.025, >=422 actually shared. 3,337 remaining original outer caps; no ambient, unlifted or later mixed-history acceptance.

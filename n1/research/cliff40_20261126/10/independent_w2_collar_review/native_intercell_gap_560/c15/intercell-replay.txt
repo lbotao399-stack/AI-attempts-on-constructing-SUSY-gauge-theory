@@ -1,0 +1,1 @@
+PASS actual canonical flat-interior AP cells and all intercell rotations; gap 1295/2592, inverse<2.002, original cap log<.005

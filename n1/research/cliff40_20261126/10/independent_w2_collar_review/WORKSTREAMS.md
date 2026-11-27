@@ -421,3 +421,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [Native anisotropic pair, 522 lift, loop and normalized tail](native_anisotropic522_axloop_20tail/README.md): real quiet support and phase checks, broader native C15/B08, noncentral native C16, and actual-Z E07 angular tail.
 
 - [Native 540, three axial attachments, 24-Haar pairing and one Wilson tangent](native_540_3ax_24_odd/README.md): exact original CPU cross-replay of the current scopes, no global promotion.
+
+- [Canonical AP intercell gap and 560-link same-law lift](native_intercell_gap_560/README.md): exact local Wilson energy releases arbitrary cross-cell orientations for the gap; independent 560 applied geometry and whole-law chord support.
