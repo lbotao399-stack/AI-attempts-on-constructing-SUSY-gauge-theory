@@ -1,0 +1,102 @@
+{
+  "4": [
+    {
+      "node": 0,
+      "positive_count": 567,
+      "negative_count": 1001,
+      "positive": 0.0001991770374880175,
+      "negative": 0.0006426418998643352,
+      "raw_b": -0.0004434648623763176,
+      "common_cadence_z": 0.6931270024739853,
+      "normalized_b": -0.0009230677504604049,
+      "paired_z_squared": 0.4804250412668872,
+      "relative_margin": 0.5267936401752631,
+      "stable_ordered_summand_signs": 1568,
+      "raw_d": -0.00013316463646251663,
+      "normalized_d": -0.0002771808813930895,
+      "positive_to_negative": 0.30993472030078456
+    },
+    {
+      "node": 1,
+      "positive_count": 567,
+      "negative_count": 1001,
+      "positive": 0.0004144370309508215,
+      "negative": 0.001337306451049828,
+      "raw_b": -0.0009228694200990065,
+      "common_cadence_z": 1.0,
+      "normalized_b": -0.0009228694200990065,
+      "paired_z_squared": 1.0,
+      "relative_margin": 0.5268290874671936,
+      "stable_ordered_summand_signs": 1568,
+      "raw_d": -0.000277076790148836,
+      "normalized_d": -0.000277076790148836,
+      "positive_to_negative": 0.3099043084892586
+    },
+    {
+      "node": 2,
+      "positive_count": 567,
+      "negative_count": 1001,
+      "positive": 0.0008623119691302048,
+      "negative": 0.0027827834518830753,
+      "raw_b": -0.0019204714827528704,
+      "common_cadence_z": 1.4427147282471964,
+      "normalized_b": -0.0009226711298832045,
+      "paired_z_squared": 2.0814257858383356,
+      "relative_margin": 0.5268645291647835,
+      "stable_ordered_summand_signs": 1568,
+      "raw_d": -0.0005764982217301355,
+      "normalized_d": -0.00027697274882568533,
+      "positive_to_negative": 0.30987390288909794
+    }
+  ],
+  "8": [
+    {
+      "node": 0,
+      "positive_count": 549,
+      "negative_count": 1019,
+      "positive": 5.734222708254748e-05,
+      "negative": 0.00016560145221915487,
+      "raw_b": -0.00010825922513660739,
+      "common_cadence_z": 0.6970345375790823,
+      "normalized_b": -0.00022282110266172317,
+      "paired_z_squared": 0.485857138104904,
+      "relative_margin": 0.4855900175133637,
+      "stable_ordered_summand_signs": 1568,
+      "raw_d": -3.9625115074917815e-06,
+      "normalized_d": -8.155713125555398e-06,
+      "positive_to_negative": 0.3462664506508162
+    },
+    {
+      "node": 1,
+      "positive_count": 549,
+      "negative_count": 1019,
+      "positive": 0.00011798083270273443,
+      "negative": 0.00034076342914293045,
+      "raw_b": -0.000222782596440196,
+      "common_cadence_z": 1.0,
+      "normalized_b": -0.000222782596440196,
+      "paired_z_squared": 1.0,
+      "relative_margin": 0.4856357124640104,
+      "stable_ordered_summand_signs": 1568,
+      "raw_d": -8.138700956518566e-06,
+      "normalized_d": -8.138700956518566e-06,
+      "positive_to_negative": 0.3462250423981041
+    },
+    {
+      "node": 2,
+      "positive_count": 549,
+      "negative_count": 1019,
+      "positive": 0.00024273745976731719,
+      "negative": 0.0007011812242446876,
+      "raw_b": -0.0004584437644773704,
+      "common_cadence_z": 1.4346301438696552,
+      "normalized_b": -0.00022274407797665273,
+      "paired_z_squared": 2.058163613829816,
+      "relative_margin": 0.4856814175229737,
+      "stable_ordered_summand_signs": 1568,
+      "raw_d": -1.671579891177096e-05,
+      "normalized_d": -8.12170544077571e-06,
+      "positive_to_negative": 0.3461836275333727
+    }
+  ]
+}
