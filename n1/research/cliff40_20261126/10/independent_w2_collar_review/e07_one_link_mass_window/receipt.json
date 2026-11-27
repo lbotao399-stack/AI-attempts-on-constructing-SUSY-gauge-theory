@@ -1,0 +1,185 @@
+{
+  "status": "PASS",
+  "scope": "independent single-link perturbations only, all certified bare masses, original AP; no solver or ensemble",
+  "original_mass_interval": [
+    "-1/2592",
+    "0"
+  ],
+  "verified_full_source_column_norm_upper": 1.2701271999919483,
+  "field_interpolation_error_upper": 1.0592194738454506e-08,
+  "prerequisite_sha256": {
+    "anchors": "7953ccdccd497f6a646e2db392fb6ec228658fe3aee83b815aa0b1506b1263d9",
+    "mass_receipt": "5ddca05ca036c85b92a733855f14c70d0c4cbbf18549f7bde74b75e8a30032ba",
+    "row_receipt": "ee3dffec32a5e7e4cff43f647405f79455d2c9604f132417cea8e42eeeaab023"
+  },
+  "link_certificates": [
+    {
+      "name": "source origin spatial",
+      "bond_base": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "axis": 1,
+      "base_index": 0,
+      "neighbor_index": 36,
+      "clover_source_magnetic_exact_counts": [
+        2,
+        2,
+        0
+      ],
+      "sink_B_count_squared": 0,
+      "affected_D4_difference_count_squared": [
+        0,
+        0
+      ],
+      "clover_norm_lipschitz": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "changes_temporal_transport": [
+        false,
+        false
+      ],
+      "exact_archived_endpoint_column_norm_upper": 1.0631964472055373,
+      "chord_radius": "2^-26",
+      "floors_minus_BB_D4": [
+        0.013350413604212644,
+        0.0013046326166787094
+      ],
+      "test_next_radius": [
+        0.012344097074011037,
+        -0.0013638638905019596
+      ]
+    },
+    {
+      "name": "far spatial at D4 midpoint",
+      "bond_base": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "axis": 1,
+      "base_index": 777,
+      "neighbor_index": 813,
+      "clover_source_magnetic_exact_counts": [
+        0,
+        0,
+        0
+      ],
+      "sink_B_count_squared": 24,
+      "affected_D4_difference_count_squared": [
+        42,
+        42
+      ],
+      "clover_norm_lipschitz": [
+        0,
+        5,
+        7,
+        7
+      ],
+      "changes_temporal_transport": [
+        false,
+        false
+      ],
+      "exact_archived_endpoint_column_norm_upper": 0.0036456537342839774,
+      "chord_radius": "2^-18",
+      "floors_minus_BB_D4": [
+        0.013435609122376128,
+        0.001546040013351402
+      ],
+      "test_next_radius": [
+        0.012492874140208773,
+        -0.0009383627767564905
+      ]
+    },
+    {
+      "name": "far temporal at D4 midpoint",
+      "bond_base": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "axis": 0,
+      "base_index": 777,
+      "neighbor_index": 993,
+      "clover_source_magnetic_exact_counts": [
+        0,
+        0,
+        0
+      ],
+      "sink_B_count_squared": 0,
+      "affected_D4_difference_count_squared": [
+        18,
+        648
+      ],
+      "clover_norm_lipschitz": [
+        0,
+        0,
+        5,
+        26
+      ],
+      "changes_temporal_transport": [
+        false,
+        true
+      ],
+      "exact_archived_endpoint_column_norm_upper": 0.003462109602277231,
+      "chord_radius": "2^-18",
+      "floors_minus_BB_D4": [
+        0.01350864103862542,
+        0.0014208000459439173
+      ],
+      "test_next_radius": [
+        0.012640032728040517,
+        -0.0011859495448617312
+      ]
+    },
+    {
+      "name": "far spatial at source time",
+      "bond_base": [
+        0,
+        3,
+        3,
+        3
+      ],
+      "axis": 1,
+      "base_index": 129,
+      "neighbor_index": 165,
+      "clover_source_magnetic_exact_counts": [
+        0,
+        0,
+        0
+      ],
+      "sink_B_count_squared": 0,
+      "affected_D4_difference_count_squared": [
+        0,
+        0
+      ],
+      "clover_norm_lipschitz": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "changes_temporal_transport": [
+        false,
+        false
+      ],
+      "exact_archived_endpoint_column_norm_upper": 0.003646765632029466,
+      "chord_radius": "2^-18",
+      "floors_minus_BB_D4": [
+        0.013463412099951277,
+        0.0016042760013847115
+      ],
+      "test_next_radius": [
+        0.01254847545766454,
+        -0.0008219041923805933
+      ]
+    }
+  ]
+}

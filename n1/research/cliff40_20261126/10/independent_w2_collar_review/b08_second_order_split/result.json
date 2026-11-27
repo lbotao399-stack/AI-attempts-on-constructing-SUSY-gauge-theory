@@ -1,0 +1,85 @@
+{
+  "fixtures": [
+    {
+      "local_links": [
+        [
+          0,
+          0
+        ]
+      ],
+      "scalar_shift": "145/5472",
+      "chirality_split": "0",
+      "discriminant": "0",
+      "case": "second-order degenerate"
+    },
+    {
+      "local_links": [
+        [
+          0,
+          1
+        ]
+      ],
+      "scalar_shift": "145/5472",
+      "chirality_split": "0",
+      "discriminant": "0",
+      "case": "second-order degenerate"
+    },
+    {
+      "local_links": [
+        [
+          0,
+          2
+        ]
+      ],
+      "scalar_shift": "31/912",
+      "chirality_split": "0",
+      "discriminant": "0",
+      "case": "second-order degenerate"
+    },
+    {
+      "local_links": [
+        [
+          0,
+          3
+        ]
+      ],
+      "scalar_shift": "31/912",
+      "chirality_split": "0",
+      "discriminant": "0",
+      "case": "second-order degenerate"
+    },
+    {
+      "local_links": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "scalar_shift": "7/171",
+      "chirality_split": "0",
+      "discriminant": "0",
+      "case": "second-order degenerate"
+    },
+    {
+      "local_links": [
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "scalar_shift": "13/192",
+      "chirality_split": "0",
+      "discriminant": "0",
+      "case": "second-order degenerate"
+    }
+  ],
+  "scope": "Projected physical unit-link tangents around pinned commuting AP reference; exact Clifford 4x4 Fourier blocks only; no native field solve"
+}
