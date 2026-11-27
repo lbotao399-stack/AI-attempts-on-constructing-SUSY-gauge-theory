@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "spin_sum_source_operator_native_cap": 9216,
+  "parity_geometric_mean_native_factor": 18432,
+  "needed_shift_classes_with_reflection": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "ordinary_AP_P_traces_needed_for_entire_x1_parity_array_max": 8,
+  "pair_fixture_saturates_geometric_bound": true,
+  "raw_BB_target_margin": "7.06e-1348",
+  "actual_phase_dominance_proven": false
+}

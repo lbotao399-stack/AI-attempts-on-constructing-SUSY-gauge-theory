@@ -353,3 +353,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 01:00 UTC+08: [Original Ward evaluation contracts](physical_gates_2500/README.md): absolute six-moment margin, Ward source/Pf polynomial costs, true C15 K angular bounds and E07 physical BB sector LP. No accepted score change.
 
 - 01:09 UTC+08: [Native spatial propagation and physical fallback](physical_gates_2508/README.md): B08 native holonomy limits, C15 genuine large-angle K, E07 nonzero negative-phase BB sectors. No score change.
+
+- 01:13 UTC+08: [Matched original source and sector certificates](physical_gates_2513/README.md): native B08 positive trace recipe, C14 48-term coherent magnetic bound, C16 true signed plaquette conditional, and original E07 relative twist ports. No accepted score change.

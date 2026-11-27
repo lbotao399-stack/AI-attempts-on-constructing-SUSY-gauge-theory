@@ -1,0 +1,3 @@
+true same-slice rotation rows: 12 middle cancellations; surviving 12 per t2,t4
+native Pauli vector row identity: no cross-plane squared-norm terms
+positive same-AP commutator ratio spectral upper 0.2845206703849184  < 2/7; normalized magnetic HS² upper 768

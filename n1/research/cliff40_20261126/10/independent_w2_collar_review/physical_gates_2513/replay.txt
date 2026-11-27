@@ -1,0 +1,9 @@
+PASS actual conditioned amplification <1e-10 and numerical enclosure envelope
+c14_order/e07_coherent_magnetic_norm.py:5:rows=json.loads(Path('e07_whole_order.json').read_text())
+check.py: OK
+README.md: OK
+receipt.json: OK
+check.py: OK
+README.md: OK
+receipt.json: OK
+PASS independently replayed native plaquette conditional positive control and all six AP Fourier interval rows.

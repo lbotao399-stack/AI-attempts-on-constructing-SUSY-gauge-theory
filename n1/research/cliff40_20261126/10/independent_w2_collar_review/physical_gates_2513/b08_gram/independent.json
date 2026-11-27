@@ -1,0 +1,24 @@
+{
+  "scope": "matched original beta8 vacuum positivity and exact k=0 Gram extraction; physical positive norm values not yet acquired",
+  "pins": {
+    "Fock.md": "4c9edde331c89a889dc235e0963b2a290614afae04bac08ee0ce5c687c359a0b",
+    "marks.md": "7cf0fa0b45f3aae967a5ec416c14dd34f62b8b1df9b0b91dd011d8c63e2345cb",
+    "physical.md": "aa2a8bceea2a7e4cd742820abcd86bb15d84f74126b8be89b7c3e31b9524c53a",
+    "positive.md": "fbc737c16ad3400d4849adc680dea90e0c4f5531c03427d9efda097ccc8f0f08",
+    "thermal.md": "698530ada155de378f8d253223a01626a196038f6cdda30c37fde86f7c2e4e31"
+  },
+  "N": 36,
+  "Vs": 46656,
+  "matched_signed_Z_proof_exponent": 28553472,
+  "whole_cap_Z_ratio_upper": "2719/1000",
+  "whole_cap_state_trace_norm_upper": "500001/1000000",
+  "physical_word_lengths": [
+    34,
+    36,
+    38
+  ],
+  "gram_source_sym_acquisition_forms": 4,
+  "normalized_positive_gram_halfwidth_each": "1/5000000",
+  "auxiliary_exact_polarization": true,
+  "actual_beta8_gram_moments_present": false
+}

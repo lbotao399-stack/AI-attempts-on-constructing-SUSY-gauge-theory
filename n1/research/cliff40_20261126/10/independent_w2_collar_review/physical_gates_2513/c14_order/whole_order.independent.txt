@@ -1,0 +1,3 @@
+native J2/J3 per site ordered categories {'ELECTRIC_CAR_ON_GAP_ENDPOINT': 72, 'MAG_SINGLE_SLICE': 48, 'ELECTRIC_CAR_SEPARATE_SLICE': 24, 'MAG_TRANSPORTED_OPEN_COLOR': 48}
+48 exterior leaf rows, 24 adjacent native CAR endpoints, 24 separated; no half-gap movement certified
+same original AP positive norm control J2 site magnetic leaf fully weighted: upper 84

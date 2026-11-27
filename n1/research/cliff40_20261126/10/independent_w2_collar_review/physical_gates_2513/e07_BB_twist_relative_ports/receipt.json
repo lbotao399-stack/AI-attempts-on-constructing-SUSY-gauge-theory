@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "spatial_translation_cycle_count": 36,
+  "native_odd_twist_full_skew_update_rank": 2160,
+  "raw_native_BB_source_rank_cap": 4,
+  "raw_native_BB_skew_mark_rank_cap": 8,
+  "changed_native_Wilson_plaquettes": 648,
+  "relative_gauge_log_factor_abs_cap": 10368,
+  "singular_base_bordered_Pf_test": true,
+  "actual_BB_sign_established": false
+}
