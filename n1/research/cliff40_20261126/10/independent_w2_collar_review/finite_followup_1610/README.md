@@ -1,0 +1,2 @@
+# 16:10 follow-up acceptance gates, no running jobs
+Original noncommuting fixed-gauge AP N6 update is now tested by rational pivot anchors, not generic hot/archived sampling. An original large bare-mass magnetic orientation counterexample defeats inference from action/gauge magnitude. Matched C15 edge mask jointly uses both cache identities, C16 requires a real joint covariance witness. E07 exact short-time sufficient margins are not measured; exact contact-free D4 EOM does not remove the other chirality or imply a sign. No rubric promotion.

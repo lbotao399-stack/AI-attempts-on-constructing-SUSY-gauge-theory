@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "native_BB_operator_product_upper": 9216,
+  "one_step_sufficient": "G1>1e-158",
+  "two_step_sufficient": "G2>1e-321",
+  "actual_short_time_lower_verified": false,
+  "actual_ABS_sign": false
+}

@@ -1,0 +1,27 @@
+{
+  "results": [
+    {
+      "sink_inverse": false,
+      "native_action": "24/5",
+      "magnetic_source_sq": "16/25",
+      "full_time_slice_sink_sq": "128/25",
+      "strict_C_upper": "2",
+      "hopping_coefficient": "8/25",
+      "verified_finite_bare_mass": "508",
+      "error_scaled_by_mu3_upper": "32/127",
+      "mark_and_oriented_raw_cofactor_sign": 1
+    },
+    {
+      "sink_inverse": true,
+      "native_action": "24/5",
+      "magnetic_source_sq": "16/25",
+      "full_time_slice_sink_sq": "128/25",
+      "strict_C_upper": "2",
+      "hopping_coefficient": "-8/25",
+      "verified_finite_bare_mass": "508",
+      "error_scaled_by_mu3_upper": "32/127",
+      "mark_and_oriented_raw_cofactor_sign": -1
+    }
+  ],
+  "scope": "fixed gauge fields, native origin0 and full spatial sink; not ensemble or near-zero mass"
+}
