@@ -1,0 +1,29 @@
+{
+  "gauge_orbits": "root-fixed maximal tree exact Haar factorization, no FP factor",
+  "N": 36,
+  "vertices": 1679616,
+  "total_links": 6718464,
+  "free_site_gauges": 1679615,
+  "independent_quotient_links": 5038849,
+  "Haar_floor_exponent_old": 1646023680,
+  "Haar_floor_exponent_quotient": 1234518005,
+  "actual_Haar_ratio_power_of_two_strict_lower": 401427985,
+  "disjoint_mark_preserving_images": 96,
+  "restricted_tau1_lower": "7231123675960534436597/5764607523034234880000",
+  "patch_relative_tau1_raw_lower": "5/4",
+  "necessary_complement_threshold_interval": [
+    "9/100000000",
+    "1/10000000"
+  ],
+  "guaranteed_ratio_absolute_complement_to_sufficiency_threshold_strict_lower": "12500000",
+  "scope": "only one-patch absolute-complement obstruction; no lower bound on magnitude of genuinely signed total complement"
+}
+centered-link identity: tanh8, cube term, 27 disjoint cube constant/empty lower: 0.9999997749296758 0.9999986495788152 134215281.14022383
+actual embedded SU2 cube Abelian flux angles pi/3: [3, -1, -1, -1, 0, 0] nonzero edges: [(((1, 0, 0), 2), 1), (((0, 0, 0), 2), 2), (((0, 1, 0), 2), -1)]
+closed-cube mod-2 contour signed coefficient < -0.997988574578875
+PASS N36 actual derivative arm and AP reflection test
+97 6 same site charged derivative 0 same site color-and-spin trace curvature 19 components [[63, 0, 0, 0], [0, 63, 0, 0], [0, 0, 63, 0], [0, 0, 0, 63]]
+193 49 same site charged derivative 0 same site color-and-spin trace curvature 133 components [[89, 0, 0, 0], [0, 89, 0, 0], [0, 0, 89, 0], [0, 0, 0, 89]]
+README.md: OK
+check.py: OK
+receipt.json: OK

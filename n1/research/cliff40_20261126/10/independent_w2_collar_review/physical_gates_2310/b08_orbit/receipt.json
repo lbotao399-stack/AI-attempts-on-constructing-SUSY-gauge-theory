@@ -1,0 +1,18 @@
+{
+  "fixture_sha256": "b79ddf2ae3c8856022dc57ca0b196e7d8cf0a658b23ad68c02694b8f72604fa2",
+  "delta": "1/1208925819614629174706176",
+  "delta_approx": 8.271806125530277e-25,
+  "pointwise_mark_drift": "1493775675/9223372036854775808",
+  "pointwise_mark_drift_approx": 1.6195548320410008e-10,
+  "D_and_P_quadratic_drift_approx": 4.534753529767261e-09,
+  "pointwise_mark_derivative_drift_approx": 2.1855898682662453e-07,
+  "local_normalized_derivative_of_P_drift_approx": 7.415295496920975e-06,
+  "logweight_derivative_drift_approx": 6.068662418293527e-11,
+  "certified_joint_local_D_upper": "-8",
+  "certified_sign_endpoint_margin": "49/100000000",
+  "complement_abs_mark_mass_ratio_strict_lower": "9/100000000",
+  "Haar_mass_lower": "2^(-1646023680)",
+  "Sg_delta_bound": "19683/590295810358705651712",
+  "Pf_floor": "700^(-10077696)",
+  "scope": "same fixed original beta and full probes; local restricted product-Haar patch or fixed field in it, no global signed claim"
+}

@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "N2_scaled_AP_P": [
+    {
+      "AP": true,
+      "positive_congruence_det_power_of_two": 12,
+      "minus_logdet_scale_enclosure": [
+        "125.46716090854933708293",
+        "125.46716090855514368577"
+      ],
+      "contains_exact_native_CRT": true,
+      "orientation_independent_W": true,
+      "exact_sparse_residual_upper": 3.676718963316165e-15,
+      "directed_binary64_residual_upper": 1.9469509496012844e-12,
+      "directed_to_exact_residual_ratio": 529.5348839622105,
+      "directed_log_pf_full_width_proxy": 3.0747987544023993e-09,
+      "directed_passes_1e_9": false,
+      "executed_dense_12_products": 204,
+      "structural_zero_candidates_skipped": 308,
+      "illegal_nonzero_skip": "RHO_GE_ONE"
+    },
+    {
+      "AP": false,
+      "positive_congruence_det_power_of_two": 12,
+      "minus_logdet_scale_enclosure": [
+        "113.90939550825470451327",
+        "113.90939550829350046520"
+      ],
+      "contains_exact_native_CRT": true,
+      "orientation_independent_W": true,
+      "exact_sparse_residual_upper": 5.135082873827141e-15,
+      "directed_binary64_residual_upper": 2.279533557543739e-12,
+      "directed_to_exact_residual_ratio": 443.9136842683162,
+      "directed_log_pf_full_width_proxy": 1.7222053948903165e-08,
+      "directed_passes_1e_9": false,
+      "executed_dense_12_products": 204,
+      "structural_zero_candidates_skipped": 308,
+      "illegal_nonzero_skip": "RHO_GE_ONE"
+    }
+  ],
+  "N6_PLAN_ONLY": {
+    "fixed_symbolic_factor_block_multiplications": 31125343,
+    "exact_residual_block_multiplications": 31386665,
+    "residual_real_GEMMs": 156933325,
+    "residual_real_mac_estimate": 271180785600,
+    "rho_target_if_width_1e_9": "approximately <=1.286e-13 before pivot-log errors",
+    "packed_factor_values_bytes": 602085888,
+    "row_stream_temp_bound_bytes": 4478976,
+    "actual_N6_factor_or_residual_run": false
+  },
+  "thermal_trace_error_certified": false
+}

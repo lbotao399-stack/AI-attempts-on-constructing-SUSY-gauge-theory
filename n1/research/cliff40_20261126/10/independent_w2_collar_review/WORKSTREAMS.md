@@ -311,3 +311,7 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 ### 2026-11-27 23:06 UTC+08:00: positive-measure restricted original Ward bracket
 
 - [Six checked gates](physical_gates_2306/README.md), including an honest original N36 restricted Haar bracket with explicit determinant margin and missing complement, two nonflat full gauge-orbit controls, and exact residual validation. No full fixed-output witness or canonical promotion.
+
+### 2026-11-27 23:10 UTC+08:00: original orbit support and exact Schur contact
+
+- [Six replayed physical scopes](physical_gates_2310/README.md): expanded restricted actual Ward bracket / rigorously failed absolute-complement shortcut, original AP source parity, nonzero full local C15 Schur variation, true local-orbit C16 polymer response, signed contour countercontrol, and native sparse cost. No full-law or score claim.
