@@ -1,0 +1,34 @@
+{
+  "frozen_time_bonds": [
+    0,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    35
+  ],
+  "free_bond_count": 28,
+  "twist_bond": 20,
+  "max_conditional_contrast_uniform_tanh_quarter_display": 2.7755575615628914e-17,
+  "reports": {
+    "small": [
+      2.68435456e-20,
+      5.36870912e-20
+    ],
+    "almost_aligned": [
+      0.9723747443770956,
+      0.9859939112982159
+    ],
+    "opposite": [
+      -0.9723747443770956,
+      -70.39752012798662
+    ],
+    "exact_cancel": [
+      0.0,
+      0.0
+    ]
+  },
+  "actual_native_exterior_integration": false
+}

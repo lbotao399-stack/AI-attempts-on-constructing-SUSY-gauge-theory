@@ -1,0 +1,9 @@
+{
+  "walsh_monoterm_tests": 8,
+  "paired_negative_P_axis": 3,
+  "changed_temporal_plaquettes": 2592,
+  "changed_spatial_plaquettes": 432,
+  "unaveraged_weight_ratio_exact": "exp(-48384)",
+  "symmetric_base_ratio_upper": "8 exp(-27648)",
+  "native_global_moment_measured": false
+}

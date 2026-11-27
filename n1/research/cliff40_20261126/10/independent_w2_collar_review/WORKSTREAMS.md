@@ -367,3 +367,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [Native seam neighborhoods, bad-star positivity and physical flux sectors](native_seams_2547/README.md): full C14 negative conditional repair on two positive-Haar neighborhoods; C15 spatial Wilson domination requires a seven-column bad star; B08 physical zero flux weight >1/8; E07 actual adjacent BB has pointwise opposite signs. Independent finite-scope replays; no global margin.
 
 - [Opposite native seam signs and exact projected-source cuts](opposite_mark_2551/README.md): same C14 full hard repair positive and negative on original AP neighborhoods; B08 all seven nontrivial source sectors bounded by one axis twist; genuine E07 adjacent two-link Haar kernel. Each checker replayed; no ambient sign inferred.
+
+- [Native finite weighted cuts and two directed 15-site arcs](weighted_native_2555/README.md): original C15 signed denominator positive to -2^-733, C14 signed imbalance paired at true densities, B08 exact same-source three-axis ring moments, C16 all 92 factors on genuine 15-site pinned arcs. No global margin.

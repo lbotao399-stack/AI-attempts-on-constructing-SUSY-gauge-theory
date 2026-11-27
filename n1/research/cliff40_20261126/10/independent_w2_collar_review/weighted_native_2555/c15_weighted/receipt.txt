@@ -1,0 +1,1 @@
+PASS native gauge 4-cycle topology, true symptomatic seven-column bound, exact signed radius 2^-2384

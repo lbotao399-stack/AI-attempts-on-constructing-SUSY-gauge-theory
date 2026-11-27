@@ -1,0 +1,1 @@
+PASS: degree, marginal slab constants, majority, and strict signed radius 2^-733; diagnostic bound remains trivial

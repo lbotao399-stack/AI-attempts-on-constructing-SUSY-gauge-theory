@@ -1,0 +1,12 @@
+From this packet root:
+python3 -I -B -W error c15_weighted/verify_c15_w5_native_weighted_bad_star.py | diff -u c15_weighted/receipt.txt -
+python3 -I -B -W error c15_weighted/verify_c15_w5_native_weighted_star_fejer.py | diff -u c15_weighted/fejer_replay.txt -
+python3 -I -B -W error b08_twist/check.py | diff -u b08_twist/check.json -
+python3 -I -B -W error b08_joint/check.py | diff -u b08_joint/check.json -
+(cd b08_eval && python3 -B -W error check.py | diff -u receipt.txt -)
+python3 -I -B -W error c14_density/e07_native_pair_union.py | diff -u c14_density/e07_native_pair_union.txt -
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -B -W error c14_density/e07_native_pair_density.py ../native_seams_2547/legacy
+For C16, in c16_arcs:
+clang++ -std=c++17 -O2 -ffp-contract=off native48_axial_hierarchy_dp.cpp -o axial
+for id in -7 -8; do python3 -B -W error native48_axial_hierarchy_nodes.py 22 63 15 "$id" >/dev/null; ./axial "15_${id}_63" | diff -u "native48_axial_hier_15_${id}_63_raw.json" -; done
+python3 -I -B -W error native48_axial_hierarchy_finalize.py | diff -u native48_axial_hierarchy_certified.json -

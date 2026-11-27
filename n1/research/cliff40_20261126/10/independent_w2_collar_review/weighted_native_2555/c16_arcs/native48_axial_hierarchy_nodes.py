@@ -1,0 +1,104 @@
+from fractions import Fraction as Q
+from math import factorial,cos,pi
+from collections import defaultdict
+from native48_polymer import edge,neighbors
+from native48_nonflat import qsign
+from native48_pilot import R as PROBE
+from itertools import combinations
+import json
+import sys
+N=int(sys.argv[1]) if len(sys.argv)>1 else 22
+mask=int(sys.argv[2]);nsite=int(sys.argv[3]);start=int(sys.argv[4])
+assert 8<=nsite<=15
+key=f'{nsite}_{start}_{mask}'
+a=(4,6,5,3);R=[((a[0]+i)%16,(a[1]-i)%16,*a[2:]) for i in range(start,start+nsite)]
+Y={y for x in R for y in neighbors(x)}
+sg=lambda o,v:(lambda e:qsign(e[:4],e[4],0,1))(edge(o,v)[0])
+
+marks=sorted(e for e in PROBE[0] if any(e[:4]==o or ((e[0]+(e[4]==0))%16,(e[1]+(e[4]==1))%16,(e[2]+(e[4]==2))%16,(e[3]+(e[4]==3))%16)==o for o in Y))
+assert len(marks)==6
+one=defaultdict(list);pair=defaultdict(list)
+for y in sorted(Y):
+ Z=set(neighbors(y)); ids=sorted(i for i,a in enumerate(R) if a in Z)
+ L=[]
+ for z in sorted(Z):
+  e=edge(y,z)[0]
+  k=(int(PROBE[0][e]) if (e in marks and mask>>marks.index(e)&1) else 0)*(1 if e[:4]==y else -1)
+  group=0 if z not in R else 1+ids.index(R.index(z))
+  L.append((group,sg(y,z),k))
+ h=sum(s for g,s,k in L if g==0)
+ a=sum(s for g,s,k in L if g==1)
+ b=sum(s for g,s,k in L if g==2)
+ D=defaultdict(int);V=defaultdict(int)
+ for (u,s,k),(v,t,l) in combinations(sorted(L),2):
+  D[u,v]+=s*t*(l-k)
+  V[u,v]+=s*t*(l-k)**2
+ row=(h,a,b,D[0,1],D[0,2],D[1,2],V[0,0],V[0,1],V[0,2],V[1,2])
+ if len(ids)==1:one[ids[0]].append(row)
+ else:
+  assert len(ids)==2 and ids[1]==ids[0]+1
+  pair[ids[0]].append(row)
+assert sum(map(len,one.values()))==4*nsite+4 and len(pair)==nsite-1 and all(len(w)==2 for w in pair.values())
+def atan(x):
+ a=sum((-1)**i*x**(2*i+1)/(2*i+1) for i in range(32))
+ return a,a+x**65/65
+a1,a2=atan(Q(1,5)),atan(Q(1,239))
+pilo=16*a1[0]-4*a2[1];pihi=16*a1[1]-4*a2[0]
+def lohi_cos(x):
+ s=sum((-1)**j*x**(2*j)/factorial(2*j) for j in range(22))
+ return s,s+x**44/factorial(44)
+def sq(t):return (0 if t[0]<=0<=t[1] else min(x*x for x in t),max(x*x for x in t))
+def cheb(n):
+ return [((lohi_cos(pihi*i/(n+1))[0],lohi_cos(pilo*i/(n+1))[1])) for i in range(1,n+1)]
+def poly(t,x):return sum(y*x**k for k,y in enumerate(t))
+def Leg(n):
+ A=[Q(1)];B=[Q(),Q(1)]
+ for j in range(1,n):
+  T=[Q()]*(j+2)
+  for k,x in enumerate(B):T[k+1]+=Q(2*j+1,j+1)*x
+  for k,x in enumerate(A):T[k]-=Q(j,j+1)*x
+  A,B=B,T
+ return B
+def leg_nodes(n):
+ t=Leg(n);pj=[j*t[j] for j in range(1,len(t))]
+ maxdd=sum(j*(j-1)*abs(t[j]) for j in range(2,len(t)))
+ prev=Q(1);ans=[]
+ for i in range(1,n+1):
+  x=cos(pi*(i-.25)/(n+.5))
+  for j in range(15):
+   a,b=1.,x
+   for l in range(1,n):a,b=b,((2*l+1)*x*b-l*a)/(l+1)
+   g=b;p=n*(x*b-a)/(x*x-1);x-=g/p
+  g=Q(str(x));D=Q(1,10**11)
+  lo,hi=g-D,g+D
+  assert -1<lo<hi<prev and poly(t,lo)*poly(t,hi)<0
+  # Exact sign bisection to 1e-33. Exact zero root handled.
+  while hi-lo>Q(1,10**33):
+   mid=(lo+hi)/2;u=poly(t,mid)
+   if not u:lo=hi=mid;break
+   if u*poly(t,lo)>0:lo=mid
+   else:hi=mid
+  prev=lo
+  x0=(lo+hi)/2;D=(hi-lo)/2
+  p0=poly(pj,x0);p2=sq((p0-D*maxdd,p0+D*maxdd));z=sq((lo,hi))
+  assert p2[0]>0
+  w=(1/((1-z[0])*p2[1]),1/((1-z[1])*p2[0]))
+  ans.append(((lo,hi),w))
+ return ans
+def dec(x,up):
+ D=10**30
+ z=-(-x*D//1) if up else x*D//1
+ return str(z)+ 'e-30'
+def emit(t):return ' '.join(dec(x,i) for i,x in enumerate(t))
+n=4*N+1
+with open(f'native48_axial_hier_{key}.txt','w') as f:
+ print(n,N+1,nsite,file=f)
+ for v in cheb(n):
+  sqv=sq(v);w=tuple(Q(2,n+1)*(1-z) for z in sqv[::-1])
+  print(emit(v),emit(w),file=f)
+ for v,w in leg_nodes(N+1):print(emit(v),emit(w),file=f)
+ for i in range(len(R)):
+  print(len(one[i]),*(v for aa in one[i] for v in aa),file=f)
+ for j in range(len(R)-1):
+  print(*(v for aa in pair[j] for v in aa),file=f)
+print(json.dumps(dict(sites=R,one_body=one,two_body=pair,quadrature=[n,N+1],native_odd_factors=len(Y),target_pair_index=-start,mark_roster=marks,active_mask=mask,key=key),indent=2))

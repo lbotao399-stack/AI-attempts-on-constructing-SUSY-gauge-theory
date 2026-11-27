@@ -1,0 +1,1 @@
+PASS external fixture binding, ten rejection controls, sign fail-closed, heat-ratio obstruction
