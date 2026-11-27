@@ -1,0 +1,19 @@
+{
+  "source_scope": "same native N6 bare Beta8 cap, no physical observed boxes",
+  "clip": 5860000,
+  "uniform_clipping_bias_per_coordinate": "1/100000000000000000000000",
+  "old_sufficient_independent_chains_for_coordinate_1e_4": 518373440000000000000000000000,
+  "D_only_sufficient_chains_new_clip_for_coordinate_1e_4": 61811280000000000000000,
+  "K8_still_vacuous": true,
+  "synthetic_uniform_box_D": [
+    -3.9e-07,
+    4.39e-06
+  ],
+  "synthetic_direct_contrast_D": [
+    1.95e-06,
+    2.0502e-06
+  ],
+  "synthetic_small_center_D": 2e-06,
+  "synthetic_accepted_coordinate_halfwidth": 3e-05,
+  "synthetic_center_specific_error": 1.7988e-06
+}

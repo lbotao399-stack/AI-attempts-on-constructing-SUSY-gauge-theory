@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "d_free_floor": "1e-31",
+  "m1_over_Zs": ">1e-34",
+  "needed_r": "<1e-46",
+  "S6": [
+    2.6384457014971097,
+    2.6384457014971097
+  ],
+  "M3": [
+    2.292442869848851,
+    2.292442869848851
+  ],
+  "gauss_prefactor_certified_upper": "1e79",
+  "remaining_Q_sufficient": "1e-125",
+  "actual_Z_upper_verified": false
+}
