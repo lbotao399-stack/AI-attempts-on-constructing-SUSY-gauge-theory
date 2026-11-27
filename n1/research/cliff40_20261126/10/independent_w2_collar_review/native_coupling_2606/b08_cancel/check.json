@@ -1,0 +1,8 @@
+{
+  "electric_RMS_upper": "45509/200",
+  "chi_U": 7884864,
+  "electric_U": 7617600,
+  "ratio_improvement": 13101.443786982249,
+  "target_Delta": 3.9632896648566165e-23,
+  "numerical_Gram_measured": false
+}

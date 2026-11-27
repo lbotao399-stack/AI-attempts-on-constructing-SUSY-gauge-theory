@@ -377,3 +377,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [Directed true adjacent BB and native refinements](directed_adjacent_2602/README.md): full E07 two-link conditional certified on positive-measure exterior neighborhood; C14 exact arbitrary exterior nine-correlation fiber; B08 mixed far-tail at widened native slab; C15 actual Pf modulation; genuine C16 two-ring angular gate. No full-ensemble sign or score change.
 
 - [Native full center-orbit obstruction and nonaxial seam](center_and_nonaxial_2604/README.md): exact E07 full weighted center orbit does not force pointwise sign; B08 matched source polarization and native norm caps; nonaxial C14 nine coefficient replay (bound straddles zero).
+
+- [Native two-rung coupling, sharpened seams and source reductions](native_coupling_2606/README.md): full actual 18-spin conditional C16 sign and strict difference, C14 nonaxial sign resolved, C15 true root-only K slope, B08 CAR source cap, E07 positive augmented witness. None signs the ensemble.

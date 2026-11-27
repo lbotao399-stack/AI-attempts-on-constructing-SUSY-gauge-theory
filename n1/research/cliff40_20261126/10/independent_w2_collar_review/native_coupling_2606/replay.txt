@@ -1,0 +1,7 @@
+python3 -I -B -W error b08_cancel/check.py | diff -u b08_cancel/check.json -
+python3 -I -B -W error e07_positive/check.py | diff -u e07_positive/receipt.json -
+python3 -I -B -W error c15_fixed_k/verify_c15_star_fixed_k_anchor.py
+python3 -I -B -W error c15_fixed_k/verify_c15_native_plane_fourier_ray.py
+python3 -I -B -W error c15_fixed_k/verify_c15_native_root_only_k_jet.py
+(cd c14_tight; for x in 0 5; do OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -B -W error e07_seam_nonaxial_tight.py ../../native_seams_2547/legacy 200 "$x"; done)
+(cd c16_pair; PYTHONPATH=../../weighted_native_2555/c16_arcs python3 -B -W error native48_pair_ladder_nodes.py 22 63 16 8 | diff -u native48_pair_ladder_topology.json -; clang++ -std=c++17 -O2 -ffp-contract=off native48_pair_ladder_dp.cpp -o ladder; ./ladder 16_8_63 | diff -u native48_pair_ladder_raw.json -; python3 -I -B -W error native48_pair_ladder_finalize.py | diff -u native48_pair_ladder_certified.json -)

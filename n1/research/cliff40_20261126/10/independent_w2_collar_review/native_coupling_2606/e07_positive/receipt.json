@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "source_deformation_only_one_true_edge": true,
+  "lambda_threshold": "1e185",
+  "target_G1_row": "1e-187",
+  "ancilla_occupancy_threshold": "54/79",
+  "exact_noncommuting_fixture_ratio": "91524/118445",
+  "full_native_exterior_compression_measured": false,
+  "global_lower_proven": false
+}

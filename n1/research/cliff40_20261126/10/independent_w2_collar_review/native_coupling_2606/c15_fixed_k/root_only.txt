@@ -1,0 +1,1 @@
+PASS native fixed-exterior root: z² derivative -1/108, actual log K derivative (-.01816,-.00428)

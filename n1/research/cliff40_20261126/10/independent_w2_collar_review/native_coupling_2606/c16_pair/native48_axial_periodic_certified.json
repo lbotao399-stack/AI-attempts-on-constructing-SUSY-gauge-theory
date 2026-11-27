@@ -1,0 +1,21 @@
+{
+  "periodic_ring_16": true,
+  "full_frozen_native_96_odd_stars": true,
+  "six_actual_marks": true,
+  "pruned_curved_arc_length": 13,
+  "angular_value_relative_tail_upper": 2.387917760175959e-10,
+  "angular_k_relative_tail_upper": 3.9349167642860863e-07,
+  "angular_mixed_bound": 6.743072009111663e-05,
+  "radial_mixed_bound": 3.26383492837721e-12,
+  "projected_directed": [
+    "-5116841434579/2000000000000",
+    "-12792103494027/5000000000000"
+  ],
+  "unprojected_certified_mixed": [
+    "-25584881480129/10000000000000",
+    "-25583532680821/10000000000000"
+  ],
+  "strict_lt_minus_2_558": true,
+  "scoped_frozen_other_rings": true,
+  "no_global_full_orbit": true
+}
