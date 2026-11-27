@@ -1,19 +1,21 @@
-# Map 1.2.0 proposal: split finite Ward domains from critical conditioning
+# Map 1.2.0: finite Ward domains and critical conditioning
 
-**Status: proposal pending distinct scientific and implementation review.**
-The candidate ledger gives Wilson `201/5 = 40.2`, native original 25 and
-native corners 26. Neither new atom is complete. A prospective
-`403/10 = 40.3` is conditional on a new theorem, a separate scope review
-and actual immutable proof/review evidence. This document does not assign
-that credit.
+**Status: accepted after distinct scientific, implementation and integration review.**
+The accepted ledger gives Wilson `403/10 = 40.3`, native original 25 and
+native corners 26. Only the new Wilson B08.2.1 leaf is complete. Its
+separately reviewed new theorem adds exactly `1/10`; the subdivision adds
+zero accounting credit. The prior and old-evidence baseline remains
+`201/5 = 40.2`. Original B08 is open, B08.2 is partial, and B08.4 is open.
 
 Human operator: Li Botao. Proposal and implementation author: ChatGPT,
 GPT-6 Astra Pro, `/root/b08_transport_closure`. The new running-domain
 proof is authored separately by `/root`; both roles are internal AI
 contributions. This author also implemented map 1.1.0, so this document
 does not describe that implementation as independently reviewed by its
-author. Machine receipt date: 27 November 2026 UTC. The previously assessed
-client date remains 26 November 2026 until an accepted assessment update.
+author. Accepted assessment: 27 November 2026, America/Los_Angeles.
+Evidence finalization: ChatGPT, GPT-6 Astra Pro, `/root/b08_connected_mass`;
+this role is separate from authorship of the credited domain theorem and
+from its scientific and implementation reviews.
 
 ## 1. Why revise the uncredited fifth
 
@@ -53,7 +55,7 @@ that record; it becomes a non-atomic group with the same total budget.
 |---|---:|---|---|
 | B08.1 | 1/5 | Original physical prescription and complete finite response | complete |
 | B08.2 | 1/5 total, no separate credit | Every unchanged original well-posedness/conditioning clause | partial |
-| B08.2.1 | 1/10 | Finite physical nonvacuity on one allowed simultaneous coupling family, with usable parameter neighborhoods and relative-response control | partial, candidate proof awaiting review |
+| B08.2.1 | 1/10 | Finite physical nonvacuity on one allowed simultaneous coupling family, with usable parameter neighborhoods and relative-response control | complete, separately reviewed new theorem |
 | B08.2.2 | 1/10 | Remaining physical conditioning on the actual tuning and trajectory domains | partial |
 | B08.3 | 1/5 | Actual physical tuning or a quantitatively sufficient physical residual at every required regulator | partial |
 | B08.4 | 1/5 | One compatible interacting trajectory with additive tuning | open |
@@ -242,9 +244,50 @@ python -I -B n1/milestones/test_refined_scoring.py
 python -I -B n1/milestones/test_running_domain_scoring.py
 ```
 
-The candidate remains `review_status=pending`. It contains no invented
-future commit and no complete new atom. Publication requires separately
-attributed scientific-conjunction and implementation reviews. New
-scientific credit additionally requires the actual theorem and its scope
-review at immutable evidence pins. The author of this implementation
-cannot supply its distinct review by self-checking it.
+The frozen proposal was first published at `review_status=pending`,
+with neither new atom complete and the exact old-evidence score `201/5`.
+The accepted finalization below records the actual science commit and
+separately attributed analytic, scientific-conjunction, implementation
+and integration reviews. Only Wilson B08.2.1 changes to complete. The
+implementation author did not supply its distinct review by self-checking it.
+
+## 6. Accepted publication and exact new credit
+
+The complete scientific packet, its distinct reviews, and the exact
+pending canonical candidate were published together at actual commit
+`f93e673a00254e362fda297b2ba8ff8b993837d1`. The accepted ledger now cites those immutable objects.
+
+| Evidence | Actual immutable file | Git blob |
+|---|---|---|
+| Complete domain proof | [domain/original_ward_running_domains.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f93e673a00254e362fda297b2ba8ff8b993837d1/n1/research/cliff40_20261126/15/b08_running_domain/domain/original_ward_running_domains.md) | `626d2445972c01ab453408c283616ad4609cd0c2` |
+| Declared finite certificate | [domain/original_ward_running_domains_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f93e673a00254e362fda297b2ba8ff8b993837d1/n1/research/cliff40_20261126/15/b08_running_domain/domain/original_ward_running_domains_certificate.json) | `528a1201fe55ac14013c1f2bae921f42cc3ddeed` |
+| Distinct analytic review | [signal/reviews/running_domain_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f93e673a00254e362fda297b2ba8ff8b993837d1/n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/running_domain_review.md) | `bab26f23de4ef93698c643c4fae920f3c44e60bd` |
+| Distinct scientific scope review | [signal/reviews/scoring_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f93e673a00254e362fda297b2ba8ff8b993837d1/n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/scoring_scope_review.md) | `c4242302c669fe3908b97d2fc23ea5dde996c43a` |
+| Distinct implementation review | [reviews/scoring_implementation_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f93e673a00254e362fda297b2ba8ff8b993837d1/n1/research/cliff40_20261126/15/b08_running_domain/reviews/scoring_implementation_review.md) | `f4c5813baa6d381604b9e2e82d8536e19e63c7cd` |
+| Distinct integration review | [signal/reviews/integration_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f93e673a00254e362fda297b2ba8ff8b993837d1/n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/integration_review.md) | `a263e75b7d4a357b50fe78bfd4384013019165e3` |
+
+The exact accounting is
+
+\[
+\frac{201}{5}+\frac1{10}=\frac{403}{10}=40.3,
+\qquad \text{accounting-only increment}=0.
+\]
+
+The original map-1.0 Wilson score 40 remains historical; the previous
+map-1.1 and no-new-proof map-1.2 baseline both remain 201/5. The
+new tenth belongs only to the newly proved simultaneous regular
+domains and their explicit relative conditioning. The earlier
+polynomiality, fixed-period nonvanishing and retrospective fifth
+are not counted again. The separate full-current faithfulness and
+polynomial absolute-response theorems receive no extra credit here.
+
+All 655 old evidence objects, 75 original milestone records, 225
+aggregate route records, five old B08 parts and 15 old part routes
+are preserved. Every acceptance statement and every other new-leaf
+route remains unchanged. Both native scores remain 25 and 26.
+The historical snapshots, recursive manager and existing test
+files are unchanged. B08.2.2 still requires the physical absolute
+conditioning on the actual tuning domain; B08.3-B08.5 retain
+actual tuning, a compatible interacting trajectory and the critical
+source/locality requirements. No physical gap or critical-domain
+claim is introduced by this finalization.

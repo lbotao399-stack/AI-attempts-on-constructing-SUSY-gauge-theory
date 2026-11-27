@@ -1,6 +1,6 @@
 # Complete milestone catalog
 
-**Map 1.2.0 · 75 milestones · 100 points · assessed 2026-11-26.**
+**Map 1.2.0 · 75 milestones · 100 points · assessed 2026-11-27.**
 
 Generated from [ledger.json](ledger.json). Read [the scoring and revision rules](workflow.md) and [the scope audit](scope_audit.md) before interpreting completion.
 
@@ -10,7 +10,7 @@ Each atomic gate receives its whole weight only on routes marked complete. Parti
 
 **80 atomic gates within 75 stable milestone identifiers.**
 
-**Assessment state:** proposed. This proposed map refines only the previously uncredited B08.2 fifth into two atomic tenths, preserving every old scientific acceptance and all aggregate records. Reassessing the old evidence alone gives exactly 25/26/40.2, so the subdivision earns zero points. A later 0.1 increase would require the new original running-domain theorem and a distinct scope review at actual immutable pins; it cannot come from recrediting old polynomiality or fixed-period weak-coupling nonvanishing. No new atom is complete in this proposal; original B08 and its actual critical-domain conditioning remain open.
+**Assessment state:** reviewed. Map 1.2.0 preserves the full B08.2 fifth and divides it into two complete-or-zero tenths. The previous assessment and the revised-map old-evidence baseline both remain exactly Wilson 201/5=40.2, so the subdivision adds zero accounting credit. The new, separately reviewed original running-domain theorem at f93e673a00254e362fda297b2ba8ff8b993837d1 completes only Wilson B08.2.1 and adds exactly 1/10 of new mathematical credit, giving 403/10=40.3. The original map-1.0 Wilson score 40 and map-1.1 retrospective increase remain explicitly historical. B08.2 stays partial, B08.4 and original B08 stay open; both native totals are unchanged.
 
 [Original map 1.0.0 assessment](history/map_1_0_0/assessment.json) · [Previous map 1.1.0 assessment](history/map_1_1_0/assessment.json) · [B08.2 refinement and scope](B08_refinement_1_2.md)
 
@@ -1084,7 +1084,7 @@ Closure evidence:
 |---|---|---:|---|
 | Native original | partial | 0/1 | Not closed |
 | Native four-corner | partial | 0/1 | Not closed |
-| Wilson–Majorana | open | 0.2/1 | Includes open pull-request evidence |
+| Wilson–Majorana | open | 0.3/1 | Includes open pull-request evidence |
 
 **Full credit requires:**
 
@@ -1239,7 +1239,7 @@ Supporting evidence:
 |---|---|---:|
 | Native original | partial | 0/0.2 |
 | Native four-corner | partial | 0/0.2 |
-| Wilson–Majorana | partial | 0/0.2 |
+| Wilson–Majorana | partial | 0.1/0.2 |
 
 **Retained non-atomic group:** its budget is distributed over the nested atoms below; the group adds no separate credit. Its original acceptance and route records remain in force.
 
@@ -1293,7 +1293,7 @@ Next action: Prove the stated actual physical supplier on one admitted domain; r
 |---|---|---:|
 | Native original | partial | 0/0.1 |
 | Native four-corner | partial | 0/0.1 |
-| Wilson–Majorana | partial | 0/0.1 |
+| Wilson–Majorana | complete | 0.1/0.1 |
 
 **Full part acceptance:**
 
@@ -1333,11 +1333,36 @@ Next action: Supply and separately review the corresponding complete native fini
 - Prove nonempty real mass intervals on this actual family with explicit positive widths and relative response bounds for the original normalized determinant, and complex mass neighborhoods on which the original partition, Ward denominator and every finite normalized source coefficient are well defined. A proved equivalent construction can use its own sufficient finite-domain bounds; neither a particular width formula nor a larger strip is an additional universal condition. A proved equivalent physical mass prescription may use its own necessary regularity statement without a complex disk or polynomial-root method.
 - Keep both independent copies in a product of integrated amplitudes, every full source degree and coincident contact, and the complete cubic Ward defect. Original RC-prime at fixed terminal coupling is not substituted. This atom supplies neither the physical absolute determinant anchor nor a location in the critical tuning window.
 
-**Assessment:** Candidate new running-domain mathematics is under separate review. Existing evidence proves finite normalization, mass polynomiality and fixed-period weak-coupling nonvanishing, but the complete newly stated simultaneous-domain atom has no accepted immutable proof/review record yet.
+**Assessment:** The separately reviewed original running-domain theorem supplies the entire finite-domain B08.2.1 obligation on one allowed fixed K_0 family. Its actual proof and distinct reviews are published at f93e673a00254e362fda297b2ba8ff8b993837d1. The real intervals and complex disks may depend on the interacting integral and are not asserted to contain a critical mass.
 
-Remaining condition: Candidate new running-domain mathematics is under separate review. Existing evidence proves finite normalization, mass polynomiality and fixed-period weak-coupling nonvanishing, but the complete newly stated simultaneous-domain atom has no accepted immutable proof/review record yet.
+Hypothesis checks:
 
-Next action: Review the complete original running-domain theorem, its exact source pins and source/normalization scope; add actual immutable proof and distinct scope-review evidence before marking this atom complete.
+- Original unfluxed Wilson-Majorana law, t=N/3 with 3 dividing N, signed cap |m|<=1/2592, compact gauge integration, full four-component clovers, antiperiodic temporal spin and the common physical normalization are retained.
+- A single positive K_0 outside the explicitly countable exceptional union gives g_N^2=K_0/log N at every required sufficiently large period. The inherited finite threshold and all quantifiers are stated. No arbitrary preassigned numerical K_0 is certified.
+- The complete nearest-neighbor source calculation proves degree at most 12N^4-2N/3-1 for the unnormalized original Ward determinant, with entire inverse-coupling coefficients. Fixed-period nonzero input is imported at its original scope and attribution, without an exchange of limits.
+- Every signed-cap interval of length L>0 contains a closed regular interval of length at least L/[2(12N^4-2N/3)]. There the complete normalized relative mass response is bounded by 4(12N^4-2N/3-1)(12N^4-2N/3)/L+12N^4/(1-1/2592).
+- A center in every such interval has a complex mass disk of radius L/[4(18N^4-2N/3)] without partition or Ward-denominator zeros. Every finite original source degree, coincident contact and complete cubic Ward defect remains analytic there.
+- Products of integrated amplitudes retain separate independent gauge and Majorana histories. The original RC is retained; no fixed-output-coupling RC-prime prescription is substituted.
+- The earlier polynomiality and ordered weak-coupling theorem receive no duplicate credit. Separate faithfulness and polynomial absolute-response results in this packet receive no additional score here.
+
+Outside this part: No physical absolute determinant anchor, critical-domain identification or completion of B08.2.2.; No endpoint signs, critical mass root, physical residual limit or completion of B08.3.; No compatible additive interacting trajectory or completion of B08.4.; No critical locality/source-domain closure, RC-prime coupling inverse, continuum identification, gap assumption or full original B08 completion.; No transfer of this Wilson theorem to either native normalized measure.
+
+Next action: Use the proved finite domains as input to B08.2.2, supplying the physical absolute conditioning on the actual tuning domain, and then satisfy the unchanged B08.3-B08.5 obligations on that same law.
+
+Closure evidence:
+
+- [n1/research/cliff40_20261126/15/b08_running_domain/domain/original_ward_running_domains.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f93e673a00254e362fda297b2ba8ff8b993837d1/n1/research/cliff40_20261126/15/b08_running_domain/domain/original_ward_running_domains.md), sections Sections 1-5, equations (1)-(14), and complete finite-source extension (open pull request #166; proof note) — New separated-support mass degrees, one simultaneous running family outside a countable exceptional set, positive-width real domains, relative mass conditioning and a zero-free complex mass neighborhood for all original finite sources. Imported polynomiality and fixed-period nonvanishing retain their earlier attribution.
+- [n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/running_domain_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f93e673a00254e362fda297b2ba8ff8b993837d1/n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/running_domain_review.md), sections Decision; sections 1-5 (open pull request #166; scope review) — Distinct analytic review and frozen replay of the complete original running-domain theorem; no absolute conditioning or critical trajectory is inferred.
+- [n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/scoring_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f93e673a00254e362fda297b2ba8ff8b993837d1/n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/scoring_scope_review.md), sections Decision and scope; complete scientific-conjunction review (open pull request #166; scope review) — Distinct acceptance of the unchanged parent conjunction and the new theorem as exactly the Wilson B08.2.1 obligation, with all other obligations retained.
+
+Supporting evidence:
+
+- [n1/research/cliff40_20261126/15/b08_running_domain/domain/original_ward_running_domains.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f93e673a00254e362fda297b2ba8ff8b993837d1/n1/research/cliff40_20261126/15/b08_running_domain/domain/original_ward_running_domains.md), sections Sections 1-5, equations (1)-(14), and complete finite-source extension (open pull request #166; proof note) — New separated-support mass degrees, one simultaneous running family outside a countable exceptional set, positive-width real domains, relative mass conditioning and a zero-free complex mass neighborhood for all original finite sources. Imported polynomiality and fixed-period nonvanishing retain their earlier attribution.
+- [n1/research/cliff40_20261126/15/b08_running_domain/domain/original_ward_running_domains_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f93e673a00254e362fda297b2ba8ff8b993837d1/n1/research/cliff40_20261126/15/b08_running_domain/domain/original_ward_running_domains_certificate.json), sections Complete declared finite certificate (open pull request #166; finite certificate) — Finite exact algebra and arithmetic checks only; analytic nonvanishing and uniform quantifiers are supplied by the proof and its cited immutable inputs.
+- [n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/running_domain_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f93e673a00254e362fda297b2ba8ff8b993837d1/n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/running_domain_review.md), sections Decision; sections 1-5 (open pull request #166; scope review) — Distinct analytic review and frozen replay of the complete original running-domain theorem; no absolute conditioning or critical trajectory is inferred.
+- [n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/scoring_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f93e673a00254e362fda297b2ba8ff8b993837d1/n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/scoring_scope_review.md), sections Decision and scope; complete scientific-conjunction review (open pull request #166; scope review) — Distinct acceptance of the unchanged parent conjunction and the new theorem as exactly the Wilson B08.2.1 obligation, with all other obligations retained.
+- [n1/research/cliff40_20261126/15/b08_running_domain/reviews/scoring_implementation_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f93e673a00254e362fda297b2ba8ff8b993837d1/n1/research/cliff40_20261126/15/b08_running_domain/reviews/scoring_implementation_review.md), sections Frozen candidate; code and preservation findings; finalization boundary (open pull request #166; scope review) — Distinct review of exact recursive accounting, historical rendering, immutable evidence controls and preservation of every original record.
+- [n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/integration_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f93e673a00254e362fda297b2ba8ff8b993837d1/n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/integration_review.md), sections Complete integration review and final publication scope (open pull request #166; scope review) — Distinct integration review of the accepted scientific packet, original sources, final score boundary and unchanged open B08 obligations.
 ##### B08.2.2
 
 **Required physical conditioning on the actual tuning domains — 1/10 point (0.1).**

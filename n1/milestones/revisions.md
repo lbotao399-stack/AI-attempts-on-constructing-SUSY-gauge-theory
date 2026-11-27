@@ -320,3 +320,34 @@ map-1.0.0 snapshot. Both old renderers' products are reproduced byte for
 byte by the new manager. Seven legacy tests and eight recursive tests
 passed, including every one of the 64 leaf-completion subsets.
 See [full criterion mapping and scope](B08_refinement_1_2.md).
+
+## Version 1.2.0 accepted — 27 November 2026, America/Los_Angeles
+
+The preceding proposal record is retained. Actual science commit
+`f93e673a00254e362fda297b2ba8ff8b993837d1`
+publishes the complete original running-domain theorem, its distinct
+analytic and scientific-scope reviews, the recursive-accounting
+implementation review, the integration review and the exact pending
+canonical candidate. These actual pins are now recorded in the
+accepted ledger and [publication table](B08_refinement_1_2.md#6-accepted-publication-and-exact-new-credit).
+
+Only Wilson B08.2.1 changes from partial to complete. Its new
+simultaneous-family finite-domain theorem earns exactly 1/10.
+The prior assessment and the revised-map old-evidence baseline
+both remain 201/5, so the subdivision itself adds zero. The accepted
+Wilson total is exactly 201/5 + 1/10 = 403/10 = 40.3. Native totals
+remain 25 and 26. The original map-1.0 score 40 and the retrospective
+map-1.1 fifth remain explicitly distinguished from this new proof.
+
+All 655 old evidence objects, 75 original milestones, 225 aggregate
+route records, five old B08 parts, 15 old part routes, historical
+snapshots, category budgets and the other new-leaf routes remain
+unchanged. Original Wilson B08 is open; B08.2 is partial; B08.4
+is open. No physical absolute determinant anchor, critical mass,
+residual limit, gap or interacting trajectory is inferred.
+
+Human operator: Li Botao. Domain proof: ChatGPT, GPT-6 Astra Pro,
+`/root`; analytic and scientific-scope review: `/root/b08_force_signal`;
+map implementation: `/root/b08_transport_closure`; distinct
+implementation review: `/root`; evidence finalization:
+`/root/b08_connected_mass`. All are internal AI contributions.
