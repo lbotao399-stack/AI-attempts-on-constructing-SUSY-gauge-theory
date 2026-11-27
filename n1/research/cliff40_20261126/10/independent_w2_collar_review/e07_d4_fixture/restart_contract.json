@@ -1,0 +1,15 @@
+{
+  "protocol":"e07-d4-n6-replay-v1",
+  "scope":"deterministic finite CP verify; no Monte Carlo, no production, no E07 convergence",
+  "repo_commit":"9862aa2a5fe6493ebf35960501100dab6570dc5f",
+  "sources":{"ward_sample.py":"6ba66af49d6d1b7c92b030c2ca137bc2cb092a71","wilson_gauge.py":"0ac42690945dd6bbf5146ef2114547ef09c5673b","hermitian.py":"d0b2963fd68bd8ef1f53fb93ecd7ced9dcb2bfa7"},
+  "field_identity":"SHA256 of canonical little endian C-contiguous ordered raw link array, plus dtype, shape, side, axes and ordered link convention; never substitute seed or a translated field hash",
+  "run_key":["protocol_sha256","field_identity","mass_exact","beta_exact","side","spin_boundary","source_time","sink_time","raw_basis","solver_convention","ordered_origin_batches"],
+  "row_key":["run_key","origin"],
+  "raw_basis":"J at t-1,t each source electric, magnetic, full times literal C,Cgamma0 in this order",
+  "field_invariants":["signed_pfaffian_orientation","log_abs_pfaffian","source_residual","native_geometry"],
+  "fused":"one factorization per fixed U and mass, all requested origin RHS. Do not duplicate origin rows.",
+  "separate":"write checkpoints only after identity verified. Resume with the exact same U/mass and native support, reuse verified same factor/pivots when available, otherwise explicit refactor on identical h; upstream factor_solve does not expose reuse. Reject foreign run key, conflicting duplicates or missing batch. Mixed backend outputs need declared numerical reconciliation, not hash equivalence.",
+  "resource":"N6 h=967458816 bytes; full 216-source RHS=322486272 bytes; full fine prop=644972544 bytes before LAPACK/other temporaries; fixture uses two sequential factorizations and at most 24 RHS. Use machine with physical RAM at least 8 GiB.",
+  "native_actual":"216 origins=108 even+108 odd; one mass has 2592 RHS; this fixture only solves origin0 and 36 plus translated origin0. AP time, periodic space."
+}

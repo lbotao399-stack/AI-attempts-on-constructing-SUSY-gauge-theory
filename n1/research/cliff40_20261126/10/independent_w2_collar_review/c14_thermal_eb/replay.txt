@@ -1,0 +1,1 @@
+PASS: four Pin reflections and OS adjoint; AP E-B stationary raw (C,Cgamma0)=(0,-8), Z=3
