@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/tmp/ward-envelope-mass.U3WfQe/mass.py", line 59, in <module>
+    if __name__=="__main__":print(json.dumps(main(*sys.argv[1:]),sort_keys=True))
+  File "/tmp/ward-envelope-mass.U3WfQe/mass.py", line 24, in main
+    arr=np.load(BytesIO(read(anchors,"anchors")),allow_pickle=False); p=json.loads(read(piv,"pivot"));q=json.loads(read(quart,"quartic"))
+  File "/tmp/ward-envelope-mass.U3WfQe/mass.py", line 9, in read
+    if hashlib.sha256(x).hexdigest()!=SEALED[key]:raise ValueError("wrong 810019 "+key)
+ValueError: wrong 810019 anchors

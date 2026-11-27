@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "exterior_links": 647,
+  "delta": "1e-440",
+  "inner_radius": "1e-447",
+  "test_degree_per_outside_link": "1e889",
+  "cylinder_Haar_floor": "1e-869568",
+  "true_full_kernel_source_overlap_floor": "1e-870000",
+  "weighted_full_source_norm_floor": "1e-1751000 q_L^1294",
+  "actual_thermal_Z_verified": false,
+  "ABS_sign_certified": false
+}

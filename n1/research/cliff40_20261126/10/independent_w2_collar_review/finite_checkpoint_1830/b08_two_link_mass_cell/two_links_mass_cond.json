@@ -1,0 +1,44 @@
+{
+  "actual_fixed_two_link_mass_cell": {
+    "m_range": [
+      "-1/41472",
+      "0"
+    ],
+    "g_lower": "13/100",
+    "Lipschitz_per_mark": [
+      "249683/16900",
+      "249683/16900",
+      "34439/4225",
+      "34439/4225",
+      "285163/16900",
+      "285163/16900"
+    ],
+    "D_box": [
+      2.932024869839894e-06,
+      5.872058988984315e-06
+    ],
+    "B_box": [
+      3.5220373952416167e-07,
+      3.06125998725673e-06
+    ],
+    "D_outward_rational": [
+      "14660124349/5000000000000000",
+      "5872058989/1000000000000000"
+    ],
+    "B_outward_rational": [
+      "704407479/2000000000000000",
+      "30612599873/10000000000000000"
+    ],
+    "native_means_no_Pf_scale": true
+  },
+  "absent_actual_conditional": {
+    "status": "UNKNOWN_MISSING_ACTUAL_BIVARIATE_SOURCE_COEFFICIENTS"
+  },
+  "disk_positive_control": [
+    1.1714614125571606e+17,
+    1.1714614125571606e+17
+  ],
+  "vacuum_polynomial_degree": 12,
+  "cofactor_mark_polynomial_degree": 14,
+  "integration_scope": "one fixed-rest coupling, not full original gauge law"
+}
