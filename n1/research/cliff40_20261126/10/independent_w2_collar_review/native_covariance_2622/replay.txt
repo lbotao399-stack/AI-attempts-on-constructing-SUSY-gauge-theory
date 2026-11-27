@@ -1,0 +1,6 @@
+python3 -I -B -W error e07_holonomy/check.py | diff -u e07_holonomy/receipt.json -
+python3 -I -B -W error b08_gaussian/check.py | diff -u b08_gaussian/check.json -
+python -I -B -W error c15_faces/verify_c15_native_root_faces.py
+(cd c16_near; PYTHONPATH=../../weighted_native_2555/c16_arcs python3 -B -W error native48_ladder_near_rank.py | diff -u native48_ladder_near_rank.json -; python3 -I -B -W error native48_ladder_near_jet_replay.py | diff -u native48_ladder_near_jet_replay.json -)
+With NumPy/SciPy:
+(cd c14_covariance; for t in "" 2; do OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -B -W error e07_seam_two_slice.py ../../native_seams_2547/legacy 200 0 "$t"; done)

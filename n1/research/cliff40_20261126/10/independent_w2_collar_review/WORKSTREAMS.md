@@ -381,3 +381,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [Native two-rung coupling, sharpened seams and source reductions](native_coupling_2606/README.md): full actual 18-spin conditional C16 sign and strict difference, C14 nonaxial sign resolved, C15 true root-only K slope, B08 CAR source cap, E07 positive augmented witness. None signs the ensemble.
 
 - [Same-staple opposite signs and true native action tests](native_seam_pair_2620/README.md): C14 matched-density counterexample; true B08 N36 frozen three-mass source; L75 retained block leakage; C16 rank reduction; near-angle C15 and E07 same-law carrier threshold. No ambient score change.
+
+- [Exact original covariance and independently replayed native cut data](native_covariance_2622/README.md): C14 two-slice true Pf nonfactorization, C15 497 exact original branch angles, C16 near-marked cut ranks, B08 full frozen Gaussian spectator trace, E07 real Gauss-cell carrier obstruction. No global ensemble sign.

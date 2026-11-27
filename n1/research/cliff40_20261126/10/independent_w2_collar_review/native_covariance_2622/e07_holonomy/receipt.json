@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "physical_N": 6,
+  "exact_conditional_unmarked_A_upper": "1e-916",
+  "exact_conditional_B_over_A_lower": "1e10",
+  "K_defect_cut": "lambda^-648 exp(-48+32*u)",
+  "D_away": 13147130419,
+  "D_negative": 167936000,
+  "exact_BA_strict_coefficient": 13147134072,
+  "PB_exact_polynomial_in_u_squared": {
+    "0": 13147134073,
+    "1": 165977640,
+    "2": 107264
+  },
+  "signed_pb_coefficients": {
+    "0,0": 13147130419,
+    "0,1": 7146,
+    "0,2": 10800,
+    "2,0": 166182912,
+    "2,1": 147456,
+    "4,0": -655360
+  },
+  "full_thermal_A_B_measured": false
+}

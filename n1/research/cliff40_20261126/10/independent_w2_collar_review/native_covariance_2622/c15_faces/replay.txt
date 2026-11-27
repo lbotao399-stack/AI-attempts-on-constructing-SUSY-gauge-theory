@@ -1,0 +1,4 @@
+frame-class counts [58, 58, 58, 58, 58, 58, 58, 58, 58, 58, 58, 58, 58, 58, 58, 58]
+records 215296 predictors 11065 polys 7348 degree hist Counter({4: 1938, 3: 1426, 5: 1213, 2: 944, 6: 789, 7: 507, 1: 312, 8: 218, 0: 1})
+irreducible distinct 4895 distinct zero boundaries 497 weighted zeros and flips 17832 17832 0
+moderate: full tag/Haar moment 26.99161859521561 26.99161859696184 K strict lower 18.333624218557627
