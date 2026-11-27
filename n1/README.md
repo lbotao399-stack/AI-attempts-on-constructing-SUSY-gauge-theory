@@ -1,5 +1,15 @@
 # Four-dimensional pure supersymmetric Yang–Mills
 
+## Current continuation: complete numerator and source conditioning
+
+**The accepted theta-zero Wilson score remains 1008/25 = 40.32. The requested 40.35 is not established.** The [new reviewed packet](research/cliff40_20261126/15/b08_numerator_conditioning/README.md) adds exact complete-current numerator and mass-response coefficients, a constructive determinant calibration, and complete reflected-mass source bounds. Every original field, source degree, clover, thermal sign and independent gauge integration remains.
+
+The original Ward numerator has exact mass degree 12N^4-2N/3 and leading coefficient at least 288 exp(-48 beta N^4)/(10816 beta^2)^(2N/3). Its derivative-quotient numerator has exact degree24N^4-4N/3-2 and leading coefficient at least884736 exp(-96 beta N^4)/(10816 beta^2)^(4N/3). These highest-coefficient signs do not provide the finite-mass root or response sign required for tuning. [Complete calculation](research/cliff40_20261126/15/b08_numerator_conditioning/mass/full_ward_numerator_calibration.md).
+
+The [constructive calibration](research/cliff40_20261126/15/b08_numerator_conditioning/conditioning/constructive_original_mass_calibration.md) gives a fixed mass grid, an excluded-measure bound, and a stronger absolute margin at the earlier guaranteed interval width. The [complete source comparison](research/cliff40_20261126/15/b08_numerator_conditioning/sources/reflected_mass_full_sources.md) retains the actual hierarchical rows and all saturation sectors at negative mass, with the explicit original-normalization cost ((1+|m|)/(1+m))^(6N^4). Uniformity on the narrow negative tube does not place a visible interacting trajectory there. The companion summed theta-interface estimate remains unscored.
+
+Separate internal AI analytic and scope reviews accept these bounded results. No new atomic gate is complete; all map1.3.0 weights, criteria and route states remain unchanged. Actual tuned-domain conditioning, the original physical Ward residual and one compatible interacting trajectory remain open. [Proofs, exact finite checks and reviews](research/cliff40_20261126/15/b08_numerator_conditioning/README.md).
+
 ## Latest accepted B08 advance: 40.32
 
 **The reviewed theta-zero Wilson–Majorana score is 1008/25 = 40.32 under map 1.3.0.** The [absolute determinant theorem](research/cliff40_20261126/15/b08_theta_interface_control/scope/absolute_original_determinant_anchor.md) completes only B08.2.2.1, worth 1/50. Native scores remain 25 and 26. Original B08 remains open; the general-theta construction has no assigned score.
