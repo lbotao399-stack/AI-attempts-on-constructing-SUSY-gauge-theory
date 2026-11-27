@@ -1,0 +1,17 @@
+{
+  "status": "ENCLOSURE_INPUT_NUMERIC_PASS",
+  "integer_residual_max_units": 7,
+  "port_free_error_2norm": "1e-11",
+  "guard_max_M_U_reduced_resid_Zfro_LUresid": [
+    1.0,
+    1.0001225844148776,
+    4.16346339534778e-17,
+    0.17045624842784396,
+    5.551115123125783e-16
+  ],
+  "Z_hat": 1.0942213948023389e-05,
+  "M_hat": 7.2359199495224574e-09,
+  "M_absolute_sum": 1.6559140517458523e-08,
+  "nodes": 88660,
+  "seconds": 70.145
+}

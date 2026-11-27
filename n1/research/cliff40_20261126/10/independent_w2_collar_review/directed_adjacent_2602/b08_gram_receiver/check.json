@@ -1,0 +1,10 @@
+{
+  "test_scope": "arithmetic_and_actual_N36_topology_only",
+  "status": "CONDITIONAL_PASS_ONLY",
+  "native_certified": false,
+  "delta_cut_hi": "289/1000000000000000000",
+  "delta_physical_hi": "1459063/5000000000000000000000",
+  "derivative_abs_sq_hi": "1459063/2500000000000000000000",
+  "Z_lower_used": "1",
+  "ward_D_certified": false
+}

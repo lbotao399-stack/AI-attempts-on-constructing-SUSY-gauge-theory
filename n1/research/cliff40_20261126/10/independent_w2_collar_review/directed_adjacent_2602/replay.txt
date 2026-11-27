@@ -1,0 +1,9 @@
+From packet root:
+python3 -I -B -W error e07_enclosure/bounds.py e07_enclosure/numeric.json | diff -u e07_enclosure/receipt.json -
+PIN_SOLVER=e854c0be237ac57f6c2c7745ec88152abfbfdfb92af9815e4791d96084878e1a OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 python -B -W error e07_enclosure/enclose.py ../native_periodic_ring_2558/e07_solver/solver.py ../native_seams_2547/legacy > independent.json
+python3 -I -B -W error e07_enclosure/bounds.py independent.json | diff -u e07_enclosure/receipt.json -
+python3 -I -B -W error b08_native_adjoint/check.py | diff -u b08_native_adjoint/replayed.txt -
+(cd b08_gram_receiver && python3 -I -B -W error receiver.py --pins pins | diff -u check.json -)
+python3 -I -B -W error c14_whole_fiber/e07_arbitrary_exterior_seam_reduce.py | diff -u c14_whole_fiber/e07_arbitrary_exterior_seam_reduce.txt -
+(cd c16_ladder && PYTHONPATH=../../weighted_native_2555/c16_arcs python3 -B -W error native48_ladder_angular_bound.py | diff -u native48_ladder_angular_bound.json -)
+for s in exact_anchor green green0 bracket; do OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -I -B -W error "c15_projected/verify_c15_star_projected_$s.py"; done

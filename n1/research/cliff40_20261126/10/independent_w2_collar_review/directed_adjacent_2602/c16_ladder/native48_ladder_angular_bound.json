@@ -1,0 +1,98 @@
+{
+  "real_coupled_ladder_sites": 32,
+  "odd_stars": 176,
+  "original_mark_roster": [
+    [
+      3,
+      5,
+      5,
+      3,
+      1
+    ],
+    [
+      4,
+      5,
+      5,
+      3,
+      1
+    ],
+    [
+      5,
+      4,
+      4,
+      3,
+      2
+    ],
+    [
+      5,
+      4,
+      5,
+      3,
+      0
+    ],
+    [
+      5,
+      5,
+      4,
+      3,
+      2
+    ],
+    [
+      5,
+      5,
+      5,
+      4,
+      2
+    ]
+  ],
+  "factor_hist": {
+    "(2, 0)": 32,
+    "(1, 0)": 48,
+    "(0, 2)": 32,
+    "(0, 1)": 48,
+    "(1, 1)": 16
+  },
+  "unmarked_arc": {
+    "horizontal": 52,
+    "unary": 72,
+    "rung": 12
+  },
+  "nonconstant_boundary_row_sq_bound": 0.35619606921690666,
+  "derivative_row_sq_bound": 1194.0688984874603,
+  "relative_non_singlet_value_tail": 4.2464061629281054e-07,
+  "relative_non_singlet_k_tail": 0.0006972598919527948,
+  "mixed_response_angular_budget": 0.17049672801123847,
+  "matched_singlet_far_arc_rank_gates": {
+    "4": {
+      "labels": 5,
+      "value_error": 1.1703895532592809e-05,
+      "k_error": 0.013717356466382662,
+      "flow_error": 4.237253689419508
+    },
+    "5": {
+      "labels": 6,
+      "value_error": 9.583102112629149e-08,
+      "k_error": 0.00011269954453602059,
+      "flow_error": 0.03472590785753818
+    },
+    "6": {
+      "labels": 7,
+      "value_error": 5.633294994083309e-10,
+      "k_error": 6.647388096250332e-07,
+      "flow_error": 0.00020432044965516818
+    },
+    "7": {
+      "labels": 8,
+      "value_error": 2.4914651854226895e-12,
+      "k_error": 2.949929228521679e-09,
+      "flow_error": 9.044944487733055e-07
+    }
+  },
+  "one_true_rung_matched_l1_mix_bounds": [
+    0.041512144447066184,
+    0.041512144447066184
+  ],
+  "other_rings_collinear": true,
+  "no_projected_contraction_yet": true,
+  "no_global_sign": true
+}

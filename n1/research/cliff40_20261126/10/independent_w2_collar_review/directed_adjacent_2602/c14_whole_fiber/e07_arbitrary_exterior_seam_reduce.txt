@@ -1,0 +1,4 @@
+coefficient map infinity norm 384/5
+exact SO(2)-averaged 9-node seam polynomial determinant 455625/549755813888
+nonaxial native quaternion control: leading zonal n1,n2 terms 3/10 11/600
+true general exterior moment band: n±4, geometric tail bound factor 71/61

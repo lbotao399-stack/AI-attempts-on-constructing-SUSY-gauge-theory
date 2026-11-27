@@ -1,0 +1,2 @@
+residual 18475/11399736556781568 matrix projected inverse error 5.148127031056805e-08
+PASS exact compressed Wilson lift norm <2/5

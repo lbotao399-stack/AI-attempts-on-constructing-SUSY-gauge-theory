@@ -1,0 +1,13 @@
+{
+  "status": "CERTIFIED_CONDITIONAL",
+  "fixed_exterior_BB_interval_open": [
+    "0.0004",
+    "0.0009"
+  ],
+  "positive_on_open_exterior_chord_ball_radius": "1/281474976710656",
+  "uniform_exterior_BB_lower": "0.00038",
+  "not_global_G1": true,
+  "per_node_Pf_relative": 0.0001,
+  "per_node_BB_absolute": 0.0001,
+  "both_arithmetic_and_truncation_included": true
+}

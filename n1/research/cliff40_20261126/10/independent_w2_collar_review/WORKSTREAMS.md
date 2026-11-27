@@ -373,3 +373,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [True closed axial ring and adjacent-source conditional](native_periodic_ring_2558/README.md): full 16-site angular-tail-certified C16 ring, true E07 rank-16 adjacent BB numerical integration, B08 pure magnetic tail absorption/projected source norm and C15 actual seven-column geometry. Finite exterior only.
 
 - [Original electric marked positive trace and diagnostic seven-star bounds](electric_mark_2600/README.md): replaces B08 short-time partition ratio by two positive same-Z36 electric traces; native C15 conditional bad-star event and complement both positive at one actual exterior. No endpoint or ensemble sign.
+
+- [Directed true adjacent BB and native refinements](directed_adjacent_2602/README.md): full E07 two-link conditional certified on positive-measure exterior neighborhood; C14 exact arbitrary exterior nine-correlation fiber; B08 mixed far-tail at widened native slab; C15 actual Pf modulation; genuine C16 two-ring angular gate. No full-ensemble sign or score change.
