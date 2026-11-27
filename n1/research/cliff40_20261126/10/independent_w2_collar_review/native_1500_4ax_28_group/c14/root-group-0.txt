@@ -1,0 +1,20 @@
+support spectral norm 0.2771550686244054
+support row col 0.36324044189513527 0.3632404418951352
+directed Gram row bound 0.28952031473442286
+raw I moments [0.002380396344231899, 0.004612809386590298, 0.00656458785937191, 0.00813152079661861, 0.009246912932990972, 0.009885552961680172, 0.010062391825697311, 0.009826606673674458] [1.0, 0.9689162474492768, 0.9394427345344202, 0.9114626862380752, 0.8848702150283405, 0.8595690802679339]
+3 radial nodes and positive mass [(0.9861934184363835, 0.6399205325728594), (0.9419702417440975, 0.3446425617909249), (0.8543028615252907, 0.015436905636215706)] max EXACT moment residual 8.020378234766266e-35
+radial coefficient amplification 1357/16 full finite moment replacement cap <1e-17 by bounded Dirac/cofactor
+literal derivative parity-adjusted original q rule actual [(Fraction(-1, 1), Fraction(0, 1)), (Fraction(-7, 8), Fraction(3, 8)), (Fraction(-3, 4), Fraction(-3, 8)), (Fraction(-3, 4), Fraction(-1, 4)), (Fraction(-1, 4), Fraction(-7, 8)), (Fraction(-1, 4), Fraction(-5, 8)), (Fraction(-1, 4), Fraction(-3, 8)), (Fraction(-1, 4), Fraction(5, 8)), (Fraction(-1, 4), Fraction(3, 4)), (Fraction(3, 8), Fraction(-1, 2)), (Fraction(3, 8), Fraction(-3, 8)), (Fraction(3, 8), Fraction(1, 2)), (Fraction(3, 8), Fraction(3, 4)), (Fraction(3, 8), Fraction(7, 8)), (Fraction(1, 2), Fraction(-3, 4)), (Fraction(7, 8), Fraction(-3, 8)), (Fraction(7, 8), Fraction(-1, 4)), (Fraction(7, 8), Fraction(0, 1)), (Fraction(7, 8), Fraction(1, 4)), (Fraction(7, 8), Fraction(3, 8)), (Fraction(1, 1), Fraction(0, 1))] TV 4.3504870384173e-05
+original isolated positive s mass moment E ||Ed||^2 upper 0.2411567528437647 and sqrt 0.49107713532984276
+actual same-law fourth-remote W/Pf singleton mass, plus full-four composition 0.9930114402789681 0.2411567528437647 0.00806103475462687 0.012091552131940304 0.0020046234702458536 0.9723278883592691 2.213917221336192e-06 0.9939473409586298
+shared q transport original row 2 0 count 1296 centers [2.07679908e-17 0.00000000e+00 0.00000000e+00 0.00000000e+00] elapsed 2.0864357501268387
+shared q transport original row 2 1 count 11664 centers [-9.75379074e-16  4.26920171e-16  1.22176181e-32 -2.56329239e-32] elapsed 18.578816833905876
+shared q transport original row 2 2 count 22032 centers [-1.94455181e-15 -5.76661972e-17 -1.11920604e-31 -2.32315300e-32] elapsed 34.89492024993524
+shared q transport original row 2 3 count 32400 centers [-3.36858237e-15 -5.32343049e-16 -1.29374344e-31 -2.55089421e-31] elapsed 51.49202224984765
+shared q transport original row 2 4 count 42768 centers [-3.13932105e-15  2.70071552e-16 -1.74603605e-31 -1.39106309e-31] elapsed 67.46534641692415
+shared q transport original row 2 5 count 53136 centers [-2.64522120e-15  1.50532117e-15 -2.34361600e-31  1.24150259e-31] elapsed 83.7253314172849
+shared q transport original row 2 6 count 63504 centers [-8.14356699e-16  4.25161793e-15  8.06964647e-32  3.85378582e-31] elapsed 99.5581425842829
+shared q transport original row 2 7 count 73872 centers [3.88717753e-16 1.24393180e-15 6.67093984e-31 2.99048772e-31] elapsed 115.38842299999669
+shared q transport original row 2 8 count 84240 centers [6.76851230e-16 3.79531368e-16 7.54194166e-31 3.31296062e-31] elapsed 131.18021687492728
+shared q transport original row 2 9 count 94608 centers [ 2.59051412e-15 -2.17201915e-15  1.60352927e-30  5.04689942e-31] elapsed 146.93286608392373
+FULL STRIP 2 0 10 94608

@@ -1,0 +1,8 @@
+# Native whole temporal plane, genuine four attachments and source-group derivative
+
+- **C15**: 1,500 original full Haar directions (+216 spatially complete opposite time plane) with true moving winding partner absorbed into each rotated latitude. Within the original positive lift conditioning, 3e−196<p<.988. Old cap partition divided by enlarged partition strictly <1e−3800, not an ambient measure statement. Attempt at 1,691 fails only this sufficient bound (.99291), not the physical event itself.
+- **C16**: true 20-edge loop with six fully noncentral four-attachment settings and two genuine controls. Short branch must keep actual ell2 (strict nonzero); two orders 48 raw channel windows overlap; original seven marks retained. Exact all81/four-branch orbit still open.
+- **B08**: 28 real native full Haar releases with true signed coherence, originally weighted P(.5)>6.65950e−14 and D(.5)>2.03034e−10. Other 40,798 directions remain center-discrete; separate exact four-link Gibbs trial genuinely raises ambient p0 by .00170821 without closing physical spectral gate.
+- **C14**: full q-Wilson group of 18 original spectator links and 54 tangents, integrated over 199,584 actual coupled rows in two independent native strips. True bare tangent bound <7.8130e−13; not total Pf/source/denominator variation. 18 exact transverse zeros and two numerical shared native moments; remaining 16 not filled.
+- **E07**: native finite low angular support Gauss/Fock graph proof separates forbidden zero sectors from large permitted ones. Zero-link physical sector alone ranks 8^216. No permitted low-sector mass bound or normalized total G1 result here.
+All exact targeted CPU replays; no acceptance promotion.

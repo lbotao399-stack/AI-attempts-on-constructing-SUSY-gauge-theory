@@ -1,0 +1,2 @@
+physical short branch relative ell2=6.304657225588696013525e-15,6.304657225592436003076e-15
+k_offset=121; four actual attachments, all m slots, dipole clean long arms and l<=3 short

@@ -1,0 +1,3 @@
+actual derivative physical Wilson word [([((5, 0, 0, 0), 0), ((0, 0, 0, 0), 1), ((5, 1, 0, 0), 0), ((5, 0, 0, 0), 1)], [1, 1, -1, -1])] probe ((5, 0, 0, 0), 1) delta ell_W coeffs [Fraction(255993600, 1600080001), Fraction(12798080008, 1600080001), Fraction(0, 1), Fraction(0, 1)] [0.1599880004999825, 7.998400079997, 0.0, 0.0]
+exact full original exterior, all9 supports, Clifford/physical AP temporal and all clover word sets invariant under joint spatial-axis2 reflection and color e1; q transverse components change sign
+actual q coarse global signed moments transverse q2/q3 exactly zero on both frozen roots after all nine Haar integrations; no independence assumption

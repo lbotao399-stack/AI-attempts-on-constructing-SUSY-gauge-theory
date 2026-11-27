@@ -429,3 +429,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [Native 652 actual overlap and 852 axis-class release](native_652_852_intercell_axis/README.md): genuine endpoint overlap, one full q-compatible axis, iterated full-conditional upper with all positive lifted weights.
 
 - [Native 1068/1284 intercell axes and true root conditional](native_three_intercell_axes1284/README.md): all q-compatible native spatial directions fully Haar, no false independence or global promotion.
+
+- [Native opposite temporal plane, four axial attachments, 28 Haar, true grouped tangent](native_1500_4ax_28_group/README.md): independently replayed original local signatures, ambient domains still explicit.

@@ -1,0 +1,2 @@
+native actual h48 positive degree6 Gauss-Radau x,w [(1.0, 0.1523394140825136), (0.9747139134346393, 0.6755094250949677), (0.9210880662613354, 0.16782233810754524), (0.8245302297049552, 0.0043288227149734385)] moment residual 4.562497434622515e-39 true Emax squared 1.2805996012107759
+actual common p/r rule count 79 literal exact internal angular 26 to degree7; p/r Q times one quaternion degree≤6

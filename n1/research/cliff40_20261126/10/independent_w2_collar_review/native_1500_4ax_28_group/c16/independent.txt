@@ -1,0 +1,12 @@
+In file included from native48_orbit_shell_sixth_4ax.cpp:2:
+./native48_orbit_shell_fifth_star.cpp:142:1: warning: non-void function does not return a value in all control paths [-Wreturn-type]
+}
+^
+native48_orbit_shell_sixth_4ax.cpp:86:2: warning: 'cblas_dgemm' is deprecated: first deprecated in macOS 13.3 - An updated CBLAS interface supporting ILP64 is available.  Please compile with -DACCELERATE_NEW_LAPACK to access the new headers and -DACCELERATE_LAPACK_ILP64 for ILP64 support. [-Wdeprecated-declarations]
+ cblas_dgemm(CblasRowMajor,CblasNoTrans,CblasNoTrans,n,n,n,1,a.data(),n,b.data(),n,0,c.data(),n);
+ ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX15.0.sdk/System/Library/Frameworks/vecLib.framework/Headers/cblas.h:647:6: note: 'cblas_dgemm' has been explicitly marked deprecated here
+void cblas_dgemm(const enum CBLAS_ORDER __Order,
+     ^
+2 warnings generated.
+cdfa37b25458e165fe7bc5aa5e6387b03df700dd7f888dd7739d9c274d30b668  root-exact-4ax.json

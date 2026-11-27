@@ -1,0 +1,30 @@
+{1: 340, 4: 5834, 2: 10982, 3: 340}
+{
+  "p_fundamental_lower": 4.425607701056677,
+  "p_minus_1p5_adjoint_upper": 3.6097690554539277,
+  "ambient_adjoint_plaquette_lower": 0.5438924304018329,
+  "ambient_v_upper": 0.6140268923995418,
+  "corresponding_B_upper": 7.368324171097534,
+  "gate_rejected": false
+}
+{
+  "native_chain_length": 4,
+  "chains": 990,
+  "paired_aligned_faces_by_role": [
+    1980,
+    990
+  ],
+  "active_native_integrations": 2916,
+  "p0_lower": 4.560032190417772,
+  "absolute_transfer_telescope_error": 9.52557785022602e-08,
+  "outer_mean": 0.9297336401124239,
+  "inner_mean": 0.9421814038996196,
+  "outer_pair_mean": 0.9081492209070003,
+  "inner_pair_mean": 0.9146965940367522
+}
+{
+  "retained_strip_aux_upper": 3.284345877,
+  "ambient_chi2_lower": 0.816439240587374,
+  "ambient_B_upper": 6.550683578273576,
+  "within_genuine_thermal_gate": false
+}

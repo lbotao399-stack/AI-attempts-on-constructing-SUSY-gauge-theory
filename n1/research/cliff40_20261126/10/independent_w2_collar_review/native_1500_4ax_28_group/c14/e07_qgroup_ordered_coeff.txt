@@ -1,0 +1,4 @@
+actual derivative physical Wilson word [([((5, 0, 0, 0), 0), ((0, 0, 0, 0), 1), ((5, 1, 0, 0), 0), ((5, 0, 0, 0), 1)], [1, 1, -1, -1])] probe ((5, 0, 0, 0), 1) delta ell_W coeffs [Fraction(255993600, 1600080001), Fraction(12798080008, 1600080001), Fraction(0, 1), Fraction(0, 1)] [0.1599880004999825, 7.998400079997, 0.0, 0.0]
+true q-active group has 5 unmarked plaquettes, three reparam faces, actual unique spectators 18
+all actual 54 literal spectator iσ tangent insertions validated on exact native rational Cayley control; maximum quotient discrepancy 2.007919404022841e-11
+exact group Wilson linear new coefficients; separate fixed-Q derivative only; marked chart moves q but not H
