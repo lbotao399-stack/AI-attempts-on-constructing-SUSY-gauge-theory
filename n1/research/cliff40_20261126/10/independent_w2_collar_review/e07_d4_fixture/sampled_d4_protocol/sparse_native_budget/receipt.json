@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "scope": "no solve, geometric counts not speed measurements",
+  "spin_projector_nonzeros": [
+    2,
+    2,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+  ],
+  "spin_input_by_hop": [
+    2,
+    2,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "synthetic_native_adjoint_error": 5.688337284830548e-13,
+  "native_sources_sha256": {
+    "hermitian.py": "3acd0ccd95faa98a573c05b463e140453ea22a5877bffae565df560af04f0013",
+    "wilson_gauge.py": "fabb8375936d438db9a049852797ba37261e5b5bb55451ccdc4399c04bb8dc9e",
+    "ward_sample.py": "888cec547a95f981cd3a5c0354cffbf869ae9494aabff84e66dbe8b682046a5d"
+  },
+  "scales": {
+    "12": {
+      "V": 20736,
+      "full_dim": 248832,
+      "even_dense_bytes": 247669456896,
+      "scalar_CSR_upper_nnz": 9953280,
+      "scalar_CSR_c16_i32_bytes": 200060932,
+      "raw_quaternions_f64_bytes": 2654208,
+      "raw_plus_forward_adjoint_f64_bytes": 8626176,
+      "f64_forward_adjoint_only_bytes": 5971968,
+      "both_direction_adjoint_f64_bytes": 11943936,
+      "both_direction_neighbor_i32_bytes": 663552,
+      "input_output_c128_block_R12_bytes": 95551488,
+      "exact_origin_rhs_width": 12,
+      "color_coefficient_complex_terms_one_block": 62705664,
+      "projector_coefficient_complex_terms_one_block": 38817792,
+      "mass_diag_complex_terms_one_block": 2985984,
+      "antiperiodic_forward_base_count": 1728
+    },
+    "24": {
+      "V": 331776,
+      "full_dim": 3981312,
+      "even_dense_bytes": 63403380965376,
+      "scalar_CSR_upper_nnz": 159252480,
+      "scalar_CSR_c16_i32_bytes": 3200974852,
+      "raw_quaternions_f64_bytes": 42467328,
+      "raw_plus_forward_adjoint_f64_bytes": 138018816,
+      "f64_forward_adjoint_only_bytes": 95551488,
+      "both_direction_adjoint_f64_bytes": 191102976,
+      "both_direction_neighbor_i32_bytes": 10616832,
+      "input_output_c128_block_R12_bytes": 1528823808,
+      "exact_origin_rhs_width": 12,
+      "color_coefficient_complex_terms_one_block": 1003290624,
+      "projector_coefficient_complex_terms_one_block": 621084672,
+      "mass_diag_complex_terms_one_block": 47775744,
+      "antiperiodic_forward_base_count": 13824
+    }
+  }
+}
