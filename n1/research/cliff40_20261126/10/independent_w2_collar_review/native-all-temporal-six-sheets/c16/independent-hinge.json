@@ -1,0 +1,49 @@
+{
+  "physical_hinge": [
+    2,
+    7,
+    4,
+    4
+  ],
+  "near_endpoint": [
+    1,
+    7,
+    4,
+    3
+  ],
+  "detached_endpoint": [
+    3,
+    7,
+    4,
+    5
+  ],
+  "active_marks_preserved_7_plus_3": true,
+  "original_fixed_F7s_divide_out_before_comparison": true,
+  "exact_125_131_common_radial_raw_overlap_count": 22,
+  "continuous_monopole_ratio_to_original_pinned_shape": [
+    0.9667,
+    1.000001
+  ],
+  "monopole_angular_tail_cap": 0.02263636155639326,
+  "whole_relative_shape_envelope": [
+    0.944817429283,
+    1.022637384193
+  ],
+  "actual_equal_radial_opposite_orientation_min_relative_separability_error": [
+    0.000875864227,
+    0.000875864228
+  ],
+  "actual_pair_log_cross_odds": [
+    0.003503457804,
+    0.003503457805
+  ],
+  "actual_pair_k_derivative_log_cross_odds": [
+    0.005574845571,
+    0.005574845677
+  ],
+  "raw_first_two_derivatives_angular_source_support_ell_0_1_2_exact": true,
+  "generic_value_only_transport_one_Kss_pad_floor": 162.72681476075533,
+  "available_old_strict_kss_gap": 5.151715239444,
+  "full80_not_claimed": true,
+  "old79_unchanged": true
+}

@@ -447,3 +447,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [Native paired signed collars, widened C15, RE79 and checkerboard pressure](native-paired-sign-wide-window-re79/README.md): independent replay, no milestone closing.
 
 - [B08 native .99 two-vector window exclusion](native-b08-compression-window-rejected/README.md): independent replay; original compression only, not full spectral closure.
+
+- [C15 all 432 original temporal intercell links, C14 six sheets, native adjacent scopes](native-all-temporal-six-sheets/README.md): five replays, no official gate passage.

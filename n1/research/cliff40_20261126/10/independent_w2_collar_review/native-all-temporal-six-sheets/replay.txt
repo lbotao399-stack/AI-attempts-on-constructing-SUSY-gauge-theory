@@ -1,0 +1,9 @@
+C14 use the pinned earlier native tree, then warning-strict e07_angle_num_ports.py ORIGINAL_ARCHIVE i for each i=0..5; replay e07_whole_angle_directed.py; exact directed stdout unchanged across reused versus newly recomputed ports. Other fixed source nodes referenced in the note.
+C15 one BLAS thread, python3 -I -B -W error verify_all_temporal1709.py; verify_all_temporal_mark.py and verify_temporal_escape.py strict.
+C16 load earlier RE79 exact dependency tree, restore raw CSV from .csv.txt, compile both actual kernels as in the note then strict exact comparison.
+B08 run proof recipe independently; both actual CPU orientations passed cleanly. E07 python3 -B -W error check.py.
+d9fdddcc1e2d69dcb4a5b4cba0606207a2d409e71611559504891f67615f3924  c14/independent-post-ports.out
+c1e29774cac22315ce800055642aa2483935f51ccb815fb69a661be3d4782ba8  c15/independent.out
+5d482b01e2d916c3ac997ac95138d479b2d2eaceb69b152239557ce5b6f0be02  c16/independent-hinge.json
+858db2af91ce8bef8dee4c8db3649ed55d6adfaa8298410eb5302c2bd97d1b6f  b08/independent-check.out
+c65c5c5ccf14f43f7b92e53c5e64c2cf1a5a8d8b29d047ae5e4d34189264d2ba  e07/independent.out

@@ -1,0 +1,16 @@
+full original AP port bounds P48←P48, P48←A216, A216←P48: [np.float64(0.302140775146687), np.float64(0.30625205349392354), np.float64(0.30190914476026476)]
+all-nine Haar frozen inverse P compression via full literal cross arms 0.7444952380952381
+independently checked exact Wilson rank-108 projected connector norm upper 0.04313925551647536
+tight actually projected cross arms 0.2539038972377872 0.2791884457363577
+tight all-nine P bound 0.45896491228070174
+actual source anchor AF maps G0 origin,P,L [0.020334396, 0.05709957, 0.441831447] G0 S P and projected A [0.000194858, 0.000133531]
+all-nine absolute source g, YP, PGS bounds 0.00014971640246788816 0.32839958131578945 0.0002692371096491228
+WHOLE-ANGLE 5 alpha beta 75.52499230211282 0.0 raw P-normalized signed cofactor and density, ratio [-3.39423773e-10  9.09034021e-01] -3.733895161198543e-10 max recon error 7.771561172376096e-16
+FOURIER8 5 [-1.76893261e-08+0.00000000e+00j  8.60445120e-09-5.94736255e-12j
+  3.27398882e-10-1.26434678e-12j  3.23687184e-12-3.58494809e-14j
+  9.20533327e-15-1.67832599e-16j  9.20533327e-15+1.67832599e-16j
+  3.23687184e-12+3.58494809e-14j  3.27398882e-10+1.26434678e-12j
+  8.60445120e-09+5.94736255e-12j]
+UNIFIED-CERT 5 projected120 upper 0.06946201661562211 Y bound bound/R 0.06986788687697963 0.0001360216261301801
+native fixed read source actual sparse Y bound 2.817391548457935 literal D4 norms [np.float64(1.2945268489207165), np.float64(1.5228646995372184)]
+same physical whole-angle absolute scale given common homogeneous Pf: 1.0207029723336788e-10 phi log -0.0 fixed all other Wilson log -15.450847500476188

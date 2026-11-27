@@ -1,0 +1,29 @@
+# Actual six-sheet native test: integrate the entire marked exterior angle
+
+Original N6 beta8 m0 AP Wilson–Majorana, no sampling, no cutoff window in the test coordinate. Exterior basis i=0,...,5 moves the homogeneous negative U1 sheet to the indicated time, leaving the original single-site t5 axial defect in place. In i=5 that defect coincides with the negative sheet and its additional operator is **zero**; for all other i it is real. Same original fixed nonflat p,r and six other active space links, same fixed marked w across all six; the held-out link is actual e=U0(5,0,0,1)=exp(theta e2) for the complete normalized circle theta in [0,2π). At fixed marked w physical q=w exp(theta e2) moves too. Both seam hops genuinely enter Dirac, Wick inverse and Pf; all 7776 original Wilson weights are included on the physical slice. The remaining non-angular coordinates are fixed, and this one-dimensional subgroup slice is not full SU(2) Haar. The signed hard-repair H(w) is **not evaluated or integrated**: results below are the angular integral of the genuine raw Wick cofactor before replacement of the common fixed marked uncut weight. No sign claim for fully repaired nine-link or full AP integral.
+
+## Exact angular reduction
+
+Physical D4/B0 direct rows do not read either moving wrap link. Pf and Pf times one Wick inverse entry are original Pfaffian/skew cofactor polynomials. At each of e and q separately, charge-skew forward/backward hop reduces to two spin copies of adjoint SO(3), whose latitude minors in exterior degrees 0,1,2,3 have degrees 0,2,2,0 in the actual quaternion (since wedge² R equals R and det R=1). Hence explicit source Q=P*g and P each have degree at most four in each link. Both are invariant under common double center flip (theta -> theta+π). Their full theta Fourier supports are exactly contained in {-8,-6,-4,-2,0,2,4,6,8}. Nine evenly spaced points over period π suffice by exact Fourier interpolation. This is for the Pf cofactor; raw inverse alone is not a finite trig polynomial.
+
+Ten varying original plaquettes (five q-active unmarked, five exterior-only e) have no second varying edge in their word. The one marked word reading both is fixed; all other native plaquettes are constant in theta. Thus actual exponent is C + alpha cos(theta)+beta sin(theta), with alpha/beta computed from literal oriented words in the two physical basis quaternions. Integrate retained Fourier mode 2k exactly with I_(2k)(rho)*phase^(2k), rho²=alpha²+beta² and phase=(alpha+i beta)/rho. Decimal evaluator cross-checks periodic trapezoid and uses positive Bessel series through 180 terms, tail ratio <.05 and remainder negligible relative to directed local pads. Sum absolute interpolation weights <=3 by Parseval and |I_n/I0|<=1. No cancellation or quotient is taken after throwing away exterior Wilson factors.
+
+## Native numerical error protocol and directed signs
+
+252 columns per sheet independently reconstructed and validated via original AP forward/backward residual direct stencil and physical t5 correction. The 21 block errors are each <1.1e-11 Frobenius; total <=5.1e-11. Combine 10 real disjoint active/actual exterior link supports as a unified 120-dimensional spin-projected port: measured Gram upper <.071 for all six (separate previous 48-port marked proof not substituted). At each replay node verify actual source RHS, direct residual <2e-16, fixed point source ||Y||F<=2.947 measured from literal clover contraction, left port <.075 and contracted right port <.00014. Padding includes original source arithmetic, Green projection/solve propagation, QR Pf relative log error, and positive angular weight perturbation. Independent split Schur solve and unified 120-port solve agree; independent extra points match exact degree-eight waveform. See exact directional arithmetic file for explicit source-vs-determinant error budgets.
+
+Full-angle weighted Q/P conditional intervals **before H** (outward rounded):
+| Negative sheet | Whole-angle interval |
+|---|---:|
+| t0 | [-1.252e-11,-1.069e-11] |
+| t1 | [2.8257e-10,2.8448e-10] |
+| t2 | [-1.5038e-9,-1.5017e-9] |
+| t3 | [1.1903e-9,1.1923e-9] |
+| t4 | [1.8297e-10,1.8495e-10] |
+| t5 | [-3.7434e-10,-3.7244e-10] |
+
+For the six-term sum use a **single common physical Pf normalization**, not independent conditional Z's. The homogeneous t sheet Pf is common by AP time-translation (translate signed seam then fermion sign-gauge back). Add each actual native t5 rank defect relative by removing it from the authenticated frozen Green root, and multiply the exact full remaining Wilson scale and actual theta Bessel normalizer. This signs the genuine uncut-weighted Wick sort of sum, at the stated fixed active marks/fields, not an arithmetic average of ratios. Outward equal-combinatorial-weight six-sheet sum in common homogeneous Pf units is **[-2.18564e-20,-2.07968e-20]**, with upper <-2.05762e-10 in the t2 positive angular scale. Replacing the common fixed marked factor with actual H would multiply this fixed-mark raw sum by a common quotient, whose sign or value is not shown here.
+
+This is a concrete obstruction to substituting six rotated backgrounds for a telescoping signed source in the full AP problem. Telescoping is exact for a different operation: at one unchanged full field, fixed B0 and unchanged marked w, sum J_s−J_(s+1) over every insertion time s; the J's cancel pointwise even before integration. Moving the negative sheet while keeping B0, source times2/3, wrapped marked q, and defect fixed does not shift the insertion index. Signs and actual common-weight angular sum establish that difference in native data; no claim about the much larger unpaired exterior or full nonperturbative gate.
+
+Local correction/replay via e07_angle_{den,num}_ports.py for cases 0..5 on pinned archive, e07_whole_angle_directed.py, warning-strict one CPU. Machine proof e07_whole_angle_directed.json. No Git or uploads.
