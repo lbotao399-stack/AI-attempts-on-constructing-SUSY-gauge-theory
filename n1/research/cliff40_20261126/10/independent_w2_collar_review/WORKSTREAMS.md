@@ -437,3 +437,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [C15 native 1691 true intercell folding](native-1691-fold/README.md): isolated strict replay; conditional scope only.
 
 - [E07 true Z four-edge cycle sector](native-e07-four-edge/README.md): exact direct replay, all matter retained, high gauge labels only.
+
+- [C14 true moving marked local signed window](native-c14-signed-window/README.md): negative ratio certified on one-dimensional physical section, not ambient Haar.

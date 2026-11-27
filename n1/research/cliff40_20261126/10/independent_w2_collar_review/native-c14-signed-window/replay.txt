@@ -1,0 +1,6 @@
+Place these files in the earlier native C14 dependency tree with the original pinned October archive (the path argument is that source directory), one BLAS thread.
+python3 -B -W error e07_marked_num_ports.py ORIGINAL_NATIVE_ARCHIVE
+python3 -B -W error e07_marked_num_gate.py
+Independent stdout is archived. First run intentionally rejected missing source argument; reproducibility requires the original source tree.
+641520ff7f64b0eede36fbbf45fb5ce75ae61657981c80baa7f2b5e7623d7b4a  c14/e07_marked_num_window.json
+54fb03b6bc862bcf93c25521f27504e3f4c8cdaad257348cda06df3ac6784bd3  c14/independent-gate.out

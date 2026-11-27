@@ -1,0 +1,53 @@
+{
+  "port": {
+    "native_sha": {
+      "ward_sample.py": "888cec547a95f981cd3a5c0354cffbf869ae9494aabff84e66dbe8b682046a5d",
+      "wilson_gauge.py": "fabb8375936d438db9a049852797ba37261e5b5bb55451ccdc4399c04bb8dc9e"
+    },
+    "e": [
+      [
+        5,
+        0,
+        0,
+        1
+      ],
+      0
+    ],
+    "q": [
+      [
+        5,
+        0,
+        0,
+        0
+      ],
+      0
+    ],
+    "rank_port": 48,
+    "rows": 252,
+    "outward_endpoint_bounds": [
+      "303/1000",
+      "127/500",
+      "7/25"
+    ],
+    "all_active_proj_G0_upper": ".044",
+    "all_active_port_inverse_upper": "26161/57000"
+  },
+  "windows": [
+    {
+      "theta": "1/1000",
+      "relative_conditional": "46689483335210361/38618494714268608000",
+      "relative_with_inactive": "1186546330737393329/965443058609358065696"
+    },
+    {
+      "theta": "1/10000",
+      "relative_conditional": "4675458170011270761/404128034769618486580000",
+      "relative_with_inactive": "1189070944241298614579/101031988486002883164075671"
+    },
+    {
+      "theta": "1/100000",
+      "relative_conditional": "467610940367769874761/4059252738653193764915800000",
+      "relative_with_inactive": "1189323614612690655727079/10148131826336720719023531175421"
+    }
+  ],
+  "support_detail": "local fixed exterior except e; original full nine positive uncut conditional Haar denominator"
+}
