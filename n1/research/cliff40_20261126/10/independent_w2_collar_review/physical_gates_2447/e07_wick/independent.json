@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "literal_native_C_squared": [
+    [
+      995328,
+      248832,
+      497664
+    ],
+    [
+      995328,
+      248832,
+      497664
+    ],
+    [
+      1990656,
+      497664,
+      995328
+    ]
+  ],
+  "native_C_integer_strict": [
+    [
+      998,
+      499,
+      706
+    ],
+    [
+      998,
+      499,
+      706
+    ],
+    [
+      1411,
+      706,
+      998
+    ]
+  ],
+  "second_wick_raw_bad_upper_per_C2": "1e-9311",
+  "second_wick_abs_first_moment_per_C2": "1e14+1e-580",
+  "second_wick_signed_minus_abs_per_C2": "1e-566",
+  "legacy_products_covered": false
+}

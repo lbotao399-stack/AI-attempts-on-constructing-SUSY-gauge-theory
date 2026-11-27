@@ -1,0 +1,5 @@
+check.py: OK
+README.md: OK
+receipt.json: OK
+PASS exact original N36 Fourier floor and negative-action exponents G< 0.5350047473047213 V 1679616 phase edges 4898880
+PASS signed Pf minor at saturated zero, physical 3^-2 and actual retained block pair count

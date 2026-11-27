@@ -1,0 +1,44 @@
+{
+  "scope": "true conditional N36 fixed background, exact source-specific neutral occupation selection, no full interacting transfer spectrum",
+  "pins": {
+    "charge.json": "39d16bcc379734aaed0947e796e35031bfea5b48febb88eabd22be026b54807d",
+    "cut.json": "6987fece81f7e16da3671a972fdbdc087fed6969917885010674cb5dc916724d",
+    "receipt.json": "b79ddf2ae3c8856022dc57ca0b196e7d8cf0a658b23ad68c02694b8f72604fa2"
+  },
+  "negative_cap_tau2_selected_strict_linear_floor": "191/50 * |m|",
+  "negative_cap_dc1_selected_strict_linear_floor": "781/100 * |m|",
+  "native_occupied_selection": "vacuum to either singleton with other spin empty; both AP orientations retained",
+  "rows": [
+    {
+      "m": "-1/20155392",
+      "ratio": "20155391/20155392",
+      "near_bin": true,
+      "spectator_empty_fraction": 0.4999995534693534,
+      "electric_exact_native_tau2": 3.810395040471705e-07,
+      "selected_vacuum_singleton_tau2": 1.9051958187776913e-07,
+      "full_exact_native_dc1": 7.779556540963179e-07,
+      "selected_vacuum_singleton_dc1": 3.8897747966711764e-07
+    },
+    {
+      "m": "0",
+      "ratio": "1",
+      "near_bin": true,
+      "spectator_empty_fraction": 0.5,
+      "electric_exact_native_tau2": 0.0,
+      "selected_vacuum_singleton_tau2": 0.0,
+      "full_exact_native_dc1": 0.0,
+      "selected_vacuum_singleton_dc1": 0.0
+    },
+    {
+      "m": "1/20155392",
+      "ratio": "20155392/20155393",
+      "near_bin": true,
+      "spectator_empty_fraction": 0.5000004465306245,
+      "electric_exact_native_tau2": -3.810394473319041e-07,
+      "selected_vacuum_singleton_tau2": -1.9051989381173443e-07,
+      "full_exact_native_dc1": -7.77955538302649e-07,
+      "selected_vacuum_singleton_dc1": -3.889781165322968e-07
+    }
+  ],
+  "actual_interacting_state_overlap_receipts_present": false
+}

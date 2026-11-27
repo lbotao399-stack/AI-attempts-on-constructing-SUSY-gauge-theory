@@ -343,3 +343,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 00:36 UTC+08: [Original oriented sources and checkerboard integration](physical_gates_2436/README.md): axial contacts, original oriented source projection, exact checkerboard and coupled C16 kernel, E07 adjacent-chain scope. No accepted score change.
 
 - 00:43 UTC+08: [Finite signed denominator certificate](physical_gates_2443/README.md): same-law finite N6 AP odd-screw E07 Z_signed>1e−8732; independent native phase elimination; linear bound only, not a full Ward ratio. Also strict B08/C14/C15/C16 controls. No accepted score change.
+
+- 00:47 UTC+08: [Genuine composite insertions and cross-chart limits](physical_gates_2447/README.md): E07 true fourth-order Wick only, B08 N36 phase bound not closed, C15 exact coarse minor, C16 common-exterior compatibility. No accepted score change.
