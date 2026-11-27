@@ -279,3 +279,7 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 ### 2026-11-27 22:20 UTC+08:00: six independently scoped exact checks
 
 - [Joint audit packet](physical_gates_2220/README.md): safe original mass root certificate, native AP spin sign distinguisher, C15 raw-label reflected cancellation, C16 signed mixture gate, C14 sharp cutoff costs and E07 direct source ratio. No canonical promotion.
+
+### 2026-11-27 22:30 UTC+08:00: source-preserving reductions and native acquisition precheck
+
+- [Six checked lanes](physical_gates_2230/README.md), including audit of 8,256 original Ward rows and the exact first proposed jointly calibrated endpoint packet. No new native calibrated pair and no score promotion.

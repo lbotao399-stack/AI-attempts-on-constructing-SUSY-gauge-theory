@@ -1,0 +1,13 @@
+exact odd/even periodic Abel residual, radial one-power gain, unrestricted direction saturation verified
+historical positive soft: total ['0.01999361698634495253569524', '0.01999361698634495253569524'] captured target ['0.0006621006684882525010305352', '0.0006621006684882525010305352'] target recall ['0.4949610636820205883162698', '0.4949610636820205883162698'] outside leakage fraction ['0.9668843977085062886755347', '0.9668843977085062886755347']
+optimized delta encloses ['1.79318453435', '1.79318453437']
+equal-mass optimal exponential control target recall ['0.08829345876831631909166118', '0.08829345876908704796355216'] outside leakage fraction ['0.9117065412309129520364478', '0.9117065412316836809083388']
+equal-mass optimal exponential target overlap ['0.0001181085995709721061625241', '0.0001181085995720030965549927'] absolute leakage ['0.001219573729544712922672715', '0.001219573729545743913065183']
+old equal-mass scaled target overlap ['0.00004429815600338816592715546', '0.00004429815600338816592715546']
+PASS native AP spectral contrast, gap-ratio threshold 2 and 17/32 transition share
+PASS exact C16 nine-point replay, matches receipt
+README.md: OK
+check.py: OK
+receipt.json: OK
+PASS B08 native archive CRC and ordered root non-alignment, 8256 records, only m=0 in hypothetical local admissible strip.
+PASS E07 NumPy twist replay: 20 spatial orbits, native flat marked source zero, no physical p_phi claim.
