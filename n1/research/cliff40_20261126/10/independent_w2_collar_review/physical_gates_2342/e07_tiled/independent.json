@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "N2": [
+    {
+      "AP": true,
+      "tiled_residual_upper": 4.527589177233485e-15,
+      "exact_residual_upper": 3.676718963316165e-15,
+      "CRT_contained": true,
+      "log_pf_width": 7.150373030946046e-12,
+      "BLAS_output_tile_groups": 36,
+      "all_factor_panels_share_arena": true,
+      "fixture_seconds": 0.06663354206830263
+    },
+    {
+      "AP": false,
+      "tiled_residual_upper": 5.17695617735227e-15,
+      "exact_residual_upper": 5.135082873827141e-15,
+      "CRT_contained": true,
+      "log_pf_width": 3.9112307990568243e-11,
+      "BLAS_output_tile_groups": 36,
+      "all_factor_panels_share_arena": true,
+      "fixture_seconds": 0.06138158310204744
+    }
+  ],
+  "N6_PLAN_ONLY": {
+    "sites": 648,
+    "expected_factor_bytes": 602085888,
+    "total_block_products": 31386665,
+    "joined_U_row_tiles": 2020406,
+    "max_U_row_blocks": 305,
+    "max_unique_residual_columns": 518,
+    "tile": 16,
+    "reusable_core_row_scratch_bound_bytes": 9216000,
+    "N6_factor_allocated": false,
+    "N6_factor_run": false
+  },
+  "thermal_trace_error_certified": false
+}

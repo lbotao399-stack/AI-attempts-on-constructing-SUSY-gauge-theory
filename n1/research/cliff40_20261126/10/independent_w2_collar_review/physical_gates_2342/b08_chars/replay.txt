@@ -1,0 +1,1 @@
+PASS exact clover chars across actual AP seam, physical strip center-breaking Wilson factor

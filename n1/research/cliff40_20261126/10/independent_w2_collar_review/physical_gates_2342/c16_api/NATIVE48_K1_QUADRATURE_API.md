@@ -1,0 +1,14 @@
+# Rational 1D conditional pair quadrature and response interface
+
+Run python3 native48_rational_gram_api.py REQUEST.json. Input object example:
+{"k":"1","A":[[7,0,0,0],[0,0,0,0],[0,0,0,0]],"B_transported":[[7,0,0,0],[0,7,0,0],[-7,0,0,0]],"edge_sign":-1,"degree":48}
+
+The three rows are value / ds / dss four-vectors; B_transported is the full R(s)B(s), including the internal mark; outward spokes are already combined by geometry. Norms at the point must be ≤7; k∈[0,1]; rational JSON strings or exact integers only. Authenticate provenance and geometry outside this math API; the API validates only the compact domain, vector dimensions, and interval/data structure. Outputs exact closed interval endpoints as rational strings, not floats. No division by ||A|| or determinant of the Gram tensor; zero/collinear inputs are allowed.
+
+Conditional q integration gives the entire series of F, with argument squared k²(a+1+2σ A·p). Exact one-dimensional projected polynomial quadrature uses the S³ moments after express B·p via semicircle coordinate and the orthogonal S² projection. Equivalently, l,i projected joint moments from normalized sphere Wick are the sum over t shared contractions, 2u+t=l, 2v+t=i, n=u+v+t:
+l!i! a^u b^v c^t / [2^(n+u+v)(n+1)! u!v!t!].
+Combine F with exp(k B·p) retaining total degree ≤N in k. These identical coefficients are those of exp(k W), W=A·q+B·p+σq·p. Since |W|≤15, use geometric bounds on each differentiated tail, coefficients bounded by (n)_a n^j 15^(n−a) k^(n−j)/n! with a=0,1,2, j=0,1, and derivative prefactors ||W_s||≤sum L1 of first vector jets, etc. Consecutive ratio ≤15 k(n+1)^j/[(n+1−a)n^j] at first omitted n. H≥1 by Jensen since EW=0. Interval division and formulas yield H jets and Ys,Yss,Yk,Ysk,Yssk for Y=log H.
+
+For each same outward configuration, covariance_inputs(exterior,pairs) adds exterior and every collapsed pair BEFORE constructing the joint four variables T=Yss+Ys², Tk=Yssk+2YsYsk, R=Yk, TR=T·R. For each original probe at s=0, response(k,means) requires already verified normalized intervals for all four under ONE exact tilted joint exterior law, then computes k(E Tk+E TR−E T E R). It must not be passed independent exterior marginals, unstated normalized means, or moments from different fields, orientations, probes, tags, or k. Missing moments reject; an interval spanning zero returns unknown. This module does not produce or certify those moments; no global response sign claimed.
+
+Run python3 test_native48_rational_gram_api.py for the known physical k=1 aligned/anti-aligned negative-edge tests with independent earlier specialized quadrature, a near-zero interval intentionally left unknown, exact k=0 and zero fields, an accepted joint variable builder, and malformed/partial data failures. JSON receipt floats are descriptive only.

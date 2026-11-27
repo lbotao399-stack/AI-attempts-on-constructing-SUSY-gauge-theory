@@ -1,0 +1,1 @@
+{"N":36,"thermal_fermions":"AP time, periodic space","positive_bonds":{"0":"I","1":"q=(3/5,0,0,4/5) at t=1,12,13; I otherwise","2":"r^x1, r=(0,0,0,1)","3":"I"},"center_mask":"multiply +2 bond at odd x1 by sigma[t]","time_probe":12,"probe":"original full chi"}

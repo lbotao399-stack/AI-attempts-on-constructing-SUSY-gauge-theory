@@ -1,0 +1,4 @@
+PASS zero-field odd character vanishes, seam pair/four-character survive; nonuniform fields preserve all tested native supports
+(2,) 0 220801/629354
+(1, 2) 1683/5041 10869/28607
+(5, 0, 1, 2) 261/5041 31809/314677

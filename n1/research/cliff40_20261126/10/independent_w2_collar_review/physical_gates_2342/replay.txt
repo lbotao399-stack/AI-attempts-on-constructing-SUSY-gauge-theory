@@ -1,0 +1,32 @@
+ValueError: off-model literal action, H/J fail pinned native energy
+PASS exact clover chars across actual AP seam, physical strip center-breaking Wilson factor
+PASS actual exterior SU(2) rational connectors, opposite retained contact signs, complement constants
+{
+  "eight_checks": "pass",
+  "k1_aligned_Yss": [
+    0.7442482065292662,
+    0.7442580891552522
+  ],
+  "k1_anti_Yss": [
+    -0.5414776235685005,
+    -0.5414748079572846
+  ],
+  "k1_aligned_Yssk": [
+    1.202515554478031,
+    1.2031055424476256
+  ],
+  "k1_anti_Yssk": [
+    -0.7579555763625202,
+    -0.7577822291483005
+  ],
+  "near_zero_local_Yssk": [
+    -1.8322374783716544e-289,
+    1.8322374783716544e-289
+  ],
+  "near_zero_joint_response": "unknown"
+}
+["N2","N6_PLAN_ONLY","status","thermal_trace_error_certified"]
+PASS zero-field odd character vanishes, seam pair/four-character survive; nonuniform fields preserve all tested native supports
+(2,) 0 220801/629354
+(1, 2) 1683/5041 10869/28607
+(5, 0, 1, 2) 261/5041 31809/314677

@@ -323,3 +323,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 ### 2026-11-27 23:25 UTC+08:00: same-law center disintegration and full local χχ response
 
 - [Six checked scopes](physical_gates_2325/README.md): original 36-bit Haar orbit Ising factorization, two-step AP source/parity rule, strict complete local C15 contact+cumulant result, C16 original k1 pair jets, true SU2/center projection countercontrol and exact hi/lo residual. No global closure or scoring claim.
+
+- 23:42 UTC+08: [Independent native conditional gates](physical_gates_2342/README.md): B08 directed N36 center orbit and exact weighted character test; C15 exterior counterpair; C16 rational pair quadrature; C14 same-mass opposite repair; E07 tiled N2 CRT replay and N6 plan only. No scientific score change.
