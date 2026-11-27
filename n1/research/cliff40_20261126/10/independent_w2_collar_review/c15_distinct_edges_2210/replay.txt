@@ -1,0 +1,1 @@
+PASS all 81 quadratic and 729 cubic rotation moments; algebra fixture covariance 4/27
