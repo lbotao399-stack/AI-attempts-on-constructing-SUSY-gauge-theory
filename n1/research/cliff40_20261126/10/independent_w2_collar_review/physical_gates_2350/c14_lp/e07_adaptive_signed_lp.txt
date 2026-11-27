@@ -1,0 +1,7 @@
+h= 0 minimax widths [0.0074363688448968665, 0.0111949274864736, 0.0037585586415767335] choose n3
+h= 1/100 minimax widths [0.007549125604144169, 0.0111949274864736, 0.00398164970692364] choose n3
+h= 1/10 minimax widths [0.008563936437369886, 0.0111949274864736, 0.005989469295045793] choose n3
+tail 0.0 numerical centered precision threshold 0.032852470083111804 adversarial receipt threshold 0.016426235041555902
+tail 0.0001 numerical centered precision threshold 0.02689739205806721 adversarial receipt threshold 0.013448696029033605
+tail 0.0005 numerical centered precision threshold 0.003077079957888828 adversarial receipt threshold 0.001538539978944414
+tail 0.001 numerical centered precision threshold -0.02669831016733415 adversarial receipt threshold -0.013349155083667075

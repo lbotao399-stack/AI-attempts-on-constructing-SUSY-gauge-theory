@@ -1,0 +1,8 @@
+PASS slab exact fractions, conditional identity, absolute bound 0.00021208490433195236 0.015533803501945526 0.016321822400484267
+PASS native fine star and nonflat plaquettes, exact cap upper 0.007952106620988898
+[(0.7070467454802031, 0.7070467454810009), (0.43948570815438603, 0.43948570815457105)]
+[(0.5752096478196673, 0.5752096478201889), (0.6004702327686213, 0.6004702327690575)]
+PASS true two exterior signs after full S3 orbit and one sign
+PASS actual character-shape conditional Gram control 722/8461 versus raw square bound 4; replica factor 521284/71588521
+["N2","N6_dryrun","matrix_abi","n6_plan","status","thermal_trace_uncertainty_certified"]
+B08 projective complement gate replay matches pinned output

@@ -1,0 +1,45 @@
+{
+  "blanket_vertices": 14,
+  "internal_blanket_edges": 6,
+  "cut_edges": 86,
+  "distinct_ferior_cut_neighbors": 50,
+  "interior_vertices": 65520,
+  "interior_components": 1,
+  "shared_exterior_neighbors": 36,
+  "exact_k2_coefficients": [
+    "63/4",
+    "53/4"
+  ],
+  "flipped_b": [
+    3,
+    5,
+    5,
+    3
+  ],
+  "same_pair_gram": [
+    25,
+    49,
+    35
+  ],
+  "same_gram_cavity_k2": [
+    "65/4",
+    "67/4"
+  ],
+  "same_gram_spoke_flipped": [
+    [
+      3,
+      5,
+      5,
+      3
+    ],
+    [
+      4,
+      4,
+      5,
+      3
+    ]
+  ],
+  "blanket_cut_edge_orbits": 16,
+  "all_energy_edge_orbits": 22113,
+  "external_energy_edge_orbits": 22108
+}

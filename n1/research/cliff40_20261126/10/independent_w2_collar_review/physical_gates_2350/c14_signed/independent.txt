@@ -1,0 +1,4 @@
+n0, n2, n4, odd signed coefficients /4: ['1/4', '1/4', '-1/4', '1/4']
+n0, n2, n4, odd signed coefficients /4: ['1/4', '-1/4', '1/4', '1/4']
+certified sharp phase-mixed bound ['0.001409459490591290249217640', '0.001409459490591290249217640']
+unstratified repair CS ['0.005761526693860258093579019', '0.005761526693860258093579019']
