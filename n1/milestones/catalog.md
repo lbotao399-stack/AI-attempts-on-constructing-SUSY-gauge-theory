@@ -1,12 +1,18 @@
 # Complete milestone catalog
 
-**Map 1.0.0 · 75 milestones · 100 points · assessed 2026-11-24.**
+**Map 1.1.0 · 75 milestones · 100 points · assessed 2026-11-26.**
 
 Generated from [ledger.json](ledger.json). Read [the scoring and revision rules](workflow.md) and [the scope audit](scope_audit.md) before interpreting completion.
 
-A milestone receives its whole weight only on routes marked **complete**. Partial, open, and blocked receive zero. Evidence is pinned; an open pull request is explicitly labeled. Dependencies state the intended proof architecture, not a requirement to postpone every preliminary calculation.
+Each atomic gate receives its whole weight only on routes marked complete. Partial, open and blocked atoms receive zero. A refined parent earns only the sum of its complete parts; its unchanged original aggregate status does not add a second credit.
 
 [A: Complete finite-regulator definition](#a) | [B: Regulator and physical source interface](#b) | [C: Uniform ultraviolet construction](#c) | [D: Interacting continuum quantum theory](#d) | [E: Renormalized supersymmetry currents and contacts](#e) | [F: Supercharges, algebra, and vacuum](#f)
+
+**79 atomic gates within 75 stable milestone identifiers.**
+
+**Assessment state:** reviewed. The requested decimal assessment is implemented by a new, total-preserving five-part B08 partition. The initial Wilson 201/5 = 40.2 is revised accounting for the already proved complete finite-regulator physical condition/response. It is not a new 0.2 mathematical advance, not a conversion of the separate 37/100 operational coverage map, and not completion of original B08.
+
+[Original map 1.0.0 assessment](history/map_1_0_0/assessment.json) · [B08 refinement and scope](B08_refinement_1_1.md)
 
 ## A
 
@@ -1078,7 +1084,7 @@ Closure evidence:
 |---|---|---:|---|
 | Native original | partial | 0/1 | Not closed |
 | Native four-corner | partial | 0/1 | Not closed |
-| Wilson–Majorana | open | 0/1 | Not closed |
+| Wilson–Majorana | open | 0.2/1 | Includes open pull-request evidence |
 
 **Full credit requires:**
 
@@ -1136,6 +1142,297 @@ Closure evidence:
 - [n1/research/stage41_domain_20261125/mass/symmetry_complete_ward_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/38750b16933fdfb1198d8f589f0586d5e6f6af02/n1/research/stage41_domain_20261125/mass/symmetry_complete_ward_certificate.json) (open pull request #109; finite certificate) — Complete auxiliary 64-state counterexample to a Ward sign/root inference from spinor covariance, parity, Majorana/thermal contacts, positive spectral and strict contact Gram matrices, and canonical positive mass order. It preserves the full probe and arbitrary time-labelled source hierarchy. It does not realize original Wilson clover/Bianchi/electric-magnetic dynamics or disprove the physical critical trajectory. Zero completion credit.
 - [n1/research/stage41_domain_20261125/mass/independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/38750b16933fdfb1198d8f589f0586d5e6f6af02/n1/research/stage41_domain_20261125/mass/independent_review.md) (open pull request #109; scope review) — Complete auxiliary 64-state counterexample to a Ward sign/root inference from spinor covariance, parity, Majorana/thermal contacts, positive spectral and strict contact Gram matrices, and canonical positive mass order. It preserves the full probe and arbitrary time-labelled source hierarchy. It does not realize original Wilson clover/Bianchi/electric-magnetic dynamics or disprove the physical critical trajectory. Zero completion credit.
 - [n1/research/stage41_domain_20261125/verification_manifest.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/38750b16933fdfb1198d8f589f0586d5e6f6af02/n1/research/stage41_domain_20261125/verification_manifest.json) (open pull request #109; verification record) — Complete auxiliary 64-state counterexample to a Ward sign/root inference from spinor covariance, parity, Majorana/thermal contacts, positive spectral and strict contact Gram matrices, and canonical positive mass order. It preserves the full probe and arbitrary time-labelled source hierarchy. It does not realize original Wilson clover/Bianchi/electric-magnetic dynamics or disprove the physical critical trajectory. Zero completion credit.
+
+**Versioned atomic credit within this unchanged parent:**
+
+The five complete parts together must meet every unchanged original B08 acceptance clause on the same regulator route. They separate the physical prescription and exact finite response; well-posedness; actual tuning or quantitatively sufficient physical residuals at each required regulator; one compatible interacting trajectory with additive tuning; and its required locality/full-source domain with physical soft-mass identification. Exact roots, endpoint brackets, a particular coupled blocking map and any specific comparison norm are proof methods, not new universal requirements. For the original Wilson RC, a quantitatively controlled residual with N times the original Ward mass tending to zero is allowed throughout parts 3-5. The original B01/C13/A09 dependency links are retained. No complete C14/C15 theorem, physical mass gap or extra continuum theorem is added. The whole original parent is complete only when every part and the original aggregate scope are complete. While the parent is incomplete, complete parts receive their declared whole weights under map 1.1 only; the parent is never counted again.
+
+The parent acceptance and original aggregate route records above are retained. Only complete parts earn their whole declared weight; the parent is not counted again.
+
+#### B08.1
+
+**Physical mass prescription and complete finite-regulator response — 1/5 point (0.2).**
+
+| Route | Part status | Earned |
+|---|---|---:|
+| Native original | partial | 0/0.2 |
+| Native four-corner | partial | 0/0.2 |
+| Wilson–Majorana | complete | 0.2/0.2 |
+
+**Full part acceptance:**
+
+1. Specify one gauge-invariant physical soft-mass prescription from the complete normalized source functional, including regulator, boundary conditions, fields, physical units, source contacts and the exact domain on which any quotient is defined.
+2. Derive its exact finite-regulator source and bare-parameter response, retaining the complete density, every source degree, all coincident contacts and normalization derivatives. Exact blocking or reference changes retain all compensation and source terms; a coordinate chain rule is stated only on its own explicit differentiability domain.
+3. State the intended zero-soft-mass scaling condition without inferring actual denominator conditioning, critical-mass existence, a common trajectory or renormalized-output matching from these identities.
+
+**Scope boundary:** Exact finite-regulator definition and identities only. A displayed quotient is restricted to its nonzero-denominator domain; this part does not assert the required physical determinant domain exists. Those physical suppliers are assigned to parts 2-5.
+
+**Part dependencies:** None.
+
+**Native original part acceptance:**
+
+- Specify the physical soft-mass prescription for this native normalized measure and derive its complete finite-regulator mass/coupling and source response, with the native heat factor, all source contacts and zero-mode saturation retained.
+- The native axial source selection rule and a same-cutoff removal of a bare mass are supporting inputs; a declared physical mass condition with its complete response must still be supplied. No Wilson formula is transferred without a proved application to this native measure.
+
+**Assessment:** The recorded native evidence proves axial source selection and same-cutoff mass removal, but it does not supply an audited named gauge-invariant physical soft-mass prescription together with its complete parameter/source response on this native measure.
+
+Remaining condition: The recorded native evidence proves axial source selection and same-cutoff mass removal, but it does not supply an audited named gauge-invariant physical soft-mass prescription together with its complete parameter/source response on this native measure.
+
+Next action: Supply and separately review this exact native physical statement on the route's own normalized measure.
+
+**Native four-corner part acceptance:**
+
+- Specify the physical soft-mass prescription for this native normalized measure and derive its complete finite-regulator mass/coupling and source response, with the native heat factor, all source contacts and zero-mode saturation retained.
+- The native axial source selection rule and a same-cutoff removal of a bare mass are supporting inputs; a declared physical mass condition with its complete response must still be supplied. No Wilson formula is transferred without a proved application to this native measure.
+
+**Assessment:** The recorded native evidence proves axial source selection and same-cutoff mass removal, but it does not supply an audited named gauge-invariant physical soft-mass prescription together with its complete parameter/source response on this native measure.
+
+Remaining condition: The recorded native evidence proves axial source selection and same-cutoff mass removal, but it does not supply an audited named gauge-invariant physical soft-mass prescription together with its complete parameter/source response on this native measure.
+
+Next action: Supply and separately review this exact native physical statement on the route's own normalized measure.
+
+**Wilson–Majorana part acceptance:**
+
+- Use the original PR75 full-clover condition at N>=6, 3 dividing N and t=N/3, with periodic links, spatially periodic/temporally antiperiodic adjoint Majorana fields and the original common normalization. Keep all six Ward amplitudes, the full cubic defect and the physical condition N times the lattice Ward mass tending to zero.
+- Retain the entire underlying source functional. The exact beta and mass response includes the gauge-action mark, the full Majorana mass mark, the explicit beta derivative of the cubic defect, all density and contact derivatives, and both independent copies when products of integrated amplitudes are represented by coarse integrals. Original RC is retained; no replacement condition RC-prime is substituted.
+
+**Assessment:** The original PR75 physical Ward prescription and complete finite-regulator mass response, together with the separately reviewed full two-parameter/source response and original finite normalization, supply this exact definition/identity part. This is recognition of already proved evidence under a new partition; it is not a new mathematical proof increment. Physical determinant conditioning, mass-root existence, trajectory and critical-domain identification are excluded and remain in parts 2-5.
+
+Hypothesis checks:
+
+- Original compact SU(2) Wilson action and one full adjoint Majorana field; beta=4/g^2>0, N>=6 and 3 dividing N; periodic links and the stated thermal spin structure; original mass interval [-1/2592,1/2592].
+- The actual finite thermal normalization obeys Z_m >= (1+m)^(6V) Z_gauge > 0 for m>-1. This is the original signed functional and includes singular physical backgrounds. No uniform physical source norm is inferred from its explicit volume-dependent bound.
+- The full-source Ward variation is divergence-free and retains the point-split cubic term, temporal seam and every graded source contact. The separated PR75 probe has no contact at the specified time; this does not delete contacts from the underlying functional.
+- Complete compact-functional differentiation includes every source degree and all mass/gauge marks, with the explicit derivative -beta^(-2) multiplying the cubic defect. Normalization cancels only where the original quotient/residual algebra makes it cancel.
+- The real oriented Berezin change of variables proves reality of the original six amplitudes; the physical Ward quotient is defined only where its original determinant is nonzero. This part supplies the formula and its domain statement, not the missing physical nondegeneracy estimate.
+- Exact blocked representations retain full density/source/contact/reference derivatives and both independent integrations in products of physical amplitudes. A hypothetical output-coordinate Jacobian is used only in its stated chain-rule identity, never as a supplied interacting map.
+- The separately attributed PR158 review checks the exact original-source and mixed-response derivation, including independent exact finite algebra. The five-part accounting partition and its bounded evidence application are accepted by the distinct scientific scope and implementation reviews pinned at b488e320a1a0b61d99ebbba9f1a5845a1796a245.
+
+Outside this part: No physical determinant lower bound on the required coupled strip.; No physical transversality, required endpoint signs or interacting critical trajectory.; No complete C14/C15 closure, continuum limit, gap assumption or source-domain transfer.; No replacement of the original RC by RC-prime; no reduced source family or common-copy substitution for independent coarse integrals.; No new proof credit from the accounting revision; original B08 remains open.
+
+Next action: Use these finite identities in the actual physical suppliers of parts 2-5. The map refinement has passed the distinct reviews pinned at b488e320a1a0b61d99ebbba9f1a5845a1796a245; the original physical suppliers remain open.
+
+Closure evidence:
+
+- [n1/research/team_20261124/b08/README.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/437bce05fdfb2d49052d14d78b1ffa0555028145/n1/research/team_20261124/b08/README.md), sections Sections 1-3, equations (1.1)-(3.3) (open pull request #75; proof note) — Original physical Ward mass prescription and exact mass response. Author: Claude Code (Anthropic, claude-fable-5-2), under Li Botao. The physical N normalization is retained; no physical endpoint, slope or trajectory is imported.
+- [n1/research/stage30_20261124/wilson/ward/current_and_ward.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/current_and_ward.md), sections Sections 5-7, equations (15)-(22) (open pull request #8; proof note) — Exact original full-source Ward identity, including every contact, thermal seam and the point-split cubic defect.
+- [n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md), sections Sections 1-3, equations (7)-(14) (open pull request #101; proof note) — Positive original finite thermal normalization for m>-1 and complete finite source bounds; the explicit volume loss is retained.
+- [n1/research/stage45_curved_20261124/mass/independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/mass/independent_review.md), sections Wilson normalization; complete physical Ward residual (open pull request #101; scope review) — Distinct AI analytic review of the original normalization and complete mass response; no trajectory credit in its original map.
+- [n1/research/cliff40_20261126/13/coupled_physical_response.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e1e1902bcf11ccf742f343225146f2ba6a837b8/n1/research/cliff40_20261126/13/coupled_physical_response.md), sections Sections 1-2 and 6; exact identities (10)-(16), (20)-(21) (open pull request #158; proof note) — Full finite compact source/parameter identities, original-contraction reality, explicit beta derivative of the cubic defect and normalized chain rules. A supplied output coordinate is only a conditional identity interface, not an actual interacting map supplier.
+- [n1/research/cliff40_20261126/13/independent_curvature_agent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e1e1902bcf11ccf742f343225146f2ba6a837b8/n1/research/cliff40_20261126/13/independent_curvature_agent_review.md), sections Scope accepted; independent derivation checks; original-source reality; acceptance decision (open pull request #158; scope review) — Separate ChatGPT GPT-6 Astra Pro curvature-agent review, distinct from the physical-mass author, accepting precisely the finite identity scope and retaining every physical supplier as open.
+- [n1/research/cliff40_20261126/15/b08_finite_response/signal/reviews/scoring_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b488e320a1a0b61d99ebbba9f1a5845a1796a245/n1/research/cliff40_20261126/15/b08_finite_response/signal/reviews/scoring_scope_review.md), sections Decision and scope of independence; sections 1-5 (open pull request #166; scope review) — Distinct scientific scope review accepts the corrected five-part conjunction, original controlled-residual physical limit, bounded Wilson B08.1 evidence and unchanged native assessments. Original B08 and the four remaining Wilson parts stay unclosed.
+- [n1/research/cliff40_20261126/15/b08_finite_response/reviews/scoring_implementation_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b488e320a1a0b61d99ebbba9f1a5845a1796a245/n1/research/cliff40_20261126/15/b08_finite_response/reviews/scoring_implementation_review.md), sections Decision; sections 1-4 (open pull request #166; scope review) — Distinct coordinating-agent review accepts the bounded scientific refinement and independently reviewed/replayed exact-rational implementation, original-record preservation and retrospective accounting interpretation. It authorizes only actual review-pin metadata finalization and regeneration.
+
+Supporting evidence:
+
+- [n1/research/team_20261124/b08/README.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/437bce05fdfb2d49052d14d78b1ffa0555028145/n1/research/team_20261124/b08/README.md), sections Sections 1-3, equations (1.1)-(3.3) (open pull request #75; proof note) — Original physical Ward mass prescription and exact mass response. Author: Claude Code (Anthropic, claude-fable-5-2), under Li Botao. The physical N normalization is retained; no physical endpoint, slope or trajectory is imported.
+- [n1/research/stage30_20261124/wilson/ward/current_and_ward.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/current_and_ward.md), sections Sections 5-7, equations (15)-(22) (open pull request #8; proof note) — Exact original full-source Ward identity, including every contact, thermal seam and the point-split cubic defect.
+- [n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md), sections Sections 1-3, equations (7)-(14) (open pull request #101; proof note) — Positive original finite thermal normalization for m>-1 and complete finite source bounds; the explicit volume loss is retained.
+- [n1/research/stage45_curved_20261124/mass/independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/mass/independent_review.md), sections Wilson normalization; complete physical Ward residual (open pull request #101; scope review) — Distinct AI analytic review of the original normalization and complete mass response; no trajectory credit in its original map.
+- [n1/research/cliff40_20261126/13/coupled_physical_response.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e1e1902bcf11ccf742f343225146f2ba6a837b8/n1/research/cliff40_20261126/13/coupled_physical_response.md), sections Sections 1-2 and 6; exact identities (10)-(16), (20)-(21) (open pull request #158; proof note) — Full finite compact source/parameter identities, original-contraction reality, explicit beta derivative of the cubic defect and normalized chain rules. A supplied output coordinate is only a conditional identity interface, not an actual interacting map supplier.
+- [n1/research/cliff40_20261126/13/independent_curvature_agent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e1e1902bcf11ccf742f343225146f2ba6a837b8/n1/research/cliff40_20261126/13/independent_curvature_agent_review.md), sections Scope accepted; independent derivation checks; original-source reality; acceptance decision (open pull request #158; scope review) — Separate ChatGPT GPT-6 Astra Pro curvature-agent review, distinct from the physical-mass author, accepting precisely the finite identity scope and retaining every physical supplier as open.
+#### B08.2
+
+**Physical well-posedness and required Ward determinant conditioning — 1/5 point (0.2).**
+
+| Route | Part status | Earned |
+|---|---|---:|
+| Native original | partial | 0/0.2 |
+| Native four-corner | partial | 0/0.2 |
+| Wilson–Majorana | partial | 0/0.2 |
+
+**Full part acceptance:**
+
+1. Prove actual physical normalization and the nondegeneracy needed to evaluate the declared mass prescription on the parameter domains used for tuning and the required trajectory, with cutoff dependence sufficient for those uses.
+2. For the original Wilson Ward quotient, control its original normalized determinant at the original physical separation and scale. Any reference comparison must establish the actual complete physical coefficient comparison on the same domain.
+3. A proved equivalent physical prescription may use its own necessary well-posedness statement; this part does not require a physical spectral gap, an arbitrarily larger parameter strip or a particular proof method.
+
+**Scope boundary:** Well-posedness of the physical mass condition, not the sign of its numerator or existence of a zero. Required lower bounds may have explicit cutoff dependence; no unrelated physical gap is imposed.
+
+**Part dependencies:** B08.1
+
+**Native original part acceptance:**
+
+- Establish the normalization and well-posedness required by this native physical mass prescription on the construction domains. The Wilson determinant formula is not imposed on the native regulator.
+
+**Assessment:** No complete well-posedness/conditioning theorem for a declared native physical mass prescription on the required construction domain is supplied. Fine source normalization alone does not discharge that mass-condition statement.
+
+Remaining condition: No complete well-posedness/conditioning theorem for a declared native physical mass prescription on the required construction domain is supplied. Fine source normalization alone does not discharge that mass-condition statement.
+
+Next action: Supply and separately review this exact native physical statement on the route's own normalized measure.
+
+**Native four-corner part acceptance:**
+
+- Establish the normalization and well-posedness required by this native physical mass prescription on the construction domains. The Wilson determinant formula is not imposed on the native regulator.
+
+**Assessment:** No complete well-posedness/conditioning theorem for a declared native physical mass prescription on the required construction domain is supplied. Fine source normalization alone does not discharge that mass-condition statement.
+
+Remaining condition: No complete well-posedness/conditioning theorem for a declared native physical mass prescription on the required construction domain is supplied. Fine source normalization alone does not discharge that mass-condition statement.
+
+Next action: Supply and separately review this exact native physical statement on the route's own normalized measure.
+
+**Wilson–Majorana part acceptance:**
+
+- Establish the original Ward determinant nondegeneracy with the conditioning needed on the actual interacting mass/coupling domains used for the original prescribed physical sequence. An ordered limit at one fixed period does not establish this coupled domain.
+- Preserve the full original common normalization and full transported source coefficients after every required independent integral; positivity of a contact Gram matrix or an auxiliary normalized kernel does not supply the determinant bound.
+
+**Assessment:** Positive finite normalization and bounded fixed-period tools are available, but the original macroscopic Ward determinant conditioning on the required coupled interacting domain is not supplied.
+
+Remaining condition: Positive finite normalization and bounded fixed-period tools are available, but the original macroscopic Ward determinant conditioning on the required coupled interacting domain is not supplied.
+
+Next action: Prove the stated actual physical supplier on one admitted domain; retain all source terms and original normalization.
+#### B08.3
+
+**Actual physical mass tuning at each required regulator — 1/5 point (0.2).**
+
+| Route | Part status | Earned |
+|---|---|---:|
+| Native original | open | 0/0.2 |
+| Native four-corner | open | 0/0.2 |
+| Wilson–Majorana | partial | 0/0.2 |
+
+**Full part acceptance:**
+
+1. Prove actual physical mass tuning at every regulator required by the construction and its specified coupling data, either by exact critical roots or by quantitatively controlled residuals sufficient for the original physical zero-soft-mass limit. Fixed-period ordered weak-coupling roots alone are insufficient.
+2. Supply the existence estimates used by the chosen construction on the actual physical law. Opposite endpoint signs and a controlled response are a sufficient method, not additional mandatory assumptions when another complete existence proof is supplied.
+3. If an output coupling is prescribed, solve the mass condition at that same physical coupling rather than at a different held-fixed parameter. A zero of a named auxiliary scalar coordinate is insufficient without its exact physical relation.
+
+**Scope boundary:** Actual per-regulator tuning with the required controlled physical residual, not uniform compatibility of the choices or the full critical source/locality domain. Exact roots and uniqueness are required only if the chosen argument uses them; the original physical zero-soft-mass limit is the target.
+
+**Part dependencies:** B08.1, B08.2
+
+**Native original part acceptance:**
+
+- Show actual tuning of the declared native physical soft-mass condition at every required regulator, with either exact zeros or quantitative residuals sufficient for this route's physical zero-soft-mass limit, using its full source functional and coupling data. A bare scalar mass value alone is not the acceptance statement.
+
+**Assessment:** Actual tuning of the declared physical mass condition, with exact zeros or quantitatively sufficient residuals at the required regulators, is not supplied; the recorded bare massless symmetry does not yet identify the soft-mass coefficient of the full renormalized output.
+
+Remaining condition: Actual tuning of the declared physical mass condition, with exact zeros or quantitatively sufficient residuals at the required regulators, is not supplied; the recorded bare massless symmetry does not yet identify the soft-mass coefficient of the full renormalized output.
+
+Next action: Supply and separately review this exact native physical statement on the route's own normalized measure.
+
+**Native four-corner part acceptance:**
+
+- Show actual tuning of the declared native physical soft-mass condition at every required regulator, with either exact zeros or quantitative residuals sufficient for this route's physical zero-soft-mass limit, using its full source functional and coupling data. A bare scalar mass value alone is not the acceptance statement.
+
+**Assessment:** Actual tuning of the declared physical mass condition, with exact zeros or quantitatively sufficient residuals at the required regulators, is not supplied; the recorded bare massless symmetry does not yet identify the soft-mass coefficient of the full renormalized output.
+
+Remaining condition: Actual tuning of the declared physical mass condition, with exact zeros or quantitatively sufficient residuals at the required regulators, is not supplied; the recorded bare massless symmetry does not yet identify the soft-mass coefficient of the full renormalized output.
+
+Next action: Supply and separately review this exact native physical statement on the route's own normalized measure.
+
+**Wilson–Majorana part acceptance:**
+
+- Construct actual Wilson bare masses on the prescribed interacting coupling data at every required cutoff, in a verified parameter interval, either with exact original Ward mass zero or with quantified residuals whose product with N tends to zero on the required sequence. Keep the original physical condition and every term needed by the tuning argument.
+- If a fixed physical output coupling is part of the chosen construction, provide simultaneous coupling/mass solvability; a fixed-bare-coupling bracket or an unproved mixed-response hypothesis does not meet that requirement.
+
+**Assessment:** Fixed-period small-coupling roots do not give actual physical mass tuning or residuals sufficient for N times the original Ward mass to tend to zero on the required running sequence or at a prescribed coupled output parameter. The needed physical existence or residual-control suppliers remain open.
+
+Remaining condition: Fixed-period small-coupling roots do not give actual physical mass tuning or residuals sufficient for N times the original Ward mass to tend to zero on the required running sequence or at a prescribed coupled output parameter. The needed physical existence or residual-control suppliers remain open.
+
+Next action: Prove the stated actual physical supplier on one admitted domain; retain all source terms and original normalization.
+#### B08.4
+
+**Compatible interacting bare trajectory and additive tuning — 1/5 point (0.2).**
+
+| Route | Part status | Earned |
+|---|---|---:|
+| Native original | open | 0/0.2 |
+| Native four-corner | open | 0/0.2 |
+| Wilson–Majorana | open | 0/0.2 |
+
+**Full part acceptance:**
+
+1. Select the mass and coupling choices, including any controlled tuning residuals from part 3, as one compatible interacting bare trajectory over the cutoffs and physical scales of the stated construction, with the quantitative additive tuning and uniformity needed by original B08.
+2. Keep the selected parameters inside the admissible parameter domains used in the mass argument. Establish compatibility and the original physical soft-mass limit for this same family; unrelated solutions at separate regulators do not suffice.
+3. A direct trajectory construction is allowed. This part does not add full C14/C15 ultraviolet closure, a mandatory renormalization-map implementation, an infinite-volume theorem or a mass-gap theorem.
+
+**Scope boundary:** The interacting trajectory and its additive tuning at original B08 scope, not a separate proof of the complete ultraviolet construction or every other milestone.
+
+**Part dependencies:** B08.1, B08.2, B08.3
+
+**Native original part acceptance:**
+
+- Establish a compatible native bare trajectory with the uniformity, controlled residuals if used, and physical mass scaling required by this route. A same-cutoff source comparison alone does not prove this common trajectory.
+
+**Assessment:** The critical renormalized trajectory and its common local physical identification remain unproved, as recorded by the unchanged original native B08 assessment.
+
+Remaining condition: The critical renormalized trajectory and its common local physical identification remain unproved, as recorded by the unchanged original native B08 assessment.
+
+Next action: Supply and separately review this exact native physical statement on the route's own normalized measure.
+
+**Native four-corner part acceptance:**
+
+- Establish a compatible native bare trajectory with the uniformity, controlled residuals if used, and physical mass scaling required by this route. A same-cutoff source comparison alone does not prove this common trajectory.
+
+**Assessment:** The critical renormalized trajectory and its common local physical identification remain unproved, as recorded by the unchanged original native B08 assessment.
+
+Remaining condition: The critical renormalized trajectory and its common local physical identification remain unproved, as recorded by the unchanged original native B08 assessment.
+
+Next action: Supply and separately review this exact native physical statement on the route's own normalized measure.
+
+**Wilson–Majorana part acceptance:**
+
+- Prove a single compatible Wilson bare trajectory with the required additive mass counterterm control and N times the original physical Ward mass tending to zero on the stated running-coupling/cutoff sequence. The controlled residual option in part 3 remains admissible; exact roots are a sufficient method.
+- Any backward or joint blocking argument must retain its complete physical action and source dependence. A direct proof meeting the same trajectory statement is equally admissible.
+
+**Assessment:** No compatible full interacting critical bare trajectory on the prescribed cutoff sequence has been proved with the required additive tuning and common parameter domain.
+
+Remaining condition: No compatible full interacting critical bare trajectory on the prescribed cutoff sequence has been proved with the required additive tuning and common parameter domain.
+
+Next action: Prove the stated actual physical supplier on one admitted domain; retain all source terms and original normalization.
+#### B08.5
+
+**Critical locality/source domain and physical soft-mass identification — 1/5 point (0.2).**
+
+| Route | Part status | Earned |
+|---|---|---:|
+| Native original | partial | 0/0.2 |
+| Native four-corner | partial | 0/0.2 |
+| Wilson–Majorana | partial | 0/0.2 |
+
+**Full part acceptance:**
+
+1. Prove that the actual critical trajectory remains in the locality and complete physical-source domain needed by its interacting construction, with the normalization, contacts and uniformities used there.
+2. Identify the declared physical zero-soft-mass condition with the soft-gluino-mass coefficient of the complete renormalized local output, including all induced higher-fermion terms and the original conversion to physical units.
+3. Retain the route-specific native axial-symmetry clause and the Wilson additive-tuning/source-domain clause of original B08. Bare mass zero, a free pole or an unrelated conditional source norm does not close this part.
+
+**Scope boundary:** The actual critical locality/source domain and physical identification, not a change of regulator or a requirement for additional spectrum, confinement or vacuum classification results.
+
+**Part dependencies:** B08.1, B08.2, B08.3, B08.4
+
+**Native original part acceptance:**
+
+- Prove that the exact axial source symmetry fixes the soft-mass coefficient of the full renormalized native local output, including induced higher-fermion terms, and that the required locality and physical-source estimates hold on the same trajectory.
+- Apply the result to this route's own normalized gauge action; the original and four-corner native measures require separate applications or a proved comparison.
+
+**Assessment:** The exact fine axial source symmetry is established, but its control of the soft-mass coefficient of the complete renormalized local output and the required actual trajectory domain remains unproved.
+
+Remaining condition: The exact fine axial source symmetry is established, but its control of the soft-mass coefficient of the complete renormalized local output and the required actual trajectory domain remains unproved.
+
+Next action: Supply and separately review this exact native physical statement on the route's own normalized measure.
+
+**Native four-corner part acceptance:**
+
+- Prove that the exact axial source symmetry fixes the soft-mass coefficient of the full renormalized native local output, including induced higher-fermion terms, and that the required locality and physical-source estimates hold on the same trajectory.
+- Apply the result to this route's own normalized gauge action; the original and four-corner native measures require separate applications or a proved comparison.
+
+**Assessment:** The exact fine axial source symmetry is established, but its control of the soft-mass coefficient of the complete renormalized local output and the required actual trajectory domain remains unproved.
+
+Remaining condition: The exact fine axial source symmetry is established, but its control of the soft-mass coefficient of the complete renormalized local output and the required actual trajectory domain remains unproved.
+
+Next action: Supply and separately review this exact native physical statement on the route's own normalized measure.
+
+**Wilson–Majorana part acceptance:**
+
+- Keep the actual tuned Wilson trajectory within the locality and full physical-source domain used by the construction, including negative bare masses when required.
+- Prove the original physical Ward prescription identifies zero renormalized soft mass in the full local output with every induced higher-fermion term and the physical N normalization retained.
+
+**Assessment:** Actual full source/locality control on the shifted trajectory and physical identification of the complete renormalized soft-mass coefficient are not supplied by the finite source or normalized-kernel estimates.
+
+Remaining condition: Actual full source/locality control on the shifted trajectory and physical identification of the complete renormalized soft-mass coefficient are not supplied by the finite source or normalized-kernel estimates.
+
+Next action: Prove the stated actual physical supplier on one admitted domain; retain all source terms and original normalization.
 
 ### B09
 

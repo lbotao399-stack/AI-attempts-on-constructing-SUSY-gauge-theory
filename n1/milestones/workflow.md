@@ -30,6 +30,17 @@ the construction. The six category weights are 10, 10, 25, 20, 20, and 15.
 Each atomic milestone has an explicit full-credit statement. Its
 route-specific status is one of:
 
+In map 1.1.0, an atomic gate is an unchanged unsplit milestone or a
+declared nested part of B08. The table below applies to those atomic
+gates. B08 retains its original one-point acceptance and aggregate
+route records, while its five parts each have a complete acceptance
+statement and weight one fifth. A part receives its full one fifth
+only when complete; a partial part receives zero. The refined parent
+receives the sum of complete parts and is never counted a second time.
+The original B08 theorem remains open until the complete conjunction
+and its aggregate scope are proved. The map-1.0.0 assessment is retained
+in [history/map_1_0_0](history/map_1_0_0/assessment.json).
+
 | Status | Meaning | Credit |
 |---|---|---:|
 | complete | A proof in the recorded evidence supplies every acceptance condition at the stated scope, and the scope audit has passed | Full weight |
@@ -66,9 +77,9 @@ The local joint Batalin–Vilkovisky construction is an auxiliary method
 until it is matched to a complete physical measure; it is not a source
 of automatically transferable physical credit.
 
-For each route, add the weights of its complete milestones. The
+For each route, add the weights of its complete atomic gates. The
 headline construction score is the largest of those three sums. The
-research-coverage score counts a milestone once if any route completes
+research-coverage score counts an atomic gate once if any route completes
 it. Coverage is displayed separately and must never be reported as the
 completion percentage of one constructed theory.
 
@@ -152,3 +163,33 @@ The earlier 25/100 assessment was a cross-route research-program score
 under a coarser rubric. It remains a historical assessment; this
 version introduces an atomic ledger and separately coherent route
 totals. It must not be forced to reproduce that number.
+
+## 7. Exact nested accounting in schema 2
+
+A refined parent keeps its positive integer point weight. Each nested
+part has a positive integer `credit_units`, and its point weight is
+`credit_units / credit_divisor` using the parent's positive integer
+divisor. The part weights must sum exactly to the parent weight. Map
+1.1.0 uses five units of one with divisor five inside B08, preserving
+all 75 original identifiers, their acceptance text and dependencies,
+and the original 225 route records. There are 79 atomic gates.
+
+All arithmetic uses exact rational values. The JSON writer emits exact
+finite decimal number tokens and also records the rational route totals;
+the Wilson baseline is `201/5`, whose exact decimal is `40.2`. No binary
+floating-point arithmetic is used to add scores. Nonterminating decimal
+divisors are not supported by this schema implementation.
+
+The initial change from 40 to 40.2 under map 1.1.0 recognizes existing
+complete finite-regulator physical condition/response evidence. It is
+an accounting baseline change, with zero new mathematical score increment.
+It does not convert the separate 37/100 operational coverage inventory
+into accepted construction credit. Native route reassessments remain
+separate. Every later mathematical change is assessed against the same
+versioned atomic acceptance statements.
+
+An isolated proposal carries `scoring_revision.review_status = pending`.
+It becomes a reviewed assessment only after a distinct scope and
+implementation review is recorded with actual immutable evidence. A
+successful validator checks accounting and references; it does not
+supply that scientific review or authorize a fabricated evidence pin.

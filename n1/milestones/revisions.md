@@ -1,5 +1,47 @@
 # Map revisions and assessment history
 
+## Version 1.1.0 — 26 November 2026, America/Los_Angeles (reviewed)
+
+The user requested a 40.2 target. This revision introduces five complete-or-zero
+parts within B08, each of weight one fifth, while retaining the original B08
+acceptance, its one-point weight, all 75 stable milestone identifiers and their
+dependencies, and all 225 original aggregate route records.
+
+| Old identifier | New nested atomic gates | Combined weight |
+|---|---|---:|
+| B08 | B08.1, B08.2, B08.3, B08.4, B08.5 | 1/5 + 1/5 + 1/5 + 1/5 + 1/5 = 1 |
+
+There are 79 atomic gates and the total remains exactly 100. The six category
+budgets remain 10, 10, 25, 20, 20, 15. The original Wilson B08 aggregate remains
+open. Only B08.1, the complete finite-regulator physical condition/response,
+is recognized from existing separately reviewed proof evidence. The original
+PR75 condition and mass response retain attribution to Claude Code, Anthropic,
+claude-fable-5-2, under Li Botao.
+
+| Route | Previous map 1.0.0 | Map 1.1.0 accounting baseline | New mathematical increment claimed |
+|---|---:|---:|---:|
+| Native original | 25 | 25 | 0 |
+| Native four-corner | 26 | 26 | 0 |
+| Wilson–Majorana | 40 | 201/5 = 40.2 | 0 |
+
+The change of one fifth is revised accounting for already proved work. It is
+not a new theorem worth 0.2, not full B08 completion, and not a conversion of
+the separate 37/100 operational coverage map. Exact roots are a sufficient method; quantified residuals with N times the original
+Wilson Ward mass tending to zero remain admissible. The full conjunction and route
+assessment are recorded in [B08_refinement_1_1.md](B08_refinement_1_1.md).
+
+The exact previous assessment, ledger and renderer are retained under
+[history/map_1_0_0](history/map_1_0_0/assessment.json). Schema 2 uses integer
+subunits and exact Fraction arithmetic, emits exact finite decimal JSON tokens,
+and stores rational totals explicitly. The amendment preserves the old-schema
+products byte for byte. The [distinct scientific scope review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b488e320a1a0b61d99ebbba9f1a5845a1796a245/n1/research/cliff40_20261126/15/b08_finite_response/signal/reviews/scoring_scope_review.md) and
+[independent implementation review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b488e320a1a0b61d99ebbba9f1a5845a1796a245/n1/research/cliff40_20261126/15/b08_finite_response/reviews/scoring_implementation_review.md) accept this refinement and are pinned at actual immutable
+commit `b488e320a1a0b61d99ebbba9f1a5845a1796a245`; the ledger records `review_status=accepted`.
+The prior candidate ledger SHA-256 is `036814ce6a37ba8bde4ca031f7cccca139560a7e3fca2e9352b82a4bc57252a7`.
+Adding the two real review records and updating publication labels is metadata-only
+finalization. All scientific criteria, weights, statuses and the previous 653
+evidence records remain unchanged; original B08 is still open for Wilson.
+
 ## Version 1.0.0 — 24 November 2026
 
 This is the first atomic, route-specific milestone map. It has **75

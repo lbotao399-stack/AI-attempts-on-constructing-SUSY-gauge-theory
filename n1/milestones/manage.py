@@ -11,10 +11,87 @@ import json
 import re
 import sys
 from collections import Counter
+from fractions import Fraction
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 STATUS = {'complete', 'partial', 'open', 'blocked'}
+
+
+def exact_decimal(value):
+    """Format an integer or terminating rational without binary floats."""
+    if type(value) is int:
+        return str(value)
+    if not isinstance(value, Fraction):
+        raise TypeError('Scores must be integers or exact fractions.')
+    denominator = value.denominator
+    twos = fives = 0
+    while denominator % 2 == 0:
+        twos += 1
+        denominator //= 2
+    while denominator % 5 == 0:
+        fives += 1
+        denominator //= 5
+    if denominator != 1:
+        raise ValueError('Credit divisors must admit an exact finite decimal.')
+    places = max(twos, fives)
+    scale = 10 ** places
+    scaled = abs(value.numerator) * (scale // value.denominator)
+    sign = '-' if value < 0 else ''
+    if not places:
+        return sign + str(scaled)
+    whole, tail = divmod(scaled, scale)
+    return sign + str(whole) + '.' + str(tail).zfill(places).rstrip('0')
+
+
+def exact_json(value, indent=2):
+    """Serialize rational score tokens exactly; no float conversion occurs."""
+    def encode(item, level):
+        if isinstance(item, Fraction):
+            return exact_decimal(item)
+        if type(item) is float:
+            raise TypeError('Binary floating-point values are not score inputs.')
+        if isinstance(item, dict):
+            pairs = [(json.dumps(str(key), ensure_ascii=False), child)
+                     for key, child in item.items()]
+            if not pairs:
+                return '{}'
+            if indent is None:
+                return '{' + ', '.join(key + ': ' + encode(child, level + 1)
+                                      for key, child in pairs) + '}'
+            pad = ' ' * indent * (level + 1)
+            return '{\n' + ',\n'.join(pad + key + ': ' + encode(child, level + 1)
+                                      for key, child in pairs) + '\n' + ' ' * indent * level + '}'
+        if isinstance(item, (list, tuple)):
+            if not item:
+                return '[]'
+            if indent is None:
+                return '[' + ', '.join(encode(child, level + 1) for child in item) + ']'
+            pad = ' ' * indent * (level + 1)
+            return '[\n' + ',\n'.join(pad + encode(child, level + 1)
+                                       for child in item) + '\n' + ' ' * indent * level + ']'
+        return json.dumps(item, ensure_ascii=False, allow_nan=False)
+    return encode(value, 0)
+
+
+def atomic_entries(milestone):
+    if 'credit_parts' in milestone:
+        return [(part, Fraction(part['credit_units'], milestone['credit_divisor']))
+                for part in milestone['credit_parts']]
+    return [(milestone, Fraction(milestone['weight']))]
+
+
+def route_credit(milestone, route, sources, main_only=False):
+    return sum((weight for part, weight in atomic_entries(milestone)
+                if part['routes'][route]['status'] == 'complete'
+                and (not main_only or all(
+                    sources[ref['source']]['availability'] == 'assessed_main'
+                    for ref in part['routes'][route]['closure_evidence']))), Fraction(0))
+
+
+def rational_record(value):
+    value = Fraction(value)
+    return {'numerator': value.numerator, 'denominator': value.denominator}
 
 
 def validate(ledger):
@@ -37,11 +114,54 @@ def validate(ledger):
     if ledger['scoring']['total'] != 100:
         errors.append('The declared target must be 100.')
     totals = Counter()
+    schema = ledger.get('schema_version')
+    if schema not in (1, 2):
+        errors.append('Supported ledger schema versions are 1 and 2.')
+    part_ids = set()
 
     def references(items, owner):
         for ref in items:
             if ref['source'] not in sources:
                 errors.append(f'{owner}: unknown source {ref["source"]}.')
+
+    def validate_part(part, parent):
+        owner = part.get('id', '')
+        if not re.fullmatch(re.escape(parent['id']) + r'\.[1-9][0-9]*', owner):
+            errors.append(f'{parent["id"]}: invalid part identifier {owner}.')
+        if owner in part_ids:
+            errors.append(f'{owner}: duplicate part identifier.')
+        part_ids.add(owner)
+        if type(part.get('credit_units')) is not int or part['credit_units'] <= 0:
+            errors.append(f'{owner}: credit_units must be a positive integer.')
+        for field in ('title', 'scope_boundary'):
+            if not isinstance(part.get(field), str) or not part[field].strip():
+                errors.append(f'{owner}: missing {field}.')
+        if not part.get('acceptance') or any(not x.strip() for x in part['acceptance']):
+            errors.append(f'{owner}: missing acceptance statement.')
+        if set(part.get('route_acceptance', {})) != set(routes):
+            errors.append(f'{owner}: route acceptance differs from route registry.')
+        elif any(not part['route_acceptance'][r] for r in routes):
+            errors.append(f'{owner}: empty route acceptance.')
+        if set(part.get('routes', {})) != set(routes):
+            errors.append(f'{owner}: route coverage differs from route registry.')
+        references(part.get('evidence', []), owner)
+        for route, state in part.get('routes', {}).items():
+            name = f'{owner}/{route}'
+            if state.get('status') not in STATUS:
+                errors.append(f'{name}: invalid status.')
+            refs = state.get('closure_evidence', [])
+            references(refs, name)
+            for field in ('closure_note', 'next_action'):
+                if not state.get(field, '').strip():
+                    errors.append(f'{name}: missing {field}.')
+            if state.get('status') == 'complete':
+                kinds = {sources.get(ref['source'], {}).get('kind') for ref in refs}
+                if 'proof_note' not in kinds or 'scope_review' not in kinds:
+                    errors.append(f'{name}: a complete part needs pinned proof and scope-review evidence.')
+                if not state.get('hypothesis_checks'):
+                    errors.append(f'{name}: a complete part needs scoped hypothesis checks.')
+            elif not state.get('remaining_condition', '').strip():
+                errors.append(f'{name}: incomplete status needs a remaining condition.')
 
     for m in milestones:
         mid = m['id']
@@ -66,6 +186,42 @@ def validate(ledger):
             if dep not in ids or dep == mid:
                 errors.append(f'{mid}: invalid dependency {dep}.')
         references(m['evidence'], mid)
+        has_parts = 'credit_parts' in m
+        if has_parts != ('credit_divisor' in m):
+            errors.append(f'{mid}: credit_parts and credit_divisor must occur together.')
+        if has_parts:
+            if schema != 2:
+                errors.append(f'{mid}: nested credit requires schema 2.')
+            divisor = m.get('credit_divisor')
+            valid_divisor = type(divisor) is int and divisor > 0
+            if not valid_divisor:
+                errors.append(f'{mid}: credit_divisor must be a positive integer.')
+            else:
+                try:
+                    exact_decimal(Fraction(1, divisor))
+                except ValueError as exc:
+                    errors.append(f'{mid}: {exc}')
+            if not isinstance(m['credit_parts'], list) or not m['credit_parts']:
+                errors.append(f'{mid}: credit_parts must be a nonempty list.')
+            else:
+                for part in m['credit_parts']:
+                    validate_part(part, m)
+                units = [part.get('credit_units') for part in m['credit_parts']]
+                if valid_divisor and all(type(unit) is int for unit in units):
+                    if sum(units) != m['weight'] * divisor:
+                        errors.append(f'{mid}: part weights do not sum to the unchanged parent weight.')
+                local_ids = {part.get('id') for part in m['credit_parts']}
+                for part in m['credit_parts']:
+                    deps = part.get('depends_on_parts', [])
+                    if len(deps) != len(set(deps)) or any(dep not in local_ids or dep == part['id'] for dep in deps):
+                        errors.append(f'{part["id"]}: invalid part dependency.')
+                if not m.get('credit_conjunction', '').strip():
+                    errors.append(f'{mid}: the original-criterion conjunction must be stated.')
+                for route in routes:
+                    states = [part.get('routes', {}).get(route, {}).get('status') for part in m['credit_parts']]
+                    if (all(status == 'complete' for status in states)
+                            != (m['routes'].get(route, {}).get('status') == 'complete')):
+                        errors.append(f'{mid}/{route}: all parts and full parent closure must agree.')
         for route, state in m['routes'].items():
             owner = f'{mid}/{route}'
             if state['status'] not in STATUS:
@@ -101,9 +257,26 @@ def validate(ledger):
         if src['availability'] == 'open_pull_request' and not src['pull_request']:
             errors.append(f'{src["path"]}: missing pull-request identification.')
 
+    if schema == 2:
+        revision = ledger.get('scoring_revision', {})
+        if revision.get('from_map_version') != '1.0.0' or ledger['map_version'] != '1.1.0':
+            errors.append('Schema 2 currently records the explicit map 1.0.0 to 1.1.0 refinement.')
+        if revision.get('review_status') not in {'pending', 'accepted'}:
+            errors.append('The scoring revision needs an explicit review status.')
+        review_refs = revision.get('review_evidence', [])
+        references(review_refs, 'scoring_revision')
+        if revision.get('review_status') == 'accepted' and not any(
+                sources.get(ref['source'], {}).get('kind') == 'scope_review' for ref in review_refs):
+            errors.append('An accepted scoring revision needs a pinned distinct scope review.')
+        if not revision.get('accounting_change_reason', '').strip():
+            errors.append('The revision must distinguish revised accounting from new science.')
+
     # Dependencies describe the declared proof architecture, so a cycle must
     # be resolved explicitly rather than hidden by a favorable point total.
     graph = {m['id']: m['dependencies'] for m in milestones}
+    for m in milestones:
+        for part in m.get('credit_parts', []):
+            graph[part['id']] = part.get('depends_on_parts', [])
     visiting, visited = set(), set()
     def visit(mid, trail):
         if mid in visiting:
@@ -132,33 +305,45 @@ def validate(ledger):
 def assess(ledger):
     sources = {s['id']: s for s in ledger['evidence']}
     routes = [r['id'] for r in ledger['routes']]
-    scores = {r: 0 for r in routes}
+    scores = {r: Fraction(0) for r in routes}
     merged = dict(scores)
     groups = []
     counts = {r: Counter() for r in routes}
-    coverage = 0
-    main_coverage = 0
+    atomic_counts = {r: Counter() for r in routes}
+    coverage = Fraction(0)
+    main_coverage = Fraction(0)
+    atomic_count = 0
     for group in ledger['categories']:
         items = [m for m in ledger['milestones'] if m['category'] == group['id']]
-        group_scores = {r: 0 for r in routes}
+        group_scores = {r: Fraction(0) for r in routes}
+        group_atomic_count = 0
         for m in items:
-            complete_here, main_here = False, False
             for route, state in m['routes'].items():
                 counts[route][state['status']] += 1
-                if state['status'] != 'complete':
-                    continue
-                complete_here = True
-                scores[route] += m['weight']
-                group_scores[route] += m['weight']
-                if all(sources[ref['source']]['availability'] == 'assessed_main' for ref in state['closure_evidence']):
-                    merged[route] += m['weight']
-                    main_here = True
-            if complete_here:
-                coverage += m['weight']
-            if main_here:
-                main_coverage += m['weight']
-        groups.append({'id': group['id'], 'title': group['title'], 'count': len(items), 'budget': group['weight'], 'scores': group_scores})
-    return {
+            for part, weight in atomic_entries(m):
+                atomic_count += 1
+                group_atomic_count += 1
+                complete_here, main_here = False, False
+                for route, state in part['routes'].items():
+                    atomic_counts[route][state['status']] += 1
+                    if state['status'] != 'complete':
+                        continue
+                    complete_here = True
+                    scores[route] += weight
+                    group_scores[route] += weight
+                    if all(sources[ref['source']]['availability'] == 'assessed_main'
+                           for ref in state['closure_evidence']):
+                        merged[route] += weight
+                        main_here = True
+                if complete_here:
+                    coverage += weight
+                if main_here:
+                    main_coverage += weight
+        item = {'id': group['id'], 'title': group['title'], 'count': len(items), 'budget': group['weight'], 'scores': group_scores}
+        if ledger['schema_version'] == 2:
+            item['atomic_gate_count'] = group_atomic_count
+        groups.append(item)
+    result = {
         'map_version': ledger['map_version'], 'assessment_date': ledger['assessment_date'],
         'milestone_count': len(ledger['milestones']), 'total_points': sum(g['budget'] for g in groups),
         'route_scores': scores, 'main_only_route_scores': merged,
@@ -168,6 +353,28 @@ def assess(ledger):
         'status_counts': {r: {s: counts[r][s] for s in sorted(STATUS)} for r in routes},
         'scope': 'Proof-obligation accounting under this map; no probability, duration, or fraction of known proof length is inferred.',
     }
+    if ledger['schema_version'] == 2:
+        result.update({
+            'schema_version': 2,
+            'atomic_gate_count': atomic_count,
+            'atomic_status_counts': {r: {s: atomic_counts[r][s] for s in sorted(STATUS)} for r in routes},
+            'route_scores_rational': {r: rational_record(scores[r]) for r in routes},
+            'headline_score_rational': rational_record(max(scores.values())),
+            'assessment_state': 'proposed' if ledger['scoring_revision']['review_status'] == 'pending' else 'reviewed',
+            'scoring_revision': ledger['scoring_revision'],
+            'refined_milestones': {
+                m['id']: {
+                    'unchanged_parent_weight': m['weight'],
+                    'credit_divisor': m['credit_divisor'],
+                    'parent_route_statuses': {r: state['status'] for r, state in m['routes'].items()},
+                    'route_credit': {r: route_credit(m, r, sources) for r in routes},
+                    'route_credit_rational': {r: rational_record(route_credit(m, r, sources)) for r in routes},
+                    'part_route_statuses': {p['id']: {r: state['status'] for r, state in p['routes'].items()}
+                                           for p in m['credit_parts']},
+                } for m in ledger['milestones'] if 'credit_parts' in m
+            },
+        })
+    return result
 
 
 def evidence_text(ref, sources):
@@ -182,6 +389,42 @@ def evidence_text(ref, sources):
     return text
 
 
+def render_credit_parts(milestone, names, sources):
+    out = ['', '**Versioned atomic credit within this unchanged parent:**', '',
+           milestone['credit_conjunction'], '',
+           'The parent acceptance and original aggregate route records above are retained. '
+           'Only complete parts earn their whole declared weight; the parent is not counted again.', '']
+    for part, weight in atomic_entries(milestone):
+        out += [f'#### {part["id"]}', '',
+                f'**{part["title"]} — {weight.numerator}/{weight.denominator} point ({exact_decimal(weight)}).**', '',
+                '| Route | Part status | Earned |', '|---|---|---:|']
+        for route, state in part['routes'].items():
+            earned = weight if state['status'] == 'complete' else Fraction(0)
+            out.append(f'| {names[route]} | {state["status"]} | {exact_decimal(earned)}/{exact_decimal(weight)} |')
+        out += ['', '**Full part acceptance:**', '']
+        out += [f'{index}. {text}' for index, text in enumerate(part['acceptance'], 1)]
+        out += ['', '**Scope boundary:** ' + part['scope_boundary'], '',
+                '**Part dependencies:** ' + (', '.join(part.get('depends_on_parts', [])) or 'None.')]
+        for route, state in part['routes'].items():
+            out += ['', f'**{names[route]} part acceptance:**', '']
+            out += ['- ' + text for text in part['route_acceptance'][route]]
+            out += ['', '**Assessment:** ' + state['closure_note']]
+            if state.get('hypothesis_checks'):
+                out += ['', 'Hypothesis checks:', ''] + ['- ' + text for text in state['hypothesis_checks']]
+            if state.get('excluded_claims'):
+                out += ['', 'Outside this part: ' + '; '.join(state['excluded_claims'])]
+            if state.get('remaining_condition'):
+                out += ['', 'Remaining condition: ' + state['remaining_condition']]
+            out += ['', 'Next action: ' + state['next_action']]
+            if state['closure_evidence']:
+                out += ['', 'Closure evidence:', '']
+                out += ['- ' + evidence_text(ref, sources) for ref in state['closure_evidence']]
+        if part.get('evidence'):
+            out += ['', 'Supporting evidence:', '']
+            out += ['- ' + evidence_text(ref, sources) for ref in part['evidence']]
+    return out
+
+
 def render_catalog(ledger, result):
     sources = {s['id']: s for s in ledger['evidence']}
     names = {r['id']: r['title'] for r in ledger['routes']}
@@ -190,20 +433,29 @@ def render_catalog(ledger, result):
            'Generated from [ledger.json](ledger.json). Read [the scoring and revision rules](workflow.md) and [the scope audit](scope_audit.md) before interpreting completion.', '',
            'A milestone receives its whole weight only on routes marked **complete**. Partial, open, and blocked receive zero. Evidence is pinned; an open pull request is explicitly labeled. Dependencies state the intended proof architecture, not a requirement to postpone every preliminary calculation.', '',
            ' | '.join(f'[{g["id"]}: {g["title"]}](#{g["id"].lower()})' for g in ledger['categories']), '']
+    if ledger['schema_version'] == 2:
+        out[6] = ('Each atomic gate receives its whole weight only on routes marked complete. '
+                  'Partial, open and blocked atoms receive zero. A refined parent earns only the sum of its complete parts; '
+                  'its unchanged original aggregate status does not add a second credit.')
+        out += [f'**{result["atomic_gate_count"]} atomic gates within {result["milestone_count"]} stable milestone identifiers.**', '',
+                '**Assessment state:** ' + result['assessment_state'] + '. '
+                + ledger['scoring_revision']['accounting_change_reason'], '',
+                '[Original map 1.0.0 assessment](history/map_1_0_0/assessment.json) · '
+                '[B08 refinement and scope](B08_refinement_1_1.md)', '']
     for group in ledger['categories']:
         out += [f'## {group["id"]}', '', f'**{group["title"]} — {group["weight"]} points.**', '', group['purpose'], '']
         for m in [m for m in ledger['milestones'] if m['category'] == group['id']]:
             out += [f'### {m["id"]}', '', f'**{m["title"]} — {m["weight"]} ' + ('point.**' if m['weight'] == 1 else 'points.**'), '',
                     '| Route | Status | Earned | Closure evidence availability |', '|---|---|---:|---|']
             for route, state in m['routes'].items():
-                earned = m['weight'] if state['status'] == 'complete' else 0
+                earned = route_credit(m, route, sources)
                 if not earned:
                     availability = 'Not closed'
-                elif all(sources[ref['source']]['availability'] == 'assessed_main' for ref in state['closure_evidence']):
+                elif route_credit(m, route, sources, main_only=True) == earned:
                     availability = 'Assessed main'
                 else:
                     availability = 'Includes open pull-request evidence'
-                out.append(f'| {names[route]} | {state["status"]} | {earned}/{m["weight"]} | {availability} |')
+                out.append(f'| {names[route]} | {state["status"]} | {exact_decimal(earned)}/{m["weight"]} | {availability} |')
             out += ['', '**Full credit requires:**', '']
             out += [f'{i}. {item}' for i, item in enumerate(m['acceptance'], 1)]
             out += ['', '**Dependencies:** ' + (', '.join(f'[{dep}](#{dep.lower()})' for dep in m['dependencies']) or 'None within this map.')]
@@ -235,6 +487,8 @@ def render_catalog(ledger, result):
                 out += ['- ' + evidence_text(ref, sources) for ref in m['evidence']]
             else:
                 out += ['', '**Supporting evidence:** No closing proof is supplied by the assessed repository evidence.']
+            if 'credit_parts' in m:
+                out += render_credit_parts(m, names, sources)
             out += ['']
     return '\n'.join(out).rstrip() + '\n'
 
@@ -257,15 +511,15 @@ def render_readme(ledger, result):
            'The finite regulator is the exact definition of the integral before its lattice spacing is removed. The physical source hierarchy means all the correlation functions generated by the declared local observables. The continuum construction must retain an interaction-sensitive observable, a positive physical state space, and local spacetime dynamics. Current identities then require both separated-point conservation and the collision terms that specify transformations. Finally the spatially integrated currents must exist as operators and obey the supersymmetry algebra on common domains.', '',
            'A mass-gap theorem, confinement, an exact condensate value, and a classification of every vacuum are outside this completion target. They can be added by a justified map revision.', '',
            '## Current score', '',
-           f'**Strongest coherent route: {result["headline_score"]}/100, including scoped proof evidence in open pull requests. Main-only strongest route: {result["main_only_headline_score"]}/100.**', '',
+           f'**Strongest coherent route: {exact_decimal(result["headline_score"])}/100, including scoped proof evidence in open pull requests. Main-only strongest route: {exact_decimal(result["main_only_headline_score"])}/100.**', '',
            '| Area | Milestones | Budget | Native original | Native four-corner | Wilson–Majorana |', '|---|---:|---:|---:|---:|---:|']
     for g in result['categories']:
-        out.append(f'| [{g["id"]}: {g["title"]}](catalog.md#{g["id"].lower()}) | {g["count"]} | {g["budget"]} | ' + ' | '.join(str(g['scores'][r]) for r in routes) + ' |')
-    out += [f'| **Total** | **{result["milestone_count"]}** | **100** | ' + ' | '.join(f'**{result["route_scores"][r]}**' for r in routes) + ' |', '',
+        out.append(f'| [{g["id"]}: {g["title"]}](catalog.md#{g["id"].lower()}) | {g["count"]} | {g["budget"]} | ' + ' | '.join(exact_decimal(g['scores'][r]) for r in routes) + ' |')
+    out += [f'| **Total** | **{result["milestone_count"]}** | **100** | ' + ' | '.join(f'**{exact_decimal(result["route_scores"][r])}**' for r in routes) + ' |', '',
             '| Evidence included | Native original | Native four-corner | Wilson–Majorana |', '|---|---:|---:|---:|',
-            '| Assessed main only | ' + ' | '.join(str(result['main_only_route_scores'][r]) for r in routes) + ' |',
-            '| Assessed main plus reviewed open pull requests | ' + ' | '.join(str(result['route_scores'][r]) for r in routes) + ' |', '',
-            f'The cross-route inventory covers **{result["cross_route_coverage"]}/100**; it is not the completion of one theory. Native closures using open pull-request evidence: {", ".join(native_open) or "none"}. Wilson’s credited interface and its additional blocking/current proofs currently use reviewed open pull-request contributions. Every route-level closure in the catalog identifies its sources.', '',
+            '| Assessed main only | ' + ' | '.join(exact_decimal(result['main_only_route_scores'][r]) for r in routes) + ' |',
+            '| Assessed main plus reviewed open pull requests | ' + ' | '.join(exact_decimal(result['route_scores'][r]) for r in routes) + ' |', '',
+            f'The cross-route inventory covers **{exact_decimal(result["cross_route_coverage"])}/100**; it is not the completion of one theory. Native closures using open pull-request evidence: {", ".join(native_open) or "none"}. Wilson’s credited interface and its additional blocking/current proofs currently use reviewed open pull-request contributions. Every route-level closure in the catalog identifies its sources.', '',
             'These are declared weights of proof obligations. They do not estimate a probability of success, elapsed research time, or the fraction of a known proof length. The historical 25/100 used a coarser cross-route rubric. The initial roadmap contribution added no scientific completion points; subsequent proof contributions change the score only when their unchanged acceptance conditions pass review. The assessment updates below distinguish those new proofs from changes of accounting.', '',
             '**No route has completed a D or F milestone.** The existing local current identities and subtractions in E do not yet give a conserved renormalized supercurrent or a charge algebra.', '',
             '## The next work packets', '',
@@ -289,6 +543,31 @@ def render_readme(ledger, result):
             'Edit the ledger, record a versioned change when the obligations change, then regenerate and validate:', '',
             '```sh', 'python -I -B n1/milestones/manage.py render', 'python -I -B n1/milestones/manage.py check', '```', '',
             'The validator checks the 100-point allocation, route status, pinned evidence metadata, the dependency graph, and agreement between the ledger and generated documents. It does not certify analytic proofs. See [assessment.json](assessment.json) for the exact computed totals.', '']
+    if ledger['schema_version'] == 2:
+        old_rule = ('Complete milestones have a scoped proof and route-specific closure evidence. Partial, open, and blocked milestones receive zero until their full acceptance statements are met. Difficulty labels describe the kind of missing theorem; they are not calendar estimates.')
+        new_rule = ('Complete atomic gates have a scoped proof and route-specific closure evidence. Partial, open and blocked atoms receive zero. A refined parent records the sum of its complete parts while retaining the original aggregate scientific status; it is not counted twice. Difficulty labels describe the missing theorem and are not calendar estimates.')
+        out = [new_rule if line == old_rule else line for line in out]
+        b08 = next(m for m in ledger['milestones'] if m['id'] == 'B08')
+        complete_parts = [p['id'] for p in b08['credit_parts']
+                          if p['routes']['wilson_majorana']['status'] == 'complete']
+        wilson = result['route_scores']['wilson_majorana']
+        banner = [
+            '**Versioned B08 refinement; assessment state: ' + result['assessment_state'] + '.**', '',
+            ledger['scoring_revision']['accounting_change_reason'], '',
+            f'The {result["milestone_count"]} stable milestone identifiers now contain '
+            f'{result["atomic_gate_count"]} atomic gates. B08 keeps its original one-point acceptance; '
+            f'its original Wilson aggregate status is {b08["routes"]["wilson_majorana"]["status"]}. '
+            'Five parts of one fifth each replace its indivisible scoring rule. Complete Wilson parts: '
+            + (', '.join(complete_parts) or 'none') + '. Every incomplete part earns zero.', '',
+            f'The exact current Wilson total is {wilson.numerator}/{wilson.denominator} = {exact_decimal(wilson)}. '
+            f'Native totals are {exact_decimal(result["route_scores"]["native_original"])} and '
+            f'{exact_decimal(result["route_scores"]["native_corners"])}. '
+            'The previous map 1.0.0 Wilson total is 40. The initial map 1.1 accounting baseline is 201/5 = 40.2; '
+            'that baseline change claims zero new mathematical score increment. All sums use exact rational arithmetic.', '',
+            '[Frozen original assessment](history/map_1_0_0/assessment.json) · '
+            '[B08 refinement, evidence and remaining obligations](B08_refinement_1_1.md)', '',
+        ]
+        out[4:4] = banner
     return '\n'.join(out)
 
 
@@ -310,7 +589,7 @@ def products(ledger):
     return {
         'README.md': render_readme(ledger, result),
         'catalog.md': render_catalog(ledger, result),
-        'assessment.json': json.dumps(result, ensure_ascii=False, indent=2) + '\n',
+        'assessment.json': exact_json(result, indent=2) + '\n',
         'obstructions.md': '\n'.join(obstruction_lines),
     }
 
@@ -319,7 +598,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('command', choices=['render', 'check'])
     args = parser.parse_args()
-    ledger = json.loads((HERE / 'ledger.json').read_text())
+    ledger = json.loads((HERE / 'ledger.json').read_text(), parse_float=Fraction)
     errors = validate(ledger)
     if errors:
         print('\n'.join(errors), file=sys.stderr)
@@ -334,12 +613,13 @@ def main():
             print('Stale generated files: ' + ', '.join(stale), file=sys.stderr)
             return 1
     result = assess(ledger)
-    print(json.dumps({
+    print(exact_json({
         'valid': True, 'milestones': result['milestone_count'],
         'total_points': result['total_points'], 'route_scores': result['route_scores'],
         'main_only_route_scores': result['main_only_route_scores'],
         'headline': result['headline_score'], 'cross_route_coverage': result['cross_route_coverage'],
-    }, ensure_ascii=False))
+    } | ({'atomic_gates': result['atomic_gate_count'], 'assessment_state': result['assessment_state']}
+         if ledger['schema_version'] == 2 else {}), indent=None))
     return 0
 
 
