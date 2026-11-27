@@ -1,0 +1,3 @@
+two native fibers: strict uniform neighborhood conditional sign <-3e-11
+full original AP exterior mass > exp(-1040000); negative contribution magnitude > exp(-1040025)
+r 1e-28 directed loss cap 1034098.322 numerator perturb upper 2e-15

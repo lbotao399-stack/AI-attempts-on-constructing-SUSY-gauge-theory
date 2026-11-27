@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "native_F12_time1_positive_and_negative_exactly_opposite": true,
+  "native_F12_squared_bracket": [
+    "1/100000000000000000000000000000000000",
+    "1/1000000000000000000000000000000000"
+  ],
+  "deterministic_AP_Pf_positive": true,
+  "pointwise_adjacent_positive_margin": "1.99 times F\u00b2",
+  "pointwise_adjacent_negative_margin": "-1.99 times F\u00b2",
+  "same_normalized_G1_lower_established": false
+}

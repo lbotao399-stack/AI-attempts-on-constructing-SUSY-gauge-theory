@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "local_canonical_Fock_log_anchor": "log(224)<5.42",
+  "bare_native_selected_clover_raising_norm_lower": "1/4",
+  "uniform_native_bare_log_commutator_bound_exists": false,
+  "actual_weighted_log_RMS_target": 395,
+  "alternative_native_symmetric_G1_lower_target": "1e-187",
+  "actual_physical_weighted_RMS_measured": false
+}

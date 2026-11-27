@@ -1,0 +1,42 @@
+{
+  "filters": {
+    "7": {
+      "k": 98,
+      "j": 49,
+      "scale_display": 1.0000000286723403,
+      "above3over4_display": 8.937686569961868e-08,
+      "max_worst_actions": 147
+    },
+    "8": {
+      "k": 114,
+      "j": 57,
+      "scale_display": 1.0000000026825142,
+      "above3over4_display": 8.319244539022171e-09,
+      "max_worst_actions": 171
+    },
+    "16": {
+      "k": 240,
+      "j": 120,
+      "scale_display": 1.0,
+      "above3over4_display": 7.78658002002248e-17,
+      "max_worst_actions": 360
+    },
+    "17": {
+      "k": 256,
+      "j": 128,
+      "scale_display": 1.0,
+      "above3over4_display": 7.55197236853948e-18,
+      "max_worst_actions": 384
+    }
+  },
+  "negative_control": {
+    "identical_Z": true,
+    "identical_positive_words": true,
+    "identical_source_relative_norm": true,
+    "positive_curvature_exact": "6292992/45812984491",
+    "tail_fraction_high": 0,
+    "tail_fraction_low": 1,
+    "cutoff": "2/5",
+    "compressed_copy_count": "4722366482869645213696"
+  }
+}

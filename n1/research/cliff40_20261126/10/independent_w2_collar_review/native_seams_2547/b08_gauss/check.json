@@ -1,0 +1,15 @@
+{
+  "L": 69,
+  "N": 36,
+  "neutral": 11664,
+  "all_sectors": 11629,
+  "gauge_orthogonal_log10_bound_neutral": 21521.22353872629,
+  "gauge_orthogonal_log10_bound_any": 21456.645107325792,
+  "pure_K_I2_over_I1": [
+    0.8192494103556205,
+    0.8192494103556205
+  ],
+  "pure_K_contractible_l1_display": 0.4504686270888269,
+  "pure_K_winding_l1_display": 0.0007638022777487887,
+  "normalized_non_negligible": false
+}

@@ -1,0 +1,10 @@
+From this packet root, with Python 3:
+python3 -I -B -W error e07_adjacent/check.py legacy/wilson_gauge.py legacy/ward_sample.py | diff -u e07_adjacent/receipt.json -
+python3 -I -B -W error e07_log/check.py legacy/wilson_gauge.py | diff -u e07_log/receipt.json -
+python3 -I -B -W error c15_spatial/verify_c15_w5_native_spatial_domination_cut.py | diff -u c15_spatial/replayed.txt -
+for d in b08_flux b08_gauss b08_softcut; do python3 -I -B -W error "$d/check.py" | diff -u "$d/check.json" -; done
+(cd c14_seam && python3 -I -B -W error e07_native_seam_neighborhood.py | diff -u e07_native_seam_neighborhood.txt -)
+For full seam numerical recomputation under NumPy/SciPy, cd c14_seam and run:
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -B -W error e07_native_seam_full.py ../legacy 199
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -B -W error e07_native_seam_full.py ../legacy 200
+Compare the certified interval and tail bounds in the proof; last-bit numerical output need not match.

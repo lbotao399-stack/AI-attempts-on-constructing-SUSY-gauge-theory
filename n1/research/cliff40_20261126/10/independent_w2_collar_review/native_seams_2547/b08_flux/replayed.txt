@@ -1,0 +1,22 @@
+{
+  "sectors": {
+    "1": {
+      "dual_sheet_action_exponent": 20736,
+      "relative_negative_error_decimal_exponent": 812160,
+      "pure_K_exact_norm_factor_display": 0.0007638022777487887
+    },
+    "2": {
+      "dual_sheet_action_exponent": 41472,
+      "relative_negative_error_decimal_exponent": 784512,
+      "pure_K_exact_norm_factor_display": 5.833939194942376e-07
+    },
+    "3": {
+      "dual_sheet_action_exponent": 62208,
+      "relative_negative_error_decimal_exponent": 756864,
+      "pure_K_exact_norm_factor_display": 4.455976045344921e-10
+    }
+  },
+  "transfer_bracket_common_ratio_log10_display": -1377708.9182439283,
+  "signed_partition_marginal_U1_flux_lt_half": true,
+  "actual_source_omitted_fraction": null
+}

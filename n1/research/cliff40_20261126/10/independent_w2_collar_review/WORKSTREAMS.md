@@ -363,3 +363,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 01:35 UTC+08: [Verified original local integrations](physical_gates_2534/README.md): original same-law C14, true nonflat C15 signed row, native C16 strip, E07 paired twist and B08 KMS budget. No accepted score change.
 
 - 01:42 UTC+08: [Native integration budgets and hard tail](physical_gates_2542/README.md): C14 certified high hard-tail at n144; C15 exhaustive true nonflat row; C16 exact six-mark coupled strip; E07 same-law equal-time lower; B08 finite character budgets. No accepted score change.
+
+- [Native seam neighborhoods, bad-star positivity and physical flux sectors](native_seams_2547/README.md): full C14 negative conditional repair on two positive-Haar neighborhoods; C15 spatial Wilson domination requires a seven-column bad star; B08 physical zero flux weight >1/8; E07 actual adjacent BB has pointwise opposite signs. Independent finite-scope replays; no global margin.
