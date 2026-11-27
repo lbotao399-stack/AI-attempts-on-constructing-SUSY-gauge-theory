@@ -1,0 +1,14 @@
+{
+  "math_fixture": "N=36 beta=4 m=0, not an allowed simultaneous family witness",
+  "M": 3.522410053632e+16,
+  "radius_m": 7.752267978712594e-10,
+  "radius_beta": 3.4885205904206676e-11,
+  "quarter_disk_upper_error_using_mass_center_cap": 3.0156808368574487e+32,
+  "illustrative_anchor": "1/1000000",
+  "schwarz_normalized_threshold": 4.029862056105985e-40,
+  "sufficient_half_anchor_m_displacement": 2.4992456460943464e-48,
+  "sufficient_half_anchor_beta_displacement": 1.124660540742456e-49,
+  "finite_controls": true,
+  "physical_anchor": null,
+  "verdict": "UNRESOLVED_B08.2.2, no same-law normalized absolute anchor tied to actual tuning domain"
+}
