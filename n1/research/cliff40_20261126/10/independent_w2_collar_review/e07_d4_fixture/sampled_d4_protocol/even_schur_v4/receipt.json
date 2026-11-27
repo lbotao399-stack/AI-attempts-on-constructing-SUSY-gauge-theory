@@ -1,0 +1,36 @@
+{
+  "start_utc": "2026-11-27T01:36:48.881185+00:00",
+  "end_utc": "2026-11-27T01:37:02.249979+00:00",
+  "seed": 173,
+  "field_sha256": "67b466f08c1d778ae5becc79ed469465dfa96667e68779f9c89fa46f3f1cfad6",
+  "native_side": 4,
+  "source_ids": [
+    0,
+    8,
+    15,
+    22
+  ],
+  "q": 3.9996141975308643,
+  "n_even": 1536,
+  "full_n": 3072,
+  "selected_dense_vs_skew_max": 2.7755579091855224e-16,
+  "native_operator_residual": 1.3920279266655935e-15,
+  "log_pf": 2128.8108605783805,
+  "log_pf_vs_full_direct": 0.0,
+  "log_pf_vs_native_inertia": 1.3642420526593924e-12,
+  "oriented_skew_phase": [
+    1.0000000000000357,
+    -3.340804116166377e-17
+  ],
+  "native_pf_sign": 1,
+  "C_site_phase": [
+    -1,
+    0
+  ],
+  "minimum_even_border_pivot": 3.9374580520624116,
+  "tail_abs": 3.937458071054889,
+  "native_hermitian_min_pivot": 15.79558703774169,
+  "elapsed_s": 13.368734374875203,
+  "mac_peak_rss_bytes": 779780096,
+  "notes": "N4 regular test only, no native N6 solve, no chains"
+}

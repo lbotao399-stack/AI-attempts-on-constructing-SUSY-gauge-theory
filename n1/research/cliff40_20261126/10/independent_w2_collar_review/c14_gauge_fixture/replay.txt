@@ -1,0 +1,7 @@
+PASS exact 3^3, 81 edges/81 faces, Fock 8V0+12V2+4V4
+PASS Haar V1xV1 / V1xV1* rank-one, orientation sign, Wilson off-diagonal derivative 1
+J0 neutral: 2417851639229258349412352 J0 charge: 0
+J1 charge lower: 15111572745182864683827200 J1 full isotypic lower: 60446290980731458735308800
+J1 neutral lower: 7652651553888054504536932352
+PASS beta=8 controls, e1~ 0.8192494103556205 e2~ 0.5903752948221898 tau_J1 1 tau_J12 32768/42567525
+PASS true tail J1 exact rational interval: 0.590 < tau < 0.591
