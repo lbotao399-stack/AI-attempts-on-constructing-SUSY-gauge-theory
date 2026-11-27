@@ -1,0 +1,2 @@
+PASS exact incidence, distinct neighbors, trace coefficient. Approx log lower: 159.3673802319803
+same lower with Wilson constant shift: -5024.63261976802

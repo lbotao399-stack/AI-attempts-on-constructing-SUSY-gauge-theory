@@ -1,0 +1,103 @@
+--- a/n1/research/october_ym_majorana_20261124/wilson/ward_ensemble/bounded_ward.py
++++ b/n1/research/october_ym_majorana_20261124/wilson/ward_ensemble/bounded_ward.py
+@@ -6,6 +6,7 @@
+ import json
+ import math
+ import os
++import sys
+ import numpy as np
+ from markov import emit
+ from ward_sample import measure
+@@ -37,6 +38,12 @@
+     return float(reference + log_sum), bounded
+ 
+ 
++class WardObservationUnavailable(ArithmeticError):
++    def __init__(self, mass, reason):
++        self.mass = str(mass)
++        super().__init__(reason)
++
++
+ def observation(u, geo, masses, origins, measurement=measure):
+     records = [measurement(u, geo, float(m), origins) for m in masses]
+     log_envelope, bounded = reweight(records)
+@@ -44,6 +51,39 @@
+     return log_envelope, bounded, action, max(r["source_residual"] for r in records)
+ 
+ 
++def observation_explicit(u, geo, masses, origins, measurement):
++    """Inverse-only evaluator for nonsingular masses; fail before MH on missing marks."""
++    records = []
++    for mass in masses:
++        try:
++            r = measurement(u, geo, float(mass), origins)
++            sign = r["sign"]
++            if sign not in (-1, 1) or not math.isfinite(r["log_abs_pf"]):
++                raise ArithmeticError("Requires finite log|Pf| and nonzero orientation")
++            if np.shape(r["channels"]) != (3, 3, 2) or not np.all(np.isfinite(r["channels"])):
++                raise ArithmeticError("Inverse-derived native channels unavailable")
++            if not math.isfinite(r["source_residual"]) or r["source_residual"] < 0 or not math.isfinite(r["plaquette_price"]):
++                raise ArithmeticError("Nonfinite observable diagnostics")
++        except ArithmeticError as exc:
++            raise WardObservationUnavailable(mass, str(exc)) from exc
++        records.append(r)
++    log_envelope, bounded = reweight(records)
++    action = 6 * len(u) * records[0]["plaquette_price"]
++    return (log_envelope, bounded, action, max(r["source_residual"] for r in records),
++            [int(r["sign"]) for r in records])
++
++
++def explicit_or_stop(u, geo, masses, origins, measurement, *, seed, step, proposal):
++    try:
++        return observation_explicit(u, geo, masses, origins, measurement)
++    except WardObservationUnavailable as exc:
++        print(json.dumps(dict(kind="bounded_ward_observation_unavailable",
++              seed=seed, step=step, proposal=proposal, mass=exc.mass,
++              evaluator="nonsingular_inverse_only", transition_committed=False,
++              reason=str(exc)), sort_keys=True), file=sys.stderr)
++        raise SystemExit(3) from None
++
++
+ def explicit_roster(text):
+     """Parse one comma-separated list of exact rationals, in increasing order."""
+     try:
+@@ -121,6 +161,7 @@
+         print(json.dumps(dict(
+             **meta, kind=record_kind, dry_run=True, steps=args.steps,
+             signed_weight_shape=[len(masses)],
++            **({"evaluator": "nonsingular_inverse_only", "pf_zero_fallback": False} if explicit else {}),
+             signed_channels_shape=[len(masses), 3, 3, 2],
+         ), sort_keys=True))
+         return
+@@ -134,7 +175,10 @@
+     u = initial(side, rng, hot=bool(seed % 2))
+     for _ in range(args.warmup):
+         sweep(u, geo, args.beta, rng)
+-    current = observation(u, geo, masses, origins, measurement)
++    if explicit:
++        current = explicit_or_stop(u, geo, masses, origins, measurement, seed=seed, step=0, proposal="initial")
++    else:
++        current = observation(u, geo, masses, origins, measurement)
+     for step in range(args.steps + 1):
+         proposal = "initial"
+         accept = True
+@@ -148,7 +192,10 @@
+                 proposal = "wilson"
+                 candidate = u.copy()
+                 sweep(candidate, geo, args.beta, rng, fraction=args.fraction)
+-            trial = observation(candidate, geo, masses, origins, measurement)
++            if explicit:
++                trial = explicit_or_stop(candidate, geo, masses, origins, measurement, seed=seed, step=step, proposal=proposal)
++            else:
++                trial = observation(candidate, geo, masses, origins, measurement)
+             delta = trial[0] - current[0]
+             if independent:
+                 delta -= args.beta * (trial[2] - current[2])
+@@ -166,6 +213,7 @@
+                 wilson_price=current[2],
+                 trial_residual=trial[3],
+                 **pack_signed_marks(current[1], len(masses)),
++                **({"pf_orientation": current[4]} if explicit else {}),
+             )
+         )
+ 

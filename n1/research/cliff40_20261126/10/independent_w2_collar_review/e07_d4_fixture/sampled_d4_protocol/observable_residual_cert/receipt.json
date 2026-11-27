@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "scope": "outward binary64 AP residual for exact normalized dyadic field; no solve; observed center evaluation separate",
+  "outward_max_component": 6.883382752675971e-15,
+  "outward_residual_Frobenius": 4.205335641338625e-12,
+  "lower_gap_exact": "5/7776",
+  "dual_candidate": "Y=0",
+  "rigorous_dual_norm_bounds": {
+    "BB": 2160,
+    "D4_against_B": 17280
+  },
+  "engineering_error_from_exact_functional_of_frozen_X": {
+    "midpoint_BB": 1.4126698057125238e-05,
+    "midpoint_D4_source_B": 0.0001130135844570019
+  },
+  "observed_midpoint_floating_record_sha256": "d741ecd79df006a1d94ec5372e6743266ba1c2638334582f0ee969fe018626bc"
+}
