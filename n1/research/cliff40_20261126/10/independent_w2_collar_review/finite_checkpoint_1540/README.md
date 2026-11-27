@@ -1,0 +1,3 @@
+# 15:40 constrained native-law checks
+
+Two-link Haar covariance remains coupled; conditional local `|Pf|` refresh minorization is not a full lattice gap. C14 positive quadratic witness has no evaluated N6 numeric margin. C15 two genuine same-frame edge likelihoods isolate stale-posterior rather than cache-factor error. C16 distinguishes fixed-field frame conditional sparsity from outer fine-field covariance. E07 beta8 gauge operator character moments and truncation are actual finite N6 but omit complete fermionic transfers; no BB numeric lower, signed D4, or continuum claim. No samples or rubric promotion.

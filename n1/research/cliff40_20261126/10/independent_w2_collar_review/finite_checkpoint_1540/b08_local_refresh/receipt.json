@@ -1,0 +1,1 @@
+{"Haar_kernel_dimension": 455, "adjoint_hopping_skew_rank_upper": 12, "beta": 8, "conditional_energy_range": 12, "incident_plaquettes": 6, "lattice": [6, 6, 6, 6], "minorization_lower": "1/455000000000000000000000000000000000000000000", "quaternion_even_degree_upper": 12, "scope": "one-link update only; no global mixing"}

@@ -1,0 +1,7 @@
+{
+  "unweighted_second_shared_moment": "1/36",
+  "unweighted_product_marginals": "0",
+  "actual_beta8_normalized_covariance_strict_lower": "(2/9)*10^-44",
+  "order_200_shared_exp_remainder_abs_upper": "10^-190",
+  "scope": "two selected native bond factors, identity spectator links, actual conditional Wilson; not full Pf or Ward"
+}
