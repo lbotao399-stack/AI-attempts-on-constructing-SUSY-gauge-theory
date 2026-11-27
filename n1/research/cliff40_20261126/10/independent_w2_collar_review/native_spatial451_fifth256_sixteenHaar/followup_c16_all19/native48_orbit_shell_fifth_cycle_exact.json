@@ -1,0 +1,35 @@
+{
+  "radial_nodes": 129,
+  "independent_137_rule_all_24_channels_overlap": true,
+  "retained_ell": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "angular_tail_rel_unshifted_val_cap": 3.5591903419565147e-41,
+  "four_channel_polynomial_raw_rel_pad": 1.00000009999e-11,
+  "full20_all74_partition_interval": [
+    1.4637156291091262e+138,
+    1.463715629161093e+138
+  ],
+  "full20_global_k_log_score": [
+    484.1878822458853,
+    484.1878822762254
+  ],
+  "full20_isolated_original_1_of_19_marks_log_ss": [
+    -0.4107655828611,
+    -0.4107655827889
+  ],
+  "full20_isolated_original_1_of_19_marks_log_kss": [
+    -0.684823940497,
+    -0.6848238660297
+  ],
+  "ell1_native_relative_interval": [
+    1.28037373e-14,
+    1.28037374e-14
+  ],
+  "fell_back_to_singlet": false,
+  "same_field_minus_q_zero_condition_not_evaluated": true,
+  "complete_all19_sources_not_claimed": true
+}

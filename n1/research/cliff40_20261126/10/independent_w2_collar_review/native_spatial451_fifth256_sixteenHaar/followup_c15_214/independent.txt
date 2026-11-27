@@ -1,0 +1,6 @@
+residual 20279/11399736556781568 matrix projected inverse error 3.0373148353859544e-07
+strict root, leaf and spatial common-lift certificate verify_c15_star_projected_green.py
+residual 611/356241767399424 matrix projected inverse error 2.928427420556545e-07
+strict root, leaf and spatial common-lift certificate verify_c15_star_projected_green0.py
+all color sum bounds root/leaf/spatial max/sum 0.1137812644183661 0.07772128237688701 0.05797429893850601 9.101134904322429
+PASS maximal clean axis1 roster 214; .0143<p<.979; at least 201 physical chords on >99.3%

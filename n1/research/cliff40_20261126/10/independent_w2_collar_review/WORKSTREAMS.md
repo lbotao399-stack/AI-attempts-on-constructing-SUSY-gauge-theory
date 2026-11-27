@@ -407,3 +407,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [Positive-volume winding, exterior gradient, and physical shell/sector](native_outer_winding_shell_sector/README.md): genuine matched normalizations and exact receipts; no official milestone asserted.
 
 - [Full seventh-link Haar, 36 physical C15 links, and 225-odd shell](native_full7_spatial36_shell225/README.md): separately normalized true native integrations/controls; no full RG acceptance.
+
+- [Native 451/256/16 convergence evidence](native_spatial451_fifth256_sixteenHaar/README.md): native C15 same-law with 162 coupled groups; complete fifth-color C16 roster, B08 strict conditional pair and AP separated pressure obstruction.

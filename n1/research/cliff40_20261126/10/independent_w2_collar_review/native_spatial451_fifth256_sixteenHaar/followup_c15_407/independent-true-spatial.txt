@@ -1,0 +1,9 @@
+residual 20279/11399736556781568 matrix projected inverse error 4.096843266334543e-07
+strict root, leaf and spatial common-lift certificate verify_c15_star_projected_green.py
+residual 611/356241767399424 matrix projected inverse error 3.949971869587898e-07
+strict root, leaf and spatial common-lift certificate verify_c15_star_projected_green0.py
+cross [0.03353499474302135, 0.12573368084245795, 0.1054350567804786, 0.08313215235953886, 0.08833521550819479, 0.0811390388856662, 0.07140264866880808] TS 0.5885324925963857
+all color sum bounds root/leaf/spatial max/sum 0.1335012493513025 0.15328074993920407 0.15494010410509898 41.35262733307425
+PASS actual 407 incl 53 coupled groups; .00077<p<.9987; at least 366 physical face chords at .025 on >99.79%
+actual TS added/base Frobenius, max per site, max row energy 0.15929442039896935 0.4291426724117318 0.01866934798967316 0.15494010410509898
+PASS true coupled 407 exact same-law spatial moment: .0062<p<.9898

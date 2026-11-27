@@ -1,0 +1,10270 @@
+{
+  "hypergraph_sha256": "4b28c81ba5a29fa4000586616e5dd3e6323c62e27bf4d6fa856016739e4c2488",
+  "fifth_color": [
+    1,
+    1,
+    0,
+    1,
+    1
+  ],
+  "new_color_size": 32,
+  "component_hist": {
+    "20": 8,
+    "1": 96
+  },
+  "physically_marked_component_vertices": [
+    [
+      3,
+      4,
+      5,
+      3
+    ],
+    [
+      3,
+      4,
+      7,
+      3
+    ],
+    [
+      3,
+      5,
+      6,
+      3
+    ],
+    [
+      4,
+      5,
+      6,
+      2
+    ],
+    [
+      4,
+      5,
+      6,
+      4
+    ],
+    [
+      5,
+      4,
+      5,
+      1
+    ],
+    [
+      5,
+      4,
+      5,
+      5
+    ],
+    [
+      5,
+      4,
+      7,
+      1
+    ],
+    [
+      5,
+      4,
+      7,
+      5
+    ],
+    [
+      5,
+      5,
+      6,
+      1
+    ],
+    [
+      5,
+      5,
+      6,
+      5
+    ],
+    [
+      5,
+      6,
+      5,
+      1
+    ],
+    [
+      5,
+      6,
+      5,
+      5
+    ],
+    [
+      5,
+      6,
+      7,
+      1
+    ],
+    [
+      5,
+      6,
+      7,
+      5
+    ],
+    [
+      6,
+      5,
+      6,
+      2
+    ],
+    [
+      6,
+      5,
+      6,
+      4
+    ],
+    [
+      7,
+      5,
+      6,
+      3
+    ],
+    [
+      7,
+      6,
+      5,
+      3
+    ],
+    [
+      7,
+      6,
+      7,
+      3
+    ]
+  ],
+  "actual_74_factors": [
+    {
+      "even": [
+        2,
+        4,
+        5,
+        3
+      ],
+      "selected_odd": [
+        [
+          3,
+          4,
+          5,
+          3
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            1,
+            4,
+            5,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            2,
+            3,
+            5,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            2,
+            4,
+            4,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            2,
+            4,
+            5,
+            2
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            2,
+            4,
+            5,
+            4
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            2,
+            4,
+            6,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            2,
+            5,
+            5,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            4,
+            5,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        2,
+        4,
+        7,
+        3
+      ],
+      "selected_odd": [
+        [
+          3,
+          4,
+          7,
+          3
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            1,
+            4,
+            7,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            2,
+            3,
+            7,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            2,
+            4,
+            6,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            2,
+            4,
+            7,
+            2
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            2,
+            4,
+            7,
+            4
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            2,
+            4,
+            8,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            2,
+            5,
+            7,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            4,
+            7,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        2,
+        5,
+        6,
+        3
+      ],
+      "selected_odd": [
+        [
+          3,
+          5,
+          6,
+          3
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            1,
+            5,
+            6,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            2,
+            4,
+            6,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            2,
+            5,
+            5,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            2,
+            5,
+            6,
+            2
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            2,
+            5,
+            6,
+            4
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            2,
+            5,
+            7,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            2,
+            6,
+            6,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            5,
+            6,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        3,
+        3,
+        5,
+        3
+      ],
+      "selected_odd": [
+        [
+          3,
+          4,
+          5,
+          3
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            2,
+            3,
+            5,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            2,
+            5,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            3,
+            4,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            3,
+            5,
+            2
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            3,
+            5,
+            4
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            3,
+            6,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            4,
+            5,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            3,
+            5,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        3,
+        3,
+        7,
+        3
+      ],
+      "selected_odd": [
+        [
+          3,
+          4,
+          7,
+          3
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            2,
+            3,
+            7,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            2,
+            7,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            3,
+            6,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            3,
+            7,
+            2
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            3,
+            7,
+            4
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            3,
+            8,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            4,
+            7,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            3,
+            7,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        3,
+        4,
+        4,
+        3
+      ],
+      "selected_odd": [
+        [
+          3,
+          4,
+          5,
+          3
+        ]
+      ],
+      "marks": 2,
+      "all_true_spokes": [
+        {
+          "site": [
+            2,
+            4,
+            4,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            3,
+            4,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": -1
+        },
+        {
+          "site": [
+            3,
+            4,
+            3,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            4,
+            4,
+            2
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            4,
+            4,
+            4
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            4,
+            5,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 1
+        },
+        {
+          "site": [
+            3,
+            5,
+            4,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            4,
+            4,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        3,
+        4,
+        5,
+        2
+      ],
+      "selected_odd": [
+        [
+          3,
+          4,
+          5,
+          3
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            2,
+            4,
+            5,
+            2
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            3,
+            5,
+            2
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            4,
+            4,
+            2
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            4,
+            5,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            4,
+            5,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            4,
+            6,
+            2
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            5,
+            5,
+            2
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            4,
+            5,
+            2
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        3,
+        4,
+        5,
+        4
+      ],
+      "selected_odd": [
+        [
+          3,
+          4,
+          5,
+          3
+        ]
+      ],
+      "marks": 2,
+      "all_true_spokes": [
+        {
+          "site": [
+            2,
+            4,
+            5,
+            4
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            3,
+            5,
+            4
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": -1
+        },
+        {
+          "site": [
+            3,
+            4,
+            4,
+            4
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            4,
+            5,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            4,
+            5,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            4,
+            6,
+            4
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            5,
+            5,
+            4
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            4,
+            5,
+            4
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": -1
+        }
+      ]
+    },
+    {
+      "even": [
+        3,
+        4,
+        6,
+        3
+      ],
+      "selected_odd": [
+        [
+          3,
+          4,
+          5,
+          3
+        ],
+        [
+          3,
+          4,
+          7,
+          3
+        ],
+        [
+          3,
+          5,
+          6,
+          3
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            2,
+            4,
+            6,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            3,
+            6,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            4,
+            5,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            4,
+            6,
+            2
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            4,
+            6,
+            4
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            4,
+            7,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            5,
+            6,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            4,
+            6,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        3,
+        4,
+        7,
+        2
+      ],
+      "selected_odd": [
+        [
+          3,
+          4,
+          7,
+          3
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            2,
+            4,
+            7,
+            2
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            3,
+            7,
+            2
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            4,
+            6,
+            2
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            4,
+            7,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            4,
+            7,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            4,
+            8,
+            2
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            5,
+            7,
+            2
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            4,
+            7,
+            2
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        3,
+        4,
+        7,
+        4
+      ],
+      "selected_odd": [
+        [
+          3,
+          4,
+          7,
+          3
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            2,
+            4,
+            7,
+            4
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            3,
+            7,
+            4
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            4,
+            6,
+            4
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            4,
+            7,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            4,
+            7,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            4,
+            8,
+            4
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            5,
+            7,
+            4
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            4,
+            7,
+            4
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        3,
+        4,
+        8,
+        3
+      ],
+      "selected_odd": [
+        [
+          3,
+          4,
+          7,
+          3
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            2,
+            4,
+            8,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            3,
+            8,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            4,
+            7,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            4,
+            8,
+            2
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            4,
+            8,
+            4
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            4,
+            9,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            5,
+            8,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            4,
+            8,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        3,
+        5,
+        6,
+        2
+      ],
+      "selected_odd": [
+        [
+          3,
+          5,
+          6,
+          3
+        ],
+        [
+          4,
+          5,
+          6,
+          2
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            2,
+            5,
+            6,
+            2
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            4,
+            6,
+            2
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            5,
+            5,
+            2
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            5,
+            6,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            5,
+            6,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            5,
+            7,
+            2
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            6,
+            6,
+            2
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            5,
+            6,
+            2
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        3,
+        5,
+        6,
+        4
+      ],
+      "selected_odd": [
+        [
+          3,
+          5,
+          6,
+          3
+        ],
+        [
+          4,
+          5,
+          6,
+          4
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            2,
+            5,
+            6,
+            4
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            4,
+            6,
+            4
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            5,
+            5,
+            4
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            5,
+            6,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            5,
+            6,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            5,
+            7,
+            4
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            3,
+            6,
+            6,
+            4
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            5,
+            6,
+            4
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        4,
+        4,
+        5,
+        1
+      ],
+      "selected_odd": [
+        [
+          5,
+          4,
+          5,
+          1
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            3,
+            4,
+            5,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            3,
+            5,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": -1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            4,
+            4,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            4,
+            5,
+            0
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            4,
+            5,
+            2
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            4,
+            6,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            5,
+            5,
+            1
+          ],
+          "region": "V928",
+          "sign": -1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            5,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        4,
+        4,
+        5,
+        5
+      ],
+      "selected_odd": [
+        [
+          5,
+          4,
+          5,
+          5
+        ]
+      ],
+      "marks": 3,
+      "all_true_spokes": [
+        {
+          "site": [
+            3,
+            4,
+            5,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": -1
+        },
+        {
+          "site": [
+            4,
+            3,
+            5,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": -1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            4,
+            4,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            4,
+            5,
+            4
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            4,
+            5,
+            6
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            4,
+            6,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 1
+        },
+        {
+          "site": [
+            4,
+            5,
+            5,
+            5
+          ],
+          "region": "V928",
+          "sign": -1,
+          "phase": -1
+        },
+        {
+          "site": [
+            5,
+            4,
+            5,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        4,
+        4,
+        6,
+        2
+      ],
+      "selected_odd": [
+        [
+          4,
+          5,
+          6,
+          2
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            3,
+            4,
+            6,
+            2
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            3,
+            6,
+            2
+          ],
+          "region": "Wfar2208",
+          "sign": -1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            4,
+            5,
+            2
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            4,
+            6,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            4,
+            6,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            4,
+            7,
+            2
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            5,
+            6,
+            2
+          ],
+          "region": "V928",
+          "sign": -1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            6,
+            2
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        4,
+        4,
+        6,
+        4
+      ],
+      "selected_odd": [
+        [
+          4,
+          5,
+          6,
+          4
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            3,
+            4,
+            6,
+            4
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            3,
+            6,
+            4
+          ],
+          "region": "Wfar2208",
+          "sign": -1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            4,
+            5,
+            4
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            4,
+            6,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            4,
+            6,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            4,
+            7,
+            4
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            5,
+            6,
+            4
+          ],
+          "region": "V928",
+          "sign": -1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            6,
+            4
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        4,
+        4,
+        7,
+        1
+      ],
+      "selected_odd": [
+        [
+          5,
+          4,
+          7,
+          1
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            3,
+            4,
+            7,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            3,
+            7,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": -1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            4,
+            6,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            4,
+            7,
+            0
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            4,
+            7,
+            2
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            4,
+            8,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            5,
+            7,
+            1
+          ],
+          "region": "V928",
+          "sign": -1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            7,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        4,
+        4,
+        7,
+        5
+      ],
+      "selected_odd": [
+        [
+          5,
+          4,
+          7,
+          5
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            3,
+            4,
+            7,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            3,
+            7,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": -1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            4,
+            6,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            4,
+            7,
+            4
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            4,
+            7,
+            6
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            4,
+            8,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            5,
+            7,
+            5
+          ],
+          "region": "V928",
+          "sign": -1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            7,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        4,
+        5,
+        6,
+        1
+      ],
+      "selected_odd": [
+        [
+          4,
+          5,
+          6,
+          2
+        ],
+        [
+          5,
+          5,
+          6,
+          1
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            3,
+            5,
+            6,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            4,
+            6,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": -1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            5,
+            5,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            5,
+            6,
+            0
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            5,
+            6,
+            2
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            5,
+            7,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            6,
+            6,
+            1
+          ],
+          "region": "V928",
+          "sign": -1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            5,
+            6,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        4,
+        5,
+        6,
+        5
+      ],
+      "selected_odd": [
+        [
+          4,
+          5,
+          6,
+          4
+        ],
+        [
+          5,
+          5,
+          6,
+          5
+        ]
+      ],
+      "marks": 1,
+      "all_true_spokes": [
+        {
+          "site": [
+            3,
+            5,
+            6,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            4,
+            6,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": -1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            5,
+            5,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": -1
+        },
+        {
+          "site": [
+            4,
+            5,
+            6,
+            4
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            5,
+            6,
+            6
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            5,
+            7,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            4,
+            6,
+            6,
+            5
+          ],
+          "region": "V928",
+          "sign": -1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            5,
+            6,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        5,
+        3,
+        5,
+        1
+      ],
+      "selected_odd": [
+        [
+          5,
+          4,
+          5,
+          1
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            4,
+            3,
+            5,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            2,
+            5,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            3,
+            4,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            3,
+            5,
+            0
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            3,
+            5,
+            2
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            3,
+            6,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            5,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            3,
+            5,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        5,
+        3,
+        5,
+        5
+      ],
+      "selected_odd": [
+        [
+          5,
+          4,
+          5,
+          5
+        ]
+      ],
+      "marks": 2,
+      "all_true_spokes": [
+        {
+          "site": [
+            4,
+            3,
+            5,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            2,
+            5,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            3,
+            4,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 1
+        },
+        {
+          "site": [
+            5,
+            3,
+            5,
+            4
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 1
+        },
+        {
+          "site": [
+            5,
+            3,
+            5,
+            6
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            3,
+            6,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            5,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            3,
+            5,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        5,
+        3,
+        7,
+        1
+      ],
+      "selected_odd": [
+        [
+          5,
+          4,
+          7,
+          1
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            4,
+            3,
+            7,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            2,
+            7,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            3,
+            6,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            3,
+            7,
+            0
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            3,
+            7,
+            2
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            3,
+            8,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            7,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            3,
+            7,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        5,
+        3,
+        7,
+        5
+      ],
+      "selected_odd": [
+        [
+          5,
+          4,
+          7,
+          5
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            4,
+            3,
+            7,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            2,
+            7,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            3,
+            6,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            3,
+            7,
+            4
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            3,
+            7,
+            6
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            3,
+            8,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            7,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            3,
+            7,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        5,
+        4,
+        4,
+        1
+      ],
+      "selected_odd": [
+        [
+          5,
+          4,
+          5,
+          1
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            4,
+            4,
+            4,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            3,
+            4,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            3,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            4,
+            0
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            4,
+            2
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            5,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            5,
+            4,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            4,
+            4,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        5,
+        4,
+        4,
+        5
+      ],
+      "selected_odd": [
+        [
+          5,
+          4,
+          5,
+          5
+        ]
+      ],
+      "marks": 3,
+      "all_true_spokes": [
+        {
+          "site": [
+            4,
+            4,
+            4,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            3,
+            4,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": -1
+        },
+        {
+          "site": [
+            5,
+            4,
+            3,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            4,
+            4
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            4,
+            6
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            5,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": -1
+        },
+        {
+          "site": [
+            5,
+            5,
+            4,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            4,
+            4,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 1
+        }
+      ]
+    },
+    {
+      "even": [
+        5,
+        4,
+        5,
+        0
+      ],
+      "selected_odd": [
+        [
+          5,
+          4,
+          5,
+          1
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            4,
+            4,
+            5,
+            0
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            3,
+            5,
+            0
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            4,
+            0
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            5,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            5,
+            15
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            6,
+            0
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            5,
+            5,
+            0
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            4,
+            5,
+            0
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        5,
+        4,
+        5,
+        6
+      ],
+      "selected_odd": [
+        [
+          5,
+          4,
+          5,
+          5
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            4,
+            4,
+            5,
+            6
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            3,
+            5,
+            6
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            4,
+            6
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            5,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            5,
+            7
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            6,
+            6
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            5,
+            5,
+            6
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            4,
+            5,
+            6
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        5,
+        4,
+        6,
+        1
+      ],
+      "selected_odd": [
+        [
+          5,
+          4,
+          5,
+          1
+        ],
+        [
+          5,
+          4,
+          7,
+          1
+        ],
+        [
+          5,
+          5,
+          6,
+          1
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            4,
+            4,
+            6,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            3,
+            6,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            5,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            6,
+            0
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            6,
+            2
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            7,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            5,
+            6,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            4,
+            6,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        5,
+        4,
+        6,
+        5
+      ],
+      "selected_odd": [
+        [
+          5,
+          4,
+          5,
+          5
+        ],
+        [
+          5,
+          4,
+          7,
+          5
+        ],
+        [
+          5,
+          5,
+          6,
+          5
+        ]
+      ],
+      "marks": 1,
+      "all_true_spokes": [
+        {
+          "site": [
+            4,
+            4,
+            6,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            3,
+            6,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            5,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": -1
+        },
+        {
+          "site": [
+            5,
+            4,
+            6,
+            4
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            6,
+            6
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            7,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            5,
+            6,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            4,
+            6,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        5,
+        4,
+        7,
+        0
+      ],
+      "selected_odd": [
+        [
+          5,
+          4,
+          7,
+          1
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            4,
+            4,
+            7,
+            0
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            3,
+            7,
+            0
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            6,
+            0
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            7,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            7,
+            15
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            8,
+            0
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            5,
+            7,
+            0
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            4,
+            7,
+            0
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        5,
+        4,
+        7,
+        6
+      ],
+      "selected_odd": [
+        [
+          5,
+          4,
+          7,
+          5
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            4,
+            4,
+            7,
+            6
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            3,
+            7,
+            6
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            6,
+            6
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            7,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            7,
+            7
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            8,
+            6
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            5,
+            7,
+            6
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            4,
+            7,
+            6
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        5,
+        4,
+        8,
+        1
+      ],
+      "selected_odd": [
+        [
+          5,
+          4,
+          7,
+          1
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            4,
+            4,
+            8,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            3,
+            8,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            7,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            8,
+            0
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            8,
+            2
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            9,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            5,
+            8,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            4,
+            8,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        5,
+        4,
+        8,
+        5
+      ],
+      "selected_odd": [
+        [
+          5,
+          4,
+          7,
+          5
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            4,
+            4,
+            8,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            3,
+            8,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            7,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            8,
+            4
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            8,
+            6
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            9,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            5,
+            8,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            4,
+            8,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        5,
+        5,
+        6,
+        0
+      ],
+      "selected_odd": [
+        [
+          5,
+          5,
+          6,
+          1
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            4,
+            5,
+            6,
+            0
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            6,
+            0
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            5,
+            5,
+            0
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            5,
+            6,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            5,
+            6,
+            15
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            5,
+            7,
+            0
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            6,
+            0
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            5,
+            6,
+            0
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        5,
+        5,
+        6,
+        6
+      ],
+      "selected_odd": [
+        [
+          5,
+          5,
+          6,
+          5
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            4,
+            5,
+            6,
+            6
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            4,
+            6,
+            6
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            5,
+            5,
+            6
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            5,
+            6,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            5,
+            6,
+            7
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            5,
+            7,
+            6
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            6,
+            6
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            5,
+            6,
+            6
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        5,
+        6,
+        4,
+        1
+      ],
+      "selected_odd": [
+        [
+          5,
+          6,
+          5,
+          1
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            4,
+            6,
+            4,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            5,
+            4,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            3,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            4,
+            0
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            4,
+            2
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            5,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            7,
+            4,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            6,
+            4,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        5,
+        6,
+        4,
+        5
+      ],
+      "selected_odd": [
+        [
+          5,
+          6,
+          5,
+          5
+        ]
+      ],
+      "marks": 1,
+      "all_true_spokes": [
+        {
+          "site": [
+            4,
+            6,
+            4,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            5,
+            4,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 1
+        },
+        {
+          "site": [
+            5,
+            6,
+            3,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            4,
+            4
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            4,
+            6
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            5,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            7,
+            4,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            6,
+            4,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        5,
+        6,
+        5,
+        0
+      ],
+      "selected_odd": [
+        [
+          5,
+          6,
+          5,
+          1
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            4,
+            6,
+            5,
+            0
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            5,
+            5,
+            0
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            4,
+            0
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            5,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            5,
+            15
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            6,
+            0
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            7,
+            5,
+            0
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            6,
+            5,
+            0
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        5,
+        6,
+        5,
+        6
+      ],
+      "selected_odd": [
+        [
+          5,
+          6,
+          5,
+          5
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            4,
+            6,
+            5,
+            6
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            5,
+            5,
+            6
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            4,
+            6
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            5,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            5,
+            7
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            6,
+            6
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            7,
+            5,
+            6
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            6,
+            5,
+            6
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        5,
+        6,
+        6,
+        1
+      ],
+      "selected_odd": [
+        [
+          5,
+          5,
+          6,
+          1
+        ],
+        [
+          5,
+          6,
+          5,
+          1
+        ],
+        [
+          5,
+          6,
+          7,
+          1
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            4,
+            6,
+            6,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            5,
+            6,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            5,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            6,
+            0
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            6,
+            2
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            7,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            7,
+            6,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            6,
+            6,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        5,
+        6,
+        6,
+        5
+      ],
+      "selected_odd": [
+        [
+          5,
+          5,
+          6,
+          5
+        ],
+        [
+          5,
+          6,
+          5,
+          5
+        ],
+        [
+          5,
+          6,
+          7,
+          5
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            4,
+            6,
+            6,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            5,
+            6,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            5,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            6,
+            4
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            6,
+            6
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            7,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            7,
+            6,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            6,
+            6,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        5,
+        6,
+        7,
+        0
+      ],
+      "selected_odd": [
+        [
+          5,
+          6,
+          7,
+          1
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            4,
+            6,
+            7,
+            0
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            5,
+            7,
+            0
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            6,
+            0
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            7,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            7,
+            15
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            8,
+            0
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            7,
+            7,
+            0
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            6,
+            7,
+            0
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        5,
+        6,
+        7,
+        6
+      ],
+      "selected_odd": [
+        [
+          5,
+          6,
+          7,
+          5
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            4,
+            6,
+            7,
+            6
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            5,
+            7,
+            6
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            6,
+            6
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            7,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            7,
+            7
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            8,
+            6
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            7,
+            7,
+            6
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            6,
+            7,
+            6
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        5,
+        6,
+        8,
+        1
+      ],
+      "selected_odd": [
+        [
+          5,
+          6,
+          7,
+          1
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            4,
+            6,
+            8,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            5,
+            8,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            7,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            8,
+            0
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            8,
+            2
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            9,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            7,
+            8,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            6,
+            8,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        5,
+        6,
+        8,
+        5
+      ],
+      "selected_odd": [
+        [
+          5,
+          6,
+          7,
+          5
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            4,
+            6,
+            8,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            5,
+            8,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            7,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            8,
+            4
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            8,
+            6
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            9,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            7,
+            8,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            6,
+            8,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        5,
+        7,
+        5,
+        1
+      ],
+      "selected_odd": [
+        [
+          5,
+          6,
+          5,
+          1
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            4,
+            7,
+            5,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            5,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            7,
+            4,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            7,
+            5,
+            0
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            7,
+            5,
+            2
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            7,
+            6,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            8,
+            5,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            7,
+            5,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        5,
+        7,
+        5,
+        5
+      ],
+      "selected_odd": [
+        [
+          5,
+          6,
+          5,
+          5
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            4,
+            7,
+            5,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            5,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            7,
+            4,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            7,
+            5,
+            4
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            7,
+            5,
+            6
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            7,
+            6,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            8,
+            5,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            7,
+            5,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        5,
+        7,
+        7,
+        1
+      ],
+      "selected_odd": [
+        [
+          5,
+          6,
+          7,
+          1
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            4,
+            7,
+            7,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            7,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            7,
+            6,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            7,
+            7,
+            0
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            7,
+            7,
+            2
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            7,
+            8,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            8,
+            7,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            7,
+            7,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        5,
+        7,
+        7,
+        5
+      ],
+      "selected_odd": [
+        [
+          5,
+          6,
+          7,
+          5
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            4,
+            7,
+            7,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            6,
+            7,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            7,
+            6,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            7,
+            7,
+            4
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            7,
+            7,
+            6
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            7,
+            8,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            5,
+            8,
+            7,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            7,
+            7,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        6,
+        5,
+        6,
+        1
+      ],
+      "selected_odd": [
+        [
+          5,
+          5,
+          6,
+          1
+        ],
+        [
+          6,
+          5,
+          6,
+          2
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            5,
+            5,
+            6,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            4,
+            6,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            5,
+            5,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            5,
+            6,
+            0
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            5,
+            6,
+            2
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            5,
+            7,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            6,
+            6,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            5,
+            6,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        6,
+        5,
+        6,
+        5
+      ],
+      "selected_odd": [
+        [
+          5,
+          5,
+          6,
+          5
+        ],
+        [
+          6,
+          5,
+          6,
+          4
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            5,
+            5,
+            6,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            4,
+            6,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            5,
+            5,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            5,
+            6,
+            4
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            5,
+            6,
+            6
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            5,
+            7,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            6,
+            6,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            5,
+            6,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        6,
+        6,
+        5,
+        1
+      ],
+      "selected_odd": [
+        [
+          5,
+          6,
+          5,
+          1
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            5,
+            6,
+            5,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            5,
+            5,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            6,
+            4,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            6,
+            5,
+            0
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            6,
+            5,
+            2
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            6,
+            6,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            7,
+            5,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            6,
+            5,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        6,
+        6,
+        5,
+        5
+      ],
+      "selected_odd": [
+        [
+          5,
+          6,
+          5,
+          5
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            5,
+            6,
+            5,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            5,
+            5,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            6,
+            4,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            6,
+            5,
+            4
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            6,
+            5,
+            6
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            6,
+            6,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            7,
+            5,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            6,
+            5,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        6,
+        6,
+        6,
+        2
+      ],
+      "selected_odd": [
+        [
+          6,
+          5,
+          6,
+          2
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            5,
+            6,
+            6,
+            2
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            5,
+            6,
+            2
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            6,
+            5,
+            2
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            6,
+            6,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            6,
+            6,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            6,
+            7,
+            2
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            7,
+            6,
+            2
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            6,
+            6,
+            2
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        6,
+        6,
+        6,
+        4
+      ],
+      "selected_odd": [
+        [
+          6,
+          5,
+          6,
+          4
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            5,
+            6,
+            6,
+            4
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            5,
+            6,
+            4
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            6,
+            5,
+            4
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            6,
+            6,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            6,
+            6,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            6,
+            7,
+            4
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            7,
+            6,
+            4
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            6,
+            6,
+            4
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        6,
+        6,
+        7,
+        1
+      ],
+      "selected_odd": [
+        [
+          5,
+          6,
+          7,
+          1
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            5,
+            6,
+            7,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            5,
+            7,
+            1
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            6,
+            6,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            6,
+            7,
+            0
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            6,
+            7,
+            2
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            6,
+            8,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            7,
+            7,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            6,
+            7,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        6,
+        6,
+        7,
+        5
+      ],
+      "selected_odd": [
+        [
+          5,
+          6,
+          7,
+          5
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            5,
+            6,
+            7,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            5,
+            7,
+            5
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            6,
+            6,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            6,
+            7,
+            4
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            6,
+            7,
+            6
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            6,
+            8,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            6,
+            7,
+            7,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            6,
+            7,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        7,
+        5,
+        6,
+        2
+      ],
+      "selected_odd": [
+        [
+          6,
+          5,
+          6,
+          2
+        ],
+        [
+          7,
+          5,
+          6,
+          3
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            6,
+            5,
+            6,
+            2
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            4,
+            6,
+            2
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            5,
+            5,
+            2
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            5,
+            6,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            5,
+            6,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            5,
+            7,
+            2
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            6,
+            6,
+            2
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            8,
+            5,
+            6,
+            2
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        7,
+        5,
+        6,
+        4
+      ],
+      "selected_odd": [
+        [
+          6,
+          5,
+          6,
+          4
+        ],
+        [
+          7,
+          5,
+          6,
+          3
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            6,
+            5,
+            6,
+            4
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            4,
+            6,
+            4
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            5,
+            5,
+            4
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            5,
+            6,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            5,
+            6,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            5,
+            7,
+            4
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            6,
+            6,
+            4
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            8,
+            5,
+            6,
+            4
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        7,
+        6,
+        4,
+        3
+      ],
+      "selected_odd": [
+        [
+          7,
+          6,
+          5,
+          3
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            6,
+            6,
+            4,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            5,
+            4,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            6,
+            3,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            6,
+            4,
+            2
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            6,
+            4,
+            4
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            6,
+            5,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            7,
+            4,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            8,
+            6,
+            4,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        7,
+        6,
+        5,
+        2
+      ],
+      "selected_odd": [
+        [
+          7,
+          6,
+          5,
+          3
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            6,
+            6,
+            5,
+            2
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            5,
+            5,
+            2
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            6,
+            4,
+            2
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            6,
+            5,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            6,
+            5,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            6,
+            6,
+            2
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            7,
+            5,
+            2
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            8,
+            6,
+            5,
+            2
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        7,
+        6,
+        5,
+        4
+      ],
+      "selected_odd": [
+        [
+          7,
+          6,
+          5,
+          3
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            6,
+            6,
+            5,
+            4
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            5,
+            5,
+            4
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            6,
+            4,
+            4
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            6,
+            5,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            6,
+            5,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            6,
+            6,
+            4
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            7,
+            5,
+            4
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            8,
+            6,
+            5,
+            4
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        7,
+        6,
+        6,
+        3
+      ],
+      "selected_odd": [
+        [
+          7,
+          5,
+          6,
+          3
+        ],
+        [
+          7,
+          6,
+          5,
+          3
+        ],
+        [
+          7,
+          6,
+          7,
+          3
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            6,
+            6,
+            6,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            5,
+            6,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            6,
+            5,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            6,
+            6,
+            2
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            6,
+            6,
+            4
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            6,
+            7,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            7,
+            6,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            8,
+            6,
+            6,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        7,
+        6,
+        7,
+        2
+      ],
+      "selected_odd": [
+        [
+          7,
+          6,
+          7,
+          3
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            6,
+            6,
+            7,
+            2
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            5,
+            7,
+            2
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            6,
+            6,
+            2
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            6,
+            7,
+            1
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            6,
+            7,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            6,
+            8,
+            2
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            7,
+            7,
+            2
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            8,
+            6,
+            7,
+            2
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        7,
+        6,
+        7,
+        4
+      ],
+      "selected_odd": [
+        [
+          7,
+          6,
+          7,
+          3
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            6,
+            6,
+            7,
+            4
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            5,
+            7,
+            4
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            6,
+            6,
+            4
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            6,
+            7,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            6,
+            7,
+            5
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            6,
+            8,
+            4
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            7,
+            7,
+            4
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            8,
+            6,
+            7,
+            4
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        7,
+        6,
+        8,
+        3
+      ],
+      "selected_odd": [
+        [
+          7,
+          6,
+          7,
+          3
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            6,
+            6,
+            8,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            5,
+            8,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            6,
+            7,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            6,
+            8,
+            2
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            6,
+            8,
+            4
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            6,
+            9,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            7,
+            8,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            8,
+            6,
+            8,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        7,
+        7,
+        5,
+        3
+      ],
+      "selected_odd": [
+        [
+          7,
+          6,
+          5,
+          3
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            6,
+            7,
+            5,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            6,
+            5,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            7,
+            4,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            7,
+            5,
+            2
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            7,
+            5,
+            4
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            7,
+            6,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            8,
+            5,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            8,
+            7,
+            5,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        7,
+        7,
+        7,
+        3
+      ],
+      "selected_odd": [
+        [
+          7,
+          6,
+          7,
+          3
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            6,
+            7,
+            7,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            6,
+            7,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            7,
+            6,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            7,
+            7,
+            2
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            7,
+            7,
+            4
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            7,
+            8,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            7,
+            8,
+            7,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            8,
+            7,
+            7,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        8,
+        5,
+        6,
+        3
+      ],
+      "selected_odd": [
+        [
+          7,
+          5,
+          6,
+          3
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            7,
+            5,
+            6,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            8,
+            4,
+            6,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            8,
+            5,
+            5,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            8,
+            5,
+            6,
+            2
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            8,
+            5,
+            6,
+            4
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            8,
+            5,
+            7,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            8,
+            6,
+            6,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            9,
+            5,
+            6,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        8,
+        6,
+        5,
+        3
+      ],
+      "selected_odd": [
+        [
+          7,
+          6,
+          5,
+          3
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            7,
+            6,
+            5,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            8,
+            5,
+            5,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            8,
+            6,
+            4,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            8,
+            6,
+            5,
+            2
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            8,
+            6,
+            5,
+            4
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            8,
+            6,
+            6,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            8,
+            7,
+            5,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            9,
+            6,
+            5,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "even": [
+        8,
+        6,
+        7,
+        3
+      ],
+      "selected_odd": [
+        [
+          7,
+          6,
+          7,
+          3
+        ]
+      ],
+      "marks": 0,
+      "all_true_spokes": [
+        {
+          "site": [
+            7,
+            6,
+            7,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            8,
+            5,
+            7,
+            3
+          ],
+          "region": "V928",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            8,
+            6,
+            6,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            8,
+            6,
+            7,
+            2
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            8,
+            6,
+            7,
+            4
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            8,
+            6,
+            8,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            8,
+            7,
+            7,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        },
+        {
+          "site": [
+            9,
+            6,
+            7,
+            3
+          ],
+          "region": "Wfar2208",
+          "sign": 1,
+          "phase": 0
+        }
+      ]
+    }
+  ],
+  "induced_edges": [
+    [
+      [
+        3,
+        4,
+        5,
+        3
+      ],
+      [
+        3,
+        4,
+        7,
+        3
+      ]
+    ],
+    [
+      [
+        3,
+        4,
+        5,
+        3
+      ],
+      [
+        3,
+        5,
+        6,
+        3
+      ]
+    ],
+    [
+      [
+        3,
+        4,
+        7,
+        3
+      ],
+      [
+        3,
+        5,
+        6,
+        3
+      ]
+    ],
+    [
+      [
+        3,
+        5,
+        6,
+        3
+      ],
+      [
+        4,
+        5,
+        6,
+        2
+      ]
+    ],
+    [
+      [
+        3,
+        5,
+        6,
+        3
+      ],
+      [
+        4,
+        5,
+        6,
+        4
+      ]
+    ],
+    [
+      [
+        4,
+        5,
+        6,
+        2
+      ],
+      [
+        5,
+        5,
+        6,
+        1
+      ]
+    ],
+    [
+      [
+        4,
+        5,
+        6,
+        4
+      ],
+      [
+        5,
+        5,
+        6,
+        5
+      ]
+    ],
+    [
+      [
+        5,
+        4,
+        5,
+        1
+      ],
+      [
+        5,
+        4,
+        7,
+        1
+      ]
+    ],
+    [
+      [
+        5,
+        4,
+        5,
+        1
+      ],
+      [
+        5,
+        5,
+        6,
+        1
+      ]
+    ],
+    [
+      [
+        5,
+        4,
+        5,
+        5
+      ],
+      [
+        5,
+        4,
+        7,
+        5
+      ]
+    ],
+    [
+      [
+        5,
+        4,
+        5,
+        5
+      ],
+      [
+        5,
+        5,
+        6,
+        5
+      ]
+    ],
+    [
+      [
+        5,
+        4,
+        7,
+        1
+      ],
+      [
+        5,
+        5,
+        6,
+        1
+      ]
+    ],
+    [
+      [
+        5,
+        4,
+        7,
+        5
+      ],
+      [
+        5,
+        5,
+        6,
+        5
+      ]
+    ],
+    [
+      [
+        5,
+        5,
+        6,
+        1
+      ],
+      [
+        5,
+        6,
+        5,
+        1
+      ]
+    ],
+    [
+      [
+        5,
+        5,
+        6,
+        1
+      ],
+      [
+        5,
+        6,
+        7,
+        1
+      ]
+    ],
+    [
+      [
+        5,
+        5,
+        6,
+        1
+      ],
+      [
+        6,
+        5,
+        6,
+        2
+      ]
+    ],
+    [
+      [
+        5,
+        5,
+        6,
+        5
+      ],
+      [
+        5,
+        6,
+        5,
+        5
+      ]
+    ],
+    [
+      [
+        5,
+        5,
+        6,
+        5
+      ],
+      [
+        5,
+        6,
+        7,
+        5
+      ]
+    ],
+    [
+      [
+        5,
+        5,
+        6,
+        5
+      ],
+      [
+        6,
+        5,
+        6,
+        4
+      ]
+    ],
+    [
+      [
+        5,
+        6,
+        5,
+        1
+      ],
+      [
+        5,
+        6,
+        7,
+        1
+      ]
+    ],
+    [
+      [
+        5,
+        6,
+        5,
+        5
+      ],
+      [
+        5,
+        6,
+        7,
+        5
+      ]
+    ],
+    [
+      [
+        6,
+        5,
+        6,
+        2
+      ],
+      [
+        7,
+        5,
+        6,
+        3
+      ]
+    ],
+    [
+      [
+        6,
+        5,
+        6,
+        4
+      ],
+      [
+        7,
+        5,
+        6,
+        3
+      ]
+    ],
+    [
+      [
+        7,
+        5,
+        6,
+        3
+      ],
+      [
+        7,
+        6,
+        5,
+        3
+      ]
+    ],
+    [
+      [
+        7,
+        5,
+        6,
+        3
+      ],
+      [
+        7,
+        6,
+        7,
+        3
+      ]
+    ],
+    [
+      [
+        7,
+        6,
+        5,
+        3
+      ],
+      [
+        7,
+        6,
+        7,
+        3
+      ]
+    ]
+  ],
+  "exact_width_two_elimination_order": [
+    [
+      [
+        3,
+        4,
+        5,
+        3
+      ],
+      [
+        [
+          3,
+          4,
+          7,
+          3
+        ],
+        [
+          3,
+          5,
+          6,
+          3
+        ]
+      ]
+    ],
+    [
+      [
+        3,
+        4,
+        7,
+        3
+      ],
+      [
+        [
+          3,
+          5,
+          6,
+          3
+        ]
+      ]
+    ],
+    [
+      [
+        5,
+        4,
+        5,
+        1
+      ],
+      [
+        [
+          5,
+          4,
+          7,
+          1
+        ],
+        [
+          5,
+          5,
+          6,
+          1
+        ]
+      ]
+    ],
+    [
+      [
+        5,
+        4,
+        7,
+        1
+      ],
+      [
+        [
+          5,
+          5,
+          6,
+          1
+        ]
+      ]
+    ],
+    [
+      [
+        5,
+        4,
+        5,
+        5
+      ],
+      [
+        [
+          5,
+          4,
+          7,
+          5
+        ],
+        [
+          5,
+          5,
+          6,
+          5
+        ]
+      ]
+    ],
+    [
+      [
+        5,
+        4,
+        7,
+        5
+      ],
+      [
+        [
+          5,
+          5,
+          6,
+          5
+        ]
+      ]
+    ],
+    [
+      [
+        5,
+        6,
+        5,
+        1
+      ],
+      [
+        [
+          5,
+          5,
+          6,
+          1
+        ],
+        [
+          5,
+          6,
+          7,
+          1
+        ]
+      ]
+    ],
+    [
+      [
+        5,
+        6,
+        7,
+        1
+      ],
+      [
+        [
+          5,
+          5,
+          6,
+          1
+        ]
+      ]
+    ],
+    [
+      [
+        5,
+        6,
+        5,
+        5
+      ],
+      [
+        [
+          5,
+          5,
+          6,
+          5
+        ],
+        [
+          5,
+          6,
+          7,
+          5
+        ]
+      ]
+    ],
+    [
+      [
+        5,
+        6,
+        7,
+        5
+      ],
+      [
+        [
+          5,
+          5,
+          6,
+          5
+        ]
+      ]
+    ],
+    [
+      [
+        7,
+        6,
+        5,
+        3
+      ],
+      [
+        [
+          7,
+          5,
+          6,
+          3
+        ],
+        [
+          7,
+          6,
+          7,
+          3
+        ]
+      ]
+    ],
+    [
+      [
+        7,
+        6,
+        7,
+        3
+      ],
+      [
+        [
+          7,
+          5,
+          6,
+          3
+        ]
+      ]
+    ],
+    [
+      [
+        3,
+        5,
+        6,
+        3
+      ],
+      [
+        [
+          4,
+          5,
+          6,
+          2
+        ],
+        [
+          4,
+          5,
+          6,
+          4
+        ]
+      ]
+    ],
+    [
+      [
+        4,
+        5,
+        6,
+        2
+      ],
+      [
+        [
+          4,
+          5,
+          6,
+          4
+        ],
+        [
+          5,
+          5,
+          6,
+          1
+        ]
+      ]
+    ],
+    [
+      [
+        4,
+        5,
+        6,
+        4
+      ],
+      [
+        [
+          5,
+          5,
+          6,
+          1
+        ],
+        [
+          5,
+          5,
+          6,
+          5
+        ]
+      ]
+    ],
+    [
+      [
+        5,
+        5,
+        6,
+        1
+      ],
+      [
+        [
+          5,
+          5,
+          6,
+          5
+        ],
+        [
+          6,
+          5,
+          6,
+          2
+        ]
+      ]
+    ],
+    [
+      [
+        5,
+        5,
+        6,
+        5
+      ],
+      [
+        [
+          6,
+          5,
+          6,
+          2
+        ],
+        [
+          6,
+          5,
+          6,
+          4
+        ]
+      ]
+    ],
+    [
+      [
+        6,
+        5,
+        6,
+        2
+      ],
+      [
+        [
+          6,
+          5,
+          6,
+          4
+        ],
+        [
+          7,
+          5,
+          6,
+          3
+        ]
+      ]
+    ],
+    [
+      [
+        6,
+        5,
+        6,
+        4
+      ],
+      [
+        [
+          7,
+          5,
+          6,
+          3
+        ]
+      ]
+    ],
+    [
+      [
+        7,
+        5,
+        6,
+        3
+      ],
+      []
+    ]
+  ],
+  "lower_bound_triangle": [
+    [
+      3,
+      4,
+      6,
+      3
+    ],
+    [
+      [
+        3,
+        4,
+        5,
+        3
+      ],
+      [
+        3,
+        4,
+        7,
+        3
+      ],
+      [
+        3,
+        5,
+        6,
+        3
+      ]
+    ]
+  ],
+  "treewidth": 2,
+  "five_class_size": 256,
+  "native_8_cycle_core": [
+    [
+      3,
+      5,
+      6,
+      3
+    ],
+    [
+      4,
+      5,
+      6,
+      2
+    ],
+    [
+      5,
+      5,
+      6,
+      1
+    ],
+    [
+      6,
+      5,
+      6,
+      2
+    ],
+    [
+      7,
+      5,
+      6,
+      3
+    ],
+    [
+      6,
+      5,
+      6,
+      4
+    ],
+    [
+      5,
+      5,
+      6,
+      5
+    ],
+    [
+      4,
+      5,
+      6,
+      4
+    ]
+  ],
+  "exterior_mark_count_incident_to_20_fields": 15,
+  "actual_20_direct_spokes": [
+    {
+      "o": [
+        3,
+        4,
+        5,
+        3
+      ],
+      "even": [
+        3,
+        5,
+        5,
+        3
+      ],
+      "sign": 1,
+      "phase": 1
+    },
+    {
+      "o": [
+        3,
+        4,
+        5,
+        3
+      ],
+      "even": [
+        4,
+        4,
+        5,
+        3
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        3,
+        4,
+        7,
+        3
+      ],
+      "even": [
+        3,
+        5,
+        7,
+        3
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        3,
+        4,
+        7,
+        3
+      ],
+      "even": [
+        4,
+        4,
+        7,
+        3
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        3,
+        5,
+        6,
+        3
+      ],
+      "even": [
+        3,
+        5,
+        5,
+        3
+      ],
+      "sign": 1,
+      "phase": 1
+    },
+    {
+      "o": [
+        3,
+        5,
+        6,
+        3
+      ],
+      "even": [
+        3,
+        5,
+        7,
+        3
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        3,
+        5,
+        6,
+        3
+      ],
+      "even": [
+        3,
+        6,
+        6,
+        3
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        3,
+        5,
+        6,
+        3
+      ],
+      "even": [
+        4,
+        5,
+        6,
+        3
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        4,
+        5,
+        6,
+        2
+      ],
+      "even": [
+        4,
+        5,
+        5,
+        2
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        4,
+        5,
+        6,
+        2
+      ],
+      "even": [
+        4,
+        5,
+        6,
+        3
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        4,
+        5,
+        6,
+        2
+      ],
+      "even": [
+        4,
+        5,
+        7,
+        2
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        4,
+        5,
+        6,
+        2
+      ],
+      "even": [
+        4,
+        6,
+        6,
+        2
+      ],
+      "sign": -1,
+      "phase": 0
+    },
+    {
+      "o": [
+        4,
+        5,
+        6,
+        2
+      ],
+      "even": [
+        5,
+        5,
+        6,
+        2
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        4,
+        5,
+        6,
+        4
+      ],
+      "even": [
+        4,
+        5,
+        5,
+        4
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        4,
+        5,
+        6,
+        4
+      ],
+      "even": [
+        4,
+        5,
+        6,
+        3
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        4,
+        5,
+        6,
+        4
+      ],
+      "even": [
+        4,
+        5,
+        7,
+        4
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        4,
+        5,
+        6,
+        4
+      ],
+      "even": [
+        4,
+        6,
+        6,
+        4
+      ],
+      "sign": -1,
+      "phase": 0
+    },
+    {
+      "o": [
+        4,
+        5,
+        6,
+        4
+      ],
+      "even": [
+        5,
+        5,
+        6,
+        4
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        5,
+        4,
+        5,
+        1
+      ],
+      "even": [
+        5,
+        4,
+        5,
+        2
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        5,
+        4,
+        5,
+        1
+      ],
+      "even": [
+        5,
+        5,
+        5,
+        1
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        5,
+        4,
+        5,
+        1
+      ],
+      "even": [
+        6,
+        4,
+        5,
+        1
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        5,
+        4,
+        5,
+        5
+      ],
+      "even": [
+        5,
+        4,
+        5,
+        4
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        5,
+        4,
+        5,
+        5
+      ],
+      "even": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        5,
+        4,
+        5,
+        5
+      ],
+      "even": [
+        6,
+        4,
+        5,
+        5
+      ],
+      "sign": 1,
+      "phase": 1
+    },
+    {
+      "o": [
+        5,
+        4,
+        7,
+        1
+      ],
+      "even": [
+        5,
+        4,
+        7,
+        2
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        5,
+        4,
+        7,
+        1
+      ],
+      "even": [
+        5,
+        5,
+        7,
+        1
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        5,
+        4,
+        7,
+        1
+      ],
+      "even": [
+        6,
+        4,
+        7,
+        1
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        5,
+        4,
+        7,
+        5
+      ],
+      "even": [
+        5,
+        4,
+        7,
+        4
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        5,
+        4,
+        7,
+        5
+      ],
+      "even": [
+        5,
+        5,
+        7,
+        5
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        5,
+        4,
+        7,
+        5
+      ],
+      "even": [
+        6,
+        4,
+        7,
+        5
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        5,
+        5,
+        6,
+        1
+      ],
+      "even": [
+        5,
+        5,
+        5,
+        1
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        5,
+        5,
+        6,
+        1
+      ],
+      "even": [
+        5,
+        5,
+        6,
+        2
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        5,
+        5,
+        6,
+        1
+      ],
+      "even": [
+        5,
+        5,
+        7,
+        1
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        5,
+        5,
+        6,
+        5
+      ],
+      "even": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        5,
+        5,
+        6,
+        5
+      ],
+      "even": [
+        5,
+        5,
+        6,
+        4
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        5,
+        5,
+        6,
+        5
+      ],
+      "even": [
+        5,
+        5,
+        7,
+        5
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        5,
+        6,
+        5,
+        1
+      ],
+      "even": [
+        4,
+        6,
+        5,
+        1
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        5,
+        6,
+        5,
+        1
+      ],
+      "even": [
+        5,
+        5,
+        5,
+        1
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        5,
+        6,
+        5,
+        1
+      ],
+      "even": [
+        5,
+        6,
+        5,
+        2
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        5,
+        6,
+        5,
+        5
+      ],
+      "even": [
+        4,
+        6,
+        5,
+        5
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        5,
+        6,
+        5,
+        5
+      ],
+      "even": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "sign": 1,
+      "phase": -1
+    },
+    {
+      "o": [
+        5,
+        6,
+        5,
+        5
+      ],
+      "even": [
+        5,
+        6,
+        5,
+        4
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        5,
+        6,
+        7,
+        1
+      ],
+      "even": [
+        4,
+        6,
+        7,
+        1
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        5,
+        6,
+        7,
+        1
+      ],
+      "even": [
+        5,
+        5,
+        7,
+        1
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        5,
+        6,
+        7,
+        1
+      ],
+      "even": [
+        5,
+        6,
+        7,
+        2
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        5,
+        6,
+        7,
+        5
+      ],
+      "even": [
+        4,
+        6,
+        7,
+        5
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        5,
+        6,
+        7,
+        5
+      ],
+      "even": [
+        5,
+        5,
+        7,
+        5
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        5,
+        6,
+        7,
+        5
+      ],
+      "even": [
+        5,
+        6,
+        7,
+        4
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        6,
+        5,
+        6,
+        2
+      ],
+      "even": [
+        5,
+        5,
+        6,
+        2
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        6,
+        5,
+        6,
+        2
+      ],
+      "even": [
+        6,
+        4,
+        6,
+        2
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        6,
+        5,
+        6,
+        2
+      ],
+      "even": [
+        6,
+        5,
+        5,
+        2
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        6,
+        5,
+        6,
+        2
+      ],
+      "even": [
+        6,
+        5,
+        6,
+        3
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        6,
+        5,
+        6,
+        2
+      ],
+      "even": [
+        6,
+        5,
+        7,
+        2
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        6,
+        5,
+        6,
+        4
+      ],
+      "even": [
+        5,
+        5,
+        6,
+        4
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        6,
+        5,
+        6,
+        4
+      ],
+      "even": [
+        6,
+        4,
+        6,
+        4
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        6,
+        5,
+        6,
+        4
+      ],
+      "even": [
+        6,
+        5,
+        5,
+        4
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        6,
+        5,
+        6,
+        4
+      ],
+      "even": [
+        6,
+        5,
+        6,
+        3
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        6,
+        5,
+        6,
+        4
+      ],
+      "even": [
+        6,
+        5,
+        7,
+        4
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        7,
+        5,
+        6,
+        3
+      ],
+      "even": [
+        6,
+        5,
+        6,
+        3
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        7,
+        5,
+        6,
+        3
+      ],
+      "even": [
+        7,
+        4,
+        6,
+        3
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        7,
+        5,
+        6,
+        3
+      ],
+      "even": [
+        7,
+        5,
+        5,
+        3
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        7,
+        5,
+        6,
+        3
+      ],
+      "even": [
+        7,
+        5,
+        7,
+        3
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        7,
+        6,
+        5,
+        3
+      ],
+      "even": [
+        6,
+        6,
+        5,
+        3
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        7,
+        6,
+        5,
+        3
+      ],
+      "even": [
+        7,
+        5,
+        5,
+        3
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        7,
+        6,
+        7,
+        3
+      ],
+      "even": [
+        6,
+        6,
+        7,
+        3
+      ],
+      "sign": 1,
+      "phase": 0
+    },
+    {
+      "o": [
+        7,
+        6,
+        7,
+        3
+      ],
+      "even": [
+        7,
+        5,
+        7,
+        3
+      ],
+      "sign": 1,
+      "phase": 0
+    }
+  ],
+  "all6_ternary_leaf_bags": [
+    [
+      [
+        3,
+        4,
+        6,
+        3
+      ],
+      [
+        [
+          3,
+          4,
+          5,
+          3
+        ],
+        [
+          3,
+          4,
+          7,
+          3
+        ],
+        [
+          3,
+          5,
+          6,
+          3
+        ]
+      ]
+    ],
+    [
+      [
+        5,
+        4,
+        6,
+        1
+      ],
+      [
+        [
+          5,
+          4,
+          5,
+          1
+        ],
+        [
+          5,
+          4,
+          7,
+          1
+        ],
+        [
+          5,
+          5,
+          6,
+          1
+        ]
+      ]
+    ],
+    [
+      [
+        5,
+        4,
+        6,
+        5
+      ],
+      [
+        [
+          5,
+          4,
+          5,
+          5
+        ],
+        [
+          5,
+          4,
+          7,
+          5
+        ],
+        [
+          5,
+          5,
+          6,
+          5
+        ]
+      ]
+    ],
+    [
+      [
+        5,
+        6,
+        6,
+        1
+      ],
+      [
+        [
+          5,
+          5,
+          6,
+          1
+        ],
+        [
+          5,
+          6,
+          5,
+          1
+        ],
+        [
+          5,
+          6,
+          7,
+          1
+        ]
+      ]
+    ],
+    [
+      [
+        5,
+        6,
+        6,
+        5
+      ],
+      [
+        [
+          5,
+          5,
+          6,
+          5
+        ],
+        [
+          5,
+          6,
+          5,
+          5
+        ],
+        [
+          5,
+          6,
+          7,
+          5
+        ]
+      ]
+    ],
+    [
+      [
+        7,
+        6,
+        6,
+        3
+      ],
+      [
+        [
+          7,
+          5,
+          6,
+          3
+        ],
+        [
+          7,
+          6,
+          5,
+          3
+        ],
+        [
+          7,
+          6,
+          7,
+          3
+        ]
+      ]
+    ]
+  ],
+  "single_marked_ternary_fixture": {
+    "auxiliary_even": [
+      5,
+      4,
+      6,
+      5
+    ],
+    "free_odd": [
+      [
+        5,
+        4,
+        5,
+        5
+      ],
+      [
+        5,
+        4,
+        7,
+        5
+      ],
+      [
+        5,
+        5,
+        6,
+        5
+      ]
+    ],
+    "response_marks": 11,
+    "actual_incident_F": 13
+  },
+  "outer_not_integrated": true
+}

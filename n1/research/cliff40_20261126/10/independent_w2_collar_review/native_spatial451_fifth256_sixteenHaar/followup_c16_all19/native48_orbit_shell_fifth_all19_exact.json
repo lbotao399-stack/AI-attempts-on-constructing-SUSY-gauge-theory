@@ -1,0 +1,42 @@
+{
+  "source_marks": 19,
+  "full20_log_ss": [
+    -10.157022747638,
+    -10.157022742612
+  ],
+  "full20_log_kss": [
+    -13.299520568484,
+    -13.299499964076
+  ],
+  "full20_log_k": [
+    484.187882251725,
+    484.187882270387
+  ],
+  "raw_centred_composition_diagnostic_log_kss": {
+    "site_diagonal": [
+      -12.618342701715,
+      -12.618342159065
+    ],
+    "between_sites": [
+      -1.7540378e-05,
+      -1.7540377e-05
+    ],
+    "tag_diagonal": [
+      -0.684823914696,
+      -0.684823891831
+    ],
+    "site_tag_cross": [
+      0.003673607683,
+      0.003673607819
+    ]
+  },
+  "per_channel_uncertainty_relative_to_Z": [
+    1.00112e-13,
+    4.97936e-13,
+    2.3531554880000007e-09,
+    8.619413940128002e-06
+  ],
+  "independent_153_degree4_rule_all_directed_raw_intervals_overlap": true,
+  "isolated_real_tag_agrees_with_prior_129_rule": true,
+  "fixed_other_components_and_orbit_uncomputed": true
+}

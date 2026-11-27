@@ -1,0 +1,7 @@
+residual 20279/11399736556781568 matrix projected inverse error 3.8143023514149193e-07
+strict root, leaf and spatial common-lift certificate verify_c15_star_projected_green.py
+residual 611/356241767399424 matrix projected inverse error 3.677560016512871e-07
+strict root, leaf and spatial common-lift certificate verify_c15_star_projected_green0.py
+cross [0.02500763928865237, 0.0783577824960059, 0.07900955838440606, 0.06827705631176396, 0.06645986097019087, 0.056564611256454754, 0.055602782847109865] TS 0.42917350290114925
+all color sum bounds root/leaf/spatial max/sum 0.12498893452753763 0.1065716681117563 0.10153710122573174 27.583440277383232
+PASS exactly maximal three-spatial-axis clean intercell 354; .0096<p<.985; at least 329 chords on >99.64%

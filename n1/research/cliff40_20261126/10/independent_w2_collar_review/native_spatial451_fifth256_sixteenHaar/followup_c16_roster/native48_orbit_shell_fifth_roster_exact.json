@@ -1,0 +1,236 @@
+{
+  "components": [
+    {
+      "id": 0,
+      "first_site": [
+        0,
+        9,
+        6,
+        2
+      ],
+      "marks": 0,
+      "old_joint_log_kss": [
+        0,
+        0
+      ],
+      "new_joint_log_kss": [
+        0,
+        0
+      ],
+      "mixed_difference": [
+        0,
+        0
+      ],
+      "exact_zero_from_raw_native_phase_scan": true
+    },
+    {
+      "id": 1,
+      "first_site": [
+        0,
+        11,
+        6,
+        2
+      ],
+      "marks": 0,
+      "old_joint_log_kss": [
+        0,
+        0
+      ],
+      "new_joint_log_kss": [
+        0,
+        0
+      ],
+      "mixed_difference": [
+        0,
+        0
+      ],
+      "exact_zero_from_raw_native_phase_scan": true
+    },
+    {
+      "id": 2,
+      "first_site": [
+        1,
+        6,
+        5,
+        3
+      ],
+      "marks": 3,
+      "old_joint_log_kss": [
+        -2.860101462595,
+        -2.860081265795
+      ],
+      "new_joint_log_kss": [
+        -2.860154210047,
+        -2.860134044118
+      ],
+      "mixed_difference": [
+        -7.2944251e-05,
+        -3.2581523e-05
+      ],
+      "independent_153_degree4_raw_overlap": true,
+      "run_hashes_n145_n153_new_old": [
+        [
+          "aaaa94167cf4a73e887c97ab37c7a0f708b89d6b0c30826c69d2290630ba8866",
+          "8fb17be2823ce86685325db990fabdcb3ba786ac15f5427ace1511a884c66941"
+        ],
+        [
+          "6d57ac0bd25c7493c95ac95d6c6ddd545cc9c866efe1c85263d1f50bb0bfa7d6",
+          "80d07434859dea87f125f431ef4249199b8ffd3c07a54da7dead815ec02f74a0"
+        ]
+      ]
+    },
+    {
+      "id": 3,
+      "first_site": [
+        3,
+        4,
+        5,
+        3
+      ],
+      "marks": 19,
+      "old_joint_log_kss": [
+        -13.438075852033,
+        -13.438055193498
+      ],
+      "new_joint_log_kss": [
+        -13.299520568634,
+        -13.299499963949
+      ],
+      "mixed_difference": [
+        0.138534624864,
+        0.138575888083
+      ],
+      "independent_153_degree4_raw_overlap": true,
+      "run_hashes_n145_n153_new_old": [
+        [
+          "a19dd1aaaf414bbeb7ccd4e1dad4801deaa18c4b54e6b208064bb6aef873c59d",
+          "6864b660c9fd5e80bd7e20f40b0d574d9c17186e54b88288a05e6e52de4f2a95"
+        ],
+        [
+          "ddb5e6ae26a3fdb6e5dea8e8c2e49a72a3488412ea57c0313535660be2527266",
+          "83427a01da09c0a187d06b943e61b33c56c7bd174b0140ff6f3dd14a4d8e6dc0"
+        ]
+      ]
+    },
+    {
+      "id": 4,
+      "first_site": [
+        5,
+        2,
+        5,
+        3
+      ],
+      "marks": 1,
+      "old_joint_log_kss": [
+        -0.868434461217,
+        -0.868414225537
+      ],
+      "new_joint_log_kss": [
+        -0.869441687631,
+        -0.869421482815
+      ],
+      "mixed_difference": [
+        -0.001027462094,
+        -0.000987021598
+      ],
+      "independent_153_degree4_raw_overlap": true,
+      "run_hashes_n145_n153_new_old": [
+        [
+          "49e1a0989040d97af7c88db1386ca4ec37c5c0d236f2f33bfb4c3e89abd77dc1",
+          "d046446ae60e8d9bb82747a575482c52e1e42087a554c4b8e41fdaae85978a77"
+        ],
+        [
+          "c80bae02781ad81c3bbd1fc062e7813e93fbb5a9277a2e0b3de2f9bcc6ab7d1e",
+          "129117acab2daf153dc2172c29f8735e864ecae9a3ecd9e3244d5edfcde8aeea"
+        ]
+      ]
+    },
+    {
+      "id": 5,
+      "first_site": [
+        7,
+        0,
+        5,
+        3
+      ],
+      "marks": 0,
+      "old_joint_log_kss": [
+        0,
+        0
+      ],
+      "new_joint_log_kss": [
+        0,
+        0
+      ],
+      "mixed_difference": [
+        0,
+        0
+      ],
+      "exact_zero_from_raw_native_phase_scan": true
+    },
+    {
+      "id": 6,
+      "first_site": [
+        9,
+        14,
+        5,
+        3
+      ],
+      "marks": 0,
+      "old_joint_log_kss": [
+        0,
+        0
+      ],
+      "new_joint_log_kss": [
+        0,
+        0
+      ],
+      "mixed_difference": [
+        0,
+        0
+      ],
+      "exact_zero_from_raw_native_phase_scan": true
+    },
+    {
+      "id": 7,
+      "first_site": [
+        11,
+        12,
+        5,
+        3
+      ],
+      "marks": 0,
+      "old_joint_log_kss": [
+        0,
+        0
+      ],
+      "new_joint_log_kss": [
+        0,
+        0
+      ],
+      "mixed_difference": [
+        0,
+        0
+      ],
+      "exact_zero_from_raw_native_phase_scan": true
+    }
+  ],
+  "fifth_color_increment_global_log_kss": [
+    0.13743421852,
+    0.137556284961
+  ],
+  "all256_vs_all_pinned_log_kss": [
+    3.14350664622,
+    3.143687309161
+  ],
+  "partial256_full79_log_kss": [
+    -59.72542817028,
+    -59.725247507239
+  ],
+  "prior_224_receipt_sha256": "a15b0ca63830aa63c817e8b0fe9e9a1c39a2dc521665fddb06602e89c4a1f1ba",
+  "selected_spins": 256,
+  "unchanged_96_singletons_cancel_exactly": true,
+  "C1_Haar": 1504,
+  "original_exterior_marks": 79,
+  "other_exterior_spins_pinned": true
+}

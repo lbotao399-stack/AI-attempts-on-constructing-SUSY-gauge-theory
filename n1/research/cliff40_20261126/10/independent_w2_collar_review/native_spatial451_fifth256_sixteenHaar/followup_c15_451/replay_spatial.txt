@@ -1,0 +1,8 @@
+residual 20279/11399736556781568 matrix projected inverse error 4.308748952524261e-07
+strict root, leaf and spatial common-lift certificate verify_c15_star_projected_green.py
+residual 611/356241767399424 matrix projected inverse error 4.154280759394169e-07
+strict root, leaf and spatial common-lift certificate verify_c15_star_projected_green0.py
+cross [0.03192313461474879, 0.08123335415436923, 0.09328741615170184, 0.08775871228133365, 0.09209426565209906, 0.08244208512767255, 0.10409965816504592] TS 0.5726470800141518
+all color sum bounds root/leaf/spatial max/sum 0.13189372786647344 0.13165106590523554 0.15049366100348469 54.01198552460469
+actual TS root/base/local and row max 0.33671062190877504 0.23611071260410282 0.018669380029667365 0.15049366100348469
+PASS actual 451 physical releases with 162 coupled groups at same native positive weight: .0119<p<.981
