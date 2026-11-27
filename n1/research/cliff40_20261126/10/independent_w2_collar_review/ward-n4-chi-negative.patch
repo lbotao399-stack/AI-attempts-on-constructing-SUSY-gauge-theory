@@ -1,0 +1,39 @@
+--- ward_n4_chi_exact.py
++++ ward_n4_chi_negative.py
+@@ -9,7 +9,7 @@
+ R=S.Rational
+ Z=S.I
+ idq=tuple(map(R,(1,0,0,0)))
+-N=4; m=R(1); geo=geometry(N); xyz,pos,neg=geo
++N=4; m=R(-1,768); geo=geometry(N); xyz,pos,neg=geo
+ gam=[S.Matrix(g.tolist()).applyfunc(S.nsimplify) for g in GAMMA]
+ g2=[gam[a]*gam[b] for a,b in PLANES]
+ I4=S.eye(4);I3=S.eye(3); I12=S.eye(12)
+@@ -129,15 +129,15 @@
+     fixed={(0,1): (R(12,13),R(5,13),0,0),(0,2):(R(15,17),0,R(8,17),0),
+          (dest,1):(R(3,5),0,0,R(4,5)),(int(pos[dest,0]),2):(R(4,5),R(3,5),0,0)}
+     hz=initial(4,np.random.default_rng(0),False)
+-    f0=measure(hz,geo,1.0)
++    f0=measure(hz,geo,float(m))
+     out=[]
+-    for t in (R(0),R(1,2),R(2,3)):
++    for t in (R(0),R(1,19)):
+         den=1+t*t;q=((1-t*t)/den,2*t/den,0,0)
+         u=dict(fixed);u[0,0]=q
+         P,chi,k,active=measure_exact(free,u)
+         w=hz.copy()
+         for (x,mu),v in u.items():w[x,mu]=list(map(float,v))
+-        ft=measure(w,geo,1.0)
++        ft=measure(w,geo,float(m))
+         chi0=ft["channels"][2][0][0]
+         assert abs(float(chi)-chi0)<2e-14
+         assert abs(math.log(float(P))-(ft["log_abs_pf"]-f0["log_abs_pf"]))<2e-10
+@@ -145,7 +145,7 @@
+         print("verified",t,"k",k,"chi_err",abs(float(chi)-chi0),flush=True)
+     p0=R(out[0]["P_over_free_P"])
+     for r in out:r["weighted_over_reference_P"]=str(R(r["weighted"])/p0)
+-    with open("ward-n4-chi-exact-receipt.json","w") as outp:json.dump(dict(N=4,t=1,m=1,free_exact_sites=256,rows=out),outp,indent=2)
++    with open("ward-n4-chi-exact-receipt.json","w") as outp:json.dump(dict(N=4,t=1,m=str(m),free_exact_sites=256,rows=out),outp,indent=2)
+     print("exact points",len(out),"seconds",round(time.monotonic()-tic,2))
+ 
+ if __name__=="__main__":main()
