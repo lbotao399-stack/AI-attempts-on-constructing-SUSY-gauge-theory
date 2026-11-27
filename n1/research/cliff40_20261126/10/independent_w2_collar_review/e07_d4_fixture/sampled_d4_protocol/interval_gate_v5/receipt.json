@@ -1,0 +1,122 @@
+{
+  "safe": {
+    "status": "SAFE_REGULAR",
+    "phase_sign": 1,
+    "bound": "2",
+    "method": "border_interval",
+    "tail": [
+      [
+        "1/4",
+        "1/2"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    "residual": "0",
+    "A_inv_bound": "1/2",
+    "inverse_bound": "13/2"
+  },
+  "zero": {
+    "status": "CERTIFIED_CORANK2",
+    "phase_sign": null,
+    "bound": "2",
+    "method": "border_interval",
+    "tail": [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    "residual": "0",
+    "A_inv_bound": "1/2",
+    "inverse_bound": null
+  },
+  "unknown_tail": {
+    "status": "BOUNDED_UNKNOWN",
+    "phase_sign": null,
+    "bound": "2",
+    "method": "border_interval",
+    "tail": [
+      [
+        "-1/100",
+        "1/100"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    "residual": "0",
+    "A_inv_bound": "1/2",
+    "inverse_bound": null
+  },
+  "unknown_chart": {
+    "status": "BOUNDED_UNKNOWN",
+    "bound": "2",
+    "phase_sign": null,
+    "method": "matching_bound"
+  },
+  "complex_orientation": {
+    "status": "SAFE_REGULAR",
+    "phase_sign": 1,
+    "bound": "2",
+    "method": "border_interval",
+    "tail": [
+      [
+        "1",
+        "1"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    "residual": "0",
+    "A_inv_bound": "1/2",
+    "inverse_bound": "3/2"
+  },
+  "nontrivial_residual": {
+    "status": "SAFE_REGULAR",
+    "phase_sign": 1,
+    "bound": "201/100",
+    "method": "border_interval",
+    "tail": [
+      [
+        "197/796",
+        "100/199"
+      ],
+      [
+        "-1/398",
+        "1/398"
+      ]
+    ],
+    "residual": "1/200",
+    "A_inv_bound": "100/199",
+    "inverse_bound": "258898/39203"
+  },
+  "positive_but_illconditioned": {
+    "status": "BOUNDED_UNKNOWN",
+    "phase_sign": 1,
+    "bound": "2",
+    "method": "border_interval",
+    "tail": [
+      [
+        "1/10000000",
+        "1/10000000"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    "residual": "0",
+    "A_inv_bound": "1/2",
+    "inverse_bound": "30000001/2"
+  }
+}

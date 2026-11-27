@@ -1,0 +1,2 @@
+PASS exact sign, split equality, zero-edge, degenerate cluster, signed division, rotation, grade bound
+neutral: (Fraction(81640, 166611), Fraction(84860, 166389)) charged: (Fraction(37240, 161061), Fraction(5780, 22977))
