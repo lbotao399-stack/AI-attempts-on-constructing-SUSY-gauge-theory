@@ -1,0 +1,29 @@
+{
+  "N": 64,
+  "unfrustrated": {
+    "norm_exact_positive": true,
+    "unorm_D": [
+      1.0300710822875188e-12,
+      3.295586481074901e-10
+    ],
+    "marked_exact_positive": true,
+    "unorm_mark": [
+      6.640461324315123e-13,
+      3.052590404018955e-10
+    ]
+  },
+  "frustrated": {
+    "norm_exact_positive": true,
+    "unorm_D": [
+      5.733946722850744e-19,
+      1.3830075858275524e-16
+    ],
+    "marked_exact_positive": true,
+    "unorm_mark": [
+      3.5273120234525025e-19,
+      1.2281457210123454e-16
+    ]
+  },
+  "exact_mark_ratio_lower": "5000",
+  "scope": "exact rational cell sums; floats only displayed endpoints, no full Ward claim"
+}

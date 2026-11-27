@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "beta": 8,
+  "hopping_interval": [
+    "1/5",
+    "3/10"
+  ],
+  "D": "10^4000000",
+  "signed_BB_floor": "D^-69/1080",
+  "negative_log10_exponent": 276000000,
+  "absolute_law_margin": false,
+  "finite_gauge_mark_samples": 0
+}
