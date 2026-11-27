@@ -1,0 +1,14 @@
+actual source leaves and twelve exact parallel pairs built 4.38 secs; order (0, 6, 10, 2, 4, 8, 12, 14)
+bucket 0 cumulative rows 11316496 width 3
+bucket 6 cumulative rows 22632992 width 3
+bucket 10 cumulative rows 33949488 width 3
+bucket 2 cumulative rows 45265984 width 3
+bucket 4 cumulative rows 56582480 width 3
+bucket 8 cumulative rows 56777592 width 3
+bucket 12 cumulative rows 56780956 width 3
+bucket 14 cumulative rows 56781014 width 3
+elapsed(s) 3.74104 rows 56781014
+raw scaled bounds: 1384275788569899 1384275788570278 33209762100619197 33209762100623003
+original terminal plaquette jets: d/dz in (0.01229,0.01230), each mixed pair in (.00283,.00284)
+W ('1304660095.01586317376241882289514', '1304660095.01634333817607980190323') Wz ('23778816908.43223872242147887229313', '23778816908.44154375659269600167410') score ('18.22606286439255583532676', '18.22606286440639587000617')
+actual 58-class face; 24 retained labels, 40 actually marginalized; no fine-law solve

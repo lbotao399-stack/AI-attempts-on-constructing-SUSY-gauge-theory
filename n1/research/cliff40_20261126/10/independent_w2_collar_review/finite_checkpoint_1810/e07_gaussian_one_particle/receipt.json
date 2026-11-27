@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "direct_Fock_q4_abs_max_error": 2.220446049250486e-16,
+  "native_N6": {
+    "q": 1296,
+    "bare_mass": "0",
+    "deterministic_one_spatial_noncentral_link": true,
+    "clover_f_norm_squared": 1.2800000000000002,
+    "log_F11_prefactor": 4.812853839461155,
+    "quadratic_R_inverse": 0.3356641925456041,
+    "log_positive_f_F11_f": 3.7212097937344937
+  },
+  "scope": "pointwise F11 only; no K integral or thermal ratio",
+  "actual_ABS_sign": false
+}
