@@ -1,0 +1,11 @@
+{
+  "Q": "3481/5184",
+  "thick_Q": 39,
+  "links": 5184,
+  "Wilson_cost_each_unit_q": "33/2",
+  "fixed_section_pure_Wilson_log10_upper_diagnostic": -6870.466221265893,
+  "max_compressed_internal": "4777/3359232",
+  "max_cross_norm_squared": "3481/419904",
+  "Pf_relative_cap_rational": "13823733445/4073682706366464",
+  "Pf_relative_cap_decimal": 3.3934241916769527e-06
+}
