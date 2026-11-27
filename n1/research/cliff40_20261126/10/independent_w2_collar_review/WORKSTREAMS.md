@@ -435,3 +435,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [Native C16 axial-81, B08 transfer pressure, E07 bounded occupation](native-axial81-transfer18-occupation/README.md): independent CPU replays; no formal milestone promotion.
 
 - [C15 native 1691 true intercell folding](native-1691-fold/README.md): isolated strict replay; conditional scope only.
+
+- [E07 true Z four-edge cycle sector](native-e07-four-edge/README.md): exact direct replay, all matter retained, high gauge labels only.

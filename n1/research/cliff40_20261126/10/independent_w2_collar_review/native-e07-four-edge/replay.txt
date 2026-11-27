@@ -1,0 +1,5 @@
+cd e07; python3 -B -W error check.py; compare independent.out
+08ce4c8f90789e356febba8070d34b424ccd1ff84454f37450a1cad07f42e697  README.md
+e54ccbc97609811378a47f3ecd7000203925f00b447b3b69e320890cff9915b5  check.py
+e43e64249c24b07ff860e5681cd21679237a2426b23d6a340f70ad26bbc740fc  receipt.json
+e43e64249c24b07ff860e5681cd21679237a2426b23d6a340f70ad26bbc740fc  independent.out
