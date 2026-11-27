@@ -1,0 +1,62 @@
+{
+  "staged_actual_C1_even_elimination_with_all_exterior_odd_explicit": true,
+  "representative_covariates": "B and all remaining C, all exterior odd fixed +e0; all C1=1504 Haar integrated with original couplings",
+  "source_marks": {
+    "integrated_C1_incidence": 41,
+    "explicit_outer_source": 38
+  },
+  "explicit_outer_edge_count": 248704,
+  "log_base_normalizer_exact": {
+    "constant_exponential": 240932,
+    "F_groups_squared_fields": {
+      "64": 1410,
+      "16": 94
+    }
+  },
+  "per_group_gss_sum": {
+    "64": -408,
+    "16": -30
+  },
+  "explicit_log_s2_and_s2k": -34,
+  "conditional_six_normalized": [
+    [
+      1.0,
+      1.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      -28.6792686084,
+      -28.6792686083
+    ],
+    [
+      250420.5591213385,
+      250420.5591213386
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      -7181909.914557201,
+      -7181909.9145572
+    ]
+  ],
+  "physical_log_jets": {
+    "k": [
+      250420.5591213385,
+      250420.5591213386
+    ],
+    "ss": [
+      -57.3585372167,
+      -57.3585372166
+    ],
+    "mixed": [
+      -62.8689348165,
+      -62.8689348164
+    ]
+  },
+  "does_not_integrate_odd_or_beyond_C1": true
+}

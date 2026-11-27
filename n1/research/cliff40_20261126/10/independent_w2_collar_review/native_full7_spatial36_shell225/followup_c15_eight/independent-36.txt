@@ -1,0 +1,5 @@
+residual 355/211106232532992 matrix projected inverse error 1.2686754455492692e-07
+verified augmented 344×344 native spin Green and all forty-three traces 1
+residual 611/356241767399424 matrix projected inverse error 1.2939563021063805e-07
+verified augmented 344×344 native spin Green and all forty-three traces -1
+PASS actual 36 free links; .123<p<.828; at least 33 physical plaquettes on >98.2%

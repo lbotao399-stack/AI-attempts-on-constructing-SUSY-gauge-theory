@@ -1,0 +1,7 @@
+residual 18475/11399736556781568 matrix projected inverse error 7.078674667703107e-08
+PASS exact compressed Wilson lift norm <2/5
+verified augmented 120×120 native spin Green and all fifteen traces 1
+residual 1519/949978046398464 matrix projected inverse error 6.984036906245858e-08
+PASS exact compressed Wilson lift norm <2/5
+verified augmented 120×120 native spin Green and all fifteen traces -1
+PASS actual eight free links, shared projected lift, .169<p<.769, at least seven physical plaquettes on >97.5%

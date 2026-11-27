@@ -1,0 +1,1 @@
+{"actual_lowest_K_gt": 0.2, "actual_signed_F13_normalized_gt": 0.19, "actual_uniform_same_slice_sixth_power_gain_gt": 1.09, "actual_odd_sector_block_G1_coefficient_gt": 2.9, "actual_missing_matched_Z_over_m0_power6_threshold_sufficient": "3.16e160"}
