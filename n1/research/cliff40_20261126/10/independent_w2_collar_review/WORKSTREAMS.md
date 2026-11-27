@@ -417,3 +417,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [Native opposite neighborhoods and strict negative matched pair](native_nine_link_open_pair/README.md): source normalization, independent native tightened t2, and physical pairing with actual Wilson/Pf.
 
 - [Enlarged physical matched exterior radius](native_enlarged_paired_radius/README.md): complete positive q24 means and actual sparse cofactor shrink the two drift terms without changing true physical weights.
+
+- [Native anisotropic pair, 522 lift, loop and normalized tail](native_anisotropic522_axloop_20tail/README.md): real quiet support and phase checks, broader native C15/B08, noncentral native C16, and actual-Z E07 angular tail.
