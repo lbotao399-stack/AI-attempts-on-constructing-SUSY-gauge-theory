@@ -1,0 +1,1 @@
+PASS exact raw-quotient/connected score equality; contact -21/20 linked 381/200 total 171/200
