@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "fixed_Ns": 6,
+  "distinct_leaf_supports": 12,
+  "probe_norm_squared": "486",
+  "coefficient": "243/8388608",
+  "scope": "geometry and exact leading coefficient; no measure run"
+}

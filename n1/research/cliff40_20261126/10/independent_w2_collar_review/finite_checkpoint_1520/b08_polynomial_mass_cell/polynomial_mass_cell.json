@@ -1,0 +1,7 @@
+{
+  "max_signed_mark_degree": 7776,
+  "max_ward_determinant_degree": 15552,
+  "Wilson_weight_uniform_error_upper": "10^-49996",
+  "Ward_polynomial_uniform_error_upper": "10^-39871",
+  "gate_controls": "1 strict accept, 2 abstentions; no integrated native coefficients"
+}
