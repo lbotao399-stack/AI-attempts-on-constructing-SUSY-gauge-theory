@@ -218,3 +218,11 @@ evidence. No GPU or new ensemble in the checked products.
 
 No formal acceptance or merge; A=40, E=50.5. Original YM comparator still
 needs native same-version endpoint receipts.
+
+### 2026-11-27 15:15 UTC+08:00 — native signed moments, frozen qualification and literal E07 source
+Compared to the 14:15 report db7139bd, 11 research/evidence commits and 105 changed paths (38 Python) through 76e948dc, before this index entry. Six research lines renewed; no #160 merge or branch deletion. Main separately added a monograph PDF (4bb0851f), not a proof gate clearance or a #160 merge.
+
+- B08: Certified original negative open fixed-field support and opposite fixed-field D limits; these do not imply ensemble signs. Actual raw beta8 N6 near-zero signed normalization exceeds 1−2×10^-484 and all 18 native signed-to-absolute mean errors are below 2.825×10^-484 in the stated cap. The historical matched eight chains were descriptive only; exact original finite-field crossing yields infinite raw importance weight second moment. Stop extrapolating legacy weights. Fresh direct sampler and short qualifier frozen; no native chain launched. Whole-cell conditional radius 4.8×10^-26 is a rigorous but impractical bound assuming a separately certified D center.
+- C14–16: distinguish the positive vacuum spatial model from AP full trace; record explicit same-law one-edge cache/normalization and score support controls only. No original Calendar graph tail gap or transport.
+- E07: Independent audit validates strictly positive signed integrated midpoint BB for the pinned finite AP model, not a bound uniform in mass/regulator. The literal D4 insertion instead uses a three-step marked transfer. The original curvature replay has B=0 yet J2=4/5 and J3=0. D4 and the full Ward determinant do not inherit midpoint sign; no extracted positive lower magnitude.
+- Rubric v1.0: Wilson review-open accepted 40/100, exploration 50.5/100, no delta this hour. Main-only max 21 across routes. Remaining hard gates: actual same-law D and D4×B with quantitative certified margins, whole-cell and fixed-output/scaling binding. Next 6 lanes continue without claiming an uninterrupted runtime.
