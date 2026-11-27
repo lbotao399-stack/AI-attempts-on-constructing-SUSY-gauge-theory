@@ -1,0 +1,11 @@
+From this packet root:
+python -I -B -W error e07_band/check.py ../native_seams_2547/legacy/ward_sample.py | diff -u e07_band/receipt.json -
+python3 -I -B -W error e07_band/cut_patterns.py | diff -u e07_band/cut_patterns_receipt.json -
+(cd b08_l75 && python3 -I -B -W error check.py | diff -u check.json - && python3 -I -B -W error receiver_L75.py --pins pins | diff -u receiver.json -)
+python3 -I -B -W error b08_holes/check.py | diff -u b08_holes/check.json -
+python3 -I -B -W error c15_finite/verify_c15_native_root_finite_angle.py | diff -u c15_finite/replayed.txt -
+(cd c16_rank; PYTHONPATH=../../weighted_native_2555/c16_arcs python3 -B -W error native48_ladder_radial_rank.py | diff -u native48_ladder_radial_rank.json -; python3 -I -B -W error native48_ladder_radial_factor_replay.py | diff -u native48_ladder_radial_factor_replay.json -)
+In a Python environment with NumPy/SciPy, run the native conditional passes:
+(cd c14_pair; for t in 1 2; do OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -B -W error e07_seam_nonaxial_pair.py ../../native_seams_2547/legacy 200 0 "$t"; done)
+(cd b08_frozen; for m in 0 -1/20155392 1/20155392; do B08_M="$m" OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -B -W error frozen.py; done)
+Scientific conclusion files report directed interval tolerances rather than floating last-bit equality. Local-machine path references have been made portable; the exact screened arithmetic is unchanged.

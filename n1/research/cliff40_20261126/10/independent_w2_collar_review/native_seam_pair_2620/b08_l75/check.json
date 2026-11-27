@@ -1,0 +1,43 @@
+{
+  "delta_hi_required": 3.9632896648566165e-23,
+  "character_rows": {
+    "70": {
+      "delta_char": 2.8125942764516217e-18,
+      "leftover": -2.812554643554973e-18
+    },
+    "71": {
+      "delta_char": 1.6065679356883285e-19,
+      "leftover": -1.6061716067218428e-19
+    },
+    "72": {
+      "delta_char": 9.047642864607024e-21,
+      "leftover": -9.008009967958458e-21
+    },
+    "73": {
+      "delta_char": 5.024607292451144e-22,
+      "leftover": -4.6282783259654815e-22
+    },
+    "74": {
+      "delta_char": 2.752217327757023e-23,
+      "leftover": 1.2110723370995938e-23
+    },
+    "75": {
+      "delta_char": 1.4871630472792332e-24,
+      "leftover": 3.814573360128693e-23
+    },
+    "76": {
+      "delta_char": 7.928825542568707e-26,
+      "leftover": 3.955360839314048e-23
+    },
+    "77": {
+      "delta_char": 4.1716764426435424e-27,
+      "leftover": 3.962872497212352e-23
+    }
+  },
+  "L75_projected_delta_hi": 3.7487163047279234e-23,
+  "L75_projected_mixed_derivative_hi": 2.4313830729591843e-08,
+  "r": "1/4",
+  "inverse_degree": 135,
+  "inverse_action_residual_upper": 1.718046091552845e-13,
+  "native_tail_or_action_measured": false
+}

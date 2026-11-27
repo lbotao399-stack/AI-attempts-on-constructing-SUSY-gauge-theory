@@ -1,0 +1,48 @@
+{
+  "physical_N": 36,
+  "no_sample": true,
+  "relative_to_kept_matrix_element_only": true,
+  "original_source_Gram_closed": false,
+  "sectors": {
+    "(0, 0, 0)": {
+      "far_link_count": 139968,
+      "CAR_pair_square": "209952",
+      "lower_leakage_over_kept_diagonal_display": 352.06600787140525
+    },
+    "(0, 0, 1)": {
+      "far_link_count": 139932,
+      "CAR_pair_square": "209898",
+      "lower_leakage_over_kept_diagonal_display": 352.02072898138823
+    },
+    "(0, 1, 0)": {
+      "far_link_count": 139932,
+      "CAR_pair_square": "209898",
+      "lower_leakage_over_kept_diagonal_display": 352.02072898138823
+    },
+    "(0, 1, 1)": {
+      "far_link_count": 139896,
+      "CAR_pair_square": "209844",
+      "lower_leakage_over_kept_diagonal_display": 351.97544426659596
+    },
+    "(1, 0, 0)": {
+      "far_link_count": 139932,
+      "CAR_pair_square": "209898",
+      "lower_leakage_over_kept_diagonal_display": 352.02072898138823
+    },
+    "(1, 0, 1)": {
+      "far_link_count": 139896,
+      "CAR_pair_square": "209844",
+      "lower_leakage_over_kept_diagonal_display": 351.97544426659596
+    },
+    "(1, 1, 0)": {
+      "far_link_count": 139896,
+      "CAR_pair_square": "209844",
+      "lower_leakage_over_kept_diagonal_display": 351.97544426659596
+    },
+    "(1, 1, 1)": {
+      "far_link_count": 139860,
+      "CAR_pair_square": "209790",
+      "lower_leakage_over_kept_diagonal_display": 351.93015372477987
+    }
+  }
+}

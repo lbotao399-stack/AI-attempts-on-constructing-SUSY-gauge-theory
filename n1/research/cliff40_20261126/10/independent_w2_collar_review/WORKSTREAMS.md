@@ -379,3 +379,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [Native full center-orbit obstruction and nonaxial seam](center_and_nonaxial_2604/README.md): exact E07 full weighted center orbit does not force pointwise sign; B08 matched source polarization and native norm caps; nonaxial C14 nine coefficient replay (bound straddles zero).
 
 - [Native two-rung coupling, sharpened seams and source reductions](native_coupling_2606/README.md): full actual 18-spin conditional C16 sign and strict difference, C14 nonaxial sign resolved, C15 true root-only K slope, B08 CAR source cap, E07 positive augmented witness. None signs the ensemble.
+
+- [Same-staple opposite signs and true native action tests](native_seam_pair_2620/README.md): C14 matched-density counterexample; true B08 N36 frozen three-mass source; L75 retained block leakage; C16 rank reduction; near-angle C15 and E07 same-law carrier threshold. No ambient score change.

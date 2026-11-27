@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "local_gauss_singlets": 8,
+  "local_even_and_odd": [
+    4,
+    4
+  ],
+  "physical_dimension_J0": "2^648",
+  "physical_parity_dimensions_J0": [
+    "2^647",
+    "2^647"
+  ],
+  "minimum_complex128_vector_bytes_J0": "2^652",
+  "minimum_dense_complex128_operator_bytes_J0": "2^1300",
+  "minimum_physical_dimension_J1": "2^756",
+  "pair_plaquette_overlap_counts": {
+    "4": 648,
+    "1": 7776,
+    "0": 411480
+  },
+  "finite_angular_band_crude_full_link_dimension_upper": 27291738240,
+  "unweighted_true_P0_J_trace_mean": "243*q1^4",
+  "minimum_true_P0_nonvacuum_source_norm_squared": "3*q1^4/4",
+  "sufficient_same_exterior_H_mass_ratio_A": "1e-183",
+  "sufficient_relative_leakage_B_over_A": "1/13824",
+  "actual_thermal_A_B_measured": false
+}

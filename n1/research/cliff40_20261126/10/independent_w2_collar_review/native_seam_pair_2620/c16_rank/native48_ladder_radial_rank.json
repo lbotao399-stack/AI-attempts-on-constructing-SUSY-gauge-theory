@@ -1,0 +1,193 @@
+{
+  "actual_cut_offset": 8,
+  "native_horizontal_star_geometry": [
+    [
+      [
+        12,
+        14,
+        5,
+        3
+      ],
+      [
+        13,
+        13,
+        5,
+        3
+      ],
+      [
+        12,
+        13,
+        5,
+        3
+      ],
+      6
+    ],
+    [
+      [
+        12,
+        14,
+        5,
+        3
+      ],
+      [
+        13,
+        13,
+        5,
+        3
+      ],
+      [
+        13,
+        14,
+        5,
+        3
+      ],
+      6
+    ],
+    [
+      [
+        12,
+        14,
+        7,
+        3
+      ],
+      [
+        13,
+        13,
+        7,
+        3
+      ],
+      [
+        12,
+        13,
+        7,
+        3
+      ],
+      6
+    ],
+    [
+      [
+        12,
+        14,
+        7,
+        3
+      ],
+      [
+        13,
+        13,
+        7,
+        3
+      ],
+      [
+        13,
+        14,
+        7,
+        3
+      ],
+      6
+    ]
+  ],
+  "state_count": 55447,
+  "actual_conditional_other_rings_plus": true,
+  "preserves_native_rungs": true,
+  "strict_projected_reference_k_score_per_link_bound": 64,
+  "reference_whole_score_bound": "1824",
+  "rank_error_tradeoffs": {
+    "1/100": {
+      "N": 15,
+      "radial_ranks": [
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+      ],
+      "effective_cut_rank": 1211,
+      "rail_value_error": 7.479709502543483e-10,
+      "rail_k_error": 3.597051110782759e-08,
+      "coupled_value_error": 4.11375592407517e-09,
+      "coupled_k_error": 3.041116209495018e-07,
+      "mixed_response_error": 0.001917066818250395,
+      "all_13_links_mixed_error": 0.02520937353519171
+    },
+    "1/1000": {
+      "N": 16,
+      "radial_ranks": [
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11
+      ],
+      "effective_cut_rank": 1400,
+      "rail_value_error": 3.1373151524274524e-11,
+      "rail_k_error": 1.5712005597786859e-09,
+      "coupled_value_error": 1.7254879605916403e-10,
+      "coupled_k_error": 1.309918124795052e-08,
+      "mixed_response_error": 8.043895787120864e-05,
+      "all_13_links_mixed_error": 0.0010577655473792838
+    },
+    "1/10000": {
+      "N": 16,
+      "radial_ranks": [
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11
+      ],
+      "effective_cut_rank": 1400,
+      "rail_value_error": 3.1373151524274524e-11,
+      "rail_k_error": 1.5712005597786859e-09,
+      "coupled_value_error": 1.7254879605916403e-10,
+      "coupled_k_error": 1.309918124795052e-08,
+      "mixed_response_error": 8.043895787120864e-05,
+      "all_13_links_mixed_error": 0.0010577655473792838
+    },
+    "1/1000000": {
+      "N": 18,
+      "radial_ranks": [
+        19,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13
+      ],
+      "effective_cut_rank": 1820,
+      "rail_value_error": 4.0343933611487235e-14,
+      "rail_k_error": 2.181227360512153e-12,
+      "coupled_value_error": 2.218870860085806e-13,
+      "coupled_k_error": 1.772890234143049e-11,
+      "mixed_response_error": 1.0351379749180794e-07,
+      "all_13_links_mixed_error": 1.3611866120684071e-06
+    },
+    "1/100000000": {
+      "N": 19,
+      "radial_ranks": [
+        20,
+        19,
+        18,
+        17,
+        16,
+        15,
+        14
+      ],
+      "effective_cut_rank": 2051,
+      "rail_value_error": 1.2494514248904828e-15,
+      "rail_k_error": 7.004395351830019e-14,
+      "coupled_value_error": 6.871841958890297e-15,
+      "coupled_k_error": 5.627661782243786e-13,
+      "mixed_response_error": 3.2069727790364786e-09,
+      "all_13_links_mixed_error": 4.2170905418304766e-08
+    }
+  },
+  "not_contracted": true,
+  "no_physical_sign": true
+}

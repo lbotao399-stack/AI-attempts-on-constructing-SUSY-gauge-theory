@@ -1,0 +1,3 @@
+native t 2.0887785903862848e-17 negative log bound endpoints -3.7953106987318796e-19 -8.919084580949436e-20
+native t 1.8566920803433643e-17 negative log bound endpoints -3.373609509983893e-19 -7.928075183066166e-20
+PASS: exact 64 jets, native normalized curvature bound, two finite-angle Kbar ratios
