@@ -1,6 +1,16 @@
 # Four-dimensional pure supersymmetric Yang–Mills
 
-## Current continuation: complete numerator and source conditioning
+## Current continuation: full kinetic and theta-source bounds
+
+**The accepted theta-zero Wilson score remains 1008/25 = 40.32; requested 40.33 is not established.** The [new reviewed packet](research/cliff40_20261126/15/b08_kinetic_source_control/README.md) proves a smaller complete source majorant at signed mass and an exact, explicitly scoped linear theta-Ward cancellation. Every original field, spinor output, source coefficient and physical kernel remains.
+
+The [full source comparison](research/cliff40_20261126/15/b08_kinetic_source_control/signed_source/full_kinetic_comparison.md) replaces only the negative part of the complete Hermitian kinetic matrix in its auxiliary majorant. The new positive probe is no larger than the previous uniform mass reflection. Its [full trace budget](research/cliff40_20261126/15/b08_kinetic_source_control/kinetic_budget/full_kinetic_reflection_budget.md) is at most 8 exp(2)|m|(1+N sqrt(pi|m|/24))^4, with every thermal walk included. Division by the original signed partition still requires a sufficient bound on the actual critical domain.
+
+The [linear theta-Ward theorem](research/cliff40_20261126/15/b08_kinetic_source_control/linear_ward/gauge_covariant_linear_theta_ward.md) evaluates every degree-one raw-adjoint block coefficient as zero after complete gauge integration with an invariant scalar spectator. It yields complete fixed-physical-test-spinor vanishing on the earlier narrow mass tube and shrinking theta disk. It does not cover gauge-singlet clover dressing, arbitrary spectators, absolute integrand norms or fixed coarse gauge data.
+
+The three proofs have separate internal AI analytic reviews and 146 declared exact grouped finite checks. The original critical-domain, tuning and trajectory gates remain open; no criterion, weight, route status or score changes. [Scope and verification](research/cliff40_20261126/15/b08_kinetic_source_control/scope/continuation_scope_review.md).
+
+## Previous continuation: complete numerator and source conditioning
 
 **The accepted theta-zero Wilson score remains 1008/25 = 40.32. The requested 40.35 is not established.** The [new reviewed packet](research/cliff40_20261126/15/b08_numerator_conditioning/README.md) adds exact complete-current numerator and mass-response coefficients, a constructive determinant calibration, and complete reflected-mass source bounds. Every original field, source degree, clover, thermal sign and independent gauge integration remains.
 

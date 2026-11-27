@@ -504,6 +504,46 @@
         "pull_request": 166,
         "commit": "b488e320a1a0b61d99ebbba9f1a5845a1796a245"
       }
+    },
+    {
+      "commit": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59",
+      "previous_assessment": "3c2b94788222790c91d29f72d5ddf5cd53e147ea",
+      "change_type": "reviewed_bounded_kinetic_source_and_gauge_covariant_theta_evidence",
+      "summary": "The separately reviewed continuation proves a smaller pointwise complete Wilson source majorant using the absolute value of the full Hermitian kinetic part, together with its explicit gauge-uniform heat-trace correction bound. Every kinetic block, original source coefficient and saturated kernel term remains. Original-normalized critical-domain source control is still unproved. A separate exact gauge-covariance argument cancels the linear theta Ward coefficient only for fully integrated raw adjoint block sources with invariant scalar spectators, giving complete physical-test-spinor vanishing on the earlier narrow mass tube and shrinking angle disk. Gauge-singlet clover sources, arbitrary spectators, absolute norms and retained coarse gauge outputs are outside that cancellation statement. No new original atomic gate is complete; all criteria, weights and route records remain. Map1.3.0 Wilson1008/25=40.32 and native25/26 are unchanged. Requested40.33 is not established; general theta remains unassessed.",
+      "route_point_deltas_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        }
+      },
+      "accounting_only_point_deltas_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        }
+      },
+      "completed_route_atoms": [],
+      "previous_current_pr_evidence": {
+        "pull_request": 166,
+        "commit": "f8a66b7bac4860f046683220c4a23f2fb3bf5db2",
+        "state_at_assessment": "open"
+      }
     }
   ],
   "evidence_branches": [
@@ -625,7 +665,7 @@
     },
     {
       "pull_request": 166,
-      "commit": "f8a66b7bac4860f046683220c4a23f2fb3bf5db2",
+      "commit": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59",
       "state_at_assessment": "open"
     },
     {
@@ -8079,6 +8119,86 @@
       "pull_request": 166,
       "kind": "status_note",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a66b7bac4860f046683220c4a23f2fb3bf5db2/n1/research/cliff40_20261126/15/b08_numerator_conditioning/README.md"
+    },
+    {
+      "id": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59:n1/research/cliff40_20261126/15/b08_kinetic_source_control/linear_ward/gauge_covariant_linear_theta_ward.md",
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_source_control/linear_ward/gauge_covariant_linear_theta_ward.md",
+      "commit": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59",
+      "blob_sha": "c2bd1b01a632345703d20075eb4fd88a0f73580e",
+      "availability": "open_pull_request",
+      "pull_request": 166,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7861bf9c3efaf31afcb26b9bf53aa888809d4e59/n1/research/cliff40_20261126/15/b08_kinetic_source_control/linear_ward/gauge_covariant_linear_theta_ward.md"
+    },
+    {
+      "id": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59:n1/research/cliff40_20261126/15/b08_kinetic_source_control/scope/linear_ward_analytic_review.md",
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_source_control/scope/linear_ward_analytic_review.md",
+      "commit": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59",
+      "blob_sha": "8036676211dc4c194b4090dbeccd2a9ed350502a",
+      "availability": "open_pull_request",
+      "pull_request": 166,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7861bf9c3efaf31afcb26b9bf53aa888809d4e59/n1/research/cliff40_20261126/15/b08_kinetic_source_control/scope/linear_ward_analytic_review.md"
+    },
+    {
+      "id": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59:n1/research/cliff40_20261126/15/b08_kinetic_source_control/signed_source/full_kinetic_comparison.md",
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_source_control/signed_source/full_kinetic_comparison.md",
+      "commit": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59",
+      "blob_sha": "53369ce597d1efc9c92486d8e43b3d4755b907f7",
+      "availability": "open_pull_request",
+      "pull_request": 166,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7861bf9c3efaf31afcb26b9bf53aa888809d4e59/n1/research/cliff40_20261126/15/b08_kinetic_source_control/signed_source/full_kinetic_comparison.md"
+    },
+    {
+      "id": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59:n1/research/cliff40_20261126/15/b08_kinetic_source_control/reviews/signed_source_review.md",
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_source_control/reviews/signed_source_review.md",
+      "commit": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59",
+      "blob_sha": "abaec4b14e38138403d24f05c8dbb2ed401a455e",
+      "availability": "open_pull_request",
+      "pull_request": 166,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7861bf9c3efaf31afcb26b9bf53aa888809d4e59/n1/research/cliff40_20261126/15/b08_kinetic_source_control/reviews/signed_source_review.md"
+    },
+    {
+      "id": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59:n1/research/cliff40_20261126/15/b08_kinetic_source_control/kinetic_budget/full_kinetic_reflection_budget.md",
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_source_control/kinetic_budget/full_kinetic_reflection_budget.md",
+      "commit": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59",
+      "blob_sha": "827c6414bbd730e5a1d6b7727d2b5e5f691d445c",
+      "availability": "open_pull_request",
+      "pull_request": 166,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7861bf9c3efaf31afcb26b9bf53aa888809d4e59/n1/research/cliff40_20261126/15/b08_kinetic_source_control/kinetic_budget/full_kinetic_reflection_budget.md"
+    },
+    {
+      "id": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59:n1/research/cliff40_20261126/15/b08_kinetic_source_control/scope/kinetic_budget_analytic_review.md",
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_source_control/scope/kinetic_budget_analytic_review.md",
+      "commit": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59",
+      "blob_sha": "2a9a9bec68d859d7d05357682c33df185adb7b2f",
+      "availability": "open_pull_request",
+      "pull_request": 166,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7861bf9c3efaf31afcb26b9bf53aa888809d4e59/n1/research/cliff40_20261126/15/b08_kinetic_source_control/scope/kinetic_budget_analytic_review.md"
+    },
+    {
+      "id": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59:n1/research/cliff40_20261126/15/b08_kinetic_source_control/scope/continuation_scope_review.md",
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_source_control/scope/continuation_scope_review.md",
+      "commit": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59",
+      "blob_sha": "6479bc270a02c72a76aa979a2876d8de18fecd03",
+      "availability": "open_pull_request",
+      "pull_request": 166,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7861bf9c3efaf31afcb26b9bf53aa888809d4e59/n1/research/cliff40_20261126/15/b08_kinetic_source_control/scope/continuation_scope_review.md"
+    },
+    {
+      "id": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59:n1/research/cliff40_20261126/15/b08_kinetic_source_control/verification_manifest.json",
+      "path": "n1/research/cliff40_20261126/15/b08_kinetic_source_control/verification_manifest.json",
+      "commit": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59",
+      "blob_sha": "e24a1ab7bc72bfcc98fc61ad206b67dceace0f3b",
+      "availability": "open_pull_request",
+      "pull_request": 166,
+      "kind": "exact_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7861bf9c3efaf31afcb26b9bf53aa888809d4e59/n1/research/cliff40_20261126/15/b08_kinetic_source_control/verification_manifest.json"
     }
   ],
   "milestones": [
@@ -10485,6 +10605,46 @@
           "source": "f8a66b7bac4860f046683220c4a23f2fb3bf5db2:n1/research/cliff40_20261126/15/b08_numerator_conditioning/README.md",
           "sections": "Complete proof, explicit hypotheses and limits",
           "scope": "Complete bounded continuation summary with original variables and exact constants; target40.35 not established and all accepted statuses preserved."
+        },
+        {
+          "source": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59:n1/research/cliff40_20261126/15/b08_kinetic_source_control/linear_ward/gauge_covariant_linear_theta_ward.md",
+          "sections": "Complete proof, stated hypotheses and scope boundaries",
+          "scope": "Exact degree-one theta Ward cancellation for fully gauge-integrated raw adjoint block sources with pointwise invariant scalar spectators; complete physical-test-spinor vanishing on the previous narrow mass and shrinking theta domains. Does not cover clover-dressed gauge-singlet currents, arbitrary spectators, absolute norms or fixed coarse gauge data; no theta-zero credit."
+        },
+        {
+          "source": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59:n1/research/cliff40_20261126/15/b08_kinetic_source_control/scope/linear_ward_analytic_review.md",
+          "sections": "Complete proof, stated hypotheses and scope boundaries",
+          "scope": "Distinct internal AI analytic review and read-only replay of all 37 declared exact grouped checks, accepting only the explicit raw-adjoint and complete-gauge-integration scope."
+        },
+        {
+          "source": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59:n1/research/cliff40_20261126/15/b08_kinetic_source_control/signed_source/full_kinetic_comparison.md",
+          "sections": "Complete proof, stated hypotheses and scope boundaries",
+          "scope": "Complete pointwise source norm bounded by the full absolute-Hermitian-kinetic comparison, itself no larger than the prior reflected-mass probe. All source coefficients and kernels retained; the original-normalized critical-domain integral remains unbounded by this theorem."
+        },
+        {
+          "source": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59:n1/research/cliff40_20261126/15/b08_kinetic_source_control/reviews/signed_source_review.md",
+          "sections": "Complete proof, stated hypotheses and scope boundaries",
+          "scope": "Distinct internal AI review of positive orientation, noncommuting source Grams, complete kinetic blocks, all kernels and normalized scope, with 70 exact grouped checks replayed."
+        },
+        {
+          "source": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59:n1/research/cliff40_20261126/15/b08_kinetic_source_control/kinetic_budget/full_kinetic_reflection_budget.md",
+          "sections": "Complete proof, stated hypotheses and scope boundaries",
+          "scope": "Gauge-uniform complete kinetic-reflection trace budget 8 exp(2)|m|(1+N sqrt(pi|m|/24))^4, retaining all thermal walks and spinor/color coordinates. No relative Pfaffian or original physical partition-ratio control follows from the trace alone."
+        },
+        {
+          "source": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59:n1/research/cliff40_20261126/15/b08_kinetic_source_control/scope/kinetic_budget_analytic_review.md",
+          "sections": "Complete proof, stated hypotheses and scope boundaries",
+          "scope": "Distinct internal AI analytic review of the full heat-trace proof and constants, with 39 exact finite checks independently replayed and the normalized-kernel boundary retained."
+        },
+        {
+          "source": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59:n1/research/cliff40_20261126/15/b08_kinetic_source_control/scope/continuation_scope_review.md",
+          "sections": "Complete proof, stated hypotheses and scope boundaries",
+          "scope": "Separate comparison with unchanged original acceptance: no new complete atomic gate and no new subdivision; original Wilson score remains 1008/25=40.32, native25/26, general theta unassessed."
+        },
+        {
+          "source": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59:n1/research/cliff40_20261126/15/b08_kinetic_source_control/verification_manifest.json",
+          "sections": "Complete proof, stated hypotheses and scope boundaries",
+          "scope": "Frozen proof, exact finite certificate, dependency and separately attributed review/replay inventory: 146 declared exact grouped checks. It does not assert arbitrary-volume formal verification or gate closure."
         }
       ],
       "dependencies": [
@@ -10495,7 +10655,8 @@
       "input_notes": [
         "PR166 continuation at ce484408d3e157644ee381843ac26c27d084bafb proves a joint physical complex mass/coupling disk with polynomial radius on the full signed cap, complete all-order current responses, and an electric determinant upper bound by the full-current Wronskian. The original source hierarchy and normalization remain. Exact auxiliary examples show that strict Wronskian and bounded analytic continuation do not supply the missing determinant margin or prevent root exit on the prescribed running family. The distinct reviews accept only this bounded scope. Target 40.4 is not proved; accepted Wilson 40.3 and both native scores 25/26 remain unchanged.",
         "PR166 theta continuation at 53e47dee5a33162463f244271b50302561c5b44d supplies an explicitly declared integer theta extension retaining the complete original fields and sources, its finite Fourier and flat-center/parity identities, a joint zero-free mass/coupling/theta domain and all-source coefficient bounds with polynomial prices on a negative N^-4 mass tube, the full charge-interface Ward term, and conditional transport of a previously supplied original determinant margin. The actual critical domain and an absolute Ward determinant lower anchor remain missing. The new theta family requires its own rough-field locality, anomaly and interacting-continuum assessment. The historical theta-zero map 1.2.0 Wilson assessment is still 403/10 = 40.3, with native scores 25 and 26. Those scores are not an assessment of the enlarged theta family. No new gate or requested 40.35 is established.",
-        "The separately reviewed continuation calculates the complete original Ward numerator and quotient-response highest mass coefficients, proves a fixed-grid and prescribed-measure determinant calibration with an exact factorial improvement, and establishes a pointwise complete reflected-mass source comparison with its original signed normalization cost. Its summed interface-source extension retains the actual hierarchical rows and translated-cube inverse moments. The uniform negative-mass tube is incompatible with the imported visible odd-weight condition on fixed-K0 logarithmic running. No actual tuned-domain inclusion, sufficient critical conditioning, controlled physical residual or interacting trajectory is proved. The calibration leaf was already complete. All criteria, weights and route records remain; map1.3.0 Wilson1008/25=40.32 and native25/26 are unchanged. Target40.35 is not established; general theta remains unassessed."
+        "The separately reviewed continuation calculates the complete original Ward numerator and quotient-response highest mass coefficients, proves a fixed-grid and prescribed-measure determinant calibration with an exact factorial improvement, and establishes a pointwise complete reflected-mass source comparison with its original signed normalization cost. Its summed interface-source extension retains the actual hierarchical rows and translated-cube inverse moments. The uniform negative-mass tube is incompatible with the imported visible odd-weight condition on fixed-K0 logarithmic running. No actual tuned-domain inclusion, sufficient critical conditioning, controlled physical residual or interacting trajectory is proved. The calibration leaf was already complete. All criteria, weights and route records remain; map1.3.0 Wilson1008/25=40.32 and native25/26 are unchanged. Target40.35 is not established; general theta remains unassessed.",
+        "The separately reviewed continuation proves a smaller pointwise complete Wilson source majorant using the absolute value of the full Hermitian kinetic part, together with its explicit gauge-uniform heat-trace correction bound. Every kinetic block, original source coefficient and saturated kernel term remains. Original-normalized critical-domain source control is still unproved. A separate exact gauge-covariance argument cancels the linear theta Ward coefficient only for fully integrated raw adjoint block sources with invariant scalar spectators, giving complete physical-test-spinor vanishing on the earlier narrow mass tube and shrinking angle disk. Gauge-singlet clover sources, arbitrary spectators, absolute norms and retained coarse gauge outputs are outside that cancellation statement. No new original atomic gate is complete; all criteria, weights and route records remain. Map1.3.0 Wilson1008/25=40.32 and native25/26 are unchanged. Requested40.33 is not established; general theta remains unassessed."
       ],
       "current_gap": "The fine native massless measure and strong same-cutoff mass-removal bounds exist; the critical renormalized trajectory and its common local continuum identification remain unproved.",
       "next_action": "Fix one nonperturbative soft-mass renormalization condition and derive its response under the actual joint blocking, retaining the four-gluino terms.",
@@ -11756,6 +11917,46 @@
               "source": "f8a66b7bac4860f046683220c4a23f2fb3bf5db2:n1/research/cliff40_20261126/15/b08_numerator_conditioning/reviews/continuation_scope_review.md",
               "sections": "Complete proof, explicit hypotheses and limits",
               "scope": "Unchanged original-gate assessment: no new complete atomic gate; exact score40.32, native25/26, general theta unassessed. Explicit extensive comparison cost and physical linear-Ward limitation."
+            },
+            {
+              "source": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59:n1/research/cliff40_20261126/15/b08_kinetic_source_control/linear_ward/gauge_covariant_linear_theta_ward.md",
+              "sections": "Complete proof, stated hypotheses and scope boundaries",
+              "scope": "Exact degree-one theta Ward cancellation for fully gauge-integrated raw adjoint block sources with pointwise invariant scalar spectators; complete physical-test-spinor vanishing on the previous narrow mass and shrinking theta domains. Does not cover clover-dressed gauge-singlet currents, arbitrary spectators, absolute norms or fixed coarse gauge data; no theta-zero credit."
+            },
+            {
+              "source": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59:n1/research/cliff40_20261126/15/b08_kinetic_source_control/scope/linear_ward_analytic_review.md",
+              "sections": "Complete proof, stated hypotheses and scope boundaries",
+              "scope": "Distinct internal AI analytic review and read-only replay of all 37 declared exact grouped checks, accepting only the explicit raw-adjoint and complete-gauge-integration scope."
+            },
+            {
+              "source": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59:n1/research/cliff40_20261126/15/b08_kinetic_source_control/signed_source/full_kinetic_comparison.md",
+              "sections": "Complete proof, stated hypotheses and scope boundaries",
+              "scope": "Complete pointwise source norm bounded by the full absolute-Hermitian-kinetic comparison, itself no larger than the prior reflected-mass probe. All source coefficients and kernels retained; the original-normalized critical-domain integral remains unbounded by this theorem."
+            },
+            {
+              "source": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59:n1/research/cliff40_20261126/15/b08_kinetic_source_control/reviews/signed_source_review.md",
+              "sections": "Complete proof, stated hypotheses and scope boundaries",
+              "scope": "Distinct internal AI review of positive orientation, noncommuting source Grams, complete kinetic blocks, all kernels and normalized scope, with 70 exact grouped checks replayed."
+            },
+            {
+              "source": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59:n1/research/cliff40_20261126/15/b08_kinetic_source_control/kinetic_budget/full_kinetic_reflection_budget.md",
+              "sections": "Complete proof, stated hypotheses and scope boundaries",
+              "scope": "Gauge-uniform complete kinetic-reflection trace budget 8 exp(2)|m|(1+N sqrt(pi|m|/24))^4, retaining all thermal walks and spinor/color coordinates. No relative Pfaffian or original physical partition-ratio control follows from the trace alone."
+            },
+            {
+              "source": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59:n1/research/cliff40_20261126/15/b08_kinetic_source_control/scope/kinetic_budget_analytic_review.md",
+              "sections": "Complete proof, stated hypotheses and scope boundaries",
+              "scope": "Distinct internal AI analytic review of the full heat-trace proof and constants, with 39 exact finite checks independently replayed and the normalized-kernel boundary retained."
+            },
+            {
+              "source": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59:n1/research/cliff40_20261126/15/b08_kinetic_source_control/scope/continuation_scope_review.md",
+              "sections": "Complete proof, stated hypotheses and scope boundaries",
+              "scope": "Separate comparison with unchanged original acceptance: no new complete atomic gate and no new subdivision; original Wilson score remains 1008/25=40.32, native25/26, general theta unassessed."
+            },
+            {
+              "source": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59:n1/research/cliff40_20261126/15/b08_kinetic_source_control/verification_manifest.json",
+              "sections": "Complete proof, stated hypotheses and scope boundaries",
+              "scope": "Frozen proof, exact finite certificate, dependency and separately attributed review/replay inventory: 146 declared exact grouped checks. It does not assert arbitrary-volume formal verification or gate closure."
             }
           ]
         }
@@ -15994,6 +16195,36 @@
           "source": "f8a66b7bac4860f046683220c4a23f2fb3bf5db2:n1/research/cliff40_20261126/15/b08_numerator_conditioning/reviews/continuation_scope_review.md",
           "sections": "Complete proof, explicit hypotheses and limits",
           "scope": "Unchanged original-gate assessment: no new complete atomic gate; exact score40.32, native25/26, general theta unassessed. Explicit extensive comparison cost and physical linear-Ward limitation."
+        },
+        {
+          "source": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59:n1/research/cliff40_20261126/15/b08_kinetic_source_control/signed_source/full_kinetic_comparison.md",
+          "sections": "Complete proof, stated hypotheses and scope boundaries",
+          "scope": "Complete pointwise source norm bounded by the full absolute-Hermitian-kinetic comparison, itself no larger than the prior reflected-mass probe. All source coefficients and kernels retained; the original-normalized critical-domain integral remains unbounded by this theorem."
+        },
+        {
+          "source": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59:n1/research/cliff40_20261126/15/b08_kinetic_source_control/reviews/signed_source_review.md",
+          "sections": "Complete proof, stated hypotheses and scope boundaries",
+          "scope": "Distinct internal AI review of positive orientation, noncommuting source Grams, complete kinetic blocks, all kernels and normalized scope, with 70 exact grouped checks replayed."
+        },
+        {
+          "source": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59:n1/research/cliff40_20261126/15/b08_kinetic_source_control/kinetic_budget/full_kinetic_reflection_budget.md",
+          "sections": "Complete proof, stated hypotheses and scope boundaries",
+          "scope": "Gauge-uniform complete kinetic-reflection trace budget 8 exp(2)|m|(1+N sqrt(pi|m|/24))^4, retaining all thermal walks and spinor/color coordinates. No relative Pfaffian or original physical partition-ratio control follows from the trace alone."
+        },
+        {
+          "source": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59:n1/research/cliff40_20261126/15/b08_kinetic_source_control/scope/kinetic_budget_analytic_review.md",
+          "sections": "Complete proof, stated hypotheses and scope boundaries",
+          "scope": "Distinct internal AI analytic review of the full heat-trace proof and constants, with 39 exact finite checks independently replayed and the normalized-kernel boundary retained."
+        },
+        {
+          "source": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59:n1/research/cliff40_20261126/15/b08_kinetic_source_control/scope/continuation_scope_review.md",
+          "sections": "Complete proof, stated hypotheses and scope boundaries",
+          "scope": "Separate comparison with unchanged original acceptance: no new complete atomic gate and no new subdivision; original Wilson score remains 1008/25=40.32, native25/26, general theta unassessed."
+        },
+        {
+          "source": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59:n1/research/cliff40_20261126/15/b08_kinetic_source_control/verification_manifest.json",
+          "sections": "Complete proof, stated hypotheses and scope boundaries",
+          "scope": "Frozen proof, exact finite certificate, dependency and separately attributed review/replay inventory: 146 declared exact grouped checks. It does not assert arbitrary-volume formal verification or gate closure."
         }
       ],
       "dependencies": [
@@ -18704,6 +18935,26 @@
           "source": "724a2c5c7779f23ca1ae4438220ff155008e53eb:n1/research/stage35_followup_20261124/upstream_scope.md",
           "sections": "",
           "scope": "Separate assessment of the incorporated native files; native scores unchanged."
+        },
+        {
+          "source": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59:n1/research/cliff40_20261126/15/b08_kinetic_source_control/linear_ward/gauge_covariant_linear_theta_ward.md",
+          "sections": "Complete proof, stated hypotheses and scope boundaries",
+          "scope": "Exact degree-one theta Ward cancellation for fully gauge-integrated raw adjoint block sources with pointwise invariant scalar spectators; complete physical-test-spinor vanishing on the previous narrow mass and shrinking theta domains. Does not cover clover-dressed gauge-singlet currents, arbitrary spectators, absolute norms or fixed coarse gauge data; no theta-zero credit."
+        },
+        {
+          "source": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59:n1/research/cliff40_20261126/15/b08_kinetic_source_control/scope/linear_ward_analytic_review.md",
+          "sections": "Complete proof, stated hypotheses and scope boundaries",
+          "scope": "Distinct internal AI analytic review and read-only replay of all 37 declared exact grouped checks, accepting only the explicit raw-adjoint and complete-gauge-integration scope."
+        },
+        {
+          "source": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59:n1/research/cliff40_20261126/15/b08_kinetic_source_control/scope/continuation_scope_review.md",
+          "sections": "Complete proof, stated hypotheses and scope boundaries",
+          "scope": "Separate comparison with unchanged original acceptance: no new complete atomic gate and no new subdivision; original Wilson score remains 1008/25=40.32, native25/26, general theta unassessed."
+        },
+        {
+          "source": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59:n1/research/cliff40_20261126/15/b08_kinetic_source_control/verification_manifest.json",
+          "sections": "Complete proof, stated hypotheses and scope boundaries",
+          "scope": "Frozen proof, exact finite certificate, dependency and separately attributed review/replay inventory: 146 declared exact grouped checks. It does not assert arbitrary-volume formal verification or gate closure."
         }
       ],
       "dependencies": [
