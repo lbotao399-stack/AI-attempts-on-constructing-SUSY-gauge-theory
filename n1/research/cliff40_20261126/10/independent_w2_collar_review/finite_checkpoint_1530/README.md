@@ -1,0 +1,3 @@
+# 15:30 finite Wilson-Majorana checkpoints
+
+All finite, matched to their named model. B08 one-link exact restricted Wick cofactor and frontier measurement do not compute a full geometry Ward coefficient; reduced source-local clip with fail-closed interval gate is not stationary evidence. C14 single same-AP P0FP0 insertion proof note is not vacuum tail or spectral gap; C15 exact native posterior variance/cache replay covers one retained edge. C16 exact Schur tail sign countercontrol and weak-noise path bound do not certify physical z=1. E07 checked finite strong-coupling margin only in its explicit tiny beta and hopping region, not beta8, D4, or the continuum. Versioned direct targets unchanged, no sampling or score promotion.

@@ -1,0 +1,57 @@
+{
+  "scope": "one-link exact original local Wick tensor coefficient, not native integrated vacuum or mark",
+  "conditioned_cofactor_lo_rounded": -0.002026387172476096,
+  "conditioned_cofactor_hi_rounded": -0.002026387172476096,
+  "enclosure_width_upper": "10^-90",
+  "original_vacuum_primal_vertices": 6480,
+  "path_order_peak_type_counts": {
+    "total": [
+      2063,
+      1630,
+      433
+    ],
+    "links": [
+      1630,
+      1630,
+      433
+    ],
+    "sites": [
+      433,
+      1524,
+      433
+    ]
+  },
+  "path_order_width_upper": 2063,
+  "post_slab_link_site_counts": [
+    [
+      0,
+      1512,
+      432
+    ],
+    [
+      1,
+      1512,
+      432
+    ],
+    [
+      2,
+      1512,
+      432
+    ],
+    [
+      3,
+      1512,
+      432
+    ],
+    [
+      4,
+      864,
+      216
+    ],
+    [
+      5,
+      0,
+      0
+    ]
+  ]
+}

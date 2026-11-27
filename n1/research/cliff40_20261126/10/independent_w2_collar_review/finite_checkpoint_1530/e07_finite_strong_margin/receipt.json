@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "q": 1296,
+  "beta_cap": "1/1000000000000000",
+  "a_over_beta12_cap": "1e-20000100",
+  "bound": "positive explicit variational lower; not beta=8"
+}
