@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "gauge_spatial_verts": 216,
+  "links": 648,
+  "tree_bound_exponent": 433,
+  "exact_native_cactus_cycles_4": 54,
+  "bridges": 53,
+  "cactus_bound": "S6^379 S24^54",
+  "lower_of_this_upper_over_Zs6": ">1e-82",
+  "needed_from_prior_zeta": "1e-106",
+  "true_interleaved_upper_certified": false,
+  "actual_ABS_sign": false
+}

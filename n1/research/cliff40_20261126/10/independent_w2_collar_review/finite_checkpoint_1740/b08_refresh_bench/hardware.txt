@@ -1,0 +1,12 @@
+hw.model: Mac17,6
+hw.ncpu: 18
+hw.perflevel0.physicalcpu: 6
+hw.perflevel1.physicalcpu: 12
+hw.memsize: 68719476736
+machdep.cpu.brand_string: Apple M5 Max
+ProductName:		macOS
+ProductVersion:		26.5.1
+BuildVersion:		25F80
+arm64
+3.10.9 (main, Jan 11 2023, 09:18:18) [Clang 14.0.6 ]
+2.2.6 1.15.3

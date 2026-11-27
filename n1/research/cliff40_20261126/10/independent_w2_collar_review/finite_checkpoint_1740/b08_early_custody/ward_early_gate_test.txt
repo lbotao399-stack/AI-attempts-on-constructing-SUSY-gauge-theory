@@ -1,0 +1,11 @@
+test_artifact_false_positives (__main__.Cases.test_artifact_false_positives) ... ok
+test_confidence_bound_still_vacuous (__main__.Cases.test_confidence_bound_still_vacuous) ... ok
+test_custody_release_and_scope (__main__.Cases.test_custody_release_and_scope) ... ok
+test_early_qual_health_only (__main__.Cases.test_early_qual_health_only) ... ok
+test_full_blocks_until_full_roster_and_proof (__main__.Cases.test_full_blocks_until_full_roster_and_proof) ... ok
+test_known_native_fixtures_replay_and_no_launch (__main__.Cases.test_known_native_fixtures_replay_and_no_launch) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.057s
+
+OK

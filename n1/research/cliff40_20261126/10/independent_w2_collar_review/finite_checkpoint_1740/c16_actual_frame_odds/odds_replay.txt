@@ -1,0 +1,2 @@
+before certified odds bounds 1.35e-35 .01361
+after certified odds bounds 1.16e-35 .01170
