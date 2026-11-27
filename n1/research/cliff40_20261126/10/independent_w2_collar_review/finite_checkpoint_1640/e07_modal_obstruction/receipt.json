@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "center_characters": 648,
+  "plaquettes_per_link": 4,
+  "log_weight_ratio_cap": 64,
+  "flat_and_center_flip_B_zero": true,
+  "adjacent_normalized_margin": false
+}
