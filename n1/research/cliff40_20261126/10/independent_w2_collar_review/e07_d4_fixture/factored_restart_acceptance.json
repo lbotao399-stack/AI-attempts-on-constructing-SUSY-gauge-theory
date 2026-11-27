@@ -1,0 +1,65 @@
+{
+  "acceptance": {
+    "cross_layout_byte_merge": "REJECT",
+    "fused_width": 48,
+    "numeric_reconciliation": {
+      "max_diff_abs_strict": "2e-11",
+      "source_residual_strict": "1e-8"
+    },
+    "origins": [
+      0,
+      21,
+      36,
+      111
+    ],
+    "parent_run_key": "4a5eadb6bc51dab58a06a956993b05f5ebc455248e247ccb3b72ebc5a2aa80c9",
+    "receipt_sha256": "89cf8511f91ab83a7155236fb42e4c550dcf9e5bf21380de93e6533c29a542a1",
+    "scope": "fixed archived fixture inputs only; no cross-backend byte claim; factors not persisted",
+    "slices": [
+      {
+        "columns": [
+          0,
+          24
+        ],
+        "origins": [
+          0,
+          21
+        ],
+        "rhs_sha256": "8e7111526c32c7ac6779ccfb86e07e911c592539fa9debe200b40d1bd990e3db",
+        "run_key": "4a5eadb6bc51dab58a06a956993b05f5ebc455248e247ccb3b72ebc5a2aa80c9",
+        "solution_sha256": "b4e0cded770bdd6577721387599e2cd02ccaa29f5289e02d9e8a09fe34ce9807"
+      },
+      {
+        "columns": [
+          24,
+          48
+        ],
+        "origins": [
+          36,
+          111
+        ],
+        "rhs_sha256": "4dd8961e04493ab87c3cb7046e058eb2a387257159c40d82084730698e613284",
+        "run_key": "4a5eadb6bc51dab58a06a956993b05f5ebc455248e247ccb3b72ebc5a2aa80c9",
+        "solution_sha256": "d595084736d6283b4b82a57c490de4fb2f496c004e6288b6637ea750e9667e7c"
+      }
+    ],
+    "solver_identity": {
+      "machine": "arm64",
+      "numpy": "2.2.6",
+      "python": "3.10.9",
+      "scipy": "1.15.3",
+      "threads": 2
+    },
+    "split_rhs_columns": [
+      [
+        0,
+        24
+      ],
+      [
+        24,
+        48
+      ]
+    ]
+  },
+  "partition_key": "395377a575224c5371daa01e9533bd424eeee2bca73e93f8a5c18729f6432c70"
+}

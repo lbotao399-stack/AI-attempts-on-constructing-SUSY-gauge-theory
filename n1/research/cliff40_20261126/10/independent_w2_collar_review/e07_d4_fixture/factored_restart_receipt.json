@@ -1,0 +1,75 @@
+{
+  "byte_equal_marks": false,
+  "byte_equal_solution": false,
+  "factor_pivots_unchanged": true,
+  "factorizations": 1,
+  "groups": [
+    {
+      "columns": [
+        0,
+        24
+      ],
+      "origins": [
+        0,
+        21
+      ],
+      "rhs_sha256": "8e7111526c32c7ac6779ccfb86e07e911c592539fa9debe200b40d1bd990e3db",
+      "run_key": "4a5eadb6bc51dab58a06a956993b05f5ebc455248e247ccb3b72ebc5a2aa80c9",
+      "solution_sha256": "b4e0cded770bdd6577721387599e2cd02ccaa29f5289e02d9e8a09fe34ce9807"
+    },
+    {
+      "columns": [
+        24,
+        48
+      ],
+      "origins": [
+        36,
+        111
+      ],
+      "rhs_sha256": "4dd8961e04493ab87c3cb7046e058eb2a387257159c40d82084730698e613284",
+      "run_key": "4a5eadb6bc51dab58a06a956993b05f5ebc455248e247ccb3b72ebc5a2aa80c9",
+      "solution_sha256": "d595084736d6283b4b82a57c490de4fb2f496c004e6288b6637ea750e9667e7c"
+    }
+  ],
+  "hetrs_calls": 3,
+  "identity": {
+    "factor": "bb444af2035b563e0b2ae713d3dced055774cc1cea1bd91120aee5ed5849a30e",
+    "field": "dc0df870ede8988b4f421fe4235f477e55e569eb33984075b1cd493202bfca7a",
+    "hetrf_lower": 1,
+    "input_h": "4fb8e3e0da518af7e01bbcfd368d7f74c2c0838e08d49efbe0d0ca8ce88708c9",
+    "mass": "-1/2592",
+    "origins": [
+      0,
+      21,
+      36,
+      111
+    ],
+    "pivots": "bc10c4357963dd35e5f0a2a0d39b0b3967976eb608a228876abc57d935650de7",
+    "protocol_file": "876330ad1b8812af0fec1bd60f56a214f26950763872fbaa4c86df7070e9c9c3",
+    "side": 6,
+    "sink_time": 2,
+    "solver": {
+      "machine": "arm64",
+      "numpy": "2.2.6",
+      "python": "3.10.9",
+      "scipy": "1.15.3",
+      "threads": 2
+    },
+    "source_time": 0,
+    "spin": "AP time"
+  },
+  "marks_fused_sha256": "13211baea8b72720996ae2c5fabbcc21958b6e0881243dd208e8206d1e45c9dc",
+  "marks_separate_sha256": "9da93f9d6f51376332ec887b23c3b66092a009c32816a930a1827130004bb7f8",
+  "max_marks_diff": 8.391472671209643e-17,
+  "max_solution_diff": 1.734723475976807e-18,
+  "nrhs_fused": 48,
+  "nrhs_groups": [
+    24,
+    24
+  ],
+  "residual_fused": 2.7968872917358463e-15,
+  "residual_separate": 2.79687994739265e-15,
+  "run_key": "4a5eadb6bc51dab58a06a956993b05f5ebc455248e247ccb3b72ebc5a2aa80c9",
+  "solution_fused_sha256": "4710c3bf610c9e570d62cfb4649276cfc5d3b302de5a78927da3b866a34990ac",
+  "solution_separate_sha256": "d6aa24e31fe8c543fd1fa21df8fad93236a3e493ad3dd0ed660ee99860fe042b"
+}
