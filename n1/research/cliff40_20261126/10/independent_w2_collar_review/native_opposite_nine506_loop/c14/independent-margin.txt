@@ -1,0 +1,2 @@
+t1 strict sign even doubling second/higher tail 2.936128973562616e-12 2.541977925194413e-11
+t2 strict sign even doubling second/higher tail -6.592847874637344e-11 -6.802201893574647e-12

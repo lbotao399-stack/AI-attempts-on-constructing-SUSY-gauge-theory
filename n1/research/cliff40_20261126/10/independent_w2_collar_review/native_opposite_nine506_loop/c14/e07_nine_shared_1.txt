@@ -1,0 +1,36 @@
+support spectral norm 0.27717341952778496
+support row col 0.36336705970332533 0.36336705970332533
+directed Gram row bound 0.2894612395456977
+raw I moments [0.002380396344231899, 0.004612809386590298, 0.00656458785937191, 0.00813152079661861, 0.009246912932990972, 0.009885552961680172, 0.010062391825697311, 0.009826606673674458] [1.0, 0.9689162474492768, 0.9394427345344202, 0.9114626862380752, 0.8848702150283405, 0.8595690802679339]
+3 radial nodes and positive mass [(0.9861934184363835, 0.6399205325728594), (0.9419702417440975, 0.3446425617909249), (0.8543028615252907, 0.015436905636215706)] max EXACT moment residual 8.020378234766266e-35
+radial coefficient amplification 1357/16 full finite moment replacement cap <1e-17 by bounded Dirac/cofactor
+verified repair-negative retained bins 72 [2, 3, 4, 8, 9, 10, 13, 14, 15, 19, 20, 21, 25, 26, 27, 31, 32, 33, 37, 38, 39, 43, 44, 45, 49, 50, 51, 55, 56, 57, 61, 62, 63, 67, 68, 69, 73, 74, 75, 79, 80, 81, 85, 86, 87, 91, 92, 93, 97, 98, 99, 103, 104, 105, 109, 110, 111, 115, 116, 117, 121, 122, 123, 127, 128, 129, 133, 134, 135, 139, 140, 141]
+native low marked bin 2 normalized positive repair coefficient 0.005138705916431799 relative-to-original ratio 0.008704134406537936
+native low marked bin 3 normalized positive repair coefficient 0.009598624464032186 relative-to-original ratio 0.025496525636248327
+native low marked bin 4 normalized positive repair coefficient 0.0030678533832795485 relative-to-original ratio 0.014341972368903097
+raw spatial spin all error at absolute spectral coefficient cap 1e-26: 2.368435106088e-09
+proposed nodes [('0', '-1/4'), ('0', '-1/8'), ('1/8', '-7/8'), ('1/8', '-3/4'), ('7/8', '-3/8'), ('7/8', '0'), ('7/8', '1/8'), ('7/8', '3/8'), ('1', '0')]
+original isolated positive s mass moment E ||Ed||^2 upper 0.24115678549391464 and sqrt 0.49107716857324435
+actual same-law fourth-remote W/Pf singleton mass, plus full-four composition 0.9930116518500713 0.24115678549391464 0.00808547546070738 0.01212821319106107 0.0020168523853185084 0.9723287153025997 2.216524356537878e-06 0.994019062558319
+actual new W,J isolated Pf cross contrast at native legal node -1.3156313616313753e-07
+new true W,J, pair moment and composition [0 3 0 0] [0 0 3 0] 0.9860721366957721 0.4823147599127202 0.024172549277337273 0.036258823916005906 0.03735863845384371 0.9587675883551147 6.945790206067088e-05 1.8510177979780356
+completed q row 0
+completed q row 1
+completed q row 2
+completed q row 3
+completed q row 4
+completed q row 5
+completed q row 6
+completed q row 7
+completed q row 8
+native raw Q/P guard maxima 1 [0.20252881 0.97565142 0.00763905 0.99367134]
+true nine link centered and remainder budgets [3.29370299e-14 2.32590833e-03 4.56780781e-13 3.50456870e-06
+ 3.29092989e-14 2.32588786e-03] live source/density ranges [7.80255868e-08 1.09515023e-02 2.53316798e-11 5.24576487e-05
+ 1.68447641e-03 7.36151419e-06 2.13660034e-02]
+shared K norms and first-order central consistency 6.212473146329654e-14 1.1105422029938839e-07 [9.05966481e-14 1.45304431e-07] -3.8235101999930916e-29 3.4524963668411775e-18
+strict kernel split (quadratic Pf, source resolvent, mixed Pf-source, rounding) [1.20480475e-16 1.66600035e-14 4.39918254e-13 8.20396697e-17]
+nominal nuclear 1.2562644540252726e-13 4.169284048088984e-07
+shared replay error split: raw rounding, connected remainder, common-M 1.677870598204311e-14 4.567807811501496e-13 2.7854480445198477e-14 1.214643786517872e-09 3.5045687040166207e-06 4.97860509378988e-08
+actual nine-link ratio -2.0172514077273416e-10 2.300903663298977e-10 center 1.4160932102980304e-11 N/Z radii 5.014139675773912e-13 3.5555693987410374e-06
+actual native uncut nine-link denominator interval in common bare Wilson normalization scale 0.0022264352502062486 0.0022335762850275963
+directed sign verdict UNRESOLVED

@@ -1,0 +1,24 @@
+# True AP half-vector Gram, native source phase and strict 2D determinant
+
+Original N6 beta8 AP zero bare mass. This addresses the two-seam signed alias as a **coherently paired physical** construction, not another conditioned raw cofactor. Actual X=K^1/2 v_W F K^1/2 with true Gauss projection. Let f=l†vac be the original magnetic one-particle row and choose one actual spatial plaquette P at origin xy. Native physical finite inputs g0=f, gP=χ1(U_P) f are two of the original 649 occupied plaquette directions. Define w0=K^-1/2g0/sqrt(D00), wP=K^-1/2gP/sqrt(DPP), normalizing by exact metric D from cf594ff8 packet. D0P=0, so the w vectors are physically orthonormal; inverses act on exact finite angular support. Neither raw temporal bond conditioning nor physical operator order is modified.
+
+The actual half-vectors are h_i=X³w_i; true full AP paired Gram is M_ij=<h_i,h_j>=<w_i,X^6w_j>. The following verifies strict determinant positivity with magnitude relative to m0 (the true one-slice Rayleigh), not just an abstract Gram sign and not computed by an artificial independent scalar measure.
+
+## Strict source-specific one-step covariance in the native measure
+
+The exact same-slice compressed operator N_ij=<w_i,Xw_j> is diagonal-metric-pulled weighted matrix of {1,χ1}. Set Nraw00=∫v_W f†F f, m0=Nraw00/D00; positive probability is p(U)=v_W f†F f / Nraw00. This includes the actual one-particle F11, not just positive vacuum F00 or scalar Wilson. Then
+   det N = m0² (D00/DPP) Var_p(χ1).
+To bound the real variance, condition on one raw edge of P, holding true spatial exterior. Both endpoint native f coefficients are affine quaternion in that edge; native F11 entry has group degree≤4 by exact original folded rank-two spin projector times adjoint link argument (the earlier finite Grassmann source proof applies to any fixed input/output occupation). Thus f†F f as a scalar positive source weight has total spherical polynomial degree≤6. It is nonnegative for every quaternion, no Pf sign argument needed. Exteriors where its entire link conditional weight vanishes have probability zero in p.
+
+On S³ the complete degree≤6 weighted harmonic carrier dimension is Σ_{n=0}^6(n+1)^2=140, and constant diagonal reproducing kernel. For nonnegative polynomial p0 the reproducing inequality sup p0≤sqrt(140)||p0||_2 and ||p0||_2²≤(sup p0)∫p0 show normalized Haar p0 density≤140. In coordinate u=χ1(P)/2 (unit quaternion linear coordinate), normalized Haar marginal density≤1. For any real z and radius 1/560, p0-relative probability of |u−z|<1/560 is ≤1/2. Native Wilson conditional tilt e^(t v) has t≤32 (v aligned to four true staples, not assumed same coordinate u); restoring it costs at most e^-64 in a lower comparison of normalized densities. Therefore for every real z, E[(u−z)^2|outside]≥(1/2)(1/560)^2 e^-64. Minimization over z and law of total variance imply Var_p(χ1)>10^-33, by exact e^8<2981. This bound is weak but strict and physically same source. Native metric inequalities 1000<D00, DPP<2400 then give det N >4e−34 m0². No ordinary covariance substituted for a coherent half-vector product.
+
+## Full temporal AP determinant, with retained phase
+
+Do not assert operator Jensen P X^6 P≥(PXP)^6 (not generally true). Use σ=w0∧wP a unit physical antisymmetric tensor of two copies of the positive transfer Hilbert space. For physical positive X, wedge²X≥0 and wedge²(X^6)=(wedge²X)^6. Exact determinant identity and scalar spectral Jensen yield
+   det M = <σ,(wedge²X)^6 σ> ≥ <σ,wedge²X σ>^6 = (det N)^6
+         > 4.096e−201 m0^12.
+Hence the two genuine AP half vectors are independent; no determinant estimate from the raw two-seam conditionals, no absolute thermal Z inferred. Normalizing by actual same Z would give the bound with (m0^6/Z)^2 (still unmeasured). No claim on other 647 states or omitted tail.
+
+Phase alias control inside this exact subspace: use normalizing and Gram–Schmidt to obtain orthonormal true half images a,b from h0,hP (valid by strict determinant). Both ψ±=(b±sqrt3 a)/2 are genuine AP half images from this physical two-source span. They have equal norm1 but their **actual coherent** off-diagonal is −1/2 with determinant3/4; changing half phase ψ−→−ψ− gives +1/2 with identical diagonals and determinant. These values are exact constructed phase controls, not a numerical value claimed for the unrotated offdiag or the raw pulse cell. They show the negative raw two-seam sign is not itself a defect of coherent PSD, and half-state magnitudes/heat positivity cannot infer mixed sign. Raw conditional responses condition on distinct exterior and are not replacement Gram entries. Only properly paired full AP vectors preserve sign and positivity of the total Gram. CPU only, no sampling, publishing, or formal score change.
+
+Replay python -B -W error check.py for exact constants.

@@ -1,0 +1,24 @@
+support spectral norm 0.2771550686244054
+support row col 0.36324044189513527 0.3632404418951352
+directed Gram row bound 0.28952031473442286
+raw I moments [0.002380396344231899, 0.004612809386590298, 0.00656458785937191, 0.00813152079661861, 0.009246912932990972, 0.009885552961680172, 0.010062391825697311, 0.009826606673674458] [1.0, 0.9689162474492768, 0.9394427345344202, 0.9114626862380752, 0.8848702150283405, 0.8595690802679339]
+3 radial nodes and positive mass [(0.9861934184363835, 0.6399205325728594), (0.9419702417440975, 0.3446425617909249), (0.8543028615252907, 0.015436905636215706)] max EXACT moment residual 8.020378234766266e-35
+radial coefficient amplification 1357/16 full finite moment replacement cap <1e-17 by bounded Dirac/cofactor
+verified repair-negative retained bins 72 [2, 3, 4, 8, 9, 10, 13, 14, 15, 19, 20, 21, 25, 26, 27, 31, 32, 33, 37, 38, 39, 43, 44, 45, 49, 50, 51, 55, 56, 57, 61, 62, 63, 67, 68, 69, 73, 74, 75, 79, 80, 81, 85, 86, 87, 91, 92, 93, 97, 98, 99, 103, 104, 105, 109, 110, 111, 115, 116, 117, 121, 122, 123, 127, 128, 129, 133, 134, 135, 139, 140, 141]
+native low marked bin 2 normalized positive repair coefficient 0.005138705916431799 relative-to-original ratio 0.008704134406537936
+native low marked bin 3 normalized positive repair coefficient 0.009598624464032186 relative-to-original ratio 0.025496525636248327
+native low marked bin 4 normalized positive repair coefficient 0.0030678533832795485 relative-to-original ratio 0.014341972368903097
+raw spatial spin all error at absolute spectral coefficient cap 1e-26: 2.368435106088e-09
+proposed nodes [('0', '-1/4'), ('0', '-1/8'), ('1/8', '-7/8'), ('1/8', '-3/4'), ('7/8', '-3/8'), ('7/8', '0'), ('7/8', '1/8'), ('7/8', '3/8'), ('1', '0')]
+original isolated positive s mass moment E ||Ed||^2 upper 0.2411567528437647 and sqrt 0.49107713532984276
+actual same-law fourth-remote W/Pf singleton mass, plus full-four composition 0.9930114402789681 0.2411567528437647 0.00806103475462687 0.012091552131940304 0.0020046234702458536 0.9723278883592691 2.213917221336192e-06 0.9939473409586298
+native C signed Gram progress 0 active 10368 dual F 2.414236631790265e-22 input bounds [1.06359616e-21 1.83066133e-24] elapsed 40.283877708017826
+native C signed Gram progress 1 active 20736 dual F 1.1613803902959158e-21 input bounds [5.10048008e-21 8.76075472e-24] elapsed 78.75304504111409
+native C signed Gram progress 2 active 31104 dual F 1.4064733572063126e-21 input bounds [6.23787704e-21 1.07843736e-23] elapsed 117.0431610411033
+native C signed Gram progress 3 active 41472 dual F 2.4996993192117232e-21 input bounds [1.11601774e-20 1.94642797e-23] elapsed 153.99043916584924
+native C signed Gram progress 4 active 51840 dual F 1.5152624873760595e-20 input bounds [8.81456970e-20 1.47150629e-22] elapsed 189.62442966597155
+native C signed Gram progress 5 active 62208 dual F 4.0377315242728426e-20 input bounds [2.01744154e-19 3.33954379e-22] elapsed 225.0704244999215
+native C signed Gram progress 6 active 72576 dual F 4.0505766280817e-20 input bounds [2.02322181e-19 3.34905900e-22] elapsed 260.47885270789266
+native C signed Gram progress 7 active 82944 dual F 5.538642099631864e-20 input bounds [2.69600637e-19 4.46526859e-22] elapsed 296.40778033295646
+native C signed Gram progress 8 active 84240 dual F 3.0628297027999466e-19 input bounds [1.36479407e-18 2.22160405e-21] elapsed 300.9195705000311
+global all-active native C 4+0 charged dual 3.0628297027999466e-19 bounds [1.36479407e-18 2.22160405e-21] [4.10198775e-05 1.14219835e-13 8.42400000e+04] norm caps [7.31032598e-05 1.34326287e-09 8.34978026e-08 9.93672264e-01] elapsed 300.9206123747863
