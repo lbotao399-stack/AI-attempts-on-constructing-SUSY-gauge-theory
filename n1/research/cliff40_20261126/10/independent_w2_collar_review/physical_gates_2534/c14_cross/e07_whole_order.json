@@ -1,0 +1,4802 @@
+[
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 2,
+    "plane": [
+      0,
+      1
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      2,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 2,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 2,
+    "plane": [
+      0,
+      1
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      1,
+      2
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "past",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 2,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 2,
+    "plane": [
+      0,
+      1
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      1,
+      2
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "past",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 2,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 2,
+    "plane": [
+      0,
+      1
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      2,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 2,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 2,
+    "plane": [
+      0,
+      2
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      2,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 2,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 2,
+    "plane": [
+      0,
+      2
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      1,
+      2
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "past",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 2,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 2,
+    "plane": [
+      0,
+      2
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      1,
+      2
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "past",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 2,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 2,
+    "plane": [
+      0,
+      2
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      2,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 2,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 2,
+    "plane": [
+      0,
+      3
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      2,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 2,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 2,
+    "plane": [
+      0,
+      3
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      1,
+      2
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "past",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 2,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 2,
+    "plane": [
+      0,
+      3
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      1,
+      2
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "past",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 2,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 2,
+    "plane": [
+      0,
+      3
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      2,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 2,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 2,
+    "plane": [
+      1,
+      2
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      2,
+      2
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 2,
+    "plane": [
+      1,
+      2
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      2,
+      2
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 2,
+    "plane": [
+      1,
+      2
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      2,
+      2
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 2,
+    "plane": [
+      1,
+      2
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      2,
+      2
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 2,
+    "plane": [
+      1,
+      3
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      2,
+      2
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 2,
+    "plane": [
+      1,
+      3
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      2,
+      2
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 2,
+    "plane": [
+      1,
+      3
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      2,
+      2
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 2,
+    "plane": [
+      1,
+      3
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      2,
+      2
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 2,
+    "plane": [
+      2,
+      3
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      2,
+      2
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 2,
+    "plane": [
+      2,
+      3
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      2,
+      2
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 2,
+    "plane": [
+      2,
+      3
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      2,
+      2
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 2,
+    "plane": [
+      2,
+      3
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      2,
+      2
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      1
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      2,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 3,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      1
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      1,
+      2
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "past",
+    "kind": "ELECTRIC_CAR_SEPARATE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      1
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      1,
+      2
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "past",
+    "kind": "ELECTRIC_CAR_SEPARATE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      1
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      2,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 3,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      2
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      2,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 3,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      2
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      1,
+      2
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "past",
+    "kind": "ELECTRIC_CAR_SEPARATE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      2
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      1,
+      2
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "past",
+    "kind": "ELECTRIC_CAR_SEPARATE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      2
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      2,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 3,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      3
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      2,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 3,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      3
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      1,
+      2
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "past",
+    "kind": "ELECTRIC_CAR_SEPARATE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      3
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      1,
+      2
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "past",
+    "kind": "ELECTRIC_CAR_SEPARATE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      3
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      2,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 3,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 3,
+    "plane": [
+      1,
+      2
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      2,
+      2
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 3,
+    "plane": [
+      1,
+      2
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      2,
+      2
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 3,
+    "plane": [
+      1,
+      2
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      2,
+      2
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 3,
+    "plane": [
+      1,
+      2
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      2,
+      2
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 3,
+    "plane": [
+      1,
+      3
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      2,
+      2
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 3,
+    "plane": [
+      1,
+      3
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      2,
+      2
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 3,
+    "plane": [
+      1,
+      3
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      2,
+      2
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 3,
+    "plane": [
+      1,
+      3
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      2,
+      2
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 3,
+    "plane": [
+      2,
+      3
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      2,
+      2
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 3,
+    "plane": [
+      2,
+      3
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      2,
+      2
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 3,
+    "plane": [
+      2,
+      3
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      2,
+      2
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 2,
+    "lambda_time": 3,
+    "plane": [
+      2,
+      3
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      2,
+      2
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 2,
+    "plane": [
+      0,
+      1
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      3,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "future",
+    "kind": "ELECTRIC_CAR_SEPARATE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 2,
+    "plane": [
+      0,
+      1
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      2,
+      3
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 2,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 2,
+    "plane": [
+      0,
+      1
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      2,
+      3
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 2,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 2,
+    "plane": [
+      0,
+      1
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      3,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "future",
+    "kind": "ELECTRIC_CAR_SEPARATE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 2,
+    "plane": [
+      0,
+      2
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      3,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "future",
+    "kind": "ELECTRIC_CAR_SEPARATE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 2,
+    "plane": [
+      0,
+      2
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      2,
+      3
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 2,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 2,
+    "plane": [
+      0,
+      2
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      2,
+      3
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 2,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 2,
+    "plane": [
+      0,
+      2
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      3,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "future",
+    "kind": "ELECTRIC_CAR_SEPARATE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 2,
+    "plane": [
+      0,
+      3
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      3,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "future",
+    "kind": "ELECTRIC_CAR_SEPARATE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 2,
+    "plane": [
+      0,
+      3
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      2,
+      3
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 2,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 2,
+    "plane": [
+      0,
+      3
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      2,
+      3
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 2,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 2,
+    "plane": [
+      0,
+      3
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      3,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "future",
+    "kind": "ELECTRIC_CAR_SEPARATE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 2,
+    "plane": [
+      1,
+      2
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 2,
+    "plane": [
+      1,
+      2
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 2,
+    "plane": [
+      1,
+      2
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 2,
+    "plane": [
+      1,
+      2
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 2,
+    "plane": [
+      1,
+      3
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 2,
+    "plane": [
+      1,
+      3
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 2,
+    "plane": [
+      1,
+      3
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 2,
+    "plane": [
+      1,
+      3
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 2,
+    "plane": [
+      2,
+      3
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 2,
+    "plane": [
+      2,
+      3
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 2,
+    "plane": [
+      2,
+      3
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 2,
+    "plane": [
+      2,
+      3
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      1
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      3,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "future",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 3,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      1
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      2,
+      3
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 3,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      1
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      2,
+      3
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 3,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      1
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      3,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "future",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 3,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      2
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      3,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "future",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 3,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      2
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      2,
+      3
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 3,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      2
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      2,
+      3
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 3,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      2
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      3,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "future",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 3,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      3
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      3,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "future",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 3,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      3
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      2,
+      3
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 3,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      3
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      2,
+      3
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 3,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      3
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      3,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "future",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 3,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      1,
+      2
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      1,
+      2
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      1,
+      2
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      1,
+      2
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      1,
+      3
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      1,
+      3
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      1,
+      3
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      1,
+      3
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      2,
+      3
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      2,
+      3
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      2,
+      3
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 2,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      2,
+      3
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      1
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      3,
+      4
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 3,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      1
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      2,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "past",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 3,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      1
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      2,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "past",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 3,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      1
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      3,
+      4
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 3,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      2
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      3,
+      4
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 3,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      2
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      2,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "past",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 3,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      2
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      2,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "past",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 3,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      2
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      3,
+      4
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 3,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      3
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      3,
+      4
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 3,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      3
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      2,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "past",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 3,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      3
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      2,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "past",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 3,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      3
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      3,
+      4
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 3,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      1,
+      2
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      1,
+      2
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      1,
+      2
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      1,
+      2
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      1,
+      3
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      1,
+      3
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      1,
+      3
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      1,
+      3
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      2,
+      3
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      2,
+      3
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      2,
+      3
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 3,
+    "plane": [
+      2,
+      3
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "identity",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 4,
+    "plane": [
+      0,
+      1
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      3,
+      4
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 4,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 4,
+    "plane": [
+      0,
+      1
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      2,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "past",
+    "kind": "ELECTRIC_CAR_SEPARATE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 4,
+    "plane": [
+      0,
+      1
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      2,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "past",
+    "kind": "ELECTRIC_CAR_SEPARATE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 4,
+    "plane": [
+      0,
+      1
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      3,
+      4
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 4,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 4,
+    "plane": [
+      0,
+      2
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      3,
+      4
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 4,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 4,
+    "plane": [
+      0,
+      2
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      2,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "past",
+    "kind": "ELECTRIC_CAR_SEPARATE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 4,
+    "plane": [
+      0,
+      2
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      2,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "past",
+    "kind": "ELECTRIC_CAR_SEPARATE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 4,
+    "plane": [
+      0,
+      2
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      3,
+      4
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 4,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 4,
+    "plane": [
+      0,
+      3
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      3,
+      4
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 4,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 4,
+    "plane": [
+      0,
+      3
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      2,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "past",
+    "kind": "ELECTRIC_CAR_SEPARATE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 4,
+    "plane": [
+      0,
+      3
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      2,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "past",
+    "kind": "ELECTRIC_CAR_SEPARATE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 4,
+    "plane": [
+      0,
+      3
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      3,
+      4
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 4,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 4,
+    "plane": [
+      1,
+      2
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 4,
+    "plane": [
+      1,
+      2
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 4,
+    "plane": [
+      1,
+      2
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 4,
+    "plane": [
+      1,
+      2
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 4,
+    "plane": [
+      1,
+      3
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 4,
+    "plane": [
+      1,
+      3
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 4,
+    "plane": [
+      1,
+      3
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 4,
+    "plane": [
+      1,
+      3
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 4,
+    "plane": [
+      2,
+      3
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 4,
+    "plane": [
+      2,
+      3
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 4,
+    "plane": [
+      2,
+      3
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 3,
+    "lambda_time": 4,
+    "plane": [
+      2,
+      3
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      3,
+      3
+    ],
+    "F_transport": "identity",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      1
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      4,
+      5
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "future",
+    "kind": "ELECTRIC_CAR_SEPARATE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      1
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      3,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 3,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      1
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      3,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 3,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      1
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      4,
+      5
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "future",
+    "kind": "ELECTRIC_CAR_SEPARATE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      2
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      4,
+      5
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "future",
+    "kind": "ELECTRIC_CAR_SEPARATE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      2
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      3,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 3,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      2
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      3,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 3,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      2
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      4,
+      5
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "future",
+    "kind": "ELECTRIC_CAR_SEPARATE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      3
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      4,
+      5
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "future",
+    "kind": "ELECTRIC_CAR_SEPARATE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      3
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      3,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 3,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      3
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      3,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 3,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 3,
+    "plane": [
+      0,
+      3
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      4,
+      5
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "future",
+    "kind": "ELECTRIC_CAR_SEPARATE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 3,
+    "plane": [
+      1,
+      2
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      4,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 3,
+    "plane": [
+      1,
+      2
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      4,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 3,
+    "plane": [
+      1,
+      2
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      4,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 3,
+    "plane": [
+      1,
+      2
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      4,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 3,
+    "plane": [
+      1,
+      3
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      4,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 3,
+    "plane": [
+      1,
+      3
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      4,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 3,
+    "plane": [
+      1,
+      3
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      4,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 3,
+    "plane": [
+      1,
+      3
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      4,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 3,
+    "plane": [
+      2,
+      3
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      4,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 3,
+    "plane": [
+      2,
+      3
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      4,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 3,
+    "plane": [
+      2,
+      3
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      4,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 3,
+    "plane": [
+      2,
+      3
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      4,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "identity",
+    "formula_sign": 1,
+    "outer": "none",
+    "kind": "MAG_TRANSPORTED_OPEN_COLOR",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 4,
+    "plane": [
+      0,
+      1
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      4,
+      5
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "future",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 4,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 4,
+    "plane": [
+      0,
+      1
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      3,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 4,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 4,
+    "plane": [
+      0,
+      1
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      3,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 4,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 4,
+    "plane": [
+      0,
+      1
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      4,
+      5
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "future",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 4,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 4,
+    "plane": [
+      0,
+      2
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      4,
+      5
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "future",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 4,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 4,
+    "plane": [
+      0,
+      2
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      3,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 4,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 4,
+    "plane": [
+      0,
+      2
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      3,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 4,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 4,
+    "plane": [
+      0,
+      2
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      4,
+      5
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "future",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 4,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 4,
+    "plane": [
+      0,
+      3
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      4,
+      5
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "future",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 4,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 4,
+    "plane": [
+      0,
+      3
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      3,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 4,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 4,
+    "plane": [
+      0,
+      3
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      3,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 4,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 4,
+    "plane": [
+      0,
+      3
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      4,
+      5
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "future",
+    "kind": "ELECTRIC_CAR_ON_GAP_ENDPOINT",
+    "same_gap_endpoint": 4,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 4,
+    "plane": [
+      1,
+      2
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      4,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 4,
+    "plane": [
+      1,
+      2
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      4,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 4,
+    "plane": [
+      1,
+      2
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      4,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 4,
+    "plane": [
+      1,
+      2
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      4,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 4,
+    "plane": [
+      1,
+      3
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      4,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 4,
+    "plane": [
+      1,
+      3
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      4,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 4,
+    "plane": [
+      1,
+      3
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      4,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 4,
+    "plane": [
+      1,
+      3
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      4,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 4,
+    "plane": [
+      2,
+      3
+    ],
+    "leaf": 0,
+    "gauge_support": [
+      4,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 4,
+    "plane": [
+      2,
+      3
+    ],
+    "leaf": 1,
+    "gauge_support": [
+      4,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 4,
+    "plane": [
+      2,
+      3
+    ],
+    "leaf": 2,
+    "gauge_support": [
+      4,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  },
+  {
+    "Jr": 3,
+    "F_time": 4,
+    "lambda_time": 4,
+    "plane": [
+      2,
+      3
+    ],
+    "leaf": 3,
+    "gauge_support": [
+      4,
+      4
+    ],
+    "F_transport": "Ad(U0)",
+    "lambda_transport": "Ad(U0)",
+    "formula_sign": -1,
+    "outer": "none",
+    "kind": "MAG_SINGLE_SLICE",
+    "same_gap_endpoint": null,
+    "half_gap_CAR_move_authorized": false,
+    "projection": "Cgamma0",
+    "m": "0",
+    "native_leaf_coef": "1/2",
+    "D4_coef": "1/2"
+  }
+]

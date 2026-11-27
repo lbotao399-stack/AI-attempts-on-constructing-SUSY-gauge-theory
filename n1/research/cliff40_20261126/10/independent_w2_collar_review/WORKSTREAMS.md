@@ -359,3 +359,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 01:19 UTC+08: [Native restricted sign counterchecks](physical_gates_2519/README.md): B08 actual fixed β8 unequal-amplitude opposite P under equal physical weights and C16 true conditional opposite exteriors. No ambient or score claim.
 
 - 01:28 UTC+08: [Original conditional coverage and full tensor budgets](physical_gates_2528/README.md): true native R24 orbit-integral noncancellation, finite AP raw witness interface, actual whole-probe C16 tensor with controlled harmonic tail. No accepted score change.
+
+- 01:35 UTC+08: [Verified original local integrations](physical_gates_2534/README.md): original same-law C14, true nonflat C15 signed row, native C16 strip, E07 paired twist and B08 KMS budget. No accepted score change.

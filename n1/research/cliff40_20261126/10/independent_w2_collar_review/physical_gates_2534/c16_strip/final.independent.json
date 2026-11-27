@@ -1,0 +1,18 @@
+{
+  "score_with_tail": [
+    "145055875927/100000000000",
+    "725279398413/500000000000"
+  ],
+  "marked_k_mixed_with_tail": [
+    "554893736803/500000000000",
+    "22195761873/20000000000"
+  ],
+  "scalar_tail": 1.8777054255863782e-08,
+  "marked_tail": 3.0988093809809767e-07,
+  "frozen_actual_native_open_strip": true,
+  "singlet_exact": true,
+  "odds": 50,
+  "free_evens": 8,
+  "pair_kernel_nodes": 1275281,
+  "no_full_orbit_sign": true
+}

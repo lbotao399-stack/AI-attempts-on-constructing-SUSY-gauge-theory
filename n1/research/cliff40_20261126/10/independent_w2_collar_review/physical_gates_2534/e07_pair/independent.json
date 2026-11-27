@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "mass": 0,
+  "native_nonflat_constant_clover_squared": "601226901190101304253782193011556529383163439088924978655032380892779439470282218107793071741416872345600000000/3121748550315992253043079215112032461964151273950143078935792995831596453570501798517071625631894739847981930852588841298527354527427578854113281",
+  "pair_relative_ratio_interval": [
+    "0.7409",
+    "0.7414"
+  ],
+  "paired_BB_mark_identical": true,
+  "paired_Wilson_action_identical": true,
+  "pointwise_both_mark_positive": true,
+  "single_tube_integration_cannot_meet_required_margin": true,
+  "ensemble_sign_proven": false
+}

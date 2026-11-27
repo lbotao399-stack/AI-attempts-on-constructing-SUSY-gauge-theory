@@ -1,0 +1,33 @@
+{
+  "scope": "real N36 beta8 physical KMS algorithm only, no matched physical norm values",
+  "pins": {
+    "beta8.json": "fffb585f896c7d1cdab7564db6616a0002686d1509a00be71e6c2410d3ad1c0d",
+    "physical.md": "aa2a8bceea2a7e4cd742820abcd86bb15d84f74126b8be89b7c3e31b9524c53a",
+    "positive.md": "fbc737c16ad3400d4849adc680dea90e0c4f5531c03427d9efda097ccc8f0f08",
+    "marks.md": "7cf0fa0b45f3aae967a5ec416c14dd34f62b8b1df9b0b91dd011d8c63e2345cb"
+  },
+  "all_new_words_lengths": [
+    36
+  ],
+  "representative_kms_transfer_powers": [
+    [
+      24,
+      8
+    ],
+    [
+      22,
+      10
+    ],
+    [
+      20,
+      12
+    ]
+  ],
+  "looser_positive_grouped_words_both_envelopes": 3,
+  "tighter_positive_grouped_words_both_envelopes": 4,
+  "full_χ_only_reuse": "right reflected spin rotation exact; one χE word still needed without other upper bound",
+  "needed_curvature_upper_if_U_bound_one": "1/3200000000000000",
+  "max_halfwidth_if_observed_zero_and_U_bound_one": "1/6400000000000000",
+  "auxiliary_exact_math_tests_ok": true,
+  "actual_native_kms_norm_receipts_present": false
+}

@@ -1,0 +1,2 @@
+native beta11 comparison max true derivative constant between 5.1942 5.195 attains near n5; all degrees verified
+outer 48 fixed-site spin signed spectator factors 725.95216764 <726; central 48 594.32075892 <595; all source types combined <1843

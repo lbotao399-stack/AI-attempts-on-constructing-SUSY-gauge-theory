@@ -1,0 +1,12 @@
+PASS exact far rails heat32 weights, near and far target budgets, finite centre section
+0 -0.01647001137150012 0.8746083912998587 152 158
+-1/2592 -0.016480297486377596 0.8745339716317204 1389 1395
+-1/108 -0.01671840164784558 0.8728126236388593 914 919
+1/10 -0.0140001454903207 0.8926157377914145 516 523
+PASS actual unlifted polynomial, all-angle physical-row positive interval and full-orientation fallback slice envelope (0.3423012158114224, 0.5760380956884656)
+check.py: OK
+README.md: OK
+receipt.json: OK
+/usr/bin/clang++
+-0.016480297486377596 -0.162768884605392 -0.19735733715291662 parallel-perp 0.034588452547524635
+PASS exact relative-orientation nonflat Pf curvature, now positive slice interval 0.3390230678760177 0.5816713324366993
