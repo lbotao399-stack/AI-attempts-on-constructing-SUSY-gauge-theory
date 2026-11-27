@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "scope": "exact rational Kramers-paired toy and actual structural premises only; no solve",
+  "low_pair_bracket": [
+    "-1/8",
+    "-1/32"
+  ],
+  "schur_endpoint_values": [
+    "19/272",
+    "-61/2080"
+  ],
+  "one_vector_residual_examples": [
+    {
+      "z": "-1/8",
+      "true_residual": "1/32",
+      "Schur_interval": [
+        "13/240",
+        "17/240"
+      ]
+    },
+    {
+      "z": "-1/32",
+      "true_residual": "1/128",
+      "Schur_interval": [
+        "-67/2016",
+        "-59/2016"
+      ]
+    }
+  ],
+  "same_probe_different_pf": [
+    2,
+    -2
+  ],
+  "exact_zero_gate": "UNKNOWN",
+  "noncommuting_signed_complement_gate": "Re(GC)=2 I"
+}
