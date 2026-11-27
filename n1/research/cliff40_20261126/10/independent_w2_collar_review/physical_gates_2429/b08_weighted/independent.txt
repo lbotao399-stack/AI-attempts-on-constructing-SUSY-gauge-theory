@@ -1,0 +1,1 @@
+PASS native shared-wall packing, radial wall suppression and same-law clipped c2 checks

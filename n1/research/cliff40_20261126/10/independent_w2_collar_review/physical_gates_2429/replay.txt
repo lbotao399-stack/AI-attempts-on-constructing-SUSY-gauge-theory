@@ -1,0 +1,14 @@
+PASS original 16 trees, 1280 eliminated Haar gauges, 3904 residual links, exact cumulance mixture
+PASS signed raw zero-leakage obstruction, cubic denominator inflation, signed perturbation budget
+check.py: OK
+README.md: OK
+receipt.json: OK
+check.py: OK
+README.md: OK
+receipt.json: OK
+check.py: OK
+README.md: OK
+receipt.json: OK
+PASS actual leaf uniform Jordan-mask floor, flat actual m+ and raw second intervals 0.1464766272596894 0.1464766272596894 0.5544922466465437 0.5544922466465437
+
+PASS: exact native gauge Pareto output bit-identical; required fixture retained, duplicate replay omitted.

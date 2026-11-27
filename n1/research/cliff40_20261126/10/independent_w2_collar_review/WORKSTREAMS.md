@@ -337,3 +337,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 00:19 UTC+08: [Native proof bottlenecks](physical_gates_2419/README.md): B08 reflection-safe versus original spectra; C14 frozen source columns; C15 complete four-center mixed contacts of either sign; C16 complete mark receipt gate; E07 native weighted negative and cofactor upper bounds. No scientific score credit.
 
 - 00:24 UTC+08: [Native denominator and source contracts](physical_gates_2424/README.md): non-diagonal near/far resolvent, original AP Gram lower bound, normalized C15 raw marked controls, exact C16 gauge optimum, E07 same-law denominator gap and joint closed-loop constraint. No score change.
+
+- 00:29 UTC+08: [Signed normalization and true transfer scope](physical_gates_2429/README.md): B08 exact native projected N2 / signed clipping, C15 exact forest and signed Jordan gate, C16 invariant composite bins, E07 spatial base-reference no-go. No accepted score change.

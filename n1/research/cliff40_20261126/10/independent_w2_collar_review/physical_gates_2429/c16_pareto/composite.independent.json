@@ -1,0 +1,70 @@
+{
+  "cost_counts": {
+    "original": {
+      "edges": 324,
+      "incidences": 1655,
+      "nonunit_U": 0,
+      "projected_V_nonzero": 324,
+      "cached_dot_work": 4631,
+      "uncached_dot_work": 6899
+    },
+    "shared324": {
+      "edges": 324,
+      "incidences": 1643,
+      "nonunit_U": 4,
+      "projected_V_nonzero": 324,
+      "cached_dot_work": 4623,
+      "uncached_dot_work": 6891
+    },
+    "shared322": {
+      "edges": 322,
+      "incidences": 1654,
+      "nonunit_U": 7,
+      "projected_V_nonzero": 322,
+      "cached_dot_work": 4619,
+      "uncached_dot_work": 6873
+    },
+    "shared311": {
+      "edges": 311,
+      "incidences": 1731,
+      "nonunit_U": 36,
+      "projected_V_nonzero": 311,
+      "cached_dot_work": 4626,
+      "uncached_dot_work": 6803
+    },
+    "shared309": {
+      "edges": 309,
+      "incidences": 2086,
+      "nonunit_U": 264,
+      "projected_V_nonzero": 309,
+      "cached_dot_work": 5191,
+      "uncached_dot_work": 7354
+    }
+  },
+  "modified_sites": [
+    [
+      3,
+      4,
+      4,
+      4
+    ],
+    [
+      4,
+      4,
+      4,
+      5
+    ]
+  ],
+  "original_dot": "3/5",
+  "rotated_dot": "5/13",
+  "invariant_z": "1",
+  "original_antithetic_indicator_sum": [
+    1,
+    0
+  ],
+  "exact_composite_weights": [
+    "1/2",
+    "1/2"
+  ],
+  "alternatives_are_proxy_not_measured_time": true
+}
