@@ -1,0 +1,46 @@
+{
+  "reviewer": "Li Botao / ChatGPT GPT-6 Astra Pro /root",
+  "author_reviewed": "/root/b08_connected_mass",
+  "scientific_parent": "7dba9ad120ce6151420eb2d4e7b653d873c5bbac",
+  "decision": "accepted at stated nonuniform finite-volume scope",
+  "replay": {
+    "command": "python3 -I -B verify_complete_current_mass_response.py --check",
+    "working_directory": "response",
+    "process_session": 10960,
+    "exit_code": 0,
+    "output": "PASS: 576 declared exact checks; certificate unchanged.",
+    "certificate_rewritten": false
+  },
+  "files": [
+    {
+      "path": "response/complete_current_mass_response.md",
+      "bytes": 22063,
+      "sha256": "40dda8c1535dd7c3d510d5d40ef9924ca35c50c8ea88948cb288578ec8a3e546",
+      "git_blob": "7cef0fc78dbbce36fd7269e01a7a093cc6f54ffa"
+    },
+    {
+      "path": "response/verify_complete_current_mass_response.py",
+      "bytes": 19874,
+      "sha256": "a912e65bb4379d271d3997e05c2af201acf057cd331cf8749bab3b439cb3123a",
+      "git_blob": "9cb04ae8ad8ca9701501a51998489ecd55585591"
+    },
+    {
+      "path": "response/complete_current_mass_response_certificate.json",
+      "bytes": 30333,
+      "sha256": "9b75eb7d7f720a283df1b5ff0ddbc3f6199eb29da869d7846d8de5bdc03b0a23",
+      "git_blob": "61e639e6a1e35af453fcf37d99093eba42d26e17"
+    },
+    {
+      "path": "response/source_registry.json",
+      "bytes": 3394,
+      "sha256": "85b20afb9fb3e3bfaf3ce2c6670168077de5565ae89855efedccfbca7e1acd7b",
+      "git_blob": "fee4cb904568d338054319efd505a951909b26f6"
+    },
+    {
+      "path": "reviews/mass_response_review.md",
+      "bytes": 7105,
+      "sha256": "b50a803e81304c94f27f375a23206efc2f46556060b1fee852330f143cf47ce9",
+      "git_blob": "b4230c9630fa2b6da55f9483b5c41aacf85c2c3c"
+    }
+  ]
+}

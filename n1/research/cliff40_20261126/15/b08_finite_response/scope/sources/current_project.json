@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "snapshot_date": "2026-11-24",
+  "observed_main": "682f6360f0271a86f725d44f710d76970e974520",
+  "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with the complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
+  "milestone_source": {
+    "commit": "b1ad828db63243a62941cc7416fe970710ffc654",
+    "branch": "codex/n1-stage41-domain-20261125",
+    "pull_request": 109,
+    "assessment_path": "n1/milestones/assessment.json",
+    "assessment_blob": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+    "assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b",
+    "proof_commit": "38750b16933fdfb1198d8f589f0586d5e6f6af02"
+  },
+  "routes": [
+    {
+      "id": "native_original",
+      "title": "Native original",
+      "scope": "Fundamental-admissible compact measure, original based-plaquette gauge action, native blocked adjoint gluino."
+    },
+    {
+      "id": "native_corners",
+      "title": "Native four-corner",
+      "scope": "Four-corner gauge-action variant with native fermion geometry and its own normalized measure."
+    },
+    {
+      "id": "wilson_majorana",
+      "title": "Wilson–Majorana",
+      "scope": "Ordinary Wilson gauge action with one Wilson adjoint Majorana field, stated temporal boundary conditions; the interacting mass trajectory remains open."
+    }
+  ],
+  "pull_requests": [
+    {
+      "number": 1,
+      "title": "Certify full-mode classical solves and quantum source errors",
+      "head_ref": "codex/blocked-gauge-partner",
+      "head_sha": "6eda9b504546c313b0f1a614fe41bccf51299ad6",
+      "base_ref": "main",
+      "role": "Controlled classical/quantum error bounds; separate physical-measure matching remains open."
+    },
+    {
+      "number": 2,
+      "title": "Derive native quartic gluino matching and formal classical BV construction",
+      "head_ref": "codex/n1-quartic-joint-blocking-20261123",
+      "head_sha": "8e7332351ab84375cbb64908822373ab64acbc9d",
+      "base_ref": "main",
+      "role": "Quartic native matching and separate formal joint BV construction."
+    },
+    {
+      "number": 3,
+      "title": "Prove compact-link supersymmetric Hamiltonian existence and audit quantum normalization",
+      "head_ref": "codex/quantum-existence-20261123",
+      "head_sha": "48623d21e5ba65944925ebcfcd615a55b025d303",
+      "base_ref": "codex/n1-quartic-joint-blocking-20261123",
+      "role": "Auxiliary compact Hamiltonian model; not the four-dimensional target."
+    },
+    {
+      "number": 4,
+      "title": "Prove native chiral selection and joint Majorana lattice reflection positivity",
+      "head_ref": "codex/n1-continuum-construction-20261123",
+      "head_sha": "7dd2f9a1126e1532cb0ecde08b77e271f8076fa1",
+      "base_ref": "main",
+      "role": "Native chiral selection and separate Wilson reflection positivity."
+    },
+    {
+      "number": 5,
+      "title": "Control native gluino determinant tails and extend Wilson Majorana positivity",
+      "head_ref": "codex/n1-ultraviolet-bounds-20261123",
+      "head_sha": "dd40dd2cf16359a2d37e3fa16a2da7d1ccc0a7a8",
+      "base_ref": "main",
+      "role": "Native determinant tails and Wilson positivity extensions."
+    },
+    {
+      "number": 6,
+      "title": "Prove positive Majorana transfer and local determinant response",
+      "head_ref": "codex/n1-transfer-locality-20261124",
+      "head_sha": "11cdc3207decc85fb4fb053057bf122dde6e9be2",
+      "base_ref": "main",
+      "role": "Wilson transfer positivity and native determinant locality."
+    },
+    {
+      "number": 7,
+      "title": "Bound physical Majorana sources and complete native fine-fermion locality",
+      "head_ref": "codex/n1-stage25-20261124",
+      "head_sha": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a",
+      "base_ref": "codex/n1-transfer-locality-20261124",
+      "role": "Physical source bounds; stacked on PR #6."
+    },
+    {
+      "number": 8,
+      "title": "Reach Wilson construction score 40 with complete compact complement and extraction",
+      "head_ref": "codex/n1-milestone-map-20261124",
+      "head_sha": "6ff25ddf413ac4525122118588276d11563001b6",
+      "base_ref": "main",
+      "role": "Canonical frozen map and reviewed Wilson score 40. The pinned reconciled assessment includes C07, C13 and C12 with separate AI reviews, preserves native scores 25/26 and the concurrent PR65 packet, and leaves physical next-input closure and tuning open. This head is the observed canonical snapshot before integration; use the immutable milestone source for the accepted assessment."
+    },
+    {
+      "number": 30,
+      "title": "Prove actual compact cut bounds and the complete Wilson quartic toward 40",
+      "head_ref": "codex/n1-stage40-20261124",
+      "head_sha": "6b374823bc32135bf2dbeefeccc2b82db28bd0f1",
+      "base_ref": "codex/n1-milestone-map-20261124",
+      "role": "Reviewed stage40 continuation stacked on PR #8: full compact scalar and complete quartic/extraction progress; no new completion points."
+    },
+    {
+      "number": 45,
+      "title": "Advance compact locality and exact compensators; publish reviewed 36-point ledger",
+      "head_ref": "codex/n1-stage40-locality-20261124",
+      "head_sha": "2cbfa2bbdecaea01ef5da55f34714aba60b4cd3c",
+      "base_ref": "codex/n1-milestone-map-20261124",
+      "role": "Complete compact reference and strong compensator proofs, genuine real local support, analytic soft weights and conditional full operator extraction; exact 12,288-source and 171-monomial certificates. The pinned ledger accepts only prior C07 (+1), with zero new C12/C13 points."
+    },
+    {
+      "number": 65,
+      "title": "C12/C13: exact compact whitening, full Haar locality and complete source joining",
+      "head_ref": "work/27-connected-compensators-20261124",
+      "head_sha": "99301b014bc0720e013e3c684dcb20f8cc19b687",
+      "base_ref": "codex/n1-milestone-map-20261124",
+      "role": "Reviewed 25-file compact/source joining packet at 31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b and evidence ledger at 99301b014bc0720e013e3c684dcb20f8cc19b687. All 225 statuses and every criterion are preserved; no new credit. This is the observed pre-coordination head."
+    },
+    {
+      "number": 35,
+      "title": "Reach Wilson score 40 with complete compact complement and full extraction",
+      "head_ref": "codex/n1-stage40-connected-20261124",
+      "head_sha": "e82670eaaf1b004d1687534df7379503668b00fb",
+      "base_ref": "codex/n1-milestone-map-20261124",
+      "role": "Independently reviewed closing sequence 35 + 1 (C07) + 2 (C13) + 2 (C12) = 40; complete-source compact component, all 68 extraction channels and exact tagged histories. Every frozen criterion is unchanged; concurrent PR65 evidence is preserved without additional credit."
+    },
+    {
+      "number": 79,
+      "title": "C14/C15: complete source duality and positive compact input budgets",
+      "head_ref": "codex/n1-stage45-interface-20261124",
+      "head_sha": "567ccaaf13f1d1153f9fd1a9814564c41bdc57e7",
+      "base_ref": "codex/n1-milestone-map-20261124",
+      "role": "Reviewed 17-file complete-interface packet at 41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a and evidence-only ledger at 567ccaaf13f1d1153f9fd1a9814564c41bdc57e7. All 21 curvature channels, complete polynomial sources/contacts, enlarged compact envelopes and exact next-input tests; no new completion points. This is the observed pre-coordination head."
+    },
+    {
+      "number": 87,
+      "title": "Certify thermal mean-row obstruction and full-source norm limits",
+      "head_ref": "codex/n1-stage45-mean-row-20261124",
+      "head_sha": "85d82a5c4284f709a59632f6ba73719afa00b8bf",
+      "base_ref": "codex/n1-milestone-map-20261124",
+      "role": "Separately reviewed eleven-file Issue83 packet at ca4c1a29a649893923487212a70d5de458fe7ffa and evidence-only ledger at 85d82a5c4284f709a59632f6ba73719afa00b8bf. Exact full thermal 12^4 canonical-row obstruction with nearby-domain proof, complete source/norm witnesses and explicit scope limits. All 75 criteria, 225 entire route records and 542 previous evidence records are preserved; no additional points. This is the observed pre-coordination head."
+    },
+    {
+      "number": 82,
+      "title": "Prove complete grouped and first-step bounds toward Wilson 45",
+      "head_ref": "codex/n1-stage45-20261124",
+      "head_sha": "1aa5fb4d170c5d9c3cb87b772b2efcef4e7dc7d2",
+      "base_ref": "codex/n1-milestone-map-20261124",
+      "role": "Reviewed complete grouped, curved, mass-response and first-step packet at the final proof head, merged into the research branch at 8316bf4e302d1e3c734f433907e174c983628666. Every source, vacuum factor and physical next-input obligation remains. No new milestone credit."
+    },
+    {
+      "number": 93,
+      "title": "Prove intrinsic linear covariance and complete physical local mass-source bounds",
+      "head_ref": "work/92-intrinsic-covariance",
+      "head_sha": "7431c81c973e0fd799c0b650ab99604ebf8bf0c6",
+      "base_ref": "codex/n1-milestone-map-20261124",
+      "role": "Separately reviewed complete intrinsic inverse and physical local scalar-mass source packet at 0990c20ef270141628cdc9ca697c9189cbf3075d, merged at 6ff25ddf413ac4525122118588276d11563001b6. Its sixteen research files and Issue 92 task are preserved. Full critical normalization and generated-input closure remain open; no new milestone credit."
+    },
+    {
+      "number": 95,
+      "title": "C14/C15: complete rough histories and scalar energy bounds",
+      "head_ref": "codex/n1-stage45-energy-rough-20261124",
+      "head_sha": "84ef0be19eedb1ed3ef03e0ce645b6fa1ae9108a",
+      "base_ref": "codex/n1-milestone-map-20261124",
+      "role": "Separately reviewed 22-file Issue 91 packet at 51eed26cea31f52bb42cce5756032b9149c377b2 and evidence-only ledger at 84ef0be19eedb1ed3ef03e0ce645b6fa1ae9108a. Complete grouped fermion histories, centered and fine-linear coefficient-energy components, actual fixed-group flat-terminal scalar precision, and Gaussian/terminal source bounds. All 75 criteria, 225 entire route records and 553 previous evidence records are preserved; no new milestone credit. This is the observed pre-coordination head."
+    },
+    {
+      "number": 101,
+      "title": "Prove curved grouped scalar control and sharpen complete Wilson source bounds",
+      "head_ref": "codex/n1-stage45-curved-20261124",
+      "head_sha": "592b345aa281c4e8cc6907972244556c49e24174",
+      "base_ref": "codex/n1-milestone-map-20261124",
+      "role": "Separately reviewed 23-file Issue 99 scientific packet at 69a7af9016b7a02a9df451631da2b36521117231, with append-only evidence and independent preservation review at 592b345aa281c4e8cc6907972244556c49e24174. Coupling-uniform actual kernel chart, curved grouped scalar cuts and retained force costs, complete physical source bounds, original Wilson normalization and residual Ward response. All 75 criteria, 225 route records and 575 prior evidence records are preserved; no new credit. This is the observed head before the provenance refresh."
+    },
+    {
+      "number": 106,
+      "title": "Quantify complete physical Ward conditioning toward Wilson score 41",
+      "head_ref": "codex/n1-stage41-ward-20261124",
+      "head_sha": "cb8fca75b64ccb079672c084dcce9a4fdba34ab7",
+      "base_ref": "codex/n1-milestone-map-20261124",
+      "role": "Separately reviewed 24-file Issue 104 scientific packet at 811584c992ce5270a7be4a0ec8f5d5b0670b35f9, with append-only evidence and the distinct preservation review at cb8fca75b64ccb079672c084dcce9a4fdba34ab7. Complete mass marks, full source/reference comparison, terminal Ward-root margins, explicit ordered-limit separation and full stationary scalar remainder. All 75 criteria, 225 entire route records and 598 prior evidence records are preserved; no new credit. This is the observed head before the provenance refresh."
+    },
+    {
+      "number": 108,
+      "title": "Bound complete physical sources, Ward response and scalar output toward 41",
+      "head_ref": "codex/n1-stage41-physical-20261125",
+      "head_sha": "440c368d0a538fc167e78ead27048feb890665e2",
+      "base_ref": "codex/n1-milestone-map-20261124",
+      "role": "Separately reviewed 18-file Issue 107 science at e381edb5441c9ff0dd4d900a9e31cf32453f075a and evidence-only metadata at 440c368d0a538fc167e78ead27048feb890665e2. Entire original source functional and curvature powers, physical Ward reflection and thermal-state response, and complete first-output scalar component. All 75 criteria, 225 entire route records and 622 previous evidence objects are preserved; no new credit. Observed pre-provenance head."
+    },
+    {
+      "number": 109,
+      "title": "Prove two exact obstructions in the continuation toward 41",
+      "head_ref": "codex/n1-stage41-domain-20261125",
+      "head_sha": "b1ad828db63243a62941cc7416fe970710ffc654",
+      "base_ref": "codex/n1-milestone-map-20261124",
+      "role": "Separately reviewed ten-file Issue107 follow-up at science 38750b16933fdfb1198d8f589f0586d5e6f6af02 and evidence-only metadata b1ad828db63243a62941cc7416fe970710ffc654. Complete auxiliary Ward inference counterexamples and intrinsic-domain noninclusion retain their exact scopes, all 806 inherited blobs, the frozen PR108 packet, 640 prior evidence objects, 75 criteria and 225 whole route records. No new credit. Observed pre-provenance head."
+    }
+  ]
+}

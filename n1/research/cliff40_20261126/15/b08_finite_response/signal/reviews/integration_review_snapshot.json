@@ -1,0 +1,44 @@
+{
+  "date": "2026-11-26 America/Los_Angeles",
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/b08_force_signal",
+  "integration_author": "ChatGPT GPT-6 Astra Pro /root",
+  "scientific_parent": "7dba9ad120ce6151420eb2d4e7b653d873c5bbac",
+  "decision": "Accepted as an accurate finite-physical-bound and retrospective-accounting integration; original B08 remains open.",
+  "scope": "Analytic summary consistency and static reproduction-entry review. No aggregate replay or independent full response-proof review claimed here.",
+  "independence": "Reviewer authored the signal and preceding force components. Signal-summary verification is an author consistency check; root independently reviewed the signal theorem. Reviewer did not author the integration files, gauge proof, response proof or scoring proposal.",
+  "files": [
+    {
+      "file": "README.md",
+      "bytes": 9922,
+      "sha256": "319bc34da7b905b6d58d6d3f34a9ac80f837b7fe1e214fec41773435d6740a2c",
+      "git_blob": "76927ee3acff5e6d84c5335dbf536c9fed3452c5"
+    },
+    {
+      "file": "WORK_PACKET.md",
+      "bytes": 2326,
+      "sha256": "80fe140b6ba49cb8551485966ea3479abf20fb78fcd4e7feeea4b435a2a3f382",
+      "git_blob": "16c549379178a8617353267abe6722c6cccef572"
+    },
+    {
+      "file": "reproduce.py",
+      "bytes": 1787,
+      "sha256": "e3d4504686269f1a5d2ea7fca96c3e4957b4de8aceb3ce967efea68b1b57841a",
+      "git_blob": "bca7c9a253fb9443d311517676cbd60db7666cb4"
+    }
+  ],
+  "response_proof_compared": {
+    "file": "response/complete_current_mass_response.md",
+    "bytes": 22063,
+    "sha256": "40dda8c1535dd7c3d510d5d40ef9924ca35c50c8ea88948cb288578ec8a3e546",
+    "git_blob": "7cef0fc78dbbce36fd7269e01a7a093cc6f54ffa"
+  },
+  "review_file": {
+    "file": "signal/reviews/integration_review.md",
+    "bytes": 6976,
+    "sha256": "cb59257134ce88d9adf42f1936373856dac73e91cfd8a28f5d510de007809b4b",
+    "git_blob": "40edb89d96ea81b09452fc76504f32e23207d001"
+  },
+  "readme_relative_markdown_links": "All current relative Markdown links resolve to files inside the packet.",
+  "aggregate_replay": "Not run by this integration reviewer; coordinator records the separate scientific replay receipts and final manifest."
+}

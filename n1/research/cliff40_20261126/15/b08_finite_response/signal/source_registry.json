@@ -1,0 +1,29 @@
+[
+  {
+    "file": "sources/physical_current_discrete_wronskian.md",
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "ref": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+    "path": "n1/research/cliff40_20261126/15/b08_signal/determinant/physical_current_discrete_wronskian.md",
+    "bytes": 17900,
+    "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528",
+    "git_blob": "fea56c07aefea11f69174a4652f3d9c40f340e37"
+  },
+  {
+    "file": "sources/strictness_attempt.md",
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "ref": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+    "path": "n1/research/cliff40_20261126/15/b08_signal/determinant/strictness_attempt.md",
+    "bytes": 5871,
+    "sha256": "d8a3c154fc2dd97a4f05f3637ee7db9b2e5580a33dcc3db13f836e8750d16081",
+    "git_blob": "58a611663e0aef125dfcf72f80cb6bd404e9ffbb"
+  },
+  {
+    "file": "sources/interacting_time_smoothing.md",
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "ref": "7dba9ad120ce6151420eb2d4e7b653d873c5bbac",
+    "path": "n1/research/cliff40_20261126/15/b08_physical_bounds/force/interacting_time_smoothing.md",
+    "bytes": 15585,
+    "sha256": "167bbb065bc31036c5584d86a335c1be618b7523c649e545feefa236d8c9ea4b",
+    "git_blob": "4976e641bcdcabd642dc5ee9e1d52b8b48081ad7"
+  }
+]

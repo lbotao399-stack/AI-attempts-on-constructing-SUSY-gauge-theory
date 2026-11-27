@@ -1,0 +1,73 @@
+{
+  "human_operator": "Li Botao",
+  "actual_ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "date": "2026-11-26 America/Los_Angeles",
+  "scientific_parent": "7dba9ad120ce6151420eb2d4e7b653d873c5bbac",
+  "scientific_replays": [
+    {
+      "component": "signal",
+      "named_assertions": 107,
+      "reviewer": "/root",
+      "frozen_replay": "PASS",
+      "review": "reviews/signal_review.md",
+      "receipt": "reviews/signal_review_snapshot.json",
+      "scope": "Analytic full physical spectral bound; finite exact algebra/traces are auxiliary."
+    },
+    {
+      "component": "gauge",
+      "named_assertions": 39,
+      "reviewer": "/root/b08_force_signal",
+      "frozen_replay": "PASS",
+      "review": "signal/reviews/gauge_review.md",
+      "receipt": "signal/reviews/gauge_review_snapshot.json",
+      "scope": "Full canonical density/source gauge variation; separate scalar initial-plaquette-domain bound."
+    },
+    {
+      "component": "response",
+      "named_assertions": 576,
+      "reviewer": "/root",
+      "frozen_replay": "PASS",
+      "review": "reviews/mass_response_review.md",
+      "receipt": "reviews/mass_response_review_snapshot.json",
+      "scope": "Complete physical first mass marks with explicit exponential volume cost; finite exact fixtures are auxiliary."
+    }
+  ],
+  "accounting_tests": {
+    "milestone_tests": 7,
+    "synthetic_completion_subsets": 32,
+    "historical_products_byte_identical": 4,
+    "coordination_original_tests": 10,
+    "coordination_fractional_tests": 6,
+    "reviewer": "/root",
+    "status": "PASS"
+  },
+  "scientific_score_claim": {
+    "original_map_1_0_0_wilson": 40,
+    "refined_map_1_1_0_wilson_rational": {
+      "numerator": 201,
+      "denominator": 5
+    },
+    "accounting_baseline_delta_rational": {
+      "numerator": 1,
+      "denominator": 5
+    },
+    "new_mathematical_point_increment_from_revision": 0,
+    "original_B08_status": "open",
+    "native_routes": [
+      25,
+      26
+    ]
+  },
+  "publication_sequence": [
+    "Publish immutable scientific proofs and distinct review records.",
+    "Pin those actual reviews in the accepted canonical refinement and regenerate exact products.",
+    "Copy the exact canonical assessment blob into coordination and record real proof/source commits."
+  ],
+  "isolation_path_mapping": {
+    "scoring-work/n1/milestones/": "n1/milestones/",
+    "coordination-work/coordination/": "coordination/",
+    "integration-work/README.md": "README.md",
+    "integration-work/n1/README.md": "n1/README.md"
+  },
+  "scope": "Candidate snapshots record pre-publication working paths and pending labels. They do not claim nonexistent review commits. Canonical acceptance and coordination pins are established only in the subsequent actual commits."
+}

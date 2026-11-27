@@ -1,0 +1,74 @@
+{
+  "reviewer": "Li Botao / ChatGPT GPT-6 Astra Pro /root",
+  "implementation_author": "/root/b08_transport_closure",
+  "scientific_parent": "7dba9ad120ce6151420eb2d4e7b653d873c5bbac",
+  "decision": "accepted at bounded scope; real review pins required before reviewed canonical publication",
+  "replays": [
+    {
+      "command": "python3 -I -B n1/milestones/test_refined_scoring.py",
+      "working_directory": "scoring-work",
+      "exit_code": 0,
+      "tests": 7,
+      "synthetic_subsets": 32
+    },
+    {
+      "command": "python3 -I -B n1/milestones/manage.py check",
+      "working_directory": "scoring-work",
+      "exit_code": 0,
+      "assessment_state": "proposed",
+      "wilson_exact_numerator": 201,
+      "wilson_exact_denominator": 5
+    }
+  ],
+  "evidence_blob_checks": 17,
+  "files": [
+    {
+      "path": "scoring-work/n1/milestones/manage.py",
+      "bytes": 40130,
+      "sha256": "5135668c7642efda0804d7f7077385965861c0065c81e2188308d117ed5cd723",
+      "git_blob": "974d7b80e2d1e32cd54a8b4dc060ea9e1af18532"
+    },
+    {
+      "path": "scoring-work/n1/milestones/test_refined_scoring.py",
+      "bytes": 7151,
+      "sha256": "f18da95014d2f3b3e7d30aa178e5302c9f80963dcbc957f1843549c074ca8a87",
+      "git_blob": "b29dd592ed17c35170f9bada65196402dbd5afb4"
+    },
+    {
+      "path": "scoring-work/n1/milestones/ledger.json",
+      "bytes": 1221668,
+      "sha256": "036814ce6a37ba8bde4ca031f7cccca139560a7e3fca2e9352b82a4bc57252a7",
+      "git_blob": "3aaf9cb48b0a33a16c0dc23453d825ad6e27bf5e"
+    },
+    {
+      "path": "scoring-work/n1/milestones/assessment.json",
+      "bytes": 7142,
+      "sha256": "0b75e4b737f2f1ccc41901f6ac042df3dc828c4f2b5ea4ad8564f45400a2376f",
+      "git_blob": "0ed098374819caaaf6c60c9da7518b5b300f07a7"
+    },
+    {
+      "path": "scoring-work/n1/milestones/B08_refinement_1_1.md",
+      "bytes": 24487,
+      "sha256": "286cdf29a6fe628eb2f7cf4ac8639d2dea01d6cdc8a4c85524f3f3be5fb15d1e",
+      "git_blob": "5e209206ed0a92c7dbc3d4ddfdd7177e4787f619"
+    },
+    {
+      "path": "scope/gate1_evidence_audit.md",
+      "bytes": 11912,
+      "sha256": "beab380c10d81f7e1962a69db546d876cf2712fa60cbcb58a3daebe612450bf6",
+      "git_blob": "a27f5b36edb46a3932e798406622bde907d5b2d8"
+    },
+    {
+      "path": "scope/source_registry.json",
+      "bytes": 11359,
+      "sha256": "390e6a8b71008b263076ef915364319c03432c1c3add6c282b89c9c2e98716ca",
+      "git_blob": "0235f194a5be27ba410915694a505e1d6a8bfc3d"
+    },
+    {
+      "path": "reviews/scoring_implementation_review.md",
+      "bytes": 8071,
+      "sha256": "e59273ff305cea3622bde7144a8d01e2e4c8b250de9a27ea9438dcf1c9adee75",
+      "git_blob": "69d83609d735a5f152e6926be75198745b0b94f3"
+    }
+  ]
+}

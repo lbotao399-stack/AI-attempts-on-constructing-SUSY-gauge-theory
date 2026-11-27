@@ -1,0 +1,61 @@
+{
+  "parent_commit": "7dba9ad120ce6151420eb2d4e7b653d873c5bbac",
+  "canonical_scientific_pin": "b1ad828db63243a62941cc7416fe970710ffc654",
+  "files": [
+    {
+      "path": "n1/milestones/manage.py",
+      "git_blob": "cc41678f81f75af08e8f921c6f98e110260cda5e",
+      "bytes": 23094,
+      "sha256": "b759edebac357665b01e0f1aca2a8ef96ab889769503342e7a7e12098adfc3d3"
+    },
+    {
+      "path": "n1/milestones/ledger.json",
+      "git_blob": "e4de9bd123cb27b6aa89fdc5f597a5df0b913d74",
+      "bytes": 1179719,
+      "sha256": "79a312a4e18ad644d04fbc11f65fcf5c9cbecb44c9f1b7d031d22304ad8a51a7"
+    },
+    {
+      "path": "n1/milestones/README.md",
+      "git_blob": "583117085ef38910345c8d7e402803b261f6cab6",
+      "bytes": 35183,
+      "sha256": "a963539c79b3d6e6b4b879a2b68992f03266101e060a195a5b6b337d76a8b7b6"
+    },
+    {
+      "path": "n1/milestones/catalog.md",
+      "git_blob": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "bytes": 683463,
+      "sha256": "2b9a5235787ae99521939758ab8a42bb307901bae7d0b9dec92973d30d625c88"
+    },
+    {
+      "path": "n1/milestones/workflow.md",
+      "git_blob": "3f735d72c96156543597a3ac50c9511bd0bf2d4c",
+      "bytes": 7930,
+      "sha256": "f069fa1b60e6d773c6525a773b761c97d117e18c22a1d5385cd9fb4ddc4c94c0"
+    },
+    {
+      "path": "n1/milestones/revisions.md",
+      "git_blob": "9bc4ce23d62048f1a7bc4653965ecc346aab5555",
+      "bytes": 14444,
+      "sha256": "6bb9c033ef946a5d402f7be8cd5b46d1d3fbcc3cce855430d7f6edda6eab47b0"
+    },
+    {
+      "path": "n1/milestones/assessment.json",
+      "git_blob": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+      "bytes": 2408,
+      "sha256": "6a9e4cefec6867c4ae4bc31e42ff22d46e797bd94849980e7b77d2b5278f8847"
+    },
+    {
+      "path": "n1/milestones/scope_audit.md",
+      "git_blob": "120f23f7ca2931b0760c97fbe806e1658027b04b",
+      "bytes": 30103,
+      "sha256": "4fc02bcf3b2da28523e06d0b65d5090e03a7c27da727f14fd8cde645decc64cb"
+    },
+    {
+      "path": "n1/milestones/obstructions.md",
+      "git_blob": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "bytes": 43674,
+      "sha256": "a7642c0968860bdae97099cbf697e9c44e0ca7486a31ee5de0695bf3540dc710"
+    }
+  ],
+  "all_local_git_blobs_match_remote_parent": true
+}

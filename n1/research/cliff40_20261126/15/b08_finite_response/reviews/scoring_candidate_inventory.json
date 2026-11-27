@@ -1,0 +1,244 @@
+{
+  "client_date": "2026-11-26",
+  "client_timezone": "America/Los_Angeles",
+  "receipt_date_utc": "2026-11-27",
+  "parent_commit": "7dba9ad120ce6151420eb2d4e7b653d873c5bbac",
+  "assessment_state": "proposed",
+  "canonical_root_and_remote_untouched": true,
+  "candidate_canonical_modified": [
+    {
+      "path": "n1/milestones/README.md",
+      "bytes": 37411,
+      "sha256": "38ed952e2f0dd8919f511ae5339cd2ab988b67cb0ab47464863824387acda5c6"
+    },
+    {
+      "path": "n1/milestones/assessment.json",
+      "bytes": 7142,
+      "sha256": "0b75e4b737f2f1ccc41901f6ac042df3dc828c4f2b5ea4ad8564f45400a2376f"
+    },
+    {
+      "path": "n1/milestones/catalog.md",
+      "bytes": 716535,
+      "sha256": "3fb972013d35b3b3cffdcb4e203416c1a9392423f95687e28a443be45ac978ed"
+    },
+    {
+      "path": "n1/milestones/ledger.json",
+      "bytes": 1221668,
+      "sha256": "036814ce6a37ba8bde4ca031f7cccca139560a7e3fca2e9352b82a4bc57252a7"
+    },
+    {
+      "path": "n1/milestones/manage.py",
+      "bytes": 40130,
+      "sha256": "5135668c7642efda0804d7f7077385965861c0065c81e2188308d117ed5cd723"
+    },
+    {
+      "path": "n1/milestones/revisions.md",
+      "bytes": 16566,
+      "sha256": "8d1119802c582dd7b5404f8b377ec34da9aab41079ddd38b5031a59e8b8c8e36"
+    },
+    {
+      "path": "n1/milestones/scope_audit.md",
+      "bytes": 30578,
+      "sha256": "f1581700bce9843e99811a1c9b68963e75efb5b5e0a051b9fdf87d83b5a22df9"
+    },
+    {
+      "path": "n1/milestones/workflow.md",
+      "bytes": 10297,
+      "sha256": "142bf6ab03c2e4cbbe399995c33988ce52261cc02ee2c0109a2f44060bc99b66"
+    }
+  ],
+  "candidate_canonical_added": [
+    {
+      "path": "n1/milestones/B08_refinement_1_1.md",
+      "bytes": 24487,
+      "sha256": "286cdf29a6fe628eb2f7cf4ac8639d2dea01d6cdc8a4c85524f3f3be5fb15d1e"
+    },
+    {
+      "path": "n1/milestones/history/map_1_0_0/README.md",
+      "bytes": 35183,
+      "sha256": "a963539c79b3d6e6b4b879a2b68992f03266101e060a195a5b6b337d76a8b7b6"
+    },
+    {
+      "path": "n1/milestones/history/map_1_0_0/assessment.json",
+      "bytes": 2408,
+      "sha256": "6a9e4cefec6867c4ae4bc31e42ff22d46e797bd94849980e7b77d2b5278f8847"
+    },
+    {
+      "path": "n1/milestones/history/map_1_0_0/catalog.md",
+      "bytes": 683463,
+      "sha256": "2b9a5235787ae99521939758ab8a42bb307901bae7d0b9dec92973d30d625c88"
+    },
+    {
+      "path": "n1/milestones/history/map_1_0_0/ledger.json",
+      "bytes": 1179719,
+      "sha256": "79a312a4e18ad644d04fbc11f65fcf5c9cbecb44c9f1b7d031d22304ad8a51a7"
+    },
+    {
+      "path": "n1/milestones/history/map_1_0_0/manage.py",
+      "bytes": 23094,
+      "sha256": "b759edebac357665b01e0f1aca2a8ef96ab889769503342e7a7e12098adfc3d3"
+    },
+    {
+      "path": "n1/milestones/history/map_1_0_0/obstructions.md",
+      "bytes": 43674,
+      "sha256": "a7642c0968860bdae97099cbf697e9c44e0ca7486a31ee5de0695bf3540dc710"
+    },
+    {
+      "path": "n1/milestones/history/map_1_0_0/revisions.md",
+      "bytes": 14444,
+      "sha256": "6bb9c033ef946a5d402f7be8cd5b46d1d3fbcc3cce855430d7f6edda6eab47b0"
+    },
+    {
+      "path": "n1/milestones/history/map_1_0_0/scope_audit.md",
+      "bytes": 30103,
+      "sha256": "4fc02bcf3b2da28523e06d0b65d5090e03a7c27da727f14fd8cde645decc64cb"
+    },
+    {
+      "path": "n1/milestones/history/map_1_0_0/workflow.md",
+      "bytes": 7930,
+      "sha256": "f069fa1b60e6d773c6525a773b761c97d117e18c22a1d5385cd9fb4ddc4c94c0"
+    },
+    {
+      "path": "n1/milestones/test_refined_scoring.py",
+      "bytes": 7151,
+      "sha256": "f18da95014d2f3b3e7d30aa178e5302c9f80963dcbc957f1843549c074ca8a87"
+    }
+  ],
+  "candidate_canonical_unchanged": [
+    {
+      "path": "n1/milestones/obstructions.md",
+      "bytes": 43674,
+      "sha256": "a7642c0968860bdae97099cbf697e9c44e0ca7486a31ee5de0695bf3540dc710"
+    }
+  ],
+  "research_support_files": [
+    {
+      "path": "scope/gate1_evidence_audit.md",
+      "sha256": "beab380c10d81f7e1962a69db546d876cf2712fa60cbcb58a3daebe612450bf6",
+      "bytes": 11912
+    },
+    {
+      "path": "scope/scoring_scope.md",
+      "sha256": "27b089291d487bbff83d5d7d522718ad9d9c26459ba42c3d0c06c0816317f225",
+      "bytes": 10579
+    },
+    {
+      "path": "scope/source_registry.json",
+      "sha256": "390e6a8b71008b263076ef915364319c03432c1c3add6c282b89c9c2e98716ca",
+      "bytes": 11359
+    },
+    {
+      "path": "scope/sources/coupled_response.md",
+      "sha256": "2ac570f51d3c40dd34c72081d8c91b630321a509493e376757d68add900ef4ac",
+      "bytes": 20760
+    },
+    {
+      "path": "scope/sources/coupled_response_certificate.json",
+      "sha256": "dd6929ee3998c821da03279075c5f83ec53a13ac667119765636840bcfb16fae",
+      "bytes": 3123
+    },
+    {
+      "path": "scope/sources/coupled_review.md",
+      "sha256": "a654ff43cee0576e825434b5b16f379256b08aca8e4f90ed2d8fca67164f93c3",
+      "bytes": 8219
+    },
+    {
+      "path": "scope/sources/coverage_map_v1_1.json",
+      "sha256": "28096788f40d5ee5e009dfb20f3e7453d096c6f1223e2eb1a01dbc69509affe2",
+      "bytes": 39969
+    },
+    {
+      "path": "scope/sources/coverage_progress.json",
+      "sha256": "551c21a7a6316f05052ccd42d751899325060b1d1207e858e4ee1b69b0563f7a",
+      "bytes": 2544
+    },
+    {
+      "path": "scope/sources/current_assessment.json",
+      "sha256": "6a9e4cefec6867c4ae4bc31e42ff22d46e797bd94849980e7b77d2b5278f8847",
+      "bytes": 2408
+    },
+    {
+      "path": "scope/sources/current_exploration_rubric.md",
+      "sha256": "617c7fde68b56548eec7f5265b1bd3d8e2066c57f1b90362f3607189abedeed1",
+      "bytes": 3844
+    },
+    {
+      "path": "scope/sources/current_project.json",
+      "sha256": "bf5a447d6374276a1d30a669dd8b4bb02bfe7d11e79baab482d1040b24db3e9b",
+      "bytes": 13648
+    },
+    {
+      "path": "scope/sources/current_workflow.md",
+      "sha256": "f069fa1b60e6d773c6525a773b761c97d117e18c22a1d5385cd9fb4ddc4c94c0",
+      "bytes": 7930
+    },
+    {
+      "path": "scope/sources/live_issue149_snapshot.json",
+      "sha256": "4b819a9ed8ccc18a4d0bc929c120a9a4f38705b11c3032f3dcd20e2e3a56534b",
+      "bytes": 6278
+    },
+    {
+      "path": "scope/sources/mass_normalization.md",
+      "sha256": "89bee8ace296063319cd807623e1bc6b8660e6a94cd988baa5f1a67ae5eb0e9c",
+      "bytes": 9511
+    },
+    {
+      "path": "scope/sources/native_block.md",
+      "sha256": "42951235de2887bb4ab301be7f9ccc3a6faa938ac1d08ddefe2b4c622c15205e",
+      "bytes": 21661
+    },
+    {
+      "path": "scope/sources/native_channels.md",
+      "sha256": "ed02f50b979c4c1e6228e7736d5c68f03e347227c6f504b536162fbde59994b2",
+      "bytes": 27834
+    },
+    {
+      "path": "scope/sources/native_mass_endpoint.md",
+      "sha256": "0d9f9d9f91f13a75fbb431d7c32317a2f96d45dbe0ae472ff4e864aac2fceb34",
+      "bytes": 9838
+    },
+    {
+      "path": "scope/sources/normalization_review.md",
+      "sha256": "0a92fad905215063a9eac7acfa68e8fed035e8ffb33a7757ca128582f4a38b02",
+      "bytes": 5356
+    },
+    {
+      "path": "scope/sources/pr75_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "bytes": 15030
+    },
+    {
+      "path": "scope/sources/verify_coupled_response.py",
+      "sha256": "cfb77848aa0c98064e997148f56027d1b9820956c2a433806de2cb3ae58a45ca",
+      "bytes": 17796
+    },
+    {
+      "path": "scope/sources/ward_identity.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "bytes": 17273
+    },
+    {
+      "path": "scoring-work/build_refinement_proposal.py",
+      "sha256": "bbdaa6167a790eaf35e34f9e48c54536acd0ed466abe2c9268e80bdc6b17b575",
+      "bytes": 26722
+    },
+    {
+      "path": "scoring-work/parent_snapshot.json",
+      "sha256": "1d1a20693ca9c22ea1b14450326d05960cea955070c736ffca783f6e686aa9d5",
+      "bytes": 2223
+    }
+  ],
+  "verification": {
+    "manage_render": "PASS",
+    "manage_check": "PASS",
+    "accounting_tests": 7,
+    "accounting_tests_status": "PASS",
+    "all_completion_subsets_checked": 32,
+    "original_schema_products_byte_identical": 4,
+    "original_milestone_records_preserved": 75,
+    "original_route_records_preserved": 225,
+    "original_evidence_objects_preserved": 650,
+    "scientific_response_frozen_read_only_replay": "PASS"
+  },
+  "review_pending": "Distinct root implementation review and force-agent scientific conjunction/evidence review; no future review pin inserted."
+}

@@ -1,0 +1,73 @@
+{
+  "client_date": "2026-11-26",
+  "client_timezone": "America/Los_Angeles",
+  "receipt_date_utc": "2026-11-27",
+  "scope": "Exact-rational coordination compatibility only; no scientific credit assigned",
+  "parent_commit": "7dba9ad120ce6151420eb2d4e7b653d873c5bbac",
+  "canonical_modified": [
+    {
+      "path": "coordination/manage.py",
+      "bytes": 27853,
+      "sha256": "0a0b4b92faf40b230d21eaed218c6fc08dbb18410e0596600a5d85ce0fda204e"
+    }
+  ],
+  "canonical_added": [
+    {
+      "path": "coordination/test_fixtures/map_1_0_0/COORDINATION.md",
+      "bytes": 23883,
+      "sha256": "2f86bc7775ee76b5572d7ff6faf823d1a489b2fa3afaf6c66d481e5317d0f76d"
+    },
+    {
+      "path": "coordination/test_fixtures/map_1_0_0/assessment.json",
+      "bytes": 2408,
+      "sha256": "6a9e4cefec6867c4ae4bc31e42ff22d46e797bd94849980e7b77d2b5278f8847"
+    },
+    {
+      "path": "coordination/test_fixtures/map_1_0_0/project.json",
+      "bytes": 13648,
+      "sha256": "bf5a447d6374276a1d30a669dd8b4bb02bfe7d11e79baab482d1040b24db3e9b"
+    },
+    {
+      "path": "coordination/test_fixtures/map_1_0_0/tasks.json",
+      "bytes": 51971,
+      "sha256": "f7805b736bf04a8df333e6bcf93c41a05f50cca7ee59794e6135a94cc267d390"
+    },
+    {
+      "path": "coordination/test_fractional_assessment.py",
+      "bytes": 6868,
+      "sha256": "55fcbc12b122a167572af2b0a0a60cf69ec9139779150910f4bfc1c34da7c7f3"
+    }
+  ],
+  "copied_inputs_unchanged": [
+    {
+      "path": "coordination/assessment.json",
+      "bytes": 2408,
+      "sha256": "6a9e4cefec6867c4ae4bc31e42ff22d46e797bd94849980e7b77d2b5278f8847"
+    },
+    {
+      "path": "coordination/project.json",
+      "bytes": 13648,
+      "sha256": "bf5a447d6374276a1d30a669dd8b4bb02bfe7d11e79baab482d1040b24db3e9b"
+    },
+    {
+      "path": "coordination/tasks.json",
+      "bytes": 51971,
+      "sha256": "f7805b736bf04a8df333e6bcf93c41a05f50cca7ee59794e6135a94cc267d390"
+    },
+    {
+      "path": "coordination/test_manage.py",
+      "bytes": 5485,
+      "sha256": "7218bc9d806e746a7f00e647cf986ca4811270261495efe27bebdaec4193074c"
+    }
+  ],
+  "COORDINATION_md_byte_unchanged": true,
+  "verification": {
+    "original_coordination_check": "PASS",
+    "original_coordination_tests": 10,
+    "new_focused_compatibility_tests": 6,
+    "all_tests_status": "PASS",
+    "actual_candidate_assessment_compatibility": "PASS in memory with a synthetic matching blob field; no commit or source pin created",
+    "old_source_pin_and_tasks_unchanged": true
+  },
+  "publication_note": "Root must copy the final actually published assessment bytes and set their real source commit/blob after the reviewed milestone publication. No project, assessment, task registry or ownership change is included here."
+}

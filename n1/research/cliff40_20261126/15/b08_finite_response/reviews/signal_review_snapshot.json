@@ -1,0 +1,46 @@
+{
+  "reviewer": "Li Botao / ChatGPT GPT-6 Astra Pro /root",
+  "author_reviewed": "/root/b08_force_signal",
+  "scientific_parent": "7dba9ad120ce6151420eb2d4e7b653d873c5bbac",
+  "decision": "accepted at stated scope",
+  "replay": {
+    "command": "python3 -I -B verify_physical_current_two_time_bound.py --check",
+    "working_directory": "signal",
+    "process_session": 9918,
+    "exit_code": 0,
+    "output": "PASS: 107 named exact assertions; frozen certificate matches.",
+    "certificate_rewritten": false
+  },
+  "files": [
+    {
+      "path": "signal/physical_current_two_time_bound.md",
+      "bytes": 15518,
+      "sha256": "6d964b992f4dbf152d2c28525bb596d714b7c7a8c4d456097434d232b816d445",
+      "git_blob": "7c9295241c1d17c75791f9d1cacf8eaf2e4f1109"
+    },
+    {
+      "path": "signal/verify_physical_current_two_time_bound.py",
+      "bytes": 18254,
+      "sha256": "6c481de3c76ec55aa6844d2898f18f6f7a8af56aa8e65faf11bb52fd03fc3add",
+      "git_blob": "6d9a1a79e4ca717aad336e6b0f7492dde38a79f6"
+    },
+    {
+      "path": "signal/physical_current_two_time_bound_certificate.json",
+      "bytes": 82311,
+      "sha256": "ef879eb1c12fb05c201a8ab8c6c81da2e453c20e3cf155492d3f37ea1b8ee12b",
+      "git_blob": "0b3e54879102aad3407d420d431e668ec6d64942"
+    },
+    {
+      "path": "signal/source_registry.json",
+      "bytes": 1390,
+      "sha256": "6edad37a208c7424e4f87bf575428ee9e0cf15c3fad8587a7519307af0c83f42",
+      "git_blob": "20ad5eac79822190ae181d3a8513ef9d582a78b9"
+    },
+    {
+      "path": "reviews/signal_review.md",
+      "bytes": 3821,
+      "sha256": "f2746dde0a935f248038af128681558f96b5e7b1c4392461290db0e845131fef",
+      "git_blob": "5c4ee3b05951be2c3a86f9257d1b4971febbf415"
+    }
+  ]
+}

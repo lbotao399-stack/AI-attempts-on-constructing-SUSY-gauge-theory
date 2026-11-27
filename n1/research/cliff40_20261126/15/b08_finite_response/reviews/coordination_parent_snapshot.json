@@ -1,0 +1,43 @@
+{
+  "parent_commit": "7dba9ad120ce6151420eb2d4e7b653d873c5bbac",
+  "files": [
+    {
+      "path": "coordination/manage.py",
+      "git_blob": "bcc8668832735733b8993d5dbc2c121152e36226",
+      "bytes": 21099,
+      "sha256": "7706885446fc2d80f83d29cffa1966e50bc4973c187cf93040fffe32f0878d8e"
+    },
+    {
+      "path": "coordination/project.json",
+      "git_blob": "828bf8fcd9626aae6429632599c6a3394dcc2f66",
+      "bytes": 13648,
+      "sha256": "bf5a447d6374276a1d30a669dd8b4bb02bfe7d11e79baab482d1040b24db3e9b"
+    },
+    {
+      "path": "coordination/assessment.json",
+      "git_blob": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+      "bytes": 2408,
+      "sha256": "6a9e4cefec6867c4ae4bc31e42ff22d46e797bd94849980e7b77d2b5278f8847"
+    },
+    {
+      "path": "coordination/tasks.json",
+      "git_blob": "0e6ee676d6251e8d88ed59bc87d25c401012cfb4",
+      "bytes": 51971,
+      "sha256": "f7805b736bf04a8df333e6bcf93c41a05f50cca7ee59794e6135a94cc267d390"
+    },
+    {
+      "path": "COORDINATION.md",
+      "git_blob": "f301f39b4ac8347dc512c3e01e0a6533e7b80129",
+      "bytes": 23883,
+      "sha256": "2f86bc7775ee76b5572d7ff6faf823d1a489b2fa3afaf6c66d481e5317d0f76d"
+    },
+    {
+      "path": "coordination/test_manage.py",
+      "git_blob": "59a598f16c19caafdb1fdf33e8da5ffbb6ad1e55",
+      "bytes": 5485,
+      "sha256": "7218bc9d806e746a7f00e647cf986ca4811270261495efe27bebdaec4193074c"
+    }
+  ],
+  "all_git_blobs_match_parent": true,
+  "source_pin_and_task_registry_unchanged": true
+}

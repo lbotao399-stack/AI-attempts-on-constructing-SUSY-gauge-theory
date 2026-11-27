@@ -1,0 +1,115 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/b08_transport_closure",
+  "client_date": "2026-11-26",
+  "client_timezone": "America/Los_Angeles",
+  "receipt_date_utc": "2026-11-27",
+  "scope": "Final combined scoring scope and proposed gate1 evidence audit; distinct partition review remains pending",
+  "supersedes": "The initial scoring-only snapshot is explicitly refreshed after the gate1 source additions and final corrected proposal audit. No earlier snapshot hash is asserted for the current registry.",
+  "files": [
+    {
+      "path": "gate1_evidence_audit.md",
+      "bytes": 11912,
+      "sha256": "beab380c10d81f7e1962a69db546d876cf2712fa60cbcb58a3daebe612450bf6"
+    },
+    {
+      "path": "scoring_scope.md",
+      "bytes": 10579,
+      "sha256": "27b089291d487bbff83d5d7d522718ad9d9c26459ba42c3d0c06c0816317f225"
+    },
+    {
+      "path": "source_registry.json",
+      "bytes": 11359,
+      "sha256": "390e6a8b71008b263076ef915364319c03432c1c3add6c282b89c9c2e98716ca"
+    },
+    {
+      "path": "sources/coupled_response.md",
+      "bytes": 20760,
+      "sha256": "2ac570f51d3c40dd34c72081d8c91b630321a509493e376757d68add900ef4ac"
+    },
+    {
+      "path": "sources/coupled_response_certificate.json",
+      "bytes": 3123,
+      "sha256": "dd6929ee3998c821da03279075c5f83ec53a13ac667119765636840bcfb16fae"
+    },
+    {
+      "path": "sources/coupled_review.md",
+      "bytes": 8219,
+      "sha256": "a654ff43cee0576e825434b5b16f379256b08aca8e4f90ed2d8fca67164f93c3"
+    },
+    {
+      "path": "sources/coverage_map_v1_1.json",
+      "bytes": 39969,
+      "sha256": "28096788f40d5ee5e009dfb20f3e7453d096c6f1223e2eb1a01dbc69509affe2"
+    },
+    {
+      "path": "sources/coverage_progress.json",
+      "bytes": 2544,
+      "sha256": "551c21a7a6316f05052ccd42d751899325060b1d1207e858e4ee1b69b0563f7a"
+    },
+    {
+      "path": "sources/current_assessment.json",
+      "bytes": 2408,
+      "sha256": "6a9e4cefec6867c4ae4bc31e42ff22d46e797bd94849980e7b77d2b5278f8847"
+    },
+    {
+      "path": "sources/current_exploration_rubric.md",
+      "bytes": 3844,
+      "sha256": "617c7fde68b56548eec7f5265b1bd3d8e2066c57f1b90362f3607189abedeed1"
+    },
+    {
+      "path": "sources/current_project.json",
+      "bytes": 13648,
+      "sha256": "bf5a447d6374276a1d30a669dd8b4bb02bfe7d11e79baab482d1040b24db3e9b"
+    },
+    {
+      "path": "sources/current_workflow.md",
+      "bytes": 7930,
+      "sha256": "f069fa1b60e6d773c6525a773b761c97d117e18c22a1d5385cd9fb4ddc4c94c0"
+    },
+    {
+      "path": "sources/live_issue149_snapshot.json",
+      "bytes": 6278,
+      "sha256": "4b819a9ed8ccc18a4d0bc929c120a9a4f38705b11c3032f3dcd20e2e3a56534b"
+    },
+    {
+      "path": "sources/mass_normalization.md",
+      "bytes": 9511,
+      "sha256": "89bee8ace296063319cd807623e1bc6b8660e6a94cd988baa5f1a67ae5eb0e9c"
+    },
+    {
+      "path": "sources/native_block.md",
+      "bytes": 21661,
+      "sha256": "42951235de2887bb4ab301be7f9ccc3a6faa938ac1d08ddefe2b4c622c15205e"
+    },
+    {
+      "path": "sources/native_channels.md",
+      "bytes": 27834,
+      "sha256": "ed02f50b979c4c1e6228e7736d5c68f03e347227c6f504b536162fbde59994b2"
+    },
+    {
+      "path": "sources/native_mass_endpoint.md",
+      "bytes": 9838,
+      "sha256": "0d9f9d9f91f13a75fbb431d7c32317a2f96d45dbe0ae472ff4e864aac2fceb34"
+    },
+    {
+      "path": "sources/normalization_review.md",
+      "bytes": 5356,
+      "sha256": "0a92fad905215063a9eac7acfa68e8fed035e8ffb33a7757ca128582f4a38b02"
+    },
+    {
+      "path": "sources/pr75_condition.md",
+      "bytes": 15030,
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "path": "sources/verify_coupled_response.py",
+      "bytes": 17796,
+      "sha256": "cfb77848aa0c98064e997148f56027d1b9820956c2a433806de2cb3ae58a45ca"
+    },
+    {
+      "path": "sources/ward_identity.md",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    }
+  ]
+}

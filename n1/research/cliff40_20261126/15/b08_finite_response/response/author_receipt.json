@@ -1,0 +1,34 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/b08_connected_mass",
+  "human_operator": "Li Botao",
+  "scientific_parent": "7dba9ad120ce6151420eb2d4e7b653d873c5bbac",
+  "command_executed": "python3 -I -B verify_complete_current_mass_response.py",
+  "result": "PASS: 576 declared exact checks; certificate written.",
+  "files": [
+    {
+      "path": "complete_current_mass_response.md",
+      "bytes": 22063,
+      "sha256": "40dda8c1535dd7c3d510d5d40ef9924ca35c50c8ea88948cb288578ec8a3e546",
+      "git_blob": "7cef0fc78dbbce36fd7269e01a7a093cc6f54ffa"
+    },
+    {
+      "path": "verify_complete_current_mass_response.py",
+      "bytes": 19874,
+      "sha256": "a912e65bb4379d271d3997e05c2af201acf057cd331cf8749bab3b439cb3123a",
+      "git_blob": "9cb04ae8ad8ca9701501a51998489ecd55585591"
+    },
+    {
+      "path": "complete_current_mass_response_certificate.json",
+      "bytes": 30333,
+      "sha256": "9b75eb7d7f720a283df1b5ff0ddbc3f6199eb29da869d7846d8de5bdc03b0a23",
+      "git_blob": "61e639e6a1e35af453fcf37d99093eba42d26e17"
+    },
+    {
+      "path": "source_registry.json",
+      "bytes": 3394,
+      "sha256": "85b20afb9fb3e3bfaf3ce2c6670168077de5565ae89855efedccfbca7e1acd7b",
+      "git_blob": "fee4cb904568d338054319efd505a951909b26f6"
+    }
+  ],
+  "scope": "Author generation receipt. A distinct root read-only --check replay and analytic review are separate; no independent review is claimed here."
+}

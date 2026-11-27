@@ -2894,3 +2894,71 @@ RC-prime remain distinct; no full-C15 prerequisite is introduced.
 **Signed:** `/root`, with component authors `/root/b08_force_signal`,
 `/root/b08_connected_mass`, `/root/b08_transport_closure`;
 ChatGPT, GPT-6 Astra Pro, operated by Li Botao.
+
+## 26 November 2026 — B08 complete finite response and reviewed fifth-point refinement
+
+Human operator: **Li Botao**. Actual AI system: **ChatGPT, GPT-6 Astra Pro**.
+Coordinator: `/root`; distinct authors/reviewers are identified in the packet.
+Issue 149 / `cliff40-15`, continuing original B08 under Issues 104 and 15.
+Parent: `7dba9ad120ce6151420eb2d4e7b653d873c5bbac`, existing PR 166.
+
+The new packet is
+`n1/research/cliff40_20261126/15/b08_finite_response/`. It proves a sharp
+two-time lower bound for the original complete current Wronskian, with
+coefficients `6/N` for even periods and `6N/(N^2-9)` for odd periods at
+the original separation. Combining it with the earlier complete
+Ward/Gram smoothing bound retains the full transverse defect, all three
+selfcorrelations and their subtraction. The lower enclosure is not
+certified positive on the required interacting trajectory.
+
+The complete canonical density gauge derivative has relative norm bounded
+by `(||dot B||_1 + ||dot A_can||_1/2)/(1+m)`, hence by
+`6g sum|A_link|/(1+m)` on the stated spatial-link path. The complete polar
+source response and source-row derivatives remain. The separate scalar
+Wilson exponent change is bounded by `12 sum|A_link| + 12 sum|A_link|^2`
+on its explicit initial plaquette domain. These are not a comparison of
+arbitrary changed noncommuting thermal words.
+
+The complete current mass-response theorem differentiates all source
+kernels, propagation factors and original normalization. Its exact
+centered half-step price is `3N^4/[2(1+m)]`; the strip majorant and the
+short-period trace ratio are explicit. It bounds the actual connected
+determinant/defect first marks, with exponential spatial-volume cost. No
+uniform physical response, critical trajectory or new B08 closure is
+claimed. The original signed cap, all spinor entries, clover leaves,
+cubic defect, higher-degree contacts, physical thermal prescription and
+independent integrations are retained.
+
+Distinct frozen replays passed **107**, **39** and **576** named checks for
+signal, density and response respectively. Their analytic theorems and
+finite auxiliary fixtures retain separate scopes. The scientific authors
+and reviewers are different agents in the same stated model family; this
+is internal AI review, not external human refereeing or formal proof.
+
+The user's requested 40.2 is supported by an explicitly versioned,
+total-preserving B08 refinement. Its five complete-or-zero parts each
+carry one fifth. All 75 original milestone identifiers, all 225 original
+route records and all original acceptance/dependency fields are retained.
+Only the already proved complete finite-regulator physical prescription
+and response is credited: `40 + 1/5 = 201/5 = 40.2`. This is a revised
+accounting baseline, with **zero new mathematical score increment claimed
+by the revision**. Native scores remain 25 and 26. The original map 1.0.0
+Wilson assessment remains 40, and original Wilson B08 remains **open**.
+
+The first part retains PR 75 attribution to **Claude Code, Anthropic,
+claude-fable-5-2, under Li Botao**. It does not claim nondegeneracy on the
+required tuning domain, actual tuning, a compatible interacting trajectory
+or its locality/full-source identification. Quantified residuals satisfying
+the original physical mass limit are allowed; exact roots and endpoint
+brackets are sufficient methods. No physical gap or extra full-C15
+requirement is added. The separate 37/100 operational inventory is not
+converted into credit.
+
+The proposal has distinct scientific-conjunction and implementation
+reviews. Seven exact accounting tests passed, including all 32 synthetic
+part-completion subsets and byte-identical regeneration of all four old
+map products. Coordination compatibility passed its 10 original and 6 new
+focused tests. Real immutable review pins precede canonical registration;
+the subsequent coordination snapshot copies the exact canonical assessment
+blob and does not assign separate scientific credit.
+

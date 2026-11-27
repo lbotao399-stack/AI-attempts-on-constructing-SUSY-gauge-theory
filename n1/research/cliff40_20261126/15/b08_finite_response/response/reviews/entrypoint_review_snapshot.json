@@ -1,0 +1,122 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/b08_connected_mass",
+  "human_operator": "Li Botao",
+  "scientific_parent": "7dba9ad120ce6151420eb2d4e7b653d873c5bbac",
+  "scope": "Distinct internal AI review of two introductory entrypoint edits; no new mathematical or score-award review. Reviewer authored the linked mass-response component, not these entrypoint edits.",
+  "files": [
+    {
+      "repository_path": "README.md",
+      "parent": {
+        "path": "/workspace/scratch/ce0394b0c606/susy-lattice/README.md",
+        "bytes": 3979,
+        "sha256": "061cbec29a07bcc817bfa071f04390c7d218b3a2e2bf9471dff10bf1a0ea2140",
+        "git_blob": "fa303882420d6dfd2ea2e5efdd1cfe789c8a1870"
+      },
+      "candidate": {
+        "path": "/workspace/scratch/ce0394b0c606/b08-next40p2/integration-work/README.md",
+        "bytes": 4594,
+        "sha256": "811647e407f8d1932cd8fa2854b8469b68ced86228a4bccf034f4e65faae6831",
+        "git_blob": "bb71e6448b3740877e2833f02213ef37f096d57f"
+      },
+      "changes": [
+        {
+          "operation": "replace",
+          "parent_lines": [
+            9,
+            9
+          ],
+          "candidate_lines": [
+            9,
+            11
+          ]
+        },
+        {
+          "operation": "replace",
+          "parent_lines": [
+            13,
+            13
+          ],
+          "candidate_lines": [
+            15,
+            15
+          ]
+        },
+        {
+          "operation": "replace",
+          "parent_lines": [
+            17,
+            17
+          ],
+          "candidate_lines": [
+            19,
+            19
+          ]
+        },
+        {
+          "operation": "replace",
+          "parent_lines": [
+            36,
+            36
+          ],
+          "candidate_lines": [
+            38,
+            38
+          ]
+        }
+      ],
+      "unchanged_tail_anchor": "## Reproduce",
+      "unchanged_tail_bytes": 305,
+      "unchanged_tail_sha256": "23db0b8409c235787d47e2e304f5092a1c0006dcbf01f1f7bb201de2aced1b2e"
+    },
+    {
+      "repository_path": "n1/README.md",
+      "parent": {
+        "path": "/workspace/scratch/ce0394b0c606/susy-lattice/n1/README.md",
+        "bytes": 28941,
+        "sha256": "1b8c821e1f9cac5432529a059e75a95fe91d30a907b07f80613ef89e7f67e939",
+        "git_blob": "f78362b6d2afc812137a3380ff9aa39633cb3d1c"
+      },
+      "candidate": {
+        "path": "/workspace/scratch/ce0394b0c606/b08-next40p2/integration-work/n1/README.md",
+        "bytes": 29337,
+        "sha256": "1de6dbec2d61cbf0d08e7c2b747a2b4b150cda9f1dee6f2da35291a37e94d90c",
+        "git_blob": "08dd4498e64d10ecef92fdfb43233763a6213f18"
+      },
+      "changes": [
+        {
+          "operation": "replace",
+          "parent_lines": [
+            3,
+            3
+          ],
+          "candidate_lines": [
+            3,
+            3
+          ]
+        },
+        {
+          "operation": "replace",
+          "parent_lines": [
+            7,
+            7
+          ],
+          "candidate_lines": [
+            7,
+            7
+          ]
+        }
+      ],
+      "unchanged_tail_anchor": "For the native four-corner action,",
+      "unchanged_tail_bytes": 26761,
+      "unchanged_tail_sha256": "0686503f00dc1761c8c6bc1afbe9623ab37b4e1308b200d339f5bd0e333f5ae6",
+      "historical_40_credit_paragraph_identical": true,
+      "historical_40_credit_paragraph_sha256": "1ac7b7c5aa94dd29cd041b7b79cee8f49a5453393ba890ff37ade8410305afe8"
+    }
+  ],
+  "review_file": {
+    "path": "response/reviews/entrypoint_review.md",
+    "bytes": 3267,
+    "sha256": "4ecdb978f37c7f3a98ef8f47d0ba09a6b443c35a8137ddc686a63a3e7f91b0b2",
+    "git_blob": "6fe673c65710d61672945e24c9f36974a3159fee"
+  }
+}

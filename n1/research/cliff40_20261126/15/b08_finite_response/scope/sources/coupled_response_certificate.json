@@ -1,0 +1,115 @@
+{
+  "auxiliary_model": {
+    "beta_evaluation": 0,
+    "even_subsets": 2048,
+    "exact_coefficients_sha256": "16fde45d2aa23d3475deb1dd49ae00a089a19818d552a6948c1d9994e11388ff",
+    "gauge_action": "beta*(1-u)",
+    "gauge_coordinate": "u=tr(U)/2",
+    "gauge_mark_orders": [
+      0,
+      1,
+      2
+    ],
+    "group": "SU(2), normalized Haar",
+    "haar_even_moment_formula": "Catalan(r)/4^r",
+    "haar_odd_moments": 0,
+    "independent_mass_mark_checks": 18432,
+    "majorana_generators": 12,
+    "mass_mark_orders": [
+      0,
+      1,
+      2
+    ],
+    "mass_values": [
+      "-1/4",
+      "0",
+      "1/4"
+    ],
+    "mixed_jet_checks": 55296,
+    "nonzero_even_polynomials": 2046,
+    "normalized_mixed_checks": 6144,
+    "odd_subsets_zero_by_parity": 2048,
+    "singular_control": {
+      "saturated_coefficient": 1,
+      "ten_source_mass_contacts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "vacuum": 0
+    },
+    "source_subsets": 4096
+  },
+  "not_proved": [
+    "actual Wilson determinant transversality",
+    "interacting RG-coordinate matching",
+    "uniform mixed response",
+    "B08 completion",
+    "Lean verification"
+  ],
+  "original_spin_reality": {
+    "clifford_products": 16,
+    "color_positions": 3,
+    "complete_original_source_rows": [
+      "chi",
+      "T_0",
+      "S_0"
+    ],
+    "conjugation": "coefficientwise; original Grassmann order unchanged",
+    "full_charge_pfaffian_formula": "(-1)^(3*V)",
+    "full_spin_contraction_matrices": 2,
+    "full_trace_polynomial_checks": 2,
+    "independent_real_curvature_coefficients": 18,
+    "negative_controls": {
+      "extra_i_reverses_mass_bilinear": true,
+      "omitting_gamma5_reverses_second_contraction": true
+    },
+    "scope": "exact inherited spin/source identities; analytic full-integral proof in accompanying note",
+    "source_blob": "e1a695158d0d8dc34b9537e7fa439afc77c68f79",
+    "source_commit": "17afe8b9a789252b287ff4faab11af546ad16052",
+    "source_current_identity": true,
+    "source_row_shape": [
+      4,
+      12
+    ],
+    "spin_charge_pfaffian": -1,
+    "spin_conjugator_determinant": 1,
+    "spin_positions": 4,
+    "three_color_conjugator_determinant": 1
+  },
+  "parameter_identities": {
+    "complete_horizontal_response_signs": true,
+    "complete_source_matching": true,
+    "coordinate_jacobian": 1,
+    "cubic_contact_at_beta_2": "-3/4",
+    "endpoint_ward_masses": [
+      "3/4",
+      "1/4"
+    ],
+    "fixed_bare_coupling_slope": 1,
+    "fixed_output_coupling_slope": -1,
+    "mixing_elimination": true,
+    "output_zero_ward_mass": "1/2",
+    "physical_jacobian": -1,
+    "singular_determinant_not_repaired": true
+  },
+  "physical_gauge_mark_interval_controls": [
+    {
+      "centered_radius": 6,
+      "volume": 1
+    },
+    {
+      "centered_radius": 7776,
+      "volume": 1296
+    },
+    {
+      "centered_radius": 124416,
+      "volume": 20736
+    }
+  ],
+  "physical_input_commit": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+  "scope": "exact original-spin reality identities, finite auxiliary compact-SU(2) full-source algebra and parameter identities"
+}

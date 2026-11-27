@@ -1,0 +1,44 @@
+{
+  "reviewer": "Li Botao / ChatGPT GPT-6 Astra Pro /root",
+  "implementation_author": "/root/b08_transport_closure",
+  "scientific_parent": "7dba9ad120ce6151420eb2d4e7b653d873c5bbac",
+  "decision": "accepted; actual published source pins required",
+  "replays": [
+    {
+      "command": "python3 -I -B coordination/test_manage.py",
+      "exit_code": 0,
+      "tests": 10
+    },
+    {
+      "command": "python3 -I -B coordination/test_fractional_assessment.py",
+      "exit_code": 0,
+      "tests": 6
+    }
+  ],
+  "files": [
+    {
+      "path": "coordination-work/coordination/manage.py",
+      "bytes": 27853,
+      "sha256": "0a0b4b92faf40b230d21eaed218c6fc08dbb18410e0596600a5d85ce0fda204e",
+      "git_blob": "ff6c041149468422c8fef64f528ec67986ba3d3e"
+    },
+    {
+      "path": "coordination-work/coordination/test_fractional_assessment.py",
+      "bytes": 6868,
+      "sha256": "55fcbc12b122a167572af2b0a0a60cf69ec9139779150910f4bfc1c34da7c7f3",
+      "git_blob": "52881f84359961adeb19d481a7021d7447d83aa8"
+    },
+    {
+      "path": "coordination-work/coordination/test_manage.py",
+      "bytes": 5485,
+      "sha256": "7218bc9d806e746a7f00e647cf986ca4811270261495efe27bebdaec4193074c",
+      "git_blob": "59a598f16c19caafdb1fdf33e8da5ffbb6ad1e55"
+    },
+    {
+      "path": "reviews/coordination_implementation_review.md",
+      "bytes": 2501,
+      "sha256": "28b62cf41ce3da5cf0456adae9346e1a69c994fe5b2cc338af9dc286d6e31d82",
+      "git_blob": "4775ca9f06418c7b669e3973e5359a57cac89544"
+    }
+  ]
+}
