@@ -1,0 +1,2 @@
+{"eps": "109/2000", "mass": "-1/5184", "gap": "45559/648000", "f_enclosure": [-2.0232831104038373e-07, -1.4457198285720348e-07], "exact_sign": -1, "whole_path_P0_plaquette_witness": [0, 0, 4]}
+{"eps": "547/10000", "mass": "-1/5184", "gap": "227147/3240000", "f_enclosure": [5.089260712774496e-07, 5.66681476354591e-07], "exact_sign": 1, "whole_path_P0_plaquette_witness": 0}

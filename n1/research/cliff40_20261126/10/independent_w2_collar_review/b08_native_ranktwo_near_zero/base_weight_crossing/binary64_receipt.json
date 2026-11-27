@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "scope": "replayed saved N2 endpoint columns only; no solver, field chain, or Git",
+  "native_m_b_binary": "-222399981598543/1152921504606846976",
+  "m_b_distance": 1.0708169604795105e-20,
+  "valid_m_b_band": "1/1000000000000000000",
+  "rows": [
+    {
+      "eps": "109/2000",
+      "gap_lower": "5694874999999999919/81000000000000000000",
+      "F_norm_cap": 32.636883119673705,
+      "F_derivative_cap": 538.9746818476477,
+      "f_additional_perturbation_cap": 1.0554272217555001e-13
+    },
+    {
+      "eps": "547/10000",
+      "gap_lower": "5678674999999999919/81000000000000000000",
+      "F_norm_cap": 32.60989683184971,
+      "F_derivative_cap": 537.6731259942328,
+      "f_additional_perturbation_cap": 1.0520079100758037e-13
+    }
+  ],
+  "pathology": "raw vacuum weight finite first, infinite second moment",
+  "particular_mark_SNIS_variance": "NOT CERTIFIED"
+}
