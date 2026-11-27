@@ -1,0 +1,14 @@
+# C14 full-width AP tail and archived single-field pin (separate claims)
+
+## Finite-volume tail lemma
+Use the same-width magnetic insertion X_B=T B T and the original three-slice electric X_E, bounded after external physical projection; charged propagation may remain inside X_E. Let lambda be the physical top eigenvalue, S=T/lambda, P its full top projector, Q=1-P, d=rank P, r=||QSQ||<1. Y=(X_E-c X_B)/lambda². For positive physical arcs t,u, the ratio is R=Tr(Y S^t B' S^u)/Tr(S^(t+u+2)). Exact spin contractions can be handled termwise with the same ordering. The stationary value is Tr(P Y P B')/d.
+
+Split each arc into P or Q. The PP difference is the normalization correction at total length n=t+u+2; PQ and QP each cost at most d ||Y||||B'|| times respectively r^t and r^u. The QQ term costs ||Y||||B'|| h_(n-2) by Schatten Hölder with the two arc powers, where h_k=Tr(Q S^k). Consequently the total error is at most
+  ||Y||||B'|| [d(r^t+r^u)+h_(n-2)+h_n]/(d+h_n).
+If H1 >= Tr S, then h_k <= r^(k-1)(H1-d); bound the denominator below by d. For normalized Wilson K, one electric link has trace e^beta/(I1(beta)/(beta/2)), from the convolution kernel at the identity. With T'=sqrt(K) M sqrt(K), a full Hilbert space bound before projecting is H1=(||M||/lambda_lower) * 2^(6 Vs) * [e^beta/(I1(beta)/(beta/2))]^(3 Vs). This avoids complement eigenvalue enumeration but requires a certified positive neutral lambda_lower, full top rank and complement gap bound; it may be too loose numerically. This is neither a physical-limit bound nor measured gap/precision. The electric marked norm remains separate; no scalar plaquette substitution.
+
+## Archived field anchor, not a thermal trace
+704a96b62dbe1f940bbb50c878c1bd1e36f88fdf at n1/research/cliff40_20261126/10/independent_w2_collar_review/e07_d4_fixture/sampled_d4_protocol/near_zero_one_source/replay.py:14–35,37–57 pins seed 700050, original source 0, side 6 and cuts 1,2, AP time, masses -1/2592,-1/5184,0; field raw SHA-256 f4dfe913167fb602347fab4a075cc0e635a1828f8ac57e833af2c316688cbe5d. It does not record standalone electric/magnetic raw spin blocks or any thermal trace. Reuse the recorded field plus original propagator interface to instrument EB/BB spin blocks with C and C gamma0 contractions (not done here).
+9862aa2a5fe6493ebf35960501100dab6570dc5f n1/research/stage30_20261124/wilson/ward/thermal_channels.md:29–44,65–84 gives AP/source conventions. dca73e7869c364b5a1a712f1da1ce65a6974ef6a n1/research/stage25_20261124/source_transfer_theorem.md:311–345 proves the finite-volume transfer and describes its top sector, but does not give certified numerical top-cluster data.
+
+Replay locally: /usr/bin/python3 -I -B check.py. The script uses rational finite-spectrum controls, not any archived field solve or GPU. All five comparisons have four nonzero spectral block contributions.
