@@ -1,0 +1,160 @@
+from fractions import Fraction as F
+from math import factorial
+from functools import lru_cache
+from face import source,arms,deck,gp,link,zero,REVERSE
+from math import sqrt
+from os import environ
+from scipy.linalg import lu_factor,lu_solve
+import numpy as np
+# Machin bounds, exact alternating arctan remainders.
+def atan(x,n=40):
+    z=sum((-1)**k*x**(2*k+1)/F(2*k+1) for k in range(n))
+    e=x**(2*n+1)/F(2*n+1)
+    return z,z+e if n%2==0 else z-e
+lo5,hi5=atan(F(1,5)); lo239,hi239=atan(F(1,239))
+pi0,pi1=16*lo5-4*hi239,16*hi5-4*lo239
+assert pi0<pi1 and pi1-pi0<F(1,10**50)
+old0,old1=pi0,pi1
+T=10**30
+pi0,pi1=F(int(old0*T),T),F(int(old1*T)+1,T)
+assert pi0<old0<old1<pi1
+@lru_cache(None)
+def trig(a,odd):
+    a=(F(a)+1)%2-1
+    x=a*pi0
+    n=40
+    s=sum((-1)**k*x**(2*k+odd)/factorial(2*k+odd) for k in range(n))
+    e=abs(x)**(2*n+odd)/factorial(2*n+odd)+abs(a)*(pi1-pi0)
+    # Degree <=79 cosine/sine truncated Taylor point; alternating decreasing tail.
+    y=float(s)
+    assert abs(F.from_float(y)-s)+e<F(1,10**15)
+    return y
+N=36
+axes=[list(F(2*j+1,N) for j in range(N//2))]+[list(F(2*j,N) for j in range(1+N//2))]*3
+wt=[[2]*(N//2)]+[[1]+[2]*(N//2-1)+[1]]*3
+def grids(fn):
+    return np.meshgrid(*(np.array([fn(x,i) for x in a]) for i,a in enumerate(axes)),indexing="ij",sparse=True)
+cs=grids(lambda p,i:trig(p,0)); sn=grids(lambda p,i:trig(p,1))
+wg=np.meshgrid(*(np.array(w,dtype=np.int64) for w in wt),indexing="ij",sparse=True)
+weight=wg[0]*wg[1]*wg[2]*wg[3]
+assert weight.sum()==N**4
+mass=F(environ.get("B08_M","0"))
+assert abs(mass)<=F(1,20155392)
+D=(4+float(mass))-cs[0]-cs[1]-cs[2]-cs[3]
+d=D*D+sn[0]**2+sn[1]**2+sn[2]**2+sn[3]**2
+
+def psum(z):
+    v=np.ravel(z)
+    while len(v)>1:
+        if len(v)%2:v=np.concatenate([v,[0.]])
+        v=v[::2]+v[1::2]
+    return v[0]
+@lru_cache(None)
+def kernel(delta):
+    c=grids(lambda p,i:trig(p*delta[i],0)); ss=grids(lambda p,i:trig(p*delta[i],1))
+    cc=[psum(weight*D*c[0]*c[1]*c[2]*c[3]/d)/N**4]
+    for i in range(4):
+        z=weight*sn[i]*ss[i]
+        for j in range(4):
+            if i!=j:z=z*c[j]
+        cc.append(psum(z/d)/N**4)
+    return cc
+lo=d-5e-13
+assert np.min(lo)>1/325 and psum(weight/(lo*lo))/N**4<.9
+I4=np.eye(4);I12=np.eye(12);I3=np.eye(3)
+P=[np.array([[0,1],[1,0]]),np.array([[0,-1j],[1j,0]]),np.diag([1,-1])]
+gm=[np.diag([1,1,-1,-1])]+[np.block([[np.zeros((2,2)),1j*p],[-1j*p,np.zeros((2,2))]]) for p in P]
+gs=[I4]+gm
+def ad(q):
+    w,z=map(float,q);x=y=0.0
+    v=np.array([x,y,z]); K=np.array([[0,-z,y],[z,0,-x],[-y,x,0]])
+    return (2*w*w-1)*I3+2*np.outer(v,v)+2*w*K
+@lru_cache(None)
+def coeffs(x,y):
+    dd=[a-b for a,b in zip(x,y)]
+    dt=(dd[0]+18)%36-18
+    ph=(-1)**(((dd[0]-dt)//36)%2)
+    sp=[(k+18)%36-18 for k in dd[1:]]
+    jj=sorted(range(3),key=lambda k:abs(sp[k]))
+    raw=kernel((abs(dt),*(abs(sp[k]) for k in jj)))
+    out=[raw[0],raw[1]*(1 if dt>=0 else -1),0,0,0]
+    for i,j in enumerate(jj):out[2+j]=raw[2+i]*(1 if sp[j]>=0 else -1)
+    return tuple(ph*x for x in out)
+@lru_cache(None)
+def block(x,y):return np.kron(sum(x*g for x,g in zip(coeffs(x,y),gs)),I3)
+ss=[]
+for t in (11,12,13,24,35):
+    for x in range(-3,4):
+        for j in (0,1):
+            coord=(t,x,0,0)
+            pars=tuple(F((x.a+x.b)/2) if hasattr(x,"a") else x for x in link(coord,j))
+            if pars!=zero:ss.append((tuple(a%N for a in coord),j,pars))
+def disp(x,d):
+    return tuple((a+(k==d))%N for k,a in enumerate(x))
+I=sorted({x for x,j,q in ss}|{disp(x,j) for x,j,q in ss})
+time0=22 if REVERSE else 2
+time1=20 if REVERSE else 4
+B=sorted([(time0,18,17,18),(time0,18,18,18),(time1,17,18,18),(time1,17,19,18)])
+# Actual added virtual spatial direction2 links from first endpoint of each time pair.
+assert len(ss)==17 and len(I)>0 and len(B)==4
+P0=[(0,0,0,0)]
+X=sorted({(t,)+src for t in (11,12,13) for src in arms[t]})
+Q=np.zeros((12*len(I),12*len(I)),complex)
+for x,j,r in ss:
+    a=12*I.index(x);b=12*I.index(disp(x,j))
+    z=ad(r)-I3
+    sg= -1 if j==0 and x[0]==35 else 1
+    Q[a:a+12,b:b+12]+=-sg*np.kron((I4-gm[j])/2,z)
+    Q[b:b+12,a:a+12]+=-sg*np.kron((I4+gm[j])/2,z.T)
+def mxy(x,y):return np.block([[block(i,j) for j in y] for i in x])
+def no(M):return max(np.linalg.norm(M,1),np.linalg.norm(M,np.inf))
+def bd(x,y):
+    P=np.asarray([[sum(abs(z) for z in coeffs(i,j)) for j in y] for i in x])
+    return no(P)
+MM=lambda a,b:np.einsum('ij,jk->ik',a,b)
+M=np.eye(12*len(I))+MM(mxy(I,I),Q)
+K=np.linalg.inv(M)
+assert no(MM(M,K)-np.eye(len(M)))<1e-11
+print("matrix bounds",no(Q),no(M),no(K)); assert no(Q)<10 and no(M)<10 and no(K)<10
+# Compute verified enclosure inputs for baseline M and cross terms.
+sc={}
+for label,xa,xb in [('BB',B,B),('BP',B,P0),('XB',X,B)]:
+    v=mxy(xa,xb)-MM(MM(mxy(xa,I),Q),MM(K,mxy(I,xb)))
+    if label=='XB':
+        nbr=max(no(v[k:k+12]) for k in range(0,len(v),12))
+    else:nbr=no(v)
+    sc[label]=nbr
+    print(label,nbr,'direct',bd(xa,xb),'AI',bd(xa,I),'IB',bd(I,xb))
+print("data",len(X),no(K),np.linalg.norm(Q,2),REVERSE)
+print('single AI',max(bd([x],I) for x in X))
+for kind,tt in (('c',[(12,F(1))]),('tau',[(11,F(1,2)),(13,F(1,2))]),('r',[(11,F(1,2)),(13,F(1,2))])):
+  Lx=2*sum(w*sum((max(abs(v.a),abs(v.b)) if hasattr(v,"a") else abs(v)) for cl in arms[t].values() for mask,v in deck(cl,kind)) for t,w in tt)
+  print(kind,'source factor',Lx)
+def back(a,b):
+ return mxy(a,b)-MM(MM(mxy(a,I),Q),MM(K,mxy(I,b)))
+for tag,A,B0 in [('II',I,I),('IB',I,B),('BI',B,I),('IP',I,P0),('XI',X,I)]:
+ v=back(A,B0)
+ print(tag,len(A),len(B0), max(no(v[k:k+12]) for k in range(0,len(v),12)) if tag=='XI' else no(v), 'D',bd(A,B0))
+print('AI max',max(bd([x],I) for x in X), 'II',bd(I,I))
+from math import isqrt
+eta=F(1,20155392);eps=F(1,10**9)+eta/(1-18*eta)
+assert no(M)<3 and no(K)<3 and no(MM(M,K)-np.eye(len(M)))<1e-11
+ek=F(10)*5*22*eps*2+F(1,10**9)
+def erra(n,m,a,b):
+ ea=5*(isqrt(22*n-1)+1)*eps; eb=5*(isqrt(22*m-1)+1)*eps
+ return 5*(isqrt(n*m-1)+1)*eps+2*(ea*3*(b+eb)+a*(ek*(b+eb)+3*eb))+F(1,10**10)
+assert bd(I,I)<.66 and max(bd([x],I) for x in X)<.66 and max(bd(I,B),bd(B,I))<.000130 and bd(I,P0)<.085
+cert={}
+for sym,A,B0,raw,a,b in [('II',I,I,F(630,1000),F(.66),F(.66)),('IB',I,B,F(128,10**6),F(.66),F(130,10**6)),('BI',B,I,F(128,10**6),F(130,10**6),F(.66)),('IP',I,P0,F(85,1000),F(.66),F(.085)),('XI',X,I,F(630,1000),F(.66),F(.66)),('BB',B,B,F(309,1000),F(130,10**6),F(130,10**6)),('XB',X,B,F(30,10**6),F(.66),F(130,10**6)),('BP',B,P0,F(32 if REVERSE else 10,10**6),F(130,10**6),F(.085))]:
+ v=back(A,B0); cut=sym in ('XI','XB')
+ val=max(no(v[k:k+12]) for k in range(0,len(v),12)) if cut else no(v)
+ assert val<raw,(sym,val,raw)
+ cert[sym]=raw+erra(1 if cut else len(A),len(B0),a,b)
+# Adj Cartan rotation chord variation is ≤4 |u−u0| times, all changed hops direction1.
+tau=F(1,50)/(1-F(1,50)*cert['II'])
+gBB=cert['BB']+tau*cert['BI']*cert['IB']
+gXB=cert['XB']+tau*cert['XI']*cert['IB']
+gBP=cert['BP']+tau*cert['BI']*cert['IP']
+delta=2*gXB*gBP/(1-2*gBB)
+assert delta<F(78 if REVERSE else 27,10**10)
+print('all-u all-m full-Haar propagator cap',float(delta), 'G blocks',*[float(x) for x in (gBB,gXB,gBP)])

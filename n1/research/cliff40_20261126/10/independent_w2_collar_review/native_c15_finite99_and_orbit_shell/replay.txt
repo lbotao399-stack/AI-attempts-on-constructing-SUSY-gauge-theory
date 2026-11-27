@@ -1,0 +1,5 @@
+C15: use Python 3.10+ and run python -I -B -W error verify_c15_seven_spatial_inverse_reflection.py under c15/. Source ancestry and peer review in that directory.
+C14: four independent actual t1 stages in E07_SIX_LINK_EXTERIOR_COMPARISON.md from c14_alt/. After rerun copy e07_sixth_alt_signed.txt to e07_sixth_alt_signed_checked.txt, then e07_six_exterior_compare_gate.py. The prior independently completed t2 final receipt is included; it can be reproduced in predecessor e15f43abfdea532788440119b59159ad85e59b39.
+C16: restore Patch.lean and Block.lean from identical .lean.txt in c16_orbit/ and native48_ladder_near_global720.jsonl from its existing .txt. Run genuine exact geometry and C++ 720 recipes in both proof files. Independent outputs byte-identical for the full source map and all three shell controls.
+B08: original two members and normalized combination using Python+NumPy/SciPy commands in b08_pair/proof.md. Under b08_contact/ use python -I -B -W error check.py.
+E07: python -I -B -W error check.py in e07_thermal/, e07_exact_cap/ and e07_frame/, in each matching fixed scope.

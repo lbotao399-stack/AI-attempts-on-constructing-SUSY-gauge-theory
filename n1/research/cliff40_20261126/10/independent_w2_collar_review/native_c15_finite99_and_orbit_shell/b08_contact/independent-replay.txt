@@ -1,0 +1,11 @@
+{
+  "pfaffian_link_degree_bound": 12,
+  "cosh_polynomial_degree": 130,
+  "paired_density_upper": 1000000,
+  "unpaired_density_upper": 2000000,
+  "rank3_affine_bad_cap": 0.4096,
+  "clover_square_native_signed_lower": 3.77855992e-07,
+  "thermal_magnetic_composed_row_anticommutator_lower": 1.41695997e-07,
+  "illustrative_separated_floor_if_half_contact_in_ratio_99_band": 1.5699648515441755e-08,
+  "source_actual_separated_energy_band_measured": false
+}
