@@ -162,3 +162,24 @@ or branch deletion of this work. The extra index commit is not a proof packet.
 #113 remains separate and waiting for same-version native build/axiom,
 control and three endpoint receipts. Actual observed computations here were
 CPU archives, finite checks, or mathematical derivations, not new GPU chains.
+
+## 2026-11-27 12:15 Beijing hourly evidence index
+
+Six distinct reviewed evidence commits (03:21:51–04:10:44 UTC) since
+the previous index, 78 evidence paths including 31 .py paths (includes
+reused pinned source and test scripts). Six-axis concurrency measured only
+at dispatch snapshots; separate index commit is not a new research package.
+No accepted milestone, merge, branch deletion, production launch or score
+change in this scope.
+
+| Line | Latest checked artifact | Remaining acceptance need |
+|---|---|---|
+| B08 runtime | e3ae64b9: true deeper archival roster warms hot and cold to disagree, not a bracket. fc0cc361 + a5830a96: frozen multi-mass dry-mode/analyzer, 7+10 fixture tests and pinned CRC integration; 71be44b5 exact denominator edge/tail staging. | No approved original same-law exposure or physical denominator proof. |
+| B08 mathematical check | e4093333 + d73e459f: no invented state on singular inverse failure; reference exact bordered Pf proves nonzero two-source coefficients at corank two and tracks orientation, 7/7 replay. | Actual native scalable singular provider and complete signed critical bracket; reference path does not run a sampler. |
+| C14 | 71be44b5 finite native archived slice verifies spatial B,A construction and gauge covariance. e4093333 gives genuine vacuum Rayleigh bound on product Haar, with independently audited electric normalization in d73e459f. | Certified neutral complement including all parity/momentum, plus signed tuned Ward transfer. |
+| C15 | fc0cc361 distinguishes native October and canonical law and enforces necessary original Calendar cost; 71be44b5 independent field-only shift counterexample; d73e459f scoped finite bare-body gate. | Ratio-three StepData Branches on actual support and original marked fixed-terminal export; not original Calendar. |
+| C16 | e3ae64b9 finite AP shortest-lift moment; a5830a96 and 71be44b5 exact conditional stripe variance and marginalization; d73e459f outer all-bond likelihood contract. | Actual full native fine/site law, normalized soft mark and covariance; no substitute from old raw B08 archive. |
+| E07 | 71be44b5 native matrix-free AP D / D† / even Schur agrees with dense N4, wrong seam fails. d73e459f outward strict fixed N6 midpoint D4×B/BB interval from existing source cache. | Genuine sparse certified solves and weighted correlation bounds on a tuned scale sequence; no renormalization or continuum claim. |
+
+The original YM #113 line waits for same-version native build and
+comparator artifacts. Its repeated Mac tickets do not count as research.
