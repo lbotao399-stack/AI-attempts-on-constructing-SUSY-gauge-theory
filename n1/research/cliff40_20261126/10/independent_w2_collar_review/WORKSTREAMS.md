@@ -183,3 +183,24 @@ change in this scope.
 
 The original YM #113 line waits for same-version native build and
 comparator artifacts. Its repeated Mac tickets do not count as research.
+
+## 2026-11-27 13:15 Beijing hourly evidence index
+
+Seven evidence commits since the previous user-visible snapshot (65 paths,
+24 Python paths including reuse fixtures). Strict 04:15–05:15 UTC contains
+six of these; c633a43e at 04:13:54 was after the previous public update.
+Six independent worker lines were dispatched at concurrent snapshots,
+not a claim of continuous occupancy. No accepted milestone, merge,
+branch deletion or score change in this work; index is not a proof packet.
+
+| Line | Verified evidence packaged | Open gate |
+|---|---|---|
+| B08 native | 4ab98add and bcd4940 certify source ordering and exact Gaussian reference with 18 original projection contractions; f6f6e31b and 6d0e0080 replay actual transport rank controls. | Exact nonflat negative-mass singular point located, corank eight; no native corank-two or calibrated signed bracket. |
+| B08 review | Independent source review confirms massless spin4 obstruction and explicit Fourier controls; no general sign claim from geometric corank. | Native operator runtime, same-law physical margins and source/locality remain open. |
+| C14 | 2059a41e + bcd4940 verify rank24 original two-site trace and its 144-point exact local color rule on U700050, ratio 1.265584 to vacuum after projection. f6f6e31b proves non-submultiplicativity and a distance3 control. | No full Gauss, thermal trace, physical complement or cutoff gap. |
+| C15 | c633a43e proves Branches for new explicit all-U finite SU2 constants; 9ac3d2d1 fixes the positive lifted body; bcd4940 gives a genuine original charge-neutral source D,N>0,C_D=C_N=0. Finite angle and Hessian are exact same-law covariance reductions. | No saturated retained signed source, connected W2/W5, actual covariance sign or Calendar. Independently E2, not E3. |
+| C16 | f6f6e31b one-link local overlap and 6d0e0080 native rough trace-control prerequisites; earlier conditional tag elimination keeps outer U/site coupling. | Actual exact-source sample/tape, matched retained coefficients, nonzero normalization no physical or score promotion. |
+| E07 | 4ab98add/9ac3d2d1 show no useful ensemble coverage from the tiny exact tube. f6f6e31b/6d0e0080 prove positive sparse slab exterior and uniform ||Sigma||<=4 with the original seams and half margin. | No tuned real-scale signed law estimate or retained inverse certificate. |
+
+Ordinary YM #113 remains parked pending native same-version endpoint/build
+evidence. No GPU or new ensemble in the checked products.
