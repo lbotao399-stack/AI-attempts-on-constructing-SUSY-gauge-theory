@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "scope": "exact original N6 graph only; no solve/sample/git",
+  "full_source_slice": {
+    "finest_active_spin_dim": 10368,
+    "exterior_spin_dim": 5184,
+    "port_spin_dim": 7776,
+    "port_sites_by_time": {
+      "0": 216,
+      "1": 0,
+      "2": 216,
+      "3": 0,
+      "4": 216,
+      "5": 0
+    },
+    "exterior_temporal_paths": {
+      "1": 432
+    },
+    "exterior_AP_wrap_paths": 0,
+    "exterior_onsite_pin_orientation": 1,
+    "interior_onsite_pin_orientation": 1,
+    "parity_shuffle_sign": 1
+  },
+  "point_source_refined": {
+    "finest_active_spin_dim": 7788,
+    "exterior_spin_dim": 7764,
+    "port_spin_dim": 5196,
+    "port_sites_by_time": {
+      "0": 1,
+      "1": 0,
+      "2": 216,
+      "3": 0,
+      "4": 216,
+      "5": 0
+    },
+    "exterior_temporal_paths": {
+      "3": 215,
+      "1": 2
+    },
+    "exterior_AP_wrap_paths": 215,
+    "exterior_onsite_pin_orientation": -1,
+    "interior_onsite_pin_orientation": -1,
+    "parity_shuffle_sign": 1
+  },
+  "mass_exact": "-1/5184",
+  "full_exterior_lower_gap_exact": "5183/5184",
+  "point_exterior_strict_rational_floor": "1295/5184",
+  "stage_weighted_conditional_moments": "UNKNOWN"
+}
