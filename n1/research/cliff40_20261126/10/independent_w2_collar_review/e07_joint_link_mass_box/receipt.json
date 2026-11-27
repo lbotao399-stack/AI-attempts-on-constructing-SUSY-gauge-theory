@@ -1,0 +1,83 @@
+{
+  "status": "PASS",
+  "scope": "same field and all original bare masses; simultaneous selected three normalized links only",
+  "mass_interval": [
+    "-1/2592",
+    "0"
+  ],
+  "exact_radii": [
+    {
+      "base": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "axis": 1,
+      "chord": "1/134217728"
+    },
+    {
+      "base": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "axis": 1,
+      "chord": "1/524288"
+    },
+    {
+      "base": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "axis": 0,
+      "chord": "1/524288"
+    }
+  ],
+  "certified_box": {
+    "endpoint_count": 5,
+    "maximum_endpoint_degree": 2,
+    "graph_operator_perturbation_cap": "1/131072",
+    "native_state_forcing_cap": 2.8472476754000005e-08,
+    "row_change_caps": [
+      2.1073424256000004e-08,
+      9.344061823972002e-06,
+      1.6845247013718005e-05,
+      5.521436624958101e-05,
+      0,
+      1.9073486328125004e-06
+    ],
+    "floors_minus_BB_D4": [
+      0.013428323519252779,
+      0.0013817199588943756
+    ],
+    "certifies_signs": true
+  },
+  "double_radius_certificate_fails": {
+    "endpoint_count": 5,
+    "maximum_endpoint_degree": 2,
+    "graph_operator_perturbation_cap": "1/65536",
+    "native_state_forcing_cap": 5.6944953506000006e-08,
+    "row_change_caps": [
+      4.2146848511000006e-08,
+      1.8688123647943004e-05,
+      3.3690494027435006e-05,
+      0.00011042873249916201,
+      0,
+      3.814697265625001e-06
+    ],
+    "floors_minus_BB_D4": [
+      0.012477790135465044,
+      -0.001268366906228362
+    ],
+    "certifies_signs": false
+  },
+  "input_sha256": {
+    "anchors": "7953ccdccd497f6a646e2db392fb6ec228658fe3aee83b815aa0b1506b1263d9",
+    "mass_receipt": "5ddca05ca036c85b92a733855f14c70d0c4cbbf18549f7bde74b75e8a30032ba",
+    "row_receipt": "ee3dffec32a5e7e4cff43f647405f79455d2c9604f132417cea8e42eeeaab023"
+  }
+}
