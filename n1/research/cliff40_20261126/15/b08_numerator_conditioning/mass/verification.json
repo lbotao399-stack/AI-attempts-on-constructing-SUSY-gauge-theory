@@ -1,0 +1,78 @@
+{
+  "status": "pass",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/mass_domain_research",
+  "human_operator": "Li Botao",
+  "declared_exact_checks": 36,
+  "checks": [
+    "actual scientific input and six immutable dependencies",
+    "immutable bytes: sources/original_condition.md",
+    "immutable bytes: sources/original_ward_running_domains.md",
+    "immutable bytes: sources/compact_ward_root.md",
+    "immutable bytes: sources/wilson_mass_normalization.md",
+    "immutable bytes: sources/current_and_ward.md",
+    "immutable bytes: sources/absolute_original_determinant_anchor.md",
+    "complete Hermitian Clifford algebra and Majorana pairing",
+    "actual temporal hop identity on all four rows",
+    "all six original source transpose identities",
+    "complete S0 equals gamma0 chi minus twice T0",
+    "all 72 full S0 plane/readout traces and Majorana contraction signs",
+    "all 72 full chi plane/readout traces",
+    "all 36 full T0 plane/readout traces",
+    "full centered S0 coefficients with all six independent planes",
+    "full centered T0 coefficients with all three independent planes",
+    "complete numerator leading cancellation with independent amplitude products",
+    "original numerator and imported determinant leading coefficients",
+    "both complete defect highest coefficients via the original Ward identity",
+    "complete defect determinant leading coefficient including cubic defect",
+    "exact response degree and its noncanceling highest coefficient",
+    "both exact quotient limits have the same coefficient ratio",
+    "strict numerator and response leading signs use only imported transfer signs",
+    "exact full finite-mass numerator identity keeps both original channels",
+    "exact transfer-bound step denominator is 10816 beta squared",
+    "exact numerator prefactor is 288",
+    "exact response prefactor is 884736",
+    "exact N over three exponential conversion",
+    "all allowed periods keep the earlier separation inside the transfer range",
+    "later slice and opposite thermal path have strictly lower leading degree",
+    "algebra fixture preserves both complete determinant products",
+    "algebra fixture preserves the exact Ward identities and defect numerator",
+    "algebra fixture has the stated exact removable but nonzero quotient",
+    "algebra fixture quotient stays positive on the entire signed cap",
+    "algebra fixture response obeys the new exact degree and leading coefficient",
+    "original physical normalization cancels exactly in the quotient criterion"
+  ],
+  "details": {
+    "proof_sha256": "5a1ae0486b6a85c8a820f0b79307e6d11bfc9a8360bd40194cf8246e6b393aa7",
+    "scientific_input": "30810e06fc34b9fec1fdde22d1fe6f96723cf292",
+    "complete_spinor_checks": {
+      "rows": 4,
+      "curvature_planes": 6,
+      "s0_traces": 72,
+      "chi_traces": 72,
+      "t0_traces": 36,
+      "all_plane_cross_terms_checked": true,
+      "new_s0_majorana_pairing_checked_before_trace_simplification": true
+    },
+    "exact_constants": {
+      "numerator_prefactor": 288,
+      "transfer_denominator": 10816,
+      "response_prefactor": 884736,
+      "negative_mass_cap": "1/2592"
+    },
+    "algebraic_implication_fixture": {
+      "physical_wilson_model": false,
+      "degree_parameter": "6*N**4-t",
+      "common_zero": "m=0",
+      "quotient_limit": "B(t-1)/(2592*B(t))",
+      "root_in_signed_cap": false,
+      "scope": "Degrees, all calculated highest coefficients and Ward algebra alone do not imply admissible root existence."
+    }
+  },
+  "not_certified": [
+    "Original Wilson functional integrations or transfer theorem",
+    "Physical common-root exclusion",
+    "A tuned mass inside a calibrated interval",
+    "An interacting trajectory at g_N^2=K_0/log(N)",
+    "Any additional milestone credit"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "scientific_input": "30810e06fc34b9fec1fdde22d1fe6f96723cf292",
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "human_operator": "Li Botao",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/mass_domain_research",
+  "scope": "New exact original Ward numerator highest coefficient. Accepted determinant transfer bounds imported without a new proof claim. Algebraic common-root obstruction is not a Wilson model. No score or actual tuned-domain closure claimed.",
+  "sources": [
+    {
+      "file": "sources/original_condition.md",
+      "commit": "437bce05fdfb2d49052d14d78b1ffa0555028145",
+      "repository_path": "n1/research/team_20261124/b08/README.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "bytes": 15030,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/437bce05fdfb2d49052d14d78b1ffa0555028145/n1/research/team_20261124/b08/README.md",
+      "copied_from": "b08-next40p32/scope/sources/original_condition.md",
+      "prior_registry": "b08-next40p32/scope/source_registry.json",
+      "local_byte_verification": true,
+      "fresh_network_fetch_in_this_packet": false
+    },
+    {
+      "file": "sources/original_ward_running_domains.md",
+      "commit": "f93e673a00254e362fda297b2ba8ff8b993837d1",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_running_domain/domain/original_ward_running_domains.md",
+      "git_blob": "626d2445972c01ab453408c283616ad4609cd0c2",
+      "sha256": "47e33f068067932de9860ce8d143e4ebbbb8987b3070fc57e64cb389355363ec",
+      "bytes": 16519,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f93e673a00254e362fda297b2ba8ff8b993837d1/n1/research/cliff40_20261126/15/b08_running_domain/domain/original_ward_running_domains.md",
+      "copied_from": "b08-next40p32/scope/sources/original_ward_running_domains.md",
+      "prior_registry": "b08-next40p32/scope/source_registry.json",
+      "local_byte_verification": true,
+      "fresh_network_fetch_in_this_packet": false
+    },
+    {
+      "file": "sources/compact_ward_root.md",
+      "commit": "43e9be571916c970549ea327bff3f362dd98b2b1",
+      "repository_path": "n1/research/wilson_compact_ward_root/README.md",
+      "git_blob": "8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5",
+      "sha256": "30c660d449399a152378a47e540893f78cef1e4fcf55fe7f5ec86e0edd699e62",
+      "bytes": 29345,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/43e9be571916c970549ea327bff3f362dd98b2b1/n1/research/wilson_compact_ward_root/README.md",
+      "copied_from": "b08-next40p32/scope/sources/compact_ward_root.md",
+      "prior_registry": "b08-next40p32/scope/source_registry.json",
+      "local_byte_verification": true,
+      "fresh_network_fetch_in_this_packet": false
+    },
+    {
+      "file": "sources/wilson_mass_normalization.md",
+      "commit": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+      "repository_path": "n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+      "git_blob": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+      "sha256": "89bee8ace296063319cd807623e1bc6b8660e6a94cd988baa5f1a67ae5eb0e9c",
+      "bytes": 9511,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8a3955f7e378c1e7779e4e9123f4a83a8ce63e84/n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+      "copied_from": "b08-next40p32/scope/sources/wilson_mass_normalization.md",
+      "prior_registry": "b08-next40p32/scope/source_registry.json",
+      "local_byte_verification": true,
+      "fresh_network_fetch_in_this_packet": false
+    },
+    {
+      "file": "sources/current_and_ward.md",
+      "commit": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_signal/determinant/sources/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "bytes": 17273,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/74550a0e38db543b07de0ee34fc4efd85aec0222/n1/research/cliff40_20261126/15/b08_signal/determinant/sources/current_and_ward.md",
+      "copied_from": "b08-next40p32/scope/sources/current_and_ward.md",
+      "prior_registry": "b08-next40p32/scope/source_registry.json",
+      "local_byte_verification": true,
+      "fresh_network_fetch_in_this_packet": false
+    },
+    {
+      "file": "sources/absolute_original_determinant_anchor.md",
+      "commit": "5e00d7b396f2292603f10d290053175e56e2f2a2",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_theta_interface_control/scope/absolute_original_determinant_anchor.md",
+      "git_blob": "78763b28c179c38dea01e473f99fcab8df8c4a31",
+      "sha256": "a1085223da7cb504a152643c4ad9adec068eaeaba69ea4be6e68ec2afeda328a",
+      "bytes": 27274,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5e00d7b396f2292603f10d290053175e56e2f2a2/n1/research/cliff40_20261126/15/b08_theta_interface_control/scope/absolute_original_determinant_anchor.md",
+      "copied_from": "b08-next40p32/scope/absolute_original_determinant_anchor.md",
+      "local_byte_verification": true,
+      "fresh_network_fetch_in_this_packet": false
+    }
+  ]
+}

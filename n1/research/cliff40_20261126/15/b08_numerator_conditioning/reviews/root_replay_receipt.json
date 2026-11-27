@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-27",
+  "timezone": "America/Los_Angeles",
+  "coordinator": "ChatGPT, GPT-6 Astra Pro, /root",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "sympy": "1.14.0",
+  "programs": [
+    {
+      "lane": "mass",
+      "declared_exact_checks": 36,
+      "passed": 36
+    },
+    {
+      "lane": "conditioning",
+      "declared_exact_checks": 20,
+      "passed": 20
+    },
+    {
+      "lane": "sources",
+      "declared_exact_checks": 57,
+      "passed": 57
+    }
+  ],
+  "total_declared_exact_checks": 113,
+  "author_bytes_unchanged": true,
+  "frozen_author_file_count": 37,
+  "scope": "Exact finite replays only; analytic reviews are separately attributed."
+}

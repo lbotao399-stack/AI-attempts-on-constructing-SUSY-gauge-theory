@@ -1,0 +1,85 @@
+[
+  {
+    "path": "n1/research/stage35_20261124/sources/full_block_source_probe.md",
+    "ref": "30810e06fc34b9fec1fdde22d1fe6f96723cf292",
+    "blob_sha": "ff60d94a8f9a5c9ef51224e83d31c4b307867a80",
+    "sha256": "854d4dfb10dddf0eeb27b31caf4a5b61ec6ec7f52ae2253e0928a68cbea9cc65",
+    "byte_count": 20912,
+    "local_dependency": "dependencies/full_block_source_probe.md",
+    "verification": "Fresh parent connector read matched immutable tree and these exact bytes."
+  },
+  {
+    "path": "n1/research/stage35_followup_20261124/sources/conditional_density_and_full_sources.md",
+    "ref": "30810e06fc34b9fec1fdde22d1fe6f96723cf292",
+    "blob_sha": "2195f5cb7f72078265f789f89a6d5d365b467ab4",
+    "sha256": "19c47cd330c32ec8ac94aec2d494fd48c3585c1e0c57f03f3726c17575c2bebb",
+    "byte_count": 20024,
+    "local_dependency": "dependencies/conditional_density_and_full_sources.md",
+    "verification": "Fresh parent connector read matched immutable tree and these exact bytes."
+  },
+  {
+    "path": "n1/research/stage45_curved_20261124/sources/pairing_independent_source_bound.md",
+    "ref": "30810e06fc34b9fec1fdde22d1fe6f96723cf292",
+    "blob_sha": "02c746c30b2d75027695ab7f3a3ad22b2a82e80b",
+    "sha256": "770fb7927f6ac6b9f4272d329683b14e28d358c90f0a5fccb980ea462908941a",
+    "byte_count": 16567,
+    "local_dependency": "dependencies/pairing_independent_source_bound.md",
+    "verification": "Fresh parent connector read matched immutable tree and these exact bytes."
+  },
+  {
+    "local_origin": "/workspace/scratch/ce0394b0c606/susy-lattice/n1/research/stage35_20261124/sources/hierarchical_majorant_obstruction.md",
+    "blob_sha": "176c0787c02d0ac666129d51816c5837896601bb",
+    "sha256": "8ad3a60bc82eb3cc03f7c610abf20e4ac6e72e84368bf1a8f92e11d5585fc7d5",
+    "byte_count": 11176,
+    "local_dependency": "dependencies/hierarchical_majorant_obstruction.md",
+    "verification": "Exact local bytes and git blob hash matched the complete immutable input tree, verified by parent; no separate fresh content fetch is claimed.",
+    "path": "n1/research/stage35_20261124/sources/hierarchical_majorant_obstruction.md",
+    "ref": "30810e06fc34b9fec1fdde22d1fe6f96723cf292"
+  },
+  {
+    "local_origin": "/workspace/scratch/ce0394b0c606/b08-next40p35/scope/sources/compact_ward_root.md",
+    "blob_sha": "8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5",
+    "sha256": "30c660d449399a152378a47e540893f78cef1e4fcf55fe7f5ec86e0edd699e62",
+    "byte_count": 29345,
+    "local_dependency": "dependencies/compact_ward_root.md",
+    "verification": "Exact local bytes and git blob hash matched the complete immutable input tree, verified by parent; no separate fresh content fetch is claimed.",
+    "path": "n1/research/cliff40_20261126/15/b08_theta_interface_control/scope/sources/compact_ward_root.md",
+    "ref": "30810e06fc34b9fec1fdde22d1fe6f96723cf292",
+    "original_provenance": {
+      "commit": "43e9be571916c970549ea327bff3f362dd98b2b1",
+      "path": "n1/research/wilson_compact_ward_root/README.md",
+      "note": "Original proof provenance retained; current exact copy verified at input30810."
+    }
+  },
+  {
+    "local_origin": "/workspace/scratch/a15222d884fb/b08-next40p32/response/normalized_theta_interface_sources.md",
+    "blob_sha": "96520b700ef94c6a710f3fc9d82fb880172dce0e",
+    "sha256": "af3154c8f098a20bfc07de814e9a21500d05ce3b8af5f3926fb1443bf7b60ff4",
+    "byte_count": 21933,
+    "local_dependency": "dependencies/normalized_theta_interface_sources.md",
+    "verification": "Exact local bytes and git blob hash matched the complete immutable input tree, verified by parent; no separate fresh content fetch is claimed.",
+    "path": "n1/research/cliff40_20261126/15/b08_theta_interface_control/response/normalized_theta_interface_sources.md",
+    "ref": "30810e06fc34b9fec1fdde22d1fe6f96723cf292"
+  },
+  {
+    "local_origin": "/workspace/scratch/a15222d884fb/b08-next40p32/response/sources/previous_source_domain.md",
+    "blob_sha": "e0da2b2f623f16b1214f7c6d3ceea086e37b809d",
+    "sha256": "3180442c123e21692a05b78567192733463a63ffe5ec1ff830d3c1a08e7f07d3",
+    "byte_count": 16691,
+    "local_dependency": "dependencies/previous_source_domain.md",
+    "verification": "Exact local bytes and git blob hash matched the complete immutable input tree, verified by parent; no separate fresh content fetch is claimed.",
+    "path": "n1/research/cliff40_20261126/15/b08_theta_family/response/joint_theta_full_source_domain.md",
+    "ref": "30810e06fc34b9fec1fdde22d1fe6f96723cf292"
+  },
+  {
+    "path": "n1/research/cliff40_20261126/15/b08_signal/determinant/sources/current_and_ward.md",
+    "ref": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+    "blob_sha": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+    "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+    "byte_count": 17273,
+    "local_dependency": "dependencies/current_and_ward.md",
+    "verification": "Exact bytes and blob match the immutable inherited source registry; copied from the independently pinned mass packet, not a fresh network fetch.",
+    "inherited_registry": "../mass/source_registry.json",
+    "physical_normalization": "xi_cell = a^(-1/2) xi_phys; current section5."
+  }
+]

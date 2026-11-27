@@ -1,0 +1,78 @@
+{
+  "scientific_input": "30810e06fc34b9fec1fdde22d1fe6f96723cf292",
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/mass_domain_research",
+  "distinct_from_author": "ChatGPT, GPT-6 Astra Pro, /root/conditioning_research",
+  "review_type": "Separate internal AI analytic review; not external or formal verification",
+  "reviewed_files": [
+    {
+      "file": "conditioning/constructive_original_mass_calibration.md",
+      "bytes": 15117,
+      "sha256": "71866f3e8887b22815d89f3f61662187b4d96b96c5abfad3d645b14d97076c7b",
+      "git_blob": "9d3f56eb7848cbe298b6d329844c4597c3f19e83"
+    },
+    {
+      "file": "conditioning/verify_constructive_original_mass_calibration.py",
+      "bytes": 15778,
+      "sha256": "fb87b0a80e18b38af7fb6d7215af14256abf7f353399cca0130ac7d61a060031",
+      "git_blob": "459154d5e08947972738f2143aeaccc23d9071ec"
+    },
+    {
+      "file": "conditioning/source_registry.json",
+      "bytes": 6322,
+      "sha256": "48c8b7c4efdd161900fa4e2c0c0295fb2080e01fa23826ee1bd3ca2c8c9fdff0",
+      "git_blob": "af15afc160d990db2b19c98c7626bcad2de9fe70"
+    },
+    {
+      "file": "conditioning/constructive_original_mass_calibration_certificate.json",
+      "bytes": 7778,
+      "sha256": "db269145c03551ec76f128a457f884e26ed79aea3d787b6bf3448c6874ce92a4",
+      "git_blob": "0e363707842945d0e4a2d817af76707a39cf359d"
+    },
+    {
+      "file": "conditioning/author_verification_receipt.json",
+      "bytes": 1313,
+      "sha256": "d8c79c6862461528ad9fbc9ab82254d91e557be7eea50360ddaa611a6efaa87b",
+      "git_blob": "0d658475ef8379d445916944a2a883e07687a161"
+    },
+    {
+      "file": "conditioning/sources/absolute_original_determinant_anchor.md",
+      "bytes": 27274,
+      "sha256": "a1085223da7cb504a152643c4ad9adec068eaeaba69ea4be6e68ec2afeda328a",
+      "git_blob": "78763b28c179c38dea01e473f99fcab8df8c4a31"
+    },
+    {
+      "file": "conditioning/sources/original_condition.md",
+      "bytes": 15030,
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba"
+    },
+    {
+      "file": "conditioning/sources/original_ward_running_domains.md",
+      "bytes": 16519,
+      "sha256": "47e33f068067932de9860ce8d143e4ebbbb8987b3070fc57e64cb389355363ec",
+      "git_blob": "626d2445972c01ab453408c283616ad4609cd0c2"
+    },
+    {
+      "file": "conditioning/sources/wilson_mass_normalization.md",
+      "bytes": 9511,
+      "sha256": "89bee8ace296063319cd807623e1bc6b8660e6a94cd988baa5f1a67ae5eb0e9c",
+      "git_blob": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901"
+    }
+  ],
+  "verifier_replay": {
+    "command": "python3 -I -B conditioning/verify_constructive_original_mass_calibration.py",
+    "exit_code": 0,
+    "declared_checks": 20,
+    "passed_checks": 20,
+    "author_files_written": false,
+    "python": "3.12.14"
+  },
+  "author_certificate_hashes_match": true,
+  "corrections_verified": [
+    "Closed superlevel set correctly contains the complement of the closed sublevel set.",
+    "Excluded fraction does not reuse the original epsilon mass-cap notation."
+  ],
+  "review_sha256": "82b67ec7925b610cfd29e27129968a51ff21ef2672d630e2a602aaaeb9775fdb",
+  "verdict": "accept bounded calibration on corrected bytes; no new score or actual tuning-domain conclusion"
+}

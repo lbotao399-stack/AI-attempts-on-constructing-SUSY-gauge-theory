@@ -1,0 +1,359 @@
+{
+  "scientific_input": "30810e06fc34b9fec1fdde22d1fe6f96723cf292",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/conditioning_research",
+  "human_operator": "Li Botao",
+  "declared_checks": 20,
+  "passed_checks": 20,
+  "arithmetic": "Python standard-library integer and Fraction arithmetic only",
+  "tests": [
+    {
+      "name": "four_fresh_input_source_pins",
+      "passed": true,
+      "details": {
+        "verified_source_files": 4,
+        "input": "30810e06fc34b9fec1fdde22d1fe6f96723cf292"
+      }
+    },
+    {
+      "name": "physical_degree_and_fixed_grid_cardinality",
+      "passed": true,
+      "details": [
+        {
+          "N": 36,
+          "degree": 20155367,
+          "grid_nodes": 20155368
+        },
+        {
+          "N": 39,
+          "degree": 27761265,
+          "grid_nodes": 27761266
+        },
+        {
+          "N": 48,
+          "degree": 63700959,
+          "grid_nodes": 63700960
+        },
+        {
+          "N": 60,
+          "degree": 155519959,
+          "grid_nodes": 155519960
+        }
+      ]
+    },
+    {
+      "name": "finite_difference_all_powers_degree_1",
+      "passed": true,
+      "details": {
+        "degree": 1,
+        "all_powers_checked": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "name": "finite_difference_all_powers_degree_2",
+      "passed": true,
+      "details": {
+        "degree": 2,
+        "all_powers_checked": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "name": "finite_difference_all_powers_degree_3",
+      "passed": true,
+      "details": {
+        "degree": 3,
+        "all_powers_checked": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "name": "finite_difference_all_powers_degree_4",
+      "passed": true,
+      "details": {
+        "degree": 4,
+        "all_powers_checked": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "name": "finite_difference_all_powers_degree_5",
+      "passed": true,
+      "details": {
+        "degree": 5,
+        "all_powers_checked": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "name": "finite_difference_all_powers_degree_6",
+      "passed": true,
+      "details": {
+        "degree": 6,
+        "all_powers_checked": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "name": "finite_difference_all_powers_degree_7",
+      "passed": true,
+      "details": {
+        "degree": 7,
+        "all_powers_checked": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    },
+    {
+      "name": "finite_difference_all_powers_degree_8",
+      "passed": true,
+      "details": {
+        "degree": 8,
+        "all_powers_checked": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
+    },
+    {
+      "name": "complete_polynomial_interpolation",
+      "passed": true,
+      "details": {
+        "degrees": [
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        "reconstruction": "every coefficient exactly"
+      }
+    },
+    {
+      "name": "varying_normalization_weights_saturate_bound",
+      "passed": true,
+      "details": {
+        "degrees": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "weights": "positive, unequal; weighted bound saturated",
+        "scope": "algebraic partition-weight fixtures, not Wilson evaluations"
+      }
+    },
+    {
+      "name": "disconnected_quantile_spacing_and_products",
+      "passed": true,
+      "details": {
+        "degrees": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "set_components": 3,
+        "exact_set_length": "5/3",
+        "checked": "all pairwise spacings and reciprocal products"
+      }
+    },
+    {
+      "name": "degree_two_sublevel_constant_equality",
+      "passed": true,
+      "details": {
+        "polynomial": "2*m^2-1",
+        "interval": "[-1,1]",
+        "threshold": 1,
+        "length_inequality": "equality at degree two"
+      }
+    },
+    {
+      "name": "maximum_superlevel_components_exact_sturm",
+      "passed": true,
+      "details": {
+        "method": "exact rational Sturm sequences",
+        "fixtures": [
+          {
+            "degree": 1,
+            "simple_real_crossings": 2,
+            "positive_length_components": 2
+          },
+          {
+            "degree": 2,
+            "simple_real_crossings": 4,
+            "positive_length_components": 3
+          },
+          {
+            "degree": 3,
+            "simple_real_crossings": 6,
+            "positive_length_components": 4
+          },
+          {
+            "degree": 4,
+            "simple_real_crossings": 8,
+            "positive_length_components": 5
+          },
+          {
+            "degree": 5,
+            "simple_real_crossings": 10,
+            "positive_length_components": 6
+          },
+          {
+            "degree": 6,
+            "simple_real_crossings": 12,
+            "positive_length_components": 7
+          }
+        ]
+      }
+    },
+    {
+      "name": "isolated_superlevel_components_multiplicity",
+      "passed": true,
+      "details": {
+        "polynomial": "m^3-3*m",
+        "threshold": 2,
+        "root_multiplicities": [
+          1,
+          2,
+          2,
+          1
+        ],
+        "components": "two exterior intervals and two isolated points"
+      }
+    },
+    {
+      "name": "complex_roots_and_relative_response",
+      "passed": true,
+      "details": {
+        "degree": 5,
+        "roots": "-2, 1/3 (twice), 1/2+2i/3, 1/2-2i/3",
+        "checked_masses": [
+          "-3",
+          "3/2",
+          "3"
+        ]
+      }
+    },
+    {
+      "name": "factorial_improvement_exact_ratio",
+      "passed": true,
+      "details": {
+        "degrees": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "identity": "new/old = degree! * ((degree+1)/degree)^degree"
+      }
+    },
+    {
+      "name": "simultaneous_measure_width_response_constants",
+      "passed": true,
+      "details": {
+        "degrees": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "retained_fraction": "1/4"
+      }
+    },
+    {
+      "name": "calibration_does_not_imply_ward_tuning",
+      "passed": true,
+      "details": {
+        "degrees": [
+          1,
+          3,
+          5,
+          9
+        ],
+        "quotient": "exactly one wherever the denominator is nonzero",
+        "scope": "algebraic inference counterexample only, not a Wilson measure"
+      }
+    }
+  ],
+  "sha256": {
+    "constructive_original_mass_calibration.md": "71866f3e8887b22815d89f3f61662187b4d96b96c5abfad3d645b14d97076c7b",
+    "verify_constructive_original_mass_calibration.py": "fb87b0a80e18b38af7fb6d7215af14256abf7f353399cca0130ac7d61a060031",
+    "source_registry.json": "48c8b7c4efdd161900fa4e2c0c0295fb2080e01fa23826ee1bd3ca2c8c9fdff0"
+  },
+  "scope": "Finite algebra and provenance fixtures. No evaluation of an interacting Wilson integral, no arbitrary-volume theorem certification, no critical-root or score conclusion.",
+  "independent_review": false,
+  "lean_verification": false
+}

@@ -1,0 +1,344 @@
+{
+  "status": "passed",
+  "arithmetic": "exact symbolic rational and Gaussian-rational arithmetic",
+  "declared_checks": 57,
+  "scope": "finite replay only; the document proves the all-size statement",
+  "coefficient_enumeration": {
+    "four-coordinate negative": {
+      "physical_coordinates": 4,
+      "external_tags": 4,
+      "all_subsets": 16,
+      "even_subsets": 8,
+      "nonzero_coefficients": 7
+    },
+    "four-coordinate zero": {
+      "physical_coordinates": 4,
+      "external_tags": 4,
+      "all_subsets": 16,
+      "even_subsets": 8,
+      "nonzero_coefficients": 8
+    },
+    "four-coordinate positive": {
+      "physical_coordinates": 4,
+      "external_tags": 4,
+      "all_subsets": 16,
+      "even_subsets": 8,
+      "nonzero_coefficients": 8
+    },
+    "negative-mass exact kernel": {
+      "physical_coordinates": 4,
+      "external_tags": 4,
+      "all_subsets": 16,
+      "even_subsets": 8,
+      "nonzero_coefficients": 5
+    },
+    "complete zero-mass kernel": {
+      "physical_coordinates": 4,
+      "external_tags": 4,
+      "all_subsets": 16,
+      "even_subsets": 8,
+      "nonzero_coefficients": 1
+    },
+    "eight-coordinate noncommuting Gram": {
+      "physical_coordinates": 8,
+      "external_tags": 8,
+      "all_subsets": 256,
+      "even_subsets": 128,
+      "nonzero_coefficients": 116
+    },
+    "four external tags on eight physical coordinates": {
+      "physical_coordinates": 8,
+      "external_tags": 4,
+      "all_subsets": 16,
+      "even_subsets": 8,
+      "nonzero_coefficients": 8
+    }
+  },
+  "checks": [
+    {
+      "name": "two-pair left-source ordering",
+      "passed": true,
+      "detail": "Direct Berezin expansion fixes vacuum, both pair signs and saturation."
+    },
+    {
+      "name": "four-coordinate negative: full structure",
+      "passed": true,
+      "detail": "Full charge, chirality and source compatibility are exact."
+    },
+    {
+      "name": "four-coordinate negative: Pfaffian square",
+      "passed": true,
+      "detail": "Every physical row is included."
+    },
+    {
+      "name": "four-coordinate negative: complete norm identity",
+      "passed": true,
+      "detail": "Every external subset, including odd zeros and saturation, is summed."
+    },
+    {
+      "name": "four-coordinate negative: reflected probe comparison",
+      "passed": true,
+      "detail": "Comparison uses the reflected real mass and the original full norm."
+    },
+    {
+      "name": "four-coordinate negative: full source enumeration",
+      "passed": true,
+      "detail": "No source degree is dropped."
+    },
+    {
+      "name": "four-coordinate zero: full structure",
+      "passed": true,
+      "detail": "Full charge, chirality and source compatibility are exact."
+    },
+    {
+      "name": "four-coordinate zero: Pfaffian square",
+      "passed": true,
+      "detail": "Every physical row is included."
+    },
+    {
+      "name": "four-coordinate zero: complete norm identity",
+      "passed": true,
+      "detail": "Every external subset, including odd zeros and saturation, is summed."
+    },
+    {
+      "name": "four-coordinate zero: reflected probe comparison",
+      "passed": true,
+      "detail": "Comparison uses the reflected real mass and the original full norm."
+    },
+    {
+      "name": "four-coordinate zero: full source enumeration",
+      "passed": true,
+      "detail": "No source degree is dropped."
+    },
+    {
+      "name": "four-coordinate positive: full structure",
+      "passed": true,
+      "detail": "Full charge, chirality and source compatibility are exact."
+    },
+    {
+      "name": "four-coordinate positive: Pfaffian square",
+      "passed": true,
+      "detail": "Every physical row is included."
+    },
+    {
+      "name": "four-coordinate positive: complete norm identity",
+      "passed": true,
+      "detail": "Every external subset, including odd zeros and saturation, is summed."
+    },
+    {
+      "name": "four-coordinate positive: reflected probe comparison",
+      "passed": true,
+      "detail": "Comparison uses the reflected real mass and the original full norm."
+    },
+    {
+      "name": "four-coordinate positive: full source enumeration",
+      "passed": true,
+      "detail": "No source degree is dropped."
+    },
+    {
+      "name": "negative-mass exact kernel: full structure",
+      "passed": true,
+      "detail": "Full charge, chirality and source compatibility are exact."
+    },
+    {
+      "name": "negative-mass exact kernel: Pfaffian square",
+      "passed": true,
+      "detail": "Every physical row is included."
+    },
+    {
+      "name": "negative-mass exact kernel: complete norm identity",
+      "passed": true,
+      "detail": "Every external subset, including odd zeros and saturation, is summed."
+    },
+    {
+      "name": "negative-mass exact kernel: reflected probe comparison",
+      "passed": true,
+      "detail": "Comparison uses the reflected real mass and the original full norm."
+    },
+    {
+      "name": "negative-mass exact kernel: full source enumeration",
+      "passed": true,
+      "detail": "No source degree is dropped."
+    },
+    {
+      "name": "negative kernel saturation",
+      "passed": true,
+      "detail": "Vacuum vanishes while degree-two and fully saturated coefficients survive."
+    },
+    {
+      "name": "complete zero-mass kernel: full structure",
+      "passed": true,
+      "detail": "Full charge, chirality and source compatibility are exact."
+    },
+    {
+      "name": "complete zero-mass kernel: Pfaffian square",
+      "passed": true,
+      "detail": "Every physical row is included."
+    },
+    {
+      "name": "complete zero-mass kernel: complete norm identity",
+      "passed": true,
+      "detail": "Every external subset, including odd zeros and saturation, is summed."
+    },
+    {
+      "name": "complete zero-mass kernel: reflected probe comparison",
+      "passed": true,
+      "detail": "Comparison uses the reflected real mass and the original full norm."
+    },
+    {
+      "name": "complete zero-mass kernel: full source enumeration",
+      "passed": true,
+      "detail": "No source degree is dropped."
+    },
+    {
+      "name": "complete kernel full saturation",
+      "passed": true,
+      "detail": "The full norm is exactly the saturated top coefficient."
+    },
+    {
+      "name": "eight-coordinate noncommuting Gram: full structure",
+      "passed": true,
+      "detail": "Full charge, chirality and source compatibility are exact."
+    },
+    {
+      "name": "eight-coordinate noncommuting Gram: Pfaffian square",
+      "passed": true,
+      "detail": "Every physical row is included."
+    },
+    {
+      "name": "eight-coordinate noncommuting Gram: complete norm identity",
+      "passed": true,
+      "detail": "Every external subset, including odd zeros and saturation, is summed."
+    },
+    {
+      "name": "eight-coordinate noncommuting Gram: reflected probe comparison",
+      "passed": true,
+      "detail": "Comparison uses the reflected real mass and the original full norm."
+    },
+    {
+      "name": "eight-coordinate noncommuting Gram: full source enumeration",
+      "passed": true,
+      "detail": "No source degree is dropped."
+    },
+    {
+      "name": "noncommuting compatible source Gram",
+      "passed": true,
+      "detail": "The test does not rely on simultaneous diagonalization of the Gram."
+    },
+    {
+      "name": "four external tags on eight physical coordinates: full structure",
+      "passed": true,
+      "detail": "Full charge, chirality and source compatibility are exact."
+    },
+    {
+      "name": "four external tags on eight physical coordinates: Pfaffian square",
+      "passed": true,
+      "detail": "Every physical row is included."
+    },
+    {
+      "name": "four external tags on eight physical coordinates: complete norm identity",
+      "passed": true,
+      "detail": "Every external subset, including odd zeros and saturation, is summed."
+    },
+    {
+      "name": "four external tags on eight physical coordinates: reflected probe comparison",
+      "passed": true,
+      "detail": "Comparison uses the reflected real mass and the original full norm."
+    },
+    {
+      "name": "four external tags on eight physical coordinates: full source enumeration",
+      "passed": true,
+      "detail": "No source degree is dropped."
+    },
+    {
+      "name": "imaginary chirality factor is necessary",
+      "passed": true,
+      "detail": "The wrong probe D+i t F\u2020F vanishes while the correct norm is two."
+    },
+    {
+      "name": "doubled Gram decomposition -1 -1",
+      "passed": true,
+      "detail": "The scalar coefficient blocks are exact positive rank-one matrices."
+    },
+    {
+      "name": "doubled Gram decomposition -1 1",
+      "passed": true,
+      "detail": "The scalar coefficient blocks are exact positive rank-one matrices."
+    },
+    {
+      "name": "doubled Gram decomposition 1 -1",
+      "passed": true,
+      "detail": "The scalar coefficient blocks are exact positive rank-one matrices."
+    },
+    {
+      "name": "doubled Gram decomposition 1 1",
+      "passed": true,
+      "detail": "The scalar coefficient blocks are exact positive rank-one matrices."
+    },
+    {
+      "name": "fixed cube constants",
+      "passed": true,
+      "detail": "The L=3 moment constants are unchanged."
+    },
+    {
+      "name": "signed tube comparison margin",
+      "passed": true,
+      "detail": "Exact rational endpoint used by the accepted tube estimate."
+    },
+    {
+      "name": "translated-tiling interface coefficient factor",
+      "passed": true,
+      "detail": "Only the positive vacuum degree-four circle price is used."
+    },
+    {
+      "name": "Ward link color spinor factors",
+      "passed": true,
+      "detail": "Both endpoints, four links, three colors, reflected ratio and angle disk."
+    },
+    {
+      "name": "every translated boundary link at period 3",
+      "passed": true,
+      "detail": "All starts put the selected link outside the internal cube edges, including a periodic boundary of a single cube."
+    },
+    {
+      "name": "every translated boundary link at period 6",
+      "passed": true,
+      "detail": "All starts put the selected link outside the internal cube edges, including a periodic boundary of a single cube."
+    },
+    {
+      "name": "every translated boundary link at period 9",
+      "passed": true,
+      "detail": "All starts put the selected link outside the internal cube edges, including a periodic boundary of a single cube."
+    },
+    {
+      "name": "translated source budget 9 3 0",
+      "passed": true,
+      "detail": "Products of the exact one-dimensional intersection counts retain all four dimensions and all translated source sites."
+    },
+    {
+      "name": "translated source budget 9 3 1",
+      "passed": true,
+      "detail": "Products of the exact one-dimensional intersection counts retain all four dimensions and all translated source sites."
+    },
+    {
+      "name": "translated source budget 9 3 2",
+      "passed": true,
+      "detail": "Products of the exact one-dimensional intersection counts retain all four dimensions and all translated source sites."
+    },
+    {
+      "name": "translated source budget 9 9 0",
+      "passed": true,
+      "detail": "Products of the exact one-dimensional intersection counts retain all four dimensions and all translated source sites."
+    },
+    {
+      "name": "translated source budget 9 9 1",
+      "passed": true,
+      "detail": "Products of the exact one-dimensional intersection counts retain all four dimensions and all translated source sites."
+    },
+    {
+      "name": "translated source budget 9 9 2",
+      "passed": true,
+      "detail": "Products of the exact one-dimensional intersection counts retain all four dimensions and all translated source sites."
+    }
+  ]
+}

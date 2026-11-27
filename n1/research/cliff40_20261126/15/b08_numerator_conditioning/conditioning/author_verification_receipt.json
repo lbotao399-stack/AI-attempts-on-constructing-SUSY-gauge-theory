@@ -1,0 +1,21 @@
+{
+  "human_operator": "Li Botao",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/conditioning_research",
+  "scientific_input": "30810e06fc34b9fec1fdde22d1fe6f96723cf292",
+  "command": "python3 -I -B conditioning/verify_constructive_original_mass_calibration.py --write-certificate",
+  "actual_absolute_command": "python3 -I -B /workspace/scratch/a15222d884fb/b08-next40p35/conditioning/verify_constructive_original_mass_calibration.py --write-certificate",
+  "exit_code": 0,
+  "declared_checks": 20,
+  "passed_checks": 20,
+  "certificate_sha256": "db269145c03551ec76f128a457f884e26ed79aea3d787b6bf3448c6874ce92a4",
+  "tested_files_sha256": {
+    "constructive_original_mass_calibration.md": "71866f3e8887b22815d89f3f61662187b4d96b96c5abfad3d645b14d97076c7b",
+    "verify_constructive_original_mass_calibration.py": "fb87b0a80e18b38af7fb6d7215af14256abf7f353399cca0130ac7d61a060031",
+    "source_registry.json": "48c8b7c4efdd161900fa4e2c0c0295fb2080e01fa23826ee1bd3ca2c8c9fdff0"
+  },
+  "independent_review": false,
+  "actual_wilson_integral_evaluated": false,
+  "critical_tuning_claimed": false,
+  "new_score_claimed": false,
+  "post_review_corrections": "Preserved original epsilon notation by spelling out excluded fraction; clarified the closed superlevel/sublevel set relation. Mathematical bounds unchanged."
+}

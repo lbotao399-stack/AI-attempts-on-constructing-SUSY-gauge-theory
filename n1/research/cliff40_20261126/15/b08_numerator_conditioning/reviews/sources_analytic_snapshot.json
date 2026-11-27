@@ -1,0 +1,139 @@
+{
+  "scientific_input": "30810e06fc34b9fec1fdde22d1fe6f96723cf292",
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/mass_domain_research",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/source_norm_research",
+  "additional_author_contribution": "ChatGPT, GPT-6 Astra Pro, /root: translated auxiliary-tiling mechanism and normalization/scope suggestions",
+  "review_type": "Separate internal AI analytic review, not external human or formal verification",
+  "reviewed_files": [
+    {
+      "file": "sources/reflected_mass_full_sources.md",
+      "bytes": 14765,
+      "sha256": "8347a3cc4fe92bd884dbf5429fc74bd2540f65349e277fd62c4ccc2111280e18",
+      "git_blob": "d84d6d226d90fee9895eba210477e2a20c49d38d"
+    },
+    {
+      "file": "sources/summed_theta_interface_sources.md",
+      "bytes": 13334,
+      "sha256": "45c4d6615940a51ec3acd9fc2d2e2e3a643b0be6da7b67c000ad5b1dfa73ab26",
+      "git_blob": "91157bb0b112129f330bfdd17aa19f322c33279c"
+    },
+    {
+      "file": "sources/verify_reflected_mass_full_sources.py",
+      "bytes": 12095,
+      "sha256": "7f2c2583bedb625a29ad072fcabc0b08235102b83e3b559cba92d2cce2d584f2",
+      "git_blob": "ba735ed44b9cc3dc3c254bb3d956c0053c518f99"
+    },
+    {
+      "file": "sources/reflected_mass_verification.json",
+      "bytes": 11807,
+      "sha256": "e9e28fee79e1fb0b5a9a8238d689dda5c1e67cc5542c9d505474537ab72d0494",
+      "git_blob": "eefc63b634f11d390158ad0513f11bbe24b7d496"
+    },
+    {
+      "file": "sources/dependency_manifest.json",
+      "bytes": 5198,
+      "sha256": "deed4929439df1a4e461b8151f0d9b0a6cb73a66eceed2663d775d5623c7d003",
+      "git_blob": "e4d7bfbbd916774296cdda1872fc9efb794b6648"
+    },
+    {
+      "file": "sources/author_receipt.json",
+      "bytes": 2302,
+      "sha256": "e3610ef129caec0e7b2657a8d250dc518d7a2739f7a3b3dc508b9f7f6fe3d542",
+      "git_blob": "d80af60bc18c9dcd41add89327db283fc299e01a"
+    },
+    {
+      "file": "sources/work_packet.md",
+      "bytes": 5248,
+      "sha256": "0d037bf558db79722d7a9bc8d149b2d109e7d79f197eb822bf005a3839233bea",
+      "git_blob": "4f12d7a3ad752c2b86b31c239ec354017bc628e0"
+    },
+    {
+      "file": "sources/dependencies/full_block_source_probe.md",
+      "bytes": 20912,
+      "sha256": "854d4dfb10dddf0eeb27b31caf4a5b61ec6ec7f52ae2253e0928a68cbea9cc65",
+      "git_blob": "ff60d94a8f9a5c9ef51224e83d31c4b307867a80",
+      "repository_path": "n1/research/stage35_20261124/sources/full_block_source_probe.md",
+      "ref": "30810e06fc34b9fec1fdde22d1fe6f96723cf292"
+    },
+    {
+      "file": "sources/dependencies/conditional_density_and_full_sources.md",
+      "bytes": 20024,
+      "sha256": "19c47cd330c32ec8ac94aec2d494fd48c3585c1e0c57f03f3726c17575c2bebb",
+      "git_blob": "2195f5cb7f72078265f789f89a6d5d365b467ab4",
+      "repository_path": "n1/research/stage35_followup_20261124/sources/conditional_density_and_full_sources.md",
+      "ref": "30810e06fc34b9fec1fdde22d1fe6f96723cf292"
+    },
+    {
+      "file": "sources/dependencies/pairing_independent_source_bound.md",
+      "bytes": 16567,
+      "sha256": "770fb7927f6ac6b9f4272d329683b14e28d358c90f0a5fccb980ea462908941a",
+      "git_blob": "02c746c30b2d75027695ab7f3a3ad22b2a82e80b",
+      "repository_path": "n1/research/stage45_curved_20261124/sources/pairing_independent_source_bound.md",
+      "ref": "30810e06fc34b9fec1fdde22d1fe6f96723cf292"
+    },
+    {
+      "file": "sources/dependencies/hierarchical_majorant_obstruction.md",
+      "bytes": 11176,
+      "sha256": "8ad3a60bc82eb3cc03f7c610abf20e4ac6e72e84368bf1a8f92e11d5585fc7d5",
+      "git_blob": "176c0787c02d0ac666129d51816c5837896601bb",
+      "repository_path": "n1/research/stage35_20261124/sources/hierarchical_majorant_obstruction.md",
+      "ref": "30810e06fc34b9fec1fdde22d1fe6f96723cf292"
+    },
+    {
+      "file": "sources/dependencies/compact_ward_root.md",
+      "bytes": 29345,
+      "sha256": "30c660d449399a152378a47e540893f78cef1e4fcf55fe7f5ec86e0edd699e62",
+      "git_blob": "8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_theta_interface_control/scope/sources/compact_ward_root.md",
+      "ref": "30810e06fc34b9fec1fdde22d1fe6f96723cf292"
+    },
+    {
+      "file": "sources/dependencies/normalized_theta_interface_sources.md",
+      "bytes": 21933,
+      "sha256": "af3154c8f098a20bfc07de814e9a21500d05ce3b8af5f3926fb1443bf7b60ff4",
+      "git_blob": "96520b700ef94c6a710f3fc9d82fb880172dce0e",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_theta_interface_control/response/normalized_theta_interface_sources.md",
+      "ref": "30810e06fc34b9fec1fdde22d1fe6f96723cf292"
+    },
+    {
+      "file": "sources/dependencies/previous_source_domain.md",
+      "bytes": 16691,
+      "sha256": "3180442c123e21692a05b78567192733463a63ffe5ec1ff830d3c1a08e7f07d3",
+      "git_blob": "e0da2b2f623f16b1214f7c6d3ceea086e37b809d",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_theta_family/response/joint_theta_full_source_domain.md",
+      "ref": "30810e06fc34b9fec1fdde22d1fe6f96723cf292"
+    },
+    {
+      "file": "sources/dependencies/current_and_ward.md",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_signal/determinant/sources/current_and_ward.md",
+      "ref": "74550a0e38db543b07de0ee34fc4efd85aec0222"
+    }
+  ],
+  "dependency_files_verified": 8,
+  "author_receipt_hashes_match": true,
+  "verifier_replay": {
+    "command": "python3 -I -B sources/verify_reflected_mass_full_sources.py",
+    "exit_code": 0,
+    "declared_checks": 57,
+    "passed_checks": 57,
+    "author_files_written": false,
+    "python": "3.12.14",
+    "sympy": "1.14.0"
+  },
+  "verdict": "accept reflected-mass full-source theorem and real-mass/coupling theta corollary with their explicit scope limits; no B08 closure or score claim",
+  "additional_review_reference": {
+    "repository_path": "n1/research/cliff40_20261126/15/b08_theta_family/ward/original_theta_ward_interfaces.md",
+    "commit": "9b4dac37de58729ce0734963ab47e287e1cfee33",
+    "git_blob": "ae36beabd2885d7de925663d67308d7786835431",
+    "sha256": "49e84c961f77c38681fea86f5fe0c51866e18b3fca52032838cbe0a514533cd9",
+    "bytes": 13898,
+    "source_registry": "b08-next40p32/response/source_registry.json",
+    "local_bytes_verified": true,
+    "fresh_remote_fetch_by_this_reviewer": false
+  },
+  "review_sha256": "b3b1cd58be6f6d01a7296ac4bfc69661805522aa13a74f9ef003db352dec5b73"
+}

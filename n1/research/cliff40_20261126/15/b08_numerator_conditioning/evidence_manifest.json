@@ -1,0 +1,200 @@
+{
+  "input_commit": "30810e06fc34b9fec1fdde22d1fe6f96723cf292",
+  "repository_prefix": "n1/research/cliff40_20261126/15/b08_numerator_conditioning/",
+  "human_operator": "Li Botao",
+  "coordinator": "ChatGPT, GPT-6 Astra Pro, /root",
+  "additional_credit": "0",
+  "accepted_score": "1008/25 = 40.32",
+  "evidence": [
+    {
+      "path": "mass/full_ward_numerator_calibration.md",
+      "kind": "proof_note",
+      "attach_to": [
+        "B08",
+        "B08.3"
+      ],
+      "scope": "Complete original Ward numerator and quotient-response highest coefficients with explicit positive constants; no finite-mass root, slope sign, common-root exclusion or compatible trajectory.",
+      "bytes": 15486,
+      "sha256": "5a1ae0486b6a85c8a820f0b79307e6d11bfc9a8360bd40194cf8246e6b393aa7",
+      "git_blob": "7045cdbdfecc4a2fb134032bbe202d44d89764ef"
+    },
+    {
+      "path": "mass/verify_full_ward_numerator_calibration.py",
+      "kind": "verification_script",
+      "attach_to": [
+        "B08"
+      ],
+      "scope": "Exact finite Clifford, polynomial, constant and implication-fixture checks; no evaluation of the original interacting integral.",
+      "bytes": 16461,
+      "sha256": "794583160d1cc7ddb03c116b76a386897963ce3b08a665a1bbbb88d258ab06b0",
+      "git_blob": "302bad8a9cbac5696d39f0c2bc072bb17d6d5230"
+    },
+    {
+      "path": "mass/verification.json",
+      "kind": "finite_certificate",
+      "attach_to": [
+        "B08"
+      ],
+      "scope": "36 declared exact finite checks, with the algebraic obstruction fixture explicitly distinguished from the Wilson model.",
+      "bytes": 3793,
+      "sha256": "ad5ba721278ca1b8ee23054cb8c9b04af3177caecb843e0c5cb7c63d335915cf",
+      "git_blob": "720603bc3c1a38c2ba6e3078ef9a3f17a13ee581"
+    },
+    {
+      "path": "reviews/mass_analytic_review.md",
+      "kind": "scope_review",
+      "attach_to": [
+        "B08",
+        "B08.3"
+      ],
+      "scope": "Distinct internal AI analytic review of the complete original numerator and response calculation; exact remaining tuning limits retained.",
+      "bytes": 8024,
+      "sha256": "6381683571e728dd486978c45d4cdab3cbb234c724204d4035ceb674c15e4900",
+      "git_blob": "2603153226621b73194f202ceff3c0ae67508317"
+    },
+    {
+      "path": "conditioning/constructive_original_mass_calibration.md",
+      "kind": "proof_note",
+      "attach_to": [
+        "B08",
+        "B08.2.2.1",
+        "B08.2.2.2"
+      ],
+      "scope": "Original normalized fixed-grid and prescribed-measure determinant calibration, factorial margin improvement and simultaneous relative bound; strengthens an already completed leaf without actual tuned-domain inclusion.",
+      "bytes": 15117,
+      "sha256": "71866f3e8887b22815d89f3f61662187b4d96b96c5abfad3d645b14d97076c7b",
+      "git_blob": "9d3f56eb7848cbe298b6d329844c4597c3f19e83"
+    },
+    {
+      "path": "conditioning/verify_constructive_original_mass_calibration.py",
+      "kind": "verification_script",
+      "attach_to": [
+        "B08"
+      ],
+      "scope": "Exact finite interpolation, measure-fixture, normalization and root-distance checks; no interacting gauge integration or actual tuning.",
+      "bytes": 15778,
+      "sha256": "fb87b0a80e18b38af7fb6d7215af14256abf7f353399cca0130ac7d61a060031",
+      "git_blob": "459154d5e08947972738f2143aeaccc23d9071ec"
+    },
+    {
+      "path": "conditioning/constructive_original_mass_calibration_certificate.json",
+      "kind": "finite_certificate",
+      "attach_to": [
+        "B08"
+      ],
+      "scope": "20 declared exact finite rational checks; analytic arbitrary-volume arguments and physical scope remain separate.",
+      "bytes": 7778,
+      "sha256": "db269145c03551ec76f128a457f884e26ed79aea3d787b6bf3448c6874ce92a4",
+      "git_blob": "0e363707842945d0e4a2d817af76707a39cf359d"
+    },
+    {
+      "path": "reviews/conditioning_analytic_review.md",
+      "kind": "scope_review",
+      "attach_to": [
+        "B08",
+        "B08.2.2.1"
+      ],
+      "scope": "Distinct internal AI analytic review of the corrected closed-set, quantile, original normalization and component-counting arguments; no additional calibration credit.",
+      "bytes": 9438,
+      "sha256": "82b67ec7925b610cfd29e27129968a51ff21ef2672d630e2a602aaaeb9775fdb",
+      "git_blob": "a3d8175f51968653ba7970900e9308003cb10694"
+    },
+    {
+      "path": "sources/reflected_mass_full_sources.md",
+      "kind": "proof_note",
+      "attach_to": [
+        "B08",
+        "B08.5",
+        "C14"
+      ],
+      "scope": "Complete pointwise reflected-mass source norm, all original coefficients and kernels, actual hierarchical rows, signed normalization and fixed-radius gauge-L1 bounds. Uniform narrow tube is not an actual visible critical domain.",
+      "bytes": 14765,
+      "sha256": "8347a3cc4fe92bd884dbf5429fc74bd2540f65349e277fd62c4ccc2111280e18",
+      "git_blob": "d84d6d226d90fee9895eba210477e2a20c49d38d"
+    },
+    {
+      "path": "sources/summed_theta_interface_sources.md",
+      "kind": "proof_note",
+      "attach_to": [
+        "B08",
+        "B08.5"
+      ],
+      "scope": "Complete summed theta interfaces by translated auxiliary cubes and original positive vacuum circle estimates; all Ward factors retained. Fixed physical supersymmetry parameter leaves the linear coefficient unclosed; no theta-zero credit.",
+      "bytes": 13334,
+      "sha256": "45c4d6615940a51ec3acd9fc2d2e2e3a643b0be6da7b67c000ad5b1dfa73ab26",
+      "git_blob": "91157bb0b112129f330bfdd17aa19f322c33279c"
+    },
+    {
+      "path": "sources/verify_reflected_mass_full_sources.py",
+      "kind": "verification_script",
+      "attach_to": [
+        "B08"
+      ],
+      "scope": "Exact finite source-subset, singular-kernel, noncommuting-Gram, translated-cube and normalization checks; read-only by default.",
+      "bytes": 12095,
+      "sha256": "7f2c2583bedb625a29ad072fcabc0b08235102b83e3b559cba92d2cce2d584f2",
+      "git_blob": "ba735ed44b9cc3dc3c254bb3d956c0053c518f99"
+    },
+    {
+      "path": "sources/reflected_mass_verification.json",
+      "kind": "finite_certificate",
+      "attach_to": [
+        "B08"
+      ],
+      "scope": "57 declared exact finite checks for the complete reflected-mass and interface statements; not a proof of an interacting critical-domain or continuum limit.",
+      "bytes": 11807,
+      "sha256": "e9e28fee79e1fb0b5a9a8238d689dda5c1e67cc5542c9d505474537ab72d0494",
+      "git_blob": "eefc63b634f11d390158ad0513f11bbe24b7d496"
+    },
+    {
+      "path": "reviews/sources_analytic_review.md",
+      "kind": "scope_review",
+      "attach_to": [
+        "B08",
+        "B08.5",
+        "C14"
+      ],
+      "scope": "Distinct internal AI analytic review of the complete reflected-mass comparison, translated-tiling interface integration and physical-parameter costs; all normalization and domain limits retained.",
+      "bytes": 15937,
+      "sha256": "b3b1cd58be6f6d01a7296ac4bfc69661805522aa13a74f9ef003db352dec5b73",
+      "git_blob": "0399412f7c615ba2bcb2af1fadb3c6c4a99c8bd4"
+    },
+    {
+      "path": "reviews/continuation_scope_review.md",
+      "kind": "scope_review",
+      "attach_to": [
+        "B08",
+        "B08.2.2.2",
+        "B08.3",
+        "B08.5",
+        "C14"
+      ],
+      "scope": "Unchanged original-gate assessment: no new complete atomic gate; exact score40.32, native25/26, general theta unassessed. Explicit extensive comparison cost and physical linear-Ward limitation.",
+      "bytes": 9805,
+      "sha256": "0baf8010c0d299582277407eaac7a14b38f3bde2eeedaa88a4b677b0c1e5a754",
+      "git_blob": "ee4002ee19df6a400e337a61244b078f4061c196"
+    },
+    {
+      "path": "verification_manifest.json",
+      "kind": "verification_record",
+      "attach_to": [
+        "B08"
+      ],
+      "scope": "113 declared exact finite checks, actual commands, runtime, unchanged author bytes and separately attributed review links.",
+      "bytes": 1992,
+      "sha256": "5908845d29ab3ecbf68422b2e00ad927de2f8677cd71018cc8b8ddf3e5b44758",
+      "git_blob": "71364024d4587093bc9f73e3b0bbc29af747d073"
+    },
+    {
+      "path": "README.md",
+      "kind": "status_note",
+      "attach_to": [
+        "B08"
+      ],
+      "scope": "Complete bounded continuation summary with original variables and exact constants; target40.35 not established and all accepted statuses preserved.",
+      "bytes": 9650,
+      "sha256": "f9c966fc73fabfc2dce99598075dd2d7507cb3743a1fe405a5d0ad5d353e13b2",
+      "git_blob": "9fde59d43fc9e0e86ff6aef6c970030b51791ef6"
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/conditioning_research",
+  "review_type": "separate internal AI analytic review; not external human refereeing or formal verification",
+  "human_operator": "Li Botao",
+  "scientific_input": "30810e06fc34b9fec1fdde22d1fe6f96723cf292",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/mass_domain_research",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-I",
+    "-B",
+    "/workspace/scratch/a15222d884fb/b08-next40p35/mass/verify_full_ward_numerator_calibration.py"
+  ],
+  "exit_code": 0,
+  "stderr": "",
+  "author_files_unchanged": true,
+  "files": {
+    "mass/AUTHOR_RECEIPT.md": {
+      "bytes": 3807,
+      "sha256": "8b93447fd336aaa3a709cca76832d2cd687ba4187f813d972e5b12e8843dee34"
+    },
+    "mass/full_ward_numerator_calibration.md": {
+      "bytes": 15486,
+      "sha256": "5a1ae0486b6a85c8a820f0b79307e6d11bfc9a8360bd40194cf8246e6b393aa7"
+    },
+    "mass/source_registry.json": {
+      "bytes": 5520,
+      "sha256": "59aaae6c682ba27c319b5d7e5fced13377ef0c16c74a16639b1cba50f3a2d14c"
+    },
+    "mass/sources/absolute_original_determinant_anchor.md": {
+      "bytes": 27274,
+      "sha256": "a1085223da7cb504a152643c4ad9adec068eaeaba69ea4be6e68ec2afeda328a"
+    },
+    "mass/sources/compact_ward_root.md": {
+      "bytes": 29345,
+      "sha256": "30c660d449399a152378a47e540893f78cef1e4fcf55fe7f5ec86e0edd699e62"
+    },
+    "mass/sources/current_and_ward.md": {
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    "mass/sources/original_condition.md": {
+      "bytes": 15030,
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    "mass/sources/original_ward_running_domains.md": {
+      "bytes": 16519,
+      "sha256": "47e33f068067932de9860ce8d143e4ebbbb8987b3070fc57e64cb389355363ec"
+    },
+    "mass/sources/wilson_mass_normalization.md": {
+      "bytes": 9511,
+      "sha256": "89bee8ace296063319cd807623e1bc6b8660e6a94cd988baa5f1a67ae5eb0e9c"
+    },
+    "mass/verification.json": {
+      "bytes": 3793,
+      "sha256": "ad5ba721278ca1b8ee23054cb8c9b04af3177caecb843e0c5cb7c63d335915cf"
+    },
+    "mass/verify_full_ward_numerator_calibration.py": {
+      "bytes": 16461,
+      "sha256": "794583160d1cc7ddb03c116b76a386897963ce3b08a665a1bbbb88d258ab06b0"
+    }
+  },
+  "verification_result": {
+    "status": "pass",
+    "author": "ChatGPT, GPT-6 Astra Pro, /root/mass_domain_research",
+    "human_operator": "Li Botao",
+    "declared_exact_checks": 36,
+    "checks": [
+      "actual scientific input and six immutable dependencies",
+      "immutable bytes: sources/original_condition.md",
+      "immutable bytes: sources/original_ward_running_domains.md",
+      "immutable bytes: sources/compact_ward_root.md",
+      "immutable bytes: sources/wilson_mass_normalization.md",
+      "immutable bytes: sources/current_and_ward.md",
+      "immutable bytes: sources/absolute_original_determinant_anchor.md",
+      "complete Hermitian Clifford algebra and Majorana pairing",
+      "actual temporal hop identity on all four rows",
+      "all six original source transpose identities",
+      "complete S0 equals gamma0 chi minus twice T0",
+      "all 72 full S0 plane/readout traces and Majorana contraction signs",
+      "all 72 full chi plane/readout traces",
+      "all 36 full T0 plane/readout traces",
+      "full centered S0 coefficients with all six independent planes",
+      "full centered T0 coefficients with all three independent planes",
+      "complete numerator leading cancellation with independent amplitude products",
+      "original numerator and imported determinant leading coefficients",
+      "both complete defect highest coefficients via the original Ward identity",
+      "complete defect determinant leading coefficient including cubic defect",
+      "exact response degree and its noncanceling highest coefficient",
+      "both exact quotient limits have the same coefficient ratio",
+      "strict numerator and response leading signs use only imported transfer signs",
+      "exact full finite-mass numerator identity keeps both original channels",
+      "exact transfer-bound step denominator is 10816 beta squared",
+      "exact numerator prefactor is 288",
+      "exact response prefactor is 884736",
+      "exact N over three exponential conversion",
+      "all allowed periods keep the earlier separation inside the transfer range",
+      "later slice and opposite thermal path have strictly lower leading degree",
+      "algebra fixture preserves both complete determinant products",
+      "algebra fixture preserves the exact Ward identities and defect numerator",
+      "algebra fixture has the stated exact removable but nonzero quotient",
+      "algebra fixture quotient stays positive on the entire signed cap",
+      "algebra fixture response obeys the new exact degree and leading coefficient",
+      "original physical normalization cancels exactly in the quotient criterion"
+    ],
+    "details": {
+      "proof_sha256": "5a1ae0486b6a85c8a820f0b79307e6d11bfc9a8360bd40194cf8246e6b393aa7",
+      "scientific_input": "30810e06fc34b9fec1fdde22d1fe6f96723cf292",
+      "complete_spinor_checks": {
+        "rows": 4,
+        "curvature_planes": 6,
+        "s0_traces": 72,
+        "chi_traces": 72,
+        "t0_traces": 36,
+        "all_plane_cross_terms_checked": true,
+        "new_s0_majorana_pairing_checked_before_trace_simplification": true
+      },
+      "exact_constants": {
+        "numerator_prefactor": 288,
+        "transfer_denominator": 10816,
+        "response_prefactor": 884736,
+        "negative_mass_cap": "1/2592"
+      },
+      "algebraic_implication_fixture": {
+        "physical_wilson_model": false,
+        "degree_parameter": "6*N**4-t",
+        "common_zero": "m=0",
+        "quotient_limit": "B(t-1)/(2592*B(t))",
+        "root_in_signed_cap": false,
+        "scope": "Degrees, all calculated highest coefficients and Ward algebra alone do not imply admissible root existence."
+      }
+    },
+    "not_certified": [
+      "Original Wilson functional integrations or transfer theorem",
+      "Physical common-root exclusion",
+      "A tuned mass inside a calibrated interval",
+      "An interacting trajectory at g_N^2=K_0/log(N)",
+      "Any additional milestone credit"
+    ]
+  },
+  "review_file_sha256": "6381683571e728dd486978c45d4cdab3cbb234c724204d4035ceb674c15e4900",
+  "requested_correction": "Author restored the no-explicit-m-dependence qualification of the imported Berezin derivative identity; final corrected bytes replayed.",
+  "decision": "accept bounded analytic statements conditional on pinned accepted inputs",
+  "scope": "Original theta-zero numerator and exact quotient-response numerator coefficients. No actual root, critical-domain placement, interacting trajectory or new score is certified."
+}

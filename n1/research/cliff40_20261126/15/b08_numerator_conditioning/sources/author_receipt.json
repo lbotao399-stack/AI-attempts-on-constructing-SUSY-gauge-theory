@@ -1,0 +1,64 @@
+{
+  "input_commit": "30810e06fc34b9fec1fdde22d1fe6f96723cf292",
+  "declared_exact_checks": 57,
+  "default_replay_read_only": true,
+  "physical_xi_normalization_retained": true,
+  "files": [
+    {
+      "path": "dependencies/compact_ward_root.md",
+      "sha256": "30c660d449399a152378a47e540893f78cef1e4fcf55fe7f5ec86e0edd699e62"
+    },
+    {
+      "path": "dependencies/conditional_density_and_full_sources.md",
+      "sha256": "19c47cd330c32ec8ac94aec2d494fd48c3585c1e0c57f03f3726c17575c2bebb"
+    },
+    {
+      "path": "dependencies/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "path": "dependencies/full_block_source_probe.md",
+      "sha256": "854d4dfb10dddf0eeb27b31caf4a5b61ec6ec7f52ae2253e0928a68cbea9cc65"
+    },
+    {
+      "path": "dependencies/hierarchical_majorant_obstruction.md",
+      "sha256": "8ad3a60bc82eb3cc03f7c610abf20e4ac6e72e84368bf1a8f92e11d5585fc7d5"
+    },
+    {
+      "path": "dependencies/normalized_theta_interface_sources.md",
+      "sha256": "af3154c8f098a20bfc07de814e9a21500d05ce3b8af5f3926fb1443bf7b60ff4"
+    },
+    {
+      "path": "dependencies/pairing_independent_source_bound.md",
+      "sha256": "770fb7927f6ac6b9f4272d329683b14e28d358c90f0a5fccb980ea462908941a"
+    },
+    {
+      "path": "dependencies/previous_source_domain.md",
+      "sha256": "3180442c123e21692a05b78567192733463a63ffe5ec1ff830d3c1a08e7f07d3"
+    },
+    {
+      "path": "dependency_manifest.json",
+      "sha256": "deed4929439df1a4e461b8151f0d9b0a6cb73a66eceed2663d775d5623c7d003"
+    },
+    {
+      "path": "reflected_mass_full_sources.md",
+      "sha256": "8347a3cc4fe92bd884dbf5429fc74bd2540f65349e277fd62c4ccc2111280e18"
+    },
+    {
+      "path": "reflected_mass_verification.json",
+      "sha256": "e9e28fee79e1fb0b5a9a8238d689dda5c1e67cc5542c9d505474537ab72d0494"
+    },
+    {
+      "path": "summed_theta_interface_sources.md",
+      "sha256": "45c4d6615940a51ec3acd9fc2d2e2e3a643b0be6da7b67c000ad5b1dfa73ab26"
+    },
+    {
+      "path": "verify_reflected_mass_full_sources.py",
+      "sha256": "7f2c2583bedb625a29ad072fcabc0b08235102b83e3b559cba92d2cce2d584f2"
+    },
+    {
+      "path": "work_packet.md",
+      "sha256": "0d037bf558db79722d7a9bc8d149b2d109e7d79f197eb822bf005a3839233bea"
+    }
+  ]
+}

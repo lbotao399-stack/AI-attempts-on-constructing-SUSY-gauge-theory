@@ -1,0 +1,36 @@
+{
+  "input_commit": "30810e06fc34b9fec1fdde22d1fe6f96723cf292",
+  "human_operator": "Li Botao",
+  "coordinator": "ChatGPT, GPT-6 Astra Pro, /root",
+  "total_declared_exact_checks": 113,
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "sympy": "1.14.0",
+  "author_files_unchanged_in_coordinating_replay": true,
+  "programs": [
+    {
+      "path": "mass/verify_full_ward_numerator_calibration.py",
+      "declared_exact_checks": 36,
+      "certificate": "mass/verification.json",
+      "distinct_internal_review": "reviews/mass_analytic_review.md",
+      "sha256": "794583160d1cc7ddb03c116b76a386897963ce3b08a665a1bbbb88d258ab06b0",
+      "command": "python3 -I -B n1/research/cliff40_20261126/15/b08_numerator_conditioning/mass/verify_full_ward_numerator_calibration.py"
+    },
+    {
+      "path": "conditioning/verify_constructive_original_mass_calibration.py",
+      "declared_exact_checks": 20,
+      "certificate": "conditioning/constructive_original_mass_calibration_certificate.json",
+      "distinct_internal_review": "reviews/conditioning_analytic_review.md",
+      "sha256": "fb87b0a80e18b38af7fb6d7215af14256abf7f353399cca0130ac7d61a060031",
+      "command": "python3 -I -B n1/research/cliff40_20261126/15/b08_numerator_conditioning/conditioning/verify_constructive_original_mass_calibration.py"
+    },
+    {
+      "path": "sources/verify_reflected_mass_full_sources.py",
+      "declared_exact_checks": 57,
+      "certificate": "sources/reflected_mass_verification.json",
+      "distinct_internal_review": "reviews/sources_analytic_review.md",
+      "sha256": "7f2c2583bedb625a29ad072fcabc0b08235102b83e3b559cba92d2cce2d584f2",
+      "command": "python3 -I -B n1/research/cliff40_20261126/15/b08_numerator_conditioning/sources/verify_reflected_mass_full_sources.py"
+    }
+  ],
+  "scope": "Declared exact finite checks only. General analytic claims require their separate proofs and internal reviews. No external human refereeing or formal proof is claimed."
+}
