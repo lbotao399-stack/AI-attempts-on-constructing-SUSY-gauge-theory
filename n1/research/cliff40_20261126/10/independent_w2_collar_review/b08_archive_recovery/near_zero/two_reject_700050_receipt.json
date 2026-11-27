@@ -1,0 +1,24 @@
+{
+  "seed": 700050,
+  "step": 32,
+  "possibilities": 496,
+  "sweeps": 5487,
+  "best": [
+    0.0,
+    [
+      1,
+      22
+    ],
+    "a620895afa1430aee01120095cd55ef2b17a8cdb6312f4191b668b0d2b875d27"
+  ],
+  "second": [
+    8.625636182160723e-06,
+    [
+      13,
+      16
+    ],
+    "20b301705f5b1a86e014803a01ec0ebdf1dfaec31d365e84f3ba0e2eafe2396f"
+  ],
+  "elapsed_s": 18.44630274991505,
+  "scope": "Unique numerical match under fixed archived 30/32 counts, given pinned floating update. Native check separate. No new Markov transitions."
+}

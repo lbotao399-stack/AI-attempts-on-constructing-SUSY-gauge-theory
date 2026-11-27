@@ -1,0 +1,29 @@
+[
+  {
+    "seed": 700050,
+    "step": 32,
+    "beta": 8,
+    "m": -0.00019290123456790122,
+    "sign_match": true,
+    "marks_max_error": 5.377642775528102e-17,
+    "logpf_abs_error": 5.4569682106375694e-12
+  },
+  {
+    "seed": 700050,
+    "step": 32,
+    "beta": 8,
+    "m": -0.00038580246913580245,
+    "sign_match": true,
+    "marks_max_error": 4.683753385137379e-17,
+    "logpf_abs_error": 3.637978807091713e-12
+  },
+  {
+    "seed": 700050,
+    "step": 32,
+    "beta": 8,
+    "m": 0.0,
+    "sign_match": true,
+    "marks_max_error": 4.683753385137379e-17,
+    "logpf_abs_error": 1.8189894035458565e-12
+  }
+]
