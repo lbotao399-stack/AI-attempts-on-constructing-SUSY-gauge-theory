@@ -1,0 +1,2 @@
+native band width and strict weighted Kbar lower 0.00025 75.51048673909555
+native band width and strict weighted Kbar lower 1e-05 91.14841946956382

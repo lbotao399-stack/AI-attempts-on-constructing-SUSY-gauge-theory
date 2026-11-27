@@ -1,0 +1,13 @@
+{
+  "gamma_display": 0.003801396854197626,
+  "cap_quaternion_radius": "1/549755813888",
+  "lower_Haar_mass": "1/996920996838686904677855295210258432",
+  "finite_volume_port_difference_display": 1.704854417504697e-25,
+  "curvature_error_display": 2.182213654406012e-23,
+  "relative_ball_Z_ratio": [
+    0.9999999932770152,
+    1.0000000067229848
+  ],
+  "threshold_display": 3.9632896648566165e-23,
+  "global_ambient_weight_certified": false
+}

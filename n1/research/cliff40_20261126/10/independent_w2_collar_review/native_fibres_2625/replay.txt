@@ -1,0 +1,11 @@
+python3 -I -B -W error b08_cap/check.py | diff -u b08_cap/check.json -
+python3 -I -B -W error b08_fibre/check.py | diff -u b08_fibre/check.json -
+python3 -I -B -W error e07_full_gauss/check.py | diff -u e07_full_gauss/receipt.json -
+python3 -I -B -W error c16_atomic/native48_ladder_cubature_gate.py | diff -u c16_atomic/cubature_replay.txt -
+With NumPy / SciPy / SymPy as appropriate:
+(cd b08_two_links; OPENBLAS_NUM_THREADS=1 python -B -W error bound.py; B08_REFLECTED=yes OPENBLAS_NUM_THREADS=1 python -B -W error bound.py)
+(cd c14_t2; OPENBLAS_NUM_THREADS=1 python -B -W error e07_t2_spatial_haar.py ../../native_seams_2547/legacy 2)
+python -I -B -W error c15_h4/verify_c15_native_root_h4.py
+python -I -B -W error c15_h4/verify_c15_native_root_h4_window.py
+On macOS with Accelerate:
+(cd c16_atomic; PYTHONPATH=../../weighted_native_2555/c16_arcs python3 -B -W error native48_ladder_discrete_input.py | diff -u native48_ladder_discrete_input.txt -; clang++ -w -std=c++17 -O3 -ffp-contract=off -framework Accelerate native48_ladder_discrete.cpp -o ladder; VECLIB_MAXIMUM_THREADS=1 ./ladder 48 <native48_ladder_discrete_input.txt)

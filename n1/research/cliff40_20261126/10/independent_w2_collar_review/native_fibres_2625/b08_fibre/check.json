@@ -1,0 +1,56 @@
+{
+  "free_spatial_time_slices": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34
+  ],
+  "independent_SU2_link_variables": 3639168,
+  "conditional_Haar_volume": "1",
+  "native_high_angle_single_sheet_rows": {
+    "-1/20155392": {
+      "selected_native_sheet_U12": 8.000002381495069,
+      "selected_native_sheet_Delta": 3.93856153588693e-14,
+      "unchanged_Delta": 3.9385603634277735e-14,
+      "delta_difference_display": 1.1724591565943805e-20,
+      "exact_ratio": true
+    },
+    "0": {
+      "selected_native_sheet_U12": 8.0,
+      "selected_native_sheet_Delta": 0.0,
+      "unchanged_Delta": 0.0,
+      "delta_difference_display": 0.0,
+      "exact_ratio": true
+    },
+    "1/20155392": {
+      "selected_native_sheet_U12": 7.999997618501623,
+      "selected_native_sheet_Delta": 3.938558800150391e-14,
+      "unchanged_Delta": 3.938559972608268e-14,
+      "delta_difference_display": -1.1724578768332442e-20,
+      "exact_ratio": true
+    }
+  },
+  "global_ambient": false
+}

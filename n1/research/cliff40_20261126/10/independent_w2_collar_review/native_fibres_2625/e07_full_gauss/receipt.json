@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "full_physical_Gauss_h_count": 216,
+  "native_static_noncommuting_G1_one_row_conditional_lower": "1e-55",
+  "free_open_AP_vacuum_probability_bracket": [
+    "8e-7",
+    "9e-7"
+  ],
+  "native_static_perturbed_vacuum_probability_lower": "1e-7",
+  "local_gauss_common_K_normalizer_cancels": true,
+  "actual_theta_graph_integral": 12,
+  "full_Gauss_flat_B_over_A_strict_lower": 3359880,
+  "static_spatial_history_integrated": false,
+  "global_G1_bound": false
+}

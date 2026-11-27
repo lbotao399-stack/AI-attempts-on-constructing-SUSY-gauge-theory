@@ -383,3 +383,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [Same-staple opposite signs and true native action tests](native_seam_pair_2620/README.md): C14 matched-density counterexample; true B08 N36 frozen three-mass source; L75 retained block leakage; C16 rank reduction; near-angle C15 and E07 same-law carrier threshold. No ambient score change.
 
 - [Exact original covariance and independently replayed native cut data](native_covariance_2622/README.md): C14 two-slice true Pf nonfactorization, C15 497 exact original branch angles, C16 near-marked cut ranks, B08 full frozen Gaussian spectator trace, E07 real Gauss-cell carrier obstruction. No global ensemble sign.
+
+- [True AP conditional integration and full discrete cyclic control](native_fibres_2625/README.md): original B08 full two-link signs and zero-mass large Haar fiber; C14 partial block average; C15 full fourth moment and window; C16 full 32-spin discrete-only control; E07 all-216 Gauss conditional positive fixed history. No ambient acceptance.
