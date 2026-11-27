@@ -1,0 +1,80 @@
+[
+  {
+    "seed": 810019,
+    "axes": [
+      1,
+      2,
+      3
+    ],
+    "field_sha256": "b8c339e42c0087d88a859932f07a51ea9bd1dbbe42e4a2cae953893109d77733",
+    "gram_floor": "129/128",
+    "sylvester_lower_minima": [
+      0.8767642732842614,
+      1.4156809015772993,
+      0.0039342336662129265
+    ],
+    "W_floor": "129/16384",
+    "strict_positive_ray_endpoint": "-129/32768",
+    "link_repetitions": 16,
+    "clears_original_window": true
+  },
+  {
+    "seed": 810019,
+    "axes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "field_sha256": "b8c339e42c0087d88a859932f07a51ea9bd1dbbe42e4a2cae953893109d77733",
+    "gram_floor": "2113/512",
+    "sylvester_lower_minima": [
+      1.2913734828863956,
+      3.507345852534551,
+      0.005461886721888367
+    ],
+    "W_floor": "2113/98304",
+    "strict_positive_ray_endpoint": "-21/1000",
+    "link_repetitions": 24,
+    "clears_original_window": true
+  },
+  {
+    "seed": 810011,
+    "axes": [
+      1,
+      2,
+      3
+    ],
+    "field_sha256": "8f563eee12013fc8caef99aa8c1d50d660acc448a1fe7e8b47465e5fd7bc68b5",
+    "gram_floor": "1447/1024",
+    "sylvester_lower_minima": [
+      0.2891624304520685,
+      0.3013429014358275,
+      0.00285937393976976
+    ],
+    "W_floor": "1447/131072",
+    "strict_positive_ray_endpoint": "-1447/262144",
+    "link_repetitions": 16,
+    "clears_original_window": true
+  },
+  {
+    "seed": 810011,
+    "axes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "field_sha256": "8f563eee12013fc8caef99aa8c1d50d660acc448a1fe7e8b47465e5fd7bc68b5",
+    "gram_floor": "1929/512",
+    "sylvester_lower_minima": [
+      0.6870733840476618,
+      0.02283883383410856,
+      0.03651433735398867
+    ],
+    "W_floor": "643/32768",
+    "strict_positive_ray_endpoint": "-19/1000",
+    "link_repetitions": 24,
+    "clears_original_window": true
+  }
+]

@@ -1,0 +1,2 @@
+PASS exact quaternion orientation, exterior countercase, 32768 stripe, conditional square loss 9/25
+actual |bare mass score| bound: 82556485632
