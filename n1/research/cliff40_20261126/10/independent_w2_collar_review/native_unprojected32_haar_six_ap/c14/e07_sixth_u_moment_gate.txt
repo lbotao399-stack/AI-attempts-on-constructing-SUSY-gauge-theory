@@ -1,0 +1,12 @@
+support spectral norm 0.27011152654344295
+support row col 0.3305340262801655 0.3305340262801656
+raw I moments [0.002380396344231899, 0.004612809386590298, 0.00656458785937191, 0.00813152079661861, 0.009246912932990972, 0.009885552961680172, 0.010062391825697311, 0.009826606673674458] [1.0, 0.9689162474492768, 0.9394427345344202, 0.9114626862380752, 0.8848702150283405, 0.8595690802679339]
+3 radial nodes and positive mass [(0.9861934184363835, 0.6399205325728594), (0.9419702417440975, 0.3446425617909249), (0.8543028615252907, 0.015436905636215706)] max EXACT moment residual 8.020378234766266e-35
+radial coefficient amplification 1357/16 full finite moment replacement cap <1e-17 by bounded Dirac/cofactor
+verified repair-negative retained bins 72 [2, 3, 4, 8, 9, 10, 13, 14, 15, 19, 20, 21, 25, 26, 27, 31, 32, 33, 37, 38, 39, 43, 44, 45, 49, 50, 51, 55, 56, 57, 61, 62, 63, 67, 68, 69, 73, 74, 75, 79, 80, 81, 85, 86, 87, 91, 92, 93, 97, 98, 99, 103, 104, 105, 109, 110, 111, 115, 116, 117, 121, 122, 123, 127, 128, 129, 133, 134, 135, 139, 140, 141]
+native low marked bin 2 normalized positive repair coefficient 0.005138705916431799 relative-to-original ratio 0.008704134406537936
+native low marked bin 3 normalized positive repair coefficient 0.009598624464032186 relative-to-original ratio 0.025496525636248327
+native low marked bin 4 normalized positive repair coefficient 0.0030678533832795485 relative-to-original ratio 0.014341972368903097
+raw spatial spin all error at absolute spectral coefficient cap 1e-26: 2.368435106088e-09
+proposed nodes [('0', '-1/4'), ('0', '-1/8'), ('1/8', '-7/8'), ('1/8', '-3/4'), ('7/8', '-3/8'), ('7/8', '0'), ('7/8', '1/8'), ('7/8', '3/8'), ('1', '0')]
+original isolated positive s mass moment E ||Ed||^2 upper 0.24115675294358116 and sqrt 0.49107713543147286

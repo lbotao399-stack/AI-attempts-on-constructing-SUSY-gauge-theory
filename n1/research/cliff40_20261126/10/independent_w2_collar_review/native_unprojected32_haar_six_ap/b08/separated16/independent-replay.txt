@@ -1,0 +1,54 @@
+{
+  "N": 16,
+  "native_center": 5,
+  "strictly_separated_stencil": [
+    4,
+    5,
+    6
+  ],
+  "actual_marked_field": true,
+  "actual_conditioned_toron_law": true,
+  "true_full_physical_law": false,
+  "opposite_sign_definiteness_not_transfer_PSD": true,
+  "rows": {
+    "-1/5184": {
+      "cfull": [
+        -0.009261928561188409,
+        0.0
+      ],
+      "D_proxy": -1.4297221797123347e-05,
+      "native_l2_slopes": {
+        "EE": 8.934049047329194e-07,
+        "EB": 0.0,
+        "BE": 0.0,
+        "BB": -8.934049047329194e-07
+      }
+    },
+    "-1/1572864": {
+      "cfull": [
+        -3.051760722847683e-05,
+        0.0
+      ],
+      "D_proxy": -1.5522072515879555e-10,
+      "native_l2_slopes": {
+        "EE": 9.701289154615106e-12,
+        "EB": 0.0,
+        "BE": 0.0,
+        "BB": -9.701289154615106e-12
+      }
+    },
+    "0": {
+      "cfull": [
+        0.0,
+        0.0
+      ],
+      "D_proxy": 0.0,
+      "native_l2_slopes": {
+        "EE": 0.0,
+        "EB": 0.0,
+        "BE": 0.0,
+        "BB": 0.0
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "states": 545,
+  "swap_fixed_states": 33,
+  "scalar_ell0_radial_even": 153,
+  "scalar_ell0_radial_odd": 136,
+  "matched_ell1_radial_even": 136,
+  "matched_ell1_radial_odd": 120,
+  "parity_dimensions": [
+    289,
+    256
+  ],
+  "checked_far_raw_intersections": 297025,
+  "maximum_center_deviation": 4.263256414560601e-14,
+  "full_entries": 297025,
+  "trace_matching_parity_entries": 149057,
+  "angular_l1l1_total_L_dimensions": [
+    1,
+    3,
+    5
+  ],
+  "external_singlet_no_extra_magnetic_multiplier": true
+}

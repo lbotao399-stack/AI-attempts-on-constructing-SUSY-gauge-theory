@@ -1,0 +1,15 @@
+{
+  "N": 18,
+  "original_t": 6,
+  "separated_stencil": [
+    5,
+    6,
+    7
+  ],
+  "temporal_full_Haar_Gauss_projection": true,
+  "magnetic_seed_full_spatial_Haar_second_moment": "9/4",
+  "one_hole_receiver": "8*(1/16)<=1/2",
+  "full_physical_A_B_nonzero": true,
+  "full_physical_H_BB_strictly_positive": true,
+  "measured_H_BB_value": false
+}

@@ -1,0 +1,3 @@
+PASS shared-tag exact incidence and multiplicity, native Wilson conditional Kbar floor, both weighted odds bounds
+PASS actual original off-diagonal temporal graph comparison and improved native seven-star bounds
+PASS actual temporal source matching, .00221<p<.9964 and certificate structural cap

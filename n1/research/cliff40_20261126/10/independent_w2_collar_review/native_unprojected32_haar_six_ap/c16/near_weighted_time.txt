@@ -1,0 +1,22 @@
+R at 720 nodes [85142.704064211284,44955006.272921659], L [0.036463779061039474,19.253000177773234]
+completed actual near horizontal step 2
+completed actual near horizontal step 1
+completed actual near horizontal step 0
+       29.78 real        29.23 user         0.07 sys
+           869089280  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               55253  page reclaims
+                   1  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                1773  involuntary context switches
+        616704274378  instructions retired
+        124224209180  cycles elapsed
+           869041136  peak memory footprint

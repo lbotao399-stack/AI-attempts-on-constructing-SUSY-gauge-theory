@@ -399,3 +399,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [Original four-link weighted resummation and source-sector checks](native_four_link_2646/README.md): C14 signed actual four-link full/cap/complement; B08 coherent adjoint proposal; C15 weighted broad expectation; C16 near true Haar value/non-Haar mixed; E07 exact 109-sector physical center variance. No ambient acceptance.
 
 - [Directed five-link, seven-star, near mixed Haar, and one-link inverse heat](native_directed5_near720_inverseheat/README.md): actual native conditional certificates and independent CPU replays; no whole-system proof claim.
+
+- [Native unprojected frozen mixed sign and source obstructions](native_unprojected32_haar_six_ap/README.md): C16 all angular sectors restored for fixed 32-spin cut; C14 six-link sign, B08 nonzero-width conditional zero and full physical seed, C15 tightened odds, E07 exact two-link thermal inverse transfer.

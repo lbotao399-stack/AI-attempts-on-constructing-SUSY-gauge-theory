@@ -1,0 +1,8 @@
+root full 0.887334114263754 0.8894458010579439 high and bad 0.8868617166127253
+leaf at 46 0.9139400478647477 0.9165096471891402
+leaf at 48 0.9202551604844142 0.9229551736911671
+actual W seven-star A bounds 0.3480131017802127 0.568380303634908
+true W root d² up; leaf d² up; root bad and high d² low 0.0763281814850568 0.06479140596374211 0.05852044561818097
+actual upper root first chord on root-bad 0.21151718593699068
+PASS shared-tag exact incidence and multiplicity, native Wilson conditional Kbar floor, both weighted odds bounds
+PASS true seven-star favorable-root weighted odds and certified diagonal-only secant obstruction

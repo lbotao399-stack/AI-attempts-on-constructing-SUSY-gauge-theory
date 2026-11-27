@@ -1,0 +1,24 @@
+completed actual near horizontal step 2
+completed actual near horizontal step 1
+completed actual near horizontal step 0
+completed actual near horizontal step 2
+completed actual near horizontal step 1
+completed actual near horizontal step 0
+       46.98 real        46.33 user         0.12 sys
+           842219520  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               56662  page reclaims
+                   1  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   2  voluntary context switches
+                7695  involuntary context switches
+        885008096516  instructions retired
+        189322499992  cycles elapsed
+           842154968  peak memory footprint

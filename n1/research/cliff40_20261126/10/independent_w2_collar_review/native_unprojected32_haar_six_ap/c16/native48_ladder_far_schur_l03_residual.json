@@ -1,0 +1,18 @@
+{
+  "scope": "full 966 far N16 projection, paired 00 pivot rank1 defect; all actual near endpoints remain untouched",
+  "n": 966,
+  "max_normalized_far_defect_value": 1.4313907165305073e-29,
+  "entry_abs_far_defect_sum": 1.3702833193463987e-26,
+  "entry_abs_far_defect_k_sum": 1.1281782777256144e-23,
+  "normalized_near_contracted_residual_absolute_raw_jets": [
+    3.744493916748382e-26,
+    7.863437225171603e-25,
+    4.460291136086643e-23,
+    9.381214912057271e-22
+  ],
+  "note": "units far A00 at k1 times actual near scalar P00 at k1, not log score",
+  "paired_Schur_join": true,
+  "maximum_R_cap": 27.340861597410925,
+  "maximum_R_k_cap": 1097.4089786348939,
+  "pivots_exact_zero": true
+}

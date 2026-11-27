@@ -1,0 +1,52 @@
+support spectral norm 0.27011152654344295
+support row col 0.3305340262801655 0.3305340262801656
+raw I moments [0.002380396344231899, 0.004612809386590298, 0.00656458785937191, 0.00813152079661861, 0.009246912932990972, 0.009885552961680172, 0.010062391825697311, 0.009826606673674458] [1.0, 0.9689162474492768, 0.9394427345344202, 0.9114626862380752, 0.8848702150283405, 0.8595690802679339]
+3 radial nodes and positive mass [(0.9861934184363835, 0.6399205325728594), (0.9419702417440975, 0.3446425617909249), (0.8543028615252907, 0.015436905636215706)] max EXACT moment residual 8.020378234766266e-35
+radial coefficient amplification 1357/16 full finite moment replacement cap <1e-17 by bounded Dirac/cofactor
+verified repair-negative retained bins 72 [2, 3, 4, 8, 9, 10, 13, 14, 15, 19, 20, 21, 25, 26, 27, 31, 32, 33, 37, 38, 39, 43, 44, 45, 49, 50, 51, 55, 56, 57, 61, 62, 63, 67, 68, 69, 73, 74, 75, 79, 80, 81, 85, 86, 87, 91, 92, 93, 97, 98, 99, 103, 104, 105, 109, 110, 111, 115, 116, 117, 121, 122, 123, 127, 128, 129, 133, 134, 135, 139, 140, 141]
+native low marked bin 2 normalized positive repair coefficient 0.005138705916431799 relative-to-original ratio 0.008704134406537936
+native low marked bin 3 normalized positive repair coefficient 0.009598624464032186 relative-to-original ratio 0.025496525636248327
+native low marked bin 4 normalized positive repair coefficient 0.0030678533832795485 relative-to-original ratio 0.014341972368903097
+raw spatial spin all error at absolute spectral coefficient cap 1e-26: 2.368435106088e-09
+proposed nodes [('0', '-1/4'), ('0', '-1/8'), ('1/8', '-7/8'), ('1/8', '-3/4'), ('7/8', '-3/8'), ('7/8', '0'), ('7/8', '1/8'), ('7/8', '3/8'), ('1', '0')]
+actual remote three coordinates [0 3 3 3] [0 3 3 0] [0 3 0 3]
+actual off-block row/col spectral majorants [0.00754599053538383, 0.007545990535383839]
+first remote angle/radial batch 0
+first remote angle/radial batch 1
+first remote angle/radial batch 2
+first remote angle/radial batch 3
+first remote angle/radial batch 4
+first remote angle/radial batch 5
+first remote angle/radial batch 6
+first remote angle/radial batch 7
+first remote angle/radial batch 8
+first remote angle/radial batch 9
+first remote angle/radial batch 10
+first remote angle/radial batch 11
+first remote angle/radial batch 12
+first remote angle/radial batch 13
+first remote angle/radial batch 14
+first remote angle/radial batch 15
+first remote angle/radial batch 16
+first remote angle/radial batch 17
+first remote angle/radial batch 18
+first remote angle/radial batch 19
+first remote angle/radial batch 20
+first remote angle/radial batch 21
+first remote angle/radial batch 22
+first remote angle/radial batch 23
+first remote angle/radial batch 24
+first remote angle/radial batch 25
+first remote angle/radial batch 26
+first remote angle/radial batch 27
+first remote angle/radial batch 28
+first remote angle/radial batch 29
+first remote angle/radial batch 30
+first remote angle/radial batch 31
+first remote angle/radial batch 32
+first remote angle/radial batch 33
+first remote angle/radial batch 34
+first remote angle/radial batch 35
+true isolated masses pair single triple product delta 0.9860622278714909 0.993011440925521 0.9791709810036184 -9.273728007741511e-08
+true matrix moment vs diagonal/first-order; selected matrix element upper block 1.0671528705456385e-05 3.185112420066231e-08 (np.int64(37), np.int64(1)) (-4.356491256055248e-06+2.2243346471683205e-24j) (-4.356540293694176e-06+2.6456538819426477e-24j)
+actual direct full 72-coordinate point Pf true/product/difference 0.7966760408617033 0.7966826260680964 -6.585206393072696e-06

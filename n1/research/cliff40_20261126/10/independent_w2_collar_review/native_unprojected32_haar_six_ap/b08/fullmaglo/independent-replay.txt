@@ -1,0 +1,28 @@
+{
+  "kinetic_link_S2_upper_display": 10.820105226609943,
+  "weighted_normalized_spatial_Haar_source_seed_lower": "1/24",
+  "rows": [
+    {
+      "N": 18,
+      "Vs": 5832,
+      "source_HS_lower_exponent_2": 1049769,
+      "S2_bits": 96228,
+      "cutoff_exponent_2": 1097886,
+      "trace_lower_bound": "2^(-17566171)",
+      "log10_lower_display": -5287944.379962753,
+      "exact_full_law_analytic": true,
+      "actual_trace_numerical_measured": false
+    },
+    {
+      "N": 36,
+      "Vs": 46656,
+      "source_HS_lower_exponent_2": 8398089,
+      "S2_bits": 769824,
+      "cutoff_exponent_2": 8783004,
+      "trace_lower_bound": "2^(-298622131)",
+      "log10_lower_display": -89894218.80009882,
+      "exact_full_law_analytic": true,
+      "actual_trace_numerical_measured": false
+    }
+  ]
+}
