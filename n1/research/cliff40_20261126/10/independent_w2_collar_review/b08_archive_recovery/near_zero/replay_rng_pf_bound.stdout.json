@@ -1,0 +1,38 @@
+{
+  "scope": "Conditional on matching replay RNG, ideal MH (or a separately audited error budget), raw Wilson Pf; no outward-rounded intervals or stationary inference",
+  "original_numpy_version_verified": false,
+  "replay_python": "3.10.9",
+  "replay_numpy": "2.2.6",
+  "bit_generator": "PCG64",
+  "input_archive_sha256": "d9eabbd0014c470155659e30e36ffc57965a48836cda7ce9549795441a8ae806",
+  "input_geometry_sha256": "4587858b948e0cce62fec8cb1c2c9b8a69d11d916b3b39aa87d0826580791dbb",
+  "log_target_pf_cap": 11646.807062216509,
+  "stats": {
+    "4": {
+      "pass_w": 0.0,
+      "fail_w": 11.089496184220142,
+      "pass_n": 0,
+      "fail_n": 16,
+      "log10_unknown_weight_cap": 388.64087496823805,
+      "log10_lower": null,
+      "log10_one_minus_upper": -387.59596315242106,
+      "blocks": 856,
+      "min_logged_base_lower": 10755.394482251098,
+      "max_uniform_log_loss": 59.48556088272557,
+      "max_log_relative_weight_cap": 891.4125799654103
+    },
+    "8": {
+      "pass_w": 1.394235589979738,
+      "fail_w": 19.514270968381474,
+      "pass_n": 2,
+      "fail_n": 28,
+      "log10_unknown_weight_cap": 377.06859649984864,
+      "log10_lower": -376.9242603352808,
+      "log10_one_minus_upper": -375.77824416869066,
+      "blocks": 802,
+      "min_logged_base_lower": 10782.31263203594,
+      "max_uniform_log_loss": 53.05978436920138,
+      "max_log_relative_weight_cap": 864.4944301805681
+    }
+  }
+}

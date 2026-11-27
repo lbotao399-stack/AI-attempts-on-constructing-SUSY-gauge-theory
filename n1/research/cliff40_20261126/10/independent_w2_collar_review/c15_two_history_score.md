@@ -1,0 +1,12 @@
+# C15 two-history raw subtractive score
+
+Source pins, SUSY repository:
+- a901387556ac578738baa8c5e0c5360bcc865656, n1/research/october_route_20261125/w5_soul_step/conditional_measure/body_gauge/normalized_conditional_gauge_derivatives.md, Git blob b87daed94a7e569aea587fe8b4033055e2efeb62, lines 13–18 (fixed incoming original amplitude), 104–137 (ordered coarse score), 198–213 (explicit amplitude contacts).
+- 99659dfc3f2bd752fd64dc763bc05c4aa2155a59, n1/research/cliff40_20261126/03/admitted_curved_history.md, Git blob 75ed57ac564ec4296b8d05c090e3c1bb965c16db, §7 lines 553–572 (same fixed-terminal law; higher-source/score input still separate).
+
+For one original left-link direction T, use positive score S=z Re tr(T V Q⁻¹)/2, where z=penalty times incoming Rep.beta. The ordered left-derivative product is exp(z_m T_m)…exp(z_1 T_1)V rather than a reordered matrix product (the z_j here are tangent coordinates). At fixed incoming history, coarse V motion does not differentiate native tag priors, Haar noise normalization, or incoming ρf. The literal incoming R_k(U,χ,η,J) and its original source coefficient have zero direct V derivative when U and source basis/variables are fixed. An extracted V-dependent amplitude or moving history may have a nonzero contact and is not covered by this vanishing.
+
+Draw U from a common proposal q with support covering all nonzero raw coefficients and draw one complete tag t from the original likelihood conditional on U. On each history evaluate (u,v,Su,Sv+h), using one tag RNG for all four quantities: u is the raw source-empty coefficient times original kernel/proposal ratio; v the original source coefficient with the same kernel/proposal ratio; h the corresponding direct-motion contact. Never divide by a single u. Assume the underlying raw integrals and the displayed expectations are absolutely integrable, including pair products. For two independent histories, use the same internal tag within each history but independent seeds across the copies. Then exactly
+E{[(v₁u₂−u₁v₂)(S₁−S₂)+h₁u₂+h₂u₁]/2}
+= D C_N−N C_D,
+where D=E u, N=E v, C_D=E Su and C_N=E(Sv+h). Also E(u₁u₂)=D². The identity is valid for signed raw weights even if individual u vanishes; neither division by a finite-sample denominator nor taking two correlated copies is justified as an unbiased estimator of the physical ratio. No actual fixed-terminal stage, signed denominator bound, executable physics, or C15 closure is asserted.
