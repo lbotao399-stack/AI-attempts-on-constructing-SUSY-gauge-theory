@@ -1,0 +1,15 @@
+support spectral norm 0.2771550686244054
+support row col 0.36324044189513527 0.3632404418951352
+directed Gram row bound 0.28952031473442286
+raw I moments [0.002380396344231899, 0.004612809386590298, 0.00656458785937191, 0.00813152079661861, 0.009246912932990972, 0.009885552961680172, 0.010062391825697311, 0.009826606673674458] [1.0, 0.9689162474492768, 0.9394427345344202, 0.9114626862380752, 0.8848702150283405, 0.8595690802679339]
+3 radial nodes and positive mass [(0.9861934184363835, 0.6399205325728594), (0.9419702417440975, 0.3446425617909249), (0.8543028615252907, 0.015436905636215706)] max EXACT moment residual 8.020378234766266e-35
+radial coefficient amplification 1357/16 full finite moment replacement cap <1e-17 by bounded Dirac/cofactor
+literal derivative parity-adjusted original q rule actual [(Fraction(0, 1), Fraction(-1, 4)), (Fraction(0, 1), Fraction(-1, 8)), (Fraction(1, 8), Fraction(-7, 8)), (Fraction(1, 8), Fraction(-3, 4)), (Fraction(7, 8), Fraction(-3, 8)), (Fraction(7, 8), Fraction(0, 1)), (Fraction(7, 8), Fraction(1, 8)), (Fraction(7, 8), Fraction(3, 8)), (Fraction(1, 1), Fraction(0, 1))] TV 4.1871764955107774e-05
+original isolated positive s mass moment E ||Ed||^2 upper 0.2411567528437647 and sqrt 0.49107713532984276
+actual same-law fourth-remote W/Pf singleton mass, plus full-four composition 0.9930114402789681 0.2411567528437647 0.00806103475462687 0.012091552131940304 0.0020046234702458536 0.9723278883592691 2.213917221336192e-06 0.9939473409586298
+shared p transport original row 2 4 count 22752 centers [-3.16707559e-14 -3.37115893e-18] elapsed 37.44161000009626
+shared p transport original row 2 5 count 45504 centers [-6.15799157e-14 -3.35178025e-18] elapsed 73.38525458285585
+shared p transport original row 2 6 count 68256 centers [-6.17426187e-14 -3.34317995e-18] elapsed 110.47890741704032
+shared p transport original row 2 7 count 91008 centers [-8.99071067e-14 -3.77287331e-19] elapsed 145.59635308291763
+shared p transport original row 2 8 count 93852 centers [-9.62618213e-14 -1.43521606e-19] elapsed 149.7964543751441
+FULL STRIP 2 4 9 93852

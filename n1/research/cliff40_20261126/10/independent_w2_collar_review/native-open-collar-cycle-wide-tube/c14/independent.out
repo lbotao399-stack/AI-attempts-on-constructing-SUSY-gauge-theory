@@ -1,0 +1,5 @@
+actual full exterior 4234 busy+941 quiet; gauge tree excludes marked e; residual 804 quiet 3075 ordinary busy, 1 marked
+source perturbation bound 6.869356006535386e-11 Pf log 2.3794033829764596e-07 Wilson log 1.392e-13 weighted positive P*abs H*W upper 0.00016231747524073057
+physical all-link collar raw N drift 1.7020906273193876e-14 raw N upper -1.3769647884142078e-14 true D_upper 0.002300002934102292 ratio upper -5.986795790552534e-12
+literal full-coordinates AP mass >10^-398014 with all 5175 links independently moved
+tube true Haar lower 4.4444444444444446e-39 original positive AP whole quotient collar probability >10^-334497 negative signed mass magnitude >10^-334509

@@ -1,0 +1,14 @@
+c14: python3 -B -W error e07_marked_outer_haar.py in the native C14 source dependency tree.
+c15: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 -I -B -W error verify_six_temporal_uncapped.py; python3 -B -W error verify_axial_mark.py
+c16: restore axial raw CSV and true native dependency tree from axial-81 and upstream branches; python3 -B -W error native48_orbit_shell_sixth_offaxis.py .03
+pressure: python3 -B -W error wide.py
+e07_five/e07_six separately: python3 -B -W error check.py
+2893243890be76a22a1183814de022271a5a7d402b34a58695b7fac75d0e0c37  c14/independent.out
+3d317c4ad1506ab33b3695f72d204c1f0b997a01dcc5d03bb8d330bf027015c4  c15/independent.out
+17b44038f6d9db4ca1acb2b451554a2a92469bb2cf1a7ce5fe2256b8b84db5bd  e07_five/independent.out
+abcfde21791f9f08bf90e0ac1653b0b8ed86aa695beab0272c9f5c473c13363a  e07_six/independent.out
+c4881a49053e2139c1f3fbc200181b6599eebe94c7bd1a6badf48465f85fc6ed  pressure/independent.out
+bc8647a49fd6ff26c41ee3abd4854b6298eba37c266819b2aec3ba5bfec354f5  c16/offaxis-clean-wide.json
+452457d74dbcf4a8fa9b20e971009ba97d7c10a366fe9ad7be31dc987300a2a5  c14/e07_outer_anisotropic_ports.json
+To restore c14/e07_outer_anisotropic_ports.json: decode base64 in c14/ports-gz-base64.txt to gzip bytes, then decompress. Original SHA above.
+e07_square_extras: python3 -B -W error check.py; compare independent.out. c14_fixed_q: see note original input and CLI; two raw NPZs are generated and not shipped.

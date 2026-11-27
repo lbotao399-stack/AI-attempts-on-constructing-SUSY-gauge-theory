@@ -1,0 +1,1 @@
+{"per_plaquette": {"depth2": 80, "one_root": 9968, "joint_root": 24, "two_roots": 96, "remote_joined": 3100, "remote_disjoint": 193778}, "total_support": 134165808, "small_bessel_cap": 10.661061542979995, "large_bessel_cap": 13.780993738156187, "threshold": 128, "full_Z_tail_exp": 339, "native_marked_exp": 338}

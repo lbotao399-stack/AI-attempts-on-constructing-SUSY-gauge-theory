@@ -1,0 +1,2 @@
+actual derivative physical Wilson word [([((5, 0, 0, 0), 0), ((0, 0, 0, 0), 1), ((5, 1, 0, 0), 0), ((5, 0, 0, 0), 1)], [1, 1, -1, -1])] probe ((5, 0, 0, 0), 1) delta ell_W coeffs [Fraction(255993600, 1600080001), Fraction(12798080008, 1600080001), Fraction(0, 1), Fraction(0, 1)] [0.1599880004999825, 7.998400079997, 0.0, 0.0]
+p unmarked complete t2 6 literal roles, 18 spectators, 54 two-sided exact Cayley differences, worst 4.0791940402444124e-12

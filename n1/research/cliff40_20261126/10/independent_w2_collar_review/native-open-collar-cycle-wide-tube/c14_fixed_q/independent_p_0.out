@@ -1,0 +1,14 @@
+support spectral norm 0.2771550686244054
+support row col 0.36324044189513527 0.3632404418951352
+directed Gram row bound 0.28952031473442286
+raw I moments [0.002380396344231899, 0.004612809386590298, 0.00656458785937191, 0.00813152079661861, 0.009246912932990972, 0.009885552961680172, 0.010062391825697311, 0.009826606673674458] [1.0, 0.9689162474492768, 0.9394427345344202, 0.9114626862380752, 0.8848702150283405, 0.8595690802679339]
+3 radial nodes and positive mass [(0.9861934184363835, 0.6399205325728594), (0.9419702417440975, 0.3446425617909249), (0.8543028615252907, 0.015436905636215706)] max EXACT moment residual 8.020378234766266e-35
+radial coefficient amplification 1357/16 full finite moment replacement cap <1e-17 by bounded Dirac/cofactor
+literal derivative parity-adjusted original q rule actual [(Fraction(0, 1), Fraction(-1, 4)), (Fraction(0, 1), Fraction(-1, 8)), (Fraction(1, 8), Fraction(-7, 8)), (Fraction(1, 8), Fraction(-3, 4)), (Fraction(7, 8), Fraction(-3, 8)), (Fraction(7, 8), Fraction(0, 1)), (Fraction(7, 8), Fraction(1, 8)), (Fraction(7, 8), Fraction(3, 8)), (Fraction(1, 1), Fraction(0, 1))] TV 4.1871764955107774e-05
+original isolated positive s mass moment E ||Ed||^2 upper 0.2411567528437647 and sqrt 0.49107713532984276
+actual same-law fourth-remote W/Pf singleton mass, plus full-four composition 0.9930114402789681 0.2411567528437647 0.00806103475462687 0.012091552131940304 0.0020046234702458536 0.9723278883592691 2.213917221336192e-06 0.9939473409586298
+shared p transport original row 2 0 count 22752 centers [ 1.11618328e-15 -3.15896275e-23] elapsed 37.4217260829173
+shared p transport original row 2 1 count 45504 centers [ 5.17633643e-15 -1.82247741e-22] elapsed 73.45104299997911
+shared p transport original row 2 2 count 68256 centers [7.07614089e-15 1.52582442e-20] elapsed 110.48054537503049
+shared p transport original row 2 3 count 91008 centers [1.44147619e-14 7.27498518e-20] elapsed 145.60810595797375
+FULL STRIP 2 0 4 91008

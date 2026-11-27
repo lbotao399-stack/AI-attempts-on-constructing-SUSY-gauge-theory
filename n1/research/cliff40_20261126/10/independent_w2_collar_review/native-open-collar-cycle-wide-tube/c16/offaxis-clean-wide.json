@@ -1,0 +1,102 @@
+{
+  "original81_receipt": "1755f34a221e380a7978097cb00d8891bc9d6037c16a2189cbd775daac1a2754",
+  "same_81_anchor_cells_not_new_independent_count": true,
+  "arbitrary_simultaneous_outer_B2_B3_S2": true,
+  "original_centered_primitive_score_cap_actual": 1689,
+  "local_clean_arm_score_caps": [
+    102,
+    402,
+    402
+  ],
+  "outer_only_raw_relative_errors": [
+    3.304909647873565e-14,
+    2.313436753511496e-13,
+    1.8507494028091967e-12,
+    1.9049499210343182e-10,
+    1.333696288399374e-09,
+    1.067118971292245e-08
+  ],
+  "outer_only_all81_log_kss_envelope": [
+    -6.160900573999,
+    -6.160248331152
+  ],
+  "full_B0_axis_chord": 2e-06,
+  "full_B1_axis_chord": 0.03,
+  "full_pinned_odd_chord": 2e-06,
+  "source_neutral_fixed_odd": [
+    0,
+    11,
+    4,
+    4
+  ],
+  "source_neutral_active_C1": [
+    [
+      1,
+      11,
+      4,
+      4
+    ]
+  ],
+  "omitted_source_free_fixed_factors": [
+    [
+      0,
+      11,
+      3,
+      4
+    ],
+    [
+      0,
+      11,
+      4,
+      5
+    ],
+    [
+      0,
+      12,
+      4,
+      4
+    ]
+  ],
+  "full_chord_and_outer_raw_errors": [
+    1.4215536094421527e-05,
+    9.950875266095069e-05,
+    0.0007960700212876055,
+    0.06704737852127063,
+    0.46943115840155536,
+    3.7561458284810696
+  ],
+  "full_chord_and_outer_all81_log_kss_envelope": [
+    -11.585952235616,
+    -0.734476370602
+  ],
+  "outer_only_representative_1111": [
+    [
+      0.020048663453,
+      0.020048663458
+    ],
+    [
+      0.027401242444,
+      0.027401260079
+    ],
+    [
+      -6.160900552716,
+      -6.160898256894
+    ]
+  ],
+  "full_representative_1111": [
+    [
+      0.019948871116,
+      0.020148458631
+    ],
+    [
+      -0.575257250903,
+      0.630052223504
+    ],
+    [
+      -11.584952073797,
+      -0.736774270957
+    ]
+  ],
+  "base_law_centered_k_offset_121": true,
+  "no_integration_over_other_pinned_odds": true
+}
