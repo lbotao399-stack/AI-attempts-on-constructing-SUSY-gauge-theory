@@ -1,0 +1,8 @@
+# B08 offline explicit mass roster patch
+Base source: original #53 bounded_ward.py snapshot at the archived ward_ensemble source, frozen SHA256 c4ee1725d5e0d528de9a38ab05ba1a97aa5a87783371de31dd3b581cc895e501. Patch paths refer to n1/research/october_ym_majorana_20261124/wilson/ward_ensemble/bounded_ward.py. Only this sampler file is changed; the current legacy analyzer intentionally rejects explicit records and is not silently reused (asserts kind == "bounded_ward"). An explicit-roster analyzer with independence and same-law checks is required before interpreting eventual output. Fixed mass list specifies ONE common positive envelope; it does not merge separately targeted chains.
+
+Safe dry-run at the frozen snapshot, with sibling native modules in PYTHONPATH if needed:
+  python -W error -B bounded_ward.py --masses=-7/8,-13/16,-3/4 --seed 920000 --steps 1 --dry-run
+Explicit v1 record kind is bounded_ward_explicit, includes canonical rational-list SHA256, and outputs signed_weight (M,), signed_channels (M,3,3,2). The old --center form retains exact offsets, shape, field order, receipt kind, and data. Dry-run returns before RNG, geometry, field creation, or measurement; seed and one step in demo are placeholders, not reserved resources or authority. No real sampler, CPU solver, GPU, production or Git execution authorized or used.
+
+Run fixture tests with Python+NumPy: python -W error -B test_roster.py. Seven pass (golden legacy records, canonical aliases, invalid ordering/duplicates/overflow-size / binary64 collision, all origins, dry-run call traps, and signed five-mass envelope/shape).

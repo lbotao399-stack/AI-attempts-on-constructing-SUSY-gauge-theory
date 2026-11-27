@@ -1,0 +1,254 @@
+{
+  "status": "PASS",
+  "n_structure": "even AP; fixed aspect ratio a=L/N; complete D4 halo two time sites; fixed B point source",
+  "minimum_simultaneous_sizes": {
+    "1/2": {
+      "strict_positive": [
+        6,
+        [
+          3
+        ],
+        [
+          1
+        ]
+      ],
+      "1/24": [
+        6,
+        [
+          3
+        ],
+        [
+          1
+        ]
+      ],
+      "1/12": [
+        6,
+        [
+          3
+        ],
+        [
+          1
+        ]
+      ],
+      "1/6": [
+        6,
+        [
+          3
+        ],
+        [
+          1
+        ]
+      ],
+      "1/4": [
+        8,
+        [
+          4
+        ],
+        [
+          2
+        ]
+      ],
+      "1/3": [
+        12,
+        [
+          6
+        ],
+        [
+          4
+        ]
+      ],
+      "1/2": null
+    },
+    "1/3+1/2": {
+      "strict_positive": [
+        12,
+        [
+          4,
+          6
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "1/24": [
+        12,
+        [
+          4,
+          6
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "1/12": [
+        12,
+        [
+          4,
+          6
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "1/6": [
+        12,
+        [
+          4,
+          6
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "1/4": [
+        24,
+        [
+          8,
+          12
+        ],
+        [
+          6,
+          10
+        ]
+      ],
+      "1/3": null,
+      "1/2": null
+    },
+    "1/6+1/3+1/2": {
+      "strict_positive": [
+        18,
+        [
+          3,
+          6,
+          9
+        ],
+        [
+          1,
+          4,
+          7
+        ]
+      ],
+      "1/24": [
+        18,
+        [
+          3,
+          6,
+          9
+        ],
+        [
+          1,
+          4,
+          7
+        ]
+      ],
+      "1/12": [
+        24,
+        [
+          4,
+          8,
+          12
+        ],
+        [
+          2,
+          6,
+          10
+        ]
+      ],
+      "1/6": null,
+      "1/4": null,
+      "1/3": null,
+      "1/2": null
+    }
+  },
+  "scales": {
+    "6": {
+      "even_matrix_dim": 7776,
+      "even_complex128_dense_bytes": 967458816,
+      "rhs_one_origin_per_mass": 12,
+      "rhs_original_even_origins_on_one_time": 1296,
+      "all_spatial_origin_rhs_on_one_time": 2592,
+      "supports_gap_L_over_12": [
+        3
+      ]
+    },
+    "8": {
+      "even_matrix_dim": 24576,
+      "even_complex128_dense_bytes": 9663676416,
+      "rhs_one_origin_per_mass": 12,
+      "rhs_original_even_origins_on_one_time": 3072,
+      "all_spatial_origin_rhs_on_one_time": 6144,
+      "supports_gap_L_over_12": [
+        3,
+        4,
+        5
+      ]
+    },
+    "12": {
+      "even_matrix_dim": 124416,
+      "even_complex128_dense_bytes": 247669456896,
+      "rhs_one_origin_per_mass": 12,
+      "rhs_original_even_origins_on_one_time": 10368,
+      "all_spatial_origin_rhs_on_one_time": 20736,
+      "supports_gap_L_over_12": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "18": {
+      "even_matrix_dim": 629856,
+      "even_complex128_dense_bytes": 6347497291776,
+      "rhs_one_origin_per_mass": 12,
+      "rhs_original_even_origins_on_one_time": 34992,
+      "all_spatial_origin_rhs_on_one_time": 69984,
+      "supports_gap_L_over_12": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "24": {
+      "even_matrix_dim": 1990656,
+      "even_complex128_dense_bytes": 63403380965376,
+      "rhs_one_origin_per_mass": 12,
+      "rhs_original_even_origins_on_one_time": 82944,
+      "all_spatial_origin_rhs_on_one_time": 165888,
+      "supports_gap_L_over_12": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    }
+  },
+  "scope": "exact integer schedule, no fields or solver, no mass tuning or continuum claim"
+}
