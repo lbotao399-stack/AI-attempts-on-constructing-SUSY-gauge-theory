@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
-  "snapshot_date": "2026-11-24",
-  "observed_main": "682f6360f0271a86f725d44f710d76970e974520",
+  "snapshot_date": "2026-11-26",
+  "observed_main": "4bb0851fdd0866460526fb331f37e0a4838b4e5d",
   "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with the complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
   "milestone_source": {
-    "commit": "b1ad828db63243a62941cc7416fe970710ffc654",
-    "branch": "codex/n1-stage41-domain-20261125",
-    "pull_request": 109,
+    "commit": "c06169ed17ecb7d848de81da17679a9935239094",
+    "branch": "work/149-joint-rg-defect-20261126",
+    "pull_request": 166,
     "assessment_path": "n1/milestones/assessment.json",
-    "assessment_blob": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+    "assessment_blob": "2a6eacb1dc0dfa3342c822e8299da2c5d8d4ebfd",
     "assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b",
-    "proof_commit": "38750b16933fdfb1198d8f589f0586d5e6f6af02"
+    "proof_commit": "b488e320a1a0b61d99ebbba9f1a5845a1796a245"
   },
   "routes": [
     {
@@ -198,6 +198,22 @@
       "head_sha": "b1ad828db63243a62941cc7416fe970710ffc654",
       "base_ref": "codex/n1-milestone-map-20261124",
       "role": "Separately reviewed ten-file Issue107 follow-up at science 38750b16933fdfb1198d8f589f0586d5e6f6af02 and evidence-only metadata b1ad828db63243a62941cc7416fe970710ffc654. Complete auxiliary Ward inference counterexamples and intrinsic-domain noninclusion retain their exact scopes, all 806 inherited blobs, the frozen PR108 packet, 640 prior evidence objects, 75 criteria and 225 whole route records. No new credit. Observed pre-provenance head."
+    },
+    {
+      "number": 166,
+      "title": "B08 complete finite response and reviewed 40.2 accounting",
+      "head_ref": "work/149-joint-rg-defect-20261126",
+      "head_sha": "c06169ed17ecb7d848de81da17679a9935239094",
+      "base_ref": "main",
+      "role": "Current reviewed map1.1.0 contribution: prior finite physical prescription/response earns B08.1=1/5, giving Wilson201/5=40.2. This is retrospective accounting; original B08 stays open and native25/26 are unchanged. New full-current signal, gauge-density and nonuniform connected mass-response proofs are pinned at b488e320a1a0b61d99ebbba9f1a5845a1796a245. This row pins the canonical assessment before coordination publication; historical PR rows above are preserved."
     }
-  ]
+  ],
+  "assessment_refresh": {
+    "client_date": "2026-11-26",
+    "timezone": "America/Los_Angeles",
+    "old_coordination_snapshot_date": "2026-11-24",
+    "historical_pr_index_preserved": true,
+    "tasks_unchanged": true,
+    "accounting_change_only": "40 + 1/5 = 201/5 = 40.2 recognizes prior finite-regulator proof; original B08 remains open."
+  }
 }

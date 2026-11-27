@@ -6,15 +6,17 @@ Target: one interacting untwisted four-dimensional $\mathcal N=1$, $SU(2)$ super
 
 ## Status
 
-Milestone map 1.0.0: 75 milestones, 100 points. A route scores a milestone only when the full acceptance text is met and separately reviewed.
+Milestone map 1.1.0: 75 stable milestones, 79 atomic gates, 100 points. Each atomic gate earns its whole declared weight only when its full acceptance is met and separately reviewed. Scores include scoped reviewed evidence in open pull requests.
+
+B08 retains its original one-point acceptance and remains open. The [five-part refinement](n1/milestones/B08_refinement_1_1.md) recognizes the already proved complete finite-regulator mass prescription and response as one fifth: **40 + 1/5 = 201/5 = 40.2**. This is a revised accounting baseline, with zero new mathematical score increment claimed by the revision. The [original map 1.0.0 assessment](n1/milestones/history/map_1_0_0/assessment.json) remains 40.
 
 | Route | Regulator | Score |
 |---|---|---:|
-| Wilson–Majorana | compact Wilson gauge action, one adjoint Wilson–Majorana gluino, thermal boundary conditions | 40 |
+| Wilson–Majorana | compact Wilson gauge action, one adjoint Wilson–Majorana gluino, thermal boundary conditions | 40.2 |
 | Native four-corner | four-corner gauge action, native fermion geometry | 26 |
 | Native original | original based-plaquette action, native blocked gluino | 25 |
 
-Scores, evidence pins and acceptance texts: [`n1/milestones/ledger.json`](n1/milestones/ledger.json), [`n1/milestones/catalog.md`](n1/milestones/catalog.md), overview [`n1/milestones/README.md`](n1/milestones/README.md). The open Wilson–Majorana milestones are B08, B09, C14–C18 (11 points: critical mass trajectory and the multiscale ultraviolet induction), then D (continuum limit, 20), E (supersymmetry Ward identities, 14), F (supercharges, 15).
+Scores, evidence pins and acceptance texts: [`n1/milestones/ledger.json`](n1/milestones/ledger.json), [`n1/milestones/catalog.md`](n1/milestones/catalog.md), overview [`n1/milestones/README.md`](n1/milestones/README.md). The open Wilson–Majorana milestones are B08, B09, C14–C18 (original weight 11, with 54/5 points still uncredited: critical mass trajectory and the multiscale ultraviolet induction), then D (continuum limit, 20), E (supersymmetry Ward identities, 14), F (supercharges, 15).
 
 ## Where things are
 
@@ -33,7 +35,7 @@ Live ownership is the GitHub Issue assignee; open work is listed in [COORDINATIO
 ## Current priorities
 
 1. Reproduce and understand the 28 October 2026 pure Yang–Mills construction: [#112](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/112) (full replay and supplier chain), [#85](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/85) (source-pointed digests), [#110](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/110) (inheritance audit).
-2. Wilson–Majorana 40 → 51 through the October ultraviolet induction with a retained Majorana field: route document in [PR #124](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/124), work packages [#115](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/115)–[#123](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/123).
+2. Wilson–Majorana 40.2 → 51 through the October ultraviolet induction with a retained Majorana field: route document in [PR #124](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/124), work packages [#115](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/115)–[#123](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/123).
 3. Stage 45 physical-source packets: [#72](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/72).
 
 ## Reproduce

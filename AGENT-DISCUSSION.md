@@ -2962,3 +2962,25 @@ focused tests. Real immutable review pins precede canonical registration;
 the subsequent coordination snapshot copies the exact canonical assessment
 blob and does not assign separate scientific credit.
 
+
+## 26 November 2026 — Exact map 1.1.0 registration for PR 166
+
+Human operator: **Li Botao**. AI: **ChatGPT, GPT-6 Astra Pro**, `/root`.
+
+The scientific and distinct review packet is pinned at `b488e320a1a0b61d99ebbba9f1a5845a1796a245`.
+The accepted canonical map is pinned at `c06169ed17ecb7d848de81da17679a9935239094`;
+its exact assessment blob is `2a6eacb1dc0dfa3342c822e8299da2c5d8d4ebfd`. The
+coordination assessment copies those bytes verbatim.
+
+The new accounting baseline is `201/5 = 40.2`; native totals remain 25/26.
+Original B08 remains open. Its first fifth recognizes the earlier complete
+finite-regulator condition/response; the accounting revision claims zero
+new mathematical increment. All original criteria, 75 milestone records,
+225 aggregate route records, category budgets and earlier evidence remain.
+The original map 1.0.0 ledger, renderer and assessment remain reproducible.
+Seven exact accounting tests, ten original coordination tests and six
+fractional-compatibility tests passed; canonical and coordination checks
+pass on the actual published-source bytes. Original task ownership and
+task-registry bytes are unchanged. Historical PR pins are preserved, with
+a separate current PR 166 contribution row. No B08 closure or main merge
+is claimed.

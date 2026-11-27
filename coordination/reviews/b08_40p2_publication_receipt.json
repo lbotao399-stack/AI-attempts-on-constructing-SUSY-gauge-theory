@@ -1,0 +1,25 @@
+{
+  "human_operator": "Li Botao",
+  "actual_ai_system": "ChatGPT, GPT-6 Astra Pro /root",
+  "scientific_parent": "7dba9ad120ce6151420eb2d4e7b653d873c5bbac",
+  "scientific_proof_and_reviews_commit": "b488e320a1a0b61d99ebbba9f1a5845a1796a245",
+  "canonical_assessment_commit": "c06169ed17ecb7d848de81da17679a9935239094",
+  "canonical_assessment_blob": "2a6eacb1dc0dfa3342c822e8299da2c5d8d4ebfd",
+  "canonical_assessment_bytes": 8750,
+  "coordination_assessment_blob": "2a6eacb1dc0dfa3342c822e8299da2c5d8d4ebfd",
+  "assessment_copy_exact": true,
+  "old_task_registry_blob": "0e6ee676d6251e8d88ed59bc87d25c401012cfb4",
+  "historical_pr_records_preserved": 21,
+  "original_routes_and_target_preserved": true,
+  "score_rational": {
+    "numerator": 201,
+    "denominator": 5
+  },
+  "atomic_gates": 79,
+  "original_milestones": 75,
+  "original_B08_status": "open",
+  "new_mathematical_score_increment_from_revision": 0,
+  "actual_coordination_render": "PASS",
+  "actual_coordination_check": "PASS",
+  "scope": "Exact registration of the reviewed versioned assessment, not independent scientific credit or a main-branch merge."
+}

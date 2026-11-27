@@ -12,6 +12,7 @@ import hashlib
 import json
 import re
 import sys
+from fractions import Fraction
 from pathlib import Path, PurePosixPath
 
 
@@ -57,6 +58,44 @@ def integer(value, where, minimum=1):
     require(type(value) is int and value >= minimum, where + ": expected an integer >= " + str(minimum))
 
 
+def score_text(value):
+    """Render a copied exact score without binary floating-point conversion."""
+    require(type(value) is int or isinstance(value, Fraction),
+            "score: expected an integer or an exact Fraction; floats and booleans are invalid")
+    value = Fraction(value)
+    denominator = value.denominator
+    twos = fives = 0
+    while denominator % 2 == 0:
+        twos += 1
+        denominator //= 2
+    while denominator % 5 == 0:
+        fives += 1
+        denominator //= 5
+    require(denominator == 1, "score: exact decimal representation does not terminate")
+    places = max(twos, fives)
+    scale = 10 ** places
+    scaled = abs(value.numerator) * (scale // value.denominator)
+    sign = "-" if value < 0 else ""
+    if not places:
+        return sign + str(scaled)
+    whole, tail = divmod(scaled, scale)
+    return sign + str(whole) + "." + str(tail).zfill(places).rstrip("0")
+
+
+def score(value, where, total):
+    score_text(value)
+    require(0 <= value <= total, where + ": score outside the declared point budget")
+
+
+def rational_score(value, where, total):
+    fields(value, ("numerator", "denominator"), where)
+    integer(value["numerator"], where + ".numerator", minimum=0)
+    integer(value["denominator"], where + ".denominator")
+    result = Fraction(value["numerator"], value["denominator"])
+    score(result, where, total)
+    return result
+
+
 def fields(value, required, where):
     require(isinstance(value, dict), where + ": expected an object")
     missing = sorted(set(required) - set(value))
@@ -89,6 +128,8 @@ def validate(project, assessment, task_document, assessment_bytes, published=Fal
     path(source["assessment_path"], "milestone_source.assessment_path")
     require(git_blob_sha(assessment_bytes) == source["assessment_blob"],
             "assessment.json bytes do not match the pinned source Git blob SHA")
+    require(assessment == json.loads(assessment_bytes, parse_float=Fraction),
+            "assessment object differs from the exact copied source bytes")
 
     require(isinstance(project["routes"], list) and project["routes"], "project.routes: expected nonempty list")
     route_ids = set()
@@ -101,12 +142,13 @@ def validate(project, assessment, task_document, assessment_bytes, published=Fal
         route_ids.add(route["id"])
     fields(assessment, ("map_version", "assessment_date", "milestone_count", "total_points",
                         "route_scores", "main_only_route_scores", "categories"), "assessment")
+    integer(assessment["total_points"], "assessment.total_points")
+    integer(assessment["milestone_count"], "assessment.milestone_count")
     for name in ("route_scores", "main_only_route_scores"):
         require(isinstance(assessment[name], dict) and set(assessment[name]) == route_ids,
                 "assessment." + name + ": routes disagree with project")
-        for route, score in assessment[name].items():
-            integer(score, "assessment." + name + "." + route, minimum=0)
-            require(score <= assessment["total_points"], "assessment: score exceeds total_points")
+        for route, value in assessment[name].items():
+            score(value, "assessment." + name + "." + route, assessment["total_points"])
     milestone_ids = set()
     for category in assessment["categories"]:
         fields(category, ("id", "count"), "assessment category")
@@ -115,6 +157,59 @@ def validate(project, assessment, task_document, assessment_bytes, published=Fal
         milestone_ids.update("{}{:02d}".format(category["id"], index)
                              for index in range(1, category["count"] + 1))
     require(len(milestone_ids) == assessment["milestone_count"], "assessment: milestone count disagrees with categories")
+
+    if assessment.get("schema_version") == 2:
+        fields(assessment, ("atomic_gate_count", "route_scores_rational", "headline_score",
+                            "headline_score_rational", "scoring_revision"), "schema-2 assessment")
+        integer(assessment["atomic_gate_count"], "assessment.atomic_gate_count")
+        require(set(assessment["route_scores_rational"]) == route_ids,
+                "assessment.route_scores_rational: routes disagree with project")
+        for route in route_ids:
+            exact = rational_score(assessment["route_scores_rational"][route],
+                                   "assessment.route_scores_rational." + route, assessment["total_points"])
+            require(exact == assessment["route_scores"][route],
+                    "assessment: rational route score disagrees with copied numeric score")
+            require(assessment["main_only_route_scores"][route] <= exact,
+                    "assessment: main-only score exceeds route score")
+        score(assessment["headline_score"], "assessment.headline_score", assessment["total_points"])
+        require(rational_score(assessment["headline_score_rational"], "assessment.headline_score_rational",
+                               assessment["total_points"]) == assessment["headline_score"]
+                == max(assessment["route_scores"].values()),
+                "assessment: inconsistent copied headline metadata")
+        atomic_count = 0
+        category_scores = {route: Fraction(0) for route in route_ids}
+        category_budget = 0
+        for category in assessment["categories"]:
+            fields(category, ("atomic_gate_count", "scores", "budget"), "schema-2 category")
+            integer(category["atomic_gate_count"], "category.atomic_gate_count")
+            integer(category["budget"], "category.budget")
+            require(category["atomic_gate_count"] >= category["count"],
+                    "assessment: category atomic gate count is below its milestone count")
+            require(set(category["scores"]) == route_ids, "assessment: category score routes disagree")
+            atomic_count += category["atomic_gate_count"]
+            category_budget += category["budget"]
+            for route, value in category["scores"].items():
+                score(value, "category.scores." + route, category["budget"])
+                category_scores[route] += value
+        require(atomic_count == assessment["atomic_gate_count"],
+                "assessment: atomic gate count disagrees with category metadata")
+        require(category_budget == assessment["total_points"] and category_scores == assessment["route_scores"],
+                "assessment: copied category totals disagree with assessment totals")
+        revision = assessment["scoring_revision"]
+        fields(revision, ("from_map_version", "original_route_scores", "original_assessment_path",
+                          "revised_accounting_baseline_rational", "accounting_change_reason"), "scoring_revision")
+        string(revision["from_map_version"], "scoring_revision.from_map_version")
+        string(revision["accounting_change_reason"], "scoring_revision.accounting_change_reason")
+        path(revision["original_assessment_path"], "scoring_revision.original_assessment_path")
+        require(set(revision["original_route_scores"]) == route_ids
+                == set(revision["revised_accounting_baseline_rational"]),
+                "assessment: historical accounting routes disagree")
+        for route in route_ids:
+            score(revision["original_route_scores"][route], "scoring_revision.original_route_scores." + route,
+                  assessment["total_points"])
+            rational_score(revision["revised_accounting_baseline_rational"][route],
+                           "scoring_revision.revised_accounting_baseline_rational." + route,
+                           assessment["total_points"])
 
     require(isinstance(project["pull_requests"], list), "project.pull_requests: expected list")
     pr_numbers = set()
@@ -190,9 +285,9 @@ def validate(project, assessment, task_document, assessment_bytes, published=Fal
 def read_inputs(root):
     folder = root / "coordination"
     assessment_bytes = (folder / "assessment.json").read_bytes()
-    return (json.loads((folder / "project.json").read_text(encoding="utf-8")),
-            json.loads(assessment_bytes),
-            json.loads((folder / "tasks.json").read_text(encoding="utf-8")),
+    return (json.loads((folder / "project.json").read_text(encoding="utf-8"), parse_float=Fraction),
+            json.loads(assessment_bytes, parse_float=Fraction),
+            json.loads((folder / "tasks.json").read_text(encoding="utf-8"), parse_float=Fraction),
             assessment_bytes)
 
 
@@ -242,10 +337,24 @@ def render(project, assessment, task_document):
     ]
     for route in project["routes"]:
         lines.append("| {} | {} | {}/{} | {}/{} |".format(
-            table_text(route["title"]), table_text(route["scope"]), assessment["route_scores"][route["id"]],
-            assessment["total_points"], assessment["main_only_route_scores"][route["id"]], assessment["total_points"]))
+            table_text(route["title"]), table_text(route["scope"]), score_text(assessment["route_scores"][route["id"]]),
+            assessment["total_points"], score_text(assessment["main_only_route_scores"][route["id"]]), assessment["total_points"]))
     lines += ["", "Map **{}**, **{} milestones**. Points weight proof obligations; they are not probabilities or time estimates.".format(
-        assessment["map_version"], assessment["milestone_count"]), "",
+        assessment["map_version"], assessment["milestone_count"]), ""]
+    if assessment.get("schema_version") == 2:
+        revision = assessment["scoring_revision"]
+        historical = str(PurePosixPath(source["assessment_path"]).parent / revision["original_assessment_path"])
+        lines += ["**{} atomic gates within the {} stable milestone identifiers.**".format(
+            assessment["atomic_gate_count"], assessment["milestone_count"]), "",
+            "Source assessment state: **{}**. ".format(assessment.get("assessment_state", "recorded"))
+            + revision["accounting_change_reason"], "",
+            "Original map {} route scores: {}. ".format(revision["from_map_version"],
+                "; ".join(route["title"] + " " + score_text(revision["original_route_scores"][route["id"]])
+                          for route in project["routes"]))
+            + file_link(project, historical, source["commit"], "Original assessment")
+            + ". The initial decimal increase is retrospective accounting for existing proof, not new mathematical credit. "
+            + "This coordination page copies the pinned assessment and assigns no independent credit.", ""]
+    lines += [
         "## Task queue · 可领取任务", "",
         "Priority 1 is the first wave; 2–3 are queued extensions. 每个 issue 只有一位 human owner，可使用多个明确署名的 AI agents。",
         "领取前检查 issue assignees 和最新 comments；已有 owner 时先作为 reviewer 或协商拆分。这里不复制容易过期的 owner/status。", "",
@@ -262,7 +371,9 @@ def render(project, assessment, task_document):
               "3. Deliver its bounded packet in a PR and obtain a separately attributed scope review.",
               "4. Close the task only after its deliverable is accepted. Scientific credit follows the separate milestone workflow.", "",
               "## Existing research PRs · 研究分支索引", "",
-              "These were open at the snapshot. 点击 PR 查看当前状态；stacked PR 的 base 分支需保留。", "",
+              ("These are historical research-PR evidence pins, with the current assessment contribution identified separately. 点击 PR 查看当前状态；stacked PR 的 base 分支需保留。"
+               if assessment.get("schema_version") == 2 else
+               "These were open at the snapshot. 点击 PR 查看当前状态；stacked PR 的 base 分支需保留。"), "",
               "| PR | Snapshot purpose | Base branch | Pinned head |", "|---|---|---|---|" ]
     for pr in sorted(project["pull_requests"], key=lambda item: item["number"]):
         lines.append("| [#{0}]({1}/pull/{0}) | {2} | `{3}` | [`{4}`]({1}/commit/{5}) |".format(

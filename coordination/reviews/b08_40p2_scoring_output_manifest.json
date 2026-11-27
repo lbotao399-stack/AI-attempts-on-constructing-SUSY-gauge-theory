@@ -1,0 +1,150 @@
+{
+  "scope": "All final canonical milestone files for accepted publication",
+  "source_directory": "/workspace/scratch/ce0394b0c606/b08-next40p2/scoring-work",
+  "review_status": "accepted",
+  "assessment_state": "reviewed",
+  "review_commit": "b488e320a1a0b61d99ebbba9f1a5845a1796a245",
+  "candidate_ledger_sha256": "036814ce6a37ba8bde4ca031f7cccca139560a7e3fca2e9352b82a4bc57252a7",
+  "files": [
+    {
+      "path": "n1/milestones/B08_refinement_1_1.md",
+      "bytes": 26338,
+      "sha256": "4289f692fc6e1187c86d3d53c47b201f587db3eaca5d68a7b018daf1a7ca9db2",
+      "git_blob": "2384df47c50fca978b1f5a03385b9224c5fd1b9a",
+      "changed_since_reviewed_candidate": true
+    },
+    {
+      "path": "n1/milestones/README.md",
+      "bytes": 37706,
+      "sha256": "90962bb288f733be99b5f5d74b852b421838c2623b5ff9f79ddc1cc0a8c0ba49",
+      "git_blob": "a7992be7851745eb056ee1082bd3886d8eff9cf0",
+      "changed_since_reviewed_candidate": true
+    },
+    {
+      "path": "n1/milestones/assessment.json",
+      "bytes": 8750,
+      "sha256": "e36b87e67af6cac0e008e07376ed1740bbec686c31fd8c97435f52d3d1fe222a",
+      "git_blob": "2a6eacb1dc0dfa3342c822e8299da2c5d8d4ebfd",
+      "changed_since_reviewed_candidate": true
+    },
+    {
+      "path": "n1/milestones/catalog.md",
+      "bytes": 718027,
+      "sha256": "b87fd0a4de9adde191930cf79de6b63309d58fc35d9f563fec20ab0cf77586ea",
+      "git_blob": "84a08c5e81f1d09e4de873e7c340a5428299a986",
+      "changed_since_reviewed_candidate": true
+    },
+    {
+      "path": "n1/milestones/history/map_1_0_0/README.md",
+      "bytes": 35183,
+      "sha256": "a963539c79b3d6e6b4b879a2b68992f03266101e060a195a5b6b337d76a8b7b6",
+      "git_blob": "583117085ef38910345c8d7e402803b261f6cab6",
+      "changed_since_reviewed_candidate": false
+    },
+    {
+      "path": "n1/milestones/history/map_1_0_0/assessment.json",
+      "bytes": 2408,
+      "sha256": "6a9e4cefec6867c4ae4bc31e42ff22d46e797bd94849980e7b77d2b5278f8847",
+      "git_blob": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+      "changed_since_reviewed_candidate": false
+    },
+    {
+      "path": "n1/milestones/history/map_1_0_0/catalog.md",
+      "bytes": 683463,
+      "sha256": "2b9a5235787ae99521939758ab8a42bb307901bae7d0b9dec92973d30d625c88",
+      "git_blob": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "changed_since_reviewed_candidate": false
+    },
+    {
+      "path": "n1/milestones/history/map_1_0_0/ledger.json",
+      "bytes": 1179719,
+      "sha256": "79a312a4e18ad644d04fbc11f65fcf5c9cbecb44c9f1b7d031d22304ad8a51a7",
+      "git_blob": "e4de9bd123cb27b6aa89fdc5f597a5df0b913d74",
+      "changed_since_reviewed_candidate": false
+    },
+    {
+      "path": "n1/milestones/history/map_1_0_0/manage.py",
+      "bytes": 23094,
+      "sha256": "b759edebac357665b01e0f1aca2a8ef96ab889769503342e7a7e12098adfc3d3",
+      "git_blob": "cc41678f81f75af08e8f921c6f98e110260cda5e",
+      "changed_since_reviewed_candidate": false
+    },
+    {
+      "path": "n1/milestones/history/map_1_0_0/obstructions.md",
+      "bytes": 43674,
+      "sha256": "a7642c0968860bdae97099cbf697e9c44e0ca7486a31ee5de0695bf3540dc710",
+      "git_blob": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "changed_since_reviewed_candidate": false
+    },
+    {
+      "path": "n1/milestones/history/map_1_0_0/revisions.md",
+      "bytes": 14444,
+      "sha256": "6bb9c033ef946a5d402f7be8cd5b46d1d3fbcc3cce855430d7f6edda6eab47b0",
+      "git_blob": "9bc4ce23d62048f1a7bc4653965ecc346aab5555",
+      "changed_since_reviewed_candidate": false
+    },
+    {
+      "path": "n1/milestones/history/map_1_0_0/scope_audit.md",
+      "bytes": 30103,
+      "sha256": "4fc02bcf3b2da28523e06d0b65d5090e03a7c27da727f14fd8cde645decc64cb",
+      "git_blob": "120f23f7ca2931b0760c97fbe806e1658027b04b",
+      "changed_since_reviewed_candidate": false
+    },
+    {
+      "path": "n1/milestones/history/map_1_0_0/workflow.md",
+      "bytes": 7930,
+      "sha256": "f069fa1b60e6d773c6525a773b761c97d117e18c22a1d5385cd9fb4ddc4c94c0",
+      "git_blob": "3f735d72c96156543597a3ac50c9511bd0bf2d4c",
+      "changed_since_reviewed_candidate": false
+    },
+    {
+      "path": "n1/milestones/ledger.json",
+      "bytes": 1226107,
+      "sha256": "586db5d0ee521c94630c5b0350fde44ee489a16ef918a5ba126d5571741f259c",
+      "git_blob": "96e842a10d61d49bfd4afbf0053baa0eb655fbe2",
+      "changed_since_reviewed_candidate": true
+    },
+    {
+      "path": "n1/milestones/manage.py",
+      "bytes": 40130,
+      "sha256": "5135668c7642efda0804d7f7077385965861c0065c81e2188308d117ed5cd723",
+      "git_blob": "974d7b80e2d1e32cd54a8b4dc060ea9e1af18532",
+      "changed_since_reviewed_candidate": false
+    },
+    {
+      "path": "n1/milestones/obstructions.md",
+      "bytes": 43674,
+      "sha256": "a7642c0968860bdae97099cbf697e9c44e0ca7486a31ee5de0695bf3540dc710",
+      "git_blob": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "changed_since_reviewed_candidate": false
+    },
+    {
+      "path": "n1/milestones/revisions.md",
+      "bytes": 17427,
+      "sha256": "be74a1d4efb9c57ac21e3c9d392224754a2da879ca1a63baacea593676a2a987",
+      "git_blob": "8a4bb7b6683c6f1f9f1961f8e07f7d03c2a5d306",
+      "changed_since_reviewed_candidate": true
+    },
+    {
+      "path": "n1/milestones/scope_audit.md",
+      "bytes": 31233,
+      "sha256": "8540a92ed0c90e921472b454ee26098709daaad6150882352af1182468c41a8b",
+      "git_blob": "5f2beab4e40a737bf6781a6168f4a3a773819314",
+      "changed_since_reviewed_candidate": true
+    },
+    {
+      "path": "n1/milestones/test_refined_scoring.py",
+      "bytes": 7151,
+      "sha256": "f18da95014d2f3b3e7d30aa178e5302c9f80963dcbc957f1843549c074ca8a87",
+      "git_blob": "b29dd592ed17c35170f9bada65196402dbd5afb4",
+      "changed_since_reviewed_candidate": false
+    },
+    {
+      "path": "n1/milestones/workflow.md",
+      "bytes": 10297,
+      "sha256": "142bf6ab03c2e4cbbe399995c33988ce52261cc02ee2c0109a2f44060bc99b66",
+      "git_blob": "588ffe4d9add2dd17b6031c7775ecf4c41ef80c5",
+      "changed_since_reviewed_candidate": false
+    }
+  ]
+}
