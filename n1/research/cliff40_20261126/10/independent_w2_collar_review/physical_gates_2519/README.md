@@ -1,0 +1,7 @@
+# Counterchecks on native restricted signs, 2026-11-28 01:19 UTC+08
+
+- B08 original β8 N36 full native source: two-defect exterior has positive oriented Pf, genuine off-grid full-source D<0 but P=0. A separate actual three-defect field and a strictly positive-Haar restricted neighborhood preserve negative P through both bare endpoints (not mass-odd, and not an ambient sign).
+- Another actual pair U,R24(U) has exactly equal physical Wilson action and oriented Pf at each real m. Both retain the original fixed time-zero source and the literal 11/13 arms. They have rigorously opposite persistent P with unequal absolute sizes. Averaging per-field wedges gives a different result from combining the six first moments before taking the wedge. The exact cancellation in this particular two-field pair is not a universal ensemble reflection proof or a beta4 source transplant.
+- C16: on the same actual 14-factor, one-negative-edge conditional law, two genuinely feasible exteriors yield strictly opposite k=1 mixed signs around +.0500578783 and −.7170245555, persisting on actual positive-mass sets. Their two-cell union is too small (<1e−517 original law) and full unknown complement can dominate. A valid union sign certificate exposes actual missing between-cell score interaction and normalization.
+
+Strict independent native CPU replays included. No ambient sign, score revision or production experiments.

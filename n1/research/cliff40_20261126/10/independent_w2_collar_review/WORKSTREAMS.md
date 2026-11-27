@@ -355,3 +355,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 01:09 UTC+08: [Native spatial propagation and physical fallback](physical_gates_2508/README.md): B08 native holonomy limits, C15 genuine large-angle K, E07 nonzero negative-phase BB sectors. No score change.
 
 - 01:13 UTC+08: [Matched original source and sector certificates](physical_gates_2513/README.md): native B08 positive trace recipe, C14 48-term coherent magnetic bound, C16 true signed plaquette conditional, and original E07 relative twist ports. No accepted score change.
+
+- 01:19 UTC+08: [Native restricted sign counterchecks](physical_gates_2519/README.md): B08 actual fixed β8 unequal-amplitude opposite P under equal physical weights and C16 true conditional opposite exteriors. No ambient or score claim.
