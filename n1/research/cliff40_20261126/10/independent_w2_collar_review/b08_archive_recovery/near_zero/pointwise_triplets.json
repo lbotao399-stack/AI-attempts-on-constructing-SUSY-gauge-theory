@@ -1,0 +1,59 @@
+{
+  "scope": "pointwise archived decimal signs only; no mean determinant sign, no weights/ensemble confidence",
+  "groups": [
+    {
+      "beta": 4,
+      "stable_sign_pairs": [
+        {
+          "D": -1,
+          "N": -1,
+          "count": 352
+        },
+        {
+          "D": -1,
+          "N": 1,
+          "count": 100
+        },
+        {
+          "D": 1,
+          "N": -1,
+          "count": 225
+        },
+        {
+          "D": 1,
+          "N": 1,
+          "count": 179
+        }
+      ]
+    },
+    {
+      "beta": 8,
+      "stable_sign_pairs": [
+        {
+          "D": -1,
+          "N": -1,
+          "count": 329
+        },
+        {
+          "D": -1,
+          "N": 1,
+          "count": 115
+        },
+        {
+          "D": 1,
+          "N": -1,
+          "count": 208
+        },
+        {
+          "D": 1,
+          "N": 1,
+          "count": 150
+        }
+      ]
+    }
+  ],
+  "averaged_marks_counterexample": {
+    "1/2": "1/8",
+    "2": "-1/4"
+  }
+}
