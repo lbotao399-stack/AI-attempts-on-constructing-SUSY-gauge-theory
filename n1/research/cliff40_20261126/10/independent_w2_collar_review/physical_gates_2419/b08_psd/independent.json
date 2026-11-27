@@ -1,0 +1,25 @@
+{
+  "scope": "actual physical transfer theorem plus auxiliary exact finite spectral regression, no interacting source values claimed",
+  "pins": {
+    "physical.md": "aa2a8bceea2a7e4cd742820abcd86bb15d84f74126b8be89b7c3e31b9524c53a",
+    "flux.md": "49d8e824a7ba295b3c7e03e5957d02cd9471c36e886e49c4b1eac6ffee850014",
+    "native_matrix.json": "e78fe7bea28353adb1138fb50ef653ec1566cf25985b86fc7416ba0918f7b1ba"
+  },
+  "N": 36,
+  "check_times": [
+    4,
+    12,
+    17,
+    18
+  ],
+  "PSD_adjoint_gram": true,
+  "PSD_negative_symmetric_derivative": true,
+  "original_unsymmetric_energy_h_sign_changes": true,
+  "near_degeneracy_norm_amplification": [
+    2.0004884004884005,
+    17.60328954611521,
+    166667.58333531945
+  ],
+  "exact_previous_native_indefinite_projection_minor": "-16/5625",
+  "original_signed_chi_column_closed": false
+}

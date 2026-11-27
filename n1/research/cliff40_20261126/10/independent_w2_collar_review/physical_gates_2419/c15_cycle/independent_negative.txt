@@ -1,0 +1,5 @@
+PASS exact node, weight, cosine/sine and log2 enclosures
+nodes 16 62 33 32474112
+certified NEGATIVE -0.0014062689970052234 -7.175349965082412e-05 exact truncation 0.00027163954701483556
+raw [ 1.89449247e+01 -4.79175176e-01 -4.79175176e-01 -1.86469590e-03] diagnostic cov -0.0007381662426593865
+PASS exact native counterfactual exterior incidence and nonflat transfer margin

@@ -1,0 +1,15 @@
+{
+  "positive_standalone_sum": [
+    0.10011462954028447,
+    0.10011462954034543
+  ],
+  "true_coupled_signed_cross_mark": [
+    0,
+    0
+  ],
+  "strict_sign": "unknown",
+  "invalid_handoffs_rejected": 5,
+  "full_native_row0_marks": 85,
+  "full_native_row0_mark_digest": "5daca0fbd099f37de4c5294134be77fcdc2d9c6c4cd4ad589a5a7c1b2548d437",
+  "no_physical_full_stripe_receipt": true
+}

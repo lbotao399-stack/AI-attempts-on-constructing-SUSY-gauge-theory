@@ -1,0 +1,7 @@
+native all-gauge-trivial local Fock singlets 4 + 4 ; exact retained physical rank=2^648, per parity 2^647
+single slice edges/tree/free = 648 215 433 seven-slice raw link slots 4536
+actual identity spatial links m0 B second-quantized determinant exact factor histogram [('1/4', 6), ('3/8', 36), ('1/2', 72), ('5/8', 84), ('3/4', 162), ('7/8', 216), ('1', 144), ('9/8', 216), ('5/4', 162), ('11/8', 84), ('3/2', 72), ('13/8', 36), ('7/4', 6)]
+identity pointwise log(det B), diagnostic only—not V Haar Gram or a source column
+-70.09182936800539
+native pointwise V vacuum factor histogram [('1/16', 3), ('3/16', 18), ('11/32', 36), ('7/16', 18), ('17/32', 24), ('9/16', 9), ('21/32', 72), ('13/16', 36), ('29/32', 72), ('35/32', 72), ('21/16', 36), ('45/32', 72), ('25/16', 9), ('53/32', 72), ('31/16', 18), ('65/32', 24), ('75/32', 36), ('43/16', 18), ('49/16', 3)]
+pointwise V00 log (exact rational value behind float log) 4.840895487375747

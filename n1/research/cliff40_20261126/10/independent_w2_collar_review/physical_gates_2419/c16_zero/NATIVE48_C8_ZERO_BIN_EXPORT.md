@@ -1,0 +1,12 @@
+# C16 exact opposed nodal score at the finite edge-restoration zero bracket
+Use the same original marked xy and signed 8-spin induced topology. λ rescales only six restored arm bonds, fixed when taking the physical derivative in k. No actual full-stripe marginal is claimed.
+
+Shared deterministic bins of retained dot t are t<0 and t≥0. Export each bin's raw M, Mk, Q, Qk together (identical Haar reference, k, λ and graph), where Q is the s-Hessian numerator. Normalized p=M_i/M, h_i=Q_i/M_i, p_i'=(Mk_i−p_i Mk)/M, h_i'=(Qk_i−h_i Mk_i)/M_i. Exact h'=Σ p_i h_i' + Σ p_i' h_i. The first term is the literal within-bin direct derivative when nodal probabilities are frozen; second is the true nodal-score correction. Separately the raw direct ratio Qk/M plus normalization −(Q/M)(Mk/M) replays h' without reducing by bins. Output rational boxes are rounded outward to multiples of 10^-20; unknown or normalized provenance cannot be substituted for raw moments.
+
+At λ=.981700, within-bin direct lies [0.16054168760965,0.16054168760966], nodal score in [−0.16053807975632,−0.16053807975631], physical flow >3.60785e−6. Raw direct ≈.00040975266145, raw normalization ≈−.00040614480811.
+At λ=.981727, direct [0.16053963301782,0.16053963301784], nodal score [−0.16053976696366,−0.16053976696363], physical flow <−1.33945e−7. Raw direct remains positive ≈.00040355458056, while raw normalization ≈−.00040368852638. Raw-only Qk/M or frozen-bin deconditioning thus gives the wrong mark-response sign right beyond the actual bracket.
+At λ=1 the frozen-bin derivative is ≈+.15912868562622 versus actual −.00256718287548; this is a stronger non-near-zero control.
+
+A genuine monotonicity check, not merely opposite derivatives at a point: fix λ=.981727. On |k−1|≤.01, both each conditional h_i and total h have second derivatives bounded by 500. Indeed for W with |W|≤10, U,V marked first and second score with |U|,|V|≤1, T=kV+k²U²,
+h''=E Tkk+2 Cov(Tk,W)+E[(T−ET)(W−EW)²].
+Bound by 2+2(1+2.02)·10+2(1.01+1.01²)·100<500 using variance ≤100; applies to each fixed t-bin law too, where odd s score averages away. Therefore on |k−1|≤10^-10 real h is strictly decreasing, while freezing nodal masses to their k=1 values yields a strictly increasing proxy. At λ=1 the same argument certifies opposite monotonicities over |k−1|≤10^-6. Neither statement extends outside those intervals nor to the original 48→16 probe. No sampling/GPU/Git.

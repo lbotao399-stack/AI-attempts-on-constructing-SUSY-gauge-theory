@@ -1,0 +1,14 @@
+PASS native forest packing and exact oriented one-plaquette product; 629856 shell constraints
+PASS native four-center edge evidence, cycle coefficient 1/16, strict diagnostic remainder
+1:from fractions import Fraction as Q
+2:from itertools import zip_longest
+3:from math import factorial as fact
+4:from native48_rational_gram_api import plus,times,neg,div,box
+5:import json,sys
+6:lam=Q(sys.argv[1]); assert 0<=lam<=1
+PASS exact node, weight, cosine/sine and log2 enclosures
+nodes 16 62 33 32474112
+certified 0.009723282579820938 0.010006522159315138 exact truncation 0.00027163954701483556
+raw [188.13068808  90.31100048  90.31100048  45.20913777] cov 0.009864884343141098
+
+PASS exact replay: C14 shared schema and paired vacuum CPU; C15 both four-center strict cubatures; C16 four raw/score windows and complete mark refusal gate; E07 native locality cofactor receipt byte-identical.

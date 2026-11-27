@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "verified_sites": 1296,
+  "nearest_degree": 8,
+  "triangle_count": 0,
+  "paired_singulars": 7776,
+  "axial_plaquettes": 3885,
+  "mass_cap": "353/1620000",
+  "Zminus_crossing_only": "1e-674",
+  "operator_cofactor_Wilson_integral_upper": "1e-777",
+  "Zminus_with_variance_upper": "1e-780",
+  "production_or_sampling": false
+}

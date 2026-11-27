@@ -1,0 +1,27 @@
+{
+  "scope": "exact spectral arithmetic replay, native transfer theorem pinned; no original eigenvalues or ambient matrix elements supplied",
+  "N": 36,
+  "t": 12,
+  "ratio_cut": "99/100",
+  "xi_star": "1/199",
+  "near_first_moment_factor": 2.000050505050505,
+  "far_slope_factor": 16.60328954611521,
+  "near_far_auxiliary_antisym_values": [
+    0.0016416644010068275,
+    0.05063560247117796
+  ],
+  "equal_split_derivative_epsilon": "1/40000000",
+  "normalized_required_near_sqrt_source_moment_product": 3.124921087851317e-09,
+  "normalized_required_far_sqrt_source_moment_product": 3.7643142840102774e-10,
+  "required_original_anti": [
+    "chi_E derivative projection1 (tau2)",
+    "chi derivative projection1 (s2+2tau2)",
+    "undifferentiated chi projection1 (c1)"
+  ],
+  "unchanged_sym": [
+    "chi_E derivative projection2 (tau1)",
+    "chi derivative projection2 (s1+2tau1)",
+    "undifferentiated chi projection2 (c2)"
+  ],
+  "actual_native_overlap_receipts_present": false
+}

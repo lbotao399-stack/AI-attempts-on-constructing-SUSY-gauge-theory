@@ -1,0 +1,3 @@
+verified actual archived bytes 7
+native plan forward+backward 16 tags; phase, m, direction negative controls pass
+five true physical plaquette irreps + explicit non-native mixing control: rank 3 physical input Gram matches 5x5 projector on Z, gradient, tagged Hessian; ratios 1.0387650284157043e-05 1.5470739990273519e-07
