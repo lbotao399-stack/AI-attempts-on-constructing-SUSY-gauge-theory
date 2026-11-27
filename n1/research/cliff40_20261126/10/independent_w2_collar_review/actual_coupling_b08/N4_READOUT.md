@@ -1,0 +1,5 @@
+# Original Ward readout under a one-link update
+
+The N=4 thermal fixture uses a genuine temporal source/sink separation of 1, all 18 original channels, one varied time link, and otherwise fixed noncommuting exterior. The four readbacks compare against the original solver at mass 1. A single 3,072-dimensional sparse factorization, then a 24-dimensional update block of rank at most 8 on the unit quaternion, reuses the original source columns. The maximum channel and Pfaffian log-ratio discrepancies were 5.56e-17 and 3.02e-12. This is a finite variable-level test, not integration, an interval bound, physical mass tuning, or evidence of a sign change.
+
+Use the same pinned upstream source directory described in SHARED_LINK.md, with SciPy added. Run `OPENBLAS_NUM_THREADS=1 python -W error -B ward_n4_source_update_finite.py`. The original BLAS-matmul form emitted floating warnings despite stable results. This version uses explicit contractions without suppression and checks finiteness throughout; independently rerun with warnings as errors, exit 0. Clock figures in the receipt are not validations or performance guarantees.
