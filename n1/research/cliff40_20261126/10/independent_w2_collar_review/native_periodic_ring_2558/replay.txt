@@ -1,0 +1,12 @@
+From this packet root:
+python3 -I -B -W error b08_absorb/check.py | diff -u b08_absorb/replay.txt -
+python3 -I -B -W error b08_gram/check.py | diff -u b08_gram/check.json -
+python3 -I -B -W error c15_joint/verify_c15_w5_native_star_joint_exterior.py | diff -u c15_joint/replay.txt -
+(cd e07_solver && python3 -I -B -W error quadrature_scope.py | diff -u quadrature_receipt.json -)
+(cd e07_solver && OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 python -B -W error solver.py ../../native_seams_2547/legacy 20 32 55,62,26)
+For C16:
+cd c16_periodic
+PYTHONPATH=../../weighted_native_2555/c16_arcs python3 -B -W error native48_axial_periodic_nodes.py 22 63 16 8 | diff -u native48_axial_periodic_topology.json -
+clang++ -std=c++17 -O2 -ffp-contract=off native48_axial_periodic_dp.cpp -o periodic
+./periodic 16_8_63 | diff -u native48_axial_periodic_raw.json -
+python3 -I -B -W error native48_axial_periodic_finalize.py | diff -u native48_axial_periodic_certified.json -

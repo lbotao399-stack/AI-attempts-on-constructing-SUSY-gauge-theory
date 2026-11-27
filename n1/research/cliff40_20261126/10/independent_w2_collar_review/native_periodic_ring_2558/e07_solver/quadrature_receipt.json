@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "chebyshev_degree": [
+    57,
+    71,
+    38
+  ],
+  "exact_real_Gauss_orders": [
+    55,
+    62,
+    26
+  ],
+  "poly_coordinate_degree_bounds": [
+    108,
+    122,
+    51
+  ],
+  "uniform_relative_P_cap": 390625,
+  "uniform_relative_M_cap": 318750000,
+  "quadrature_error_for_exact_node_evaluation_P": "4e-18",
+  "quadrature_error_for_exact_node_evaluation_raw_BB": "3e-15",
+  "binary64_ordinate_roundoff_certified": false
+}

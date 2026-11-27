@@ -1,0 +1,13 @@
+{
+  "qt": [
+    "38/257",
+    "13/257",
+    "4/257"
+  ],
+  "exact_union": "55/257",
+  "source_norm_error_cap": "7/1000000000",
+  "projected_head_measured_cap": "1/100000000",
+  "curvature_cap": "289/1000000000000000000",
+  "central_derivative_cap_squared": "289/500000000000000000",
+  "matched_native_value_available": false
+}

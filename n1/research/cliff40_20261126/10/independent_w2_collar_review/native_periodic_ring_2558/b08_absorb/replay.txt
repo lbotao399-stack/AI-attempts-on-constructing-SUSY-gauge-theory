@@ -1,0 +1,1 @@
+PASS same-space AP ratio bounds, exact native powers/caps, heat-free magnetic budget

@@ -1,0 +1,61 @@
+{
+  "status": "NUMERIC_CONDITIONAL_ONLY",
+  "physical_N": 6,
+  "beta": 8,
+  "bare_m": 0,
+  "center_exterior_fundamental_action": 12.0,
+  "active_staples": [
+    3,
+    5,
+    1
+  ],
+  "free_fft": true,
+  "largest_dense_matrix": 48,
+  "active_sink_sites": 8,
+  "max_det_phase_defect": 3.55272005071884e-15,
+  "max_reduced_solve_entry_residual": 4.163831875479889e-17,
+  "independently_native_full_stencil_max_entry_residual": 2.262854704446535e-16,
+  "observed_node_mark_interval": [
+    -0.043484953273852635,
+    0.043484953273852635
+  ],
+  "integrals": [
+    {
+      "order": [
+        20,
+        20,
+        20
+      ],
+      "nodes": 8000,
+      "W_times_P_relative": 1.0942204612052161e-05,
+      "W_times_raw_mark_relative": 7.235984578907833e-09,
+      "normalised_adjacent": 0.0006612912877664381,
+      "elapsed_seconds": 3.38
+    },
+    {
+      "order": [
+        32,
+        32,
+        32
+      ],
+      "nodes": 32768,
+      "W_times_P_relative": 1.094221394802368e-05,
+      "W_times_raw_mark_relative": 7.235919949522405e-09,
+      "normalised_adjacent": 0.0006612848171214305,
+      "elapsed_seconds": 14.097
+    },
+    {
+      "order": [
+        55,
+        62,
+        26
+      ],
+      "nodes": 88660,
+      "W_times_P_relative": 1.0942213948023356e-05,
+      "W_times_raw_mark_relative": 7.2359199495223615e-09,
+      "normalised_adjacent": 0.0006612848171214461,
+      "elapsed_seconds": 37.815
+    }
+  ],
+  "adjacent_global_lower": false
+}
