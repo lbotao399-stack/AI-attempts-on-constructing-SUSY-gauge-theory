@@ -1,0 +1,14 @@
+[
+  {
+    "seed": 819000,
+    "step": 0,
+    "abs_max_weight_channel_discrepancy": 1.8133827772714994e-12,
+    "log_envelope_delta": -1.8189894035458565e-12
+  },
+  {
+    "seed": 819003,
+    "step": 294,
+    "abs_max_weight_channel_discrepancy": 1.5726309143815342e-12,
+    "log_envelope_delta": 1.8189894035458565e-12
+  }
+]
