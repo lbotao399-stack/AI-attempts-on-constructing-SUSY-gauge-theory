@@ -1,0 +1,8 @@
+# Independent near-zero denominator results and exact composite map, 2026-11-28 00:50 UTC+08
+
+- B08: E07 odd-screw result was **not** transferred. Original N36 spatially periodic/time AP, β8 and |m|≤1/20155392 gives same-law positive mass >10^(−17V) and negative mass <10^(−17.5V); signed denominator positive, ratio Z_−/Z_+<10^(−839808). Time-axial Wilson reference uses exact unwrapped plaquettes and original AP Chebyshev temporal determinant product. The mixed Ward numerator, normalized absolute first moment, tuned mass and continuum are not claimed.
+- C15: distinct original fixed-terminal saturated body. Its denominator is strictly positive at m≥0 and some explicit tiny negative interval, with matched lifted finite energy and AP winding proof; the negative radius is only existence. The true χχ-source contractions must not be confused with derivatives of the effective action.
+- E07: original D4×B and BB are separately two-leg linear. Exact same B source columns can yield different genuine four-leg Pf4 if missing sink–sink block, and stored scalar products do not satisfy its bound. Exact source map and two cuts are distinguished. A D4/BB ratio requires a same-law BB denominator margin; odd screw twisted AP is not an untwisted nonnegative spectral trace.
+- C16: exact three-site and five-site alternating paths give fixed-exterior contraction. Actual 2048 native 16-site rings show an inter-ring feedback spectral obstruction to positive singleton-weighted Neumann extension. Direct full-ring feedback not certified.
+
+Independently rerun no GPU, no factors, no accepted score revision.

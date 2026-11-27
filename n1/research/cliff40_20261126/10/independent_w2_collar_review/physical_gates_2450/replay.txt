@@ -1,0 +1,5 @@
+PASS same-law exact Bessel bounds, temporal AP sign and exponents 16.96452657004831 839808
+PASS actual N6 combinatorial constants, exact finite sign margin; negative radius denominator bits 922651
+check.py: OK
+README.md: OK
+receipt.json: OK

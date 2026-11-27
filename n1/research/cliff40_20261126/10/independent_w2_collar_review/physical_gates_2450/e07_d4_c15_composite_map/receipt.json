@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "pinned_sources": [
+    "ward",
+    "envelope",
+    "capture",
+    "midpoint",
+    "c15_original",
+    "c15_h",
+    "c15_jet"
+  ],
+  "D4_mark_degrees": {
+    "JxB": 2,
+    "BB": 2,
+    "capture_Pf_over_envelope_times_JxB": 2,
+    "same_field_saved_ratio": null,
+    "full_four_leg_joint_insert": 4
+  },
+  "fixture_identical_B_source_columns": true,
+  "full_four_leg_distinct": [
+    6,
+    5
+  ],
+  "retained_Q4_W5_h_Gaussian_order": 1,
+  "retained_Q4_W5_h_uniform_cap": 1980,
+  "retained_W5_h_times_two_gauge_scores_Gaussian_order": 1,
+  "odd_screw_result_transported_to_C15": false
+}

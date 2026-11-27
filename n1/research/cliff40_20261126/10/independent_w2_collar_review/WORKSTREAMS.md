@@ -345,3 +345,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 00:43 UTC+08: [Finite signed denominator certificate](physical_gates_2443/README.md): same-law finite N6 AP odd-screw E07 Z_signed>1e−8732; independent native phase elimination; linear bound only, not a full Ward ratio. Also strict B08/C14/C15/C16 controls. No accepted score change.
 
 - 00:47 UTC+08: [Genuine composite insertions and cross-chart limits](physical_gates_2447/README.md): E07 true fourth-order Wick only, B08 N36 phase bound not closed, C15 exact coarse minor, C16 common-exterior compatibility. No accepted score change.
+
+- 00:50 UTC+08: [Near-zero denominator and composite map](physical_gates_2450/README.md): matched ORIGINAL N36 temporal AP denominator, separate signed C15 saturation cut, exact D4/BB composite-map refusal, and native C16 ring obstruction. No formal score change.
