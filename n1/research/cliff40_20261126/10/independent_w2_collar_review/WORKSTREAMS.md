@@ -142,3 +142,23 @@ measured and independently reproduced; still no multiple physical gauge
 histories, Ward expectation or cutoff-uniform scaling certificate.
 Ordinary native YM #113 stays OPEN with no new full recorded replay.
 This is scoped reviewer evidence, no official points changed.
+
+## 2026-11-27 11:15 Beijing hourly evidence index
+
+Twelve evidence commits from 02:20:07–03:04:27 UTC since the 10:15 evidence
+baseline a7ac0071, with six worker turns dispatched concurrently at qualifying
+snapshots (not a continuous-concurrency claim). No accepted milestone, merge
+or branch deletion of this work. The extra index commit is not a proof packet.
+
+| Line | Verified research evidence | Next evidence, not supplied |
+|---|---|---|
+| B08 | 1d0f4aef: raw dyadic 216 temporal holonomies, outward stencil and clover arithmetic; whole negative mass interval D>0 and B<0 for one archived actual seed700050 field. | Same actual blocked-law endpoint signs and whole-interval signed denominator; never promote a field to an ensemble. |
+| B08 cross-check | 84c45a38: decompose the 1,568 ordered archived terms into P and M at all three nodes in each beta; paired D and B are negative at every checked node. 5e83e773: first-moment mixture cross terms falsify linear pair-determinant mixing. Independent source review finds at most E2 for the joint evidence. | No B bracket, actual reweighting/forced complement or sampling-law error control. |
+| C14 | 6a4dd824: five exact finite AP transfer-tail check cases; 4895a38 exact charge-sector electric bound and neutral Ritz interface. | Full native ordered M00 and certified physical neutral gap/tail at the same tuned mass. |
+| C15 | 9e5f76a2, f7dedeb5, 4895a38: native push pins, exact two-history numerator, finite-sample simultaneous stopping rule. | Actual complete marked law, exceptional complement, and independently validated denominator; no deployed sampler. |
+| C16 | 4895a38: fixed native W2 flat seam Fourier and 3 directly compared 324-square blocks; pointwise only. | Actual Haar-weighted tagged gauge/fermion response with common body and nonzero Z0. |
+| E07 | 6a4dd824, 71cd7ab3: six original sink cuts and correct AP reflection. 1d0f4aef: reuses the B08 cache to separate EB and BB without a new solve; recombines archived mark within 1.74e-17. | Physical coherent-adjoint source, cutoff-uniform normalized signed expectation, and no invented subtraction coefficient. |
+
+#113 remains separate and waiting for same-version native build/axiom,
+control and three endpoint receipts. Actual observed computations here were
+CPU archives, finite checks, or mathematical derivations, not new GPU chains.
