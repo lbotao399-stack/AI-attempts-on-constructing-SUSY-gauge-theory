@@ -1,0 +1,1 @@
+PASS strict AP floor >1/10, weak Wilson penalty, holonomy q^3 and exponents

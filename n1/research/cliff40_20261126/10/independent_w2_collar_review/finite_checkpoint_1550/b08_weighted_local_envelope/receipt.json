@@ -1,0 +1,246 @@
+{
+  "bins": [
+    {
+      "kappa_lo": 0,
+      "kappa_hi": 1,
+      "rn_upper": 515
+    },
+    {
+      "kappa_lo": 1,
+      "kappa_hi": 2,
+      "rn_upper": 712
+    },
+    {
+      "kappa_lo": 2,
+      "kappa_hi": 3,
+      "rn_upper": 1125
+    },
+    {
+      "kappa_lo": 3,
+      "kappa_hi": 4,
+      "rn_upper": 1941
+    },
+    {
+      "kappa_lo": 4,
+      "kappa_hi": 5,
+      "rn_upper": 3534
+    },
+    {
+      "kappa_lo": 5,
+      "kappa_hi": 6,
+      "rn_upper": 6641
+    },
+    {
+      "kappa_lo": 6,
+      "kappa_hi": 7,
+      "rn_upper": 12692
+    },
+    {
+      "kappa_lo": 7,
+      "kappa_hi": 8,
+      "rn_upper": 24424
+    },
+    {
+      "kappa_lo": 8,
+      "kappa_hi": 9,
+      "rn_upper": 47006
+    },
+    {
+      "kappa_lo": 9,
+      "kappa_hi": 10,
+      "rn_upper": 90042
+    },
+    {
+      "kappa_lo": 10,
+      "kappa_hi": 11,
+      "rn_upper": 171071
+    },
+    {
+      "kappa_lo": 11,
+      "kappa_hi": 12,
+      "rn_upper": 321564
+    },
+    {
+      "kappa_lo": 12,
+      "kappa_hi": 13,
+      "rn_upper": 596956
+    },
+    {
+      "kappa_lo": 13,
+      "kappa_hi": 14,
+      "rn_upper": 1093084
+    },
+    {
+      "kappa_lo": 14,
+      "kappa_hi": 15,
+      "rn_upper": 1972571
+    },
+    {
+      "kappa_lo": 15,
+      "kappa_hi": 16,
+      "rn_upper": 3506326
+    },
+    {
+      "kappa_lo": 16,
+      "kappa_hi": 17,
+      "rn_upper": 6137560
+    },
+    {
+      "kappa_lo": 17,
+      "kappa_hi": 18,
+      "rn_upper": 10578729
+    },
+    {
+      "kappa_lo": 18,
+      "kappa_hi": 19,
+      "rn_upper": 17955776
+    },
+    {
+      "kappa_lo": 19,
+      "kappa_hi": 20,
+      "rn_upper": 30019227
+    },
+    {
+      "kappa_lo": 20,
+      "kappa_hi": 21,
+      "rn_upper": 49448282
+    },
+    {
+      "kappa_lo": 21,
+      "kappa_hi": 22,
+      "rn_upper": 80282462
+    },
+    {
+      "kappa_lo": 22,
+      "kappa_hi": 23,
+      "rn_upper": 128525848
+    },
+    {
+      "kappa_lo": 23,
+      "kappa_hi": 24,
+      "rn_upper": 202981927
+    },
+    {
+      "kappa_lo": 24,
+      "kappa_hi": 25,
+      "rn_upper": 316393007
+    },
+    {
+      "kappa_lo": 25,
+      "kappa_hi": 26,
+      "rn_upper": 486977441
+    },
+    {
+      "kappa_lo": 26,
+      "kappa_hi": 27,
+      "rn_upper": 740481249
+    },
+    {
+      "kappa_lo": 27,
+      "kappa_hi": 28,
+      "rn_upper": 1112888476
+    },
+    {
+      "kappa_lo": 28,
+      "kappa_hi": 29,
+      "rn_upper": 1653967702
+    },
+    {
+      "kappa_lo": 29,
+      "kappa_hi": 30,
+      "rn_upper": 2431870977
+    },
+    {
+      "kappa_lo": 30,
+      "kappa_hi": 31,
+      "rn_upper": 3539047054
+    },
+    {
+      "kappa_lo": 31,
+      "kappa_hi": 32,
+      "rn_upper": 5099783888
+    },
+    {
+      "kappa_lo": 32,
+      "kappa_hi": 33,
+      "rn_upper": 7279756820
+    },
+    {
+      "kappa_lo": 33,
+      "kappa_hi": 34,
+      "rn_upper": 10298029797
+    },
+    {
+      "kappa_lo": 34,
+      "kappa_hi": 35,
+      "rn_upper": 14442038253
+    },
+    {
+      "kappa_lo": 35,
+      "kappa_hi": 36,
+      "rn_upper": 20086175183
+    },
+    {
+      "kappa_lo": 36,
+      "kappa_hi": 37,
+      "rn_upper": 27714707561
+    },
+    {
+      "kappa_lo": 37,
+      "kappa_hi": 38,
+      "rn_upper": 37949869999
+    },
+    {
+      "kappa_lo": 38,
+      "kappa_hi": 39,
+      "rn_upper": 51586117618
+    },
+    {
+      "kappa_lo": 39,
+      "kappa_hi": 40,
+      "rn_upper": 69631672175
+    },
+    {
+      "kappa_lo": 40,
+      "kappa_hi": 41,
+      "rn_upper": 93358665897
+    },
+    {
+      "kappa_lo": 41,
+      "kappa_hi": 42,
+      "rn_upper": 124363378046
+    },
+    {
+      "kappa_lo": 42,
+      "kappa_hi": 43,
+      "rn_upper": 164638271540
+    },
+    {
+      "kappa_lo": 43,
+      "kappa_hi": 44,
+      "rn_upper": 216657773003
+    },
+    {
+      "kappa_lo": 44,
+      "kappa_hi": 45,
+      "rn_upper": 283480001172
+    },
+    {
+      "kappa_lo": 45,
+      "kappa_hi": 46,
+      "rn_upper": 368866937804
+    },
+    {
+      "kappa_lo": 46,
+      "kappa_hi": 47,
+      "rn_upper": 477425854267
+    },
+    {
+      "kappa_lo": 47,
+      "kappa_hi": 48,
+      "rn_upper": 614775157991
+    }
+  ],
+  "max_rn_upper": 614775157991,
+  "scope": "one-link fixed-rest independent Wilson proposal only"
+}

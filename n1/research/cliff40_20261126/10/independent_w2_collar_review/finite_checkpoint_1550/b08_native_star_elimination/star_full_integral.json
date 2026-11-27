@@ -1,0 +1,34 @@
+{
+  "two": {
+    "partition_interval_rounded": [
+      5.944392444391137e-06,
+      5.944392444391137e-06
+    ],
+    "raw_R00_interval_rounded": [
+      5.449513309586055e-06,
+      5.449513309586055e-06
+    ],
+    "normalized_R00_rounded": [
+      0.9167485761691209,
+      0.9167485761691209
+    ]
+  },
+  "three": {
+    "partition_interval_rounded": [
+      1.4867219079710726e-08,
+      1.4867219079710726e-08
+    ],
+    "raw_R00_interval_rounded": [
+      1.3589903092800364e-08,
+      1.3589903092800364e-08
+    ],
+    "normalized_R00_rounded": [
+      0.9140850767004898,
+      0.9140850767004898
+    ]
+  },
+  "precision_abs_interval_width_upper": "1e-50",
+  "leaf_degree": 110,
+  "surviving_variable": "one scalar q0",
+  "scope": "native identity-spectator star only, no full lattice integral"
+}

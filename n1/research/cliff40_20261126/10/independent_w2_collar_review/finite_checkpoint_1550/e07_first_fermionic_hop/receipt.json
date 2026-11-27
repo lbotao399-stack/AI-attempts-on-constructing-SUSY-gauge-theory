@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "native_directed_nearest_pairs": 1296,
+  "common_leaves_per_pair": 4,
+  "selected_P_pair_hits": 8,
+  "normalized_hop_moment": [
+    "88.850507883726934618275",
+    "88.850507883726934618276"
+  ],
+  "first_partial_derivative": [
+    "133.275761825590401927413",
+    "133.275761825590401927414"
+  ],
+  "single_Wilson_plaquette_hop_moment": [
+    "88.769558586216199152514",
+    "88.769558586216199152515"
+  ],
+  "actual_spatial_weight_single_center_flip": "exp(-64)",
+  "scope": "gauge-projected first fermion correction; no full beta8 margin"
+}

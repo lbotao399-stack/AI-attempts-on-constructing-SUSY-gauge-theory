@@ -1,0 +1,29 @@
+{
+  "two_link_star_field": [
+    "224/5",
+    "32/5",
+    "0",
+    "0"
+  ],
+  "three_link_shared_leaf_replacements_zero_split": [
+    "2368/5",
+    "10816/25"
+  ],
+  "exact_N6_star_partition_ratio_bounds_rounded": [
+    6.406230894552575,
+    6.406230894552575
+  ],
+  "normalized_bond_R_same_or_opposite_rounded": [
+    [
+      0.9112467787304736,
+      0.9112467787304736
+    ],
+    [
+      0.9072918864404931,
+      0.9072918864404931
+    ]
+  ],
+  "uniform_radial_180_tail_upper": "1e-150",
+  "dense_degree12_exact_checks": 8,
+  "scope": "eliminate central link for fixed exact leaves only, no many-link gauge integral"
+}
