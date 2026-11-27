@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "noncohabiting_spatial_links": 108,
+  "conditional_companion_staples": 1,
+  "cap_probability_upper": [
+    0.21162268,
+    0.514651507
+  ],
+  "conditional_KL_lower": "63/200",
+  "scalar_Renyi6_density_factor_lower": "1e73",
+  "Q_lower": "1e-113",
+  "matched_fractional_ALT_and_source_bound_ceiling": "1e-163",
+  "actual_thermal_ratio_resolved": false
+}

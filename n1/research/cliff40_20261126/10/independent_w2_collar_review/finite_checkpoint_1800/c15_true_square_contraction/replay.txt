@@ -1,0 +1,7 @@
+REAL 58-class square factors built in 1.422 s; exact trace atoms 8563
+real primary contraction 393646 rows width 2 seconds 3.996
+original terminal plaquette jets: d/dz in (0.01229,0.01230), each mixed pair in (.00283,.00284)
+W ('1055.84699208777477771611358', '1055.84699208777477772002020') width numerator units 390662
+W_z ('6408.43077394024614282643661', '6408.43077394024614286517661') width numerator units 3874000
+W_z/W ('6.06946917684404392843166', '6.06946917684404392849082') width numerator units 5916
+TWO ORDERS concordant; retained labels 8, genuinely Haar-marginalized labels 56; no fine integration.
