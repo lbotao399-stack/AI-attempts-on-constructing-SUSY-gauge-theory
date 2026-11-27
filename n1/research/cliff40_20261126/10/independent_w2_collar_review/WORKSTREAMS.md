@@ -415,3 +415,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [Independent original nine-Haar opposite exteriors](native_opposite_nine506_loop/README.md): reproducible same-law t1/t2 fixed exterior signs; native 506-link positive lift, first C16 loop and actual phase Gram.
 
 - [Native opposite neighborhoods and strict negative matched pair](native_nine_link_open_pair/README.md): source normalization, independent native tightened t2, and physical pairing with actual Wilson/Pf.
+
+- [Enlarged physical matched exterior radius](native_enlarged_paired_radius/README.md): complete positive q24 means and actual sparse cofactor shrink the two drift terms without changing true physical weights.
