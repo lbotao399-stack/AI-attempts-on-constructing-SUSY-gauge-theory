@@ -1,5 +1,42 @@
 # Four-dimensional pure supersymmetric Yang–Mills
 
+## Latest B08 continuation: theta and the complete source hierarchy
+
+**Target 40.35 is not established. The accepted Wilson assessment remains 403/10 = 40.3 for the original theta-zero law under map 1.2.0. The new general-theta family is unassessed.** [Complete reviewed packet](research/cliff40_20261126/15/b08_theta_family/README.md) · [Acceptance review](research/cliff40_20261126/15/b08_theta_family/reviews/packet_scope_review.md).
+
+The lattice now has the explicit additional factor \(e^{i\theta Q(U)}\), with
+
+\[
+\tau=\frac{\theta}{2\pi}+\frac{4\pi i}{g^2},\qquad
+Q(U)\in\mathbb Z,\qquad |Q(U)|\le4N^4.
+\]
+
+The [charge construction](research/cliff40_20261126/15/b08_theta_family/theta/integer_theta_extension.md) uses sixteen complete fundamental diagnostic kernels to preserve flat-center symmetry, including on rough links. It does not replace the physical adjoint Wilson fermion. The complete source functional is exactly two-pi periodic, recovers the old functional at theta zero, and retains all charge sectors and physical zero-mode coefficients. Its fixed-smooth-background matching has the stated refinement scope; interacting rough-field locality and continuum universality remain open.
+
+Under \(\beta\ge4\), \(3\mid N\), \(N\ge36\), \(t=N/3\) and \(-1/(12N^4)\le m\le1/2592\), the [new full-source theorem](research/cliff40_20261126/15/b08_theta_family/response/joint_theta_full_source_domain.md) gives
+
+\[
+|z|\le\frac1{769N^4},\qquad
+|w|\le\frac1{32768N^4},\qquad
+|\theta|\le\frac1{16N^4},\qquad
+|Z(m+z,\beta+w,\theta)|\ge\frac{854}{1575}Z(m,\beta,0).
+\]
+
+Here z and w are the original complex mass and inverse-coupling increments. For every ordered source coefficient of degree \(2k\), \(0\le k\le6N^4\), its derivative of nonnegative orders p, q and r in mass, beta and theta at the real base is bounded by
+
+\[
+80\,p!q!r!\,7^k769^p32768^q16^r
+       N^{4(k+p+q+r)}.
+\]
+
+Every degree, source position, normalization derivative and saturated coefficient remains. Bounded gauge spectators may depend on the entire spacetime history. This is coefficientwise control; it does not sum the growing source hierarchy in the required renormalized norm. The general theorem covers wider constant multiples of \(N^{-4}\) with explicit constants and the full original signed cap with its stated exponential angle-radius loss. No actual critical running-domain inclusion is inferred.
+
+The [Ward calculation](research/cliff40_20261126/15/b08_theta_family/ward/original_theta_ward_interfaces.md) retains the distributional gauge derivative at charge interfaces, together with the original cubic defect, contacts and thermal seam. The [current calculation](research/cliff40_20261126/15/b08_theta_family/scope/full_current_theta_transport.md) proves that the six original scalar readouts are theta-even and real at real parameters. Its exact two-independent-history determinant transport gives \(|\delta(\theta)|\ge2|\delta(0)|/9\) only on the explicit disk determined by a supplied absolute margin; it does not establish that margin.
+
+**Verification:** 52 declared exact checks passed in the author run and a separate read-only replay. The complete finite fixtures and separately attributed internal AI reviews retain their stated scope. No critical mass, original B08 completion or new score is claimed. The previous results and assessments below are preserved in full.
+
+## Existing assessment and research history
+
 **Construction roadmap:** [75 milestones with 80 atomic gates totaling 100 points](milestones/README.md). The [full catalog](milestones/catalog.md) records unchanged original completion criteria, separate regulator routes, pinned evidence, remaining gaps and next actions. Under map 1.2.0, reviewed route totals are **Wilson–Majorana 403/10 = 40.3, native four-corner 26, native original 25**, including scoped reviewed open-pull-request evidence. The [new B08.2 refinement](milestones/B08_refinement_1_2.md) awards one tenth for newly proved finite regular domains on one allowed simultaneous coupling family; old evidence alone stays at 40.2. Original B08 remains open. [Independent 40-point ledger audit](milestones/connected40_ledger_review.md) · [Complete compact integration, scale accounting and extraction](research/stage40_connected_20261124/README.md). Future construction work follows this map and its [revision procedure](milestones/workflow.md).
 
 **Reviewed completion to 40:** the complete compact quartic, all 68 finite-cutoff extraction channels, and the complete-source compact complement with exact histories and admitted-input scale sums close C07, C13 and C12. Physical next-input membership, critical source normalization, parameter tuning and continuum construction remain open. Prior [quartic](research/stage40_followup_20261124/README.md), [locality](research/stage40_locality_20261124/README.md), [compact joining](research/stage40_joining_20261124/README.md), [compact calculation](research/stage40_20261124/README.md), and [35-point](research/stage35_followup_20261124/README.md) packets retain their separate scopes.

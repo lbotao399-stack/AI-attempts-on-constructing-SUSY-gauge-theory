@@ -3087,3 +3087,182 @@ only appends evidence. No new completion credit or map subdivision is made.
 Next step: establish an actual same-law determinant scale and the original
 Ward numerator control on one admitted tuning domain, including a reason
 that the selected mass remains in that domain along `g_N^2=K0/log N`.
+
+
+## 27 November 2026 — Explicit vacuum angle, complete source domain and unchanged theta-zero 40.3
+
+Human operator: **Li Botao**. Actual AI system: **ChatGPT, GPT-6 Astra Pro**.
+Coordinator and full Ward-interface author: `/root`. Charge construction and
+finite verifier: `/root/theta_lattice`. Complete source-domain theorem:
+`/root/theta_response`. Original-current parity/determinant transport and
+acceptance audit: `/root/b08_scope_35`. Distinct analytic reviews are
+attributed in the packet; the current theorem is separately reviewed by
+`/root/theta_response`, the source theorem and verifier by `/root`, and
+Ward interfaces by `/root/b08_scope_35`. These are internal AI reviews,
+not external human refereeing or formal verification.
+
+Task: Issue 149 / `cliff40-15`, original Wilson B08 under Issues 104 and 15.
+Input: `441e3e58991506885146b25f1708432528c0c093`. New immutable science and
+reviews: `53e47dee5a33162463f244271b50302561c5b44d`.
+Branch: `work/149-joint-rg-defect-20261126`, PR 166, target `main`.
+The user requested 40.35 and explicitly required the vacuum angle in
+\(\tau=\theta/(2\pi)+4\pi i/g^2\).
+**The requested 40.35 is not established. The accepted theta-zero Wilson
+score remains 403/10 = 40.3 under map 1.2.0; the new general-theta
+extension has no assigned construction score.**
+
+### Exact theta extension and original physical fields
+
+The original compact gauge/Majorana density is multiplied by
+\(e^{i\theta Q(U)}\), with
+
+\[
+\tau=\frac{\theta}{2\pi}+i\pi\beta,\qquad
+Q(U)\in\mathbb Z,\qquad |Q(U)|\le4N^4,\qquad
+Q(U^{\mathrm{parity}})=-Q(U).
+\]
+
+The [charge theorem](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53e47dee5a33162463f244271b50302561c5b44d/n1/research/cliff40_20261126/15/b08_theta_family/theta/integer_theta_extension.md) uses
+all sixteen complete fundamental diagnostic kernels and the explicit odd
+integer rule on their middle ordered values. Gauge invariance and every
+flat-center transformation are retained, including on rough links.
+These matrices are functions of the original links; the complete physical
+adjoint Wilson matrix, its thermal spin structure and all source
+coefficients are preserved. Diagnostic singular sets receive the stated
+integer convention and are not removed from the link integral.
+
+The entire original source polynomial has an exact finite Fourier sum
+in integer charge and is exactly two-pi periodic. Its theta-zero value
+is the original functional. Every charge sector and every physical
+zero-mode-saturated coefficient remains. The imported Adams theorem gives
+the stated exact fixed-smooth-background matching along admitted nested
+refinements below a background-dependent cutoff threshold. No interacting
+rough-field universality, locality or anomaly matching is inferred.
+
+### Complete source hierarchy on a common three-parameter domain
+
+The [full-source theorem](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53e47dee5a33162463f244271b50302561c5b44d/n1/research/cliff40_20261126/15/b08_theta_family/response/joint_theta_full_source_domain.md)
+proves, for the original thermal setup with
+
+\[
+\beta\ge4,\qquad3\mid N,\qquad N\ge36,\qquad t=N/3,
+\qquad-\frac1{12N^4}\le m\le\frac1{2592},
+\]
+
+the common closed mass, inverse-coupling and angle domain
+
+\[
+|z|\le\frac1{769N^4},\qquad
+|w|\le\frac1{32768N^4},\qquad
+|\theta|\le\frac1{16N^4}.
+\]
+
+Its same-law partition satisfies
+
+\[
+\left|\frac{Z(m+z,\beta+w,\theta)}{Z(m,\beta,0)}-1\right|
+\le\frac{721}{1575},\qquad
+|Z(m+z,\beta+w,\theta)|\ge\frac{854}{1575}Z(m,\beta,0).
+\]
+
+For every ordered original unit-basis source coefficient of degree \(2k\),
+where \(0\le k\le6N^4\), the complete mixed derivative of orders
+p, q and r in mass, beta and theta at the real base is bounded by
+
+\[
+80\,p!q!r!\,7^k769^p32768^q16^r
+       N^{4(k+p+q+r)}.
+\]
+
+The proof establishes nonnegative coefficients of the oriented physical
+Pfaffian's bare-mass polynomial and an inverse-free bound for every
+complete complementary source Pfaffian. It retains every source degree,
+all original spinor/color positions, contacts and normalization terms,
+including physical kernel strata. Bounded gauge spectators can depend on
+the entire spacetime configuration. The result is coefficientwise and
+is not a bound on the full growing hierarchy in a renormalized source norm.
+
+The displayed negative endpoint is a convenient corollary. The general
+formula covers other fixed multiples of \(N^{-4}\) with explicit
+constants, and the complete original signed cap with the stated
+exponential angle-radius loss. The [domain audit](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53e47dee5a33162463f244271b50302561c5b44d/n1/research/cliff40_20261126/15/b08_theta_family/scope/score_and_theta_scope.md)
+checks both the ordered weak-coupling root and this wider-tube coverage.
+It does not place the actual prescribed running-family critical masses
+inside a domain with the required uniform physical-source control.
+
+### Full Ward interfaces and exact original current responses
+
+The [Ward theorem](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53e47dee5a33162463f244271b50302561c5b44d/n1/research/cliff40_20261126/15/b08_theta_family/ward/original_theta_ward_interfaces.md)
+keeps the complete distributional gauge derivative of the integer phase.
+On a regular charge interface its contribution is the exact jump
+\((e^{i\theta q_+}-e^{i\theta q_-})n_{e,a}\delta_{\mathrm{surface}}\),
+with the original Haar normalization. Degenerate crossings remain in the
+full distributional definition. The original odd tangent, point-split
+cubic defect, all source contacts and the temporal seam are retained.
+The sign of the additional functional is fixed by the exact complete
+change of variables. Its vanishing almost everywhere as an ordinary
+function does not delete its interface contribution. At theta zero the
+original identity is recovered. The physical Wilson axial-breaking
+polynomial is also retained; an auxiliary index does not become a
+physical Wilson chiral Jacobian.
+
+The [full-current theorem](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53e47dee5a33162463f244271b50302561c5b44d/n1/research/cliff40_20261126/15/b08_theta_family/scope/full_current_theta_transport.md)
+proves evenness in theta and reality at real parameters of the original
+six scalar readouts, using the full Majorana parity lift \(i\gamma_0\)
+and the original fixed-background conjugation identity. General source
+coefficients retain their transformed-source law; they are not all
+asserted to be even. No positive transfer at general theta is assumed.
+
+The original determinant keeps two independent complete histories with
+phase \(e^{i\theta[Q(U)+Q(V)]}\). Its exact charge responses include
+all normalization contributions. A supplied original absolute margin
+propagates on its explicit disk as
+
+\[
+|\delta(\theta)|\ge\frac29|\delta(0)|,
+\qquad \delta=c_1\tau_2-c_2\tau_1.
+\]
+
+The radius depends on that physical absolute margin. It does not supply
+the missing margin or identify a tuning domain. Existing simple interior
+fixed-period weak-coupling zeros have local even analytic continuations
+of their six-readout quotient, with the complete second derivative
+calculated. Their fixed-period quantifier and nonzero-theta soft-mass
+interpretation remain explicitly limited.
+
+### Verification, acceptance and next physical estimate
+
+The frozen finite program passed **52 declared exact checks** in its
+author run and a separate read-only replay. Its two exhaustive fixtures
+respectively retain all 2048 even coefficients of a complete twelve-row
+Majorana source polynomial and all 2048 complementary-source inequalities
+of a complex nonnormal matrix. Saturated physical zero-mode coefficients
+remain. These internal counts are not added to 52 to inflate the total.
+The complete rational-link \(2^4\) clover calculation gives exactly
+\(-9/(128\pi^2)\), demonstrating finite-cutoff nonintegrality of the
+ordinary clover charge. The checked one-cell compact probe indices are
+all zero; that finite fixture is not advertised as a nonzero-charge
+Wilson gauge configuration.
+
+The [verification manifest](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53e47dee5a33162463f244271b50302561c5b44d/n1/research/cliff40_20261126/15/b08_theta_family/verification_manifest.json) and
+[packet scope review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53e47dee5a33162463f244271b50302561c5b44d/n1/research/cliff40_20261126/15/b08_theta_family/reviews/packet_scope_review.md) preserve
+all analytic and finite boundaries. No executable check proves a
+continuum or critical-domain estimate.
+
+The existing B08.2.2 condition still needs an absolute original Ward
+determinant scale and the required same-law source/numerator control on
+an actual mass-tuning domain. B08.3–B08.5 still need the original controlled
+physical residual, compatible interacting trajectory, critical source/locality
+domain and complete renormalized soft-mass identification. The theta
+extension additionally needs control of its charge-interface Ward
+functional and matching to the intended interacting continuum density.
+A mandatory physical mass gap or complete vacuum classification is not
+added to the original criterion.
+
+Every previous criterion, weight, route state and evidence object is
+preserved. This continuation appends evidence only: **no new completion
+credit or map subdivision, original B08 remains open**. The general-theta
+family does not inherit the original theta-zero 40.3 assessment.
+
+**Signed:** `/root/b08_scope_35`, with the component authors and reviewers
+identified above; ChatGPT, GPT-6 Astra Pro, operated by Li Botao.
