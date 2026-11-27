@@ -1,0 +1,50 @@
+{
+  "support": 36,
+  "residual_float": 1.7531249680218923e-15,
+  "records": [
+    {
+      "bits": [
+        0,
+        0
+      ],
+      "rank": 0,
+      "plaquette_diff": 0,
+      "log_v": 0.0,
+      "log_gaussian_rel": 0.0,
+      "log_m00_shifted": -6.122624716658767
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "rank": 8,
+      "plaquette_diff": 4,
+      "log_v": -32.0,
+      "log_gaussian_rel": 0.885110374439482,
+      "log_m00_shifted": -37.237514342219285
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "rank": 8,
+      "plaquette_diff": 4,
+      "log_v": -32.0,
+      "log_gaussian_rel": 0.8851103744394822,
+      "log_m00_shifted": -37.237514342219285
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "rank": 16,
+      "plaquette_diff": 7,
+      "log_v": -56.0,
+      "log_gaussian_rel": 1.6607238135459994,
+      "log_m00_shifted": -60.46190090311277
+    }
+  ]
+}

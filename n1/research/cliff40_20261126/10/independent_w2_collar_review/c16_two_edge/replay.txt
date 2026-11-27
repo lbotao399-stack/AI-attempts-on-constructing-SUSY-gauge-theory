@@ -1,0 +1,1 @@
+PASS rational axial skew/covariance, 7 order-two spatial partners per edge, 114688 unordered pairs

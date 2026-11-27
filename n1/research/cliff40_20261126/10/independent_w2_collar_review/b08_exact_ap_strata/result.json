@@ -1,0 +1,46 @@
+{
+  "volume": 16,
+  "links": 64,
+  "center_coboundary_dimension": 15,
+  "seam_independent_mod_centers": true,
+  "c2_discrete_quotient_cardinality": 281474976710656,
+  "fixtures": [
+    {
+      "case": "free",
+      "real_section_count": 0,
+      "section_by_color": [
+        0,
+        0,
+        0
+      ],
+      "corank": 0,
+      "massless_rank": 192,
+      "oriented_pf_mass_zero_order": 0
+    },
+    {
+      "case": "AP_cancel",
+      "real_section_count": 2,
+      "section_by_color": [
+        0,
+        1,
+        1
+      ],
+      "corank": 8,
+      "massless_rank": 184,
+      "oriented_pf_mass_zero_order": 4
+    },
+    {
+      "case": "one_section",
+      "real_section_count": 1,
+      "section_by_color": [
+        0,
+        1,
+        0
+      ],
+      "corank": 4,
+      "massless_rank": 188,
+      "oriented_pf_mass_zero_order": 2
+    }
+  ],
+  "scope": "Exact native signed transport and GF(2) residual combinatorics; no native factorization."
+}
