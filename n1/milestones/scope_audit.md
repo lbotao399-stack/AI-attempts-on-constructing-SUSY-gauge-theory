@@ -1,3 +1,12 @@
+> **Map 1.2.0 proposal — pending review.** The new B08.2 subdivision
+> preserves its entire original acceptance and all old route records.
+> Both new atoms are partial; the candidate old-evidence total remains
+> 25/26/40.2. A new 0.1 requires the complete running-domain theorem,
+> separate scientific scope review and actual immutable evidence.
+> See [B08_refinement_1_2.md](B08_refinement_1_2.md). The earlier map-1.1
+> review and original scope audit below remain historical evidence;
+> they are not reviews of this new subdivision.
+
 > Historical map-1.0.0 scope audit. The original text below is retained. For the reviewed map-1.1.0 B08 refinement and its 25/26/40.2 accounting baseline, see [B08_refinement_1_1.md](B08_refinement_1_1.md), [the generated assessment](assessment.json), the [distinct scientific scope review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b488e320a1a0b61d99ebbba9f1a5845a1796a245/n1/research/cliff40_20261126/15/b08_finite_response/signal/reviews/scoring_scope_review.md) and the [independent implementation review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b488e320a1a0b61d99ebbba9f1a5845a1796a245/n1/research/cliff40_20261126/15/b08_finite_response/reviews/scoring_implementation_review.md). Both new reviews are pinned at `b488e320a1a0b61d99ebbba9f1a5845a1796a245`. The original frozen 25/26/40 assessment remains in [history/map_1_0_0/assessment.json](history/map_1_0_0/assessment.json); old numerical snapshots below remain historical. The retrospective accounting update does not complete original B08 or claim a new mathematical increment.
 
 # Scope and dependency audit of map 1.0.0

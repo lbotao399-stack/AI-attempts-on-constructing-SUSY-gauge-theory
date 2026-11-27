@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-27 America/Los_Angeles",
+  "author": "Li Botao / ChatGPT GPT-6 Astra Pro /root/b08_force_signal",
+  "scientific_parent": "ed2bcc35a92203f9da1ea5862642689017b81e69",
+  "status": "Scientific files frozen for distinct review; original B08 remains open.",
+  "author_verification": {
+    "command": "python3 -I -B verify_full_physical_chi_faithfulness.py --write",
+    "exit_code": 0,
+    "named_exact_checks": 46,
+    "scope": "Exact symbolic full-clover identities and complete 64-state auxiliary source-map fixture; analytic arbitrary-volume physical proof is distinct."
+  },
+  "files": [
+    {
+      "file": "full_physical_chi_faithfulness.md",
+      "bytes": 16185,
+      "sha256": "e3b314c69a94f438107aa726cf397376010fc1cad520c7f49825f6e467a03c17",
+      "git_blob": "ee95a1b141c71ea87b3517a13e53c56088ebb60c"
+    },
+    {
+      "file": "verify_full_physical_chi_faithfulness.py",
+      "bytes": 12409,
+      "sha256": "56e01db751811cd2d4e0296715cab165411de5a57f8745782b72fa5d9ea3dd32",
+      "git_blob": "fc4f2cd3d3df073f7951cf06706e51078a5fdc38"
+    },
+    {
+      "file": "full_physical_chi_faithfulness_certificate.json",
+      "bytes": 9262,
+      "sha256": "062ed04a1e067b5d9fa48a4545d40a8cfdd6ad9580c8d637fe5eeaf7b24c4a43",
+      "git_blob": "ee8988a913fad900ce1a88246c6e89f11f64f0b5"
+    },
+    {
+      "file": "source_registry.json",
+      "bytes": 4515,
+      "sha256": "b61eb750719f353adf6c50db9df416c7f74885b86f331d9e86821d659af92400",
+      "git_blob": "ffb3a24e0fe439cab7b90c8914a56223f9b480af"
+    }
+  ]
+}

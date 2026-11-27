@@ -1,0 +1,107 @@
+{
+  "check_count": 163521,
+  "check_groups": {
+    "complete_bessel_generating_coefficient": 25,
+    "complete_bessel_second_weight": 25,
+    "current_constants": 7,
+    "current_fixture": 20,
+    "current_primitive": 16,
+    "current_separation": 261,
+    "elementary_exponential_constants": 3,
+    "full_heat_allocation": 162864,
+    "full_padding": 21,
+    "positive_weight": 27,
+    "primary_trace_reference": 1,
+    "same_period_ALT": 3,
+    "scalar_moment_constants": 160,
+    "six_mode": 58,
+    "source_bytes": 10,
+    "source_git_blob": 10,
+    "source_sha256": 10
+  },
+  "claim": "Exact finite checks supporting an analytic full-physical polynomial response theorem; no physical simulation or score award.",
+  "complete_series": {
+    "all_labels_at_each_degree": true,
+    "formal_beta_degrees": [
+      0,
+      24
+    ],
+    "moment_orders_checked": [
+      1,
+      2,
+      3,
+      8,
+      16,
+      32
+    ]
+  },
+  "heat_allocation": {
+    "coincident_marks_included": true,
+    "complete_placement_cases": 40716,
+    "current_half_step_offsets": [
+      -4,
+      4
+    ],
+    "periods": [
+      36,
+      120,
+      3
+    ]
+  },
+  "schema_version": 1,
+  "scientific_parent": "ed2bcc35a92203f9da1ea5862642689017b81e69",
+  "six_mode_density": {
+    "arithmetic": "exact rational complex numbers",
+    "coherent_degrees_checked": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "complex_modes": 6,
+    "fock_states": 64,
+    "gauge_direction": "noncommuting within all three complete two-mode blocks",
+    "mass_direction": "identity on all six modes"
+  },
+  "source_files_checked": 10,
+  "thermal_current": {
+    "auxiliary_gauge_labels": 2,
+    "beta_mark_includes_explicit_inverse_beta": true,
+    "coherent_modes": 2,
+    "padding_cases": [
+      {
+        "N": 12,
+        "beta_mark_nonzero": true,
+        "mass_mark_nonzero": true,
+        "u": 4,
+        "value_nonzero": true
+      },
+      {
+        "N": 15,
+        "beta_mark_nonzero": true,
+        "mass_mark_nonzero": true,
+        "u": 5,
+        "value_nonzero": true
+      },
+      {
+        "N": 18,
+        "beta_mark_nonzero": true,
+        "mass_mark_nonzero": true,
+        "u": 6,
+        "value_nonzero": true
+      }
+    ],
+    "scope": "Complete auxiliary finite matrices; no SU(2) quadrature or physical representation cutoff.",
+    "spinor_outputs": 4,
+    "states": 8
+  }
+}

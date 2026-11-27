@@ -74,10 +74,19 @@ def exact_json(value, indent=2):
     return encode(value, 0)
 
 
+def part_entries(parent):
+    """Visit every declared part; each local divisor expresses point weights."""
+    entries = []
+    for part in parent.get('credit_parts', []):
+        entries.append((part, Fraction(part['credit_units'], parent['credit_divisor'])))
+        entries.extend(part_entries(part))
+    return entries
+
+
 def atomic_entries(milestone):
     if 'credit_parts' in milestone:
-        return [(part, Fraction(part['credit_units'], milestone['credit_divisor']))
-                for part in milestone['credit_parts']]
+        return [(part, weight) for part, weight in part_entries(milestone)
+                if 'credit_parts' not in part]
     return [(milestone, Fraction(milestone['weight']))]
 
 
@@ -163,6 +172,61 @@ def validate(ledger):
             elif not state.get('remaining_condition', '').strip():
                 errors.append(f'{name}: incomplete status needs a remaining condition.')
 
+    def declared_part_ids(parent):
+        if not isinstance(parent.get('credit_parts'), list):
+            return set()
+        found = set()
+        for part in parent['credit_parts']:
+            if isinstance(part, dict):
+                found.add(part.get('id'))
+                found.update(declared_part_ids(part))
+        return found
+
+    def validate_refinement(parent, parent_weight, known_parts):
+        owner = parent['id']
+        has_parts = 'credit_parts' in parent
+        if has_parts != ('credit_divisor' in parent):
+            errors.append(f'{owner}: credit_parts and credit_divisor must occur together.')
+        if not has_parts:
+            return
+        if schema != 2:
+            errors.append(f'{owner}: nested credit requires schema 2.')
+        if '.' in owner and ledger['map_version'] != '1.2.0':
+            errors.append(f'{owner}: recursively refined parts require map 1.2.0.')
+        divisor = parent.get('credit_divisor')
+        valid_divisor = type(divisor) is int and divisor > 0
+        if not valid_divisor:
+            errors.append(f'{owner}: credit_divisor must be a positive integer.')
+        else:
+            try:
+                exact_decimal(Fraction(1, divisor))
+            except ValueError as exc:
+                errors.append(f'{owner}: {exc}')
+        parts = parent['credit_parts']
+        if not isinstance(parts, list) or not parts or any(not isinstance(p, dict) for p in parts):
+            errors.append(f'{owner}: credit_parts must be a nonempty list of objects.')
+            return
+        for part in parts:
+            validate_part(part, parent)
+        units = [part.get('credit_units') for part in parts]
+        if valid_divisor and parent_weight is not None and all(type(unit) is int for unit in units):
+            if Fraction(sum(units), divisor) != parent_weight:
+                errors.append(f'{owner}: part weights do not sum to the unchanged parent weight.')
+        for part in parts:
+            deps = part.get('depends_on_parts', [])
+            if len(deps) != len(set(deps)) or any(dep not in known_parts or dep == part['id'] for dep in deps):
+                errors.append(f'{part["id"]}: invalid part dependency.')
+            weight = (Fraction(part['credit_units'], divisor)
+                      if valid_divisor and type(part.get('credit_units')) is int else None)
+            validate_refinement(part, weight, known_parts)
+        if not parent.get('credit_conjunction', '').strip():
+            errors.append(f'{owner}: the original-criterion conjunction must be stated.')
+        for route in routes:
+            states = [part.get('routes', {}).get(route, {}).get('status') for part in parts]
+            if (all(status == 'complete' for status in states)
+                    != (parent['routes'].get(route, {}).get('status') == 'complete')):
+                errors.append(f'{owner}/{route}: all parts and full parent closure must agree.')
+
     for m in milestones:
         mid = m['id']
         if not re.fullmatch(r'[A-F][0-9]{2}', mid):
@@ -186,42 +250,8 @@ def validate(ledger):
             if dep not in ids or dep == mid:
                 errors.append(f'{mid}: invalid dependency {dep}.')
         references(m['evidence'], mid)
-        has_parts = 'credit_parts' in m
-        if has_parts != ('credit_divisor' in m):
-            errors.append(f'{mid}: credit_parts and credit_divisor must occur together.')
-        if has_parts:
-            if schema != 2:
-                errors.append(f'{mid}: nested credit requires schema 2.')
-            divisor = m.get('credit_divisor')
-            valid_divisor = type(divisor) is int and divisor > 0
-            if not valid_divisor:
-                errors.append(f'{mid}: credit_divisor must be a positive integer.')
-            else:
-                try:
-                    exact_decimal(Fraction(1, divisor))
-                except ValueError as exc:
-                    errors.append(f'{mid}: {exc}')
-            if not isinstance(m['credit_parts'], list) or not m['credit_parts']:
-                errors.append(f'{mid}: credit_parts must be a nonempty list.')
-            else:
-                for part in m['credit_parts']:
-                    validate_part(part, m)
-                units = [part.get('credit_units') for part in m['credit_parts']]
-                if valid_divisor and all(type(unit) is int for unit in units):
-                    if sum(units) != m['weight'] * divisor:
-                        errors.append(f'{mid}: part weights do not sum to the unchanged parent weight.')
-                local_ids = {part.get('id') for part in m['credit_parts']}
-                for part in m['credit_parts']:
-                    deps = part.get('depends_on_parts', [])
-                    if len(deps) != len(set(deps)) or any(dep not in local_ids or dep == part['id'] for dep in deps):
-                        errors.append(f'{part["id"]}: invalid part dependency.')
-                if not m.get('credit_conjunction', '').strip():
-                    errors.append(f'{mid}: the original-criterion conjunction must be stated.')
-                for route in routes:
-                    states = [part.get('routes', {}).get(route, {}).get('status') for part in m['credit_parts']]
-                    if (all(status == 'complete' for status in states)
-                            != (m['routes'].get(route, {}).get('status') == 'complete')):
-                        errors.append(f'{mid}/{route}: all parts and full parent closure must agree.')
+        parent_weight = Fraction(m['weight']) if type(m['weight']) is int else None
+        validate_refinement(m, parent_weight, declared_part_ids(m))
         for route, state in m['routes'].items():
             owner = f'{mid}/{route}'
             if state['status'] not in STATUS:
@@ -259,8 +289,11 @@ def validate(ledger):
 
     if schema == 2:
         revision = ledger.get('scoring_revision', {})
-        if revision.get('from_map_version') != '1.0.0' or ledger['map_version'] != '1.1.0':
-            errors.append('Schema 2 currently records the explicit map 1.0.0 to 1.1.0 refinement.')
+        if (revision.get('from_map_version'), ledger['map_version']) not in {
+                ('1.0.0', '1.1.0'), ('1.1.0', '1.2.0')}:
+            errors.append('Schema 2 supports the declared map 1.1.0 and 1.2.0 refinements.')
+        if revision.get('to_map_version') != ledger['map_version']:
+            errors.append('The scoring revision must name the current target map.')
         if revision.get('review_status') not in {'pending', 'accepted'}:
             errors.append('The scoring revision needs an explicit review status.')
         review_refs = revision.get('review_evidence', [])
@@ -273,10 +306,19 @@ def validate(ledger):
 
     # Dependencies describe the declared proof architecture, so a cycle must
     # be resolved explicitly rather than hidden by a favorable point total.
-    graph = {m['id']: m['dependencies'] for m in milestones}
+    graph = {m['id']: list(m['dependencies']) + [part.get('id', '')
+             for part in m.get('credit_parts', []) if isinstance(part, dict)]
+             for m in milestones}
+    def add_part_dependencies(parent):
+        if isinstance(parent.get('credit_parts'), list):
+            for part in parent['credit_parts']:
+                if isinstance(part, dict):
+                    graph[part.get('id', '')] = list(part.get('depends_on_parts', [])) + [
+                        child.get('id', '') for child in part.get('credit_parts', [])
+                        if isinstance(child, dict)]
+                    add_part_dependencies(part)
     for m in milestones:
-        for part in m.get('credit_parts', []):
-            graph[part['id']] = part.get('depends_on_parts', [])
+        add_part_dependencies(m)
     visiting, visited = set(), set()
     def visit(mid, trail):
         if mid in visiting:
@@ -374,6 +416,24 @@ def assess(ledger):
                 } for m in ledger['milestones'] if 'credit_parts' in m
             },
         })
+        if ledger['map_version'] == '1.2.0':
+            for m in ledger['milestones']:
+                if 'credit_parts' not in m:
+                    continue
+                result['refined_milestones'][m['id']]['atomic_part_route_statuses'] = {
+                    part['id']: {route: state['status'] for route, state in part['routes'].items()}
+                    for part, _ in atomic_entries(m)}
+                result['refined_milestones'][m['id']]['nested_refinements'] = {
+                    part['id']: {
+                        'unchanged_parent_weight_rational': rational_record(weight),
+                        'credit_divisor': part['credit_divisor'],
+                        'parent_route_statuses': {route: state['status'] for route, state in part['routes'].items()},
+                        'route_credit': {route: route_credit(part, route, sources) for route in routes},
+                        'route_credit_rational': {route: rational_record(route_credit(part, route, sources)) for route in routes},
+                        'part_route_statuses': {
+                            child['id']: {route: state['status'] for route, state in child['routes'].items()}
+                            for child in part['credit_parts']},
+                    } for part, weight in part_entries(m) if 'credit_parts' in part}
     return result
 
 
@@ -391,16 +451,23 @@ def evidence_text(ref, sources):
 
 def render_credit_parts(milestone, names, sources):
     out = ['', '**Versioned atomic credit within this unchanged parent:**', '',
-           milestone['credit_conjunction'], '',
+           milestone.get('credit_refinement_conjunction', milestone['credit_conjunction']), '',
            'The parent acceptance and original aggregate route records above are retained. '
            'Only complete parts earn their whole declared weight; the parent is not counted again.', '']
-    for part, weight in atomic_entries(milestone):
-        out += [f'#### {part["id"]}', '',
+    for part, weight in part_entries(milestone):
+        refined = 'credit_parts' in part
+        heading = '#' * (3 + part['id'].count('.'))
+        out += [f'{heading} {part["id"]}', '',
                 f'**{part["title"]} — {weight.numerator}/{weight.denominator} point ({exact_decimal(weight)}).**', '',
                 '| Route | Part status | Earned |', '|---|---|---:|']
         for route, state in part['routes'].items():
-            earned = weight if state['status'] == 'complete' else Fraction(0)
+            earned = (route_credit(part, route, sources) if refined
+                      else weight if state['status'] == 'complete' else Fraction(0))
             out.append(f'| {names[route]} | {state["status"]} | {exact_decimal(earned)}/{exact_decimal(weight)} |')
+        if refined:
+            out += ['', '**Retained non-atomic group:** its budget is distributed over the nested atoms below; '
+                    'the group adds no separate credit. Its original acceptance and route records remain in force.', '',
+                    part['credit_conjunction']]
         out += ['', '**Full part acceptance:**', '']
         out += [f'{index}. {text}' for index, text in enumerate(part['acceptance'], 1)]
         out += ['', '**Scope boundary:** ' + part['scope_boundary'], '',
@@ -442,6 +509,10 @@ def render_catalog(ledger, result):
                 + ledger['scoring_revision']['accounting_change_reason'], '',
                 '[Original map 1.0.0 assessment](history/map_1_0_0/assessment.json) · '
                 '[B08 refinement and scope](B08_refinement_1_1.md)', '']
+        if ledger['map_version'] == '1.2.0':
+            out[-2] = ('[Original map 1.0.0 assessment](history/map_1_0_0/assessment.json) · '
+                       '[Previous map 1.1.0 assessment](history/map_1_1_0/assessment.json) · '
+                       '[B08.2 refinement and scope](B08_refinement_1_2.md)')
     for group in ledger['categories']:
         out += [f'## {group["id"]}', '', f'**{group["title"]} — {group["weight"]} points.**', '', group['purpose'], '']
         for m in [m for m in ledger['milestones'] if m['category'] == group['id']]:
@@ -548,7 +619,7 @@ def render_readme(ledger, result):
         new_rule = ('Complete atomic gates have a scoped proof and route-specific closure evidence. Partial, open and blocked atoms receive zero. A refined parent records the sum of its complete parts while retaining the original aggregate scientific status; it is not counted twice. Difficulty labels describe the missing theorem and are not calendar estimates.')
         out = [new_rule if line == old_rule else line for line in out]
         b08 = next(m for m in ledger['milestones'] if m['id'] == 'B08')
-        complete_parts = [p['id'] for p in b08['credit_parts']
+        complete_parts = [p['id'] for p, _ in atomic_entries(b08)
                           if p['routes']['wilson_majorana']['status'] == 'complete']
         wilson = result['route_scores']['wilson_majorana']
         banner = [
@@ -567,6 +638,27 @@ def render_readme(ledger, result):
             '[Frozen original assessment](history/map_1_0_0/assessment.json) · '
             '[B08 refinement, evidence and remaining obligations](B08_refinement_1_1.md)', '',
         ]
+        if ledger['map_version'] == '1.2.0':
+            banner = [
+                '**Versioned B08.2 refinement; assessment state: ' + result['assessment_state'] + '.**', '',
+                ledger['scoring_revision']['accounting_change_reason'], '',
+                f'The {result["milestone_count"]} stable milestone identifiers contain '
+                f'{result["atomic_gate_count"]} atomic gates. All five previous B08 part records remain. '
+                'B08.2 keeps its one-fifth budget and complete acceptance, now divided into two atomic tenths. '
+                'Only complete leaves earn credit; neither B08.2 nor B08 is counted again. '
+                f'Original Wilson B08 is {b08["routes"]["wilson_majorana"]["status"]}; '
+                f'B08.2 is {b08["credit_parts"][1]["routes"]["wilson_majorana"]["status"]}. '
+                'Complete Wilson atoms: ' + (', '.join(complete_parts) or 'none') + '.', '',
+                f'The exact current Wilson total is {wilson.numerator}/{wilson.denominator} = {exact_decimal(wilson)}. '
+                f'Native totals are {exact_decimal(result["route_scores"]["native_original"])} and '
+                f'{exact_decimal(result["route_scores"]["native_corners"])}. '
+                'The prior map-1.1.0 assessment and the revised-map old-evidence baseline both equal 201/5 = 40.2. '
+                'This subdivision alone adds zero points. A new 1/10 requires a separately accepted new theorem '
+                'and actual immutable proof/review evidence; no prospective result receives credit.', '',
+                '[Original map 1.0.0](history/map_1_0_0/assessment.json) · '
+                '[Previous map 1.1.0](history/map_1_1_0/assessment.json) · '
+                '[B08.2 refinement and evidence](B08_refinement_1_2.md)', '',
+            ]
         out[4:4] = banner
     return '\n'.join(out)
 

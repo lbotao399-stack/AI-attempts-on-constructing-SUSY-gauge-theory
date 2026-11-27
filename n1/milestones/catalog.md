@@ -1,6 +1,6 @@
 # Complete milestone catalog
 
-**Map 1.1.0 · 75 milestones · 100 points · assessed 2026-11-26.**
+**Map 1.2.0 · 75 milestones · 100 points · assessed 2026-11-26.**
 
 Generated from [ledger.json](ledger.json). Read [the scoring and revision rules](workflow.md) and [the scope audit](scope_audit.md) before interpreting completion.
 
@@ -8,11 +8,11 @@ Each atomic gate receives its whole weight only on routes marked complete. Parti
 
 [A: Complete finite-regulator definition](#a) | [B: Regulator and physical source interface](#b) | [C: Uniform ultraviolet construction](#c) | [D: Interacting continuum quantum theory](#d) | [E: Renormalized supersymmetry currents and contacts](#e) | [F: Supercharges, algebra, and vacuum](#f)
 
-**79 atomic gates within 75 stable milestone identifiers.**
+**80 atomic gates within 75 stable milestone identifiers.**
 
-**Assessment state:** reviewed. The requested decimal assessment is implemented by a new, total-preserving five-part B08 partition. The initial Wilson 201/5 = 40.2 is revised accounting for the already proved complete finite-regulator physical condition/response. It is not a new 0.2 mathematical advance, not a conversion of the separate 37/100 operational coverage map, and not completion of original B08.
+**Assessment state:** proposed. This proposed map refines only the previously uncredited B08.2 fifth into two atomic tenths, preserving every old scientific acceptance and all aggregate records. Reassessing the old evidence alone gives exactly 25/26/40.2, so the subdivision earns zero points. A later 0.1 increase would require the new original running-domain theorem and a distinct scope review at actual immutable pins; it cannot come from recrediting old polynomiality or fixed-period weak-coupling nonvanishing. No new atom is complete in this proposal; original B08 and its actual critical-domain conditioning remain open.
 
-[Original map 1.0.0 assessment](history/map_1_0_0/assessment.json) · [B08 refinement and scope](B08_refinement_1_1.md)
+[Original map 1.0.0 assessment](history/map_1_0_0/assessment.json) · [Previous map 1.1.0 assessment](history/map_1_1_0/assessment.json) · [B08.2 refinement and scope](B08_refinement_1_2.md)
 
 ## A
 
@@ -1145,7 +1145,7 @@ Closure evidence:
 
 **Versioned atomic credit within this unchanged parent:**
 
-The five complete parts together must meet every unchanged original B08 acceptance clause on the same regulator route. They separate the physical prescription and exact finite response; well-posedness; actual tuning or quantitatively sufficient physical residuals at each required regulator; one compatible interacting trajectory with additive tuning; and its required locality/full-source domain with physical soft-mass identification. Exact roots, endpoint brackets, a particular coupled blocking map and any specific comparison norm are proof methods, not new universal requirements. For the original Wilson RC, a quantitatively controlled residual with N times the original Ward mass tending to zero is allowed throughout parts 3-5. The original B01/C13/A09 dependency links are retained. No complete C14/C15 theorem, physical mass gap or extra continuum theorem is added. The whole original parent is complete only when every part and the original aggregate scope are complete. While the parent is incomplete, complete parts receive their declared whole weights under map 1.1 only; the parent is never counted again.
+All five original B08 part records and their full acceptance statements remain in force. Map 1.2.0 refines only the uncompleted B08.2 fifth into B08.2.1 and B08.2.2, each one tenth. The original five-part scientific conjunction is unchanged. The complete atomic leaves earn their whole declared weights; no B08.2 or B08 parent credit is added. The full original parent remains open until all original parts and their aggregate scope are complete. Exact roots are sufficient but controlled residuals satisfying the original physical N times Ward mass limit remain admissible. No global strip, physical gap, RC-prime coordinate or extra C14/C15 condition is added. The original map-1.1 conjunction is preserved in credit_conjunction as historical accounting text.
 
 The parent acceptance and original aggregate route records above are retained. Only complete parts earn their whole declared weight; the parent is not counted again.
 
@@ -1241,6 +1241,10 @@ Supporting evidence:
 | Native four-corner | partial | 0/0.2 |
 | Wilson–Majorana | partial | 0/0.2 |
 
+**Retained non-atomic group:** its budget is distributed over the nested atoms below; the group adds no separate credit. Its original acceptance and route records remain in force.
+
+The two complete atoms together must satisfy every unchanged original B08.2 acceptance and route-specific clause. B08.2.1 supplies finite nonvacuity and regularity on one allowed simultaneous family; B08.2.2 supplies the remaining actual tuning-domain conditioning. The parent record, its original one-fifth weight and route assessments are retained. Equivalent full well-posedness proofs remain admissible. The parent receives only its complete leaf weights and no separate credit; it becomes complete only when both atoms and its original full scope are complete.
+
 **Full part acceptance:**
 
 1. Prove actual physical normalization and the nondegeneracy needed to evaluate the declared mass prescription on the parameter domains used for tuning and the required trajectory, with cutoff dependence sufficient for those uses.
@@ -1281,6 +1285,112 @@ Next action: Supply and separately review this exact native physical statement o
 Remaining condition: Positive finite normalization and bounded fixed-period tools are available, but the original macroscopic Ward determinant conditioning on the required coupled interacting domain is not supplied.
 
 Next action: Prove the stated actual physical supplier on one admitted domain; retain all source terms and original normalization.
+##### B08.2.1
+
+**Finite physical domains on one allowed simultaneous coupling family — 1/10 point (0.1).**
+
+| Route | Part status | Earned |
+|---|---|---:|
+| Native original | partial | 0/0.1 |
+| Native four-corner | partial | 0/0.1 |
+| Wilson–Majorana | partial | 0/0.1 |
+
+**Full part acceptance:**
+
+1. Prove actual physical normalization and nonempty regular domains of the declared mass prescription at every required cutoff on one allowed simultaneous coupling family. A coupling threshold chosen independently at each fixed period is insufficient. State any exceptional parameter set and the quantifiers for choosing one family.
+2. Give the finite parameter-neighborhood and relative-response control needed to evaluate the complete normalized prescription, with explicit cutoff dependence. For the original Wilson quotient this includes a positive-width mass interval, relative mass conditioning, and a nonempty complex mass neighborhood for the complete finite physical source hierarchy. Equivalent methods may supply the same necessary finite-domain conclusion; no particular polynomial factorization, universal strip, or cutoff-independent radius is mandatory. A proved equivalent physical prescription may instead supply its own necessary domain and regularity theorem; a complex disk is not mandatory for that alternative.
+3. Retain the original physical source, every contact and source degree, and all independent integrations in products of amplitudes. Distinguish a regular domain from an actual critical domain; no absolute physical determinant scale, mass zero, physical residual limit, trajectory or continuum identification is inferred from nonvacuity alone.
+
+**Scope boundary:** Finite nonvacuity and usable regularity on one allowed simultaneous family only. The interval may depend on the interacting integral and need not contain a critical mass. Absolute conditioning on the actual tuning domain remains in B08.2.2. The native route uses its own necessary regularity statement, without importing a Wilson-specific method.
+
+**Part dependencies:** B08.1
+
+**Native original part acceptance:**
+
+- For this native normalized measure and its declared physical mass prescription, prove that the prescription has nonempty regular parameter domains at every required cutoff on one allowed simultaneous coupling family, retaining the complete physical source functional and its normalization.
+- State the neighborhood and finite-response control needed by that prescription with their actual cutoff dependence. The Wilson Ward determinant, its polynomial degree, a particular logarithmic coupling formula, and a complex analyticity method are not imposed on the native regulator; a proved equivalent native well-posedness argument is admissible.
+
+**Assessment:** The assessed native evidence has not supplied a declared native physical mass prescription with this complete simultaneous finite-domain and response statement. Wilson results are not transferred.
+
+Remaining condition: The assessed native evidence has not supplied a declared native physical mass prescription with this complete simultaneous finite-domain and response statement. Wilson results are not transferred.
+
+Next action: Supply and separately review the corresponding complete native finite-domain theorem for this normalized measure.
+
+**Native four-corner part acceptance:**
+
+- For this native normalized measure and its declared physical mass prescription, prove that the prescription has nonempty regular parameter domains at every required cutoff on one allowed simultaneous coupling family, retaining the complete physical source functional and its normalization.
+- State the neighborhood and finite-response control needed by that prescription with their actual cutoff dependence. The Wilson Ward determinant, its polynomial degree, a particular logarithmic coupling formula, and a complex analyticity method are not imposed on the native regulator; a proved equivalent native well-posedness argument is admissible.
+
+**Assessment:** The assessed native evidence has not supplied a declared native physical mass prescription with this complete simultaneous finite-domain and response statement. Wilson results are not transferred.
+
+Remaining condition: The assessed native evidence has not supplied a declared native physical mass prescription with this complete simultaneous finite-domain and response statement. Wilson results are not transferred.
+
+Next action: Supply and separately review the corresponding complete native finite-domain theorem for this normalized measure.
+
+**Wilson–Majorana part acceptance:**
+
+- Use the original RC at t=N/3, 3 dividing N, on g_N^2=K_0/log N with one allowed fixed positive K_0 and all sufficiently large required periods. Preserve the original signed mass cap, full clover and common normalization. A theorem for all K_0 outside a stated countable exceptional set is sufficient for existence of one allowed family; it does not certify an arbitrary preassigned numerical K_0.
+- Prove nonempty real mass intervals on this actual family with explicit positive widths and relative response bounds for the original normalized determinant, and complex mass neighborhoods on which the original partition, Ward denominator and every finite normalized source coefficient are well defined. A proved equivalent construction can use its own sufficient finite-domain bounds; neither a particular width formula nor a larger strip is an additional universal condition. A proved equivalent physical mass prescription may use its own necessary regularity statement without a complex disk or polynomial-root method.
+- Keep both independent copies in a product of integrated amplitudes, every full source degree and coincident contact, and the complete cubic Ward defect. Original RC-prime at fixed terminal coupling is not substituted. This atom supplies neither the physical absolute determinant anchor nor a location in the critical tuning window.
+
+**Assessment:** Candidate new running-domain mathematics is under separate review. Existing evidence proves finite normalization, mass polynomiality and fixed-period weak-coupling nonvanishing, but the complete newly stated simultaneous-domain atom has no accepted immutable proof/review record yet.
+
+Remaining condition: Candidate new running-domain mathematics is under separate review. Existing evidence proves finite normalization, mass polynomiality and fixed-period weak-coupling nonvanishing, but the complete newly stated simultaneous-domain atom has no accepted immutable proof/review record yet.
+
+Next action: Review the complete original running-domain theorem, its exact source pins and source/normalization scope; add actual immutable proof and distinct scope-review evidence before marking this atom complete.
+##### B08.2.2
+
+**Required physical conditioning on the actual tuning domains — 1/10 point (0.1).**
+
+| Route | Part status | Earned |
+|---|---|---:|
+| Native original | partial | 0/0.1 |
+| Native four-corner | partial | 0/0.1 |
+| Wilson–Majorana | partial | 0/0.1 |
+
+**Full part acceptance:**
+
+1. Supply the remaining original B08.2 nondegeneracy and conditioning on the actual parameter domains used by the mass-tuning argument and the required trajectory, with cutoff dependence sufficient for those uses. Establish the relation of those domains to the same physical prescription and simultaneous coupling data from B08.2.1.
+2. For the original Wilson quotient, establish the original normalized determinant scale and conditioning needed by the chosen tuning argument at the original physical separation. A relative logarithmic response bound without its necessary physical absolute anchor does not suffice. Every reference comparison must control the actual complete physical coefficients on that same domain after all required independent integrals.
+3. Retain all unchanged original B08.2 acceptance and route restrictions in the parent record. No physical spectral gap, arbitrarily enlarged strip, compulsory endpoint bracket, exact root at every cutoff, fixed-terminal-coupling coordinate, or extra C14/C15 theorem is imposed. A proved equivalent physical mass prescription may use its own sufficient well-posedness theorem.
+
+**Scope boundary:** The rest of original B08.2 conditioning on the actual tuning and trajectory domains. It does not itself require numerator signs, critical-root existence or the physical residual limit assigned to B08.3-B08.5. A small-domain theorem alone cannot close this atom.
+
+**Part dependencies:** B08.1, B08.2.1
+
+**Native original part acceptance:**
+
+- Supply all remaining original B08.2 well-posedness and conditioning required by this native physical mass prescription on the actual tuning and trajectory domains, using this route's own normalized measure and full source family.
+- Nonempty regular domains alone do not identify the tuning domain. A Wilson formula or a result for the other native measure transfers only through a proved application or comparison.
+
+**Assessment:** No complete native mass-condition conditioning theorem on the actual tuning and trajectory domains is supplied by the assessed evidence.
+
+Remaining condition: No complete native mass-condition conditioning theorem on the actual tuning and trajectory domains is supplied by the assessed evidence.
+
+Next action: Supply and separately review this route's actual physical conditioning theorem without importing the Wilson determinant.
+
+**Native four-corner part acceptance:**
+
+- Supply all remaining original B08.2 well-posedness and conditioning required by this native physical mass prescription on the actual tuning and trajectory domains, using this route's own normalized measure and full source family.
+- Nonempty regular domains alone do not identify the tuning domain. A Wilson formula or a result for the other native measure transfers only through a proved application or comparison.
+
+**Assessment:** No complete native mass-condition conditioning theorem on the actual tuning and trajectory domains is supplied by the assessed evidence.
+
+Remaining condition: No complete native mass-condition conditioning theorem on the actual tuning and trajectory domains is supplied by the assessed evidence.
+
+Next action: Supply and separately review this route's actual physical conditioning theorem without importing the Wilson determinant.
+
+**Wilson–Majorana part acceptance:**
+
+- Establish the original Ward determinant nondegeneracy with the conditioning needed on the actual interacting mass/coupling domains used for the original prescribed physical sequence. An ordered limit at one fixed period does not establish this coupled domain.
+- Preserve the full original common normalization and full transported source coefficients after every required independent integral; positivity of a contact Gram matrix or an auxiliary normalized kernel does not supply the determinant bound.
+- The noncritical intervals supplied by B08.2.1 must be related to the actual domain used in tuning, and the necessary physical normalized determinant margin there must be established. Genericity, finite exclusion of masses, a source-free partition lower bound or relative conditioning alone is insufficient.
+
+**Assessment:** The absolute original physical determinant conditioning on the actual required critical tuning domain remains unproved. Noncritical regular intervals and relative response control do not supply the missing physical anchor or domain identification.
+
+Remaining condition: The absolute original physical determinant conditioning on the actual required critical tuning domain remains unproved. Noncritical regular intervals and relative response control do not supply the missing physical anchor or domain identification.
+
+Next action: Prove the actual physical conditioning supplier on the same admitted tuning domain, with full source coefficients, original normalization and independent coarse histories retained.
 #### B08.3
 
 **Actual physical mass tuning at each required regulator — 1/5 point (0.2).**

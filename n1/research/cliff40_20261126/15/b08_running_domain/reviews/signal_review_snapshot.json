@@ -1,0 +1,34 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root",
+  "decision": "accept at stated finite scope",
+  "command": "python3 -I -B /workspace/scratch/ce0394b0c606/b08-next40p3/signal/verify_full_physical_chi_faithfulness.py --check",
+  "exit_code": 0,
+  "named_exact_checks": 46,
+  "files": [
+    {
+      "path": "signal/full_physical_chi_faithfulness.md",
+      "bytes": 16185,
+      "sha256": "e3b314c69a94f438107aa726cf397376010fc1cad520c7f49825f6e467a03c17",
+      "git_blob": "ee95a1b141c71ea87b3517a13e53c56088ebb60c"
+    },
+    {
+      "path": "signal/verify_full_physical_chi_faithfulness.py",
+      "bytes": 12409,
+      "sha256": "56e01db751811cd2d4e0296715cab165411de5a57f8745782b72fa5d9ea3dd32",
+      "git_blob": "fc4f2cd3d3df073f7951cf06706e51078a5fdc38"
+    },
+    {
+      "path": "signal/full_physical_chi_faithfulness_certificate.json",
+      "bytes": 9262,
+      "sha256": "062ed04a1e067b5d9fa48a4545d40a8cfdd6ad9580c8d637fe5eeaf7b24c4a43",
+      "git_blob": "ee8988a913fad900ce1a88246c6e89f11f64f0b5"
+    },
+    {
+      "path": "signal/source_registry.json",
+      "bytes": 4515,
+      "sha256": "b61eb750719f353adf6c50db9df416c7f74885b86f331d9e86821d659af92400",
+      "git_blob": "ffb3a24e0fe439cab7b90c8914a56223f9b480af"
+    }
+  ],
+  "working_directory": "/workspace/scratch/ce0394b0c606"
+}

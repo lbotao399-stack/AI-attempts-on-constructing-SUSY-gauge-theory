@@ -292,3 +292,31 @@ Keep the earlier ledger and generated assessment retrievable in Git
 history. Evidence updates that leave all acceptance criteria and weights
 unchanged may use a new assessment entry under the same map version;
 material changes to the obligations require a new version.
+
+
+## Proposed map 1.2.0: B08.2 finite domains and actual-domain conditioning
+
+Status: pending distinct scientific and implementation review; no new
+atom is complete. Input PR166 ed2bcc35a92203f9da1ea5862642689017b81e69;
+previous accepted assessment c06169ed17ecb7d848de81da17679a9935239094.
+Machine date: 27 November 2026 UTC. Human: Li Botao. Proposal author:
+ChatGPT, GPT-6 Astra Pro, /root/b08_transport_closure.
+
+B08.2 is retained with its full original acceptance, one-fifth budget
+and route records. It receives two child atoms, B08.2.1 and B08.2.2,
+with one tenth each. All other original milestones and B08 parts keep
+their criteria, weights and states. Recursive leaf accounting gives
+80 atomic gates within the same 75 milestone IDs and total 100.
+
+The old-evidence revised baseline is exactly 25/26/40.2, so the
+accounting-only change is zero. A future one-tenth increase requires
+the newly proved and separately reviewed original running-domain
+theorem, with immutable proof/review pins. Old finite polynomiality,
+normalization and fixed-period nonvanishing are not counted again.
+Original B08 and its actual critical-domain conditioning stay open.
+
+The previous map is preserved in history/map_1_1_0, including its own
+map-1.0.0 snapshot. Both old renderers' products are reproduced byte for
+byte by the new manager. Seven legacy tests and eight recursive tests
+passed, including every one of the 64 leaf-completion subsets.
+See [full criterion mapping and scope](B08_refinement_1_2.md).

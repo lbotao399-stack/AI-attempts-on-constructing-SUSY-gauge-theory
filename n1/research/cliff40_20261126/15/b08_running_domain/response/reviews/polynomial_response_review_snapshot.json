@@ -1,0 +1,226 @@
+{
+  "schema_version": 1,
+  "recorded_utc": "2026-11-27T09:08:08Z",
+  "human_operator": "Li Botao",
+  "reviewer": {
+    "ai": "ChatGPT",
+    "model": "GPT-6 Astra Pro",
+    "agent": "/root/b08_transport_closure"
+  },
+  "author": {
+    "ai": "ChatGPT",
+    "model": "GPT-6 Astra Pro",
+    "agent": "/root/b08_connected_mass"
+  },
+  "scientific_parent": "ed2bcc35a92203f9da1ea5862642689017b81e69",
+  "decision": "accept at the stated finite-regulator physical scope; no milestone score awarded",
+  "review": "reviews/polynomial_response_review.md",
+  "files": [
+    {
+      "path": "polynomial_full_current_response.md",
+      "bytes": 25730,
+      "sha256": "acd1864c37695048a1fb5bde78cb8810b98f31a8a1c46aa3d080da81a05feb60",
+      "git_blob": "30eacc3a0a63b289689f6081e673376358205ea8"
+    },
+    {
+      "path": "verify_polynomial_full_current_response.py",
+      "bytes": 18304,
+      "sha256": "310d674f6b8ce445ab46676827ff5066d129f12d9bad33cb0b748ded21fd498a",
+      "git_blob": "e97ddb131ab50ee118424ea8352537bf883f8959"
+    },
+    {
+      "path": "polynomial_full_current_response_certificate.json",
+      "bytes": 2456,
+      "sha256": "53ecf0306ed0bd65773cf88c58285583463dbcb2cd78c37584a74a6f0cca99cc",
+      "git_blob": "75b77e0348b51999f50cf3212048ddbd40a656ac"
+    },
+    {
+      "path": "source_registry.json",
+      "bytes": 4749,
+      "sha256": "c745d346f8096ba7e6daa780a3254dc45ffd1e9aec58b3cdd37db8133d14064d",
+      "git_blob": "4675e06be6f6669644657c66ed330cfa5edd28cb"
+    },
+    {
+      "path": "reviews/polynomial_response_review.md",
+      "bytes": 13229,
+      "sha256": "dd8c79ac94e4fc59394d1fb0e0469ff9779b3d8838678de0c69af7b12656ff20",
+      "git_blob": "b931f69b3879073f2670410d4560fd2a8cdb15c6"
+    }
+  ],
+  "source_files": [
+    {
+      "local_path": "sources/local_mass_sources.md",
+      "repository_path": "n1/research/intrinsic_covariance_20261125/local_mass_sources.md",
+      "commit": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+      "git_blob": "e6b20fe67c6b3eb77cd533cd5a42bbae62d88544",
+      "bytes": 19112,
+      "sha256": "64878b8b104f2fb50bb86ee2108def0a451ca90deca360361dc779c6c8ca8119"
+    },
+    {
+      "local_path": "sources/pairing_independent_source_bound.md",
+      "repository_path": "n1/research/stage45_curved_20261124/sources/pairing_independent_source_bound.md",
+      "commit": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+      "git_blob": "02c746c30b2d75027695ab7f3a3ad22b2a82e80b",
+      "bytes": 16567,
+      "sha256": "770fb7927f6ac6b9f4272d329683b14e28d358c90f0a5fccb980ea462908941a"
+    },
+    {
+      "local_path": "sources/full_local_mass_response.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_interacting/response/full_local_mass_response.md",
+      "commit": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+      "git_blob": "a9c66f0fa537cd5c53f799e0b53724f01900d29f",
+      "bytes": 17671,
+      "sha256": "7f757c127e041c6083e6f3329cea67a71b392e942b855bbb8cf990819d47c441"
+    },
+    {
+      "local_path": "sources/physical_connected_first_response.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_local/response/physical_connected_first_response.md",
+      "commit": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+      "git_blob": "a07c2584044b5cae288cbcd79a0fce237f5bdcc1",
+      "bytes": 21447,
+      "sha256": "e8b13042f7e36a627ea78816793bd983df5d5536b6e90738ef42526378cd4d57"
+    },
+    {
+      "local_path": "sources/full_ward_defect_adjoint.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_defect/strictness/full_ward_defect_adjoint.md",
+      "commit": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+      "git_blob": "fe4608211f6a5f446ec334451e326bb1cb7d63e3",
+      "bytes": 17087,
+      "sha256": "0a70368bc93f471edb4008fb0e7c5e5dc9ca6a91ecf35eff6c0e11fc9f5702e2"
+    },
+    {
+      "local_path": "sources/physical_current_review.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_signal/determinant/sources/physical_current_review.md",
+      "commit": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+      "git_blob": "a9f846c6c9024805c4ebe89c2d0fe30ca42f233d",
+      "bytes": 20969,
+      "sha256": "4b5a941cc7548e8b244b2679e7d980d17f0ef4074dd65ede4ad51128a52b771e"
+    },
+    {
+      "local_path": "sources/current_and_ward.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_signal/determinant/sources/current_and_ward.md",
+      "commit": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "local_path": "sources/source_transfer_theorem.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_signal/determinant/sources/source_transfer_theorem.md",
+      "commit": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "bytes": 23939,
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "local_path": "sources/complete_gauge_density_response.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_finite_response/gauge/complete_gauge_density_response.md",
+      "commit": "ed2bcc35a92203f9da1ea5862642689017b81e69",
+      "git_blob": "b863e1bc51d06ee654e4aa1a3c180a0ce3cee2eb",
+      "bytes": 11659,
+      "sha256": "e170a78224347b4c785e669642daf80e0f5383ff6a120d61b449f943cf38c651"
+    },
+    {
+      "local_path": "sources/complete_current_mass_response.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_finite_response/response/complete_current_mass_response.md",
+      "commit": "ed2bcc35a92203f9da1ea5862642689017b81e69",
+      "git_blob": "7cef0fc78dbbce36fd7269e01a7a093cc6f54ffa",
+      "bytes": 22063,
+      "sha256": "40dda8c1535dd7c3d510d5d40ef9924ca35c50c8ea88948cb288578ec8a3e546"
+    }
+  ],
+  "independent_connector_blob_observations": [
+    {
+      "path": "n1/research/intrinsic_covariance_20261125/local_mass_sources.md",
+      "commit": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+      "expected": "e6b20fe67c6b3eb77cd533cd5a42bbae62d88544",
+      "observed": "e6b20fe67c6b3eb77cd533cd5a42bbae62d88544",
+      "ok": true
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/sources/pairing_independent_source_bound.md",
+      "commit": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+      "expected": "02c746c30b2d75027695ab7f3a3ad22b2a82e80b",
+      "observed": "02c746c30b2d75027695ab7f3a3ad22b2a82e80b",
+      "ok": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_interacting/response/full_local_mass_response.md",
+      "commit": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+      "expected": "a9c66f0fa537cd5c53f799e0b53724f01900d29f",
+      "observed": "a9c66f0fa537cd5c53f799e0b53724f01900d29f",
+      "ok": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_local/response/physical_connected_first_response.md",
+      "commit": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+      "expected": "a07c2584044b5cae288cbcd79a0fce237f5bdcc1",
+      "observed": "a07c2584044b5cae288cbcd79a0fce237f5bdcc1",
+      "ok": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_defect/strictness/full_ward_defect_adjoint.md",
+      "commit": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+      "expected": "fe4608211f6a5f446ec334451e326bb1cb7d63e3",
+      "observed": "fe4608211f6a5f446ec334451e326bb1cb7d63e3",
+      "ok": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_signal/determinant/sources/physical_current_review.md",
+      "commit": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+      "expected": "a9f846c6c9024805c4ebe89c2d0fe30ca42f233d",
+      "observed": "a9f846c6c9024805c4ebe89c2d0fe30ca42f233d",
+      "ok": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_signal/determinant/sources/current_and_ward.md",
+      "commit": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+      "expected": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "observed": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "ok": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_signal/determinant/sources/source_transfer_theorem.md",
+      "commit": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+      "expected": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "observed": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "ok": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_finite_response/gauge/complete_gauge_density_response.md",
+      "commit": "ed2bcc35a92203f9da1ea5862642689017b81e69",
+      "expected": "b863e1bc51d06ee654e4aa1a3c180a0ce3cee2eb",
+      "observed": "b863e1bc51d06ee654e4aa1a3c180a0ce3cee2eb",
+      "ok": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_finite_response/response/complete_current_mass_response.md",
+      "commit": "ed2bcc35a92203f9da1ea5862642689017b81e69",
+      "expected": "7cef0fc78dbbce36fd7269e01a7a093cc6f54ffa",
+      "observed": "7cef0fc78dbbce36fd7269e01a7a093cc6f54ffa",
+      "ok": true
+    }
+  ],
+  "all_source_blobs_match": true,
+  "frozen_files_unchanged_after_replay": true,
+  "replay": {
+    "working_directory": "response",
+    "command": "python3 -I -B verify_polynomial_full_current_response.py --check",
+    "exit_code": 0,
+    "stdout": "Checked exact source pins, complete series coefficients and heat allocation.\nChecked all 64 Fock states and the complete mixed density marks.\nChecked complete current padding, mass/coupling marks and same-period traces.\nPASS: 163521 exact declared checks; certificate unchanged.\n",
+    "certificate_unchanged": true,
+    "check_count": 163521,
+    "scope": "Exact finite algebra, constants and heat-placement checks. Complete physical uniformity is supplied by the analytic proof, not a finite gauge simulation."
+  },
+  "primary_reference_checked": {
+    "doi": "10.1007/BF01045887",
+    "url": "https://link.springer.com/article/10.1007/BF01045887",
+    "scope": "Publisher statement of the positive-operator Araki trace inequality; checked specialization to exponent eight and outer power one."
+  },
+  "limitations": [
+    "Internal AI review; no external human refereeing or formal proof verification is claimed.",
+    "The reviewer authored earlier transport work and the separate scoring implementation, neither of which is independently certified here.",
+    "No determinant lower margin, small physical response, critical tuning, or coupled trajectory is established by this review.",
+    "No actual future publication commit is assumed; these hashes identify the reviewed local frozen bytes."
+  ]
+}

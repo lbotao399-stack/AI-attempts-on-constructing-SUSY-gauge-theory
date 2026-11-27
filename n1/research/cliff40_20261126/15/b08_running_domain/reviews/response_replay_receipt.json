@@ -1,0 +1,16 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root",
+  "human_operator": "Li Botao",
+  "date": "2026-11-27",
+  "timezone": "America/Los_Angeles",
+  "working_directory": "/workspace/scratch/ce0394b0c606/b08-next40p3/response",
+  "command": "python3 -I -B verify_polynomial_full_current_response.py --check",
+  "exit_code": 0,
+  "result": "PASS: 163521 exact declared checks; certificate unchanged.",
+  "proof_sha256": "acd1864c37695048a1fb5bde78cb8810b98f31a8a1c46aa3d080da81a05feb60",
+  "verifier_sha256": "310d674f6b8ce445ab46676827ff5066d129f12d9bad33cb0b748ded21fd498a",
+  "certificate_sha256": "53ecf0306ed0bd65773cf88c58285583463dbcb2cd78c37584a74a6f0cca99cc",
+  "registry_sha256": "c745d346f8096ba7e6daa780a3254dc45ffd1e9aec58b3cdd37db8133d14064d",
+  "scope": "Actual read-only finite replay. The distinct analytic acceptance is recorded by /root/b08_transport_closure, not replaced by this receipt. The coordinating agent also checked the complete moment, positive-operator trace, current-padding and marked-normalization derivations before freezing.",
+  "physical_limit": "No finite fixture proves the full gauge integral, an absolute determinant margin, a critical trajectory or small relative response."
+}

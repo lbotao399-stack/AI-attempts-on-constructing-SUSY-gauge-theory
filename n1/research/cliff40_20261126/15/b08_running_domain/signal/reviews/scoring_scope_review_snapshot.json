@@ -1,0 +1,101 @@
+{
+  "date": "2026-11-27 America/Los_Angeles",
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/b08_force_signal",
+  "proposal_author": "ChatGPT GPT-6 Astra Pro /root/b08_transport_closure",
+  "credited_theorem_author": "ChatGPT GPT-6 Astra Pro /root",
+  "scientific_input": "ed2bcc35a92203f9da1ea5862642689017b81e69",
+  "decision": "Accept the scientific B08.2 split and Wilson B08.2.1 proof at the recorded hashes. Publication requires actual immutable proof/review pins and a distinct accounting implementation review.",
+  "candidate_state": "Pending; both new child atoms partial. No accepted future ledger or commit is asserted.",
+  "independence": "Reviewer authored the distinct full-current faithfulness and earlier force/signal results; did not author the proposal, accounting implementation or credited running-domain theorem.",
+  "scope": "Scientific conjunction and evidence application; separate read-only record preservation and Fraction arithmetic. No implementation-test replay attributed to this scope review.",
+  "files": [
+    {
+      "file": "scoring-work/n1/milestones/ledger.json",
+      "bytes": 1245883,
+      "sha256": "7a34848d2f1b9c8c9a2d4e66aae24966709fc878d03e0d28d8610d3e33ce2923",
+      "git_blob": "3b9933a551d879acd7e1b510ebc770e91c519b4f"
+    },
+    {
+      "file": "scoring-work/n1/milestones/B08_refinement_1_2.md",
+      "bytes": 12652,
+      "sha256": "d309adeb41db9746817890826e481861021c10cf37a15c577bddc7a982626eef",
+      "git_blob": "38b4db594423e0042d689122c62f0162f7a7e717"
+    },
+    {
+      "file": "domain/original_ward_running_domains.md",
+      "bytes": 16519,
+      "sha256": "47e33f068067932de9860ce8d143e4ebbbb8987b3070fc57e64cb389355363ec",
+      "git_blob": "626d2445972c01ab453408c283616ad4609cd0c2"
+    },
+    {
+      "file": "signal/reviews/running_domain_review.md",
+      "bytes": 9184,
+      "sha256": "adfe980f04f5ae2c86e0edb2416027be89eea817735ee8bbee8c42de71068ba4",
+      "git_blob": "bab26f23de4ef93698c643c4fae920f3c44e60bd"
+    },
+    {
+      "file": "scoring-work/n1/milestones/history/map_1_1_0/ledger.json",
+      "bytes": 1226107,
+      "sha256": "586db5d0ee521c94630c5b0350fde44ee489a16ef918a5ba126d5571741f259c",
+      "git_blob": "96e842a10d61d49bfd4afbf0053baa0eb655fbe2"
+    },
+    {
+      "file": "scope/scope_audit.md",
+      "bytes": 14499,
+      "sha256": "60256cd93a5aa70a81a512579640756c8949ba01e13350aa053911e7bbb45f66",
+      "git_blob": "103d94f24ba8bf2a37dac42f68a0fbd68b99e668"
+    },
+    {
+      "file": "domain/verify_original_ward_running_domains.py",
+      "bytes": 12367,
+      "sha256": "6a55235323afff050b7c6e4dfdfa407c9d92ba78ae6f4ae5d1366c76354fd24e",
+      "git_blob": "cb4bedc6c33344d3841f55d428ddf957b48bd887"
+    },
+    {
+      "file": "domain/original_ward_running_domains_certificate.json",
+      "bytes": 30553,
+      "sha256": "0b1566df7c3cd184fcc96fed684f2d6376f0ef66632f325310be75821b69202d",
+      "git_blob": "528a1201fe55ac14013c1f2bae921f42cc3ddeed"
+    },
+    {
+      "file": "domain/source_registry.json",
+      "bytes": 4846,
+      "sha256": "db9b1e5e19c7da2bf09e8eb55a2813c2c088737ecf955f99f7a04101aaa6255e",
+      "git_blob": "10bb8606ed938d5a80a43033de423330d9faa89d"
+    },
+    {
+      "file": "signal/reviews/running_domain_review_snapshot.json",
+      "bytes": 6827,
+      "sha256": "a944947f57bd4298fefe779ee98fd8fb531f3d2246a6f2a6dc0298edfb5d4e34",
+      "git_blob": "104334cb2e9d1515a83de31222c93714b16476bf"
+    }
+  ],
+  "review_file": {
+    "file": "signal/reviews/scoring_scope_review.md",
+    "bytes": 10435,
+    "sha256": "f3f05b558944e212abbf6187bd14045fda3916fcfd0e2f0e8c53c50aa021f495",
+    "git_blob": "c4242302c669fe3908b97d2fc23ea5dde996c43a"
+  },
+  "independent_preservation_checks": {
+    "original_ids": 75,
+    "unchanged_other_full_records": 74,
+    "original_aggregate_route_records": 225,
+    "prior_B08_parts": 5,
+    "prior_B08_part_route_records": 15,
+    "unchanged_previous_evidence_records": 655,
+    "total_budget": 100,
+    "atomic_leaves": 80,
+    "old_evidence_baseline": {
+      "native_original": "25",
+      "native_corners": "26",
+      "wilson_majorana": "201/5"
+    },
+    "new_domain_atom_credit": "1/10",
+    "if_only_new_Wilson_domain_atom_completed": "403/10",
+    "accounting_only_increment": "0",
+    "original_Wilson_B08": "open",
+    "B08.2": "partial",
+    "B08.4": "open"
+  }
+}

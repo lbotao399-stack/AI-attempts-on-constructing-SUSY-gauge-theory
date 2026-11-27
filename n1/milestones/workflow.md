@@ -30,16 +30,17 @@ the construction. The six category weights are 10, 10, 25, 20, 20, and 15.
 Each atomic milestone has an explicit full-credit statement. Its
 route-specific status is one of:
 
-In map 1.1.0, an atomic gate is an unchanged unsplit milestone or a
-declared nested part of B08. The table below applies to those atomic
-gates. B08 retains its original one-point acceptance and aggregate
-route records, while its five parts each have a complete acceptance
-statement and weight one fifth. A part receives its full one fifth
-only when complete; a partial part receives zero. The refined parent
-receives the sum of complete parts and is never counted a second time.
-The original B08 theorem remains open until the complete conjunction
-and its aggregate scope are proved. The map-1.0.0 assessment is retained
-in [history/map_1_0_0](history/map_1_0_0/assessment.json).
+In map 1.2.0, an atomic gate is an unchanged unsplit milestone or an
+unrefined leaf inside B08. All five original B08 parts retain their
+acceptance and one-fifth budgets. B08.2 is divided into two atomic
+tenths: finite physical domains on one allowed simultaneous coupling
+family, and the remaining physical conditioning on actual tuning domains.
+Each complete leaf earns its whole weight; every incomplete leaf earns
+zero. Refined groups sum descendant leaf credit without an additional
+parent award. The full original B08 and retained B08.2 scope remain
+uncompleted until their entire conjunctions are proved. The prior maps
+remain reproducible in [map 1.0.0](history/map_1_0_0/assessment.json) and
+[map 1.1.0](history/map_1_1_0/assessment.json).
 
 | Status | Meaning | Credit |
 |---|---|---:|
@@ -164,15 +165,22 @@ under a coarser rubric. It remains a historical assessment; this
 version introduces an atomic ledger and separately coherent route
 totals. It must not be forced to reproduce that number.
 
-## 7. Exact nested accounting in schema 2
+## 7. Exact recursive accounting in schema 2
 
-A refined parent keeps its positive integer point weight. Each nested
-part has a positive integer `credit_units`, and its point weight is
-`credit_units / credit_divisor` using the parent's positive integer
-divisor. The part weights must sum exactly to the parent weight. Map
-1.1.0 uses five units of one with divisor five inside B08, preserving
-all 75 original identifiers, their acceptance text and dependencies,
-and the original 225 route records. There are 79 atomic gates.
+Each refined record retains its declared point budget. Each child has
+a positive integer `credit_units`, and its absolute point weight is
+`credit_units / credit_divisor` using its immediate parent's positive
+integer divisor. Child weights sum exactly to that parent's weight;
+they are not multiplied by the parent weight a second time. Only leaf
+weights enter score sums. The same rule applies recursively.
+
+Map 1.1.0 uses five units of one with divisor five inside B08 and has
+79 atomic gates. Map 1.2.0 retains those five records and budgets, adding
+only two children inside B08.2 with divisor ten and one unit each.
+There are now 80 atomic gates. All 75 original identifiers, their
+acceptance text and dependencies, all 225 original aggregate route
+records, and all 15 previous part-route records remain. The unchanged
+B08.2 parent is displayed as a group and receives no separate credit.
 
 All arithmetic uses exact rational values. The JSON writer emits exact
 finite decimal number tokens and also records the rational route totals;
@@ -193,3 +201,20 @@ It becomes a reviewed assessment only after a distinct scope and
 implementation review is recorded with actual immutable evidence. A
 successful validator checks accounting and references; it does not
 supply that scientific review or authorize a fabricated evidence pin.
+
+
+## 8. A new proof is required for the proposed 40.3
+
+The map-1.2.0 old-evidence comparison remains exactly 25/26/40.2.
+Splitting the uncredited fifth adds zero points. Only a new theorem
+satisfying every B08.2.1 condition, with a distinct scope review at
+actual immutable pins, can earn its entire one tenth and produce
+403/10 = 40.3 under that same map. B08.2.2 and original B08 remain
+uncompleted. Previously proved mass polynomiality and fixed-period
+weak-coupling nonvanishing are inputs, not newly credited results.
+
+The original RC and its physical N times Ward-mass limit remain. No
+critical root, absolute determinant anchor, uniform trajectory or
+physical-source/locality theorem is inferred from a nonempty regular
+interval. Native routes require their own complete statements and
+are not assigned Wilson evidence. See [the refinement](B08_refinement_1_2.md).

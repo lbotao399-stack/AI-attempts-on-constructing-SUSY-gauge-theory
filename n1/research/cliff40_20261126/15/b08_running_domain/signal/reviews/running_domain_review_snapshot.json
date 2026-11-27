@@ -1,0 +1,124 @@
+{
+  "date": "2026-11-27 America/Los_Angeles",
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/b08_force_signal",
+  "reviewed_author": "ChatGPT GPT-6 Astra Pro /root",
+  "scientific_input": "ed2bcc35a92203f9da1ea5862642689017b81e69",
+  "decision": "Accept finite running-domain, separated-support degree and relative-conditioning theorem; no absolute physical signal margin or critical trajectory.",
+  "independence": "Reviewer authored the separate full-current faithfulness theorem and previous force/signal components, not the reviewed running-domain proof/checker or its imported physical nonzero theorem.",
+  "files": [
+    {
+      "file": "domain/original_ward_running_domains.md",
+      "bytes": 16519,
+      "sha256": "47e33f068067932de9860ce8d143e4ebbbb8987b3070fc57e64cb389355363ec",
+      "git_blob": "626d2445972c01ab453408c283616ad4609cd0c2"
+    },
+    {
+      "file": "domain/verify_original_ward_running_domains.py",
+      "bytes": 12367,
+      "sha256": "6a55235323afff050b7c6e4dfdfa407c9d92ba78ae6f4ae5d1366c76354fd24e",
+      "git_blob": "cb4bedc6c33344d3841f55d428ddf957b48bd887"
+    },
+    {
+      "file": "domain/original_ward_running_domains_certificate.json",
+      "bytes": 30553,
+      "sha256": "0b1566df7c3cd184fcc96fed684f2d6376f0ef66632f325310be75821b69202d",
+      "git_blob": "528a1201fe55ac14013c1f2bae921f42cc3ddeed"
+    },
+    {
+      "file": "domain/source_registry.json",
+      "bytes": 4846,
+      "sha256": "db9b1e5e19c7da2bf09e8eb55a2813c2c088737ecf955f99f7a04101aaa6255e",
+      "git_blob": "10bb8606ed938d5a80a43033de423330d9faa89d"
+    }
+  ],
+  "source_pins": [
+    {
+      "file": "sources/original_condition.md",
+      "commit": "437bce05fdfb2d49052d14d78b1ffa0555028145",
+      "path": "n1/research/team_20261124/b08/README.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "bytes": 15030,
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/437bce05fdfb2d49052d14d78b1ffa0555028145/n1/research/team_20261124/b08/README.md"
+    },
+    {
+      "file": "sources/original_current.md",
+      "commit": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8a3955f7e378c1e7779e4e9123f4a83a8ce63e84/n1/research/stage30_20261124/wilson/ward/current_and_ward.md"
+    },
+    {
+      "file": "sources/mass_normalization.md",
+      "commit": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+      "path": "n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+      "git_blob": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+      "bytes": 9511,
+      "sha256": "89bee8ace296063319cd807623e1bc6b8660e6a94cd988baa5f1a67ae5eb0e9c",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8a3955f7e378c1e7779e4e9123f4a83a8ce63e84/n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md"
+    },
+    {
+      "file": "sources/normalization_review.md",
+      "commit": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+      "path": "n1/research/stage45_curved_20261124/mass/independent_review.md",
+      "git_blob": "3093a1842c80c8fad04d6a2d9fba79f0e6520bbf",
+      "bytes": 5356,
+      "sha256": "0a92fad905215063a9eac7acfa68e8fed035e8ffb33a7757ca128582f4a38b02",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8a3955f7e378c1e7779e4e9123f4a83a8ce63e84/n1/research/stage45_curved_20261124/mass/independent_review.md"
+    },
+    {
+      "file": "sources/coupled_response.md",
+      "commit": "9e1e1902bcf11ccf742f343225146f2ba6a837b8",
+      "path": "n1/research/cliff40_20261126/13/coupled_physical_response.md",
+      "git_blob": "4c32c93fbb9aa86f740e7f27ea96af07aa9c3f98",
+      "bytes": 20760,
+      "sha256": "2ac570f51d3c40dd34c72081d8c91b630321a509493e376757d68add900ef4ac",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e1e1902bcf11ccf742f343225146f2ba6a837b8/n1/research/cliff40_20261126/13/coupled_physical_response.md"
+    },
+    {
+      "file": "sources/compact_ward_root.md",
+      "commit": "43e9be571916c970549ea327bff3f362dd98b2b1",
+      "path": "n1/research/wilson_compact_ward_root/README.md",
+      "git_blob": "8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5",
+      "bytes": 29345,
+      "sha256": "30c660d449399a152378a47e540893f78cef1e4fcf55fe7f5ec86e0edd699e62",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/43e9be571916c970549ea327bff3f362dd98b2b1/n1/research/wilson_compact_ward_root/README.md"
+    },
+    {
+      "file": "sources/ward_review.md",
+      "commit": "43e9be571916c970549ea327bff3f362dd98b2b1",
+      "path": "n1/research/wilson_compact_ward_root/ward_review.md",
+      "git_blob": "d58fd458775213a96ae3a30b89496309d873fd09",
+      "bytes": 34346,
+      "sha256": "b2384c63165c38c161c600f3aa6366c11a0f611622a4075432a65d4f4894a0bb",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/43e9be571916c970549ea327bff3f362dd98b2b1/n1/research/wilson_compact_ward_root/ward_review.md"
+    },
+    {
+      "file": "sources/spin_review.md",
+      "commit": "43e9be571916c970549ea327bff3f362dd98b2b1",
+      "path": "n1/research/wilson_compact_ward_root/spin_review.md",
+      "git_blob": "a6843d1b8782256ae9de1ec4a389819d12b25e0e",
+      "bytes": 8479,
+      "sha256": "1f46a4e679e450dccfd4022af33000a00fa8afab4b572f82af354657b339fd48",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/43e9be571916c970549ea327bff3f362dd98b2b1/n1/research/wilson_compact_ward_root/spin_review.md"
+    }
+  ],
+  "review_file": {
+    "file": "signal/reviews/running_domain_review.md",
+    "bytes": 9184,
+    "sha256": "adfe980f04f5ae2c86e0edb2416027be89eea817735ee8bbee8c42de71068ba4",
+    "git_blob": "bab26f23de4ef93698c643c4fae920f3c44e60bd"
+  },
+  "independent_replay": {
+    "command": "python3 -I -B verify_original_ward_running_domains.py --check",
+    "working_directory": "domain",
+    "exit_code": 0,
+    "declared_exact_assertions": 533,
+    "source_pins": 8,
+    "coefficient_sha256": "b72c7ab9b74f64c1dec94d7c9130786d607d54b323d646b210a42cb124ce10c0",
+    "scope": "Exact finite-field complete 72-variable support/minor fixture, exact rational gap checks and symbolic scalar negative controls; no physical compact integral evaluated."
+  }
+}

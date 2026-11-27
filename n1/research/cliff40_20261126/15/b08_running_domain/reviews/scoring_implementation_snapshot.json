@@ -1,0 +1,42 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root",
+  "scope": "Exact recursive accounting and preservation; scientific domain/split review is separately attributed.",
+  "decision": "accepted implementation, final actual evidence pins still required",
+  "legacy_tests": 7,
+  "recursive_tests": 8,
+  "all_leaf_subsets": 64,
+  "candidate_manager_check": "PASS; proposed; 80 atoms; 25/26/40.2",
+  "inventory_files_verified": 42,
+  "files": [
+    {
+      "path": "n1/milestones/ledger.json",
+      "bytes": 1245883,
+      "sha256": "7a34848d2f1b9c8c9a2d4e66aae24966709fc878d03e0d28d8610d3e33ce2923",
+      "git_blob": "3b9933a551d879acd7e1b510ebc770e91c519b4f"
+    },
+    {
+      "path": "n1/milestones/manage.py",
+      "bytes": 45941,
+      "sha256": "6432b68e7a5adeb5691ebb20513a98698c578054ac34b9dfe5f7a48d97594587",
+      "git_blob": "e07b183d9d53a7da847794e8061e19da24818a91"
+    },
+    {
+      "path": "n1/milestones/B08_refinement_1_2.md",
+      "bytes": 12652,
+      "sha256": "d309adeb41db9746817890826e481861021c10cf37a15c577bddc7a982626eef",
+      "git_blob": "38b4db594423e0042d689122c62f0162f7a7e717"
+    },
+    {
+      "path": "n1/milestones/test_running_domain_scoring.py",
+      "bytes": 9552,
+      "sha256": "a200ea5476ec8406cc34684b99e35b9d48ac539037ea8e51b342ec8bd0976ac5",
+      "git_blob": "b34ab0782433c7a2b17f1ed0db2c76b11575819c"
+    },
+    {
+      "path": "delivery_inventory.json",
+      "bytes": 12178,
+      "sha256": "4f9ac0178e7bc0d116bbfad0303b49ef40de717555b27ac622f894f4825c7b14",
+      "git_blob": "4e8b2bcf5518964aedc63d6a75ba88134abb97a8"
+    }
+  ]
+}

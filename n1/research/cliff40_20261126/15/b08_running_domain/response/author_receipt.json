@@ -1,0 +1,46 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/b08_connected_mass",
+  "human_operator": "Li Botao",
+  "scientific_parent": "ed2bcc35a92203f9da1ea5862642689017b81e69",
+  "date": "27 November 2026, America/Los_Angeles",
+  "commands_executed": [
+    "python3 -m py_compile /workspace/scratch/ce0394b0c606/b08-next40p3/response/verify_polynomial_full_current_response.py",
+    "python3 -I -B /workspace/scratch/ce0394b0c606/b08-next40p3/response/verify_polynomial_full_current_response.py",
+    "python3 -I -B /workspace/scratch/ce0394b0c606/b08-next40p3/response/verify_polynomial_full_current_response.py --check"
+  ],
+  "results": [
+    "Compilation passed after correcting an initial unclosed-parenthesis syntax defect.",
+    "PASS: 163521 exact declared checks; certificate written.",
+    "PASS: 163521 exact declared checks; certificate unchanged."
+  ],
+  "files": [
+    {
+      "path": "polynomial_full_current_response.md",
+      "bytes": 25730,
+      "sha256": "acd1864c37695048a1fb5bde78cb8810b98f31a8a1c46aa3d080da81a05feb60",
+      "git_blob": "30eacc3a0a63b289689f6081e673376358205ea8"
+    },
+    {
+      "path": "verify_polynomial_full_current_response.py",
+      "bytes": 18304,
+      "sha256": "310d674f6b8ce445ab46676827ff5066d129f12d9bad33cb0b748ded21fd498a",
+      "git_blob": "e97ddb131ab50ee118424ea8352537bf883f8959"
+    },
+    {
+      "path": "polynomial_full_current_response_certificate.json",
+      "bytes": 2456,
+      "sha256": "53ecf0306ed0bd65773cf88c58285583463dbcb2cd78c37584a74a6f0cca99cc",
+      "git_blob": "75b77e0348b51999f50cf3212048ddbd40a656ac"
+    },
+    {
+      "path": "source_registry.json",
+      "bytes": 4749,
+      "sha256": "c745d346f8096ba7e6daa780a3254dc45ffd1e9aec58b3cdd37db8133d14064d",
+      "git_blob": "4675e06be6f6669644657c66ed330cfa5edd28cb"
+    }
+  ],
+  "analytic_claim": "Full physical finite-volume current, bare mass and bare beta responses with polynomial prices, retaining the signed mass cap, all compact gauge and Majorana variables, all temporal clovers, source contacts and exact original normalization. No exponential spatial-volume factor or shorter-period partition ratio occurs.",
+  "finite_scope": "40716 explicit heat-placement cases; complete six-mode 64-state mixed density algebra; complete auxiliary eight-state current and trace algebra; all Laurent labels through formal beta degree 24. No physical representation cutoff, SU(2) quadrature or simulation.",
+  "remaining_gap": "No determinant margin, uniform small relative response, nonzero Ward-mass slope, RC-prime coupling inverse, or accepted interacting B08 trajectory is supplied. No score credit claimed.",
+  "review_status": "Author generation and replay only. Separately attributed analytic review and distinct frozen replay are recorded by other agents."
+}

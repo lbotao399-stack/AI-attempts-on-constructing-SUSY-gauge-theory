@@ -1,0 +1,94 @@
+{
+  "scientific_parent": "ed2bcc35a92203f9da1ea5862642689017b81e69",
+  "sources": [
+    {
+      "local_path": "sources/local_mass_sources.md",
+      "repository_path": "n1/research/intrinsic_covariance_20261125/local_mass_sources.md",
+      "commit": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+      "git_blob": "e6b20fe67c6b3eb77cd533cd5a42bbae62d88544",
+      "bytes": 19112,
+      "sha256": "64878b8b104f2fb50bb86ee2108def0a451ca90deca360361dc779c6c8ca8119"
+    },
+    {
+      "local_path": "sources/pairing_independent_source_bound.md",
+      "repository_path": "n1/research/stage45_curved_20261124/sources/pairing_independent_source_bound.md",
+      "commit": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+      "git_blob": "02c746c30b2d75027695ab7f3a3ad22b2a82e80b",
+      "bytes": 16567,
+      "sha256": "770fb7927f6ac6b9f4272d329683b14e28d358c90f0a5fccb980ea462908941a"
+    },
+    {
+      "local_path": "sources/full_local_mass_response.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_interacting/response/full_local_mass_response.md",
+      "commit": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+      "git_blob": "a9c66f0fa537cd5c53f799e0b53724f01900d29f",
+      "bytes": 17671,
+      "sha256": "7f757c127e041c6083e6f3329cea67a71b392e942b855bbb8cf990819d47c441"
+    },
+    {
+      "local_path": "sources/physical_connected_first_response.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_local/response/physical_connected_first_response.md",
+      "commit": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+      "git_blob": "a07c2584044b5cae288cbcd79a0fce237f5bdcc1",
+      "bytes": 21447,
+      "sha256": "e8b13042f7e36a627ea78816793bd983df5d5536b6e90738ef42526378cd4d57"
+    },
+    {
+      "local_path": "sources/full_ward_defect_adjoint.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_defect/strictness/full_ward_defect_adjoint.md",
+      "commit": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+      "git_blob": "fe4608211f6a5f446ec334451e326bb1cb7d63e3",
+      "bytes": 17087,
+      "sha256": "0a70368bc93f471edb4008fb0e7c5e5dc9ca6a91ecf35eff6c0e11fc9f5702e2"
+    },
+    {
+      "local_path": "sources/physical_current_review.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_signal/determinant/sources/physical_current_review.md",
+      "commit": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+      "git_blob": "a9f846c6c9024805c4ebe89c2d0fe30ca42f233d",
+      "bytes": 20969,
+      "sha256": "4b5a941cc7548e8b244b2679e7d980d17f0ef4074dd65ede4ad51128a52b771e"
+    },
+    {
+      "local_path": "sources/current_and_ward.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_signal/determinant/sources/current_and_ward.md",
+      "commit": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "local_path": "sources/source_transfer_theorem.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_signal/determinant/sources/source_transfer_theorem.md",
+      "commit": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "bytes": 23939,
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "local_path": "sources/complete_gauge_density_response.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_finite_response/gauge/complete_gauge_density_response.md",
+      "commit": "ed2bcc35a92203f9da1ea5862642689017b81e69",
+      "git_blob": "b863e1bc51d06ee654e4aa1a3c180a0ce3cee2eb",
+      "bytes": 11659,
+      "sha256": "e170a78224347b4c785e669642daf80e0f5383ff6a120d61b449f943cf38c651"
+    },
+    {
+      "local_path": "sources/complete_current_mass_response.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_finite_response/response/complete_current_mass_response.md",
+      "commit": "ed2bcc35a92203f9da1ea5862642689017b81e69",
+      "git_blob": "7cef0fc78dbbce36fd7269e01a7a093cc6f54ffa",
+      "bytes": 22063,
+      "sha256": "40dda8c1535dd7c3d510d5d40ef9924ca35c50c8ea88948cb288578ec8a3e546"
+    }
+  ],
+  "external_primary_reference": {
+    "author": "Huzihiro Araki",
+    "title": "On an inequality of Lieb and Thirring",
+    "journal": "Letters in Mathematical Physics 19 (1990), 167\u2013170",
+    "doi": "10.1007/BF01045887",
+    "url": "https://link.springer.com/article/10.1007/BF01045887",
+    "retrieved_utc": "2026-11-27",
+    "scope": "Positive self-adjoint operator trace inequality, used with exponent 8 and outer power 1; publisher abstract inspected. Theorem 1 also checked in Audenaert arXiv:math/0701129v2."
+  }
+}

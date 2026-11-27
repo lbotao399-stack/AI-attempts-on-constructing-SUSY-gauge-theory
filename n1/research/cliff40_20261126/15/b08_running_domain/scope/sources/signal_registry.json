@@ -1,0 +1,72 @@
+[
+  {
+    "bytes": 16773,
+    "file": "sources/physical_reflection.md",
+    "git_blob": "559730c22753e2559903b381b06d4f3cdb5af2f7",
+    "label": "physical_reflection",
+    "path": "n1/research/stage41_physical_20261125/mass/physical_ward_reflection_and_spectrum.md",
+    "ref": "96ed5dd0ef900f1f511f68ef41460427bc97c39f",
+    "sha256": "aa2a8bceea2a7e4cd742820abcd86bb15d84f74126b8be89b7c3e31b9524c53a"
+  },
+  {
+    "bytes": 17273,
+    "file": "sources/current_and_ward.md",
+    "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+    "label": "current_and_ward",
+    "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+    "ref": "96ed5dd0ef900f1f511f68ef41460427bc97c39f",
+    "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+  },
+  {
+    "bytes": 15791,
+    "file": "sources/original_b08_current.md",
+    "git_blob": "d816ea77ee0583dfcd8c400ff978b31adf7b27d1",
+    "label": "original_b08_current",
+    "path": "n1/research/team_20261124/b08/README.md",
+    "ref": "f88b6b493c9b0122facf9e8e0f131d9263e2319d",
+    "sha256": "4a4ef4451d67302acd0459a3a5a7083e6d8e35c72a7d69c22b1edf696b361f38"
+  },
+  {
+    "bytes": 29345,
+    "file": "sources/compact_ward_root.md",
+    "git_blob": "8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5",
+    "path": "n1/research/wilson_compact_ward_root/README.md",
+    "ref": "43e9be571916c970549ea327bff3f362dd98b2b1",
+    "sha256": "30c660d449399a152378a47e540893f78cef1e4fcf55fe7f5ec86e0edd699e62"
+  },
+  {
+    "bytes": 18213,
+    "file": "sources/thermal_alignment_obstruction.md",
+    "git_blob": "e267b43b8887da3f2611f3da83f61df422ae1289",
+    "path": "n1/research/cliff40_20261126/15/b08_relative/determinant/thermal_alignment_obstruction.md",
+    "ref": "ccb6a64cf2389a91575fad98a52d820d5fbf77ad",
+    "sha256": "e645174438445758d2ba3c6bfdede16f7f8fc54382b8a6d836a6d24f12987c17"
+  },
+  {
+    "bytes": 23939,
+    "file": "sources/source_transfer_theorem.md",
+    "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+    "label": "source_transfer_theorem",
+    "path": "n1/research/stage25_20261124/source_transfer_theorem.md",
+    "ref": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a",
+    "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+  },
+  {
+    "bytes": 17998,
+    "file": "sources/all_slab_majorana_transfer.md",
+    "git_blob": "e43f6139774cd87ca54f764fa8f9705667c8726c",
+    "label": "all_slab_majorana_transfer",
+    "path": "n1/research/continuum_20261124/all_slab_majorana_transfer.md",
+    "ref": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a",
+    "sha256": "f8501a10badae173cfc3708bfc841ac4042108e7fca0bc33caf35f2a36cd6656"
+  },
+  {
+    "bytes": 4643,
+    "file": "sources/c14_canonical_magnetic_hankel.md",
+    "git_blob": "55a4001b0a2c856e997bee6d5780772e492aa8bf",
+    "label": "latest_c14_magnetic_hankel",
+    "path": "n1/research/shaoyang-verified-evidence-20261126/C14/c14_canonical_magnetic_hankel.md",
+    "ref": "b3875a72b874f93a10dd345668dd8b6894ce9578",
+    "sha256": "3656d7ef05f7569c160ea7569528fa1c21bc66df2888454b08081944ad41a36a"
+  }
+]

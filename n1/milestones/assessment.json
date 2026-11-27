@@ -1,5 +1,5 @@
 {
-  "map_version": "1.1.0",
+  "map_version": "1.2.0",
   "assessment_date": "2026-11-26",
   "milestone_count": 75,
   "total_points": 100,
@@ -40,7 +40,7 @@
         "native_corners": 1,
         "wilson_majorana": 8.2
       },
-      "atomic_gate_count": 14
+      "atomic_gate_count": 15
     },
     {
       "id": "C",
@@ -113,25 +113,25 @@
   },
   "scope": "Proof-obligation accounting under this map; no probability, duration, or fraction of known proof length is inferred.",
   "schema_version": 2,
-  "atomic_gate_count": 79,
+  "atomic_gate_count": 80,
   "atomic_status_counts": {
     "native_original": {
       "blocked": 0,
       "complete": 24,
       "open": 32,
-      "partial": 23
+      "partial": 24
     },
     "native_corners": {
       "blocked": 0,
       "complete": 25,
       "open": 35,
-      "partial": 19
+      "partial": 20
     },
     "wilson_majorana": {
       "blocked": 0,
       "complete": 37,
       "open": 31,
-      "partial": 11
+      "partial": 12
     }
   },
   "route_scores_rational": {
@@ -152,31 +152,28 @@
     "numerator": 201,
     "denominator": 5
   },
-  "assessment_state": "reviewed",
+  "assessment_state": "proposed",
   "scoring_revision": {
-    "from_map_version": "1.0.0",
-    "to_map_version": "1.1.0",
-    "kind": "total_preserving_accounting_refinement",
+    "from_map_version": "1.1.0",
+    "to_map_version": "1.2.0",
+    "kind": "total_preserving_refinement_with_no_new_credit_pending_review",
     "date_utc": "2026-11-27",
     "human_operator": "Li Botao",
     "proposal_author": "ChatGPT, GPT-6 Astra Pro, /root/b08_transport_closure",
-    "user_request": "continue to work on the susy lattice, improve the score into 40.2",
-    "parent_commit": "7dba9ad120ce6151420eb2d4e7b653d873c5bbac",
+    "user_request": "continue to work on the susy lattice, improve the score into 40.3",
+    "parent_commit": "ed2bcc35a92203f9da1ea5862642689017b81e69",
     "canonical_original_commit": "b1ad828db63243a62941cc7416fe970710ffc654",
     "original_ledger_blob": "e4de9bd123cb27b6aa89fdc5f597a5df0b913d74",
     "original_assessment_path": "history/map_1_0_0/assessment.json",
     "old_to_new": {
-      "B08": [
-        "B08.1",
-        "B08.2",
-        "B08.3",
-        "B08.4",
-        "B08.5"
+      "B08.2": [
+        "B08.2.1",
+        "B08.2.2"
       ]
     },
     "preserved_original_milestones": 75,
     "preserved_original_route_records": 225,
-    "atomic_gate_count": 79,
+    "atomic_gate_count": 80,
     "category_budgets_unchanged": true,
     "original_route_scores": {
       "native_original": 25,
@@ -202,29 +199,57 @@
       "native_corners": 0,
       "wilson_majorana": 0
     },
-    "accounting_change_reason": "The requested decimal assessment is implemented by a new, total-preserving five-part B08 partition. The initial Wilson 201/5 = 40.2 is revised accounting for the already proved complete finite-regulator physical condition/response. It is not a new 0.2 mathematical advance, not a conversion of the separate 37/100 operational coverage map, and not completion of original B08.",
-    "review_status": "accepted",
-    "review_evidence": [
-      {
-        "source": "b488e320a1a0b61d99ebbba9f1a5845a1796a245:n1/research/cliff40_20261126/15/b08_finite_response/signal/reviews/scoring_scope_review.md",
-        "sections": "Decision and scope of independence; sections 1-5",
-        "scope": "Distinct scientific scope review accepts the corrected five-part conjunction, original controlled-residual physical limit, bounded Wilson B08.1 evidence and unchanged native assessments. Original B08 and the four remaining Wilson parts stay unclosed."
+    "accounting_change_reason": "This proposed map refines only the previously uncredited B08.2 fifth into two atomic tenths, preserving every old scientific acceptance and all aggregate records. Reassessing the old evidence alone gives exactly 25/26/40.2, so the subdivision earns zero points. A later 0.1 increase would require the new original running-domain theorem and a distinct scope review at actual immutable pins; it cannot come from recrediting old polynomiality or fixed-period weak-coupling nonvanishing. No new atom is complete in this proposal; original B08 and its actual critical-domain conditioning remain open.",
+    "review_status": "pending",
+    "review_evidence": [],
+    "publication_condition": "Pending distinct review of the complete new domain theorem, this exact two-part conjunction and recursive exact accounting. New credit may be assigned only with actual immutable proof and separate scope-review evidence. No future commit or accepted score is presumed.",
+    "previous_assessment_commit": "c06169ed17ecb7d848de81da17679a9935239094",
+    "previous_ledger_blob": "96e842a10d61d49bfd4afbf0053baa0eb655fbe2",
+    "previous_assessment_blob": "2a6eacb1dc0dfa3342c822e8299da2c5d8d4ebfd",
+    "previous_assessment_path": "history/map_1_1_0/assessment.json",
+    "preserved_prior_part_records": 5,
+    "preserved_prior_part_route_records": 15,
+    "previous_route_scores_rational": {
+      "native_original": {
+        "numerator": 25,
+        "denominator": 1
       },
-      {
-        "source": "b488e320a1a0b61d99ebbba9f1a5845a1796a245:n1/research/cliff40_20261126/15/b08_finite_response/reviews/scoring_implementation_review.md",
-        "sections": "Decision; sections 1-4",
-        "scope": "Distinct coordinating-agent review accepts the bounded scientific refinement and independently reviewed/replayed exact-rational implementation, original-record preservation and retrospective accounting interpretation. It authorizes only actual review-pin metadata finalization and regeneration."
+      "native_corners": {
+        "numerator": 26,
+        "denominator": 1
+      },
+      "wilson_majorana": {
+        "numerator": 201,
+        "denominator": 5
       }
-    ],
-    "publication_condition": "Satisfied by the distinct scientific scope and exact-accounting implementation reviews pinned at b488e320a1a0b61d99ebbba9f1a5845a1796a245. This finalization adds actual review evidence and publication labels only; no scientific acceptance condition, completion status or weight changes.",
-    "metadata_finalization": {
-      "reviewed_candidate_ledger_sha256": "036814ce6a37ba8bde4ca031f7cccca139560a7e3fca2e9352b82a4bc57252a7",
-      "proof_and_review_commit": "b488e320a1a0b61d99ebbba9f1a5845a1796a245",
-      "proof_and_review_tree": "afaab7263993a21c2693b82c4fe2eba38fdf0e25",
-      "change_kind": "metadata_only_after_distinct_reviews",
-      "scientific_criteria_and_statuses_unchanged": true,
-      "original_650_evidence_records_unchanged": true,
-      "candidate_653_evidence_records_unchanged": true
+    },
+    "no_new_proof_route_scores_rational": {
+      "native_original": {
+        "numerator": 25,
+        "denominator": 1
+      },
+      "native_corners": {
+        "numerator": 26,
+        "denominator": 1
+      },
+      "wilson_majorana": {
+        "numerator": 201,
+        "denominator": 5
+      }
+    },
+    "proposed_if_new_theorem_accepted_increment_rational": {
+      "native_original": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "native_corners": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "wilson_majorana": {
+        "numerator": 1,
+        "denominator": 10
+      }
     }
   },
   "refined_milestones": {
@@ -280,6 +305,83 @@
           "native_original": "partial",
           "native_corners": "partial",
           "wilson_majorana": "partial"
+        }
+      },
+      "atomic_part_route_statuses": {
+        "B08.1": {
+          "native_original": "partial",
+          "native_corners": "partial",
+          "wilson_majorana": "complete"
+        },
+        "B08.2.1": {
+          "native_original": "partial",
+          "native_corners": "partial",
+          "wilson_majorana": "partial"
+        },
+        "B08.2.2": {
+          "native_original": "partial",
+          "native_corners": "partial",
+          "wilson_majorana": "partial"
+        },
+        "B08.3": {
+          "native_original": "open",
+          "native_corners": "open",
+          "wilson_majorana": "partial"
+        },
+        "B08.4": {
+          "native_original": "open",
+          "native_corners": "open",
+          "wilson_majorana": "open"
+        },
+        "B08.5": {
+          "native_original": "partial",
+          "native_corners": "partial",
+          "wilson_majorana": "partial"
+        }
+      },
+      "nested_refinements": {
+        "B08.2": {
+          "unchanged_parent_weight_rational": {
+            "numerator": 1,
+            "denominator": 5
+          },
+          "credit_divisor": 10,
+          "parent_route_statuses": {
+            "native_original": "partial",
+            "native_corners": "partial",
+            "wilson_majorana": "partial"
+          },
+          "route_credit": {
+            "native_original": 0,
+            "native_corners": 0,
+            "wilson_majorana": 0
+          },
+          "route_credit_rational": {
+            "native_original": {
+              "numerator": 0,
+              "denominator": 1
+            },
+            "native_corners": {
+              "numerator": 0,
+              "denominator": 1
+            },
+            "wilson_majorana": {
+              "numerator": 0,
+              "denominator": 1
+            }
+          },
+          "part_route_statuses": {
+            "B08.2.1": {
+              "native_original": "partial",
+              "native_corners": "partial",
+              "wilson_majorana": "partial"
+            },
+            "B08.2.2": {
+              "native_original": "partial",
+              "native_corners": "partial",
+              "wilson_majorana": "partial"
+            }
+          }
         }
       }
     }

@@ -1,0 +1,339 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/b08_force_signal",
+  "human_operator": "Li Botao",
+  "date": "2026-11-27",
+  "timezone": "America/Los_Angeles",
+  "scientific_parent": "ed2bcc35a92203f9da1ea5862642689017b81e69",
+  "decision": "Accept bounded final integration and coordination display; original B08 remains open; no mathematical credit assigned by this review.",
+  "independence": "Reviewer authored the signal theorem, reviewed the separate domain theorem and scoring scope earlier, and did not author the final integration or coordination display. Signal mathematics relies on root distinct review; full response acceptance relies on transport distinct review.",
+  "scope": "Analytic summary and hypothesis comparison, exact accounting interpretation, publication-link check, reproduction static inspection and independent eight-test coordination replay. No aggregate science replay or final publication receipt is claimed.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 11347,
+      "sha256": "fa480fa88812d64036d35a5af0f65c6e4490939a7a39c518641379575720d136",
+      "git_blob": "b3325d411c9df67b56a04ed6c578ded9d67440a1"
+    },
+    {
+      "path": "WORK_PACKET.md",
+      "bytes": 4641,
+      "sha256": "a7fd5ec355483f3f6e09a5effd7739c8dca164bb76892a643355602176139299",
+      "git_blob": "99e6bd514455afbe40d9cd9129513198a0a4f321"
+    },
+    {
+      "path": "reproduce.py",
+      "bytes": 1669,
+      "sha256": "a046ceb48ae05fcec19a2ee4192bc65311afd3975b23058d4bb15bba02f3c5f6",
+      "git_blob": "ee94084855de0f97681ca701bc5787b5f77b3a1c"
+    },
+    {
+      "path": "domain/original_ward_running_domains.md",
+      "bytes": 16519,
+      "sha256": "47e33f068067932de9860ce8d143e4ebbbb8987b3070fc57e64cb389355363ec",
+      "git_blob": "626d2445972c01ab453408c283616ad4609cd0c2"
+    },
+    {
+      "path": "domain/verify_original_ward_running_domains.py",
+      "bytes": 12367,
+      "sha256": "6a55235323afff050b7c6e4dfdfa407c9d92ba78ae6f4ae5d1366c76354fd24e",
+      "git_blob": "cb4bedc6c33344d3841f55d428ddf957b48bd887"
+    },
+    {
+      "path": "domain/original_ward_running_domains_certificate.json",
+      "bytes": 30553,
+      "sha256": "0b1566df7c3cd184fcc96fed684f2d6376f0ef66632f325310be75821b69202d",
+      "git_blob": "528a1201fe55ac14013c1f2bae921f42cc3ddeed"
+    },
+    {
+      "path": "domain/source_registry.json",
+      "bytes": 4846,
+      "sha256": "db9b1e5e19c7da2bf09e8eb55a2813c2c088737ecf955f99f7a04101aaa6255e",
+      "git_blob": "10bb8606ed938d5a80a43033de423330d9faa89d"
+    },
+    {
+      "path": "signal/full_physical_chi_faithfulness.md",
+      "bytes": 16185,
+      "sha256": "e3b314c69a94f438107aa726cf397376010fc1cad520c7f49825f6e467a03c17",
+      "git_blob": "ee95a1b141c71ea87b3517a13e53c56088ebb60c"
+    },
+    {
+      "path": "signal/verify_full_physical_chi_faithfulness.py",
+      "bytes": 12409,
+      "sha256": "56e01db751811cd2d4e0296715cab165411de5a57f8745782b72fa5d9ea3dd32",
+      "git_blob": "fc4f2cd3d3df073f7951cf06706e51078a5fdc38"
+    },
+    {
+      "path": "signal/full_physical_chi_faithfulness_certificate.json",
+      "bytes": 9262,
+      "sha256": "062ed04a1e067b5d9fa48a4545d40a8cfdd6ad9580c8d637fe5eeaf7b24c4a43",
+      "git_blob": "ee8988a913fad900ce1a88246c6e89f11f64f0b5"
+    },
+    {
+      "path": "signal/source_registry.json",
+      "bytes": 4515,
+      "sha256": "b61eb750719f353adf6c50db9df416c7f74885b86f331d9e86821d659af92400",
+      "git_blob": "ffb3a24e0fe439cab7b90c8914a56223f9b480af"
+    },
+    {
+      "path": "response/polynomial_full_current_response.md",
+      "bytes": 25730,
+      "sha256": "acd1864c37695048a1fb5bde78cb8810b98f31a8a1c46aa3d080da81a05feb60",
+      "git_blob": "30eacc3a0a63b289689f6081e673376358205ea8"
+    },
+    {
+      "path": "response/verify_polynomial_full_current_response.py",
+      "bytes": 18304,
+      "sha256": "310d674f6b8ce445ab46676827ff5066d129f12d9bad33cb0b748ded21fd498a",
+      "git_blob": "e97ddb131ab50ee118424ea8352537bf883f8959"
+    },
+    {
+      "path": "response/polynomial_full_current_response_certificate.json",
+      "bytes": 2456,
+      "sha256": "53ecf0306ed0bd65773cf88c58285583463dbcb2cd78c37584a74a6f0cca99cc",
+      "git_blob": "75b77e0348b51999f50cf3212048ddbd40a656ac"
+    },
+    {
+      "path": "response/source_registry.json",
+      "bytes": 4749,
+      "sha256": "c745d346f8096ba7e6daa780a3254dc45ffd1e9aec58b3cdd37db8133d14064d",
+      "git_blob": "4675e06be6f6669644657c66ed330cfa5edd28cb"
+    },
+    {
+      "path": "response/author_receipt.json",
+      "bytes": 2794,
+      "sha256": "99fc06e7bdec402425d1a912e5bef06a199c4a28d2904c0245e100151542f493",
+      "git_blob": "54f71c2a2025174863c64e43184a4dfdbab93373"
+    },
+    {
+      "path": "reviews/signal_review.md",
+      "bytes": 5766,
+      "sha256": "8598c064050a283b6770c80899a9471bbe2882b63ed610b1d2b97a64f47b24db",
+      "git_blob": "02778a2cc6d36a9f8b68ff16278a35e743629c4f"
+    },
+    {
+      "path": "reviews/signal_review_snapshot.json",
+      "bytes": 1309,
+      "sha256": "3896dcf55959eaf7eb34da0113f82f5271b54bedaa934132d7bce30b963f7ce3",
+      "git_blob": "0d6420e309142627481488c9dfeff1c6806d2a9b"
+    },
+    {
+      "path": "response/reviews/polynomial_response_review.md",
+      "bytes": 13229,
+      "sha256": "dd8c79ac94e4fc59394d1fb0e0469ff9779b3d8838678de0c69af7b12656ff20",
+      "git_blob": "b931f69b3879073f2670410d4560fd2a8cdb15c6"
+    },
+    {
+      "path": "response/reviews/polynomial_response_review_snapshot.json",
+      "bytes": 10664,
+      "sha256": "83a73685022bc807f965dbc1f2570a6ffe888a1ebe9bc150ae547766f4937be6",
+      "git_blob": "96d6f45df0da1178672399d6c94e8f9b84b8bc35"
+    },
+    {
+      "path": "reviews/response_replay_receipt.json",
+      "bytes": 1214,
+      "sha256": "292fba513f18188653007ac5e977252d0a4375797c4962328b17ca767b3cb8a4",
+      "git_blob": "18c09a8761f2984ea4cfa9f276db39dad124a572"
+    },
+    {
+      "path": "signal/reviews/running_domain_review.md",
+      "bytes": 9184,
+      "sha256": "adfe980f04f5ae2c86e0edb2416027be89eea817735ee8bbee8c42de71068ba4",
+      "git_blob": "bab26f23de4ef93698c643c4fae920f3c44e60bd"
+    },
+    {
+      "path": "signal/reviews/running_domain_review_snapshot.json",
+      "bytes": 6827,
+      "sha256": "a944947f57bd4298fefe779ee98fd8fb531f3d2246a6f2a6dc0298edfb5d4e34",
+      "git_blob": "104334cb2e9d1515a83de31222c93714b16476bf"
+    },
+    {
+      "path": "signal/reviews/scoring_scope_review.md",
+      "bytes": 10435,
+      "sha256": "f3f05b558944e212abbf6187bd14045fda3916fcfd0e2f0e8c53c50aa021f495",
+      "git_blob": "c4242302c669fe3908b97d2fc23ea5dde996c43a"
+    },
+    {
+      "path": "signal/reviews/scoring_scope_review_snapshot.json",
+      "bytes": 4372,
+      "sha256": "ab44cde8593a168e72196815f02e6598affb527d266d301e84ffd9cf0b593939",
+      "git_blob": "b879413da41435298f409e894675e3b3e0cae795"
+    },
+    {
+      "path": "reviews/scoring_implementation_review.md",
+      "bytes": 5483,
+      "sha256": "244a9b0915ae43f2d06456b9f78908039eb5fcd358f3fea348b15ea73ea8d738",
+      "git_blob": "f4c5813baa6d381604b9e2e82d8536e19e63c7cd"
+    },
+    {
+      "path": "reviews/scoring_implementation_snapshot.json",
+      "bytes": 1584,
+      "sha256": "3ba4136133f74c4adc22decda19cafa017970b0e50ec79647673578807307749",
+      "git_blob": "e99aab98a79ae0ef3ebf58b0e21c250652d8221b"
+    },
+    {
+      "path": "scope/scoring_proposal_inventory.json",
+      "bytes": 12178,
+      "sha256": "4f9ac0178e7bc0d116bbfad0303b49ef40de717555b27ac622f894f4825c7b14",
+      "git_blob": "4e8b2bcf5518964aedc63d6a75ba88134abb97a8"
+    },
+    {
+      "path": "signal/reviews/integration_review.md",
+      "bytes": 11904,
+      "sha256": "c80117e832c9ba257772e85793cc11ecb38221074586f6dcd3f25bd75c9913e7",
+      "git_blob": "a263e75b7d4a357b50fe78bfd4384013019165e3"
+    }
+  ],
+  "unpublished_working_objects": [
+    {
+      "path": "coordination-work/coordination/manage.py",
+      "bytes": 31364,
+      "sha256": "27987433970f7f9936fd1ce026e04e8cc14de56021b209f51fb2189c1695ea7d",
+      "git_blob": "45b554956385f27bef1ac077795a9b2cbd574af7",
+      "publication_note": "Later coordination commit installs this at coordination/manage.py; the working mirror is excluded from science packet."
+    },
+    {
+      "path": "coordination-work/coordination/test_fractional_assessment.py",
+      "bytes": 10360,
+      "sha256": "1de15c80266487733384f180c7ccfb7741610467eeca013d8051722521091a89",
+      "git_blob": "73b40a9848c7e1a9fcc5a3dbf8079f59b2af3f1a",
+      "publication_note": "Later coordination commit installs this at coordination/test_fractional_assessment.py; synthetic tests assign no scientific credit."
+    },
+    {
+      "path": "scoring-work/n1/milestones/ledger.json",
+      "bytes": 1245883,
+      "sha256": "7a34848d2f1b9c8c9a2d4e66aae24966709fc878d03e0d28d8610d3e33ce2923",
+      "git_blob": "3b9933a551d879acd7e1b510ebc770e91c519b4f",
+      "publication_note": "Exact pending proposal installed at n1/milestones/ledger.json in science commit; still 40.2."
+    },
+    {
+      "path": "scoring-work/n1/milestones/B08_refinement_1_2.md",
+      "bytes": 12652,
+      "sha256": "d309adeb41db9746817890826e481861021c10cf37a15c577bddc7a982626eef",
+      "git_blob": "38b4db594423e0042d689122c62f0162f7a7e717",
+      "publication_note": "Exact pending refinement installed at canonical milestone path in science commit."
+    },
+    {
+      "path": "scoring-work/n1/milestones/assessment.json",
+      "bytes": 10884,
+      "sha256": "5aa380d13373288ee2a95dae6916206b12d28821efe2278238d571ec928f9b5c",
+      "git_blob": "f56773e1e6e68cde95b097a780e3d6b3f479ff75",
+      "publication_note": "Pending proposed map 1.2 assessment; no completed new leaf."
+    }
+  ],
+  "publication_plan_inspected": {
+    "path": "submission40p3/prepare_science.py",
+    "bytes": 4052,
+    "sha256": "748326f9f7703f58b55c997bc64eb4080177a931c1064b79c55c30249f98f906",
+    "git_blob": "547e575d68bdfe916a09c052db2629f2cb40538f"
+  },
+  "verification": {
+    "reproduce_static_parse": "PASS; no checker executed through this entry point in this integration review.",
+    "candidate_inventory": {
+      "files": 42,
+      "byte_counts_sha256_git_blobs": "all exact"
+    },
+    "readme_relative_links": [
+      {
+        "target": "../../../../milestones/assessment.json",
+        "resolved_repository_path": "n1/milestones/assessment.json",
+        "scope": "canonical frozen candidate published in same science commit",
+        "exists": true
+      },
+      {
+        "target": "../../../../milestones/B08_refinement_1_2.md",
+        "resolved_repository_path": "n1/milestones/B08_refinement_1_2.md",
+        "scope": "canonical frozen candidate published in same science commit",
+        "exists": true
+      },
+      {
+        "target": "scope/scoring_proposal_inventory.json",
+        "resolved_repository_path": "n1/research/cliff40_20261126/15/b08_running_domain/scope/scoring_proposal_inventory.json",
+        "scope": "published packet",
+        "exists": true
+      },
+      {
+        "target": "domain/original_ward_running_domains.md",
+        "resolved_repository_path": "n1/research/cliff40_20261126/15/b08_running_domain/domain/original_ward_running_domains.md",
+        "scope": "published packet",
+        "exists": true
+      },
+      {
+        "target": "signal/full_physical_chi_faithfulness.md",
+        "resolved_repository_path": "n1/research/cliff40_20261126/15/b08_running_domain/signal/full_physical_chi_faithfulness.md",
+        "scope": "published packet",
+        "exists": true
+      },
+      {
+        "target": "response/polynomial_full_current_response.md",
+        "resolved_repository_path": "n1/research/cliff40_20261126/15/b08_running_domain/response/polynomial_full_current_response.md",
+        "scope": "published packet",
+        "exists": true
+      },
+      {
+        "target": "signal/reviews/running_domain_review.md",
+        "resolved_repository_path": "n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/running_domain_review.md",
+        "scope": "published packet",
+        "exists": true
+      },
+      {
+        "target": "reviews/signal_review.md",
+        "resolved_repository_path": "n1/research/cliff40_20261126/15/b08_running_domain/reviews/signal_review.md",
+        "scope": "published packet",
+        "exists": true
+      },
+      {
+        "target": "response/reviews/polynomial_response_review.md",
+        "resolved_repository_path": "n1/research/cliff40_20261126/15/b08_running_domain/response/reviews/polynomial_response_review.md",
+        "scope": "published packet",
+        "exists": true
+      },
+      {
+        "target": "signal/reviews/scoring_scope_review.md",
+        "resolved_repository_path": "n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/scoring_scope_review.md",
+        "scope": "published packet",
+        "exists": true
+      },
+      {
+        "target": "reviews/scoring_implementation_review.md",
+        "resolved_repository_path": "n1/research/cliff40_20261126/15/b08_running_domain/reviews/scoring_implementation_review.md",
+        "scope": "published packet",
+        "exists": true
+      },
+      {
+        "target": "signal/reviews/integration_review.md",
+        "resolved_repository_path": "n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/integration_review.md",
+        "scope": "published packet",
+        "exists": true
+      },
+      {
+        "target": "history/PR166_input_description.json",
+        "resolved_repository_path": "n1/research/cliff40_20261126/15/b08_running_domain/history/PR166_input_description.json",
+        "scope": "published packet",
+        "exists": true
+      }
+    ],
+    "coordination_replay": {
+      "working_directory": "/workspace/scratch/ce0394b0c606/b08-next40p3/coordination-work",
+      "command": "python3 -I -B coordination/test_fractional_assessment.py",
+      "exit_code": 0,
+      "tests": 8,
+      "result": "Ran 8 tests in 0.036s; OK",
+      "cases": [
+        "copied blob and decoded object mismatch rejection",
+        "exact decimal scores and retrospective note",
+        "float boolean and nonterminating score rejection",
+        "mismatched rational and atomic metadata rejection",
+        "original pinned render byte identity",
+        "fraction-preserving JSON read",
+        "original/previous/new credit distinction",
+        "missing/inconsistent successive metadata rejection"
+      ]
+    },
+    "scientific_replays": "Existing distinct receipts checked for 533 domain, 46 signal, 163521 response declared exact checks; not rerun for integration.",
+    "issue_resolutions": [
+      "README requirements now explicitly include NumPy and SymPy.",
+      "Canonical refinement link verified against actual same-commit publication of frozen candidate; no link change needed."
+    ]
+  },
+  "publication_boundary": "Final manifest, actual immutable proof/review commit, canonical accepted assessment and exact coordination copy remain root publication steps. No future commit or self-independent mathematical acceptance is asserted."
+}

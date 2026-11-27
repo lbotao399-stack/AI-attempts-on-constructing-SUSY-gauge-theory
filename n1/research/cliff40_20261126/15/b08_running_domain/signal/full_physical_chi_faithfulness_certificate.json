@@ -1,0 +1,188 @@
+{
+  "analytic_scope": "Full-Haar and Gauss-section faithfulness is proved in the note; finite fixtures certify only their stated algebra.",
+  "author": "ChatGPT GPT-6 Astra Pro /root/b08_force_signal",
+  "complete_source_fixture": {
+    "Fock_states": 64,
+    "Majorana_rows": 12,
+    "complete_source_Gram_determinant": "31906652506714045736153716598008748246288004905720715875315687426553594234225908102370740102301497938797261546757608696723093160946669793102953820002804449848646834946105445085840302440127231095720517829313699161704285717767248926417601/1476798199859536070366219264725067298495757623898881012538973090015371002751950911186370715360737335034176233796701815534595866624000000000000000000000000000000",
+    "complex_modes": 6,
+    "four_spinor_squared_norms": [
+      "11333554440066358181/26336378880000",
+      "18101217949400733479/31213486080000",
+      "18101217949400733479/31213486080000",
+      "11333554440066358181/26336378880000"
+    ],
+    "full_spinor_symbol_Gram_determinant": "1683443451530186122981362625244698510235192198302200357816006551829481729969/27030660961367442553974103091242755686400000000000000",
+    "scope": "A complete rational auxiliary source-map check; not a Wilson gauge integral."
+  },
+  "excluded_claims": [
+    "strict physical Wronskian",
+    "nonzero mixed Ward determinant",
+    "uniform physical signal margin",
+    "completion of original B08"
+  ],
+  "full_thermal_orientation_algebra": {
+    "dropped_orientation_readout": "0",
+    "saturated_Lorentz_square": "b^2",
+    "saturated_readout": "b/q"
+  },
+  "gauge_and_spinor_algebra": {
+    "color_directions": 3,
+    "common_SU2_stabilizer": [
+      "+I2",
+      "-I2"
+    ],
+    "full_spinor_symbol_adjoint_square": "I4/2",
+    "future_and_past_orientations": 4,
+    "origin_derivatives_color_3": [
+      "1/2",
+      "-1/2",
+      "0"
+    ]
+  },
+  "named_exact_checks": [
+    "exact source bytes: sources/physical_flux_current.md",
+    "exact source bytes: sources/physical_current_review.md",
+    "exact source bytes: sources/temporal_clover_sources.md",
+    "exact source bytes: sources/wilson_source_compatibility.md",
+    "exact source bytes: sources/source_transfer_theorem.md",
+    "exact source bytes: sources/current_and_ward.md",
+    "exact source bytes: sources/signed_mass_transfer_boundary.md",
+    "exact source bytes: sources/physical_current_discrete_wronskian.md",
+    "exact source bytes: sources/strictness_attempt.md",
+    "exact source bytes: sources/compact_ward_root.md",
+    "exact source bytes: sources/physical_current_two_time_bound.md",
+    "complete four-spinor Clifford relations",
+    "all four based temporal signs, color 1",
+    "complete four-leaf derivative, color 1",
+    "wrong past sign is detected, color 1",
+    "all four based temporal signs, color 2",
+    "complete four-leaf derivative, color 2",
+    "wrong past sign is detected, color 2",
+    "all four based temporal signs, color 3",
+    "complete four-leaf derivative, color 3",
+    "wrong past sign is detected, color 3",
+    "complete SU2 witness holonomy 1",
+    "complete SU2 witness holonomy 2",
+    "all three outgoing plaquette derivatives",
+    "all three inverse-edge plaquette derivatives",
+    "gauge-invariant scalar loop cancellation",
+    "complete spinor symbol squared norm",
+    "every original spinor symbol row is nonzero",
+    "two complete holonomies force scalar commutant",
+    "scalar SU2 commutant condition",
+    "two-sided differential commutator with noncommuting coefficients",
+    "omitting either electric half loses the exact factor two",
+    "coefficient derivative was retained in the complete expression",
+    "complete six-mode canonical anticommutators",
+    "complete pairing has all six modes and three colors",
+    "complete six-mode pairing nilpotence",
+    "complete pairing exponential has its exact inverse",
+    "all 64 complete middle-density weights are positive",
+    "complete density is Hermitian",
+    "all 12 original Majorana rows are independent on all 64 states",
+    "complete physical-symbol fixture has all four nonzero output rows",
+    "full four-spinor source symbol remains independent after pairing",
+    "both thermal orientations retain a strictly positive smaller readout",
+    "full saturated thermal Lorentz square",
+    "dropping the reverse orientation destroys strict readout positivity",
+    "zero-energy occupied current also has positive c2"
+  ],
+  "number_of_named_exact_checks": 46,
+  "scientific_parent": "ed2bcc35a92203f9da1ea5862642689017b81e69",
+  "source_registry": {
+    "author": "ChatGPT GPT-6 Astra Pro /root/b08_force_signal",
+    "human_operator": "Li Botao",
+    "scientific_parent": "ed2bcc35a92203f9da1ea5862642689017b81e69",
+    "sources": [
+      {
+        "bytes": 44905,
+        "commit": "f9f766ed7f5649b8df767512e0050915d6aaf50a",
+        "file": "sources/physical_flux_current.md",
+        "git_blob": "c2a84bc917f15cd111be9e6de3195f445fdcfe12",
+        "repository_path": "n1/research/wilson_physical_flux_current/README.md",
+        "sha256": "c487ec638d2bc6473ea87fdb9e15e2dc883326c40e09b5a99c4b91c2003a0c60"
+      },
+      {
+        "bytes": 20969,
+        "commit": "f9f766ed7f5649b8df767512e0050915d6aaf50a",
+        "file": "sources/physical_current_review.md",
+        "git_blob": "a9f846c6c9024805c4ebe89c2d0fe30ca42f233d",
+        "repository_path": "n1/research/wilson_physical_flux_current/current_review.md",
+        "sha256": "4b5a941cc7548e8b244b2679e7d980d17f0ef4074dd65ede4ad51128a52b771e"
+      },
+      {
+        "bytes": 33346,
+        "commit": "f9f766ed7f5649b8df767512e0050915d6aaf50a",
+        "file": "sources/temporal_clover_sources.md",
+        "git_blob": "3b7dba0c5327349111559c0e0d488c220c8fbc9e",
+        "repository_path": "n1/research/wilson_temporal_clover_sources/README.md",
+        "sha256": "d1f5754830c44d2dc03b129f874c2871f2040cc3f09d27835c090d4334e1b32c"
+      },
+      {
+        "bytes": 20571,
+        "commit": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+        "file": "sources/wilson_source_compatibility.md",
+        "git_blob": "50b42ec89ef245ab6de16727ec9f6831679ddab8",
+        "repository_path": "n1/research/stage35_followup_20261124/sources/wilson_source_compatibility.md",
+        "sha256": "7f19453568c437c36a0aaac38290764ddd7e4c3f5772f10f05c30b27b151ae7a"
+      },
+      {
+        "bytes": 23939,
+        "commit": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+        "file": "sources/source_transfer_theorem.md",
+        "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+        "repository_path": "n1/research/cliff40_20261126/15/b08_signal/determinant/sources/source_transfer_theorem.md",
+        "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+      },
+      {
+        "bytes": 17273,
+        "commit": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+        "file": "sources/current_and_ward.md",
+        "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+        "repository_path": "n1/research/cliff40_20261126/15/b08_signal/determinant/sources/current_and_ward.md",
+        "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+      },
+      {
+        "bytes": 8495,
+        "commit": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+        "file": "sources/signed_mass_transfer_boundary.md",
+        "git_blob": "5505e61ed4326ebadd3e537e5408bbbfdee324da",
+        "repository_path": "n1/research/stage35_followup_20261124/sources/signed_mass_transfer_boundary.md",
+        "sha256": "4c9edde331c89a889dc235e0963b2a290614afae04bac08ee0ce5c687c359a0b"
+      },
+      {
+        "bytes": 17900,
+        "commit": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+        "file": "sources/physical_current_discrete_wronskian.md",
+        "git_blob": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+        "repository_path": "n1/research/cliff40_20261126/15/b08_signal/determinant/physical_current_discrete_wronskian.md",
+        "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528"
+      },
+      {
+        "bytes": 5871,
+        "commit": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+        "file": "sources/strictness_attempt.md",
+        "git_blob": "58a611663e0aef125dfcf72f80cb6bd404e9ffbb",
+        "repository_path": "n1/research/cliff40_20261126/15/b08_signal/determinant/strictness_attempt.md",
+        "sha256": "d8a3c154fc2dd97a4f05f3637ee7db9b2e5580a33dcc3db13f836e8750d16081"
+      },
+      {
+        "bytes": 29345,
+        "commit": "43e9be571916c970549ea327bff3f362dd98b2b1",
+        "file": "sources/compact_ward_root.md",
+        "git_blob": "8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5",
+        "repository_path": "n1/research/wilson_compact_ward_root/README.md",
+        "sha256": "30c660d449399a152378a47e540893f78cef1e4fcf55fe7f5ec86e0edd699e62"
+      },
+      {
+        "bytes": 15518,
+        "commit": "b488e320a1a0b61d99ebbba9f1a5845a1796a245",
+        "file": "sources/physical_current_two_time_bound.md",
+        "git_blob": "7c9295241c1d17c75791f9d1cacf8eaf2e4f1109",
+        "repository_path": "n1/research/cliff40_20261126/15/b08_finite_response/signal/physical_current_two_time_bound.md",
+        "sha256": "6d964b992f4dbf152d2c28525bb596d714b7c7a8c4d456097434d232b816d445"
+      }
+    ]
+  }
+}

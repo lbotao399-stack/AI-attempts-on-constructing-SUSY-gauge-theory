@@ -1,0 +1,95 @@
+{
+  "scope": "Scope and source audit before new theorem acceptance",
+  "files": [
+    {
+      "file": "WORK_PACKET.md",
+      "bytes": 2195,
+      "sha256": "101ba3db78f5bd807b64ccb1bcb0bd54c12bb181635a839acf368e30181449ec"
+    },
+    {
+      "file": "issue149_read_receipt.json",
+      "bytes": 18532,
+      "sha256": "da767adebea8f42c497bdb7633942db3a6aa293055fa0d6484ffa580a7fde9ea"
+    },
+    {
+      "file": "scope_audit.md",
+      "bytes": 14499,
+      "sha256": "60256cd93a5aa70a81a512579640756c8949ba01e13350aa053911e7bbb45f66"
+    },
+    {
+      "file": "source_registry.json",
+      "bytes": 5660,
+      "sha256": "24e69d134de851540ee2b507713c88e54a653d239339889036d126791a3b1155"
+    },
+    {
+      "file": "sources/AGENTS.md",
+      "bytes": 4245,
+      "sha256": "4544f09295f8b96f58993c9e2569111b55ee20ae84eb92cad6c024106b818e95"
+    },
+    {
+      "file": "sources/N1AGENTS.md",
+      "bytes": 2605,
+      "sha256": "70861fffc481c9ec5d34b57e9c88fc104ea01758cc621043b66a16cb5b3151ba"
+    },
+    {
+      "file": "sources/briefing.md",
+      "bytes": 54562,
+      "sha256": "542a70688f4a25ef61f52969832c10f5f28ee1337fcc3d5c576821024ab494cb"
+    },
+    {
+      "file": "sources/compact_ward_root.md",
+      "bytes": 29345,
+      "sha256": "30c660d449399a152378a47e540893f78cef1e4fcf55fe7f5ec86e0edd699e62"
+    },
+    {
+      "file": "sources/contributing.md",
+      "bytes": 8054,
+      "sha256": "e64154ec5f6d53e4387271ead903859a9336aac26e38f9f8d46318c3a51271b7"
+    },
+    {
+      "file": "sources/coordination.md",
+      "bytes": 25666,
+      "sha256": "4106032a5bbadcffb876056e9f98116b1981d00d39cabf87f9a4d63b9d283d03"
+    },
+    {
+      "file": "sources/current_ledger.json",
+      "bytes": 1226107,
+      "sha256": "586db5d0ee521c94630c5b0350fde44ee489a16ef918a5ba126d5571741f259c"
+    },
+    {
+      "file": "sources/mass_mark_bounds.md",
+      "bytes": 11087,
+      "sha256": "82d9a3fd43f5b66bb167e147f6bbe08fee37309909e790ebd0ead6d3cb6f0391"
+    },
+    {
+      "file": "sources/physical_flux_current.md",
+      "bytes": 44905,
+      "sha256": "c487ec638d2bc6473ea87fdb9e15e2dc883326c40e09b5a99c4b91c2003a0c60"
+    },
+    {
+      "file": "sources/physical_flux_review.md",
+      "bytes": 20969,
+      "sha256": "4b5a941cc7548e8b244b2679e7d980d17f0ef4074dd65ede4ad51128a52b771e"
+    },
+    {
+      "file": "sources/pr75_updated.md",
+      "bytes": 15791,
+      "sha256": "4a4ef4451d67302acd0459a3a5a7083e6d8e35c72a7d69c22b1edf696b361f38"
+    },
+    {
+      "file": "sources/signal_registry.json",
+      "bytes": 3073,
+      "sha256": "fb62c787992a6054f64a3bc6145bc8a6ef4808a2593dc07aa56b754f71429c93"
+    },
+    {
+      "file": "sources/strictness_registry.json",
+      "bytes": 769,
+      "sha256": "c61c3f6feec00de3f9dbd6d76000abd51f9e13e608347f4496172199baa51a65"
+    },
+    {
+      "file": "sources/workflow.md",
+      "bytes": 10297,
+      "sha256": "142bf6ab03c2e4cbbe399995c33988ce52261cc02ee2c0109a2f44060bc99b66"
+    }
+  ]
+}

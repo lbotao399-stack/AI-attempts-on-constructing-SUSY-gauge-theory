@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exact accounting controls for the proposed nested B08 refinement.
+"""Regression controls for frozen map 1.1 under the current manager.
 
 Changed statuses below are synthetic bookkeeping fixtures. They assert no
 scientific closure and never modify the ledger or its evidence files.
@@ -20,7 +20,7 @@ spec.loader.exec_module(manager)
 
 
 def ledger():
-    return json.loads((HERE / 'ledger.json').read_text(), parse_float=Fraction)
+    return json.loads((HERE / 'history/map_1_1_0/ledger.json').read_text(), parse_float=Fraction)
 
 
 def parent():

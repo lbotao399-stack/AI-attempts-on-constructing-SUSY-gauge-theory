@@ -1,16 +1,16 @@
 # N=1 SU(2): a revisable 100-point construction map
 
-**75 concrete milestones · 100 points · version 1.1.0 · assessed 2026-11-26.**
+**75 concrete milestones · 100 points · version 1.2.0 · assessed 2026-11-26.**
 
-**Versioned B08 refinement; assessment state: reviewed.**
+**Versioned B08.2 refinement; assessment state: proposed.**
 
-The requested decimal assessment is implemented by a new, total-preserving five-part B08 partition. The initial Wilson 201/5 = 40.2 is revised accounting for the already proved complete finite-regulator physical condition/response. It is not a new 0.2 mathematical advance, not a conversion of the separate 37/100 operational coverage map, and not completion of original B08.
+This proposed map refines only the previously uncredited B08.2 fifth into two atomic tenths, preserving every old scientific acceptance and all aggregate records. Reassessing the old evidence alone gives exactly 25/26/40.2, so the subdivision earns zero points. A later 0.1 increase would require the new original running-domain theorem and a distinct scope review at actual immutable pins; it cannot come from recrediting old polynomiality or fixed-period weak-coupling nonvanishing. No new atom is complete in this proposal; original B08 and its actual critical-domain conditioning remain open.
 
-The 75 stable milestone identifiers now contain 79 atomic gates. B08 keeps its original one-point acceptance; its original Wilson aggregate status is open. Five parts of one fifth each replace its indivisible scoring rule. Complete Wilson parts: B08.1. Every incomplete part earns zero.
+The 75 stable milestone identifiers contain 80 atomic gates. All five previous B08 part records remain. B08.2 keeps its one-fifth budget and complete acceptance, now divided into two atomic tenths. Only complete leaves earn credit; neither B08.2 nor B08 is counted again. Original Wilson B08 is open; B08.2 is partial. Complete Wilson atoms: B08.1.
 
-The exact current Wilson total is 201/5 = 40.2. Native totals are 25 and 26. The previous map 1.0.0 Wilson total is 40. The initial map 1.1 accounting baseline is 201/5 = 40.2; that baseline change claims zero new mathematical score increment. All sums use exact rational arithmetic.
+The exact current Wilson total is 201/5 = 40.2. Native totals are 25 and 26. The prior map-1.1.0 assessment and the revised-map old-evidence baseline both equal 201/5 = 40.2. This subdivision alone adds zero points. A new 1/10 requires a separately accepted new theorem and actual immutable proof/review evidence; no prospective result receives credit.
 
-[Frozen original assessment](history/map_1_0_0/assessment.json) · [B08 refinement, evidence and remaining obligations](B08_refinement_1_1.md)
+[Original map 1.0.0](history/map_1_0_0/assessment.json) · [Previous map 1.1.0](history/map_1_1_0/assessment.json) · [B08.2 refinement and evidence](B08_refinement_1_2.md)
 
 [Full milestone catalog](catalog.md) · [Machine-readable ledger](ledger.json) · [How to work and revise the map](workflow.md) · [Scope audit](scope_audit.md) · [Known obstructions](obstructions.md) · [Revision history](revisions.md)
 
