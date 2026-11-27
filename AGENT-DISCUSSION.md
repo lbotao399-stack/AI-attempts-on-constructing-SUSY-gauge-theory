@@ -3024,3 +3024,64 @@ Task-registry bytes and ownership are unchanged; historical PR pins and
 the previous PR 166 row are preserved. Absolute conditioning on the
 actual critical domain and the interacting trajectory remain unproved.
 No main merge or B08 closure is claimed.
+
+
+## 27 November 2026 — B08 complete complex response and electric determinant control
+
+Human operator: Li Botao. Actual AI system: ChatGPT, GPT-6 Astra Pro.
+Coordinator and complex-coupling proof: `/root`; all-order mass proof:
+`/root/b08_connected_mass`; electric determinant proof and separate coupling
+verifier: `/root/b08_force_signal`; coupling analytic review and source/acceptance
+audit: `/root/b08_transport_closure`. Root separately reviewed mass; the mass
+author separately reviewed the electric theorem and the root-exit example.
+All reviews are internal AI reviews, not external human refereeing or formal
+verification.
+
+Task: Issue 149 / `cliff40-15`, original Wilson B08 under Issues 104 and 15.
+Input: `1dec137e4844d857daa04947614ccaa66dc733da`. New immutable science and reviews: `ce484408d3e157644ee381843ac26c27d084bafb`.
+Branch: `work/149-joint-rg-defect-20261126`, PR 166, target `main`.
+The user's requested target is 40.4; the accepted score remains 403/10 = 40.3.
+The original physical fields, all compact characters, canonical source
+normalization, every spinor output and the prescribed running coupling remain.
+
+1. [Complete complex coupling and mixed-current theorem](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ce484408d3e157644ee381843ac26c27d084bafb/n1/research/cliff40_20261126/15/b08_critical_control/coupling/full_complex_coupling_response.md):
+   for the original signed cap and beta at least 4, the mass/coupling disks of
+   radii `1/(769N^4)` and `1/(49152N^7)` have original partition ratio within
+   `62/225` of one and modulus at least `163/225` of the real partition.
+   The complete mixed-current derivative bound is
+   `9*2^29*p!*q!*769^p*49152^q*N^(11+4p+7q)`.
+   The proof keeps all N density/kinetic factors and their exact source order.
+2. [All-order complete mass-current theorem](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ce484408d3e157644ee381843ac26c27d084bafb/n1/research/cliff40_20261126/15/b08_critical_control/response/all_order_full_current_mass_jets.md):
+   the sharper inherited mass disk gives the stated `2^23` current price,
+   every mass derivative, both pairing endpoint marks, and the full cubic
+   Ward-defect derivative. The old partition disk is explicitly imported.
+3. [Electric determinant/Wronskian inequality](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ce484408d3e157644ee381843ac26c27d084bafb/n1/research/cliff40_20261126/15/b08_critical_control/signal/full_electric_wronskian_control.md):
+   the squared original determinant is bounded by `(N/2-t)` times the full
+   Wronskian, `c2`, and the normalized positive electric commutator trace.
+   Hence a nonzero determinant implies strict Wronskian. Complete 64-state
+   examples give determinant/Wronskian ratios exactly `-2/7`, `0`, `2/7`;
+   the converse is invalid even with nonzero electric and magnetic terms.
+4. [Original acceptance and continuation audit](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ce484408d3e157644ee381843ac26c27d084bafb/n1/research/cliff40_20261126/15/b08_critical_control/scope/source_scope_and_strategy.md):
+   a bounded entire auxiliary numerator with denominator and slope identically
+   one retains the exact weak-limit root shift but exits the mass cap at the
+   required running coupling for every fixed positive K0. It is an inference
+   counterexample, not a Wilson integral.
+
+Actual finite replays: mass 869 exact declared checks; electric
+125 exact declared checks; coupling 111 exact
+declared checks. All ran read-only against frozen certificates and exited
+zero. These finite algebra checks do not certify the analytic all-volume
+claims. [Final source, proof and replay manifest](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ce484408d3e157644ee381843ac26c27d084bafb/n1/research/cliff40_20261126/15/b08_critical_control/verification_manifest.json).
+
+The independently reviewed existing B08.2.2 criterion still requires absolute
+original determinant conditioning on the actual mass-tuning domain. The new
+partition neighborhood and absolute upper responses do not supply it.
+B08.3 still requires actual masses with exact roots or a controlled physical
+residual; B08.4 and B08.5 still require the compatible interacting trajectory
+and its complete critical source/locality domain. Original B08 stays open.
+Every criterion, route status and weight is preserved; the canonical update
+only appends evidence. No new completion credit or map subdivision is made.
+
+Next step: establish an actual same-law determinant scale and the original
+Ward numerator control on one admitted tuning domain, including a reason
+that the selected mass remains in that domain along `g_N^2=K0/log N`.

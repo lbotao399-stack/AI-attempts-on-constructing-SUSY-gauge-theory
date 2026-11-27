@@ -328,6 +328,56 @@
         "B08.2.1/wilson_majorana"
       ],
       "proof_and_review_commit": "f93e673a00254e362fda297b2ba8ff8b993837d1"
+    },
+    {
+      "commit": "ce484408d3e157644ee381843ac26c27d084bafb",
+      "previous_assessment": "1dec137e4844d857daa04947614ccaa66dc733da",
+      "summary": "New separately reviewed complete signed-cap physical complex coupling and all-order current estimates, plus actual electric determinant/Wronskian control and complete auxiliary counterexamples. These are bounded new results toward the original B08.2.2 conditioning and B08.3 tuning tasks. No entire additional acceptance statement is met. All 75 original criteria, all 80 atomic gates, every route record and prior 670 evidence objects are preserved. Map 1.2.0 and exact scores 25, 26, 403/10 remain unchanged.",
+      "change_type": "reviewed_bounded_evidence_only",
+      "route_point_deltas_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        }
+      },
+      "new_mathematical_point_deltas_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        }
+      },
+      "accounting_only_point_deltas_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        }
+      },
+      "completed_route_atoms": [],
+      "proof_and_review_commit": "ce484408d3e157644ee381843ac26c27d084bafb"
     }
   ],
   "evidence_branches": [
@@ -7267,6 +7317,156 @@
       "pull_request": 166,
       "kind": "scope_review",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f93e673a00254e362fda297b2ba8ff8b993837d1/n1/research/cliff40_20261126/15/b08_running_domain/response/reviews/polynomial_response_review.md"
+    },
+    {
+      "id": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/coupling/full_complex_coupling_response.md",
+      "path": "n1/research/cliff40_20261126/15/b08_critical_control/coupling/full_complex_coupling_response.md",
+      "commit": "ce484408d3e157644ee381843ac26c27d084bafb",
+      "blob_sha": "b5405ecafcc294b106fe1048409053ad2eeb832f",
+      "availability": "open_pull_request",
+      "pull_request": 166,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ce484408d3e157644ee381843ac26c27d084bafb/n1/research/cliff40_20261126/15/b08_critical_control/coupling/full_complex_coupling_response.md"
+    },
+    {
+      "id": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/coupling/verify_full_complex_coupling_response.py",
+      "path": "n1/research/cliff40_20261126/15/b08_critical_control/coupling/verify_full_complex_coupling_response.py",
+      "commit": "ce484408d3e157644ee381843ac26c27d084bafb",
+      "blob_sha": "b1d5d5cc61f55232092bc87cd575f484bd557878",
+      "availability": "open_pull_request",
+      "pull_request": 166,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ce484408d3e157644ee381843ac26c27d084bafb/n1/research/cliff40_20261126/15/b08_critical_control/coupling/verify_full_complex_coupling_response.py"
+    },
+    {
+      "id": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/coupling/full_complex_coupling_response_certificate.json",
+      "path": "n1/research/cliff40_20261126/15/b08_critical_control/coupling/full_complex_coupling_response_certificate.json",
+      "commit": "ce484408d3e157644ee381843ac26c27d084bafb",
+      "blob_sha": "d53527f8b4abd2ad048eb113284ec84f61a68d08",
+      "availability": "open_pull_request",
+      "pull_request": 166,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ce484408d3e157644ee381843ac26c27d084bafb/n1/research/cliff40_20261126/15/b08_critical_control/coupling/full_complex_coupling_response_certificate.json"
+    },
+    {
+      "id": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/coupling/reviews/complex_coupling_review.md",
+      "path": "n1/research/cliff40_20261126/15/b08_critical_control/coupling/reviews/complex_coupling_review.md",
+      "commit": "ce484408d3e157644ee381843ac26c27d084bafb",
+      "blob_sha": "7f9f581072318a3d37fba8ce532798523e295867",
+      "availability": "open_pull_request",
+      "pull_request": 166,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ce484408d3e157644ee381843ac26c27d084bafb/n1/research/cliff40_20261126/15/b08_critical_control/coupling/reviews/complex_coupling_review.md"
+    },
+    {
+      "id": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/response/all_order_full_current_mass_jets.md",
+      "path": "n1/research/cliff40_20261126/15/b08_critical_control/response/all_order_full_current_mass_jets.md",
+      "commit": "ce484408d3e157644ee381843ac26c27d084bafb",
+      "blob_sha": "6e86f5e8e26474f11afa0abf7e01cda51a86f7ff",
+      "availability": "open_pull_request",
+      "pull_request": 166,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ce484408d3e157644ee381843ac26c27d084bafb/n1/research/cliff40_20261126/15/b08_critical_control/response/all_order_full_current_mass_jets.md"
+    },
+    {
+      "id": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/response/verify_all_order_full_current_mass_jets.py",
+      "path": "n1/research/cliff40_20261126/15/b08_critical_control/response/verify_all_order_full_current_mass_jets.py",
+      "commit": "ce484408d3e157644ee381843ac26c27d084bafb",
+      "blob_sha": "205416749cfaac61609349aa3b75a6af0e922288",
+      "availability": "open_pull_request",
+      "pull_request": 166,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ce484408d3e157644ee381843ac26c27d084bafb/n1/research/cliff40_20261126/15/b08_critical_control/response/verify_all_order_full_current_mass_jets.py"
+    },
+    {
+      "id": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/response/all_order_full_current_mass_jets_certificate.json",
+      "path": "n1/research/cliff40_20261126/15/b08_critical_control/response/all_order_full_current_mass_jets_certificate.json",
+      "commit": "ce484408d3e157644ee381843ac26c27d084bafb",
+      "blob_sha": "8659b97960a229951e069e3729c1fef29d65d56f",
+      "availability": "open_pull_request",
+      "pull_request": 166,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ce484408d3e157644ee381843ac26c27d084bafb/n1/research/cliff40_20261126/15/b08_critical_control/response/all_order_full_current_mass_jets_certificate.json"
+    },
+    {
+      "id": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/response/reviews/mass_jet_review.md",
+      "path": "n1/research/cliff40_20261126/15/b08_critical_control/response/reviews/mass_jet_review.md",
+      "commit": "ce484408d3e157644ee381843ac26c27d084bafb",
+      "blob_sha": "92785f82744e0d4cf552ce8e5d3d4d8e93f31ada",
+      "availability": "open_pull_request",
+      "pull_request": 166,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ce484408d3e157644ee381843ac26c27d084bafb/n1/research/cliff40_20261126/15/b08_critical_control/response/reviews/mass_jet_review.md"
+    },
+    {
+      "id": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/signal/full_electric_wronskian_control.md",
+      "path": "n1/research/cliff40_20261126/15/b08_critical_control/signal/full_electric_wronskian_control.md",
+      "commit": "ce484408d3e157644ee381843ac26c27d084bafb",
+      "blob_sha": "139a31fd2e2d88c5f52b09393a306757fc59adee",
+      "availability": "open_pull_request",
+      "pull_request": 166,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ce484408d3e157644ee381843ac26c27d084bafb/n1/research/cliff40_20261126/15/b08_critical_control/signal/full_electric_wronskian_control.md"
+    },
+    {
+      "id": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/signal/verify_full_electric_wronskian_control.py",
+      "path": "n1/research/cliff40_20261126/15/b08_critical_control/signal/verify_full_electric_wronskian_control.py",
+      "commit": "ce484408d3e157644ee381843ac26c27d084bafb",
+      "blob_sha": "77474c25697ea9cb0794db1ed9ebd0e313fa6553",
+      "availability": "open_pull_request",
+      "pull_request": 166,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ce484408d3e157644ee381843ac26c27d084bafb/n1/research/cliff40_20261126/15/b08_critical_control/signal/verify_full_electric_wronskian_control.py"
+    },
+    {
+      "id": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/signal/full_electric_wronskian_control_certificate.json",
+      "path": "n1/research/cliff40_20261126/15/b08_critical_control/signal/full_electric_wronskian_control_certificate.json",
+      "commit": "ce484408d3e157644ee381843ac26c27d084bafb",
+      "blob_sha": "dbf7e423473987f3b1a79e78394cb4c3dc3b0364",
+      "availability": "open_pull_request",
+      "pull_request": 166,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ce484408d3e157644ee381843ac26c27d084bafb/n1/research/cliff40_20261126/15/b08_critical_control/signal/full_electric_wronskian_control_certificate.json"
+    },
+    {
+      "id": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/signal/reviews/electric_wronskian_review.md",
+      "path": "n1/research/cliff40_20261126/15/b08_critical_control/signal/reviews/electric_wronskian_review.md",
+      "commit": "ce484408d3e157644ee381843ac26c27d084bafb",
+      "blob_sha": "d6958a62eec9d37dc67470e9e63e0455591690e7",
+      "availability": "open_pull_request",
+      "pull_request": 166,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ce484408d3e157644ee381843ac26c27d084bafb/n1/research/cliff40_20261126/15/b08_critical_control/signal/reviews/electric_wronskian_review.md"
+    },
+    {
+      "id": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/scope/source_scope_and_strategy.md",
+      "path": "n1/research/cliff40_20261126/15/b08_critical_control/scope/source_scope_and_strategy.md",
+      "commit": "ce484408d3e157644ee381843ac26c27d084bafb",
+      "blob_sha": "dda42e8e48422d35abae2eab04502575fede8ef9",
+      "availability": "open_pull_request",
+      "pull_request": 166,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ce484408d3e157644ee381843ac26c27d084bafb/n1/research/cliff40_20261126/15/b08_critical_control/scope/source_scope_and_strategy.md"
+    },
+    {
+      "id": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/reviews/packet_scope_review.md",
+      "path": "n1/research/cliff40_20261126/15/b08_critical_control/reviews/packet_scope_review.md",
+      "commit": "ce484408d3e157644ee381843ac26c27d084bafb",
+      "blob_sha": "4e221f96cd16ab1ee0a1eef15632f6c4419baa98",
+      "availability": "open_pull_request",
+      "pull_request": 166,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ce484408d3e157644ee381843ac26c27d084bafb/n1/research/cliff40_20261126/15/b08_critical_control/reviews/packet_scope_review.md"
+    },
+    {
+      "id": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/verification_manifest.json",
+      "path": "n1/research/cliff40_20261126/15/b08_critical_control/verification_manifest.json",
+      "commit": "ce484408d3e157644ee381843ac26c27d084bafb",
+      "blob_sha": "83cbf02eaac01119a257637911330efd5382d78b",
+      "availability": "open_pull_request",
+      "pull_request": 166,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ce484408d3e157644ee381843ac26c27d084bafb/n1/research/cliff40_20261126/15/b08_critical_control/verification_manifest.json"
     }
   ],
   "milestones": [
@@ -9358,6 +9558,81 @@
           "source": "38750b16933fdfb1198d8f589f0586d5e6f6af02:n1/research/stage41_domain_20261125/verification_manifest.json",
           "sections": "",
           "scope": "Complete auxiliary 64-state counterexample to a Ward sign/root inference from spinor covariance, parity, Majorana/thermal contacts, positive spectral and strict contact Gram matrices, and canonical positive mass order. It preserves the full probe and arbitrary time-labelled source hierarchy. It does not realize original Wilson clover/Bianchi/electric-magnetic dynamics or disprove the physical critical trajectory. Zero completion credit."
+        },
+        {
+          "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/coupling/full_complex_coupling_response.md",
+          "sections": "Complete stated scope and verification boundary",
+          "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+        },
+        {
+          "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/coupling/verify_full_complex_coupling_response.py",
+          "sections": "Complete stated scope and verification boundary",
+          "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+        },
+        {
+          "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/coupling/full_complex_coupling_response_certificate.json",
+          "sections": "Complete stated scope and verification boundary",
+          "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+        },
+        {
+          "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/coupling/reviews/complex_coupling_review.md",
+          "sections": "Complete stated scope and verification boundary",
+          "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+        },
+        {
+          "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/response/all_order_full_current_mass_jets.md",
+          "sections": "Complete stated scope and verification boundary",
+          "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+        },
+        {
+          "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/response/verify_all_order_full_current_mass_jets.py",
+          "sections": "Complete stated scope and verification boundary",
+          "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+        },
+        {
+          "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/response/all_order_full_current_mass_jets_certificate.json",
+          "sections": "Complete stated scope and verification boundary",
+          "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+        },
+        {
+          "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/response/reviews/mass_jet_review.md",
+          "sections": "Complete stated scope and verification boundary",
+          "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+        },
+        {
+          "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/signal/full_electric_wronskian_control.md",
+          "sections": "Complete stated scope and verification boundary",
+          "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+        },
+        {
+          "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/signal/verify_full_electric_wronskian_control.py",
+          "sections": "Complete stated scope and verification boundary",
+          "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+        },
+        {
+          "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/signal/full_electric_wronskian_control_certificate.json",
+          "sections": "Complete stated scope and verification boundary",
+          "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+        },
+        {
+          "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/signal/reviews/electric_wronskian_review.md",
+          "sections": "Complete stated scope and verification boundary",
+          "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+        },
+        {
+          "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/scope/source_scope_and_strategy.md",
+          "sections": "Complete stated scope and verification boundary",
+          "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+        },
+        {
+          "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/reviews/packet_scope_review.md",
+          "sections": "Complete stated scope and verification boundary",
+          "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+        },
+        {
+          "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/verification_manifest.json",
+          "sections": "Complete stated scope and verification boundary",
+          "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
         }
       ],
       "dependencies": [
@@ -9365,7 +9640,9 @@
         "C13",
         "A09"
       ],
-      "input_notes": [],
+      "input_notes": [
+        "PR166 continuation at ce484408d3e157644ee381843ac26c27d084bafb proves a joint physical complex mass/coupling disk with polynomial radius on the full signed cap, complete all-order current responses, and an electric determinant upper bound by the full-current Wronskian. The original source hierarchy and normalization remain. Exact auxiliary examples show that strict Wronskian and bounded analytic continuation do not supply the missing determinant margin or prevent root exit on the prescribed running family. The distinct reviews accept only this bounded scope. Target 40.4 is not proved; accepted Wilson 40.3 and both native scores 25/26 remain unchanged."
+      ],
       "current_gap": "The fine native massless measure and strong same-cutoff mass-removal bounds exist; the critical renormalized trajectory and its common local continuum identification remain unproved.",
       "next_action": "Fix one nonperturbative soft-mass renormalization condition and derive its response under the actual joint blocking, retaining the four-gluino terms.",
       "scope_note": "",
@@ -9567,7 +9844,83 @@
               "next_action": "Prove the stated actual physical supplier on one admitted domain; retain all source terms and original normalization."
             }
           },
-          "evidence": [],
+          "evidence": [
+            {
+              "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/coupling/full_complex_coupling_response.md",
+              "sections": "Complete stated scope and verification boundary",
+              "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+            },
+            {
+              "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/coupling/verify_full_complex_coupling_response.py",
+              "sections": "Complete stated scope and verification boundary",
+              "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+            },
+            {
+              "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/coupling/full_complex_coupling_response_certificate.json",
+              "sections": "Complete stated scope and verification boundary",
+              "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+            },
+            {
+              "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/coupling/reviews/complex_coupling_review.md",
+              "sections": "Complete stated scope and verification boundary",
+              "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+            },
+            {
+              "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/response/all_order_full_current_mass_jets.md",
+              "sections": "Complete stated scope and verification boundary",
+              "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+            },
+            {
+              "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/response/verify_all_order_full_current_mass_jets.py",
+              "sections": "Complete stated scope and verification boundary",
+              "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+            },
+            {
+              "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/response/all_order_full_current_mass_jets_certificate.json",
+              "sections": "Complete stated scope and verification boundary",
+              "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+            },
+            {
+              "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/response/reviews/mass_jet_review.md",
+              "sections": "Complete stated scope and verification boundary",
+              "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+            },
+            {
+              "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/signal/full_electric_wronskian_control.md",
+              "sections": "Complete stated scope and verification boundary",
+              "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+            },
+            {
+              "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/signal/verify_full_electric_wronskian_control.py",
+              "sections": "Complete stated scope and verification boundary",
+              "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+            },
+            {
+              "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/signal/full_electric_wronskian_control_certificate.json",
+              "sections": "Complete stated scope and verification boundary",
+              "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+            },
+            {
+              "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/signal/reviews/electric_wronskian_review.md",
+              "sections": "Complete stated scope and verification boundary",
+              "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+            },
+            {
+              "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/scope/source_scope_and_strategy.md",
+              "sections": "Complete stated scope and verification boundary",
+              "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+            },
+            {
+              "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/reviews/packet_scope_review.md",
+              "sections": "Complete stated scope and verification boundary",
+              "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+            },
+            {
+              "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/verification_manifest.json",
+              "sections": "Complete stated scope and verification boundary",
+              "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+            }
+          ],
           "credit_divisor": 10,
           "credit_parts": [
             {
@@ -9719,7 +10072,83 @@
                   "The noncritical intervals supplied by B08.2.1 must be related to the actual domain used in tuning, and the necessary physical normalized determinant margin there must be established. Genericity, finite exclusion of masses, a source-free partition lower bound or relative conditioning alone is insufficient."
                 ]
               },
-              "evidence": [],
+              "evidence": [
+                {
+                  "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/coupling/full_complex_coupling_response.md",
+                  "sections": "Complete stated scope and verification boundary",
+                  "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+                },
+                {
+                  "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/coupling/verify_full_complex_coupling_response.py",
+                  "sections": "Complete stated scope and verification boundary",
+                  "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+                },
+                {
+                  "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/coupling/full_complex_coupling_response_certificate.json",
+                  "sections": "Complete stated scope and verification boundary",
+                  "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+                },
+                {
+                  "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/coupling/reviews/complex_coupling_review.md",
+                  "sections": "Complete stated scope and verification boundary",
+                  "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+                },
+                {
+                  "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/response/all_order_full_current_mass_jets.md",
+                  "sections": "Complete stated scope and verification boundary",
+                  "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+                },
+                {
+                  "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/response/verify_all_order_full_current_mass_jets.py",
+                  "sections": "Complete stated scope and verification boundary",
+                  "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+                },
+                {
+                  "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/response/all_order_full_current_mass_jets_certificate.json",
+                  "sections": "Complete stated scope and verification boundary",
+                  "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+                },
+                {
+                  "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/response/reviews/mass_jet_review.md",
+                  "sections": "Complete stated scope and verification boundary",
+                  "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+                },
+                {
+                  "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/signal/full_electric_wronskian_control.md",
+                  "sections": "Complete stated scope and verification boundary",
+                  "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+                },
+                {
+                  "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/signal/verify_full_electric_wronskian_control.py",
+                  "sections": "Complete stated scope and verification boundary",
+                  "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+                },
+                {
+                  "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/signal/full_electric_wronskian_control_certificate.json",
+                  "sections": "Complete stated scope and verification boundary",
+                  "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+                },
+                {
+                  "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/signal/reviews/electric_wronskian_review.md",
+                  "sections": "Complete stated scope and verification boundary",
+                  "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+                },
+                {
+                  "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/scope/source_scope_and_strategy.md",
+                  "sections": "Complete stated scope and verification boundary",
+                  "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+                },
+                {
+                  "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/reviews/packet_scope_review.md",
+                  "sections": "Complete stated scope and verification boundary",
+                  "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+                },
+                {
+                  "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/verification_manifest.json",
+                  "sections": "Complete stated scope and verification boundary",
+                  "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+                }
+              ],
               "routes": {
                 "native_original": {
                   "status": "partial",
@@ -9808,7 +10237,28 @@
               "next_action": "Prove the stated actual physical supplier on one admitted domain; retain all source terms and original normalization."
             }
           },
-          "evidence": []
+          "evidence": [
+            {
+              "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/coupling/full_complex_coupling_response.md",
+              "sections": "Complete stated scope and verification boundary",
+              "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+            },
+            {
+              "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/coupling/reviews/complex_coupling_review.md",
+              "sections": "Complete stated scope and verification boundary",
+              "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+            },
+            {
+              "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/scope/source_scope_and_strategy.md",
+              "sections": "Complete stated scope and verification boundary",
+              "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+            },
+            {
+              "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/reviews/packet_scope_review.md",
+              "sections": "Complete stated scope and verification boundary",
+              "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+            }
+          ]
         },
         {
           "id": "B08.4",
@@ -9927,7 +10377,28 @@
               "next_action": "Prove the stated actual physical supplier on one admitted domain; retain all source terms and original normalization."
             }
           },
-          "evidence": []
+          "evidence": [
+            {
+              "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/coupling/full_complex_coupling_response.md",
+              "sections": "Complete stated scope and verification boundary",
+              "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+            },
+            {
+              "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/coupling/reviews/complex_coupling_review.md",
+              "sections": "Complete stated scope and verification boundary",
+              "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+            },
+            {
+              "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/scope/source_scope_and_strategy.md",
+              "sections": "Complete stated scope and verification boundary",
+              "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+            },
+            {
+              "source": "ce484408d3e157644ee381843ac26c27d084bafb:n1/research/cliff40_20261126/15/b08_critical_control/reviews/packet_scope_review.md",
+              "sections": "Complete stated scope and verification boundary",
+              "scope": "Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points."
+            }
+          ]
         }
       ],
       "credit_conjunction": "The five complete parts together must meet every unchanged original B08 acceptance clause on the same regulator route. They separate the physical prescription and exact finite response; well-posedness; actual tuning or quantitatively sufficient physical residuals at each required regulator; one compatible interacting trajectory with additive tuning; and its required locality/full-source domain with physical soft-mass identification. Exact roots, endpoint brackets, a particular coupled blocking map and any specific comparison norm are proof methods, not new universal requirements. For the original Wilson RC, a quantitatively controlled residual with N times the original Ward mass tending to zero is allowed throughout parts 3-5. The original B01/C13/A09 dependency links are retained. No complete C14/C15 theorem, physical mass gap or extra continuum theorem is added. The whole original parent is complete only when every part and the original aggregate scope are complete. While the parent is incomplete, complete parts receive their declared whole weights under map 1.1 only; the parent is never counted again.",

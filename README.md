@@ -18,6 +18,8 @@ B08 retains its original one-point acceptance and remains open. The [reviewed re
 
 The [new scientific packet](n1/research/cliff40_20261126/15/b08_running_domain/README.md) also proves full-current faithfulness and polynomial complete mass/coupling response bounds, with no separate points. The absolute determinant conditioning, critical tuning, compatible interacting trajectory and required locality/full-source domain remain open.
 
+**Further B08 progress toward 40.4:** the [new reviewed packet](n1/research/cliff40_20261126/15/b08_critical_control/README.md) proves a polynomial complex mass/coupling domain for the original physical normalization on the full signed cap, complete all-order current responses, and electric determinant control by the full-current Wronskian. Its exact counterexamples retain the missing absolute determinant conditioning and actual tuning obligations. No additional criterion is complete; **the accepted Wilson score remains 40.3**.
+
 Scores, evidence pins and acceptance texts: [`n1/milestones/ledger.json`](n1/milestones/ledger.json), [`n1/milestones/catalog.md`](n1/milestones/catalog.md), overview [`n1/milestones/README.md`](n1/milestones/README.md). The open Wilson–Majorana milestones are B08, B09, C14–C18 (original weight 11, with 107/10 points still uncredited: critical mass trajectory and the multiscale ultraviolet induction), then D (continuum limit, 20), E (supersymmetry Ward identities, 14), F (supercharges, 15).
 
 ## Where things are
