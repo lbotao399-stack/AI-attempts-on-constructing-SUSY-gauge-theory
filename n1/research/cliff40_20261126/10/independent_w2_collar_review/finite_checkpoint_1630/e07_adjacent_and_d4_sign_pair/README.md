@@ -1,0 +1,21 @@
+# Adjacent native AP BB: exact normalized edge trace and physical output projector gates
+
+At original β=8, N_s=N_t=6, narrow bare mass deck within 0.2≤a=2κ≤0.3, use same signed Wilson–Majorana thermal measure as e07_midpoint_positive and e07_short_time_bb_gate. This is exact at finite a; it is not an ABS expectation or a leading-hopping interpolation. The true magnetic source is one spatial slice, so moving B(t3) to B(t1) introduces no source contact (unlike electric D4). Fixed original positive source map dca73e7869c364b5a1a712f1da1ce65a6974ef6a (8),(9),(21)–(23); original native spin and magnetic clover #53 9862aa2a5fe6493ebf35960501100dab6570dc5f. Spatial translation invariance converts the original one-location source and spatial sink sum into fully summed pair divided by V_s=216 only after averaging on the same law.
+
+Write T=M K M, V=M²=v_W F (full finite Fock and gauge factors); normalize K by all one-link vacuum factors as in e07_beta8_character_bridge. Select one of the lower spinor magnetic rows, purely ψ, with annihilator l=c(f) and adjoint l†. Real spatial clover coefficient transforms covariantly so l preserves Gauss invariant subspace and does not move the spatial time slice. The exact source operator W=M A M is l V/sqrt(a), not V l/sqrt(a). Define R5=K V K V K V K V K and H=V R5 V. Then T^5=M R5 M and the one-step signed contribution of this row obeys
+  G1,row = (a/(216 Z)) Tr_phys(A† T A T^5)
+         = (a/(216 Z)) Tr_phys(R5 W† K W)
+         = Tr_phys(H l† K l)/(216 Tr_phys(H K)),
+  Z = Tr_phys(T^6) = Tr_phys(H K).
+The abstract canonical mode includes no extra minus from raw odd-source ordering: the native Cγ0 plus swap is as in e07_midpoint_positive. T^6 trace is ordinary fermion trace (gives AP), with gauge holonomy implementing physical projection; a supertrace changes this proof. All four row contributions nonnegative at j=1, so one certified lower row suffices. This exact cancellation removes the independent V/partition worst-case estimates from the acceptance inequality but does not magically produce a numerator-normalization ratio.
+
+One projection can be independently optimized at the output of l. For an orthogonal physical P commuting with K, K≥P K P gives
+  G1,row ≥ Tr_phys(H l† P K P l)/(216 Tr_phys(H K)).
+Choose physical K eigenbasis α, λ_α>0. With π_α=λ_α H_αα/Z and r_α=(l H l†)_αα/H_αα, exact G1,row=E_π r/216. This keeps spectator gauge weights inside the same denominator. On any verified subset, a lower π(S) and r_min bound suffice; a pure Haar or marginal field spectral weight cannot be substituted. Physical K and H are injective; if a cut approximation allows a zero H diagonal, leave the modal quotient undefined and use the unnormalized trace.
+
+Two concrete sufficient targets to clear BB(1)>1e−158:
+
+1. Original native vacuum-output test: constant physical Fock vacuum u0 obeys Ku0=u0, l†u0=f (the genuine gauge-invariant spatial clover probe, ||f||²=486). K≥|u0><u0| yields G1,row≥<f,H f>/(216 Z). Need <f,H f>/Z>216·1e−158. This only requires one genuine R5 matrix element plus matched normalizer rather than the previous regularized inverse, but global vacuum output can still be an artificial rare sector. It has not been measured/certified.
+2. Less concentrated low-character output: for P_{≤1} on link irreps n≤1 (all physical Fock sectors), K≥q1^648 P_{≤1} with q1>.819 and .819^648>1e−57. Need Tr_phys(H l† P_{≤1} l)/Z>1e−98; dividing by 216 still leaves >1e−158. This broad cut needs the actual full transfer-state source mass, not a 648-link dense eigencomputation or a spectral tail estimate alone.
+
+Exact obstruction to eliminating dependence on H for a fixed annihilator row: any state-independent inequality l† P K P l≥c K with c>0 fails on the **actual original** physical u0 where l u0=0 and Ku0=u0. Thus no fallback pointwise operator comparison can fill the normalized adjacent target. A sum over more source rows might give different comparison but needs a separate proof including zero-momentum interference and the noncommuting placement of upper barψ rows. Single-site or Haar moments cannot certify the row's π mass in the true H. We have reduced the missing quantity to a precise adjacent source-weighted normalized trace; neither target is verified, no ABS sign or D4 estimate. No chains, solves, or Git.

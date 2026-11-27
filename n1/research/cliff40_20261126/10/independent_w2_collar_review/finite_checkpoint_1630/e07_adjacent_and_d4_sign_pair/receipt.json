@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "literal_Vs": 216,
+  "character_link_count": 648,
+  "normalized_adjacent_denominator": "Tr_phys(H K)",
+  "vacuum_probe_required_ratio": "216e-158",
+  "low_mode_source_mass_required_ratio": "1e-98",
+  "actual_adjacent_margin": false,
+  "actual_ABS_sign": false
+}

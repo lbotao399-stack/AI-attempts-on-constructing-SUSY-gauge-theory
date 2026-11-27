@@ -1,0 +1,26 @@
+{
+  "controls": "endpoint interior root; vacuum zero; origin before determinant; missing native origin",
+  "native_cell": [
+    508,
+    509
+  ],
+  "native": [
+    {
+      "sink_inverse": false,
+      "raw_chi0_sign": "POSITIVE",
+      "P": "POSITIVE",
+      "D": "UNKNOWN",
+      "B": "UNKNOWN",
+      "ratio": null
+    },
+    {
+      "sink_inverse": true,
+      "raw_chi0_sign": "NEGATIVE",
+      "P": "POSITIVE",
+      "D": "UNKNOWN",
+      "B": "UNKNOWN",
+      "ratio": null
+    }
+  ],
+  "scope": "same field four native origins, no integrated signs"
+}
