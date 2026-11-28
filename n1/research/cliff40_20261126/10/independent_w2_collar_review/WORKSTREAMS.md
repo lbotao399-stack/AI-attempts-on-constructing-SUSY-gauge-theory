@@ -866,3 +866,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C15 corrected even-root measured transfer and authentic ambient scalar variance obstruction; no global sign. See [packet](./c15_native_even_root_ambient_variance/README.md).
 
 - Open the 2989 original C14 clover-only exterior directions. See [packet](./c14_native_bulk_clover_caps/README.md).
+
+- Dress the sizable B08 native transfer test overlap rigorously. See [packet](./b08_native_spectral_dressed_test/README.md).
