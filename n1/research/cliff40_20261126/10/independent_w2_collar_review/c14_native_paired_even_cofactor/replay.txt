@@ -1,0 +1,1 @@
+Restore the previous c14_native_selected_common_repair_union/native replay directory, including its authenticated large data file. Add this packet's native files, preserving filenames. Run python3 -I -B -W error e07_kl_wide_x_r_even_reduction.py. Compare output with replay.out, and the re-generated JSON byte-for-byte with the saved receipt.

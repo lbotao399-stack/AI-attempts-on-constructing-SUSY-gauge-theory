@@ -1,0 +1,154 @@
+{
+  "scope": "actual inversion pairing, common physically repaired H and raw x-integrated amplitude, full opened W-prime, even cofactor residual unsigned",
+  "r": [
+    [
+      3,
+      1,
+      0,
+      0
+    ],
+    2
+  ],
+  "staple_neighbors": [
+    [
+      [
+        2,
+        1,
+        0,
+        0
+      ],
+      2
+    ],
+    [
+      [
+        3,
+        0,
+        0,
+        0
+      ],
+      1
+    ],
+    [
+      [
+        3,
+        0,
+        0,
+        0
+      ],
+      2
+    ],
+    [
+      [
+        3,
+        0,
+        1,
+        0
+      ],
+      1
+    ],
+    [
+      [
+        3,
+        1,
+        0,
+        0
+      ],
+      1
+    ],
+    [
+      [
+        3,
+        1,
+        0,
+        0
+      ],
+      3
+    ],
+    [
+      [
+        3,
+        1,
+        0,
+        1
+      ],
+      2
+    ],
+    [
+      [
+        3,
+        1,
+        0,
+        5
+      ],
+      2
+    ],
+    [
+      [
+        3,
+        1,
+        0,
+        5
+      ],
+      3
+    ],
+    [
+      [
+        3,
+        1,
+        1,
+        0
+      ],
+      1
+    ],
+    [
+      [
+        3,
+        1,
+        1,
+        0
+      ],
+      3
+    ],
+    [
+      [
+        3,
+        1,
+        1,
+        5
+      ],
+      3
+    ],
+    [
+      [
+        3,
+        2,
+        0,
+        0
+      ],
+      2
+    ],
+    [
+      [
+        4,
+        1,
+        0,
+        0
+      ],
+      2
+    ]
+  ],
+  "leaf_count": 576,
+  "directed": {
+    "r_wilson_odd_lambda_cap": "12607/62500000000000",
+    "cofactor_odd_change_cap": "5171406328461284037079768590257835976757/854293732899126469360267108050000000000000000000",
+    "odd_raw_H_normalized_abs": "2458529366826380081255506939774638694935840599340466133864985575019493301/800899836064777014450800307651853282449361563761199915468000000000000000000000000000000000",
+    "even_cosh_H_normalized_tol": "437949587492769852974044355283496529/170859235509837794312759344228460599786560000000000000000000"
+  },
+  "pins": {
+    "e07_kl_two_source_link_holdout.py": "197c46403b3e56a70dbb80d1cb801b4afd99916620c3eebc1e379185bafcfed0",
+    "e07_kl_wide_x_actual_signed_chart.json": "e1354062e8bd046e87740d6792f56ff19b3e8de9bc6e7160a860a50efc782f62",
+    "e07_kl_wide_x_actual_chart_gate.json": "895f5f656fb6c0f4bb8dea75c51346d7cdb31cfca015404efc582918cc517336",
+    "e07_kl_wide_x_two_open_haar.json": "70071f3f2eec982c2f4ea43a1573c160099e13bb9caedcce1ddd7d93cc337622",
+    "e07_kl_wide_x_pair_density_gate.json": "1ed87ad1a3801f15b7f209b5c361450e97bbf60e6ee44c1577a7c4ad6b91208a"
+  }
+}

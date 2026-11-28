@@ -1,0 +1,2 @@
+# C14: even raw cofactor for the exact equal-volume restored pair
+Native r inversion with complete x integration and the same physical positive marker denominator bounds the odd Wilson contribution by 3.070e−18 and the even cosh weight remainder by 2.564e−24, in that denominator's units. The surviving even raw Pfaffian cofactor is exactly degree four in the rank-eight bond amplitude. It still needs an interval on its physical expectation. No signed equal-volume result is claimed.
