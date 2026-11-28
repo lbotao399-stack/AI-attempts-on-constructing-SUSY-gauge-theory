@@ -1,0 +1,5 @@
+new angular 0.173569470018 old 0.350592932579 span 20.358675935650 ea 0.000041801670 ek 0.001000066877 G1 4.5763564544951505 6.553995282844964
+dict_keys(['scope', 'p1_radial', 'p2_radial', 'tensor_bernstein_degree', 'raw_overlap_intervals', 'independent_native_marginal_comparisons', 'native_three_panel_proofs', 'finite_upper_outward', 'physical_upper_outward', 'three_transfer_costs_outward', 'raw_partition_lower_relative_same_spectators_canonical_axis', 'sha256'])
+-0.636926213316
+wide physical upper -0.317826356930
+SHA {'ifleft74-cycle5-score/shift.cpp': '90688b3a36f556cc6f253261667d967ce8db62fe653056039f0d2bc9e5cae76a', 'ifleft74-cycle5-score/shift.csv': '04fe95ebee3e8a67ed1eba20aece25d44e8df89a6932efa61c41fb33e6459bc8', 'ifleft74-cycle5-score/check.py': '1e58d5e367e1b583a9ec1bf8ace68cf0e1207012aa7cf518a0556c92e63d3a43', 'ifleft74-cycle4/budget.py': '6e02e53ce5d86a89263d7de41b3784ec9a639b973f5c5b89113c0a07e675f520', 'ifleft74-cycle4/local.csv': '580cd3ac67b23d36f4b7c202f5355669d46042781689e926561c04064e9dc07b', 'ifleft74-cycle5/product/verified.json': '620582f7e8897f08f7769b9a8dcab8b761fe48d492b1552254de4a7a6348dff8'}

@@ -1,0 +1,677 @@
+{
+  "chain": [
+    [
+      5,
+      7,
+      4,
+      3
+    ],
+    [
+      4,
+      7,
+      4,
+      4
+    ],
+    [
+      3,
+      7,
+      4,
+      5
+    ],
+    [
+      3,
+      6,
+      5,
+      5
+    ]
+  ],
+  "original_native_factor_count": 22,
+  "original_native_primitives": 113,
+  "original_total_unit_marks": 3,
+  "only_shared_factor": [
+    [
+      "even",
+      [
+        5,
+        7,
+        4,
+        4
+      ]
+    ]
+  ],
+  "new_owned_factors": [
+    [
+      "bond",
+      [
+        [
+          3,
+          6,
+          5,
+          4
+        ],
+        [
+          3,
+          6,
+          5,
+          5
+        ]
+      ]
+    ],
+    [
+      "bond",
+      [
+        [
+          3,
+          6,
+          5,
+          5
+        ],
+        [
+          3,
+          7,
+          5,
+          5
+        ]
+      ]
+    ],
+    [
+      "bond",
+      [
+        [
+          3,
+          6,
+          5,
+          5
+        ],
+        [
+          4,
+          6,
+          5,
+          5
+        ]
+      ]
+    ],
+    [
+      "bond",
+      [
+        [
+          3,
+          7,
+          4,
+          4
+        ],
+        [
+          3,
+          7,
+          4,
+          5
+        ]
+      ]
+    ],
+    [
+      "bond",
+      [
+        [
+          3,
+          7,
+          4,
+          4
+        ],
+        [
+          4,
+          7,
+          4,
+          4
+        ]
+      ]
+    ],
+    [
+      "bond",
+      [
+        [
+          3,
+          7,
+          4,
+          5
+        ],
+        [
+          3,
+          7,
+          5,
+          5
+        ]
+      ]
+    ],
+    [
+      "bond",
+      [
+        [
+          4,
+          6,
+          4,
+          4
+        ],
+        [
+          4,
+          7,
+          4,
+          4
+        ]
+      ]
+    ],
+    [
+      "bond",
+      [
+        [
+          4,
+          7,
+          4,
+          3
+        ],
+        [
+          4,
+          7,
+          4,
+          4
+        ]
+      ]
+    ],
+    [
+      "bond",
+      [
+        [
+          4,
+          7,
+          4,
+          4
+        ],
+        [
+          4,
+          7,
+          5,
+          4
+        ]
+      ]
+    ],
+    [
+      "even",
+      [
+        2,
+        6,
+        5,
+        5
+      ]
+    ],
+    [
+      "even",
+      [
+        2,
+        7,
+        4,
+        5
+      ]
+    ],
+    [
+      "even",
+      [
+        3,
+        5,
+        5,
+        5
+      ]
+    ],
+    [
+      "even",
+      [
+        3,
+        6,
+        4,
+        5
+      ]
+    ],
+    [
+      "even",
+      [
+        3,
+        6,
+        5,
+        6
+      ]
+    ],
+    [
+      "even",
+      [
+        3,
+        6,
+        6,
+        5
+      ]
+    ],
+    [
+      "even",
+      [
+        3,
+        7,
+        3,
+        5
+      ]
+    ],
+    [
+      "even",
+      [
+        3,
+        7,
+        4,
+        6
+      ]
+    ],
+    [
+      "even",
+      [
+        3,
+        8,
+        4,
+        5
+      ]
+    ],
+    [
+      "even",
+      [
+        4,
+        7,
+        3,
+        4
+      ]
+    ],
+    [
+      "even",
+      [
+        4,
+        7,
+        4,
+        5
+      ]
+    ],
+    [
+      "even",
+      [
+        4,
+        8,
+        4,
+        4
+      ]
+    ]
+  ],
+  "physical_outer_points": [
+    [
+      2,
+      7,
+      4,
+      4
+    ],
+    [
+      3,
+      6,
+      7,
+      5
+    ],
+    [
+      3,
+      7,
+      6,
+      5
+    ],
+    [
+      3,
+      8,
+      5,
+      5
+    ]
+  ],
+  "even_rows": [
+    {
+      "star": [
+        2,
+        6,
+        5,
+        5
+      ],
+      "dynamic": [
+        [
+          3,
+          6,
+          5,
+          5
+        ]
+      ],
+      "fixed_sum": 7,
+      "coefficient": {
+        "(3, 6, 5, 5)": 1
+      },
+      "marked_static": []
+    },
+    {
+      "star": [
+        2,
+        7,
+        4,
+        5
+      ],
+      "dynamic": [
+        [
+          3,
+          7,
+          4,
+          5
+        ]
+      ],
+      "fixed_sum": 7,
+      "coefficient": {
+        "(3, 7, 4, 5)": 1
+      },
+      "marked_static": []
+    },
+    {
+      "star": [
+        3,
+        5,
+        5,
+        5
+      ],
+      "dynamic": [
+        [
+          3,
+          6,
+          5,
+          5
+        ]
+      ],
+      "fixed_sum": 7,
+      "coefficient": {
+        "(3, 6, 5, 5)": 1
+      },
+      "marked_static": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          -1
+        ]
+      ]
+    },
+    {
+      "star": [
+        3,
+        6,
+        4,
+        5
+      ],
+      "dynamic": [
+        [
+          3,
+          6,
+          5,
+          5
+        ],
+        [
+          3,
+          7,
+          4,
+          5
+        ]
+      ],
+      "fixed_sum": 6,
+      "coefficient": {
+        "(3, 6, 5, 5)": 1,
+        "(3, 7, 4, 5)": 1
+      },
+      "marked_static": []
+    },
+    {
+      "star": [
+        3,
+        6,
+        5,
+        6
+      ],
+      "dynamic": [
+        [
+          3,
+          6,
+          5,
+          5
+        ]
+      ],
+      "fixed_sum": 7,
+      "coefficient": {
+        "(3, 6, 5, 5)": 1
+      },
+      "marked_static": []
+    },
+    {
+      "star": [
+        3,
+        6,
+        6,
+        5
+      ],
+      "dynamic": [
+        [
+          3,
+          6,
+          5,
+          5
+        ]
+      ],
+      "fixed_sum": 7,
+      "coefficient": {
+        "(3, 6, 5, 5)": 1
+      },
+      "marked_static": []
+    },
+    {
+      "star": [
+        3,
+        7,
+        3,
+        5
+      ],
+      "dynamic": [
+        [
+          3,
+          7,
+          4,
+          5
+        ]
+      ],
+      "fixed_sum": 7,
+      "coefficient": {
+        "(3, 7, 4, 5)": 1
+      },
+      "marked_static": []
+    },
+    {
+      "star": [
+        3,
+        7,
+        4,
+        6
+      ],
+      "dynamic": [
+        [
+          3,
+          7,
+          4,
+          5
+        ]
+      ],
+      "fixed_sum": 7,
+      "coefficient": {
+        "(3, 7, 4, 5)": 1
+      },
+      "marked_static": []
+    },
+    {
+      "star": [
+        3,
+        8,
+        4,
+        5
+      ],
+      "dynamic": [
+        [
+          3,
+          7,
+          4,
+          5
+        ]
+      ],
+      "fixed_sum": 7,
+      "coefficient": {
+        "(3, 7, 4, 5)": 1
+      },
+      "marked_static": []
+    },
+    {
+      "star": [
+        4,
+        7,
+        3,
+        4
+      ],
+      "dynamic": [
+        [
+          4,
+          7,
+          4,
+          4
+        ]
+      ],
+      "fixed_sum": 3,
+      "coefficient": {
+        "(4, 7, 4, 4)": 1
+      },
+      "marked_static": []
+    },
+    {
+      "star": [
+        4,
+        7,
+        4,
+        5
+      ],
+      "dynamic": [
+        [
+          3,
+          7,
+          4,
+          5
+        ],
+        [
+          4,
+          7,
+          4,
+          4
+        ]
+      ],
+      "fixed_sum": 2,
+      "coefficient": {
+        "(3, 7, 4, 5)": 1,
+        "(4, 7, 4, 4)": 1
+      },
+      "marked_static": []
+    },
+    {
+      "star": [
+        4,
+        8,
+        4,
+        4
+      ],
+      "dynamic": [
+        [
+          4,
+          7,
+          4,
+          4
+        ]
+      ],
+      "fixed_sum": 5,
+      "coefficient": {
+        "(4, 7, 4, 4)": -1
+      },
+      "marked_static": []
+    },
+    {
+      "star": [
+        5,
+        7,
+        4,
+        4
+      ],
+      "dynamic": [
+        [
+          4,
+          7,
+          4,
+          4
+        ],
+        [
+          5,
+          7,
+          4,
+          3
+        ]
+      ],
+      "fixed_sum": 6,
+      "coefficient": {
+        "(4, 7, 4, 4)": 1,
+        "(5, 7, 4, 3)": 1
+      },
+      "marked_static": []
+    }
+  ],
+  "bare_net": {
+    "(3, 6, 5, 5)": 3,
+    "(3, 7, 4, 5)": 2,
+    "(4, 7, 4, 4)": 2
+  },
+  "all_internal_spins_Haar": true,
+  "native_v_values": [
+    [
+      "3/5",
+      "4/5",
+      "0",
+      "0"
+    ],
+    [
+      "3/5",
+      "-4/5",
+      "0",
+      "0"
+    ],
+    [
+      "1",
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "directed_raw_S": {
+    "second_source_P2_coeff_lower": "1/23509249228800",
+    "second_source_aligned_minus_orth_lower": "1/15672832819200",
+    "at_v_positive_axis_lower": "1/44789760",
+    "at_v_negative_axis_upper": "-1/44789760",
+    "at_identity_exact": 0,
+    "normalized_log_first_lower": "1/36802770942247551189261922908356711213700620851975190659092480"
+  },
+  "source_independent_scalar_matching_full_haar_impossible": true,
+  "proof_scope": "all true path factors and three original marks, only the native outside arguments fixed to identity; no sign of full coupled mixed response",
+  "source_sha": "69c58a0efdc75ad67a730d2a28b6e6cbebd760d469b9c86c96bfbaa9bd6e7ee0"
+}

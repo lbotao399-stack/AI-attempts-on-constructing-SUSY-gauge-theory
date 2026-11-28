@@ -1,0 +1,38 @@
+{
+  "Block.lean": {
+    "codec": "plain",
+    "parts": [
+      "Block.lean.txt"
+    ],
+    "sha": "f6c75b9e072cf30c89a7a5974d62584d37e429cc575f0c2203dea0a6a7a3c341"
+  },
+  "Patch.lean": {
+    "codec": "plain",
+    "parts": [
+      "Patch.lean.txt"
+    ],
+    "sha": "c85cca3ad0fe6c6394a1396f076121f38e254a45b1573126c9560d4c39577e2a"
+  },
+  "native48_orbit_shell_hypergraph.json": {
+    "codec": "gzip-b64",
+    "parts": [
+      "native48_orbit_shell_hypergraph.json.gzip.b64.0.txt"
+    ],
+    "sha": "4b28c81ba5a29fa4000586616e5dd3e6323c62e27bf4d6fa856016739e4c2488"
+  },
+  "ifa34-b130-harmonic/merge-receipt.json": {
+    "codec": "gzip-b64",
+    "parts": [
+      "ifa34-b130-harmonic/merge-receipt.json.gzip.b64.0.txt"
+    ],
+    "sha": "93f1bb4c8090ee57408ec86b4b2dee41f2e58183270cb21fa4e06cb065432cc9"
+  },
+  "ifa34-b130-12mark-xcap/receipt.json": {
+    "codec": "gzip-b64",
+    "parts": [
+      "ifa34-b130-12mark-xcap/receipt.json.gzip.b64.0.txt",
+      "ifa34-b130-12mark-xcap/receipt.json.gzip.b64.1.txt"
+    ],
+    "sha": "945f8777b9415aaf0e411824ed6eaa00ac0654b71a5a785d6074b705f1d86b85"
+  }
+}

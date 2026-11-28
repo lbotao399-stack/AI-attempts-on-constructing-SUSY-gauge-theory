@@ -1,0 +1,315 @@
+{
+  "method": "live Python audit for merged/cap replay; additional source reads from harmonic source scripts explicitly included; old numeric supplier receipts kept as locked seed inputs",
+  "cwd": "root of the evidence files",
+  "cold_source_inputs": [
+    {
+      "path": "Block.lean",
+      "bytes": 9856,
+      "sha256": "f6c75b9e072cf30c89a7a5974d62584d37e429cc575f0c2203dea0a6a7a3c341"
+    },
+    {
+      "path": "Patch.lean",
+      "bytes": 7151,
+      "sha256": "c85cca3ad0fe6c6394a1396f076121f38e254a45b1573126c9560d4c39577e2a"
+    },
+    {
+      "path": "finite_cutoff_gauge_probes_certificate.json",
+      "bytes": 268293,
+      "sha256": "5f14faec4982db5b56e6f00270164140345aee9268325047c4247b9d14be37e3"
+    },
+    {
+      "path": "if86-rank.json",
+      "bytes": 1623,
+      "sha256": "8d45a1495072c9d2e3f6cbf6bf4f94d24231830ccf7d14441f6b1e38bb0134f0"
+    },
+    {
+      "path": "if87-rank.json",
+      "bytes": 1117,
+      "sha256": "d40e18ae8e932f6c5938e6cc6daec384f11151d81e4068c3a843d631412b5741"
+    },
+    {
+      "path": "if88-rank.json",
+      "bytes": 1129,
+      "sha256": "240839e1239cae3ed03f1d659de94f88ba106b90154465b9eb86df146906278e"
+    },
+    {
+      "path": "if90-fullglue/check.py",
+      "bytes": 4690,
+      "sha256": "8512922195b3a34e6fca3c0c5d122e26cfa627bd12d9448ab5f9d44698d2fe86"
+    },
+    {
+      "path": "if90-join/topology.py",
+      "bytes": 1316,
+      "sha256": "e1a153f0da38ef9651b609b7d21c6a60c6cdac79642d7f8a8debb8e4ab798c93"
+    },
+    {
+      "path": "ifa34-b130-12mark-xcap/check.py",
+      "bytes": 3218,
+      "sha256": "6f531ee0f1ecfa329144bd95c7c901bda5e123adb95c73db7d87ab80ccc5a351"
+    },
+    {
+      "path": "ifa34-b130-first/check.py",
+      "bytes": 3242,
+      "sha256": "3ffd5fa91d9a954c0f09c60fd81c8c7787b198063cfca8f25b6f030a81b6ff50"
+    },
+    {
+      "path": "ifa34-b130-full-z/solve.py",
+      "bytes": 4032,
+      "sha256": "43ab50a5346d386ec8b115a8e41793a330c386c6b535c65984e6f531d3b9f83b"
+    },
+    {
+      "path": "ifa34-b130-full-zvw/transfer.py",
+      "bytes": 4609,
+      "sha256": "3f3326439a2c375b4414457ba7dd8b1b864a55f86bd520aa86a1a8b2d7539a8e"
+    },
+    {
+      "path": "ifa34-b130-harmonic/join-transfer.py",
+      "bytes": 1434,
+      "sha256": "e59723c61788ed22155c18f9e7d5f8d9df2c2ec0121f7752ae92f67dda46b89b"
+    },
+    {
+      "path": "ifa34-b130-harmonic/joint-receipt.json",
+      "bytes": 8651,
+      "sha256": "cec70b27c5c78d045402ef112e377965c3206004e56c0c3388f451e0d2cee600"
+    },
+    {
+      "path": "ifa34-b130-harmonic/joint.py",
+      "bytes": 4679,
+      "sha256": "8ee8edd6d52a316a76016b7b58b60521a277a6b4cfb90c23699d2e155219cb9e"
+    },
+    {
+      "path": "ifa34-b130-harmonic/merge.py",
+      "bytes": 4105,
+      "sha256": "2c15800891e86dbaca17fbb7282ca196789fee4ea91d1b89d2f763a3857d6c08"
+    },
+    {
+      "path": "ifa34-b130-harmonic/transfer.py",
+      "bytes": 4056,
+      "sha256": "d39331459b0517f87c854e1de8030bd0b84251aa347ee9a47aa0c6874a13d899"
+    },
+    {
+      "path": "ifa34-b130-harmonic/verify.py",
+      "bytes": 848,
+      "sha256": "a225397daa466209700817e0e3b13bf12ce505b4625490e3dbccef764296bee6"
+    },
+    {
+      "path": "ifa34-b130-jcap/check.py",
+      "bytes": 3211,
+      "sha256": "69c58a0efdc75ad67a730d2a28b6e6cbebd760d469b9c86c96bfbaa9bd6e7ee0"
+    },
+    {
+      "path": "ifa34-b130-tripath/receipt.json",
+      "bytes": 8589,
+      "sha256": "6f60bd34d61e5217517ecbf0349f318d3dfa6a32a3c4cdec8272608fcf943a1d"
+    },
+    {
+      "path": "ifa34-core-source-leaf/receipt.json",
+      "bytes": 17028,
+      "sha256": "744efe27875348628c3c41ab20dde1db8def03d54441f5ebd3bb55aa489d5f6a"
+    },
+    {
+      "path": "ifa34-qcap/check.py",
+      "bytes": 4288,
+      "sha256": "e6e8ab87cc152a485812604ced055f4d22e978efd86616ad93882388b944ee53"
+    },
+    {
+      "path": "ifa34-xc-p2v-corner/check.py",
+      "bytes": 5452,
+      "sha256": "f4af561b4591174702fc9e586cde52b0afcf69cee23bdc18c48397119712a986"
+    },
+    {
+      "path": "ifleft-right-p12caps/check.py",
+      "bytes": 2031,
+      "sha256": "1c1a6dfdae048bc0fc44b76f5072ac0bd443afb0327803968069b0fdcce5b445"
+    },
+    {
+      "path": "ifleft-right-restricted/check.py",
+      "bytes": 3241,
+      "sha256": "484d2a8c0411584b457ee4128e87744be980d4cc5f79fb7f6f7cc107928983a4"
+    },
+    {
+      "path": "ifleft74-bridge/geometry.py",
+      "bytes": 1522,
+      "sha256": "87334da2b631dc1f477645c91b0545e63f37a4fab36e1c7b45f71798b46c664f"
+    },
+    {
+      "path": "ifleft74-cycle3/scout.py",
+      "bytes": 961,
+      "sha256": "2249abcc5f55e37f78fb60481dc704e2f6b6f46d5440f0afc079797280678741"
+    },
+    {
+      "path": "ifleft74-cycle4/scout.py",
+      "bytes": 769,
+      "sha256": "4ba5248c40eaf08ed1d3b97800c1317c46c6060f1b129b411225c3f3d47c9665"
+    },
+    {
+      "path": "ifleft74-cycle5-collar/check.py",
+      "bytes": 1975,
+      "sha256": "1049d63c9b44dbc207a0f822f93a1c730d7eb83274dbe209aab2c28e5f0e9386"
+    },
+    {
+      "path": "ifleft74-cycle5-score/receipt.txt",
+      "bytes": 1137,
+      "sha256": "751a46ed854c37b12576aec2b9f453c59f87bd738c446309b130ac04e1f261be"
+    },
+    {
+      "path": "ifleft74-cycle5/geometry.json",
+      "bytes": 32279,
+      "sha256": "61afd7365e470471509cc257f3fa44fb822a36d370f54001a56fd6b2b02a6f4c"
+    },
+    {
+      "path": "ifleft74-cycle5/rank.py",
+      "bytes": 1176,
+      "sha256": "98dfeeb4af42bf39c29c6a4d39f44e026dc46c6474abbd525d7bc07e824e0d16"
+    },
+    {
+      "path": "ifleft74-loop/geometry.json",
+      "bytes": 4658,
+      "sha256": "1116614bae06dd1b189662e1f1b506a82a5171dff385a6e461ac07e1815bbced"
+    },
+    {
+      "path": "ifleft74-loop/geometry.py",
+      "bytes": 2464,
+      "sha256": "8b902a3d34713ab422c8802747d304dc400c8b30abb17aada5c28f1cec63feb9"
+    },
+    {
+      "path": "ifleft74-loop2/scout.py",
+      "bytes": 1059,
+      "sha256": "5c62143a347542a39cc0d376d14e62d5c0785f05171b47fbe5557c6b944ff108"
+    },
+    {
+      "path": "ifleft74-loop3/scout.py",
+      "bytes": 863,
+      "sha256": "4ec6474d679640538515c84e9151ca03df6b868b725cc875519a9aea2e344d85"
+    },
+    {
+      "path": "ifleft74/patch_geometry.py",
+      "bytes": 3149,
+      "sha256": "1c699e0a1821dc4ecab4a6cbb76063f5a244fc793c9c501e26f3647c7231a410"
+    },
+    {
+      "path": "ifnative-a34/check.py",
+      "bytes": 5583,
+      "sha256": "e6d87fa339322f7e9daacd9412010df0bb367015552f0d34a5c34646e23e3331"
+    },
+    {
+      "path": "ifnative-g7-sharp/receipt.json",
+      "bytes": 5099,
+      "sha256": "ef88483a325a4648e787083b8bceb609e3fcee9ff4f74f980785fea6731a5357"
+    },
+    {
+      "path": "ifnative-separator/check.py",
+      "bytes": 5949,
+      "sha256": "f281bd40db17b19bb23b5a5989019b836eb20e0e02782d166b12e56f1c63d6a5"
+    },
+    {
+      "path": "native48_nonflat.py",
+      "bytes": 2272,
+      "sha256": "8770f7716842407606512210ad34d7c154d9eec9848215703ca0419e0c2e9f82"
+    },
+    {
+      "path": "native48_orbit_shell_hypergraph.json",
+      "bytes": 2736532,
+      "sha256": "4b28c81ba5a29fa4000586616e5dd3e6323c62e27bf4d6fa856016739e4c2488"
+    },
+    {
+      "path": "native48_orbit_shell_sixth_detached_data.py",
+      "bytes": 4438,
+      "sha256": "3ffba6b0fc6b634bf93f7988eed719afe0dadfe53660a3ec22b5c95b35bae036"
+    },
+    {
+      "path": "native48_orbit_shell_sixth_halves.json",
+      "bytes": 55684,
+      "sha256": "3d14ea930d3ef0ac0fca0816cb62d33de0a6aab0f80d195cf771597557d8a057"
+    },
+    {
+      "path": "native48_orbit_shell_sixth_interface89_exact.py",
+      "bytes": 14594,
+      "sha256": "d0ffcce3688a4cffe90107fde27434354fe2ff990c4d53ccd8cbe584b09af523"
+    },
+    {
+      "path": "native48_orbit_shell_sixth_loop_geom_125.json",
+      "bytes": 22712,
+      "sha256": "03b94a6f848174130b1fa3dc0acdc118d06b04655f5fccfc2d58b98eea4230c1"
+    },
+    {
+      "path": "native48_orbit_shell_sixth_remainder_geom_125.json",
+      "bytes": 9695,
+      "sha256": "28466687d37a536d38a273ed01e36edd31e96dcc49b52236f2c22ec25a8144ad"
+    },
+    {
+      "path": "native48_orbit_shell_sixth_sweep.py",
+      "bytes": 3195,
+      "sha256": "ab2104d5c5e1daede70e3d42df9528c6058e9e241c7560f952691946f5a8c445"
+    },
+    {
+      "path": "native48_pilot.py",
+      "bytes": 3893,
+      "sha256": "a53695d7e99630712e05e40d3ece71afdfd7b738f2ea34e201b61ff67b09f15b"
+    },
+    {
+      "path": "native48_polymer.py",
+      "bytes": 2192,
+      "sha256": "ee5ccb489d7892ea2877f8926f55d94366f8c4aa326230fbd11a4ec61b21ab47"
+    },
+    {
+      "path": "native_body_face.md",
+      "bytes": 21344,
+      "sha256": "d865ad79af2fd359d8fe4621b4fe99e89262aafb7c83153647bf13de27acc8f8"
+    },
+    {
+      "path": "preflight_lowrank_native.py",
+      "bytes": 3740,
+      "sha256": "c6e9022a3f1ecc81ea5152615b3d3116407a8f20ae8720b6b1bd90aff9a74035"
+    },
+    {
+      "path": "probe_preflight_manifest.json",
+      "bytes": 239291,
+      "sha256": "9356786a1e6d9e003f732c6b24e7d7e87b44e504dba96aac1f3ee5f448e75d9e"
+    },
+    {
+      "path": "project_native_noise.py",
+      "bytes": 3527,
+      "sha256": "2697fcf4b135413577bf98a17e78607625bda8ab34167678f29d0cfe71256373"
+    },
+    {
+      "path": "transfer_probe_shape.py",
+      "bytes": 4095,
+      "sha256": "72bd65113ca8b6eafd6d369c79f18555cad410cafdf2c34eff14a07a09ac79cc"
+    },
+    {
+      "path": "ward_period_conditioning.md",
+      "bytes": 29551,
+      "sha256": "4bd79e9daf0cf210f93b95e10a1e71c21120c58400b60e380354bcc67f31eacf"
+    }
+  ],
+  "generated_new_packet": [
+    {
+      "path": "ifa34-b130-harmonic/join-transfer.json",
+      "bytes": 24646,
+      "sha256": "ab204259266692fdaf9040381013f579f3fcc5c01d045e91fabf1a1c1236f325"
+    },
+    {
+      "path": "ifa34-b130-harmonic/joint-receipt.json",
+      "bytes": 8651,
+      "sha256": "cec70b27c5c78d045402ef112e377965c3206004e56c0c3388f451e0d2cee600"
+    },
+    {
+      "path": "ifa34-b130-harmonic/merge-receipt.json",
+      "bytes": 767227,
+      "sha256": "93f1bb4c8090ee57408ec86b4b2dee41f2e58183270cb21fa4e06cb065432cc9"
+    },
+    {
+      "path": "ifa34-b130-harmonic/receipt.json",
+      "bytes": 522278,
+      "sha256": "f7bb45249458b7ee1267b2336120e1977adb1de2395a8e0285982eff7b47067b"
+    },
+    {
+      "path": "ifa34-b130-harmonic/verify-receipt.json",
+      "bytes": 10337,
+      "sha256": "5e71e4ca4fbf7d7c78fa6d8da78e90cd029494f781b7d02c74a85541a144c6fa"
+    }
+  ],
+  "leaf_cap_replay": "python3 ifa34-b130-12mark-xcap/check.py",
+  "pythonpath": "."
+}

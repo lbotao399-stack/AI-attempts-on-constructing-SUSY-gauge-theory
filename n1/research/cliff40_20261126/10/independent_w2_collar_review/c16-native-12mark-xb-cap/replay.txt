@@ -1,0 +1,3 @@
+From a scratch copy of native/:
+python3 -I -B -W error restore.py
+PYTHONPATH=. python3 -B -W error ifa34-b130-12mark-xcap/manifest-check.py
