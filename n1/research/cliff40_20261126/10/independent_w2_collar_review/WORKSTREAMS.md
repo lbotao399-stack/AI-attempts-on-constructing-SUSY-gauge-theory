@@ -918,3 +918,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - E07 exact native q×w coefficient; surviving true positive term does not cancel currently proven partial negative. See [packet](./e07_native_mixed_qw_spatial_moment/README.md).
 
 - Prove an explicit original B08 two-slice source to physical trace comparison. See [packet](./b08_native_two_slice_trace_ratio/README.md).
+
+- Contract the original B08 physical translation-orbit covariance exactly. See [packet](./b08_native_four_hop_orbit_covariance/README.md).
