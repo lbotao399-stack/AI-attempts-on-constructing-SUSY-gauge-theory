@@ -974,3 +974,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C14: [complete genuine relative r sphere at m=0](c14-native-complete-relative-r-sphere/README.md) includes full p/r radial and full x through same-law raw integrals, removes all relative r angle clipping, and yields repaired ratio >8.3714e-15 on the named widened nonp support. Near-zero nonzero mass and ambient outer law remain open.
 
 - C15: [actual connected two-link covariance](c15-native-connected-two-link-scalar/README.md) integrates both genuine full SU2 links with their shared Wilson face and unchanged AP Pf; physical conditional variance >7.9e-9 and directed nonzero mean shift. No ambient mass, global gap, or quartet sign.
+
+- B08: [native zero-action toron spike paid by the raw Pfaffian](b08-native-toron-inverse-and-pf-suppression/README.md) controls a real temporal peak and a two-phase native window; inverse norm alone is not the marked cofactor. Generic flat-family twists and ambient original endpoint sign remain open.
