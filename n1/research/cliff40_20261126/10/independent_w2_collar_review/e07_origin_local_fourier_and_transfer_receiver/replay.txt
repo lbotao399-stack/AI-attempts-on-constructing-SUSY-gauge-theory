@@ -1,0 +1,8 @@
+$ python3 -I -B packet/check_origin.py
+PASS native AP roots across bare cap, exact alias cancellation, strict nonzero local-frequency coefficient
+$ python3 -I -B packet/check_transfer.py
+native beta=8 complement: negative spin-2 transfer mode (exact fractions)
+strictly positive mask m>=1/2: negative spin-12 transfer mode (exact fractions)
+AP trace floor does not imply externally fixed reduced denominator floor
+rank-one floor can hold with no positive all-mode relative multiplier
+PASS four raw-leg representative-rescaling controls
