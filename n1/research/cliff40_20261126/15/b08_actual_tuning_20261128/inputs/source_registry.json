@@ -1,0 +1,30 @@
+{
+  "input_commit": "df6f09e3ff32dc5a3ad2d36af0fcc7d59beba6c5",
+  "scope": "Exact research inputs consulted; no new credit or new copy of an imported theorem",
+  "sources": [
+    {
+      "local_path": "compact_ward_root.md",
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/domain/sources/compact_ward_root.md",
+      "commit": "df6f09e3ff32dc5a3ad2d36af0fcc7d59beba6c5",
+      "git_blob": "8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5",
+      "sha256": "30c660d449399a152378a47e540893f78cef1e4fcf55fe7f5ec86e0edd699e62",
+      "bytes": 29345
+    },
+    {
+      "local_path": "physical_mass_convexity.md",
+      "path": "n1/research/cliff40_20261126/15/b08_relative/ward/sources/physical_mass_convexity.md",
+      "commit": "df6f09e3ff32dc5a3ad2d36af0fcc7d59beba6c5",
+      "git_blob": "fff2a65b9b06e07de6a0fae4e316beab04e764ea",
+      "sha256": "932f6b260e537c0359d56b60ff09ff5a5cc9e1a9388b3316bc437d79a0a2da2a",
+      "bytes": 6913
+    },
+    {
+      "local_path": "polynomial_full_current_response.md",
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/response/polynomial_full_current_response.md",
+      "commit": "df6f09e3ff32dc5a3ad2d36af0fcc7d59beba6c5",
+      "git_blob": "30eacc3a0a63b289689f6081e673376358205ea8",
+      "sha256": "acd1864c37695048a1fb5bde78cb8810b98f31a8a1c46aa3d080da81a05feb60",
+      "bytes": 25730
+    }
+  ]
+}

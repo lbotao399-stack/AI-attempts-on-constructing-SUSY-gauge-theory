@@ -3595,3 +3595,43 @@ Strictness and engine author: /root/normalization; distinct reviewer: /root. Con
 The coordination checker previously assumed that the current score must equal only the historical map-refinement baseline plus its original increment. A separate bookkeeping fix now validates later reviewed proof updates under the unchanged map, with regression tests against missing or double-counted increments. The original ledger refinement history and all scientific criteria remain unchanged. This code fix adds no mathematical points.
 
 Science commit: adc1a824abc067c719c812d7ccc8070c79e58d0a. Evidence and generated assessment: bdfd520b132420fb3d939dfa8092baacc43d8231. New assessment blob: 6129dd40cc2124f3e68b995aec6caff7312fae50. All previous783 evidence records remain;248 route records are byte-for-data unchanged and four explicitly scoped Wilson records are updated with their earlier values preserved in the assessment update. Main is observed separately from the PR-reported base and is not modified.
+
+## 2026-11-27 · Original Ward common-zero geometry and strict residual certificates
+
+Human operator: Li Botao. Coordinator: ChatGPT, GPT-6 Astra Pro, `/root`.
+Original Wilson–Majorana route; Issue 149, task `cliff40-15`, PR 166.
+Exact input: `df6f09e3ff32dc5a3ad2d36af0fcc7d59beba6c5`.
+
+The [new bounded packet](n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/README.md)
+uses the accepted strict full-current Wronskian to identify exactly the
+local analytic ideal and common minimum multiplicities of the original
+Ward numerator/determinant pair with those of the two complete electric
+responses. Every real-cap determinant zero is a genuine original mixing
+pole. The complete mass-removal classification retains valid nearby
+small-residual witnesses; it does not fill the excluded common-zero point.
+
+The original strict physical residual is equivalent to
+`P^2-(eta/N)^2 delta_hat^2<0`. Complete signed raw-amplitude enclosures,
+independent-product errors and the exact logarithmic coupling give a
+rational mass search that terminates if and only if its supplied strict
+target has an actual witness. No actual tuned sequence or unconditional
+termination of this existence search is proved.
+
+The common-zero author is `/root/current_conditioning_audit`, with distinct
+analytic review by `/root/current_strictness_audit`. The scalar author is
+`/root`, with distinct analytic review by `/root/current_conditioning_audit`.
+The separate scope review is by `/root/current_acceptance_audit`;
+shared suggestions are disclosed. These are internal AI contributions.
+
+Actual finite verification: 12 + 14 = 26 declared grouped exact checks;
+4096 error corners are coverage within one scalar group. The unchanged
+18 consistency tests and both repository checks pass. The complete N=36
+physical integral was not evaluated. Source pins and replays are not
+counted again as new checks.
+
+**Additional credit: zero.** Map1.3.0 and the accepted Wilson score
+`202/5 = 40.40` remain unchanged. B08.3 still needs actual physical
+witnesses at the prescribed coupling with the original scaled-mass limit;
+B08.4–B08.5 retain their trajectory and critical-source obligations.
+The requested 40.45 has not been established. Both canonical assessment
+files and the entire ledger are preserved.

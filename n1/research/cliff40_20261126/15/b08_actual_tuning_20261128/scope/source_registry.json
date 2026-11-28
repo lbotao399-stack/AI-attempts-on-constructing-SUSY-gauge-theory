@@ -1,0 +1,51 @@
+{
+  "input_commit": "df6f09e3ff32dc5a3ad2d36af0fcc7d59beba6c5",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/current_acceptance_audit",
+  "human_operator": "Li Botao",
+  "date": "2026-11-27",
+  "timezone": "America/Los_Angeles",
+  "sources": [
+    {
+      "path": "n1/milestones/ledger.json",
+      "git_blob": "4a0f975695c375749f5ec003b4810b16af37dee8"
+    },
+    {
+      "path": "n1/milestones/B08_refinement_1_3.md",
+      "git_blob": "8a7bf9d5e893eb5ee23648cd69c10d1bc56d7bda"
+    },
+    {
+      "path": "n1/milestones/workflow.md",
+      "git_blob": "fd6c2e6c981165bc3db5016d7ed1c90620a805bb"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/conditioning/constructive_complete_physical_conditioning.md",
+      "git_blob": "276b71733bf4fe04fcd59f1b95d375ee88f3d1b0"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/shape/strict_physical_wronskian.md",
+      "git_blob": "34f54280596bfc1cf3ee0f00cae5a18413ee9939"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_numerator_conditioning/mass/full_ward_numerator_calibration.md",
+      "git_blob": "7045cdbdfecc4a2fb134032bbe202d44d89764ef"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_interacting/tuning/constructed_reference_mass_chart.md",
+      "git_blob": "28c867de95deeec9868f4afa8d50d5f98bfca3d4"
+    },
+    {
+      "path": "n1/research/stage41_ward_20261124/mass/ordered_limit_separation.md",
+      "git_blob": "dd2e4c2235934d39fe77fcbc179fa676a7e36273"
+    },
+    {
+      "path": "n1/research/stage41_ward_20261124/mass/terminal_ward_root_stability.md",
+      "git_blob": "84eda33e5ca98db9aefcb8361030e9efc2cc6ecb"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_numerator_conditioning/conditioning/constructive_original_mass_calibration.md",
+      "git_blob": "9d3f56eb7848cbe298b6d329844c4597c3f19e83"
+    }
+  ],
+  "new_credit": "0",
+  "scope": "Planning inventory and direct algebraic consequence; no actual tuning or trajectory theorem."
+}

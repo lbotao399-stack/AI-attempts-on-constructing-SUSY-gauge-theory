@@ -1,0 +1,93 @@
+{
+  "actual_tuned_mass_established": false,
+  "additional_score_credit": 0,
+  "command": "python3 -I -B continuation40p45/tuning/verify_original_scalar_residual_certificate.py",
+  "decision": "accept_stated_scalar_certificate_and_strict_witness_search",
+  "declared_exact_grouped_checks": 14,
+  "effective_precision_schedule_established": false,
+  "exit_code": 0,
+  "external_human_or_formal_verification": false,
+  "files": [
+    {
+      "bytes": 12292,
+      "git_blob": "9bd4840d41425387960150445cc9ffd27f09ee9f",
+      "path": "original_scalar_residual_certificate.md",
+      "sha256": "4389968b76d450e6d8c67545a6c9fb26f614601d6ab19b623380cfd54b35253c"
+    },
+    {
+      "bytes": 10076,
+      "git_blob": "9b7d8a0796b4f567bcbb696303711da6fedd13e8",
+      "path": "verify_original_scalar_residual_certificate.py",
+      "sha256": "841b2f379279bf457e31a51c52b878672629bab3535cee01c278ecf383d7b6cd"
+    },
+    {
+      "bytes": 1423,
+      "git_blob": "13aa3efaba8aae3462d03540d7e21e202aeb1a0f",
+      "path": "original_scalar_residual_certificate.json",
+      "sha256": "4b75864d1a3c8c1558a7a6f24b4bed1ca6d6039530b318e66b654fe660e80f09"
+    },
+    {
+      "bytes": 1423,
+      "git_blob": "13aa3efaba8aae3462d03540d7e21e202aeb1a0f",
+      "path": "scalar_reviewer_replay.json",
+      "sha256": "4b75864d1a3c8c1558a7a6f24b4bed1ca6d6039530b318e66b654fe660e80f09"
+    },
+    {
+      "bytes": 8502,
+      "git_blob": "b8f6cda406684d1fdb67a8b3ed42b639dd1c702f",
+      "path": "scalar_analytic_review.md",
+      "sha256": "d6d6a15928afd8d10b852b56e6109050ac9c916721f3ecf34e744d7f0ad0bb04"
+    },
+    {
+      "bytes": 13784,
+      "git_blob": "878b4443251dbf02417eccb338b9781de718b051",
+      "path": "original_ward_common_zero_geometry.md",
+      "sha256": "acd66485703e2d4f2982a25d0f12f99d20a39f3c8066bb224a266f18043739ef"
+    },
+    {
+      "bytes": 1793,
+      "git_blob": "02b493d68a98b3e84c1416a860c56a3c71c004a5",
+      "path": "source_registry.json",
+      "sha256": "b981ae4c47cc37d476db5d2007f453f273770562c48b4adba2e052a054344ee7"
+    },
+    {
+      "bytes": 15030,
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "path": "sources/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "bytes": 19266,
+      "git_blob": "34f54280596bfc1cf3ee0f00cae5a18413ee9939",
+      "path": "sources/strict_physical_wronskian.md",
+      "sha256": "7e1c4def2b2676ab96edc83b67eba417d3a1c075f677bc7faad03688cdf7b87f"
+    },
+    {
+      "bytes": 30110,
+      "git_blob": "276b71733bf4fe04fcd59f1b95d375ee88f3d1b0",
+      "path": "sources/constructive_complete_physical_conditioning.md",
+      "sha256": "63342d2b89035dd2a77725b6986ac7910fcff37d4dbb6c4f4f8bc4faee3ba736"
+    },
+    {
+      "bytes": 15486,
+      "git_blob": "7045cdbdfecc4a2fb134032bbe202d44d89764ef",
+      "path": "sources/full_ward_numerator_calibration.md",
+      "sha256": "5a1ae0486b6a85c8a820f0b79307e6d11bfc9a8360bd40194cf8246e6b393aa7"
+    }
+  ],
+  "full_physical_integrals_evaluated": [],
+  "human_operator": "Li Botao",
+  "independent_error_corners_inside_one_group": 4096,
+  "input_commit": "df6f09e3ff32dc5a3ad2d36af0fcc7d59beba6c5",
+  "proof_or_checker_modified_during_replay": false,
+  "python_version": "3.12.14",
+  "replay_byte_identical": true,
+  "reviewed_at_utc": "2026-11-28T04:57:03.966766+00:00",
+  "reviewed_author": "ChatGPT, GPT-6 Astra Pro, /root",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/current_conditioning_audit",
+  "schema_version": 1,
+  "search_unconditionally_terminating": false,
+  "shared_contribution": "Reviewer authored the companion common-zero geometry, which has its own distinct review, and suggested the final effective-selection clarification. This is a distinct review of the root-authored scalar equivalence, error supplier, search and verifier, not an independent review of the reviewer-authored companion.",
+  "source_pin_count_separate": 4,
+  "source_pins_verified": true
+}

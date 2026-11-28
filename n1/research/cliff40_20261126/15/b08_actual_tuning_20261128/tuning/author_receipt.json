@@ -1,0 +1,31 @@
+{
+  "human_operator": "Li Botao",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/current_conditioning_audit",
+  "input_commit": "df6f09e3ff32dc5a3ad2d36af0fcc7d59beba6c5",
+  "commands": [
+    {
+      "command": "python3 -I -B continuation40p45/tuning/verify_original_ward_common_zero_geometry.py",
+      "result": "passed; certificate written after development repair"
+    },
+    {
+      "command": "python3 -I -B continuation40p45/tuning/verify_original_ward_common_zero_geometry.py --check",
+      "result": "passed; author replay byte-identical to final certificate"
+    }
+  ],
+  "declared_primary_grouped_checks": 12,
+  "development_record": [
+    "Initial verifier run failed on a Python integer fixture lacking .subs; all fixture polynomials were canonically converted with sympy.sympify. No theorem changed.",
+    "Auxiliary nearby-mass controls were restricted explicitly to the original signed cap before final freezing."
+  ],
+  "hashes": {
+    "original_ward_common_zero_geometry.md": "acd66485703e2d4f2982a25d0f12f99d20a39f3c8066bb224a266f18043739ef",
+    "verify_original_ward_common_zero_geometry.py": "73025cbd93a0975491047e91b01e2a67bf67a4aae0ac53d28333d435320257ff",
+    "original_ward_common_zero_geometry_certificate.json": "ed6ca7cb49d44d407b7df4ffeea8cf27f3f97effcebb74e7bf34d39c0bb02fb8",
+    "source_registry.json": "b981ae4c47cc37d476db5d2007f453f273770562c48b4adba2e052a054344ee7"
+  },
+  "python": "3.12.14",
+  "sympy": "1.14.0",
+  "external_referee_review": false,
+  "actual_tuned_mass_established": false,
+  "new_credit": 0
+}

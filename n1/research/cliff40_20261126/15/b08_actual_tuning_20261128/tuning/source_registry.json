@@ -1,0 +1,37 @@
+{
+  "input_commit": "df6f09e3ff32dc5a3ad2d36af0fcc7d59beba6c5",
+  "sources": [
+    {
+      "local_path": "sources/original_condition.md",
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/inputs/original_condition.md",
+      "commit": "df6f09e3ff32dc5a3ad2d36af0fcc7d59beba6c5",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "bytes": 15030
+    },
+    {
+      "local_path": "sources/strict_physical_wronskian.md",
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/shape/strict_physical_wronskian.md",
+      "commit": "df6f09e3ff32dc5a3ad2d36af0fcc7d59beba6c5",
+      "git_blob": "34f54280596bfc1cf3ee0f00cae5a18413ee9939",
+      "sha256": "7e1c4def2b2676ab96edc83b67eba417d3a1c075f677bc7faad03688cdf7b87f",
+      "bytes": 19266
+    },
+    {
+      "local_path": "sources/constructive_complete_physical_conditioning.md",
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/conditioning/constructive_complete_physical_conditioning.md",
+      "commit": "df6f09e3ff32dc5a3ad2d36af0fcc7d59beba6c5",
+      "git_blob": "276b71733bf4fe04fcd59f1b95d375ee88f3d1b0",
+      "sha256": "63342d2b89035dd2a77725b6986ac7910fcff37d4dbb6c4f4f8bc4faee3ba736",
+      "bytes": 30110
+    },
+    {
+      "local_path": "sources/full_ward_numerator_calibration.md",
+      "path": "n1/research/cliff40_20261126/15/b08_numerator_conditioning/mass/full_ward_numerator_calibration.md",
+      "commit": "df6f09e3ff32dc5a3ad2d36af0fcc7d59beba6c5",
+      "git_blob": "7045cdbdfecc4a2fb134032bbe202d44d89764ef",
+      "sha256": "5a1ae0486b6a85c8a820f0b79307e6d11bfc9a8360bd40194cf8246e6b393aa7",
+      "bytes": 15486
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "input_commit": "df6f09e3ff32dc5a3ad2d36af0fcc7d59beba6c5",
+  "claim": "Exact finite scalar-certificate arithmetic and auxiliary negative controls",
+  "check_count": 14,
+  "check_names": [
+    "independent_integrations_cannot_be_replaced_by_one_history",
+    "exact_N36_logarithmic_coupling_enclosure_and_nesting",
+    "logarithm_tail_bounds_a_distinct_small_integer",
+    "4096_independent_amplitude_and_error_corners",
+    "strict_regular_point_is_certified_with_all_product_errors",
+    "equality_at_requested_mass_bound_is_rejected",
+    "common_zero_is_rejected_even_when_raw_numerator_is_zero",
+    "noncommon_determinant_zero_is_rejected",
+    "unresolved_error_is_not_declared_a_witness",
+    "near_common_zero_residual_route_is_retained_inside_original_cap",
+    "ordinary_mass_pole_cannot_pass_the_scalar_test",
+    "positive_highest_coefficient_does_not_supply_a_witness",
+    "dyadic_search_returns_only_a_certified_in_cap_fixture",
+    "exact_N36_scalar_degree_and_leading_constant"
+  ],
+  "all_passed": true,
+  "independent_error_corners": 4096,
+  "maximum_corner_scalar_error": "1014120287/132710400",
+  "dyadic_fixture": {
+    "stage": 9,
+    "mass": "-1/2592",
+    "strict_upper_bound": "-13377871/53747712",
+    "grid_evaluations": 519
+  },
+  "N36_scalar_degree": 40310736,
+  "full_physical_integrals_evaluated": [],
+  "actual_tuned_mass_sequence_constructed": false,
+  "new_completion_credit": "0"
+}
