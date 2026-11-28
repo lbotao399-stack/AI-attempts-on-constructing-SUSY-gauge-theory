@@ -1,0 +1,3 @@
+In native/ restore any large JSON from its .gz.b64.txt with base64 -D -i FILE.gz.b64.txt | gzip -dc > FILE on macOS, or base64 -d on GNU/Linux. Verify large-input-sha256.txt. Save the exact JSON reference first:
+python3 -I -B -W error e07_kl_wide_x_sign_definite_union.py | diff -u replay-cold.out -
+Compare the regenerated JSON against the saved reference. Independent exact cold and portable checks passed.

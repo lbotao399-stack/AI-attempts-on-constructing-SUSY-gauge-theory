@@ -1,0 +1,2 @@
+# C14: one genuinely sign-definite raw common-repair union
+Retain the full negative open region and trim exactly one quiet physical outer cap on the positive side. Over the literal same native H-repair positive uncut denominator, the selected joined sign is strictly below −3.20349e-6 across the entire target mass cap, retaining more than 51.199% of the previous named positive marker mass. The equal-volume full pair remains unresolved, with an explicit directed enclosure that permits both signs; its tiny numerical contrast is not certified.
