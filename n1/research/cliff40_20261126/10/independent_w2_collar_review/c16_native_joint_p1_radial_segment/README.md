@@ -1,0 +1,2 @@
+# C16: broader genuine p1 radial segment with the full p2 chart
+Under the same original joint Gibbs law with all 168 native variables integrated, p1's radial span increases by about 188× while p2 retains its entire inherited radial×direction chart and earlier support caps remain. Exact positive Bernstein subdivision and the sharper fourth-moment covariance bound give mixed upper −.466125259552 on p1∈[-3/5,-783351/1313801] with confined p1 direction. Wider sufficient-bound failure does not imply reversal or certify unrestricted supports.

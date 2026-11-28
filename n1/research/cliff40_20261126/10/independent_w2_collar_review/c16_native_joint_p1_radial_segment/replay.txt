@@ -1,0 +1,3 @@
+Overlay native/ into the original fifth-cycle replay tree and regenerate pinned a145.csv.
+Save ifleft-right-p1seg/receipt.json, run bash ifleft-right-p1seg/run.sh, then compare rewritten receipt.json with the frozen reference and scan.csv with expected-scan.csv.txt.
+Independent clean scanner rebuild and both outputs exactly matched.
