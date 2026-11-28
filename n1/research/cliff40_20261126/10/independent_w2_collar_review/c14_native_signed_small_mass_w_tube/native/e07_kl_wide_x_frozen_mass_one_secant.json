@@ -1,0 +1,22 @@
+{
+  "scope": "frozen p/r/exterior axial w or rotating w tube, true full x with original signed common Pfree, |m|<=1e-9",
+  "endpoints": [
+    [
+      -7.786374009449024e-18,
+      -7.786374009449024e-18
+    ],
+    [
+      -7.786375894039889e-18,
+      -7.786375894039889e-18
+    ]
+  ],
+  "mass_derivative_bound": 5.328590158589688e-10,
+  "mass_frozen_margin": 6.720657862321952e-18,
+  "mass_w_tube_margin": 4.4225328623219515e-18,
+  "inputs": {
+    "e07_kl_wide_x_directed_cofactor.json": "dc124ba3310579bf223d804dd1c9bd687692c3441f0c65e5e7b0bdd9866c946e",
+    "e07_kl_wide_x_directed_cofactor_mp.json": "0971026cd8856a6824848b27a2dc68a53db84e730329283522a66d51147bbbd2",
+    "e07_kl_wide_x_actual_chart_gate.json": "895f5f656fb6c0f4bb8dea75c51346d7cdb31cfca015404efc582918cc517336",
+    "e07_kl_wide_x_frozen_w_rotating_gate.json": "09e7e7f2c39ec5f0755f406dae5067b3d2ec65559a81b13c62c9dcd8cde6bb36"
+  }
+}

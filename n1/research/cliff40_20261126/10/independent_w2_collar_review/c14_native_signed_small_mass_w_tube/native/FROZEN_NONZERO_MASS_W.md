@@ -1,0 +1,14 @@
+# Frozen C14: physical nonzero mass plus true w tube
+
+AP N6 beta8; retain the exact opposite physical r centers, p center, and all other frozen exterior links. Continue integrating actual x on full SU2 with its true six Wilson faces. Use a common positive normalizing factor Pf_free(m) and the true x tilt integral, and the signed raw paired half-sum, never a sum of separately divided chart ratios.
+
+The m=0 directed cofactor is strictly below -7.78637400944902445e-18. Pair the two original measured mass slopes as a half-sum; their native directed per-arm slope error is at most 1.2e-7 and the original verified raw second derivative bound is 9320170779439703/8745468750000000. Taylor, with no assumption of m→−m symmetry, yields a strict half-sum <−4.18589e−18 for every |m|≤3e−11.
+
+At this exterior q=w. The literal t2/3/4 clover rows, B0 and every x-staple face are q-independent. Thus varying w changes only the original AP Dirac rank-eight link and Pf in the x-dependent raw polynomial; the outside Wilson factor and true H(w) are positive common multipliers and are never assigned fake x dependence. For q′ at chord rho, ||Δ D||≤2rho, using exact SO3 rotation difference and the orthogonal two directed spin blocks. Original q/w-centered 36 Gaussian x nodes have ||G||≤12, ||C||F<1.7, ||GS||F≤.00055 and P/P_free≤1.02, transported across the small mass region. Use Schur/resolvent identity and rank-eight log-Pf finite update. Haar cap rho=5e−17 around w0 incurs half-sum pad <2.28903e−18, leaves margin >1.89597e−18: true 3D positive Haar mass.
+
+A larger geometric choice is also rigorous. Global color-1 conjugation preserves p, both r centers, all frozen identity links and full x Haar; it rotates the w vector perpendicular to color1 arbitrarily. It maps θ→−θ for each such axis, so the x-integrated half-sum is exactly even in θ, and its derivative zero at 0. Literal ordered temporal rank-eight update has ||D′||≤2 and ||D″||≤4 along θ. Source is fixed, and node-wise resolvent plus exact log Pf derivative bound gives |∂θ² N_even|<14 at all |θ|≤5.000003e−7. Hence whole azimuth of w directions perpendicular to color1, and all radii |θ−θ0|≤2e−13 with θ0=2arctan(2.5e−7), cost <1.30318e−18. Opening full SU2 chord 2e−17 around every center in that rotating band costs <9.94945e−19 more. Paired repaired sign is still strict pending division by positive D, common half-sum <−1.88688e−18. This is a real tube extending in the original w, with all other exterior links fixed: it does not certify the complete physical W-prime pair, the full previous w cap, or all |m|≤1/41472.
+
+Replay from the restored pinned native rehearsal tree:
+python3 -W error e07_kl_wide_x_frozen_mass_gate.py
+python3 -W error e07_kl_wide_x_frozen_w_gate.py
+python3 -W error e07_kl_wide_x_frozen_w_rotating_gate.py

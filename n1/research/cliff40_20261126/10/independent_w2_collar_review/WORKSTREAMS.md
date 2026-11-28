@@ -854,3 +854,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - Bound the full native C15 prevalence of the weak-frustration reduction. See [packet](./c15_native_seam_stratum_prevalence/README.md).
 
 - E07 global fixed-radius physical spin2 kernel reduces to 61 explicit raw signed moments, uniform rigorous tail. See [packet](./e07_native_full_spin2_moment_receiver/README.md).
+
+- Extend the original C14 frozen even sign through small mass and physical w. See [packet](./c14_native_signed_small_mass_w_tube/README.md).

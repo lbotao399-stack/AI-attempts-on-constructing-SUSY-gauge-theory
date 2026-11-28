@@ -1,0 +1,2 @@
+# C14 original frozen-exterior sign on a real small mass and w tube
+The common original even half-sum stays below −5.0069e−19 over |m|≤2.6e−9 and the full-azimuth genuine w tube. Use original mass-plus transfer and independent directionally matched solver, conservative secant derivative and exact native rank-eight remainder. Other exterior directions remain frozen. No all-mass or full-support signed result.

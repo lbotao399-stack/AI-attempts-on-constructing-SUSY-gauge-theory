@@ -1,0 +1,8 @@
+{
+  "scope": "full azimuth transverse to color1, fixed p/r/rest and original complete x, |m|<=3e-11",
+  "radial": 2e-13,
+  "cap": 2e-17,
+  "H2": 13.03169686,
+  "margin": 1.8868854520981858e-18,
+  "source_sha": "e973044a5eaf62a2a3c3c7218f87134b432671e5b5fb0e05bb2326e1eda14743"
+}
