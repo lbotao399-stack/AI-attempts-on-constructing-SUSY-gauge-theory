@@ -912,3 +912,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - Reduce the native C15 measured correction with a shared-history estimator. See [packet](./c15_native_coupled_even_estimator/README.md).
 
 - Recover the exact original C14 color-orbit measure without changing the sign. See [packet](./c14_native_rooted_color_orbit/README.md).
+
+- C16 sharply contracted true G7 residual with actual source-side contact. See [packet](./c16_original_g7_sharp_source_join/README.md).

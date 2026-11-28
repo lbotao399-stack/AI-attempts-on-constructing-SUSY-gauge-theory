@@ -1,0 +1,2 @@
+# C16 actual sharp G7 native raw supplier, with one source-bearing join
+True original angular parity eliminates most first and pair terms. The surviving joint harmonic with original frontier directions is contracted explicitly; true residuals are bounded before any normalization. At the pinned supported frontier, the G7 raw Z interval is about 52 times narrower, and one real source-bearing core connection produces a strictly nonzero K_G7*S_core term. This does not close whole A34/B130 or determine the full radial union.

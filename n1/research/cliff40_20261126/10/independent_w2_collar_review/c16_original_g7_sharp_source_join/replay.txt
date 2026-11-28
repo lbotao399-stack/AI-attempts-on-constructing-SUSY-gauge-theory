@@ -1,0 +1,1 @@
+Restore the original C16 replay tree used by the joint G7 packet and original left core, including 145/151 quadrature sources. Overlay native/ and run bash ifnative-g7-sharp/run.sh; verify raw.csv, receipt.json and compose.json. Independent cold rebuilding and all three files matched exactly.

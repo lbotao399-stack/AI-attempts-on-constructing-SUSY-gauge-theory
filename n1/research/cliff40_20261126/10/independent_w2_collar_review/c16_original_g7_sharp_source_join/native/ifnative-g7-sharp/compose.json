@@ -1,0 +1,61 @@
+{
+  "scope": "directed raw assembly of complete G7 enclosure and actual source-bearing core even only; original X and Y remain fixed arguments, no G7 factor duplicated",
+  "marked_even": [
+    5,
+    3,
+    6,
+    4
+  ],
+  "existing_frontier_odd": [
+    5,
+    3,
+    6,
+    3
+  ],
+  "other_core_odd": [
+    6,
+    3,
+    6,
+    4
+  ],
+  "physical_source_n": [
+    1,
+    0,
+    0
+  ],
+  "Y_boundary": [
+    "5/13",
+    "12/13",
+    "0",
+    "0"
+  ],
+  "actual_J_raw_intervals_approx": [
+    [
+      1.0664157425097925e+96,
+      1.0696675441902245e+96
+    ],
+    [
+      3.4630299221349005e+98,
+      3.4822471348842425e+98
+    ],
+    [
+      -2.0496096856403618e+95,
+      -2.0433788485394375e+95
+    ],
+    [
+      -6.697758526812038e+97,
+      -6.660858974809707e+97
+    ]
+  ],
+  "native_K_G7_S_core_cross_approx": [
+    -6.554438774448992e+97,
+    -6.517974916148039e+97
+  ],
+  "source_probe_still_conditioned": true,
+  "complete_A34": false,
+  "sha": {
+    "ifnative-g7-sharp/compose.py": "273020f2357ed08949007e4f2d67664658232cbc7c1b03214875d84293f30792",
+    "ifnative-g7-sharp/receipt.json": "ef88483a325a4648e787083b8bceb609e3fcee9ff4f74f980785fea6731a5357",
+    "ifnative-a34/check.py": "e6d87fa339322f7e9daacd9412010df0bb367015552f0d34a5c34646e23e3331"
+  }
+}
