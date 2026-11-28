@@ -1156,3 +1156,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [Sharp B08 physical heat Gram receiver](b08_sharp_heat_gram_receiver/README.md): oriented determinant lower from a 14-slot common native tape, no actual tape or B08 credit.
 
 - [W5 Gauss-invariant overlapping-loop triplet receiver](w5_gauss_two_loop_triplet_receiver/README.md): exact singlet subtraction under actual normalized tagged kernel, average only, fixed-V G2 remains open.
+
+- [Fixed E07 magnetic scalar symmetry stabilizer](e07_fixed_magnetic_symmetry_stabilizer/README.md): all native stabilizer isometries even; exact partial-only shift breaks Wilson law; no full-law sign.

@@ -1,0 +1,4 @@
+$ python3 -I -B packet/check_stabilizer.py
+PASS exact ordered time stabilizer, 48 spatial isometries and physical reflection Clifford action
+$ python3 -I -B packet/check_stripe.py
+PASS actual native quaternion Wilson defect and coherent stripe symmetry algebra
