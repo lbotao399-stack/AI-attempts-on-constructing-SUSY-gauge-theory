@@ -1,0 +1,30 @@
+{
+  "phase": "accounting",
+  "commit": "bdfd520b132420fb3d939dfa8092baacc43d8231",
+  "tree_sha": "26e7423b0559b5454a790abc0562e63e9766f498",
+  "parent_commit": "2d52ef1972283c1be2ab9b9215e14fab71083fcb",
+  "input_commit": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+  "changed_paths": [
+    "coordination/manage.py",
+    "coordination/test_manage.py",
+    "n1/milestones/README.md",
+    "n1/milestones/assessment.json",
+    "n1/milestones/catalog.md",
+    "n1/milestones/manage.py"
+  ],
+  "total_blobs": 2176,
+  "no_deletions": true,
+  "no_unexpected_paths": true,
+  "all_input_file_modes_preserved": true,
+  "all_science_additions_preserved": true,
+  "ledger_blob_unchanged": "4a0f975695c375749f5ec003b4810b16af37dee8",
+  "changed_blobs": {
+    "coordination/manage.py": "ac6e9b9717e9bb1d78a283c0be0a794fd130809a",
+    "coordination/test_manage.py": "e1f00ef68ddb23d697fe70dbcf64dc3f5ac7069f",
+    "n1/milestones/README.md": "7958362ab8fd33a85a070bf34513f570e272da9f",
+    "n1/milestones/assessment.json": "6129dd40cc2124f3e68b995aec6caff7312fae50",
+    "n1/milestones/catalog.md": "c790d8c3b519fa8daef79bff3f6ea0fdc748931f",
+    "n1/milestones/manage.py": "4cf25e2269edcea4141e38dd511c56bb87348b7b"
+  },
+  "total_blob_count": 2176
+}

@@ -1,0 +1,43 @@
+{
+  "human_operator": "Li Botao",
+  "coordinator": "ChatGPT, GPT-6 Astra Pro, /root",
+  "date": "2026-11-28",
+  "timezone": "Asia/Shanghai",
+  "task": "cliff40-15",
+  "issue": 149,
+  "pull_request": 166,
+  "input_commit": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+  "science_commit": "adc1a824abc067c719c812d7ccc8070c79e58d0a",
+  "evidence_commit": "bdfd520b132420fb3d939dfa8092baacc43d8231",
+  "ledger_application_commit": "2d52ef1972283c1be2ab9b9215e14fab71083fcb",
+  "main_observation": {
+    "date": "2026-11-28",
+    "timezone": "Asia/Shanghai",
+    "observed_main": "61b897890d484965342668166e09c36be137a77f",
+    "pr_reported_base_sha": "aac65b7e7e20d09d761487254c62fb962c06301c",
+    "observation_sources": [
+      "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/ref/heads/main",
+      "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/branches/main",
+      "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commits/main"
+    ],
+    "interpretation": "Actual main is read from the ref, branch and commit endpoints; the separate PR-reported base SHA is retained as PR metadata, not substituted for main."
+  },
+  "provenance_commit": "This commit; its parent is the exact evidence commit above.",
+  "authorization": "User authorized continued research and GitHub submission until40.40.",
+  "ref_update": "Fast-forward only; expected prior branch head f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+  "publication_review": "Distinct internal AI accounting/preservation review by /root/normalization; its strictness and engine authorship is excluded from independent science acceptance and separately reviewed by /root.",
+  "assessment_blob": "6129dd40cc2124f3e68b995aec6caff7312fae50",
+  "accepted_wilson_score": {
+    "numerator": 202,
+    "denominator": 5
+  },
+  "new_mathematical_credit": {
+    "numerator": 2,
+    "denominator": 25
+  },
+  "accounting_credit": {
+    "numerator": 0,
+    "denominator": 1
+  },
+  "target_40p40_established": true
+}

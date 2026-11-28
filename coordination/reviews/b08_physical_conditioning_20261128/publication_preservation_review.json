@@ -1,0 +1,361 @@
+{
+  "schema_version": 1,
+  "review_type": "Distinct internal AI publication-preservation and unchanged-map accounting review",
+  "decision": "accepted_at_the_pinned_scope",
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/normalization",
+  "date": "2026-11-28",
+  "timezone": "Asia/Shanghai",
+  "task": "cliff40-15",
+  "issue": 149,
+  "pull_request": 166,
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "branch": "work/149-joint-rg-defect-20261126",
+  "input_commit": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+  "input_tree": "7d15415e1de12a513f3b0e0d2d23d6c4c38f76f9",
+  "authorship_boundary": {
+    "reviewer_authored": [
+      "shape/strict_physical_wronskian.md",
+      "conditioning_checks/verify_exact_conditioning_engine.py"
+    ],
+    "own_science_independently_accepted_here": false,
+    "distinct_reviewer_of_own_science": "/root",
+    "constructive_conditioning_author": "/root",
+    "constructive_conditioning_distinct_analytic_reviewer": "/root/physical_current",
+    "unchanged_gate_conjunction_reviewer": "/root/scope_review",
+    "accounting_code_author": "/root/physical_current",
+    "accounting_code_distinct_reviewer": "/root/normalization",
+    "human_refereeing_claimed": false,
+    "formal_proof_verification_claimed": false
+  },
+  "remote_object_audits": {
+    "science": {
+      "commit": "adc1a824abc067c719c812d7ccc8070c79e58d0a",
+      "tree": "98e646a96642ad66bbc26096a606a3c61a9bf914",
+      "parent": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+      "nontruncated": true,
+      "input_blobs": 2128,
+      "added_blobs": 48,
+      "total_blobs": 2176,
+      "all_old_blobs_and_modes_preserved": true,
+      "all_new_blobs_and_modes_match_plan": true,
+      "unexpected_paths": false
+    },
+    "evidence_application": {
+      "commit": "2d52ef1972283c1be2ab9b9215e14fab71083fcb",
+      "tree": "ad92eb4963353f731d0dd5045da9165c743abb44",
+      "parent": "adc1a824abc067c719c812d7ccc8070c79e58d0a",
+      "nontruncated": true,
+      "old_blobs": 2176,
+      "total_blobs": 2176,
+      "changed_files": [
+        {
+          "path": "README.md",
+          "blob": "b01490c7b960a1304a5d3e71a4c15264ac49bd79",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/README.md",
+          "blob": "c2ca17e5de2719546401334898745c0411fa6607",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/milestones/README.md",
+          "blob": "7b7933c46c6750276296161fa234d9685b719c77",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/milestones/assessment.json",
+          "blob": "b885853bdd90ab825280e080b6cfd8b1bdaebd64",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/milestones/catalog.md",
+          "blob": "9327ed50873c1334ee6da4759db29a66b5c6f100",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/milestones/ledger.json",
+          "blob": "4a0f975695c375749f5ec003b4810b16af37dee8",
+          "mode": "100644"
+        }
+      ],
+      "all_other_blobs_and_modes_preserved": true,
+      "failures": []
+    },
+    "accounting_repair": {
+      "commit": "bdfd520b132420fb3d939dfa8092baacc43d8231",
+      "tree": "26e7423b0559b5454a790abc0562e63e9766f498",
+      "parent": "2d52ef1972283c1be2ab9b9215e14fab71083fcb",
+      "nontruncated": true,
+      "total_blobs": 2176,
+      "changed_files": [
+        {
+          "path": "coordination/manage.py",
+          "blob": "ac6e9b9717e9bb1d78a283c0be0a794fd130809a",
+          "mode": "100644"
+        },
+        {
+          "path": "coordination/test_manage.py",
+          "blob": "e1f00ef68ddb23d697fe70dbcf64dc3f5ac7069f",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/milestones/README.md",
+          "blob": "7958362ab8fd33a85a070bf34513f570e272da9f",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/milestones/assessment.json",
+          "blob": "6129dd40cc2124f3e68b995aec6caff7312fae50",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/milestones/catalog.md",
+          "blob": "c790d8c3b519fa8daef79bff3f6ea0fdc748931f",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/milestones/manage.py",
+          "blob": "4cf25e2269edcea4141e38dd511c56bb87348b7b",
+          "mode": "100644"
+        }
+      ],
+      "all_other_blobs_and_modes_preserved": true,
+      "ledger_blob": "4a0f975695c375749f5ec003b4810b16af37dee8",
+      "canonical_assessment_blob": "6129dd40cc2124f3e68b995aec6caff7312fae50",
+      "all_science_files_unchanged": true,
+      "failures": []
+    },
+    "method": "Independent GET of actual Git commit and nontruncated recursive tree objects, complete blob/mode comparison against parent maps and concrete plans."
+  },
+  "ledger_preservation": {
+    "branch_record_changed": [
+      20
+    ],
+    "changed_route_records": [
+      [
+        "B08",
+        "wilson_majorana"
+      ],
+      [
+        "B08.2",
+        "wilson_majorana"
+      ],
+      [
+        "B08.2.2",
+        "wilson_majorana"
+      ],
+      [
+        "B08.2.2.2",
+        "wilson_majorana"
+      ]
+    ],
+    "current_ledger_git_blob": "4a0f975695c375749f5ec003b4810b16af37dee8",
+    "exact_whole_ledger_reversal": true,
+    "new_evidence_records": 23,
+    "old_assessment_updates_preserved": 37,
+    "old_evidence_prefix": 783,
+    "route_records": 252,
+    "scores": {
+      "native_corners": {
+        "after": "26",
+        "before": "26",
+        "delta": "0"
+      },
+      "native_original": {
+        "after": "25",
+        "before": "25",
+        "delta": "0"
+      },
+      "wilson_majorana": {
+        "after": "202/5",
+        "before": "1008/25",
+        "delta": "2/25"
+      }
+    },
+    "scoring_revision_unchanged": true,
+    "unchanged_route_records": 248
+  },
+  "score": {
+    "map_version": "1.3.0",
+    "stable_milestones": 75,
+    "atomic_gates": 81,
+    "total_weight": 100,
+    "previous_wilson": {
+      "numerator": 1008,
+      "denominator": 25
+    },
+    "new_mathematical_credit": {
+      "numerator": 2,
+      "denominator": 25
+    },
+    "new_accounting_credit": {
+      "numerator": 0,
+      "denominator": 1
+    },
+    "current_wilson": {
+      "numerator": 202,
+      "denominator": 5
+    },
+    "native_original": {
+      "numerator": 25,
+      "denominator": 1
+    },
+    "native_corners": {
+      "numerator": 26,
+      "denominator": 1
+    },
+    "main_only": {
+      "native_original": 20,
+      "native_corners": 21,
+      "wilson_majorana": 0
+    },
+    "newly_complete_leaf": "wilson_majorana:B08.2.2.2",
+    "derived_conjunctions_without_extra_credit": [
+      "wilson_majorana:B08.2.2",
+      "wilson_majorana:B08.2"
+    ],
+    "original_B08_remains_open": true,
+    "criteria_weights_and_revision_history_unchanged": true,
+    "general_theta_family": "unassessed"
+  },
+  "accounting_code_review": {
+    "code_sha256": {
+      "coordination/manage.py": "2f8064e92438da693797becda0c12a4bc57eca6fc949787f892d33ed33574139",
+      "coordination/test_manage.py": "109214de804aeca914874c7cae43064c973f578b1034471949d3f7cbd85c254e",
+      "n1/milestones/manage.py": "668d2acbf3e4b325fd79d7a2429fa3d7e799893bcc73046ffa1cb4dae2aa9a3a"
+    },
+    "map_1_0_fixture_accepts_and_renders_identically": true,
+    "old_pinned_assessment_accepts_unchanged": true,
+    "results": {
+      "input_metadata": {
+        "coordination_validation_with_exact_new_blob_pin": true,
+        "identical_assessment_except_exported_history": true,
+        "ledger_mutated": false,
+        "post_anchor_records": 5,
+        "post_anchor_totals": {
+          "native_corners": "0",
+          "native_original": "0",
+          "wilson_majorana": "0"
+        },
+        "unchanged_revision": true
+      },
+      "work": {
+        "coordination_validation_with_exact_new_blob_pin": true,
+        "identical_assessment_except_exported_history": true,
+        "ledger_mutated": false,
+        "post_anchor_records": 6,
+        "post_anchor_totals": {
+          "native_corners": "0",
+          "native_original": "0",
+          "wilson_majorana": "2/25"
+        },
+        "unchanged_revision": true
+      }
+    }
+  },
+  "assessment_export": {
+    "historical_anchor": "5e00d7b396f2292603f10d290053175e56e2f2a2",
+    "anchor_index": 31,
+    "exported_post_anchor_commits": [
+      "f8a66b7bac4860f046683220c4a23f2fb3bf5db2",
+      "7861bf9c3efaf31afcb26b9bf53aa888809d4e59",
+      "f40e1a042583e055d7984f66e99c9099a55288df",
+      "deedd063a2ae0dec8ce26feb6a41ccf8dbd15fe8",
+      "837487a109e779799e03f60e992942a257049473",
+      "adc1a824abc067c719c812d7ccc8070c79e58d0a"
+    ],
+    "completed_atoms": [
+      "wilson_majorana:B08.2.2.2"
+    ],
+    "canonical_assessment_git_blob": "6129dd40cc2124f3e68b995aec6caff7312fae50",
+    "canonical_assessment_sha256": "e14505a1d33e314faf3424b4c92257f9b4291fed97fa3f63949791a33479a79f"
+  },
+  "accounting_regression_tests": {
+    "command": "python3 -I -B coordination/test_manage.py",
+    "working_directory": "submission40p40/work",
+    "exit_code": 0,
+    "output": "..................\n----------------------------------------------------------------------\nRan 18 tests in 0.024s\n\nOK\n",
+    "retained_tests": 10,
+    "new_tests": 8,
+    "total_tests": 18,
+    "counts_as_scientific_groups": false,
+    "review_requested_correction": "Normalize historical atom/route and later route:atom spellings before duplicate-credit detection; negative controls cover the actual legacy spelling and an ambiguous mixed spelling."
+  },
+  "final_candidate_audit": {
+    "all_earlier_refresh_history_preserved": true,
+    "assessed_main_unchanged": "7c62ba71c9e4894236129c370281db5d34cac63b",
+    "assessment_copies_identical": true,
+    "candidate_metadata_blobs": {
+      "AGENT-DISCUSSION.md": "1180979a0f8f9b28140b982d8718db6b7580cc3d",
+      "COORDINATION.md": "c05f297e078a3245d010ce63ae75ecaefb0566bc",
+      "coordination/assessment.json": "6129dd40cc2124f3e68b995aec6caff7312fae50",
+      "coordination/project.json": "2e24aafcf4c248ba6a818bdfdd466c46db2dafbb"
+    },
+    "canonical_assessment_blob": "6129dd40cc2124f3e68b995aec6caff7312fae50",
+    "canonical_source_commit": "bdfd520b132420fb3d939dfa8092baacc43d8231",
+    "discussion_append_only": true,
+    "exact_project_reversal": true,
+    "observed_main": "61b897890d484965342668166e09c36be137a77f",
+    "other_pr_rows_unchanged": 21,
+    "pr_reported_base_sha": "aac65b7e7e20d09d761487254c62fb962c06301c",
+    "publication_helper_sha256": "c2597690c37ade3c0d30d892459c9853f5879b1bc1b66238140f56132c0a3ef1",
+    "task_registry_byte_identical": true
+  },
+  "independently_executed_final_checks": [
+    {
+      "command": "python3 -I -B n1/milestones/manage.py check",
+      "exit_code": 0,
+      "output": "{\"valid\": true, \"milestones\": 75, \"total_points\": 100, \"route_scores\": {\"native_original\": 25, \"native_corners\": 26, \"wilson_majorana\": 40.4}, \"main_only_route_scores\": {\"native_original\": 20, \"native_corners\": 21, \"wilson_majorana\": 0}, \"headline\": 40.4, \"cross_route_coverage\": 40.4, \"atomic_gates\": 81, \"assessment_state\": \"reviewed\"}\n"
+    },
+    {
+      "command": "python3 -I -B coordination/manage.py check",
+      "exit_code": 0,
+      "output": "Coordination check passed: 19 tasks, 22 PR snapshots, pinned assessment intact. No scientific proof certification.\n"
+    }
+  ],
+  "science_manifest_audit": {
+    "verification_artifact_pins": 22,
+    "evidence_pins": 23,
+    "all_evidence_pins_match_actual_science_tree": true,
+    "manifest_sha256": {
+      "verification_manifest.json": "6e856c821732f252595bcfff1169c773f931d09f962fed815005f9e61bae28f8",
+      "evidence_manifest.json": "3a4e96515278f32066f81e8cbd428c6073a9c95d473299bbf57e5a7f162c6575"
+    },
+    "primary_grouped_checks": 52,
+    "group_split": [
+      19,
+      21,
+      12
+    ],
+    "new_groups_from_replays": 0,
+    "old_assessment_copy_blob": "efe7d86769937538b82d1cd830a215503d104969",
+    "readmes_exactly_reversible": true,
+    "no_remaining_control_character_defects": true,
+    "original_N36_integral_evaluated": false,
+    "finite_fixture_scope": "Exact generic rational integration and complete finite Grassmann/Pfaffian algebra; no claim that the generic fixture is the full original N=36 integral.",
+    "formatting_repair": "One strictness-proof and two kinetic-helper carriage-return bytes repaired to proper spatial math commands before science object creation. Format-only replacement checked; affected review/certificate pins refreshed and root strictness replay repeated."
+  },
+  "review_document": {
+    "path": "publication_preservation_review.md",
+    "bytes": 10772,
+    "sha256": "debea28542f160afffce08cbc32b900db88fad4c44850181d551c3cb46c4e7fd",
+    "git_blob": "bd2f4180c0d571602e3f2230f7b02ab45f1a7235"
+  },
+  "publication_boundary": {
+    "actual_commits_reviewed": [
+      "adc1a824abc067c719c812d7ccc8070c79e58d0a",
+      "2d52ef1972283c1be2ab9b9215e14fab71083fcb",
+      "bdfd520b132420fb3d939dfa8092baacc43d8231"
+    ],
+    "final_provenance_commit_created_at_review_freeze": false,
+    "branch_fast_forward_performed_at_review_freeze": false,
+    "reviewer_performed_github_mutation": false,
+    "coordinator_next_steps": "Create the final provenance commit from the pinned concrete files and review artifacts; verify its actual tree; update only the authorized task branch by expected-head fast-forward from the input commit.",
+    "critical_root_or_small_physical_residual_existence_claimed": false,
+    "compatible_interacting_trajectory_claimed": false,
+    "critical_renormalized_source_or_locality_identification_claimed": false
+  }
+}
+

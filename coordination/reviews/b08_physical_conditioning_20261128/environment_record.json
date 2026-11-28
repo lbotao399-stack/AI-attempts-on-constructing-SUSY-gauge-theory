@@ -1,0 +1,9 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "sympy": "1.14.0",
+  "arithmetic": "Exact rational and symbolic; no floating tolerance in new scientific checks.",
+  "input_commit": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+  "new_primary_grouped_checks": 52,
+  "original_N36_integral_evaluated": false
+}

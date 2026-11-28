@@ -1,0 +1,52 @@
+{
+  "purpose": "Support later reviewed proof completions under an unchanged scoring map while preserving the original refinement history and strict exact accounting validation.",
+  "input_evidence_commit": "2d52ef1972283c1be2ab9b9215e14fab71083fcb",
+  "science_commit": "adc1a824abc067c719c812d7ccc8070c79e58d0a",
+  "ledger_blob_unchanged": "4a0f975695c375749f5ec003b4810b16af37dee8",
+  "previous_assessment_blob": "b885853bdd90ab825280e080b6cfd8b1bdaebd64",
+  "new_assessment_blob": "6129dd40cc2124f3e68b995aec6caff7312fae50",
+  "mathematical_score_unchanged_by_code_fix": true,
+  "current_scores": {
+    "native_original": {
+      "numerator": 25,
+      "denominator": 1
+    },
+    "native_corners": {
+      "numerator": 26,
+      "denominator": 1
+    },
+    "wilson_majorana": {
+      "numerator": 202,
+      "denominator": 5
+    }
+  },
+  "no_criteria_or_weight_changes": true,
+  "changed_paths": [
+    "coordination/manage.py",
+    "coordination/test_manage.py",
+    "n1/milestones/README.md",
+    "n1/milestones/assessment.json",
+    "n1/milestones/catalog.md",
+    "n1/milestones/manage.py"
+  ],
+  "commands": [
+    {
+      "command": "python3 -I -B n1/milestones/manage.py render",
+      "exit_code": 0,
+      "stdout": "{\"valid\": true, \"milestones\": 75, \"total_points\": 100, \"route_scores\": {\"native_original\": 25, \"native_corners\": 26, \"wilson_majorana\": 40.4}, \"main_only_route_scores\": {\"native_original\": 20, \"native_corners\": 21, \"wilson_majorana\": 0}, \"headline\": 40.4, \"cross_route_coverage\": 40.4, \"atomic_gates\": 81, \"assessment_state\": \"reviewed\"}\n",
+      "stderr": ""
+    },
+    {
+      "command": "python3 -I -B n1/milestones/manage.py check",
+      "exit_code": 0,
+      "stdout": "{\"valid\": true, \"milestones\": 75, \"total_points\": 100, \"route_scores\": {\"native_original\": 25, \"native_corners\": 26, \"wilson_majorana\": 40.4}, \"main_only_route_scores\": {\"native_original\": 20, \"native_corners\": 21, \"wilson_majorana\": 0}, \"headline\": 40.4, \"cross_route_coverage\": 40.4, \"atomic_gates\": 81, \"assessment_state\": \"reviewed\"}\n",
+      "stderr": ""
+    },
+    {
+      "command": "python3 -I -B coordination/test_manage.py",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "..................\n----------------------------------------------------------------------\nRan 18 tests in 0.025s\n\nOK\n"
+    }
+  ]
+}

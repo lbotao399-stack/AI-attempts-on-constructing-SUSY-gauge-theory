@@ -1,0 +1,37 @@
+{
+  "input_commit": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+  "science_commit": "adc1a824abc067c719c812d7ccc8070c79e58d0a",
+  "evidence_commit": "bdfd520b132420fb3d939dfa8092baacc43d8231",
+  "ledger_application_commit": "2d52ef1972283c1be2ab9b9215e14fab71083fcb",
+  "observed_main": "61b897890d484965342668166e09c36be137a77f",
+  "pr_reported_base_sha": "aac65b7e7e20d09d761487254c62fb962c06301c",
+  "exact_old_project_reconstruction_passed": true,
+  "other_pr_rows_unchanged": 21,
+  "task_registry_byte_identical": true,
+  "discussion_append_only": true,
+  "canonical_and_coordination_assessment_blobs": "6129dd40cc2124f3e68b995aec6caff7312fae50",
+  "new_credit": {
+    "numerator": 2,
+    "denominator": 25
+  },
+  "commands": [
+    {
+      "command": "python3 -I -B coordination/manage.py render",
+      "exit_code": 0,
+      "stdout": "Rendered COORDINATION.md; scientific status is unchanged.\n",
+      "stderr": ""
+    },
+    {
+      "command": "python3 -I -B coordination/manage.py check",
+      "exit_code": 0,
+      "stdout": "Coordination check passed: 19 tasks, 22 PR snapshots, pinned assessment intact. No scientific proof certification.\n",
+      "stderr": ""
+    },
+    {
+      "command": "python3 -I -B coordination/test_manage.py",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "..................\n----------------------------------------------------------------------\nRan 18 tests in 0.026s\n\nOK\n"
+    }
+  ]
+}

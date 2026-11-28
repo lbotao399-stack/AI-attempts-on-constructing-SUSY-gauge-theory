@@ -1,0 +1,30 @@
+{
+  "verified": true,
+  "phase": "evidence",
+  "commit": "2d52ef1972283c1be2ab9b9215e14fab71083fcb",
+  "tree_sha": "ad92eb4963353f731d0dd5045da9165c743abb44",
+  "parent_commit": "adc1a824abc067c719c812d7ccc8070c79e58d0a",
+  "input_commit": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+  "changed_paths": [
+    "README.md",
+    "n1/README.md",
+    "n1/milestones/README.md",
+    "n1/milestones/assessment.json",
+    "n1/milestones/catalog.md",
+    "n1/milestones/ledger.json"
+  ],
+  "total_blobs": 2176,
+  "no_deletions": true,
+  "no_unexpected_paths": true,
+  "all_input_file_modes_preserved": true,
+  "all_science_additions_preserved": true,
+  "changed_blobs": {
+    "README.md": "b01490c7b960a1304a5d3e71a4c15264ac49bd79",
+    "n1/README.md": "c2ca17e5de2719546401334898745c0411fa6607",
+    "n1/milestones/README.md": "7b7933c46c6750276296161fa234d9685b719c77",
+    "n1/milestones/assessment.json": "b885853bdd90ab825280e080b6cfd8b1bdaebd64",
+    "n1/milestones/catalog.md": "9327ed50873c1334ee6da4759db29a66b5c6f100",
+    "n1/milestones/ledger.json": "4a0f975695c375749f5ec003b4810b16af37dee8"
+  },
+  "total_blob_count": 2176
+}

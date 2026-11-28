@@ -1,0 +1,16 @@
+[
+  {
+    "file": "shape/strict_physical_wronskian.md",
+    "control_characters_repaired": 1,
+    "before_sha256": "cfdc011c790e70ac98bf58afcc29c6faecc6bbe0a244b055a5ed66f2aec21b77",
+    "after_sha256": "7e1c4def2b2676ab96edc83b67eba417d3a1c075f677bc7faad03688cdf7b87f",
+    "exact_format_only_replacement_verified": true
+  },
+  {
+    "file": "kinetic_characters/physical_wilson_kinetic_characters.md",
+    "control_characters_repaired": 2,
+    "before_sha256": "f90b4ab2704244e58b26756accde2e4e384086912fe01ae3c612149190d4dade",
+    "after_sha256": "6905135f7c70ae19bc75d5831ccea02d4a4ed229f22a7e82589f052ccfd09a4c",
+    "exact_format_only_replacement_verified": true
+  }
+]
