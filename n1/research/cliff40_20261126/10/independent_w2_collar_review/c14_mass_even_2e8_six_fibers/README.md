@@ -1,0 +1,2 @@
+# C14 finite mass even component (six exterior sheets)
+Confirmed by an independent exact replay. The arithmetic mean of the two signed, independently normalized responses is strictly negative on |m| <= 2e-8. This does not establish pointwise negativity for either sign of the mass, does not use a ratio of summed raw laws, and does not close the tuned mass or ambient exterior obligation. The original operator has no mass-even symmetry. See [scope and derivation](fiber/E07_KL_MASS_ODD_EVEN_INDEPENDENT.md).

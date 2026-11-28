@@ -1,0 +1,7 @@
+cd fiber
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+cp e07_kl_mass_even_independent.json "$tmp/prior.json"
+python3 -W error e07_kl_mass_even_independent.py
+cmp "$tmp/prior.json" e07_kl_mass_even_independent.json
+shasum -a 256 e07_kl_mass_even_independent.json

@@ -566,3 +566,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C14 extension of the same six fully integrated native fibers to |m|≤5e−13: strict normalized upper −9.945823e−15, exact common homogeneous AP reference cancellation while retaining all six oriented defects. Real nonzero-m interval, >48 million times smaller than 1/41472; not the target tuning range or full exterior. Independently verified.
 
 - 12:30 CST C16 actual five-odd h5 bridge: [evidence](c16_native_fiveodd_h5_bridge/README.md), isolated 4 banks and exact Gaunt support 35/147; pin reversal crosses zero for odd source, unresolved mixed derivative, 69 other left odds still pinned. No rubric change.
+
+- 12:30 CST C14 mass-even bound: [proof and replay](c14_mass_even_2e8_six_fibers/README.md). Symmetric mean stays strict through 2e-8; individual signed slopes not bounded enough; no acceptance or rubric change.
