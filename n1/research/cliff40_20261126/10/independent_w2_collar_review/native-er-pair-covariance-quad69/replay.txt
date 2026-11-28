@@ -1,0 +1,6 @@
+C14 pinned native tree, python3 -B -W error e07_full_e_plus_r.py ORIGINAL_ARCHIVE CASE (1 and 2), then e07_full_e_plus_r_gate.py.
+C15 pinned underlying genuine source tree, python3 -I -B -W error verify_native_score_contact_cov.py.
+C16 earlier native same-unit receipt files, then python3 -B -W error native48_orbit_shell_sixth_near_quad_exact.py. Resource-only read_text change preserves exact JSON byte for byte and removes old close warnings.
+f08e5aac43676a1ad9491798e244d360bb032de8cc01e33ffa9ee236343bc7ce  c14/e07_full_e_plus_r_gate.json
+b14438556cf5ec4469bd0edf774788db9df7b91523ab5a10033fb65eb9ff0a05  c15/independent.out
+daf7c84133ab794dc3a6f9b89c1e517563a82f92cbdaeef5aa89fe16891c81b6  c16/native48_orbit_shell_sixth_near_quad_exact.json

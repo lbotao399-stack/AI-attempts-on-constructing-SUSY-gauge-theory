@@ -1,0 +1,5 @@
+PASS original 9 true path endpoints, hit-weight squared sum 7/18
+PASS original uniform carried Q-only contact and integrated radius cost 0.4040200256833128 0.0012124640970756217
+PASS direct Q contact Lipschitz along actual D+Q link path 5.591045639201034 genuine nonflat marked endpoint lower magnitude >.0034
+PASS exact parity of full native weights / ordered original Q mark / transverse score; true score can be -z
+PASS raw arbitrary unit angle bound and co-moving root-averaged bound 0.2803898978242191 0.20344120898749768 0.08219432248017301
