@@ -572,3 +572,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 12:40 CST C16 real adjacent eight-odd loop: [evidence](c16_native_eightodd_loop/README.md), both checked orientations strictly negative, detached comparison discernible; 66 fields still pinned, no grade change.
 
 - 12:40 CST B08 physical chamber comparison: [replay](b08_physical_chamber_refs/README.md). Single reference counterexample; conditioned high-frustration envelope 2^-124. No full sign or grade change.
+
+- 12:40 CST E07 positive local cubature and shared-face Bessel obstruction: [replay](e07_native_shared_face_kernel/README.md). Exact original marked two-link subintegral, three-link kernel bound only; no global sign or grade change.

@@ -1,0 +1,6 @@
+cd e07_screw_full_angle_marked_cubature
+shasum -a 256 -c SHA256SUMS.txt
+python3 -IB -W error check.py ../e07_screw_1026_center_curvature_exterior/receipt.json ../e07_screw_native_regular_curvature_mass/receipt.json | diff - receipt.json
+cd ../e07_screw_shared_face_three_link_kernel
+shasum -a 256 -c SHA256SUMS.txt
+python3 -IB -W error check.py ../e07_screw_full_angle_marked_cubature/receipt.json | diff - receipt.json

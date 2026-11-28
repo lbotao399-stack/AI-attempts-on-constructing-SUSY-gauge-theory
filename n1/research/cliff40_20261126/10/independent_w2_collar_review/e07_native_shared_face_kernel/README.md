@@ -1,0 +1,2 @@
+# E07: two full angular links and the real shared-face obstruction
+Independent check passed for exact 36-node positive single-link quadrature and the separable 1296-node two-link marked product. The subsequent third-link native shared face requires a different method: flat exterior already gives a nonpolynomial conditional marginal. The new harmonic recipe has a positive high-degree bounded-error kernel but no computed outer signed integral. A small kernel, exact finite for the zero outer staple, is not a general closure. No full E07 sign or rubric advancement.
