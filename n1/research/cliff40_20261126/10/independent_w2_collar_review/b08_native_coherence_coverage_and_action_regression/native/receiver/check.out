@@ -1,0 +1,1 @@
+{"positive": {"sign": 1, "exact_margin_squared": "951736236975681357/47149839318597424", "source_means_and_gram_valid": true}, "negative": {"sign": -1, "exact_margin_squared": "951736236975681357/47149839318597424", "source_means_and_gram_valid": true}, "scope": "rational receiver self-test; no physical gauge inputs"}

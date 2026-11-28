@@ -704,3 +704,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [C14: disjoint wider b annulus](c14_native_disjoint_extended_b_annulus/README.md): same physical paired strict sign on >1157 times selected b-Haar volume, no ambient sign.
 
 - [C15: all nine measured native spheres](c15_native_nine_full_simultaneous/README.md): jointly free without caps under the same original fixed exterior; strict integrated sign.
+
+- [B08: native Wilson coherence obstruction and coupled moment supplier](b08_native_coherence_coverage_and_action_regression/README.md): pure gauge lower adverse mass plus rigorously separated signed endpoint sufficient inputs.
