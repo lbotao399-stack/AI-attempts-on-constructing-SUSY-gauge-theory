@@ -1066,3 +1066,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 2026-11-28 22:40 Beijing, E07: [six verified real high-mass weighted nodes](e07-native-six-high-b-nodes/README.md). All six negative, 82.73% cubature weight, four remaining terms and high-band sign unproved.
 
 - 2026-11-28 22:50 Beijing, C16: [two native external stars embedded in 12-mark physical law](c16-native-two-spoke-embedded/README.md). Strict joint J after native 183-factor addition, 811 exterior factors plus W marks remain.
+
+- 2026-11-28 23:00 Beijing, B09: [independent full Cartan circles on eight interior slices](b09-native-independent-cartan-interior/README.md). 1119744 true circle variables, scalar measure keeps genuine Wilson interactions; not general SU2, B09 ambient or B08.
