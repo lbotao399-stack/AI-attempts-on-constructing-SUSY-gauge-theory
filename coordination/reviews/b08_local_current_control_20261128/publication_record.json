@@ -1,0 +1,48 @@
+{
+  "human_operator": "Li Botao",
+  "coordinator": "ChatGPT, GPT-6 Astra Pro, /root",
+  "date": "2026-11-28",
+  "timezone": "Asia/Shanghai",
+  "task": "cliff40-15",
+  "issue": 149,
+  "pull_request": 166,
+  "input_commit": "201720ebb3bd51c92b7aa53740ef96082a27a7e5",
+  "science_commit": "837487a109e779799e03f60e992942a257049473",
+  "evidence_commit": "bd010cdc763281000b0d05ba49a2bc5c3217f335",
+  "main_observation": {
+    "client_date": "2026-11-28",
+    "timezone": "Asia/Shanghai",
+    "observed_main": "61b897890d484965342668166e09c36be137a77f",
+    "observed_pr_head": "201720ebb3bd51c92b7aa53740ef96082a27a7e5",
+    "pull_request": 166,
+    "branch": "work/149-joint-rg-defect-20261126",
+    "base_branch": "main",
+    "state": "open",
+    "mergeable": true,
+    "pr_reported_base_sha": "aac65b7e7e20d09d761487254c62fb962c06301c",
+    "observation_sources": [
+      "GET /git/ref/heads/main",
+      "GET /branches/main",
+      "GET /commits/main"
+    ],
+    "correction": "The initial candidate mislabeled PR166 base.sha as observed current main. Three direct branch-head reads identify the current main ref above; the PR-reported base SHA is preserved separately.",
+    "superseded_unreferenced_candidates": {
+      "science_commit": "e8bee09e3051a5bdf72e5a24f313b75e6a4270f2",
+      "evidence_commit": "0c6ed076777bcd804a25b26b710d5bc4b0c397e7"
+    }
+  },
+  "provenance_commit": "This commit; its parent is the exact evidence commit above.",
+  "authorization": "User authorized continued research and GitHub submission.",
+  "ref_update": "Fast-forward only, expected prior branch head 201720ebb3bd51c92b7aa53740ef96082a27a7e5",
+  "publication_review": "Distinct internal AI preservation review by /root/normalization; that agent authored the four-time theorem, whose independent mathematical reviewer is /root.",
+  "assessment_blob_unchanged": "efe7d86769937538b82d1cd830a215503d104969",
+  "accepted_wilson_score": {
+    "numerator": 1008,
+    "denominator": 25
+  },
+  "new_credit": {
+    "numerator": 0,
+    "denominator": 1
+  },
+  "target_40p33_established": false
+}

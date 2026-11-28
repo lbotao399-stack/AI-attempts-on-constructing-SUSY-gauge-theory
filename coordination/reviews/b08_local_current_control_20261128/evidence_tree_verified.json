@@ -1,0 +1,28 @@
+{
+  "verified": true,
+  "phase": "evidence",
+  "commit": "bd010cdc763281000b0d05ba49a2bc5c3217f335",
+  "tree_sha": "38813f709688c52121b2dbee0a4dadeca55e6d2b",
+  "parent_commit": "837487a109e779799e03f60e992942a257049473",
+  "input_blob_count": 2120,
+  "changed_paths": [
+    "README.md",
+    "n1/README.md",
+    "n1/milestones/README.md",
+    "n1/milestones/catalog.md",
+    "n1/milestones/ledger.json"
+  ],
+  "unchanged_blob_count": 2115,
+  "no_deletions": true,
+  "no_unexpected_paths": true,
+  "assessment_blob_unchanged": "efe7d86769937538b82d1cd830a215503d104969",
+  "supersedes_unreferenced_candidate": "0c6ed076777bcd804a25b26b710d5bc4b0c397e7",
+  "changed_blobs": {
+    "README.md": "1734e791a0676c60b311e51bf26374264c6099ba",
+    "n1/README.md": "47fbb4183dc57f44cd90d2918e5f0c6626342a48",
+    "n1/milestones/README.md": "bfecf987a48cc3bcf64a741a80cba84bdc5c4f81",
+    "n1/milestones/catalog.md": "812499b65453da20bc01930e583bc48a7b633d37",
+    "n1/milestones/ledger.json": "d120aa77ad3db568068919a01a105fb73ab08e3b"
+  },
+  "total_blob_count": 2120
+}

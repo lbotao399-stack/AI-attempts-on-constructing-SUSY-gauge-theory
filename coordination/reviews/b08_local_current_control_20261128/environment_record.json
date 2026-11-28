@@ -1,0 +1,6 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "sympy": "1.14.0",
+  "finite_certificates": "81 primary grouped exact checks; distinct successful replays are recorded in the frozen mathematical review receipts.",
+  "optional_historical_suites": "Not rerun. Prior inherited packet records its baseline historical-suite failures; no claim those unrelated suites pass is made here."
+}

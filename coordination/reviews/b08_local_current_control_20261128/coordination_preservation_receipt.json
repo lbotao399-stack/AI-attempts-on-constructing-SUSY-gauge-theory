@@ -1,0 +1,32 @@
+{
+  "input_commit": "201720ebb3bd51c92b7aa53740ef96082a27a7e5",
+  "science_commit": "837487a109e779799e03f60e992942a257049473",
+  "evidence_commit": "bd010cdc763281000b0d05ba49a2bc5c3217f335",
+  "observed_main": "61b897890d484965342668166e09c36be137a77f",
+  "project_exact_reverse_reconstruction_passed": true,
+  "historical_pr_rows_preserved": true,
+  "tasks_byte_identical": true,
+  "discussion_append_only": true,
+  "assessment_blob_unchanged": "efe7d86769937538b82d1cd830a215503d104969",
+  "commands": [
+    {
+      "command": "python3 -I -B coordination/manage.py render",
+      "exit_code": 0,
+      "stdout": "Rendered COORDINATION.md; scientific status is unchanged.\n",
+      "stderr": ""
+    },
+    {
+      "command": "python3 -I -B coordination/manage.py check",
+      "exit_code": 0,
+      "stdout": "Coordination check passed: 19 tasks, 22 PR snapshots, pinned assessment intact. No scientific proof certification.\n",
+      "stderr": ""
+    },
+    {
+      "command": "python3 -I -B coordination/test_manage.py",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "..........\n----------------------------------------------------------------------\nRan 10 tests in 0.009s\n\nOK\n"
+    }
+  ],
+  "scientific_credit_added": 0
+}

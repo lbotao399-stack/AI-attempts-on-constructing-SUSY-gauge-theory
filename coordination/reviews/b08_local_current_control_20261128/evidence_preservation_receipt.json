@@ -1,0 +1,38 @@
+{
+  "input_commit": "201720ebb3bd51c92b7aa53740ef96082a27a7e5",
+  "science_commit": "837487a109e779799e03f60e992942a257049473",
+  "prior_evidence_count": 769,
+  "new_evidence_count": 14,
+  "result_evidence_count": 783,
+  "entire_route_records_preserved": 252,
+  "exact_ledger_reconstruction_passed": true,
+  "all_acceptance_weights_statuses_preserved": true,
+  "readme_historical_text_reconstruction_passed": true,
+  "assessment_blob_unchanged": "efe7d86769937538b82d1cd830a215503d104969",
+  "changed_files": {
+    "README.md": "1734e791a0676c60b311e51bf26374264c6099ba",
+    "n1/README.md": "47fbb4183dc57f44cd90d2918e5f0c6626342a48",
+    "n1/milestones/README.md": "bfecf987a48cc3bcf64a741a80cba84bdc5c4f81",
+    "n1/milestones/catalog.md": "812499b65453da20bc01930e583bc48a7b633d37",
+    "n1/milestones/ledger.json": "d120aa77ad3db568068919a01a105fb73ab08e3b"
+  },
+  "commands": [
+    {
+      "command": "python3 -I -B n1/milestones/manage.py render",
+      "exit_code": 0,
+      "stdout": "{\"valid\": true, \"milestones\": 75, \"total_points\": 100, \"route_scores\": {\"native_original\": 25, \"native_corners\": 26, \"wilson_majorana\": 40.32}, \"main_only_route_scores\": {\"native_original\": 20, \"native_corners\": 21, \"wilson_majorana\": 0}, \"headline\": 40.32, \"cross_route_coverage\": 40.32, \"atomic_gates\": 81, \"assessment_state\": \"reviewed\"}\n",
+      "stderr": ""
+    },
+    {
+      "command": "python3 -I -B n1/milestones/manage.py check",
+      "exit_code": 0,
+      "stdout": "{\"valid\": true, \"milestones\": 75, \"total_points\": 100, \"route_scores\": {\"native_original\": 25, \"native_corners\": 26, \"wilson_majorana\": 40.32}, \"main_only_route_scores\": {\"native_original\": 20, \"native_corners\": 21, \"wilson_majorana\": 0}, \"headline\": 40.32, \"cross_route_coverage\": 40.32, \"atomic_gates\": 81, \"assessment_state\": \"reviewed\"}\n",
+      "stderr": ""
+    }
+  ],
+  "requested_target_established": false,
+  "new_credit": {
+    "numerator": 0,
+    "denominator": 1
+  }
+}
