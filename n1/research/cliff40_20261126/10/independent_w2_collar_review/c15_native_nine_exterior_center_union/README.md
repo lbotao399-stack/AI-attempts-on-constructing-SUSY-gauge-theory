@@ -1,0 +1,2 @@
+# C15: exact exterior center-sector expansion of the nine-sphere halo
+All nine physical spheres remain unrestricted. Preserve genuine sector Wilson multipliers while transporting literal adjoint/source invariance. The sign persists on the physical measured union. At least 2^1674 disjoint rooted collars (not all gauge-distinct); the directly counted far-plaquette flux rank is 1655. The four genuinely distinct flat winding boosts yield a weighted gain >15.5 with gauge copies excluded. Absolute mass lower still tiny and no ambient sign. See [proof](native/PROOF.md).

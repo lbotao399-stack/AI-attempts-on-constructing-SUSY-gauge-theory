@@ -1,0 +1,2 @@
+In native/, restore the exact pinned halo.log via cp halo.log.txt halo.log.
+Run python3 -I -B -W error center_geometry.py | diff -u replay-cold.out -

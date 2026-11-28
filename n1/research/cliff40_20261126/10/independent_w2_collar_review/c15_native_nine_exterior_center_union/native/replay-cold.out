@@ -1,0 +1,15 @@
+faces, active incident, switched eligible intercell 7776 50 1662
+cut 0 1 forbidden actual exterior 0
+cut 0 4 forbidden actual exterior 2
+cut 1 1 forbidden actual exterior 6
+cut 1 4 forbidden actual exterior 14
+cut 2 1 forbidden actual exterior 21
+cut 2 4 forbidden actual exterior 8
+cut 3 1 forbidden actual exterior 2
+cut 3 4 forbidden actual exterior 4
+physical forbidden edge count 57 monodromy rank 4 and sector rank incl coarse residual gauge 12
+all flags direct distinct rooted sector count exponent 1674
+actual central plaquette flux dimension lower 1655
+direct original flux rank 1655
+at least 2^1674 disjoint union collars, actual measured absolute probability >1e-215300
+exact relative weighted gain including residual gauge, winding only 3970.177204319791 15.508504704374184
