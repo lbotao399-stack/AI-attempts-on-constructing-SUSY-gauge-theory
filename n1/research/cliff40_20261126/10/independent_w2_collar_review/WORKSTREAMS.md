@@ -848,3 +848,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - E07 exact center pairing and continuous physical global color orbit of the signed spin2 patch; integrated remainder still open. See [packet](./e07_native_spin2_center_orbit/README.md).
 
 - Prove a sizable nonlocalized native B08 divided overlap. See [packet](./b08_native_unlocalized_clover_overlap/README.md).
+
+- Sum all actual nearest-neighbor marked B08 bypass coefficients. See [packet](./b08_original_neighbor_bypass_sum/README.md).
