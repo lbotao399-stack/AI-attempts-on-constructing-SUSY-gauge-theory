@@ -1,0 +1,17 @@
+set -e
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+prev=../e07_native_fourth_collars
+prior=../e07_native_directed_70_three_link
+cp -R native "$tmp/"
+cp -R "$prev/legacy" "$prior/e07_screw_lowN_true_shared_face" "$tmp/"
+cp "$prev/native"/{denom.py,opposite.py,opposite-receipt.json} "$tmp/native/"
+cp "$prior/e07_screw_directed_coeff_transport"/{check.py,verified.json} "$tmp/native/"
+cd "$tmp/native"
+for f in *.pinned.sha256.txt middle-cert-nodes.jsonl.txt; do cp "$f" "${f%.txt}"; done
+shasum -a 256 -c MIDDLE-SHA256SUMS.txt
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
+py=${PYTHON:-python3}
+"$py" -B -W error middle-cert-join.py | diff - middle-strict.json
+"$py" -B -W error middle-open.py ../e07_screw_lowN_true_shared_face/native.py ../legacy | diff - middle-open.json
+shasum -a 256 middle-strict.json middle-open.json

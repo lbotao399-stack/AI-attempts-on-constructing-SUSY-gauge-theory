@@ -604,3 +604,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 13:50 CST C14 same target mass on [six positive exterior Haar collars](c14_positive_measure_exterior/README.md). Aggregate union strict, complement undetermined, no score change.
 
 - 14:00 CST E07 [original exterior positive-volume caps and active fourth link](e07_native_fourth_collars/README.md), positive conditioned endpoints, full thermal sign open. No grade change.
+
+- 14:00 CST E07 [negative actual middle angular patch](e07_native_middle_negative/README.md), 98 directed nodes and physical complement to positive pole caps; no full thermal sign or score change.
