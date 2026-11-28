@@ -600,3 +600,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 13:40 CST C14 [individual entire target mass range on the original six exterior fibres](c14_individual_target_mass_sign/README.md). Actual quiet k/l transfer and full e/p/r, true moving w/Pf/Wilson, revised continuum curvature guard; no ambient claim or score.
 
 - 13:50 CST C15 [three original whole SU2 links, one shared Wilson face](c15_native_three_full_links/README.md), strict measured z=log2 conditional quartic, shared face retained. No full-law or score claim.
+
+- 13:50 CST C14 same target mass on [six positive exterior Haar collars](c14_positive_measure_exterior/README.md). Aggregate union strict, complement undetermined, no score change.
