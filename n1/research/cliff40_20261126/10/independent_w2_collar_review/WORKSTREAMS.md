@@ -461,3 +461,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [Native B08 strict spectral tail and E07 marked truncation](native-ap-strict-tail-and-marked-truncation/README.md): new actual AP checks, no half-weight or acceptance.
 
 - [C14 full e Haar, C15 moving-Q, C16 original near69 dipoles](native-full-e-source-contact-near69/README.md): three independent native replays, no full proof.
+
+- [Native E07 actual-Z positive G1 and G3](native-e07-positive-magnetic-lower/README.md): independently audited m=0 finite AP lower; no full scaling claim.

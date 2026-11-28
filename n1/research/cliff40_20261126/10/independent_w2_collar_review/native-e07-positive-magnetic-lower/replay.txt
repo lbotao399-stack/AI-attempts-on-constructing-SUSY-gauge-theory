@@ -1,0 +1,6 @@
+cd e07; python3 -B -W error check.py ORIGINAL_COHERENT_SOURCE ORIGINAL_WARD_SAMPLE
+The checker enforces coherent source SHA 2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3 and ward_sample SHA 888cec547a95f981cd3a5c0354cffbf869ae9494aabff84e66dbe8b682046a5d. NumPy for exact physical spin identity fixture. All scalar inequalities are directed rational gates.
+8c3f97bc81d783de33d62839ab2cdf45b055c23f8ff097fe447a78f54e7a6882  e07/check.py
+b508fb47bb716a7899f6e1bd813340f331aa9df9adb68516424b5989041ef7e8  e07/independent.out
+a6e6f005b3575fa1b61720ea0ddef456d9346020835177223fbc51f0b450537e  e07/README.md
+b508fb47bb716a7899f6e1bd813340f331aa9df9adb68516424b5989041ef7e8  e07/receipt.json
