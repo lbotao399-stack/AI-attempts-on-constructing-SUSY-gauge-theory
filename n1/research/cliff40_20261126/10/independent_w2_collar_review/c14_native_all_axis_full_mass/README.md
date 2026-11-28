@@ -1,0 +1,2 @@
+# C14 matched all-axis physical neighborhood across the full original mass window
+All 3,887 original external cap axes remain open at their previous radii, with genuine rotating w and complete x Haar. Five original directed mass receipts and an independent exact rational interpolation/analytic remainder replay certify raw paired half-sum below −1.84935e−18 and original repaired ratio below −1.0068e−15 for every |m|≤1/41472. The physical complement and larger matched orbits are outside this claim; this is not a formal full C14 sign or a continuum result.

@@ -876,3 +876,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - E07 actual signed complete q/s/w k=0 and k=1 moments of the first native q coefficient only. See [packet](./e07_native_first_q_complete_moments/README.md).
 
 - C14 strict signed true full-dimensional matched neighborhood, with all 3887 native outer axes and complete x integrated; very small mass/extent, no full C14 sign. See [packet](./c14_native_all_axis_local_neighborhood/README.md).
+
+- C14 original full target mass verified without narrowing the true all-axis matched neighborhood. The complement remains unsigned. See [packet](./c14_native_all_axis_full_mass/README.md).
