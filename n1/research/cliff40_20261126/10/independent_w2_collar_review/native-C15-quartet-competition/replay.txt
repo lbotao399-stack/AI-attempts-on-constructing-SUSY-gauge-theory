@@ -1,0 +1,4 @@
+(cd identity && python3 -B -W error verify_native_even_quartet_pairs.py)
+(cd local_chart && OPENBLAS_NUM_THREADS=1 python3 -B -W error verify_quartet_native_local.py)
+e7f7886cfea8757314eb7e95f0bdc0b5c129ea3ab62ae05420034c30da581493  identity/replay.out
+da05e08a8999a67758a149408ea58a4f92e63a2e72a370db2415c8fff6b06dea  local_chart/replay.out

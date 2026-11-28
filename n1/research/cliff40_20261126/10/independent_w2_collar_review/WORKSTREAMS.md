@@ -530,3 +530,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C15 native even-source outer pair: exact antiunitary original 03/12 conjugacy, same-law involution gives zero means, hence strict positive mixed bilinear covariance E|W03|² on the full selected lifted law; blind replay passed. Two competing Pfaffian pairings still unknown. See native-C15-mixed-reality.
 
 - B08 native N18: absolute Pfaffian sign/log plus the same weak-anchor chart with exact 314929 coordinate Haar quotient. Three genuine marked chart contributions strictly positive even with common normalizer, lower bound 2^(-63997444) each. This chart-only bound does not prevent signed complement cancellation. Blind arithmetic and normalizer audit passed.
+
+- C15 original even quartet: the generated coefficient is two nonnegative square moments plus the real X/Y covariance, not the positive cross moment alone. Both genuine root pairs have an exact conditional angular integral. A native coherent open chart bounds raw E[XY|U,tag,n] in (.445,.457), but its covariance/complement can still swamp the certified square. No generated sign.

@@ -1,0 +1,9 @@
+exact original charged finite corner marked source derivative (Q-only) 0 3 -0.0063690019270577665 1.1076086333819798e-08
+PASS C source pair ordinal (coarse/spin) ((0, 0, 0, 0), 0) ((0, 0, 0, 0), 3) source sign False
+actual original carried derivative for full physical axis2 plane holonomy 0.005340695141564312 9.691575542092323e-09
+PASS actual Abelian fine holonomies, all 7776 plaquettes flat, exact forward/reverse P and reflecting physical plane
+PASS genuine source a_i>4e-8 at theta1=0; YH<-3e-11; finite +/- theta1 actual class signs >2e-20
+native exact neutral actual AP seam certificate 0.6677757639701617 0.6677757639701617 0.6677757639701617 0.6677757639701617 residual delta 1.6516030489190204e-09
+native 02/03 anchor proposals [(0, 0, 0, 0), (0, 0, 0, 0)]
+PASS all n/twist XY in (.445,.457); first two-root square >8e-38 near real coherent anchor if slightly weakened
+PASS true pointwise both norm-square terms <8.1e-9 on sufficiently small open coherent neighborhood

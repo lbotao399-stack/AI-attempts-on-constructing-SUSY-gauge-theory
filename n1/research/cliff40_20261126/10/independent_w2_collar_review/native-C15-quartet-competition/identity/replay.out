@@ -1,0 +1,4 @@
+PASS all four original native gamma matrices, charge commutation, 03 ↔ conjugate 12 with positive sign
+PASS strict coherent native projected mark magnitude >2.9e-19; any positive-measure neighborhood retaining 2e-19 gives bound 4e-38 times its mass
+PASS actual canonical index order, two conjugate odd pairings, two complementary real diagonal blocks
+PASS native reality and colour parity alone cannot bound cross-chiral covariance; algebra control −1/16
