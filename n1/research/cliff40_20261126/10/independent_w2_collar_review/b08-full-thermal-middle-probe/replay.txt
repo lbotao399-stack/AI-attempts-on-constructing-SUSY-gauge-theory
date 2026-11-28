@@ -1,0 +1,2 @@
+python3 -I -B -W error native/hard/check.py | cmp - native/hard/check.out
+python3 -I -B -W error native/probe/receiver.py --self-test | cmp - native/probe/check.out
