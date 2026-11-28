@@ -1,0 +1,3 @@
+4dd3d748307da7591230eca9bcf85d9929be26c7b47c8e487a057723140156da  FIFTH-SPIN2-FIRST-SW-MOMENTS.md
+d450e22f6b1d96d4dc5424a1ea478694b7cb30d848a6205a1cefcc0d9f7fea70  fifth-spin2-first-sw-moments.py
+0beb3fd97c3623f55ce379dd00a4396fb7892281ec006b3393e2d6bc1952275c  fifth-spin2-first-sw-moments.json
