@@ -824,3 +824,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - Eliminate 216 native C15 temporal seam signs on full support. See [packet](./c15_native_temporal_seam_quotient/README.md).
 
 - Evaluate the full Haar C16 left portal on genuine noncentral boundaries. See [packet](./c16_native_left_portal_supplier/README.md).
+
+- Construct an explicit Gauss-invariant B08 finite approximation. See [packet](./b08_effective_pw_roster/README.md).
