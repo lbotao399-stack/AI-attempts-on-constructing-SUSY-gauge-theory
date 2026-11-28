@@ -1,0 +1,15 @@
+D= 6.26967e-08 R= 1.0 nuclear RMS budget> 0.0002239583889922411
+ delta= 0.6 admissible aggregate Frob< 0.017469419893061527
+ delta= 2.0 admissible aggregate Frob< 0.00662539389338319
+D= 6.26967e-08 R= 1.01 nuclear RMS budget> 0.0002228469261067953
+ delta= 0.6 admissible aggregate Frob< 0.01742601727231038
+ delta= 2.0 admissible aggregate Frob< 0.0066089331602711705
+D= 3.65278e-08 R= 1.0 nuclear RMS budget> 0.0001709451373979382
+ delta= 0.6 admissible aggregate Frob< 0.015262412671688699
+ delta= 2.0 admissible aggregate Frob< 0.00578837169936381
+D= 3.65278e-08 R= 1.01 nuclear RMS budget> 0.000170096769196505
+ delta= 0.6 admissible aggregate Frob< 0.01522449334105312
+ delta= 2.0 admissible aggregate Frob< 0.005773990540563345
+old Frob alone cannot pay comparison bound, delta= 0.6 cost 0.0005005636175609761
+old Frob alone cannot pay comparison bound, delta= 2.0 cost 0.0034801089601858336
+all-reflection-fixed native pressure strictly greater than 10^-43910

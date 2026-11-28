@@ -1,0 +1,9 @@
+Dependencies NumPy, SciPy, SymPy. Isolated Python; set OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 OMP_NUM_THREADS=1.
+From native/six:
+python3 -I -B -W error joint_endpoints.py
+python3 -I -B -W error joint_transport.py
+python3 -I -B -W error joint_mass.py
+From native/reflection:
+python3 -I -B -W error geometry.py
+python3 -I -B -W error guard.py
+The supplied stdout matches the original freeze for the three six-link calculations.

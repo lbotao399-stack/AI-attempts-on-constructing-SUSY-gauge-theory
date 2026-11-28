@@ -1042,3 +1042,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 2026-11-28 21:01 Beijing, C14: [simultaneous original complete x/r Haar](c14-native-complete-x-r-macro/README.md). 59,904 new directed atoms, exact frozen common-D/cap join, strict original fixed-w ratio; m0 and p remains matched axial.
 
 - 2026-11-28 21:10 Beijing, E07: [actual native full-q secant interval](e07-native-actual-b-secant/README.md). Second physical endpoint, 1100736 directed atoms, certified strictly negative finite b contribution; complement open.
+
+- 2026-11-28 21:17 Beijing, C15: [six physical opened links and restricted 432-link reflection family](c15-native-six-open-reflected-family/README.md). Cold verified native annular simultaneous signs and actual mixed-Pf geometry; full ambient pseudoscalar second moment remains unpaid.

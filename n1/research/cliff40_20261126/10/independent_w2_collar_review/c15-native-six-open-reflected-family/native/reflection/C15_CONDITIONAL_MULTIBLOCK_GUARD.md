@@ -1,0 +1,38 @@
+# Native C15 scalable conditional transport guard from six open links
+
+Premise: the immutable six-open proof with fixed flat intra-cell links and all exterior not in A,B,C fixed to I (source pins therein). Its pressure lower (d=6.26967\times10^{-8}) is for the actual tag-free AP Wilson/lifted-Pf law, not the full measured or outer law. Retain its original spin projectors and site x3 reflection. No continuation score is claimed.
+
+Choose further links pointwise fixed by that reflection; (U=\operatorname{tr} S_{0123}=0) still pointwise. Let (b) fix all new links, with ANY native marginal law on b; the law of total variance gives
+[
+\Delta_{joint}\ge E_b\Delta_{A B C\mid b},\qquad
+\Delta_{A B C\mid b}=4\operatorname{Var}_{a\mid b} T_b+E_{a\mid b}\|B_{o,odd,b}\|_F^2 .
+]
+The conditional pressure uses the same augmented original partition at that b; this is an inequality on conditional derivatives, not addition of independently normalized connected raw responses. It avoids bounding the entropy/partition weight of b as a full volume. For single-slice baseline \(\rho_a\), an exact valid lower is
+[
+\Delta_{joint}\ge E_b\left[\frac{\sqrt d}{\sqrt{R(b)}}-\frac{\sqrt5}{2}\|\|\delta B_o(a,b)\|_1\|_{L^2(a\mid b)}\right]_+^2,
+]
+where baseline-to-actual **normalized** conditional RN derivative is in [1/R,R]. Proof: take the joint Hilbert norm of 2T modulo constants and the odd Clifford block; by contractivity of orthogonal projection and trace/Frobenius comparisons the perturbation costs at most \(\sqrt5\|\delta B_o\|_1/2\). Pointwise-positive integrand on a genuinely positive b set suffices for strict joint positivity as long as reflection holds everywhere and each conditional pressure is nonnegative; no separate full-volume transfer needed. Quantitative joint lower requires a certified marginal mass or average.
+
+Explicit supplier: use six-link compressed matrices as D with link-update factor W_D=(I+Delta_D K_D)^-1 Delta_D. For new block B with update Delta_B (additive compressed link projectors; if links share endpoints concatenate their endpoint embeddings and keep the off-diagonal Gram entries), set
+[
+K_{B|D}=K_B-K_{BD}W_D K_{DB},\quad F_{B|D}=F_B-K_{BD}W_D F_D .
+]
+If (h=\|\Delta_B\|\|K_{B|D}\|<1), the exact native resolvent proves
+[
+\|\delta B_o\|_1\le \|F_{B|D}\|_F^2\frac{\|\Delta_B\|}{1-h}.
+]
+A scalable norm estimate is the weighted block Schur test using row/column sums of **directed interval block norms** of \(\Delta_B K_{B|D}\), rather than number of links times a maximal norm. Use weighted \(\ell^2\) for inversion and unweight the source legs accordingly. Frobenius source norms add in squares across compressed rows, including duplicates accounted for by the actual endpoint embedding; no artificial orthogonality.
+
+Conditional density: divide native weight by the isolated b weight. Away from Wilson plaquettes touching both old/new rosters, the Wilson factor cancels *exactly* in the old conditional ratio, including all new-new interactions. The Pf mixed multiplier is the positive square root of \(\det(I-X)\), \(X=W_B K_{BD}W_D K_{DB}\), when both isolated inversions exist, exactly the six-open determinant identity. For \(\|X\|<1\), its absolute log is bounded by \(\|X\|_1/[2(1-\|X\|)]\). One may use \(\|X\|_1\le\|W_B\|\|W_D\|\|K_{BD}\|_F^2\) (gamma5 implies equal reciprocal Frobenius) or independently bound both directed Frobenius factors. This bound scales by actual interface couplings and does not put the entire new rank in the exponent. Include actual mixed Wilson log oscillation, if present; normalize the interval by its max/min. No claim of independent Pf or Wilson across internal B links.
+
+The new no-old-Wilson-touch family has 402 of the 432 reflection-fixed intercell links after holding the original six; 24 other candidates share a Wilson face with the old roster. Exact list construction in geometry.py; the 432 themselves form two 216-link Wilson interaction components and contain 144 true plaquettes with four active links. Thus treating all pairs as independent cannot reach the full reflection-preserving family. Conditional-at-b strategy does not make this false assumption. Beyond reflection-fixed links, restoration of distributional parity alone gives E U=0 but does NOT remove -4 E U^2: it is an independent physical gate.
+
+Quantitative stop: for R=1.01 the preserved pressure demands nuclear RMS below 0.0002228469261 (0.0001700967692 if using annulus baseline instead). With K_B|D≤.304 and Delta norm .6, allowable total source Frobenius is <.0174260173; with full angular norm 2 this falls below .00660893316. These are ideal sufficient budgets for the **whole added block**, not per edge. Even the previous C-block unconditioned envelope F_C<.0247 by itself misses the six-open budget under this uniform method before adding a seventh. This rejects an estimate, not a physical sign. Need angular averaged L2, tighter actual far source block columns, or targeted cancellation before another extension; passing a global operator gap alone does not buy that. No numeric K or F for any new link is asserted.
+
+Replay: python3 -I -B -W error geometry.py; python3 -I -B -W error guard.py. Six cold packet need proof + joint_endpoints.py, joint_transport.py, joint_mass.py plus immutable helper files source.py, one_link.py, native_six_rhs.py, a_base.py and coupled_moments.py from native/six in this packet; three frozen stdout receipts endpoint.out transport.out mass.out for comparison. Check proof replay commands there.
+
+## Strict (but small) all-432 consequence, not ambient sign
+
+Actual flat-intracell coercivity (operatorname{Re} L\ge g=1295/2592>.4996) for arbitrary intercell field holds by the same isolated-cell Poincare/lift inequality in the same source-bound flat outer one-link spectral note `flat-outer-coercivity.md`. Thus all native lifted Pfaffians on this 432-link connected space are positive by continuity and AP orientation, and (U=0) pointwise. For any old a, when all 426 new positive-scalar SU(2) links have adjoint chord <1e-8, (|L(a,b)-L(a,I)|<8e-8) (eight Wilson projector summands; even a dense simultaneous update is bounded by operator triangle per direction). Hence the nuclear marked change is <12*8e-8/g²<4e-6 (actual (Q_o) has norm 1). For that same conditional weight the absolute pointwise Wilson log ratio <8*6*426*1e-8: near I the fundamental chord is smaller than the adjoint chord, and each link appears in six faces. The determinant absolute half-log <7776*(8e-8/g)/(1-8e-8/g) by dimension 15552. Together the normalized R<1.01, so each such b has conditional pressure >5e-8. This certifies strict all-432 even if the unlocked exterior conditional signs elsewhere are not directly measured: they are nonnegative from pointwise U=0 irrespective of interactions.
+
+Crude actual joint mass lower separates scope from usefulness. Comparing the exact 432-field W/Pf density max/min, the Wilson log oscillation is at most 16*6*432=41472, and positive Pf orientation plus g>.4996 and (|L|<13) give Pf max/min <27^7776. A single new-link positive-scalar cap as above has Haar mass (>10^{-27}): as a unit quaternion it corresponds to (0\le\theta<\arcsin(5e-9)); radial (2\sin^2\theta/\pi) and (sin\theta\ge 2\theta/\pi) on this interval give this strict bound using \(\pi<4\). Thus the joint pressure of the true 432-open flat-intracell **reflection-fixed** family is (>10^{-43910}), through one common denominator (3²<10 gives exp(41472)*27^7776 <10^32400). This bound is not a useful approximation to the full 1728-link law or its sign and does not pay any \(E U^2\). The exact support mechanism is more important than this worst-case volume.
