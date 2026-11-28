@@ -1,0 +1,2 @@
+$ python3 -I -B packet/check.py
+PASS 7 exact native selector supports, 1024 positive trace controls and exact half-life receiver
