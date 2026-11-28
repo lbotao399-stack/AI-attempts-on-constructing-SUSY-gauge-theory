@@ -1,0 +1,2 @@
+# C14 original rooted global color-orbit saturation
+With a mean-balanced actual Haar p radial interval and exact residual original SU(2) conjugation, extend the same full physical mass negative sign to the far p-axis orbit. The new disjoint rooted orbit mass is more than 10^20 times the previous matched tiny patch under the same physical denominator. This is restored gauge orbit measure, not new gauge-inequivalent moduli or substantial ambient fraction.

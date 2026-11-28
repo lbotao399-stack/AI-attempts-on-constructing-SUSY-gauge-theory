@@ -1,0 +1,17 @@
+{
+  "scope": "rooted global SU2 color orbit over new p axes disjoint from old, actual |m|<=1/41472 and 835 radial shell cells",
+  "new_p_radius": 4e-13,
+  "old_p_orient_exclusion_chord": 1e-09,
+  "angular_fraction_lower": "3999999999999999999/4000000000000000000",
+  "new_last_axes_pad": 6.86281645540159e-19,
+  "raw_upper": -3.7405184585098745e-19,
+  "repaired_ratio_upper": -2.0365044940775985e-16,
+  "denominator_gain_at_least": 100000000000000000000,
+  "geometry_ratio": 1.20892304100658e+20,
+  "same_law_p_log_transport": 2.880000000002304e-11,
+  "inputs": {
+    "e07_kl_wide_x_last63_native.py": "a24af3e4e84faa8d3812ff78ad993b02891853485994ab3fcf7a28e9b54acad3",
+    "e07_kl_wide_x_mass_full_target_gate.json": "b9fde125e10d5a5d8c7fb79d9b16a922bc78cfafbc3ce4706e746015a8d9c710",
+    "e07_kl_wide_x_two_sector_quiet_gate.json": "8b22fc44f9b39aa76a623b9bef1212191047187b21a26af529928f0b698d69ad"
+  }
+}

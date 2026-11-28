@@ -1,0 +1,1 @@
+Overlay native/ on the original selected-union source geometry and the last63, bulk caps, full mass and quiet shell receipts. Run python3 -I -B -W error e07_kl_wide_x_rooted_color_orbit.py and compare the regenerated JSON and output. Independent exact replay matched.
