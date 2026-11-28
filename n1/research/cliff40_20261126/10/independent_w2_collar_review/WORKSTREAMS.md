@@ -562,3 +562,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C15 native four-field CPU proof primitive: exact original 15552-dimensional AP stencil, six RHS degree160 vs unsquared BiCGSTAB, Schur max diff <1.43e−8 and 320-frame Haar differences <1.7e−15. Pointwise validation only, no outer global moment or directed numerical proof. Blind cold replay passed.
 
 - C14 original physical coupled k/l on all six pinned native N6 beta8 m=0 exterior sheets, e/p/r/k/l fully integrated, true moving w cap and same uncut D. Directed result [-4.598990e−13,-9.332426e−14] strictly negative; exact blinded replay, all auxiliary transport SHA bound. Remaining exterior and mass window not covered.
+
+- C14 extension of the same six fully integrated native fibers to |m|≤5e−13: strict normalized upper −9.945823e−15, exact common homogeneous AP reference cancellation while retaining all six oriented defects. Real nonzero-m interval, >48 million times smaller than 1/41472; not the target tuning range or full exterior. Independently verified.

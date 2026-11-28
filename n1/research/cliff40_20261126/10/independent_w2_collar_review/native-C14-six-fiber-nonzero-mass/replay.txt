@@ -1,0 +1,1 @@
+cd fiber; shasum -a 256 -c pinned.sha256.txt; python3 -B -W error e07_kl_nonzero_mass_fiber.py; shasum -a 256 e07_kl_nonzero_mass_fiber.json
