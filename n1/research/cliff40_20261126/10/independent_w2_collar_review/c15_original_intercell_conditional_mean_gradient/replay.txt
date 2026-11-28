@@ -1,0 +1,7 @@
+plaquettes by intercell count and cap incidence: [((0, True), 3456), ((2, False), 1088), ((2, True), 2368), ((4, False), 864)]
+physical sign orbits: component counts by width [(1, 48), (3, 80), (9, 112), (27, 16)]
+variance of observed gauge-invariant conditional means along the sign orbit < 4.171e-5 times native conditional variance
+256 discrete exact conditional quotients; Wilson physical flux rank=237, flat kernel dimension=19
+native Wilson histogram and unique cap pair actual face adjacency passed
+source mixed score SD bound 3.675580113706469 <3.69; direct full intercell scalar angular gradient <12.72
+measured-vs-reference conditional mean drift per real intercell Y <.00646 times source SD

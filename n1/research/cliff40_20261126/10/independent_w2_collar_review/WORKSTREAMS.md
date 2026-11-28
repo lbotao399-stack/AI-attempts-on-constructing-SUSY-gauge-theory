@@ -944,3 +944,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - Reduce original B08 spectral retention to two finite physical words. See [packet](./b08_native_solve_free_transfer_words/README.md).
 
 - Add two true original C16 boundary caps under the common raw law. See [packet](./c16_native_a34_joint_four_caps/README.md).
+
+- C15 true intercell continuous conditional-mean derivative, outer quotient variance uncomputed. See [packet](./c15_original_intercell_conditional_mean_gradient/README.md).

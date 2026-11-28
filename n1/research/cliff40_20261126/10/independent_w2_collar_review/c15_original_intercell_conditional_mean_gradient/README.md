@@ -1,0 +1,2 @@
+# C15 continuous true intercell conditional-mean receiver
+On the original root-invariant full selected chart, differentiate the conditional mean along each remaining physical intercell mode with the actual projected source slope and true inner score covariance. Explicit bounds survive native gauge reduction and the 256-sign quotient. The measured between-SD comparison is on the same true marginal, not an estimate of that marginal's uncomputed quotient Dirichlet gap, global variance, or quartet sign.
