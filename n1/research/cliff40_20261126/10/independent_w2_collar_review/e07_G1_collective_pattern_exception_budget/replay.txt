@@ -1,0 +1,2 @@
+$ python3 -I -B packet/check.py
+PASS native exact 648 plaquettes, 3888 overlaps, 205740 edge-disjoint patterns, lower -437444064, conditional weighted cap 0.041911033133952

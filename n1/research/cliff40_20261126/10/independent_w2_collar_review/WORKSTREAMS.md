@@ -1144,3 +1144,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [B08 oriented thermal tail receiver](b08_oriented_thermal_tail_guard/README.md): signed determinant residual, retained cross blocks, exact guards, no actual Ward tail or score.
 
 - [Sharp G2 tilted-body transfer budget](g2_sharp_terminal_body_tilt_receiver/README.md): signed terminal error receiver with exact tanh(log-oscillation/4) TV and explicit vacuum-factor gap; no physical closure.
+
+- [G1 collective character exception budget](e07_G1_collective_pattern_exception_budget/README.md): exact native lattice pattern regrouping and weighted necessary mass cap, not a measured physical E mass.

@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "unique_per_link_rep_patterns": 221293,
+  "exact_full_tensor_angular_dim_before_Gauss": 13649090977,
+  "patterns_counts": {
+    "n1=0,n2=0": 1,
+    "n1=0,n2=1": 648,
+    "n1=0,n2=2": 3888,
+    "n1=0,n2=3": 2592,
+    "n1=0,n2=4": 648,
+    "n1=6,n2=0": 3888,
+    "n1=6,n2=1": 3888,
+    "n1=8,n2=0": 205740
+  },
+  "bare_gaussian_CAR_temporal_modes": 7776,
+  "full_native_Majorana_rows": 15552,
+  "dense_complex128_bytes": 3869835264,
+  "actual_thermal_cut_needs_Gauss_and_full_factor_retained": true,
+  "numeric_factors_performed": false
+}
