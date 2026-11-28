@@ -1,0 +1,18 @@
+{
+  "general_signed": {
+    "dJ_exact": "333034/16875",
+    "sharp_local_abs_bound": "201889/3375",
+    "common_mixed_exact": "-53086/3375"
+  },
+  "source_free": {
+    "dJ_exact": "13009/16875",
+    "sharp_local_abs_bound": "64759/3375",
+    "common_mixed_exact": "-53086/3375"
+  },
+  "independent_normalized_sign_counterexample": {
+    "dJ_exact": "0",
+    "sharp_local_abs_bound": "0",
+    "common_mixed_exact": "1"
+  },
+  "proof_style": "exact rational raw Taylor polynomial; checked identity preserving moving normalization"
+}
