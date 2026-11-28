@@ -1,0 +1,2 @@
+exact noncritical shell bound 1.1255268732510357
+actual rooted orbital Haar Jacobian in (3,4); normalized generic signed unmarked mass ratio in (1/16,5)
