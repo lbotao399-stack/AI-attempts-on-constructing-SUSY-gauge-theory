@@ -630,3 +630,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - E07: [matched-box acute sector and true marked finite-design validation](e07_acute_modes/README.md), absolute bound below .996879 to positive pole on w0<=1/6; 160 real nodes, 32 held-outs; not full sign.
 
 - B08.3: [native weighted lower-singular tail](b08_weighted_singular_ball/README.md), both full m=0 Pfaffian/cofactor weights give mass <2^-11897 below sigma 2^-27 by conditional down-set; no full Ward sign or root.
+
+- C16: [native all-angle gap bridge on both hemispheres](c16_nine_odd_angular_gap/README.md); u1 full and u2 independent narrow slab with actual mixed upper -.063685201370; 65 held, not the whole wide product.

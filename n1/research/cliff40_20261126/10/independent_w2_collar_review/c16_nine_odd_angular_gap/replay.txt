@@ -1,0 +1,28 @@
+set -e
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+cp -r native/. "$tmp/"
+cd "$tmp"
+G=ifleft74-loop2/gaps
+C=ifleft74-loop2/continuum
+for f in ifleft74-tilt-tensor/*.inc.txt; do cp "$f" "${f%.txt}"; done
+export VECLIB_MAXIMUM_THREADS=1
+flags='-I . -std=c++17 -O3 -fno-fast-math -ffp-contract=off'
+clang++ $flags ifleft74-loop2/radial.cpp -framework Accelerate -o ifleft74-loop2/radial
+for f in ifleft74-p1radial/curve ifleft74-p2bivar/run "$G/run" "$G/gate"; do clang++ $flags "$f.cpp" -o "$f"; done
+for n in 145 151; do
+  f=native48_orbit_shell_sixth_4ax_input_$n.txt
+  b=ifleft74-loop2/raw$n.csv
+  ifleft74-loop2/radial "$f" > "$b"
+  "$G/run" "$f" ifleft74/t41.txt "$b" 0 -3 5 > "$G/a0-$n.csv"
+done
+f=native48_orbit_shell_sixth_4ax_input_145.txt
+b=ifleft74-loop2/raw145.csv
+ifleft74-p1radial/curve "$f" ifleft74/t41.txt "$b" > "$C/curve145.csv"
+for side in 0 1; do
+  ifleft74-p2bivar/run "$f" ifleft74/t41.txt "$b" "$side" > "$C/raw$side-145.csv"
+  python3 -B -W error "$G/check.py" "$side"
+  "$G/gate" "$G/gate$side.txt" > "$G/gate$side.log"
+done
+python3 -B -W error "$G/finish.py" > "$G/replay.out"
+cmp "$G/replay.out" "$G/verified.json"

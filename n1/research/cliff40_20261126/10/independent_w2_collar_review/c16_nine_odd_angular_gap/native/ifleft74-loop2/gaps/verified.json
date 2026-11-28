@@ -1,0 +1,34 @@
+{
+  "scope": "native left 9 odd double-cycle, 65 frozen; full independent p1 radial and positive width p2 radial with both source and relative p2 angles unrestricted; spectator radials factorize",
+  "p1": [
+    "-3/5",
+    "3/5"
+  ],
+  "p2": [
+    "-3121/5200",
+    "-3119/5200"
+  ],
+  "p2_radial_center": "-3/5",
+  "p2_all_directions": true,
+  "source_all_directions": true,
+  "gate_hemisphere_finite_upper": {
+    "0": "-1.092867650448",
+    "1": "-1.092352937988"
+  },
+  "all_angle_center_physical_upper": "-1.047662937988",
+  "radial_transport_allowance": "0.983977736619",
+  "joint_physical_upper": "-0.063685201370",
+  "partition_relative_fixed_same_axes_center_lower": "31151/31200",
+  "both_radial_orders_145_151": true,
+  "dual_line_cross_checks": "all 145 x four source x six jet perpendicular coefficients + all 13 x four source x six jet p1=.6 native widep2 independent coefficients, on both hemispheres",
+  "sha": {
+    "ifleft74-loop2/verified.json": "7173349251371af38509b9cbc17ef1b8e121e73597b5d8f0488dfb51776b682e",
+    "ifleft74-loop2/gaps/run.cpp": "8481888bafc5e6c0ef405240f716c6a7211d9dd6caeee9553683e5ff2f45140f",
+    "ifleft74-loop2/gaps/gate.cpp": "b8211ff99cda409996737d48b664966c7a8b17dd7af321bebe69a4fdb06e92bc",
+    "ifleft74-loop2/gaps/check.py": "0ba5adaff834becb59ecea317f6569ae402c5d33591f5c58116577847bde2667",
+    "ifleft74-loop2/gaps/a0-145.csv": "7a28f4d5d369ba4a62f3f0f453415cc01eea1db257ae2216c74864b31203bcc2",
+    "ifleft74-loop2/gaps/a0-151.csv": "ed50ebedc02fb01cd146bc00dacc1e93661add96d88128b681d8b6003088327a",
+    "ifleft74-loop2/gaps/gate0.log": "4203daf0735c5697a669088d5ef2ec3a11ced608b249c1799f601f38d8fc778c",
+    "ifleft74-loop2/gaps/gate1.log": "a7e87053600284e37793851c1ce5915b6f24b10ca2d5b44c7d4fbc3b1ee3ff8e"
+  }
+}

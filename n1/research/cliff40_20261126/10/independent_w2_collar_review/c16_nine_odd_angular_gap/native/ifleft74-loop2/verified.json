@@ -1,0 +1,26 @@
+{
+  "scope": "true native restricted left nine odd cut with two cycles, 65 left odds held; all source axes at p1/p2 radial +.6/-.6 and perpendicular; spectator radials held",
+  "new_odd": [
+    7,
+    4,
+    5,
+    5
+  ],
+  "retained_marks": 5,
+  "thermal_count": 424,
+  "max_radial_integrand_degree": 264,
+  "radial_order_rerun": "145/151 all 24 overlap",
+  "generic_tail_value": "0.000000140334",
+  "generic_tail_k": "0.000026105260",
+  "mixed_tail": "0.044681245646",
+  "finite_upper": "-2.184325798210",
+  "physical_upper": "-2.139644552564",
+  "sha": {
+    "ifleft74-loop2/scout.py": "5c62143a347542a39cc0d376d14e62d5c0785f05171b47fbe5557c6b944ff108",
+    "ifleft74-loop2/radial.cpp": "328dc1699a1360fba4bf7a3ac6be28db6236003b2062826b112e46d34f90e3f5",
+    "ifleft74-loop2/raw145.csv": "785c431c010a37d83437859ff4d4f26501040c262690d7eced6240184c6912fa",
+    "ifleft74-loop2/raw151.csv": "df555d75ba3615b988f72b8f5365a71b4c80a11d2dee208c67181c8577f0ee15",
+    "ifleft74-loop2/join145.csv": "265a5cce154de0c6cdb4fccd2aa0b1c7ef6b49bedce8364f67c5d531bfce6413",
+    "ifleft74-loop2/join151.csv": "5dbbc0ddb9c8b358d314874c4ad4b07cffd6f7593ddf425383519d0a9675b861"
+  }
+}
