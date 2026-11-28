@@ -1070,3 +1070,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 2026-11-28 23:00 Beijing, B09: [independent full Cartan circles on eight interior slices](b09-native-independent-cartan-interior/README.md). 1119744 true circle variables, scalar measure keeps genuine Wilson interactions; not general SU2, B09 ambient or B08.
 
 - 2026-11-28 23:16 Beijing, C15: [true reflection-breaking seven-open pressure and eight caps](c15-native-reflection-breaking-transport/README.md). Explicit variance guard and 29.1% of unrestricted eight-link conditional, not ambient.
+
+- 2026-11-28 23:19 Beijing, E07: [complete physical high-b projected signed integral](e07-native-complete-high-b-band/README.md). Ten actual nodes over >61% reference mass, rigorous negative contribution and one positive point; outside and unprojected open.

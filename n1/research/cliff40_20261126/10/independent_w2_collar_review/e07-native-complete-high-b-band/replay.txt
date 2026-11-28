@@ -1,0 +1,4 @@
+From a scratch copy of native/:
+python3 -I -B -W error restore.py
+python3 -B -W error fifth-spin2-outer-b-highmass-complete-replay.py | cmp - fifth-spin2-outer-b-highmass-actual-integral.json
+The archive contains all 385 original pinned input/output tape files. The exact replay performs all 20 numerical reducers and the analytic-error aggregation; it does not redo the already measured raw native geometry.
