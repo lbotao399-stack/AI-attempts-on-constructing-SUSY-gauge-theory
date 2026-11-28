@@ -1,0 +1,1 @@
+Use the original NPZs in immutable-array-inputs.txt in native/; restore only *.log.txt to *.log. For each CASE union, f-shell, g-shell, h-shell, all, triple-cap, save partition-CASE.json elsewhere then run python3 -I -B -W error partition.py .00002 CASE --receipt. Compare stdout with CASE.cold.out and its rewritten JSON to the included exact original reference.

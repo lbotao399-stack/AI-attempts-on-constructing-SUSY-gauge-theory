@@ -776,3 +776,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [C16: complete inherited p2 radial and direction chart](c16_native_joint_full_p2_radial_chart/README.md): full actual p2 with covariance, remaining p1 restricted.
 
 - [E07: actual positive spatial twelve-node extension](e07_native_positive_spatial12/README.md): 432 native comparisons and a new omitted-mode guard.
+
+- [C15: original finite four-link complement partition](c15_native_four_link_complement_partition/README.md): true coverage, directly verified union and full parent with correlated variance.
