@@ -626,3 +626,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - B08.3: [normalized cofactor adjugate and holonomy estimate on original Eq. (27)](b08_native_cofactor_normalized/README.md). Actual original source coefficient and Z_W/Z preserved; m=0 estimate far too loose to sign or tune.
 
 - C15: [actual anisotropic nine-rectangle union](c15_native_temporal_pair_union/README.md), conditional mass >.00925905 and G4 upper -8.78e-9 under one measured normalized law, no ambient sign.
+
+- E07: [matched-box acute sector and true marked finite-design validation](e07_acute_modes/README.md), absolute bound below .996879 to positive pole on w0<=1/6; 160 real nodes, 32 held-outs; not full sign.
