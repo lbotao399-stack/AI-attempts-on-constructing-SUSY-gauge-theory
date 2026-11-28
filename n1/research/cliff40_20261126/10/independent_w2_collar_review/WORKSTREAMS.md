@@ -1018,3 +1018,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - B09: [low-action exact native magnetic stripe](b09-native-low-action-stripe-all-neutral-modes/README.md) keeps the full marked open B9, both true endpoints and all spectator modes, betaA<.001. It proves a conditional sign with relative margin >=1/5185, not a lower likelihood or sign of the whole native outer Haar integral.
 
 - C15: [original chiral mixed probe precision](c15-native-chiral-mixed-precision/README.md) halves generic probe error amplification, verifies positive real finite-node chiral contact and replays 14 original three-open probe values. Direct signed ambient Δ remains unpaid; note carefully separates covariance from PSD contact.
+
+- E07: [actual exact dominant q tier at fixed b](e07-native-fixed-b-q-dominant-tier/README.md) sums seven distinct physical q nodes and original full w/r/h with shared Wilson weights; strict negative contribution after tail. Its .47479 is a cubature weight, not probability of a region. Remaining q tiers and outer b integral uncomputed.

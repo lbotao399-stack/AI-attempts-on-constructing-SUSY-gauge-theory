@@ -1,0 +1,1 @@
+{"status": "CUBATURE_ENVELOPE_NULL_NOT_ACTUAL_SOURCE_COMPONENT", "coefficient": "q_parallel*(x^2-x_tier3^2)", "full_true_positive_reference_integral_display": [-0.005843037160749836, -0.005843037160716161], "zero_on_all_7_measured_q_nodes": true, "only_P_q_polynomial_non_inference": true}
