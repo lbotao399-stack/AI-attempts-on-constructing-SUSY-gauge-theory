@@ -890,3 +890,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - Certify the natural half-Wilson B08 divided overlap using Markov Jensen. See [packet](./b08_native_weighted_overlap_jensen/README.md).
 
 - Isolate the original B08 Wilson inverse dressing norm barrier. See [packet](./b08_wilson_inverse_norm_barrier/README.md).
+
+- Compute a genuine B08 three-link connected Pfaffian source coefficient. See [packet](./b08_native_connected_three_link/README.md).
