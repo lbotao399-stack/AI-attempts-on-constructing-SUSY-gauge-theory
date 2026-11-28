@@ -1,0 +1,5 @@
+# C15 native six free links: conditional fourth-angle moment certificate
+A sixth physical SU(2) link has been integrated over its whole domain in the pre-existing nonflat conditional chart. The original Wilson weight, coupled Pfaffian, AP convention and measured nonuniform observation z=log2 are preserved. The certified interval for G4 is (-3.182e-6,-1.87e-7). The remaining 3898 physical coordinates are fixed: no unrestricted sign, scale closure, or acceptance credit.
+An independent blind execution regenerated all native reference and Green proposals from scratch, then reviewed the norm, true fourth-angle moment and change-of-measure argument. Predecessor analytic scalar moments remain pinned input, not a fresh independent proof of those predecessors. Replay below requires Python, NumPy and SciPy, and includes those executable checks that this packet actually exercised.
+
+The cold verifier assembles a new reference archive; its byte hash is specific to the frozen cold generator. All five endpoint archive hashes match the earlier acquisition and both replay outputs match exactly even with the regenerated reference archive.

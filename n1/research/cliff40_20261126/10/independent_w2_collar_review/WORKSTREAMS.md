@@ -614,3 +614,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 14:15 CST C15 [five original full SU2 links and native measured RMS](c15_native_five_full_links/README.md). True nonfactorized block, original observed z=log2 negative mixed response, 3899 coordinates fixed. No score change.
 
 - B08.3: [exact center parity reduction and physical trivial-homology defect bound](b08_center_resummation/README.md), native N=36. Closed-surface truncation obstruction and independent conditional two-leaf error <2.134e-10 for all beta*w >= 4, no outer signed integral/root claim.
+
+- C15: [actual joint SU2^6 with fourth angular moments and original cold replay](c15_native_six_full_links/README.md); G4 at measured z=log2 strictly below -1.87e-7 on this conditional chart; 3898 fixed, no unrestricted sign.
