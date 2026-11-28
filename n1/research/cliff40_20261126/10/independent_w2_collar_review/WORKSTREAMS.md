@@ -1020,3 +1020,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C15: [original chiral mixed probe precision](c15-native-chiral-mixed-precision/README.md) halves generic probe error amplification, verifies positive real finite-node chiral contact and replays 14 original three-open probe values. Direct signed ambient Δ remains unpaid; note carefully separates covariance from PSD contact.
 
 - E07: [actual exact dominant q tier at fixed b](e07-native-fixed-b-q-dominant-tier/README.md) sums seven distinct physical q nodes and original full w/r/h with shared Wilson weights; strict negative contribution after tail. Its .47479 is a cubature weight, not probability of a region. Remaining q tiers and outer b integral uncomputed.
+
+- B08: [whole original high-action endpoint complement](b08-native-entire-endpoint-action-complement/README.md) uses common Z and the unrestricted partner, cuts every history above actual A=2^-14 with P,D uncertainty below 2^-158351079, and obtains nearly commuting based windings for every retained field. Exact pure-electric cancellation does not sign remaining mixed terms. Positive mass only.
