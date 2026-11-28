@@ -812,3 +812,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - Integrate a native B08 temporal checkerboard without Gaussian substitution. See [packet](./b08_extensive_temporal_block/README.md).
 
 - C15 true large-exterior same-D antipodal-tube coverage obstruction, forces a different proof route. See [packet](./c15_native_exterior_tube_barrier/README.md).
+
+- C16 strict original right-portal source/thermal jet supplier under the true cap; exterior assembly remains. See [packet](./c16_native_right_portal_supplier/README.md).

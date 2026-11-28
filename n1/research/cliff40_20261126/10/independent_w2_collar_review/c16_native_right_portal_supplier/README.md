@@ -1,0 +1,2 @@
+# C16 exact right portal supplier with both noncentral exterior arguments
+The original odd portal and its five incident even variables are integrated over the true support by a finite rational Taylor proof and directed Haar remainder. Two real noncollinear physical boundaries are verified. The original thermal derivative in the portal changes the mixed jet and cannot be dropped; the rest of the joint exterior and both complete radial island raw sums still need integration.
