@@ -930,3 +930,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C14 genuinely gauge-inequivalent p radial extension under full original mass; no ambient complement. See [packet](./c14_native_inequivalent_p_radial/README.md).
 
 - Integrate the complete original C14 p radial fibre without clipping. See [packet](./c14_native_complete_true_p_fibre/README.md).
+
+- Reduce the original B08 spectral-head overlap to directional resolvent tests. See [packet](./b08_native_directional_thermal_resolvent/README.md).
