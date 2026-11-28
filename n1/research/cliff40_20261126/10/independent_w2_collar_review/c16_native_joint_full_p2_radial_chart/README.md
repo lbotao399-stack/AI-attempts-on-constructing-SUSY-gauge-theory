@@ -1,0 +1,2 @@
+# C16: integrate the entire original p2 radial and angular chart
+Genuine original joint 168-odd Gibbs weighting with p2 independent full direction S² and the entire inherited radial interval [-4/5,-5/13] (about 83,000 times the previous width). The p1 and nine other supports remain restricted. The exact fifth-cycle tape scan, finite normalized positive-mixture correction, all physical transfers and final true joint covariance give mixed upper −4.280729090564. This closes the p2 chart integration, not broad p1 or the unrestricted orbit.

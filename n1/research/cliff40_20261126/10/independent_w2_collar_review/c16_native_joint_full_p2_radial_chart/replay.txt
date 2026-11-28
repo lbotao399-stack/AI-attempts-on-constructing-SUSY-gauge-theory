@@ -1,0 +1,2 @@
+Overlay native/ into the C16 replay root. Generate the original fifth-cycle a145.csv via the 18-odd recipe using the exact SHA pinned by the checker.
+python3 -B ifleft-right-radial-full/check.py | diff -u ifleft-right-radial-full/receipt.json -

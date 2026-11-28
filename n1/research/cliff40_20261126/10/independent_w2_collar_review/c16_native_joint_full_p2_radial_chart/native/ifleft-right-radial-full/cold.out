@@ -1,0 +1,43 @@
+{
+  "scope": "actual entire inherited p2 radial band times independent full S2, with one-sided positive-width p1 cap",
+  "p2_radial": [
+    "-4/5",
+    "-5/13"
+  ],
+  "p2_direction": "full S2",
+  "p1_center": [
+    "-3/5",
+    "(4/5)n"
+  ],
+  "p1_chord_radius": "1/50000",
+  "p1_real_lower": "-3/5",
+  "left_six_radius": "1/25000",
+  "right_three_radius": "1/250",
+  "native_coefficients": 1274,
+  "finite": [
+    "20324661/1000000000000",
+    "788001/1000000000000",
+    "147622133/500000000000"
+  ],
+  "phys": [
+    "53221697/1000000000000",
+    "9629697/25000000000",
+    "28855895817/1000000000000"
+  ],
+  "thermal_coefficient_outward": [
+    "489985516714201/1000000000000",
+    "122608414571569/250000000000"
+  ],
+  "err": "5323095524467/1000000000000",
+  "upper": "-1070182272641/250000000000",
+  "pass_": true,
+  "source_sha": {
+    "ifleft-right-radial-full/check.py": "d8255bb7de1b37853995925d520f8f201161a94fa7599b9b58621f877b759e7e",
+    "ifleft-right-p12caps/check.py": "1c1a6dfdae048bc0fc44b76f5072ac0bd443afb0327803968069b0fdcce5b445",
+    "ifleft74-cycle5/product/a145.csv": "ffb2e691729593c1ca8a39ab21ae25389115e03215b988afc07007cd1760aeb1",
+    "ifleft74-loop2/product/den.txt": "88b43b7386f4289ba9e2bcbe64f25e506e2039b88efa55ae95021385596b5841",
+    "ifleft74-cycle5/check.py": "43341bf6da4383d5f621954f9a436ec051dea88cb70a6fff7316a73eeb4137fd",
+    "ifleft74-cycle4/budget.json": "e0f4bdd60c32239d257fd46c15973eef6dc813af6ead01f3b6587e03259a1b28",
+    "ifleft74-cycle5-score/receipt.txt": "751a46ed854c37b12576aec2b9f453c59f87bd738c446309b130ac04e1f261be"
+  }
+}

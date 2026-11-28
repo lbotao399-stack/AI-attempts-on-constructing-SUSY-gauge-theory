@@ -772,3 +772,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [C16: original independent full relative angle](c16_native_joint_independent_relative_angle/README.md): genuinely full p2 direction, narrow radii, covariance paid.
 
 - [C14: native wide-x sign-region Pf asymmetry](c14_native_wide_x_pf_asymmetry/README.md): genuine weight comparison survives a broader actual outer support; no cancellation result.
+
+- [C16: complete inherited p2 radial and direction chart](c16_native_joint_full_p2_radial_chart/README.md): full actual p2 with covariance, remaining p1 restricted.
