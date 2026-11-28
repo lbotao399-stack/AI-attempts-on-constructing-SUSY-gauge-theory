@@ -1,0 +1,3 @@
+B08: cd b08; python3 -W error -B mark.py; OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -W error -B check_f64.py (NumPy/SciPy).
+E07: cd e07; python3 -W error -B check.py inputs/ward_sample.py inputs/wilson_gauge.py.
+Separate independent stdout recorded next to code.

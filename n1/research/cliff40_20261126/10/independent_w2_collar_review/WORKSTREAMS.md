@@ -497,3 +497,6 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 
 ### 2026-11-28 09:26 Beijing: genuine C15 integrated permitted flow is not always zero
 [Native proof and two strict checks](native-integrated-longitudinal-supported-flow/README.md). Exact Cap/root class transfer, actual 216-link local reflection gives nonempty open strict bump, full same-law normalized longitudinal response genuinely negative for constructed flow. User rubric unchanged.
+
+### 2026-11-28 09:29 Beijing: first-weak native marks and low-angular phase obstruction
+[Proof and independent replay](native-firstweak-marked-and-heat-phase/README.md). B08 true positive first-weak marked contributions on exterior cap; E07 true bare heat six-phase cancellation on fundamental angular sector. Both restricted.
