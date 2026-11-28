@@ -700,3 +700,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [C14: strict paired native annulus](c14_native_b_annulus_sparse_curvature/README.md): closes earlier zero-straddling enclosure with literal source Frobenius geometry; not ambient.
 
 - [E07: exact fifth-link angular complement receiver](e07_native_fifth_complement_finite_rule/README.md): finite certified 13-node requirement, actual input marks outstanding.
+
+- [C14: disjoint wider b annulus](c14_native_disjoint_extended_b_annulus/README.md): same physical paired strict sign on >1157 times selected b-Haar volume, no ambient sign.

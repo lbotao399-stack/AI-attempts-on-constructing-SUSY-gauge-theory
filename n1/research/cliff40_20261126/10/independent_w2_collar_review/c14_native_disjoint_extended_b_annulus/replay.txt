@@ -1,0 +1,3 @@
+Inside native/, restore e07_outer_anisotropic_ports.json with macOS base64 -D -i e07_outer_anisotropic_ports.json.gz.b64.txt | gzip -dc > e07_outer_anisotropic_ports.json (GNU base64 -d FILE instead).
+shasum -a 256 -c large-input-sha256.txt
+python3 -I -B -W error e07_kl_b_extended_holdout.py | diff -u replay-cold.out -

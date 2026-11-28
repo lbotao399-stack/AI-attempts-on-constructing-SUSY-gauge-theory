@@ -1,0 +1,2 @@
+# C14: independently held, larger b annulus with the same paired sign
+Native t2+t4 common law on the disjoint b chord annulus (1.95e-9,2e-8) has same-D signed ratio upper −3.94771e-14 through the same complete mass interval. More than 1,157 times the old b coordinate's Haar volume, not an ambient weight or sign. The 2.04137e-8 analytic frontier is a sufficient-bound limit only. See [proof](native/PROOF.md).
