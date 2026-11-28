@@ -730,3 +730,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [C14: true full-dimensional exterior product](c14_native_full_dim_outer_product/README.md): simultaneous 3883 coordinates on specified narrow original supports, strict common signed pair.
 
 - [B08: nuclear cavity positive-mass estimate](b08_native_positive_pf_nuclear_transport/README.md): actual full Pf-weighted bad mass, stronger than prior, and exact flat AP holonomy obstruction.
+
+- [C15: original weighted complement and five-moment receiver](c15_native_weighted_center_complement/README.md): the proved center-sector union is tiny, complement decides absent a bounded ambiguity.

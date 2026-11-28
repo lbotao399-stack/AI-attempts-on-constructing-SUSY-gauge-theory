@@ -1,0 +1,2 @@
+Inside native/, restore center.log by cp center.log.txt center.log.
+Run python3 -I -B -W error complement.py | diff -u replay-cold.out -

@@ -1,0 +1,30 @@
+# C15 original positive complement: quantitative mass, raw moment bound, decision input
+
+Same actual AP N6→2 first positive lift m=-1/2592, beta_W=8,b=1,z=log2, original T/I output measurements and 60 true Haar marginals. Original October 3456e5e75cf8d4cd558955a5c7638fba2d68f464 / NOTE15 17afe8b9a789252b287ff4faab11af546ad16052. All true rooted coarse orientation averaging retained. Let U be the previously certified all-nine/full-SU2 union of 2^1674 disjoint matched center halos, and C the actual complement of U in the original .003 selected chart, not the bare unlifted signed law.
+
+**Actual original measured mass p=μ_z(U)<10^-111666**, so p/(1-p)<2·10^-111666; this bound already pays the center union multiplicity exactly. Previously certified lower still >10^-215300. Both apply only to this specific union, not to all center sectors. Thus negative local contribution by itself has negligible mass versus the complement. Full-chart sign remains unknown.
+
+## Pooled proof of mass upper (exact sector weights cancel)
+
+Widen every distinct center halo to its own disjoint actual rooted product box: radius .001 about its anchor on each of the 2176 nontree interior links; radius .04 on each of the 1719 held intercell links, never freezing the nine active spheres. These physical supports stay inside the original .003 interior cap. Any two of the 2^1674 centers differ on an exterior coordinate by π, so both original and enlarged sets are disjoint. Compare within each sector and each literal same active-nine field: same exact anchored W times positive Pf. The log transport budget to upper-bound the small numerator and lower-bound the larger product comparator is 400r+400*2176*.001+66*1719*.04<5409; true ranks and source variation are pinned by the first halo. The true Wilson sector multipliers are not set equal; they cancel by summing each valid same-ratio sector inequality, including actual unequal weights. Rooted Haar radial factors (2/π) and original cell cap denominators cancel. Ratio uses exact simplex integral 2^n r^(3n)/(3n)! divided by (.99²/3)^n .001^(3*2176) .04^(3*1719), with n=3895,r=2e-9. Pay exp(coefficient)<3^5409, then one true uniform measured density comparison Z=((1+.0039)/(1−.0039))² to the even support indicator. This is an upper on the real weighted mass, not on bare Haar alone.
+
+## Strict upper on an actual nonnegative raw complement moment
+
+Let B=Q L^-1 Q*, S=I−B, L=D_W(m)+Q*Q. Real-part Wilson gradient bound gives Re L≥Q*Q−|m| I, so
+    Re B = Q (L^-1)* Re L L^-1 Q* ≥ B*B−|m| (L^-1 Q*)*(L^-1 Q*).
+The original uniform chart has ||L^-1 Q*||<1.456, hence **||B−I/2||² ≤ D=1/4+1.456²/2592**. Do not use merely ||S||<1.002. The original A02/A03 cross-spin blocks are the spin1 row of the actual S to spin2,spin3 (stored C selects spin1). They form a 3×6 submatrix of I/2−B, so summed Frobenius squares ≤3D. Any color-root off-diagonal scalar j^T M k with real uniformly oriented orthonormal pair (j,k) has true uniform Haar mean square =||Sym0 M||_F²/10+||Skew M||_F²/6 ≤||M||_F²/6 (trace part vanishes). The two true raw marked terms are nonnegative and even under the root reflection used by the observation. Uniform comparison to actual even z=log2 observed root law works on the full complement including all original coarse-root orientations and labels, not only at a fixed frame. Thus, with Z_pos the ACTUAL full same-law positive normalization and N_P(C)=raw ∫_C (|A_ac|²+|A_ad|²) W Pf K,
+    0 ≤ N_P(C)/Z_pos ≤ (Z D/2) μ_z(C) < .1273806673 μ_z(C).
+This is a genuine bound on a physical raw complement moment in units of its own full positive normalizer, not a numerical estimate of actual smallness; no sign proof follows. The quantity .127... materially improves the generic maximum from a raw source norm and is valid in almost all of this selected complement mass.
+
+## Same-body transfer and concrete input to resolve the sign
+
+On either chart sector define a=(E A_ac,E A_ad), M=(X+Y)/2, N=(X−Y)/2 and G4=P−||a||²+Var M−Var N. The exact total mixture uses p G4_U+(1−p) G4_C +p(1−p)[||Δa||²+(ΔM)²−(ΔN)²]; Δ here means the difference of conditional means. The shifted Schur ball confines X,Y and M to .5±sqrt(D), N to ±sqrt(D); also ||a||²≤P<ZD/2 on both sectors. Hence absolute between-term ≤4D+4(ZD/2)<1.514. With certified |G4_U|<3.323e−6,
+    |G4_global/(1−p)−G4_C| < 1.515 p.
+This explicitly includes between-sector covariances. In particular a verified strict complement margin more than 2·10^-111666 in either direction is sufficient for the corresponding original full selected-chart sign.
+
+The cheaper exact raw acquisition can stay at z=0 and require, on C and same positive raw denominator D0_C: P, M, M², N, N² integrated as five real raw numerators. At a true fine field, six native coarse RHS and actual uniform oriented source contractions produce those integrands (existing original projected solve and Haar identities; for N mean use (tr H−tr K)/6, cannot assume zero on a selected subset). Exterior average uses actual W Pf, original Haar support, not separate normalized approximations. C is root-independent in the original rooted integration; exact odd mean censor and even-law ratio apply on C as they do on whole chart. For normalized z0 moments and centered variances on C:
+    G4_C ≥ [(1−.132²)P0 + Var0 M]/Z − Z Var0 N,
+    G4_C ≤ Z(P0+Var0 M) − Var0 N/Z.
+Any rigorous raw interval acquisition containing all five moments therefore supplies checked sufficient true measured complement signs, with no manual observed-label sampling. One may even generate raw **full-chart** moments first and infer complement intervals by subtracting only the known upper p0 times each bounded integrand (the z0 p0 bound follows the same pool without Z); no exact high-dimensional center-halo membership filtering is needed at ordinary accuracy. We have not acquired this missing ambient raw data or claimed the desired sign.
+
+Replay: python3 -I -B -W error complement.py >complement.log. Native prior center scope and exact incidence checked by hashes. No sampling, GPU or Git.

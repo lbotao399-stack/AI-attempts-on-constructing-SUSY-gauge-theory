@@ -1,0 +1,2 @@
+# C15: certify the actual weighted complement and its raw-moment receiver
+The previously certified center-sector union has genuine probability p<10^-111666 on its original measured law. The complement determines the global sign unless its response falls in the explicitly priced 1.515 p uncertainty. Nonnegative raw off-diagonal squared complement moment divided by the full positive native normalization is <.1273806673 times actual complement mass. No complement sign or missing raw moment was synthesized. See [proof](native/PROOF.md).
