@@ -1,0 +1,33 @@
+{
+  "case": 0,
+  "stride": 1,
+  "count": 356400,
+  "order": [
+    "C_op_gu",
+    "Cm_op_gu",
+    "C_fro",
+    "Cm_fro",
+    "Y_fro",
+    "Ym_fro",
+    "B_fro",
+    "Bm_fro",
+    "trace_Delta_C",
+    "trace_Delta_Cm",
+    "C_linf"
+  ],
+  "caps": {
+    "C_op_gu": 0.02183177590944799,
+    "Cm_op_gu": 0.03232605133052961,
+    "C_fro": 0.07392475261444752,
+    "Cm_fro": 0.12434046227922649,
+    "Y_fro": 0.0008609931223543076,
+    "Ym_fro": 0.005218448620279768,
+    "B_fro": 7.530453540337477e-07,
+    "Bm_fro": 3.7666064480328384e-06,
+    "trace_Delta_C": 0.04519504799924266,
+    "trace_Delta_Cm": 0.07549280526806346,
+    "C_linf": 0.014706251786041256
+  },
+  "scope": "exact true old k1/l9 reference transports at selected e strata, covers all p/r for each selected e",
+  "elapsed": 116.8000503750518
+}

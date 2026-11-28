@@ -596,3 +596,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 13:30 CST C16 [wide physical p2 radial strip](c16_native_wide_p2_radial/README.md), two radial endpoints and all angular continuum with common original normalization. No score change.
 
 - 13:33 CST C15 [second native SU2 link completely varies](c15_original_two_free_su2_links/README.md), strict z=log2 joint conditioned original quartic, Pf interaction controlled; not ambient. No scoring change.
+
+- 13:40 CST C14 [individual entire target mass range on the original six exterior fibres](c14_individual_target_mass_sign/README.md). Actual quiet k/l transfer and full e/p/r, true moving w/Pf/Wilson, revised continuum curvature guard; no ambient claim or score.

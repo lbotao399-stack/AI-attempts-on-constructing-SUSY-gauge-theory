@@ -1,0 +1,26 @@
+set -e
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+prior=../c14_signed_mass_and_target_curvature/native
+cp -R "$prior" "$tmp/"
+cp -R native/. "$tmp/native/"
+cd "$tmp/native"
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
+py=${PYTHON:-python3}
+"$py" -IB -W error - <<'STAGE'
+from pathlib import Path
+import base64,gzip,hashlib
+b=gzip.decompress(base64.b64decode(Path('e07_outer_anisotropic_ports.json.gz.b64.txt').read_bytes()))
+assert hashlib.sha256(b).hexdigest()=='452457d74dbcf4a8fa9b20e971009ba97d7c10a366fe9ad7be31dc987300a2a5'
+Path('e07_outer_anisotropic_ports.json').write_bytes(b)
+STAGE
+cp frozen/e07_kl_six_scope_mass_slope_gate.json frozen/e07_kl_mass_target_curvature.json .
+cp frozen/e07_kl_mass_second_scope_caps_*.json .
+for f in e07_kl_mass_quiet_directed_slope_gate e07_native_w_tilt_affine_exact e07_kl_mass_target_curvature_continuous_e e07_kl_mass_full_e_r_p_gate; do cp "$f.json" "$tmp/$f.json"; done
+"$py" -IB -W error e07_native_w_tilt_affine_exact.py
+"$py" -IB -W error e07_kl_mass_target_curvature_continuous_e.py
+"$py" -IB -W error e07_kl_mass_full_e_r_p_gate.py
+"$py" -IB -W error e07_kl_mass_quiet_directed_slope_gate.py | tee "$tmp/final-gate.out"
+for f in e07_kl_mass_quiet_directed_slope_gate e07_native_w_tilt_affine_exact e07_kl_mass_target_curvature_continuous_e e07_kl_mass_full_e_r_p_gate; do cmp "$f.json" "$tmp/$f.json"; done
+cmp "$tmp/final-gate.out" final-gate.out
+shasum -a 256 e07_kl_mass_quiet_directed_slope_gate.json
