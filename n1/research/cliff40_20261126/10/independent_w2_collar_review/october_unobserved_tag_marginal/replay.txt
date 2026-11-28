@@ -1,0 +1,1 @@
+fixed negative-output odd eigenvalue = -3/5; normalized removed factors = 1 on 4 fine states
