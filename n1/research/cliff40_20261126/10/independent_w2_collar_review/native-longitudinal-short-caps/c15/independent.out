@@ -1,0 +1,24 @@
+PASS original 9 true path endpoints, hit-weight squared sum 7/18
+PASS original uniform carried Q-only contact and integrated radius cost 0.4040200256833128 0.0012124640970756217
+PASS direct Q contact Lipschitz along actual D+Q link path 5.591045639201034 genuine nonflat marked endpoint lower magnitude >.0034
+PASS exact parity of full native weights / ordered original Q mark / transverse score; true score can be -z
+PASS raw arbitrary unit angle bound and co-moving root-averaged bound 0.2803898978242191 0.20344120898749768 0.08219432248017301
+PASS genuine all 7776 Wilson plaquettes center-seam invariant; actual two coarse connector signs -,+
+PASS same-law longitudinal odd score and raw ordered moving-Q mark both odd; product even, moved cap fixed
+PASS raw longitudinal covariance bound with only opposite-center Haar cancellation 0.08219432248017301
+PASS actual one-opposite-root normalized score <= z²/4, fixed raw source covariance <.049; exact upper 0.04864764727250201
+PASS original compact longitudinal flow exact center-only/global parity: mixed 0, not first-score zero
+PASS genuine symmetry-noncancelled asymmetric control scores, distinct so arbitrary mean cannot erase both -0.9988002997722808 -0.99970001869958
+PASS actual longitudinal full asymmetric mixed absolute bound <.121; outward 0.120649818
+PASS original 9 true path endpoints, hit-weight squared sum 7/18
+PASS original uniform carried Q-only contact and integrated radius cost 0.4040200256833128 0.0012124640970756217
+PASS direct Q contact Lipschitz along actual D+Q link path 5.591045639201034 genuine nonflat marked endpoint lower magnitude >.0034
+PASS exact parity of full native weights / ordered original Q mark / transverse score; true score can be -z
+PASS raw arbitrary unit angle bound and co-moving root-averaged bound 0.2803898978242191 0.20344120898749768 0.08219432248017301
+PASS genuine physical incoming flow, nonzero Jacobian score, original W score 0.772476209163665 823.9745681762715 -0.01853942786121372
+PASS full raw tagged transverse oddness with D/Q/W/Pf included; weak-flow mixed derivative 0
+exact original charged finite corner marked source derivative (Q-only) 0 3 -0.0063690019270577665 1.1076086333819798e-08
+PASS C source pair ordinal (coarse/spin) ((0, 0, 0, 0), 0) ((0, 0, 0, 0), 3) source sign False
+exact original ordered D-only source derivative, D+Q derived residual width 0.0021746856469376814 -0.004194316280120085 2.076766187591212e-08
+PASS true full native D+Q ordered contact persists at genuine nonflat rational point, abs >.001
+PASS integrated true nonflat ordered source value itself has magnitude >2e-8 on rational nonflat mark

@@ -1,0 +1,4 @@
+c15: copy *.lean.txt to matching *.lean, then python3 -I -B -W error verify_full_longitudinal_ward.py; python3 -I -B -W error verify_full_transverse_ward.py; OPENBLAS_NUM_THREADS=1 python -I -B -W error verify_full_carried_witness.py.
+b08: from its directory, OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -W error -B cert.py with NumPy and SciPy.
+e07: from its directory, python3 -W error -B check.py inputs/twist.json inputs/signed.json inputs/widened.json.
+Outputs of the independent CPU replays are alongside each proof. No GPU, full ambient integral, official gate or production modification.

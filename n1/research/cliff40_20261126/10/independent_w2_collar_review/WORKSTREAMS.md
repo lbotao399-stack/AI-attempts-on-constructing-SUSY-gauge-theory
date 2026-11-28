@@ -479,3 +479,6 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 
 ### 2026-11-28 09:09 Beijing: three independent native follow-ons
 [Proof and replay](interface83-screw-and-source-stability/README.md). C16 first coupled third interface, E07 native reflection-even midpoint (pairing cannot eliminate negative pulses), signed AP four-source normalization stability, C14 t0 labeling clarification. No formal score change.
+
+### 2026-11-28 09:10 Beijing: full longitudinal, directed native marks and same-measure paired caps
+[Qualification only](native-longitudinal-short-caps/README.md). C15 mixed zero in the specified longitudinal flow, B08 exact error controlled on actual N18 negative-mass field, odd screw E07 paired small positive and negative caps. No closure or score increase.
