@@ -1,0 +1,1 @@
+Restore the prior E07 spin2 native packet chain and overlay native/ in the approved original witness tree. Before running python3 -B -W error fifth-spin2-full-kernel.py, verify the accompanying manifest. Independently reproduced all 61 exact coefficients and the directed receipt byte-for-byte.

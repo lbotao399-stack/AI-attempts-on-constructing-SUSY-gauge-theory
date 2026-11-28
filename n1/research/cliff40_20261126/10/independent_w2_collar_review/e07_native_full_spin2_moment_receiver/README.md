@@ -1,0 +1,2 @@
+# E07 full fixed-radius native spin-2 signed-moment receiver
+Use the actual traceless source tensor and exact global kernel (no division by a possibly zero physical Wilson axis). A degree-60 rational polynomial leaves uniform error below 6.03e−13, reducing the actual fixed-dominant-h term to 61 explicit signed moments. The original coarse absolute remainder is reduced to 15.761 but remains far too large to claim a sign. None of the missing 61 physical signed moments is substituted by a surrogate.

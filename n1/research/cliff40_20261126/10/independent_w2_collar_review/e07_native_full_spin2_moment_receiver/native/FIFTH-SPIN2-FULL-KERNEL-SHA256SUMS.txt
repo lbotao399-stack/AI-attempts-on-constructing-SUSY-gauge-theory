@@ -1,0 +1,3 @@
+dff261b7bf5db2b69d392dac6911a6cdb4ac5d93d1c5f9019615d1f71cb4a09f  FIFTH-SPIN2-FULL-KERNEL.md
+0add92088b34966c234de5ac884fc3c883ff0db5e98347e5e3b7fbf8036f0cac  fifth-spin2-full-kernel.py
+855754df0fc6fa8c3c02171d573d4e632562c28f123d8c1600f53765d8a55dd7  fifth-spin2-full-kernel.json
