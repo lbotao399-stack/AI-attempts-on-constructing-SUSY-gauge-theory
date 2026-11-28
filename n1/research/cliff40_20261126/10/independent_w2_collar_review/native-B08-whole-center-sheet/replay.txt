@@ -1,0 +1,2 @@
+(cd slab && python3 -I -B -W error check.py | diff -u check.out -)
+(cd projective && python3 -I -B -W error check.py | diff -u check.out -)

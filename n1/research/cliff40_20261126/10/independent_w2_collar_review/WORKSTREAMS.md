@@ -554,3 +554,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - E07 full native 1026 center bits integrate 6156 Wilson factors, with same literal magnetic source pattern. Exact Pf local degree≤4 and abs-to-signed bad subtraction certify regular favorable class >1e−469 and normalized envelope b_t<1−1e−25. Exact and blind; conservative magnitude only, no global sign or prevalence.
 
 - C15 native uniform observation: exact perpendicular Haar root moments and literal verifier spin basis require only six coarse RHS. Degree-160 certified Chebyshev inverse budget 1926 stencil applies, induced inverse error <2.317e−7; propagate via square-root moments instead of subtracting uncertain raw means. No evaluated global moments or sign.
+
+- B08 entire native co-time center sheet exact Ising disintegration: 5831 signs summed at fixed projective exterior, charge ratio >2.01520036 on canonical nonflat family; >1.3370049 on genuine independent non-Cartan projective cap including correct Polyakov H=qQ. Common law retained, not ambient sign. Exact and blind verified.
