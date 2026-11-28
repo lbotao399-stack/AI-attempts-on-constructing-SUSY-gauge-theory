@@ -1,0 +1,1 @@
+81 sites, 633 shortest paths; centered Q Q^T diagonal: ['175/243', '175/243', '1']; forest: [Fraction(1, 1), Fraction(1, 1), Fraction(1, 1)]
