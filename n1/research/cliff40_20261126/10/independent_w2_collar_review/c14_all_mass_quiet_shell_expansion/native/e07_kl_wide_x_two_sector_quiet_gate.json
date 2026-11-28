@@ -1,0 +1,15 @@
+{
+  "scope": "835 true quiet radial blocks; every mixed cell strict sign full target mass",
+  "inner": 1e-09,
+  "outer": 2.4e-09,
+  "ratio_upper": -2.1761307864629084e-16,
+  "raw_half_sum_upper": -3.9969749139114645e-19,
+  "denominator_inner_share_power10": 951,
+  "law_log_transport": 0.0008800128790091446,
+  "inputs": {
+    "e07_kl_wide_x_mass_full_target_gate.json": "b9fde125e10d5a5d8c7fb79d9b16a922bc78cfafbc3ce4706e746015a8d9c710",
+    "e07_kl_wide_x_quiet_annuli.json": "111a3a46b2d579905951adc1c0ab4ff00df54ee2b8be4da7c36cfab8cca13167",
+    "e07_kl_wide_x_bulk_clover_annuli.json": "1aa2cf6445a977e11f1538120d20a76db1771e8d62a5b33b91e16762fd83d7cf",
+    "e07_kl_wide_x_last63_native.json": "5edd9cc9246f7f7b945fa622ea1132369c56d98a74387cee72d7bccc9f15d931"
+  }
+}

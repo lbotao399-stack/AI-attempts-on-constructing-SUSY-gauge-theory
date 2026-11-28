@@ -1,0 +1,14 @@
+{
+  "scope": "835 enlarged quiet plus 2989 real clover caps, |m|<=1e-9, rotating w and complete x; remainder held fixed",
+  "sum_Cprime_support": 1.851360858547782,
+  "sum_Cprime_endpoint": 0.4512698585477821,
+  "cofactor_G_second": 11.952839681245301,
+  "weighted_hessian_sum": 53.972454260624914,
+  "bulk_physical_chord": 4e-10,
+  "bulk_averaged_pad": 2.590677804509996e-18,
+  "strict_margin": 1.549642195490004e-18,
+  "inputs": {
+    "e07_kl_wide_x_bulk_source_classes.json": "7ee116873de3740b5a8be69c70c7f8e34b26041b9e321bf2f16554ac8cb4a0b0",
+    "e07_kl_wide_x_quiet_hessian_refined.json": "55f6171f97ba861effe51f5304a3c665b5aed4138b8013a07b9ef80cf00dbf63"
+  }
+}

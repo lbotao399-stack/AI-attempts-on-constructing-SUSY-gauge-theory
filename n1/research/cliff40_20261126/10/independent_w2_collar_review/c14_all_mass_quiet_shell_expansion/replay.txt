@@ -1,0 +1,1 @@
+Restore the original m0 directed Fourier, quiet 835, bulk clover and last-63 cap inputs, small-mass secant and original full-mass gate JSON. Overlay native/ and run e07_kl_wide_x_quiet_annuli.py then e07_kl_wide_x_bulk_clover_annuli.py then e07_kl_wide_x_two_sector_quiet_gate.py, Python -I -B -W error with mpmath. Independent exact cold outputs matched the three JSONs.

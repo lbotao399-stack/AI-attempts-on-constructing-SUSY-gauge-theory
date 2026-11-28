@@ -1,0 +1,16 @@
+{
+  "scope": "physical 835 quiet inner or annular caps, rotating true w tube, |m|<=1e-9, full original x, all other axes frozen",
+  "count": 835,
+  "incidence": 7,
+  "operator_G": 2.22,
+  "local_endpoint_G": 0.68,
+  "factor_total": 0.014556341887276851,
+  "weighted_hessian_sum": 0.9410137110990007,
+  "pad": 1.7308570623555994e-18,
+  "strict_margin": 2.6916729376444006e-18,
+  "source": {
+    "e07_kl_wide_x_true_quiet_count.json": "84e416aa38da63fe1ecfd70ea81759669fe9887deadd33b02862110f134c62a7",
+    "e07_kl_wide_x_directed_fourier.json": "9e2345e1a3d06c0b5b211bef28428784a2aa383344b65182226503bb2c73f0ce",
+    "e07_kl_wide_x_frozen_mass_one_secant.json": "24c1d13ef45088a75a766000c4b1f31f3c3bcba0724c184361c58b4d88ecd696"
+  }
+}

@@ -1,0 +1,2 @@
+# C14 matched full-mass sign after quiet cap expansion
+Keep every original other cap, the real repaired w tube and complete x. Enlarge the 835 true quiet axes from chord 1e−9 to 2.4e−9. Exact radial-semigroup center cancellation extends the strict common original sign to all inner/shell sector products, across the original |m|≤1/41472 window. The new shell union owns >1−10^-951 of the enlarged local physical denominator, not of total ambient measure. The whole complement beyond the enlarged neighborhood is not controlled.
