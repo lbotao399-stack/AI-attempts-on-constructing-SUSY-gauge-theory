@@ -610,3 +610,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 14:00 CST C14 [exact Haar cancellation of 827 true quiet exterior directions](c14_quiet_symmetric_Haar_exterior/README.md), enlarged six-domain aggregate strict over target masses, no full complement or grade claim.
 
 - 14:10 CST C16 [native second loop and nine actual odd fields](c16_native_nineodd_second_loop/README.md): exact angular contraction and full source sphere on pinned geometry. No score change.
+
+- 14:15 CST C15 [five original full SU2 links and native measured RMS](c15_native_five_full_links/README.md). True nonfactorized block, original observed z=log2 negative mixed response, 3899 coordinates fixed. No score change.

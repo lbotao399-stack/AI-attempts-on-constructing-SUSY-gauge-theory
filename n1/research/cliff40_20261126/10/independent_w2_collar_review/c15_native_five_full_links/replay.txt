@@ -1,0 +1,14 @@
+set -e
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+cp -R native "$tmp/"
+cp ../c15_original_two_free_su2_links/native/acquire{,_second}.py "$tmp/native/"
+cp ../c15_native_three_full_links/native/acquire_third.py "$tmp/native/"
+cd "$tmp/native"
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
+py=${PYTHON:-python3}
+for f in acquire acquire_second acquire_third acquire_fourth acquire_fifth; do "$py" -IB -W error "$f.py"; done
+shasum -a 256 -c frozen-proposals.sha256.txt
+"$py" -IB -W error verify_projected_integer_residual.py | diff - verified.out
+"$py" -IB -W error verify_fifth_rms_transfer.py | tee transfer-replay.out
+cmp transfer-replay.out transfer.out
