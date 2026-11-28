@@ -952,3 +952,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - Certify the necessary full-Haar compensation for the original B08 flat jet. See [packet](./b08_actual_mass_generator_compensation/README.md).
 
 - Close the original E07 pure-q cubic-through-top tail at unit kinetic grade. See [packet](./e07_actual_pure_q_higher_order/README.md).
+
+- C15: [full native flat-interior outer comparison](c15-native-flat-outer-comparison/README.md) bounds the full intercell quotient density spread by 201, or 204 for measured root-invariant functions. This transfers any independently established flat-law Poincare constant; neither the actual flat gap nor the quartet sign is claimed.
