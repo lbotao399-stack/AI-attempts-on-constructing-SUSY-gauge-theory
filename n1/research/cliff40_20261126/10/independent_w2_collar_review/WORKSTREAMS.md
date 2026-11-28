@@ -954,3 +954,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - Close the original E07 pure-q cubic-through-top tail at unit kinetic grade. See [packet](./e07_actual_pure_q_higher_order/README.md).
 
 - C15: [full native flat-interior outer comparison](c15-native-flat-outer-comparison/README.md) bounds the full intercell quotient density spread by 201, or 204 for measured root-invariant functions. This transfers any independently established flat-law Poincare constant; neither the actual flat gap nor the quartet sign is claimed.
+
+- B08: [actual strong-staple far-angle control](b08-native-conditional-hot-staple-tail/README.md) uses exact two-link conditional averaging in the original independent-history measure and bounds the far-angle negative remainder in the original marked norm. Strong-staple core and weak staples still unpaid.

@@ -1,0 +1,5 @@
+casimir
+{"N36_tail_exp_at_2_pow_minus_27": 16096, "max_marked_degree": 5, "native_temporal_color_copies": 2, "positive_conditional_constant": 150, "quaternion_degree_cofactor": 4, "scope": "original conditional identities only", "zonal_projections": [3, 6]}
+hot
+exact original hot-staple marked tail: < 2^-4294967296 each, union < 2^-4294967295
+degree 4 quaternion / degree 6 radial / 13 interpolation nodes / 9 two-history zonal projectors
