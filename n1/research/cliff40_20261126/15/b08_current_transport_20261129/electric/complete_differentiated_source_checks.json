@@ -1,0 +1,76 @@
+{
+  "input_commit": "5adae318448dc7b80b2eb4d7273e38c138725f3f",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/electric_estimate",
+  "primary_scientific_groups": 4,
+  "scientific_assertions": 149,
+  "all_groups_passed": true,
+  "groups": [
+    {
+      "name": "complete_left_right_jacobi_and_density_cancellation",
+      "assertions": 34,
+      "passed": true,
+      "scope": "All three color generators and both incident bonds; arbitrary full coefficients are covered by the analytic Jacobi proof."
+    },
+    {
+      "name": "both_complete_coherent_orders_and_first_haar_form_constants",
+      "assertions": 30,
+      "passed": true,
+      "auxiliary_fock_dimension": 4,
+      "canonical_modes": 2,
+      "all_occupations_retained": true,
+      "scope": "Exact algebra on every state of an auxiliary two-mode Fock space; no physical small-lattice approximation."
+    },
+    {
+      "name": "complete_four_dimensional_majorana_fierz",
+      "assertions": 28,
+      "passed": true,
+      "cyclic_tensor_entries": 256,
+      "complete_coincident_outputs": {
+        "nonzero_monomials_per_spinor_output": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "coefficient_square_sum_per_spinor_output": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "scope": "All four directions, all original colors and all four output spinors. Coincident identification is only a test of the Fierz premise."
+    },
+    {
+      "name": "entire_wilson_derivative_and_point_split_cubic",
+      "assertions": 57,
+      "passed": true,
+      "local_grassmann_generators": 108,
+      "original_neighbor_sites": 8,
+      "complete_two_endpoint_matrix_size": 24,
+      "complete_point_split_outputs": {
+        "nonzero_monomials_per_spinor_output": [
+          273,
+          273,
+          273,
+          273
+        ],
+        "coefficient_square_sum_per_spinor_output": [
+          "480",
+          "480",
+          "480",
+          "480"
+        ]
+      },
+      "total_coefficient_square_sum_before_g_squared_over_four": 1920,
+      "scope": "Complete raw polynomial at the allowed all-identity link assignment, with all original neighboring fermions independent; not a physical integral or thermal norm."
+    }
+  ],
+  "source_provenance": {
+    "source_files_checked": 8,
+    "primary_scientific_groups": 0
+  },
+  "physical_interacting_integral_executed": false,
+  "current_relative_smallness_proved_by_program": false,
+  "score_increment_claimed": false
+}

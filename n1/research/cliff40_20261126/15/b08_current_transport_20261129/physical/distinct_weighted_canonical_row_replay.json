@@ -1,0 +1,36 @@
+{
+  "input_commit": "5adae318448dc7b80b2eb4d7273e38c138725f3f",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/electric_estimate",
+  "primary_scientific_groups": 2,
+  "scientific_assertions": 51,
+  "all_groups_passed": true,
+  "groups": [
+    {
+      "name": "six_kinetic_corrections_and_density_weighted_form",
+      "assertions": 13,
+      "passed": true,
+      "auxiliary_gauge_dimension": 2,
+      "auxiliary_fock_dimension": 4,
+      "all_auxiliary_tensor_states_retained": 8,
+      "scope": "Universal exact operator algebra, checked on the entire auxiliary tensor space; no original gauge discretization or current replacement."
+    },
+    {
+      "name": "actual_complete_magnetic_contact_and_first_log_boundary",
+      "assertions": 38,
+      "passed": true,
+      "canonical_modes_in_contact_check": 6,
+      "all_fock_states_in_contact_check": 64,
+      "original_spatial_period_in_geometry_check": 36,
+      "complete_spatial_plaquettes_counted": 139968,
+      "complete_clover_corner_occurrences": 559872,
+      "cross_leaf_support_patterns": 18,
+      "exact_character_matrix_element": "1/2",
+      "scope": "Actual original magnetic annihilation-family coefficient, with every plane, color, coherent pair and clover leaf. Infinite-representation failure is the analytic proof, not a finite truncation."
+    }
+  ],
+  "source_files_checked": 5,
+  "physical_interacting_integral_executed": false,
+  "actual_thermal_current_counterexample_claimed": false,
+  "full_ward_cancellation_excluded": false,
+  "score_increment_claimed": false
+}

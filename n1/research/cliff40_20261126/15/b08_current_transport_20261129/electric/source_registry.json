@@ -1,0 +1,74 @@
+[
+  {
+    "input_commit": "5adae318448dc7b80b2eb4d7273e38c138725f3f",
+    "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/exact_electric_scalar_absorption.md",
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5adae318448dc7b80b2eb4d7273e38c138725f3f/n1/research/cliff40_20261126/15/b08_current_comparison_20261128/exact_electric_scalar_absorption.md",
+    "git_blob_sha1": "8fee4d8ee0ae02e0f7dcd2da9e5b274ea2f836cf",
+    "sha256": "7b59c41c28e1d477b7f394b1be78361df097eb035d5df025e21530d2f908a0f3",
+    "byte_count": 10908,
+    "verification": "byte-equal to source fetched from the immutable input commit"
+  },
+  {
+    "input_commit": "5adae318448dc7b80b2eb4d7273e38c138725f3f",
+    "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/current_and_ward.md",
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5adae318448dc7b80b2eb4d7273e38c138725f3f/n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/current_and_ward.md",
+    "git_blob_sha1": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+    "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+    "byte_count": 17273,
+    "verification": "byte-equal to source fetched from the immutable input commit"
+  },
+  {
+    "input_commit": "5adae318448dc7b80b2eb4d7273e38c138725f3f",
+    "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/ward/full_source_ward_haar_algebra.md",
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5adae318448dc7b80b2eb4d7273e38c138725f3f/n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/ward/full_source_ward_haar_algebra.md",
+    "git_blob_sha1": "a4bc57d2f95d982b17b2073247cccf10788c82fa",
+    "sha256": "3ac3cc1350ddee7eedb9c09af1588086cab5cc6c2cfc2855d24af69d84cda2d2",
+    "byte_count": 16566,
+    "verification": "byte-equal to source fetched from the immutable input commit"
+  },
+  {
+    "input_commit": "5adae318448dc7b80b2eb4d7273e38c138725f3f",
+    "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/local_haar_current_transport.md",
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5adae318448dc7b80b2eb4d7273e38c138725f3f/n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/local_haar_current_transport.md",
+    "git_blob_sha1": "820f674de16035775130b823a60c11758a490cfb",
+    "sha256": "50105e8004662e81ce08fc589672b4caa4a6a631265adea99ba327c8f105c490",
+    "byte_count": 18285,
+    "verification": "byte-equal to source fetched from the immutable input commit"
+  },
+  {
+    "input_commit": "5adae318448dc7b80b2eb4d7273e38c138725f3f",
+    "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/concurrent_complete_temporal_clover_commutator.md",
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5adae318448dc7b80b2eb4d7273e38c138725f3f/n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/concurrent_complete_temporal_clover_commutator.md",
+    "git_blob_sha1": "09eee1a790650358b7e953f08e343f08bb44705a",
+    "sha256": "4b61ddcd7a98ea43388e5ecac9d01a8d222108b1f224cfbb23d4297bdfc45fb9",
+    "byte_count": 18900,
+    "verification": "byte-equal to source fetched from the immutable input commit"
+  },
+  {
+    "input_commit": "5adae318448dc7b80b2eb4d7273e38c138725f3f",
+    "path": "n1/research/cliff40_20261126/15/b08_running_domain/response/polynomial_full_current_response.md",
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5adae318448dc7b80b2eb4d7273e38c138725f3f/n1/research/cliff40_20261126/15/b08_running_domain/response/polynomial_full_current_response.md",
+    "git_blob_sha1": "30eacc3a0a63b289689f6081e673376358205ea8",
+    "sha256": "acd1864c37695048a1fb5bde78cb8810b98f31a8a1c46aa3d080da81a05feb60",
+    "byte_count": 25730,
+    "verification": "byte-equal to source fetched from the immutable input commit"
+  },
+  {
+    "input_commit": "5adae318448dc7b80b2eb4d7273e38c138725f3f",
+    "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/ward/verify_full_source_ward_haar_algebra.py",
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5adae318448dc7b80b2eb4d7273e38c138725f3f/n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/ward/verify_full_source_ward_haar_algebra.py",
+    "git_blob_sha1": "f6978458d5d10887366182f02dc2b28f59f2bb49",
+    "sha256": "107ccc135c0155e32cd3c5557325aab9585a4244d27f07862637201c56956bff",
+    "byte_count": 9814,
+    "verification": "byte-equal to source fetched from the immutable input commit"
+  },
+  {
+    "input_commit": "5adae318448dc7b80b2eb4d7273e38c138725f3f",
+    "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/connection/concurrent_complete_fermion_connection_bound.md",
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5adae318448dc7b80b2eb4d7273e38c138725f3f/n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/connection/concurrent_complete_fermion_connection_bound.md",
+    "git_blob_sha1": "b7e7c968cc452a532f16d1cd9d17a63f1cb0ea88",
+    "sha256": "39f5faca227c016530072a1ab02f39784387b5583a7352d0b9e4d7e3cd695a46",
+    "byte_count": 16391,
+    "verification": "byte-equal to source fetched from the immutable input commit"
+  }
+]

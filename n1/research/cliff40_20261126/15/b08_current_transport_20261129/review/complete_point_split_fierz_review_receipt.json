@@ -1,0 +1,44 @@
+{
+  "input_commit": "5adae318448dc7b80b2eb4d7273e38c138725f3f",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/electric_estimate",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root",
+  "decision": "accepted full point-split Fierz and Wilson-cubic calculation at stated scope",
+  "source_blobs_verified": 8,
+  "author_primary_groups_replayed": 4,
+  "author_primary_assertions_replayed": 149,
+  "analytically_reviewed_groups": 2,
+  "analytically_reviewed_assertions": 85,
+  "additional_primary_groups": 0,
+  "independent_auxiliary_neighbor_sign_controls": 8,
+  "additional_credit": "0",
+  "files": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/electric/complete_point_split_fierz.md",
+      "sha256": "0a0eb2e79a41ae339856d77f3595060de70f913a3b63717072c0811a99fe43a8"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/electric/verify_complete_differentiated_source.py",
+      "sha256": "f0253f900f5d24c5d5dd5795983a7bb3aa2f9fcfcf0a7e0c401540ce82311429"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/electric/complete_cubic_algebra.py",
+      "sha256": "e3dee943526d552393c0883fa1c39299996f85c9fb1b7077c43f958ba46f6639"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/electric/source_registry.json",
+      "sha256": "03c8cc725d27aebeeef9bdbd6ebd759a62ae0c59e66dc1cc39d7ee2b6166ba1d"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/review/complete_point_split_fierz_review.md",
+      "sha256": "cd2a59b25205dbf09884dfb067e0f74a84f30f93d3672383c9d03e7867a71861"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/review/point_split_single_neighbor_sign_controls.json",
+      "sha256": "dac90566db7e5b495ab9215c57ae44d620092a48e97e2d39a0dec912fceaf77a"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/electric/complete_differentiated_source_checks.json",
+      "sha256": "180a4cf522cf719c1c50a3db1924cbb85d05969a55902a9b9de4d5c3616d413d"
+    }
+  ]
+}

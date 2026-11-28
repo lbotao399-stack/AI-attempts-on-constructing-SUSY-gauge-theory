@@ -1,0 +1,8 @@
+{
+  "initial_checker_sha256": "91c61313b1508bceaea5244ed9ad50a78d0c001cb6de5ac4047e01fdf45a23da",
+  "initial_exit_code": 1,
+  "failed_assertion": "complete link-conjugated source including its adjoint order",
+  "diagnosis": "32 matrix entries were structurally nonzero unsimplified Gaussian-rational expressions; exact polynomial expansion gave zero for every entry.",
+  "repair": "Expand exact Gaussian-rational expressions before equality tests; no numerical tolerance and no theorem or fixture change.",
+  "independent_diagnostic_expanded_nonzero_entries": 0
+}

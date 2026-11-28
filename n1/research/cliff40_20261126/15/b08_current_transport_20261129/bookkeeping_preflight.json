@@ -1,0 +1,88 @@
+{
+  "schema": "unchanged-bookkeeping-preflight-v1",
+  "input_commit": "5adae318448dc7b80b2eb4d7273e38c138725f3f",
+  "input_tree": "a2603d0f5f74fee558982f9b505115c5d507ebee",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root",
+  "verified_local_mirror": "adoption",
+  "commands_executed": [
+    {
+      "command": "python -I -B coordination/manage.py check",
+      "exit_code": 0,
+      "result": "19 tasks, 22 PR snapshots, pinned assessment intact"
+    },
+    {
+      "command": "python -I -B n1/milestones/manage.py check",
+      "exit_code": 0,
+      "result": {
+        "valid": true,
+        "milestones": 75,
+        "total_points": 100,
+        "route_scores": {
+          "native_original": 25,
+          "native_corners": 26,
+          "wilson_majorana": "1011/25"
+        },
+        "main_only_route_scores": {
+          "native_original": 20,
+          "native_corners": 21,
+          "wilson_majorana": 0
+        },
+        "atomic_gates": 86,
+        "assessment_state": "reviewed"
+      }
+    }
+  ],
+  "verified_input_files": [
+    {
+      "path": "coordination/manage.py",
+      "git_blob_sha1": "9f891493a578ea5dbb6b46ba588260bdff88b49b",
+      "sha256": "2145fd36d7429f8e4e560128c5091403896cc79f363f4c39a844b00db3205c15",
+      "bytes": 42669
+    },
+    {
+      "path": "coordination/project.json",
+      "git_blob_sha1": "476e86d5da5436aa1894ac65a42982fbcca0357d",
+      "sha256": "c935a795af25a1519b52b88a01fbb5073958fac14fae703b35baccbf895d217e",
+      "bytes": 46684
+    },
+    {
+      "path": "coordination/tasks.json",
+      "git_blob_sha1": "0e6ee676d6251e8d88ed59bc87d25c401012cfb4",
+      "sha256": "f7805b736bf04a8df333e6bcf93c41a05f50cca7ee59794e6135a94cc267d390",
+      "bytes": 51971
+    },
+    {
+      "path": "coordination/assessment.json",
+      "git_blob_sha1": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "sha256": "f0f123fa53f33598a67d0107a0eca899552d0a9cd756d60f76f276d54f7ed56c",
+      "bytes": 19935
+    },
+    {
+      "path": "COORDINATION.md",
+      "git_blob_sha1": "454b52039f716241fbb9bda9ecaf014df7bf6800",
+      "sha256": "db8a017573665bff261afaf52ab8e398f1ad448e8c761a5bc17f01f10eef8945",
+      "bytes": 26940
+    },
+    {
+      "path": "n1/milestones/manage.py",
+      "git_blob_sha1": "5b326588756e9e55bf84574b1714de67e43c4e61",
+      "sha256": "1a771e692a7f9eeb47edfed147ea5e9619ef10556787d54099ac419fdb222d3c",
+      "bytes": 72140
+    },
+    {
+      "path": "n1/milestones/ledger.json",
+      "git_blob_sha1": "907edb7ca9bf348b5ca547bb87503470527a657d",
+      "sha256": "fd8d4af58a233870fd3957636a801ab80639591d13c56aea4213d31c8b14297e",
+      "bytes": 1780354
+    },
+    {
+      "path": "n1/milestones/assessment.json",
+      "git_blob_sha1": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "sha256": "f0f123fa53f33598a67d0107a0eca899552d0a9cd756d60f76f276d54f7ed56c",
+      "bytes": 19935
+    }
+  ],
+  "bookkeeping_regression_tests_rerun_locally_for_this_packet": false,
+  "hosted_validation_for_new_commit": "Must be observed after publication; not claimed by this prepublication record.",
+  "scientific_credit_assigned": false
+}

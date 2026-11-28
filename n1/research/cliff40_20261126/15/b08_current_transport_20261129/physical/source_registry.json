@@ -1,0 +1,39 @@
+{
+  "schema": "direct-physical-sign-exploration-inputs-v1",
+  "input_commit": "5adae318448dc7b80b2eb4d7273e38c138725f3f",
+  "input_tree": "a2603d0f5f74fee558982f9b505115c5d507ebee",
+  "owner": "lbotao399-stack",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/temporal_mass",
+  "sources": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/electric/complete_connection_mass_response.md",
+      "sha": "af7758ece6c9f1eb4adb732bcd5365e9c8e85282",
+      "sha256": "cbe2a09132a6be7b1622dc9cf7930f21dabde2b3af6e86696fb1d80c3545542e",
+      "bytes": 12875
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/current_and_ward.md",
+      "sha": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "bytes": 17273
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md",
+      "sha": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df",
+      "bytes": 21857
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/auxiliary/strict_pencil_common_zero.md",
+      "sha": "027e3052f4c30460f6997ba23c2604fa7c732bc8",
+      "sha256": "b3367b49a4968605131c5336f4cb714429d28c905c47b205f9e04c5f0651f135",
+      "bytes": 13396
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_running_mass_20261128/thermal_mass_sign/admissible_pure_electric_currents.md",
+      "sha": "e6eb33d435a5c88001c589b893f9b4449527cc37",
+      "sha256": "a5f371d5d9e56acc0dfa7dd3111da486d744aeed7356f868037a7cb3eecf5f3b",
+      "bytes": 18369
+    }
+  ]
+}

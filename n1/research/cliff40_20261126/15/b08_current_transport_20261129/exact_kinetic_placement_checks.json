@@ -1,0 +1,47 @@
+{
+  "input_commit": "5adae318448dc7b80b2eb4d7273e38c138725f3f",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root",
+  "groups_passed": 3,
+  "assertions_passed": 97,
+  "groups": [
+    {
+      "name": "complete_polar_and_boundary_factorization",
+      "assertions": 20,
+      "gauge_positions": 2,
+      "complex_modes": 2,
+      "full_Fock_states": 4,
+      "full_transfer_dimension": 8
+    },
+    {
+      "name": "all_coherent_rows_and_paired_link_placement",
+      "assertions": 54,
+      "coherent_rows": 4,
+      "fundamental_indices": 2,
+      "color_generators": 3,
+      "full_enlarged_dimension": 16
+    },
+    {
+      "name": "thermal_padding_and_normalization_negative_controls",
+      "assertions": 23,
+      "thermal_exponent_pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          10,
+          22
+        ]
+      ],
+      "original_period_36_pair_included": true
+    }
+  ],
+  "proof_sha256": "e9f8d1749b1fddeccd31f37e01eeb3f70a2318e54cdce45e8b77e759cabed920",
+  "checker_sha256": "8fe7f3db6ac8aa6e4e0ed87e7927d64bc66214e23f171ee34b4a8025a758b1be",
+  "arithmetic": "Exact rational and Gaussian-rational matrices only; all rational polar factors verified.",
+  "scope": "Complete stated auxiliary system. Not a physical gauge integral, physical truncation, uniform-bound proof or acceptance credit."
+}

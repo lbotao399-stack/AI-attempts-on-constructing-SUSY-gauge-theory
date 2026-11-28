@@ -1,0 +1,100 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/acceptance_audit",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root",
+  "human_operator": "Li Botao",
+  "input_commit": "5adae318448dc7b80b2eb4d7273e38c138725f3f",
+  "input_tree": "a2603d0f5f74fee558982f9b505115c5d507ebee",
+  "decision": "accepted at complete exact placement and stated domain scope",
+  "reviewer_pre_freeze_contributions": [
+    "Pointer to inherited exact two-strip kinetic primitives.",
+    "Explicit check of the original one-density hopping factor."
+  ],
+  "symmetric_remainder_original_author": "ChatGPT, GPT-6 Astra Pro, /root/electric_estimate",
+  "separate_reviewer_authored_polar_calculation_excluded_from_independent_acceptance": true,
+  "replay_command": [
+    "python3",
+    "-I",
+    "-B",
+    "n1/research/cliff40_20261126/15/b08_current_transport_20261129/verify_exact_kinetic_placement.py"
+  ],
+  "replay_exit_code": 0,
+  "primary_groups_replayed": 3,
+  "primary_assertions_replayed": 97,
+  "additional_primary_groups_for_review": 0,
+  "additional_credit": "0",
+  "actual_current_relative_error_bound_proved": false,
+  "physical_numerator_signs_proved": false,
+  "actual_admissible_mass_sequence_proved": false,
+  "interacting_N36_gauge_integral_executed": false,
+  "external_human_or_formal_proof_verification": false,
+  "files": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/exact_kinetic_placement.md",
+      "bytes": 13002,
+      "sha256": "e9f8d1749b1fddeccd31f37e01eeb3f70a2318e54cdce45e8b77e759cabed920",
+      "git_blob_sha": "e28de0d620e754a6f6b657abe6eea04a14abf6ca"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/verify_exact_kinetic_placement.py",
+      "bytes": 9982,
+      "sha256": "8fe7f3db6ac8aa6e4e0ed87e7927d64bc66214e23f171ee34b4a8025a758b1be",
+      "git_blob_sha": "6a1beaa6b8de4c1ae00e5fd1ca973de0594ef68e"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/exact_kinetic_placement_checks.json",
+      "bytes": 1373,
+      "sha256": "d282c5ac0f35251c724d95074197f6cbbd4c163aeb0a52157b5062f7394bad6e",
+      "git_blob_sha": "0e3207cd877ff19372b6a0421240bd5e64e82c3b"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/kinetic_placement_verification_history.json",
+      "bytes": 564,
+      "sha256": "b571ed81be28cbdbee50419adc02b0562b70cebe889ff02202eb3b3b39a57716",
+      "git_blob_sha": "d561ef85be543f98d5a58aedb52537f54524e0ee"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/review/distinct_kinetic_placement_review.md",
+      "bytes": 8685,
+      "sha256": "897dfe27cc8ef582329f4d2e30e32d9d896a34436bf48b83455eaf5d33670b99",
+      "git_blob_sha": "9a578934363ccf56e5a0f57a14f59ba5a116525e"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/review/kinetic_placement_input_source_entries.json",
+      "bytes": 2282,
+      "sha256": "5cb9c546a3982d9540c4c51838575b6324c2088e8693f7ba3ddad4084da8c228",
+      "git_blob_sha": "b86e47bc7e01657a769458c1047b97398adf3603"
+    }
+  ],
+  "input_sources": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/normalization/actual_current_logarithmic_normalization.md",
+      "bytes": 22260,
+      "sha256": "1fec807efe643cbd79644f564f2e6354aa1089f536d3b9082c19aa7e597f38cc",
+      "git_blob_sha": "6ddfebdf8bf9503cf610cc08bca8af00546bdbca"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/integrated/complete_current_short_time_lower_bound.md",
+      "bytes": 17496,
+      "sha256": "31c10f08c89bc44994d7b432a8258701414461ebb832a3abc5acd49afec59153",
+      "git_blob_sha": "4512df67272327851a26cf643faaedea4158a4e0"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/exact_electric_scalar_absorption.md",
+      "bytes": 10908,
+      "sha256": "7b59c41c28e1d477b7f394b1be78361df097eb035d5df025e21530d2f908a0f3",
+      "git_blob_sha": "8fee4d8ee0ae02e0f7dcd2da9e5b274ea2f836cf"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/ward_mass/complete_color_traced_remainder.md",
+      "bytes": 8183,
+      "sha256": "098d1a56b5ac393ca8fc06cbd39f0f4470455bb6b12938e21447f2d66dc606e4",
+      "git_blob_sha": "82d971e5d800ed2eab2121ef6b3b9adf6c194d92"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/response/polynomial_full_current_response.md",
+      "bytes": 25730,
+      "sha256": "acd1864c37695048a1fb5bde78cb8810b98f31a8a1c46aa3d080da81a05feb60",
+      "git_blob_sha": "30eacc3a0a63b289689f6081e673376358205ea8"
+    }
+  ]
+}

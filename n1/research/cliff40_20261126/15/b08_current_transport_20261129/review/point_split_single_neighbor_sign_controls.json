@@ -1,0 +1,79 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root",
+  "scope": "Independent reversal of each of eight separate neighbor supports, including the two individual temporal seam placements; auxiliary review controls, not primary groups.",
+  "controls_passed": 8,
+  "results": [
+    {
+      "reversed_neighbor": 1,
+      "square_sum_per_output": [
+        "480",
+        "480",
+        "480",
+        "480"
+      ]
+    },
+    {
+      "reversed_neighbor": 2,
+      "square_sum_per_output": [
+        "480",
+        "480",
+        "480",
+        "480"
+      ]
+    },
+    {
+      "reversed_neighbor": 3,
+      "square_sum_per_output": [
+        "480",
+        "480",
+        "480",
+        "480"
+      ]
+    },
+    {
+      "reversed_neighbor": 4,
+      "square_sum_per_output": [
+        "480",
+        "480",
+        "480",
+        "480"
+      ]
+    },
+    {
+      "reversed_neighbor": 5,
+      "square_sum_per_output": [
+        "480",
+        "480",
+        "480",
+        "480"
+      ]
+    },
+    {
+      "reversed_neighbor": 6,
+      "square_sum_per_output": [
+        "480",
+        "480",
+        "480",
+        "480"
+      ]
+    },
+    {
+      "reversed_neighbor": 7,
+      "square_sum_per_output": [
+        "480",
+        "480",
+        "480",
+        "480"
+      ]
+    },
+    {
+      "reversed_neighbor": 8,
+      "square_sum_per_output": [
+        "480",
+        "480",
+        "480",
+        "480"
+      ]
+    }
+  ]
+}

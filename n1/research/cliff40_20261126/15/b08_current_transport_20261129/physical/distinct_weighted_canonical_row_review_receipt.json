@@ -1,0 +1,147 @@
+{
+  "schema": "distinct-weighted-canonical-row-review-v1",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/temporal_mass",
+  "reviewed_author": "ChatGPT, GPT-6 Astra Pro, /root/electric_estimate",
+  "human_operator": "Li Botao",
+  "task_id": "cliff40-15",
+  "issue": 149,
+  "pull_request": 166,
+  "input_commit": "5adae318448dc7b80b2eb4d7273e38c138725f3f",
+  "input_tree": "a2603d0f5f74fee558982f9b505115c5d507ebee",
+  "verdict": "accepted at the explicitly limited original magnetic coefficient and weighted-interface scope",
+  "review": {
+    "path": "physical/distinct_weighted_canonical_row_review.md",
+    "sha256": "988f3b634221d8f6ed43032456c5d48b183e9f4bada5119fbdaf09471748b3ba",
+    "bytes": 12536
+  },
+  "reviewed_files": [
+    {
+      "path": "electric/weighted_canonical_row_transport.md",
+      "sha256": "430c56fa71a64c7cf42fc03666d488b986195a1d437a870ade4e02f5f7a3e7eb",
+      "bytes": 18660
+    },
+    {
+      "path": "electric/verify_weighted_canonical_row_transport.py",
+      "sha256": "57b3942922fcdfb19ccf0d71c90ff5282b8491326c94a0418cfaf3ce3587a723",
+      "bytes": 14774
+    },
+    {
+      "path": "electric/weighted_canonical_row_checks.json",
+      "sha256": "031b4ad2ebdbaa68d8fd019edbb7aa5fb04dc0dce3e302111a96055f2ec42f35",
+      "bytes": 1546
+    },
+    {
+      "path": "electric/weighted_source_registry.json",
+      "sha256": "9058dadd2b43f25b4d729a2d22faa2b9c96d8ebf2781919287fd33ec8a6a38aa",
+      "bytes": 3370
+    },
+    {
+      "path": "electric/weighted_initial_verifier_failure.json",
+      "sha256": "0be3b7d459cd969bac67efdee1948df16a9b4ffb5d90e942652d3ea9fa67da3b",
+      "bytes": 644
+    },
+    {
+      "path": "electric/complete_cubic_algebra.py",
+      "sha256": "e3dee943526d552393c0883fa1c39299996f85c9fb1b7077c43f958ba46f6639",
+      "bytes": 3165
+    },
+    {
+      "path": "electric/weighted_author_receipt.json",
+      "sha256": "6362ee05327bad5a626b67eb38b15b36fa30cc2bf71551dfd0fefae5948253c4",
+      "bytes": 3357
+    }
+  ],
+  "input_sources": [
+    {
+      "input_commit": "5adae318448dc7b80b2eb4d7273e38c138725f3f",
+      "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/source_transfer_theorem.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5adae318448dc7b80b2eb4d7273e38c138725f3f/n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/source_transfer_theorem.md",
+      "git_blob_sha1": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+      "byte_count": 23939,
+      "verification": "byte-equal to immutable input fetch"
+    },
+    {
+      "input_commit": "5adae318448dc7b80b2eb4d7273e38c138725f3f",
+      "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/weighted_wilson_source_transport.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5adae318448dc7b80b2eb4d7273e38c138725f3f/n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/weighted_wilson_source_transport.md",
+      "git_blob_sha1": "66532be1a93014eeb3805b2d0c54c19e3c024e89",
+      "sha256": "431675e366fa36bee3a6ba0686e9388f0a81b6299e4a97d336c18e9901c5996d",
+      "byte_count": 26700,
+      "verification": "byte-equal to immutable input fetch"
+    },
+    {
+      "input_commit": "5adae318448dc7b80b2eb4d7273e38c138725f3f",
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/complete_adjoint_bilinear_and_score.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5adae318448dc7b80b2eb4d7273e38c138725f3f/n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/complete_adjoint_bilinear_and_score.md",
+      "git_blob_sha1": "3ed2f6fe864bbe0926cdd6a2c53373b87c7237e7",
+      "sha256": "9f023ec3fdf721876e3634f00f7443f1390bb7ff453d1df3f03530e75fce6b81",
+      "byte_count": 21607,
+      "verification": "byte-equal to immutable input fetch"
+    },
+    {
+      "input_commit": "5adae318448dc7b80b2eb4d7273e38c138725f3f",
+      "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/current_and_ward.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5adae318448dc7b80b2eb4d7273e38c138725f3f/n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/current_and_ward.md",
+      "git_blob_sha1": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "byte_count": 17273,
+      "verification": "byte-equal to immutable input fetch"
+    },
+    {
+      "input_commit": "5adae318448dc7b80b2eb4d7273e38c138725f3f",
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/response/polynomial_full_current_response.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5adae318448dc7b80b2eb4d7273e38c138725f3f/n1/research/cliff40_20261126/15/b08_running_domain/response/polynomial_full_current_response.md",
+      "git_blob_sha1": "30eacc3a0a63b289689f6081e673376358205ea8",
+      "sha256": "acd1864c37695048a1fb5bde78cb8810b98f31a8a1c46aa3d080da81a05feb60",
+      "byte_count": 25730,
+      "verification": "byte-equal to immutable input fetch"
+    }
+  ],
+  "input_verification": "All five immutable blob identifiers independently fetched through the repository connector; complete local contents independently checked by Git blob SHA1 and SHA256.",
+  "execution": {
+    "command": "python -I -B with explicit trusted sibling import path; runpy.run_path(weighted checker, --check)",
+    "independent_replays": 1,
+    "primary_scientific_groups": 2,
+    "scientific_assertions": 51,
+    "group_assertions": [
+      13,
+      38
+    ],
+    "result_byte_equal_to_author": true,
+    "author_checker_helper_result_registry_and_failure_record_unchanged": true,
+    "additional_primary_groups_from_replay": 0,
+    "replay_path": "physical/distinct_weighted_canonical_row_replay.json",
+    "replay_sha256": "031b4ad2ebdbaa68d8fd019edbb7aa5fb04dc0dce3e302111a96055f2ec42f35"
+  },
+  "analytic_checks": [
+    "all six exact kinetic orders and the negative creator error square",
+    "retained left T^(1/2) in all three density-weighted half-transport norms",
+    "physical field normalization, full annihilation-family Clifford and color contact",
+    "exact 1/2 coefficient after all four original clover corners",
+    "all cross-leaf and different-plaquette Haar integrations",
+    "physical invariance and norm one of complete loop-character vectors",
+    "four loop eigenvalues and every lambda_0 spectator factor",
+    "normalized full kinetic logarithm and complete Bessel recurrence",
+    "bounded-first-logarithm physical vectors with unbounded bare coefficient half-transport",
+    "all opposite-family, six-term, and complete Ward cancellations remain permitted"
+  ],
+  "complete_original_geometry": {
+    "spatial_period": 36,
+    "spatial_plaquettes": 139968,
+    "clover_corner_occurrences": 559872,
+    "interacting_integral_executed": false
+  },
+  "scope_boundaries": {
+    "actual_thermal_current_counterexample": false,
+    "density_weighted_current_relative_bound": false,
+    "full_ward_cancellation_excluded": false,
+    "physical_numerator_sign": false,
+    "admissible_mass_sequence": false,
+    "scaled_mass_limit": false,
+    "auxiliary_128_state_example_identified_as_original_wilson_data": false
+  },
+  "prior_shared_identity_attribution": "Reviewer authored the companion canonical-row identity and initial correction interface; root separately reviewed that theorem. This receipt distinctly reviews electric_estimate's actual magnetic coefficient result and its exact interface, without duplicate credit.",
+  "new_completion_credit": "0",
+  "ledger_criteria_weights_assessments_modified": false
+}

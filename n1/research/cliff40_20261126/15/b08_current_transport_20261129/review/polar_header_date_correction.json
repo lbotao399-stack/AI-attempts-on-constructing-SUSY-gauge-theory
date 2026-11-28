@@ -1,0 +1,13 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/acceptance_audit",
+  "kind": "metadata-only correction preserving frozen mathematical bytes",
+  "file": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/review/independent_polar_commutator_derivation.md",
+  "frozen_sha256": "c36f5ff1592651c410146a7e47bd267d814377e8d13c61d7e379e0aee29b9c13",
+  "original_header": "29 November 2026, America/Los_Angeles.",
+  "correct_header": "29 November 2026, Asia/Shanghai.",
+  "observed_clock_utc": "2026-11-28 18:35:37 UTC",
+  "explanation": "The date follows the packet's Asia/Shanghai convention. The original header incorrectly retained the previous packet's timezone label.",
+  "mathematical_content_changed": false,
+  "frozen_review_hashes_changed": false,
+  "additional_scientific_checks_or_credit": 0
+}

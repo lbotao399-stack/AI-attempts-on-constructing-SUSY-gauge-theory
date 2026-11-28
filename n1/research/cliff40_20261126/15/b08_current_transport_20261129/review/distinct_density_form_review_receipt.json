@@ -1,0 +1,154 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/acceptance_audit",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/electric_estimate",
+  "human_operator": "Li Botao",
+  "input_commit": "5adae318448dc7b80b2eb4d7273e38c138725f3f",
+  "input_tree": "a2603d0f5f74fee558982f9b505115c5d507ebee",
+  "decision": "accepted complete density identity and first-Haar absolute form estimate",
+  "analytic_review_covers": [
+    "symmetric_electric_density_remainder.md",
+    "complete_left_right_jacobi_and_density_cancellation",
+    "both_complete_coherent_orders_and_first_haar_form_constants"
+  ],
+  "analytic_review_does_not_replace": "root distinct full Fierz/cubic review",
+  "replayed_author_primary_groups": 4,
+  "replayed_author_assertions": 149,
+  "density_groups_with_this_analytic_review": 2,
+  "density_assertions_with_this_analytic_review": 64,
+  "additional_primary_groups": 0,
+  "additional_credit": "0",
+  "initial_replay": {
+    "command": [
+      "python3",
+      "-I",
+      "-B",
+      "/workspace/scratch/33fef9e4b78e/repo/n1/research/cliff40_20261126/15/b08_current_transport_20261129/electric/verify_complete_differentiated_source.py",
+      "--check"
+    ],
+    "exit_code": 1,
+    "error": "ModuleNotFoundError: No module named complete_cubic_algebra",
+    "scientific_assertions_executed_before_failure": 0
+  },
+  "successful_replay": {
+    "interpreter": [
+      "python3",
+      "-I",
+      "-B",
+      "-"
+    ],
+    "source": "from pathlib import Path\nimport runpy,sys\npath=Path('/workspace/scratch/33fef9e4b78e/repo/n1/research/cliff40_20261126/15/b08_current_transport_20261129/electric/verify_complete_differentiated_source.py')\nsys.path.insert(0,str(path.parent))\nsys.argv=[str(path),'--check']\nrunpy.run_path(str(path),run_name='__main__')\n",
+    "exit_code": 0,
+    "frozen_result_matched_byte_for_byte": true,
+    "author_files_modified": false
+  },
+  "current_relative_smallness_proved": false,
+  "actual_signs_or_tuning_proved": false,
+  "physical_integral_executed": false,
+  "external_human_or_formal_proof_review": false,
+  "files": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/electric/symmetric_electric_density_remainder.md",
+      "bytes": 12425,
+      "sha256": "d1bf1613e19ae3de497207476cc668d66dcb6b2f9ed4612c925bbfadad942ca2",
+      "git_blob_sha": "633140c676049bac33e64edde34e805138742a9a"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/electric/verify_complete_differentiated_source.py",
+      "bytes": 18610,
+      "sha256": "f0253f900f5d24c5d5dd5795983a7bb3aa2f9fcfcf0a7e0c401540ce82311429",
+      "git_blob_sha": "5e9dfe6071485ccf9c96e5e5168d1f6e042823e2"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/electric/complete_cubic_algebra.py",
+      "bytes": 3165,
+      "sha256": "e3dee943526d552393c0883fa1c39299996f85c9fb1b7077c43f958ba46f6639",
+      "git_blob_sha": "b421ea949ea78c4fbe80d2a1d921a2894fd5f168"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/electric/complete_differentiated_source_checks.json",
+      "bytes": 2496,
+      "sha256": "180a4cf522cf719c1c50a3db1924cbb85d05969a55902a9b9de4d5c3616d413d",
+      "git_blob_sha": "f161bbc4fd964565da3c2e46791e033d3b270c74"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/electric/source_registry.json",
+      "bytes": 5636,
+      "sha256": "03c8cc725d27aebeeef9bdbd6ebd759a62ae0c59e66dc1cc39d7ee2b6166ba1d",
+      "git_blob_sha": "7926bc870e7ca74d5e03914cf761748df9fb5e82"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/electric/initial_verifier_failure.json",
+      "bytes": 526,
+      "sha256": "f4bb1ba7ce0cf036cae793be9376a3daa30269d820983d5d99f27110e5f7b8e5",
+      "git_blob_sha": "d4162aa6f5bd952054eb66718c2016647bc5abbe"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/electric/author_receipt.json",
+      "bytes": 2778,
+      "sha256": "eaae7b22fd565b004eea3844f482a23527cdfbe3bc15c49877605c767de8981b",
+      "git_blob_sha": "fdd5a5e43eb7a8a167f9ec7d3c3d36eaf7e27c0d"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/review/distinct_density_form_review.md",
+      "bytes": 7527,
+      "sha256": "4cf5828288026638da81e39695f8ce98b4730bd28c00bbe3ae712b4c477ba203",
+      "git_blob_sha": "6aa7256a0c81f9bab4f6e1d847eeae78c8686cec"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/review/differentiated_source_input_source_entries.json",
+      "bytes": 3546,
+      "sha256": "724f000bb5b900b0933cca77bba11c71f067e95e1269ef6b1801e12c4dde3e51",
+      "git_blob_sha": "a5999e75260e9d046f71950c563472a389e438c6"
+    }
+  ],
+  "immutable_sources": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/connection/concurrent_complete_fermion_connection_bound.md",
+      "bytes": 16391,
+      "sha256": "39f5faca227c016530072a1ab02f39784387b5583a7352d0b9e4d7e3cd695a46",
+      "git_blob_sha": "b7e7c968cc452a532f16d1cd9d17a63f1cb0ea88"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/concurrent_complete_temporal_clover_commutator.md",
+      "bytes": 18900,
+      "sha256": "4b61ddcd7a98ea43388e5ecac9d01a8d222108b1f224cfbb23d4297bdfc45fb9",
+      "git_blob_sha": "09eee1a790650358b7e953f08e343f08bb44705a"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/current_and_ward.md",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "git_blob_sha": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/ward/full_source_ward_haar_algebra.md",
+      "bytes": 16566,
+      "sha256": "3ac3cc1350ddee7eedb9c09af1588086cab5cc6c2cfc2855d24af69d84cda2d2",
+      "git_blob_sha": "a4bc57d2f95d982b17b2073247cccf10788c82fa"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/ward/verify_full_source_ward_haar_algebra.py",
+      "bytes": 9814,
+      "sha256": "107ccc135c0155e32cd3c5557325aab9585a4244d27f07862637201c56956bff",
+      "git_blob_sha": "f6978458d5d10887366182f02dc2b28f59f2bb49"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/local_haar_current_transport.md",
+      "bytes": 18285,
+      "sha256": "50105e8004662e81ce08fc589672b4caa4a6a631265adea99ba327c8f105c490",
+      "git_blob_sha": "820f674de16035775130b823a60c11758a490cfb"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/exact_electric_scalar_absorption.md",
+      "bytes": 10908,
+      "sha256": "7b59c41c28e1d477b7f394b1be78361df097eb035d5df025e21530d2f908a0f3",
+      "git_blob_sha": "8fee4d8ee0ae02e0f7dcd2da9e5b274ea2f836cf"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/response/polynomial_full_current_response.md",
+      "bytes": 25730,
+      "sha256": "acd1864c37695048a1fb5bde78cb8810b98f31a8a1c46aa3d080da81a05feb60",
+      "git_blob_sha": "30eacc3a0a63b289689f6081e673376358205ea8"
+    }
+  ]
+}

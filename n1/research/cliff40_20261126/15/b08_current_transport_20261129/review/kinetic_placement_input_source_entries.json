@@ -1,0 +1,47 @@
+{
+  "input_commit": "5adae318448dc7b80b2eb4d7273e38c138725f3f",
+  "input_tree": "a2603d0f5f74fee558982f9b505115c5d507ebee",
+  "tree_truncated": false,
+  "source_entries": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/normalization/actual_current_logarithmic_normalization.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6ddfebdf8bf9503cf610cc08bca8af00546bdbca",
+      "size": 22260,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/6ddfebdf8bf9503cf610cc08bca8af00546bdbca"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/integrated/complete_current_short_time_lower_bound.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4512df67272327851a26cf643faaedea4158a4e0",
+      "size": 17496,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/4512df67272327851a26cf643faaedea4158a4e0"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/exact_electric_scalar_absorption.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8fee4d8ee0ae02e0f7dcd2da9e5b274ea2f836cf",
+      "size": 10908,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/8fee4d8ee0ae02e0f7dcd2da9e5b274ea2f836cf"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/ward_mass/complete_color_traced_remainder.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "82d971e5d800ed2eab2121ef6b3b9adf6c194d92",
+      "size": 8183,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/82d971e5d800ed2eab2121ef6b3b9adf6c194d92"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/response/polynomial_full_current_response.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "30eacc3a0a63b289689f6081e673376358205ea8",
+      "size": 25730,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/30eacc3a0a63b289689f6081e673376358205ea8"
+    }
+  ]
+}

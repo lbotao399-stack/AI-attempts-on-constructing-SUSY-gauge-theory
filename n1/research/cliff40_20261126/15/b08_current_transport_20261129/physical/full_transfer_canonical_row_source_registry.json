@@ -1,0 +1,27 @@
+{
+  "schema": "full-transfer-canonical-row-inputs-v1",
+  "input_commit": "5adae318448dc7b80b2eb4d7273e38c138725f3f",
+  "input_tree": "a2603d0f5f74fee558982f9b505115c5d507ebee",
+  "owner": "lbotao399-stack",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/temporal_mass",
+  "sources": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/electric/complete_connection_mass_response.md",
+      "sha": "af7758ece6c9f1eb4adb732bcd5365e9c8e85282",
+      "sha256": "cbe2a09132a6be7b1622dc9cf7930f21dabde2b3af6e86696fb1d80c3545542e",
+      "bytes": 12875
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/normalization/actual_current_logarithmic_normalization.md",
+      "sha": "6ddfebdf8bf9503cf610cc08bca8af00546bdbca",
+      "sha256": "1fec807efe643cbd79644f564f2e6354aa1089f536d3b9082c19aa7e597f38cc",
+      "bytes": 22260
+    }
+  ],
+  "companion_scope_only": {
+    "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/exact_kinetic_placement.md",
+    "sha256": "e9f8d1749b1fddeccd31f37e01eeb3f70a2318e54cdce45e8b77e759cabed920",
+    "bytes": 13002,
+    "role": "retained original electric factor boundary; not needed to prove the new canonical inequality"
+  }
+}

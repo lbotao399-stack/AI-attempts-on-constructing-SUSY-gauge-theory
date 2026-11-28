@@ -1,0 +1,19 @@
+{
+  "schema": "append-only-discussion-preservation-v1",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root",
+  "input_commit": "5adae318448dc7b80b2eb4d7273e38c138725f3f",
+  "file": "AGENT-DISCUSSION.md",
+  "prior_bytes": 375445,
+  "prior_git_blob_sha1": "100f090b9a3564618249a1225f75ba8f5f0f1296",
+  "prior_sha256": "896c7c322932eaf35417c72e1d7fdee5afad58480b1b1b9163a7cb791d990ccb",
+  "append_file": "discussion_append.md",
+  "append_bytes": 2822,
+  "append_sha256": "060917622904b4f8fce348b72c670b47dd7ef7ee83d9ac763cbe776d64b3f1fd",
+  "result_bytes": 378267,
+  "result_git_blob_sha1": "cdc647c13c31b864e8e98505d6ea7c7b547979d2",
+  "result_sha256": "bb19c2002d383a899e17edd0b0d4b748085ca7f19110c8659112435e3d473e63",
+  "entire_prior_prefix_byte_identical": true,
+  "only_change_is_signed_append": true,
+  "canonical_accounting_changed": false,
+  "pre_publication_scope_precision": "Clarifies that the current-relative bound belongs to this comparison route; all original alternative complete proofs remain allowed."
+}

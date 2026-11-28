@@ -1,0 +1,8 @@
+{
+  "first_execution": "python3 -B n1/research/cliff40_20261126/15/b08_current_transport_20261129/electric/verify_complete_differentiated_source.py --write",
+  "stage": "source_provenance_before_any_scientific_group",
+  "error": "FileNotFoundError: the first ancestor containing AGENTS.md was n1/, producing an incorrect n1/n1 source prefix",
+  "correction": "Require both root AGENTS.md and n1/AGENTS.md when locating the repository root",
+  "scientific_formula_changed": false,
+  "scientific_groups_run_before_failure": 0
+}

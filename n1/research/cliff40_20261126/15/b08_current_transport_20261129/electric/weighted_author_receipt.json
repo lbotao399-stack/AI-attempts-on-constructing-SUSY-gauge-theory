@@ -1,0 +1,46 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/electric_estimate",
+  "human_operator": "Li Botao",
+  "input_commit": "5adae318448dc7b80b2eb4d7273e38c138725f3f",
+  "input_tree": "a2603d0f5f74fee558982f9b505115c5d507ebee",
+  "frozen_files": {
+    "weighted_canonical_row_transport.md": "430c56fa71a64c7cf42fc03666d488b986195a1d437a870ade4e02f5f7a3e7eb",
+    "verify_weighted_canonical_row_transport.py": "57b3942922fcdfb19ccf0d71c90ff5282b8491326c94a0418cfaf3ce3587a723",
+    "weighted_canonical_row_checks.json": "031b4ad2ebdbaa68d8fd019edbb7aa5fb04dc0dce3e302111a96055f2ec42f35",
+    "weighted_source_registry.json": "9058dadd2b43f25b4d729a2d22faa2b9c96d8ebf2781919287fd33ec8a6a38aa",
+    "weighted_initial_verifier_failure.json": "0be3b7d459cd969bac67efdee1948df16a9b4ffb5d90e942652d3ea9fa67da3b",
+    "complete_cubic_algebra.py": "e3dee943526d552393c0883fa1c39299996f85c9fb1b7077c43f958ba46f6639"
+  },
+  "commands": [
+    "python3 -B n1/research/cliff40_20261126/15/b08_current_transport_20261129/electric/verify_weighted_canonical_row_transport.py --write",
+    "python3 -I -B with an explicit trusted sibling-module path, running verify_weighted_canonical_row_transport.py --check via runpy"
+  ],
+  "primary_scientific_groups": 2,
+  "scientific_assertions": 51,
+  "group_counts": [
+    13,
+    38
+  ],
+  "source_provenance_checks": 5,
+  "additional_groups_from_replay": 0,
+  "attribution": "The canonical-row identity and six kinetic correction terms are credited to /root/temporal_mass. This note independently verifies them and derives the density-weighted form placement and the complete actual magnetic-coefficient first-logarithm obstruction.",
+  "initial_failure": "weighted_initial_verifier_failure.json",
+  "exact_actual_coefficient_matrix_element": "1/2",
+  "scope": "Failure of a universal first kinetic-logarithm domination for the actual magnetic annihilation-family quadratic coefficient on the complete physical space. No counterexample is asserted for the actual thermal-current column, full six-term correction, adjoint-closed Majorana family, or complete Ward readout.",
+  "all_four_electric_leaves_and_both_boundary_orders_retained": true,
+  "physical_interacting_integral_executed": false,
+  "score_increment_claimed": false,
+  "review_status": "Frozen for distinct analytic review by /root/temporal_mass; root separately reviewed the imported canonical-row identity.",
+  "pre_acceptance_review_clarification": {
+    "reviewer": "/root/temporal_mass",
+    "previous_proof_sha256": "36642ab05d63bd22ac43baa46c64e775600d816d7c04bad6144220ef47e98052",
+    "current_proof_sha256": "a07cb0f54488df321e3ef946902736daf24da9db68bf80465b98cd00638a19b0",
+    "change": "Display the full normalized kinetic logarithm in equation (16), and state the representation bound for integers n>=max{2,beta}. The formulas, constants, checker and count are unchanged."
+  },
+  "notation_clarification_before_final_review": {
+    "requested_by": "/root",
+    "previous_proof_sha256": "a07cb0f54488df321e3ef946902736daf24da9db68bf80465b98cd00638a19b0",
+    "current_proof_sha256": "430c56fa71a64c7cf42fc03666d488b986195a1d437a870ade4e02f5f7a3e7eb",
+    "change": "Write h(U)c and its full quadratic contact in every equation, retaining a solely for the original output-spinor convention. Mathematics, checker bytes and exact 2/51 counts are unchanged."
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/electric_estimate",
+  "human_operator": "Li Botao",
+  "task": "cliff40-15",
+  "issue": 149,
+  "input_commit": "5adae318448dc7b80b2eb4d7273e38c138725f3f",
+  "input_tree": "a2603d0f5f74fee558982f9b505115c5d507ebee",
+  "frozen_files": {
+    "symmetric_electric_density_remainder.md": "d1bf1613e19ae3de497207476cc668d66dcb6b2f9ed4612c925bbfadad942ca2",
+    "complete_point_split_fierz.md": "0a0eb2e79a41ae339856d77f3595060de70f913a3b63717072c0811a99fe43a8",
+    "verify_complete_differentiated_source.py": "f0253f900f5d24c5d5dd5795983a7bb3aa2f9fcfcf0a7e0c401540ce82311429",
+    "complete_cubic_algebra.py": "e3dee943526d552393c0883fa1c39299996f85c9fb1b7077c43f958ba46f6639",
+    "complete_differentiated_source_checks.json": "180a4cf522cf719c1c50a3db1924cbb85d05969a55902a9b9de4d5c3616d413d",
+    "source_registry.json": "03c8cc725d27aebeeef9bdbd6ebd759a62ae0c59e66dc1cc39d7ee2b6166ba1d",
+    "initial_verifier_failure.json": "f4bb1ba7ce0cf036cae793be9376a3daa30269d820983d5d99f27110e5f7b8e5"
+  },
+  "commands": [
+    "python3 -B n1/research/cliff40_20261126/15/b08_current_transport_20261129/electric/verify_complete_differentiated_source.py --write",
+    "python3 -B n1/research/cliff40_20261126/15/b08_current_transport_20261129/electric/verify_complete_differentiated_source.py --check"
+  ],
+  "primary_scientific_groups": 4,
+  "scientific_assertions": 149,
+  "replays_additional_primary_groups": 0,
+  "source_provenance_checks": 8,
+  "preliminary_calculations": "The exploratory full-cubic script computed the complete point-split, full coincident, spatial coincident diagnostic and reversed temporal-sign cases. These are incorporated in the frozen checker and are not counted a second time.",
+  "initial_failure_record": "initial_verifier_failure.json",
+  "analytic_claims": [
+    "Exact complete density/epsilon anticommutator cancellation",
+    "Full differentiated-source congruence and first-Haar form bound with constants 48 sqrt(2) and 6336",
+    "Exact full four-dimensional Fierz rewrite into covariant differences",
+    "Complete nonzero raw point-split cubic and narrow finite pointwise-multiplication factorization obstruction"
+  ],
+  "unproved": [
+    "Actual current-relative norm of the complete remaining source",
+    "All four centered-score source comparisons",
+    "Integrated Ward/contact cancellation adequate for original endpoint signs",
+    "Original fixed-endpoint signs and admissible tuned masses"
+  ],
+  "physical_interacting_integral_executed": false,
+  "lean_proof": false,
+  "score_increment_claimed": false,
+  "review_status": "Requested distinct reviews from /root/acceptance_audit for the density-form proof and /root for the Fierz proof; no author self-certification of research acceptance."
+}

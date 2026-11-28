@@ -1,0 +1,9 @@
+{
+  "command": "python3 -B n1/research/cliff40_20261126/15/b08_current_transport_20261129/electric/verify_weighted_canonical_row_transport.py --write",
+  "stage": "fifth assertion in the first scientific group",
+  "error": "SymPy structural matrix equality did not normalize equivalent expressions containing the imaginary unit",
+  "diagnosis": "All 64 entries of the difference between the full six-term expression and the direct operator expression expand exactly to zero",
+  "correction": "Compare every matrix entry after exact symbolic expansion",
+  "scientific_formula_changed": false,
+  "completed_scientific_groups_before_failure": 0
+}

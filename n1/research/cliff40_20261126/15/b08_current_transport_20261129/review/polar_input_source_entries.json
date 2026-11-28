@@ -1,0 +1,31 @@
+{
+  "input_commit": "5adae318448dc7b80b2eb4d7273e38c138725f3f",
+  "input_tree": "a2603d0f5f74fee558982f9b505115c5d507ebee",
+  "tree_truncated": false,
+  "source_entries": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/connection/concurrent_complete_fermion_connection_bound.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b7e7c968cc452a532f16d1cd9d17a63f1cb0ea88",
+      "size": 16391,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/b7e7c968cc452a532f16d1cd9d17a63f1cb0ea88"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/sources/weighted_wilson_source_transport.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "66532be1a93014eeb3805b2d0c54c19e3c024e89",
+      "size": 26700,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/66532be1a93014eeb3805b2d0c54c19e3c024e89"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/response/polynomial_full_current_response.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "30eacc3a0a63b289689f6081e673376358205ea8",
+      "size": 25730,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/30eacc3a0a63b289689f6081e673376358205ea8"
+    }
+  ]
+}

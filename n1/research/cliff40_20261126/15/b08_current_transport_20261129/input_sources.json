@@ -1,0 +1,17 @@
+[
+  {
+    "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/normalization/actual_current_logarithmic_normalization.md",
+    "sha": "6ddfebdf8bf9503cf610cc08bca8af00546bdbca",
+    "sha256": "1fec807efe643cbd79644f564f2e6354aa1089f536d3b9082c19aa7e597f38cc"
+  },
+  {
+    "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/integrated/complete_current_short_time_lower_bound.md",
+    "sha": "4512df67272327851a26cf643faaedea4158a4e0",
+    "sha256": "31c10f08c89bc44994d7b432a8258701414461ebb832a3abc5acd49afec59153"
+  },
+  {
+    "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/exact_electric_scalar_absorption.md",
+    "sha": "8fee4d8ee0ae02e0f7dcd2da9e5b274ea2f836cf",
+    "sha256": "7b59c41c28e1d477b7f394b1be78361df097eb035d5df025e21530d2f908a0f3"
+  }
+]

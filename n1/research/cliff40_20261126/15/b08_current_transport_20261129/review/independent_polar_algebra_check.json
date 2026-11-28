@@ -1,0 +1,51 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/acceptance_audit",
+  "input_commit": "5adae318448dc7b80b2eb4d7273e38c138725f3f",
+  "status": "passed",
+  "auxiliary_dimension": 4,
+  "all_auxiliary_states_and_matrix_entries_retained": true,
+  "exact_assertions": 50,
+  "review_support_groups": [
+    "complete polar factor and exact infinitesimal Sylvester equation",
+    "complete finite Haar-orbit analogue and mixed Sylvester equation",
+    "all-entry convexity remainder, full weighted norms, signed-cap arithmetic"
+  ],
+  "additional_primary_scientific_groups": 0,
+  "weighted_power_pairs": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      2
+    ]
+  ],
+  "scope": "complete auxiliary matrix algebra; no Wilson integral or all-mode analytic verification by a finite fixture",
+  "proof_sha256": "c36f5ff1592651c410146a7e47bd267d814377e8d13c61d7e379e0aee29b9c13",
+  "checker_sha256": "3a5f51a385db04fa539c514467fa5c5a3aa4197a59044b7e8054ec9b04bbb5bf"
+}

@@ -1,0 +1,23 @@
+{
+  "input_commit": "5adae318448dc7b80b2eb4d7273e38c138725f3f",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/temporal_mass",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root",
+  "decision": "accepted full canonical-density inequalities and explicit sign-route limitation only",
+  "additional_credit": "0",
+  "primary_groups_added": 0,
+  "source_blobs_verified": 5,
+  "files": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/physical/direct_sign_route_exploration.md",
+      "sha256": "888a11fae6a6edc080bf3825b95759f9904111100c2f2ddd742f4bed54b57fef"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/physical/source_registry.json",
+      "sha256": "f5ee07cf666c6a3efad3d33fe13a130927c29571dea719b1e8c3fb7c059ccb8d"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/review/canonical_density_cone_review.md",
+      "sha256": "5b695a3c612a9b2defeefba3cb2c0bb135ed9f590caaa87c83887edd8f7d289c"
+    }
+  ]
+}

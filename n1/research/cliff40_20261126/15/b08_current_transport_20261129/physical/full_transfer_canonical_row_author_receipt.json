@@ -1,0 +1,61 @@
+{
+  "schema": "full-transfer-canonical-row-author-receipt-v1",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/temporal_mass",
+  "human_operator": "Li Botao",
+  "task_id": "cliff40-15",
+  "issue": 149,
+  "input_commit": "5adae318448dc7b80b2eb4d7273e38c138725f3f",
+  "input_tree": "a2603d0f5f74fee558982f9b505115c5d507ebee",
+  "status": "complete author submission awaiting distinct frozen-byte review",
+  "bindings": [
+    {
+      "path": "full_transfer_canonical_row_inequality.md",
+      "sha256": "93c7c2a10960618a687bb3355a9eaa0b2d6757c2bd77f68474f09791082fac64",
+      "bytes": 15823
+    },
+    {
+      "path": "verify_full_transfer_canonical_row_inequality.py",
+      "sha256": "a7275e94375f6eda9aa931730746483740656e0b9e48d2e07d2a30d253185af4",
+      "bytes": 12887
+    },
+    {
+      "path": "full_transfer_canonical_row_inequality_checks.json",
+      "sha256": "74d167aebe78c10e19c54499782f2f37228f2e6bb6842fec2f2c1b15106166e9",
+      "bytes": 1163
+    },
+    {
+      "path": "full_transfer_canonical_row_source_registry.json",
+      "sha256": "f066ac5b0463ba9da1317f71a59710893f4dcd78b551dfa82e06ae05ba9ad0cc",
+      "bytes": 1249
+    },
+    {
+      "path": "canonical_row_checker_correction_record.md",
+      "sha256": "c42a2de53c8d5fa2f2c3a5ae80b2bac44e4938ac4200fb96e64950a5148e75b8",
+      "bytes": 2146
+    }
+  ],
+  "verification": {
+    "primary_group_count": 3,
+    "exact_assertions": 146,
+    "successful_executions": 1,
+    "failed_or_interrupted_drafts_retained_in": "canonical_row_checker_correction_record.md",
+    "exact_finite_algebra_only": true,
+    "all_auxiliary_modes_and_states_retained": true
+  },
+  "theorem_scope": [
+    "actual full-kinematic Wilson transfer complete unweighted canonical-row inequality",
+    "physical input trace with all charged kinematic intermediate columns retained",
+    "fixed-gauge annihilation-row commutator-square identity and signed creator contact",
+    "six exact weighted kinetic corrections and all electric number-grading boundary commutators",
+    "complete 128-state auxiliary failure of unrestricted weighted extension"
+  ],
+  "not_established": [
+    "actual original Ward numerator sign",
+    "current-relative marked electric or temporal estimate",
+    "admissible tuned mass sequence",
+    "physical parity spectral gap",
+    "full interacting N=36 integral"
+  ],
+  "new_completion_credit": "0",
+  "ledger_criteria_weights_and_assessments_modified": false
+}

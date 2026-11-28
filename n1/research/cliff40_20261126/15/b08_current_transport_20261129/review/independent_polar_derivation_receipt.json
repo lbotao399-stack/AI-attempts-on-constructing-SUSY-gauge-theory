@@ -1,0 +1,61 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/acceptance_audit",
+  "human_operator": "Li Botao",
+  "input_commit": "5adae318448dc7b80b2eb4d7273e38c138725f3f",
+  "input_tree": "a2603d0f5f74fee558982f9b505115c5d507ebee",
+  "scope": "Supplementary independent polar calculation; not an additional physical current-relative estimate.",
+  "status": "supplied for distinct review",
+  "new_completion_credit": "0",
+  "additional_primary_scientific_groups": 0,
+  "supplementary_exact_assertions_passed": 50,
+  "bounded_inverse_transfer_assumed": false,
+  "original_field_or_source_restriction": false,
+  "interacting_N36_integral_executed": false,
+  "formal_proof_system_checked": false,
+  "source_blobs_independently_matched": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/connection/concurrent_complete_fermion_connection_bound.md",
+      "bytes": 16391,
+      "sha256": "39f5faca227c016530072a1ab02f39784387b5583a7352d0b9e4d7e3cd695a46",
+      "git_blob_sha": "b7e7c968cc452a532f16d1cd9d17a63f1cb0ea88"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/sources/weighted_wilson_source_transport.md",
+      "bytes": 26700,
+      "sha256": "431675e366fa36bee3a6ba0686e9388f0a81b6299e4a97d336c18e9901c5996d",
+      "git_blob_sha": "66532be1a93014eeb3805b2d0c54c19e3c024e89"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/response/polynomial_full_current_response.md",
+      "bytes": 25730,
+      "sha256": "acd1864c37695048a1fb5bde78cb8810b98f31a8a1c46aa3d080da81a05feb60",
+      "git_blob_sha": "30eacc3a0a63b289689f6081e673376358205ea8"
+    }
+  ],
+  "files": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/review/independent_polar_commutator_derivation.md",
+      "bytes": 10032,
+      "sha256": "c36f5ff1592651c410146a7e47bd267d814377e8d13c61d7e379e0aee29b9c13",
+      "git_blob_sha": "55b39bce8ce9456e23e413b4a72579f0d1b0a49a"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/review/independent_polar_algebra_check.py",
+      "bytes": 5684,
+      "sha256": "3a5f51a385db04fa539c514467fa5c5a3aa4197a59044b7e8054ec9b04bbb5bf",
+      "git_blob_sha": "0a529c466a271e7d51f22bc23f2653ca867a72cd"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/review/independent_polar_algebra_check.json",
+      "bytes": 1136,
+      "sha256": "435a40c4aa85b157ab45f8f8d8b2f358638ef6ecb6271b52b96799d22be58a54",
+      "git_blob_sha": "238679ada10f64baef0a4d9bc806e04362c5a5c4"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/review/polar_input_source_entries.json",
+      "bytes": 1453,
+      "sha256": "f5d95cd52d5f70cddc0c45cb6c3af3cf894ca3c5bc77aee99233f0f19fd9defd",
+      "git_blob_sha": "90551ffe661252f980a6a839afb7eab8b99bb9be"
+    }
+  ]
+}

@@ -1,0 +1,551 @@
+{
+  "schema": "original-criterion-current-transport-audit-v1",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/acceptance_audit",
+  "human_operator": "Li Botao",
+  "task_id": "cliff40-15",
+  "issue": 149,
+  "pull_request": 166,
+  "input_commit": "5adae318448dc7b80b2eb4d7273e38c138725f3f",
+  "input_tree": "a2603d0f5f74fee558982f9b505115c5d507ebee",
+  "decision": "Accept the seven components only at their separately reviewed mathematical scopes. No additional original acceptance leaf is completed.",
+  "independence": {
+    "reviewer_authored_polar_supplement": "Accepted analytically by /root/temporal_mass; this audit does not self-certify that theorem.",
+    "reviewer_distinct_component_reviews": [
+      "complete kinetic placement",
+      "symmetric density form"
+    ],
+    "root_distinct_component_reviews": [
+      "complete point-split Fierz",
+      "canonical density cone",
+      "full transfer canonical-row theorem"
+    ],
+    "temporal_distinct_component_reviews": [
+      "polar supplement",
+      "actual magnetic coefficient and weighted forms"
+    ],
+    "shared_suggestions_and_corrections": "Disclosed in the bound component reviews; no duplicate discovery or credit is asserted.",
+    "external_human_or_formal_proof_review": false
+  },
+  "unchanged_original_accounting": {
+    "map_version": "1.5.0",
+    "score_before": "1011/25",
+    "score_after": "1011/25",
+    "score_decimal": "40.44",
+    "additional_credit": "0",
+    "requested_target": "81/2",
+    "remaining_difference": "3/50",
+    "native_scores": [
+      "25",
+      "26"
+    ],
+    "main_only_scores": [
+      "20",
+      "21",
+      "0"
+    ],
+    "new_subdivision_or_weight_change": false,
+    "original_acceptance_quantifiers_changed": false,
+    "canonical_input_files": [
+      {
+        "path": "n1/milestones/ledger.json",
+        "git_blob_sha1": "907edb7ca9bf348b5ca547bb87503470527a657d",
+        "sha256": "fd8d4af58a233870fd3957636a801ab80639591d13c56aea4213d31c8b14297e",
+        "bytes": 1780354
+      },
+      {
+        "path": "n1/milestones/assessment.json",
+        "git_blob_sha1": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+        "sha256": "f0f123fa53f33598a67d0107a0eca899552d0a9cd756d60f76f276d54f7ed56c",
+        "bytes": 19935
+      }
+    ]
+  },
+  "original_leaf_assessment": [
+    {
+      "id": "B08.3.3",
+      "credit_units": 4,
+      "result": "Actual negative complete numerator not proved."
+    },
+    {
+      "id": "B08.3.4",
+      "credit_units": 4,
+      "result": "Paired actual positive complete numerator not proved."
+    },
+    {
+      "id": "B08.3.5",
+      "credit_units": 8,
+      "result": "Actual admissible masses or controlled residual witnesses not constructed."
+    },
+    {
+      "id": "B08.3.6",
+      "credit_units": 2,
+      "result": "Already complete on the actual input; no repeated award."
+    }
+  ],
+  "route_boundary": {
+    "polar_derivative_required_for_complete_factor_kinetic_placement": false,
+    "bare_untransformed_link_or_haar_derivative_identified_with_polar_conjugate": false,
+    "distinct_one_density_columns_compared_to_actual_full_current": false,
+    "whole_symmetric_density_and_four_score_orders_have_required_current_relative_bound": false,
+    "actual_physical_numerator_signs_proved": false,
+    "actual_admissible_mass_sequence_proved": false,
+    "scaled_original_physical_mass_limit_proved": false,
+    "alternative_complete_original_residual_construction_allowed": true,
+    "new_exact_root_uniqueness_gap_or_stronger_rate_requirement": false
+  },
+  "canonical_and_magnetic_scope": {
+    "actual_full_transfer_bare_canonical_sum_inequality": true,
+    "all_charged_intermediate_outputs_retained": true,
+    "all_six_weighted_corrections_and_full_electric_degree_boundaries_retained": true,
+    "auxiliary_128_state_failure_is_original_wilson_data": false,
+    "magnetic_loop_vectors_are_original_physical_space_tests": true,
+    "magnetic_contact_is_actual_annihilation_family_paired_once": true,
+    "actual_thermal_current_counterexample_claimed": false,
+    "full_majorana_contact_or_ward_cancellation_excluded": false,
+    "existing_single_fundamental_actual_current_supplier_invalidated": false
+  },
+  "component_review_receipts": [
+    {
+      "receipt": "review/distinct_kinetic_placement_review_receipt.json",
+      "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/acceptance_audit",
+      "reviewed_author": "ChatGPT, GPT-6 Astra Pro, /root",
+      "decision": "accepted at complete exact placement and stated domain scope",
+      "sha256": "046cc680309c1790d8dc5208b4da6cb34bb47a6ab18993414e73365c508a4201"
+    },
+    {
+      "receipt": "review/distinct_density_form_review_receipt.json",
+      "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/acceptance_audit",
+      "reviewed_author": "ChatGPT, GPT-6 Astra Pro, /root/electric_estimate",
+      "decision": "accepted complete density identity and first-Haar absolute form estimate",
+      "sha256": "bc7a1640b725dfbfc8143060e931a3987fbefb12c2e1e3b12c92920acdc7e5a4"
+    },
+    {
+      "receipt": "review/complete_point_split_fierz_review_receipt.json",
+      "reviewer": "ChatGPT, GPT-6 Astra Pro, /root",
+      "reviewed_author": "ChatGPT, GPT-6 Astra Pro, /root/electric_estimate",
+      "decision": "accepted full point-split Fierz and Wilson-cubic calculation at stated scope",
+      "sha256": "a5a9ac5e776ccc0e11fbdf17360b592e8540b85ba36b9e0f9be4e5902accc1fa"
+    },
+    {
+      "receipt": "review/canonical_density_cone_review_receipt.json",
+      "reviewer": "ChatGPT, GPT-6 Astra Pro, /root",
+      "reviewed_author": "ChatGPT, GPT-6 Astra Pro, /root/temporal_mass",
+      "decision": "accepted full canonical-density inequalities and explicit sign-route limitation only",
+      "sha256": "a93c1a9236d74fad9e894094d0725752491456c7193ca251f96148d3dce38e48"
+    },
+    {
+      "receipt": "review/full_transfer_canonical_row_review_receipt.json",
+      "reviewer": "ChatGPT, GPT-6 Astra Pro, /root",
+      "reviewed_author": "ChatGPT, GPT-6 Astra Pro, /root/temporal_mass",
+      "decision": "accept stated complete operator theorem, physical-input interpretation, weighted correction identities, and auxiliary failure; no physical sign or new credit",
+      "sha256": "5e1d1a220df9773ae36c50ed6d8902b7ed2cb57fdb40194e2c0da6683176809a"
+    },
+    {
+      "receipt": "physical/distinct_polar_derivation_review_receipt.json",
+      "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/temporal_mass",
+      "reviewed_author": "ChatGPT, GPT-6 Astra Pro, /root/acceptance_audit",
+      "decision": "accepted at stated supplementary scope",
+      "sha256": "da9f8b793824b9bfacf0d6b30d2abc7ec66c63f87bc56890c47d3cb4ae255112"
+    },
+    {
+      "receipt": "physical/distinct_weighted_canonical_row_review_receipt.json",
+      "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/temporal_mass",
+      "reviewed_author": "ChatGPT, GPT-6 Astra Pro, /root/electric_estimate",
+      "decision": "accepted at the explicitly limited original magnetic coefficient and weighted-interface scope",
+      "sha256": "0fcc01eb469d62e31a62cac6e55161e4da90775a7ec7113c2a0e21e498d7bd04"
+    }
+  ],
+  "executed_primary_program_results": [
+    {
+      "result": "exact_kinetic_placement_checks.json",
+      "primary_groups": 3,
+      "exact_assertions": 97,
+      "sha256": "d282c5ac0f35251c724d95074197f6cbbd4c163aeb0a52157b5062f7394bad6e"
+    },
+    {
+      "result": "electric/complete_differentiated_source_checks.json",
+      "primary_groups": 4,
+      "exact_assertions": 149,
+      "sha256": "180a4cf522cf719c1c50a3db1924cbb85d05969a55902a9b9de4d5c3616d413d"
+    },
+    {
+      "result": "physical/full_transfer_canonical_row_inequality_checks.json",
+      "primary_groups": 3,
+      "exact_assertions": 146,
+      "sha256": "74d167aebe78c10e19c54499782f2f37228f2e6bb6842fec2f2c1b15106166e9"
+    },
+    {
+      "result": "electric/weighted_canonical_row_checks.json",
+      "primary_groups": 2,
+      "exact_assertions": 51,
+      "sha256": "031b4ad2ebdbaa68d8fd019edbb7aa5fb04dc0dce3e302111a96055f2ec42f35"
+    }
+  ],
+  "primary_scientific_groups": 12,
+  "exact_primary_assertions": 443,
+  "supplementary_verification": {
+    "polar_algebra_assertions": 50,
+    "independent_neighbor_sign_controls": 8,
+    "additional_primary_groups_from_replays_scope_or_source_provenance": 0,
+    "bookkeeping_and_hosted_validation": "Separate actual execution receipts; not certified as mathematical checks by this audit.",
+    "interacting_N36_integral_executed": false
+  },
+  "mechanical_binding_audit": {
+    "review_receipt_file_bindings_verified": 50,
+    "unique_frozen_files_bound": 57,
+    "all_scope_markdown_file_links_resolve": true,
+    "final_readme_and_discussion_scope_checked": true,
+    "summary_precision_corrections_verified": [
+      "first kinetic logarithmic expectation at most one",
+      "required source comparison qualified to this route"
+    ],
+    "discussion_input_prefix_bytes": 375445,
+    "discussion_input_prefix_git_blob_sha1": "100f090b9a3564618249a1225f75ba8f5f0f1296",
+    "entire_input_discussion_prefix_preserved": true,
+    "final_discussion_append_matches_publication_candidate_tail": true
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 7999,
+      "sha256": "1b9382c27c56e9202b473011ad3d6f8ad2677275e5a647c29ed417356f2d103d",
+      "git_blob_sha1": "6997a79c9e145d1253c680ca9630951d4f00f69b"
+    },
+    {
+      "path": "discussion_append.md",
+      "bytes": 2822,
+      "sha256": "060917622904b4f8fce348b72c670b47dd7ef7ee83d9ac763cbe776d64b3f1fd",
+      "git_blob_sha1": "12ef4c5f06c5189cc649eb6117d26563cb19cedc"
+    },
+    {
+      "path": "discussion_preservation.json",
+      "bytes": 1014,
+      "sha256": "2f76d9fffb8a88a8f4afd3e3c42e07739387a52fc5a97bc18964e4b9cc54266d",
+      "git_blob_sha1": "a474417ce2a0d288de2677a7e723b0e2435d480c"
+    },
+    {
+      "path": "electric/author_receipt.json",
+      "bytes": 2778,
+      "sha256": "eaae7b22fd565b004eea3844f482a23527cdfbe3bc15c49877605c767de8981b",
+      "git_blob_sha1": "fdd5a5e43eb7a8a167f9ec7d3c3d36eaf7e27c0d"
+    },
+    {
+      "path": "electric/complete_cubic_algebra.py",
+      "bytes": 3165,
+      "sha256": "e3dee943526d552393c0883fa1c39299996f85c9fb1b7077c43f958ba46f6639",
+      "git_blob_sha1": "b421ea949ea78c4fbe80d2a1d921a2894fd5f168"
+    },
+    {
+      "path": "electric/complete_differentiated_source_checks.json",
+      "bytes": 2496,
+      "sha256": "180a4cf522cf719c1c50a3db1924cbb85d05969a55902a9b9de4d5c3616d413d",
+      "git_blob_sha1": "f161bbc4fd964565da3c2e46791e033d3b270c74"
+    },
+    {
+      "path": "electric/complete_point_split_fierz.md",
+      "bytes": 10077,
+      "sha256": "0a0eb2e79a41ae339856d77f3595060de70f913a3b63717072c0811a99fe43a8",
+      "git_blob_sha1": "dbbbb294c19decb12dfedbf7c163d4e48723eda1"
+    },
+    {
+      "path": "electric/initial_verifier_failure.json",
+      "bytes": 526,
+      "sha256": "f4bb1ba7ce0cf036cae793be9376a3daa30269d820983d5d99f27110e5f7b8e5",
+      "git_blob_sha1": "d4162aa6f5bd952054eb66718c2016647bc5abbe"
+    },
+    {
+      "path": "electric/source_registry.json",
+      "bytes": 5636,
+      "sha256": "03c8cc725d27aebeeef9bdbd6ebd759a62ae0c59e66dc1cc39d7ee2b6166ba1d",
+      "git_blob_sha1": "7926bc870e7ca74d5e03914cf761748df9fb5e82"
+    },
+    {
+      "path": "electric/symmetric_electric_density_remainder.md",
+      "bytes": 12425,
+      "sha256": "d1bf1613e19ae3de497207476cc668d66dcb6b2f9ed4612c925bbfadad942ca2",
+      "git_blob_sha1": "633140c676049bac33e64edde34e805138742a9a"
+    },
+    {
+      "path": "electric/verify_complete_differentiated_source.py",
+      "bytes": 18610,
+      "sha256": "f0253f900f5d24c5d5dd5795983a7bb3aa2f9fcfcf0a7e0c401540ce82311429",
+      "git_blob_sha1": "5e9dfe6071485ccf9c96e5e5168d1f6e042823e2"
+    },
+    {
+      "path": "electric/verify_weighted_canonical_row_transport.py",
+      "bytes": 14774,
+      "sha256": "57b3942922fcdfb19ccf0d71c90ff5282b8491326c94a0418cfaf3ce3587a723",
+      "git_blob_sha1": "076056396c62f9804d8d10883741f6949a4b5d56"
+    },
+    {
+      "path": "electric/weighted_author_receipt.json",
+      "bytes": 3357,
+      "sha256": "6362ee05327bad5a626b67eb38b15b36fa30cc2bf71551dfd0fefae5948253c4",
+      "git_blob_sha1": "260e0019141220d7c14bcf5e159075e7c6735daa"
+    },
+    {
+      "path": "electric/weighted_canonical_row_checks.json",
+      "bytes": 1546,
+      "sha256": "031b4ad2ebdbaa68d8fd019edbb7aa5fb04dc0dce3e302111a96055f2ec42f35",
+      "git_blob_sha1": "74165ae0f7ccc36a38d1455350a541c1ced971a3"
+    },
+    {
+      "path": "electric/weighted_canonical_row_transport.md",
+      "bytes": 18660,
+      "sha256": "430c56fa71a64c7cf42fc03666d488b986195a1d437a870ade4e02f5f7a3e7eb",
+      "git_blob_sha1": "40bb03cde6a0e55fef4484787c19eccea982ba27"
+    },
+    {
+      "path": "electric/weighted_initial_verifier_failure.json",
+      "bytes": 644,
+      "sha256": "0be3b7d459cd969bac67efdee1948df16a9b4ffb5d90e942652d3ea9fa67da3b",
+      "git_blob_sha1": "0f8a5f342231817e3bdb4cbc5552dcc68ead5f1f"
+    },
+    {
+      "path": "electric/weighted_source_registry.json",
+      "bytes": 3370,
+      "sha256": "9058dadd2b43f25b4d729a2d22faa2b9c96d8ebf2781919287fd33ec8a6a38aa",
+      "git_blob_sha1": "ec19cddc8165ca6b8b7691ce371c1ceca49012c1"
+    },
+    {
+      "path": "exact_kinetic_placement.md",
+      "bytes": 13002,
+      "sha256": "e9f8d1749b1fddeccd31f37e01eeb3f70a2318e54cdce45e8b77e759cabed920",
+      "git_blob_sha1": "e28de0d620e754a6f6b657abe6eea04a14abf6ca"
+    },
+    {
+      "path": "exact_kinetic_placement_checks.json",
+      "bytes": 1373,
+      "sha256": "d282c5ac0f35251c724d95074197f6cbbd4c163aeb0a52157b5062f7394bad6e",
+      "git_blob_sha1": "0e3207cd877ff19372b6a0421240bd5e64e82c3b"
+    },
+    {
+      "path": "kinetic_placement_verification_history.json",
+      "bytes": 564,
+      "sha256": "b571ed81be28cbdbee50419adc02b0562b70cebe889ff02202eb3b3b39a57716",
+      "git_blob_sha1": "d561ef85be543f98d5a58aedb52537f54524e0ee"
+    },
+    {
+      "path": "physical/canonical_row_checker_correction_record.md",
+      "bytes": 2146,
+      "sha256": "c42a2de53c8d5fa2f2c3a5ae80b2bac44e4938ac4200fb96e64950a5148e75b8",
+      "git_blob_sha1": "d81663bbd204e017e0ec1485e067e658fdc4a2ae"
+    },
+    {
+      "path": "physical/direct_sign_route_exploration.md",
+      "bytes": 9473,
+      "sha256": "888a11fae6a6edc080bf3825b95759f9904111100c2f2ddd742f4bed54b57fef",
+      "git_blob_sha1": "99cbf76047f25335bc9b0d93293aee18f5c9f570"
+    },
+    {
+      "path": "physical/distinct_polar_derivation_review.md",
+      "bytes": 9216,
+      "sha256": "d50725c70e32347871b237ab6fc4d275eb0bd87fc2b36f28b1986c514e85cae9",
+      "git_blob_sha1": "7a22cd4a81db6bd7e2e007b00f2608ddef85245d"
+    },
+    {
+      "path": "physical/distinct_polar_derivation_review_receipt.json",
+      "bytes": 4571,
+      "sha256": "da9f8b793824b9bfacf0d6b30d2abc7ec66c63f87bc56890c47d3cb4ae255112",
+      "git_blob_sha1": "42217d794011caa55e3bf9308098a50c72a713b3"
+    },
+    {
+      "path": "physical/distinct_polar_replay.json",
+      "bytes": 3127,
+      "sha256": "6536fff0dc300c50c03e5f555a33d878aea54830a5639a25f5fe4f6ef4be5561",
+      "git_blob_sha1": "214c3d37923e20117b036408263675d8f770be07"
+    },
+    {
+      "path": "physical/distinct_weighted_canonical_row_replay.json",
+      "bytes": 1546,
+      "sha256": "031b4ad2ebdbaa68d8fd019edbb7aa5fb04dc0dce3e302111a96055f2ec42f35",
+      "git_blob_sha1": "74165ae0f7ccc36a38d1455350a541c1ced971a3"
+    },
+    {
+      "path": "physical/distinct_weighted_canonical_row_review.md",
+      "bytes": 12536,
+      "sha256": "988f3b634221d8f6ed43032456c5d48b183e9f4bada5119fbdaf09471748b3ba",
+      "git_blob_sha1": "034e4b39493b2595254b8d12ef3af03f69920720"
+    },
+    {
+      "path": "physical/distinct_weighted_canonical_row_review_receipt.json",
+      "bytes": 8018,
+      "sha256": "0fcc01eb469d62e31a62cac6e55161e4da90775a7ec7113c2a0e21e498d7bd04",
+      "git_blob_sha1": "532f11e3281711e3fa3ea2d061855ce641992f87"
+    },
+    {
+      "path": "physical/full_transfer_canonical_row_author_receipt.json",
+      "bytes": 2432,
+      "sha256": "d64c16a5cfe2958f918b7926aaba39e1f87312c5d5ce300bc07643658c9bd5a9",
+      "git_blob_sha1": "addccc40335f539ae76b43712aeac479415611a8"
+    },
+    {
+      "path": "physical/full_transfer_canonical_row_inequality.md",
+      "bytes": 15823,
+      "sha256": "93c7c2a10960618a687bb3355a9eaa0b2d6757c2bd77f68474f09791082fac64",
+      "git_blob_sha1": "ffcab8f902879e06b6bbc01caf63acfb6e30aaf6"
+    },
+    {
+      "path": "physical/full_transfer_canonical_row_inequality_checks.json",
+      "bytes": 1163,
+      "sha256": "74d167aebe78c10e19c54499782f2f37228f2e6bb6842fec2f2c1b15106166e9",
+      "git_blob_sha1": "1ce420c4a4bf0823faa7f05abc2448ba2e27f820"
+    },
+    {
+      "path": "physical/full_transfer_canonical_row_source_registry.json",
+      "bytes": 1249,
+      "sha256": "f066ac5b0463ba9da1317f71a59710893f4dcd78b551dfa82e06ae05ba9ad0cc",
+      "git_blob_sha1": "f8878e3e727deacaf561540fbd171260c728af71"
+    },
+    {
+      "path": "physical/source_registry.json",
+      "bytes": 1799,
+      "sha256": "f5ee07cf666c6a3efad3d33fe13a130927c29571dea719b1e8c3fb7c059ccb8d",
+      "git_blob_sha1": "654b487d51eba394afbc7fa53b81ed82655bcb6c"
+    },
+    {
+      "path": "physical/verify_full_transfer_canonical_row_inequality.py",
+      "bytes": 12887,
+      "sha256": "a7275e94375f6eda9aa931730746483740656e0b9e48d2e07d2a30d253185af4",
+      "git_blob_sha1": "cee717a4cd1e87def8426cffde8cc0f82b0c0a74"
+    },
+    {
+      "path": "review/canonical_density_cone_review.md",
+      "bytes": 3240,
+      "sha256": "5b695a3c612a9b2defeefba3cb2c0bb135ed9f590caaa87c83887edd8f7d289c",
+      "git_blob_sha1": "73b61f5aa1b2c7cfde3e870f6380c77df8442142"
+    },
+    {
+      "path": "review/canonical_density_cone_review_receipt.json",
+      "bytes": 1021,
+      "sha256": "a93c1a9236d74fad9e894094d0725752491456c7193ca251f96148d3dce38e48",
+      "git_blob_sha1": "49b9f9e5c7710cc4bc6f8ab3df63973764eb2a75"
+    },
+    {
+      "path": "review/canonical_row_input_tree_entries.json",
+      "bytes": 1077,
+      "sha256": "ea8d233b3d8a8bf5f202c7ade652411fe4d7e2b6de92137a196ef5b9d72198aa",
+      "git_blob_sha1": "8452f05fc4f4e14f07e366930e1e8471fec8d957"
+    },
+    {
+      "path": "review/complete_point_split_fierz_review.md",
+      "bytes": 4716,
+      "sha256": "cd2a59b25205dbf09884dfb067e0f74a84f30f93d3672383c9d03e7867a71861",
+      "git_blob_sha1": "8d03ceca000527e18fb6c43291460f9127d2670c"
+    },
+    {
+      "path": "review/complete_point_split_fierz_review_receipt.json",
+      "bytes": 2134,
+      "sha256": "a5a9ac5e776ccc0e11fbdf17360b592e8540b85ba36b9e0f9be4e5902accc1fa",
+      "git_blob_sha1": "ed7b3a6a441e201d49f0926236fbc2848d380b4c"
+    },
+    {
+      "path": "review/differentiated_source_input_source_entries.json",
+      "bytes": 3546,
+      "sha256": "724f000bb5b900b0933cca77bba11c71f067e95e1269ef6b1801e12c4dde3e51",
+      "git_blob_sha1": "a5999e75260e9d046f71950c563472a389e438c6"
+    },
+    {
+      "path": "review/distinct_density_form_review.md",
+      "bytes": 7527,
+      "sha256": "4cf5828288026638da81e39695f8ce98b4730bd28c00bbe3ae712b4c477ba203",
+      "git_blob_sha1": "6aa7256a0c81f9bab4f6e1d847eeae78c8686cec"
+    },
+    {
+      "path": "review/distinct_density_form_review_receipt.json",
+      "bytes": 7335,
+      "sha256": "bc7a1640b725dfbfc8143060e931a3987fbefb12c2e1e3b12c92920acdc7e5a4",
+      "git_blob_sha1": "34f0871b0fa62a93819a5c6fe6f98954952bf279"
+    },
+    {
+      "path": "review/distinct_kinetic_placement_review.md",
+      "bytes": 8685,
+      "sha256": "897dfe27cc8ef582329f4d2e30e32d9d896a34436bf48b83455eaf5d33670b99",
+      "git_blob_sha1": "9a578934363ccf56e5a0f57a14f59ba5a116525e"
+    },
+    {
+      "path": "review/distinct_kinetic_placement_review_receipt.json",
+      "bytes": 4710,
+      "sha256": "046cc680309c1790d8dc5208b4da6cb34bb47a6ab18993414e73365c508a4201",
+      "git_blob_sha1": "3583421a125cf6bc346dfd035249602dc8583afa"
+    },
+    {
+      "path": "review/full_transfer_canonical_row_review.md",
+      "bytes": 7045,
+      "sha256": "89413dc8bb0898493b1a451cb04322f6aa9f7e244e7af0fdf75ae795e0ca76e8",
+      "git_blob_sha1": "d05d006257a1fe371fa0c981bfa380bf5a1a2433"
+    },
+    {
+      "path": "review/full_transfer_canonical_row_review_receipt.json",
+      "bytes": 4172,
+      "sha256": "5e1d1a220df9773ae36c50ed6d8902b7ed2cb57fdb40194e2c0da6683176809a",
+      "git_blob_sha1": "44625e7967849dcffab7e9788fccd405cf37b621"
+    },
+    {
+      "path": "review/independent_polar_algebra_check.json",
+      "bytes": 1136,
+      "sha256": "435a40c4aa85b157ab45f8f8d8b2f358638ef6ecb6271b52b96799d22be58a54",
+      "git_blob_sha1": "238679ada10f64baef0a4d9bc806e04362c5a5c4"
+    },
+    {
+      "path": "review/independent_polar_algebra_check.py",
+      "bytes": 5684,
+      "sha256": "3a5f51a385db04fa539c514467fa5c5a3aa4197a59044b7e8054ec9b04bbb5bf",
+      "git_blob_sha1": "0a529c466a271e7d51f22bc23f2653ca867a72cd"
+    },
+    {
+      "path": "review/independent_polar_commutator_derivation.md",
+      "bytes": 10032,
+      "sha256": "c36f5ff1592651c410146a7e47bd267d814377e8d13c61d7e379e0aee29b9c13",
+      "git_blob_sha1": "55b39bce8ce9456e23e413b4a72579f0d1b0a49a"
+    },
+    {
+      "path": "review/independent_polar_derivation_receipt.json",
+      "bytes": 2918,
+      "sha256": "4478f622c3dc727037f39c7087b1715cef2e1d49c8eff1999e35cb8b7c298407",
+      "git_blob_sha1": "bb06eaba44796deee21ab15db4a1a344b3762ec4"
+    },
+    {
+      "path": "review/kinetic_placement_input_source_entries.json",
+      "bytes": 2282,
+      "sha256": "5cb9c546a3982d9540c4c51838575b6324c2088e8693f7ba3ddad4084da8c228",
+      "git_blob_sha1": "b86e47bc7e01657a769458c1047b97398adf3603"
+    },
+    {
+      "path": "review/original_criterion_audit.md",
+      "bytes": 14956,
+      "sha256": "a95bc291574d2d55f25965fab15946fd23a058cadf07b22a8ef5968b0986efd5",
+      "git_blob_sha1": "576979009e79301162a81831a7a2840d2bfd2442"
+    },
+    {
+      "path": "review/original_criterion_input_entries.json",
+      "bytes": 1125,
+      "sha256": "33185a424398fb9df82be2fd970b19144416f4ae141986f7ed857d4cda39fd20",
+      "git_blob_sha1": "ca3dbda115947877ccd9089a687d8e3c627c1059"
+    },
+    {
+      "path": "review/point_split_single_neighbor_sign_controls.json",
+      "bytes": 1421,
+      "sha256": "dac90566db7e5b495ab9215c57ae44d620092a48e97e2d39a0dec912fceaf77a",
+      "git_blob_sha1": "74896826583fbbea41f5e9b3ce2751b82c4fdb7d"
+    },
+    {
+      "path": "review/polar_header_date_correction.json",
+      "bytes": 809,
+      "sha256": "fa24ec6d550e4e8d8f3a5881a878d457206d4e3476dfbd2b6d6257146768b902",
+      "git_blob_sha1": "1cdc4622af2d030db40acf0a28783fff1da53b0a"
+    },
+    {
+      "path": "review/polar_input_source_entries.json",
+      "bytes": 1453,
+      "sha256": "f5d95cd52d5f70cddc0c45cb6c3af3cf894ca3c5bc77aee99233f0f19fd9defd",
+      "git_blob_sha1": "90551ffe661252f980a6a839afb7eab8b99bb9be"
+    },
+    {
+      "path": "verify_exact_kinetic_placement.py",
+      "bytes": 9982,
+      "sha256": "8fe7f3db6ac8aa6e4e0ed87e7927d64bc66214e23f171ee34b4a8025a758b1be",
+      "git_blob_sha1": "6a1beaa6b8de4c1ae00e5fd1ca973de0594ef68e"
+    }
+  ]
+}

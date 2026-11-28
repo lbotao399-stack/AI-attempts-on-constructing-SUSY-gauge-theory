@@ -1,0 +1,93 @@
+{
+  "schema": "distinct-complete-canonical-row-review-v1",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root",
+  "author_reviewed": "ChatGPT, GPT-6 Astra Pro, /root/temporal_mass",
+  "human_operator": "Li Botao",
+  "input_commit": "5adae318448dc7b80b2eb4d7273e38c138725f3f",
+  "input_tree": "a2603d0f5f74fee558982f9b505115c5d507ebee",
+  "decision": "accept stated complete operator theorem, physical-input interpretation, weighted correction identities, and auxiliary failure; no physical sign or new credit",
+  "independent_derivations": [
+    "full inverse-canonical grading coefficient and kinetic congruence",
+    "weighted commutator-square contact and creator sign",
+    "all six kinetic correction orders",
+    "complete electric number-grading and boundary commutators",
+    "complete auxiliary negative quadratic form"
+  ],
+  "shared_work_disclosure": "Root suggested a linear density consequence, independently rederived the author formulas, and requested physical-output and degree-boundary precision; electric agent independently checked correction signs.",
+  "replay": {
+    "command": "python -I -B n1/research/cliff40_20261126/15/b08_current_transport_20261129/physical/verify_full_transfer_canonical_row_inequality.py",
+    "working_directory": "repository root",
+    "exit_code": 0,
+    "primary_groups_replayed": 3,
+    "exact_assertions_replayed": 146,
+    "result_bytes_match_frozen_author_result": true,
+    "additional_primary_groups": 0
+  },
+  "verified_immutable_sources": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/electric/complete_connection_mass_response.md",
+      "sha": "af7758ece6c9f1eb4adb732bcd5365e9c8e85282",
+      "sha256": "cbe2a09132a6be7b1622dc9cf7930f21dabde2b3af6e86696fb1d80c3545542e",
+      "bytes": 12875,
+      "actual_tree_blob_verified": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/normalization/actual_current_logarithmic_normalization.md",
+      "sha": "6ddfebdf8bf9503cf610cc08bca8af00546bdbca",
+      "sha256": "1fec807efe643cbd79644f564f2e6354aa1089f536d3b9082c19aa7e597f38cc",
+      "bytes": 22260,
+      "actual_tree_blob_verified": true
+    }
+  ],
+  "companion_verified": {
+    "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/exact_kinetic_placement.md",
+    "sha256": "e9f8d1749b1fddeccd31f37e01eeb3f70a2318e54cdce45e8b77e759cabed920",
+    "bytes": 13002,
+    "role": "retained original electric factor boundary; not needed to prove the new canonical inequality"
+  },
+  "bindings": [
+    {
+      "path": "review/full_transfer_canonical_row_review.md",
+      "sha256": "89413dc8bb0898493b1a451cb04322f6aa9f7e244e7af0fdf75ae795e0ca76e8",
+      "bytes": 7045
+    },
+    {
+      "path": "review/canonical_row_input_tree_entries.json",
+      "sha256": "ea8d233b3d8a8bf5f202c7ade652411fe4d7e2b6de92137a196ef5b9d72198aa",
+      "bytes": 1077
+    },
+    {
+      "path": "physical/full_transfer_canonical_row_inequality.md",
+      "sha256": "93c7c2a10960618a687bb3355a9eaa0b2d6757c2bd77f68474f09791082fac64",
+      "bytes": 15823
+    },
+    {
+      "path": "physical/verify_full_transfer_canonical_row_inequality.py",
+      "sha256": "a7275e94375f6eda9aa931730746483740656e0b9e48d2e07d2a30d253185af4",
+      "bytes": 12887
+    },
+    {
+      "path": "physical/full_transfer_canonical_row_inequality_checks.json",
+      "sha256": "74d167aebe78c10e19c54499782f2f37228f2e6bb6842fec2f2c1b15106166e9",
+      "bytes": 1163
+    },
+    {
+      "path": "physical/full_transfer_canonical_row_source_registry.json",
+      "sha256": "f066ac5b0463ba9da1317f71a59710893f4dcd78b551dfa82e06ae05ba9ad0cc",
+      "bytes": 1249
+    },
+    {
+      "path": "physical/full_transfer_canonical_row_author_receipt.json",
+      "sha256": "d64c16a5cfe2958f918b7926aaba39e1f87312c5d5ce300bc07643658c9bd5a9",
+      "bytes": 2432
+    },
+    {
+      "path": "physical/canonical_row_checker_correction_record.md",
+      "sha256": "c42a2de53c8d5fa2f2c3a5ae80b2bac44e4938ac4200fb96e64950a5148e75b8",
+      "bytes": 2146
+    }
+  ],
+  "new_completion_credit": "0",
+  "interacting_N36_integral_executed": false,
+  "formal_proof_system": false
+}

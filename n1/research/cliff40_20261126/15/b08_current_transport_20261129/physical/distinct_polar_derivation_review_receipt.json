@@ -1,0 +1,93 @@
+{
+  "schema": "distinct-polar-derivation-review-v1",
+  "status": "accepted at stated supplementary scope",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/temporal_mass",
+  "reviewed_author": "ChatGPT, GPT-6 Astra Pro, /root/acceptance_audit",
+  "human_operator": "Li Botao",
+  "input_commit": "5adae318448dc7b80b2eb4d7273e38c138725f3f",
+  "input_tree": "a2603d0f5f74fee558982f9b505115c5d507ebee",
+  "accepted_claims": [
+    "mixed finite-difference Sylvester identity with complete coefficient orders",
+    "Hilbert-Schmidt weighted polar differentiability for every positive admissible transfer power without inverse transfer gap",
+    "densely defined skew-symmetric closable polar connection",
+    "complete entrywise weighted Hilbert-Schmidt inequality",
+    "source-free physical thermal bound with all kinematic derivative outputs retained"
+  ],
+  "excluded_claims": [
+    "bounded or skew-adjoint unweighted polar connection",
+    "the same inequality for an arbitrary complete marked-current column",
+    "a vanishing current-relative remainder",
+    "original interacting numerator sign or admissible tuned mass",
+    "full interacting period36 integral evaluation",
+    "additional score or acceptance leaf"
+  ],
+  "exact_assertions_replayed": 50,
+  "additional_primary_scientific_groups": 0,
+  "new_completion_credit": "0",
+  "external_human_review": false,
+  "formal_proof_system_checked": false,
+  "independently_fetched_input_source_blobs": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/connection/concurrent_complete_fermion_connection_bound.md",
+      "bytes": 16391,
+      "sha256": "39f5faca227c016530072a1ab02f39784387b5583a7352d0b9e4d7e3cd695a46",
+      "git_blob_sha": "b7e7c968cc452a532f16d1cd9d17a63f1cb0ea88"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/sources/weighted_wilson_source_transport.md",
+      "bytes": 26700,
+      "sha256": "431675e366fa36bee3a6ba0686e9388f0a81b6299e4a97d336c18e9901c5996d",
+      "git_blob_sha": "66532be1a93014eeb3805b2d0c54c19e3c024e89"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/response/polynomial_full_current_response.md",
+      "bytes": 25730,
+      "sha256": "acd1864c37695048a1fb5bde78cb8810b98f31a8a1c46aa3d080da81a05feb60",
+      "git_blob_sha": "30eacc3a0a63b289689f6081e673376358205ea8"
+    }
+  ],
+  "files": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/physical/distinct_polar_derivation_review.md",
+      "bytes": 9216,
+      "sha256": "d50725c70e32347871b237ab6fc4d275eb0bd87fc2b36f28b1986c514e85cae9",
+      "git_blob_sha": "7a22cd4a81db6bd7e2e007b00f2608ddef85245d"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/physical/distinct_polar_replay.json",
+      "bytes": 3127,
+      "sha256": "6536fff0dc300c50c03e5f555a33d878aea54830a5639a25f5fe4f6ef4be5561",
+      "git_blob_sha": "214c3d37923e20117b036408263675d8f770be07"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/review/independent_polar_commutator_derivation.md",
+      "bytes": 10032,
+      "sha256": "c36f5ff1592651c410146a7e47bd267d814377e8d13c61d7e379e0aee29b9c13",
+      "git_blob_sha": "55b39bce8ce9456e23e413b4a72579f0d1b0a49a"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/review/independent_polar_derivation_receipt.json",
+      "bytes": 2918,
+      "sha256": "4478f622c3dc727037f39c7087b1715cef2e1d49c8eff1999e35cb8b7c298407",
+      "git_blob_sha": "bb06eaba44796deee21ab15db4a1a344b3762ec4"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/review/independent_polar_algebra_check.py",
+      "bytes": 5684,
+      "sha256": "3a5f51a385db04fa539c514467fa5c5a3aa4197a59044b7e8054ec9b04bbb5bf",
+      "git_blob_sha": "0a529c466a271e7d51f22bc23f2653ca867a72cd"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/review/independent_polar_algebra_check.json",
+      "bytes": 1136,
+      "sha256": "435a40c4aa85b157ab45f8f8d8b2f358638ef6ecb6271b52b96799d22be58a54",
+      "git_blob_sha": "238679ada10f64baef0a4d9bc806e04362c5a5c4"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/review/polar_input_source_entries.json",
+      "bytes": 1453,
+      "sha256": "f5d95cd52d5f70cddc0c45cb6c3af3cf894ca3c5bc77aee99233f0f19fd9defd",
+      "git_blob_sha": "90551ffe661252f980a6a839afb7eab8b99bb9be"
+    }
+  ]
+}

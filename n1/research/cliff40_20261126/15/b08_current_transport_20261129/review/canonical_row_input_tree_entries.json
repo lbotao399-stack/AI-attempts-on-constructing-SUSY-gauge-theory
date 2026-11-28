@@ -1,0 +1,23 @@
+{
+  "input_commit": "5adae318448dc7b80b2eb4d7273e38c138725f3f",
+  "input_tree": "a2603d0f5f74fee558982f9b505115c5d507ebee",
+  "retrieval": "Root's actual recursive Git tree at the immutable input commit",
+  "entries": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/electric/complete_connection_mass_response.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "af7758ece6c9f1eb4adb732bcd5365e9c8e85282",
+      "size": 12875,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/af7758ece6c9f1eb4adb732bcd5365e9c8e85282"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/normalization/actual_current_logarithmic_normalization.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6ddfebdf8bf9503cf610cc08bca8af00546bdbca",
+      "size": 22260,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/6ddfebdf8bf9503cf610cc08bca8af00546bdbca"
+    }
+  ]
+}

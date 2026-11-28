@@ -1,0 +1,24 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/temporal_mass",
+  "human_operator": "Li Botao",
+  "input_commit": "5adae318448dc7b80b2eb4d7273e38c138725f3f",
+  "status": "passed",
+  "primary_group_count": 3,
+  "primary_groups": [
+    "complete six-mode CAR, noncommuting Gaussian density, all source orders",
+    "full two-state gauge and 64-state Fock kinetic composition and six corrections",
+    "complete auxiliary weighted failure and exact mass coefficient"
+  ],
+  "exact_assertions": 146,
+  "complete_canonical_modes": 6,
+  "complete_fock_dimension": 64,
+  "complete_auxiliary_gauge_fock_dimension": 128,
+  "all_modes_states_and_source_orders_retained": true,
+  "counterexample_quadratic_form": "-2430617517504955061855/8187922952619753996288",
+  "counterexample_scope": "failure of universal weighted kinetic extension; not original Wilson data",
+  "interacting_N36_integral_executed": false,
+  "physical_numerator_sign_or_mass_gap_claimed": false,
+  "new_completion_credit": "0",
+  "proof_sha256": "93c7c2a10960618a687bb3355a9eaa0b2d6757c2bd77f68474f09791082fac64",
+  "checker_sha256": "a7275e94375f6eda9aa931730746483740656e0b9e48d2e07d2a30d253185af4"
+}
