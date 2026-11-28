@@ -1,0 +1,33 @@
+{
+  "native_sha": {
+    "ward_sample.py": "888cec547a95f981cd3a5c0354cffbf869ae9494aabff84e66dbe8b682046a5d",
+    "wilson_gauge.py": "fabb8375936d438db9a049852797ba37261e5b5bb55451ccdc4399c04bb8dc9e"
+  },
+  "e": [
+    [
+      5,
+      0,
+      0,
+      1
+    ],
+    0
+  ],
+  "q": [
+    [
+      5,
+      0,
+      0,
+      0
+    ],
+    0
+  ],
+  "rank_port": 48,
+  "rows": 300,
+  "outward_endpoint_bounds": [
+    "303/1000",
+    "127/500",
+    "7/25"
+  ],
+  "all_active_proj_G0_upper": ".044",
+  "all_active_port_inverse_upper": "26161/57000"
+}

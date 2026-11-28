@@ -1,0 +1,4 @@
+C14: in c14, python3 -W error -B e07_quiet_kl_gate.py. Exact geometry and new native port source included; replay geometry in original pinned source checkout and direct native controls as directed in note. Gate is independently computed on frozen native inputs, no repeated solve-count claim.
+C15: from c15 restore *.lean from matching *.lean.txt. python3 -I -B -W error verify_native_axial_projection.py; NumPy with single BLAS thread for verify_full_carried_witness.py.
+E07: in e07, python3 -W error -B check.py inputs/pulse.json inputs/wilson_gauge.py.
+B08: in b08, python3 -W error -B free.py; python3 -W error -B moments.py.
