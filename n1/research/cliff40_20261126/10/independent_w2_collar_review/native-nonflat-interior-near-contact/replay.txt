@@ -1,0 +1,4 @@
+C15: one BLAS thread, python3 -I -B -W error verify_real_interior_cap.py; python3 -B -W error verify_real_interior_mark.py.
+C16: restore near*.csv.txt to .csv, run actual prior source tree including interval and topology dependencies; compile and run the recipe in NATIVE48_ORBIT_SHELL_SIXTH_NEAR_CONTACT.md. Compare byte-identical raw and exact output.
+d32cddc41314ee7f2ab8f591daefa98d444050c6030ac88c906638d185fba906  c15/independent.out
+cb57a8c8f0dc32da881666a0ee9a76d244f17aec8a3d48af7aefcb43a755d806  c16/independent.out

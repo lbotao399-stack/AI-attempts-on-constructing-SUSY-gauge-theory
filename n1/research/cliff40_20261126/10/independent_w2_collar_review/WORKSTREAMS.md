@@ -455,3 +455,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [Actual C14 repair and E07 normalization counterbound](native-hard-repair-and-normalization-obstruction/README.md): independently replayed, neither implies full acceptance.
 
 - [All C15 intercell, moving H, detached contact, normalized heat tail](native-all-intercell-marked-hcap-and-heat/README.md): native scoped checks; no official promotion.
+
+- [All interior physical .003 and genuine near contact](native-nonflat-interior-near-contact/README.md): two replays; not full theorem.
