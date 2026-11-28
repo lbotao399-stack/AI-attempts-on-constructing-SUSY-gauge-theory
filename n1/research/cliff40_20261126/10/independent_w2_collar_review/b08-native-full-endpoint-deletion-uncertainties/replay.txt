@@ -1,0 +1,2 @@
+whole physical E A / V < 3.097966341451279e-11; all six absolute mark limits < 0.003330172054120339
+signed endpoint chart-deletion uncertainties: critical <2^-86; critical + generic <2^-68; specified mixed chart product <2^-142
