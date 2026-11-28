@@ -1,0 +1,18 @@
+# E07 actual native first-q insertion: complete spatial signed moments
+ 
+A genuine coefficient of the literal original Wilson–Majorana marked polynomial, not a numerical fit and not the complete unscaled fixed-h moment. Let λq,λs,λw formally multiply the three original q,s,w **kinetic** port blocks, without changing their q/s/w Wilson law or literal original magnetic q,r source rows. Keep original scalar h0, full r tilted32, complete h direction, real spectator and original screw/AP. Evaluate the λq coefficient at all three λ=0. The two moment computations below integrate **all q,s,w** with exact normalized physical scalar tilts. λ is coefficient bookkeeping; no claim λ∈(0,1) is a physical new gauge configuration.
+ 
+At λ=0 the only q dependence of native cofactor is linear literal qvec input, all noncentral kinetic r,h still present. Rotational covariance and complete tilted r imply a spin2 tensor from only qvec cannot be even under proper axis reversal and at the same time odd in the source; thus the native constant spatial kinetic term vanishes exactly in spin2. For the first q insertion, split original adjoint difference into symmetric and antisymmetric colour parts (actual 12 slots, reverse directions transposed). Symmetric piece unchanged under qvec axis reversal, so the same zero holds exactly after the one source sign. Antisymmetric piece is proportional to q0 qvec in its axial representation; combined with source vector, equivariance forces a unique form
+    (T_q^{(1)}(q)=\gamma q0 [q_{vec}q_{vec}^T−||q_{vec}||² I/3]).
+This holds on the entire original q sphere, not merely the q reference row. No s/w dependence at this Taylor coefficient.
+ 
+The directed native 60-port derivative is evaluated with exactly 36 physical r cubature nodes and four analytic h polar nodes about qhat (no azimuth nodes needed by exact residual U(1) covariance). h polynomial degree≤4 survives derivative and mark multiplication by P₂ degree2; exact Gauss4 covers it. For M=I+ΔK and X=M^-1ΔR, actual derivative (X'=M^-1Δ_q(R−KX)), Pf'=Pf*Tr(M^-1Δ_qK)/2. Retain original C-gamma source trace/216 with both product terms and interval LU/solve residuals. Genuine q0=.625 reference yields strict γ interval [−1.082889095710004e−9,−1.082595243117741e−9]. Numerical zero controls for constant and symmetric-q enclose zero; their exact zeros come from symmetry, not the numerical interval. Full original Δ_q derivative intersects isolated antisymmetric derivative.
+ 
+To do the whole q/s/w moment, set V=w s, U=q^-1 V. V is central under original equal s/w tilts; let χ_n be the mean of U_n under one original tilt40. In particular `E[U_n(V0)]=χ_n²/(n+1)` by exact character convolution. Under q^-1 left multiplication the V scalar axis maps to (q0,−qvec). Its second-order isotropic remainder contracts to zero with the tracefree T, giving the exact full moment at k=0:
+    `E[Uvec^T T_q^(1) Uvec] = γ (2χ₂²/27) E_{mu24}[q0(1−q0²)²]`.
+At third order the only term surviving tracefree contraction with two spatial and one time output is the axial cube; its coefficient is `E[U₃(V0)]/4=χ₃²/16`. Multiplying the extra q0 gives exact k=1 full moment:
+    `E[Uvec^T T_q^(1) Uvec ·U0] = γ (χ₃²/24) E_{mu24}[q0²(1−q0²)²]`.
+Both reference factors are independently strict positive and actual signed moments are negative. Remainder of the original 61-moment source computation still includes s/w-only and all mixed/higher kinetic sectors; no full spin2 sign extrapolated.
+ 
+Replay (one CPU thread, no GPU/no Git):
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -B -W error fifth-spin2-first-q-moment.py ../e07_screw_lowN_true_shared_face/native.py ../legacy

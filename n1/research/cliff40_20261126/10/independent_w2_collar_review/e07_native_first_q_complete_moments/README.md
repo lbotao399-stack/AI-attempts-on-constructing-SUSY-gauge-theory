@@ -1,0 +1,2 @@
+# Actual E07 first q kinetic source: two signed full-spatial moments
+The first-q native kinetic coefficient has strictly negative complete q/s/w signed moments for k=0 and k=1, preserving actual original q/r source and h/r integration. The constant and symmetric-q first-order sectors vanish by exact rotation parity. The full physical kinetic value still includes all other mixed/higher sectors; no full end result or score follows.

@@ -872,3 +872,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - Resolve the true fourth-order B08 transverse bypass coefficient. See [packet](./b08_native_bypass_fourth/README.md).
 
 - Eliminate nine genuine C16 A34 fringes with full moment custody. See [packet](./c16_original_a34_native_fringe/README.md).
+
+- E07 actual signed complete q/s/w k=0 and k=1 moments of the first native q coefficient only. See [packet](./e07_native_first_q_complete_moments/README.md).

@@ -1,0 +1,3 @@
+6845b0df6ca274bb0078625b37a0b7b057dafd193d4baa3bed459503687ee987  FIFTH-SPIN2-FIRST-Q-MOMENT.md
+6e2e590f6af0f2e0720ecc25a8194210eeff91a8ba0c6ed73d8bf3aec33028ec  fifth-spin2-first-q-moment.py
+1cb5718dedc4271b8da1131dabf96fcbe3a0f28e0c989e0f95940f1c689a123e  fifth-spin2-first-q-moment.json

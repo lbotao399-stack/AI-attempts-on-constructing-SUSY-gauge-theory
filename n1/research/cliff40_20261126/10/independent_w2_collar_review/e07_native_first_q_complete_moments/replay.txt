@@ -1,0 +1,1 @@
+Restore the true E07 fixed-radius 61-moment and native spin2 replay tree. Overlay native/ into e07_screw_directed_coeff_transport and run one-thread python3 -B -W error fifth-spin2-first-q-moment.py ../e07_screw_lowN_true_shared_face/native.py ../legacy. Verify the hashes; full original source replay and analytic moment receipts were reproduced byte-for-byte.
