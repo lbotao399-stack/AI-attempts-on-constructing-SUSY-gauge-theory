@@ -509,3 +509,6 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 
 ### 2026-11-28 09:39 Beijing: actual wide annulus and source refinements
 [Native replays](native-wide-annulus-quartic-and-firstweak/README.md). C14 original full-annulus sign, C15 finite generated/inherited quartic separation, B08 actual opposite first-weak marks, E07 genuine small-beta V momentum split. All scope-bound, no official lift.
+
+### 2026-11-28 09:42 Beijing: actual87 native third right pin left
+[Independent CPU replay](native-actual87-thermal-recenter/README.md). Exact recenter and actual cross-mode suppression allow physical normalized mixed response strictly negative. The three right interface pins and four outer +e0 anchors retained.
