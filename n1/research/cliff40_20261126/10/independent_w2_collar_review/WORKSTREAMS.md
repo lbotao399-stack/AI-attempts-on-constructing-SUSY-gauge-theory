@@ -512,3 +512,6 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 
 ### 2026-11-28 09:42 Beijing: actual87 native third right pin left
 [Independent CPU replay](native-actual87-thermal-recenter/README.md). Exact recenter and actual cross-mode suppression allow physical normalized mixed response strictly negative. The three right interface pins and four outer +e0 anchors retained.
+
+### 2026-11-28 09:46 Beijing: exact parity, same-weight signed cancellation and beta8 phase reversal
+[Proof and independent native checks](native-quartic-parity-and-beta8-reversal/README.md). C15 odd induced quartic exactly zero; B08 literal common-weight pairs cancel locally; E07 physical quotient conditional momentum ordering hits both signs. No ambient proof.

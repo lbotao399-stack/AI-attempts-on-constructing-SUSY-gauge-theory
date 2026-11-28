@@ -1,0 +1,2 @@
+PASS native ordered jjjk: each covariance has one even and one odd original pair; 27,181,056 odd source quartets
+PASS j,j,k,k even negative control: rule deliberately leaves it undecided

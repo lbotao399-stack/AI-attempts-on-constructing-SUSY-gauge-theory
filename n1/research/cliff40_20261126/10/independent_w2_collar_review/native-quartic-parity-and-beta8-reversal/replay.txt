@@ -1,0 +1,3 @@
+C15: python3 -I -B -W error verify_generated_quartic_parity.py, and earlier pinned geometric verifier in native-longitudinal-short-caps as cited in proof.
+B08: OPENBLAS_NUM_THREADS=1 python -W error -B cancel.py (NumPy/SciPy for source imports, exact arithmetic for asserted bound).
+E07: python3 -W error -B check.py inputs/phase.json inputs/wilson_gauge.py.

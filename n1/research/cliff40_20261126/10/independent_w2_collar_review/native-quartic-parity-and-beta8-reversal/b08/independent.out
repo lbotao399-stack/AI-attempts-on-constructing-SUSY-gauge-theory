@@ -1,0 +1,96 @@
+{
+  "N": 18,
+  "m": "-1/1259712",
+  "fourier_modes_verified": 104976,
+  "seam_link_outward_pinned": false,
+  "selected_temporal_link": "0->1 at spatial origin",
+  "native_temporal_weak_cutoff": "1/64",
+  "six_identity_staples": true,
+  "kappa": [
+    -0.015327510480985523,
+    -0.015327510480985523
+  ],
+  "pf_ratio_alpha": [
+    -0.06037031161376321,
+    -0.06037031161376321
+  ],
+  "normalizer_weak": [
+    0.01925783239830349,
+    0.01925783239830349
+  ],
+  "normalizer_all": [
+    1.6580851969594376e+18,
+    1.6580851969594376e+18
+  ],
+  "conditional_signed_probability": [
+    1.1614501132763327e-20,
+    1.1614501132763327e-20
+  ],
+  "enclosure_width_lt_1e_35": true,
+  "actual_ambient_probability": false
+}
+{
+  "native_N": 18,
+  "m": "-1/1259712",
+  "center_cancelled_probability": [
+    0.019264948521744464,
+    0.019264948521744464
+  ],
+  "misaligned_polynomial_perturbation_t": "1/1000000",
+  "gauge_vector_parallel": 1.5999999999984e-11,
+  "gauge_vector_perpendicular": 1.5999999999984e-05,
+  "parallel_perp_ratio": 1e-06,
+  "uniform_s_min_gt": 0.005,
+  "misaligned_signed_conditional_weak_interval": [
+    0.019080279293051776,
+    0.019451405078782937
+  ],
+  "positive_Haar_exterior_chord_radius": "1/10000000000000",
+  "all_exteriors_in_radius_weak_lower": 0.01907258864991944,
+  "ambient_weak_probability": false,
+  "magnetic_T_traces_measured": false
+}
+{
+  "original_N": 18,
+  "m": "-1/1259712",
+  "static_Cartan_spatial_link_parameter": "1/10000000",
+  "spatial_nonI_per_slice": 8,
+  "nonzero_clover_sites_by_plane": [
+    12,
+    0,
+    12
+  ],
+  "rho_normalized_magnetic_source_norm_sq": 8.230452674896956e-17,
+  "all_three_exact_raw_marks_strict_lower": 1.1213101897780494e-23,
+  "conditional_native_weak_probability_lower": 0.014169593489690158,
+  "all_three_unnormalized_weak_over_common_Z_conditional_lower": 1.5888509565002284e-25,
+  "q_independent_marks": true,
+  "ambient_outer_integral_done": false
+}
+{
+  "actual_exterior_positive_Haar_cap_chord": "1/1000000000000000000000000000000000000000000",
+  "every_other_temporal_line_strong": true,
+  "weak_mark_div_conditional_Z_uniform_lower": "1.55e-25",
+  "ambient_mark_nonzero_not_asserted": true
+}
+{
+  "all_three_first_weak_marks_have_exact_opposite_sign": true,
+  "native_nonzero_temporal_plaquette_action_changes": 16,
+  "pure_Wilson_action_difference": 1.0239999999999795e-11,
+  "selected_link_conditional_staples_unchanged": true,
+  "same_closed_first_weak_predicate": true,
+  "negative_weak_over_Z_all_lags_upper": "-1.58885e-25",
+  "negative_exterior_cap_uniform_upper": "-1.55e-25",
+  "ambient_cancellation_not_measured": true
+}
+{
+  "native_changed_links": 24,
+  "rank_difference_upper": 288,
+  "odd_reflection_logdet_exact": true,
+  "common_unnormalized_pf_log_ratio_abs_upper": 1.2393676853334452e-06,
+  "true_signed_Wilson_plus_Pf_log_ratio_abs_upper": 1.2393779253334453e-06,
+  "center_pointwise_relative_pair_error_upper": 1.239379461392991e-06,
+  "haar_matched_caps_relative_pair_error_upper": 1.239557824391666e-06,
+  "real_same_first_weak_mask_preserved": true,
+  "bulk_unpaired_integral_measured": false
+}
