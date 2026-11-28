@@ -1,0 +1,8 @@
+set -e
+python3 -IB -W error native/check.py > replay.out
+cmp replay.out native/check.out
+python3 - <<'PY'
+from fractions import Fraction as F
+from math import factorial
+assert sum(F(15,4)**k/factorial(k) for k in range(7)) == F(2546221,65536) > 36
+PY
