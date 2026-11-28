@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
-  "snapshot_date": "2026-11-24",
-  "observed_main": "682f6360f0271a86f725d44f710d76970e974520",
+  "snapshot_date": "2026-11-28",
+  "observed_main": "1393f147044ca7e3357b55e805cbdd4beca172c6",
   "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with the complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
   "milestone_source": {
-    "commit": "b1ad828db63243a62941cc7416fe970710ffc654",
-    "branch": "codex/n1-stage41-domain-20261125",
-    "pull_request": 109,
+    "commit": "c919e83033e4d343f584de413cd333af405542db",
+    "branch": "work/168-main-only-reassessment",
+    "pull_request": 176,
     "assessment_path": "n1/milestones/assessment.json",
-    "assessment_blob": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
-    "assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b",
+    "assessment_blob": "184c620a3d10f467d6e9f5a3b8bd5a7944b8945a",
+    "assessed_main": "080e7f3fe5df9f5270023282b26617dd33681db4",
     "proof_commit": "38750b16933fdfb1198d8f589f0586d5e6f6af02"
   },
   "routes": [
@@ -198,6 +198,14 @@
       "head_sha": "b1ad828db63243a62941cc7416fe970710ffc654",
       "base_ref": "codex/n1-milestone-map-20261124",
       "role": "Separately reviewed ten-file Issue107 follow-up at science 38750b16933fdfb1198d8f589f0586d5e6f6af02 and evidence-only metadata b1ad828db63243a62941cc7416fe970710ffc654. Complete auxiliary Ward inference counterexamples and intrinsic-domain noninclusion retain their exact scopes, all 806 inherited blobs, the frozen PR108 packet, 640 prior evidence objects, 75 criteria and 225 whole route records. No new credit. Observed pre-provenance head."
+    },
+    {
+      "number": 176,
+      "title": "Re-assess ledger main-only scope at main 080e7f3 (25/26/40)",
+      "head_ref": "work/168-main-only-reassessment",
+      "head_sha": "c919e83033e4d343f584de413cd333af405542db",
+      "base_ref": "main",
+      "role": "Provenance-only Issue 168 re-assessment at c919e83033e4d343f584de413cd333af405542db: 649/650 pinned evidence commits (including all closure evidence) verified reachable from main 080e7f3fe5df9f5270023282b26617dd33681db4 with 0 blob mismatches; PR #4 guardrail retained as open_pull_request. Main-only totals advance from 20/21/0 to 25/26/40; all 75 criteria, 225 route records and headline totals 25/26/40 unchanged."
     }
   ]
 }

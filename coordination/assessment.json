@@ -9,14 +9,14 @@
     "wilson_majorana": 40
   },
   "main_only_route_scores": {
-    "native_original": 20,
-    "native_corners": 21,
-    "wilson_majorana": 0
+    "native_original": 25,
+    "native_corners": 26,
+    "wilson_majorana": 40
   },
   "headline_score": 40,
-  "main_only_headline_score": 21,
+  "main_only_headline_score": 40,
   "cross_route_coverage": 40,
-  "main_only_cross_route_coverage": 21,
+  "main_only_cross_route_coverage": 40,
   "categories": [
     {
       "id": "A",
