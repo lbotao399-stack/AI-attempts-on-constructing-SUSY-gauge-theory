@@ -1,0 +1,3 @@
+physical_intercell=1728; common_spectators=1716; used=1700
+conditional_cap_upper=0.0939036274298; measured_ball_upper=1.20765594312e-105
+same-law complement given C > 1-1e-104; 1e103 predetermined centers still cover <1/2

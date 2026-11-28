@@ -810,3 +810,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - Bridge the B08 complex pole to the actual transfer spectral head. See [packet](./b08_effective_compact_pole/README.md).
 
 - Integrate a native B08 temporal checkerboard without Gaussian substitution. See [packet](./b08_extensive_temporal_block/README.md).
+
+- C15 true large-exterior same-D antipodal-tube coverage obstruction, forces a different proof route. See [packet](./c15_native_exterior_tube_barrier/README.md).
