@@ -1,0 +1,23 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/electric_estimate",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root",
+  "human_operator": "Li Botao",
+  "input_commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+  "outcome": "accepted at bounded exact-algebra scope; no physical sign or mass tuning",
+  "sha256": {
+    "exact_electric_scalar_absorption.md": "7b59c41c28e1d477b7f394b1be78361df097eb035d5df025e21530d2f908a0f3",
+    "verify_exact_electric_scalar_absorption.py": "01ac866fdba94751538dd73adf318919e439658515a7b663ae9fdecffe1b7e11",
+    "exact_electric_scalar_absorption_checks.json": "a818dd33b905c450dd6e1286ee74ebe619212d41c8ba167eb7bbf269d6ec3bb4",
+    "reviews/electric_scalar_absorption_review.md": "994fa405615fe80f00f543d83fbe0d24ad3bb6be6092213c6a5440f6026d2d19"
+  },
+  "author_checker_replay_groups": 3,
+  "author_checker_replay_assertions": 132,
+  "independent_review_algebra_checks": 3,
+  "additional_primary_group_count": 0,
+  "reviewer_corrections_before_freeze": [
+    "Distinguish inherited beta-inverse absorption from new centered-score absorption",
+    "Preserve full kinematic intermediate transfers before contraction",
+    "Retain inverse scalar conversion of original mixing coefficient"
+  ],
+  "formal_proof_or_external_human_review": false
+}

@@ -1,0 +1,12 @@
+test_all64_leaf_subsets_sum_absolute_weights_without_parent_bonus (__main__.CurrentSupplierAccounting.test_all64_leaf_subsets_sum_absolute_weights_without_parent_bonus) ... ok
+test_both_managers_reject_repeat_supplier_and_prior_credit (__main__.CurrentSupplierAccounting.test_both_managers_reject_repeat_supplier_and_prior_credit) ... ok
+test_complete_map14_snapshot_and_prior_history_bytes_are_preserved (__main__.CurrentSupplierAccounting.test_complete_map14_snapshot_and_prior_history_bytes_are_preserved) ... ok
+test_exact_pending_or_bound_accounting_and_native_routes (__main__.CurrentSupplierAccounting.test_exact_pending_or_bound_accounting_and_native_routes) ... ok
+test_newproof_anchor_and_baseline_credit_are_exact (__main__.CurrentSupplierAccounting.test_newproof_anchor_and_baseline_credit_are_exact) ... ok
+test_only_approved_open_weights_native_counts_and_conjunction_change (__main__.CurrentSupplierAccounting.test_only_approved_open_weights_native_counts_and_conjunction_change) ... ok
+test_reject_unpublished_application_and_unsupported_score_inputs (__main__.CurrentSupplierAccounting.test_reject_unpublished_application_and_unsupported_score_inputs) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.892s
+
+OK

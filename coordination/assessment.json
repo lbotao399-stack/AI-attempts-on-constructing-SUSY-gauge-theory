@@ -1,21 +1,21 @@
 {
-  "map_version": "1.4.0",
-  "assessment_date": "2026-11-27",
+  "map_version": "1.5.0",
+  "assessment_date": "2026-11-28",
   "milestone_count": 75,
   "total_points": 100,
   "route_scores": {
     "native_original": 25,
     "native_corners": 26,
-    "wilson_majorana": 40.42
+    "wilson_majorana": 40.44
   },
   "main_only_route_scores": {
     "native_original": 20,
     "native_corners": 21,
     "wilson_majorana": 0
   },
-  "headline_score": 40.42,
+  "headline_score": 40.44,
   "main_only_headline_score": 21,
-  "cross_route_coverage": 40.42,
+  "cross_route_coverage": 40.44,
   "main_only_cross_route_coverage": 21,
   "categories": [
     {
@@ -38,9 +38,9 @@
       "scores": {
         "native_original": 1,
         "native_corners": 1,
-        "wilson_majorana": 8.42
+        "wilson_majorana": 8.44
       },
-      "atomic_gate_count": 20
+      "atomic_gate_count": 21
     },
     {
       "id": "C",
@@ -113,23 +113,23 @@
   },
   "scope": "Proof-obligation accounting under this map; no probability, duration, or fraction of known proof length is inferred.",
   "schema_version": 2,
-  "atomic_gate_count": 85,
+  "atomic_gate_count": 86,
   "atomic_status_counts": {
     "native_original": {
       "blocked": 0,
       "complete": 24,
-      "open": 36,
+      "open": 37,
       "partial": 25
     },
     "native_corners": {
       "blocked": 0,
       "complete": 25,
-      "open": 39,
+      "open": 40,
       "partial": 21
     },
     "wilson_majorana": {
       "blocked": 0,
-      "complete": 42,
+      "complete": 43,
       "open": 34,
       "partial": 9
     }
@@ -144,32 +144,29 @@
       "denominator": 1
     },
     "wilson_majorana": {
-      "numerator": 2021,
-      "denominator": 50
+      "numerator": 1011,
+      "denominator": 25
     }
   },
   "headline_score_rational": {
-    "numerator": 2021,
-    "denominator": 50
+    "numerator": 1011,
+    "denominator": 25
   },
   "assessment_state": "reviewed",
   "scoring_revision": {
-    "from_map_version": "1.3.0",
-    "to_map_version": "1.4.0",
-    "kind": "total_preserving_hundredth_unit_refinement_with_prior_evidence_recognition",
+    "from_map_version": "1.4.0",
+    "to_map_version": "1.5.0",
+    "kind": "total_preserving_shared_current_supplier_with_new_mathematical_proof",
     "date_utc": "2026-11-28",
-    "client_date": "2026-11-27",
-    "timezone": "America/Los_Angeles",
     "human_operator": "Li Botao",
-    "proposal_author": "ChatGPT, GPT-6 Astra Pro, /root/acceptance_audit",
-    "implementation_author": "ChatGPT, GPT-6 Astra Pro, /root",
-    "user_request": "continue to work until you reach 40.60. you can split this definition of score from 40.40 to 40.60 into 0.01",
-    "parent_commit": "1f014a7797c1b7c8b9208652b4343c710bf8ae8f",
-    "previous_assessment_commit": "1f014a7797c1b7c8b9208652b4343c710bf8ae8f",
-    "previous_ledger_blob": "4a0f975695c375749f5ec003b4810b16af37dee8",
-    "previous_assessment_blob": "6129dd40cc2124f3e68b995aec6caff7312fae50",
-    "previous_assessment_path": "history/map_1_3_0/assessment.json",
-    "previous_milestone_tree": "08691f09f9d764616d18457665b66746304329f2",
+    "proposal_author": "ChatGPT, GPT-6 Astra Pro, /root/scope_audit_4050",
+    "implementation_author": "ChatGPT, GPT-6 Astra Pro, /root/actual_admissibility_4050",
+    "user_request": "continue to contribute until reach 40.50",
+    "parent_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+    "previous_assessment_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+    "previous_ledger_blob": "789414e8b9e0d30e6597b959e58b0f8c9b6adaf5",
+    "previous_assessment_blob": "0c505e0d4e96fcaebb80da386a5342212f9251c2",
+    "previous_assessment_path": "history/map_1_4_0/assessment.json",
     "original_map_version": "1.0.0",
     "original_assessment_path": "history/map_1_0_0/assessment.json",
     "original_route_scores": {
@@ -183,15 +180,15 @@
         "B08.3.2",
         "B08.3.3",
         "B08.3.4",
-        "B08.3.5"
+        "B08.3.5",
+        "B08.3.6"
       ]
     },
     "preserved_original_milestones": 75,
     "preserved_original_route_records": 225,
-    "preserved_prior_part_records": 9,
-    "preserved_prior_part_route_records": 27,
-    "preserved_prior_evidence_objects": 806,
-    "atomic_gate_count": 85,
+    "preserved_prior_evidence_objects": 815,
+    "preserved_prior_assessment_updates": 39,
+    "atomic_gate_count": 86,
     "category_budgets_unchanged": true,
     "previous_route_scores_rational": {
       "native_original": {
@@ -203,8 +200,8 @@
         "denominator": 1
       },
       "wilson_majorana": {
-        "numerator": 202,
-        "denominator": 5
+        "numerator": 2021,
+        "denominator": 50
       }
     },
     "revised_accounting_baseline_rational": {
@@ -245,8 +242,8 @@
         "denominator": 1
       },
       "wilson_majorana": {
-        "numerator": 0,
-        "denominator": 1
+        "numerator": 1,
+        "denominator": 50
       }
     },
     "accounting_only_score_increment_rational": {
@@ -259,25 +256,10 @@
         "denominator": 1
       },
       "wilson_majorana": {
-        "numerator": 1,
-        "denominator": 50
+        "numerator": 0,
+        "denominator": 1
       }
     },
-    "accounting_change_reason": "Map 1.4.0 preserves the whole B08.3 one-fifth acceptance and all earlier credit. Two separately reviewed actual-model theorems already present at the input now receive one hundredth each: complete common-zero/pole geometry and complete real electric/magnetic response strictness. This is an authorized accounting-only recognition of 1/50, from frozen map 1.3.0 Wilson 202/5=40.40 to same-evidence map 1.4.0 Wilson 2021/50=40.42. The new mathematical score increment is 0. The remaining 5/100+5/100+8/100=9/50 require actual paired physical signs and admissible tuning or a complete alternative original proof. B08.3 and original B08 remain incomplete. Native 25/26 are unchanged; general theta is unassessed. The requested 40.60 is not established.",
-    "review_status": "accepted",
-    "review_evidence": [
-      {
-        "source": "33ccfa53546e17686c81176be135f445759b14af:n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/refinement/scientific_scope_review.md",
-        "sections": "Complete stated scope, proof and review boundary",
-        "scope": "Distinct review of the unchanged-parent conjunction, common-family requirement, exact old-evidence application and no duplicate B08.1/B08.2 credit. Accepts only two earlier actual-model theorems."
-      },
-      {
-        "source": "33ccfa53546e17686c81176be135f445759b14af:n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/integration/implementation_design_review.md",
-        "sections": "Complete stated scope, proof and review boundary",
-        "scope": "Distinct static review of the absolute child weights, accounting-only anchor, retained original records and publication plan. Actual candidate execution and tree verification are recorded separately."
-      }
-    ],
-    "accepted_revision_commit": "33ccfa53546e17686c81176be135f445759b14af",
     "baseline_completed_route_atoms": [
       "native_corners:A01",
       "native_corners:A02",
@@ -371,8 +353,36 @@
       "wilson_majorana:E05",
       "wilson_majorana:E06"
     ],
-    "reassessed_proof_commit": "1f014a7797c1b7c8b9208652b4343c710bf8ae8f",
-    "publication_condition": "The branch is published only after a distinct actual-output preservation audit, exact source-tree verification and non-forced expected-head update."
+    "review_status": "accepted",
+    "review_evidence": [
+      {
+        "source": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce:n1/research/cliff40_20261126/15/b08_complete_current_20261128/refinement/actual_current_supplier_scope_audit.md",
+        "sections": "Complete displayed theorem, acceptance and scope",
+        "scope": "Separate application of the final complete-current theorem to the proposed single supplier, retaining the full original tuning and admissibility requirements."
+      },
+      {
+        "source": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce:n1/research/cliff40_20261126/15/b08_complete_current_20261128/reviews/criterion/distinct_current_supplier_criterion_review.md",
+        "sections": "Complete displayed theorem, acceptance and scope",
+        "scope": "Distinct review of the exact supplier criterion, single-award boundary, unchanged parent clauses and total-preserving budget."
+      },
+      {
+        "source": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce:n1/research/cliff40_20261126/15/b08_current_refinement_20261128/reviews/distinct_refinement_implementation_design_review.md",
+        "sections": "Complete frozen design and preservation review",
+        "scope": "Distinct static implementation/preservation review of the final frozen candidate and32 required tests; actual bound output is reviewed separately."
+      },
+      {
+        "source": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce:n1/research/cliff40_20261126/15/b08_complete_current_20261128/concurrent_integration/criterion_review/distinct_concurrent_supplier_scope_addendum.md",
+        "sections": "Complete distinct concurrent supplier scope addendum",
+        "scope": "Distinct concurrent supplier scope addendum: both independently reviewed proof packets establish the same single B08.3.6 supplier, with exact one-award recognition and unchanged actual signs and admissibility; no duplicate credit."
+      }
+    ],
+    "accounting_change_reason": "Map1.5.0 preserves the full original B08.3 acceptance and one-fifth budget. The already complete 1/100+1/100 leaves keep their prior credit; the unfinished sign budgets become4/100 each and the whole admissibility or controlled-residual remainder remains8/100. One separately reviewed new complete-current normalization and local-transport theorem earns the shared2/100 supplier. Old evidence alone remains2021/50=40.42; accounting increment0; new mathematical increment1/50; candidate Wilson1011/25=40.44. Native25/26 and all earlier histories remain. Actual signs, tuning and the requested40.50 remain unproved; general theta is unassessed.",
+    "publication_condition": "Publish only after separate scientific, criterion and actual-output implementation review; the coordination copy must bind a real later commit containing the exact generated assessment.",
+    "criterion_proposal_sha256": "5451b242455aaabb6ce2278a15c2073754656f4fc0e49ee70558b3b4820c37c8",
+    "accepted_proof_commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+    "accepted_proof_route_atoms": [
+      "wilson_majorana:B08.3.6"
+    ]
   },
   "refined_milestones": {
     "B08": {
@@ -386,7 +396,7 @@
       "route_credit": {
         "native_original": 0,
         "native_corners": 0,
-        "wilson_majorana": 0.42
+        "wilson_majorana": 0.44
       },
       "route_credit_rational": {
         "native_original": {
@@ -398,8 +408,8 @@
           "denominator": 1
         },
         "wilson_majorana": {
-          "numerator": 21,
-          "denominator": 50
+          "numerator": 11,
+          "denominator": 25
         }
       },
       "part_route_statuses": {
@@ -474,6 +484,11 @@
           "native_original": "open",
           "native_corners": "open",
           "wilson_majorana": "open"
+        },
+        "B08.3.6": {
+          "native_original": "open",
+          "native_corners": "open",
+          "wilson_majorana": "complete"
         },
         "B08.4": {
           "native_original": "open",
@@ -587,7 +602,7 @@
           "route_credit": {
             "native_original": 0,
             "native_corners": 0,
-            "wilson_majorana": 0.02
+            "wilson_majorana": 0.04
           },
           "route_credit_rational": {
             "native_original": {
@@ -600,7 +615,7 @@
             },
             "wilson_majorana": {
               "numerator": 1,
-              "denominator": 50
+              "denominator": 25
             }
           },
           "part_route_statuses": {
@@ -628,6 +643,11 @@
               "native_original": "open",
               "native_corners": "open",
               "wilson_majorana": "open"
+            },
+            "B08.3.6": {
+              "native_original": "open",
+              "native_corners": "open",
+              "wilson_majorana": "complete"
             }
           }
         }

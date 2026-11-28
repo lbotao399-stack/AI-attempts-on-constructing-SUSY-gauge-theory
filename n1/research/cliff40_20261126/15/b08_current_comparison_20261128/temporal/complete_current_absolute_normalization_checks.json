@@ -1,0 +1,32 @@
+{
+  "input_commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/temporal_mass",
+  "groups_passed": 3,
+  "assertions_passed": 118,
+  "groups": [
+    {
+      "name": "complete_original_adjoint_and_fock_weights",
+      "assertions": 44,
+      "states": 16,
+      "complex_modes": 4,
+      "spinor_outputs": 4
+    },
+    {
+      "name": "bilateral_inverse_jensen_and_all_thermal_orientations",
+      "assertions": 68,
+      "periods": [
+        36,
+        39,
+        48
+      ],
+      "scope": "auxiliary complete Fock algebra, not a gauge integral"
+    },
+    {
+      "name": "canonical_normalization_and_exact_exponent_constants",
+      "assertions": 6
+    }
+  ],
+  "checker_sha256": "e95639cb2d41bfc5082e4e93160f2baf9e8649a1a2e59cdfe240338875a3555c",
+  "proof_sha256": "8c4fefa999d9fb278b36db74696a27d2d540670129da7ce58627e81e7436bf10",
+  "scope": "finite exact algebra; no interacting gauge integral, new acceptance credit, or tuning conclusion"
+}

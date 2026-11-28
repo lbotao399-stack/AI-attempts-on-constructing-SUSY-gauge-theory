@@ -1,0 +1,89 @@
+{
+  "decision": "accepted_at_bounded_complete_Fock_scope",
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/acceptance_audit",
+  "author": "ChatGPT GPT-6 Astra Pro /root/electric_estimate",
+  "human_operator": "Li Botao",
+  "input_commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+  "input_tree": "781e05dd098babcc5599213b15c6576e99eb408c",
+  "reviewed_files": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/electric/complete_connection_mass_response.md",
+      "sha256": "cbe2a09132a6be7b1622dc9cf7930f21dabde2b3af6e86696fb1d80c3545542e",
+      "git_blob_sha": "af7758ece6c9f1eb4adb732bcd5365e9c8e85282",
+      "bytes": 12875
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/electric/verify_complete_connection_mass_response.py",
+      "sha256": "550f27f4bb8984173408fbfabd44230e6daa0dddb7806450d63d87cf83d639f6",
+      "git_blob_sha": "93317da2baf152195f98fd8970008e40b4fd9661",
+      "bytes": 7276
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/electric/complete_connection_mass_response_checks.json",
+      "sha256": "3362758073647fe6da6f88df2b81ceff60a81eccdc750da3a693418443aabdb3",
+      "git_blob_sha": "80268a3207a13a1c1373e300af1a7bb8c5292cdd",
+      "bytes": 1080
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/reviews/connection_mass_response_review.md",
+      "sha256": "694803d327b9f954f6f7ea3cb5b6519802b00d7fd5494a44eabc66ad84f3a6ae",
+      "git_blob_sha": "72958e4121f1d9e0f1a2b273b60637f433a5293e",
+      "bytes": 7413
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/reviews/independent_connection_mass_algebra.py",
+      "sha256": "ac60c1f50a23955f4126c77aef84150f644581a62fdb7e1658984706b9dd9a51",
+      "git_blob_sha": "e7006a1e99fa3092a3f3449ec476f26d591cd6df",
+      "bytes": 5880
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/reviews/independent_connection_mass_algebra.json",
+      "sha256": "abf2af849f974a50096e294e16f53b63739f4ddd11e9bdfddd458fdbd90af770",
+      "git_blob_sha": "aec7cf2c98a001b183e08db2297c615db95b679e",
+      "bytes": 744
+    }
+  ],
+  "imported_sources": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/source_transfer_theorem.md",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+      "git_blob_sha": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "bytes": 23939,
+      "exact_input_tree_match": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/response/polynomial_full_current_response.md",
+      "sha256": "acd1864c37695048a1fb5bde78cb8810b98f31a8a1c46aa3d080da81a05feb60",
+      "git_blob_sha": "30eacc3a0a63b289689f6081e673376358205ea8",
+      "bytes": 25730,
+      "exact_input_tree_match": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/connection/concurrent_complete_fermion_connection_bound.md",
+      "sha256": "39f5faca227c016530072a1ab02f39784387b5583a7352d0b9e4d7e3cd695a46",
+      "git_blob_sha": "b7e7c968cc452a532f16d1cd9d17a63f1cb0ea88",
+      "bytes": 16391,
+      "exact_input_tree_match": true
+    }
+  ],
+  "author_replay": {
+    "exit_code": 0,
+    "primary_groups": 4,
+    "internal_exact_assertions": 62,
+    "counted_again": false
+  },
+  "independent_algebra": {
+    "exit_code": 0,
+    "complete_fock_states": 4,
+    "complete_linear_operators": 4,
+    "primary_groups_added": 0
+  },
+  "excluded_claims": [
+    "full source-relative differential or electric norm",
+    "actual physical numerator signs",
+    "admissible tuned masses",
+    "original N-scaled mass residual",
+    "new scientific completion credit"
+  ],
+  "review_type": "distinct internal AI analytic review; not external human refereeing or formal proof certification"
+}

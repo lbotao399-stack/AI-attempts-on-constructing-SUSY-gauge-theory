@@ -1,0 +1,32 @@
+{
+  "human_operator": "Li Botao",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/electric_estimate",
+  "input_commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+  "claims": [
+    "complete all-mode connection mass derivative bounded by125694",
+    "both coherent full linear-plus-cubic product mass derivatives bounded by140000 per row",
+    "complete electric middle-operator graph estimate with coefficients3564 sqrt2 and3660000"
+  ],
+  "primary_checker_command": "python -B verify_complete_connection_mass_response.py",
+  "primary_groups": 4,
+  "internal_exact_assertions": 62,
+  "graph_corollary_additional_primary_groups": 0,
+  "source_input_tree_matches": 3,
+  "limitations": [
+    "no current-normalized long-time comparison",
+    "no physical numerator sign",
+    "no tuned or regular residual mass",
+    "no full interacting gauge integral"
+  ],
+  "score_change": 0,
+  "sha256": {
+    "WORK_PACKET.md": "4d8f9e7f08ca12154903f3cb9351e6d47c059476128e34ca3aac8c1214d668e7",
+    "complete_connection_mass_response.md": "cbe2a09132a6be7b1622dc9cf7930f21dabde2b3af6e86696fb1d80c3545542e",
+    "verify_complete_connection_mass_response.py": "550f27f4bb8984173408fbfabd44230e6daa0dddb7806450d63d87cf83d639f6",
+    "complete_connection_mass_response_checks.json": "3362758073647fe6da6f88df2b81ceff60a81eccdc750da3a693418443aabdb3",
+    "complete_electric_mass_graph_bound.md": "b09e258a9d005f8b32fc42a61387bf8ae1fb2a699fb3ab04e7dfe757c2f6080c",
+    "graph_corollary_author_receipt.json": "2ce1c9309c6bb53a8c3252167b49ee78142e5d283cbc058c87a4d407c3df1cd7",
+    "source_registry.json": "55a471363170e39aa98c4c0dd8a4e4d9a7c2c4b11391a8052858b120ff26ca56",
+    "first_verifier_failure.json": "c6209f3f5fe8dd5492c628b58cc79eb9db0deac5020fdf3bbdfcc0b7cef3edb2"
+  }
+}

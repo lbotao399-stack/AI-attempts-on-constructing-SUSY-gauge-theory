@@ -1,0 +1,255 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/acceptance_audit",
+  "actual_accounting_commit": "80ba80251af119744882c3d0d9b95518dbade0b6",
+  "canonical_ledger_blob": "907edb7ca9bf348b5ca547bb87503470527a657d",
+  "canonical_ledger_sha256": "fd8d4af58a233870fd3957636a801ab80639591d13c56aea4213d31c8b14297e",
+  "map_version": "1.5.0",
+  "decision": "No additional existing whole leaf is completed by the present bounded calculations.",
+  "closest_original_nonsign_target": "B08.3.5",
+  "new_criteria_or_subdivision": false,
+  "new_credit": "0",
+  "incomplete_record_ids_in_original_ledger": [
+    "B08",
+    "B08.3",
+    "B08.3.3",
+    "B08.3.4",
+    "B08.3.5",
+    "B08.4",
+    "B08.5",
+    "B09",
+    "C14",
+    "C15",
+    "C16",
+    "C17",
+    "C18",
+    "D01",
+    "D02",
+    "D03",
+    "D04",
+    "D05",
+    "D06",
+    "D07",
+    "D08",
+    "D09",
+    "D10",
+    "D11",
+    "D12",
+    "E07",
+    "E08",
+    "E09",
+    "E10",
+    "E11",
+    "E12",
+    "E13",
+    "E14",
+    "E15",
+    "E16",
+    "F01",
+    "F02",
+    "F03",
+    "F04",
+    "F05",
+    "F06",
+    "F07",
+    "F08",
+    "F09",
+    "F10"
+  ],
+  "nearby_original_criteria": [
+    {
+      "id": "B08.3.5",
+      "title": "Admissible actual tuning and every remaining physical existence quantifier",
+      "wilson_status": "open",
+      "exact_original_acceptance": [
+        "Supply every remaining unchanged original B08.3 clause on the same complete physical family. Construct actual masses at every required regulator and the specified physical coupling, inside verified parameter domains, with either exact original physical mass zero or quantified residuals whose product with N tends to zero on the required Wilson sequence.",
+        "If using B08.3.3-B08.3.4, use the actual complete real continuous numerator to obtain its zeros and prove that a chosen zero is admissible for the original quotient, or produce nearby regular residual witnesses with the required physical limiting rate. A common numerator/denominator zero is not an admissible root. A theorem about an empty or only hypothetical critical zero set does not complete this child.",
+        "Provide all existence and response estimates actually used by the chosen construction, at the same actual coupling. If a fixed physical output coupling is prescribed, establish simultaneous mass/coupling solvability. Preserve all original source, defect, normalization and physical-unit terms. A named auxiliary coordinate root is insufficient without its proved exact physical relation.",
+        "For a residual construction, retain the full limiting quantifiers: for every positive physical precision, all sufficiently large required cutoffs admit a regular mass with smaller N-scaled mass, together with the actual choices or effective selection data the chosen construction needs. No prescribed stronger rate, uniqueness, nonzero tuning slope, uniformly bounded mixing, physical gap or exact root at every cutoff is added.",
+        "Uniform compatibility of the chosen masses as an interacting trajectory, and their full critical locality/source identification, remain B08.4 and B08.5. They are neither silently required here nor discharged by this child.",
+        "A separately reviewed proof of every unchanged original B08.3 acceptance, scope and route-specific clause discharges this child directly. This includes a complete controlled-residual construction without endpoint signs, exact roots, uniqueness, an electric/magnetic comparison or the particular source arguments described here. No new restriction is placed on a proved equivalent physical mass prescription."
+      ],
+      "exact_wilson_route_acceptance": [
+        "Apply every displayed child clause to the original full Wilson Ward condition and complete normalized source functional; retain the spatially periodic and temporally antiperiodic Majorana law, all clover leaves and both independent histories for products of integrated amplitudes.",
+        "A separately reviewed proof of every unchanged original B08.3 acceptance, scope and route-specific clause discharges this child directly. This includes a complete controlled-residual construction without endpoint signs, exact roots, uniqueness, an electric/magnetic comparison or the particular source arguments described here. No new restriction is placed on a proved equivalent physical mass prescription."
+      ],
+      "exact_recorded_remaining_condition": "The actual same-family masses or sufficient residual witnesses and their required quantifiers remain missing. A complete alternative original proof is fully admissible.",
+      "present_packet_completes_whole_criterion": false,
+      "scope_reason": "No actual admissible regular masses or quantified N-scaled residual witnesses have been constructed."
+    },
+    {
+      "id": "B08.4",
+      "title": "Compatible interacting bare trajectory and additive tuning",
+      "wilson_status": "open",
+      "exact_original_acceptance": [
+        "Select the mass and coupling choices, including any controlled tuning residuals from part 3, as one compatible interacting bare trajectory over the cutoffs and physical scales of the stated construction, with the quantitative additive tuning and uniformity needed by original B08.",
+        "Keep the selected parameters inside the admissible parameter domains used in the mass argument. Establish compatibility and the original physical soft-mass limit for this same family; unrelated solutions at separate regulators do not suffice.",
+        "A direct trajectory construction is allowed. This part does not add full C14/C15 ultraviolet closure, a mandatory renormalization-map implementation, an infinite-volume theorem or a mass-gap theorem."
+      ],
+      "exact_wilson_route_acceptance": [
+        "Prove a single compatible Wilson bare trajectory with the required additive mass counterterm control and N times the original physical Ward mass tending to zero on the stated running-coupling/cutoff sequence. The controlled residual option in part 3 remains admissible; exact roots are a sufficient method.",
+        "Any backward or joint blocking argument must retain its complete physical action and source dependence. A direct proof meeting the same trajectory statement is equally admissible."
+      ],
+      "exact_recorded_remaining_condition": "No compatible full interacting critical bare trajectory on the prescribed cutoff sequence has been proved with the required additive tuning and common parameter domain.",
+      "present_packet_completes_whole_criterion": false,
+      "scope_reason": "No same-family interacting mass trajectory or additive tuning estimate follows from the bounded source response."
+    },
+    {
+      "id": "B08.5",
+      "title": "Critical locality/source domain and physical soft-mass identification",
+      "wilson_status": "partial",
+      "exact_original_acceptance": [
+        "Prove that the actual critical trajectory remains in the locality and complete physical-source domain needed by its interacting construction, with the normalization, contacts and uniformities used there.",
+        "Identify the declared physical zero-soft-mass condition with the soft-gluino-mass coefficient of the complete renormalized local output, including all induced higher-fermion terms and the original conversion to physical units.",
+        "Retain the route-specific native axial-symmetry clause and the Wilson additive-tuning/source-domain clause of original B08. Bare mass zero, a free pole or an unrelated conditional source norm does not close this part."
+      ],
+      "exact_wilson_route_acceptance": [
+        "Keep the actual tuned Wilson trajectory within the locality and full physical-source domain used by the construction, including negative bare masses when required.",
+        "Prove the original physical Ward prescription identifies zero renormalized soft mass in the full local output with every induced higher-fermion term and the physical N normalization retained."
+      ],
+      "exact_recorded_remaining_condition": "Actual full source/locality control on the shifted trajectory and physical identification of the complete renormalized soft-mass coefficient are not supplied by the finite source or normalized-kernel estimates.",
+      "present_packet_completes_whole_criterion": false,
+      "scope_reason": "No actual critical trajectory is proved to lie in a complete source/locality domain, and no full renormalized soft-mass coefficient is identified."
+    },
+    {
+      "id": "B09",
+      "title": "A common admissible trajectory for chirality, positivity and source control",
+      "wilson_status": "open",
+      "exact_original_acceptance": [
+        "Prove the massless/coupling trajectory simultaneously satisfies the actual locality, source, positivity or asymptotic positivity, and quantum chiral-identity hypotheses used downstream.",
+        "Track the chosen finite-volume, infinite-volume, antiperiodic thermal and periodic parity-trace prescriptions explicitly. Establish the boundary/limit prescription actually used for the declared whole-space target; nonvanishing of a periodic supertrace is not required.",
+        "For a native positive comparison, show its error stays small after the physical source rescalings and mass endpoint needed by the target theory."
+      ],
+      "exact_wilson_route_acceptance": [],
+      "exact_recorded_remaining_condition": "No common physical critical family with this conjunction is established on any route.",
+      "present_packet_completes_whole_criterion": false,
+      "scope_reason": "The required common critical trajectory and conjunction of physical source, positivity and chiral-identity domains remain unproved."
+    },
+    {
+      "id": "C14",
+      "title": "Control the retained massless source sectors under the full gauge law",
+      "wilson_status": "partial",
+      "exact_original_acceptance": [
+        "Prove the physical-resolution infrared/source integrability estimate actually needed for the chosen observables and blocking norm.",
+        "Retain near-zero quartets and topological saturation; use weighted source coefficients or a valid low-moment/resolvent criterion.",
+        "For the chiral-pair route, control the near-zero expectation ratio and separated profile factor, or replace that route by another proved normalization mechanism."
+      ],
+      "exact_wilson_route_acceptance": [],
+      "exact_recorded_remaining_condition": "Prove the physical normalized source and composite estimates on a mass domain containing the interacting critical trajectory; control any absolute-to-signed partition ratio or replace that comparison by a valid same-measure mechanism.",
+      "present_packet_completes_whole_criterion": false,
+      "scope_reason": "The packet controls a specified complete current and absolute local response; it does not supply physical-resolution normalized source/composite integrability on a domain containing the actual critical trajectory."
+    },
+    {
+      "id": "C15",
+      "title": "Close one complete quantitative physical blocking step",
+      "wilson_status": "open",
+      "exact_original_acceptance": [
+        "Combine small-field integration, its complement, massless source control, and operator extraction into one theorem for the same actual regulator.",
+        "Show that every output parameter and interaction satisfies the stated next-step input hypotheses with explicit constants.",
+        "Preserve the declared source normalization, gauge covariance, and axial/breaking law under the same step."
+      ],
+      "exact_wilson_route_acceptance": [],
+      "exact_recorded_remaining_condition": "Combine the proved C11/C12/C13 components with C14 critical physical-source normalization in the same actual Wilson step, then verify every output parameter, full interaction envelope, source weight and next-input radius.",
+      "present_packet_completes_whole_criterion": false,
+      "scope_reason": "The packet does not prove one complete actual blocking step or verify every next-step parameter, full interaction and source hypothesis."
+    },
+    {
+      "id": "C18",
+      "title": "Control vacuum normalization and normalized source ratios along the induction",
+      "wilson_status": "open",
+      "exact_original_acceptance": [
+        "Extract the extensive vacuum contribution and bound the remaining normalization in the same scale induction.",
+        "Show that normalized retained source functionals inherit the stated uniform bounds after all gauge and fermion integrations.",
+        "Prevent an uncontrolled exponential-in-volume numerator/denominator loss from re-entering physical observables."
+      ],
+      "exact_wilson_route_acceptance": [],
+      "exact_recorded_remaining_condition": "Existing partition and local-sector estimates are valuable inputs but do not by themselves yield normalized continuum source control.",
+      "present_packet_completes_whole_criterion": false,
+      "scope_reason": "A specified current lower bound and one local normalized moment do not give complete normalized retained-source bounds along the same scale induction; the new absolute lower bound retains exponential volume cost."
+    },
+    {
+      "id": "D09",
+      "title": "Physical local operators, locality and energy-controlled domains",
+      "wilson_status": "open",
+      "exact_original_acceptance": [
+        "Realize the generating renormalized physical fields as closable operator-valued distributions on a specified dense domain of the reconstructed Hilbert space.",
+        "Prove graded spacelike commutativity, the required energy bounds, and the operator-domain regularity needed for the later supercurrent and charge integrals.",
+        "State separately any electric-observable normality or unbounded-generator estimates; bounded link-function compactness alone does not supply them."
+      ],
+      "exact_wilson_route_acceptance": [],
+      "exact_recorded_remaining_condition": "No continuum local operator-domain theorem follows from the existing bounded fixed-spacing algebra.",
+      "present_packet_completes_whole_criterion": false,
+      "scope_reason": "The lattice graph estimate does not construct renormalized continuum operator-valued distributions, their reconstructed dense domains, locality or continuum energy bounds."
+    },
+    {
+      "id": "E07",
+      "title": "Control every source-weighted regulator defect in the physical current limit",
+      "wilson_status": "open",
+      "exact_original_acceptance": [
+        "Bound the physically normalized sum of admissibility-collar source terms, including all coupling factors and growing support sums, by an explicit quantity tending to zero, or prove their required signed cancellation.",
+        "Control the reconstruction-versus-continuum variation against the source-weighted low-energy modes; a small volume fraction of rough boxes is insufficient without an eigenfunction-weight bound.",
+        "Control the derivative of the extra gauge-action terms relative to the continuum curvature force in the same normalized source functional.",
+        "Control the differentiated fermion minors and backreaction in the complete defect. For an alternative regulator, enumerate and control its corresponding actual defects instead of silently declaring these absent."
+      ],
+      "exact_wilson_route_acceptance": [],
+      "exact_recorded_remaining_condition": "The existing collar factor is small relative to an uncontrolled spectral majorant. Smooth/static background agreement does not control the dynamical integral.",
+      "present_packet_completes_whole_criterion": false,
+      "scope_reason": "The full physically normalized defect is not bounded by a vanishing quantity; differentiated density, score, and other ordered defect terms still require actual-current comparison."
+    },
+    {
+      "id": "E09",
+      "title": "Construct and normalize the renormalized supercurrent distribution",
+      "wilson_status": "open",
+      "exact_original_acceptance": [
+        "Specify a common mixing/normalization prescription for the current and prove convergence of all its smeared correlations with the declared physical observable algebra.",
+        "Fix its overall normalization by a physical transformation identity, including allowed improvement terms, rather than a vacuum energy subtraction.",
+        "Prove that the local prescription is independent of which spectator was used to determine its coefficients."
+      ],
+      "exact_wilson_route_acceptance": [],
+      "exact_recorded_remaining_condition": "A finite-spacing bounded source operator is not a physically rescaled continuum current.",
+      "present_packet_completes_whole_criterion": false,
+      "scope_reason": "There is no convergence theorem for every physically smeared supercurrent correlation or spectator-independent physical normalization."
+    },
+    {
+      "id": "E10",
+      "title": "Prove renormalized gauge and gluino equations of motion with their source contacts",
+      "wilson_status": "partial",
+      "exact_original_acceptance": [
+        "Prove the renormalized Schwinger-Dyson identities for the gauge and Majorana fields in the same continuum source functional.",
+        "Identify every contact term when these equations are inserted beside an arbitrary physical composite observable.",
+        "Show that replacing an equation-of-motion term in the current-channel classification produces only those prescribed contacts."
+      ],
+      "exact_wilson_route_acceptance": [],
+      "exact_recorded_remaining_condition": "Classical equations of motion cannot be substituted inside a renormalized quantum product without this contact theorem.",
+      "present_packet_completes_whole_criterion": false,
+      "scope_reason": "Exact lattice Ward-algebra realization and a Gaussian connection response do not prove renormalized continuum Schwinger-Dyson identities with every composite contact."
+    },
+    {
+      "id": "E12",
+      "title": "Fix all single-supercurrent transformation contacts",
+      "wilson_status": "partial",
+      "exact_original_acceptance": [
+        "Determine the local contact distribution when a renormalized supercurrent collides with each generator of the physical observable algebra and its allowed composite products.",
+        "Show that the resulting operation is the intended full supersymmetry transformation, with exact coefficients, fermionic signs, and operator mixing.",
+        "Retain improvement/contact-scheme freedom explicitly and prove that it preserves the already fixed physical transformation normalization."
+      ],
+      "exact_wilson_route_acceptance": [],
+      "exact_recorded_remaining_condition": "The numerical contact coefficient for one vacuum pairing is not the normalization of every supersymmetry transformation.",
+      "present_packet_completes_whole_criterion": false,
+      "scope_reason": "The packet does not determine every renormalized supercurrent collision contact or its full supersymmetry action."
+    },
+    {
+      "id": "F04",
+      "title": "Closability and Majorana adjoint relations",
+      "wilson_status": "open",
+      "exact_original_acceptance": [
+        "Show every charge and conjugate charge is densely defined and closable, and prove the physical adjoint relation between the two spinor chiralities.",
+        "Identify domains of the closed operators and do not infer an adjoint relation solely from formal Euclidean Grassmann conjugation."
+      ],
+      "exact_wilson_route_acceptance": [],
+      "exact_recorded_remaining_condition": "There are no constructed physical charge operators whose adjoints can yet be controlled.",
+      "present_packet_completes_whole_criterion": false,
+      "scope_reason": "The packet does not construct physical continuum charges, their dense closed domains or physical adjoints."
+    }
+  ],
+  "scope": "Exact acceptance excerpts from the published canonical ledger plus bounded application audit; no new mathematical theorem or test count."
+}

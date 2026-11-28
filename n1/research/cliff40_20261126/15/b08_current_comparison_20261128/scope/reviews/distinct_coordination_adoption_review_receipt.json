@@ -1,0 +1,22 @@
+{
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/temporal_mass",
+  "review_scope": "Actual second-phase coordination outputs and historical preservation",
+  "files": [
+    {
+      "path": "distinct_coordination_adoption_review.md",
+      "sha256": "4c65df35a607e8cf4de19029b0d6ef75bf8273641bd3fb00913046a6e84e8df9",
+      "git_blob": "937930e26351f8371c9a4e95b6ff2d5f80f43287"
+    },
+    {
+      "path": "coordination_adoption_preservation_receipt.json",
+      "sha256": "91591ab3425456268bbf372e153455a1a77b0fe6a004fea2532404e5cbcbd56b",
+      "git_blob": "cd16a45f9bc5f97d59a5a91f509517044fbea0c9"
+    },
+    {
+      "path": "verify_coordination_adoption.py",
+      "sha256": "b10fc9a86504580c8af43ac845aadf5c5509820d87c95434fb3dcb67bf3aea77",
+      "git_blob": "db57ed57e249c18f451beb97044cc6324feab734"
+    }
+  ]
+}

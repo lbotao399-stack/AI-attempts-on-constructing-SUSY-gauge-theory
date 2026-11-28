@@ -1,0 +1,9 @@
+{
+  "first_execution": {
+    "result": "failed",
+    "assertion": 118,
+    "cause": "SymPy structural equality did not identify the two algebraically identical convexity second-derivative expressions.",
+    "correction": "Subtract the two expressions and simplify before exact equality to zero. No mathematical inequality or accepted result changed."
+  },
+  "scope": "Preserved finite checker development failure; final execution is recorded separately."
+}

@@ -1,0 +1,61 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/temporal_mass",
+  "input_commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+  "decision": "accepted_at_stated_scope",
+  "review_type": "distinct internal AI analytic review and isolated author-checker replay",
+  "files": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/temporal/complete_current_absolute_normalization.md",
+      "sha256": "8c4fefa999d9fb278b36db74696a27d2d540670129da7ce58627e81e7436bf10"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/temporal/verify_complete_current_absolute_normalization.py",
+      "sha256": "e95639cb2d41bfc5082e4e93160f2baf9e8649a1a2e59cdfe240338875a3555c"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/temporal/complete_current_absolute_normalization_checks.json",
+      "sha256": "763971a7ff48c36922c4767f1fdda60e0a94f111a0825c67f80242a40d5d3b3a"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/temporal/verification_history.json",
+      "sha256": "8f2e9309fac33fe477d8814d823d99851bc402e5ddc6e27691881b20d14580ee"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/reviews/complete_current_absolute_normalization_review.md",
+      "sha256": "76efb132d4f8526379e73c49e530a402fd3b1adb0943a25e120b0689bfb2f206"
+    }
+  ],
+  "sources": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/integrated/complete_current_short_time_lower_bound.md",
+      "git_blob_sha": "4512df67272327851a26cf643faaedea4158a4e0",
+      "sha256": "31c10f08c89bc44994d7b432a8258701414461ebb832a3abc5acd49afec59153"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_signal_20261128/source_norm/actual_source_relative_boundary.md",
+      "git_blob_sha": "581a54c6862332bd73c9f1849ca862529f1813e8",
+      "sha256": "8b9cb8d3731edbb29b539fccea91ffad3ca5b0fdd1dad94ba0d7cd6262b4d551"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/physical_current_discrete_wronskian.md",
+      "git_blob_sha": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/normalization/actual_current_logarithmic_normalization.md",
+      "git_blob_sha": "6ddfebdf8bf9503cf610cc08bca8af00546bdbca",
+      "sha256": "1fec807efe643cbd79644f564f2e6354aa1089f536d3b9082c19aa7e597f38cc"
+    }
+  ],
+  "primary_groups_replayed": 3,
+  "primary_assertions_replayed": 118,
+  "additional_primary_groups": 0,
+  "additional_credit": "0",
+  "open_obligations": [
+    "actual integrated numerator signs",
+    "actual determinant nonvanishing at admissible tuned masses",
+    "all-quantifier tuned mass sequence"
+  ],
+  "interacting_N36_integral_executed": false
+}

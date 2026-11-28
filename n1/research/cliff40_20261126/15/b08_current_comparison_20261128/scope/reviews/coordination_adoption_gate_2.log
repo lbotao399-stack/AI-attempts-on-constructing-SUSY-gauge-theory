@@ -1,0 +1,1 @@
+{"valid": true, "milestones": 75, "total_points": 100, "route_scores": {"native_original": 25, "native_corners": 26, "wilson_majorana": 40.44}, "main_only_route_scores": {"native_original": 20, "native_corners": 21, "wilson_majorana": 0}, "headline": 40.44, "cross_route_coverage": 40.44, "atomic_gates": 86, "assessment_state": "reviewed"}

@@ -1,0 +1,12 @@
+test_all_32_scientific_leaf_subsets_and_no_parent_double_credit (__main__.TuningRefinementAccounting.test_all_32_scientific_leaf_subsets_and_no_parent_double_credit) ... ok
+test_every_original_record_and_prior_credit_is_preserved (__main__.TuningRefinementAccounting.test_every_original_record_and_prior_credit_is_preserved) ... ok
+test_exact_old_evidence_baseline_and_accounting_only_delta (__main__.TuningRefinementAccounting.test_exact_old_evidence_baseline_and_accounting_only_delta) ... ok
+test_four_historical_archives_and_prior_rendering_are_preserved (__main__.TuningRefinementAccounting.test_four_historical_archives_and_prior_rendering_are_preserved) ... ok
+test_reject_accounting_as_new_proof_and_inconsistent_baseline (__main__.TuningRefinementAccounting.test_reject_accounting_as_new_proof_and_inconsistent_baseline) ... ok
+test_reject_repeat_credit_in_both_ledger_and_copied_snapshot (__main__.TuningRefinementAccounting.test_reject_repeat_credit_in_both_ledger_and_copied_snapshot) ... ok
+test_reject_wrong_divisor_dual_anchor_and_missing_anchor (__main__.TuningRefinementAccounting.test_reject_wrong_divisor_dual_anchor_and_missing_anchor) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.675s
+
+OK

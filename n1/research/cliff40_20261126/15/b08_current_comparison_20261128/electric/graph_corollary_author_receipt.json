@@ -1,0 +1,8 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/electric_estimate",
+  "proof_sha256": "b09e258a9d005f8b32fc42a61387bf8ae1fb2a699fb3ab04e7dfe757c2f6080c",
+  "inherited_proof_sha256": "cbe2a09132a6be7b1622dc9cf7930f21dabde2b3af6e86696fb1d80c3545542e",
+  "arithmetic_checks": 3,
+  "additional_primary_scientific_group_count": 0,
+  "scope": "exact additive graph-norm corollary; no physical current-normalized comparison"
+}

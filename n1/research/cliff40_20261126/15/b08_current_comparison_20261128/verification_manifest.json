@@ -1,0 +1,317 @@
+{
+  "human_operator": "Li Botao",
+  "actual_ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "scientific_input_commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+  "actual_accounting_commit": "80ba80251af119744882c3d0d9b95518dbade0b6",
+  "canonical_wilson_score": "1011/25",
+  "new_mathematical_credit": "0",
+  "previously_published_supplier_recognized_once": "1/50",
+  "primary_scientific_groups": 10,
+  "primary_exact_assertions": 312,
+  "bookkeeping_regression_tests": 32,
+  "review_replays_add_primary_count": false,
+  "full_interacting_N36_integral_executed": false,
+  "hosted_final_commit_validation": "Not asserted by this prepublication manifest; inspect actual published commit checks.",
+  "files": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/README.md",
+      "bytes": 6718,
+      "sha256": "1a0922b93650c5fdd31db311333002047ad985524d2face8c8de435d398d50f7",
+      "git_blob_sha": "b59aec854f21e75b37e8d4c72cf147afaff24977"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/WORK_PACKET.md",
+      "bytes": 2518,
+      "sha256": "5cee4d9b99d99e5de5190fb7c2dd0f9c3442ff3ff4fb4dc3f7248afde0209e4e",
+      "git_blob_sha": "8881044b436bcbb3a84f7eba42c254c1871c5dfc"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/electric/WORK_PACKET.md",
+      "bytes": 1263,
+      "sha256": "4d8f9e7f08ca12154903f3cb9351e6d47c059476128e34ca3aac8c1214d668e7",
+      "git_blob_sha": "0d9de5ebf6b01e39d17934d52f1f0718ceb45afb"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/electric/author_receipt.json",
+      "bytes": 1760,
+      "sha256": "41bedc935d5a38b110b35befce4b2e18234cb85b38a025bcd876b6ab145434dd",
+      "git_blob_sha": "12f769c5270a731487542c315d221b6de09897f5"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/electric/complete_connection_mass_response.md",
+      "bytes": 12875,
+      "sha256": "cbe2a09132a6be7b1622dc9cf7930f21dabde2b3af6e86696fb1d80c3545542e",
+      "git_blob_sha": "af7758ece6c9f1eb4adb732bcd5365e9c8e85282"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/electric/complete_connection_mass_response_checks.json",
+      "bytes": 1080,
+      "sha256": "3362758073647fe6da6f88df2b81ceff60a81eccdc750da3a693418443aabdb3",
+      "git_blob_sha": "80268a3207a13a1c1373e300af1a7bb8c5292cdd"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/electric/complete_electric_mass_graph_bound.md",
+      "bytes": 6211,
+      "sha256": "b09e258a9d005f8b32fc42a61387bf8ae1fb2a699fb3ab04e7dfe757c2f6080c",
+      "git_blob_sha": "955f51462277d1ce68f1cb6b3693f0e56a3aabf5"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/electric/first_verifier_failure.json",
+      "bytes": 606,
+      "sha256": "c6209f3f5fe8dd5492c628b58cc79eb9db0deac5020fdf3bbdfcc0b7cef3edb2",
+      "git_blob_sha": "1f08370ee590e17378419b38600d097d90a16175"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/electric/graph_corollary_author_receipt.json",
+      "bytes": 419,
+      "sha256": "2ce1c9309c6bb53a8c3252167b49ee78142e5d283cbc058c87a4d407c3df1cd7",
+      "git_blob_sha": "17d86a6a0239eb0310a1fecf5550c7099465fbb4"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/electric/source_registry.json",
+      "bytes": 1114,
+      "sha256": "55a471363170e39aa98c4c0dd8a4e4d9a7c2c4b11391a8052858b120ff26ca56",
+      "git_blob_sha": "5b13c64fb52652d08352343a51b41d132decb6ad"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/electric/verify_complete_connection_mass_response.py",
+      "bytes": 7276,
+      "sha256": "550f27f4bb8984173408fbfabd44230e6daa0dddb7806450d63d87cf83d639f6",
+      "git_blob_sha": "93317da2baf152195f98fd8970008e40b4fd9661"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/exact_electric_scalar_absorption.md",
+      "bytes": 10908,
+      "sha256": "7b59c41c28e1d477b7f394b1be78361df097eb035d5df025e21530d2f908a0f3",
+      "git_blob_sha": "8fee4d8ee0ae02e0f7dcd2da9e5b274ea2f836cf"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/exact_electric_scalar_absorption_checks.json",
+      "bytes": 6871,
+      "sha256": "a818dd33b905c450dd6e1286ee74ebe619212d41c8ba167eb7bbf269d6ec3bb4",
+      "git_blob_sha": "380854f2c4eb68f7012891141d12a5726a9c9987"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/reviews/complete_current_absolute_normalization_review.md",
+      "bytes": 3560,
+      "sha256": "76efb132d4f8526379e73c49e530a402fd3b1adb0943a25e120b0689bfb2f206",
+      "git_blob_sha": "a5e161a36e8fddd0c92f84b087bdcde347ac51f9"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/reviews/complete_current_absolute_normalization_review_receipt.json",
+      "bytes": 3037,
+      "sha256": "ac663f8106cced364872a2a31b481dad0ff6a506160c65d350f20803c6205468",
+      "git_blob_sha": "bd5608afe1146cdab7f95907f32e41dff9d72aab"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/reviews/connection_mass_response_review.md",
+      "bytes": 7413,
+      "sha256": "694803d327b9f954f6f7ea3cb5b6519802b00d7fd5494a44eabc66ad84f3a6ae",
+      "git_blob_sha": "72958e4121f1d9e0f1a2b273b60637f433a5293e"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/reviews/connection_mass_response_review_receipt.json",
+      "bytes": 3956,
+      "sha256": "6051f274f1a0ae312c44784568457dd678b72822a61f8935bc07b8e38777ef0b",
+      "git_blob_sha": "5e754110cc8173f9c20e908259432a1cc0d232b5"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/reviews/electric_mass_graph_review.md",
+      "bytes": 4160,
+      "sha256": "ab3670ee923f8c96de35ec9d018857f143e2a2d2a114617dfbfcb05c471e5f34",
+      "git_blob_sha": "5daaece159f8d3819c2dba23becbbfd8ff2858d7"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/reviews/electric_mass_graph_review_receipt.json",
+      "bytes": 2226,
+      "sha256": "62411546d517401684e088c25c4cbb7c8cf9b9258a33b6b547a1f268d3470adf",
+      "git_blob_sha": "a92afc8d8a699109a00fa28f27fcdf549b7a96b1"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/reviews/electric_scalar_absorption_review.md",
+      "bytes": 6382,
+      "sha256": "994fa405615fe80f00f543d83fbe0d24ad3bb6be6092213c6a5440f6026d2d19",
+      "git_blob_sha": "23cc6bb8196ea8fc877226576a8d40500eb5c8ec"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/reviews/electric_scalar_absorption_review_receipt.json",
+      "bytes": 1276,
+      "sha256": "31c5a80fda09b6cdca05f279b83fd48e5c06c36d4d1066b126d86c158b6b2656",
+      "git_blob_sha": "0c2f894303ebd945edc0a147a3ef6a0039355439"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/reviews/independent_connection_mass_algebra.json",
+      "bytes": 744,
+      "sha256": "abf2af849f974a50096e294e16f53b63739f4ddd11e9bdfddd458fdbd90af770",
+      "git_blob_sha": "aec7cf2c98a001b183e08db2297c615db95b679e"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/reviews/independent_connection_mass_algebra.py",
+      "bytes": 5880,
+      "sha256": "ac60c1f50a23955f4126c77aef84150f644581a62fdb7e1658984706b9dd9a51",
+      "git_blob_sha": "e7006a1e99fa3092a3f3449ec476f26d591cd6df"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/scope/actual_accounting_publication_observation.json",
+      "bytes": 1570,
+      "sha256": "2ff3abc0b283415eb72128c0b2b98bd88eb0c8addfb691c84e267a40031aa302",
+      "git_blob_sha": "e6f44867c39ded240853e408d0440d85bd2c0ecd"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/scope/final_scientific_scope_review.md",
+      "bytes": 9643,
+      "sha256": "8f5ddcc1fa032b5dc329f7be64af80e5393f7a524fb2344e7372f3ea9771659a",
+      "git_blob_sha": "25b10bd9d96846a6b6cb31c6a893f11642589b6b"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/scope/final_scientific_scope_review_receipt.json",
+      "bytes": 13674,
+      "sha256": "595c4e78489b97b37622c299fdf2394cf76e7d688322f4d706f8a33dcc41151c",
+      "git_blob_sha": "8f07ea5f2ceb27eb0d1bfcfe67fb0e6404b8a78f"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/scope/nearby_original_criteria_audit.json",
+      "bytes": 20044,
+      "sha256": "5c8f1ccdd25c868f2687af3ba76bf808666d7b11936d2ec68dcaeea250b1e778",
+      "git_blob_sha": "519f010f49ab1a100dc54810f14873c92f50c074"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/scope/reviews/actual_adoption_gate_1.log",
+      "bytes": 341,
+      "sha256": "d6995bc136adee1f46a9fa7255b04cf015ba09dfaf4913023f07ca96fe29b6f4",
+      "git_blob_sha": "9aa08c6ac698777d8ac21526315de85b88b34e6f"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/scope/reviews/actual_adoption_gate_2.log",
+      "bytes": 115,
+      "sha256": "66fde33453c44c721ec03bf64cded5cc1e1043292f1ff37e465cc36cc2abb616",
+      "git_blob_sha": "9d8ed76d477008739e10105e72bacfc344e7d59d"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/scope/reviews/actual_adoption_gate_3.log",
+      "bytes": 117,
+      "sha256": "bed6dbb4d5f1a0ca8fb80c073500318ca5383df870249d6592f052bf2ae072bc",
+      "git_blob_sha": "50761c84f64aba867bfda46fd885f8ee70f4782c"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/scope/reviews/actual_adoption_gate_4.log",
+      "bytes": 1261,
+      "sha256": "1f497b91db6b1c2f4f7f9fad46a1f693a508ec8d1662bc1879f51bb934eea710",
+      "git_blob_sha": "5255a472b3dfdbb7e4a296a2e31790207ca221e9"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/scope/reviews/actual_adoption_gate_5.log",
+      "bytes": 1274,
+      "sha256": "070458a9f05466dc1df0a37bb14db68279f9a2b3e9146a5d88a634248682698f",
+      "git_blob_sha": "7d15df0eb878ab83f94c04e22fe59517904ad90b"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/scope/reviews/actual_adoption_preservation_receipt.json",
+      "bytes": 27011,
+      "sha256": "baa2a0e21942c645315c9cfa434bd81d9a5c9a78a4d26fc570c0a46d7fddf8f9",
+      "git_blob_sha": "e532a9e2bc2281dfc24eaac2847a1bd1cffae2a0"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/scope/reviews/coordination_adoption_gate_1.log",
+      "bytes": 115,
+      "sha256": "66fde33453c44c721ec03bf64cded5cc1e1043292f1ff37e465cc36cc2abb616",
+      "git_blob_sha": "9d8ed76d477008739e10105e72bacfc344e7d59d"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/scope/reviews/coordination_adoption_gate_2.log",
+      "bytes": 341,
+      "sha256": "d6995bc136adee1f46a9fa7255b04cf015ba09dfaf4913023f07ca96fe29b6f4",
+      "git_blob_sha": "9aa08c6ac698777d8ac21526315de85b88b34e6f"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/scope/reviews/coordination_adoption_gate_3.log",
+      "bytes": 117,
+      "sha256": "780e1be02e283f51db370cc6a71badcafa8591f5264eb3c2c6ae2de697f50859",
+      "git_blob_sha": "06838f8ab6a7ca26bd98850129546b0c89cb6056"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/scope/reviews/coordination_adoption_gate_4.log",
+      "bytes": 1261,
+      "sha256": "1ed664f25c2f6153a6a37883bd28f157dc7ac8b261fc12f1a362559f0442f86f",
+      "git_blob_sha": "25046f1c7c07153b5f8aeba135468d27d658b5f2"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/scope/reviews/coordination_adoption_gate_5.log",
+      "bytes": 1274,
+      "sha256": "6a95e57b096ef8261941e122beb79d84b4f7cec729b4c651585ddfdc18f8e712",
+      "git_blob_sha": "b5bbc0b53d6676cda348ba3313e116127eb8139d"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/scope/reviews/coordination_adoption_preservation_receipt.json",
+      "bytes": 3925,
+      "sha256": "91591ab3425456268bbf372e153455a1a77b0fe6a004fea2532404e5cbcbd56b",
+      "git_blob_sha": "cd16a45f9bc5f97d59a5a91f509517044fbea0c9"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/scope/reviews/distinct_actual_adoption_review.md",
+      "bytes": 7222,
+      "sha256": "b092e00ec39a3a764376bf5219758ab5a602a1c5b5781d9c50089572349f162d",
+      "git_blob_sha": "279553ebebaf27709bc52693cf9570acd332885e"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/scope/reviews/distinct_actual_adoption_review_receipt.json",
+      "bytes": 854,
+      "sha256": "9de573fbb5a2b4789fdd03fc7cfc85ca4d32a7d7a6ef60112af45d30a4faa3cb",
+      "git_blob_sha": "d9813aa8254c55fd2879f93a093f12a7a6b598c2"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/scope/reviews/distinct_coordination_adoption_review.md",
+      "bytes": 4072,
+      "sha256": "4c65df35a607e8cf4de19029b0d6ef75bf8273641bd3fb00913046a6e84e8df9",
+      "git_blob_sha": "937930e26351f8371c9a4e95b6ff2d5f80f43287"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/scope/reviews/distinct_coordination_adoption_review_receipt.json",
+      "bytes": 851,
+      "sha256": "babdb890f606c81c22b558f43f2650f3ed2d73609ca5c2f7cecc51f07d1e85f0",
+      "git_blob_sha": "d488f311e080b53f02d35a7bf0641376dbd30eed"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/scope/reviews/verify_actual_adoption_preservation.py",
+      "bytes": 12002,
+      "sha256": "f163aaf5cf3f5a8004ba002949483965682be12d7d604cb65f9717f4634d9643",
+      "git_blob_sha": "f2a1f6522fdc7bdbeae7c2cf54692332ba48b3d3"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/scope/reviews/verify_coordination_adoption.py",
+      "bytes": 6720,
+      "sha256": "b10fc9a86504580c8af43ac845aadf5c5509820d87c95434fb3dcb67bf3aea77",
+      "git_blob_sha": "db57ed57e249c18f451beb97044cc6324feab734"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/temporal/complete_current_absolute_normalization.md",
+      "bytes": 9441,
+      "sha256": "8c4fefa999d9fb278b36db74696a27d2d540670129da7ce58627e81e7436bf10",
+      "git_blob_sha": "ee87acb2932d1e72a5e80942dcbd982323f8d115"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/temporal/complete_current_absolute_normalization_checks.json",
+      "bytes": 995,
+      "sha256": "763971a7ff48c36922c4767f1fdda60e0a94f111a0825c67f80242a40d5d3b3a",
+      "git_blob_sha": "9048ff53ce2e90f1d2dbaa257c2bd38e877b0574"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/temporal/verification_history.json",
+      "bytes": 457,
+      "sha256": "8f2e9309fac33fe477d8814d823d99851bc402e5ddc6e27691881b20d14580ee",
+      "git_blob_sha": "83320d05c0b9d453598d84ee45e9285a99b3eae1"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/temporal/verify_complete_current_absolute_normalization.py",
+      "bytes": 5752,
+      "sha256": "e95639cb2d41bfc5082e4e93160f2baf9e8649a1a2e59cdfe240338875a3555c",
+      "git_blob_sha": "367856bf0dedeb6e73fc9d97b88dbdb95d42b45e"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/verify_exact_electric_scalar_absorption.py",
+      "bytes": 6277,
+      "sha256": "01ac866fdba94751538dd73adf318919e439658515a7b663ae9fdecffe1b7e11",
+      "git_blob_sha": "32eaac39a2cf9934e193c1badd66443a3ef5596a"
+    }
+  ]
+}

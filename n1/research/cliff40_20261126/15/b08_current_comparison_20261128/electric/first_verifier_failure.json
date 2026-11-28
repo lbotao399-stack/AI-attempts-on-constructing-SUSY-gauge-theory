@@ -1,0 +1,8 @@
+{
+  "stage": "first exact full-Fock checker execution",
+  "observed_failure": "whole connection on canonical row 0",
+  "cause": "The empty product in the fully occupied state's square-root eigenvalue was Python integer 1; Python division introduced floating coefficients into the connection. The displayed rational entries matched numerically but exact equality failed.",
+  "repair": "Sympify every full-Fock diagonal product, including the empty product, before division; add a direct no-floating-coefficient assertion.",
+  "scientific_formula_changed": false,
+  "status": "recorded before exact rerun"
+}

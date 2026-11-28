@@ -1,0 +1,23 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/electric_estimate",
+  "human_operator": "Li Botao",
+  "input_commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+  "scope": "auxiliary complete six-mode Gaussian Fock algebra and exact constants; no physical gauge integral",
+  "primary_groups": [
+    "complete Gaussian and centered quadratic tangents",
+    "complete Fock/canonical connection and mixed derivative",
+    "both coherent orders with complete differentiated cubic operators",
+    "exact signed-cap and full-source constants"
+  ],
+  "primary_group_count": 4,
+  "internal_exact_assertions": 62,
+  "complete_fock_dimension": 64,
+  "complete_linear_canonical_dimension": 12,
+  "all_modes_and_all_occupations_retained": true,
+  "connection_mass_constant": 125694,
+  "coherent_product_mass_constant": 140000,
+  "whole_connection_column_mass_coefficient": 2520000,
+  "physical_tuning_proved": false,
+  "proof_sha256": "cbe2a09132a6be7b1622dc9cf7930f21dabde2b3af6e86696fb1d80c3545542e",
+  "checker_sha256": "550f27f4bb8984173408fbfabd44230e6daa0dddb7806450d63d87cf83d639f6"
+}

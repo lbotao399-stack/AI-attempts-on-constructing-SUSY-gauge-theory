@@ -1,0 +1,36 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/acceptance_audit",
+  "actual_accounting_commit": "80ba80251af119744882c3d0d9b95518dbade0b6",
+  "actual_accounting_tree": "d3bba2df6d0787994557905e0e0ce836367803d7",
+  "scientific_input_commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+  "independently_retrieved_from_github": true,
+  "tree_truncated": false,
+  "tree_entry_count": 3864,
+  "canonical_entries": [
+    {
+      "path": "n1/milestones/B08_refinement_1_5.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+      "size": 15408,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/1628fa0e681cff975e6491bd3547c0bd7790a360"
+    },
+    {
+      "path": "n1/milestones/assessment.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "size": 19935,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/378c320d152b09b8a3c6e5e20277fe6c76e2510b"
+    },
+    {
+      "path": "n1/milestones/ledger.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "907edb7ca9bf348b5ca547bb87503470527a657d",
+      "size": 1780354,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/907edb7ca9bf348b5ca547bb87503470527a657d"
+    }
+  ],
+  "scope": "Verifies publication of the already reviewed supplier adoption; no new mathematical award or hosted-CI claim."
+}

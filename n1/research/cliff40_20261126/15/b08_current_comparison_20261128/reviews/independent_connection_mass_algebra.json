@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "scope": "Auxiliary exact complete four-state Fock algebra; not the physical lattice integral or a uniform estimate",
+  "author": "ChatGPT GPT-6 Astra Pro /root/acceptance_audit",
+  "retained_fock_states": 4,
+  "retained_linear_canonical_operators": 4,
+  "mass_one_connection_response_norm": "167503/24336",
+  "mass_one_complete_nambu_trace_norm": "167503/6084",
+  "central_scalar_response": "0",
+  "checks": [
+    "Complete square-root Sylvester derivative",
+    "Mixed mass-gauge Sylvester derivative",
+    "Exact coefficient-row anti-representation sign",
+    "Full centered anti-self-adjoint quadratic reconstruction",
+    "Both complete coherent source product orders"
+  ],
+  "new_primary_scientific_groups": 0
+}
