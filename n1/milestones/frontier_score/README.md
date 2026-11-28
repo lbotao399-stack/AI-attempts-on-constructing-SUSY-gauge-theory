@@ -27,7 +27,7 @@ Derived from the B08 acceptance, the hypotheses H1–H6 of the B08 condition pac
 | A1 | zero-soft-mass condition defined, reality proved, prescription RC or RC′ chosen | 3 | 1/2 | PR #75; PR #158 (cross-family review) | choice RC / RC′ |
 | A2 | exact Ward identity, mass and coupling responses, contacts, Jacobians | 4 | 3/4 | `current_and_ward.md`; PR #75, #158 (cross-family reviews) | merge |
 | A3 | exact block step with retained Grassmann field; body positivity | 3 | 1/2 | PR #124 §1; PR #129; W5 on main | non-Claude review |
-| B1 | first-step mass/coarse/source domain on the whole cap $\lvert m\rvert\le1/2592$ | 5 | 1/2 | C11–C13; PR #173 result 2 (confirmed conditionally) | cited inputs; merge |
+| B1 | first-step mass/coarse/source domain on the whole cap $\lvert m\rvert\le1/2592$ | 5 | 3/4 | C11–C13; PR #173 result 2 and its cited inputs (cross-family reviews: confirmed) | merge; wording corrections |
 | B2 | first-step gap and Pfaffian control at negative mass, singular backgrounds without inversion | 5 | 3/4 | C01; PR #166 repair; PR #167 coherent gap (cross-family reviews) | merge |
 | B3 | first-step Ward mass remainder with explicit decay | 5 | 1/2 | PR #173 result 3 (confirmed conditionally); PR #167 | cover lemma; merge |
 | C1 | later-step gap for the averaged operator, localized | 12 | 0 | PR #167: pointwise version false | the localized gap |
@@ -41,16 +41,16 @@ Derived from the B08 acceptance, the hypotheses H1–H6 of the B08 condition pac
 | E1 | trajectory inside the locality and physical-source domains (H6) | 5 | 0 | source bounds only for $m\ge0$ or $\lvert m\rvert\lesssim N^{-8/5}$ | extension |
 | E2 | scope decision W8 and the complete acceptance proof for separate review | 5 | 0 | W8 #122 open | decision, assembly |
 
-## Current value (28 November 2026, `main` at `1393f14`, PR #166 at `db0a458`)
+## Current value (28 November 2026, `main` at `1393f14`, PR #166 at `a539cdb`, PR #173 at `6f35f9b`)
 
-$$F=40+\frac{19.75}{100}=40.20 .$$
+$$F=40+\frac{21}{100}=40.21 .$$
 
-26 November: $40.18$. Change: D1 $0\to1/4$ after the cross-family review of B08.2 in PR #166.
+26 November: $40.18$. 28 November: D1 $0\to1/4$ after the cross-family review of B08.2 in PR #166 ($40.20$); B1 $1/2\to3/4$ after the cross-family review of the inputs cited by PR #173 result 2 ($40.21$).
 
 | group | earned / weight |
 |---|---:|
 | A definition and exact identities | 6.00 / 10 |
-| B first-step control at negative mass | 8.75 / 15 |
+| B first-step control at negative mass | 10.00 / 15 |
 | C multistep control | 2.00 / 40 |
 | D critical trajectory | 3.00 / 24 |
 | E acceptance | 0.00 / 10 |
