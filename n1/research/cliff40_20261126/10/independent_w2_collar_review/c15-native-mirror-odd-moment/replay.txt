@@ -1,0 +1,1 @@
+python3 -I -B -W error native/mirror_identity.py | cmp - native/mirror_identity.out
