@@ -1,0 +1,3 @@
+degree-six pressure Jacobian/Hessian weights exact; linear global ratio error <602 eps
+native full-support local axial/scalar positive determinant pencil bound > .624
+literal native gamma5 preserves charge skew and switches exactly the odd Clifford grades

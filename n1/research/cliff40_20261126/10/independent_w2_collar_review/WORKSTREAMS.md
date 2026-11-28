@@ -988,3 +988,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C14: [complete relative-angle sphere on a nonzero mass interval](c14-native-complete-sphere-nonzero-mass/README.md): same widened original open nonp support and all r orientations, certified |m|<=6.8e-6 with raw lower >1.16634e-18 and same-law repaired ratio >6.35012e-16. This is ~28% of target mass radius, not the actual tuned or ambient loop. Two sets of 21 independent native secant receipts and centered Taylor costs are explicit.
 
 - C16: [first native A34-B130 common source bridge](c16-native-first-b130-source-bridge/README.md) crosses into 8 original B130 factors/43 primitives and 5 extra actual marks; 7 marks total, p1 takes both sides and six moments use one denominator. J<=-.5881226 on named caps; xB/j remain conditioned and full B130 unproved.
+
+- C15: [true full-quotient pressure comparison](c15-native-full-quotient-pressure-trade/README.md) reduces a needed between-variance term to scalar/axial original pressure curvature probes and local spin energies, with positive complete-support pencils. This is an algebraic receiver, not measured pressures or sign.
