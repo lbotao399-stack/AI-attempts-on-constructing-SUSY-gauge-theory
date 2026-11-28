@@ -738,3 +738,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [E07: actual eight spatial rows at the dominant angle](e07_native_dominant_spatial8/README.md): full native r tilt, true mixed signs and 288 interval matches.
 
 - [B08: sixfold true positive-mass packing](b08_native_positive_pf_lee_packing/README.md): rigorous physical complement floor with modular geometry and correlated Pf law.
+
+- [C15: true five-moment complement subchart](c15_native_five_moment_complement_fiber/README.md): actual outside-center fiber and open halo; original common denominator; no entire complement sign.

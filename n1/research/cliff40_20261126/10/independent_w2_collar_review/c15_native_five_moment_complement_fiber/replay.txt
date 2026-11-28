@@ -1,0 +1,4 @@
+In a scratch copy of native/, supply the original immutable physical_compressed.npz and actual_tenth.npz with hashes in immutable-array-inputs.txt; the large files are not included. Restore strict-far.log and anchor-five.log by removing only the final .txt. With NumPy/SciPy/mpmath, replay the certificate and directed native anchor:
+  OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -I -B -W error certify_far.py | diff -u verify-resid.cold.out -
+  OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -I -B -W error directed_anchor_five.py | diff -u anchor-five.cold.out -
+Then save the two raw JSON references elsewhere before running fiber_gate.py --receipt and fiber_halo.py --receipt; they regenerate the JSON on disk, not stdout. Compare against both immutable original JSON from this commit.
