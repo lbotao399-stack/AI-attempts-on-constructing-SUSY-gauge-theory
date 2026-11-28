@@ -1,0 +1,12 @@
+From a scratch copy of native/, with mpmath:
+python3 -I -B -W error restore.py
+x=e07_kl_wide_x_macro_q8_global_polar
+for m in 0 -1 1 2; do
+ cp "${x}_${m}_join.json" "$m.expected"
+ python3 -B -W error "${x}_join.py" "$m"
+ cmp "${x}_${m}_join.json" "$m.expected"
+done
+cp "${x}_mass_cubic.json" cubic.expected
+python3 -B -W error "${x}_mass_cubic.py"
+cmp "${x}_mass_cubic.json" cubic.expected
+This builds the full joint continuous interval from the original directed branch receipts; native engine regeneration additionally needs the pinned original AP setup.
