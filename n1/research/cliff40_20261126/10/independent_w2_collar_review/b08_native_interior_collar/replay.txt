@@ -1,0 +1,13 @@
+set -e
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+base=${B08_BASE:-../b08_native_interior_sector/native}
+cp -r "$base/." "$tmp/"
+cp -r native/. "$tmp/"
+cd "$tmp"
+python3 -IB -W error native.py > native-replay.out
+cmp native-replay.out receipt.txt
+python3 -IB -W error check.py > check-replay.out
+cmp check-replay.out check.out
+python3 -IB -W error path.py > path-replay.out
+cmp path-replay.out path.out

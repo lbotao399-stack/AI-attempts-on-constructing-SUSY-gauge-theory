@@ -660,3 +660,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - E07: [third complete 196-coefficient block and true outside-box perturbation](e07_third_block_outside/README.md), 416/710 known weighted sum stays positive; 294 even/even native terms not covered by this packet.
 
 - B08.3: [actual original-source ratio root on a selected native translation sector](b08_native_interior_sector/README.md); negative bracket, nonzero denominator, no ambient or sequence.
+
+- B08.3: [actual positive-mass native collar with an interior Ward ratio root](b08_native_interior_collar/README.md), same-law mass proportion <2^-502205304, no ambient arithmetic sign.
