@@ -1,0 +1,4 @@
+{'m_floor': '1/2592', 'g': 0.3111933994164916, 'local_pf_loss': 11.242772023927982, 'uniform_block': 3.1733099740787527e-10, 'full_WPf_bad_sector_lower': 1.4805285417550158e-05}
+{'m_floor': '1/262144', 'g': 0.4657239587824419, 'local_pf_loss': 33.03965059188107, 'uniform_block': 1.0798177331832953e-10, 'full_WPf_bad_sector_lower': 5.037984925501999e-06}
+{'m_floor': '1/1048576', 'g': 0.9339452665099225, 'local_pf_loss': 590.1361331056258, 'uniform_block': 6.045520450201661e-12, 'full_WPf_bad_sector_lower': 2.820597623465953e-07}
+all nonzero modes of actual N36 scalar diagonal certified; gstar 0.3096501895399484 cost 1.2130382454590103

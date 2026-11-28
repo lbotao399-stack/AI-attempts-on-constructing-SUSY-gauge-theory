@@ -1,0 +1,2 @@
+# B08: improved actual positive-mass Pf complement and obstruction to a uniform AP gap
+A cavity rank-32/nuclear-norm transport improves the physical full-law complement lower to >1.48e-5 at m=1/2592, >5.03e-6 uniformly down to 2^-18, and >2.82e-7 down to 2^-20. Exact original all nonzero Fourier modes were counted. An actual flat fundamental holonomy makes two adjoint colors periodic despite AP seam, so the uniform zero-mode issue cannot be discarded even inside the coherent set. Not zero mass, negative mass, signed marks or Ward tuning. See [proof](native/NUCLEAR.md).

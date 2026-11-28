@@ -728,3 +728,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [C16: physical score and exterior collar](c16_native_fifth_score_and_exterior_collar/README.md): same-law score tightening and simultaneous 50 arbitrary + 6 small caps; only pointwise conditional.
 
 - [C14: true full-dimensional exterior product](c14_native_full_dim_outer_product/README.md): simultaneous 3883 coordinates on specified narrow original supports, strict common signed pair.
+
+- [B08: nuclear cavity positive-mass estimate](b08_native_positive_pf_nuclear_transport/README.md): actual full Pf-weighted bad mass, stronger than prior, and exact flat AP holonomy obstruction.
