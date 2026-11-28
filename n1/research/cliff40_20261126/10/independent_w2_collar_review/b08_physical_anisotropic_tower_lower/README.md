@@ -1,0 +1,2 @@
+# B08 explicit but astronomically small original anisotropic lower
+Assembles the physical compact residual, the actual finite representation approximants on both sides, a controlled original Wilson transfer spectral truncation and a finite unshifted trace bound. The result is an explicit lower bound on A at the original positive endpoint, far too small to establish the required quantitative comparison without a separately certified margin. The checker is an exact arithmetic ledger, not a numerical diagonalization or proof of the Ward endpoint. No formal acceptance increment.

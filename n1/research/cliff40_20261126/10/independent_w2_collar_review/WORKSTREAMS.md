@@ -836,3 +836,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - Certify a genuine E07 native spin-two contribution on positive measure. See [packet](./e07_native_spin2_open_tube/README.md).
 
 - Certify the original C14 frozen even cofactor with directed native arithmetic. See [packet](./c14_native_frozen_directed_cofactor/README.md).
+
+- Make the original B08 anisotropic response lower bound explicit. See [packet](./b08_physical_anisotropic_tower_lower/README.md).
