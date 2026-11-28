@@ -1,0 +1,6 @@
+nc=4: exact AP temporal class / paired controls PASS
+nc=12: exact AP temporal class / paired controls PASS
+nc=704: exact AP temporal class / paired controls PASS
+IR lower (dimensionless rational) 4 171/686
+IR lower (dimensionless rational) 12 18249/24334
+IR lower (dimensionless rational) 704 122556110248/2785366143
