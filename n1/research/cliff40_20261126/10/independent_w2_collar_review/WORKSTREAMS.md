@@ -906,3 +906,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - Contract the complete native E07 q-s mixed signed coefficient. See [packet](./e07_native_mixed_qs_spatial_moment/README.md).
 
 - Cancel both original B08 Wilson dressing inverses with the same physical weight. See [packet](./b08_native_two_sided_wilson_cancellation/README.md).
+
+- Find a native B08 four-hop path family with an opposite selected sign. See [packet](./b08_native_four_hop_family_obstruction/README.md).
