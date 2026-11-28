@@ -1,0 +1,1 @@
+Restore the earlier C16 native replay tree (including exact native48_orbit_shell_sixth_4ax 145/151 inputs pinned by the proof), overlay native/, then run bash ifleft-left-portal-supplier/run.sh. Compare regenerated raw.csv and receipt.json against frozen copies. Both independently matched exactly.

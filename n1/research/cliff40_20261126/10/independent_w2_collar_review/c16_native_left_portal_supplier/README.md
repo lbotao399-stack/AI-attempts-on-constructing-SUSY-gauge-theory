@@ -1,0 +1,2 @@
+# C16 exact left native portal on its complete Haar support
+One native left odd portal and four adjacent even factors are integrated with two independent valid physical exterior quaternion inputs. The actual noncollinear and aligned controls exhibit a strict non-radial transfer dependence. Local source and mixed jets vanish because the original left portal carries no source, not because the outside product-rule term can be dropped. Both full cell integrals and union sign remain open.

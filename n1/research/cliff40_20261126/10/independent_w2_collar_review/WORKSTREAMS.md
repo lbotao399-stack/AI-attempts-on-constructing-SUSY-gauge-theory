@@ -822,3 +822,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - Decompose the native B08 temporal color port into exact spin channels. See [packet](./b08_temporal_color_moment/README.md).
 
 - Eliminate 216 native C15 temporal seam signs on full support. See [packet](./c15_native_temporal_seam_quotient/README.md).
+
+- Evaluate the full Haar C16 left portal on genuine noncentral boundaries. See [packet](./c16_native_left_portal_supplier/README.md).
