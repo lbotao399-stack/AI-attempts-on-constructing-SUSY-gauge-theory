@@ -469,3 +469,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [C14 full e+r pair, C15 exact normalized covariance, C16 real quadrupoles](native-er-pair-covariance-quad69/README.md): independent scopes, no promotion.
 
 - [Finite true AP spectral lower and tiny negative-mass interval](native-finite-ap-tail-and-negative-mass/README.md): exact limited bounds, not scaling.
+
+- [Direct native signed E07 strip, 80-odd C16 and physical longitudinal/trace tests](native-raised-mass-and-actual80/README.md): four replays, finite scopes.

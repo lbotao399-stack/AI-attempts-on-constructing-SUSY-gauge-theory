@@ -1,0 +1,9 @@
+PASS original 9 true path endpoints, hit-weight squared sum 7/18
+PASS original uniform carried Q-only contact and integrated radius cost 0.4040200256833128 0.0012124640970756217
+PASS direct Q contact Lipschitz along actual D+Q link path 5.591045639201034 genuine nonflat marked endpoint lower magnitude >.0034
+PASS exact parity of full native weights / ordered original Q mark / transverse score; true score can be -z
+PASS raw arbitrary unit angle bound and co-moving root-averaged bound 0.2803898978242191 0.20344120898749768 0.08219432248017301
+PASS genuine all 7776 Wilson plaquettes center-seam invariant; actual two coarse connector signs -,+
+PASS same-law longitudinal odd score and raw ordered moving-Q mark both odd; product even, moved cap fixed
+PASS raw longitudinal covariance bound with only opposite-center Haar cancellation 0.08219432248017301
+PASS actual one-opposite-root normalized score <= z²/4, fixed raw source covariance <.049; exact upper 0.04864764727250201

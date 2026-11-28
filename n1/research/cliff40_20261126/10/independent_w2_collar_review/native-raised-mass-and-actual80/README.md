@@ -1,0 +1,6 @@
+# Four original native finite, independently checked items
+
+E07: direct whole actual signed AP mass strip [-1/41472,0] at N6 β8, not earlier trivial continuity. Same-law interval G1>1e-128 and G3>1e-392. Independent evidence validates original archived bad Haar, common signed denominator, coincident cofactor penalty, true forward/reverse chronology and correct G0. No odd screw, m=-1/5184, or uniform scaling. E2 scope, not formal E07.
+C16: actual jointly coupled 80 odd, 10 marks, integrating true 26 distal after near/detached physical scale correction. On four fixed +e0 anchors and ten remaining pinned interfaces, mixed derivative in [-9.023335954312,-9.019825140787]. Two actual directed raw banks independently rebuilt, exact JSON identical. Not full orbit or 90 odds.
+C15: actual fixed source longitudinal moving-Q derivative <.049 in original normalized conditional chart after opposite-root Haar. Raw source and score both odd so no substitution for transverse zero; physical co-moving term separately even.
+B08: two bounded parity-changing Ap receivers with the same T/Z and same t0/t4/t6 moments do not identify majority outside .99. Adding same-law t5 suffices under the quantitative threshold in note. Positive kinetic control is not real integrated N18 thermal trace.

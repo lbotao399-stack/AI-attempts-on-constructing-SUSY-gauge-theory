@@ -1,0 +1,8 @@
+E07: python3 -B -W error check.py ORIGINAL_ARCHIVED_SIGNED_BAD_EVENT ORIGINAL_VALIDATED_M0_RECEIPT. Both original sources SHA-pinned; independently checked signed-law assumptions.
+C16: restore .csv.txt as .csv, native source tree, make_hinge_close.py, compile raw 125/131, run native48_orbit_shell_sixth_hinge_close.py. Compare verified original exact JSON; earlier 48-edge absolute-scale erratum applies.
+C15: python3 -I -B -W error verify_longitudinal_native.py on same original native helper tree.
+B08: python3 -B -W error check.py; independent JSON stdout byte-identical.
+aa70f8e714dfa582791fd45b9e0827d019dc344028ba60361e522d636e5553a7  b08/independent.out
+2c6c474bdac5cd0db6ea6a1cbf51428b22251a645b0aa7ab539244cd104a66f4  c15/independent.out
+e5cf8f525e9ff4f06d9908ae33d249068354fa7c2e849afdccb9b192359e4b37  c16/native48_orbit_shell_sixth_hinge_close_exact.json
+7461b773094f847854178ab78dd1cff9f878aa3e7ce69b9a169e15ee8669b6a3  e07/independent.out
