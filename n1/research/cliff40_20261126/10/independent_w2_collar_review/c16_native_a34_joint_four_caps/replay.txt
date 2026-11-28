@@ -1,0 +1,1 @@
+Restore the original native A34 two-cap, sharp G7, source leaf and topology replay roots; overlay native/. Run python3 -I -B ifa34-xc-p2v-corner/check.py and compare exact stdout JSON to frozen receipt. Independent cold matched byte-for-byte.

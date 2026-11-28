@@ -1,0 +1,2 @@
+# C16 joint original A34 corner with four physical caps
+The widened actual corner integrates 18 original odd variables with 521 native primitives. Six raw moment slots use one physical partition. Equal four chord radii 1/320 give a strict mixed upper −0.380145234136, and the more generous separately declared p2/v radius 1/150 still passes under the specified x/c caps. A rejected larger product does not prove sign reversal. The remaining original A34/B130 and full sector are open.

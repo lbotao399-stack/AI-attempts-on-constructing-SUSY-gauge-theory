@@ -942,3 +942,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - E07 complete authentic quadratic expansion and rigorous but small-formal-scale remainder; physical value remains open. See [packet](./e07_native_complete_kinetic_quadratic/README.md).
 
 - Reduce original B08 spectral retention to two finite physical words. See [packet](./b08_native_solve_free_transfer_words/README.md).
+
+- Add two true original C16 boundary caps under the common raw law. See [packet](./c16_native_a34_joint_four_caps/README.md).
