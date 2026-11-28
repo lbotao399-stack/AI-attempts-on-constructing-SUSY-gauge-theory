@@ -1,0 +1,1 @@
+Restore the original selected-union native geometry plus the 2,989-clover cap packet. Overlay native/. Run python3 -I -B -W error e07_kl_wide_x_last63_native.py; verify both the printed output and regenerated JSON. Independently reproduced exact class counts, raw directed Hessian bound and byte-identical JSON.
