@@ -1,0 +1,4 @@
+# Two strict original AP extensions with explicit limits
+
+B08: analytically independent audit plus exact native contour/budget replay. True N18 thermal ratio outside .99 has explicit strict lower 2^(-40 D - 20000000000), where D=17496[(2^400000000+2)^2+16]. The fixed gauge cap is used only for a Haar high-spin receiver, not as presumed thermally typical; then Gauss projection, modular filtering, and true T cutoff recover the native thermal weight. This is an astronomically small bound, not fraction or a separation implying official B08.
+E07: original N6 β8 AP G1>1e-123 and G3>1e-377 extend on explicit entire negative bare m interval [-1e-61,0], with actual Z at each mass and possible pointwise Pf sign. This perturbative interval is far smaller than any proposed tuned physical window. No odd screw, scaling or formal acceptance claim.

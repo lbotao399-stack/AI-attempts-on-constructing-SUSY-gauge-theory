@@ -1,0 +1,5 @@
+b08: python3 -B -W error contour.py and budget.py, compare independent files. Original prior TAIL proof and numeric receiver dependencies are pinned in the note. Independent review checked analytic modular/Haar and Sobolev steps, not actual numerical spectral-measure observation.
+e07: python3 -B -W error check.py PRIOR_NATIVE_M0_RECEIPT (same PR packet previous verified positive lower), then compare independent.out. Pinned SHA b508fb47bb716a7899f6e1bd813340f331aa9df9adb68516424b5989041ef7e8. No reuse of a numerical m=0 denominator at m<0.
+9e57496cf1efa209470d9e08e79ec7579f9f7a59e66d253eac5dbc0dda2693cf  b08/independent-budget.out
+338dca3801f0805493c0bcb442cd3bf876d7ca6d0679b63a8d7d3af753298f9a  b08/independent-contour.out
+fbe93e1fdbb8237d6a9a0324553ac73838e1b7dc0c3d90c32c27df5913e6197c  e07/independent.out

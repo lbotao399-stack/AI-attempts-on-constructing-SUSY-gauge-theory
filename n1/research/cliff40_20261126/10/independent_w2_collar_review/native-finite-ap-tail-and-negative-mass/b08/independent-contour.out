@@ -1,0 +1,68 @@
+{
+  "N": 18,
+  "m": 0,
+  "verified_actual_magnetic_F23_values": 8,
+  "actual_alternate_path": [
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      1
+    ]
+  ],
+  "alpha": [
+    3.580907961862937,
+    3.585367478652063
+  ],
+  "beta": [
+    3.6791706153424055,
+    3.6836301321315315
+  ],
+  "effective_source_h": [
+    0.559301669785306,
+    0.5650990416111698
+  ],
+  "noncancelled_pole_z_conservative": [
+    0.0018098696222294565,
+    0.003973848646549393
+  ],
+  "normalized_thermal_reverse_moment_claim": false
+}
+{
+  "all_real_mass_cap": "1/1259712",
+  "actual_pole_lower": 0.0018097988846344213,
+  "actual_pole_upper": 0.003973990827449875,
+  "uniform_positive_residue_noncancellation": true
+}
+{
+  "contour_center": "19/10000",
+  "contour_radius": "1/7000",
+  "even_pole": [
+    0.0018097988846344213,
+    0.001987989408429152
+  ],
+  "odd_pole": [
+    0.0015457062305091187,
+    0.0017228132061037915
+  ],
+  "baseline_min_abs_determinant_lower": 0.001599997459737837,
+  "baseline_selected_residue_lower": 0.00026244370855223886,
+  "fixed_link_cap": "1/1000000000000000000000000000000000000000000000000000000000000",
+  "link_count": 17496,
+  "chosen_harmonic_n": 10000000,
+  "certified_harmonic_log2_lower": -106000000
+}

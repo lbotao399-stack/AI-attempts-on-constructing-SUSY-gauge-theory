@@ -465,3 +465,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [Native E07 actual-Z positive G1 and G3](native-e07-positive-magnetic-lower/README.md): independently audited m=0 finite AP lower; no full scaling claim.
 
 - [C14 full e+r pair, C15 exact normalized covariance, C16 real quadrupoles](native-er-pair-covariance-quad69/README.md): independent scopes, no promotion.
+
+- [Finite true AP spectral lower and tiny negative-mass interval](native-finite-ap-tail-and-negative-mass/README.md): exact limited bounds, not scaling.

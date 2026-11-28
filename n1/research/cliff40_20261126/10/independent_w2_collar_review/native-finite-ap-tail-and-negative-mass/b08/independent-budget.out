@@ -1,0 +1,12 @@
+{
+  "Vs": 5832,
+  "links": 17496,
+  "harmonic_n": 10000000,
+  "angular_observation_norm_bits": 106000000,
+  "global_H1_upper_bits": 116640000,
+  "angular_cutoff_J_log2": 400000000,
+  "D_definition": "17496*((2^400000000+2)^2+16)",
+  "delta_negative_log2": "2*D+1000000000",
+  "weighted_receiver_lower": "2^(-40*D-20000000000)",
+  "thermal_mass_fraction_undetermined": true
+}
