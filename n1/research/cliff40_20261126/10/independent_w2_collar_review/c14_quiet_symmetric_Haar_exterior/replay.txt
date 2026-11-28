@@ -1,0 +1,20 @@
+set -e
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+cp -R native "$tmp/"
+cp ../c14_individual_target_mass_sign/native/e07_kl_mass_quiet_directed_slope_gate.json "$tmp/native/"
+cp ../c14_signed_mass_and_target_curvature/native/e07_outer_anisotropic_ports.json.gz.b64.txt "$tmp/native/"
+cp ../c14_positive_measure_exterior/native/e07_kl_mass_outer_collar.{py,json} "$tmp/native/"
+cd "$tmp/native"
+python3 -IB -W error - <<'PY'
+from pathlib import Path
+import base64,gzip,hashlib
+p=Path('e07_outer_anisotropic_ports.json.gz.b64.txt')
+b=gzip.decompress(base64.b64decode(p.read_bytes()))
+assert hashlib.sha256(b).hexdigest()=='452457d74dbcf4a8fa9b20e971009ba97d7c10a366fe9ad7be31dc987300a2a5'
+Path('e07_outer_anisotropic_ports.json').write_bytes(b)
+PY
+cp e07_kl_mass_outer_quiet_even_collar.json "$tmp/frozen.json"
+python3 -IB -W error e07_kl_mass_outer_quiet_even_collar.py
+cmp e07_kl_mass_outer_quiet_even_collar.json "$tmp/frozen.json"
+shasum -a 256 e07_kl_mass_outer_quiet_even_collar.json
