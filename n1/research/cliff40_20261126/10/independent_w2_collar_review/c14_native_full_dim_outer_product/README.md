@@ -1,0 +1,2 @@
+# C14: simultaneous native product of all 3883 outer coordinates on declared small supports
+Two real direct-source annuli and the original 827 quiet caps are preserved. Each other physical exterior coordinate is released over its exact original angular full shell. In that genuine common raw law, the matched two-sheet integrated ratio is strictly below −1.01366e-14 across all prescribed masses. The tiny certified Haar support is >10^-122599 and separate from older support; it is not unrestricted exterior integration or the full physical measure. See [proof](native/PROOF.md).

@@ -726,3 +726,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [E07: fixed native spatial row with exact tilted r](e07_native_exact_tilted_r_pilot/README.md): 216 original marked Pf comparisons and actual held-out conditional row.
 
 - [C16: physical score and exterior collar](c16_native_fifth_score_and_exterior_collar/README.md): same-law score tightening and simultaneous 50 arbitrary + 6 small caps; only pointwise conditional.
+
+- [C14: true full-dimensional exterior product](c14_native_full_dim_outer_product/README.md): simultaneous 3883 coordinates on specified narrow original supports, strict common signed pair.

@@ -1,0 +1,6 @@
+dependent marked c 1 angle chord shell [1.5e-11, 3e-11] N 1.47965380647571e-16 D 2.374832117558586e-16 Haar gain per edge >1e 28
+magnetic B0 11 angle chord shell [1.5e-11, 3e-11] N 1.2483255935365333e-16 D 2.211258358778203e-16 Haar gain per edge >1e 28
+other busy 3042 angle chord shell [4e-11, 8e-11] N 5.137255705326656e-15 D 4.348540126463399e-13 Haar gain per edge >1e 29
+absolute outer geometric Haar lower >10^- 122599
+native actual same-D ratio/raw upper -1.0136682099555815e-14 -2.9672048840788557e-63 D gain >1e 88553
+raw numerator transport 5.410053645330234e-15 positive D overlap 4.353126216939736e-13
