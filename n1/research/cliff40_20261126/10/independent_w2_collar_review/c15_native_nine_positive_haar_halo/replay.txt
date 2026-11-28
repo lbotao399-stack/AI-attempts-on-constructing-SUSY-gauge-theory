@@ -1,0 +1,3 @@
+Restore each *.log.txt to *.log in native/.
+From native/ run python3 -I -B -W error halo.py | diff -u replay-cold.out -
+This replays the exact immutable nine-sphere gate plus the true original exterior/source density transport.

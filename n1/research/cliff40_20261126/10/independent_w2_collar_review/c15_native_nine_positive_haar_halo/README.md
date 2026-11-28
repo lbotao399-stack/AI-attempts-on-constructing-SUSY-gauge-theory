@@ -1,0 +1,2 @@
+# C15: positive-measure original exterior halo with all nine native spheres free
+All nine still have full SU(2) support. The other 3,895 true rooted coordinates may simultaneously vary with total fundamental geodesic displacement <2e-9 rad. The original measured law restricted to this halo (not a mean of normalized quartets) has strict upper −5.16e-11. Its probability is strictly positive, with a tiny certified bound >10^-215804 on the stated original measured chart. No ambient sign or acceptance increment. See [proof](native/HALO.md).
