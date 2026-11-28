@@ -1,0 +1,1 @@
+{"status": "EXACT_AP_TEMPORAL_TRANSPOSE_AND_AVERAGE_CONTROL", "original_source_factors_not_replaced": true, "algebraic_control_not_native_samples": true, "tested_basis_pairs": 72, "nonzero_pairs": 24, "antipodal_last_block_exact_average": "0", "wrong_point_decimation": "-1/2"}
