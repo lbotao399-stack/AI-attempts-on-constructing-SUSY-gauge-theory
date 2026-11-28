@@ -1,0 +1,136 @@
+{
+  "scope": "p1,p2 fixed in inherited broad product; p3,p4 integrated full. Original left and right coupled weights; all odds integrated restricted to six left caps and three right marked-support caps.",
+  "right_mark_odds": [
+    [
+      3,
+      6,
+      5,
+      5
+    ],
+    [
+      5,
+      4,
+      3,
+      3
+    ],
+    [
+      5,
+      6,
+      3,
+      3
+    ]
+  ],
+  "right_anchor_mixed_interval": [
+    "-9572956705283/1000000000000",
+    "-4786478352641/500000000000"
+  ],
+  "liberated_full_Haar": {
+    "left_previously_frozen": 50,
+    "right_odds": 87,
+    "spectator_pins": 2,
+    "right_even": 326
+  },
+  "bounds_v2_v3": [
+    "7/864",
+    "31/20736"
+  ],
+  "right_drift_constants": {
+    "C": "1519/144",
+    "J": "6010/27"
+  },
+  "E": 2896,
+  "left_radius": "1/25000",
+  "cases": {
+    "0": {
+      "pointwise": "-75057703879/7812500000",
+      "cross": "709635828509/500000000000",
+      "true_upper": "-1637622887899/200000000000",
+      "negative": true,
+      "anchor_drift_right": "0"
+    },
+    "1/500": {
+      "pointwise": "-4803247863071/500000000000",
+      "cross": "374795114781/200000000000",
+      "true_upper": "-3866260076119/500000000000",
+      "negative": true,
+      "anchor_drift_right": "890370371/1000000000000"
+    },
+    "1/200": {
+      "pointwise": "-9601821281697/1000000000000",
+      "cross": "2118259682951/500000000000",
+      "true_upper": "-1341325478949/250000000000",
+      "negative": true,
+      "anchor_drift_right": "1112962963/200000000000"
+    },
+    "1/150": {
+      "pointwise": "-9597493092397/1000000000000",
+      "cross": "6420407799727/1000000000000",
+      "true_upper": "-317708529267/100000000000",
+      "negative": true,
+      "anchor_drift_right": "2473251029/250000000000"
+    },
+    "1/140": {
+      "pointwise": "-74968979153/7812500000",
+      "cross": "7158694829573/1000000000000",
+      "true_upper": "-2437334502011/1000000000000",
+      "negative": true,
+      "anchor_drift_right": "11356764929/1000000000000"
+    },
+    "1/130": {
+      "pointwise": "-9594214937187/1000000000000",
+      "cross": "2018424795219/250000000000",
+      "true_upper": "-1520515756311/1000000000000",
+      "negative": true,
+      "anchor_drift_right": "6585579663/500000000000"
+    },
+    "1/120": {
+      "pointwise": "-4795964138791/500000000000",
+      "cross": "2306674791413/250000000000",
+      "true_upper": "-365229111931/1000000000000",
+      "negative": true,
+      "anchor_drift_right": "15457818931/1000000000000"
+    },
+    "1/100": {
+      "pointwise": "-9585126837253/1000000000000",
+      "cross": "506215738547/40000000000",
+      "true_upper": "1535133313211/500000000000",
+      "negative": false,
+      "anchor_drift_right": "1112962963/50000000000"
+    },
+    "1/50": {
+      "pointwise": "-380733962379/40000000000",
+      "cross": "1446813150809/31250000000",
+      "true_upper": "36779671766413/1000000000000",
+      "negative": false,
+      "anchor_drift_right": "44518518519/500000000000"
+    },
+    "3/100": {
+      "pointwise": "-9407052763179/1000000000000",
+      "cross": "102347153743657/1000000000000",
+      "true_upper": "92940100980477/1000000000000",
+      "negative": false,
+      "anchor_drift_right": "100166666667/500000000000"
+    },
+    "1/25": {
+      "pointwise": "-2312809487091/250000000000",
+      "cross": "180802792216981/1000000000000",
+      "true_upper": "21443944283577/125000000000",
+      "negative": false,
+      "anchor_drift_right": "356148148149/1000000000000"
+    },
+    "1/20": {
+      "pointwise": "-9050904615031/1000000000000",
+      "cross": "14083246812293/50000000000",
+      "true_upper": "272614031630829/1000000000000",
+      "negative": false,
+      "anchor_drift_right": "278240740741/500000000000"
+    }
+  },
+  "source": {
+    "ifleft-right-restricted/check.py": "484d2a8c0411584b457ee4128e87744be980d4cc5f79fb7f6f7cc107928983a4",
+    "ifleft74-cycle5-collar/check.py": "1049d63c9b44dbc207a0f822f93a1c730d7eb83274dbe209aab2c28e5f0e9386",
+    "if90-fullglue/check.py": "8512922195b3a34e6fca3c0c5d122e26cfa627bd12d9448ab5f9d44698d2fe86",
+    "native48_orbit_shell_sixth_halves.json": "3d14ea930d3ef0ac0fca0816cb62d33de0a6aab0f80d195cf771597557d8a057",
+    "ifleft74-cycle5-score/receipt.txt": "751a46ed854c37b12576aec2b9f453c59f87bd738c446309b130ac04e1f261be"
+  }
+}

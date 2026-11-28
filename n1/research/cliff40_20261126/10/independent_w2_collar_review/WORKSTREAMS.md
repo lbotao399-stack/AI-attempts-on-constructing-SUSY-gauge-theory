@@ -746,3 +746,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [B08: absolute projected signed-cofactor tail](b08_native_tiny_mass_projected_tail/README.md): full Haar near-singular tail at ultra-small bare mass only, projected bulk unsupplied.
 
 - [E07: directed eight-spatial moment contraction and omitted-mode failure](e07_native_spatial8_moment_obstruction/README.md): original weighted moments exist; rank-eight extrapolation does not certify G.
+
+- [C16: jointly integrate 166 native odds on restricted support](c16_native_joint_166odd_restricted/README.md): physical left/right and p3,p4, nine caps and conditioned p1,p2.

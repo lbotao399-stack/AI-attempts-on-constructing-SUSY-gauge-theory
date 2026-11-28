@@ -1,0 +1,2 @@
+# C16: original coupled 166-odd integration with restricted support
+Integrate all 74 left odds, all 90 right odds and separators p3,p4 under the original coupled Gibbs weight, retaining all 15 marks. With six left caps (1/25000) and three right caps (1/120), the pointwise in p1,p2 actual mixed response has strict upper −.365229111931 on the original left broad product. The posterior covariance is explicitly paid. The remaining p1,p2 are conditioned; nine supports are restricted, and no complement or unrestricted original sign is claimed.

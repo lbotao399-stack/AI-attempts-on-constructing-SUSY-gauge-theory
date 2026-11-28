@@ -1,0 +1,3 @@
+Overlay native/ into the original 13-odd, 18-odd, and left/collar replay tree.
+Run python3 -B ifleft-right-restricted/check.py | diff -u ifleft-right-restricted/receipt.json -
+The right-source incidence and posterior covariance bound require no new radial tapes.
