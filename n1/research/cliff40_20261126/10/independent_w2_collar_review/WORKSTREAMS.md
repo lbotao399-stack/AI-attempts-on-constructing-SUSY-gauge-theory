@@ -860,3 +860,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - Open 835 original C14 quiet caps while retaining a directed negative sign. See [packet](./c14_native_quiet835_sign/README.md).
 
 - C16 exact native minimum terminal separator and original raw factor inventory. See [packet](./c16_native_min_terminal_separator/README.md).
+
+- **C15 correction:** the bare seam contractions are exact; measured comparison factor 1.013 transfers only through Haar-root-independent observables, not the quartet moments. See [scope correction](./c15_seam_observation_scope_correction/README.md).

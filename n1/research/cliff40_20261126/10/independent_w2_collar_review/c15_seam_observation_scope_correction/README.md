@@ -1,0 +1,3 @@
+# C15 measured-residual normalization: clarification of the 1.013 comparison
+
+**Scope correction (after the original replay):** The factor <1.013 is for the measured denominator and observables independent of the integrated Haar root orientations, such as the recorded fine-field seam-stratum prevalence event. Invariance under temporal center signs alone does not suffice. Do not apply this factor to the root-dependent quartet moments P, M or N, their positive/negative parts, or their variances. Those require a separately authenticated even-root moment-kernel comparison. The exact Wilson sign contractions and the fine-field prevalence bound are unchanged.

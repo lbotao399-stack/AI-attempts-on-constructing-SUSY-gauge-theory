@@ -1,5 +1,7 @@
 # C15 native ambient temporal-seam quotient, with an observation-price bound
 
+**Scope correction (after the original replay):** The factor <1.013 is for the measured denominator and observables independent of the integrated Haar root orientations, such as the recorded fine-field seam-stratum prevalence event. Invariance under temporal center signs alone does not suffice. Do not apply this factor to the root-dependent quartet moments P, M or N, their positive/negative parts, or their variances. Those require a separately authenticated even-root moment-kernel comparison. The exact Wilson sign contractions and the fine-field prevalence bound are unchanged.
+
 Original actual AP N6→2, m=−1/2592, beta_W=8, b=1, .003 nonflat rooted intra-cell selector, original 1728 full Haar intercell links, original four opposite spatial T/I output caps at z=log2 and 60 exact output Haar marginals. Work in the actual finite **positive lifted** selected law; no unlifted critical or all-depth claims. Source pins: October 3456e5e75cf8d4cd558955a5c7638fba2d68f464; YM/RG/Block.lean b5b53828c5fb3fe94e1a69a4b0a24625371290ad (31–72); Patch.lean 1ba0ee683120d9355e9501b8139a31e8b8b752b8 (frame/predictor branches); NOTE15 17afe8b9a789252b287ff4faab11af546ad16052 blob e1a695158d0d8dc34b9537e7fa439afc77c68f79 (adjoint carried Q/fermions). Numerical gap/geometry from c15_native_2176_interior_radius003.md (bd5a041fc018cc299403a2bc68f606212d7538d4d413276ed6b1e39b204d1724).
 
 ## Exact quotient on the full continuous support
