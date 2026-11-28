@@ -1110,3 +1110,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - **B08/E07 ratio-three kernel (18:00 UTC):** [Touched edge derivatives span the retained tangent directions](ward_ratio3_kernel/README.md). For all reached edges the kernel is constant; native time12 spatial-loop discrimination fails already. Normal flux has not been shown nonzero for the actual physical clover source.
 
 - **C15 full flat twist (18:10 UTC):** [Exact Wilson/retained two-sided gap diagnostic](c15_commuting_twist/README.md), including spatial-twist rescue, nonzero Wilson corner and growing-volume failure. Fixed original flat gauge family only; not thermal or #149 closure.
+
+- **C15 nonflat fine gap (18:21 UTC):** [AP Polyakov buffer with commutator and ribbon budgets](c15_nonflat_fine_buffer/README.md). Analytic lower bound under explicit inputs. Need independent native blocked C bound and physical same-law evidence.

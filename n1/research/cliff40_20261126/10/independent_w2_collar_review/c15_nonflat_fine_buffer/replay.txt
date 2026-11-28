@@ -1,0 +1,2 @@
+5544 exact scalar controls exclude a Wilson singular modulus below sqrt(mu)/2
+scope: scalar implication only, not coarse C positivity, thermal law or Pf orientation

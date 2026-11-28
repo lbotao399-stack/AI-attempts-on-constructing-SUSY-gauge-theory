@@ -1,0 +1,3 @@
+# A nonflat fine Wilson gap from an AP Polyakov buffer
+Plaquette commutators and one spatially propagated temporal winding buffer yield an explicit fine Wilson singular gap even when spatial torons are not small. The plaquette condition prices both the commutator and the ribbon from the measured holonomy site. It does not imply the separate inverse-conditioned retained C gap, orientation at a signed Pfaffian, or same-law probability bound. This is a conditional half-bridge toward #149, not closure.
+[Analytic proof](packet/proof.md). Re-run the exact rational scalar controls with `python3 -I -B -W error packet/check_margin.py | cmp - replay.txt`; they check the final scalar bound, not the geometric hypotheses.
