@@ -1,0 +1,54 @@
+{
+  "scope": "actual full originally coupled 84 restricted right law at all +e0 external separator, six other right odds still pinned",
+  "base_scalar_reference": [
+    "-2258588042075847/250000000000000",
+    "-90088089267958241/10000000000000000"
+  ],
+  "cap_fully_angular": [
+    "-2150213493732597/200000000000000",
+    "-36460456750863161/5000000000000000"
+  ],
+  "actual_log_kss": [
+    "-53764018569417377/5000000000000000",
+    "-2916142040148213/400000000000000"
+  ],
+  "all_4_independent_raw_jet_intervals_overlap": true,
+  "angular_raw_upper": [
+    [
+      "2565246563/2000000000000000",
+      "801639551/625000000000000"
+    ],
+    [
+      "66132056395007/10000000000000000",
+      "258328345293/39062500000000"
+    ],
+    [
+      "18548446877/80000000000000",
+      "1159277929813/5000000000000000"
+    ],
+    [
+      "3079244094196609/2500000000000000",
+      "12316976376786437/10000000000000000"
+    ]
+  ],
+  "angular_equal_mode_tail": [
+    "2565246563/2000000000000000",
+    "801639551/625000000000000"
+  ],
+  "near_dipole_bound": [
+    "1327435948731/2000000000000000",
+    "829647467957/1250000000000000"
+  ],
+  "physical_raw_multiplier": "256^61 (no extra 10^225 for node-based closure)",
+  "raw_k_center": 168,
+  "source_hashes": {
+    "if84-nearmono125.csv": "3ddb6ec3174d5d5a7acc47f24cd3393512af393683c7abd8e1943fd5a1314b82",
+    "if84-nearmono131.csv": "fa3c9c4b152d245695787d2ccb652b5913055b297f192936ddd7e0558144c54c",
+    "if84-detmono125.csv": "afc9ef7e9c4db0bb07036961344d6d8345afe5bf34d779fca663288d8d3fe3e4",
+    "if84-detmono131.csv": "8db34663646ced7cc730901b710116374c4e92b8b73bb832dfb0f1aa0d2772e8",
+    "native48_orbit_shell_sixth_interface84_nearmono.cpp": "a68472294645c1e9e97754198d387392e6c68e211d580d29585fb7f9437d2267",
+    "native48_orbit_shell_sixth_interface84_detmono.cpp": "35fcfe061820afeb2094bfa6470ff852e466956b5c015972938293b537e9383a",
+    "if84-front-exact.json": "36108d1f2059911217b43d3eed227aea8563ee658155083086c559dd67cdabe7",
+    "native48_orbit_shell_sixth_hinge_close_exact.json": "e5cf8f525e9ff4f06d9908ae33d249068354fa7c2e849afdccb9b192359e4b37"
+  }
+}

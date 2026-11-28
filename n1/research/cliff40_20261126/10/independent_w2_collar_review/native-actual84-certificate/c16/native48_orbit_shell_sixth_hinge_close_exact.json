@@ -1,0 +1,44 @@
+{
+  "scope": "80 actual all-e0, actual joint 26 release, fixed remaining 10 right odds, not full native orbit",
+  "one_cap_normalized_log_kss": [
+    "-9021608917825951/1000000000000000",
+    "-90215521772741/10000000000000"
+  ],
+  "actual_normalized_log_kss": [
+    "-9023335954311791/1000000000000000",
+    "-9019825140787093/1000000000000000"
+  ],
+  "arithmetic_model_l1_raw_second_over_Z": [
+    "472566273/10000000000000000000000000",
+    "478157471/10000000000000000000000000"
+  ],
+  "scaled_raw_kss_over_Z": [
+    "-5796453732959494529/500000000000000",
+    "-11592907431013437461/1000000000000000"
+  ],
+  "cap_exact_zero_odd_jets": true,
+  "actual_l2_excluded_by_symmetry": true,
+  "centered_k_shift": 168,
+  "correct_raw_scale": "physical = 256^(48+13) * 10^225 * stored contraction; physical k subtracts paired 168",
+  "prior_near_scope_erratum": "256^226 was a total-factor tally confused with scaled edges; true near scale 256^48*10^225",
+  "old_hinge_point_modes_reconstructed_overlap": 12,
+  "all_3460_common_hinge_coefficient_duals_overlap": true,
+  "transport_value_k_ratio_err": [
+    [
+      "941882238266031/1000000000000000000000000",
+      "58867639891627/62500000000000000000000"
+    ],
+    [
+      "4161053111277767261/500000000000000000000000",
+      "8322106222555534523/1000000000000000000000000"
+    ]
+  ],
+  "sha256": {
+    "native48_orbit_shell_sixth_near_exact.json": "9d4fa1e831ade7b5b590d37f597208b0ce24f59eb9a3085fcfdc92a82383db63",
+    "native48_orbit_shell_sixth_detpayload_exact.json": "7d13559875161dc616d39359082c5816243471af2df63ae4cdde5ff4e71872c6",
+    "native48_orbit_shell_sixth_hinge_close.cpp": "c084fbeb69d69b43f1ba9b741dd46a0d663e152d47c351abd284628009884405",
+    "hinge-close125.csv": "47e8cf3dcd703996af414dd115b46135d8bbfd2f5db66d5b8272782b3cf2d397",
+    "hinge-close131.csv": "28af277407df1a8acec0d8323f46f9c35be8ad0c45e978d43983335d9a269082",
+    "native48_orbit_shell_sixth_near_tail_exact.json": "d0599febed4fce8fc40d3181834c10803ab1dbe6cdbfd8489ebfb8649ac3a13c"
+  }
+}
