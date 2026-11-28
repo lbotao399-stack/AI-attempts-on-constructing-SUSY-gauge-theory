@@ -1062,3 +1062,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 2026-11-28 22:20 Beijing, C14: [moving whole w with complete target mass](c14-native-full-w-target-mass/README.md). 1498176 new real signed native atoms, exact positive w-integrated ratio, other exterior stays fixed.
 
 - 2026-11-28 22:30 Beijing, C15: [actual nonflat mirror second moment witness](c15-native-nonflat-odd-witness/README.md). Exact residual and two field orientations; strict squared response not canceled by reflection, no ambient magnitude or sign.
+
+- 2026-11-28 22:40 Beijing, E07: [six verified real high-mass weighted nodes](e07-native-six-high-b-nodes/README.md). All six negative, 82.73% cubature weight, four remaining terms and high-band sign unproved.

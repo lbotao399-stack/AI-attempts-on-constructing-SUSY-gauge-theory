@@ -1,0 +1,13 @@
+From scratch copy of native:
+for f in *.jsonl.txt *.log.txt; do cp "$f" "${f%.txt}"; done
+for j in 2 6; do
+ s="fifth-spin2-highmass-gj$j"
+ python3 -B -W error "$s-merge.py" > m.replay
+ cmp m.replay "$s-endpoint.json"
+ python3 -B -W error "$s-verify.py" > v.replay
+ cmp v.replay "$s-verified.json"
+done
+s=fifth-spin2-highmass-gj234567-actual-weights
+python3 -B -W error "$s.py" > weights.replay
+cmp weights.replay "$s.json"
+This reconstructs the two newly published native endpoint intervals from original receipts, then exact six-node aggregation using four earlier sealed endpoint results. Native generator and optional omission standalone rerun need the pinned earlier larger tape.
