@@ -1,0 +1,1 @@
+python3 -I -B -W error native/check.py | cmp - native/check.out

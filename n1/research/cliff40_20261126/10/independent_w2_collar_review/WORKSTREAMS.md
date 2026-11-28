@@ -1056,3 +1056,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 2026-11-28 21:50 Beijing, C14: [true full p/x/r angles on original complete target mass](c14-native-full-p-x-r-mass/README.md). Additional 665856 atoms, five exact cold joins under fixed w and macro Q exterior; ambient and w radius not covered.
 
 - 2026-11-28 22:00 Beijing, C15: [ambient mirror-odd same-law receiver](c15-native-mirror-odd-moment/README.md). Exact structural test with moving-source negative control, no actual ambient second moment yet.
+
+- 2026-11-28 22:10 Beijing, B09: [both original source boundaries fully Haar](b09-native-141264-both-boundaries/README.md). 139968 left +1296 jointly interacting right; same-law conditional sign under fixed interior, not full B09 or B08.
