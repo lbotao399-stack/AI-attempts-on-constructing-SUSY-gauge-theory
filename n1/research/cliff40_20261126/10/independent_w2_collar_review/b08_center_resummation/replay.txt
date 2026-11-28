@@ -1,0 +1,4 @@
+python3 -W error surface/check.py > surface-replay.out
+cmp surface/check.out surface-replay.out
+python3 -W error contours/check.py > contours-replay.out
+cmp contours/check.out contours-replay.out

@@ -1,0 +1,5 @@
+# B08.3 center reduction and finite-volume conditional error
+
+Exact native input: open PR #166 head 1f014a7797c1b7c8b9208652b4343c710bf8ae8f, Eqs. 23–27, N=36, beta=4 log N, AP fermion time, t=N/3. The first note explicitly eliminates every center bit from the full-law observable, with signed projective cofactor and Pfaffian retained. Its positive-stratum estimate shows why a low-cardinality expansion in plaquette characters does not work there. The second note gives the complementary conditional low-temperature contour bound with the physical trivial-homology constraint, retaining the same Wilson law.
+
+An independent reader reviewed the original leaves, signed cofactors, torus rank, dual homology and contour counting, and cold-reproduced both outputs including the literal spatial-axis enumeration. Scripts require only Python 3. See replay.txt. These are a reduction and a conditional inner-integral estimate, not an evaluation of the full raw integral. The global outer signed estimate and an actual mass root remain open. No acceptance credit claimed.

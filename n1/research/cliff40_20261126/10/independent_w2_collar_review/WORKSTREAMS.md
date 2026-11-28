@@ -612,3 +612,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 14:10 CST C16 [native second loop and nine actual odd fields](c16_native_nineodd_second_loop/README.md): exact angular contraction and full source sphere on pinned geometry. No score change.
 
 - 14:15 CST C15 [five original full SU2 links and native measured RMS](c15_native_five_full_links/README.md). True nonfactorized block, original observed z=log2 negative mixed response, 3899 coordinates fixed. No score change.
+
+- B08.3: [exact center parity reduction and physical trivial-homology defect bound](b08_center_resummation/README.md), native N=36. Closed-surface truncation obstruction and independent conditional two-leaf error <2.134e-10 for all beta*w >= 4, no outer signed integral/root claim.
