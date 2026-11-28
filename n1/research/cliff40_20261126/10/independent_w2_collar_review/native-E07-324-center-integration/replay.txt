@@ -1,0 +1,1 @@
+python3 -I -B -W error filter/check.py sources/ward_sample.py sources/screw_linear_mark_transfer.py | diff -u filter/receipt.json -

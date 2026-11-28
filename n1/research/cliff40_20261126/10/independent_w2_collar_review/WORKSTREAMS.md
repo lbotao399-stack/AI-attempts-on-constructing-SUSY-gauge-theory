@@ -544,3 +544,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C15 whole selected-law sufficient sign test: compare three uniform-observation z=0 moments (even square, even variance, odd square), either side dominating by factor 1.032 certifies z=log2 sign. The three native Wilson–Pfaffian reference moments are not yet bounded. Strict exact and independent blind review.
 
 - B08 original static-charge decomposition: real first-weak law is a signed sum of nonnegative external-charge traces with mixed coefficient signs. Native six-staple controls cross the exact neutral/first-charge threshold 1.0003256 with ratios >2.67174 and absolute <.15651, so no uniform condition suffices. Independent exact replays; outer weighted difference and higher charges still open.
+
+- E07 original odd-screw full exterior: exact-cover selection integrates 324 native center signs, one per marked-slice plaquette and never >1 per 4D plaquette; literal clover leaves get tanh(8H), Wilson receives positive cosh. Soft conditional source-product cap <1/64 and a genuine strong nonflat negative region survives. Not a full sector sign or normalized comparison.
