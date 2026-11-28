@@ -888,3 +888,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - Close all 36 actual B08 pair-restricted transverse incidence channels. See [packet](./b08_native_mixed_pair_all_orders/README.md).
 
 - Certify the natural half-Wilson B08 divided overlap using Markov Jensen. See [packet](./b08_native_weighted_overlap_jensen/README.md).
+
+- Isolate the original B08 Wilson inverse dressing norm barrier. See [packet](./b08_wilson_inverse_norm_barrier/README.md).
