@@ -1,0 +1,59 @@
+# C15: all 192 original carried spin/color slots, rooted-score moments and native contact bounds
+
+Use the same actual selected finite AP N6→2 first positive lift: original .003 physical rooted intra-cell window, 1728 unrestricted intercell links, original m=−1/2592, b=1, beta_W=8, independent z=log2, true original W·Pf·complete-tag law with four observed T/I coarse caps and 60 normalized original Haar marginals. No alternate weighting, source positions or all-tags smoothness assumed. Actual original 16 coarse sites × 4 spin × 3 adjoint-color slots give 192 coordinates; all 18,336 pairs in one original fixed site→color→spin order are covered. This is the true inherited carried **quadratic** Majorana tensor, not all fine open η fields or higher/generated interactions. All 1280 pure rooted fine gauge freedoms previously integrated fix these 16 source centers, so this carried basis is not changed by removing those fine gauge coordinates.
+
+Canonical NOTE15 physically defines (L=D_W+Q^*Q, G=L^{-1}, S=I-QGQ^*) at b=1, charge (C_c) is isometric and (C_c S) antisymmetric. Write (mathbf A=-C_c S) as the full raw two-form of the normalized inherited exponent in the same fixed Grassmann coordinates. Its entries indexed i<j are exactly the ordered degree-two coefficients. Here operators may be complex in the pinned spin representation, and inequalities are square-matrix operator norms, hence also for any fixed real/imaginary component or normalized pair of arbitrary original basis vectors. No multiplying constants by number of source pairs. A general coefficient linear contraction pays its dual nuclear norm.
+
+## Common physical derivative/contact for every literal fine link and basis pair
+
+Original positive nonflat coherent chart has physical (Re Lge g=1295/2592-.027); therefore (N=1/g, |QG|,|GQ^*|<B=1.456, |S|<S_*=1.002), by the actual energy comparison with Re L≥Q^*Q−|m|. At any one fine physical unit angular direction,
+    dS=−S(dQ)GQ^*−QG(dQ)^*S+QG(dD_W)GQ^*.
+This is the full inherited source derivative, not only a direct Q contact or local scalar fixture, and (|dmathbf A|le2S_*B|dQ|+B²|dD_W|). Every original link has two Wilson endpoint hops with local projector norms 1 and adjoint angular derivative ≤2, so (|dD_W|le2). For an intercell link, (|dQ|=0) literally. For any intra-cell link, orient it from one already reached lattice offset to an unreached coordinate in the unwrapped original 3^4 cell. If k of the other coordinates are already nonzero before this outward step, a length-ℓ monotone native path hits that edge on the physical (k+1)-st step with fraction k!(ℓ−k−1)!/ℓ!, at a compatible endpoint, zero otherwise. This includes true negative orientation by reversing the link tangent; antiperiodic signs do not enlarge norms. Squared fractions over all actual compatible endpoints:
+  
+| original intra-cell class k | per-cell physical links | squared hit sum | uniform full ordered dA norm |
+|---|---:|---:|---:|
+| 0 | 8  | 13/3 | <5.60 |
+| 1 | 48 | 7/18 | <4.65 |
+| 2 | 96 | 1/8  | <4.48 |
+| 3 | 64 | 1/16 | <4.41 |
+
+The original 1/9 row norm and adjoint slope 2 give exact (|dQ|le(2/9)sqrt{	ext{squared hit sum}}). Intercell norm <4.25 (all 1728). The table applies even to gauge-tree directions before quotient; thus in particular to all genuine physical independent chart directions. It is a common all-source bound at the same actual transported fields, not 18,336 separate sampled values. Direct marked endpoint terms vanish bilinearly if both external vectors have no source-cell support where dQ lands, but the inverse/contact term must still be retained.
+
+## True complete rooted conditional matrix kernel, retaining sources at the eliminated root
+
+At any fixed raw original U, actual complete tag t, and literal retained cap values, physical W,Pf and fine law are unchanged across embedded gauge frame integration. An original spin block of carried source between coarse X,Y transforms as (R_{g_X},M_{XY},R_{g_Y}^T), (R=mathrm{Ad}) on the original fixed color basis. In each needed rooted quaternion h, this is a polynomial of degree 0 if no index at h, degree 2 if one index at h, or degree 4 if both at h. It is even under h→−h, even for source spanning both endpoints of one truly retained pair. Between two different retained pairs no independence of fine U,t is implied, but the genuine four centers form two disjoint opposite-link pairs, so their auxiliary Haar factors can be integrated successively at fixed raw U,t and real cap values. At an isolated unobserved center, original Haar integration kills an unpaired adjoint factor; two indices there give exact scalar invariance ((mathrm{Tr}M/3) at same spin block). Never throw away a root variable on which the raw fixed colored source depends.
+
+For any one actual opposite-root conditional, observed exponent has exact form exp(z h·v), (v=M^T g) in an appropriate same fixed quaternion convention, (M=A+B_2) of the two orthogonal native link maps, (|v|le2), (|dot v|le1) for one actual unit coarse terminal angle. For every scalar/matrix polynomial (P(h)=sum_alpha p_alpha h^alpha) of this actual source (any of these 192 basis indices),
+    ∫ P(h) e^{z h·v} dHaar(h)
+       = ∑ p_α z^(-|α|) ∂_v^α F(||v||²),
+    F(s)=Σ_(n≥0) (z²s/4)^n/[n!(n+1)!].
+Original score insertion is exactly (dot v·
+abla_v) of this whole tensor expression, through degree five if needed. The expression is entire at v=0. For a single Ad entry its homogeneous quadratic is harmonic in four quaternion coordinates, so (int R_h e^{z h·v}=(4/z²)F''(||v||²),R(v)) with polynomial R(v), not an assumed independent direction. A two-index same-root source requires degree-four terms, not merely multiplying two degree-two averages. Exact spherical monomial tester verifies every degree ≤5 at several expansion orders using explicit S³ even coordinate moments (analytic identity all orders). The remaining root, full original tag and fine Haar integrals are not silently replaced by independently normalized samples. This is an explicit exact all-basis conditional solver, not a computational claim that the full gigantic tag sum is cheap.
+
+### Native scalar, axial pair and symmetric-traceless spin-color projection at one actual marked endpoint
+
+After exactly integrating true observed coarse caps to central kernel h_η as in prior native class packet, fix original U,t. At a given original site of the scored pair, decompose any actual color subblock M at chosen two spin slots into scalar (sigma I), skew (J(a)) (orientation (J(a)_{jk}=a_i)), and traceless symmetric T. Let (p=p_0+r n) be original loop prediction and (D_η(r)) actual conditional same-pair denominator. With (L_ell(r)=½∫_{-1}^1 P_ell(t) h_η'(r t)dt), exact own-root Haar of real longitudinal raw score times this block reads
+    (-p_0/D_η(r),[sigma I L_0(r)+ (acdot n)J(i)L_1(r)
+                + (n^T T n)(3 ii^T-I)L_2(r)/2]).
+Use analytic zero/continuous limits at r=0. Proof: average over rotations fixing n to reduce T to ((n^T T n)(3nn^T-I)/2) and a to its n projection, then average rotated n on latitude t in actual own-root Haar. This holds for every chosen spin block, both arbitrary scalar/skew and traceless color components. The other observed pair and original tags remain same positive factors. This is the **raw score moment normalized by the real conditional denominator**, not conditional covariance unless appropriate source/marginal factors are also subtracted. 
+
+The three exact scalar coefficients have universal sign/brackets:
+- (L_0(r)>.118): leading n=1 derivative constant c1² k1², rest odd n≥3 bounded by (|U'_n|le n²(n+1)) and factorial c_n tails at z≤.694; tiny actual cap κ1≥1−η²/2.
+- (L_1(r)/r>.003) from previous genuine even n=2 class kernel, not repeated independent mark fit.
+- (L_2(r)/r²>3.6e−5): leading n=3 c3²k3²(4/5)r², κ3≥1−(5/2)η²; (P_2(t)=(3t²−1)/2), moments ∫P2 t²/2=2/15, ∫P2 t⁴/2=4/35. n=5 exact polynomial upper and n≥7 factorial n^6 Taylor remainder use the actual U_n third derivative upper by Markov three times, vanishing constant/linear moments, and positive exact z/η bounds. All strict finite calculations replayed. These signs do not assert same sign for every source matrix, gain from nonmatching cross-site sources, or absence of cancellation when summing original labels.
+
+## Simultaneous uniform whole-body covariance and mixed response, even when source sits at both roots
+
+For any arbitrary original source matrix, normalize the actual retained opposite root h with density exp(z h·v)/F(s). Since (mathbf A(h)=mathbf A(-h)), pair these SAME original h values rather than assuming (mathbf A) independent of h:
+    (int mathbf A(h),z(h·dot v)e^{z h·v}dh
+        =int mathbf A(h),z(h·dot v)sinh(z h·v)dh).
+Using norm (|mathbf A|le S_*), (sinh(z|h·v|)le z|h·v|mathrm{sinhc}(z|v|)) and true (int |h·v'||h·v|le|v'||v|/4), the normalized operator score numerator norm ≤(S_* z²|v|mathrm{sinhc}(z|v|)/(4F(s))). Exact positive series at (z|v|le1.388) give sinhc/F≤1.092534 (sinhc-F coefficients nonnegative by the increasing factorial ratio; geometric tail bounded), so after keeping every remaining actual likelihood/label/Haar weight, 
+    (|mathbb E_mu[mathbf A S_i|U]|<.264) (outward .263628020).
+The original longitudinal score mean is zero by verified physical seam/center cap parity on this same body; hence the whole measured (|partial_	au E_mumathbf A|) is <.264 for all basis driven shape directions considered here. Do not infer covariance exactly zero for all marks. If B depends only on the own root use prior sharper .049 directional bound; this all-source bound covers both-root dependence and arbitrary site pairs. Separately scalar same-normalized conditional score absolute ≤ z²/4 by true orthogonal pair structure, regardless of source being present.
+
+For an arbitrary actual compact fine Haar vector field X supported inside its changed physical coordinates (so that same chart is preserved), assume no dependence on external terminal or auxiliary native root/tag variables. Using same weak compact-flow identity with J=−div X (no smooth fine tag branch assumption), (partial_{lambda	au}E_mumathbf A=mathrm{Cum}_mu(mathbf A,J,S_i)). Then the two exact terms with E[S_i]=0 and centered J:
+    (E[(J-EJ),E[mathbf A S_i|U]]-E[mathbf A],E[(J-EJ),E[S_i|U]]).
+Consequently the full original same-body mixed operator response is bounded by (.385,operatorname{sd}_mu(J)) (exact coefficient upper .384277838). This is a simultaneous source-operator-norm statement and includes the original D+Q, Wilson/Pf and weak tag terms under actual Haar differentiation, not a covariance computed after freezing the physical weight. It does not imply general flows have small sd(J), complete higher-order source convergence, or admissible critical histories.
+
+## Reproducibility and remaining bridge
+`python3 -I -B -W error verify_all_original_source_basis.py` for actual physical path geometry, all-source contact and quantitative Haar/Legendre bounds; `python3 -I -B -W error verify_source_haar_tensors.py` for exact ordered-source root monomial transport. Past original short exact n=2 class proof and native root cap derivation included as source evidence. Original canonical NOTE15 17afe8b9a789252b287ff4faab11af546ad16052 blob e1a695158d0d8dc34b9537e7fa439afc77c68f79; actual October source 3456e5e75cf8d4cd558955a5c7638fba2d68f464 Block b5b53828c5fb3fe94e1a69a4b0a24625371290ad / Patch 1ba0ee683120d9355e9501b8139a31e8b8b752b8. Canonical same-body C15 normalized derivative obligations (#144/#156) do not yet have the required all-scale, full graded source/positive historical input and actual generated-contact estimates. B08 physical tuned beta/mass and same-scale actual Ward signal remain separate. This result is the finite original inherited quadratic basis bridge only; no signed bare physical law inference, complete C15/B08 acceptance or official score. CPU no sampling, Git or push.

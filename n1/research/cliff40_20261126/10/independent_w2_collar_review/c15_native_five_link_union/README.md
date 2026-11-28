@@ -1,0 +1,2 @@
+# C15: original five-link complement expansion
+A fifth original link now ranges over full SU(2) with its native Pfaffian and source mixing intact. The common denominator covers five raw moments. The direct interval gives G4 < −2.1718e−8; the full correlated variance bound gives G4 < −9.7805e−8 on the five-link shell union. The retained actual mass is over 99.9720% of this local parent and more than 1.105e12 times the prior local charged support, but remains tiny relative to the complete ambient complement. This is not a whole-complement sign.

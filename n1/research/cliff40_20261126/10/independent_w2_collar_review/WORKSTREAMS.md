@@ -798,3 +798,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C14 uncut equal-volume r-pair: odd Wilson remainder bounded and exact degree-four cofactor receiver; net sign remains open. See [packet](./c14_native_paired_even_cofactor/README.md).
 
 - B08 exact original temporal-link source harmonics and sharpened absolute marked squared tail. See [packet](./b08_native_temporal_link_moment/README.md).
+
+- C15 original five-link wider exterior shell union with true Pf/source cross coupling and exact same-denominator replay; still only local support. See [packet](./c15_native_five_link_union/README.md).
