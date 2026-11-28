@@ -1,0 +1,2 @@
+With NumPy and SciPy installed: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 python3 -I -B -W error fixture/check_native_six_rhs.py
+Expected and rerun logs are included; only elapsed fields are intrinsically time-dependent on the verified machine.

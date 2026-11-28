@@ -1,0 +1,8 @@
+native nonflat 0 Cheby residual 8.471e-08 BiCGSTAB residual 6.037e-12 diff 1.424e-08 independent Haar max error 1.11e-15 elapsed s 5.51
+original pointwise raw P, N2, M2, M 1.1721841587303736e-33 4.262049442260718e-06 0.4530733916434309 0.6731062107574729
+native nonflat 1 Cheby residual 8.433e-08 BiCGSTAB residual 1.719e-11 diff 1.375e-08 independent Haar max error 9.992e-16 elapsed s 5.96
+original pointwise raw P, N2, M2, M 8.54373389185416e-08 2.8893999974577422e-06 0.451636274341203 0.6720381768976154
+native nonflat 2 Cheby residual 8.471e-08 BiCGSTAB residual 1.85e-11 diff 1.422e-08 independent Haar max error 1.665e-15 elapsed s 5.99
+original pointwise raw P, N2, M2, M 1.817219170429267e-07 3.36196884004325e-06 0.4520682408176658 0.6723593683153272
+native nonflat 3 Cheby residual 8.087e-08 BiCGSTAB residual 1.763e-11 diff 1.212e-08 independent Haar max error 6.661e-16 elapsed s 6.06
+original pointwise raw P, N2, M2, M 4.2109086489251754e-08 4.1330597189692675e-06 0.45175988052005106 0.6721298258770236
