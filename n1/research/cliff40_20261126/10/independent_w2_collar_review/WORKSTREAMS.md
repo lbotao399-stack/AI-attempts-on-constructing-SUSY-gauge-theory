@@ -1194,3 +1194,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 2026-11-29 07:30 +08: E07 [ambient SU2 cylinder](e07_coherent_ambient_open_cylinder/README.md), positive Haar and oriented finite-volume contribution with no complementary integral sign.
 
 - 2026-11-29 07:40 +08: E07 [full V harmonics and thermal receiver](e07_full_v_harmonic_receiver/README.md); exact projection and sufficient threshold with interference retained, physical moment evaluation still outstanding.
+
+- 2026-11-29 07:50 +08: C15 [actual conditional support](c15_normalized_full_gauge_support/README.md) under the declared positive-body assumption resolves the support premise, not tuned spin rank.

@@ -1,0 +1,1 @@
+2 fixed coarse values: all 4 fine atoms in support; gauge kernel invariant; body tilt changes orbit odds 3:1
