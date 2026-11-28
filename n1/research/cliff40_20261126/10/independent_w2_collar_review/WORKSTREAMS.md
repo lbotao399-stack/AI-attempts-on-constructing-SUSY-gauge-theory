@@ -515,3 +515,6 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 
 ### 2026-11-28 09:46 Beijing: exact parity, same-weight signed cancellation and beta8 phase reversal
 [Proof and independent native checks](native-quartic-parity-and-beta8-reversal/README.md). C15 odd induced quartic exactly zero; B08 literal common-weight pairs cancel locally; E07 physical quotient conditional momentum ordering hits both signs. No ambient proof.
+
+### 2026-11-28 09:51 Beijing: actual full k and matched complement negative
+[Exact native evidence](native-whole-k-and-matched-complement/README.md). Reconstruct signed angular polynomial then integrate whole physical SU2 k, subtract same-law old annulus. l .002 and remaining exterior fixed; threshold for fully releasing l recorded.

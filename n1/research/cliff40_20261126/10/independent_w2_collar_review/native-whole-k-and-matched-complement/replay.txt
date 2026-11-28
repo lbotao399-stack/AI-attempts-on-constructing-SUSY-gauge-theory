@@ -1,0 +1,1 @@
+cd c14; python3 -W error -B e07_full_k_c2_conditioned_complement_gate.py. Includes native coefficient source and frozen original per-sheet port tapes. To cold rebuild, use the prior pinned original native setup and source archive, commands in proof; that is distinct from parent's exact interval recomputation.
