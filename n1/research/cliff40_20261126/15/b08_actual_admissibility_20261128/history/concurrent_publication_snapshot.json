@@ -1,0 +1,323 @@
+{
+  "scientific_input": "f3692cd2fc578b86139bd51bf7a3cdeee04b4c5c",
+  "publication_base": "05ee770eb6127df1cf5a768a85c020b702102ccd",
+  "publication_base_tree": "ffbe61a4367612a602df753567a207897b51c82c",
+  "parent": [
+    "f3692cd2fc578b86139bd51bf7a3cdeee04b4c5c"
+  ],
+  "concurrent_new_blobs": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/CONCURRENT_INTEGRATION.md",
+      "sha": "2702f3d19e3ba65e5a5be9eca8ad449ed9619b95"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/README.md",
+      "sha": "af3a4941a54bdf0889c869efc817cfca60de456c"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/WORK_PACKET.md",
+      "sha": "344f70fc23c7adb00f181f166a484307ac9e0bb6"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/acceptance/color_and_interval_review_replay.json",
+      "sha": "fc85e1a94b20c9a97abb36c6978deff677ea8390"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/acceptance/complete_temporal_clover_commutator.md",
+      "sha": "09eee1a790650358b7e953f08e343f08bb44705a"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/acceptance/concurrent_synthesis_independent_review.json",
+      "sha": "9056f92fa90cee954146c86a91b1fcaf84d4c327"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/acceptance/concurrent_update_addendum.md",
+      "sha": "166e3ab659cb279c2aa83be126cb648ed817d313"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/acceptance/concurrent_update_review_receipt.json",
+      "sha": "bcbb66af3f8f1d38db653ba3986b8326d4de9d62"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/acceptance/consistency_replay.json",
+      "sha": "2fef14f43a1df97a5af0cc3a001f9637388a7bc2"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/acceptance/consistency_source_pins.json",
+      "sha": "cd85705cd2c5e6b551a9781efe8a3f320d689f1e"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/acceptance/cubic_and_real_seed_independent_review.md",
+      "sha": "e315da838ba5f5a30a94fd69f55d47330fe80cb1"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/acceptance/final_acceptance_audit.md",
+      "sha": "2d41e125e4f086542780e0e70dc083738ae0eb32"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/acceptance/independent_review_receipt.json",
+      "sha": "b7bc7e7f5f976dea4188beedd4ddf86b8527aff4"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/acceptance/independent_small_period_cubic_replay.json",
+      "sha": "e1eb54cf95c2feac06e71cd85f91eff018d46447"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/acceptance/inputs/polynomial_full_current_response.md",
+      "sha": "30eacc3a0a63b289689f6081e673376358205ea8"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/acceptance/inputs/temporal_clover_sources.md",
+      "sha": "3b7dba0c5327349111559c0e0d488c220c8fbc9e"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/acceptance/kinetic_and_color_independent_review.md",
+      "sha": "192ea8ceb51a2d2e174f4950ad6f7a62d9844133"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/acceptance/live_scope_snapshot.json",
+      "sha": "1fda8e04b208b0d1e9be16e72504421ec22fcf8c"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/acceptance/original_target_and_physical_strategies.md",
+      "sha": "c0afd95f153a35b007d3d263bcfe045689c5301d"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/acceptance/replay_color_and_interval_review.py",
+      "sha": "e1bcfdc338b70371feaea28df39c020b4a59e676"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/acceptance/temporal_clover_author_receipt.json",
+      "sha": "87b801680a0403baf40104e2ff85fa4923c71967"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/acceptance/verify_cubic_product_table_independently.py",
+      "sha": "16dbd7c8ff047529d4d4c89f56d51b7bf03a1e3f"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/complete_seed/author_receipt.json",
+      "sha": "39f85efc4cc085eea330e14d24a0e18dd4040a1b"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/complete_seed/certified_complete_real_generator_derivatives.md",
+      "sha": "6d132c4d445ded4b98b31e1e4844908c94ff81b9"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/complete_seed/full_rational_covariance_negative.json",
+      "sha": "d0487f488160dfe75b65906266a14ac73a9bc231"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/complete_seed/full_rational_covariance_positive.json",
+      "sha": "a997f67ee6906079980f08a1395b5915208ca283"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/complete_seed/full_rational_original_cubic_seed_negative.json",
+      "sha": "b18f6d29ec33d521ac7a715592ea70f13e167727"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/complete_seed/full_rational_original_cubic_seed_positive.json",
+      "sha": "49347478263b8c18e5c470326cfd9c5afc8cb5ec"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/complete_seed/verify_full_rational_covariance.py",
+      "sha": "cbf46f40ecbfe9ef0979d9d118a9e8adb92a2f5e"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/complete_seed/verify_full_rational_cubic_seed.py",
+      "sha": "c9f3cfc65a0ac080cac02fc9a6de3e7fd9b5553c"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/coordinator_analytic_review.json",
+      "sha": "fc40780d3a5a27fe96e2a2270fe3e550c2f12ed5"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/coordinator_concurrent_review.json",
+      "sha": "08c0816e4ab012a9d07ea8be16fa5912bb23c8cb"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/integrated_tuning/README.md",
+      "sha": "1150f91015df099d4499ff55ae3ab36679ca6cbc"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/integrated_tuning/author_receipt.json",
+      "sha": "d634d1872bebd281318a0dfe277553eff093bf2e"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/integrated_tuning/complete_original_spatial_cubic_product_table.json",
+      "sha": "944efc053d2e0b28d258a3ec1947e7d7e93055fe"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/integrated_tuning/complete_thermal_cubic_covariance_negative.json",
+      "sha": "f1f3b0aff34b031a51c9a3f9526b06c20f091eeb"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/integrated_tuning/complete_thermal_cubic_covariance_positive.json",
+      "sha": "bbf5e2325320809fddaa506c500aee54c69ed88b"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/integrated_tuning/concurrent_bridge/author_bridge_receipt.json",
+      "sha": "4d45b7b4449f0397fb9cfaedd018e521640bfa31"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/integrated_tuning/concurrent_bridge/balanced_central_generator_bridge.md",
+      "sha": "773977bee98869c04cd8da8d0514896a0d7cbc14"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/integrated_tuning/concurrent_bridge/balanced_central_generator_bridge_checks.json",
+      "sha": "fc354eb206172ee17adfeaee76ae239d2f9ca058"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/integrated_tuning/concurrent_bridge/verify_balanced_central_generator_bridge.py",
+      "sha": "53b4294e64b35c3fc69fe1d84d2fa0521b3e5ad9"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/integrated_tuning/independent_rational_seed_negative_review.json",
+      "sha": "8fbf6fa68aa355053d23cb48a9fea219fe6518fe"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/integrated_tuning/independent_rational_seed_positive_review.json",
+      "sha": "def2cf0cee31abb86d69d31e381234d7de0a835b"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/integrated_tuning/original_flat_generator_jet_checks.json",
+      "sha": "6a0fb0f9530174f405456c9115c5f3ef43c45ea1"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/integrated_tuning/original_flat_generator_jets.md",
+      "sha": "53dce96ffd82dabd121417c58a5e18688c70378a"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/integrated_tuning/original_spatial_cubic_seed_negative.json",
+      "sha": "e9755af82c2896547f74c56c0ac8835e34d32e17"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/integrated_tuning/original_spatial_cubic_seed_positive.json",
+      "sha": "d900451f4e87ef1b9ac6eecf6a59b8d35673c327"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/integrated_tuning/review_rational_seed_independently.py",
+      "sha": "ab57566232c13b733bac9e62b2a3bba36408503f"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/integrated_tuning/source_registry.json",
+      "sha": "d0b43d355775978e52186e6cbbd91ad2c0609164"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/integrated_tuning/sources/current_and_ward.md",
+      "sha": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/integrated_tuning/sources/original_condition.md",
+      "sha": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/integrated_tuning/verify_complete_thermal_cubic_covariance.py",
+      "sha": "73a0bcad7f6e3b768da183fa03fe6c785b19d99f"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/integrated_tuning/verify_original_flat_generator_jets.py",
+      "sha": "0a533be30352c69714806b325aaab89635899181"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/integrated_tuning/verify_original_spatial_cubic_seed.py",
+      "sha": "7622250858a11c84d55a379f6de2eb95b329b5db"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/verification_manifest.json",
+      "sha": "666aacc240666090a35b0f8ca6535cbcb8a39d41"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/ward_mass/attempted_relative_remainder_bound.md",
+      "sha": "884acf4c2fcaf8d4df0687c3d0d775cac015edbe"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/ward_mass/author_receipt.json",
+      "sha": "707c9b382ea844946c5f3d8cc6f9212f807dc830"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/ward_mass/color_remainder_author_receipt.json",
+      "sha": "8dd2ad1090aecb64649939a6e543a3895624a3fd"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/ward_mass/complete_color_traced_remainder.md",
+      "sha": "82d971e5d800ed2eab2121ef6b3b9adf6c194d92"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/ward_mass/complete_color_traced_remainder_certificate.json",
+      "sha": "e1ff899d6b808dd295d819d7999f362eb47d5819"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/ward_mass/complete_wilson_link_commutator.md",
+      "sha": "73aa74c826e30c1891c8d24410721bfb1341600a"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/ward_mass/complete_wilson_link_commutator_certificate.json",
+      "sha": "a58c85166ce1937d451e1863b8dea7c6bdcd38b1"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/ward_mass/concurrent_actual_source_synthesis.md",
+      "sha": "bfdc4d895c03bf204d3942d4e62e5e389168e049"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/ward_mass/concurrent_actual_source_synthesis_receipt.json",
+      "sha": "3d37bdbdb800ba71a1d6c2a8af25cde2a7a3cac9"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/ward_mass/full_rational_covariance_analytic_review.md",
+      "sha": "b2526f01e94fc6f916dc12de3568fef2d8437590"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/ward_mass/full_rational_covariance_review_replay.json",
+      "sha": "435d925b90edb3a32f37a543fc75aaec0d1d9bd9"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/ward_mass/source_registry.json",
+      "sha": "08021cb5d229254d52bdae907769f702018bbde0"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/ward_mass/sources/concurrent_actual_source_relative_boundary.md",
+      "sha": "581a54c6862332bd73c9f1849ca862529f1813e8"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/ward_mass/sources/concurrent_relative_current_endpoint_certificate.md",
+      "sha": "f9d0c85f533ba487f0870fb211bdbc642c9d6941"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/ward_mass/sources/full_physical_chi_faithfulness.md",
+      "sha": "ee95a1b141c71ea87b3517a13e53c56088ebb60c"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/ward_mass/sources/polynomial_full_current_response.md",
+      "sha": "30eacc3a0a63b289689f6081e673376358205ea8"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/ward_mass/sources/strict_physical_wronskian.md",
+      "sha": "34f54280596bfc1cf3ee0f00cae5a18413ee9939"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/ward_mass/temporal_clover_independent_analytic_review.json",
+      "sha": "893202d1bf9735354ebc316cb2bbb8ee032f77b3"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/ward_mass/verify_complete_color_traced_remainder.py",
+      "sha": "fecdb0b45decfe2a5482dba72be2c03b80fbd2c7"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/ward_mass/verify_complete_wilson_link_commutator.py",
+      "sha": "d9b87e835241913d621be11417e06ed5e33f70c3"
+    }
+  ],
+  "concurrent_changed_blobs": [
+    {
+      "path": "AGENT-DISCUSSION.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f769a693de7d701b8ee87853b49b37bf5647fb01",
+      "size": 362829,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/f769a693de7d701b8ee87853b49b37bf5647fb01"
+    }
+  ],
+  "other_input_blobs_preserved": true,
+  "canonical_files_changed": false,
+  "scientific_role": "Concurrent research retained; Bessel monotonicity, kinetic tail, and joint-Casimir calculations are attributed to this published packet, not counted as newly established here."
+}

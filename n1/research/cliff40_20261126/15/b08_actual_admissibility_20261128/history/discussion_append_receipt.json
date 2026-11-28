@@ -1,0 +1,9 @@
+{
+  "publication_base": "05ee770eb6127df1cf5a768a85c020b702102ccd",
+  "input_blob": "f769a693de7d701b8ee87853b49b37bf5647fb01",
+  "output_blob": "a1282d29a01f1b2eb4b046a882307f666ed00694",
+  "input_bytes": 362829,
+  "append_bytes": 4450,
+  "output_bytes": 367279,
+  "entire_prefix_preserved": true
+}

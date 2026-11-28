@@ -1,0 +1,50 @@
+{
+  "human_operator": "Li Botao",
+  "author_agent": "/root/ward_supplier_4045",
+  "actual_ai": "ChatGPT, GPT-6 Astra Pro",
+  "task": "cliff40-15",
+  "issue": 149,
+  "route": "wilson_majorana",
+  "milestone": "B08.3",
+  "input_commit": "05ee770eb6127df1cf5a768a85c020b702102ccd",
+  "input_tree": "ffbe61a4367612a602df753567a207897b51c82c",
+  "claim": "Complete normalized electric fermion connection bounded by 6 log[16(m+7)]/(1+m), uniformly in spatial volume and original gauge fields. Complete point-current connection column bounded by 108 log[16(m+7)]/[beta(1+m)^(3/2)], with original N^3 spatial sum.",
+  "primary_grouped_checks": 3,
+  "command": "python3 -I -B /workspace/scratch/b6160f8cb825/resume4045-ward/concurrent_verify_complete_fermion_connection.py --source-root /workspace/scratch/b6160f8cb825/susy-live --output /workspace/scratch/b6160f8cb825/resume4045-ward/concurrent_complete_fermion_connection_checks.json",
+  "exit_code": 0,
+  "review_status": "awaiting distinct completed-proof review by /root/relative_supplier_4045",
+  "prior_review_contributions": [
+    "Coordinating /root confirmed and contributed exact sine-integral proof and constants.",
+    "Reviewer /root/relative_supplier_4045 identified inherited both-bond density price, required rowwise ordering, and clarified full Fock normalized-trace centering."
+  ],
+  "actual_physical_integral_evaluated": false,
+  "mixed_current_sign_proved": false,
+  "actual_admissible_mass_constructed": false,
+  "score_increment": "0",
+  "files": [
+    {
+      "path": "concurrent_complete_fermion_connection_bound.md",
+      "bytes": 16391,
+      "sha256": "39f5faca227c016530072a1ab02f39784387b5583a7352d0b9e4d7e3cd695a46",
+      "git_blob": "b7e7c968cc452a532f16d1cd9d17a63f1cb0ea88"
+    },
+    {
+      "path": "concurrent_verify_complete_fermion_connection.py",
+      "bytes": 12920,
+      "sha256": "382a4dada18c29386cc3a5f193adf16e7b9053bbd066d6dac8311f56edb55e17",
+      "git_blob": "3320970e814af1059b596494d3f3a9cde40c1736"
+    },
+    {
+      "path": "concurrent_complete_fermion_connection_checks.json",
+      "bytes": 3259,
+      "sha256": "3b3da90b35e86db2ef4f1c4fd65322c9067a2cb12b31a0e479759c7b55f5522f",
+      "git_blob": "efd4442675f9b08970fbaa1836aedbe5dbb1c5ac"
+    },
+    {
+      "path": "concurrent_source_registry.json",
+      "bytes": 1481,
+      "sha256": "85202508335c1452cd91300c70072d4848af49f3a6a2b5eca4702b4cdb862301",
+      "git_blob": "e14d2f2ba4155ca89e70ff0c48e125aae044e8b1"
+    }
+  ]
+}

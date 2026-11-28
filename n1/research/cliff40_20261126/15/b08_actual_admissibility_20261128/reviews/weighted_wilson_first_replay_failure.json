@@ -1,0 +1,16 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/admissibility_scope_4045",
+  "human_operator": "Li Botao",
+  "command": "python3 -I -B /workspace/scratch/b6160f8cb825/resume4045-relative/verify_weighted_wilson_source_transport.py --output /workspace/scratch/b6160f8cb825/resume4045-scope/weighted_wilson_source_transport_reviewer_replay.json",
+  "exit_code": 1,
+  "failed_function": "coefficient_and_weight_check",
+  "failed_line_at_execution": 53,
+  "failed_assertion": "s.factor(adjoint_upper - downward_two_inverse) == 8 * (beta + 2 * n + 3) / beta ** 2",
+  "reason": "SymPy structural equality compared a factored numerator with an automatically expanded numerator.",
+  "independent_diagnostic": "s.simplify(adjoint_upper - downward_two_inverse - 8*(beta + 2*n + 3)/beta**2) returned exact zero.",
+  "analytic_formula_correct": true,
+  "author_notified": true,
+  "script_hash_at_failure": null,
+  "script_hash_scope": "The author was still editing the draft; no retrospective hash is asserted for this failed run.",
+  "review_decision": "Await corrected frozen checker and independent replay; this failure is not a failed analytic inequality."
+}

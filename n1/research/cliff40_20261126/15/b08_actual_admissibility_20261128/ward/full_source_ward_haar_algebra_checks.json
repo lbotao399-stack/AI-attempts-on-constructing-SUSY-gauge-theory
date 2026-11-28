@@ -1,0 +1,105 @@
+{
+  "input_commit": "f3692cd2fc578b86139bd51bf7a3cdeee04b4c5c",
+  "input_tree": "7d5642d4f53426088881047563419bd075415484",
+  "author_agent": "/root/ward_supplier_4045",
+  "human_operator": "Li Botao",
+  "actual_ai": "ChatGPT, GPT-6 Astra Pro",
+  "primary_grouped_checks": [
+    {
+      "name": "complete_original_four_spinor_endpoint_contraction",
+      "passed": true,
+      "trace_matrix": [
+        [
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4
+        ]
+      ],
+      "coefficient": "(1/(2g))(g/2)4=1",
+      "scope": "All four original Clifford directions and all sixteen spinor-index pairs; both thermal endpoint signs retained."
+    },
+    {
+      "name": "all_color_endpoint_commutators_and_exact_link_reconstruction",
+      "passed": true,
+      "outgoing_bracket_sign": -1,
+      "incoming_bracket_sign": 1,
+      "reconstruction_coefficients": [
+        "1/2",
+        "-1/4"
+      ],
+      "scope": "Identity on every coordinate of two arbitrary independent original link matrices, hence on their complete polynomial algebra; not a physical two-link truncation."
+    },
+    {
+      "name": "complete_weighted_commutator_and_drift_reconstruction",
+      "passed": true,
+      "scope": "Exact symbolic product-rule identity including every differentiated drift coefficient and all beta-squared cancellations; the full-action theorem follows by conjugation."
+    },
+    {
+      "name": "complete_parameter_contacts_and_independent_history_counts",
+      "passed": true,
+      "top_source_degrees_at_N36": {
+        "1": 20155392,
+        "2": 40310784,
+        "4": 80621568
+      },
+      "scope": "Exact displayed parameter factors, full quotient derivative and independent-history arithmetic. The mass-source identities are recorded as redundant derivatives, not independent sign estimates."
+    }
+  ],
+  "primary_grouped_check_count": 4,
+  "all_primary_checks_passed": true,
+  "source_checks_excluded_from_primary_count": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_integrated_certificates_20261128/integrated_tuning/sources/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "matched": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_integrated_certificates_20261128/integrated_tuning/sources/original_condition.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "matched": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_integrated_certificates_20261128/integrated_tuning/weighted_haar_sign_certificates.md",
+      "git_blob": "4036f1d4385feb8657900108687f7406907f4e3d",
+      "matched": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_signal_20261128/haar/constructive_haar_ward_attempt.md",
+      "git_blob": "30213cc0ccf99d1f32bc1b3e1e6e070847d5b27d",
+      "matched": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_signal_20261128/source_norm/sources/original_electric_magnetic_derivative_gram.md",
+      "git_blob": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "matched": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_signal_20261128/source_norm/sources/source_transfer_theorem.md",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "matched": true
+    }
+  ],
+  "actual_physical_integral_evaluated": false,
+  "actual_nonnegative_certificate_constructed": false,
+  "actual_admissible_mass_constructed": false,
+  "score_increment": "0"
+}

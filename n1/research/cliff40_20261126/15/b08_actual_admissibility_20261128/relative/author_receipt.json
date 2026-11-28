@@ -1,0 +1,26 @@
+{
+  "human_operator": "Li Botao",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/relative_supplier_4045",
+  "coordinating_contribution": "/root proposed the fractional-power and source-norm logarithmic-convexity argument.",
+  "input_commit": "f3692cd2fc578b86139bd51bf7a3cdeee04b4c5c",
+  "concurrent_delivery_commit": "05ee770eb6127df1cf5a768a85c020b702102ccd",
+  "primary_grouped_checks": 5,
+  "all_passed": true,
+  "source_hash_checks": 9,
+  "score_unchanged": "2021/50=40.42",
+  "files": {
+    "weighted_wilson_source_transport.md": "431675e366fa36bee3a6ba0686e9388f0a81b6299e4a97d336c18e9901c5996d",
+    "verify_weighted_wilson_source_transport.py": "3581fba19c5a5da8468c20b0456a9cd76dcfc166cb4dc8cb19af673aa0031338",
+    "weighted_wilson_source_transport_checks.json": "13364c8302d12229e40b0e3a097e01aaf16601c15133980cccddb693326acd58",
+    "source_registry.json": "999ec08db7e684c07d57dc6d6137de0f6d62f211ba6ba86683e9905b8e1ea05c",
+    "WORK_PACKET.md": "81a6a8cf32a3b7ec53c1fce55199908c7e768d464a627e76af0e24a588c30685"
+  },
+  "remaining": [
+    "cutoff-uniform actual relative moment rate",
+    "every complete Ward error-source comparison",
+    "signed endpoint and admissible tuned mass conditions"
+  ],
+  "publication_performed": false,
+  "canonical_files_modified": false,
+  "concurrent_source_scope": "The Bessel monotonicity/tail and coupled-Casimir spectrum overlap the independent concurrent05ee packet and are explicitly attributed; the full logarithmic actual-current moment comparison is distinct."
+}

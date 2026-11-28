@@ -1,0 +1,307 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/relative_supplier_4045",
+  "human_operator": "Li Botao",
+  "primary_grouped_checks": 5,
+  "all_primary_groups_passed": true,
+  "groups": [
+    {
+      "name": "exact coefficient recurrence and both weight orientations",
+      "passed": true,
+      "series_coefficients_checked": 160,
+      "analytic_scope": "The arbitrary-order recurrence and integral ratio bounds are proved in the note."
+    },
+    {
+      "name": "complete fundamental and adjoint angular coupling",
+      "passed": true,
+      "complete_examples": [
+        {
+          "incoming_highest_weight": 0,
+          "multiplier_highest_weight": 1,
+          "all_outputs": [
+            1
+          ],
+          "full_dimension": 2
+        },
+        {
+          "incoming_highest_weight": 0,
+          "multiplier_highest_weight": 2,
+          "all_outputs": [
+            2
+          ],
+          "full_dimension": 3
+        },
+        {
+          "incoming_highest_weight": 1,
+          "multiplier_highest_weight": 1,
+          "all_outputs": [
+            0,
+            2
+          ],
+          "full_dimension": 4
+        },
+        {
+          "incoming_highest_weight": 1,
+          "multiplier_highest_weight": 2,
+          "all_outputs": [
+            1,
+            3
+          ],
+          "full_dimension": 6
+        },
+        {
+          "incoming_highest_weight": 2,
+          "multiplier_highest_weight": 1,
+          "all_outputs": [
+            1,
+            3
+          ],
+          "full_dimension": 6
+        },
+        {
+          "incoming_highest_weight": 2,
+          "multiplier_highest_weight": 2,
+          "all_outputs": [
+            0,
+            2,
+            4
+          ],
+          "full_dimension": 9
+        },
+        {
+          "incoming_highest_weight": 3,
+          "multiplier_highest_weight": 1,
+          "all_outputs": [
+            2,
+            4
+          ],
+          "full_dimension": 8
+        },
+        {
+          "incoming_highest_weight": 3,
+          "multiplier_highest_weight": 2,
+          "all_outputs": [
+            1,
+            3,
+            5
+          ],
+          "full_dimension": 12
+        },
+        {
+          "incoming_highest_weight": 4,
+          "multiplier_highest_weight": 1,
+          "all_outputs": [
+            3,
+            5
+          ],
+          "full_dimension": 10
+        },
+        {
+          "incoming_highest_weight": 4,
+          "multiplier_highest_weight": 2,
+          "all_outputs": [
+            2,
+            4,
+            6
+          ],
+          "full_dimension": 15
+        },
+        {
+          "incoming_highest_weight": 5,
+          "multiplier_highest_weight": 1,
+          "all_outputs": [
+            4,
+            6
+          ],
+          "full_dimension": 12
+        },
+        {
+          "incoming_highest_weight": 5,
+          "multiplier_highest_weight": 2,
+          "all_outputs": [
+            3,
+            5,
+            7
+          ],
+          "full_dimension": 18
+        },
+        {
+          "incoming_highest_weight": 6,
+          "multiplier_highest_weight": 1,
+          "all_outputs": [
+            5,
+            7
+          ],
+          "full_dimension": 14
+        },
+        {
+          "incoming_highest_weight": 6,
+          "multiplier_highest_weight": 2,
+          "all_outputs": [
+            4,
+            6,
+            8
+          ],
+          "full_dimension": 21
+        },
+        {
+          "incoming_highest_weight": 7,
+          "multiplier_highest_weight": 1,
+          "all_outputs": [
+            6,
+            8
+          ],
+          "full_dimension": 16
+        },
+        {
+          "incoming_highest_weight": 7,
+          "multiplier_highest_weight": 2,
+          "all_outputs": [
+            5,
+            7,
+            9
+          ],
+          "full_dimension": 24
+        }
+      ],
+      "scope": "Auxiliary one-link representation identities; no physical state or representation is removed."
+    },
+    {
+      "name": "all original spatial-clover leaves and exact weights",
+      "passed": true,
+      "fixtures": [
+        {
+          "period": 36,
+          "spatial_plane": [
+            1,
+            2
+          ],
+          "leaves": 4,
+          "oriented_terms": 8,
+          "distinct_links": 12
+        },
+        {
+          "period": 36,
+          "spatial_plane": [
+            1,
+            3
+          ],
+          "leaves": 4,
+          "oriented_terms": 8,
+          "distinct_links": 12
+        },
+        {
+          "period": 36,
+          "spatial_plane": [
+            2,
+            3
+          ],
+          "leaves": 4,
+          "oriented_terms": 8,
+          "distinct_links": 12
+        },
+        {
+          "period": 39,
+          "spatial_plane": [
+            1,
+            2
+          ],
+          "leaves": 4,
+          "oriented_terms": 8,
+          "distinct_links": 12
+        },
+        {
+          "period": 39,
+          "spatial_plane": [
+            1,
+            3
+          ],
+          "leaves": 4,
+          "oriented_terms": 8,
+          "distinct_links": 12
+        },
+        {
+          "period": 39,
+          "spatial_plane": [
+            2,
+            3
+          ],
+          "leaves": 4,
+          "oriented_terms": 8,
+          "distinct_links": 12
+        }
+      ],
+      "scope": "Exact combinatorics in both even and odd allowed periods."
+    },
+    {
+      "name": "complete thermal padding and original normalization",
+      "passed": true,
+      "period_examples": [
+        {
+          "N": 36,
+          "t": 12,
+          "left_power": "4",
+          "right_power": "10"
+        },
+        {
+          "N": 39,
+          "t": 13,
+          "left_power": "9/2",
+          "right_power": "11"
+        },
+        {
+          "N": 42,
+          "t": 14,
+          "left_power": "5",
+          "right_power": "12"
+        },
+        {
+          "N": 45,
+          "t": 15,
+          "left_power": "11/2",
+          "right_power": "13"
+        }
+      ],
+      "scope": "Both thermal arcs, fractional powers, the complete matrix-index factor and running coefficient."
+    },
+    {
+      "name": "complete-column Holder and logarithmic-moment constants",
+      "passed": true,
+      "coefficient_tail_checks": 144,
+      "full_column_examples": [
+        {
+          "transfer_eigenvalues": [
+            "1/2",
+            "3/4"
+          ],
+          "full_columns": 4,
+          "exact_holder_power": 8,
+          "both_eigenvalues_below_one": true
+        },
+        {
+          "transfer_eigenvalues": [
+            "2",
+            "3"
+          ],
+          "full_columns": 4,
+          "exact_holder_power": 8,
+          "both_eigenvalues_below_one": false
+        }
+      ],
+      "scope": "Fractional-power operator monotonicity and its range factorization are analytic proof steps, not inferred from these finite checks."
+    }
+  ],
+  "provenance": {
+    "passed": true,
+    "source_count": 9,
+    "input_commit": "f3692cd2fc578b86139bd51bf7a3cdeee04b4c5c",
+    "input_tree": "7d5642d4f53426088881047563419bd075415484",
+    "scope": "Provenance only; excluded from the primary mathematical check count."
+  },
+  "not_established": [
+    "actual source-weighted Casimir moment rate",
+    "complete Ward error ratio",
+    "physical endpoint signs or admissible tuned mass",
+    "B08.3 completion or new score credit"
+  ],
+  "score_unchanged": "2021/50=40.42"
+}

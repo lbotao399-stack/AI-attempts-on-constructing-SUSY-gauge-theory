@@ -1,0 +1,77 @@
+{
+  "decision": "accept_bounded_theorem",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/relative_supplier_4045",
+  "human_operator": "Li Botao",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/ward_supplier_4045",
+  "coordinating_contributor": "/root, sine integral and its coefficient",
+  "prior_review_participation": [
+    "Identified inherited both-bond density price12/(1+m).",
+    "Preserved different creator and annihilator orders; required rowwise complete-column estimate.",
+    "Clarified full normalized Fock-trace centering.",
+    "Made preliminary consistency checks on the author/coordinator proposed quadratic and integral argument."
+  ],
+  "input_commit": "05ee770eb6127df1cf5a768a85c020b702102ccd",
+  "input_tree": "ffbe61a4367612a602df753567a207897b51c82c",
+  "author_files": [
+    {
+      "path": "concurrent_complete_fermion_connection_bound.md",
+      "bytes": 16391,
+      "sha256": "39f5faca227c016530072a1ab02f39784387b5583a7352d0b9e4d7e3cd695a46",
+      "git_blob": "b7e7c968cc452a532f16d1cd9d17a63f1cb0ea88"
+    },
+    {
+      "path": "concurrent_verify_complete_fermion_connection.py",
+      "bytes": 12920,
+      "sha256": "382a4dada18c29386cc3a5f193adf16e7b9053bbd066d6dac8311f56edb55e17",
+      "git_blob": "3320970e814af1059b596494d3f3a9cde40c1736"
+    },
+    {
+      "path": "concurrent_complete_fermion_connection_checks.json",
+      "bytes": 3259,
+      "sha256": "3b3da90b35e86db2ef4f1c4fd65322c9067a2cb12b31a0e479759c7b55f5522f",
+      "git_blob": "efd4442675f9b08970fbaa1836aedbe5dbb1c5ac"
+    },
+    {
+      "path": "concurrent_source_registry.json",
+      "bytes": 1481,
+      "sha256": "85202508335c1452cd91300c70072d4848af49f3a6a2b5eca4702b4cdb862301",
+      "git_blob": "e14d2f2ba4155ca89e70ff0c48e125aae044e8b1"
+    }
+  ],
+  "author_replay_exit_code": 0,
+  "author_primary_groups_passed": 3,
+  "source_hashes_passed": 4,
+  "independent_auxiliary_groups_passed": 2,
+  "auxiliary_and_replay_checks_add_no_author_primary_credit": true,
+  "review_files": {
+    "complete_fermion_connection_distinct_review.md": {
+      "sha256": "dc8a22ad048ecf3c40ae454a445f09eb23f7f3626fa4bf2703e253c8c59fbc2c",
+      "git_blob": "dfebcd4f0bb6a641c8a019e1795990ebb1f0be52",
+      "bytes": 9506
+    },
+    "independent_author_replay.json": {
+      "sha256": "3b3da90b35e86db2ef4f1c4fd65322c9067a2cb12b31a0e479759c7b55f5522f",
+      "git_blob": "efd4442675f9b08970fbaa1836aedbe5dbb1c5ac",
+      "bytes": 3259
+    },
+    "independent_connection_algebra.py": {
+      "sha256": "a9877ba8f2f164c00ec1665b8ff1ce56398a3f0665854012891e31f52af99e52",
+      "git_blob": "a5d655ed94c24f5ec68cbf0c554b806ed1ffcb8e",
+      "bytes": 5948
+    },
+    "independent_connection_algebra_checks.json": {
+      "sha256": "014a30d2ff477c0303bbd7f3e8c5f0d64cfc10ed4af92c7d42630dc734e97bc6",
+      "git_blob": "7720db546327eba976a36ab1529c81eb4de7ab1c",
+      "bytes": 1044
+    }
+  },
+  "source_registry_checked_against_complete_input_tree": true,
+  "external_scalar_identity_verified": "https://dlmf.nist.gov/4.36.E2",
+  "external_identity_status": "DLMF4.36.2 cosh product opened and checked; the8x partial-fraction factor and1/4 norm coefficient agree.",
+  "score_unchanged": "2021/50=40.42",
+  "new_score_increment": "0",
+  "physical_integral_evaluated": false,
+  "mixed_sign_proved": false,
+  "actual_admissible_mass_constructed": false,
+  "earlier_source_moment_packet_unchanged": true
+}

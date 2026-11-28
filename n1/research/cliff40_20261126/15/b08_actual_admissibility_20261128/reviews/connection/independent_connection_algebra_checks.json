@@ -1,0 +1,32 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/relative_supplier_4045",
+  "human_operator": "Li Botao",
+  "all_passed": true,
+  "independent_auxiliary_groups": 2,
+  "full_fock_fixtures": [
+    {
+      "complex_modes": 2,
+      "complete_fock_dimension": 4,
+      "centered_quadratic_norm": "1",
+      "full_tangent_norm": "4",
+      "coefficient_nuclear_norm": "4",
+      "exact_connection_norm": "3/5",
+      "commutator_norm": "2 log(4)"
+    },
+    {
+      "complex_modes": 3,
+      "complete_fock_dimension": 8,
+      "centered_quadratic_norm": "2",
+      "full_tangent_norm": "5",
+      "coefficient_nuclear_norm": "8",
+      "exact_connection_norm": "3/5",
+      "commutator_norm": "2 log(4)"
+    }
+  ],
+  "integral_constant": {
+    "four_times_integral_t_over_sinh_2pi_t": "1/4",
+    "fixture_bound": "3/5 < 2/3 <= log(2)",
+    "full_incident_pair_price": "12/(1+m), no additional factor 2"
+  },
+  "scope": "Exact finite complete-CAR and connection calculations; not a physical gauge integral and not added to author-primary counts."
+}

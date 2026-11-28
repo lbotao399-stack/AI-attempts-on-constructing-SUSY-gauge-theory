@@ -1,0 +1,52 @@
+{
+  "task": "cliff40-15",
+  "issue": 149,
+  "milestone": "B08.3",
+  "route": "wilson_majorana",
+  "input_commit": "f3692cd2fc578b86139bd51bf7a3cdeee04b4c5c",
+  "input_tree": "7d5642d4f53426088881047563419bd075415484",
+  "human_operator": "Li Botao",
+  "actual_ai": "ChatGPT, GPT-6 Astra Pro",
+  "author_agent": "/root/ward_supplier_4045",
+  "output_directory": "/workspace/scratch/b6160f8cb825/resume4045-ward",
+  "first_missing_estimate": "A strict actual original numerator sign or a complete actual admissibility comparison on the same running-coupling family.",
+  "scope": "Exact full-source supersymmetry/Berezin Lie algebra and its complete Haar correction image; no physical sign certificate, no score increase.",
+  "sources": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_integrated_certificates_20261128/integrated_tuning/sources/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "bytes": 17273
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_integrated_certificates_20261128/integrated_tuning/sources/original_condition.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "bytes": 15030
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_integrated_certificates_20261128/integrated_tuning/weighted_haar_sign_certificates.md",
+      "git_blob": "4036f1d4385feb8657900108687f7406907f4e3d",
+      "sha256": "d988e8d02cac52c3ec2914dae7a043ac11db37b4c25020ea61919af7b0b3ff34",
+      "bytes": 18774
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_signal_20261128/haar/constructive_haar_ward_attempt.md",
+      "git_blob": "30213cc0ccf99d1f32bc1b3e1e6e070847d5b27d",
+      "sha256": "4ab5cbcd5d7435889985343065626dbcff6efc8f38b46ba84bd44ed0f461c83b",
+      "bytes": 15704
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_signal_20261128/source_norm/sources/original_electric_magnetic_derivative_gram.md",
+      "git_blob": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df",
+      "bytes": 21857
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_signal_20261128/source_norm/sources/source_transfer_theorem.md",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+      "bytes": 23939
+    }
+  ]
+}

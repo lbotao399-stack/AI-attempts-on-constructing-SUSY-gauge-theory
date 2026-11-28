@@ -1,0 +1,34 @@
+{
+  "author": "/root/ward_supplier_4045",
+  "reviewer": "/root",
+  "input_commit": "f3692cd2fc578b86139bd51bf7a3cdeee04b4c5c",
+  "decision": "accept exact whole algebra theorem; zero actual sign/admissibility credit",
+  "review_type": "distinct internal AI analytic review plus replay",
+  "files": {
+    "ward/full_source_ward_haar_algebra.md": {
+      "bytes": 16566,
+      "sha256": "3ac3cc1350ddee7eedb9c09af1588086cab5cc6c2cfc2855d24af69d84cda2d2",
+      "git_blob_sha": "a4bc57d2f95d982b17b2073247cccf10788c82fa"
+    },
+    "ward/verify_full_source_ward_haar_algebra.py": {
+      "bytes": 9814,
+      "sha256": "107ccc135c0155e32cd3c5557325aab9585a4244d27f07862637201c56956bff",
+      "git_blob_sha": "f6978458d5d10887366182f02dc2b28f59f2bb49"
+    },
+    "ward/source_registry.json": {
+      "bytes": 2606,
+      "sha256": "6503efd5efca76aec7c26e2101eb95dd8372a15c3eebac55b3cf253b053c09f9",
+      "git_blob_sha": "9c27509e2513b37e87b29a343781a3fe46b1827f"
+    },
+    "reviews/ward_algebra_root_replay.json": {
+      "bytes": 3709,
+      "sha256": "367db4018aee8120172b5bcb1826e0110f8dbe24acf541603c4e2cd71dea83e3",
+      "git_blob_sha": "1d2f1b34674b639e731694c08e01f57dd7341ca4"
+    }
+  },
+  "primary_groups_replayed": 4,
+  "additional_primary_check_groups": 0,
+  "source_blobs_matched": 6,
+  "score_increment": "0",
+  "full_N36_physical_integral_executed": false
+}

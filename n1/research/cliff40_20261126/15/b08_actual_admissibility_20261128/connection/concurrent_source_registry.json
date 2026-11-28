@@ -1,0 +1,33 @@
+{
+  "input_commit": "05ee770eb6127df1cf5a768a85c020b702102ccd",
+  "input_tree": "ffbe61a4367612a602df753567a207897b51c82c",
+  "human_operator": "Li Botao",
+  "author_agent": "/root/ward_supplier_4045",
+  "actual_ai": "ChatGPT, GPT-6 Astra Pro",
+  "sources": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/acceptance/complete_temporal_clover_commutator.md",
+      "git_blob": "09eee1a790650358b7e953f08e343f08bb44705a",
+      "sha256": "4b61ddcd7a98ea43388e5ecac9d01a8d222108b1f224cfbb23d4297bdfc45fb9",
+      "bytes": 18900
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/ward_mass/complete_color_traced_remainder.md",
+      "git_blob": "82d971e5d800ed2eab2121ef6b3b9adf6c194d92",
+      "sha256": "098d1a56b5ac393ca8fc06cbd39f0f4470455bb6b12938e21447f2d66dc606e4",
+      "bytes": 8183
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/response/polynomial_full_current_response.md",
+      "git_blob": "30eacc3a0a63b289689f6081e673376358205ea8",
+      "sha256": "acd1864c37695048a1fb5bde78cb8810b98f31a8a1c46aa3d080da81a05feb60",
+      "bytes": 25730
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_signal_20261128/source_norm/sources/source_transfer_theorem.md",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+      "bytes": 23939
+    }
+  ]
+}

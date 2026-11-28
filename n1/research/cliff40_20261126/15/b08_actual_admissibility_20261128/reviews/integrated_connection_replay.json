@@ -1,0 +1,78 @@
+{
+  "input_commit": "05ee770eb6127df1cf5a768a85c020b702102ccd",
+  "input_tree": "ffbe61a4367612a602df753567a207897b51c82c",
+  "human_operator": "Li Botao",
+  "author_agent": "/root/ward_supplier_4045",
+  "actual_ai": "ChatGPT, GPT-6 Astra Pro",
+  "primary_grouped_checks": [
+    {
+      "name": "complete_64_state_quadratic_tangent_and_norm_calculation",
+      "passed": true,
+      "canonical_modes": 6,
+      "full_fock_dimension": 64,
+      "complete_linear_canonical_dimension": 12,
+      "centered_quadratic_norm": "30",
+      "uncentered_quadratic_norm": "38",
+      "complete_coefficient_trace_norm": "120",
+      "commutator_norm": "200 log(4)",
+      "connection_norm": "6072872/264321",
+      "scope": "All 64 occupation states, all 12 canonical linear operators, all number and pairing terms, and the scalar tangent are retained. This is an algebra fixture, not a physical regulator."
+    },
+    {
+      "name": "exact_square_root_connection_and_both_full_coherent_orders",
+      "passed": true,
+      "scalar_gauge_density_tangent_cancels": true,
+      "sylvester_identity_exact": true,
+      "connection_anti_self_adjoint": true,
+      "all_six_canonical_rows_tested": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "scope": "Every creator and annihilator ordering is tested on the full 64-state Fock space. No connection is moved through a source row."
+    },
+    {
+      "name": "exact_sine_integral_coefficient_and_original_source_constants",
+      "passed": true,
+      "integral_u_over_sinh_2piu": "1/16",
+      "connection_commutator_price": "1/4",
+      "both_incident_bond_relative_density_price": "12/(1+m)",
+      "connection_price": "6 log[16(m+7)]/(1+m)",
+      "original_cap_uniform_price": "(15552/2591) log(18143/162)",
+      "complete_point_current_connection_column_price": "108 log[16(m+7)]/[beta (1+m)^(3/2)]",
+      "spatial_sum_multiplier": "N^3",
+      "scope": "The exact scalar moment and constants are checked. The all-parameter sine identity and Gaussian operator-norm estimate are proved in the accompanying note."
+    }
+  ],
+  "primary_grouped_check_count": 3,
+  "all_primary_checks_passed": true,
+  "source_checks_excluded_from_primary_count": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/acceptance/complete_temporal_clover_commutator.md",
+      "git_blob": "09eee1a790650358b7e953f08e343f08bb44705a",
+      "matched": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/ward_mass/complete_color_traced_remainder.md",
+      "git_blob": "82d971e5d800ed2eab2121ef6b3b9adf6c194d92",
+      "matched": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/response/polynomial_full_current_response.md",
+      "git_blob": "30eacc3a0a63b289689f6081e673376358205ea8",
+      "matched": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_signal_20261128/source_norm/sources/source_transfer_theorem.md",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "matched": true
+    }
+  ],
+  "physical_integral_evaluated": false,
+  "mixed_current_sign_proved": false,
+  "actual_tuned_mass_constructed": false,
+  "score_increment": "0"
+}

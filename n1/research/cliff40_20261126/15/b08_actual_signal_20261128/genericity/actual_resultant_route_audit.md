@@ -4,6 +4,15 @@ Human operator: Li Botao. Analysis: ChatGPT, GPT-6 Astra Pro,
 `/root/scope_454`. Original Wilson–Majorana route, Issue 149, PR 166.
 Input: `db0a458c9ade46752a5707064ee9f1e0166d0bdb`.
 
+Correction, 28 November 2026: `/root/admissibility_scope_4045` identified
+the reversed individual electric leading-coefficient sign in section 2;
+`/root` applied the correction below. The original coefficient is
+`E(N/3-1)<0`. The nonvanishing and no-credit conclusions are unchanged.
+The [erratum and dependency audit](../../b08_actual_admissibility_20261128/errata/electric_leading_coefficient_erratum.md)
+retain the original transfer sign and quantitative bound. The prior
+reviewed bytes are preserved [separately](../../b08_actual_admissibility_20261128/history/actual_resultant_route_audit_at_f3692cd.md);
+previous manifest digests continue to refer to that historical version.
+
 **Outcome: no actual common-factor exclusion or nonzero resultant has
 been proved. This analysis supplies no admissibility credit.** The
 center-symmetry calculation below is an authored observation, not this
@@ -68,9 +77,9 @@ the raw cubic-defect insertion using a fixed-field Ward identity.
 The accepted calibration supplies the exact highest mass coefficients
 
 \[
-[m^{6N^4-N/3}]\widehat\tau_1=E(N/3-1)>0,
+[m^{6N^4-N/3}]\widehat\tau_1=E(N/3-1)<0,
 \qquad
-[m^{6N^4-N/3}]\widehat\tau_2=-E(N/3-1).
+[m^{6N^4-N/3}]\widehat\tau_2=-E(N/3-1)>0.
 \]
 
 The coefficient is the complete pure-gauge quantity already defined in

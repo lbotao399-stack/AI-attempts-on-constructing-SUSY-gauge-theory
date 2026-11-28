@@ -1,0 +1,71 @@
+{
+  "input_commit": "f3692cd2fc578b86139bd51bf7a3cdeee04b4c5c",
+  "input_tree": "7d5642d4f53426088881047563419bd075415484",
+  "human_operator": "Li Botao",
+  "ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "agent": "/root/admissibility_scope_4045",
+  "sources": [
+    {
+      "path": "n1/milestones/B08_refinement_1_4.md",
+      "git_blob": "30ade2d8014799b19211249bda3022a7e4898472",
+      "sha256": "902a0b9b2d1f60e26bf0bc3e5e33d45e9e93982fc539ed32c162ed2d3df1af08",
+      "bytes": 15733,
+      "matches_input_tree": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/signal/sources/source_transfer_theorem.md",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+      "bytes": 23939,
+      "matches_input_tree": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/signal/sources/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "bytes": 17273,
+      "matches_input_tree": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/shape/strict_physical_wronskian.md",
+      "git_blob": "34f54280596bfc1cf3ee0f00cae5a18413ee9939",
+      "sha256": "7e1c4def2b2676ab96edc83b67eba417d3a1c075f677bc7faad03688cdf7b87f",
+      "bytes": 19266,
+      "matches_input_tree": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/inputs/physical_mass_convexity.md",
+      "git_blob": "fff2a65b9b06e07de6a0fae4e316beab04e764ea",
+      "sha256": "932f6b260e537c0359d56b60ff09ff5a5cc9e1a9388b3316bc437d79a0a2da2a",
+      "bytes": 6913,
+      "matches_input_tree": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md",
+      "git_blob": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df",
+      "bytes": 21857,
+      "matches_input_tree": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/original_ward_common_zero_geometry.md",
+      "git_blob": "878b4443251dbf02417eccb338b9781de718b051",
+      "sha256": "acd66485703e2d4f2982a25d0f12f99d20a39f3c8066bb224a266f18043739ef",
+      "bytes": 13784,
+      "matches_input_tree": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_signal_20261128/reviews/current_scope_and_novelty_audit.md",
+      "git_blob": "6e30c87fb1779b101154e1c448c3823259180d62",
+      "sha256": "b61099bbcc162a1d0cd1ce83e2ff45ba89e780a197072c5adffdbcb284a3b93c",
+      "bytes": 10106,
+      "matches_input_tree": true
+    }
+  ],
+  "actual_admissibility_theorem_proved": false,
+  "new_scientific_credit": "0",
+  "canonical_changes": false,
+  "executed_full_physical_integral": false,
+  "executed_resultant": false,
+  "source_map_and_symmetry_review": "analytic, current scope only"
+}

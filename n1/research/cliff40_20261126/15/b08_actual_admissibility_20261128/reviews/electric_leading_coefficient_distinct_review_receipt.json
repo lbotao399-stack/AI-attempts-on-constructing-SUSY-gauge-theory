@@ -1,0 +1,65 @@
+{
+  "reviewer": "/root/ward_supplier_4045",
+  "human_operator": "Li Botao",
+  "actual_ai": "ChatGPT, GPT-6 Astra Pro",
+  "review_kind": "Distinct internal AI review of narrow electric-leading-coefficient correction; not review of own Ward-algebra theorem.",
+  "input_commit": "f3692cd2fc578b86139bd51bf7a3cdeee04b4c5c",
+  "input_tree": "7d5642d4f53426088881047563419bd075415484",
+  "result": "accepted at the stated narrow scope",
+  "electrical_full_spinor_traces": [
+    [
+      -2,
+      2
+    ],
+    [
+      -2,
+      2
+    ],
+    [
+      -2,
+      2
+    ]
+  ],
+  "earlier_centered_slice_multiplier": "-1/2",
+  "tau_1_leading_sign": "negative",
+  "tau_2_leading_sign": "positive",
+  "determinant_leading_coefficient": "-4 B(t) E(t-1)>0",
+  "numerator_leading_coefficient": "-2 B(t-1) E(t-1)>0",
+  "response_leading_coefficient": "8 B(t-1) B(t) E(t-1)^2>0",
+  "historical_manifest_matches": "preserved prior bytes only",
+  "new_note_requires_new_manifest_binding": true,
+  "original_small_cap_sign_inferred": false,
+  "score_increment": "0",
+  "reviewed_bytes": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/history/actual_resultant_route_audit_at_f3692cd.md",
+      "bytes": 6468,
+      "sha256": "18df9699dd9c9e37deda9ab9e4d5f6a474a5bcc96e15f984f6435cbf5b7ec9ec",
+      "git_blob_sha": "a85a4ef248fe965d7e1e777cff4d2f07b0458d87"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_signal_20261128/genericity/actual_resultant_route_audit.md",
+      "bytes": 7153,
+      "sha256": "3b09e7650f62fb396375c0e6d400810aaed3a703918057782324d22944cec8f5",
+      "git_blob_sha": "e1de1c351d9b1c8e29fdbfa3ac5cc1bbd8254307"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/errata/electric_leading_coefficient_erratum.md",
+      "bytes": 5914,
+      "sha256": "9dd68265ca95b52f57047fe50e792bfe0dae87af09c7aa51005c96914d9477a3",
+      "git_blob_sha": "05d9f3f2af85a18c42b01d038caba4fa3ec60c0f"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_numerator_conditioning/mass/sources/absolute_original_determinant_anchor.md",
+      "bytes": 27274,
+      "sha256": "a1085223da7cb504a152643c4ad9adec068eaeaba69ea4be6e68ec2afeda328a",
+      "git_blob_sha": "78763b28c179c38dea01e473f99fcab8df8c4a31"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/sources/full_ward_numerator_calibration.md",
+      "bytes": 15486,
+      "sha256": "5a1ae0486b6a85c8a820f0b79307e6d11bfc9a8360bd40194cf8246e6b393aa7",
+      "git_blob_sha": "7045cdbdfecc4a2fb134032bbe202d44d89764ef"
+    }
+  ]
+}

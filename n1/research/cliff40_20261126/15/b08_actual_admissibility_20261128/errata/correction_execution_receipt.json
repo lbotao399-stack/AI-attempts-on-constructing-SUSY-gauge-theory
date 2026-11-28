@@ -1,0 +1,16 @@
+{
+  "input_commit": "f3692cd2fc578b86139bd51bf7a3cdeee04b4c5c",
+  "corrected_path": "n1/research/cliff40_20261126/15/b08_actual_signal_20261128/genericity/actual_resultant_route_audit.md",
+  "historical_copy": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/history/actual_resultant_route_audit_at_f3692cd.md",
+  "before": {
+    "bytes": 6468,
+    "sha256": "18df9699dd9c9e37deda9ab9e4d5f6a474a5bcc96e15f984f6435cbf5b7ec9ec",
+    "git_blob_sha": "a85a4ef248fe965d7e1e777cff4d2f07b0458d87"
+  },
+  "after": {
+    "bytes": 7153,
+    "sha256": "3b09e7650f62fb396375c0e6d400810aaed3a703918057782324d22944cec8f5",
+    "git_blob_sha": "e1de1c351d9b1c8e29fdbfa3ac5cc1bbd8254307"
+  },
+  "change": "One inherited individual leading-coefficient sign correction, explicit sign of its opposite coefficient, and correction provenance; no change to conclusions or score."
+}
