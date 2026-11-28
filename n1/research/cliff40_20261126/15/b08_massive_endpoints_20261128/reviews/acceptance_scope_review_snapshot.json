@@ -1,0 +1,117 @@
+{
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/independent_science",
+  "review_type": "internal AI acceptance and scope review",
+  "input_commit": "47c86c54fef029f2fd68d024d02c39a605bd7459",
+  "verdict": "accept bounded ordered-reference theorems and explicit conditional physical-current certificate; no new completion credit",
+  "reviewer_authored_main_theorems": false,
+  "unused_reviewer_suggestion": "Alternative tolerance1/8 with different constants was not adopted; reviewed certificate retains1/32.",
+  "reviewed_files": [
+    {
+      "path": "WORK_PACKET.md",
+      "bytes": 2180,
+      "sha256": "87dfc19e95096ea5ca1622a126b92745755aa453690533873b45e3934e0353eb"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5923,
+      "sha256": "10e51993afa1ba7bcb1c659ab2aa99faac75eec46877353dde1789d7b0690a9f"
+    },
+    {
+      "path": "relative_current_endpoint_certificate.md",
+      "bytes": 8286,
+      "sha256": "0a2a602226b1f84e27630dd307c1c89715a1928e3dec06f8ba33feb2d894dc7b"
+    },
+    {
+      "path": "verify_relative_current_endpoint_certificate.py",
+      "bytes": 8680,
+      "sha256": "a2952c66d3fcc8c920249ba0053209ffd23f1b68f990b17caff8fa618acda73e"
+    },
+    {
+      "path": "relative_current_endpoint_certificate.json",
+      "bytes": 1112,
+      "sha256": "69e627b9a87374732703e8b1c6ef75d84b2c41fe43776ce6bf730bc3b9a7d116"
+    },
+    {
+      "path": "reference/fixed_mass_reference_endpoints.md",
+      "bytes": 15699,
+      "sha256": "5bed02511d64addfc7fc7a2aee54e593327b5ec1247f71273121b35508ab935f"
+    },
+    {
+      "path": "reference/verify_fixed_mass_reference_endpoints.py",
+      "bytes": 11823,
+      "sha256": "45819a8dceb330cefd635aa6cbca8259a92a35ed10698811ee174b8e3fff0d8b"
+    },
+    {
+      "path": "reference/fixed_mass_reference_endpoints_certificate.json",
+      "bytes": 3918,
+      "sha256": "daba5d6934e89336934daa49be71e9e6c1c975a0cff69fcbd3cdd1110d2ba4da"
+    },
+    {
+      "path": "zero_mode/complete_zero_mode_determinant_floor.md",
+      "bytes": 8187,
+      "sha256": "1d26bfefa3bedca401697ff17ecec8d84133c2e5a07a93e4cbf63cefc4c2e258"
+    },
+    {
+      "path": "zero_mode/verify_complete_zero_mode_determinant_floor.py",
+      "bytes": 5910,
+      "sha256": "6d944ced9359148bfb5ace55c078e43b7c31a5f146771258c6bc951b229a9e07"
+    },
+    {
+      "path": "zero_mode/complete_zero_mode_determinant_floor_certificate.json",
+      "bytes": 2917,
+      "sha256": "d982aedcefbec65b4c086f4886a35b05f63bef9374617447fa599744b9f55c77"
+    },
+    {
+      "path": "source_registry.json",
+      "bytes": 2924,
+      "sha256": "6065c3427e0bbae9a6bbed777c2f38c426bdf37b027e73c860f1bede02ca702c"
+    }
+  ],
+  "metadata_preservation": [
+    {
+      "path": "n1/milestones/ledger.json",
+      "git_blob": "4a0f975695c375749f5ec003b4810b16af37dee8",
+      "sha256": "7128ab57193343c176e7e105fd082e77a63894406b4c322588fff8540282866b",
+      "unchanged_from_input_tree": true
+    },
+    {
+      "path": "n1/milestones/assessment.json",
+      "git_blob": "6129dd40cc2124f3e68b995aec6caff7312fae50",
+      "sha256": "e14505a1d33e314faf3424b4c92257f9b4291fed97fa3f63949791a33479a79f",
+      "unchanged_from_input_tree": true
+    },
+    {
+      "path": "coordination/assessment.json",
+      "git_blob": "6129dd40cc2124f3e68b995aec6caff7312fae50",
+      "sha256": "e14505a1d33e314faf3424b4c92257f9b4291fed97fa3f63949791a33479a79f",
+      "unchanged_from_input_tree": true
+    }
+  ],
+  "assessment_files_byte_identical": true,
+  "primary_scientific_group_counts": [
+    11,
+    6,
+    9
+  ],
+  "primary_scientific_groups_total": 26,
+  "provenance_checks_excluded": true,
+  "reviewer_replays_excluded": true,
+  "required_current_period_floor": 36,
+  "maximum_coordinate_error": "1/32",
+  "actual_ratio_comparison_proved": false,
+  "admissible_original_crossing_proved": false,
+  "actual_scaled_mass_sequence_proved": false,
+  "full_N36_interacting_integral_executed": false,
+  "score_increment": "0",
+  "unchanged_wilson_score": "202/5",
+  "target_score": "203/5",
+  "target_reached": false,
+  "commands_actually_run": [
+    "python3 -I -B /workspace/scratch/b6160f8cb825/susy-live/n1/research/cliff40_20261126/15/b08_massive_endpoints_20261128/reference/verify_fixed_mass_reference_endpoints.py --check",
+    "python3 -I -B /workspace/scratch/b6160f8cb825/susy-live/n1/research/cliff40_20261126/15/b08_massive_endpoints_20261128/zero_mode/verify_complete_zero_mode_determinant_floor.py",
+    "python3 -I -B /workspace/scratch/b6160f8cb825/susy-live/n1/research/cliff40_20261126/15/b08_massive_endpoints_20261128/verify_relative_current_endpoint_certificate.py"
+  ],
+  "root_source_registry_entries_verified": 6,
+  "root_source_registry_all_match_input_tree": true
+}

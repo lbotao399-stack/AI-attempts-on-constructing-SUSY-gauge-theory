@@ -1,0 +1,28 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/acceptance_audit",
+  "human_operator": "Li Botao",
+  "input_commit": "47c86c54fef029f2fd68d024d02c39a605bd7459",
+  "reviewed_files": [
+    {
+      "path": "tuning-analysis/fixed_mass_reference_endpoints.md",
+      "sha256": "5bed02511d64addfc7fc7a2aee54e593327b5ec1247f71273121b35508ab935f"
+    },
+    {
+      "path": "tuning-analysis/verify_fixed_mass_reference_endpoints.py",
+      "sha256": "45819a8dceb330cefd635aa6cbca8259a92a35ed10698811ee174b8e3fff0d8b"
+    },
+    {
+      "path": "tuning-analysis/fixed_mass_reference_endpoints_certificate.json",
+      "sha256": "daba5d6934e89336934daa49be71e9e6c1c975a0cff69fcbd3cdd1110d2ba4da"
+    },
+    {
+      "path": "tuning-analysis/source_registry.json",
+      "sha256": "56eec52b23acb6a758d7978406c0b1cb3e1a31fbd44600afa5f7552dbee06cdf"
+    }
+  ],
+  "executed_command": "python3 -I -B /workspace/scratch/b6160f8cb825/tuning-analysis/verify_fixed_mass_reference_endpoints.py --check",
+  "grouped_scientific_checks": 11,
+  "grouped_provenance_checks": 1,
+  "decision": "accept bounded ordered-reference theorem; no interacting tuning or new milestone credit",
+  "own_spatial_zero_floor_excluded_from_this_review": true
+}

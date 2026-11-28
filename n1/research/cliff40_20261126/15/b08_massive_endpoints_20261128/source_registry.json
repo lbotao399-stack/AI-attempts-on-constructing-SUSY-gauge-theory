@@ -1,0 +1,47 @@
+{
+  "input_commit": "47c86c54fef029f2fd68d024d02c39a605bd7459",
+  "sources": [
+    {
+      "path": "n1/milestones/ledger.json",
+      "git_blob": "4a0f975695c375749f5ec003b4810b16af37dee8",
+      "sha256": "7128ab57193343c176e7e105fd082e77a63894406b4c322588fff8540282866b",
+      "bytes": 1673003,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/47c86c54fef029f2fd68d024d02c39a605bd7459/n1/milestones/ledger.json"
+    },
+    {
+      "path": "n1/milestones/assessment.json",
+      "git_blob": "6129dd40cc2124f3e68b995aec6caff7312fae50",
+      "sha256": "e14505a1d33e314faf3424b4c92257f9b4291fed97fa3f63949791a33479a79f",
+      "bytes": 22007,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/47c86c54fef029f2fd68d024d02c39a605bd7459/n1/milestones/assessment.json"
+    },
+    {
+      "path": "coordination/assessment.json",
+      "git_blob": "6129dd40cc2124f3e68b995aec6caff7312fae50",
+      "sha256": "e14505a1d33e314faf3424b4c92257f9b4291fed97fa3f63949791a33479a79f",
+      "bytes": 22007,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/47c86c54fef029f2fd68d024d02c39a605bd7459/coordination/assessment.json"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/inputs/original_condition.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "bytes": 15030,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/47c86c54fef029f2fd68d024d02c39a605bd7459/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/inputs/original_condition.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/shape/inputs/full_physical_chi_faithfulness.md",
+      "git_blob": "ee95a1b141c71ea87b3517a13e53c56088ebb60c",
+      "sha256": "e3b314c69a94f438107aa726cf397376010fc1cad520c7f49825f6e467a03c17",
+      "bytes": 16185,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/47c86c54fef029f2fd68d024d02c39a605bd7459/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/shape/inputs/full_physical_chi_faithfulness.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/original_ward_common_zero_geometry.md",
+      "git_blob": "878b4443251dbf02417eccb338b9781de718b051",
+      "sha256": "acd66485703e2d4f2982a25d0f12f99d20a39f3c8066bb224a266f18043739ef",
+      "bytes": 13784,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/47c86c54fef029f2fd68d024d02c39a605bd7459/n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/original_ward_common_zero_geometry.md"
+    }
+  ]
+}

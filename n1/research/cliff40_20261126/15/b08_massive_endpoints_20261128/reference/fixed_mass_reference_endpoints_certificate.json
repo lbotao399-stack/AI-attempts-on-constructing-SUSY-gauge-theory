@@ -1,0 +1,143 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/tuning_analysis",
+  "checks": [
+    {
+      "category": "provenance",
+      "coverage": {
+        "source_files": 3
+      },
+      "name": "immutable_complete_input_bytes",
+      "passed": true
+    },
+    {
+      "category": "scientific",
+      "coverage": {
+        "Clifford_pairs": 16,
+        "Majorana_transpose_conventions": 4,
+        "spinor_dimension": 4
+      },
+      "name": "full_original_Clifford_and_charge",
+      "passed": true
+    },
+    {
+      "category": "scientific",
+      "coverage": {
+        "entire_Brillouin_zone": "algebraic identity",
+        "negative_cap_coefficient": "13426561/6718464",
+        "spatial_symbols": 3
+      },
+      "name": "complete_spatial_dispersion_minimum_identity",
+      "passed": true
+    },
+    {
+      "category": "scientific",
+      "coverage": {
+        "identity": "scalar/sinh(omega)=sgn(m)",
+        "signs": [
+          -1,
+          1
+        ]
+      },
+      "name": "both_mass_signs_of_complete_pole_numerator",
+      "passed": true
+    },
+    {
+      "category": "scientific",
+      "coverage": {
+        "all_separated_time_pairs_checked": 144,
+        "bare_masses": [
+          "1/2592",
+          "-1/2592"
+        ],
+        "full_spin_color_coordinates": 108,
+        "period": 9,
+        "scope": "auxiliary full temporal block; not an interacting lattice integral"
+      },
+      "name": "both_thermal_images_and_antiperiodic_seam",
+      "passed": true
+    },
+    {
+      "category": "scientific",
+      "coverage": {
+        "adjoint_colors": 3,
+        "all_cross_curvature_terms_retained": true,
+        "electric_and_magnetic_probe_contributions": true,
+        "spinor_dimension": 4
+      },
+      "name": "full_nonzero_mode_trace_chi",
+      "passed": true
+    },
+    {
+      "category": "scientific",
+      "coverage": {
+        "adjoint_colors": 3,
+        "all_cross_curvature_terms_retained": true,
+        "electric_and_magnetic_probe_contributions": true,
+        "spinor_dimension": 4
+      },
+      "name": "full_nonzero_mode_trace_T",
+      "passed": true
+    },
+    {
+      "category": "scientific",
+      "coverage": {
+        "adjoint_colors": 3,
+        "all_cross_curvature_terms_retained": true,
+        "electric_and_magnetic_probe_contributions": true,
+        "spinor_dimension": 4
+      },
+      "name": "full_nonzero_mode_trace_S",
+      "passed": true
+    },
+    {
+      "category": "scientific",
+      "coverage": {
+        "clover_planes": 6,
+        "electric_covariance": -2,
+        "magnetic_covariance": 1,
+        "readouts": 2,
+        "sinks": 3
+      },
+      "name": "complete_harmonic_corrected_zero_mode_traces",
+      "passed": true
+    },
+    {
+      "category": "scientific",
+      "coverage": "The full neighboring images give -sinh(omega), not -omega.",
+      "name": "exact_centered_time_multiplier",
+      "passed": true
+    },
+    {
+      "category": "scientific",
+      "coverage": {
+        "entire_momentum_sum_kept_symbolic": true,
+        "full_Wronskian_over_determinant": 2,
+        "mass_over_sinh_omega": "sgn(m)",
+        "mass_signs": [
+          -1,
+          1
+        ],
+        "mixing_limit": 0
+      },
+      "name": "independent_full_products_and_nonzero_leading_determinant",
+      "passed": true
+    },
+    {
+      "category": "scientific",
+      "coverage": {
+        "negative_limit": "-5183/13431744",
+        "positive_limit": "5185/13442112"
+      },
+      "name": "exact_signed_cap_limits_and_half_margins",
+      "passed": true
+    }
+  ],
+  "claim": "Exact complete reference massive-endpoint algebra; no interacting tuning claim",
+  "full_N36_physical_integral_executed": false,
+  "grouped_exact_scientific_checks": 11,
+  "grouped_provenance_checks": 1,
+  "human_operator": "Li Botao",
+  "input_commit": "47c86c54fef029f2fd68d024d02c39a605bd7459",
+  "total_grouped_checks": 12,
+  "unchanged_Wilson_score": "202/5"
+}

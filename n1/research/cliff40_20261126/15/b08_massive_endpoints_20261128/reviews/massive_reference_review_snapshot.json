@@ -1,0 +1,48 @@
+{
+  "input_commit": "47c86c54fef029f2fd68d024d02c39a605bd7459",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/independent_science",
+  "review_type": "internal AI analytic review",
+  "verdict": "accept bounded ordered-reference claims only",
+  "new_credit": 0,
+  "reviewed_files": [
+    {
+      "path": "/workspace/scratch/b6160f8cb825/tuning-analysis/fixed_mass_reference_endpoints.md",
+      "filename": "fixed_mass_reference_endpoints.md",
+      "bytes": 15699,
+      "sha256": "5bed02511d64addfc7fc7a2aee54e593327b5ec1247f71273121b35508ab935f"
+    },
+    {
+      "path": "/workspace/scratch/b6160f8cb825/acceptance-analysis/complete_zero_mode_determinant_floor.md",
+      "filename": "complete_zero_mode_determinant_floor.md",
+      "bytes": 8187,
+      "sha256": "1d26bfefa3bedca401697ff17ecec8d84133c2e5a07a93e4cbf63cefc4c2e258"
+    },
+    {
+      "path": "/workspace/scratch/b6160f8cb825/acceptance-analysis/verify_complete_zero_mode_determinant_floor.py",
+      "filename": "verify_complete_zero_mode_determinant_floor.py",
+      "bytes": 5910,
+      "sha256": "6d944ced9359148bfb5ace55c078e43b7c31a5f146771258c6bc951b229a9e07"
+    },
+    {
+      "path": "/workspace/scratch/b6160f8cb825/independent-science/verify_reference_endpoint_review.py",
+      "filename": "verify_reference_endpoint_review.py",
+      "bytes": 4358,
+      "sha256": "0f19a3400efa9037b0091ffc60dbe3a8354a12a6e5fe12c4b5b7a0c42f64bed4"
+    },
+    {
+      "path": "/workspace/scratch/b6160f8cb825/tuning-analysis/verify_fixed_mass_reference_endpoints.py",
+      "filename": "verify_fixed_mass_reference_endpoints.py",
+      "bytes": 11823,
+      "sha256": "45819a8dceb330cefd635aa6cbca8259a92a35ed10698811ee174b8e3fff0d8b"
+    }
+  ],
+  "commands_actually_run": [
+    "python3 -I -B /workspace/scratch/b6160f8cb825/independent-science/verify_reference_endpoint_review.py",
+    "python3 -I -B /workspace/scratch/b6160f8cb825/acceptance-analysis/verify_complete_zero_mode_determinant_floor.py",
+    "python3 -I -B /workspace/scratch/b6160f8cb825/tuning-analysis/verify_fixed_mass_reference_endpoints.py"
+  ],
+  "reviewer_grouped_checks": 7,
+  "reviewer_exact_assertions": 51,
+  "author_floor_grouped_checks": 6,
+  "author_endpoint_grouped_checks": 11
+}

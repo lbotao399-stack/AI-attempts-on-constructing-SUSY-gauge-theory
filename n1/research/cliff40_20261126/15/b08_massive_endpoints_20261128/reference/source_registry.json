@@ -1,0 +1,26 @@
+[
+  {
+    "file": "inputs/compact_ward_root.md",
+    "commit": "47c86c54fef029f2fd68d024d02c39a605bd7459",
+    "repository_path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/inputs/compact_ward_root.md",
+    "bytes": 29345,
+    "git_blob": "8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5",
+    "sha256": "30c660d449399a152378a47e540893f78cef1e4fcf55fe7f5ec86e0edd699e62"
+  },
+  {
+    "file": "inputs/constructed_reference_mass_chart.md",
+    "commit": "47c86c54fef029f2fd68d024d02c39a605bd7459",
+    "repository_path": "n1/research/cliff40_20261126/15/b08_interacting/tuning/constructed_reference_mass_chart.md",
+    "bytes": 13340,
+    "git_blob": "28c867de95deeec9868f4afa8d50d5f98bfca3d4",
+    "sha256": "2a669659cfcf29f80a6d8e91a05e28b5234007577ec7a3958578be18afb2f6b9"
+  },
+  {
+    "file": "inputs/all_period_reference_determinant.md",
+    "commit": "47c86c54fef029f2fd68d024d02c39a605bd7459",
+    "repository_path": "n1/research/cliff40_20261126/15/b08_interacting/tuning/sources/all_period.md",
+    "bytes": 21197,
+    "git_blob": "c239929abce5b30522320ee2889c30b3a3b1fab8",
+    "sha256": "1da27522828a69b7a6988551099ed02d12f4751f4fc34330364bf175acca893f"
+  }
+]

@@ -3635,3 +3635,49 @@ witnesses at the prescribed coupling with the original scaled-mass limit;
 B08.4–B08.5 retain their trajectory and critical-source obligations.
 The requested 40.45 has not been established. Both canonical assessment
 files and the entire ledger are preserved.
+
+
+## B08 massive reference endpoints and original normalized-current certificate — 27 November 2026
+
+Human operator: Li Botao. Coordinator: ChatGPT, GPT-6 Astra Pro, /root.
+Existing Issue 149, task cliff40-15, original Wilson–Majorana route, PR 166.
+Scientific input: 47c86c54fef029f2fd68d024d02c39a605bd7459.
+[Complete packet](n1/research/cliff40_20261126/15/b08_massive_endpoints_20261128/README.md).
+
+The complete fixed-nonzero-mass compact reference has original Ward mass
+limit m(2+m)/[2(1+m)] and mixing limit zero. At the unchanged cap endpoints
+the exact mass limits are 5185/13442112 and -5183/13431744. The proof keeps
+all spatial modes, both thermal images, complete spinor traces and compact
+harmonic curvature, and computes the first nonzero determinant before
+division. Author: /root/tuning_analysis; distinct analytic reviewer:
+/root/independent_science.
+
+A complete nonnegative two-momentum decomposition gives the finite-period
+reference floor 72 sinh(omega_f) sinh(N omega_f/3) divided by
+N^8 (1+m)^2 cosh^2(N omega_f/2), with omega_f=|log(1+m)|. Its retained
+spatial-zero contribution includes the nonconstant electric term and compact
+harmonic term. Author: /root/acceptance_audit; distinct reviewer:
+/root/independent_science.
+
+The new conditional physical certificate normalizes five original ratios
+by actual c2>0. A 1/32 coordinate error against the complete massive reference
+shapes gives determinant floor 3511/9216 in the stated relative units and
+one-half to twice bounds for the signed Ward mass. It does not demand that
+the interacting amplitude preserve the bare reference exponential.
+Author: /root; distinct algebra/scope reviewer: /root/tuning_analysis,
+excluding independent acceptance of its own imported reference theorem.
+Whole-packet acceptance review: /root/independent_science.
+
+All 11+6+9=26 primary grouped scientific checks pass. Source-pin checks,
+reviewer replays and within-group coverage are excluded from that count.
+The unchanged milestone and coordination checks pass. These are internal
+AI reviews and finite exact algebra checks, not external human refereeing
+or formal proof verification.
+
+The requested 40.60 is not established. Actual ratio control at
+g_N^2=1/log N and an admissible original numerator crossing (or the permitted
+nearby residual alternative) remain unproved. B08.3-B08.5 remain open.
+No full N=36 physical integral was evaluated. Ledger, both assessment copies,
+criteria and weights are preserved; accepted score 202/5=40.40, new credit 0.
+The previously complete PR description is preserved verbatim in the packet's
+history/PR166_description_before_massive_endpoints.md.

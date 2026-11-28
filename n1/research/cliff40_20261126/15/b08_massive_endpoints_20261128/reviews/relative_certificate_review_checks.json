@@ -1,0 +1,17 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/tuning_analysis",
+  "author_reviewed": "ChatGPT, GPT-6 Astra Pro, /root",
+  "human_operator": "Li Botao",
+  "proof_sha256": "0a2a602226b1f84e27630dd307c1c89715a1928e3dec06f8ba33feb2d894dc7b",
+  "root_certificate_algebra_accepted": true,
+  "mass_signs": 2,
+  "error_corners_per_sign": 32,
+  "inequalities_per_corner": 4,
+  "continuous_reference_ratio_interval": "[0,1/3]",
+  "interior_stationary_points_checked": 112,
+  "rational_values_checked": 624,
+  "minimum_surplus_over_claimed_margins": "0",
+  "multiaffine_corner_reduction_checked": true,
+  "counting": "Reviewer replay; not additional primary scientific checks",
+  "limitation": "Imported reference theorem is authored by this reviewer and is not independently accepted by this review; independent_science reviews it separately."
+}

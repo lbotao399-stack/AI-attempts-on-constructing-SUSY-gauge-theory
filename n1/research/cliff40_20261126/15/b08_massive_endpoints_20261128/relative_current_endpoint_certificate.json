@@ -1,0 +1,35 @@
+{
+  "scope": "Exact conditional ratio algebra; no interacting physical integral evaluated",
+  "groups_passed": 9,
+  "groups": [
+    "Complete reference normalization identity",
+    "Both mass signs and independent original Ward products",
+    "Entire closed reference-shape interval",
+    "All linear and quadratic error constants",
+    "All 64 signed five-coordinate error corners, continuous shape interval",
+    "Original signed-cap endpoint fractions",
+    "Exact cancellation of any common positive signal factor",
+    "Reference and actual comparison tolerance",
+    "Admissibility limitation algebraic negative control"
+  ],
+  "scalar_assertions": 282,
+  "signed_error_corners": 64,
+  "reference_shape_interval": [
+    "0",
+    "1/3"
+  ],
+  "maximum_coordinate_error": "1/32",
+  "determinant_floor": "3511/9216",
+  "signed_numerator_floor": "1655/4608",
+  "mass_ratio_interval": [
+    "1/2",
+    "2"
+  ],
+  "reference_endpoint_limits": [
+    "5185/13442112",
+    "-5183/13431744"
+  ],
+  "positive_coupling_shape_hypotheses_proved": false,
+  "actual_tuned_family_proved": false,
+  "score_increment": "0"
+}

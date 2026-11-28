@@ -1,0 +1,80 @@
+{
+  "human_operator": "Li Botao",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/acceptance_audit",
+  "input_commit": "47c86c54fef029f2fd68d024d02c39a605bd7459",
+  "source_pin_verified": true,
+  "source_pin_checks_excluded_from_primary_count": true,
+  "primary_grouped_exact_checks": 6,
+  "checks": [
+    {
+      "name": "complete_double_sum_remainder",
+      "scope": "Exact arbitrary two-label summand identity, with every term in both original products retained."
+    },
+    {
+      "name": "signed_coefficient_nonnegativity_factor",
+      "scope": "Exact residual factorization. Positivity uses imported Ei>=Bi>=0 and abs(ai),abs(aj)<=1, not sign agreement of the mass factors."
+    },
+    {
+      "name": "both_image_centered_differences",
+      "scope": "Both thermal powers remain independent in the exact U and scalar centered-difference identities."
+    },
+    {
+      "name": "complete_original_zero_mode_determinant",
+      "scope": "Eight exact original two-image fixtures, four admitted periods and both mass-cap endpoints; original c and centered T readouts are evaluated independently of the proposed bound.",
+      "fixture_count": 8
+    },
+    {
+      "name": "exact_hyperbolic_exponential_conversion",
+      "scope": "Arbitrary v=exp(N omega_f/6)>1 and sh=sinh(omega_f)>0; exact full-image factor, with no asymptotic deletion."
+    },
+    {
+      "name": "finite_massive_constant",
+      "scope": "Exact rational 256/3 coefficient; analytic admission is N omega_f>=3 and exp(1)>2."
+    }
+  ],
+  "original_zero_mode_fixtures": [
+    {
+      "N": 9,
+      "one_plus_m": "2591/2592",
+      "determinant_sha256": "a16e6a231eb4b65723daeb4559013f049b37b9aad11b06032da7a349d62d1619"
+    },
+    {
+      "N": 9,
+      "one_plus_m": "2593/2592",
+      "determinant_sha256": "7bd2ab502d510a38590977e210c72611dd0d06068ca8cda2d425bcaa1946ab60"
+    },
+    {
+      "N": 12,
+      "one_plus_m": "2591/2592",
+      "determinant_sha256": "b3488d83ca1b889b028a9650d64345a98f421df5c359a2aec5b0f623b452c55b"
+    },
+    {
+      "N": 12,
+      "one_plus_m": "2593/2592",
+      "determinant_sha256": "dff369a50300ee1d3f2ac109baa2a9dc46f0e111861116e7ee30474f751c22f7"
+    },
+    {
+      "N": 21,
+      "one_plus_m": "2591/2592",
+      "determinant_sha256": "c39784f346bf9f8f59412bb3ee80b310cd7e1fc460aedff9810f9a607c5cd9e7"
+    },
+    {
+      "N": 21,
+      "one_plus_m": "2593/2592",
+      "determinant_sha256": "1918dbf3235e95efce79a5ef2b2893084b8336f07f90cf8693b664df56b52c07"
+    },
+    {
+      "N": 36,
+      "one_plus_m": "2591/2592",
+      "determinant_sha256": "b86359d6a210d7078b2f9843c1308824c07e7a2cd24e96e2a11ed2564bdf0508"
+    },
+    {
+      "N": 36,
+      "one_plus_m": "2593/2592",
+      "determinant_sha256": "0a83f03610a3e8ecfd8a43c3064560836140904cdbe7fd0238c6b49c2f040ca9"
+    }
+  ],
+  "full_physical_integral_evaluated": false,
+  "positive_coupling_comparison_proved": false,
+  "new_milestone_credit": 0
+}

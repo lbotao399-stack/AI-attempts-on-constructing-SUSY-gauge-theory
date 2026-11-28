@@ -1,0 +1,44 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/independent_science",
+  "input_commit": "47c86c54fef029f2fd68d024d02c39a605bd7459",
+  "grouped_checks": 7,
+  "exact_assertions": 51,
+  "records": [
+    {
+      "name": "complete_Clifford_frame",
+      "passed": true,
+      "exact_assertions": 16
+    },
+    {
+      "name": "all_nonzero_plane_pairs",
+      "passed": true,
+      "exact_assertions": 12
+    },
+    {
+      "name": "all_harmonic_plane_pairs",
+      "passed": true,
+      "exact_assertions": 12
+    },
+    {
+      "name": "entire_Wilson_dispersion",
+      "passed": true,
+      "exact_assertions": 2
+    },
+    {
+      "name": "independent_full_products_both_mass_signs",
+      "passed": true,
+      "exact_assertions": 6
+    },
+    {
+      "name": "original_signed_cap_fractions",
+      "passed": true,
+      "exact_assertions": 2
+    },
+    {
+      "name": "harmonic_floor_image_identity",
+      "passed": true,
+      "exact_assertions": 1
+    }
+  ],
+  "scope": "Independent exact algebra replay only; no interacting integral or mass tuning."
+}
