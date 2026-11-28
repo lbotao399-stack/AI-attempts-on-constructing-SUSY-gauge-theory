@@ -1,0 +1,47 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root",
+  "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "primary_exact_groups": 3,
+  "all_passed": true,
+  "groups": [
+    {
+      "name": "complete_Wilson_action_distance_and_spatial_incidence",
+      "passed": true,
+      "assertions": 1061,
+      "details": {
+        "exact_SU2_cases": 512,
+        "all_original_spatial_links": 139968,
+        "all_original_spatial_plaquettes": 139968,
+        "complete_incidence_entries": 559872,
+        "period": 36,
+        "arbitrary_group_and_volume_statement": "proved in manuscript (6)"
+      }
+    },
+    {
+      "name": "kernel_absorption_and_complete_interpolation_constants",
+      "passed": true,
+      "assertions": 20,
+      "details": {
+        "fractional_power": "1/4096",
+        "outer_power": "1/64",
+        "final_current_lower_constant": 1073741824,
+        "normalized_negative_moment_constant": 4294967296,
+        "long_current_logarithm_constant": 35184372088832
+      }
+    },
+    {
+      "name": "full_two_step_source_symmetry_and_scale_cancellation",
+      "passed": true,
+      "assertions": 10,
+      "details": {
+        "unpropagated_mark_total_transfer_exponent": "N-4",
+        "shortened_norm_scale_exponent": "N-t+4",
+        "full_norm_scale_exponent": "N",
+        "double_fractional_moment_scale_invariant": true,
+        "four_spinor_rows_and_both_thermal_orientations": "retained"
+      }
+    }
+  ],
+  "full_interacting_N36_integral_executed": false,
+  "theorem_scope": "companion full written proofs and distinct review required"
+}

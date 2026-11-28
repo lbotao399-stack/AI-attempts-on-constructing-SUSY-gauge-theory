@@ -1,0 +1,272 @@
+{
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/full_differential_4050",
+  "new_authors": {
+    "physical_anchor": "ChatGPT, GPT-6 Astra Pro, /root/physical_sign_4050",
+    "smoothing_upper": "ChatGPT, GPT-6 Astra Pro, /root/actual_admissibility_4050",
+    "propagation": "ChatGPT, GPT-6 Astra Pro, /root"
+  },
+  "task": "cliff40-15 / Issue149",
+  "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "input_tree": "b35ef6f10718326a06236506beaf14146032525e",
+  "decision": "Accepted mathematically in the stated complete original domain and operator scope",
+  "domain": {
+    "N": "3 divides N and N>=36",
+    "t": "N/3",
+    "beta": "beta>=4",
+    "mass": "abs(m)<=1/2592",
+    "running_family": "beta=4 log N/K_0 for each fixed K_0>0"
+  },
+  "independence": {
+    "reviewer_authored_any_of_three_new_manuscripts": false,
+    "reviewer_authored_prior_volume_cancellation_dependency": true,
+    "prior_volume_dependency_has_separate_distinct_review_by": "/root/actual_admissibility_4050",
+    "no_independent_self_review_claimed": true,
+    "fractional_coefficient_dependency_has_separate_frozen_review": true,
+    "review_kind": "Distinct internal AI analytic review; no external human or formal proof-assistant validation claimed"
+  },
+  "author_replays": [
+    {
+      "packet": "corrected physical anchor",
+      "primary_groups": 3,
+      "internal_author_assertions": 131,
+      "exit_code": 0,
+      "identical_to_final_author_json": true
+    },
+    {
+      "packet": "smoothing upper",
+      "primary_groups": 4,
+      "exit_code": 0,
+      "identical_to_final_author_json": true
+    },
+    {
+      "packet": "propagation",
+      "primary_groups": 3,
+      "exit_code": 0,
+      "identical_to_final_author_json": true
+    }
+  ],
+  "primary_groups_in_three_new_manuscripts": 10,
+  "primary_groups_added_by_replays": 0,
+  "independent_reviewer_groups": 3,
+  "primary_groups_added_by_independent_reviewer_checks": 0,
+  "provenance": {
+    "complete_input_tree_truncated": false,
+    "source_references_across_three_new_registries": 18,
+    "unique_pinned_source_paths": 10,
+    "all_source_sha256_and_tree_git_blobs_match": true,
+    "all_concurrent_frozen_inputs_match": true,
+    "all_final_author_receipt_files_match": true,
+    "rejected_mixed_frame_history_hash_checked": true
+  },
+  "root_finite_quaternion_coverage": {
+    "evaluations": 512,
+    "distinct_input_pairs": 32,
+    "counting_note": "Repeated finite evaluations are not claimed as distinct cases; no primary group is added."
+  },
+  "corrections_and_failures": [
+    {
+      "packet": "physical anchor",
+      "status": "Rejected mixed-frame draft preserved; corrected final proof accepted",
+      "old_proof_sha256": "f5a32e5c389be93e1c5bb371c48a1e42ec81fcc2ea5a121ce899ff267a3f135b",
+      "correction": "Use original temporal-diagonal Clifford/coherent frame; verify full unitary change to later frame; restore correct pointwise versus full electric adjoint signs",
+      "physical_source_or_c2_phase_changed": false,
+      "numerical_bound_constants_changed": false
+    },
+    {
+      "packet": "smoothing upper",
+      "status": "Earlier author structural symbolic-comparison failure preserved",
+      "correction": "Compare exact simplified difference with zero; no theorem or constant changed"
+    }
+  ],
+  "accepted_conclusions": [
+    "Quantitative physical lower anchor for the complete original middle current",
+    "All-real-s complete-current smoothing upper bound with every representation and Fock occupation",
+    "Actual full marked-current lower norm after recovering both original outer densities",
+    "Bounded fractional inverse transfer composition with exact range inclusion",
+    "Actual normalized two-sided negative transfer moment and exact full-current thermal Jensen comparison",
+    "Unconditional logarithmic actual-source normalization bound with coefficient2^45",
+    "Actual complete-current bare kinetic multiplier moment in the common kinetic-centered presentation",
+    "Actual positive local plaquette moment at the stated cut in the original potential-centered full-current column",
+    "Both normalized moments vanish on every fixed-positive-K_0 running family uniformly in the complete original mass cap"
+  ],
+  "remaining_scope": [
+    "The bare kinetic multiplier is not silently identified with a transformed physical composite",
+    "The local plaquette moment is not an arbitrary differently ordered Ward insertion",
+    "Full differential and fermionic connection Ward estimates remain separate",
+    "No actual numerator signs, common-zero exclusion, admissible tuned masses or final critical limit are proved",
+    "The full interacting N36 integral was not executed"
+  ],
+  "score_assessment": "Not assessed by this mathematical review; a separate fresh scope and preservation audit is required",
+  "author_or_canonical_files_modified_by_reviewer": false,
+  "files": [
+    {
+      "path": "target4050-sign/anchor_attempt/complete_electric_commutator_anchor.md",
+      "bytes": 25170,
+      "sha256": "be3e8cf6eb276bfb83ce9e00784e1b99f8d5030a6ecb610ab84842a36445f1a4",
+      "git_blob_sha": "5b013f1017b0f2960e0758a0222da8b881785814"
+    },
+    {
+      "path": "target4050-sign/anchor_attempt/verify_complete_electric_commutator_anchor.py",
+      "bytes": 13908,
+      "sha256": "530b6f30b96c671d602265194123bd76e03e7c1d9a6ec9409d2ce9438f0494d1",
+      "git_blob_sha": "8465f9cfcb3fae9cb5374440ba0cb31716f0314a"
+    },
+    {
+      "path": "target4050-sign/anchor_attempt/complete_electric_anchor_checks.json",
+      "bytes": 2421,
+      "sha256": "0e1df77866e15ec2056f9d8b3607d6016d3fc1dfcccc5bcaf05419264c500dcf",
+      "git_blob_sha": "996e61f7a6e322e78590eb138a4a0b923b676f0f"
+    },
+    {
+      "path": "target4050-sign/anchor_attempt/source_registry.json",
+      "bytes": 6351,
+      "sha256": "0c44aac88c2977245e541723e60a3a1e1de5f7652afbaa6237dd207f6aff0294",
+      "git_blob_sha": "2efebc8344b7b261b0ae6202facde8fff5bb7002"
+    },
+    {
+      "path": "target4050-sign/anchor_attempt/author_receipt.json",
+      "bytes": 3300,
+      "sha256": "806567b4f0677d8c95e06f8e5351a38a122830ec3b340ed968de018be696ba5c",
+      "git_blob_sha": "bf5b9347fec3f121aff8f90dbf22be1823cb3090"
+    },
+    {
+      "path": "target4050-sign/anchor_attempt/frame_correction_receipt.json",
+      "bytes": 1248,
+      "sha256": "ea05ecb8f9f3f487bae42e9b0e7a26366f3fd3ee7ceb35592266980db4b7a349",
+      "git_blob_sha": "fb63102f2ae20f4b62c2ab89e45bf4a344542277"
+    },
+    {
+      "path": "target4050-sign/anchor_attempt/history/rejected_mixed_frame_draft/complete_electric_commutator_anchor.md",
+      "bytes": 22825,
+      "sha256": "f5a32e5c389be93e1c5bb371c48a1e42ec81fcc2ea5a121ce899ff267a3f135b",
+      "git_blob_sha": "d3abb1e0d5f056865e97238c29a6b78023a36714"
+    },
+    {
+      "path": "target4050-sign/anchor_attempt/history/rejected_mixed_frame_draft/verify_complete_electric_commutator_anchor.py",
+      "bytes": 11715,
+      "sha256": "7a568690ec20c2494c89ca11969d55bacd67295952249136447aa1f8a49e1534",
+      "git_blob_sha": "44f22907935b3629e5aed49462a64ba9b38c5c84"
+    },
+    {
+      "path": "target4050-sign/anchor_attempt/history/rejected_mixed_frame_draft/rejection_receipt.json",
+      "bytes": 1620,
+      "sha256": "53c23b075bec1f36b7f38834ad786c403c461660bdbd4f4d0d4c34abac36f96c",
+      "git_blob_sha": "2575b7cdb1d29498f287e4c19202272b85f3af70"
+    },
+    {
+      "path": "target4050-admissibility/upper_bounds/complete_current_smoothing_upper_bounds.md",
+      "bytes": 19591,
+      "sha256": "5849844826abe50814a943b1603db9078ae5a88cf19fc1e0c36df0aa72b2dc68",
+      "git_blob_sha": "7e96fc031934fcab74c0d08e01a693e6dae274a2"
+    },
+    {
+      "path": "target4050-admissibility/upper_bounds/verify_complete_current_smoothing_upper_bounds.py",
+      "bytes": 9233,
+      "sha256": "eac2fe7d119d70db0edff7ad426bf0273e3af969567bda46c87ebd523a6a7dce",
+      "git_blob_sha": "7accefab98dfe0babbd0f6e239857c546be2cf20"
+    },
+    {
+      "path": "target4050-admissibility/upper_bounds/smoothing_upper_checks.json",
+      "bytes": 3462,
+      "sha256": "78f6d1d6562f227330921ec1521a95ae1fa911cb61fb97b3d397f010f387ff0f",
+      "git_blob_sha": "0d152e5a7fd98358f52a97243866fc1b49329875"
+    },
+    {
+      "path": "target4050-admissibility/upper_bounds/source_registry.json",
+      "bytes": 2304,
+      "sha256": "41e8e6217c2343c824f490ad3395623360d65d00c0a19f52722243b93d304970",
+      "git_blob_sha": "12722e99c6df46920c45f6bdbc666bcc1f7b3748"
+    },
+    {
+      "path": "target4050-admissibility/upper_bounds/smoothing_upper_author_receipt.json",
+      "bytes": 2808,
+      "sha256": "68c038d24dd99ed388967eb433ef7f40b2add55eae4b365359e3a28814c87a26",
+      "git_blob_sha": "c07a505b4603df8f83efd6d0c68d2baa405535c1"
+    },
+    {
+      "path": "target4050-admissibility/upper_bounds/first_verifier_failure.json",
+      "bytes": 482,
+      "sha256": "cbeedb055e9c419a0d5184179d180a2f697784c003c1b3ad60e85b40e725c92c",
+      "git_blob_sha": "6db2802c2a7b29a33514b6345ff7e23b361d5604"
+    },
+    {
+      "path": "target4050-propagation/actual_current_logarithmic_normalization.md",
+      "bytes": 22260,
+      "sha256": "1fec807efe643cbd79644f564f2e6354aa1089f536d3b9082c19aa7e597f38cc",
+      "git_blob_sha": "6ddfebdf8bf9503cf610cc08bca8af00546bdbca"
+    },
+    {
+      "path": "target4050-propagation/verify_actual_current_normalization.py",
+      "bytes": 7897,
+      "sha256": "2fbe33b747645ac294b73f823b16574ba537dde408dd3d140761c5e52b27ad3f",
+      "git_blob_sha": "77c67274a6c6c5c6ea6dd5dcc2d0a5e42d9c26c1"
+    },
+    {
+      "path": "target4050-propagation/actual_current_normalization_checks.json",
+      "bytes": 1574,
+      "sha256": "497e14e31268471963de7272855e19e7927b5947e4e33f174a6047edd1abf7f2",
+      "git_blob_sha": "750dfd56ebd146b8972f7b03841b298c8f877952"
+    },
+    {
+      "path": "target4050-propagation/source_registry.json",
+      "bytes": 4261,
+      "sha256": "c8dd5516351a3b6424d420424c6e1bae680d4cac30340c63468b24e2ecdd8455",
+      "git_blob_sha": "4fb9c6af204ecfe373f35e1a83dcbef1ffe5f984"
+    },
+    {
+      "path": "target4050-propagation/author_receipt.json",
+      "bytes": 1727,
+      "sha256": "a766ec5db6bf8cb8f0269ceb319b31331d9d37edd1c32a70c888a9d8d742c778",
+      "git_blob_sha": "9ead7d6fdbbb3d5404ae1fc101041199f1d2ab28"
+    },
+    {
+      "path": "target4050-differential/anchor_review/distinct_actual_current_normalization_review.md",
+      "bytes": 18340,
+      "sha256": "26b50c1935fe663219c6b9284acb8bbc2bfe4b0fe7e3914dbbfdd23f850c2e13",
+      "git_blob_sha": "c093c876dca0a4258acc62913e56474b0a61c10b"
+    },
+    {
+      "path": "target4050-differential/anchor_review/replayed_corrected_electric_anchor_checks.json",
+      "bytes": 2421,
+      "sha256": "0e1df77866e15ec2056f9d8b3607d6016d3fc1dfcccc5bcaf05419264c500dcf",
+      "git_blob_sha": "996e61f7a6e322e78590eb138a4a0b923b676f0f"
+    },
+    {
+      "path": "target4050-differential/anchor_review/replayed_smoothing_upper_checks.json",
+      "bytes": 3462,
+      "sha256": "78f6d1d6562f227330921ec1521a95ae1fa911cb61fb97b3d397f010f387ff0f",
+      "git_blob_sha": "0d152e5a7fd98358f52a97243866fc1b49329875"
+    },
+    {
+      "path": "target4050-differential/anchor_review/replayed_actual_current_normalization_checks.json",
+      "bytes": 1574,
+      "sha256": "497e14e31268471963de7272855e19e7927b5947e4e33f174a6047edd1abf7f2",
+      "git_blob_sha": "750dfd56ebd146b8972f7b03841b298c8f877952"
+    },
+    {
+      "path": "target4050-differential/anchor_review/independent_actual_current_chain_checks.py",
+      "bytes": 6603,
+      "sha256": "96de82ad84bf77cb6018ae2d73010f522d5a65f7a01ef6d740364e50732f1db7",
+      "git_blob_sha": "8d1e9eaf11e2bc7fa80436a9079d01e7162ff9c1"
+    },
+    {
+      "path": "target4050-differential/anchor_review/independent_actual_current_chain_checks.json",
+      "bytes": 816,
+      "sha256": "cfc263d53196996ba858dc9e69d64369e9084564d8c411524971cad9dc348238",
+      "git_blob_sha": "2767b1418f3f59ce6f9e3594857ac82d4229e94b"
+    },
+    {
+      "path": "target4050-differential/anchor_review/frozen_anchor_and_upper_provenance_checks.json",
+      "bytes": 10107,
+      "sha256": "05daa75e078c341e46cc564312a2208cea22e3c3d44ae4ca59d8dd5311787eae",
+      "git_blob_sha": "4893bad66a8bfeaeb4382cb3727ae118ea18922a"
+    },
+    {
+      "path": "target4050-differential/anchor_review/frozen_full_chain_provenance_checks.json",
+      "bytes": 5660,
+      "sha256": "e75c3ea8b483407e523ff31eb082597a3a7d2998334f09fd535d8a7cc1a99bf7",
+      "git_blob_sha": "7abbc1ab89c6a0ef7cda1ba5adaeb25c15103da0"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "human_operator": "Li Botao",
+  "actual_ai_author": "ChatGPT GPT-6 Astra Pro",
+  "agent": "/root/physical_sign_4050",
+  "task": "cliff40-15 / Issue149",
+  "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "input_tree": "b35ef6f10718326a06236506beaf14146032525e",
+  "scope": "Original complete current middle commutator anchor; no physical mass tuning claimed",
+  "author_status": "Complete and frozen for distinct scientific review",
+  "primary_scientific_check_groups": 3,
+  "author_program_assertions": 109,
+  "full_interacting_N36_integral_executed": false,
+  "criteria_weights_ledger_assessments_modified": false,
+  "earlier_reviewed_reference_packet_modified": false,
+  "files": {
+    "complete_electric_commutator_anchor.md": {
+      "bytes": 22825,
+      "sha256": "f5a32e5c389be93e1c5bb371c48a1e42ec81fcc2ea5a121ce899ff267a3f135b",
+      "git_blob": "d3abb1e0d5f056865e97238c29a6b78023a36714"
+    },
+    "verify_complete_electric_commutator_anchor.py": {
+      "bytes": 11715,
+      "sha256": "7a568690ec20c2494c89ca11969d55bacd67295952249136447aa1f8a49e1534",
+      "git_blob": "44f22907935b3629e5aed49462a64ba9b38c5c84"
+    },
+    "complete_electric_anchor_checks.json": {
+      "bytes": 2124,
+      "sha256": "5008c595ddf3b4e5137e2c1bc58819fd47d8c1a4a5f6cae8a8487321bec047fa",
+      "git_blob": "a9ee5ff684000bf5adc4df6eb300b6bda464f412"
+    },
+    "source_registry.json": {
+      "bytes": 6174,
+      "sha256": "8b7ce78ecf7430eb1ec597ed9fcde0e3dc9a8da876a278febdd76d2e6aae0b1d",
+      "git_blob": "00fa6f76106ede27e721b040ad3f0af4ea45911e"
+    },
+    "WORK_PACKET.md": {
+      "bytes": 1728,
+      "sha256": "7549f31e9560e4c4b92e14c3d6e35e1ba7d449bfcfa7e23ab98f2fa08a224cd1",
+      "git_blob": "8b8bfcf079020ee9e7182ee0553e5bb4726d0978"
+    }
+  }
+}

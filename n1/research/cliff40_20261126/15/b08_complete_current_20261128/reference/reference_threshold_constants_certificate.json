@@ -1,0 +1,117 @@
+{
+  "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "human_operator": "Li Botao",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/physical_sign_4050",
+  "primary_group": "complete_reference_endpoint_tail_and_zero_mode_constants",
+  "primary_group_count": 1,
+  "all_passed": true,
+  "assertions": [
+    {
+      "name": "complete_negative_scalar_excludes_w_below_1_over_100",
+      "passed": true,
+      "exact_value": "-2399567/4199040000"
+    },
+    {
+      "name": "boson_frequency_threshold",
+      "passed": true,
+      "exact_value": "200/199"
+    },
+    {
+      "name": "negative_zero_mode_sinh",
+      "passed": true,
+      "exact_value": "5183/13431744"
+    },
+    {
+      "name": "positive_zero_mode_sinh",
+      "passed": true,
+      "exact_value": "5185/13442112"
+    },
+    {
+      "name": "positive_zero_mode_b_square",
+      "passed": true,
+      "exact_value": "6723649/6718464"
+    },
+    {
+      "name": "negative_zero_mode_b_square",
+      "passed": true,
+      "exact_value": "6713281/6718464"
+    },
+    {
+      "name": "full_gradient_constant",
+      "passed": true,
+      "exact_value": "742"
+    },
+    {
+      "name": "electric_clover_bound",
+      "passed": true,
+      "exact_value": "96"
+    },
+    {
+      "name": "magnetic_clover_bound",
+      "passed": true,
+      "exact_value": "6"
+    },
+    {
+      "name": "full_r_bound",
+      "passed": true,
+      "exact_value": "21000"
+    },
+    {
+      "name": "complete_E_sum_constant",
+      "passed": true,
+      "exact_value": "786480"
+    },
+    {
+      "name": "complete_B_sum_constant",
+      "passed": true,
+      "exact_value": "49176"
+    },
+    {
+      "name": "complete_Br_sum_constant",
+      "passed": true,
+      "exact_value": "1032192000"
+    },
+    {
+      "name": "complete_original_bracket",
+      "passed": true,
+      "exact_value": "204"
+    },
+    {
+      "name": "positive_double_sum_constant",
+      "passed": true,
+      "exact_value": "4503599627370496"
+    },
+    {
+      "name": "negative_zero_pair_margin",
+      "passed": true,
+      "exact_value": "1/500000"
+    },
+    {
+      "name": "positive_zero_pair_margin",
+      "passed": true,
+      "exact_value": "1/2000000"
+    },
+    {
+      "name": "negative_thermal_factor_at_threshold",
+      "passed": true,
+      "exact_value": "125/54"
+    },
+    {
+      "name": "positive_thermal_factor_at_threshold",
+      "passed": true,
+      "exact_value": "6000/2593"
+    },
+    {
+      "name": "all_period_tail_dominated_from_9000",
+      "passed": true,
+      "exact_value": "91833126111788287914534908983723875344794305129611264/15825516908968568900208107042004712639027275145053863525390625"
+    },
+    {
+      "name": "negative_remainder_margin",
+      "passed": true,
+      "exact_value": "1/1000000"
+    }
+  ],
+  "assertion_count_not_additional_theorems": 21,
+  "scope": "Finite rational constants in the written all-period reference theorem; not positive-coupling physical signs"
+}

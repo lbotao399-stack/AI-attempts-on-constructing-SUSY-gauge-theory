@@ -1,0 +1,37 @@
+{
+  "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "input_tree": "b35ef6f10718326a06236506beaf14146032525e",
+  "complete_input_tree_match": true,
+  "sources": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_numerator_conditioning/conditioning/sources/absolute_original_determinant_anchor.md",
+      "bytes": 27274,
+      "sha256": "a1085223da7cb504a152643c4ad9adec068eaeaba69ea4be6e68ec2afeda328a",
+      "git_blob_sha": "78763b28c179c38dea01e473f99fcab8df8c4a31"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/weighted_wilson_source_transport.md",
+      "bytes": 26700,
+      "sha256": "431675e366fa36bee3a6ba0686e9388f0a81b6299e4a97d336c18e9901c5996d",
+      "git_blob_sha": "66532be1a93014eeb3805b2d0c54c19e3c024e89"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/ward_mass/complete_wilson_link_commutator.md",
+      "bytes": 13791,
+      "sha256": "3e4cc8c6cb978c4a16ed6932e791a62bb978cec35671c2f3a33e54c5e16dcc6b",
+      "git_blob_sha": "73aa74c826e30c1891c8d24410721bfb1341600a"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/source_transfer_theorem.md",
+      "bytes": 23939,
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+      "git_blob_sha": "75324f1cb1179284b54652d2eb2dc8f16e2087a5"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/thermal_response.md",
+      "bytes": 8683,
+      "sha256": "698530ada155de378f8d253223a01626a196038f6cdda30c37fde86f7c2e4e31",
+      "git_blob_sha": "23fdfe029212e1ea07a638a82aeb67a2a63dc7e4"
+    }
+  ]
+}

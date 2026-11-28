@@ -1,0 +1,51 @@
+{
+  "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "input_tree": "b35ef6f10718326a06236506beaf14146032525e",
+  "complete_input_tree_match": true,
+  "sources": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/shape/strict_physical_wronskian.md",
+      "bytes": 19266,
+      "sha256": "7e1c4def2b2676ab96edc83b67eba417d3a1c075f677bc7faad03688cdf7b87f",
+      "git_blob_sha": "34f54280596bfc1cf3ee0f00cae5a18413ee9939"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/source_transfer_theorem.md",
+      "bytes": 23939,
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+      "git_blob_sha": "75324f1cb1179284b54652d2eb2dc8f16e2087a5"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/current_and_ward.md",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "git_blob_sha": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/weighted_wilson_source_transport.md",
+      "bytes": 26700,
+      "sha256": "431675e366fa36bee3a6ba0686e9388f0a81b6299e4a97d336c18e9901c5996d",
+      "git_blob_sha": "66532be1a93014eeb3805b2d0c54c19e3c024e89"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/physical_current_discrete_wronskian.md",
+      "bytes": 17900,
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528",
+      "git_blob_sha": "fea56c07aefea11f69174a4652f3d9c40f340e37"
+    }
+  ],
+  "concurrent_inputs": [
+    {
+      "path": "target4050-admissibility/fractional_inverse_spatial_density.md",
+      "bytes": 22436,
+      "sha256": "b1871ac16f38949eb5723f417b78c156ea87cbff859642044b913c1fd8b0e1c7",
+      "git_blob_sha": "938dab3fe4574e3520a587160621ff5aa5eeb33b"
+    },
+    {
+      "path": "target4050-differential/complete_current_logarithmic_volume_cancellation.md",
+      "bytes": 12689,
+      "sha256": "bb1c39aff8716c89571c699bc99e2491a879f15476b393adddc169042285423e",
+      "git_blob_sha": "7650a77d0d2774c2f840c1312ae7e6e48d88a436"
+    }
+  ]
+}

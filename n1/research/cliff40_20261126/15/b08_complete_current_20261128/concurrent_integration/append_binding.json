@@ -1,0 +1,25 @@
+{
+  "scientific_input": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "publication_parent": "899195dfc5db0604bcdcc30679b64127c5f8117d",
+  "concurrent_discussion": {
+    "bytes": 370424,
+    "sha256": "a72c9dc89769fb2446e72f889f3abdc59f43ae6ce1c557c840d950ff23bb0b8c",
+    "git_blob_sha": "a6b2e9405a0204721e22901f5cf52e3a0f896f67"
+  },
+  "our_original_append": {
+    "bytes": 4104,
+    "sha256": "d7932a5cca45425e96c550eb2c25a9914502046bb97d710299befbab48b99ba5",
+    "git_blob_sha": "b9ab0241faf91dcea484a8cfa96536c42594adbb"
+  },
+  "concurrency_notice": {
+    "bytes": 917,
+    "sha256": "99b84058c84514fb6e68f3ffc8a2cfb56126add7250f8f20660ef0b3bc1860a6",
+    "git_blob_sha": "b5c26fa143b206ebbb2c74f19f632bbe75f0becf"
+  },
+  "combined_discussion": {
+    "bytes": 375445,
+    "sha256": "896c7c322932eaf35417c72e1d7fdee5afad58480b1b1b9163a7cb791d990ccb",
+    "git_blob_sha": "100f090b9a3564618249a1225f75ba8f5f0f1296"
+  },
+  "exact_concurrent_prefix_retained": true
+}

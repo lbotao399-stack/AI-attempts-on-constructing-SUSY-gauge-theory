@@ -1,0 +1,92 @@
+{
+  "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "input_tree": "b35ef6f10718326a06236506beaf14146032525e",
+  "human_operator": "Li Botao",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/actual_admissibility_4050",
+  "primary_grouped_checks": 4,
+  "groups": [
+    {
+      "name": "Complete canonical, four-row and coefficient-derivative constants",
+      "passed": true,
+      "canonical_transfer_powers_per_N3": {
+        "unmarked": -6,
+        "marked": -12
+      },
+      "full_column_factor": 2,
+      "per_link_highest_weight": 24,
+      "multiplication_prices_per_N3": [
+        108,
+        432
+      ],
+      "differential_price_per_N3": 36,
+      "Fock_dimension_at_N36": "2^279936",
+      "Hilbert_Schmidt_Fock_factor_at_N36": "2^139968"
+    },
+    {
+      "name": "Entire representation-tail and differentiated trace algebra",
+      "passed": true,
+      "geometric_majorant_difference": "6*n**3 + 29*n**2 + 46*n + 23",
+      "tail_generating_function": "24/(1-rho)^5",
+      "n_above_beta_exponent_gap": "extra*(beta + extra + 1)/(2*(2*beta + extra))",
+      "derivative_multiplicity_gap": "2*n**3 + 5*n**2 + 4*n + 1",
+      "trace_scope": "All labels n>=0; split is analytic and no representation truncation is computed."
+    },
+    {
+      "name": "Exact full smoothing and negative-transfer upper constants",
+      "passed": true,
+      "coefficient_prefactor_per_N3": 225,
+      "minimum_s": "1/8192",
+      "epsilon": "1/4096",
+      "exact_tail_constant": 28342846864098011775000,
+      "log_upper_constant": 282,
+      "actual_negative_transfer_constant": 318,
+      "log_one_plus_beta_coefficient": "15/2",
+      "common_generous_constant": 512,
+      "shared_middle_interpolation_price": 8387072
+    },
+    {
+      "name": "Complete thermal Jensen exponents and exact normalization cancellation",
+      "passed": true,
+      "full_current_power": "N-4",
+      "shortened_current_power": "N-t",
+      "normalization_ratio_power": "4-t",
+      "reflection_input": "Exact unitary four-row reflected adjoint from pinned full-source theorem",
+      "geometry_gap": "(N-36)/3",
+      "final_volume_coefficient": 6,
+      "scope": "Algebra of the complete spectral probability measure; no auxiliary physical spectrum is substituted."
+    }
+  ],
+  "source_provenance_checks_not_primary": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/shape/strict_physical_wronskian.md",
+      "passed": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/source_transfer_theorem.md",
+      "passed": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/current_and_ward.md",
+      "passed": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/weighted_wilson_source_transport.md",
+      "passed": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/physical_current_discrete_wronskian.md",
+      "passed": true
+    },
+    {
+      "path": "target4050-admissibility/fractional_inverse_spatial_density.md",
+      "passed": true
+    },
+    {
+      "path": "target4050-differential/complete_current_logarithmic_volume_cancellation.md",
+      "passed": true
+    }
+  ],
+  "physical_integral_executed": false,
+  "score_increment_claimed": "0",
+  "all_passed": true
+}

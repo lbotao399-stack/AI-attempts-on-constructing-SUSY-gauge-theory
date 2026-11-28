@@ -1,0 +1,22 @@
+{
+  "concurrent_commit": "899195dfc5db0604bcdcc30679b64127c5f8117d",
+  "concurrent_tree": "2592bd435122486c55cc6926c515d28c5814c96e",
+  "scientific_input_unchanged": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "files": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/README.md",
+      "bytes": 11167,
+      "sha256": "41f9a1b74d0728a9938bc92862e375bdf5ad125332ea18d120a3b684b48df3c5",
+      "git_blob_sha": "4456d8d3f7dc9c3d18a6123693523200f6119c0d"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/acceptance/final_acceptance_audit.md",
+      "bytes": 16013,
+      "sha256": "ae9bf5e869c7c268a93cac6631c9bd53d1d558d2e175d9c67dff72e41a984ad5",
+      "git_blob_sha": "5d332f2bd4637ee5a704daab511269bd105a8a86"
+    }
+  ],
+  "frozen_candidate_unchanged": true,
+  "credit_application": "At most one shared2/100 supplier, no second award.",
+  "report_sha256": "5a319928dba15812d5780f29a745529c621ddf89cde124c9511918471612a2d6"
+}

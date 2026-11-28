@@ -1,0 +1,165 @@
+{
+  "date": "2026-11-28",
+  "human": "Li Botao",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro /root/full_differential_4050",
+  "criterion_and_budget_author": "ChatGPT, GPT-6 Astra Pro /root/scope_audit_4050",
+  "task": "cliff40-15 / Issue149",
+  "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "input_tree": "b35ef6f10718326a06236506beaf14146032525e",
+  "review_type": "Separate distinct internal AI criterion, allocation, nonoverlap, physical-scope and evidence-application review; not an implementation review.",
+  "decision": "Approve the exact proposed B08.3.6 criterion, one bundled 2/100 allocation, and the accepted frozen theorem application; actual adoption still requires immutable publication, history preservation, distinct implementation review and canonical manager regeneration.",
+  "approved_new_supplier_credit": "1/50",
+  "accepted_input_score": "2021/50",
+  "accounting_only_increment": "0",
+  "candidate_new_score_after_adoption": "1011/25",
+  "requested_target_not_established": "81/2",
+  "remaining_to_requested_target": "3/50",
+  "unproved_actual_sign_and_admissibility_budget": "4/25",
+  "parent_budget_preserved": "1/5",
+  "native_route_scores_preserved": {
+    "native_original": "25",
+    "native_corners": "26"
+  },
+  "unchanged_prior_complete_leaf_units": {
+    "B08.3.1": 1,
+    "B08.3.2": 1
+  },
+  "existing_open_sign_units": [
+    {
+      "id": "B08.3.3",
+      "old": 5,
+      "approved_new": 4
+    },
+    {
+      "id": "B08.3.4",
+      "old": 5,
+      "approved_new": 4
+    }
+  ],
+  "unchanged_admissibility_units": 8,
+  "unchanged_divisor": 100,
+  "new_supplier_units": 2,
+  "reviewed_proposal": {
+    "path": "target4050-scope/proposed_current_supplier_refinement.json",
+    "bytes": 16909,
+    "sha256": "5451b242455aaabb6ce2278a15c2073754656f4fc0e49ee70558b3b4820c37c8",
+    "git_blob_sha": "b5decef2e228f5f7118c0e0caafbe6022120e5c1"
+  },
+  "reviewed_scope_application": {
+    "path": "target4050-scope/actual_current_supplier_scope_audit.md",
+    "bytes": 20383,
+    "sha256": "5eea17ed91080872cca26fe878b40315f8cc97ad188d4115a406683f9bbde418",
+    "git_blob_sha": "26578a322d07d6056bde65de9ed92f7025a8cd7e"
+  },
+  "reviewed_scope_receipt": {
+    "path": "target4050-scope/scope_review_receipt.json",
+    "bytes": 3662,
+    "sha256": "a824d5cc465d0329c9e31a628ccc23739ab2c9fce42e5c3835c1e3df77c062bd",
+    "git_blob_sha": "66f061b4228e79bc3130fef17c6a46a0abd81da5"
+  },
+  "reviewed_source_snapshot": {
+    "path": "target4050-scope/source_snapshot.json",
+    "bytes": 10630,
+    "sha256": "a2a373b453be891a8420dfc61adceb715927c47cb16c4a5ed77ca5d17d7ecf2b",
+    "git_blob_sha": "72b7397e60a3eefe12f7013719eaff7ddeb57b0f"
+  },
+  "prior_math_review": {
+    "path": "target4050-differential/anchor_review/distinct_actual_current_normalization_review.md",
+    "bytes": 18340,
+    "sha256": "26b50c1935fe663219c6b9284acb8bbc2bfe4b0fe7e3914dbbfdd23f850c2e13",
+    "git_blob_sha": "c093c876dca0a4258acc62913e56474b0a61c10b"
+  },
+  "prior_math_review_receipt": {
+    "path": "target4050-differential/anchor_review/distinct_actual_current_normalization_review_receipt.json",
+    "bytes": 12607,
+    "sha256": "8bbe8a7b61a69368be2ba06a9a6a7ff90270c8c0a8db2f6e57778a2dea212f0d",
+    "git_blob_sha": "d6d0e18e63d3939d635aef15901df815f5eccd4a"
+  },
+  "independence_disclosure": {
+    "authored_new_criterion_or_budget": false,
+    "authored_earlier_volume_cancellation_lemma": true,
+    "earlier_lemma_distinct_review": {
+      "path": "target4050-admissibility/review/complete_current_logarithmic_volume_distinct_review.md",
+      "bytes": 8295,
+      "sha256": "d40bbdbe9a9e34e01d948a369092e6003ca2e84d10881876c4b1f36e302469ba",
+      "git_blob_sha": "e9459358b423d5eec4ba731452a2d149233cf743"
+    },
+    "role_in_new_math": "Distinct reviewer of the fractional inverse theorem and corrected anchor, smoothing, propagation chain; authorship and prior separate review are explicitly disclosed.",
+    "external_human_review": false,
+    "formal_proof_assistant_certification": false
+  },
+  "verification": {
+    "command": "python /workspace/scratch/b6160f8cb825/target4050-differential/scoring_review/check_proposed_supplier_accounting.py",
+    "exit_code": 0,
+    "bookkeeping_review_groups": 4,
+    "primary_scientific_groups_added": 0,
+    "group_names": [
+      "frozen_provenance",
+      "scientific_criterion_and_alternative_preservation",
+      "complete_in_memory_change_reversal",
+      "exact_rational_scores_and_parent_equivalence"
+    ],
+    "complete_original_tree_blobs": 2911,
+    "tree_pinned_inputs": 14,
+    "concurrent_frozen_inputs": 16,
+    "whole_ledger_reverse_check_passed": true,
+    "hypothetical_status_changes_only_in_memory": true,
+    "canonical_files_written": 0,
+    "proposal_files_written": 0,
+    "all_reviewed_input_hashes_unchanged": true,
+    "failures": [],
+    "administrative_corrections": [
+      "One-character plus-sign restoration in section 2; exact byte reversal checked. No theorem, criterion, allocation, accounting, scientific verification or acceptance decision changed."
+    ]
+  },
+  "artifacts": [
+    {
+      "path": "target4050-differential/scoring_review/distinct_current_supplier_criterion_review.md",
+      "bytes": 19943,
+      "sha256": "f2eb952026d5f94ec4acf919242769fb2a362530e923d6f42dd61589bba1302d",
+      "git_blob_sha": "9c721944f237558d79b7d754582a39fc21463cdf"
+    },
+    {
+      "path": "target4050-differential/scoring_review/check_proposed_supplier_accounting.py",
+      "bytes": 17456,
+      "sha256": "c0f7628c862af4a2eb8a0ce8d746098402b5051649f9820002f56d55a1f3c083",
+      "git_blob_sha": "cf9f7cd058382d8d026928046a4f6b74ebc9d6e2"
+    },
+    {
+      "path": "target4050-differential/scoring_review/independent_supplier_accounting_checks.json",
+      "bytes": 3614,
+      "sha256": "240ac4baab83f497deb23044d9bee62dda227d720f00a7da2b423546c09e6085",
+      "git_blob_sha": "3212a64d9a64b5080dc12e191199b74c27a10b30"
+    }
+  ],
+  "implementation_review_required": true,
+  "immutable_publication_required": true,
+  "history_and_manager_regeneration_required": true,
+  "full_interacting_N36_integral_executed": false,
+  "remaining_physics": [
+    "Complete mixed Ward-source comparison with every ordered differential and fermionic contribution.",
+    "Actual negative and positive endpoint numerators on the original common family.",
+    "Actual common-zero exclusion and admissible tuned masses or sufficient N-scaled physical residuals, with any prescribed output coupling.",
+    "B08.4 compatible trajectory and B08.5 critical source identification."
+  ],
+  "transcription_correction": {
+    "path": "target4050-differential/scoring_review/criterion_review_transcription_correction.json",
+    "bytes": 1773,
+    "sha256": "04adeb892108b08c241d51b3a9a8142f1d66ba8650de08b6c1645b6f45775551",
+    "git_blob_sha": "148d1edc74b6fc208050fd6d606ec9dd9180c293"
+  },
+  "preserved_prior_review_artifacts": [
+    {
+      "path": "target4050-differential/scoring_review/history/criterion_review_before_plus_correction.md",
+      "bytes": 19942,
+      "sha256": "60e23f9cfbe2b361ffa0802f59e5a6a899472c87470e27b4a7bd6e0a48c26810",
+      "git_blob_sha": "c6f5aae2a9e965c330c521ec20648b3d556bbce7"
+    },
+    {
+      "path": "target4050-differential/scoring_review/history/criterion_review_receipt_before_plus_correction.json",
+      "bytes": 6335,
+      "sha256": "dcc8ab2b9fc0f9408e4a71bf64e7f8b64e8e46ab2623015af9bf58c9bf77fad1",
+      "git_blob_sha": "89947cf270e81974c990f0c0c45900f052078905"
+    }
+  ]
+}

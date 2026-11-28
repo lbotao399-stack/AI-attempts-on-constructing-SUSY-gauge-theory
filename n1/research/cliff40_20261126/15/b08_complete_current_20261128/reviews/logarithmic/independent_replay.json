@@ -1,0 +1,56 @@
+{
+  "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/full_differential_4050",
+  "human_operator": "Li Botao",
+  "primary_grouped_checks": 3,
+  "groups": [
+    {
+      "name": "Complete coefficient inequality including n=0",
+      "passed": true,
+      "analytic_scope": "Exact nonnegative polynomial for every n>=1 and beta>0",
+      "residual": "beta*(n - 1)*(14*n + 16) + n*(n + 2)*(5*n + 1)"
+    },
+    {
+      "name": "Noncommuting logarithm order and complete four-row Jensen identity",
+      "passed": true,
+      "fixture_scope": "All entries of a full two-dimensional operator example; not a physical lattice",
+      "kinetic_transfer_order_determinant": "429/1600",
+      "logarithm_order_determinant_divided_by_log_two_squared": "118/25",
+      "source_rows": 4,
+      "left_power": 4,
+      "right_power": 10,
+      "jensen_exponent": 8,
+      "strict_Jensen_certified_with_rational_log_enclosures": true
+    },
+    {
+      "name": "Physical column normalization, spatial volume, and exact running coefficients",
+      "passed": true,
+      "volume_factor": "9/(3 N^3 beta) times N^3 = 3/beta",
+      "running_coefficients": [
+        "K_0^2/(4 log(N)^2)",
+        "3 K_0/(4 log(N))"
+      ]
+    }
+  ],
+  "source_provenance_checks_not_counted_as_primary": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/weighted_wilson_source_transport.md",
+      "passed": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/physical_current_discrete_wronskian.md",
+      "passed": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/current_and_ward.md",
+      "passed": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/acceptance/complete_temporal_clover_commutator.md",
+      "passed": true
+    }
+  ],
+  "all_passed": true,
+  "physical_N36_integral_executed": false,
+  "cutoff_uniform_source_ratio_or_full_Ward_bound_proved_by_program": false
+}

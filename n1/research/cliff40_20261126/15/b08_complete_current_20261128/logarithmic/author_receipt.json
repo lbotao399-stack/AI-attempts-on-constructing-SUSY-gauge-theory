@@ -1,0 +1,49 @@
+{
+  "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "input_tree": "b35ef6f10718326a06236506beaf14146032525e",
+  "human_operator": "Li Botao",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/full_differential_4050",
+  "coordinate_contribution": "Root proposed squared-error/log-kinetic comparison, spatial averaging and logarithmic transfer route; author derived sufficient coefficient 9 and full form proof.",
+  "primary_groups": 3,
+  "source_hash_checks": 4,
+  "proof_scope": "Actual full-current bound with exact spatial-volume cancellation; physical logarithmic source-loss rate and full Ward comparison remain open.",
+  "score_increment": "0",
+  "files": [
+    {
+      "path": "complete_current_logarithmic_volume_cancellation.md",
+      "bytes": 12689,
+      "sha256": "bb1c39aff8716c89571c699bc99e2491a879f15476b393adddc169042285423e",
+      "git_blob_sha": "7650a77d0d2774c2f840c1312ae7e6e48d88a436"
+    },
+    {
+      "path": "verify_complete_current_logarithmic_volume_cancellation.py",
+      "bytes": 7883,
+      "sha256": "6eaddf3a6098d3740dbe80f8cbc45c0a0a76efea1a0aa18a4e6762de964e63c5",
+      "git_blob_sha": "822673c433e3b4e27d41d53d465c987a538cfd78"
+    },
+    {
+      "path": "source_registry.json",
+      "bytes": 1400,
+      "sha256": "ea517dd319ffb12484704fd144b1b269abb3ed38f1b623c49bd027234bdfa531",
+      "git_blob_sha": "40f88a9ba2f5323b9e5c3e20e9a356962d9ed446"
+    },
+    {
+      "path": "checks.json",
+      "bytes": 2128,
+      "sha256": "0f801e9c04ae0804e3bb0727fd04f359c6c69abcb2debd22a0df44b1b07fe026",
+      "git_blob_sha": "c5eb6c1516068756a34de35dfc98508dfe5ad143"
+    },
+    {
+      "path": "first_verifier_failure.json",
+      "bytes": 426,
+      "sha256": "c29a440e210ee223ef2c7d38aca51e3b40f2a17843cb7e3f1216e2e2a3c1dc55",
+      "git_blob_sha": "fa2b170ea949da01a3f7cd0cf04284d23a9cc85b"
+    },
+    {
+      "path": "WORK_PACKET.md",
+      "bytes": 2570,
+      "sha256": "777dc911c55532a898d751631f770adcba5034fd8b85696c272e34652e102c05",
+      "git_blob_sha": "42a9002480436fc1234743a3cb9e6d736e60b8fe"
+    }
+  ]
+}

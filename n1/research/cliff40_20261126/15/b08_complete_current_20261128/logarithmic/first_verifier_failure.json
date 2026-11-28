@@ -1,0 +1,8 @@
+{
+  "scope": "Initial verifier development; not a physical or analytic theorem failure",
+  "exit_code": 1,
+  "assertion": "squared-root denominator remainder",
+  "reason": "SymPy structural equality compared differently arranged equal polynomials",
+  "correction": "Expand the difference and require exact zero; apply the same exact-zero comparison to the following rational identity",
+  "analytic_equations_changed": false
+}

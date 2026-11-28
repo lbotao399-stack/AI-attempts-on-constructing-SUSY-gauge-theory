@@ -1,0 +1,18 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/full_differential_4050",
+  "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "all_passed": true,
+  "independent_review_groups": 2,
+  "groups": [
+    "Original double-sum algebra, exact zero-mode144, and full threshold constants",
+    "All46656 momentum labels, directed arithmetic corner enclosures, and exact continuous cap cover"
+  ],
+  "additional_primary_author_groups": 0,
+  "complete_classes": 1330,
+  "original_spatial_modes": 46656,
+  "directed_arithmetic_cases": 16,
+  "mass_boxes": 256,
+  "minimum_certified_mass_lower_bound": "102870545225592255984434411/1000000000000000000000000000000",
+  "tail_at9000": "91833126111788287914534908983723875344794305129611264/15825516908968568900208107042004712639027275145053863525390625",
+  "full_interacting_physical_integral": false
+}

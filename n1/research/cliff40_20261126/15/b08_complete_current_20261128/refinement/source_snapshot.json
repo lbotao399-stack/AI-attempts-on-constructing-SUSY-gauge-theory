@@ -1,0 +1,236 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/scope_audit_4050",
+  "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "input_tree": "b35ef6f10718326a06236506beaf14146032525e",
+  "complete_input_blob_count": 2911,
+  "all_pinned_bytes_match_input_tree": true,
+  "pinned_inputs": [
+    {
+      "path": "susy-live/AGENTS.md",
+      "bytes": 4245,
+      "sha256": "4544f09295f8b96f58993c9e2569111b55ee20ae84eb92cad6c024106b818e95",
+      "git_blob_sha": "f3cfa403b37fea17207dea9300386b74529fda82",
+      "input_tree_match": true,
+      "repository_path": "AGENTS.md",
+      "source_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7"
+    },
+    {
+      "path": "susy-live/n1/AGENTS.md",
+      "bytes": 2605,
+      "sha256": "70861fffc481c9ec5d34b57e9c88fc104ea01758cc621043b66a16cb5b3151ba",
+      "git_blob_sha": "5efce59c0aca3b59c59d8708c23d299310c2145a",
+      "input_tree_match": true,
+      "repository_path": "n1/AGENTS.md",
+      "source_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7"
+    },
+    {
+      "path": "susy-live/COORDINATION.md",
+      "bytes": 27577,
+      "sha256": "ffb23f67e22484a2664356822d411e9c7e2a1c8145b2e5605e671de8ed9c19fb",
+      "git_blob_sha": "101a1d45eaae728d3ea37a992137932c123b7f55",
+      "input_tree_match": true,
+      "repository_path": "COORDINATION.md",
+      "source_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7"
+    },
+    {
+      "path": "susy-live/CONTRIBUTING.md",
+      "bytes": 8054,
+      "sha256": "e64154ec5f6d53e4387271ead903859a9336aac26e38f9f8d46318c3a51271b7",
+      "git_blob_sha": "1ac03dba3949ec0684266d8d3cd2726bcfd8eae8",
+      "input_tree_match": true,
+      "repository_path": "CONTRIBUTING.md",
+      "source_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7"
+    },
+    {
+      "path": "susy-live/AGENT_BRIEFING.md",
+      "bytes": 54562,
+      "sha256": "542a70688f4a25ef61f52969832c10f5f28ee1337fcc3d5c576821024ab494cb",
+      "git_blob_sha": "b0d62613960e8f1c07233471a807c6fc26029612",
+      "input_tree_match": true,
+      "repository_path": "AGENT_BRIEFING.md",
+      "source_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7"
+    },
+    {
+      "path": "susy-live/n1/milestones/README.md",
+      "bytes": 51291,
+      "sha256": "2094e6cb656285401f6e37928e55f1ec91c96e6d528b721e2c72da9b0f84eb3c",
+      "git_blob_sha": "199f36d23ed9d17bd682eaedf2360203e8816b77",
+      "input_tree_match": true,
+      "repository_path": "n1/milestones/README.md",
+      "source_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7"
+    },
+    {
+      "path": "susy-live/n1/milestones/workflow.md",
+      "bytes": 14886,
+      "sha256": "7504668f5cc6afdb527e3a070950c167a53a7df8b4cb780bdaf65a92ddd3599f",
+      "git_blob_sha": "4a534f07d3225027d5cf4a9badc47e7892e7b13c",
+      "input_tree_match": true,
+      "repository_path": "n1/milestones/workflow.md",
+      "source_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7"
+    },
+    {
+      "path": "susy-live/n1/milestones/obstructions.md",
+      "bytes": 43674,
+      "sha256": "a7642c0968860bdae97099cbf697e9c44e0ca7486a31ee5de0695bf3540dc710",
+      "git_blob_sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "input_tree_match": true,
+      "repository_path": "n1/milestones/obstructions.md",
+      "source_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7"
+    },
+    {
+      "path": "susy-live/n1/milestones/ledger.json",
+      "bytes": 1747462,
+      "sha256": "8feca2eab013148d6b22f8c331ddc541571ff76b660a23d1c5339564cbfde07d",
+      "git_blob_sha": "789414e8b9e0d30e6597b959e58b0f8c9b6adaf5",
+      "input_tree_match": true,
+      "repository_path": "n1/milestones/ledger.json",
+      "source_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7"
+    },
+    {
+      "path": "susy-live/n1/milestones/B08_refinement_1_4.md",
+      "bytes": 15733,
+      "sha256": "902a0b9b2d1f60e26bf0bc3e5e33d45e9e93982fc539ed32c162ed2d3df1af08",
+      "git_blob_sha": "30ade2d8014799b19211249bda3022a7e4898472",
+      "input_tree_match": true,
+      "repository_path": "n1/milestones/B08_refinement_1_4.md",
+      "source_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7"
+    },
+    {
+      "path": "susy-live/n1/milestones/assessment.json",
+      "bytes": 18896,
+      "sha256": "36344bf21a05fd069142e61a6d1cd1f33b464c5ef6a08fe365c8ac92870e2af3",
+      "git_blob_sha": "0c505e0d4e96fcaebb80da386a5342212f9251c2",
+      "input_tree_match": true,
+      "repository_path": "n1/milestones/assessment.json",
+      "source_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7"
+    },
+    {
+      "path": "susy-live/coordination/assessment.json",
+      "bytes": 18896,
+      "sha256": "36344bf21a05fd069142e61a6d1cd1f33b464c5ef6a08fe365c8ac92870e2af3",
+      "git_blob_sha": "0c505e0d4e96fcaebb80da386a5342212f9251c2",
+      "input_tree_match": true,
+      "repository_path": "coordination/assessment.json",
+      "source_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7"
+    },
+    {
+      "path": "susy-live/n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/scope/authorized_refinement_scope_review.md",
+      "bytes": 10335,
+      "sha256": "9cde13171d3256418206b1c7ac09d9f3e1df6931e1bf00dcba5de7bc3058ebae",
+      "git_blob_sha": "43dcea764097925eb4107d9c7412472250ac19dc",
+      "input_tree_match": true,
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/scope/authorized_refinement_scope_review.md",
+      "source_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7"
+    },
+    {
+      "path": "susy-live/n1/research/cliff40_20261126/15/b08_actual_signal_20261128/source_norm/actual_source_relative_boundary.md",
+      "bytes": 19138,
+      "sha256": "8b9cb8d3731edbb29b539fccea91ffad3ca5b0fdd1dad94ba0d7cd6262b4d551",
+      "git_blob_sha": "581a54c6862332bd73c9f1849ca862529f1813e8",
+      "input_tree_match": true,
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_signal_20261128/source_norm/actual_source_relative_boundary.md",
+      "source_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7"
+    }
+  ],
+  "concurrent_frozen_inputs": [
+    {
+      "path": "target4050-propagation/actual_current_logarithmic_normalization.md",
+      "bytes": 22260,
+      "sha256": "1fec807efe643cbd79644f564f2e6354aa1089f536d3b9082c19aa7e597f38cc",
+      "git_blob_sha": "6ddfebdf8bf9503cf610cc08bca8af00546bdbca"
+    },
+    {
+      "path": "target4050-propagation/author_receipt.json",
+      "bytes": 1727,
+      "sha256": "a766ec5db6bf8cb8f0269ceb319b31331d9d37edd1c32a70c888a9d8d742c778",
+      "git_blob_sha": "9ead7d6fdbbb3d5404ae1fc101041199f1d2ab28"
+    },
+    {
+      "path": "target4050-propagation/source_registry.json",
+      "bytes": 4261,
+      "sha256": "c8dd5516351a3b6424d420424c6e1bae680d4cac30340c63468b24e2ecdd8455",
+      "git_blob_sha": "4fb9c6af204ecfe373f35e1a83dcbef1ffe5f984"
+    },
+    {
+      "path": "target4050-sign/anchor_attempt/complete_electric_commutator_anchor.md",
+      "bytes": 25170,
+      "sha256": "be3e8cf6eb276bfb83ce9e00784e1b99f8d5030a6ecb610ab84842a36445f1a4",
+      "git_blob_sha": "5b013f1017b0f2960e0758a0222da8b881785814"
+    },
+    {
+      "path": "target4050-sign/anchor_attempt/frame_correction_receipt.json",
+      "bytes": 1248,
+      "sha256": "ea05ecb8f9f3f487bae42e9b0e7a26366f3fd3ee7ceb35592266980db4b7a349",
+      "git_blob_sha": "fb63102f2ae20f4b62c2ab89e45bf4a344542277"
+    },
+    {
+      "path": "target4050-sign/anchor_attempt/author_receipt.json",
+      "bytes": 3300,
+      "sha256": "806567b4f0677d8c95e06f8e5351a38a122830ec3b340ed968de018be696ba5c",
+      "git_blob_sha": "bf5b9347fec3f121aff8f90dbf22be1823cb3090"
+    },
+    {
+      "path": "target4050-admissibility/upper_bounds/complete_current_smoothing_upper_bounds.md",
+      "bytes": 19591,
+      "sha256": "5849844826abe50814a943b1603db9078ae5a88cf19fc1e0c36df0aa72b2dc68",
+      "git_blob_sha": "7e96fc031934fcab74c0d08e01a693e6dae274a2"
+    },
+    {
+      "path": "target4050-admissibility/upper_bounds/smoothing_upper_author_receipt.json",
+      "bytes": 2808,
+      "sha256": "68c038d24dd99ed388967eb433ef7f40b2add55eae4b365359e3a28814c87a26",
+      "git_blob_sha": "c07a505b4603df8f83efd6d0c68d2baa405535c1"
+    },
+    {
+      "path": "target4050-differential/complete_current_logarithmic_volume_cancellation.md",
+      "bytes": 12689,
+      "sha256": "bb1c39aff8716c89571c699bc99e2491a879f15476b393adddc169042285423e",
+      "git_blob_sha": "7650a77d0d2774c2f840c1312ae7e6e48d88a436"
+    },
+    {
+      "path": "target4050-admissibility/review/complete_current_logarithmic_volume_distinct_review.md",
+      "bytes": 8295,
+      "sha256": "d40bbdbe9a9e34e01d948a369092e6003ca2e84d10881876c4b1f36e302469ba",
+      "git_blob_sha": "e9459358b423d5eec4ba731452a2d149233cf743"
+    },
+    {
+      "path": "target4050-admissibility/fractional_inverse_spatial_density.md",
+      "bytes": 22436,
+      "sha256": "b1871ac16f38949eb5723f417b78c156ea87cbff859642044b913c1fd8b0e1c7",
+      "git_blob_sha": "938dab3fe4574e3520a587160621ff5aa5eeb33b"
+    },
+    {
+      "path": "target4050-differential/fractional_review/distinct_fractional_inverse_review.md",
+      "bytes": 12517,
+      "sha256": "95253245f756dba922c364e48766eef91436176d89726bd56097a60da0e0cd8d",
+      "git_blob_sha": "098f879b4b9e009ffbfcb97293b4f5f2a6cc16f4"
+    },
+    {
+      "path": "target4050-differential/anchor_review/distinct_actual_current_normalization_review.md",
+      "bytes": 18340,
+      "sha256": "26b50c1935fe663219c6b9284acb8bbc2bfe4b0fe7e3914dbbfdd23f850c2e13",
+      "git_blob_sha": "c093c876dca0a4258acc62913e56474b0a61c10b"
+    },
+    {
+      "path": "target4050-differential/anchor_review/distinct_actual_current_normalization_review_receipt.json",
+      "bytes": 12607,
+      "sha256": "8bbe8a7b61a69368be2ba06a9a6a7ff90270c8c0a8db2f6e57778a2dea212f0d",
+      "git_blob_sha": "d6d0e18e63d3939d635aef15901df815f5eccd4a"
+    },
+    {
+      "path": "target4050-sign/complete_reference_finite_period_signs.md",
+      "bytes": 16138,
+      "sha256": "beb2b950025ced1ca3924b811981c53e7d103d862516f30bcedf72db78d4d7c0",
+      "git_blob_sha": "87bcbb3518da41ff167c73a2ae2762b6579ac2f4"
+    },
+    {
+      "path": "target4050-differential/reference_review/distinct_reference_sign_review.md",
+      "bytes": 9750,
+      "sha256": "692f28a9b2ae5bff200e47b661f70b49de06ff3bfb17da2cc8dcd24fdaee9dbb",
+      "git_blob_sha": "be8fd116c8bdb4e0c0f00c8b055f3db460b0f988"
+    }
+  ],
+  "concurrent_publication_status": "Exact local frozen bytes; no unissued repository commit assigned.",
+  "primary_scientific_check_groups_added": 0,
+  "reference_scope": "Reference proof and review read for source/limit scope; not used as actual-sign evidence."
+}

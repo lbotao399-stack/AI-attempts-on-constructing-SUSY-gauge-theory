@@ -1,0 +1,14 @@
+{
+  "status": "Corrected author proof, pending distinct review; previous mixed-frame draft rejected",
+  "rejected_draft_proof_sha256": "f5a32e5c389be93e1c5bb371c48a1e42ec81fcc2ea5a121ce899ff267a3f135b",
+  "rejected_history": "history/rejected_mixed_frame_draft",
+  "author_error": "Used the later off-diagonal gamma0 frame with the unchanged original temporal-diagonal coherent lambda embedding.",
+  "coordinating_author_contribution": "Root requested a subsequent off-diagonal block explanation based on that same incorrect mixed-frame identification.",
+  "resolution": "Use original all_slab_majorana_transfer.md section2. It has diagonal gamma0 and off-diagonal C; lambda adjoint=-C gamma0, pointwise electric adjoint=+C gamma0, full temporal marked adjoint=-C gamma0. The later frame is reached by the full unitary i/sqrt(2)*[[I,-I],[I,I]], applied to every spinor source.",
+  "numerical_bounds_changed": false,
+  "score_awarded_to_rejected_draft": 0,
+  "original_current_or_source_phase_changed": false,
+  "complete_spinor_unitary_checked": true,
+  "corrected_proof_sha256": "be3e8cf6eb276bfb83ce9e00784e1b99f8d5030a6ecb610ab84842a36445f1a4",
+  "corrected_verifier_sha256": "530b6f30b96c671d602265194123bd76e03e7c1d9a6ec9409d2ce9438f0494d1"
+}

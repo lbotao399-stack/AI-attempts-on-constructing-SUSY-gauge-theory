@@ -1,0 +1,10 @@
+{
+  "source_url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/commits/899195dfc5db0604bcdcc30679b64127c5f8117d",
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "commit": "899195dfc5db0604bcdcc30679b64127c5f8117d",
+  "tree": "2592bd435122486c55cc6926c515d28c5814c96e",
+  "parents": [
+    "a539cdbd386742764ec36ba1e963eb8bededdca7"
+  ],
+  "message": "B08: prove complete current energy, curvature and transport bounds\n\nSupply the original physical short-time current and inverse-form estimates,\nclose the complete current-energy premise, and derive current-relative\nfundamental and adjoint transport, centered score and spatial curvature\nbounds on the original running family. Retain the full ordered electric\nremainder and record the exact spatial Wilson obstruction.\n\nAll 19 primary groups / 2208 assertions and 25 consistency tests passed;\ndistinct internal analytic reviews and unchanged-criterion audit recorded.\nOriginal endpoint signs and tuned masses remain open; Wilson score40.42."
+}

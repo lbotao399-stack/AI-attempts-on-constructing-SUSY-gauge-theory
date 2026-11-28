@@ -1,0 +1,92 @@
+{
+  "date": "2026-11-28",
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/physical_sign_4050",
+  "implementation_author": "ChatGPT GPT-6 Astra Pro /root/actual_admissibility_4050",
+  "criterion_author": "ChatGPT GPT-6 Astra Pro /root/scope_audit_4050",
+  "task": "cliff40-15 / Issue 149 / PR 166",
+  "decision": "Accept exact frozen implementation design and open pending candidate for actual published-pin application; rendered output requires separate review before canonical publication",
+  "review_type": "Distinct read-only implementation design, historical preservation and exact accounting review",
+  "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "input_tree": "b35ef6f10718326a06236506beaf14146032525e",
+  "candidate_manifest": {
+    "path": "target4050-implementation/pending_candidate_manifest.json",
+    "bytes": 197753,
+    "sha256": "535ce0c35ac201aec7635c96dee4d51413ad36c323d4a604e82d716a05f1eb60",
+    "git_blob_sha": "c2165fb3990e1046a38356640dbfd1bd9985c25a"
+  },
+  "publication_bundle_manifest": {
+    "path": "target4050-implementation/publication_bundle_list.json",
+    "bytes": 12790,
+    "sha256": "930fb6466894b9584c968f8eb5e13a1068e9c4e067a8f02149233be2151bcdbb",
+    "git_blob_sha": "aded004d142bae2eaf4d3dc2e2eaebbd15fa0c93"
+  },
+  "candidate_files_verified": 478,
+  "candidate_changed_paths_verified": 224,
+  "original_baseline_files_verified": 263,
+  "complete_map14_archive_files_verified": 210,
+  "all_original_milestones_preserved": 75,
+  "original_top_level_route_records_preserved": 225,
+  "evidence_prefix_preserved": 815,
+  "assessment_update_prefix_preserved": 39,
+  "candidate_state": "pending; B08.3.6 open",
+  "candidate_scores": {
+    "native_original": "25",
+    "native_corners": "26",
+    "wilson_majorana": "2021/50"
+  },
+  "main_only_scores_preserved": {
+    "native_original": "20",
+    "native_corners": "21",
+    "wilson_majorana": "0"
+  },
+  "accounting_increment": "0",
+  "current_mathematical_increment": "0",
+  "supported_new_mathematical_increment_after_actual_reviewed_binding": "1/50",
+  "supported_total_after_actual_reviewed_binding": "1011/25",
+  "actual_bound_output_review_completed": false,
+  "actual_future_assessment_pin_attested": false,
+  "unchanged_full_actual_physical_tuning_obligations": true,
+  "guard_findings_corrected_by_implementation_author": [
+    "Accepted proof anchor accounting-only increment equals the revision and is zero.",
+    "Supplied proposal bytes must match the verified published criterion SHA256 and Git blob."
+  ],
+  "criterion_evidence_kind": "status_note",
+  "required_tests_replayed": {
+    "coordination": 18,
+    "map14": 7,
+    "map15": 7
+  },
+  "required_test_total": 32,
+  "manager_checks_passed": 2,
+  "all_required_replays_passed": true,
+  "legacy_unrelated_caption_failure_preserved_and_disclosed": true,
+  "primary_scientific_groups_added": 0,
+  "canonical_files_changed_by_reviewer": 0,
+  "artifacts": [
+    {
+      "path": "target4050-preservation/distinct_refinement_implementation_design_review.md",
+      "bytes": 10300,
+      "sha256": "226d134efffe4351faca766f101a45f794d23ec9e5446fa2a7ebcb42c3727ba3",
+      "git_blob_sha": "19fab55c6bcb54e0cdcd2a13ac0a75e7fdfceda6"
+    },
+    {
+      "path": "target4050-preservation/verify_implementation_preservation.py",
+      "bytes": 15319,
+      "sha256": "4e0bab4ad2ea737c3387cb7a9597d384a08e7d783b14e33e4749b8a6fa9042ff",
+      "git_blob_sha": "f8d2b5f781d60b92bf9c785aba7b3e8b70e0ed1e"
+    },
+    {
+      "path": "target4050-preservation/implementation_preservation_checks.json",
+      "bytes": 3329,
+      "sha256": "e980eb0ecf8ca693b421230593f292f4783ebc210fc3552c85b482ebaecf9a05",
+      "git_blob_sha": "91ea7454944618c1c2bc6c7dea95884330915a85"
+    },
+    {
+      "path": "target4050-preservation/frozen_design_gate_replay.json",
+      "bytes": 5664,
+      "sha256": "21269406a99b8485aaa46b266ac0e432854b2da09d318471a33dbe3a8e5c76f5",
+      "git_blob_sha": "3cba5d003ac51c1c686d2e7c9dafeb4cf8ab3089"
+    }
+  ]
+}

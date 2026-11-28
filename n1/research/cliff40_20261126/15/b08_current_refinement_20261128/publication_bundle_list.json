@@ -1,0 +1,246 @@
+{
+  "status": "frozen_pending_design_no_canonical_scoring_change",
+  "publication_prefix": "n1/research/cliff40_20261126/15/b08_current_refinement_20261128/",
+  "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "input_tree": "b35ef6f10718326a06236506beaf14146032525e",
+  "human_operator": "Li Botao",
+  "implementation_author": "ChatGPT, GPT-6 Astra Pro, /root/actual_admissibility_4050",
+  "distinct_reviewer": "ChatGPT, GPT-6 Astra Pro, /root/physical_sign_4050",
+  "candidate_score": "2021/50",
+  "new_accepted_score_after_real_binding": "1011/25",
+  "whole_map14_archive_reference": "candidate_sources/n1/milestones/history/map_1_4_0_manifest.json",
+  "archive_file_count": 210,
+  "files": [
+    {
+      "local_path": "/workspace/scratch/b6160f8cb825/target4050-implementation/IMPLEMENTATION_HANDOFF.md",
+      "destination": "IMPLEMENTATION_HANDOFF.md",
+      "kind": "implementation_receipt_or_design",
+      "bytes": 6488,
+      "sha256": "b461fd8ff4252d9171919832a2d83f5ad1bb094603b303122a36b6010c067457",
+      "git_blob_sha": "52ba4cc71379143c811b7b0ea06acc807a57fca7"
+    },
+    {
+      "local_path": "/workspace/scratch/b6160f8cb825/target4050-implementation/HISTORY_REPRODUCTION.md",
+      "destination": "HISTORY_REPRODUCTION.md",
+      "kind": "implementation_receipt_or_design",
+      "bytes": 1514,
+      "sha256": "2c0a3586d5c5dfdb6fcaab0d63258db6e01e85a38442f45267541860a54c9caf",
+      "git_blob_sha": "0aecd94a2f9cfff0d715c4f2ee748725584ff1df"
+    },
+    {
+      "local_path": "/workspace/scratch/b6160f8cb825/target4050-implementation/pending_candidate_manifest.json",
+      "destination": "pending_candidate_manifest.json",
+      "kind": "implementation_receipt_or_design",
+      "bytes": 197753,
+      "sha256": "535ce0c35ac201aec7635c96dee4d51413ad36c323d4a604e82d716a05f1eb60",
+      "git_blob_sha": "c2165fb3990e1046a38356640dbfd1bd9985c25a"
+    },
+    {
+      "local_path": "/workspace/scratch/b6160f8cb825/target4050-implementation/baseline_manifest.json",
+      "destination": "baseline_manifest.json",
+      "kind": "implementation_receipt_or_design",
+      "bytes": 69211,
+      "sha256": "78aa3a0dacfed2a6baa2f1b2ab8d15019757857303ae9ada0486ae0f21c8e3ad",
+      "git_blob_sha": "a2735b169fc7e478538dae2386831789d5b46e6f"
+    },
+    {
+      "local_path": "/workspace/scratch/b6160f8cb825/target4050-implementation/pending_required_gates.json",
+      "destination": "pending_required_gates.json",
+      "kind": "implementation_receipt_or_design",
+      "bytes": 2191,
+      "sha256": "9de8d64d452da8630ea0eef35845f0fba5204b6185eb25c1adbf417244024e65",
+      "git_blob_sha": "60ad015ebf373fd5f2d316ae53736bba7803b887"
+    },
+    {
+      "local_path": "/workspace/scratch/b6160f8cb825/target4050-implementation/legacy_fractional_test_comparison.json",
+      "destination": "legacy_fractional_test_comparison.json",
+      "kind": "implementation_receipt_or_design",
+      "bytes": 665,
+      "sha256": "86007ae33f4af82bfd8619742af13ed795fbcaca637c3f87d36b03c5a238991b",
+      "git_blob_sha": "84ef1128cbdcaacd0345f8daeba118b3b6592f16"
+    },
+    {
+      "local_path": "/workspace/scratch/b6160f8cb825/target4050-implementation/baseline_fractional_assessment_test.log",
+      "destination": "baseline_fractional_assessment_test.log",
+      "kind": "implementation_receipt_or_design",
+      "bytes": 27574,
+      "sha256": "72be667f7b5272bb6b27bebaaf28bcc9eee97bd4db9f7102178f9d2d33edb0dc",
+      "git_blob_sha": "ef777203554776d87055f889ded563ebe2e9f7ba"
+    },
+    {
+      "local_path": "/workspace/scratch/b6160f8cb825/target4050-implementation/candidate_fractional_assessment_test.log",
+      "destination": "candidate_fractional_assessment_test.log",
+      "kind": "implementation_receipt_or_design",
+      "bytes": 27575,
+      "sha256": "89006924bdf756d4f47fcd2e63887c878a57cc3d3150b3f4e4a8e793a1b9c0e9",
+      "git_blob_sha": "e156908486768763531e055ab43e511c933e0a3b"
+    },
+    {
+      "local_path": "/workspace/scratch/b6160f8cb825/target4050-implementation/pending_required_gate_1.log",
+      "destination": "pending_required_gate_1.log",
+      "kind": "implementation_receipt_or_design",
+      "bytes": 341,
+      "sha256": "19957de602e39ccd9eb5f432061ffa525c398c3c7f8a1e03a3171dda1b82e0c3",
+      "git_blob_sha": "94f85fbf168289f25ce343c3d94a62bbb6fc03c0"
+    },
+    {
+      "local_path": "/workspace/scratch/b6160f8cb825/target4050-implementation/pending_required_gate_2.log",
+      "destination": "pending_required_gate_2.log",
+      "kind": "implementation_receipt_or_design",
+      "bytes": 115,
+      "sha256": "66fde33453c44c721ec03bf64cded5cc1e1043292f1ff37e465cc36cc2abb616",
+      "git_blob_sha": "9d8ed76d477008739e10105e72bacfc344e7d59d"
+    },
+    {
+      "local_path": "/workspace/scratch/b6160f8cb825/target4050-implementation/pending_required_gate_3.log",
+      "destination": "pending_required_gate_3.log",
+      "kind": "implementation_receipt_or_design",
+      "bytes": 117,
+      "sha256": "c7ad40a18fdf84fca22385aa3a849365d3087b42bf0446420e6ed6d95d44b996",
+      "git_blob_sha": "1febd58f2a8a6476c159644d08a2b9a2bb239fed"
+    },
+    {
+      "local_path": "/workspace/scratch/b6160f8cb825/target4050-implementation/pending_required_gate_4.log",
+      "destination": "pending_required_gate_4.log",
+      "kind": "implementation_receipt_or_design",
+      "bytes": 1261,
+      "sha256": "1f497b91db6b1c2f4f7f9fad46a1f693a508ec8d1662bc1879f51bb934eea710",
+      "git_blob_sha": "5255a472b3dfdbb7e4a296a2e31790207ca221e9"
+    },
+    {
+      "local_path": "/workspace/scratch/b6160f8cb825/target4050-implementation/pending_required_gate_5.log",
+      "destination": "pending_required_gate_5.log",
+      "kind": "implementation_receipt_or_design",
+      "bytes": 1274,
+      "sha256": "e39e999c5dae118d2b06faee7558ae5c42f7fdba5e59e3b742a631e59f610392",
+      "git_blob_sha": "16cc20a21ae0ffbc0842339be46e106bb4f5a589"
+    },
+    {
+      "local_path": "/workspace/scratch/b6160f8cb825/target4050-implementation/candidate/.github/workflows/coordination.yml",
+      "destination": "candidate_sources/.github/workflows/coordination.yml",
+      "kind": "isolated_candidate",
+      "bytes": 1397,
+      "sha256": "12d8309a8b8266ca5f96865e0b9c3b10d73f884110ca9d6c0d97122f4d07c3d8",
+      "git_blob_sha": "bd67fd77d59f4806e34d8c0b367a48f7567fe6a4",
+      "intended_canonical_path": ".github/workflows/coordination.yml"
+    },
+    {
+      "local_path": "/workspace/scratch/b6160f8cb825/target4050-implementation/candidate/coordination/manage.py",
+      "destination": "candidate_sources/coordination/manage.py",
+      "kind": "isolated_candidate",
+      "bytes": 42669,
+      "sha256": "2145fd36d7429f8e4e560128c5091403896cc79f363f4c39a844b00db3205c15",
+      "git_blob_sha": "9f891493a578ea5dbb6b46ba588260bdff88b49b",
+      "intended_canonical_path": "coordination/manage.py"
+    },
+    {
+      "local_path": "/workspace/scratch/b6160f8cb825/target4050-implementation/candidate/n1/milestones/B08_refinement_1_5.md",
+      "destination": "candidate_sources/n1/milestones/B08_refinement_1_5.md",
+      "kind": "isolated_candidate",
+      "bytes": 7710,
+      "sha256": "f23701a66296475355c4e856d5a539efeb400e6e64e1793d40eea532e47a5c0f",
+      "git_blob_sha": "34b156da5a9e92a6e07df7e91ee7a8e62a34bffb",
+      "intended_canonical_path": "n1/milestones/B08_refinement_1_5.md"
+    },
+    {
+      "local_path": "/workspace/scratch/b6160f8cb825/target4050-implementation/candidate/n1/milestones/README.md",
+      "destination": "candidate_sources/n1/milestones/README.md",
+      "kind": "isolated_candidate",
+      "bytes": 50601,
+      "sha256": "82c91b3f61046cab3a25bbe74e1c7ab1780a0fe91c4f475f5dc8b64c9cd28d8f",
+      "git_blob_sha": "a01b3240fca1b81ec1e00bf3561576023ae5416c",
+      "intended_canonical_path": "n1/milestones/README.md"
+    },
+    {
+      "local_path": "/workspace/scratch/b6160f8cb825/target4050-implementation/candidate/n1/milestones/apply_current_supplier_refinement.py",
+      "destination": "candidate_sources/n1/milestones/apply_current_supplier_refinement.py",
+      "kind": "isolated_candidate",
+      "bytes": 22868,
+      "sha256": "679c02df9a5677619884fcee3d840a7989ed00113b72496d900531d688f7e7ed",
+      "git_blob_sha": "ce0e4a93b279ad221c2a7ed1476f46aad13c02de",
+      "intended_canonical_path": "n1/milestones/apply_current_supplier_refinement.py"
+    },
+    {
+      "local_path": "/workspace/scratch/b6160f8cb825/target4050-implementation/candidate/n1/milestones/assessment.json",
+      "destination": "candidate_sources/n1/milestones/assessment.json",
+      "kind": "isolated_candidate",
+      "bytes": 17775,
+      "sha256": "b6aeb7cbf4c67a41cca2fc1c5650444eb9350bc11d3c7d3538858b5cdd101031",
+      "git_blob_sha": "5d14afc2bcf5231a009e5803a97275929a8d1469",
+      "intended_canonical_path": "n1/milestones/assessment.json"
+    },
+    {
+      "local_path": "/workspace/scratch/b6160f8cb825/target4050-implementation/candidate/n1/milestones/catalog.md",
+      "destination": "candidate_sources/n1/milestones/catalog.md",
+      "kind": "isolated_candidate",
+      "bytes": 1125502,
+      "sha256": "fd800aeb779572f1aaf32f41012d05edbdac0e77105d53e453e1ca10cd8538c2",
+      "git_blob_sha": "ab987b4ff2b489de6932ef191ba98483cefbc78c",
+      "intended_canonical_path": "n1/milestones/catalog.md"
+    },
+    {
+      "local_path": "/workspace/scratch/b6160f8cb825/target4050-implementation/candidate/n1/milestones/history/map_1_4_0_manifest.json",
+      "destination": "candidate_sources/n1/milestones/history/map_1_4_0_manifest.json",
+      "kind": "isolated_candidate",
+      "bytes": 52340,
+      "sha256": "a7b8e05747a472bc12e1bf29a741921afedb5dea2136083f5bb6ae469c1d8d9c",
+      "git_blob_sha": "3da713612966a9cb45db2eaf31eb92a194be062c",
+      "intended_canonical_path": "n1/milestones/history/map_1_4_0_manifest.json"
+    },
+    {
+      "local_path": "/workspace/scratch/b6160f8cb825/target4050-implementation/candidate/n1/milestones/ledger.json",
+      "destination": "candidate_sources/n1/milestones/ledger.json",
+      "kind": "isolated_candidate",
+      "bytes": 1764815,
+      "sha256": "f7b1bf96a3cd229c64fcc922c21b8449fb222c5b1d03f4d09fc23e16a235326a",
+      "git_blob_sha": "6205ca95441817ed0556464c2cb4f1e861281bb0",
+      "intended_canonical_path": "n1/milestones/ledger.json"
+    },
+    {
+      "local_path": "/workspace/scratch/b6160f8cb825/target4050-implementation/candidate/n1/milestones/manage.py",
+      "destination": "candidate_sources/n1/milestones/manage.py",
+      "kind": "isolated_candidate",
+      "bytes": 72140,
+      "sha256": "1a771e692a7f9eeb47edfed147ea5e9619ef10556787d54099ac419fdb222d3c",
+      "git_blob_sha": "5b326588756e9e55bf84574b1714de67e43c4e61",
+      "intended_canonical_path": "n1/milestones/manage.py"
+    },
+    {
+      "local_path": "/workspace/scratch/b6160f8cb825/target4050-implementation/candidate/n1/milestones/revisions.md",
+      "destination": "candidate_sources/n1/milestones/revisions.md",
+      "kind": "isolated_candidate",
+      "bytes": 25610,
+      "sha256": "7038005b33510cf95450cac3e25812bc05f1d4c4a852225d6a896a43cdc91d6b",
+      "git_blob_sha": "a85a0af20f94df6cb4692d25b43fe1f286f6f425",
+      "intended_canonical_path": "n1/milestones/revisions.md"
+    },
+    {
+      "local_path": "/workspace/scratch/b6160f8cb825/target4050-implementation/candidate/n1/milestones/test_current_supplier_scoring.py",
+      "destination": "candidate_sources/n1/milestones/test_current_supplier_scoring.py",
+      "kind": "isolated_candidate",
+      "bytes": 13567,
+      "sha256": "67f110bdb6a721380db25e87cbc805444b357fb437f66a34f10b8e032c408465",
+      "git_blob_sha": "c41ba9f7705e47eef1cc9e07c9acc28b9938043d",
+      "intended_canonical_path": "n1/milestones/test_current_supplier_scoring.py"
+    },
+    {
+      "local_path": "/workspace/scratch/b6160f8cb825/target4050-implementation/candidate/n1/milestones/test_tuning_refinement_scoring.py",
+      "destination": "candidate_sources/n1/milestones/test_tuning_refinement_scoring.py",
+      "kind": "isolated_candidate",
+      "bytes": 10904,
+      "sha256": "5c1f0104d090a9874195b4e08ddb51235b8b1b77149284140a958ede8f3ae64f",
+      "git_blob_sha": "7f1a2101c5fcb18d7efcf1c5c70b523ca7c1ef74",
+      "intended_canonical_path": "n1/milestones/test_tuning_refinement_scoring.py"
+    },
+    {
+      "local_path": "/workspace/scratch/b6160f8cb825/target4050-implementation/candidate/n1/milestones/workflow.md",
+      "destination": "candidate_sources/n1/milestones/workflow.md",
+      "kind": "isolated_candidate",
+      "bytes": 16962,
+      "sha256": "4e14a39dc2d8468787f6f9caf1c49f91aa4dd76d6ca9bce7cf741692b89d0bc1",
+      "git_blob_sha": "7586399206bc99972c833f4201fedf31ccc46831",
+      "intended_canonical_path": "n1/milestones/workflow.md"
+    }
+  ],
+  "actual_future_publication_commit": null
+}

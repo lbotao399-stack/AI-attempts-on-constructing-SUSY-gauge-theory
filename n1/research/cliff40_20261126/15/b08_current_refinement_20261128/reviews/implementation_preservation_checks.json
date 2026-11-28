@@ -1,0 +1,87 @@
+{
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/physical_sign_4050",
+  "human_operator": "Li Botao",
+  "scope": "Read-only independent implementation and historical preservation; no new scientific claim",
+  "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "input_tree": "b35ef6f10718326a06236506beaf14146032525e",
+  "baseline_manifest": {
+    "bytes": 69211,
+    "sha256": "78aa3a0dacfed2a6baa2f1b2ab8d15019757857303ae9ada0486ae0f21c8e3ad",
+    "git_blob": "a2735b169fc7e478538dae2386831789d5b46e6f"
+  },
+  "proposal": {
+    "bytes": 16909,
+    "sha256": "5451b242455aaabb6ce2278a15c2073754656f4fc0e49ee70558b3b4820c37c8",
+    "git_blob": "b5decef2e228f5f7118c0e0caafbe6022120e5c1"
+  },
+  "candidate_manifest": {
+    "bytes": 197753,
+    "sha256": "535ce0c35ac201aec7635c96dee4d51413ad36c323d4a604e82d716a05f1eb60",
+    "git_blob": "c2165fb3990e1046a38356640dbfd1bd9985c25a"
+  },
+  "frozen_candidate_files_verified": 478,
+  "frozen_changed_paths_verified": 224,
+  "candidate_ledger": {
+    "bytes": 1764815,
+    "sha256": "f7b1bf96a3cd229c64fcc922c21b8449fb222c5b1d03f4d09fc23e16a235326a",
+    "git_blob": "6205ca95441817ed0556464c2cb4f1e861281bb0"
+  },
+  "candidate_assessment": {
+    "bytes": 17775,
+    "sha256": "b6aeb7cbf4c67a41cca2fc1c5650444eb9350bc11d3c7d3538858b5cdd101031",
+    "git_blob": "5d14afc2bcf5231a009e5803a97275929a8d1469"
+  },
+  "candidate_manager": {
+    "bytes": 72140,
+    "sha256": "1a771e692a7f9eeb47edfed147ea5e9619ef10556787d54099ac419fdb222d3c",
+    "git_blob": "5b326588756e9e55bf84574b1714de67e43c4e61"
+  },
+  "verified_original_baseline_files": 263,
+  "byte_identical_map1_4_archive_files": 210,
+  "changed_original_candidate_paths": [
+    "coordination/manage.py",
+    "n1/milestones/README.md",
+    "n1/milestones/assessment.json",
+    "n1/milestones/catalog.md",
+    "n1/milestones/ledger.json",
+    "n1/milestones/manage.py",
+    "n1/milestones/revisions.md",
+    "n1/milestones/test_tuning_refinement_scoring.py",
+    "n1/milestones/workflow.md"
+  ],
+  "all_75_original_milestones_restored_exactly_after_only_approved_subdivision": true,
+  "all_225_original_top_level_route_records_unchanged": true,
+  "original_evidence_prefix": 815,
+  "original_assessment_history_prefix": 39,
+  "original_revision_history_retained_exactly": true,
+  "old_evidence_scores": {
+    "native_original": "25",
+    "native_corners": "26",
+    "wilson_majorana": "2021/50"
+  },
+  "candidate_scores": {
+    "native_original": "25",
+    "native_corners": "26",
+    "wilson_majorana": "2021/50"
+  },
+  "main_only_scores_preserved": {
+    "native_original": "20",
+    "native_corners": "21",
+    "wilson_majorana": "0"
+  },
+  "accounting_increment": "0",
+  "new_mathematical_increment": "0",
+  "supplier_status": "open",
+  "review_status": "pending",
+  "unchanged_full_physical_tuning_and_output_coupling_requirements": true,
+  "actual_sign_admissibility_residual_leaves_completed": false,
+  "grand_total": "100",
+  "primary_scientific_groups_added_by_review": 0,
+  "actual_publication_pins_and_review_acceptance_require_separate_final_check": true,
+  "all_checked_preservation_and_arithmetic_conditions_passed": true,
+  "review_script": {
+    "bytes": 15319,
+    "sha256": "4e0bab4ad2ea737c3387cb7a9597d384a08e7d783b14e33e4749b8a6fa9042ff",
+    "git_blob": "f8d2b5f781d60b92bf9c785aba7b3e8b70e0ed1e"
+  }
+}

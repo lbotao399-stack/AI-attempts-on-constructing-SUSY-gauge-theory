@@ -1,0 +1,89 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/full_differential_4050",
+  "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "input_tree": "b35ef6f10718326a06236506beaf14146032525e",
+  "complete_tree_truncated": false,
+  "author_receipt_file_checks": [
+    {
+      "path": "fractional_inverse_spatial_density.md",
+      "bytes": 22436,
+      "sha256": "b1871ac16f38949eb5723f417b78c156ea87cbff859642044b913c1fd8b0e1c7",
+      "git_blob_sha": "938dab3fe4574e3520a587160621ff5aa5eeb33b",
+      "passed": true
+    },
+    {
+      "path": "verify_fractional_inverse_spatial_density.py",
+      "bytes": 7399,
+      "sha256": "39429f96dabd6d53565e1c72431b8cc932d26b3ee2d1d7365ef082db8b4cb58b",
+      "git_blob_sha": "0540487007e7d089888ee34a44bfe7cd8a2f6b67",
+      "passed": true
+    },
+    {
+      "path": "source_registry.json",
+      "bytes": 1740,
+      "sha256": "e59dc966447d8a5a81a879625adf95642d4dbeeadd8c099949e0d676e5cb2ddd",
+      "git_blob_sha": "8c124e549a7cc8bd546013e2ce29d63d337ba53c",
+      "passed": true
+    },
+    {
+      "path": "fractional_inverse_checks.json",
+      "bytes": 3299,
+      "sha256": "a1c3f029daf37d4256f12fe5937314844e53e4e46d46e3f9a525757430d2ee4f",
+      "git_blob_sha": "9b7b29449aea9c7f5dfa533b6d01154bf1206837",
+      "passed": true
+    },
+    {
+      "path": "WORK_PACKET.md",
+      "bytes": 2589,
+      "sha256": "27e06d8b951ba9e0a80c1634bf17441300a9e0c6e8379ac9495a610574678667",
+      "git_blob_sha": "fb3443e963942ff5e5cdc6dfab8d29bfe1988d78",
+      "passed": true
+    }
+  ],
+  "source_tree_checks": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_numerator_conditioning/conditioning/sources/absolute_original_determinant_anchor.md",
+      "bytes": 27274,
+      "sha256": "a1085223da7cb504a152643c4ad9adec068eaeaba69ea4be6e68ec2afeda328a",
+      "git_blob_sha": "78763b28c179c38dea01e473f99fcab8df8c4a31",
+      "passed": true,
+      "matches_complete_input_tree": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/weighted_wilson_source_transport.md",
+      "bytes": 26700,
+      "sha256": "431675e366fa36bee3a6ba0686e9388f0a81b6299e4a97d336c18e9901c5996d",
+      "git_blob_sha": "66532be1a93014eeb3805b2d0c54c19e3c024e89",
+      "passed": true,
+      "matches_complete_input_tree": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/ward_mass/complete_wilson_link_commutator.md",
+      "bytes": 13791,
+      "sha256": "3e4cc8c6cb978c4a16ed6932e791a62bb978cec35671c2f3a33e54c5e16dcc6b",
+      "git_blob_sha": "73aa74c826e30c1891c8d24410721bfb1341600a",
+      "passed": true,
+      "matches_complete_input_tree": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/source_transfer_theorem.md",
+      "bytes": 23939,
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+      "git_blob_sha": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "passed": true,
+      "matches_complete_input_tree": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/thermal_response.md",
+      "bytes": 8683,
+      "sha256": "698530ada155de378f8d253223a01626a196038f6cdda30c37fde86f7c2e4e31",
+      "git_blob_sha": "23fdfe029212e1ea07a638a82aeb67a2a63dc7e4",
+      "passed": true,
+      "matches_complete_input_tree": true
+    }
+  ],
+  "replay_identical_to_author_checks": true,
+  "replayed_primary_groups": 4,
+  "additional_primary_groups": 0,
+  "all_passed": true
+}

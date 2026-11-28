@@ -1,0 +1,36 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/full_differential_4050",
+  "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "all_passed": true,
+  "independent_review_groups": 3,
+  "additional_primary_author_groups": 0,
+  "groups": [
+    "Full four/five-factor tensor multiplicities and product-group positivity negative control",
+    "Original complete spatial incidence, fusion constants and infinite-tail arithmetic",
+    "Full canonical pairing/coherent coefficient budget and per-link Grassmann degree"
+  ],
+  "full_fusion_cases": 3750,
+  "incidence": [
+    {
+      "period": 3,
+      "original_links": 81,
+      "original_plaquettes": 81,
+      "incidences_per_link": 4
+    },
+    {
+      "period": 36,
+      "original_links": 139968,
+      "original_plaquettes": 139968,
+      "incidences_per_link": 4
+    }
+  ],
+  "product_group_negative_control_traces": [
+    2,
+    -2
+  ],
+  "canonical_exponential_budget_per_q": 23,
+  "canonical_per_link_highest_weight": 24,
+  "complete_four_row_budget_below_exp150N3": true,
+  "full_interacting_physical_integral": false,
+  "physical_current_lower_anchor_established": false
+}

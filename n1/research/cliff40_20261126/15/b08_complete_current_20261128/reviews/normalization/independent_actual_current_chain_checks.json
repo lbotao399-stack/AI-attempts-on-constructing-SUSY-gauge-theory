@@ -1,0 +1,16 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/full_differential_4050",
+  "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "all_passed": true,
+  "independent_review_groups": 3,
+  "additional_primary_author_groups": 0,
+  "groups": [
+    "Original temporal-diagonal coherent frame, complete four-row adjoint closure and preserved wrong-frame negative control",
+    "Full current coefficient budgets, action absorption, interpolation exponents and exact normalization constants",
+    "Complete two-sided spectral padding, scalar-normalization covariance and physical four-test anchor arithmetic"
+  ],
+  "wrong_frame_negative_control_nonzero_entries": 4,
+  "full_physical_N36_integral_executed": false,
+  "numerator_sign_or_admissible_tuning_proved_by_program": false,
+  "score_increment_approved": "0"
+}

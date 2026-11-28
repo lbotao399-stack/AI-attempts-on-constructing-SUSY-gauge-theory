@@ -1,0 +1,100 @@
+{
+  "human_operator": "Li Botao",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/physical_sign_4050",
+  "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "input_tree": "b35ef6f10718326a06236506beaf14146032525e",
+  "proof_scope": [
+    "complete compact weak-coupling reference N36 whole-cap positivity",
+    "explicit N>=9000 complete-reference endpoint numerator margins",
+    "fixed-period existence corollaries from imported uniform compact convergence"
+  ],
+  "commands_run": [
+    {
+      "command": "python target4050-sign/certify_complete_n36_reference.py --parts 256 --output target4050-sign/complete_n36_reference_certificate_256.json",
+      "exit_code": 0,
+      "whole_mass_interval_certified": true,
+      "physical_gauge_integral_executed": false
+    },
+    {
+      "command": "python target4050-sign/verify_reference_threshold_constants.py --output target4050-sign/reference_threshold_constants_certificate.json",
+      "exit_code": 0,
+      "internal_assertions": 21
+    }
+  ],
+  "primary_grouped_checks": 2,
+  "mass_boxes_not_counted_as_additional_primary_groups": 256,
+  "separately_counted_provenance_checks": 5,
+  "new_score_credit_claimed": false,
+  "full_positive_coupling_N36_integral_executed": false,
+  "K0_1_result_proved": false,
+  "controlled_residual_parent_obstructed": false,
+  "entire_final_cap_cover_rechecked": true,
+  "files": [
+    {
+      "path": "complete_reference_finite_period_signs.md",
+      "bytes": 16138,
+      "sha256": "beb2b950025ced1ca3924b811981c53e7d103d862516f30bcedf72db78d4d7c0",
+      "git_blob_sha": "87bcbb3518da41ff167c73a2ae2762b6579ac2f4"
+    },
+    {
+      "path": "certify_complete_n36_reference.py",
+      "bytes": 8352,
+      "sha256": "be66e01ade8c5a06669d5782a5ec6ff0279a968f2737d48649180aaef320c894",
+      "git_blob_sha": "4b39e92bcf581eb882b4e9584cba04809cde07ae"
+    },
+    {
+      "path": "complete_n36_reference_certificate_256.json",
+      "bytes": 434156,
+      "sha256": "92e76e5747787ee597272ae8553bbd5604e9a1acc0dec612711c56040661117a",
+      "git_blob_sha": "43c84767b6dcf41a24ff5b8a28dc783aa62956b7"
+    },
+    {
+      "path": "verify_reference_threshold_constants.py",
+      "bytes": 3083,
+      "sha256": "ab993094a66d15d1bb1fe9d89757a59494738a0d7f237d2bb4cb58487a23e65f",
+      "git_blob_sha": "bea2259f8d72ea9a9c42207a6168973969918bea"
+    },
+    {
+      "path": "reference_threshold_constants_certificate.json",
+      "bytes": 2950,
+      "sha256": "429fc1e55719a3b6d64afe458be79cfa9b467b62b0ee085cda6036e235e546ba",
+      "git_blob_sha": "5ed7dc8ce014f7c85e6347d3e73b5e2f8ca03c63"
+    },
+    {
+      "path": "source_registry.json",
+      "bytes": 1960,
+      "sha256": "113e59b9c6e9f42678577d30a6eff4f9bfc19f8272bee011bc25e5babbbc70e8",
+      "git_blob_sha": "c33f6a31540e443810970a1fe537a4b164f68253"
+    },
+    {
+      "path": "WORK_PACKET.md",
+      "bytes": 1712,
+      "sha256": "92fe4d23de07cf1456c8ebfcf4a0540a1dfda3d86fae67b2228c06d76f145d8f",
+      "git_blob_sha": "c3e3222a74b7a19f119eed685ad55a39d867a0ef"
+    },
+    {
+      "path": "history/certify_complete_n36_reference_before_argument_guard.py",
+      "bytes": 8277,
+      "sha256": "62cd1b12e8e423c89031067b7febc6fe06610f5dfb300fe0eec52d090f3cf887",
+      "git_blob_sha": "7e23727a15afc20d0ef6a3c18d69a33fbb6fc385"
+    },
+    {
+      "path": "argument_guard_validation_receipt.json",
+      "bytes": 1294,
+      "sha256": "7dd58b5cb01a6fc3c4cf841f7fc0eff2f95f2fee7c6dbc7ebce2521d0770cbc5",
+      "git_blob_sha": "50b6dbc038c628cbc9f38267a756c83ac484710e"
+    }
+  ],
+  "attempt_history": {
+    "floating_point_scout": "Exploratory only, explore_reference.py; not proof and no exact-check count.",
+    "first_rational_attempt": "The first attempt used arctan120/cosine110 terms and directly powered unrounded rational pi endpoints. It was interrupted with exit130 while still computing the initial cosine enclosure. No certificate or sign claim was obtained from that attempt. The successful version rounds pi outward to256 dyadic fractional bits and uses arctan72/cosine44 terms; it retains rigorous alternating-series enclosures."
+  },
+  "final_review_corrections": {
+    "arithmetic_unchanged": true,
+    "full_256_box_computation_used_verifier_sha256": "62cd1b12e8e423c89031067b7febc6fe06610f5dfb300fe0eec52d090f3cf887",
+    "current_verifier_sha256": "be66e01ade8c5a06669d5782a5ec6ff0279a968f2737d48649180aaef320c894",
+    "full_replay_not_repeated_after_argument_only_guard": true,
+    "negative_input_validation_receipt": "argument_guard_validation_receipt.json",
+    "analytic_clarification": "Spell out exact zero-mode sinh factor <1."
+  }
+}

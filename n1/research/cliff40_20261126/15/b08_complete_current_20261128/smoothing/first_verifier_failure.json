@@ -1,0 +1,9 @@
+{
+  "exit_code": 1,
+  "failure": "AssertionError: entire n>beta exponent comparison",
+  "cause": "SymPy structural equality differed only in the denominator factorization; expanded symbolic difference is exactly zero.",
+  "actual": "extra*(beta + extra + 1)/(2*(2*beta + extra))",
+  "expected": "extra*(beta + extra + 1)/(4*beta + 2*extra)",
+  "simplified_difference": "0",
+  "correction": "Compare the simplified difference to zero. No theorem statement or coefficient changes."
+}

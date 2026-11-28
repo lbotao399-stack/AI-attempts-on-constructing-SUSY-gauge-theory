@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-28",
+  "author": "ChatGPT, GPT-6 Astra Pro /root/full_differential_4050",
+  "detected_by": "ChatGPT, GPT-6 Astra Pro /root/physical_sign_4050 during distinct preservation review",
+  "reason": "Section 2 omitted the plus sign between the two terms of the logarithmic-family kinetic bound. The accepted propagation proof, the same report table, and the README already state the sum.",
+  "exact_change": "Insert one ASCII plus sign at the start of the line 3\\cdot2^{43}K_0 immediately after \\frac{K_0^2}{4(\\log N)^2}.",
+  "only_report_byte_change_is_one_plus": true,
+  "prior_report": {
+    "path": "target4050-differential/scoring_review/history/criterion_review_before_plus_correction.md",
+    "bytes": 19942,
+    "sha256": "60e23f9cfbe2b361ffa0802f59e5a6a899472c87470e27b4a7bd6e0a48c26810",
+    "git_blob_sha": "c6f5aae2a9e965c330c521ec20648b3d556bbce7"
+  },
+  "prior_receipt": {
+    "path": "target4050-differential/scoring_review/history/criterion_review_receipt_before_plus_correction.json",
+    "bytes": 6335,
+    "sha256": "dcc8ab2b9fc0f9408e4a71bf64e7f8b64e8e46ab2623015af9bf58c9bf77fad1",
+    "git_blob_sha": "89947cf270e81974c990f0c0c45900f052078905"
+  },
+  "corrected_report": {
+    "path": "target4050-differential/scoring_review/distinct_current_supplier_criterion_review.md",
+    "bytes": 19943,
+    "sha256": "f2eb952026d5f94ec4acf919242769fb2a362530e923d6f42dd61589bba1302d",
+    "git_blob_sha": "9c721944f237558d79b7d754582a39fc21463cdf"
+  },
+  "mathematical_theorem_or_criterion_changed": false,
+  "budget_or_accounting_changed": false,
+  "bookkeeping_check_results_changed": false,
+  "decision": "The same exact proposed criterion and one bundled 2/100 allocation remain approved; the displayed sum is now correctly transcribed."
+}

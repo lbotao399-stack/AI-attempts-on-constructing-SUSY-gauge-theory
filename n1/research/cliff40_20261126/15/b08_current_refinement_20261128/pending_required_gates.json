@@ -1,0 +1,73 @@
+{
+  "status": "pending40.42_application_without_prospective_pins",
+  "tests": {
+    "coordination": 18,
+    "historical_map14": 7,
+    "map15": 7
+  },
+  "checks": [
+    {
+      "command": [
+        "python",
+        "-I",
+        "-B",
+        "n1/milestones/manage.py",
+        "check"
+      ],
+      "exit_code": 0,
+      "log": "pending_required_gate_1.log",
+      "sha256": "19957de602e39ccd9eb5f432061ffa525c398c3c7f8a1e03a3171dda1b82e0c3",
+      "tested_program_sha256": "1a771e692a7f9eeb47edfed147ea5e9619ef10556787d54099ac419fdb222d3c"
+    },
+    {
+      "command": [
+        "python",
+        "-I",
+        "-B",
+        "coordination/manage.py",
+        "check"
+      ],
+      "exit_code": 0,
+      "log": "pending_required_gate_2.log",
+      "sha256": "66fde33453c44c721ec03bf64cded5cc1e1043292f1ff37e465cc36cc2abb616",
+      "tested_program_sha256": "2145fd36d7429f8e4e560128c5091403896cc79f363f4c39a844b00db3205c15"
+    },
+    {
+      "command": [
+        "python",
+        "-I",
+        "-B",
+        "coordination/test_manage.py"
+      ],
+      "exit_code": 0,
+      "log": "pending_required_gate_3.log",
+      "sha256": "c7ad40a18fdf84fca22385aa3a849365d3087b42bf0446420e6ed6d95d44b996",
+      "tested_program_sha256": "109214de804aeca914874c7cae43064c973f578b1034471949d3f7cbd85c254e"
+    },
+    {
+      "command": [
+        "python",
+        "-I",
+        "-B",
+        "n1/milestones/test_tuning_refinement_scoring.py"
+      ],
+      "exit_code": 0,
+      "log": "pending_required_gate_4.log",
+      "sha256": "1f497b91db6b1c2f4f7f9fad46a1f693a508ec8d1662bc1879f51bb934eea710",
+      "tested_program_sha256": "5c1f0104d090a9874195b4e08ddb51235b8b1b77149284140a958ede8f3ae64f"
+    },
+    {
+      "command": [
+        "python",
+        "-I",
+        "-B",
+        "n1/milestones/test_current_supplier_scoring.py"
+      ],
+      "exit_code": 0,
+      "log": "pending_required_gate_5.log",
+      "sha256": "e39e999c5dae118d2b06faee7558ae5c42f7fdba5e59e3b742a631e59f610392",
+      "tested_program_sha256": "67f110bdb6a721380db25e87cbc805444b357fb437f66a34f10b8e032c408465"
+    }
+  ],
+  "application_sha256": "679c02df9a5677619884fcee3d840a7989ed00113b72496d900531d688f7e7ed"
+}

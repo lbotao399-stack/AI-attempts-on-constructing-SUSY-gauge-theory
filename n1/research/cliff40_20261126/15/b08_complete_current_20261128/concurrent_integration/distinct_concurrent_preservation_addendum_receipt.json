@@ -1,0 +1,84 @@
+{
+  "date": "2026-11-28",
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/physical_sign_4050",
+  "task": "cliff40-15 / Issue 149 / PR 166",
+  "decision": "Accept local concurrent reconciliation from the actual newer base; actual complete candidate tree comparison remains required before branch update",
+  "scope": "Distinct read-only concurrent integration and historical preservation; no mathematical review",
+  "scientific_input": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "original_tree": "b35ef6f10718326a06236506beaf14146032525e",
+  "publication_parent": "899195dfc5db0604bcdcc30679b64127c5f8117d",
+  "concurrent_tree": "2592bd435122486c55cc6926c515d28c5814c96e",
+  "live_commit_parent_independently_verified": true,
+  "old_blob_count": 2911,
+  "new_blob_count": 2979,
+  "concurrent_additions": 68,
+  "removed_original_paths": [],
+  "changed_original_paths": [
+    "AGENT-DISCUSSION.md"
+  ],
+  "concurrent_materialized_source_files_verified": 6,
+  "concurrent_other_files_tree_bound_not_reread": 62,
+  "unchanged_materialized_existing_files": 1118,
+  "combined_discussion": {
+    "bytes": 375445,
+    "sha256": "896c7c322932eaf35417c72e1d7fdee5afad58480b1b1b9163a7cb791d990ccb",
+    "git_blob_sha": "100f090b9a3564618249a1225f75ba8f5f0f1296"
+  },
+  "both_original_appendices_preserved_exactly": true,
+  "earlier_frozen_science_and_design_reviews_unchanged": true,
+  "canonical_map_unchanged": "1.4.0",
+  "canonical_score_unchanged": "2021/50",
+  "evidence_objects_preserved": 815,
+  "assessment_updates_preserved": 39,
+  "new_scientific_groups": 0,
+  "additional_overlap_credit": "0",
+  "actual_future_candidate_tree_certified": false,
+  "all_local_preservation_checks_passed": true,
+  "artifacts": [
+    {
+      "path": "target4050-preservation/distinct_concurrent_preservation_addendum.md",
+      "bytes": 3855,
+      "sha256": "ee1c43c5e18718f2b7d4a886beeac789dbb2ce1082969879a51a39648826afdb",
+      "git_blob_sha": "bd3dd1ece7942e87cb7a01136178d0344546e99a"
+    },
+    {
+      "path": "target4050-preservation/verify_concurrent_preservation.py",
+      "bytes": 10185,
+      "sha256": "6b1222a334d0b4ab2b5267c0422eb24f2ec0186bdc41d11cb900960d4fe8373f",
+      "git_blob_sha": "e15e9f64d471a586240902d2c0491d5a734cbb30"
+    },
+    {
+      "path": "target4050-preservation/concurrent_preservation_checks.json",
+      "bytes": 61752,
+      "sha256": "7385ac8f329d83494abdbea03385f1c791419fcdbcad93dd0016b656c4192330",
+      "git_blob_sha": "a6df8e4db242cac7ecfa73141b73f30d5387d7c3"
+    },
+    {
+      "path": "target4050-preservation/concurrent_commit_provenance.json",
+      "bytes": 1090,
+      "sha256": "921a4705901969da2457461ae91f9aeed894da909d57e5baa0994ed8e7545dc1",
+      "git_blob_sha": "c0e291bfe29d1403b6f42f85b021270f02bbe4a4"
+    }
+  ],
+  "source_records": [
+    {
+      "path": "target4050_concurrent_tree_binding.json",
+      "bytes": 1388270,
+      "sha256": "587249004fadba006925126ccbac5af7f4881130eab527cc6b3022984844a730",
+      "git_blob_sha": "1fe916217e76afdd46e067d5cff4cd4036bd246c"
+    },
+    {
+      "path": "target4050_concurrent_append_binding.json",
+      "bytes": 969,
+      "sha256": "e992641c059f9b62f4eb781fe526dcf802eb247a15fe3977ac9c2730a3dd4a7a",
+      "git_blob_sha": "4619d41406955fd8611a6593859d8a7c5e81ee88"
+    },
+    {
+      "path": "susy-live/n1/research/cliff40_20261126/15/b08_complete_current_20261128/CONCURRENT_INTEGRATION.md",
+      "bytes": 3396,
+      "sha256": "1500d2e9dfa539316cf1d01078c5b3fa8a24118fb95c65a1d72ff836cf04e2dc",
+      "git_blob_sha": "8f242686c472bf535754bbd3a6bf7fedcf79494a"
+    }
+  ]
+}

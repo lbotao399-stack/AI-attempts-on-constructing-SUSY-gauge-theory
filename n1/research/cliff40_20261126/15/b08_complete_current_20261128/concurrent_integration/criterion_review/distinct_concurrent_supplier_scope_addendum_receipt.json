@@ -1,0 +1,71 @@
+{
+  "date": "2026-11-28",
+  "human": "Li Botao",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro /root/full_differential_4050",
+  "task": "cliff40-15 / Issue149",
+  "scientific_baseline_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "scientific_baseline_tree": "b35ef6f10718326a06236506beaf14146032525e",
+  "concurrent_publication_commit": "899195dfc5db0604bcdcc30679b64127c5f8117d",
+  "concurrent_publication_tree": "2592bd435122486c55cc6926c515d28c5814c96e",
+  "decision": "Approve additive overlap scope: both packets independently establish the same proposed B08.3.6 supplier; credit exactly once at the already approved 2/100, with both real evidence attributions. One-link adjoint/absolute-form bounds and ordinary clover multipliers do not claim whole four-link half-conjugation or source-insertion transport.",
+  "criterion_changed": false,
+  "previous_frozen_criterion_review_changed": false,
+  "approved_proposal_sha256": "5451b242455aaabb6ce2278a15c2073754656f4fc0e49ee70558b3b4820c37c8",
+  "prior_criterion_review_sha256": "f2eb952026d5f94ec4acf919242769fb2a362530e923d6f42dd61589bba1302d",
+  "prior_criterion_review_receipt_sha256": "9237db6ba0cec2c482a4ca7c714c572260a1a15797721bf4cd94471d2829352a",
+  "single_supplier_credit_if_adopted": "1/50",
+  "additional_credit_for_independent_proof_or_this_addendum": "0",
+  "old_a539_evidence_under_new_rubric": "2021/50",
+  "candidate_score_after_adoption": "1011/25",
+  "remaining_to_requested_40_50": "3/50",
+  "remaining_actual_sign_and_admissibility_budget": "4/25",
+  "canonical_preservation": {
+    "unchanged_paths": 211,
+    "new_paths_in_checked_canonical_set": 0,
+    "canonical_writes": 0
+  },
+  "independent_overlap_calculation": {
+    "bilateral_inverse_exponent": "1/4 on each side",
+    "canonical_scale_exponent": 36,
+    "negative_moment_ratio_exponent": 2236,
+    "normalization_bound": "8944 + 256 log(beta)",
+    "complete_source_domain": "3|N, N>=36, t=N/3, |m|<=1/2592, beta>=4; concurrent source result holds already for beta>=1"
+  },
+  "verification": {
+    "command": "python /workspace/scratch/b6160f8cb825/target4050-differential/scoring_review/concurrent_scope_addendum/check_concurrent_overlap_bindings.py",
+    "exit_code": 0,
+    "concurrent_blob_matches": 6,
+    "frozen_inputs_checked": 6,
+    "new_primary_scientific_groups": 0,
+    "replayed_concurrent_scientific_groups": 0
+  },
+  "scope_limits": [
+    "Not a replacement for the concurrent packet detailed analytic reviews.",
+    "No actual numerator sign, regular tuned mass, complete mixed Ward-column comparison or original N-scaled residual limit.",
+    "Unscored four-link obstruction is not an acceptance dependency or award.",
+    "Actual immutable evidence pinning, complete preservation of the concurrent publication, distinct implementation review and manager regeneration remain required."
+  ],
+  "independence_disclosure": "Reviewer did not author the concurrent packet or implementation overlap note. Earlier volume-cancellation authorship and its distinct review remain disclosed in the unchanged prior criterion review. Reviewer is authoring a separate unscored insertion obstruction that is not credited here.",
+  "artifacts": [
+    {
+      "path": "target4050-differential/scoring_review/concurrent_scope_addendum/distinct_concurrent_supplier_scope_addendum.md",
+      "bytes": 13694,
+      "sha256": "6409956fcc2baab7a3353f9b42c98185517c296aaedc3e578721e15be3ceebf5",
+      "git_blob_sha": "8fcb4b58f55442552230d480ef7bc40e7776581f"
+    },
+    {
+      "path": "target4050-differential/scoring_review/concurrent_scope_addendum/check_concurrent_overlap_bindings.py",
+      "bytes": 5430,
+      "sha256": "afe1a29b2f215c22476e6e4d918dbde6ac0476950dbff6d28af5c42d111b4891",
+      "git_blob_sha": "52459f90e1e33d5bc1edc17e092c969386215e01"
+    },
+    {
+      "path": "target4050-differential/scoring_review/concurrent_scope_addendum/concurrent_overlap_binding_checks.json",
+      "bytes": 20281,
+      "sha256": "fdaed673e125d0e24c97dfbf4df1a59192aa5f9873bead2ec1935f85e424a4b7",
+      "git_blob_sha": "71ce9207d71aca65096e028b7510b181475e90a6"
+    }
+  ],
+  "external_human_review": false,
+  "full_interacting_N36_integral_executed": false
+}

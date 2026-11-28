@@ -1,0 +1,37 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root",
+  "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "input_tree": "b35ef6f10718326a06236506beaf14146032525e",
+  "status": "frozen complete author submission for distinct mathematical review",
+  "primary_exact_groups": 3,
+  "source_bindings": 7,
+  "frozen_concurrent_dependencies": 4,
+  "scope": "actual complete-current logarithmic normalization and actual kinetic/spatial source moments; no endpoint signs or admissible tuning claimed",
+  "score_claim": 0,
+  "full_interacting_N36_integral_executed": false,
+  "proof": {
+    "path": "actual_current_logarithmic_normalization.md",
+    "bytes": 22260,
+    "sha256": "1fec807efe643cbd79644f564f2e6354aa1089f536d3b9082c19aa7e597f38cc",
+    "git_blob_sha": "6ddfebdf8bf9503cf610cc08bca8af00546bdbca"
+  },
+  "verifier": {
+    "path": "verify_actual_current_normalization.py",
+    "bytes": 7897,
+    "sha256": "2fbe33b747645ac294b73f823b16574ba537dde408dd3d140761c5e52b27ad3f",
+    "git_blob_sha": "77c67274a6c6c5c6ea6dd5dcc2d0a5e42d9c26c1"
+  },
+  "checks": {
+    "path": "actual_current_normalization_checks.json",
+    "bytes": 1574,
+    "sha256": "497e14e31268471963de7272855e19e7927b5947e4e33f174a6047edd1abf7f2",
+    "git_blob_sha": "750dfd56ebd146b8972f7b03841b298c8f877952"
+  },
+  "source_registry": {
+    "path": "source_registry.json",
+    "bytes": 4261,
+    "sha256": "c8dd5516351a3b6424d420424c6e1bae680d4cac30340c63468b24e2ecdd8455",
+    "git_blob_sha": "4fb9c6af204ecfe373f35e1a83dcbef1ffe5f984"
+  },
+  "source_frame_review": "Correct original temporal-diagonal coherent frame required. Corrected anchor and full source unitary change bound above; rejected mixed-frame history is retained in anchor packet."
+}

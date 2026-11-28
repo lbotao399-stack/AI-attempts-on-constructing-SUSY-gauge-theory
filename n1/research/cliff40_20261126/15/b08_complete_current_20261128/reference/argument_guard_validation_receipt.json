@@ -1,0 +1,29 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/full_differential_4050",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/physical_sign_4050",
+  "issue": "nonpositive --parts previously allowed an empty purported whole-cap certificate",
+  "fix": "Reject nonpositive --parts before any classes or certificate computation",
+  "old_verifier_sha256": "62cd1b12e8e423c89031067b7febc6fe06610f5dfb300fe0eec52d090f3cf887",
+  "new_verifier_sha256": "be66e01ade8c5a06669d5782a5ec6ff0279a968f2737d48649180aaef320c894",
+  "exact_arithmetic_unchanged": true,
+  "only_code_delta": "positive integer argument guard",
+  "negative_input_checks": [
+    {
+      "parts": "0",
+      "exit_code": 2,
+      "stdout": "",
+      "stderr": "usage: certify_complete_n36_reference.py [-h] [--parts PARTS] --output OUTPUT\ncertify_complete_n36_reference.py: error: --parts must be a positive integer\n",
+      "output_file_created": false,
+      "passed": true
+    },
+    {
+      "parts": "-1",
+      "exit_code": 2,
+      "stdout": "",
+      "stderr": "usage: certify_complete_n36_reference.py [-h] [--parts PARTS] --output OUTPUT\ncertify_complete_n36_reference.py: error: --parts must be a positive integer\n",
+      "output_file_created": false,
+      "passed": true
+    }
+  ],
+  "additional_scientific_group_count": 0
+}

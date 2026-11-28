@@ -1,0 +1,15 @@
+{
+  "status": "Rejected mixed-frame draft; no earned scientific claim or score from these bytes",
+  "reason": "The temporal-diagonal coherent source embedding was incorrectly combined with the later off-diagonal gamma0 frame without the full spinor transformation. This reversed the claimed pointwise source adjoint phase. The norm theorem constants survive after correction, but this draft is not accepted.",
+  "author_responsibility": "The anchor author /root/physical_sign_4050 selected the wrong later verification frame for the unchanged coherent embedding.",
+  "coordinating_contribution": "The coordinating author /root subsequently requested an off-diagonal block clarification based on that same mixed-frame assumption; this request contributed to the written error.",
+  "discovery": "The author flagged the pointwise-versus-temporal adjoint sign; the coordinator and distinct reviewer paused acceptance, and the earliest transfer frame resolved the discrepancy.",
+  "files": {
+    "complete_electric_commutator_anchor.md": "f5a32e5c389be93e1c5bb371c48a1e42ec81fcc2ea5a121ce899ff267a3f135b",
+    "verify_complete_electric_commutator_anchor.py": "7a568690ec20c2494c89ca11969d55bacd67295952249136447aa1f8a49e1534",
+    "complete_electric_anchor_checks.json": "5008c595ddf3b4e5137e2c1bc58819fd47d8c1a4a5f6cae8a8487321bec047fa",
+    "source_registry.json": "8b7ce78ecf7430eb1ec597ed9fcde0e3dc9a8da876a278febdd76d2e6aae0b1d",
+    "WORK_PACKET.md": "7549f31e9560e4c4b92e14c3d6e35e1ba7d449bfcfa7e23ab98f2fa08a224cd1",
+    "author_receipt.json": "2f26da1d40fd23af6347555a31a7005fdeea3267e607be66b39cfcbc91e687f3"
+  }
+}

@@ -1,0 +1,677 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-28",
+  "timezone": "Asia/Shanghai",
+  "human_operator": "Li Botao",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root",
+  "task": "cliff40-15 / Issue 149 / PR 166",
+  "scientific_input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "complete_input_tree": "b35ef6f10718326a06236506beaf14146032525e",
+  "complete_input_blob_count": 2911,
+  "publication_phase": "Accepted science and separately reviewed pending refinement; canonical adoption is a subsequent operation.",
+  "primary_scientific_check_groups": [
+    {
+      "part": "logarithmic complete-current inequality",
+      "groups": 3
+    },
+    {
+      "part": "fractional inverse complete density",
+      "groups": 4
+    },
+    {
+      "part": "corrected complete physical anchor",
+      "groups": 3
+    },
+    {
+      "part": "complete smoothing and thermal cancellation",
+      "groups": 4
+    },
+    {
+      "part": "actual normalization and propagated current moments",
+      "groups": 3
+    },
+    {
+      "part": "complete N36 reference certificate",
+      "groups": 1
+    },
+    {
+      "part": "complete reference endpoint constants",
+      "groups": 1
+    }
+  ],
+  "total_primary_scientific_check_groups": 19,
+  "check_scope": "Finite exact identities, constants, incidence and the complete N36 reference interval calculation; arbitrary-volume and infinite-representation claims are established by the written proofs. Reviewer replays, internal assertions, source bindings, rejected history and bookkeeping checks are excluded from this count.",
+  "root_group_input_detail": {
+    "rational_SU2_evaluations": 512,
+    "distinct_input_pairs": 32
+  },
+  "full_interacting_N36_integral_executed": false,
+  "complete_N36_reference_integral_executed_and_independently_replayed": true,
+  "mathematical_acceptance": "reviews/normalization/distinct_actual_current_normalization_review.md",
+  "criterion_and_budget_acceptance": "reviews/criterion/distinct_current_supplier_criterion_review.md",
+  "accepted_new_supplier_credit_pending_adoption": "1/50",
+  "canonical_score_at_science_phase": "2021/50",
+  "accounting_only_increment": "0",
+  "candidate_score_after_reviewed_adoption": "1011/25",
+  "requested_target_not_established": "81/2",
+  "original_physical_obligations_still_open": [
+    "Complete mixed Ward-source comparison with every original ordered differential and fermionic term.",
+    "Actual endpoint numerator signs on the original simultaneous family.",
+    "Actual admissibility and masses with N times the original physical residual tending to zero, and every prescribed output-coupling requirement.",
+    "B08.4 compatible trajectory and B08.5 critical source identification."
+  ],
+  "canonical_scoring_inputs_unchanged": [
+    {
+      "path": "n1/milestones/README.md",
+      "bytes": 51291,
+      "git_blob_sha": "199f36d23ed9d17bd682eaedf2360203e8816b77",
+      "sha256": "2094e6cb656285401f6e37928e55f1ec91c96e6d528b721e2c72da9b0f84eb3c"
+    },
+    {
+      "path": "n1/milestones/workflow.md",
+      "bytes": 14886,
+      "git_blob_sha": "4a534f07d3225027d5cf4a9badc47e7892e7b13c",
+      "sha256": "7504668f5cc6afdb527e3a070950c167a53a7df8b4cb780bdaf65a92ddd3599f"
+    },
+    {
+      "path": "n1/milestones/obstructions.md",
+      "bytes": 43674,
+      "git_blob_sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "sha256": "a7642c0968860bdae97099cbf697e9c44e0ca7486a31ee5de0695bf3540dc710"
+    },
+    {
+      "path": "n1/milestones/ledger.json",
+      "bytes": 1747462,
+      "git_blob_sha": "789414e8b9e0d30e6597b959e58b0f8c9b6adaf5",
+      "sha256": "8feca2eab013148d6b22f8c331ddc541571ff76b660a23d1c5339564cbfde07d"
+    },
+    {
+      "path": "n1/milestones/B08_refinement_1_4.md",
+      "bytes": 15733,
+      "git_blob_sha": "30ade2d8014799b19211249bda3022a7e4898472",
+      "sha256": "902a0b9b2d1f60e26bf0bc3e5e33d45e9e93982fc539ed32c162ed2d3df1af08"
+    },
+    {
+      "path": "n1/milestones/assessment.json",
+      "bytes": 18896,
+      "git_blob_sha": "0c505e0d4e96fcaebb80da386a5342212f9251c2",
+      "sha256": "36344bf21a05fd069142e61a6d1cd1f33b464c5ef6a08fe365c8ac92870e2af3"
+    },
+    {
+      "path": "coordination/assessment.json",
+      "bytes": 18896,
+      "git_blob_sha": "0c505e0d4e96fcaebb80da386a5342212f9251c2",
+      "sha256": "36344bf21a05fd069142e61a6d1cd1f33b464c5ef6a08fe365c8ac92870e2af3"
+    }
+  ],
+  "exact_copy_count": 91,
+  "artifact_count_excluding_manifest_and_later_preservation_review": 94,
+  "artifacts": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/README.md",
+      "bytes": 10342,
+      "git_blob_sha": "3a0c801aeb5288bc6359ae8d543f904b2eed489a",
+      "sha256": "115dc81468243106ca0c6e33996644ed3e73ee5c283195d5e9f0af57c2ad46cb"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/REPRODUCTION.md",
+      "bytes": 3596,
+      "git_blob_sha": "ae5f150b9b0f88e964a2f207327bb28bda8983a1",
+      "sha256": "f2803b8c9995f6ed6de5a19186f0c13aafff5a6d422e5f73ae7fa8815a7db519"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/WORK_PACKET.md",
+      "bytes": 2461,
+      "git_blob_sha": "2c1ac0c62e22c82be965b58dfecdc092c7750211",
+      "sha256": "8b1532b7f425ebbdbf6275329c352b1f2b86bb18ba3f517a17248d5f873d05b9"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/anchor/WORK_PACKET.md",
+      "bytes": 2368,
+      "git_blob_sha": "74d075b2309ceae87fb699d3b0dc2e80bec76b64",
+      "sha256": "6016a137a59813a394ab5945588f176e00125f91e8ae6b855904375f3fc22d08"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/anchor/author_receipt.json",
+      "bytes": 3300,
+      "git_blob_sha": "bf5b9347fec3f121aff8f90dbf22be1823cb3090",
+      "sha256": "806567b4f0677d8c95e06f8e5351a38a122830ec3b340ed968de018be696ba5c"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/anchor/complete_electric_anchor_checks.json",
+      "bytes": 2421,
+      "git_blob_sha": "996e61f7a6e322e78590eb138a4a0b923b676f0f",
+      "sha256": "0e1df77866e15ec2056f9d8b3607d6016d3fc1dfcccc5bcaf05419264c500dcf"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/anchor/complete_electric_commutator_anchor.md",
+      "bytes": 25170,
+      "git_blob_sha": "5b013f1017b0f2960e0758a0222da8b881785814",
+      "sha256": "be3e8cf6eb276bfb83ce9e00784e1b99f8d5030a6ecb610ab84842a36445f1a4"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/anchor/frame_correction_receipt.json",
+      "bytes": 1248,
+      "git_blob_sha": "fb63102f2ae20f4b62c2ab89e45bf4a344542277",
+      "sha256": "ea05ecb8f9f3f487bae42e9b0e7a26366f3fd3ee7ceb35592266980db4b7a349"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/anchor/history/rejected_mixed_frame_draft/WORK_PACKET.md",
+      "bytes": 1728,
+      "git_blob_sha": "8b8bfcf079020ee9e7182ee0553e5bb4726d0978",
+      "sha256": "7549f31e9560e4c4b92e14c3d6e35e1ba7d449bfcfa7e23ab98f2fa08a224cd1"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/anchor/history/rejected_mixed_frame_draft/author_receipt.json",
+      "bytes": 1777,
+      "git_blob_sha": "a3d3c85d91379d7b584d1785774a9990e7a58315",
+      "sha256": "2f26da1d40fd23af6347555a31a7005fdeea3267e607be66b39cfcbc91e687f3"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/anchor/history/rejected_mixed_frame_draft/complete_electric_anchor_checks.json",
+      "bytes": 2124,
+      "git_blob_sha": "a9ee5ff684000bf5adc4df6eb300b6bda464f412",
+      "sha256": "5008c595ddf3b4e5137e2c1bc58819fd47d8c1a4a5f6cae8a8487321bec047fa"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/anchor/history/rejected_mixed_frame_draft/complete_electric_commutator_anchor.md",
+      "bytes": 22825,
+      "git_blob_sha": "d3abb1e0d5f056865e97238c29a6b78023a36714",
+      "sha256": "f5a32e5c389be93e1c5bb371c48a1e42ec81fcc2ea5a121ce899ff267a3f135b"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/anchor/history/rejected_mixed_frame_draft/rejection_receipt.json",
+      "bytes": 1620,
+      "git_blob_sha": "2575b7cdb1d29498f287e4c19202272b85f3af70",
+      "sha256": "53c23b075bec1f36b7f38834ad786c403c461660bdbd4f4d0d4c34abac36f96c"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/anchor/history/rejected_mixed_frame_draft/source_registry.json",
+      "bytes": 6174,
+      "git_blob_sha": "00fa6f76106ede27e721b040ad3f0af4ea45911e",
+      "sha256": "8b7ce78ecf7430eb1ec597ed9fcde0e3dc9a8da876a278febdd76d2e6aae0b1d"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/anchor/history/rejected_mixed_frame_draft/verify_complete_electric_commutator_anchor.py",
+      "bytes": 11715,
+      "git_blob_sha": "44f22907935b3629e5aed49462a64ba9b38c5c84",
+      "sha256": "7a568690ec20c2494c89ca11969d55bacd67295952249136447aa1f8a49e1534"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/anchor/source_registry.json",
+      "bytes": 6351,
+      "git_blob_sha": "2efebc8344b7b261b0ae6202facde8fff5bb7002",
+      "sha256": "0c44aac88c2977245e541723e60a3a1e1de5f7652afbaa6237dd207f6aff0294"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/anchor/verify_complete_electric_commutator_anchor.py",
+      "bytes": 13908,
+      "git_blob_sha": "8465f9cfcb3fae9cb5374440ba0cb31716f0314a",
+      "sha256": "530b6f30b96c671d602265194123bd76e03e7c1d9a6ec9409d2ce9438f0494d1"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/continuation/magnetic_column_placement.md",
+      "bytes": 3919,
+      "git_blob_sha": "5520f50b2cbdb301d6213aae12ea8797f0fd1ec3",
+      "sha256": "b305b0276b74d0a8773dffef2cd2db592b72eb7b740e0859b4be17508a8504aa"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/fractional/WORK_PACKET.md",
+      "bytes": 2589,
+      "git_blob_sha": "fb3443e963942ff5e5cdc6dfab8d29bfe1988d78",
+      "sha256": "27e06d8b951ba9e0a80c1634bf17441300a9e0c6e8379ac9495a610574678667"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/fractional/fractional_inverse_author_receipt.json",
+      "bytes": 2570,
+      "git_blob_sha": "b92cfdbc412546a9665a67bc8309bf0956f39db2",
+      "sha256": "d788c530aad620f3693ec1e6f39709192933281f5724221c6abf61ca2fd3e46f"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/fractional/fractional_inverse_checks.json",
+      "bytes": 3299,
+      "git_blob_sha": "9b7b29449aea9c7f5dfa533b6d01154bf1206837",
+      "sha256": "a1c3f029daf37d4256f12fe5937314844e53e4e46d46e3f9a525757430d2ee4f"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/fractional/fractional_inverse_spatial_density.md",
+      "bytes": 22436,
+      "git_blob_sha": "938dab3fe4574e3520a587160621ff5aa5eeb33b",
+      "sha256": "b1871ac16f38949eb5723f417b78c156ea87cbff859642044b913c1fd8b0e1c7"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/fractional/source_registry.json",
+      "bytes": 1740,
+      "git_blob_sha": "8c124e549a7cc8bd546013e2ce29d63d337ba53c",
+      "sha256": "e59dc966447d8a5a81a879625adf95642d4dbeeadd8c099949e0d676e5cb2ddd"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/fractional/verify_fractional_inverse_spatial_density.py",
+      "bytes": 7399,
+      "git_blob_sha": "0540487007e7d089888ee34a44bfe7cd8a2f6b67",
+      "sha256": "39429f96dabd6d53565e1c72431b8cc932d26b3ee2d1d7365ef082db8b4cb58b"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/logarithmic/WORK_PACKET.md",
+      "bytes": 2570,
+      "git_blob_sha": "42a9002480436fc1234743a3cb9e6d736e60b8fe",
+      "sha256": "777dc911c55532a898d751631f770adcba5034fd8b85696c272e34652e102c05"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/logarithmic/author_receipt.json",
+      "bytes": 2064,
+      "git_blob_sha": "813633fb12a4954e38da5837d5ccc683e129fc18",
+      "sha256": "0175cb158fbcbf34e2ac485bb944c7a6f9db4a54907507161004de6975e39db3"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/logarithmic/checks.json",
+      "bytes": 2128,
+      "git_blob_sha": "c5eb6c1516068756a34de35dfc98508dfe5ad143",
+      "sha256": "0f801e9c04ae0804e3bb0727fd04f359c6c69abcb2debd22a0df44b1b07fe026"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/logarithmic/complete_current_logarithmic_volume_cancellation.md",
+      "bytes": 12689,
+      "git_blob_sha": "7650a77d0d2774c2f840c1312ae7e6e48d88a436",
+      "sha256": "bb1c39aff8716c89571c699bc99e2491a879f15476b393adddc169042285423e"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/logarithmic/first_verifier_failure.json",
+      "bytes": 426,
+      "git_blob_sha": "fa2b170ea949da01a3f7cd0cf04284d23a9cc85b",
+      "sha256": "c29a440e210ee223ef2c7d38aca51e3b40f2a17843cb7e3f1216e2e2a3c1dc55"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/logarithmic/source_registry.json",
+      "bytes": 1400,
+      "git_blob_sha": "40f88a9ba2f5323b9e5c3e20e9a356962d9ed446",
+      "sha256": "ea517dd319ffb12484704fd144b1b269abb3ed38f1b623c49bd027234bdfa531"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/logarithmic/verify_complete_current_logarithmic_volume_cancellation.py",
+      "bytes": 7883,
+      "git_blob_sha": "822673c433e3b4e27d41d53d465c987a538cfd78",
+      "sha256": "6eaddf3a6098d3740dbe80f8cbc45c0a0a76efea1a0aa18a4e6762de964e63c5"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/normalization/actual_current_logarithmic_normalization.md",
+      "bytes": 22260,
+      "git_blob_sha": "6ddfebdf8bf9503cf610cc08bca8af00546bdbca",
+      "sha256": "1fec807efe643cbd79644f564f2e6354aa1089f536d3b9082c19aa7e597f38cc"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/normalization/actual_current_normalization_checks.json",
+      "bytes": 1574,
+      "git_blob_sha": "750dfd56ebd146b8972f7b03841b298c8f877952",
+      "sha256": "497e14e31268471963de7272855e19e7927b5947e4e33f174a6047edd1abf7f2"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/normalization/author_receipt.json",
+      "bytes": 1727,
+      "git_blob_sha": "9ead7d6fdbbb3d5404ae1fc101041199f1d2ab28",
+      "sha256": "a766ec5db6bf8cb8f0269ceb319b31331d9d37edd1c32a70c888a9d8d742c778"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/normalization/source_registry.json",
+      "bytes": 4261,
+      "git_blob_sha": "4fb9c6af204ecfe373f35e1a83dcbef1ffe5f984",
+      "sha256": "c8dd5516351a3b6424d420424c6e1bae680d4cac30340c63468b24e2ecdd8455"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/normalization/verify_actual_current_normalization.py",
+      "bytes": 7897,
+      "git_blob_sha": "77c67274a6c6c5c6ea6dd5dcc2d0a5e42d9c26c1",
+      "sha256": "2fbe33b747645ac294b73f823b16574ba537dde408dd3d140761c5e52b27ad3f"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reference/WORK_PACKET.md",
+      "bytes": 1712,
+      "git_blob_sha": "c3e3222a74b7a19f119eed685ad55a39d867a0ef",
+      "sha256": "92fe4d23de07cf1456c8ebfcf4a0540a1dfda3d86fae67b2228c06d76f145d8f"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reference/argument_guard_validation_receipt.json",
+      "bytes": 1294,
+      "git_blob_sha": "50b6dbc038c628cbc9f38267a756c83ac484710e",
+      "sha256": "7dd58b5cb01a6fc3c4cf841f7fc0eff2f95f2fee7c6dbc7ebce2521d0770cbc5"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reference/author_receipt.json",
+      "bytes": 4610,
+      "git_blob_sha": "f3e6d0801d19fc41cae0fa094ca95d793b6c404d",
+      "sha256": "a66d8fc286043eac53852033d16570e43832f9ed623d7ac6564d7f89a1d8bbc1"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reference/certify_complete_n36_reference.py",
+      "bytes": 8352,
+      "git_blob_sha": "4b39e92bcf581eb882b4e9584cba04809cde07ae",
+      "sha256": "be66e01ade8c5a06669d5782a5ec6ff0279a968f2737d48649180aaef320c894"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reference/complete_n36_reference_certificate_256.json",
+      "bytes": 434156,
+      "git_blob_sha": "43c84767b6dcf41a24ff5b8a28dc783aa62956b7",
+      "sha256": "92e76e5747787ee597272ae8553bbd5604e9a1acc0dec612711c56040661117a"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reference/complete_reference_finite_period_signs.md",
+      "bytes": 16138,
+      "git_blob_sha": "87bcbb3518da41ff167c73a2ae2762b6579ac2f4",
+      "sha256": "beb2b950025ced1ca3924b811981c53e7d103d862516f30bcedf72db78d4d7c0"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reference/history/certify_complete_n36_reference_before_argument_guard.py",
+      "bytes": 8277,
+      "git_blob_sha": "7e23727a15afc20d0ef6a3c18d69a33fbb6fc385",
+      "sha256": "62cd1b12e8e423c89031067b7febc6fe06610f5dfb300fe0eec52d090f3cf887"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reference/history/explore_reference.py",
+      "bytes": 1454,
+      "git_blob_sha": "fdd4c65b91f480aee85017b8d93f06eeca38e0a1",
+      "sha256": "ce88d280862bcec02239e106721eb5418d2a66533cc2a10aa3800c0b026e1e74"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reference/reference_threshold_constants_certificate.json",
+      "bytes": 2950,
+      "git_blob_sha": "5ed7dc8ce014f7c85e6347d3e73b5e2f8ca03c63",
+      "sha256": "429fc1e55719a3b6d64afe458be79cfa9b467b62b0ee085cda6036e235e546ba"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reference/source_registry.json",
+      "bytes": 1960,
+      "git_blob_sha": "c33f6a31540e443810970a1fe537a4b164f68253",
+      "sha256": "113e59b9c6e9f42678577d30a6eff4f9bfc19f8272bee011bc25e5babbbc70e8"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reference/verify_reference_threshold_constants.py",
+      "bytes": 3083,
+      "git_blob_sha": "bea2259f8d72ea9a9c42207a6168973969918bea",
+      "sha256": "ab993094a66d15d1bb1fe9d89757a59494738a0d7f237d2bb4cb58487a23e65f"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/refinement/WORK_PACKET.md",
+      "bytes": 2410,
+      "git_blob_sha": "e4882b93c942a5d464659e930a7c368157d95ba2",
+      "sha256": "40a2a7d08a44c01288b008f7e6c17fdf2d969063ac4b07cf17164663847f9067"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/refinement/actual_current_supplier_scope_audit.md",
+      "bytes": 20383,
+      "git_blob_sha": "26578a322d07d6056bde65de9ed92f7025a8cd7e",
+      "sha256": "5eea17ed91080872cca26fe878b40315f8cc97ad188d4115a406683f9bbde418"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/refinement/build_pending_refinement.py",
+      "bytes": 11198,
+      "git_blob_sha": "4aba94db4c206dc655cd87b05c9987a80a90cc9c",
+      "sha256": "09ced00969250089edc66ace5ce8a376873ffc5716da946438efab1388cb0054"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/refinement/proposed_current_supplier_refinement.json",
+      "bytes": 16909,
+      "git_blob_sha": "b5decef2e228f5f7118c0e0caafbe6022120e5c1",
+      "sha256": "5451b242455aaabb6ce2278a15c2073754656f4fc0e49ee70558b3b4820c37c8"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/refinement/scope_review_receipt.json",
+      "bytes": 3662,
+      "git_blob_sha": "66f061b4228e79bc3130fef17c6a46a0abd81da5",
+      "sha256": "a824d5cc465d0329c9e31a628ccc23739ab2c9fce42e5c3835c1e3df77c062bd"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/refinement/source_snapshot.json",
+      "bytes": 10630,
+      "git_blob_sha": "72b7397e60a3eefe12f7013719eaff7ddeb57b0f",
+      "sha256": "a2a373b453be891a8420dfc61adceb715927c47cb16c4a5ed77ca5d17d7ecf2b"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reviews/criterion/check_proposed_supplier_accounting.py",
+      "bytes": 17456,
+      "git_blob_sha": "cf9f7cd058382d8d026928046a4f6b74ebc9d6e2",
+      "sha256": "c0f7628c862af4a2eb8a0ce8d746098402b5051649f9820002f56d55a1f3c083"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reviews/criterion/criterion_review_transcription_correction.json",
+      "bytes": 1773,
+      "git_blob_sha": "148d1edc74b6fc208050fd6d606ec9dd9180c293",
+      "sha256": "04adeb892108b08c241d51b3a9a8142f1d66ba8650de08b6c1645b6f45775551"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reviews/criterion/distinct_current_supplier_criterion_review.md",
+      "bytes": 19943,
+      "git_blob_sha": "9c721944f237558d79b7d754582a39fc21463cdf",
+      "sha256": "f2eb952026d5f94ec4acf919242769fb2a362530e923d6f42dd61589bba1302d"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reviews/criterion/distinct_current_supplier_criterion_review_receipt.json",
+      "bytes": 7505,
+      "git_blob_sha": "9ea03f0480a202b5836c9a371608a9396c7af634",
+      "sha256": "9237db6ba0cec2c482a4ca7c714c572260a1a15797721bf4cd94471d2829352a"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reviews/criterion/history/criterion_review_before_plus_correction.md",
+      "bytes": 19942,
+      "git_blob_sha": "c6f5aae2a9e965c330c521ec20648b3d556bbce7",
+      "sha256": "60e23f9cfbe2b361ffa0802f59e5a6a899472c87470e27b4a7bd6e0a48c26810"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reviews/criterion/history/criterion_review_receipt_before_plus_correction.json",
+      "bytes": 6335,
+      "git_blob_sha": "89947cf270e81974c990f0c0c45900f052078905",
+      "sha256": "dcc8ab2b9fc0f9408e4a71bf64e7f8b64e8e46ab2623015af9bf58c9bf77fad1"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reviews/criterion/independent_supplier_accounting_checks.json",
+      "bytes": 3614,
+      "git_blob_sha": "3212a64d9a64b5080dc12e191199b74c27a10b30",
+      "sha256": "240ac4baab83f497deb23044d9bee62dda227d720f00a7da2b423546c09e6085"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reviews/fractional/distinct_fractional_inverse_review.md",
+      "bytes": 12517,
+      "git_blob_sha": "098f879b4b9e009ffbfcb97293b4f5f2a6cc16f4",
+      "sha256": "95253245f756dba922c364e48766eef91436176d89726bd56097a60da0e0cd8d"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reviews/fractional/distinct_fractional_inverse_review_receipt.json",
+      "bytes": 5797,
+      "git_blob_sha": "12c0a69562217056ee854805fedaa8411a650c2e",
+      "sha256": "42a06f5c042ac461ed94ffba0af5b15708e559fba3f89fbd285e60fbbb3c07f1"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reviews/fractional/frozen_fractional_inverse_provenance_checks.json",
+      "bytes": 3579,
+      "git_blob_sha": "8f992f37cfc314ec612767f5bb66e8cc8fc69c68",
+      "sha256": "8b4c612a1ef42164aa42dbf70865c89b37a4812e544c237e114addbe025c03a8"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reviews/fractional/independent_fractional_inverse_checks.json",
+      "bytes": 1137,
+      "git_blob_sha": "3f1a55a565a7ca53112d6f2ddcc66d783e77b3c1",
+      "sha256": "b6806a5e73b7ce8bbaaf991be514ccb8dd897c45f1b2fc1f193a57cef365ee07"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reviews/fractional/independent_fractional_inverse_checks.py",
+      "bytes": 5586,
+      "git_blob_sha": "4d7daa0f8f0294915ec54e9ffdf3f851fe3d332e",
+      "sha256": "5b547356540dbe8d6b5205dafc982a8f1ae0397ca5b7d5b181728114f8a3bcf1"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reviews/fractional/replayed_fractional_inverse_checks.json",
+      "bytes": 3299,
+      "git_blob_sha": "9b7b29449aea9c7f5dfa533b6d01154bf1206837",
+      "sha256": "a1c3f029daf37d4256f12fe5937314844e53e4e46d46e3f9a525757430d2ee4f"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reviews/logarithmic/complete_current_logarithmic_volume_distinct_review.md",
+      "bytes": 8295,
+      "git_blob_sha": "e9459358b423d5eec4ba731452a2d149233cf743",
+      "sha256": "d40bbdbe9a9e34e01d948a369092e6003ca2e84d10881876c4b1f36e302469ba"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reviews/logarithmic/complete_current_logarithmic_volume_review_receipt.json",
+      "bytes": 4500,
+      "git_blob_sha": "b4d70b7c5610a7fd864687757ca482937318f465",
+      "sha256": "8c7a07c9cea6224e75f97da9b639044ee4ed035c4535ddb1ff4d39ffd3cb8a3d"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reviews/logarithmic/independent_replay.json",
+      "bytes": 2128,
+      "git_blob_sha": "c5eb6c1516068756a34de35dfc98508dfe5ad143",
+      "sha256": "0f801e9c04ae0804e3bb0727fd04f359c6c69abcb2debd22a0df44b1b07fe026"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reviews/normalization/distinct_actual_current_normalization_review.md",
+      "bytes": 18340,
+      "git_blob_sha": "c093c876dca0a4258acc62913e56474b0a61c10b",
+      "sha256": "26b50c1935fe663219c6b9284acb8bbc2bfe4b0fe7e3914dbbfdd23f850c2e13"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reviews/normalization/distinct_actual_current_normalization_review_receipt.json",
+      "bytes": 12607,
+      "git_blob_sha": "d6d0e18e63d3939d635aef15901df815f5eccd4a",
+      "sha256": "8bbe8a7b61a69368be2ba06a9a6a7ff90270c8c0a8db2f6e57778a2dea212f0d"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reviews/normalization/frozen_anchor_and_upper_provenance_checks.json",
+      "bytes": 10107,
+      "git_blob_sha": "4893bad66a8bfeaeb4382cb3727ae118ea18922a",
+      "sha256": "05daa75e078c341e46cc564312a2208cea22e3c3d44ae4ca59d8dd5311787eae"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reviews/normalization/frozen_full_chain_provenance_checks.json",
+      "bytes": 5660,
+      "git_blob_sha": "7abbc1ab89c6a0ef7cda1ba5adaeb25c15103da0",
+      "sha256": "e75c3ea8b483407e523ff31eb082597a3a7d2998334f09fd535d8a7cc1a99bf7"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reviews/normalization/independent_actual_current_chain_checks.json",
+      "bytes": 816,
+      "git_blob_sha": "2767b1418f3f59ce6f9e3594857ac82d4229e94b",
+      "sha256": "cfc263d53196996ba858dc9e69d64369e9084564d8c411524971cad9dc348238"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reviews/normalization/independent_actual_current_chain_checks.py",
+      "bytes": 6603,
+      "git_blob_sha": "8d1e9eaf11e2bc7fa80436a9079d01e7162ff9c1",
+      "sha256": "96de82ad84bf77cb6018ae2d73010f522d5a65f7a01ef6d740364e50732f1db7"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reviews/normalization/preliminary_anchor_scrutiny.md",
+      "bytes": 8002,
+      "git_blob_sha": "2b5fcef0cbfdc89110ea838d2efcd01787f49902",
+      "sha256": "522630b7379910522e0630b03d2410a71b72472b2448890dd810115bed552c34"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reviews/normalization/replayed_actual_current_normalization_checks.json",
+      "bytes": 1574,
+      "git_blob_sha": "750dfd56ebd146b8972f7b03841b298c8f877952",
+      "sha256": "497e14e31268471963de7272855e19e7927b5947e4e33f174a6047edd1abf7f2"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reviews/normalization/replayed_corrected_electric_anchor_checks.json",
+      "bytes": 2421,
+      "git_blob_sha": "996e61f7a6e322e78590eb138a4a0b923b676f0f",
+      "sha256": "0e1df77866e15ec2056f9d8b3607d6016d3fc1dfcccc5bcaf05419264c500dcf"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reviews/normalization/replayed_smoothing_upper_checks.json",
+      "bytes": 3462,
+      "git_blob_sha": "0d152e5a7fd98358f52a97243866fc1b49329875",
+      "sha256": "78f6d1d6562f227330921ec1521a95ae1fa911cb61fb97b3d397f010f387ff0f"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reviews/reference/distinct_reference_sign_review.md",
+      "bytes": 9750,
+      "git_blob_sha": "be8fd116c8bdb4e0c0f00c8b055f3db460b0f988",
+      "sha256": "692f28a9b2ae5bff200e47b661f70b49de06ff3bfb17da2cc8dcd24fdaee9dbb"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reviews/reference/distinct_reference_sign_review_receipt.json",
+      "bytes": 5479,
+      "git_blob_sha": "e04cbd2cacf74baed8120d0e9e631a489b83cc2d",
+      "sha256": "20e08a91dfc6f130637b0cc0073773a87209af3bbde7c4630c48e060af9704bf"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reviews/reference/guard_and_source_checks.json",
+      "bytes": 494,
+      "git_blob_sha": "253e6f20c913ef4c8ff581689e691799a4bd6f05",
+      "sha256": "a9f89f31b95a4c7de666389db77a7d24add7a0136b3881fee13b9aab7de257f9"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reviews/reference/independent_n36_replay.json",
+      "bytes": 434156,
+      "git_blob_sha": "d37bd8421ac4522e8326cc0b44f5dff18fa2d4ca",
+      "sha256": "26a098bea05751c59e0fe44763f327b71f1ef710fbb4d318b707249e1f48780f"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reviews/reference/independent_n36_replay.log",
+      "bytes": 44392,
+      "git_blob_sha": "2bb5143eb4a960c452e4e2d6587b4c7081e95f61",
+      "sha256": "abbe4ff948601e5213a422fb3d253e3befadf33e5e7c6237c2419c69d44df024"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reviews/reference/independent_reference_algebra.py",
+      "bytes": 6167,
+      "git_blob_sha": "bdf3cecc3b6cd099e49497ae24d8fb06a9373dd4",
+      "sha256": "6bf8ece344901bcebca6d58f2285e38cb64d97b0585d1a4f71a4ce9173374490"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reviews/reference/independent_reference_algebra_checks.json",
+      "bytes": 846,
+      "git_blob_sha": "6338c6702d96456f437949e61db733cab2e3f584",
+      "sha256": "f27d443135b35f74ea8995089a486edb51d5578f6772c22bf686771bd4fb1db2"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/reviews/reference/replayed_certify_complete_n36_reference.py",
+      "bytes": 8277,
+      "git_blob_sha": "7e23727a15afc20d0ef6a3c18d69a33fbb6fc385",
+      "sha256": "62cd1b12e8e423c89031067b7febc6fe06610f5dfb300fe0eec52d090f3cf887"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/smoothing/WORK_PACKET.md",
+      "bytes": 2727,
+      "git_blob_sha": "32719c77e93c71031a174b67b7006d4c024fe7e1",
+      "sha256": "7540dfa4371e0ee7aa43f48b8484a5a92822e9fa2ad61d51ed5d53a7d80efa15"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/smoothing/complete_current_smoothing_upper_bounds.md",
+      "bytes": 19591,
+      "git_blob_sha": "7e96fc031934fcab74c0d08e01a693e6dae274a2",
+      "sha256": "5849844826abe50814a943b1603db9078ae5a88cf19fc1e0c36df0aa72b2dc68"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/smoothing/first_verifier_failure.json",
+      "bytes": 482,
+      "git_blob_sha": "6db2802c2a7b29a33514b6345ff7e23b361d5604",
+      "sha256": "cbeedb055e9c419a0d5184179d180a2f697784c003c1b3ad60e85b40e725c92c"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/smoothing/smoothing_upper_author_receipt.json",
+      "bytes": 2808,
+      "git_blob_sha": "c07a505b4603df8f83efd6d0c68d2baa405535c1",
+      "sha256": "68c038d24dd99ed388967eb433ef7f40b2add55eae4b365359e3a28814c87a26"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/smoothing/smoothing_upper_checks.json",
+      "bytes": 3462,
+      "git_blob_sha": "0d152e5a7fd98358f52a97243866fc1b49329875",
+      "sha256": "78f6d1d6562f227330921ec1521a95ae1fa911cb61fb97b3d397f010f387ff0f"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/smoothing/source_registry.json",
+      "bytes": 2304,
+      "git_blob_sha": "12722e99c6df46920c45f6bdbc666bcc1f7b3748",
+      "sha256": "41e8e6217c2343c824f490ad3395623360d65d00c0a19f52722243b93d304970"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/smoothing/verify_complete_current_smoothing_upper_bounds.py",
+      "bytes": 9233,
+      "git_blob_sha": "7accefab98dfe0babbd0f6e239857c546be2cf20",
+      "sha256": "eac2fe7d119d70db0edff7ad426bf0273e3af969567bda46c87ebd523a6a7dce"
+    }
+  ],
+  "hash_convention": "This manifest cannot include its own hash. The later distinct science-preservation report binds this manifest and is excluded to avoid circular hashes. Existing-file change in this phase is solely the appended AGENT-DISCUSSION entry; the canonical scoring inputs remain unchanged.",
+  "criterion_review_transcription_correction": "One missing plus sign in the review display was corrected by its author; prior report/receipt and the exact one-byte correction record are preserved. The mathematical proof, proposal and award did not change."
+}

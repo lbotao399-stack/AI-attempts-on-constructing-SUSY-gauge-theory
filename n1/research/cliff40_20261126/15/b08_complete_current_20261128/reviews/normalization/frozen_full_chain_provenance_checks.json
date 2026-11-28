@@ -1,0 +1,130 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/full_differential_4050",
+  "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "input_tree": "b35ef6f10718326a06236506beaf14146032525e",
+  "root_source_tree_checks": [
+    {
+      "path": "susy-live/n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/source_transfer_theorem.md",
+      "bytes": 23939,
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+      "git_blob_sha": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "passed": true,
+      "matches_complete_input_tree": true
+    },
+    {
+      "path": "susy-live/n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/thermal_response.md",
+      "bytes": 8683,
+      "sha256": "698530ada155de378f8d253223a01626a196038f6cdda30c37fde86f7c2e4e31",
+      "git_blob_sha": "23fdfe029212e1ea07a638a82aeb67a2a63dc7e4",
+      "passed": true,
+      "matches_complete_input_tree": true
+    },
+    {
+      "path": "susy-live/n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/physical_current_discrete_wronskian.md",
+      "bytes": 17900,
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528",
+      "git_blob_sha": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+      "passed": true,
+      "matches_complete_input_tree": true
+    },
+    {
+      "path": "susy-live/n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/acceptance/complete_temporal_clover_commutator.md",
+      "bytes": 18900,
+      "sha256": "4b61ddcd7a98ea43388e5ecac9d01a8d222108b1f224cfbb23d4297bdfc45fb9",
+      "git_blob_sha": "09eee1a790650358b7e953f08e343f08bb44705a",
+      "passed": true,
+      "matches_complete_input_tree": true
+    },
+    {
+      "path": "susy-live/n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/weighted_wilson_source_transport.md",
+      "bytes": 26700,
+      "sha256": "431675e366fa36bee3a6ba0686e9388f0a81b6299e4a97d336c18e9901c5996d",
+      "git_blob_sha": "66532be1a93014eeb3805b2d0c54c19e3c024e89",
+      "passed": true,
+      "matches_complete_input_tree": true
+    },
+    {
+      "path": "susy-live/n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/current_and_ward.md",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "git_blob_sha": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "passed": true,
+      "matches_complete_input_tree": true
+    },
+    {
+      "path": "susy-live/n1/research/cliff40_20261126/15/b08_relative_transport_20261128/plaquette_control/sources/all_slab_majorana_transfer.md",
+      "bytes": 17998,
+      "sha256": "f8501a10badae173cfc3708bfc841ac4042108e7fca0bc33caf35f2a36cd6656",
+      "git_blob_sha": "e43f6139774cd87ca54f764fa8f9705667c8726c",
+      "passed": true,
+      "matches_complete_input_tree": true
+    }
+  ],
+  "root_frozen_concurrent_checks": [
+    {
+      "path": "target4050-differential/complete_current_logarithmic_volume_cancellation.md",
+      "bytes": 12689,
+      "sha256": "bb1c39aff8716c89571c699bc99e2491a879f15476b393adddc169042285423e",
+      "git_blob_sha": "7650a77d0d2774c2f840c1312ae7e6e48d88a436",
+      "passed": true
+    },
+    {
+      "path": "target4050-admissibility/fractional_inverse_spatial_density.md",
+      "bytes": 22436,
+      "sha256": "b1871ac16f38949eb5723f417b78c156ea87cbff859642044b913c1fd8b0e1c7",
+      "git_blob_sha": "938dab3fe4574e3520a587160621ff5aa5eeb33b",
+      "passed": true
+    },
+    {
+      "path": "target4050-sign/anchor_attempt/complete_electric_commutator_anchor.md",
+      "bytes": 25170,
+      "sha256": "be3e8cf6eb276bfb83ce9e00784e1b99f8d5030a6ecb610ab84842a36445f1a4",
+      "git_blob_sha": "5b013f1017b0f2960e0758a0222da8b881785814",
+      "passed": true
+    },
+    {
+      "path": "target4050-admissibility/upper_bounds/complete_current_smoothing_upper_bounds.md",
+      "bytes": 19591,
+      "sha256": "5849844826abe50814a943b1603db9078ae5a88cf19fc1e0c36df0aa72b2dc68",
+      "git_blob_sha": "7e96fc031934fcab74c0d08e01a693e6dae274a2",
+      "passed": true
+    }
+  ],
+  "root_author_receipt_checks": [
+    {
+      "path": "target4050-propagation/actual_current_logarithmic_normalization.md",
+      "bytes": 22260,
+      "sha256": "1fec807efe643cbd79644f564f2e6354aa1089f536d3b9082c19aa7e597f38cc",
+      "git_blob_sha": "6ddfebdf8bf9503cf610cc08bca8af00546bdbca",
+      "passed": true
+    },
+    {
+      "path": "target4050-propagation/verify_actual_current_normalization.py",
+      "bytes": 7897,
+      "sha256": "2fbe33b747645ac294b73f823b16574ba537dde408dd3d140761c5e52b27ad3f",
+      "git_blob_sha": "77c67274a6c6c5c6ea6dd5dcc2d0a5e42d9c26c1",
+      "passed": true
+    },
+    {
+      "path": "target4050-propagation/actual_current_normalization_checks.json",
+      "bytes": 1574,
+      "sha256": "497e14e31268471963de7272855e19e7927b5947e4e33f174a6047edd1abf7f2",
+      "git_blob_sha": "750dfd56ebd146b8972f7b03841b298c8f877952",
+      "passed": true
+    },
+    {
+      "path": "target4050-propagation/source_registry.json",
+      "bytes": 4261,
+      "sha256": "c8dd5516351a3b6424d420424c6e1bae680d4cac30340c63468b24e2ecdd8455",
+      "git_blob_sha": "4fb9c6af204ecfe373f35e1a83dcbef1ffe5f984",
+      "passed": true
+    }
+  ],
+  "root_replay_identical_to_author_output": true,
+  "rejected_mixed_frame_history_matches_pre_correction_proof_and_verifier": true,
+  "root_SU2_test_evaluations": 512,
+  "root_distinct_SU2_input_pairs": 32,
+  "unique_pinned_source_paths_across_three_new_theorems": 10,
+  "all_passed": true,
+  "additional_primary_groups": 0
+}

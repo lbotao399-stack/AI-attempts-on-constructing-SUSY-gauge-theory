@@ -1,0 +1,1183 @@
+{
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/physical_sign_4050",
+  "human_operator": "Li Botao",
+  "scope": "Read-only concurrent-tree and additive discussion preservation; no mathematical review",
+  "original_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "original_tree": "b35ef6f10718326a06236506beaf14146032525e",
+  "concurrent_commit": "899195dfc5db0604bcdcc30679b64127c5f8117d",
+  "concurrent_tree": "2592bd435122486c55cc6926c515d28c5814c96e",
+  "original_tree_blob_count": 2911,
+  "concurrent_tree_blob_count": 2979,
+  "removed_original_paths": [],
+  "changed_original_paths": [
+    "AGENT-DISCUSSION.md"
+  ],
+  "concurrent_added_files": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4456d8d3f7dc9c3d18a6123693523200f6119c0d",
+      "size": 11167,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/4456d8d3f7dc9c3d18a6123693523200f6119c0d"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/WORK_PACKET.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "56772c34a6ef56d4e223cf4da313f0c2638c4458",
+      "size": 2954,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/56772c34a6ef56d4e223cf4da313f0c2638c4458"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/acceptance/adjoint_score_independent_review.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7418dee4b222d3680554662e53ea66515568ba9f",
+      "size": 4785,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/7418dee4b222d3680554662e53ea66515568ba9f"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/acceptance/assembly_scope_review.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6c5f4e9874f8c6a6c29959049eb552d8d14d31e5",
+      "size": 3935,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/6c5f4e9874f8c6a6c29959049eb552d8d14d31e5"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/acceptance/complete_current_curvature_bound.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "992aff2b46fa6fc21fe24a4ee9383dfa26ccfc4e",
+      "size": 9664,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/992aff2b46fa6fc21fe24a4ee9383dfa26ccfc4e"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/acceptance/complete_short_time_source_energy.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fbea4155023822d18473c85aa9eca8b96f1c7a52",
+      "size": 9195,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/fbea4155023822d18473c85aa9eca8b96f1c7a52"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/acceptance/complete_short_time_supplier_independent_review.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d104a366adb558abc77d70390da09ce28893883c",
+      "size": 3100,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/d104a366adb558abc77d70390da09ce28893883c"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/acceptance/complete_short_time_supplier_independent_review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "888487d4bdcab3ebccae6593e495aded56d94976",
+      "size": 8547,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/888487d4bdcab3ebccae6593e495aded56d94976"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/acceptance/complete_unpadded_source_energy.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "47e722dad64937daeee5eb2ed31ab0a076bca24a",
+      "size": 5823,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/47e722dad64937daeee5eb2ed31ab0a076bca24a"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/acceptance/consistency_replay.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "19abbb2e3e82a8b349767249e9e038e54c57dbdd",
+      "size": 2224,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/19abbb2e3e82a8b349767249e9e038e54c57dbdd"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/acceptance/consistency_source_pins.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8568e1f69dd87b098bbdfeec9c054806b2939944",
+      "size": 10194,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/8568e1f69dd87b098bbdfeec9c054806b2939944"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/acceptance/curvature_author_receipt.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "20781236d6abf67548de9974d6b4c2da65f2c809",
+      "size": 2561,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/20781236d6abf67548de9974d6b4c2da65f2c809"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/acceptance/final_acceptance_audit.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5d332f2bd4637ee5a704daab511269bd105a8a86",
+      "size": 16013,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/5d332f2bd4637ee5a704daab511269bd105a8a86"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/acceptance/final_acceptance_audit_receipt.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e890afa43e63bdaa4879cca50338cc4612f9e9db",
+      "size": 11538,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/e890afa43e63bdaa4879cca50338cc4612f9e9db"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/acceptance/local_haar_transport_independent_review.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0f53384be8a0b1e6c7a3f524473911b46db632f5",
+      "size": 1938,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/0f53384be8a0b1e6c7a3f524473911b46db632f5"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/acceptance/local_haar_transport_independent_review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "55433a7dda2e22b1c1b97e93b5a5f3cac2a71702",
+      "size": 7424,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/55433a7dda2e22b1c1b97e93b5a5f3cac2a71702"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/acceptance/readout_independent_review.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "df548e1f7d4e19ea5ebb21b34065dadc66f6589e",
+      "size": 3720,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/df548e1f7d4e19ea5ebb21b34065dadc66f6589e"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/acceptance/short_time_source_author_receipt.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb67f4ab93930e70347e2d76028808f48e65f178",
+      "size": 1304,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/bb67f4ab93930e70347e2d76028808f48e65f178"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/acceptance/short_time_source_registry.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e865f66c031886c3bc83af1e757dd7301801b3cb",
+      "size": 1661,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/e865f66c031886c3bc83af1e757dd7301801b3cb"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/acceptance/unchanged_gate_source_pins.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8207ee4caa3d3338406f9b7f3004476cf3deb7c1",
+      "size": 1817,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/8207ee4caa3d3338406f9b7f3004476cf3deb7c1"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/acceptance/unpadded_source_author_receipt.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "98f74bd5f99a576e436544c579dae7f8b9a232a0",
+      "size": 920,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/98f74bd5f99a576e436544c579dae7f8b9a232a0"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/complete_current_transport_limit.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3df23392760934406eace2455ef9a9f364cc95c5",
+      "size": 7780,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/3df23392760934406eace2455ef9a9f364cc95c5"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/coordinator_analytic_reviews.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ea83a6b854fa0a4effd19065e7df318b18d7a9ab",
+      "size": 4722,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/ea83a6b854fa0a4effd19065e7df318b18d7a9ab"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/additive_sources/complete_color_traced_remainder.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "82d971e5d800ed2eab2121ef6b3b9adf6c194d92",
+      "size": 8183,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/82d971e5d800ed2eab2121ef6b3b9adf6c194d92"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/additive_sources/complete_current_short_time_lower_bound.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4512df67272327851a26cf643faaedea4158a4e0",
+      "size": 17496,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/4512df67272327851a26cf643faaedea4158a4e0"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/additive_sources/complete_unpadded_source_energy.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "47e722dad64937daeee5eb2ed31ab0a076bca24a",
+      "size": 5823,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/47e722dad64937daeee5eb2ed31ab0a076bca24a"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/additive_sources/local_haar_current_transport.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "820f674de16035775130b823a60c11758a490cfb",
+      "size": 18285,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/820f674de16035775130b823a60c11758a490cfb"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/adjoint_score_author_receipt.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2494298b7efafee0b868111263c521d884f3caf0",
+      "size": 5441,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/2494298b7efafee0b868111263c521d884f3caf0"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/author_receipt.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b1f98c2e3d0cb9f61bd97ed78a9e6fdb6b7bdcd",
+      "size": 3211,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/1b1f98c2e3d0cb9f61bd97ed78a9e6fdb6b7bdcd"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/bilinear_source_registry.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "68cc7e5a9c84c2eaa664b5cfa7785e2c33380816",
+      "size": 2180,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/68cc7e5a9c84c2eaa664b5cfa7785e2c33380816"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/complete_adjoint_bilinear_and_score.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ed2f6fe864bbe0926cdd6a2c53373b87c7237e7",
+      "size": 21607,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/3ed2f6fe864bbe0926cdd6a2c53373b87c7237e7"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/complete_adjoint_bilinear_and_score_certificate.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f8a8bd7eea0625144a422ebe8d3f70db86dc8293",
+      "size": 2990,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/f8a8bd7eea0625144a422ebe8d3f70db86dc8293"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/curvature_independent_review.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e7801beaae9a5b0e4b5e5c8e889db7a92d041013",
+      "size": 3019,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/e7801beaae9a5b0e4b5e5c8e889db7a92d041013"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/curvature_only_wilson_independent_review.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c174c20086ac0dc0736878f589fcda699193941e",
+      "size": 2269,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/c174c20086ac0dc0736878f589fcda699193941e"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/curvature_only_wilson_independent_review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "398981581ddc29c0386e0a3575b0aa6d6e551d91",
+      "size": 4408,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/398981581ddc29c0386e0a3575b0aa6d6e551d91"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/local_haar_current_transport.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "820f674de16035775130b823a60c11758a490cfb",
+      "size": 18285,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/820f674de16035775130b823a60c11758a490cfb"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/local_haar_current_transport_certificate.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4c3c45a4a0b646b0fd1f6322eb7356e5604f6835",
+      "size": 2817,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/4c3c45a4a0b646b0fd1f6322eb7356e5604f6835"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/source_registry.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c6c8f0fc7b937e645d5ca6dc39fc852ea2cd1b7c",
+      "size": 5265,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/c6c8f0fc7b937e645d5ca6dc39fc852ea2cd1b7c"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/sources/concurrent_complete_fermion_connection_bound.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b7e7c968cc452a532f16d1cd9d17a63f1cb0ea88",
+      "size": 16391,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/b7e7c968cc452a532f16d1cd9d17a63f1cb0ea88"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/sources/concurrent_complete_temporal_clover_commutator.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "09eee1a790650358b7e953f08e343f08bb44705a",
+      "size": 18900,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/09eee1a790650358b7e953f08e343f08bb44705a"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/sources/physical_current_discrete_wronskian.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+      "size": 17900,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/fea56c07aefea11f69174a4652f3d9c40f340e37"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/sources/polynomial_full_current_response.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "30eacc3a0a63b289689f6081e673376358205ea8",
+      "size": 25730,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/30eacc3a0a63b289689f6081e673376358205ea8"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/sources/source_transfer_theorem.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "size": 23939,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/75324f1cb1179284b54652d2eb2dc8f16e2087a5"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/sources/thermal_response.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "23fdfe029212e1ea07a638a82aeb67a2a63dc7e4",
+      "size": 8683,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/23fdfe029212e1ea07a638a82aeb67a2a63dc7e4"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/sources/weighted_wilson_source_transport.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "66532be1a93014eeb3805b2d0c54c19e3c024e89",
+      "size": 26700,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/66532be1a93014eeb3805b2d0c54c19e3c024e89"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/unpadded_source_energy_independent_review.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c6fea285f7f94212f8bbe346b4d5e3c0802ae4fb",
+      "size": 2412,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/c6fea285f7f94212f8bbe346b4d5e3c0802ae4fb"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/verify_complete_adjoint_bilinear_and_score.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f41d32deee721a3a1219df2269151df14a197c59",
+      "size": 11680,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/f41d32deee721a3a1219df2269151df14a197c59"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/verify_local_haar_current_transport.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2bfd92a3f099b018d52b3cb697860dc4d793323d",
+      "size": 11505,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/2bfd92a3f099b018d52b3cb697860dc4d793323d"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/integrated/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "470e61847621c7f5861181bde57ce05eb5dd91b5",
+      "size": 1757,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/470e61847621c7f5861181bde57ce05eb5dd91b5"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/integrated/author_receipt.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ba134084848b9687873493b1dd03bb0e39dd5fc9",
+      "size": 1731,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/ba134084848b9687873493b1dd03bb0e39dd5fc9"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/integrated/complete_current_short_time_bound_checks.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b5a78c7db40d691b72700be100fccdb848fe0340",
+      "size": 3872,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/b5a78c7db40d691b72700be100fccdb848fe0340"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/integrated/complete_current_short_time_lower_bound.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4512df67272327851a26cf643faaedea4158a4e0",
+      "size": 17496,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/4512df67272327851a26cf643faaedea4158a4e0"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/integrated/curvature_only_wilson_obstruction.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "93682fd3e7ffeb9dc6e74fc49f7f1f8f86d73537",
+      "size": 6917,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/93682fd3e7ffeb9dc6e74fc49f7f1f8f86d73537"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/integrated/independent_curvature_adjoint_review.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9add85cc924cee1b9d04bde3aa6d60e414ddadc9",
+      "size": 3461,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/9add85cc924cee1b9d04bde3aa6d60e414ddadc9"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/integrated/source_registry.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0a455a2651d8509a52512a6c212d4f980f626b7e",
+      "size": 4329,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/0a455a2651d8509a52512a6c212d4f980f626b7e"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/integrated/sources/current_and_ward.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "size": 17273,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/05529a8a27a14f7d99d927dc5f1daac5a51e85f5"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/integrated/sources/full_physical_chi_faithfulness.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ee95a1b141c71ea87b3517a13e53c56088ebb60c",
+      "size": 16185,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/ee95a1b141c71ea87b3517a13e53c56088ebb60c"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/integrated/sources/source_transfer_theorem.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "size": 23939,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/75324f1cb1179284b54652d2eb2dc8f16e2087a5"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/integrated/sources/thermal_response.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "23fdfe029212e1ea07a638a82aeb67a2a63dc7e4",
+      "size": 8683,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/23fdfe029212e1ea07a638a82aeb67a2a63dc7e4"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/integrated/sources/verify_strict_physical_wronskian.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b369c2364327d5f9b1690c237849fe8b4ab53cc7",
+      "size": 15284,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/b369c2364327d5f9b1690c237849fe8b4ab53cc7"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/integrated/sources/weighted_wilson_source_transport.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "66532be1a93014eeb3805b2d0c54c19e3c024e89",
+      "size": 26700,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/66532be1a93014eeb3805b2d0c54c19e3c024e89"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/integrated/verify_complete_current_short_time_bound.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fd501bc03bb32a4e91f49ce4e53155f03c6ea5d8",
+      "size": 16165,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/fd501bc03bb32a4e91f49ce4e53155f03c6ea5d8"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/readout/author_receipt.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8efe5d2562aaa25d85d5ac71cf407fc723216e04",
+      "size": 1324,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/8efe5d2562aaa25d85d5ac71cf407fc723216e04"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/readout/complete_readout_determinant_bound.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a80a2b123ffd3bad5b0f79e902e9b9800753f52b",
+      "size": 6956,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/a80a2b123ffd3bad5b0f79e902e9b9800753f52b"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/readout/complete_readout_determinant_checks.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5aec1582803ed67397d7de24e20938321dee63a1",
+      "size": 1034,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/5aec1582803ed67397d7de24e20938321dee63a1"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/readout/source_registry.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5cf8661457a07ab6fa83ff372cd18ba08c61a36e",
+      "size": 2844,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/5cf8661457a07ab6fa83ff372cd18ba08c61a36e"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/readout/verify_complete_readout_determinant.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7001635411cda3998a4896e1690955d2a415dc1e",
+      "size": 7153,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/7001635411cda3998a4896e1690955d2a415dc1e"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/verification_manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b627ffe974ca7d9d8e7146dafdaeb916a6af0ed9",
+      "size": 21705,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/b627ffe974ca7d9d8e7146dafdaeb916a6af0ed9"
+    }
+  ],
+  "materialized_concurrent_sources_verified": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/README.md",
+      "bytes": 11167,
+      "sha256": "41f9a1b74d0728a9938bc92862e375bdf5ad125332ea18d120a3b684b48df3c5",
+      "git_blob_sha": "4456d8d3f7dc9c3d18a6123693523200f6119c0d"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/acceptance/complete_current_curvature_bound.md",
+      "bytes": 9664,
+      "sha256": "fd2e911fe5148d70285d83f9d536cb1718bcebe2787b9ff4998c6a7411149fe4",
+      "git_blob_sha": "992aff2b46fa6fc21fe24a4ee9383dfa26ccfc4e"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/acceptance/final_acceptance_audit.md",
+      "bytes": 16013,
+      "sha256": "ae9bf5e869c7c268a93cac6631c9bd53d1d558d2e175d9c67dff72e41a984ad5",
+      "git_blob_sha": "5d332f2bd4637ee5a704daab511269bd105a8a86"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/complete_current_transport_limit.md",
+      "bytes": 7780,
+      "sha256": "1a64d3f45b5a6dc43dcd849d8a3cbaca5693a6b6fa06dab8f3b9bf47097bf289",
+      "git_blob_sha": "3df23392760934406eace2455ef9a9f364cc95c5"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/complete_adjoint_bilinear_and_score.md",
+      "bytes": 21607,
+      "sha256": "9f023ec3fdf721876e3634f00f7443f1390bb7ff453d1df3f03530e75fce6b81",
+      "git_blob_sha": "3ed2f6fe864bbe0926cdd6a2c53373b87c7237e7"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/local_haar_current_transport.md",
+      "bytes": 18285,
+      "sha256": "50105e8004662e81ce08fc589672b4caa4a6a631265adea99ba327c8f105c490",
+      "git_blob_sha": "820f674de16035775130b823a60c11758a490cfb"
+    }
+  ],
+  "other_concurrent_files_retained_by_complete_tree_not_reread": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/WORK_PACKET.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "56772c34a6ef56d4e223cf4da313f0c2638c4458",
+      "size": 2954,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/56772c34a6ef56d4e223cf4da313f0c2638c4458"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/acceptance/adjoint_score_independent_review.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7418dee4b222d3680554662e53ea66515568ba9f",
+      "size": 4785,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/7418dee4b222d3680554662e53ea66515568ba9f"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/acceptance/assembly_scope_review.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6c5f4e9874f8c6a6c29959049eb552d8d14d31e5",
+      "size": 3935,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/6c5f4e9874f8c6a6c29959049eb552d8d14d31e5"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/acceptance/complete_short_time_source_energy.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fbea4155023822d18473c85aa9eca8b96f1c7a52",
+      "size": 9195,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/fbea4155023822d18473c85aa9eca8b96f1c7a52"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/acceptance/complete_short_time_supplier_independent_review.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d104a366adb558abc77d70390da09ce28893883c",
+      "size": 3100,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/d104a366adb558abc77d70390da09ce28893883c"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/acceptance/complete_short_time_supplier_independent_review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "888487d4bdcab3ebccae6593e495aded56d94976",
+      "size": 8547,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/888487d4bdcab3ebccae6593e495aded56d94976"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/acceptance/complete_unpadded_source_energy.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "47e722dad64937daeee5eb2ed31ab0a076bca24a",
+      "size": 5823,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/47e722dad64937daeee5eb2ed31ab0a076bca24a"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/acceptance/consistency_replay.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "19abbb2e3e82a8b349767249e9e038e54c57dbdd",
+      "size": 2224,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/19abbb2e3e82a8b349767249e9e038e54c57dbdd"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/acceptance/consistency_source_pins.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8568e1f69dd87b098bbdfeec9c054806b2939944",
+      "size": 10194,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/8568e1f69dd87b098bbdfeec9c054806b2939944"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/acceptance/curvature_author_receipt.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "20781236d6abf67548de9974d6b4c2da65f2c809",
+      "size": 2561,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/20781236d6abf67548de9974d6b4c2da65f2c809"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/acceptance/final_acceptance_audit_receipt.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e890afa43e63bdaa4879cca50338cc4612f9e9db",
+      "size": 11538,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/e890afa43e63bdaa4879cca50338cc4612f9e9db"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/acceptance/local_haar_transport_independent_review.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0f53384be8a0b1e6c7a3f524473911b46db632f5",
+      "size": 1938,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/0f53384be8a0b1e6c7a3f524473911b46db632f5"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/acceptance/local_haar_transport_independent_review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "55433a7dda2e22b1c1b97e93b5a5f3cac2a71702",
+      "size": 7424,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/55433a7dda2e22b1c1b97e93b5a5f3cac2a71702"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/acceptance/readout_independent_review.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "df548e1f7d4e19ea5ebb21b34065dadc66f6589e",
+      "size": 3720,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/df548e1f7d4e19ea5ebb21b34065dadc66f6589e"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/acceptance/short_time_source_author_receipt.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb67f4ab93930e70347e2d76028808f48e65f178",
+      "size": 1304,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/bb67f4ab93930e70347e2d76028808f48e65f178"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/acceptance/short_time_source_registry.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e865f66c031886c3bc83af1e757dd7301801b3cb",
+      "size": 1661,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/e865f66c031886c3bc83af1e757dd7301801b3cb"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/acceptance/unchanged_gate_source_pins.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8207ee4caa3d3338406f9b7f3004476cf3deb7c1",
+      "size": 1817,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/8207ee4caa3d3338406f9b7f3004476cf3deb7c1"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/acceptance/unpadded_source_author_receipt.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "98f74bd5f99a576e436544c579dae7f8b9a232a0",
+      "size": 920,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/98f74bd5f99a576e436544c579dae7f8b9a232a0"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/coordinator_analytic_reviews.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ea83a6b854fa0a4effd19065e7df318b18d7a9ab",
+      "size": 4722,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/ea83a6b854fa0a4effd19065e7df318b18d7a9ab"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/additive_sources/complete_color_traced_remainder.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "82d971e5d800ed2eab2121ef6b3b9adf6c194d92",
+      "size": 8183,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/82d971e5d800ed2eab2121ef6b3b9adf6c194d92"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/additive_sources/complete_current_short_time_lower_bound.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4512df67272327851a26cf643faaedea4158a4e0",
+      "size": 17496,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/4512df67272327851a26cf643faaedea4158a4e0"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/additive_sources/complete_unpadded_source_energy.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "47e722dad64937daeee5eb2ed31ab0a076bca24a",
+      "size": 5823,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/47e722dad64937daeee5eb2ed31ab0a076bca24a"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/additive_sources/local_haar_current_transport.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "820f674de16035775130b823a60c11758a490cfb",
+      "size": 18285,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/820f674de16035775130b823a60c11758a490cfb"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/adjoint_score_author_receipt.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2494298b7efafee0b868111263c521d884f3caf0",
+      "size": 5441,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/2494298b7efafee0b868111263c521d884f3caf0"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/author_receipt.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b1f98c2e3d0cb9f61bd97ed78a9e6fdb6b7bdcd",
+      "size": 3211,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/1b1f98c2e3d0cb9f61bd97ed78a9e6fdb6b7bdcd"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/bilinear_source_registry.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "68cc7e5a9c84c2eaa664b5cfa7785e2c33380816",
+      "size": 2180,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/68cc7e5a9c84c2eaa664b5cfa7785e2c33380816"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/complete_adjoint_bilinear_and_score_certificate.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f8a8bd7eea0625144a422ebe8d3f70db86dc8293",
+      "size": 2990,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/f8a8bd7eea0625144a422ebe8d3f70db86dc8293"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/curvature_independent_review.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e7801beaae9a5b0e4b5e5c8e889db7a92d041013",
+      "size": 3019,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/e7801beaae9a5b0e4b5e5c8e889db7a92d041013"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/curvature_only_wilson_independent_review.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c174c20086ac0dc0736878f589fcda699193941e",
+      "size": 2269,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/c174c20086ac0dc0736878f589fcda699193941e"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/curvature_only_wilson_independent_review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "398981581ddc29c0386e0a3575b0aa6d6e551d91",
+      "size": 4408,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/398981581ddc29c0386e0a3575b0aa6d6e551d91"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/local_haar_current_transport_certificate.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4c3c45a4a0b646b0fd1f6322eb7356e5604f6835",
+      "size": 2817,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/4c3c45a4a0b646b0fd1f6322eb7356e5604f6835"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/source_registry.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c6c8f0fc7b937e645d5ca6dc39fc852ea2cd1b7c",
+      "size": 5265,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/c6c8f0fc7b937e645d5ca6dc39fc852ea2cd1b7c"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/sources/concurrent_complete_fermion_connection_bound.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b7e7c968cc452a532f16d1cd9d17a63f1cb0ea88",
+      "size": 16391,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/b7e7c968cc452a532f16d1cd9d17a63f1cb0ea88"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/sources/concurrent_complete_temporal_clover_commutator.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "09eee1a790650358b7e953f08e343f08bb44705a",
+      "size": 18900,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/09eee1a790650358b7e953f08e343f08bb44705a"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/sources/physical_current_discrete_wronskian.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+      "size": 17900,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/fea56c07aefea11f69174a4652f3d9c40f340e37"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/sources/polynomial_full_current_response.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "30eacc3a0a63b289689f6081e673376358205ea8",
+      "size": 25730,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/30eacc3a0a63b289689f6081e673376358205ea8"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/sources/source_transfer_theorem.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "size": 23939,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/75324f1cb1179284b54652d2eb2dc8f16e2087a5"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/sources/thermal_response.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "23fdfe029212e1ea07a638a82aeb67a2a63dc7e4",
+      "size": 8683,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/23fdfe029212e1ea07a638a82aeb67a2a63dc7e4"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/sources/weighted_wilson_source_transport.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "66532be1a93014eeb3805b2d0c54c19e3c024e89",
+      "size": 26700,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/66532be1a93014eeb3805b2d0c54c19e3c024e89"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/unpadded_source_energy_independent_review.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c6fea285f7f94212f8bbe346b4d5e3c0802ae4fb",
+      "size": 2412,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/c6fea285f7f94212f8bbe346b4d5e3c0802ae4fb"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/verify_complete_adjoint_bilinear_and_score.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f41d32deee721a3a1219df2269151df14a197c59",
+      "size": 11680,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/f41d32deee721a3a1219df2269151df14a197c59"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/verify_local_haar_current_transport.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2bfd92a3f099b018d52b3cb697860dc4d793323d",
+      "size": 11505,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/2bfd92a3f099b018d52b3cb697860dc4d793323d"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/integrated/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "470e61847621c7f5861181bde57ce05eb5dd91b5",
+      "size": 1757,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/470e61847621c7f5861181bde57ce05eb5dd91b5"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/integrated/author_receipt.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ba134084848b9687873493b1dd03bb0e39dd5fc9",
+      "size": 1731,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/ba134084848b9687873493b1dd03bb0e39dd5fc9"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/integrated/complete_current_short_time_bound_checks.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b5a78c7db40d691b72700be100fccdb848fe0340",
+      "size": 3872,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/b5a78c7db40d691b72700be100fccdb848fe0340"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/integrated/complete_current_short_time_lower_bound.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4512df67272327851a26cf643faaedea4158a4e0",
+      "size": 17496,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/4512df67272327851a26cf643faaedea4158a4e0"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/integrated/curvature_only_wilson_obstruction.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "93682fd3e7ffeb9dc6e74fc49f7f1f8f86d73537",
+      "size": 6917,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/93682fd3e7ffeb9dc6e74fc49f7f1f8f86d73537"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/integrated/independent_curvature_adjoint_review.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9add85cc924cee1b9d04bde3aa6d60e414ddadc9",
+      "size": 3461,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/9add85cc924cee1b9d04bde3aa6d60e414ddadc9"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/integrated/source_registry.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0a455a2651d8509a52512a6c212d4f980f626b7e",
+      "size": 4329,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/0a455a2651d8509a52512a6c212d4f980f626b7e"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/integrated/sources/current_and_ward.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "size": 17273,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/05529a8a27a14f7d99d927dc5f1daac5a51e85f5"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/integrated/sources/full_physical_chi_faithfulness.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ee95a1b141c71ea87b3517a13e53c56088ebb60c",
+      "size": 16185,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/ee95a1b141c71ea87b3517a13e53c56088ebb60c"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/integrated/sources/source_transfer_theorem.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "size": 23939,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/75324f1cb1179284b54652d2eb2dc8f16e2087a5"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/integrated/sources/thermal_response.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "23fdfe029212e1ea07a638a82aeb67a2a63dc7e4",
+      "size": 8683,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/23fdfe029212e1ea07a638a82aeb67a2a63dc7e4"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/integrated/sources/verify_strict_physical_wronskian.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b369c2364327d5f9b1690c237849fe8b4ab53cc7",
+      "size": 15284,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/b369c2364327d5f9b1690c237849fe8b4ab53cc7"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/integrated/sources/weighted_wilson_source_transport.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "66532be1a93014eeb3805b2d0c54c19e3c024e89",
+      "size": 26700,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/66532be1a93014eeb3805b2d0c54c19e3c024e89"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/integrated/verify_complete_current_short_time_bound.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fd501bc03bb32a4e91f49ce4e53155f03c6ea5d8",
+      "size": 16165,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/fd501bc03bb32a4e91f49ce4e53155f03c6ea5d8"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/readout/author_receipt.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8efe5d2562aaa25d85d5ac71cf407fc723216e04",
+      "size": 1324,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/8efe5d2562aaa25d85d5ac71cf407fc723216e04"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/readout/complete_readout_determinant_bound.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a80a2b123ffd3bad5b0f79e902e9b9800753f52b",
+      "size": 6956,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/a80a2b123ffd3bad5b0f79e902e9b9800753f52b"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/readout/complete_readout_determinant_checks.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5aec1582803ed67397d7de24e20938321dee63a1",
+      "size": 1034,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/5aec1582803ed67397d7de24e20938321dee63a1"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/readout/source_registry.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5cf8661457a07ab6fa83ff372cd18ba08c61a36e",
+      "size": 2844,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/5cf8661457a07ab6fa83ff372cd18ba08c61a36e"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/readout/verify_complete_readout_determinant.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7001635411cda3998a4896e1690955d2a415dc1e",
+      "size": 7153,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/7001635411cda3998a4896e1690955d2a415dc1e"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/verification_manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b627ffe974ca7d9d8e7146dafdaeb916a6af0ed9",
+      "size": 21705,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/b627ffe974ca7d9d8e7146dafdaeb916a6af0ed9"
+    }
+  ],
+  "unchanged_materialized_concurrent_base_files": 1118,
+  "concurrent_discussion_original_append_bytes": 3145,
+  "exact_ordered_discussion_binding": {
+    "scientific_input": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+    "publication_parent": "899195dfc5db0604bcdcc30679b64127c5f8117d",
+    "concurrent_discussion": {
+      "bytes": 370424,
+      "sha256": "a72c9dc89769fb2446e72f889f3abdc59f43ae6ce1c557c840d950ff23bb0b8c",
+      "git_blob_sha": "a6b2e9405a0204721e22901f5cf52e3a0f896f67"
+    },
+    "our_original_append": {
+      "bytes": 4104,
+      "sha256": "d7932a5cca45425e96c550eb2c25a9914502046bb97d710299befbab48b99ba5",
+      "git_blob_sha": "b9ab0241faf91dcea484a8cfa96536c42594adbb"
+    },
+    "concurrency_notice": {
+      "bytes": 917,
+      "sha256": "99b84058c84514fb6e68f3ffc8a2cfb56126add7250f8f20660ef0b3bc1860a6",
+      "git_blob_sha": "b5c26fa143b206ebbb2c74f19f632bbe75f0becf"
+    },
+    "combined_discussion": {
+      "bytes": 375445,
+      "sha256": "896c7c322932eaf35417c72e1d7fdee5afad58480b1b1b9163a7cb791d990ccb",
+      "git_blob_sha": "100f090b9a3564618249a1225f75ba8f5f0f1296"
+    },
+    "exact_concurrent_prefix_retained": true
+  },
+  "canonical_map_unchanged": "1.4.0",
+  "canonical_wilson_score_unchanged": "2021/50",
+  "original_evidence_entries_preserved": 815,
+  "original_assessment_updates_preserved": 39,
+  "prior_frozen_reviews_unchanged": [
+    {
+      "path": "target4050-preservation/distinct_science_integration_preservation_receipt.json",
+      "bytes": 3203,
+      "sha256": "db22d4f402e914b7097a4da51d02f86b63897053fa2c1bbeacfa0134f054bfdf",
+      "git_blob_sha": "8088c68c9d72daa85355a94804c674254cb4945d"
+    },
+    {
+      "path": "target4050-preservation/distinct_refinement_implementation_design_receipt.json",
+      "bytes": 4020,
+      "sha256": "70b11fcf18ac93d688453f0704bb06e00f62f73ad4f6b3da92d5ab70da58aebd",
+      "git_blob_sha": "2be41531bdcfb22387d87f7fd389d2a830d9109c"
+    }
+  ],
+  "prior_science_manifest_unchanged": {
+    "bytes": 34472,
+    "sha256": "9e1fee8d36320e32b2d6516d4365cba1ce82e720fb62a9e4e10ecd192ba2a282",
+    "git_blob_sha": "086066ba8d933e76fe4f2812fa4373bdcee590fd"
+  },
+  "integration_note": {
+    "bytes": 3396,
+    "sha256": "1500d2e9dfa539316cf1d01078c5b3fa8a24118fb95c65a1d72ff836cf04e2dc",
+    "git_blob_sha": "8f242686c472bf535754bbd3a6bf7fedcf79494a"
+  },
+  "live_concurrent_commit_provenance": {
+    "bytes": 1090,
+    "sha256": "921a4705901969da2457461ae91f9aeed894da909d57e5baa0994ed8e7545dc1",
+    "git_blob_sha": "c0e291bfe29d1403b6f42f85b021270f02bbe4a4"
+  },
+  "original_tree_binding": {
+    "bytes": 1357690,
+    "sha256": "0dc359709249c44a1ec172a98caefab21be1790b1b3189e89f5801bb8af846d6",
+    "git_blob_sha": "7a8b759efab07146cfb1605b920b84fcd5a51099"
+  },
+  "concurrent_tree_binding": {
+    "bytes": 1388270,
+    "sha256": "587249004fadba006925126ccbac5af7f4881130eab527cc6b3022984844a730",
+    "git_blob_sha": "1fe916217e76afdd46e067d5cff4cd4036bd246c"
+  },
+  "append_binding": {
+    "bytes": 969,
+    "sha256": "e992641c059f9b62f4eb781fe526dcf802eb247a15fe3977ac9c2730a3dd4a7a",
+    "git_blob_sha": "4619d41406955fd8611a6593859d8a7c5e81ee88"
+  },
+  "own_packet_primary_scientific_groups_unchanged": 19,
+  "scientific_groups_added_by_this_review": 0,
+  "credit_added_by_concurrent_overlap": "0",
+  "actual_candidate_remote_tree_has_not_yet_been_reviewed": true,
+  "required_next_check": "Compare every concurrent-base path with the actual complete candidate tree before the branch update, allowing only the exact bound discussion replacement and authorized additive packets.",
+  "all_checked_preservation_conditions_passed": true,
+  "review_script": {
+    "bytes": 10185,
+    "sha256": "6b1222a334d0b4ab2b5267c0422eb24f2ec0186bdc41d11cb900960d4fe8373f",
+    "git_blob_sha": "e15e9f64d471a586240902d2c0491d5a734cbb30"
+  }
+}

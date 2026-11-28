@@ -1,0 +1,124 @@
+{
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/full_differential_4050",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/actual_admissibility_4050",
+  "task": "cliff40-15 / Issue149",
+  "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "input_tree": "b35ef6f10718326a06236506beaf14146032525e",
+  "decision": "Accepted within the explicit complete coefficient-function scope",
+  "files": [
+    {
+      "path": "target4050-admissibility/fractional_inverse_spatial_density.md",
+      "bytes": 22436,
+      "sha256": "b1871ac16f38949eb5723f417b78c156ea87cbff859642044b913c1fd8b0e1c7",
+      "git_blob_sha": "938dab3fe4574e3520a587160621ff5aa5eeb33b"
+    },
+    {
+      "path": "target4050-admissibility/verify_fractional_inverse_spatial_density.py",
+      "bytes": 7399,
+      "sha256": "39429f96dabd6d53565e1c72431b8cc932d26b3ee2d1d7365ef082db8b4cb58b",
+      "git_blob_sha": "0540487007e7d089888ee34a44bfe7cd8a2f6b67"
+    },
+    {
+      "path": "target4050-admissibility/source_registry.json",
+      "bytes": 1740,
+      "sha256": "e59dc966447d8a5a81a879625adf95642d4dbeeadd8c099949e0d676e5cb2ddd",
+      "git_blob_sha": "8c124e549a7cc8bd546013e2ce29d63d337ba53c"
+    },
+    {
+      "path": "target4050-admissibility/fractional_inverse_checks.json",
+      "bytes": 3299,
+      "sha256": "a1c3f029daf37d4256f12fe5937314844e53e4e46d46e3f9a525757430d2ee4f",
+      "git_blob_sha": "9b7b29449aea9c7f5dfa533b6d01154bf1206837"
+    },
+    {
+      "path": "target4050-admissibility/fractional_inverse_author_receipt.json",
+      "bytes": 2570,
+      "sha256": "d788c530aad620f3693ec1e6f39709192933281f5724221c6abf61ca2fd3e46f",
+      "git_blob_sha": "b92cfdbc412546a9665a67bc8309bf0956f39db2"
+    },
+    {
+      "path": "target4050-admissibility/WORK_PACKET.md",
+      "bytes": 2589,
+      "sha256": "27e06d8b951ba9e0a80c1634bf17441300a9e0c6e8379ac9495a610574678667",
+      "git_blob_sha": "fb3443e963942ff5e5cdc6dfab8d29bfe1988d78"
+    },
+    {
+      "path": "target4050-differential/fractional_review/distinct_fractional_inverse_review.md",
+      "bytes": 12517,
+      "sha256": "95253245f756dba922c364e48766eef91436176d89726bd56097a60da0e0cd8d",
+      "git_blob_sha": "098f879b4b9e009ffbfcb97293b4f5f2a6cc16f4"
+    },
+    {
+      "path": "target4050-differential/fractional_review/replayed_fractional_inverse_checks.json",
+      "bytes": 3299,
+      "sha256": "a1c3f029daf37d4256f12fe5937314844e53e4e46d46e3f9a525757430d2ee4f",
+      "git_blob_sha": "9b7b29449aea9c7f5dfa533b6d01154bf1206837"
+    },
+    {
+      "path": "target4050-differential/fractional_review/frozen_fractional_inverse_provenance_checks.json",
+      "bytes": 3579,
+      "sha256": "8b4c612a1ef42164aa42dbf70865c89b37a4812e544c237e114addbe025c03a8",
+      "git_blob_sha": "8f992f37cfc314ec612767f5bb66e8cc8fc69c68"
+    },
+    {
+      "path": "target4050-differential/fractional_review/independent_fractional_inverse_checks.py",
+      "bytes": 5586,
+      "sha256": "5b547356540dbe8d6b5205dafc982a8f1ae0397ca5b7d5b181728114f8a3bcf1",
+      "git_blob_sha": "4d7daa0f8f0294915ec54e9ffdf3f851fe3d332e"
+    },
+    {
+      "path": "target4050-differential/fractional_review/independent_fractional_inverse_checks.json",
+      "bytes": 1137,
+      "sha256": "b6806a5e73b7ce8bbaaf991be514ccb8dd897c45f1b2fc1f193a57cef365ee07",
+      "git_blob_sha": "3f1a55a565a7ca53112d6f2ddcc66d783e77b3c1"
+    }
+  ],
+  "author_verifier_replay": {
+    "command": "python -I -B target4050-admissibility/verify_fractional_inverse_spatial_density.py --repo-root /workspace/scratch/b6160f8cb825/susy-live --output /workspace/scratch/b6160f8cb825/target4050-differential/fractional_review/replayed_fractional_inverse_checks.json",
+    "exit_code": 0,
+    "primary_groups_replayed": 4,
+    "json_identical_to_author_output": true,
+    "new_primary_groups_from_replay": 0
+  },
+  "independent_reviewer_verification": {
+    "command": "python -I -B target4050-differential/fractional_review/independent_fractional_inverse_checks.py",
+    "exit_code": 0,
+    "groups": 3,
+    "all_passed": true,
+    "full_four_and_five_factor_fusion_cases": 3750,
+    "additional_primary_author_groups": 0
+  },
+  "provenance": {
+    "complete_input_tree_truncated": false,
+    "pinned_source_files": 5,
+    "all_source_byte_hashes_and_complete_tree_blobs_match": true,
+    "all_author_receipt_file_hashes_match": true,
+    "author_files_modified_by_reviewer": false
+  },
+  "analytic_checks": [
+    "Exact adjacent-ratio scale comparison and all positive eta",
+    "Full four/five-factor fusion with every multiplicity",
+    "Full product-group plaquette matrix coefficients including the fifth dimension power",
+    "Inverse-power graph domain and entire representation tail",
+    "Exact epsilon constants 1280 and1920 and tail63772920",
+    "Full canonical coherent normalization including the Berezin Jacobian",
+    "Full Fock coefficient budget4^q exp23q and degree24",
+    "Original source orderings and complete four-row coefficient factor2",
+    "Physical gauge covariance and coefficient-function versus arbitrary-input operator scope"
+  ],
+  "review_corrections_completed_before_frozen_hash": [
+    "Removed overbroad arbitrary gauge-vector operator-action claim",
+    "Justified the complete four-row factor2 coefficientwise"
+  ],
+  "failed_frozen_verifier_or_review_checks": [],
+  "scope": {
+    "full_original_fields_and_fermion_occupations_retained": true,
+    "original_four_spinor_rows_retained": true,
+    "full_physical_N36_integral_executed": false,
+    "physical_current_lower_anchor_established": false,
+    "actual_numerator_sign_or_tuning_established": false,
+    "score_increment_approved": "0"
+  },
+  "review_kind": "Distinct internal AI analytic review, not external human review or formal proof-assistant validation"
+}

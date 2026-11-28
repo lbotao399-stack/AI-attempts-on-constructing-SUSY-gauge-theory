@@ -1,0 +1,63 @@
+{
+  "theorem": "complete physical electric commutator short-source anchor",
+  "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "all_groups_passed": true,
+  "primary_scientific_check_groups": 3,
+  "author_program_assertions": 131,
+  "groups": [
+    {
+      "name": "complete_original_coherent_clifford_and_CAR_coefficients",
+      "passed": true,
+      "assertions": 78,
+      "detail": {
+        "spinor_rows": 4,
+        "all_three_spatial_clifford_directions": true,
+        "source_orders": [
+          "c F",
+          "F c^dagger"
+        ],
+        "coherent_frame": "original temporal-diagonal gamma0",
+        "later_off_diagonal_frame_uses_complete_spinor_unitary": true,
+        "electric_pointwise_adjoint": "+C gamma0",
+        "complete_temporal_current_adjoint": "-C gamma0",
+        "rejected_mixed_frame_draft_preserved": true,
+        "full_Fock_CAR_identity_proved_without_Fock_truncation": true,
+        "symbolic_coefficients_are_original_real_derivative_coefficients": true
+      }
+    },
+    {
+      "name": "entire_unit_plaquette_gradient_and_witness_coefficients",
+      "passed": true,
+      "assertions": 19,
+      "detail": {
+        "period": 36,
+        "all_original_spatial_derivative_slots_visited": 139968,
+        "nonzero_derivative_slots": 8,
+        "each_plaquette_link_appears_twice": true,
+        "complete_four_row_q_budget_multiplier": 192,
+        "complete_four_row_fq_budget_multiplier": 1536,
+        "common_per_link_highest_weight": 26,
+        "arbitrary_period_geometry_is_proved_in_text": true
+      }
+    },
+    {
+      "name": "conditional_integral_identities_and_all_anchor_constants",
+      "passed": true,
+      "assertions": 34,
+      "detail": {
+        "Bessel_recurrence_checked_at_general_integer_coefficient": true,
+        "sphere_integration_by_parts_exact": true,
+        "e3_positive_Taylor_lower": "89641/4480",
+        "e4_positive_Taylor_lower": "16831/315",
+        "exact_logarithmic_loss_constant": 372,
+        "exact_logarithmic_loss_coefficient": 44,
+        "stated_loose_complete_bound_constant": 512,
+        "numerical_quadrature_used": false
+      }
+    }
+  ],
+  "full_interacting_N36_integral_executed": false,
+  "physical_Ward_tuning_claimed": false,
+  "script_sha256": "530b6f30b96c671d602265194123bd76e03e7c1d9a6ec9409d2ce9438f0494d1",
+  "proof_sha256": "be3e8cf6eb276bfb83ce9e00784e1b99f8d5030a6ecb610ab84842a36445f1a4"
+}

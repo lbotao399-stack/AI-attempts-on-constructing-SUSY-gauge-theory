@@ -1,0 +1,100 @@
+{
+  "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "input_tree": "b35ef6f10718326a06236506beaf14146032525e",
+  "human_operator": "Li Botao",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/actual_admissibility_4050",
+  "primary_grouped_checks": 4,
+  "groups": [
+    {
+      "name": "Exact dilation and complete tensor-fusion constants",
+      "passed": true,
+      "fusion_prices": [
+        80,
+        120
+      ],
+      "scope": "The analytic proof applies these derivative signs and all original Bessel ratios to every representation."
+    },
+    {
+      "name": "Complete periodic spatial incidence at the original period",
+      "passed": true,
+      "instances": [
+        {
+          "period": 3,
+          "plaquettes": 81,
+          "links": 81,
+          "incidence_per_link": 4
+        },
+        {
+          "period": 4,
+          "plaquettes": 192,
+          "links": 192,
+          "incidence_per_link": 4
+        },
+        {
+          "period": 36,
+          "plaquettes": 139968,
+          "links": 139968,
+          "incidence_per_link": 4
+        }
+      ],
+      "scope": "All spatial sites and links are enumerated; this is not a gauge integral or fermion model."
+    },
+    {
+      "name": "Infinite-tail constant and exact fractional-power arithmetic",
+      "passed": true,
+      "geometric_polynomial": "10*n**4 + 75*n**3 + 215*n**2 + 269*n + 119",
+      "tail_constant": 63772920,
+      "inverse_fraction_denominators": [
+        1280,
+        1920
+      ],
+      "canonical_degree_logarithm_numerator": 116640
+    },
+    {
+      "name": "Complete canonical rescaling, spinor coefficients and per-link degree",
+      "passed": true,
+      "epsilon_sigma_matrices": [
+        "Matrix([[1, 0], [0, -1]])",
+        "Matrix([[I, 0], [0, I]])",
+        "Matrix([[0, -1], [-1, 0]])"
+      ],
+      "canonical_modes_at_N36": 279936,
+      "full_Fock_dimension": "2^279936",
+      "row_prices": {
+        "B_m": 14,
+        "A_can": 9
+      },
+      "Gaussian_coefficient_price_per_mode": 23,
+      "coherent_outer_terms_per_mode": 4,
+      "total_exponential_price_per_N3": 150,
+      "per_link_highest_weight": 24,
+      "four_spinor_column_factor": 2,
+      "scope": "Constants of the analytic full Grassmann coefficient argument; no occupation subset is used."
+    }
+  ],
+  "source_provenance_checks_not_primary": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_numerator_conditioning/conditioning/sources/absolute_original_determinant_anchor.md",
+      "passed": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/weighted_wilson_source_transport.md",
+      "passed": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/ward_mass/complete_wilson_link_commutator.md",
+      "passed": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/source_transfer_theorem.md",
+      "passed": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/thermal_response.md",
+      "passed": true
+    }
+  ],
+  "all_passed": true,
+  "physical_N36_integral_executed": false,
+  "actual_current_lower_anchor_or_tuning_proved_by_program": false
+}

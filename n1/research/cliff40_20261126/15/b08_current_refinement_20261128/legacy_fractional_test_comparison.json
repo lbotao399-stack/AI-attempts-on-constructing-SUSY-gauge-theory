@@ -1,0 +1,19 @@
+{
+  "unchanged_existing_failure": true,
+  "results": [
+    {
+      "scope": "baseline",
+      "exit_code": 1,
+      "failure": "Existing caption expectation: Accounting increase / New mathematical increase versus Historical accounting increase / Historical mathematical increase accepted with this refinement.",
+      "tests": 8,
+      "failures": 1
+    },
+    {
+      "scope": "candidate",
+      "exit_code": 1,
+      "failure": "Existing caption expectation: Accounting increase / New mathematical increase versus Historical accounting increase / Historical mathematical increase accepted with this refinement.",
+      "tests": 8,
+      "failures": 1
+    }
+  ]
+}

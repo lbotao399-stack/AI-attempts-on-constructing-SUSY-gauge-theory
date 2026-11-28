@@ -1,0 +1,116 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro /root/full_differential_4050",
+  "human": "Li Botao",
+  "task": "cliff40-15 / Issue149",
+  "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "input_tree": "b35ef6f10718326a06236506beaf14146032525e",
+  "bookkeeping_review_groups": 4,
+  "new_primary_scientific_groups": 0,
+  "canonical_writes": 0,
+  "proposal_writes": 0,
+  "all_passed": true,
+  "groups": [
+    {
+      "name": "frozen_provenance",
+      "passed": true,
+      "internal_bookkeeping_assertions": 134,
+      "details": {
+        "frozen_scope_files": 4,
+        "tree_pinned_inputs": 14,
+        "concurrent_frozen_inputs": 16,
+        "accepted_math_pins": 5,
+        "complete_tree_blob_count": 2911
+      }
+    },
+    {
+      "name": "scientific_criterion_and_alternative_preservation",
+      "passed": true,
+      "internal_bookkeeping_assertions": 42,
+      "details": {
+        "retained_parent_fields": [
+          "id",
+          "title",
+          "credit_units",
+          "acceptance",
+          "scope_boundary",
+          "depends_on_parts",
+          "route_acceptance",
+          "common_witness_rule"
+        ],
+        "native_scientific_clause_lists_checked": 2,
+        "existing_native_administrative_sentences_checked": 10,
+        "complete_alternative_discharge": "exactly identical",
+        "prior_complete_leaf_units": {
+          "B08.3.1": 1,
+          "B08.3.2": 1
+        },
+        "actual_admissibility_remainder_units": 8,
+        "isolated_proposal_routes": "all open"
+      }
+    },
+    {
+      "name": "complete_in_memory_change_reversal",
+      "passed": true,
+      "internal_bookkeeping_assertions": 13,
+      "details": {
+        "changed_existing_weights": [
+          {
+            "id": "B08.3.3",
+            "old_credit_units": 5,
+            "new_credit_units": 4
+          },
+          {
+            "id": "B08.3.4",
+            "old_credit_units": 5,
+            "new_credit_units": 4
+          }
+        ],
+        "native_administrative_sentence_changes": 10,
+        "other_allowed_changes": [
+          "one appended child",
+          "parent conjunction",
+          "map version"
+        ],
+        "all_existing_route_evidence_status_objects": "identical",
+        "all_other_ledger_data_after_reversal": "exactly identical",
+        "canonical_writes": 0
+      }
+    },
+    {
+      "name": "exact_rational_scores_and_parent_equivalence",
+      "passed": true,
+      "internal_bookkeeping_assertions": 50,
+      "details": {
+        "old_scores": {
+          "native_original": "25",
+          "native_corners": "26",
+          "wilson_majorana": "2021/50"
+        },
+        "proposed_map_with_only_old_evidence": {
+          "native_original": "25",
+          "native_corners": "26",
+          "wilson_majorana": "2021/50"
+        },
+        "candidate_after_new_supplier_acceptance": {
+          "native_original": "25",
+          "native_corners": "26",
+          "wilson_majorana": "1011/25"
+        },
+        "accounting_only_increment": "0",
+        "candidate_mathematical_increment": "1/50",
+        "remaining_to_40_50": "3/50",
+        "unproved_actual_sign_and_admissibility_budget": "4/25",
+        "original_or_proposed_full_B08_3_scores": {
+          "native_original": "126/5",
+          "native_corners": "131/5",
+          "wilson_majorana": "203/5"
+        },
+        "old_atomic_gates": 85,
+        "new_atomic_gates": 86,
+        "stable_milestones": 75,
+        "total_weight": "100",
+        "scope": "Hypothetical statuses exist only in memory; no implementation or main-only credit is certified."
+      }
+    }
+  ]
+}

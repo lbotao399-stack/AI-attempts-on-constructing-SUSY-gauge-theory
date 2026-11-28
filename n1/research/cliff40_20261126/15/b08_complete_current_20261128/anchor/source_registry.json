@@ -1,0 +1,81 @@
+{
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "input_tree": "b35ef6f10718326a06236506beaf14146032525e",
+  "sources": [
+    {
+      "citation_number": "1",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/source_transfer_theorem.md",
+      "local_path": "/workspace/scratch/b6160f8cb825/susy-live/n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/source_transfer_theorem.md",
+      "purpose": "Pinned original source dictionary and full Gaussian conjugation theorem",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a539cdbd386742764ec36ba1e963eb8bededdca7/n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/source_transfer_theorem.md",
+      "bytes": 23939,
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5"
+    },
+    {
+      "citation_number": "2",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/thermal_response.md",
+      "local_path": "/workspace/scratch/b6160f8cb825/susy-live/n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/thermal_response.md",
+      "purpose": "Pinned full canonical density and mass normalization",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a539cdbd386742764ec36ba1e963eb8bededdca7/n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/thermal_response.md",
+      "bytes": 8683,
+      "sha256": "698530ada155de378f8d253223a01626a196038f6cdda30c37fde86f7c2e4e31",
+      "git_blob": "23fdfe029212e1ea07a638a82aeb67a2a63dc7e4"
+    },
+    {
+      "citation_number": "3",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/acceptance/complete_temporal_clover_commutator.md",
+      "local_path": "/workspace/scratch/b6160f8cb825/susy-live/n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/acceptance/complete_temporal_clover_commutator.md",
+      "purpose": "Pinned complete original temporal differential mark",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a539cdbd386742764ec36ba1e963eb8bededdca7/n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/acceptance/complete_temporal_clover_commutator.md",
+      "bytes": 18900,
+      "sha256": "4b61ddcd7a98ea43388e5ecac9d01a8d222108b1f224cfbb23d4297bdfc45fb9",
+      "git_blob": "09eee1a790650358b7e953f08e343f08bb44705a"
+    },
+    {
+      "citation_number": "4",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/physical_current_discrete_wronskian.md",
+      "local_path": "/workspace/scratch/b6160f8cb825/susy-live/n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/physical_current_discrete_wronskian.md",
+      "purpose": "Pinned canonical complete marked-kernel normalization",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a539cdbd386742764ec36ba1e963eb8bededdca7/n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/physical_current_discrete_wronskian.md",
+      "bytes": 17900,
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528",
+      "git_blob": "fea56c07aefea11f69174a4652f3d9c40f340e37"
+    },
+    {
+      "citation_number": "5",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_signal/determinant/sources/all_slab_majorana_transfer.md",
+      "local_path": "/workspace/scratch/b6160f8cb825/susy-live/n1/research/cliff40_20261126/15/b08_signal/determinant/sources/all_slab_majorana_transfer.md",
+      "purpose": "Original temporal-diagonal coherent frame and exact Majorana-to-coherent source change, section2",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a539cdbd386742764ec36ba1e963eb8bededdca7/n1/research/cliff40_20261126/15/b08_signal/determinant/sources/all_slab_majorana_transfer.md",
+      "bytes": 17998,
+      "sha256": "f8501a10badae173cfc3708bfc841ac4042108e7fca0bc33caf35f2a36cd6656",
+      "git_blob": "e43f6139774cd87ca54f764fa8f9705667c8726c"
+    },
+    {
+      "citation_number": "6",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/physical_wilson_kinetic_characters.md",
+      "local_path": "/workspace/scratch/b6160f8cb825/susy-live/n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/physical_wilson_kinetic_characters.md",
+      "purpose": "Pinned complete Wilson kinetic character and Bessel definition",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a539cdbd386742764ec36ba1e963eb8bededdca7/n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/physical_wilson_kinetic_characters.md",
+      "bytes": 13824,
+      "sha256": "6905135f7c70ae19bc75d5831ccea02d4a4ed229f22a7e82589f052ccfd09a4c",
+      "git_blob": "97cb284acfb4d2efc3ba24d4ccaf7c66101eb663"
+    }
+  ],
+  "concurrent_sources": [
+    {
+      "citation_number": "7",
+      "local_path": "/workspace/scratch/b6160f8cb825/target4050-admissibility/fractional_inverse_spatial_density.md",
+      "author": "ChatGPT GPT-6 Astra Pro /root/actual_admissibility_4050",
+      "coordinating_contribution": "Canonical polynomial source construction by /root, attributed in source section8",
+      "status": "Frozen and distinctly reviewed; unpublished concurrent input",
+      "purpose": "Complete fractional inverse Wilson bound and polynomial source coefficient bound",
+      "bytes": 22436,
+      "sha256": "b1871ac16f38949eb5723f417b78c156ea87cbff859642044b913c1fd8b0e1c7",
+      "git_blob": "938dab3fe4574e3520a587160621ff5aa5eeb33b"
+    }
+  ],
+  "correction": "Source5 now pins the actual coherent transfer frame. The earlier registry selecting the later off-diagonal verifier without transporting the coherent embedding is retained in rejected history."
+}

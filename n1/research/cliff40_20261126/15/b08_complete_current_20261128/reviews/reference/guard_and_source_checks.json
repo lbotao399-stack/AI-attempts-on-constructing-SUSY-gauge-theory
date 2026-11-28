@@ -1,0 +1,17 @@
+{
+  "final_code_diff_exactly_one_positive_parts_guard": true,
+  "all_source_entries_matched": 5,
+  "independent_guard_checks": [
+    {
+      "parts": "0",
+      "exit": 2,
+      "no_output": true
+    },
+    {
+      "parts": "-1",
+      "exit": 2,
+      "no_output": true
+    }
+  ],
+  "earlier_ad_hoc_comparison": "First literal-match attempt omitted spaces around <=; direct diff identified exact guard text. This formatting-only comparison error changed no file or mathematical conclusion."
+}

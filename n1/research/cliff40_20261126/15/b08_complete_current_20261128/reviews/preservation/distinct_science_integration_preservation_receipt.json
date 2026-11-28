@@ -1,0 +1,72 @@
+{
+  "date": "2026-11-28",
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/physical_sign_4050",
+  "task": "cliff40-15 / Issue 149 / PR 166",
+  "review_scope": "Read-only science integration, provenance, counting and preservation; no mathematical self-review",
+  "decision": "Accept exact frozen science integration for publication; no canonical score adoption in this phase",
+  "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "input_tree": "b35ef6f10718326a06236506beaf14146032525e",
+  "science_manifest": {
+    "path": "susy-live/n1/research/cliff40_20261126/15/b08_complete_current_20261128/verification_manifest.json",
+    "bytes": 34472,
+    "sha256": "9e1fee8d36320e32b2d6516d4365cba1ce82e720fb62a9e4e10ecd192ba2a282",
+    "git_blob_sha": "086066ba8d933e76fe4f2812fa4373bdcee590fd"
+  },
+  "exact_copies": 91,
+  "manifest_artifacts": 94,
+  "unchanged_materialized_input_files": 1112,
+  "allowed_existing_file_append": {
+    "path": "AGENT-DISCUSSION.md",
+    "original": {
+      "bytes": 367279,
+      "sha256": "eb150e0d620d0458f74a812335162e7ccc30da709be3f5129f888d54ca840675",
+      "git_blob": "a1282d29a01f1b2eb4b046a882307f666ed00694"
+    },
+    "exact_append": {
+      "bytes": 4104,
+      "sha256": "d7932a5cca45425e96c550eb2c25a9914502046bb97d710299befbab48b99ba5",
+      "git_blob": "b9ab0241faf91dcea484a8cfa96536c42594adbb"
+    },
+    "result": {
+      "bytes": 371383,
+      "sha256": "69049287c165532c6819d38669423ac54bfae6d431ea3ee544206863baa4a1a1",
+      "git_blob": "dfcbc1c0b5b0446006623224653e2b99a603017a"
+    },
+    "original_bytes_preserved_as_prefix": true
+  },
+  "absent_input_blobs_not_re_read": 1798,
+  "canonical_score_unchanged": "2021/50",
+  "canonical_map_unchanged": "1.4.0",
+  "evidence_objects_preserved": 815,
+  "assessment_updates_preserved": 39,
+  "canonical_assessment_copies_identical": true,
+  "accepted_primary_scientific_groups": 19,
+  "new_primary_scientific_groups_from_review": 0,
+  "full_interacting_N36_integral_executed": false,
+  "own_anchor_and_reference_mathematics_accepted_only_by_distinct_other_review": true,
+  "criterion_review_typo_corrected_by_its_author_and_original_bytes_preserved": true,
+  "no_new_criterion_or_score_approved_by_this_preservation_review": true,
+  "implementation_and_actual_publication_binding_review_remain_separate": true,
+  "all_preservation_checks_passed": true,
+  "artifacts": [
+    {
+      "path": "target4050-preservation/distinct_science_integration_preservation_review.md",
+      "bytes": 7067,
+      "sha256": "5b265f1e2ba3783b56483703f1412593abec605d694a2e9ee71db9d07f867b6c",
+      "git_blob_sha": "59b99d3a45f90d1002394346f70512d463c6912d"
+    },
+    {
+      "path": "target4050-preservation/verify_science_integration.py",
+      "bytes": 16163,
+      "sha256": "b124b7002d70a225536f003b652c7b39371975c3ca109aeeec19d1aa1a946686",
+      "git_blob_sha": "b61e1420a2651d6bee40a8ac3ff44846125b5028"
+    },
+    {
+      "path": "target4050-preservation/science_integration_checks.json",
+      "bytes": 143673,
+      "sha256": "317ae4527372f8653bd189a1b6428609dd3f53a9e52ce5cba2cfa272b05274c9",
+      "git_blob_sha": "9ef55dca242f1e0820682eb6b94ab5e8755c8b39"
+    }
+  ]
+}
