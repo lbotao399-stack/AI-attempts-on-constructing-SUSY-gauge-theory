@@ -1,0 +1,2 @@
+# E07: true positive 12-node extension for original shared Wilson moments
+This expands the exact positive spatial moment fit to include the earlier witnessed missing mode plus a true coupled axial moment. All twelve actual native source nodes have full tilted-r integration and 432 matching direct60 controls. A new distinct omitted coupled mode still fails; the measured finite-rule raw interval is not an interval or sign on the full G(h).
