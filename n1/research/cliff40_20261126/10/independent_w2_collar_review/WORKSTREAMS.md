@@ -766,3 +766,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [B08: magnetic original endpoint receiver and conditional center projection](b08_native_magnetic_receiver_and_fiber/README.md): typed integrated same-scale signs still missing; conditional exact reduction.
 
 - [E07: actual positive spatial nine-node rule](e07_native_positive_spatial9/README.md): 324 native comparisons and omission failure explicitly retained.
+
+- [C15: actual four-link complement Wilson star](c15_native_fourth_complement_wilson_star/README.md): two real shared faces, weighted support expansion and shared-D variance.
