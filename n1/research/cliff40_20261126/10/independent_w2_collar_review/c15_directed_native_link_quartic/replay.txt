@@ -1,0 +1,10 @@
+set -e
+cd native
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
+py=${PYTHON:-python3}
+"$py" -IB -W error acquire.py
+shasum -a 256 -c proposal.sha256.txt
+"$py" -IB -W error verify_projected_integer_residual.py | diff - projected-reference.out
+"$py" -IB -W error directed_native_pf_mass.py
+"$py" -IB -W error directed_native_Q.py
+"$py" -IB -W error directed_native_G4.py | diff - g4-reference.out

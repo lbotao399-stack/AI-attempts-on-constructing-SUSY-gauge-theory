@@ -1,0 +1,7 @@
+exact changed native Q entries 36
+integer residual measured 5020130 20 10
+integer residual measured 3108102 122 8
+directed Frobenius source/endpoint inverse error 7.490706729128006e-06 1.0184854506812197e-05
+PASS exact native projected edge contraction ||Kc||<.04, B<.15, T<.11
+PASS projected Neumann source tail 6.017914434782609e-11
+PASS Wilson radial positive tail <4.21e-16; mixed-degree cubature 116424 nodes, Wilson-exact radial 18522

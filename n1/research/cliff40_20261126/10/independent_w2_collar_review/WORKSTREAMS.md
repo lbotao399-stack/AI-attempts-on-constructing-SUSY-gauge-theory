@@ -580,3 +580,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 12:50 CST C16 continuous p2 relative angle, [independent replay](c16_native_continuous_p2/README.md). Uniform strict restricted mixed jet on cos in [-1,1]. Fixed radial quartet and source orientation, 66 other left fields pinned. No grade change.
 
 - 13:00 CST C16 tilted source cap and B08 two native detached AF defects, [portable independent replays](native_c16_tilt_and_b08_two_af/README.md). Both are genuinely scoped results and do not alter rubric.
+
+- 13:00 CST C15 directed native full single-link quartic: [portable proof](c15_directed_native_link_quartic/README.md). Same positive Wilson-Pfaffian normalization, z=0 fixed nonflat exterior, exact proposal rebuilt, 41912 directed nodes, original quartic strictly negative including EN². No claim for z=log2/full law or score change.
