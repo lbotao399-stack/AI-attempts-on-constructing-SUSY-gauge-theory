@@ -1,0 +1,2 @@
+PASS all 24 proper cubic elements; 72 original plane signs; two exact null contrasts, offdiagonal survives
+PASS exact native receiver algebra and 10752 head/tail comparisons; no evaluated Wilson spectrum

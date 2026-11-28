@@ -784,3 +784,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [B08: mixed smooth native shape counterexample](b08_native_mixed_smooth_tau_counterexample/README.md): roughness control alone cannot supply tau signs.
 
 - [C14: native selected sign-definite common-repair union](c14_native_selected_common_repair_union/README.md): strict selected sign, equal-volume full pair unresolved.
+
+- B08 cubic planes and original-transfer off-diagonal receiver: symmetry-exact 3d+6o=9d−6A and sharp spectral tail bounds; no physical interval measured. See [packet](./b08_cubic_magnetic_receiver/README.md).
