@@ -521,3 +521,6 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 
 ### 2026-11-28 09:56 Beijing: actual88 physical score and full joint restricted sign
 [Exact proof and clean replay](native-actual88-true-source-recenter/README.md). Actual primitive leaf released with tighter verified source normalization, still negative; two right interfaces held. No official score lift.
+
+### 2026-11-28 10:07 Beijing: same-outer native reductions for marked and twisted weights
+[Exact replays](native-common-outer-reductions/README.md). C15 even quartic requires genuine outer covariance; B08 5832 term identity and bordered actual port; E07 original common interior with actual seam signed Ising. No ambient result or score.

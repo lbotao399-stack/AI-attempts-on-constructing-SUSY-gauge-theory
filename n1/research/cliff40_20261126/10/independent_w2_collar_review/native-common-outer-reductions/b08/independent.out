@@ -1,0 +1,35 @@
+Exact shared harmonic interval algebra; singular variable-link oriented cofactor regression, no ambient evidence
+{
+  "native_signed_24_26_pf_port_nonzero_marks": true,
+  "actual_N": 18,
+  "anchor_rhs": 14,
+  "max_actual_full_hop_residual": 6.7902441510150375e-16,
+  "marks_at_three_selected_links": [
+    {
+      "relative_pf": 1.0,
+      "unnormalized_relative_marks": [
+        3.444072377806732e-20,
+        8.849499512863735e-21,
+        2.3571525144555897e-21
+      ]
+    },
+    {
+      "relative_pf": 0.8829039512968553,
+      "unnormalized_relative_marks": [
+        3.0407851109179195e-20,
+        7.813258086906987e-21,
+        2.0811392688221577e-21
+      ]
+    },
+    {
+      "relative_pf": 0.9242188188595793,
+      "unnormalized_relative_marks": [
+        3.183076505083441e-20,
+        8.178873987277344e-21,
+        2.178524712782033e-21
+      ]
+    }
+  ],
+  "actual_anonymous_outer_moment": false,
+  "wall_seconds": 29.559217667207122
+}
