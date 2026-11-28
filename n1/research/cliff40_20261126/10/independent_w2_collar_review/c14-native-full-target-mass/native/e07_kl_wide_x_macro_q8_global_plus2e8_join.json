@@ -1,0 +1,103 @@
+{
+  "scope": "same complete m0 x/r domain, physical AP at real signed node, exact Arb join, true same-free normalized raw",
+  "mass": "2e-8",
+  "N": [
+    [
+      0,
+      255328213086376012889155666318256457485979805796815439016359023477,
+      -272,
+      218
+    ],
+    [
+      0,
+      510656426172752025778311335068747218733099372831945464953548828731,
+      -273,
+      219
+    ]
+  ],
+  "D_pstar": [
+    [
+      0,
+      830065269538064754099057671680407314690137551870902935411518358853,
+      -219,
+      219
+    ],
+    [
+      0,
+      415032634769032377049528835840203658021957053974506175567884527125,
+      -218,
+      218
+    ]
+  ],
+  "cap_D_pstar": [
+    [
+      0,
+      418304785692590658621950695440889628687001105911801768813295074469,
+      -218,
+      218
+    ],
+    [
+      0,
+      836609571385181317243901390881779257725247919941634983309375826697,
+      -219,
+      219
+    ]
+  ],
+  "raw_secant": [
+    [
+      1,
+      691379061693829130022230344596005609000488764057026586866445312501,
+      -268,
+      219
+    ],
+    [
+      1,
+      691379061693829130016365225797139088846649739486889331404839062499,
+      -268,
+      219
+    ]
+  ],
+  "atoms": 83232,
+  "sha": {
+    "e07_kl_wide_x_complete_r_radial_rule.json": "8e2592d079154ca489e782dd9e6ea696045456bdacd99fce57e4424e5097f368",
+    "e07_kl_wide_x_true_gauss3.json": "a50d1bffeaf99613047f995ea95aa4f16479949e266e20306c48901f4f60e0e9",
+    "e07_kl_wide_x_p_gaussian_one_node.json": "ad12b760bed1bc54078d5890c0b0907a9cc756ecd86e2db4f8bebdc8f66b0c41",
+    "e07_kl_wide_x_macro_quiet_receiver.json": "e6ddd4d13f00290b6cb088f920d4073a134a6a913f34266b6af146f45f66cdfe",
+    "e07_kl_wide_x_macro_q8_trueD.json": "a424948d6f813f2aede4f18718e00629439afd095b4767b9fd912bde07377b8e",
+    "e07_kl_wide_x_macro_q8_global_plus2e8_0_0.json": "471ea3180e17b3f1ee3eba53d07414e77d0a9bf3edbc35dc848b92a949b30155",
+    "e07_kl_wide_x_macro_q8_global_plus2e8_0_1.json": "4ea8d82636d3dacbb6c30f0f4628020d3a226fdcd20b6e28ad9d37c3e0019c1f",
+    "e07_kl_wide_x_macro_q8_global_plus2e8_0_2.json": "ebae5a56c00f110eae13415d6d43a2efa05cafe2dd177d67385c36bba3b56065",
+    "e07_kl_wide_x_macro_q8_global_plus2e8_0_3.json": "f1a02c1d450f0778de54ec64ecc8eb33489bb7c44b3bcc5bf3492ff2f4a04550",
+    "e07_kl_wide_x_macro_q8_global_plus2e8_0_4.json": "f6ceb0f66526943e2476a248876a574174ff1cd9d44ceffd27b6143df24e8461",
+    "e07_kl_wide_x_macro_q8_global_plus2e8_0_5.json": "c99645ff11cf589a5306c5207d5be39fb0773ee32d2d3ee37587625701c8f214",
+    "e07_kl_wide_x_macro_q8_global_plus2e8_0_6.json": "591d78948df95b652e58f9d509a423712dece218fb6e2e5641758a0252274c66",
+    "e07_kl_wide_x_macro_q8_global_plus2e8_0_7.json": "1ef106dbcff24c88d9f09b8bc4282208a55391bba8c1eb407835844b601721d2",
+    "e07_kl_wide_x_macro_q8_global_plus2e8_0_8.json": "7131b177d9677b189ffd764536e9299c63e9eaca27d1395c0b005671e3c15d11",
+    "e07_kl_wide_x_macro_q8_global_plus2e8_0_9.json": "a4fa1092f736488d1adb6061a5ea3293967ad4fb7b4b08c421a57d646143b641",
+    "e07_kl_wide_x_macro_q8_global_plus2e8_0_10.json": "6503a5de5a76c97669b440ad4ef9a2a80f1504b3ee2e7c04236a814c7a53de66",
+    "e07_kl_wide_x_macro_q8_global_plus2e8_0_11.json": "a62a05721cc0e4fd5c04a8418f36667ff18c973b28a60c498cbe7127c02d91ad",
+    "e07_kl_wide_x_macro_q8_global_plus2e8_0_12.json": "56359a552637dae3278502dc08256b10d8c8c54b14ae9b8a186dd44bf19bb228",
+    "e07_kl_wide_x_macro_q8_global_plus2e8_0_13.json": "b32b5cbd8dd696b9d24d53ba112ccc74851a83c0c8de46c41e3fa22b4213ae01",
+    "e07_kl_wide_x_macro_q8_global_plus2e8_1_0.json": "0ba0660c80a8612ba724b028aeae2070d0f7ede4bd1cabfb58d3d3dde5d53889",
+    "e07_kl_wide_x_macro_q8_global_plus2e8_1_1.json": "4af06dd63383b9e0b5a19a5d6f5652be78b4c4d5ccf922f39d216f9c760b6e5e",
+    "e07_kl_wide_x_macro_q8_global_plus2e8_1_2.json": "f9e3b542497856f13040920237e8f656ac2e23b397f6d40f4eef7dfd5b9ae8f7",
+    "e07_kl_wide_x_macro_q8_global_plus2e8_1_3.json": "a7e1c25cd00f1f92e1c96defdee34fe00fa3ad4f1225dd9fb98cdc0f4db9632c",
+    "e07_kl_wide_x_macro_q8_global_plus2e8_1_4.json": "bab1cc78ab31dcdd26d5aec21e7c470162642bea391d39d5b5dcb284df4fb79d",
+    "e07_kl_wide_x_macro_q8_global_plus2e8_1_5.json": "b91e437f450ec7da9b6ff1134277e66bc5de208f2849716a819026cb2f9d4c3e",
+    "e07_kl_wide_x_macro_q8_global_plus2e8_1_6.json": "385d50e8580e23d5fc768aabc6120988d840f4960520558297e3d255968cd55f",
+    "e07_kl_wide_x_macro_q8_global_plus2e8_1_7.json": "cf6d15beaf86d8e16a1a1b3862d6d82c6767c980b0f90e32197df4f135a851ce",
+    "e07_kl_wide_x_macro_q8_global_plus2e8_1_8.json": "d538cb0d57eb381eadb34c5cab5bbc3b32a6c11b6258c99be17536f041606493",
+    "e07_kl_wide_x_macro_q8_global_plus2e8_1_9.json": "c687dc34dd96907e76257a44bc91970141c68941c9830623bfce51e377ee5247",
+    "e07_kl_wide_x_macro_q8_global_plus2e8_1_10.json": "a7cae9e8642238ac6bbfe9e306156d0df98f50e8c83ff6672e7ecf0bd03d6a41",
+    "e07_kl_wide_x_macro_q8_global_plus2e8_1_11.json": "b50398e605c047fb3240ab5cf763b8758a4dfff66db92453bbf40eaaa9220ba1",
+    "e07_kl_wide_x_macro_q8_global_plus2e8_1_12.json": "b9ffea8ffdcca7aa6627de5c74be0c67fc11712d04491046d8832211456c973c",
+    "e07_kl_wide_x_macro_q8_global_plus2e8_1_13.json": "c5b47857e9c8722ec904eadfbd0af6edda495683761f43656deee342114851ba",
+    "e07_kl_wide_x_macro_q8_global_plus2e8_2_0.json": "d521725aa6de3553fc177c75500d33499f8941a73f5bc8187b5e2ed368d05888",
+    "e07_kl_wide_x_macro_q8_global_plus2e8_2_1.json": "ef8c3aadb9c1df1a9115ad47e63c33967094e143b28ba40f59a17fe7aa3bb779",
+    "e07_kl_wide_x_macro_q8_global_plus2e8_2_2.json": "2fce4dd13c1406196b3c030a50fcc5800cc05a1fa8d531d05fa51f1de3d9043a",
+    "e07_kl_wide_x_macro_q8_global_plus2e8_2_3.json": "aaf31e28ed0f079ae8e076dc395a25ba14f0f573266b60480b40eeada00569c3",
+    "e07_kl_wide_x_macro_q8_global_plus2e8_2_4.json": "e8775b6a151614d53613877726694536c571a0e0566290d330855278dca8739e",
+    "e07_kl_wide_x_macro_q8_global_plus2e8_2_5.json": "2c9d6121a9adc60cb7bc3988a36fe028501df9145833e4d212fa5ddf05a96045",
+    "e07_kl_wide_x_macro_q8_reverse_global_join.json": "c49d46858f7891fe0be089828e351190140212da432284d4276af39ec0ba1630"
+  }
+}

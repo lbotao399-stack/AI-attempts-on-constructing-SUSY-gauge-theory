@@ -1048,3 +1048,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 2026-11-28 21:22 Beijing, C16: [original scoped 12 marks and marked xB cap](c16-native-12mark-xb-cap/README.md). Full six Haar with physical angular thermal dual, frozen-input xB cap replay; exterior factors and other three marks remain.
 
 - 2026-11-28 21:30 Beijing, B09: [648 original boundary link full-Haar sign](b09-native-648-boundary-haar/README.md). Both mass signs on conditioned B09, full non-Abelian boundary angles, not B08 or ambient.
+
+- 2026-11-28 21:30 Beijing, C14: [full target mass window with joint x/r Haar](c14-native-full-target-mass/README.md). Three true nonzero masses/249696 directed atoms, exact continuous interval |m|<=1/41472 on the fixed original chart; p angular and exterior remain.

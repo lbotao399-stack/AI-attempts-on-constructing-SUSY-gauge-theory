@@ -1,0 +1,11 @@
+From a scratch copy of native/, with mpmath on your Python:
+python3 -I -B -W error restore.py
+x=e07_kl_wide_x_macro_q8_global
+for n in m8_join minus8_join plus2e8_join mass2_gate mass_cubic; do cp "${x}_$n.json" "$n.verified"; done
+python3 -B -W error "${x}_m8_join.py"
+python3 -B -W error "${x}_mass2_gate.py"
+python3 -B -W error "${x}_more_join.py" minus8
+python3 -B -W error "${x}_more_join.py" plus2e8
+python3 -B -W error "${x}_mass_cubic.py"
+for n in m8_join minus8_join plus2e8_join mass2_gate mass_cubic; do cmp "${x}_$n.json" "$n.verified"; done
+This rebuilds all three signed mass joins from their directed branch receipts, then the continuous certificate. No fresh native solves in this replay.
