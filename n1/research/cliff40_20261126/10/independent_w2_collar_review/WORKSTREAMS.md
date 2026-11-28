@@ -1072,3 +1072,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 2026-11-28 23:16 Beijing, C15: [true reflection-breaking seven-open pressure and eight caps](c15-native-reflection-breaking-transport/README.md). Explicit variance guard and 29.1% of unrestricted eight-link conditional, not ambient.
 
 - 2026-11-28 23:19 Beijing, E07: [complete physical high-b projected signed integral](e07-native-complete-high-b-band/README.md). Ten actual nodes over >61% reference mass, rigorous negative contribution and one positive point; outside and unprojected open.
+
+- **2026-11-28 23:30 CST, C14**: [paired physical Q/V full signed m=0 gate](c14-paired-quiet-full-m0/README.md). All 19 rows, 5,178,816 native atoms and nine negative signed contributions; isolated exact rational replay, strict positive repaired ratio (5.87338, 6.25516)e-19. The true shared Wilson face is retained and both integrals omit the original Q cap. All other exterior links are fixed; no nonzero mass, ambient claim, or acceptance change.
