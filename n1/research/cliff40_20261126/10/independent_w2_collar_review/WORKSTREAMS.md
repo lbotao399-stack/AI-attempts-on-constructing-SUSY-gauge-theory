@@ -1172,3 +1172,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [Direct B08 six scalar receiver](b08_six_undivided_mixed_readouts/README.md): same-scale uncut signed determinant, actual native six mixed/center slots not measured.
 
 - [C15 fixed-law contact difference receiver](c15_frozen_control_variate_difference_receiver/README.md): actual W5 analytic radius and held-fixed control variate, not native measured values.
+
+- [October W5 tagged center winding gate](w5_october_tagged_center_charge_receiver/README.md): exact source branch covariance under inherited uniqueness, nonneutral marked traces vanish. No physical sign or score.
