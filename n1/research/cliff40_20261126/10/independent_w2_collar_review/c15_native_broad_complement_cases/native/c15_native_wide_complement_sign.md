@@ -1,3 +1,5 @@
+> **CORRECTION:** The angular second moment in the historical wide proof was wrong. Do not use its old numerical bounds. See the corrected packet at `c15_native_seven_full_corrected` in the workstream index.
+
 # C15 sign on true full angular leaves and a broad original complement
 
 Same native nonflat fixed exterior, original AP N6→2 positive lift, m=-1/2592, b=1, beta_W=8, measured z=log2, original two T/I paired measurements and 60 truly marginalized coarse outputs. October pin 3456e5e75cf8d4cd558955a5c7638fba2d68f464, NOTE15 17afe8b9a789252b287ff4faab11af546ad16052. Sources and output are the original connected quartet, not a fitted q8/q9 direction. The bounds retain the C15 source inverse, positive Pf, observed-root corrections and native support.

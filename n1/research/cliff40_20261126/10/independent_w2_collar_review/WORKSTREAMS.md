@@ -676,3 +676,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C16: [true twelve-odd third cycle wide product](c16_twelve_odd_third_cycle_wide/README.md), original main arm retained, all source and relative angles, true upper -.097260967656 after three transfers, 62 held.
 
 - [E07: Native fifth-link conditional integration](e07_native_fifth_full_s2/README.md): exact word audit, conditional denominator, and both signs on open triple windows; no full sign claim.
+
+- [C15 correction and simultaneous seven-sphere bridge](c15_native_seven_full_corrected/README.md): supersedes prior broad-complement numeric bounds; strict integrated signs recovered, no global claim.

@@ -1,0 +1,3 @@
+Copy native/ into a clean scratch dir; rename *.log.txt to *.log to restore exact parent pins.
+Run python3 -I -B -W error wide_gate_corrected.py and unite.py in that directory.
+Independent process compared both outputs byte-for-byte. Match replay-wide.out and replay-unite.out.

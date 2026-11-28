@@ -1,3 +1,5 @@
+> **CORRECTION:** The angular second moment in the historical wide proof was wrong. Do not use its old numerical bounds. See the corrected packet at `c15_native_seven_full_corrected` in the workstream index.
+
 # Independent C15 wide-chamber referee
 Cold SHA-gated Python replay in fresh Mac directory, output byte-identical to submitted gate.log. Earlier independent native original projected integer-residual/Gram replay covers its nearest-neighbor geometry and directed parent constants.
 

@@ -1,0 +1,2 @@
+# C15: corrected wide-complement bounds and original seven-sphere bridge
+The physical axial second moment is 1−w+(4w−1)A/k, not the former 3w−1 coefficient. This supersedes the previous wide-complement numerical bounds. Paying the conditioning penalty only on the leaves (the event leaves the root full conditional unchanged) recovers all three strict integrated signs. A separate original common-law seven-sphere roster has upper bound −2.59e−8, with links 8–9 fixed. No all-nine or full-Haar sign or acceptance change. See [proof](native/c15_native_seven_full_bridge.md).
