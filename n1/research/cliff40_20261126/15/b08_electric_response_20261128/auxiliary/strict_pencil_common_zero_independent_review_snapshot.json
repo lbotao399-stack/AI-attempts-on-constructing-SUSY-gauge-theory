@@ -1,0 +1,50 @@
+{
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/independent_science",
+  "human_operator": "Li Botao",
+  "review_type": "distinct internal AI analytic and scope review",
+  "input_commit": "1720a3f3f4ee8fa7eec212b41b415f98b860664a",
+  "accepted_scope": "complete auxiliary canonical logical control only",
+  "actual_Wilson_root_or_no_go_claim": false,
+  "score_unchanged": "202/5 = 40.40",
+  "primary_scientific_groups": 23,
+  "provenance_groups_excluded": 1,
+  "reviewer_replays_excluded_from_primary_count": true,
+  "files": [
+    {
+      "file": "strict_pencil_common_zero.md",
+      "bytes": 13396,
+      "sha256": "b3367b49a4968605131c5336f4cb714429d28c905c47b205f9e04c5f0651f135",
+      "git_blob": "027e3052f4c30460f6997ba23c2604fa7c732bc8"
+    },
+    {
+      "file": "verify_strict_pencil_common_zero.py",
+      "bytes": 14000,
+      "sha256": "e15f42ab8b44bff5d1163aa91e7efd42d53f9f1c65be1ed7878a31535a62285d",
+      "git_blob": "69ba7e17186a30efee021f15735c2864d2208bd7"
+    },
+    {
+      "file": "strict_pencil_common_zero_certificate.json",
+      "bytes": 11304,
+      "sha256": "a7678ac0afc7596b5cc83d0f934648fc07301e2b23a6000ea907c6adc31bf02c",
+      "git_blob": "b1b120234c18996e0317ed38e7b262e5ac3cc1fb"
+    },
+    {
+      "file": "review_strict_pencil_common_zero.py",
+      "bytes": 5689,
+      "sha256": "dfcb4649423d37329634774df598acdcff821f4096a77b7108960b20587ce588",
+      "git_blob": "9db7fc23f3ae230f0b48e677e20a9023033c4c24"
+    },
+    {
+      "file": "strict_pencil_common_zero_independent_trace_replay.json",
+      "bytes": 2130,
+      "sha256": "4ac8a20e03839c5b98baf3bafdb6d36c72e099be4bfc682889e3367c77b04ea9",
+      "git_blob": "507e674f3cdc44da7bece9f4d1ef409fad85aab4"
+    },
+    {
+      "file": "strict_pencil_common_zero_independent_review.md",
+      "bytes": 6367,
+      "sha256": "a34ae63b3146c3c9b1c7624d4e65704be58a98557232882db3436d80adfc25d4",
+      "git_blob": "f0d56c8e077fe0c6564d881ec2b14df6995b762f"
+    }
+  ]
+}

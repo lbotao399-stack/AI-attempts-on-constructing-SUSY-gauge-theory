@@ -1,0 +1,70 @@
+{
+  "schema": "original-electric-magnetic-derivative-gram-sources-v1",
+  "input_commit": "1720a3f3f4ee8fa7eec212b41b415f98b860664a",
+  "sources": [
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/shape/strict_physical_wronskian.md",
+      "local_path": "sources/strict_physical_wronskian.md",
+      "git_blob": "34f54280596bfc1cf3ee0f00cae5a18413ee9939",
+      "sha256": "7e1c4def2b2676ab96edc83b67eba417d3a1c075f677bc7faad03688cdf7b87f",
+      "bytes": 19266,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1720a3f3f4ee8fa7eec212b41b415f98b860664a/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/shape/strict_physical_wronskian.md"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/shape/inputs/full_physical_chi_faithfulness.md",
+      "local_path": "sources/full_physical_chi_faithfulness.md",
+      "git_blob": "ee95a1b141c71ea87b3517a13e53c56088ebb60c",
+      "sha256": "e3b314c69a94f438107aa726cf397376010fc1cad520c7f49825f6e467a03c17",
+      "bytes": 16185,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1720a3f3f4ee8fa7eec212b41b415f98b860664a/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/shape/inputs/full_physical_chi_faithfulness.md"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/shape/inputs/source_transfer_theorem.md",
+      "local_path": "sources/source_transfer_theorem.md",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+      "bytes": 23939,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1720a3f3f4ee8fa7eec212b41b415f98b860664a/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/shape/inputs/source_transfer_theorem.md"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/shape/inputs/physical_current_discrete_wronskian.md",
+      "local_path": "sources/physical_current_discrete_wronskian.md",
+      "git_blob": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528",
+      "bytes": 17900,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1720a3f3f4ee8fa7eec212b41b415f98b860664a/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/shape/inputs/physical_current_discrete_wronskian.md"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_critical_control/signal/full_electric_wronskian_control.md",
+      "local_path": "sources/full_electric_wronskian_control.md",
+      "git_blob": "139a31fd2e2d88c5f52b09393a306757fc59adee",
+      "sha256": "d2675396204dd1fd382b820fc09691776aa7c02344f1dd0ff1622749f9e3c56b",
+      "bytes": 19760,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1720a3f3f4ee8fa7eec212b41b415f98b860664a/n1/research/cliff40_20261126/15/b08_critical_control/signal/full_electric_wronskian_control.md"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_local_current_control_20261128/physical_current/conditioning_attempt.md",
+      "local_path": "sources/conditioning_attempt.md",
+      "git_blob": "9d676b3f6e9ced5fc88dce128b0e6fb7755a3842",
+      "sha256": "dbe22ac259c52af4731f5d6241a6aa8a436ddf8503d25c197926b381d4839c28",
+      "bytes": 9959,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1720a3f3f4ee8fa7eec212b41b415f98b860664a/n1/research/cliff40_20261126/15/b08_local_current_control_20261128/physical_current/conditioning_attempt.md"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/original_ward_common_zero_geometry.md",
+      "local_path": "sources/original_ward_common_zero_geometry.md",
+      "git_blob": "878b4443251dbf02417eccb338b9781de718b051",
+      "sha256": "acd66485703e2d4f2982a25d0f12f99d20a39f3c8066bb224a266f18043739ef",
+      "bytes": 13784,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1720a3f3f4ee8fa7eec212b41b415f98b860664a/n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/original_ward_common_zero_geometry.md"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/inputs/original_condition.md",
+      "local_path": "sources/original_condition.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "bytes": 15030,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1720a3f3f4ee8fa7eec212b41b415f98b860664a/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/inputs/original_condition.md"
+    }
+  ]
+}

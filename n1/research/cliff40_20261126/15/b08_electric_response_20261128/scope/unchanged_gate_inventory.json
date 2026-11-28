@@ -1,0 +1,827 @@
+{
+  "input_commit": "1720a3f3f4ee8fa7eec212b41b415f98b860664a",
+  "ledger_git_blob": "4a0f975695c375749f5ec003b4810b16af37dee8",
+  "ledger_sha256": "7128ab57193343c176e7e105fd082e77a63894406b4c322588fff8540282866b",
+  "map_version": "1.3.0",
+  "milestone_count": 75,
+  "atomic_gate_count": 81,
+  "incomplete_wilson_gate_count": 41,
+  "wilson_score": "202/5",
+  "requested_threshold": "809/20",
+  "smallest_incomplete_wilson_weight": "1/5",
+  "next_available_wilson_score": "203/5",
+  "weight_histogram": {
+    "1/5": 3,
+    "1": 17,
+    "2": 21
+  },
+  "all_incomplete_wilson_gates": [
+    {
+      "id": "B08.3",
+      "title": "Actual physical mass tuning at each required regulator",
+      "weight": "1/5",
+      "status": "partial",
+      "dependencies": [
+        "B08.1",
+        "B08.2"
+      ],
+      "acceptance": [
+        "Prove actual physical mass tuning at every regulator required by the construction and its specified coupling data, either by exact critical roots or by quantitatively controlled residuals sufficient for the original physical zero-soft-mass limit. Fixed-period ordered weak-coupling roots alone are insufficient.",
+        "Supply the existence estimates used by the chosen construction on the actual physical law. Opposite endpoint signs and a controlled response are a sufficient method, not additional mandatory assumptions when another complete existence proof is supplied.",
+        "If an output coupling is prescribed, solve the mass condition at that same physical coupling rather than at a different held-fixed parameter. A zero of a named auxiliary scalar coordinate is insufficient without its exact physical relation."
+      ],
+      "route_acceptance": [
+        "Construct actual Wilson bare masses on the prescribed interacting coupling data at every required cutoff, in a verified parameter interval, either with exact original Ward mass zero or with quantified residuals whose product with N tends to zero on the required sequence. Keep the original physical condition and every term needed by the tuning argument.",
+        "If a fixed physical output coupling is part of the chosen construction, provide simultaneous coupling/mass solvability; a fixed-bare-coupling bracket or an unproved mixed-response hypothesis does not meet that requirement."
+      ],
+      "remaining_condition": "Fixed-period small-coupling roots do not give actual physical mass tuning or residuals sufficient for N times the original Ward mass to tend to zero on the required running sequence or at a prescribed coupled output parameter. The needed physical existence or residual-control suppliers remain open.",
+      "excluded_claims": []
+    },
+    {
+      "id": "B08.4",
+      "title": "Compatible interacting bare trajectory and additive tuning",
+      "weight": "1/5",
+      "status": "open",
+      "dependencies": [
+        "B08.1",
+        "B08.2",
+        "B08.3"
+      ],
+      "acceptance": [
+        "Select the mass and coupling choices, including any controlled tuning residuals from part 3, as one compatible interacting bare trajectory over the cutoffs and physical scales of the stated construction, with the quantitative additive tuning and uniformity needed by original B08.",
+        "Keep the selected parameters inside the admissible parameter domains used in the mass argument. Establish compatibility and the original physical soft-mass limit for this same family; unrelated solutions at separate regulators do not suffice.",
+        "A direct trajectory construction is allowed. This part does not add full C14/C15 ultraviolet closure, a mandatory renormalization-map implementation, an infinite-volume theorem or a mass-gap theorem."
+      ],
+      "route_acceptance": [
+        "Prove a single compatible Wilson bare trajectory with the required additive mass counterterm control and N times the original physical Ward mass tending to zero on the stated running-coupling/cutoff sequence. The controlled residual option in part 3 remains admissible; exact roots are a sufficient method.",
+        "Any backward or joint blocking argument must retain its complete physical action and source dependence. A direct proof meeting the same trajectory statement is equally admissible."
+      ],
+      "remaining_condition": "No compatible full interacting critical bare trajectory on the prescribed cutoff sequence has been proved with the required additive tuning and common parameter domain.",
+      "excluded_claims": []
+    },
+    {
+      "id": "B08.5",
+      "title": "Critical locality/source domain and physical soft-mass identification",
+      "weight": "1/5",
+      "status": "partial",
+      "dependencies": [
+        "B08.1",
+        "B08.2",
+        "B08.3",
+        "B08.4"
+      ],
+      "acceptance": [
+        "Prove that the actual critical trajectory remains in the locality and complete physical-source domain needed by its interacting construction, with the normalization, contacts and uniformities used there.",
+        "Identify the declared physical zero-soft-mass condition with the soft-gluino-mass coefficient of the complete renormalized local output, including all induced higher-fermion terms and the original conversion to physical units.",
+        "Retain the route-specific native axial-symmetry clause and the Wilson additive-tuning/source-domain clause of original B08. Bare mass zero, a free pole or an unrelated conditional source norm does not close this part."
+      ],
+      "route_acceptance": [
+        "Keep the actual tuned Wilson trajectory within the locality and full physical-source domain used by the construction, including negative bare masses when required.",
+        "Prove the original physical Ward prescription identifies zero renormalized soft mass in the full local output with every induced higher-fermion term and the physical N normalization retained."
+      ],
+      "remaining_condition": "Actual full source/locality control on the shifted trajectory and physical identification of the complete renormalized soft-mass coefficient are not supplied by the finite source or normalized-kernel estimates.",
+      "excluded_claims": []
+    },
+    {
+      "id": "B09",
+      "title": "A common admissible trajectory for chirality, positivity and source control",
+      "weight": "1",
+      "status": "open",
+      "dependencies": [
+        "B02",
+        "B05",
+        "B08",
+        "C16"
+      ],
+      "acceptance": [
+        "Prove the massless/coupling trajectory simultaneously satisfies the actual locality, source, positivity or asymptotic positivity, and quantum chiral-identity hypotheses used downstream.",
+        "Track the chosen finite-volume, infinite-volume, antiperiodic thermal and periodic parity-trace prescriptions explicitly. Establish the boundary/limit prescription actually used for the declared whole-space target; nonvanishing of a periodic supertrace is not required.",
+        "For a native positive comparison, show its error stays small after the physical source rescalings and mass endpoint needed by the target theory."
+      ],
+      "route_acceptance": [],
+      "remaining_condition": "No common physical critical family with this conjunction is established on any route.",
+      "excluded_claims": []
+    },
+    {
+      "id": "C14",
+      "title": "Control the retained massless source sectors under the full gauge law",
+      "weight": "2",
+      "status": "partial",
+      "dependencies": [
+        "C08",
+        "C10"
+      ],
+      "acceptance": [
+        "Prove the physical-resolution infrared/source integrability estimate actually needed for the chosen observables and blocking norm.",
+        "Retain near-zero quartets and topological saturation; use weighted source coefficients or a valid low-moment/resolvent criterion.",
+        "For the chiral-pair route, control the near-zero expectation ratio and separated profile factor, or replace that route by another proved normalization mechanism."
+      ],
+      "route_acceptance": [],
+      "remaining_condition": "Prove the physical normalized source and composite estimates on a mass domain containing the interacting critical trajectory; control any absolute-to-signed partition ratio or replace that comparison by a valid same-measure mechanism.",
+      "excluded_claims": [
+        "Completion from an identity-background marginal tail, a positive auxiliary law, or a bounded-row mean-source theorem alone.",
+        "An interacting critical trajectory or complete continuum hierarchy."
+      ]
+    },
+    {
+      "id": "C15",
+      "title": "Close one complete quantitative physical blocking step",
+      "weight": "2",
+      "status": "open",
+      "dependencies": [
+        "C11",
+        "C12",
+        "C13",
+        "C14"
+      ],
+      "acceptance": [
+        "Combine small-field integration, its complement, massless source control, and operator extraction into one theorem for the same actual regulator.",
+        "Show that every output parameter and interaction satisfies the stated next-step input hypotheses with explicit constants.",
+        "Preserve the declared source normalization, gauge covariance, and axial/breaking law under the same step."
+      ],
+      "route_acceptance": [],
+      "remaining_condition": "Combine the proved C11/C12/C13 components with C14 critical physical-source normalization in the same actual Wilson step, then verify every output parameter, full interaction envelope, source weight and next-input radius.",
+      "excluded_claims": []
+    },
+    {
+      "id": "C16",
+      "title": "Construct the ultraviolet running-parameter trajectory",
+      "weight": "2",
+      "status": "open",
+      "dependencies": [
+        "C09",
+        "C13",
+        "C15"
+      ],
+      "acceptance": [
+        "Solve the relevant/marginal recursion with an explicit renormalization condition at a fixed physical scale.",
+        "Prove bounds for its nonperturbative remainder and show the coupling remains in the domain required by the one-step theorem.",
+        "Relate each tuned bare parameter to the fixed physical data; an arbitrarily chosen logarithmic coupling path alone is insufficient."
+      ],
+      "route_acceptance": [],
+      "remaining_condition": "The coefficient six supplies a perturbative guide. It does not establish the interacting renormalization trajectory.",
+      "excluded_claims": []
+    },
+    {
+      "id": "C17",
+      "title": "Prove uniform analytic induction through arbitrarily many ultraviolet steps",
+      "weight": "2",
+      "status": "open",
+      "dependencies": [
+        "C15",
+        "C16"
+      ],
+      "acceptance": [
+        "Establish the initial hypotheses and iterate the complete quantitative one-step theorem with constants independent of the initial cutoff and number of steps.",
+        "Control accumulated interactions, derivative losses, gauge-domain changes, and source rescalings.",
+        "Provide an explicit summable bound for all claimed remainder sequences in fixed physical units."
+      ],
+      "route_acceptance": [],
+      "remaining_condition": "An identity at every scale has been proved; its coefficient estimates are not uniformly closed as the number of scales grows.",
+      "excluded_claims": []
+    },
+    {
+      "id": "C18",
+      "title": "Control vacuum normalization and normalized source ratios along the induction",
+      "weight": "1",
+      "status": "open",
+      "dependencies": [
+        "C14",
+        "C17"
+      ],
+      "acceptance": [
+        "Extract the extensive vacuum contribution and bound the remaining normalization in the same scale induction.",
+        "Show that normalized retained source functionals inherit the stated uniform bounds after all gauge and fermion integrations.",
+        "Prevent an uncontrolled exponential-in-volume numerator/denominator loss from re-entering physical observables."
+      ],
+      "route_acceptance": [],
+      "remaining_condition": "Existing partition and local-sector estimates are valuable inputs but do not by themselves yield normalized continuum source control.",
+      "excluded_claims": []
+    },
+    {
+      "id": "D01",
+      "title": "Physical two-point convergence after the actual gauge integral",
+      "weight": "2",
+      "status": "partial",
+      "dependencies": [
+        "B09",
+        "C14",
+        "C17",
+        "C18"
+      ],
+      "acceptance": [
+        "For the specified renormalized gauge-invariant two-point family at fixed physical separation and volume, prove convergence as the physical spacing tends to zero under the actual common mass/coupling trajectory.",
+        "Control the full low-energy contribution as the physical window shrinks; combine it with the existing high-energy tail only after both limits are justified.",
+        "Keep the exact contact prescription and all retained physical test rows. Convergence of free cell spectral traces or smooth sampled backgrounds is insufficient."
+      ],
+      "route_acceptance": [],
+      "remaining_condition": "The native finite-resolution tail and resolvent reduction leave the all-field low-energy expectation unresolved; Wilson fixed-spacing operator bounds do not remove the spacing cutoff.",
+      "excluded_claims": []
+    },
+    {
+      "id": "D02",
+      "title": "Higher joint source coefficients at physical resolution",
+      "weight": "2",
+      "status": "partial",
+      "dependencies": [
+        "D01",
+        "C17",
+        "C18"
+      ],
+      "acceptance": [
+        "Obtain uniform physical test-space estimates for every fixed higher-order joint gauge/gluino source coefficient, including zero-mode saturation, and prove the corresponding cutoff convergence or tightness needed by D04.",
+        "Use the full Pfaffian-minor polynomial. Do not replace it by an absolute high moment of an individual propagator: a sixth absolute moment is already known to diverge at finite cutoff.",
+        "State dependence on insertion number, test seminorms and separation without hiding cutoff or volume factors."
+      ],
+      "route_acceptance": [],
+      "remaining_condition": "Mass endpoints and exact all-degree transport are not uniform physical-spacing convergence of the full source hierarchy.",
+      "excluded_claims": []
+    },
+    {
+      "id": "D03",
+      "title": "Distributional regularity and coincident extension of the generating hierarchy",
+      "weight": "2",
+      "status": "open",
+      "dependencies": [
+        "D01",
+        "D02",
+        "C13",
+        "C17"
+      ],
+      "acceptance": [
+        "Give uniform bounds by explicitly specified smooth-test seminorms so the limiting coefficients define distributions in all spacetime arguments.",
+        "Construct the required coincident extensions in one fixed renormalization scheme for the generating physical local-field family; demonstrate compatibility with the separated limits.",
+        "This does not earn the separate supersymmetry-current contact identities in E; it provides the analytic distributional setting for them."
+      ],
+      "route_acceptance": [],
+      "remaining_condition": "Selected bare current subtraction formulas are preparatory evidence, not the complete renormalized physical hierarchy.",
+      "excluded_claims": []
+    },
+    {
+      "id": "D04",
+      "title": "One common continuum hierarchy with consistent source identities",
+      "weight": "1",
+      "status": "open",
+      "dependencies": [
+        "D01",
+        "D02",
+        "D03"
+      ],
+      "acceptance": [
+        "Choose a single regulator sequence/subsequence on which every coefficient in a countable dense test family and every fixed source degree converges.",
+        "Extend by the D03 bounds and prove normalization, multilinearity, graded permutation relations, adjoints, and compatibility of overlapping source lists.",
+        "If only subsequential existence is proved, say so explicitly; uniqueness of every possible regulator sequence is not silently assumed."
+      ],
+      "route_acceptance": [],
+      "remaining_condition": "No common physical-spacing continuum hierarchy has been established.",
+      "excluded_claims": []
+    },
+    {
+      "id": "D05",
+      "title": "A nonzero interacting continuum witness",
+      "weight": "2",
+      "status": "open",
+      "dependencies": [
+        "D04",
+        "C16"
+      ],
+      "acceptance": [
+        "At fixed noncoincident physical tests, establish a declared renormalized interaction witness whose continuum value is incompatible with the full relevant Gaussian/Wick hierarchy, using independently fixed two-point data and composite renormalization prescriptions, or an independently justified physical interaction observable that vanishes in every relevant Gaussian theory.",
+        "A nonzero connected correlator of composite operators is insufficient by itself: composites of Gaussian elementary fields can have nonzero higher connected correlators. Calculate the relevant complete Wick prediction or otherwise prove the proposed witness distinguishes interaction before claiming nontrivial interacting credit.",
+        "Fix the coupling/scale normalization used to interpret the witness and exclude a limit supported only on coincident contacts.",
+        "A positive finite-cutoff chiral pair, a topological index, or a deliberately faster weak-coupling trajectory giving a zero limit does not meet the gate."
+      ],
+      "route_acceptance": [],
+      "remaining_condition": "The interacting logarithmic trajectory lacks the required nonzero separated limiting witness; the chiral-pair ratio and source-profile concentration remain dynamical.",
+      "excluded_claims": []
+    },
+    {
+      "id": "D06",
+      "title": "Full Euclidean covariance of the continuum source hierarchy",
+      "weight": "1",
+      "status": "partial",
+      "dependencies": [
+        "D04",
+        "D10",
+        "C13",
+        "E01"
+      ],
+      "acceptance": [
+        "On the full Euclidean four-space hierarchy obtained in D10, prove continuous translations and Spin(4) covariance with the correct gluino spinor law in the limiting source distributions. A fixed finite torus does not have full Euclidean rotation symmetry.",
+        "For native_original eliminate the symmetry-breaking channels allowed by its actual permutation subgroup; for native_corners do not confuse a finite proper-hypercubic group with full continuous rotations.",
+        "Track any anisotropy counterterms and source mixing in the actual normalized measure."
+      ],
+      "route_acceptance": [],
+      "remaining_condition": "Lattice covariance and smooth-background errors do not establish rotational covariance of the fluctuating continuum hierarchy.",
+      "excluded_claims": []
+    },
+    {
+      "id": "D07",
+      "title": "Reflection positivity of the complete continuum hierarchy",
+      "weight": "1",
+      "status": "partial",
+      "dependencies": [
+        "B02",
+        "D03",
+        "D04",
+        "D10"
+      ],
+      "acceptance": [
+        "On the full Euclidean four-space hierarchy obtained in D10, pass the proved exact or asymptotic reflection-positivity estimate through the declared cutoff/mass/physical-volume limits for every finite linear combination of positive-time physical source words. Use one common limiting hierarchy throughout.",
+        "Retain odd-spinor reflection signs, contacts, and zero-mode-saturated coefficients; positivity of a scalar gauge density is insufficient."
+      ],
+      "route_acceptance": [],
+      "remaining_condition": "Wilson supplies a finite-spacing input, but no continuum hierarchy is yet available; neither native measure has the needed positivity input.",
+      "excluded_claims": []
+    },
+    {
+      "id": "D08",
+      "title": "Positive continuum Hilbert-space and spacetime reconstruction",
+      "weight": "2",
+      "status": "open",
+      "dependencies": [
+        "D03",
+        "D04",
+        "D06",
+        "D07",
+        "D10",
+        "D11"
+      ],
+      "acceptance": [
+        "After D10\u2013D11 establish the full Euclidean four-space hierarchy and preservation of its defining data, reconstruct from that same hierarchy a nonzero physical Hilbert space, cyclic vacuum representation, unitary continuous Minkowski translations/Lorentz transformations and the forward-energy spectrum.",
+        "Verify the regularity and graded Euclidean reconstruction conditions supplied by D03, D06, D07 and D11 for this exact hierarchy. No finite-torus Minkowski or full Poincare reconstruction is used before the physical-volume limit.",
+        "This is the continuum reconstruction. The fixed-spacing finite-volume Hamiltonian in B03 does not complete it."
+      ],
+      "route_acceptance": [],
+      "remaining_condition": "All prerequisite continuum limits and positivity/covariance conditions must refer to one route and one hierarchy.",
+      "excluded_claims": []
+    },
+    {
+      "id": "D09",
+      "title": "Physical local operators, locality and energy-controlled domains",
+      "weight": "2",
+      "status": "open",
+      "dependencies": [
+        "D08",
+        "D03",
+        "E09"
+      ],
+      "acceptance": [
+        "Realize the generating renormalized physical fields as closable operator-valued distributions on a specified dense domain of the reconstructed Hilbert space.",
+        "Prove graded spacelike commutativity, the required energy bounds, and the operator-domain regularity needed for the later supercurrent and charge integrals.",
+        "State separately any electric-observable normality or unbounded-generator estimates; bounded link-function compactness alone does not supply them."
+      ],
+      "route_acceptance": [],
+      "remaining_condition": "No continuum local operator-domain theorem follows from the existing bounded fixed-spacing algebra.",
+      "excluded_claims": []
+    },
+    {
+      "id": "D10",
+      "title": "Full Euclidean four-space hierarchy from controlled physical-volume limits",
+      "weight": "2",
+      "status": "partial",
+      "dependencies": [
+        "D03",
+        "D04",
+        "C17",
+        "C18"
+      ],
+      "acceptance": [
+        "At fixed renormalization scale, obtain the full Euclidean four-space source hierarchy by taking the physical-volume limit of the finite-volume continuum hierarchy, or by an explicitly controlled volume-first/joint limit with a declared common sequence for all compactly supported physical tests and fixed source degrees.",
+        "Control the prescribed boundary conditions and all relevant topological/source sectors. State the lattice, mass and volume limit order exactly, and prove every interchange actually used. A finite physical torus is not Minkowski space, and this gate does not invoke a Minkowski reconstruction.",
+        "Prove volume-uniform distributional estimates sufficient to extend the common limit from the dense test family. A spatial limit at fixed lattice spacing alone cannot complete this gate."
+      ],
+      "route_acceptance": [],
+      "remaining_condition": "No full Euclidean four-space hierarchy has been constructed on any route. Native exact blocking and source criteria still need physical cutoff/infrared and volume control; the Wilson compactness result keeps physical lattice spacings positive.",
+      "excluded_claims": []
+    },
+    {
+      "id": "D11",
+      "title": "Preservation of target-theory data through the chosen limits",
+      "weight": "2",
+      "status": "open",
+      "dependencies": [
+        "D05",
+        "D06",
+        "D07",
+        "D10"
+      ],
+      "acceptance": [
+        "For the D10 full Euclidean four-space hierarchy, preserve normalization, the D05 interaction witness, the fixed renormalization conditions, and the covariance/reflection-positivity statements of D06\u2013D07 through the declared physical-volume or joint limits.",
+        "Supply the remaining local Euclidean reconstructibility criteria, including distributional regularity, graded source symmetry, adjoints and compatible contact extensions, as hypotheses to be used by D08. No already reconstructed Hilbert space or local operator theorem is assumed here.",
+        "Control the interchange or specified order of limits sufficiently to identify the result with the same target scaling theory. Global SU(2) data and the chosen topological angle must agree with the defining functional; do not silently replace the theory by an SO(3) or twisted theory."
+      ],
+      "route_acceptance": [],
+      "remaining_condition": "The finite-cutoff center response is an identification input, not a proof that the full continuum state survives the thermodynamic limit.",
+      "excluded_claims": []
+    },
+    {
+      "id": "D12",
+      "title": "A specified extremal vacuum sector for the charge problem",
+      "weight": "1",
+      "status": "open",
+      "dependencies": [
+        "D08",
+        "D11"
+      ],
+      "acceptance": [
+        "Select a positive-energy physical vacuum representation and establish the chosen cluster/extremality axiom for its local algebra, allowing several inequivalent vacua.",
+        "Give the infrared and boundary conditions in which spatial charges will be defined; distinguish finite-energy vacuum states from domain-wall or string sectors.",
+        "This does not require a mass gap, confinement, a unique vacuum, or an exact condensate value."
+      ],
+      "route_acceptance": [],
+      "remaining_condition": "The required physical continuum vacuum representation has not been constructed.",
+      "excluded_claims": []
+    },
+    {
+      "id": "E07",
+      "title": "Control every source-weighted regulator defect in the physical current limit",
+      "weight": "2",
+      "status": "open",
+      "dependencies": [
+        "E04",
+        "E06",
+        "C14",
+        "C15",
+        "C18"
+      ],
+      "acceptance": [
+        "Bound the physically normalized sum of admissibility-collar source terms, including all coupling factors and growing support sums, by an explicit quantity tending to zero, or prove their required signed cancellation.",
+        "Control the reconstruction-versus-continuum variation against the source-weighted low-energy modes; a small volume fraction of rough boxes is insufficient without an eigenfunction-weight bound.",
+        "Control the derivative of the extra gauge-action terms relative to the continuum curvature force in the same normalized source functional.",
+        "Control the differentiated fermion minors and backreaction in the complete defect. For an alternative regulator, enumerate and control its corresponding actual defects instead of silently declaring these absent."
+      ],
+      "route_acceptance": [],
+      "remaining_condition": "The existing collar factor is small relative to an uncontrolled spectral majorant. Smooth/static background agreement does not control the dynamical integral.",
+      "excluded_claims": []
+    },
+    {
+      "id": "E08",
+      "title": "Establish local nonperturbative renormalizability of the full supersymmetry-breaking insertion",
+      "weight": "2",
+      "status": "open",
+      "dependencies": [
+        "E01",
+        "E06",
+        "C13",
+        "C17",
+        "C18"
+      ],
+      "acceptance": [
+        "Prove that the complete quantum Ward defect admits a local insertion expansion with uniformly controlled remainder on the actual fluctuating measure, using the actual regulator-specific channel basis.",
+        "Include relevant, marginal, equation-of-motion, and coincident-source terms, with one common choice of local coefficients.",
+        "A direct nonperturbative argument yielding the same local renormalized defect and remainder may replace an expansion; a perturbative all-orders statement alone does not close this milestone."
+      ],
+      "route_acceptance": [],
+      "remaining_condition": "Finite-dimensional operator classification is not an expansion theorem for a quantum insertion.",
+      "excluded_claims": []
+    },
+    {
+      "id": "E09",
+      "title": "Construct and normalize the renormalized supercurrent distribution",
+      "weight": "1",
+      "status": "open",
+      "dependencies": [
+        "E05",
+        "E08",
+        "D04"
+      ],
+      "acceptance": [
+        "Specify a common mixing/normalization prescription for the current and prove convergence of all its smeared correlations with the declared physical observable algebra.",
+        "Fix its overall normalization by a physical transformation identity, including allowed improvement terms, rather than a vacuum energy subtraction.",
+        "Prove that the local prescription is independent of which spectator was used to determine its coefficients."
+      ],
+      "route_acceptance": [],
+      "remaining_condition": "A finite-spacing bounded source operator is not a physically rescaled continuum current.",
+      "excluded_claims": []
+    },
+    {
+      "id": "E10",
+      "title": "Prove renormalized gauge and gluino equations of motion with their source contacts",
+      "weight": "1",
+      "status": "partial",
+      "dependencies": [
+        "E06",
+        "E08",
+        "D04"
+      ],
+      "acceptance": [
+        "Prove the renormalized Schwinger-Dyson identities for the gauge and Majorana fields in the same continuum source functional.",
+        "Identify every contact term when these equations are inserted beside an arbitrary physical composite observable.",
+        "Show that replacing an equation-of-motion term in the current-channel classification produces only those prescribed contacts."
+      ],
+      "route_acceptance": [],
+      "remaining_condition": "Classical equations of motion cannot be substituted inside a renormalized quantum product without this contact theorem.",
+      "excluded_claims": []
+    },
+    {
+      "id": "E11",
+      "title": "Prove separated supersymmetry Ward identities for every physical insertion",
+      "weight": "1",
+      "status": "open",
+      "dependencies": [
+        "E07",
+        "E09",
+        "E10",
+        "E15"
+      ],
+      "acceptance": [
+        "Show that the divergence of the renormalized current vanishes against every finite collection of physically separated gauge-invariant observables in the common continuum theory.",
+        "Retain both chiralities of the full supersymmetry parameter and all source-saturated topological sectors.",
+        "Prove the required limit exchanges and distributional continuity; a single zero-momentum or two-source test is insufficient."
+      ],
+      "route_acceptance": [],
+      "remaining_condition": "The algebraic square on bosonic Fourier probes does not imply the single-variation identity on fermionic observables.",
+      "excluded_claims": []
+    },
+    {
+      "id": "E12",
+      "title": "Fix all single-supercurrent transformation contacts",
+      "weight": "2",
+      "status": "partial",
+      "dependencies": [
+        "E09",
+        "E10",
+        "E11"
+      ],
+      "acceptance": [
+        "Determine the local contact distribution when a renormalized supercurrent collides with each generator of the physical observable algebra and its allowed composite products.",
+        "Show that the resulting operation is the intended full supersymmetry transformation, with exact coefficients, fermionic signs, and operator mixing.",
+        "Retain improvement/contact-scheme freedom explicitly and prove that it preserves the already fixed physical transformation normalization."
+      ],
+      "route_acceptance": [],
+      "remaining_condition": "The numerical contact coefficient for one vacuum pairing is not the normalization of every supersymmetry transformation.",
+      "excluded_claims": []
+    },
+    {
+      "id": "E13",
+      "title": "Construct overlapping multi-current products and their local algebra contacts",
+      "weight": "2",
+      "status": "open",
+      "dependencies": [
+        "E12",
+        "E14",
+        "E15"
+      ],
+      "acceptance": [
+        "Renormalize products with two and then arbitrary finitely many supercurrent insertions on coincident and nested collision diagonals.",
+        "Determine the local current-current contact that supplies the stress tensor and all gauge, derivative, improvement, or possible surface terms.",
+        "Prove compatibility of different collision orders and overlapping subtractions. This is local distributional data; charge-operator anticommutators on a common Hilbert domain are counted separately in gate F."
+      ],
+      "route_acceptance": [],
+      "remaining_condition": "A four-fermion source bound or an ordinary classical closure calculation is not a renormalized current-current operator identity.",
+      "excluded_claims": []
+    },
+    {
+      "id": "E14",
+      "title": "Identify the renormalized stress tensor and its translation Ward identities",
+      "weight": "1",
+      "status": "open",
+      "dependencies": [
+        "D08",
+        "E08",
+        "E10"
+      ],
+      "acceptance": [
+        "Construct the local renormalized stress tensor with a fixed normalization in the same continuum theory.",
+        "Prove its insertion translation Ward identities, including contacts and allowed improvement terms, and identify its integrated action with the translation generators reconstructed in gate D.",
+        "Specify the physical vacuum-energy normalization needed by the supersymmetry algebra. A finite-volume Hamiltonian shifted to have zero ground energy does not establish this identification."
+      ],
+      "route_acceptance": [],
+      "remaining_condition": "Kinematic translation generators and their local stress-tensor identification are distinct theorems.",
+      "excluded_claims": []
+    },
+    {
+      "id": "E15",
+      "title": "Resolve supersymmetry consistency and possible quantum anomalies on the physical measure",
+      "weight": "1",
+      "status": "open",
+      "dependencies": [
+        "E06",
+        "E08",
+        "E10",
+        "E14",
+        "A09"
+      ],
+      "acceptance": [
+        "Establish the quantum consistency identities among the full supersymmetry, gauge, and translation variations for the physical renormalized source functional.",
+        "Prove that any allowed residual supersymmetry breaking is removable by the permitted local counterterms, or show it vanishes directly, while preserving physical gauge invariance and the established global anomaly data.",
+        "Apply the argument on fluctuating configurations and source sectors, including strata where the vacuum density vanishes; a formal local-functional assumption cannot stand in for that step."
+      ],
+      "route_acceptance": [],
+      "remaining_condition": "Do not demand an exact beta function in a particular scheme here, and do not award the already counted mixed chiral-center anomaly a second point.",
+      "excluded_claims": []
+    },
+    {
+      "id": "E16",
+      "title": "Close one compatible renormalized supersymmetry source functional",
+      "weight": "1",
+      "status": "open",
+      "dependencies": [
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15"
+      ],
+      "acceptance": [
+        "Assemble the current, stress tensor, single-insertion and multi-current contacts into one local renormalized generating functional or equivalent complete compatible hierarchy.",
+        "Prove compatibility with restriction to fewer sources, conjugation, fermionic permutation signs, and all already fixed physical normalization conditions.",
+        "Show that all four real supersymmetries act in this same functional, with no spectator-dependent subtraction, change of regulator, discarded sector, or reliance on a twisted subsector."
+      ],
+      "route_acceptance": [],
+      "remaining_condition": "Several separately normalized selected correlators do not constitute the complete quantum symmetry structure.",
+      "excluded_claims": []
+    },
+    {
+      "id": "F01",
+      "title": "Well-defined localized supercharge approximants",
+      "weight": "1",
+      "status": "open",
+      "dependencies": [
+        "D09",
+        "D12",
+        "E09"
+      ],
+      "acceptance": [
+        "Starting from the renormalized physical supercurrent supplied by E, define its time-smeared spatial integrals with explicit smooth cutoff functions and full spinor indices.",
+        "Prove these operators act on a specified dense physical domain with quantitative energy/domain estimates; do not introduce a truncated state space."
+      ],
+      "route_acceptance": [],
+      "remaining_condition": "A local current Ward identity does not by itself define an unbounded spatial charge.",
+      "excluded_claims": []
+    },
+    {
+      "id": "F02",
+      "title": "Infrared limit of the supercharge operators",
+      "weight": "2",
+      "status": "open",
+      "dependencies": [
+        "F01",
+        "D12",
+        "E11"
+      ],
+      "acceptance": [
+        "Prove that the localized charge approximants converge on the stated dense domain as their spatial support tends to all space.",
+        "Show independence of the chosen spatial cutoff profile and auxiliary time smearing within the allowed class.",
+        "Control massless long-distance and boundary contributions without assuming a spectral mass gap."
+      ],
+      "route_acceptance": [],
+      "remaining_condition": "No global charge limits or profile-independence estimates have been established.",
+      "excluded_claims": []
+    },
+    {
+      "id": "F03",
+      "title": "Time independence and absence of charge leakage",
+      "weight": "1",
+      "status": "open",
+      "dependencies": [
+        "F02",
+        "E11",
+        "D08"
+      ],
+      "acceptance": [
+        "Prove the limiting charges are independent of time and commute with physical time translations, or their Hamiltonian generator, on the stated domain in the required sense.",
+        "Pass the local current conservation equation to the global charge only after estimating the spatial boundary flux."
+      ],
+      "route_acceptance": [],
+      "remaining_condition": "Local divergence identities leave possible surface contributions and domain-limit exchanges.",
+      "excluded_claims": []
+    },
+    {
+      "id": "F04",
+      "title": "Closability and Majorana adjoint relations",
+      "weight": "1",
+      "status": "open",
+      "dependencies": [
+        "F02",
+        "D09"
+      ],
+      "acceptance": [
+        "Show every charge and conjugate charge is densely defined and closable, and prove the physical adjoint relation between the two spinor chiralities.",
+        "Identify domains of the closed operators and do not infer an adjoint relation solely from formal Euclidean Grassmann conjugation."
+      ],
+      "route_acceptance": [],
+      "remaining_condition": "There are no constructed physical charge operators whose adjoints can yet be controlled.",
+      "excluded_claims": []
+    },
+    {
+      "id": "F05",
+      "title": "One dense invariant domain for charge products",
+      "weight": "2",
+      "status": "open",
+      "dependencies": [
+        "F03",
+        "F04",
+        "D09"
+      ],
+      "acceptance": [
+        "Construct a dense domain invariant under the supercharges, conjugates, physical translation generators and the relevant local observable operations.",
+        "Prove that the products entering all anticommutators are defined there and that charge-limit operations can be exchanged with those products.",
+        "Vacuum inclusion and vacuum annihilation are checked separately in F10; do not assume them while constructing the excited-state domain."
+      ],
+      "route_acceptance": [],
+      "remaining_condition": "Formal Ward identities do not supply domains for products of unbounded charges.",
+      "excluded_claims": []
+    },
+    {
+      "id": "F06",
+      "title": "Correct supersymmetry action on the physical observable algebra",
+      "weight": "1",
+      "status": "open",
+      "dependencies": [
+        "F05",
+        "E12",
+        "E16"
+      ],
+      "acceptance": [
+        "Prove the graded commutators of the limiting charges with a generating family of renormalized physical local operators equal their prescribed supersymmetry variations.",
+        "Retain equations-of-motion contacts only where justified by the quantum insertion identities; show extension to the generated algebra.",
+        "The statement concerns the physical Hilbert space, not merely a cohomology class or a local formal master action."
+      ],
+      "route_acceptance": [],
+      "remaining_condition": "The physical charge representation and its action on renormalized operators are unproved.",
+      "excluded_claims": []
+    },
+    {
+      "id": "F07",
+      "title": "Spinor covariance and translation compatibility of the charges",
+      "weight": "1",
+      "status": "open",
+      "dependencies": [
+        "F05",
+        "D08",
+        "E14"
+      ],
+      "acceptance": [
+        "Prove that the charge operators transform in the required Weyl-spinor representations under the reconstructed Lorentz group.",
+        "Prove their commutators with physical translations and their covariance domains, retaining the full spinor indices."
+      ],
+      "route_acceptance": [],
+      "remaining_condition": "Correct spinor transformation of a formal current is insufficient for the global unbounded operators.",
+      "excluded_claims": []
+    },
+    {
+      "id": "F08",
+      "title": "The mixed charge anticommutator equals physical four-momentum",
+      "weight": "2",
+      "status": "open",
+      "dependencies": [
+        "F05",
+        "F06",
+        "F07",
+        "E13",
+        "E14"
+      ],
+      "acceptance": [
+        "On the common invariant domain, prove the mixed supercharge/conjugate anticommutator is exactly twice the spinor contraction of the same physical momentum generator reconstructed in D.",
+        "Fix the coefficient from the renormalized current-current contact identity, and rule out extra scalar constants, gauge remainders and contact anomalies in the specified physical sector.",
+        "An equality between formal transformations, expectation values in a few states, or finite matrices is insufficient."
+      ],
+      "route_acceptance": [],
+      "remaining_condition": "The physical operator algebra, normalization and domain-limit exchanges remain open.",
+      "excluded_claims": []
+    },
+    {
+      "id": "F09",
+      "title": "Same-chirality algebra and the allowed surface/topological terms",
+      "weight": "2",
+      "status": "open",
+      "dependencies": [
+        "F05",
+        "F06",
+        "F08",
+        "E13",
+        "E16"
+      ],
+      "acceptance": [
+        "Prove the same-chirality charge anticommutators vanish in the specified finite-energy vacuum sector, or derive and explicitly identify the correct allowed extension for any additional sector being claimed.",
+        "Show gauge-transformation terms act trivially on physical states and treat surface/domain-wall/string charges by stated boundary conditions, not by discarding field components.",
+        "Verify consistency of the completed graded algebra on the common domain."
+      ],
+      "route_acceptance": [],
+      "remaining_condition": "The distinction between the vacuum-sector algebra and possible extended algebras in other sectors has not been resolved constructively.",
+      "excluded_claims": []
+    },
+    {
+      "id": "F10",
+      "title": "A supersymmetric vacuum in the constructed theory",
+      "weight": "2",
+      "status": "open",
+      "dependencies": [
+        "F08",
+        "F09",
+        "D12"
+      ],
+      "acceptance": [
+        "Prove the chosen continuum vacuum lies in the domains of every charge and its adjoint and is annihilated by them.",
+        "Use the same momentum normalization fixed by F08; shifting an arbitrary Hamiltonian ground energy to zero cannot establish this condition.",
+        "Demonstrate absence of infrared charge divergence on the vacuum and distinguish this conclusion from unproved mass-gap or condensate claims."
+      ],
+      "route_acceptance": [],
+      "remaining_condition": "Neither vacuum charge domains nor annihilation by the full physical supercharges has been proved.",
+      "excluded_claims": []
+    }
+  ],
+  "metadata_changed": false
+}

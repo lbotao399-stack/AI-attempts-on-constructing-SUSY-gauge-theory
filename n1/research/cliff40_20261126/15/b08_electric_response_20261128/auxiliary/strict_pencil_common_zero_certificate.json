@@ -1,0 +1,178 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/acceptance_audit",
+  "human_operator": "Li Botao",
+  "date": "2026-11-27",
+  "timezone": "America/Los_Angeles",
+  "host_date_utc": "2026-11-28",
+  "task": "Issue 149; logical auxiliary control for original Wilson B08.3",
+  "scientific_input": "1720a3f3f4ee8fa7eec212b41b415f98b860664a",
+  "source_provenance": [
+    {
+      "file": "auxiliary_sources/verify_full_electric_wronskian_control.py",
+      "bytes": 18752,
+      "sha256": "1cf0c0575511785114f1b755554ceac694bdb80a180f6562d859d700df5784e6",
+      "git_blob": "77474c25697ea9cb0794db1ed9ebd0e313fa6553"
+    },
+    {
+      "file": "auxiliary_sources/physical_current_two_time_bound.md",
+      "bytes": 15518,
+      "sha256": "6d964b992f4dbf152d2c28525bb596d714b7c7a8c4d456097434d232b816d445",
+      "git_blob": "7c9295241c1d17c75791f9d1cacf8eaf2e4f1109"
+    }
+  ],
+  "complete_fock_states": 64,
+  "complex_modes": 6,
+  "spinor_rows": 4,
+  "adjoint_colors": 3,
+  "receipts": [
+    {
+      "N": 36,
+      "t": 12,
+      "h": "6/1",
+      "electric_weight_ratio": "2401514164751985952/32913399541616361",
+      "common_bounded_source_factor": "32913399541616361/2434427564293602313",
+      "full_color_weights": [
+        "32913399541616361/2434427564293602313",
+        "32913399541616361/2434427564293602313",
+        "32913399541616361/2434427564293602313"
+      ],
+      "electric_color_weights": [
+        "32913399541616361/4868855128587204626",
+        "32913399541616361/4868855128587204626",
+        "-2401514164751985952/2434427564293602313"
+      ],
+      "magnetic_color_weights": [
+        "32913399541616361/4868855128587204626",
+        "32913399541616361/4868855128587204626",
+        "1/1"
+      ],
+      "all_source_coefficients_fixed_during_centered_difference": true,
+      "full_trace_data": {
+        "partition": "125600024502906327587142540256378187145342792723971149968158575167074571870481/125600024495595442276809030683012568473761788352838076586266290867594449649664",
+        "c1": "0/1",
+        "c2": "205765861910749559980862177450440630377/53561531684620046354670704781507827214707449399328",
+        "dc1": "0/1",
+        "dc2": "-1284678131331032276547341272248852613112925/444763242524028854294045448288970042353727442557463609",
+        "tau1": "0/1",
+        "tau2": "0/1",
+        "s1": "-1284678131331032276547341272248852613112925/444763242524028854294045448288970042353727442557463609",
+        "s2": "0/1",
+        "wronskian": "264342902971220975229327702245697124262210135072096116555279709803274633286322725/23822200506605121437819281412961264173990065815115786676541236000559445047290047607003962580310269054752",
+        "determinant": "0/1",
+        "ward_numerator": "0/1",
+        "electric_three_time_difference": "3320837681101776575312872464/5926437565792481223328913382198949969",
+        "inequality_slack": "33868027138262104043399265161269810174060018605023719600650738560482672090012529746867971129091138276225915653583322856649383534577801512963944775/236308094828791081336154592870281849252015725408721111012581872121674546890731923310978713528054618777010219036968693072644859028452556301929486166808896657877655808556831205813665160843552"
+      },
+      "centered_derivative_gram": [
+        [
+          "624513128013608944895038800/5926437565792481223328913382198949969",
+          "-624513128013608944895038800/5926437565792481223328913382198949969"
+        ],
+        [
+          "-624513128013608944895038800/5926437565792481223328913382198949969",
+          "48152713225026412433683052613254305491079725/444763242524028854294045448288970042353727442557463609"
+        ]
+      ],
+      "centered_derivative_gram_determinant": "802298358288220884392686574782125352111250473759593806218656656490000/2635861588378076535759319076271601152686332303094112834533602520044302653709372303729178121",
+      "current_pencil_minor": "159167282288052497049382254193603665/11852875131584962446657826764397899938",
+      "all_real_pencils": "Exact quadratic coefficient identities and positive weights, not a finite sample of pencil parameters."
+    },
+    {
+      "N": 39,
+      "t": 13,
+      "h": "13/2",
+      "electric_weight_ratio": "8497786690144879260464128/77633591153406004494963",
+      "common_bounded_source_factor": "77633591153406004494963/8575420281298285264959091",
+      "full_color_weights": [
+        "77633591153406004494963/8575420281298285264959091",
+        "77633591153406004494963/8575420281298285264959091",
+        "77633591153406004494963/8575420281298285264959091"
+      ],
+      "electric_color_weights": [
+        "77633591153406004494963/17150840562596570529918182",
+        "77633591153406004494963/17150840562596570529918182",
+        "-8497786690144879260464128/8575420281298285264959091"
+      ],
+      "magnetic_color_weights": [
+        "77633591153406004494963/17150840562596570529918182",
+        "77633591153406004494963/17150840562596570529918182",
+        "1/1"
+      ],
+      "all_source_coefficients_fixed_during_centered_difference": true,
+      "full_trace_data": {
+        "partition": "14290491676047280673378699175459630350890374738009604415099851175176599668380009/14290491675943303654605827491044985568570230141478465602704075760935190715695104",
+        "c1": "0/1",
+        "c2": "277795485744107122149684869050966116312347016124021026/410670243050365056760668220796287534046897493745271337964055793499",
+        "dc1": "0/1",
+        "dc2": "-6399097922399967103981452583083080975183966263915825489788/12591181241942888822209530777938852431380496150344922704388563248355763",
+        "tau1": "0/1",
+        "tau2": "0/1",
+        "s1": "-6399097922399967103981452583083080975183966263915825489788/12591181241942888822209530777938852431380496150344922704388563248355763",
+        "s2": "0/1",
+        "wronskian": "1777640515677205565025640040519129108343828115938486637620514282647188838557994053282464625120247727488460282488/5170823460919883502673086378856771872433058443307877054700327609372036377544260438494378401029607007452673216738458894679295106014584737",
+        "determinant": "0/1",
+        "ward_numerator": "0/1",
+        "electric_three_time_difference": "23919606739078720314104346059928192245766144/161562619102981610475324603636151663095254218091179357",
+        "inequality_slack": "5905996205795755420972759091305482216016297287015863972431003199597568452661350178904786163163902509431694700377783828643770617447766749385224304001343363676172960428156513241328188195468848677504365914177536/26390673789183377333192426371336541191998293558288272896224405454821909920985423273994479554539283797154784930717780432246792536591360841144740461152864872801189792552827882764819974722759852877590977605477869647296650398550452279429161804024233496832107"
+      },
+      "centered_derivative_gram": [
+        [
+          "345681363897594354189300401978403031406592/12427893777152431575024969510473204853481093699321489",
+          "-345681363897594354189300401978403031406592/12427893777152431575024969510473204853481093699321489"
+        ],
+        [
+          "-345681363897594354189300401978403031406592/12427893777152431575024969510473204853481093699321489",
+          "356622296063855943748352141713816002674697754740055802179452/12591181241942888822209530777938852431380496150344922704388563248355763"
+        ]
+      ],
+      "centered_derivative_gram_determinant": "2212048897529483026710163666968990393749302331946688347128465694056075487493878604241702064971882496/156481863003740452971074893180346240231589711358729730432556072965082069848825098734695512551207137603875943499787982891107",
+      "current_pencil_minor": "1325454369698499779917059010915584478603928745897/147075666001803923964792538585481714242379807092562",
+      "all_real_pencils": "Exact quadratic coefficient identities and positive weights, not a finite sample of pencil parameters."
+    }
+  ],
+  "grouped_scientific_checks": 23,
+  "scientific_checks": [
+    "All six canonical anticommutation relations on all 64 basis states",
+    "All 64 transfer eigenvalues are positive and the norm is exactly one",
+    "N=36, t=12: All electric and magnetic coefficients are nonzero and bounded by one",
+    "N=36, t=12: Full current equals the complete electric plus magnetic columns",
+    "N=36, t=12: All four coherent rows, all colors and all six modes retained",
+    "N=36, t=12: Complete 64-state partition and both thermal images at all centered neighbors",
+    "N=36, t=12: Both original mixed responses and both original common-zero quantities vanish",
+    "N=36, t=12: Full-current Wronskian is strictly positive",
+    "N=36, t=12: Complete centered-derivative Gram equals the exact positive definite formula",
+    "N=36, t=12: Real current pencil is injective in complete unequal-energy transitions",
+    "N=36, t=12: Every real pencil has zero first self-readout and strictly positive second and negative derivative forms",
+    "N=36, t=12: Centered-difference cancellation is not a continuum derivative cancellation",
+    "N=39, t=13: All electric and magnetic coefficients are nonzero and bounded by one",
+    "N=39, t=13: Full current equals the complete electric plus magnetic columns",
+    "N=39, t=13: All four coherent rows, all colors and all six modes retained",
+    "N=39, t=13: Complete 64-state partition and both thermal images at all centered neighbors",
+    "N=39, t=13: Both original mixed responses and both original common-zero quantities vanish",
+    "N=39, t=13: Full-current Wronskian is strictly positive",
+    "N=39, t=13: Complete centered-derivative Gram equals the exact positive definite formula",
+    "N=39, t=13: Real current pencil is injective in complete unequal-energy transitions",
+    "N=39, t=13: Every real pencil has zero first self-readout and strictly positive second and negative derivative forms",
+    "N=39, t=13: Centered-difference cancellation is not a continuum derivative cancellation",
+    "All inherited complete-spinor adjoints and exact Ward/current/commutator identities passed"
+  ],
+  "grouped_provenance_checks": 1,
+  "provenance_checks": [
+    "Both imported complete source files match immutable Git blobs"
+  ],
+  "inherited_exact_assertions": [
+    "N=36, t=12: full trace full coherent adjoints",
+    "N=36, t=12: full trace exact original current readout identity",
+    "N=36, t=12: full trace both complete Ward-Wronskian identities",
+    "N=36, t=12: full trace direct full commutator trace equals all three time values",
+    "N=36, t=12: full trace complete determinant-Wronskian inequality",
+    "N=36, t=12: full trace strict complete current norm and nonnegative Wronskian",
+    "N=39, t=13: full trace full coherent adjoints",
+    "N=39, t=13: full trace exact original current readout identity",
+    "N=39, t=13: full trace both complete Ward-Wronskian identities",
+    "N=39, t=13: full trace direct full commutator trace equals all three time values",
+    "N=39, t=13: full trace complete determinant-Wronskian inequality",
+    "N=39, t=13: full trace strict complete current norm and nonnegative Wronskian"
+  ],
+  "scope": "Complete auxiliary thermal Fock counterexamples. Not the Wilson clover source dictionary, the full Wilson gauge integral, a physical common zero, an actual tuning obstruction, or completion credit."
+}

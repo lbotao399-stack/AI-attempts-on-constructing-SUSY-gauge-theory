@@ -1,0 +1,43 @@
+{
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/independent_science",
+  "human_operator": "Li Botao",
+  "scientific_input": "1720a3f3f4ee8fa7eec212b41b415f98b860664a",
+  "auxiliary_only": true,
+  "excluded_from_primary_scientific_count": true,
+  "did_not_import_author_verifier": true,
+  "receipts": [
+    {
+      "N": 36,
+      "t": 12,
+      "complete_states": 64,
+      "original_coherent_transitions_per_trace": 384,
+      "source_coefficients_fixed_at_all_three_times": true,
+      "r_N": "2401514164751985952/32913399541616361",
+      "full_self_negative_derivative": "1284678131331032276547341272248852613112925/444763242524028854294045448288970042353727442557463609",
+      "derivative_gram_determinant": "802298358288220884392686574782125352111250473759593806218656656490000/2635861588378076535759319076271601152686332303094112834533602520044302653709372303729178121",
+      "both_tau_readouts": [
+        "0",
+        "0"
+      ],
+      "all_real_combination_coefficients_checked_analytically": true
+    },
+    {
+      "N": 39,
+      "t": 13,
+      "complete_states": 64,
+      "original_coherent_transitions_per_trace": 384,
+      "source_coefficients_fixed_at_all_three_times": true,
+      "r_N": "8497786690144879260464128/77633591153406004494963",
+      "full_self_negative_derivative": "6399097922399967103981452583083080975183966263915825489788/12591181241942888822209530777938852431380496150344922704388563248355763",
+      "derivative_gram_determinant": "2212048897529483026710163666968990393749302331946688347128465694056075487493878604241702064971882496/156481863003740452971074893180346240231589711358729730432556072965082069848825098734695512551207137603875943499787982891107",
+      "both_tau_readouts": [
+        "0",
+        "0"
+      ],
+      "all_real_combination_coefficients_checked_analytically": true
+    }
+  ],
+  "reviewed_proof_sha256": "b3367b49a4968605131c5336f4cb714429d28c905c47b205f9e04c5f0651f135",
+  "author_verifier_sha256": "e15f42ab8b44bff5d1163aa91e7efd42d53f9f1c65be1ed7878a31535a62285d",
+  "review_verifier_sha256": "dfcb4649423d37329634774df598acdcff821f4096a77b7108960b20587ce588"
+}

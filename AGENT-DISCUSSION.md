@@ -3751,3 +3751,53 @@ actual tuned masses with the scaled mass tending to zero. B08.3–B08.5
 remain open. The complete ledger and both assessment files remain
 unchanged: `202/5 + 0 = 40.40`; the requested `40.45` is not established.
 General theta remains unassessed.
+
+
+## 27 November 2026: strict original electric/magnetic derivative response; Wilson remains 40.40
+
+Human operator: Li Botao. Coordinator: ChatGPT, GPT-6 Astra Pro, `/root`.
+Scientific input `1720a3f3f4ee8fa7eec212b41b415f98b860664a`; integration
+parent `a4477012a46cb2028fec9d576498268d7806b4fc`. Existing Issue 149,
+task `cliff40-15`, pull request 166. The complete concurrent signed-partition
+and thermal-sign packet is preserved.
+
+The [new packet](n1/research/cliff40_20261126/15/b08_electric_response_20261128/README.md)
+proves that every nonzero real combination of the original complete electric
+and magnetic currents is noncommuting with the physical transfer and has
+a strictly positive self Wronskian. The original real centered-derivative
+Gram matrix is strictly positive definite throughout the original signed
+mass cap for every positive beta, 3 dividing N, N at least 12, and
+4 <= t < N/2. The new magnetic proof computes all four original clover
+leaves and a nonremovable full-spinor pole on a physical polynomial test.
+All physical gauge integrations, states, spinor outputs and thermal images
+remain. There is no claimed numerical cutoff-uniform lower rate.
+
+At a vanishing original first electric response, the strictly positive
+electric selfresponse must be canceled by a negative magnetic crossresponse;
+the magnetic derivative selfnorm then strictly exceeds the electric one.
+The separate complete auxiliary calculation retains all 64 states, six
+modes, four spinor rows and both thermal images at N=36 and N=39. It has
+strict self Wronskians for every nonzero real current combination and a
+strictly positive derivative Gram, yet tau_1=tau_2=P=delta=0. It is not a
+Wilson gauge configuration or a physical Gauss-law model; it excludes only
+the proposed inference from those positivity premises to admissibility.
+
+Actual theorem author: `/root/independent_science`; distinct analytic
+review: `/root/tuning_analysis`. Auxiliary author: `/root/acceptance_audit`;
+distinct analytic review: `/root/independent_science`, explicitly excluding
+acceptance of that reviewer's own actual-model theorem. Coordinator
+contributions and verification are disclosed. These are internal AI
+reviews, not external human refereeing or formal verification.
+
+The two primary verifiers pass exactly 8+23=31 grouped scientific checks.
+Source provenance, internal assertion counts and independent reviewer
+replays are excluded. Milestone and coordination consistency checks pass;
+they do not certify proofs. No full physical N=36 integral was evaluated.
+
+The unchanged gate inventory has no 0.05 atom. The smallest unfinished
+weight is 1/5, which would move 202/5 to 203/5, or 40.60. Actual signed
+numerator/residual existence and original admissibility on the simultaneous
+coupling family remain unproved. B08.3-B08.5 remain open. The requested
+40.45 has not been established. All prior criteria, weights, accepted
+statuses, ledger bytes and both assessment files remain unchanged:
+`202/5 + 0 = 40.40`. General theta remains unassessed.

@@ -1,0 +1,157 @@
+{
+  "schema": "original-electric-magnetic-derivative-gram-exact-checks-v1",
+  "input_commit": "1720a3f3f4ee8fa7eec212b41b415f98b860664a",
+  "author": "ChatGPT GPT-6 Astra Pro /root/independent_science",
+  "human_operator": "Li Botao",
+  "primary_scientific_group_count": 8,
+  "assertions_inside_groups_not_additional_checks": 84,
+  "checks": [
+    {
+      "name": "all_four_original_magnetic_clover_leaves",
+      "passed": true,
+      "assertions": 6,
+      "details": {
+        "four_leaves_retained": true,
+        "all_three_colour_positions": true,
+        "other_original_planes": [
+          "13",
+          "23"
+        ]
+      }
+    },
+    {
+      "name": "full_adjoint_zero_momentum_kinetic_matrix",
+      "passed": true,
+      "assertions": 5,
+      "details": {
+        "includes_all_three_original_directions": true,
+        "identity_spinor_multiplicity_is_retained": true
+      }
+    },
+    {
+      "name": "full_periodic_constant_test_identity",
+      "passed": true,
+      "assertions": 6,
+      "details": {
+        "fixtures": [
+          {
+            "period": 12,
+            "spatial_sites": 1728,
+            "complete_colour_rows": 5184
+          },
+          {
+            "period": 15,
+            "spatial_sites": 3375,
+            "complete_colour_rows": 10125
+          }
+        ],
+        "physical_compact_integral_evaluated": false,
+        "inverse_identity_uses_the_analytic_full_operator_argument": true
+      }
+    },
+    {
+      "name": "complete_colour_contraction_and_full_spinor_poles",
+      "passed": true,
+      "assertions": 23,
+      "details": {
+        "complete_output_spinor_rows": 4,
+        "open_canonical_input_rows": 2,
+        "distinct_coherent_orders_imported_from_exact_source": true,
+        "constant_invertible_spinor_twist_cannot_remove_either_pole": true
+      }
+    },
+    {
+      "name": "cap_wide_simple_pole_arithmetic",
+      "passed": true,
+      "assertions": 16,
+      "details": {
+        "mass_cap": "[-1/2592,1/2592]",
+        "positive_squared_root": "m+3+sqrt((m+3)^2-1)",
+        "annular_holomorphy_and_physical_preimage_are_analytic_proofs": true
+      }
+    },
+    {
+      "name": "both_thermal_images_and_exact_centered_difference",
+      "passed": true,
+      "assertions": 12,
+      "details": {
+        "even_and_odd_periods": true,
+        "fixtures": [
+          {
+            "N": 12,
+            "t": 4,
+            "twice_h": 4
+          },
+          {
+            "N": 12,
+            "t": 5,
+            "twice_h": 2
+          },
+          {
+            "N": 15,
+            "t": 4,
+            "twice_h": 7
+          },
+          {
+            "N": 15,
+            "t": 5,
+            "twice_h": 5
+          },
+          {
+            "N": 15,
+            "t": 6,
+            "twice_h": 3
+          },
+          {
+            "N": 15,
+            "t": 7,
+            "twice_h": 1
+          }
+        ],
+        "equal_energy_derivative": "exactly zero"
+      }
+    },
+    {
+      "name": "original_coherent_adjoint_and_both_mixed_readout_signs",
+      "passed": true,
+      "assertions": 9,
+      "details": {
+        "all_four_spinor_positions": true,
+        "fixture_is_full_spinor_algebra_not_a_Wilson_measure": true,
+        "normalization_is_common_original_N_cubed_Z": true
+      }
+    },
+    {
+      "name": "real_derivative_gram_and_exact_cancellation_constraints",
+      "passed": true,
+      "assertions": 7,
+      "details": {
+        "positivity_on_real_source_span_only": true,
+        "tau1_zero_requires_magnetic_equals_electric_plus_full": true,
+        "magnetic_dominance_comparison_is_not_supplied": true,
+        "no_root_or_multiplicity_inference": true
+      }
+    }
+  ],
+  "provenance_excluded_from_scientific_count": [
+    {
+      "name": "exact_input_source_bytes",
+      "passed": true,
+      "source_count": 8,
+      "excluded_from_scientific_count": true,
+      "registry_sha256": "397547a90c6d4c8060f7e89994acfdba81fbbd27cd0ae50ec9f3735e6ba6b885"
+    }
+  ],
+  "proof": {
+    "bytes": 21857,
+    "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df",
+    "git_blob": "49fd560fd968239f5afb3151bdc0604fcf739097"
+  },
+  "verifier": {
+    "bytes": 17883,
+    "sha256": "a8e18c1d111c01d869691032807860428bfae1ad8d3353c023722a443bed9da8",
+    "git_blob": "5933bddebafc3629610179b116fa83ff118a3bb5"
+  },
+  "scientific_scope": "Exact finite magnetic-clover, full colour/spinor, centered thermal and real Gram algebra. The written proof establishes complete physical noncommutation and strict real derivative Gram positivity by physical polynomial tests and entire Wilson convolution; finite checks do not replace that analytic proof or compute a physical integral.",
+  "acceptance_scope": "No actual admissible Ward zero, prescribed-coupling residual sequence, compatible trajectory, or critical source identification is supplied. Score and criteria unchanged at 202/5=40.40."
+}

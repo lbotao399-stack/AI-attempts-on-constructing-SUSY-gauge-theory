@@ -1,0 +1,122 @@
+{
+  "human_operator": "Li Botao",
+  "coordinator": "ChatGPT GPT-6 Astra Pro /root",
+  "date": "2026-11-27",
+  "timezone": "America/Los_Angeles",
+  "scientific_input": "1720a3f3f4ee8fa7eec212b41b415f98b860664a",
+  "integration_parent": "a4477012a46cb2028fec9d576498268d7806b4fc",
+  "runtime": {
+    "python": "3.12.14",
+    "sympy": "1.14.0"
+  },
+  "primary_grouped_scientific_checks": {
+    "actual_source": 8,
+    "complete_auxiliary": 23,
+    "total": 31
+  },
+  "excluded_counts": [
+    "Two provenance groups",
+    "84 actual-proof assertions within groups",
+    "12 inherited auxiliary assertions within a group",
+    "Distinct reviewer replays",
+    "Bookkeeping checks",
+    "Previously published packet checks"
+  ],
+  "primary_commands": [
+    {
+      "working_directory": "physical",
+      "command": "python3 -I -B verify_original_electric_magnetic_derivative_gram.py --output root_primary_replay.json",
+      "result": "passed; output byte-equivalent to the frozen primary certificate"
+    },
+    {
+      "working_directory": "auxiliary",
+      "command": "python3 -I -B verify_strict_pencil_common_zero.py --check",
+      "result": "passed from final staged location; frozen certificate unchanged"
+    }
+  ],
+  "review_commands": [
+    {
+      "working_directory": "reviews",
+      "command": "python3 -I -B review_electric_magnetic_gram.py --proof ../physical/original_electric_magnetic_derivative_gram.md --output staged_gram_reviewer_replay.json",
+      "result": "passed 6 grouped checks and 66 internal assertions; one separate source-pin group"
+    },
+    {
+      "working_directory": "auxiliary",
+      "command": "python3 -I -B review_strict_pencil_common_zero.py",
+      "result": "executed by distinct reviewer before staging; complete 64-state/384-transition replays at N=36 and N=39 passed"
+    }
+  ],
+  "bookkeeping": [
+    {
+      "command": "python3 -I -B n1/milestones/manage.py check",
+      "result": "valid; 75 milestones,81 atomic gates,Wilson202/5,native25/26"
+    },
+    {
+      "command": "python3 -I -B coordination/manage.py check",
+      "result": "passed;19 tasks,22 PR snapshots,pinned assessment intact"
+    }
+  ],
+  "development_note": "An initial coordinator invocation of the actual-proof verifier with --check was rejected by its argument parser; its documented --output invocation then passed. This was not a scientific assertion failure. The auxiliary note preserves its two corrected development coefficient formulas.",
+  "physical_N36_integral_executed": false,
+  "formal_proof_assistant_executed": false,
+  "assessment": {
+    "ledger_git_blob": "4a0f975695c375749f5ec003b4810b16af37dee8",
+    "both_assessment_git_blob": "6129dd40cc2124f3e68b995aec6caff7312fae50",
+    "unchanged_criteria_weights_and_statuses": true,
+    "new_credit": "0",
+    "score": "202/5",
+    "requested_threshold_reached": false
+  },
+  "pins": {
+    "physical/original_electric_magnetic_derivative_gram.md": {
+      "bytes": 21857,
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df",
+      "git_blob": "49fd560fd968239f5afb3151bdc0604fcf739097"
+    },
+    "physical/verify_original_electric_magnetic_derivative_gram.py": {
+      "bytes": 17883,
+      "sha256": "a8e18c1d111c01d869691032807860428bfae1ad8d3353c023722a443bed9da8",
+      "git_blob": "5933bddebafc3629610179b116fa83ff118a3bb5"
+    },
+    "physical/original_electric_magnetic_derivative_gram_certificate.json": {
+      "bytes": 4917,
+      "sha256": "06d29105f03e62ed548d9fea2afeabeaa66fe7123815b634d5deaad44da6e228",
+      "git_blob": "cbca2c39344b4620b4bfc6f883fe4a5ad1dde925"
+    },
+    "physical/source_registry.json": {
+      "bytes": 5146,
+      "sha256": "397547a90c6d4c8060f7e89994acfdba81fbbd27cd0ae50ec9f3735e6ba6b885",
+      "git_blob": "cad7fdba872dded1d2dc10cf3f8b9311acf8f97b"
+    },
+    "reviews/electric_magnetic_gram_analytic_review.md": {
+      "bytes": 11210,
+      "sha256": "eb050e9157fe49b4fdbb7d05d37b4db61dfeb3e901adb3bd7ea40e30d582bb60",
+      "git_blob": "de4454171fa315f2b083da6aa001686a89ff2fc7"
+    },
+    "reviews/coordinator_verification_and_scope.md": {
+      "bytes": 6240,
+      "sha256": "cbd2d197dfa5dacfb79cb7e9d168ab894a1f26eb72bbed2a4321071fe69105a9",
+      "git_blob": "c1dc7b93b8709a5f447da451f6a1b7f12872db3e"
+    },
+    "auxiliary/strict_pencil_common_zero.md": {
+      "bytes": 13396,
+      "sha256": "b3367b49a4968605131c5336f4cb714429d28c905c47b205f9e04c5f0651f135",
+      "git_blob": "027e3052f4c30460f6997ba23c2604fa7c732bc8"
+    },
+    "auxiliary/verify_strict_pencil_common_zero.py": {
+      "bytes": 14000,
+      "sha256": "e15f42ab8b44bff5d1163aa91e7efd42d53f9f1c65be1ed7878a31535a62285d",
+      "git_blob": "69ba7e17186a30efee021f15735c2864d2208bd7"
+    },
+    "auxiliary/strict_pencil_common_zero_certificate.json": {
+      "bytes": 11304,
+      "sha256": "a7678ac0afc7596b5cc83d0f934648fc07301e2b23a6000ea907c6adc31bf02c",
+      "git_blob": "b1b120234c18996e0317ed38e7b262e5ac3cc1fb"
+    },
+    "auxiliary/strict_pencil_common_zero_independent_review.md": {
+      "bytes": 6367,
+      "sha256": "a34ae63b3146c3c9b1c7624d4e65704be58a98557232882db3436d80adfc25d4",
+      "git_blob": "f0d56c8e077fe0c6564d881ec2b14df6995b762f"
+    }
+  }
+}
