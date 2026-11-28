@@ -1146,3 +1146,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [Sharp G2 tilted-body transfer budget](g2_sharp_terminal_body_tilt_receiver/README.md): signed terminal error receiver with exact tanh(log-oscillation/4) TV and explicit vacuum-factor gap; no physical closure.
 
 - [G1 collective character exception budget](e07_G1_collective_pattern_exception_budget/README.md): exact native lattice pattern regrouping and weighted necessary mass cap, not a measured physical E mass.
+
+- [G2 nonnegative massless reference receiver](g2_massless_reference_minorization/README.md): pinned actual reference integral floor plus one-sided same-law body minorization and signed mismatch; no G2 closure.

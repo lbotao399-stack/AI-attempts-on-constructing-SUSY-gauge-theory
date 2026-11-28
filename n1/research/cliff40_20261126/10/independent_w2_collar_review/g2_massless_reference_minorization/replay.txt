@@ -1,0 +1,2 @@
+$ python3 -I -B packet/check.py
+PASS 3375 exact minorization, signed comparison and unnormalized receiver cases
