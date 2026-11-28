@@ -1,0 +1,7 @@
+absolute
+{"N": 36, "P_drop_exponent": 96053205, "P_orientation_exponent": 96053204, "Pf_threshold_exp": 165123048960, "V": 1679616, "k": 16384, "matched_source_scale_upper_exp": 142767393, "one_amplitude_exponent": 238820600, "scope": "literal original ultra-small tail only", "weighted_probability_exponent": 381587993}
+generator
+{"N": 36, "V": 1679616, "exact_negative_weighted_lower_exponent": 29090949186, "fixed_endpoints": ["-1/2592", "1/2592"], "scope": "full original weighted generator signed part, not K_P endpoint sign", "zero_total_generator_integral": true}
+weak
+V=1679616; E=147053740032000; marked norm lower > 2^-29198484610
+weak / full original marked norm < 2^-147024390381883 < 2^-140737488355328
