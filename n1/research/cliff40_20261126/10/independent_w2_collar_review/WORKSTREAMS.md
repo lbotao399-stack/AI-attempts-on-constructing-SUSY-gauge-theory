@@ -886,3 +886,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - Close the selected B08 two-line cofactor channel to all orders. See [packet](./b08_native_two_line_all_orders/README.md).
 
 - Close all 36 actual B08 pair-restricted transverse incidence channels. See [packet](./b08_native_mixed_pair_all_orders/README.md).
+
+- Certify the natural half-Wilson B08 divided overlap using Markov Jensen. See [packet](./b08_native_weighted_overlap_jensen/README.md).
