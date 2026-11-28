@@ -1,0 +1,2 @@
+# E07: eight genuine same-Wilson spatial moments and a failed extrapolation test
+The original Wilson interaction can be analytically contracted for eight calibration modes at the actual dominant h. The derived rank-eight signed rule has large input sensitivity and provably gives the wrong answer on an admissible omitted whole angle mode. This falsifies using the eight-row rule for sign certification, not the original marked sign.
