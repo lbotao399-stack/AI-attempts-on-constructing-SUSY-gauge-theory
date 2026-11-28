@@ -1,0 +1,41 @@
+{
+  "input_commit": "47c86c54fef029f2fd68d024d02c39a605bd7459",
+  "sources": [
+    {
+      "local_path": "wilson_mass_normalization.md",
+      "path": "n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+      "commit": "47c86c54fef029f2fd68d024d02c39a605bd7459",
+      "git_blob": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+      "sha256": "89bee8ace296063319cd807623e1bc6b8660e6a94cd988baa5f1a67ae5eb0e9c",
+      "bytes": 9511,
+      "use": "normalization theorem input"
+    },
+    {
+      "local_path": "thermal_mass_endpoint.md",
+      "path": "n1/research/stage30_20261124/wilson/axial_mass/thermal_mass_endpoint.md",
+      "commit": "47c86c54fef029f2fd68d024d02c39a605bd7459",
+      "git_blob": "14dc55340136eef63fb2fbaab020697ac6f6c223",
+      "sha256": "ca268e23a6f5322ccfba1a14e022572c14a73d2da77b2274ff98a548f9bb32e9",
+      "bytes": 12322,
+      "use": "normalization theorem input"
+    },
+    {
+      "local_path": "compact_one_loop.md",
+      "path": "n1/research/stage30_20261124/wilson/ward/compact_one_loop.md",
+      "commit": "47c86c54fef029f2fd68d024d02c39a605bd7459",
+      "git_blob": "c36e2e025e723702047675494696c84c477c9d86",
+      "sha256": "de4e6a4bd5af387206a950b3a0a2c367ff2d38a7626758842ac2b92f2ec7d79a",
+      "bytes": 20444,
+      "use": "research input only; not a new theorem supplier"
+    },
+    {
+      "local_path": "positive_reference_wilson_comparison.md",
+      "path": "n1/research/stage45_20261124/compact/positive_reference_wilson_comparison.md",
+      "commit": "47c86c54fef029f2fd68d024d02c39a605bd7459",
+      "git_blob": "54c8bc504bb1884c2b7816aea5a46f34c94df53a",
+      "sha256": "b507a2462b15cc191bdf21fe28f676677bf0ba6f6add81b4cae9a03a79229736",
+      "bytes": 4271,
+      "use": "research input only; not a new theorem supplier"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "input_commit": "47c86c54fef029f2fd68d024d02c39a605bd7459",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/tuning_rg",
+  "sources": [
+    {
+      "local_path": "sources/all_slab_majorana_transfer.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "47c86c54fef029f2fd68d024d02c39a605bd7459",
+      "path": "n1/research/cliff40_20261126/15/b08_defect/saturation/sources/all_slab_majorana_transfer.md",
+      "git_blob": "e43f6139774cd87ca54f764fa8f9705667c8726c",
+      "sha256": "f8501a10badae173cfc3708bfc841ac4042108e7fca0bc33caf35f2a36cd6656",
+      "bytes": 17998
+    },
+    {
+      "local_path": "sources/wilson_mass_normalization.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "47c86c54fef029f2fd68d024d02c39a605bd7459",
+      "path": "n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+      "git_blob": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+      "sha256": "89bee8ace296063319cd807623e1bc6b8660e6a94cd988baa5f1a67ae5eb0e9c",
+      "bytes": 9511
+    },
+    {
+      "local_path": "sources/massless_partition_bound.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "47c86c54fef029f2fd68d024d02c39a605bd7459",
+      "path": "n1/massless_partition_bound.md",
+      "git_blob": "ed24c1081f5381b59cbca5c682aa424269cc8826",
+      "sha256": "a8d7d47c92067f20b25b6ae899da2b0092bca5c6266e2a350d81fae7c5d92176",
+      "bytes": 10406
+    },
+    {
+      "local_path": "sources/vacuum_gauge_integral.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "47c86c54fef029f2fd68d024d02c39a605bd7459",
+      "path": "n1/vacuum_gauge_integral.md",
+      "git_blob": "9a8227879682a96f10b5a62002b02ae515c497b1",
+      "sha256": "2926750ee9bcecf01caefb6d0d716687518d79de1fd3177b8dd7c326886d69f3",
+      "bytes": 21391
+    }
+  ],
+  "contribution_scope": "Audit of parent small-ball bound; stronger accepted mass comparison and tree-coordinate improvement contributed by this agent. Not an independent whole-packet review.",
+  "primary_check_count_added": 0,
+  "new_credit": "0"
+}

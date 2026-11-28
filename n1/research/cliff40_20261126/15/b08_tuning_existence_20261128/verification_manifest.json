@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "human_operator": "Li Botao",
+  "actual_AI_system": "ChatGPT, GPT-6 Astra Pro",
+  "coordinator": "/root",
+  "scientific_input": "47c86c54fef029f2fd68d024d02c39a605bd7459",
+  "integration_parent": "1720a3f3f4ee8fa7eec212b41b415f98b860664a",
+  "integration_tree": "c032d19211527ca52abf17b08b06c385ac6190bb",
+  "repository_prefix": "n1/research/cliff40_20261126/15/b08_tuning_existence_20261128/",
+  "route": "wilson_majorana",
+  "scope": "Theta zero, original unfluxed center background, original thermal signed Wilson-Majorana law. Thermal sign examples are explicitly auxiliary.",
+  "scientific_checks": [
+    {
+      "command": "python3 -I -B tuning_existence40p45/normalization/verify_signed_partition_floor.py",
+      "exit_code": 0,
+      "declared_grouped_exact_checks": 8,
+      "certificate": "normalization/signed_partition_floor_certificate.json",
+      "replay_byte_identical": true,
+      "within_group_coverage": "3888 ordered plaquette cases, including 2592 noncommuting cases"
+    },
+    {
+      "command": "python3 -I -B tuning_existence40p45/sign/verify_full_thermal_numerator_sign.py",
+      "exit_code": 0,
+      "declared_grouped_exact_checks": 8,
+      "certificate": "sign/full_thermal_numerator_sign_certificate.json",
+      "replay_byte_identical": true,
+      "within_group_coverage": "Complete 64-state thermal traces at N=36 and N=39 for both signs"
+    }
+  ],
+  "primary_grouped_exact_check_total": 16,
+  "counting_boundary": "Source pins, inherited assertions, within-group cases, repeated replays and repository consistency tests are not added to the 16 scientific groups.",
+  "repository_checks": [
+    {
+      "key": "milestone_check",
+      "command": "python3 -I -B n1/milestones/manage.py check",
+      "cwd": "/workspace/scratch/a15222d884fb/audit40p40_current",
+      "exit_code": 0,
+      "output": "{\"valid\": true, \"milestones\": 75, \"total_points\": 100, \"route_scores\": {\"native_original\": 25, \"native_corners\": 26, \"wilson_majorana\": 40.4}, \"main_only_route_scores\": {\"native_original\": 20, \"native_corners\": 21, \"wilson_majorana\": 0}, \"headline\": 40.4, \"cross_route_coverage\": 40.4, \"atomic_gates\": 81, \"assessment_state\": \"reviewed\"}\n"
+    },
+    {
+      "key": "coordination_check",
+      "command": "python3 -I -B coordination/manage.py check",
+      "cwd": "/workspace/scratch/a15222d884fb/audit40p40_current",
+      "exit_code": 0,
+      "output": "Coordination check passed: 19 tasks, 22 PR snapshots, pinned assessment intact. No scientific proof certification.\n"
+    },
+    {
+      "key": "consistency_tests",
+      "command": "python3 -I -B coordination/test_manage.py",
+      "cwd": "/workspace/scratch/a15222d884fb/audit40p40_current",
+      "exit_code": 0,
+      "output": "..................\n----------------------------------------------------------------------\nRan 18 tests in 0.028s\n\nOK\n"
+    }
+  ],
+  "repository_check_input_provenance": "Each local consistency input was verified by Git blob against the integration parent before execution. This packet changes no consistency input or assessment.",
+  "verified_consistency_inputs": [
+    "COORDINATION.md",
+    "CONTRIBUTING.md",
+    "AGENTS.md",
+    "coordination/manage.py",
+    "coordination/project.json",
+    "coordination/test_manage.py",
+    "coordination/assessment.json",
+    "coordination/tasks.json",
+    "n1/AGENTS.md",
+    "n1/milestones/README.md",
+    "n1/milestones/B08_refinement_1_3.md",
+    "n1/milestones/manage.py",
+    "n1/milestones/ledger.json",
+    "n1/milestones/catalog.md",
+    "n1/milestones/assessment.json",
+    "n1/milestones/workflow.md",
+    "n1/milestones/obstructions.md"
+  ],
+  "distinct_internal_AI_reviews": {
+    "normalization": "/root/tuning_sign",
+    "thermal_sign": "/root/tuning_rg",
+    "acceptance_and_novelty": "/root/tuning_scope"
+  },
+  "disclosed_contributions": {
+    "stronger_accepted_mass_comparison_identified_by": "/root/tuning_rg",
+    "coarse_rational_floor_suggested_by": "/root/tuning_scope"
+  },
+  "review_boundary": "Distinct internal AI reviews, not external human refereeing or formal verification.",
+  "frozen_evidence": [
+    {
+      "path": "normalization/explicit_signed_partition_floor.md",
+      "bytes": 8472,
+      "sha256": "054157621c1d2f78a0440e8940bc70257f42878bad147e160387b894f2515afb",
+      "git_blob": "d69be5f68cfd7e2d4b1cea9757565efb5be63d92"
+    },
+    {
+      "path": "normalization/verify_signed_partition_floor.py",
+      "bytes": 5934,
+      "sha256": "5ede517907c82cbbb33225118afdb4f878812c2b7681c10d3c18381fdcee5483",
+      "git_blob": "d780cbd36e03b2fdb32176d3aa4b092fc1f8cff6"
+    },
+    {
+      "path": "normalization/signed_partition_floor_certificate.json",
+      "bytes": 1525,
+      "sha256": "73b70037aa0d4591fa34a0673195d2333e49b7dec46ee15a1b6dbc071562d93d",
+      "git_blob": "de7a2d749297cb0c40ae5e630e9d1bb3dd75f43a"
+    },
+    {
+      "path": "normalization/analytic_review.md",
+      "bytes": 7481,
+      "sha256": "e061437d936feb980cfbdcf95042e63a02c42da3e686db35ab3ba3cd087586ee",
+      "git_blob": "ac734b4be128caf7809995ac14712e6be1e1b446"
+    },
+    {
+      "path": "normalization/analytic_review_snapshot.json",
+      "bytes": 3124,
+      "sha256": "51429bcc1ac795bd81ceae3b9388fe5ba7407e6de2e08e17fad4db9d6c458919",
+      "git_blob": "58b17a25295fc09cb1fe882cd2d885d558d0ead9"
+    },
+    {
+      "path": "sign/positive_endpoint_and_full_thermal_sign_obstruction.md",
+      "bytes": 10248,
+      "sha256": "30c162fd8e69155ed75c22b1ba735a869d7c9ea13e71663e25b59e433ecc46f9",
+      "git_blob": "d133f3b2769ad3f4d18bc8c6cc1e607e10347ac9"
+    },
+    {
+      "path": "sign/verify_full_thermal_numerator_sign.py",
+      "bytes": 10335,
+      "sha256": "010963f15eb8bfa6d57626aaf1322be92213cffd625946df3fbd807cd28930b1",
+      "git_blob": "2bfa77a3bbd3baaf621feaf9f673cbd4bee31fe8"
+    },
+    {
+      "path": "sign/full_thermal_numerator_sign_certificate.json",
+      "bytes": 10739,
+      "sha256": "f7ef1b757cb61377446a8e9cb52535b646fe4f35a2444226e5c1058e70a85ba9",
+      "git_blob": "ff8494634759d8d5afd81ac9f025876518cff8ba"
+    },
+    {
+      "path": "sign/analytic_review.md",
+      "bytes": 5652,
+      "sha256": "26fea53fc3df9fff228ce4480528865d5428a9342a59fa52d4989048e1bd9501",
+      "git_blob": "521e492d4fb0127c3e7a7a14ffd00cbca646b966"
+    },
+    {
+      "path": "sign/analytic_review_snapshot.json",
+      "bytes": 3470,
+      "sha256": "785c6acfb6109e8b513542475362c44dce0120a6628c06eadc979dfa84233283",
+      "git_blob": "0b9d8773deda8bc1ccd5fbf4cdcf6ef24d350701"
+    },
+    {
+      "path": "scope/acceptance_review.md",
+      "bytes": 8952,
+      "sha256": "d67ad6568f57e0c22e31346981488a02cc8941f0cb46e03d23eb8a3c4e763c8f",
+      "git_blob": "0e81aa408a33e846dd80bb1f774ae4f279d3340c"
+    },
+    {
+      "path": "scope/scope_review_receipt.json",
+      "bytes": 11302,
+      "sha256": "9ff3ab52dfea6f8908040bf24db0fc99002cf17da43f0e0df4cba63878097d2e",
+      "git_blob": "174f7068645c9043ad4c6e39c75ae923e0f9c451"
+    },
+    {
+      "path": "rg/cross_packet_relative_endpoint_integration.md",
+      "bytes": 8283,
+      "sha256": "77fe07ea817e8c32d256ad6b760b080b32a6354da02a49e9886cd8cfb2872616",
+      "git_blob": "d9902b9541dca5903533cfde132531c5de68c57c"
+    },
+    {
+      "path": "rg/cross_packet_relative_endpoint_sources.json",
+      "bytes": 4236,
+      "sha256": "bf944ce436de6864cd57a1b97b3c4fbbba01c037227a4d55a5785d4eca7f70c9",
+      "git_blob": "47d0b69c73f315d0d687258b1124e91258b6ad34"
+    },
+    {
+      "path": "rg/cross_packet_commit_observation.json",
+      "bytes": 807,
+      "sha256": "56779bf50f05ed74c1837e16c55181c5f3055301a3376f10b0cdae7e3e4b1f25",
+      "git_blob": "471b2217963ddcd14cc768fc9dce7b758d8a236e"
+    },
+    {
+      "path": "rg/cross_packet_coordinator_review.md",
+      "bytes": 2212,
+      "sha256": "d5869542da994024248831a2d5564ca243dd674810bc81bd7062711e65d1cc40",
+      "git_blob": "a1e9d2e0ed6be8345cdc4dd37c711a95b756149f"
+    }
+  ],
+  "concurrent_integration": {
+    "parent": "1720a3f3f4ee8fa7eec212b41b415f98b860664a",
+    "concurrent_added_files_preserved": 33,
+    "input_blob_count": 2254,
+    "discussion_prior_git_blob": "f7624d6ae5d247c3713b895163ea76cddfec7f69",
+    "pr_description_archive": "history/pr166_body_before_signed_partition.md",
+    "archive": {
+      "path": "history/pr166_body_before_signed_partition.md",
+      "bytes": 6253,
+      "sha256": "82a4559f939f87974c9a7faf90f50ec2204f5f6a0dda339d07dd1bac894d4d60",
+      "git_blob": "78386861a92a9b2948fcd3b0e4e3b82597214d75"
+    },
+    "relative_endpoint_audit": {
+      "note": "rg/cross_packet_relative_endpoint_integration.md",
+      "source_registry": "rg/cross_packet_relative_endpoint_sources.json",
+      "coordinator_review": "rg/cross_packet_coordinator_review.md",
+      "source_copies_verified": 7,
+      "finding": "The partition cancels from every current ratio. Existing determinant response bounds do not control the longitudinal additive mass shift.",
+      "tolerances": "The 1/64 comparison is sufficient, not necessary; it is not a new B08.3 requirement.",
+      "new_credit": "0"
+    }
+  },
+  "preserved_scientific_state": {
+    "map_version": "1.3.0",
+    "milestones": 75,
+    "atomic_gates": 81,
+    "assessment_paths": [
+      "n1/milestones/assessment.json",
+      "coordination/assessment.json"
+    ],
+    "assessment_git_blob": "6129dd40cc2124f3e68b995aec6caff7312fae50",
+    "ledger_path": "n1/milestones/ledger.json",
+    "ledger_git_blob": "4a0f975695c375749f5ec003b4810b16af37dee8",
+    "native_original_score": "25",
+    "native_four_corner_score": "26",
+    "wilson_majorana_score": "202/5",
+    "new_credit": "0"
+  },
+  "full_N36_physical_integral_evaluated": false,
+  "actual_tuned_mass_established": false,
+  "new_normalized_source_bound_established": false,
+  "physical_mass_gap_assumed": false,
+  "general_theta_assessed": false,
+  "remaining_requirements": [
+    "B08.3 actual tuned masses or original residual witnesses with original scaled-mass limit",
+    "B08.4 compatible interacting trajectory",
+    "B08.5 critical locality and source identification"
+  ],
+  "hosted_validation": "A later GitHub workflow result must be checked against the exact published commit; this prepublication manifest does not assert that result."
+}

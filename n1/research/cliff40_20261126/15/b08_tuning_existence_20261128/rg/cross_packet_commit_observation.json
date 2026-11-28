@@ -1,0 +1,22 @@
+{
+  "commit": "1720a3f3f4ee8fa7eec212b41b415f98b860664a",
+  "parent": "47c86c54fef029f2fd68d024d02c39a605bd7459",
+  "tree": "c032d19211527ca52abf17b08b06c385ac6190bb",
+  "files": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_massive_endpoints_20261128/README.md",
+      "git_blob": "813b360bf03f1af3da6362c10ca55cbb7a016d9e",
+      "bytes": 5923
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_massive_endpoints_20261128/relative_current_endpoint_certificate.md",
+      "git_blob": "f9d0c85f533ba487f0870fb211bdbc642c9d6941",
+      "bytes": 8286
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_massive_endpoints_20261128/reference/fixed_mass_reference_endpoints.md",
+      "git_blob": "34942bc9355fc7d790c9d44631b6d6e848164808",
+      "bytes": 15699
+    }
+  ]
+}

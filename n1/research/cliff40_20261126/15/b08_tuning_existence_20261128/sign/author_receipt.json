@@ -1,0 +1,70 @@
+{
+  "input_commit": "47c86c54fef029f2fd68d024d02c39a605bd7459",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/tuning_sign",
+  "human_operator": "Li Botao",
+  "command": "python3 -I -B tuning_existence40p45/sign/verify_full_thermal_numerator_sign.py --write > tuning_existence40p45/sign/author_replay.json",
+  "exit_code": 0,
+  "declared_exact_grouped_checks": 8,
+  "periods": [
+    36,
+    39
+  ],
+  "all_states": 64,
+  "spinor_rows": 4,
+  "source_pins_separate": 3,
+  "python": "3.12.14",
+  "sympy": "1.14.0",
+  "original_Wilson_endpoint_sign_proved": false,
+  "actual_tuned_sequence_proved": false,
+  "new_credit": "0",
+  "files": [
+    {
+      "path": "positive_endpoint_and_full_thermal_sign_obstruction.md",
+      "bytes": 10248,
+      "sha256": "30c162fd8e69155ed75c22b1ba735a869d7c9ea13e71663e25b59e433ecc46f9",
+      "git_blob": "d133f3b2769ad3f4d18bc8c6cc1e607e10347ac9"
+    },
+    {
+      "path": "verify_full_thermal_numerator_sign.py",
+      "bytes": 10335,
+      "sha256": "010963f15eb8bfa6d57626aaf1322be92213cffd625946df3fbd807cd28930b1",
+      "git_blob": "2bfa77a3bbd3baaf621feaf9f673cbd4bee31fe8"
+    },
+    {
+      "path": "full_thermal_numerator_sign_certificate.json",
+      "bytes": 10739,
+      "sha256": "f7ef1b757cb61377446a8e9cb52535b646fe4f35a2444226e5c1058e70a85ba9",
+      "git_blob": "ff8494634759d8d5afd81ac9f025876518cff8ba"
+    },
+    {
+      "path": "author_replay.json",
+      "bytes": 10739,
+      "sha256": "f7ef1b757cb61377446a8e9cb52535b646fe4f35a2444226e5c1058e70a85ba9",
+      "git_blob": "ff8494634759d8d5afd81ac9f025876518cff8ba"
+    },
+    {
+      "path": "source_registry.json",
+      "bytes": 1336,
+      "sha256": "dbb1cd423596ea3fc33daab3ba3ab2b03148563f435c33ece6e5c34fc9f32ddd",
+      "git_blob": "187dee3d2aa33f8c41f2dd3df7f25fece47a3b78"
+    },
+    {
+      "path": "sources/full_electric_wronskian_control.md",
+      "bytes": 19760,
+      "sha256": "d2675396204dd1fd382b820fc09691776aa7c02344f1dd0ff1622749f9e3c56b",
+      "git_blob": "139a31fd2e2d88c5f52b09393a306757fc59adee"
+    },
+    {
+      "path": "sources/verify_full_electric_wronskian_control.py",
+      "bytes": 18752,
+      "sha256": "1cf0c0575511785114f1b755554ceac694bdb80a180f6562d859d700df5784e6",
+      "git_blob": "77474c25697ea9cb0794db1ed9ebd0e313fa6553"
+    },
+    {
+      "path": "sources/current_and_ward.md",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5"
+    }
+  ]
+}

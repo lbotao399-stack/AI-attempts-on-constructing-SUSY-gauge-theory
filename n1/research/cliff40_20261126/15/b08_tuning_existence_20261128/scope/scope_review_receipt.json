@@ -1,0 +1,245 @@
+{
+  "input_commit": "47c86c54fef029f2fd68d024d02c39a605bd7459",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/tuning_scope",
+  "review_type": "Distinct internal AI acceptance, novelty and full-source scope review",
+  "disclosed_contribution": "Suggested the weaker 2^(-63) N^(-6) per-site rational partition floor; not claimed as independent authorship.",
+  "verdict": "accepted within stated scope relative to immutable scientific input; no blocking defect found",
+  "new_credit": "0",
+  "actual_tuned_mass_proved": false,
+  "full_N36_Wilson_integral_evaluated": false,
+  "reviewed_files": [
+    {
+      "path": "normalization/explicit_signed_partition_floor.md",
+      "bytes": 8472,
+      "sha256": "054157621c1d2f78a0440e8940bc70257f42878bad147e160387b894f2515afb",
+      "git_blob": "d69be5f68cfd7e2d4b1cea9757565efb5be63d92"
+    },
+    {
+      "path": "normalization/verify_signed_partition_floor.py",
+      "bytes": 5934,
+      "sha256": "5ede517907c82cbbb33225118afdb4f878812c2b7681c10d3c18381fdcee5483",
+      "git_blob": "d780cbd36e03b2fdb32176d3aa4b092fc1f8cff6"
+    },
+    {
+      "path": "normalization/signed_partition_floor_certificate.json",
+      "bytes": 1525,
+      "sha256": "73b70037aa0d4591fa34a0673195d2333e49b7dec46ee15a1b6dbc071562d93d",
+      "git_blob": "de7a2d749297cb0c40ae5e630e9d1bb3dd75f43a"
+    },
+    {
+      "path": "sign/positive_endpoint_and_full_thermal_sign_obstruction.md",
+      "bytes": 10248,
+      "sha256": "30c162fd8e69155ed75c22b1ba735a869d7c9ea13e71663e25b59e433ecc46f9",
+      "git_blob": "d133f3b2769ad3f4d18bc8c6cc1e607e10347ac9"
+    },
+    {
+      "path": "sign/verify_full_thermal_numerator_sign.py",
+      "bytes": 10335,
+      "sha256": "010963f15eb8bfa6d57626aaf1322be92213cffd625946df3fbd807cd28930b1",
+      "git_blob": "2bfa77a3bbd3baaf621feaf9f673cbd4bee31fe8"
+    },
+    {
+      "path": "sign/full_thermal_numerator_sign_certificate.json",
+      "bytes": 10739,
+      "sha256": "f7ef1b757cb61377446a8e9cb52535b646fe4f35a2444226e5c1058e70a85ba9",
+      "git_blob": "ff8494634759d8d5afd81ac9f025876518cff8ba"
+    },
+    {
+      "path": "scope/fixed_coupling_tuning_strategy.md",
+      "bytes": 6974,
+      "sha256": "15b76ad5a9848ad281597313465409bffc209cbdb4ea5c6d8e5b95a95a2696cf",
+      "git_blob": "c50d56a21cbe1e96c545cdb8fcd14a788087e7ac"
+    },
+    {
+      "path": "scope/B08_3_acceptance_excerpt.json",
+      "bytes": 3646,
+      "sha256": "40ed457690e85757ee5c44bbfba214b5eb97c6bc418bf84486800876bf16cf7c",
+      "git_blob": "58781e3ac45e5bb7d986ac432f663119dc40b2f7"
+    },
+    {
+      "path": "scope/acceptance_review.md",
+      "bytes": 8952,
+      "sha256": "d67ad6568f57e0c22e31346981488a02cc8941f0cb46e03d23eb8a3c4e763c8f",
+      "git_blob": "0e81aa408a33e846dd80bb1f774ae4f279d3340c"
+    },
+    {
+      "path": "scope/source_registry.json",
+      "bytes": 4343,
+      "sha256": "342cbada536fca29bc412dcca197f5226211eb80a957225ab60b6306d4b57436",
+      "git_blob": "20ded85e72ae1cbf8d1b0b1e9217cde570ec4f0d"
+    },
+    {
+      "path": "scope/input_tree_observation.json",
+      "bytes": 8088,
+      "sha256": "b9e9fe10e19daedcc969ba94b681c4b0901b7ffa1be0fc858aeeea0e8cd9ad34",
+      "git_blob": "40a63c51e921700823203ccec3f49baf632b9a9e"
+    }
+  ],
+  "replays": [
+    {
+      "command": "python tuning_existence40p45/normalization/verify_signed_partition_floor.py",
+      "returncode": 0,
+      "frozen_certificate_compared": true,
+      "declared_grouped_exact_checks": 8,
+      "stdout_sha256": "73b70037aa0d4591fa34a0673195d2333e49b7dec46ee15a1b6dbc071562d93d"
+    },
+    {
+      "command": "python tuning_existence40p45/sign/verify_full_thermal_numerator_sign.py",
+      "returncode": 0,
+      "frozen_certificate_compared": true,
+      "declared_grouped_exact_checks": 8,
+      "stdout_sha256": "f7ef1b757cb61377446a8e9cb52535b646fe4f35a2444226e5c1058e70a85ba9"
+    }
+  ],
+  "new_declared_grouped_exact_checks": 16,
+  "counting_boundary": "16 new grouped checks; prior 26, source pins, inherited assertions, fixtures and replays are not added.",
+  "input_tree": {
+    "full_blob_count": 2221,
+    "truncated": false,
+    "source_entries": 20
+  },
+  "source_checks": [
+    {
+      "path": "n1/research/cliff40_20261126/15/joint_domain/complete_mass_recentering.md",
+      "local_path": "tuning_existence40p45/scope/inputs/complete_mass_recentering.md",
+      "git_blob": "17ac6f29e29976770db3f989dff9f553c019c93e",
+      "pinned_bytes_and_tree_match": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/joint_domain/enlarged_free_mass_chart.md",
+      "local_path": "tuning_existence40p45/scope/inputs/enlarged_free_mass_chart.md",
+      "git_blob": "f642dacedb54f5535840065c81de9e64be54f9fc",
+      "pinned_bytes_and_tree_match": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_interacting/tuning/constructed_reference_mass_chart.md",
+      "local_path": "tuning_existence40p45/scope/inputs/constructed_reference_mass_chart.md",
+      "git_blob": "28c867de95deeec9868f4afa8d50d5f98bfca3d4",
+      "pinned_bytes_and_tree_match": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/domain/sources/compact_ward_root.md",
+      "local_path": "tuning_existence40p45/scope/inputs/compact_ward_root.md",
+      "git_blob": "8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5",
+      "pinned_bytes_and_tree_match": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/inputs/original_condition.md",
+      "local_path": "tuning_existence40p45/scope/inputs/original_condition.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "pinned_bytes_and_tree_match": true
+    },
+    {
+      "path": "n1/research/stage41_ward_20261124/mass/terminal_ward_root_stability.md",
+      "local_path": "tuning_existence40p45/scope/inputs/terminal_ward_root_stability.md",
+      "git_blob": "84eda33e5ca98db9aefcb8361030e9efc2cc6ecb",
+      "pinned_bytes_and_tree_match": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/conditioning/constructive_complete_physical_conditioning.md",
+      "local_path": "continuation40p45/tuning/sources/constructive_complete_physical_conditioning.md",
+      "git_blob": "276b71733bf4fe04fcd59f1b95d375ee88f3d1b0",
+      "pinned_bytes_and_tree_match": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/original_ward_common_zero_geometry.md",
+      "local_path": "continuation40p45/tuning/original_ward_common_zero_geometry.md",
+      "git_blob": "878b4443251dbf02417eccb338b9781de718b051",
+      "pinned_bytes_and_tree_match": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/original_scalar_residual_certificate.md",
+      "local_path": "continuation40p45/tuning/original_scalar_residual_certificate.md",
+      "git_blob": "9bd4840d41425387960150445cc9ffd27f09ee9f",
+      "pinned_bytes_and_tree_match": true
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+      "local_path": "tuning_existence40p45/scope/inputs/wilson_mass_normalization.md",
+      "git_blob": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+      "pinned_bytes_and_tree_match": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_critical_control/signal/full_electric_wronskian_control.md",
+      "local_path": "tuning_existence40p45/sign/sources/full_electric_wronskian_control.md",
+      "git_blob": "139a31fd2e2d88c5f52b09393a306757fc59adee",
+      "pinned_bytes_and_tree_match": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_critical_control/signal/verify_full_electric_wronskian_control.py",
+      "local_path": "tuning_existence40p45/sign/sources/verify_full_electric_wronskian_control.py",
+      "git_blob": "77474c25697ea9cb0794db1ed9ebd0e313fa6553",
+      "pinned_bytes_and_tree_match": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/inputs/current_and_ward.md",
+      "local_path": "tuning_existence40p45/sign/sources/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "pinned_bytes_and_tree_match": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_defect/saturation/sources/all_slab_majorana_transfer.md",
+      "local_path": "tuning_existence40p45/rg/sources/all_slab_majorana_transfer.md",
+      "git_blob": "e43f6139774cd87ca54f764fa8f9705667c8726c",
+      "pinned_bytes_and_tree_match": true
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+      "local_path": "tuning_existence40p45/rg/sources/wilson_mass_normalization.md",
+      "git_blob": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+      "pinned_bytes_and_tree_match": true
+    },
+    {
+      "path": "n1/massless_partition_bound.md",
+      "local_path": "tuning_existence40p45/rg/sources/massless_partition_bound.md",
+      "git_blob": "ed24c1081f5381b59cbca5c682aa424269cc8826",
+      "pinned_bytes_and_tree_match": true
+    },
+    {
+      "path": "n1/vacuum_gauge_integral.md",
+      "local_path": "tuning_existence40p45/rg/sources/vacuum_gauge_integral.md",
+      "git_blob": "9a8227879682a96f10b5a62002b02ae515c497b1",
+      "pinned_bytes_and_tree_match": true
+    },
+    {
+      "path": "n1/research/stage30_20261124/wilson/axial_mass/thermal_mass_endpoint.md",
+      "local_path": "tuning_existence40p45/inputs/thermal_mass_endpoint.md",
+      "git_blob": "14dc55340136eef63fb2fbaab020697ac6f6c223",
+      "pinned_bytes_and_tree_match": true
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+      "local_path": "tuning_existence40p45/inputs/wilson_mass_normalization.md",
+      "git_blob": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+      "pinned_bytes_and_tree_match": true
+    }
+  ],
+  "B08_3_excerpt_matches_unchanged_ledger": true,
+  "input_ledger": {
+    "path": "n1/milestones/ledger.json",
+    "bytes": 1673003,
+    "sha256": "7128ab57193343c176e7e105fd082e77a63894406b4c322588fff8540282866b",
+    "git_blob": "4a0f975695c375749f5ec003b4810b16af37dee8"
+  },
+  "input_assessments": [
+    {
+      "path": "n1/milestones/assessment.json",
+      "bytes": 22007,
+      "sha256": "e14505a1d33e314faf3424b4c92257f9b4291fed97fa3f63949791a33479a79f",
+      "git_blob": "6129dd40cc2124f3e68b995aec6caff7312fae50"
+    },
+    {
+      "path": "coordination/assessment.json",
+      "bytes": 22007,
+      "sha256": "e14505a1d33e314faf3424b4c92257f9b4291fed97fa3f63949791a33479a79f",
+      "git_blob": "6129dd40cc2124f3e68b995aec6caff7312fae50"
+    }
+  ],
+  "novelty_boundary": "New explicit absolute signed Wilson partition rate in the captured earlier Wilson sources; earlier normalized source estimates already cancel the pure-gauge integral. No exhaustive repository or literature novelty claim.",
+  "input_head_accepted_score": {
+    "numerator": 202,
+    "denominator": 5
+  },
+  "later_concurrent_head": "1720a3f3f4ee8fa7eec212b41b415f98b860664a was reported by the coordinator while this review was finalized; its acceptance state is outside this receipt.",
+  "final_partition_scope": "Theta zero and original unfluxed center background; same complete signed physical thermal normalization."
+}

@@ -1,0 +1,86 @@
+{
+  "input_commit": "47c86c54fef029f2fd68d024d02c39a605bd7459",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/tuning_scope",
+  "sources": [
+    {
+      "local_path": "inputs/complete_mass_recentering.md",
+      "path": "n1/research/cliff40_20261126/15/joint_domain/complete_mass_recentering.md",
+      "commit": "47c86c54fef029f2fd68d024d02c39a605bd7459",
+      "git_blob": "17ac6f29e29976770db3f989dff9f553c019c93e",
+      "sha256": "2edd2dc9cc175d04d76d7a5963eb8f3570935b39d43730170349aefe034f3f80",
+      "bytes": 16528
+    },
+    {
+      "local_path": "inputs/enlarged_free_mass_chart.md",
+      "path": "n1/research/cliff40_20261126/15/joint_domain/enlarged_free_mass_chart.md",
+      "commit": "47c86c54fef029f2fd68d024d02c39a605bd7459",
+      "git_blob": "f642dacedb54f5535840065c81de9e64be54f9fc",
+      "sha256": "506f46931b963ebf37e4e45aae1b84419d3c8cc35d6ac210019c595531cf6679",
+      "bytes": 12821
+    },
+    {
+      "local_path": "inputs/constructed_reference_mass_chart.md",
+      "path": "n1/research/cliff40_20261126/15/b08_interacting/tuning/constructed_reference_mass_chart.md",
+      "commit": "47c86c54fef029f2fd68d024d02c39a605bd7459",
+      "git_blob": "28c867de95deeec9868f4afa8d50d5f98bfca3d4",
+      "sha256": "2a669659cfcf29f80a6d8e91a05e28b5234007577ec7a3958578be18afb2f6b9",
+      "bytes": 13340
+    },
+    {
+      "local_path": "inputs/compact_ward_root.md",
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/domain/sources/compact_ward_root.md",
+      "commit": "47c86c54fef029f2fd68d024d02c39a605bd7459",
+      "git_blob": "8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5",
+      "sha256": "30c660d449399a152378a47e540893f78cef1e4fcf55fe7f5ec86e0edd699e62",
+      "bytes": 29345
+    },
+    {
+      "local_path": "inputs/original_condition.md",
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/inputs/original_condition.md",
+      "commit": "47c86c54fef029f2fd68d024d02c39a605bd7459",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "bytes": 15030
+    },
+    {
+      "local_path": "inputs/terminal_ward_root_stability.md",
+      "path": "n1/research/stage41_ward_20261124/mass/terminal_ward_root_stability.md",
+      "commit": "47c86c54fef029f2fd68d024d02c39a605bd7459",
+      "git_blob": "84eda33e5ca98db9aefcb8361030e9efc2cc6ecb",
+      "sha256": "9147d7ea6864d03fc409ef03374ee8b5d2e41ec0ee8f36888ebe1e7a49053b81",
+      "bytes": 20029
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/conditioning/constructive_complete_physical_conditioning.md",
+      "commit": "47c86c54fef029f2fd68d024d02c39a605bd7459",
+      "git_blob": "276b71733bf4fe04fcd59f1b95d375ee88f3d1b0",
+      "sha256": "63342d2b89035dd2a77725b6986ac7910fcff37d4dbb6c4f4f8bc4faee3ba736",
+      "bytes": 30110,
+      "local_copy": "Already mirrored in the preceding work packet; immutable source referenced directly."
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/original_ward_common_zero_geometry.md",
+      "commit": "47c86c54fef029f2fd68d024d02c39a605bd7459",
+      "git_blob": "878b4443251dbf02417eccb338b9781de718b051",
+      "sha256": "acd66485703e2d4f2982a25d0f12f99d20a39f3c8066bb224a266f18043739ef",
+      "bytes": 13784,
+      "local_copy": "Already mirrored in the preceding work packet; immutable source referenced directly."
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/original_scalar_residual_certificate.md",
+      "commit": "47c86c54fef029f2fd68d024d02c39a605bd7459",
+      "git_blob": "9bd4840d41425387960150445cc9ffd27f09ee9f",
+      "sha256": "4389968b76d450e6d8c67545a6c9fb26f614601d6ab19b623380cfd54b35253c",
+      "bytes": 12292,
+      "local_copy": "Already mirrored in the preceding work packet; immutable source referenced directly."
+    },
+    {
+      "local_path": "inputs/wilson_mass_normalization.md",
+      "path": "n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+      "commit": "47c86c54fef029f2fd68d024d02c39a605bd7459",
+      "bytes": 9511,
+      "sha256": "89bee8ace296063319cd807623e1bc6b8660e6a94cd988baa5f1a67ae5eb0e9c",
+      "git_blob": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901"
+    }
+  ]
+}

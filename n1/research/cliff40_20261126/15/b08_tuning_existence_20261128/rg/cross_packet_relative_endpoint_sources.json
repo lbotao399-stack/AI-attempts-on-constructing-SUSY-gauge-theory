@@ -1,0 +1,80 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/tuning_rg",
+  "concurrent_commit": "1720a3f3f4ee8fa7eec212b41b415f98b860664a",
+  "concurrent_parent": "47c86c54fef029f2fd68d024d02c39a605bd7459",
+  "sources": [
+    {
+      "local_path": "sources/fixed_mass_reference_endpoints.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "1720a3f3f4ee8fa7eec212b41b415f98b860664a",
+      "path": "n1/research/cliff40_20261126/15/b08_massive_endpoints_20261128/reference/fixed_mass_reference_endpoints.md",
+      "git_blob": "34942bc9355fc7d790c9d44631b6d6e848164808",
+      "sha256": "5bed02511d64addfc7fc7a2aee54e593327b5ec1247f71273121b35508ab935f",
+      "bytes": 15699
+    },
+    {
+      "local_path": "sources/relative_current_endpoint_certificate.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "1720a3f3f4ee8fa7eec212b41b415f98b860664a",
+      "path": "n1/research/cliff40_20261126/15/b08_massive_endpoints_20261128/relative_current_endpoint_certificate.md",
+      "git_blob": "f9d0c85f533ba487f0870fb211bdbc642c9d6941",
+      "sha256": "0a2a602226b1f84e27630dd307c1c89715a1928e3dec06f8ba33feb2d894dc7b",
+      "bytes": 8286
+    },
+    {
+      "local_path": "sources/massive_endpoints_README.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "1720a3f3f4ee8fa7eec212b41b415f98b860664a",
+      "path": "n1/research/cliff40_20261126/15/b08_massive_endpoints_20261128/README.md",
+      "git_blob": "813b360bf03f1af3da6362c10ca55cbb7a016d9e",
+      "sha256": "10e51993afa1ba7bcb1c659ab2aa99faac75eec46877353dde1789d7b0690a9f",
+      "bytes": 5923
+    },
+    {
+      "local_path": "sources/full_complex_coupling_response.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "47c86c54fef029f2fd68d024d02c39a605bd7459",
+      "path": "n1/research/cliff40_20261126/15/b08_critical_control/coupling/full_complex_coupling_response.md",
+      "git_blob": "b5405ecafcc294b106fe1048409053ad2eeb832f",
+      "sha256": "7c1330c2a8b888dbe0033658e2cfd70ab2540ace63af345cd2fa63063575d9ba",
+      "bytes": 20854
+    },
+    {
+      "local_path": "sources/normalized_coupling_response.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "47c86c54fef029f2fd68d024d02c39a605bd7459",
+      "path": "n1/research/cliff40_20261126/15/b08_interacting/kernel/normalized_coupling_response.md",
+      "git_blob": "2251b49857fa0594619e8db5810f7462a41d23ed",
+      "sha256": "af2f62b789f83fb39f74f77da397b1fa00ae409c3c1abfefb8c6ed3aef60a335",
+      "bytes": 15708
+    },
+    {
+      "local_path": "sources/physical_connected_first_response.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "47c86c54fef029f2fd68d024d02c39a605bd7459",
+      "path": "n1/research/cliff40_20261126/15/b08_local/response/physical_connected_first_response.md",
+      "git_blob": "a07c2584044b5cae288cbcd79a0fce237f5bdcc1",
+      "sha256": "e8b13042f7e36a627ea78816793bd983df5d5536b6e90738ef42526378cd4d57",
+      "bytes": 21447
+    },
+    {
+      "local_path": "sources/constructive_complete_physical_conditioning.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "47c86c54fef029f2fd68d024d02c39a605bd7459",
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/conditioning/constructive_complete_physical_conditioning.md",
+      "git_blob": "276b71733bf4fe04fcd59f1b95d375ee88f3d1b0",
+      "sha256": "63342d2b89035dd2a77725b6986ac7910fcff37d4dbb6c4f4f8bc4faee3ba736",
+      "bytes": 30110
+    }
+  ],
+  "current_packet_floor": {
+    "local_path": "../normalization/explicit_signed_partition_floor.md",
+    "source_kind": "current working packet, content-pinned; not claimed to be in either immutable input commit",
+    "bytes": 8472,
+    "sha256": "054157621c1d2f78a0440e8940bc70257f42878bad147e160387b894f2515afb",
+    "git_blob": "d69be5f68cfd7e2d4b1cea9757565efb5be63d92"
+  },
+  "new_actual_ratio_comparison_proved": false,
+  "new_primary_check_count": 0,
+  "new_credit": "0"
+}

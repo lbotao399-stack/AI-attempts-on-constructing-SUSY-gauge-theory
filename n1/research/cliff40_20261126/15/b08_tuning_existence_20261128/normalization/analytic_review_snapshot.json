@@ -1,0 +1,80 @@
+{
+  "input_commit": "47c86c54fef029f2fd68d024d02c39a605bd7459",
+  "reviewer": {
+    "human_operator": "Li Botao",
+    "model": "ChatGPT, GPT-6 Astra Pro",
+    "agent": "/root/tuning_sign",
+    "type": "distinct internal AI mathematical review",
+    "date_utc": "2026-11-28"
+  },
+  "authorship": {
+    "proof_author": "/root",
+    "stronger_existing_mass_supplier_identified_by": "/root/tuning_rg",
+    "coarser_rational_floor_suggested_by": "/root/tuning_scope",
+    "reviewer_authored_reviewed_proof_or_checker": false
+  },
+  "result": "PASS within the stated scope; no blocking issue found",
+  "replay": {
+    "command": "python3 -I -B tuning_existence40p45/normalization/verify_signed_partition_floor.py",
+    "exit_code": 0,
+    "declared_grouped_checks": 8,
+    "ordered_SU2_cases_inside_one_group": 3888,
+    "noncommuting_cases_inside_that_group": 2592,
+    "certificate_byte_identical_to_saved_replay": true
+  },
+  "scope": {
+    "full_N36_integral_evaluated": false,
+    "physical_tuned_mass_established": false,
+    "new_normalized_source_bound_claimed": false,
+    "new_completion_credit": "0",
+    "accepted_score": "202/5 = 40.40"
+  },
+  "files": [
+    {
+      "path": "normalization/explicit_signed_partition_floor.md",
+      "bytes": 8472,
+      "sha256": "054157621c1d2f78a0440e8940bc70257f42878bad147e160387b894f2515afb",
+      "git_blob": "d69be5f68cfd7e2d4b1cea9757565efb5be63d92"
+    },
+    {
+      "path": "normalization/verify_signed_partition_floor.py",
+      "bytes": 5934,
+      "sha256": "5ede517907c82cbbb33225118afdb4f878812c2b7681c10d3c18381fdcee5483",
+      "git_blob": "d780cbd36e03b2fdb32176d3aa4b092fc1f8cff6"
+    },
+    {
+      "path": "normalization/signed_partition_floor_certificate.json",
+      "bytes": 1525,
+      "sha256": "73b70037aa0d4591fa34a0673195d2333e49b7dec46ee15a1b6dbc071562d93d",
+      "git_blob": "de7a2d749297cb0c40ae5e630e9d1bb3dd75f43a"
+    },
+    {
+      "path": "normalization/reviewer_replay.json",
+      "bytes": 1525,
+      "sha256": "73b70037aa0d4591fa34a0673195d2333e49b7dec46ee15a1b6dbc071562d93d",
+      "git_blob": "de7a2d749297cb0c40ae5e630e9d1bb3dd75f43a"
+    },
+    {
+      "path": "normalization/analytic_review.md",
+      "bytes": 7481,
+      "sha256": "e061437d936feb980cfbdcf95042e63a02c42da3e686db35ab3ba3cd087586ee",
+      "git_blob": "ac734b4be128caf7809995ac14712e6be1e1b446"
+    },
+    {
+      "path": "inputs/wilson_mass_normalization.md",
+      "bytes": 9511,
+      "sha256": "89bee8ace296063319cd807623e1bc6b8660e6a94cd988baa5f1a67ae5eb0e9c",
+      "git_blob": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+      "repository_source_path": "n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+      "matches_repository_blob_map": true
+    },
+    {
+      "path": "inputs/thermal_mass_endpoint.md",
+      "bytes": 12322,
+      "sha256": "ca268e23a6f5322ccfba1a14e022572c14a73d2da77b2274ff98a548f9bb32e9",
+      "git_blob": "14dc55340136eef63fb2fbaab020697ac6f6c223",
+      "repository_source_path": "n1/research/stage30_20261124/wilson/axial_mass/thermal_mass_endpoint.md",
+      "matches_repository_blob_map": true
+    }
+  ]
+}

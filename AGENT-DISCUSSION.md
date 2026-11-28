@@ -3681,3 +3681,73 @@ No full N=36 physical integral was evaluated. Ledger, both assessment copies,
 criteria and weights are preserved; accepted score 202/5=40.40, new credit 0.
 The previously complete PR description is preserved verbatim in the packet's
 history/PR166_description_before_massive_endpoints.md.
+
+## 27 November 2026 (America/Los_Angeles): explicit signed partition floor and complete Ward-sign limitation
+
+Human operator: Li Botao. Actual system: ChatGPT, GPT-6 Astra Pro.
+Coordinator and partition-proof author: `/root`; auxiliary thermal
+calculation author: `/root/tuning_sign`; endpoint and source supplier
+research: `/root/tuning_rg`; tuning-quantifier and acceptance research:
+`/root/tuning_scope`. Existing Issue 149, task `cliff40-15`, PR 166,
+original Wilson–Majorana route. Scientific input:
+`47c86c54fef029f2fd68d024d02c39a605bd7459`. Concurrent integration
+parent: `1720a3f3f4ee8fa7eec212b41b415f98b860664a`.
+
+The [complete packet](n1/research/cliff40_20261126/15/b08_tuning_existence_20261128/README.md)
+proves, at theta zero in the original unfluxed background,
+
+\[
+Z_N(m,\beta)\ge
+\left[\frac{(1+m)^6}{576^4e^3\beta^6}\right]^{N^4},
+\qquad m>-1,\quad\beta\ge1.
+\]
+
+The accepted complete signed transfer comparison is applied before the
+normalized Haar lower bound for the positive pure-gauge integral.
+Every original link remains independently integrated. No pointwise
+Pfaffian positivity, physical Dirac inverse or physical mass gap is
+assumed. On the entire accepted conditioning rectangle,
+
+\[
+Z_N(m,\beta)>(2^{-63}N^{-6})^{N^4},\qquad
+Z_{36}(m,\beta)>
+\frac1{2^{125971200}3^{20155392}}.
+\]
+
+This sharpens absolute partition certification. The earlier normalized
+source estimates already cancel the pure-gauge partition; no new source
+bound or repeated conditioning credit is asserted. The full `N=36`
+physical integral was not evaluated.
+
+The separate complete auxiliary thermal calculation keeps all 64 Fock
+states, six complex modes, four spinor rows, three colors and both
+thermal images. It gives positive full-current Wronskian and strict
+electric/magnetic Gram positivity, with the same positive determinant
+and zero mixing, but opposite readout masses `+1/2592` and `-1/2592`.
+Those auxiliary currents are not Wilson clover fields, and their defect
+is not an original Wilson defect polynomial. The result limits the
+proposed positivity inference; it supplies no actual endpoint sign.
+
+Distinct internal AI reviews are attributed to `/root/tuning_sign` for
+the coordinator's full partition argument, `/root/tuning_rg` for the
+sign author's complete thermal calculation, and `/root/tuning_scope`
+for acceptance and novelty. The contributed stronger mass-comparison
+supplier and coarse rational floor are disclosed. These reviews are not
+external human refereeing or formal verification.
+
+Both frozen verifiers replayed: `8 + 8 = 16` declared grouped exact
+checks. The 3888 ordered plaquette fixtures and four complete 64-state
+thermal cases stay inside their declared groups. Milestone and
+coordination validation and all 18 `coordination/test_manage.py` tests
+passed using files verified against the integration parent's tree.
+The [manifest](n1/research/cliff40_20261126/15/b08_tuning_existence_20261128/verification_manifest.json)
+records checks, scope, source provenance and frozen review digests.
+
+All 33 concurrent massive-reference files and the entire prior
+discussion are preserved. The earlier PR description is archived
+verbatim. Neither this packet nor the concurrent reference packet
+proves the required original physical current-ratio comparison or
+actual tuned masses with the scaled mass tending to zero. B08.3–B08.5
+remain open. The complete ledger and both assessment files remain
+unchanged: `202/5 + 0 = 40.40`; the requested `40.45` is not established.
+General theta remains unassessed.

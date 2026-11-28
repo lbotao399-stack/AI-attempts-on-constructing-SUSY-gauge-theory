@@ -1,0 +1,55 @@
+{
+  "input_commit": "47c86c54fef029f2fd68d024d02c39a605bd7459",
+  "claim": "Exact finite constants, full link products, domain and signed-normalization controls",
+  "declared_grouped_checks": 8,
+  "checks": [
+    {
+      "name": "normalized_Haar_volume_constant",
+      "passed": true
+    },
+    {
+      "name": "3888_exact_ordered_SU2_plaquette_cases",
+      "passed": true
+    },
+    {
+      "name": "all_link_and_plaquette_exponents",
+      "passed": true
+    },
+    {
+      "name": "strict_improvement_at_beta_four_and_monotone_derivative",
+      "passed": true
+    },
+    {
+      "name": "whole_rectangle_rational_floor_dominates_simple_floor",
+      "passed": true
+    },
+    {
+      "name": "exact_N36_full_partition_floor_exponents",
+      "passed": true
+    },
+    {
+      "name": "cutoff_domain_is_enforced",
+      "passed": true
+    },
+    {
+      "name": "signed_integral_must_not_be_restricted_directly",
+      "passed": true
+    }
+  ],
+  "status": "passed",
+  "exact_plaquette_cases_inside_one_group": 3888,
+  "noncommuting_cases_inside_that_group": 2592,
+  "maximum_fixture_plaquette_action": "8128512/17850625",
+  "N36_rational_floor_factorization": {
+    "base_numerator": 302555099950284767041,
+    "base_denominator": 8035976047870980168561215997044745484923568128,
+    "exponent": 1679616
+  },
+  "N36_simpler_floor_denominator_factorization": {
+    "2": 125971200,
+    "3": 20155392
+  },
+  "full_N36_integral_evaluated": false,
+  "physical_tuned_mass_established": false,
+  "new_completion_credit": "0"
+}
