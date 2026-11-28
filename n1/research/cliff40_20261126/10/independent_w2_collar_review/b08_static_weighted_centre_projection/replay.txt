@@ -1,0 +1,9 @@
+set -e
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+base=${B08_BASE:-../b08_native_interior_sector/native}
+cp -r "$base/." "$tmp/"
+cp -r native/. "$tmp/"
+cd "$tmp"
+python3 -IB -W error check.py > measured.out
+cmp measured.out check.out
