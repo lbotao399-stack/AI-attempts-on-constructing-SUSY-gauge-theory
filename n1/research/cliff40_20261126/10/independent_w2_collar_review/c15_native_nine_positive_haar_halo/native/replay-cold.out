@@ -14,3 +14,10 @@ sixth-moment controlled summed fourth g,H 0.026587686847159942 0.027336418137232
 new old first H higher H total 0.0001381818745021014 8.315399639659972e-05 8.68496136864644e-06 0.00023002083226734754
 improved all-nine same-law G4 -3.328416165892264e-06 8.590150430048038e-09
 repaid tilt using Bessel asymmetry final 8.198032205594956e-05 0.0002288471579266974 -3.322014458019282e-06 -1.4436094757510134e-10
+all exterior total fundamental radians 1e-09 enclosure -3.322049519129426e-06 -9.802764639654489e-11
+all exterior total fundamental radians 2e-09 enclosure -3.3220845801414468e-06 -5.169418581631231e-11
+all exterior total fundamental radians 2.5e-09 enclosure -3.3221021106106614e-06 -2.8527395750322292e-11
+all exterior total fundamental radians 3e-09 enclosure -3.3221196410553455e-06 -5.3605658336190144e-12
+all exterior total fundamental radians 4e-09 enclosure -3.3221547018711226e-06 4.097321355231961e-11
+all exterior total fundamental radians 5e-09 enclosure -3.3221897625887786e-06 8.730715234228817e-11
+native measured collar > 10^(-215804), positive true joint all-nine plus 3895 exterior
