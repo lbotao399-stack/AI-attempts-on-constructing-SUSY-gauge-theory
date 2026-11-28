@@ -1,0 +1,1 @@
+Use previous actual85 rebuild directory plus all files here; run the C16 proof note commands, including both fresh shell runs, rank3 input generation and all native angular/radial assertions. Expected if86-joined.json SHA 4f97300006d3fc9e7cd49b2da1316d4ba93a18da4b704da066aa78a05962cb3e.

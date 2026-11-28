@@ -503,3 +503,6 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 
 ### 2026-11-28 09:32 Beijing: matched native shells and all quadratic source coordinates
 [Proofs and strict replay](native-matched-shell-and-full-carried-basis/README.md). t2 cancels t4 on same annulus but all-six only negative on narrower inner subannulus; C15 true original 192-coordinate operator bound for selected lifted body. No formal lift.
+
+### 2026-11-28 09:33 Beijing: actual86 independently rebuilt, fresh native 4+4
+[Certificate](native-actual86-fresh-shell/README.md). All three rank components, 2 raw geometry rules and newly computed 26 shell keep strict negative mixed sign. Four anchored right interfaces remain; no official lift.
