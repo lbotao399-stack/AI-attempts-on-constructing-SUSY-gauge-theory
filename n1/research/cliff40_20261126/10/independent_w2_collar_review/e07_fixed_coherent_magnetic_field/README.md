@@ -1,0 +1,5 @@
+# One fixed original magnetic E07 field
+
+The parent packet used a different possible coarse edge position for each bare mass. Here a true coherent sign pattern of native t=12 link holonomies selects the same discrete Fourier coefficient in ONE actual periodic field for the entire compact bare mass interval, with the original magnetic probe fixed at the origin. Plaquette angle differences are exactly ±theta and the argument is not a derivative of a superposed family of measures. The fixed-field normalized mark has a common sign and an explicit uniform magnitude lower bound; smooth native variation and a uniform AP invertibility gap preserve the claim on a full-dimensional finite Haar collar.
+
+See the explicit native-link construction, comparison constants, and exact discrete/arithmetic replay. This result signs the restricted collar integral with its own same-field Pf/Wilson weights only. The small collar does not control the complement or give a scale-uniform full-law result. No E07 credit.

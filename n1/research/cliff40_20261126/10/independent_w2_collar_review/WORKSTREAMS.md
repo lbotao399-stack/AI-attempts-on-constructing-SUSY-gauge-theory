@@ -1138,3 +1138,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 2026-11-29 04:10 CST: [W5 positive-body vacuum reduction](w5_positive_body_vacuum_reduction/README.md): same-cutoff factorization, remaining frozen-convention scalar and signed terminal criterion, 141 exact controls. No G2 score.
 
 - [W5 vacuum normalization source audit](w5_berezin_vacuum_sign_convention/README.md): historical negative differential exponent vs #182 positive wording; strict reciprocal identity, do not infer implementation defect or G2 acceptance.
+
+- [Fixed native E07 coherent magnetic field](e07_fixed_coherent_magnetic_field/README.md): single explicit field with original fixed origin and sign uniform in bare parameter, plus finite Haar collar; not full-law sign or E07 closure.

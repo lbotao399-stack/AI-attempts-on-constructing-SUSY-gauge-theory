@@ -1,0 +1,2 @@
+$ python3 -I -B packet/check.py
+PASS fixed genuine coarse sine stripe and uniform AP/contact collar budgets
