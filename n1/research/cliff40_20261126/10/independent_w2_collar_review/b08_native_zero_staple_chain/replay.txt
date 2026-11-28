@@ -1,0 +1,1 @@
+{"actual_live_runs": [9, 21], "occupancy_ranks": [1, 0, 1, 4, 1, 0, 1], "one_original_chi_channel": "zero", "probe_to_lag_11_chain": 11, "rank": 8, "scope": "native no-transverse-incidence polynomial coefficient only", "singlet_coefficients": ["a^-20/3", "a^-40/3"]}

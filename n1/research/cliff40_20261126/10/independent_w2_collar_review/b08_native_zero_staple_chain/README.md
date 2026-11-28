@@ -1,0 +1,2 @@
+# B08 native exact open temporal chain at simultaneous zero staples
+In the actual no-transverse-incidence Grassmann coefficient each 9- or 21-link zero-staple run contracts to the same rank-eight port rather than a product of local bond ranks. The elected one-particle magnetic probe coefficient vanishes; a true two-particle singlet rather than a determinant of averaged links survives. Outside physical transverse factors may inject fermion flux or bypass the chain. No whole original marked integral or endpoint sign is claimed.
