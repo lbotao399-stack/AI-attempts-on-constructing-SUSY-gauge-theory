@@ -1,0 +1,1 @@
+cd reflection && python3 -I -B -W error verify_c15_spatial_reflection_law.py

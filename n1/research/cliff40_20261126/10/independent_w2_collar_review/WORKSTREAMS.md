@@ -534,3 +534,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C15 original even quartet: the generated coefficient is two nonnegative square moments plus the real X/Y covariance, not the positive cross moment alone. Both genuine root pairs have an exact conditional angular integral. A native coherent open chart bounds raw E[XY|U,tag,n] in (.445,.457), but its covariance/complement can still swamp the certified square. No generated sign.
 
 - E07 native beta8 odd chart pair: pointwise identical 216-spin/648-coupling closure and Haar mass, opposite signed original marks with true Pf/bulk perturbation bounds. The paired residual is <0.025% of the positive branch, not the full thermal sign. Blind independent audit and conservative denominator check passed.
+
+- C15 native reflection exchanges X/Y and forces nonnegative between-region diagonal covariance for invariant cuts. Genuine coherent cap has raw Pf >0.445 and local normalized connected quartet <-2.5e-6, verified blind; selected-law complement/mass still unknown.
