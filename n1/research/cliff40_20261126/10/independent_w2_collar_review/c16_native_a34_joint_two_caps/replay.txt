@@ -1,0 +1,1 @@
+Restore the original C16 A34 fringe, sharp native G7 and actual source-leaf packets. Overlay native/, run python3 -I -B ifa34-xc-corner/check.py > reproduced.json; compare against its frozen receipt. Independent directed cold JSON matched byte-for-byte.

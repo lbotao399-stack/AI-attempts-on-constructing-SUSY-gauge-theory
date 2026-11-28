@@ -1,0 +1,2 @@
+# C16 actual two-Haar-corner joint composition
+Integrate the two original x/c cap coordinates jointly with the native G7 and marked source leaf, for 16 true odd variables and all 489 original owned primitives. The actual six raw directed moments share one positive denominator; at radius 1/225 mixed J is strictly below −0.100778576595. Twelve original outside boundary arguments remain fixed; this is not full A34 or an island sign.

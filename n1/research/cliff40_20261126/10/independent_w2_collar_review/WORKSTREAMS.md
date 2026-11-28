@@ -936,3 +936,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - Bound the genuine B08 zero-staple collar in its full Haar measure. See [packet](./b08_true_Haar_zero_staple_collar_barrier/README.md).
 
 - Remove the genuine C15 intercell centre orbit variance directions. See [packet](./c15_original_intercell_centre_quotient/README.md).
+
+- C16 native joint x/c cap proof with all six actual raw moments and fixed outer frontier. See [packet](./c16_native_a34_joint_two_caps/README.md).
