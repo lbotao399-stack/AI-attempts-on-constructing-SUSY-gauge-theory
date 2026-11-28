@@ -904,3 +904,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - Complete the first-order native E07 spatial kinetic moments. See [packet](./e07_native_first_sw_spatial_moments/README.md).
 
 - Contract the complete native E07 q-s mixed signed coefficient. See [packet](./e07_native_mixed_qs_spatial_moment/README.md).
+
+- Cancel both original B08 Wilson dressing inverses with the same physical weight. See [packet](./b08_native_two_sided_wilson_cancellation/README.md).
