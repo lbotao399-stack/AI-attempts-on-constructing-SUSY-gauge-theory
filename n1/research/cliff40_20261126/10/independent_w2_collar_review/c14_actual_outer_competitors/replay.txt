@@ -1,0 +1,9 @@
+set -e
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+cp -r native/. "$tmp/"
+cd "$tmp"
+cat ports-a.txt ports-b.txt > e07_outer_anisotropic_ports.json
+mv e07_kl_actual_outer_complement.json expected.json
+python3 -IB -W error e07_kl_actual_outer_complement.py
+cmp expected.json e07_kl_actual_outer_complement.json
