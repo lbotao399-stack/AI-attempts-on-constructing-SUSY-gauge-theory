@@ -928,3 +928,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C15 original conditional spectral gap with real moving-Q remainder; between-intercell variance unpaid. See [packet](./c15_original_intracell_conditional_gap/README.md).
 
 - C14 genuinely gauge-inequivalent p radial extension under full original mass; no ambient complement. See [packet](./c14_native_inequivalent_p_radial/README.md).
+
+- Integrate the complete original C14 p radial fibre without clipping. See [packet](./c14_native_complete_true_p_fibre/README.md).

@@ -1,0 +1,2 @@
+# C14 entire genuine p radial fibre at fixed matched other geometry
+At every original |m|≤1/41472, integrate the complete W′ p chord cap [0,.002] without clipping p radial magnitude, retaining the actual Haar and p Wilson weights. The common repaired ratio is strictly below −5.31193e−16; the proof charges all 701 individually unresolved low-radial cells rather than discarding them. The rest of r,w and nonp support is the prior matched geometry. Neither the remaining complement nor the ambient sign is implied.

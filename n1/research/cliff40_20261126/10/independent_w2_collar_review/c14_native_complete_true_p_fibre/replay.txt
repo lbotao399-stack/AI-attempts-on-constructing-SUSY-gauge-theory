@@ -1,0 +1,1 @@
+Restore complete matched full mass, genuinely inequivalent p radial, and bulk source geometry native packets. In their common local replay root overlay native/, run python3 -I -B -W error e07_kl_wide_x_p_truecap_gate.py, compare exact JSON and stdout. Independent cold output matched.
