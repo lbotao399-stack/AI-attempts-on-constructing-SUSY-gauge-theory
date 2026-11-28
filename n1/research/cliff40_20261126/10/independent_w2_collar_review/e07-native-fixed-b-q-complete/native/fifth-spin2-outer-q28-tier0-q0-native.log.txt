@@ -1,0 +1,12 @@
+{"status": "DIRECTED_PROGRESS", "base_r_done": 3, "cells": 8736, "seconds": 8.465047791600227}
+{"status": "DIRECTED_PROGRESS", "base_r_done": 6, "cells": 17472, "seconds": 14.747200249694288}
+{"status": "DIRECTED_PROGRESS", "base_r_done": 9, "cells": 26208, "seconds": 20.937717624939978}
+{"status": "DIRECTED_PROGRESS", "base_r_done": 12, "cells": 34944, "seconds": 27.191975958645344}
+{"status": "DIRECTED_PROGRESS", "base_r_done": 15, "cells": 43680, "seconds": 33.638201833702624}
+{"status": "DIRECTED_PROGRESS", "base_r_done": 18, "cells": 52416, "seconds": 39.793841583654284}
+{"status": "DIRECTED_PROGRESS", "base_r_done": 21, "cells": 61152, "seconds": 46.08560695871711}
+{"status": "DIRECTED_PROGRESS", "base_r_done": 24, "cells": 69888, "seconds": 52.50725374976173}
+{"status": "DIRECTED_PROGRESS", "base_r_done": 27, "cells": 78624, "seconds": 58.76175787486136}
+{"status": "DIRECTED_PROGRESS", "base_r_done": 30, "cells": 87360, "seconds": 64.74401541659608}
+{"status": "DIRECTED_PROGRESS", "base_r_done": 33, "cells": 96096, "seconds": 71.04376537492499}
+{"status": "DIRECTED_PROGRESS", "base_r_done": 36, "cells": 104832, "seconds": 76.79987749969587}

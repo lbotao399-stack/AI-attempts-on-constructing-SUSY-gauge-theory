@@ -1026,3 +1026,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C14: [complete x SU2 radial and angle jointly on actual macro Q complement](c14-native-macro-complement-complete-x-su2/README.md), actual m0 and full p/r radial on declared axial orbits. Strict repaired ratio >3.47493e-14, negative largest x0 group retained, exact sign-weighted native affine bridge, original D. No whole p/r angular, nonzero m or ambient result.
 
 - C16: [first actual whole-Haar z interface](c16-native-b130-full-haar-z-interface/README.md) releases all directions of the real B130 separator with all eight incidence factors and two more literal marks; seven extra factors, nine marks and a single common six-moment law. J<=-.88088 at stated joint A34/B130 caps; xB/remote coords fixed and remainder not certified.
+
+- 2026-11-28 20:30 Beijing, E07: [actual complete native fixed-b q cut](e07-native-fixed-b-q-complete/README.md). All 28 cubature nodes, strict negative with analytic tail; true outer b not integrated.

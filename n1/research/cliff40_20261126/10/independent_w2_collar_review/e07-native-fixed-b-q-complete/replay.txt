@@ -1,0 +1,8 @@
+From native/ in a scratch copy, restore execution names:
+for f in *.jsonl.txt *.log.txt; do cp "$f" "${f%.txt}"; done
+for i in 0 1; do
+ python3 -B -W error "fifth-spin2-outer-q28-tier$i-merge.py" > "tier$i-replay.json"
+ cmp "tier$i-replay.json" "fifth-spin2-outer-q28-tier$i-final.json"
+done
+python3 -B -W error fifth-spin2-outer-q28-complete.py > complete-replay.json
+cmp complete-replay.json fifth-spin2-outer-q28-complete.json
