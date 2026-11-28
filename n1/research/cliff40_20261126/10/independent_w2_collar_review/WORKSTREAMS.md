@@ -972,3 +972,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C15: [actual flat single-link spectral and scalar covariance](c15-native-one-link-spectral-covariance/README.md) proves the native frozen Wilson one-link constant at most 1 and an actual directed negative continuous scalar-holonomy covariance on a full SU2 physical conditional fiber. Not an ambient outer gap/variance or quartet sign.
 
 - C14: [complete genuine relative r sphere at m=0](c14-native-complete-relative-r-sphere/README.md) includes full p/r radial and full x through same-law raw integrals, removes all relative r angle clipping, and yields repaired ratio >8.3714e-15 on the named widened nonp support. Near-zero nonzero mass and ambient outer law remain open.
+
+- C15: [actual connected two-link covariance](c15-native-connected-two-link-scalar/README.md) integrates both genuine full SU2 links with their shared Wilson face and unchanged AP Pf; physical conditional variance >7.9e-9 and directed nonzero mean shift. No ambient mass, global gap, or quartet sign.
