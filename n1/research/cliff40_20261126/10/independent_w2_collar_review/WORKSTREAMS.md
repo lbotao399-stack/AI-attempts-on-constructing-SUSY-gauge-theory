@@ -476,3 +476,6 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 
 ### 2026-11-28 09:05 Beijing: five native evidence lanes
 [Replay input and exact scope](native-six-screw-and-interface82/README.md). Six physical C14 time sheets remain joint negative on the marked restricted exterior, C15 complete transverse mixed derivative zero for one edge field, actual C16 81/82 restricted negative after new interfaces, E07 odd screw coincidence strictly positive but midpoint has native negative cells, B08 two independent native columns (no ambient traces). Frozen official score unchanged.
+
+### 2026-11-28 09:09 Beijing: three independent native follow-ons
+[Proof and replay](interface83-screw-and-source-stability/README.md). C16 first coupled third interface, E07 native reflection-even midpoint (pairing cannot eliminate negative pulses), signed AP four-source normalization stability, C14 t0 labeling clarification. No formal score change.

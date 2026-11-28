@@ -1,0 +1,136 @@
+{
+  "scope": "83 actual all-e0, actual joint 26 release, fixed remaining 7 right odds, not full native orbit",
+  "one_cap_normalized_log_kss": [
+    "-9021612740113973/1000000000000000",
+    "-563846772193313/62500000000000"
+  ],
+  "actual_normalized_log_kss": [
+    "-2255836422660521/250000000000000",
+    "-9019815404563681/1000000000000000"
+  ],
+  "arithmetic_model_l1_raw_second_over_Z": [
+    "-505500139/1250000000000000000000000",
+    "2497959409/5000000000000000000000000"
+  ],
+  "scaled_raw_kss_over_Z": [
+    "-5967995141002579199/500000000000000",
+    "-2983997560952879599/250000000000000"
+  ],
+  "cap_exact_zero_odd_jets": true,
+  "actual_l2_excluded_by_symmetry": true,
+  "centered_k_shift": 168,
+  "correct_raw_scale": "physical = 256^(48+13) * 10^225 * stored contraction; physical k subtracts paired 168",
+  "prior_near_scope_erratum": "256^226 was a total-factor tally confused with scaled edges; true near scale 256^48*10^225",
+  "old_hinge_point_modes_reconstructed_overlap": 12,
+  "all_3460_common_hinge_coefficient_duals_overlap": true,
+  "transport_value_k_ratio_err": [
+    [
+      "941882238266031/1000000000000000000000000",
+      "58867639891627/62500000000000000000000"
+    ],
+    [
+      "4161053111277767261/500000000000000000000000",
+      "8322106222555534523/1000000000000000000000000"
+    ]
+  ],
+  "sha256": {
+    "if83-near.json": "213e99a77ed316342e370b675324e2169032a695045a0704e4411de4c74eefc2",
+    "native48_orbit_shell_sixth_detpayload_exact.json": "7d13559875161dc616d39359082c5816243471af2df63ae4cdde5ff4e71872c6",
+    "native48_orbit_shell_sixth_hinge_close.cpp": "c084fbeb69d69b43f1ba9b741dd46a0d663e152d47c351abd284628009884405",
+    "hinge-close125.csv": "47e8cf3dcd703996af414dd115b46135d8bbfd2f5db66d5b8272782b3cf2d397",
+    "hinge-close131.csv": "28af277407df1a8acec0d8323f46f9c35be8ad0c45e978d43983335d9a269082",
+    "native48_orbit_shell_sixth_near_tail_exact.json": "d0599febed4fce8fc40d3181834c10803ab1dbe6cdbfd8489ebfb8649ac3a13c"
+  },
+  "actual_interface_new": [
+    3,
+    8,
+    7,
+    1
+  ],
+  "actual_interface_held_from_82": [
+    [
+      4,
+      7,
+      6,
+      2
+    ],
+    [
+      3,
+      8,
+      5,
+      1
+    ]
+  ],
+  "full_native_83_profiles": 83,
+  "cap_actual": 57,
+  "both_physical_5_to_8_ring_arcs": "three true h6 bonds",
+  "pair_fields": [
+    [
+      [
+        3,
+        7,
+        8,
+        1
+      ],
+      [
+        3,
+        8,
+        7,
+        1
+      ],
+      [
+        3,
+        8,
+        8,
+        1
+      ]
+    ],
+    [
+      [
+        3,
+        8,
+        7,
+        1
+      ],
+      [
+        3,
+        8,
+        5,
+        1
+      ],
+      [
+        3,
+        8,
+        6,
+        1
+      ]
+    ],
+    [
+      [
+        3,
+        8,
+        5,
+        1
+      ],
+      [
+        3,
+        7,
+        4,
+        1
+      ],
+      [
+        3,
+        8,
+        4,
+        1
+      ]
+    ]
+  ],
+  "proof_gaunt_witness_exact_polynomial_count": 936,
+  "interface_bank_hashes": {
+    "if83-125.csv": "8b1d38274f05511257267d4ed979efdd9492daa3bb132d44b30ea4187ba12f4d",
+    "if83-131.csv": "87dee016286dbb02e617ada0e354f1c9cb08eb4b2f6daf64bb0c495e44901a01",
+    "native48_orbit_shell_sixth_near_interface83.cpp": "abd22d64716e09871bb974199fd1e80216c1457bd321ee2b1ca248c6140c5146",
+    "make_interface83.py": "ba8cdbd1381108afd87e64ff2dbea88280cfe68b3f200e7bd63828a9f1508ac4"
+  }
+}

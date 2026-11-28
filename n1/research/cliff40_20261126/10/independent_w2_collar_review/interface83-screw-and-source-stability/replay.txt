@@ -1,0 +1,3 @@
+C16: take a clean copy of the preceding native-six-screw-and-interface82/c16 directory; run its replay.sh to restore inputs, then copy these c16 sources into it. Run the commands in its new proof note. Independently reproduced if83-joined.json SHA 6d3cd0683cc87b88b8782908ddf900f4a50889857f59cd3c82586d59d0f3e861.
+E07: from e07, OPENBLAS_NUM_THREADS=1 python -W error -B check.py legacy <original start-700050.npy>, matching archived-config-sha256.txt. Requires NumPy/SciPy. The source archive is referenced, not recopied.
+Cumulant: from cumulant, OPENBLAS_NUM_THREADS=1 python -W error -B check_connected_source.py, NumPy for native geometry and exact Fraction for inequality.
