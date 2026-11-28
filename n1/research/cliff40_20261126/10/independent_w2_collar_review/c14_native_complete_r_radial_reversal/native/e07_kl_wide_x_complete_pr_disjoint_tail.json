@@ -1,0 +1,14 @@
+{
+  "scope": "m0 full p and axial r radial complement disjoint from prior small r caps; other real shapes as complete-pr proof",
+  "excluded_radial_halfwidth": "41/100000000000000",
+  "excluded_prob_upper": 9.96395036672734e-10,
+  "excluded_possible_raw_upper": 9.223066821530696e-24,
+  "opened_complement_raw_lower": 2.084136505572912e-18,
+  "same_law_repaired_ratio_lower": 1.13469654192303e-15,
+  "conditional_denominator_gain_lower": 3.087411521787461,
+  "inputs": {
+    "e07_kl_wide_x_complete_pr_radial_gate.json": "e7061e74252a8455f38e4ae293d586b279df9347a5e2da4b0f641c05718ff7ec",
+    "e07_kl_wide_x_directed_cofactor.json": "dc124ba3310579bf223d804dd1c9bd687692c3441f0c65e5e7b0bdd9866c946e",
+    "e07_kl_wide_x_directed_cofactor_radp_2.json": "70dc339d7a35692de6fc4c9681f607d078d680c61abd14b539b0418dbaa7a10e"
+  }
+}

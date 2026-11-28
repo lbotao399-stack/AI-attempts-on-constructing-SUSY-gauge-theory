@@ -1,0 +1,86 @@
+{
+  "scope": "m0 genuine full p/r radial integrals along aligned relative axes; actual r angular positive cone; prior quiet INNER caps 1e-9 and other actual opened geometries; not entire r S\u00b2",
+  "r_means_both_p": [
+    [
+      [
+        0,
+        1051661024299318903524213797560248265,
+        -176,
+        120
+      ],
+      [
+        0,
+        33653152777578204912776411089875491871,
+        -181,
+        125
+      ]
+    ],
+    [
+      [
+        0,
+        81440571102970224353853715362897754887,
+        -182,
+        126
+      ],
+      [
+        0,
+        40720285551485112176928584194170879431,
+        -181,
+        125
+      ]
+    ]
+  ],
+  "complete_radial_frozen": [
+    [
+      0,
+      24928014294603941221962718063839484393,
+      -181,
+      125
+    ],
+    [
+      0,
+      12464007147301970610982564841795661299,
+      -180,
+      124
+    ]
+  ],
+  "transport_cost": "782034897989081466557004107479956284638110010983308574335517705992312226629952073724351669519702625585516842309147620750078643013300513416117/129283369437261807312015076881906054158191220972803637511171744056114556915262621265284518962063839374804121691711263656616210937500000000000000000000000000000",
+  "complete_radial_opened_lower": [
+    [
+      0,
+      25551552285240645287354769535879787631,
+      -183,
+      125
+    ],
+    [
+      0,
+      3193944035655080660920552001860892557,
+      -180,
+      122
+    ]
+  ],
+  "same_law_repaired_ratio_lower": [
+    [
+      0,
+      3396338058747807126411631150331243473,
+      -171,
+      122
+    ],
+    [
+      0,
+      6792676117495614252825826740068738511,
+      -172,
+      123
+    ]
+  ],
+  "inputs": {
+    "e07_kl_wide_x_complete_r_radial_rule.json": "8e2592d079154ca489e782dd9e6ea696045456bdacd99fce57e4424e5097f368",
+    "e07_kl_wide_x_directed_cofactor_fullr_0.json": "69e235a3acfa4ca55e4104645ea8215e75eea5e0ec4084f1ede54525da82caba",
+    "e07_kl_wide_x_directed_cofactor_fullr_1.json": "74887dbd623bfc0a9c3b27716dddc6217ee0a7a016e3facd02ba0df291cebdab",
+    "e07_kl_wide_x_directed_cofactor_fullr_2.json": "9a2097bcec3e2d8f1d2baa57ce3d33ce2ff7b09eda27b5c91d60512e17178854",
+    "e07_kl_wide_x_directed_cofactor_fullr_3.json": "81096c67a679cd3eaebfefad26b79da24d23d1e5003b05d886b4679b753373e6",
+    "e07_kl_wide_x_directed_cofactor_fullr_4.json": "c3ceafa148a215a3eb9be4e90aae86d21cb14035f689dd14ecc2d79a34ac0b91",
+    "e07_kl_wide_x_directed_cofactor_fullr_5.json": "704c7beae3acda85a66263bb5f6f94be4aa04c621593e2f91cd731d3add56887"
+  },
+  "transport_sha": "90cce1f3791526ece3d28aff2d029c9b78c76e43fc16f1ce374ea87fb9c5e917"
+}

@@ -946,3 +946,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - Add two true original C16 boundary caps under the common raw law. See [packet](./c16_native_a34_joint_four_caps/README.md).
 
 - C15 true intercell continuous conditional-mean derivative, outer quotient variance uncomputed. See [packet](./c15_original_intercell_conditional_mean_gradient/README.md).
+
+- **C14 native obstruction:** complete r radial integration at m=0 reverses the signed same-law ratio on genuine positive-measure matched angular support. See [packet](./c14_native_complete_r_radial_reversal/README.md).
