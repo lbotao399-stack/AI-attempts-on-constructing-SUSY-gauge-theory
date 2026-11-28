@@ -1,0 +1,2 @@
+# B08 actual tiny-K0 weighted compensation for the positive local generator derivative
+The complete native positive flat-field fourth generator jet implies a strictly positive true Haar contribution in an explicit real collar, but exact full weighted integration by parts forces a compensating negative integral in the same physical units. The explicit balance bound is tiny; this disproves extrapolation of the positive flat jet to a same-sign global correction. It does not sign the original K or refute correctly compensated finite divergence certificates.

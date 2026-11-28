@@ -1,0 +1,1 @@
+{"N": 36, "V": 1679616, "exact_negative_weighted_lower_exponent": 29090949186, "fixed_endpoints": ["-1/2592", "1/2592"], "scope": "full original weighted generator signed part, not K_P endpoint sign", "zero_total_generator_integral": true}
