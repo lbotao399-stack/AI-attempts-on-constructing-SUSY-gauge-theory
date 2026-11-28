@@ -1,0 +1,5 @@
+exact original physical cap/shell Wilson Haar and theta² [('k', [1.6613408801098214e-06, 1.6613408801098214e-06], 0.00024337082890280276), ('l', [1.6975544356080658e-09, 1.6975544356080658e-09], 2.3999783312692398e-06)]
+true shell sheet 2 signed baseline range [-5.818046052725818e-22, -5.763959380554508e-22] difference-Pf folded pad 3.117247379637602e-23 corrected fixed-w raw [-3.948011578944753e-24, -3.360548374897994e-24]
+true shell sheet 4 signed baseline range [4.191833447038581e-22, 4.237823214719813e-22] difference-Pf folded pad 3.1283819950747e-23 corrected fixed-w raw [2.3908639355868938e-24, 2.9309519994638003e-24]
+actual full physical source C F <= 26.06632592101925 two time-square factors 84.9316683776 84.9316683776 source changing rows 32
+paired raw b curvature pad / budget 9.53584224910084e-15 4.513041553799681e-14 closed margin -3.5594573288861716e-14 true raw N upper per b/outer Haar -1.0419226989892988e-62

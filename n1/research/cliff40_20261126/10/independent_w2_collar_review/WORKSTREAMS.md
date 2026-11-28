@@ -696,3 +696,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [C14: native matched opposing pair](c14_native_b_annulus_matched_pair/README.md): t2/t4 genuine opposing signs and one common raw enclosure, signed total unresolved.
 
 - [B08: coherent center frame and finite-reference relative transport](b08_coherent_frame_and_relative_sign/README.md): exact conditional source cap and separate Jordan-mass receiver; original continuous sign still missing.
+
+- [C14: strict paired native annulus](c14_native_b_annulus_sparse_curvature/README.md): closes earlier zero-straddling enclosure with literal source Frobenius geometry; not ambient.

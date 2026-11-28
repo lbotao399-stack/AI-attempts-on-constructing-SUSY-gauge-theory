@@ -1,0 +1,2 @@
+# C14: close the genuinely paired direct-source annulus
+The literal 32-source-row Frobenius bound replaces 2,200 by 26.06633 and cuts the true quadratic transport error to 9.54e-15, below the accepted allowance 4.51e-14 for this calculation. The selected common-law t2+t4 b annulus has strict integrated ratio upper −3.55945e-14 for the declared mass interval. No outside or ambient sign. See [proof](native/PROOF.md).
