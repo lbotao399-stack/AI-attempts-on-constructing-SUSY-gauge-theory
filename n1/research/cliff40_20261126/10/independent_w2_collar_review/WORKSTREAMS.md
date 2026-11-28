@@ -718,3 +718,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [B08: positive physical Pf-weighted frame complement](b08_positive_native_pf_frame_complement/README.md): true full cutoff law, proved even with block correlations; no mass tuning or mark.
 
 - [E07: native base36/reduced16 pilot](e07_native_base36_reduced16_pilot/README.md): 12 genuine intervals vs direct60, including actual dominant-h held-outs; still fixed q/s/w.
+
+- [C14: same-law two direct-source outer held-out links](c14_native_two_source_link_annuli/README.md): wider b plus independently angular x, exact common negative pair.

@@ -1,0 +1,6 @@
+exact original physical cap/shell Wilson Haar and theta² [('k', [1.6613408801098214e-06, 1.6613408801098214e-06], 0.00024337082890280276), ('l', [1.6975544356080658e-09, 1.6975544356080658e-09], 2.3999783312692398e-06)]
+true shell sheet 2 signed baseline range [-5.818046052725818e-22, -5.763959380554508e-22] difference-Pf folded pad 3.117247379637602e-23 corrected fixed-w raw [-3.948011578944753e-24, -3.360548374897994e-24]
+true shell sheet 4 signed baseline range [4.191833447038581e-22, 4.237823214719813e-22] difference-Pf folded pad 3.1283819950747e-23 corrected fixed-w raw [2.3908639355868938e-24, 2.9309519994638003e-24]
+physical x exact direct leaves 22 ((4, 3, 2, 2), 3)
+true x raw N/D errors with all b mixed 2.3930455220970986e-14 2.0194441115307326e-12
+paired actual same-D upper/raw upper, geometric x gain, true D gain vs original old b and x tiny cap -1.5546735744890463e-14 -4.55083327864882e-63 9.99e+35 1.1492838216862086e+39

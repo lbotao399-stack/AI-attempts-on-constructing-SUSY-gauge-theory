@@ -1,0 +1,2 @@
+# C14: native two-source b/x holdout with common raw sign
+Keep the extended b annulus and jointly release a second literal direct-source x link through all angles and the stated radial band. Disjoint from old b-only region, native t2+t4 combined ratio upper −1.55467e-14 over the entire declared mass bracket. The denominator gain >1.149e39 compares to one much smaller certified region, not to ambient physical mass. No outer signed total or acceptance. See [proof](native/PROOF.md).
