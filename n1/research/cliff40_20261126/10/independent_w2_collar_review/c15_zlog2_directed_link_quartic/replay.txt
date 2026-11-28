@@ -1,0 +1,2 @@
+cd native
+python3 -IB -W error verify_zlog2_asymmetric_slice.py | diff - replay.out
