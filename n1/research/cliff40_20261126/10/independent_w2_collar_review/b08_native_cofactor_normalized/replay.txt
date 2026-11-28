@@ -1,0 +1,13 @@
+set -e
+for d in normalized holonomy; do
+  python3 -IB -W error "native/$d/check.py" | diff - "native/$d/check.out"
+done
+python3 - <<'PY'
+from hashlib import sha256
+from pathlib import Path
+assert sha256(Path('native/pin/eq27.md').read_bytes()).hexdigest() == '40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df'
+assert sha256(Path('native/pin/current_and_ward.md').read_bytes()).hexdigest() == '9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9'
+V=36**4; Vs=36**3; r=6*V
+assert 2*144**2*r == 417942208512
+assert (288**2*Vs)/(144**2)==186624
+PY

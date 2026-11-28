@@ -1,0 +1,3 @@
+{'source_blob': 'd69be5f68cfd7e2d4b1cea9757565efb5be63d92', 'normalized_new': 39200275, 'h_exponent': 4355581, 'generic_normalized': 43555822, 'stratification_gain': 4355547, 'gain_vs_old': 122528137}
+normalized signed source complement <= 2^19600154 sqrt(mu_W(complement))
+full negative half-cap unstratified (no Pf sign assumption): Hprime/Z < 2^43561657

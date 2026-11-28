@@ -622,3 +622,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - E07: [same-native broad angular complement bound](e07_broad_sector/README.md), w0<=1/12 bounded in absolute mark by .928845 of positive pole at the fixed outer box, true full law remains unsigned.
 
 - C15: [correlated original temporal pair and measured conditional probability](c15_native_temporal_pair/README.md), full SU2^6 times two caps; >.00144476 conditional pair-cap mass, not ambient.
+
+- B08.3: [normalized cofactor adjugate and holonomy estimate on original Eq. (27)](b08_native_cofactor_normalized/README.md). Actual original source coefficient and Z_W/Z preserved; m=0 estimate far too loose to sign or tune.
