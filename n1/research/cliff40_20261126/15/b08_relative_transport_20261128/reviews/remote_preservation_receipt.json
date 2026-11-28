@@ -1,0 +1,82 @@
+{
+  "actual_signal_inference_accepted": false,
+  "artifacts": {
+    "remote_preservation.json": {
+      "bytes": 7141,
+      "sha256": "ac5d0a2b60cb474515879581b3a4a14a3d670e6472fa38d8e788d48a57e3136c"
+    },
+    "remote_preservation_review.md": {
+      "bytes": 3858,
+      "sha256": "18a4ec0aa0debb2eeaebb3c3ed035e2c1e444cb3fb52987c67e5186800000e6b"
+    },
+    "remote_science_commit_object.json": {
+      "bytes": 1768,
+      "sha256": "00076c6aa19e801cdb5d0e3b7b6d2a95cac5ea483a3d11eab7784471f3fdcfd0"
+    },
+    "remote_science_tree_binding_complete.json": {
+      "bytes": 1196735,
+      "sha256": "7fc00b623a1341fa7ee69d7e052919324d951055b3916a0e8414da1e69538e0a"
+    },
+    "reporting_and_preservation_review.md": {
+      "bytes": 7119,
+      "sha256": "460f3f2cf63592e37277b49e9b252e74b17e350d125d1ce18067af1ef31077ac"
+    },
+    "reporting_preservation_snapshot.json": {
+      "bytes": 5207,
+      "sha256": "f82951658977d8f4f0045c1ff9b79f3a50687fbe6f2386083913b44f8c1c47b7"
+    },
+    "verify_preservation.py": {
+      "bytes": 13873,
+      "sha256": "98f1dd70617ec2a13a5ad49515db89c9669da98632aec4f3ab6efb921c35e63e"
+    }
+  },
+  "branch_movement_observed": false,
+  "candidate_inventory_authentication": "Every output Git tree reconstructed; root equals independently fetched immutable commit tree.",
+  "canonical_ledger_assessments_and_criteria_unchanged": true,
+  "commit": "e06af0b4708af246e463acf8083d2d8bc79492e5",
+  "complete_remote_preservation": {
+    "added_packet_blobs": 41,
+    "all_2645_input_blob_paths_retained": true,
+    "all_new_remote_blobs_match_local": true,
+    "allowed_changed_input_blobs": [
+      "AGENT-DISCUSSION.md"
+    ],
+    "binding_sha256": "7fc00b623a1341fa7ee69d7e052919324d951055b3916a0e8414da1e69538e0a",
+    "blob_count": 2686,
+    "complete_recursive_tree": true,
+    "deleted_input_blobs": [],
+    "discussion": {
+      "appended_bytes": 3424,
+      "current_blob": "82d629e61df5348e1a189e8884925bc03a586fe5",
+      "current_bytes": 348608,
+      "input_blob": "63dbe7d78a393717db2c3f1100c5d73d9ebf9a75",
+      "input_bytes": 345184,
+      "prefix_unchanged": true
+    },
+    "git_trees_reconstructed": 412,
+    "root_tree": "50893195b9ced06c48a4d81765ef8744c682870f",
+    "unchanged_input_blobs": 2644
+  },
+  "hosted_validation_observed": false,
+  "independently_fetched_commit_url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/commits/e06af0b4708af246e463acf8083d2d8bc79492e5",
+  "input_commit": "015c166ec2a7d4a21ef26e006ceed4727db381cb",
+  "input_tree": "565cc585c266bc62f23b5adbe92d8d154b983987",
+  "manifest_core_files_verified": 21,
+  "new_and_changed_paths": 42,
+  "new_scientific_groups_awarded_by_this_review": 0,
+  "new_scope_leaf_closed": false,
+  "parents": [
+    "015c166ec2a7d4a21ef26e006ceed4727db381cb"
+  ],
+  "review_kind": "distinct internal AI reporting and preservation review",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/relative_tuning_45",
+  "root_binding_full_commit_object_agrees": true,
+  "root_binding_sha256": "3736700081ac3286e2a725c31bf062c3c8379418596ac36a7d99ce0c640955bb",
+  "score": "2021/50",
+  "score_award": "0",
+  "score_decimal": "40.42",
+  "source_copies_verified": 11,
+  "status": "accepted_immutable_science_commit_preservation",
+  "tree": "50893195b9ced06c48a4d81765ef8744c682870f",
+  "unique_input_source_blobs": 10
+}
