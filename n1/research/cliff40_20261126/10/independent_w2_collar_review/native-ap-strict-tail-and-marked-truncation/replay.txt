@@ -1,0 +1,5 @@
+b08: python3 -B -W error pole18.py ; compare independent.out.
+e07: python3 -B -W error check.py ORIGINAL_PINNED_SOURCE. The original Wilson–Majorana source-operator proof input is verified by hash by the check. Exact physical source identity and both positivity/truncation scopes explained in per-topic notes.
+60937cc3a71dcd0c14168268080da2708c0fc0bd183dc506fca73d732ef56226  b08/independent.out
+f7e0c2beefb4ec85ea6fc6d2b98cf54cf39bc4ee3604818941da670e1e1d2dac  e07/independent.out
+2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3  ORIGINAL_PINNED_SOURCE

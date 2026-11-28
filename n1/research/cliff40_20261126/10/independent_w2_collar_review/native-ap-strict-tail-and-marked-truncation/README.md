@@ -1,0 +1,4 @@
+# Original AP spectral support and marked heat-tail control
+
+B08: independent native pole arithmetic matches the original byte for byte. Assuming each nonzero matrix element has bounded positive modular frequency contradicts the true finite-N18 inverse-heat range test, uniformly over the pinned mass cap. Consequently original native thermal t6 weight strictly outside any ratio threshold below 1 is nonzero. This is a strict support statement, not a quantified fraction, lower bound useful for crossing the half-weight gate, or complete B08.
+E07: signed adjacent mark uses true common raw Z and positive-mass shift to bound per-row total variation below 256608. Exact n≥170 full-648-link discard for four rows combined <1e-189 (outward 1.1761e-190), no Fock/support restriction. It does not sign or lower-bound the remaining response. Coherent source hopping cancels the inverse covariance factor; no spurious 4× improvement credited.

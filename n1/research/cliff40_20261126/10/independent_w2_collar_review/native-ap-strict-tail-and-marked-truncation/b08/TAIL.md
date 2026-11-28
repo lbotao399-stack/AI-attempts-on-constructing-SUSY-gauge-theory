@@ -1,0 +1,24 @@
+# Strict true thermal AP outside-band support at every spectral ratio
+
+Original N18 periodic spatial Wilson–Majorana, ordinary time AP, βW=8, every original mass |m|≤η=1/1259712. This is the true full Haar/physical Gauss positive compact transfer T=MKM (M=(vF)^1/2), the original one lower-spin normalized magnetic k=0 row O=M^-1 a_B M, and the genuine full AP denominator Tr T^N. It uses neither trial-compressed spectrum, smaller residual, nor conditioned SU2 weight. Original canonical pins and isolated native pole source: the N36 detailed proof /tmp/ward-beta8-reversepole36.VGBwBB/POLE.md (native dca73e7869c364b5a1a712f1da1ce65a6974ef6a stage25 transfer/source, aac65b7e7e20d09d761487254c62fb962c06301c original source). N18 check and uniform directed mass extension are local pole18.py.
+
+## Full operator obstruction
+
+The native one-link pole construction works on this actual even spatial torus, with the same two fixed direction-2 links and real F23^1 support (8 true clover values), a nontrivial Cartan link phase, and an exact field path avoiding both defects. Neumann depth 21 gives rigorous rational centered compressions. For nonzero mass the complementary inverse changes by ≤η/(1−η) in operator norm, since centered complement B_m≥1−η; propagating all those endpoint terms preserves α>1/2, β>α and h>0. The exact selected relative coefficient h(β+cosφ/2)/[αβ−1/4+(α−β)cosφ/2] has a noncancelled inner complex adjoint-phase pole throughout the mass cap, at z in [.0018,.004]. At each fixed mass, residues persist on a positive-full-Haar open set of exteriors by contour continuity. This is not a substitution of those fields into the thermal law.
+
+As in the pinned native Fock algebra, (F^-1 a_B F)Ω_top on the actual top Fock vector has the B_m^-1 transformed original annihilator coefficient containing this nonremovable pole. Spin bivector separation is a real-linear projection of the genuine full row because the color Wilson B is spin independent; no clamp, model change or different source. Factorial decay of the actual link K multipliers means any vector in Ran K^s for s>0 has an analytic extension along this Cartan torus to every compact complex annulus, for almost every exterior (Fubini and local uniform Wigner bounds). A persistent finite Laurent pole on open exteriors contradicts this. Hence F^-1 a_B F Ω_top is not in Ran K^s for any s>0. The exact spectral argument below needs only s=1/2.
+
+## Native directional spectral support is genuinely unbounded
+
+Use true eigenbasis T u_j=λ_j u_j (all λ_j>0, compact injective physical transfer), and define x_ij=log(λ_j/λ_i). Suppose all O_ij vanish for x_ij>L for any finite L. Take Schwartz function h on R equal exp(x/2) for x≤L and taper to zero above L+1, so its Fourier transform is integrable. Modular unitary averaging of O, using V(t)=exp(it log T) and V(t)^* O V(t), gives bounded B with entries h(x_ij)O_ij=exp(x_ij/2)O_ij. This is a bounded Hilbert-space operator defined by integrable strong vector averaging, not an assertion that its generator is bounded. Its entries imply exact bounded relation O T^1/2=T^1/2 B on the complete eigenbasis and hence whole space.
+
+Use polar K^1/2 M=U T^1/2, U unitary because both factors injective with dense range. In the last bounded relation right-multiply U* and then left-multiply M^-1, giving
+   F^-1 a_B F K^1/2 = M^-1 O M K^1/2 = K^1/2 U B U* .
+Since Ω_top is an actual nonzero K eigenvector, this forces F^-1 a_B F Ω_top∈Ran K^1/2, contradiction. Thus for EVERY finite L there exist actual eigenvalues λ_i,λ_j such that λ_i/λ_j<exp(−L) and the original physical O_ij≠0. This proves unbounded directional support; it does not prove divergence of any normalized thermal inverse moment.
+
+## Strict true outside-band receiver, aperture
+
+For any r0∈(0,1), define the genuine nonnegative thermal spectral sum outside (min(λ_i,λ_j)/max(λ_i,λ_j)<r_0), with origin t=6 separated:
+   (U_mathrm{out}(6;r_0)=(2operatorname{Tr} T^{18})^{-1}
+   sum_mathrm{out}|O_{ij}|^2(λ_i^6λ_j^{12}+λ_i^{12}λ_j^6)).
+Every summand is finite nonnegative, and the constructed actual ordered spectral support guarantees one strictly positive summand for every r0. Therefore (U_mathrm{out}(6;r_0)>0), strictly, including .99 and arbitrarily deeper tail; true outside-band cannot be identically zero. Proof is independent of any two-vector Ritz closeness, orientation estimates for pointwise Pf fields or hypothetically smooth mass integral. It does not bound its fraction of U(6), name the eigenvalue pair, establish a numerically significant margin, or certify that half the native thermal weight is outside. Those stronger decisions still need a certified positive lower on detected spectral bin matrix elements (or direct normalized t4,t6 trace bounds). No samples, GPU, or Git. Replay python -W error -B pole18.py.

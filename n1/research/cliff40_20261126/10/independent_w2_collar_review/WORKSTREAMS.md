@@ -457,3 +457,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [All C15 intercell, moving H, detached contact, normalized heat tail](native-all-intercell-marked-hcap-and-heat/README.md): native scoped checks; no official promotion.
 
 - [All interior physical .003 and genuine near contact](native-nonflat-interior-near-contact/README.md): two replays; not full theorem.
+
+- [Native B08 strict spectral tail and E07 marked truncation](native-ap-strict-tail-and-marked-truncation/README.md): new actual AP checks, no half-weight or acceptance.

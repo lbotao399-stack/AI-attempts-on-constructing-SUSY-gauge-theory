@@ -1,0 +1,50 @@
+{
+  "N": 18,
+  "m": 0,
+  "verified_actual_magnetic_F23_values": 8,
+  "actual_alternate_path": [
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      1
+    ]
+  ],
+  "alpha": [
+    3.580907961862937,
+    3.585367478652063
+  ],
+  "beta": [
+    3.6791706153424055,
+    3.6836301321315315
+  ],
+  "effective_source_h": [
+    0.559301669785306,
+    0.5650990416111698
+  ],
+  "noncancelled_pole_z_conservative": [
+    0.0018098696222294565,
+    0.003973848646549393
+  ],
+  "normalized_thermal_reverse_moment_claim": false
+}
+{
+  "all_real_mass_cap": "1/1259712",
+  "actual_pole_lower": 0.0018097988846344213,
+  "actual_pole_upper": 0.003973990827449875,
+  "uniform_positive_residue_noncancellation": true
+}
