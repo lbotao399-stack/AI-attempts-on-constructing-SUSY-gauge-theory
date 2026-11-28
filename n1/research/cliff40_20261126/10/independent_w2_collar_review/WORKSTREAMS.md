@@ -914,3 +914,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - Recover the exact original C14 color-orbit measure without changing the sign. See [packet](./c14_native_rooted_color_orbit/README.md).
 
 - C16 sharply contracted true G7 residual with actual source-side contact. See [packet](./c16_original_g7_sharp_source_join/README.md).
+
+- E07 exact native q×w coefficient; surviving true positive term does not cancel currently proven partial negative. See [packet](./e07_native_mixed_qw_spatial_moment/README.md).

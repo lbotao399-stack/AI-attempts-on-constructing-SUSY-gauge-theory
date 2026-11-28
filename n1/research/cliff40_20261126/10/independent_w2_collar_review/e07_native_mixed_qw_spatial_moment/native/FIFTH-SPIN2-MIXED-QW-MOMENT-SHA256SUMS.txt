@@ -1,0 +1,3 @@
+d6a087bccac48a86a7fc0340cdcbdd2ad66f83ae2630d364c6e09124bd400cfc  FIFTH-SPIN2-MIXED-QW-MOMENT.md
+472aad0956003cc5ea02715bc47861262061ae5d9b44c7b72e63f3e2e69375c3  fifth-spin2-mixed-qw-moment.py
+c2ffb676ade24e8020f7c24d24903790783e2f7fbcc54a9814dd0283b65a3d53  fifth-spin2-mixed-qw-moment.json
