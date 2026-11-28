@@ -1160,3 +1160,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [Fixed E07 magnetic scalar symmetry stabilizer](e07_fixed_magnetic_symmetry_stabilizer/README.md): all native stabilizer isometries even; exact partial-only shift breaks Wilson law; no full-law sign.
 
 - [C15 original-contact score-span gate](c15_source_contact_score_span/README.md): spectator block polarization and weighted identifiability, no actual Wilson contact values.
+
+- [B08 exact dependent Gram interval receiver](b08_exact_gram_dependency_box/README.md): removes shared-normalization and cross-term boxing inflation on directed native data, no physical tape.

@@ -1,0 +1,2 @@
+$ python3 -I -B packet/check.py
+PASS exact attained dependent Gram maxima across 801 boxes and 64881 rational comparisons
