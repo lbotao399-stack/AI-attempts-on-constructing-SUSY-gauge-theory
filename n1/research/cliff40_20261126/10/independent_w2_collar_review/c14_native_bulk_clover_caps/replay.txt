@@ -1,0 +1,1 @@
+Restore prior selected-union native geometry and quiet835 JSON. Overlay native/ and use python3 -I -B -W error followed by e07_kl_wide_x_bulk_source_classes.py and e07_kl_wide_x_bulk_clover_hessian.py in order. Two cold JSON receipts match byte for byte.

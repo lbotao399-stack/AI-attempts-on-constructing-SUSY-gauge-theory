@@ -1,0 +1,2 @@
+# C14 3,824 original physical exterior directions now open
+At |m|≤1e−9 the original true repaired w tube, complete x Haar, all 835 previously opened quiet directions and 2,989 additional genuine clover-only full caps give a strictly negative common paired half-sum <−1.5506e−18. Quiet and clover transport preserve Pf, ordering and the true Wilson law. 63 physical directions remain fixed and full-mass sign remains unproved.
