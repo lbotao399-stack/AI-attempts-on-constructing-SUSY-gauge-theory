@@ -1,0 +1,2 @@
+N=3: spatial one-link mask flips 6 faces (4 magnetic); temporal closed sheet flips 0; ΔA(I)=12
+N=6: spatial one-link mask flips 6 faces (4 magnetic); temporal closed sheet flips 0; ΔA(I)=12

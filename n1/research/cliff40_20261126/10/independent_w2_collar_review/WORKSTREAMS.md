@@ -1114,3 +1114,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - **C15 nonflat fine gap (18:21 UTC):** [AP Polyakov buffer with commutator and ribbon budgets](c15_nonflat_fine_buffer/README.md). Analytic lower bound under explicit inputs. Need independent native blocked C bound and physical same-law evidence.
 
 - **E07 AP half-prefix (18:30 UTC):** [Exact raw cross-defect transport and signed half-prefix target](e07_ap_half_prefix/README.md), 36 exact checks. Physical adjacent source/flux/normalizer supplier remains open.
+
+- **C14 structural center-pairing obstruction (18:40 UTC):** [Wilson/Pfaffian density vs magnetic source](c14_center_density_obstruction/README.md). Non-flat masks require a Haar-null equality locus; flat masks leave the mark unchanged. Conditioning and signed joint endpoint remain open.
