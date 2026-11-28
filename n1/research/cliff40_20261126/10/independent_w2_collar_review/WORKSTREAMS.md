@@ -880,3 +880,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C14 original full target mass verified without narrowing the true all-axis matched neighborhood. The complement remains unsigned. See [packet](./c14_native_all_axis_full_mass/README.md).
 
 - Tighten the common-normalizer C15 sign crossover to 0.522 percent. See [packet](./c15_native_even_transfer_tight/README.md).
+
+- Reduce the full original C15 quartet to three positive partition integrals. See [packet](./c15_native_ambient_pf_pencils/README.md).
