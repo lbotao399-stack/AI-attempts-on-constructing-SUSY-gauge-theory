@@ -1,0 +1,5 @@
+set -eu
+a=e07_native_certified_seam_ising; b=e07_screw_nonflat_ising_marked_chart; c=e07_screw_nonflat_ising_competing_charts; d=e07_native_full_sector_common_bulk; e=e07_screw_four_column_regular_conditional
+python3 -I -B -W error "$a/check.py" "$d/receipt.json" > "$a/checked.out"
+python3 -I -B -W error "$b/check.py" "$a/check.py" "$d/receipt.json" "$e/receipt.json" > "$b/checked.out"
+python3 -I -B -W error "$c/check.py" "$b/receipt.json" > "$c/checked.out"
