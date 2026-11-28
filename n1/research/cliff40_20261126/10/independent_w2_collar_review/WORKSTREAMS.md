@@ -664,3 +664,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - B08.3: [actual positive-mass native collar with an interior Ward ratio root](b08_native_interior_collar/README.md), same-law mass proportion <2^-502205304, no ambient arithmetic sign.
 
 - E07: [all 710 original coefficients and original unprojected matched-box G4](e07_full_710_matched_box/README.md), strictly positive entire four-link fibre and all 5180 spectator cap box, true external complement remains uncontrolled.
+
+- C16: [complete selected wide product with a true rank-three tenth odd](c16_ten_odd_full_radial_product/README.md), physical upper -.589449366311, new tail and 64 held, no ambient.

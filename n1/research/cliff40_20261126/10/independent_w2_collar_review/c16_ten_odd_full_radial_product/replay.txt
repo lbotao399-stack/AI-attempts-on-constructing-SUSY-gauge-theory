@@ -1,0 +1,40 @@
+set -e
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+GAP=${C16_GAP:-../c16_nine_odd_angular_gap/native}
+WIDE=${C16_WIDE:-../c16_nine_odd_full_radial_product/native}
+for d in "$GAP" "$WIDE" native; do cp -r "$d/." "$tmp/"; done
+cd "$tmp"
+find . -name "*.lean.txt" -type f | while IFS= read -r f; do cp "$f" "${f%.txt}"; done
+python3 - <<'DATA'
+from pathlib import Path
+from hashlib import sha256
+import base64,gzip
+x=gzip.decompress(base64.b64decode(b''.join(f.read_bytes() for f in sorted(Path('.').glob('hypergraph-*.txt')))))
+assert sha256(x).hexdigest()=='4b28c81ba5a29fa4000586616e5dd3e6323c62e27bf4d6fa856016739e4c2488'
+Path('native48_orbit_shell_hypergraph.json').write_bytes(x)
+DATA
+P=ifleft74-loop3
+A=ifleft74-loop2/product
+for f in ifleft74-tilt-tensor/*.inc.txt "$A"/*.inc.txt "$P"/*.inc.txt; do cp "$f" "${f%.txt}"; done
+export VECLIB_MAXIMUM_THREADS=1
+flags='-I . -std=c++17 -O3 -fno-fast-math -ffp-contract=off'
+cp "$P/verified.json" "$P/anchor.expected"
+cp "$P/product/verified.json" "$P/product/expected.json"
+python3 "$P/scout.py" > "$P/scout.replay"
+python3 "$P/prepare.py"
+python3 "$A/make.py"
+for f in "$P/radial" "$A/run"; do clang++ $flags "$f.cpp" -framework Accelerate -o "$f"; done
+for f in ifleft74-p1radial/forward ifleft74-p1radial/wide ifleft74-p2bivar/run ifleft74-loop2/gaps/run "$A/panel" "$A/cross"; do clang++ $flags "$f.cpp" -o "$f"; done
+"$A/panel" --selftest
+python3 "$A/den.py" > "$A/den.txt"
+for n in 145 151; do
+  f=native48_orbit_shell_sixth_4ax_input_$n.txt
+  "$P/radial" "$f" > "$P/all$n.csv"
+  grep '^bank' "$P/all$n.csv" > "$P/raw$n.csv"
+  ifleft74-p1radial/forward "$f" ifleft74/t41.txt "$P/raw$n.csv" 0 1 > "$P/join$n.csv"
+done
+python3 "$P/check.py" > "$P/verified.json"
+cmp "$P/verified.json" "$P/anchor.expected"
+bash "$P/product/run.sh"
+cmp "$P/product/verified.json" "$P/product/expected.json"

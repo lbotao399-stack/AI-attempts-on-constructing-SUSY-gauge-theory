@@ -1,0 +1,12 @@
+K xfer(int l,I u,I v,I r,I s){
+ I x=u*v;
+ K e=ej({1,0,0},x,I(0),false).p; // finite degree48 original exp(k uv)
+ I a(1),rr=r*s,y=sq(rr);
+ for(int j=0;j<l;j++)a=a*rr/I(2*j+3);
+ K b{};
+ for(int j=0;j<=12;j++){
+  b=add(b,{a,I(l+2*j)*a});
+  a=a*y/I((2*j+2)*(2*l+2*j+3));
+ }
+ return prod(e,b);
+}

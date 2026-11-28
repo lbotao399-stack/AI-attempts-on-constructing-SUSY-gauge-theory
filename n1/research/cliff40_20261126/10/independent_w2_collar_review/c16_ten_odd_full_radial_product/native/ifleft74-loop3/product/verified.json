@@ -1,0 +1,116 @@
+{
+  "scope": "ten native left odds with two actual cycles and rank-three release, other 64 left odds/exterior held; arbitrary source and p2 axes and independent spectator radials; full selected radial product",
+  "p1_radial": [
+    "-3/5",
+    "3/5"
+  ],
+  "p2_radial": [
+    "-4/5",
+    "-5/13"
+  ],
+  "tensor_bernstein_degree": [
+    144,
+    48,
+    12
+  ],
+  "raw_overlap_intervals": 2216760,
+  "independent_native_marginal_comparisons": 75816,
+  "native_three_panel_proofs": {
+    "145/0": [
+      [
+        "0",
+        "1/4",
+        "-0.638850454805"
+      ],
+      [
+        "1/4",
+        "1/2",
+        "-1.365310822693"
+      ],
+      [
+        "1/2",
+        "1",
+        "-1.663165102883"
+      ]
+    ],
+    "145/1": [
+      [
+        "0",
+        "1/4",
+        "-0.638259923124"
+      ],
+      [
+        "1/4",
+        "1/2",
+        "-1.364698075431"
+      ],
+      [
+        "1/2",
+        "1",
+        "-1.662516545167"
+      ]
+    ],
+    "151/0": [
+      [
+        "0",
+        "1/4",
+        "-0.638850454767"
+      ],
+      [
+        "1/4",
+        "1/2",
+        "-1.365310822655"
+      ],
+      [
+        "1/2",
+        "1",
+        "-1.663165102841"
+      ]
+    ],
+    "151/1": [
+      [
+        "0",
+        "1/4",
+        "-0.638259366311"
+      ],
+      [
+        "1/4",
+        "1/2",
+        "-1.364697486060"
+      ],
+      [
+        "1/2",
+        "1",
+        "-1.662515905683"
+      ]
+    ]
+  },
+  "finite_upper_outward": "-0.638259366311",
+  "physical_upper_outward": "-0.589449366311",
+  "angular_omission_upper": ".04881",
+  "raw_partition_lower_relative_same_spectators_canonical_axis": "1/625000",
+  "sha256": {
+    "ifleft74-loop3/verified.json": "38c07c7b8533a6c59dac826f19d88861b49fd85723a897b82a7176683511087b",
+    "ifleft74-loop2/product/make.py": "ea2622eb323e912177a0a80ee50f396c0fd7c208ada74dcf7cafeb28cc0773bd",
+    "ifleft74-loop2/product/mat.inc": "740f73c7f960212ea82a382b3191db304e73ced9a14c708d36549aa95f03795e",
+    "ifleft74-loop2/product/end.inc": "c3780039e72a1c70321ac03cfd67684570e7f3f30460518cd6f29206b3eddca6",
+    "ifleft74-loop2/product/run.cpp": "139e2f810ae4e6b9233cfa514b9b6f618332c9b1bbff49902a6ef123ec2c2aeb",
+    "ifleft74-loop2/product/panel.cpp": "e27ee3b370517840d7119e31885e6409346647685adc214567e3de1bdb9abe75",
+    "ifleft74-loop2/product/cross.cpp": "9c6ab33e66ba23f51b5fad48e2acc2d52d98f08875e13d5177b3289b62fa019e",
+    "ifleft74-loop2/product/den.py": "918b1ca214a61d9e98f65fb20ef2c211fd5336c2335af2544fdd5afc3d627783",
+    "ifleft74-loop2/product/den.txt": "88b43b7386f4289ba9e2bcbe64f25e506e2039b88efa55ae95021385596b5841",
+    "ifleft74-loop3/product/run.sh": "31ea42e17fb992fd1fe44d6022bfa6fd75badb13010ce944fba5f6781e696aa2",
+    "ifleft74-loop3/product/cross.py": "84046216f977c66c60987c276d7e2bfffdf44330b9186c71cced19ddd858c6d3",
+    "ifleft74-loop3/product/low.csv": "b4cbf1cb7d59cb08157419e6af1898264c23f2ab3d2de82e0a00e9d8215f9b7c",
+    "ifleft74-loop3/product/high.csv": "ab91fd099d458431c989df408998f1303b686c98544383e2e6a05bc8d4199303",
+    "ifleft74-loop3/product/mid.csv": "4a6d9ae4869c6f6394b8e4a46a021af3043611a58d7a2e597ac301c350a6d738",
+    "ifleft74-loop3/product/a145.csv": "3ea2a55080bf5ce7f2a2f0b48e02524007161b8651e4cec0971aed7863ce75bf",
+    "ifleft74-loop3/product/a151.csv": "85364ecff2ebcccc0a6831f1c468532c570d7708cc4ba1ee143e53750dff165e",
+    "ifleft74-loop3/product/cross.log": "f4c882b8162544bd5390e37588a688fc7aaa436f238366094a6650a9789fe2b2",
+    "ifleft74-loop3/product/cross-shared.log": "c4956d209782834868513a6bdcd4a1f70c02815f16467933ad5dcc39df869673",
+    "ifleft74-loop3/product/gate0.log": "7ffbb0e6e3ce9b0b9ee562f1c7ed92472a177cf481ca382b024808bf00653200",
+    "ifleft74-loop3/product/gate1.log": "025612fd2ffec3c65c80beb0a77103c2786e3c9232a1cc358a65ce188adef02b",
+    "ifleft74-loop3/product/gate151-0.log": "5c3ba0fae613a27ab3603b3288e7901421144fd58f9805141bdc7d6970491239",
+    "ifleft74-loop3/product/gate151-1.log": "766202355423bf609abf0ae0ad2275a5444047b5a4567d083fee33afadb2354c"
+  }
+}

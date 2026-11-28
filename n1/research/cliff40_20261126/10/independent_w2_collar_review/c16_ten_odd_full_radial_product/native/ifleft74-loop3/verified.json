@@ -1,0 +1,45 @@
+{
+  "scope": "ten left odds with formerly frozen real rank-three link released; 64 other left odds held, original five marks",
+  "site": [
+    7,
+    2,
+    7,
+    5
+  ],
+  "c1": [
+    7,
+    2,
+    6,
+    5
+  ],
+  "raw_score_cap": 459,
+  "kernel_zeroth_ratio_of_ratios": [
+    "0.971167739083",
+    "0.971167759084"
+  ],
+  "actual_l1_over_l0": {
+    "new": [
+      "0.024229616469",
+      "0.024229636470"
+    ],
+    "old": [
+      "0.023479131261",
+      "0.023479151262"
+    ]
+  },
+  "exact_ray_degree_max": 268,
+  "independent_24_Hnew_Hold_anchor_windows": true,
+  "independent_all_24_physical_raw_jets_at_canonical_perpendicular": true,
+  "full_angular_tail": "0.048807044956",
+  "finite_anchor_upper": "-2.184320441876",
+  "true_anchor_upper": "-2.135513396921",
+  "sha256": {
+    "ifleft74-loop3/scout.py": "4ec6474d679640538515c84e9151ca03df6b868b725cc875519a9aea2e344d85",
+    "ifleft74-loop3/radial.cpp": "6f50a6edc4f08eb4d87eb778b99345040aa0679aae7098f785a4169f504081fb",
+    "ifleft74-loop3/transfer.inc": "e14ffad956db26480feafff3e0b5031c4fbe56710e967bcedd06acea3fd73793",
+    "ifleft74-loop3/all145.csv": "27dd1d93124c925b04a6701afb37c151d865f06fb7d5e3e58759f5838e8440e9",
+    "ifleft74-loop3/join145.csv": "a149f8e53e0a3da2b8715164efbc6e84b583e2fd390658b1b5b980f488cfa401",
+    "ifleft74-loop3/all151.csv": "9aa23d2fd1ba41158af43f17d6806e22a2922cc477b4f9310eec7e60e1db8d10",
+    "ifleft74-loop3/join151.csv": "dd68b278c8f63ba4ff7130a0dcaa84e6f43f2ccf3172540ba94b40b8cce85422"
+  }
+}
