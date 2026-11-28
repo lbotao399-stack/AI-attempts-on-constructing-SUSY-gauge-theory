@@ -1,0 +1,7 @@
+s2 0.000489670332104987
+s1 -1.2794933733396132
+tau1 1.2794790453232323
+tau2 -0.0029611805826819534
+P -0.003162288003758695
+hot-core node product upper -0.0028494921944840815
+strict directed normalized upper < -0.0028 on every independent original node pair

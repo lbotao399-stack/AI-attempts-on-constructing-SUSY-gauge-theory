@@ -960,3 +960,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - B08: [weak-staple remainder](b08-native-marked-weak-staple/README.md) in the same actual two-link split is below 2^(-2^47) of the original marked absolute norm. The signed strong-staple core, integrated endpoint and admissible tuning remain open.
 
 - B08: [exact native hot-core cubature](b08-native-hot-core-exact-cubature/README.md) integrates the selected two angles and radii without quadrature residual, keeping the original core masses; actual separable marks need 30 configurations per exterior pair. The remaining signed exterior integral is not evaluated.
+
+- B08: [strict negative actual hot-core exterior](b08-native-negative-hot-core-exterior/README.md) gives an original nonflat finite-action Cartan witness with directed product upper below -0.0028 at all core nodes. This rules out pointwise positivity on all hot exteriors, not a positive or negative ambient integral.
