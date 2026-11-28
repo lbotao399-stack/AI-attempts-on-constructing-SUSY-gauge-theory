@@ -1,0 +1,2 @@
+N=3: 2 exact zero-staple center pairs, Wilson action equal, magnetic clover flipped
+N=6: 2 exact zero-staple center pairs, Wilson action equal, magnetic clover flipped
