@@ -1,0 +1,4 @@
+set -e
+cd native
+python3 -IB -W error check.py | diff - check.out
+shasum -a 256 ONE-AF.md check.py check.out

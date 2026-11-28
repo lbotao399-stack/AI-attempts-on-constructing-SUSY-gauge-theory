@@ -574,3 +574,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 12:40 CST B08 physical chamber comparison: [replay](b08_physical_chamber_refs/README.md). Single reference counterexample; conditioned high-frustration envelope 2^-124. No full sign or grade change.
 
 - 12:40 CST E07 positive local cubature and shared-face Bessel obstruction: [replay](e07_native_shared_face_kernel/README.md). Exact original marked two-link subintegral, three-link kernel bound only; no global sign or grade change.
+
+- 12:40 CST B08 original one-AF chamber: [proof and exact check](b08_native_one_af_chamber/README.md), all 5831 center signs and three actual separations give ratio >2.67012079. Fixed exterior only, no general sign or grade.
