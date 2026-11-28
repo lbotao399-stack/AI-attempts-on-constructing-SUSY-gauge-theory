@@ -1,0 +1,50 @@
+ constexpr int JA=LC+1,DR=49, DA=97, ROW=BC*QD*DA;
+ array<vector<GW>,(LC+1)*NH> links;
+ auto GG=Gweights();for(auto g:GG)links[g.l*NH+g.h].push_back(g);
+ vector<pair<int,int>> pend;for(int i=0;i<JA;i++)for(int h=0;h<NH;h++)if(!links[i*NH+h].empty())pend.push_back({i,h});
+ cerr<<"unique p1 pairs "<<pend.size()<<"; e-by-7 contraction dim "<<n*JA<<"\n";
+ vector<DM> A;for(int f=0;f<6;f++)A.emplace_back(ROW,n*JA);
+ DM B0(n*JA,DR),B1(n*JA,DR);
+ I coeff[49][49];for(int a=0;a<49;a++)for(int b=0;b<49;b++)coeff[a][b]=binom[48][a]*binom[48][b]/binom[96][a+b];
+ for(int z=0;z<n;z++){
+  auto e=a[z];array<PK,JA> L{},B{};UH EM{};
+  for(int j=0;j<n;j++){
+   auto p=primitive(e.u,a[j].u,e.r,a[j].r);K w=prod(a[j].wx,e.we);
+   for(int l=0;l<JA;l++)for(int k=0;k<49;k++){B[l][k]=add(B[l][k],prod(p[l],Right[j][l][k])); L[l][k]=add(L[l][k],prod(p[l],Left[j][l][k]));}
+   for(int l=0;l<NH;l++)for(int q=0;q<QD;q++)for(int k=0;k<49;k++)
+    EM[l][q][k]=sum(EM[l][q][k],therm(XM[j][l][q][k],prod(p[LL[l]],w)));
+  }
+  using Pipe=array<array<S,DA>,QD>;
+  vector<Pipe> J(BC*JA);
+  for(auto [l,h]:pend){
+   Pipe v{};
+   for(int q=0;q<QD;q++)for(int b=0;b<49;b++)for(int k=0;k<49;k++)
+     v[q][b+k]=sum(v[q][b+k],scal(therm(EM[h][q][k],L[l][b]),coeff[b][k]));
+   for(auto g:links[l*NH+h])for(int q=0;q<QD;q++)for(int k=0;k<DA;k++){
+    auto &f=J[g.d*JA+g.j][q][k];f=sum(f,scal(v[q][k],g.w));
+   }
+  }
+  for(int j=0;j<JA;j++)for(int k=0;k<49;k++){put(B0,z*JA+j,k,B[j][k].a);put(B1,z*JA+j,k,B[j][k].b);}
+  for(int d=0;d<BC;d++)for(int j=0;j<JA;j++)for(int q=0;q<QD;q++)for(int k=0;k<DA;k++)
+    for(int f=0;f<6;f++)put(A[f],(d*QD+q)*DA+k,z*JA+j,slot(J[d*JA+j][q][k],f));
+  if(z%25==0)cerr<<"fused at e="<<z<<"/"<<n<<"\n";
+ }
+ vector<DM> Xs,Xk;for(int i:{0,2,4}){Xs.push_back(gem(A[i],B0));Xk.push_back(gem(A[i+1],B0));}for(int i:{0,2,4})Xk.push_back(gem(A[i],B1));
+ auto readrow=[&](int d,int q,int x,int k){
+  array<K,3> v;
+  for(int rr=0;rr<3;rr++){int i=(d*QD+q)*DA+x;v[rr]={get(Xs[rr],i,k),get(Xk[rr],i,k)+get(Xk[rr+3],i,k)};}
+  return S{v[0],v[1],v[2]};
+ };
+ K f3=prod(rawexp(I(3)*u3),fpow(scaleF(7,u3),4)),f4=prod(rawexp(I(3)*u4),fpow(scaleF(7,u4),4)),Bp=prod(f3,f4);
+ auto Gu=add3(sc3(D,I(10)),sc3(U,I(6)));auto F0=Fcurve(Gu,D,0),F1=Fcurve(Gu,D,1),F2=Fcurve(Gu,D,2);
+ cout<<setprecision(22);char const *labels[]={"z","x","y","diag"};
+ for(int q=0;q<QD;q++){
+  Mode Gs=sc3(R,I(6)*NS[q][2]),Gss=sc3(U,I(-6));
+  auto p=jetpoly(F0,F1,F2,Gs,Gss,Gs,Gs,I(1));
+  for(int d=0;d<BC;d++)for(int k=0;k<49;k++){
+   array<S,145> Z{};
+   for(int a=0;a<=96;a++)for(int b=0;b<49;b++)Z[a+b]=sum(Z[a+b],scal(mult(readrow(d,q,a,k),p[b]),binom[96][a]*binom[48][b]/binom[144][a+b]));
+   for(int a=0;a<=144;a++)emit((to_string(a)+"-"+to_string(k)+"-"+to_string(d)+"-"+labels[q]).c_str(),I(0),therm(Z[a],Bp));
+  }
+ }
+}

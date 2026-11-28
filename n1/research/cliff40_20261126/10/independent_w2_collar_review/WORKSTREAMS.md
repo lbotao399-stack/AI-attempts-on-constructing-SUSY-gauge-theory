@@ -646,3 +646,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C15: [ninth native correlated link with conditional survival](c15_native_ninth_correlated/README.md), two literal shared Wilson faces and actual selected triple distribution; G4<−4.1e-9, other 3895 fixed.
 
 - C14: [nonlinear-only radial layer proof](c14_nonlinear_radial_layers/README.md); original angular cancellation releases .02–.08, uniform actual target mass bound -2.34751e-14 on six-chart conditional support only.
+
+- C16: [whole selected radial product with all original angles](c16_nine_odd_full_radial_product/README.md); actual strict mixed upper -.593714716876, 2,216,760 independent raw interval overlaps, 65 held, not ambient.

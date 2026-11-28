@@ -1,0 +1,21 @@
+#include <Accelerate/Accelerate.h>
+struct DM{int n,m;vector<double> v,r;DM(int n,int m):n(n),m(m),v(size_t(n)*m),r(size_t(n)*m){}};
+void put(DM &A,int i,int j,I x){
+ size_t q=size_t(i)*A.m+j;double z=(double)((x.a+x.b)/2);
+ A.v[q]=z;A.r[q]=nextafter((double)max(abs((X)z-x.a),abs((X)z-x.b)),INFINITY);
+}
+I get(DM const&A,int i,int j){size_t q=size_t(i)*A.m+j;return I(down((X)A.v[q]-A.r[q]),up((X)A.v[q]+A.r[q]));}
+DM gem(DM const&A,DM const&B){
+ assert(A.m==B.n&&A.m<=1200);DM C(A.n,B.m);
+ vector<double> aa(A.v.size()),bb(B.v.size()),ae(A.v.size()),e1(C.v.size()),e2(C.v.size()),e3(C.v.size());
+ for(size_t i=0;i<aa.size();i++){aa[i]=abs(A.v[i]);ae[i]=nextafter(aa[i]+A.r[i],INFINITY);}
+ for(size_t i=0;i<bb.size();i++)bb[i]=abs(B.v[i]);
+ auto dot=[&](vector<double>const &x,vector<double>const &y,vector<double>&z){cblas_dgemm(CblasRowMajor,CblasNoTrans,CblasNoTrans,A.n,B.m,A.m,1,x.data(),A.m,y.data(),B.m,0,z.data(),B.m);};
+ dot(A.v,B.v,C.v);dot(ae,B.r,e1);dot(A.r,bb,e2);dot(aa,bb,e3);
+ for(size_t i=0;i<C.v.size();i++){
+  assert(isfinite(C.v[i])&&isfinite(e1[i]+e2[i]+e3[i]));
+  C.r[i]=nextafter((e1[i]+e2[i]+1e-12*e3[i])*(1+1e-12)+1e-290,INFINITY);
+ }
+ return C;
+}
+I slot(S const &s,int u){switch(u){case 0:return s.z.a;case 1:return s.z.b;case 2:return s.a.a;case 3:return s.a.b;case 4:return s.b.a;case 5:return s.b.b;}abort();}

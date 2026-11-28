@@ -1,0 +1,112 @@
+{
+  "scope": "nine native left odds with two actual cycles, other 65 left odds/exterior held; arbitrary source and p2 axes and independent spectator radials; full selected radial product",
+  "p1_radial": [
+    "-3/5",
+    "3/5"
+  ],
+  "p2_radial": [
+    "-4/5",
+    "-5/13"
+  ],
+  "tensor_bernstein_degree": [
+    144,
+    48,
+    12
+  ],
+  "raw_overlap_intervals": 2216760,
+  "independent_native_marginal_comparisons": 75816,
+  "native_three_panel_proofs": {
+    "145/0": [
+      [
+        "0",
+        "1/4",
+        "-0.638854295532"
+      ],
+      [
+        "1/4",
+        "1/2",
+        "-1.365312310111"
+      ],
+      [
+        "1/2",
+        "1",
+        "-1.663165849722"
+      ]
+    ],
+    "145/1": [
+      [
+        "0",
+        "1/4",
+        "-0.638405187250"
+      ],
+      [
+        "1/4",
+        "1/2",
+        "-1.364843006442"
+      ],
+      [
+        "1/2",
+        "1",
+        "-1.662667224839"
+      ]
+    ],
+    "151/0": [
+      [
+        "0",
+        "1/4",
+        "-0.638854295501"
+      ],
+      [
+        "1/4",
+        "1/2",
+        "-1.365312310080"
+      ],
+      [
+        "1/2",
+        "1",
+        "-1.663165849690"
+      ]
+    ],
+    "151/1": [
+      [
+        "0",
+        "1/4",
+        "-0.638404716876"
+      ],
+      [
+        "1/4",
+        "1/2",
+        "-1.364842524969"
+      ],
+      [
+        "1/2",
+        "1",
+        "-1.662666721120"
+      ]
+    ]
+  },
+  "finite_upper_outward": "-0.638404716876",
+  "physical_upper_outward": "-0.593714716876",
+  "angular_omission_upper": ".04469",
+  "raw_partition_lower_relative_same_spectators_canonical_axis": "1/625000",
+  "sha256": {
+    "ifleft74-loop2/verified.json": "7173349251371af38509b9cbc17ef1b8e121e73597b5d8f0488dfb51776b682e",
+    "ifleft74-loop2/product/make.py": "ea2622eb323e912177a0a80ee50f396c0fd7c208ada74dcf7cafeb28cc0773bd",
+    "ifleft74-loop2/product/mat.inc": "740f73c7f960212ea82a382b3191db304e73ced9a14c708d36549aa95f03795e",
+    "ifleft74-loop2/product/end.inc": "c3780039e72a1c70321ac03cfd67684570e7f3f30460518cd6f29206b3eddca6",
+    "ifleft74-loop2/product/run.cpp": "139e2f810ae4e6b9233cfa514b9b6f618332c9b1bbff49902a6ef123ec2c2aeb",
+    "ifleft74-loop2/product/panel.cpp": "e27ee3b370517840d7119e31885e6409346647685adc214567e3de1bdb9abe75",
+    "ifleft74-loop2/product/cross.cpp": "9c6ab33e66ba23f51b5fad48e2acc2d52d98f08875e13d5177b3289b62fa019e",
+    "ifleft74-loop2/product/cross.py": "8f88ea9f712aa5fa79637c6489a6ac944b2d24f950827f3365e68ecbeb4d5886",
+    "ifleft74-loop2/product/den.py": "918b1ca214a61d9e98f65fb20ef2c211fd5336c2335af2544fdd5afc3d627783",
+    "ifleft74-loop2/product/den.txt": "88b43b7386f4289ba9e2bcbe64f25e506e2039b88efa55ae95021385596b5841",
+    "ifleft74-loop2/product/a145.csv": "e31fae6b248a21628f51ebc645b997f7d38cce73b5da1a346341f72177dbd168",
+    "ifleft74-loop2/product/a151.csv": "0a2bfdfaac51fd25a324613b04cb6f99b2891de1ccb4e16e4917258c6f5b67fd",
+    "ifleft74-loop2/product/cross.log": "f4c882b8162544bd5390e37588a688fc7aaa436f238366094a6650a9789fe2b2",
+    "ifleft74-loop2/product/cross-shared.log": "c4956d209782834868513a6bdcd4a1f70c02815f16467933ad5dcc39df869673",
+    "ifleft74-loop2/product/gate0.log": "2ab143e9d129393e729a706a1dcfb58f90e8b6103cd2f512dbf8f44677a1ff2c",
+    "ifleft74-loop2/product/gate1.log": "398b89924e65ed3e53e0de8abb57b2267c6dccac144321e18bd250906a9cd620",
+    "ifleft74-loop2/product/gate151-0.log": "f71fdea6a5ae575e731a0f2973eecf37c155a5664b313e09db4d39f109f909b7",
+    "ifleft74-loop2/product/gate151-1.log": "4fe76eeb02d557c68e07654fb39ed58861077f9556cf6078696b28dd054fa992"
+  }
+}
