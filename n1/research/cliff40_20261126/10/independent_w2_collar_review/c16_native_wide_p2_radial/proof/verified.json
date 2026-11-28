@@ -1,0 +1,63 @@
+{
+  "scope": "native 8 odd left cycle; 66 left held; actual p2 interacting radial and all axes, u3/u4 spectator radial profiles exactly retained; u1 fixed .6",
+  "p2_radials": [
+    "-4/5",
+    "-5/13"
+  ],
+  "p2_width": "27/65",
+  "p3_p4_radials": [
+    "-1",
+    "1"
+  ],
+  "full_raw_Z_same_spectators_over_center_lower": "4/25",
+  "full_raw_Z_fixed_quartet_anchor_lower": "4/125000000",
+  "hemispheres": {
+    "0": {
+      "finite_upper": "-2.184375383490",
+      "physical_upper": "-2.183225383490",
+      "transverse_minus_aligned_gap_outward": [
+        "0.088207149229",
+        "0.092817907976"
+      ],
+      "xz_abs_bound": "0.000005509442"
+    },
+    "1": {
+      "finite_upper": "-2.184375387131",
+      "physical_upper": "-2.183225387131",
+      "transverse_minus_aligned_gap_outward": [
+        "0.088207148858",
+        "0.092817907601"
+      ],
+      "xz_abs_bound": "0.000005509262"
+    }
+  },
+  "endpoints": {
+    "-1": {
+      "u2": "-4/5",
+      "all_raw_forward_reversal_agreement": true,
+      "physical_Z_over_old_center_ratio": [
+        "0.290885258555",
+        "0.290885278560"
+      ]
+    },
+    "1": {
+      "u2": "-5/13",
+      "all_raw_forward_reversal_agreement": true,
+      "physical_Z_over_old_center_ratio": [
+        "3.711298599201",
+        "3.711298619260"
+      ]
+    }
+  },
+  "evidence": {
+    "ifleft74-p2bivar/prepared.json": "dc9164473be47b9985b12a2df7c70678dd46e16ac8e2032bbb3de998ac07c36e",
+    "ifleft74-p2bivar/gate.cpp": "d88bc0167ad346aff85ffa39c811fd629fc2fad58cea75e341a7ad6a78715425",
+    "ifleft74-p2bivar/gate0.log": "9468d9a34faecfccaa204e83128a21173ee309b971333fc9fc5045be1849e880",
+    "ifleft74-p2bivar/gate1.log": "83444c0e6453ff43267be573e321cd63298d6892c7fb0e940396df3f37eb18e4",
+    "ifleft74-p2bivar/end.cpp": "5452f08c3a4303da49a0edca43c341ef6b10e87d6a0de43a3a7909b65b2e0186",
+    "ifleft74-p2bivar/end-1-125.csv": "2f2383327374a41dfc433e232f6587357f2e93150e85ddc7841be65c768cb93a",
+    "ifleft74-p2bivar/end1-125.csv": "b289281526ffb4e89d6a5630b7e4302568b94ed9f269b01d04345b846277cea9",
+    "ifleft74-p2bivar/end-1-131.csv": "079a6436dfc08382661124e15f6722101899fb7f1c338f1a9d2c0aefc764093b",
+    "ifleft74-p2bivar/end1-131.csv": "2eea29f7a3f3358915d95ac4fb93d1e360c8717734ae60f51241ac295aeac616"
+  }
+}

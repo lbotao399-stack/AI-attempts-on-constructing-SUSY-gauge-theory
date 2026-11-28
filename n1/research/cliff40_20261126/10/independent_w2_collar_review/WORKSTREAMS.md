@@ -592,3 +592,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 13:20 CST C14 two native residual derivative bounds and target-radius even/individual distinction, [portable proof](c14_signed_mass_and_target_curvature/README.md). Score unchanged.
 
 - 13:20 CST B08.3 [native witness intake, exact running proxy rejection and real signed complement](b08_running_n36_witness_and_rejection/README.md). Native N36/4log36 discrete root is wrong-W; actual same-law complement strictly necessary. No actual full tune or score change.
+
+- 13:30 CST C16 [wide physical p2 radial strip](c16_native_wide_p2_radial/README.md), two radial endpoints and all angular continuum with common original normalization. No score change.

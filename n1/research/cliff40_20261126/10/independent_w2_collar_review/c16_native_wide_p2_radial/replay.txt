@@ -1,0 +1,28 @@
+wideroot=$(pwd -P)
+export wideroot
+cmd=$(mktemp)
+trap 'rm -f "$cmd"' EXIT
+export angles="$(cd ../c16_native_joint_full_angles && pwd -P)"
+cat ../c16_native_eightodd_loop/replay.txt > "$cmd"
+cat >> "$cmd" <<'INNER'
+cp -R "$angles/scope" ifleft74-tilt-tensor
+cp -R "$wideroot/proof" ifleft74-p2bivar
+for n in 125 131; do cp "$wideroot/proof/anchor-$n.txt" ifleft74-tilt-tensor/raw0-$n.csv; done
+python3 ifleft74-tilt-tensor/generator.py
+(cd ifleft74-tilt-tensor && shasum -a 256 -c "$wideroot/proof/parent-construct.sha256.txt")
+for k in run gate end; do
+ clang++ -I . -std=c++17 -O3 -fno-fast-math -ffp-contract=off ifleft74-p2bivar/$k.cpp -o "$tmp/wide-$k"
+done
+for n in 125 131; do
+ f=native48_orbit_shell_sixth_4ax_input_$n.txt
+ for q in 0 1; do "$tmp/wide-run" "$f" ifleft74/t41.txt ifleft74-loop/raw$n.csv "$q" > ifleft74-p2bivar/raw$q-$n.csv; done
+ for sign in -1 1; do "$tmp/wide-end" "$f" ifleft74/t41.txt ifleft74-loop/raw$n.csv 0 "$sign" > ifleft74-p2bivar/end$sign-$n.csv; done
+done
+python3 ifleft74-p2bivar/prepare.py
+for q in 0 1; do "$tmp/wide-gate" ifleft74-p2bivar/gate$q.txt > ifleft74-p2bivar/gate$q.log; done
+python3 ifleft74-p2bivar/finish.py
+(cd ifleft74-p2bivar && shasum -a 256 -c "$wideroot/proof/frozen-banks.sha256.txt")
+cmp ifleft74-p2bivar/prepared.json "$wideroot/proof/prepared.json"
+cmp ifleft74-p2bivar/verified.json "$wideroot/proof/verified.json"
+INNER
+(cd ../c16_native_eightodd_loop && bash -e "$cmd")

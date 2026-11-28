@@ -1,0 +1,25 @@
+{
+  "raw_volatile_profile_removed": true,
+  "finite_unit_scale": "1e78",
+  "live_partition_hulls": {
+    "0": [
+      0.006937210918634862,
+      0.00981642180944835
+    ],
+    "1": [
+      0.006937128442135847,
+      0.009816251804388323
+    ]
+  },
+  "center_forward_all_6_compartments": true,
+  "all_coefficient_overlap_125_131": true,
+  "shas": {
+    "ifleft74-p2bivar/run.cpp": "25197c491e028d30eb829351f1af8c93c93eeb0b5e24fbfbbef65b86f0d20274",
+    "ifleft74-p2bivar/raw0-125.csv": "bf6e6238eae93e34377e8c6cd6979e66cb7567f9c0b57c77c8cdcfd04c9e5ad8",
+    "ifleft74-p2bivar/raw0-131.csv": "9a9e889d1d9ba6adb0c580e78ccf5dae7c97da33dd40ce3b16d911eb7f7fde46",
+    "ifleft74-p2bivar/raw1-125.csv": "a52bb4f5ade875eafce0a1746ddc70c613e9ebfe1ab44ea6605ab7c536f548e3",
+    "ifleft74-p2bivar/raw1-131.csv": "4b7c105c353a33f73f4411c16b880bc50a4e88360bd1fc3b91d24707b240f304",
+    "ifleft74-p2bivar/gate0.txt": "47850fac3cf8581138079caa9cc5c05e70c4374855889888b36a413055fbb9ad",
+    "ifleft74-p2bivar/gate1.txt": "ea608df38b96cd58ae40f9d200050bbaa81c0ce078203447bfc627572cfc062e"
+  }
+}
