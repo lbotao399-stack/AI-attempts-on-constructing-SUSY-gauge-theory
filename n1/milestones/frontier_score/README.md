@@ -29,7 +29,7 @@ Derived from the B08 acceptance, the hypotheses H1–H6 of the B08 condition pac
 | A3 | exact block step with retained Grassmann field; body positivity | 3 | 1/2 | PR #124 §1; PR #129; W5 on main | non-Claude review |
 | B1 | first-step mass/coarse/source domain on the whole cap $\lvert m\rvert\le1/2592$ | 5 | 3/4 | C11–C13; PR #173 result 2 and its cited inputs (cross-family reviews: confirmed) | merge; wording corrections |
 | B2 | first-step gap and Pfaffian control at negative mass, singular backgrounds without inversion | 5 | 3/4 | C01; PR #166 repair; PR #167 coherent gap (cross-family reviews) | merge |
-| B3 | first-step Ward mass remainder with explicit decay | 5 | 1/2 | PR #173 result 3 (confirmed conditionally); PR #167 | cover lemma; merge |
+| B3 | first-step Ward mass remainder with explicit decay | 5 | 1/2 | PR #173 result 3 (confirmed conditionally on O5); PR #179 O5 lemma (Claude); PR #167 | non-Claude review of #179; merge |
 | C1 | later-step gap for the averaged operator, localized | 12 | 0 | PR #167: pointwise version false | the localized gap |
 | C2 | convergent factorized expansion over misaligned blocks, cost independent of the next coupling | 12 | 0 | PR #166 review O1, (E1)–(E2) | the expansion |
 | C3 | signed lower bound for the physical normalizer at the critical mass | 8 | 0 | #166 review (E3); W7 #121; PR #161 cannot reach it | the bound |
