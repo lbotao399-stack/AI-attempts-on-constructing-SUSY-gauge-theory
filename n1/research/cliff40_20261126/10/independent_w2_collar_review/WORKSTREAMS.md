@@ -628,3 +628,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C15: [actual anisotropic nine-rectangle union](c15_native_temporal_pair_union/README.md), conditional mass >.00925905 and G4 upper -8.78e-9 under one measured normalized law, no ambient sign.
 
 - E07: [matched-box acute sector and true marked finite-design validation](e07_acute_modes/README.md), absolute bound below .996879 to positive pole on w0<=1/6; 160 real nodes, 32 held-outs; not full sign.
+
+- B08.3: [native weighted lower-singular tail](b08_weighted_singular_ball/README.md), both full m=0 Pfaffian/cofactor weights give mass <2^-11897 below sigma 2^-27 by conditional down-set; no full Ward sign or root.

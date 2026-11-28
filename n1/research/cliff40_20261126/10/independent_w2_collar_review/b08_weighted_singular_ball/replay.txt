@@ -1,0 +1,4 @@
+set -e
+for d in tail ball; do
+ python3 -IB -W error "$d/check.py" | diff - "$d/check.out"
+done
