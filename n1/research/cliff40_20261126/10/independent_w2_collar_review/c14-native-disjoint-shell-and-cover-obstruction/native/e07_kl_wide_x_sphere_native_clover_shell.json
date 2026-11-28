@@ -1,0 +1,23 @@
+{
+  "scope": "original native beta8 N6 full mass and actual p/r/x/w, nested disjoint nonp physical clover/quiet shell; no ambient sign or ambient mass",
+  "oldq": "3/1250000000",
+  "oldc": "1/2500000000",
+  "newq": "249/100000000000",
+  "newc": "397/500000000000",
+  "quiet_n": 835,
+  "clover_n": 2989,
+  "log_density_guard": 0.0011431035990804098,
+  "signed_shell_relative_raw_lower": 7.497257938182353e-19,
+  "same_law_shell_repaired_ratio_lower": 4.081840433010392e-16,
+  "D_shell_over_old_lower_power10": 2710,
+  "wider_same_coordinate_chord": "1/1000",
+  "D_wider_over_shell_lower_power10": 68000,
+  "shell_N_over_Dwider_upper": "5e-68011",
+  "new_opening_pad": 3.2757995513775036e-17,
+  "input_sha": {
+    "e07_kl_wide_x_sphere_mass_target_cubic_gate.json": "a8fd65398d06fb1ac06c0e3622297fc256ca5e66703cb58203d3ecb18db760ed",
+    "e07_kl_wide_x_bulk_source_classes.json": "7ee116873de3740b5a8be69c70c7f8e34b26041b9e321bf2f16554ac8cb4a0b0",
+    "e07_kl_wide_x_sphere_mass_target_open_pad.py": "c31a55d2164d540a43799711aa94c7c4fdf10673b319ed335f69fe9d6f89e675",
+    "e07_kl_wide_x_last63_native.py": "a24af3e4e84faa8d3812ff78ad993b02891853485994ab3fcf7a28e9b54acad3"
+  }
+}

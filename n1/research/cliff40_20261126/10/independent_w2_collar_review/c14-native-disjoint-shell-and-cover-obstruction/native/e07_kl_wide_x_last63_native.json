@@ -1,0 +1,47 @@
+{
+  "scope": "all physical 3887 outer cap axes open plus true rotating w/full x, |m|<=1e-9, literal matched r inverse support, not full lattice integral",
+  "radii": {
+    "quiet": 1e-09,
+    "bulk": 4e-10,
+    "remaining": 4e-13
+  },
+  "classes": {
+    "p_r_q_x_Wilson_neighbor": {
+      "n": 48,
+      "max_C_hits": 84,
+      "max_S_hits": 0,
+      "max_ell1": 72,
+      "Hessian": 1576205.9712,
+      "exact_Hessian": "985128732/625"
+    },
+    "magnetic_B0": {
+      "n": 10,
+      "max_C_hits": 0,
+      "max_S_hits": 1,
+      "max_ell1": 72,
+      "Hessian": 8014291.776,
+      "exact_Hessian": "1001786472/125"
+    },
+    "special_q_reparam": {
+      "n": 3,
+      "max_C_hits": 2,
+      "max_S_hits": 8,
+      "max_ell1": 176,
+      "Hessian": 3338405.7696,
+      "exact_Hessian": "2086503606/625"
+    },
+    "frozen_p_r_centers": {
+      "n": 2,
+      "max_C_hits": 84,
+      "max_S_hits": 1,
+      "max_ell1": 72,
+      "Hessian": 834344.6112,
+      "exact_Hessian": "521465382/625"
+    }
+  },
+  "Htotal": 13763248.128,
+  "pad": 6.6063591179294725e-19,
+  "half_sum_margin": 8.900040882070528e-19,
+  "per_arm_geometric_Haar_lower_power10": 116394,
+  "data_sha": "772db083f99a2cf7c89b74369aefcd6df6e23f9a97fea5b86e3d0d6b6a913b9f"
+}
