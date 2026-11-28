@@ -1,0 +1,17 @@
+[
+  {
+    "h": "1/10000",
+    "electric": 3.3333332666666677e-09,
+    "magnetic": 2.1566389644394796e-05,
+    "ratio": 6469.917022716778,
+    "E12": "0"
+  },
+  {
+    "h": "1/2",
+    "electric": 0.05333333333333334,
+    "magnetic": 2.1566389644394796e-05,
+    "ratio": 0.00040436980583240245,
+    "E12": "0"
+  }
+]
+{"scope": "native fixed positive-HP orbit test only; no thermal RMS eval", "N": 36, "replicas_coupled_same_gauge": 0.05688658940421181, "wrong_independent_gauge": 0.0028421444946582046, "exact_ratio": 20.015375541648165, "mean": 0.053311766943688936, "word_pairs": 16}

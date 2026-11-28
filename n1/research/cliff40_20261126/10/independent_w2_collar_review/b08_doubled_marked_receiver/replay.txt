@@ -1,0 +1,3 @@
+set -e
+python3 -IB -W error native/check.py > replay.out
+cmp replay.out native/check.out
