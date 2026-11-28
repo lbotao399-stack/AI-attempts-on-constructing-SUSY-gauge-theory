@@ -1,0 +1,1 @@
+python3 -I -B -W error tiles/check.py tiles/pair-receipt.json tiles/chart-receipt.json | diff -u tiles/receipt.json -

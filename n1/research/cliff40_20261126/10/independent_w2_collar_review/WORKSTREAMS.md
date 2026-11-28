@@ -546,3 +546,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - B08 original static-charge decomposition: real first-weak law is a signed sum of nonnegative external-charge traces with mixed coefficient signs. Native six-staple controls cross the exact neutral/first-charge threshold 1.0003256 with ratios >2.67174 and absolute <.15651, so no uniform condition suffices. Independent exact replays; outer weighted difference and higher charges still open.
 
 - E07 original odd-screw full exterior: exact-cover selection integrates 324 native center signs, one per marked-slice plaquette and never >1 per 4D plaquette; literal clover leaves get tanh(8H), Wilson receives positive cosh. Soft conditional source-product cap <1/64 and a genuine strong nonflat negative region survives. Not a full sector sign or normalized comparison.
+
+- E07 opposing chart pair extended to 432 disjoint gauge-saturated native translation tiles; paired residual <0.025% but total normalized marked mass <2^(-957288), so complement dominates uncertainty. Exact and blind verified.
