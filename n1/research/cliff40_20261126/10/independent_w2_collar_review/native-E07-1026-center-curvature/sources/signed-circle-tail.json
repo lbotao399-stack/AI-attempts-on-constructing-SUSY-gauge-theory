@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "chart": "beta8 N6 original \u03b4=e1 AP same bare mass",
+  "mass_cap": "353/1620000",
+  "site_norm_floor": "393/20000",
+  "weighted_low_W_event_upper": "1e-14262",
+  "negative_operator_cofactor_upper": "1e-9310",
+  "Zminus_upper": "1e-9313",
+  "linked_prior_Zplus_lower": "1e-8731",
+  "consequent_Zsigned_lower": "1e-8732",
+  "Zminus_over_Zsigned_upper": "1e-581",
+  "Ward_ratio_certificate": false
+}

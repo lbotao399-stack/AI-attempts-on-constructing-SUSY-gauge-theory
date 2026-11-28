@@ -1,0 +1,2 @@
+python3 -I -B -W error cover/check.py sources/center324.json sources/ward_sample.py | diff -u cover/receipt.json -
+python3 -I -B -W error curvature/check.py cover/receipt.json sources/signed-circle-tail.json sources/mark-transfer.py | diff -u curvature/receipt.json -
