@@ -1,0 +1,2 @@
+$ python3 -I -B packet/check.py
+PASS 15625 exact corank-two oriented controls and regular vs even nodal boundary

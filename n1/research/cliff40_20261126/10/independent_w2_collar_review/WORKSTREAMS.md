@@ -1178,3 +1178,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [B08 original residual two-projection receiver](b08_original_residual_two_projection_receiver/README.md): eight direct determinant/residual slots combined, actual native tape not measured.
 
 - [G2 absolute two-observable cutoff receiver](g2_absolute_two_observable_cutoff_receiver/README.md): actual vacuum factors and singular-safe Pf bounding, no actual absolute mass or error claim.
+
+- [E07 absolute-law regular nodal boundary](e07_absolute_reweight_nodal_boundary/README.md): signed polynomial route no boundary; sign-switch absolute law requires a checked source/coarea flux.
