@@ -1,0 +1,2 @@
+# E07: dominant-angle identifiability gap and shared native cofactor count
+Degree, parity and true bare face weights show why the old archive cannot infer the highest-weight native quadrature node. The null direction is a mathematical representation test, not an actual adjustable physical cofactor. A separate exact spin/rank bound permits sharing up to 5,400 base-36 factorizations and 972,000 small reads across all 13 angles. No design or new signed native node exists yet. See the two proof notes in native/.

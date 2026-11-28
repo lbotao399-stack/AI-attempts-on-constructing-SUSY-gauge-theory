@@ -706,3 +706,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [C15: all nine measured native spheres](c15_native_nine_full_simultaneous/README.md): jointly free without caps under the same original fixed exterior; strict integrated sign.
 
 - [B08: native Wilson coherence obstruction and coupled moment supplier](b08_native_coherence_coverage_and_action_regression/README.md): pure gauge lower adverse mass plus rigorously separated signed endpoint sufficient inputs.
+
+- [E07: dominant-node identifiability and shared cofactor spin/rank](e07_native_node_null_and_spin_bound/README.md): true algebraic rank reduction, certified replay-only gap, no unmeasured mark substituted.
