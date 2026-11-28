@@ -1,0 +1,83 @@
+{
+  "six_cap_rest_fixed": {
+    "1/25000": {
+      "a_deviation": "35004901/500000000000",
+      "c_deviation": "49006861/100000000000",
+      "d_deviation": "32672937087/1000000000000",
+      "b_deviation": "256829953/8000000000",
+      "pointwise_true_upper": "-3442939123/100000000000",
+      "cross_term_absolute": "5077051/250000000000",
+      "integrated_true_upper": "-17204541513/500000000000",
+      "negative": true
+    },
+    "1/30000": {
+      "a_deviation": "2917007/50000000000",
+      "c_deviation": "204190489/500000000000",
+      "d_deviation": "217812641/8000000000",
+      "b_deviation": "13376300013/500000000000",
+      "pointwise_true_upper": "-5104334653/62500000000",
+      "cross_term_absolute": "14102241/1000000000000",
+      "integrated_true_upper": "-5103453263/62500000000",
+      "negative": true
+    }
+  },
+  "all_56_original_correlated": {
+    "1/25000": {
+      "a_deviation": "35004901/500000000000",
+      "c_deviation": "49006861/100000000000",
+      "d_deviation": "32672937087/1000000000000",
+      "b_deviation": "7712231229953/8000000000",
+      "pointwise_true_upper": "-3442939123/100000000000",
+      "cross_term_absolute": "472454329459/1000000000000",
+      "integrated_true_upper": "109506234557/250000000000",
+      "negative": false
+    },
+    "1/50000": {
+      "a_deviation": "35002451/1000000000000",
+      "c_deviation": "3828393/15625000000",
+      "d_deviation": "16334907233/1000000000000",
+      "b_deviation": "482007225467983/500000000000",
+      "pointwise_true_upper": "-17614071741/100000000000",
+      "cross_term_absolute": "9448143207/40000000000",
+      "integrated_true_upper": "15015715691/250000000000",
+      "negative": false
+    },
+    "1/60000": {
+      "a_deviation": "29168369/1000000000000",
+      "c_deviation": "102089289/500000000000",
+      "d_deviation": "13612205869/1000000000000",
+      "b_deviation": "241003010579159/250000000000",
+      "pointwise_true_upper": "-199756774277/1000000000000",
+      "cross_term_absolute": "39366608307/200000000000",
+      "integrated_true_upper": "-2923732743/1000000000000",
+      "negative": true
+    },
+    "1/80000": {
+      "a_deviation": "10937979/500000000000",
+      "c_deviation": "1531317/10000000000",
+      "d_deviation": "2041790227/200000000000",
+      "b_deviation": "482004515807801/500000000000",
+      "pointwise_true_upper": "-114637921011/500000000000",
+      "cross_term_absolute": "29524342137/200000000000",
+      "integrated_true_upper": "-81654131337/1000000000000",
+      "negative": true
+    },
+    "1/100000": {
+      "a_deviation": "17500613/1000000000000",
+      "c_deviation": "3828259/31250000000",
+      "d_deviation": "8167063343/1000000000000",
+      "b_deviation": "15062612894281/15625000000",
+      "pointwise_true_upper": "-12349337379/50000000000",
+      "cross_term_absolute": "11809589477/100000000000",
+      "integrated_true_upper": "-12889085281/100000000000",
+      "negative": true
+    }
+  },
+  "source": {
+    "ifleft74-cycle5-glue/check.py": "73065d4c84160a45f4cb80e9fe30b84e031e53042d0e35d3df19bf5b142e4f0e",
+    "ifleft74-cycle5-collar/check.py": "1049d63c9b44dbc207a0f822f93a1c730d7eb83274dbe209aab2c28e5f0e9386",
+    "ifleft74-cycle5-score/receipt.txt": "751a46ed854c37b12576aec2b9f453c59f87bd738c446309b130ac04e1f261be",
+    "if90-fullglue/check.py": "8512922195b3a34e6fca3c0c5d122e26cfa627bd12d9448ab5f9d44698d2fe86",
+    "native48_orbit_shell_sixth_halves.json": "3d14ea930d3ef0ac0fca0816cb62d33de0a6aab0f80d195cf771597557d8a057"
+  }
+}

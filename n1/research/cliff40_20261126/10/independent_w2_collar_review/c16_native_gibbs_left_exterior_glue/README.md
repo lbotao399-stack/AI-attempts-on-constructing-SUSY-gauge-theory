@@ -1,0 +1,2 @@
+# C16: integrate the prior exterior collar under the original coupled Gibbs law
+All 74 left odd variables are integrated with their joint native weights and exact covariance corrections: 18 on the previous supported domain, 50 unrestricted Haar and six support caps. At radius 1/80000, the complete selected response has strict upper −.081654131337; 1/60000 also passes (−.002923732743). Four separators remain conditioned. This is stronger than a pointwise conditional sign and is not unrestricted left or global integration. See native/ifleft74-cycle5-glue/PROOF.md.

@@ -1,0 +1,2 @@
+Overlay native/ into the original cycle4/cycle5/C16 score-and-collar replay root. Current check uses the exact prior score, geometry and collar receipts and no new radial tapes.
+python3 -B ifleft74-cycle5-glue/check.py | diff -u ifleft74-cycle5-glue/receipt.json -
