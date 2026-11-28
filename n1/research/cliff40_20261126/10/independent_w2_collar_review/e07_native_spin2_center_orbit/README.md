@@ -1,0 +1,2 @@
+# E07 exact physical color and center transport
+Pair true center images by the exact physical sinh kernel and extend the real positive P2 patch along the continuous native color conjugacy orbit. This enlarges the certified patch volume lower bound by more than 1e29 and yields a positive lower contribution of 1.445e−99 at fixed h, still far smaller than the signed remainder upper bound. No conclusion about the full defect or any accepted score.

@@ -844,3 +844,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - Verify a genuine B08 transverse bypass with its Pfaffian correction. See [packet](./b08_original_two_line_bypass/README.md).
 
 - C16 original conditional elimination sees a joint thermal transfer beyond collars. See [packet](./c16_native_exterior_neighbor_transfer/README.md).
+
+- E07 exact center pairing and continuous physical global color orbit of the signed spin2 patch; integrated remainder still open. See [packet](./e07_native_spin2_center_orbit/README.md).

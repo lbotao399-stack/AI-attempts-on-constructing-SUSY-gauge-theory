@@ -1,0 +1,1 @@
+Restore the existing E07 native spin2 open-tube replay, and overlay native/. Run python3 -B -W error fifth-spin2-center-orbit.py > reproduced.json after checking the SHA manifest. The directed interval receipt independently matched byte for byte.
