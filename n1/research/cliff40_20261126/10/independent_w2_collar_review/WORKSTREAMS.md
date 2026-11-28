@@ -644,3 +644,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - E07: [complete same-fibre integral of the 88 odd-odd block](e07_odd_odd_integrated/README.md), raw lower 1.73795e-9 including all harmonics, normalized lower 1.04788e-12; 622 other coefficients open.
 
 - C15: [ninth native correlated link with conditional survival](c15_native_ninth_correlated/README.md), two literal shared Wilson faces and actual selected triple distribution; G4<−4.1e-9, other 3895 fixed.
+
+- C14: [nonlinear-only radial layer proof](c14_nonlinear_radial_layers/README.md); original angular cancellation releases .02–.08, uniform actual target mass bound -2.34751e-14 on six-chart conditional support only.
