@@ -820,3 +820,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - Supply the original B08 compact derivative constant. See [packet](./b08_original_compact_lipschitz/README.md).
 
 - Decompose the native B08 temporal color port into exact spin channels. See [packet](./b08_temporal_color_moment/README.md).
+
+- Eliminate 216 native C15 temporal seam signs on full support. See [packet](./c15_native_temporal_seam_quotient/README.md).
