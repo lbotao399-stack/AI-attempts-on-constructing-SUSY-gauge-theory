@@ -940,3 +940,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C16 native joint x/c cap proof with all six actual raw moments and fixed outer frontier. See [packet](./c16_native_a34_joint_two_caps/README.md).
 
 - E07 complete authentic quadratic expansion and rigorous but small-formal-scale remainder; physical value remains open. See [packet](./e07_native_complete_kinetic_quadratic/README.md).
+
+- Reduce original B08 spectral retention to two finite physical words. See [packet](./b08_native_solve_free_transfer_words/README.md).

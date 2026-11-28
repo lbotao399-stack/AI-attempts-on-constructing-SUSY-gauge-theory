@@ -1,0 +1,2 @@
+# B08 solve-free original finite transfer-word receiver
+One original physical two-word marked quantity B9 with its same AP normalization lower bounds the anisotropic response, with no diagonalization or inverse. Its denominator uses two-slice original positive trace moments. The exact directional 0/9/18 moments provide a spectral retention check. None of these actual marked long transfer words has yet been evaluated, so no Eq27 sign credit.
