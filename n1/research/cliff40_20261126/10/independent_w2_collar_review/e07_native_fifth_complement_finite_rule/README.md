@@ -1,0 +1,2 @@
+# E07: finite directed quadrature for the native fifth-link complement
+Conjugation reduces the already integrated physical four-sphere mark to one scalar. A certified 15-node tilt-24 rule and exact character tail bound reduce the full paired-cap complement to 13 actual full-four-sphere inputs with raw analytic tolerance <1.45e-11 (12 at <6.3e-11). These new signed native inputs have not been measured. Counterexamples to the prior bounds alone are logical controls, not original field observations. See [derivation](native/FIFTH-ANGLE-FINITE.md).

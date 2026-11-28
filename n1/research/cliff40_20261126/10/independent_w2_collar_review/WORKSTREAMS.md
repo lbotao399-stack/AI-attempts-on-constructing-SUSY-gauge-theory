@@ -698,3 +698,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [B08: coherent center frame and finite-reference relative transport](b08_coherent_frame_and_relative_sign/README.md): exact conditional source cap and separate Jordan-mass receiver; original continuous sign still missing.
 
 - [C14: strict paired native annulus](c14_native_b_annulus_sparse_curvature/README.md): closes earlier zero-straddling enclosure with literal source Frobenius geometry; not ambient.
+
+- [E07: exact fifth-link angular complement receiver](e07_native_fifth_complement_finite_rule/README.md): finite certified 13-node requirement, actual input marks outstanding.
