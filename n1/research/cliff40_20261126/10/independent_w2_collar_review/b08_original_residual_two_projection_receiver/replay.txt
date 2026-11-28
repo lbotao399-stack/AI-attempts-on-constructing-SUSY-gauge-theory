@@ -1,0 +1,2 @@
+$ python3 -I -B packet/check.py
+PASS 1201 exact raw defect routing, common-scaling and alternative finite stencil controls
