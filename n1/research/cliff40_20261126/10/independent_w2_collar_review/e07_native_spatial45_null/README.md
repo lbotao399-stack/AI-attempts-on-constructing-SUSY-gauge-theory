@@ -1,0 +1,2 @@
+# E07: exact null direction of the accumulated dominant-node support
+The 45 distinct evaluated and proposed spatial nodes have exact rank 45 on a 51-function native-compatible envelope. A rational spin-at-most-2 null witness annihilates all of them but produces a nonzero fixed-h true shared-Wilson/r moment; its admissibly scaled contribution exceeds 1.9e−10. This is information insufficiency on the envelope, not a measured error of the unique native cofactor or a statement about the full h sum.

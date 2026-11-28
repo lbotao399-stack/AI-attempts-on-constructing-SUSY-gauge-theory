@@ -1,0 +1,3 @@
+Restore the E07 positive-spatial16 replay tree, including previously pinned spatial8/9/12 and source moment inputs, and overlay native/.
+Run shasum -a 256 -c FIFTH-SPATIAL45-NULL-SHA256SUMS.txt and python3 -B -W error fifth-Spatial45-null.py > reproduced.json; cmp fifth-Spatial45-null.json reproduced.json.
+Independent cold replay here matched byte-for-byte.
