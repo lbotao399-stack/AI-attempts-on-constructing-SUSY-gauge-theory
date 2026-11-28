@@ -826,3 +826,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - Evaluate the full Haar C16 left portal on genuine noncentral boundaries. See [packet](./c16_native_left_portal_supplier/README.md).
 
 - Construct an explicit Gauss-invariant B08 finite approximation. See [packet](./b08_effective_pw_roster/README.md).
+
+- Eliminate four complete original C15 Wilson sign slabs. See [packet](./c15_native_seam_slab/README.md).
