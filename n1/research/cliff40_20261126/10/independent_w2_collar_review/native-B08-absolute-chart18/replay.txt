@@ -1,0 +1,4 @@
+(cd absolute && python3 -B -W error absolute.py)
+(cd chart && python3 -I -B -W error chart.py)
+9701c859f47a309ea0e3549825dd518494b1c48a6fa8d4432a304b85c14c20d3  absolute/check.out
+83ede4c3b452766cd7d3e79c977d60593a59803175ea7a31fdf9b07e2380e86d  chart/chart.out

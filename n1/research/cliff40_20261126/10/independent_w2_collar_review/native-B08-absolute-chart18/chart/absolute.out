@@ -1,0 +1,46 @@
+{
+  "original_N": 18,
+  "actual_m": "-1/1259712",
+  "actual_modes": 104976,
+  "absolute_pf_sign": 1,
+  "field_recipe_sha256": "79931a0f6a2505954fead58964dd8d71c76970bd995c21d0d98fb1bdf9f07126",
+  "full_free_log_abs_pf": [
+    "879985.12434897695197",
+    "879985.12434897695198"
+  ],
+  "native_temporal_green_kappa": [
+    "-0.01532751048099",
+    "-0.01532751048098"
+  ],
+  "native_spatial_green_kappa": [
+    "-0.01531519132063",
+    "-0.01531519132062"
+  ],
+  "native_nonflat_actual_anchor_log_abs_pf": [
+    "879985.12434897413981",
+    "879985.12434897976175"
+  ],
+  "first_order_exact_interval": [
+    "-1.196204351446E-12",
+    "-1.196204351445E-12"
+  ],
+  "half_log_det_tail_upper": 2.8109609556731863e-09,
+  "original_field_anchor_log_interval_width_upper": "5.63e-9",
+  "ambient_Z_integrated": false,
+  "seconds": 9.396647167392075
+}
+{
+  "actual_weak_temporal_q": [
+    0,
+    1,
+    0,
+    0
+  ],
+  "weak_signed_pf": 1,
+  "actual_nonflat_weak_log_abs_pf": [
+    "879984.99980843915798",
+    "879984.99981179530008"
+  ],
+  "weak_absolute_log_width_upper": "3.4e-6",
+  "relative_port_F64_not_used": true
+}

@@ -1,0 +1,19 @@
+{
+  "native_absolute_weak_recipe_sha256": "79931a0f6a2505954fead58964dd8d71c76970bd995c21d0d98fb1bdf9f07126",
+  "chart_actual_volume": 104976,
+  "tree_edges": 104975,
+  "offtree_haar_coordinates": 314929,
+  "chord_radius": "1/36893488147419103232",
+  "chart_haar_mass_strict_lower": "2^-62355942",
+  "actual_modified_links": 148,
+  "native_Wilson_nontrivial_plaquettes": 597,
+  "actual_center_Wilson_action": 288.00000000001216,
+  "exact_Wilson_action_fraction": "28800000000030304000000009424/100000000000101000000000001",
+  "true_pf_log_variation_upper": 5.46312994842424e-11,
+  "true_Wilson_action_variation_upper": 5.463129948424239e-13,
+  "source_mark_error_upper": 5.2041721629924394e-24,
+  "weak_mask_preserved_on_all_chart": true,
+  "strict_normalized_chart_contribution_lower": "2^-63997444",
+  "strict_unnormalized_chart_contribution_lower": "2^-61478020",
+  "ambient_trace_claim": false
+}

@@ -528,3 +528,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C16 actual interface 89: strict native sixth-order interval [-14.635213398296,-3.407450042379] after a cold rebuild and independent replay; all-four-times-two overlap terms with the native joint 26-link shell, four outside positive pins and remaining right pin q90. This is not closure of the all-orbit/RG chain. See the interface 89 packet.
 
 - C15 native even-source outer pair: exact antiunitary original 03/12 conjugacy, same-law involution gives zero means, hence strict positive mixed bilinear covariance E|W03|² on the full selected lifted law; blind replay passed. Two competing Pfaffian pairings still unknown. See native-C15-mixed-reality.
+
+- B08 native N18: absolute Pfaffian sign/log plus the same weak-anchor chart with exact 314929 coordinate Haar quotient. Three genuine marked chart contributions strictly positive even with common normalizer, lower bound 2^(-63997444) each. This chart-only bound does not prevent signed complement cancellation. Blind arithmetic and normalizer audit passed.
