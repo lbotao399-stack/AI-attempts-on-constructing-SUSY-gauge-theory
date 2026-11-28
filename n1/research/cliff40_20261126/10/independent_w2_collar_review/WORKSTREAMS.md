@@ -898,3 +898,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - Certify the complete native G7 joint interval on its six physical boundaries. See [packet](./c16_original_g7_joint_interval/README.md).
 
 - C14 true full-mass 835-axis two-sector enlargement, physical local shell only. See [packet](./c14_all_mass_quiet_shell_expansion/README.md).
+
+- Contract the native E07 second q kinetic coefficient on actual spatial fields. See [packet](./e07_native_second_q_spatial_moment/README.md).
