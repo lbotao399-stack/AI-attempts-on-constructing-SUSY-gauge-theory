@@ -1,0 +1,38 @@
+actual native Wilson faces per link and shared [6, 6, 1]
+actual interpolation tilted receipt L1 [1.9866903791851152, 1.838311039139044, 0.11939698300314248, 1.7041467527125123, 0.10812283620706112, 0.005235418494258826]
+physical-node 0 T= 2.0033272919114324 U approx= 0.0
+physical-node 1 T= 1.9989852446148841 U approx= 0.0
+physical-node 2 T= 2.0008673875846146 U approx= 0.0
+physical-node 3 T= 2.001221739313093 U approx= 0.0
+physical-node 4 T= 1.9988735398005797 U approx= 0.0
+physical-node 5 T= 2.0004631010983664 U approx= 0.0
+physical-node 6 T= 2.001825527603045 U approx= 0.0
+physical-node 7 T= 2.0020027270848573 U approx= 0.0
+physical-node 8 T= 2.0002054109546283 U approx= 0.0
+physical-node 9 T= 2.0017800834372164 U approx= 0.0
+physical-node 10 T= 1.9998093492003393 U approx= 0.0
+physical-node 11 T= 2.000496196914146 U approx= 0.0
+physical-node 12 T= 1.9989138943739675 U approx= 0.0
+physical-node 13 T= 2.0003990230959356 U approx= 0.0
+physical-node 14 T= 2.00061083503016 U approx= 0.0
+physical-node 15 T= 2.00111616573063 U approx= 0.0
+physical-node 16 T= 2.0001686066844337 U approx= 0.0
+physical-node 17 T= 2.0011175733487545 U approx= 0.0
+physical-node 18 T= 2.000555318157722 U approx= 0.0
+parent trace independently from scalar pressure slope [2.0030579455447888, 2.0030582406216624]
+parent exact pressure scalar and axial curvatures [[-0.6625967466962064, -0.6625927825732243], [-0.6625968074828336, -0.6625955162741829]]
+parent direct pressure difference [-1.2304220235030453e-06, 4.024909609318016e-06]
+parent trace/constant-source covariance consistency [-4.807249713886702e-06, -3.4136029445808837e-06]
+three-open positive normalized nodes -3/8 [(0.4499477855871663, 0.44999826378775803), (0.9540776944123006, 0.9541842401737697)]
+three-open positive normalized nodes -1/4 [(0.5942492756100564, 0.5943158025164179), (0.9793817757584752, 0.9794911357511502)]
+three-open positive normalized nodes -1/8 [(0.7752142326436419, 0.7753008858380247), (0.9947768584358225, 0.9948879306156146)]
+three-open positive normalized nodes 1/8 [(1.2765258486169264, 1.276668255931537), (0.9947768584358225, 0.9948879306156146)]
+three-open positive normalized nodes 1/4 [(1.6141184053686735, 1.6142983585437778), (0.9793817757584752, 0.9794911357511502)]
+three-open positive normalized nodes 3/8 [(2.0230443117827144, 2.0232697442633527), (0.9540776944123006, 0.9541842401737697)]
+genuine measured/reference-support opening relative probe transport 5.554487699980505e-05
+certified true three-open log curvature 0 [-0.6627386897378064, -0.6624508395316243]
+certified true three-open log curvature 1 [-0.6627223074828336, -0.6624700162741829]
+exact parent centered pressure difference [1.3961710327216247e-06, 1.3983166885455826e-06] with relative width 0.0015356344618218348
+true three-open centered pressure difference 1.095340160129702e-06 1.7358490393386462e-06 relative width 0.45246632003909987
+true three-open trace from pressure slope guard 2.0030259455447887 2.0030902406216624
+independent finite positive node derivative interval agrees with projected analytic derivatives; reference relative half-width <1e-6
