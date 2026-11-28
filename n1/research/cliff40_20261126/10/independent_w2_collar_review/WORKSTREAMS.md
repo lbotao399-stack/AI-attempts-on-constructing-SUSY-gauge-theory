@@ -670,3 +670,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - B08: [exact full-support static centre projection and native equal-action noncancellation](b08_static_weighted_centre_projection/README.md), no full quotient sign.
 
 - C14: [actual 16 disjoint centre images](c14_disjoint_centre_images/README.md), exact N and D scaling; 15/16 only relative to enlarged selected support.
+
+- C15: [broad native conditional complement mass and explicit chamber sign certificates](c15_native_broad_complement_cases/README.md), >.47369 union and strict negative quartet in matching selected four-link law; not old all nine free.

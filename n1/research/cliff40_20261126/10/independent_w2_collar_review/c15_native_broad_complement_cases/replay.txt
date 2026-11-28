@@ -1,0 +1,21 @@
+set -e
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+a=${C15_A:-../c15_native_temporal_pair_union/native}
+b=${C15_B:-../c15_native_ninth_correlated/native}
+for d in "$a" "$b" native; do cp -r "$d/." "$tmp/"; done
+cd "$tmp"
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
+py=${PYTHON:-python3}
+for f in fresh_all_six acquire_seventh acquire_eighth acquire_ninth; do "$py" -IB -W error "$f.py"; done
+shasum -a 256 -c frozen-proposals.sha256.txt
+shasum -a 256 -c frozen-ninth.sha256.txt
+"$py" -IB -W error verify_projected_integer_residual.py > gram-replay.out
+cmp gram-replay.out tight-gram.out
+cp gram-replay.out native-tight.log
+cp native-nine-certified.out native-nine-certified.log
+"$py" -IB -W error complement_gate.py > complement-certified.log
+cmp complement-certified.log complement-certified.out
+"$py" -IB -W error wide_gate.py > wide-replay.out
+cmp wide-replay.out wide.out
+tail -6 wide-replay.out
