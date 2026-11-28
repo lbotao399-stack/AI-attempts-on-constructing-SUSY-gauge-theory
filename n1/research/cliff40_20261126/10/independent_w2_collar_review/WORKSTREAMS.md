@@ -816,3 +816,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C16 strict original right-portal source/thermal jet supplier under the true cap; exterior assembly remains. See [packet](./c16_native_right_portal_supplier/README.md).
 
 - E07 nonzero genuine local native spin-2 projection onto the prior null witness; no all-outer sign. See [packet](./e07_native_local_null_spin2/README.md).
+
+- Supply the original B08 compact derivative constant. See [packet](./b08_original_compact_lipschitz/README.md).
