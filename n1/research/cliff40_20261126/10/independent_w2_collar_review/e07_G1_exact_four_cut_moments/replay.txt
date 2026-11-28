@@ -1,0 +1,2 @@
+$ python3 -I -B packet/check.py
+PASS exact N6 counts (1296 coplanar, 2592 perpendicular); native full character formula equals four-moment receiver on 5 exact fields

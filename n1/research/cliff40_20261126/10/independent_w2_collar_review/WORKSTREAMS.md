@@ -1148,3 +1148,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [G1 collective character exception budget](e07_G1_collective_pattern_exception_budget/README.md): exact native lattice pattern regrouping and weighted necessary mass cap, not a measured physical E mass.
 
 - [G2 nonnegative massless reference receiver](g2_massless_reference_minorization/README.md): pinned actual reference integral floor plus one-sided same-law body minorization and signed mismatch; no G2 closure.
+
+- [G1 exact four native cut moment types](e07_G1_exact_four_cut_moments/README.md): SU2 quadratic identity with full Gauss holonomy and same raw law; needs the actual physical moment tape.
