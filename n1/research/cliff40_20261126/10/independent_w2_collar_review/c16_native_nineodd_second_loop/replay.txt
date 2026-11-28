@@ -1,0 +1,27 @@
+nineroot=$(pwd -P)
+export nineroot
+cmd=$(mktemp)
+trap 'rm -f "$cmd"' EXIT
+export angles="$(cd ../c16_native_joint_full_angles && pwd -P)"
+cat ../c16_native_eightodd_loop/replay.txt > "$cmd"
+cat >> "$cmd" <<'INNER'
+cp -R "$angles/scope" ifleft74-tilt-tensor
+cp -R "$nineroot/proof" ifleft74-loop2
+mkdir ifleft74-p1radial
+cp ifleft74-loop2/forward.cpp ifleft74-p1radial/
+python3 ifleft74-tilt-tensor/generator.py
+python3 ifleft74-loop2/scout.py
+python3 ifleft74-loop2/prepare.py
+clang++ -I . -std=c++17 -O3 -fno-fast-math -ffp-contract=off ifleft74-loop2/radial.cpp -framework Accelerate -o "$tmp/9radial"
+clang++ -I . -std=c++17 -O3 -fno-fast-math -ffp-contract=off ifleft74-p1radial/forward.cpp -o "$tmp/9forward"
+for n in 145 151; do
+ f="ifleft74-loop2/native48_orbit_shell_sixth_4ax_input_$n.txt"
+ "$tmp/9radial" "$f" > ifleft74-loop2/raw$n.csv
+ "$tmp/9forward" "$f" ifleft74/t41.txt ifleft74-loop2/raw$n.csv 0 1 > ifleft74-loop2/join$n.csv
+done
+python3 ifleft74-loop2/verify.py > ifleft74-loop2/verified.json
+(cd ifleft74-loop2 && shasum -a 256 -c "$nineroot/proof/frozen.sha256.txt")
+cmp ifleft74-loop2/verified.json "$nineroot/proof/verified.json"
+shasum -a 256 ifleft74-loop2/verified.json
+INNER
+(cd ../c16_native_eightodd_loop && bash -e "$cmd")
