@@ -1,0 +1,2 @@
+# C14: real Pf density asymmetry of opposite wide-x sign regions
+Flipping the true t3 defect preserves original pointwise Wilson and repair weights but changes physical Pf at certified full-x nodes. Unequal density and original uncut mass rule out exact measure-preserving pairing of these specific regions, not general cancellation. With all x integrated, a wider open exterior still has strict opposing signs |R|>3.4365e-5 and relative original uncut mass separation >1.34040e-9. Net or ambient signed mass is unassigned.

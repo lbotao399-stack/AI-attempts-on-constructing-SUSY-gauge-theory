@@ -1,0 +1,2 @@
+In native/ restore each large JSON compressed .gz.b64.txt input (base64 -D -i FILE.gz.b64.txt | gzip -dc > FILE on macOS, base64 -d on GNU/Linux) and verify SHA. Original-ap/ dependencies are provided.
+Use single-thread NumPy/SciPy/mpmath. Replay e07_kl_wide_x_pair_density.py, e07_kl_wide_x_pair_density_gate.py and e07_kl_wide_x_two_open_haar.py in that order, comparing stdout to their cold.out files and the generated JSON to the included references. Independent cold plus fresh portable exact matches.
