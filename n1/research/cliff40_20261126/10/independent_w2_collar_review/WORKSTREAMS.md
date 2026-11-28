@@ -1152,3 +1152,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [G1 exact four native cut moment types](e07_G1_exact_four_cut_moments/README.md): SU2 quadratic identity with full Gauss holonomy and same raw law; needs the actual physical moment tape.
 
 - [W4 flat-symbol obstruction to bare Wilson bridging](g2_w4_bare_wilson_flat_symbol_obstruction/README.md): controlled same-kernel path spread vs nonvanishing high-frequency baseline mismatch; no signed integral claim.
+
+- [Sharp B08 physical heat Gram receiver](b08_sharp_heat_gram_receiver/README.md): oriented determinant lower from a 14-slot common native tape, no actual tape or B08 credit.
