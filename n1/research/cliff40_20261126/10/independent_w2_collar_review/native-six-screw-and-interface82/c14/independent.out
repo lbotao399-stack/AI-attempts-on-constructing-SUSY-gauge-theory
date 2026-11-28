@@ -1,0 +1,18 @@
+t0 originally pointwise unresolved: actual tangent-symmetric Haar-w integrated corrected raw upper -3.094193060389359e-15 ratio upper -3.311104078421717e-15 even pad 1.6040537378712155e-16
+actual three full SU2 e,p,r, true moving w cap 0 ratio [-2.5283715322762894e-14, 1.2130594164741832e-14] Npad 2.7142125774591194e-12 Y max 4.786565803676009 Q nodal pad 1.3539799015344627e-13
+actual three full SU2 e,p,r, true moving w cap 1 ratio [5.856819970735495e-12, 6.18166653125932e-12] Npad 4.459957668334202e-12 Y max 5.682490963554547 Q nodal pad 8.382548025936634e-13
+actual three full SU2 e,p,r, true moving w cap 2 ratio [-1.5258441096767555e-11, -1.4541221449535751e-11] Npad 4.594603905944902e-12 Y max 6.556928149843767 Q nodal pad 9.219088388999412e-13
+actual three full SU2 e,p,r, true moving w cap 3 ratio [2.8265191803008326e-12, 3.016811264388807e-12] Npad 4.584075534513583e-12 Y max 6.547185063207126 Q nodal pad 9.209752699565722e-13
+actual three full SU2 e,p,r, true moving w cap 4 ratio [1.0541094463891537e-11, 1.1078413189236499e-11] Npad 4.5928182882927694e-12 Y max 6.546263110463984 Q nodal pad 9.208939194835064e-13
+actual three full SU2 e,p,r, true moving w cap 5 ratio [-6.627629789446093e-12, -6.283614189874235e-12] Npad 4.458305164377889e-12 Y max 5.6534216305290315 Q nodal pad 8.354784355558531e-13
+physical uncut positive AP marginal mass ratio relative to t2 at arbitrary w 0 1.003372752540814 1.0033933006930897
+physical uncut positive AP marginal mass ratio relative to t2 at arbitrary w 1 0.9999913110094835 1.000011789913799
+physical uncut positive AP marginal mass ratio relative to t2 at arbitrary w 2 0.9999897606161566 1.0000102394886894
+physical uncut positive AP marginal mass ratio relative to t2 at arbitrary w 3 0.9999901425040828 1.0000106213845936
+physical uncut positive AP marginal mass ratio relative to t2 at arbitrary w 4 1.003214595541283 1.0032351404554185
+physical uncut positive AP marginal mass ratio relative to t2 at arbitrary w 5 1.0097594307953361 1.0097801097415855
+remaining native common mass raw [1.7080330844505244e-24, 1.8402564312639152e-24] same physical AP conditional [1.7361253022251662e-12, 1.870542494925206e-12] restricted integral [3.624558778063957e-46, 3.905145434564067e-46]
+paired native common mass raw [-2.238407916042014e-24, -2.1128446756037376e-24] same physical AP conditional [-4.569121639494865e-12, -4.312773114135803e-12] restricted integral [-4.750049126588233e-46, -4.4835956547696775e-46]
+all native common mass raw [-4.535861748264654e-25, -3.517618761915463e-25] same physical AP conditional [-3.077856718055748e-13, -2.3868927846081923e-13] restricted integral [-9.625397578903618e-47, -7.464618851621827e-47]
+positive_native native common mass raw [4.717386940073199e-24, 4.975565781935659e-24] same physical AP conditional [6.412579198984359e-12, 6.763603822415713e-12] restricted integral [1.001060599986397e-45, 1.0558478518319432e-45]
+negative_native native common mass raw [-5.383054373668503e-24, -5.113263136041851e-24] same physical AP conditional [-7.293423476929208e-12, -6.9278162455936445e-12] restricted integral [-1.1423196166690603e-45, -1.0850681379074991e-45]

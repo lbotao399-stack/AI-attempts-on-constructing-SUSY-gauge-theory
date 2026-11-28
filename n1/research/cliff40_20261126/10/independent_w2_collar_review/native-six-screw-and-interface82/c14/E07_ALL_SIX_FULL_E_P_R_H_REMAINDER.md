@@ -1,0 +1,28 @@
+# All six native sheets: full e,p,r, actual moving repaired w, physical remainder
+
+Independent actual remaining t0,t3,t4,t5 (not extrapolated from the t1,t2 pair) now integrated on same original N6 beta8 m0 AP construction: full SU(2) Haar for e=U0(5,0,0,1), p=U3(2,0,0,0) and r=U3(4,3,0,0); full three-dimensional physical marked w cap |w−w*|<1e-7; q=w e; all other lines frozen. Each of these four literal native signed D4/B0 roots uses its own transferred negative sheet and actual t5 defect; t5 coincidence means precisely zero added defect. H(w) is the original infinite-mode hard repair, not a truncated weight. The source, positive uncut denominator and original physical absolute weight are independently reconstructed for each sheet.
+
+All four remaining sheets reuse the genuine positive 36×36×275 cubature backed by joint polynomial degrees5,5,9, independently bounded radial tensor Vandermonde, literal disjoint p/r six-plane h48 tilts and e 4-vector full-Haar Wilson. **1,425,600 new coupled native integrand responses; 2,138,400 across six**. Reused fixed-p 120 solve followed by exact 12-port p Schur and true varying source height (no factorization); each new sheet has independent direct full-120 vs reduced checks spanning separated p/r/e indices. Physical column residual and exact marked geometry verified, strict-warning CPU. True native h48 and 2 I1/rho tilt masses plus exact original fixed Wilson/Pf anomaly place all sheets in one common homogeneous Pf action unit, not different per-sheet denominators. Across all w cap, physical uncut sheet masses relative to t2 lie within [.99998,1.00979], comparable under the true measure.
+
+## Newly directed signs
+
+| Sheet | Entire e,p,r conditional and variable w at the actual cap |
+|---|---|
+| t0 | pointwise envelope [−2.52838e-14,+1.21306e-14]; **w-Haar integrated upper −3.31110e-15**, see separate symmetry proof |
+| t1 | [5.85681e-12,6.18167e-12] |
+| t2 | [−1.52585e-11,−1.45412e-11] |
+| t3 | [2.82651e-12,3.01682e-12] |
+| t4 | [1.05410e-11,1.10785e-11] |
+| t5 | [−6.62764e-12,−6.28361e-12] |
+
+t0's real fixed-centre Q is −9.54190185e−13. Recomputed actual native N6 252-column residual: combined floating sparse residual <5.90e−15, H Frobenius <4.671. Exact true local coefficient conversion and componentwise sparse arithmetic estimate gamma20 bounds actual residual <2.288e−13 Frobenius; original physical base inverse <2.73 then gives true total column error <6.247e−13, replacing earlier blanket 5.1e−11. True Q generic source/nodal budgeting then allows 4e−13 directed anchored error. Still, pointwise w drift may be bigger.
+
+To certify t0 **integral**, not pretend pointwise sign, pair opposite tangent directions on true normalized S³ w Haar cap: w±=cosθ w*±sinθ v. Pairing preserves exactly cap Haar and fixed outer physical reference; e,p,r already integrated with true couplings. Let F± be the true angular/spatial normalized anchored raw physical Wick numerator *before* H/uncut-W correction, h± its actual variable positive H/uncut-W. For each geodesic pair, true analytic F-even≤F0+θ² max|F''|/2. Derivative uses actual rank8 moving q within 120-port cap: q hop derivative norm≤2, second≤4, exact Schur first/second derivative bounds 2/(1−2Γ)² and 4/(1−2Γ)²+8Γ/(1−2Γ)³. Physical original Wilson 6 q factors have first and second log bound48. Pf log contributions use true rank8 trace; original source row and named p/r positive degree5 quadrature give true F-even pad <1.605e−16. h need not be even or differentiable: signed odd covariance contribution ≤(hmax−hmin)·max|F(w)−F0|/2, using prior proved infinite-mode H variation and true signed w drift. The raw corrected symmetric averaged cap is thus <−3.09419e−15 in normalized angular/spatial anchored units; actual positive matching D gives stated t0 conditional upper. The pointwise bracket in main six sum remains conservative regardless.
+
+## Actual remainder and all six, with honest paired mass
+
+Under common physical reference (not a sum of independently normalized ratios), the four newly released sheets t0,t3,t4,t5 contribute **positive raw sum [1.70803e-24,1.84026e-24]** uniformly at w; their corrected restricted integral is **[3.62455e−46,3.90515e−46]**. The older negative t1+t2 pair therefore does not represent the whole six-sheet measure. These remaining four offset most but not all of the pair. All six actual physical sum, with true Pf plus every Wilson factor, retains a uniform strictly negative enclosure **[−4.53587e-25,−3.51761e-25]** on w. Normalized by the common positive uncut physical sheet density (sum of all six native D after same scaling), the collective conditional range is **[−3.07786e-13,−2.38689e-13]**.
+
+The normalized actual Haar cap mass is tightly enclosed via θ_cap=2 asin(r/2) between r and r/(1−r²/4), integrating (2/π)sin²θ and using elementary bounds; ≈2.12206590789e−22. Thus true e,p,r×w Haar cap **six-sheet restricted physical raw integral is [−9.62540e−47,−7.46461e−47]** in the common original AP homogeneous Pf unit. No claim about other w, the still conditioned six active remotes, outer fields outside the selected roots, or overall signed full AP value. The coexistence of sizeable positive and negative actual contributions is itself an obstruction to shortcut by sign of the previous pair there.
+
+Warning-strict local replays e07_remaining_sheet_runner.sh, e07_full_e_r_p_fast.py and verified e07_full_e_r_p_{0,3,4,5}.{txt,json}; tighter t0 native residual e07_native_residual_budget_tight.py, dated artifact same directory; exact final e07_full_e_r_p_all_6_gate.py/json. No Git, GPU, sampling or publication.

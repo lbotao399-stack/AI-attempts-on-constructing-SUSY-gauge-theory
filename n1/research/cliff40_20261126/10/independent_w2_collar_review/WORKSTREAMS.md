@@ -473,3 +473,6 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [Direct native signed E07 strip, 80-odd C16 and physical longitudinal/trace tests](native-raised-mass-and-actual80/README.md): four replays, finite scopes.
 
 - [Native C14 full e,p,r and moving hard H paired](native-full-epr-moving-h-pair/README.md): 712,800 replayed native coupled solves, fixed complementary scope.
+
+### 2026-11-28 09:05 Beijing: five native evidence lanes
+[Replay input and exact scope](native-six-screw-and-interface82/README.md). Six physical C14 time sheets remain joint negative on the marked restricted exterior, C15 complete transverse mixed derivative zero for one edge field, actual C16 81/82 restricted negative after new interfaces, E07 odd screw coincidence strictly positive but midpoint has native negative cells, B08 two independent native columns (no ambient traces). Frozen official score unchanged.

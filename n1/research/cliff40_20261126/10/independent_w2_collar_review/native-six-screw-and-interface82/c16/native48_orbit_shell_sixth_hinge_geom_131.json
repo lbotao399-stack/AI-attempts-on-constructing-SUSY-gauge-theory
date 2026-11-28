@@ -1,0 +1,73 @@
+{
+  "hinge": [
+    2,
+    7,
+    4,
+    4
+  ],
+  "near_endpoint": [
+    1,
+    7,
+    4,
+    3
+  ],
+  "detached_endpoint": [
+    3,
+    7,
+    4,
+    5
+  ],
+  "pair_fields": [
+    [
+      1,
+      7,
+      4,
+      4
+    ],
+    [
+      2,
+      7,
+      4,
+      5
+    ]
+  ],
+  "private": [
+    [
+      2,
+      6,
+      4,
+      4
+    ],
+    [
+      2,
+      7,
+      3,
+      4
+    ]
+  ],
+  "actual_detached_source_link": [
+    3,
+    6,
+    4,
+    5
+  ],
+  "actual_detached_marked_odd": [
+    3,
+    6,
+    5,
+    5
+  ],
+  "direct_h": 4,
+  "private_moments": [
+    [
+      7,
+      1
+    ],
+    [
+      7,
+      1
+    ]
+  ],
+  "prior_detached": "af799aa0e5972cb2652660b0766844b98a0006c93a2e448e602ab173b11cbed8",
+  "input": "4325858e5b679e21b465ac45b40421e891fa84228a31da9015127845ac2ef289"
+}

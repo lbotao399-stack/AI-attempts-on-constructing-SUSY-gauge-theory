@@ -1,0 +1,36 @@
+{
+  "native_N": 18,
+  "m": "-1/1259712",
+  "volume": 104976,
+  "original_dense_even_dim": 629856,
+  "dense_complex128_bytes": 6347497291776,
+  "rhs_count": 2,
+  "native_full_hop_residual_l2_f64": [
+    2.2429914171092045e-15,
+    2.2429914171092045e-15
+  ],
+  "marks": {
+    "4": {
+      "matched_native_raw": 1.5000011907228394,
+      "fraction_truth_display": 1.5000011907228397,
+      "forward": -1.5000071444717364,
+      "reverse": 1.4999952369739422
+    },
+    "5": {
+      "matched_native_raw": -1.5000011907185855,
+      "fraction_truth_display": -1.500001190718586,
+      "forward": 1.500005953717703,
+      "reverse": -1.4999964277194677
+    },
+    "6": {
+      "matched_native_raw": 1.5000011907152773,
+      "fraction_truth_display": 1.5000011907152775,
+      "forward": -1.5000047629646156,
+      "reverse": 1.499997618465939
+    }
+  },
+  "deterministic_one_field": true,
+  "ambient_T_traces": false,
+  "cpu_wall_seconds": 1.4059886671602726
+}
+interval algebra: exact synthetic fixtures only, no ambient input accepted

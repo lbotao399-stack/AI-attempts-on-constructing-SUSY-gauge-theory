@@ -1,0 +1,24 @@
+In file included from native48_orbit_shell_sixth_near_interface82.cpp:2:
+./native48_orbit_shell_fifth_star.cpp:142:1: warning: non-void function does not return a value in all control paths [-Wreturn-type]
+}
+^
+native48_orbit_shell_sixth_near_interface82.cpp:86:2: warning: 'cblas_dgemm' is deprecated: first deprecated in macOS 13.3 - An updated CBLAS interface supporting ILP64 is available.  Please compile with -DACCELERATE_NEW_LAPACK to access the new headers and -DACCELERATE_LAPACK_ILP64 for ILP64 support. [-Wdeprecated-declarations]
+ cblas_dgemm(CblasRowMajor,CblasNoTrans,CblasNoTrans,n,n,n,1,a.data(),n,b.data(),n,0,c.data(),n);
+ ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX15.0.sdk/System/Library/Frameworks/vecLib.framework/Headers/cblas.h:647:6: note: 'cblas_dgemm' has been explicitly marked deprecated here
+void cblas_dgemm(const enum CBLAS_ORDER __Order,
+     ^
+2 warnings generated.
+k_offset 121
+k_offset 121
+k_offset 121
+k_offset 121
+k_offset 121
+{'active_actual': 44, 'distal_26': 'pinned, not integrated', 'four_outer_pins_e0': [[5, 3, 4, 3], [5, 3, 8, 3], [13, 15, 4, 3], [13, 15, 8, 3]], 'x': (1, 7, 4, 3), 'deleted_true_C1': (1, 7, 4, 4), 'raw_bank_rows': 72, 'channel_order': ['Z', 'Zs', 'Zss', 'Zk_centered', 'Zks_centered', 'Zkss_centered'], 'scale': 'raw values 256^48 * 10^225 * exported. Raw physical k uses exported k minus 121*exported paired value.', 'raw_interval_overlaps': 438, 'restored_old_intervals_overlaps': 0, 'anchor_i12_mixed_log_kss': ('-6.161389545561852', '-6.161383575282447'), 'anchor_i12_ss_over_z': ('-4.856816970763226', '-4.856816968460781'), 'anchor_i12_dipole_first_model_bound': ('-0.00000000096180731144', '0.00000000170584097554'), 'anchor_i12_quad_second_model_bound': ('-0.00000000185839799838', '0.00000000185839799844'), 'anchor_i12_arithmetic_only_dipole_first': ('0.0000000003720168320346833', '0.0000000003720168320530286'), 'anchor_i12_arithmetic_only_quad_second': ('0.00000000000000000003252407348202', '0.00000000000000000003252407348372')}
+cap [-9.021612056212104, -9.021549038907498] actual [-9.023339949556092, -9.01982114556231] D0/1 9.418822382660312e-10 8.322106222555534e-06
+l1 contrib /Z: [-4.0445933836354453e-16, 4.995326544833898e-16] raw dk [-5.131472677611059e-13, 6.674554574591714e-13]
+{'active_actual': 45, 'distal_26': 'pinned, not integrated', 'four_outer_pins_e0': [[5, 3, 4, 3], [5, 3, 8, 3], [13, 15, 4, 3], [13, 15, 8, 3]], 'x': (1, 7, 4, 3), 'deleted_true_C1': (1, 7, 4, 4), 'raw_bank_rows': 72, 'channel_order': ['Z', 'Zs', 'Zss', 'Zk_centered', 'Zks_centered', 'Zkss_centered'], 'scale': 'raw values 256^48 * 10^225 * exported. Raw physical k uses exported k minus 121*exported paired value.', 'raw_interval_overlaps': 438, 'restored_old_intervals_overlaps': 0, 'anchor_i12_mixed_log_kss': ('-6.161389580178120', '-6.161383540756046'), 'anchor_i12_ss_over_z': ('-4.856816970751832', '-4.856816968448637'), 'anchor_i12_dipole_first_model_bound': ('-0.00000000096134445057', '0.00000000170630383441'), 'anchor_i12_quad_second_model_bound': ('-0.00000000185839799552', '0.00000000185839799558'), 'anchor_i12_arithmetic_only_dipole_first': ('0.0000000003724796919046426', '0.0000000003724796919230704'), 'anchor_i12_arithmetic_only_quad_second': ('0.00000000000000000003259654802566', '0.00000000000000000003259654802738')}
+cap [-9.021612370056001, -9.021548725136459] actual [-9.023343198238994, -9.019817896952256] D0/1 9.418822382660312e-10 8.322106222555534e-06
+l1 contrib /Z: [-4.04400194072789e-16, 4.995917988244249e-16] raw dk [-5.119240967526371e-13, 6.686786285328824e-13]
+ffecb43f77c721575ef18d29681062a32fb426bd7fad956155a0449e5af566a5  if82-joined-1.json
+c639d409217dd54d4796d5b61cf80b5481b49531eb97a9fb699be5c0d0156a66  if82-joined-3.json

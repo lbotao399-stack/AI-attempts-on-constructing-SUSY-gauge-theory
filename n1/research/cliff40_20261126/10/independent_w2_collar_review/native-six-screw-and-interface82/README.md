@@ -1,0 +1,7 @@
+# Native evidence tranche, 2026-11-28 09:05 Beijing
+* **C14:** all six literal native time sheets with three full Haar variables and moving physically weighted cap. Recomputed interval table from individually frozen sheet receipts. Remaining four contribute positively; all six restricted integral is in [-9.626e-47,-7.464e-47]. Exterior fields remain restricted.
+* **C15:** same normalized measure, engineered compact edge flow, one ordered source, true transverse terminal. Exact oddness includes D_W, Q, Wilson/Pfaffian score, and weak tag derivative. Strict independent CPU and nonzero native controls. Not the general Ward equation.
+* **C16:** two actual right interface releases; 81/82 actual free odds, 26 jointly integrated distal, 10 marks, four fixed separators. Independent CPU rebuild gives 438 matching raw windows per variant and byte-identical original zero release control. Other 8 right interfaces (at 82) and alternate separators unproved.
+* **E07:** exact signed odd screw normalized one-time normal-ordered magnetic response >3e-57 down to -353/1620000, including the archived mass. A separate true sign-opposed clover pulse gives a negative native midpoint integrand with positive Pf. Global midpoint sign unproved.
+* **B08:** two-request native matrix-free receiver; actual N18 nonflat deterministic CPU array and exact formula confirm alternating projected mark signs. No integrated t4/t5/t6 signed trace or tail fraction.
+No official score increase. No production or GPU operation.

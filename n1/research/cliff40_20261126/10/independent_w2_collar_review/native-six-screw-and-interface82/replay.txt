@@ -1,0 +1,7 @@
+Separate working directories are necessary.
+c14: python3 -W error -B e07_full_e_r_p_all_6_gate.py (replays interval gate on frozen per-sheet native values, not every solve)
+c15: for f in *.lean.txt; do cp "$f" "${f%.txt}"; done; python3 -I -B -W error verify_full_transverse_ward.py; OPENBLAS_NUM_THREADS=1 python -I -B -W error verify_full_carried_witness.py (second requires NumPy)
+c16: sh replay.sh (Mac Accelerate, reconstruct raw geometry from lossless pinned text)
+e07: python3 check.py inputs/screw-signed-receipt.json inputs/screw-widened-receipt.json inputs/ward_sample.py inputs/wilson_gauge.py
+b08: OPENBLAS_NUM_THREADS=1 python -W error -B check.py; python -W error -B interval.py (NumPy/SciPy as in source)
+Independent stdout next to each component. Qualifiers in README and component notes control.

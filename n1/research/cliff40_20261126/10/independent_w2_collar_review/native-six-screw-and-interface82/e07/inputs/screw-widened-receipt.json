@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "original_mass_cap": "353/1620000",
+  "spectral_widening": "1/10000000",
+  "widened_W_event_Wilson_mass_upper": "1e-14262",
+  "C_scaled_ABS_first_moment_upper": "1e7+1e-579",
+  "C_scaled_signed_minus_abs_error_upper": "1e-573",
+  "ratio_or_sign_certified": false
+}
