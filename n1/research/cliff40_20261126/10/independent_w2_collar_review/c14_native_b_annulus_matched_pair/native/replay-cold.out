@@ -1,0 +1,8 @@
+exact original physical cap/shell Wilson Haar and theta² [('k', [1.6613408801098214e-06, 1.6613408801098214e-06], 0.00024337082890280276), ('l', [1.6975544356080658e-09, 1.6975544356080658e-09], 2.3999783312692398e-06)]
+true shell sheet 2 signed baseline range [-5.818046052725818e-22, -5.763959380554508e-22] difference-Pf folded pad 3.117247379637602e-23 corrected fixed-w raw [-3.948011578944753e-24, -3.360548374897994e-24]
+true shell sheet 4 signed baseline range [4.191833447038581e-22, 4.237823214719813e-22] difference-Pf folded pad 3.1283819950747e-23 corrected fixed-w raw [2.3908639355868938e-24, 2.9309519994638003e-24]
+native sign rows t2 raw N bracket/t4 raw N bracket -2.640401912749747e-60 -1.7335837561074608e-60 1.1521968257461884e-60 2.0327816122894998e-60
+actual t2 companion strict original normalized ratio upper -1.1787653748937278e-11
+paired raw before b/exterior Haar has unavoidable current interval -1.4238227834358243e-60 2.2361584915894312e-61
+existing paired b budget, certified b pad, shrink required factor 4.513041553799681e-14 8.03882046916757e-13 17.812422893379782
+each b annulus Haar lower 1.464246212121212e-27

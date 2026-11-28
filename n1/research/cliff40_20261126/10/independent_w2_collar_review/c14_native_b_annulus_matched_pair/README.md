@@ -1,0 +1,2 @@
+# C14: actual t2 companion for the original t4 opposing b annulus
+At every specified mass on the same physical b annulus, original t2 is strictly negative and original t4 strictly positive. The common-scale paired enclosure straddles zero. Exact closing criterion asks for ~17.81-fold smaller b curvature error than the current transport cap. Never add the two differently normalized ratios. See [proof](native/PROOF.md).
