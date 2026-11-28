@@ -1,0 +1,4 @@
+160 2.31622360897158e-07 1926
+224 2.878192402940956e-10 2694
+288 3.5765076723422175e-13 3462
+PASS native certified sparse inverse and explicit complexity tally

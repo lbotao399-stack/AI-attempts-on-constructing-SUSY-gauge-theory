@@ -1,0 +1,2 @@
+python3 -I -B -W error moments/verify_z0_haar_cost.py | diff -u moments/expected.txt -
+python3 -I -B -W error cheb/verify_chebyshev_native.py | diff -u cheb/expected.txt -

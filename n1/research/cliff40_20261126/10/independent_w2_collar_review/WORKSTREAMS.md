@@ -552,3 +552,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C16 native joint 168 = 74L+4P+90R. Exact SO(3) gluing identity retains conditional covariance and rank-one cross terms. Two native pinned controls give opposite correction signs; Gibbs posterior mass of the proven cap is <1.5e-30. Full sign remains open. Exact and blind checks.
 
 - E07 full native 1026 center bits integrate 6156 Wilson factors, with same literal magnetic source pattern. Exact Pf local degree≤4 and abs-to-signed bad subtraction certify regular favorable class >1e−469 and normalized envelope b_t<1−1e−25. Exact and blind; conservative magnitude only, no global sign or prevalence.
+
+- C15 native uniform observation: exact perpendicular Haar root moments and literal verifier spin basis require only six coarse RHS. Degree-160 certified Chebyshev inverse budget 1926 stencil applies, induced inverse error <2.317e−7; propagate via square-root moments instead of subtracting uncertain raw means. No evaluated global moments or sign.

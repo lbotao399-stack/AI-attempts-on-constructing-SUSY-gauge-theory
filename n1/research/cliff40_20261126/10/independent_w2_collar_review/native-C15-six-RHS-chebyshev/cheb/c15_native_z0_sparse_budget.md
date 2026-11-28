@@ -1,0 +1,21 @@
+# C15 complete native z=0 scalar acquisition: certified sparse Chebyshev and locality limit
+
+Same full original .003 positive lifted AP Wilson N6→2 fine law at beta_W=8, mass−1/2592,b=1, same four true outer raw moments and 1.032 physical-observation sign transfer. Original NOTE15 17afe8b9a789252b287ff4faab11af546ad16052 and original October 3456e5e75cf8d4cd558955a5c7638fba2d68f464. Earlier exact Haar reduction d6bcc1083f5e47feb8f50d3cba4cace688746311429dfec443bd0028a99d16ac and whole selected lift gap bd5a041fc018cc299403a2bc68f606212d7538d4d413276ed6b1e39b204d1724.
+
+## Uniform inverse cost drops >30 fold
+
+For true L=D+Q*Q, ||L||<9: Wilson shift on each axis combines two orthogonal spin projectors applied to mutually inverse unitary covariant hops, so each grouped axis has norm 1, and onsite 4−1/2592 plus four shifts and ||Q||²≤1 yields strict bound. Coercivity gives sigma_min≥.47. Therefore H=L*L has spectrum in [a,b]=[.47²,9²]. The degree-n residual polynomial
+    r_n(H)=T_n((b+a−2H)/(b−a))/T_n((b+a)/(b−a))
+satisfies r_n(0)=1 and ||r_n(H)||≤2[(9−.47)/(9+.47)]^n. Approximate G using ((1−r_n(H))/H)L*, exactly a degree-(n−1) polynomial times L*. Native norm-error bound is ||r_n(H)L^-1||≤2q^n/.47, not a condition-number-amplified iteration heuristic. Three-term recurrence on H means at most 6(2n+1) original sparse stencil applications for six original Q right-hand sides. n=160 gives verified 2.317e−7 with 1,926 applications versus earlier 60,000 and 4e−5; n=224 gives <2.879e−10 with 2,694; n=288 <3.577e−13. Finite floating-point production implementation still needs a validated true final linear residual (or bounded exact arithmetic); complexity above is ideal arithmetic and includes no Pf acquisition time.
+
+## Propagate error at variance scale, not through subtracting O(1) raw moments
+
+With uniform ||S−S_hat||≤epsilon, actual diagonal X,Y each change by at most epsilon, so M,N also. If P_h=E(|A03|²+|A02|²), V_h=Var(M), Q_h=E N² computed with approximated S (and exact same physical sample/measure), the three square roots of the true moments lie within sqrt(2)*epsilon, epsilon, epsilon respectively of the approximate roots. Proof is the L² triangle inequality, and for variance apply distance to subspace of constants. This permits sharp acceptance precisely when outward Q_lo > 1.032(P_hi+V_hi), or the reverse. No fake absolute error from subtracting E M² and (E M)².
+
+## Why this does not pay the spatial/full-measure truncation
+
+Same literal selected N6→2 coarse cell adjacency is a 4-cube (orientations give parallel edges), support diameter only 4 in cell units. True Q*Q is dense within every cell at coherent anchor in its same spin/color block (81 endpoint weights nonzero), and Wilson connects all nearest cell pairs. A graph-only finite-speed cutoff therefore reaches all 16 cells after at most 9 products of L in actual factor-support graph, not 160; cannot get a large spatially disjoint, provably negligible tail from the uniform Chebyshev estimate alone. For comparison a degree ≤9 norm error bound is still order one, and producing short physical decay near a source needs a new mass/local connected estimate, not merely an implementation cutoff. This is a failure of this explicit sufficient bound, not a proof of absence of mathematical decay.
+
+Local sparse Pf implementation opportunity that still requires mixing proof: changing one genuine intercell link leaves Q fixed and delta of adjoint rotations has rank ≤2 (difference of two proper 3D rotations has common kernel dimension≥1 after taking relative rotation). The two original Wilson directions have spin rank 2, so delta L rank≤8. Factor delta L=UV*, then exact positive weight ratio of lifts is sqrt(det(I_≤8+V*G U)), with true signed orientation fixed positive and no retagging; new G Q* from Woodbury uses same small factor plus at most eight native RHS solves in base field. Wilson term uses exactly six changed plaquettes. This offers practical exact local acceptance/stencil factorization and a route to replayable coupled-sampling verification; it does not authorize replacing whole same-law integration by independent updates or give any mixing/nonasymptotic moment guarantee. No full selected-law moment acquired. CPU/no push and no sample runs.
+
+Replay: python3 -I -B -W error verify_chebyshev_native.py.
