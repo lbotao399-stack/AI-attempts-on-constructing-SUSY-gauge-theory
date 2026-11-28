@@ -1,0 +1,113 @@
+{
+  "additional_primary_check_count": 0,
+  "coordinator_contributions_reviewed": [
+    "joint-block Hessian",
+    "gauge saturation of the collective-improvement event"
+  ],
+  "human_operator": "Li Botao",
+  "mathematical_author": "/root/global_source_control",
+  "replay": {
+    "bytes": 806,
+    "git_blob_sha1": "547e62cc18b575de122dc0ce4469d0ad1ad73de8",
+    "path": "global_source_review_replay.json",
+    "sha256": "8477d54c9d28dae41b4c1cba851687b0f238cacdc04e79e43ed7eef62eb32803"
+  },
+  "replayed_primary_groups": [
+    "all_four_clover_leaves_and_spinor_outputs",
+    "collective_action_all_affected_plaquettes",
+    "complete_complementary_coefficients",
+    "complete_hopping_comparison",
+    "joint_block_constants",
+    "robust_open_family_geometry",
+    "running_curve_source_degree_exponents",
+    "weighted_doubled_pfaffian_and_gram"
+  ],
+  "review": {
+    "bytes": 10057,
+    "git_blob_sha1": "c4f3c7abd61be1a6b2934b579400ec4f744f3784",
+    "path": "global_source_analytic_review.md",
+    "sha256": "895610ffa810749f3c8dad869c986100699d55d1c8118cccc465bf731aae98ae"
+  },
+  "review_clarifications": [
+    "distinct endpoints and admitted periods",
+    "integer cube-size restriction",
+    "nonzero full positive auxiliary normalizer"
+  ],
+  "review_decision": "accepted at the exact stated complete-source and specified collective-family scope",
+  "review_type": "separately tasked internal AI analytic and finite-replay review",
+  "reviewed_artifacts": [
+    {
+      "bytes": 21194,
+      "git_blob_sha1": "660e2b2603ecc9be981fe0d4b638de71fb2d70b8",
+      "path": "../global_source_control/complete_source_block_improvement.md",
+      "sha256": "fcf90b4195771386069a8179f834e0a1325d42e80752813fd11705abba551b67"
+    },
+    {
+      "bytes": 27821,
+      "git_blob_sha1": "4a0e720452dd4da09d11196c5799ca1e44e9ed28",
+      "path": "../global_source_control/verify_complete_source_block_improvement.py",
+      "sha256": "eb67b70d32395fef583fa63825c830ab2a47d419907cdb7bd00c663617fb56da"
+    },
+    {
+      "bytes": 6621,
+      "git_blob_sha1": "4cb660abe5535d14c914b8205c8bdfcb2e5df16c",
+      "path": "../global_source_control/complete_source_block_certificate.json",
+      "sha256": "fadb9930225079086c44698a4350b903f4434483b6dc6a2cb18571f3e34830a3"
+    },
+    {
+      "bytes": 1610,
+      "git_blob_sha1": "413057074e68d68055771b620624450268efd760",
+      "path": "../global_source_control/source_registry.json",
+      "sha256": "a17c11c1fdbe093fa8006bd0928a1f33dd3f9b1fd2d63c784d310e43dc4a23fb"
+    }
+  ],
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/acceptance_routes",
+  "schema_version": 1,
+  "scientific_input_commit": "7975559cfced4d02dced8ed40a9e011bf7b3771c",
+  "scope": {
+    "actual_integrated_endpoint_sign_proved": false,
+    "actual_tuned_mass_proved": false,
+    "all_exterior_links_retained": true,
+    "all_four_clover_leaves_retained": true,
+    "all_rough_fields_controlled": false,
+    "every_raw_source_tag_retained": true,
+    "global_mean_action_corollary_included": false,
+    "physical_mass_gap_assumed": false,
+    "scoring": "separate current-ledger acceptance audit; this review assigns no credit",
+    "signed_partition_replaced": false
+  },
+  "source_files": [
+    {
+      "bytes": 17557,
+      "git_blob_sha1": "098696d30c093d967eeabc293265476f771309bc",
+      "input_commit": "7975559cfced4d02dced8ed40a9e011bf7b3771c",
+      "path": "../global_source_control/sources/conditional_energy_tails.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/weak_coupling/original_conditional_energy_tails.md",
+      "sha256": "8e2a55d604cc8b4f69f031f282f1d4c3eb472fcf7b829b9d0083105a64595e10"
+    },
+    {
+      "bytes": 11773,
+      "git_blob_sha1": "0f97d359a178c0a4466ece9372da3a35f7a1d59c",
+      "input_commit": "7975559cfced4d02dced8ed40a9e011bf7b3771c",
+      "path": "../global_source_control/sources/direct_negative_source_domain.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_integrated_kinetic_20261128/normalization/direct_negative_source_domain.md",
+      "sha256": "f01a99953f690e691797e92f1faf1e2df7e7d4cca58859a94cdff0c0867b6b63"
+    },
+    {
+      "bytes": 22293,
+      "git_blob_sha1": "5cec5d02600f5bb9e1ea665d3953f8886e0d6856",
+      "input_commit": "7975559cfced4d02dced8ed40a9e011bf7b3771c",
+      "path": "../global_source_control/sources/volume_uniform_current_sources.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_local_current_control_20261128/physical_current/volume_uniform_current_sources.md",
+      "sha256": "7f5b5236a8df750b73eedc4f37c63a468bde5b1bbd44fd462c43db646ad311c6"
+    },
+    {
+      "bytes": 17273,
+      "git_blob_sha1": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "input_commit": "7975559cfced4d02dced8ed40a9e011bf7b3771c",
+      "path": "../global_source_control/sources/current_and_ward.md",
+      "repository_path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    }
+  ]
+}

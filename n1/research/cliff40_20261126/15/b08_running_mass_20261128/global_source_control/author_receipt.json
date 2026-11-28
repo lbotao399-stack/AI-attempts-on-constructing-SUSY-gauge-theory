@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/global_source_control",
+  "input_commit": "7975559cfced4d02dced8ed40a9e011bf7b3771c",
+  "scientific_grouped_exact_checks": 8,
+  "fresh_default_replay": "PASS",
+  "command": "python3 running_mass40p45/global_source_control/verify_complete_source_block_improvement.py",
+  "root_contributions": [
+    "true joint-minimum block conditioning and Hessian constant96",
+    "gauge-saturation strengthening via invariant joint excess"
+  ],
+  "files": [
+    {
+      "path": "complete_source_block_improvement.md",
+      "bytes": 21194,
+      "sha256": "fcf90b4195771386069a8179f834e0a1325d42e80752813fd11705abba551b67",
+      "git_blob": "660e2b2603ecc9be981fe0d4b638de71fb2d70b8"
+    },
+    {
+      "path": "verify_complete_source_block_improvement.py",
+      "bytes": 27821,
+      "sha256": "eb67b70d32395fef583fa63825c830ab2a47d419907cdb7bd00c663617fb56da",
+      "git_blob": "4a0e720452dd4da09d11196c5799ca1e44e9ed28"
+    },
+    {
+      "path": "complete_source_block_certificate.json",
+      "bytes": 6621,
+      "sha256": "fadb9930225079086c44698a4350b903f4434483b6dc6a2cb18571f3e34830a3",
+      "git_blob": "4cb660abe5535d14c914b8205c8bdfcb2e5df16c"
+    },
+    {
+      "path": "source_registry.json",
+      "bytes": 1610,
+      "sha256": "a17c11c1fdbe093fa8006bd0928a1f33dd3f9b1fd2d63c784d310e43dc4a23fb",
+      "git_blob": "413057074e68d68055771b620624450268efd760"
+    }
+  ],
+  "scope": {
+    "all_original_spinors_colors_clover_leaves_thermal_signs_retained": true,
+    "all_original_source_subsets_retained": true,
+    "signed_physical_partition_replaced": false,
+    "full_N_36_physical_integral_evaluated": false,
+    "arbitrary_rough_complement_controlled": false,
+    "actual_tuned_mass_proved": false,
+    "score_increment": "0"
+  },
+  "review": "Distinct internal AI reviews must be supplied separately; this is an author receipt."
+}

@@ -1,0 +1,12 @@
+{
+  "number": 166,
+  "title": "B08: hundredth-unit refinement and complete coupling bounds; Wilson 40.42",
+  "head": "73783367a9ef768e42a7aa40dd4be27610306fcb",
+  "base_ref": "main",
+  "base_sha": "aac65b7e7e20d09d761487254c62fb962c06301c",
+  "state": "open",
+  "updated_at": "2026-11-28T07:05:23Z",
+  "body_archive": "PR166_description_at_concurrent_7378336.md",
+  "scientific_input": "7975559cfced4d02dced8ed40a9e011bf7b3771c",
+  "publication_base_tree": "e84e7965edec79fe1da8ad1c124fea8c4f887f4c"
+}

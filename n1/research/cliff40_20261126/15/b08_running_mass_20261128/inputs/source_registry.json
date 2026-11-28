@@ -1,0 +1,28 @@
+{
+  "input_commit": "7975559cfced4d02dced8ed40a9e011bf7b3771c",
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root",
+  "files": [
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_critical_control/scope/sources/condition_updated.md",
+      "captured_path": "condition_updated.md",
+      "git_blob_sha1": "d816ea77ee0583dfcd8c400ff978b31adf7b27d1",
+      "sha256": "4a4ef4451d67302acd0459a3a5a7083e6d8e35c72a7d69c22b1edf696b361f38",
+      "bytes": 15791
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md",
+      "captured_path": "electric_magnetic_derivative_gram.md",
+      "git_blob_sha1": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df",
+      "bytes": 21857
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/research_attempts.md",
+      "captured_path": "prior_research_attempts.md",
+      "git_blob_sha1": "9dd755789064a165f63d1dc94dbb6c906f926924",
+      "sha256": "a8722b6345f40dac9440820087e7f3c089d7749096b29d85bb9bc8e5c82d432e",
+      "bytes": 3662
+    }
+  ]
+}

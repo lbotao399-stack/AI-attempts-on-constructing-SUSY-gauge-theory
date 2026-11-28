@@ -1,0 +1,12 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/thermal_mass_sign",
+  "command": [
+    "python3",
+    "-I",
+    "-B",
+    "running_mass40p45/global_source_control/verify_complete_source_block_improvement.py"
+  ],
+  "exit_code": 0,
+  "stdout": "PASS: 8 grouped exact checks; immutable sources and frozen certificate match\n",
+  "stderr": ""
+}

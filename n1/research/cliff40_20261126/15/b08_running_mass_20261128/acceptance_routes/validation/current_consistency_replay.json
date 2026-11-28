@@ -1,0 +1,31 @@
+{
+  "input_commit": "73783367a9ef768e42a7aa40dd4be27610306fcb",
+  "local_mirror": "audit40p42_current",
+  "independent_input_hash_check": "current_consistency_input_hash_check.json",
+  "commands": [
+    {
+      "command": "python3 -I -B n1/milestones/manage.py check",
+      "exit_code": 0,
+      "output": "{\"valid\": true, \"milestones\": 75, \"total_points\": 100, \"route_scores\": {\"native_original\": 25, \"native_corners\": 26, \"wilson_majorana\": 40.42}, \"main_only_route_scores\": {\"native_original\": 20, \"native_corners\": 21, \"wilson_majorana\": 0}, \"headline\": 40.42, \"cross_route_coverage\": 40.42, \"atomic_gates\": 85, \"assessment_state\": \"reviewed\"}\n"
+    },
+    {
+      "command": "python3 -I -B coordination/manage.py check",
+      "exit_code": 0,
+      "output": "Coordination check passed: 19 tasks, 22 PR snapshots, pinned assessment intact. No scientific proof certification.\n"
+    },
+    {
+      "command": "python3 -I -B coordination/test_manage.py",
+      "exit_code": 0,
+      "output": "..................\n----------------------------------------------------------------------\nRan 18 tests in 0.027s\n\nOK\n"
+    },
+    {
+      "command": "python3 -I -B n1/milestones/test_tuning_refinement_scoring.py",
+      "exit_code": 0,
+      "output": "test_all_32_scientific_leaf_subsets_and_no_parent_double_credit (__main__.TuningRefinementAccounting.test_all_32_scientific_leaf_subsets_and_no_parent_double_credit) ... ok\ntest_every_original_record_and_prior_credit_is_preserved (__main__.TuningRefinementAccounting.test_every_original_record_and_prior_credit_is_preserved) ... ok\ntest_exact_old_evidence_baseline_and_accounting_only_delta (__main__.TuningRefinementAccounting.test_exact_old_evidence_baseline_and_accounting_only_delta) ... ok\ntest_four_historical_archives_and_prior_rendering_are_preserved (__main__.TuningRefinementAccounting.test_four_historical_archives_and_prior_rendering_are_preserved) ... ok\ntest_reject_accounting_as_new_proof_and_inconsistent_baseline (__main__.TuningRefinementAccounting.test_reject_accounting_as_new_proof_and_inconsistent_baseline) ... ok\ntest_reject_repeat_credit_in_both_ledger_and_copied_snapshot (__main__.TuningRefinementAccounting.test_reject_repeat_credit_in_both_ledger_and_copied_snapshot) ... ok\ntest_reject_wrong_divisor_dual_anchor_and_missing_anchor (__main__.TuningRefinementAccounting.test_reject_wrong_divisor_dual_anchor_and_missing_anchor) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 0.690s\n\nOK\n"
+    }
+  ],
+  "coordination_tests": 18,
+  "scoring_tests": 7,
+  "total_consistency_tests": 25,
+  "scientific_proof_certification": false
+}

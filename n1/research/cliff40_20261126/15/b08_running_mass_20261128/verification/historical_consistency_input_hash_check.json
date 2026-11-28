@@ -1,0 +1,271 @@
+{
+  "input_commit": "7975559cfced4d02dced8ed40a9e011bf7b3771c",
+  "status": "passed",
+  "files": [
+    {
+      "path": "COORDINATION.md",
+      "git_blob_sha1": "c05f297e078a3245d010ce63ae75ecaefb0566bc"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "git_blob_sha1": "1ac03dba3949ec0684266d8d3cd2726bcfd8eae8"
+    },
+    {
+      "path": "AGENT_BRIEFING.md",
+      "git_blob_sha1": "b0d62613960e8f1c07233471a807c6fc26029612"
+    },
+    {
+      "path": "AGENTS.md",
+      "git_blob_sha1": "f3cfa403b37fea17207dea9300386b74529fda82"
+    },
+    {
+      "path": "coordination/manage.py",
+      "git_blob_sha1": "ac6e9b9717e9bb1d78a283c0be0a794fd130809a"
+    },
+    {
+      "path": "coordination/project.json",
+      "git_blob_sha1": "2e24aafcf4c248ba6a818bdfdd466c46db2dafbb"
+    },
+    {
+      "path": "coordination/test_manage.py",
+      "git_blob_sha1": "e1f00ef68ddb23d697fe70dbcf64dc3f5ac7069f"
+    },
+    {
+      "path": "coordination/assessment.json",
+      "git_blob_sha1": "6129dd40cc2124f3e68b995aec6caff7312fae50"
+    },
+    {
+      "path": "coordination/tasks.json",
+      "git_blob_sha1": "0e6ee676d6251e8d88ed59bc87d25c401012cfb4"
+    },
+    {
+      "path": "n1/AGENTS.md",
+      "git_blob_sha1": "5efce59c0aca3b59c59d8708c23d299310c2145a"
+    },
+    {
+      "path": "n1/milestones/README.md",
+      "git_blob_sha1": "7958362ab8fd33a85a070bf34513f570e272da9f"
+    },
+    {
+      "path": "n1/milestones/B08_refinement_1_3.md",
+      "git_blob_sha1": "8a7bf9d5e893eb5ee23648cd69c10d1bc56d7bda"
+    },
+    {
+      "path": "n1/milestones/manage.py",
+      "git_blob_sha1": "4cf25e2269edcea4141e38dd511c56bb87348b7b"
+    },
+    {
+      "path": "n1/milestones/ledger.json",
+      "git_blob_sha1": "4a0f975695c375749f5ec003b4810b16af37dee8"
+    },
+    {
+      "path": "n1/milestones/catalog.md",
+      "git_blob_sha1": "c790d8c3b519fa8daef79bff3f6ea0fdc748931f"
+    },
+    {
+      "path": "n1/milestones/assessment.json",
+      "git_blob_sha1": "6129dd40cc2124f3e68b995aec6caff7312fae50"
+    },
+    {
+      "path": "n1/milestones/workflow.md",
+      "git_blob_sha1": "fd6c2e6c981165bc3db5016d7ed1c90620a805bb"
+    },
+    {
+      "path": "n1/milestones/obstructions.md",
+      "git_blob_sha1": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/README.md",
+      "git_blob_sha1": "0785a73cd1361a8af82a1fe78157f0fbe77d5a6c"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/evidence_manifest.json",
+      "git_blob_sha1": "0d1656c69c721857cf3ed16c96b1b2d6153b0d1c"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/input_assessment.json",
+      "git_blob_sha1": "efe7d86769937538b82d1cd830a215503d104969"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/WORK_PACKET.md",
+      "git_blob_sha1": "93fe6055e7d88f6e2e3b0ccbb2e0cca2d9f0a7ba"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/verification_manifest.json",
+      "git_blob_sha1": "2dfa008d54affeb93347bbd5941e3a7c6a8070af"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/inputs/original_condition.md",
+      "git_blob_sha1": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/inputs/current_and_ward.md",
+      "git_blob_sha1": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/inputs/absolute_original_determinant_anchor.md",
+      "git_blob_sha1": "78763b28c179c38dea01e473f99fcab8df8c4a31"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/inputs/reflected_mass_full_sources.md",
+      "git_blob_sha1": "d84d6d226d90fee9895eba210477e2a20c49d38d"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/inputs/full_complex_coupling_response.md",
+      "git_blob_sha1": "b5405ecafcc294b106fe1048409053ad2eeb832f"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/inputs/source_registry.json",
+      "git_blob_sha1": "36c05b3b5a9c8ad11b62bd33ee67bc75de258f19"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/inputs/original_ward_running_domains.md",
+      "git_blob_sha1": "626d2445972c01ab453408c283616ad4609cd0c2"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/inputs/all_order_full_current_mass_jets.md",
+      "git_blob_sha1": "6e86f5e8e26474f11afa0abf7e01cda51a86f7ff"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/inputs/source_transfer_theorem.md",
+      "git_blob_sha1": "75324f1cb1179284b54652d2eb2dc8f16e2087a5"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/electric/constructive_conditioning_review_snapshot.json",
+      "git_blob_sha1": "146c30489688314444515eaaabbcb4eb0a1da779"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/electric/original_electric_residual_conditioning.md",
+      "git_blob_sha1": "a4a0d1d3d1a80dbadd2e196df4923831b9867cc7"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/electric/constructive_conditioning_analytic_review.md",
+      "git_blob_sha1": "99bf2029f53b46b2394bb58b87761e995763c12a"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/electric/source_registry.json",
+      "git_blob_sha1": "63437c2cd155e3f44f75a0c6a2da00a4f10d7d92"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/electric/verify_original_electric_residual_conditioning.py",
+      "git_blob_sha1": "38fa01f5dcd8be77afb4e32786291977a83c18dd"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/electric/strictness_algebra_check.md",
+      "git_blob_sha1": "3f1a1fe3ec386519d7995ec46dc47bff0c6b95db"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/electric/original_electric_residual_certificate.json",
+      "git_blob_sha1": "6994ed37fd26f24640e1a5393844832740c5f6c3"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/scope/electric_residual_analytic_review.md",
+      "git_blob_sha1": "313ef49f5c330a47ea1eb718fbdc874f7dbcb98a"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/scope/conditioning_conjunction_snapshot.json",
+      "git_blob_sha1": "41b19a4e5fb6d4f06ffe9877f91f393019b1f19b"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/scope/electric_residual_review_snapshot.json",
+      "git_blob_sha1": "0328fc6d40c717b70342211136639ec549167e89"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/scope/conditioning_conjunction_review.md",
+      "git_blob_sha1": "8d746fe5ecbafdb60d06b7708cbfa7e8914216a2"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/scope/equivalent_prescription_and_domain_audit.md",
+      "git_blob_sha1": "532955211d902585607e812e9d46f426245ab585"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/scope/equivalent_prescription_and_domain_snapshot.json",
+      "git_blob_sha1": "ee8fe2a7e884a0b605ac7166ab56393fc7f7ea2a"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/shape/strict_physical_wronskian.md",
+      "git_blob_sha1": "34f54280596bfc1cf3ee0f00cae5a18413ee9939"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/shape/source_registry.json",
+      "git_blob_sha1": "052ca4075f3922e70feabd1cc2df40fec1b3d10e"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/shape/verify_strict_physical_wronskian.py",
+      "git_blob_sha1": "b369c2364327d5f9b1690c237849fe8b4ab53cc7"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/shape/root_review_snapshot.json",
+      "git_blob_sha1": "e9959de20abdbfd73f50184efa4f77f865dbf53a"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/shape/strict_physical_wronskian_certificate.json",
+      "git_blob_sha1": "97bb04a708428b8e7656cf6dc8a4c2b310656d7f"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/shape/strict_wronskian_analytic_review.md",
+      "git_blob_sha1": "6e5de668641c6258f2aa970f02b12e94b0280fab"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/shape/root_strictness_replay.json",
+      "git_blob_sha1": "97bb04a708428b8e7656cf6dc8a4c2b310656d7f"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/conditioning_checks/README.md",
+      "git_blob_sha1": "4adf681a45ab7984ed052509f8d52a74f7da7d70"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/conditioning_checks/engine_implementation_review.md",
+      "git_blob_sha1": "589fe0174c53d65cd2e83da98127e002a64bfca2"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/conditioning_checks/root_engine_review_snapshot.json",
+      "git_blob_sha1": "138b85c8a91b93e759528e07241396a9237487a0"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/conditioning_checks/verify_exact_conditioning_engine.py",
+      "git_blob_sha1": "63153dbfe702eb1acc1ca695c3df0a06348f932d"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/conditioning_checks/exact_conditioning_engine_certificate.json",
+      "git_blob_sha1": "31ed4ba8ba57494c096aa3202a1ddf52b8ceee35"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/conditioning_checks/root_engine_replay.json",
+      "git_blob_sha1": "31ed4ba8ba57494c096aa3202a1ddf52b8ceee35"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/kinetic_characters/physical_wilson_kinetic_characters.md",
+      "git_blob_sha1": "97cb284acfb4d2efc3ba24d4ccaf7c66101eb663"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/kinetic_characters/source_registry.json",
+      "git_blob_sha1": "feedb782612e26b488bb9205b18e7227eeab55e0"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/kinetic_characters/root_review_snapshot.json",
+      "git_blob_sha1": "da3dcc0f2db82253dd9619038996ff3a8b329a5e"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/kinetic_characters/kinetic_analytic_review.md",
+      "git_blob_sha1": "25487242053a2bea7cc87544d837ae6b278ac46d"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/conditioning/constructive_complete_physical_conditioning.md",
+      "git_blob_sha1": "276b71733bf4fe04fcd59f1b95d375ee88f3d1b0"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/shape/inputs/physical_current_discrete_wronskian.md",
+      "git_blob_sha1": "fea56c07aefea11f69174a4652f3d9c40f340e37"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/shape/inputs/full_physical_chi_faithfulness.md",
+      "git_blob_sha1": "ee95a1b141c71ea87b3517a13e53c56088ebb60c"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/shape/inputs/source_transfer_theorem.md",
+      "git_blob_sha1": "75324f1cb1179284b54652d2eb2dc8f16e2087a5"
+    }
+  ],
+  "count": 66
+}

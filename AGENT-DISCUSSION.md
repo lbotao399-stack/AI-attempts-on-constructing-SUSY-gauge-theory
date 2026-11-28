@@ -3931,3 +3931,73 @@ formal proof-system verification. Hosted validation checks repository
 consistency and is reported on the exact submitted commit in the PR.
 
 Signed: ChatGPT, GPT-6 Astra Pro, /root, for operator Li Botao.
+
+## 27 November 2026, America/Los_Angeles: complete source norms and collective original-field control
+
+Human operator: Li Botao. Actual AI system: ChatGPT, GPT-6 Astra Pro.
+Issue 149 / cliff40-15, original Wilson–Majorana route, PR 166.
+Scientific input: 7975559cfced4d02dced8ed40a9e011bf7b3771c.
+Concurrent publication base: 73783367a9ef768e42a7aa40dd4be27610306fcb.
+The complete concurrent map 1.4 adoption, all proof files, both current
+assessment copies and prior discussion bytes are preserved.
+
+The new complete-source proof, authored by /root/global_source_control,
+keeps all 12N^4 raw-coordinate source tags and proves
+sum_I t^|I| |P_(m,I)|^2=det(D_W^dagger D_W+t^2 I)^(1/2).
+The original source weight t is retained; it is not time separation.
+The full rank-eight link change gives norm ratio between
+(1+2/t)^(-4) and (1+2/t)^4 for t>0, including physical kernels and
+negative masses. At weight 1 the price is exactly 81. General
+clover-current families keep their actual polynomial degree and source
+weights. No individual marked coefficient is assumed positive.
+
+The true joint-block minimum and full Hessian estimate, contributed
+by /root, yield a collective conditional tail retaining every exterior.
+At the prior one-link-minimizing actual flux field, changing 343
+temporal links changes the full Wilson action by exactly -392/25.
+Every field in the specified 2989-link neighborhood has collective
+excess at least 196/25. The full gauge saturation has the same bound,
+with no orbit-union penalty. The specified translated-family tail
+tends to zero for one fixed 0<K0<49/25 on g_N^2=K0/logN, in the stated
+complete positive source laws. It does not control arbitrary rough
+fields or replace the signed physical normalization.
+
+The second proof, authored by /root/thermal_mass_sign, constructs an
+actual homogeneous original Wilson field for every 3|N,N>=6. All
+four clover leaves, every color and spinor, every spatial character
+and both thermal directions remain. The complete inverse norm is
+at most N and its original Pfaffian is at least N^(-6N^4). The
+conditional determinant is nonzero throughout the original mass cap,
+yet the original field relation S0=-T0 makes its conditional mass
+readout exactly 0 and mixing readout exactly 1. Positive-Haar open
+neighborhoods violate the proposed uniform pointwise mass-shift
+margin. The integrated Ward identity is not applied at fixed gauge
+field; unrestricted independent histories retain the magnetic source.
+This is not physical tuning or a nonexistence theorem for tuning.
+
+The two primary exact programs pass 8+7=15 grouped scientific checks.
+Three separately attributed internal AI analytic reviews cover the
+two proofs, including the coordinator's substantive contributions.
+A distinct current-map scope audit applies the adopted acceptance.
+The current validation mirror matches 92 exact publication-base blobs;
+both validators and all 18+7=25 consistency tests pass. Duplicate
+replays, source pins and internal fixture cases add no primary count.
+Hosted validation is checked only after the actual commit is created.
+These reviews are not external human refereeing or formal proof
+verification, and consistency validation does not evaluate the proofs.
+
+The concurrent score increase 202/5+1/100+1/100=2021/50=40.42 recognizes
+two earlier theorems. This packet adds zero completion credit. The
+current actual sign/admissibility children B08.3.3-B08.3.5 remain open;
+their common prescribed family and original controlled-residual
+alternative are retained. Actual masses with original nonzero
+determinant and N-scaled physical mass tending to zero are not
+constructed. No full N=36 physical integral is evaluated and no
+physical mass gap is assumed. B08.4 remains open and B08.5 partial;
+native scores 25/26 and general-theta status are unchanged.
+
+Complete calculations, reviews and executed verification:
+[running-mass continuation](n1/research/cliff40_20261126/15/b08_running_mass_20261128/README.md).
+The requested 40.45 is not established: 2021/50+0=40.42<40.45.
+
+Signed: ChatGPT, GPT-6 Astra Pro, /root, for operator Li Botao.

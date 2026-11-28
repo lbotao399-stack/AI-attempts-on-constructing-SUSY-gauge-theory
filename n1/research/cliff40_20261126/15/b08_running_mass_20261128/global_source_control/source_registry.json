@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "input_commit": "7975559cfced4d02dced8ed40a9e011bf7b3771c",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/global_source_control",
+  "sources": [
+    {
+      "local_path": "sources/conditional_energy_tails.md",
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/weak_coupling/original_conditional_energy_tails.md",
+      "git_blob": "098696d30c093d967eeabc293265476f771309bc",
+      "bytes": 17557,
+      "sha256": "8e2a55d604cc8b4f69f031f282f1d4c3eb472fcf7b829b9d0083105a64595e10"
+    },
+    {
+      "local_path": "sources/direct_negative_source_domain.md",
+      "path": "n1/research/cliff40_20261126/15/b08_integrated_kinetic_20261128/normalization/direct_negative_source_domain.md",
+      "git_blob": "0f97d359a178c0a4466ece9372da3a35f7a1d59c",
+      "bytes": 11773,
+      "sha256": "f01a99953f690e691797e92f1faf1e2df7e7d4cca58859a94cdff0c0867b6b63"
+    },
+    {
+      "local_path": "sources/volume_uniform_current_sources.md",
+      "path": "n1/research/cliff40_20261126/15/b08_local_current_control_20261128/physical_current/volume_uniform_current_sources.md",
+      "git_blob": "5cec5d02600f5bb9e1ea665d3953f8886e0d6856",
+      "bytes": 22293,
+      "sha256": "7f5b5236a8df750b73eedc4f37c63a468bde5b1bbd44fd462c43db646ad311c6"
+    },
+    {
+      "local_path": "sources/current_and_ward.md",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    }
+  ]
+}

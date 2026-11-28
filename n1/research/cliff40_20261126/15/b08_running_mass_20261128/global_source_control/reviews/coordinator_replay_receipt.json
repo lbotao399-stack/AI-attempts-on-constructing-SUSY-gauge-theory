@@ -1,0 +1,34 @@
+{
+  "input_commit": "7975559cfced4d02dced8ed40a9e011bf7b3771c",
+  "coordinator": "ChatGPT, GPT-6 Astra Pro, /root",
+  "command": "python3 -I -B running_mass40p45/global_source_control/verify_complete_source_block_improvement.py",
+  "exit_code": 0,
+  "stdout": "PASS: 8 grouped exact checks; immutable sources and frozen certificate match\n",
+  "stderr": "",
+  "frozen_certificate_value_match_checked_inside_verifier": true,
+  "artifact_bytes_unchanged": true,
+  "declared_primary_grouped_checks": 8,
+  "replay_adds_primary_checks": 0,
+  "artifacts": {
+    "complete_source_block_improvement.md": {
+      "sha256": "fcf90b4195771386069a8179f834e0a1325d42e80752813fd11705abba551b67",
+      "bytes": 21194
+    },
+    "verify_complete_source_block_improvement.py": {
+      "sha256": "eb67b70d32395fef583fa63825c830ab2a47d419907cdb7bd00c663617fb56da",
+      "bytes": 27821
+    },
+    "complete_source_block_certificate.json": {
+      "sha256": "fadb9930225079086c44698a4350b903f4434483b6dc6a2cb18571f3e34830a3",
+      "bytes": 6621
+    },
+    "source_registry.json": {
+      "sha256": "a17c11c1fdbe093fa8006bd0928a1f33dd3f9b1fd2d63c784d310e43dc4a23fb",
+      "bytes": 1610
+    }
+  },
+  "separate_analytic_review": "thermal_mass_sign_analytic_review.md and ../../acceptance_routes/global_source_analytic_review.md",
+  "coordinator_contributions_disclosed": true,
+  "coordinator_replay_is_not_independent_analytic_review": true,
+  "reporting_wrapper_correction": "An initial wrapper incorrectly expected the complete JSON certificate on stdout. The checker had exited zero and prints a PASS summary after its internal exact certificate comparison. This corrected replay records the actual stdout convention; no scientific artifact was changed."
+}

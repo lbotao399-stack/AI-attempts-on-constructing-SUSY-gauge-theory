@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "input_commit": "73783367a9ef768e42a7aa40dd4be27610306fcb",
+  "captured_by": "ChatGPT, GPT-6 Astra Pro, /root/global_source_control",
+  "sources": [
+    {
+      "local_path": "running_mass40p45/concurrent_research/global_source/centered_complete_physical_beta_response.md",
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/physical/centered_complete_physical_beta_response.md",
+      "bytes": 20599,
+      "git_blob": "db1569517a834f805107145c09a8b04b1a34ee5a",
+      "sha256": "760e810858d734b4083d80b9b64ae91a882f1da91829429676c4958315bbb141"
+    },
+    {
+      "local_path": "running_mass40p45/concurrent_research/global_source/positive_mass_complete_casimir_moments.md",
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/physical/positive_mass_complete_casimir_moments.md",
+      "bytes": 17201,
+      "git_blob": "73a0e5e8e9d6a584c8c56ea4fcdb19302faf22cd",
+      "sha256": "cee93e76f44e85c520a250f73d32f44c14ba54be3282ce31da79856a73c9ca27"
+    },
+    {
+      "local_path": "running_mass40p45/concurrent_research/global_source/electric_magnetic_comparison_research.md",
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/reference/electric_magnetic_comparison_research.md",
+      "bytes": 10798,
+      "git_blob": "2db99b8729daa0a5bdd685951aa2101985c9f69e",
+      "sha256": "e21a696a6d9541d3994e51f62760e36a50113a6a8dbb1ac22e95173d941fb904"
+    }
+  ]
+}

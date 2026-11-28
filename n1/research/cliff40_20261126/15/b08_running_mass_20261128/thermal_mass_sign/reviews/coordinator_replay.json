@@ -1,0 +1,104 @@
+{
+  "actual_tuned_mass_proved": false,
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/thermal_mass_sign",
+  "checks": [
+    {
+      "clover_leaves": 4,
+      "name": "complete_four_leaf_clover_and_six_original_plaquette_planes",
+      "passed": true,
+      "plaquette_planes": 6
+    },
+    {
+      "name": "full_Clifford_charge_conjugation_and_original_current_signs",
+      "original_color_inputs": 3,
+      "passed": true,
+      "spinor_outputs": 4
+    },
+    {
+      "all_spatial_labels": {
+        "12": 1728,
+        "6": 216,
+        "9": 729
+      },
+      "name": "complete_spatial_sums_and_all_three_thermal_color_phase_sets",
+      "passed": true
+    },
+    {
+      "name": "complete_seventytwo_coordinate_flat_thermal_inverse_and_all_time_readouts",
+      "nonzero_time_blocks": 5,
+      "original_time_spin_color_coordinates": 72,
+      "passed": true,
+      "temporal_sign": "antiperiodic"
+    },
+    {
+      "conditional_mixing_readout": "1",
+      "mass_numerator": "0",
+      "name": "exact_centered_determinant_and_pure_electric_mass_numerator",
+      "passed": true
+    },
+    {
+      "finite_period_controls": [
+        {
+          "N": 6,
+          "coefficient_error": "1/25165824",
+          "link_parameter": "1/782757789696",
+          "strict_determinant_floor": "1/196608"
+        },
+        {
+          "N": 9,
+          "coefficient_error": "1/154618822656",
+          "link_parameter": "1/36520347436056576",
+          "strict_determinant_floor": "1/150994944"
+        },
+        {
+          "N": 12,
+          "coefficient_error": "1/844424930131968",
+          "link_parameter": "1/840479776858391445504",
+          "strict_determinant_floor": "1/103079215104"
+        },
+        {
+          "N": 36,
+          "coefficient_error": "1/200706706786775608273821464453835253553823744",
+          "link_parameter": "1/48543868227798273609567779448973385265560527910731776",
+          "strict_determinant_floor": "1/1460333491462920270524202092593152"
+        },
+        {
+          "N": 48,
+          "coefficient_error": "1/75325220824640169166029473078491996993228265333568414154752",
+          "link_parameter": "1/76772660626378189102782242181395745160474524547000302104392702623744",
+          "strict_determinant_floor": "1/133804471191183738849214309635890169035882496"
+        },
+        {
+          "N": 96,
+          "coefficient_error": "1/945648148713467501094696962403446731321913742491170720030759041701897322515933054673942390117237975379359071767363584",
+          "link_parameter": "1/30842227279877838632700560611576965634234048888381504566944574192322676595921342150820027802275356329849215588239489805043367936",
+          "strict_determinant_floor": "1/5967878836917439705864586977761850081205473809568172609285567722717913964150400506396672"
+        },
+        {
+          "N": 192,
+          "coefficient_error": "1/74520868430434028887151015446200122652330528821601437334674497825250445728946090543882163623775030941623411073462291513896235842117511090789325789201976694681813838849000795466412733710316725351612623961298390500042856648983170777088",
+          "link_parameter": "1/77775720345110620252867391286972750945896461071492752782861951116415730341904860482225985190965809247225534477161805316560846982493648274297358184994386801657653918007451465809913345126875398784438647948208981325514440885109125444500135465713664",
+          "strict_determinant_floor": "1/5935929635354508817452060504471532560843152378429084157937513346229533402556764812087593625469833079750344114224387344144432760823362029039221107722445436029998562531568779264"
+        }
+      ],
+      "name": "exact_uniform_resolvent_source_and_determinant_margin_arithmetic",
+      "passed": true,
+      "uniformity_proved_by_written_monotone_bounds": true
+    },
+    {
+      "full_field_dimension": "12N^4",
+      "name": "complete_Pfaffian_exponent_and_independent_history_scope_control",
+      "passed": true,
+      "positive_full_Pfaffian_lower_bound": "N^(-6N^4)"
+    }
+  ],
+  "declared_grouped_exact_scientific_checks": 7,
+  "full_N36_physical_integral_evaluated": false,
+  "input_commit": "7975559cfced4d02dced8ed40a9e011bf7b3771c",
+  "new_credit": "0",
+  "original_gauge_integrated_endpoint_sign_proved": false,
+  "schema_version": 1,
+  "scope": "Exact original-field construction and bounds; no restricted field is substituted for the physical compact law.",
+  "source_pin_count_excluded_from_primary_checks": 3,
+  "status": "passed"
+}

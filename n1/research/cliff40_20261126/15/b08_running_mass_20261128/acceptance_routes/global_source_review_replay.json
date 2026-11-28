@@ -1,0 +1,16 @@
+{
+  "additional_primary_check_count": 0,
+  "artifact_hashes_unchanged_after_replay": true,
+  "checker_sha256": "eb67b70d32395fef583fa63825c830ab2a47d419907cdb7bd00c663617fb56da",
+  "command": "python3 -I -B running_mass40p45/global_source_control/verify_complete_source_block_improvement.py",
+  "complete_N36_physical_integral_evaluated": false,
+  "exit_code": 0,
+  "frozen_certificate_sha256": "fadb9930225079086c44698a4350b903f4434483b6dc6a2cb18571f3e34830a3",
+  "grouped_exact_checks_replayed": 8,
+  "proof_kernel_verification": false,
+  "python_version": "3.12.14",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/acceptance_routes",
+  "source_files_match_immutable_tree": true,
+  "stdout": "PASS: 8 grouped exact checks; immutable sources and frozen certificate match\n",
+  "sympy_version": "1.14.0"
+}

@@ -1,0 +1,48 @@
+{
+  "input_commit": "7975559cfced4d02dced8ed40a9e011bf7b3771c",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/thermal_mass_sign",
+  "human_operator": "Li Botao",
+  "client_date": "27 November 2026, America/Los_Angeles",
+  "files": [
+    {
+      "path": "admissible_pure_electric_currents.md",
+      "bytes": 18369,
+      "sha256": "a5f371d5d9e56acc0dfa7dd3111da486d744aeed7356f868037a7cb3eecf5f3b",
+      "git_blob_sha1": "e6eb33d435a5c88001c589b893f9b4449527cc37"
+    },
+    {
+      "path": "verify_admissible_pure_electric_currents.py",
+      "bytes": 11522,
+      "sha256": "a09b648df7761377ec946049939589b42977f11d4317a387b9285c07cf930a07",
+      "git_blob_sha1": "7a6eea3845cd11f7cecff70d809563f6d29263c9"
+    },
+    {
+      "path": "admissible_pure_electric_currents_certificate.json",
+      "bytes": 4467,
+      "sha256": "ba289716c75ca48f7fc981d797793cfd5b930e97454db30464e4ad52008b9ae4",
+      "git_blob_sha1": "3b81085265097fff10b24bb7c495dc2774fc273e"
+    },
+    {
+      "path": "source_registry.json",
+      "bytes": 1256,
+      "sha256": "98e12e6cc74de75f210af6d1a74a0c97b6bfa823cef68e6614d427776e6d6220",
+      "git_blob_sha1": "580ea07f263d8ffa44d6b5115a0fbac4218147a9"
+    },
+    {
+      "path": "author_replay.json",
+      "bytes": 4467,
+      "sha256": "ba289716c75ca48f7fc981d797793cfd5b930e97454db30464e4ad52008b9ae4",
+      "git_blob_sha1": "3b81085265097fff10b24bb7c495dc2774fc273e"
+    }
+  ],
+  "replay_command": "python3 -I -B running_mass40p45/thermal_mass_sign/verify_admissible_pure_electric_currents.py",
+  "replay_exit_code": 0,
+  "frozen_certificate_matches_replay": true,
+  "declared_grouped_exact_scientific_checks": 7,
+  "source_pin_checks_excluded_from_primary_count": 3,
+  "full_original_field_dimension": "12N^4",
+  "finite_thermal_inverse_fixture_dimension": 72,
+  "actual_gauge_integrated_tuning_proved": false,
+  "new_credit": "0",
+  "internal_AI_review_required": true
+}

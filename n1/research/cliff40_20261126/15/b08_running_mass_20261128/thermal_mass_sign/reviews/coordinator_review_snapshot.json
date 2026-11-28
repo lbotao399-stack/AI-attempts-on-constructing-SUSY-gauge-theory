@@ -1,0 +1,57 @@
+{
+  "input_commit": "7975559cfced4d02dced8ed40a9e011bf7b3771c",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/thermal_mass_sign",
+  "command": "python3 -I -B running_mass40p45/thermal_mass_sign/verify_admissible_pure_electric_currents.py",
+  "exit_code": 0,
+  "frozen_certificate_byte_match": true,
+  "declared_primary_grouped_checks": 7,
+  "replay_adds_primary_checks": 0,
+  "artifacts": {
+    "admissible_pure_electric_currents.md": {
+      "bytes": 18369,
+      "sha256": "a5f371d5d9e56acc0dfa7dd3111da486d744aeed7356f868037a7cb3eecf5f3b",
+      "git_blob_sha1": "e6eb33d435a5c88001c589b893f9b4449527cc37"
+    },
+    "verify_admissible_pure_electric_currents.py": {
+      "bytes": 11522,
+      "sha256": "a09b648df7761377ec946049939589b42977f11d4317a387b9285c07cf930a07",
+      "git_blob_sha1": "7a6eea3845cd11f7cecff70d809563f6d29263c9"
+    },
+    "admissible_pure_electric_currents_certificate.json": {
+      "bytes": 4467,
+      "sha256": "ba289716c75ca48f7fc981d797793cfd5b930e97454db30464e4ad52008b9ae4",
+      "git_blob_sha1": "3b81085265097fff10b24bb7c495dc2774fc273e"
+    },
+    "source_registry.json": {
+      "bytes": 1256,
+      "sha256": "98e12e6cc74de75f210af6d1a74a0c97b6bfa823cef68e6614d427776e6d6220",
+      "git_blob_sha1": "580ea07f263d8ffa44d6b5115a0fbac4218147a9"
+    }
+  },
+  "source_pins_independently_matched_to_input_tree": [
+    {
+      "repository_path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "captured_path": "sources/current_and_ward.md",
+      "git_blob_sha1": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "bytes": 17273
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/inputs/original_condition.md",
+      "captured_path": "sources/original_condition.md",
+      "git_blob_sha1": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "bytes": 15030
+    },
+    {
+      "repository_path": "n1/research/stage35_20261124/currents/positive_mass_contact.md",
+      "captured_path": "sources/positive_mass_contact.md",
+      "git_blob_sha1": "80ff6b6517f5e697022eba4751a2b6769a8e8566",
+      "sha256": "a2981f43fdd16c5ce07f74577e062d63fbac7d9015819271d12d61218c8c1d64",
+      "bytes": 10387
+    }
+  ],
+  "full_N36_physical_integral_evaluated": false,
+  "actual_tuned_mass_proved": false
+}

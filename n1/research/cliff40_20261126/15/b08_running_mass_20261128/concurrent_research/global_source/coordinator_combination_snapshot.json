@@ -1,0 +1,52 @@
+{
+  "source_commit": "73783367a9ef768e42a7aa40dd4be27610306fcb",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/global_source_control",
+  "decision": "accepted for the displayed bounded combinations only",
+  "additional_primary_scientific_checks": 0,
+  "new_credit": "0",
+  "actual_physical_sign_or_tuning_proved": false,
+  "source_files_matched_to_current_tree": [
+    {
+      "local_path": "running_mass40p45/concurrent_research/global_source/centered_complete_physical_beta_response.md",
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/physical/centered_complete_physical_beta_response.md",
+      "bytes": 20599,
+      "git_blob": "db1569517a834f805107145c09a8b04b1a34ee5a",
+      "sha256": "760e810858d734b4083d80b9b64ae91a882f1da91829429676c4958315bbb141"
+    },
+    {
+      "local_path": "running_mass40p45/concurrent_research/global_source/positive_mass_complete_casimir_moments.md",
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/physical/positive_mass_complete_casimir_moments.md",
+      "bytes": 17201,
+      "git_blob": "73a0e5e8e9d6a584c8c56ea4fcdb19302faf22cd",
+      "sha256": "cee93e76f44e85c520a250f73d32f44c14ba54be3282ce31da79856a73c9ca27"
+    },
+    {
+      "local_path": "running_mass40p45/concurrent_research/global_source/electric_magnetic_comparison_research.md",
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/reference/electric_magnetic_comparison_research.md",
+      "bytes": 10798,
+      "git_blob": "2db99b8729daa0a5bdd685951aa2101985c9f69e",
+      "sha256": "e21a696a6d9541d3994e51f62760e36a50113a6a8dbb1ac22e95173d941fb904"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "concurrent_supplier_combination_analysis.md",
+      "bytes": 7319,
+      "sha256": "6bd4bb7239facb2996012ad5208bb9e7db1934eeea683ba5224d2716a48e7ddd",
+      "git_blob_sha1": "f4a33988c2b7d7b1b71420dd3c68ca316af9caeb"
+    },
+    {
+      "path": "concurrent_source_registry.json",
+      "bytes": 1468,
+      "sha256": "cc2db65cdd792caa13758cffd84a198010ae2dedb4488784da72f92ba41e48bc",
+      "git_blob_sha1": "dff26b76fe423e9212042c70e93c5954523ed413"
+    },
+    {
+      "path": "coordinator_combination_review.md",
+      "bytes": 3116,
+      "sha256": "5c61529e6481a50048fd727d050d3b456cb91e34e33187cba52ecb7a756318c8",
+      "git_blob_sha1": "9878120e0161f5232638086bfa4155e4e03eabf0"
+    }
+  ]
+}
