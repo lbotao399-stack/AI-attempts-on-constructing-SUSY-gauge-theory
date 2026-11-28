@@ -1,0 +1,4 @@
+C14: use original pinned retained bin/native marked dependency tree, then python3 -B -W error e07_marked_actual_H.py. Machine SHA unchanged.
+E07: python3 -B -W error check.py baseline.json; the original baseline is included and pinned by the check.
+e0e07884870112166ee0ec5e1ea0f965e8a7c3a2becfd8a9c4445432bb91b93f  c14/e07_marked_actual_H.json
+72417647939788e71394066f87b9bce69fa46e53b9fb63a313f8306cb06a3893  e07/independent.out

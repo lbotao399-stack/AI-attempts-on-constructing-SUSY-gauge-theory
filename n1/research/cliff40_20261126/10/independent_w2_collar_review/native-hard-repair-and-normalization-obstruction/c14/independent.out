@@ -1,0 +1,16 @@
+verified repair-negative retained bins 72 [2, 3, 4, 8, 9, 10, 13, 14, 15, 19, 20, 21, 25, 26, 27, 31, 32, 33, 37, 38, 39, 43, 44, 45, 49, 50, 51, 55, 56, 57, 61, 62, 63, 67, 68, 69, 73, 74, 75, 79, 80, 81, 85, 86, 87, 91, 92, 93, 97, 98, 99, 103, 104, 105, 109, 110, 111, 115, 116, 117, 121, 122, 123, 127, 128, 129, 133, 134, 135, 139, 140, 141]
+native low marked bin 2 normalized positive repair coefficient 0.005138705916431799 relative-to-original ratio 0.008704134406537936
+native low marked bin 3 normalized positive repair coefficient 0.009598624464032186 relative-to-original ratio 0.025496525636248327
+native low marked bin 4 normalized positive repair coefficient 0.0030678533832795485 relative-to-original ratio 0.014341972368903097
+raw spatial spin all error at absolute spectral coefficient cap 1e-26: 2.368435106088e-09
+actual cutoff eventual sign margin leading/remaining 0.007930904282092992 0.0007167698633866265
+actual marked w index, q0, |q_vec| 8 0.8882758620689655 0.4593103448275862
+masked actual H interval 0.002577957958621841 0.002578487753231068 finite retained+asymp 0.002443390288983656 0.00013483256694279852 rad dir,parts,round 2.6484687269315165e-07 2.3921875214725056e-11 2.651004537312278e-11
+actual H / original uncut marked Wilson interval 0.006301518903188713 0.006302813924596525
+actual H-weighted six complete circles common physical frozen Pf units -1.377562213635037e-22 -1.310514948755805e-22
+H-weighted conditional full angle 0 -7.8867653649596e-14 -6.736358999000338e-14
+H-weighted conditional full angle 1 1.7806590201639241e-12 1.7929742735211839e-12
+H-weighted conditional full angle 2 -9.477854529181014e-12 -9.463529565762273e-12
+H-weighted conditional full angle 3 7.500785766646625e-12 7.514700315771241e-12
+H-weighted conditional full angle 4 1.1530279368034586e-12 1.1656366055087978e-12
+H-weighted conditional full angle 5 -2.3593622286943904e-12 -2.3469647315515413e-12
