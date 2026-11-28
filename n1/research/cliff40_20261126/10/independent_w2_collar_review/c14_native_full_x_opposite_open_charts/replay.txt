@@ -1,0 +1,5 @@
+In native/ restore large FILE.json inputs from their FILE.json.gz.b64.txt if present with base64 -D -i FILE.json.gz.b64.txt | gzip -dc > FILE.json (GNU base64 -d), verify large-input-sha256.txt.
+Single-thread NumPy/SciPy/mpmath and original-ap/ dependencies included. Save both JSON tape references elsewhere before running:
+  OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 -W error e07_kl_wide_x_actual_signed_chart.py | diff -u signed-acq.cold.out -
+  python3 -I -B -W error e07_kl_wide_x_actual_chart_gate.py | diff -u chart-gate.cold.out -
+Both regenerated JSON should exactly match the included native receipts. Compared to original proof tape the only different hash is its original-adjoint helper mapping now points to included original-ap/ instead of a machine-specific location; physical outputs remain byte-equivalent.

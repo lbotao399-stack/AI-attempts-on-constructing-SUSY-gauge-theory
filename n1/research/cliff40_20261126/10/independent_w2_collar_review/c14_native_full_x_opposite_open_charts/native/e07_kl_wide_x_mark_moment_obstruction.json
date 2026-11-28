@@ -1,0 +1,14 @@
+{
+  "scope": "actual original fully Haar x and physically selected W-prime, marked scalar H/W positive all target; signed D4 cofactor mean still unknown",
+  "H_sin_lower": "24593/5000000",
+  "marked_cap_angle": "1/1000000",
+  "normalized_H_min": "24593/5",
+  "D_lower_pow10": 42835,
+  "marked_scalar_moment_lower_pow10": 42832,
+  "need_signed_mark_normalized_mean_pow10": 57320,
+  "pins": {
+    "e07_kl_two_source_link_holdout.py": "197c46403b3e56a70dbb80d1cb801b4afd99916620c3eebc1e379185bafcfed0",
+    "e07_kl_ambient_ratio_threshold.json": "10f832c658079cb7d8cf083c9bd9f1621f3ddf497d8f433b1d4d349429bb214a",
+    "E07_SIX_SHEETS_ACTUAL_H_ON_WHOLE_ANGLE.md": "a6ff24810ad750d3d502540bda067749caf29fad61fe864274555c2ded892dcd"
+  }
+}
