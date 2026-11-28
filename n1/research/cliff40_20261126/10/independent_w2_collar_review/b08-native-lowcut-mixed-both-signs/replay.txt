@@ -1,0 +1,2 @@
+python3 -I -B -W error native/check.py > /tmp/b08-mixed-replay.out
+cmp /tmp/b08-mixed-replay.out native/check.out

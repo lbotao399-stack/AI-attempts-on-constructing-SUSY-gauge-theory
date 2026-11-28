@@ -1028,3 +1028,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C16: [first actual whole-Haar z interface](c16-native-b130-full-haar-z-interface/README.md) releases all directions of the real B130 separator with all eight incidence factors and two more literal marks; seven extra factors, nine marks and a single common six-moment law. J<=-.88088 at stated joint A34/B130 caps; xB/remote coords fixed and remainder not certified.
 
 - 2026-11-28 20:30 Beijing, E07: [actual complete native fixed-b q cut](e07-native-fixed-b-q-complete/README.md). All 28 cubature nodes, strict negative with analytic tail; true outer b not integrated.
+
+- 2026-11-28 20:40 Beijing, B08: [post-cancellation low-action mixed P has both signs](b08-native-lowcut-mixed-both-signs/README.md). Strict opposite-sign nearby fields under actual original shifted action cutoff; does not sign the integrated endpoint.
