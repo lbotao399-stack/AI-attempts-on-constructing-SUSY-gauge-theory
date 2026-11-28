@@ -1,0 +1,1 @@
+{"actual_endpoint_centered_displays": [{"d1": -7.079973892393368e-27, "d2": -7.457291780626866e-13, "m": "-1/2592"}, {"d1": -7.030977729348155e-27, "d2": -7.437179659285232e-13, "m": "1/2592"}], "all_orders_haar": true, "beyond_order_four_relative_cap": "2^-96", "selected_tag_pair_degree": 5, "whole_exterior": false}

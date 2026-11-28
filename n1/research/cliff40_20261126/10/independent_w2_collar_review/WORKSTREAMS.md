@@ -882,3 +882,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - Tighten the common-normalizer C15 sign crossover to 0.522 percent. See [packet](./c15_native_even_transfer_tight/README.md).
 
 - Reduce the full original C15 quartet to three positive partition integrals. See [packet](./c15_native_ambient_pf_pencils/README.md).
+
+- Close the selected B08 two-line cofactor channel to all orders. See [packet](./b08_native_two_line_all_orders/README.md).
