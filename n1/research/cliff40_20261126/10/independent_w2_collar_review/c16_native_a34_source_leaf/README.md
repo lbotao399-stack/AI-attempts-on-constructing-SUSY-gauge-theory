@@ -1,0 +1,2 @@
+# Original C16 A34 physical one-odd marked leaf and full raw G7 join
+Physical noncoaxial rational boundary allows exact six raw jets for one entire original marked-odd integration, including all eight original neighboring factors. The actual sharp G7 maps over one common frontier and contributes nonzero thermal-source terms of both orders; no other core18 odd variable has been jointly integrated here. No A34 or island sign claim.

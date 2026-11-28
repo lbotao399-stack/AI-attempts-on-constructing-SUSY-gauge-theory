@@ -920,3 +920,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - Prove an explicit original B08 two-slice source to physical trace comparison. See [packet](./b08_native_two_slice_trace_ratio/README.md).
 
 - Contract the original B08 physical translation-orbit covariance exactly. See [packet](./b08_native_four_hop_orbit_covariance/README.md).
+
+- Integrate a true C16 A34 source leaf and join its original G7 raw jets. See [packet](./c16_native_a34_source_leaf/README.md).

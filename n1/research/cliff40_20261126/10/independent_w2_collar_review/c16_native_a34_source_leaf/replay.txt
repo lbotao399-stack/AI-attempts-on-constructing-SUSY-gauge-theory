@@ -1,0 +1,1 @@
+Restore the original C16 sharp G7, original topology and two authentic 145/151 quadrature tapes, overlay native/ and run bash ifa34-core-source-leaf/run.sh. Both raw csv and exact JSON must match frozen receipts; independent cold rebuilt and matched both.
