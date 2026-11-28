@@ -1010,3 +1010,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C15: [actual 3-open normalized pressure probe](c15-native-three-open-pressure-probe/README.md) applies the positive finite-rank source probes to three genuine full SU2 links, and a centered identity gives true curvature difference [1.09534,1.73585]e-6. The ambient full 1728-link pressure is still unpaid; cold source replay byte-identical.
 
 - B08: [actual signed endpoint chart-deletion uncertainty](b08-native-full-endpoint-deletion-uncertainties/README.md) bounds deletions even with the other original history unrestricted via global physical action and all six marked moments. Critical <2^-86, expanded selected charts <2^-68, in unchanged global Z normalization. A signed complement margin exceeding these bounds is not yet available.
+
+- C16: [actual jointly released marked xB/j boundary](c16-native-b130-marked-boundary-xj/README.md) explicitly varies the two source endpoints with xB, keeps seven marks and the original six-moment denominator, J<=-.6268736 in the named coupled caps. Not the whole right support.
