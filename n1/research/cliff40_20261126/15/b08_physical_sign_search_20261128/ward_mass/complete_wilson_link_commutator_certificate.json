@@ -1,0 +1,91 @@
+{
+  "assertions_by_group": {
+    "all_magnetic_polynomial_products": 278,
+    "complete_thermal_pair_time_price": 147,
+    "dirichlet_and_quarter_power_constants": 44,
+    "exact_bessel_recurrence_coefficients": 1225,
+    "pinned_original_sources": 3,
+    "unbounded_operator_vector_accounting": 67,
+    "whole_haar_coefficient_maps": 13512
+  },
+  "checker_sha256": "e17d64cb67c171cdf31f1b1a3cdd2c419a4baf830d3c0ec0fa5eadf047b28ae7",
+  "group_count": 7,
+  "internal_assertions": 15276,
+  "proof_sha256": "3e4cc8c6cb978c4a16ed6932e791a62bb978cec35671c2f3a33e54c5e16dcc6b",
+  "results": {
+    "all_magnetic_polynomial_products": {
+      "complete_matrix_product_identities": 220,
+      "entire_output_labels": [
+        0,
+        5
+      ],
+      "every_left_and_right_magnetic_index": true,
+      "input_labels": [
+        0,
+        4
+      ],
+      "physical_representation_cutoff": false
+    },
+    "complete_thermal_pair_time_price": {
+      "both_thermal_images_retained": true,
+      "epsilon_range": [
+        0,
+        1
+      ],
+      "fractional_time_is_exact_transfer_functional_calculus": true,
+      "no_signal_floor_or_endpoint_sign_inferred": true,
+      "outward_price": "c2(t-epsilon)<=c2(t)-2*epsilon*centered_difference(c2)(t)",
+      "physical_time": "t=N/3, N>=36"
+    },
+    "dirichlet_and_quarter_power_constants": {
+      "beta_minimum_for_quarter_sandwich": 4,
+      "dirichlet_constant": 4,
+      "no_K_fraction_identified_with_full_T_fraction": true,
+      "quarter_sandwich_constant": 12,
+      "retained_kinetic_normalization": "norm(K)^(1/2)"
+    },
+    "exact_bessel_recurrence_coefficients": {
+      "formal_beta_powers": [
+        0,
+        48
+      ],
+      "infinite_series_and_strict_inequalities_proved_analytically": true,
+      "orders": [
+        0,
+        24
+      ]
+    },
+    "pinned_original_sources": {
+      "blobs": {
+        "full_physical_chi_faithfulness.md": "ee95a1b141c71ea87b3517a13e53c56088ebb60c",
+        "polynomial_full_current_response.md": "30eacc3a0a63b289689f6081e673376358205ea8",
+        "strict_physical_wronskian.md": "34f54280596bfc1cf3ee0f00cae5a18413ee9939"
+      },
+      "ref": "db0a458c9ade46752a5707064ee9f1e0166d0bdb"
+    },
+    "unbounded_operator_vector_accounting": {
+      "all_image_coefficients_included": true,
+      "complete_test_vector_labels": [
+        0,
+        12
+      ],
+      "no_physical_current_or_physical_law_replaced": true
+    },
+    "whole_haar_coefficient_maps": {
+      "both_complete_branches_retained": true,
+      "branch_contraction_from_positive_complement": true,
+      "full_input_coefficients_including_auxiliary_color": 110,
+      "full_output_coefficient_space": 182,
+      "isometry_with_entire_image": true
+    }
+  },
+  "scope": {
+    "actual_tuned_mass_constructed": false,
+    "finite_checks_only": true,
+    "full_original_N36_integral_evaluated": false,
+    "original_integrated_numerator_sign_proved": false,
+    "original_model_analytic_inequalities": "complete_wilson_link_commutator.md",
+    "score_credit": "0"
+  },
+  "status": "passed"
+}

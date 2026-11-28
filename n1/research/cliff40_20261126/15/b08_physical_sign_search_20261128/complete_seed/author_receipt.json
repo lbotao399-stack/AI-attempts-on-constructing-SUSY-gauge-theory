@@ -1,0 +1,24 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, coordinating agent /root",
+  "human_operator": "Li Botao",
+  "input_commit": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+  "runtime": {
+    "python": "3.12.14",
+    "numpy": "2.3.5"
+  },
+  "commands_executed": [
+    "python -I -B complete_seed/verify_full_rational_covariance.py --mass-sign 1 --precision 128 --cache-directory /workspace/scratch/453a03029434/physical_seed_cache --output complete_seed/full_rational_covariance_positive.json",
+    "python -I -B complete_seed/verify_full_rational_covariance.py --mass-sign -1 --precision 128 --cache-directory /workspace/scratch/453a03029434/physical_seed_cache --output complete_seed/full_rational_covariance_negative.json",
+    "python -B complete_seed/verify_full_rational_cubic_seed.py --mass-sign 1 --cache-directory /workspace/scratch/453a03029434/physical_seed_cache --output complete_seed/full_rational_original_cubic_seed_positive.json",
+    "python -B complete_seed/verify_full_rational_cubic_seed.py --mass-sign -1 --cache-directory /workspace/scratch/453a03029434/physical_seed_cache --output complete_seed/full_rational_original_cubic_seed_negative.json"
+  ],
+  "result": "Both complete original flat-field numerator and determinant fourth-generator jets have certified strictly positive real intervals.",
+  "full_rational_inverse_residual_positions": 3359232,
+  "full_triple_product_spatial_summands_per_endpoint": 703619136,
+  "post_run_guard_edits": "Pinned table hash, mass/precision domain, positive lower-bound assertions, strict outward-dyadic handling. Arithmetic loop unchanged. All six saved enclosures rechecked under amended guards; distinct reviewer also checked exact-dyadic boundary behavior.",
+  "reproducible_witness_cache": "Intermediate only; every scientific run recomputes the complete exact residual. Candidate generation by floating FFT is not a certificate.",
+  "physical_integral_computed": false,
+  "actual_mass_constructed": false,
+  "score_credit": 0,
+  "failed_approach": "The actual original flat-generator seed has positive numerator jets at both cap endpoints. These local derivative signs do not provide the paired gauge-integrated signs. The remaining canonical-density/kinetic-score marks have no proved relative physical bound."
+}

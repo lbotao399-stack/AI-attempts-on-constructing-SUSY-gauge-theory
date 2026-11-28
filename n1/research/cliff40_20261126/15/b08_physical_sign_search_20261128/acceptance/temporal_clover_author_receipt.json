@@ -1,0 +1,49 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/acceptance_audit",
+  "date": "2026-11-28",
+  "distinct_imported_calculations": {
+    "root": [
+      "Independent contribution of the complete quadratic link-product identity."
+    ],
+    "ward_mass": [
+      "Full Bessel proof, all-channel kinetic bounds and thermal time-loss inequality.",
+      "One-bond scalar/vector decomposition.",
+      "Entire color-trace reduction, faithfully combined in equation(26)."
+    ]
+  },
+  "distinct_reviews": {
+    "coordinator_analytic_review.json": {
+      "bytes": 3416,
+      "sha256": "0f2945d5f17a068c23366664c1324c25b19c9648c98356e256b08e7bb29cec1b"
+    },
+    "ward_mass/temporal_clover_independent_analytic_review.json": {
+      "bytes": 2879,
+      "sha256": "7d9294f1be55bcb26b61ebf8d3c72c7004244bcb12b35f975b1e8f007363e004"
+    }
+  },
+  "finite_exact_checks_claimed_for_this_authored_proof": 0,
+  "human_operator": "Li Botao",
+  "input_commit": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+  "input_tree": "6da8e88c63de96d5ff8edd83dca3d97cabe8bf13",
+  "new_authored_calculations": [
+    "Complete scalar-density composition cancellation in the normalized temporal source, with original coherent orders retained.",
+    "Full link-kernel derivative conversion and canonical transfer composition.",
+    "Full original source-bearing link-product identity, independently supplied also by the coordinator.",
+    "Congruence placement of the complete Dirichlet supplier and exact same-period thermal trace.",
+    "Complete relative conjugated-difference branches and the sharper absolute form bound2*sqrt(1+4Casimir)/beta."
+  ],
+  "original_endpoint_sign_or_tuned_mass_proved": false,
+  "original_physical_gauge_integral_evaluated": false,
+  "proof": {
+    "bytes": 18900,
+    "path": "acceptance/complete_temporal_clover_commutator.md",
+    "sha256": "4b61ddcd7a98ea43388e5ecac9d01a8d222108b1f224cfbb23d4297bdfc45fb9"
+  },
+  "relative_current_smallness_proved": false,
+  "review_scope": "Separate analytic reviews accept bounded original-operator claims. Imported pieces are reviewed by agents distinct from their respective authors.",
+  "score_credit": "0",
+  "source_git_blobs": {
+    "inputs/polynomial_full_current_response.md": "30eacc3a0a63b289689f6081e673376358205ea8",
+    "inputs/temporal_clover_sources.md": "3b7dba0c5327349111559c0e0d488c220c8fbc9e"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, agent /root/integrated_tuning; distinct from the rational-enclosure author",
+  "exact_bare_mass": "1/2592",
+  "root_certificate_sha256": "fa2992f377ef14720fe336147bb05e3530e0d2099d64111ec7eb2d54ad73cfc3",
+  "root_rational_seed_checker_sha256": "95f05fe3070509a189564d9b3acb44ae034b7a5e8f6778bb82c3b57536a6cebe",
+  "source_table_sha256": "723cdb93be6b3ddea8bb721e01a29a4c8c6d47b7f8812890e81afcf861ad4c5b",
+  "independent_spatial_sum_consistency_modulus": 2147483647,
+  "full_original_spatial_sites_per_time": 46656,
+  "complete_original_Clifford_product_terms": 5027,
+  "times": {
+    "11": {
+      "independently_recomputed_spatial_sum_residues": [
+        1245652019,
+        1615867459,
+        1930865303,
+        1258270944
+      ],
+      "exact_error_totals_match": true,
+      "exact_rational_enclosures_match": true
+    },
+    "12": {
+      "independently_recomputed_spatial_sum_residues": [
+        413139433,
+        950385857,
+        1771877259,
+        1595437807
+      ],
+      "exact_error_totals_match": true,
+      "exact_rational_enclosures_match": true
+    },
+    "13": {
+      "independently_recomputed_spatial_sum_residues": [
+        378147158,
+        909100830,
+        187846907,
+        647604690
+      ],
+      "exact_error_totals_match": true,
+      "exact_rational_enclosures_match": true
+    }
+  },
+  "all_exact_interval_propagation_recomputed": true,
+  "all_original_normalization_factors_recomputed": true,
+  "strict_outward_dyadic_inequalities_verified": true,
+  "large_integer_spatial_sum_review_scope": "All stored sums independently checked modulo the separate prime2147483647; this is a consistency check, not an equality proof for arbitrary large integers.",
+  "physical_gauge_integral_evaluated": false,
+  "all_passed": true,
+  "root_real_generator_proof_sha256": "2f3de4c67e1fcf026d8e2053dfc76beba67b0951ed53d5222b4901790cd6c186",
+  "final_code_patch_review": {
+    "guard_changes_checked": true,
+    "mass_and_precision_guards_checked": true,
+    "frozen_table_hash_guard_checked": true,
+    "positive_lower_endpoint_guards_checked": true,
+    "strict_dyadic_rounding_edge_case_checked": true,
+    "all_existing_dyadic_enclosures_unchanged": true,
+    "large_integer_arithmetic_algorithm_unchanged": true,
+    "complete_large_integer_sums_not_rerun_for_guard_only_patch": true
+  },
+  "proof_numeric_claims_checked": {
+    "complete_summands_per_mass": 703619136,
+    "exact_scalar_residual_denominator_checked": true,
+    "exact_inverse_coefficient_denominator_checked": true,
+    "both_inverse_errors_strictly_below_2_to_minus_108": true,
+    "error_numerator_exactly_nine_times_residual_maximum": true,
+    "physical_gauge_integral_sign_not_inferred": true
+  },
+  "final_prose_scope_review": {
+    "source_kind_pair_counts_approved": {
+      "chi_chi": 2304,
+      "T0_chi": 1152
+    },
+    "minus_two_tau_cancellation_approved": "The products cancel at identical flat derivative values and after the two independent full gauge integrations; no pointwise cancellation is asserted for arbitrary unequal histories.",
+    "equations_and_arithmetic_unchanged": true,
+    "arithmetic_rerun_required": false,
+    "final_proof_frozen": true
+  }
+}

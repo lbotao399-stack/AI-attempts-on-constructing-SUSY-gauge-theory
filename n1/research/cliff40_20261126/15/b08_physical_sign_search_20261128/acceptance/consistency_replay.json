@@ -1,0 +1,53 @@
+{
+  "input_commit": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+  "local_source_root": "/workspace/scratch/a15222d884fb/audit40p50_current",
+  "commands": [
+    "python -I -B coordination/manage.py check",
+    "python -I -B n1/milestones/manage.py check",
+    "python -I -B -m unittest discover -s coordination -p 'test_*.py'",
+    "python -I -B -m unittest discover -s n1/milestones -p 'test_tuning_refinement_scoring.py'"
+  ],
+  "results": [
+    {
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "c2ca28",
+        "wall_time_seconds": 0.000031596,
+        "exit_code": 0,
+        "original_token_count": 29,
+        "output": "Coordination check passed: 19 tasks, 22 PR snapshots, pinned assessment intact. No scientific proof certification.\n"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "f92c23",
+        "wall_time_seconds": 0.002648188,
+        "exit_code": 0,
+        "original_token_count": 86,
+        "output": "{\"valid\": true, \"milestones\": 75, \"total_points\": 100, \"route_scores\": {\"native_original\": 25, \"native_corners\": 26, \"wilson_majorana\": 40.42}, \"main_only_route_scores\": {\"native_original\": 20, \"native_corners\": 21, \"wilson_majorana\": 0}, \"headline\": 40.42, \"cross_route_coverage\": 40.42, \"atomic_gates\": 85, \"assessment_state\": \"reviewed\"}\n"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "25e97c",
+        "wall_time_seconds": 0.019066417,
+        "exit_code": 0,
+        "original_token_count": 30,
+        "output": "..................\n----------------------------------------------------------------------\nRan 18 tests in 0.031s\n\nOK\n"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "8cd76b",
+        "wall_time_seconds": 0.69642586,
+        "exit_code": 0,
+        "original_token_count": 27,
+        "output": ".......\n----------------------------------------------------------------------\nRan 7 tests in 0.704s\n\nOK\n"
+      }
+    }
+  ],
+  "scope": "Repository accounting and provenance only;42 relevant local files match the exact declared current input blobs;partial mirror, no scientific proof certification."
+}

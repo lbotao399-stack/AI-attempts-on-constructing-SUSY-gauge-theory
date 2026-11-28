@@ -1,0 +1,97 @@
+{
+  "task_input_commit": "f3692cd2fc578b86139bd51bf7a3cdeee04b4c5c",
+  "inherited_scientific_input_commit": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+  "field": "U_(x,0)=I2 and U_(x,i)=(-1)^x0 I2 for all i=1,2,3; chosen independently in both histories",
+  "N": 36,
+  "mass": "1/2592",
+  "modulus": 100000081,
+  "complete_free_covariance_evidence": {
+    "modulus": 100000081,
+    "certified_prime": true,
+    "primitive_generator": 17,
+    "all_thermal_fourier_labels": 1679616,
+    "full_original_fermion_coordinates": 20155392,
+    "free_inverse_Clifford_residuals_checked": 18475776,
+    "exact_original_bare_mass": "1/2592",
+    "discarded_fourier_labels": 0
+  },
+  "complete_source_accounting": {
+    "complete_source_edge_pairs": 2304,
+    "six_crossing_permutations_per_pair": 6,
+    "raw_nonzero_scalar_terms": 774816,
+    "translation_collected_terms": 101783,
+    "spin_tables": 1296,
+    "additional_T0_chi_source_kind_pairs": 1152,
+    "collected_scalar_products": 5027,
+    "exact_odd_orbits_vanishing": 0
+  },
+  "complete_spatial_sink_sites": 46656,
+  "source_change": "Every electric clover incidence reverses; every magnetic incidence and every original adjoint Wilson derivative remains unchanged.",
+  "cubic_correlations_mod_prime": {
+    "11": {
+      "chi_readouts": [
+        43758187,
+        10650771
+      ],
+      "T0_readouts": [
+        90911404,
+        54303200
+      ]
+    },
+    "12": {
+      "chi_readouts": [
+        25162095,
+        17106708
+      ],
+      "T0_readouts": [
+        49696184,
+        22786409
+      ]
+    },
+    "13": {
+      "chi_readouts": [
+        2272924,
+        50032370
+      ],
+      "T0_readouts": [
+        53638600,
+        76770515
+      ]
+    }
+  },
+  "second_generator_jets_divided_by_original_Pfaffian_mod_prime": {
+    "c": [
+      50324190,
+      34213416
+    ],
+    "s": [
+      13927126,
+      13580188
+    ],
+    "tau": [
+      62727277,
+      22467315
+    ]
+  },
+  "fourth_generator_numerator_jet_divided_by_Pfaffian_squared_mod_prime": 5747037,
+  "fourth_generator_determinant_jet_divided_by_Pfaffian_squared_mod_prime": 72965639,
+  "identity_field_fourth_numerator_mod_prime": 3436138,
+  "balanced_minus_identity_fourth_numerator_mod_prime": 2310899,
+  "concurrent_plaquette_correction_generator_at_either_pair": 120932352,
+  "balanced_complete_source_table_digest": "a125ff1028b3bf6b9f13b9f357e028e81cd3a133b0aa247a954304e8f8af9b61",
+  "primary_file_hashes_unchanged": {
+    "verify_original_flat_generator_jets.py": "8060614d23e585ec3a398e932883ef2e9fab785cee8486e371c43f5a7b0cf8e9",
+    "verify_complete_thermal_cubic_covariance.py": "5244f1db8b1210dd784103ece51c229d07135ce628d53dee64e4fe9aeb268b51",
+    "verify_original_spatial_cubic_seed.py": "e9a0884b78c917da4cd19d789472903d51040a429c496a27c41b9fefb5dbc5be",
+    "complete_original_spatial_cubic_product_table.json": "723cdb93be6b3ddea8bb721e01a29a4c8c6d47b7f8812890e81afcf861ad4c5b",
+    "original_flat_generator_jets.md": "a3ba41a839c95667034510c36bd1629eb8e509f2ccf9b86e4bce510d6e1551f4"
+  },
+  "original_numerator_generator_value_nonzero_over_Q": true,
+  "real_sign_of_that_value_computed": false,
+  "square_scaled_source_correction_strictly_positive_at_balanced_pair": true,
+  "outside_concurrent_action_readout_ideal_correction_class": true,
+  "all_field_positivity_established": false,
+  "physical_gauge_integral_evaluated": false,
+  "score_credit": 0,
+  "all_passed": true
+}

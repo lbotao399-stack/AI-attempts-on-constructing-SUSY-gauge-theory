@@ -1,0 +1,239 @@
+{
+  "actual_replays": [
+    {
+      "command": "python -I -B ../ward_mass/verify_complete_wilson_link_commutator.py --check",
+      "groups": 7,
+      "internal_assertions": 15276,
+      "note": "The script ignores --check and rewrote its deterministic certificate with unchanged SHA-256; disclosed promptly."
+    },
+    {
+      "all_four_spinor_outputs": true,
+      "all_six_Wick_pairings": true,
+      "all_spatial_sinks": 27,
+      "author_files_unchanged": true,
+      "command": "python -I -B verify_cubic_product_table_independently.py",
+      "full_fermion_coordinates": 972,
+      "scope": "Complete N3 source-table consistency only; no separated-generator claim at N3.",
+      "source_kind_pairs": 3456
+    },
+    {
+      "author_files_unchanged": true,
+      "color_groups": 3,
+      "color_internal_assertions": 195,
+      "command": "python -I -B replay_color_and_interval_review.py",
+      "complete_readout_intervals": 24,
+      "large_integer_sums_and_slice_error_totals_recomputed_here": false,
+      "strict_dyadic_intervals": 6
+    }
+  ],
+  "all_declared_replays_passed": true,
+  "authored_temporal_clover_proof_not_self_certified": {
+    "bytes": 18900,
+    "distinct_reviews": {
+      "coordinator_analytic_review.json": {
+        "bytes": 3416,
+        "sha256": "0f2945d5f17a068c23366664c1324c25b19c9648c98356e256b08e7bb29cec1b"
+      },
+      "ward_mass/temporal_clover_independent_analytic_review.json": {
+        "bytes": 2879,
+        "sha256": "7d9294f1be55bcb26b61ebf8d3c72c7004244bcb12b35f975b1e8f007363e004"
+      }
+    },
+    "path": "acceptance/complete_temporal_clover_commutator.md",
+    "sha256": "4b61ddcd7a98ea43388e5ecac9d01a8d222108b1f224cfbb23d4297bdfc45fb9"
+  },
+  "authorship_disclosure": "This reviewer authored the temporal-clover proof and co-developed its link/Dirichlet strategy; that proof is accepted only through the distinct pinned reviews. This reviewer independently reviewed the other authors calculations as detailed in the review notes.",
+  "date": "2026-11-28",
+  "decision": "Accept the stated bounded scientific claims; no original integrated endpoint sign or tuned residual is proved; no B08.3 leaf is awarded.",
+  "human_operator": "Li Botao",
+  "independently_reviewed_scientific_files": {
+    "complete_seed/certified_complete_real_generator_derivatives.md": {
+      "bytes": 14228,
+      "sha256": "2f3de4c67e1fcf026d8e2053dfc76beba67b0951ed53d5222b4901790cd6c186"
+    },
+    "complete_seed/full_rational_covariance_negative.json": {
+      "bytes": 1360,
+      "sha256": "5c2556ff196a1dfdf778698fb446440a3d99cd127864f19c1e36d2db09d0bd0a"
+    },
+    "complete_seed/full_rational_covariance_positive.json": {
+      "bytes": 1359,
+      "sha256": "d8f1fbd01432ce2eeeef07a9536ff68678a3aed608713de9e6587d75fdc7259f"
+    },
+    "complete_seed/full_rational_original_cubic_seed_negative.json": {
+      "bytes": 19004,
+      "sha256": "19dcd40e2ff26b162187ce848cc64d33bc8906a014834bf0931c8dcb19ebeaa2"
+    },
+    "complete_seed/full_rational_original_cubic_seed_positive.json": {
+      "bytes": 19035,
+      "sha256": "fa2992f377ef14720fe336147bb05e3530e0d2099d64111ec7eb2d54ad73cfc3"
+    },
+    "complete_seed/verify_full_rational_covariance.py": {
+      "bytes": 7675,
+      "sha256": "472c13651f746d340b78a8662ac145e8f5406f34c1212973516a28e970327438"
+    },
+    "complete_seed/verify_full_rational_cubic_seed.py": {
+      "bytes": 10006,
+      "sha256": "95f05fe3070509a189564d9b3acb44ae034b7a5e8f6778bb82c3b57536a6cebe"
+    },
+    "integrated_tuning/complete_original_spatial_cubic_product_table.json": {
+      "bytes": 1957933,
+      "sha256": "723cdb93be6b3ddea8bb721e01a29a4c8c6d47b7f8812890e81afcf861ad4c5b"
+    },
+    "integrated_tuning/complete_thermal_cubic_covariance_negative.json": {
+      "bytes": 1024,
+      "sha256": "ca0b6d44898b43b03ee057e1cbefe0af755d8ef2bc9e1b839b66fb149e522c86"
+    },
+    "integrated_tuning/complete_thermal_cubic_covariance_positive.json": {
+      "bytes": 1023,
+      "sha256": "a02dac62b94a15ea6d6baa8bedd6ea4d6d68d3f8396cefb394dfdd2681f56ad3"
+    },
+    "integrated_tuning/independent_rational_seed_negative_review.json": {
+      "bytes": 3225,
+      "sha256": "7986fbf75da4c5ca794998be417c1cbedc8e5ff39268b7822cdc6b9fe776ccac"
+    },
+    "integrated_tuning/independent_rational_seed_positive_review.json": {
+      "bytes": 3225,
+      "sha256": "a2fb463a01ac9595011c7c6fe49a834fa0e0a7825962bf87b1e442b5e17ec149"
+    },
+    "integrated_tuning/original_flat_generator_jet_checks.json": {
+      "bytes": 2915,
+      "sha256": "898922f12709d315fe394a7ac43036dfe96141a4eb6c58a3bef8ec6e1392486d"
+    },
+    "integrated_tuning/original_flat_generator_jets.md": {
+      "bytes": 16052,
+      "sha256": "a3ba41a839c95667034510c36bd1629eb8e509f2ccf9b86e4bce510d6e1551f4"
+    },
+    "integrated_tuning/original_spatial_cubic_seed_negative.json": {
+      "bytes": 2178,
+      "sha256": "bfff245ac26f35cb76601fc9834b037807f8c14e3a2003a3c3d9770f21edb7f6"
+    },
+    "integrated_tuning/original_spatial_cubic_seed_positive.json": {
+      "bytes": 2177,
+      "sha256": "7a057e2745d594bf67c7677a38fd76b7b50e6511f5c9cdf7d37e5e8c50c1cdd2"
+    },
+    "integrated_tuning/source_registry.json": {
+      "bytes": 1377,
+      "sha256": "cb939d286c08a66535326afdde860e607924e5a374aeb653ea0920d89941d484"
+    },
+    "integrated_tuning/verify_complete_thermal_cubic_covariance.py": {
+      "bytes": 9448,
+      "sha256": "5244f1db8b1210dd784103ece51c229d07135ce628d53dee64e4fe9aeb268b51"
+    },
+    "integrated_tuning/verify_original_flat_generator_jets.py": {
+      "bytes": 12694,
+      "sha256": "8060614d23e585ec3a398e932883ef2e9fab785cee8486e371c43f5a7b0cf8e9"
+    },
+    "integrated_tuning/verify_original_spatial_cubic_seed.py": {
+      "bytes": 16225,
+      "sha256": "e9a0884b78c917da4cd19d789472903d51040a429c496a27c41b9fefb5dbc5be"
+    },
+    "ward_mass/complete_color_traced_remainder.md": {
+      "bytes": 8183,
+      "sha256": "098d1a56b5ac393ca8fc06cbd39f0f4470455bb6b12938e21447f2d66dc606e4"
+    },
+    "ward_mass/complete_color_traced_remainder_certificate.json": {
+      "bytes": 1700,
+      "sha256": "329f63f98edb688e9e3209574f3a82f165d7f7788677ada651930b901fe0a9f7"
+    },
+    "ward_mass/complete_wilson_link_commutator.md": {
+      "bytes": 13791,
+      "sha256": "3e4cc8c6cb978c4a16ed6932e791a62bb978cec35671c2f3a33e54c5e16dcc6b"
+    },
+    "ward_mass/complete_wilson_link_commutator_certificate.json": {
+      "bytes": 3065,
+      "sha256": "24099449dd9a7b2db3442e03958086682208b58a8d06259c908b1cc79f487dd3"
+    },
+    "ward_mass/full_rational_covariance_review_replay.json": {
+      "bytes": 1421,
+      "sha256": "1776d77f57e59ceba9cb351fec7844e0ebf52d1dbbafadae7d9e64ab95bd36c9"
+    },
+    "ward_mass/source_registry.json": {
+      "bytes": 1451,
+      "sha256": "823a19a3a8a41a2802ef030bef5cc3dafe37c97ff0209aa663c9a6396c944708"
+    },
+    "ward_mass/verify_complete_color_traced_remainder.py": {
+      "bytes": 8449,
+      "sha256": "429be9cf2db93c6889a6c765f6b3171d8f2f4d8dab4e87412e915d9d72f49af0"
+    },
+    "ward_mass/verify_complete_wilson_link_commutator.py": {
+      "bytes": 13800,
+      "sha256": "e17d64cb67c171cdf31f1b1a3cdd2c419a4baf830d3c0ec0fa5eadf047b28ae7"
+    }
+  },
+  "input_commit": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+  "input_tree": "6da8e88c63de96d5ff8edd83dca3d97cabe8bf13",
+  "limitations": [
+    "No full interacting N36 gauge integral evaluated.",
+    "No original integrated endpoint numerator sign.",
+    "No actual original tuned mass or fixed-K0 residual sequence.",
+    "No current-weighted relative estimate from vacuum moments.",
+    "No score subdivision or weakened original acceptance.",
+    "Hosted publication validation has not been inferred from local consistency checks."
+  ],
+  "primary_local_algebra_totals": {
+    "internal_assertions": 15935,
+    "reviewer_replays_not_counted_again": true,
+    "scientific_groups": 15
+  },
+  "repository_consistency": {
+    "exact_current_blob_matches": 42,
+    "scope": "Declared partial mirror; accounting and provenance, not B08.3 proof.",
+    "tests": 25,
+    "validators": 2
+  },
+  "review_artifacts": {
+    "README.md": {
+      "bytes": 10285,
+      "sha256": "496e0d57a31afbbec2ae2077ea2f478e9a74ff43bcca0ecca87d4e75350fea93"
+    },
+    "acceptance/color_and_interval_review_replay.json": {
+      "bytes": 3559,
+      "sha256": "3131cb0f7b0f6b6955dafbe350ad5dd35dfecced311b6d0df20e5d3506b89183"
+    },
+    "acceptance/consistency_replay.json": {
+      "bytes": 2226,
+      "sha256": "5c2b1713ae70cc7dc9d3cf51bb6410b6507aa219f8b83a78fa7cca22b590f510"
+    },
+    "acceptance/consistency_source_pins.json": {
+      "bytes": 10118,
+      "sha256": "6f205fa1b7d1ee5c04ebd41c8d805f39fd6e09036f7061cd1bca804c5c46e561"
+    },
+    "acceptance/cubic_and_real_seed_independent_review.md": {
+      "bytes": 11284,
+      "sha256": "ec3d5b1f174d409d2f34d9cb4219dc8fd33a4a40377a827f3413480a24fdd5f6"
+    },
+    "acceptance/final_acceptance_audit.md": {
+      "bytes": 8271,
+      "sha256": "fdb9f50f434c53b02a6b598c28d20248ea03a07def29ae6f0221a6a07c57348e"
+    },
+    "acceptance/independent_small_period_cubic_replay.json": {
+      "bytes": 1833,
+      "sha256": "5c400492c8b3cb90fd8b9a018361783278f6d9f145ff11d3d0029a27e1a018ef"
+    },
+    "acceptance/kinetic_and_color_independent_review.md": {
+      "bytes": 7584,
+      "sha256": "37c5a874f8e16c916885a7db28e9fb0702b91af1f2f3f71e0f4c0b28934adf25"
+    },
+    "acceptance/live_scope_snapshot.json": {
+      "bytes": 10169,
+      "sha256": "b19d1ad3e16a252e61efcbe2549e5274a807f72fef54922ee633857e3ea9f72d"
+    },
+    "acceptance/replay_color_and_interval_review.py": {
+      "bytes": 7426,
+      "sha256": "f7141f476145b6c2c503ab34821c1b705c5061472e3161d6609805656098822f"
+    },
+    "acceptance/temporal_clover_author_receipt.json": {
+      "bytes": 2358,
+      "sha256": "0093496a9241d92e67c47db13d5b4f6711a5e96ea3650c3f310b055836edd037"
+    },
+    "acceptance/verify_cubic_product_table_independently.py": {
+      "bytes": 6513,
+      "sha256": "4567b1e3eb4f01623e1a1913223e9c4a5b9fccb9fb4de12e1e5cdd3b96f7635e"
+    }
+  },
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/acceptance_audit",
+  "score_after": "2021/50",
+  "score_before": "2021/50",
+  "score_increment": "0",
+  "target_reached": false
+}

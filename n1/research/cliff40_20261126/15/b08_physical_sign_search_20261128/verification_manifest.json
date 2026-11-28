@@ -1,0 +1,625 @@
+{
+  "human_operator": "Li Botao",
+  "actual_ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "coordinator": "/root",
+  "date": "2026-11-28",
+  "timezone": "America/Los_Angeles",
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "issue": 149,
+  "task": "cliff40-15",
+  "pull_request": 166,
+  "repository_prefix": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128",
+  "scientific_input_commit": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+  "scientific_input_tree": "6da8e88c63de96d5ff8edd83dca3d97cabe8bf13",
+  "publication_parent_commit": "f3692cd2fc578b86139bd51bf7a3cdeee04b4c5c",
+  "publication_base_tree": "7d5642d4f53426088881047563419bd075415484",
+  "author_and_review_map": [
+    {
+      "claim": "Original full-source generator and complete spatial table",
+      "author": "/root/integrated_tuning",
+      "independent_reviewers": [
+        "/root/acceptance_audit",
+        "/root"
+      ],
+      "review": "acceptance/cubic_and_real_seed_independent_review.md"
+    },
+    {
+      "claim": "Complete real rational covariance and original full spatial derivative signs",
+      "author": "/root",
+      "independent_reviewers": [
+        "/root/ward_mass",
+        "/root/integrated_tuning",
+        "/root/acceptance_audit"
+      ],
+      "review": "acceptance/cubic_and_real_seed_independent_review.md"
+    },
+    {
+      "claim": "Full kinetic and thermal inequalities",
+      "author": "/root/ward_mass",
+      "independent_reviewers": [
+        "/root/acceptance_audit",
+        "/root"
+      ],
+      "review": "acceptance/kinetic_and_color_independent_review.md"
+    },
+    {
+      "claim": "Original normalized temporal clover and link-product form",
+      "author": "/root/acceptance_audit",
+      "substantive_contributions_disclosed": [
+        "/root supplied quadratic link-product identity",
+        "/root/ward_mass supplied separately reviewed kinetic and color identities"
+      ],
+      "independent_reviewers": [
+        "/root/ward_mass",
+        "/root"
+      ],
+      "review": "ward_mass/temporal_clover_independent_analytic_review.json"
+    },
+    {
+      "claim": "Complete color-traced source remainder",
+      "author": "/root/ward_mass",
+      "independent_reviewers": [
+        "/root/acceptance_audit",
+        "/root"
+      ],
+      "review": "acceptance/kinetic_and_color_independent_review.md"
+    }
+  ],
+  "review_status": "Distinct internal AI analytic reviews accepted the bounded claims; no external human refereeing or formal theorem verification.",
+  "primary_local_exact_checks": [
+    {
+      "program": "integrated_tuning/verify_original_flat_generator_jets.py",
+      "groups": 5,
+      "internal_assertions": 464
+    },
+    {
+      "program": "ward_mass/verify_complete_wilson_link_commutator.py",
+      "groups": 7,
+      "internal_assertions": 15276
+    },
+    {
+      "program": "ward_mass/verify_complete_color_traced_remainder.py",
+      "groups": 3,
+      "internal_assertions": 195
+    }
+  ],
+  "primary_local_exact_group_count": 15,
+  "primary_local_internal_assertions": 15935,
+  "full_original_N36_computation": {
+    "signed_masses": [
+      "-1/2592",
+      "1/2592"
+    ],
+    "thermal_modes_per_mass": 1679616,
+    "original_fermion_coordinates": 20155392,
+    "complete_spatial_sites": 46656,
+    "Clifford_inverse_residual_entries_per_modular_mass": 18475776,
+    "rational_scalar_residual_sites_both_masses": 3359232,
+    "complete_grouped_products": 5027,
+    "spatial_triple_product_summands_per_mass": 703619136,
+    "normalized_fourth_numerator_jet_signs": [
+      "positive",
+      "positive"
+    ],
+    "normalized_fourth_determinant_jet_signs": [
+      "positive",
+      "positive"
+    ],
+    "ordered_integrated_physical_signs_inferred": false
+  },
+  "duplicate_replays_added_to_primary_group_count": false,
+  "consistency": {
+    "validators_passed": 2,
+    "coordination_tests_passed": 18,
+    "scoring_tests_passed": 7,
+    "source_blob_matches": 42,
+    "source_pins": "acceptance/consistency_source_pins.json",
+    "receipt": "acceptance/consistency_replay.json",
+    "scope": "Partial exact source mirror; accounting and provenance only.",
+    "same_canonical_source_blobs_at_concurrent_parent": true
+  },
+  "acceptance_audit": "acceptance/final_acceptance_audit.md",
+  "acceptance_receipt": "acceptance/independent_review_receipt.json",
+  "accepted_score": {
+    "numerator": 2021,
+    "denominator": 50
+  },
+  "score_decimal": "40.42",
+  "requested_threshold": "40.50",
+  "new_completion_credit": 0,
+  "original_N36_interacting_physical_integral_evaluated": false,
+  "actual_original_integrated_sign_certificate_produced": false,
+  "actual_tuned_mass_constructed": false,
+  "hosted_validation": "Not asserted by this prepublication manifest; inspect the actual published commit workflow separately.",
+  "publication_preservation": "All existing repository entries preserved except an append-only scientific entry in AGENT-DISCUSSION.md. No original acceptance, ledger, assessment, source or prior packet is changed.",
+  "manifest_scope": "Hashes of every deliverable except this manifest itself; intermediate rational witness caches and interpreter caches are excluded.",
+  "files": [
+    {
+      "path": "CONCURRENT_INTEGRATION.md",
+      "bytes": 5151,
+      "sha256": "b2e849c21eb92b258a12cfd99ec188a7185f62140fe1d1c8ddc6e40a11e2b538",
+      "git_blob": "2702f3d19e3ba65e5a5be9eca8ad449ed9619b95"
+    },
+    {
+      "path": "README.md",
+      "bytes": 10285,
+      "sha256": "496e0d57a31afbbec2ae2077ea2f478e9a74ff43bcca0ecca87d4e75350fea93",
+      "git_blob": "af3a4941a54bdf0889c869efc817cfca60de456c"
+    },
+    {
+      "path": "WORK_PACKET.md",
+      "bytes": 2542,
+      "sha256": "36bd0ed5ee9af44a8895b4939d35cabb0f820d446e29124480b4cb44623f7174",
+      "git_blob": "344f70fc23c7adb00f181f166a484307ac9e0bb6"
+    },
+    {
+      "path": "acceptance/color_and_interval_review_replay.json",
+      "bytes": 3559,
+      "sha256": "3131cb0f7b0f6b6955dafbe350ad5dd35dfecced311b6d0df20e5d3506b89183",
+      "git_blob": "fc85e1a94b20c9a97abb36c6978deff677ea8390"
+    },
+    {
+      "path": "acceptance/complete_temporal_clover_commutator.md",
+      "bytes": 18900,
+      "sha256": "4b61ddcd7a98ea43388e5ecac9d01a8d222108b1f224cfbb23d4297bdfc45fb9",
+      "git_blob": "09eee1a790650358b7e953f08e343f08bb44705a"
+    },
+    {
+      "path": "acceptance/concurrent_synthesis_independent_review.json",
+      "bytes": 8694,
+      "sha256": "486b1036c62a008be8574ff2f1cc78acdaef4e21fe8e8e4c4ff6b7e599ed6790",
+      "git_blob": "9056f92fa90cee954146c86a91b1fcaf84d4c327"
+    },
+    {
+      "path": "acceptance/concurrent_update_addendum.md",
+      "bytes": 4396,
+      "sha256": "f3974a2b187cb12a2db1e5ae08d8eb9ff3146925ee7b12aaafff30173521a96a",
+      "git_blob": "166e3ab659cb279c2aa83be126cb648ed817d313"
+    },
+    {
+      "path": "acceptance/concurrent_update_review_receipt.json",
+      "bytes": 17623,
+      "sha256": "43d1d66d7af9bf96b65dd685e0eff6c0144dc47b5730924146c174f7cd8fdf05",
+      "git_blob": "bcbb66af3f8f1d38db653ba3986b8326d4de9d62"
+    },
+    {
+      "path": "acceptance/consistency_replay.json",
+      "bytes": 2226,
+      "sha256": "5c2b1713ae70cc7dc9d3cf51bb6410b6507aa219f8b83a78fa7cca22b590f510",
+      "git_blob": "2fef14f43a1df97a5af0cc3a001f9637388a7bc2"
+    },
+    {
+      "path": "acceptance/consistency_source_pins.json",
+      "bytes": 10118,
+      "sha256": "6f205fa1b7d1ee5c04ebd41c8d805f39fd6e09036f7061cd1bca804c5c46e561",
+      "git_blob": "cd85705cd2c5e6b551a9781efe8a3f320d689f1e"
+    },
+    {
+      "path": "acceptance/cubic_and_real_seed_independent_review.md",
+      "bytes": 11284,
+      "sha256": "ec3d5b1f174d409d2f34d9cb4219dc8fd33a4a40377a827f3413480a24fdd5f6",
+      "git_blob": "e315da838ba5f5a30a94fd69f55d47330fe80cb1"
+    },
+    {
+      "path": "acceptance/final_acceptance_audit.md",
+      "bytes": 8271,
+      "sha256": "fdb9f50f434c53b02a6b598c28d20248ea03a07def29ae6f0221a6a07c57348e",
+      "git_blob": "2d41e125e4f086542780e0e70dc083738ae0eb32"
+    },
+    {
+      "path": "acceptance/independent_review_receipt.json",
+      "bytes": 10241,
+      "sha256": "0672ecaf57a4026b94cf8a5febfb40fc6ff094bad0143339880432dc6fe02a10",
+      "git_blob": "b7bc7e7f5f976dea4188beedd4ddf86b8527aff4"
+    },
+    {
+      "path": "acceptance/independent_small_period_cubic_replay.json",
+      "bytes": 1833,
+      "sha256": "5c400492c8b3cb90fd8b9a018361783278f6d9f145ff11d3d0029a27e1a018ef",
+      "git_blob": "e1eb54cf95c2feac06e71cd85f91eff018d46447"
+    },
+    {
+      "path": "acceptance/inputs/polynomial_full_current_response.md",
+      "bytes": 25730,
+      "sha256": "acd1864c37695048a1fb5bde78cb8810b98f31a8a1c46aa3d080da81a05feb60",
+      "git_blob": "30eacc3a0a63b289689f6081e673376358205ea8"
+    },
+    {
+      "path": "acceptance/inputs/temporal_clover_sources.md",
+      "bytes": 33346,
+      "sha256": "d1f5754830c44d2dc03b129f874c2871f2040cc3f09d27835c090d4334e1b32c",
+      "git_blob": "3b7dba0c5327349111559c0e0d488c220c8fbc9e"
+    },
+    {
+      "path": "acceptance/kinetic_and_color_independent_review.md",
+      "bytes": 7584,
+      "sha256": "37c5a874f8e16c916885a7db28e9fb0702b91af1f2f3f71e0f4c0b28934adf25",
+      "git_blob": "192ea8ceb51a2d2e174f4950ad6f7a62d9844133"
+    },
+    {
+      "path": "acceptance/live_scope_snapshot.json",
+      "bytes": 10169,
+      "sha256": "b19d1ad3e16a252e61efcbe2549e5274a807f72fef54922ee633857e3ea9f72d",
+      "git_blob": "1fda8e04b208b0d1e9be16e72504421ec22fcf8c"
+    },
+    {
+      "path": "acceptance/original_target_and_physical_strategies.md",
+      "bytes": 12619,
+      "sha256": "5b318f33dfc5e42364d7fccdfd7f895a861ca05e0a313e9b1b1e3ff1a9ff83dd",
+      "git_blob": "c0afd95f153a35b007d3d263bcfe045689c5301d"
+    },
+    {
+      "path": "acceptance/replay_color_and_interval_review.py",
+      "bytes": 7426,
+      "sha256": "f7141f476145b6c2c503ab34821c1b705c5061472e3161d6609805656098822f",
+      "git_blob": "e1bcfdc338b70371feaea28df39c020b4a59e676"
+    },
+    {
+      "path": "acceptance/temporal_clover_author_receipt.json",
+      "bytes": 2358,
+      "sha256": "0093496a9241d92e67c47db13d5b4f6711a5e96ea3650c3f310b055836edd037",
+      "git_blob": "87b801680a0403baf40104e2ff85fa4923c71967"
+    },
+    {
+      "path": "acceptance/verify_cubic_product_table_independently.py",
+      "bytes": 6513,
+      "sha256": "4567b1e3eb4f01623e1a1913223e9c4a5b9fccb9fb4de12e1e5cdd3b96f7635e",
+      "git_blob": "16dbd7c8ff047529d4d4c89f56d51b7bf03a1e3f"
+    },
+    {
+      "path": "complete_seed/author_receipt.json",
+      "bytes": 2270,
+      "sha256": "c7b006dbcdd7154a5d5a9950eb07c835f014dcef20115a7fe0a72097318f4c29",
+      "git_blob": "39f85efc4cc085eea330e14d24a0e18dd4040a1b"
+    },
+    {
+      "path": "complete_seed/certified_complete_real_generator_derivatives.md",
+      "bytes": 14228,
+      "sha256": "2f3de4c67e1fcf026d8e2053dfc76beba67b0951ed53d5222b4901790cd6c186",
+      "git_blob": "6d132c4d445ded4b98b31e1e4844908c94ff81b9"
+    },
+    {
+      "path": "complete_seed/full_rational_covariance_negative.json",
+      "bytes": 1360,
+      "sha256": "5c2556ff196a1dfdf778698fb446440a3d99cd127864f19c1e36d2db09d0bd0a",
+      "git_blob": "d0487f488160dfe75b65906266a14ac73a9bc231"
+    },
+    {
+      "path": "complete_seed/full_rational_covariance_positive.json",
+      "bytes": 1359,
+      "sha256": "d8f1fbd01432ce2eeeef07a9536ff68678a3aed608713de9e6587d75fdc7259f",
+      "git_blob": "a997f67ee6906079980f08a1395b5915208ca283"
+    },
+    {
+      "path": "complete_seed/full_rational_original_cubic_seed_negative.json",
+      "bytes": 19004,
+      "sha256": "19dcd40e2ff26b162187ce848cc64d33bc8906a014834bf0931c8dcb19ebeaa2",
+      "git_blob": "b18f6d29ec33d521ac7a715592ea70f13e167727"
+    },
+    {
+      "path": "complete_seed/full_rational_original_cubic_seed_positive.json",
+      "bytes": 19035,
+      "sha256": "fa2992f377ef14720fe336147bb05e3530e0d2099d64111ec7eb2d54ad73cfc3",
+      "git_blob": "49347478263b8c18e5c470326cfd9c5afc8cb5ec"
+    },
+    {
+      "path": "complete_seed/verify_full_rational_covariance.py",
+      "bytes": 7675,
+      "sha256": "472c13651f746d340b78a8662ac145e8f5406f34c1212973516a28e970327438",
+      "git_blob": "cbf46f40ecbfe9ef0979d9d118a9e8adb92a2f5e"
+    },
+    {
+      "path": "complete_seed/verify_full_rational_cubic_seed.py",
+      "bytes": 10006,
+      "sha256": "95f05fe3070509a189564d9b3acb44ae034b7a5e8f6778bb82c3b57536a6cebe",
+      "git_blob": "c9f3cfc65a0ac080cac02fc9a6de3e7fd9b5553c"
+    },
+    {
+      "path": "coordinator_analytic_review.json",
+      "bytes": 3416,
+      "sha256": "0f2945d5f17a068c23366664c1324c25b19c9648c98356e256b08e7bb29cec1b",
+      "git_blob": "fc40780d3a5a27fe96e2a2270fe3e550c2f12ed5"
+    },
+    {
+      "path": "coordinator_concurrent_review.json",
+      "bytes": 4168,
+      "sha256": "3179f5c86ca8adb2fcd6690029fc79e1fa927a32eac9422b13275eb5126b2bc8",
+      "git_blob": "08c0816e4ab012a9d07ea8be16fa5912bb23c8cb"
+    },
+    {
+      "path": "integrated_tuning/README.md",
+      "bytes": 3932,
+      "sha256": "1170b031c0a5ed3d06e292dbd131a4291d514ac9436422d4d12487b17c2c43f7",
+      "git_blob": "1150f91015df099d4499ff55ae3ab36679ca6cbc"
+    },
+    {
+      "path": "integrated_tuning/author_receipt.json",
+      "bytes": 7374,
+      "sha256": "8fa9f9ad5e6af66f63260ef4da3544e21bb06c558f77cbb0042470e4216bf55b",
+      "git_blob": "d634d1872bebd281318a0dfe277553eff093bf2e"
+    },
+    {
+      "path": "integrated_tuning/complete_original_spatial_cubic_product_table.json",
+      "bytes": 1957933,
+      "sha256": "723cdb93be6b3ddea8bb721e01a29a4c8c6d47b7f8812890e81afcf861ad4c5b",
+      "git_blob": "944efc053d2e0b28d258a3ec1947e7d7e93055fe"
+    },
+    {
+      "path": "integrated_tuning/complete_thermal_cubic_covariance_negative.json",
+      "bytes": 1024,
+      "sha256": "ca0b6d44898b43b03ee057e1cbefe0af755d8ef2bc9e1b839b66fb149e522c86",
+      "git_blob": "f1f3b0aff34b031a51c9a3f9526b06c20f091eeb"
+    },
+    {
+      "path": "integrated_tuning/complete_thermal_cubic_covariance_positive.json",
+      "bytes": 1023,
+      "sha256": "a02dac62b94a15ea6d6baa8bedd6ea4d6d68d3f8396cefb394dfdd2681f56ad3",
+      "git_blob": "bbf5e2325320809fddaa506c500aee54c69ed88b"
+    },
+    {
+      "path": "integrated_tuning/concurrent_bridge/author_bridge_receipt.json",
+      "bytes": 2681,
+      "sha256": "de259fd6a04432c9bd2e176d850dbb9517158430f27751097210e27d1a9a79ca",
+      "git_blob": "4d45b7b4449f0397fb9cfaedd018e521640bfa31"
+    },
+    {
+      "path": "integrated_tuning/concurrent_bridge/balanced_central_generator_bridge.md",
+      "bytes": 13013,
+      "sha256": "987098e77b92af54804a795b84b28883112bab191bfc837a59f31f1cbb86470e",
+      "git_blob": "773977bee98869c04cd8da8d0514896a0d7cbc14"
+    },
+    {
+      "path": "integrated_tuning/concurrent_bridge/balanced_central_generator_bridge_checks.json",
+      "bytes": 3419,
+      "sha256": "3a122de1003844666d8300fd5b69fe6b8c3cecea6d9b637af6522c480a45f662",
+      "git_blob": "fc354eb206172ee17adfeaee76ae239d2f9ca058"
+    },
+    {
+      "path": "integrated_tuning/concurrent_bridge/verify_balanced_central_generator_bridge.py",
+      "bytes": 6630,
+      "sha256": "0147a5e38044bb569a2b588a93e4cfcbaf1e7482abeaf67387de9d92285a9b46",
+      "git_blob": "53b4294e64b35c3fc69fe1d84d2fa0521b3e5ad9"
+    },
+    {
+      "path": "integrated_tuning/independent_rational_seed_negative_review.json",
+      "bytes": 3225,
+      "sha256": "7986fbf75da4c5ca794998be417c1cbedc8e5ff39268b7822cdc6b9fe776ccac",
+      "git_blob": "8fbf6fa68aa355053d23cb48a9fea219fe6518fe"
+    },
+    {
+      "path": "integrated_tuning/independent_rational_seed_positive_review.json",
+      "bytes": 3225,
+      "sha256": "a2fb463a01ac9595011c7c6fe49a834fa0e0a7825962bf87b1e442b5e17ec149",
+      "git_blob": "def2cf0cee31abb86d69d31e381234d7de0a835b"
+    },
+    {
+      "path": "integrated_tuning/original_flat_generator_jet_checks.json",
+      "bytes": 2915,
+      "sha256": "898922f12709d315fe394a7ac43036dfe96141a4eb6c58a3bef8ec6e1392486d",
+      "git_blob": "6a0fb0f9530174f405456c9115c5f3ef43c45ea1"
+    },
+    {
+      "path": "integrated_tuning/original_flat_generator_jets.md",
+      "bytes": 16052,
+      "sha256": "a3ba41a839c95667034510c36bd1629eb8e509f2ccf9b86e4bce510d6e1551f4",
+      "git_blob": "53dce96ffd82dabd121417c58a5e18688c70378a"
+    },
+    {
+      "path": "integrated_tuning/original_spatial_cubic_seed_negative.json",
+      "bytes": 2178,
+      "sha256": "bfff245ac26f35cb76601fc9834b037807f8c14e3a2003a3c3d9770f21edb7f6",
+      "git_blob": "e9755af82c2896547f74c56c0ac8835e34d32e17"
+    },
+    {
+      "path": "integrated_tuning/original_spatial_cubic_seed_positive.json",
+      "bytes": 2177,
+      "sha256": "7a057e2745d594bf67c7677a38fd76b7b50e6511f5c9cdf7d37e5e8c50c1cdd2",
+      "git_blob": "d900451f4e87ef1b9ac6eecf6a59b8d35673c327"
+    },
+    {
+      "path": "integrated_tuning/review_rational_seed_independently.py",
+      "bytes": 10302,
+      "sha256": "2776d2064195142a85c4d005a424c7a4ddb3e4f23b3ef00f87483aa7b21bdfbf",
+      "git_blob": "ab57566232c13b733bac9e62b2a3bba36408503f"
+    },
+    {
+      "path": "integrated_tuning/source_registry.json",
+      "bytes": 1377,
+      "sha256": "cb939d286c08a66535326afdde860e607924e5a374aeb653ea0920d89941d484",
+      "git_blob": "d0b43d355775978e52186e6cbbd91ad2c0609164"
+    },
+    {
+      "path": "integrated_tuning/sources/current_and_ward.md",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5"
+    },
+    {
+      "path": "integrated_tuning/sources/original_condition.md",
+      "bytes": 15030,
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba"
+    },
+    {
+      "path": "integrated_tuning/verify_complete_thermal_cubic_covariance.py",
+      "bytes": 9448,
+      "sha256": "5244f1db8b1210dd784103ece51c229d07135ce628d53dee64e4fe9aeb268b51",
+      "git_blob": "73a0bcad7f6e3b768da183fa03fe6c785b19d99f"
+    },
+    {
+      "path": "integrated_tuning/verify_original_flat_generator_jets.py",
+      "bytes": 12694,
+      "sha256": "8060614d23e585ec3a398e932883ef2e9fab785cee8486e371c43f5a7b0cf8e9",
+      "git_blob": "0a533be30352c69714806b325aaab89635899181"
+    },
+    {
+      "path": "integrated_tuning/verify_original_spatial_cubic_seed.py",
+      "bytes": 16225,
+      "sha256": "e9a0884b78c917da4cd19d789472903d51040a429c496a27c41b9fefb5dbc5be",
+      "git_blob": "7622250858a11c84d55a379f6de2eb95b329b5db"
+    },
+    {
+      "path": "ward_mass/attempted_relative_remainder_bound.md",
+      "bytes": 3486,
+      "sha256": "72793e0a89823aeb2165c245b20a80da7e11f6d100f83fcc74b3bded8d167436",
+      "git_blob": "884acf4c2fcaf8d4df0687c3d0d775cac015edbe"
+    },
+    {
+      "path": "ward_mass/author_receipt.json",
+      "bytes": 1866,
+      "sha256": "22c542f28f8956972aa80517e8523eda2c5cb56c4e41bc5033b77b500003c34a",
+      "git_blob": "707c9b382ea844946c5f3d8cc6f9212f807dc830"
+    },
+    {
+      "path": "ward_mass/color_remainder_author_receipt.json",
+      "bytes": 1394,
+      "sha256": "c99f85e263b89e38928066e69d2372912664afbd0a3f6a65620419f53c303504",
+      "git_blob": "8dd2ad1090aecb64649939a6e543a3895624a3fd"
+    },
+    {
+      "path": "ward_mass/complete_color_traced_remainder.md",
+      "bytes": 8183,
+      "sha256": "098d1a56b5ac393ca8fc06cbd39f0f4470455bb6b12938e21447f2d66dc606e4",
+      "git_blob": "82d971e5d800ed2eab2121ef6b3b9adf6c194d92"
+    },
+    {
+      "path": "ward_mass/complete_color_traced_remainder_certificate.json",
+      "bytes": 1700,
+      "sha256": "329f63f98edb688e9e3209574f3a82f165d7f7788677ada651930b901fe0a9f7",
+      "git_blob": "e1ff899d6b808dd295d819d7999f362eb47d5819"
+    },
+    {
+      "path": "ward_mass/complete_wilson_link_commutator.md",
+      "bytes": 13791,
+      "sha256": "3e4cc8c6cb978c4a16ed6932e791a62bb978cec35671c2f3a33e54c5e16dcc6b",
+      "git_blob": "73aa74c826e30c1891c8d24410721bfb1341600a"
+    },
+    {
+      "path": "ward_mass/complete_wilson_link_commutator_certificate.json",
+      "bytes": 3065,
+      "sha256": "24099449dd9a7b2db3442e03958086682208b58a8d06259c908b1cc79f487dd3",
+      "git_blob": "a58c85166ce1937d451e1863b8dea7c6bdcd38b1"
+    },
+    {
+      "path": "ward_mass/concurrent_actual_source_synthesis.md",
+      "bytes": 6317,
+      "sha256": "c41a8f9531354c1a01b8c95af430c4f507d3bec1e5b037e21832d1e3242845a5",
+      "git_blob": "bfdc4d895c03bf204d3942d4e62e5e389168e049"
+    },
+    {
+      "path": "ward_mass/concurrent_actual_source_synthesis_receipt.json",
+      "bytes": 2721,
+      "sha256": "5c991d9c8629afee4c8dd77000374a700b77fd964c269a643ce431284b3857a4",
+      "git_blob": "3d37bdbdb800ba71a1d6c2a8af25cde2a7a3cac9"
+    },
+    {
+      "path": "ward_mass/full_rational_covariance_analytic_review.md",
+      "bytes": 4920,
+      "sha256": "345917fad12269aadf98ac35ca1910188d5326f28c57af213e65baf38ad89662",
+      "git_blob": "b2526f01e94fc6f916dc12de3568fef2d8437590"
+    },
+    {
+      "path": "ward_mass/full_rational_covariance_review_replay.json",
+      "bytes": 1421,
+      "sha256": "1776d77f57e59ceba9cb351fec7844e0ebf52d1dbbafadae7d9e64ab95bd36c9",
+      "git_blob": "435d925b90edb3a32f37a543fc75aaec0d1d9bd9"
+    },
+    {
+      "path": "ward_mass/source_registry.json",
+      "bytes": 1451,
+      "sha256": "823a19a3a8a41a2802ef030bef5cc3dafe37c97ff0209aa663c9a6396c944708",
+      "git_blob": "08021cb5d229254d52bdae907769f702018bbde0"
+    },
+    {
+      "path": "ward_mass/sources/concurrent_actual_source_relative_boundary.md",
+      "bytes": 19138,
+      "sha256": "8b9cb8d3731edbb29b539fccea91ffad3ca5b0fdd1dad94ba0d7cd6262b4d551",
+      "git_blob": "581a54c6862332bd73c9f1849ca862529f1813e8"
+    },
+    {
+      "path": "ward_mass/sources/concurrent_relative_current_endpoint_certificate.md",
+      "bytes": 8286,
+      "sha256": "0a2a602226b1f84e27630dd307c1c89715a1928e3dec06f8ba33feb2d894dc7b",
+      "git_blob": "f9d0c85f533ba487f0870fb211bdbc642c9d6941"
+    },
+    {
+      "path": "ward_mass/sources/full_physical_chi_faithfulness.md",
+      "bytes": 16185,
+      "sha256": "e3b314c69a94f438107aa726cf397376010fc1cad520c7f49825f6e467a03c17",
+      "git_blob": "ee95a1b141c71ea87b3517a13e53c56088ebb60c"
+    },
+    {
+      "path": "ward_mass/sources/polynomial_full_current_response.md",
+      "bytes": 25730,
+      "sha256": "acd1864c37695048a1fb5bde78cb8810b98f31a8a1c46aa3d080da81a05feb60",
+      "git_blob": "30eacc3a0a63b289689f6081e673376358205ea8"
+    },
+    {
+      "path": "ward_mass/sources/strict_physical_wronskian.md",
+      "bytes": 19266,
+      "sha256": "7e1c4def2b2676ab96edc83b67eba417d3a1c075f677bc7faad03688cdf7b87f",
+      "git_blob": "34f54280596bfc1cf3ee0f00cae5a18413ee9939"
+    },
+    {
+      "path": "ward_mass/temporal_clover_independent_analytic_review.json",
+      "bytes": 2879,
+      "sha256": "7d9294f1be55bcb26b61ebf8d3c72c7004244bcb12b35f975b1e8f007363e004",
+      "git_blob": "893202d1bf9735354ebc316cb2bbb8ee032f77b3"
+    },
+    {
+      "path": "ward_mass/verify_complete_color_traced_remainder.py",
+      "bytes": 8449,
+      "sha256": "429be9cf2db93c6889a6c765f6b3171d8f2f4d8dab4e87412e915d9d72f49af0",
+      "git_blob": "fecdb0b45decfe2a5482dba72be2c03b80fbd2c7"
+    },
+    {
+      "path": "ward_mass/verify_complete_wilson_link_commutator.py",
+      "bytes": 13800,
+      "sha256": "e17d64cb67c171cdf31f1b1a3cdd2c419a4baf830d3c0ec0fa5eadf047b28ae7",
+      "git_blob": "d9b87e835241913d621be11417e06ed5e33f70c3"
+    }
+  ],
+  "concurrent_publication": {
+    "detected_before_ref_update": true,
+    "concurrent_commit": "f3692cd2fc578b86139bd51bf7a3cdeee04b4c5c",
+    "concurrent_tree": "7d5642d4f53426088881047563419bd075415484",
+    "concurrent_added_files": 43,
+    "concurrent_discussion_added_lines": 58,
+    "all_concurrent_files_preserved": true,
+    "canonical_acceptance_and_score_unchanged": true,
+    "audit": "acceptance/concurrent_update_addendum.md",
+    "audit_receipt": "acceptance/concurrent_update_review_receipt.json",
+    "synthesis": "CONCURRENT_INTEGRATION.md",
+    "additional_scientific_review": "acceptance/concurrent_synthesis_independent_review.json"
+  },
+  "additional_bounded_scientific_results": [
+    {
+      "result": "Full original raw-readout reality, actual balanced-central-field nonzero generator, correction outside concurrent obstructed class, positive local generator square and two-field evaluation independence",
+      "proof": "integrated_tuning/concurrent_bridge/balanced_central_generator_bridge.md",
+      "author": "/root/integrated_tuning",
+      "coordinator_contributions": [
+        "central incidence observation",
+        "square-scaled correction",
+        "full hopping/polynomial scalar-reality route"
+      ],
+      "distinct_analytic_reviewer": "/root/acceptance_audit",
+      "author_and_coordinator_full_modular_replays_passed": true,
+      "full_N36_bare_mass": "1/2592",
+      "numerator_residue": 5747037,
+      "determinant_residue": 72965639,
+      "certified_modulus": 100000081,
+      "no_all_field_or_integrated_sign": true
+    },
+    {
+      "result": "Exact complete centered-source norm and original numerator-remainder norm inequality with actual c2 normalization",
+      "proof": "ward_mass/concurrent_actual_source_synthesis.md",
+      "author": "/root/ward_mass",
+      "distinct_analytic_reviewers": [
+        "/root",
+        "/root/acceptance_audit"
+      ],
+      "required_small_source_norm_proved": false
+    }
+  ],
+  "additional_calculations_added_to_primary_local_group_count": false
+}

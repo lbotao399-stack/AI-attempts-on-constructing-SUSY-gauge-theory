@@ -1,0 +1,84 @@
+{
+  "all_passed": true,
+  "color_replay": {
+    "assertions_by_group": {
+      "arbitrary_source_derivative_and_full_current_regrouping": 7,
+      "complete_SU2_matrix_and_Haar_conventions": 182,
+      "complete_color_trace_with_noncommuting_middle_source": 6
+    },
+    "author_files_unchanged": true,
+    "files_sha256": {
+      "ward_mass/complete_color_traced_remainder.md": "098d1a56b5ac393ca8fc06cbd39f0f4470455bb6b12938e21447f2d66dc606e4",
+      "ward_mass/complete_color_traced_remainder_certificate.json": "329f63f98edb688e9e3209574f3a82f165d7f7788677ada651930b901fe0a9f7",
+      "ward_mass/verify_complete_color_traced_remainder.py": "429be9cf2db93c6889a6c765f6b3171d8f2f4d8dab4e87412e915d9d72f49af0"
+    },
+    "groups": 3,
+    "internal_assertions": 195
+  },
+  "input_commit": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+  "ordered_original_endpoint_sign_or_tuned_mass_proved": false,
+  "original_physical_gauge_integral_evaluated": false,
+  "rational_interval_replay": {
+    "negative": {
+      "all_rational_and_strict_dyadic_enclosures_match": true,
+      "all_retained_original_normalizations_recomputed": true,
+      "certificate_sha256": "19dcd40e2ff26b162187ce848cc64d33bc8906a014834bf0931c8dcb19ebeaa2",
+      "complete_readout_interval_count": 12,
+      "covariance_certificate_sha256": "5c2556ff196a1dfdf778698fb446440a3d99cd127864f19c1e36d2db09d0bd0a",
+      "error_totals_recomputed_from_witness_slices_here": false,
+      "large_integer_spatial_sums_recomputed_here": false,
+      "strict_dyadic_presentations": {
+        "fourth_determinant": {
+          "denominator_power_of_two": 128,
+          "lower_numerator": "57657668507227497793242",
+          "strict_sign": 1,
+          "upper_numerator": "57657668507227497793244"
+        },
+        "fourth_numerator": {
+          "denominator_power_of_two": 128,
+          "lower_numerator": "24145889413382475203",
+          "strict_sign": 1,
+          "upper_numerator": "24145889413382475205"
+        },
+        "jet_quotient": {
+          "denominator_power_of_two": 32,
+          "lower_numerator": "1798647",
+          "strict_sign": 1,
+          "upper_numerator": "1798648"
+        }
+      }
+    },
+    "positive": {
+      "all_rational_and_strict_dyadic_enclosures_match": true,
+      "all_retained_original_normalizations_recomputed": true,
+      "certificate_sha256": "fa2992f377ef14720fe336147bb05e3530e0d2099d64111ec7eb2d54ad73cfc3",
+      "complete_readout_interval_count": 12,
+      "covariance_certificate_sha256": "d8f1fbd01432ce2eeeef07a9536ff68678a3aed608713de9e6587d75fdc7259f",
+      "error_totals_recomputed_from_witness_slices_here": false,
+      "large_integer_spatial_sums_recomputed_here": false,
+      "strict_dyadic_presentations": {
+        "fourth_determinant": {
+          "denominator_power_of_two": 128,
+          "lower_numerator": "57472798467163025326219",
+          "strict_sign": 1,
+          "upper_numerator": "57472798467163025326221"
+        },
+        "fourth_numerator": {
+          "denominator_power_of_two": 128,
+          "lower_numerator": "64615512845141656216",
+          "strict_sign": 1,
+          "upper_numerator": "64615512845141656218"
+        },
+        "jet_quotient": {
+          "denominator_power_of_two": 32,
+          "lower_numerator": "4828745",
+          "strict_sign": 1,
+          "upper_numerator": "4828746"
+        }
+      }
+    }
+  },
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/acceptance_audit",
+  "score_credit": "0",
+  "script_sha256": "f7141f476145b6c2c503ab34821c1b705c5061472e3161d6609805656098822f"
+}

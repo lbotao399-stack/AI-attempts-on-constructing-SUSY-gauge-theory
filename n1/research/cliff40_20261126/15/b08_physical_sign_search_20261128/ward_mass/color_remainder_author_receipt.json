@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-28",
+  "operator": "Li Botao",
+  "author": "/root/ward_mass",
+  "actual_system": "ChatGPT, GPT-6 Astra Pro",
+  "task": "Issue149 / cliff40-15 / original Wilson\u2013Majorana B08.3",
+  "input_commit": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+  "claim": "Exact complete color trace of the original quadratic temporal-clover remainder; equations(5)-(10), with every density/source derivative and local kinetic score retained.",
+  "imported_collaboration": [
+    "Parent/acceptance full temporal-clover link-commutator product rule",
+    "Acceptance corroboration of the one-bond scalar/vector decomposition and relative conjugated-difference score"
+  ],
+  "command": "python3 -B verify_complete_color_traced_remainder.py",
+  "observed_groups": 3,
+  "observed_internal_assertions": 195,
+  "review_status": "Separate acceptance_audit analytic review requested; no self-acceptance",
+  "relative_current_smallness_claimed": false,
+  "physical_integral_evaluated": false,
+  "score_credit": "0",
+  "frozen_files_sha256": {
+    "complete_color_traced_remainder.md": "098d1a56b5ac393ca8fc06cbd39f0f4470455bb6b12938e21447f2d66dc606e4",
+    "verify_complete_color_traced_remainder.py": "429be9cf2db93c6889a6c765f6b3171d8f2f4d8dab4e87412e915d9d72f49af0",
+    "complete_color_traced_remainder_certificate.json": "329f63f98edb688e9e3209574f3a82f165d7f7788677ada651930b901fe0a9f7"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "input_commit": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+  "scope": "complete original flat-field fourth-generator-jet nonvanishing; no real ordered sign or physical gauge integral",
+  "free_covariance": {
+    "modulus": 100000081,
+    "certified_prime": true,
+    "primitive_generator": 17,
+    "all_thermal_fourier_labels": 1679616,
+    "full_original_fermion_coordinates": 20155392,
+    "free_inverse_Clifford_residuals_checked": 18475776,
+    "exact_original_bare_mass": "1/2592",
+    "discarded_fourier_labels": 0
+  },
+  "independent_full_spinor_Wick_trace_checks": 12,
+  "algebraic_spatial_sum_grouping": {
+    "complete_source_edge_pairs": 2304,
+    "six_crossing_permutations_per_pair": 6,
+    "raw_nonzero_scalar_terms": 774816,
+    "translation_collected_terms": 101783,
+    "spin_tables": 1296,
+    "all_signed_spatial_permutations": 48,
+    "rotation_collected_terms": 5027,
+    "exact_odd_orbits_vanishing": 0
+  },
+  "complete_spatial_sink_sites": 46656,
+  "cubic_correlations_mod_prime": {
+    "11": {
+      "chi_readouts": [
+        51779926,
+        22805735
+      ],
+      "T0_readouts": [
+        96988886,
+        8314029
+      ]
+    },
+    "12": {
+      "chi_readouts": [
+        44206953,
+        62773828
+      ],
+      "T0_readouts": [
+        72529744,
+        32308838
+      ]
+    },
+    "13": {
+      "chi_readouts": [
+        44752642,
+        6141790
+      ],
+      "T0_readouts": [
+        31693310,
+        98010374
+      ]
+    }
+  },
+  "second_generator_jets_divided_by_original_flat_Pfaffian": {
+    "c": [
+      88413906,
+      25547575
+    ],
+    "s": [
+      13927126,
+      13580188
+    ],
+    "tau": [
+      34704505,
+      89696345
+    ]
+  },
+  "numerator_of_jets_mod_prime": 33906050,
+  "determinant_of_jets_mod_prime": 65584370,
+  "fourth_generator_numerator_jet_divided_by_flat_Pfaffian_squared": 3436138,
+  "fourth_generator_determinant_jet_divided_by_flat_Pfaffian_squared": 93505977,
+  "elapsed_seconds_informational": 18,
+  "full_original_spatial_sink_sum_evaluated": true,
+  "nonzero_over_Q_i": true,
+  "physical_interacting_gauge_integral_evaluated": false,
+  "real_ordered_sign_established": false,
+  "all_passed": true
+}

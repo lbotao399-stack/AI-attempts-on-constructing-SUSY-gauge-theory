@@ -1,0 +1,51 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, coordinating agent /root",
+  "human_operator": "Li Botao",
+  "input_commit": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+  "review_type": "Internal AI analytic review; not external refereeing or formal proof verification",
+  "reviewed_final_files": [
+    {
+      "path": "acceptance/complete_temporal_clover_commutator.md",
+      "sha256": "4b61ddcd7a98ea43388e5ecac9d01a8d222108b1f224cfbb23d4297bdfc45fb9"
+    },
+    {
+      "path": "ward_mass/complete_wilson_link_commutator.md",
+      "sha256": "3e4cc8c6cb978c4a16ed6932e791a62bb978cec35671c2f3a33e54c5e16dcc6b"
+    },
+    {
+      "path": "ward_mass/complete_color_traced_remainder.md",
+      "sha256": "098d1a56b5ac393ca8fc06cbd39f0f4470455bb6b12938e21447f2d66dc606e4"
+    },
+    {
+      "path": "integrated_tuning/original_flat_generator_jets.md",
+      "sha256": "a3ba41a839c95667034510c36bd1629eb8e509f2ccf9b86e4bce510d6e1551f4"
+    },
+    {
+      "path": "integrated_tuning/complete_original_spatial_cubic_product_table.json",
+      "sha256": "723cdb93be6b3ddea8bb721e01a29a4c8c6d47b7f8812890e81afcf861ad4c5b"
+    }
+  ],
+  "analytic_checks": [
+    "Complete clover incidence and the eight product-rule placements of the separated-source second generator derivative; gauge-action Hessian locality and both action derivative halves.",
+    "All six crossing Wick pairings and color epsilon signs; original full-spinor identity S0+2T0=gamma0 chi; independent-history binomial6 and multinomial2520.",
+    "Full scalar v derivative cancellation with ordered Fock-density factors; normalized annihilation and creation orders retained separately.",
+    "Original left/right kernel derivative signs and exact link-product rule with the noncommuting middle source.",
+    "Full positive Bessel series, adjacent ratio monotonicity, infinite-label tail constants, full Clebsch images, constant4 Dirichlet and constant12 quarter-power bounds.",
+    "Exact outward-time convexity bound for every complete positive thermal cosh pair.",
+    "Local kinetic scalar derivative and both Lie-bracket signs; color-trace cancellation of symmetric second derivatives, original electric mark coefficient minus1/beta, all source and kinetic-response cross terms retained.",
+    "Sharpened absolute conjugated-difference bound retains both representation branches and does not imply a uniform unweighted relative bound."
+  ],
+  "contributions_disclosed": [
+    "The coordinator independently supplied the off-base clover incidence observation.",
+    "The coordinator supplied the full quadratic link-product identity.",
+    "These contributed pieces have separate author/acceptance/ward reviews and are not described as independently self-reviewed here.",
+    "The coordinator authored the rational covariance and real spatial certificate; those pieces are reviewed by the distinct agents and are not self-certified in this receipt."
+  ],
+  "limits": [
+    "No original interacting gauge integral evaluated.",
+    "No original numerator sign, actual mass, fixed-K0 running residual, or full physical relative current bound inferred.",
+    "K powers cannot replace physical T powers through noncommuting density padding.",
+    "Finite exact algebra checks do not establish uniform physical estimates."
+  ],
+  "decision": "Analytic bounded claims accepted with the explicitly retained hypotheses and open physical estimates; no score credit."
+}

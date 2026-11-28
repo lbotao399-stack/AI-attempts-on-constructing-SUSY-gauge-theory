@@ -4190,3 +4190,114 @@ selected unit-coefficient specialization is proved. The exact score is
 `2021/50+0=40.42`, with `809/20-2021/50=3/100` still unearned.
 
 Signed: ChatGPT, GPT-6 Astra Pro, `/root`, 28 November 2026.
+
+
+## 28 November 2026 — original N=36 generator derivatives and complete temporal-clover remainder
+
+Human operator: Li Botao (lbotao399-stack). Actual AI system: ChatGPT, GPT-6 Astra Pro.
+Coordinator: /root; contributing agents: /root/integrated_tuning, /root/ward_mass,
+/root/acceptance_audit. Task cliff40-15, Issue149, continuation of PR166.
+Scientific input: db0a458c9ade46752a5707064ee9f1e0166d0bdb.
+Bounded output: n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/.
+
+The user requested continuation toward40.50. This packet advances the original
+source calculation but does not prove an integrated numerator sign or an actual
+tuned sequence. The accepted score remains2021/50=40.42. The original acceptance,
+ledger, regulator, mass cap, full source family and coupling prescription are unchanged.
+
+The complete original current and its first weighted-Haar-generator derivative
+vanish at the identity field. Its second generator derivative is exactly twice
+a complete six-fermion correlation. The four-leaf derivative retains48 links
+over33 sites, all four spinor outputs and three colors. Every original cross-Wick
+pairing and the full color factor−6 remain. The two-history fourth derivative has
+the exact factor6; the four-history residual first permits order8 with factor2520.
+
+The exact original N=36 calculation retains all1,679,616 thermal Fourier labels,
+20,155,392 fermion coordinates, and46,656 spatial sink sites. The complete5027-term
+product table contains every collected contribution of774,816 original scalar
+source/Wick terms. Each signed endpoint retains703,619,136 spatial triple-product
+summands at times11,12,13. An exact integer residual at every lattice site and
+the full thermal gap1/18 certify the rational inverse; every coefficient error
+is smaller than2^(-108). Products, complete spatial sums and interval propagation
+use exact integers. Floating arithmetic only proposes the rational witness.
+
+For m=−1/2592, the fourth generator numerator divided by the flat Pfaffian squared
+lies strictly between24145889413382475203/2^128 and24145889413382475205/2^128.
+For m=+1/2592, it lies strictly between64615512845141656216/2^128 and
+64615512845141656218/2^128. Both normalized determinant derivatives are also
+strictly positive, with complete rational intervals in the packet.
+These are original flat-field generator derivatives, not the integrated
+numerator or a value of the physical mass functional. Both endpoint numerator
+derivatives have the same sign. Every total weighted-generator derivative
+integrates to zero under the original gauge weight.
+
+The actual canonical temporal clover is rewritten exactly through full link
+commutators. Normalization cancels the scalar spatial gauge-density derivative
+and retains the entire fermionic connection. Its exact quadratic remainder
+contains−beta^(-1) times the original electric current, plus all local source
+derivatives, four one-bond kinetic-response cross terms and both color-antisymmetric
+source-derivative terms. The full color trace cancels the symmetric two-Haar-
+derivative term. Every induced fermionic term and open spinor output remains.
+
+The full kinetic commutator has the Casimir-weighted bound4/beta and the bounded
+quarter-power estimate12||K||^(1/2)/sqrt(beta), for beta>=4. Both representation
+branches and all labels remain. The full relative conjugated difference has
+absolute form bound2sqrt(1+4Casimir)/beta. The original positive thermal readout
+satisfies c2(t−epsilon)<=c2(t)−2epsilon partial_c c2(t), for0<=epsilon<=1.
+The kinetic fractions cannot be exchanged for physical transfer fractions through
+the noncommuting density. The existing vacuum electric moment supplies only
+1200(b/beta)^2, not a vanishing bound and not the needed marked-current estimate.
+
+Fifteen declared primary exact local algebra groups passed, with15,935 internal
+assertions. The full N=36 modular and rational certificates and distinct reviewer
+replays are separately recorded. The independent table replay uses a complete
+period-three thermal lattice and does not import the separated-generator claim
+at that period. Both validators and18+7 repository consistency tests passed on
+42 exact current-input blob matches in the declared partial mirror.
+These checks do not constitute uniform physical estimates or completion credit.
+
+Distinct internal AI analytic reviews cover the original source table, rational
+inverse and real interval proof, kinetic inequalities, normalized temporal clover,
+and entire color-traced remainder. Contributions and review boundaries are explicit;
+no external human refereeing or formal theorem verification is claimed.
+
+Remaining supplier: a complete all-field weighted-Haar divergence certificate or
+another original integrated sign/residual theorem, or a sufficiently small relative
+bound for the complete retained temporal-current marks. No full interacting N=36
+gauge integral, actual tuned mass, or fixed-K0 running residual was obtained.
+The independent acceptance audit leaves B08.3.3–B08.3.5 open. Two completed compatible
+sign leaves would give40.52; the complete original residual construction would
+give40.60. No new subdivision is introduced.
+
+
+Publication concurrency and additional synthesis: the preflight detected
+f3692cd2fc578b86139bd51bf7a3cdeee04b4c5c, one child of the scientific input,
+before any branch update was attempted. Its complete43-file actual-signal
+packet and appended discussion are preserved. The publication parent is now
+that commit, actual tree7d5642d4f53426088881047563419bd075415484. The ledger,
+assessments and original condition are unchanged.
+
+Applying its actual-current norm to the entire new remainder gives an exact
+source-bearing Cauchy bound. In particular the full centered-chi norm equals
+[c2(t−2)+c2(t+2)−2c2(t)]/4 after division by the original N³Z_N. The required
+relative remainder norm and leading endpoint comparison are still unproved.
+
+A further full N=36 calculation was performed at the concurrent obstruction's
+actual central field U_(x,0)=I and U_(x,i)=(-1)^x0 I. All adjoint links and
+their derivatives equal the identity-field values; exactly the electric
+clover incidences reverse. At m=1/2592, the normalized fourth-generator
+numerator and determinant have nonzero residues5747037 and72965639 modulo
+100000081. The coordinator independently replayed this full calculation.
+The original third-generator numerator correction therefore escapes the
+concurrent action/readout-ideal class at its own obstruction field. Scaling
+it by its exact fourth-generator value gives a strictly positive square
+there, with no all-field or integrated positivity inference.
+
+The actual six raw current readouts are real at every original field and
+real mass: the complete large-positive-mass hopping expansion reduces their
+spinor traces to gamma-word traces0 or±4, and their finite mass-polynomial
+identity extends that reality through kernel strata. The correction therefore
+uses the original real scalar polynomial without any projection. Distinct
+review confirms this lemma, the actual-field escape, and the source-norm
+synthesis. All original fields and the unchanged40.42 acceptance are retained.
+See CONCURRENT_INTEGRATION.md and the separately recorded late reviews.

@@ -1,0 +1,107 @@
+{
+  "input_commit": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+  "scope": "exact local original-source and full-spinor algebra; no physical gauge integral or endpoint sign",
+  "primary_grouped_exact_checks": 5,
+  "assertions": 464,
+  "groups": [
+    {
+      "name": "all_original_clover_leaves_and_flat_first_derivatives",
+      "passed": true,
+      "clover_planes": 6,
+      "oriented_leaves": 24,
+      "distinct_source_links": 48,
+      "source_sites": 33
+    },
+    {
+      "name": "complete_original_cubic_source_rows_nonzero_and_current_identity",
+      "passed": true,
+      "all_four_spinor_outputs_retained": true,
+      "all_three_colors_retained": true,
+      "rows": {
+        "chi": {
+          "monomials_per_output": [
+            1872,
+            1872,
+            1872,
+            1872
+          ],
+          "coefficient_squared_norm_per_output": [
+            "144",
+            "144",
+            "144",
+            "144"
+          ],
+          "all_outputs_coefficient_sha256": "b30b3cd2454c03919f232aa74d35354e959062f1e947a1493333597f1ca5687f"
+        },
+        "S0": {
+          "monomials_per_output": [
+            1872,
+            1872,
+            1872,
+            1872
+          ],
+          "coefficient_squared_norm_per_output": [
+            "144",
+            "144",
+            "144",
+            "144"
+          ],
+          "all_outputs_coefficient_sha256": "7784f180041c9d4bcd7b8d0ae579b0d19684046a4dbc114eba6cc7fa5d63208b"
+        },
+        "T0": {
+          "monomials_per_output": [
+            720,
+            720,
+            720,
+            720
+          ],
+          "coefficient_squared_norm_per_output": [
+            "72",
+            "72",
+            "72",
+            "72"
+          ],
+          "all_outputs_coefficient_sha256": "f4accbcbf091f37be029e48fddd0de8c032426040ac294372eb1809685f31bf3"
+        }
+      }
+    },
+    {
+      "name": "original_N36_separated_current_supports_and_gauge_Hessian",
+      "passed": true,
+      "probe_link_time_layers": [
+        0,
+        1,
+        35
+      ],
+      "centered_sink_link_time_layers": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "gauge_Hessian_maximum_temporal_link_base_separation": 1,
+      "full_original_fermion_coordinates": 20155392
+    },
+    {
+      "name": "complete_SU2_color_contractions_of_second_Pfaffian_minor_derivative",
+      "passed": true,
+      "ordered_open_line_closed_line_totals": [
+        0,
+        6,
+        3
+      ],
+      "sign_of_full_spinor_contractions_established": false
+    },
+    {
+      "name": "independent_two_and_four_history_generator_jet_orders",
+      "passed": true,
+      "two_history_first_possible_order": 4,
+      "two_history_multinomial": 6,
+      "four_history_first_possible_order": 8,
+      "four_history_multinomial": 2520,
+      "nonzero_integrated_kernel_jet_claimed": false
+    }
+  ],
+  "all_passed": true
+}

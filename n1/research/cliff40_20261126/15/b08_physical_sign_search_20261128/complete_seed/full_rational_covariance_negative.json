@@ -1,0 +1,23 @@
+{
+  "input_commit": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+  "N": 36,
+  "exact_bare_mass": "-1/2592",
+  "scalar_sites": 1679616,
+  "full_original_Wilson_coordinates": 20155392,
+  "complete_thermal_modes_retained": 1679616,
+  "inverse_singular_gap_lower_bound": "1/18",
+  "witness_precision_bits": 128,
+  "scalar_witness_denominator": "340282366920938463463374607431768211456",
+  "full_inverse_coefficient_denominator": "1764023790118144994594133964926286408187904",
+  "residual_denominator": "4572349663986231825987995237088934370023047168",
+  "residual_numerator_absolute_bound": "284799554",
+  "complete_inverse_block_error_upper_bound": "142399777/98001321673230277477451886940349244899328",
+  "portable_error_upper_bound": "1/2^88",
+  "residual_coordinates_checked_exactly": 1679616,
+  "candidate_generation": "Double-precision Fourier solve and rational residual refinement; candidate generation itself is not an error certificate.",
+  "certificate": "Every scalar lattice residual is checked with Python integer arithmetic. Exact full Clifford multiplication gives D_W G-I equal to that scalar residual times the full spin identity. The proved full thermal gap supplies the stated inverse error.",
+  "all_spinor_and_color_outputs_retained": true,
+  "interacting_physical_gauge_integral_evaluated": false,
+  "score_credit": 0,
+  "all_passed": true
+}

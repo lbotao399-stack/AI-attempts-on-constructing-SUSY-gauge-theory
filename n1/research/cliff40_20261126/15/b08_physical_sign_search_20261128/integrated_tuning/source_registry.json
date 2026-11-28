@@ -1,0 +1,30 @@
+{
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "task_input_commit": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+  "definitions_source_commit": "015c166ec2a7d4a21ef26e006ceed4727db381cb",
+  "sources": [
+    {
+      "commit": "015c166ec2a7d4a21ef26e006ceed4727db381cb",
+      "path": "n1/research/cliff40_20261126/15/b08_running_mass_20261128/thermal_mass_sign/sources/original_condition.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "bytes": 15030,
+      "local_path": "sources/original_condition.md"
+    },
+    {
+      "commit": "015c166ec2a7d4a21ef26e006ceed4727db381cb",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "bytes": 17273,
+      "local_path": "sources/current_and_ward.md"
+    }
+  ],
+  "current_commit_full_text_comparison": {
+    "commit": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+    "date": "2026-11-28",
+    "original_current_exact_match": true,
+    "original_condition_exact_match": true,
+    "method": "GitHub connector complete current-commit file contents compared byte-for-byte with the pinned local source text."
+  }
+}

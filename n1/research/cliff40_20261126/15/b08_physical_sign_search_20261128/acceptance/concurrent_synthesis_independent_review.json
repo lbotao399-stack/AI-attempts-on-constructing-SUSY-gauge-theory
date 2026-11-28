@@ -1,0 +1,116 @@
+{
+  "all_declared_analytic_checks_accepted": true,
+  "all_field_positivity_established": false,
+  "balanced_field_analytic_checks": [
+    "Even period36 preserves exact periodicity of U0=I2, Ui=(-1)^x0 I2. Every adjoint link and every first Wilson link derivative equals its identity-field value; the original antiperiodic seam is unchanged.",
+    "Multiplication by the central link field changes every electric clover leaf and inverse by exactly minus1 and leaves magnetic leaves unchanged. Exactly24 of the48 complete source incidences reverse, retaining both source-kind pair families and all spinor/color outputs.",
+    "The force vanishes at the central field. The action Hessian remains confined to one plaquette and cannot join the separated probe and centered sink supports. Thus the one-history second generator identity and two-history factor6 remain valid for every positive beta.",
+    "The certified residues5747037 and72965639 are nonzero modulo100000081 with every original Fourier denominator invertible there. They imply nonzero complete original rational normalized values, without assigning their real signs.",
+    "Every correction in the concurrent total-action/raw-readout-ideal class has zero generator value at this exact balanced pair. Therefore the real original correction L_beta,2^3 K_P is outside that complete specified class.",
+    "The coefficient in the square-scaled correction is the exact nonzero real raw fourth-generator value at the balanced pair. Its product with L_beta,2^3 K_P is an original two-history polynomial. Its generator value at that pair is the strict positive square of that raw value. Continuity gives only local positivity.",
+    "The exact Pfaffian is identical at the identity and balanced fields. The residue difference2310899 proves their raw fourth-generator values differ. The concurrent plaquette correction has value72*36^4=120932352 at both pairs. The resulting two-evaluation matrix has rank2, without controlling any other field."
+  ],
+  "complete_scalar_reality_checks": [
+    "For m>4 the displayed full hopping series converges in operator norm because the safe bound8/(m+4) is strictly below1. All original paths, colors and spinor positions remain.",
+    "Real adjoint, clover and seam coefficients multiply full gamma words. Moving C cyclically to the complete transposed probe yields C^-1 (gamma_mu1 ... gamma_mur)^T C=(-1)^r gamma_mur ... gamma_mu1.",
+    "Clifford reduction leaves a signed product of distinct generators. The full trace is0 for each nonempty such product and4 for identity; therefore every full gamma-word trace is0 or plus/minus4. Both original readouts have real conditional contractions.",
+    "The displayed full gamma-product Hermiticity makes detD real. The complete accretive part equals m plus one half the sum of (T_mu-I)^dagger(T_mu-I), so D is nonsingular for positive mass. Continuation from large mass makes detD positive there.",
+    "The original oriented Pfaffian squares to detD and has leading mass coefficient1. It is real positive for positive mass. Multiplying the conditional contractions therefore makes all six complete raw readouts real for m>4.",
+    "For each original field, every raw readout is a finite mass polynomial. Its imaginary polynomial vanishes on the interval m>4 and hence identically. This proves reality for all real masses, including kernel strata. Real Haar differentiation preserves it. The final correction contains no real-part operation."
+  ],
+  "concurrent_input_commit": "f3692cd2fc578b86139bd51bf7a3cdeee04b4c5c",
+  "contribution_disclosure": "The reviewer supplied the charge-transpose clarification during review. The bridge and scalar-reality proof are authored by integrated_tuning with the coordinator contributions stated in the author receipt. The exact source-norm synthesis is authored by ward_mass.",
+  "date": "2026-11-28",
+  "decision": "Accept the balanced-field local escape, complete scalar-reality lemma, two-field independence and exact original source-norm identities at their stated bounded scopes; no integrated sign or tuning credit.",
+  "directly_fetched_concurrent_Haar_sources": [
+    {
+      "git_blob_sha1": "a279208fa9c75d52d303df3777d036ed3a0d3c80",
+      "path": "n1/research/cliff40_20261126/15/b08_actual_signal_20261128/haar/certificate_ansatz_obstruction.md"
+    },
+    {
+      "git_blob_sha1": "30213cc0ccf99d1f32bc1b3e1e6e070847d5b27d",
+      "path": "n1/research/cliff40_20261126/15/b08_actual_signal_20261128/haar/constructive_haar_ward_attempt.md"
+    }
+  ],
+  "executed_read_only_spin_algebra_check": {
+    "all_Clifford_anticommutators": true,
+    "all_four_charge_transpose_relations": true,
+    "all_four_gamma_Hermiticity_relations": true,
+    "counted_as_new_primary_scientific_group": false,
+    "det_charge": "1",
+    "full_Clifford_basis_traces": [
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "no_primary_files_written": true,
+    "source_path": "integrated_tuning/verify_original_flat_generator_jets.py",
+    "source_sha256": "8060614d23e585ec3a398e932883ef2e9fab785cee8486e371c43f5a7b0cf8e9"
+  },
+  "full_N36_modular_replay_scope": "Author certificate and complete code inspected analytically; the coordinator separately reports a successful full --check replay. This reviewer did not repeat that full-volume run.",
+  "human_operator": "Li Botao",
+  "inherited_scientific_input_commit": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+  "new_primary_scientific_groups_from_this_review": 0,
+  "original_fields_or_spinor_outputs_removed": false,
+  "original_integrated_endpoint_sign_established": false,
+  "original_tuned_residual_sequence_established": false,
+  "physical_gauge_integral_evaluated": false,
+  "review_type": "Separate additive internal AI analytic review; frozen earlier proofs and reviews remain unchanged.",
+  "reviewed_final_files": {
+    "integrated_tuning/concurrent_bridge/author_bridge_receipt.json": {
+      "bytes": 2681,
+      "sha256": "de259fd6a04432c9bd2e176d850dbb9517158430f27751097210e27d1a9a79ca"
+    },
+    "integrated_tuning/concurrent_bridge/balanced_central_generator_bridge.md": {
+      "bytes": 13013,
+      "sha256": "987098e77b92af54804a795b84b28883112bab191bfc837a59f31f1cbb86470e"
+    },
+    "integrated_tuning/concurrent_bridge/balanced_central_generator_bridge_checks.json": {
+      "bytes": 3419,
+      "sha256": "3a122de1003844666d8300fd5b69fe6b8c3cecea6d9b637af6522c480a45f662"
+    },
+    "integrated_tuning/concurrent_bridge/verify_balanced_central_generator_bridge.py": {
+      "bytes": 6630,
+      "sha256": "0147a5e38044bb569a2b588a93e4cfcbaf1e7482abeaf67387de9d92285a9b46"
+    },
+    "ward_mass/concurrent_actual_source_synthesis.md": {
+      "bytes": 6317,
+      "sha256": "c41a8f9531354c1a01b8c95af430c4f507d3bec1e5b037e21832d1e3242845a5"
+    },
+    "ward_mass/concurrent_actual_source_synthesis_receipt.json": {
+      "bytes": 2721,
+      "sha256": "5c991d9c8629afee4c8dd77000374a700b77fd964c269a643ce431284b3857a4"
+    },
+    "ward_mass/sources/concurrent_actual_source_relative_boundary.md": {
+      "bytes": 19138,
+      "sha256": "8b9cb8d3731edbb29b539fccea91ffad3ca5b0fdd1dad94ba0d7cd6262b4d551"
+    },
+    "ward_mass/sources/concurrent_relative_current_endpoint_certificate.md": {
+      "bytes": 8286,
+      "sha256": "0a2a602226b1f84e27630dd307c1c89715a1928e3dec06f8ba33feb2d894dc7b"
+    }
+  },
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/acceptance_audit",
+  "score": "2021/50",
+  "score_credit": "0",
+  "source_norm_analytic_checks": [
+    "For the centered-chi four-step mark, the first squared padded norm has gaps N-t-4 and t and equals N^3 Z_N c2(t+2). The second has gaps N-t and t-4 and equals N^3 Z_N c2(t-2).",
+    "Each full cross inner product cyclically combines to gaps N-t-2 and t-2, hence N^3 Z_N c2(t). Including the outer one-quarter proves synthesis equation(4) exactly.",
+    "Both original spinor readouts differ by a unitary matrix on all four output positions, preserving the complete positive norm. Cauchy bounds each centered-chi response by c2 times the first square root and each complete remainder response by c2 times the second.",
+    "The ordinary triangle inequality on the two separately integrated amplitude products proves synthesis equation(5) with the safe factor2. The complete N^3 Z_N normalization, both thermal images and two independent histories remain.",
+    "Neither factor is proved small. The conditional1/1024 or sinh-squared/1024 norm hypothesis remains an unproved supplier, and controlling this remainder alone does not supply all required leading endpoint comparisons."
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "task_input_commit": "f3692cd2fc578b86139bd51bf7a3cdeee04b4c5c",
+  "inherited_scientific_input_commit": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+  "human_operator": "Li Botao (lbotao399-stack)",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/integrated_tuning",
+  "parent_contribution": "The coordinating /root independently proposed square-scaling the original-current correction by its exact real value at the balanced pair and supplied the full scalar-reality route; this author independently checked and incorporated that route.",
+  "runtime": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "sympy": "1.14.0"
+  },
+  "executed_author_command": "python3 -I -B verify_balanced_central_generator_bridge.py",
+  "author_command_passed": true,
+  "prior_read_only_evaluation_passed": true,
+  "scientific_scope": "At the actual concurrent balanced central field, the full original fourth-generator numerator is a nonzero real quantity. Its third-generator correction therefore lies outside the concurrent action/readout-ideal class, and exact square-scaling gives positive real corrected value at that field.",
+  "all_original_thermal_and_source_coordinates_retained": true,
+  "all_frozen_primary_files_unchanged": true,
+  "no_extra_exploratory_field_calculations_performed": true,
+  "all_field_positivity_established": false,
+  "physical_integrated_sign_established": false,
+  "score_credit": 0,
+  "concurrent_sources": [
+    {
+      "commit": "f3692cd2fc578b86139bd51bf7a3cdeee04b4c5c",
+      "path": "n1/research/cliff40_20261126/15/b08_actual_signal_20261128/haar/certificate_ansatz_obstruction.md"
+    },
+    {
+      "commit": "f3692cd2fc578b86139bd51bf7a3cdeee04b4c5c",
+      "path": "n1/research/cliff40_20261126/15/b08_actual_signal_20261128/haar/constructive_haar_ward_attempt.md"
+    }
+  ],
+  "files": {
+    "balanced_central_generator_bridge.md": {
+      "sha256": "987098e77b92af54804a795b84b28883112bab191bfc837a59f31f1cbb86470e",
+      "bytes": 13013
+    },
+    "verify_balanced_central_generator_bridge.py": {
+      "sha256": "0147a5e38044bb569a2b588a93e4cfcbaf1e7482abeaf67387de9d92285a9b46",
+      "bytes": 6630
+    },
+    "balanced_central_generator_bridge_checks.json": {
+      "sha256": "3a122de1003844666d8300fd5b69fe6b8c3cecea6d9b637af6522c480a45f662",
+      "bytes": 3419
+    }
+  },
+  "global_scalar_reality_argument": "Complete positive-mass Wilson hopping series, full charge-transposed probe and gamma-word traces, real oriented Pfaffian, then identity of the finite raw mass polynomials. No original field or spinor operation is introduced.",
+  "correction_uses_no_real_part_operation": true,
+  "parent_full_modular_replay_reported_passed": true
+}

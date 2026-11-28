@@ -1,0 +1,105 @@
+{
+  "reviewer": "/root/acceptance_audit",
+  "system": "ChatGPT, GPT-6 Astra Pro",
+  "operator": "Li Botao",
+  "date": "2026-11-28",
+  "scientific_input_commit": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+  "input_tree": "6da8e88c63de96d5ff8edd83dca3d97cabe8bf13",
+  "pr": 166,
+  "issue": 149,
+  "head_unchanged_from_previous_science": true,
+  "commits_after_previous_science": 0,
+  "issue_status": "open",
+  "issue_assignee": "lbotao399-stack",
+  "map_version": "1.4.0",
+  "accepted_score": "2021/50",
+  "new_credit": "0",
+  "unchanged_B08_3": {
+    "id": "B08.3",
+    "acceptance": [
+      "Prove actual physical mass tuning at every regulator required by the construction and its specified coupling data, either by exact critical roots or by quantitatively controlled residuals sufficient for the original physical zero-soft-mass limit. Fixed-period ordered weak-coupling roots alone are insufficient.",
+      "Supply the existence estimates used by the chosen construction on the actual physical law. Opposite endpoint signs and a controlled response are a sufficient method, not additional mandatory assumptions when another complete existence proof is supplied.",
+      "If an output coupling is prescribed, solve the mass condition at that same physical coupling rather than at a different held-fixed parameter. A zero of a named auxiliary scalar coordinate is insufficient without its exact physical relation."
+    ],
+    "scope_boundary": "Actual per-regulator tuning with the required controlled physical residual, not uniform compatibility of the choices or the full critical source/locality domain. Exact roots and uniqueness are required only if the chosen argument uses them; the original physical zero-soft-mass limit is the target.",
+    "route_acceptance": [
+      "Construct actual Wilson bare masses on the prescribed interacting coupling data at every required cutoff, in a verified parameter interval, either with exact original Ward mass zero or with quantified residuals whose product with N tends to zero on the required sequence. Keep the original physical condition and every term needed by the tuning argument.",
+      "If a fixed physical output coupling is part of the chosen construction, provide simultaneous coupling/mass solvability; a fixed-bare-coupling bracket or an unproved mixed-response hypothesis does not meet that requirement."
+    ],
+    "remaining_leaves": [
+      {
+        "id": "B08.3.3",
+        "credit_units": 5,
+        "acceptance": [
+          "On one declared actual construction family with the common coupling data fixed, prove a strictly negative complete original physical numerator at the declared lower side of each required mass-search interval, for every required cutoff. Supply strict margins with sufficient cutoff dependence for their stated use.",
+          "The lower and upper search sides must belong to the same nonempty verified parameter interval and the same original physical coupling constraint. A constant K0, if used in g_N^2=K0/log N, is fixed once for the entire family and all children; it may not shrink with N or be chosen independently for this side. A finite prefix may be treated separately only if the whole declared required regulator set is covered.",
+          "Retain the complete signed gauge/Majorana law, all original current terms and every independent integration in P. Ordered reference signs, fixed-period weak-coupling neighborhoods, an unproved relative-current hypothesis or an auxiliary scalar sign do not complete this child.",
+          "If a fixed physical output coupling is prescribed, establish this negative signal on an actual mass search that already satisfies that same coupling constraint; a different held-fixed bare parameter does not qualify.",
+          "A separately reviewed proof of every unchanged original B08.3 acceptance, scope and route-specific clause discharges this child directly. This includes a complete controlled-residual construction without endpoint signs, exact roots, uniqueness, an electric/magnetic comparison or the particular source arguments described here. No new restriction is placed on a proved equivalent physical mass prescription."
+        ],
+        "scope_boundary": "A one-sided actual physical existence supplier. This does not force a usable numerator zero or complete the physical mass limit by itself."
+      },
+      {
+        "id": "B08.3.4",
+        "credit_units": 5,
+        "acceptance": [
+          "On exactly the construction family, coupling data and paired mass-search intervals declared for B08.3.3, prove a strictly positive complete original physical numerator at the declared upper side of every required interval. Supply strict margins with sufficient cutoff dependence for their stated use.",
+          "Use the same fixed positive K0 if that running-family parameter is chosen, the same full physical prescription and the same prescribed output coupling if present. Independent upper-side couplings or cutoff-dependent weakening do not qualify. The two sides must be ordered within one actual search interval.",
+          "Retain every field, source, clover term, thermal image and independent integration. An ordered reference endpoint, finite-period weak-coupling nonvanishing, a conditional comparison lemma or positivity of the source-free partition alone does not complete this actual sign statement.",
+          "A separately reviewed proof of every unchanged original B08.3 acceptance, scope and route-specific clause discharges this child directly. This includes a complete controlled-residual construction without endpoint signs, exact roots, uniqueness, an electric/magnetic comparison or the particular source arguments described here. No new restriction is placed on a proved equivalent physical mass prescription."
+        ],
+        "scope_boundary": "The other actual physical existence supplier. It shares the declared search data, not its unproved sign, with B08.3.3."
+      },
+      {
+        "id": "B08.3.5",
+        "credit_units": 8,
+        "acceptance": [
+          "Supply every remaining unchanged original B08.3 clause on the same complete physical family. Construct actual masses at every required regulator and the specified physical coupling, inside verified parameter domains, with either exact original physical mass zero or quantified residuals whose product with N tends to zero on the required Wilson sequence.",
+          "If using B08.3.3-B08.3.4, use the actual complete real continuous numerator to obtain its zeros and prove that a chosen zero is admissible for the original quotient, or produce nearby regular residual witnesses with the required physical limiting rate. A common numerator/denominator zero is not an admissible root. A theorem about an empty or only hypothetical critical zero set does not complete this child.",
+          "Provide all existence and response estimates actually used by the chosen construction, at the same actual coupling. If a fixed physical output coupling is prescribed, establish simultaneous mass/coupling solvability. Preserve all original source, defect, normalization and physical-unit terms. A named auxiliary coordinate root is insufficient without its proved exact physical relation.",
+          "For a residual construction, retain the full limiting quantifiers: for every positive physical precision, all sufficiently large required cutoffs admit a regular mass with smaller N-scaled mass, together with the actual choices or effective selection data the chosen construction needs. No prescribed stronger rate, uniqueness, nonzero tuning slope, uniformly bounded mixing, physical gap or exact root at every cutoff is added.",
+          "Uniform compatibility of the chosen masses as an interacting trajectory, and their full critical locality/source identification, remain B08.4 and B08.5. They are neither silently required here nor discharged by this child.",
+          "A separately reviewed proof of every unchanged original B08.3 acceptance, scope and route-specific clause discharges this child directly. This includes a complete controlled-residual construction without endpoint signs, exact roots, uniqueness, an electric/magnetic comparison or the particular source arguments described here. No new restriction is placed on a proved equivalent physical mass prescription."
+        ],
+        "scope_boundary": "The entire actual tuning remainder. This child does not earn points from a conditional witness search, from existence assumptions, or from administrative closure."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/inputs/original_condition.md",
+      "ref": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+      "blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/original_ward_common_zero_geometry.md",
+      "ref": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+      "blob": "878b4443251dbf02417eccb338b9781de718b051"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/shape/strict_physical_wronskian.md",
+      "ref": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+      "blob": "34f54280596bfc1cf3ee0f00cae5a18413ee9939"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_numerator_conditioning/mass/full_ward_numerator_calibration.md",
+      "ref": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+      "blob": "7045cdbdfecc4a2fb134032bbe202d44d89764ef"
+    },
+    {
+      "path": "n1/milestones/ledger.json",
+      "ref": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+      "blob": "789414e8b9e0d30e6597b959e58b0f8c9b6adaf5"
+    },
+    {
+      "path": "n1/milestones/B08_refinement_1_4.md",
+      "ref": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+      "blob": "30ade2d8014799b19211249bda3022a7e4898472"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/inputs/absolute_original_determinant_anchor.md",
+      "ref": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+      "blob": "78763b28c179c38dea01e473f99fcab8df8c4a31"
+    }
+  ]
+}

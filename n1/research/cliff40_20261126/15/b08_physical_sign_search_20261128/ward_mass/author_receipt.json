@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-28",
+  "operator": "Li Botao",
+  "author": "/root/ward_mass",
+  "actual_system": "ChatGPT, GPT-6 Astra Pro",
+  "task": "Issue 149 / cliff40-15 / original Wilson\u2013Majorana B08.3",
+  "scientific_input_commit": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+  "output_scope": "/workspace/scratch/453a03029434/tuning_physical_20261128/ward_mass",
+  "claim": "Complete original Wilson-convolution Dirichlet bound, bounded quarter-power commutator sandwich, exact complete c2 fractional-time price, and precise unrestricted relative-bound failure.",
+  "imported_results": [
+    "Original kinetic eigenvalues, physical source primitive and all original normalizations",
+    "Parent/acceptance exact link-current product identity (19)"
+  ],
+  "new_analytic_results": [
+    "Coefficient and full Casimir bound with constant4/beta",
+    "K-quarter sandwich bound12*sqrt(normK)/sqrt(beta), beta>=4",
+    "Explicit complete-operator unbounded half-power witnesses",
+    "Complete thermal c2(t-epsilon)<=c2(t)-2epsilon*centered_difference(c2)(t)"
+  ],
+  "command": "python3 -B verify_complete_wilson_link_commutator.py",
+  "observed_groups": 7,
+  "observed_internal_assertions": 15276,
+  "full_original_N36_gauge_integral_evaluated": false,
+  "score_credit": "0",
+  "review_status": "Separate acceptance_audit analytic review requested; author does not self-award acceptance.",
+  "frozen_files_sha256": {
+    "complete_wilson_link_commutator.md": "3e4cc8c6cb978c4a16ed6932e791a62bb978cec35671c2f3a33e54c5e16dcc6b",
+    "verify_complete_wilson_link_commutator.py": "e17d64cb67c171cdf31f1b1a3cdd2c419a4baf830d3c0ec0fa5eadf047b28ae7",
+    "complete_wilson_link_commutator_certificate.json": "24099449dd9a7b2db3442e03958086682208b58a8d06259c908b1cc79f487dd3",
+    "source_registry.json": "823a19a3a8a41a2802ef030bef5cc3dafe37c97ff0209aa663c9a6396c944708"
+  }
+}

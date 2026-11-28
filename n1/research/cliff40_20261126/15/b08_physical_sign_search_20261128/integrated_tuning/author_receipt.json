@@ -1,0 +1,136 @@
+{
+  "task": "Issue149 / cliff40-15, original Wilson\u2013Majorana B08.3 continuation",
+  "human_operator": "Li Botao (lbotao399-stack)",
+  "author": "ChatGPT, GPT-6 Astra Pro, agent /root/integrated_tuning",
+  "input_commit": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+  "live_PR166_head_rechecked": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+  "live_issue149_assignee_rechecked": "lbotao399-stack",
+  "date": "2026-11-28",
+  "runtime": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "sympy": "1.14.0"
+  },
+  "commands_executed_successfully": [
+    "python3 -I -B verify_original_flat_generator_jets.py",
+    "python3 -I -B verify_complete_thermal_cubic_covariance.py",
+    "python3 -I -B verify_complete_thermal_cubic_covariance.py --negative-mass",
+    "python3 -I -B verify_original_spatial_cubic_seed.py",
+    "python3 -I -B verify_original_spatial_cubic_seed.py --negative-mass",
+    "python3 -I -B review_rational_seed_independently.py --mass-sign 1 --cache-directory /workspace/scratch/453a03029434/physical_seed_cache",
+    "python3 -I -B review_rational_seed_independently.py --mass-sign -1 --cache-directory /workspace/scratch/453a03029434/physical_seed_cache"
+  ],
+  "failed_drafts_and_corrections": [
+    {
+      "attempt": "Initial local source-link count asserted12 per plane before collecting clover incidences.",
+      "observed_failure": "Exact incidence assertion failed.",
+      "correction": "The four base-incident links cancel; the independently verified count is8 per plane and48 overall. The corrected complete source polynomial was rerun."
+    },
+    {
+      "attempt": "First local-check JSON serialization retained a SymPy zero.",
+      "observed_failure": "All executed algebra assertions reached serialization, then JSON raised TypeError.",
+      "correction": "Converted the finite color totals to ordinary integers and reran the checker."
+    },
+    {
+      "attempt": "Initial modular closed-trace fixture formed a triple matrix product without reducing between the two multiplications.",
+      "observed_failure": "The bounded-coefficient assertion failed due to integer overflow in that draft.",
+      "correction": "Inserted the intermediate modular reduction; all12 independent complete-spinor tensor/trace comparisons passed. Production table coefficients are now independently computed over exact Gaussian integers, with every imaginary part verified zero."
+    },
+    {
+      "attempt": "Current GitHub file fetch was initially parsed as JSON.",
+      "observed_failure": "The connector returned complete Markdown contents, so JSON parsing failed.",
+      "correction": "Compared the returned complete text directly with the pinned source text; both original files match exactly at the live input commit."
+    }
+  ],
+  "proved_scope": "Exact full-source generator identity and actual complete N36 fourth-generator numerator/determinant nonvanishing at both signed mass-cap endpoints; exact algebraic spatial product table.",
+  "distinct_reviews": [
+    "/root/acceptance_audit: independent complete N3 direct six-fermion/table replay",
+    "/root/integrated_tuning: independent review of parent rational interval propagation and normalization; separate-prime consistency of large integer sums"
+  ],
+  "real_enclosure_authorship": "The real rational enclosures are the parent /root contribution, separately reviewed by this agent; they are not claimed as authored by the source-table reviewer.",
+  "remaining_gap": "No all-field weighted-Haar positivity certificate, physical gauge-integrated endpoint sign, actual tuned mass, or uniform fixed-K0 running-family residual has been established.",
+  "physical_interacting_gauge_integral_evaluated": false,
+  "score_credit": 0,
+  "files": {
+    "README.md": {
+      "sha256": "1170b031c0a5ed3d06e292dbd131a4291d514ac9436422d4d12487b17c2c43f7",
+      "bytes": 3932
+    },
+    "complete_original_spatial_cubic_product_table.json": {
+      "sha256": "723cdb93be6b3ddea8bb721e01a29a4c8c6d47b7f8812890e81afcf861ad4c5b",
+      "bytes": 1957933
+    },
+    "complete_thermal_cubic_covariance_negative.json": {
+      "sha256": "ca0b6d44898b43b03ee057e1cbefe0af755d8ef2bc9e1b839b66fb149e522c86",
+      "bytes": 1024
+    },
+    "complete_thermal_cubic_covariance_positive.json": {
+      "sha256": "a02dac62b94a15ea6d6baa8bedd6ea4d6d68d3f8396cefb394dfdd2681f56ad3",
+      "bytes": 1023
+    },
+    "independent_rational_seed_negative_review.json": {
+      "sha256": "7986fbf75da4c5ca794998be417c1cbedc8e5ff39268b7822cdc6b9fe776ccac",
+      "bytes": 3225
+    },
+    "independent_rational_seed_positive_review.json": {
+      "sha256": "a2fb463a01ac9595011c7c6fe49a834fa0e0a7825962bf87b1e442b5e17ec149",
+      "bytes": 3225
+    },
+    "original_flat_generator_jet_checks.json": {
+      "sha256": "898922f12709d315fe394a7ac43036dfe96141a4eb6c58a3bef8ec6e1392486d",
+      "bytes": 2915
+    },
+    "original_flat_generator_jets.md": {
+      "sha256": "a3ba41a839c95667034510c36bd1629eb8e509f2ccf9b86e4bce510d6e1551f4",
+      "bytes": 16052
+    },
+    "original_spatial_cubic_seed_negative.json": {
+      "sha256": "bfff245ac26f35cb76601fc9834b037807f8c14e3a2003a3c3d9770f21edb7f6",
+      "bytes": 2178
+    },
+    "original_spatial_cubic_seed_positive.json": {
+      "sha256": "7a057e2745d594bf67c7677a38fd76b7b50e6511f5c9cdf7d37e5e8c50c1cdd2",
+      "bytes": 2177
+    },
+    "review_rational_seed_independently.py": {
+      "sha256": "2776d2064195142a85c4d005a424c7a4ddb3e4f23b3ef00f87483aa7b21bdfbf",
+      "bytes": 10302
+    },
+    "source_registry.json": {
+      "sha256": "cb939d286c08a66535326afdde860e607924e5a374aeb653ea0920d89941d484",
+      "bytes": 1377
+    },
+    "verify_complete_thermal_cubic_covariance.py": {
+      "sha256": "5244f1db8b1210dd784103ece51c229d07135ce628d53dee64e4fe9aeb268b51",
+      "bytes": 9448
+    },
+    "verify_original_flat_generator_jets.py": {
+      "sha256": "8060614d23e585ec3a398e932883ef2e9fab785cee8486e371c43f5a7b0cf8e9",
+      "bytes": 12694
+    },
+    "verify_original_spatial_cubic_seed.py": {
+      "sha256": "e9a0884b78c917da4cd19d789472903d51040a429c496a27c41b9fefb5dbc5be",
+      "bytes": 16225
+    }
+  },
+  "all_declared_final_author_checks_passed": true,
+  "parent_final_proof_review": {
+    "proof_sha256": "2f3de4c67e1fcf026d8e2053dfc76beba67b0951ed53d5222b4901790cd6c186",
+    "checker_sha256": "95f05fe3070509a189564d9b3acb44ae034b7a5e8f6778bb82c3b57536a6cebe",
+    "all_claimed_counts_denominators_and_error_bounds_checked": true,
+    "all_six_final_dyadic_enclosures_replayed": true,
+    "strict_dyadic_boundary_fixture_passed": true,
+    "postcheck_command": "python3 -I -B with an inline Python script importing the final root checker, recomputing the displayed rational constants, and replaying dyadic_outer on both saved certificates and one exact-dyadic interval.",
+    "large_integer_sums_not_replayed_after_guard_only_edits": true,
+    "final_prose_scope_review": {
+      "source_kind_pair_counts_approved": {
+        "chi_chi": 2304,
+        "T0_chi": 1152
+      },
+      "minus_two_tau_cancellation_approved": "The products cancel at identical flat derivative values and after the two independent full gauge integrations; no pointwise cancellation is asserted for arbitrary unequal histories.",
+      "equations_and_arithmetic_unchanged": true,
+      "arithmetic_rerun_required": false,
+      "final_proof_frozen": true
+    }
+  }
+}

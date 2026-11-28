@@ -1,0 +1,50 @@
+{
+  "modulus": 100000081,
+  "certified_prime": true,
+  "primitive_generator": 17,
+  "all_thermal_fourier_labels": 1679616,
+  "full_original_fermion_coordinates": 20155392,
+  "free_inverse_Clifford_residuals_checked": 18475776,
+  "exact_original_bare_mass": "1/2592",
+  "discarded_fourier_labels": 0,
+  "input_commit": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+  "observable": "complete local cubic chi-source correlation",
+  "separation": [
+    12,
+    0,
+    0,
+    0
+  ],
+  "complete_spinor_matrix_mod_prime": [
+    [
+      0,
+      0,
+      0,
+      36193601
+    ],
+    [
+      0,
+      0,
+      63806480,
+      0
+    ],
+    [
+      0,
+      61010601,
+      0,
+      0
+    ],
+    [
+      38989480,
+      0,
+      0,
+      0
+    ]
+  ],
+  "coefficient_check_sha256": "8060614d23e585ec3a398e932883ef2e9fab785cee8486e371c43f5a7b0cf8e9",
+  "nonzero_over_Q_i": true,
+  "spatial_sink_sum_evaluated": false,
+  "physical_interacting_gauge_integral_evaluated": false,
+  "ordered_sign_established": false,
+  "all_passed": true
+}

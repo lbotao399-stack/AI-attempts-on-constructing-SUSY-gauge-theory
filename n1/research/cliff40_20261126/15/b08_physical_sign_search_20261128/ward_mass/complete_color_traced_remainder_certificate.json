@@ -1,0 +1,42 @@
+{
+  "assertions_by_group": {
+    "arbitrary_source_derivative_and_full_current_regrouping": 7,
+    "complete_SU2_matrix_and_Haar_conventions": 182,
+    "complete_color_trace_with_noncommuting_middle_source": 6
+  },
+  "checker_sha256": "429be9cf2db93c6889a6c765f6b3171d8f2f4d8dab4e87412e915d9d72f49af0",
+  "group_count": 3,
+  "internal_assertions": 195,
+  "proof_sha256": "098d1a56b5ac393ca8fc06cbd39f0f4470455bb6b12938e21447f2d66dc606e4",
+  "results": {
+    "arbitrary_source_derivative_and_full_current_regrouping": {
+      "arbitrary_full_coefficient_functions": true,
+      "both_source_derivative_remainders_retained": true,
+      "coefficient_of_original_electric_mark_in_quadratic_remainder": "-1/beta",
+      "full_one_bond_kinetic_cross_terms_retained": true,
+      "only_one_source_occurs_so_entrywise_derivation_retains_every_Fock_entry": true,
+      "open_spinor_index_unchanged": true
+    },
+    "complete_SU2_matrix_and_Haar_conventions": {
+      "all_fundamental_matrix_entries": true,
+      "all_three_color_generators": true,
+      "one_bond_Wilson_scalar_and_vector_parts_exact": true,
+      "original_left_bracket_sign": -1,
+      "original_right_bracket_sign": 1
+    },
+    "complete_color_trace_with_noncommuting_middle_source": {
+      "all_color_contractions": true,
+      "both_outgoing_and_incoming_signs": true,
+      "coincident_source_order_preserved": true,
+      "source_is_noncommuting_symbol": true
+    }
+  },
+  "scope": {
+    "exact_operator_algebra_checks_only": true,
+    "numerator_sign_or_tuned_mass_proved": false,
+    "original_gauge_integral_evaluated": false,
+    "relative_current_smallness_proved": false,
+    "score_credit": "0"
+  },
+  "status": "passed"
+}

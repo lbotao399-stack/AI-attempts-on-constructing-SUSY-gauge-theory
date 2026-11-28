@@ -1,0 +1,43 @@
+{
+  "reviewer": "/root/ward_mass",
+  "system": "ChatGPT, GPT-6 Astra Pro",
+  "operator": "Li Botao",
+  "date": "2026-11-28",
+  "checker_sha256": "472c13651f746d340b78a8662ac145e8f5406f34c1212973516a28e970327438",
+  "replay_passed": true,
+  "records": [
+    {
+      "mass": "1/2592",
+      "max_residual_numerator": "312922018",
+      "full_sites": 1679616,
+      "full_coordinates": 20155392,
+      "error": "156461009/98001321673230277477451886940349244899328",
+      "portable_error": "1/2^88",
+      "matches_author_certificate": true
+    },
+    {
+      "mass": "-1/2592",
+      "max_residual_numerator": "284799554",
+      "full_sites": 1679616,
+      "full_coordinates": 20155392,
+      "error": "142399777/98001321673230277477451886940349244899328",
+      "portable_error": "1/2^88",
+      "matches_author_certificate": true
+    }
+  ],
+  "exact_residual_coordinates_replayed": 3359232,
+  "elapsed_seconds": 8.668907163999393,
+  "analytic_checks": [
+    "complete flat D dagger D scalar identity",
+    "both original thermal seam signs",
+    "all AP temporal modes give gap 1/18",
+    "full inverse D dagger H Clifford coefficient ordering",
+    "18 times 36 squared residual column bound",
+    "all spinor coefficient error bounded by full block norm"
+  ],
+  "exclusions": [
+    "No interacting gauge integral evaluated",
+    "No original endpoint numerator sign or mass root inferred",
+    "No score credit"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, coordinating agent /root",
+  "human_operator": "Li Botao",
+  "concurrent_commit": "f3692cd2fc578b86139bd51bf7a3cdeee04b4c5c",
+  "review_type": "Distinct internal AI analytic review and full balanced-field checker replay; contribution boundaries disclosed",
+  "reviewed_files": [
+    {
+      "path": "integrated_tuning/concurrent_bridge/balanced_central_generator_bridge.md",
+      "sha256": "987098e77b92af54804a795b84b28883112bab191bfc837a59f31f1cbb86470e"
+    },
+    {
+      "path": "integrated_tuning/concurrent_bridge/verify_balanced_central_generator_bridge.py",
+      "sha256": "0147a5e38044bb569a2b588a93e4cfcbaf1e7482abeaf67387de9d92285a9b46"
+    },
+    {
+      "path": "integrated_tuning/concurrent_bridge/balanced_central_generator_bridge_checks.json",
+      "sha256": "3a122de1003844666d8300fd5b69fe6b8c3cecea6d9b637af6522c480a45f662"
+    },
+    {
+      "path": "ward_mass/concurrent_actual_source_synthesis.md",
+      "sha256": "c41a8f9531354c1a01b8c95af430c4f507d3bec1e5b037e21832d1e3242845a5"
+    }
+  ],
+  "analytic_checks": [
+    "At even N36 the entire periodic central field has electric plaquettes minusI and magnetic plaquettes plusI; each adjoint link and its original first derivative remain exactly the identity-field values.",
+    "All24 electric clover incidences reverse, every other original source term and every thermal sign remains.",
+    "The complete second-generator drift Hessian still has only one-plaquette support and cannot join the distant original sources; the exact cubic and fourth-order binomial normalizations are unchanged.",
+    "The modular nonzero values certify actual nonzero real evaluations because the original full covariance and complete trace coefficients are real and all field-reduction denominators are invertible.",
+    "Every function in the concurrent total-action/readout-ideal correction class has zero generator at the same balanced pair; the actual third-generator correction has nonzero generator and therefore escapes that class.",
+    "The same Pfaffian at both fields and the nonzero2310899 residue difference prove independence of the two local evaluation directions, with no global-field inference.",
+    "For the full centered-chi four-step norm, the two squares give c2(t+2) and c2(t-2); cyclic factor composition makes each cross term exactly c2(t). The norm equals the displayed second difference divided by4.",
+    "Both original mixed readouts obey full-output Cauchy with the same positive current norm. The two-product triangle bound gives the stated factor2 for the actual numerator contribution without changing its independent gauge integrals."
+  ],
+  "contributions_disclosed": [
+    "The coordinator separately proposed the central incidence sign argument and square-scaled local correction.",
+    "The coordinator supplied the large-positive-mass hopping/polynomial reality argument; the source author independently checked it and the acceptance reviewer separately reviews it.",
+    "The remainder source-norm synthesis was authored by /root/ward_mass and checked here by direct trace factor composition."
+  ],
+  "executed_replay": {
+    "command": "python -I -B tuning_physical_20261128/integrated_tuning/concurrent_bridge/verify_balanced_central_generator_bridge.py --check",
+    "working_directory": "/workspace/scratch/453a03029434",
+    "exit_code": 0,
+    "N": 36,
+    "mass": "1/2592",
+    "fourth_numerator_mod_prime": 5747037,
+    "fourth_determinant_mod_prime": 72965639,
+    "full_original_fermion_coordinates": 20155392,
+    "complete_spatial_sinks": 46656,
+    "primary_files_unchanged": true
+  },
+  "limits": [
+    "No balanced-field ordered sign was extracted from modular arithmetic.",
+    "Positive square-scaled generator value is local; no all-field corrected-kernel inequality follows.",
+    "The current-bearing remainder norm and its needed leading-term comparison remain unproved.",
+    "No actual integrated sign, tuned mass, running-family residual or new score credit."
+  ],
+  "decision": "Accept bounded additional results with the stated hypotheses and contribution disclosures;score40.42 remains unchanged."
+}
