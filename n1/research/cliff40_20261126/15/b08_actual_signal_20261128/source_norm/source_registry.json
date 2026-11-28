@@ -1,0 +1,70 @@
+{
+  "input_commit": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+  "input_tree": "6da8e88c63de96d5ff8edd83dca3d97cabe8bf13",
+  "manifest_sha256": "4b3f579b230a38aa6d5c01b78893632a5fa1bed08854d146eacff84a4138b5c1",
+  "sources": [
+    {
+      "input_commit": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+      "input_path": "n1/research/cliff40_20261126/15/b08_finite_response/signal/sources/physical_current_discrete_wronskian.md",
+      "local_copy": "sources/physical_current_discrete_wronskian.md",
+      "git_blob_sha1": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528",
+      "bytes": 17900,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/db0a458c9ade46752a5707064ee9f1e0166d0bdb/n1/research/cliff40_20261126/15/b08_finite_response/signal/sources/physical_current_discrete_wronskian.md"
+    },
+    {
+      "input_commit": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+      "input_path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md",
+      "local_copy": "sources/original_electric_magnetic_derivative_gram.md",
+      "git_blob_sha1": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df",
+      "bytes": 21857,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/db0a458c9ade46752a5707064ee9f1e0166d0bdb/n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md"
+    },
+    {
+      "input_commit": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+      "input_path": "n1/research/cliff40_20261126/15/b08_relative_transport_20261128/relative_current/sources/current_and_ward.md",
+      "local_copy": "sources/current_and_ward.md",
+      "git_blob_sha1": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "bytes": 17273,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/db0a458c9ade46752a5707064ee9f1e0166d0bdb/n1/research/cliff40_20261126/15/b08_relative_transport_20261128/relative_current/sources/current_and_ward.md"
+    },
+    {
+      "input_commit": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+      "input_path": "n1/research/cliff40_20261126/15/b08_relative_transport_20261128/relative_current/sources/relative_current_endpoint_certificate.md",
+      "local_copy": "sources/relative_current_endpoint_certificate.md",
+      "git_blob_sha1": "f9d0c85f533ba487f0870fb211bdbc642c9d6941",
+      "sha256": "0a2a602226b1f84e27630dd307c1c89715a1928e3dec06f8ba33feb2d894dc7b",
+      "bytes": 8286,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/db0a458c9ade46752a5707064ee9f1e0166d0bdb/n1/research/cliff40_20261126/15/b08_relative_transport_20261128/relative_current/sources/relative_current_endpoint_certificate.md"
+    },
+    {
+      "input_commit": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+      "input_path": "n1/research/cliff40_20261126/15/b08_relative_transport_20261128/relative_current/massive_rough_current_transport.md",
+      "local_copy": "sources/massive_rough_current_transport.md",
+      "git_blob_sha1": "502731cd30686b4995910091838a5c85aae90304",
+      "sha256": "a12d719b86de2e38a7915f708e9cb26ff2bb27db7dfa7ebf71d3f1cbfb140100",
+      "bytes": 14035,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/db0a458c9ade46752a5707064ee9f1e0166d0bdb/n1/research/cliff40_20261126/15/b08_relative_transport_20261128/relative_current/massive_rough_current_transport.md"
+    },
+    {
+      "input_commit": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+      "input_path": "n1/research/cliff40_20261126/15/b08_relative/determinant/sources/thermal_response.md",
+      "local_copy": "sources/thermal_response.md",
+      "git_blob_sha1": "23fdfe029212e1ea07a638a82aeb67a2a63dc7e4",
+      "sha256": "698530ada155de378f8d253223a01626a196038f6cdda30c37fde86f7c2e4e31",
+      "bytes": 8683,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/db0a458c9ade46752a5707064ee9f1e0166d0bdb/n1/research/cliff40_20261126/15/b08_relative/determinant/sources/thermal_response.md"
+    },
+    {
+      "input_commit": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+      "input_path": "n1/research/cliff40_20261126/15/b08_relative_transport_20261128/plaquette_control/sources/source_transfer_theorem.md",
+      "local_copy": "sources/source_transfer_theorem.md",
+      "git_blob_sha1": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+      "bytes": 23939,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/db0a458c9ade46752a5707064ee9f1e0166d0bdb/n1/research/cliff40_20261126/15/b08_relative_transport_20261128/plaquette_control/sources/source_transfer_theorem.md"
+    }
+  ]
+}

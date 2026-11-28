@@ -1,0 +1,80 @@
+{
+  "human_operator": "Li Botao",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/actual_signal_454",
+  "input_commit": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+  "input_tree": "6da8e88c63de96d5ff8edd83dca3d97cabe8bf13",
+  "work_scope": "isolated author packet; no canonical edit or publication",
+  "claimed_status": "actual source relative estimate unresolved; no scientific credit claimed",
+  "commands_run": [
+    "python3 -I -B verify_actual_source_relative_boundary.py",
+    "python3 -I -B verify_actual_source_relative_boundary.py --check"
+  ],
+  "last_check": {
+    "exit_code": 0,
+    "scientific_groups": 4,
+    "scientific_internal_assertions": 136,
+    "source_files_verified": 7
+  },
+  "files": [
+    {
+      "path": "WORK_PACKET.md",
+      "bytes": 2091,
+      "sha256": "fd7708232ba43ced07f5ea915e281041235e874ba52cdc2437789c6d20467ce5"
+    },
+    {
+      "path": "actual_source_relative_boundary.md",
+      "bytes": 19138,
+      "sha256": "8b9cb8d3731edbb29b539fccea91ffad3ca5b0fdd1dad94ba0d7cd6262b4d551"
+    },
+    {
+      "path": "verify_actual_source_relative_boundary.py",
+      "bytes": 14852,
+      "sha256": "927a25b5937dba30e2e252e82b57cc4fc59811a9a42b49516f742a7572e50590"
+    },
+    {
+      "path": "actual_source_relative_boundary_certificate.json",
+      "bytes": 6749,
+      "sha256": "7404f8d6de0154bb9d350f5e01735a5627cff94476a32ccf89f024496fa4981b"
+    },
+    {
+      "path": "source_registry.json",
+      "bytes": 5157,
+      "sha256": "690bb2928f3bcd2a27e63d9e7bef30e0a98ac13f750be0cc9f57518fd4c0f0fa"
+    },
+    {
+      "path": "sources/current_and_ward.md",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "path": "sources/massive_rough_current_transport.md",
+      "bytes": 14035,
+      "sha256": "a12d719b86de2e38a7915f708e9cb26ff2bb27db7dfa7ebf71d3f1cbfb140100"
+    },
+    {
+      "path": "sources/original_electric_magnetic_derivative_gram.md",
+      "bytes": 21857,
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df"
+    },
+    {
+      "path": "sources/physical_current_discrete_wronskian.md",
+      "bytes": 17900,
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528"
+    },
+    {
+      "path": "sources/relative_current_endpoint_certificate.md",
+      "bytes": 8286,
+      "sha256": "0a2a602226b1f84e27630dd307c1c89715a1928e3dec06f8ba33feb2d894dc7b"
+    },
+    {
+      "path": "sources/source_transfer_theorem.md",
+      "bytes": 23939,
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "path": "sources/thermal_response.md",
+      "bytes": 8683,
+      "sha256": "698530ada155de378f8d253223a01626a196038f6cdda30c37fde86f7c2e4e31"
+    }
+  ]
+}

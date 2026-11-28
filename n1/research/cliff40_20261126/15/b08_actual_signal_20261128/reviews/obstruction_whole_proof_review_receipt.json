@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "human_operator": "Li Botao",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/current_sign_454",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/scope_454",
+  "input_commit": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+  "input_tree": "6da8e88c63de96d5ff8edd83dca3d97cabe8bf13",
+  "decision": "Accept exact constant-positive-margin obstruction for the declared correction class. No physical sign or admissibility theorem.",
+  "new_credit_rational": "0",
+  "reviewed_artifacts": [
+    {
+      "path": "/workspace/scratch/b6160f8cb825/signal454-sign/certificate_ansatz_obstruction.md",
+      "bytes": 13264,
+      "sha256": "6fe612c229dbca8e48d54aa04439761bcd7d8a7f3368edfa1b72952282f25176",
+      "git_blob_sha1": "a279208fa9c75d52d303df3777d036ed3a0d3c80"
+    },
+    {
+      "path": "/workspace/scratch/b6160f8cb825/signal454-sign/verify_certificate_ansatz_obstruction.py",
+      "bytes": 7919,
+      "sha256": "8bdb568dac7b068c0f7c754884e4555ff9ab8f0d6b4acc3ea150949171823d83",
+      "git_blob_sha1": "3cb98aa9ce40dcffa1cee565755d6eaf9069400a"
+    },
+    {
+      "path": "/workspace/scratch/b6160f8cb825/signal454-sign/certificate_ansatz_obstruction_checks.json",
+      "bytes": 2700,
+      "sha256": "242a14054a18c67bd2edaa06c45e26a41633b640ff4586ec0e0c59ecc5a50a53",
+      "git_blob_sha1": "13df476393e1f37a7492face6dce9dd67212de1c"
+    }
+  ],
+  "immutable_sources": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_integrated_certificates_20261128/integrated_tuning/weighted_haar_sign_certificates.md",
+      "bytes": 18774,
+      "sha256": "d988e8d02cac52c3ec2914dae7a043ac11db37b4c25020ea61919af7b0b3ff34",
+      "git_blob_sha1": "4036f1d4385feb8657900108687f7406907f4e3d",
+      "matches_input_tree": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/signal/sources/current_and_ward.md",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "git_blob_sha1": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "matches_input_tree": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md",
+      "bytes": 21857,
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df",
+      "git_blob_sha1": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "matches_input_tree": true
+    }
+  ],
+  "review_artifacts": [
+    {
+      "path": "/workspace/scratch/b6160f8cb825/signal454-scope/obstruction_whole_proof_review.md",
+      "bytes": 8326,
+      "sha256": "5f0b050e1fd38679ff0a326063e72125c16b7a349da6de206564e01795e5650b",
+      "git_blob_sha1": "adaa04fd7d35a2b8fad02111f32bbc51c805bd98"
+    },
+    {
+      "path": "/workspace/scratch/b6160f8cb825/signal454-scope/review_obstruction.py",
+      "bytes": 3923,
+      "sha256": "5263fc2735dec06e9ca49611a8046c9e7e14b2b18af9645e28bdac4be7b1de25",
+      "git_blob_sha1": "c5bd8f1b4e4f150e5060a278c791055cb4e00319"
+    },
+    {
+      "path": "/workspace/scratch/b6160f8cb825/signal454-scope/obstruction_independent_replay.json",
+      "bytes": 1306,
+      "sha256": "0fee0de7054b663ee06e533a208f68433205544542f9631c37f7edf653f04f59",
+      "git_blob_sha1": "e9da9a2460d57086208cd5fb2f9cd07742949858"
+    },
+    {
+      "path": "/workspace/scratch/b6160f8cb825/signal454-scope/author_replay/final_obstruction_replay.json",
+      "bytes": 2702,
+      "sha256": "ae715d524da964aa2a7d8097e8c73c28ff1d07a577163b50aaadac81607b2468",
+      "git_blob_sha1": "b742a966b51a99f0a14a1a835497448e5b5d1114"
+    }
+  ],
+  "commands_actually_run": [
+    "python3 -I -B /workspace/scratch/b6160f8cb825/signal454-scope/review_obstruction.py",
+    "python3 -I -B /workspace/scratch/b6160f8cb825/signal454-sign/verify_certificate_ansatz_obstruction.py --source-root /workspace/scratch/b6160f8cb825/susy-live --output /workspace/scratch/b6160f8cb825/signal454-scope/author_replay/final_obstruction_replay.json"
+  ],
+  "primary_author_groups": 4,
+  "reviewer_replay_additional_primary_groups": 0,
+  "full_physical_integral_evaluated": false,
+  "formal_proof_verification": false,
+  "scope_exclusions": [
+    "No rejection of nonnegative certificates vanishing at the witness",
+    "No obstruction to arbitrary scalar or general vector corrections",
+    "No fieldwise substitution of the integrated Ward identity",
+    "Complete b_i and cubic-defect representatives remain outside the obstructed ideal",
+    "No actual integrated sign or tuned mass supplied",
+    "No new scoring refinement adopted"
+  ]
+}

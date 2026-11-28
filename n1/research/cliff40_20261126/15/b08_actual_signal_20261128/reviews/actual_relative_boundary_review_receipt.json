@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "human_operator": "Li Botao",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/actual_signal_454",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/scope_454",
+  "input_commit": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+  "input_tree": "6da8e88c63de96d5ff8edd83dca3d97cabe8bf13",
+  "decision": "Accepted complete source-response boundary at stated scopes; no actual Wilson signal or admissibility supplier",
+  "new_credit_rational": "0",
+  "reviewed_artifacts": [
+    {
+      "path": "/workspace/scratch/b6160f8cb825/signal454-actual/actual_source_relative_boundary.md",
+      "bytes": 19138,
+      "sha256": "8b9cb8d3731edbb29b539fccea91ffad3ca5b0fdd1dad94ba0d7cd6262b4d551",
+      "git_blob_sha1": "581a54c6862332bd73c9f1849ca862529f1813e8"
+    },
+    {
+      "path": "/workspace/scratch/b6160f8cb825/signal454-actual/verify_actual_source_relative_boundary.py",
+      "bytes": 14852,
+      "sha256": "927a25b5937dba30e2e252e82b57cc4fc59811a9a42b49516f742a7572e50590",
+      "git_blob_sha1": "ad864dd09abe18a63f01138c1d688fa9061f4476"
+    },
+    {
+      "path": "/workspace/scratch/b6160f8cb825/signal454-actual/actual_source_relative_boundary_certificate.json",
+      "bytes": 6749,
+      "sha256": "7404f8d6de0154bb9d350f5e01735a5627cff94476a32ccf89f024496fa4981b",
+      "git_blob_sha1": "fd2db7d8a60eb9a300e4dbade1dfc9abc24327a6"
+    },
+    {
+      "path": "/workspace/scratch/b6160f8cb825/signal454-actual/source_registry.json",
+      "bytes": 5157,
+      "sha256": "690bb2928f3bcd2a27e63d9e7bef30e0a98ac13f750be0cc9f57518fd4c0f0fa",
+      "git_blob_sha1": "332da75068acc5ab68576ec2b1c96dbcf23b7fe5"
+    }
+  ],
+  "review_artifacts": [
+    {
+      "path": "/workspace/scratch/b6160f8cb825/signal454-scope/actual_relative_boundary_whole_proof_review.md",
+      "bytes": 8959,
+      "sha256": "e998fcd70ac5b182f4ba0f719d911e8dc28974fff729bef8ae3231b9d6c84220",
+      "git_blob_sha1": "9f1f12ce7cedcaa4ff520826ec6a12b5c96c423c"
+    },
+    {
+      "path": "/workspace/scratch/b6160f8cb825/signal454-scope/relative_boundary_independent_algebra.json",
+      "bytes": 688,
+      "sha256": "5c2f0e3be301ee6e2edf2e3806fc1245971fdecbbd365fc271d9468dd1d3bc48",
+      "git_blob_sha1": "f1e353347ec7d1d7b43a327d773ecaf39e3284f5"
+    }
+  ],
+  "immutable_sources": [
+    {
+      "path": "/workspace/scratch/b6160f8cb825/signal454-actual/sources/physical_current_discrete_wronskian.md",
+      "bytes": 17900,
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528",
+      "git_blob_sha1": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+      "input_path": "n1/research/cliff40_20261126/15/b08_finite_response/signal/sources/physical_current_discrete_wronskian.md",
+      "matches_input_tree": true
+    },
+    {
+      "path": "/workspace/scratch/b6160f8cb825/signal454-actual/sources/original_electric_magnetic_derivative_gram.md",
+      "bytes": 21857,
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df",
+      "git_blob_sha1": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "input_path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md",
+      "matches_input_tree": true
+    },
+    {
+      "path": "/workspace/scratch/b6160f8cb825/signal454-actual/sources/current_and_ward.md",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "git_blob_sha1": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "input_path": "n1/research/cliff40_20261126/15/b08_relative_transport_20261128/relative_current/sources/current_and_ward.md",
+      "matches_input_tree": true
+    },
+    {
+      "path": "/workspace/scratch/b6160f8cb825/signal454-actual/sources/relative_current_endpoint_certificate.md",
+      "bytes": 8286,
+      "sha256": "0a2a602226b1f84e27630dd307c1c89715a1928e3dec06f8ba33feb2d894dc7b",
+      "git_blob_sha1": "f9d0c85f533ba487f0870fb211bdbc642c9d6941",
+      "input_path": "n1/research/cliff40_20261126/15/b08_relative_transport_20261128/relative_current/sources/relative_current_endpoint_certificate.md",
+      "matches_input_tree": true
+    },
+    {
+      "path": "/workspace/scratch/b6160f8cb825/signal454-actual/sources/massive_rough_current_transport.md",
+      "bytes": 14035,
+      "sha256": "a12d719b86de2e38a7915f708e9cb26ff2bb27db7dfa7ebf71d3f1cbfb140100",
+      "git_blob_sha1": "502731cd30686b4995910091838a5c85aae90304",
+      "input_path": "n1/research/cliff40_20261126/15/b08_relative_transport_20261128/relative_current/massive_rough_current_transport.md",
+      "matches_input_tree": true
+    },
+    {
+      "path": "/workspace/scratch/b6160f8cb825/signal454-actual/sources/thermal_response.md",
+      "bytes": 8683,
+      "sha256": "698530ada155de378f8d253223a01626a196038f6cdda30c37fde86f7c2e4e31",
+      "git_blob_sha1": "23fdfe029212e1ea07a638a82aeb67a2a63dc7e4",
+      "input_path": "n1/research/cliff40_20261126/15/b08_relative/determinant/sources/thermal_response.md",
+      "matches_input_tree": true
+    },
+    {
+      "path": "/workspace/scratch/b6160f8cb825/signal454-actual/sources/source_transfer_theorem.md",
+      "bytes": 23939,
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+      "git_blob_sha1": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "input_path": "n1/research/cliff40_20261126/15/b08_relative_transport_20261128/plaquette_control/sources/source_transfer_theorem.md",
+      "matches_input_tree": true
+    }
+  ],
+  "command_actually_run": "python3 -I -B /workspace/scratch/b6160f8cb825/signal454-actual/verify_actual_source_relative_boundary.py --check",
+  "primary_scientific_groups": 4,
+  "internal_assertions_not_additional_groups": 136,
+  "reviewer_additional_primary_groups": 0,
+  "full_original_physical_integral_evaluated": false,
+  "actual_tuned_mass": false,
+  "actual_relative_smallness": false,
+  "original_coupling_family_unchanged": true,
+  "scope_boundaries": [
+    "Exact Cauchy form has the actual denominator but no proved small ratio",
+    "Finite thermal examples are auxiliary, not the original Wilson model",
+    "All128 states, four spinor outputs, both images and normalization subtraction retained",
+    "T applied to a constant physical vacuum has infinite support; this is not an assertion about every current column",
+    "Weighted representation-tail estimates remain possible"
+  ]
+}

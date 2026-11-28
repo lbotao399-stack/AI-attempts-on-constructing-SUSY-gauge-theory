@@ -1,0 +1,437 @@
+{
+  "schema_version": 1,
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/scope_454",
+  "review_kind": "Internal AI acceptance and novelty audit",
+  "input_commit": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+  "input_tree": "6da8e88c63de96d5ff8edd83dca3d97cabe8bf13",
+  "parent_commit": "292281db6a504abbd983c7c327ad70231bd6afeb",
+  "input_tree_complete": true,
+  "live_issue": {
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/149",
+    "state": "open",
+    "assignees": [
+      "lbotao399-stack"
+    ],
+    "comments_read": 11,
+    "latest_comment_id": 7234042804,
+    "latest_handoff_predates_scientific_input": true,
+    "read_through_github_connector_by_reviewer": true
+  },
+  "canonical_map": "1.4.0",
+  "input_scores": {
+    "native_original": {
+      "numerator": 25,
+      "denominator": 1
+    },
+    "native_corners": {
+      "numerator": 26,
+      "denominator": 1
+    },
+    "wilson_majorana": {
+      "numerator": 2021,
+      "denominator": 50
+    }
+  },
+  "new_credit_rational": "0",
+  "score_target_established": false,
+  "retained_parent_fields": {
+    "id": true,
+    "title": true,
+    "credit_units": true,
+    "acceptance": true,
+    "scope_boundary": true,
+    "depends_on_parts": true,
+    "route_acceptance": true
+  },
+  "retained_entire_sibling_records": {
+    "B08.4": true,
+    "B08.5": true
+  },
+  "original_B08_3": {
+    "id": "B08.3",
+    "title": "Actual physical mass tuning at each required regulator",
+    "credit_units": 1,
+    "acceptance": [
+      "Prove actual physical mass tuning at every regulator required by the construction and its specified coupling data, either by exact critical roots or by quantitatively controlled residuals sufficient for the original physical zero-soft-mass limit. Fixed-period ordered weak-coupling roots alone are insufficient.",
+      "Supply the existence estimates used by the chosen construction on the actual physical law. Opposite endpoint signs and a controlled response are a sufficient method, not additional mandatory assumptions when another complete existence proof is supplied.",
+      "If an output coupling is prescribed, solve the mass condition at that same physical coupling rather than at a different held-fixed parameter. A zero of a named auxiliary scalar coordinate is insufficient without its exact physical relation."
+    ],
+    "scope_boundary": "Actual per-regulator tuning with the required controlled physical residual, not uniform compatibility of the choices or the full critical source/locality domain. Exact roots and uniqueness are required only if the chosen argument uses them; the original physical zero-soft-mass limit is the target.",
+    "depends_on_parts": [
+      "B08.1",
+      "B08.2"
+    ],
+    "route_acceptance": {
+      "native_original": [
+        "Show actual tuning of the declared native physical soft-mass condition at every required regulator, with either exact zeros or quantitative residuals sufficient for this route's physical zero-soft-mass limit, using its full source functional and coupling data. A bare scalar mass value alone is not the acceptance statement."
+      ],
+      "native_corners": [
+        "Show actual tuning of the declared native physical soft-mass condition at every required regulator, with either exact zeros or quantitative residuals sufficient for this route's physical zero-soft-mass limit, using its full source functional and coupling data. A bare scalar mass value alone is not the acceptance statement."
+      ],
+      "wilson_majorana": [
+        "Construct actual Wilson bare masses on the prescribed interacting coupling data at every required cutoff, in a verified parameter interval, either with exact original Ward mass zero or with quantified residuals whose product with N tends to zero on the required sequence. Keep the original physical condition and every term needed by the tuning argument.",
+        "If a fixed physical output coupling is part of the chosen construction, provide simultaneous coupling/mass solvability; a fixed-bare-coupling bracket or an unproved mixed-response hypothesis does not meet that requirement."
+      ]
+    }
+  },
+  "common_witness_rule": "Every actual-sign or tuning claim refers to the same construction manifest, required regulator family, physical prescription, coupling data and ordered intervals. In particular, if K0 is chosen it is a single fixed positive constant shared by all cutoffs and children. Separate existential choices of K0 for different children cannot be combined. No manifest statement or choice itself earns points.",
+  "credit_conjunction": "All five children together must satisfy every unchanged original B08.3 generic, route-specific and scope clause. The original parent acceptance text, scope, dependency list and one-fifth budget are retained. Its status remains incomplete until actual per-regulator tuning or controlled physical residuals are proved. B08.3.5 retains the entire actual-tuning remainder. Each child admits discharge by a complete alternative original B08.3 proof, so their conjunction is equivalent to the original acceptance, not a new bracket-only criterion. Only complete leaf weights are summed; the parent receives no extra credit.",
+  "current_B08_3_children": [
+    {
+      "id": "B08.3.1",
+      "title": "Complete actual critical singularity and residual geometry",
+      "credit_units": 1,
+      "acceptance": [
+        "On the same admitted actual physical mass domain and coupling data, prove the exact relation between common numerator/denominator zeros and the complete current responses that control critical admissibility; retain the analytic multiplicities and physical normalization.",
+        "For the original Wilson quotient, identify the local analytic ideals and minimum vanishing orders of (P, widehat delta) and (widehat tau_1, widehat tau_2), prove the genuine mixing pole at every determinant zero, and classify exactly when nearby regular masses can have arbitrarily small original physical mass. Excluded common-zero points must not be accepted as roots; nearby regular residual witnesses must not be discarded by an added bounded-mixing assumption.",
+        "The underlying strict full-current Wronskian, source identities and physical conditioning are imported B08.1/B08.2 inputs and receive no credit again here.",
+        "A separately reviewed proof of every unchanged original B08.3 acceptance, scope and route-specific clause discharges this child directly. This includes a complete controlled-residual construction without endpoint signs, exact roots, uniqueness, an electric/magnetic comparison or the particular source arguments described here. No new restriction is placed on a proved equivalent physical mass prescription."
+      ],
+      "scope_boundary": "A complete actual local singularity theorem; no actual zero or all-cutoff residual existence is inferred.",
+      "depends_on_parts": [
+        "B08.1",
+        "B08.2"
+      ],
+      "route_acceptance": {
+        "native_original": [
+          "This Wilson-focused refinement introduces no new native proof obligation or intermediate native completion credit. Completion of the unchanged whole native B08.3 statement discharges this child and the other four budget shares together. The five shares partition its former one-fifth budget; they are not five independently counted copies of a native result.",
+          "Prove actual physical mass tuning at every regulator required by the construction and its specified coupling data, either by exact critical roots or by quantitatively controlled residuals sufficient for the original physical zero-soft-mass limit. Fixed-period ordered weak-coupling roots alone are insufficient.",
+          "Supply the existence estimates used by the chosen construction on the actual physical law. Opposite endpoint signs and a controlled response are a sufficient method, not additional mandatory assumptions when another complete existence proof is supplied.",
+          "If an output coupling is prescribed, solve the mass condition at that same physical coupling rather than at a different held-fixed parameter. A zero of a named auxiliary scalar coordinate is insufficient without its exact physical relation.",
+          "Show actual tuning of the declared native physical soft-mass condition at every required regulator, with either exact zeros or quantitative residuals sufficient for this route's physical zero-soft-mass limit, using its full source functional and coupling data. A bare scalar mass value alone is not the acceptance statement."
+        ],
+        "native_corners": [
+          "This Wilson-focused refinement introduces no new native proof obligation or intermediate native completion credit. Completion of the unchanged whole native B08.3 statement discharges this child and the other four budget shares together. The five shares partition its former one-fifth budget; they are not five independently counted copies of a native result.",
+          "Prove actual physical mass tuning at every regulator required by the construction and its specified coupling data, either by exact critical roots or by quantitatively controlled residuals sufficient for the original physical zero-soft-mass limit. Fixed-period ordered weak-coupling roots alone are insufficient.",
+          "Supply the existence estimates used by the chosen construction on the actual physical law. Opposite endpoint signs and a controlled response are a sufficient method, not additional mandatory assumptions when another complete existence proof is supplied.",
+          "If an output coupling is prescribed, solve the mass condition at that same physical coupling rather than at a different held-fixed parameter. A zero of a named auxiliary scalar coordinate is insufficient without its exact physical relation.",
+          "Show actual tuning of the declared native physical soft-mass condition at every required regulator, with either exact zeros or quantitative residuals sufficient for this route's physical zero-soft-mass limit, using its full source functional and coupling data. A bare scalar mass value alone is not the acceptance statement."
+        ],
+        "wilson_majorana": [
+          "Apply every displayed child clause to the original full Wilson Ward condition and complete normalized source functional; retain the spatially periodic and temporally antiperiodic Majorana law, all clover leaves and both independent histories for products of integrated amplitudes.",
+          "A separately reviewed proof of every unchanged original B08.3 acceptance, scope and route-specific clause discharges this child directly. This includes a complete controlled-residual construction without endpoint signs, exact roots, uniqueness, an electric/magnetic comparison or the particular source arguments described here. No new restriction is placed on a proved equivalent physical mass prescription."
+        ]
+      },
+      "absolute_weight_rational": "1/100",
+      "wilson_status": "complete"
+    },
+    {
+      "id": "B08.3.2",
+      "title": "Strict actual electric and magnetic current responses",
+      "credit_units": 1,
+      "acceptance": [
+        "On the actual admitted signed mass/coupling domain, establish that every nonzero real combination of the complete original electric and magnetic marked columns is noncommuting and excludes the full constant-spinor-twist equality case, retaining every original source term and the coherent adjoint.",
+        "Deduce the positive definite real centered-derivative Gram form and strict self-Wronskian for every such real combination, with both thermal orientations and the exact centered difference. Retain the exact full mixed readouts; a positive selfresponse must not be substituted for tau_1 or tau_2.",
+        "The previously accepted strictness and faithfulness of the full chi alone, undifferentiated Gram positivity, and the inherited transfer construction are supporting inputs without new credit. All electric, magnetic and real-pencil conclusions in this statement count together as one child.",
+        "A separately reviewed proof of every unchanged original B08.3 acceptance, scope and route-specific clause discharges this child directly. This includes a complete controlled-residual construction without endpoint signs, exact roots, uniqueness, an electric/magnetic comparison or the particular source arguments described here. No new restriction is placed on a proved equivalent physical mass prescription."
+      ],
+      "scope_boundary": "Actual two-current strictness only. No lower cutoff rate, mixed-response nonvanishing, actual numerator zero or tuning existence follows.",
+      "depends_on_parts": [
+        "B08.1",
+        "B08.2"
+      ],
+      "route_acceptance": {
+        "native_original": [
+          "This Wilson-focused refinement introduces no new native proof obligation or intermediate native completion credit. Completion of the unchanged whole native B08.3 statement discharges this child and the other four budget shares together. The five shares partition its former one-fifth budget; they are not five independently counted copies of a native result.",
+          "Prove actual physical mass tuning at every regulator required by the construction and its specified coupling data, either by exact critical roots or by quantitatively controlled residuals sufficient for the original physical zero-soft-mass limit. Fixed-period ordered weak-coupling roots alone are insufficient.",
+          "Supply the existence estimates used by the chosen construction on the actual physical law. Opposite endpoint signs and a controlled response are a sufficient method, not additional mandatory assumptions when another complete existence proof is supplied.",
+          "If an output coupling is prescribed, solve the mass condition at that same physical coupling rather than at a different held-fixed parameter. A zero of a named auxiliary scalar coordinate is insufficient without its exact physical relation.",
+          "Show actual tuning of the declared native physical soft-mass condition at every required regulator, with either exact zeros or quantitative residuals sufficient for this route's physical zero-soft-mass limit, using its full source functional and coupling data. A bare scalar mass value alone is not the acceptance statement."
+        ],
+        "native_corners": [
+          "This Wilson-focused refinement introduces no new native proof obligation or intermediate native completion credit. Completion of the unchanged whole native B08.3 statement discharges this child and the other four budget shares together. The five shares partition its former one-fifth budget; they are not five independently counted copies of a native result.",
+          "Prove actual physical mass tuning at every regulator required by the construction and its specified coupling data, either by exact critical roots or by quantitatively controlled residuals sufficient for the original physical zero-soft-mass limit. Fixed-period ordered weak-coupling roots alone are insufficient.",
+          "Supply the existence estimates used by the chosen construction on the actual physical law. Opposite endpoint signs and a controlled response are a sufficient method, not additional mandatory assumptions when another complete existence proof is supplied.",
+          "If an output coupling is prescribed, solve the mass condition at that same physical coupling rather than at a different held-fixed parameter. A zero of a named auxiliary scalar coordinate is insufficient without its exact physical relation.",
+          "Show actual tuning of the declared native physical soft-mass condition at every required regulator, with either exact zeros or quantitative residuals sufficient for this route's physical zero-soft-mass limit, using its full source functional and coupling data. A bare scalar mass value alone is not the acceptance statement."
+        ],
+        "wilson_majorana": [
+          "Apply every displayed child clause to the original full Wilson Ward condition and complete normalized source functional; retain the spatially periodic and temporally antiperiodic Majorana law, all clover leaves and both independent histories for products of integrated amplitudes.",
+          "A separately reviewed proof of every unchanged original B08.3 acceptance, scope and route-specific clause discharges this child directly. This includes a complete controlled-residual construction without endpoint signs, exact roots, uniqueness, an electric/magnetic comparison or the particular source arguments described here. No new restriction is placed on a proved equivalent physical mass prescription."
+        ]
+      },
+      "absolute_weight_rational": "1/100",
+      "wilson_status": "complete"
+    },
+    {
+      "id": "B08.3.3",
+      "title": "Actual negative-side physical tuning signal on the common family",
+      "credit_units": 5,
+      "acceptance": [
+        "On one declared actual construction family with the common coupling data fixed, prove a strictly negative complete original physical numerator at the declared lower side of each required mass-search interval, for every required cutoff. Supply strict margins with sufficient cutoff dependence for their stated use.",
+        "The lower and upper search sides must belong to the same nonempty verified parameter interval and the same original physical coupling constraint. A constant K0, if used in g_N^2=K0/log N, is fixed once for the entire family and all children; it may not shrink with N or be chosen independently for this side. A finite prefix may be treated separately only if the whole declared required regulator set is covered.",
+        "Retain the complete signed gauge/Majorana law, all original current terms and every independent integration in P. Ordered reference signs, fixed-period weak-coupling neighborhoods, an unproved relative-current hypothesis or an auxiliary scalar sign do not complete this child.",
+        "If a fixed physical output coupling is prescribed, establish this negative signal on an actual mass search that already satisfies that same coupling constraint; a different held-fixed bare parameter does not qualify.",
+        "A separately reviewed proof of every unchanged original B08.3 acceptance, scope and route-specific clause discharges this child directly. This includes a complete controlled-residual construction without endpoint signs, exact roots, uniqueness, an electric/magnetic comparison or the particular source arguments described here. No new restriction is placed on a proved equivalent physical mass prescription."
+      ],
+      "scope_boundary": "A one-sided actual physical existence supplier. This does not force a usable numerator zero or complete the physical mass limit by itself.",
+      "depends_on_parts": [
+        "B08.1",
+        "B08.2"
+      ],
+      "route_acceptance": {
+        "native_original": [
+          "This Wilson-focused refinement introduces no new native proof obligation or intermediate native completion credit. Completion of the unchanged whole native B08.3 statement discharges this child and the other four budget shares together. The five shares partition its former one-fifth budget; they are not five independently counted copies of a native result.",
+          "Prove actual physical mass tuning at every regulator required by the construction and its specified coupling data, either by exact critical roots or by quantitatively controlled residuals sufficient for the original physical zero-soft-mass limit. Fixed-period ordered weak-coupling roots alone are insufficient.",
+          "Supply the existence estimates used by the chosen construction on the actual physical law. Opposite endpoint signs and a controlled response are a sufficient method, not additional mandatory assumptions when another complete existence proof is supplied.",
+          "If an output coupling is prescribed, solve the mass condition at that same physical coupling rather than at a different held-fixed parameter. A zero of a named auxiliary scalar coordinate is insufficient without its exact physical relation.",
+          "Show actual tuning of the declared native physical soft-mass condition at every required regulator, with either exact zeros or quantitative residuals sufficient for this route's physical zero-soft-mass limit, using its full source functional and coupling data. A bare scalar mass value alone is not the acceptance statement."
+        ],
+        "native_corners": [
+          "This Wilson-focused refinement introduces no new native proof obligation or intermediate native completion credit. Completion of the unchanged whole native B08.3 statement discharges this child and the other four budget shares together. The five shares partition its former one-fifth budget; they are not five independently counted copies of a native result.",
+          "Prove actual physical mass tuning at every regulator required by the construction and its specified coupling data, either by exact critical roots or by quantitatively controlled residuals sufficient for the original physical zero-soft-mass limit. Fixed-period ordered weak-coupling roots alone are insufficient.",
+          "Supply the existence estimates used by the chosen construction on the actual physical law. Opposite endpoint signs and a controlled response are a sufficient method, not additional mandatory assumptions when another complete existence proof is supplied.",
+          "If an output coupling is prescribed, solve the mass condition at that same physical coupling rather than at a different held-fixed parameter. A zero of a named auxiliary scalar coordinate is insufficient without its exact physical relation.",
+          "Show actual tuning of the declared native physical soft-mass condition at every required regulator, with either exact zeros or quantitative residuals sufficient for this route's physical zero-soft-mass limit, using its full source functional and coupling data. A bare scalar mass value alone is not the acceptance statement."
+        ],
+        "wilson_majorana": [
+          "Apply every displayed child clause to the original full Wilson Ward condition and complete normalized source functional; retain the spatially periodic and temporally antiperiodic Majorana law, all clover leaves and both independent histories for products of integrated amplitudes.",
+          "A separately reviewed proof of every unchanged original B08.3 acceptance, scope and route-specific clause discharges this child directly. This includes a complete controlled-residual construction without endpoint signs, exact roots, uniqueness, an electric/magnetic comparison or the particular source arguments described here. No new restriction is placed on a proved equivalent physical mass prescription."
+        ]
+      },
+      "absolute_weight_rational": "1/20",
+      "wilson_status": "open"
+    },
+    {
+      "id": "B08.3.4",
+      "title": "Actual positive-side physical tuning signal on the common family",
+      "credit_units": 5,
+      "acceptance": [
+        "On exactly the construction family, coupling data and paired mass-search intervals declared for B08.3.3, prove a strictly positive complete original physical numerator at the declared upper side of every required interval. Supply strict margins with sufficient cutoff dependence for their stated use.",
+        "Use the same fixed positive K0 if that running-family parameter is chosen, the same full physical prescription and the same prescribed output coupling if present. Independent upper-side couplings or cutoff-dependent weakening do not qualify. The two sides must be ordered within one actual search interval.",
+        "Retain every field, source, clover term, thermal image and independent integration. An ordered reference endpoint, finite-period weak-coupling nonvanishing, a conditional comparison lemma or positivity of the source-free partition alone does not complete this actual sign statement.",
+        "A separately reviewed proof of every unchanged original B08.3 acceptance, scope and route-specific clause discharges this child directly. This includes a complete controlled-residual construction without endpoint signs, exact roots, uniqueness, an electric/magnetic comparison or the particular source arguments described here. No new restriction is placed on a proved equivalent physical mass prescription."
+      ],
+      "scope_boundary": "The other actual physical existence supplier. It shares the declared search data, not its unproved sign, with B08.3.3.",
+      "depends_on_parts": [
+        "B08.1",
+        "B08.2"
+      ],
+      "route_acceptance": {
+        "native_original": [
+          "This Wilson-focused refinement introduces no new native proof obligation or intermediate native completion credit. Completion of the unchanged whole native B08.3 statement discharges this child and the other four budget shares together. The five shares partition its former one-fifth budget; they are not five independently counted copies of a native result.",
+          "Prove actual physical mass tuning at every regulator required by the construction and its specified coupling data, either by exact critical roots or by quantitatively controlled residuals sufficient for the original physical zero-soft-mass limit. Fixed-period ordered weak-coupling roots alone are insufficient.",
+          "Supply the existence estimates used by the chosen construction on the actual physical law. Opposite endpoint signs and a controlled response are a sufficient method, not additional mandatory assumptions when another complete existence proof is supplied.",
+          "If an output coupling is prescribed, solve the mass condition at that same physical coupling rather than at a different held-fixed parameter. A zero of a named auxiliary scalar coordinate is insufficient without its exact physical relation.",
+          "Show actual tuning of the declared native physical soft-mass condition at every required regulator, with either exact zeros or quantitative residuals sufficient for this route's physical zero-soft-mass limit, using its full source functional and coupling data. A bare scalar mass value alone is not the acceptance statement."
+        ],
+        "native_corners": [
+          "This Wilson-focused refinement introduces no new native proof obligation or intermediate native completion credit. Completion of the unchanged whole native B08.3 statement discharges this child and the other four budget shares together. The five shares partition its former one-fifth budget; they are not five independently counted copies of a native result.",
+          "Prove actual physical mass tuning at every regulator required by the construction and its specified coupling data, either by exact critical roots or by quantitatively controlled residuals sufficient for the original physical zero-soft-mass limit. Fixed-period ordered weak-coupling roots alone are insufficient.",
+          "Supply the existence estimates used by the chosen construction on the actual physical law. Opposite endpoint signs and a controlled response are a sufficient method, not additional mandatory assumptions when another complete existence proof is supplied.",
+          "If an output coupling is prescribed, solve the mass condition at that same physical coupling rather than at a different held-fixed parameter. A zero of a named auxiliary scalar coordinate is insufficient without its exact physical relation.",
+          "Show actual tuning of the declared native physical soft-mass condition at every required regulator, with either exact zeros or quantitative residuals sufficient for this route's physical zero-soft-mass limit, using its full source functional and coupling data. A bare scalar mass value alone is not the acceptance statement."
+        ],
+        "wilson_majorana": [
+          "Apply every displayed child clause to the original full Wilson Ward condition and complete normalized source functional; retain the spatially periodic and temporally antiperiodic Majorana law, all clover leaves and both independent histories for products of integrated amplitudes.",
+          "A separately reviewed proof of every unchanged original B08.3 acceptance, scope and route-specific clause discharges this child directly. This includes a complete controlled-residual construction without endpoint signs, exact roots, uniqueness, an electric/magnetic comparison or the particular source arguments described here. No new restriction is placed on a proved equivalent physical mass prescription."
+        ]
+      },
+      "absolute_weight_rational": "1/20",
+      "wilson_status": "open"
+    },
+    {
+      "id": "B08.3.5",
+      "title": "Admissible actual tuning and every remaining physical existence quantifier",
+      "credit_units": 8,
+      "acceptance": [
+        "Supply every remaining unchanged original B08.3 clause on the same complete physical family. Construct actual masses at every required regulator and the specified physical coupling, inside verified parameter domains, with either exact original physical mass zero or quantified residuals whose product with N tends to zero on the required Wilson sequence.",
+        "If using B08.3.3-B08.3.4, use the actual complete real continuous numerator to obtain its zeros and prove that a chosen zero is admissible for the original quotient, or produce nearby regular residual witnesses with the required physical limiting rate. A common numerator/denominator zero is not an admissible root. A theorem about an empty or only hypothetical critical zero set does not complete this child.",
+        "Provide all existence and response estimates actually used by the chosen construction, at the same actual coupling. If a fixed physical output coupling is prescribed, establish simultaneous mass/coupling solvability. Preserve all original source, defect, normalization and physical-unit terms. A named auxiliary coordinate root is insufficient without its proved exact physical relation.",
+        "For a residual construction, retain the full limiting quantifiers: for every positive physical precision, all sufficiently large required cutoffs admit a regular mass with smaller N-scaled mass, together with the actual choices or effective selection data the chosen construction needs. No prescribed stronger rate, uniqueness, nonzero tuning slope, uniformly bounded mixing, physical gap or exact root at every cutoff is added.",
+        "Uniform compatibility of the chosen masses as an interacting trajectory, and their full critical locality/source identification, remain B08.4 and B08.5. They are neither silently required here nor discharged by this child.",
+        "A separately reviewed proof of every unchanged original B08.3 acceptance, scope and route-specific clause discharges this child directly. This includes a complete controlled-residual construction without endpoint signs, exact roots, uniqueness, an electric/magnetic comparison or the particular source arguments described here. No new restriction is placed on a proved equivalent physical mass prescription."
+      ],
+      "scope_boundary": "The entire actual tuning remainder. This child does not earn points from a conditional witness search, from existence assumptions, or from administrative closure.",
+      "depends_on_parts": [
+        "B08.1",
+        "B08.2"
+      ],
+      "route_acceptance": {
+        "native_original": [
+          "This Wilson-focused refinement introduces no new native proof obligation or intermediate native completion credit. Completion of the unchanged whole native B08.3 statement discharges this child and the other four budget shares together. The five shares partition its former one-fifth budget; they are not five independently counted copies of a native result.",
+          "Prove actual physical mass tuning at every regulator required by the construction and its specified coupling data, either by exact critical roots or by quantitatively controlled residuals sufficient for the original physical zero-soft-mass limit. Fixed-period ordered weak-coupling roots alone are insufficient.",
+          "Supply the existence estimates used by the chosen construction on the actual physical law. Opposite endpoint signs and a controlled response are a sufficient method, not additional mandatory assumptions when another complete existence proof is supplied.",
+          "If an output coupling is prescribed, solve the mass condition at that same physical coupling rather than at a different held-fixed parameter. A zero of a named auxiliary scalar coordinate is insufficient without its exact physical relation.",
+          "Show actual tuning of the declared native physical soft-mass condition at every required regulator, with either exact zeros or quantitative residuals sufficient for this route's physical zero-soft-mass limit, using its full source functional and coupling data. A bare scalar mass value alone is not the acceptance statement."
+        ],
+        "native_corners": [
+          "This Wilson-focused refinement introduces no new native proof obligation or intermediate native completion credit. Completion of the unchanged whole native B08.3 statement discharges this child and the other four budget shares together. The five shares partition its former one-fifth budget; they are not five independently counted copies of a native result.",
+          "Prove actual physical mass tuning at every regulator required by the construction and its specified coupling data, either by exact critical roots or by quantitatively controlled residuals sufficient for the original physical zero-soft-mass limit. Fixed-period ordered weak-coupling roots alone are insufficient.",
+          "Supply the existence estimates used by the chosen construction on the actual physical law. Opposite endpoint signs and a controlled response are a sufficient method, not additional mandatory assumptions when another complete existence proof is supplied.",
+          "If an output coupling is prescribed, solve the mass condition at that same physical coupling rather than at a different held-fixed parameter. A zero of a named auxiliary scalar coordinate is insufficient without its exact physical relation.",
+          "Show actual tuning of the declared native physical soft-mass condition at every required regulator, with either exact zeros or quantitative residuals sufficient for this route's physical zero-soft-mass limit, using its full source functional and coupling data. A bare scalar mass value alone is not the acceptance statement."
+        ],
+        "wilson_majorana": [
+          "Apply every displayed child clause to the original full Wilson Ward condition and complete normalized source functional; retain the spatially periodic and temporally antiperiodic Majorana law, all clover leaves and both independent histories for products of integrated amplitudes.",
+          "A separately reviewed proof of every unchanged original B08.3 acceptance, scope and route-specific clause discharges this child directly. This includes a complete controlled-residual construction without endpoint signs, exact roots, uniqueness, an electric/magnetic comparison or the particular source arguments described here. No new restriction is placed on a proved equivalent physical mass prescription."
+        ]
+      },
+      "absolute_weight_rational": "2/25",
+      "wilson_status": "open"
+    }
+  ],
+  "source_files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 4245,
+      "git_blob_sha1": "f3cfa403b37fea17207dea9300386b74529fda82",
+      "sha256": "4544f09295f8b96f58993c9e2569111b55ee20ae84eb92cad6c024106b818e95",
+      "matches_input_tree": true
+    },
+    {
+      "path": "n1/AGENTS.md",
+      "bytes": 2605,
+      "git_blob_sha1": "5efce59c0aca3b59c59d8708c23d299310c2145a",
+      "sha256": "70861fffc481c9ec5d34b57e9c88fc104ea01758cc621043b66a16cb5b3151ba",
+      "matches_input_tree": true
+    },
+    {
+      "path": "COORDINATION.md",
+      "bytes": 27577,
+      "git_blob_sha1": "101a1d45eaae728d3ea37a992137932c123b7f55",
+      "sha256": "ffb23f67e22484a2664356822d411e9c7e2a1c8145b2e5605e671de8ed9c19fb",
+      "matches_input_tree": true
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 8054,
+      "git_blob_sha1": "1ac03dba3949ec0684266d8d3cd2726bcfd8eae8",
+      "sha256": "e64154ec5f6d53e4387271ead903859a9336aac26e38f9f8d46318c3a51271b7",
+      "matches_input_tree": true
+    },
+    {
+      "path": "AGENT_BRIEFING.md",
+      "bytes": 54562,
+      "git_blob_sha1": "b0d62613960e8f1c07233471a807c6fc26029612",
+      "sha256": "542a70688f4a25ef61f52969832c10f5f28ee1337fcc3d5c576821024ab494cb",
+      "matches_input_tree": true
+    },
+    {
+      "path": "n1/milestones/ledger.json",
+      "bytes": 1747462,
+      "git_blob_sha1": "789414e8b9e0d30e6597b959e58b0f8c9b6adaf5",
+      "sha256": "8feca2eab013148d6b22f8c331ddc541571ff76b660a23d1c5339564cbfde07d",
+      "matches_input_tree": true
+    },
+    {
+      "path": "n1/milestones/assessment.json",
+      "bytes": 18896,
+      "git_blob_sha1": "0c505e0d4e96fcaebb80da386a5342212f9251c2",
+      "sha256": "36344bf21a05fd069142e61a6d1cd1f33b464c5ef6a08fe365c8ac92870e2af3",
+      "matches_input_tree": true
+    },
+    {
+      "path": "coordination/assessment.json",
+      "bytes": 18896,
+      "git_blob_sha1": "0c505e0d4e96fcaebb80da386a5342212f9251c2",
+      "sha256": "36344bf21a05fd069142e61a6d1cd1f33b464c5ef6a08fe365c8ac92870e2af3",
+      "matches_input_tree": true
+    },
+    {
+      "path": "n1/milestones/B08_refinement_1_4.md",
+      "bytes": 15733,
+      "git_blob_sha1": "30ade2d8014799b19211249bda3022a7e4898472",
+      "sha256": "902a0b9b2d1f60e26bf0bc3e5e33d45e9e93982fc539ed32c162ed2d3df1af08",
+      "matches_input_tree": true
+    },
+    {
+      "path": "n1/milestones/workflow.md",
+      "bytes": 14886,
+      "git_blob_sha1": "4a534f07d3225027d5cf4a9badc47e7892e7b13c",
+      "sha256": "7504668f5cc6afdb527e3a070950c167a53a7df8b4cb780bdaf65a92ddd3599f",
+      "matches_input_tree": true
+    },
+    {
+      "path": "n1/milestones/history/map_1_3_0/ledger.json",
+      "bytes": 1673003,
+      "git_blob_sha1": "4a0f975695c375749f5ec003b4810b16af37dee8",
+      "sha256": "7128ab57193343c176e7e105fd082e77a63894406b4c322588fff8540282866b",
+      "matches_input_tree": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/inputs/original_condition.md",
+      "bytes": 15030,
+      "git_blob_sha1": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "matches_input_tree": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_running_mass_20261128/acceptance_routes/current_acceptance_audit.md",
+      "bytes": 8927,
+      "git_blob_sha1": "de429ba6c5a4bd8ad4a0c5fed48fb1664a75666e",
+      "sha256": "9fbdaa265700f8e6d9d39b130761907e223630da962f279dc67c89792664284f",
+      "matches_input_tree": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/original_ward_common_zero_geometry.md",
+      "bytes": 13784,
+      "git_blob_sha1": "878b4443251dbf02417eccb338b9781de718b051",
+      "sha256": "acd66485703e2d4f2982a25d0f12f99d20a39f3c8066bb224a266f18043739ef",
+      "matches_input_tree": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md",
+      "bytes": 21857,
+      "git_blob_sha1": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df",
+      "matches_input_tree": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/auxiliary/strict_pencil_common_zero.md",
+      "bytes": 13396,
+      "git_blob_sha1": "027e3052f4c30460f6997ba23c2604fa7c732bc8",
+      "sha256": "b3367b49a4968605131c5336f4cb714429d28c905c47b205f9e04c5f0651f135",
+      "matches_input_tree": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_integrated_certificates_20261128/README.md",
+      "bytes": 8163,
+      "git_blob_sha1": "d8bbd9e14db3a2fce9736d5c82e691b7fee036b2",
+      "sha256": "984343c2b7f33971d00db3a2f6f35d116627df0bed2c5ad2de9501f71c1defb7",
+      "matches_input_tree": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_integrated_certificates_20261128/acceptance/unchanged_scope_and_running_constant.md",
+      "bytes": 11341,
+      "git_blob_sha1": "c05482487fc6bbd97a80d586b3f5f0e39d5f58bd",
+      "sha256": "81fe758ae8fc667d804b20cd7877c5d73946a5c16fe41ce8485223c9379ae846",
+      "matches_input_tree": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_integrated_certificates_20261128/acceptance/packet_scope_review.md",
+      "bytes": 10122,
+      "git_blob_sha1": "84e2baa5eb3a5369f927968f055aa42634cede7e",
+      "sha256": "58666e946c11a8dc8de710eefcfa41e780635381ce60ddf128b47d18d2c910fe",
+      "matches_input_tree": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_integrated_certificates_20261128/integrated_tuning/weighted_haar_sign_certificates.md",
+      "bytes": 18774,
+      "git_blob_sha1": "4036f1d4385feb8657900108687f7406907f4e3d",
+      "sha256": "d988e8d02cac52c3ec2914dae7a043ac11db37b4c25020ea61919af7b0b3ff34",
+      "matches_input_tree": true
+    }
+  ],
+  "new_admissibility_supplier": {
+    "proved": false,
+    "adopted_refinement": false,
+    "assigned_weight": null,
+    "candidate_statement": "Actual tau pair nonvanishing throughout the declared nonempty common physical search interval at every required regulator and one fixed allowed coupling, preserving any prescribed physical output coupling.",
+    "duplicate_exclusions": [
+      "No replacement by credited small regular interval nonvacuity",
+      "No conditional search totality",
+      "No repeated common-zero equivalence or strict derivative Gram",
+      "No global complex coprimality inferred from leading coefficients"
+    ]
+  },
+  "verification_scope": {
+    "source_hash_comparisons": 20,
+    "new_primary_scientific_checks": 0,
+    "full_original_N36_integral": false,
+    "proof_kernel_verification": false,
+    "canonical_file_edits": false,
+    "publication": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/scope_454",
+  "status": "passed",
+  "checked": [
+    "All-parameter two-dimensional raw thermal trace",
+    "Complete ordered response sum with both arc derivatives",
+    "Exact partition subtraction and relative response",
+    "Exact positive-insertion trace polynomial",
+    "Both positive-definite insertion determinants"
+  ],
+  "all_original_spinor_and_Fock_factors_checked_by_author_replay": true,
+  "additional_primary_groups": 0,
+  "actual_Wilson_integral_evaluated": false,
+  "raw_trace": "q**4 + 2*q**2",
+  "relative_response": "-r*(q - 1)*(q + 1)/(q*(r - 1)*(r + 1))",
+  "inserted_trace": "(452*q**3 + 97*q**2 - 13*q - 5)/256"
+}

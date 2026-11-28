@@ -1,0 +1,116 @@
+{
+  "task_input": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+  "status": "explicit actual-source corrections; complete signed remainder; no actual sign supplier",
+  "primary_grouped_checks": [
+    {
+      "name": "complete_plaquette_first_second_derivatives_and_all_cross_terms",
+      "passed": true,
+      "records": [
+        {
+          "period": 3,
+          "history": 0,
+          "full_link_count": 324,
+          "full_plaquette_count": 486,
+          "action": "995/2",
+          "correction": "1443/4",
+          "correction_laplacian": "30",
+          "all_drift_without_beta": "15",
+          "diagonal_drift_without_beta": "87/4",
+          "off_diagonal_drift_without_beta": "-27/4"
+        },
+        {
+          "period": 3,
+          "history": 1,
+          "full_link_count": 324,
+          "full_plaquette_count": 486,
+          "action": "1001/2",
+          "correction": "1415/4",
+          "correction_laplacian": "86",
+          "all_drift_without_beta": "77/8",
+          "diagonal_drift_without_beta": "3/4",
+          "off_diagonal_drift_without_beta": "71/8"
+        },
+        {
+          "period": 3,
+          "history": 2,
+          "full_link_count": 324,
+          "full_plaquette_count": 486,
+          "action": "498",
+          "correction": "351",
+          "correction_laplacian": "108",
+          "all_drift_without_beta": "55/4",
+          "diagonal_drift_without_beta": "0",
+          "off_diagonal_drift_without_beta": "55/4"
+        },
+        {
+          "period": 3,
+          "history": 3,
+          "full_link_count": 324,
+          "full_plaquette_count": 486,
+          "action": "510",
+          "correction": "355",
+          "correction_laplacian": "76",
+          "all_drift_without_beta": "125/4",
+          "diagonal_drift_without_beta": "39/2",
+          "off_diagonal_drift_without_beta": "47/4"
+        }
+      ],
+      "beta": "7/3",
+      "independent_history_generator_values": {
+        "2": "4163/24",
+        "4": "11099/24"
+      },
+      "scope": "All original links and plaquettes of four complete period-three fixtures; this is a local-algebra check, not a physical B08 integral."
+    },
+    {
+      "name": "positive_central_correction_with_original_N36_counts",
+      "passed": true,
+      "N": 36,
+      "values": {
+        "2": 120932352,
+        "4": 241864704
+      },
+      "scope": "Exact complete counts; positivity at this field does not imply a positive physical integral."
+    },
+    {
+      "name": "full_four_spinor_Ward_readouts_and_original_kinetic_gap",
+      "passed": true,
+      "scope": "Both complete trace functionals and all four original gamma matrices; no spinor or color field removed."
+    },
+    {
+      "name": "actual_two_history_and_four_history_Ward_algebra_and_complete_responses",
+      "passed": true,
+      "scope": "Both mass/current terms, all four independent histories, beta coefficient and drift derivative, and physical partition derivative retained."
+    }
+  ],
+  "source_root_used": "/workspace/scratch/b6160f8cb825/susy-live",
+  "source_provenance_excluded_from_scientific_count": [
+    {
+      "task_input": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+      "path": "n1/research/cliff40_20261126/15/b08_integrated_certificates_20261128/integrated_tuning/weighted_haar_sign_certificates.md",
+      "sha256": "d988e8d02cac52c3ec2914dae7a043ac11db37b4c25020ea61919af7b0b3ff34",
+      "bytes": 18774
+    },
+    {
+      "task_input": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/signal/sources/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "bytes": 17273
+    },
+    {
+      "task_input": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+      "path": "n1/research/cliff40_20261126/15/b08_running_mass_20261128/thermal_mass_sign/sources/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "bytes": 15030
+    },
+    {
+      "task_input": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/response/polynomial_full_current_response.md",
+      "sha256": "acd1864c37695048a1fb5bde78cb8810b98f31a8a1c46aa3d080da81a05feb60",
+      "bytes": 25730
+    }
+  ],
+  "physical_integral_evaluated": false,
+  "new_milestone_credit_claimed": false,
+  "command": "python3 -I -B /workspace/scratch/b6160f8cb825/signal454-sign/verify_constructive_haar_ward_attempt.py --source-root /workspace/scratch/b6160f8cb825/susy-live --output /workspace/scratch/b6160f8cb825/signal454-sign/constructive_haar_ward_checks.json"
+}

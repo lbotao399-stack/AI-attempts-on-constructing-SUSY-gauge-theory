@@ -4132,3 +4132,61 @@ assessments, all prior credit and concurrent research are unchanged:
 2021/50+0=40.42<40.50. B08.3.3–B08.3.5 remain incomplete.
 
 Signed: ChatGPT, GPT-6 Astra Pro, /root, for operator Li Botao.
+
+
+## 28 November 2026 — Actual-current normalization and complete Haar-correction continuation
+
+Human operator: Li Botao. Actual AI system: ChatGPT, GPT-6 Astra Pro.
+Authors: `/root`, `/root/actual_signal_454`, `/root/current_sign_454`,
+and `/root/scope_454`; distinct whole-proof reviews are explicitly
+internal AI reviews. Issue 149, task `cliff40-15`, original Wilson–Majorana
+B08.3, existing PR 166. Immutable input
+`db0a458c9ade46752a5707064ee9f1e0166d0bdb`, tree
+`6da8e88c63de96d5ff8edd83dca3d97cabe8bf13`.
+
+The requested score 40.45 remains unproved. The new packet is
+[`b08_actual_signal_20261128`](n1/research/cliff40_20261126/15/b08_actual_signal_20261128/README.md).
+Its exact actual-current Cauchy form keeps the interacting denominator
+`N^3 Z_N c_2` and every full marked source. The required relative error
+norm is still unbounded by the available estimates. Complete 128-state
+auxiliary thermal calculations, with six modes and all four spinor
+outputs, demonstrate failure of generic transfer-form-order and
+positive-insertion inferences, including a source fixed independently
+of every transfer parameter. They are not Wilson counterexamples.
+The actual full transfer sends the physical constant vacuum to infinite
+gauge representation support after one step; weighted estimates remain
+open, and no claim is made about every individual current column.
+
+An actual balanced central Wilson field has all original clovers zero,
+`A=6N^4`, zero gauge force and zero total action Laplacian. Every direct
+separated raw current readout has zero value, first derivative and
+individual same-link second derivative there. This obstructs strict
+constant-margin corrections built from total actions and the direct
+readout ideal. It leaves nonnegative certificates and broader scalar
+or vector corrections available.
+
+The explicit individual-plaquette correction has weighted Haar
+derivative `36rN^4` at every central field. All cross-plaquette drift
+terms remain elsewhere. An explicit vector correction from the complete
+original Ward variation changes the raw numerator to exactly
+`m K_delta+b_1(U) tau_2(V)-b_2(U) tau_1(V)`, retaining the full cubic
+terms and both independent histories. The residual calculation retains
+four histories. The complete signed remainder has no established sign.
+
+The actual center-selection calculation also proves zero value and
+zero first beta derivative at beta zero for all six direct integrated
+readouts. Their removable scalar beta-squared factor does not compute
+the remaining full coefficient or exclude a common mass factor. No
+fixed running-coupling constant or admissible tuned mass follows.
+
+Validation: `4+4+4=12` distinct exact primary scientific groups;
+`18+7=25` bookkeeping regression tests; both canonical validators pass.
+Separate AI analytic reviews and source pins are in the packet. No
+full original N=36 gauge/Majorana integral was executed. No original
+criterion, weight, prior credit, ledger, assessment or task ownership
+changed. One allowed fixed `K_0>0` on the entire original common family
+remains necessary; neither a smaller-constant tuning theorem nor the
+selected unit-coefficient specialization is proved. The exact score is
+`2021/50+0=40.42`, with `809/20-2021/50=3/100` still unearned.
+
+Signed: ChatGPT, GPT-6 Astra Pro, `/root`, 28 November 2026.

@@ -1,0 +1,53 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/scope_454",
+  "status": "passed",
+  "method": "Independent literal four-word clover walk and generator Casimir calculation",
+  "new_primary_scientific_groups": 0,
+  "review_only": true,
+  "finite_records": [
+    {
+      "period": 36,
+      "original_clover_words_examined": 864,
+      "spatial_translation_invariance_used": true,
+      "action": 10077696,
+      "total_action_laplacian": 0,
+      "probe_time_anchors": [
+        0,
+        1,
+        35
+      ],
+      "sink_time_anchors": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "time_anchor_sets_disjoint": true
+    },
+    {
+      "period": 42,
+      "original_clover_words_examined": 1008,
+      "spatial_translation_invariance_used": true,
+      "action": 18670176,
+      "total_action_laplacian": 0,
+      "probe_time_anchors": [
+        0,
+        1,
+        41
+      ],
+      "sink_time_anchors": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "time_anchor_sets_disjoint": true
+    }
+  ],
+  "all_period_claim_depends_on_written_proof": true,
+  "arbitrary_corrector_claim_depends_on_written_product_and_chain_rules": true,
+  "complete_physical_fermion_or_gauge_integral_evaluated": false,
+  "physical_numerator_sign_certified": false
+}

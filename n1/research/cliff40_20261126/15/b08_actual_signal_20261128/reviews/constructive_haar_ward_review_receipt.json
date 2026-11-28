@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "human_operator": "Li Botao",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/current_sign_454",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/scope_454",
+  "input_commit": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+  "input_tree": "6da8e88c63de96d5ff8edd83dca3d97cabe8bf13",
+  "decision": "Accepted complete polynomial corrections and exact signed remainder; no actual sign or admissibility supplier",
+  "new_credit_rational": "0",
+  "reviewed_artifacts": [
+    {
+      "path": "/workspace/scratch/b6160f8cb825/signal454-sign/constructive_haar_ward_attempt.md",
+      "bytes": 15704,
+      "sha256": "4ab5cbcd5d7435889985343065626dbcff6efc8f38b46ba84bd44ed0f461c83b",
+      "git_blob_sha1": "30213cc0ccf99d1f32bc1b3e1e6e070847d5b27d"
+    },
+    {
+      "path": "/workspace/scratch/b6160f8cb825/signal454-sign/verify_constructive_haar_ward_attempt.py",
+      "bytes": 11078,
+      "sha256": "69d9ff09d786920955fe1790ca49a9e268510b725589a620751bb71eedf09650",
+      "git_blob_sha1": "b962d105f8dcc42ed5d248bd96037fff92f8b81c"
+    },
+    {
+      "path": "/workspace/scratch/b6160f8cb825/signal454-sign/constructive_haar_ward_checks.json",
+      "bytes": 4656,
+      "sha256": "0066e541ae05791ea09a17e7ab5772ab171f22d012598657c587f72c1ff69e82",
+      "git_blob_sha1": "3b299888fedc7b1a66c1ccc95173a0b84c94f19f"
+    }
+  ],
+  "review_artifacts": [
+    {
+      "path": "/workspace/scratch/b6160f8cb825/signal454-scope/constructive_haar_ward_whole_proof_review.md",
+      "bytes": 9573,
+      "sha256": "697c35a505a9b4bcc9513a5aff395a1e4035158f8029e284336972aefe72119d",
+      "git_blob_sha1": "54f7691339c062a2b1980f0832bafdb935aaf5c7"
+    },
+    {
+      "path": "/workspace/scratch/b6160f8cb825/signal454-scope/author_replay/constructive_haar_ward_replay.json",
+      "bytes": 4671,
+      "sha256": "8acad5c2d6e59d667740d48b9f2ae462fad2e2fa97e885758c0d55ede6d1e95b",
+      "git_blob_sha1": "9fa32e159c81a57c8ca4c91367d68e74bcd2309f"
+    }
+  ],
+  "immutable_sources": [
+    {
+      "path": "/workspace/scratch/b6160f8cb825/susy-live/n1/research/cliff40_20261126/15/b08_integrated_certificates_20261128/integrated_tuning/weighted_haar_sign_certificates.md",
+      "bytes": 18774,
+      "sha256": "d988e8d02cac52c3ec2914dae7a043ac11db37b4c25020ea61919af7b0b3ff34",
+      "git_blob_sha1": "4036f1d4385feb8657900108687f7406907f4e3d",
+      "input_path": "n1/research/cliff40_20261126/15/b08_integrated_certificates_20261128/integrated_tuning/weighted_haar_sign_certificates.md",
+      "matches_input_tree": true
+    },
+    {
+      "path": "/workspace/scratch/b6160f8cb825/susy-live/n1/research/cliff40_20261126/15/b08_running_domain/signal/sources/current_and_ward.md",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "git_blob_sha1": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "input_path": "n1/research/cliff40_20261126/15/b08_running_domain/signal/sources/current_and_ward.md",
+      "matches_input_tree": true
+    },
+    {
+      "path": "/workspace/scratch/b6160f8cb825/susy-live/n1/research/cliff40_20261126/15/b08_running_mass_20261128/thermal_mass_sign/sources/original_condition.md",
+      "bytes": 15030,
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "git_blob_sha1": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "input_path": "n1/research/cliff40_20261126/15/b08_running_mass_20261128/thermal_mass_sign/sources/original_condition.md",
+      "matches_input_tree": true
+    },
+    {
+      "path": "/workspace/scratch/b6160f8cb825/susy-live/n1/research/cliff40_20261126/15/b08_running_domain/response/polynomial_full_current_response.md",
+      "bytes": 25730,
+      "sha256": "acd1864c37695048a1fb5bde78cb8810b98f31a8a1c46aa3d080da81a05feb60",
+      "git_blob_sha1": "30eacc3a0a63b289689f6081e673376358205ea8",
+      "input_path": "n1/research/cliff40_20261126/15/b08_running_domain/response/polynomial_full_current_response.md",
+      "matches_input_tree": true
+    }
+  ],
+  "command_actually_run": "python3 -I -B /workspace/scratch/b6160f8cb825/signal454-sign/verify_constructive_haar_ward_attempt.py --source-root /workspace/scratch/b6160f8cb825/susy-live --output /workspace/scratch/b6160f8cb825/signal454-scope/author_replay/constructive_haar_ward_replay.json",
+  "primary_scientific_groups": 4,
+  "reviewer_additional_primary_groups": 0,
+  "full_original_physical_integral_evaluated": false,
+  "actual_tuned_mass": false,
+  "actual_signed_remainder": false,
+  "canonical_acceptance_unchanged": true,
+  "analytic_checks": [
+    "Complete ordered cross-plaquette drift",
+    "Raw Ward factor -g^2/2 derived from original odd variation",
+    "Both original four-spinor trace readouts",
+    "Complete point-split cubic defect retained",
+    "Two independent-history numerator correction sign",
+    "Four independent-history residual replacement",
+    "Physical partition, mass insertion, beta coefficient and drift responses",
+    "Canonical density derivative distinguished from marked-density derivative"
+  ],
+  "scope_boundaries": [
+    "Central positivity is local and its correction has zero integral",
+    "Original Ward theorem is inherited input",
+    "Signed defect remainder has no established sign",
+    "Period-three complete fixtures are local-algebra checks only",
+    "No gate, native completion, or score change"
+  ]
+}

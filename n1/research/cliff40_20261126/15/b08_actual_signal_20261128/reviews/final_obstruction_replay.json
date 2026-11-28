@@ -1,0 +1,52 @@
+{
+  "task_input": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+  "status": "exact finite checks of a constant-margin ansatz obstruction; no physical sign supplier",
+  "primary_grouped_checks": [
+    {
+      "name": "all_four_original_clover_words_on_balanced_central_field",
+      "passed": true,
+      "cutoff": 36,
+      "exact_closed_words_checked": 6912,
+      "scope": "Every time slice and spatial seam combination at N=36; the written parity calculation covers every site and every even admitted N."
+    },
+    {
+      "name": "original_generator_force_and_full_action_Casimir",
+      "passed": true,
+      "scope": "Exact original SU(2) generators, each central plaquette first variation, complete four-link Laplacian, and electric/magnetic cancellation."
+    },
+    {
+      "name": "complete_clover_source_support_separation",
+      "passed": true,
+      "scope": "All original clover words and all centered sink translates; the symbolic N=36+3k inequalities prove temporal separation for every admitted N."
+    },
+    {
+      "name": "complete_minor_source_coefficient_and_action_chain_rules",
+      "passed": true,
+      "scope": "All derivatives of the full minor and arbitrary coefficient retained; no matrix inverse, fieldwise Ward substitution, or same-history square."
+    }
+  ],
+  "source_root_used": "/workspace/scratch/b6160f8cb825/susy-live",
+  "source_provenance_excluded_from_scientific_count": [
+    {
+      "task_input": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+      "path": "n1/research/cliff40_20261126/15/b08_integrated_certificates_20261128/integrated_tuning/weighted_haar_sign_certificates.md",
+      "sha256": "d988e8d02cac52c3ec2914dae7a043ac11db37b4c25020ea61919af7b0b3ff34",
+      "bytes": 18774
+    },
+    {
+      "task_input": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/signal/sources/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "bytes": 17273
+    },
+    {
+      "task_input": "db0a458c9ade46752a5707064ee9f1e0166d0bdb",
+      "path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md",
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df",
+      "bytes": 21857
+    }
+  ],
+  "physical_integral_evaluated": false,
+  "new_milestone_credit_claimed": false,
+  "command": "python3 -I -B /workspace/scratch/b6160f8cb825/signal454-sign/verify_certificate_ansatz_obstruction.py --source-root /workspace/scratch/b6160f8cb825/susy-live --output /workspace/scratch/b6160f8cb825/signal454-scope/author_replay/final_obstruction_replay.json"
+}
