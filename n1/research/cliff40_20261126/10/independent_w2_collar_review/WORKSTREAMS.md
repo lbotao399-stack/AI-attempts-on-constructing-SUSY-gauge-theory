@@ -992,3 +992,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C15: [true full-quotient pressure comparison](c15-native-full-quotient-pressure-trade/README.md) reduces a needed between-variance term to scalar/axial original pressure curvature probes and local spin energies, with positive complete-support pencils. This is an algebraic receiver, not measured pressures or sign.
 
 - E07: [complete physical-grade native k=1](e07-native-physical-unit-k1-full/README.md) covers 1,536 rows x 936 native bases. The actual Wilson-weighted c0M0+c1M1 upper is < -1.2178e-10; remaining k2..60 and full ambient sign unpaid. The strict independent merger and 2 direct native pilot rows were replayed.
+
+- B08: [matched critical toron chart contribution](b08-native-toron-chart-marked-norm/README.md) relates actual continuous equal-Haar chart unions under the original density, bounds the common marked norm on the fixed-axis critical local tube, and retains one-critical cross terms. Not all toron axes or endpoint sign.

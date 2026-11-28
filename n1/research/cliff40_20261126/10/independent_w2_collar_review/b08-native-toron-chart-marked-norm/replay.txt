@@ -1,0 +1,2 @@
+continuum equal Haar cap-union chart; physical Z_C/Z_R <2^-23
+actual all four normalized one-history marked absolute C contributions <2^-80, both-history K_CxC <2^-159
