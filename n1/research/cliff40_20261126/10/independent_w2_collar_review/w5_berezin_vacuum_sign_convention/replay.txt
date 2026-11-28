@@ -1,0 +1,2 @@
+$ python3 -I -B packet/check.py
+PASS 15 exact Berezin top-coefficient controls and 10 staircase exponent checks
