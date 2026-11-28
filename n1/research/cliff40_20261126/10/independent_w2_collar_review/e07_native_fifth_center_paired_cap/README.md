@@ -1,0 +1,2 @@
+# E07: integrate the four outer marked spheres and both center lifts of the fifth cap
+Full native q/s/r/w original signed integration for every north/south cap h orientation. Common full-five denominator, positive joint cap contribution >2e-21 with all 5,179 spectators fixed. Exact vanishing of the first angular derivative uses simultaneous gauge conjugation. Remaining h complement and ambient sign are not established. Includes the earlier absolute joint n=2/4 majorant (<1/25), far too loose to supply a global sign.

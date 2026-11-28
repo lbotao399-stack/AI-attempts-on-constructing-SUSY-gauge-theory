@@ -690,3 +690,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [B08: four-state temporal parity after gauge reduction](b08_native_fourstate_parity/README.md): exact 35-bit center gauge kernel, all five independent marked controls, scope per exterior.
 
 - [C15: original eight-sphere joint release](c15_native_joint_eight_measured/README.md): e1–e6,e8,e9 jointly free with linked Wilson leaves integrated; e7 fixed.
+
+- [E07: native five-link center-paired cap](e07_native_fifth_center_paired_cap/README.md): all four outer spheres, both h center lifts in a genuine angular cap, same full fifth denominator; h complement unknown.
