@@ -1,0 +1,70 @@
+{
+  "scope": "entire continuous equatorial azimuth of original x at anchored middle radial, independently exact p/r radial and actual Q exterior outside .001, m=0 only, not full sphere or nonzero polar band",
+  "N": [
+    [
+      0,
+      23161326306593980771726095562020232618886082111296829899725,
+      -249,
+      194
+    ],
+    [
+      0,
+      46322652613187961543452191140511718921440357754488433869729,
+      -250,
+      195
+    ]
+  ],
+  "D_bounds": [
+    [
+      [
+        0,
+        23248472349877796676446410815897357615678796552916903276549,
+        -194,
+        194
+      ],
+      [
+        0,
+        23248472349877796676446410815897357615678796552916903276549,
+        -194,
+        194
+      ]
+    ],
+    [
+      [
+        0,
+        52009889623901387022524051171149415836204379537548523261773,
+        -195,
+        196
+      ],
+      [
+        0,
+        52009889623901387022524051171149415836204379537548523261773,
+        -195,
+        196
+      ]
+    ]
+  ],
+  "repair_ordered_bound": [
+    [
+      0,
+      53504803722869956793828839903106329568370202264147717455163,
+      -238,
+      196
+    ],
+    [
+      0,
+      53504803722869956793828839903106329568370202264147717455163,
+      -238,
+      196
+    ]
+  ],
+  "sign": "positive",
+  "pins": {
+    "e07_kl_wide_x_macro_q8_pr_equator0.json": "c678b34a211af805b494ef3ad2101cc03ba110dab495be445e7ca7abfa013a6f",
+    "e07_kl_wide_x_macro_q8_pr_equator1.json": "2582cae4c55e8e11cd95f42f0a3fcaba4d34b1d1b3f5d8e5fd46e4fd87f5c2f0",
+    "e07_kl_wide_x_macro_q8_pr_equator2.json": "a48941f5ba058ed27e44a0f25d4c92c8378d7d7d8f1195f239a9688d13fc8f89",
+    "e07_kl_wide_x_macro_q8_pr_equator3.json": "9e58f140f5910d6c2ed49a49c47349c52dcf623b00eeece54e31195356ad7a83",
+    "e07_kl_wide_x_macro_q8_pr_equator4.json": "1cc7cd6ce7f4093fb46a7c4317419a00f37d4d6909a4745dd2e00d296badbd02",
+    "e07_kl_wide_x_macro_q8_pr_equator5.json": "345d779f0771f4018e36c0d20d0132455ad0f6fcfe8835ac52a3175c44350632"
+  }
+}
