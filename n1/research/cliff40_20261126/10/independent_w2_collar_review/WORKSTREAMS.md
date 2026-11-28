@@ -1130,3 +1130,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - **C16 centered transport (19:30 UTC):** [Direct integrated residual improves interval ratio without discarding signs](c16_centered_native_jet/README.md). Native regional jet source still missing.
 
 - **E07 finite conditional soft denominator (19:40 UTC):** [Exact positive envelope under pinned N6 signed masses and explicit bounded noise](e07_finite_soft_floor/README.md). No actual hard/soft production linkage or G2 claim.
+
+- **E07 kernel sign transfer (19:50 UTC):** [Integrated same-law Markov contraction, not pointwise floor](e07_markov_sign_transport/README.md). Pinned source only asserts positive penalty and presupposes October body positivity; no actual fixed-output native cap inferred.
