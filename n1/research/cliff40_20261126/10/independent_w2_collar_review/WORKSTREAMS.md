@@ -788,3 +788,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - B08 cubic planes and original-transfer off-diagonal receiver: symmetry-exact 3d+6o=9d−6A and sharp spectral tail bounds; no physical interval measured. See [packet](./b08_cubic_magnetic_receiver/README.md).
 
 - B08 original full-Haar divergence compressed to 4 / 6 one-history receiver functions; exact lift, no measured physical signs. See [packet](./b08_factorized_haar/README.md).
+
+- C16 two distant p1 radial islands, full p2; exact nonzero-offset raw moment subdivision and explicit missing cross-region covariance receiver. See [packet](./c16_p1_islands/README.md).

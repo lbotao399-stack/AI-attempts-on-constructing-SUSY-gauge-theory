@@ -1,0 +1,2 @@
+Restore the original fifth-cycle tensor replay tree (as in the pinned C16 p1-segment packet), overlay native/, then run bash ifleft-right-p1islands/run.sh.
+Compare the resulting scan.csv and receipt.json with the frozen references. Independent clean scanner rebuild matched both byte-for-byte.
