@@ -1,0 +1,28 @@
+# Exact separated fine-source contact in an original N36 Wilson–Majorana block
+Finite exact control only, not a claim that original clover Ward mass, Pfaffian sign, or an RG fixed-coordinate zero has been computed. Input: original periodic spatial and antiperiodic temporal Wilson–Majorana, U=I, N=36, physical mass m=0, single neutral color and paired spin block. Spatially constant unit Fourier mode. Native references:
+- [Original exact blocking](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage30_20261124/wilson/exact_blocking.md), Git blob e002bf79664cbee709479407f7ae9a9728935fc1, file n1/research/stage30_20261124/wilson/exact_blocking.md, SHA256 c59fe23cdfb0d054e952ed1a1dc447b1242fb057580f432ad06dd1033822d3b2, Eqs3–7.
+- Native fine gap/locality file n1/research/stage30_20261124/wilson/fine/gap_and_locality.md, blob 7c673e29fe984e0714495bbea9691dc089ea9be0.
+- [Original odd Ward](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage30_20261124/wilson/ward/current_and_ward.md), blob 05529a8a27a14f7d99d927dc5f1daac5a51e85f5, SHA256 9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9, Eqs15,21,22.
+
+Take signed forward time shift T(t,t+1)=1 for t<35 and T(35,0)=−1. On normalized spatial constants, the positive γ0 native Wilson block is D=(1+m)I−Tᵀ, its charge partner Dᵀ. Exact block average uses weight 1/9 on the 81 sites of a 3⁴ cell; normalized constant spatial overlap gives sqrt(27)/9=1/sqrt(3). Therefore Q=B/sqrt(3), where B(X,t)=1[t//3=X]. Set G=(D+BᵀB/3)^−1 and H=3I−BGBᵀ. The normalized blocked generating polynomial contains both sqrt(3)η^T F G Qᵀ χ and −η^T F G C^-1 Fᵀ η/2. Consequently, after multiplication by the same selected charge convention on both original and blocked rows, the scalar fine/source line is exactly
+ D^-1 = G + G Bᵀ H^-1 B G.
+This follows also directly by Schur elimination. Dropping the direct G piece drops only a source-dependent term and leaves the entire zero-source coarse Gaussian (H, its determinant and kernel normalization) unchanged.
+
+Use original time t=12 half-difference row u=(e13−e11)/2 and column v=e12. Source times and probe are separated, and lie in the literal staggered fine cells 4,3 and 4. At m=0 exact fraction result is
+ uᵀD^-1 v = 1/2,
+ uᵀG v = 1/6,
+ uᵀ G Bᵀ H^-1 B G v = 1/3.
+This is a counterexample to “separated source rows allow discarding the fine-source contact,” even with the exactly correct source-free Schur block. In this flat physical gauge all clover probes themselves vanish, so this unit-source counterexample is not a counterexample to equality of actual physical Ward and RG zero. The included check.py rebuilds the exact signed time and block maps from the stated definitions without external files, compares full matrix identity in Fraction, and proves the three displayed numbers. It also verifies contact survives a small nonzero original mass as a negative control. No native full-factorization or sampling needed.
+
+## What the corresponding physical conditioned D4 Ward must retain
+There are TWO distinct contacts. Let O be original odd marked insertion and K(V|U) the actual even coarse conditioning weight (including the actual tags if present), with \hat Z(V)=⟨K⟩ in unnormalized bare convention. In original Eq21 insert K·O and use left graded Leibniz:
+  L_Ward[O|V] = g〈 K Q_ξ O + (Q_ξ K) O〉_bare / \hat Z(V).
+Here L_Ward denotes the current plus explicit breaking linear functional on the left after moving the B term. The order (QK) O is prescribed; rewriting O(QK) would introduce a minus for odd O. A separated-support argument may kill K QO, but does not kill (QK)O: the true Q_ξ at time t acts on gauge links touching t, including tags/conditioning kernel. With Sᵃ_e the actual odd coefficients of Q_ξ U_e along the left invariant generators X_e,a, the needed conditioned response is the ordered source-marked NORMAL FLUX insertion
+  g ∑_{e,a} 〈 Sᵃ_e (X_e,a K) O 〉_bare / \hat Z(V).
+For smooth positive K one can write the same term as g〈Σ S X log K · O〉_V; use undivided raw form when K, Z or a physical Pfaffian may vanish. For literal hard product fiber V=P(U), its weak form is minus the coarse divergence of the raw pushforward of (Q_ξ P)O: test against ψ(V) to obtain +〈dψ(P)[Q_ξ P] O〉, then integrate by parts on coarse Haar. Tags or truncated charts may add their own boundary flux; one may not assert Q tangent from invariance of the unconditioned action. If one is additionally differentiating a normalized V-receiver, denominator derivatives are a separate quotient correction, not a reason to delete the insertion.
+
+After physical fermion blocking even at separated sites, the old direct conditional G contact survives in the source jet, alongside the exchange. When an actual gauge derivative in the D4 flux or the physical clover marker acts on that source jet, it must act on the complete contact
+ C_src=F G C^-1 Fᵀ,
+ d C_src=(dF)G C^-1 Fᵀ + F G C^-1(dF)ᵀ − F G(dL)G C^-1 Fᵀ,
+ dL=dD_W+(dQ)†Q+Q†dQ,
+and on the lifted Pfaffian prefactor and mixed source/retained row as well. Here C is the fixed charge matrix. The source-field product is evaluated as the original ordered marked coefficient, not an absolute Pf×norm proxy. A selected D4 cofactor gate alone therefore does not yet certify the conditioned Ward identity: require both the actual source transport/derivative plus the normal flux on the identical real law and normalizer. No assertion that either transverse contribution cancels at a physical tuned mass. No Git.
