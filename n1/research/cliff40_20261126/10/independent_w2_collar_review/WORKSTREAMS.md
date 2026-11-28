@@ -1134,3 +1134,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - **E07 kernel sign transfer (19:50 UTC):** [Integrated same-law Markov contraction, not pointwise floor](e07_markov_sign_transport/README.md). Pinned source only asserts positive penalty and presupposes October body positivity; no actual fixed-output native cap inferred.
 
 - 2026-11-29 04:00 CST: [E07 origin-local Fourier witness and transfer receiver](e07_origin_local_fourier_and_transfer_receiver/README.md): fixed original magnetic probe nonzero at some translated exterior for each bare mass; positivity and TC-4 normalization obstructions exact. No E07 score.
+
+- 2026-11-29 04:10 CST: [W5 positive-body vacuum reduction](w5_positive_body_vacuum_reduction/README.md): same-cutoff factorization, remaining frozen-convention scalar and signed terminal criterion, 141 exact controls. No G2 score.
