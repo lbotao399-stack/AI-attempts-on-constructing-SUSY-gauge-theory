@@ -1,0 +1,4 @@
+n total, quiet, C reads, B0 reads, W excluded 3887 835 3026 12 55
+quiet endpoint incidence 7
+w and x separate True True
+{'scope': 'physical 835 all-angle quiet caps, rotating true w tube, |m|<=1e-9, full original x, all other axes frozen', 'count': 835, 'incidence': 7, 'operator_G': 2.22, 'local_endpoint_G': 0.68, 'factor_total': 0.014556327953029673, 'weighted_hessian_sum': 0.9406943224196713, 'pad': 2.822082967259014e-19, 'strict_margin': 4.1403217032740984e-18, 'extended_mass': '2.6e-9', 'extended_margin_lower': '2.1848e-19', 'source': {'e07_kl_wide_x_true_quiet_count.json': '84e416aa38da63fe1ecfd70ea81759669fe9887deadd33b02862110f134c62a7', 'e07_kl_wide_x_directed_fourier.json': '9e2345e1a3d06c0b5b211bef28428784a2aa383344b65182226503bb2c73f0ce', 'e07_kl_wide_x_frozen_mass_one_secant.json': '24c1d13ef45088a75a766000c4b1f31f3c3bcba0724c184361c58b4d88ecd696'}}

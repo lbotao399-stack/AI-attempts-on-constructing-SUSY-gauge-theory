@@ -1,0 +1,2 @@
+# C14 original paired sign with 835 true quiet exterior caps
+Open 835 original physical quiet directions to full chord-1e−9 Haar caps, keep the previous physical rotating w tube and full x. The same-law aggregate quadratic control is <2.823e−19. At all |m|≤2.6e−9 the paired even half-sum stays strictly below −2.1848e−19. Remaining 3,052 outer axes are still fixed. This is physical partial support, not the full equal-volume pair or a complete acceptance increment.

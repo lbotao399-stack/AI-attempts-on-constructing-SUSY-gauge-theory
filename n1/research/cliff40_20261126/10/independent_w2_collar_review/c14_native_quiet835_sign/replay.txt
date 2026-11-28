@@ -1,0 +1,1 @@
+Restore prior C14 selected-union geometry, the originally directed m0 Fourier JSON, and the verified small-mass one-secant receipt; overlay native/. Run e07_kl_wide_x_true_quiet_count.py then e07_kl_wide_x_quiet_hessian_refined.py with python -I -B -W error (mpmath required). Preserve exact names. Both independently regenerated JSON receipts exactly matched.
