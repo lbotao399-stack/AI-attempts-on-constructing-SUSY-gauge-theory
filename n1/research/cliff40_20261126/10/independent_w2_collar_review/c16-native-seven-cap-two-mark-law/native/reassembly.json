@@ -1,0 +1,30 @@
+{
+  "Block.lean": {
+    "parts": [
+      "Block.lean.00.b64.txt"
+    ],
+    "sha256": "f6c75b9e072cf30c89a7a5974d62584d37e429cc575f0c2203dea0a6a7a3c341"
+  },
+  "Patch.lean": {
+    "parts": [
+      "Patch.lean.00.b64.txt"
+    ],
+    "sha256": "c85cca3ad0fe6c6394a1396f076121f38e254a45b1573126c9560d4c39577e2a"
+  },
+  "ifa34-seven-cap/receipt.json": {
+    "parts": [
+      "ifa34-seven-cap/receipt.json.00.b64.txt",
+      "ifa34-seven-cap/receipt.json.01.b64.txt",
+      "ifa34-seven-cap/receipt.json.02.b64.txt",
+      "ifa34-seven-cap/receipt.json.03.b64.txt",
+      "ifa34-seven-cap/receipt.json.04.b64.txt"
+    ],
+    "sha256": "a0e05faab35909b55fbe2abb67a161e5a6508668bc451b353e12d6bbd13b54c8"
+  },
+  "native48_orbit_shell_hypergraph.json": {
+    "parts": [
+      "native48_orbit_shell_hypergraph.json.00.b64.txt"
+    ],
+    "sha256": "4b28c81ba5a29fa4000586616e5dd3e6323c62e27bf4d6fa856016739e4c2488"
+  }
+}
