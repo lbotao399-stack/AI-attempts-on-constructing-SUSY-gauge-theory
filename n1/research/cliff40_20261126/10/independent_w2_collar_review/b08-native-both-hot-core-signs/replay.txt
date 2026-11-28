@@ -1,0 +1,4 @@
+Negative anchor K without Pf factors -0.003162288003758695
+Positive anchor K without Pf factors 0.003162288003758695
+Each positive node pair normalized lower 0.0028494921944840815
+Actual core integral in flat Pf^2 units > 2^-251942411
