@@ -570,3 +570,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 12:30 CST C14 mass-even bound: [proof and replay](c14_mass_even_2e8_six_fibers/README.md). Symmetric mean stays strict through 2e-8; individual signed slopes not bounded enough; no acceptance or rubric change.
 
 - 12:40 CST C16 real adjacent eight-odd loop: [evidence](c16_native_eightodd_loop/README.md), both checked orientations strictly negative, detached comparison discernible; 66 fields still pinned, no grade change.
+
+- 12:40 CST B08 physical chamber comparison: [replay](b08_physical_chamber_refs/README.md). Single reference counterexample; conditioned high-frustration envelope 2^-124. No full sign or grade change.

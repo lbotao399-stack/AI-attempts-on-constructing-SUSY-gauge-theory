@@ -1,0 +1,3 @@
+set -e
+for d in cost chamber; do (cd "$d" && python3 -IB -W error check.py | diff - check.out); done
+shasum -a 256 cost/check.out chamber/check.out

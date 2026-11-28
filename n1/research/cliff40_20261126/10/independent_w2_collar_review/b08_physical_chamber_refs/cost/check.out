@@ -1,0 +1,1 @@
+{'native_disjoint_plaquettes': 1457, 'threshold_K': 930, 'all_spatial_center_bits': 17496, 'aggregate_relative_bound': '2^-174', 'per_cycle_exact_bound': 1.3539532714602138e-06, 'directed_signed_fixture': '2 cycles + bridge'}
