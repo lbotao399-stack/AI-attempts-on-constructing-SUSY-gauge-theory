@@ -796,3 +796,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - B08 strict original-law magnetic contrast and separated-spectrum bound; no sufficient quantitative physical margin claimed. See [packet](./b08_magnetic_contrast_positive/README.md).
 
 - C14 uncut equal-volume r-pair: odd Wilson remainder bounded and exact degree-four cofactor receiver; net sign remains open. See [packet](./c14_native_paired_even_cofactor/README.md).
+
+- B08 exact original temporal-link source harmonics and sharpened absolute marked squared tail. See [packet](./b08_native_temporal_link_moment/README.md).
