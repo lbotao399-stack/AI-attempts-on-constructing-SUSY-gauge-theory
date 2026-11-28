@@ -1,0 +1,1 @@
+Use actual86 and actual87 build directories merged on identical original sources, overlay these files, rebuild matched new hinge then rank files. Follow note command for 2 radial rules × 8 rank pairs × near/det, then exact join. Expected if88-joined.json SHA 73192ab5234caf2f32f049dae3a2f38331ac8d1af1bdafd0bfb928714b54d49e.

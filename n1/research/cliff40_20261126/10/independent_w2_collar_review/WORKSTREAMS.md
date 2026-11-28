@@ -518,3 +518,6 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 
 ### 2026-11-28 09:51 Beijing: actual full k and matched complement negative
 [Exact native evidence](native-whole-k-and-matched-complement/README.md). Reconstruct signed angular polynomial then integrate whole physical SU2 k, subtract same-law old annulus. l .002 and remaining exterior fixed; threshold for fully releasing l recorded.
+
+### 2026-11-28 09:56 Beijing: actual88 physical score and full joint restricted sign
+[Exact proof and clean replay](native-actual88-true-source-recenter/README.md). Actual primitive leaf released with tighter verified source normalization, still negative; two right interfaces held. No official score lift.
