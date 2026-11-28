@@ -1,0 +1,4 @@
+true source b leaves [((4, 0, 0, 0), 0, 3, 0), ((4, 0, 0, 1), 0, 3, 3)]
+target-stage ratio and physical quadratic b raw N/D drifts 3.277993838618335e-12 1.2619557805825604e-12 1.5104467576747585e-12
+full angular actual source-coupled b annulus positive ratio 2.0160380580327296e-12 raw coeff 2.9616118146817843e-61
+relative physical b-Haar gain > 6.902875e+33 net positive over old negative orbit >10^ 1677

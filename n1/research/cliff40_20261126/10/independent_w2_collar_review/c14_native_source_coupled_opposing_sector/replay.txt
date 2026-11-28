@@ -1,0 +1,3 @@
+In native/, run python3 -I -B -W error e07_kl_b_source_annulus.py. Warning-strict isolated replay matched the included original rational output and derived JSON byte-for-byte.
+
+Restore e07_outer_anisotropic_ports.json first: base64 -D -i e07_outer_anisotropic_ports.json.gz.b64.txt | gzip -dc > e07_outer_anisotropic_ports.json (on GNU/Linux use base64 -d FILE). Verify large-input-sha256.txt.

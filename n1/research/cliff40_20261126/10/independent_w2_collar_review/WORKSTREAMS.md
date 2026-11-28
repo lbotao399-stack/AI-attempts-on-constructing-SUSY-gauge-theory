@@ -680,3 +680,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [C15 correction and simultaneous seven-sphere bridge](c15_native_seven_full_corrected/README.md): supersedes prior broad-complement numeric bounds; strict integrated signs recovered, no global claim.
 
 - [B08: original six-plane center trace](b08_native_sixplane_center_trace/README.md): exact 2^210 orbit reduction before continuous integration; original full-Haar sign unresolved.
+
+- [C14: genuine direct-source opposing annulus](c14_native_source_coupled_opposing_sector/README.md): selected positive raw contribution exceeds older negative certificate; ambient integral unclassified.
