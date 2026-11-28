@@ -548,3 +548,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - E07 original odd-screw full exterior: exact-cover selection integrates 324 native center signs, one per marked-slice plaquette and never >1 per 4D plaquette; literal clover leaves get tanh(8H), Wilson receives positive cosh. Soft conditional source-product cap <1/64 and a genuine strong nonflat negative region survives. Not a full sector sign or normalized comparison.
 
 - E07 opposing chart pair extended to 432 disjoint gauge-saturated native translation tiles; paired residual <0.025% but total normalized marked mass <2^(-957288), so complement dominates uncertainty. Exact and blind verified.
+
+- C16 native joint 168 = 74L+4P+90R. Exact SO(3) gluing identity retains conditional covariance and rank-one cross terms. Two native pinned controls give opposite correction signs; Gibbs posterior mass of the proven cap is <1.5e-30. Full sign remains open. Exact and blind checks.

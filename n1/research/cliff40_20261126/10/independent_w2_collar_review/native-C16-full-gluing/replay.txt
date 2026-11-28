@@ -1,0 +1,1 @@
+Prepare the sibling native-interface90/proof directory with its replay.txt. Use a scratch copy as cwd, copy glue/native48_orbit_shell_sixth_halves.json there, run python3 -B /path/to/packet/glue/check.py and diff stdout to glue/checked.out.
