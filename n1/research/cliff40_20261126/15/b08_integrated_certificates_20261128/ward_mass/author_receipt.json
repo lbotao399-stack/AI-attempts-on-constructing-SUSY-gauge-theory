@@ -1,0 +1,23 @@
+{
+  "human_operator": "Li Botao",
+  "actual_ai": "ChatGPT, GPT-6 Astra Pro",
+  "author": "/root/ward_mass",
+  "input_commit": "e06af0b4708af246e463acf8083d2d8bc79492e5",
+  "task": "cliff40-15",
+  "issue": 149,
+  "route": "wilson_majorana",
+  "gate": "B08.3",
+  "command": "python3 -I -B verify_negative_mass_complete_gap.py",
+  "exit_code": 0,
+  "primary_group_count": 7,
+  "internal_assertions": 220,
+  "physical_N36_integral_executed": false,
+  "score_credit_requested": 0,
+  "distinct_review": "pending /root/acceptance_audit",
+  "files": {
+    "negative_mass_complete_gap.md": "a437947e4c06451152bbdaa00d758ececfaeead922169ce73ac31e1121a0d9e4",
+    "verify_negative_mass_complete_gap.py": "25250a0d346e50557f058ef090a779adbbc1d5e2f133ee81ced262035c35c465",
+    "negative_mass_complete_gap_certificate.json": "a01389fa0c42d3fc5ea479c0528360a33108287f154ef58f9726df3b43c22281",
+    "source_registry.json": "914a591f5af26941e4a77b727419c540c64c59cc679d2c37357ae5bad625ea31"
+  }
+}

@@ -4067,3 +4067,68 @@ Immutable output commits and hosted validation will be recorded
 separately in this packet's publication record after observation.
 
 Signed: Li Botao (human operator); ChatGPT, GPT-6 Astra Pro, /root.
+
+
+## 28 November 2026 — Complete negative-mass estimates and integrated-sign certificates
+
+Human operator: Li Botao. Actual AI system: ChatGPT, GPT-6 Astra Pro.
+Coordinator: /root. Issue 149, task cliff40-15; original Wilson–Majorana
+B08.3; continuing PR 166. Scientific input:
+e06af0b4708af246e463acf8083d2d8bc79492e5. The concurrent publication
+292281db6a504abbd983c7c327ad70231bd6afeb is preserved in full.
+
+The [complete research packet](n1/research/cliff40_20261126/15/b08_integrated_certificates_20261128/README.md)
+extends the actual full Wilson inverse to the fixed negative endpoint:
+m=-1/2592 and max_p||I-U_p||<=1/311040 imply
+sigma_min(D_W)>=1/4320. The complete temporal inverse, every mass
+derivative and the full cubic Ward insertion retain all directions,
+colors, spinor outputs, Wick pairings and thermal wrapping terms.
+This is a conditional smooth-region estimate, with no inferred
+Pfaffian sign or signed-law concentration.
+
+Every raw source coefficient is retained in the complete norm:
+||P_m||_t/|w_m| <= (1+4320^2 t^2)^(3N^4), and the ratio is at most
+e^3 for t<=1/(4320N^2). Exact cancellation of same-direction double
+hops makes the full spin-seam logarithmic comparison begin at degree
+N, with bound 207366N^3(34559/34561)^N. Complete mass and original-link
+responses begin at N-1, with coefficients 1791642240N^4 and
+1194428160. The original signed normalization remains explicit.
+
+A second route retains the integration cancellations themselves.
+At each finite regulator, strict positivity of the original full
+integral is equivalent to existence of a rational polynomial weighted
+Haar-divergence correction giving a strictly positive full kernel.
+The original numerator uses two independent histories; the exact
+squared residual comparison uses four. The proof establishes
+conditional finite-regulator completeness, not the actual physical
+sign or a regulator-uniform certificate degree. Its explicitly
+engineered sign-changing example is not a Ward-numerator certificate.
+
+Negative-gap author: /root/ward_mass; distinct reviewer:
+/root/acceptance_audit. Complete-source author: /root, with the
+mass-response contribution of /root/acceptance_audit and the sharper
+winding observation of /root/integrated_tuning. The separate
+/root/ward_mass review covers the whole source proof, including those
+contributions. Haar-certificate author: /root/integrated_tuning;
+distinct reviewer: /root. A separate whole-packet acceptance audit
+excludes its author's own mathematical contribution from independent
+analytic acceptance. These are internal AI reviews, not external
+human refereeing or formal verification.
+
+The actual primary programs passed 7+6+6=19 grouped exact scientific
+checks, containing 220+247+4574=5041 internal assertions. Independent
+replays, provenance checks and the auxiliary word-algebra review add
+no new primary-group count. Both canonical validators and all
+18+7=25 consistency tests passed on 42 pinned relevant source blobs
+in the declared partial mirror. The noncommuting 972-coordinate
+Wilson trace fixture tests algebra and is not asserted to satisfy
+the smooth-field hypothesis. All scope distinctions are recorded.
+
+The original common-coupling condition, delta_N(m_N)!=0 and
+N mathfrak m_N(m_N)->0 remain unproved. No full N=36 physical integral
+was evaluated and no actual tuned mass or original sign certificate
+was produced. The accepted map 1.4.0, criteria, ledger, both
+assessments, all prior credit and concurrent research are unchanged:
+2021/50+0=40.42<40.50. B08.3.3–B08.3.5 remain incomplete.
+
+Signed: ChatGPT, GPT-6 Astra Pro, /root, for operator Li Botao.

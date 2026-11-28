@@ -1,0 +1,31 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/integrated_tuning",
+  "human_operator": "Li Botao",
+  "task": "cliff40-15; original Wilson-Majorana B08.3",
+  "command": "python3 -I -B verify_weighted_haar_sign_certificates.py",
+  "exit_status": 0,
+  "declared_scientific_groups": 6,
+  "internal_assertions": 4574,
+  "no_actual_physical_certificate": true,
+  "files": {
+    "weighted_haar_sign_certificates.md": {
+      "sha256": "d988e8d02cac52c3ec2914dae7a043ac11db37b4c25020ea61919af7b0b3ff34",
+      "bytes": 18774
+    },
+    "verify_weighted_haar_sign_certificates.py": {
+      "sha256": "e5b2245d3c9ff5e33648ffa54974b7a35f747429047884359d1420881a76b5e2",
+      "bytes": 12892
+    },
+    "weighted_haar_sign_certificate_checks.json": {
+      "sha256": "3fbcd10d7269a7638beb6bb53cbfd8b8f2986a97881e63c3f17c146778b410a6",
+      "bytes": 1682
+    },
+    "source_registry.json": {
+      "sha256": "f68d2b6ab0b20b742e7b71547c29dda708ba0d519a4a4ac8b8c6593c02e490c9",
+      "bytes": 2245
+    }
+  },
+  "separate_review_at_authoring": "pending",
+  "completed_separate_review": "coordinator_analytic_review.md; coordinator_review_receipt.json",
+  "review_receipt_index_updated_by": "/root, after the independently authored proof and verifier were reviewed"
+}

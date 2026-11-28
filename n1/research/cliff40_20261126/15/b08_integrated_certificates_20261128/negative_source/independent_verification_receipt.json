@@ -1,0 +1,32 @@
+{
+  "checker_author": "ChatGPT, GPT-6 Astra Pro, /root/integrated_tuning",
+  "actual_command": "python3 -B verify_complete_source_spin_comparison.py",
+  "exit_status": 0,
+  "primary_groups": 6,
+  "internal_assertions": 247,
+  "prior_failed_command": {
+    "command": "python3 -I -B verify_complete_source_spin_comparison.py",
+    "error": "ModuleNotFoundError: flint; isolated mode suppresses installed user-site dependency",
+    "scientific_checks_executed": 0
+  },
+  "proof_author": "/root; mass response /root/acceptance_audit; sharper directional winding observation /root/integrated_tuning",
+  "separate_analytic_review": "Required; this exact-check receipt does not self-review its sharper-cutoff contribution.",
+  "files": {
+    "complete_source_spin_comparison.md": {
+      "sha256": "944ebf2dcf4c7e7239897df0227859e9dcf27827a60abbda37bcf057bd126653",
+      "bytes": 12908
+    },
+    "verify_complete_source_spin_comparison.py": {
+      "sha256": "346229a5ac147960f4d54399b52fdfb22b506cc67f1421230f8620b2272a4d89",
+      "bytes": 13978
+    },
+    "complete_source_spin_comparison_certificate.json": {
+      "sha256": "6b6e8fa0264717155d1f694937a0d2925f438b4a064e845f1cdfcc8293170ee9",
+      "bytes": 2273
+    },
+    "independent_verification_notes.md": {
+      "sha256": "9cd076116f9610fb906a56343fe085860c823ce561f3fd8fe714206f56d0fd11",
+      "bytes": 5605
+    }
+  }
+}

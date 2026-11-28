@@ -1,0 +1,42 @@
+{
+  "status": "passed",
+  "declared_exact_scientific_groups": 6,
+  "internal_assertions": 4574,
+  "groups": [
+    "original SU(2) link and inverse-link derivatives; sphere tangency and Casimir",
+    "all-coordinate Haar integration by parts through polynomial degree four and coupling order four",
+    "all 648 two-history links and all 972 plaquettes at period three; complete derivatives and gauge covariance",
+    "periodic central field on every seam and exact period-36 positive/negative polynomial values",
+    "complete two-link Haar moments through coupling order 24 with a strictly sign-changing insertion",
+    "four independent histories for the exact squared Ward residual; wrong two-history square rejected"
+  ],
+  "full_lattice_auxiliary_fixture": {
+    "period": 3,
+    "independent_histories": 2,
+    "links": 648,
+    "plaquettes": 972,
+    "beta": "7/3",
+    "action_U": "955/2",
+    "action_V": "458",
+    "force_square_sum": "1431/2",
+    "polynomial_value": "1561",
+    "corrected_polynomial_value": "1"
+  },
+  "sign_change_values": {
+    "period": 36,
+    "identity_value": -60466175,
+    "central_flux_value": 60466177
+  },
+  "independent_history_auxiliary_fixture": {
+    "delta": "35/18",
+    "P": "-35/5184",
+    "N": 36,
+    "eta": "1/4",
+    "mass_quotient": "-1/288",
+    "four_history_target": "1225/8957952",
+    "incorrect_two_history_square": "-1825237/248832"
+  },
+  "scope": "No original physical Ward sign or tuned mass; no full N=36 Majorana integral; no cutoff-uniform certificate degree.",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/integrated_tuning",
+  "script_sha256": "e5b2245d3c9ff5e33648ffa54974b7a35f747429047884359d1420881a76b5e2"
+}

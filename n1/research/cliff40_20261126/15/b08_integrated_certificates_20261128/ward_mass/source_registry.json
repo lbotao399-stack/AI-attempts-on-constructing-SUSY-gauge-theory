@@ -1,0 +1,22 @@
+{
+  "input_commit": "e06af0b4708af246e463acf8083d2d8bc79492e5",
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "sources": [
+    {
+      "local_path": "sources/current_and_ward.md",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "commit": "e06af0b4708af246e463acf8083d2d8bc79492e5",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "bytes": 17273
+    },
+    {
+      "local_path": "sources/massive_rough_current_transport.md",
+      "path": "n1/research/cliff40_20261126/15/b08_relative_transport_20261128/relative_current/massive_rough_current_transport.md",
+      "commit": "e06af0b4708af246e463acf8083d2d8bc79492e5",
+      "git_blob": "502731cd30686b4995910091838a5c85aae90304",
+      "sha256": "a12d719b86de2e38a7915f708e9cb26ff2bb27db7dfa7ebf71d3f1cbfb140100",
+      "bytes": 14035
+    }
+  ]
+}

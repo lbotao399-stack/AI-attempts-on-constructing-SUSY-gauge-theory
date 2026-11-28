@@ -1,0 +1,58 @@
+{
+  "reviewer": "/root/acceptance_audit",
+  "system": "ChatGPT, GPT-6 Astra Pro",
+  "human_operator": "Li Botao",
+  "internal_AI_review": true,
+  "decision": "accept main source norm, sharp winding, link-response and current statements at explicit fieldwise scope",
+  "authorship_exclusion": "Reviewer contributed mass response (12)-(13); independent acceptance of that extension is supplied by ward_mass_analytic_review.md.",
+  "replay": {
+    "successful_command": "python -B ../negative_source/verify_complete_source_spin_comparison.py",
+    "status": "passed",
+    "declared_scientific_groups": 6,
+    "internal_assertions": 247,
+    "initial_environment_attempts": [
+      {
+        "command": "python3 -I -B ../negative_source/verify_complete_source_spin_comparison.py",
+        "outcome": "failed before checks: ModuleNotFoundError flint"
+      },
+      {
+        "command": "python -I -B ../negative_source/verify_complete_source_spin_comparison.py",
+        "outcome": "failed before checks: ModuleNotFoundError flint"
+      }
+    ],
+    "runtime_note": "Installed flint dependency is in runtime user-site; isolated mode suppresses it."
+  },
+  "new_completion_credit": "0",
+  "files": [
+    {
+      "path": "../negative_source/complete_source_spin_comparison.md",
+      "sha256": "944ebf2dcf4c7e7239897df0227859e9dcf27827a60abbda37bcf057bd126653",
+      "bytes": 12908
+    },
+    {
+      "path": "../negative_source/verify_complete_source_spin_comparison.py",
+      "sha256": "346229a5ac147960f4d54399b52fdfb22b506cc67f1421230f8620b2272a4d89",
+      "bytes": 13978
+    },
+    {
+      "path": "../negative_source/complete_source_spin_comparison_certificate.json",
+      "sha256": "6b6e8fa0264717155d1f694937a0d2925f438b4a064e845f1cdfcc8293170ee9",
+      "bytes": 2273
+    },
+    {
+      "path": "../negative_source/ward_mass_analytic_review.md",
+      "sha256": "bb8693412b5f84e98017bc31e88923b4c50fa7e58cacbd409fbf9eae60881cb0",
+      "bytes": 6173
+    },
+    {
+      "path": "../negative_source/ward_mass_analytic_review_receipt.json",
+      "sha256": "3882bcc61172c45e69344882daebe0ebd49bd061392307845db0f8d7b127977e",
+      "bytes": 843
+    },
+    {
+      "path": "../acceptance/negative_source_analytic_review.md",
+      "sha256": "1a02d9ef287ea2fd965afae69542bac379267f140f7be2335b1f4adc42238ffb",
+      "bytes": 7791
+    }
+  ]
+}

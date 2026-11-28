@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "primary_group_count": 7,
+  "internal_assertions": 220,
+  "groups": [
+    {
+      "name": "complete Clifford and rational SU(2) convention",
+      "assertions": 72
+    },
+    {
+      "name": "all thermal covariant shifts and wrapping plaquettes",
+      "assertions": 19
+    },
+    {
+      "name": "six complete noncommuting anticommutator decompositions",
+      "assertions": 6
+    },
+    {
+      "name": "entire 972-coordinate Wilson square",
+      "assertions": 17
+    },
+    {
+      "name": "rational smooth plaquettes and endpoint margin",
+      "assertions": 20
+    },
+    {
+      "name": "temporal optimization and mass derivative identities",
+      "assertions": 28
+    },
+    {
+      "name": "complete cubic Ward mass-response budgets",
+      "assertions": 58
+    }
+  ],
+  "actual_fixture": {
+    "period": 3,
+    "site_count": 81,
+    "adjoint_colors": 3,
+    "spinor_entries": 4,
+    "matrix_dimension": 972,
+    "boundary": "spatial periodic; temporal antiperiodic"
+  },
+  "exact_arithmetic": "SymPy rational complex matrices; no floating-point singular values",
+  "proof_sha256": "a437947e4c06451152bbdaa00d758ececfaeead922169ce73ac31e1121a0d9e4",
+  "checker_sha256": "25250a0d346e50557f058ef090a779adbbc1d5e2f133ee81ced262035c35c465",
+  "scope": "Finite algebra and rational fixtures; uniform theorem proved in the accompanying text. No physical N=36 integral or tuning proof."
+}

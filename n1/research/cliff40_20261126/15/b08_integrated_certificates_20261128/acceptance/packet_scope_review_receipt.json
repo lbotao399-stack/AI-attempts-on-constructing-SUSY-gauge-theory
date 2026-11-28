@@ -1,0 +1,158 @@
+{
+  "reviewer": "/root/acceptance_audit",
+  "system": "ChatGPT, GPT-6 Astra Pro",
+  "human_operator": "Li Botao",
+  "review_type": "distinct internal AI scope review, own contribution excluded from independent analytic acceptance",
+  "scientific_input_commit": "e06af0b4708af246e463acf8083d2d8bc79492e5",
+  "publication_base_commit": "292281db6a504abbd983c7c327ad70231bd6afeb",
+  "publication_base_tree": "c403dbcba0cc241a2904839f924fc1643383d138",
+  "decision": "bounded results accepted; B08.3.3, B08.3.4, B08.3.5 remain incomplete",
+  "score": "2021/50",
+  "new_completion_credit": "0",
+  "unchanged_canonical_assessment_blob": "0c505e0d4e96fcaebb80da386a5342212f9251c2",
+  "unchanged_canonical_ledger_blob": "789414e8b9e0d30e6597b959e58b0f8c9b6adaf5",
+  "actual_scientific_replays": [
+    {
+      "component": "negative gap and complete cubic insertion",
+      "groups": 7,
+      "internal_assertions": 220,
+      "status": "passed"
+    },
+    {
+      "component": "complete source and sharp winding response",
+      "groups": 6,
+      "internal_assertions": 247,
+      "status": "passed"
+    },
+    {
+      "component": "full-history Haar certificate",
+      "groups": 6,
+      "internal_assertions": 4574,
+      "status": "passed"
+    }
+  ],
+  "primary_groups_total": 19,
+  "internal_assertions_total": 5041,
+  "duplicate_replays_counted_as_new_science": false,
+  "bookkeeping_receipt_inspected": {
+    "coordination_tests": 18,
+    "scoring_tests": 7,
+    "both_management_checks": "passed",
+    "source": "consistency_replay.json"
+  },
+  "full_N36_gauge_Majorana_integral_evaluated": false,
+  "actual_original_sign_certificate_produced": false,
+  "actual_tuned_mass_constructed": false,
+  "files": [
+    {
+      "path": "../ward_mass/negative_mass_complete_gap.md",
+      "sha256": "a437947e4c06451152bbdaa00d758ececfaeead922169ce73ac31e1121a0d9e4",
+      "bytes": 12559
+    },
+    {
+      "path": "../negative_source/complete_source_spin_comparison.md",
+      "sha256": "944ebf2dcf4c7e7239897df0227859e9dcf27827a60abbda37bcf057bd126653",
+      "bytes": 12908
+    },
+    {
+      "path": "../integrated_tuning/weighted_haar_sign_certificates.md",
+      "sha256": "d988e8d02cac52c3ec2914dae7a043ac11db37b4c25020ea61919af7b0b3ff34",
+      "bytes": 18774
+    },
+    {
+      "path": "../ward_mass/verify_negative_mass_complete_gap.py",
+      "sha256": "25250a0d346e50557f058ef090a779adbbc1d5e2f133ee81ced262035c35c465",
+      "bytes": 11140
+    },
+    {
+      "path": "../ward_mass/negative_mass_complete_gap_certificate.json",
+      "sha256": "a01389fa0c42d3fc5ea479c0528360a33108287f154ef58f9726df3b43c22281",
+      "bytes": 1419
+    },
+    {
+      "path": "../negative_source/verify_complete_source_spin_comparison.py",
+      "sha256": "346229a5ac147960f4d54399b52fdfb22b506cc67f1421230f8620b2272a4d89",
+      "bytes": 13978
+    },
+    {
+      "path": "../negative_source/complete_source_spin_comparison_certificate.json",
+      "sha256": "6b6e8fa0264717155d1f694937a0d2925f438b4a064e845f1cdfcc8293170ee9",
+      "bytes": 2273
+    },
+    {
+      "path": "../negative_source/ward_mass_analytic_review.md",
+      "sha256": "bb8693412b5f84e98017bc31e88923b4c50fa7e58cacbd409fbf9eae60881cb0",
+      "bytes": 6173
+    },
+    {
+      "path": "../negative_source/ward_mass_analytic_review_receipt.json",
+      "sha256": "3882bcc61172c45e69344882daebe0ebd49bd061392307845db0f8d7b127977e",
+      "bytes": 843
+    },
+    {
+      "path": "../integrated_tuning/verify_weighted_haar_sign_certificates.py",
+      "sha256": "e5b2245d3c9ff5e33648ffa54974b7a35f747429047884359d1420881a76b5e2",
+      "bytes": 12892
+    },
+    {
+      "path": "../integrated_tuning/weighted_haar_sign_certificate_checks.json",
+      "sha256": "3fbcd10d7269a7638beb6bb53cbfd8b8f2986a97881e63c3f17c146778b410a6",
+      "bytes": 1682
+    },
+    {
+      "path": "../integrated_tuning/coordinator_analytic_review.md",
+      "sha256": "8c3973e3dab497a6265a3e621c364f28de0b934d1c4f4d01a7123567a17b2327",
+      "bytes": 6795
+    },
+    {
+      "path": "../integrated_tuning/coordinator_review_receipt.json",
+      "sha256": "f974623c2c7b4fb6e92ae39a6d67f35e567e753c1256a2f40a5b6bb9b81d86bd",
+      "bytes": 1132
+    },
+    {
+      "path": "../acceptance/packet_scope_review.md",
+      "sha256": "58666e946c11a8dc8de710eefcfa41e780635381ce60ddf128b47d18d2c910fe",
+      "bytes": 10122
+    },
+    {
+      "path": "../acceptance/negative_gap_analytic_review.md",
+      "sha256": "e6183959f276a66152ea8212d481224183479f63df95a4ca2b9af4179e967fb1",
+      "bytes": 8068
+    },
+    {
+      "path": "../acceptance/negative_gap_review_receipt.json",
+      "sha256": "bcaffe1800573bd9875c61bce03e036aac82946cd3e6977cb6c0ce1426f273c2",
+      "bytes": 2038
+    },
+    {
+      "path": "../acceptance/negative_source_analytic_review.md",
+      "sha256": "1a02d9ef287ea2fd965afae69542bac379267f140f7be2335b1f4adc42238ffb",
+      "bytes": 7791
+    },
+    {
+      "path": "../acceptance/negative_source_review_receipt.json",
+      "sha256": "2da796070c2aa7f0bac049c658bd6e2048b4c8c7f4bcc0612af6fccdc7767f12",
+      "bytes": 2344
+    },
+    {
+      "path": "../acceptance/unchanged_scope_and_running_constant.md",
+      "sha256": "81fe758ae8fc667d804b20cd7877c5d73946a5c16fe41ce8485223c9379ae846",
+      "bytes": 11341
+    },
+    {
+      "path": "../acceptance/scope_source_receipt.json",
+      "sha256": "662e66cb447cb019b72636c3528cf8f87167eb35bf5f08843d061d08d2806004",
+      "bytes": 1969
+    },
+    {
+      "path": "../acceptance/consistency_replay.json",
+      "sha256": "6cd3f4f214d4482dd5827f22396de22c155cbf1b0d80dac6da45fa8e89590ef0",
+      "bytes": 2199
+    },
+    {
+      "path": "../acceptance/consistency_source_pins.json",
+      "sha256": "1b17d7f7b161b18829515dcb4e3d5cc949d1cd7547bff9f2fbdab98e6a64681d",
+      "bytes": 10118
+    }
+  ]
+}

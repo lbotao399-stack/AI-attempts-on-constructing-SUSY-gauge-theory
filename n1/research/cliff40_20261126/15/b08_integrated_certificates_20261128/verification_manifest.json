@@ -1,0 +1,344 @@
+{
+  "human_operator": "Li Botao",
+  "actual_ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "coordinator": "/root",
+  "date": "2026-11-28",
+  "timezone": "America/Los_Angeles",
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "issue": 149,
+  "task": "cliff40-15",
+  "pull_request": 166,
+  "repository_prefix": "n1/research/cliff40_20261126/15/b08_integrated_certificates_20261128",
+  "scientific_input_commit": "e06af0b4708af246e463acf8083d2d8bc79492e5",
+  "scientific_input_tree": "50893195b9ced06c48a4d81765ef8744c682870f",
+  "publication_parent_commit": "292281db6a504abbd983c7c327ad70231bd6afeb",
+  "publication_base_tree": "c403dbcba0cc241a2904839f924fc1643383d138",
+  "author_and_review_map": [
+    {
+      "component": "negative gap and complete cubic insertion",
+      "author": "/root/ward_mass",
+      "distinct_analytic_reviewer": "/root/acceptance_audit",
+      "review": "acceptance/negative_gap_analytic_review.md"
+    },
+    {
+      "component": "complete source norm and winding response",
+      "author": "/root",
+      "contributors": {
+        "/root/acceptance_audit": "mass response",
+        "/root/integrated_tuning": "sharper directional winding cutoff and independent verifier"
+      },
+      "distinct_whole_proof_reviewer": "/root/ward_mass",
+      "additional_reviewer": "/root/acceptance_audit, excluding own mass-response contribution",
+      "reviews": [
+        "negative_source/ward_mass_analytic_review.md",
+        "acceptance/negative_source_analytic_review.md"
+      ]
+    },
+    {
+      "component": "weighted Haar sign certificates",
+      "author": "/root/integrated_tuning",
+      "distinct_analytic_reviewer": "/root",
+      "review": "integrated_tuning/coordinator_analytic_review.md"
+    }
+  ],
+  "review_status": "Distinct internal AI analytic reviews and acceptance audit; not external human refereeing or formal proof-system verification.",
+  "primary_exact_checks": [
+    {
+      "command": "python3 -I -B ward_mass/verify_negative_mass_complete_gap.py",
+      "groups": 7,
+      "internal_assertions": 220,
+      "exit_status": 0
+    },
+    {
+      "command": "python3 -B negative_source/verify_complete_source_spin_comparison.py",
+      "groups": 6,
+      "internal_assertions": 247,
+      "exit_status": 0
+    },
+    {
+      "command": "python3 -I -B integrated_tuning/verify_weighted_haar_sign_certificates.py",
+      "groups": 6,
+      "internal_assertions": 4574,
+      "exit_status": 0
+    }
+  ],
+  "primary_scientific_group_count": 19,
+  "internal_assertion_count": 5041,
+  "duplicate_replays_and_provenance_added_to_scientific_count": false,
+  "consistency": {
+    "validators_passed": 2,
+    "coordination_tests_passed": 18,
+    "scoring_tests_passed": 7,
+    "source_pins": 42,
+    "local_environment": "Declared partial mirror, relevant files matched to publication-parent blobs",
+    "receipt": "acceptance/consistency_replay.json",
+    "source_receipt": "acceptance/consistency_source_pins.json"
+  },
+  "environment_note": "SymPy and python-flint 0.9.0 were available. The source checker needs user-site python-flint and uses ordinary -B execution. Initial isolated launches failed before checks and are recorded separately.",
+  "scope_audit": "acceptance/packet_scope_review.md",
+  "scope_audit_receipt": "acceptance/packet_scope_review_receipt.json",
+  "accepted_score": "2021/50",
+  "score_decimal": "40.42",
+  "requested_threshold": "40.50",
+  "new_completion_credit": "0",
+  "original_N36_physical_integral_evaluated": false,
+  "actual_original_sign_certificate_produced": false,
+  "actual_tuned_mass_constructed": false,
+  "hosted_validation": "Not asserted by this prepublication manifest; inspect the exact published commit workflow and status.",
+  "all_existing_repository_content_to_be_preserved": "Every existing non-tree entry except the append-only AGENT-DISCUSSION.md update; all scoring and coordination files unchanged.",
+  "manifest_scope": "All packet files except this manifest are hashed below. Remote Git-tree preservation is checked before publication.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "984343c2b7f33971d00db3a2f6f35d116627df0bed2c5ad2de9501f71c1defb7",
+      "git_blob_sha": "d8bbd9e14db3a2fce9736d5c82e691b7fee036b2",
+      "bytes": 8163
+    },
+    {
+      "path": "WORK_PACKET.md",
+      "sha256": "ed30d3a54a2993fbacc490e4e828353267e4f0b6e4039f0dc86fe0c3aaed46f4",
+      "git_blob_sha": "3a9ed9a45084646b2c9b110f00891d4f195847a0",
+      "bytes": 2536
+    },
+    {
+      "path": "acceptance/consistency_replay.json",
+      "sha256": "6cd3f4f214d4482dd5827f22396de22c155cbf1b0d80dac6da45fa8e89590ef0",
+      "git_blob_sha": "af42edc8d7dfcc83c8e1d8f625f1a1e05916aefe",
+      "bytes": 2199
+    },
+    {
+      "path": "acceptance/consistency_source_pins.json",
+      "sha256": "1b17d7f7b161b18829515dcb4e3d5cc949d1cd7547bff9f2fbdab98e6a64681d",
+      "git_blob_sha": "c154a6cc194b0b32fec0aa50036e98779af7de95",
+      "bytes": 10118
+    },
+    {
+      "path": "acceptance/negative_gap_analytic_review.md",
+      "sha256": "e6183959f276a66152ea8212d481224183479f63df95a4ca2b9af4179e967fb1",
+      "git_blob_sha": "55ca425060337469e0c7c90ccf9562ffecd5083d",
+      "bytes": 8068
+    },
+    {
+      "path": "acceptance/negative_gap_review_receipt.json",
+      "sha256": "bcaffe1800573bd9875c61bce03e036aac82946cd3e6977cb6c0ce1426f273c2",
+      "git_blob_sha": "f2b74e2ffe6b65da4320647424d52dd1393301f8",
+      "bytes": 2038
+    },
+    {
+      "path": "acceptance/negative_source_analytic_review.md",
+      "sha256": "1a02d9ef287ea2fd965afae69542bac379267f140f7be2335b1f4adc42238ffb",
+      "git_blob_sha": "5efbd427da724d4a981f3c5807150e8e31a575b0",
+      "bytes": 7791
+    },
+    {
+      "path": "acceptance/negative_source_review_receipt.json",
+      "sha256": "2da796070c2aa7f0bac049c658bd6e2048b4c8c7f4bcc0612af6fccdc7767f12",
+      "git_blob_sha": "e9f55608cd6cccddbd9f7701398941d7afa29c79",
+      "bytes": 2344
+    },
+    {
+      "path": "acceptance/packet_scope_review.md",
+      "sha256": "58666e946c11a8dc8de710eefcfa41e780635381ce60ddf128b47d18d2c910fe",
+      "git_blob_sha": "84e2baa5eb3a5369f927968f055aa42634cede7e",
+      "bytes": 10122
+    },
+    {
+      "path": "acceptance/packet_scope_review_receipt.json",
+      "sha256": "c28b9654d47f160ab359de1b448e913e6447df7504349f2d1c54fc9be0d6bf9e",
+      "git_blob_sha": "5167bc05d33c6cb2fd984e6561bd526ee681eff3",
+      "bytes": 5800
+    },
+    {
+      "path": "acceptance/scope_source_receipt.json",
+      "sha256": "662e66cb447cb019b72636c3528cf8f87167eb35bf5f08843d061d08d2806004",
+      "git_blob_sha": "c1b9215978436d109eebb0170b718a240829458e",
+      "bytes": 1969
+    },
+    {
+      "path": "acceptance/unchanged_scope_and_running_constant.md",
+      "sha256": "81fe758ae8fc667d804b20cd7877c5d73946a5c16fe41ce8485223c9379ae846",
+      "git_blob_sha": "c05482487fc6bbd97a80d586b3f5f0e39d5f58bd",
+      "bytes": 11341
+    },
+    {
+      "path": "acceptance/verify_negative_gap_algebra_independently.py",
+      "sha256": "f5f1740ebd0f0cc95784218d2053bf6104933cc0813a8340b0a4467aca498dbc",
+      "git_blob_sha": "d6ead025ea4bcd4f4de3a7442bdb7ffac18efaef",
+      "bytes": 5120
+    },
+    {
+      "path": "integrated_tuning/author_receipt.json",
+      "sha256": "2abed8d748d6a213653d9fa4130b4db394c50444b20425477e2da42890cc3f10",
+      "git_blob_sha": "613c3689a09d4057021936346757b9ca532147f5",
+      "bytes": 1252
+    },
+    {
+      "path": "integrated_tuning/coordinator_analytic_review.md",
+      "sha256": "8c3973e3dab497a6265a3e621c364f28de0b934d1c4f4d01a7123567a17b2327",
+      "git_blob_sha": "8ffe81b86adb4de13dcc76849957301c0c1b30a4",
+      "bytes": 6795
+    },
+    {
+      "path": "integrated_tuning/coordinator_review_receipt.json",
+      "sha256": "f974623c2c7b4fb6e92ae39a6d67f35e567e753c1256a2f40a5b6bb9b81d86bd",
+      "git_blob_sha": "32dc4eac470fdbcfbc42c123baae2c0e2997641c",
+      "bytes": 1132
+    },
+    {
+      "path": "integrated_tuning/source_registry.json",
+      "sha256": "f68d2b6ab0b20b742e7b71547c29dda708ba0d519a4a4ac8b8c6593c02e490c9",
+      "git_blob_sha": "9156727c7fe8fad4dc0f2ea2f69ae4d565115c12",
+      "bytes": 2245
+    },
+    {
+      "path": "integrated_tuning/sources/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "git_blob_sha": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "bytes": 17273
+    },
+    {
+      "path": "integrated_tuning/sources/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "git_blob_sha": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "bytes": 15030
+    },
+    {
+      "path": "integrated_tuning/verify_weighted_haar_sign_certificates.py",
+      "sha256": "e5b2245d3c9ff5e33648ffa54974b7a35f747429047884359d1420881a76b5e2",
+      "git_blob_sha": "74cef49ce1763bfd577151028a8c570bc6de344f",
+      "bytes": 12892
+    },
+    {
+      "path": "integrated_tuning/weighted_haar_sign_certificate_checks.json",
+      "sha256": "3fbcd10d7269a7638beb6bb53cbfd8b8f2986a97881e63c3f17c146778b410a6",
+      "git_blob_sha": "1b002a7d2cce63f469ce1d2c472f07a644e9a1e9",
+      "bytes": 1682
+    },
+    {
+      "path": "integrated_tuning/weighted_haar_sign_certificates.md",
+      "sha256": "d988e8d02cac52c3ec2914dae7a043ac11db37b4c25020ea61919af7b0b3ff34",
+      "git_blob_sha": "4036f1d4385feb8657900108687f7406907f4e3d",
+      "bytes": 18774
+    },
+    {
+      "path": "negative_source/author_receipt.json",
+      "sha256": "7d8ad79b75ecb827f03cfedce4a216e31239d3970d5ab02a90e8ac289b1b8c5c",
+      "git_blob_sha": "dfd398dd1add17082b60acf90945f073d718d156",
+      "bytes": 1642
+    },
+    {
+      "path": "negative_source/complete_source_spin_comparison.md",
+      "sha256": "944ebf2dcf4c7e7239897df0227859e9dcf27827a60abbda37bcf057bd126653",
+      "git_blob_sha": "c5fa1645380faf3d49efdea2d766d3295197b0b7",
+      "bytes": 12908
+    },
+    {
+      "path": "negative_source/complete_source_spin_comparison_certificate.json",
+      "sha256": "6b6e8fa0264717155d1f694937a0d2925f438b4a064e845f1cdfcc8293170ee9",
+      "git_blob_sha": "a2504706e69f950311dbe2103f527aa37d28d6c8",
+      "bytes": 2273
+    },
+    {
+      "path": "negative_source/independent_verification_notes.md",
+      "sha256": "9cd076116f9610fb906a56343fe085860c823ce561f3fd8fe714206f56d0fd11",
+      "git_blob_sha": "20a8b89d976811d7e803ea136a4d717250dbcec5",
+      "bytes": 5605
+    },
+    {
+      "path": "negative_source/independent_verification_receipt.json",
+      "sha256": "f2288118a51ec8cbf35aa5ac3c5b7c85f89ba581c2317ad1fa834d34f9ab8383",
+      "git_blob_sha": "858391a428559c1b9beaef13abdc24a2f2cb306c",
+      "bytes": 1379
+    },
+    {
+      "path": "negative_source/source_checker_replay.json",
+      "sha256": "31886d5f75a7c907d27b5bc59c37e4f05b726f1d43de1347435207c178cf68e3",
+      "git_blob_sha": "0911bb6cbf4d2970d91a2faf26a8de4d1a42397c",
+      "bytes": 3212
+    },
+    {
+      "path": "negative_source/source_registry.json",
+      "sha256": "ea898451af1c58e4c85ec56c2084b84b8f91f2206cfcf329a382430297cda460",
+      "git_blob_sha": "acd0d5bda9c7049519a0e595f343dfefcb573f00",
+      "bytes": 1695
+    },
+    {
+      "path": "negative_source/sources/complete_source_block_improvement.md",
+      "sha256": "fcf90b4195771386069a8179f834e0a1325d42e80752813fd11705abba551b67",
+      "git_blob_sha": "660e2b2603ecc9be981fe0d4b638de71fb2d70b8",
+      "bytes": 21194
+    },
+    {
+      "path": "negative_source/sources/massive_rough_current_transport.md",
+      "sha256": "a12d719b86de2e38a7915f708e9cb26ff2bb27db7dfa7ebf71d3f1cbfb140100",
+      "git_blob_sha": "502731cd30686b4995910091838a5c85aae90304",
+      "bytes": 14035
+    },
+    {
+      "path": "negative_source/sources/wilson_mass_normalization.md",
+      "sha256": "89bee8ace296063319cd807623e1bc6b8660e6a94cd988baa5f1a67ae5eb0e9c",
+      "git_blob_sha": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+      "bytes": 9511
+    },
+    {
+      "path": "negative_source/verify_complete_source_spin_comparison.py",
+      "sha256": "346229a5ac147960f4d54399b52fdfb22b506cc67f1421230f8620b2272a4d89",
+      "git_blob_sha": "a0eda428336f0d0c33f9aa71a82fcc41af8001ff",
+      "bytes": 13978
+    },
+    {
+      "path": "negative_source/ward_mass_analytic_review.md",
+      "sha256": "bb8693412b5f84e98017bc31e88923b4c50fa7e58cacbd409fbf9eae60881cb0",
+      "git_blob_sha": "721ccf991622ca0ae3d394c1bdc4cc6a4d9601cf",
+      "bytes": 6173
+    },
+    {
+      "path": "negative_source/ward_mass_analytic_review_receipt.json",
+      "sha256": "3882bcc61172c45e69344882daebe0ebd49bd061392307845db0f8d7b127977e",
+      "git_blob_sha": "ea940e3ecacd534b530ca03a28e9f61aa8c7593b",
+      "bytes": 843
+    },
+    {
+      "path": "ward_mass/author_receipt.json",
+      "sha256": "b717fa6345d628f3e92dd5693a5c53e155e77b350ef91e6814aeee3c2d4b1fc9",
+      "git_blob_sha": "f2007cc852d35ce20120b8a538398d1570b1d4ca",
+      "bytes": 981
+    },
+    {
+      "path": "ward_mass/negative_mass_complete_gap.md",
+      "sha256": "a437947e4c06451152bbdaa00d758ececfaeead922169ce73ac31e1121a0d9e4",
+      "git_blob_sha": "6a2012ae93f30c1b2f22b557c3d12ce74d29c320",
+      "bytes": 12559
+    },
+    {
+      "path": "ward_mass/negative_mass_complete_gap_certificate.json",
+      "sha256": "a01389fa0c42d3fc5ea479c0528360a33108287f154ef58f9726df3b43c22281",
+      "git_blob_sha": "65b1812f6aa69f3ccfbb67454be6854dffd956b2",
+      "bytes": 1419
+    },
+    {
+      "path": "ward_mass/source_registry.json",
+      "sha256": "914a591f5af26941e4a77b727419c540c64c59cc679d2c37357ae5bad625ea31",
+      "git_blob_sha": "85644d6918aa1c5ef39c710ec300963a5b5f8cca",
+      "bytes": 973
+    },
+    {
+      "path": "ward_mass/sources/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "git_blob_sha": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "bytes": 17273
+    },
+    {
+      "path": "ward_mass/sources/massive_rough_current_transport.md",
+      "sha256": "a12d719b86de2e38a7915f708e9cb26ff2bb27db7dfa7ebf71d3f1cbfb140100",
+      "git_blob_sha": "502731cd30686b4995910091838a5c85aae90304",
+      "bytes": 14035
+    },
+    {
+      "path": "ward_mass/verify_negative_mass_complete_gap.py",
+      "sha256": "25250a0d346e50557f058ef090a779adbbc1d5e2f133ee81ced262035c35c465",
+      "git_blob_sha": "5a3d39a2aca6a3dd0d7944a172c9d3bdf5842f74",
+      "bytes": 11140
+    }
+  ]
+}

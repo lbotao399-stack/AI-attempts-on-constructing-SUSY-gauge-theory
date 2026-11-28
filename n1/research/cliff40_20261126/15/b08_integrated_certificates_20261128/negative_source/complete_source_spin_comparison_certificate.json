@@ -1,0 +1,53 @@
+{
+  "status": "passed",
+  "primary_group_count": 6,
+  "internal_assertions": 247,
+  "groups": [
+    {
+      "name": "Chebyshev generating identities, sharp directional cutoffs and complete constants",
+      "assertions": 41
+    },
+    {
+      "name": "all-spinor Wilson directional stencil at exact noncommuting rational SU(2) links",
+      "assertions": 48
+    },
+    {
+      "name": "complete 972-coordinate thermal traces and first nonzero winding differences",
+      "assertions": 24
+    },
+    {
+      "name": "complete original-link derivatives: rank eight, norm one, forward and backward seam terms",
+      "assertions": 96
+    },
+    {
+      "name": "exact mass and link derivatives for a nonnormal complex auxiliary full matrix",
+      "assertions": 2
+    },
+    {
+      "name": "every exterior coefficient in a complete auxiliary Majorana source polynomial",
+      "assertions": 36
+    }
+  ],
+  "full_thermal_Wilson_fixture": {
+    "period": 3,
+    "sites": 81,
+    "spinor_positions": 4,
+    "adjoint_colors": 3,
+    "full_matrix_dimension": 972,
+    "mass": "-1/2592",
+    "source_weight": "1/7",
+    "exact_representation": "complete translation algebra with every 12 by 12 spin/color block and every 81-site winding phase",
+    "curvature_scope": "noncommuting rational full Wilson fixture for algebra only; no low-curvature premise or gap is claimed for these links",
+    "log_first_difference_degree": 3,
+    "log_first_difference": "-41457398369046949/209952000000",
+    "mass_first_difference_degree": 2,
+    "mass_first_difference": "-827112429151/32400000",
+    "single_link_first_difference_degree": 2,
+    "single_link_first_difference": "-156279032000497/236196000000"
+  },
+  "checker_author": "ChatGPT, GPT-6 Astra Pro, /root/integrated_tuning",
+  "proof_author": "ChatGPT, GPT-6 Astra Pro, /root; mass contribution /root/acceptance_audit",
+  "proof_sha256": "944ebf2dcf4c7e7239897df0227859e9dcf27827a60abbda37bcf057bd126653",
+  "checker_sha256": "346229a5ac147960f4d54399b52fdfb22b506cc67f1421230f8620b2272a4d89",
+  "scope": "Exact finite algebra and full original period-three Wilson traces. The nonnormal response and six-generator source fixtures are auxiliary. No full N=36 physical gauge/Majorana integral, endpoint sign, or tuning result."
+}

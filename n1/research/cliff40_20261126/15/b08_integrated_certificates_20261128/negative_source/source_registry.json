@@ -1,0 +1,32 @@
+{
+  "sources": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_running_mass_20261128/global_source_control/complete_source_block_improvement.md",
+      "input_commit": "e06af0b4708af246e463acf8083d2d8bc79492e5",
+      "preserved_at_commit": "292281db6a504abbd983c7c327ad70231bd6afeb",
+      "git_blob_sha": "660e2b2603ecc9be981fe0d4b638de71fb2d70b8",
+      "sha256": "fcf90b4195771386069a8179f834e0a1325d42e80752813fd11705abba551b67",
+      "local_copy": "sources/complete_source_block_improvement.md",
+      "bytes": 21194
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+      "input_commit": "e06af0b4708af246e463acf8083d2d8bc79492e5",
+      "preserved_at_commit": "292281db6a504abbd983c7c327ad70231bd6afeb",
+      "git_blob_sha": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+      "sha256": "89bee8ace296063319cd807623e1bc6b8660e6a94cd988baa5f1a67ae5eb0e9c",
+      "local_copy": "sources/wilson_mass_normalization.md",
+      "bytes": 9511
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_relative_transport_20261128/relative_current/massive_rough_current_transport.md",
+      "input_commit": "e06af0b4708af246e463acf8083d2d8bc79492e5",
+      "preserved_at_commit": "292281db6a504abbd983c7c327ad70231bd6afeb",
+      "git_blob_sha": "502731cd30686b4995910091838a5c85aae90304",
+      "sha256": "a12d719b86de2e38a7915f708e9cb26ff2bb27db7dfa7ebf71d3f1cbfb140100",
+      "local_copy": "sources/massive_rough_current_transport.md",
+      "bytes": 14035
+    }
+  ],
+  "scope": "Exact source copies checked against the live publication base tree; all source subsets and the signed physical normalization remain unchanged."
+}

@@ -1,0 +1,33 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root",
+  "author": "/root/integrated_tuning",
+  "decision": "accept bounded theorem only; no physical sign or tuning witness",
+  "replay": {
+    "command": "python -I -B verify_weighted_haar_sign_certificates.py",
+    "exit_code": 0,
+    "primary_groups": 6,
+    "internal_assertions": 4574
+  },
+  "files": {
+    "weighted_haar_sign_certificates.md": {
+      "sha256": "d988e8d02cac52c3ec2914dae7a043ac11db37b4c25020ea61919af7b0b3ff34",
+      "bytes": 18774
+    },
+    "verify_weighted_haar_sign_certificates.py": {
+      "sha256": "e5b2245d3c9ff5e33648ffa54974b7a35f747429047884359d1420881a76b5e2",
+      "bytes": 12892
+    },
+    "weighted_haar_sign_certificate_checks.json": {
+      "sha256": "3fbcd10d7269a7638beb6bb53cbfd8b8f2986a97881e63c3f17c146778b410a6",
+      "bytes": 1682
+    },
+    "source_registry.json": {
+      "sha256": "f68d2b6ab0b20b742e7b71547c29dda708ba0d519a4a4ac8b8c6593c02e490c9",
+      "bytes": 2245
+    },
+    "coordinator_analytic_review.md": {
+      "sha256": "8c3973e3dab497a6265a3e621c364f28de0b934d1c4f4d01a7123567a17b2327",
+      "bytes": 6795
+    }
+  }
+}

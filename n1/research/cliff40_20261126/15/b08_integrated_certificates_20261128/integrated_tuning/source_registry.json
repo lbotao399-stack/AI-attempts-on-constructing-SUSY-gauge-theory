@@ -1,0 +1,53 @@
+{
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "task_input_commit": "e06af0b4708af246e463acf8083d2d8bc79492e5",
+  "definitions_source_commit": "015c166ec2a7d4a21ef26e006ceed4727db381cb",
+  "sources": [
+    {
+      "commit": "015c166ec2a7d4a21ef26e006ceed4727db381cb",
+      "path": "n1/research/cliff40_20261126/15/b08_running_mass_20261128/thermal_mass_sign/sources/original_condition.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "bytes": 15030,
+      "local_path": "sources/original_condition.md"
+    },
+    {
+      "commit": "015c166ec2a7d4a21ef26e006ceed4727db381cb",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "bytes": 17273,
+      "local_path": "sources/current_and_ward.md"
+    }
+  ],
+  "external_primary_sources": [
+    {
+      "title": "Bounds for deterministic and stochastic dynamical systems using sum-of-squares optimization",
+      "authors": [
+        "Giovanni Fantuzzi",
+        "David Goluskin",
+        "Deqing Huang",
+        "Sergei I. Chernyshenko"
+      ],
+      "url": "https://arxiv.org/abs/1512.05599v2",
+      "use": "Attribution of preexisting stationary-average generator/auxiliary-function method; not a premise asserting any Wilson sign."
+    },
+    {
+      "title": "Bounding stationary averages of polynomial diffusions via semidefinite programming",
+      "authors": [
+        "Juan Kuntz",
+        "Michela Ottobre",
+        "Guy-Bart Stan",
+        "Mauricio Barahona"
+      ],
+      "url": "https://arxiv.org/abs/1606.01153",
+      "use": "Attribution of related preexisting stationary-moment bounding method."
+    },
+    {
+      "title": "18.156 Graduate Analysis: Elliptic regularity and Scattering, Chapter 4",
+      "author": "Richard Melrose",
+      "url": "https://math.mit.edu/~rbm/18.156-S08/Lecture-Notes.pdf",
+      "use": "Compact elliptic regularity and Fredholm solvability; the actual weighted coercivity and kernel are derived in this packet."
+    }
+  ]
+}

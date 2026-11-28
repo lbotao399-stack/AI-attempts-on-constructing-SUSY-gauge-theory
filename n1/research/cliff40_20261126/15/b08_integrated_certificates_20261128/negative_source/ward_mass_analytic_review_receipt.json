@@ -1,0 +1,13 @@
+{
+  "human_operator": "Li Botao",
+  "actual_ai": "ChatGPT, GPT-6 Astra Pro",
+  "reviewer": "/root/ward_mass",
+  "review_type": "distinct internal AI analytic review",
+  "decision": "accept bounded complete-source theorem, including mass-response equations 12-13; no B08.3 completion credit",
+  "proof_file": "complete_source_spin_comparison.md",
+  "proof_sha256": "944ebf2dcf4c7e7239897df0227859e9dcf27827a60abbda37bcf057bd126653",
+  "review_file": "ward_mass_analytic_review.md",
+  "review_sha256": "bb8693412b5f84e98017bc31e88923b4c50fa7e58cacbd409fbf9eae60881cb0",
+  "authorship_separation": "Root authored source proof; acceptance_audit contributed mass-response; ward_mass authored neither. Companion gap was authored by ward_mass and is independently reviewed by acceptance_audit.",
+  "verifier_replay": "pending checker availability"
+}

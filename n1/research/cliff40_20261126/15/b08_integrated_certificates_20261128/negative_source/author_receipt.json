@@ -1,0 +1,40 @@
+{
+  "human_operator": "Li Botao",
+  "system": "ChatGPT, GPT-6 Astra Pro",
+  "primary_author": "/root",
+  "substantive_contributions": {
+    "/root/acceptance_audit": "Independently derived full mass response, equations (12)-(13); excluded from that author's independent acceptance.",
+    "/root/integrated_tuning": "Identified the sharper directional winding cutoff while designing the independent exact verifier."
+  },
+  "distinct_analytic_reviews": [
+    "../acceptance/negative_source_analytic_review.md",
+    "ward_mass_analytic_review.md"
+  ],
+  "separate_exact_verifier_author": "/root/integrated_tuning",
+  "separate_replays": [
+    "../acceptance/negative_source_review_receipt.json",
+    "source_checker_replay.json"
+  ],
+  "primary_groups": 6,
+  "internal_assertions": 247,
+  "scope": "Complete source magnitudes and responses on the original smooth negative-endpoint domain. No Pfaffian phase claim, integrated endpoint sign, or tuned mass sequence.",
+  "new_completion_credit": "0",
+  "files": {
+    "complete_source_spin_comparison.md": {
+      "sha256": "944ebf2dcf4c7e7239897df0227859e9dcf27827a60abbda37bcf057bd126653",
+      "bytes": 12908
+    },
+    "verify_complete_source_spin_comparison.py": {
+      "sha256": "346229a5ac147960f4d54399b52fdfb22b506cc67f1421230f8620b2272a4d89",
+      "bytes": 13978
+    },
+    "complete_source_spin_comparison_certificate.json": {
+      "sha256": "6b6e8fa0264717155d1f694937a0d2925f438b4a064e845f1cdfcc8293170ee9",
+      "bytes": 2273
+    },
+    "source_registry.json": {
+      "sha256": "ea898451af1c58e4c85ec56c2084b84b8f91f2206cfcf329a382430297cda460",
+      "bytes": 1695
+    }
+  }
+}

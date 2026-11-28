@@ -1,0 +1,55 @@
+{
+  "reviewer": "/root/acceptance_audit",
+  "system": "ChatGPT, GPT-6 Astra Pro",
+  "human_operator": "Li Botao",
+  "internal_AI_review": true,
+  "author_replay": {
+    "command": "python3 -I -B ../ward_mass/verify_negative_mass_complete_gap.py",
+    "status": "passed",
+    "declared_scientific_groups": 7,
+    "internal_assertions": 220
+  },
+  "independent_word_algebra": {
+    "command": "python3 -I -B verify_negative_gap_algebra_independently.py",
+    "status": "passed",
+    "six_anticommutator_identities": true,
+    "complete_wilson_square": true,
+    "word_coefficients": 201,
+    "additional_physical_gauge_integrations": 0,
+    "per_coordinate_displacement_at_most_one": true
+  },
+  "accepted_scope": "Full negative-endpoint Wilson gap, temporal inverse and every mass derivative, complete cubic Ward insertion and every conditional mass derivative; no signed-law or tuning claim.",
+  "new_completion_credit": "0",
+  "files": [
+    {
+      "path": "../ward_mass/negative_mass_complete_gap.md",
+      "sha256": "a437947e4c06451152bbdaa00d758ececfaeead922169ce73ac31e1121a0d9e4",
+      "bytes": 12559
+    },
+    {
+      "path": "../ward_mass/verify_negative_mass_complete_gap.py",
+      "sha256": "25250a0d346e50557f058ef090a779adbbc1d5e2f133ee81ced262035c35c465",
+      "bytes": 11140
+    },
+    {
+      "path": "../ward_mass/negative_mass_complete_gap_certificate.json",
+      "sha256": "a01389fa0c42d3fc5ea479c0528360a33108287f154ef58f9726df3b43c22281",
+      "bytes": 1419
+    },
+    {
+      "path": "../ward_mass/source_registry.json",
+      "sha256": "914a591f5af26941e4a77b727419c540c64c59cc679d2c37357ae5bad625ea31",
+      "bytes": 973
+    },
+    {
+      "path": "../acceptance/verify_negative_gap_algebra_independently.py",
+      "sha256": "f5f1740ebd0f0cc95784218d2053bf6104933cc0813a8340b0a4467aca498dbc",
+      "bytes": 5120
+    },
+    {
+      "path": "../acceptance/negative_gap_analytic_review.md",
+      "sha256": "e6183959f276a66152ea8212d481224183479f63df95a4ca2b9af4179e967fb1",
+      "bytes": 8068
+    }
+  ]
+}

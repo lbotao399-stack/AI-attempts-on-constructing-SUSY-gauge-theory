@@ -1,0 +1,56 @@
+{
+  "input_commit": "e06af0b4708af246e463acf8083d2d8bc79492e5",
+  "input_tree": "50893195b9ced06c48a4d81765ef8744c682870f",
+  "all_match": true,
+  "sources": [
+    {
+      "path": "AGENTS.md",
+      "git_blob": "f3cfa403b37fea17207dea9300386b74529fda82",
+      "sha256": "4544f09295f8b96f58993c9e2569111b55ee20ae84eb92cad6c024106b818e95",
+      "bytes": 4245
+    },
+    {
+      "path": "n1/AGENTS.md",
+      "git_blob": "5efce59c0aca3b59c59d8708c23d299310c2145a",
+      "sha256": "70861fffc481c9ec5d34b57e9c88fc104ea01758cc621043b66a16cb5b3151ba",
+      "bytes": 2605
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "git_blob": "1ac03dba3949ec0684266d8d3cd2726bcfd8eae8",
+      "sha256": "e64154ec5f6d53e4387271ead903859a9336aac26e38f9f8d46318c3a51271b7",
+      "bytes": 8054
+    },
+    {
+      "path": "n1/milestones/ledger.json",
+      "git_blob": "789414e8b9e0d30e6597b959e58b0f8c9b6adaf5",
+      "sha256": "8feca2eab013148d6b22f8c331ddc541571ff76b660a23d1c5339564cbfde07d",
+      "bytes": 1747462
+    },
+    {
+      "path": "n1/milestones/assessment.json",
+      "git_blob": "0c505e0d4e96fcaebb80da386a5342212f9251c2",
+      "sha256": "36344bf21a05fd069142e61a6d1cd1f33b464c5ef6a08fe365c8ac92870e2af3",
+      "bytes": 18896
+    },
+    {
+      "path": "n1/milestones/workflow.md",
+      "git_blob": "4a534f07d3225027d5cf4a9badc47e7892e7b13c",
+      "sha256": "7504668f5cc6afdb527e3a070950c167a53a7df8b4cb780bdaf65a92ddd3599f",
+      "bytes": 14886
+    },
+    {
+      "path": "n1/milestones/B08_refinement_1_4.md",
+      "git_blob": "30ade2d8014799b19211249bda3022a7e4898472",
+      "sha256": "902a0b9b2d1f60e26bf0bc3e5e33d45e9e93982fc539ed32c162ed2d3df1af08",
+      "bytes": 15733
+    },
+    {
+      "path": "n1/milestones/obstructions.md",
+      "git_blob": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "sha256": "a7642c0968860bdae97099cbf697e9c44e0ca7486a31ee5de0695bf3540dc710",
+      "bytes": 43674
+    }
+  ],
+  "scientific_credit_from_hash_check": 0
+}
