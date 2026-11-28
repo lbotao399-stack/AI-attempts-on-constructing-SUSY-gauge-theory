@@ -1,0 +1,266 @@
+{
+  "review_type": "Distinct internal AI analytic review and independent exact-verifier replay; not external human refereeing or formal verification.",
+  "review_date_utc": "2026-11-28",
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/scope_review",
+  "input_commit": "201720ebb3bd51c92b7aa53740ef96082a27a7e5",
+  "input_tree_truncated": false,
+  "task": "cliff40-15",
+  "issue": 149,
+  "pull_request": 166,
+  "write_scope": "continuation40p33/scope/",
+  "github_writes": false,
+  "review_document": {
+    "path": "scope/source_bounds_analytic_review.md",
+    "bytes": 14527,
+    "sha256": "40a21b8de8fc1df765810820e8113475e6b71b2dc7d7f4e61a872128d23cfe94",
+    "git_blob": "4c73205296e541f9d691745561ca5d46938605e2"
+  },
+  "separate_gate_audit": [
+    {
+      "path": "scope/gate_and_positivity_audit.md",
+      "bytes": 12379,
+      "sha256": "d9584a76658671387f1b2ee49e4d8485b7d33b68a56518302d8b4a6216497fce",
+      "git_blob": "4af412c15e016441399d8daedd1f417da0925d0d"
+    },
+    {
+      "path": "scope/gate_and_positivity_audit.json",
+      "bytes": 22281,
+      "sha256": "0a922cceecb40a306a9788b6f4ffac564e2d00b85ef43bf4a7aa090726bb801e",
+      "git_blob": "c07d7e650640199963d287d315ac1caf353805e7"
+    }
+  ],
+  "components": {
+    "local_moments": {
+      "author": "ChatGPT, GPT-6 Astra Pro, /root",
+      "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/scope_review",
+      "analytic_verdict": "accepted at the explicitly stated scope",
+      "artifacts": [
+        {
+          "path": "local_moments/eleven_link_absolute_minor_moments.md",
+          "bytes": 11081,
+          "sha256": "c0109be4cfb3633d4e89d817bff9ea1c48820a4fb6607db73d71dfbeb5e37f29",
+          "git_blob": "1082654bdaa0beda380aed41751474f0cec3eca4"
+        },
+        {
+          "path": "local_moments/verify_eleven_link_moments.py",
+          "bytes": 8210,
+          "sha256": "cba3bb98f68c729581f6a81b6633d28b87d461e0e13faa4a70d8f06db5e95d63",
+          "git_blob": "657371d2e5cd3b09835467f49ba919ea0ba5c35d"
+        },
+        {
+          "path": "local_moments/eleven_link_moments_certificate.json",
+          "bytes": 26601,
+          "sha256": "be2c61682e452e82ec878273a657b5da0d73c40309a8db775bea1416de7ce421",
+          "git_blob": "5f85835d8b4ea90a52c2be3e1785420c6de1f48d"
+        },
+        {
+          "path": "local_moments/source_registry.json",
+          "bytes": 727,
+          "sha256": "16699d57961a90a6f91fd3859855d28d028c8950dfaca799e7c8a00328814daa",
+          "git_blob": "66d6a71fabab05e558d82aca9d4b7d682984067b"
+        }
+      ],
+      "independent_replay": {
+        "command": [
+          "python3",
+          "-I",
+          "-B",
+          "/workspace/scratch/6b268efce3cf/continuation40p33/local_moments/verify_eleven_link_moments.py",
+          "--check"
+        ],
+        "exit_code": 0,
+        "all_checks_passed": true,
+        "declared_grouped_checks": 16,
+        "stored_certificate_matches": true,
+        "coverage_counts_not_additional_checks": {
+          "tensor_reproduction_monomials": 729,
+          "quaternion_monomials": 70
+        }
+      },
+      "immutable_dependencies": [
+        {
+          "path": "n1/research/cliff40_20261126/15/b08_numerator_conditioning/mass/sources/compact_ward_root.md",
+          "input_commit": "201720ebb3bd51c92b7aa53740ef96082a27a7e5",
+          "git_blob": "8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5",
+          "sha256": "30c660d449399a152378a47e540893f78cef1e4fcf55fe7f5ec86e0edd699e62",
+          "bytes": 29345,
+          "reviewer_byte_sha256_git_blob_and_live_tree_match": true
+        },
+        {
+          "path": "n1/research/stage35_followup_20261124/sources/conditional_density_and_full_sources.md",
+          "input_commit": "201720ebb3bd51c92b7aa53740ef96082a27a7e5",
+          "git_blob": "2195f5cb7f72078265f789f89a6d5d365b467ab4",
+          "sha256": "19c47cd330c32ec8ac94aec2d494fd48c3585c1e0c57f03f3726c17575c2bebb",
+          "bytes": 20024,
+          "reviewer_byte_sha256_git_blob_and_live_tree_match": true
+        }
+      ],
+      "development_failure_and_repair": {
+        "first_check_result": "Failed final certificate equality after all sixteen mathematical checks.",
+        "cause": "Computed graph tuples were compared with JSON-decoded lists.",
+        "reviewer_diagnosis": "JSON canonicalization of the computed certificate exactly matched the stored certificate.",
+        "author_repair": "Canonicalized the computed certificate through JSON before comparison and regenerated the certificate.",
+        "final_independent_check": "Passed, exit 0, on the frozen final verifier and certificate.",
+        "proof_changed": false,
+        "mathematical_check_count_changed": false
+      }
+    },
+    "physical_current": {
+      "author": "ChatGPT, GPT-6 Astra Pro, /root/physical_current",
+      "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/scope_review",
+      "analytic_verdict": "accepted at the explicitly stated scope",
+      "artifacts": [
+        {
+          "path": "physical_current/volume_uniform_current_sources.md",
+          "bytes": 22293,
+          "sha256": "7f5b5236a8df750b73eedc4f37c63a468bde5b1bbd44fd462c43db646ad311c6",
+          "git_blob": "5cec5d02600f5bb9e1ea665d3953f8886e0d6856"
+        },
+        {
+          "path": "physical_current/verify_volume_uniform_current_sources.py",
+          "bytes": 19669,
+          "sha256": "3386c25cf99f7d9c712923dc2ab85bc87e7a382a1c3f4f109c0b9222d7d08341",
+          "git_blob": "de1c3c4abd99c8dd85252f66f5cc22ea3fbd56d1"
+        },
+        {
+          "path": "physical_current/volume_uniform_current_certificate.json",
+          "bytes": 5805,
+          "sha256": "1d516fe8d7ce67d04d83c0d69af88aeb006a56fcc10fb8ad7da3fba9ad4d1149",
+          "git_blob": "2b2a51e286dbf7b272a3b824308ce83b4fa12d53"
+        },
+        {
+          "path": "physical_current/source_registry.json",
+          "bytes": 3776,
+          "sha256": "2cdd84c1781ccd44af8b83b1a985cc1d44ff33fd254e3b6286fade7d8eb41e26",
+          "git_blob": "efb9433580804910abb217c46f767f0de75b2a17"
+        }
+      ],
+      "independent_replay": {
+        "command": [
+          "python3",
+          "-I",
+          "-B",
+          "/workspace/scratch/6b268efce3cf/continuation40p33/physical_current/verify_volume_uniform_current_sources.py",
+          "--check"
+        ],
+        "exit_code": 0,
+        "all_checks_passed": true,
+        "declared_grouped_checks": 17,
+        "stored_certificate_matches": true,
+        "reported_stdout": {
+          "all_checks_passed": true,
+          "grouped_check_count": 17,
+          "all_source_subsets_per_fixture": [
+            256,
+            4096
+          ],
+          "certificate": "/workspace/scratch/6b268efce3cf/continuation40p33/physical_current/volume_uniform_current_certificate.json"
+        },
+        "coverage_counts_not_additional_checks": {
+          "complete_scalar_tori": [
+            3,
+            4
+          ],
+          "actual_period_three_full_field_coordinates": 972,
+          "actual_clover_leaves": 24,
+          "auxiliary_complete_source_subsets": [
+            256,
+            4096
+          ],
+          "auxiliary_even_coordinate_minor_subsets": 2048
+        }
+      },
+      "immutable_dependencies": [
+        {
+          "reference": 1,
+          "path": "n1/research/cliff40_20261126/15/b08_integrated_kinetic_20261128/physical_current/uniform_clover_current_bound.md",
+          "git_blob": "a291b039e16f9888bf2688dedbe6e8b5ff55ca81",
+          "bytes": 21051,
+          "sha256": "f83fa6e289458a1b437a12d35b6aca685a7c65d31a64ceea72941b0a7839ac17",
+          "commit": "201720ebb3bd51c92b7aa53740ef96082a27a7e5",
+          "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/201720ebb3bd51c92b7aa53740ef96082a27a7e5/n1/research/cliff40_20261126/15/b08_integrated_kinetic_20261128/physical_current/uniform_clover_current_bound.md",
+          "reviewer_byte_sha256_git_blob_and_live_tree_match": true
+        },
+        {
+          "reference": 2,
+          "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+          "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+          "bytes": 17273,
+          "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+          "commit": "201720ebb3bd51c92b7aa53740ef96082a27a7e5",
+          "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/201720ebb3bd51c92b7aa53740ef96082a27a7e5/n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+          "reviewer_byte_sha256_git_blob_and_live_tree_match": true
+        },
+        {
+          "reference": 3,
+          "path": "n1/research/stage35_followup_20261124/sources/conditional_density_and_full_sources.md",
+          "git_blob": "2195f5cb7f72078265f789f89a6d5d365b467ab4",
+          "bytes": 20024,
+          "sha256": "19c47cd330c32ec8ac94aec2d494fd48c3585c1e0c57f03f3726c17575c2bebb",
+          "commit": "201720ebb3bd51c92b7aa53740ef96082a27a7e5",
+          "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/201720ebb3bd51c92b7aa53740ef96082a27a7e5/n1/research/stage35_followup_20261124/sources/conditional_density_and_full_sources.md",
+          "reviewer_byte_sha256_git_blob_and_live_tree_match": true
+        },
+        {
+          "reference": 4,
+          "path": "n1/research/cliff40_20261126/15/b08_integrated_kinetic_20261128/normalization/direct_negative_source_domain.md",
+          "git_blob": "0f97d359a178c0a4466ece9372da3a35f7a1d59c",
+          "bytes": 11773,
+          "sha256": "f01a99953f690e691797e92f1faf1e2df7e7d4cca58859a94cdff0c0867b6b63",
+          "commit": "201720ebb3bd51c92b7aa53740ef96082a27a7e5",
+          "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/201720ebb3bd51c92b7aa53740ef96082a27a7e5/n1/research/cliff40_20261126/15/b08_integrated_kinetic_20261128/normalization/direct_negative_source_domain.md",
+          "reviewer_byte_sha256_git_blob_and_live_tree_match": true
+        },
+        {
+          "reference": 5,
+          "path": "n1/research/cliff40_20261126/15/b08_integrated_kinetic_20261128/averaging/integrated_kinetic_comparison.md",
+          "git_blob": "fb840ddc90a090cc4927bc274df6c988542abd57",
+          "bytes": 15654,
+          "sha256": "28c915cb671304ba93945fe2742d8fa01d32c31b4cbdf974eb851a935908c9b5",
+          "commit": "201720ebb3bd51c92b7aa53740ef96082a27a7e5",
+          "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/201720ebb3bd51c92b7aa53740ef96082a27a7e5/n1/research/cliff40_20261126/15/b08_integrated_kinetic_20261128/averaging/integrated_kinetic_comparison.md",
+          "reviewer_byte_sha256_git_blob_and_live_tree_match": true
+        }
+      ],
+      "pre_freeze_reviewer_feedback": [
+        "Specify that q is a positive integer.",
+        "Describe the two rotation singular values as potentially nonzero, retaining both center cases."
+      ],
+      "feedback_scope": "Editorial clarity only; no reviewer-authored mathematical argument.",
+      "concurrent_supplier": {
+        "path": "local_moments/eleven_link_absolute_minor_moments.md",
+        "bytes": 11081,
+        "sha256": "c0109be4cfb3633d4e89d817bff9ea1c48820a4fb6607db73d71dfbeb5e37f29",
+        "git_blob": "1082654bdaa0beda380aed41751474f0cec3eca4"
+      }
+    }
+  },
+  "total_primary_checks_in_these_two_components": 33,
+  "review_replays_additional_primary_checks": 0,
+  "other_component_review": "The separately authored four-time theorem and its 48 grouped checks are reviewed by /root; this receipt does not claim that independent replay.",
+  "scientific_limitations": [
+    "No original mixed Ward-determinant lower bound on the independently required mass-search domain.",
+    "No claimed actual tuned-mass inclusion in the proved negative interval.",
+    "Physical fine-current prefactors and support weights remain explicit; no full C14 blocking-norm completion.",
+    "No E07 estimate for the complete differentiated regulator defects.",
+    "Arbitrary-period assertions are established analytically, not inferred from the finite fixture counts."
+  ],
+  "unchanged_acceptance_ledger": {
+    "path": "n1/milestones/ledger.json",
+    "bytes": 1546543,
+    "sha256": "aec2f568f7fd555253cea954b25ad9abf2f39c5643d487f484cb7e3a8c2d8f2c",
+    "git_blob": "263379052de7b2c03ce39afdf33997628013fb37"
+  },
+  "scoring": {
+    "map_version": "1.3.0",
+    "current_score_exact": "1008/25",
+    "current_score_decimal": "40.32",
+    "claimed_increment": "0",
+    "smallest_incomplete_leaf": "B08.2.2.2",
+    "leaf_weight_exact": "2/25",
+    "score_if_that_existing_leaf_is_completed": "202/5 = 40.40",
+    "leaf_completed_by_these_results": false,
+    "criteria_weights_and_statuses_changed": false
+  }
+}

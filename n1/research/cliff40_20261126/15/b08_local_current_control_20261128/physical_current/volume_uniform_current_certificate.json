@@ -1,0 +1,164 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/physical_current",
+  "human_operator": "Li Botao",
+  "input_commit": "201720ebb3bd51c92b7aa53740ef96082a27a7e5",
+  "finite_scope": "Exact scalar Green functions and full N=3 Wilson transport/current fixture; auxiliary complete source algebras and signed-minor normalization. No finite check proves the all-period analytic theorem.",
+  "proof_sha256": "7f5b5236a8df750b73eedc4f37c63a468bde5b1bbd44fd462c43db646ad311c6",
+  "verifier_sha256": "3386c25cf99f7d9c712923dc2ab85bc87e7a382a1c3f4f109c0b9222d7d08341",
+  "source_registry_sha256": "2cdd84c1781ccd44af8b83b1a985cc1d44ff33fd254e3b6286fade7d8eb41e26",
+  "development_corrections": [
+    "Expanded the exact rational clover bound before symbolic inequality comparison.",
+    "Retained the negative oriented saturated coefficient in the auxiliary kernel fixture; the theorem uses its absolute residue."
+  ],
+  "all_checks_passed": true,
+  "grouped_check_count": 17,
+  "checks": [
+    {
+      "name": "exact shell count and all-period resistance arithmetic",
+      "passed": true,
+      "detail": "The proof uses n>=3 and harmonic sum<=floor(n/2); no sampled-period claim."
+    },
+    {
+      "name": "complete scalar Green and resistance identity, N=3",
+      "passed": true,
+      "detail": {
+        "all_displacements": 81,
+        "maximum_exact_resistance": "49/162"
+      }
+    },
+    {
+      "name": "complete scalar evaluation form, N=3",
+      "passed": true,
+      "detail": {
+        "exact_rank_one_schur_value": "22234020988761/42937505878610",
+        "form": "2/N^4 I+8 scalar_Laplacian-|x><x| is positive semidefinite"
+      }
+    },
+    {
+      "name": "complete scalar Green and resistance identity, N=4",
+      "passed": true,
+      "detail": {
+        "all_displacements": 256,
+        "maximum_exact_resistance": "32/105"
+      }
+    },
+    {
+      "name": "complete scalar evaluation form, N=4",
+      "passed": true,
+      "detail": {
+        "exact_rank_one_schur_value": "20562439253794067968482081152/39666679937495424626861314035",
+        "form": "2/N^4 I+8 scalar_Laplacian-|x><x| is positive semidefinite"
+      }
+    },
+    {
+      "name": "full original Clifford and charge identities",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "actual compact-link and adjoint singular-value identities",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete actual Wilson kinetic form and local evaluation fixture",
+      "passed": true,
+      "detail": {
+        "sites": 81,
+        "full_spinor_color_coordinates": 972,
+        "exact_energy": "19687901/225",
+        "exact_evaluation_upper": "2836223944/2025",
+        "all_sites_checked": 81,
+        "temporal_seam": "antiperiodic"
+      }
+    },
+    {
+      "name": "actual all-leaf, all-plane, all-direction full-spinor currents",
+      "passed": true,
+      "detail": {
+        "clover_leaves": 24,
+        "curvature_planes": 6,
+        "current_directions": 4,
+        "output_spinor_positions_per_direction": 4
+      }
+    },
+    {
+      "name": "new all-field geometry and spectral constants",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "imported eleven-link moments and complete-current square constants",
+      "passed": true,
+      "detail": "The independent supplier proves the graph/density theorem; this checks its exact current application."
+    },
+    {
+      "name": "noncommuting complete algebra and scaled relative-form hypothesis",
+      "passed": true,
+      "detail": "The exact form is Gram<=2K+(1/4)I with lambda5(K)=1/5; tail bound is13/4."
+    },
+    {
+      "name": "complete source norm and full noncommuting determinant chain, raw=False",
+      "passed": true,
+      "detail": {
+        "all_subsets": 256,
+        "source_tags": 8,
+        "physical_variables": 12,
+        "nonzero_subsets": 62,
+        "mixed_source_tags_retained": false
+      }
+    },
+    {
+      "name": "complete source norm and full noncommuting determinant chain, raw=True",
+      "passed": true,
+      "detail": {
+        "all_subsets": 4096,
+        "source_tags": 12,
+        "physical_variables": 12,
+        "nonzero_subsets": 666,
+        "mixed_source_tags_retained": true
+      }
+    },
+    {
+      "name": "exact four-spinor kernel saturation and sharp volume power",
+      "passed": true,
+      "detail": {
+        "all_physical_variables": 12,
+        "kernel_dimension": 4,
+        "absolute_mass_pole_residue": "4096/(625*N**8)",
+        "signed_fixture_coefficient": "negative in the retained charge orientation"
+      }
+    },
+    {
+      "name": "signed vacuum and every even minor retain the original normalization",
+      "passed": true,
+      "detail": {
+        "all_even_coordinate_subsets": 2048,
+        "negative_bad_vacuum": -1
+      }
+    },
+    {
+      "name": "negative-tube moments and complete empty coefficient arithmetic",
+      "passed": true,
+      "detail": "The analytic comparison uses m=b-u<=0 and K>u; no negative-mass gap is assumed outside G."
+    }
+  ],
+  "fixtures": [
+    {
+      "kind": "auxiliary complete source algebra",
+      "raw": false,
+      "all_subsets": 256,
+      "norm_squared": "23925623998037738733643360326542916485649619441/20962469428581989821619012002995994181599544964",
+      "kinetic_ratio": "1933459815133868947210000/12536054034640663585041",
+      "bound": "5303809/186624"
+    },
+    {
+      "kind": "auxiliary complete source algebra",
+      "raw": true,
+      "all_subsets": 4096,
+      "norm_squared": "1894621806868390473722042772179491587282091291726968415489/1658164085659317554249160129143237821005432755941406250000",
+      "kinetic_ratio": "1890512758789230575184964263260655616/11328680227325441955015951594140625",
+      "bound": "19735473289/29160000"
+    }
+  ]
+}

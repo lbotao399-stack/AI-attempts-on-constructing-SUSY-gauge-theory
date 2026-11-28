@@ -1,0 +1,190 @@
+{
+  "input_commit": "201720ebb3bd51c92b7aa53740ef96082a27a7e5",
+  "additional_credit": {
+    "numerator": 0,
+    "denominator": 1
+  },
+  "accepted_map": "1.3.0",
+  "headline_score": {
+    "numerator": 1008,
+    "denominator": 25
+  },
+  "evidence": [
+    {
+      "path": "local_moments/eleven_link_absolute_minor_moments.md",
+      "bytes": 11081,
+      "sha256": "c0109be4cfb3633d4e89d817bff9ea1c48820a4fb6607db73d71dfbeb5e37f29",
+      "git_blob": "1082654bdaa0beda380aed41751474f0cec3eca4",
+      "kind": "proof",
+      "attach_to": [
+        "B08",
+        "B08.5",
+        "C14"
+      ],
+      "scope": "Original degree-four absolute-minor conditional density and eleven-link full-color inverse moments one and two, with exact logarithmic running cost; no actual-domain determinant lower bound."
+    },
+    {
+      "path": "local_moments/eleven_link_moments_certificate.json",
+      "bytes": 26601,
+      "sha256": "be2c61682e452e82ec878273a657b5da0d73c40309a8db775bea1416de7ce421",
+      "git_blob": "5f85835d8b4ea90a52c2be3e1785420c6de1f48d",
+      "kind": "certificate",
+      "attach_to": [
+        "B08",
+        "C14"
+      ],
+      "scope": "16 grouped exact finite checks of the auxiliary complete graph, kernels, constants and full color/spinor fixtures; not an all-period physical integral evaluation."
+    },
+    {
+      "path": "physical_current/volume_uniform_current_sources.md",
+      "bytes": 22293,
+      "sha256": "7f5b5236a8df750b73eedc4f37c63a468bde5b1bbd44fd462c43db646ad311c6",
+      "git_blob": "5cec5d02600f5bb9e1ea665d3953f8886e0d6856",
+      "kind": "proof",
+      "attach_to": [
+        "B08",
+        "B08.5",
+        "C14",
+        "E07"
+      ],
+      "scope": "Volume-independent complete local-current norm at fixed coupling and nonnegative mass, explicit logarithmic running and signed-negative bounds, with all raw-source and physical prefactors retained; no critical-domain or full defect theorem."
+    },
+    {
+      "path": "physical_current/volume_uniform_current_certificate.json",
+      "bytes": 5805,
+      "sha256": "1d516fe8d7ce67d04d83c0d69af88aeb006a56fcc10fb8ad7da3fba9ad4d1149",
+      "git_blob": "2b2a51e286dbf7b272a3b824308ce83b4fa12d53",
+      "kind": "certificate",
+      "attach_to": [
+        "B08",
+        "C14"
+      ],
+      "scope": "17 grouped exact finite checks retaining complete thermal Wilson/current fixtures and every source subset in each stated finite algebra."
+    },
+    {
+      "path": "normalization/four_time_conditioning.md",
+      "bytes": 12557,
+      "sha256": "e044e56331d906fa80db677b1f26f176006919a8834234058bde5fd4ddeb9a55",
+      "git_blob": "a8352d4d834941769bdb5e5fe03e2d450b9ab890",
+      "kind": "proof",
+      "attach_to": [
+        "B08",
+        "B08.2.2.2"
+      ],
+      "scope": "Original four-time Wronskian lower certificate and exact all-period extension on the physical mass cap; actual positive shape and electric-response margins remain unproved."
+    },
+    {
+      "path": "normalization/four_time_conditioning_certificate.json",
+      "bytes": 11633,
+      "sha256": "b3eb813e715a2c3e83ec75cd85337088d856bbdcb7581f7208f18ec9a4024925",
+      "git_blob": "1ae66acabe6485bae5f444d3c85d5754ddd64fc5",
+      "kind": "certificate",
+      "attach_to": [
+        "B08",
+        "B08.2.2.2"
+      ],
+      "scope": "48 grouped exact symbolic and rational checks including complete thermal fixtures and odd-period controls; no actual Wilson signal lower bound."
+    },
+    {
+      "path": "scope/source_bounds_analytic_review.md",
+      "bytes": 14527,
+      "sha256": "40a21b8de8fc1df765810820e8113475e6b71b2dc7d7f4e61a872128d23cfe94",
+      "git_blob": "4c73205296e541f9d691745561ca5d46938605e2",
+      "kind": "review",
+      "attach_to": [
+        "B08",
+        "B08.5",
+        "C14",
+        "E07"
+      ],
+      "scope": "Distinct internal AI analytic review accepting both complete-source proofs at their stated domains and preserving every original acceptance restriction."
+    },
+    {
+      "path": "scope/source_bounds_review_snapshot.json",
+      "bytes": 12871,
+      "sha256": "daffdfc41e2f7eaecd0836efd35717ef59651282ccb062c3824c0c29388f4c0d",
+      "git_blob": "020d1bb29b8397d427780965b9d1db1855276e9c",
+      "kind": "certificate",
+      "attach_to": [
+        "B08",
+        "C14"
+      ],
+      "scope": "Frozen proof/source hashes and exact distinct 16+17 replays, including the local certificate serialization failure and repaired successful replay."
+    },
+    {
+      "path": "normalization/four_time_analytic_review.md",
+      "bytes": 4351,
+      "sha256": "8122d664738dc545e2fc3e7f9ce1ebf6fa822c7ab41c9f4586cfd78040066153",
+      "git_blob": "19a5da65ff6d82a70a2406b44ae5eac16e260313",
+      "kind": "review",
+      "attach_to": [
+        "B08",
+        "B08.2.2.2"
+      ],
+      "scope": "Distinct internal AI review of the original four-time constant, all-period extension, physical normalization and conditional numerator certificate."
+    },
+    {
+      "path": "normalization/four_time_review_snapshot.json",
+      "bytes": 1899,
+      "sha256": "4b15fcc9e4750c0b9435a129a0658347bd9a15bff72251f6d0fb710dcc67ef1a",
+      "git_blob": "60031339dfff569cc022a32f6f5a6064092f7975",
+      "kind": "certificate",
+      "attach_to": [
+        "B08",
+        "B08.2.2.2"
+      ],
+      "scope": "Frozen root review and independent exact 48-check replay of the separately authored four-time theorem."
+    },
+    {
+      "path": "scope/gate_and_positivity_audit.md",
+      "bytes": 12379,
+      "sha256": "d9584a76658671387f1b2ee49e4d8485b7d33b68a56518302d8b4a6216497fce",
+      "git_blob": "4af412c15e016441399d8daedd1f417da0925d0d",
+      "kind": "review",
+      "attach_to": [
+        "B08",
+        "B08.2.2.2",
+        "B08.5",
+        "C14",
+        "E07"
+      ],
+      "scope": "Exact unchanged B08.2.2.2 acceptance, distinction from later roots/residual/trajectory gates, physical positivity obstruction and sufficient noncircular search-domain target. No new credit."
+    },
+    {
+      "path": "verification_manifest.json",
+      "bytes": 16336,
+      "sha256": "ece4ecb5923e94049dd453f6c6427fc05190e0f607f1adcfc858df28d065d86d",
+      "git_blob": "ee8ae71fe985c259b980dbe53bf402657e5ab29b",
+      "kind": "certificate",
+      "attach_to": [
+        "B08",
+        "C14"
+      ],
+      "scope": "Exact 81-primary-check accounting, frozen artifacts, source pins, distinct internal AI attribution and unresolved physical-domain boundaries."
+    },
+    {
+      "path": "physical_current/conditioning_attempt.md",
+      "bytes": 9959,
+      "sha256": "dbe22ac259c52af4731f5d6241a6aa8a436ddf8503d25c197926b381d4839c28",
+      "git_blob": "9d676b3f6e9ced5fc88dce128b0e6fb7755a3842",
+      "kind": "proof",
+      "attach_to": [
+        "B08",
+        "B08.2.2.2"
+      ],
+      "scope": "Actual full physical electric/magnetic marked-column independence and strict thermal Gram at each admitted finite parameter; mixed Ward-response and energy-spread lower bounds remain unproved."
+    },
+    {
+      "path": "scope/conditioning_attempt_analytic_review.md",
+      "bytes": 6197,
+      "sha256": "887dd7b8ad204299d77b2a38fdbad8d4352af011c76590e30a1aff1f8ae01d06",
+      "git_blob": "7a57804c03a339db8deb2a8dcff49e053ff3b573",
+      "kind": "review",
+      "attach_to": [
+        "B08",
+        "B08.2.2.2"
+      ],
+      "scope": "Distinct internal AI analytic acceptance of the physical independence corollary, exact original magnetic clover witness, and retained positivity/energy-spread limitations; zero added primary checks."
+    }
+  ]
+}

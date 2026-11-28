@@ -1,0 +1,63 @@
+{
+  "input_commit": "201720ebb3bd51c92b7aa53740ef96082a27a7e5",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/physical_current",
+  "human_operator": "Li Botao",
+  "immutable_repository_inputs": [
+    {
+      "reference": 1,
+      "path": "n1/research/cliff40_20261126/15/b08_integrated_kinetic_20261128/physical_current/uniform_clover_current_bound.md",
+      "git_blob": "a291b039e16f9888bf2688dedbe6e8b5ff55ca81",
+      "bytes": 21051,
+      "sha256": "f83fa6e289458a1b437a12d35b6aca685a7c65d31a64ceea72941b0a7839ac17",
+      "commit": "201720ebb3bd51c92b7aa53740ef96082a27a7e5",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/201720ebb3bd51c92b7aa53740ef96082a27a7e5/n1/research/cliff40_20261126/15/b08_integrated_kinetic_20261128/physical_current/uniform_clover_current_bound.md"
+    },
+    {
+      "reference": 2,
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "commit": "201720ebb3bd51c92b7aa53740ef96082a27a7e5",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/201720ebb3bd51c92b7aa53740ef96082a27a7e5/n1/research/stage30_20261124/wilson/ward/current_and_ward.md"
+    },
+    {
+      "reference": 3,
+      "path": "n1/research/stage35_followup_20261124/sources/conditional_density_and_full_sources.md",
+      "git_blob": "2195f5cb7f72078265f789f89a6d5d365b467ab4",
+      "bytes": 20024,
+      "sha256": "19c47cd330c32ec8ac94aec2d494fd48c3585c1e0c57f03f3726c17575c2bebb",
+      "commit": "201720ebb3bd51c92b7aa53740ef96082a27a7e5",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/201720ebb3bd51c92b7aa53740ef96082a27a7e5/n1/research/stage35_followup_20261124/sources/conditional_density_and_full_sources.md"
+    },
+    {
+      "reference": 4,
+      "path": "n1/research/cliff40_20261126/15/b08_integrated_kinetic_20261128/normalization/direct_negative_source_domain.md",
+      "git_blob": "0f97d359a178c0a4466ece9372da3a35f7a1d59c",
+      "bytes": 11773,
+      "sha256": "f01a99953f690e691797e92f1faf1e2df7e7d4cca58859a94cdff0c0867b6b63",
+      "commit": "201720ebb3bd51c92b7aa53740ef96082a27a7e5",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/201720ebb3bd51c92b7aa53740ef96082a27a7e5/n1/research/cliff40_20261126/15/b08_integrated_kinetic_20261128/normalization/direct_negative_source_domain.md"
+    },
+    {
+      "reference": 5,
+      "path": "n1/research/cliff40_20261126/15/b08_integrated_kinetic_20261128/averaging/integrated_kinetic_comparison.md",
+      "git_blob": "fb840ddc90a090cc4927bc274df6c988542abd57",
+      "bytes": 15654,
+      "sha256": "28c915cb671304ba93945fe2742d8fa01d32c31b4cbdf974eb851a935908c9b5",
+      "commit": "201720ebb3bd51c92b7aa53740ef96082a27a7e5",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/201720ebb3bd51c92b7aa53740ef96082a27a7e5/n1/research/cliff40_20261126/15/b08_integrated_kinetic_20261128/averaging/integrated_kinetic_comparison.md"
+    }
+  ],
+  "concurrent_suppliers": [
+    {
+      "reference": 6,
+      "relative_path": "../local_moments/eleven_link_absolute_minor_moments.md",
+      "author": "ChatGPT, GPT-6 Astra Pro, /root",
+      "human_operator": "Li Botao",
+      "scope": "Original degree-four absolute-minor conditional density and eleven-link inverse moments, imported as a separately authored concurrent analytic theorem.",
+      "bytes": 11081,
+      "sha256": "c0109be4cfb3633d4e89d817bff9ea1c48820a4fb6607db73d71dfbeb5e37f29"
+    }
+  ]
+}

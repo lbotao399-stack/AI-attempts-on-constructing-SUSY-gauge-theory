@@ -1,0 +1,47 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root",
+  "author": "/root/normalization",
+  "human_operator": "Li Botao",
+  "input_commit": "201720ebb3bd51c92b7aa53740ef96082a27a7e5",
+  "decision": "accept_stated_full_original_selfcorrelation_inequalities_and_conditional_search_certificate",
+  "review_type": "Distinct internal AI analytic review and exact replay; not external human or formal verification",
+  "command": "python3 -I -B continuation40p33/normalization/verify_four_time_conditioning.py --check",
+  "exit_code": 0,
+  "declared_grouped_check_count": 48,
+  "all_checks_passed": true,
+  "frozen_certificate_exact_match": true,
+  "files": [
+    {
+      "path": "normalization/four_time_conditioning.md",
+      "bytes": 12557,
+      "sha256": "e044e56331d906fa80db677b1f26f176006919a8834234058bde5fd4ddeb9a55",
+      "git_blob": "a8352d4d834941769bdb5e5fe03e2d450b9ab890"
+    },
+    {
+      "path": "normalization/verify_four_time_conditioning.py",
+      "bytes": 13633,
+      "sha256": "9366802e2d1d631bd0ba75739615ca56deee24c1e8de1efd49192beb20a5a2e5",
+      "git_blob": "1f1bf5b6e6601527d02e810f54a433813468e0b5"
+    },
+    {
+      "path": "normalization/four_time_conditioning_certificate.json",
+      "bytes": 11633,
+      "sha256": "b3eb813e715a2c3e83ec75cd85337088d856bbdcb7581f7208f18ec9a4024925",
+      "git_blob": "1ae66acabe6485bae5f444d3c85d5754ddd64fc5"
+    },
+    {
+      "path": "normalization/four_time_analytic_review.md",
+      "bytes": 4351,
+      "sha256": "8122d664738dc545e2fc3e7f9ce1ebf6fa822c7ab41c9f4586cfd78040066153",
+      "git_blob": "19a5da65ff6d82a70a2406b44ae5eac16e260313"
+    }
+  ],
+  "excluded_claims": [
+    "actual positive shape margin on the tuned domain",
+    "actual electric-response lower bound",
+    "B08.2.2.2 completion",
+    "physical mass root existence or final Ward residual",
+    "compatible interacting trajectory"
+  ],
+  "new_credit": 0
+}

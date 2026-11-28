@@ -1,0 +1,18 @@
+{
+  "sources": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_numerator_conditioning/mass/sources/compact_ward_root.md",
+      "input_commit": "201720ebb3bd51c92b7aa53740ef96082a27a7e5",
+      "git_blob": "8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5",
+      "sha256": "30c660d449399a152378a47e540893f78cef1e4fcf55fe7f5ec86e0edd699e62",
+      "bytes": 29345
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/sources/conditional_density_and_full_sources.md",
+      "input_commit": "201720ebb3bd51c92b7aa53740ef96082a27a7e5",
+      "git_blob": "2195f5cb7f72078265f789f89a6d5d365b467ab4",
+      "sha256": "19c47cd330c32ec8ac94aec2d494fd48c3585c1e0c57f03f3726c17575c2bebb",
+      "bytes": 20024
+    }
+  ]
+}

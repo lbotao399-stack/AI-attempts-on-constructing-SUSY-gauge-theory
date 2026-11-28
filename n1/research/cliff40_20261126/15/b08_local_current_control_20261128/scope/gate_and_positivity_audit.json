@@ -1,0 +1,440 @@
+{
+  "human_operator": "Li Botao",
+  "actual_ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "author": "/root/scope_review",
+  "date_utc": "2026-11-28",
+  "task_id": "cliff40-15",
+  "issue": 149,
+  "pr": 166,
+  "regulator": "wilson_majorana",
+  "input_commit": "201720ebb3bd51c92b7aa53740ef96082a27a7e5",
+  "observed_main": "61b897890d484965342668166e09c36be137a77f",
+  "pr_reported_base": "aac65b7e7e20d09d761487254c62fb962c06301c",
+  "observation_provenance": {
+    "observer": "/root",
+    "phase": "publication review",
+    "current_main_endpoints": [
+      "/git/ref/heads/main",
+      "/branches/main",
+      "/commits/main"
+    ],
+    "pull_request_field": "PR166 base.sha",
+    "correction": "The earlier observed_main value was the pull request API base.sha; the current main branch observation is recorded separately."
+  },
+  "ledger_git_blob": "263379052de7b2c03ce39afdf33997628013fb37",
+  "live_issue_owner": "lbotao399-stack",
+  "live_issue_state": "open",
+  "first_missing_estimate": "A quantitative original mixed Ward determinant margin and adequate complete response on an independently specified physical mass-search domain.",
+  "exact_gates": [
+    {
+      "id": "B08.2.2",
+      "title": "Required physical conditioning on the actual tuning domains",
+      "acceptance": [
+        "Supply the remaining original B08.2 nondegeneracy and conditioning on the actual parameter domains used by the mass-tuning argument and the required trajectory, with cutoff dependence sufficient for those uses. Establish the relation of those domains to the same physical prescription and simultaneous coupling data from B08.2.1.",
+        "For the original Wilson quotient, establish the original normalized determinant scale and conditioning needed by the chosen tuning argument at the original physical separation. A relative logarithmic response bound without its necessary physical absolute anchor does not suffice. Every reference comparison must control the actual complete physical coefficients on that same domain after all required independent integrals.",
+        "Retain all unchanged original B08.2 acceptance and route restrictions in the parent record. No physical spectral gap, arbitrarily enlarged strip, compulsory endpoint bracket, exact root at every cutoff, fixed-terminal-coupling coordinate, or extra C14/C15 theorem is imposed. A proved equivalent physical mass prescription may use its own sufficient well-posedness theorem."
+      ],
+      "scope_boundary": "The rest of original B08.2 conditioning on the actual tuning and trajectory domains. It does not itself require numerator signs, critical-root existence or the physical residual limit assigned to B08.3-B08.5. A small-domain theorem alone cannot close this atom.",
+      "depends_on_parts": [
+        "B08.1",
+        "B08.2.1"
+      ],
+      "route_acceptance": [
+        "Establish the original Ward determinant nondegeneracy with the conditioning needed on the actual interacting mass/coupling domains used for the original prescribed physical sequence. An ordered limit at one fixed period does not establish this coupled domain.",
+        "Preserve the full original common normalization and full transported source coefficients after every required independent integral; positivity of a contact Gram matrix or an auxiliary normalized kernel does not supply the determinant bound.",
+        "The noncritical intervals supplied by B08.2.1 must be related to the actual domain used in tuning, and the necessary physical normalized determinant margin there must be established. Genericity, finite exclusion of masses, a source-free partition lower bound or relative conditioning alone is insufficient."
+      ],
+      "status": "partial",
+      "remaining_condition": "The absolute original physical determinant conditioning on the actual required critical tuning domain remains unproved. Noncritical regular intervals and relative response control do not supply the missing physical anchor or domain identification."
+    },
+    {
+      "id": "B08.2.2.2",
+      "title": "Sufficient physical conditioning on the actual tuning and trajectory domains",
+      "acceptance": [
+        "Supply every remaining unchanged B08.2.2 acceptance clause. Establish that the absolute calibration and complete physical response bounds apply on the actual parameter domains used by the original mass-tuning argument and compatible trajectory, with cutoff dependence sufficient for those uses.",
+        "Relate these actual domains to the same physical prescription and simultaneous coupling data from B08.2.1. For the Wilson quotient, control the original normalized determinant and every necessary complete coefficient comparison on those domains after all independent integrations. A denominator-selected candidate interval, even with an absolute lower bound, does not establish this relation or sufficiency.",
+        "Retain all original parent route restrictions and equivalent-prescription options. No physical spectral gap, arbitrary global strip, compulsory bracket, exact root at every cutoff, fixed-terminal coordinate or extra C14/C15 theorem is added. The critical-root or physical-residual and trajectory conclusions remain assigned to B08.3-B08.5."
+      ],
+      "scope_boundary": "The full remainder of original B08.2.2, including actual-domain applicability and sufficient physical losses. Completion together with B08.2.2.1 must be a proof of every unchanged parent condition.",
+      "depends_on_parts": [
+        "B08.1",
+        "B08.2.1",
+        "B08.2.2.1"
+      ],
+      "route_acceptance": [
+        "Establish the original Ward determinant nondegeneracy with the conditioning needed on the actual interacting mass/coupling domains used for the original prescribed physical sequence. An ordered limit at one fixed period does not establish this coupled domain.",
+        "Preserve the full original common normalization and full transported source coefficients after every required independent integral; positivity of a contact Gram matrix or an auxiliary normalized kernel does not supply the determinant bound.",
+        "The noncritical intervals supplied by B08.2.1 must be related to the actual domain used in tuning, and the necessary physical normalized determinant margin there must be established. Genericity, finite exclusion of masses, a source-free partition lower bound or relative conditioning alone is insufficient."
+      ],
+      "status": "partial",
+      "remaining_condition": "Actual-domain applicability and sufficient conditioning for the original tuning and trajectory remain unproved."
+    },
+    {
+      "id": "B08.3",
+      "title": "Actual physical mass tuning at each required regulator",
+      "acceptance": [
+        "Prove actual physical mass tuning at every regulator required by the construction and its specified coupling data, either by exact critical roots or by quantitatively controlled residuals sufficient for the original physical zero-soft-mass limit. Fixed-period ordered weak-coupling roots alone are insufficient.",
+        "Supply the existence estimates used by the chosen construction on the actual physical law. Opposite endpoint signs and a controlled response are a sufficient method, not additional mandatory assumptions when another complete existence proof is supplied.",
+        "If an output coupling is prescribed, solve the mass condition at that same physical coupling rather than at a different held-fixed parameter. A zero of a named auxiliary scalar coordinate is insufficient without its exact physical relation."
+      ],
+      "scope_boundary": "Actual per-regulator tuning with the required controlled physical residual, not uniform compatibility of the choices or the full critical source/locality domain. Exact roots and uniqueness are required only if the chosen argument uses them; the original physical zero-soft-mass limit is the target.",
+      "depends_on_parts": [
+        "B08.1",
+        "B08.2"
+      ],
+      "route_acceptance": [
+        "Construct actual Wilson bare masses on the prescribed interacting coupling data at every required cutoff, in a verified parameter interval, either with exact original Ward mass zero or with quantified residuals whose product with N tends to zero on the required sequence. Keep the original physical condition and every term needed by the tuning argument.",
+        "If a fixed physical output coupling is part of the chosen construction, provide simultaneous coupling/mass solvability; a fixed-bare-coupling bracket or an unproved mixed-response hypothesis does not meet that requirement."
+      ],
+      "status": "partial",
+      "remaining_condition": "Fixed-period small-coupling roots do not give actual physical mass tuning or residuals sufficient for N times the original Ward mass to tend to zero on the required running sequence or at a prescribed coupled output parameter. The needed physical existence or residual-control suppliers remain open."
+    },
+    {
+      "id": "B08.4",
+      "title": "Compatible interacting bare trajectory and additive tuning",
+      "acceptance": [
+        "Select the mass and coupling choices, including any controlled tuning residuals from part 3, as one compatible interacting bare trajectory over the cutoffs and physical scales of the stated construction, with the quantitative additive tuning and uniformity needed by original B08.",
+        "Keep the selected parameters inside the admissible parameter domains used in the mass argument. Establish compatibility and the original physical soft-mass limit for this same family; unrelated solutions at separate regulators do not suffice.",
+        "A direct trajectory construction is allowed. This part does not add full C14/C15 ultraviolet closure, a mandatory renormalization-map implementation, an infinite-volume theorem or a mass-gap theorem."
+      ],
+      "scope_boundary": "The interacting trajectory and its additive tuning at original B08 scope, not a separate proof of the complete ultraviolet construction or every other milestone.",
+      "depends_on_parts": [
+        "B08.1",
+        "B08.2",
+        "B08.3"
+      ],
+      "route_acceptance": [
+        "Prove a single compatible Wilson bare trajectory with the required additive mass counterterm control and N times the original physical Ward mass tending to zero on the stated running-coupling/cutoff sequence. The controlled residual option in part 3 remains admissible; exact roots are a sufficient method.",
+        "Any backward or joint blocking argument must retain its complete physical action and source dependence. A direct proof meeting the same trajectory statement is equally admissible."
+      ],
+      "status": "open",
+      "remaining_condition": "No compatible full interacting critical bare trajectory on the prescribed cutoff sequence has been proved with the required additive tuning and common parameter domain."
+    },
+    {
+      "id": "B08.5",
+      "title": "Critical locality/source domain and physical soft-mass identification",
+      "acceptance": [
+        "Prove that the actual critical trajectory remains in the locality and complete physical-source domain needed by its interacting construction, with the normalization, contacts and uniformities used there.",
+        "Identify the declared physical zero-soft-mass condition with the soft-gluino-mass coefficient of the complete renormalized local output, including all induced higher-fermion terms and the original conversion to physical units.",
+        "Retain the route-specific native axial-symmetry clause and the Wilson additive-tuning/source-domain clause of original B08. Bare mass zero, a free pole or an unrelated conditional source norm does not close this part."
+      ],
+      "scope_boundary": "The actual critical locality/source domain and physical identification, not a change of regulator or a requirement for additional spectrum, confinement or vacuum classification results.",
+      "depends_on_parts": [
+        "B08.1",
+        "B08.2",
+        "B08.3",
+        "B08.4"
+      ],
+      "route_acceptance": [
+        "Keep the actual tuned Wilson trajectory within the locality and full physical-source domain used by the construction, including negative bare masses when required.",
+        "Prove the original physical Ward prescription identifies zero renormalized soft mass in the full local output with every induced higher-fermion term and the physical N normalization retained."
+      ],
+      "status": "partial",
+      "remaining_condition": "Actual full source/locality control on the shifted trajectory and physical identification of the complete renormalized soft-mass coefficient are not supplied by the finite source or normalized-kernel estimates."
+    }
+  ],
+  "input_sources": [
+    {
+      "name": "currentB08Refinement",
+      "path": "n1/milestones/B08_refinement_1_3.md",
+      "git_blob": "8a7bf9d5e893eb5ee23648cd69c10d1bc56d7bda",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/201720ebb3bd51c92b7aa53740ef96082a27a7e5/n1/milestones/B08_refinement_1_3.md",
+      "bytes": 12482,
+      "live_tree_matches": true
+    },
+    {
+      "name": "ward_reflection",
+      "path": "n1/research/stage41_physical_20261125/mass/physical_ward_reflection_and_spectrum.md",
+      "git_blob": "559730c22753e2559903b381b06d4f3cdb5af2f7",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/201720ebb3bd51c92b7aa53740ef96082a27a7e5/n1/research/stage41_physical_20261125/mass/physical_ward_reflection_and_spectrum.md",
+      "bytes": 16773,
+      "live_tree_matches": true
+    },
+    {
+      "name": "alignment",
+      "path": "n1/research/cliff40_20261126/15/b08_relative/determinant/thermal_alignment_obstruction.md",
+      "git_blob": "e267b43b8887da3f2611f3da83f61df422ae1289",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/201720ebb3bd51c92b7aa53740ef96082a27a7e5/n1/research/cliff40_20261126/15/b08_relative/determinant/thermal_alignment_obstruction.md",
+      "bytes": 18213,
+      "live_tree_matches": true
+    },
+    {
+      "name": "wronskian",
+      "path": "n1/research/cliff40_20261126/15/b08_signal/determinant/physical_current_discrete_wronskian.md",
+      "git_blob": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/201720ebb3bd51c92b7aa53740ef96082a27a7e5/n1/research/cliff40_20261126/15/b08_signal/determinant/physical_current_discrete_wronskian.md",
+      "bytes": 17900,
+      "live_tree_matches": true
+    },
+    {
+      "name": "defect_gram",
+      "path": "n1/research/cliff40_20261126/15/b08_defect/gram/physical_defect_gram.md",
+      "git_blob": "b514eea78ffacb05182cb03a4b7942662cfb247e",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/201720ebb3bd51c92b7aa53740ef96082a27a7e5/n1/research/cliff40_20261126/15/b08_defect/gram/physical_defect_gram.md",
+      "bytes": 12966,
+      "live_tree_matches": true
+    },
+    {
+      "name": "strictness",
+      "path": "n1/research/cliff40_20261126/15/b08_signal/determinant/strictness_attempt.md",
+      "git_blob": "58a611663e0aef125dfcf72f80cb6bd404e9ffbb",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/201720ebb3bd51c92b7aa53740ef96082a27a7e5/n1/research/cliff40_20261126/15/b08_signal/determinant/strictness_attempt.md",
+      "bytes": 5871,
+      "live_tree_matches": true
+    },
+    {
+      "name": "numerator",
+      "path": "n1/research/cliff40_20261126/15/b08_numerator_conditioning/mass/full_ward_numerator_calibration.md",
+      "git_blob": "7045cdbdfecc4a2fb134032bbe202d44d89764ef",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/201720ebb3bd51c92b7aa53740ef96082a27a7e5/n1/research/cliff40_20261126/15/b08_numerator_conditioning/mass/full_ward_numerator_calibration.md",
+      "bytes": 15486,
+      "live_tree_matches": true
+    },
+    {
+      "name": "calibration",
+      "path": "n1/research/cliff40_20261126/15/b08_numerator_conditioning/conditioning/constructive_original_mass_calibration.md",
+      "git_blob": "9d3f56eb7848cbe298b6d329844c4597c3f19e83",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/201720ebb3bd51c92b7aa53740ef96082a27a7e5/n1/research/cliff40_20261126/15/b08_numerator_conditioning/conditioning/constructive_original_mass_calibration.md",
+      "bytes": 15117,
+      "live_tree_matches": true
+    }
+  ],
+  "scope_decision": "B08.2.2.2 does not require root existence or full trajectory completion; no new lower-bound theorem is accepted by this audit.",
+  "structural_decision": "Positive transfer, full spinor reflection, positive contacts and even positive per-transition electric/full alignment do not imply positivity or nonvanishing of the original two-readout determinant; the existing complete thermal counterexample applies to that implication, not to original Wilson fields.",
+  "recommended_target": "Quantitative nondegeneracy on an independently specified numerator-search domain, using the exact Ward vector identity, explicit positive original Wronskian-times-electric-response scale, and complete current/response upper bounds.",
+  "alternative_target": "Quantitative separation of original numerator and determinant zeros with an explicit nonzero polynomial-identity remainder; no such supplier is currently proved.",
+  "auxiliary_anchor_boundary": "A new source Gram requires an actual identity/comparison with the original determinant, or a proved equivalent physical mass prescription. It cannot define away the missing lower bound.",
+  "new_primary_check_count": 0,
+  "credit_change": "0",
+  "new_theorem_claim": false,
+  "ledger_verification": {
+    "local_git_blob": "263379052de7b2c03ce39afdf33997628013fb37",
+    "local_sha256": "aec2f568f7fd555253cea954b25ad9abf2f39c5643d487f484cb7e3a8c2d8f2c",
+    "live_tree_matches": true,
+    "atomic_gate_count": 81,
+    "incomplete_wilson_count": 42,
+    "total_weight": "100",
+    "wilson_score": "1008/25",
+    "smallest_gate": "B08.2.2.2",
+    "smallest_gate_weight": "2/25",
+    "score_after_smallest_gate": "202/5",
+    "incomplete_gates": [
+      {
+        "id": "B08.2.2.2",
+        "weight": "2/25",
+        "status": "partial"
+      },
+      {
+        "id": "B08.3",
+        "weight": "1/5",
+        "status": "partial"
+      },
+      {
+        "id": "B08.4",
+        "weight": "1/5",
+        "status": "open"
+      },
+      {
+        "id": "B08.5",
+        "weight": "1/5",
+        "status": "partial"
+      },
+      {
+        "id": "B09",
+        "weight": "1",
+        "status": "open"
+      },
+      {
+        "id": "C18",
+        "weight": "1",
+        "status": "open"
+      },
+      {
+        "id": "D04",
+        "weight": "1",
+        "status": "open"
+      },
+      {
+        "id": "D06",
+        "weight": "1",
+        "status": "partial"
+      },
+      {
+        "id": "D07",
+        "weight": "1",
+        "status": "partial"
+      },
+      {
+        "id": "D12",
+        "weight": "1",
+        "status": "open"
+      },
+      {
+        "id": "E09",
+        "weight": "1",
+        "status": "open"
+      },
+      {
+        "id": "E10",
+        "weight": "1",
+        "status": "partial"
+      },
+      {
+        "id": "E11",
+        "weight": "1",
+        "status": "open"
+      },
+      {
+        "id": "E14",
+        "weight": "1",
+        "status": "open"
+      },
+      {
+        "id": "E15",
+        "weight": "1",
+        "status": "open"
+      },
+      {
+        "id": "E16",
+        "weight": "1",
+        "status": "open"
+      },
+      {
+        "id": "F01",
+        "weight": "1",
+        "status": "open"
+      },
+      {
+        "id": "F03",
+        "weight": "1",
+        "status": "open"
+      },
+      {
+        "id": "F04",
+        "weight": "1",
+        "status": "open"
+      },
+      {
+        "id": "F06",
+        "weight": "1",
+        "status": "open"
+      },
+      {
+        "id": "F07",
+        "weight": "1",
+        "status": "open"
+      },
+      {
+        "id": "C14",
+        "weight": "2",
+        "status": "partial"
+      },
+      {
+        "id": "C15",
+        "weight": "2",
+        "status": "open"
+      },
+      {
+        "id": "C16",
+        "weight": "2",
+        "status": "open"
+      },
+      {
+        "id": "C17",
+        "weight": "2",
+        "status": "open"
+      },
+      {
+        "id": "D01",
+        "weight": "2",
+        "status": "partial"
+      },
+      {
+        "id": "D02",
+        "weight": "2",
+        "status": "partial"
+      },
+      {
+        "id": "D03",
+        "weight": "2",
+        "status": "open"
+      },
+      {
+        "id": "D05",
+        "weight": "2",
+        "status": "open"
+      },
+      {
+        "id": "D08",
+        "weight": "2",
+        "status": "open"
+      },
+      {
+        "id": "D09",
+        "weight": "2",
+        "status": "open"
+      },
+      {
+        "id": "D10",
+        "weight": "2",
+        "status": "partial"
+      },
+      {
+        "id": "D11",
+        "weight": "2",
+        "status": "open"
+      },
+      {
+        "id": "E07",
+        "weight": "2",
+        "status": "open"
+      },
+      {
+        "id": "E08",
+        "weight": "2",
+        "status": "open"
+      },
+      {
+        "id": "E12",
+        "weight": "2",
+        "status": "partial"
+      },
+      {
+        "id": "E13",
+        "weight": "2",
+        "status": "open"
+      },
+      {
+        "id": "F02",
+        "weight": "2",
+        "status": "open"
+      },
+      {
+        "id": "F05",
+        "weight": "2",
+        "status": "open"
+      },
+      {
+        "id": "F08",
+        "weight": "2",
+        "status": "open"
+      },
+      {
+        "id": "F09",
+        "weight": "2",
+        "status": "open"
+      },
+      {
+        "id": "F10",
+        "weight": "2",
+        "status": "open"
+      }
+    ]
+  },
+  "audit_document": {
+    "path": "gate_and_positivity_audit.md",
+    "bytes": 12379,
+    "sha256": "d9584a76658671387f1b2ee49e4d8485b7d33b68a56518302d8b4a6216497fce",
+    "git_blob": "4af412c15e016441399d8daedd1f417da0925d0d"
+  }
+}

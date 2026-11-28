@@ -1,0 +1,326 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/normalization",
+  "checks": [
+    {
+      "name": "immutable source: physical_current_discrete_wronskian.md",
+      "passed": true
+    },
+    {
+      "name": "immutable source: full_physical_chi_faithfulness.md",
+      "passed": true
+    },
+    {
+      "name": "immutable source: full_electric_wronskian_control.md",
+      "passed": true
+    },
+    {
+      "name": "immutable source: original_condition.md",
+      "passed": true
+    },
+    {
+      "name": "exact second hyperbolic moment",
+      "passed": true
+    },
+    {
+      "name": "exact fourth hyperbolic moment",
+      "passed": true
+    },
+    {
+      "name": "complete three-energy variance expansion",
+      "passed": true
+    },
+    {
+      "name": "first inherited two-readout identity",
+      "passed": true
+    },
+    {
+      "name": "second inherited two-readout identity",
+      "passed": true
+    },
+    {
+      "name": "complete squared vector identity",
+      "passed": true
+    },
+    {
+      "name": "root identity retains the response ratio",
+      "passed": true
+    },
+    {
+      "name": "clean analytic constant",
+      "passed": true
+    },
+    {
+      "name": "all-period analytic constant including variance factor four",
+      "passed": true
+    },
+    {
+      "name": "complete homogeneity and physical signal power",
+      "passed": true
+    },
+    {
+      "name": "complete rational spectral data N=36: zero energy",
+      "occupied_absolute_energies": 1,
+      "passed": true,
+      "result_sha256": "de2c5dd63efae7f6c5fb4c93cd5e1b8cc98a4ec1b3e9261cc44cf9bfe7de9fd3"
+    },
+    {
+      "name": "complete rational spectral data N=36: one saturated energy",
+      "occupied_absolute_energies": 1,
+      "passed": true,
+      "result_sha256": "de2c5dd63efae7f6c5fb4c93cd5e1b8cc98a4ec1b3e9261cc44cf9bfe7de9fd3"
+    },
+    {
+      "name": "complete rational spectral data N=36: one unsaturated energy",
+      "occupied_absolute_energies": 1,
+      "passed": true,
+      "result_sha256": "7d9d31106e0be3707d601f4b3b1317598c41df90f3036fe60c67eaa9af7b8250"
+    },
+    {
+      "name": "complete rational spectral data N=36: zero and positive",
+      "occupied_absolute_energies": 2,
+      "passed": true,
+      "result_sha256": "1143572b54f8665f6ac5d82b67af6e6a8c7c4829fcfe15ee95916c8da21cbd14"
+    },
+    {
+      "name": "complete rational spectral data N=36: two saturated energies",
+      "occupied_absolute_energies": 2,
+      "passed": true,
+      "result_sha256": "ca8e3ac084c826dbd3282f42952e8050c184750ce7869b85c986d03eaec841fb"
+    },
+    {
+      "name": "complete rational spectral data N=36: four complete energies",
+      "occupied_absolute_energies": 4,
+      "passed": true,
+      "result_sha256": "985b7bd32600c4620d8a3e72c11defeb5d62d06fb42692a75d63b878ae9bff2f"
+    },
+    {
+      "name": "complete rational spectral data N=39: zero energy",
+      "occupied_absolute_energies": 1,
+      "passed": true,
+      "result_sha256": "de2c5dd63efae7f6c5fb4c93cd5e1b8cc98a4ec1b3e9261cc44cf9bfe7de9fd3"
+    },
+    {
+      "name": "complete rational spectral data N=39: one saturated energy",
+      "occupied_absolute_energies": 1,
+      "passed": true,
+      "result_sha256": "de2c5dd63efae7f6c5fb4c93cd5e1b8cc98a4ec1b3e9261cc44cf9bfe7de9fd3"
+    },
+    {
+      "name": "complete rational spectral data N=39: one unsaturated energy",
+      "occupied_absolute_energies": 1,
+      "passed": true,
+      "result_sha256": "ec0d1fb56dc4de6d2578e20c84de7016d2a6525c09b86e97cba2440540e49899"
+    },
+    {
+      "name": "complete rational spectral data N=39: zero and positive",
+      "occupied_absolute_energies": 2,
+      "passed": true,
+      "result_sha256": "8cbe7d61ff0279d928b845160b47bca19a6372fb79dfe88292cde5244eaa4bb6"
+    },
+    {
+      "name": "complete rational spectral data N=39: two saturated energies",
+      "occupied_absolute_energies": 2,
+      "passed": true,
+      "result_sha256": "dfc9cc372aacfe99963cf87a29636eccc7aec7465c78e254b910914d128ed29c"
+    },
+    {
+      "name": "complete rational spectral data N=39: four complete energies",
+      "occupied_absolute_energies": 4,
+      "passed": true,
+      "result_sha256": "b46bef90f6d54c33531acd0000e6c73b36a81dd79727bf6faec9217e326830fd"
+    },
+    {
+      "name": "complete rational spectral data N=48: zero energy",
+      "occupied_absolute_energies": 1,
+      "passed": true,
+      "result_sha256": "de2c5dd63efae7f6c5fb4c93cd5e1b8cc98a4ec1b3e9261cc44cf9bfe7de9fd3"
+    },
+    {
+      "name": "complete rational spectral data N=48: one saturated energy",
+      "occupied_absolute_energies": 1,
+      "passed": true,
+      "result_sha256": "de2c5dd63efae7f6c5fb4c93cd5e1b8cc98a4ec1b3e9261cc44cf9bfe7de9fd3"
+    },
+    {
+      "name": "complete rational spectral data N=48: one unsaturated energy",
+      "occupied_absolute_energies": 1,
+      "passed": true,
+      "result_sha256": "67cffa1db73534501d085e044881b0cfa30f870c2732b8076f6cad7279e36636"
+    },
+    {
+      "name": "complete rational spectral data N=48: zero and positive",
+      "occupied_absolute_energies": 2,
+      "passed": true,
+      "result_sha256": "5bff3d17367c705302203d8fb9f9d286165547b74cd2a3b3c94a2811287cc545"
+    },
+    {
+      "name": "complete rational spectral data N=48: two saturated energies",
+      "occupied_absolute_energies": 2,
+      "passed": true,
+      "result_sha256": "3b75f4b666a5587f75651183cb4ab7b4521d33653ef9d1b01c4e6b7bd19096df"
+    },
+    {
+      "name": "complete rational spectral data N=48: four complete energies",
+      "occupied_absolute_energies": 4,
+      "passed": true,
+      "result_sha256": "e05c6fd6cf035fcbc33988b1fb614ad9671861fece9d20720347ada190db7574"
+    },
+    {
+      "name": "complete rational spectral data N=81: zero energy",
+      "occupied_absolute_energies": 1,
+      "passed": true,
+      "result_sha256": "de2c5dd63efae7f6c5fb4c93cd5e1b8cc98a4ec1b3e9261cc44cf9bfe7de9fd3"
+    },
+    {
+      "name": "complete rational spectral data N=81: one saturated energy",
+      "occupied_absolute_energies": 1,
+      "passed": true,
+      "result_sha256": "de2c5dd63efae7f6c5fb4c93cd5e1b8cc98a4ec1b3e9261cc44cf9bfe7de9fd3"
+    },
+    {
+      "name": "complete rational spectral data N=81: one unsaturated energy",
+      "occupied_absolute_energies": 1,
+      "passed": true,
+      "result_sha256": "51e929013f741774ab2bb378a502ae826594180cc7f297b1520803979f6df5b3"
+    },
+    {
+      "name": "complete rational spectral data N=81: zero and positive",
+      "occupied_absolute_energies": 2,
+      "passed": true,
+      "result_sha256": "9e7e9568c82b16888413b098b37b1b6eb359c52b273b6080b8a7b8c27786e2ef"
+    },
+    {
+      "name": "complete rational spectral data N=81: two saturated energies",
+      "occupied_absolute_energies": 2,
+      "passed": true,
+      "result_sha256": "c70979cec954d893dd2dd71a45d94d6acdf10294b6898fdf240e2f48ab0fb7f5"
+    },
+    {
+      "name": "complete rational spectral data N=81: four complete energies",
+      "occupied_absolute_energies": 4,
+      "passed": true,
+      "result_sha256": "93285afe3db6675bf43448bdf2a20c3590619fd167602bc125219fea84065716"
+    },
+    {
+      "name": "complete rational spectral data N=108: zero energy",
+      "occupied_absolute_energies": 1,
+      "passed": true,
+      "result_sha256": "de2c5dd63efae7f6c5fb4c93cd5e1b8cc98a4ec1b3e9261cc44cf9bfe7de9fd3"
+    },
+    {
+      "name": "complete rational spectral data N=108: one saturated energy",
+      "occupied_absolute_energies": 1,
+      "passed": true,
+      "result_sha256": "de2c5dd63efae7f6c5fb4c93cd5e1b8cc98a4ec1b3e9261cc44cf9bfe7de9fd3"
+    },
+    {
+      "name": "complete rational spectral data N=108: one unsaturated energy",
+      "occupied_absolute_energies": 1,
+      "passed": true,
+      "result_sha256": "414357a1227a369be2a32ed2976f3cc1c4090f33d7e04b1a6739e19663094707"
+    },
+    {
+      "name": "complete rational spectral data N=108: zero and positive",
+      "occupied_absolute_energies": 2,
+      "passed": true,
+      "result_sha256": "a3a7ff44eca36c5e44832ddd72afae3bde3b253ed46cc721a0341ff21743cb76"
+    },
+    {
+      "name": "complete rational spectral data N=108: two saturated energies",
+      "occupied_absolute_energies": 2,
+      "passed": true,
+      "result_sha256": "b995650ab942c671c9cebf6f45da7fc428a30118892b6fb853f43819e7564755"
+    },
+    {
+      "name": "complete rational spectral data N=108: four complete energies",
+      "occupied_absolute_energies": 4,
+      "passed": true,
+      "result_sha256": "2efff10aeff7ebbbea5bc56343e48261b9e4165e39b3219ed320357806a117d8"
+    },
+    {
+      "modes": 6,
+      "name": "all 64 Fock states and six modes at every required time",
+      "passed": true,
+      "states": 64,
+      "temporal_orientations": 2,
+      "times": [
+        6,
+        11,
+        12,
+        13,
+        15,
+        18
+      ]
+    },
+    {
+      "electric_weights": [
+        "2/3",
+        "2/3",
+        "2/3",
+        "2/3",
+        "9/32",
+        "9/32"
+      ],
+      "magnetic_weights": [
+        "1/3",
+        "1/3",
+        "1/3",
+        "1/3",
+        "23/32",
+        "23/32"
+      ],
+      "name": "strict shape does not force the mixed determinant",
+      "passed": true
+    },
+    {
+      "name": "off-root negative control fails the sufficient smallness test",
+      "passed": true
+    },
+    {
+      "name": "complete numerator-zero auxiliary control admits the root bound",
+      "passed": true
+    }
+  ],
+  "date": "2026-11-28",
+  "grouped_checks": 48,
+  "human_operator": "Li Botao",
+  "input_commit": "201720ebb3bd51c92b7aa53740ef96082a27a7e5",
+  "proof_sha256": "e044e56331d906fa80db677b1f26f176006919a8834234058bde5fd4ddeb9a55",
+  "scope": "Exact scalar identities and complete auxiliary traces; no original Wilson gauge evaluation, physical critical-domain margin, or score claim.",
+  "sources": [
+    {
+      "bytes": 17900,
+      "commit": "201720ebb3bd51c92b7aa53740ef96082a27a7e5",
+      "file": "inputs/physical_current_discrete_wronskian.md",
+      "git_blob": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_critical_control/signal/sources/physical_current_discrete_wronskian.md",
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528"
+    },
+    {
+      "bytes": 16185,
+      "commit": "201720ebb3bd51c92b7aa53740ef96082a27a7e5",
+      "file": "inputs/full_physical_chi_faithfulness.md",
+      "git_blob": "ee95a1b141c71ea87b3517a13e53c56088ebb60c",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_critical_control/signal/sources/full_physical_chi_faithfulness.md",
+      "sha256": "e3b314c69a94f438107aa726cf397376010fc1cad520c7f49825f6e467a03c17"
+    },
+    {
+      "bytes": 19760,
+      "commit": "201720ebb3bd51c92b7aa53740ef96082a27a7e5",
+      "file": "inputs/full_electric_wronskian_control.md",
+      "git_blob": "139a31fd2e2d88c5f52b09393a306757fc59adee",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_critical_control/signal/full_electric_wronskian_control.md",
+      "sha256": "d2675396204dd1fd382b820fc09691776aa7c02344f1dd0ff1622749f9e3c56b"
+    },
+    {
+      "bytes": 15030,
+      "commit": "201720ebb3bd51c92b7aa53740ef96082a27a7e5",
+      "file": "inputs/original_condition.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_critical_control/signal/sources/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    }
+  ],
+  "timezone": "Asia/Shanghai",
+  "verifier_sha256": "9366802e2d1d631bd0ba75739615ca56deee24c1e8de1efd49192beb20a5a2e5"
+}
