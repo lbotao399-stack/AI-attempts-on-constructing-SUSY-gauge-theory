@@ -1,0 +1,2 @@
+c14: in c14, python3 -W error -B e07_quiet_k_haar_collar_gate.py. For original geometry/port rebuild use old native source/archives as specified in its proof, map frozen input hashes; stdout of parent and exact geometry replay included.
+c16: clean prior interface82 c16 working directory updated with interface83 if83-joined.json; restore pinned raw dependencies via interface82 replay, copy these sources + native hinge generator. Follow new frontier note commands; do not conflate frontier with a certified 84th-node mixed response.

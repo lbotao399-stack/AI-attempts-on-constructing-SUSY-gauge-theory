@@ -482,3 +482,6 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 
 ### 2026-11-28 09:10 Beijing: full longitudinal, directed native marks and same-measure paired caps
 [Qualification only](native-longitudinal-short-caps/README.md). C15 mixed zero in the specified longitudinal flow, B08 exact error controlled on actual N18 negative-mass field, odd screw E07 paired small positive and negative caps. No closure or score increase.
+
+### 2026-11-28 09:12 Beijing: exterior Haar k native + coupled interface 84 frontier
+[Replay package](native-exterior-k-and-interface84-front/README.md). C14 all six retain common strict negative integral after new physical exterior Haar cap. C16 actual coupled local gate strict and nontrivial, still no 84 mixed sign. Both independently replayed.

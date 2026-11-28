@@ -1,0 +1,10 @@
+full original AP port bounds P48←P48, P48←A216, A216←P48: [np.float64(0.302140775146687), np.float64(0.30625205349392354), np.float64(0.30190914476026476)]
+all-nine Haar frozen inverse P compression via full literal cross arms 0.7444952380952381
+independently checked exact Wilson rank-108 projected connector norm upper 0.04313925551647536
+tight actually projected cross arms 0.2539038972377872 0.2791884457363577
+tight all-nine P bound 0.45896491228070174
+actual source anchor AF maps G0 origin,P,L [0.020334396, 0.05709957, 0.441831447] G0 S P and projected A [0.000194858, 0.000133531]
+all-nine absolute source g, YP, PGS bounds 0.00014971640246788816 0.32839958131578945 0.0002692371096491228
+quiet real k ports Ak/kA/kk, true local B0 arm 5 [np.float64(0.030394326773544228), np.float64(0.04027621032020852), np.float64(0.014739280119904231)] 3.7417553428120163e-07 max original varying p,r-source left 0.0006407801664848276
+literal conditioned full-source nonflat k split agrees direct 132 5 -1 -1.3520374201825516e-10 -0.08319178100835056
+literal conditioned full-source nonflat k split agrees direct 132 5 1 -1.352059317315668e-10 -0.08319134414559189
