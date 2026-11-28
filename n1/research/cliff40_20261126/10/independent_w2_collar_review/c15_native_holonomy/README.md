@@ -1,0 +1,3 @@
+# C15: local stability and a flat-holonomy obstruction
+A covariant block Schur bound controls the inverse near the trivial AP anchor in a common chart. A flat temporal holonomy can instead cancel the antiperiodic seam on charged adjoint modes, forcing exact blocked singularity at zero mass despite identical plaquette values. The pointwise inverse supplier therefore cannot be replaced by plaquette smallness alone. This does not prove failure on the actual interacting measure or establish how much measure is in the stability chart.
+Exact phase/sign sanity check: `python3 -I -B -W error packet/holonomy_check.py | cmp - packet/replay.out`. The operator proof, scale conditions and restrictions are in packet/proof.md.
