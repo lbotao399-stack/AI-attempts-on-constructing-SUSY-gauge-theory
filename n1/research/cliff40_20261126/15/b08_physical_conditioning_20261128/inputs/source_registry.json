@@ -1,0 +1,66 @@
+[
+  {
+    "path": "n1/research/cliff40_20261126/15/b08_running_domain/signal/sources/source_transfer_theorem.md",
+    "commit": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+    "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+    "file": "source_transfer_theorem.md",
+    "bytes": 23939,
+    "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+  },
+  {
+    "path": "n1/research/cliff40_20261126/15/b08_critical_control/response/all_order_full_current_mass_jets.md",
+    "commit": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+    "git_blob": "6e86f5e8e26474f11afa0abf7e01cda51a86f7ff",
+    "file": "all_order_full_current_mass_jets.md",
+    "bytes": 17826,
+    "sha256": "2586d7a08278e48fd62ef7164f876aa5e1a0466bcddd6c4cea21de4f42c75d8e"
+  },
+  {
+    "path": "n1/research/cliff40_20261126/15/b08_critical_control/coupling/full_complex_coupling_response.md",
+    "commit": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+    "git_blob": "b5405ecafcc294b106fe1048409053ad2eeb832f",
+    "file": "full_complex_coupling_response.md",
+    "bytes": 20854,
+    "sha256": "7c1330c2a8b888dbe0033658e2cfd70ab2540ace63af345cd2fa63063575d9ba"
+  },
+  {
+    "path": "n1/research/cliff40_20261126/15/b08_numerator_conditioning/sources/reflected_mass_full_sources.md",
+    "commit": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+    "git_blob": "d84d6d226d90fee9895eba210477e2a20c49d38d",
+    "file": "reflected_mass_full_sources.md",
+    "bytes": 14765,
+    "sha256": "8347a3cc4fe92bd884dbf5429fc74bd2540f65349e277fd62c4ccc2111280e18"
+  },
+  {
+    "path": "n1/research/cliff40_20261126/15/b08_theta_interface_control/scope/absolute_original_determinant_anchor.md",
+    "commit": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+    "git_blob": "78763b28c179c38dea01e473f99fcab8df8c4a31",
+    "file": "absolute_original_determinant_anchor.md",
+    "bytes": 27274,
+    "sha256": "a1085223da7cb504a152643c4ad9adec068eaeaba69ea4be6e68ec2afeda328a"
+  },
+  {
+    "path": "n1/research/cliff40_20261126/15/b08_running_domain/domain/original_ward_running_domains.md",
+    "commit": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+    "git_blob": "626d2445972c01ab453408c283616ad4609cd0c2",
+    "file": "original_ward_running_domains.md",
+    "bytes": 16519,
+    "sha256": "47e33f068067932de9860ce8d143e4ebbbb8987b3070fc57e64cb389355363ec"
+  },
+  {
+    "file": "current_and_ward.md",
+    "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+    "commit": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+    "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+    "bytes": 17273,
+    "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+  },
+  {
+    "file": "original_condition.md",
+    "path": "n1/research/cliff40_20261126/15/b08_local_current_control_20261128/normalization/inputs/original_condition.md",
+    "commit": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+    "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+    "bytes": 15030,
+    "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+  }
+]

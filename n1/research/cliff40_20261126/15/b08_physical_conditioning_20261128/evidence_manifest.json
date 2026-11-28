@@ -1,0 +1,357 @@
+{
+  "input_commit": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+  "evidence": [
+    {
+      "path": "shape/strict_physical_wronskian.md",
+      "bytes": 19266,
+      "sha256": "7e1c4def2b2676ab96edc83b67eba417d3a1c075f677bc7faad03688cdf7b87f",
+      "git_blob": "34f54280596bfc1cf3ee0f00cae5a18413ee9939",
+      "kind": "proof_note",
+      "sections": "Complete stated proof, review, hypotheses and verification boundary",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.2.2.2"
+      ],
+      "scope": "Strict positive actual complete-current Wronskian on the original full signed cap and every finite positive beta, via a physical polynomial and holomorphic-pole contradiction."
+    },
+    {
+      "path": "shape/strict_wronskian_analytic_review.md",
+      "bytes": 5925,
+      "sha256": "79b9e6f546cd092d5c58ff00143e6f68ed8593a145fadd4f256674732f0174a6",
+      "git_blob": "6e5de668641c6258f2aa970f02b12e94b0280fab",
+      "kind": "scope_review",
+      "sections": "Complete stated proof, review, hypotheses and verification boundary",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.2.2.2"
+      ],
+      "scope": "Distinct internal AI full-proof/code acceptance of actual strictness, with all physical-space, source, mode and holomorphic-domain checks."
+    },
+    {
+      "path": "shape/root_review_snapshot.json",
+      "bytes": 1710,
+      "sha256": "2188263d706d188321fb8227f203207f965d2afa44beeee037ac655c16aeba37",
+      "git_blob": "e9959de20abdbfd73f50184efa4f77f865dbf53a",
+      "kind": "exact_certificate",
+      "sections": "Complete stated proof, review, hypotheses and verification boundary",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.2.2.2"
+      ],
+      "scope": "Frozen independent strictness review pins and successful replay of the same19 grouped checks."
+    },
+    {
+      "path": "shape/strict_physical_wronskian_certificate.json",
+      "bytes": 7226,
+      "sha256": "4395aedffd24fbce93e29ea562e3e57387af5ed9e0c255a3111b0c01bf5b3fed",
+      "git_blob": "97bb04a708428b8e7656cf6dc8a4c2b310656d7f",
+      "kind": "exact_certificate",
+      "sections": "Complete stated proof, review, hypotheses and verification boundary",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.2.2.2"
+      ],
+      "scope": "Nineteen grouped exact algebra checks; no finite sample substitutes for the analytic whole-cap proof."
+    },
+    {
+      "path": "conditioning/constructive_complete_physical_conditioning.md",
+      "bytes": 30110,
+      "sha256": "63342d2b89035dd2a77725b6986ac7910fcff37d4dbb6c4f4f8bc4faee3ba736",
+      "git_blob": "276b71733bf4fe04fcd59f1b95d375ee88f3d1b0",
+      "kind": "proof_note",
+      "sections": "Complete stated proof, review, hypotheses and verification boundary",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.2.2.2"
+      ],
+      "scope": "Specified terminating signed Haar/Pfaffian/Taylor certification on an independent whole-cap running domain, complete physical source responses, exact original quotient graph and sufficient determinant/eta-over-N precision."
+    },
+    {
+      "path": "electric/constructive_conditioning_analytic_review.md",
+      "bytes": 11906,
+      "sha256": "545e5fa867bf89a7dd1ba0e220e77fde5f21b05cc7445204dffd59e48a094f08",
+      "git_blob": "99bf2029f53b46b2394bb58b87761e995763c12a",
+      "kind": "scope_review",
+      "sections": "Complete stated proof, review, hypotheses and verification boundary",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.2.2.2"
+      ],
+      "scope": "Distinct internal AI analytic acceptance of all constructive calibration, full-source, graph equivalence, physical precision and quotient-response clauses."
+    },
+    {
+      "path": "electric/constructive_conditioning_review_snapshot.json",
+      "bytes": 7142,
+      "sha256": "bac61ce36b1f3d5e95e5015fbc617c2d9f7a2cfb8bc73c37de7c2841ec3396d4",
+      "git_blob": "146c30489688314444515eaaabbcb4eb0a1da779",
+      "kind": "exact_certificate",
+      "sections": "Complete stated proof, review, hypotheses and verification boundary",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.2.2.2"
+      ],
+      "scope": "Frozen constructive analytic review and independently verified eight live immutable source blobs."
+    },
+    {
+      "path": "scope/conditioning_conjunction_review.md",
+      "bytes": 16114,
+      "sha256": "c3956debabcef73956d9bdffb4c44baa850e3c2060aa80012ae97778021d1357",
+      "git_blob": "8d746fe5ecbafdb60d06b7708cbfa7e8914216a2",
+      "kind": "scope_review",
+      "sections": "Complete stated proof, review, hypotheses and verification boundary",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.2.2.2"
+      ],
+      "scope": "Distinct unchanged-criterion conjunction acceptance of WilsonB08.2.2.2 only; exact2/25 new atomic credit, derived parents no extra credit, later existence and identification gates retained."
+    },
+    {
+      "path": "scope/conditioning_conjunction_snapshot.json",
+      "bytes": 42197,
+      "sha256": "40f0c757f51bab81252570c8e791cc509377f04b64ab407b16304ffae05a7ea6",
+      "git_blob": "41b19a4e5fb6d4f06ffe9877f91f393019b1f19b",
+      "kind": "exact_certificate",
+      "sections": "Complete stated proof, review, hypotheses and verification boundary",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.2.2.2"
+      ],
+      "scope": "Exact frozen parent/leaf acceptance records, proof/review pins and scientific closure boundary."
+    },
+    {
+      "path": "conditioning_checks/verify_exact_conditioning_engine.py",
+      "bytes": 30589,
+      "sha256": "aa74c9ff92a390f91fd9d2d0306817b8661a33cb1b8e31b804456a43bd64735c",
+      "git_blob": "63153dbfe702eb1acc1ca695c3df0a06348f932d",
+      "kind": "verification_script",
+      "sections": "Complete stated proof, review, hypotheses and verification boundary",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.2.2.2"
+      ],
+      "scope": "Exact rational certificate-engine verifier with all finite Grassmann source subsets and independent integration controls; no original N36 integral execution."
+    },
+    {
+      "path": "conditioning_checks/exact_conditioning_engine_certificate.json",
+      "bytes": 10731,
+      "sha256": "5d7694f3e8c4fc350a2ff0036971d84f4b60f2a79af0ee556a0c0fb424969cea",
+      "git_blob": "31ed4ba8ba57494c096aa3202a1ddf52b8ceee35",
+      "kind": "exact_certificate",
+      "sections": "Complete stated proof, review, hypotheses and verification boundary",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.2.2.2"
+      ],
+      "scope": "Twenty-one grouped exact engine checks;8192 complete source subsets are coverage, and generic fixture margins are explicitly separate from original-model margins."
+    },
+    {
+      "path": "conditioning_checks/engine_implementation_review.md",
+      "bytes": 3744,
+      "sha256": "7ada796b9c47a12608a783c086ce5b96877cd89fcf79822463688cfb050869d9",
+      "git_blob": "589fe0174c53d65cd2e83da98127e002a64bfca2",
+      "kind": "scope_review",
+      "sections": "Complete stated proof, review, hypotheses and verification boundary",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.2.2.2"
+      ],
+      "scope": "Distinct internal AI full-code review and successful frozen21-group replay, separate from analytic acceptance of the root-authored theorem."
+    },
+    {
+      "path": "conditioning_checks/root_engine_review_snapshot.json",
+      "bytes": 1740,
+      "sha256": "7c052251ddce25bbc1589ed6d408997ced878ac20acaa26a9d1e9bbc2cb7ff64",
+      "git_blob": "138b85c8a91b93e759528e07241396a9237487a0",
+      "kind": "exact_certificate",
+      "sections": "Complete stated proof, review, hypotheses and verification boundary",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.2.2.2"
+      ],
+      "scope": "Frozen engine implementation review and replay pins; originalN36 integral evaluation explicitly false."
+    },
+    {
+      "path": "kinetic_characters/physical_wilson_kinetic_characters.md",
+      "bytes": 13824,
+      "sha256": "6905135f7c70ae19bc75d5831ccea02d4a4ed229f22a7e82589f052ccfd09a4c",
+      "git_blob": "97cb284acfb4d2efc3ba24d4ccaf7c66101eb663",
+      "kind": "proof_note",
+      "sections": "Complete stated proof, review, hypotheses and verification boundary",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.2.2.2"
+      ],
+      "scope": "Exact original Wilson characters, physical polynomial preimages and holomorphic full-convolution supplier with full canonical Fock fiber."
+    },
+    {
+      "path": "kinetic_characters/kinetic_analytic_review.md",
+      "bytes": 3191,
+      "sha256": "363e6454ed202eeaed872b2a3fb639dcf4b6a8ff0fd3afebc8b50458a7bf09e6",
+      "git_blob": "25487242053a2bea7cc87544d837ae6b278ac46d",
+      "kind": "scope_review",
+      "sections": "Complete stated proof, review, hypotheses and verification boundary",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.2.2.2"
+      ],
+      "scope": "Distinct internal AI acceptance of kinetic polynomial-preimage and holomorphic-vector suppliers, with no interacting spectral identification."
+    },
+    {
+      "path": "kinetic_characters/root_review_snapshot.json",
+      "bytes": 1002,
+      "sha256": "f1792e2a7cc18ee459cf4f0a3bab0ed4192653a25304d4d7b5abd28c185a961f",
+      "git_blob": "da3dcc0f2db82253dd9619038996ff3a8b329a5e",
+      "kind": "exact_certificate",
+      "sections": "Complete stated proof, review, hypotheses and verification boundary",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.2.2.2"
+      ],
+      "scope": "Frozen distinct kinetic review and original source pins; zero new primary checks."
+    },
+    {
+      "path": "electric/original_electric_residual_conditioning.md",
+      "bytes": 16833,
+      "sha256": "1f070a75c7db451dd2e6ae05db44d8515d5f3bc3e78d9fb7fdebbfa51924f1f5",
+      "git_blob": "a4a0d1d3d1a80dbadd2e196df4923831b9867cc7",
+      "kind": "proof_note",
+      "sections": "Complete stated proof, review, hypotheses and verification boundary",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.2.2.2"
+      ],
+      "scope": "Complementary original electric lower enclosure and explicit residual/mass/mixing certificate with complete first bare-parameter responses; no extra atomic credit."
+    },
+    {
+      "path": "electric/original_electric_residual_certificate.json",
+      "bytes": 4149,
+      "sha256": "ca3c35520618ad98b185bb17172b8683fa66e877dade645297db8607665cbc88",
+      "git_blob": "6994ed37fd26f24640e1a5393844832740c5f6c3",
+      "kind": "exact_certificate",
+      "sections": "Complete stated proof, review, hypotheses and verification boundary",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.2.2.2"
+      ],
+      "scope": "Twelve grouped exact original electric-residual and response checks; finite algebra scope retained."
+    },
+    {
+      "path": "scope/electric_residual_analytic_review.md",
+      "bytes": 9178,
+      "sha256": "6a6077e53f396e8157179e955796453da92520d5a49464828454034a41f21e23",
+      "git_blob": "313ef49f5c330a47ea1eb718fbdc874f7dbcb98a",
+      "kind": "scope_review",
+      "sections": "Complete stated proof, review, hypotheses and verification boundary",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.2.2.2"
+      ],
+      "scope": "Distinct internal AI analytic acceptance and replay of complementary electric bounds at their stated scope."
+    },
+    {
+      "path": "scope/electric_residual_review_snapshot.json",
+      "bytes": 6810,
+      "sha256": "2489f6c320114b01d2e99022c4502cb7e938aea15074cadf011dbf6d7e48cd00",
+      "git_blob": "0328fc6d40c717b70342211136639ec549167e89",
+      "kind": "exact_certificate",
+      "sections": "Complete stated proof, review, hypotheses and verification boundary",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.2.2.2"
+      ],
+      "scope": "Frozen electric review, twelve-group replay and six verified immutable source pins."
+    },
+    {
+      "path": "electric/strictness_algebra_check.md",
+      "bytes": 7818,
+      "sha256": "1c48269a851dec0997e0f08ac5597e9a98191be5b01b8056b8cd977761c50212",
+      "git_blob": "3f1a1fe3ec386519d7995ec46dc47bff0c6b95db",
+      "kind": "scope_review",
+      "sections": "Complete stated proof, review, hypotheses and verification boundary",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.2.2.2"
+      ],
+      "scope": "Disclosed development contribution checking both coherent orders, all clover leaves and full-spinor pole; not mislabeled independent whole-proof review."
+    },
+    {
+      "path": "scope/equivalent_prescription_and_domain_audit.md",
+      "bytes": 14220,
+      "sha256": "77d7951e8834f762fa93f6971e384b4660de17c57c3c5417f47e932d9809f69e",
+      "git_blob": "532955211d902585607e812e9d46f426245ab585",
+      "kind": "scope_review",
+      "sections": "Complete stated proof, review, hypotheses and verification boundary",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.2.2.2"
+      ],
+      "scope": "Initial frozen acceptance and exact original-domain/equivalence audit; no independent completion claim or new primary checks."
+    },
+    {
+      "path": "verification_manifest.json",
+      "bytes": 9388,
+      "sha256": "6e856c821732f252595bcfff1169c773f931d09f962fed815005f9e61bae28f8",
+      "git_blob": "2dfa008d54affeb93347bbd5941e3a7c6a8070af",
+      "kind": "exact_certificate",
+      "sections": "Complete stated proof, review, hypotheses and verification boundary",
+      "attach_to": [
+        "B08",
+        "B08.2",
+        "B08.2.2",
+        "B08.2.2.2"
+      ],
+      "scope": "Consolidated52 primary exact groups, separate reviews, complete provenance and the strict finite-versus-analytic verification boundary."
+    }
+  ],
+  "new_atomic_closure": "wilson_majorana:B08.2.2.2",
+  "new_credit": {
+    "numerator": 2,
+    "denominator": 25
+  },
+  "all_prior_evidence_preserved": true,
+  "new_criterion_or_weight": false
+}

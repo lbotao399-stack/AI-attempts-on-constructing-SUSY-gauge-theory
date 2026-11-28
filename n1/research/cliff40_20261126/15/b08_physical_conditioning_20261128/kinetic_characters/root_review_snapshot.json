@@ -1,0 +1,28 @@
+{
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root",
+  "input_commit": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+  "decision": "accepted_at_stated_scope",
+  "new_primary_checks": 0,
+  "pins": [
+    {
+      "file": "kinetic_characters/physical_wilson_kinetic_characters.md",
+      "bytes": 13824,
+      "sha256": "6905135f7c70ae19bc75d5831ccea02d4a4ed229f22a7e82589f052ccfd09a4c",
+      "git_blob": "97cb284acfb4d2efc3ba24d4ccaf7c66101eb663"
+    },
+    {
+      "file": "kinetic_characters/source_registry.json",
+      "bytes": 2882,
+      "sha256": "5169ea9a7574c509b914213960d2f041bb4d4e18067adeb4bf0d9e2988d1cc09",
+      "git_blob": "feedb782612e26b488bb9205b18e7227eeab55e0"
+    },
+    {
+      "file": "kinetic_characters/kinetic_analytic_review.md",
+      "bytes": 3191,
+      "sha256": "363e6454ed202eeaed872b2a3fb639dcf4b6a8ff0fd3afebc8b50458a7bf09e6",
+      "git_blob": "25487242053a2bea7cc87544d837ae6b278ac46d"
+    }
+  ],
+  "format_only_repair_reviewed": true
+}

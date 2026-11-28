@@ -1,0 +1,89 @@
+{
+  "human_operator": "Li Botao",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/scope_review",
+  "date_utc": "2026-11-28",
+  "task": "cliff40-15",
+  "issue": 149,
+  "pull_request": 166,
+  "input_commit": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+  "type": "Acceptance and algebraic scope audit; not a new accepted actual-model lower-bound theorem.",
+  "sources": [
+    {
+      "path": "n1/milestones/ledger.json",
+      "git_blob": "d120aa77ad3db568068919a01a105fb73ab08e3b",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f368a97fba6afa57ba472e898fe71144a4a1aa5d/n1/milestones/ledger.json",
+      "observed_ref": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+      "retrieval": "GitHub fetch_file at exact input"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/domain/original_ward_running_domains.md",
+      "git_blob": "626d2445972c01ab453408c283616ad4609cd0c2",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f368a97fba6afa57ba472e898fe71144a4a1aa5d/n1/research/cliff40_20261126/15/b08_running_domain/domain/original_ward_running_domains.md",
+      "observed_ref": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+      "retrieval": "GitHub fetch_file at exact input"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/running_domain_review.md",
+      "git_blob": "bab26f23de4ef93698c643c4fae920f3c44e60bd",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f368a97fba6afa57ba472e898fe71144a4a1aa5d/n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/running_domain_review.md",
+      "observed_ref": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+      "retrieval": "GitHub fetch_file at exact input"
+    },
+    {
+      "path": "n1/milestones/B08_refinement_1_3.md",
+      "git_blob": "8a7bf9d5e893eb5ee23648cd69c10d1bc56d7bda",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f368a97fba6afa57ba472e898fe71144a4a1aa5d/n1/milestones/B08_refinement_1_3.md",
+      "observed_ref": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+      "retrieval": "GitHub fetch_file at exact input"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_critical_control/signal/sources/original_condition.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f368a97fba6afa57ba472e898fe71144a4a1aa5d/n1/research/cliff40_20261126/15/b08_critical_control/signal/sources/original_condition.md",
+      "observed_ref": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+      "retrieval": "GitHub fetch_file at exact input"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_local_current_control_20261128/physical_current/conditioning_attempt.md",
+      "git_blob": "9d676b3f6e9ced5fc88dce128b0e6fb7755a3842",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f368a97fba6afa57ba472e898fe71144a4a1aa5d/n1/research/cliff40_20261126/15/b08_local_current_control_20261128/physical_current/conditioning_attempt.md",
+      "observed_ref": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+      "retrieval": "GitHub fetch_file at exact input"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_local_current_control_20261128/normalization/four_time_conditioning.md",
+      "git_blob": "a8352d4d834941769bdb5e5fe03e2d450b9ab890",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f368a97fba6afa57ba472e898fe71144a4a1aa5d/n1/research/cliff40_20261126/15/b08_local_current_control_20261128/normalization/four_time_conditioning.md",
+      "observed_ref": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+      "retrieval": "GitHub fetch_file at exact input"
+    }
+  ],
+  "conclusions": [
+    "A proved equivalent physical prescription is explicitly allowed; positivity of a different complete-source Gram does not itself prove equivalence.",
+    "B08.2.1 supplies denominator-selected regular intervals and separate product-root complex disks inside every prescribed signed-cap interval, not an actual critical search domain.",
+    "The original two Ward residuals with the existing mixing coefficient preserve exact critical sets wherever a positive full-current Wronskian is proved; finite mixing restrictions must retain their domain qualification.",
+    "A sufficient residual-search tolerance must preserve the original N times Ward mass limit, rather than redefine it by a stronger unexplained residual condition.",
+    "A possibly empty residual-success subset is not a nonvacuity supplier. Conditioning on a nonempty independently specified search domain and existence of a successful candidate are distinct obligations.",
+    "No presently established source-Gram or residual-domain result closes B08.2.2.2."
+  ],
+  "residual_certificate_attribution": "The coordinating /root and /root/physical_current agents proposed the bounded-mixing residual certificate; this audit checks its equivalence and acceptance scope and claims no duplicate credit.",
+  "new_primary_checks": 0,
+  "score_change": "0",
+  "current_score_exact": "1008/25",
+  "changed_criteria_or_weights": false,
+  "github_writes": false,
+  "write_scope": "continuation40p40/scope/",
+  "audit_document": {
+    "path": "equivalent_prescription_and_domain_audit.md",
+    "bytes": 14220,
+    "sha256": "77d7951e8834f762fa93f6971e384b4660de17c57c3c5417f47e932d9809f69e",
+    "git_blob": "532955211d902585607e812e9d46f426245ab585"
+  },
+  "local_ledger_verification": {
+    "path": "n1/milestones/ledger.json",
+    "bytes": 1578255,
+    "sha256": "0d16e47b05042a331bafdc0ad08b1651702d6be25210ecdfbc3dbc023a74cdae",
+    "git_blob": "d120aa77ad3db568068919a01a105fb73ab08e3b",
+    "matches_live_input_blob": true
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "input_commit": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+  "human_operator": "Li Botao",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/physical_current",
+  "proof_file": "original_electric_residual_conditioning.md",
+  "proof_sha256": "1f070a75c7db451dd2e6ae05db44d8515d5f3bc3e78d9fb7fdebbfa51924f1f5",
+  "verifier_file": "verify_original_electric_residual_conditioning.py",
+  "verifier_sha256": "c65dd69c99a9ee7262302bf850b8ed5eb583e1044225ec70b47849e5646a81fb",
+  "source_registry_sha256": "7ce204379a4e60f937b67ebe8293d29ef9c43a7740740f42a63a9326e1359d3f",
+  "local_dependencies": [
+    {
+      "path": "../shape/strict_physical_wronskian.md",
+      "sha256": "7e1c4def2b2676ab96edc83b67eba417d3a1c075f677bc7faad03688cdf7b87f",
+      "role": "Actual finite-parameter nonconservation and strict Wronskian; no closed-form cutoff lower rate is imported."
+    }
+  ],
+  "source_provenance": "Six immutable Git blobs were fetched and byte-hashed when the registry was created; this replay checks their recorded pin metadata, not a fresh network fetch.",
+  "primary_grouped_checks": 12,
+  "checks": [
+    {
+      "name": "complete_original_readout_residual_identity",
+      "scope": "Symbolic identity for the six complete original integrated readouts; no source term is selected.",
+      "passed": true
+    },
+    {
+      "name": "both_original_quotient_residual_numerators",
+      "scope": "Exact original mass and mixing numerator identities, before division by the determinant.",
+      "passed": true
+    },
+    {
+      "name": "full_mass_first_response_and_mixing_derivative_cancellation",
+      "scope": "The complete differentiated original mass numerator includes all readout derivatives; a chosen mixing derivative cancels exactly.",
+      "passed": true
+    },
+    {
+      "name": "full_mixing_first_response_and_mixing_derivative_cancellation",
+      "scope": "Exact numerator identity underlying the original current-mixing response, including every normalization-dependent derivative.",
+      "passed": true
+    },
+    {
+      "name": "parity_exact_electric_constants",
+      "scope": "Exact substitution of the even and odd thermal midpoint offsets into 2h/(h\u00b2\u2212d\u00b2).",
+      "passed": true
+    },
+    {
+      "name": "sharp_small_energy_constant",
+      "scope": "The nonzero quadratic Taylor coefficients give the sharp scalar limit for h>d\u22650; no asymptotic Wilson claim.",
+      "passed": true
+    },
+    {
+      "name": "complete_rational_positive_spectral_fixtures_both_parities",
+      "scope": "Four periods, all four displayed nonnegative spectral terms including the zero-energy term, both thermal images; algebraic fixtures only.",
+      "passed": true
+    },
+    {
+      "name": "exact_centered_difference_in_the_same_fixtures",
+      "scope": "Checks the original centered difference with sinh(E), including the two neighboring time values in each complete rational fixture.",
+      "passed": true
+    },
+    {
+      "name": "exact_residual_tolerance_determinant_and_both_quotients",
+      "scope": "Exact rational substitution in the complete common coefficient budget; q is the numerical price 2+|A0|.",
+      "passed": true
+    },
+    {
+      "name": "signed_whole_cap_and_running_coupling_arithmetic",
+      "scope": "Exact worst-case signed mass-cap substitution; no assumed Pfaffian sign or tuned-domain inclusion.",
+      "passed": true
+    },
+    {
+      "name": "full_response_budget_products_and_cutoff_powers",
+      "scope": "The exact factors 2^57, 2^70, N^16, N^19 and 7/72 in the stated first-response bounds.",
+      "passed": true
+    },
+    {
+      "name": "positive_shape_does_not_supply_electric_response_without_residual_control",
+      "scope": "Exact scalar positive-spectral and readout-algebra control with zero mixed electric response; not a Wilson-model counterexample.",
+      "passed": true
+    }
+  ],
+  "all_passed": true,
+  "scope": "Exact finite scalar/algebra verification of the stated residual application. No interacting Wilson quadrature, quantitative Wronskian lower margin, residual-domain nonemptiness, or milestone closure is certified."
+}

@@ -1,0 +1,460 @@
+{
+  "schema": "exact-conditioning-engine-checks-v1",
+  "human_operator": "Li Botao",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/normalization",
+  "input_commit": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+  "verifier_sha256": "aa74c9ff92a390f91fd9d2d0306817b8661a33cb1b8e31b804456a43bd64735c",
+  "sympy_version": "1.14.0",
+  "primary_grouped_check_count": 21,
+  "all_passed": true,
+  "checks": [
+    {
+      "name": "exact_normalized_SU2_Haar_moments",
+      "passed": true
+    },
+    {
+      "name": "complete_four_coordinate_sphere_relations",
+      "passed": true,
+      "coverage": {
+        "full_sphere_relation_powers": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "coordinates_per_link": 4
+      }
+    },
+    {
+      "name": "independent_integrals_sign_reversal_control",
+      "passed": true,
+      "coverage": {
+        "correct_independent_W": "1/80",
+        "incorrect_shared_history_W": "-1/120",
+        "independent_links": 2
+      }
+    },
+    {
+      "name": "all_source_Berezin_and_Pfaffian_noncommuting_Wilson_form",
+      "passed": true,
+      "coverage": {
+        "Majorana_coordinates": 12,
+        "source_subsets": 4096,
+        "all_spinor_positions": 4,
+        "all_colors": 3,
+        "uses_matrix_inverse": false,
+        "action_convention": "exp(-psi (C D) psi/2 + eta psi)",
+        "canonical_oriented_measure_divisor_Pf_C": "-1",
+        "vacuum_Pfaffian_zero": false
+      }
+    },
+    {
+      "name": "all_source_Berezin_and_Pfaffian_singular_full_congruence",
+      "passed": true,
+      "coverage": {
+        "Majorana_coordinates": 12,
+        "source_subsets": 4096,
+        "all_spinor_positions": 4,
+        "all_colors": 3,
+        "uses_matrix_inverse": false,
+        "action_convention": "exp(-psi (C D) psi/2 + eta psi)",
+        "canonical_oriented_measure_divisor_Pf_C": "-1",
+        "vacuum_Pfaffian_zero": true
+      }
+    },
+    {
+      "name": "alternating_exponential_Lagrange_remainder",
+      "passed": true,
+      "coverage": {
+        "rational_examples": [
+          [
+            "0",
+            0
+          ],
+          [
+            "0",
+            1
+          ],
+          [
+            "0",
+            2
+          ],
+          [
+            "0",
+            5
+          ],
+          [
+            "0",
+            13
+          ],
+          [
+            "1/2",
+            0
+          ],
+          [
+            "1/2",
+            1
+          ],
+          [
+            "1/2",
+            2
+          ],
+          [
+            "1/2",
+            5
+          ],
+          [
+            "1/2",
+            13
+          ],
+          [
+            "3",
+            0
+          ],
+          [
+            "3",
+            1
+          ],
+          [
+            "3",
+            2
+          ],
+          [
+            "3",
+            5
+          ],
+          [
+            "3",
+            13
+          ],
+          [
+            "12",
+            0
+          ],
+          [
+            "12",
+            1
+          ],
+          [
+            "12",
+            2
+          ],
+          [
+            "12",
+            5
+          ],
+          [
+            "12",
+            13
+          ]
+        ],
+        "independent_reference": "reciprocal positive-series interval"
+      }
+    },
+    {
+      "name": "exact_Taylor_order_selector",
+      "passed": true,
+      "coverage": {
+        "action_bounds": [
+          "0",
+          "1/2",
+          "3",
+          "12"
+        ],
+        "stages": [
+          1,
+          3,
+          8
+        ]
+      }
+    },
+    {
+      "name": "six_readout_raw_W_error_budget",
+      "passed": true,
+      "coverage": {
+        "products": 4,
+        "factor_per_product": "1/2",
+        "bound": "6 M^2 T for 0<=T<=1"
+      }
+    },
+    {
+      "name": "complete_seven_integrand_coefficient_majorant",
+      "passed": true,
+      "coverage": {
+        "includes": "Z and all six time readouts",
+        "majorant": "3"
+      }
+    },
+    {
+      "name": "terminating_generic_positive_rectangle_fixture",
+      "passed": true,
+      "coverage": {
+        "fixture_is_original_N36": false,
+        "accepted_stage": 4,
+        "rectangle": [
+          [
+            "-1/8",
+            "1/8"
+          ],
+          [
+            "1",
+            "2"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "accepted_lower_margin_and_all_error_budgets",
+      "passed": true,
+      "coverage": {
+        "Z_lower": "1/16",
+        "normalized_W_lower": "1/144"
+      }
+    },
+    {
+      "name": "zero_W_does_not_terminate_as_positive",
+      "passed": true,
+      "coverage": {
+        "stages_checked": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "name": "beta_weighted_derivative_bound_on_original_type_rectangle",
+      "passed": true,
+      "coverage": {
+        "beta_upper": "48",
+        "derivative_coefficient_bound": "178322008965127/6718464"
+      }
+    },
+    {
+      "name": "Gaussian_rational_Laurent_source_majorant",
+      "passed": true,
+      "coverage": {
+        "positive_and_negative_beta_powers": true,
+        "majorant": "147186",
+        "beta_real_part_lower": "3",
+        "zero_beta_excluded": true
+      }
+    },
+    {
+      "name": "complete_explicit_Laurent_contact_derivatives",
+      "passed": true,
+      "coverage": {
+        "mass_orders": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "beta_orders": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "name": "partition_product_disk_all_admissions",
+      "passed": true,
+      "coverage": {
+        "N": 36,
+        "rho": "1/4210380767232",
+        "partition_lower": "1/2048"
+      }
+    },
+    {
+      "name": "mixed_normalized_response_Cauchy_budget",
+      "passed": true,
+      "coverage": {
+        "exact_fixture": "1/(partition_lower + alpha*m + beta_coefficient*beta)",
+        "orders_per_parameter": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "mixed_orders": 49
+      }
+    },
+    {
+      "name": "complete_raw_to_normalized_signed_error_budget",
+      "passed": true,
+      "coverage": {
+        "rational_cases": 288,
+        "signed_sources_retained": true,
+        "admission": "T<=L/(2 M_Z)",
+        "absolute_error": "2 M_source T (L+M_Z)/L^2"
+      }
+    },
+    {
+      "name": "exact_complete_original_graph_identities",
+      "passed": true,
+      "coverage": {
+        "graph_coordinates": [
+          "original mixing",
+          "original physical mass"
+        ],
+        "bare_mass_domain_unchanged": true
+      }
+    },
+    {
+      "name": "exhaustive_coordinate_box_precision_and_quotient_disk_budgets",
+      "passed": true,
+      "coverage": {
+        "rational_parameter_cases": 64,
+        "box_sizes": [
+          1,
+          2,
+          10,
+          100
+        ],
+        "mass_error": "at most eta/N",
+        "no_bound_on_all_finite_mixing_values_assumed": true
+      }
+    },
+    {
+      "name": "certified_exact_running_coupling_interval",
+      "passed": true,
+      "coverage": {
+        "integer_arguments": [
+          36,
+          64,
+          100
+        ],
+        "independent_check": "log(a^2)=2 log(a)",
+        "coupling_not_rounded": true
+      }
+    }
+  ],
+  "complete_source_subsets_checked": 8192,
+  "generic_rectangle_stages": [
+    {
+      "stage": 1,
+      "Taylor_order": 3,
+      "Taylor_tail": "1/384",
+      "mesh_boxes": [
+        2,
+        2
+      ],
+      "mesh_centers": 4,
+      "derivative_coefficient_bounds": [
+        [
+          "1987/768",
+          "2357/6144"
+        ],
+        [
+          "16283465/9437184",
+          "1514843/3145728"
+        ]
+      ],
+      "variation_bound": "6331/24576",
+      "Z_center_min": "203923199/201326592",
+      "raw_W_center_min": "103444428572425/316659348799488",
+      "accepted": false,
+      "Z_lower_if_accepted": "1/2",
+      "normalized_W_lower_if_accepted": "1/18",
+      "Z_approximation_error": "1/128",
+      "raw_W_approximation_error": "9/64"
+    },
+    {
+      "stage": 2,
+      "Taylor_order": 4,
+      "Taylor_tail": "1/3840",
+      "mesh_boxes": [
+        3,
+        3
+      ],
+      "mesh_centers": 9,
+      "derivative_coefficient_bounds": [
+        [
+          "63605/24576",
+          "75793/196608"
+        ],
+        [
+          "4171661135/2415919104",
+          "24375373/50331648"
+        ]
+      ],
+      "variation_bound": "203003/1179648",
+      "Z_center_min": "2718241235/2717908992",
+      "raw_W_center_min": "913000794105409/2849934139195392",
+      "accepted": false,
+      "Z_lower_if_accepted": "1/4",
+      "normalized_W_lower_if_accepted": "1/36",
+      "Z_approximation_error": "1/1280",
+      "raw_W_approximation_error": "9/640"
+    },
+    {
+      "stage": 3,
+      "Taylor_order": 4,
+      "Taylor_tail": "1/3840",
+      "mesh_boxes": [
+        5,
+        5
+      ],
+      "mesh_centers": 25,
+      "derivative_coefficient_bounds": [
+        [
+          "63605/24576",
+          "75793/196608"
+        ],
+        [
+          "4171661135/2415919104",
+          "24375373/50331648"
+        ]
+      ],
+      "variation_bound": "203003/1966080",
+      "Z_center_min": "20809548147/20971520000",
+      "raw_W_center_min": "1732979956428827873809/5497558138880000000000",
+      "accepted": false,
+      "Z_lower_if_accepted": "1/8",
+      "normalized_W_lower_if_accepted": "1/72",
+      "Z_approximation_error": "1/1280",
+      "raw_W_approximation_error": "9/640"
+    },
+    {
+      "stage": 4,
+      "Taylor_order": 4,
+      "Taylor_tail": "1/3840",
+      "mesh_boxes": [
+        9,
+        9
+      ],
+      "mesh_centers": 81,
+      "derivative_coefficient_bounds": [
+        [
+          "63605/24576",
+          "75793/196608"
+        ],
+        [
+          "4171661135/2415919104",
+          "24375373/50331648"
+        ]
+      ],
+      "variation_bound": "203003/3538944",
+      "Z_center_min": "217308398515/220150628352",
+      "raw_W_center_min": "612054033085828576652497/1962885116133107262554112",
+      "accepted": true,
+      "Z_lower_if_accepted": "1/16",
+      "normalized_W_lower_if_accepted": "1/144",
+      "Z_approximation_error": "1/1280",
+      "raw_W_approximation_error": "9/640"
+    }
+  ],
+  "original_N36_integral_evaluated": false,
+  "scope": "Exact generic finite certificate operations and complete finite Grassmann/Pfaffian fixtures only. The separate analytic theorem proves termination for original Wilson parameters from actual strict positivity. These fixtures supply no original-model numerical lower margin.",
+  "physical_integrals_kept_independent": true,
+  "Taylor_remainders_retained": true
+}

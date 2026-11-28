@@ -1,0 +1,47 @@
+{
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root",
+  "input_commit": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+  "decision": "accepted_at_stated_scope",
+  "new_primary_checks": 0,
+  "pins": [
+    {
+      "file": "shape/strict_physical_wronskian.md",
+      "bytes": 19266,
+      "sha256": "7e1c4def2b2676ab96edc83b67eba417d3a1c075f677bc7faad03688cdf7b87f",
+      "git_blob": "34f54280596bfc1cf3ee0f00cae5a18413ee9939"
+    },
+    {
+      "file": "shape/verify_strict_physical_wronskian.py",
+      "bytes": 15284,
+      "sha256": "5456e94597eca496a81c570e7c7b34ead32baee2cf5b142d0d89f7a4a316ba3e",
+      "git_blob": "b369c2364327d5f9b1690c237849fe8b4ab53cc7"
+    },
+    {
+      "file": "shape/strict_physical_wronskian_certificate.json",
+      "bytes": 7226,
+      "sha256": "4395aedffd24fbce93e29ea562e3e57387af5ed9e0c255a3111b0c01bf5b3fed",
+      "git_blob": "97bb04a708428b8e7656cf6dc8a4c2b310656d7f"
+    },
+    {
+      "file": "shape/source_registry.json",
+      "bytes": 1273,
+      "sha256": "7e6cb486a2d01f5caaddb3309abc4fc83ec90dc027162ad131bf1e5db022e4bd",
+      "git_blob": "052ca4075f3922e70feabd1cc2df40fec1b3d10e"
+    },
+    {
+      "file": "shape/strict_wronskian_analytic_review.md",
+      "bytes": 5925,
+      "sha256": "79b9e6f546cd092d5c58ff00143e6f68ed8593a145fadd4f256674732f0174a6",
+      "git_blob": "6e5de668641c6258f2aa970f02b12e94b0280fab"
+    },
+    {
+      "file": "shape/root_strictness_replay.json",
+      "bytes": 7226,
+      "sha256": "4395aedffd24fbce93e29ea562e3e57387af5ed9e0c255a3111b0c01bf5b3fed",
+      "git_blob": "97bb04a708428b8e7656cf6dc8a4c2b310656d7f"
+    }
+  ],
+  "replayed_primary_groups": 19,
+  "format_only_repair_reviewed": true
+}

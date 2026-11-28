@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "input_commit": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+  "human_operator": "Li Botao",
+  "proof_author": "ChatGPT, GPT-6 Astra Pro, /root",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/physical_current",
+  "review_type": "distinct internal AI analytic review",
+  "decision": "accepted at the stated analytic scope",
+  "review_file": "constructive_conditioning_analytic_review.md",
+  "review_sha256": "545e5fa867bf89a7dd1ba0e220e77fde5f21b05cc7445204dffd59e48a094f08",
+  "proof_file": "../conditioning/constructive_complete_physical_conditioning.md",
+  "proof_sha256": "63342d2b89035dd2a77725b6986ac7910fcff37d4dbb6c4f4f8bc4faee3ba736",
+  "reviewed_sections": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "immutable_source_registry_sha256": "af779ea15787085aedd8efdd4b80559b9fc25d6febb46d5ca42e4db947b3a470",
+  "immutable_sources": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/signal/sources/source_transfer_theorem.md",
+      "commit": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "file": "source_transfer_theorem.md",
+      "bytes": 23939,
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_critical_control/response/all_order_full_current_mass_jets.md",
+      "commit": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+      "git_blob": "6e86f5e8e26474f11afa0abf7e01cda51a86f7ff",
+      "file": "all_order_full_current_mass_jets.md",
+      "bytes": 17826,
+      "sha256": "2586d7a08278e48fd62ef7164f876aa5e1a0466bcddd6c4cea21de4f42c75d8e"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_critical_control/coupling/full_complex_coupling_response.md",
+      "commit": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+      "git_blob": "b5405ecafcc294b106fe1048409053ad2eeb832f",
+      "file": "full_complex_coupling_response.md",
+      "bytes": 20854,
+      "sha256": "7c1330c2a8b888dbe0033658e2cfd70ab2540ace63af345cd2fa63063575d9ba"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_numerator_conditioning/sources/reflected_mass_full_sources.md",
+      "commit": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+      "git_blob": "d84d6d226d90fee9895eba210477e2a20c49d38d",
+      "file": "reflected_mass_full_sources.md",
+      "bytes": 14765,
+      "sha256": "8347a3cc4fe92bd884dbf5429fc74bd2540f65349e277fd62c4ccc2111280e18"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_theta_interface_control/scope/absolute_original_determinant_anchor.md",
+      "commit": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+      "git_blob": "78763b28c179c38dea01e473f99fcab8df8c4a31",
+      "file": "absolute_original_determinant_anchor.md",
+      "bytes": 27274,
+      "sha256": "a1085223da7cb504a152643c4ad9adec068eaeaba69ea4be6e68ec2afeda328a"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/domain/original_ward_running_domains.md",
+      "commit": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+      "git_blob": "626d2445972c01ab453408c283616ad4609cd0c2",
+      "file": "original_ward_running_domains.md",
+      "bytes": 16519,
+      "sha256": "47e33f068067932de9860ce8d143e4ebbbb8987b3070fc57e64cb389355363ec"
+    },
+    {
+      "file": "current_and_ward.md",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "commit": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "file": "original_condition.md",
+      "path": "n1/research/cliff40_20261126/15/b08_local_current_control_20261128/normalization/inputs/original_condition.md",
+      "commit": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "bytes": 15030,
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    }
+  ],
+  "all_eight_source_copies_verified_by_bytes_sha256_git_blob_and_live_input_path": true,
+  "imported_strictness": {
+    "proof_file": "../shape/strict_physical_wronskian.md",
+    "proof_sha256": "7e1c4def2b2676ab96edc83b67eba417d3a1c075f677bc7faad03688cdf7b87f",
+    "distinct_review_file": "../shape/strict_wronskian_analytic_review.md",
+    "distinct_review_sha256": "79b9e6f546cd092d5c58ff00143e6f68ed8593a145fadd4f256674732f0174a6",
+    "reviewer_contribution_disclosed": "Coherent coefficient and pole algebra checks; this receipt does not independently review the whole strictness supplier."
+  },
+  "review_interventions": [
+    "Required parameter-independent or supplied holomorphic spectator assumptions.",
+    "Required retention and differentiation of known analytic physical source prefactors, including the original fixed physical period.",
+    "Requested an explicit raw-to-normalized evaluation stopping rule; the final generalized split was separately checked by scope review."
+  ],
+  "primary_new_finite_checks": 0,
+  "engine_implementation_review": "Separate author/reviewer; not asserted by this analytic receipt.",
+  "original_N36_integral_executed": false,
+  "claimed_conclusions": [
+    "Terminating rational calibration of the original signed partition and normalized physical Wronskian on the independently fixed whole rectangle.",
+    "Complete finite source coefficients and all-order physical parameter response bounds with every original contact and normalization.",
+    "Exact two-way equality of the full original quotient graph with the complete original residual graph.",
+    "Nonempty graph at each admitted coupling from the immutable leading determinant anchor.",
+    "Explicit sufficient determinant, eta/N physical error, and all-order quotient-neighborhood bounds at every certified candidate."
+  ],
+  "excluded_conclusions": [
+    "No executed full N=36 numerical Wilson certificate.",
+    "No critical root or small-mass existence.",
+    "No compatible interacting trajectory or critical locality identification.",
+    "No lower bare-mass slope from upper response bounds.",
+    "No scientific ledger edit or score assignment by this review."
+  ],
+  "format_only_dependency_refresh": {
+    "old_strictness_proof_sha256": "cfdc011c790e70ac98bf58afcc29c6faecc6bbe0a244b055a5ed66f2aec21b77",
+    "new_strictness_proof_sha256": "7e1c4def2b2676ab96edc83b67eba417d3a1c075f677bc7faad03688cdf7b87f",
+    "exact_inverse_repair_recovered_old_proof_hash": true,
+    "proof_replacement_count": 1,
+    "proof_repair": "Literal carriage-return LaTeX escape in the spatial-link label replaced by its intended roman-text LaTeX command.",
+    "old_distinct_strictness_review_sha256": "7912f77142319b6d2ed1c692e3d6a958b84e29d5006975d195a8350453cc754c",
+    "new_distinct_strictness_review_sha256": "79b9e6f546cd092d5c58ff00143e6f68ed8593a145fadd4f256674732f0174a6",
+    "old_review_recovered_by_removing_appended_format_audit": true,
+    "constructive_proof_and_this_analytic_review_unchanged": true,
+    "new_primary_checks": 0
+  }
+}

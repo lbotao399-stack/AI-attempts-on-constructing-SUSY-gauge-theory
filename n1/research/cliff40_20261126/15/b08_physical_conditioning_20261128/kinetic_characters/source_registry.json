@@ -1,0 +1,43 @@
+{
+  "human_operator": "Li Botao",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/scope_review",
+  "input_commit": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+  "proof": {
+    "path": "physical_wilson_kinetic_characters.md",
+    "bytes": 13815,
+    "sha256": "cd829deb63f8b7a4ff57eecf6c608d11586b937f4afe8b1977058b00dc083b19",
+    "git_blob": "69efbfe69f0232b9978ff885f2da7427e0013019"
+  },
+  "primary_finite_checks_added": 0,
+  "new_verifier_runs": 0,
+  "scope": "Exact original kinetic eigenvalues, full physical test vectors, finite physical polynomial preimages and holomorphic continuation of resulting vectors. No interacting-current strictness or gate completion is inferred from kinetic ratios.",
+  "spin_convention": "j=0,1/2,1,...; dimension 2j+1; k_j is only the ratio to the exact original trivial-sector convolution eigenvalue.",
+  "original_kernel_preserved": true,
+  "all_fields_sources_and_fock_states_retained": true,
+  "sources": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_signal/determinant/sources/source_transfer_theorem.md",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+      "bytes": 23939,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f368a97fba6afa57ba472e898fe71144a4a1aa5d/n1/research/cliff40_20261126/15/b08_signal/determinant/sources/source_transfer_theorem.md",
+      "retrieval": "Complete immutable blob read; source-transfer copied path also fetched at current input."
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_signal/determinant/strictness_attempt.md",
+      "git_blob": "58a611663e0aef125dfcf72f80cb6bd404e9ffbb",
+      "sha256": "d8a3c154fc2dd97a4f05f3637ee7db9b2e5580a33dcc3db13f836e8750d16081",
+      "bytes": 5871,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f368a97fba6afa57ba472e898fe71144a4a1aa5d/n1/research/cliff40_20261126/15/b08_signal/determinant/strictness_attempt.md",
+      "retrieval": "Complete immutable blob read; source-transfer copied path also fetched at current input."
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_local_current_control_20261128/normalization/inputs/full_physical_chi_faithfulness.md",
+      "git_blob": "ee95a1b141c71ea87b3517a13e53c56088ebb60c",
+      "sha256": "e3b314c69a94f438107aa726cf397376010fc1cad520c7f49825f6e467a03c17",
+      "bytes": 16185,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f368a97fba6afa57ba472e898fe71144a4a1aa5d/n1/research/cliff40_20261126/15/b08_local_current_control_20261128/normalization/inputs/full_physical_chi_faithfulness.md",
+      "retrieval": "Complete immutable blob read; source-transfer copied path also fetched at current input."
+    }
+  ]
+}

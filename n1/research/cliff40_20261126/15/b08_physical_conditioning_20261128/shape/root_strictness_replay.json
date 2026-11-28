@@ -1,0 +1,263 @@
+{
+  "schema": "strict-original-physical-wronskian-exact-checks-v1",
+  "human_operator": "Li Botao",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/normalization",
+  "input_commit": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+  "proof": {
+    "file": "strict_physical_wronskian.md",
+    "bytes": 19266,
+    "sha256": "7e1c4def2b2676ab96edc83b67eba417d3a1c075f677bc7faad03688cdf7b87f",
+    "git_blob": "34f54280596bfc1cf3ee0f00cae5a18413ee9939"
+  },
+  "verifier": {
+    "file": "verify_strict_physical_wronskian.py",
+    "bytes": 15284,
+    "sha256": "5456e94597eca496a81c570e7c7b34ead32baee2cf5b142d0d89f7a4a316ba3e",
+    "git_blob": "b369c2364327d5f9b1690c237849fe8b4ab53cc7"
+  },
+  "source_registry": {
+    "file": "source_registry.json",
+    "bytes": 1273,
+    "sha256": "7e6cb486a2d01f5caaddb3309abc4fc83ec90dc027162ad131bf1e5db022e4bd",
+    "git_blob": "052ca4075f3922e70feabd1cc2df40fec1b3d10e"
+  },
+  "sources": [
+    {
+      "file": "inputs/physical_current_discrete_wronskian.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_local_current_control_20261128/normalization/inputs/physical_current_discrete_wronskian.md",
+      "commit": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+      "git_blob": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+      "bytes": 17900,
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528"
+    },
+    {
+      "file": "inputs/full_physical_chi_faithfulness.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_local_current_control_20261128/normalization/inputs/full_physical_chi_faithfulness.md",
+      "commit": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+      "git_blob": "ee95a1b141c71ea87b3517a13e53c56088ebb60c",
+      "bytes": 16185,
+      "sha256": "e3b314c69a94f438107aa726cf397376010fc1cad520c7f49825f6e467a03c17"
+    },
+    {
+      "file": "inputs/source_transfer_theorem.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_running_domain/signal/sources/source_transfer_theorem.md",
+      "commit": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "bytes": 23939,
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    }
+  ],
+  "sympy_version": "1.14.0",
+  "primary_grouped_check_count": 19,
+  "checks": [
+    {
+      "name": "immutable_source_bytes",
+      "passed": true,
+      "coverage": {
+        "files": 3
+      }
+    },
+    {
+      "name": "full_original_Clifford_and_coherent_reflection",
+      "passed": true,
+      "coverage": {
+        "spinor_dimension": 4,
+        "Clifford_pairs": 16
+      }
+    },
+    {
+      "name": "complete_output_of_annihilation_test_input",
+      "passed": true,
+      "coverage": {
+        "full_output_rows": 4,
+        "open_test_spinor_labels": 2
+      }
+    },
+    {
+      "name": "complete_six_mode_CAR",
+      "passed": true,
+      "coverage": {
+        "modes": 6,
+        "Fock_states": 64,
+        "ordered_pairs": 36
+      }
+    },
+    {
+      "name": "complete_coherent_density_order_and_adjoint",
+      "passed": true,
+      "coverage": {
+        "matrix_dimension": 64,
+        "noncommuting_pairing": true
+      }
+    },
+    {
+      "name": "inverse_coherent_conjugation_all_annihilation_rows",
+      "passed": true,
+      "coverage": {
+        "rows": 6,
+        "full_Fock_dimension": 64,
+        "identity": "c F = F (2 kappa B^-1 c - B^-1 A^dagger c^dagger)"
+      }
+    },
+    {
+      "name": "full_vacuum_matrix_element_retains_both_orderings",
+      "passed": true,
+      "coverage": {
+        "annihilation_inputs": 6,
+        "creation_inputs": 6,
+        "all_states_retained_in_matrices": 64
+      }
+    },
+    {
+      "name": "full_complex_adjoint_orthogonality",
+      "passed": true,
+      "coverage": {
+        "retained_colors": 3
+      }
+    },
+    {
+      "name": "all_four_clover_leaves_and_inverse_leaves",
+      "passed": true,
+      "coverage": {
+        "colors": 3,
+        "forward_leaves": 4,
+        "inverse_leaves": 4
+      }
+    },
+    {
+      "name": "complete_summed_electric_derivative_factor",
+      "passed": true,
+      "coverage": {
+        "outgoing_factor": 1,
+        "incoming_factor": 1
+      }
+    },
+    {
+      "name": "other_original_direction_residues",
+      "passed": true,
+      "coverage": {
+        "direction_one_left_and_right": "zero",
+        "direction_three": "absent from F12"
+      }
+    },
+    {
+      "name": "full_three_color_Polyakov_dressed_trace",
+      "passed": true,
+      "coverage": {
+        "symbolic_period": "N",
+        "undressed_trace": "0"
+      }
+    },
+    {
+      "name": "physical_test_color_covariance",
+      "passed": true,
+      "coverage": {
+        "full_color_dimension": 3,
+        "canonical_spinor_labels_uncontracted": 2
+      }
+    },
+    {
+      "name": "exact_mass_pole_equation",
+      "passed": true,
+      "coverage": {
+        "mass_cap": "[-1/2592,1/2592]"
+      }
+    },
+    {
+      "name": "simple_pole_derivative",
+      "passed": true,
+      "coverage": {
+        "root_condition": "z>1 makes -2*kappa*(z-z^-3) strictly negative"
+      }
+    },
+    {
+      "name": "complete_N12_mode_denominators_mass_-1/2592",
+      "passed": true,
+      "coverage": {
+        "spatial_period": 12,
+        "all_color_momentum_factors": 5184,
+        "canonical_spinor_multiplicity": 2,
+        "vanishing_factors": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "spatial_constant_kernel_entry": "1/1728"
+      }
+    },
+    {
+      "name": "complete_N12_mode_denominators_mass_0",
+      "passed": true,
+      "coverage": {
+        "spatial_period": 12,
+        "all_color_momentum_factors": 5184,
+        "canonical_spinor_multiplicity": 2,
+        "vanishing_factors": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "spatial_constant_kernel_entry": "1/1728"
+      }
+    },
+    {
+      "name": "complete_N12_mode_denominators_mass_1/2592",
+      "passed": true,
+      "coverage": {
+        "spatial_period": 12,
+        "all_color_momentum_factors": 5184,
+        "canonical_spinor_multiplicity": 2,
+        "vanishing_factors": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "spatial_constant_kernel_entry": "1/1728"
+      }
+    },
+    {
+      "name": "exact_admitted_pole_color_numerator",
+      "passed": true,
+      "coverage": {
+        "N": 12,
+        "m": "0",
+        "value": "25290720"
+      }
+    }
+  ],
+  "all_passed": true,
+  "analytic_scope": "The written proof excludes every polarized equality case on the whole original real mass cap and every finite positive beta. Finite checks verify only their stated exact algebra and fixtures.",
+  "excluded_claims": [
+    "No source or field truncation",
+    "No interacting gap assumption",
+    "No closed-form cutoff lower rate",
+    "No B08 score assignment by this verifier"
+  ]
+}

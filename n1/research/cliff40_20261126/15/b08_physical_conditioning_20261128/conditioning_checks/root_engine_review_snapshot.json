@@ -1,0 +1,46 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root",
+  "human_operator": "Li Botao",
+  "decision": "accepted_at_declared_finite_scope",
+  "new_primary_checks": 0,
+  "replayed_primary_groups": 21,
+  "original_N36_integral_evaluated": false,
+  "pins": [
+    {
+      "file": "conditioning_checks/verify_exact_conditioning_engine.py",
+      "bytes": 30589,
+      "sha256": "aa74c9ff92a390f91fd9d2d0306817b8661a33cb1b8e31b804456a43bd64735c",
+      "git_blob": "63153dbfe702eb1acc1ca695c3df0a06348f932d"
+    },
+    {
+      "file": "conditioning_checks/exact_conditioning_engine_certificate.json",
+      "bytes": 10731,
+      "sha256": "5d7694f3e8c4fc350a2ff0036971d84f4b60f2a79af0ee556a0c0fb424969cea",
+      "git_blob": "31ed4ba8ba57494c096aa3202a1ddf52b8ceee35"
+    },
+    {
+      "file": "conditioning_checks/README.md",
+      "bytes": 5767,
+      "sha256": "535bc665b2052cbe0038597d453aaa52f2a176cd071a13953b612fd679af35f6",
+      "git_blob": "4adf681a45ab7984ed052509f8d52a74f7da7d70"
+    },
+    {
+      "file": "conditioning_checks/engine_implementation_review.md",
+      "bytes": 3744,
+      "sha256": "7ada796b9c47a12608a783c086ce5b96877cd89fcf79822463688cfb050869d9",
+      "git_blob": "589fe0174c53d65cd2e83da98127e002a64bfca2"
+    },
+    {
+      "file": "conditioning_checks/root_engine_replay.json",
+      "bytes": 10731,
+      "sha256": "5d7694f3e8c4fc350a2ff0036971d84f4b60f2a79af0ee556a0c0fb424969cea",
+      "git_blob": "31ed4ba8ba57494c096aa3202a1ddf52b8ceee35"
+    },
+    {
+      "file": "conditioning/constructive_complete_physical_conditioning.md",
+      "bytes": 30110,
+      "sha256": "63342d2b89035dd2a77725b6986ac7910fcff37d4dbb6c4f4f8bc4faee3ba736",
+      "git_blob": "276b71733bf4fe04fcd59f1b95d375ee88f3d1b0"
+    }
+  ]
+}

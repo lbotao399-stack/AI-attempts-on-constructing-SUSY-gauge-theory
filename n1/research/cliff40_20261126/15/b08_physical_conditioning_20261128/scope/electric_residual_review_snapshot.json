@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/scope_review",
+  "review_type": "Distinct internal AI analytic and finite-replay review; not external human refereeing or formal verification",
+  "author_reviewed": "ChatGPT, GPT-6 Astra Pro, /root/physical_current",
+  "issue": 149,
+  "pull_request": 166,
+  "milestone": "B08.2.2.2",
+  "route": "original Wilson\u2013Majorana",
+  "input_commit": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+  "decision": "Accepted at the electric proof stated scope; no standalone milestone closure",
+  "files": [
+    {
+      "path": "electric/original_electric_residual_conditioning.md",
+      "bytes": 16833,
+      "sha256": "1f070a75c7db451dd2e6ae05db44d8515d5f3bc3e78d9fb7fdebbfa51924f1f5",
+      "git_blob_sha1": "a4a0d1d3d1a80dbadd2e196df4923831b9867cc7"
+    },
+    {
+      "path": "electric/verify_original_electric_residual_conditioning.py",
+      "bytes": 11689,
+      "sha256": "c65dd69c99a9ee7262302bf850b8ed5eb583e1044225ec70b47849e5646a81fb",
+      "git_blob_sha1": "38fa01f5dcd8be77afb4e32786291977a83c18dd"
+    },
+    {
+      "path": "electric/original_electric_residual_certificate.json",
+      "bytes": 4149,
+      "sha256": "ca3c35520618ad98b185bb17172b8683fa66e877dade645297db8607665cbc88",
+      "git_blob_sha1": "6994ed37fd26f24640e1a5393844832740c5f6c3"
+    },
+    {
+      "path": "electric/source_registry.json",
+      "bytes": 2540,
+      "sha256": "7ce204379a4e60f937b67ebe8293d29ef9c43a7740740f42a63a9326e1359d3f",
+      "git_blob_sha1": "63437c2cd155e3f44f75a0c6a2da00a4f10d7d92"
+    },
+    {
+      "path": "shape/strict_physical_wronskian.md",
+      "bytes": 19266,
+      "sha256": "7e1c4def2b2676ab96edc83b67eba417d3a1c075f677bc7faad03688cdf7b87f",
+      "git_blob_sha1": "34f54280596bfc1cf3ee0f00cae5a18413ee9939"
+    },
+    {
+      "path": "scope/electric_residual_analytic_review.md",
+      "bytes": 9178,
+      "sha256": "6a6077e53f396e8157179e955796453da92520d5a49464828454034a41f21e23",
+      "git_blob_sha1": "313ef49f5c330a47ea1eb718fbdc874f7dbcb98a"
+    }
+  ],
+  "source_byte_verification": {
+    "all_six_match": true,
+    "sources": [
+      {
+        "name": "original_condition.md",
+        "path": "n1/research/cliff40_20261126/15/b08_critical_control/signal/sources/original_condition.md",
+        "git_blob_sha1": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+        "bytes": 15030,
+        "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+      },
+      {
+        "name": "physical_current_discrete_wronskian.md",
+        "path": "n1/research/cliff40_20261126/15/b08_signal/determinant/physical_current_discrete_wronskian.md",
+        "git_blob_sha1": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+        "bytes": 17900,
+        "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528"
+      },
+      {
+        "name": "physical_current_two_time_bound.md",
+        "path": "n1/research/cliff40_20261126/15/b08_finite_response/signal/physical_current_two_time_bound.md",
+        "git_blob_sha1": "7c9295241c1d17c75791f9d1cacf8eaf2e4f1109",
+        "bytes": 15518,
+        "sha256": "6d964b992f4dbf152d2c28525bb596d714b7c7a8c4d456097434d232b816d445"
+      },
+      {
+        "name": "polynomial_full_current_response.md",
+        "path": "n1/research/cliff40_20261126/15/b08_running_domain/response/polynomial_full_current_response.md",
+        "git_blob_sha1": "30eacc3a0a63b289689f6081e673376358205ea8",
+        "bytes": 25730,
+        "sha256": "acd1864c37695048a1fb5bde78cb8810b98f31a8a1c46aa3d080da81a05feb60"
+      },
+      {
+        "name": "coupled_response.md",
+        "path": "n1/research/cliff40_20261126/15/b08_finite_response/scope/sources/coupled_response.md",
+        "git_blob_sha1": "4c32c93fbb9aa86f740e7f27ea96af07aa9c3f98",
+        "bytes": 20760,
+        "sha256": "2ac570f51d3c40dd34c72081d8c91b630321a509493e376757d68add900ef4ac"
+      },
+      {
+        "name": "temporal_clover_sources.md",
+        "path": "n1/research/cliff40_20261126/15/b08_running_domain/signal/sources/temporal_clover_sources.md",
+        "git_blob_sha1": "3b7dba0c5327349111559c0e0d488c220c8fbc9e",
+        "bytes": 33346,
+        "sha256": "d1f5754830c44d2dc03b129f874c2871f2040cc3f09d27835c090d4334e1b32c"
+      }
+    ],
+    "method": "Five immutable GitHub blob/file byte strings and the restored Wronskian source were independently UTF-8 byte counted and SHA256/Git-blob hashed during this review. The replay itself checks recorded source metadata and the actual local strictness hash."
+  },
+  "replay": {
+    "command": "python continuation40p40/electric/verify_original_electric_residual_conditioning.py --check",
+    "working_directory": "/workspace/scratch/6b268efce3cf",
+    "exit_code": 0,
+    "stdout": "PASS: 12 grouped exact checks; no quantitative interacting lower margin claimed.",
+    "primary_grouped_checks": 12,
+    "additional_primary_checks": 0,
+    "certificate_matches": true,
+    "format_only_metadata_refresh_replay_passed": true
+  },
+  "contribution_disclosure": "Reviewer gave prior residual-domain scope guidance and authored separate physical polynomial-preimage/holomorphic-convolution supplier lemmas. The separate strictness proof is imported under root distinct whole-proof review. Reviewer did not author the parity-exact electric estimate or budget application.",
+  "scope": {
+    "proved": [
+      "Parity-exact full electric time-difference enclosure for both period parities",
+      "Complete original residual determinant and quotient identities",
+      "Explicit sufficient original-mass residual tolerance including the factor N",
+      "Complete mass and beta first-response upper bounds with original normalization"
+    ],
+    "conditional": [
+      "g^4 N^-9 Wronskian example and its derived cutoff prices",
+      "Successful residual candidate existence"
+    ],
+    "not_claimed": [
+      "Interacting integral computed by the finite verifier",
+      "Standalone quantitative Wronskian margin",
+      "Critical-root or compatible-trajectory existence",
+      "B08.2.2.2 completion or milestone credit"
+    ]
+  },
+  "repairs_required": [],
+  "format_only_prepublication_refresh": {
+    "change": "One literal rendering control character in the imported strictness proof was replaced by the intended LaTeX notation; dependent registry, certificate and review pins were refreshed.",
+    "old_strictness_sha256": "cfdc011c790e70ac98bf58afcc29c6faecc6bbe0a244b055a5ed66f2aec21b77",
+    "new_strictness_sha256": "7e1c4def2b2676ab96edc83b67eba417d3a1c075f677bc7faad03688cdf7b87f",
+    "electric_proof_and_verifier_unchanged": true,
+    "mathematical_claims_and_review_decision_unchanged": true,
+    "same_12_grouped_checks_replayed_after_refresh": true,
+    "additional_primary_checks": 0
+  }
+}
