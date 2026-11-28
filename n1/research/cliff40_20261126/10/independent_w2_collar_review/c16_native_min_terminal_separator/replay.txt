@@ -1,0 +1,1 @@
+Restore the original C16 native replay tree used by the portal packets, including the two exact 145/151 positive quadrature source inputs. Overlay native/. Run bash ifnative-separator/run.sh, then compare both the generated raw.csv and receipt.json against frozen files. Independent cold compiler and exact graph/moment checks matched byte-for-byte.

@@ -858,3 +858,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - Extend the original C14 frozen even sign through small mass and physical w. See [packet](./c14_native_signed_small_mass_w_tube/README.md).
 
 - Open 835 original C14 quiet caps while retaining a directed negative sign. See [packet](./c14_native_quiet835_sign/README.md).
+
+- C16 exact native minimum terminal separator and original raw factor inventory. See [packet](./c16_native_min_terminal_separator/README.md).
