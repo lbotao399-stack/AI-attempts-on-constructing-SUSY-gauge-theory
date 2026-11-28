@@ -494,3 +494,6 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 
 ### 2026-11-28 09:25 Beijing: new exterior competition and native85
 [Proof and independent replay](native-annulus-interface85-and-weak-obstruction/README.md). C14 literal competing annulus and limited mass window; C16 actual85 negative; E07 24 complete time variables; B08 misaligned true native weak counterexample. These qualify local proofs, not formal gate closure.
+
+### 2026-11-28 09:26 Beijing: genuine C15 integrated permitted flow is not always zero
+[Native proof and two strict checks](native-integrated-longitudinal-supported-flow/README.md). Exact Cap/root class transfer, actual 216-link local reflection gives nonempty open strict bump, full same-law normalized longitudinal response genuinely negative for constructed flow. User rubric unchanged.

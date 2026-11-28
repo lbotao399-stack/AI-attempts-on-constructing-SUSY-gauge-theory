@@ -1,0 +1,4 @@
+cd c15; for f in *.lean.txt; do cp "$f" "${f%.txt}"; done
+python3 -I -B -W error verify_class_response_tail.py
+OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 python -I -B -W error verify_holonomy_source.py
+Second command requires NumPy. Actual original October and NOTE15 Git blob SHA checked by proof helper.
