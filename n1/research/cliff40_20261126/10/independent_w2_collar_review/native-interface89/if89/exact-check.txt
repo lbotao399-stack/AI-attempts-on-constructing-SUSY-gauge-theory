@@ -1,0 +1,22 @@
+mono finite contraction 2.610682017720622e+307 [[1743.785929270536, 1743.7859294555356], [-7.188793193986028, -7.1887931932235825], [-12544.738004418079, -12544.738003087024]]
+reference [-11.14128750174698, -6.901778106700516] cap89 [-14.626532053181585, -3.4161322982470224] angular error raw [3.281817507508951e-05, 0.04794228289563875, 0.001246416577653754, 1.9604880644604707]
+actual 4+4 shell transport 2.090029959927484e-08 0.00022624256706925313
+actual89 via 26 native distal [-14.635213398295612, -3.4074500423799643]
+       25.33 real        25.19 user         0.13 sys
+           130613248  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               39162  page reclaims
+                  42  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                 923  involuntary context switches
+        581210338698  instructions retired
+        108005123922  cycles elapsed
+           120160712  peak memory footprint
