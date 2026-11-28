@@ -1,6 +1,14 @@
 # Four-dimensional pure supersymmetric Yang–Mills
 
-## Current continuation: original-normalized negative-mass sources and uniform currents
+## Current continuation: complete current bounds and physical Ward certificate
+
+**The accepted Wilson score remains 1008/25 = 40.32; requested 40.33 is not established.** The [reviewed packet](research/cliff40_20261126/15/b08_local_current_control_20261128/README.md) proves volume-independent complete local-current source bounds at fixed positive coupling and every nonnegative mass, including zero. The explicit running density loss is (e pi^2 1995^3/4096)^11 (1+48 sqrt(3) log(N)/K_0)^33. The signed-negative interval, all mixed raw tags and every physical rescaling remain explicit.
+
+A new four-time inequality bounds the unchanged physical Ward Wronskian throughout the original signed mass cap, with a separate version for all admitted periods. Together with the original Ward identity it gives a noncircular numerator-search certificate. The necessary positive actual-current shape and electric-response margins, and adequate complete conditioning on the independent tuning domain, remain unproved. The exact B08.2.2.2 conditioning criterion is distinct from the later root, residual and trajectory conclusions assigned to B08.3-B08.5.
+
+**Verification:** 81 primary grouped exact checks (16+17+48), with separately attributed internal AI analytic reviews and successful distinct replays. [Verification manifest](research/cliff40_20261126/15/b08_local_current_control_20261128/verification_manifest.json) · [Unchanged gate audit](research/cliff40_20261126/15/b08_local_current_control_20261128/scope/gate_and_positivity_audit.md). No atomic gate is complete; all earlier evidence, criteria, route records and assessment bytes are preserved.
+
+## Previous continuation: original-normalized negative-mass sources and uniform currents
 
 **The accepted Wilson score remains 1008/25 = 40.32; requested 40.35 is not established.** The [reviewed packet](research/cliff40_20261126/15/b08_integrated_kinetic_20261128/README.md) proves new complete-source and kinetic bounds with the original signed physical normalization.
 
