@@ -1,0 +1,26 @@
+fullroot=$(pwd -P)
+export fullroot
+tmp_parent=$(mktemp)
+trap 'rm -f "$tmp_parent"' EXIT
+export childroot="$(cd ../c16_native_continuous_p2 && pwd -P)"
+cat ../c16_native_eightodd_loop/replay.txt > "$tmp_parent"
+sed -n "/^cp -R.*childroot.scope.*ifleft74-nonaxial$/,/^INNER$/{ /^INNER$/d; p; }" ../c16_native_continuous_p2/replay.txt >> "$tmp_parent"
+cat >> "$tmp_parent" <<'INNER'
+cp -R "$fullroot/scope" ifleft74-tilt-tensor
+python3 ifleft74-tilt-tensor/generator.py
+python3 ifleft74-tilt-tensor/rewrite.py
+clang++ -I . -std=c++17 -O3 -fno-fast-math -ffp-contract=off ifleft74-tilt-tensor/run.cpp -o "$tmp/direct-all"
+clang++ -I . -std=c++17 -O3 -fno-fast-math -ffp-contract=off ifleft74-tilt-tensor/continuum.cpp -o "$tmp/cont-all"
+for n in 125 131; do
+ f=native48_orbit_shell_sixth_4ax_input_$n.txt
+ for q in 0 1 2; do "$tmp/direct-all" "$f" ifleft74/t41.txt ifleft74-loop/raw$n.csv "$q" > ifleft74-tilt-tensor/raw$q-$n.csv; done
+ for q in 0 1; do "$tmp/cont-all" "$f" ifleft74/t41.txt ifleft74-loop/raw$n.csv "$q" > ifleft74-tilt-tensor/cont$q-$n.csv; done
+done
+(cd ifleft74-tilt-tensor && shasum -a 256 -c "$fullroot/scope/raw.sha256.txt")
+python3 ifleft74-tilt-tensor/verify.py >/dev/null
+python3 ifleft74-tilt-tensor/full_verify.py >/dev/null
+cmp ifleft74-tilt-tensor/verified.json "$fullroot/scope/verified.json"
+cmp ifleft74-tilt-tensor/continuum_verified.json "$fullroot/scope/continuum_verified.json"
+shasum -a 256 ifleft74-tilt-tensor/continuum_verified.json
+INNER
+(cd ../c16_native_eightodd_loop && bash -e "$tmp_parent")

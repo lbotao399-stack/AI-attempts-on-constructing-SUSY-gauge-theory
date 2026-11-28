@@ -1,0 +1,38 @@
+{
+  "transverse_minus_aligned_physical_outward": [
+    "0.088208574391",
+    "0.092816483471"
+  ],
+  "scope": "actual eight-odd cyclic restricted left C16; all unit source axes and all p2 relative angles at fixed original quartet radials; other 66 remain held; no wider closure",
+  "branches": {
+    "0": {
+      "all_source_directions_entire_half": true,
+      "finite_upper_outward": "-2.184377424110",
+      "physical_upper_outward": "-2.183227424110",
+      "all_raw_coefficient_overlaps": true,
+      "direct_fixture_crosschecks": true,
+      "offdiag_upper_outward": "0.000004044544"
+    },
+    "1": {
+      "all_source_directions_entire_half": true,
+      "finite_upper_outward": "-2.184377428962",
+      "physical_upper_outward": "-2.183227428962",
+      "all_raw_coefficient_overlaps": true,
+      "direct_fixture_crosschecks": true,
+      "offdiag_upper_outward": "0.000004044279"
+    }
+  },
+  "raw_coeff_order": 12,
+  "normalized_response_degree": 36,
+  "direct_xz_azimuth_controls": true,
+  "evidence": {
+    "ifleft74-tilt-tensor/coeff.inc": "891b43059ee3282903779d0a4a2705c544fbaaa2c1970ceac97c503a33e2b4e8",
+    "ifleft74-tilt-tensor/continuum.inc": "8e61f34827892ac82d1f887deecf300fbb3629c12f4a229c2ffe7788f51594f6",
+    "ifleft74-tilt-tensor/continuum.cpp": "923525d31e860568347a73858977d2fbb30969d2c6c53560206838ad8f42e214",
+    "ifleft74-tilt-tensor/cont0-125.csv": "827e814011a3cd1181b33c110fae8ff23b7a2ff21b6a6ec750c5e2a09ba378dd",
+    "ifleft74-tilt-tensor/cont1-125.csv": "02579e5a6bf983e9ee7f17d20557ab891b7521ccaad429ef5385d04f4ab2c06d",
+    "ifleft74-tilt-tensor/cont0-131.csv": "a549adbf9eaa1706d8d9af1ec020b5b94e740e154887ace3195d6d50265e09aa",
+    "ifleft74-tilt-tensor/cont1-131.csv": "2c0032434f94a141d192d37aa7c071d18885fe0793e5795f2a155448d7c347f4"
+  },
+  "aligned_transverse_gap_strict_every_p2": true
+}

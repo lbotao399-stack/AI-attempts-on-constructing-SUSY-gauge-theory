@@ -584,3 +584,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 13:00 CST C15 directed native full single-link quartic: [portable proof](c15_directed_native_link_quartic/README.md). Same positive Wilson-Pfaffian normalization, z=0 fixed nonflat exterior, exact proposal rebuilt, 41912 directed nodes, original quartic strictly negative including EN². No claim for z=log2/full law or score change.
 
 - 13:05 CST C15 original nonuniform observation z=log2 on same whole SU2 link: [canonical evidence](c15_zlog2_directed_link_quartic/README.md). Both original odd means and diagonal imbalance bounded explicitly; fixed exterior only, no grade change.
+
+- 13:10 CST C16 joint full source/p2 spheres: [continuum verified](c16_native_joint_full_angles/README.md). Native eight-odd fixed radial slice with fully released angles and strict whole-angle upper bound, no left/ambient claim or scoring change.
