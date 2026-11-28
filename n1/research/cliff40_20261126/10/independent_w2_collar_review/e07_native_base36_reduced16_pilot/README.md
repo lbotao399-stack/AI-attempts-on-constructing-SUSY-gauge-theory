@@ -1,0 +1,2 @@
+# E07: actual shared 36-port base and reduced 16-port pilot
+Twelve real N6 evaluations in matched original units, including two actual dominant-angle independent direct/DFT holdouts. Directed signed marked cofactor and positive Pf intervals all overlap the literal 60-port evaluator. One fixed q/s/w and two r axes only; not an integrated h node, no complement sign or throughput claim. See [derivation](native/FIFTH-BASE36-PILOT.md).

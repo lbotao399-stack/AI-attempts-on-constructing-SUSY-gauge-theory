@@ -1,0 +1,3 @@
+12f62385f9040ad487ccb7d09cfa896101bd48c4519015681df84e076d540bbd  FIFTH-BASE36-PILOT.md
+c84cd54bfcb2a53ebbf25e7898ab863b872d5c33bd6086d3087f518e75581cf3  fifth-base36-pilot.py
+2a066bbb1c4860fe14d8c28b7cefd219bb97c2781ab265fe4ff6915e0be46a08  fifth-base36-pilot.jsonl
