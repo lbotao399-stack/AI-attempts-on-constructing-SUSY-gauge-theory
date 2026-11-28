@@ -109,8 +109,9 @@ def post_revision_updates(ledger):
     anchor_fields = [name for name in ('accepted_proof_commit', 'accepted_revision_commit')
                      if name in revision]
     if not anchor_fields:
-        if ledger.get('map_version') == '1.4.0' and revision.get('review_status') == 'accepted':
-            raise ValueError('Post-revision assessment updates: accepted map 1.4.0 requires its revision anchor.')
+        if ledger.get('map_version') in {'1.4.0', '1.5.0'} and revision.get('review_status') == 'accepted':
+            raise ValueError('Post-revision assessment updates: accepted map ' + ledger['map_version']
+                             + ' requires its revision anchor.')
         return None  # Historical assessments retain their original schema.
     if len(anchor_fields) != 1:
         raise ValueError('Post-revision assessment updates: exactly one accepted anchor is required.')
@@ -175,7 +176,7 @@ def post_revision_updates(ledger):
         historical_atoms = update.get('completed_route_atoms', [])
         require(isinstance(historical_atoms, list), 'historical completed_route_atoms must be a list.')
         seen_atoms.update(historical_atom(atom) for atom in historical_atoms)
-    if anchor_fields[0] == 'accepted_revision_commit':
+    if anchor_fields[0] == 'accepted_revision_commit' or ledger['map_version'] == '1.5.0':
         baseline_atoms = revision.get('baseline_completed_route_atoms')
         require(isinstance(baseline_atoms, list), 'accounting revision needs the credited baseline atoms.')
         canonical_atoms = [historical_atom(atom) for atom in baseline_atoms]
@@ -183,6 +184,36 @@ def post_revision_updates(ledger):
         require(all(atom in atoms and atoms[atom][0] == 'complete' for atom in canonical_atoms),
                 'unknown or incomplete credited baseline atom.')
         seen_atoms.update(canonical_atoms)
+    if ledger['map_version'] == '1.5.0':
+        require(anchor_fields == ['accepted_proof_commit'], 'map 1.5.0 requires its new-proof anchor.')
+        require(anchor in evidence_commits, 'accepted proof commit has no pinned ledger evidence.')
+        anchor_accounting = deltas(history[anchor_index].get('accounting_only_point_deltas_rational'),
+                                   'accepted proof accounting')
+        require(anchor_accounting == deltas(revision.get('accounting_only_score_increment_rational'),
+                                            'revision accounting')
+                and all(value == 0 for value in anchor_accounting.values()),
+                'map 1.5.0 accepted proof anchor must have zero accounting-only increment.')
+        accepted_atoms = revision.get('accepted_proof_route_atoms')
+        require(isinstance(accepted_atoms, list), 'map 1.5.0 needs accepted proof atoms.')
+        accepted_atoms = [historical_atom(atom) for atom in accepted_atoms]
+        require(len(accepted_atoms) == len(set(accepted_atoms)), 'duplicate accepted proof atom.')
+        require(accepted_atoms == [historical_atom(atom) for atom in
+                                  history[anchor_index].get('completed_route_atoms', [])],
+                'accepted proof atoms disagree with the anchored update.')
+        require(not set(accepted_atoms).intersection(canonical_atoms),
+                'accepted proof repeats a credited baseline atom.')
+        baseline_credit = {route: Fraction(0) for route in routes}
+        proof_credit = dict(baseline_credit)
+        for atom in canonical_atoms:
+            baseline_credit[atom.split(':', 1)[0]] += atoms[atom][1]
+        for atom in accepted_atoms:
+            require(atom in atoms and atoms[atom][0] == 'complete',
+                    'unknown or incomplete accepted proof atom.')
+            proof_credit[atom.split(':', 1)[0]] += atoms[atom][1]
+        require(baseline_credit == deltas(revision.get('no_new_proof_route_scores_rational'), 'baseline credit'),
+                'credited baseline atoms disagree with the exact old-evidence baseline.')
+        require(proof_credit == deltas(revision.get('new_mathematical_score_increment_rational'), 'new proof credit'),
+                'accepted proof atoms disagree with the exact new-proof increment.')
     compact = []
     required = ('commit', 'previous_assessment', 'change_type', 'route_point_deltas_rational',
                 'accounting_only_point_deltas_rational', 'completed_route_atoms')
@@ -315,8 +346,8 @@ def validate(ledger):
             return
         if schema != 2:
             errors.append(f'{owner}: nested credit requires schema 2.')
-        if '.' in owner and ledger['map_version'] not in {'1.2.0', '1.3.0', '1.4.0'}:
-            errors.append(f'{owner}: recursively refined parts require map 1.2.0 through 1.4.0.')
+        if '.' in owner and ledger['map_version'] not in {'1.2.0', '1.3.0', '1.4.0', '1.5.0'}:
+            errors.append(f'{owner}: recursively refined parts require map 1.2.0 through 1.5.0.')
         divisor = parent.get('credit_divisor')
         valid_divisor = type(divisor) is int and divisor > 0
         if not valid_divisor:
@@ -414,8 +445,9 @@ def validate(ledger):
     if schema == 2:
         revision = ledger.get('scoring_revision', {})
         if (revision.get('from_map_version'), ledger['map_version']) not in {
-                ('1.0.0', '1.1.0'), ('1.1.0', '1.2.0'), ('1.2.0', '1.3.0'), ('1.3.0', '1.4.0')}:
-            errors.append('Schema 2 supports the declared map 1.1.0 through 1.4.0 refinements.')
+                ('1.0.0', '1.1.0'), ('1.1.0', '1.2.0'), ('1.2.0', '1.3.0'), ('1.3.0', '1.4.0'),
+                ('1.4.0', '1.5.0')}:
+            errors.append('Schema 2 supports the declared map 1.1.0 through 1.5.0 refinements.')
         if revision.get('to_map_version') != ledger['map_version']:
             errors.append('The scoring revision must name the current target map.')
         if revision.get('review_status') not in {'pending', 'accepted'}:
@@ -427,10 +459,13 @@ def validate(ledger):
             errors.append('An accepted scoring revision needs a pinned distinct scope review.')
         if not revision.get('accounting_change_reason', '').strip():
             errors.append('The revision must distinguish revised accounting from new science.')
-        if ledger['map_version'] == '1.4.0':
-            if revision.get('review_status') == 'accepted' and (
+        if ledger['map_version'] in {'1.4.0', '1.5.0'}:
+            if ledger['map_version'] == '1.4.0' and revision.get('review_status') == 'accepted' and (
                     'accepted_revision_commit' not in revision or 'accepted_proof_commit' in revision):
                 errors.append('Accepted map 1.4.0 requires exactly its accounting-revision anchor.')
+            if ledger['map_version'] == '1.5.0' and revision.get('review_status') == 'accepted' and (
+                    'accepted_proof_commit' not in revision or 'accepted_revision_commit' in revision):
+                errors.append('Accepted map 1.5.0 requires exactly its new-proof anchor.')
             try:
                 for route in routes:
                     def value(record):
@@ -440,9 +475,11 @@ def validate(ledger):
                     baseline = value(revision['no_new_proof_route_scores_rational'][route])
                     declared = value(revision['revised_accounting_baseline_rational'][route])
                     if prior + accounting != baseline or declared != baseline:
-                        errors.append('Map 1.4.0 accounting-only baseline disagrees with ' + route + '.')
+                        errors.append('Map ' + ledger['map_version'] + ' accounting-only baseline disagrees with ' + route + '.')
+                    if ledger['map_version'] == '1.5.0' and accounting != 0:
+                        errors.append('Map 1.5.0 supplier subdivision cannot award accounting-only credit.')
             except (KeyError, TypeError, ValueError, ZeroDivisionError):
-                errors.append('Map 1.4.0 needs valid exact prior, accounting and baseline records.')
+                errors.append('Map ' + ledger['map_version'] + ' needs valid exact prior, accounting and baseline records.')
         if not errors:
             try:
                 updates = post_revision_updates(ledger)
@@ -575,7 +612,7 @@ def assess(ledger):
         updates = post_revision_updates(ledger)
         if updates is not None:
             result['assessment_updates'] = updates
-        if ledger['map_version'] in {'1.2.0', '1.3.0', '1.4.0'}:
+        if ledger['map_version'] in {'1.2.0', '1.3.0', '1.4.0', '1.5.0'}:
             for m in ledger['milestones']:
                 if 'credit_parts' not in m:
                     continue
@@ -681,6 +718,10 @@ def render_catalog(ledger, result):
             out[-2] = ('[Original map 1.0.0 assessment](history/map_1_0_0/assessment.json) · '
                        '[Previous map 1.3.0 assessment](history/map_1_3_0/assessment.json) · '
                        '[Physical-tuning refinement and scope](B08_refinement_1_4.md)')
+        elif ledger['map_version'] == '1.5.0':
+            out[-2] = ('[Original map 1.0.0 assessment](history/map_1_0_0/assessment.json) · '
+                       '[Previous map 1.4.0 assessment](history/map_1_4_0/assessment.json) · '
+                       '[Complete-current supplier refinement and scope](B08_refinement_1_5.md)')
     for group in ledger['categories']:
         out += [f'## {group["id"]}', '', f'**{group["title"]} — {group["weight"]} points.**', '', group['purpose'], '']
         for m in [m for m in ledger['milestones'] if m['category'] == group['id']]:
@@ -875,6 +916,31 @@ def render_readme(ledger, result):
                 '[Frozen map 1.3.0](history/map_1_3_0/assessment.json) · '
                 '[B08.3 refinement and evidence](B08_refinement_1_4.md)', '',
             ]
+        elif ledger['map_version'] == '1.5.0':
+            tuning = next(part for part in b08['credit_parts'] if part['id'] == 'B08.3')
+            banner = [
+                '**B08.3 complete-current supplier refinement; assessment state: ' + result['assessment_state'] + '.**', '',
+                ledger['scoring_revision']['accounting_change_reason'], '',
+                f'The {result["milestone_count"]} stable milestones contain {result["atomic_gate_count"]} atomic gates. '
+                'B08.3 retains its original one-fifth total and every physical tuning requirement. '
+                'Its six leaf weights are 1/100, 1/100, 4/100, 4/100, 8/100 and 2/100. '
+                'The first two completed obligations retain their prior credit. The final two hundredths '
+                'form one shared complete-current normalization and local-transport supplier. '
+                'Actual signs and the full admissibility or controlled-residual remainder remain separate. '
+                'An alternative complete original tuning proof discharges every child. '
+                f'Original B08 is {b08["routes"]["wilson_majorana"]["status"]}; '
+                f'B08.3 is {tuning["routes"]["wilson_majorana"]["status"]}. '
+                'Complete Wilson atoms: ' + (', '.join(complete_parts) or 'none') + '.', '',
+                f'The exact Wilson total is {wilson.numerator}/{wilson.denominator} = {exact_decimal(wilson)}. '
+                f'Native totals are {exact_decimal(result["route_scores"]["native_original"])} and '
+                f'{exact_decimal(result["route_scores"]["native_corners"])}. '
+                'The frozen map-1.4.0 total and this revision\'s old-evidence baseline both remain '
+                '2021/50 = 40.42. Subdivision alone adds zero. Only the separately reviewed new supplier '
+                'can add its whole 1/50, producing 1011/25 = 40.44. The requested 40.50 requires '
+                'additional proved original obligations; the general-theta family remains unassessed.', '',
+                '[Frozen map 1.4.0](history/map_1_4_0/assessment.json) · '
+                '[Complete-current supplier and evidence](B08_refinement_1_5.md)', '',
+            ]
         if 'assessment_updates' in result:
             revision = result['scoring_revision']
             banner += ['**Post-refinement proof accounting under the unchanged map:**', '',
@@ -900,6 +966,43 @@ def render_readme(ledger, result):
     return '\n'.join(out)
 
 
+def render_current_supplier_refinement(ledger):
+    parent = next(part for milestone in ledger['milestones'] if milestone['id'] == 'B08'
+                  for part in milestone['credit_parts'] if part['id'] == 'B08.3')
+    supplier = next(part for part in parent['credit_parts'] if part['id'] == 'B08.3.6')
+    sources = {source['id']: source for source in ledger['evidence']}
+    out = ['# Map 1.5.0: one shared complete-current supplier', '',
+           'Generated from the exact [ledger](ledger.json). Revision review status: **'
+           + ledger['scoring_revision']['review_status'] + '**. The earlier complete map and assessments '
+           'remain in [map 1.4.0](history/map_1_4_0/README.md).', '',
+           ledger['scoring_revision']['accounting_change_reason'], '',
+           '## Preserved parent acceptance', '']
+    out += [str(index) + '. ' + clause for index, clause in enumerate(parent['acceptance'], 1)]
+    out += ['', '**Original Wilson route:**', ''] + [
+        '- ' + clause for clause in parent['route_acceptance']['wilson_majorana']]
+    out += ['', '**Unchanged parent scope:** ' + parent['scope_boundary'], '',
+            '**Common construction witness:** ' + parent['common_witness_rule'], '',
+            '**Complete conjunction:** ' + parent['credit_conjunction'], '',
+            '## Exact budget', '', '| Child | Weight | Wilson status |', '|---|---:|---|']
+    out += ['| {} | {}/100 | {} |'.format(child['id'], child['credit_units'],
+                                         child['routes']['wilson_majorana']['status'])
+            for child in parent['credit_parts']]
+    out += ['', 'The weights sum to 20/100 = 1/5. Previously complete leaves retain 1/100 each. '
+            'The 8/100 admissibility or controlled-residual remainder and all its physical quantifiers remain. '
+            'The new supplier receives no native intermediate credit; a complete original route proof '
+            'discharges the whole conjunction.', '', '## Complete B08.3.6 criterion', '']
+    out += [str(index) + '. ' + clause for index, clause in enumerate(supplier['acceptance'], 1)]
+    out += ['', '**Scope boundary:** ' + supplier['scope_boundary'], '', '## Immutable application evidence', '']
+    refs = supplier['routes']['wilson_majorana']['closure_evidence']
+    out += (['- ' + evidence_text(ref, sources) for ref in refs] if refs else
+            ['Actual immutable closure evidence has not yet been bound; this prepared candidate awards no supplier credit.'])
+    out += ['', '## Separate revision review', '']
+    refs = ledger['scoring_revision']['review_evidence']
+    out += (['- ' + evidence_text(ref, sources) for ref in refs] if refs else
+            ['The distinct review pins remain pending.'])
+    return '\n'.join(out) + '\n'
+
+
 def products(ledger):
     result = assess(ledger)
     sources = {s['id']: s for s in ledger['evidence']}
@@ -915,12 +1018,15 @@ def products(ledger):
             obstruction_lines += ['Evidence:', ''] + ['- ' + evidence_text(ref, sources) for ref in guard['evidence']] + ['']
         else:
             obstruction_lines += ['This is an acceptance-condition restriction; it receives no proof credit.', '']
-    return {
+    output = {
         'README.md': render_readme(ledger, result),
         'catalog.md': render_catalog(ledger, result),
         'assessment.json': exact_json(result, indent=2) + '\n',
         'obstructions.md': '\n'.join(obstruction_lines),
     }
+    if ledger['map_version'] == '1.5.0':
+        output['B08_refinement_1_5.md'] = render_current_supplier_refinement(ledger)
+    return output
 
 
 def main():

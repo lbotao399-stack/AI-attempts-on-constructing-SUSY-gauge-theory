@@ -43,3 +43,5 @@ jobs:
         run: python3 -I -B n1/milestones/manage.py check
       - name: Check tuning refinement and preserved historical assessments
         run: python3 -I -B n1/milestones/test_tuning_refinement_scoring.py
+      - name: Check complete-current supplier accounting and replay rejection
+        run: python3 -I -B n1/milestones/test_current_supplier_scoring.py

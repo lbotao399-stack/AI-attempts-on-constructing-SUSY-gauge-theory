@@ -274,3 +274,37 @@ has 85 atomic gates in the same 75 milestones and 100-point total. All
 previous credit and native totals25/26 remain. The revision stays pending
 until distinct scientific and implementation reviews, actual immutable
 publication and the standard preservation/regeneration checks are complete.
+
+## 11. Map 1.5.0: one complete-current supplier with unchanged physical tuning
+
+The full original B08.3 one-fifth criterion, common construction witness,
+all actual-sign and admissibility quantifiers, and all alternative complete
+physical tuning proofs remain. The absolute hundredth-point leaf units are
+`1,1,4,4,8,2`. One hundredth from each unfinished sign budget funds the
+single B08.3.6 supplier. Both previously completed hundredths keep their
+credit; the complete admissibility or controlled-residual remainder stays
+`8/100`. The six leaves sum exactly to `1/5`, with no parent bonus.
+
+The supplier combines the actual complete-current normalization theorem,
+its full physical short-source lower anchor and fractional smoothing,
+spatial-volume cancellation, and both specified vanishing local moments.
+Its complete criterion and current evidence are generated in
+[B08_refinement_1_5.md](B08_refinement_1_5.md). These linked components
+receive one award together. They do not prove the full mixed Ward source,
+actual numerator signs, common-zero exclusion or tuned masses.
+
+The entire previous map1.4 milestone tree, including its accepted revision
+and assessment history, is frozen in `history/map_1_4_0/`. Its exact score
+and the map1.5 old-evidence baseline are both `2021/50=40.42`; accounting
+increment is zero. Only a separately reviewed new complete supplier proof
+adds `1/50`, giving `1011/25=40.44`. The requested40.50 is not established
+by this refinement. Native totals25/26 remain; the broader theta family
+receives no transferred assessment.
+
+An accepted map1.5 requires one genuine new-proof anchor, its exact newly
+completed atomic identifier, and a complete credited baseline. Both the
+anchor and every later update have zero accounting-only increment. The
+validators reject replay of either the new supplier or any baseline atom.
+Application requires actual published proof, analytic/scope, criterion and
+distinct implementation review evidence. Coordination is refreshed only
+after a later actual commit contains the exact generated assessment bytes.

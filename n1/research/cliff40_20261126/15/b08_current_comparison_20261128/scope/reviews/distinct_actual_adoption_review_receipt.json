@@ -1,0 +1,22 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/temporal_mass",
+  "human_operator": "Li Botao",
+  "scope": "Distinct actual-pin ledger application review; coordination binding remains pending",
+  "files": [
+    {
+      "path": "distinct_actual_adoption_review.md",
+      "sha256": "b092e00ec39a3a764376bf5219758ab5a602a1c5b5781d9c50089572349f162d",
+      "git_blob": "279553ebebaf27709bc52693cf9570acd332885e"
+    },
+    {
+      "path": "actual_adoption_preservation_receipt.json",
+      "sha256": "baa2a0e21942c645315c9cfa434bd81d9a5c9a78a4d26fc570c0a46d7fddf8f9",
+      "git_blob": "e532a9e2bc2281dfc24eaac2847a1bd1cffae2a0"
+    },
+    {
+      "path": "verify_actual_adoption_preservation.py",
+      "sha256": "f163aaf5cf3f5a8004ba002949483965682be12d7d604cb65f9717f4634d9643",
+      "git_blob": "f2a1f6522fdc7bdbeae7c2cf54692332ba48b3d3"
+    }
+  ]
+}

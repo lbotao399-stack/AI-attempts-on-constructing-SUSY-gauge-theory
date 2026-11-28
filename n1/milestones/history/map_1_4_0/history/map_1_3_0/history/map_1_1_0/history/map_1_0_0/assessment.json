@@ -1,0 +1,109 @@
+{
+  "map_version": "1.0.0",
+  "assessment_date": "2026-11-24",
+  "milestone_count": 75,
+  "total_points": 100,
+  "route_scores": {
+    "native_original": 25,
+    "native_corners": 26,
+    "wilson_majorana": 40
+  },
+  "main_only_route_scores": {
+    "native_original": 20,
+    "native_corners": 21,
+    "wilson_majorana": 0
+  },
+  "headline_score": 40,
+  "main_only_headline_score": 21,
+  "cross_route_coverage": 40,
+  "main_only_cross_route_coverage": 21,
+  "categories": [
+    {
+      "id": "A",
+      "title": "Complete finite-regulator definition",
+      "count": 9,
+      "budget": 10,
+      "scores": {
+        "native_original": 10,
+        "native_corners": 10,
+        "wilson_majorana": 10
+      }
+    },
+    {
+      "id": "B",
+      "title": "Regulator and physical source interface",
+      "count": 10,
+      "budget": 10,
+      "scores": {
+        "native_original": 1,
+        "native_corners": 1,
+        "wilson_majorana": 8
+      }
+    },
+    {
+      "id": "C",
+      "title": "Uniform ultraviolet construction",
+      "count": 18,
+      "budget": 25,
+      "scores": {
+        "native_original": 9,
+        "native_corners": 9,
+        "wilson_majorana": 16
+      }
+    },
+    {
+      "id": "D",
+      "title": "Interacting continuum quantum theory",
+      "count": 12,
+      "budget": 20,
+      "scores": {
+        "native_original": 0,
+        "native_corners": 0,
+        "wilson_majorana": 0
+      }
+    },
+    {
+      "id": "E",
+      "title": "Renormalized supersymmetry currents and contacts",
+      "count": 16,
+      "budget": 20,
+      "scores": {
+        "native_original": 5,
+        "native_corners": 6,
+        "wilson_majorana": 6
+      }
+    },
+    {
+      "id": "F",
+      "title": "Supercharges, algebra, and vacuum",
+      "count": 10,
+      "budget": 15,
+      "scores": {
+        "native_original": 0,
+        "native_corners": 0,
+        "wilson_majorana": 0
+      }
+    }
+  ],
+  "status_counts": {
+    "native_original": {
+      "blocked": 0,
+      "complete": 24,
+      "open": 30,
+      "partial": 21
+    },
+    "native_corners": {
+      "blocked": 0,
+      "complete": 25,
+      "open": 33,
+      "partial": 17
+    },
+    "wilson_majorana": {
+      "blocked": 0,
+      "complete": 36,
+      "open": 31,
+      "partial": 8
+    }
+  },
+  "scope": "Proof-obligation accounting under this map; no probability, duration, or fraction of known proof length is inferred."
+}

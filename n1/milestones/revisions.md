@@ -407,3 +407,31 @@ compatible trajectory and general-theta assessment remain unproved.
 - **Review status:**pending scientific criterion/evidence review and
   separate implementation/accounting review. This entry is a draft and
   does not authorize a canonical status change.
+
+## 2026-11-28 — map 1.5.0 complete-current supplier
+
+The separately reviewed proposal subdivides only the previously unfinished
+B08.3 supplier budget: units `1,1,5,5,8` become `1,1,4,4,8,2`, all with
+absolute divisor100. The new B08.3.6 combines actual complete-current
+normalization and both specified local-transport bounds as one theorem.
+Its full criterion, current application and review status are generated in
+[B08_refinement_1_5.md](B08_refinement_1_5.md).
+
+Every original parent acceptance, scope, route-specific physical clause,
+common-family condition and complete alternative-proof discharge remains.
+The full8/100 admissibility remainder and earlier1/100+1/100 credit are
+unchanged. Native explanatory sentences only change the count from five
+to six budget shares; they add no native intermediate award. No source
+normalization or physical law changes.
+
+All75 stable milestones and the100-point budget remain. The86 atomic gates
+are scored solely through complete leaf weights. Old evidence alone still
+gives25/26/40.42: subdivision contributes0. A newly proved, separately
+accepted complete B08.3.6 adds1/50 only on the Wilson route, giving40.44.
+The requested40.50, actual signs and physical mass tuning remain open.
+
+The complete former milestone tree and all prior histories are retained
+in [map1.4](history/map_1_4_0/README.md), with a full hash manifest. Current
+manager output preserves historical map rendering. The prior map1.4 tests
+retain their expectations and now read that explicit frozen fixture; new
+map1.5 controls cover preservation, rational sums and anchor/replay rejection.

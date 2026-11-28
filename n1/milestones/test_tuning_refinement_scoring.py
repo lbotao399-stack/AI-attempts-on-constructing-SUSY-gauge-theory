@@ -24,7 +24,7 @@ coordination = importlib.util.module_from_spec(CSPEC)
 CSPEC.loader.exec_module(coordination)
 
 
-def read(relative='ledger.json'):
+def read(relative='history/map_1_4_0/ledger.json'):
     return json.loads((HERE / relative).read_text(), parse_float=Fraction)
 
 
