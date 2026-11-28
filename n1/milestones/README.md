@@ -2,15 +2,25 @@
 
 **75 concrete milestones · 100 points · version 1.3.0 · assessed 2026-11-28.**
 
-**Versioned B08.2.2 refinement; assessment state: reviewed.**
+**Historical B08.2.2 refinement; current assessment state: reviewed.**
 
-Map 1.3.0 preserves the complete B08.2.2 tenth and all earlier scientific criteria. Old evidence under the new subdivision remains exactly Wilson 403/10=40.3, so accounting alone adds zero. The newly proved and separately reviewed quantitative absolute calibration completes only Wilson B08.2.2.1, adding 1/50 and giving 1008/25=40.32. The residual actual-domain leaf B08.2.2.2 stays partial. Original B08 stays open, and actual critical-domain adequacy, tuning, trajectory and renormalized source obligations remain unproved. Native 25/26 remain unchanged; the general-theta family is unassessed.
+Historical map-refinement record: Map 1.3.0 preserves the complete B08.2.2 tenth and all earlier scientific criteria. Old evidence under the new subdivision remains exactly Wilson 403/10=40.3, so accounting alone adds zero. The newly proved and separately reviewed quantitative absolute calibration completes only Wilson B08.2.2.1, adding 1/50 and giving 1008/25=40.32. The residual actual-domain leaf B08.2.2.2 stays partial. Original B08 stays open, and actual critical-domain adequacy, tuning, trajectory and renormalized source obligations remain unproved. Native 25/26 remain unchanged; the general-theta family is unassessed.
 
 The 75 stable milestone identifiers contain 81 atomic gates. Every prior B08 acceptance and route record remains. B08.2.2 keeps its one-tenth budget and full actual-domain conditioning statement. Its absolute-calibration leaf has weight 1/50; its remaining actual-domain leaf has weight 4/50. Only complete leaves earn credit, without a separate parent award. Original Wilson B08 is open. Complete Wilson atoms: B08.1, B08.2.1, B08.2.2.1, B08.2.2.2.
 
-The exact current Wilson total is 202/5 = 40.4. Native totals are 25 and 26. The prior map-1.2.0 assessment and revised-map old-evidence baseline both equal 403/10 = 40.3. The subdivision itself adds zero points. Any new 1/50 requires accepted absolute physical calibration, with actual proof and distinct review evidence. Actual critical-domain inclusion and sufficient conditioning there remain separate obligations. This historical assessment concerns theta zero; the general-theta family remains unassessed.
+The exact current Wilson total is 202/5 = 40.4. Native totals are 25 and 26. The prior map-1.2.0 assessment and revised-map old-evidence baseline both equal 403/10 = 40.3. The subdivision itself added zero points. The refinement separately recorded 1/50 for accepted absolute physical calibration. Its statement that the actual-domain leaf was partial records that historical assessment; current atomic statuses and subsequent proof increments are reported separately. The general-theta family remains unassessed.
 
 [Original map 1.0.0](history/map_1_0_0/assessment.json) · [Previous map 1.1.0](history/map_1_1_0/assessment.json) · [Previous map 1.2.0](history/map_1_2_0/assessment.json) · [Absolute-anchor refinement and evidence](B08_refinement_1_3.md)
+
+**Post-refinement proof accounting under the unchanged map:**
+
+| Route | Historical old-evidence baseline | Historical accepted proof | Later accepted proofs | Current score |
+|---|---:|---:|---:|---:|
+| Native original | 25 | 0 | 0 | 25 |
+| Native four-corner | 26 | 0 | 0 | 26 |
+| Wilson–Majorana | 403/10 | 1/50 | 2/25 | 40.4 |
+
+Only ledger updates strictly after the unique accepted refinement proof `5e00d7b396f2292603f10d290053175e56e2f2a2` appear in the assessment update list. Every later accounting-only increment is zero. The original refinement and full ledger history remain unchanged; completed parents receive no additional credit.
 
 [Full milestone catalog](catalog.md) · [Machine-readable ledger](ledger.json) · [How to work and revise the map](workflow.md) · [Scope audit](scope_audit.md) · [Known obstructions](obstructions.md) · [Revision history](revisions.md)
 

@@ -103,6 +103,109 @@ def rational_record(value):
     return {'numerator': value.numerator, 'denominator': value.denominator}
 
 
+def post_revision_updates(ledger):
+    """Copy only later proof updates; the accepted refinement is already counted."""
+    revision = ledger.get('scoring_revision', {})
+    if 'accepted_proof_commit' not in revision:
+        return None  # Historical assessments retain their original schema.
+
+    def require(condition, message):
+        if not condition:
+            raise ValueError('Post-revision assessment updates: ' + message)
+
+    def commit(value, where):
+        require(isinstance(value, str) and re.fullmatch(r'[0-9a-f]{40}', value),
+                where + ' must be a full lowercase commit SHA.')
+
+    routes = {route['id'] for route in ledger['routes']}
+    def deltas(value, where):
+        require(isinstance(value, dict) and set(value) == routes, where + ': routes disagree.')
+        result = {}
+        for route, record in value.items():
+            require(isinstance(record, dict) and set(record) == {'numerator', 'denominator'},
+                    where + ': expected exact rational records.')
+            require(type(record['numerator']) is int and record['numerator'] >= 0
+                    and type(record['denominator']) is int and record['denominator'] > 0,
+                    where + ': invalid rational numerator or denominator.')
+            result[route] = Fraction(record['numerator'], record['denominator'])
+            exact_decimal(result[route])
+        return result
+
+    anchor = revision['accepted_proof_commit']
+    commit(anchor, 'accepted_proof_commit')
+    history = ledger.get('assessment_updates')
+    require(isinstance(history, list), 'missing ledger update history.')
+    matches = [index for index, update in enumerate(history)
+               if isinstance(update, dict) and update.get('commit') == anchor]
+    require(len(matches) == 1, 'accepted proof must occur exactly once in the history.')
+    anchor_index = matches[0]
+    require(deltas(history[anchor_index].get('route_point_deltas_rational'), 'anchor deltas')
+            == deltas(revision.get('new_mathematical_score_increment_rational'), 'historical increment'),
+            'accepted proof delta disagrees with the historical refinement increment.')
+    atoms = {route + ':' + part['id']: (part['routes'][route]['status'], weight)
+             for milestone in ledger['milestones'] for part, weight in atomic_entries(milestone)
+             for route in routes}
+    evidence_commits = {source['commit'] for source in ledger['evidence']}
+    seen_commits = {update.get('commit') for update in history[:anchor_index + 1]}
+    def historical_atom(identifier):
+        # Map 1.2 used atom/route; later records use route:atom. Neither spelling
+        # may make an already credited gate eligible for a second award.
+        require(isinstance(identifier, str), 'invalid historical atomic identifier.')
+        modern = re.fullmatch(r'([a-z][a-z0-9_]*):([A-F][0-9]{2}(?:\.[1-9][0-9]*)*)', identifier)
+        legacy = re.fullmatch(r'([A-F][0-9]{2}(?:\.[1-9][0-9]*)*)/([a-z][a-z0-9_]*)', identifier)
+        require(bool(modern) != bool(legacy), 'invalid or ambiguous historical atomic identifier: ' + identifier)
+        route, atom = modern.groups() if modern else tuple(reversed(legacy.groups()))
+        require(route in routes, 'unknown historical atomic route: ' + route)
+        return route + ':' + atom
+    seen_atoms = set()
+    for update in history[:anchor_index + 1]:
+        historical_atoms = update.get('completed_route_atoms', [])
+        require(isinstance(historical_atoms, list), 'historical completed_route_atoms must be a list.')
+        seen_atoms.update(historical_atom(atom) for atom in historical_atoms)
+    compact = []
+    required = ('commit', 'previous_assessment', 'change_type', 'route_point_deltas_rational',
+                'accounting_only_point_deltas_rational', 'completed_route_atoms')
+    for update in history[anchor_index + 1:]:
+        require(isinstance(update, dict) and all(name in update for name in required),
+                'later update is missing provenance or exact accounting metadata.')
+        commit(update['commit'], 'update.commit')
+        commit(update['previous_assessment'], 'update.previous_assessment')
+        require(update['commit'] not in seen_commits, 'duplicate or previously counted proof commit.')
+        require(update['commit'] in evidence_commits, 'proof commit has no pinned ledger evidence.')
+        require(update['commit'] != update['previous_assessment'], 'proof and previous assessment must differ.')
+        seen_commits.add(update['commit'])
+        require(isinstance(update['change_type'], str) and update['change_type'].strip(),
+                'change_type must be nonempty text.')
+        point_deltas = deltas(update['route_point_deltas_rational'], 'proof deltas')
+        accounting = deltas(update['accounting_only_point_deltas_rational'], 'accounting deltas')
+        require(all(value == 0 for value in accounting.values()),
+                'unchanged-map accounting increments must be zero.')
+        completed = update['completed_route_atoms']
+        require(isinstance(completed, list) and all(isinstance(atom, str) for atom in completed),
+                'completed_route_atoms must be a list of route:atom identifiers.')
+        earned = {route: Fraction(0) for route in routes}
+        for atom in completed:
+            require(atom in atoms and atoms[atom][0] == 'complete', 'unknown or incomplete atomic gate: ' + atom)
+            require(atom not in seen_atoms, 'duplicate or previously counted atomic gate: ' + atom)
+            seen_atoms.add(atom)
+            earned[atom.split(':', 1)[0]] += atoms[atom][1]
+        require(earned == point_deltas, 'proof deltas disagree with the unchanged atomic weights.')
+        record = {name: update[name] for name in required}
+        if 'previous_current_pr_evidence' in update:
+            prior = update['previous_current_pr_evidence']
+            require(isinstance(prior, dict) and type(prior.get('pull_request')) is int
+                    and prior['pull_request'] > 0, 'invalid previous pull-request provenance.')
+            commit(prior.get('commit'), 'previous_current_pr_evidence.commit')
+            require(prior['commit'] != update['commit'], 'previous pull-request proof cannot be the new proof.')
+            if 'state_at_assessment' in prior:
+                require(prior['state_at_assessment'] in {'open', 'closed', 'merged'},
+                        'invalid previous pull-request state.')
+            record['previous_current_pr_evidence'] = dict(prior)
+        compact.append(record)
+    # Return independent records; assessment rendering must not mutate history.
+    return json.loads(exact_json(compact))
+
+
 def validate(ledger):
     errors = []
     routes = [r['id'] for r in ledger['routes']]
@@ -303,6 +406,22 @@ def validate(ledger):
             errors.append('An accepted scoring revision needs a pinned distinct scope review.')
         if not revision.get('accounting_change_reason', '').strip():
             errors.append('The revision must distinguish revised accounting from new science.')
+        if not errors:
+            try:
+                updates = post_revision_updates(ledger)
+                if updates is not None:
+                    for route in routes:
+                        def value(record):
+                            return Fraction(record['numerator'], record['denominator'])
+                        historical = value(revision['no_new_proof_route_scores_rational'][route]) + value(
+                            revision['new_mathematical_score_increment_rational'][route])
+                        later = sum((value(update['route_point_deltas_rational'][route])
+                                     for update in updates), Fraction(0))
+                        current = sum((route_credit(m, route, sources) for m in milestones), Fraction(0))
+                        if historical + later != current:
+                            errors.append('Historical refinement plus post-revision proof updates disagrees with ' + route + '.')
+            except (KeyError, TypeError, ValueError) as error:
+                errors.append(str(error))
 
     # Dependencies describe the declared proof architecture, so a cycle must
     # be resolved explicitly rather than hidden by a favorable point total.
@@ -416,6 +535,9 @@ def assess(ledger):
                 } for m in ledger['milestones'] if 'credit_parts' in m
             },
         })
+        updates = post_revision_updates(ledger)
+        if updates is not None:
+            result['assessment_updates'] = updates
         if ledger['map_version'] in {'1.2.0', '1.3.0'}:
             for m in ledger['milestones']:
                 if 'credit_parts' not in m:
@@ -505,7 +627,7 @@ def render_catalog(ledger, result):
                   'Partial, open and blocked atoms receive zero. A refined parent earns only the sum of its complete parts; '
                   'its unchanged original aggregate status does not add a second credit.')
         out += [f'**{result["atomic_gate_count"]} atomic gates within {result["milestone_count"]} stable milestone identifiers.**', '',
-                '**Assessment state:** ' + result['assessment_state'] + '. '
+                '**Assessment state:** ' + result['assessment_state'] + '. Historical map-refinement record: '
                 + ledger['scoring_revision']['accounting_change_reason'], '',
                 '[Original map 1.0.0 assessment](history/map_1_0_0/assessment.json) · '
                 '[B08 refinement and scope](B08_refinement_1_1.md)', '']
@@ -666,8 +788,8 @@ def render_readme(ledger, result):
             ]
         elif ledger['map_version'] == '1.3.0':
             banner = [
-                '**Versioned B08.2.2 refinement; assessment state: ' + result['assessment_state'] + '.**', '',
-                ledger['scoring_revision']['accounting_change_reason'], '',
+                '**Historical B08.2.2 refinement; current assessment state: ' + result['assessment_state'] + '.**', '',
+                'Historical map-refinement record: ' + ledger['scoring_revision']['accounting_change_reason'], '',
                 f'The {result["milestone_count"]} stable milestone identifiers contain '
                 f'{result["atomic_gate_count"]} atomic gates. Every prior B08 acceptance and route record remains. '
                 'B08.2.2 keeps its one-tenth budget and full actual-domain conditioning statement. '
@@ -679,15 +801,34 @@ def render_readme(ledger, result):
                 f'Native totals are {exact_decimal(result["route_scores"]["native_original"])} and '
                 f'{exact_decimal(result["route_scores"]["native_corners"])}. '
                 'The prior map-1.2.0 assessment and revised-map old-evidence baseline both equal 403/10 = 40.3. '
-                'The subdivision itself adds zero points. Any new 1/50 requires accepted absolute physical '
-                'calibration, with actual proof and distinct review evidence. '
-                'Actual critical-domain inclusion and sufficient conditioning there remain separate obligations. '
-                'This historical assessment concerns theta zero; the general-theta family remains unassessed.', '',
+                'The subdivision itself added zero points. The refinement separately recorded 1/50 for '
+                'accepted absolute physical calibration. Its statement that the actual-domain leaf was partial '
+                'records that historical assessment; current atomic statuses and subsequent proof increments '
+                'are reported separately. The general-theta family remains unassessed.', '',
                 '[Original map 1.0.0](history/map_1_0_0/assessment.json) · '
                 '[Previous map 1.1.0](history/map_1_1_0/assessment.json) · '
                 '[Previous map 1.2.0](history/map_1_2_0/assessment.json) · '
                 '[Absolute-anchor refinement and evidence](B08_refinement_1_3.md)', '',
             ]
+        if 'assessment_updates' in result:
+            revision = result['scoring_revision']
+            banner += ['**Post-refinement proof accounting under the unchanged map:**', '',
+                       '| Route | Historical old-evidence baseline | Historical accepted proof | Later accepted proofs | Current score |',
+                       '|---|---:|---:|---:|---:|']
+            for route in routes:
+                def value(record):
+                    return Fraction(record['numerator'], record['denominator'])
+                baseline = value(revision['no_new_proof_route_scores_rational'][route])
+                historical = value(revision['new_mathematical_score_increment_rational'][route])
+                later = sum((value(update['route_point_deltas_rational'][route])
+                             for update in result['assessment_updates']), Fraction(0))
+                banner.append('| {} | {} | {} | {} | {} |'.format(
+                    names[route], str(baseline), str(historical), str(later),
+                    exact_decimal(result['route_scores'][route])))
+            banner += ['', 'Only ledger updates strictly after the unique accepted refinement proof '
+                       f'`{revision["accepted_proof_commit"]}` appear in the assessment update list. '
+                       'Every later accounting-only increment is zero. The original refinement and full '
+                       'ledger history remain unchanged; completed parents receive no additional credit.', '']
         out[4:4] = banner
     return '\n'.join(out)
 

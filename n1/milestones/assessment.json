@@ -481,5 +481,242 @@
         }
       }
     }
-  }
+  },
+  "assessment_updates": [
+    {
+      "commit": "f8a66b7bac4860f046683220c4a23f2fb3bf5db2",
+      "previous_assessment": "30810e06fc34b9fec1fdde22d1fe6f96723cf292",
+      "change_type": "reviewed_bounded_numerator_conditioning_and_reflected_source_evidence",
+      "route_point_deltas_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        }
+      },
+      "accounting_only_point_deltas_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        }
+      },
+      "completed_route_atoms": [],
+      "previous_current_pr_evidence": {
+        "pull_request": 166,
+        "commit": "b488e320a1a0b61d99ebbba9f1a5845a1796a245"
+      }
+    },
+    {
+      "commit": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59",
+      "previous_assessment": "3c2b94788222790c91d29f72d5ddf5cd53e147ea",
+      "change_type": "reviewed_bounded_kinetic_source_and_gauge_covariant_theta_evidence",
+      "route_point_deltas_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        }
+      },
+      "accounting_only_point_deltas_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        }
+      },
+      "completed_route_atoms": [],
+      "previous_current_pr_evidence": {
+        "pull_request": 166,
+        "commit": "f8a66b7bac4860f046683220c4a23f2fb3bf5db2",
+        "state_at_assessment": "open"
+      }
+    },
+    {
+      "commit": "f40e1a042583e055d7984f66e99c9099a55288df",
+      "previous_assessment": "2ff35ee69e7c133c65a9efdfd465145e667ff2aa",
+      "change_type": "reviewed_complete_kinetic_normalization_and_physical_current_evidence",
+      "route_point_deltas_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        }
+      },
+      "accounting_only_point_deltas_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        }
+      },
+      "completed_route_atoms": [],
+      "previous_current_pr_evidence": {
+        "pull_request": 166,
+        "commit": "7861bf9c3efaf31afcb26b9bf53aa888809d4e59",
+        "state_at_assessment": "open"
+      }
+    },
+    {
+      "commit": "deedd063a2ae0dec8ce26feb6a41ccf8dbd15fe8",
+      "previous_assessment": "c8445b5a2f305f4a6599b312748db00fc878ce47",
+      "change_type": "reviewed_original_normalized_negative_mass_sources_and_uniform_current_evidence",
+      "route_point_deltas_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        }
+      },
+      "accounting_only_point_deltas_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        }
+      },
+      "completed_route_atoms": [],
+      "previous_current_pr_evidence": {
+        "pull_request": 166,
+        "commit": "f40e1a042583e055d7984f66e99c9099a55288df",
+        "state_at_assessment": "open"
+      }
+    },
+    {
+      "commit": "837487a109e779799e03f60e992942a257049473",
+      "previous_assessment": "201720ebb3bd51c92b7aa53740ef96082a27a7e5",
+      "change_type": "reviewed_complete_current_and_four_time_conditioning_evidence",
+      "route_point_deltas_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        }
+      },
+      "accounting_only_point_deltas_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        }
+      },
+      "completed_route_atoms": [],
+      "previous_current_pr_evidence": {
+        "pull_request": 166,
+        "commit": "deedd063a2ae0dec8ce26feb6a41ccf8dbd15fe8",
+        "state_at_assessment": "open"
+      }
+    },
+    {
+      "commit": "adc1a824abc067c719c812d7ccc8070c79e58d0a",
+      "previous_assessment": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+      "change_type": "reviewed_complete_original_physical_conditioning",
+      "route_point_deltas_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 2,
+          "denominator": 25
+        }
+      },
+      "accounting_only_point_deltas_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        }
+      },
+      "completed_route_atoms": [
+        "wilson_majorana:B08.2.2.2"
+      ],
+      "previous_current_pr_evidence": {
+        "pull_request": 166,
+        "commit": "837487a109e779799e03f60e992942a257049473",
+        "state_at_assessment": "open"
+      }
+    }
+  ]
 }

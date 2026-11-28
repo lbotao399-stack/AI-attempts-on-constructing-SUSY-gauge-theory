@@ -10,7 +10,7 @@ Each atomic gate receives its whole weight only on routes marked complete. Parti
 
 **81 atomic gates within 75 stable milestone identifiers.**
 
-**Assessment state:** reviewed. Map 1.3.0 preserves the complete B08.2.2 tenth and all earlier scientific criteria. Old evidence under the new subdivision remains exactly Wilson 403/10=40.3, so accounting alone adds zero. The newly proved and separately reviewed quantitative absolute calibration completes only Wilson B08.2.2.1, adding 1/50 and giving 1008/25=40.32. The residual actual-domain leaf B08.2.2.2 stays partial. Original B08 stays open, and actual critical-domain adequacy, tuning, trajectory and renormalized source obligations remain unproved. Native 25/26 remain unchanged; the general-theta family is unassessed.
+**Assessment state:** reviewed. Historical map-refinement record: Map 1.3.0 preserves the complete B08.2.2 tenth and all earlier scientific criteria. Old evidence under the new subdivision remains exactly Wilson 403/10=40.3, so accounting alone adds zero. The newly proved and separately reviewed quantitative absolute calibration completes only Wilson B08.2.2.1, adding 1/50 and giving 1008/25=40.32. The residual actual-domain leaf B08.2.2.2 stays partial. Original B08 stays open, and actual critical-domain adequacy, tuning, trajectory and renormalized source obligations remain unproved. Native 25/26 remain unchanged; the general-theta family is unassessed.
 
 [Original map 1.0.0 assessment](history/map_1_0_0/assessment.json) · [Previous map 1.1.0 assessment](history/map_1_1_0/assessment.json) · [Previous map 1.2.0 assessment](history/map_1_2_0/assessment.json) · [Absolute-anchor refinement and scope](B08_refinement_1_3.md)
 
