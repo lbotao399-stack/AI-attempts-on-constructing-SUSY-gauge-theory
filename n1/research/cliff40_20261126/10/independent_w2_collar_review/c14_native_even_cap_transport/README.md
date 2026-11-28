@@ -1,0 +1,2 @@
+# C14: exact first-tangent cancellation for the original even cofactor
+All 3887 original varying cap axes are Haar-centered after keeping the full physical Pfaffian, Wilson and repair marker in the object differentiated; this removes geometric first-order error, not the physical second derivatives. The exact native telescope specifies the same-law per-axis second-derivative receiver. For the illustrative previous target, its weighted norm sum would have to be below 15.735. The required Hessians and total even cofactor sign have not been certified.

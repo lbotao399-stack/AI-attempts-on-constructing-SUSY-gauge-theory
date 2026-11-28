@@ -1,0 +1,44 @@
+{
+  "scope": "conditional central cap cancellation; no signed measurement",
+  "native_geometry_sha256": "197c46403b3e56a70dbb80d1cb801b4afd99916620c3eebc1e379185bafcfed0",
+  "r_even_receipt_sha256": "9d116a41dd78621f6088a8f03467d04ef33dbc0084928e6207781aeb7bca40f5",
+  "central_cap_count": 3887,
+  "b_c_e_tau": [
+    [
+      [
+        5,
+        0,
+        0,
+        0
+      ],
+      3
+    ],
+    [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      3
+    ],
+    [
+      [
+        5,
+        0,
+        0,
+        1
+      ],
+      0
+    ]
+  ],
+  "Etheta2_upper": "4/6666666666666666665",
+  "cap_half_moment": 3e-19,
+  "budget_example": 4.72028743678e-18,
+  "sum_directional_second_norm_required": 15.734291455933333,
+  "mean_directional_second_norm_required": 0.004047926795969471,
+  "unknown": [
+    "directed even cofactor at all mass/physical w",
+    "weighted native second derivative sum below example threshold"
+  ]
+}

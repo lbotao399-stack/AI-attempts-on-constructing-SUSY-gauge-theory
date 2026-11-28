@@ -804,3 +804,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C16 original exterior portal obstruction and exact four-slot raw moment interface for the disconnected island union. See [packet](./c16_island_exterior_custody/README.md).
 
 - E07 exact joint 45-node rank/null obstruction for the dominant spatial moment; no actual mark discrepancy claimed. See [packet](./e07_native_spatial45_null/README.md).
+
+- C14 exact central-cap first-tangent cancellation, with actual second-order receiver still open. See [packet](./c14_native_even_cap_transport/README.md).

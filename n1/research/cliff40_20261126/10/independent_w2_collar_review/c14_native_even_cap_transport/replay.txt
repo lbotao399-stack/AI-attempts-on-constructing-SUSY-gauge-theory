@@ -1,0 +1,1 @@
+Restore the selected-union native replay tree plus the later c14_native_paired_even_cofactor/native overlay. Overlay this packet's native files. Preserve target filenames, run python3 -I -B -W error e07_kl_wide_x_even_cap_transport.py and compare its rewritten JSON and printed output against frozen receipts. Independently reproduced byte-for-byte.
