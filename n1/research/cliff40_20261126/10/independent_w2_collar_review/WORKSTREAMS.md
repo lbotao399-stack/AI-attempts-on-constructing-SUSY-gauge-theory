@@ -568,3 +568,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 12:30 CST C16 actual five-odd h5 bridge: [evidence](c16_native_fiveodd_h5_bridge/README.md), isolated 4 banks and exact Gaunt support 35/147; pin reversal crosses zero for odd source, unresolved mixed derivative, 69 other left odds still pinned. No rubric change.
 
 - 12:30 CST C14 mass-even bound: [proof and replay](c14_mass_even_2e8_six_fibers/README.md). Symmetric mean stays strict through 2e-8; individual signed slopes not bounded enough; no acceptance or rubric change.
+
+- 12:40 CST C16 real adjacent eight-odd loop: [evidence](c16_native_eightodd_loop/README.md), both checked orientations strictly negative, detached comparison discernible; 66 fields still pinned, no grade change.

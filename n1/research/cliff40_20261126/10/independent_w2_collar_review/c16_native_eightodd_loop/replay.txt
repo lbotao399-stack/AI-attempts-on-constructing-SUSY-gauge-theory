@@ -1,0 +1,37 @@
+repo_root=$(pwd -P)
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+base=../c16_native_fiveodd_h5_bridge
+cp "$base/replay.txt" "$tmp"
+cp -R "$base/evidence" "$tmp"
+cd "$tmp/evidence"
+python3 - "$repo_root" <<'PY'
+from pathlib import Path
+import base64,gzip,hashlib,sys
+p=Path(sys.argv[1]).parent/'native-six-screw-and-interface82/c16/hypergraph.gz.b64.txt'
+b=gzip.decompress(base64.b64decode(p.read_bytes()))
+assert hashlib.sha256(b).hexdigest()=='4b28c81ba5a29fa4000586616e5dd3e6323c62e27bf4d6fa856016739e4c2488'
+Path('native48_orbit_shell_hypergraph.json').write_bytes(b)
+PY
+cp Patch.lean.txt Patch.lean
+cp Block.lean.txt Block.lean
+for n in 125 131; do
+ for f in raw gaunt; do cp ifleft74-bridge/$f$n.csv.txt ifleft74-bridge/$f$n.csv; done
+done
+cp -R "$repo_root/loop" ifleft74-loop
+python3 ifleft74-loop/geometry.py >/dev/null
+cmp ifleft74-loop/geometry.json "$repo_root/loop/geometry.json"
+clang++ -I . -std=c++17 -O3 -fno-fast-math -ffp-contract=off ifleft74-loop/radial.cpp -framework Accelerate -o "$tmp/radial"
+clang++ -I . -std=c++17 -O3 -fno-fast-math -ffp-contract=off ifleft74-loop/join.cpp -o "$tmp/join"
+export VECLIB_MAXIMUM_THREADS=1
+for n in 125 131; do
+ f=native48_orbit_shell_sixth_4ax_input_$n.txt
+ "$tmp/radial" "$f" > ifleft74-loop/raw$n.csv
+ for key in 0 1; do "$tmp/join" "$f" ifleft74/t41.txt ifleft74-loop/raw$n.csv "$key" > ifleft74-loop/join$key-$n.csv; done
+done
+(cd ifleft74-loop && shasum -a 256 -c "$repo_root/loop/raw_replay.sha256.txt")
+python3 ifleft74-loop/verify.py >/dev/null
+python3 ifleft74-loop/join_verify.py >/dev/null
+cmp ifleft74-loop/verified.json "$repo_root/loop/verified.json"
+cmp ifleft74-loop/joined.json "$repo_root/loop/joined.json"
+shasum -a 256 ifleft74-loop/{verified,joined}.json

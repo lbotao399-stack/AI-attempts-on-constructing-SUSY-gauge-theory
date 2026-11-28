@@ -1,0 +1,93 @@
+{
+  "scope": "original left 8 odds and all true source marks, aligned source and p1/p2 collinear, 66 left frozen, no full left",
+  "loops": [
+    "parallel",
+    "reverse"
+  ],
+  "values": {
+    "parallel": {
+      "modes_0_1": {
+        "log_s": [
+          0.32486396903068687,
+          0.3248639716862513
+        ],
+        "log_k": [
+          272.68648232012924,
+          272.6864828714018
+        ],
+        "log_ks": [
+          0.5053077337346769,
+          0.505308818741418
+        ],
+        "log_ss": [
+          -1.735166986648662,
+          -1.7351669796406994
+        ],
+        "log_kss": [
+          -2.2748976730103685,
+          -2.2748937254706636
+        ]
+      },
+      "generic_native_log_kss": [
+        -2.2760476730103685,
+        -2.2737437254706636
+      ],
+      "tight_native_log_kss": [
+        -2.2748988530103684,
+        -2.274892545470663
+      ],
+      "difference_vs_leg_cut_mock_tight": [
+        -3.550115448720112e-05,
+        -2.6439749670944214e-05
+      ]
+    },
+    "reverse": {
+      "modes_0_1": {
+        "log_s": [
+          0.32489996739794236,
+          0.3248999700535785
+        ],
+        "log_k": [
+          272.68642245357125,
+          272.68642300484345
+        ],
+        "log_ks": [
+          0.5053773932950708,
+          0.5053784783605523
+        ],
+        "log_ss": [
+          -1.735166992757006,
+          -1.7351669857488534
+        ],
+        "log_kss": [
+          -2.2748976809545596,
+          -2.2748937333385073
+        ]
+      },
+      "generic_native_log_kss": [
+        -2.2760476809545596,
+        -2.2737437333385073
+      ],
+      "tight_native_log_kss": [
+        -2.27489886095456,
+        -2.2748925533385074
+      ],
+      "difference_vs_leg_cut_mock_tight": [
+        -3.5501218064112074e-05,
+        -2.6439686334181774e-05
+      ]
+    }
+  },
+  "all_new_raw_6_jets_125_131": true,
+  "legacy_six_jet_overlap": true,
+  "source_sha": {
+    "ifleft74-loop/join.cpp": "0640ff4e045513d7b5bfa4ac29c02d25e1f8c440b9a784e43c058fdbddb0a4ae",
+    "ifleft74-loop/join0-125.csv": "f8e6082bc1ad003a5c8f74553e8a1d0fa9b8ef1abb5d32462d316e10dddb1381",
+    "ifleft74-loop/join0-131.csv": "ad5f97ec42deb9e697319ad607ff8bcf5a34393a8d1355c9849ed66a2b32f120",
+    "ifleft74-loop/join1-125.csv": "238787c9c771a437834f4672bb56e8825477f4b2f75c41eca26b4d8a425af694",
+    "ifleft74-loop/join1-131.csv": "a03be47eb11190f6fb15c39944afcf41c8c103f9230eeb646a2412be1e66581f",
+    "ifleft74-loop/radial.cpp": "f162b98d615da798f4e9715a8769d5303ba8e3f53f0e21764eb57bb425f83855",
+    "ifleft74-loop/verified.json": "af8515a5a7094200efd39b7b24d76245b22e63d00a1d40bb4fa5d55b0d854679",
+    "ifleft74-loop/geometry.json": "1116614bae06dd1b189662e1f1b506a82a5171dff385a6e461ac07e1815bbced"
+  }
+}
