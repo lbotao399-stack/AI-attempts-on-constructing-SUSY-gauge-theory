@@ -618,3 +618,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C15: [actual joint SU2^6 with fourth angular moments and original cold replay](c15_native_six_full_links/README.md); G4 at measured z=log2 strictly below -1.87e-7 on this conditional chart; 3898 fixed, no unrestricted sign.
 
 - C14: [same-law external positive and denominator competitor witnesses](c14_actual_outer_competitors/README.md), two separate constructions; neither signs the full complement.
+
+- E07: [same-native broad angular complement bound](e07_broad_sector/README.md), w0<=1/12 bounded in absolute mark by .928845 of positive pole at the fixed outer box, true full law remains unsigned.

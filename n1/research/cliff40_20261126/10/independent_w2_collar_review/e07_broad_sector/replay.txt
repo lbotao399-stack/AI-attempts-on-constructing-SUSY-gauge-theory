@@ -1,0 +1,15 @@
+set -e
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+cp -r native/. "$tmp"
+cd "$tmp/e07_screw_directed_coeff_transport"
+for f in *.sha256.txt; do cp "$f" "${f%.txt}"; done
+shasum -a 256 -c BROAD-SHA256SUMS.txt
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
+py=${PYTHON:-python3}
+"$py" -B -W error broad-pf.py ../e07_screw_lowN_true_shared_face/native.py ../legacy > pf.replay
+cmp broad-pf.json pf.replay
+"$py" -B -W error broad-character.py 45e376990cb7ff4427b76a37b82926effa9b232e1080b55729cc2175a2fc503a f1a76986cb926b91458e06f5d95a5b0596d2abe5292cfbcaa7376ea29934b2aa ../e07_screw_lowN_true_shared_face/native.py ../legacy > character.replay
+cmp broad-character.json character.replay
+"$py" -B -W error broad-marked-plan.py > marked.replay
+cmp broad-marked-plan.json marked.replay
