@@ -734,3 +734,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [C15: original weighted complement and five-moment receiver](c15_native_weighted_center_complement/README.md): the proved center-sector union is tiny, complement decides absent a bounded ambiguity.
 
 - [C16: actual correlated Gibbs integration over the exterior collar](c16_native_gibbs_left_exterior_glue/README.md): all 74 left coordinates on restricted support, actual covariance paid, four pins remain.
+
+- [E07: actual eight spatial rows at the dominant angle](e07_native_dominant_spatial8/README.md): full native r tilt, true mixed signs and 288 interval matches.

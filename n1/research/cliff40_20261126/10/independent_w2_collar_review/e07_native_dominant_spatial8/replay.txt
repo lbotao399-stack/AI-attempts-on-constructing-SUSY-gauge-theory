@@ -1,0 +1,25 @@
+set -e
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+base=${E07_BASE:-../e07_acute_modes/native}
+block=${E07_BLOCK:-../e07_odd_odd_full_block/native}
+int=${E07_INT:-../e07_odd_odd_integrated/native}
+old=${E07_OLD:-../e07_second_odd_full_block/native}
+third=${E07_THIRD:-../e07_third_block_outside/native}
+full=${E07_FULL:-../e07_full_710_matched_box/native}
+fifth=${E07_FIFTH:-../e07_native_fifth_full_s2/native}
+cap=${E07_CAP:-../e07_native_fifth_center_paired_cap/native}
+rule=${E07_RULE:-../e07_native_fifth_complement_finite_rule/native}
+spin=${E07_SPIN:-../e07_native_node_null_and_spin_bound/native}
+pilot=${E07_PILOT:-../e07_native_base36_reduced16_pilot/native}
+rp=${E07_RP:-../e07_native_exact_tilted_r_pilot/native}
+cp -r "$base/." "$tmp/"
+sub=e07_screw_directed_coeff_transport
+for d in "$block" "$int" "$old" "$third" "$full" "$fifth" "$cap" "$rule" "$spin" "$pilot" "$rp" native; do cp -r "$d/." "$tmp/$sub/"; done
+cd "$tmp/$sub"
+for f in *.sha256.txt *.jsonl.txt; do cp "$f" "${f%.txt}"; done
+shasum -a 256 -c FIFTH-DOMINANT-SPATIAL8-SHA256SUMS.txt
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
+py=${PYTHON:-python3}
+"$py" -B -W error fifth-dominant-spatial8.py ../e07_screw_lowN_true_shared_face/native.py ../legacy > replay.out
+cmp fifth-dominant-spatial8.jsonl replay.out

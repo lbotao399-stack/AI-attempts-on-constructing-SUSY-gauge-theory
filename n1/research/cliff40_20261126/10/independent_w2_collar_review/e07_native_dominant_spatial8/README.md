@@ -1,0 +1,2 @@
+# E07: eight native spatial rows at the dominant original h node
+Eight actual q/s/w configurations, including seven outside the original spatial roster. Full 36 native tilted-r nodes for each, 288 interval parity tests of marked cofactor and positive Pf against literal direct60 all pass. The actual post-r marks are mixed, two positive and six negative; an exact shared rank-eight calibration layout was checked. Neither the conditional signs nor the layout decide the complete q/s/w integration or complement. See [proof](native/FIFTH-DOMINANT-SPATIAL8.md).
