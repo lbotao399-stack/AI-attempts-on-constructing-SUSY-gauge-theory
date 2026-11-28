@@ -1,0 +1,4 @@
+Restore the previous positive-spatial12 replay tree from its sibling packet and stop after copying/restoring filenames, before executing the 12-node native marked-input runner.
+Overlay that packet's native/ and this packet's native/ in e07_screw_directed_coeff_transport.
+Run shasum -a 256 -c FIFTH-POSITIVE-SPATIAL16-SHA256SUMS.txt and python3 -B -W error fifth-positive-spatial16.py > reproduced.json; cmp with fifth-positive-spatial16.json.
+Independent cold rerun matched byte-for-byte. No new marked samples were necessary.

@@ -1,0 +1,2 @@
+# E07 true-Wilson positive 16-node moment rule
+The positive rule matches the full 3×3 even axial s/w moment block, including the former held-out obstruction, under the actual shared Wilson law with the fixed native dominant x. A genuine new coupled q/s/w spin ≤4 mode differs by about −0.01124. This rules out extrapolating exactness on two axial variables to the whole native source; no unknown mode coefficient or physical sign is assigned.
