@@ -1,0 +1,3 @@
+Both isolated checkers produced byte-identical receipts; upstream ResourceWarnings, if any, are inherited and are not proof failures.
+885f84fa7f94f9fe3954e0df874b96a63024d700b743d398ec2d36ec8fcf65be  native/ifa34-C16-p2-moments/receipt.json
+7c788bdc8eb559eb5ec222e6e6449ae84f006fa9046286612ec4812cbb261931  native/ifa34-C16-p2-radial/receipt.json

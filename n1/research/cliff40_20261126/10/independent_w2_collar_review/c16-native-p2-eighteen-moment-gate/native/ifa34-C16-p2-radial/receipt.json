@@ -1,0 +1,123 @@
+{
+  "x": [
+    5,
+    3,
+    8,
+    3
+  ],
+  "three_owners": {
+    "A": [
+      [
+        "even",
+        [
+          5,
+          2,
+          8,
+          3
+        ]
+      ],
+      [
+        "even",
+        [
+          5,
+          3,
+          8,
+          2
+        ]
+      ],
+      [
+        "even",
+        [
+          5,
+          3,
+          8,
+          4
+        ]
+      ]
+    ],
+    "B": [
+      [
+        "even",
+        [
+          5,
+          3,
+          9,
+          3
+        ]
+      ]
+    ],
+    "W": [
+      [
+        "bond",
+        [
+          [
+            5,
+            3,
+            7,
+            3
+          ],
+          [
+            5,
+            3,
+            8,
+            3
+          ]
+        ]
+      ],
+      [
+        "bond",
+        [
+          [
+            5,
+            3,
+            8,
+            3
+          ],
+          [
+            5,
+            4,
+            8,
+            3
+          ]
+        ]
+      ],
+      [
+        "bond",
+        [
+          [
+            5,
+            3,
+            8,
+            3
+          ],
+          [
+            6,
+            3,
+            8,
+            3
+          ]
+        ]
+      ],
+      [
+        "even",
+        [
+          4,
+          3,
+          8,
+          3
+        ]
+      ]
+    ]
+  },
+  "primitive_count": 43,
+  "mark_owners_here": 0,
+  "whole_law_original_source_tags": "unchanged 15 marked primitive owners outside this attachment",
+  "B_coupling": "F(k\u00b2||6e0+p2+q_B||\u00b2), q_B physical exterior (5,4,9,3)",
+  "W_coupling": "exp(3k*u) F(k\u00b2(10+6u)); u=p2_0",
+  "W_negative_fixed_spokes": 2,
+  "radial_center": "-3/5",
+  "radial_half_width_exact": "2563/1024000",
+  "half_osc_log_R_upper": "7689/819200",
+  "half_osc_thermal_log_R_upper": "23067/2048000",
+  "geometry_sha": "f2a470e2a57decfa642946fadfc399b881dd8f9e93da15e3bc59e35303f23fc6"
+}
