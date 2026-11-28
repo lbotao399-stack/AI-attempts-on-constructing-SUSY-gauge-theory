@@ -1,0 +1,1 @@
+24 exact color rotations; 36 coefficients; rank-1 row, spin Gram diag(1/3, 4/3)
