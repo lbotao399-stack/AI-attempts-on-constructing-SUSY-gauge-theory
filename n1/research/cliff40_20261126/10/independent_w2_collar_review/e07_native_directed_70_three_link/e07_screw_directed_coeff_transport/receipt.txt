@@ -1,0 +1,4 @@
+nodes 70 exact gain 14508402.066666666 direct integral gain 2150335.4252763027 weighted L (conditional) 1.980089120080742e-06
+conditional N12 7.865100663087153e-06 8.295167748142475e-06 conditional full lower 7.80569798948473e-06
+status CONDITIONAL_NODE_RADIUS_ONLY
+radius for positive lower around these centers 3.118926270295101e-12

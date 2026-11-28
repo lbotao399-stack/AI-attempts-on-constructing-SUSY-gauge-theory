@@ -1,0 +1,10 @@
+set -e
+cd e07_screw_directed_coeff_transport
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+for a in batch-0.jsonl batch-1.jsonl prefix-0.jsonl prefix-1.jsonl fast-validation.log; do cp "$a.txt" "$a"; done
+shasum -a 256 -c BATCH-SHA256SUMS.txt
+python3 -B -W error join.py batch-0.jsonl batch-1.jsonl --out "$tmp/replay.json" > "$tmp/replay.txt"
+cmp "$tmp/replay.json" verified.json
+cmp "$tmp/replay.txt" final-receipt.txt
+shasum -a 256 verified.json

@@ -586,3 +586,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 13:05 CST C15 original nonuniform observation z=log2 on same whole SU2 link: [canonical evidence](c15_zlog2_directed_link_quartic/README.md). Both original odd means and diagonal imbalance bounded explicitly; fixed exterior only, no grade change.
 
 - 13:10 CST C16 joint full source/p2 spheres: [continuum verified](c16_native_joint_full_angles/README.md). Native eight-odd fixed radial slice with fully released angles and strict whole-angle upper bound, no left/ambient claim or scoring change.
+
+- 13:15 CST E07 full 70 directed native nodes: [finite strict replay](e07_native_directed_70_three_link/README.md), all harmonics sign positive for one actual fixed exterior. No ambient sign or score change.
