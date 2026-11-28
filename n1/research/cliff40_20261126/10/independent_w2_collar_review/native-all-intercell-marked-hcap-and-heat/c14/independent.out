@@ -1,0 +1,15 @@
+verified repair-negative retained bins 72 [2, 3, 4, 8, 9, 10, 13, 14, 15, 19, 20, 21, 25, 26, 27, 31, 32, 33, 37, 38, 39, 43, 44, 45, 49, 50, 51, 55, 56, 57, 61, 62, 63, 67, 68, 69, 73, 74, 75, 79, 80, 81, 85, 86, 87, 91, 92, 93, 97, 98, 99, 103, 104, 105, 109, 110, 111, 115, 116, 117, 121, 122, 123, 127, 128, 129, 133, 134, 135, 139, 140, 141]
+native low marked bin 2 normalized positive repair coefficient 0.005138705916431799 relative-to-original ratio 0.008704134406537936
+native low marked bin 3 normalized positive repair coefficient 0.009598624464032186 relative-to-original ratio 0.025496525636248327
+native low marked bin 4 normalized positive repair coefficient 0.0030678533832795485 relative-to-original ratio 0.014341972368903097
+raw spatial spin all error at absolute spectral coefficient cap 1e-26: 2.368435106088e-09
+actual cutoff eventual sign margin leading/remaining 0.007930904282092992 0.0007167698633866265
+actual physical marked cap chord 1e-07 angle radius 2.2222222222222222e-07 certified H drift 5.6413973974469954e-05 uniform actual H 0.00252154398464737 0.002634901727205539 H/uncut 0.006163616563138623 0.00644071648632252
+sheet physical theta, true full Haar marked cap repaired local ratio bound 0 -9.902076405406285e-14 -4.8254920648328245e-14 Nraw drift 2.6007806092947665e-12
+sheet physical theta, true full Haar marked cap repaired local ratio bound 1 1.7228824552529253e-12 1.851858186144869e-12 Nraw drift 2.772729591554509e-12
+sheet physical theta, true full Haar marked cap repaired local ratio bound 2 -9.706161156535793e-12 -9.236395117487527e-12 Nraw drift 2.948173338425783e-12
+sheet physical theta, true full Haar marked cap repaired local ratio bound 3 7.31893519107429e-12 7.697618017728527e-12 Nraw drift 2.6057192302074936e-12
+sheet physical theta, true full Haar marked cap repaired local ratio bound 4 1.107823719040606e-12 1.2120096777527563e-12 Nraw drift 2.9446602408500437e-12
+sheet physical theta, true full Haar marked cap repaired local ratio bound 5 -2.4306461157279254e-12 -2.2767877953921253e-12 Nraw drift 2.7734221644861973e-12
+true repaired physical six-angle sum uniform on complete marked SU2 Haar cap -1.5163557189737027e-22 -1.1778571579619252e-22
+true restricted joint integral with moving full marked Haar cap, normalized physical e angle < -4.9077381581746885e-45 (common homogeneous frozen Pf units)

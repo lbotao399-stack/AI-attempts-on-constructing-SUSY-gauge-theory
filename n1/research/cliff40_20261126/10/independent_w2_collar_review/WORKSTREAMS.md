@@ -453,3 +453,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [Native full thermal residual obstruction](native-b08-thermal-residual-obstruction/README.md): no small-residual embedding from two-state exclusion.
 
 - [Actual C14 repair and E07 normalization counterbound](native-hard-repair-and-normalization-obstruction/README.md): independently replayed, neither implies full acceptance.
+
+- [All C15 intercell, moving H, detached contact, normalized heat tail](native-all-intercell-marked-hcap-and-heat/README.md): native scoped checks; no official promotion.

@@ -1,0 +1,40 @@
+complete temporal all-time release 432
+temporal true full class, star-incompatible, old within class 432 0 0
+residual 20279/11399736556781568 matrix projected inverse error 4.873830782363508e-07
+residual 18391/11399736556781568 matrix projected inverse error 4.4200711040212674e-07
+native extra projected squared Frobenius upper 0.14761175499338516 0.14918069388051294 0.14918069388051144 0.14918069388051133 0.1491806938805115 0.14918069388051175 0.14918069388051208
+all actual overlapping endpoints: 776
+complete axis1 all-time release 432
+axis1 true full class, star-incompatible, old within class 432 0 164
+residual 20279/11399736556781568 matrix projected inverse error 4.873830782363508e-07
+residual 611/356241767399424 matrix projected inverse error 4.699104465544224e-07
+native extra projected squared Frobenius upper 0.07041962587627386 0.43841361294068437 0.4384136129406833 0.07485423564835056 0.07485423564835064 0.07485423564835086 0.07485423564835067
+all actual overlapping endpoints: 808
+complete axis2 all-time release 432
+axis2 true full class, star-incompatible, old within class 432 0 212
+residual 20279/11399736556781568 matrix projected inverse error 4.873830782363508e-07
+residual 611/356241767399424 matrix projected inverse error 4.699104465544224e-07
+native extra projected squared Frobenius upper 0.07041962587627666 0.0748542356483515 0.07485423564835371 0.4384136129406824 0.4384136129406828 0.07485423564835378 0.07485423564835288
+all actual overlapping endpoints: 808
+complete axis3 all-time release 432
+axis3 true full class, star-incompatible, old within class 432 0 212
+residual 20279/11399736556781568 matrix projected inverse error 4.873830782363508e-07
+residual 611/356241767399424 matrix projected inverse error 4.699104465544224e-07
+native extra projected squared Frobenius upper 0.07041962587627701 0.07485423564835224 0.07485423564835371 0.0748542356483535 0.07485423564835432 0.4384136129406827 0.43841361294068226
+all actual overlapping endpoints: 808
+all 1728 original intercell links now unrestricted: 1721 exterior plus 7 true winding q; spatial q-conflicts cleared 12 6
+true good groups histogram [0, 48, 0, 0, 0]
+actual private/shared witness 78 510
+true cut degree buckets [0, 71, 257, 140]
+residual 20279/11399736556781568 matrix projected inverse error 4.873830782363508e-07
+strict root, leaf and spatial common-lift certificate verify_c15_star_projected_green.py
+residual 611/356241767399424 matrix projected inverse error 4.699104465544224e-07
+strict root, leaf and spatial common-lift certificate verify_c15_star_projected_green0.py
+cross [0.04717298209431264, 0.12722749360506513, 0.12795534413050136, 0.12673443963609843, 0.12739427084267463, 0.12681608741474137, 0.12735627515536707] TS 0.8105221685540039
+all color sum bounds root/leaf/spatial max/sum 0.14709100215509782 0.15545342753899125 0.17982308380738207 92.66201006436293
+outward projection data {"T":[47173,127228,127956,126735,127395,126817,127357],"TSroot":[8,17679,8,8,8],"TSleaf":[5742,21228,9,9,9],"TScut":[14,438550,180753,147081,14],"G":[[[459,826,674,1004,928,980,951],[1202,2470,4531,3657,2969,2875,3635],[3,3,3,3,3,3,3],[3,3,3,3,3,3,3],[3,3,3,3,3,3,3]],[[3,3,3,3,3,3,3],[1081,3993,1932,2325,3013,3107,2347],[3,3,3,3,3,3,3],[3,3,3,3,3,3,3],[3,3,3,3,3,3,3]],[[3,3,3,3,3,3,3],[19886,74400,64316,68024,68760,74555,68661],[12906,16803,27202,35490,29193,29489,29765],[11769,28864,29430,16362,22660,15939,22126],[3,3,3,3,3,3,3]]],"local":18667,"localst":18667,"row":179824,"good_drift":157148,"cost":[147092,155454,179824,92662011]}
+PASS actual canonical flat-interior AP cells and all intercell rotations; gap 1295/2592, inverse<2.002, original cap log<.005
+true common density-transfer factor 1.0225813504233576
+directed tails [0.004559615119055016, 0.001697504723527276, 0.001697504723527276, 0.001697504723527276, 0.001697504723527276, 0.001697504723527276, 0.001697504723527276]
+native 1721 all temporal and spatial intercell exterior free, true probability interval 2.8055796671182914e-224 0.985668352793514
+PASS 1721 exterior + seven q; 1728 actual original intercell, p<.986

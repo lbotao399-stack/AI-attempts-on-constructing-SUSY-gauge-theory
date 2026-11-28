@@ -1,0 +1,2 @@
+PASS actual spatial old-cap conditional factor (before cap/noise transfer) 1.602952941935884e-18
+PASS any of 12 old cap bounds <3e-17; true old/new positive restricted partition ratio <1e-212

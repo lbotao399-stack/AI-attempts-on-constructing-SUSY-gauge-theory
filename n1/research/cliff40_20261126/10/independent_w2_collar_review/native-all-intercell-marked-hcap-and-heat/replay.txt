@@ -1,0 +1,8 @@
+C14 actual physical dependency tree plus exact retained bins, python3 -B -W error e07_marked_H_varying_haar.py; warning-strict result hash exact.
+C15 one CPU BLAS thread, python3 -I -B -W error verify_all_intercell1721.py, then python strict spatial mark and escape.
+C16 use same native detached source prior tree, restore input CSV suffixes, compile as the note and reproduce both raw files and exact machine output.
+E07 python3 -B -W error check.py.
+766c42edbb7942f5964c5dc36944af0aac7096a76dcdca48f4fe0ab90d879a28  c14/independent.out
+51a3faf85b253dae74821f1de80104dde7c545b5c09bc142a8abc853b7acff51  c15/independent.out
+7d13559875161dc616d39359082c5816243471af2df63ae4cdde5ff4e71872c6  c16/independent.json
+b487471589a419f92bb2bf7adeec7b3cf9e96fb51a2d108a74bcc1e6ca3791db  e07/independent.out
