@@ -1,3 +1,5 @@
+> **C16 erratum:** The original near-contact raw magnitude has 48 factors of 1/256, not 226. Read [correction](native-c16-absolute-scale-erratum/README.md) before combining absolute near/detached channels.
+
 # SUSY independent review: workstream log
 
 Snapshot time: 2026-11-26 07:20 UTC+08. These are independent review tracks, not repository ownership claims. A status here is a timestamped snapshot, not a live executor dashboard.
