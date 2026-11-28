@@ -1142,3 +1142,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [Fixed native E07 coherent magnetic field](e07_fixed_coherent_magnetic_field/README.md): single explicit field with original fixed origin and sign uniform in bare parameter, plus finite Haar collar; not full-law sign or E07 closure.
 
 - [B08 oriented thermal tail receiver](b08_oriented_thermal_tail_guard/README.md): signed determinant residual, retained cross blocks, exact guards, no actual Ward tail or score.
+
+- [Sharp G2 tilted-body transfer budget](g2_sharp_terminal_body_tilt_receiver/README.md): signed terminal error receiver with exact tanh(log-oscillation/4) TV and explicit vacuum-factor gap; no physical closure.

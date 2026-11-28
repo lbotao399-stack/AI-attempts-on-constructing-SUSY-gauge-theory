@@ -1,0 +1,13 @@
+# A sharp tilted-body receiver for the terminal signed G2 comparison
+
+Historical reference [terminal_reference_normalization.md eq. (7) and scope restrictions](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1393f147044ca7e3357b55e805cbdd4beca172c6/n1/research/stage45_20261124/sources/terminal_reference_normalization.md), blob ccab22259bd5e3195a6250bad32fb61fb17bb869. It is a repeated-free fixed terminal reference, not the interacting W4/W5 output. Target #182 TC-2/G2 blob 28cee546305a8ba48c112f5002d0123ba99096cf. Keep both terminal Pfaffians in one coordinate orientation.
+
+Let sigma_N and sigma_* be the positive normalized terminal body laws for the actual and reference cutoffs after transporting to the same coarse coordinates. Write F_N for the actual terminal signed Berezin factor, P_N for the actual quadratic Pfaffian without the soul, and P_* for the reference factor. Then
+
+sigma_N(F_N) >= sigma_*(P_*) - ||F_N-P_N||_(L1(sigma_N)) - ||P_N-P_*||_(L1(sigma_N)) - osc(P_*) TV(sigma_N,sigma_*).
+
+The last factor treats a signed P_* without pretending it is positive pointwise. Subtract its infimum before taking the signed expectation difference. The earlier same-cutoff coarse Grassmann receiver bounds the first term without any Dirac inverse. Control of the second term needs actual matched quadratic forms, not merely positivity on an AP collar.
+
+If relative unnormalized positive bodies have log-oscillation delta = ess sup log(rho_N/rho_*) minus ess inf of the same quantity, then TV(sigma_N,sigma_*) <= tanh(delta/4), sharply, irrespective of their absolute vacuum factors. Indeed normalized r=d sigma_N/d sigma_* has mean one and essential extremes m,M with M/m<=exp(delta). The graph of (r-1)_+ lies below its secant on [m,M], hence TV<=((M-1)(1-m))/(M-m). Write M=R m; the ratio equals (R+1-Rm-1/m)/(R-1), bounded by (sqrt(R)-1)/(sqrt(R)+1) by AM-GM. The degenerate R=1 case is exactly zero. Two-point extremizers have m=1/sqrt(R), M=sqrt(R) and mean one. If bodies can vanish, use an independently proven TV/L1 comparison instead; do not take a logarithm across zeros.
+
+From the reference lower b_*, a specific sufficient acceptance list is a positive depth-uniform margin b_* greater than the three error terms plus an independently pinned positive absolute frozen-vacuum conversion factor. Its product with the margin bounds reduced Z below. Neither normalized log-oscillation nor the historical reference theorem provides that absolute scalar ledger. Conversely matching normalized laws does not prove the actual signed integrand is close. No claim of actual error values, physical sign closure, G2 score, or continuum proof.
