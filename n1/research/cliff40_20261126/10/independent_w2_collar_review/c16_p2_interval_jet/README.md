@@ -1,0 +1,7 @@
+# C16 p2 common-law interval contractor
+Follow-up to the point-valued raw 18-moment assembly. The original published all-15 mark result exposes bounds on log scores, not common raw 995-factor measure per-event or aggregate marked jets. Even a complete denominator Z(s,k) and base radial law cannot identify them: two x=±a atoms with opposed weights exp(±[(k−1)+s²/2]) have identical all-parameter partition 2cosh((k−1)+s²/2), but swapping their assignment flips the derivative-centered first K/U moment.
+
+Minimal upstream supplier: before marginalizing under the one true old law, insert truncated x-polynomial 1+t x+t²x²+t³x³, x=u+3/5, and track one directed enclosure for each of four powers times six raw (s,k) Taylor coefficients. Keep (U/2,T/2) as Taylor coefficients. No per-bin requirement or false independent normalization. Validate the support and raw scale's identity outside the arithmetic helper. No cofactor divide before full law.
+
+The script accepts only exact Fraction endpoints, demands lower Z00>0, divides each marked column once by the same unmarked Taylor series using interval recurrence, and only at output multiply U/T slots by 2. This is a conservative box: ignored correlation can widen it, never narrow it. Proof is induction in the partial Taylor order with valid interval operations. The x^0 self-quotient is exactly the constant 1 by algebra, not a separate authentication test. No actual signed native input columns or sign claim.
+Replay `python3 -I -B -W error packet/interval_jet.py | cmp - replay.txt`.

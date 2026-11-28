@@ -1116,3 +1116,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - **E07 AP half-prefix (18:30 UTC):** [Exact raw cross-defect transport and signed half-prefix target](e07_ap_half_prefix/README.md), 36 exact checks. Physical adjacent source/flux/normalizer supplier remains open.
 
 - **C14 structural center-pairing obstruction (18:40 UTC):** [Wilson/Pfaffian density vs magnetic source](c14_center_density_obstruction/README.md). Non-flat masks require a Haar-null equality locus; flat masks leave the mark unchanged. Conditioning and signed joint endpoint remain open.
+
+- **C16 signed interval contractor (18:50 UTC):** [Directed common-law Taylor quotient](c16_p2_interval_jet/README.md). Exact opposite tilts prove non-identifiability from normalized archives; physical 24 raw slots still absent.
