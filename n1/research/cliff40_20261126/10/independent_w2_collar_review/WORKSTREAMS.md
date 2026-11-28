@@ -1182,3 +1182,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [E07 absolute-law regular nodal boundary](e07_absolute_reweight_nodal_boundary/README.md): signed polynomial route no boundary; sign-switch absolute law requires a checked source/coarea flux.
 
 - 2026-11-29 06:40 +08: C15 [fixed source Gram criterion](c15_fixed_mixed_source_gram/README.md); exact two-fiber counterexample, no physical closure or score change.
+
+- 2026-11-29 06:50 +08: B08 [rooted connected susceptibility](b08_rooted_connected_susceptibility/README.md) gives exact projected-root gate and a positive two-law negative control; no physical Ward or score change.

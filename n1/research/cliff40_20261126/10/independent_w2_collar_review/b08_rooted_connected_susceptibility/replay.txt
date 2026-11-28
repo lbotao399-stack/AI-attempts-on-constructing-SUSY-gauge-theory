@@ -1,0 +1,1 @@
+V=16 epsilon=1/4: independent=15/16, common=0; common V=17: -1/16
