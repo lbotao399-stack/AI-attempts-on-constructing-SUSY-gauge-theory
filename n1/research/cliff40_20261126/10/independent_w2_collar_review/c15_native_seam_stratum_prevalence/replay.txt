@@ -1,0 +1,3 @@
+safe log Hessian=153.491470009 < 154
+one-link cap conditional upper 0.7387850942 < 0.75
+native measured strong-coupling stratum < 1.04434102302e-27 < 1.1e-27

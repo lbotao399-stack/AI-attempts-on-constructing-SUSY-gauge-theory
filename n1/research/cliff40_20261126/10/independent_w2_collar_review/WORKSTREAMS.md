@@ -850,3 +850,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - Prove a sizable nonlocalized native B08 divided overlap. See [packet](./b08_native_unlocalized_clover_overlap/README.md).
 
 - Sum all actual nearest-neighbor marked B08 bypass coefficients. See [packet](./b08_original_neighbor_bypass_sum/README.md).
+
+- Bound the full native C15 prevalence of the weak-frustration reduction. See [packet](./c15_native_seam_stratum_prevalence/README.md).
