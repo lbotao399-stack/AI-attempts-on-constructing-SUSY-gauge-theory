@@ -964,3 +964,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - B08: [strict negative actual hot-core exterior](b08-native-negative-hot-core-exterior/README.md) gives an original nonflat finite-action Cartan witness with directed product upper below -0.0028 at all core nodes. This rules out pointwise positivity on all hot exteriors, not a positive or negative ambient integral.
 
 - B08: [same-law opposite hot-core exteriors](b08-native-both-hot-core-signs/README.md) certifies the positive Cartan witness as well as the strict negative one without replacing any masses. Both high-action strata have opposite signs; no result on their full exterior Gibbs weights.
+
+- C14: [same-denominator radial sectors at original m=0](c14-native-equal-denominator-radial-cut/README.md) exactly reconstructs the signed aligned-cone radial polynomial from directed original endpoints and uses a single physical denominator. Equal-original-D opposite sectors give a strict positive net lower; arbitrary relative angles and nonzero mass are not addressed. Four additional native endpoints independently recomputed byte-identically.
