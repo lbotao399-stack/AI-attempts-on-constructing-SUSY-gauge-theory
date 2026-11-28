@@ -1,0 +1,6 @@
+C14: pinned original dependency tree; each original case 0..5 with python3 -B -W error e07_full_e_native.py ORIGINAL_ARCHIVE CASE, then weight/gate scripts.
+C15: one BLAS thread, python3 -I -B -W error verify_native_q_contact_bound.py and verify_q_contact_nonzero.py. Original underlying AP sibling tree as documented.
+C16: restore *.csv.txt to .csv and original near geometry. Run make_near_tail.py, compile both original inputs as note, then exact verifier. Both raw CSVs and the exact JSON were byte-identical.
+aa54747d594bd9ccf090c48e0e4125f569029507c7a6bdef42a72d6083fa1948  c14/e07_full_e_moving_w_gate.json
+0f33a730dae61315672d74db7c5ad32ee54b8dcc2e752c88e625266f03f635c1  c15/independent-witness.out
+d0599febed4fce8fc40d3181834c10803ab1dbe6cdbfd8489ebfb8649ac3a13c  c16/native48_orbit_shell_sixth_near_tail_exact.json

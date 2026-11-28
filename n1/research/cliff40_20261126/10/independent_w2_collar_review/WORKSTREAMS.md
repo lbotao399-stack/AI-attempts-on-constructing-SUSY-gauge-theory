@@ -459,3 +459,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [All interior physical .003 and genuine near contact](native-nonflat-interior-near-contact/README.md): two replays; not full theorem.
 
 - [Native B08 strict spectral tail and E07 marked truncation](native-ap-strict-tail-and-marked-truncation/README.md): new actual AP checks, no half-weight or acceptance.
+
+- [C14 full e Haar, C15 moving-Q, C16 original near69 dipoles](native-full-e-source-contact-near69/README.md): three independent native replays, no full proof.
