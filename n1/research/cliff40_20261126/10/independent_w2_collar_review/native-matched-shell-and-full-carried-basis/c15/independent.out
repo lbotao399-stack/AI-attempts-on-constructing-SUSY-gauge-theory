@@ -1,0 +1,9 @@
+PASS original 9 true path endpoints, hit-weight squared sum 7/18
+PASS original uniform carried Q-only contact and integrated radius cost 0.4040200256833128 0.0012124640970756217
+PASS direct Q contact Lipschitz along actual D+Q link path 5.591045639201034 genuine nonflat marked endpoint lower magnitude >.0034
+PASS exact parity of full native weights / ordered original Q mark / transverse score; true score can be -z
+PASS raw arbitrary unit angle bound and co-moving root-averaged bound 0.2803898978242191 0.20344120898749768 0.08219432248017301
+PASS all 192 real carried indices, all physical Q path classes: {0: Fraction(13, 3), 1: Fraction(7, 18), 2: Fraction(1, 8), 3: Fraction(1, 16)} operator contacts [5.589635336294464, 4.6442237675394775, 4.469117904083123, 4.401973333398174]
+PASS root-dependent raw matrix covariance / full mixed coefficient upper 0.263628019746677 0.384277837746677
+PASS exact same-site full spin-color Legendre score factors L0>.118, L2/r²>3.6e-5 0.11855011691344795 3.746162148994159e-05
+PASS exact all quaternion monomial moments, source degree<=4 plus one genuine score angle

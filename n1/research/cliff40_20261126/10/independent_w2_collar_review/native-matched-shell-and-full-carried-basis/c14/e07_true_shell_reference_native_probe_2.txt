@@ -1,0 +1,19 @@
+full original AP port bounds P48←P48, P48←A216, A216←P48: [np.float64(0.3020512985801282), np.float64(0.3060702685044679), np.float64(0.3018226440599942)]
+all-nine Haar frozen inverse P compression via full literal cross arms 0.7444952380952381
+independently checked exact Wilson rank-108 projected connector norm upper 0.0430239189032428
+tight actually projected cross arms 0.25357595556885376 0.2790889769987355
+tight all-nine P bound 0.45896491228070174
+actual source anchor AF maps G0 origin,P,L [0.020549266, 0.057610327, 0.447699617] G0 S P and projected A [0.000194857, 0.00013353]
+all-nine absolute source g, YP, PGS bounds 0.00015164867358335527 0.3325136005964912 0.00026923555263157895
+((0, 2, 3, 2), 3) ((0, 4, 3, 4), 3)
+physical two exterior k/l own left native all-p/r 2 k 0.0007296578738016557 right 3.7298266070045046e-07
+physical two exterior k/l own left native all-p/r 2 l 0.0007298951312658541 right 5.876381008427684e-07
+full physical two-quiet projected native direct cross/old overlap 2 {'AA': 0.06929608361709391, 'Ak': 0.03038300488175396, 'Al': 0.03038299901823537, 'kA': 0.040178949004658064, 'kk': 0.014690666852123798, 'kl': 0.005499435608272819, 'lA': 0.04018274691364491, 'lk': 0.005499439383563688, 'll': 0.014690672061509558}
+actual bare local Pf versus fully transported l and k log remainder 2 0 0 0.0 0.0 0.0 0.0
+nonflat native physical paired k,l full144 vs sequential A,l,k 2 0 0 -1.031834317426668e-09 -0.0831948684271511
+actual bare local Pf versus fully transported l and k log remainder 2 -1 1 3.658507196502036e-07 -1.905331048728269e-06 -2.9628573637168383e-07 -3.749289335961497e-05
+nonflat native physical paired k,l full144 vs sequential A,l,k 2 -1 1 -1.0318266397028495e-09 -0.08323419708657634
+actual bare local Pf versus fully transported l and k log remainder 2 1 -1 -3.6457259276925083e-07 1.991785368622385e-06 -2.9628573637168383e-07 -3.749289335961497e-05
+nonflat native physical paired k,l full144 vs sequential A,l,k 2 1 -1 -1.0318406301573154e-09 -0.08323103039347102
+actual bare local Pf versus fully transported l and k log remainder 2 1 1 3.658507196502036e-07 1.9915709404647074e-06 -2.9628573637168383e-07 -3.749289335961497e-05
+nonflat native physical paired k,l full144 vs sequential A,l,k 2 1 1 -1.03186691104677e-09 -0.08323030018458887

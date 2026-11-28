@@ -1,0 +1,2 @@
+C14: from c14 run python3 -W error -B e07_true_shell_signed_cancellation.py ; python3 -W error -B e07_true_shell_signed_all_six_gate.py ; python3 -W error -B e07_true_shell_signed_all_six_gate.py .005 .010 . Native source probe transcript included, separate pinned archive needed to regenerate it.
+C15: restore actual *.lean from matching *.lean.txt in c15. python3 -I -B -W error verify_all_original_source_basis.py ; python3 -I -B -W error verify_source_haar_tensors.py.

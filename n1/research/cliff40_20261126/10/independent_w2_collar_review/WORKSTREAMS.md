@@ -500,3 +500,6 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 
 ### 2026-11-28 09:29 Beijing: first-weak native marks and low-angular phase obstruction
 [Proof and independent replay](native-firstweak-marked-and-heat-phase/README.md). B08 true positive first-weak marked contributions on exterior cap; E07 true bare heat six-phase cancellation on fundamental angular sector. Both restricted.
+
+### 2026-11-28 09:32 Beijing: matched native shells and all quadratic source coordinates
+[Proofs and strict replay](native-matched-shell-and-full-carried-basis/README.md). t2 cancels t4 on same annulus but all-six only negative on narrower inner subannulus; C15 true original 192-coordinate operator bound for selected lifted body. No formal lift.
