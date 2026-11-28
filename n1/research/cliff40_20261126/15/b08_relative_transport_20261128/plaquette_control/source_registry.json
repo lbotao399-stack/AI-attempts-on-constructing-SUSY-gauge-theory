@@ -1,0 +1,49 @@
+{
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "commit": "015c166ec2a7d4a21ef26e006ceed4727db381cb",
+  "tree": "565cc585c266bc62f23b5adbe92d8d154b983987",
+  "sources": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_running_mass_20261128/global_source_control/sources/current_and_ward.md",
+      "git_blob_sha": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "size": 17273,
+      "local_name": "current_and_ward.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_defect/saturation/sources/all_slab_majorana_transfer.md",
+      "git_blob_sha": "e43f6139774cd87ca54f764fa8f9705667c8726c",
+      "size": 17998,
+      "local_name": "all_slab_majorana_transfer.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/signal/sources/source_transfer_theorem.md",
+      "git_blob_sha": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "size": 23939,
+      "local_name": "source_transfer_theorem.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_theta_interface_control/scope/sources/wilson_mass_normalization.md",
+      "git_blob_sha": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+      "size": 9511,
+      "local_name": "wilson_mass_normalization.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_massive_endpoints_20261128/reference/inputs/compact_ward_root.md",
+      "git_blob_sha": "8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5",
+      "size": 29345,
+      "local_name": "compact_ward_root.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_running_mass_20261128/global_source_control/complete_source_block_improvement.md",
+      "git_blob_sha": "660e2b2603ecc9be981fe0d4b638de71fb2d70b8",
+      "size": 21194,
+      "local_name": "complete_source_block_improvement.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_running_mass_20261128/global_source_control/sources/conditional_energy_tails.md",
+      "git_blob_sha": "098696d30c093d967eeabc293265476f771309bc",
+      "size": 17557,
+      "local_name": "conditional_energy_tails.md"
+    }
+  ]
+}

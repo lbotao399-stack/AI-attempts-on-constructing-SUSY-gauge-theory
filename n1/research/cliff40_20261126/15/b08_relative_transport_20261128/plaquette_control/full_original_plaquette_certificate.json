@@ -1,0 +1,151 @@
+{
+  "status": "passed",
+  "scientific_groups": 8,
+  "exact_internal_assertions": 613,
+  "source_pin_checks": 7,
+  "original_full_integral_executed": false,
+  "original_signed_partition_preserved": true,
+  "all_physical_spinor_and_source_coordinates_retained": true,
+  "score_award": "0",
+  "source_commit": "015c166ec2a7d4a21ef26e006ceed4727db381cb",
+  "source_tree": "565cc585c266bc62f23b5adbe92d8d154b983987",
+  "groups": [
+    {
+      "name": "full_spin_color_directional_hopping",
+      "passed": true,
+      "exact_assertions": 44,
+      "spinor_coordinates": 4,
+      "adjoint_colors": 3,
+      "spatial_fiber_sites": 3,
+      "all_four_directions": true,
+      "both_seam_signs": true
+    },
+    {
+      "name": "complete_closed_walk_spin_structure",
+      "passed": true,
+      "exact_assertions": 147,
+      "full_physical_matrix_dimensions": [
+        972,
+        3072,
+        7500
+      ],
+      "full_spinor_and_color_traces": true,
+      "all_sixteen_spin_structures": true,
+      "first_winding_detected_periods": [
+        3,
+        4
+      ],
+      "noncommuting_contractible_plaquettes_retained": true,
+      "trace_data_sha256": "0ed9697cdd44d82dc1f2890758b675e7ef936bb5cecab9ad44d5f6e9c62888c5",
+      "retained_closed_path_counts": {
+        "(3, 1)": 0,
+        "(3, 2)": 8,
+        "(3, 3)": 8,
+        "(3, 4)": 168,
+        "(4, 1)": 0,
+        "(4, 2)": 8,
+        "(4, 3)": 0,
+        "(4, 4)": 176,
+        "(5, 1)": 0,
+        "(5, 2)": 8,
+        "(5, 3)": 0,
+        "(5, 4)": 168
+      }
+    },
+    {
+      "name": "all_six_plaquette_norms_and_thresholds",
+      "passed": true,
+      "exact_assertions": 33
+    },
+    {
+      "name": "all_period_four_axis_tilt_geometry",
+      "passed": true,
+      "exact_assertions": 336,
+      "tested_periods": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "all_six_orientations": true,
+      "no_even_period_assumption": true
+    },
+    {
+      "name": "shifted_weight_and_full_cube_normalization",
+      "passed": true,
+      "exact_assertions": 7
+    },
+    {
+      "name": "noncommuting_positive_transfer_holder",
+      "passed": true,
+      "exact_assertions": 23,
+      "tested_periods": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "singular_zero_coupling_kernel": true,
+      "finite_matrix_algebra_only_not_a_physical_replacement": true
+    },
+    {
+      "name": "signed_normalization_and_complete_source_family",
+      "passed": true,
+      "exact_assertions": 10
+    },
+    {
+      "name": "exact_running_window_and_powers",
+      "passed": true,
+      "exact_assertions": 13
+    }
+  ],
+  "source_pins": [
+    {
+      "name": "current_and_ward.md",
+      "git_blob_sha": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "bytes": 17273
+    },
+    {
+      "name": "all_slab_majorana_transfer.md",
+      "git_blob_sha": "e43f6139774cd87ca54f764fa8f9705667c8726c",
+      "sha256": "f8501a10badae173cfc3708bfc841ac4042108e7fca0bc33caf35f2a36cd6656",
+      "bytes": 17998
+    },
+    {
+      "name": "source_transfer_theorem.md",
+      "git_blob_sha": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+      "bytes": 23939
+    },
+    {
+      "name": "wilson_mass_normalization.md",
+      "git_blob_sha": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+      "sha256": "89bee8ace296063319cd807623e1bc6b8660e6a94cd988baa5f1a67ae5eb0e9c",
+      "bytes": 9511
+    },
+    {
+      "name": "compact_ward_root.md",
+      "git_blob_sha": "8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5",
+      "sha256": "30c660d449399a152378a47e540893f78cef1e4fcf55fe7f5ec86e0edd699e62",
+      "bytes": 29345
+    },
+    {
+      "name": "complete_source_block_improvement.md",
+      "git_blob_sha": "660e2b2603ecc9be981fe0d4b638de71fb2d70b8",
+      "sha256": "fcf90b4195771386069a8179f834e0a1325d42e80752813fd11705abba551b67",
+      "bytes": 21194
+    },
+    {
+      "name": "conditional_energy_tails.md",
+      "git_blob_sha": "098696d30c093d967eeabc293265476f771309bc",
+      "sha256": "8e2a55d604cc8b4f69f031f282f1d4c3eb472fcf7b829b9d0083105a64595e10",
+      "bytes": 17557
+    }
+  ],
+  "author_files_sha256": {
+    "full_original_plaquette_control.md": "4e9dc49f7635c5d16ee18b962af86f7d48cb7aaff4ed5e9fc47e7feb3680fcd6",
+    "verify_full_original_plaquette_control.py": "e7d085e0fc1ec1e04210a9aa7fab566a4cb17d7c16962bc37ce3d78866e5dc6a",
+    "source_registry.json": "8e6ce72286fda9d9e346b84981b70a5e74a2f55a589b274cad6c57d27733ad46"
+  }
+}

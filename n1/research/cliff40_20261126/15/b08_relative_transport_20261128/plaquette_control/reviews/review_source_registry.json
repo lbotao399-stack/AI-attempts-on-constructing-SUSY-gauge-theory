@@ -1,0 +1,48 @@
+{
+  "files": [
+    {
+      "bytes": 17273,
+      "git_blob_sha1": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_running_mass_20261128/global_source_control/sources/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 17998,
+      "git_blob_sha1": "e43f6139774cd87ca54f764fa8f9705667c8726c",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_defect/saturation/sources/all_slab_majorana_transfer.md",
+      "sha256": "f8501a10badae173cfc3708bfc841ac4042108e7fca0bc33caf35f2a36cd6656"
+    },
+    {
+      "bytes": 23939,
+      "git_blob_sha1": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_running_domain/signal/sources/source_transfer_theorem.md",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "bytes": 9511,
+      "git_blob_sha1": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_theta_interface_control/scope/sources/wilson_mass_normalization.md",
+      "sha256": "89bee8ace296063319cd807623e1bc6b8660e6a94cd988baa5f1a67ae5eb0e9c"
+    },
+    {
+      "bytes": 29345,
+      "git_blob_sha1": "8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_massive_endpoints_20261128/reference/inputs/compact_ward_root.md",
+      "sha256": "30c660d449399a152378a47e540893f78cef1e4fcf55fe7f5ec86e0edd699e62"
+    },
+    {
+      "bytes": 21194,
+      "git_blob_sha1": "660e2b2603ecc9be981fe0d4b638de71fb2d70b8",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_running_mass_20261128/global_source_control/complete_source_block_improvement.md",
+      "sha256": "fcf90b4195771386069a8179f834e0a1325d42e80752813fd11705abba551b67"
+    },
+    {
+      "bytes": 17557,
+      "git_blob_sha1": "098696d30c093d967eeabc293265476f771309bc",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_running_mass_20261128/global_source_control/sources/conditional_energy_tails.md",
+      "sha256": "8e2a55d604cc8b4f69f031f282f1d4c3eb472fcf7b829b9d0083105a64595e10"
+    }
+  ],
+  "input_commit": "015c166ec2a7d4a21ef26e006ceed4727db381cb",
+  "input_tree": "565cc585c266bc62f23b5adbe92d8d154b983987"
+}

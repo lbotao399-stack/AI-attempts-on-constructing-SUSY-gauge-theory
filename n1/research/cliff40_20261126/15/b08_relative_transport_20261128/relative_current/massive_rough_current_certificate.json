@@ -1,0 +1,72 @@
+{
+  "proof_sha256": "a12d719b86de2e38a7915f708e9cb26ff2bb27db7dfa7ebf71d3f1cbfb140100",
+  "scientific_group_count": 5,
+  "exact_assertion_count": 147,
+  "groups": [
+    {
+      "name": "complete_four_spinor_three_color_link_and_weight_algebra",
+      "passed": true,
+      "exact_assertions": 64,
+      "original_spinor_outputs": 4,
+      "original_colors": 3,
+      "local_identity_coordinates": 24,
+      "local_block_is_not_a_reduced_physical_model": true
+    },
+    {
+      "name": "uniform_finite_prefix_resolvent_and_exact_mass_derivative",
+      "passed": true,
+      "exact_assertions": 33,
+      "includes_mt_at_most_one": true
+    },
+    {
+      "name": "complete_cubic_sources_and_both_normalization_derivatives",
+      "passed": true,
+      "exact_assertions": 20,
+      "retained_wick_pairings": 3,
+      "retained_direction_color_terms": 12
+    },
+    {
+      "name": "two_independent_complete_histories_and_product_derivatives",
+      "passed": true,
+      "exact_assertions": 6,
+      "mixed_and_double_rough_terms_retained": true
+    },
+    {
+      "name": "fixed_running_family_and_complete_reference_normalization",
+      "passed": true,
+      "exact_assertions": 24,
+      "all_original_periods_covered_by_analytic_proof": true,
+      "bare_reference_not_actual_scale": true
+    }
+  ],
+  "immutable_source_checks": [
+    {
+      "name": "current_and_ward.md",
+      "git_blob_sha": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "bytes": 17273
+    },
+    {
+      "name": "positive_mass_contact.md",
+      "git_blob_sha": "80ff6b6517f5e697022eba4751a2b6769a8e8566",
+      "sha256": "a2981f43fdd16c5ce07f74577e062d63fbac7d9015819271d12d61218c8c1d64",
+      "bytes": 10387
+    },
+    {
+      "name": "all_period_reference_determinant.md",
+      "git_blob_sha": "c239929abce5b30522320ee2889c30b3a3b1fab8",
+      "sha256": "1da27522828a69b7a6988551099ed02d12f4751f4fc34330364bf175acca893f",
+      "bytes": 21197
+    },
+    {
+      "name": "relative_current_endpoint_certificate.md",
+      "git_blob_sha": "f9d0c85f533ba487f0870fb211bdbc642c9d6941",
+      "sha256": "0a2a602226b1f84e27630dd307c1c89715a1928e3dec06f8ba33feb2d894dc7b",
+      "bytes": 8286
+    }
+  ],
+  "companion_proof_sha256": "4e9dc49f7635c5d16ee18b962af86f7d48cb7aaff4ed5e9fc47e7feb3680fcd6",
+  "physical_integral_executed": false,
+  "new_score_credit": "0",
+  "scope": "Actual complete rough contributions; comparison scale is the bare ordered reference, not the actual signal."
+}

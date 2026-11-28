@@ -1,0 +1,69 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/scope_45; distinct internal AI reviewer",
+  "input_commit": "015c166ec2a7d4a21ef26e006ceed4727db381cb",
+  "input_tree": "565cc585c266bc62f23b5adbe92d8d154b983987",
+  "map_version": "1.4.0",
+  "canonical_files_unchanged": [
+    {
+      "path": "n1/milestones/ledger.json",
+      "bytes": 1747462,
+      "git_blob": "789414e8b9e0d30e6597b959e58b0f8c9b6adaf5",
+      "sha256": "8feca2eab013148d6b22f8c331ddc541571ff76b660a23d1c5339564cbfde07d"
+    },
+    {
+      "path": "n1/milestones/assessment.json",
+      "bytes": 18896,
+      "git_blob": "0c505e0d4e96fcaebb80da386a5342212f9251c2",
+      "sha256": "36344bf21a05fd069142e61a6d1cd1f33b464c5ef6a08fe365c8ac92870e2af3"
+    },
+    {
+      "path": "coordination/assessment.json",
+      "bytes": 18896,
+      "git_blob": "0c505e0d4e96fcaebb80da386a5342212f9251c2",
+      "sha256": "36344bf21a05fd069142e61a6d1cd1f33b464c5ef6a08fe365c8ac92870e2af3"
+    },
+    {
+      "path": "n1/milestones/B08_refinement_1_4.md",
+      "bytes": 15733,
+      "git_blob": "30ade2d8014799b19211249bda3022a7e4898472",
+      "sha256": "902a0b9b2d1f60e26bf0bc3e5e33d45e9e93982fc539ed32c162ed2d3df1af08"
+    },
+    {
+      "path": "n1/milestones/workflow.md",
+      "bytes": 14886,
+      "git_blob": "4a534f07d3225027d5cf4a9badc47e7892e7b13c",
+      "sha256": "7504668f5cc6afdb527e3a070950c167a53a7df8b4cb780bdaf65a92ddd3599f"
+    }
+  ],
+  "reviewed_files": [
+    {
+      "role": "reviewed_current_proof",
+      "filename": "massive_rough_current_transport.md",
+      "bytes": 14035,
+      "sha256": "a12d719b86de2e38a7915f708e9cb26ff2bb27db7dfa7ebf71d3f1cbfb140100",
+      "git_blob": "502731cd30686b4995910091838a5c85aae90304"
+    },
+    {
+      "role": "distinct_analytic_review",
+      "filename": "massive_rough_current_analytic_review.md",
+      "bytes": 9551,
+      "sha256": "1da224666b420343654561d53bd2a05abe208241d87446b569b858dd9d88118a",
+      "git_blob": "9856e375988d8a2475c219d61e98625714ba5d23"
+    },
+    {
+      "role": "independent_author_replay",
+      "filename": "massive_rough_current_certificate.json",
+      "bytes": 2551,
+      "sha256": "05437d695548cf80bcb0f4c2b14d61b778a2894f388c4c936a036bf2b5a2eb19",
+      "git_blob": "3967a7d90edb8fcfa492738029cbfe2105d7ade9"
+    }
+  ],
+  "new_scoring_credit": "0",
+  "resulting_wilson_score": "2021/50",
+  "new_scoring_refinement_approved": false,
+  "scope": "Complete physical rough-current errors at the exact bare-reference rate; actual common-signal lower comparison and endpoint orientation remain open.",
+  "primary_author_groups_replayed": 5,
+  "author_assertions_replayed": 147,
+  "replay_is_additional_primary_groups": false,
+  "physical_integral_executed": false
+}

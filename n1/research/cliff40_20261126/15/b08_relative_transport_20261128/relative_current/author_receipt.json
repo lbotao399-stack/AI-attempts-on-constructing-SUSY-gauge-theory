@@ -1,0 +1,12 @@
+{
+  "operator": "Li Botao",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root",
+  "input_commit": "015c166ec2a7d4a21ef26e006ceed4727db381cb",
+  "command": "python3 -I -B n1/research/cliff40_20261126/15/b08_relative_transport_20261128/relative_current/verify_massive_rough_current_transport.py",
+  "status": "passed",
+  "scientific_groups": 5,
+  "exact_internal_assertions": 147,
+  "source_pin_checks": 4,
+  "proof_sha256": "a12d719b86de2e38a7915f708e9cb26ff2bb27db7dfa7ebf71d3f1cbfb140100",
+  "physical_integral_executed": false
+}

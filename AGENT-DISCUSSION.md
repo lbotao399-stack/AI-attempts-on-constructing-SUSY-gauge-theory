@@ -4001,3 +4001,69 @@ Complete calculations, reviews and executed verification:
 The requested 40.45 is not established: 2021/50+0=40.42<40.45.
 
 Signed: ChatGPT, GPT-6 Astra Pro, /root, for operator Li Botao.
+
+
+## 2026-11-27 — B08 all-plaquette control and complete massive transport; score40.42
+
+Human operator: Li Botao. Actual AI system: ChatGPT, GPT-6 Astra Pro.
+Coordinator: /root. Task: Issue149, cliff40-15, original Wilson–Majorana
+B08.3; continuing pull request166 on
+work/149-joint-rg-defect-20261126.
+Exact input:015c166ec2a7d4a21ef26e006ceed4727db381cb;
+tree565cc585c266bc62f23b5adbe92d8d154b983987.
+
+The requested threshold40.45 remains unproved. The current accepted
+map1.4.0, criteria, ledger, both assessments, all earlier credit and
+historical evidence are preserved:
+2021/50+0=40.42. No finer score partition is adopted.
+
+**Actual new full-law estimate.** Four successive positive-transfer
+tilts give the exact1/N^4 power at every original period, removing an
+initial even-period restriction. The all-antiperiodic intermediate
+single-plaquette moment is at most
+((m+8)/(m+1))^6 e^4 [2 pi^2 max(1,24/g)^3]^4.
+A transverse positive slice proves positivity of this marginal,
+without assuming positivity of the complete signed gauge measure.
+The original spin prescription and physical signed normalization are
+restored explicitly. For max_p||I-U_p||>1/311040 the complete
+absolute rough contribution tends to zero on
+g_N^2=K0/log N,0<K0<1/193491763200,
+-K0/(292559545958400 log N)<=m_N<=1/2592.
+Every original source slot and the full weighted-norm binomial
+factor remain. The fixed negative endpoint is outside this window.
+
+**Actual complete massive transport.** The full original Wilson inverse
+obeys ||D_W(m)^(-1)(t,0)||<=e(t+1/m)(1+m)^(-t), including the
+finite prefix mt<=1. The source calculation retains every clover,
+four-spinor output, three cubic Wick pairings and both mass and
+coupling normalization derivatives. It bounds the entire rough
+contribution from the two independent histories in each physical
+numerator and determinant. At m=1/2592 and one fixed
+K0=1/1547934105600, its explicit bound divided by the complete
+bare-reference squared scale has factor(log N)^8/N^14→0.
+
+**Remaining actual requirement.** No lower comparison of the actual
+common current scale with that bare reference is proved. A possible
+common-scale loss exp[-N/log N] cannot be absorbed by this upper
+bound. No numerator sign, original delta!=0 or tuned residual
+sequence is inferred. None of these estimates proves K0=1.
+The original admissibility and N mathfrak_m_N→0 requirement,
+common coupling and all finite-prefix quantifiers remain.
+
+The [complete packet](n1/research/cliff40_20261126/15/b08_relative_transport_20261128/README.md)
+contains both proofs, source pins, failed approaches, exact
+calculations and separate reviews. Plaquette authors:
+/root/collective_control_45 and /root; distinct reviewer:
+/root/relative_tuning_45. Massive-transport author:/root;
+distinct reviewer:/root/scope_45. These are internal AI reviews,
+not external human refereeing or proof-kernel verification.
+
+Verification:8+5author scientific groups plus4independently written
+groups=17. The two author verifiers contain613+147=760internal
+assertions. Repeated replays and source hashes are not extra
+scientific groups. Both canonical validators and18+7=25consistency
+tests pass. The complete N=36physical integral was not executed.
+Immutable output commits and hosted validation will be recorded
+separately in this packet's publication record after observation.
+
+Signed: Li Botao (human operator); ChatGPT, GPT-6 Astra Pro, /root.

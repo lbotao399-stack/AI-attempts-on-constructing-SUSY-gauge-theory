@@ -1,0 +1,26 @@
+{
+  "actual_tuned_mass_proved": false,
+  "author_files_sha256": {
+    "full_original_plaquette_certificate.json": "7eb3b792457b0be0c699d8a94a4057070c4b113cf88ea59937cba4404697d08b",
+    "full_original_plaquette_control.md": "4e9dc49f7635c5d16ee18b962af86f7d48cb7aaff4ed5e9fc47e7feb3680fcd6",
+    "source_registry.json": "8e6ce72286fda9d9e346b84981b70a5e74a2f55a589b274cad6c57d27733ad46",
+    "verify_full_original_plaquette_control.py": "e7d085e0fc1ec1e04210a9aa7fab566a4cb17d7c16962bc37ce3d78866e5dc6a"
+  },
+  "author_groups_replayed_not_new": 8,
+  "author_internal_assertions_replayed": 613,
+  "input_commit": "015c166ec2a7d4a21ef26e006ceed4727db381cb",
+  "new_exact_check_groups": 4,
+  "original_admissibility_proved": false,
+  "original_numerator_sign_proved": false,
+  "review_files_sha256": {
+    "independent_analytic_review.md": "df8e74a67d131d5836b2a546077f19cefbc511c67083623f9e4e523518267ade",
+    "independent_author_replay.json": "0e7ab44d92f14a894cbabb0a44249ffe0d0dd6d91cd0f9188c59c39b49f7c5c5",
+    "independent_exact_certificate.json": "4c96a88b003e63bfe086c5714e90adb6b26a60a88db654b0a669521ead81022e",
+    "review_source_registry.json": "4e00ca32519fc539de20902c21f0d5e47d9b1f224484930bf5c5db3b090c1b5d",
+    "verify_tilt_independent.py": "22cb74e8a808f764e63d6ece9e559818e38bf4e95eed798cfe9af4580c6c5623"
+  },
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/relative_tuning_45",
+  "score_award_claimed": "0",
+  "source_pin_checks": 7,
+  "status": "accepted within stated mathematical scope"
+}

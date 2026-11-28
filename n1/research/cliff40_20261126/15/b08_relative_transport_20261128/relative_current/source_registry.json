@@ -1,0 +1,44 @@
+{
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "commit": "015c166ec2a7d4a21ef26e006ceed4727db381cb",
+  "tree": "565cc585c266bc62f23b5adbe92d8d154b983987",
+  "sources": [
+    {
+      "number": 1,
+      "path": "n1/research/cliff40_20261126/15/b08_running_mass_20261128/global_source_control/sources/current_and_ward.md",
+      "local_name": "current_and_ward.md",
+      "git_blob_sha": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "size": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "number": 2,
+      "path": "n1/research/cliff40_20261126/15/b08_running_mass_20261128/thermal_mass_sign/sources/positive_mass_contact.md",
+      "local_name": "positive_mass_contact.md",
+      "git_blob_sha": "80ff6b6517f5e697022eba4751a2b6769a8e8566",
+      "size": 10387,
+      "sha256": "a2981f43fdd16c5ce07f74577e062d63fbac7d9015819271d12d61218c8c1d64"
+    },
+    {
+      "number": 3,
+      "path": "n1/research/cliff40_20261126/15/b08_massive_endpoints_20261128/reference/inputs/all_period_reference_determinant.md",
+      "local_name": "all_period_reference_determinant.md",
+      "git_blob_sha": "c239929abce5b30522320ee2889c30b3a3b1fab8",
+      "size": 21197,
+      "sha256": "1da27522828a69b7a6988551099ed02d12f4751f4fc34330364bf175acca893f"
+    },
+    {
+      "number": 4,
+      "path": "n1/research/cliff40_20261126/15/b08_massive_endpoints_20261128/relative_current_endpoint_certificate.md",
+      "local_name": "relative_current_endpoint_certificate.md",
+      "git_blob_sha": "f9d0c85f533ba487f0870fb211bdbc642c9d6941",
+      "size": 8286,
+      "sha256": "0a2a602226b1f84e27630dd307c1c89715a1928e3dec06f8ba33feb2d894dc7b"
+    }
+  ],
+  "current_packet_dependency": {
+    "path": "../plaquette_control/full_original_plaquette_control.md",
+    "sha256": "4e9dc49f7635c5d16ee18b962af86f7d48cb7aaff4ed5e9fc47e7feb3680fcd6",
+    "status": "separately reviewed coauthored current-packet theorem; immutable commit to be supplied at publication"
+  }
+}

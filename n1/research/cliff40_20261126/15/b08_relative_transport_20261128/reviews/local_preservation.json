@@ -1,0 +1,147 @@
+{
+  "input": {
+    "binding_sha256": "7cad4efc4cbe2df0d85a8dcaa2ca17a8c2f650c8d630194168b614bea9fb5d72",
+    "blob_count": 2645,
+    "complete_recursive_tree": true,
+    "git_trees_reconstructed": 403,
+    "root_tree": "565cc585c266bc62f23b5adbe92d8d154b983987"
+  },
+  "input_commit": "015c166ec2a7d4a21ef26e006ceed4727db381cb",
+  "local": {
+    "assessment_copies_byte_identical": true,
+    "canonical_files": [
+      {
+        "git_blob": "789414e8b9e0d30e6597b959e58b0f8c9b6adaf5",
+        "path": "n1/milestones/ledger.json",
+        "sha256": "8feca2eab013148d6b22f8c331ddc541571ff76b660a23d1c5339564cbfde07d"
+      },
+      {
+        "git_blob": "0c505e0d4e96fcaebb80da386a5342212f9251c2",
+        "path": "n1/milestones/assessment.json",
+        "sha256": "36344bf21a05fd069142e61a6d1cd1f33b464c5ef6a08fe365c8ac92870e2af3"
+      },
+      {
+        "git_blob": "0c505e0d4e96fcaebb80da386a5342212f9251c2",
+        "path": "coordination/assessment.json",
+        "sha256": "36344bf21a05fd069142e61a6d1cd1f33b464c5ef6a08fe365c8ac92870e2af3"
+      },
+      {
+        "git_blob": "30ade2d8014799b19211249bda3022a7e4898472",
+        "path": "n1/milestones/B08_refinement_1_4.md",
+        "sha256": "902a0b9b2d1f60e26bf0bc3e5e33d45e9e93982fc539ed32c162ed2d3df1af08"
+      },
+      {
+        "git_blob": "79199f63d6b34404779c96925d855ffddd0f4f9f",
+        "path": "n1/milestones/manage.py",
+        "sha256": "9bbe325760141d0184725ff6c2b51a0b08846236dbeace199c4a0198977a2549"
+      }
+    ],
+    "discussion": {
+      "appended_bytes": 3424,
+      "current_blob": "82d629e61df5348e1a189e8884925bc03a586fe5",
+      "current_bytes": 348608,
+      "input_blob": "63dbe7d78a393717db2c3f1100c5d73d9ebf9a75",
+      "input_bytes": 345184,
+      "prefix_unchanged": true
+    },
+    "map_version": "1.4.0",
+    "materialized_input_blobs_checked": 915,
+    "route_scores_rational": {
+      "native_corners": {
+        "denominator": 1,
+        "numerator": 26
+      },
+      "native_original": {
+        "denominator": 1,
+        "numerator": 25
+      },
+      "wilson_majorana": {
+        "denominator": 50,
+        "numerator": 2021
+      }
+    },
+    "unexpected_changed_input_blobs": [],
+    "unmaterialized_input_blobs": 1730,
+    "unmaterialized_preservation_requires_remote_tree": true
+  },
+  "packet_manifest": {
+    "B08_3_statuses": {
+      "B08.3": "partial",
+      "B08.3.1": "complete",
+      "B08.3.2": "complete",
+      "B08.3.3": "open",
+      "B08.3.4": "open",
+      "B08.3.5": "open"
+    },
+    "bookkeeping_tests_recorded_not_new_scientific_groups": 25,
+    "canonical_validation_receipt_checked": true,
+    "core_file_hashes_checked": 21,
+    "hosted_validation_claimed": false,
+    "manifest_sha256": "c73e8e2aaa3b2f48bd0e46e14dffc871f0e789daf7e5f538514bd7f4964552d5",
+    "no_new_completion": true,
+    "source_copies": [
+      {
+        "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+        "input_path": "n1/research/cliff40_20261126/15/b08_running_mass_20261128/global_source_control/sources/current_and_ward.md",
+        "packet_file": "plaquette_control/sources/current_and_ward.md"
+      },
+      {
+        "git_blob": "e43f6139774cd87ca54f764fa8f9705667c8726c",
+        "input_path": "n1/research/cliff40_20261126/15/b08_defect/saturation/sources/all_slab_majorana_transfer.md",
+        "packet_file": "plaquette_control/sources/all_slab_majorana_transfer.md"
+      },
+      {
+        "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+        "input_path": "n1/research/cliff40_20261126/15/b08_running_domain/signal/sources/source_transfer_theorem.md",
+        "packet_file": "plaquette_control/sources/source_transfer_theorem.md"
+      },
+      {
+        "git_blob": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+        "input_path": "n1/research/cliff40_20261126/15/b08_theta_interface_control/scope/sources/wilson_mass_normalization.md",
+        "packet_file": "plaquette_control/sources/wilson_mass_normalization.md"
+      },
+      {
+        "git_blob": "8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5",
+        "input_path": "n1/research/cliff40_20261126/15/b08_massive_endpoints_20261128/reference/inputs/compact_ward_root.md",
+        "packet_file": "plaquette_control/sources/compact_ward_root.md"
+      },
+      {
+        "git_blob": "660e2b2603ecc9be981fe0d4b638de71fb2d70b8",
+        "input_path": "n1/research/cliff40_20261126/15/b08_running_mass_20261128/global_source_control/complete_source_block_improvement.md",
+        "packet_file": "plaquette_control/sources/complete_source_block_improvement.md"
+      },
+      {
+        "git_blob": "098696d30c093d967eeabc293265476f771309bc",
+        "input_path": "n1/research/cliff40_20261126/15/b08_running_mass_20261128/global_source_control/sources/conditional_energy_tails.md",
+        "packet_file": "plaquette_control/sources/conditional_energy_tails.md"
+      },
+      {
+        "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+        "input_path": "n1/research/cliff40_20261126/15/b08_running_mass_20261128/global_source_control/sources/current_and_ward.md",
+        "packet_file": "relative_current/sources/current_and_ward.md"
+      },
+      {
+        "git_blob": "80ff6b6517f5e697022eba4751a2b6769a8e8566",
+        "input_path": "n1/research/cliff40_20261126/15/b08_running_mass_20261128/thermal_mass_sign/sources/positive_mass_contact.md",
+        "packet_file": "relative_current/sources/positive_mass_contact.md"
+      },
+      {
+        "git_blob": "c239929abce5b30522320ee2889c30b3a3b1fab8",
+        "input_path": "n1/research/cliff40_20261126/15/b08_massive_endpoints_20261128/reference/inputs/all_period_reference_determinant.md",
+        "packet_file": "relative_current/sources/all_period_reference_determinant.md"
+      },
+      {
+        "git_blob": "f9d0c85f533ba487f0870fb211bdbc642c9d6941",
+        "input_path": "n1/research/cliff40_20261126/15/b08_massive_endpoints_20261128/relative_current_endpoint_certificate.md",
+        "packet_file": "relative_current/sources/relative_current_endpoint_certificate.md"
+      }
+    ],
+    "source_copies_checked": 11,
+    "unique_source_blobs": 10
+  },
+  "remote_preservation": null,
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/relative_tuning_45",
+  "scope": "bookkeeping and byte preservation; no scientific credit",
+  "score_award": "0",
+  "status": "passed_materialized_inputs_remote_tree_pending"
+}

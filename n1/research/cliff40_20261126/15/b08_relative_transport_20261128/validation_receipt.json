@@ -1,0 +1,52 @@
+{
+  "input_commit": "015c166ec2a7d4a21ef26e006ceed4727db381cb",
+  "input_tree": "565cc585c266bc62f23b5adbe92d8d154b983987",
+  "commands": [
+    {
+      "command": "python -I -B coordination/manage.py check",
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "cd21a3",
+        "wall_time_seconds": 0.000024487,
+        "exit_code": 0,
+        "original_token_count": 29,
+        "output": "Coordination check passed: 19 tasks, 22 PR snapshots, pinned assessment intact. No scientific proof certification.\n"
+      }
+    },
+    {
+      "command": "python -I -B coordination/test_manage.py",
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "b5b9fe",
+        "wall_time_seconds": 0.001740666,
+        "exit_code": 0,
+        "original_token_count": 30,
+        "output": "..................\n----------------------------------------------------------------------\nRan 18 tests in 0.026s\n\nOK\n"
+      }
+    },
+    {
+      "command": "python -I -B n1/milestones/manage.py check",
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "751b2a",
+        "wall_time_seconds": 0.004115332,
+        "exit_code": 0,
+        "original_token_count": 86,
+        "output": "{\"valid\": true, \"milestones\": 75, \"total_points\": 100, \"route_scores\": {\"native_original\": 25, \"native_corners\": 26, \"wilson_majorana\": 40.42}, \"main_only_route_scores\": {\"native_original\": 20, \"native_corners\": 21, \"wilson_majorana\": 0}, \"headline\": 40.42, \"cross_route_coverage\": 40.42, \"atomic_gates\": 85, \"assessment_state\": \"reviewed\"}\n"
+      }
+    },
+    {
+      "command": "python -I -B n1/milestones/test_tuning_refinement_scoring.py",
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "efba29",
+        "wall_time_seconds": 0.61268195,
+        "exit_code": 0,
+        "original_token_count": 316,
+        "output": "test_all_32_scientific_leaf_subsets_and_no_parent_double_credit (__main__.TuningRefinementAccounting.test_all_32_scientific_leaf_subsets_and_no_parent_double_credit) ... ok\ntest_every_original_record_and_prior_credit_is_preserved (__main__.TuningRefinementAccounting.test_every_original_record_and_prior_credit_is_preserved) ... ok\ntest_exact_old_evidence_baseline_and_accounting_only_delta (__main__.TuningRefinementAccounting.test_exact_old_evidence_baseline_and_accounting_only_delta) ... ok\ntest_four_historical_archives_and_prior_rendering_are_preserved (__main__.TuningRefinementAccounting.test_four_historical_archives_and_prior_rendering_are_preserved) ... ok\ntest_reject_accounting_as_new_proof_and_inconsistent_baseline (__main__.TuningRefinementAccounting.test_reject_accounting_as_new_proof_and_inconsistent_baseline) ... ok\ntest_reject_repeat_credit_in_both_ledger_and_copied_snapshot (__main__.TuningRefinementAccounting.test_reject_repeat_credit_in_both_ledger_and_copied_snapshot) ... ok\ntest_reject_wrong_divisor_dual_anchor_and_missing_anchor (__main__.TuningRefinementAccounting.test_reject_wrong_divisor_dual_anchor_and_missing_anchor) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 0.655s\n\nOK\n"
+      }
+    }
+  ],
+  "consistency_test_count": 25,
+  "scientific_proof_certification": false
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "authors": [
+    "ChatGPT, GPT-6 Astra Pro, /root/collective_control_45",
+    "ChatGPT, GPT-6 Astra Pro, /root"
+  ],
+  "input_commit": "015c166ec2a7d4a21ef26e006ceed4727db381cb",
+  "input_tree": "565cc585c266bc62f23b5adbe92d8d154b983987",
+  "scientific_grouped_exact_checks": 8,
+  "exact_internal_assertions": 613,
+  "source_pin_checks": 7,
+  "fresh_default_replay": "PASS",
+  "command": "python3 verify_full_original_plaquette_control.py",
+  "root_contributions": [
+    "Arbitrary-period four-axis positive Wilson tilt and Schatten Holder dissemination",
+    "Transverse-slice single-plaquette marginal positivity at signed mass"
+  ],
+  "files": [
+    {
+      "path": "full_original_plaquette_control.md",
+      "bytes": 23471,
+      "sha256": "4e9dc49f7635c5d16ee18b962af86f7d48cb7aaff4ed5e9fc47e7feb3680fcd6",
+      "git_blob": "049415c964da9da67e1005bd824e5d5f7a6005a7"
+    },
+    {
+      "path": "verify_full_original_plaquette_control.py",
+      "bytes": 18102,
+      "sha256": "e7d085e0fc1ec1e04210a9aa7fab566a4cb17d7c16962bc37ce3d78866e5dc6a",
+      "git_blob": "20c22fae4d17d7dd9d3e96cf832e8a764f7bf184"
+    },
+    {
+      "path": "source_registry.json",
+      "bytes": 2107,
+      "sha256": "8e6ce72286fda9d9e346b84981b70a5e74a2f55a589b274cad6c57d27733ad46",
+      "git_blob": "9ba87a48c90a0676b74784df34e1a46b71044a99"
+    },
+    {
+      "path": "full_original_plaquette_certificate.json",
+      "bytes": 4577,
+      "sha256": "7eb3b792457b0be0c699d8a94a4057070c4b113cf88ea59937cba4404697d08b",
+      "git_blob": "41857f9abd7d603c53405294070ad6ba0d21c34b"
+    }
+  ],
+  "scope": {
+    "all_original_fields_and_source_coefficients_retained": true,
+    "original_signed_physical_partition_preserved": true,
+    "full_N_36_physical_integral_evaluated": false,
+    "all_plaquette_rough_complement_controlled_on_stated_mass_and_coupling_domain": true,
+    "ward_delta_nonvanishing_proved": false,
+    "actual_tuned_mass_proved": false,
+    "score_increment": "0"
+  },
+  "review": "Distinct internal AI review by /root/relative_tuning_45 is supplied separately."
+}

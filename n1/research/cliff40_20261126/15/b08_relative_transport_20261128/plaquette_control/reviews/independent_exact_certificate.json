@@ -1,0 +1,71 @@
+{
+  "actual_numerator_sign_proved": false,
+  "actual_tuning_proved": false,
+  "checks": [
+    {
+      "all_spacetime_sites": 81,
+      "exact_integer_traces": [
+        {
+          "all_antiperiodic_trace_of_twice_hopping_power": 0,
+          "length": 1,
+          "original_trace_of_twice_hopping_power": 0
+        },
+        {
+          "all_antiperiodic_trace_of_twice_hopping_power": 0,
+          "length": 2,
+          "original_trace_of_twice_hopping_power": 0
+        },
+        {
+          "all_antiperiodic_trace_of_twice_hopping_power": -31104,
+          "length": 3,
+          "original_trace_of_twice_hopping_power": 15552
+        }
+      ],
+      "name": "entire_period_three_hopping_and_seam_winding",
+      "original_majorana_coordinates": 972,
+      "passed": true,
+      "retained_colors": 3,
+      "retained_spinors": 4
+    },
+    {
+      "name": "exact_tilt_scalars_and_noncommuting_full_trace_words",
+      "passed": true,
+      "periods": [
+        3,
+        4,
+        5,
+        6,
+        9,
+        12,
+        36
+      ],
+      "zero_coupling_endpoint_kept": true
+    },
+    {
+      "all_plaquette_planes": 6,
+      "gauge_cube_moment_exponent": 4,
+      "name": "original_SU2_action_and_full_volume_prefactors",
+      "passed": true,
+      "pfaffian_moment_exponent": 6,
+      "plaquette_action_over_fundamental_distance_squared": "2"
+    },
+    {
+      "alternative_without_marginal_positivity_tilt_penalty": "exp(2 lambda)",
+      "coefficientwise_all_source_degrees_retained": true,
+      "complete_raw_source_dimensions": [
+        12,
+        972
+      ],
+      "name": "signed_good_set_and_complete_exterior_source_algebra",
+      "passed": true,
+      "signed_Markov_used": false
+    }
+  ],
+  "exact_scientific_check_groups": 4,
+  "full_N36_physical_integral_evaluated": false,
+  "input_commit": "015c166ec2a7d4a21ef26e006ceed4727db381cb",
+  "new_credit_claimed": "0",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/relative_tuning_45",
+  "schema_version": 1,
+  "status": "passed"
+}
