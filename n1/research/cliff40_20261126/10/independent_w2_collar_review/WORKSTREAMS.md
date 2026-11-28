@@ -792,3 +792,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C16 two distant p1 radial islands, full p2; exact nonzero-offset raw moment subdivision and explicit missing cross-region covariance receiver. See [packet](./c16_p1_islands/README.md).
 
 - E07 positive 16-node exact moment rule on the entire tested even axial block and a strict native coupled-mode holdout. See [packet](./e07_native_positive_spatial16/README.md).
+
+- B08 strict original-law magnetic contrast and separated-spectrum bound; no sufficient quantitative physical margin claimed. See [packet](./b08_magnetic_contrast_positive/README.md).
