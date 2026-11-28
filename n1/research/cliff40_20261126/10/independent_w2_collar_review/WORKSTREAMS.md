@@ -840,3 +840,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - Make the original B08 anisotropic response lower bound explicit. See [packet](./b08_physical_anisotropic_tower_lower/README.md).
 
 - Enclose the complete original C15 seam signs on a frustrated open stratum. See [packet](./c15_full_sign_defect_seam/README.md).
+
+- Verify a genuine B08 transverse bypass with its Pfaffian correction. See [packet](./b08_original_two_line_bypass/README.md).
