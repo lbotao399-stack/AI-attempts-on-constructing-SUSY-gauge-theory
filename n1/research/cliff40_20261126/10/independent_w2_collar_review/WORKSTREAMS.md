@@ -1124,3 +1124,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - **#182 independent math review (19:12 UTC):** [Raw-leg endpoint-frozen TC-4 repair](two_cutoff_endpoint_functional/README.md). Endpoint lower floor does not control literal TC-3 hybrids. 16 exact controls, no scientific acceptance.
 
 - **D4 magnetic low-degree (19:16 UTC):** [Nonzero native spatially smeared raw cofactor](d4_magnetic_spatial_witness/README.md). No full signed integral, prescribed onsite source, tuned-path or scale conclusion.
+
+- **C15 macroscopic flux (19:20 UTC):** [Quantized local-small curvature obstruction to flat-chart approximation](c15_quantized_loop_obstruction/README.md). Exact rooted-loop sufficient input and no all-law gap claim.

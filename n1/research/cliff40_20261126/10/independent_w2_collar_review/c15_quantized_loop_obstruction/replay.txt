@@ -1,0 +1,4 @@
+N=4: every periodic plaquette has phase 1/16; adjoint rectangle phase 1/8
+N=8: every periodic plaquette has phase 1/64; adjoint rectangle phase 1/8
+N=12: every periodic plaquette has phase 1/144; adjoint rectangle phase 1/8
+N=36: every periodic plaquette has phase 1/1296; adjoint rectangle phase 1/8
