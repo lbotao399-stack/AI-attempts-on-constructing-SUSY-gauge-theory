@@ -1,0 +1,43 @@
+actual native Wilson faces per link and shared [6, 6, 1]
+actual interpolation tilted receipt L1 [1.9866903791851152, 1.838311039139044, 0.11939698300314248, 1.7041467527125123, 0.10812283620706112, 0.005235418494258826]
+original parent chiral node 0
+original parent chiral node 1
+original parent chiral node 2
+original parent chiral node 3
+original parent chiral node 4
+original parent chiral node 5
+original parent chiral node 6
+original parent chiral node 7
+original parent chiral node 8
+original parent chiral node 9
+original parent chiral node 10
+original parent chiral node 11
+original parent chiral node 12
+original parent chiral node 13
+original parent chiral node 14
+original parent chiral node 15
+original parent chiral node 16
+original parent chiral node 17
+original parent chiral node 18
+native three-open mixed probe (Fraction(-47, 100), Fraction(-47, 100)) (0.36094719662010627, 0.36100022068568705)
+native three-open mixed probe (Fraction(-47, 100), Fraction(-47, 200)) (0.47072384710553916, 0.47079281635981574)
+native three-open mixed probe (Fraction(-47, 100), Fraction(0, 1)) (0.6007669143122454, 0.6008547724762857)
+native three-open mixed probe (Fraction(-47, 100), Fraction(47, 200)) (0.752793146352625, 0.7529030865071967)
+native three-open mixed probe (Fraction(-47, 100), Fraction(47, 100)) (0.9285192913390782, 0.9286547559246489)
+native three-open mixed probe (Fraction(-47, 200), Fraction(-47, 200)) (0.6138874035403711, 0.6139771674710348)
+native three-open mixed probe (Fraction(-47, 200), Fraction(0, 1)) (0.7834811037564234, 0.783595501373209)
+native three-open mixed probe (Fraction(-47, 200), Fraction(47, 200)) (0.9817438193450989, 0.9818870148564952)
+native three-open mixed probe (Fraction(-47, 200), Fraction(47, 100)) (1.2109144218978, 1.2110909047110505)
+native three-open mixed probe (Fraction(0, 1), Fraction(47, 200)) (1.252962235183681, 1.2531448254916868)
+native three-open mixed probe (Fraction(0, 1), Fraction(47, 100)) (1.545443951247525, 1.5456690248717195)
+native three-open mixed probe (Fraction(47, 200), Fraction(47, 200)) (1.5700288536072022, 1.570257498217626)
+native three-open mixed probe (Fraction(47, 200), Fraction(47, 100)) (1.9365241343544932, 1.936806012839168)
+native three-open mixed probe (Fraction(47, 100), Fraction(47, 100)) (2.3885712261849443, 2.3889187650459083)
+direct parent mixed-node variance-difference bracket (-7.579174053151777e-05, 7.858618604521757e-05)
+actual derivative accepted slope parent (0.9969396106071927, 0.9969442032263455)
+verified relative three-open mixed normalized node transfer 7.256004119384592e-05
+uniform ratio numerical precision coefficients 316.3143503847895 214.03349932095972
+same physical node actual cross-block squared Frobenius centered 4.243516610042246e-06 ; replay node geometry ([Fraction(3, 5), Fraction(4, 5), Fraction(0, 1), Fraction(0, 1)], [Fraction(3, 5), Fraction(4, 5), Fraction(0, 1), Fraction(0, 1)])
+source squared-norm uncertainty less than 2.1594287331698527e-09
+exact Pf contact block factorization and strict physical contact witness verified
+directed finite original log-odds witness 7.276748303377771e-08 1.1717533131506986e-07

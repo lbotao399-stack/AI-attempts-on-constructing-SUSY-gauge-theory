@@ -1,0 +1,35 @@
+# C15 directed chiral mixed-pressure precision on actual positive quotient
+
+Original native selected AP N6→2, βW=8,m=−1/2592,b=1, genuine Wilson/Pf and Q_o source. Original full .003 cap + all-free outer law for all analytic identities below; also true measured z=log2 **root-invariant** Kbar marginal when the exact actual selection is kept in every partition. Original source October 3456e5e75cf8d4cd558955a5c7638fba2d68f464 and NOTE15 17afe8b9a789252b287ff4faab11af546ad16052/e1a695158d0d8dc34b9537e7fa439afc77c68f79; preceding full quotient pressure trade 333d0141ac0019a263dac7007f6aec49bc1b49ff5ffab91112dd87d18f9d37cd. Actual new numerical nodes below are on genuine three-open tag-free flat reference only, original q,r,s from 86ff1e3b51c4b2fdde9f7dc684eee625b81433467da3613278e25b925b8b4864, not full-support pressure values.
+
+## Chiral splitting and robust error receiver
+
+Use actual P_±=(I±γ5)/2 on marked coarse spin/color. Probe the SAME physical raw integral F(u,v) with original lift L+Q_o^*(u P_+ + v P_-)Q_o, apart from original W·Pf/optional actual Kbar unchanged. This modifies charge-skew rank≤6 in each variable. Therefore normalized q(u,v)=F(u,v)/D is bidegree≤3,3 with D=F(0,0). Both variable blocks commute with color and are root-invariant. All points |u|,|v|≤.47 are physically admissible positive: original L has real accretivity >.4726, combined original lift change norm≤max(|u|,|v|), and positive real Pf orientation follows continuously. Small projected det I+(uP_++vP_-)B has true singular floor >.529 by ||B||<1.001, not a noise-only approximation. Native x3/color reflection exactly sends P+↔P− while preserving same source-free support; q(u,v)=q(v,u) even in measured root-invariant law, not a claim of independent relative signs.
+
+Diagonal u=v gives old scalar pressure; anti-diagonal u=−v gives pseudoscalar pressure. Hence Δ=4 (log F)_uv(0,0)=4[q_uv−p²], with p=q_u=q_v by native reflection and q(0,0)=1. Actual p=3−E[T], no redefined charge. For v0=47/100 the one-dimensional derivative of any degree≤3 polynomial is exactly
+    D_1 f=(4/(3v0))[f(v0/2)−f(−v0/2)]−(1/(6v0))[f(v0)−f(−v0)].
+The absolute weight sum L=3/v0=300/47. Tensorize twice to recover q_uv, and use four axis nodes for p; reflection reduces 16 Cartesian nodes to 10, for **14 distinct positive normalized ratios plus physical D**. Previous scalar/axial basis used 9 ratios but larger derivative noise amplification. Under absolute ε common normalized ratio errors,
+    |Δhat−Δ| ≤ [4L²+8|p|L] ε +4(L ε)^2.
+Global physical |p|≤3.003 from ||S−.5I||<.501 gives factor <317 (previous simple degree-six stencil <602); if a valid same-law p bound ≤1 then <215. For example requiring a whole-law absolute pressure error ≤1e−6 accepts **ε≤3.1e−9** with the universal bound, before any independent sample/concentration budget. If target sign uses δ margin in the prior same-law Clifford expression, price this pressure error multiplied by γ/36 (γ=1.00522). Explicitly do not use these probe ratios independently normalized after separate changes in support/law, or apply a relative likelihood bound directly to signed differences.
+
+## Pointwise positive chiral contact, not a global sign proof
+
+In the actual native Schur B=Q_o L^-1 Q_o^*, B*=γ5 B γ5 and Re B≥0 by positive accretive L. Write S=B_{+-}; both B_{++},B_{--} are Hermitian positive semidefinite and B_{-+}=−S*. At any real admissible u,v the deformed B_{uv} retains both facts. Thus the true history mixed log curvature is −½ tr(P+ B_uv P− B_uv)=½||S_uv||_F²≥0. Full log pressure adds Cov(3−T−U,3−T+U)=Var(T)−Var(U), which is NOT guaranteed nonnegative; no physical sign follows from the positive local contact.
+
+For positive finite u,v the actual same-history positive ratio f(u,v)=sqrt(det(I+(uP_++vP_-)B)) obeys exact block elimination:
+  f(u,v)/[f(u,0) f(0,v)] = sqrt det(I+uv D_v^-1/2 S* A_u^-1 S D_v^-1/2),
+  A_u=I+u B_{++}, D_v=I+v B_{--}.
+The right correction PSD. Taking log and M=1.001 uniform raw B norm gives the directed contact width
+  [uv/(2(1+uM)(1+vM)(1+uv M²))] ||S||_F²
+    ≤ log ratio ≤ (uv/2) ||S||_F².
+Proof from spectral bounds of A_u,D_v and t/(1+t_max)≤log(1+t)≤t for nonnegative eigenvalues. At probe magnitudes .235,.235 lower factor relative to upper is >.62. This makes actual finite mixed root-invariant contact a testable nonnegative aggregate if evaluated on each same-law history first; log of independently averaged pressure ratios does NOT equal that mean. The code independently checks literal exact Gaussian-rational block determinant factorization at a genuine nontrivial q/r nodal field and verifies strict nonzero cross block beyond original full-source residual, not a synthetic contact matrix. At actual q=r=(3/5,4/5,0,0), projected squared cross Frobenius 4.24351661e−6 has directed uncertainty <4.5e−11, giving strict finite normalized same-history log odds in (7.2e−8,1.18e−7) at u=v=.235.
+
+## Actual three-open probe implementation and honest cancellation test
+
+Reacquire literal original 54 AP endpoint+source RHS from existing native flat stencil; whole original fixed-q/r values from same actual 19 bidegree-four Haar Wilson/Pf polynomial integration. Verified full projected B error <5e−9 after original exact full integer residual, exact Gaussian rational det and positive sqrt per real joint node. Native full 12∶6 source fill by actual charge antiunitary. For all fourteen distinct q(u,v), compute directed connected-parent intervals using original shared Wilson tilt; h=±.235,±.47 evaluated directly for both chiral phases. Opening actual remote s changes relative q probe means by <7.257e−5, derived from actual angular nuclear B perturbation weighted by E δ_s²≤1.13R/4 and true Pf mixed guard R<1.00002. All fourteen full-three-open normalized values remain strictly positive with relative half-width <7.5e−5. Examples q(−.47,−.47)∈(.36094719,.36100023), q(.47,.47)∈(2.38857122,2.38891877); full packet prints all values.
+
+Parent mixed node p-axis derivative returns [0.99693961,0.99694421], consistent with independently known physical scalar trace mean 2.003058… and literal U=0 by fixed x3 topology. Direct finite mixed-node subtraction gives interval roughly [−7.58e−5,+7.86e−5] for Δ in original parent, intersecting the previous much tighter positive centered Δ∈[1.3961710,1.3983167]e−6 but **not sign-determining by itself**. Previous true three-open centered positive bracket [1.0953401,1.7358491]e−6 remains independent. This explicitly verifies why mild relative error on individually well-conditioned positive probes still cannot resolve a tiny full-pressure curvature without centered/correlated data. No new ambient pressure or sign inferred and no normalized observables on different measures combined.
+
+Replay OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 python -I -B -W error native/probe_chiral.py with pinned original helpers/conda scipy/sympy. CPU exact replay; no GPU or sampling.
+
+shasum -a 256 c15_native_chiral_mixed_precision.md

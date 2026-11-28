@@ -1016,3 +1016,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C14: [original full x polar-area macro complement](c14-native-macro-complement-full-x-polar-area/README.md) integrates the complete physical x S2 at the true middle radial node and the whole authentic quiet-link exterior, under actual p/r radial and same original D. Signed paired regions are broad and their unknown strip <3.356e-9 conditional mass. This is neither full x radius jointly nor ambient/tuned.
 
 - B09: [low-action exact native magnetic stripe](b09-native-low-action-stripe-all-neutral-modes/README.md) keeps the full marked open B9, both true endpoints and all spectator modes, betaA<.001. It proves a conditional sign with relative margin >=1/5185, not a lower likelihood or sign of the whole native outer Haar integral.
+
+- C15: [original chiral mixed probe precision](c15-native-chiral-mixed-precision/README.md) halves generic probe error amplification, verifies positive real finite-node chiral contact and replays 14 original three-open probe values. Direct signed ambient Δ remains unpaid; note carefully separates covariance from PSD contact.
