@@ -1,0 +1,38 @@
+{
+  "scope": "18 native left odd cut with actual fifth cycle, 56 held; canonical perpendicular all source axes",
+  "cycle_rank": 5,
+  "E": 694,
+  "centered_E": 390,
+  "existing_unaries_removed_monopole_ratio_plus_over_minus": [
+    "0.980024912128",
+    "0.980024932130"
+  ],
+  "physical_ell1_over_ell0_at_a_c_plus": [
+    "0.000000000007",
+    "0.000000000008"
+  ],
+  "canonical_finite_upper": "-2.184284426111",
+  "canonical_true_upper": "-1.754986264404",
+  "exact_raw_overlap_24": true,
+  "independent_corridor_value_k_overlap_16": true,
+  "physical_transfer_costs_outward": [
+    "0.078529640187",
+    "0.350592932579",
+    "0.066825157239",
+    "0.000175588942"
+  ],
+  "wide_transfer_total_upper": "0.496123318945",
+  "new_corridor_eps": "0.000000019926",
+  "new_corridor_eps_k": "0.000007173301",
+  "sha256": {
+    "ifleft74-cycle5/radial.cpp": "7b629da1d1d62234052929a0ae7dee6f83402086810e4728850e5d7e2fe7cff5",
+    "ifleft74-cycle5/rank.py": "98dfeeb4af42bf39c29c6a4d39f44e026dc46c6474abbd525d7bc07e824e0d16",
+    "ifleft74-cycle5/geometry.json": "61afd7365e470471509cc257f3fa44fb822a36d370f54001a56fd6b2b02a6f4c",
+    "ifleft74-cycle5/all145.csv": "6179a436838756c49ffa1d15896daf8a763d8e95f7af6dfb7da99c1036435b23",
+    "ifleft74-cycle5/join145.csv": "633796ff7cb461237153f9f28a1cc194a50e13de8d3a195bf8f9c1dfa94ab966",
+    "ifleft74-cycle5/all151.csv": "b7a0b91e3214db930577f3439cf0ce873f8cdc9519daa7c628cd79dab6f0cf4b",
+    "ifleft74-cycle5/join151.csv": "5beb8291d5daeb2f8fd0f66a0c08f3fcf24951f393040f1c812689d57fd85041",
+    "ifleft74-cycle4/g-average-verified.json": "3e5cd951f24ebb5759a73c4108de45a4d2695e0d03835899dea3bd14919a67b7",
+    "ifleft74-cycle4/budget.json": "e0f4bdd60c32239d257fd46c15973eef6dc813af6ead01f3b6587e03259a1b28"
+  }
+}

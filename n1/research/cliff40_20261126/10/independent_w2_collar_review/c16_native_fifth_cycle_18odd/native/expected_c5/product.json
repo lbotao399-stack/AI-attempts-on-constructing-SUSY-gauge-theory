@@ -1,0 +1,122 @@
+{
+  "scope": "eighteen native left odds with true fifth cycle, other 56 left odds/exterior held; arbitrary source and p2 axes and independent spectator radials; full selected radial product",
+  "p1_radial": [
+    "-3/5",
+    "3/5"
+  ],
+  "p2_radial": [
+    "-4/5",
+    "-5/13"
+  ],
+  "tensor_bernstein_degree": [
+    144,
+    48,
+    12
+  ],
+  "raw_overlap_intervals": 2216760,
+  "independent_native_marginal_comparisons": 75816,
+  "native_three_panel_proofs": {
+    "145/0": [
+      [
+        "0",
+        "1/4",
+        "-0.638823888795"
+      ],
+      [
+        "1/4",
+        "1/2",
+        "-1.365300422822"
+      ],
+      [
+        "1/2",
+        "1",
+        "-1.663159786279"
+      ]
+    ],
+    "145/1": [
+      [
+        "0",
+        "1/4",
+        "-0.636927551854"
+      ],
+      [
+        "1/4",
+        "1/2",
+        "-1.363366594237"
+      ],
+      [
+        "1/2",
+        "1",
+        "-1.661122569694"
+      ]
+    ],
+    "151/0": [
+      [
+        "0",
+        "1/4",
+        "-0.638823888708"
+      ],
+      [
+        "1/4",
+        "1/2",
+        "-1.365300422738"
+      ],
+      [
+        "1/2",
+        "1",
+        "-1.663159786191"
+      ]
+    ],
+    "151/1": [
+      [
+        "0",
+        "1/4",
+        "-0.636926213316"
+      ],
+      [
+        "1/4",
+        "1/2",
+        "-1.363365294278"
+      ],
+      [
+        "1/2",
+        "1",
+        "-1.661121199133"
+      ]
+    ]
+  },
+  "finite_upper_outward": "-0.636926213316",
+  "physical_upper_outward": "-0.140802894369",
+  "three_transfer_costs_outward": [
+    "0.078529640187",
+    "0.350592932579",
+    "0.066825157239",
+    "0.000175588942"
+  ],
+  "raw_partition_lower_relative_same_spectators_canonical_axis": "1/3500000",
+  "sha256": {
+    "ifleft74-cycle5/verified.json": "6fe5145c2c3cf8a420661d9b0ff8a0d56ca0b078ebf59ba14ee5f76239edf3f4",
+    "ifleft74-cycle5/geometry.json": "61afd7365e470471509cc257f3fa44fb822a36d370f54001a56fd6b2b02a6f4c",
+    "ifleft74-loop2/product/make.py": "ea2622eb323e912177a0a80ee50f396c0fd7c208ada74dcf7cafeb28cc0773bd",
+    "ifleft74-loop2/product/mat.inc": "740f73c7f960212ea82a382b3191db304e73ced9a14c708d36549aa95f03795e",
+    "ifleft74-loop2/product/end.inc": "c3780039e72a1c70321ac03cfd67684570e7f3f30460518cd6f29206b3eddca6",
+    "ifleft74-loop2/product/run.cpp": "139e2f810ae4e6b9233cfa514b9b6f618332c9b1bbff49902a6ef123ec2c2aeb",
+    "ifleft74-loop2/product/panel.cpp": "e27ee3b370517840d7119e31885e6409346647685adc214567e3de1bdb9abe75",
+    "ifleft74-loop2/product/cross.cpp": "9c6ab33e66ba23f51b5fad48e2acc2d52d98f08875e13d5177b3289b62fa019e",
+    "ifleft74-loop2/product/den.py": "918b1ca214a61d9e98f65fb20ef2c211fd5336c2335af2544fdd5afc3d627783",
+    "ifleft74-loop2/product/den.txt": "88b43b7386f4289ba9e2bcbe64f25e506e2039b88efa55ae95021385596b5841",
+    "ifleft74-cycle5/product/run.sh": "64b96be8909999b626596589b97b854274198b4db549d9e80d1ac568bec61a4e",
+    "ifleft74-cycle5/product/cross.py": "9ebf98ec100983f119c649fabd299473fbc3e6f62c1b95f3d86d2a212d98466f",
+    "ifleft74-cycle5/product/low.csv": "dfd384b3ab573460e8d8c5f1e0d96514dfc8f54893bd135453a5b62a841dd487",
+    "ifleft74-cycle5/product/high.csv": "c81d9d6c2b63cccf970cea9fe9673cd72a7806c9fbc3300935d77ba4c8435615",
+    "ifleft74-cycle5/product/mid.csv": "9577bd01feca974d8f98a3797aeb246c93e852e52e1df3ed79eeb8b03486b656",
+    "ifleft74-cycle5/product/a145.csv": "ffb2e691729593c1ca8a39ab21ae25389115e03215b988afc07007cd1760aeb1",
+    "ifleft74-cycle5/product/a151.csv": "6a2beb6f14ba41f845724f75b727a288b87746b0723790ed68de4778bec612b5",
+    "ifleft74-cycle5/product/cross.log": "f4c882b8162544bd5390e37588a688fc7aaa436f238366094a6650a9789fe2b2",
+    "ifleft74-cycle5/product/cross-shared.log": "c4956d209782834868513a6bdcd4a1f70c02815f16467933ad5dcc39df869673",
+    "ifleft74-cycle5/product/gate0.log": "5fc219a3a2a128dca2370b8a18fe807296f9a51e37ca8e7f8a18b43b911f6815",
+    "ifleft74-cycle5/product/gate1.log": "27b1efff8696331a99f5f9cd6b6347fe17c72d4dc4a4690723a26f55223846d7",
+    "ifleft74-cycle5/product/gate151-0.log": "7b414e5d1de84644d0e94d3df5507e99e019f2ab82018992db90b67fe910986b",
+    "ifleft74-cycle5/product/gate151-1.log": "b3316e3dc0dc41918d56603546b0d23cb353832ec1092bd6714488b85bb9e59a"
+  }
+}
