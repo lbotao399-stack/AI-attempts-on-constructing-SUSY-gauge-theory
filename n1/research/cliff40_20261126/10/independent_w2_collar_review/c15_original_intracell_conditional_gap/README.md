@@ -1,0 +1,2 @@
+# C15 original intracell conditional spectral gap
+The full actual 2,176 intracell cap coordinates have conditional random-scan influence <0.268, uniformly at every fixed configuration of the 1,728 original intercell links. Within-block variance costs <1.365 times the sum of actual one-link conditional variances tag-free and <1.383 for the measured root-invariant marginal. Same-field resolvent and real mixed-Q contact are retained. This controls one conditional piece only: intercell/between-block variance and full physical quartet sign remain open.

@@ -1,0 +1,3 @@
+136 physically varying intracell links per cell; exact max squared path hits=7/18
+original uniform conditioned Wasserstein alpha 0.267076416909 < .268
+original cap Poincare constants coarse unmeasured 1.36439872187, measured root-invariant 1.38213590526
