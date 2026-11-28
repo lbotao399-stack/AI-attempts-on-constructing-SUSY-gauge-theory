@@ -1,0 +1,4 @@
+Pf conditional ratio guards intercell=749.273875294, capped interior=1.58988622947
+positive sweep minorization >10^-79936 is a proof only, not a useful mixing budget
+common-ratio error at epsilon=1.6e-7 <1e-6; first-order coefficient 6.14813481756
+paired global range <.753; generic 99% Hoeffding 1e-6 statistical radius budgets about 1.5e12 IID pairs

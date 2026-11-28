@@ -892,3 +892,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - Isolate the original B08 Wilson inverse dressing norm barrier. See [packet](./b08_wilson_inverse_norm_barrier/README.md).
 
 - Compute a genuine B08 three-link connected Pfaffian source coefficient. See [packet](./b08_native_connected_three_link/README.md).
+
+- Bound the native C15 partition precision and stationary link update. See [packet](./c15_native_pencil_supplier_precision/README.md).
