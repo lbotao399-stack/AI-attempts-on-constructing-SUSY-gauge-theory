@@ -1126,3 +1126,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - **D4 magnetic low-degree (19:16 UTC):** [Nonzero native spatially smeared raw cofactor](d4_magnetic_spatial_witness/README.md). No full signed integral, prescribed onsite source, tuned-path or scale conclusion.
 
 - **C15 macroscopic flux (19:20 UTC):** [Quantized local-small curvature obstruction to flat-chart approximation](c15_quantized_loop_obstruction/README.md). Exact rooted-loop sufficient input and no all-law gap claim.
+
+- **C16 centered transport (19:30 UTC):** [Direct integrated residual improves interval ratio without discarding signs](c16_centered_native_jet/README.md). Native regional jet source still missing.

@@ -1,0 +1,8 @@
+# C16 direct centered jet transport across native radial regions
+Use one physically matched old-law raw denominator jet D, regional raw numerator N_{b,j} with x^j insertion, and a deterministic rational reference jet R_j fixed before bounding. Integrate the signed residual E_{b,j}=N_{b,j}−R_j D_b directly inside each regional contraction. Then sum the residuals E and the D_b in their common native scale; N_j/D=R_j+E_j/D exactly in the truncated Taylor ring. Subtracting two independently boxed enclosures after the fact does not produce the same gain.
+
+Set d=lower D00>0, M_u=sup|D_u|, eta_v≥sum_b sup|E_{b,j,v}| (or a tighter rigorous integrated enclosure). Induction in the six actual Taylor slots proves each normalized error bound
+   C_v = [eta_v + sum_{0<u<=v} M_u C_{v−u}]/d .
+This includes the four mixed terms plus the order-(2,1) denominator coefficient in the top slot, with original U,T restored by factors 2 only at output. An optional local bound on E_{b,j,v} comes from a regional total variation for each source derivative, with sup_b|x^j−R_{j,00}| on the leading term and the other |R_{j,u}| times lower-order derivative norms. That is one possible supplier, not assumed for the archived package.
+
+For fixed desired attachment, the Taylor-polynomial combination can be contracted once before dividing to avoid boxing each moment separately. Keep the independent original tail estimate and positive denominator. Control code uses native coefficient order and four signed arrangements on two regions; for an exactly shared zero-order direction the centered ratio is 1 despite an independent quotient box [2/3,3/2]. No native signed feed, outgoing score, or shortcut around same-law inputs. Replay `python3 -I -B -W error packet/check.py | cmp - replay.txt`.

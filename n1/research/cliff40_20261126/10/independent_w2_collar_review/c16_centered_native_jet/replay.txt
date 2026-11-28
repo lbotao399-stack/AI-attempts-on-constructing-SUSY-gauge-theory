@@ -1,0 +1,1 @@
+4 exact six-slot identities and 24 directed centered coefficient bounds; shared zero-order quotient exact
