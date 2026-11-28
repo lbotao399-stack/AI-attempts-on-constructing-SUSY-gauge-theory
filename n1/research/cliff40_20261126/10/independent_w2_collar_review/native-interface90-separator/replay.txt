@@ -1,0 +1,3 @@
+Prepare the prior native-interface90/proof directory as documented, then use it as cwd and run:
+python3 -B ../../native-interface90-separator/separator/check.py
+Output: strict upper -0.013529854370 at radius 1/575; the independent gate checked all native single-edge incidences and odd/even parity.
