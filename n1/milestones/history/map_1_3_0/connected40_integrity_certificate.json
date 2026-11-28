@@ -1,0 +1,219 @@
+{
+  "canonical_baseline": "3a1ef24ce9aa14136449c3935b159c9be1332f9c",
+  "previous_assessment": "896c00fb50ddde7e45f728f908442d6ac267d22f",
+  "proof_commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+  "proof_tree": "a2e7f807577f729825358a8545435b3ce57be57b",
+  "pull_request": 35,
+  "map_version": "1.0.0",
+  "milestones": 75,
+  "total_points": 100,
+  "frozen_core_sha256": "dce8f575980a2e71705f48da07c57d5c8118fee2acdfe9692e9e14cef850bf4d",
+  "core_unchanged": true,
+  "route_scores": {
+    "native_original": 25,
+    "native_corners": 26,
+    "wilson_majorana": 40
+  },
+  "status_changes": [
+    {
+      "milestone": "C12",
+      "route": "wilson_majorana",
+      "before": "partial",
+      "after": "complete",
+      "point_delta": 2
+    }
+  ],
+  "prior_evidence_count": 462,
+  "proof_inventory": [
+    {
+      "path": "AGENT-DISCUSSION.md",
+      "blob_sha": "c4bebea2f040571f244d0ed4825a4e1202381f46",
+      "sha256": "9139b1b82904bc4acca90cf3393524bf6d7ad334110b03904768d91fef36f2a6"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/README.md",
+      "blob_sha": "fdbc9ef5b79a1a4c5741cb15315c45cbdcffd66e",
+      "sha256": "3b124fb11d4ca87a1dadce0179070687405f71ad8fe2167da489222c4109923f"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/compact/all_depth_gaussian_core_review.md",
+      "blob_sha": "aa93221bc05c75891c71a406743e56ed68a88e4b",
+      "sha256": "dc30592ab922a794f7b3b5aa158983bc15a7ce48b95715fa85a570a0f5165e2a"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/compact/all_depth_guarded_action_matching.md",
+      "blob_sha": "8f32c9255fc776bf007c4073af1d63a7a9aa94d2",
+      "sha256": "ad6de6f8602e74868f2ac6671ac55201eb3fa015ae1839e58881a581599ec450"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/compact/all_depth_relative_centering.md",
+      "blob_sha": "da2d98cb2e9dd074ebb4e0b5a6936fca75580022",
+      "sha256": "dfc23286942a227f7f26d91250812546faa060c9b1431be5af1e6690a7cc3f99"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/compact/all_depth_scalar_independent_review.md",
+      "blob_sha": "65ed2f4a0179b8c977505c11af766e4db255c8e7",
+      "sha256": "7dc41012637162c949fee4d7a858deadca406663cd21d69c9e23b89146a5c537"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/compact/all_depth_stationary_mean.md",
+      "blob_sha": "a61cdece1bd80c217f6f532f1fdc7458f3509e22",
+      "sha256": "1097fb69f0a96e016a71f6c3836e32bb25373f85755ed88ca296a48078c1df04"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/compact/auxiliary_gaussian_extensions.md",
+      "blob_sha": "ddf9d078ed2fd85d347b866565f87a2bb0586d5c",
+      "sha256": "ae7014a1c481c67d9edd2b68f53f8668363e73e27036395a6b4d56eb08c7c3ff"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/compact/crosspacket_scope_review.md",
+      "blob_sha": "1fa2ffc7dffd373aaabb137b8af60fc73f71975f",
+      "sha256": "f4f565bf4c1c53b5d80b3570d8367c8147a3e6cfe3a01f8b41369549788a9ea2"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/compact/guarded_kernel_pole_certificate.json",
+      "blob_sha": "7ec100d9867897aa649d31696990c72ab2c2ada6",
+      "sha256": "a383c3610a6d6033411464a1ff533fc5070d87c6c10719cf0a8547c656fb8141"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/compact/positive_reference_localization.md",
+      "blob_sha": "b5c750da617affeabb176d4a4e73b39259453962",
+      "sha256": "52b09912ddaf0e4c3b07dfcc15d2f0123289d7a659d1c88c4a748fd4543d4db8"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/compact/uniform_component_independent_review.md",
+      "blob_sha": "32bdc1ab8fff61a3943163a8f5ea4817ebaef37a",
+      "sha256": "11c4e813e646d32c53dbd5b6ff2c8cc2c9c095ee1d64db21a3dd03265c925f6f"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/compact/uniform_interacting_compact_component.md",
+      "blob_sha": "48ebb8f7a62e39833bffa066a3c3ae8a52c4f951",
+      "sha256": "9dde21f23bc8508b2b5c32032e89c40aae6f8a92a18b90414948ca0e18b9d22b"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/compact/verify_guarded_kernel_pole.py",
+      "blob_sha": "e595c1c1d88eff461e59d33e7580338cd088621e",
+      "sha256": "ea19e90281ad61323528a76153b2721203ad4bcd5b10009f90b0c285bf0fc758"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/compact/weak_energy_trace_and_fixed_angle.md",
+      "blob_sha": "3e6a42ea34d40670d06f85e62a97b60b3af45aa8",
+      "sha256": "80065853475e63d2402a578d59e6d83813b98354a3d9524ed51458a24336382e"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/compact/work_packet.md",
+      "blob_sha": "6cc0040dd0a42ba9816a254a84c49cad4c6508dc",
+      "sha256": "06f2323386dff67f3b06c48ea68c567a43a4f96dbbd06b1db50c4dcd7c711cbd"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/all_depth_guarded_majorana_sources.md",
+      "blob_sha": "6fc4b75abe882cb535afa5c18d02b2cbfb5c740a",
+      "sha256": "0fa5ffb8d3eb2c7bd7691d54b121396a0ba65d86589c59353325bce0dab44888"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/all_depth_majorana_independent_review.md",
+      "blob_sha": "1fb7b1fcef9a8f95916cdacbd7f274526c840145",
+      "sha256": "048f72f7f225cd28e24adf83107d21b0b33056438c1dbe0524e671d55875a401"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/all_depth_reference_budget.md",
+      "blob_sha": "820b6055b6aa2d59342483af6e4b3637ee023bbe",
+      "sha256": "8086e55e7e6483cb568296586e3ee5d531f62c277e768d0179682acc68f8e98b"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/c12_criterion_review.md",
+      "blob_sha": "83ea69001d9182be90bd69ea759b6ae159521cc6",
+      "sha256": "66e1e30b3dafe3d53b2618d7dd86a93731ea8dead0e6acc376536c9391f6408b"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/full_source_region_factorization.md",
+      "blob_sha": "5d4c4f3f28d2c3cd0188ce597b1a449a203c47a9",
+      "sha256": "2f107739f90ddff7df58df98d1d6cbe46d012af023cd64d39ef372eda4f4f66e"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/global_stabilized_majorana_reference.md",
+      "blob_sha": "0e7fc3774222a5a8788a9968fc5ae6239abe91a5",
+      "sha256": "134c5ca80d181d57e22d250bd3dfc1ae485e1d4b37dc9a0d7bd4073be8c4dcf0"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/global_stabilized_majorana_review.md",
+      "blob_sha": "e8d86762196f2b615ce2948322c0311654494a81",
+      "sha256": "399a4bf47bca57efca72007f7280616b69d8daed1a6930e05425070d90e2dd81"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/stabilizing_compensator_input.md",
+      "blob_sha": "7bfcc41dafaef87ff8444ee7ad0217f064cb03de",
+      "sha256": "d9a0f5c39b3be3db57ad4157eb2159ceedfd273ef935ce633ebfb2e6f5d4aa9c"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/strong_compact_inverse_envelopes.md",
+      "blob_sha": "1b65d0811fab15e13e09c716927c5d03f3fde6cf",
+      "sha256": "da68b458cb4d9de975d02b69a16cb06e3a48b5579b7c597471bd90a077c7b818"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/quartic/all_depth_finite_covariance_core.md",
+      "blob_sha": "4ff53e0572c4bc5f39ad5c64ae804ef281bba1ca",
+      "sha256": "7c0f7c215915c01be5b952e25f2abcf0795e19272d01aa2fdb744763c0c03028"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/quartic/exact_tagged_history_and_scale_norm.md",
+      "blob_sha": "13c71048c90d60f7c5341ea4349c6d5336e5c521",
+      "sha256": "67d664f220d5e46ad15c9067fa40bb325ceb4379df21ace05ea7574b1accd819"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/quartic/exact_tagged_history_independent_review.md",
+      "blob_sha": "42d3551a73b318236ce6bc13eb8cf568d8fec814",
+      "sha256": "344170bad275766b8f75e5848e0569bb08b0df426fb12a5550ea846aed0b1ecf"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/quartic/good_block_coordinate_coupling.md",
+      "blob_sha": "441fa7c43326c6cacac6fd9357d43b6f3b3c75c1",
+      "sha256": "d7b7daf9b55e1406490328e2bb1b2f053601053e75742c053db9c944b1a9bada"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/quartic/large_block_real_contraction.md",
+      "blob_sha": "c29a23dc21c1a15a8c4946a33a774060eb709386",
+      "sha256": "29e7cb4731bc3b6ccd2064fe63506232cef7444e374adf727c5663792e09e65c"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/quartic/majorana_forest_before_compact_integration.md",
+      "blob_sha": "08960e226b35d863f765518642d6941dde22fb3e",
+      "sha256": "1117512cb92554eb161fcba12608b45a5ee4dea5e295127c6ef7c8b6a75e5f17"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/quartic/majorana_forest_independent_review.md",
+      "blob_sha": "05cad7317667f556f697442488fa3bede94adacd",
+      "sha256": "eee53affbb7cf89c04c0d572ce71a25721a917e7bb47eb94d57fdcd5a5611490"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/quartic/summed_ward_second_review.md",
+      "blob_sha": "0bd340f03a64b136a753f06e1d0c561392db43bc",
+      "sha256": "8defd6be12de3bdca1e243e4830f9500982b1c6639f0c78eec624332e50a9d95"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/quartic/tagged_history_independent_review.md",
+      "blob_sha": "f363fd9b3863236861d084615de4aa60ffa3a5ac",
+      "sha256": "4f4835f3455fa10c5281c63e3d503e0b8c1f31e6f7b2e3ce0b34c0a50332e298"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/quartic/uniform_component_independent_review.md",
+      "blob_sha": "ed683e92f7f422f55d76075745ecc227c67acb34",
+      "sha256": "07843ca9929ee22bfefc71ae7bd93e97f41d79f7e6d2d21ed25e062b56ef54e9"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/quartic/weak_trace_independent_review.md",
+      "blob_sha": "2c247e53075eb912405e9875ed724f9aed9428e0",
+      "sha256": "816ed35cdde05b03051186882173651b7bd0ffd355f813879acfb3c5874fdbd7"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/work_packet.md",
+      "blob_sha": "2dca8a5787087f56ace402b9eef059c1e5264c9c",
+      "sha256": "7ea9cc65f0d4e29812040eecc617944a697d5b5bfc415c69838bab0093ba60a3"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/uniform_component_manifest.json",
+      "blob_sha": "a5dbdb6880678c54c18d672be4def021d8913c08"
+    }
+  ],
+  "scope": "Exact-byte provenance and frozen-ledger accounting; not mathematical proof certification."
+}

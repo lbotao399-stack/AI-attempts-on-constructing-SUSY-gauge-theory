@@ -1,0 +1,18 @@
+{
+  "version": "1.0",
+  "route": "wilson_majorana",
+  "milestone": "C15",
+  "source_digest": "0000000000000000000000000000000000000000",
+  "weight": "2",
+  "author": "Example author",
+  "reviewer": "Example independent reviewer (AI)",
+  "prior_tier": "E1",
+  "author_tier": "E2",
+  "review_tier": "E2",
+  "canonical_accepted": false,
+  "new_evidence": true,
+  "resolved": true,
+  "scope": "Synthetic example only; finite specified subdomain.",
+  "evidence": "Illustrative exact replay; zero digest marks this as a fixture.",
+  "remaining": "No evidence of an actual physical-law estimate."
+}

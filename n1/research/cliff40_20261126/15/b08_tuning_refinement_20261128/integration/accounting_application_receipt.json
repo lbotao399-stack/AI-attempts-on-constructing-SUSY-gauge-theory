@@ -1,0 +1,52 @@
+{
+  "science_commit": "33ccfa53546e17686c81176be135f445759b14af",
+  "map_version": "1.4.0",
+  "route_scores_rational": {
+    "native_original": {
+      "numerator": 25,
+      "denominator": 1
+    },
+    "native_corners": {
+      "numerator": 26,
+      "denominator": 1
+    },
+    "wilson_majorana": {
+      "numerator": 2021,
+      "denominator": 50
+    }
+  },
+  "accounting_only_increment": {
+    "native_original": {
+      "numerator": 0,
+      "denominator": 1
+    },
+    "native_corners": {
+      "numerator": 0,
+      "denominator": 1
+    },
+    "wilson_majorana": {
+      "numerator": 1,
+      "denominator": 50
+    }
+  },
+  "new_mathematical_score_increment": {
+    "native_original": {
+      "numerator": 0,
+      "denominator": 1
+    },
+    "native_corners": {
+      "numerator": 0,
+      "denominator": 1
+    },
+    "wilson_majorana": {
+      "numerator": 0,
+      "denominator": 1
+    }
+  },
+  "atomic_gates": 85,
+  "preserved_prior_evidence": 806,
+  "new_evidence_records": 9,
+  "prior_original_records_reconstructed_exactly": true,
+  "native_scores_unchanged": true,
+  "applied": true
+}

@@ -1,0 +1,50 @@
+{
+  "human_operator": "Li Botao",
+  "actual_ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "coordinator": "/root",
+  "date": "2026-11-27",
+  "timezone": "America/Los_Angeles",
+  "host_date_utc": "2026-11-28",
+  "scientific_and_scoring_input": "1f014a7797c1b7c8b9208652b4343c710bf8ae8f",
+  "concurrent_publication_base": "7975559cfced4d02dced8ed40a9e011bf7b3771c",
+  "concurrent_publication_tree": "48aeff79f959248da91b807de12c863a82a712df",
+  "science_commit": "33ccfa53546e17686c81176be135f445759b14af",
+  "science_tree": "91639c12e0b405802a6ffc4201b1921e8a6de0ef",
+  "canonical_application": {
+    "actual_science_pin_used": "33ccfa53546e17686c81176be135f445759b14af",
+    "dry_run": "passed",
+    "apply": "passed",
+    "new_evidence_records": 9,
+    "preserved_prior_evidence": 806,
+    "route_scores_rational": {
+      "native_original": {
+        "numerator": 25,
+        "denominator": 1
+      },
+      "native_corners": {
+        "numerator": 26,
+        "denominator": 1
+      },
+      "wilson_majorana": {
+        "numerator": 2021,
+        "denominator": 50
+      }
+    },
+    "milestone_check": "passed",
+    "new_tuning_refinement_tests": {
+      "passed": 7,
+      "failed": 0
+    },
+    "coordination_tests_after_application": {
+      "passed": 18,
+      "failed": 0
+    }
+  },
+  "applied_output_audit": {
+    "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/acceptance_audit",
+    "receipt": "integration/applied_output_preservation_review.json",
+    "receipt_sha256": "19cd73a5723531dfb15085ab7a8d929c5042528e926c5996d3fe850eeb766190",
+    "decision": "accepted_applied_local_candidate"
+  },
+  "status": "Real immutable revision applied and accepted by a distinct local-output audit; remote accounting publication remains a later separately observed action."
+}

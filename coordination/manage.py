@@ -112,12 +112,32 @@ def post_revision_deltas(assessment, route_ids, milestone_ids):
     if "assessment_updates" not in assessment:
         return totals  # Legacy assessments use the original historical equality.
     revision = assessment["scoring_revision"]
-    fields(revision, ("accepted_proof_commit", "previous_route_scores_rational"), "post-revision anchor")
-    sha(revision["accepted_proof_commit"], "scoring_revision.accepted_proof_commit")
+    fields(revision, ("previous_route_scores_rational",), "post-revision anchor")
+    anchor_fields = [name for name in ("accepted_proof_commit", "accepted_revision_commit") if name in revision]
+    require(len(anchor_fields) == 1, "post-revision anchor: exactly one accepted anchor is required")
+    anchor = revision[anchor_fields[0]]
+    sha(anchor, "scoring_revision." + anchor_fields[0])
     updates = assessment["assessment_updates"]
     require(isinstance(updates, list), "assessment.assessment_updates: expected a list")
-    seen_commits, seen_atoms = {revision["accepted_proof_commit"]}, set()
+    seen_commits, seen_atoms = {anchor}, set()
     refined = assessment.get("refined_milestones", {})
+    if assessment["map_version"] == "1.4.0":
+        require(anchor_fields == ["accepted_revision_commit"],
+                "map1.4.0 requires its accounting-revision anchor")
+        baseline_atoms = revision.get("baseline_completed_route_atoms")
+        strings(baseline_atoms, "scoring_revision.baseline_completed_route_atoms")
+        require(len(baseline_atoms) == len(set(baseline_atoms)), "duplicate credited baseline atom")
+        for atom in baseline_atoms:
+            pieces = atom.split(":")
+            require(len(pieces) == 2 and pieces[0] in route_ids
+                    and re.fullmatch(r"[A-F][0-9]{2}(?:\.[1-9][0-9]*)*", pieces[1])
+                    and pieces[1].split(".")[0] in milestone_ids,
+                    "invalid credited baseline atom")
+            if "." in pieces[1]:
+                require(refined.get(pieces[1].split(".")[0], {}).get("atomic_part_route_statuses", {})
+                        .get(pieces[1], {}).get(pieces[0]) == "complete",
+                        "unknown or incomplete credited baseline atom")
+        seen_atoms.update(baseline_atoms)
     for index, update in enumerate(updates):
         where = "assessment.assessment_updates[{}]".format(index)
         fields(update, ("commit", "previous_assessment", "change_type", "route_point_deltas_rational",
@@ -261,6 +281,10 @@ def validate(project, assessment, task_document, assessment_bytes, published=Fal
         require(category_budget == assessment["total_points"] and category_scores == assessment["route_scores"],
                 "assessment: copied category totals disagree with assessment totals")
         revision = assessment["scoring_revision"]
+        if assessment["map_version"] == "1.4.0" and assessment.get("assessment_state") == "reviewed":
+            require("accepted_revision_commit" in revision and "accepted_proof_commit" not in revision
+                    and "assessment_updates" in assessment,
+                    "reviewed map1.4.0 needs its accounting-revision anchor and update list")
         fields(revision, ("from_map_version", "original_route_scores", "original_assessment_path",
                           "revised_accounting_baseline_rational", "accounting_change_reason"), "scoring_revision")
         string(revision["from_map_version"], "scoring_revision.from_map_version")
@@ -278,6 +302,20 @@ def validate(project, assessment, task_document, assessment_bytes, published=Fal
                            "scoring_revision.revised_accounting_baseline_rational." + route,
                            assessment["total_points"])
         later_increments = post_revision_deltas(assessment, route_ids, milestone_ids)
+        if assessment["map_version"] == "1.4.0":
+            fields(revision, ("previous_route_scores_rational", "accounting_only_score_increment_rational",
+                              "no_new_proof_route_scores_rational"), "hundredth-unit revision")
+            for route in route_ids:
+                previous = rational_score(revision["previous_route_scores_rational"][route], "previous score", 100)
+                accounting = rational_score(revision["accounting_only_score_increment_rational"][route], "accounting change", 100)
+                baseline = rational_score(revision["no_new_proof_route_scores_rational"][route], "revised baseline", 100)
+                declared = rational_score(revision["revised_accounting_baseline_rational"][route], "declared baseline", 100)
+                require(previous + accounting == baseline == declared,
+                        "assessment: accounting-only revision disagrees with the previous score")
+            if "accepted_revision_commit" in revision:
+                require(all(rational_score(value, "revision proof increment", 100) == 0
+                            for value in revision["new_mathematical_score_increment_rational"].values()),
+                        "assessment: an accounting revision must not claim a new proof increment")
         if "previous_route_scores_rational" in revision:
             fields(revision, ("original_map_version", "previous_assessment_path", "no_new_proof_route_scores_rational",
                               "new_mathematical_score_increment_rational"), "successive scoring revision")

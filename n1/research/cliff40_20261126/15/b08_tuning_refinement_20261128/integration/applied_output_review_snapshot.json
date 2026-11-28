@@ -1,0 +1,107 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/acceptance_audit",
+  "date": "2026-11-27",
+  "timezone": "America/Los_Angeles",
+  "host_date_utc": "2026-11-28",
+  "decision": "accepted_actual_applied_local_candidate_only",
+  "source_commit": "33ccfa53546e17686c81176be135f445759b14af",
+  "remote_output_not_yet_observed": true,
+  "scope_exclusion": "Scientific proposal was authored by this reviewer and accepted separately by /root/tuning_analysis. No scientific completion is inferred from bookkeeping tests.",
+  "commands": [
+    {
+      "command": "python -I -B n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/integration/review_applied_refinement.py --revision-commit 33ccfa53546e17686c81176be135f445759b14af --revision-tree-json /workspace/scratch/b6160f8cb825/split20_science_tree_binding.json --publication-base-commit 7975559cfced4d02dced8ed40a9e011bf7b3771c --publication-base-tree-json /workspace/scratch/b6160f8cb825/split20_concurrent_tree_binding.json --write-report n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/integration/applied_output_preservation_review.json",
+      "exit_code": 0,
+      "result": "Exact local candidate and source-preservation checks pass; no remote output supplied."
+    },
+    {
+      "command": "python -I -B n1/milestones/manage.py check",
+      "exit_code": 0,
+      "result": "valid=true; map1.4;75milestones;85atoms;100total;routes25,26,40.42"
+    },
+    {
+      "command": "python -I -B n1/milestones/test_tuning_refinement_scoring.py",
+      "exit_code": 0,
+      "tests_passed": 7
+    },
+    {
+      "command": "python -I -B coordination/test_manage.py",
+      "exit_code": 0,
+      "tests_passed": 18
+    }
+  ],
+  "initial_review_attempt": "Stopped on four generated historical Python bytecode files. All104 original source files matched. Script was narrowed to report and ignore only generated __pycache__/*.pyc; no canonical file was changed.",
+  "files": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/integration/review_applied_refinement.py",
+      "bytes": 28246,
+      "sha256": "522c2b1a5bffdac48b7d244b23e1a2d50cefb10674d6d4fc123db69279bc5416",
+      "git_blob": "534233f10b881783f301f895444b23323d9f29a3"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/integration/applied_output_preservation_review.md",
+      "bytes": 7849,
+      "sha256": "1535b4abdaae8714b4f7c07b866752e3b0b47b07687b738f5f9c7f74ba9d5d32",
+      "git_blob": "08eb28736d41389c04916987f711ba0beae5c266"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/integration/applied_output_preservation_review.json",
+      "bytes": 3172,
+      "sha256": "19cd73a5723531dfb15085ab7a8d929c5042528e926c5996d3fe850eeb766190",
+      "git_blob": "ad7951115e6ceebf1f050d7ff8181220b04e7858"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/integration/applied_review_source_observation.json",
+      "bytes": 693,
+      "sha256": "7bd25cbe6ea87e9b1a6f7ee560e573e96d0b96d56e838ff127de52f43c1b73c4",
+      "git_blob": "059ceb3e21398bf8b93fdf9906557a73b890503a"
+    },
+    {
+      "path": "n1/milestones/ledger.json",
+      "bytes": 1747462,
+      "sha256": "8feca2eab013148d6b22f8c331ddc541571ff76b660a23d1c5339564cbfde07d",
+      "git_blob": "789414e8b9e0d30e6597b959e58b0f8c9b6adaf5"
+    },
+    {
+      "path": "n1/milestones/assessment.json",
+      "bytes": 18896,
+      "sha256": "36344bf21a05fd069142e61a6d1cd1f33b464c5ef6a08fe365c8ac92870e2af3",
+      "git_blob": "0c505e0d4e96fcaebb80da386a5342212f9251c2"
+    },
+    {
+      "path": "n1/milestones/README.md",
+      "bytes": 51291,
+      "sha256": "2094e6cb656285401f6e37928e55f1ec91c96e6d528b721e2c72da9b0f84eb3c",
+      "git_blob": "199f36d23ed9d17bd682eaedf2360203e8816b77"
+    },
+    {
+      "path": "n1/milestones/catalog.md",
+      "bytes": 1116702,
+      "sha256": "cda66b3febd2cc89d489a737d478ace5e5b4b1c5ef002a67dff4dd3f52334717",
+      "git_blob": "c029b76761a6257ec5c7cc0745f10baaa0c9220d"
+    },
+    {
+      "path": "n1/milestones/obstructions.md",
+      "bytes": 43674,
+      "sha256": "a7642c0968860bdae97099cbf697e9c44e0ca7486a31ee5de0695bf3540dc710",
+      "git_blob": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab"
+    },
+    {
+      "path": "n1/milestones/workflow.md",
+      "bytes": 14886,
+      "sha256": "7504668f5cc6afdb527e3a070950c167a53a7df8b4cb780bdaf65a92ddd3599f",
+      "git_blob": "4a534f07d3225027d5cf4a9badc47e7892e7b13c"
+    },
+    {
+      "path": "n1/milestones/revisions.md",
+      "bytes": 23998,
+      "sha256": "3ee0acdeab25420981996a07a290c9c4ef5c76b632363e4b8ae605e71f095f90",
+      "git_blob": "dea41a0521e38a1685ad6749fad4441d05b072e3"
+    },
+    {
+      "path": "n1/milestones/B08_refinement_1_4.md",
+      "bytes": 15733,
+      "sha256": "902a0b9b2d1f60e26bf0bc3e5e33d45e9e93982fc539ed32c162ed2d3df1af08",
+      "git_blob": "30ade2d8014799b19211249bda3022a7e4898472"
+    }
+  ]
+}

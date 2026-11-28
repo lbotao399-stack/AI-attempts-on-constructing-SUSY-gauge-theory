@@ -1,0 +1,19 @@
+{
+  "revision_commit": {
+    "sha": "33ccfa53546e17686c81176be135f445759b14af",
+    "tree": "91639c12e0b405802a6ffc4201b1921e8a6de0ef",
+    "parents": [
+      "7975559cfced4d02dced8ed40a9e011bf7b3771c"
+    ],
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/33ccfa53546e17686c81176be135f445759b14af"
+  },
+  "live_issue": {
+    "number": 149,
+    "state": "open",
+    "assignees": [
+      "lbotao399-stack"
+    ],
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/149"
+  },
+  "fetch_source": "Independently observed through GitHub connector GET; not supplied only by implementation author."
+}
