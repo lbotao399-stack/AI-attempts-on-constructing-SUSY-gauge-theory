@@ -1168,3 +1168,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [G1 direct bounded heat-deficit receiver](e07_g1_bounded_heat_deficit_receiver/README.md): skip loose F second moment, bounded insertion with native same-law H, no measured deficit.
 
 - [Native E07 cubic four-border receiver](e07_native_cubic_four_border_receiver/README.md): source signs, rank-four forward block and polynomial through Pf zeros. Charged terms not measured.
+
+- [Direct B08 six scalar receiver](b08_six_undivided_mixed_readouts/README.md): same-scale uncut signed determinant, actual native six mixed/center slots not measured.

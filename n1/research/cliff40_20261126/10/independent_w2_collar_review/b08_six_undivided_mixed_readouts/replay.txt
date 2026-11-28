@@ -1,0 +1,2 @@
+$ python3 -I -B packet/check.py
+PASS 257 exact coherent signs, equal-energy rows and self-source polarization controls
