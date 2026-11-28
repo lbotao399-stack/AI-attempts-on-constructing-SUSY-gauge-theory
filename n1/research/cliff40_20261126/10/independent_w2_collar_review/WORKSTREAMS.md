@@ -838,3 +838,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - Certify the original C14 frozen even cofactor with directed native arithmetic. See [packet](./c14_native_frozen_directed_cofactor/README.md).
 
 - Make the original B08 anisotropic response lower bound explicit. See [packet](./b08_physical_anisotropic_tower_lower/README.md).
+
+- Enclose the complete original C15 seam signs on a frustrated open stratum. See [packet](./c15_full_sign_defect_seam/README.md).
