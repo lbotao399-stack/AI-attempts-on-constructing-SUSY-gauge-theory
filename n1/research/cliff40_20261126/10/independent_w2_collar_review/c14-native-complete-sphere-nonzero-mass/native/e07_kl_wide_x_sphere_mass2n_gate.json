@@ -1,0 +1,261 @@
+{
+  "scope": "true full relative-r spherical p/r/x integration, actual opened wide caps, physical signed nonzero mass secant certification",
+  "newmass": [
+    [
+      0,
+      212156943172646867860240916374045000555,
+      -182,
+      128
+    ],
+    [
+      0,
+      424313886345293735720484201912399976129,
+      -183,
+      129
+    ]
+  ],
+  "difference": [
+    [
+      1,
+      18051192180673195920512717668809,
+      -182,
+      104
+    ],
+    [
+      1,
+      36102384361346386466519081029887,
+      -183,
+      105
+    ]
+  ],
+  "slope_abs_upper": [
+    [
+      0,
+      720063196639193830803006452187926551369,
+      -164,
+      130
+    ],
+    [
+      0,
+      720063196639193830803006452187926551369,
+      -164,
+      130
+    ]
+  ],
+  "radii": {
+    "3e-8": {
+      "raw_lower": [
+        [
+          0,
+          7308100668948686943364702054529945097,
+          -183,
+          123
+        ],
+        [
+          0,
+          7308100668948686943364702054529945097,
+          -183,
+          123
+        ]
+      ],
+      "repaired_ratio_lower": [
+        [
+          0,
+          994713702162460167291306668533242527091,
+          -181,
+          130
+        ],
+        [
+          0,
+          994713702162460167291306668533242527091,
+          -181,
+          130
+        ]
+      ],
+      "certified": true
+    },
+    "2.8e-8": {
+      "raw_lower": [
+        [
+          0,
+          239666266353411097662752889001498978567,
+          -186,
+          128
+        ],
+        [
+          0,
+          239666266353411097662752889001498978567,
+          -186,
+          128
+        ]
+      ],
+      "repaired_ratio_lower": [
+        [
+          0,
+          1019413806537946509155806559120959197029,
+          -179,
+          130
+        ],
+        [
+          0,
+          1019413806537946509155806559120959197029,
+          -179,
+          130
+        ]
+      ],
+      "certified": true
+    },
+    "8e-9": {
+      "raw_lower": [
+        [
+          0,
+          173409572296027813819650452332613982671,
+          -183,
+          128
+        ],
+        [
+          0,
+          173409572296027813819650452332613982671,
+          -183,
+          128
+        ]
+      ],
+      "repaired_ratio_lower": [
+        [
+          0,
+          737592798828590527531499319817542113791,
+          -176,
+          130
+        ],
+        [
+          0,
+          737592798828590527531499319817542113791,
+          -176,
+          130
+        ]
+      ],
+      "certified": true
+    },
+    "7e-9": {
+      "raw_lower": [
+        [
+          0,
+          353236722209245601679150889970142895015,
+          -184,
+          129
+        ],
+        [
+          0,
+          353236722209245601679150889970142895015,
+          -184,
+          129
+        ]
+      ],
+      "repaired_ratio_lower": [
+        [
+          0,
+          93905161611615855481111076435205088193,
+          -173,
+          127
+        ],
+        [
+          0,
+          93905161611615855481111076435205088193,
+          -173,
+          127
+        ]
+      ],
+      "certified": true
+    },
+    "6e-9": {
+      "raw_lower": [
+        [
+          0,
+          717798589884681595510129246013767510069,
+          -185,
+          130
+        ],
+        [
+          0,
+          717798589884681595510129246013767510069,
+          -185,
+          130
+        ]
+      ],
+      "repaired_ratio_lower": [
+        [
+          0,
+          763284090806193536892281533304570485967,
+          -176,
+          130
+        ],
+        [
+          0,
+          763284090806193536892281533304570485967,
+          -176,
+          130
+        ]
+      ],
+      "certified": true
+    },
+    "2e-9": {
+      "raw_lower": [
+        [
+          0,
+          747999074067547604838714064944212997153,
+          -185,
+          130
+        ],
+        [
+          0,
+          747999074067547604838714064944212997153,
+          -185,
+          130
+        ]
+      ],
+      "repaired_ratio_lower": [
+        [
+          0,
+          24856197529642627385184047568268796699,
+          -171,
+          125
+        ],
+        [
+          0,
+          24856197529642627385184047568268796699,
+          -171,
+          125
+        ]
+      ],
+      "certified": true
+    }
+  },
+  "inputs": {
+    "e07_kl_wide_x_sphere_mass_analytic_guard.json": "5a225d3eaa1bf092d43cb0d723d7bdbd2efc68cccb1d2caa4a74a786be1486a9",
+    "e07_kl_wide_x_r_sphere_true_full_gate.json": "bef09b3372841469780a33a7f3252141dbdfd9b298a4ad761466ecd51f98e8ac",
+    "e07_kl_wide_x_sphere_mass_real_second.json": "5566727257344bbbd3cd52a1500e342cf3cdd436b9efde3c62b4d3df2c5394da",
+    "e07_kl_wide_x_p_gaussian_one_node.json": "ad12b760bed1bc54078d5890c0b0907a9cc756ecd86e2db4f8bebdc8f66b0c41",
+    "e07_kl_wide_x_complete_r_radial_rule.json": "8e2592d079154ca489e782dd9e6ea696045456bdacd99fce57e4424e5097f368",
+    "e07_kl_wide_x_sphere_mass2n_a1_0.json": "045b98b4e8e8cf76a136e8f630be41f018609430aa63b714eec67b8487c5a029",
+    "e07_kl_wide_x_sphere_mass2n_a1_1.json": "eee0cdcf8b7a725c1c4a13319f3fb8863354bdf2e6b6be3752219bac21da638f",
+    "e07_kl_wide_x_sphere_mass2n_a1_2.json": "8292f7ba0c82a2a6e14a32a6cd1bab9d0ddc292b3892fdf325bd3e4d5ec8a328",
+    "e07_kl_wide_x_sphere_mass2n_a2_0.json": "930db3fdc003889587db1a1970691b635209920fd97a0bd2df3c486c6c08189c",
+    "e07_kl_wide_x_sphere_mass2n_a2_1.json": "db6fd1e6d722b5179986716039e5f3e2a8b85cf3ac51ad521ae54909b0256a5c",
+    "e07_kl_wide_x_sphere_mass2n_a2_2.json": "601773cb218b160de6e138913ddad687eb7ccdfcf0a4b8d19ff777caf96a34cf",
+    "e07_kl_wide_x_sphere_mass2n_a3_0.json": "dadd84f07eb5b4c9ce8360b63f1485e8559460e33aac06c625554f3c6f595990",
+    "e07_kl_wide_x_sphere_mass2n_a3_1.json": "80205b4c155e127dce3e309171d15bdb581bca79796a640490e111185e3d8438",
+    "e07_kl_wide_x_sphere_mass2n_a3_2.json": "51e3b6695722ce9a057eb9cd7d57016b73e009c0262a50b585f2d18ecb3093a6",
+    "e07_kl_wide_x_sphere_mass2n_c0_0.json": "4fa68223bf6b4395d255a6bbdc1739774f5ed48159dff6315add184279acd1b3",
+    "e07_kl_wide_x_sphere_mass2n_c0_1.json": "965ee7d611f6ea66a3f3e063c2863247c214867e6787420f4ed82b2999e1ba63",
+    "e07_kl_wide_x_sphere_mass2n_c0_2.json": "25209c4c7ae23e2a7804a1acceb3953e34af53c12863a565d6fd52b53184e6a3",
+    "e07_kl_wide_x_sphere_mass2n_c1_0.json": "533de901ef5c868e33b9f2ce22a40296c60203c45fa631562d44bc860fdeea2a",
+    "e07_kl_wide_x_sphere_mass2n_c1_1.json": "f5255844b68de2af1154759485fe2195ef01c47fde972ffe10c046b588f58463",
+    "e07_kl_wide_x_sphere_mass2n_c1_2.json": "050e7375904bd7e70cc240e52d942d9d7a3bd3e81bce8ac4f7973dcfcf76940c",
+    "e07_kl_wide_x_sphere_mass2n_c2_0.json": "c16940f2e0aa66973dde5282bd7d46a06718903acaeed8fd1ae78b74fd8107f9",
+    "e07_kl_wide_x_sphere_mass2n_c2_1.json": "309588a83e8b2a55fa6782fd5cc24b9f696910f1470165bd91b35ca7061b9207",
+    "e07_kl_wide_x_sphere_mass2n_c2_2.json": "4bf89e9da56fdb8b2682f18da7aefe62a96491dc1faaf0212bd2798a64831afc",
+    "e07_kl_wide_x_sphere_mass2n_c3_0.json": "2982a9e5a410a586c3302ead087127114dc3a8ce4fb8c06edfe9f26b9f43757f",
+    "e07_kl_wide_x_sphere_mass2n_c3_1.json": "e27960090c70b25733b0f9daf76de181ef5ef3fdb00dcda6127eb2fd3a522e60",
+    "e07_kl_wide_x_sphere_mass2n_c3_2.json": "5430b96de3b25820bba1d19146ef432a43abb6184a4d2ca4f141a461698cdded"
+  }
+}

@@ -984,3 +984,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - B09: [original B9 nonstatic open physical collar](b09-native-full-nonstatic-conditioned-sign/README.md) traces the exact paired words, 20 native center sums, and strictly positive full conditional B9 on a noncommuting gauge domain. No bound against signed outer cancellation.
 
 - C15: [three full native intercell links](c15-native-three-link-remote-opening/README.md) includes the nonzero original determinant cross between the connected q/r block and a new remote link. Cov remains <-2.4e-6 and matched conditional mean shift <-62e-6, not an ambient probability or quartet sign. Exact native verifier cold-matched.
+
+- C14: [complete relative-angle sphere on a nonzero mass interval](c14-native-complete-sphere-nonzero-mass/README.md): same widened original open nonp support and all r orientations, certified |m|<=6.8e-6 with raw lower >1.16634e-18 and same-law repaired ratio >6.35012e-16. This is ~28% of target mass radius, not the actual tuned or ambient loop. Two sets of 21 independent native secant receipts and centered Taylor costs are explicit.

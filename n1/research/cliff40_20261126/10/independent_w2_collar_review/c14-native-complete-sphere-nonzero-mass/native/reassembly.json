@@ -1,0 +1,14 @@
+{
+  "e07_kl_wide_x_sphere_mass2n_fourier.json": {
+    "parts": [
+      "e07_kl_wide_x_sphere_mass2n_fourier.json.part0.b64.txt"
+    ],
+    "sha256": "276f935734f6ddb220c39d0490d795100c8b71fc0516802a2cf216a26ad9d0e3"
+  },
+  "e07_kl_wide_x_sphere_massm2n_fourier.json": {
+    "parts": [
+      "e07_kl_wide_x_sphere_massm2n_fourier.json.part0.b64.txt"
+    ],
+    "sha256": "11bc9db8f44751630dac20747ce3b2421add590410e5a0c2e827d0d9421508c7"
+  }
+}
