@@ -1,0 +1,2 @@
+cd native
+python3 -I -B -W error check.py | diff -u replay-cold.out -

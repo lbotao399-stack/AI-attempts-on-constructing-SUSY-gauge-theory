@@ -1,0 +1,2 @@
+# B08: a genuine mixed arbitrarily smooth field violates the two pointwise tau signs
+The original neutral AP and translated mixed E/B family gives actual c2>0, tau1>0 and sign(m)*tau2<0 at both source endpoints. Arbitrarily small plaquette roughness does not imply the two needed pointwise signs, even at the same actual c2 normalization and with both clovers nonzero. This is an exact scoped obstruction to a local-to-global shortcut, not a proof or disproof of the complete Haar signed integrals.
