@@ -1,0 +1,36 @@
+set -e
+home=$(pwd -P)
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+cp -R native "$tmp/"
+cd "$tmp/native"
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 SUSY_SCREEN_BOUND=1
+py=${PYTHON:-python3}
+"$py" -IB -W error - <<'STAGE'
+from pathlib import Path
+import base64,gzip,hashlib
+b=gzip.decompress(base64.b64decode(Path('e07_outer_anisotropic_ports.json.gz.b64.txt').read_bytes()))
+assert hashlib.sha256(b).hexdigest()=='452457d74dbcf4a8fa9b20e971009ba97d7c10a366fe9ad7be31dc987300a2a5'
+Path('e07_outer_anisotropic_ports.json').write_bytes(b)
+STAGE
+shasum -a 256 -c manifest.sha256.txt
+if [ "${COLD_NATIVE:-0}" = 1 ]; then
+ for i in 0 1 2 3 4 5; do "$py" -B -W error e07_kl_neighbor_mass_ports.py archive "$i" 13 24 127 > "$tmp/source-$i"; done
+ for i in 0 1 2 3 4 5; do "$py" -B -W error e07_kl_mass_second_scope_ports.py archive "$i" 13 24 127 > "$tmp/tangent-$i"; done
+ "$py" -IB -W error - <<'PY'
+import json
+from pathlib import Path
+paths=sorted(Path('.').glob('e07_kl_six_scope_screen_bound_*.json'))+sorted(Path('.').glob('e07_kl_mass_second_scope_caps_*.json'))
+assert len(paths)==12
+for p in paths:
+ a=json.loads(p.read_bytes());b=json.loads((Path('frozen')/p).read_bytes())
+ a.pop('seconds',None);b.pop('seconds',None)
+ assert a==b,p
+PY
+fi
+cp frozen/e07_kl_six_scope_screen_bound_*.json frozen/e07_kl_mass_second_scope_caps_*.json ./
+"$py" -IB -W error e07_kl_six_scope_mass_slope_gate.py
+cmp e07_kl_six_scope_mass_slope_gate.json frozen/e07_kl_six_scope_mass_slope_gate.json
+"$py" -IB -W error e07_kl_mass_target_curvature.py
+cmp e07_kl_mass_target_curvature.json frozen/e07_kl_mass_target_curvature.json
+shasum -a 256 e07_kl_six_scope_mass_slope_gate.json e07_kl_mass_target_curvature.json
