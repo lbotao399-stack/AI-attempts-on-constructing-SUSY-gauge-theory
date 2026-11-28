@@ -1,0 +1,11 @@
+set -e
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+a=${C14_A:-../c14_full_target_paired_complement/native}
+b=${C14_B:-../c14_nonlinear_radial_layers/native}
+for d in "$a" "$b" native; do cp -r "$d/." "$tmp/"; done
+cd "$tmp"
+cat ports-a.txt ports-b.txt > e07_outer_anisotropic_ports.json
+cp e07_kl_l_outer_partition.json expected.json
+python3 -IB -W error e07_kl_l_outer_partition.py
+cmp expected.json e07_kl_l_outer_partition.json

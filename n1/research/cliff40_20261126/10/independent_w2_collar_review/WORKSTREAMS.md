@@ -654,3 +654,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - E07: [second full c-odd native angular block](e07_second_odd_full_block/README.md), both c-odd sectors 220/710 strictly positive together; 490 c-even coefficients and ambient sign open.
 
 - B08.3: [literal cubic-source obstruction and exact post-Ward residual gates](b08_longitudinal_residual_gates/README.md), latest #166 7975559c; no actual endpoint proof.
+
+- C14: [true l cap and entire disjoint complement with all k](c14_true_full_l_partition/README.md), both integrated strictly negative on six original patches, not broader exterior; no overlapping k annuli counted.
