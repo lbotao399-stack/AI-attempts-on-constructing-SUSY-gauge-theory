@@ -1106,3 +1106,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - **C15 AP chart (17:40 UTC):** [Scale-weighted stability and zero-plaquette flat holonomy obstruction](c15_native_holonomy/README.md). Holonomy can cancel AP on charged adjoint modes, exactly singular at zero mass. Independent angular buffer or actual weighted estimate needed. Cold sign checks passed; not physical measure closure.
 
 - **C16 p2 signed assembly (17:50 UTC):** [Exact common-normalizer moment contractor](c16_p2_raw_moments/README.md); demonstrated otherwise artificial K/U zeros; physical native jet tape still absent. No verification credit or endpoint sign.
+
+- **B08/E07 ratio-three kernel (18:00 UTC):** [Touched edge derivatives span the retained tangent directions](ward_ratio3_kernel/README.md). For all reached edges the kernel is constant; native time12 spatial-loop discrimination fails already. Normal flux has not been shown nonzero for the actual physical clover source.
