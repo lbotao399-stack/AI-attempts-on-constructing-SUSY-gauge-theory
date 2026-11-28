@@ -1,0 +1,21 @@
+full original AP port bounds P48←P48, P48←A216, A216←P48: [np.float64(0.3020512985801282), np.float64(0.3060702685044679), np.float64(0.3018226440599942)]
+all-nine Haar frozen inverse P compression via full literal cross arms 0.7444952380952381
+independently checked exact Wilson rank-108 projected connector norm upper 0.0430239189032428
+tight actually projected cross arms 0.25357595556885376 0.2790889769987355
+tight all-nine P bound 0.45896491228070174
+actual source anchor AF maps G0 origin,P,L [0.020549266, 0.057610327, 0.447699617] G0 S P and projected A [0.000194857, 0.00013353]
+all-nine absolute source g, YP, PGS bounds 0.00015164867358335527 0.3325136005964912 0.00026923555263157895
+blind direct 120 full mixed native versus split verified 2 0 0
+joint full p+r sectors 2 4 39600 P,Q [-4.63511358e-10  2.00093118e-01]
+joint full p+r sectors 2 8 79200 P,Q [-9.27665119e-10  4.00186069e-01]
+blind direct 120 full mixed native versus split verified 2 11 23
+joint full p+r sectors 2 12 118800 P,Q [-1.39277934e-09  6.00288987e-01]
+joint full p+r sectors 2 16 158400 P,Q [-1.65098753e-09  7.06989853e-01]
+joint full p+r sectors 2 20 198000 P,Q [-1.91047984e-09  8.13690518e-01]
+blind direct 120 full mixed native versus split verified 2 23 122
+joint full p+r sectors 2 24 237600 P,Q [-2.17196160e-09  9.20401508e-01]
+joint full p+r sectors 2 28 277200 P,Q [-2.18422716e-09  9.25093478e-01]
+joint full p+r sectors 2 32 316800 P,Q [-2.19662447e-09  9.29785433e-01]
+blind direct 120 full mixed native versus split verified 2 35 274
+joint full p+r sectors 2 36 356400 P,Q [-2.20922863e-09  9.34478030e-01]
+COMPLETE THREE NATIVE FULL SU2 2 356400 [-2.20922863e-09  9.34478030e-01] Qe [-2.08087177e-09  3.98086450e-12 -7.82273538e-13  5.05451096e-10] physical common 0.000000000000262125522318682995855932812382536280237995371860445586582792725372705103216493177042740387

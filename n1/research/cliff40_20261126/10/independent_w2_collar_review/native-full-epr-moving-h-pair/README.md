@@ -1,0 +1,3 @@
+# Native C14 full e,p,r physical releases for the paired two-sheet chart
+
+Warning-strict independently rereplayed both original t1/t2 356,400-node sets (712,800 real coupled native projected solves) from the frozen October geometry. Native p Schur block reduction preserves the original joint Wick, Pfaffian, and actual p/r/e Wilson factors. Exact gate SHA reproduces the full angular witness: t1 positive, t2 negative; in the full w Haar cap with varying true hard repair H, actual paired restricted integral < -8.80351e-47. This does not cover other four sheets after p/r release, other remaining variables, or the global signed AP integral.

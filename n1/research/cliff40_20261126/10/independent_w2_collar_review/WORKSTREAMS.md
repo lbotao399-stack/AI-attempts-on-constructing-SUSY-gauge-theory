@@ -471,3 +471,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [Finite true AP spectral lower and tiny negative-mass interval](native-finite-ap-tail-and-negative-mass/README.md): exact limited bounds, not scaling.
 
 - [Direct native signed E07 strip, 80-odd C16 and physical longitudinal/trace tests](native-raised-mass-and-actual80/README.md): four replays, finite scopes.
+
+- [Native C14 full e,p,r and moving hard H paired](native-full-epr-moving-h-pair/README.md): 712,800 replayed native coupled solves, fixed complementary scope.

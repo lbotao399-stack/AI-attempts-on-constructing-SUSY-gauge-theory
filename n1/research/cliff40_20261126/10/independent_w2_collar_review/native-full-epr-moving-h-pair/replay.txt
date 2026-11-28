@@ -1,0 +1,3 @@
+Place source in the pinned true C14 native dependency tree; one BLAS thread. For each case 1/2, python3 -B -W error e07_full_e_r_p_fast.py ORIGINAL_ARCHIVE CASE; then python3 -B -W error e07_full_e_r_p_gate.py. Both direct process outputs and exact hash available.
+07a3a8108a5de8956df08307790b659a3c33ad2d01dfe9c2a4aecf5563777b38  c14/e07_full_e_r_p_gate.json
+0e235a49f2d2cfbeb8437ff188710e0ffa6421413d8753cfd3c6f68fd4b7ca6f  c14/independent-gate.out
