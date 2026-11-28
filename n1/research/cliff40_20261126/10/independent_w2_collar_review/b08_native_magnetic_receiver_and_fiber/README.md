@@ -1,0 +1,2 @@
+# B08: physical magnetic endpoint receiver and exact within-fiber covariance
+The receiver gives a sufficient original integrated same-normalizer sign test and an actual pure-electric pointwise obstruction (error ≥1/6 against the reference's 1/32 tolerance); it has no measured all-Haar input. Separately, conditional six-plane center-flip projection gives an exact native within-fiber covariance and paired-defect error on the extremely small-K0 smooth law. This is not an exterior averaged physical moment, cutoff sign bracket, or scientific acceptance.

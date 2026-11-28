@@ -1,0 +1,3 @@
+(cd native/receiver && python3 -I -B -W error check.py | diff -u replay-cold.out -)
+(cd native/magnetic && python3 -I -B -W error check.py | diff -u replay-cold.out -)
+The checks exercise directed interval arithmetic and exact conditioning, not original whole-law observed signs.

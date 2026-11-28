@@ -762,3 +762,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [C16: full native shared azimuth](c16_native_joint_full_azimuth/README.md): original symmetry opens one complete angular degree without changing the signed bound.
 
 - [C14: two actual native full-angle sign charts](c14_native_full_x_opposite_open_charts/README.md): both signed open contributions under original same-law AP weights; whole complement unresolved.
+
+- [B08: magnetic original endpoint receiver and conditional center projection](b08_native_magnetic_receiver_and_fiber/README.md): typed integrated same-scale signs still missing; conditional exact reduction.

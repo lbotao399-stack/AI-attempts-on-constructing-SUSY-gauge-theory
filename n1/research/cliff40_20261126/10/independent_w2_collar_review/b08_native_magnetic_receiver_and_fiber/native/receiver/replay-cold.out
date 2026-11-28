@@ -1,0 +1,1 @@
+{"both_signs": true, "endpoint_h": ["5185/13442112", "5183/13431744"], "extra_p_series": false, "native_all_electric_abstains": true, "normalized_pointwise_obstruction": "1/6", "scope": "exact receiver arithmetic only; no full-law endpoint data", "shape_tolerance": "1/32"}
