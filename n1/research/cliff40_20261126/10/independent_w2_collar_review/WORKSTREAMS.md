@@ -590,3 +590,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 13:15 CST E07 full 70 directed native nodes: [finite strict replay](e07_native_directed_70_three_link/README.md), all harmonics sign positive for one actual fixed exterior. No ambient sign or score change.
 
 - 13:20 CST C14 two native residual derivative bounds and target-radius even/individual distinction, [portable proof](c14_signed_mass_and_target_curvature/README.md). Score unchanged.
+
+- 13:20 CST B08.3 [native witness intake, exact running proxy rejection and real signed complement](b08_running_n36_witness_and_rejection/README.md). Native N36/4log36 discrete root is wrong-W; actual same-law complement strictly necessary. No actual full tune or score change.

@@ -1,0 +1,6 @@
+set -e
+(cd projection && python3 -IB -W error gate.py | diff - gate.out)
+(cd orbit && env PYTHONPATH=. python3 -B -W error check.py | diff - out.json)
+shasum -a 256 projection/gate.out orbit/out.json
+(cd complement && python3 -IB -W error check.py | diff - check.out)
+shasum -a 256 complement/check.out
