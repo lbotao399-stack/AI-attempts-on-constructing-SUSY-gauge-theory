@@ -1,0 +1,4 @@
+resid -1 2.0573171583376454e-10
+resid 0 2.0573171583376454e-10
+exact-residual trace scalar flat/twisted [(2.0033272284276875, 2.0033273553849456), (2.0193185688521718, 2.0193186958094294)]
+PASS native Clifford diagonal and strict scalar trace drift > .0159

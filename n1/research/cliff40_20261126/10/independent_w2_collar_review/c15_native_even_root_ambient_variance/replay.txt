@@ -1,0 +1,1 @@
+With single-thread BLAS, Python NumPy/SciPy, run python -I -B -W error native/verify_even_noise_transfer.py and native/exact_scalar_trace.py. Independent cold output matched both stored exact replay receipts. The sparse solver only proposes the two vectors; integer residual and the original lift gap certify the physical trace comparison.
