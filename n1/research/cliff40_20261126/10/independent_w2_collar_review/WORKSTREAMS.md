@@ -818,3 +818,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - E07 nonzero genuine local native spin-2 projection onto the prior null witness; no all-outer sign. See [packet](./e07_native_local_null_spin2/README.md).
 
 - Supply the original B08 compact derivative constant. See [packet](./b08_original_compact_lipschitz/README.md).
+
+- Decompose the native B08 temporal color port into exact spin channels. See [packet](./b08_temporal_color_moment/README.md).

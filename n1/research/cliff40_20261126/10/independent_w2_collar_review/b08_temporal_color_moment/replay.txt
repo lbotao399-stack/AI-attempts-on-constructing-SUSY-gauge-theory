@@ -1,0 +1,1 @@
+{"occupancies": 16, "rank_nonzero_staple": 64, "rank_zero_staple": 8, "spin_multiplicities": [8, 12, 4], "true_Haar_vector_pair_projector": "vv^T/3", "whole_current_sign": false}
