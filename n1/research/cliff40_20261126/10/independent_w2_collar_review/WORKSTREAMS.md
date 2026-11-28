@@ -902,3 +902,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - Contract the native E07 second q kinetic coefficient on actual spatial fields. See [packet](./e07_native_second_q_spatial_moment/README.md).
 
 - Complete the first-order native E07 spatial kinetic moments. See [packet](./e07_native_first_sw_spatial_moments/README.md).
+
+- Contract the complete native E07 q-s mixed signed coefficient. See [packet](./e07_native_mixed_qs_spatial_moment/README.md).
