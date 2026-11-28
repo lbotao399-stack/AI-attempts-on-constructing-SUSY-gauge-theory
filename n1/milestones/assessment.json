@@ -1,21 +1,21 @@
 {
   "map_version": "1.3.0",
-  "assessment_date": "2026-11-27",
+  "assessment_date": "2026-11-28",
   "milestone_count": 75,
   "total_points": 100,
   "route_scores": {
     "native_original": 25,
     "native_corners": 26,
-    "wilson_majorana": 40.32
+    "wilson_majorana": 40.4
   },
   "main_only_route_scores": {
     "native_original": 20,
     "native_corners": 21,
     "wilson_majorana": 0
   },
-  "headline_score": 40.32,
+  "headline_score": 40.4,
   "main_only_headline_score": 21,
-  "cross_route_coverage": 40.32,
+  "cross_route_coverage": 40.4,
   "main_only_cross_route_coverage": 21,
   "categories": [
     {
@@ -38,7 +38,7 @@
       "scores": {
         "native_original": 1,
         "native_corners": 1,
-        "wilson_majorana": 8.32
+        "wilson_majorana": 8.4
       },
       "atomic_gate_count": 16
     },
@@ -129,9 +129,9 @@
     },
     "wilson_majorana": {
       "blocked": 0,
-      "complete": 39,
+      "complete": 40,
       "open": 31,
-      "partial": 11
+      "partial": 10
     }
   },
   "route_scores_rational": {
@@ -144,13 +144,13 @@
       "denominator": 1
     },
     "wilson_majorana": {
-      "numerator": 1008,
-      "denominator": 25
+      "numerator": 202,
+      "denominator": 5
     }
   },
   "headline_score_rational": {
-    "numerator": 1008,
-    "denominator": 25
+    "numerator": 202,
+    "denominator": 5
   },
   "assessment_state": "reviewed",
   "scoring_revision": {
@@ -312,7 +312,7 @@
       "route_credit": {
         "native_original": 0,
         "native_corners": 0,
-        "wilson_majorana": 0.32
+        "wilson_majorana": 0.4
       },
       "route_credit_rational": {
         "native_original": {
@@ -324,8 +324,8 @@
           "denominator": 1
         },
         "wilson_majorana": {
-          "numerator": 8,
-          "denominator": 25
+          "numerator": 2,
+          "denominator": 5
         }
       },
       "part_route_statuses": {
@@ -337,7 +337,7 @@
         "B08.2": {
           "native_original": "partial",
           "native_corners": "partial",
-          "wilson_majorana": "partial"
+          "wilson_majorana": "complete"
         },
         "B08.3": {
           "native_original": "open",
@@ -374,7 +374,7 @@
         "B08.2.2.2": {
           "native_original": "partial",
           "native_corners": "partial",
-          "wilson_majorana": "partial"
+          "wilson_majorana": "complete"
         },
         "B08.3": {
           "native_original": "open",
@@ -402,55 +402,12 @@
           "parent_route_statuses": {
             "native_original": "partial",
             "native_corners": "partial",
-            "wilson_majorana": "partial"
+            "wilson_majorana": "complete"
           },
           "route_credit": {
             "native_original": 0,
             "native_corners": 0,
-            "wilson_majorana": 0.12
-          },
-          "route_credit_rational": {
-            "native_original": {
-              "numerator": 0,
-              "denominator": 1
-            },
-            "native_corners": {
-              "numerator": 0,
-              "denominator": 1
-            },
-            "wilson_majorana": {
-              "numerator": 3,
-              "denominator": 25
-            }
-          },
-          "part_route_statuses": {
-            "B08.2.1": {
-              "native_original": "partial",
-              "native_corners": "partial",
-              "wilson_majorana": "complete"
-            },
-            "B08.2.2": {
-              "native_original": "partial",
-              "native_corners": "partial",
-              "wilson_majorana": "partial"
-            }
-          }
-        },
-        "B08.2.2": {
-          "unchanged_parent_weight_rational": {
-            "numerator": 1,
-            "denominator": 10
-          },
-          "credit_divisor": 50,
-          "parent_route_statuses": {
-            "native_original": "partial",
-            "native_corners": "partial",
-            "wilson_majorana": "partial"
-          },
-          "route_credit": {
-            "native_original": 0,
-            "native_corners": 0,
-            "wilson_majorana": 0.02
+            "wilson_majorana": 0.2
           },
           "route_credit_rational": {
             "native_original": {
@@ -463,7 +420,50 @@
             },
             "wilson_majorana": {
               "numerator": 1,
-              "denominator": 50
+              "denominator": 5
+            }
+          },
+          "part_route_statuses": {
+            "B08.2.1": {
+              "native_original": "partial",
+              "native_corners": "partial",
+              "wilson_majorana": "complete"
+            },
+            "B08.2.2": {
+              "native_original": "partial",
+              "native_corners": "partial",
+              "wilson_majorana": "complete"
+            }
+          }
+        },
+        "B08.2.2": {
+          "unchanged_parent_weight_rational": {
+            "numerator": 1,
+            "denominator": 10
+          },
+          "credit_divisor": 50,
+          "parent_route_statuses": {
+            "native_original": "partial",
+            "native_corners": "partial",
+            "wilson_majorana": "complete"
+          },
+          "route_credit": {
+            "native_original": 0,
+            "native_corners": 0,
+            "wilson_majorana": 0.1
+          },
+          "route_credit_rational": {
+            "native_original": {
+              "numerator": 0,
+              "denominator": 1
+            },
+            "native_corners": {
+              "numerator": 0,
+              "denominator": 1
+            },
+            "wilson_majorana": {
+              "numerator": 1,
+              "denominator": 10
             }
           },
           "part_route_statuses": {
@@ -475,7 +475,7 @@
             "B08.2.2.2": {
               "native_original": "partial",
               "native_corners": "partial",
-              "wilson_majorana": "partial"
+              "wilson_majorana": "complete"
             }
           }
         }

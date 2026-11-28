@@ -4,7 +4,17 @@
 
 Target: one interacting untwisted four-dimensional $\mathcal N=1$, $SU(2)$ supersymmetric Yang–Mills theory from an exact lattice or nonperturbative construction. Later targets: $\mathcal N=4$ super Yang–Mills and an MSSM-like theory.
 
-## Current continuation: complete current bounds and physical Ward certificate
+## Current accepted continuation: complete physical Ward conditioning — 40.40
+
+**The reviewed Wilson score is now 202/5 = 40.40 under unchanged map1.3.0.** The [new proof and reviews](n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/README.md) complete the existing B08.2.2.2 conditioning leaf: 1008/25 + 2/25 = 202/5. Parent B08.2.2 and B08.2 close by their unchanged conjunctions and earn no extra credit. Native scores remain25 and26; general theta remains unassessed.
+
+The complete physical current has a strictly positive Wronskian throughout the original signed mass cap. A specified terminating rational integration certificate supplies positive margins and all complete source/response bounds on the independently fixed original running domain. The exact two-equation Ward graph preserves every original regular point and the physical N times mass limit, with explicit determinant and eta/N error bounds on exhaustive finite mixing/mass boxes. Every physical field, source degree, contact, cubic term and independent integration remains.
+
+**Verification:** 52 new primary grouped exact checks (19+21+12) and distinct internal AI analytic, implementation and conjunction reviews. The complete N=36 physical integral was not executed; the analytic proof establishes termination of its specified certificate procedure. [Verification manifest](n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/verification_manifest.json) · [Unchanged-gate review](n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/scope/conditioning_conjunction_review.md).
+
+**Original B08 remains open.** Actual critical masses or sufficiently small physical residuals, a compatible interacting trajectory and the critical renormalized source/locality identification remain B08.3-B08.5. Earlier results below retain their historical scope and credit.
+
+## Previous continuation: complete current bounds and physical Ward certificate
 
 **The accepted Wilson score remains 1008/25 = 40.32; requested 40.33 is not established.** The [reviewed packet](n1/research/cliff40_20261126/15/b08_local_current_control_20261128/README.md) proves volume-independent complete local-current source bounds at fixed positive coupling and every nonnegative mass, including zero. The explicit running density loss is (e pi^2 1995^3/4096)^11 (1+48 sqrt(3) log(N)/K_0)^33. The signed-negative interval, all mixed raw tags and every physical rescaling remain explicit.
 
@@ -56,7 +66,7 @@ The [constructive calibration](n1/research/cliff40_20261126/15/b08_numerator_con
 
 Separate internal AI analytic and scope reviews accept these bounded results. No new atomic gate is complete; all map1.3.0 weights, criteria and route states remain unchanged. Actual tuned-domain conditioning, the original physical Ward residual and one compatible interacting trajectory remain open. [Proofs, exact finite checks and reviews](n1/research/cliff40_20261126/15/b08_numerator_conditioning/README.md).
 
-## Latest accepted B08 advance: 40.32
+## Earlier accepted B08 advance: 40.32
 
 **The reviewed theta-zero Wilson–Majorana score is 1008/25 = 40.32 under map 1.3.0.** The [absolute determinant theorem](n1/research/cliff40_20261126/15/b08_theta_interface_control/scope/absolute_original_determinant_anchor.md) completes only B08.2.2.1, worth 1/50. Native scores remain 25 and 26. Original B08 remains open; the general-theta construction has no assigned score.
 
@@ -93,7 +103,7 @@ The complete Ward identity retains the distributional contribution from charge i
 
 The assessment and score table below retain their original theta-zero scope. Original B08 remains open; all criteria, weights and route states are preserved.
 
-## Current assessment
+## Historical assessment before complete physical conditioning: 40.32
 
 Milestone map 1.3.0: 75 stable milestones, 81 atomic gates, 100 points. Each atomic gate earns its whole declared weight only when its full acceptance is met and separately reviewed. Scores include scoped reviewed evidence in open pull requests.
 
