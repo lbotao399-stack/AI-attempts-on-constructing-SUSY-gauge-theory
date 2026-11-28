@@ -1,0 +1,5 @@
+# C16: original two B130 couplings embedded with all 12 source legs
+
+The earlier scoped native physical field covers 181 reduced factors and the marked xB cap. This packet retains its same-law correlated posterior and adds the two original even B130 stars touching p2/v_A, now 183 factors, 890 primitive edges, and 12 actual marked legs. Exact native cap-conditional ratio uses three old spokes plus one new in each anchored star. Haar symmetry bounds the normalized density ratio perturbation by 7.319409e-5 and the thermal residual by 6.330376e-5. At j cap 1/1200 the same original normalized mixed J is at most -0.641251057449, and at j cap 1/1600 at most -1.326126895531. This is not a product of measurements from the reduced two-spoke law.
+
+Both outer partner odds stay physically fixed, 811 B130 factors remain and three W marks are outside. The independent 813-factor density comparison is supplied as a sufficient remainder gate with unmeasured joint thermal inputs, not an assertion of completed summability or official scientific credit. Scoped native proof and exact arithmetic receipts under native/.

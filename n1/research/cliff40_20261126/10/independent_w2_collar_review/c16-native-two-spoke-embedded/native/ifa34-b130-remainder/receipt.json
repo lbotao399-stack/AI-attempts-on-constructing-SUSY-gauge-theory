@@ -1,0 +1,133 @@
+{
+  "omitted_native_B_factors": 813,
+  "B_primitive_edges": 3809,
+  "all_source_free": true,
+  "source_free_interior_odds": 116,
+  "anchor_boundary": [
+    [
+      2,
+      7,
+      4,
+      4
+    ],
+    [
+      3,
+      6,
+      7,
+      5
+    ],
+    [
+      3,
+      7,
+      6,
+      5
+    ],
+    [
+      3,
+      8,
+      5,
+      5
+    ],
+    [
+      4,
+      7,
+      4,
+      2
+    ],
+    [
+      5,
+      7,
+      6,
+      3
+    ],
+    [
+      5,
+      8,
+      7,
+      3
+    ]
+  ],
+  "live_original_in_common_law": [
+    [
+      5,
+      3,
+      8,
+      3
+    ],
+    [
+      9,
+      3,
+      8,
+      3
+    ]
+  ],
+  "two_actual_spoke_star_owners": [
+    [
+      [
+        5,
+        3,
+        8,
+        3
+      ],
+      [
+        [
+          "even",
+          [
+            5,
+            3,
+            9,
+            3
+          ]
+        ]
+      ]
+    ],
+    [
+      [
+        9,
+        3,
+        8,
+        3
+      ],
+      [
+        [
+          "even",
+          [
+            9,
+            3,
+            9,
+            3
+          ]
+        ]
+      ]
+    ]
+  ],
+  "outside_three_W_marks": {
+    "('even', (4, 3, 4, 3))": 3
+  },
+  "filter_ratio_centered_rho_exact": "1/79",
+  "native_external_heat_oscillation_naive_offset_bound_exact": "609519/12640",
+  "naive_float": 48.22143987341772,
+  "strict_base_margin_approx": 1.130952614876705,
+  "sufficient_export_control": {
+    "rational_inputs": {
+      "F": "10",
+      "HB": "30",
+      "H": "3",
+      "B": "20",
+      "A": "1/10",
+      "AB": "5",
+      "d0": "3",
+      "T": "1/20",
+      "hs": "2",
+      "As": "1/4"
+    },
+    "total_cost_exact": "123010033/197215600",
+    "total_cost_approx": 0.6237337867795448,
+    "strict_remaining_margin_approx": 0.5072188280971603,
+    "status": "hypothetical target bounds, not measured"
+  },
+  "source_shas": {
+    "ifa34-b130-harmonic/merge.py": "2c15800891e86dbaca17fbb7282ca196789fee4ea91d1b89d2f763a3857d6c08",
+    "ifa34-b130-12mark-xcap/receipt.json": "945f8777b9415aaf0e411824ed6eaa00ac0654b71a5a785d6074b705f1d86b85"
+  }
+}

@@ -1,0 +1,8 @@
+Start with a scratch copy of sibling c16-native-12mark-xb-cap/native frozen at 6888cc3e0123bbe7984e9d75386fcf3f76115885.
+Overlay this packet's native directory (the two new directories).
+python3 -I -B -W error restore.py
+export PYTHONPATH=.
+for x in ifa34-b130-remainder ifa34-b130-twospoke-embed; do
+ python3 -B -W error "$x/check.py" > "$x/replay.json"
+ cmp "$x/replay.json" "$x/receipt.json"
+done

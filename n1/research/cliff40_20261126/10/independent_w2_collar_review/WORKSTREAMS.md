@@ -1064,3 +1064,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 2026-11-28 22:30 Beijing, C15: [actual nonflat mirror second moment witness](c15-native-nonflat-odd-witness/README.md). Exact residual and two field orientations; strict squared response not canceled by reflection, no ambient magnitude or sign.
 
 - 2026-11-28 22:40 Beijing, E07: [six verified real high-mass weighted nodes](e07-native-six-high-b-nodes/README.md). All six negative, 82.73% cubature weight, four remaining terms and high-band sign unproved.
+
+- 2026-11-28 22:50 Beijing, C16: [two native external stars embedded in 12-mark physical law](c16-native-two-spoke-embedded/README.md). Strict joint J after native 183-factor addition, 811 exterior factors plus W marks remain.
