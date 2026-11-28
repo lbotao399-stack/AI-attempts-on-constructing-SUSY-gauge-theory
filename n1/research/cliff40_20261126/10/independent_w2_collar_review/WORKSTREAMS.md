@@ -908,3 +908,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - Cancel both original B08 Wilson dressing inverses with the same physical weight. See [packet](./b08_native_two_sided_wilson_cancellation/README.md).
 
 - Find a native B08 four-hop path family with an opposite selected sign. See [packet](./b08_native_four_hop_family_obstruction/README.md).
+
+- Reduce the native C15 measured correction with a shared-history estimator. See [packet](./c15_native_coupled_even_estimator/README.md).

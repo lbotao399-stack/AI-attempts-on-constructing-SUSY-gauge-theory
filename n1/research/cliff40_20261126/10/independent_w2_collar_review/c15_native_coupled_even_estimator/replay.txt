@@ -1,0 +1,5 @@
+actual pointwise even likelihood bounds 0.9975843428563413 1.0040295042141212
+control coefficient and correction width 1.0016248832222863 0.006471464509628127
+range-only correction sample bound ratio >13500
+absolute same-numerator truncation <1.19e-11
+99% target 1e-6 ideal iid correction bound <111000000 pairs (not baseline)
