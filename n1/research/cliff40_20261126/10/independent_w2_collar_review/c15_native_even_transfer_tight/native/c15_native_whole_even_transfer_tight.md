@@ -1,0 +1,27 @@
+# C15: whole-chart even-root transfer at 0.522%, and an exact native moment grouping
+
+Same actual full selected AP N6→2, m=−1/2592,b=1,βW=8,.003 rooted intracell chart, all original intercell SU2 freedom. Keep the actual four T/I caps at z=log2 and 60 true Haar marginals, all original labels. Pins October 3456e5e75cf8d4cd558955a5c7638fba2d68f464 and NOTE15 17afe8b9a789252b287ff4faab11af546ad16052/e1a695158d0d8dc34b9537e7fa439afc77c68f79. Actual prior even-root kernel identity and native quartet reflection from c15_native_even_noise_fourth_order.md SHA a0ef2acd8f13222cb59439a8053dd7aca708114813e81347e213fd058b191619 and original Clifford scalar/pseudoscalar order c15_native_ambient_clifford_variance.md 28ae1df25d455f006978eef315ef5a146a0f124dfc03bbdd270b5b626e4dfdbe. This does **not** use the 1.013 root-integrated bound on individual inserted observables.
+
+## True two-opposite-pair transfer with one physical normalizer
+
+After exact even root integration, prior literal h_eta(s)/c0²=1+Σ_(n even≥2) d_n U_n(s)/(n+1), d_n=(c_n/c0)² κ_n²≥0, |κ_n|≤1. Using native Bessel series term-by-term gives c_n/c0≤(z/2)^n/n!: the normalized tail for I_(n+1) has factors (n+1)!/(n+1+k)! coefficientwise ≤ the n=0 tail. For z≤.694, d2≤a=(.347)^4/4 and sum over n≥4 ≤τ<3.65e−7 by geometric Taylor coefficient ratio; validated exactly.
+
+For fixed native tag/fine history the other observed pair (with no insertions) has s=r t and uniform t∈[−1,1]. Its exact n=2 average lies in [−1/3,1/9] from E t²=1/3. For the marked pair, compare any of the actual nonnegative even-root integrands f=P,(M−c)^2,N^2, or f=1. After twist and azimuth about actual p-axis, f(t) is a nonnegative even polynomial of degree≤4. For example conditional e_j,e_k quadratic moments use Π=I−nn^T and J(n); the fourth mixed moments of two e_j and two e_k use only ΠΠ and JJ, since JΠ=J and JΠJ^T=Π. Therefore angular moments as a function of n have degree≤4 before azimuth; azimuth integrates any even transverse component to a power of 1−t². The original parity of these observables is the verified actual even-root identity, not positivity of odd sources.
+
+Under normalized f(t)dt, E t²≤.742 by **positive 4-node Gauss–Legendre**, exact simultaneously for f and t² f (degrees≤4 and6). Its largest node squared is (15+2 sqrt30)/35<.742. Thus the true integrated marked U₂(r t)/3 is in [−1/3,.656] for each such f and every actual p. Every higher even term is priced pointwise by τ. Conditional on the actual fine field and all original shared labels (not replacing their weights), with the other pair integrated independently in its disjoint root orientations, this yields the raw estimates
+  l E_0 f ≤ N_z[f] ≤ u E_0 f,
+  l=(1−a/3−τ)^2, u=(1+.656 a+τ)(1+a/9+τ),
+where E_0 means same full W·Pf probability and its uniform roots, and N_z uses stripped physical likelihood after dividing out c0^4 and common Haar cap/noise constants. These common constants cancel. The actual observed Z_*=N_z[1]>0 is the SAME in every observable, including inf_c N_z[(M−c)^2]. In particular
+  l (P0+V0) − u Q0 ≤ Z_* G4(z) ≤ u (P0+V0) − l Q0
+with actual global odd source means and E_z N exactly zero under the previously proved native oriented reflection. It suffices for the strict sign that Q0>1.00522(P0+V0) or P0+V0>1.00522 Q0 respectively. Rational outward u/l<1.005210390. There is no second density ratio: comparing after a separate worst-case normalization for each nonnegative term would pay the **same** denominator more than once. This is valid over the entire selected support and replaces the previous sufficient 3.2% gap by 0.522%. Neither sign is proved without actual W·Pf moments.
+
+## Native P grouping without orientation-dependent cross terms
+
+Use the literal original S same-origin 12×12 block expanded in Clifford spin generators with real color coefficients B_I. gamma5-Hermiticity and Majorana anti-linear reality imply B_I^T=(-1)^(|I|(|I|+1)/2) B_I; thus vector words V_mu=B_(mu) are real antisymmetric, axial words A_mu=B_(complement of mu) real symmetric (literal oriented ordered gammas). Exact multiplication by −C_charge maps the full four vectors and four axials into the real/imaginary blocks of the two original odd insertions A02 and A03: each real/imaginary part is one vector plus or minus one axial, with none repeated. True uniform perpendicular-root contraction on a real B is p(B)=(4||B||²−(tr B)²−tr B²)/30. Symmetric/antisymmetric cross terms vanish identically on this functional and real/imaginary contributions add. Therefore
+  P0=E_fine[sum_mu ||V_mu||²/6 + sum_mu ||A_mu^circ||²/10].
+Here circ subtracts trace/3; there is no cancellation to estimate between the six original RHS terms, nor a reweight by another ensemble. Existing scalar/pseudoscalar grouping provides V0 and Q0 as exact sums of nonnegative energies/variances. All can be produced together from the same original sparse six-RHS projected L, actual selected fine W·Pf and one raw denominator. Optional pointwise budget: write a0=||B_empty^circ||²,b0=||B_0123^circ||²,T=tr B_empty,U=tr B_0123 and D=1/4+(1.456)^2/2592. Re L≥Q*Q−1/2592 via the actual Wilson positive gradient gives ||S−I/2||²≤D. Clifford orthogonality on the 12×12 block gives
+  6 p_total + a0+b0+[(T−3/2)^2+U²]/3 ≤ 3D
+pointwise; discarded vectors/axials use only nonnegative slack and other Clifford groups. This is a finite same-field check, not whole-law acquisition.
+
+Replay python3 -I -B -W error verify_tight_even.py. Exact rational bounds and Gaussian-integer Clifford spin test. No Git, samples or GPU.
+
