@@ -1,0 +1,5 @@
+# C16: actual third cycle with twelve released original odd variables
+The new p2–f–g–t–V path closes a genuinely independent third cycle on the native selected graph. On the full requested u1×u2 rectangle, across all second-axis and source directions, the strict physical mixed derivative upper is -.097260967656 with all true transfer costs paid. Sixty-two other left odd variables and exterior remain fixed.
+The positive source-independent quotient of the new corridor normalization cancels from the mixed derivative, while the physical original partition bound is checked separately. Both raw quadrature orders overlap in 2,216,760 directed slots and the three fully independent native marginal controls in another 75,816. The live original p2 arm is not frozen in the reference. This is not a result on the ambient full original chart.
+
+Independent exact profile and cross/panel audit passed. The isolated portable replay from small pinned source inputs, both true closing banks and original marginal/3-panel controls matched byte-for-byte in 243.10 seconds. No previously frozen unverified chart data or ambient extrapolation is used.

@@ -672,3 +672,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C14: [actual 16 disjoint centre images](c14_disjoint_centre_images/README.md), exact N and D scaling; 15/16 only relative to enlarged selected support.
 
 - C15: [broad native conditional complement mass and explicit chamber sign certificates](c15_native_broad_complement_cases/README.md), >.47369 union and strict negative quartet in matching selected four-link law; not old all nine free.
+
+- C16: [true twelve-odd third cycle wide product](c16_twelve_odd_third_cycle_wide/README.md), original main arm retained, all source and relative angles, true upper -.097260967656 after three transfers, 62 held.

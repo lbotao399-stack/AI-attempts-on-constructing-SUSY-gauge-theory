@@ -1,0 +1,51 @@
+set -e
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+GAP=${C16_GAP:-../c16_nine_odd_angular_gap/native}
+WIDE=${C16_WIDE:-../c16_nine_odd_full_radial_product/native}
+TEN=${C16_TEN:-../c16_ten_odd_full_radial_product/native}
+for d in "$GAP" "$WIDE" "$TEN" native; do cp -r "$d/." "$tmp/"; done
+cd "$tmp"
+P=ifleft74-cycle3
+A=ifleft74-loop2/product
+find . -type f \( -name '*.lean.txt' -o -name '*.inc.txt' \) | while IFS= read -r f; do cp "$f" "${f%.txt}"; done
+python3 - <<'DATA'
+from pathlib import Path
+from hashlib import sha256
+import base64,gzip
+x=gzip.decompress(base64.b64decode(b''.join(f.read_bytes() for f in sorted(Path('.').glob('hypergraph-*.txt')))))
+assert sha256(x).hexdigest()=='4b28c81ba5a29fa4000586616e5dd3e6323c62e27bf4d6fa856016739e4c2488'
+Path('native48_orbit_shell_hypergraph.json').write_bytes(x)
+DATA
+export VECLIB_MAXIMUM_THREADS=1
+flags='-I . -std=c++17 -O3 -fno-fast-math -ffp-contract=off'
+cp "$P/verified.json" "$P/anchor.expected"
+cp "$P/profile-verified.json" "$P/profile.expected"
+cp "$P/product/verified.json" "$P/product/expected.json"
+python3 "$P/scout.py" > "$P/scout.replay"
+python3 "$P/prepare.py"
+python3 "$A/make.py"
+awk '/^int main/{exit}{print}' ifleft74-loop3/radial.cpp > "$P/canon.inc"
+for f in "$P/radial" "$P/direct" "$A/run"; do clang++ $flags "$f.cpp" -framework Accelerate -o "$f"; done
+clang++ -x c++ $flags "$P/profile.inc" -framework Accelerate -o "$P/profile"
+for f in "$P/join" ifleft74-p1radial/wide ifleft74-p2bivar/run "$P/product/mid-join" "$A/panel" "$A/cross"; do clang++ $flags "$f.cpp" -o "$f"; done
+"$A/panel" --selftest
+python3 "$A/den.py" > "$A/den.txt"
+for n in 145 151; do
+ f=native48_orbit_shell_sixth_4ax_input_$n.txt
+ "$P/radial" "$f" > "$P/all$n.csv"
+ grep '^bank' "$P/all$n.csv" > "$P/raw$n.csv"
+ "$P/join" "$f" ifleft74/t41.txt "$P/raw$n.csv" 0 1 > "$P/join$n.csv"
+ "$P/profile" "$f" ifleft74/t41.txt > "$P/profile$n.csv"
+done
+python3 "$P/check.py" > "$P/verified.json"
+cmp "$P/verified.json" "$P/anchor.expected"
+f=native48_orbit_shell_sixth_4ax_input_145.txt
+"$P/direct" "$f" -4 5 > "$P/check-profile-1.csv"
+"$P/direct" "$f" -3 5 > "$P/check-profile0.csv"
+"$P/direct" "$f" -5 13 > "$P/check-profile1.csv"
+python3 "$P/profile_check.py" > "$P/profile-result.log"
+tail -n +2 "$P/profile-result.log" > "$P/profile-verified.json"
+cmp "$P/profile-verified.json" "$P/profile.expected"
+bash "$P/product/run.sh"
+cmp "$P/product/verified.json" "$P/product/expected.json"

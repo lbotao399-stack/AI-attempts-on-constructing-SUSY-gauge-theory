@@ -1,0 +1,25 @@
+{
+  "u2": [
+    "-4/5",
+    "-5/13"
+  ],
+  "even_V0": [
+    "-1",
+    "1"
+  ],
+  "relative_shape_drift_upper": "0.000000001561",
+  "relative_shape_k_drift_upper": "0.000000051099",
+  "same_law_mixed_cost_upper": "0.000007655401",
+  "all_overlap": 3577,
+  "independent_direct_anchor_jet_count": 18,
+  "formula": "A(u,V)A(u*,0)/(A(u,0)A(u*,V)) - 1",
+  "sha256": {
+    "ifleft74-cycle3/profile.inc": "9beece3fa19b768aaa74b70b1050ae449beaddb3d5ee1bf62a8899ed0515a6ec",
+    "ifleft74-cycle3/direct.cpp": "b267e86367c868786d065113e1e06343cbac06ba0b25dbbdd1f4fcaa1b3f6757",
+    "ifleft74-cycle3/check-profile-1.csv": "abe9efa81cb3a9ca3dfa91c398c3e02b83780c612801d956545738f68b8f429b",
+    "ifleft74-cycle3/check-profile0.csv": "cf2c6ccba73f6046fb2ae36c890c7445a407109685dee725a86e04cf7c825ee3",
+    "ifleft74-cycle3/check-profile1.csv": "922abfa52e7951c3c586920c42ebef52bc7525a0c0a6b4fe3c38851c3b73753f",
+    "ifleft74-cycle3/profile145.csv": "225705e3be182a9b85b856fefbaf9ae69de49270ae749ffaee61cc3a8283fcad",
+    "ifleft74-cycle3/profile151.csv": "56b6cf20a6c9c0a7133e01e2f22251a0f84cf68beeea069bb369f7f3dca09375"
+  }
+}

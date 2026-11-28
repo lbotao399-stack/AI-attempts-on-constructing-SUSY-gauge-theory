@@ -1,0 +1,40 @@
+{
+  "scope": "bottom twelve left odd with true native three-cycle; all source axes canonical p1=.6 p2=-.6 perpendicular, 62 held",
+  "added": [
+    [
+      6,
+      3,
+      8,
+      4
+    ],
+    [
+      7,
+      3,
+      8,
+      5
+    ]
+  ],
+  "E": 521,
+  "centered_E": 289,
+  "new_corridor_alpha": "0.000076771517",
+  "new_corridor_alpha_k": "0.017887765265",
+  "new_corridor_same_law_mixed_omission": "0.484256664750",
+  "retained_chain_angular_tail_mixed": "0.056609577034",
+  "finite_upper": "-2.184310944494",
+  "true_anchor_upper": "-1.643444702711",
+  "radial_old_new_k0_shape_ratio": [
+    "0.989029340110",
+    "0.989029360111"
+  ],
+  "both_145_151_all_24_native_jet_overlap": true,
+  "sha256": {
+    "ifleft74-cycle3/scout.py": "2249abcc5f55e37f78fb60481dc704e2f6b6f46d5440f0afc079797280678741",
+    "ifleft74-cycle3/radial.cpp": "e56fffc55006520165f5a72db4484b84e976a2d1a704ca296cbb4d8864b558f1",
+    "ifleft74-cycle3/join.cpp": "b3b51e93c55f5f76dfeae77e782d77e03e9a599e6e6aa81f87dca0f702b1d97d",
+    "if90_uniform_modes.py": "abf96d7d953c3e6b7bd8afc7989a5b19b8106f0fa6aab9117acf56b49153a122",
+    "ifleft74-cycle3/all145.csv": "17430c214a509530ad93b394dc076d2205a853034e240260700b0d00397e0200",
+    "ifleft74-cycle3/join145.csv": "240864d8b01617270aeb9446371078a6bc0f7242ef4eef68ae17ddcc1c2bf477",
+    "ifleft74-cycle3/all151.csv": "61e578460dc671a235c1a612d3987149128f251f760a0b9590bfda6bfa019248",
+    "ifleft74-cycle3/join151.csv": "ecfc531ad4b0b0a6fe02f143a18c1bde511957441300a24db7c2a966af0f607c"
+  }
+}
