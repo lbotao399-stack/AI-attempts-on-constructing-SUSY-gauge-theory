@@ -1,0 +1,165 @@
+{
+  "actual_tuned_mass_proved": false,
+  "additional_milestone_credit": "0",
+  "all_declared_groups_passed": true,
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/admissible_weak_coupling",
+  "author_core_modified": false,
+  "author_receipt": {
+    "bytes": 2427,
+    "git_blob_sha1": "1675504b6748d48fe9293415022bc3ee429d33af",
+    "path": "author_receipt.json",
+    "sha256": "2f0910c60c186ed483b8b7dc1df098f8bd49385e230706962cead141f9102fa5"
+  },
+  "coordinator_contributions_distinctly_reviewed": [
+    "Complete norm-valued source interpolation without a source-output-count factor",
+    "Exact quadratic cost at the true staple minimum and radius min(1,g/12)",
+    "All-link union at g_N^2=K_0/log N in the same complete norm-weighted source law"
+  ],
+  "created_utc": "2026-11-28T06:31:01.276481+00:00",
+  "declared_grouped_exact_scientific_checks": 8,
+  "disposition": "PASS within the stated scope; no blocking issue found",
+  "frozen_author_artifacts": [
+    {
+      "author_receipt_match": true,
+      "bytes": 17557,
+      "git_blob_sha1": "098696d30c093d967eeabc293265476f771309bc",
+      "path": "original_conditional_energy_tails.md",
+      "sha256": "8e2a55d604cc8b4f69f031f282f1d4c3eb472fcf7b829b9d0083105a64595e10"
+    },
+    {
+      "author_receipt_match": true,
+      "bytes": 13652,
+      "git_blob_sha1": "572eead3f58f3404b00889bc1322954230ea1d51",
+      "path": "verify_original_conditional_energy_tails.py",
+      "sha256": "29ae7caec51a5cb920956ce02682b6ae539a66f6a67eba50b4e7c2cb78cd0e8f"
+    },
+    {
+      "author_receipt_match": true,
+      "bytes": 2683,
+      "git_blob_sha1": "871744d8a13372bd9c8b6258716ef33e2a3fdfab",
+      "path": "original_conditional_energy_tails_certificate.json",
+      "sha256": "82bd9ce7c42edfc32a0fb2db4d651a5b2e022e1fcf126626accf9bc968e13456"
+    },
+    {
+      "author_receipt_match": true,
+      "bytes": 3785,
+      "git_blob_sha1": "97916f3668238ee6af298571144760d38450a4c3",
+      "path": "source_registry.json",
+      "sha256": "a9d6474404141b89b4608d5210e511dda57b8231d9f0d7d0b07a9906551f72e4"
+    }
+  ],
+  "full_N36_physical_integral_evaluated": false,
+  "human_operator": "Li Botao",
+  "immutable_tree_record": {
+    "bytes": 482969,
+    "git_blob_sha1": "178292aab8e8246b020ae98ecdfc0509ea0b0e69",
+    "path": "publication40p45_longitudinal/input_blob_map.json",
+    "sha256": "675a09e7cd6494309e9fb93dae81a00854e30c690a1e2333775bcff72af0b455"
+  },
+  "independently_verified_source_pin_count": 7,
+  "input_commit": "1f014a7797c1b7c8b9208652b4343c710bf8ae8f",
+  "new_scientific_check_credit_from_review": 0,
+  "primary_HJL_source_independently_read": {
+    "identifier": "hep-lat/9808010v2",
+    "locations": [
+      "equation (1.2)",
+      "equation (2.16)",
+      "Appendix C, equations (C.1) through (C.8)"
+    ],
+    "scope": "Full represented unitary shifts, unchanged real thermal seam, background bound only",
+    "url": "https://arxiv.org/pdf/hep-lat/9808010"
+  },
+  "python": "3.12.14",
+  "remaining_open": [
+    "Original source-weighted admissibility probability",
+    "Original absolute-to-signed normalization at negative mass",
+    "Original longitudinal Ward endpoint ratio bounds",
+    "Actual tuned masses with original scaled-mass limit",
+    "Compatible interacting trajectory and critical source identification"
+  ],
+  "replay": {
+    "bytes": 2683,
+    "git_blob_sha1": "871744d8a13372bd9c8b6258716ef33e2a3fdfab",
+    "path": "reviews/conditional_energy_tail_review_replay.json",
+    "sha256": "82bd9ce7c42edfc32a0fb2db4d651a5b2e022e1fcf126626accf9bc968e13456"
+  },
+  "replay_command": "python3 -I -B physical_tuning40p45/weak_coupling/verify_original_conditional_energy_tails.py",
+  "replay_exit_code": 0,
+  "replay_matches_frozen_certificate_bytes": true,
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "review": {
+    "bytes": 12938,
+    "git_blob_sha1": "646e7fbb38140d4afa420b84dec6ef9636a19606",
+    "path": "reviews/longitudinal_analytic_review.md",
+    "sha256": "a96f6faf45d0cad2303bb011e9e445d03d668fef66fce35740d810d530f805ac"
+  },
+  "review_classification": "Separately tasked internal AI analytic review; neither a human review nor formal verification",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/longitudinal_mass",
+  "reviewer_did_not_author_packet": true,
+  "schema_version": 1,
+  "source_pins": [
+    {
+      "bytes": 10004,
+      "git_blob_sha1": "7c673e29fe984e0714495bbea9691dc089ea9be0",
+      "immutable_input_tree_match": true,
+      "path": "sources/fine_gap.md",
+      "registry_match": true,
+      "repository_path": "n1/research/stage30_20261124/wilson/fine/gap_and_locality.md",
+      "sha256": "0d0dbab28640198e25a0c88f170f1231afd731d625da465b04310dae36ee9756"
+    },
+    {
+      "bytes": 13798,
+      "git_blob_sha1": "cce1e12159c94d112a8cd261641fcd7944cec2bf",
+      "immutable_input_tree_match": true,
+      "path": "sources/local_plaquette.md",
+      "registry_match": true,
+      "repository_path": "n1/research/cliff40_20261126/15/b08_physical/determinant/sources/local_plaquette.md",
+      "sha256": "749f2fa73e987745a0625486af1e5d24d390eeae8467e7e32000897c922697c3"
+    },
+    {
+      "bytes": 11773,
+      "git_blob_sha1": "0f97d359a178c0a4466ece9372da3a35f7a1d59c",
+      "immutable_input_tree_match": true,
+      "path": "sources/direct_negative_source_domain.md",
+      "registry_match": true,
+      "repository_path": "n1/research/cliff40_20261126/15/b08_integrated_kinetic_20261128/normalization/direct_negative_source_domain.md",
+      "sha256": "f01a99953f690e691797e92f1faf1e2df7e7d4cca58859a94cdff0c0867b6b63"
+    },
+    {
+      "bytes": 22293,
+      "git_blob_sha1": "5cec5d02600f5bb9e1ea665d3953f8886e0d6856",
+      "immutable_input_tree_match": true,
+      "path": "sources/volume_uniform_current_sources.md",
+      "registry_match": true,
+      "repository_path": "n1/research/cliff40_20261126/15/b08_local_current_control_20261128/physical_current/volume_uniform_current_sources.md",
+      "sha256": "7f5b5236a8df750b73eedc4f37c63a468bde5b1bbd44fd462c43db646ad311c6"
+    },
+    {
+      "bytes": 11081,
+      "git_blob_sha1": "1082654bdaa0beda380aed41751474f0cec3eca4",
+      "immutable_input_tree_match": true,
+      "path": "sources/eleven_link_absolute_minor_moments.md",
+      "registry_match": true,
+      "repository_path": "n1/research/cliff40_20261126/15/b08_local_current_control_20261128/local_moments/eleven_link_absolute_minor_moments.md",
+      "sha256": "c0109be4cfb3633d4e89d817bff9ea1c48820a4fb6607db73d71dfbeb5e37f29"
+    },
+    {
+      "bytes": 20024,
+      "git_blob_sha1": "2195f5cb7f72078265f789f89a6d5d365b467ab4",
+      "immutable_input_tree_match": true,
+      "path": "sources/conditional_density_and_full_sources.md",
+      "registry_match": true,
+      "repository_path": "n1/research/stage35_followup_20261124/sources/conditional_density_and_full_sources.md",
+      "sha256": "19c47cd330c32ec8ac94aec2d494fd48c3585c1e0c57f03f3726c17575c2bebb"
+    },
+    {
+      "bytes": 10387,
+      "git_blob_sha1": "80ff6b6517f5e697022eba4751a2b6769a8e8566",
+      "immutable_input_tree_match": true,
+      "path": "sources/positive_mass_contact.md",
+      "registry_match": true,
+      "repository_path": "n1/research/stage35_20261124/currents/positive_mass_contact.md",
+      "sha256": "a2981f43fdd16c5ce07f74577e062d63fbac7d9015819271d12d61218c8c1d64"
+    }
+  ]
+}

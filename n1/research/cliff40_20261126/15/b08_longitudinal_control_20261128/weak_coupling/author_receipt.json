@@ -1,0 +1,56 @@
+{
+  "additional_credit": "0",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/admissible_weak_coupling",
+  "captured_source_git_blob_pins_verified": 7,
+  "coordinator_contributions": [
+    "Exact quadratic action cost at the true staple minimum, radius min(1,g/12)",
+    "Norm-valued full coefficient interpolation without source-count factor",
+    "All-link union estimate at g_N^2=K_0/log N"
+  ],
+  "counting_boundary": "Source pin checks, individual scalar cases, replay and review are not extra scientific groups.",
+  "declared_grouped_exact_scientific_checks": 8,
+  "distinct_review": "pending separate agent; this is the author record only",
+  "frozen_files": [
+    {
+      "bytes": 17557,
+      "path": "original_conditional_energy_tails.md",
+      "sha256": "8e2a55d604cc8b4f69f031f282f1d4c3eb472fcf7b829b9d0083105a64595e10"
+    },
+    {
+      "bytes": 13652,
+      "path": "verify_original_conditional_energy_tails.py",
+      "sha256": "29ae7caec51a5cb920956ce02682b6ae539a66f6a67eba50b4e7c2cb78cd0e8f"
+    },
+    {
+      "bytes": 2683,
+      "path": "original_conditional_energy_tails_certificate.json",
+      "sha256": "82bd9ce7c42edfc32a0fb2db4d651a5b2e022e1fcf126626accf9bc968e13456"
+    },
+    {
+      "bytes": 3785,
+      "path": "source_registry.json",
+      "sha256": "a9d6474404141b89b4608d5210e511dda57b8231d9f0d7d0b07a9906551f72e4"
+    }
+  ],
+  "full_N36_physical_integral_evaluated": false,
+  "human_operator": "Li Botao",
+  "input_commit": "1f014a7797c1b7c8b9208652b4343c710bf8ae8f",
+  "new_estimates": [
+    "Original absolute-source conditional action-excess tails with all spinor/source outputs",
+    "Complete positive-mass single-link Pfaffian ratio with fourth power",
+    "Actual balanced exterior and periodic noncentral constant-flux limitation"
+  ],
+  "python": "3.12.14",
+  "remaining_open": [
+    "Actual source-weighted probability of the adjoint-admissible background set",
+    "Normalization by the original signed physical partition at negative mass",
+    "Original longitudinal Ward endpoint ratio bounds",
+    "Actual tuned masses with original scaled-mass limit",
+    "Compatible interacting trajectory and critical source identification"
+  ],
+  "replay_command": "python3 -I -B physical_tuning40p45/weak_coupling/verify_original_conditional_energy_tails.py",
+  "replay_exit_code": 0,
+  "schema_version": 1,
+  "status": "author_frozen_after_successful_fresh_replay",
+  "sympy": "1.14.0"
+}

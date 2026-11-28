@@ -1,0 +1,80 @@
+{
+  "external": [
+    {
+      "abstract_url": "https://arxiv.org/abs/hep-lat/9808010",
+      "application": "The full adjoint Wilson operator at m=-1/2592 with its real antiperiodic seam; all original represented plaquettes <=1/155520 implies inverse norm <=5184.",
+      "authors": [
+        "P. Hernández",
+        "K. Jansen",
+        "M. Lüscher"
+      ],
+      "full_text_url": "https://arxiv.org/pdf/hep-lat/9808010",
+      "identifier": "hep-lat/9808010v2",
+      "imported_premise": "For full unitary lattice shifts with represented plaquette norm at most epsilon, A_0^dagger A_0 >= 1-30 epsilon.",
+      "locations": [
+        "Section 2.3, equation (2.16)",
+        "Appendix C"
+      ],
+      "primary_source_reviewed_by": [
+        "/root/admissible_weak_coupling",
+        "/root"
+      ],
+      "scope": "A background estimate only; neither source-weighted admissibility probability nor original Ward ratios are established.",
+      "title": "Locality properties of Neuberger's lattice Dirac operator"
+    }
+  ],
+  "files": [
+    {
+      "bytes": 10004,
+      "captured_path": "sources/fine_gap.md",
+      "git_blob_sha1": "7c673e29fe984e0714495bbea9691dc089ea9be0",
+      "repository_path": "n1/research/stage30_20261124/wilson/fine/gap_and_locality.md",
+      "sha256": "0d0dbab28640198e25a0c88f170f1231afd731d625da465b04310dae36ee9756"
+    },
+    {
+      "bytes": 13798,
+      "captured_path": "sources/local_plaquette.md",
+      "git_blob_sha1": "cce1e12159c94d112a8cd261641fcd7944cec2bf",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_physical/determinant/sources/local_plaquette.md",
+      "sha256": "749f2fa73e987745a0625486af1e5d24d390eeae8467e7e32000897c922697c3"
+    },
+    {
+      "bytes": 11773,
+      "captured_path": "sources/direct_negative_source_domain.md",
+      "git_blob_sha1": "0f97d359a178c0a4466ece9372da3a35f7a1d59c",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_integrated_kinetic_20261128/normalization/direct_negative_source_domain.md",
+      "sha256": "f01a99953f690e691797e92f1faf1e2df7e7d4cca58859a94cdff0c0867b6b63"
+    },
+    {
+      "bytes": 22293,
+      "captured_path": "sources/volume_uniform_current_sources.md",
+      "git_blob_sha1": "5cec5d02600f5bb9e1ea665d3953f8886e0d6856",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_local_current_control_20261128/physical_current/volume_uniform_current_sources.md",
+      "sha256": "7f5b5236a8df750b73eedc4f37c63a468bde5b1bbd44fd462c43db646ad311c6"
+    },
+    {
+      "bytes": 11081,
+      "captured_path": "sources/eleven_link_absolute_minor_moments.md",
+      "git_blob_sha1": "1082654bdaa0beda380aed41751474f0cec3eca4",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_local_current_control_20261128/local_moments/eleven_link_absolute_minor_moments.md",
+      "sha256": "c0109be4cfb3633d4e89d817bff9ea1c48820a4fb6607db73d71dfbeb5e37f29"
+    },
+    {
+      "bytes": 20024,
+      "captured_path": "sources/conditional_density_and_full_sources.md",
+      "git_blob_sha1": "2195f5cb7f72078265f789f89a6d5d365b467ab4",
+      "repository_path": "n1/research/stage35_followup_20261124/sources/conditional_density_and_full_sources.md",
+      "sha256": "19c47cd330c32ec8ac94aec2d494fd48c3585c1e0c57f03f3726c17575c2bebb"
+    },
+    {
+      "bytes": 10387,
+      "captured_path": "sources/positive_mass_contact.md",
+      "git_blob_sha1": "80ff6b6517f5e697022eba4751a2b6769a8e8566",
+      "repository_path": "n1/research/stage35_20261124/currents/positive_mass_contact.md",
+      "sha256": "a2981f43fdd16c5ce07f74577e062d63fbac7d9015819271d12d61218c8c1d64"
+    }
+  ],
+  "input_commit": "1f014a7797c1b7c8b9208652b4343c710bf8ae8f",
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "schema_version": 1
+}

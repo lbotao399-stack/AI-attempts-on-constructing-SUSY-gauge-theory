@@ -1,0 +1,9 @@
+{
+  "input_commit": "1f014a7797c1b7c8b9208652b4343c710bf8ae8f",
+  "title": "B08: strict electric/magnetic response and common-zero control; Wilson 40.40",
+  "body_archive": "prior_pr166_body_at_1f014a7.md",
+  "base": "main",
+  "branch": "work/149-joint-rg-defect-20261126",
+  "observed_issue_state": "open",
+  "source_tree": "7872cebe2cf2c086fe21a75468dd8ffd66e1ab58"
+}

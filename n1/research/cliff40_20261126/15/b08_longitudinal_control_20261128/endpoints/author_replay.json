@@ -1,0 +1,146 @@
+{
+  "input_commit": "1f014a7797c1b7c8b9208652b4343c710bf8ae8f",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/physical_endpoints",
+  "status": "passed",
+  "declared_grouped_exact_checks": 7,
+  "checks": [
+    "complete_four_spinor_Clifford_charge_and_chirality_algebra",
+    "all_192_thermal_Wilson_coordinates_noncommuting_compact_links",
+    "full_mass_congruence_and_retained_Wilson_reflection_remainder",
+    "all_original_seams_and_odd_period_spin_structure_change",
+    "complete_12_coordinate_local_source_dictionary_and_Berezin_Jacobian",
+    "centered_difference_and_all_original_Ward_quotient_signs",
+    "complete_trace_highest_mass_coefficients_and_N36_integer_values"
+  ],
+  "thermal_fixture": {
+    "period": 2,
+    "sites": 16,
+    "spinor_rows": 4,
+    "adjoint_colors": 3,
+    "Majorana_coordinates": 192,
+    "complete_site_blocks": 80,
+    "tested_masses": [
+      "-1/2592",
+      "0",
+      "1/2592",
+      "3/7"
+    ]
+  },
+  "boundary_observations": [
+    [
+      2,
+      0,
+      -1,
+      -1
+    ],
+    [
+      2,
+      1,
+      1,
+      1
+    ],
+    [
+      2,
+      2,
+      1,
+      1
+    ],
+    [
+      2,
+      3,
+      1,
+      1
+    ],
+    [
+      3,
+      0,
+      -1,
+      1
+    ],
+    [
+      3,
+      1,
+      1,
+      -1
+    ],
+    [
+      3,
+      2,
+      1,
+      -1
+    ],
+    [
+      3,
+      3,
+      1,
+      -1
+    ],
+    [
+      36,
+      0,
+      -1,
+      -1
+    ],
+    [
+      36,
+      1,
+      1,
+      1
+    ],
+    [
+      36,
+      2,
+      1,
+      1
+    ],
+    [
+      36,
+      3,
+      1,
+      1
+    ],
+    [
+      39,
+      0,
+      -1,
+      1
+    ],
+    [
+      39,
+      1,
+      1,
+      -1
+    ],
+    [
+      39,
+      2,
+      1,
+      -1
+    ],
+    [
+      39,
+      3,
+      1,
+      -1
+    ]
+  ],
+  "edge_counts": {
+    "2": {
+      "directed_forward_edges": 64,
+      "same_spin_structure_staggering_failures": 0
+    },
+    "3": {
+      "directed_forward_edges": 324,
+      "same_spin_structure_staggering_failures": 108
+    }
+  },
+  "local_source_monomials_checked": 8192,
+  "N36_mass_degree": 10077696,
+  "N36_next_coefficient_over_Z_gauge": 40310784,
+  "N36_odd_difference_coefficient_over_Z_gauge": 80621568,
+  "full_N36_physical_integral_evaluated": false,
+  "actual_original_cap_endpoint_sign_proved": false,
+  "actual_tuned_mass_proved": false,
+  "new_credit": "0",
+  "scope": "Finite exact algebra supplements the complete polynomial proof; no change of physical source or cutoff theory is inferred."
+}

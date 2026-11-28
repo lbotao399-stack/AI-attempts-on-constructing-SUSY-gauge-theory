@@ -1,0 +1,45 @@
+{
+  "input_commit": "1f014a7797c1b7c8b9208652b4343c710bf8ae8f",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/physical_endpoints",
+  "files": [
+    {
+      "path": "full_source_mass_reflection.md",
+      "bytes": 9573,
+      "sha256": "54868899a45a87ff055da4b9f9055cfcfafaa6fb92097ee2b0e0f37dc3e472ea",
+      "git_blob": "e6e308045a7a0ad4f82efce500255d59cb7bfa78"
+    },
+    {
+      "path": "verify_full_source_mass_reflection.py",
+      "bytes": 9232,
+      "sha256": "45e60825d919d54ac5f731f9bdb33dca60f18ddeabc681e943e43adfa9620419",
+      "git_blob": "e00c510c599e76f9b7eff1b0c6b92e6cee0e250f"
+    },
+    {
+      "path": "full_source_mass_reflection_certificate.json",
+      "bytes": 2480,
+      "sha256": "63df9ecff8d128425acb38786ad6eb716857ad1c17ee6d53df759eaa2c9801ea",
+      "git_blob": "f12b7af314cf53b136410a3cc163939e3bf33f37"
+    },
+    {
+      "path": "source_registry.json",
+      "bytes": 1413,
+      "sha256": "53896a8064bdd3d9042d05c598f91ad8e8f6f4e6a9065465d1ed4de36df8221b",
+      "git_blob": "1c831c8d87af59ceb79ab5cdab92e939b35b968b"
+    },
+    {
+      "path": "author_replay.json",
+      "bytes": 2480,
+      "sha256": "63df9ecff8d128425acb38786ad6eb716857ad1c17ee6d53df759eaa2c9801ea",
+      "git_blob": "f12b7af314cf53b136410a3cc163939e3bf33f37"
+    }
+  ],
+  "command": "python3 -I -B physical_tuning40p45/endpoints/verify_full_source_mass_reflection.py",
+  "exit_code": 0,
+  "declared_grouped_exact_checks": 7,
+  "replay_byte_identical": true,
+  "original_cap_endpoint_sign_established": false,
+  "actual_tuned_mass_established": false,
+  "full_N36_integral_evaluated": false,
+  "new_credit": "0",
+  "publication_scope": "Only the five files recorded here and this receipt. endpoints/sources/ contains temporary inspection copies of the preceding packet; omit them from publication."
+}

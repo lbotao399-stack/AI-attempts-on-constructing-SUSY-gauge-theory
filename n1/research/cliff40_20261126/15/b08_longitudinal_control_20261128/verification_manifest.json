@@ -1,0 +1,452 @@
+{
+  "schema_version": 1,
+  "input_commit": "1f014a7797c1b7c8b9208652b4343c710bf8ae8f",
+  "input_tree": "7872cebe2cf2c086fe21a75468dd8ffd66e1ab58",
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "publication_prefix": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/",
+  "human_operator": "Li Botao",
+  "actual_AI_system": "ChatGPT, GPT-6 Astra Pro",
+  "python_environment": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "primary_scientific_checks": [
+    {
+      "lane": "longitudinal",
+      "declared_primary_grouped_exact_checks": 8,
+      "executed_command": "python3 -I -B physical_tuning40p45/longitudinal/verify_complete_longitudinal_mass_gram.py",
+      "repository_replay_command": "python3 -I -B n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/longitudinal/verify_complete_longitudinal_mass_gram.py",
+      "exit_code": 0,
+      "certificate": "longitudinal/complete_longitudinal_mass_gram_certificate.json",
+      "verification": "Coordinator and distinct reviewer replays compare the frozen certificate; no write flag."
+    },
+    {
+      "lane": "weak_coupling",
+      "declared_primary_grouped_exact_checks": 8,
+      "executed_command": "python3 -I -B physical_tuning40p45/weak_coupling/verify_original_conditional_energy_tails.py",
+      "repository_replay_command": "python3 -I -B n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/weak_coupling/verify_original_conditional_energy_tails.py",
+      "exit_code": 0,
+      "certificate": "weak_coupling/original_conditional_energy_tails_certificate.json",
+      "verification": "Coordinator and distinct reviewer replays compare the frozen certificate; no write flag."
+    },
+    {
+      "lane": "endpoints",
+      "declared_primary_grouped_exact_checks": 7,
+      "executed_command": "python3 -I -B physical_tuning40p45/endpoints/verify_full_source_mass_reflection.py",
+      "repository_replay_command": "python3 -I -B n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/endpoints/verify_full_source_mass_reflection.py",
+      "exit_code": 0,
+      "certificate": "endpoints/full_source_mass_reflection_certificate.json",
+      "verification": "Coordinator and distinct reviewer replays compare the frozen certificate; no write flag."
+    }
+  ],
+  "total_declared_primary_grouped_exact_scientific_checks": 23,
+  "counting_boundary": "Grouped finite checks only; fixture cases, source pins, replays, reviews, and consistency tests are excluded from this total.",
+  "consistency": {
+    "commands": "verification/consistency_replay.json",
+    "input_hashes": "verification/consistency_input_hash_check.json",
+    "captured_input_files": 66,
+    "tests": 18,
+    "all_passed": true,
+    "scientific_proof_certification": false
+  },
+  "distinct_internal_AI_analytic_reviews": [
+    "longitudinal/reviews/endpoint_analytic_review.md",
+    "weak_coupling/reviews/longitudinal_analytic_review.md",
+    "endpoints/coordinator_analytic_review.md"
+  ],
+  "distinct_internal_AI_acceptance_review": "scope/endpoint_acceptance_review.md",
+  "reviews_are_external_human_or_formal_verification": false,
+  "source_pins": [
+    {
+      "lane": "longitudinal",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_defect/gram/physical_defect_gram.md",
+      "git_blob_sha1": "b514eea78ffacb05182cb03a4b7942662cfb247e",
+      "captured_copy_checked": true
+    },
+    {
+      "lane": "longitudinal",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_local/response/physical_connected_first_response.md",
+      "git_blob_sha1": "a07c2584044b5cae288cbcd79a0fce237f5bdcc1",
+      "captured_copy_checked": true
+    },
+    {
+      "lane": "longitudinal",
+      "repository_path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "git_blob_sha1": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "captured_copy_checked": true
+    },
+    {
+      "lane": "longitudinal",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/inputs/original_condition.md",
+      "git_blob_sha1": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "captured_copy_checked": true
+    },
+    {
+      "lane": "longitudinal",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/shape/strict_physical_wronskian.md",
+      "git_blob_sha1": "34f54280596bfc1cf3ee0f00cae5a18413ee9939",
+      "captured_copy_checked": false
+    },
+    {
+      "lane": "weak_coupling",
+      "repository_path": "n1/research/stage30_20261124/wilson/fine/gap_and_locality.md",
+      "git_blob_sha1": "7c673e29fe984e0714495bbea9691dc089ea9be0",
+      "captured_copy_checked": true
+    },
+    {
+      "lane": "weak_coupling",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_physical/determinant/sources/local_plaquette.md",
+      "git_blob_sha1": "cce1e12159c94d112a8cd261641fcd7944cec2bf",
+      "captured_copy_checked": true
+    },
+    {
+      "lane": "weak_coupling",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_integrated_kinetic_20261128/normalization/direct_negative_source_domain.md",
+      "git_blob_sha1": "0f97d359a178c0a4466ece9372da3a35f7a1d59c",
+      "captured_copy_checked": true
+    },
+    {
+      "lane": "weak_coupling",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_local_current_control_20261128/physical_current/volume_uniform_current_sources.md",
+      "git_blob_sha1": "5cec5d02600f5bb9e1ea665d3953f8886e0d6856",
+      "captured_copy_checked": true
+    },
+    {
+      "lane": "weak_coupling",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_local_current_control_20261128/local_moments/eleven_link_absolute_minor_moments.md",
+      "git_blob_sha1": "1082654bdaa0beda380aed41751474f0cec3eca4",
+      "captured_copy_checked": true
+    },
+    {
+      "lane": "weak_coupling",
+      "repository_path": "n1/research/stage35_followup_20261124/sources/conditional_density_and_full_sources.md",
+      "git_blob_sha1": "2195f5cb7f72078265f789f89a6d5d365b467ab4",
+      "captured_copy_checked": true
+    },
+    {
+      "lane": "weak_coupling",
+      "repository_path": "n1/research/stage35_20261124/currents/positive_mass_contact.md",
+      "git_blob_sha1": "80ff6b6517f5e697022eba4751a2b6769a8e8566",
+      "captured_copy_checked": true
+    },
+    {
+      "lane": "endpoints",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/inputs/current_and_ward.md",
+      "git_blob_sha1": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "captured_copy_checked": true
+    },
+    {
+      "lane": "endpoints",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/inputs/original_condition.md",
+      "git_blob_sha1": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "captured_copy_checked": true
+    },
+    {
+      "lane": "endpoints",
+      "repository_path": "n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+      "git_blob_sha1": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+      "captured_copy_checked": false
+    }
+  ],
+  "external_primary_source": {
+    "identifier": "hep-lat/9808010v2",
+    "url": "https://arxiv.org/pdf/hep-lat/9808010",
+    "used_sections": [
+      "2.3, equation (2.16)",
+      "Appendix C"
+    ],
+    "scope": "Conditional full-background inverse estimate, not typical-field dominance or physical tuning."
+  },
+  "immutable_accounting": {
+    "assessment_blobs": {
+      "n1/milestones/assessment.json": "6129dd40cc2124f3e68b995aec6caff7312fae50",
+      "coordination/assessment.json": "6129dd40cc2124f3e68b995aec6caff7312fae50"
+    },
+    "ledger_blob": "4a0f975695c375749f5ec003b4810b16af37dee8",
+    "map_version": "1.3.0",
+    "milestones": 75,
+    "atomic_gates": 81,
+    "wilson_score_before_and_after": "202/5",
+    "new_credit": "0",
+    "B08.3_status_before_and_after": "partial",
+    "B08.3_weight": "1/5"
+  },
+  "actual_quantitative_Gram_smallness_proved": false,
+  "global_plaquette_admissibility_dominance_proved": false,
+  "actual_tuned_mass_proved": false,
+  "full_N36_physical_integral_evaluated": false,
+  "physical_mass_gap_assumed": false,
+  "general_theta_assessed": false,
+  "publication_boundary": "Research packet plus append-only AGENT-DISCUSSION; existing accounting and all other old blobs preserved.",
+  "hosted_validation": "Checked after publication on the actual commit; no future commit hash or CI result is invented in this manifest.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 9135,
+      "sha256": "03f76e9484fe8dc687cd96ecdfbea2cda75081d6e8f034091e18a463a827290f",
+      "git_blob_sha1": "2e7e60fdd6a414ed3fca6b5489e405acbdf19806"
+    },
+    {
+      "path": "WORK_PACKET.md",
+      "bytes": 2342,
+      "sha256": "8342e4af8f4a375ec3ae763e76168a74f37a86832fb1dc7d3f093be705d6d131",
+      "git_blob_sha1": "2baa030e340974497f1e4ef88f504d1b3a4da57d"
+    },
+    {
+      "path": "endpoints/author_receipt.json",
+      "bytes": 1811,
+      "sha256": "d02345e23a848032576a9895c4eaa7fa3f3e7b2492a7d9cc8fe69c3047cc3e5a",
+      "git_blob_sha1": "ad368eca3e5a42a7abc79539a69fa4a41535b97c"
+    },
+    {
+      "path": "endpoints/author_replay.json",
+      "bytes": 2480,
+      "sha256": "63df9ecff8d128425acb38786ad6eb716857ad1c17ee6d53df759eaa2c9801ea",
+      "git_blob_sha1": "f12b7af314cf53b136410a3cc163939e3bf33f37"
+    },
+    {
+      "path": "endpoints/coordinator_analytic_review.md",
+      "bytes": 2992,
+      "sha256": "35bffbee7117147f6be3ad53e955ab197bd48f843df3dedef6599137ac1971d5",
+      "git_blob_sha1": "538028bd8f2189b600d80ac38ea981dab81796c5"
+    },
+    {
+      "path": "endpoints/coordinator_review_snapshot.json",
+      "bytes": 2597,
+      "sha256": "38d5a86b41251ef37fa51d88c9da02722bb6f94adc47c8ebab68ca3696994e10",
+      "git_blob_sha1": "db14f00421859e09778f4063b359259702923290"
+    },
+    {
+      "path": "endpoints/full_source_mass_reflection.md",
+      "bytes": 9573,
+      "sha256": "54868899a45a87ff055da4b9f9055cfcfafaa6fb92097ee2b0e0f37dc3e472ea",
+      "git_blob_sha1": "e6e308045a7a0ad4f82efce500255d59cb7bfa78"
+    },
+    {
+      "path": "endpoints/full_source_mass_reflection_certificate.json",
+      "bytes": 2480,
+      "sha256": "63df9ecff8d128425acb38786ad6eb716857ad1c17ee6d53df759eaa2c9801ea",
+      "git_blob_sha1": "f12b7af314cf53b136410a3cc163939e3bf33f37"
+    },
+    {
+      "path": "endpoints/source_registry.json",
+      "bytes": 1413,
+      "sha256": "53896a8064bdd3d9042d05c598f91ad8e8f6f4e6a9065465d1ed4de36df8221b",
+      "git_blob_sha1": "1c831c8d87af59ceb79ab5cdab92e939b35b968b"
+    },
+    {
+      "path": "endpoints/verify_full_source_mass_reflection.py",
+      "bytes": 9232,
+      "sha256": "45e60825d919d54ac5f731f9bdb33dca60f18ddeabc681e943e43adfa9620419",
+      "git_blob_sha1": "e00c510c599e76f9b7eff1b0c6b92e6cee0e250f"
+    },
+    {
+      "path": "longitudinal/author_receipt.json",
+      "bytes": 1634,
+      "sha256": "0694e0c06c3cdb150e1bba9e10bf456c2c6d40dc9d0b0d858dd32bacdf7d1a2f",
+      "git_blob_sha1": "e9549012e14955f33a809e798883c0a6b6ddc8c6"
+    },
+    {
+      "path": "longitudinal/complete_longitudinal_mass_gram.md",
+      "bytes": 15477,
+      "sha256": "24dd8a01d1b7a85d71b0bc6a12c121afb723056c86ce5aa0eb6b614f565382ac",
+      "git_blob_sha1": "544f2c8aa1a995a28ba4f6ff73e38355e765e1bf"
+    },
+    {
+      "path": "longitudinal/complete_longitudinal_mass_gram_certificate.json",
+      "bytes": 1583,
+      "sha256": "f00d79449b7aac927b95ef6d132503c1804d497e69de4611ce43294d09cbf7aa",
+      "git_blob_sha1": "e45e4a973750768a8704df8461150526db01765e"
+    },
+    {
+      "path": "longitudinal/reviews/endpoint_analytic_review.md",
+      "bytes": 6184,
+      "sha256": "53aed09de0a4efe2bea84ee89c285cb92a4cc0ff9d2bb0da3e005e64657f3f67",
+      "git_blob_sha1": "04245f678c785780932d7a6fd924a611fda7de46"
+    },
+    {
+      "path": "longitudinal/reviews/endpoint_review_snapshot.json",
+      "bytes": 4033,
+      "sha256": "ebd98faf40e7c28906cb31155cb896b796b0f6e47b9a11539e06606ff3d1d741",
+      "git_blob_sha1": "52656a4080edc24959b9e37c5d50de0ab7efb0f7"
+    },
+    {
+      "path": "longitudinal/reviews/endpoint_review_source_observation.json",
+      "bytes": 2112,
+      "sha256": "2ddcd997c500338c60ae59bbcb05d8fa96652a49aba0a49304cb328714a0ed56",
+      "git_blob_sha1": "f6cd490507598b3c54e958647403f27156fc73ba"
+    },
+    {
+      "path": "longitudinal/reviews/endpoint_reviewer_replay.json",
+      "bytes": 1583,
+      "sha256": "f00d79449b7aac927b95ef6d132503c1804d497e69de4611ce43294d09cbf7aa",
+      "git_blob_sha1": "e45e4a973750768a8704df8461150526db01765e"
+    },
+    {
+      "path": "longitudinal/source_registry.json",
+      "bytes": 2186,
+      "sha256": "d3ac42765ae99a183bf02f2895af93b19abb42f78546d350b1b0bca9b298199f",
+      "git_blob_sha1": "f121124dcbdb076bb33edd7450fe0132b3236309"
+    },
+    {
+      "path": "longitudinal/sources/current_and_ward.md",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "git_blob_sha1": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5"
+    },
+    {
+      "path": "longitudinal/sources/original_condition.md",
+      "bytes": 15030,
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "git_blob_sha1": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba"
+    },
+    {
+      "path": "longitudinal/sources/physical_connected_first_response.md",
+      "bytes": 21447,
+      "sha256": "e8b13042f7e36a627ea78816793bd983df5d5536b6e90738ef42526378cd4d57",
+      "git_blob_sha1": "a07c2584044b5cae288cbcd79a0fce237f5bdcc1"
+    },
+    {
+      "path": "longitudinal/sources/physical_defect_gram.md",
+      "bytes": 12966,
+      "sha256": "e3f5ea95c864230a93e5336ddec797093fe4ee014ba8bddcee935d6c0b14e61f",
+      "git_blob_sha1": "b514eea78ffacb05182cb03a4b7942662cfb247e"
+    },
+    {
+      "path": "longitudinal/verify_complete_longitudinal_mass_gram.py",
+      "bytes": 9260,
+      "sha256": "19861445855a0162a72b3ef5bf911095b4d931f0fdcab0e22295af32b4978e4a",
+      "git_blob_sha1": "d6bcf2bfa1e641f40c140f6a34495a2d18ec2b6d"
+    },
+    {
+      "path": "prior_pr166_body_at_1f014a7.md",
+      "bytes": 7636,
+      "sha256": "9f7d5f16fe9e138198202192006978f4ec75aa12dc5f4b0cf889c7017ab12ad9",
+      "git_blob_sha1": "2438b7535b91cec776011d81a50441cd0b01ffbe"
+    },
+    {
+      "path": "publication_input.json",
+      "bytes": 370,
+      "sha256": "51aec47f4ae200ce0574e0a33874327da2f42f98c3109894e28229dfcf480b7c",
+      "git_blob_sha1": "c857c9043de79d2a0e5af2f18a11988511020d30"
+    },
+    {
+      "path": "scope/endpoint_acceptance_review.md",
+      "bytes": 10270,
+      "sha256": "e49c1d48f7b7a15c5a6e49d48171d9b7dccdad8de1dfa4590189dd3ffd7e32b1",
+      "git_blob_sha1": "385b1667bf47f452e9be9b19f40dd7b0d0b40da8"
+    },
+    {
+      "path": "scope/endpoint_acceptance_snapshot.json",
+      "bytes": 15668,
+      "sha256": "d3cbc157369fcce2fc630e74bcc601093030cba046e97d01f9e5bab19988a9fe",
+      "git_blob_sha1": "e8147cb0834730e1498c85a452ba09626baa2429"
+    },
+    {
+      "path": "scope/unchanged_acceptance.md",
+      "bytes": 5651,
+      "sha256": "11c11b29bd52f72fc92f1fe949f4eaa5a808cfa5cb6572007d82fd3d68620408",
+      "git_blob_sha1": "c4223571cb9aa6323500b88822359404e2f046a0"
+    },
+    {
+      "path": "verification/consistency_input_hash_check.json",
+      "bytes": 12085,
+      "sha256": "666fb71b319dfb6dc841835f13018959bc424fd7fca7259f19776cddff44c105",
+      "git_blob_sha1": "57e880ecde74b80abd4f84a62ef697266a132d03"
+    },
+    {
+      "path": "verification/consistency_replay.json",
+      "bytes": 1227,
+      "sha256": "6b40158980b5b00fef67bf6ff0d054b8a4ac3a81d5f9ba203e66acebf8b94b9b",
+      "git_blob_sha1": "b8ea4099357bd1c8308d8164b699aed17e680bb3"
+    },
+    {
+      "path": "weak_coupling/author_receipt.json",
+      "bytes": 2427,
+      "sha256": "2f0910c60c186ed483b8b7dc1df098f8bd49385e230706962cead141f9102fa5",
+      "git_blob_sha1": "1675504b6748d48fe9293415022bc3ee429d33af"
+    },
+    {
+      "path": "weak_coupling/original_conditional_energy_tails.md",
+      "bytes": 17557,
+      "sha256": "8e2a55d604cc8b4f69f031f282f1d4c3eb472fcf7b829b9d0083105a64595e10",
+      "git_blob_sha1": "098696d30c093d967eeabc293265476f771309bc"
+    },
+    {
+      "path": "weak_coupling/original_conditional_energy_tails_certificate.json",
+      "bytes": 2683,
+      "sha256": "82bd9ce7c42edfc32a0fb2db4d651a5b2e022e1fcf126626accf9bc968e13456",
+      "git_blob_sha1": "871744d8a13372bd9c8b6258716ef33e2a3fdfab"
+    },
+    {
+      "path": "weak_coupling/reviews/conditional_energy_tail_review_replay.json",
+      "bytes": 2683,
+      "sha256": "82bd9ce7c42edfc32a0fb2db4d651a5b2e022e1fcf126626accf9bc968e13456",
+      "git_blob_sha1": "871744d8a13372bd9c8b6258716ef33e2a3fdfab"
+    },
+    {
+      "path": "weak_coupling/reviews/conditional_energy_tail_review_snapshot.json",
+      "bytes": 7359,
+      "sha256": "9e4ff6329b819b4656cc06be2cee60b4dda938eb69ef604b8a0bcd266d5e8e34",
+      "git_blob_sha1": "8b4f6634e9a18ff20c51e2107152858d858a3abb"
+    },
+    {
+      "path": "weak_coupling/reviews/longitudinal_analytic_review.md",
+      "bytes": 12938,
+      "sha256": "a96f6faf45d0cad2303bb011e9e445d03d668fef66fce35740d810d530f805ac",
+      "git_blob_sha1": "646e7fbb38140d4afa420b84dec6ef9636a19606"
+    },
+    {
+      "path": "weak_coupling/source_registry.json",
+      "bytes": 3785,
+      "sha256": "a9d6474404141b89b4608d5210e511dda57b8231d9f0d7d0b07a9906551f72e4",
+      "git_blob_sha1": "97916f3668238ee6af298571144760d38450a4c3"
+    },
+    {
+      "path": "weak_coupling/sources/conditional_density_and_full_sources.md",
+      "bytes": 20024,
+      "sha256": "19c47cd330c32ec8ac94aec2d494fd48c3585c1e0c57f03f3726c17575c2bebb",
+      "git_blob_sha1": "2195f5cb7f72078265f789f89a6d5d365b467ab4"
+    },
+    {
+      "path": "weak_coupling/sources/direct_negative_source_domain.md",
+      "bytes": 11773,
+      "sha256": "f01a99953f690e691797e92f1faf1e2df7e7d4cca58859a94cdff0c0867b6b63",
+      "git_blob_sha1": "0f97d359a178c0a4466ece9372da3a35f7a1d59c"
+    },
+    {
+      "path": "weak_coupling/sources/eleven_link_absolute_minor_moments.md",
+      "bytes": 11081,
+      "sha256": "c0109be4cfb3633d4e89d817bff9ea1c48820a4fb6607db73d71dfbeb5e37f29",
+      "git_blob_sha1": "1082654bdaa0beda380aed41751474f0cec3eca4"
+    },
+    {
+      "path": "weak_coupling/sources/fine_gap.md",
+      "bytes": 10004,
+      "sha256": "0d0dbab28640198e25a0c88f170f1231afd731d625da465b04310dae36ee9756",
+      "git_blob_sha1": "7c673e29fe984e0714495bbea9691dc089ea9be0"
+    },
+    {
+      "path": "weak_coupling/sources/local_plaquette.md",
+      "bytes": 13798,
+      "sha256": "749f2fa73e987745a0625486af1e5d24d390eeae8467e7e32000897c922697c3",
+      "git_blob_sha1": "cce1e12159c94d112a8cd261641fcd7944cec2bf"
+    },
+    {
+      "path": "weak_coupling/sources/positive_mass_contact.md",
+      "bytes": 10387,
+      "sha256": "a2981f43fdd16c5ce07f74577e062d63fbac7d9015819271d12d61218c8c1d64",
+      "git_blob_sha1": "80ff6b6517f5e697022eba4751a2b6769a8e8566"
+    },
+    {
+      "path": "weak_coupling/sources/volume_uniform_current_sources.md",
+      "bytes": 22293,
+      "sha256": "7f5b5236a8df750b73eedc4f37c63a468bde5b1bbd44fd462c43db646ad311c6",
+      "git_blob_sha1": "5cec5d02600f5bb9e1ea665d3953f8886e0d6856"
+    },
+    {
+      "path": "weak_coupling/verify_original_conditional_energy_tails.py",
+      "bytes": 13652,
+      "sha256": "29ae7caec51a5cb920956ce02682b6ae539a66f6a67eba50b4e7c2cb78cd0e8f",
+      "git_blob_sha1": "572eead3f58f3404b00889bc1322954230ea1d51"
+    }
+  ],
+  "self_hash_boundary": "This manifest does not hash itself; the Git publication plan records its actual blob hash."
+}

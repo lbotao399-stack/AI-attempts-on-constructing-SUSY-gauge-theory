@@ -1,0 +1,68 @@
+{
+  "input_commit": "1f014a7797c1b7c8b9208652b4343c710bf8ae8f",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root",
+  "review_type": "Distinct internal AI analytic review and frozen exact replay",
+  "verdict": "PASS within stated scope",
+  "command": "python3 -I -B physical_tuning40p45/endpoints/verify_full_source_mass_reflection.py",
+  "exit_code": 0,
+  "declared_grouped_exact_checks_replayed": 7,
+  "replay_compared_frozen_certificate": true,
+  "files": [
+    {
+      "path": "full_source_mass_reflection.md",
+      "bytes": 9573,
+      "sha256": "54868899a45a87ff055da4b9f9055cfcfafaa6fb92097ee2b0e0f37dc3e472ea",
+      "git_blob": "e6e308045a7a0ad4f82efce500255d59cb7bfa78"
+    },
+    {
+      "path": "verify_full_source_mass_reflection.py",
+      "bytes": 9232,
+      "sha256": "45e60825d919d54ac5f731f9bdb33dca60f18ddeabc681e943e43adfa9620419",
+      "git_blob": "e00c510c599e76f9b7eff1b0c6b92e6cee0e250f"
+    },
+    {
+      "path": "full_source_mass_reflection_certificate.json",
+      "bytes": 2480,
+      "sha256": "63df9ecff8d128425acb38786ad6eb716857ad1c17ee6d53df759eaa2c9801ea",
+      "git_blob": "f12b7af314cf53b136410a3cc163939e3bf33f37"
+    },
+    {
+      "path": "source_registry.json",
+      "bytes": 1413,
+      "sha256": "53896a8064bdd3d9042d05c598f91ad8e8f6f4e6a9065465d1ed4de36df8221b",
+      "git_blob": "1c831c8d87af59ceb79ab5cdab92e939b35b968b"
+    },
+    {
+      "path": "author_receipt.json",
+      "bytes": 1811,
+      "sha256": "d02345e23a848032576a9895c4eaa7fa3f3e7b2492a7d9cc8fe69c3047cc3e5a",
+      "git_blob": "ad368eca3e5a42a7abc79539a69fa4a41535b97c"
+    },
+    {
+      "path": "coordinator_analytic_review.md",
+      "bytes": 2992,
+      "sha256": "35bffbee7117147f6be3ad53e955ab197bd48f843df3dedef6599137ac1971d5",
+      "git_blob": "538028bd8f2189b600d80ac38ea981dab81796c5"
+    }
+  ],
+  "source_checks": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/inputs/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "local_copy_checked": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/inputs/original_condition.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "local_copy_checked": true
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+      "git_blob": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+      "local_copy_checked": false
+    }
+  ],
+  "new_primary_check_count_from_review": 0,
+  "actual_original_cap_tuning_proved": false,
+  "new_credit": "0"
+}

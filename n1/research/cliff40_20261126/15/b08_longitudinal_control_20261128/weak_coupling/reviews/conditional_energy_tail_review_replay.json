@@ -1,0 +1,89 @@
+{
+  "actual_Ward_endpoint_sign_proved": false,
+  "actual_tuned_mass_proved": false,
+  "additional_credit": "0",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/admissible_weak_coupling",
+  "checks": [
+    {
+      "color_minors_inside_group": 20,
+      "complete_color_factors_in_original_hop": 2,
+      "name": "complete_color_cofactor_identity_and_quartic_minor_degree",
+      "passed": true
+    },
+    {
+      "name": "full_Legendre_reproduction_and_coefficient_bounds_through_twelve",
+      "orthogonality_pairs_inside_group": 169,
+      "passed": true
+    },
+    {
+      "degree_data": {
+        "4": {
+          "Legendre_sum": 42908941,
+          "integer_constant_before_e_pi_squared": 21969377792,
+          "power_of_inverse_chart_radius": 11,
+          "tensor_indices": 165
+        },
+        "6": {
+          "Legendre_sum": 20786783275,
+          "integer_constant_before_e_pi_squared": 170285328588800,
+          "power_of_inverse_chart_radius": 15,
+          "tensor_indices": 455
+        }
+      },
+      "name": "all_tensor_indices_and_exact_tail_constants",
+      "passed": true
+    },
+    {
+      "name": "all_stereographic_monomials_and_quadratic_staple_radius",
+      "passed": true,
+      "quaternion_monomials_inside_group": {
+        "4": 70,
+        "6": 210
+      }
+    },
+    {
+      "colors": 3,
+      "complete_updates_inside_group": 48,
+      "endpoint_sites": 2,
+      "name": "complete_twentyfour_coordinate_hopping_updates_and_Pfaffian_power",
+      "passed": true,
+      "spinor_rows": 4
+    },
+    {
+      "action_per_site": 2,
+      "all_local_action_excesses": 0,
+      "clover_leaves": 216,
+      "local_stars": 216,
+      "name": "actual_periodic_flux_field_all_link_stars_and_four_clover_leaves",
+      "passed": true,
+      "periods": [
+        6,
+        12,
+        36
+      ]
+    },
+    {
+      "balanced_exterior_periods": [
+        6,
+        12,
+        36
+      ],
+      "name": "consistent_balanced_exteriors_Haar_shell_and_link_conflict_count",
+      "passed": true,
+      "strict_conditional_rough_probability_floor_denominator": 2168284661551875
+    },
+    {
+      "background_inverse_bound": 5184,
+      "external_gap_theorem_reproved_by_finite_checks": false,
+      "name": "negative_cap_admissibility_and_all_link_constants",
+      "passed": true
+    }
+  ],
+  "counting_boundary": "Finite cases, scalar identities, source pins and review replays are not additional groups.",
+  "declared_grouped_exact_scientific_checks": 8,
+  "full_N36_physical_integral_evaluated": false,
+  "global_plaquette_concentration_proved": false,
+  "input_commit": "1f014a7797c1b7c8b9208652b4343c710bf8ae8f",
+  "schema_version": 1,
+  "status": "passed"
+}

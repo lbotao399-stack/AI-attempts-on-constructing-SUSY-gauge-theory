@@ -1,0 +1,30 @@
+{
+  "input_commit": "1f014a7797c1b7c8b9208652b4343c710bf8ae8f",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/physical_endpoints",
+  "sources": [
+    {
+      "local_path": "../longitudinal/sources/current_and_ward.md",
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/inputs/current_and_ward.md",
+      "commit": "1f014a7797c1b7c8b9208652b4343c710bf8ae8f",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5"
+    },
+    {
+      "local_path": "../longitudinal/sources/original_condition.md",
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/inputs/original_condition.md",
+      "commit": "1f014a7797c1b7c8b9208652b4343c710bf8ae8f",
+      "bytes": 15030,
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+      "commit": "1f014a7797c1b7c8b9208652b4343c710bf8ae8f",
+      "git_blob": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+      "use": "Imported full signed positivity for m>-1; source read, no duplicate copy needed."
+    }
+  ],
+  "scope": "Exact full-source algebra; no original-cap physical endpoint supplier",
+  "new_credit": "0"
+}

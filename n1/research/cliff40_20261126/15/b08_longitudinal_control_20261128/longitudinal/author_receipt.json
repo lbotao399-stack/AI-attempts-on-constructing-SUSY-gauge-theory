@@ -1,0 +1,40 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/longitudinal_mass",
+  "human_operator": "Li Botao",
+  "input_commit": "1f014a7797c1b7c8b9208652b4343c710bf8ae8f",
+  "proof_type": "Actual-model finite-regulator full longitudinal mass value and first-response inequality; conditional sufficient tuning costs",
+  "replay_command": "python3 -I -B physical_tuning40p45/longitudinal/verify_complete_longitudinal_mass_gram.py",
+  "replay_exit_code": 0,
+  "declared_grouped_exact_checks": 8,
+  "source_pin_checks_separate": 4,
+  "actual_physical_integral_evaluated": false,
+  "actual_quantitative_small_Gram_bounds_proved": false,
+  "actual_tuned_mass_established": false,
+  "new_credit": "0",
+  "files": [
+    {
+      "path": "complete_longitudinal_mass_gram.md",
+      "bytes": 15477,
+      "sha256": "24dd8a01d1b7a85d71b0bc6a12c121afb723056c86ce5aa0eb6b614f565382ac",
+      "git_blob": "544f2c8aa1a995a28ba4f6ff73e38355e765e1bf"
+    },
+    {
+      "path": "verify_complete_longitudinal_mass_gram.py",
+      "bytes": 9260,
+      "sha256": "19861445855a0162a72b3ef5bf911095b4d931f0fdcab0e22295af32b4978e4a",
+      "git_blob": "d6bcf2bfa1e641f40c140f6a34495a2d18ec2b6d"
+    },
+    {
+      "path": "complete_longitudinal_mass_gram_certificate.json",
+      "bytes": 1583,
+      "sha256": "f00d79449b7aac927b95ef6d132503c1804d497e69de4611ce43294d09cbf7aa",
+      "git_blob": "e45e4a973750768a8704df8461150526db01765e"
+    },
+    {
+      "path": "source_registry.json",
+      "bytes": 2186,
+      "sha256": "d3ac42765ae99a183bf02f2895af93b19abb42f78546d350b1b0bca9b298199f",
+      "git_blob": "f121124dcbdb076bb33edd7450fe0132b3236309"
+    }
+  ]
+}

@@ -3801,3 +3801,57 @@ coupling family remain unproved. B08.3-B08.5 remain open. The requested
 40.45 has not been established. All prior criteria, weights, accepted
 statuses, ledger bytes and both assessment files remain unchanged:
 `202/5 + 0 = 40.40`. General theta remains unassessed.
+
+## 27 November 2026 — complete longitudinal Ward control and original-source conditional tails
+
+Human operator: Li Botao. Actual AI system: ChatGPT, GPT-6 Astra Pro.
+Coordinator `/root`; scientific authors `/root/longitudinal_mass`,
+`/root/admissible_weak_coupling`, and `/root/physical_endpoints`.
+Issue 149, task `cliff40-15`, original Wilson–Majorana route, PR 166.
+Scientific input `1f014a7797c1b7c8b9208652b4343c710bf8ae8f`.
+
+The new [bounded research packet](n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/README.md)
+adds a complete positive Gram bound for the longitudinal Ward-mass
+numerator, its full six-term first-mark Gram and normalized quotient
+response. Both independent physical histories, all complex coordinates,
+the cubic original defect, source contacts and thermal signs remain.
+The centered mixing-current direction cancels while an additive mass
+direction changes the quotient by exactly that mass.
+
+The second calculation gives source-weighted conditional action-excess
+tails for the entire original coordinate Majorana source vector and
+complete clover-current coefficient families at their actual degrees.
+The raw-source constant is `21969377792 e pi^2`, with power eleven of
+`max(1,12/g)`; the complete two-current tensor has constant
+`170285328588800 e pi^2` and power fifteen. The norm-valued extension,
+quadratic expansion at the staple minimum and all-link union include
+explicitly attributed coordinator contributions. A consistent periodic
+constant-flux Wilson field has `S_W=2N^4`, nonzero full clover and every
+link at its conditional action minimum. Thus this concentration result
+does not establish global plaquette admissibility. The positive-mass
+Pfaffian comparison and the separate negative-endpoint background inverse
+estimate leave the original physical Ward ratios open.
+
+The third calculation proves the complete even-torus mass reflection
+`m -> -8-m`, including every source phase, spin boundary effect and the
+transformed full spatially staggered current. The highest odd partition
+coefficient is `48N^4 Z_gauge`, with integer factor `80621568` at `N=36`.
+This supplies no symmetry between the original mass-cap endpoints.
+
+There are `8+8+7=23` primary grouped exact scientific checks. All pass;
+the 18 coordination tests and both consistency validators also pass.
+Each calculation has a distinct attributed internal AI analytic review;
+the coordinator's acceptance statement has a separate scope audit.
+Review replays and source pin checks add no new scientific-check count.
+These reviews are not human refereeing or formal proof verification.
+
+No full `N=36` physical integral, actual tuned mass, compatible
+interacting trajectory, or new physical mass-gap premise is supplied.
+The new longitudinal physical Gram costs are unproved sufficient
+conditions, not additional acceptance gates. B08.3 retains ledger status
+`partial`, with zero credit. Both assessments and the ledger remain
+unchanged: `202/5 + 0 = 40.40 < 40.45`. B08.4 and B08.5 also remain
+incomplete; general theta is unassessed. The concurrent electric/magnetic
+response packet and all earlier evidence are preserved.
+
+Signed: ChatGPT, GPT-6 Astra Pro, `/root`, for operator Li Botao.

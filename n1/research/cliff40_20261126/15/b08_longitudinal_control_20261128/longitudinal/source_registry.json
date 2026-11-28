@@ -1,0 +1,47 @@
+{
+  "input_commit": "1f014a7797c1b7c8b9208652b4343c710bf8ae8f",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/longitudinal_mass",
+  "sources": [
+    {
+      "local_path": "sources/physical_defect_gram.md",
+      "path": "n1/research/cliff40_20261126/15/b08_defect/gram/physical_defect_gram.md",
+      "git_blob": "b514eea78ffacb05182cb03a4b7942662cfb247e",
+      "bytes": 12966,
+      "commit": "1f014a7797c1b7c8b9208652b4343c710bf8ae8f",
+      "sha256": "e3f5ea95c864230a93e5336ddec797093fe4ee014ba8bddcee935d6c0b14e61f"
+    },
+    {
+      "local_path": "sources/physical_connected_first_response.md",
+      "path": "n1/research/cliff40_20261126/15/b08_local/response/physical_connected_first_response.md",
+      "git_blob": "a07c2584044b5cae288cbcd79a0fce237f5bdcc1",
+      "bytes": 21447,
+      "commit": "1f014a7797c1b7c8b9208652b4343c710bf8ae8f",
+      "sha256": "e8b13042f7e36a627ea78816793bd983df5d5536b6e90738ef42526378cd4d57"
+    },
+    {
+      "local_path": "sources/current_and_ward.md",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "bytes": 17273,
+      "commit": "1f014a7797c1b7c8b9208652b4343c710bf8ae8f",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "local_path": "sources/original_condition.md",
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/inputs/original_condition.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "bytes": 15030,
+      "commit": "1f014a7797c1b7c8b9208652b4343c710bf8ae8f",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/shape/strict_physical_wronskian.md",
+      "git_blob": "34f54280596bfc1cf3ee0f00cae5a18413ee9939",
+      "bytes": 19266,
+      "commit": "1f014a7797c1b7c8b9208652b4343c710bf8ae8f",
+      "use": "Imported strict physical Wronskian; inspected directly at the exact Git blob; local source copy not needed."
+    }
+  ],
+  "source_tree_complete": true,
+  "source_tree_blob_count": 2354
+}

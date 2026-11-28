@@ -1,0 +1,40 @@
+{
+  "input_commit": "1f014a7797c1b7c8b9208652b4343c710bf8ae8f",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/longitudinal_mass",
+  "scope": "Complete finite algebra fixtures for the all-state analytic physical Gram theorem",
+  "status": "passed",
+  "declared_grouped_exact_checks": 8,
+  "checks": [
+    "complete_four_spinor_real_pairing_and_complex_negative_control",
+    "longitudinal_sign_two_independent_full_products_and_value_bound",
+    "six_term_first_mark_Gram_and_omitted_term_negative_control",
+    "complete_longitudinal_and_determinant_first_response_bounds",
+    "parameter_dependent_mixing_cancellation_and_mass_shift_retention",
+    "complete_common_normalization_and_its_first_derivative_cancel",
+    "original_Ward_determinant_identity_and_rational_endpoint_costs",
+    "normalized_mass_quotient_full_response_and_explicit_cubic_coefficient"
+  ],
+  "fixture_spinor_rows": 4,
+  "fixture_complex_matrix_size_per_row": [
+    2,
+    2
+  ],
+  "fixture_real_coordinates": 32,
+  "independent_tensor_coordinates": 1024,
+  "source_pin_checks_excluded_from_primary_count": 4,
+  "source_pins_verified": [
+    "sources/physical_defect_gram.md",
+    "sources/physical_connected_first_response.md",
+    "sources/current_and_ward.md",
+    "sources/original_condition.md"
+  ],
+  "exact_endpoint_arithmetic": {
+    "denominator_margin": "1/4",
+    "longitudinal_target": "1/20736",
+    "mass_shift_margin": "1/5184"
+  },
+  "actual_quantitative_Gram_targets_proved": false,
+  "actual_physical_integrals_evaluated": [],
+  "actual_tuned_mass_established": false,
+  "new_credit": "0"
+}
