@@ -1,0 +1,12 @@
+{
+  "publication_base_commit": "7975559cfced4d02dced8ed40a9e011bf7b3771c",
+  "pr_reported_base_sha": "aac65b7e7e20d09d761487254c62fb962c06301c",
+  "observed_main": "1393f147044ca7e3357b55e805cbdd4beca172c6",
+  "observed_main_source": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/refs/heads/main",
+  "accounting_commit": "0bdc5c5bcba3774db0fb460f184f9e55ca26e92f",
+  "accounting_tree": "8d73a972f20a3bb9088fcc10f62299b5e9a81ead",
+  "assessment_blob": "0c505e0d4e96fcaebb80da386a5342212f9251c2",
+  "science_commit": "33ccfa53546e17686c81176be135f445759b14af",
+  "date": "2026-11-27",
+  "timezone": "America/Los_Angeles"
+}

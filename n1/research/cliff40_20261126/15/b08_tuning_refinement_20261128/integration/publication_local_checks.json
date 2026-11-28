@@ -1,0 +1,57 @@
+{
+  "coordinator": "ChatGPT, GPT-6 Astra Pro, /root",
+  "commands": [
+    "python3 -I -B coordination/manage.py render",
+    "python3 -I -B coordination/manage.py check",
+    "python3 -I -B coordination/test_manage.py",
+    "python3 -I -B n1/milestones/manage.py check",
+    "python3 -I -B n1/milestones/test_tuning_refinement_scoring.py"
+  ],
+  "all_exit_codes": 0,
+  "coordination_tests": 18,
+  "scoring_tests": 7,
+  "coordination_registry": {
+    "tasks": 19,
+    "pull_request_snapshots": 22
+  },
+  "score": {
+    "numerator": 2021,
+    "denominator": 50
+  },
+  "accounting_increment": {
+    "numerator": 1,
+    "denominator": 50
+  },
+  "new_mathematical_score_increment": {
+    "numerator": 0,
+    "denominator": 1
+  },
+  "canonical_and_coordination_assessment_byte_identical": true,
+  "files": [
+    {
+      "path": "coordination/project.json",
+      "bytes": 43987,
+      "git_blob": "02ba538f2a11f0ebf9c5df695c8bab39654ebbd7",
+      "sha256": "369c2f4ce81266f8c8514ae6a051df3aabbfbf9b6420692385ba54cba8edd222"
+    },
+    {
+      "path": "coordination/assessment.json",
+      "bytes": 18896,
+      "git_blob": "0c505e0d4e96fcaebb80da386a5342212f9251c2",
+      "sha256": "36344bf21a05fd069142e61a6d1cd1f33b464c5ef6a08fe365c8ac92870e2af3"
+    },
+    {
+      "path": "COORDINATION.md",
+      "bytes": 27577,
+      "git_blob": "101a1d45eaae728d3ea37a992137932c123b7f55",
+      "sha256": "ffb23f67e22484a2664356822d411e9c7e2a1c8145b2e5605e671de8ed9c19fb"
+    },
+    {
+      "path": "AGENT-DISCUSSION.md",
+      "bytes": 341079,
+      "git_blob": "e06348cabeab8a23833bf40b518f75a0a3dc3b68",
+      "sha256": "d718a26d49fd19104d4fea2f8270308156e6b4d5b666f01ead9fcc44ab0cc6ed"
+    }
+  ],
+  "workflow_scope": "Local verification complete; exact submitted-commit hosted check remains pending."
+}

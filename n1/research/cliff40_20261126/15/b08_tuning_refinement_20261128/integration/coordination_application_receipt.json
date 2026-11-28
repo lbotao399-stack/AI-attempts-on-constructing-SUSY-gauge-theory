@@ -1,0 +1,10 @@
+{
+  "accounting_commit": "0bdc5c5bcba3774db0fb460f184f9e55ca26e92f",
+  "science_commit": "33ccfa53546e17686c81176be135f445759b14af",
+  "assessment_blob": "0c505e0d4e96fcaebb80da386a5342212f9251c2",
+  "project_blob": "02ba538f2a11f0ebf9c5df695c8bab39654ebbd7",
+  "old_project_blob": "2e24aafcf4c248ba6a818bdfdd466c46db2dafbb",
+  "prior_index_and_refresh_preserved": true,
+  "assessment_is_exact_canonical_copy": true,
+  "applied": true
+}

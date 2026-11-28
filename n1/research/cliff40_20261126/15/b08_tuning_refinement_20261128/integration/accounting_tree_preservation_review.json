@@ -1,0 +1,122 @@
+{
+  "review_kind": "independent internal AI mechanical preservation review; not scientific proof certification",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/acceptance_audit",
+  "criterion_acceptance_excluded": "Reviewer authored proposal; distinct criterion review is by /root/tuning_analysis.",
+  "criterion_and_prior_evidence_input": "1f014a7797c1b7c8b9208652b4343c710bf8ae8f",
+  "publication_base_commit": "7975559cfced4d02dced8ed40a9e011bf7b3771c",
+  "publication_base_tree": "48aeff79f959248da91b807de12c863a82a712df",
+  "revision_commit": "33ccfa53546e17686c81176be135f445759b14af",
+  "revision_tree": "91639c12e0b405802a6ffc4201b1921e8a6de0ef",
+  "decision": "accepted_observed_output_preservation",
+  "retained_original_evidence": 806,
+  "retained_original_updates": 38,
+  "retained_original_milestones": 75,
+  "retained_original_milestone_routes": 225,
+  "retained_prior_parts": 9,
+  "retained_prior_part_routes": 27,
+  "added_evidence": 9,
+  "added_update": 1,
+  "new_children": [
+    "B08.3.1",
+    "B08.3.2",
+    "B08.3.3",
+    "B08.3.4",
+    "B08.3.5"
+  ],
+  "completed_new_route_atoms": [
+    "wilson_majorana:B08.3.1",
+    "wilson_majorana:B08.3.2"
+  ],
+  "original_atomic_gates": 81,
+  "applied_atomic_gates": 85,
+  "prior_scores_rational": {
+    "native_original": {
+      "numerator": 25,
+      "denominator": 1
+    },
+    "native_corners": {
+      "numerator": 26,
+      "denominator": 1
+    },
+    "wilson_majorana": {
+      "numerator": 202,
+      "denominator": 5
+    }
+  },
+  "applied_scores_rational": {
+    "native_original": {
+      "numerator": 25,
+      "denominator": 1
+    },
+    "native_corners": {
+      "numerator": 26,
+      "denominator": 1
+    },
+    "wilson_majorana": {
+      "numerator": 2021,
+      "denominator": 50
+    }
+  },
+  "accounting_only_increment_rational": {
+    "native_original": {
+      "numerator": 0,
+      "denominator": 1
+    },
+    "native_corners": {
+      "numerator": 0,
+      "denominator": 1
+    },
+    "wilson_majorana": {
+      "numerator": 1,
+      "denominator": 50
+    }
+  },
+  "new_mathematical_increment_rational": {
+    "native_original": {
+      "numerator": 0,
+      "denominator": 1
+    },
+    "native_corners": {
+      "numerator": 0,
+      "denominator": 1
+    },
+    "wilson_majorana": {
+      "numerator": 0,
+      "denominator": 1
+    }
+  },
+  "native_route_scores_and_prior_records_unchanged": true,
+  "all_104_historical_blobs_and_sizes_match": true,
+  "local_generated_bytecode_excluded_from_git_snapshot": [
+    "__pycache__/manage.cpython-312.pyc",
+    "history/map_1_0_0/__pycache__/manage.cpython-312.pyc",
+    "history/map_1_1_0/__pycache__/manage.cpython-312.pyc",
+    "history/map_1_2_0/__pycache__/manage.cpython-312.pyc"
+  ],
+  "first_two_only_closure": true,
+  "original_B08_3_remains_partial": true,
+  "science_commit_preserves_every_publication_base_blob": true,
+  "remote_output": {
+    "commit": "0bdc5c5bcba3774db0fb460f184f9e55ca26e92f",
+    "tree": "8d73a972f20a3bb9088fcc10f62299b5e9a81ead",
+    "changed_existing_paths": [
+      ".github/workflows/coordination.yml",
+      "coordination/manage.py",
+      "n1/milestones/README.md",
+      "n1/milestones/assessment.json",
+      "n1/milestones/catalog.md",
+      "n1/milestones/ledger.json",
+      "n1/milestones/manage.py",
+      "n1/milestones/revisions.md",
+      "n1/milestones/workflow.md"
+    ],
+    "added_blob_count": 181,
+    "preserved_existing_blobs": 2391,
+    "historical_subtree_object_equal": true,
+    "concurrent_base_preserved": true
+  },
+  "coordination_exact_snapshot_checked": false,
+  "script_sha256": "522c2b1a5bffdac48b7d244b23e1a2d50cefb10674d6d4fc123db69279bc5416",
+  "candidate_ledger_git_blob": "789414e8b9e0d30e6597b959e58b0f8c9b6adaf5",
+  "candidate_assessment_git_blob": "0c505e0d4e96fcaebb80da386a5342212f9251c2"
+}

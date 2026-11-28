@@ -1,0 +1,50 @@
+{
+  "decision": "accepted_reporting_and_exact_algebra",
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/tuning_analysis",
+  "science_commit": "33ccfa53546e17686c81176be135f445759b14af",
+  "reviewed_objects": [
+    {
+      "path": "PUBLICATION.md",
+      "bytes": 5537,
+      "sha256": "c5e65d4409dec534375d5c916df3b387fc7ebe707e5baf9455d149e1c3734d91",
+      "git_blob": "8d074482b001fb0448aac36fa0408f7adffc2193"
+    },
+    {
+      "path": "reviews/publication_reporting_review.md",
+      "bytes": 2380,
+      "sha256": "beb9080ffa54f11a4c7b328815f488a687dc36e5ab26e2f4843c14fe08f49d86",
+      "git_blob": "c19b4f1669f93b3b256f2e8ea2cf34f9a6bfa3f0"
+    },
+    {
+      "path": "integration/applied_output_preservation_review.json",
+      "bytes": 3172,
+      "sha256": "19cd73a5723531dfb15085ab7a8d929c5042528e926c5996d3fe850eeb766190",
+      "git_blob": "ad7951115e6ceebf1f050d7ff8181220b04e7858"
+    },
+    {
+      "path": "verification_manifest.json",
+      "bytes": 7160,
+      "sha256": "6896999b40ab5a8b215d060d33ac25f51c4f5baa261d4d0837723b5ed3601930",
+      "git_blob": "19ab55ad48b33845707ffc2031a199ebf8f22949"
+    }
+  ],
+  "verified_primary_groups": 20,
+  "verified_internal_assertions_not_additional_groups": 248,
+  "accounting_score": "2021/50",
+  "accounting_increment": "1/50",
+  "new_mathematical_score_increment": "0",
+  "target40_60_established": false,
+  "chain_rule_domain": "3|N; N>=36; t=N/3; 0<g^2<=1; 0<=m<=1/2592; mass fixed",
+  "chain_rule_constants": [
+    "4*2^28=2^30",
+    "843696/4=210924"
+  ],
+  "scope_exclusions": [
+    "No independent acceptance of reviewer-authored reference theorem",
+    "No repeat of physical proof review",
+    "No replacement of applied-output preservation audit",
+    "No hosted workflow validation",
+    "No new scientific completion or score"
+  ],
+  "new_files_only": true
+}
