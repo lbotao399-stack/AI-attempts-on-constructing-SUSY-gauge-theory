@@ -1120,3 +1120,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - **C16 signed interval contractor (18:50 UTC):** [Directed common-law Taylor quotient](c16_p2_interval_jet/README.md). Exact opposite tilts prove non-identifiability from normalized archives; physical 24 raw slots still absent.
 
 - **C14 singular center fiber (19:11 UTC):** [Exact zero-staple conditional exception](c14_zero_staple_fiber/README.md); ambient Haar-null still holds, but a frozen exterior can preserve action and flip an actual magnetic clover. Original physical same-law requirement remains.
+
+- **#182 independent math review (19:12 UTC):** [Raw-leg endpoint-frozen TC-4 repair](two_cutoff_endpoint_functional/README.md). Endpoint lower floor does not control literal TC-3 hybrids. 16 exact controls, no scientific acceptance.
