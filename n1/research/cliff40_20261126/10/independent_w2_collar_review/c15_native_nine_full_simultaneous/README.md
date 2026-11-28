@@ -1,0 +1,2 @@
+# C15: all nine declared physical SU(2) spheres simultaneously released
+The original same-law connected quartet is strictly negative, with upper −1.4436e-10, with e1–e9 concurrently free on their entire spheres. Both linked Wilson stars and genuine joint Pfaffian corrections are paid. Remaining 3,895 coordinates are held at the original external field throughout; no claim about the full ensemble. See [proof](native/PROOF.md).

@@ -1,0 +1,3 @@
+Restore each *.log.txt to *.log in native/.
+From native/ run: python3 -I -B -W error nine_final.py | diff -u replay-cold.out -
+The exact proof reuses the included pinned original native residual logs.

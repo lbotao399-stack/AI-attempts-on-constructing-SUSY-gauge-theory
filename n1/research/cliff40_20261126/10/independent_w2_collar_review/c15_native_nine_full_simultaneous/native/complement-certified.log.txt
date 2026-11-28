@@ -1,0 +1,7 @@
+radial tail lower 0.3452483259439158 eta 0.058901408450704226 Pf max/min 2.5689947698046374 both deep physical leaves 0.04566739457050828
+at least one deep physical leaf 0.21888070683246139
+refined certified centered deep tail lower 0.3870434835881444
+refined physical support complement intersection & union 0.05739348438608126 0.23918034682278652
+physical probability ninth cap alone upper 0.007799491598845977
+physical full-conditioning each leaf tail 0.2652244035533727 0.2837221174210199
+best strict same-law both or union 0.07525002936788996 0.47369649160650257
