@@ -1,0 +1,2 @@
+# B08: remove the redundant gauge parity in the temporal center trace
+The 840,018-bit faithful action contains a 35-bit plaquette-trivial center gauge kernel. Absorb that uniform parity sum exactly. The effective trace at each N=36 exterior uses 839,983 sign directions, at most 3,359,232 star coshes and 576 parity contributions. All five raw marked toy controls match exact enumeration; the reduction itself is analytic at native size. No sign or score claim. See [derivation](native/FOURSTATE.md).

@@ -1,0 +1,2 @@
+cd native
+python3 -I -B -W error gauge_reduction.py | diff -u replay-cold.out -
