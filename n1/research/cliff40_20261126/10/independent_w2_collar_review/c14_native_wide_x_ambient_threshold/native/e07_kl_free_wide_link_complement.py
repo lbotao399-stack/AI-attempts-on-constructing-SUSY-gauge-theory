@@ -3,7 +3,7 @@ import sys,json
 from hashlib import sha256
 from fractions import Fraction as F
 import numpy as np
-ap=Path('/tmp/susy-near-zero-archive.FvCEaK')
+ap=Path('original-ap')
 pin={'ward_sample.py':'888cec547a95f981cd3a5c0354cffbf869ae9494aabff84e66dbe8b682046a5d','wilson_gauge.py':'fabb8375936d438db9a049852797ba37261e5b5bb55451ccdc4399c04bb8dc9e'}
 for p,h in pin.items():assert sha256((ap/p).read_bytes()).hexdigest()==h
 sys.path.insert(0,str(ap))
