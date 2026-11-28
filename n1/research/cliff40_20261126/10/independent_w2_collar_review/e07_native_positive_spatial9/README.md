@@ -1,0 +1,2 @@
+# E07: original positive nine-node physical Wilson rule with native measurements
+Positive weights match eight exact Wilson moments and total mass. All nine actual nodes evaluated over genuine original tilted r, 324 directed comparisons with direct60. Measurement-enclosure width improves about 17.6x over the signed calibration; an explicit inherited omitted mode still fails, so the positive finite sum is not a global integral or a sign certificate.
