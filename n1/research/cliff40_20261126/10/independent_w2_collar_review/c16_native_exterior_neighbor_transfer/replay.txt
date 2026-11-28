@@ -1,0 +1,1 @@
+Restore the original C16 replay tree used by the left portal (including the pinned 145/151 quadrature media). Overlay native/ and run bash ifright-correlated-elim/run.sh; compare both emitted raw.csv and receipt.json byte-for-byte to references. Independent cold scanner and directed checks matched both exactly.

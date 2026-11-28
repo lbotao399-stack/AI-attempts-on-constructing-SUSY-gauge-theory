@@ -1,0 +1,2 @@
+# C16 native nonseparable exterior neighbor elimination
+Integrating the actual right unrestricted odd vertex and its seven even contacts gives a true joint two-input Haar transfer, not a product of one-argument messages. Exact geometry and independently directed 145/151 replay isolate a strict cross ratio and thermal derivative. A distinct surviving p2 route connects left interior and right bulk without the previously isolated collars. These are conditional native controls, not the actual integrated radial island sign.
