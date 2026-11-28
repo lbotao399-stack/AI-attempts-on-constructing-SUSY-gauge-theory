@@ -958,3 +958,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - B08: [actual strong-staple far-angle control](b08-native-conditional-hot-staple-tail/README.md) uses exact two-link conditional averaging in the original independent-history measure and bounds the far-angle negative remainder in the original marked norm. Strong-staple core and weak staples still unpaid.
 
 - B08: [weak-staple remainder](b08-native-marked-weak-staple/README.md) in the same actual two-link split is below 2^(-2^47) of the original marked absolute norm. The signed strong-staple core, integrated endpoint and admissible tuning remain open.
+
+- B08: [exact native hot-core cubature](b08-native-hot-core-exact-cubature/README.md) integrates the selected two angles and radii without quadrature residual, keeping the original core masses; actual separable marks need 30 configurations per exterior pair. The remaining signed exterior integral is not evaluated.
