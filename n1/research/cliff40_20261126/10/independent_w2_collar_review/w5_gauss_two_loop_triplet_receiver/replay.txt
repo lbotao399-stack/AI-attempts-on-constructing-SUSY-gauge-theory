@@ -1,0 +1,2 @@
+$ python3 -I -B packet/check.py
+PASS 100 singlet contractions and 4000 exact triplet overlap/channel controls

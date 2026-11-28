@@ -1154,3 +1154,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [W4 flat-symbol obstruction to bare Wilson bridging](g2_w4_bare_wilson_flat_symbol_obstruction/README.md): controlled same-kernel path spread vs nonvanishing high-frequency baseline mismatch; no signed integral claim.
 
 - [Sharp B08 physical heat Gram receiver](b08_sharp_heat_gram_receiver/README.md): oriented determinant lower from a 14-slot common native tape, no actual tape or B08 credit.
+
+- [W5 Gauss-invariant overlapping-loop triplet receiver](w5_gauss_two_loop_triplet_receiver/README.md): exact singlet subtraction under actual normalized tagged kernel, average only, fixed-V G2 remains open.
