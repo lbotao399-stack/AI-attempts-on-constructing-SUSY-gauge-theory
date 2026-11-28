@@ -1104,3 +1104,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - **E07 source contact (17:31 UTC):** [Exact odd-cell root-frame and two-term Green decomposition](e07_native_contact/README.md); a point source retains L^-4 squared norm. Direct contact and independently conditioned normal flux are not interchangeable. Cold replay passed; original physical scale-uniform supplier remains open.
 
 - **C15 AP chart (17:40 UTC):** [Scale-weighted stability and zero-plaquette flat holonomy obstruction](c15_native_holonomy/README.md). Holonomy can cancel AP on charged adjoint modes, exactly singular at zero mass. Independent angular buffer or actual weighted estimate needed. Cold sign checks passed; not physical measure closure.
+
+- **C16 p2 signed assembly (17:50 UTC):** [Exact common-normalizer moment contractor](c16_p2_raw_moments/README.md); demonstrated otherwise artificial K/U zeros; physical native jet tape still absent. No verification credit or endpoint sign.

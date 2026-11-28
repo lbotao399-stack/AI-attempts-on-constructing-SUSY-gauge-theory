@@ -1,0 +1,4 @@
+# C16 p2 raw signed moment contractor
+Independent normalization per bin destroys the correlated derivative terms even under positive raw base masses. Sum ordered raw jets and divide once by the common zeroth moment in the corresponding truncated Taylor ring. The exact control yields K and U first radial moments of 3/4000, both incorrectly zero after per-event normalization.
+Replay: `python3 -I -B -W error ifa34-C16-p2-supplier/supply.py | cmp - ifa34-C16-p2-supplier/receipt.json`. Keep asserts enabled (no -O). Bins use half-open supports. The checker is a point-valued arithmetic helper, not a physical evidence gate: self-declared law/partition completeness must be separately authenticated; interval-valued inputs require a directed enclosure implementation. The integrated unit-mass check is a quotient consistency identity, not authentication. No actual native event tape or sign is supplied.
+Earlier radial-cap reduction: 9d4d3a3bc5b0495d608eeafea2102bb04b44df34.
