@@ -650,3 +650,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C16: [whole selected radial product with all original angles](c16_nine_odd_full_radial_product/README.md); actual strict mixed upper -.593714716876, 2,216,760 independent raw interval overlaps, 65 held, not ambient.
 
 - B08.3: [exact shared-gauge doubled receiver for the source RMS](b08_doubled_marked_receiver/README.md); both actual replica overlap and source scalar remain unevaluated; no endpoint sign.
+
+- E07: [second full c-odd native angular block](e07_second_odd_full_block/README.md), both c-odd sectors 220/710 strictly positive together; 490 c-even coefficients and ambient sign open.
