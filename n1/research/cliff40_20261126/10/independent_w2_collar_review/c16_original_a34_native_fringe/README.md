@@ -1,0 +1,2 @@
+# C16 original A34 factor custody and exact fringe elimination
+Nine native fringes reduce A34 to the reweighted 18-source core and seven coupled backbone variables. All six cap fringe messages include original heat derivatives and nonfactorizable true boundary inputs; three use the original complete Haar supplier. The backbone conditioned treewidth is three, not independent rays. Its joint contraction and the reweighted 18-source tensor are still required; no full island sign.

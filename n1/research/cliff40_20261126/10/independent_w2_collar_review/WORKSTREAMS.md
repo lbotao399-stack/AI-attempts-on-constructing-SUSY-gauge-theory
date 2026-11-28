@@ -870,3 +870,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - Dress the sizable B08 native transfer test overlap rigorously. See [packet](./b08_native_spectral_dressed_test/README.md).
 
 - Resolve the true fourth-order B08 transverse bypass coefficient. See [packet](./b08_native_bypass_fourth/README.md).
+
+- Eliminate nine genuine C16 A34 fringes with full moment custody. See [packet](./c16_original_a34_native_fringe/README.md).

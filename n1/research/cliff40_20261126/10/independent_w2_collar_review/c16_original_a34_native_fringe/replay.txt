@@ -1,0 +1,1 @@
+Restore the native minimum-separator, exact right-portal and complete-Haar left-portal siblings. Overlay native/ in the exact original tree. Run python3 -I -B ifnative-a34/check.py and compare the JSON byte-for-byte against receipt.json, as reproduced in the independent cold check.
