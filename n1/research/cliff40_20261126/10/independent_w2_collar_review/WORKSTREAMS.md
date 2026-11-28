@@ -540,3 +540,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C16 all-right 90 (64 actual cap + 26 genuine coupled distal): two native shared-q midpoint kernels integrated jointly with all original marks, strict outward [-16.208917743948,-1.831965197071] under four fixed +e0 pins at k=1. Full 88 combined raw exact and one changed-grid bank independently replayed. Not the free whole orbit.
 
 - C16 all four external pins now free simultaneously in independent native SU(2) chord caps 1/575: right90 conditional upper -0.013529854370 at k=1, normalized reference product-Haar mass >1.48e-36. Exact source-free four-edge tilt and angular parity, blind replay. Does not control complement or coupled full block.
+
+- C15 whole selected-law sufficient sign test: compare three uniform-observation z=0 moments (even square, even variance, odd square), either side dominating by factor 1.032 certifies z=log2 sign. The three native Wilson–Pfaffian reference moments are not yet bounded. Strict exact and independent blind review.
