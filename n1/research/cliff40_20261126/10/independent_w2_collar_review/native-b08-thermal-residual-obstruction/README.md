@@ -1,0 +1,3 @@
+# Native full-operator residual obstruction
+
+The spatial two-vector .99 exclusion is not a small-residual approximation to the genuine full N18 thermal transfer. 17,496 mutually orthogonal native top-Fock plaquette probes supply a strict off-band normalized ground-trial residual >105.79032248 and a complementary compression norm >11191.59233. Replay matches the directed original arithmetic byte for byte. This invalidates the simple small-residual extension of the two-state result; it is not a lower bound on actual outside-window spectral weight or a decision for the full AP window. The proof also identifies the normalized t6 mass threshold for any new receiver.

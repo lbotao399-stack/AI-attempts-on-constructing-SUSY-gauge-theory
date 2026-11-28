@@ -1,0 +1,23 @@
+# Full physical N18 AP spectral transfer: exact complement obstruction for two trial vectors
+
+Original β8 N18 AP Wilson–Majorana true physical transfer T=MKM, M=(vF)^1/2, S=K^1/2 vF K^1/2 unitarily equivalent by polar decomposition. AP is ordinary thermal trace (not a fermion-parity twist). Original source O has unitary conjugate in S-space and complete middle mark G=K^1/2(v a_B F)K^1/2=S^1/2 O S^1/2. The two vectors from WITNESS.md are φ0=Ω_top (gauge constant Fock top) and φ1=(2/3)a_BΩ_top (native magnetic one-hole Gaussian slot). These are orthonormal and opposite fermion parity. Let P project their span, Q=1−P, d0=⟨φ0,Sφ0⟩>0, S_hat=S/d0, G_hat=G/d0. Diagonal compression entries are 1 and q=d1/d0, with prior exact 0.107<q<0.958506 uniformly in admitted mass; no claim about actual S eigenvalues from these two diagonal entries.
+
+## Native positive-weight proof of a large genuine complement coupling
+
+For every one of the original 3N³=17496 spatial elementary plaquettes p (in all three in-slice directions), ψ_p=χ1(P_p) Ω_top. These are true Gauss-invariant physical vectors with top parity. Each is unit and orthogonal to φ0, φ1 and all other ψ_p under the physical L²(Haar) inner product: Haar plaquette product is Haar, and distinct plaquettes each contain an exclusive original link, so integrating that link against a single fundamental matrix factor kills overlap even when sharing a different edge. Exact periodic geometry verifies all 17496 route sets are distinct and each has 4 links. Kψ_p=κ0 rK ψ_p, with rK=(I2(8)/I1(8))^4 and Kφ0=κ0φ0. The actual F00 top diagonal is exactly 1, so including full F and all AP degrees,
+    ⟨ψ_p,S_hat φ0⟩ = sqrt(rK) E_v χ1(P_p)
+                    = 2 sqrt(rK) E_v Re P_p .
+This is an actual matrix element of the full physical transfer, not a classical ratio being declared a thermal weight. The normalizer E_v is exactly the one appearing in the top matrix element d0=κ0∫v. The earlier genuine spatial p0 bound >4.76655131002 for normalized Haar action exp(8ΣRe P) and p(0)=0 at zero gauge coupling imply E_v Re P = pressure derivative at 8 ≥p0/8. Constant action shift in v cancels in E_v. Hence Bessel-directed arithmetic gives
+    ||Q S_hat φ0||² ≥ 17496 × 4 rK (4.76655131002/8)^2 >11191.59233,
+    ||Q S_hat φ0|| >105.7903.
+By positivity of S_hat, with ψ normalized parallel to Q S_hat φ0, Cauchy in the S_hat form gives ⟨ψ,S_hat ψ⟩≥||Q S_hat φ0||²/⟨φ0,S_hat φ0⟩, implying ||Q S_hat Q||>11191.59233. In fact λmax(S_hat)>11192.59233 from this two-by-two positivity estimate. This is native extensive coupling, not a numerical instability or provenance issue. Same tiny trial compression and fixed-field traces cannot be treated as a small-residual reduction.
+
+## Exact criterion to certify genuine thermal outside-band mass, and why this basis cannot pay it this way
+
+Use spectral bins E0 around 1 and E1 around q, both radius h=0.01, with q∈[.107,.958506] as above. Bins separated with ordering and true λlow/λhigh ≤(.958506+.01)/(.99)<.978289<.99. Let ε_i=||(1−P)S_hat φ_i||; because P S_hat P is diagonal with these centers, spectral theorem gives ||(1−E_i)φ_i||≤ε_i/h. Let g=|⟨φ1,G_hat φ0⟩|>0.07999 (using native A=E_v||a_BΩ||²≥6 A_Bessel(32)/32 and earlier K/mark identity), or use a sharper verified actual g, and M=||G_hat||. Then the matched true cross spectral HS norm satisfies
+    ||E1 G_hat E0||_HS ≥ [g − M(ε0+ε1)/h]_+
+and the unnormalized original positive symmetric AP outside-band numerator at t=6 is at least
+    3.8442905184e−6 × [g − M(ε0+ε1)/h]_+² .
+The constant is (	frac12[(1-h)^5(q_L-h)^{11}+(1-h)^{11}(q_L-h)^5]) with q_L=.107, because G includes one half transfer on either side; choose one true ordered transition only, no arbitrary double count. The normalized contribution uses common denominator Tr S_hat^18. Excluding a majority in-band requires the robust lower above (or sharper using exact actual bin numerators) to exceed half a certified **total** unnormalized t6 upper, not merely any nonzero complement transition.
+
+For these two trial vectors even positivity of this residual-based term is impossible: g≤M and ε0/h>10579, so direct triangle/residual approximation gives zero lower regardless of precise G norm and exact q. Large residual itself does NOT lower-bound actual complement probability or prove absence of either bin (large residual may come from small weights at very large eigenvalues). No genuine thermal t4/t6 receipt or actual window decision. Next actual acquisition must use different physically dressed trial vectors or evaluate true positive AP bin mass/trace directly rather than propagate a bare vacuum/magnetic two-vector compression. CPU no samples/GPU/Git. Replay python -W error -B check.py.

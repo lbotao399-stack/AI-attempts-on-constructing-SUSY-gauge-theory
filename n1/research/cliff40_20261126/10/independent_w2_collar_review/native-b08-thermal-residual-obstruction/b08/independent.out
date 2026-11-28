@@ -1,0 +1,9 @@
+{
+  "native_orthogonal_complement_probe_count": 17496,
+  "normalized_ground_trial_residual_squared_lower": 11191.592332445349,
+  "normalized_ground_trial_residual_lower": 105.79032248956115,
+  "physical_complement_norm_lower": 11191.592332445349,
+  "two_bin_trial_h": 0.01,
+  "certified_outside_ratio_upper": 0.9782888888888889,
+  "two_bin_unnorm_symmetric_t6_factor": 3.844290518436574e-06
+}

@@ -1,0 +1,4 @@
+cd b08; python3 -B -W error check.py; compare independent.out
+65930a46e15dada9552d1fa770349bcde6e7c481342277f64c4a7c5f53cd7997  b08/check.py
+e3ce1cd3b360eb376e7ee5b4b017a56dd89430a44e161fbb29734d8af22242b4  b08/independent.out
+6deea643e7aa6f3bf501d02b463f100fe779a8589f86ecb4cb72783381aef540  b08/RESIDUAL.md
