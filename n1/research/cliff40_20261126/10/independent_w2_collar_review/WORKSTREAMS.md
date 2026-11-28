@@ -656,3 +656,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - B08.3: [literal cubic-source obstruction and exact post-Ward residual gates](b08_longitudinal_residual_gates/README.md), latest #166 7975559c; no actual endpoint proof.
 
 - C14: [true l cap and entire disjoint complement with all k](c14_true_full_l_partition/README.md), both integrated strictly negative on six original patches, not broader exterior; no overlapping k annuli counted.
+
+- E07: [third complete 196-coefficient block and true outside-box perturbation](e07_third_block_outside/README.md), 416/710 known weighted sum stays positive; 294 even/even native terms not covered by this packet.
