@@ -1040,3 +1040,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 2026-11-28 21:00 Beijing, B08: [full actual soft spectral omission bound](b08-full-thermal-soft-gap/README.md). At epsilon=2^-40 the original numerator omission is <2^-54 incl mixed pairs; nonsoft signed term remains open.
 
 - 2026-11-28 21:01 Beijing, C14: [simultaneous original complete x/r Haar](c14-native-complete-x-r-macro/README.md). 59,904 new directed atoms, exact frozen common-D/cap join, strict original fixed-w ratio; m0 and p remains matched axial.
+
+- 2026-11-28 21:10 Beijing, E07: [actual native full-q secant interval](e07-native-actual-b-secant/README.md). Second physical endpoint, 1100736 directed atoms, certified strictly negative finite b contribution; complement open.

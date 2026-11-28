@@ -1,0 +1,7 @@
+From scratch copy of native:
+for f in *.jsonl.txt *.log.txt; do cp "$f" "${f%.txt}"; done
+python3 -B -W error fifth-spin2-secantB-short-merge.py > endpoint.replay
+cmp endpoint.replay fifth-spin2-secantB-short-endpoint.json
+python3 -B -W error fifth-spin2-secantB-short-verified-bridge.py > bridge.replay
+cmp bridge.replay fifth-spin2-secantB-short-verified-bridge.json
+Original masks are provenance for the full generated packet before making Python runners portable. New native geometry generation additionally needs the prior full source archive; no regeneration is needed to cold-verify all directed interval and secant aggregation.
