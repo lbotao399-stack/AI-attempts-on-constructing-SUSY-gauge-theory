@@ -526,3 +526,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 [Exact replays](native-common-outer-reductions/README.md). C15 even quartic requires genuine outer covariance; B08 5832 term identity and bordered actual port; E07 original common interior with actual seam signed Ising. No ambient result or score.
 
 - C16 actual interface 89: strict native sixth-order interval [-14.635213398296,-3.407450042379] after a cold rebuild and independent replay; all-four-times-two overlap terms with the native joint 26-link shell, four outside positive pins and remaining right pin q90. This is not closure of the all-orbit/RG chain. See the interface 89 packet.
+
+- C15 native even-source outer pair: exact antiunitary original 03/12 conjugacy, same-law involution gives zero means, hence strict positive mixed bilinear covariance E|W03|² on the full selected lifted law; blind replay passed. Two competing Pfaffian pairings still unknown. See native-C15-mixed-reality.
