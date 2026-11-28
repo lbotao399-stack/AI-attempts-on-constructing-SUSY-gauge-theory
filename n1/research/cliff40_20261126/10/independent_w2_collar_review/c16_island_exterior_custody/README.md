@@ -1,0 +1,2 @@
+# C16: identify the two missing native exterior portals for the island union
+The prior original conditional tensor does not determine the four raw same-law cell jets Z, Z_k, Z_s, Z_ks. Two physical noncentral portal links couple the p1 radius to exterior weighting; the right one also couples to the source. An exact directed receiver verifies a nonconstant likelihood tilt in the actual island setup and specifies how the missing exterior jets must join the physical raw moments. These fixed configurations do not imply the thermal difference or the full union sign.

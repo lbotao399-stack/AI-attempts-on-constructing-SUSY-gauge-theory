@@ -800,3 +800,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - B08 exact original temporal-link source harmonics and sharpened absolute marked squared tail. See [packet](./b08_native_temporal_link_moment/README.md).
 
 - C15 original five-link wider exterior shell union with true Pf/source cross coupling and exact same-denominator replay; still only local support. See [packet](./c15_native_five_link_union/README.md).
+
+- C16 original exterior portal obstruction and exact four-slot raw moment interface for the disconnected island union. See [packet](./c16_island_exterior_custody/README.md).

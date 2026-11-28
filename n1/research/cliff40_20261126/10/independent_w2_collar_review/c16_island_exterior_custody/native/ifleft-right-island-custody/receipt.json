@@ -1,0 +1,70 @@
+{
+  "native_two_portals": {
+    "left": [
+      [
+        5,
+        3,
+        4,
+        2
+      ],
+      [
+        6,
+        3,
+        4,
+        2
+      ]
+    ],
+    "right": [
+      [
+        5,
+        3,
+        3,
+        3
+      ],
+      [
+        5,
+        4,
+        3,
+        3
+      ]
+    ]
+  },
+  "island_reference_u": [
+    "9/41",
+    "105/233"
+  ],
+  "left_two_state_native_likelihood_odds": [
+    "490848652857/500000000000",
+    "196339461143/200000000000"
+  ],
+  "left_same_row_thermal_odds_derivative": [
+    "-3914310411/500000000000",
+    "-7828620821/1000000000000"
+  ],
+  "right_in_cap_likelihood_odds": [
+    "20000907649/20000000000",
+    "1000045382451/1000000000000"
+  ],
+  "right_in_cap_thermal_odds_derivative": [
+    "7362837/125000000000",
+    "58902697/1000000000000"
+  ],
+  "right_marked_even_A_D_for_positive_native_imag": [
+    [
+      "-25601523/125000000000",
+      "-204812183/1000000000000"
+    ],
+    [
+      "-62008977/250000000000",
+      "-248035907/1000000000000"
+    ]
+  ],
+  "actual_native_cell_raw_Z_K_S_M": "missing",
+  "union_certified": false,
+  "sha": {
+    "ifleft-right-island-custody/check.py": "264a31803616f2a6e4ceb8244410ab3954944548bada3486f507a12210420f2b",
+    "ifleft-right-p12caps/check.py": "1c1a6dfdae048bc0fc44b76f5072ac0bd443afb0327803968069b0fdcce5b445",
+    "ifleft-right-p1islands/receipt.json": "a7478758374574cce8ee230cc719021b42d093588042a224e71079df66af8f3a",
+    "native48_orbit_shell_sixth_halves.json": "3d14ea930d3ef0ac0fca0816cb62d33de0a6aab0f80d195cf771597557d8a057"
+  }
+}

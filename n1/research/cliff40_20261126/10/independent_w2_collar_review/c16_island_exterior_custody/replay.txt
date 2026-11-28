@@ -1,0 +1,1 @@
+Overlay native/ on the original C16 witness root used in c16_p1_islands, preserving names. Run python3 -I -B -W error ifleft-right-island-custody/check.py > cold.json; compare to the frozen receipt. This exact conditional obstruction replay was byte-identical.
