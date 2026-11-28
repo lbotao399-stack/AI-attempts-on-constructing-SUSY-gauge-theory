@@ -1122,3 +1122,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - **C14 singular center fiber (19:11 UTC):** [Exact zero-staple conditional exception](c14_zero_staple_fiber/README.md); ambient Haar-null still holds, but a frozen exterior can preserve action and flip an actual magnetic clover. Original physical same-law requirement remains.
 
 - **#182 independent math review (19:12 UTC):** [Raw-leg endpoint-frozen TC-4 repair](two_cutoff_endpoint_functional/README.md). Endpoint lower floor does not control literal TC-3 hybrids. 16 exact controls, no scientific acceptance.
+
+- **D4 magnetic low-degree (19:16 UTC):** [Nonzero native spatially smeared raw cofactor](d4_magnetic_spatial_witness/README.md). No full signed integral, prescribed onsite source, tuned-path or scale conclusion.

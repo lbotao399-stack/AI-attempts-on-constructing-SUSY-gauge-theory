@@ -1,0 +1,1 @@
+PASS literal original stripe/clover, nonzero native magnetic Clifford and AP gap bounds
