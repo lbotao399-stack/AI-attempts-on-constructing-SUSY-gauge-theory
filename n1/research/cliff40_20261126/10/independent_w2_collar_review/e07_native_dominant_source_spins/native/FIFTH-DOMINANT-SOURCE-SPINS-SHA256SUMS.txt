@@ -1,0 +1,3 @@
+b10e728dcde182fe3219b6134364dd9cc9c63fdf574208096dea25edec6a14d2  FIFTH-DOMINANT-SOURCE-SPINS.md
+9dd2cfcee7e37cc2c533f7614b9f9ef26a9705899697d12c5d78bbaa656e005b  fifth-dominant-source-spins.py
+b043bcb2fc90b6d586ad71b0a36021ed5ee4f18eba6baac083ebc77db31c8fb8  fifth-dominant-source-spins.json

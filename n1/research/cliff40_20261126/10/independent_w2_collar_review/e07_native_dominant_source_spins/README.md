@@ -1,0 +1,2 @@
+# E07: actual signed source-spin contraction at the dominant h radius
+One original fixed q/s/w row, actual 36-point tilted r and full original Wilson-weighted h-direction S² integration. All nonzonal m modes vanish; original ℓ=1,2,3 contributions are strictly nonzero. The original signed conditional is [5.3675143742,5.3675317757]e-8 using its same Pf denominator. 900 reduced evaluations and 180 direct60 controls verified. No spatial-integral inference.
