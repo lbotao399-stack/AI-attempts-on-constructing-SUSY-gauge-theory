@@ -1,0 +1,43 @@
+{
+  "date_utc": "2026-11-28",
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/ward_mass",
+  "reviewed_author": "ChatGPT, GPT-6 Astra Pro, /root/integrated_tuning",
+  "review_type": "Distinct internal AI analytic review; no external human refereeing or formal verification",
+  "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "decision": "Accept the exact original-field obstruction to curvature-only pointwise relative control of the spatial Wilson source.",
+  "files": [
+    {
+      "path": "integrated/curvature_only_wilson_obstruction.md",
+      "sha256": "9bc5e9ae27e17e55b37c68d7b5aa25c0d6e062eea500246a7f71ec6269d099e2",
+      "bytes": 6917
+    },
+    {
+      "path": "integrated/sources/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "bytes": 17273
+    },
+    {
+      "path": "current/curvature_only_wilson_independent_review.md",
+      "sha256": "645852bc8de991c36bc88e005f953854dec211d3f8177616321a47146c5c34a0",
+      "bytes": 4408
+    }
+  ],
+  "independent_calculations": [
+    "All four original ordered clover leaves and their factor1/8.",
+    "Original color generator normalization, giving F12^3=-2sin(1/sqrt(beta))sin(pi*x2/2).",
+    "Complete adjoint spatial Wilson equality W_s F12=F12 on every original period divisible by12.",
+    "Full symbolic Majorana spatial summation, retaining all original color positions and all four free output spinor rows.",
+    "Complete source coefficient norm8N^3sin^2(1/sqrt(beta)) and exact Wilson/current ratio1.",
+    "All original plaquette deficits, with maximum1-cos(1/sqrt(beta))<=1/(2beta)."
+  ],
+  "scope_exclusions": [
+    "This is a fixed-field coefficient identity, not an integrated physical counterexample.",
+    "No temporal summation by parts or exchange of periodic curvature with antiperiodic fermion continuation is used.",
+    "The full temporal Wilson, product, Bianchi, force and cubic contributions remain in the original Ward identity.",
+    "No field dominance, numerator sign, determinant sign, tuned mass or scaled residual is inferred.",
+    "No extra primary finite-check group or assertion count is added."
+  ],
+  "new_score_credit": "0",
+  "score_unchanged": "2021/50=40.42"
+}

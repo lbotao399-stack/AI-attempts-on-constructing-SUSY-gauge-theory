@@ -1,0 +1,41 @@
+{
+  "date_utc": "2026-11-28",
+  "human_operator": "Li Botao",
+  "ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "contributors": [
+    "/root",
+    "/root/acceptance_audit"
+  ],
+  "written_by": "/root/acceptance_audit",
+  "contribution_disclosure": "Root and acceptance independently derived the potential comparison. Acceptance supplies the coarse radius1/(8 sqrt(beta)) and constants; root supplied the complete clover consequence. The actual short-time supplier is authored by integrated_tuning, and the interpolation is jointly authored.",
+  "files": [
+    {
+      "path": "acceptance/complete_current_curvature_bound.md",
+      "sha256": "fd2e911fe5148d70285d83f9d536cb1718bcebe2787b9ff4998c6a7411149fe4"
+    },
+    {
+      "path": "current/curvature_independent_review.json",
+      "sha256": "72d0cdbf313a0273d4fc98f0f4fe6a53e008868cf7782ad22a7de7f5f8febed9"
+    },
+    {
+      "path": "integrated/complete_current_short_time_lower_bound.md",
+      "sha256": "31c10f08c89bc44994d7b432a8258701414461ebb832a3abc5acd49afec59153"
+    },
+    {
+      "path": "acceptance/complete_unpadded_source_energy.md",
+      "sha256": "246147a5bea717fa886a45459ff773294f9f99149630527218ff694c3575ed34"
+    },
+    {
+      "path": "current/local_haar_current_transport.md",
+      "sha256": "50105e8004662e81ce08fc589672b4caa4a6a631265adea99ba327c8f105c490"
+    }
+  ],
+  "independent_review": "Accepted in a distinct whole-proof review by /root/ward_mass, pinned in current/curvature_independent_review.json",
+  "scientific_result": "Actual positive cut-source expectation of each original spatial plaquette action <=[2417+(2093/30) log beta]/beta, and both complete clover and Up-I squared fundamental multiplier norms are bounded by twice this.",
+  "representation_scope": "Kinetic-centered Rayleigh quotient supplies only the common kinematic norm lower bound. The current curvature estimate is in the potential-centered representation. Every source is transformed by the same polar unitary when comparing energy norms.",
+  "excluded_inference": "No arbitrary-history rough-field estimate, mismatched source comparison, commuting through transfer factors, integrated Ward sign, common-zero exclusion, or actual tuning mass is asserted.",
+  "formatting_correction": "Five unintended carriage-return bytes in LaTeX rm commands were replaced with the intended literal commands before the final independent review pin; scientific formulas unchanged.",
+  "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "new_score_credit": "0",
+  "score_unchanged": "2021/50 = 40.42"
+}

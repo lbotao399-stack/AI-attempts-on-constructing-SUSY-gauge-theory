@@ -1,0 +1,36 @@
+{
+  "date_utc": "2026-11-28",
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/ward_mass",
+  "review_type": "Distinct internal AI analytic review of the whole new curvature theorem; not external human refereeing or formal verification",
+  "reviewed_authors": [
+    "/root",
+    "/root/acceptance_audit"
+  ],
+  "reviewed_file": "acceptance/complete_current_curvature_bound.md",
+  "reviewed_sha256": "fd2e911fe5148d70285d83f9d536cb1718bcebe2787b9ff4998c6a7411149fe4",
+  "decision": "Accept the stated complete-current spatial-curvature and complete four-leaf clover bounds at the specified potential-centered cut.",
+  "independently_checked_steps": [
+    "The physical gauge-constant/all-occupied test is used in the kinetic presentation only. Its density matrix element is exactly one, and its Rayleigh quotient is ||K|| times the full integral of v.",
+    "Exact polar-unitary equivalence transports only the operator norm back to the potential presentation; the test vector itself is not silently transported.",
+    "Ball radius1/(8sqrt(beta)) gives each plaquette action at most1/(8beta), hence v at least exp(-3N^3/8).",
+    "The lower bound r^3/24 equals beta^(-3/2)/12288, which is at least2^(-14)beta^(-3/2).",
+    "The normalization loss is at most43N^3+(9/2)N^3log(beta).",
+    "The potential operator order T<=||K||exp(40N^3)v and the operator-monotone logarithm give the stated complete action form.",
+    "The exact constants are (16/5)*2240+40+43=7251 and (16/5)*64+9/2=2093/10.",
+    "Spatial translation and proper cubic symmetry of the entire four-output source sum divide the total by3N^3, giving2417+(2093/30)log(beta).",
+    "The complete SU(2) plaquette identity gives factor2, and full four-leaf matrix Cauchy gives the same factor2 for the original clover.",
+    "The tensor identity contributes exactly factor2 to the auxiliary-color Hilbert-Schmidt norm; all physical inputs and charged outputs remain as stated.",
+    "The positive cut-source distribution is retained. No arbitrary-history gauge event or bare kinetic multiplier is identified with this potential-centered observable.",
+    "The exact running substitution tends to zero for every fixed positive K0 once beta_N>=1, uniformly over the original signed mass cap."
+  ],
+  "review_scope_boundary": [
+    "The separately authored current norm/inverse-form supplier is imported with its own independent review.",
+    "The separately authored or jointly derived source-energy theorem is imported in its exact stated normalization.",
+    "The reviewer does not independently re-certify its own earlier local Haar theorem; the new curvature argument and constants are reviewed here.",
+    "No full Ward error norm, integrated numerator sign, tuned mass, or scientific credit is inferred."
+  ],
+  "formatting_correction": "Five literal carriage returns in the prior draft were corrected by the author; all mathematical formulas are unchanged.",
+  "score_unchanged": "2021/50=40.42",
+  "new_score_credit": "0"
+}

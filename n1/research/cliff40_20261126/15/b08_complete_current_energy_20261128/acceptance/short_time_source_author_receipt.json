@@ -1,0 +1,16 @@
+{
+  "human_operator": "Li Botao",
+  "ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "author_agent": "/root/acceptance_audit",
+  "proof_sha256": "71b5a5e8302a9321e1f2b7985136ce4ad0d7e6d69ce9651cf6d463cea5968706",
+  "source_registry_sha256": "02821c1338b9152e3138585cdd1a97181fd8a3eeddb27abba9e4ae2781cbc26e",
+  "analytic_result": "Complete original short-time norm ratio bounds sum of both actual long-time transfer-logarithm moments with coefficient (N-8)/(2(t-4)) <= 7/4.",
+  "quantitative_short_time_ratio_bound_proved_here": false,
+  "contribution_disclosure": "Root proposed quantitative short-time physical-source control; this author derived and wrote the exact interpolation, coherent-adjoint improvement, and normalization.",
+  "independent_review_status": "Accepted by /root in coordinator_analytic_reviews.json; the jointly authored unpadded corollary is separately reviewed by /root/ward_mass.",
+  "finite_computational_verification": "Three exact remote source-blob matches only; no physical integral or finite matrix fixture is counted as the analytic theorem.",
+  "new_score_credit": "0",
+  "score_unchanged": "2021/50 = 40.42",
+  "independent_review_file": "coordinator_analytic_reviews.json",
+  "independent_review_sha256": "f7c3f11e55de7f100d6142c0c7fabfc8cf92ba12f66bcdee39b1dad49e88b599"
+}

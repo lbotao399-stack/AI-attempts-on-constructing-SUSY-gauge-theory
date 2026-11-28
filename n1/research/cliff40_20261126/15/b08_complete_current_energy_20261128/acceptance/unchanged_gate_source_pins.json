@@ -1,0 +1,45 @@
+{
+  "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "input_tree": "b35ef6f10718326a06236506beaf14146032525e",
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/acceptance_audit",
+  "verification": "Fresh GitHub fetch_file metadata at the exact immutable input commit independently matched to complete local file Git blob hashes.",
+  "sources": [
+    {
+      "repository_path": "n1/milestones/ledger.json",
+      "git_blob_sha1": "789414e8b9e0d30e6597b959e58b0f8c9b6adaf5",
+      "sha256": "8feca2eab013148d6b22f8c331ddc541571ff76b660a23d1c5339564cbfde07d",
+      "bytes": 1747462,
+      "exact_remote_blob_match": true
+    },
+    {
+      "repository_path": "n1/milestones/assessment.json",
+      "git_blob_sha1": "0c505e0d4e96fcaebb80da386a5342212f9251c2",
+      "sha256": "36344bf21a05fd069142e61a6d1cd1f33b464c5ef6a08fe365c8ac92870e2af3",
+      "bytes": 18896,
+      "exact_remote_blob_match": true
+    },
+    {
+      "repository_path": "n1/milestones/B08_refinement_1_4.md",
+      "git_blob_sha1": "30ade2d8014799b19211249bda3022a7e4898472",
+      "sha256": "902a0b9b2d1f60e26bf0bc3e5e33d45e9e93982fc539ed32c162ed2d3df1af08",
+      "bytes": 15733,
+      "exact_remote_blob_match": true
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/inputs/original_condition.md",
+      "git_blob_sha1": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "bytes": 15030,
+      "exact_remote_blob_match": true
+    }
+  ],
+  "fresh_pr_head_check": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "score_unchanged": "2021/50 = 40.42",
+  "remaining_children": [
+    "B08.3.3",
+    "B08.3.4",
+    "B08.3.5"
+  ],
+  "new_criteria_or_subdivisions": false
+}

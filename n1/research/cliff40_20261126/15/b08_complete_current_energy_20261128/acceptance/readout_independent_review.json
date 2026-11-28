@@ -1,0 +1,53 @@
+{
+  "date_utc": "2026-11-28",
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/acceptance_audit",
+  "author_reviewed": "ChatGPT, GPT-6 Astra Pro, /root",
+  "review_type": "distinct internal AI analytic review plus independent exact replay; not external refereeing or formal verification",
+  "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "decision": "Accept both complete readout inequalities in their stated physical scope; neither supplies a sign or actual remainder smallness.",
+  "reviewed_files": [
+    {
+      "path": "readout/complete_readout_determinant_bound.md",
+      "sha256": "6ff5b502e9b42cd441157f6d876a8b87bbc96dc9f476e5d151e03a6cf9db32c2"
+    },
+    {
+      "path": "readout/verify_complete_readout_determinant.py",
+      "sha256": "ca314d7d08e2d08a11a9e0f75873b63d08081e6fb5a7d0e8a0c2394926910a3b"
+    },
+    {
+      "path": "readout/complete_readout_determinant_checks.json",
+      "sha256": "e3a49c46db0ae11201b2eca019823bfb770ebbebb2812a4d6f8329504fdd326e"
+    },
+    {
+      "path": "readout/source_registry.json",
+      "sha256": "b1edb788f93f159692cce0ff3f475ae86ee484599443228d1ce97dda182e53fe"
+    }
+  ],
+  "independent_analytic_checks": [
+    "The original ordered odd-odd trace and full coherent adjoint give -(-C gamma0)^T C=gamma0 and -(-C gamma0)^T C gamma0=I, with all four output rows retained.",
+    "Pairing TT_chi T with (T^2 T_chi-T_chi T^2)/2 reproduces exactly the original centered time difference, including both neighboring thermal words.",
+    "The complete squared centered mark equals N^3 Z_N times [c2(t-2)+c2(t+2)-2c2(t)]/4.",
+    "The mixed Gram determinant of probe and gamma0 probe against gamma0 centered-current and the full remainder gives exactly (N^3 Z_N)^2[(partial c1) tau1_Phi-(partial c2) tau2_Phi].",
+    "The first Gram determinant is (N^3 Z_N)^2(c2^2-c1^2). The second retains its nonnegative off-diagonal modulus subtraction; dropping that subtraction gives precisely equation(6).",
+    "For the original determinant error, the full probe combination c1 probe-c2 gamma0 probe has squared norm N^3 Z_N c2(c2^2-c1^2), proving equation(8) with the same normalization.",
+    "Each scalar product is a complete already-integrated physical amplitude. Products remain products of independent integrated amplitudes.",
+    "The inherited strict physical faithfulness gives c2>|c1|, so the new coefficient sqrt(1-(c1/c2)^2) is in (0,1], strictly below the earlier coefficient2.",
+    "Every source and transfer may be conjugated by the same polar unitary, with all inner products unchanged; no separate change of a bare multiplier is inferred.",
+    "The proof requires the complete actual remainder norm and leading integrated comparison as further inputs; it asserts neither an endpoint sign nor the original small residual."
+  ],
+  "replay_command": "python3 -I -B /workspace/scratch/453a03029434/tuning_completion_20261128/readout/verify_complete_readout_determinant.py",
+  "replay_exit_code": 0,
+  "scientific_groups_passed": 3,
+  "internal_assertions": 61,
+  "group_assertions": [
+    20,
+    30,
+    11
+  ],
+  "source_local_exact_blob_matches": 4,
+  "finite_check_scope": "Complete four-spinor dictionary, full sixteen-state auxiliary Fock identity calculation, exact mixed-Gram and determinant algebra. The fixture is not an original Wilson integral.",
+  "contribution_disclosure": "Reviewer did not author the new readout proof or checker. Earlier review of the imported centered-source synthesis is prior checking, not authorship of the present result. Reviewer-authored source-energy interpolations are separate and not self-certified here.",
+  "new_score_credit": "0",
+  "score_unchanged": "2021/50 = 40.42"
+}

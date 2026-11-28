@@ -1,0 +1,36 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/integrated_tuning",
+  "command": "python3 -B verify_complete_current_short_time_bound.py --check",
+  "declared_grouped_checks": 5,
+  "exact_assertions": 389,
+  "files": {
+    "README.md": {
+      "bytes": 1757,
+      "sha256": "a7328a9f671d60832eacd7db188bfd068a6b108a194c7a0f0e211dac7420c4fb"
+    },
+    "complete_current_short_time_bound_checks.json": {
+      "bytes": 3872,
+      "sha256": "51c3da2762b102796f931603af852fd3e3828439374eb952b7aae1b95d804631"
+    },
+    "complete_current_short_time_lower_bound.md": {
+      "bytes": 17496,
+      "sha256": "31c10f08c89bc44994d7b432a8258701414461ebb832a3abc5acd49afec59153"
+    },
+    "source_registry.json": {
+      "bytes": 4329,
+      "sha256": "06d85169b915e33954a0f11289683d505997db350579242ff62228f7b64220bb"
+    },
+    "verify_complete_current_short_time_bound.py": {
+      "bytes": 16165,
+      "sha256": "ae21d2a043792098d33336b0c7ee2021262f190757fedd0184cb0e37153ff848"
+    }
+  },
+  "initial_check_correction": "An initial assertion incorrectly demanded four nonzero rows of the auxiliary filled-state vector. The final check correctly retains all four rows and verifies its two natural zero rows. No source or proof formula was changed by that correction.",
+  "runtime": {
+    "python": "3.12.14",
+    "sympy": "1.14.0"
+  },
+  "scientific_input_head": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "scope": "Actual full physical short-time source norm and inverse-energy supplier. No integrated original numerator sign, electric mixed-current admissibility or tuned mass; no score change.",
+  "status": "author calculation passed; independent analytic reviews reported positive, with frozen-byte replay receipts pending"
+}

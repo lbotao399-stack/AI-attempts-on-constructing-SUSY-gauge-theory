@@ -1,0 +1,74 @@
+{
+  "task": "cliff40-15",
+  "milestone": "B08.3",
+  "route": "wilson_majorana",
+  "human_operator": "Li Botao",
+  "actual_ai": "ChatGPT, GPT-6 Astra Pro",
+  "author_agent": "/root/ward_mass",
+  "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "source_records": [
+    {
+      "file": "sources/weighted_wilson_source_transport.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/weighted_wilson_source_transport.md",
+      "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+      "git_blob_sha1": "66532be1a93014eeb3805b2d0c54c19e3c024e89",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a539cdbd386742764ec36ba1e963eb8bededdca7/n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/weighted_wilson_source_transport.md",
+      "sha256": "431675e366fa36bee3a6ba0686e9388f0a81b6299e4a97d336c18e9901c5996d",
+      "bytes": 26700
+    },
+    {
+      "file": "sources/polynomial_full_current_response.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_running_domain/response/polynomial_full_current_response.md",
+      "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+      "git_blob_sha1": "30eacc3a0a63b289689f6081e673376358205ea8",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a539cdbd386742764ec36ba1e963eb8bededdca7/n1/research/cliff40_20261126/15/b08_running_domain/response/polynomial_full_current_response.md",
+      "sha256": "acd1864c37695048a1fb5bde78cb8810b98f31a8a1c46aa3d080da81a05feb60",
+      "bytes": 25730
+    },
+    {
+      "file": "sources/concurrent_complete_fermion_connection_bound.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/connection/concurrent_complete_fermion_connection_bound.md",
+      "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+      "git_blob_sha1": "b7e7c968cc452a532f16d1cd9d17a63f1cb0ea88",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a539cdbd386742764ec36ba1e963eb8bededdca7/n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/connection/concurrent_complete_fermion_connection_bound.md",
+      "sha256": "39f5faca227c016530072a1ab02f39784387b5583a7352d0b9e4d7e3cd695a46",
+      "bytes": 16391
+    },
+    {
+      "file": "sources/physical_current_discrete_wronskian.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/physical_current_discrete_wronskian.md",
+      "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+      "git_blob_sha1": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a539cdbd386742764ec36ba1e963eb8bededdca7/n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/physical_current_discrete_wronskian.md",
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528",
+      "bytes": 17900
+    },
+    {
+      "file": "sources/thermal_response.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/thermal_response.md",
+      "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+      "git_blob_sha1": "23fdfe029212e1ea07a638a82aeb67a2a63dc7e4",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a539cdbd386742764ec36ba1e963eb8bededdca7/n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/thermal_response.md",
+      "sha256": "698530ada155de378f8d253223a01626a196038f6cdda30c37fde86f7c2e4e31",
+      "bytes": 8683
+    },
+    {
+      "file": "sources/source_transfer_theorem.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/source_transfer_theorem.md",
+      "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+      "git_blob_sha1": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a539cdbd386742764ec36ba1e963eb8bededdca7/n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/source_transfer_theorem.md",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+      "bytes": 23939
+    },
+    {
+      "file": "sources/concurrent_complete_temporal_clover_commutator.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/concurrent_complete_temporal_clover_commutator.md",
+      "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+      "git_blob_sha1": "09eee1a790650358b7e953f08e343f08bb44705a",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a539cdbd386742764ec36ba1e963eb8bededdca7/n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/concurrent_complete_temporal_clover_commutator.md",
+      "sha256": "4b61ddcd7a98ea43388e5ecac9d01a8d222108b1f224cfbb23d4297bdfc45fb9",
+      "bytes": 18900
+    }
+  ]
+}

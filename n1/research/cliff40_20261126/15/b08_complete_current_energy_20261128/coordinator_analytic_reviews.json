@@ -1,0 +1,51 @@
+{
+  "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root",
+  "review_type": "Distinct internal AI analytic review; no external human referee or formal proof-system verification",
+  "results": [
+    {
+      "file": "acceptance/complete_short_time_source_energy.md",
+      "sha256": "71b5a5e8302a9321e1f2b7985136ce4ad0d7e6d69ce9651cf6d463cea5968706",
+      "author": "/root/acceptance_audit",
+      "contribution_boundary": "Root proposed the goal of a short-time supplier. The reviewed 7/4 interpolation, two-arc coherent-adjoint argument and written proof were supplied by the named author. The jointly authored later unpadded corollary is separately reviewed by /root/ward_mass.",
+      "decision": "Accept the exact full-current 7/4 bridge with its explicit quantitative supplier boundary.",
+      "independent_checks": [
+        "Exchange of the two complete Hilbert-Schmidt arcs preserves the norm by the full coherent-adjoint unitary; their cross inner product is exactly the equal-arc source norm.",
+        "Scalar convexity on the complete commuting left/right transfer multiplications gives power (N-8)/2, with no eigenstate or representation removal.",
+        "The exponential moment removes exactly t-4 from both arcs, leaving exponent N-2t, which is nonnegative.",
+        "Every logarithmic moment is finite from positive transfer powers and bounded complete source marks.",
+        "(N-8)/(2(t-4)) <=7/4 is exactly N>=36 at t=N/3; the complete kinematic scalar cancels exactly in the physical quotient."
+      ]
+    },
+    {
+      "file": "integrated/complete_current_short_time_lower_bound.md",
+      "sha256": "31c10f08c89bc44994d7b432a8258701414461ebb832a3abc5acd49afec59153",
+      "author": "/root/integrated_tuning",
+      "contribution_boundary": "Root suggested the short-time norm target, reviewed the draft and supplied the later unpadding assembly. The author supplied the filled-state coefficient calculation, the exact weighted magnetic-electric cancellation, both explicit test-vector constructions and the quantitative bounds. A second distinct whole-proof review by /root/acceptance_audit is recorded separately.",
+      "decision": "Accept the stated original physical source lower and upper bounds, both inverse forms and their source-energy consequences.",
+      "independent_checks": [
+        "The canonical density has filled-filled coefficient one: both pairing factors and the complete complementary-minor factor are retained.",
+        "The coherent filled/one-hole creation coefficient is one and the annihilation coefficient zero; this is an auxiliary vector calculation, not a definition by a restricted state space.",
+        "The full-spinor magnetic-electric coefficient is -2 times the spatial epsilon tensor; the weighted cross term becomes D_l[v(Kv^(1/2))^2] times F_ik.",
+        "Haar integration by parts leaves D_l F_ik, which is exactly zero for the surviving distinct directions by the actual four-leaf link support.",
+        "The first Cauchy inequality bounds sum <b,Kb> using the complete magnetic test in the proven K^(-1/2) domain; the second uses the entire physical current and both complete test-vector norms.",
+        "The all-link ball constants give exponent 13.5 N^3+1 <=15N^3 and the exact lower e^(-340N^3) beta^(-15N^3) for the positive overlap.",
+        "The resulting fourth power and full vector-norm losses fit e^(-2000N^3) beta^(-64N^3).",
+        "The transfer inverse form follows from polar factorization T^(-1/2) M_g K = unitary K^(1/2), so the Hilbert-Schmidt extension is justified before the inverse is used.",
+        "The derivative of the complete Wilson kernel cancels the explicit beta inverse; full Fock trace dimension and all four source rows fit the e^(200N^3) upper bound.",
+        "The retained kinematic norm gives exactly 40+200+2000=2240 and 64 log(beta) in each unweighted source-side log-energy estimate."
+      ],
+      "replay": {
+        "command": "python -B integrated/verify_complete_current_short_time_bound.py --check",
+        "actual_result": "passed",
+        "groups": 5,
+        "assertions": 389,
+        "checker_sha256": "ae21d2a043792098d33336b0c7ee2021262f190757fedd0184cb0e37153ff848",
+        "certificate_sha256": "51c3da2762b102796f931603af852fd3e3828439374eb952b7aae1b95d804631",
+        "scope": "Coordinator replay; not an additional primary-check count."
+      }
+    }
+  ],
+  "acceptance_scope": "These theorems are actual current-relative suppliers. They do not by themselves prove the full mixed-source Ward comparison, original integrated endpoint signs or admissible tuned masses. No score increment."
+}

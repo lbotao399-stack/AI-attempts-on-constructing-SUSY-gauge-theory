@@ -1,0 +1,54 @@
+{
+  "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "local_source_root": "/workspace/scratch/a15222d884fb/audit40p50_current",
+  "commands": [
+    "python -I -B coordination/manage.py check",
+    "python -I -B n1/milestones/manage.py check",
+    "python -I -B -m unittest discover -s coordination -p 'test_*.py'",
+    "python -I -B -m unittest discover -s n1/milestones -p 'test_tuning_refinement_scoring.py'"
+  ],
+  "results": [
+    {
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "702b0b",
+        "wall_time_seconds": 0.000039689,
+        "exit_code": 0,
+        "original_token_count": 29,
+        "output": "Coordination check passed: 19 tasks, 22 PR snapshots, pinned assessment intact. No scientific proof certification.\n"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "d82159",
+        "wall_time_seconds": 0.018385467,
+        "exit_code": 0,
+        "original_token_count": 86,
+        "output": "{\"valid\": true, \"milestones\": 75, \"total_points\": 100, \"route_scores\": {\"native_original\": 25, \"native_corners\": 26, \"wilson_majorana\": 40.42}, \"main_only_route_scores\": {\"native_original\": 20, \"native_corners\": 21, \"wilson_majorana\": 0}, \"headline\": 40.42, \"cross_route_coverage\": 40.42, \"atomic_gates\": 85, \"assessment_state\": \"reviewed\"}\n"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "3eb27b",
+        "wall_time_seconds": 0.016324198,
+        "exit_code": 0,
+        "original_token_count": 30,
+        "output": "..................\n----------------------------------------------------------------------\nRan 18 tests in 0.026s\n\nOK\n"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "f38ca2",
+        "wall_time_seconds": 0.685024839,
+        "exit_code": 0,
+        "original_token_count": 27,
+        "output": ".......\n----------------------------------------------------------------------\nRan 7 tests in 0.685s\n\nOK\n"
+      }
+    }
+  ],
+  "source_blob_matches": 42,
+  "scope": "Partial source mirror for repository accounting and provenance only; every included file matches the actual immutable input tree."
+}

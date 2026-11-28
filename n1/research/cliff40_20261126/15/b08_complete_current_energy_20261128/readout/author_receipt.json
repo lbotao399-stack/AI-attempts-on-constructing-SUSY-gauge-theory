@@ -1,0 +1,29 @@
+{
+  "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "human_operator": "Li Botao",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root",
+  "proof": {
+    "file": "complete_readout_determinant_bound.md",
+    "sha256": "6ff5b502e9b42cd441157f6d876a8b87bbc96dc9f476e5d151e03a6cf9db32c2"
+  },
+  "checker": {
+    "file": "verify_complete_readout_determinant.py",
+    "sha256": "ca314d7d08e2d08a11a9e0f75873b63d08081e6fb5a7d0e8a0c2394926910a3b",
+    "command": "python -I -B readout/verify_complete_readout_determinant.py",
+    "groups_passed": 3,
+    "assertions_passed": 61,
+    "group_assertions": [
+      20,
+      30,
+      11
+    ],
+    "scope": "Full four-spinor identities and complete sixteen-state auxiliary Fock algebra; not a Wilson physical integral."
+  },
+  "certificate": {
+    "file": "complete_readout_determinant_checks.json",
+    "sha256": "e3a49c46db0ae11201b2eca019823bfb770ebbebb2812a4d6f8329504fdd326e"
+  },
+  "development_record": "The initial arithmetic run passed all 61 assertions, but its group metadata omitted 16 canonical anticommutation assertions. The second-group accounting was corrected, a sum guard was added, and the entire checker was rerun successfully. No mathematical assertion failed.",
+  "distinct_review": "../acceptance/readout_independent_review.json",
+  "score_credit": "0"
+}

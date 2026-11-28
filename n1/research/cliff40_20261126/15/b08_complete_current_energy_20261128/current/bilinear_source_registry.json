@@ -1,0 +1,43 @@
+{
+  "date_utc": "2026-11-28",
+  "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "scope": "new additive adjoint bilinear and centered Wilson score calculation",
+  "inherited_source_registry_sha256": "57ef6ff2821467352391e42159fda7a1c862a4e1f477e3d79914d31efeef99cd",
+  "records": [
+    {
+      "file": "additive_sources/complete_current_short_time_lower_bound.md",
+      "source_path": "integrated/complete_current_short_time_lower_bound.md",
+      "sha256": "31c10f08c89bc44994d7b432a8258701414461ebb832a3abc5acd49afec59153",
+      "bytes": 17496,
+      "author": "/root/integrated_tuning",
+      "status": "new source theorem in same continuation; source has its own immutable upstream pins",
+      "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7"
+    },
+    {
+      "file": "additive_sources/complete_unpadded_source_energy.md",
+      "source_path": "acceptance/complete_unpadded_source_energy.md",
+      "sha256": "246147a5bea717fa886a45459ff773294f9f99149630527218ff694c3575ed34",
+      "bytes": 5823,
+      "author": "/root and /root/acceptance_audit",
+      "status": "new source theorem in same continuation; source has its own immutable upstream pins",
+      "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7"
+    },
+    {
+      "file": "additive_sources/local_haar_current_transport.md",
+      "source_path": "current/local_haar_current_transport.md",
+      "sha256": "50105e8004662e81ce08fc589672b4caa4a6a631265adea99ba327c8f105c490",
+      "bytes": 18285,
+      "author": "/root/ward_mass; root strategy contributions stated in proof",
+      "status": "new source theorem in same continuation; source has its own immutable upstream pins",
+      "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7"
+    },
+    {
+      "file": "additive_sources/complete_color_traced_remainder.md",
+      "source_path": "/workspace/scratch/453a03029434/tuning_physical_20261128/ward_mass/complete_color_traced_remainder.md",
+      "sha256": "098d1a56b5ac393ca8fc06cbd39f0f4470455bb6b12938e21447f2d66dc606e4",
+      "bytes": 8183,
+      "author": "/root/ward_mass",
+      "status": "frozen previously reviewed source; not reauthored here"
+    }
+  ]
+}

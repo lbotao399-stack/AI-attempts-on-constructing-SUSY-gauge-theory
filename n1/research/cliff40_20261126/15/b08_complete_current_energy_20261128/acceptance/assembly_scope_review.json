@@ -1,0 +1,58 @@
+{
+  "date_utc": "2026-11-28",
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/acceptance_audit",
+  "assembly_author": "ChatGPT, GPT-6 Astra Pro, /root",
+  "review_type": "Independent check of complete theorem composition and acceptance scope, with contribution exclusions below",
+  "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "decision": "Accept the unconditional original-current transport limit and its stated uniformity. Confirm the separately reviewed curvature normalization at its positive source cut.",
+  "files": [
+    {
+      "path": "complete_current_transport_limit.md",
+      "sha256": "1a64d3f45b5a6dc43dcd849d8a3cbaca5693a6b6fa06dab8f3b9bf47097bf289"
+    },
+    {
+      "path": "integrated/complete_current_short_time_lower_bound.md",
+      "sha256": "31c10f08c89bc44994d7b432a8258701414461ebb832a3abc5acd49afec59153"
+    },
+    {
+      "path": "acceptance/complete_unpadded_source_energy.md",
+      "sha256": "246147a5bea717fa886a45459ff773294f9f99149630527218ff694c3575ed34"
+    },
+    {
+      "path": "current/unpadded_source_energy_independent_review.json",
+      "sha256": "817652c2b05ffcc8303749fd658b81b030800f2f27a39a911462d8841c1c7f76"
+    },
+    {
+      "path": "current/local_haar_current_transport.md",
+      "sha256": "50105e8004662e81ce08fc589672b4caa4a6a631265adea99ba327c8f105c490"
+    },
+    {
+      "path": "acceptance/complete_current_curvature_bound.md",
+      "sha256": "fd2e911fe5148d70285d83f9d536cb1718bcebe2787b9ff4998c6a7411149fe4"
+    },
+    {
+      "path": "current/curvature_independent_review.json",
+      "sha256": "72d0cdbf313a0273d4fc98f0f4fe6a53e008868cf7782ad22a7de7f5f8febed9"
+    }
+  ],
+  "composition_checks": [
+    "The complete short-time ratio is bounded by exp(2240 N^3) beta^(64 N^3), using the retained full kinematic norm and original physical inverse-form norms.",
+    "The distinct-reviewed unpadded interpolation bounds the sum of both original long-time transfer-energy moments by(16/5)N^3(2240+64log beta).",
+    "The kinetic polar unitary transforms every current and transfer consistently. The frozen Haar estimate applies to those same entire columns.",
+    "Exact spatial translation/cubic invariance supplies1/(3N^3), with no removal of a spinor row or charged output. The assembly constants and all four complete fundamental half-conjugation choices are correct.",
+    "The fixed-K0 substitution has beta=4logN/K0, the residual term K0^2/[4(logN)^2], and a mass-uniform bound on the full original cap. It tends to zero for every fixed allowed positive K0 once beta>=1.",
+    "For the curvature consequence, the source cut is potential-centered while the full-filled constant-vector Rayleigh quotient is kinetic-centered; only their full kinematic norms are equated by the polar unitary.",
+    "The curvature numerator is the positive source-cut expectation, with denominator N^3 Z_N c2; the fundamental matrix tensor adds exactly2. The full clover norm uses all four leaves and the same denominator.",
+    "The source-energy density does not bound the centered transfer-energy difference factor or a different current column automatically. The complete ordered remainder and leading endpoint shape remain unresolved."
+  ],
+  "authorship_boundary": "The reviewer jointly authored the imported unpadded interpolation and curvature derivation. Their mathematics is independently reviewed by ward_mass, whose exact receipts are pinned here. This assembly receipt checks composition and scope; it does not count as independent self-review of those authored results.",
+  "excluded_claims": [
+    "No full ordered mixed-source Ward remainder bound.",
+    "No original integrated lower/upper numerator signs.",
+    "No exclusion of actual common numerator/determinant zeros at a chosen mass.",
+    "No actual mass sequence or scaled residual limit.",
+    "No new score credit."
+  ],
+  "score_unchanged": "2021/50 = 40.42"
+}

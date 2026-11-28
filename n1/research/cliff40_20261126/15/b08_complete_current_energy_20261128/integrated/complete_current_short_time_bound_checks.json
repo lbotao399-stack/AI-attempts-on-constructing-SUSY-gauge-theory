@@ -1,0 +1,73 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/integrated_tuning",
+  "declared_grouped_checks": 5,
+  "exact_assertions": 389,
+  "groups": [
+    {
+      "exact_assertions": 155,
+      "group": "complete_64_state_coherent_density",
+      "scope": "Auxiliary complete 64-state CAR density; all six modes and every pairing term."
+    },
+    {
+      "exact_assertions": 181,
+      "group": "complete_spinor_and_fermion_contractions",
+      "scope": "All four original spinor outputs, all colors, all magnetic planes and electric directions; no spinor truncation."
+    },
+    {
+      "exact_assertions": 15,
+      "group": "original_clover_support_and_weighted_cancellation",
+      "scope": "Every original spatial clover path and exact direction-support cancellation; rational field is only a local algebra witness."
+    },
+    {
+      "exact_assertions": 25,
+      "group": "exact_all_link_ball_and_norm_constants",
+      "scope": "All ball radii, powers, source sums and conservative constants checked over the rational numbers."
+    },
+    {
+      "exact_assertions": 13,
+      "group": "immutable_portable_source_pins",
+      "scope": "Six complete source files fetched at the immutable GitHub input commit and checked against the fixed registry; no external workspace path is required."
+    }
+  ],
+  "scientific_input_head": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "scope": "Exact algebra and constant checks for a general analytic full-source theorem. The 64-state density is explicitly auxiliary. No full N=36 gauge integral, numerator sign, or tuned mass is computed.",
+  "source_pins": {
+    "canonical_density": {
+      "git_blob_sha1": "23fdfe029212e1ea07a638a82aeb67a2a63dc7e4",
+      "path": "sources/thermal_response.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/thermal_response.md",
+      "sha256": "698530ada155de378f8d253223a01626a196038f6cdda30c37fde86f7c2e4e31"
+    },
+    "coherent_source_theorem": {
+      "git_blob_sha1": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "path": "sources/source_transfer_theorem.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/source_transfer_theorem.md",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    "full_physical_chi_faithfulness": {
+      "git_blob_sha1": "ee95a1b141c71ea87b3517a13e53c56088ebb60c",
+      "path": "sources/full_physical_chi_faithfulness.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_running_domain/signal/full_physical_chi_faithfulness.md",
+      "sha256": "e3b314c69a94f438107aa726cf397376010fc1cad520c7f49825f6e467a03c17"
+    },
+    "original_clifford_frame_verifier": {
+      "git_blob_sha1": "b369c2364327d5f9b1690c237849fe8b4ab53cc7",
+      "path": "sources/verify_strict_physical_wronskian.py",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/shape/verify_strict_physical_wronskian.py",
+      "sha256": "5456e94597eca496a81c570e7c7b34ead32baee2cf5b142d0d89f7a4a316ba3e"
+    },
+    "original_current": {
+      "git_blob_sha1": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "path": "sources/current_and_ward.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_running_domain/signal/sources/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    "weighted_wilson_transport": {
+      "git_blob_sha1": "66532be1a93014eeb3805b2d0c54c19e3c024e89",
+      "path": "sources/weighted_wilson_source_transport.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/weighted_wilson_source_transport.md",
+      "sha256": "431675e366fa36bee3a6ba0686e9388f0a81b6299e4a97d336c18e9901c5996d"
+    }
+  },
+  "status": "passed"
+}

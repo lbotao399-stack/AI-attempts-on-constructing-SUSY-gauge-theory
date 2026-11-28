@@ -1,0 +1,95 @@
+{
+  "status": "passed",
+  "date_utc": "2026-11-28",
+  "human_operator": "Li Botao",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/ward_mass",
+  "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "groups_passed": 5,
+  "internal_assertions": 1371,
+  "groups": [
+    {
+      "name": "separate_authorship_and_immutable_source_pins",
+      "assertions": 23,
+      "details": {
+        "additive_sources": 4,
+        "original_sources": 7
+      }
+    },
+    {
+      "name": "exact_actual_current_constants",
+      "assertions": 14,
+      "details": {
+        "local_log_constant": 2414,
+        "local_log_coefficient": "2093/30",
+        "centered_score_constant": 9657,
+        "centered_score_log_coefficient": "4186/15"
+      }
+    },
+    {
+      "name": "all_complete_adjoint_branches_and_energy_transport",
+      "assertions": 1055,
+      "details": {
+        "label_values_checked": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "beta_values_checked": [
+          "1/8",
+          "1",
+          "4",
+          "13",
+          "144"
+        ],
+        "absolute_coefficient_interval_checks": 480,
+        "unitary_energy_interval_checks": 405,
+        "scope": "finite rigorous checks supplement the analytic proof for all n>=0 and beta>0"
+      }
+    },
+    {
+      "name": "complete_centered_wilson_score",
+      "assertions": 271,
+      "details": {
+        "score_interval_checks": 255,
+        "constant_mode_checks": 15,
+        "analytic_scope": "all original representations, no inverse physical transfer"
+      }
+    },
+    {
+      "name": "full_ordered_source_centering_and_running_limits",
+      "assertions": 8,
+      "details": {
+        "all_noncommuting_middle_source_factors_retained": true,
+        "unclosed_forms": [
+          "electric-current/full-current comparison",
+          "complete differentiated-density and cubic columns",
+          "complete ordered polar transformation in the electric remainder"
+        ]
+      }
+    }
+  ],
+  "proof_sha256": "9f023ec3fdf721876e3634f00f7443f1390bb7ff453d1df3f03530e75fce6b81",
+  "checker_sha256": "6a7833ccc55b0808097f391c57d31ba27b594cf6bb767ca937add2dec5b9c387",
+  "additive_registry_sha256": "3ddaa8e1e82b5d8b0eab07d8d3d056aa76a7a4960de5c4468bbe431750a7e8f3",
+  "excluded_claims": [
+    "No squared adjoint-error bound is inferred from the absolute-form estimate.",
+    "A clover-multiplied source keeps the original denominator; no bound is claimed after renormalizing by its possibly smaller norm.",
+    "Bare kinetic multiplier bounds cannot be inserted unchanged into a potential-centered source.",
+    "No full ordered Ward remainder, original integrated numerator sign, or admissible mass is proved.",
+    "No original physical gauge integral is numerically evaluated, and no score is changed."
+  ]
+}

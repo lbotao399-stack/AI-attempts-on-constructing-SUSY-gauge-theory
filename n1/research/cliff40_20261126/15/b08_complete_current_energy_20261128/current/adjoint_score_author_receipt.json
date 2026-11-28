@@ -1,0 +1,77 @@
+{
+  "date_utc": "2026-11-28",
+  "task_id": "cliff40-15",
+  "milestone_id": "B08.3",
+  "regulator_route": "wilson_majorana",
+  "human_operator": "Li Botao",
+  "actual_ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "author_agent": "/root/ward_mass",
+  "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "bounded_scope": "Additive actual-current adjoint bilinear forms, complete centered Wilson score, and exact centering of the original full electric remainder; old frozen proof files preserved.",
+  "coordinator_contributions": [
+    "Proposed the adjoint absolute-form route instead of a squared-error claim.",
+    "Proposed centering the one-link Wilson kinetic score."
+  ],
+  "separately_authored_suppliers": {
+    "/root/integrated_tuning": "Quantitative actual complete current norm lower bound and full inverse-form upper bounds.",
+    "/root and /root/acceptance_audit": "Complete unpadded source-energy interpolation with exact factor16/5."
+  },
+  "new_author_results": [
+    "Uniform actual current-bearing one-link logarithmic kinetic moment <=2414+(2093/30)log(beta).",
+    "Unconditional original-current fundamental squared transport bound [12070+(2093/6)log(beta)]/beta+4/beta^2.",
+    "All-channel adjoint absolute form and absolute-adjoint form bounded by2sqrt(2h/beta)+4h/beta+6/beta, retaining all allowed n+2,n,n-2 branches and their full magnetic degeneracies.",
+    "Complete actual-current adjoint positive half-form <=2sqrt((2/beta)(2414+(2093/30)log(beta)))+(4/beta)(2414+(2093/30)log(beta))+6/beta.",
+    "Complete unitary fundamental and adjoint link energy transport; entire original clover multiplication retains the ORIGINAL current denominator.",
+    "Positive centered score <=(4h+1)/beta and actual current score form <=[9657+(4186/15)log(beta)]/beta.",
+    "All four original scalar-score cross terms combine exactly with the old electric term into\u2212[1/beta+partial_beta log(lambda_0)]T_chiE, with coefficient modulus<=1/beta.",
+    "The complete noncommutative score/source product identity retains the differentiated source commutator and every remaining full-color term."
+  ],
+  "uniform_domain": "3 divides N, N>=36, beta>=1, |m|<=1/2592; all original modes, spinor rows, coherent orders and thermal images.",
+  "running_conclusion": "The displayed complete-current fundamental, adjoint absolute-form and score bounds tend to zero on every fixed positive K0 family beta_N=4log(N)/K0 once beta_N>=1.",
+  "first_remaining_original_estimate": "A quantitative comparison or signed cancellation for the complete electric and differentiated-density/cubic source columns relative to chi=chiE+chiB, in the actual ordered thermal word.",
+  "preserved_failed_route_boundary": [
+    "The full CAR identity retains annihilation order (F^(-1/2)cF^(1/2))(F^(-1/2)(DF)F^(-1/2)) and reversed creation order (F^(-1/2)(DF)F^(-1/2))(F^(1/2)c^dagger F^(-1/2)); the original full Majorana assembly is unchanged.",
+    "Gauge covariance supplies the SUM of outgoing-minus-incoming derivatives: sum_i(L_(x,i)^j-R_(x-e_i,i)^j)F=[c^dagger(x)ad(T_j)c(x),F]. The actual electric derivative is the separate outgoing-plus-incoming derivative L_(x,i)^j+R_(x-e_i,i)^j, with its original gamma_i coefficient.",
+    "The full square-root connection is minus tanh of one quarter of the log-F commutator operator acting on the complete relative density derivative. Its kernel includes all operators commuting with F; the connection bound therefore cannot be reversed to control that unmatched derivative.",
+    "This is an exact inference boundary, not a proof that the required original integrated cancellation is false. No separate flat-holonomy fixture or extra finite verification count is added."
+  ],
+  "verification": {
+    "command": "python3 -B verify_complete_adjoint_bilinear_and_score.py --check",
+    "groups_passed": 5,
+    "internal_assertions": 1371,
+    "status": "passed",
+    "type": "Exact algebra and rigorous Arb intervals, supplementing all-label analytic proofs."
+  },
+  "independent_review": {
+    "file": "acceptance/adjoint_score_independent_review.json",
+    "sha256": "aa6edc0daccdceec0234cc65b76456f027683225b764a1c370079976b45d63f6"
+  },
+  "artifacts": {
+    "complete_adjoint_bilinear_and_score.md": {
+      "sha256": "9f023ec3fdf721876e3634f00f7443f1390bb7ff453d1df3f03530e75fce6b81",
+      "bytes": 21607
+    },
+    "verify_complete_adjoint_bilinear_and_score.py": {
+      "sha256": "6a7833ccc55b0808097f391c57d31ba27b594cf6bb767ca937add2dec5b9c387",
+      "bytes": 11680
+    },
+    "complete_adjoint_bilinear_and_score_certificate.json": {
+      "sha256": "09d4d541b88105c43765dbef1ef9c23eb65fb98f302a04ecbb2d44f06546e3fa",
+      "bytes": 2990
+    },
+    "bilinear_source_registry.json": {
+      "sha256": "3ddaa8e1e82b5d8b0eab07d8d3d056aa76a7a4960de5c4468bbe431750a7e8f3",
+      "bytes": 2180
+    }
+  },
+  "scope_exclusions": [
+    "No squared-adjoint error theorem is inferred.",
+    "No normalization by the potentially smaller clover-multiplied current is used.",
+    "Kinetic coefficients are not inserted unchanged into the potential-centered electric remainder.",
+    "No complete Ward defect bound, integrated endpoint sign, admissible tuned mass or original scaled residual is claimed.",
+    "No physical N=36 gauge integral was evaluated.",
+    "No formal-proof-assistant or external-human-review claim."
+  ],
+  "scientific_score_changed": false,
+  "accepted_score": "2021/50=40.42"
+}

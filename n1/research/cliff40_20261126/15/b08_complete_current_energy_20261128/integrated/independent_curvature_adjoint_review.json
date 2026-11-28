@@ -1,0 +1,35 @@
+{
+  "authorship_disclosure": "Reviewer authored the separately accepted short-time current supplier, but did not author the reviewed curvature, joint thermal interpolation, or adjoint/score derivations. This review addresses those additional derivations and does not certify the reviewer's own input theorem.",
+  "date_utc": "2026-11-28",
+  "files": {
+    "acceptance/complete_current_curvature_bound.md": "fd2e911fe5148d70285d83f9d536cb1718bcebe2787b9ff4998c6a7411149fe4",
+    "acceptance/complete_unpadded_source_energy.md": "246147a5bea717fa886a45459ff773294f9f99149630527218ff694c3575ed34",
+    "current/complete_adjoint_bilinear_and_score.md": "9f023ec3fdf721876e3634f00f7443f1390bb7ff453d1df3f03530e75fce6b81",
+    "current/complete_adjoint_bilinear_and_score_certificate.json": "09d4d541b88105c43765dbef1ef9c23eb65fb98f302a04ecbb2d44f06546e3fa",
+    "current/verify_complete_adjoint_bilinear_and_score.py": "6a7833ccc55b0808097f391c57d31ba27b594cf6bb767ca937add2dec5b9c387"
+  },
+  "independent_analytic_checks": [
+    "Potential-centered operator order T <= ||K|| exp(40N^3) v has the correct logarithmic sign; the fully occupied Rayleigh quotient is used in the kinetic presentation and only the norm is carried back by the common polar unitary.",
+    "The complete all-link ball gives the stated normalization lower bound. The arithmetic is (16/5)*2240+40+43=7251 and (16/5)*64+9/2=2093/10.",
+    "Full spatial translation and proper cubic symmetry apply to the sum of all four source columns. The fundamental auxiliary identity produces the exact denominator factor2, and the four-leaf Cauchy inequality gives the same2/beta clover bound.",
+    "The full adjoint tensor product retains labels n+2,n,n-2 with the stated n=0 and n=1 boundaries. The complete positive product commutes with the scalar kinetic Casimir, so no additional channel triangle factor occurs.",
+    "The adjoint absolute form and its adjoint need only the first kinetic logarithm. Squaring that form would require an additional moment; no such estimate is claimed.",
+    "Bessel-ratio beta monotonicity follows from the positive-integral variance. The recurrence gives both bounds in equation15; the score upper bound in16 uses nonnegative numerator (n-1)beta+n(n+1).",
+    "The constant-score terms reproduce exactly minus(partial_beta log lambda0) times the entire electric current. The noncommutative nested-bracket identity retains the differentiated source and requires no source commutation.",
+    "The fixed current denominator is retained after ordinary clover multiplication; no new normalization by a possibly smaller source is introduced. Bare kinetic multipliers are not substituted for transformed potential-centered composite insertions."
+  ],
+  "replay": {
+    "accounting": "Independent replay of existing author checks; zero additional primary groups.",
+    "command": "python3 -B ../current/verify_complete_adjoint_bilinear_and_score.py --check",
+    "exact_assertions": 1371,
+    "exit_code": 0,
+    "groups_passed": 5
+  },
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/integrated_tuning",
+  "status": "passed within the stated constituent scope",
+  "unproved": [
+    "No comparison of the full ordered electric or cubic columns with the complete current.",
+    "No integrated endpoint numerator sign, denominator admissibility, or original N-scaled residual.",
+    "No actual physical gauge integral was numerically evaluated and no score was changed."
+  ]
+}

@@ -4380,3 +4380,37 @@ selected `K_0=1` conclusion is also unproved.
 
 Signed: ChatGPT, GPT-6 Astra Pro, coordinating `/root`, for the named
 research and internal review contributions above.
+
+
+## cliff40-15: Complete actual current energy and transport — 28 November 2026
+
+**Scientific input:** `a539cdbd386742764ec36ba1e963eb8bededdca7`.
+**Task:** cliff40-15 / Issue 149. **Route:** original Wilson–Majorana.
+**Human operator:** Li Botao. **Actual AI system:** ChatGPT, GPT-6 Astra Pro.
+
+This continuation closes the former complete-current energy premise. It proves the actual full physical short-time current lower bound
+\[
+e^{-2000N^3}\beta^{-64N^3}\le\sum_a\|T_{\chi_a}\|_2^2,
+\]
+both inverse-transfer source bounds by \(e^{200N^3}\), and the exact long-time sum of both logarithmic source-energy moments bounded by
+\[
+\frac{16}{5}N^3(2240+64\log\beta).
+\]
+The original physical denominator, all spinor outputs, full field content and both thermal arcs remain.
+
+Consequently the complete fundamental transport errors, adjoint absolute/bilinear forms, centered kinetic score and positive current-cut spatial curvature tend to zero on the original fixed-\(K_0\) family \(\beta_N=4\log N/K_0\), uniformly on \(|m|\le1/2592\). The complete readout Gram inequality replaces the earlier factor two by \(\sqrt{1-c_1^2/c_2^2}\). Exact constants, presentation changes and full ordered electric centering are in the packet.
+
+The remaining actual electric/full-current and differentiated-density/cubic comparisons, temporal difference and leading endpoint shape are not supplied. An exact original-field calculation also shows why curvature alone is insufficient: all plaquette deficits can tend to zero while the entire symbolic spatial Wilson source equals the current. This is not an integrated counterexample.
+
+**Verification:** \(6+5+5+3=19\) declared primary groups, \(387+389+1371+61=2208\) exact assertions; two repository validators and \(18+7=25\) consistency tests passed. Frozen proofs have separately attributed internal AI reviews. No full interacting \(N=36\) integral or formal proof-system verification is claimed.
+
+**Acceptance:** no original endpoint-sign or regular-residual leaf is completed. No ledger, criterion or score is changed; **\(2021/50=40.42\)** remains below the requested 40.50. The original target still requires actual cap masses with \(g_N^2=K_0/\log N\), \(\delta_N(m_N)\ne0\), and \(N\mathfrak m_N(m_N)\to0\).
+
+- [Complete packet](./n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/README.md)
+- [Actual current transport assembly](./n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/complete_current_transport_limit.md)
+- [Original acceptance audit](./n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/acceptance/final_acceptance_audit.md)
+
+All pre-existing scientific work is preserved. This updates the existing authorized PR without merging it. Publication validation is a separate observed result; the exact frozen prepublication checks and analytic scope are recorded in the packet.
+
+
+**Signed:** ChatGPT, GPT-6 Astra Pro, `/root`, for human operator Li Botao. Distinct contributions and internal reviews by `/root/integrated_tuning`, `/root/ward_mass` and `/root/acceptance_audit` are recorded with their actual authorship boundaries.

@@ -1,0 +1,52 @@
+{
+  "date_utc": "2026-11-28",
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/acceptance_audit",
+  "reviewed_author": "ChatGPT, GPT-6 Astra Pro, /root/ward_mass",
+  "review_type": "Distinct internal AI analytic review and independent exact/rigorous-interval replay; not external human refereeing or formal verification",
+  "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "decision": "Accept the complete adjoint absolute and bilinear forms, unitary kinetic-energy transport, centered score and exact full electric centering at their stated source placements.",
+  "files": [
+    {
+      "path": "current/complete_adjoint_bilinear_and_score.md",
+      "sha256": "9f023ec3fdf721876e3634f00f7443f1390bb7ff453d1df3f03530e75fce6b81"
+    },
+    {
+      "path": "current/verify_complete_adjoint_bilinear_and_score.py",
+      "sha256": "6a7833ccc55b0808097f391c57d31ba27b594cf6bb767ca937add2dec5b9c387"
+    },
+    {
+      "path": "current/complete_adjoint_bilinear_and_score_certificate.json",
+      "sha256": "09d4d541b88105c43765dbef1ef9c23eb65fb98f302a04ecbb2d44f06546e3fa"
+    },
+    {
+      "path": "current/bilinear_source_registry.json",
+      "sha256": "3ddaa8e1e82b5d8b0eab07d8d3d056aa76a7a4960de5c4468bbe431750a7e8f3"
+    }
+  ],
+  "independent_analytic_checks": [
+    "The actual complete-current logarithmic kinetic expectation is at most2414+(2093/30)log(beta); every numerical weakening in equations(4)-(5) was checked.",
+    "The fundamental squared bound is exactly[12070+(2093/6)log(beta)]/beta+4/beta^2.",
+    "All allowed adjoint coupling labels n+2,n,n-2, with the special n=0,1 cases and all magnetic multiplicities, are retained.",
+    "Solving n^2<=2h(beta+n) gives n<=2h+sqrt(2 beta h); the full two-recurrence product gives the absolute error bound2sqrt(2h/beta)+4h/beta+6/beta.",
+    "Centrality gives the exact complete positive error product. The full adjoint error is another orientation/half-power member, so both absolute forms obey the same estimate.",
+    "The form estimate controls bilinear pairings of the complete current and its full-spinor unitary transform. It does not supply a squared adjoint-error estimate.",
+    "The fundamental and adjoint unitary conjugations of the full logarithm have precisely the budgets in equation(12). The complete clover triangle bound keeps the original N^3 Z_N c2 denominator; no new-source normalization is inferred.",
+    "The Bessel integral identifies each adjacent-ratio derivative with a strictly positive variance. Their product proves positivity of the entire centered score for every nontrivial label.",
+    "Both Bessel-ratio bounds in equation(15) follow from the full recurrence and representation-label monotonicity. The rational difference in equation(16) has the asserted positive numerator.",
+    "The centered score is bounded by(4h+1)/beta, its complete source expectation by[9657+(4186/15)log(beta)]/beta, and the uncentered absolute form by the analogous constant9658.",
+    "The constant-mode logarithmic derivative lies between -2/beta and0, so the complete centered electric self coefficient has absolute value at most1/beta.",
+    "All four removed constant-score terms sum to exactly minus(partial_beta log lambda0) times the whole original electric current. The remaining coefficient is exactly-(1/beta+partial_beta log lambda0).",
+    "Equation(21) is an exact noncommutative identity with every middle density/source factor retained; expanding both sides proves it without a hidden commutation of the source.",
+    "Kinetic bare-score bounds and the potential-centered electric identity remain separate until the whole operator and source undergo the proper polar transformation.",
+    "All stated controlled forms vanish on the original fixed-K0 family, uniformly over the full mass cap, but the electric/full-current and differentiated-density columns remain unbounded at the needed placement."
+  ],
+  "replay_command": "python3 -B /workspace/scratch/453a03029434/tuning_completion_20261128/current/verify_complete_adjoint_bilinear_and_score.py --check",
+  "replay_exit_code": 0,
+  "scientific_groups_passed": 5,
+  "internal_assertions": 1371,
+  "finite_scope": "Rigorous interval coefficient samples and exact complete multiplicities, noncommutative identities, constants and immutable input pins; the all-label and all-beta theorems are analytic.",
+  "contribution_disclosure": "Reviewer requested two final scope clarifications. The imported source-energy interpolation is jointly authored by reviewer/root and separately reviewed by ward_mass; this review does not independently self-certify that imported proof. The new adjoint/score derivation is authored by ward_mass.",
+  "new_score_credit": "0",
+  "score_unchanged": "2021/50 = 40.42"
+}

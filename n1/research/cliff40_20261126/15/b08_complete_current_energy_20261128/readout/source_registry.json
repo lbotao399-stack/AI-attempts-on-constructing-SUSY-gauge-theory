@@ -1,0 +1,39 @@
+{
+  "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "input_tree": "b35ef6f10718326a06236506beaf14146032525e",
+  "source_files": [
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/physical_current_discrete_wronskian.md",
+      "bytes": 17900,
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528",
+      "git_blob": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+      "commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a539cdbd386742764ec36ba1e963eb8bededdca7/n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/physical_current_discrete_wronskian.md"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_signal_20261128/source_norm/actual_source_relative_boundary.md",
+      "bytes": 19138,
+      "sha256": "8b9cb8d3731edbb29b539fccea91ffad3ca5b0fdd1dad94ba0d7cd6262b4d551",
+      "git_blob": "581a54c6862332bd73c9f1849ca862529f1813e8",
+      "commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a539cdbd386742764ec36ba1e963eb8bededdca7/n1/research/cliff40_20261126/15/b08_actual_signal_20261128/source_norm/actual_source_relative_boundary.md"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/ward_mass/concurrent_actual_source_synthesis.md",
+      "bytes": 6317,
+      "sha256": "c41a8f9531354c1a01b8c95af430c4f507d3bec1e5b037e21832d1e3242845a5",
+      "git_blob": "bfdc4d895c03bf204d3942d4e62e5e389168e049",
+      "commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a539cdbd386742764ec36ba1e963eb8bededdca7/n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/ward_mass/concurrent_actual_source_synthesis.md"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_local_current_control_20261128/normalization/inputs/full_physical_chi_faithfulness.md",
+      "bytes": 16185,
+      "sha256": "e3b314c69a94f438107aa726cf397376010fc1cad520c7f49825f6e467a03c17",
+      "git_blob": "ee95a1b141c71ea87b3517a13e53c56088ebb60c",
+      "commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a539cdbd386742764ec36ba1e963eb8bededdca7/n1/research/cliff40_20261126/15/b08_local_current_control_20261128/normalization/inputs/full_physical_chi_faithfulness.md"
+    }
+  ],
+  "verification": "Every local source byte sequence matches the Git blob in the nontruncated actual immutable input tree."
+}

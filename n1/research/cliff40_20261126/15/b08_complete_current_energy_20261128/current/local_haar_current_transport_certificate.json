@@ -1,0 +1,81 @@
+{
+  "status": "passed",
+  "date_utc": "2026-11-28",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/ward_mass",
+  "human_operator": "Li Botao",
+  "input_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+  "groups_passed": 6,
+  "internal_assertions": 387,
+  "groups": [
+    {
+      "name": "immutable_input_sources",
+      "assertions": 21,
+      "details": {
+        "sources": 7,
+        "commit": "a539cdbd386742764ec36ba1e963eb8bededdca7"
+      }
+    },
+    {
+      "name": "complete_one_bond_density_derivative",
+      "assertions": 52,
+      "details": {
+        "canonical_one_particle_coordinates": 12,
+        "canonical_spin_positions": 2,
+        "adjoint_colors": 3,
+        "endpoints": 2,
+        "nonzero_singular_values": "eight copies of 1/2",
+        "full_fock_scope": "analytic complementary-subset and pairing trace-norm theorem; no Fock sector selected"
+      }
+    },
+    {
+      "name": "full_haar_cap_constant",
+      "assertions": 9,
+      "details": {
+        "exact_prefactor": "25/(54*pi*sqrt(e))",
+        "interval_points": 7,
+        "scope": "analytic cap proof covers every nonnegative staple amplitude"
+      }
+    },
+    {
+      "name": "complete_wilson_logarithmic_coefficient",
+      "assertions": 253,
+      "details": {
+        "coefficient": 5,
+        "residual": "4/beta^2",
+        "interval_coefficient_checks": 250,
+        "analytic_scope": "all labels n>=0, every beta>0; no representation cutoff asserted"
+      }
+    },
+    {
+      "name": "complete_spatial_and_spinor_covariance",
+      "assertions": 34,
+      "details": {
+        "spinor_rows": 4,
+        "periods": [
+          36,
+          39
+        ],
+        "physical_scope": "periodic spatial directions, original antiperiodic time; no spacetime-axis interchange"
+      }
+    },
+    {
+      "name": "actual_source_normalization_and_thermal_powers",
+      "assertions": 18,
+      "details": {
+        "ordinary_steps": "N",
+        "one_step_removed_numerator_steps": "N-1",
+        "kinematic_norm": "retained explicitly and never identified with physical top eigenvalue"
+      }
+    }
+  ],
+  "proof_sha256": "50105e8004662e81ce08fc589672b4caa4a6a631265adea99ba327c8f105c490",
+  "checker_sha256": "bbbbbbf81b6ed8fda597da8729db1b84b4aa77838ac22479d41d2959a94233e8",
+  "source_registry_sha256": "57ef6ff2821467352391e42159fda7a1c862a4e1f477e3d79914d31efeef99cd",
+  "excluded_claims": [
+    "No original full physical gauge integral was evaluated.",
+    "No actual endpoint numerator sign or admissible tuned mass is established.",
+    "No representation, Fock, spinor, gauge, thermal-image or charged-factor truncation defines the analytic statement.",
+    "Finite checks do not establish the unproved current-bearing energy-density limit.",
+    "No milestone score or acceptance statement is changed."
+  ]
+}

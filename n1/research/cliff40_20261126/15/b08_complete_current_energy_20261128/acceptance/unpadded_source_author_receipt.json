@@ -1,0 +1,17 @@
+{
+  "date_utc": "2026-11-28",
+  "human_operator": "Li Botao",
+  "ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "contributors": [
+    "/root",
+    "/root/acceptance_audit"
+  ],
+  "contribution_disclosure": "Root proposed unpadding and the inverse-form supplier. Acceptance agent derived and wrote the complete Jensen/Cauchy interpolation and normalization, building on its authored7/4 bridge.",
+  "proof": "acceptance/complete_unpadded_source_energy.md",
+  "proof_sha256": "246147a5bea717fa886a45459ff773294f9f99149630527218ff694c3575ed34",
+  "independent_review": "current/unpadded_source_energy_independent_review.json",
+  "independent_review_sha256": "817652c2b05ffcc8303749fd658b81b030800f2f27a39a911462d8841c1c7f76",
+  "independent_review_decision": "Accepted by /root/ward_mass; actual inverse-form and short-time suppliers are separately reviewed.",
+  "new_score_credit": "0",
+  "score_unchanged": "2021/50 = 40.42"
+}
