@@ -1,0 +1,35 @@
+{
+  "scope": "actual p1 all-azimuth ring slab times independent axisymmetric native p2 chord cap, with previous 6+3 caps and all 168 odds integrated; not broad relative-angle or radial product",
+  "tau": "1/18000",
+  "p1_u": [
+    "-1/72000",
+    "1/72000"
+  ],
+  "p1_latitude_cos": [
+    "-1/72000",
+    "1/72000"
+  ],
+  "p1_azimuth": "entire U(1)",
+  "p2_center": [
+    "-3/5",
+    0,
+    0,
+    "4/5"
+  ],
+  "p2_cap": "1/18000",
+  "conditional_Haar_angular_zones": "uniform native azimuth independent of shape in Gibbs posterior",
+  "between_azimuth_covariances": "identically zero for all source and thermal jets",
+  "strict_pin_joint_Haar_lower": "1/181398528000000000000000",
+  "same_law_quotient_cap_bound": {
+    "cond_pointwise": "-9597493092397/1000000000000",
+    "cross": "2281357522719/250000000000",
+    "true_upper": "-236031500761/500000000000",
+    "passes": true
+  },
+  "source": {
+    "ifleft-right-azimuth/check.py": "5b4567803f80ae99b8d26556f811fca22b8befa873dc5c49e83ea51c05d4b76e",
+    "ifleft-right-p12caps/receipt.json": "650b3396ab333340be40dbd13189e9a3cd4fc339e2389fb7646715543fd17d5a",
+    "ifleft-right-p12caps/check.py": "1c1a6dfdae048bc0fc44b76f5072ac0bd443afb0327803968069b0fdcce5b445",
+    "if90-fullglue/check.py": "8512922195b3a34e6fca3c0c5d122e26cfa627bd12d9448ab5f9d44698d2fe86"
+  }
+}

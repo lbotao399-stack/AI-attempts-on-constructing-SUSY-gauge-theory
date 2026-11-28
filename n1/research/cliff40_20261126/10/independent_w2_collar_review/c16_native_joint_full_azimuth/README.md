@@ -1,0 +1,2 @@
+# C16: exact full shared azimuth in the genuine coupled 168-odd proof
+The original p1 moves around a complete azimuthal circle, while p2 has an independently axial-invariant cap. Actual simultaneous SU(2) conjugation retains all Gibbs/source weights. All azimuth-induced posterior covariances are exactly zero; the careful remaining shape terms yield the same strict upper −.472063001522. This releases one shared rotational degree, not a broad relative angle or full radial support or unrestricted orbit.

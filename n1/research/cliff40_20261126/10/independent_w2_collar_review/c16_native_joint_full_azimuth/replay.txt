@@ -1,0 +1,2 @@
+Overlay native/ into the original C16 168-odd restricted replay root.
+Run python3 -B ifleft-right-azimuth/check.py | diff -u ifleft-right-azimuth/receipt.json -
