@@ -808,3 +808,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C14 exact central-cap first-tangent cancellation, with actual second-order receiver still open. See [packet](./c14_native_even_cap_transport/README.md).
 
 - Bridge the B08 complex pole to the actual transfer spectral head. See [packet](./b08_effective_compact_pole/README.md).
+
+- Integrate a native B08 temporal checkerboard without Gaussian substitution. See [packet](./b08_extensive_temporal_block/README.md).

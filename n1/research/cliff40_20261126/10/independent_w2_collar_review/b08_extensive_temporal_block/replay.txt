@@ -1,0 +1,1 @@
+{"actual_conditional_links": 699840, "all_staples_zero_real_exterior": true, "full_signed_contracted_amp": "not inferred", "local_non_gaussian_quartic": "1/3", "nonzero_real_magnetic_clovers": true, "uniform_local_width": "36^-48 at beta=4log36"}
