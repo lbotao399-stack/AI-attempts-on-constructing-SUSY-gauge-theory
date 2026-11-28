@@ -1,0 +1,13 @@
+original Q cap shared Wilson moments [5.0512871461227121733173859987520568406251969760376334571929715141e-13 +/- 3.50e-78]
+original cap Q×full V raw N,D_pstar and raw positive D [7.274172908287907e-34, 7.274172908287907e-34] [1.1753966945466021e-15, 1.1753966945466021e-15] [1.1389635282777234e-15, 1.2129952849677212e-15]
+cap required raw lower, achieved, exterior-to-cap consistency difference -8.316723106651199e-27 7.274172908287907e-34 [8.497566729277574e-08, 8.497566729277574e-08]
+whole Q,V common raw N,D; normalized N,D ; repaired ratio [8.31672383406849e-27, 8.31672383406849e-27] [1.3295796620991985e-08, 1.4160013214418286e-08] [1.399087276264167e-21, 1.399087276264167e-21] [0.0022366956329636853, 0.0023820791354007996] [5.873387057012117e-19, 6.255152715661793e-19]
+exact N lower / target uniform real slope threshold 1.399087276264167e-21 5.802294752122752e-17
+best constants-only holomorphic variation,R,M 2.3810837981224094e-09 0.035 3.4538096708525175e-06
+physical p/r/q/x/Q/V original full D log mass drift maximum 0.0025467728107528456
+degree 1 remainder,R,M, available budget 1.3113387136796987e-12 0.052 6.085687122868258e-06 -1.3113387122806114e-12
+degree 2 remainder,R,M, available budget 5.504059845122862e-16 0.062 9.329826839964694e-06 -5.504045854250099e-16
+degree 3 remainder,R,M, available budget 2.0040671709552594e-19 0.07 1.4181884486735349e-05 -1.9900762981926177e-19
+degree 4 remainder,R,M, available budget 6.674129039824868e-23 0.075 1.934350757185419e-05 1.3323459858659182e-21
+four sigma strongest signed q cubature rows, pair l1, exact actual inputs
+Cold cap-moment producer and restored-Q gate byte-identical; budget arithmetic and source pin bytes matched after basename canonicalization, no absolute path dependency.
