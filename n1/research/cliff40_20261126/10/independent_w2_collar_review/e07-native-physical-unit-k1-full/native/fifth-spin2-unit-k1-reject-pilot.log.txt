@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/private/tmp/susy-e07-d4.9yRFVkr3/sampled_d4_protocol/e07_screw_directed_coeff_transport/fifth-spin2-unit-k1-merge.py", line 24, in <module>
+    assert sorted(rows)==list(range(1536))
+AssertionError

@@ -990,3 +990,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C16: [first native A34-B130 common source bridge](c16-native-first-b130-source-bridge/README.md) crosses into 8 original B130 factors/43 primitives and 5 extra actual marks; 7 marks total, p1 takes both sides and six moments use one denominator. J<=-.5881226 on named caps; xB/j remain conditioned and full B130 unproved.
 
 - C15: [true full-quotient pressure comparison](c15-native-full-quotient-pressure-trade/README.md) reduces a needed between-variance term to scalar/axial original pressure curvature probes and local spin energies, with positive complete-support pencils. This is an algebraic receiver, not measured pressures or sign.
+
+- E07: [complete physical-grade native k=1](e07-native-physical-unit-k1-full/README.md) covers 1,536 rows x 936 native bases. The actual Wilson-weighted c0M0+c1M1 upper is < -1.2178e-10; remaining k2..60 and full ambient sign unpaid. The strict independent merger and 2 direct native pilot rows were replayed.
