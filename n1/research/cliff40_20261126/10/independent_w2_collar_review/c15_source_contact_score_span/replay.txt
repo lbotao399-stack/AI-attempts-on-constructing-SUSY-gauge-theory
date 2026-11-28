@@ -1,0 +1,2 @@
+$ python3 -I -B packet/check.py
+PASS exact three-atom contact obstruction and 729 weighted span controls
