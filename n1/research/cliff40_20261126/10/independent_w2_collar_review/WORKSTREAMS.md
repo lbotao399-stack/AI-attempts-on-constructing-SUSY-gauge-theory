@@ -980,3 +980,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - E07: [complete physical-grade native k=0 spatial coefficient](e07-native-physical-unit-k0-full/README.md) covers 896 exact spatial rows ×936 authentic r/h bases, negative interval [-2.5685842,-2.5656608]e-11. It resolves all mixed higher terms in aggregate for this coefficient, not the weighted shared Wilson degree-60 kernel or full ensemble. Root merged all exact rows and re-ran two native rows plus direct60 controls.
 
 - C16: [seven native caps, two authentic marks](c16-native-seven-cap-two-mark-law/README.md) genuinely opens p1/q and connected y relative to the previous x/c and p2/v corners. Original common six-moment denominator gives J<=-0.1424289863 at the named caps (130 factors,599 primitives); complement and B130 still open. Restored full replay tape byte matches.
+
+- B09: [original B9 nonstatic open physical collar](b09-native-full-nonstatic-conditioned-sign/README.md) traces the exact paired words, 20 native center sums, and strictly positive full conditional B9 on a noncommuting gauge domain. No bound against signed outer cancellation.

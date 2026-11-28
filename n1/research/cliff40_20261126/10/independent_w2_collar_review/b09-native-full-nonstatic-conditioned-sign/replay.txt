@@ -1,0 +1,3 @@
+PASS exact N36 quaternions (all real clover leaves), slot difference and physical zero-mode prefactor >35
+PASS exact 8 actual N36 clover leaf flips; strict nonstatic centre-fibre zero-momentum margin >35
+PASS full native N36 conditional collar/fibre exponent budget including spectator product
