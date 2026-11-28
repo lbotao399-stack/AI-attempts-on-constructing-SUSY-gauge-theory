@@ -832,3 +832,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - Join the two original C16 portals with both thermal-source cross terms. See [packet](./c16_native_joint_portal_receiver/README.md).
 
 - Contract the original B08 zero-staple time runs as rank-eight ports. See [packet](./b08_native_zero_staple_chain/README.md).
+
+- Certify a genuine E07 native spin-two contribution on positive measure. See [packet](./e07_native_spin2_open_tube/README.md).
