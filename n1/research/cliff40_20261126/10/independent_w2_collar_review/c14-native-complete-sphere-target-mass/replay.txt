@@ -1,0 +1,11 @@
+full sphere r/w/quiet/clover/total uniform extra pads 0.0 2.7931161389124233e-19 1.424426557510949e-17 4.1938461749144835e-18 1.9340423363915216e-17
+full-domain exact fourth remainder 1.0664924935248755e-18 opening pad 1.9340423363915216e-17
+possible variation budget in frozen common raw before other coefficients 1.4202803317332574e-17 receipt amp 2336887708842.337
+receipt tolerance if all budget were numerical 6.077657588591817e-30 relative 1.7560551583503966e-13
+true mass envelope F(+4e-9) [3.4609713285296455e-17, 3.4609713285296455e-17]
+term by term physical full interval charges [3.5502726453278224e-20, 2.646847907107258e-24, 3.533329216100765e-28]
+opened strict raw lower 1.4167297943678056e-17 repaired same law ratio lower 7.71330665822472e-15
+independent physical Newton coefficients [[3.4609719174772667e-17, 3.4609719174772667e-17], [-1.4723690805751236e-15, -1.4723690805751234e-15], [4.552384474857795e-15, 4.552384632763698e-15], [-1.8299567790468036e-14, 3.3254674870641997e-14]]
+separate variation terms 3.550272667281837e-20 2.6470674613057704e-24 4.662939791329276e-28 fourth remainder 1.0661387522712515e-18
+whole target true opened lower 1.4167651684379625e-17 original repaired lower 7.713499250384463e-15
+conditional native true full-r D / two old narrow-r caps ≥ 6.0924450157215335e+28 log weight drift bound 0.012603911346188669

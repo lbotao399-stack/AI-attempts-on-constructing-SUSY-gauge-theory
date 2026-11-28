@@ -1,0 +1,8 @@
+{
+  "scope": "original same-law D mass comparison across real full target, complete physical r vs pair old narrow r caps, identical other controls, not ambient",
+  "old_r_chord": "1/2500000000000",
+  "new_r_chord": "1/500",
+  "native_log_density_guard": "196322219619109190837/15576293281250000000000",
+  "same_D_gain_lower": "467188727949628910970596359200000000/7668329",
+  "real_guard_sha": "2a834bfd793a78c447a833788853b3a3c17c090b3fac334d5d5da7be5962428b"
+}

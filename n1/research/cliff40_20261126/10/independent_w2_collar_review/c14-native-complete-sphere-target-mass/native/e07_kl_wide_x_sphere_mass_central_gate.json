@@ -1,0 +1,293 @@
+{
+  "scope": "actual original complete p/r/x m nonzero interval via true two mass-secants and opened sphere caps, no ambient inference",
+  "new_negative_mass": [
+    [
+      0,
+      848627917100125809819675995357009200569,
+      -184,
+      130
+    ],
+    [
+      0,
+      424313958550062904909840366850987004919,
+      -183,
+      129
+    ]
+  ],
+  "first_abs": [
+    [
+      0,
+      1128337932648859284196908904727355019987,
+      -179,
+      130
+    ],
+    [
+      0,
+      1128337932648859284196908904727355019987,
+      -179,
+      130
+    ]
+  ],
+  "second_abs": [
+    [
+      0,
+      874478738022347318843539657585446352887,
+      -176,
+      130
+    ],
+    [
+      0,
+      874478738022347318843539657585446352887,
+      -176,
+      130
+    ]
+  ],
+  "radii": {
+    "6.8e-6": {
+      "strict_positive": true,
+      "raw_lower": [
+        [
+          0,
+          57197627829101368881189882175513176659,
+          -185,
+          126
+        ],
+        [
+          0,
+          57197627829101368881189882175513176659,
+          -185,
+          126
+        ]
+      ],
+      "same_law_ratio_lower": [
+        [
+          0,
+          973154084592349678881355634236161686211,
+          -180,
+          130
+        ],
+        [
+          0,
+          973154084592349678881355634236161686211,
+          -180,
+          130
+        ]
+      ]
+    },
+    "6.5e-6": {
+      "strict_positive": true,
+      "raw_lower": [
+        [
+          0,
+          18172134072587676726016497279869228491,
+          -182,
+          124
+        ],
+        [
+          0,
+          18172134072587676726016497279869228491,
+          -182,
+          124
+        ]
+      ],
+      "same_law_ratio_lower": [
+        [
+          0,
+          1236714679939994666076122731546655827859,
+          -179,
+          130
+        ],
+        [
+          0,
+          1236714679939994666076122731546655827859,
+          -179,
+          130
+        ]
+      ]
+    },
+    "5e-6": {
+      "strict_positive": true,
+      "raw_lower": [
+        [
+          0,
+          476849423263617512519527510064390374201,
+          -185,
+          129
+        ],
+        [
+          0,
+          476849423263617512519527510064390374201,
+          -185,
+          129
+        ]
+      ],
+      "same_law_ratio_lower": [
+        [
+          0,
+          507066444008621052809393402629234555899,
+          -176,
+          129
+        ],
+        [
+          0,
+          507066444008621052809393402629234555899,
+          -176,
+          129
+        ]
+      ]
+    },
+    "2.5e-6": {
+      "strict_positive": true,
+      "raw_lower": [
+        [
+          0,
+          719255127012564200226759470907078329851,
+          -185,
+          130
+        ],
+        [
+          0,
+          719255127012564200226759470907078329851,
+          -185,
+          130
+        ]
+      ],
+      "same_law_ratio_lower": [
+        [
+          0,
+          47802057866232158489462909714690264435,
+          -172,
+          126
+        ],
+        [
+          0,
+          47802057866232158489462909714690264435,
+          -172,
+          126
+        ]
+      ]
+    },
+    "2e-6": {
+      "strict_positive": true,
+      "raw_lower": [
+        [
+          0,
+          184044447180931670803491197718078659015,
+          -183,
+          128
+        ],
+        [
+          0,
+          184044447180931670803491197718078659015,
+          -183,
+          128
+        ]
+      ],
+      "same_law_ratio_lower": [
+        [
+          0,
+          782827943738337835882905268071688740601,
+          -176,
+          130
+        ],
+        [
+          0,
+          782827943738337835882905268071688740601,
+          -176,
+          130
+        ]
+      ]
+    },
+    "1e-6": {
+      "strict_positive": true,
+      "raw_lower": [
+        [
+          0,
+          751752413613878276383043706712067882043,
+          -185,
+          130
+        ],
+        [
+          0,
+          751752413613878276383043706712067882043,
+          -185,
+          130
+        ]
+      ],
+      "same_law_ratio_lower": [
+        [
+          0,
+          799389502323785493549677552710315239151,
+          -176,
+          130
+        ],
+        [
+          0,
+          799389502323785493549677552710315239151,
+          -176,
+          130
+        ]
+      ]
+    },
+    "8e-9": {
+      "strict_positive": true,
+      "raw_lower": [
+        [
+          0,
+          377019339353458413521405202164292356477,
+          -184,
+          129
+        ],
+        [
+          0,
+          377019339353458413521405202164292356477,
+          -184,
+          129
+        ]
+      ],
+      "same_law_ratio_lower": [
+        [
+          0,
+          400910321795127219239341469315328243649,
+          -175,
+          129
+        ],
+        [
+          0,
+          400910321795127219239341469315328243649,
+          -175,
+          129
+        ]
+      ]
+    }
+  },
+  "inputs": {
+    "e07_kl_wide_x_sphere_mass_rank_guard.json": "d58324cdf83246b86eea69d84f9e794a6bb47149d150ced5f79e796cdf34f2af",
+    "e07_kl_wide_x_sphere_mass_real_second.json": "5566727257344bbbd3cd52a1500e342cf3cdd436b9efde3c62b4d3df2c5394da",
+    "e07_kl_wide_x_r_sphere_true_full_gate.json": "bef09b3372841469780a33a7f3252141dbdfd9b298a4ad761466ecd51f98e8ac",
+    "e07_kl_wide_x_sphere_mass2n_gate.json": "8870f04e2b9d067d0b0fb67d163960567e3d4612ea97cc2a14a5fa9acd3c6b6f",
+    "e07_kl_wide_x_p_gaussian_one_node.json": "ad12b760bed1bc54078d5890c0b0907a9cc756ecd86e2db4f8bebdc8f66b0c41",
+    "e07_kl_wide_x_complete_r_radial_rule.json": "8e2592d079154ca489e782dd9e6ea696045456bdacd99fce57e4424e5097f368",
+    "e07_kl_wide_x_sphere_massm2n_a1_0.json": "b3924011173809d7f0e2edc5b40c3ceab1cfd2e1de57fde30ee299f94a68732e",
+    "e07_kl_wide_x_sphere_massm2n_a1_1.json": "9d9c8151d1d4ee0ad03d84e0dd6fb1f0e6b70fa22b0b717ceb27f062dca5e1c7",
+    "e07_kl_wide_x_sphere_massm2n_a1_2.json": "89c3df467dd463a0cf9588050b97df20aa39e97cd67226e114460de4e7dcda52",
+    "e07_kl_wide_x_sphere_massm2n_a2_0.json": "15097d1378cba5ad6e3f5b50098ccf19d5f8626e11aa76047419f78b3cc3b2e3",
+    "e07_kl_wide_x_sphere_massm2n_a2_1.json": "3c7420e29fd0ba617b127594c6361c1eb2e55c76cede3be1cc9dafbd5679f29f",
+    "e07_kl_wide_x_sphere_massm2n_a2_2.json": "9da1f10653c5a877cb0cfd7a4e3ed49fe114bdb312dbfce978324a68ba8f6457",
+    "e07_kl_wide_x_sphere_massm2n_a3_0.json": "d0d5f763ec8a24e3b6adf7d18bdbf1060b917e9bc472155d1a5622d1cb34d59c",
+    "e07_kl_wide_x_sphere_massm2n_a3_1.json": "990e7239ca5db865fc650aacb1df1b2821874a48c56726794dfc2918bff3396c",
+    "e07_kl_wide_x_sphere_massm2n_a3_2.json": "204c8dbe69b7a71f8338e71283ab5446632a9152ef6d858bff6c24cf9ba09019",
+    "e07_kl_wide_x_sphere_massm2n_c0_0.json": "f57b8238bd2c25d1f86b208e44663503b86a5ed59b1b3fee19fa7769a5509cc2",
+    "e07_kl_wide_x_sphere_massm2n_c0_1.json": "711df57de5559fa9ad33fe44d4fceaf0129f5d257c83c046bcbc19c4ab7a5332",
+    "e07_kl_wide_x_sphere_massm2n_c0_2.json": "e61c8f1b52657a7e4a7a4a062b5870e682803a65949bc7e5666d449c4750bfe2",
+    "e07_kl_wide_x_sphere_massm2n_c1_0.json": "48a4bc9fb28cdc46cf4f8629f3ef1f62165eab8a39a515a0b37dd60065b3ca91",
+    "e07_kl_wide_x_sphere_massm2n_c1_1.json": "7a893c7fe6ea41a406a1bd35bfd14811f59fab6bee3c1859ca5a8ffc30e94892",
+    "e07_kl_wide_x_sphere_massm2n_c1_2.json": "f3fc64d5fe2bf71e8a2864107bbefac61691d9656eaf6fd7eb8e0d64800e0a8f",
+    "e07_kl_wide_x_sphere_massm2n_c2_0.json": "b43cc6baec5b198c765aa3ca484dd00abb33502d210558fe9d7a8a03fd9f581d",
+    "e07_kl_wide_x_sphere_massm2n_c2_1.json": "ce5a04dd2020c6577744f52eb575ff4c41ec296b51fe0b02f893e1ebb1f7f308",
+    "e07_kl_wide_x_sphere_massm2n_c2_2.json": "5f94b048ad62f349ea533fb4bcec015e222d146d48921dbac45a565a96b89108",
+    "e07_kl_wide_x_sphere_massm2n_c3_0.json": "7c1fc9179bb82102aea0ba49dfe0908bbf036416151f0cac176465e9ca5f7e31",
+    "e07_kl_wide_x_sphere_massm2n_c3_1.json": "67eda383cbfa9abeaaea1528196ac7e940b447d45dd1c893323cb42b144f4df9",
+    "e07_kl_wide_x_sphere_massm2n_c3_2.json": "e924455ed43b30289d48ef13aa154c22198ebc710ae6e6cc950136602b509525"
+  }
+}
