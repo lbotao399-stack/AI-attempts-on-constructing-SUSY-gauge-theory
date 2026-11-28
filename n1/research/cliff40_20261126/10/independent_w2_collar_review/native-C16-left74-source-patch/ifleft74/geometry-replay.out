@@ -1,0 +1,252 @@
+native q90 exact graph: 90=64+26, 244 C1, 192 ordinary links, 2 shared h5 mids, 2 distinct h2/h6 terminals, private h7; no source or shell change
+{
+  "native_scopes": {
+    "C1_histogram": {
+      "1": 174,
+      "2": 80,
+      "3": 12
+    },
+    "primitive": 250
+  },
+  "source_fields": [
+    [
+      [
+        4,
+        3,
+        4,
+        3
+      ],
+      [
+        [
+          [
+            5,
+            3,
+            4,
+            3
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      ],
+      [
+        3,
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        5,
+        3,
+        4,
+        4
+      ],
+      [
+        [
+          [
+            5,
+            3,
+            4,
+            3
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            6,
+            3,
+            4,
+            4
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      ],
+      [
+        6,
+        -1,
+        1
+      ]
+    ],
+    [
+      [
+        5,
+        3,
+        6,
+        4
+      ],
+      [
+        [
+          [
+            5,
+            3,
+            6,
+            3
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            6,
+            3,
+            6,
+            4
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      ],
+      [
+        6,
+        -1,
+        1
+      ]
+    ]
+  ],
+  "patch_free_pins": [
+    [
+      5,
+      3,
+      4,
+      3
+    ],
+    [
+      5,
+      3,
+      8,
+      3
+    ],
+    [
+      13,
+      15,
+      4,
+      3
+    ],
+    [
+      13,
+      15,
+      8,
+      3
+    ]
+  ],
+  "patch_integrated_odds": [
+    [
+      5,
+      3,
+      6,
+      3
+    ],
+    [
+      6,
+      3,
+      4,
+      4
+    ],
+    [
+      6,
+      3,
+      6,
+      4
+    ]
+  ],
+  "source_free_bulk_odd_count": 71,
+  "patch_profiles": {
+    "(5, 3, 4, 3)": [
+      3,
+      [
+        7,
+        7
+      ]
+    ],
+    "(5, 3, 6, 3)": [
+      4,
+      [
+        3,
+        7,
+        7
+      ]
+    ],
+    "(5, 3, 8, 3)": [
+      3,
+      [
+        3,
+        7,
+        7,
+        7
+      ]
+    ],
+    "(6, 3, 4, 4)": [
+      4,
+      [
+        7,
+        7,
+        7
+      ]
+    ],
+    "(6, 3, 6, 4)": [
+      5,
+      [
+        7,
+        7
+      ]
+    ],
+    "(13, 15, 4, 3)": [
+      3,
+      [
+        7,
+        7,
+        7,
+        7
+      ]
+    ],
+    "(13, 15, 8, 3)": [
+      3,
+      [
+        7,
+        7,
+        7,
+        7
+      ]
+    ]
+  },
+  "minfill_width": 5,
+  "full_marked_schedule_counts": {
+    "(2, False)": 28,
+    "(2, True)": 2,
+    "(3, False)": 24,
+    "(4, True)": 6,
+    "(4, False)": 7,
+    "(5, False)": 4,
+    "(5, True)": 3
+  },
+  "sourcefree_bulk_width": 8,
+  "sourcefree_schedule_counts": {
+    "2": 28,
+    "3": 24,
+    "4": 10,
+    "5": 5,
+    "6": 1,
+    "7": 2,
+    "8": 1
+  },
+  "check_shas": {
+    "native48_orbit_shell_sixth_halves.json": "3d14ea930d3ef0ac0fca0816cb62d33de0a6aab0f80d195cf771597557d8a057",
+    "native48_orbit_shell_sixth_4ax_input_125.txt": "29145724087172e3152547f66c26dea81d6c704f74a841f41d1948200dfe7950",
+    "native48_orbit_shell_sixth_4ax_input_131.txt": "f8825493e3270ce37fd37f296e3a796d1885aa89b007939bba107a45b81f6fd1",
+    "ifleft74/legendre.py": "95b60209b5d816fd86fad4a4b3acc99c15c1b12c660f1bee02538ff195e0950f",
+    "ifleft74/t41.txt": "3f036b6ca7180f43e556c41899e24682e4158ef2d2eab11259a7716e8032f07f",
+    "ifleft74/source.cpp": "e1a7c5b6aa758e7d6201adb7db926236f08daf81922c002b2e63ba035b4d2cb3"
+  }
+}

@@ -1,0 +1,11 @@
+Use a scratch copy of the prior native-interface90/proof root, prepared by its replay.
+Copy this packet's ifleft74 directory to that root.
+Copy native-C16-full-gluing/glue/check.py into the scratch if90-fullglue/check.py.
+Copy native-C16-full-gluing/glue/native48_orbit_shell_sixth_halves.json to the scratch root.
+From scratch proof root:
+ cp ifleft74/native48_orbit_shell_sixth_4ax_input_131.txt .
+ for f in ifleft74/*.csv.txt; do cp "$f" "${f%.txt}"; done
+ python3 -B ifleft74/patch_geometry.py
+ python3 -B ifleft74/verify.py
+ shasum -a 256 ifleft74/verified.json
+For fresh numerical recomputation use Clang commands in ifleft74/README.md.
