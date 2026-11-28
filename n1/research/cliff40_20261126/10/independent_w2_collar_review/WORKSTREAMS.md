@@ -491,3 +491,6 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 
 ### 2026-11-28 09:15 Beijing: actual 84th coupled interface negative
 [Native CPU replay](native-actual84-certificate/README.md). Unlike preceding 84 frontier, this is a mixed kss bound with calibrated angular remainder and true joint 26 shell. Four +e0 separators and six remaining right odds fixed; no rubric lift.
+
+### 2026-11-28 09:25 Beijing: new exterior competition and native85
+[Proof and independent replay](native-annulus-interface85-and-weak-obstruction/README.md). C14 literal competing annulus and limited mass window; C16 actual85 negative; E07 24 complete time variables; B08 misaligned true native weak counterexample. These qualify local proofs, not formal gate closure.

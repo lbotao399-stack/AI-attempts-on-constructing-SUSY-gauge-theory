@@ -1,0 +1,8 @@
+true cross k/l after all p,r,e,w 4 kl/lk 0.008345110840748963 0.008345372412616032 after moving l k connector 0.017536621672963926 l,k even pads 8.830740473406437e-12 8.857722317063854e-10
+true original positive t4 shell raw 1.0751532782187292e-24 4.237635473342571e-24 actual shell Haar Wilson mass 2.8086708117861055e-15 2.8378938300671898e-15
+matching physical original denominator gives ratio lower 4.361624985083959e-12 joint actual positive signed mass [6.408111985871266e-61, 2.551987880018152e-60] lo pos / previous worst negative 422.47694094956927
+complement normalized positive average threshold upper from true uncut mass lower 1.2800791890650867e-25
+complement normalized positive average threshold upper from true uncut mass lower 1.3345325277767142e-24
+true same-law complement mass lower 1.1365745289931614e-39 old two-cap mass upper 3.0458832155789075e-51 outside/inside ratio lower 373151052929.369
+actual simultaneous safe signed mass window 1e-13 negative old cap upper -6.576026676946111e-65 positive shell lower 6.36813756155945e-61
+target tune scale 1/41472 is factor 241126543.20987654 larger than this sufficient mass window; not certified there

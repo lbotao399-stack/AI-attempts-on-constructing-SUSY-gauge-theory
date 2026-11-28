@@ -1,0 +1,4 @@
+C14 exact gate: python3 -W error -B e07_quiet_kl_t4_positive_shell.py followed by e07_quiet_kl_complement_tune.py. The original real t4 direct probe transcript is included; original archive required for that native replay. Two independent exact interval vettings.
+C16: use preceding interface82/83/84 working directory and copy c16; follow Note 85 rebuild instructions. New artifact SHA 9f65514e447ffd5308c23908396cb1d37cfc3bc2056a82c4775368265178b4d1.
+B08: python3 -W error -B check.py.
+E07: python3 -W error -B check.py inputs/pulse.json inputs/wilson_gauge.py.

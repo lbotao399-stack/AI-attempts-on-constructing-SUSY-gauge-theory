@@ -1,0 +1,15 @@
+full original AP port bounds P48←P48, P48←A216, A216←P48: [np.float64(0.3020564188215344), np.float64(0.30612925437887073), np.float64(0.30184613804899546)]
+all-nine Haar frozen inverse P compression via full literal cross arms 0.7444952380952381
+independently checked exact Wilson rank-108 projected connector norm upper 0.043145605537624226
+tight actually projected cross arms 0.25360247065336844 0.2790951754345186
+tight all-nine P bound 0.45896491228070174
+actual source anchor AF maps G0 origin,P,L [0.020550771, 0.05759939, 0.447741925] G0 S P and projected A [0.000194857, 0.00013353]
+all-nine absolute source g, YP, PGS bounds 0.00015166256759046052 0.33252864219298245 0.00026923555263157895
+((0, 2, 3, 2), 3) ((0, 4, 3, 4), 3)
+physical two exterior k/l own left native all-p/r 4 k 0.0007286473020165506 right 3.729916405183061e-07
+physical two exterior k/l own left native all-p/r 4 l 0.0007288814243847536 right 5.876430337910117e-07
+full physical two-quiet projected native direct cross/old overlap 4 {'AA': 0.06936189864244874, 'Ak': 0.03038462639976302, 'Al': 0.030384730072958673, 'kA': 0.040178275475677774, 'kk': 0.014690651030293659, 'kl': 0.005499409080549791, 'lA': 0.040182093270754234, 'lk': 0.00549940996041953, 'll': 0.014690656661945202}
+nonflat native physical paired k,l full144 vs sequential A,l,k 4 0 0 -3.107821599889184e-10 -0.08319668291954514
+nonflat native physical paired k,l full144 vs sequential A,l,k 4 -1 1 -3.1080054939676403e-10 -0.08323601168063038
+nonflat native physical paired k,l full144 vs sequential A,l,k 4 1 -1 -3.1076055888635256e-10 -0.08323284477903765
+nonflat native physical paired k,l full144 vs sequential A,l,k 4 1 1 -3.107871475040944e-10 -0.08323211459421768

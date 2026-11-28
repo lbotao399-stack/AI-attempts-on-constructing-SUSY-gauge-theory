@@ -1,0 +1,59 @@
+{
+  "scope": "actual full originally coupled 85 restricted right law at all +e0 external separator, five other right odds still pinned",
+  "base_scalar_reference": [
+    "-45171801891452491/5000000000000000",
+    "-3603522311270763/400000000000000"
+  ],
+  "cap_fully_angular": [
+    "-33823981456903403/2500000000000000",
+    "-45135549088157811/10000000000000000"
+  ],
+  "actual_log_kss": [
+    "-135313295531194211/10000000000000000",
+    "-9023635853563717/2000000000000000"
+  ],
+  "all_4_independent_raw_jet_intervals_overlap": true,
+  "angular_raw_upper": [
+    [
+      "3931431301/1000000000000000",
+      "39314313011/10000000000000000"
+    ],
+    [
+      "40560253910689/2000000000000000",
+      "101400634776723/5000000000000000"
+    ],
+    [
+      "6038244332837/10000000000000000",
+      "3019122166419/5000000000000000"
+    ],
+    [
+      "31846055014154139/10000000000000000",
+      "1592302750707707/500000000000000"
+    ]
+  ],
+  "angular_equal_mode_tail": [
+    "3931431301/1000000000000000",
+    "39314313011/10000000000000000"
+  ],
+  "near_dipole_bound": [
+    "1327435948731/2000000000000000",
+    "829647467957/1250000000000000"
+  ],
+  "three_hinge_cross_source_bound": [
+    "1713669901691/10000000000000000",
+    "428417475423/2500000000000000"
+  ],
+  "source_has_single_factor": true,
+  "physical_raw_multiplier": "256^61 (no extra 10^225 for node-based closure)",
+  "raw_k_center": 168,
+  "source_hashes": {
+    "if85-near125.csv": "fa28bcc08c53298e02e7a5f040a89b0cecd73931a2dcfa17576640a39b2b642b",
+    "if85-near131.csv": "b84322bf9aa27846ed9f055814686eaac7296eeebf296ebbf411549bca0d65a4",
+    "if85-det125.csv": "c4cc068403b8f62724cfb7731a771936845667bd43df598d69c4199c7776cc8e",
+    "if85-det131.csv": "a103339797cb7fe316e648b13ce46c2a86798ca43cc29a7cea52672594c9b7f5",
+    "native48_orbit_shell_sixth_interface85_near.cpp": "26abe329ddffda10ef8f0384744e24d3969fd6598999096e05e9a4dfd461adf7",
+    "native48_orbit_shell_sixth_interface85_det.cpp": "0b19967124655825ca7e071639e9b73c914e58c4dcd7a59eb542afe5498b1606",
+    "if84-front-exact.json": "36108d1f2059911217b43d3eed227aea8563ee658155083086c559dd67cdabe7",
+    "native48_orbit_shell_sixth_hinge_close_exact.json": "e5cf8f525e9ff4f06d9908ae33d249068354fa7c2e849afdccb9b192359e4b37"
+  }
+}

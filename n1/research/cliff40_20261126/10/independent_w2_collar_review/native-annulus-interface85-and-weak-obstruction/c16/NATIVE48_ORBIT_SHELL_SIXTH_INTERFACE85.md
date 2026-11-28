@@ -1,0 +1,32 @@
+# C16 actual85 via shared-y third hinge: strict mixed sign
+
+Release genuine q85=(4,7,4,4) from the previous active84, at all four original +e0 separator pins. Keep ten physical source marks and the actual jointly Haar-integrated 26 distal odds. Five right interface odds remain pinned. This does not cover different separators, right90, a full 168 block or the native 48→16 orbit.
+
+## Native genuine two-boundary radial contraction
+
+q85 attaches at A=(5,7,4,3), the actual near marked ring attachment, and y=(3,7,4,5), the **same** detached y as original q0 hinge. True native link entries are h6 C1=(5,7,4,4) and h2 C1=(4,7,4,5), with positive free-edge signs and no source phases. Its private F3,+ and F5,− and direct exp(2ku) are retained. Remove only the old pinned F7 at A and F3 at y. None of q85's changed factors touches the other hinges or the 26-distal shell. The phi and beta/source convention remains identical.
+
+Build a full (x,A) radial table on the near side, keeping both radial measures and applying the original marked-path harmonic closure conditioned on them. On the detached side, retain y in the independently evaluated joint (x,y) bank already including the native z stem, old q0 and q84 radial kernel; contract this y against the actual third h6/h2 Haar monopole from A. The third hinge is not decomposed into rank-one shapes or treated as independent from either old hinge. The whole positive radial reference is the contraction of both genuine near and detached (x,A) joint banks, carrying four physical jets. Independent complete 125² and 131² finite quadratures overlap on all four raw jets. New radial bond factors have degree24 and replace exactly old degree24 terms at A and y, so old <=249 aperture holds. Treat internal scalar theta omitted modes and finite original kernel errors by the same explicit previous pad; the new third hinge radial weight is positive and its k derivative is included. Physical raw scale is 256^61 times node sums, and raw k subtracts 168 times paired value; no Bernstein export factor.
+
+## Rigorous three-coupler angular correction
+
+At fixed radials, integrate all clean stem directions from z to c as in the 84 proof, leaving active couplers (1) x–y via two h6, (2) x–c via four h6, and (3) A–y via one h6 and one h2. Write each as its true monopole times 1+delta_i. Let a_l=b_l improve(l) be the native refined h6 angular ratio cap and b_l the universal h2 cap. Define pointwise U1=sum(2l+1)a_l², U2=sum(2l+1)a_l⁴, U3=sum(2l+1)a_l b_l over l>=1. Differentiate normalized modal powers with explicit per-segment factor 24+2l, as for 84. Fixed radial weights have separately bounded true k scores.
+
+For Z and the scalar own ss pieces, a singleton delta averages to zero under independent sphere rotations of the two original baseline halves. In an ordered pair of nonzero deltas, rotational invariance forces the channels to have equal l. Pair(1,2) transmits with a_l^6. Pair(1,3) shares y but leaves P_l(x·A) on the near side. It must attenuate further through the actual two clean near h6 links A2→x, giving a_l^5 b_l. Pair(2,3) gets the same attenuation on the near side and bound a_l^7 b_l after taking the detached correlation <=1. The near scalar source does not interfere with that attenuation: after rotating the common source direction its marked branch contributes a radial factor at A, where both actual marked rows are attached; the two clean links never carry marks. Detached own scalar source is likewise Q+T/3, and is not supported on the clean two-link stem. Thus all three pair arguments remain valid for raw own ss, with the physical insertion bound. Bound the triple by U1 U2 U3, without an independence assumption. Uniform scalar error is t<3.931432e-6; derivative includes each finite power slope and exact product rule.
+
+For s×s, near conditional source norm at A is mu=(2 a1³+a1)<.088104, and at x it is h=mu*a1²<.000664. The original detached source is one actual marked F7 with local angular derivative 2F'/F, hence its norm is **<=1/6**, including every detached conditional measure. A singleton delta couples only the degree-1 source modes on both sides. Its exact spherical normalization is 1/3 (the 3 scaling of the kernel times joint P1 triple integral 1/9). Therefore the sum of its source cross corrections is <=2*(1/6)*(h*(a1²+a1⁴)+mu*a1*b1)/3. The 2+3-coupler cross correction is conservatively bounded by 2*mu/6 times (U1U2+U1U3+U2U3+U1U2U3), allowing genuinely correlated orientations. Total cross bound g<.000172. In the k derivative propagate explicit modal powers as before. Native near d_k(c)≤10c and detached derivative ≤30*(1/6) from positive Haar F7 derivatives and the bound sqrt(g0)>=6; plus at most five transmitted h6 mode derivatives gives <500 separate source allowance. The shared raw physical centered k score is <=5000. All upper raw angular errors relative to the positive radial calibration are [3.931432e-6, .020280127, .000603825, 3.184605502]; no source cross deleted.
+
+## Certified sign
+
+Interval propagation on the true cap59 gives [-13.529592582762,-4.513554908815]. The physical 26-transmission factor remains precisely the earlier arbitrary coupled kernel at its unchanged entrances; the third hinge changed no shell factor. Apply its same directed value/k transfer (including covariance) to cap59. Actual restricted85 log_kss is **[-13.531329553120,-4.511817926781]**. Not evidence of monotonicity versus84 and not an absolute physical partition claim.
+
+Replay from the prior Mac packets:
+    python3 make_if85.py
+    clang++ -std=c++17 -O3 -ffp-contract=off -fno-fast-math native48_orbit_shell_sixth_interface85_near.cpp -framework Accelerate -o /tmp/c16-if85-near
+    clang++ -std=c++17 -O3 -ffp-contract=off -fno-fast-math native48_orbit_shell_sixth_interface85_det.cpp -framework Accelerate -o /tmp/c16-if85-det
+    VECLIB_MAXIMUM_THREADS=1 /tmp/c16-if85-near native48_orbit_shell_sixth_4ax_input_125.txt 10 7 > if85-near125.csv
+    VECLIB_MAXIMUM_THREADS=1 /tmp/c16-if85-near native48_orbit_shell_sixth_4ax_input_131.txt 11 7 > if85-near131.csv
+    VECLIB_MAXIMUM_THREADS=1 /tmp/c16-if85-det native48_orbit_shell_sixth_detpayload_input_125.txt 8 1 > if85-det125.csv
+    VECLIB_MAXIMUM_THREADS=1 /tmp/c16-if85-det native48_orbit_shell_sixth_detpayload_input_131.txt 9 1 > if85-det131.csv
+    python3 native48_orbit_shell_sixth_interface85_exact.py
+CPU detached rules 12.91/18.15 secs, 70 MB peak. No push or prior84 numerical rerun.
