@@ -632,3 +632,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - B08.3: [native weighted lower-singular tail](b08_weighted_singular_ball/README.md), both full m=0 Pfaffian/cofactor weights give mass <2^-11897 below sigma 2^-27 by conditional down-set; no full Ward sign or root.
 
 - C16: [native all-angle gap bridge on both hemispheres](c16_nine_odd_angular_gap/README.md); u1 full and u2 independent narrow slab with actual mixed upper -.063685201370; 65 held, not the whole wide product.
+
+- C14: [true overlapping-law positive and paired negative exterior mass-window comparisons](c14_full_target_paired_complement/README.md); original disjoint t2/t4 sheets share normalization; joint upper -4.49878e-14 in the physical mass window, not ambient.

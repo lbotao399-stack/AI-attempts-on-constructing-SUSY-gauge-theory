@@ -1,0 +1,11 @@
+set -e
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+cp -r native/. "$tmp/"
+cd "$tmp"
+cat ports-a.txt ports-b.txt > e07_outer_anisotropic_ports.json
+for s in e07_kl_outer_radial_mass_target e07_kl_exact_shift_paired_radial_mass; do
+ cp "$s.json" "$s.expected"
+ python3 -IB -W error "$s.py"
+ cmp "$s.expected" "$s.json"
+done
