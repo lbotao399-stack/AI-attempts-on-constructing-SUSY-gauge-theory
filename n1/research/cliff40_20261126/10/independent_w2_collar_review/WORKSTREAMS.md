@@ -1032,3 +1032,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 2026-11-28 20:40 Beijing, B08: [post-cancellation low-action mixed P has both signs](b08-native-lowcut-mixed-both-signs/README.md). Strict opposite-sign nearby fields under actual original shifted action cutoff; does not sign the integrated endpoint.
 
 - 2026-11-28 20:42 Beijing, C15: [true four-open pressure with common Pf](c15-native-four-open-pressure/README.md). Two disjoint connected Wilson blocks, native positive centered pressure interval; 1724 pinned exterior links.
+
+- 2026-11-28 20:50 Beijing, B08: [full-law paired thermal mixed receiver](b08-full-thermal-covariance-receiver/README.md). Exact split into signed cross-transition covariance and transverse-spin term, with directed bound but still no full thermal endpoint sign.

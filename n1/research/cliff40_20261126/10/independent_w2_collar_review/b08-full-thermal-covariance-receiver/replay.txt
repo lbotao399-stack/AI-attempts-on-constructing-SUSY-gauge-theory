@@ -1,0 +1,2 @@
+python3 -I -B -W error native/check.py > b08-replay.out
+cmp native/check.out b08-replay.out
