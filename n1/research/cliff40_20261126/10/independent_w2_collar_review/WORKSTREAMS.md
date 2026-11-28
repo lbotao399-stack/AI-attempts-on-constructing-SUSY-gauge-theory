@@ -846,3 +846,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C16 original conditional elimination sees a joint thermal transfer beyond collars. See [packet](./c16_native_exterior_neighbor_transfer/README.md).
 
 - E07 exact center pairing and continuous physical global color orbit of the signed spin2 patch; integrated remainder still open. See [packet](./e07_native_spin2_center_orbit/README.md).
+
+- Prove a sizable nonlocalized native B08 divided overlap. See [packet](./b08_native_unlocalized_clover_overlap/README.md).
