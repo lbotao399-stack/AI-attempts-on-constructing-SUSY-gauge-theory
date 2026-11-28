@@ -1,0 +1,10 @@
+9a6cd4414169b36c61b4f93ae046f5d514d5ee83b52516063923832170d54859  FIFTH-SPIN2-CONDITIONAL-W-NATIVE.md
+cbfa138f574f0f636a1135b1b36d506daab22654fe46fbf2ee875463611b9621  fifth-spin2-conditional-w-native-merge.py
+b0f9544a8c4c4523d91c090328a30c2933f16802fb72e328181c9fd2868b20fe  fifth-spin2-conditional-w-native-patch.py
+ce0691da71a6cf2fff4098a5b24c10b0a0d9b01d0d799b703dbf7c561729e161  fifth-spin2-conditional-w-native.py
+035bcd93bdc14e3a3a56497065a23e8fab60ac3d9bbece8c2d01dad07639fa0f  fifth-spin2-conditional-w-native-000-056.jsonl
+7138edd4c5d8b6ddfd7793c5e4e1997ed49d393d8207e7234e2b5127ddd578fe  fifth-spin2-conditional-w-native-056-112.jsonl
+a3c0f384b54c2d94add697a7dfa2eeb07fd31890b19f915058bc0218ce6476a2  fifth-spin2-conditional-w-native-000-056.log
+619bd0ccad79f409e66bb02022f32188ba21df5894a1216de10abfc69c0713e8  fifth-spin2-conditional-w-native-056-112.log
+9f81e6935edaa5430c00ee5d15435f4d51ef36b59a877d447429f72088d450af  fifth-spin2-conditional-w-native-final.json
+1740e2ff85fc6f2e2452bf921bda954c883e467a000f91f87cc025cbe1bb4c63  fifth-spin2-conditional-w-native-patch.json

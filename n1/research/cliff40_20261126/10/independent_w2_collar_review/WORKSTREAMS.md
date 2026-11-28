@@ -1000,3 +1000,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C16: [native B130 boundary j cap](c16-native-b130-j-boundary-cap/README.md) releases a genuine B130 boundary in the existing combined A34/B130 law. Original six moments preserve 7 marks and one common normalizer, J<=-.3218865 on the stated j cap; xB and new outer neighbors still conditioned. Root cold receipt byte identical.
 
 - C14: [disjoint nonp shell and a real ambient coverage obstruction](c14-native-disjoint-shell-and-cover-obstruction/README.md) preserves full target mass and full r/p/x. Strict positive shell lower on original signed numerator, but actual wider positive-Pf chart denominator dwarfs the shell by >10^68000. This is a reason to integrate a macroscopic complement, not a global sign or credit.
+
+- E07: [opposite signs of the full true shared-Wilson kernel on actual outer slices](e07-native-shared-kernel-opposite-outer-slices/README.md). Two physical b0=.8 q/s slices are positive, high-mass b0~.950078 has an explicitly positive-volume negative band. This refutes a pointwise single-sign shortcut; do not infer ambient sign from those fibers.
