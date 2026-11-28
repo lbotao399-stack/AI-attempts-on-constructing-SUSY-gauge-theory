@@ -768,3 +768,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [E07: actual positive spatial nine-node rule](e07_native_positive_spatial9/README.md): 324 native comparisons and omission failure explicitly retained.
 
 - [C15: actual four-link complement Wilson star](c15_native_fourth_complement_wilson_star/README.md): two real shared faces, weighted support expansion and shared-D variance.
+
+- [C16: original independent full relative angle](c16_native_joint_independent_relative_angle/README.md): genuinely full p2 direction, narrow radii, covariance paid.

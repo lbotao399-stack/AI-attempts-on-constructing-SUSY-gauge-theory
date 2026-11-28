@@ -1,0 +1,35 @@
+{
+  "scope": "actual full p2 S2 independent direction on band at p1 one-sided cap near the common physical source axis; all 168 odd variables integrated over restricted support",
+  "p1_center": [
+    "-3/5",
+    "(4/5)n"
+  ],
+  "p1_radius": "1/50000",
+  "p1_real_lower": "-3/5",
+  "p2_real_band_half_width": "1/200000",
+  "p2_radial_center": "-3/5",
+  "p2_direction": "entire S2, both hemispheres",
+  "left_six_radius": "1/25000",
+  "right_three_radius": "1/250",
+  "finite_deviations": [
+    "1812309/100000000000",
+    "562841/20000000000",
+    "17860999513/1000000000000"
+  ],
+  "true_transport_deviations": [
+    "10806837/250000000000",
+    "157613719/500000000000",
+    "1483897261/62500000000"
+  ],
+  "covariance_upper": "5197936448309/1000000000000",
+  "mixed_upper": "-2202944083361/500000000000",
+  "passes": true,
+  "sha": {
+    "ifleft-right-relative/check.py": "d9975dc2827e300edfd70933a861c5596f6b44eff6d1bd9e24b4990a4f8c5eb3",
+    "ifleft-right-p12caps/check.py": "1c1a6dfdae048bc0fc44b76f5072ac0bd443afb0327803968069b0fdcce5b445",
+    "ifleft74-cycle5/product/a145.csv": "ffb2e691729593c1ca8a39ab21ae25389115e03215b988afc07007cd1760aeb1",
+    "ifleft74-loop2/product/den.txt": "88b43b7386f4289ba9e2bcbe64f25e506e2039b88efa55ae95021385596b5841",
+    "ifleft74-cycle5/check.py": "43341bf6da4383d5f621954f9a436ec051dea88cb70a6fff7316a73eeb4137fd",
+    "ifleft74-cycle5-score/receipt.txt": "751a46ed854c37b12576aec2b9f453c59f87bd738c446309b130ac04e1f261be"
+  }
+}

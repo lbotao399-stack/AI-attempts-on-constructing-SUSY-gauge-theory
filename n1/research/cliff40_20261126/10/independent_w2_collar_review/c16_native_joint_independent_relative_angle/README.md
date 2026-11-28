@@ -1,0 +1,2 @@
+# C16: genuine independent full relative-angle range in the native 168-odd law
+Allow p2's imaginary direction to range over its entire S², independently of p1, preserving genuine relative angles 0..π. Both pin radials remain in the stated narrow supports. All fifteen source marks, original even integrals, and posterior covariance are retained. Exact full-tape interval scan and original joint profile bound certify a strict mixed upper −4.405888166722; not broad radial or unrestricted sign.
