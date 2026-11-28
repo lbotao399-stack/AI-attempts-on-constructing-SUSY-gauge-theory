@@ -642,3 +642,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - B08.3: [true undivided signed-source orientation error](b08_marked_orientation_budget/README.md), actual Eq.27 and c_i/d_i/tau_i degree bound; common-normalization error at m>=-2^-28 relative to actual source RMS, not a root.
 
 - E07: [complete same-fibre integral of the 88 odd-odd block](e07_odd_odd_integrated/README.md), raw lower 1.73795e-9 including all harmonics, normalized lower 1.04788e-12; 622 other coefficients open.
+
+- C15: [ninth native correlated link with conditional survival](c15_native_ninth_correlated/README.md), two literal shared Wilson faces and actual selected triple distribution; G4<−4.1e-9, other 3895 fixed.

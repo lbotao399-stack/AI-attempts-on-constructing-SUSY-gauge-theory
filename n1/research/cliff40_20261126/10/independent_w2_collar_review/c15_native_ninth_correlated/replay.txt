@@ -1,0 +1,17 @@
+set -e
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+base=${C15_BASE:-../c15_native_temporal_pair_union/native}
+cp -r "$base/." "$tmp/"
+cp -r native/. "$tmp/"
+cd "$tmp"
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
+py=${PYTHON:-python3}
+for f in fresh_all_six acquire_seventh acquire_eighth acquire_ninth; do "$py" -IB -W error "$f.py"; done
+shasum -a 256 -c frozen-proposals.sha256.txt
+shasum -a 256 -c frozen-ninth.sha256.txt
+"$py" -IB -W error verify_projected_integer_residual.py > directed-replay.out
+cmp directed-replay.out verified-nine.out
+"$py" -IB -W error verify_ninth_radial.py > transfer-replay.out
+cmp transfer-replay.out transfer-nine.out
+tail -5 transfer-replay.out
