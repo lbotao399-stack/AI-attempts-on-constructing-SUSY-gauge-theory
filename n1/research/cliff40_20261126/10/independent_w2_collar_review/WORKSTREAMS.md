@@ -1162,3 +1162,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [C15 original-contact score-span gate](c15_source_contact_score_span/README.md): spectator block polarization and weighted identifiability, no actual Wilson contact values.
 
 - [B08 exact dependent Gram interval receiver](b08_exact_gram_dependency_box/README.md): removes shared-normalization and cross-term boxing inflation on directed native data, no physical tape.
+
+- [G1 physical projector signs and one-new-moment receiver](e07_g1_physical_projector_moment_signs/README.md): signed angular kernels have positive physical sector traces, shortening the original full cut condition. No native moment value claimed.

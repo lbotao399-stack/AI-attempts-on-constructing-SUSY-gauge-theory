@@ -1,0 +1,2 @@
+$ python3 -I -B packet/check.py
+PASS exact directed local coefficient signs and 601 physical-sector bookkeeping controls
