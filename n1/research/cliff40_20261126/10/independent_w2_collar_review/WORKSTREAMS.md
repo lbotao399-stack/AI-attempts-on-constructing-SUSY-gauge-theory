@@ -724,3 +724,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [C15: actual weighted nine-sphere center-sector union](c15_native_nine_exterior_center_union/README.md): exact far-flux and winding expansion, no equal weighting across different Wilson actions.
 
 - [E07: fixed native spatial row with exact tilted r](e07_native_exact_tilted_r_pilot/README.md): 216 original marked Pf comparisons and actual held-out conditional row.
+
+- [C16: physical score and exterior collar](c16_native_fifth_score_and_exterior_collar/README.md): same-law score tightening and simultaneous 50 arbitrary + 6 small caps; only pointwise conditional.

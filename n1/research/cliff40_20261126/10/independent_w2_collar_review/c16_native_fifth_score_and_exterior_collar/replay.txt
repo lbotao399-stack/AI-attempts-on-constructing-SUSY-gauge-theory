@@ -1,0 +1,8 @@
+Unpack the previous 13-odd archive and overlay the 18-odd packet. Replay both native stages to regenerate the original fourth local.csv, the fifth geometry and final JSON. Overlay this packet's native/ into that root.
+D=ifleft74-cycle5-score
+clang++ -I . -std=c++17 -O3 -fno-fast-math -ffp-contract=off $D/shift.cpp -o $D/shift
+$D/shift > $D/shift.csv
+diff -u $D/shift.csv.txt $D/shift.csv
+python3 $D/check.py | diff -u $D/receipt.txt -
+python3 ifleft74-cycle5-collar/check.py | diff -u ifleft74-cycle5-collar/receipt.json -
+Cold builds and exact counters matched. Historical parent import emits warnings about old C++ driver and unclosed file handles; those paths preserved as evidence at original hashes.
