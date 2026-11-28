@@ -1,0 +1,3 @@
+NumPy/SciPy in isolated Python:
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 python3 -I -B -W error native/witness.py > witness.replay
+cmp witness.replay native/sealed.out
