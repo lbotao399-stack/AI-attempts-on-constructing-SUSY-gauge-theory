@@ -806,3 +806,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - E07 exact joint 45-node rank/null obstruction for the dominant spatial moment; no actual mark discrepancy claimed. See [packet](./e07_native_spatial45_null/README.md).
 
 - C14 exact central-cap first-tangent cancellation, with actual second-order receiver still open. See [packet](./c14_native_even_cap_transport/README.md).
+
+- Bridge the B08 complex pole to the actual transfer spectral head. See [packet](./b08_effective_compact_pole/README.md).

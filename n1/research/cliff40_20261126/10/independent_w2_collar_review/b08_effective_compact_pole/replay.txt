@@ -1,0 +1,1 @@
+PASS original pole coefficients and head scaling; no native interval preimage evaluated
