@@ -1,0 +1,1 @@
+Copy native/ into an isolated directory, remove the trailing .txt on *.log.txt files, and run python3 -I -B -W error sharpen.py | diff -u replay-cold.out -

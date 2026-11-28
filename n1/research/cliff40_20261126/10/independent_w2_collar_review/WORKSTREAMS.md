@@ -688,3 +688,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [B08: exact checkerboard center quotient](b08_native_temporal_checkerboard_trace/README.md): 840,018 genuine center bits, eight-state time transfer and exact clover parity.
 
 - [B08: four-state temporal parity after gauge reduction](b08_native_fourstate_parity/README.md): exact 35-bit center gauge kernel, all five independent marked controls, scope per exterior.
+
+- [C15: original eight-sphere joint release](c15_native_joint_eight_measured/README.md): e1–e6,e8,e9 jointly free with linked Wilson leaves integrated; e7 fixed.
