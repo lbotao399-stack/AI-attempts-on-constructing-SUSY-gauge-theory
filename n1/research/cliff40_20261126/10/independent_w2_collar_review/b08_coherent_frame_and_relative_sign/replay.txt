@@ -1,0 +1,1 @@
+For each of native/frame and native/relative: cd to the directory and run python3 -I -B -W error check.py | diff -u check.out -
