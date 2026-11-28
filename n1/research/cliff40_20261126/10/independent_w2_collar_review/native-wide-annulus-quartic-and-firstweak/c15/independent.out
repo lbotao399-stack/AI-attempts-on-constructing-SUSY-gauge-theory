@@ -1,0 +1,9 @@
+exact original charged finite corner marked source derivative (Q-only) 0 3 -0.0063690019270577665 1.1076086333819798e-08
+PASS C source pair ordinal (coarse/spin) ((0, 0, 0, 0), 0) ((0, 0, 0, 0), 3) source sign False
+exact original ordered D-only source derivative, D+Q derived residual width 0.0021746856469376814 -0.004194316280120085 2.076766187591212e-08
+PASS true full native D+Q ordered contact persists at genuine nonflat rational point, abs >.001
+PASS integrated true nonflat ordered source value itself has magnitude >2e-8 on rational nonflat mark
+PASS anchor ordered color (0=j,1=k),spin source quartet ((0, 0), (0, 1), (0, 2), (1, 1))
+exact dyadic proposal, residual width -0.0028343991278995343 8.568737298627257e-08 -263669106039516298249053592783249054427/93024692057011552449300033306659634806784
+PASS genuine nonflat same-link continuation |contact|>1e-5 and |degree-4 coefficient|>1e-14
+PASS quartic absolute envelope <1.005, contact <11.23, weak measured mixed <.386 sd(J)

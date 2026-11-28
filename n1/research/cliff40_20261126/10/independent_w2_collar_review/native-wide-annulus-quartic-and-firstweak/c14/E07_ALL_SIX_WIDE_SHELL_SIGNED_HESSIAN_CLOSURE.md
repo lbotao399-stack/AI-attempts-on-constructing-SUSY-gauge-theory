@@ -1,0 +1,33 @@
+# Closing six-sheet physical full .005–.020 shell using actual signed k Hessian
+
+This tightens the previously sign-unresolved **entire same physical wide original annulus**, not a narrowed cap. Keep full e,p,r SU(2) Haar, moving marked w Haar cap radius 1e-7 with actual hard H and q=w e, then actual full three-dimensional k annulus .005<||k−I||<.020 and true l cap .002, in all six original AP t0...t5 sheets. The original uncut physical denominator is retained. Correct physical bare common-Pf unit used across sheets, not normalized per-sheet score additions. All other original fields remain conditioned.
+
+## Exact mean degree and new genuine signed integration
+
+Quiet k has no direct D4/B0 read, and its six physical Wilson factors are exactly lambda_k=exp[48(k0−1)]. The native signed raw Pf-cofactor Q (before lambda_k) is degree<=4 in physical k by real spin-charge skew-minor degree, and is center-even (actual adjoint link). Write k=(cos(theta),sin(theta)n), n uniform on S². Averaging n kills odd powers of its vector coordinates; then k0 has only even powers. Thus conditional Q angular average is exactly Q0+c1 s+c2 s², with s=sin²(theta). No cubic or uncontrolled analytic Taylor tail. The leading coefficient c1 is one sixth of the sum of second derivatives along the three true color basis axes at theta=0. This is computed **with sign and with the entire true coupled e,p,r quadrature**, not by using a smaller absolute curvature cap.
+
+Use real native 276-column AP source geometry (old 252+quiet k) and original charge spin frames. Hold p at I only within 120-port elimination; solve actual right columns B, Gamma_:p, Gamma_:k together for every (e,r). The true 12-port p update simultaneously transports Gamma_kk, right k B0 and actual signed left k source to each individual p. For each color axis, with local E',E'' from adjoint rotation and true k connector G and source arms A,B, g'=−tr(gamma0 A E' B), g''=tr(gamma0 A (2E' G E'−E'')B), local Pf log t1=.5tr(GE'), t2=.5tr(GE''−GE'GE'). True raw Q''=P[g''+2t1g'+(t2+t1²)g]. Contractions are recomputed at every original integrand point, including actual r/p direct source. Because derivative is of a raw cofactor polynomial, same exact degree5/5/8 in p/r/e remains, and previous verified 36×36×275 rule and tensor Vandermonde mass/error proofs apply. Controls include original fully coupled 120 projected solve matching split, plus completely independent extraction of c1 by exact S² icosahedral degree5 cubature at noninfinitesimal s=.25,.75 and baseline s=0 at actual nonflat source points. That reproduces the analytic local coefficients to <4e-25 at t2. Global per-sheet weight-normalized computational node results rerun 356400 native responses; numerical signed c1 pad is conservatively 1e-11 based on true sparse native column-error, Schur residual, source and trace product propagation.
+
+## What remains after computing the signed leading response
+
+Uniform transport from anchor (w*,l=I) to each actual w and l uses true projected cross blocks z_Ak,z_kA and coupled Ckl,Clk, not separate Qs: after w, dT_A<=2r_w/(1−.142)^2; after l, dT_l<=2theta_l/(1−2 C_ll theta_l). These move actual k G, A, B and g. With genuine old same-row positive P and actual Wilson rate due to w, and genuine Pf positive ratio due to l, bound change in exact leading signed c1 using product-difference trace inequalities at theta_k=0. Do not use pointwise evenness or replace l by conditional independence. Q0 at actual l uses earlier proven even l-fold under its genuine original lambda_l; that remaining correction is retained.
+
+For any actual e,p,r,w,l and k radial s, exact conditional remainder is c2 s². Bound |c2| via |Q(s=1)−Q(0)|+|c1|, using true local projected ||G||<.018, rank8 norm≤2 update factor and attached original Wick left/right arms, not a generic global Dirac norm. Apply actual same-law positive P per real p/r row and exact original shell moments E(s),E(s²) via rational radial Wilson-Haar polynomial integration. True hard H is independent of k/l but still variable through actual w; apply intended common interval only after combining signed c1 across sheets. The matching positive uncut denominator remains the original degree-polynomial coupled P, independently bounded throughout e,p,r,w,k,l.
+
+The exact gate below is separate from the prior sign-unresolved absolute-curvature gate.
+
+## Directed closure, full same annulus
+
+All six native signed-c1 scans completed, total **2,138,400 actual e,p,r nodes** (three local axis contractions each). Baseline Q/P replays agree with prior files within absolute 1e-18 and 1e-12, respectively. Normalized raw c1 values per original sheet:
+* t0 +4.06915393918e−13
+* t1 −1.01966174256e−10
+* t2 +2.51896252380e−10
+* t3 −4.89081713422e−11
+* t4 −1.84413930051e−10
+* t5 +1.09964975286e−10.
+
+Exact original tilted shell moments E(s)≈.000243304771653 and E(s²)<6.953126e−8. True signed leading correction with common physical weights and genuine variable H: [−1.34335e−29,+3.59931e−29]. Remaining physical pads: l-even 8.65568e−26, transported signed c1 variation 1.67368e−27, quartic k 2.96292e−27. Relative to previous pre-H absolute remainder 1.80175e−22, their conservatively converted pre-H bound is <7.9% (the strict threshold was 29.37%). Numerical c1 errors are already in its correction interval. This is a genuine signed-curvature closure, not an assertion that the physical Wick/Pf changes vanish.
+
+The common actual six-sheet repaired raw on the entire old shell lies in **[−5.44794e−25,−2.60532e−25]**. Same actual original uncut positive denominator gives conditional upper **−1.76239e−13**. Integrated over original complete e,p,r and the actual k,l,w physical regions (including actual even k/l original Wilson, true w Haar, true H(q chart)), the restricted signed six-sheet integral is **[−3.26042e−61,−1.55920e−61]** in the common homogeneous-sheet Pf unit. This closes the broad annulus previously unresolved under the same conditioning. It does not sign the full k,l complement outside these named domains, other unreleased active/outer coordinates, or any ambient AP mass-tune interval.
+
+Reproduce Mac /tmp/susy-173-input.fZjJga, pinned archive /tmp/susy-near-zero-archive.FvCEaK. Run zsh e07_k_hess_lane.sh 2 0 4 and zsh e07_k_hess_lane.sh 3 5 1 in two CPU lanes, then warnings-strict e07_shell_k_hessian_closure.py. Auxiliary exact original angular extraction e07_quiet_k_hessian_angular_probe.py for native case2 checks three separately selected nonflat p nodes at actual s=.25,.75. Machine e07_shell_k_hessian_closure.json and all six e07_quiet_k_hessian_{0..5}.{json,txt}; no upload, Git, GPU, or stochastic samples.

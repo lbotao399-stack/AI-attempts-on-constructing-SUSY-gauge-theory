@@ -1,0 +1,4 @@
+C14: cd c14; python3 -W error -B e07_shell_k_hessian_closure.py with frozen native per-sheet tapes. Original lane source included for replay in pinned archive, not a claim of parent re-solving all node responses.
+C15: from c15 with NumPy, OPENBLAS_NUM_THREADS=1 python -I -B -W error verify_original_quartic.py.
+B08: from b08, python3 -W error -B sign.py and OPENBLAS_NUM_THREADS=1 python -W error -B negative_f64.py with NumPy/SciPy.
+E07: from e07, python3 -W error -B check.py inputs/asymmetric.json inputs/phase.json.

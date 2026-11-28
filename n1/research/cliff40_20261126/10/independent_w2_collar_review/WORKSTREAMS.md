@@ -506,3 +506,6 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 
 ### 2026-11-28 09:33 Beijing: actual86 independently rebuilt, fresh native 4+4
 [Certificate](native-actual86-fresh-shell/README.md). All three rank components, 2 raw geometry rules and newly computed 26 shell keep strict negative mixed sign. Four anchored right interfaces remain; no official lift.
+
+### 2026-11-28 09:39 Beijing: actual wide annulus and source refinements
+[Native replays](native-wide-annulus-quartic-and-firstweak/README.md). C14 original full-annulus sign, C15 finite generated/inherited quartic separation, B08 actual opposite first-weak marks, E07 genuine small-beta V momentum split. All scope-bound, no official lift.

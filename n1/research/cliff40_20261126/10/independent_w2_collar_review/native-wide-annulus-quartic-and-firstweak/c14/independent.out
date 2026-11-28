@@ -1,0 +1,11 @@
+exact original physical cap/shell Wilson Haar and theta² [('k', [1.6613408801098214e-06, 1.6613408801098214e-06], 0.00024337082890280276), ('l', [1.6975544356080658e-09, 1.6975544356080658e-09], 2.3999783312692398e-06)]
+physical k isotropic c1 0 4.069153939183659e-13 var w/l bound 6.267694957116121e-10 c2 physical bound 3.885634361188566e-06 abs numeric c1 pad 1e-11
+physical k isotropic c1 1 -1.0196617425565572e-10 var w/l bound 6.687229604117905e-10 c2 physical bound 4.135463629563872e-06 abs numeric c1 pad 1e-11
+physical k isotropic c1 2 2.518962523802008e-10 var w/l bound 7.017148886033981e-10 c2 physical bound 4.345776257804244e-06 abs numeric c1 pad 1e-11
+physical k isotropic c1 3 -4.890817134220478e-11 var w/l bound 6.960873562562167e-10 c2 physical bound 4.325820624866402e-06 abs numeric c1 pad 1e-11
+physical k isotropic c1 4 -1.8441393005065783e-10 var w/l bound 7.019865238516718e-10 c2 physical bound 4.347520332426421e-06 abs numeric c1 pad 1e-11
+physical k isotropic c1 5 1.0996497528606853e-10 var w/l bound 6.683285769107642e-10 c2 physical bound 4.132628011913581e-06 abs numeric c1 pad 1e-11
+exact true shell sin² / sin⁴ moments [0.00024330477165300613, 0.00024330477165300613] 6.953125728233993e-08
+fresh signed k coefficient correction -1.3433410661854113e-29 3.599308141826245e-29 remainders [l, transported, k^4] 8.655676474892479e-26 1.673673065725099e-27 2.962915145233938e-27
+all six true complete old .005-.020 annulus strictly -5.4479296119701115e-25 -2.6053253015024424e-25 original physical denominator ratio upper -1.7623997981139476e-13
+all six genuine original matched complete annulus signed integral -3.2604145122105946e-61 -1.5592052443893647e-61
