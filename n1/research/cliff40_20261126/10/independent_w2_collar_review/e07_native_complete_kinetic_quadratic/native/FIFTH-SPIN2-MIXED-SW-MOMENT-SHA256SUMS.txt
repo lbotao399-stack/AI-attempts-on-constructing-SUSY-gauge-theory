@@ -1,0 +1,5 @@
+1c1df6a9dac0629e97c42d755ae6081145a55cb31569a46e97d5cb5e27fbde19  FIFTH-SPIN2-MIXED-SW-MOMENT.md
+641fa1bc97b2b8f011336fb89f306aca6581a3e63d10e097850a5b78cc5cdabb  fifth-spin2-mixed-sw-moment.py
+03815d1160f8a18b6d8c55b026a0984aa027fa1d23f804bcd1b4c3165bc7d1c3  fifth-spin2-mixed-sw-moment.json
+f94fb29a5ce082e82e5d22a4515cc29cc10b8dc2670e362dde54db0183a00c48  fifth-spin2-common-degree-tail.py
+752bc322bb53e8cf9d6dcb27aadf2e44b24c7f33d360d8650431fe3207d0de9d  fifth-spin2-common-degree-tail.json

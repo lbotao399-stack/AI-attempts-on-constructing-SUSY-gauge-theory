@@ -1,0 +1,2 @@
+# E07 original complete first and second spatial kinetic orders
+The genuine s×w term is positive around 3.72e−13, closing all six quadratic source sectors. The actual first-plus-quadratic k=0 coefficient sum is strictly between −2.55558e−11 and −2.55484e−11. The entire native common variable expansion has finite degree at most 12, but the rigorous joint remainder proves strict sign only in a formal small-kinetic regime up to 10^-6. At the physical kinetic value 1 the remainder bound is far too loose; no E07 physical sign or limit conclusion.
