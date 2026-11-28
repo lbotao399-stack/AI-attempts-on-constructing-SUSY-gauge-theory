@@ -1,0 +1,147 @@
+{
+  "input_commit": "1f014a7797c1b7c8b9208652b4343c710bf8ae8f",
+  "tree_truncated": false,
+  "review_status": "pending",
+  "issue": {
+    "number": 149,
+    "state": "open",
+    "assignees": [
+      "lbotao399-stack"
+    ]
+  },
+  "pull_request": {
+    "number": 166,
+    "head": "1f014a7797c1b7c8b9208652b4343c710bf8ae8f",
+    "base": "main"
+  },
+  "entries": [
+    {
+      "path": "AGENTS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f3cfa403b37fea17207dea9300386b74529fda82",
+      "size": 4245,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/f3cfa403b37fea17207dea9300386b74529fda82"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1ac03dba3949ec0684266d8d3cd2726bcfd8eae8",
+      "size": 8054,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/1ac03dba3949ec0684266d8d3cd2726bcfd8eae8"
+    },
+    {
+      "path": "COORDINATION.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c05f297e078a3245d010ce63ae75ecaefb0566bc",
+      "size": 28873,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/c05f297e078a3245d010ce63ae75ecaefb0566bc"
+    },
+    {
+      "path": "n1/AGENTS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5efce59c0aca3b59c59d8708c23d299310c2145a",
+      "size": 2605,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/5efce59c0aca3b59c59d8708c23d299310c2145a"
+    },
+    {
+      "path": "n1/milestones/assessment.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6129dd40cc2124f3e68b995aec6caff7312fae50",
+      "size": 22007,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/6129dd40cc2124f3e68b995aec6caff7312fae50"
+    },
+    {
+      "path": "n1/milestones/ledger.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4a0f975695c375749f5ec003b4810b16af37dee8",
+      "size": 1673003,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/4a0f975695c375749f5ec003b4810b16af37dee8"
+    },
+    {
+      "path": "n1/milestones/workflow.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fd6c2e6c981165bc3db5016d7ed1c90620a805bb",
+      "size": 13158,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/fd6c2e6c981165bc3db5016d7ed1c90620a805bb"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/scope/tuning_scope_novelty_review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e491a54395a5bd937aa92d35c461580924b6682c",
+      "size": 9081,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/e491a54395a5bd937aa92d35c461580924b6682c"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/common_zero_analytic_review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9dd81bd3a075011471a75288470a40986f9b3be0",
+      "size": 6288,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/9dd81bd3a075011471a75288470a40986f9b3be0"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/original_scalar_residual_certificate.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9bd4840d41425387960150445cc9ffd27f09ee9f",
+      "size": 12292,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/9bd4840d41425387960150445cc9ffd27f09ee9f"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/original_ward_common_zero_geometry.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "878b4443251dbf02417eccb338b9781de718b051",
+      "size": 13784,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/878b4443251dbf02417eccb338b9781de718b051"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/auxiliary/strict_pencil_common_zero.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "027e3052f4c30460f6997ba23c2604fa7c732bc8",
+      "size": 13396,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/027e3052f4c30460f6997ba23c2604fa7c732bc8"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "size": 21857,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/49fd560fd968239f5afb3151bdc0604fcf739097"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/reviews/electric_magnetic_gram_analytic_review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "de4454171fa315f2b083da6aa001686a89ff2fc7",
+      "size": 11210,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/de4454171fa315f2b083da6aa001686a89ff2fc7"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_massive_endpoints_20261128/reference/fixed_mass_reference_endpoints.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "34942bc9355fc7d790c9d44631b6d6e848164808",
+      "size": 15699,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/34942bc9355fc7d790c9d44631b6d6e848164808"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_massive_endpoints_20261128/relative_current_endpoint_certificate.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f9d0c85f533ba487f0870fb211bdbc642c9d6941",
+      "size": 8286,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/f9d0c85f533ba487f0870fb211bdbc642c9d6941"
+    }
+  ]
+}

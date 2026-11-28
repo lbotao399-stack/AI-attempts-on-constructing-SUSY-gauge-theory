@@ -1,0 +1,56 @@
+{
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/tuning_analysis",
+  "input_commit": "1f014a7797c1b7c8b9208652b4343c710bf8ae8f",
+  "proof_file": "/workspace/scratch/b6160f8cb825/susy-live/n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/physical/positive_mass_complete_casimir_moments.md",
+  "proof_sha256": "cee93e76f44e85c520a250f73d32f44c14ba54be3282ce31da79856a73c9ca27",
+  "reviewer_program_sha256": "e886129540f263966dff5d7b2a26aff83f6fd0cbe913f14366cf1f6c5e52bb6d",
+  "result": "pass",
+  "scientific_groups_passed": 6,
+  "scientific_internal_assertions": 45,
+  "scientific_groups": {
+    "arbitrary_order_riccati_and_two_comparisons": 8,
+    "doubling_and_complete_label_product": 10,
+    "complete_replica_and_character_normalization": 4,
+    "all_integer_moment_scalar_majorants": 10,
+    "complete_current_score_and_independent_products": 9,
+    "prescribed_running_coupling_and_domain": 4
+  },
+  "provenance_input_pins_counted_separately": 7,
+  "provenance_input_files": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/response/polynomial_full_current_response.md",
+      "git_blob": "30eacc3a0a63b289689f6081e673376358205ea8"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/response/sources/physical_current_review.md",
+      "git_blob": "a9f846c6c9024805c4ebe89c2d0fe30ca42f233d"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/response/sources/full_ward_defect_adjoint.md",
+      "git_blob": "fe4608211f6a5f446ec334451e326bb1cb7d63e3"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/inputs/original_condition.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_massive_endpoints_20261128/relative_current_endpoint_certificate.md",
+      "git_blob": "f9d0c85f533ba487f0870fb211bdbc642c9d6941"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/shape/inputs/full_physical_chi_faithfulness.md",
+      "git_blob": "ee95a1b141c71ea87b3517a13e53c56088ebb60c"
+    },
+    {
+      "path": "n1/research/stage35_20261124/currents/positive_mass_contact.md",
+      "git_blob": "80ff6b6517f5e697022eba4751a2b6769a8e8566"
+    }
+  ],
+  "newly_authored_dependencies_counted_separately": [
+    {
+      "path": "centered_complete_physical_beta_response.md",
+      "sha256": "760e810858d734b4083d80b9b64ae91a882f1da91829429676c4958315bbb141"
+    }
+  ],
+  "scope": "Exact algebra; complete positive physical replica, unbounded forms and vacuum positivity are reviewed analytically. No marked-source pointwise positivity or actual tuning signal is claimed."
+}

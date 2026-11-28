@@ -1,0 +1,14 @@
+{
+  "result": "pass",
+  "proof_sha256": "e21a696a6d9541d3994e51f62760e36a50113a6a8dbb1ac22e95173d941fb904",
+  "verifier_sha256": "e9fdb6a71d7793615b44cd741f55bb6ad95370743c85b8f3f45134b48bacaf97",
+  "scientific_groups": {
+    "full_clover_strength_and_fourth_order": 3,
+    "both_images_in_complete_zero_mass_limit": 6,
+    "inherited_fixed_mass_harmonic_constants": 3
+  },
+  "scientific_groups_passed": 3,
+  "scientific_internal_assertions": 12,
+  "source_pins_counted_separately": 5,
+  "scope": "Finite exact algebra complements the full-mode dominated-convergence proof; no actual running-family estimate or completion credit."
+}

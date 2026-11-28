@@ -1,0 +1,16 @@
+{
+  "input_commit": "1f014a7797c1b7c8b9208652b4343c710bf8ae8f",
+  "blobs": {
+    "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/original_ward_common_zero_geometry.md": "878b4443251dbf02417eccb338b9781de718b051",
+    "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/common_zero_analytic_review.md": "9dd81bd3a075011471a75288470a40986f9b3be0",
+    "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/scope/tuning_scope_novelty_review.md": "e491a54395a5bd937aa92d35c461580924b6682c",
+    "n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md": "49fd560fd968239f5afb3151bdc0604fcf739097",
+    "n1/research/cliff40_20261126/15/b08_electric_response_20261128/reviews/electric_magnetic_gram_analytic_review.md": "de4454171fa315f2b083da6aa001686a89ff2fc7",
+    "n1/milestones/ledger.json": "4a0f975695c375749f5ec003b4810b16af37dee8",
+    "n1/milestones/assessment.json": "6129dd40cc2124f3e68b995aec6caff7312fae50",
+    "n1/milestones/manage.py": "4cf25e2269edcea4141e38dd511c56bb87348b7b",
+    "coordination/manage.py": "ac6e9b9717e9bb1d78a283c0be0a794fd130809a",
+    "coordination/project.json": "2e24aafcf4c248ba6a818bdfdd466c46db2dafbb",
+    "coordination/assessment.json": "6129dd40cc2124f3e68b995aec6caff7312fae50"
+  }
+}

@@ -1,0 +1,386 @@
+{
+  "commit": "7975559cfced4d02dced8ed40a9e011bf7b3771c",
+  "tree": "48aeff79f959248da91b807de12c863a82a712df",
+  "parent": "1f014a7797c1b7c8b9208652b4343c710bf8ae8f",
+  "title": "B08: complete longitudinal Ward and original-source tail bounds; Wilson 40.40",
+  "body": "## Problem and result\n\nActual B08.3 tuning still lacks a bound for the longitudinal Ward mass shift on the prescribed common running sequence. This continuation proves a complete positive Gram bound for that numerator and its first response, complete source-weighted conditional link tails, and the exact full-source Wilson mass reflection. The required small physical Gram costs and actual tuned masses remain unproved.\n\n**Accepted Wilson score remains `202/5 = 40.40`; the requested `40.45` is not reached.** B08.3 retains ledger status `partial` and zero credit. Both assessments and the canonical ledger are unchanged.\n\nPublished commit: [7975559](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/7975559cfced4d02dced8ed40a9e011bf7b3771c).\n[Complete calculation and result index](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7975559cfced4d02dced8ed40a9e011bf7b3771c/n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/README.md).\n\n## Coordination\n\n- Task Issue: #149; task `cliff40-15`; original Wilson–Majorana route, B08.3.\n- Scientific input and preserved parent: `1f014a7797c1b7c8b9208652b4343c710bf8ae8f`.\n- Branch `work/149-joint-rg-defect-20261126`, base `main`; no merge or ownership change.\n- Human operator: Li Botao. Actual AI system: ChatGPT, GPT-6 Astra Pro.\n- Authors: `/root/longitudinal_mass`, `/root/admissible_weak_coupling`, `/root/physical_endpoints`; `/root` coordinates and contributes the explicitly attributed norm-valued, quadratic-minimum and all-link extensions.\n- Each calculation has a distinct internal AI analytic reviewer. A separate acceptance audit reviews the unchanged scope. These are not external human reviews or formal proof verification.\n\n## Scientific scope\n\n1. **Complete longitudinal mass Gram and first response.** The actual numerator `b_1 tau_2 - b_2 tau_1` is bounded by the full positive electric-response/defect Gram, with both independent physical histories. All six first-mark terms, the original cubic source, normalization derivatives and thermal factors remain. The centered mixing-current derivative cancels; an additive mass direction changes the readout by exactly that mass. The two quantitative sufficient Gram costs, which would give endpoint margin `1/5184`, remain unproved.\n2. **Original-source conditional tails.** The entire raw-coordinate Majorana coefficient vector has conditional action-excess bound `min{1,21969377792 e pi^2 max(1,12/g)^11 exp(-s/g^2)}`. The complete two-clover-current tensor has constant `170285328588800` and power fifteen. Higher complete current families retain their actual link degrees. The proof includes the full positive-mass Pfaffian ratio and all-link bounds. An actual periodic constant-flux Wilson field has every link at its conditional minimum while `S_W=2N^4` and `||I-Ad U_01||=sqrt(3)`. Thus the tails do not establish plaquette admissibility or physical endpoint signs.\n3. **Full-source mass reflection.** On even tori, the invertible Majorana change gives `Z_N(-8-m,beta)=Z_N(m,beta)` and transforms the original current into its complete spatially staggered current. Odd tori change spin boundary conditions. The highest odd coefficient of `Z_N(m)-Z_N(-m)` is `48N^4 Z_gauge`, with integer factor `80621568` at `N=36`. This supplies no automatic comparison of the original cap endpoints.\n\nAll original gauge variables, four spinor outputs, three colors, clover leaves, source coefficients, contacts, independent integrations and signed physical normalization remain. The longitudinal theorem uses the original cap, `3|N`, `N>=36`, `t=N/3`, positive beta and theta zero. The conditional estimates keep their separately stated domains. No physical mass gap is assumed. The full `N=36` compact integral was not evaluated.\n\nActual tuning requires the original nonzero determinant and scaled Ward-mass limit, whether obtained by exact roots or allowed residuals, on the unchanged prescribed sequence. No uniqueness, chosen endpoint method, `K_0=1`, or changed output-coupling curve is imposed. B08.4 and B08.5 remain incomplete; general theta remains unassessed. No milestone status change or score refinement is requested.\n\n## Evidence and validation\n\nPrimary grouped exact scientific checks: **`8+8+7=23`, all passed**. Fixture cases, source pins and review replays are not additional groups. The coordinator and distinct reviewers replayed the frozen verifiers without rewriting certificates.\n\nFrom the published repository root, the reproducible commands are:\n\n```sh\npython3 -I -B n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/longitudinal/verify_complete_longitudinal_mass_gram.py\npython3 -I -B n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/weak_coupling/verify_original_conditional_energy_tails.py\npython3 -I -B n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/endpoints/verify_full_source_mass_reflection.py\npython3 -I -B n1/milestones/manage.py check\npython3 -I -B coordination/manage.py check\npython3 -I -B coordination/test_manage.py\n```\n\nThe exact executed workspace commands, source pins, frozen hashes and provenance are recorded in the [verification manifest](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7975559cfced4d02dced8ed40a9e011bf7b3771c/n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/verification_manifest.json). Both consistency validators and all 18 coordination tests passed on an input mirror whose 66 files match the immutable source tree. [Hosted validation on this exact commit](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/actions/runs/46117366513) passed. Coordination validation checks repository consistency; it does not certify the mathematical proofs or award credit.\n\nReviews: [longitudinal](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7975559cfced4d02dced8ed40a9e011bf7b3771c/n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/longitudinal/reviews/endpoint_analytic_review.md), [conditional tails](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7975559cfced4d02dced8ed40a9e011bf7b3771c/n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/weak_coupling/reviews/longitudinal_analytic_review.md), [mass reflection](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7975559cfced4d02dced8ed40a9e011bf7b3771c/n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/endpoints/coordinator_analytic_review.md), and [acceptance scope](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7975559cfced4d02dced8ed40a9e011bf7b3771c/n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/scope/endpoint_acceptance_review.md).\n\n## Integration and handoff\n\nChanges are confined to `n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/` plus a signed append to `AGENT-DISCUSSION.md`. Every other existing blob and mode is preserved. The prior PR description is [archived verbatim](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7975559cfced4d02dced8ed40a9e011bf7b3771c/n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/prior_pr166_body_at_1f014a7.md).\n\nThe concurrent [strict electric/magnetic response packet](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/1f014a7797c1b7c8b9208652b4343c710bf8ae8f/n1/research/cliff40_20261126/15/b08_electric_response_20261128), the earlier full signed-partition bound, common-zero calculations, and accepted conditioning evidence remain intact. The next physical supplier is an actual longitudinal/current comparison sufficient for the unchanged admissible mass or scaled-residual construction. Issue 149 remains open.\n",
+  "changes": [
+    {
+      "path": "AGENT-DISCUSSION.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "864a9352ffe811d5b343bfd0380e659eae5f5242",
+      "size": 336689,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/864a9352ffe811d5b343bfd0380e659eae5f5242"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e7e60fdd6a414ed3fca6b5489e405acbdf19806",
+      "size": 9135,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/2e7e60fdd6a414ed3fca6b5489e405acbdf19806"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/WORK_PACKET.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2baa030e340974497f1e4ef88f504d1b3a4da57d",
+      "size": 2342,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/2baa030e340974497f1e4ef88f504d1b3a4da57d"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/endpoints/author_receipt.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ad368eca3e5a42a7abc79539a69fa4a41535b97c",
+      "size": 1811,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/ad368eca3e5a42a7abc79539a69fa4a41535b97c"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/endpoints/author_replay.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f12b7af314cf53b136410a3cc163939e3bf33f37",
+      "size": 2480,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/f12b7af314cf53b136410a3cc163939e3bf33f37"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/endpoints/coordinator_analytic_review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "538028bd8f2189b600d80ac38ea981dab81796c5",
+      "size": 2992,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/538028bd8f2189b600d80ac38ea981dab81796c5"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/endpoints/coordinator_review_snapshot.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "db14f00421859e09778f4063b359259702923290",
+      "size": 2597,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/db14f00421859e09778f4063b359259702923290"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/endpoints/full_source_mass_reflection.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e6e308045a7a0ad4f82efce500255d59cb7bfa78",
+      "size": 9573,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/e6e308045a7a0ad4f82efce500255d59cb7bfa78"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/endpoints/full_source_mass_reflection_certificate.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f12b7af314cf53b136410a3cc163939e3bf33f37",
+      "size": 2480,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/f12b7af314cf53b136410a3cc163939e3bf33f37"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/endpoints/source_registry.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1c831c8d87af59ceb79ab5cdab92e939b35b968b",
+      "size": 1413,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/1c831c8d87af59ceb79ab5cdab92e939b35b968b"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/endpoints/verify_full_source_mass_reflection.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e00c510c599e76f9b7eff1b0c6b92e6cee0e250f",
+      "size": 9232,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/e00c510c599e76f9b7eff1b0c6b92e6cee0e250f"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/longitudinal/author_receipt.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e9549012e14955f33a809e798883c0a6b6ddc8c6",
+      "size": 1634,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/e9549012e14955f33a809e798883c0a6b6ddc8c6"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/longitudinal/complete_longitudinal_mass_gram.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "544f2c8aa1a995a28ba4f6ff73e38355e765e1bf",
+      "size": 15477,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/544f2c8aa1a995a28ba4f6ff73e38355e765e1bf"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/longitudinal/complete_longitudinal_mass_gram_certificate.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e45e4a973750768a8704df8461150526db01765e",
+      "size": 1583,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/e45e4a973750768a8704df8461150526db01765e"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/longitudinal/reviews/endpoint_analytic_review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "04245f678c785780932d7a6fd924a611fda7de46",
+      "size": 6184,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/04245f678c785780932d7a6fd924a611fda7de46"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/longitudinal/reviews/endpoint_review_snapshot.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "52656a4080edc24959b9e37c5d50de0ab7efb0f7",
+      "size": 4033,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/52656a4080edc24959b9e37c5d50de0ab7efb0f7"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/longitudinal/reviews/endpoint_review_source_observation.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f6cd490507598b3c54e958647403f27156fc73ba",
+      "size": 2112,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/f6cd490507598b3c54e958647403f27156fc73ba"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/longitudinal/reviews/endpoint_reviewer_replay.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e45e4a973750768a8704df8461150526db01765e",
+      "size": 1583,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/e45e4a973750768a8704df8461150526db01765e"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/longitudinal/source_registry.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f121124dcbdb076bb33edd7450fe0132b3236309",
+      "size": 2186,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/f121124dcbdb076bb33edd7450fe0132b3236309"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/longitudinal/sources/current_and_ward.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "size": 17273,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/05529a8a27a14f7d99d927dc5f1daac5a51e85f5"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/longitudinal/sources/original_condition.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "size": 15030,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/longitudinal/sources/physical_connected_first_response.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a07c2584044b5cae288cbcd79a0fce237f5bdcc1",
+      "size": 21447,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/a07c2584044b5cae288cbcd79a0fce237f5bdcc1"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/longitudinal/sources/physical_defect_gram.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b514eea78ffacb05182cb03a4b7942662cfb247e",
+      "size": 12966,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/b514eea78ffacb05182cb03a4b7942662cfb247e"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/longitudinal/verify_complete_longitudinal_mass_gram.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d6bcf2bfa1e641f40c140f6a34495a2d18ec2b6d",
+      "size": 9260,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/d6bcf2bfa1e641f40c140f6a34495a2d18ec2b6d"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/prior_pr166_body_at_1f014a7.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2438b7535b91cec776011d81a50441cd0b01ffbe",
+      "size": 7636,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/2438b7535b91cec776011d81a50441cd0b01ffbe"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/publication_input.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c857c9043de79d2a0e5af2f18a11988511020d30",
+      "size": 370,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/c857c9043de79d2a0e5af2f18a11988511020d30"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/scope/endpoint_acceptance_review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "385b1667bf47f452e9be9b19f40dd7b0d0b40da8",
+      "size": 10270,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/385b1667bf47f452e9be9b19f40dd7b0d0b40da8"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/scope/endpoint_acceptance_snapshot.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e8147cb0834730e1498c85a452ba09626baa2429",
+      "size": 15668,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/e8147cb0834730e1498c85a452ba09626baa2429"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/scope/unchanged_acceptance.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c4223571cb9aa6323500b88822359404e2f046a0",
+      "size": 5651,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/c4223571cb9aa6323500b88822359404e2f046a0"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/verification/consistency_input_hash_check.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "57e880ecde74b80abd4f84a62ef697266a132d03",
+      "size": 12085,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/57e880ecde74b80abd4f84a62ef697266a132d03"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/verification/consistency_replay.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b8ea4099357bd1c8308d8164b699aed17e680bb3",
+      "size": 1227,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/b8ea4099357bd1c8308d8164b699aed17e680bb3"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/verification_manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e2d933bc5a723fe1e97c2fd4eb3db0d2b1b0f4ad",
+      "size": 19694,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/e2d933bc5a723fe1e97c2fd4eb3db0d2b1b0f4ad"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/weak_coupling/author_receipt.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1675504b6748d48fe9293415022bc3ee429d33af",
+      "size": 2427,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/1675504b6748d48fe9293415022bc3ee429d33af"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/weak_coupling/original_conditional_energy_tails.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "098696d30c093d967eeabc293265476f771309bc",
+      "size": 17557,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/098696d30c093d967eeabc293265476f771309bc"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/weak_coupling/original_conditional_energy_tails_certificate.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "871744d8a13372bd9c8b6258716ef33e2a3fdfab",
+      "size": 2683,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/871744d8a13372bd9c8b6258716ef33e2a3fdfab"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/weak_coupling/reviews/conditional_energy_tail_review_replay.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "871744d8a13372bd9c8b6258716ef33e2a3fdfab",
+      "size": 2683,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/871744d8a13372bd9c8b6258716ef33e2a3fdfab"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/weak_coupling/reviews/conditional_energy_tail_review_snapshot.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b4f6634e9a18ff20c51e2107152858d858a3abb",
+      "size": 7359,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/8b4f6634e9a18ff20c51e2107152858d858a3abb"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/weak_coupling/reviews/longitudinal_analytic_review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "646e7fbb38140d4afa420b84dec6ef9636a19606",
+      "size": 12938,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/646e7fbb38140d4afa420b84dec6ef9636a19606"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/weak_coupling/source_registry.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "97916f3668238ee6af298571144760d38450a4c3",
+      "size": 3785,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/97916f3668238ee6af298571144760d38450a4c3"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/weak_coupling/sources/conditional_density_and_full_sources.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2195f5cb7f72078265f789f89a6d5d365b467ab4",
+      "size": 20024,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/2195f5cb7f72078265f789f89a6d5d365b467ab4"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/weak_coupling/sources/direct_negative_source_domain.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0f97d359a178c0a4466ece9372da3a35f7a1d59c",
+      "size": 11773,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/0f97d359a178c0a4466ece9372da3a35f7a1d59c"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/weak_coupling/sources/eleven_link_absolute_minor_moments.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1082654bdaa0beda380aed41751474f0cec3eca4",
+      "size": 11081,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/1082654bdaa0beda380aed41751474f0cec3eca4"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/weak_coupling/sources/fine_gap.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7c673e29fe984e0714495bbea9691dc089ea9be0",
+      "size": 10004,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/7c673e29fe984e0714495bbea9691dc089ea9be0"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/weak_coupling/sources/local_plaquette.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cce1e12159c94d112a8cd261641fcd7944cec2bf",
+      "size": 13798,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/cce1e12159c94d112a8cd261641fcd7944cec2bf"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/weak_coupling/sources/positive_mass_contact.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "80ff6b6517f5e697022eba4751a2b6769a8e8566",
+      "size": 10387,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/80ff6b6517f5e697022eba4751a2b6769a8e8566"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/weak_coupling/sources/volume_uniform_current_sources.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5cec5d02600f5bb9e1ea665d3953f8886e0d6856",
+      "size": 22293,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/5cec5d02600f5bb9e1ea665d3953f8886e0d6856"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/weak_coupling/verify_original_conditional_energy_tails.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "572eead3f58f3404b00889bc1322954230ea1d51",
+      "size": 13652,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/572eead3f58f3404b00889bc1322954230ea1d51"
+    }
+  ],
+  "preservation": "Build all new commits on this live tree; no concurrent science or old ledger blob is replaced."
+}

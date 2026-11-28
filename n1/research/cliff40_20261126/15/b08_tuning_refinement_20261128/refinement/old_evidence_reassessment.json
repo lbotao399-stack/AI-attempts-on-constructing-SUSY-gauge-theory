@@ -1,0 +1,23 @@
+{
+  "old_route_totals": {
+    "native_original": "25",
+    "native_corners": "26",
+    "wilson_majorana": "202/5"
+  },
+  "same_input_evidence_candidate_totals_after_distinct_review": {
+    "native_original": "25",
+    "native_corners": "26",
+    "wilson_majorana": "2021/50"
+  },
+  "same_input_evidence_candidate_wilson_decimal": "40.42",
+  "accounting_recognition_of_prior_turn_theorems": "1/50",
+  "new_research_increment_in_this_revision": "0",
+  "remaining_actual_tuning_weight": "9/50",
+  "target_wilson_total_after_complete_original_B08_3": "203/5",
+  "target_wilson_decimal": "40.60",
+  "old_atomic_gates": 81,
+  "proposed_atomic_gates": 85,
+  "stable_original_milestones": 75,
+  "grand_total": "100",
+  "no_additional_parent_award": true
+}

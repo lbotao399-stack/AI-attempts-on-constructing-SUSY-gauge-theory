@@ -1,0 +1,15 @@
+{
+  "input_commit": "1f014a7797c1b7c8b9208652b4343c710bf8ae8f",
+  "decision": "accept",
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/tuning_analysis",
+  "proof_sha256": "760e810858d734b4083d80b9b64ae91a882f1da91829429676c4958315bbb141",
+  "review_sha256": "38f93bbba10a4c71ee1a40c2e285fed13d2865a400b2ae5358119f12e538db36",
+  "reviewer_program_sha256": "75a1b14087ef041e3544aa488e362488811e28d107c9846ab0b221beab6733db",
+  "review_checks_sha256": "78a6017cf4a9142e7076614164dafdd64d679f19ba24cd664b582a37a3f7598d",
+  "scientific_groups_passed": 6,
+  "scientific_internal_assertions": 44,
+  "provenance_source_pins_counted_separately": 6,
+  "command": "python split20-tuning/review_centered_beta_response.py --proof split20-science/centered_complete_physical_beta_response.md --registry split20-science/source_registry.json --input-tree split20_input_tree.json --output split20-tuning/centered_beta_response_review_checks.json",
+  "no_tuning_witness_or_credit_claimed": true,
+  "author_freeze_confirmed": true
+}

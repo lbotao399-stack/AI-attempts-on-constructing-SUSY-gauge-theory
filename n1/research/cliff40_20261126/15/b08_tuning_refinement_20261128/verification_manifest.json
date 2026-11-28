@@ -1,0 +1,176 @@
+{
+  "human_operator": "Li Botao",
+  "actual_ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "coordinator": "/root",
+  "date": "2026-11-27",
+  "timezone": "America/Los_Angeles",
+  "host_date_utc": "2026-11-28",
+  "scientific_and_scoring_input": "1f014a7797c1b7c8b9208652b4343c710bf8ae8f",
+  "concurrent_publication_base": "7975559cfced4d02dced8ed40a9e011bf7b3771c",
+  "concurrent_publication_tree": "48aeff79f959248da91b807de12c863a82a712df",
+  "primary_scientific_group_count": 20,
+  "internal_assertions_not_additional_groups": 248,
+  "programs": [
+    {
+      "name": "centered_complete_response",
+      "proof": {
+        "path": "physical/centered_complete_physical_beta_response.md",
+        "bytes": 20599,
+        "sha256": "760e810858d734b4083d80b9b64ae91a882f1da91829429676c4958315bbb141",
+        "git_blob": "db1569517a834f805107145c09a8b04b1a34ee5a"
+      },
+      "verifier": {
+        "path": "physical/verify_centered_complete_physical_beta_response.py",
+        "bytes": 17284,
+        "sha256": "e4954ef2f46c0ada684fe5f91725ec78d82dd14d59ff4f1d5b61f6fd4a7e3bad",
+        "git_blob": "cadaaeb7aa70af87591f9214386504dc5e6abda6"
+      },
+      "groups": 9,
+      "internal_assertions": 106,
+      "coordinator_replay": "passed on exact staged bytes",
+      "physical_integral_executed": false
+    },
+    {
+      "name": "positive_mass_complete_moments",
+      "proof": {
+        "path": "physical/positive_mass_complete_casimir_moments.md",
+        "bytes": 17201,
+        "sha256": "cee93e76f44e85c520a250f73d32f44c14ba54be3282ce31da79856a73c9ca27",
+        "git_blob": "73a0e5e8e9d6a584c8c56ea4fcdb19302faf22cd"
+      },
+      "verifier": {
+        "path": "physical/verify_positive_mass_complete_casimir_moments.py",
+        "bytes": 18033,
+        "sha256": "da4b113ca00ab26ac4a5613909d4f56c99c25f51ad41c65282aa2169e92cc048",
+        "git_blob": "9493c5989b8c53451c422431cf238fc5a9dcb1cf"
+      },
+      "groups": 8,
+      "internal_assertions": 130,
+      "coordinator_replay": "passed on exact staged bytes",
+      "physical_integral_executed": false
+    },
+    {
+      "name": "complete_reference_margin",
+      "proof": {
+        "path": "reference/electric_magnetic_comparison_research.md",
+        "bytes": 10798,
+        "sha256": "e21a696a6d9541d3994e51f62760e36a50113a6a8dbb1ac22e95173d941fb904",
+        "git_blob": "2db99b8729daa0a5bdd685951aa2101985c9f69e"
+      },
+      "verifier": {
+        "path": "reference/verify_electric_magnetic_reference_margin.py",
+        "bytes": 4008,
+        "sha256": "e9fdb6a71d7793615b44cd741f55bb6ad95370743c85b8f3f45134b48bacaf97",
+        "git_blob": "594f1ad93942fa89f86d89b3eed8572b0cf64375"
+      },
+      "groups": 3,
+      "internal_assertions": 12,
+      "coordinator_replay": "passed on exact staged bytes",
+      "physical_integral_executed": false
+    }
+  ],
+  "distinct_reviews": [
+    {
+      "path": "reviews/centered_beta_response_analytic_review.md",
+      "bytes": 10857,
+      "sha256": "38f93bbba10a4c71ee1a40c2e285fed13d2865a400b2ae5358119f12e538db36",
+      "git_blob": "4516619925c47fed9dba097529cd1a0af83057cc",
+      "author": "/root/independent_science",
+      "reviewer": "/root/tuning_analysis",
+      "separate_reviewer_groups": 6,
+      "review_assertions": 44
+    },
+    {
+      "path": "reviews/positive_mass_casimir_analytic_review.md",
+      "bytes": 11957,
+      "sha256": "da118af9f934a6342e3581e60743859dbe53b780b499ae3c4e6090c1e8dab052",
+      "git_blob": "643e9bd746e27b6e687db0e9e75556c41db96fda",
+      "author": "/root/independent_science",
+      "reviewer": "/root/tuning_analysis",
+      "separate_reviewer_groups": 6,
+      "review_assertions": 45
+    },
+    {
+      "path": "reviews/reference_margin_analytic_review.md",
+      "bytes": 4088,
+      "sha256": "590278e4349136ef53a5d09c202eebd54e4936df683521ec8ec45c2d14da034d",
+      "git_blob": "ed400e274465a11ddbb4a36d900e42674380ba21",
+      "author": "/root/tuning_analysis",
+      "reviewer": "/root",
+      "reviewer_replayed_primary": true
+    },
+    {
+      "path": "refinement/scientific_scope_review.md",
+      "bytes": 11852,
+      "sha256": "5b530c05ae54138c852a4a3dec38b6d17004680c21a12a57fbe7b4f8a19eca99",
+      "git_blob": "fd7914e3d2d519efc411c0951f58c58cb36ee04c",
+      "proposal_author": "/root/acceptance_audit",
+      "reviewer": "/root/tuning_analysis"
+    },
+    {
+      "path": "integration/implementation_design_review.md",
+      "bytes": 11657,
+      "sha256": "aca383ff7d5399ad3601bf489b9213965a144598aced9324b222fa4332265b00",
+      "git_blob": "01496de8dc0393ff9810c32d5926bf654ea0d293",
+      "implementation_author": "/root",
+      "reviewer": "/root/acceptance_audit",
+      "scope": "static design only; actual application reviewed separately"
+    }
+  ],
+  "source_pins_excluded_from_scientific_count": {
+    "centered": 6,
+    "positive_mass": 7,
+    "positive_mass_new_dependency": 1,
+    "reference": 5
+  },
+  "bookkeeping_before_application": {
+    "original_milestone_check": "passed,202/5",
+    "coordination_check": "passed",
+    "coordination_tests": 18,
+    "existing_refined_scoring_tests": 7,
+    "new_historical_test": 1
+  },
+  "preservation_input": {
+    "milestone_tree": "08691f09f9d764616d18457665b66746304329f2",
+    "files": 104,
+    "old_ledger": "4a0f975695c375749f5ec003b4810b16af37dee8",
+    "old_assessment": "6129dd40cc2124f3e68b995aec6caff7312fae50"
+  },
+  "operational_and_review_corrections": [
+    "Initial historical-test invocation lacked local historical ledger materialization. Exact Git blobs were fetched; no archived bytes were changed.",
+    "The first new historical regression incorrectly compared the newest renderer against old archived formatting. Review corrected it to each archive with its own manager and unchanged newest-versus-prior behavior. Both assertions pass.",
+    "An isolated-mode module-name test invocation could not import n1. Running the actual test file with -k historical passes.",
+    "Two old standalone suites already fail on the input map because they hardcode older40.3/40.32 current-map fixtures. This was reproduced with the original manager; their files are preserved.",
+    "The static reviewer found a missing accounting-anchor bypass. The updated guards reject it; full real-candidate tests remain required."
+  ],
+  "accounting_proposal": {
+    "old_map": "1.3.0",
+    "new_map": "1.4.0",
+    "old_score": {
+      "numerator": 202,
+      "denominator": 5
+    },
+    "same_evidence_new_score": {
+      "numerator": 2021,
+      "denominator": 50
+    },
+    "accounting_increment": {
+      "numerator": 1,
+      "denominator": 50
+    },
+    "new_mathematical_score_increment": {
+      "numerator": 0,
+      "denominator": 1
+    },
+    "target40_60_reached": false
+  },
+  "application_status": "pending actual immutable review pin and distinct applied-output audit",
+  "hosted_validation_status": "pending exact submitted commit; no prepublication pass claim",
+  "limitations": [
+    "No actual endpoint sign",
+    "No actual admissible tuned mass or prescribed simultaneous residual sequence",
+    "No fullN36 physical integral",
+    "No B08.4/B08.5 completion",
+    "No general-theta assessment"
+  ]
+}

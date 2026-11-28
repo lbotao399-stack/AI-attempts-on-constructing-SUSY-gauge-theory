@@ -1,0 +1,236 @@
+{
+  "schema": "positive-mass-complete-casimir-exact-checks-v1",
+  "input_commit": "1f014a7797c1b7c8b9208652b4343c710bf8ae8f",
+  "author": "ChatGPT GPT-6 Astra Pro /root/independent_science",
+  "human_operator": "Li Botao",
+  "primary_scientific_group_count": 8,
+  "assertions_inside_groups_not_additional_checks": 130,
+  "checks": [
+    {
+      "name": "arbitrary_order_complete_series_and_Riccati",
+      "passed": true,
+      "assertions_inside_group": 5,
+      "detail": {
+        "arbitrary_order_and_index": true,
+        "complete_series_recursions_not_a_truncated_definition": true
+      }
+    },
+    {
+      "name": "strict_general_order_Riccati_sandwich",
+      "passed": true,
+      "assertions_inside_group": 9,
+      "detail": {
+        "first_crossing_proof_is_in_note": true,
+        "strict_initial_sign_at_every_nonnegative_integer_order": true
+      }
+    },
+    {
+      "name": "all_label_doubling_lower_bound_and_full_product",
+      "passed": true,
+      "assertions_inside_group": 9,
+      "detail": {
+        "every_label_including_zero_is_retained": true,
+        "full_telescoping_product": "j=1,...,l",
+        "coefficient": "l(l+2)/(4beta+8l+4)"
+      }
+    },
+    {
+      "name": "vacuum_scalar_bound_and_complete_replica_normalization",
+      "passed": true,
+      "assertions_inside_group": 11,
+      "detail": {
+        "positivity_is_original_vacuum_only": true,
+        "unbounded_multiplier_is_controlled_by_complete_weighted_half_kernel": true,
+        "replicated_kernel_changes_one_column_with_N_plaquettes": true,
+        "marked_Pfaffian_minors_are_not_assumed_positive": true,
+        "Holder_and_kernel_composition_are_analytic_claims_in_note": true
+      }
+    },
+    {
+      "name": "pointwise_all_label_all_integer_moment_envelope",
+      "passed": true,
+      "assertions_inside_group": 11,
+      "detail": {
+        "every_positive_integer_moment_order": true,
+        "two_ranges_cover_all_labels_without_restricting_state": true,
+        "complete_exponential_moment_price": "2sqrt2<3",
+        "moment_bound": "3(9p sqrt(beta))^p"
+      }
+    },
+    {
+      "name": "complete_electric_and_kinetic_moments_with_full_source_budget",
+      "passed": true,
+      "assertions_inside_group": 14,
+      "detail": {
+        "original_electric_primitive_commutators_are_retained": true,
+        "complete_local_pair_budget": "2^28 at b=beta",
+        "all_kinetic_spatial_source_and_normalization_marks": true,
+        "constant13_retains_spatial_and_density_terms": true,
+        "no_new_source_minor_positivity_claim": true
+      }
+    },
+    {
+      "name": "complete_defect_products_ratios_and_prescribed_coupling",
+      "passed": true,
+      "assertions_inside_group": 11,
+      "detail": {
+        "source_separation": "t=N/3",
+        "mass_is_fixed_in_beta_derivatives": true,
+        "every_cubic_source_derivative_is_retained": true,
+        "products_are_independent_full_integrations": true,
+        "relative_denominator_is_not_removed": true,
+        "negative_mass_endpoint_is_outside_this_positivity_proof": true
+      }
+    },
+    {
+      "name": "rational_intervals_for_complete_Bessel_and_exponential_series",
+      "passed": true,
+      "assertions_inside_group": 60,
+      "detail": {
+        "doubling_cases": [
+          {
+            "beta": 4,
+            "label": 0,
+            "all_label_doubling_fixture": true,
+            "strictly_positive_infinite_tails_retained": true
+          },
+          {
+            "beta": 4,
+            "label": 1,
+            "all_label_doubling_fixture": true,
+            "strictly_positive_infinite_tails_retained": true
+          },
+          {
+            "beta": 4,
+            "label": 2,
+            "all_label_doubling_fixture": true,
+            "strictly_positive_infinite_tails_retained": true
+          },
+          {
+            "beta": 4,
+            "label": 8,
+            "all_label_doubling_fixture": true,
+            "strictly_positive_infinite_tails_retained": true
+          },
+          {
+            "beta": 4,
+            "label": 16,
+            "all_label_doubling_fixture": true,
+            "strictly_positive_infinite_tails_retained": true
+          },
+          {
+            "beta": 4,
+            "label": 64,
+            "all_label_doubling_fixture": true,
+            "strictly_positive_infinite_tails_retained": true
+          },
+          {
+            "beta": 16,
+            "label": 0,
+            "all_label_doubling_fixture": true,
+            "strictly_positive_infinite_tails_retained": true
+          },
+          {
+            "beta": 16,
+            "label": 1,
+            "all_label_doubling_fixture": true,
+            "strictly_positive_infinite_tails_retained": true
+          },
+          {
+            "beta": 16,
+            "label": 2,
+            "all_label_doubling_fixture": true,
+            "strictly_positive_infinite_tails_retained": true
+          },
+          {
+            "beta": 16,
+            "label": 8,
+            "all_label_doubling_fixture": true,
+            "strictly_positive_infinite_tails_retained": true
+          },
+          {
+            "beta": 16,
+            "label": 16,
+            "all_label_doubling_fixture": true,
+            "strictly_positive_infinite_tails_retained": true
+          },
+          {
+            "beta": 16,
+            "label": 64,
+            "all_label_doubling_fixture": true,
+            "strictly_positive_infinite_tails_retained": true
+          },
+          {
+            "beta": 64,
+            "label": 0,
+            "all_label_doubling_fixture": true,
+            "strictly_positive_infinite_tails_retained": true
+          },
+          {
+            "beta": 64,
+            "label": 1,
+            "all_label_doubling_fixture": true,
+            "strictly_positive_infinite_tails_retained": true
+          },
+          {
+            "beta": 64,
+            "label": 2,
+            "all_label_doubling_fixture": true,
+            "strictly_positive_infinite_tails_retained": true
+          },
+          {
+            "beta": 64,
+            "label": 8,
+            "all_label_doubling_fixture": true,
+            "strictly_positive_infinite_tails_retained": true
+          },
+          {
+            "beta": 64,
+            "label": 16,
+            "all_label_doubling_fixture": true,
+            "strictly_positive_infinite_tails_retained": true
+          },
+          {
+            "beta": 64,
+            "label": 64,
+            "all_label_doubling_fixture": true,
+            "strictly_positive_infinite_tails_retained": true
+          }
+        ],
+        "Riccati_orders_per_beta": [
+          0,
+          1,
+          2,
+          8,
+          16,
+          64
+        ],
+        "trivial_character_scalar_ratio_checked_without_float_square_root": true,
+        "finite_checks_supplement_analytic_all_label_proof": true,
+        "no_physical_integral_evaluated_or_replaced": true
+      }
+    }
+  ],
+  "provenance_excluded_from_primary_count": [
+    {
+      "name": "input_bytes_and_separate_new_dependency",
+      "passed": true,
+      "source_files": 7,
+      "newly_authored_dependencies": 1,
+      "registry_sha256": "3a95f8b5b54cab88de6d3a94d868a976a27d9051b4002c3294aa88b447a9ab38",
+      "excluded_from_primary_scientific_count": true
+    }
+  ],
+  "proof": {
+    "bytes": 17201,
+    "sha256": "cee93e76f44e85c520a250f73d32f44c14ba54be3282ce31da79856a73c9ca27",
+    "git_blob": "73a0e5e8e9d6a584c8c56ea4fcdb19302faf22cd"
+  },
+  "verifier": {
+    "bytes": 18033,
+    "sha256": "da4b113ca00ab26ac4a5613909d4f56c99c25f51ad41c65282aa2169e92cc048",
+    "git_blob": "9493c5989b8c53451c422431cf238fc5a9dcb1cf"
+  },
+  "scope": "Complete actual positive-mass physical Casimir exponential and integer moments, original electric derivative moments, centered kinetic marks and complete absolute current, cubic-defect and determinant beta-response estimates. Analytic Holder, vacuum positivity and full marked-source placement remain necessary.",
+  "acceptance_boundary": "No source-marked Pfaffian positivity, negative-mass comparison, relative endpoint tolerance, original numerator sign, admissible tuning crossing or critical trajectory is supplied. This result changes no score or canonical metadata."
+}

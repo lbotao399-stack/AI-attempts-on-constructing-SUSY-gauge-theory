@@ -1,0 +1,17 @@
+{
+  "decision": "accept",
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/tuning_analysis",
+  "input_commit": "1f014a7797c1b7c8b9208652b4343c710bf8ae8f",
+  "proof_sha256": "cee93e76f44e85c520a250f73d32f44c14ba54be3282ce31da79856a73c9ca27",
+  "review_sha256": "da118af9f934a6342e3581e60743859dbe53b780b499ae3c4e6090c1e8dab052",
+  "reviewer_program_sha256": "e886129540f263966dff5d7b2a26aff83f6fd0cbe913f14366cf1f6c5e52bb6d",
+  "review_checks_sha256": "e52935210e5a4937a33b3ec44484446b146e747f409e49cee7874df68213031c",
+  "scientific_groups_passed": 6,
+  "scientific_internal_assertions": 45,
+  "provenance_input_source_pins_counted_separately": 7,
+  "newly_authored_dependency_pins_counted_separately": 1,
+  "author_freeze_confirmed": true,
+  "scope_correction": "Explicit t=N/3 added before review; final reporting-only edits separately accepted.",
+  "command": "python split20-tuning/review_positive_mass_casimir.py --proof split20-science/positive_mass_complete_casimir_moments.md --registry split20-science/positive_mass_casimir_source_registry.json --input-tree split20_input_tree.json --output split20-tuning/positive_mass_casimir_review_checks.json",
+  "no_tuning_witness_or_completion_credit": true
+}

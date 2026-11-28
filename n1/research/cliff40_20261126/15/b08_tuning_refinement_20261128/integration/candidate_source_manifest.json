@@ -1,0 +1,29 @@
+{
+  "copies": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/integration/candidate_sources/n1/milestones/manage.py",
+      "application_path": "n1/milestones/manage.py",
+      "sha256": "9bbe325760141d0184725ff6c2b51a0b08846236dbeace199c4a0198977a2549",
+      "git_blob": "79199f63d6b34404779c96925d855ffddd0f4f9f"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/integration/candidate_sources/coordination/manage.py",
+      "application_path": "coordination/manage.py",
+      "sha256": "5e3820a4f31c069ed3af015d3764d9c5aaa31eecd2dc4ebb8493cbafa08ea8e3",
+      "git_blob": "87c3aa83e624d7f883b6ddd82ba6fe0d5bf5fb14"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/integration/candidate_sources/n1/milestones/test_tuning_refinement_scoring.py",
+      "application_path": "n1/milestones/test_tuning_refinement_scoring.py",
+      "sha256": "0c1a42dbe10ecc1407ae75eb36773760c4bf7c0483948a98222b6f97a141bf93",
+      "git_blob": "35ef5b6294f3532601f285dc1fe88bb2a4ffb11d"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/integration/candidate_sources/.github/workflows/coordination.yml",
+      "application_path": ".github/workflows/coordination.yml",
+      "sha256": "a656fdf71961d033af0ddbf31c46e2d8ad9c38c6cf70208ef57b9721571ab964",
+      "git_blob": "44d511b78b1f6a780f50b19cab023d3e326585ad"
+    }
+  ],
+  "purpose": "Byte-exact reviewed implementation staged before accounting application; active source files are unchanged in the science commit."
+}

@@ -1,0 +1,233 @@
+{
+  "schema": "centered-complete-physical-beta-response-exact-checks-v1",
+  "input_commit": "1f014a7797c1b7c8b9208652b4343c710bf8ae8f",
+  "author": "ChatGPT GPT-6 Astra Pro /root/independent_science",
+  "human_operator": "Li Botao",
+  "primary_scientific_group_count": 9,
+  "assertions_inside_groups_not_additional_checks": 106,
+  "checks": [
+    {
+      "name": "complete_Bessel_series_coefficient_recurrences",
+      "passed": true,
+      "assertions_inside_group": 6,
+      "detail": {
+        "arbitrary_nonnegative_order_and_series_index": true,
+        "no_character_or_field_series_is_truncated": true
+      }
+    },
+    {
+      "name": "quotient_ODE_integral_and_Riccati_identities",
+      "passed": true,
+      "assertions_inside_group": 4,
+      "detail": {
+        "integration_constant_at_zero": 1,
+        "monotonicity_uses_the_complete_positive_series": true
+      }
+    },
+    {
+      "name": "strict_Riccati_subsolution_and_initial_sign",
+      "passed": true,
+      "assertions_inside_group": 6,
+      "detail": {
+        "comparison_is_strict_for_every_positive_beta": true,
+        "initial_Taylor_coefficient_is_exact": "1/48",
+        "Taylor_check_does_not_replace_the_global_comparison_proof": true
+      }
+    },
+    {
+      "name": "universal_constant_and_complete_heat_comparison",
+      "passed": true,
+      "assertions_inside_group": 7,
+      "detail": {
+        "all_original_labels": true,
+        "heat_operator_is_only_a_comparison": true,
+        "character_limit_is_proved_by_original_Haar_concentration": true
+      }
+    },
+    {
+      "name": "complete_slab_centering_and_all_source_derivatives",
+      "passed": true,
+      "assertions_inside_group": 10,
+      "detail": {
+        "operator_order_is_noncommutative": true,
+        "both_electric_orders_and_every_derivative_term_remain": true,
+        "two_step_and_padded_four_step_sources_count_full_period": true,
+        "explicit_cubic_coefficient_derivative": "-1/beta^2",
+        "physical_Ward_identity_is_imported_not_inferred_from_word_algebra": true
+      }
+    },
+    {
+      "name": "full_physical_moment_and_complete_response_budget",
+      "passed": true,
+      "assertions_inside_group": 13,
+      "detail": {
+        "spatial_bonds": "3N^3",
+        "kinetic_halves_in_complete_word": "2N",
+        "complete_connected_price": "4N times centered score plus13N^4",
+        "source_density_commutators_and_explicit_electric_beta_marks_retained": true,
+        "no_signal_floor_or_positive_Pfaffian_assumption": true
+      }
+    },
+    {
+      "name": "both_original_endpoints_and_positive_mass_improvement",
+      "passed": true,
+      "assertions_inside_group": 8,
+      "detail": {
+        "running_coupling_requires_log_N_at_least_K0": true,
+        "original_mass_endpoints": [
+          "-1/2592",
+          "1/2592"
+        ],
+        "negative_mass_price_remains_explicit": true,
+        "old_and_new_bounds_are_combined_by_their_minimum": true
+      }
+    },
+    {
+      "name": "original_connected_ratios_defect_and_independent_products",
+      "passed": true,
+      "assertions_inside_group": 7,
+      "detail": {
+        "all_normalization_derivatives_retained": true,
+        "amplitude_products_are_independent_complete_integrals": true,
+        "signal_denominators_are_not_bounded_away_from_zero_here": true
+      }
+    },
+    {
+      "name": "rational_enclosures_of_complete_Bessel_series",
+      "passed": true,
+      "assertions_inside_group": 45,
+      "detail": {
+        "cases": [
+          {
+            "beta": 4,
+            "label": 1,
+            "complete_series_geometric_tail_retained": true,
+            "positive_centered_log_derivative_certified": true,
+            "stated_rational_upper_bound_certified": true
+          },
+          {
+            "beta": 4,
+            "label": 2,
+            "complete_series_geometric_tail_retained": true,
+            "positive_centered_log_derivative_certified": true,
+            "stated_rational_upper_bound_certified": true
+          },
+          {
+            "beta": 4,
+            "label": 3,
+            "complete_series_geometric_tail_retained": true,
+            "positive_centered_log_derivative_certified": true,
+            "stated_rational_upper_bound_certified": true
+          },
+          {
+            "beta": 4,
+            "label": 8,
+            "complete_series_geometric_tail_retained": true,
+            "positive_centered_log_derivative_certified": true,
+            "stated_rational_upper_bound_certified": true
+          },
+          {
+            "beta": 4,
+            "label": 16,
+            "complete_series_geometric_tail_retained": true,
+            "positive_centered_log_derivative_certified": true,
+            "stated_rational_upper_bound_certified": true
+          },
+          {
+            "beta": 16,
+            "label": 1,
+            "complete_series_geometric_tail_retained": true,
+            "positive_centered_log_derivative_certified": true,
+            "stated_rational_upper_bound_certified": true
+          },
+          {
+            "beta": 16,
+            "label": 2,
+            "complete_series_geometric_tail_retained": true,
+            "positive_centered_log_derivative_certified": true,
+            "stated_rational_upper_bound_certified": true
+          },
+          {
+            "beta": 16,
+            "label": 3,
+            "complete_series_geometric_tail_retained": true,
+            "positive_centered_log_derivative_certified": true,
+            "stated_rational_upper_bound_certified": true
+          },
+          {
+            "beta": 16,
+            "label": 8,
+            "complete_series_geometric_tail_retained": true,
+            "positive_centered_log_derivative_certified": true,
+            "stated_rational_upper_bound_certified": true
+          },
+          {
+            "beta": 16,
+            "label": 16,
+            "complete_series_geometric_tail_retained": true,
+            "positive_centered_log_derivative_certified": true,
+            "stated_rational_upper_bound_certified": true
+          },
+          {
+            "beta": 64,
+            "label": 1,
+            "complete_series_geometric_tail_retained": true,
+            "positive_centered_log_derivative_certified": true,
+            "stated_rational_upper_bound_certified": true
+          },
+          {
+            "beta": 64,
+            "label": 2,
+            "complete_series_geometric_tail_retained": true,
+            "positive_centered_log_derivative_certified": true,
+            "stated_rational_upper_bound_certified": true
+          },
+          {
+            "beta": 64,
+            "label": 3,
+            "complete_series_geometric_tail_retained": true,
+            "positive_centered_log_derivative_certified": true,
+            "stated_rational_upper_bound_certified": true
+          },
+          {
+            "beta": 64,
+            "label": 8,
+            "complete_series_geometric_tail_retained": true,
+            "positive_centered_log_derivative_certified": true,
+            "stated_rational_upper_bound_certified": true
+          },
+          {
+            "beta": 64,
+            "label": 16,
+            "complete_series_geometric_tail_retained": true,
+            "positive_centered_log_derivative_certified": true,
+            "stated_rational_upper_bound_certified": true
+          }
+        ],
+        "finite_cases_supplement_not_replace_all_label_proof": true,
+        "each_series_has_an_explicit_nonzero_upper_tail": true
+      }
+    }
+  ],
+  "provenance_excluded_from_primary_count": [
+    {
+      "name": "immutable_input_source_bytes",
+      "passed": true,
+      "source_files": 6,
+      "registry_sha256": "fd78e4475c5ecb1d6804ff9123fcae96363ce7387dfb5bacfe2032abff1353fa",
+      "excluded_from_primary_scientific_count": true
+    }
+  ],
+  "proof": {
+    "bytes": 20599,
+    "sha256": "760e810858d734b4083d80b9b64ae91a882f1da91829429676c4958315bbb141",
+    "git_blob": "db1569517a834f805107145c09a8b04b1a34ee5a"
+  },
+  "verifier": {
+    "bytes": 17284,
+    "sha256": "e4954ef2f46c0ada684fe5f91725ec78d82dd14d59ff4f1d5b61f6fd4a7e3bad",
+    "git_blob": "cadaaeb7aa70af87591f9214386504dc5e6abda6"
+  },
+  "scope": "New complete physical beta-mark and full-current response upper bounds. All-label analytic proof and imported physical moments/source placement remain necessary. No actual compact physical integral is replaced by finite fixtures.",
+  "acceptance_boundary": "No interacting relative endpoint tolerance, endpoint sign, admissible tuning zero, prescribed-coupling residual sequence or compatible critical trajectory is supplied. This packet changes no score or canonical metadata."
+}

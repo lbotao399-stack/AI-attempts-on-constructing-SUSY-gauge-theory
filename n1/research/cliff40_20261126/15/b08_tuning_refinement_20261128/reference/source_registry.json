@@ -1,0 +1,40 @@
+{
+  "input_commit": "1f014a7797c1b7c8b9208652b4343c710bf8ae8f",
+  "sources": [
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_massive_endpoints_20261128/reference/inputs/all_period_reference_determinant.md",
+      "local_path": "sources/all_period_reference_determinant.md",
+      "git_blob": "c239929abce5b30522320ee2889c30b3a3b1fab8",
+      "sha256": "1da27522828a69b7a6988551099ed02d12f4751f4fc34330364bf175acca893f",
+      "bytes": 21197
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_massive_endpoints_20261128/reference/inputs/compact_ward_root.md",
+      "local_path": "sources/compact_ward_root.md",
+      "git_blob": "8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5",
+      "sha256": "30c660d449399a152378a47e540893f78cef1e4fcf55fe7f5ec86e0edd699e62",
+      "bytes": 29345
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_massive_endpoints_20261128/reference/fixed_mass_reference_endpoints.md",
+      "local_path": "sources/fixed_mass_reference_endpoints.md",
+      "git_blob": "34942bc9355fc7d790c9d44631b6d6e848164808",
+      "sha256": "5bed02511d64addfc7fc7a2aee54e593327b5ec1247f71273121b35508ab935f",
+      "bytes": 15699
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_massive_endpoints_20261128/reference/inputs/constructed_reference_mass_chart.md",
+      "local_path": "sources/constructed_reference_mass_chart.md",
+      "git_blob": "28c867de95deeec9868f4afa8d50d5f98bfca3d4",
+      "sha256": "2a669659cfcf29f80a6d8e91a05e28b5234007577ec7a3958578be18afb2f6b9",
+      "bytes": 13340
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md",
+      "local_path": "sources/original_electric_magnetic_derivative_gram.md",
+      "git_blob": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df",
+      "bytes": 21857
+    }
+  ]
+}
