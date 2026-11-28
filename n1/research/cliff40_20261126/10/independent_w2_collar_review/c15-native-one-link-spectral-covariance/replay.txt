@@ -1,0 +1,9 @@
+actual flat one-link native nodal Pf [0.9092652010659499, 0.9414327023441724, 1.0]
+actual flat one-link native nodal scalar T [2.0008673875846146, 2.0017800834372164, 2.0033272919114324]
+exact centered Cov numeric -5.4483969006186165e-06
+exact uniform-tilt scalar 2.0031850996450555
+cov conservative interval -0.00010688633156959499 9.598951585173292e-05
+directed exact Gaussian-rational rank update Cov: -6.053470989801465e-06 -4.843322962341017e-06
+same original one-link conditional trace mean: 2.003184787696828 2.0031854115933223
+variance lower via v in [0,1]: > 9.216e-11
+sharp tilted witness Var(1-q0^2) upper 0.002302218555453608 ; scalar variance lower 1.000773794713005e-08

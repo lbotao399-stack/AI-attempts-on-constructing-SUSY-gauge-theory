@@ -968,3 +968,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C14: [same-denominator radial sectors at original m=0](c14-native-equal-denominator-radial-cut/README.md) exactly reconstructs the signed aligned-cone radial polynomial from directed original endpoints and uses a single physical denominator. Equal-original-D opposite sectors give a strict positive net lower; arbitrary relative angles and nonzero mass are not addressed. Four additional native endpoints independently recomputed byte-identically.
 
 - B08: [same-Wilson-level low-action opposite-sign cores](b08-native-same-action-both-signs/README.md) rules out pointwise positivity even arbitrarily close to zero action at the original fixed mass. Equal conditional Wilson weights do not give a global Gibbs involution or ambient cancellation.
+
+- C15: [actual flat single-link spectral and scalar covariance](c15-native-one-link-spectral-covariance/README.md) proves the native frozen Wilson one-link constant at most 1 and an actual directed negative continuous scalar-holonomy covariance on a full SU2 physical conditional fiber. Not an ambient outer gap/variance or quartet sign.
