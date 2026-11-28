@@ -1,0 +1,2 @@
+{'native_path_lengths': [[4, 4, 4, 4], [2, 4, 4, 6], [2, 4, 4, 6], [2, 4, 4, 6], [2, 4, 4, 6]], 'bad_bond': ((8, 8, 8), (9, 8, 8)), 'disagree_bound': 4.76837158203125e-06, 'charged_ratio_lower': 2.6701207960259095, 'distinct_star_vectors': True, 'exact_bad_cycles': 4}
+{'two_AF_bonds': [((8, 8, 8), (9, 8, 8)), ((12, 12, 12), (13, 12, 12))], 'disjoint_remote_detours': [12, 12], 'per_defect_leverage': 7.168172145125106e-16, 'disagree_bound': 5.360130369343627e-21, 'charged_ratio_lower': 2.670122369012531}

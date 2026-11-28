@@ -1,0 +1,281 @@
+{
+  "scope": "actual restricted eight-odd left closed loop; 66 left odds and outside pinned; previous quartet radials; p2 polar and azimuth both arbitrary; n in cap around p1 (sin theta radius, theta<=pi/2)",
+  "angular_source_m": [
+    -2,
+    -1,
+    0,
+    1,
+    2
+  ],
+  "theta_is_directed_source_axis": true,
+  "case": {
+    "generic_43": {
+      "eps": 0.12688582245989177,
+      "thermal_tilt_score": 11.044115928483354,
+      "offdiag_cap": 106.60993549646828,
+      "tensor_norm": 557.125,
+      "unary_axial_tensor_cap": 4.693333333333333,
+      "sin_radius": "1/43",
+      "response_upper": 3.290019524091179,
+      "response_upper_outward": "3.290019524092",
+      "strict": false
+    },
+    "generic_44": {
+      "eps": 0.12688582245989177,
+      "thermal_tilt_score": 11.044115928483354,
+      "offdiag_cap": 106.60993549646828,
+      "tensor_norm": 557.125,
+      "unary_axial_tensor_cap": 4.693333333333333,
+      "sin_radius": "1/44",
+      "response_upper": 3.1501292813425197,
+      "response_upper_outward": "3.150129281343",
+      "strict": false
+    },
+    "generic_45": {
+      "eps": 0.12688582245989177,
+      "thermal_tilt_score": 11.044115928483354,
+      "offdiag_cap": 106.60993549646828,
+      "tensor_norm": 557.125,
+      "unary_axial_tensor_cap": 4.693333333333333,
+      "sin_radius": "1/45",
+      "response_upper": 3.0170404890680884,
+      "response_upper_outward": "3.017040489069",
+      "strict": false
+    },
+    "generic_46": {
+      "eps": 0.12688582245989177,
+      "thermal_tilt_score": 11.044115928483354,
+      "offdiag_cap": 106.60993549646828,
+      "tensor_norm": 557.125,
+      "unary_axial_tensor_cap": 4.693333333333333,
+      "sin_radius": "1/46",
+      "response_upper": 2.890272308646442,
+      "response_upper_outward": "2.890272308647",
+      "strict": false
+    },
+    "generic_48": {
+      "eps": 0.12688582245989177,
+      "thermal_tilt_score": 11.044115928483354,
+      "offdiag_cap": 106.60993549646828,
+      "tensor_norm": 557.125,
+      "unary_axial_tensor_cap": 4.693333333333333,
+      "sin_radius": "1/48",
+      "response_upper": 2.653989658728104,
+      "response_upper_outward": "2.653989658729",
+      "strict": false
+    },
+    "generic_52": {
+      "eps": 0.12688582245989177,
+      "thermal_tilt_score": 11.044115928483354,
+      "offdiag_cap": 106.60993549646828,
+      "tensor_norm": 557.125,
+      "unary_axial_tensor_cap": 4.693333333333333,
+      "sin_radius": "1/52",
+      "response_upper": 2.2404490634347995,
+      "response_upper_outward": "2.240449063435",
+      "strict": false
+    },
+    "generic_95": {
+      "eps": 0.12688582245989177,
+      "thermal_tilt_score": 11.044115928483354,
+      "offdiag_cap": 106.60993549646828,
+      "tensor_norm": 557.125,
+      "unary_axial_tensor_cap": 4.693333333333333,
+      "sin_radius": "1/95",
+      "response_upper": 0.09465886009104783,
+      "response_upper_outward": "0.094658860092",
+      "strict": false
+    },
+    "generic_98": {
+      "eps": 0.12688582245989177,
+      "thermal_tilt_score": 11.044115928483354,
+      "offdiag_cap": 106.60993549646828,
+      "tensor_norm": 557.125,
+      "unary_axial_tensor_cap": 4.693333333333333,
+      "sin_radius": "1/98",
+      "response_upper": 0.01847754613215123,
+      "response_upper_outward": "0.018477546133",
+      "strict": false
+    },
+    "generic_100": {
+      "eps": 0.12688582245989177,
+      "thermal_tilt_score": 11.044115928483354,
+      "offdiag_cap": 106.60993549646828,
+      "tensor_norm": 557.125,
+      "unary_axial_tensor_cap": 4.693333333333333,
+      "sin_radius": "1/100",
+      "response_upper": -0.029650432121301046,
+      "response_upper_outward": "-0.029650432121",
+      "strict": true
+    },
+    "generic_105": {
+      "eps": 0.12688582245989177,
+      "thermal_tilt_score": 11.044115928483354,
+      "offdiag_cap": 106.60993549646828,
+      "tensor_norm": 557.125,
+      "unary_axial_tensor_cap": 4.693333333333333,
+      "sin_radius": "1/105",
+      "response_upper": -0.14158657855028822,
+      "response_upper_outward": "-0.141586578550",
+      "strict": true
+    },
+    "generic_110": {
+      "eps": 0.12688582245989177,
+      "thermal_tilt_score": 11.044115928483354,
+      "offdiag_cap": 106.60993549646828,
+      "tensor_norm": 557.125,
+      "unary_axial_tensor_cap": 4.693333333333333,
+      "sin_radius": "1/110",
+      "response_upper": -0.2429063561644665,
+      "response_upper_outward": "-0.242906356164",
+      "strict": true
+    },
+    "generic_115": {
+      "eps": 0.12688582245989177,
+      "thermal_tilt_score": 11.044115928483354,
+      "offdiag_cap": 106.60993549646828,
+      "tensor_norm": 557.125,
+      "unary_axial_tensor_cap": 4.693333333333333,
+      "sin_radius": "1/115",
+      "response_upper": -0.33504944910641676,
+      "response_upper_outward": "-0.335049449106",
+      "strict": true
+    },
+    "validated_h6_43": {
+      "eps": 0.04567194334651467,
+      "thermal_tilt_score": 3.974485478967329,
+      "offdiag_cap": 36.87939939018672,
+      "tensor_norm": 557.125,
+      "unary_axial_tensor_cap": 4.693333333333333,
+      "sin_radius": "1/43",
+      "response_upper": 0.04673877496180365,
+      "response_upper_outward": "0.046738774962",
+      "strict": false
+    },
+    "validated_h6_44": {
+      "eps": 0.04567194334651467,
+      "thermal_tilt_score": 3.974485478967329,
+      "offdiag_cap": 36.87939939018672,
+      "tensor_norm": 557.125,
+      "unary_axial_tensor_cap": 4.693333333333333,
+      "sin_radius": "1/44",
+      "response_upper": -0.019440541670278734,
+      "response_upper_outward": "-0.019440541670",
+      "strict": true
+    },
+    "validated_h6_45": {
+      "eps": 0.04567194334651467,
+      "thermal_tilt_score": 3.974485478967329,
+      "offdiag_cap": 36.87939939018672,
+      "tensor_norm": 557.125,
+      "unary_axial_tensor_cap": 4.693333333333333,
+      "sin_radius": "1/45",
+      "response_upper": -0.08209444898887022,
+      "response_upper_outward": "-0.082094448988",
+      "strict": true
+    },
+    "validated_h6_46": {
+      "eps": 0.04567194334651467,
+      "thermal_tilt_score": 3.974485478967329,
+      "offdiag_cap": 36.87939939018672,
+      "tensor_norm": 557.125,
+      "unary_axial_tensor_cap": 4.693333333333333,
+      "sin_radius": "1/46",
+      "response_upper": -0.14149013075710434,
+      "response_upper_outward": "-0.141490130757",
+      "strict": true
+    },
+    "validated_h6_48": {
+      "eps": 0.04567194334651467,
+      "thermal_tilt_score": 3.974485478967329,
+      "offdiag_cap": 36.87939939018672,
+      "tensor_norm": 557.125,
+      "unary_axial_tensor_cap": 4.693333333333333,
+      "sin_radius": "1/48",
+      "response_upper": -0.2514493457002942,
+      "response_upper_outward": "-0.251449345700",
+      "strict": true
+    },
+    "validated_h6_52": {
+      "eps": 0.04567194334651467,
+      "thermal_tilt_score": 3.974485478967329,
+      "offdiag_cap": 36.87939939018672,
+      "tensor_norm": 557.125,
+      "unary_axial_tensor_cap": 4.693333333333333,
+      "sin_radius": "1/52",
+      "response_upper": -0.441494632960645,
+      "response_upper_outward": "-0.441494632960",
+      "strict": true
+    },
+    "validated_h6_95": {
+      "eps": 0.04567194334651467,
+      "thermal_tilt_score": 3.974485478967329,
+      "offdiag_cap": 36.87939939018672,
+      "tensor_norm": 557.125,
+      "unary_axial_tensor_cap": 4.693333333333333,
+      "sin_radius": "1/95",
+      "response_upper": -1.3733524263569852,
+      "response_upper_outward": "-1.373352426356",
+      "strict": true
+    },
+    "validated_h6_98": {
+      "eps": 0.04567194334651467,
+      "thermal_tilt_score": 3.974485478967329,
+      "offdiag_cap": 36.87939939018672,
+      "tensor_norm": 557.125,
+      "unary_axial_tensor_cap": 4.693333333333333,
+      "sin_radius": "1/98",
+      "response_upper": -1.4045946193021663,
+      "response_upper_outward": "-1.404594619302",
+      "strict": true
+    },
+    "validated_h6_100": {
+      "eps": 0.04567194334651467,
+      "thermal_tilt_score": 3.974485478967329,
+      "offdiag_cap": 36.87939939018672,
+      "tensor_norm": 557.125,
+      "unary_axial_tensor_cap": 4.693333333333333,
+      "sin_radius": "1/100",
+      "response_upper": -1.4242611542469323,
+      "response_upper_outward": "-1.424261154246",
+      "strict": true
+    },
+    "validated_h6_105": {
+      "eps": 0.04567194334651467,
+      "thermal_tilt_score": 3.974485478967329,
+      "offdiag_cap": 36.87939939018672,
+      "tensor_norm": 557.125,
+      "unary_axial_tensor_cap": 4.693333333333333,
+      "sin_radius": "1/105",
+      "response_upper": -1.4697872662889846,
+      "response_upper_outward": "-1.469787266288",
+      "strict": true
+    },
+    "validated_h6_110": {
+      "eps": 0.04567194334651467,
+      "thermal_tilt_score": 3.974485478967329,
+      "offdiag_cap": 36.87939939018672,
+      "tensor_norm": 557.125,
+      "unary_axial_tensor_cap": 4.693333333333333,
+      "sin_radius": "1/110",
+      "response_upper": -1.510734285369586,
+      "response_upper_outward": "-1.510734285369",
+      "strict": true
+    },
+    "validated_h6_115": {
+      "eps": 0.04567194334651467,
+      "thermal_tilt_score": 3.974485478967329,
+      "offdiag_cap": 36.87939939018672,
+      "tensor_norm": 557.125,
+      "unary_axial_tensor_cap": 4.693333333333333,
+      "sin_radius": "1/115",
+      "response_upper": -1.5477544248678352,
+      "response_upper_outward": "-1.547754424867",
+      "strict": true
+    }
+  },
+  "sha": {
+    "ifleft74-loop/geometry.json": "1116614bae06dd1b189662e1f1b506a82a5171dff385a6e461ac07e1815bbced",
+    "ifleft74-nonaxial/verified.json": "18a3a674662572d85247ea4d93a1f48dc88ed39bcaaff0dc2830ea8c039398d1"
+  }
+}

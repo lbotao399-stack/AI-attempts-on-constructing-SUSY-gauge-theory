@@ -1,0 +1,4 @@
+# Wider native conditional evidence (C16 and B08)
+Both were independently exact-replayed. C16 uses the frozen eight-odd geometry and continuous p2 amount but extends the source orientation to a uniform cone, preserving full p2 polar and azimuth variation. Generic radius sin(theta) <= 1/100 has negative mixed upper bound; radius 1/44 uses the inherited sharper h6 certificate. This still holds 66 left fields and the chosen radial values fixed, with no ambient conclusion. B08 physically inserts two detached true anti-ferromagnetic bonds; disjoint detours bound failure of star alignment below 5.361e-21, and all 5831 center signs in this one fixed exterior give the three matched charge ratios >2.67012236. No clustered-defect/ambient hypothesis, full milestone closure, or grade change.
+- [C16 source cone](ifleft74-tilt/README.md)
+- [B08 two-AF native law](b08/TWO-AF.md)

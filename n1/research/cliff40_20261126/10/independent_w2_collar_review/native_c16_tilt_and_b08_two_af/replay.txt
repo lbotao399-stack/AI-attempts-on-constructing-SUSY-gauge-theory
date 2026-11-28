@@ -1,0 +1,8 @@
+set -e
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+cp ifleft74-tilt/verified.json "$tmp/prior.json"
+python3 -IB -W error ifleft74-tilt/verify.py >/dev/null
+cmp "$tmp/prior.json" ifleft74-tilt/verified.json
+(cd b08 && python3 -IB -W error check.py | diff - check.out)
+shasum -a 256 ifleft74-tilt/verified.json b08/check.out

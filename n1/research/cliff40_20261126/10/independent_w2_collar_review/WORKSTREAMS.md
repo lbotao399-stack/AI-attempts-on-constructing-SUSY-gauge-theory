@@ -578,3 +578,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 12:40 CST B08 original one-AF chamber: [proof and exact check](b08_native_one_af_chamber/README.md), all 5831 center signs and three actual separations give ratio >2.67012079. Fixed exterior only, no general sign or grade.
 
 - 12:50 CST C16 continuous p2 relative angle, [independent replay](c16_native_continuous_p2/README.md). Uniform strict restricted mixed jet on cos in [-1,1]. Fixed radial quartet and source orientation, 66 other left fields pinned. No grade change.
+
+- 13:00 CST C16 tilted source cap and B08 two native detached AF defects, [portable independent replays](native_c16_tilt_and_b08_two_af/README.md). Both are genuinely scoped results and do not alter rubric.
