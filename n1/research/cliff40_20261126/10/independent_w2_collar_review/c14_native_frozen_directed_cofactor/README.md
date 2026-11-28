@@ -1,0 +1,2 @@
+# C14 genuine frozen original common-law cofactor with directed sign
+At m=0 with original p/r/w and the exterior frozen, the exact physical equal-volume-pair even cofactor on full x SU(2), in one common positive normalization, is strictly negative (about −7.7863740094490e−18, interval width <1.88e−43). All 144 original rank32 directed solves and exact angular/radial rules reproduced independently; path-only changes do not affect results. This removes fixed-point cancellation rounding, not the all-mass or open-exterior estimates.

@@ -834,3 +834,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - Contract the original B08 zero-staple time runs as rank-eight ports. See [packet](./b08_native_zero_staple_chain/README.md).
 
 - Certify a genuine E07 native spin-two contribution on positive measure. See [packet](./e07_native_spin2_open_tube/README.md).
+
+- Certify the original C14 frozen even cofactor with directed native arithmetic. See [packet](./c14_native_frozen_directed_cofactor/README.md).
