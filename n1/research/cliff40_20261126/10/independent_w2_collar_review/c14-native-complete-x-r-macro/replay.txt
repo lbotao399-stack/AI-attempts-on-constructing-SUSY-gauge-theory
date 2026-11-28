@@ -1,0 +1,8 @@
+Install mpmath into your isolated Python environment, then from a scratch copy of native/:
+base64 -d < e07_kl_wide_x_directed_fourier.json.gz.b64.txt | gzip -dc > e07_kl_wide_x_directed_fourier.json
+for f in *.log.txt; do cp "$f" "${f%.txt}"; done
+cp e07_kl_wide_x_macro_q8_reverse_global_join.json expected.json
+python3 -B -W error e07_kl_wide_x_macro_q8_reverse_global_join.py
+cmp expected.json e07_kl_wide_x_macro_q8_reverse_global_join.json
+
+This cold-replays the certified nested join from raw directed Schur branch receipts and two work ledgers. Recomputing the native branch generator requires its earlier physical geometry inputs; this directory reproduces the complete exact aggregation, not the external numerical solves from scratch.
