@@ -1,5 +1,6 @@
 cd proof
-python3 -c "import base64,gzip,pathlib as p; n=p.Path("native48_orbit_shell_hypergraph.json"); n.write_bytes(gzip.decompress(base64.b64decode(p.Path(str(n)+".gz.b64.txt").read_bytes())))"
+python3 -c 'import base64,gzip,pathlib as p; n=p.Path("native48_orbit_shell_hypergraph.json"); n.write_bytes(gzip.decompress(base64.b64decode(p.Path(str(n)+".gz.b64.txt").read_bytes())))'
+shasum -a 256 -c hypergraph-sha256.txt
 cp if90-join/n11.weights.txt if90-join/n11.weights
 for F in if90-join/*.node.txt; do cp "$F" "${F%.txt}"; done
 python3 -B if90-join/topology.py

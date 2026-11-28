@@ -62,4 +62,3 @@ assert not out[566]['strict_negative'] # this bound, not a positive actual witne
 assert Q(21,100)<=Q(7,33)*Q(99,100) and 1-Q(1,64)>Q(99,100)**2
 receipt=dict(anchor_sha=sha256(J.read_bytes()).hexdigest(),sign_chart='four SU(2) pins simultaneously, independent axis directions, each quaternion chord <=1/575; k=1',pins=B,primitive_pin_edges=bridges,opened_unmarked_C1=sorted(opened),mark_count=len(marks),effective_score_cap=int(M),three_source_fields=list(shape.values()),source=dict(cap_U_shifted=str(U),cap_V=str(V),cap_A=str(A0),cap_A_k=str(AP)),radii=out,global_claim=False)
 print(json.dumps(receipt,indent=2))
-Path('if90-separator/receipt.json').write_text(json.dumps(receipt,indent=2)+'\n')
