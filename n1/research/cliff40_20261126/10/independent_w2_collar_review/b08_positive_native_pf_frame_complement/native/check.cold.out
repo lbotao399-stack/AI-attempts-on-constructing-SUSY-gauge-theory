@@ -1,0 +1,2 @@
+{'m': '1/2592', 'physical_native_cavity_g_upper': 0.4600956743725597, 'pf_pair_ratio_factor_upper': 75.48613615751424, 'minimum_physical_block_defect': 4.702850325511881e-11, 'whole_actual_signed_physical_G_fail_floor': '1e-6', 'native_mode_multiplicity': 1679616}
+endpoint strictly > 2.17e-6

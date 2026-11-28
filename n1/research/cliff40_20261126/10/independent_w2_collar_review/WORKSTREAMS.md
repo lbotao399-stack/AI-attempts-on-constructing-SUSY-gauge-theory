@@ -714,3 +714,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [C16: original 13-odd fourth cycle](c16_native_fourth_cycle_13odd/README.md): genuine shared-g radial, exact full selected rectangle and all source directions; 61 held.
 
 - [C16: original 18-odd fifth cycle](c16_native_fifth_cycle_18odd/README.md): new actual six-edge corridor joining live endpoints and exact broad selected product; 56 held.
+
+- [B08: positive physical Pf-weighted frame complement](b08_positive_native_pf_frame_complement/README.md): true full cutoff law, proved even with block correlations; no mass tuning or mark.

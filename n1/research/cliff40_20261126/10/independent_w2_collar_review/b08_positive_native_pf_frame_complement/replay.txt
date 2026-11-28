@@ -1,0 +1,3 @@
+cd native
+python3 -B -W error check.py | diff -u check.cold.out -
+python3 -B -W error interval_test.py | diff -u interval.cold.out -
