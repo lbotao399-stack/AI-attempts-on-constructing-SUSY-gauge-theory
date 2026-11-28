@@ -1112,3 +1112,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - **C15 full flat twist (18:10 UTC):** [Exact Wilson/retained two-sided gap diagnostic](c15_commuting_twist/README.md), including spatial-twist rescue, nonzero Wilson corner and growing-volume failure. Fixed original flat gauge family only; not thermal or #149 closure.
 
 - **C15 nonflat fine gap (18:21 UTC):** [AP Polyakov buffer with commutator and ribbon budgets](c15_nonflat_fine_buffer/README.md). Analytic lower bound under explicit inputs. Need independent native blocked C bound and physical same-law evidence.
+
+- **E07 AP half-prefix (18:30 UTC):** [Exact raw cross-defect transport and signed half-prefix target](e07_ap_half_prefix/README.md), 36 exact checks. Physical adjacent source/flux/normalizer supplier remains open.

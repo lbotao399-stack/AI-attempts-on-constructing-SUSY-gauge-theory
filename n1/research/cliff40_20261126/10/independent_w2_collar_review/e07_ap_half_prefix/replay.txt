@@ -1,0 +1,2 @@
+36 exact AP sparse/odd/even-block, signed-normalizer and half-prefix checks passed
+scope: identity and conditioning norm; no original adjacent interacting supplier

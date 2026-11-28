@@ -1,0 +1,13 @@
+# E07 exact AP half-prefix supplier for adjacent signed cutoffs
+This is an algebraic interface for independent native Ward data, not its production, and is separate from the maintainer's #182 first deliverable.
+
+Let s=a,h, h=ell a, on fixed physical time circumference T with AP continuation. From the full original Ward identity in matched physical units, use M_s for the complete signed raw Jχ vector (direct contact/Schur, exchange, moving F/Q and Pfaffian prefactor included), Z_s for the same-law raw partition, and R_s=g_s(T_s+F_s)-E_s for tangential plus independent normal flux minus breaking. The order is (QK)L when L is odd. On hard gauge conditioning use the actual nonconstant coarse test derivative dψ(P)[QP], not ψ=1. Normalize the entire identity by common physical scale units (e.g. g_s^-2 s^-4 for the matched original spatial bond product), never just the left mark.
+
+Use the AP block average B and dual linear test lift from [the native transport packet](../e07-physical-ap-adjacent-cutoff/README.md). Then R_h=D_h M_h and R_a^up=D_h B M_a, with D_h c_j=(c_{j-1}-c_j)/(2h). Set H=Z_a R_h−Z_h R_a^up:
+  C_h−B C_a = D_h^{-1} H / (Z_h Z_a),
+  (D_h^{-1} H)_j = h(Σ_{k>j}H_k−Σ_{k≤j}H_k).
+The second follows from c_{-1}=-c_{n-1}, removing the constant-kernel ambiguity without adding an arbitrary boundary condition. Thus the estimator can supply correlated signed outward half-prefix enclosures before taking absolute values. Exact same-law inheritance collapses the two denominators; independent laws permit a product coupling of the paired raw weights/current in each packet. Individual Pf zeros are never divided through. Separate deterministic positive rescaling of both raw entries on each cutoff is algebraically invariant.
+
+The accepted physical error for this step is at most h Σ_j U_j/(z_a z_h) with U_j rigorous absolute upper bounds on the signed half-prefix projections and z_s strictly positive bounds of the corresponding oriented normalizer. B contracts physical L1, so these step error bounds must be summable; final test costs at most its physical forward derivative norm/2. A coarser bound is T ||H||_{1,h}/(z_h z_a). Using total variation to set unit error incurs A_s/z_s, potentially a product for two independently normalized laws. A positive-cell sample is not a denominator floor. One possible verified supplier is a real trace Z=Tr(K X^n) with X≥0, K≥α|v><v|, <v,Xv>≥1−ch after deterministic spectral normalization; Jensen supplies α exp(−2cT) for ch≤1/2. This requires its own original conditional transfer theorem.
+
+Replay `python3 -I -B -W error packet/check.py | cmp - replay.txt`. 36 exact AP handoff, sign and norm controls pass; no actual native adjacent pair, scale tail or score.
