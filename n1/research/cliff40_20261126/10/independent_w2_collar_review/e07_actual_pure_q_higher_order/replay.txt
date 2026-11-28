@@ -1,0 +1,1 @@
+Restore the native E07 first/second q packet and original source replay tree. Overlay native/, verify its hashes, then run one-thread python3 -B -W error fifth-spin2-pure-q-high.py ../e07_screw_lowN_true_shared_face/native.py ../legacy; compare exact stdout JSON. Actual independent cold matched.

@@ -950,3 +950,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - **C14 native obstruction:** complete r radial integration at m=0 reverses the signed same-law ratio on genuine positive-measure matched angular support. See [packet](./c14_native_complete_r_radial_reversal/README.md).
 
 - Certify the necessary full-Haar compensation for the original B08 flat jet. See [packet](./b08_actual_mass_generator_compensation/README.md).
+
+- Close the original E07 pure-q cubic-through-top tail at unit kinetic grade. See [packet](./e07_actual_pure_q_higher_order/README.md).
