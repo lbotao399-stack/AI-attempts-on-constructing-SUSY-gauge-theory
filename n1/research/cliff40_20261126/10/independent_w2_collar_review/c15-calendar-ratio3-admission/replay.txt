@@ -1,0 +1,2 @@
+stage-only geometry: 12 4 native flat AP lower 5/162
+true Fits necessary odd ratio >= 1549673142517895 and at J=4 geometric coarse >=704
