@@ -1,0 +1,11 @@
+set -e
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+base=${C14_BASE:-../c14_full_target_paired_complement/native}
+cp -r "$base/." "$tmp/"
+cp -r native/. "$tmp/"
+cd "$tmp"
+cat ports-a.txt ports-b.txt > e07_outer_anisotropic_ports.json
+cp e07_kl_center_orbit_collar.json expected.json
+python3 -IB -W error e07_kl_center_orbit_collar.py
+cmp e07_kl_center_orbit_collar.json expected.json

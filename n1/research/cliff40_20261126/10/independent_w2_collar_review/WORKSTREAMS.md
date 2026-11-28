@@ -668,3 +668,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C16: [complete selected wide product with a true rank-three tenth odd](c16_ten_odd_full_radial_product/README.md), physical upper -.589449366311, new tail and 64 held, no ambient.
 
 - B08: [exact full-support static centre projection and native equal-action noncancellation](b08_static_weighted_centre_projection/README.md), no full quotient sign.
+
+- C14: [actual 16 disjoint centre images](c14_disjoint_centre_images/README.md), exact N and D scaling; 15/16 only relative to enlarged selected support.
