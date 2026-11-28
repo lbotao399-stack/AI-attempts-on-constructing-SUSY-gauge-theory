@@ -1,0 +1,6 @@
+{'m_floor': '1/2592', 'g': 0.3111933994164916, 'local_pf_loss': 11.242772023927982, 'uniform_block': 3.1733099740787527e-10, 'full_WPf_bad_sector_lower': 8.882842450947767e-05}
+{'m_floor': '1/262144', 'g': 0.4657239587824419, 'local_pf_loss': 33.03965059188107, 'uniform_block': 1.0798177331832953e-10, 'full_WPf_bad_sector_lower': 3.0227528831712325e-05}
+{'m_floor': '1/1048576', 'g': 0.9339452665099225, 'local_pf_loss': 590.1361331056258, 'uniform_block': 6.045520450201661e-12, 'full_WPf_bad_sector_lower': 1.692357380713592e-06}
+{'m_floor': '1/2097152', 'g': 1.5582403434798966, 'local_pf_loss': 14180.967336756828, 'uniform_block': 2.51582277597262e-13, 'full_WPf_bad_sector_lower': 7.042693398149929e-08}
+all nonzero modes of actual N36 scalar diagonal certified; gstar 0.3096501895399484 cost 1.2130382454590103
+native modulo-6 packing 216 279936 4-link plaquette blocks; every touched face uniquely owned

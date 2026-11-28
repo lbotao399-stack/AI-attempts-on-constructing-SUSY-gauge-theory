@@ -1,0 +1,2 @@
+# B08: sixfold native spatial plaquette packing in the positive physical law
+A staggered modulo-six packing selects 279,936 four-link blocks at N=36, with all actual touched Wilson faces disjoint. The previous rank-local Pf comparison and correlated conditional tower apply without assuming Pf independence. The full positive-mass Wilson-Pf complement mass exceeds 8.88e-5 at m=1/2592 and 7.04e-8 uniformly down to m=2^-21. No zero-mass, negative-mass, or original marked Ward sign claim. See [proof](native/PACKING.md).
