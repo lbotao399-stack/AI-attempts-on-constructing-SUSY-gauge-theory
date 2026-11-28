@@ -922,3 +922,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - Contract the original B08 physical translation-orbit covariance exactly. See [packet](./b08_native_four_hop_orbit_covariance/README.md).
 
 - Integrate a true C16 A34 source leaf and join its original G7 raw jets. See [packet](./c16_native_a34_source_leaf/README.md).
+
+- Verify both actual E07 s-squared and w-squared signed coefficients. See [packet](./e07_native_square_sw_kinetic_moments/README.md).

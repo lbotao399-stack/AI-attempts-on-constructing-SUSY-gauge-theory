@@ -1,0 +1,3 @@
+3693d51ab3382162b45fe1fd93a56a52a05de74d5cbe7c457440a4ae1252ded5  FIFTH-SPIN2-SQUARE-SW-MOMENTS.md
+b543cfd493904dce700f68d84b8afa2a7398cca50ce0987984067a06b54f23f9  fifth-spin2-square-sw-moments.py
+407aa5d336bab736f4b839f5a119dc3b7a0e8b79e078cb92ce71e170a6b85262  fifth-spin2-square-sw-moments.json

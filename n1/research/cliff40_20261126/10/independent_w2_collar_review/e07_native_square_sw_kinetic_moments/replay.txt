@@ -1,0 +1,1 @@
+Restore the existing original-source E07 moment replay tree and overlay native/. Use one BLAS thread and run python3 -B -W error fifth-spin2-square-sw-moments.py ../e07_screw_lowN_true_shared_face/native.py ../legacy. Full scoped physical cold replay and authentic coefficient SHA manifest matched byte-for-byte.
