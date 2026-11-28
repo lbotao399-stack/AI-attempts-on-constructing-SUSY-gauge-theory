@@ -598,3 +598,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 13:33 CST C15 [second native SU2 link completely varies](c15_original_two_free_su2_links/README.md), strict z=log2 joint conditioned original quartic, Pf interaction controlled; not ambient. No scoring change.
 
 - 13:40 CST C14 [individual entire target mass range on the original six exterior fibres](c14_individual_target_mass_sign/README.md). Actual quiet k/l transfer and full e/p/r, true moving w/Pf/Wilson, revised continuum curvature guard; no ambient claim or score.
+
+- 13:50 CST C15 [three original whole SU2 links, one shared Wilson face](c15_native_three_full_links/README.md), strict measured z=log2 conditional quartic, shared face retained. No full-law or score claim.
