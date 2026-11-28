@@ -1,0 +1,5 @@
+cd capsule; shasum -a 256 -c pinned.sha256.txt
+python3 -B -W error e07_kl_assemble_native_directed.py
+cmp e07_full_kl_directed_candidate_review.json e07_full_kl_joint_directed_error.json
+python3 -B -W error e07_full_kl_same_law_gate.py
+shasum -a 256 e07_full_kl_same_law_gate.json

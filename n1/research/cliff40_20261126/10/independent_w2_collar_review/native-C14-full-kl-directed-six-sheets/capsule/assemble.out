@@ -1,0 +1,3 @@
+true prefactor Q pointwise norm P upper 1.9733133022539584
+full algebraic propagation dY,dx,dg,dP,dQ 1.2826302913053137e-09 3.0597326713615038e-12 5.6820847419542936e-12 7.78503187000723e-09 2.0649201353915815e-11
+candidate evidence bound to original tables; requires local derivation review before promoting canonical

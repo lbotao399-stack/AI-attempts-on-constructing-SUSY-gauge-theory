@@ -560,3 +560,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C16 left74: all five marked edges factored exactly into three source components; 71 left fields remain in the common non-source bulk. Actual conditioned 3-odd/free-four-pin six-jet replay at 125/131, including nonzero odd source and thermal-source derivatives. This is not the integrated full left sign.
 
 - C15 native four-field CPU proof primitive: exact original 15552-dimensional AP stencil, six RHS degree160 vs unsquared BiCGSTAB, Schur max diff <1.43e−8 and 320-frame Haar differences <1.7e−15. Pointwise validation only, no outer global moment or directed numerical proof. Blind cold replay passed.
+
+- C14 original physical coupled k/l on all six pinned native N6 beta8 m=0 exterior sheets, e/p/r/k/l fully integrated, true moving w cap and same uncut D. Directed result [-4.598990e−13,-9.332426e−14] strictly negative; exact blinded replay, all auxiliary transport SHA bound. Remaining exterior and mass window not covered.

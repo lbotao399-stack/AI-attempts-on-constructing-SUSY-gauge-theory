@@ -1,0 +1,8 @@
+{
+  "case": 1,
+  "count": 9900,
+  "measured_QR_Frob": 4.974158395022968e-15,
+  "measured_Qunit_Frob": 7.828915087387046e-15,
+  "measured_J_increment_Frob": 0.22634976745722257,
+  "table_SHA256": "1286cca5d0b6855ea58a072789346a6bdd089c75e5785e198216bad43843e953"
+}

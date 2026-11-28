@@ -1,0 +1,83 @@
+{
+  "scope": "whole physical e,p,r,k,l; moving marked w Haar cap; other original links fixed on each of six frozen sheets",
+  "sheets": [
+    {
+      "sheet": 0,
+      "data_sha256": "133249c17ec4161adecbab13b6225fcfd29f8936f3cec768df8882e47608b078",
+      "sqrt_product_sha256": "6833934a2160ad96712d82f986a141bf7789851e917985fcd180d3c90932c5bf",
+      "Q_abs": "2.2e-11",
+      "Qe_abs": "2.2e-11",
+      "P_abs": "8e-8",
+      "max_table_replay_diff": "3/5000000000000000",
+      "independent_QR": "45f8d317966e1b05ce128daac8304c0cc2a1c25837cbeaa962c4d0e78f44a4a9",
+      "native_columns": "2fe43ba4a17249c23f7ce5065c8cddf99ba7dc51c6b6552eb9626b0d2111f4e6",
+      "geometry": "be0c428605d2119bc34c0ac9128c4b07328caf9082c1737557469e193a67f44b",
+      "p_port": "472a2e93a978fdc80f0abf1903f7216e3bbe9866296aed93f63d41479651e29b"
+    },
+    {
+      "sheet": 1,
+      "data_sha256": "1286cca5d0b6855ea58a072789346a6bdd089c75e5785e198216bad43843e953",
+      "sqrt_product_sha256": "0e2d97ab0f233bed28488df19b8cf677fd61725547d7cb057903817333c488b6",
+      "Q_abs": "2.2e-11",
+      "Qe_abs": "2.2e-11",
+      "P_abs": "8e-8",
+      "max_table_replay_diff": "7/10000000000000000",
+      "independent_QR": "3531425045a6b8fb94a74e9774d6475ecd287a265fa233bc3cb82388a7746230",
+      "native_columns": "474e8172b08d1ec4a171b3e5804d256b16ec55f7d722ae2620a342f093f45f8b",
+      "geometry": "964bfcfba6fc456ac736f9b98463ab5294ba3b4dc07cb44afe1ecb112dd7efcb",
+      "p_port": "ea901403b4f05da664c99ee3d0f4202e29be96235c5ad94f97a5cf7d10f8cd34"
+    },
+    {
+      "sheet": 2,
+      "data_sha256": "832f855932046e1d5a03c07a0e65d0d460bea9f11ddb63c215bb8b58f7024270",
+      "sqrt_product_sha256": "0fb2248312136c9a2a6d2bb05e47b522c87b49c40d83add790fcdae3e98a30ee",
+      "Q_abs": "2.2e-11",
+      "Qe_abs": "2.2e-11",
+      "P_abs": "8e-8",
+      "max_table_replay_diff": "3/5000000000000000",
+      "independent_QR": "69bba299e0aef957a1520bef7ff9aca0faaf711abbcfd4c0a5fe80dbc9d8b500",
+      "native_columns": "cd583b4cdad39b00a0c3447535c9828d381aee4be446505f6a084281981bddb2",
+      "geometry": "6cb49098ca5c4870c76af8cc0263ea445a98d75850d2ef9a2f1ad257f02f43eb",
+      "p_port": "e38eb6f67bd315a179d4519bb3160f9494be15df1832ffed0c850747bcc9bc04"
+    },
+    {
+      "sheet": 3,
+      "data_sha256": "4f32ba6787fdb714fba1b61ff9e41508c18c0496a79ecf7a72f2ea717d54ca3b",
+      "sqrt_product_sha256": "5c7747140b317cd3ae3d61eb2527e96499f4146c8ccd662305d10de7a0f914b7",
+      "Q_abs": "2.2e-11",
+      "Qe_abs": "2.2e-11",
+      "P_abs": "8e-8",
+      "max_table_replay_diff": "1/2000000000000000",
+      "independent_QR": "e19c09efab7beb68da4dbba29dfe22df4d28ac90bfc006148956ecbc4201655a",
+      "native_columns": "cbd6267d2c527d9fbf4ef85e44b9e1f3abfda386ef04b514c9583a6b0be7391a",
+      "geometry": "01ec926e7e6a82c154b9d83ab02990f62ce085ff3ac4052b94db5af357864e8f",
+      "p_port": "920210c49c03898033743f2f234f01a852024b66ea8f6da65b48ab8a6c5c660b"
+    },
+    {
+      "sheet": 4,
+      "data_sha256": "0d5c9464dd728db6d9be4a15b515b931b2793ea58a15897f97c39a4dce35ab82",
+      "sqrt_product_sha256": "d83c08af509424fbfc49e3a0e511905904276059b02f8080432fe59aaaa21b36",
+      "Q_abs": "2.2e-11",
+      "Qe_abs": "2.2e-11",
+      "P_abs": "8e-8",
+      "max_table_replay_diff": "7/10000000000000000",
+      "independent_QR": "cc08d9d796bcfdcf6c558de3f146734dc49475934c162b4be5fa2ceb39d3b388",
+      "native_columns": "12547a7c6ed4ff85469c1ae844fc4b4b6c9576b5861bb9d3670a5068426c1401",
+      "geometry": "a23d474063590fdb3edcbf09de6c394c5959561f0dc1e1e5c6c556c2f4d2b586",
+      "p_port": "702cf3cfdbbf025e6a3922d67dd10f164f38235250cc22efb2ae75ec82c65e8d"
+    },
+    {
+      "sheet": 5,
+      "data_sha256": "fb99a29d09cd0efea28b13c94b96fbfa1b96b12189cee07382ea5b1ffb26a929",
+      "sqrt_product_sha256": "c5db150d3fb3d02f23d60a79b6fc5f99e02991aa94c7fbcd015e192829860070",
+      "Q_abs": "2.2e-11",
+      "Qe_abs": "2.2e-11",
+      "P_abs": "8e-8",
+      "max_table_replay_diff": "1/2000000000000000",
+      "independent_QR": "f04d97f375393758c3f771424765182a032dfe8e6465aac499bdf33f635272ea",
+      "native_columns": "f33bcd34cc906c7e456b532dbca461d84277fb72daa1948fd6ece234f4bfe628",
+      "geometry": "8f4a06184e34e311afac89e0f46f8f001e0157e0646a7f83e73d684d5c94d9ef",
+      "p_port": "fed732e661df4ebf9fd8f6929d2f4b7465d594beb6253d7e2043d9d9c4dee850"
+    }
+  ]
+}
