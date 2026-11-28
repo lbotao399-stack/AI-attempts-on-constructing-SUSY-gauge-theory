@@ -1166,3 +1166,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [G1 physical projector signs and one-new-moment receiver](e07_g1_physical_projector_moment_signs/README.md): signed angular kernels have positive physical sector traces, shortening the original full cut condition. No native moment value claimed.
 
 - [G1 direct bounded heat-deficit receiver](e07_g1_bounded_heat_deficit_receiver/README.md): skip loose F second moment, bounded insertion with native same-law H, no measured deficit.
+
+- [Native E07 cubic four-border receiver](e07_native_cubic_four_border_receiver/README.md): source signs, rank-four forward block and polynomial through Pf zeros. Charged terms not measured.

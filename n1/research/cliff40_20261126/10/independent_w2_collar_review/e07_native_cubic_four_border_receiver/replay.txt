@@ -1,0 +1,2 @@
+$ python3 -I -B packet/check.py
+PASS 130 ordered borders, complementary minors and singular-safe rank-two derivative controls
