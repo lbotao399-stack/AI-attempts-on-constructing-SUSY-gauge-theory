@@ -1,0 +1,3 @@
+# C15: anisotropic native temporal pair union
+The entire union of nine overlapping anisotropic cap rectangles, jointly with the previously free six SU(2) links and at the true observed z=log2, has G4 strictly between -3.316e-6 and -8.78e-9. The existing 3896 other coordinates remain fixed.
+At each fixed prior six under the matching actual unrestricted pair conditional law, the union has probability >.00925905 and the prior symmetric square >.00517717. Disjoint shell partitioning, one true joint Wilson-law bound, anisotropic native source transfers and genuine Pf coupling are retained. This is not a mean of nine sign results or a physical whole-law mass fraction. Independent directed spectral and transfer checks reproduced the exact certificate.

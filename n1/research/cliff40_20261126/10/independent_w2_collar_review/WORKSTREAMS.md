@@ -624,3 +624,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C15: [correlated original temporal pair and measured conditional probability](c15_native_temporal_pair/README.md), full SU2^6 times two caps; >.00144476 conditional pair-cap mass, not ambient.
 
 - B08.3: [normalized cofactor adjugate and holonomy estimate on original Eq. (27)](b08_native_cofactor_normalized/README.md). Actual original source coefficient and Z_W/Z preserved; m=0 estimate far too loose to sign or tune.
+
+- C15: [actual anisotropic nine-rectangle union](c15_native_temporal_pair_union/README.md), conditional mass >.00925905 and G4 upper -8.78e-9 under one measured normalized law, no ambient sign.
