@@ -1012,3 +1012,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - B08: [actual signed endpoint chart-deletion uncertainty](b08-native-full-endpoint-deletion-uncertainties/README.md) bounds deletions even with the other original history unrestricted via global physical action and all six marked moments. Critical <2^-86, expanded selected charts <2^-68, in unchanged global Z normalization. A signed complement margin exceeding these bounds is not yet available.
 
 - C16: [actual jointly released marked xB/j boundary](c16-native-b130-marked-boundary-xj/README.md) explicitly varies the two source endpoints with xB, keeps seven marks and the original six-moment denominator, J<=-.6268736 in the named coupled caps. Not the whole right support.
+
+- C14: [original full x polar-area macro complement](c14-native-macro-complement-full-x-polar-area/README.md) integrates the complete physical x S2 at the true middle radial node and the whole authentic quiet-link exterior, under actual p/r radial and same original D. Signed paired regions are broad and their unknown strip <3.356e-9 conditional mass. This is neither full x radius jointly nor ambient/tuned.
