@@ -1,0 +1,3 @@
+Overlay native/ into the original C16 portfolio replay root including the actual 166-odd packet.
+Run python3 -B ifleft-right-p12caps/check.py | diff -u ifleft-right-p12caps/receipt.json -
+The exact rational geometry/moment bound requires no new radial tapes.

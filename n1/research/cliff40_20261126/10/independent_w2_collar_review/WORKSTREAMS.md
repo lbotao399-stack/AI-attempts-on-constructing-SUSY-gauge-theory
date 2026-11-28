@@ -750,3 +750,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [C16: jointly integrate 166 native odds on restricted support](c16_native_joint_166odd_restricted/README.md): physical left/right and p3,p4, nine caps and conditioned p1,p2.
 
 - [C15: joint three-link complement subchart](c15_native_joint_three_fiber_complement/README.md): native shared Wilson face retained, full same-denominator raw moments and wider positive-measure support.
+
+- [C16: all 168 native odds under genuine pin-cap products](c16_native_all_168odds_restricted/README.md): all native odd variables integrated, 11 caps, broad-product posterior still open.
