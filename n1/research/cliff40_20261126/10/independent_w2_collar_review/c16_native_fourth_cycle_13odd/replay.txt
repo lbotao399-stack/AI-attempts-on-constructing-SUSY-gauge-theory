@@ -1,0 +1,6 @@
+Restore and unpack portable source from this packet:
+  base64 -D -i native/portable-source.tgz.b64.txt > native/portable-source.tgz
+  shasum -a 256 -c native/portable-source-sha256.txt
+  mkdir replay; tar -xzf native/portable-source.tgz -C replay
+  cd replay; PYTHON=/usr/bin/python3 bash replay-cycle4.sh
+GNU base64 uses -d instead of macOS -D -i. The native builds need Apple clang + Accelerate. Source snapshot includes exact parent recipes and no compiled binaries. The actual full cold replays in the reported evidence regenerated outputs from older pinned inputs rather than shipping the large CSV banks.

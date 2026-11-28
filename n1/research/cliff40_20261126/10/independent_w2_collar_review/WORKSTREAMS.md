@@ -710,3 +710,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [E07: dominant-node identifiability and shared cofactor spin/rank](e07_native_node_null_and_spin_bound/README.md): true algebraic rank reduction, certified replay-only gap, no unmeasured mark substituted.
 
 - [C15: all-nine positive-Haar physical halo](c15_native_nine_positive_haar_halo/README.md): measures true coupled exterior mixture, not just a single held exterior; tiny strict lower.
+
+- [C16: original 13-odd fourth cycle](c16_native_fourth_cycle_13odd/README.md): genuine shared-g radial, exact full selected rectangle and all source directions; 61 held.

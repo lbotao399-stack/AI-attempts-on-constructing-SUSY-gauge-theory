@@ -1,0 +1,24 @@
+{
+  "scope": "13 actual native left odds, fourth cycle, full selected independent radial rectangle and all p2/source angles; 61 held",
+  "conditional_Wg_haar_bin_count": 16,
+  "directed_positive_riemann_cell_count": 16384,
+  "conditional_angular_effective_eps": "0.000047676768",
+  "conditional_angular_effective_eps_k_before_density_score": "0.000169813874",
+  "conditional_angular_effective_eps_k_after_density_score": "0.007225975400",
+  "conditional_g_centered_thermal_score": 74,
+  "averaged_true_angular_transfer_upper": "0.288036721044",
+  "certified_true_wide_mixed_upper": "-0.235665170479",
+  "canonical_true_upper": "-1.835714393480",
+  "replaces_only": [
+    "0.493255167185",
+    "0.288036721044"
+  ],
+  "sha256": {
+    "ifleft74-cycle4/g-average.cpp": "4f479f4aa1b72f1a2b58e014bb42ff659b9b35bb6c3381a16ce17df4ddf004ee",
+    "ifleft74-cycle4/g-average.csv": "bbf313ebb82a8868e959e14ec42a700bb0eb4be9ecf9a38d1bbb76cbca665d79",
+    "ifleft74-cycle4/budget.py": "6e02e53ce5d86a89263d7de41b3784ec9a639b973f5c5b89113c0a07e675f520",
+    "ifleft74-cycle4/product/verified.json": "137eb86ebab39aafef1e3b8a4cf819d892dfccf2c5de906ec65c7e02e11cbf6d",
+    "ifleft74-cycle4/verified.json": "8fa1375a4c0a9f7b87270c4d512f48e83bfa914419e8458c2711140b1c6c7ccc",
+    "ifleft74-cycle4/local.csv": "580cd3ac67b23d36f4b7c202f5355669d46042781689e926561c04064e9dc07b"
+  }
+}

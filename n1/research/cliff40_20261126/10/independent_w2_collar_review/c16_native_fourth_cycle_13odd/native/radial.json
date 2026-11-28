@@ -1,0 +1,52 @@
+{
+  "scope": "actual thirteen left odds native fourth cycle, 61 held, five marks",
+  "new_odd": [
+    7,
+    4,
+    7,
+    5
+  ],
+  "true_cycle_rank": 4,
+  "E": 548,
+  "centered_E": 308,
+  "canonical_perpendicular_finite_upper": "-2.184306864308",
+  "canonical_perpendicular_true_upper": "-1.630495947339",
+  "canonical_all_24_finite_physical_jet_overlaps": true,
+  "closure_tail_mixed": "0.060555749784",
+  "shared_g_control_at_equal_central_a_c": [
+    "1.021711220051",
+    "1.021711240070"
+  ],
+  "physical_budget": {
+    "scope": "actual native four-cycle with exact shared g0 and angular three-factor transfer, not independent downstream arms",
+    "firstmode": {
+      "U": [
+        "0.001803535608",
+        "0.006037995993"
+      ],
+      "B": [
+        "0.019382578657",
+        "0.079333405000"
+      ]
+    },
+    "U_shape_drift": "0.000009994249",
+    "U_shape_k_drift": "0.000562736099",
+    "U_radial_transfer": "0.053712512091",
+    "angular_ratio_drift": "0.000098533504",
+    "angular_k_drift": "0.000353781221",
+    "angular_transfer": "0.493255167185",
+    "winning_g_panel": 6,
+    "B_overlap": 1825,
+    "U_overlap": 1225
+  },
+  "sha256": {
+    "ifleft74-cycle4/radial.cpp": "29cdbe3645b3cdd502f0c744dcfdd45b7dfe65c5e58ab8d7402b69b9464181a9",
+    "ifleft74-cycle4/budget.json": "e0f4bdd60c32239d257fd46c15973eef6dc813af6ead01f3b6587e03259a1b28",
+    "ifleft74-cycle4/local.cpp": "9c86be29839b2e74daf15739830bb111c5a8a753332443fc8dc709b3b9a119db",
+    "ifleft74-cycle4/scout.py": "4ba5248c40eaf08ed1d3b97800c1317c46c6060f1b129b411225c3f3d47c9665",
+    "ifleft74-cycle4/all145.csv": "cf98d328511ebe5a3f3a3835b04ad48f9772036298c241363e2c6d9fb9adf5fc",
+    "ifleft74-cycle4/join145.csv": "c12893c81bab588d4a816141f64aef4c30077a5ec2989afccae231e48828af03",
+    "ifleft74-cycle4/all151.csv": "4f551f419edb096968119697b4a6da3937900d64f227516acc6c914d8b690bc3",
+    "ifleft74-cycle4/join151.csv": "51137d88b32d3c1c87281bcfa092a41af584a04a81ea06d3c1958974464a421d"
+  }
+}
