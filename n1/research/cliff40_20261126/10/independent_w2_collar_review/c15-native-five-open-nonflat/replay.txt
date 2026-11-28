@@ -1,0 +1,2 @@
+Requires NumPy, SciPy and SymPy. From native/:
+OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 OMP_NUM_THREADS=1 python3 -I -B -W error certify_exterior.py

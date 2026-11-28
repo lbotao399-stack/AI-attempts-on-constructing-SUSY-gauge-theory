@@ -1,0 +1,9 @@
+true native geometry C touches exactly six faces, none shared with A/B; x3 reflection fixes all five
+exact C local kernel <.268, cross below .004 with nonzero cross, marked 12-spin filled source Frobenius <.0163
+true isolated original C Pf radial nodal weights [0.9101291453860643, 0.9419952726734159, 1.0]
+true isolated Wilson/Pf even angle moments through 12 [0.24137563000512494, 0.09509674370327546, 0.05137183912215132, 0.03495481336193359, 0.028509556891093364, 0.027057451635685383]
+relative true Pf normalizer spread 1.00282386163078 ; original nuclear RMS whole C 0.00026122756119413527 ; annulus uniform 0.00044885899814471245
+directed true full five-open Delta [3.61152236205348e-07, 3.111548659624044e-06]
+directed true fixed-nonzero/annealed-annulus Delta [1.530226575984315e-07, 3.895636009185504e-06]
+certified actual full-five C annulus event probability lower 0.7407368706162305
+same true fourth-parent to full-fifth positive normalized probe relative transport 0.002940414018915804

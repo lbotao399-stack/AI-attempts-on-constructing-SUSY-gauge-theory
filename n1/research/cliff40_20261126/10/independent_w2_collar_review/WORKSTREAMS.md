@@ -1034,3 +1034,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 2026-11-28 20:42 Beijing, C15: [true four-open pressure with common Pf](c15-native-four-open-pressure/README.md). Two disjoint connected Wilson blocks, native positive centered pressure interval; 1724 pinned exterior links.
 
 - 2026-11-28 20:50 Beijing, B08: [full-law paired thermal mixed receiver](b08-full-thermal-covariance-receiver/README.md). Exact split into signed cross-transition covariance and transverse-spin term, with directed bound but still no full thermal endpoint sign.
+
+- 2026-11-28 20:52 Beijing, C15: [actual nonflat exterior and 5-open pressure](c15-native-five-open-nonflat/README.md). Strict matched pressure with full fifth SU2 and every exterior in certified nonflat annulus; 1723 other links fixed.
