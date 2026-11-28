@@ -926,3 +926,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - Verify both actual E07 s-squared and w-squared signed coefficients. See [packet](./e07_native_square_sw_kinetic_moments/README.md).
 
 - C15 original conditional spectral gap with real moving-Q remainder; between-intercell variance unpaid. See [packet](./c15_original_intracell_conditional_gap/README.md).
+
+- C14 genuinely gauge-inequivalent p radial extension under full original mass; no ambient complement. See [packet](./c14_native_inequivalent_p_radial/README.md).
