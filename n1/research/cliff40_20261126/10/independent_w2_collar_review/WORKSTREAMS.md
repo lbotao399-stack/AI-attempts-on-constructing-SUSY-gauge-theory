@@ -996,3 +996,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - B08: [matched critical toron chart contribution](b08-native-toron-chart-marked-norm/README.md) relates actual continuous equal-Haar chart unions under the original density, bounds the common marked norm on the fixed-axis critical local tube, and retains one-critical cross terms. Not all toron axes or endpoint sign.
 
 - C14: [full original target-mass interval on the native full r sphere](c14-native-complete-sphere-target-mass/README.md) certifies true repaired ratio >7.71330e-15 for every |m|<=1/41472, with complete p/r radials, all r angles, full x, and the same named wide nonp support. Cubic Lagrange and independent Newton replays; ambient nonp complement and tuned regime not proven.
+
+- C16: [native B130 boundary j cap](c16-native-b130-j-boundary-cap/README.md) releases a genuine B130 boundary in the existing combined A34/B130 law. Original six moments preserve 7 marks and one common normalizer, J<=-.3218865 on the stated j cap; xB and new outer neighbors still conditioned. Root cold receipt byte identical.
