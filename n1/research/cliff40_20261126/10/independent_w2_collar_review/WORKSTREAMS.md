@@ -1030,3 +1030,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 2026-11-28 20:30 Beijing, E07: [actual complete native fixed-b q cut](e07-native-fixed-b-q-complete/README.md). All 28 cubature nodes, strict negative with analytic tail; true outer b not integrated.
 
 - 2026-11-28 20:40 Beijing, B08: [post-cancellation low-action mixed P has both signs](b08-native-lowcut-mixed-both-signs/README.md). Strict opposite-sign nearby fields under actual original shifted action cutoff; does not sign the integrated endpoint.
+
+- 2026-11-28 20:42 Beijing, C15: [true four-open pressure with common Pf](c15-native-four-open-pressure/README.md). Two disjoint connected Wilson blocks, native positive centered pressure interval; 1724 pinned exterior links.

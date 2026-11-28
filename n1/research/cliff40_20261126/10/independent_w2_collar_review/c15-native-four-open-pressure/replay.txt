@@ -1,0 +1,4 @@
+Python dependencies: NumPy, SciPy, SymPy. From native/:
+export OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 OMP_NUM_THREADS=1
+python3 -I -B -W error endpoints_four.py
+python3 -I -B -W error four_angle_pressure.py
