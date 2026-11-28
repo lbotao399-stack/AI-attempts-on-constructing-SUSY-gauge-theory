@@ -1,0 +1,4 @@
+cold standard-library exact result: byte-identical
+{'factors': 994, 'primitives': 4683, 'original_native_marks': 12, 'fixed_B_anchor_positions': [[2, 7, 4, 4], [3, 6, 7, 5], [3, 7, 6, 5], [3, 8, 5, 5], [4, 7, 4, 2], [5, 7, 6, 3], [5, 8, 7, 3]], 'missing_W_marks': {"('even', (4, 3, 4, 3))": 3}, 'unowned_A34': True}
+10 -0.05748769665812759 True
+11 -0.7424294602322977 True
