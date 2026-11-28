@@ -1,0 +1,2 @@
+# B08: an absolute projected singular/negative-orientation tail at a tiny mass
+The full native Haar tail is bounded without dividing by the signed Pfaffian. Scope N36 and |m|<=2^-16385 only. The certified absolute contribution to a source projection is <2^-238820600; the original two-history product perturbation is <2^-96053205. This does not reach the acceptance endpoints, bound the signed nonsingular bulk, or create scientific credit. See [proof](native/proof.md).

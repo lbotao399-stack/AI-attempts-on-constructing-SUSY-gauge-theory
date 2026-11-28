@@ -1,0 +1,3 @@
+cd native
+python3 -I -B -W error check.py | diff -u check.out -
+This verifies exponent arithmetic; see proof.md for the pinned source and level-set assumptions.
