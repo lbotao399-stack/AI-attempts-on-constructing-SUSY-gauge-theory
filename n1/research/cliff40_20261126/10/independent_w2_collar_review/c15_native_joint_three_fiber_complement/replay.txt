@@ -1,0 +1,3 @@
+In a scratch native/ use original NPZ inputs in immutable-array-inputs.txt and restore *.log.txt to *.log. Use NumPy/SciPy with one thread:
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -I -B -W error certify_far.py | diff -u joined-resid.cold.out -
+Save the two raw reference JSON before running python3 -I -B -W error joint_gate.py --receipt and python3 -I -B -W error joint_halo.py .00002 --receipt; those regenerate JSON on disk. Compare both exact references.
