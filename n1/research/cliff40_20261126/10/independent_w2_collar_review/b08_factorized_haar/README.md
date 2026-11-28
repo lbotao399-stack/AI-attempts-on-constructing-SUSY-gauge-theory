@@ -1,0 +1,4 @@
+# B08: factorized original Haar-divergence certificate receiver
+The full-Haar auxiliary vector divergence of the owner’s #166 can be made separately on each genuine history and then lifted by the exact product telescope. The magnetic sign kernel uses four one-history correction functions; the four-history residual reuses this structure and needs at most six. Exchange-symmetrize the actual kernel before changing from the electric-combined receiver to its literal magnetic source counterpart. Original signed cofactor factors are kept; neither the physical Z nor histories are substituted.
+
+An exact checker (Python 3 with SymPy) verifies the two-/four-history identity, actual source antisymmetry and product error enclosure. No native endpoint sign, uniform degree or practical runtime claim. The next real target is a tiny verified set of original one-history amplitude intervals.

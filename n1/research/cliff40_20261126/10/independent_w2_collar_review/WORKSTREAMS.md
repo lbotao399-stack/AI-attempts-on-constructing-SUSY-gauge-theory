@@ -786,3 +786,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [C14: native selected sign-definite common-repair union](c14_native_selected_common_repair_union/README.md): strict selected sign, equal-volume full pair unresolved.
 
 - B08 cubic planes and original-transfer off-diagonal receiver: symmetry-exact 3d+6o=9d−6A and sharp spectral tail bounds; no physical interval measured. See [packet](./b08_cubic_magnetic_receiver/README.md).
+
+- B08 original full-Haar divergence compressed to 4 / 6 one-history receiver functions; exact lift, no measured physical signs. See [packet](./b08_factorized_haar/README.md).

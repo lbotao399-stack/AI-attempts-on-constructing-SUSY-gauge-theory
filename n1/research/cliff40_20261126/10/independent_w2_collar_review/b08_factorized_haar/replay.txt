@@ -1,0 +1,1 @@
+{"actual_endpoint_data": false, "exchange_symmetry": true, "independent_histories": [2, 4], "one_history_solves_magnetic": 4, "one_history_solves_residual": 6, "product_operator_rule": true, "scope": "exact algebra/receiver only"}
