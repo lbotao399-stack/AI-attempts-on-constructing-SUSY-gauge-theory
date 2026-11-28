@@ -1,0 +1,54 @@
+{
+  "scope": "first derivative whole p/r/x/w at physical paired receiver row 4 only; exact full-Q/V Wilson signed projection weight applied, not full derivative",
+  "i": 4,
+  "atoms": 139968,
+  "N1": [
+    [
+      1,
+      3457150451042134418255805417585979964470516042055253075959,
+      -255,
+      192
+    ],
+    [
+      1,
+      3457150451042134418255805412045935460639468718907658708983,
+      -255,
+      192
+    ]
+  ],
+  "D_pstar_1": [
+    [
+      0,
+      72252479764968136934510772168224357578948959064288710313,
+      -199,
+      186
+    ],
+    [
+      0,
+      72252479764968136934510772168224358694522538571863740073,
+      -199,
+      186
+    ]
+  ],
+  "N1_full_projector_term": [
+    [
+      1,
+      1217017268174251288382012538241433860614864813743422299163,
+      -254,
+      190
+    ],
+    [
+      1,
+      1217017268174251288382012536291177435106484760466646621211,
+      -254,
+      190
+    ]
+  ],
+  "seconds": 126.25581245776266,
+  "pins": {
+    "e07_kl_paired_quiet_split_mass_tangent_row.py": "91964bd84e68afb7cc3940e961b87712f4280fc18e3dfe779dc09fc8a765d66f",
+    "e07_kl_paired_quiet_receiver.py": "da5eef27f515b02903b3e5dae8942ae18720d2fcfaeaf72f661603b192429f68",
+    "e07_kl_paired_quiet_split_mass_tangent.py": "b8de36a422147f4e78e8779126d9f3fc6892172c868385118912ab6b2cc38f00",
+    "e07_kl_paired_quiet_cap_restore_gate.json": "0f35fe5728de7d3dba929656eda16f79049380d5d6e7a79049ca7ec17cfc245d"
+  }
+}

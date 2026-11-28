@@ -1,0 +1,20 @@
+{
+  "rejections": [
+    [
+      "e07_kl_paired_quiet_cap_restore_gate.json",
+      "0f35fe5728de7d3dba929656eda16f79049380d5d6e7a79049ca7ec17cfc245d",
+      "not canonical coarse mass ratio"
+    ],
+    [
+      "e07_kl_paired_quiet_split_mass_tangent_row_4.json",
+      "519add07f24823fa303929ad68a28661d02ff0d68b8301659114c080c6bc5e30",
+      "not canonical coarse mass ratio"
+    ],
+    [
+      "e07_kl_c14_rg_mass_transversality_check.json",
+      "077ca855d9f21f2e152f3bb254df36c053af0d479bf35f2dc980c41262e5629a",
+      "conditional/fixed/sliced law cannot be used"
+    ]
+  ],
+  "scope": "real artifacts are not exchangeable; arithmetic schema no theorem claim"
+}
