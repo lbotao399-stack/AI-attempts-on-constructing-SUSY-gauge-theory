@@ -1180,3 +1180,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [G2 absolute two-observable cutoff receiver](g2_absolute_two_observable_cutoff_receiver/README.md): actual vacuum factors and singular-safe Pf bounding, no actual absolute mass or error claim.
 
 - [E07 absolute-law regular nodal boundary](e07_absolute_reweight_nodal_boundary/README.md): signed polynomial route no boundary; sign-switch absolute law requires a checked source/coarea flux.
+
+- 2026-11-29 06:40 +08: C15 [fixed source Gram criterion](c15_fixed_mixed_source_gram/README.md); exact two-fiber counterexample, no physical closure or score change.
