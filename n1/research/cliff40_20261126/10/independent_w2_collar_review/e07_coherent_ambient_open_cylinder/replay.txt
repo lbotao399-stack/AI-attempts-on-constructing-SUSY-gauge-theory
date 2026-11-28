@@ -1,0 +1,4 @@
+PASS frozen coherent and CW original bytes
+PASS fixed genuine coarse sine stripe and uniform AP/contact collar budgets
+PASS exact graph: E=6718464, t12=15552, probe=30, S=15582, lines=46656
+PASS gap, derivative and signed mass exponents: Haar=2^(-1614301200) pi^(-15582) 3^(-46656), Pf>=2^(-161243136)

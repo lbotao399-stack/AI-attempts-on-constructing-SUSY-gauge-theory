@@ -1190,3 +1190,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 2026-11-29 07:10 +08: B08/RP [tagged marginal cancellation](october_unobserved_tag_marginal/README.md), exact removal of unobserved edges; near-cut intertwinement and physical measures not certified.
 
 - 2026-11-29 07:20 +08: C15 [color-orbit fixed-source certificate](c15_color_orbit_spin_gram/README.md); algebra proved and replayed, actual conditional support at tuned mass not claimed.
+
+- 2026-11-29 07:30 +08: E07 [ambient SU2 cylinder](e07_coherent_ambient_open_cylinder/README.md), positive Haar and oriented finite-volume contribution with no complementary integral sign.
