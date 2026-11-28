@@ -1,0 +1,82 @@
+{
+  "N": 18,
+  "m": "-1/1259712",
+  "fourier_modes_verified": 104976,
+  "seam_link_outward_pinned": false,
+  "selected_temporal_link": "0->1 at spatial origin",
+  "native_temporal_weak_cutoff": "1/64",
+  "six_identity_staples": true,
+  "kappa": [
+    -0.015327510480985523,
+    -0.015327510480985523
+  ],
+  "pf_ratio_alpha": [
+    -0.06037031161376321,
+    -0.06037031161376321
+  ],
+  "normalizer_weak": [
+    0.01925783239830349,
+    0.01925783239830349
+  ],
+  "normalizer_all": [
+    1.6580851969594376e+18,
+    1.6580851969594376e+18
+  ],
+  "conditional_signed_probability": [
+    1.1614501132763327e-20,
+    1.1614501132763327e-20
+  ],
+  "enclosure_width_lt_1e_35": true,
+  "actual_ambient_probability": false
+}
+{
+  "original_N": 18,
+  "magnetic_t": [
+    4,
+    5,
+    6
+  ],
+  "static_l2_sign": "negative",
+  "static_l4_sign": "positive",
+  "weak_char_coefficients_display": {
+    "0": [
+      0.019893558352937782,
+      0.019893558352937782
+    ],
+    "2": [
+      -0.019887082796064107,
+      -0.019887082796064107
+    ],
+    "4": [
+      0.01987413547653542,
+      0.01987413547653542
+    ],
+    "6": [
+      -0.019854723980142434,
+      -0.019854723980142434
+    ],
+    "8": [
+      0.019828859678956687,
+      0.019828859678956687
+    ],
+    "10": [
+      -0.019796557723398736,
+      -0.019796557723398736
+    ],
+    "12": [
+      0.01975783703167178,
+      0.01975783703167178
+    ]
+  },
+  "a0_over_minus_a2": [
+    1.0003256162273815,
+    1.0003256162273815
+  ],
+  "max_native_site_Fock_label": 4,
+  "number_incident_spatial_links": 6,
+  "shared_same_law_normalized_envelope_bits": 12200566,
+  "simultaneous_max_charge_cutoff": 1048576,
+  "normalized_static_series_tail_abs_lt": "2^-17159561",
+  "one_or_full_earlier_line_product_allowed": true,
+  "ambient_sector_values": false
+}

@@ -1,0 +1,2 @@
+(cd static && python3 -B -W error charge.py)
+(cd six && python3 -B -W error check.py)
