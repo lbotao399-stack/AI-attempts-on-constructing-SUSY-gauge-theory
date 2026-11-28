@@ -1128,3 +1128,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - **C15 macroscopic flux (19:20 UTC):** [Quantized local-small curvature obstruction to flat-chart approximation](c15_quantized_loop_obstruction/README.md). Exact rooted-loop sufficient input and no all-law gap claim.
 
 - **C16 centered transport (19:30 UTC):** [Direct integrated residual improves interval ratio without discarding signs](c16_centered_native_jet/README.md). Native regional jet source still missing.
+
+- **E07 finite conditional soft denominator (19:40 UTC):** [Exact positive envelope under pinned N6 signed masses and explicit bounded noise](e07_finite_soft_floor/README.md). No actual hard/soft production linkage or G2 claim.
