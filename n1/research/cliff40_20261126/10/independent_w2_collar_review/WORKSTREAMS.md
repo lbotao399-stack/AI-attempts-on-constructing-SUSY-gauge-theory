@@ -1150,3 +1150,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [G2 nonnegative massless reference receiver](g2_massless_reference_minorization/README.md): pinned actual reference integral floor plus one-sided same-law body minorization and signed mismatch; no G2 closure.
 
 - [G1 exact four native cut moment types](e07_G1_exact_four_cut_moments/README.md): SU2 quadratic identity with full Gauss holonomy and same raw law; needs the actual physical moment tape.
+
+- [W4 flat-symbol obstruction to bare Wilson bridging](g2_w4_bare_wilson_flat_symbol_obstruction/README.md): controlled same-kernel path spread vs nonvanishing high-frequency baseline mismatch; no signed integral claim.

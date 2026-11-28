@@ -1,0 +1,2 @@
+$ python3 -I -B packet/check.py
+PASS exact AP momentum gap bounds, anti-Hermitian inverse controls and 6561 path-swap budgets
