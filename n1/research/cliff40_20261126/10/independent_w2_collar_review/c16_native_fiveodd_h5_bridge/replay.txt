@@ -1,0 +1,27 @@
+cd evidence
+python3 - <<'PYREPLAY'
+import base64, gzip, hashlib
+from pathlib import Path
+s=Path('../../native-six-screw-and-interface82/c16/hypergraph.gz.b64.txt')
+b=gzip.decompress(base64.b64decode(s.read_bytes()))
+assert hashlib.sha256(b).hexdigest()=='4b28c81ba5a29fa4000586616e5dd3e6323c62e27bf4d6fa856016739e4c2488'
+Path('native48_orbit_shell_hypergraph.json').write_bytes(b)
+PYREPLAY
+cp Patch.lean.txt Patch.lean
+cp Block.lean.txt Block.lean
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+python3 ifleft74-bridge/geometry.py >/dev/null
+clang++ -I . -std=c++17 -O3 -fno-fast-math -ffp-contract=off ifleft74-bridge/run.cpp -o "$tmp"/c16-5odd-replay
+clang++ -D DIRECT_GAUNT -I . -std=c++17 -O3 -fno-fast-math -ffp-contract=off ifleft74-bridge/run.cpp -o "$tmp"/c16-5odd-gaunt
+for n in 125 131; do
+ f=native48_orbit_shell_sixth_4ax_input_$n.txt
+ "$tmp"/c16-5odd-replay "$f" ifleft74/t41.txt > ifleft74-bridge/raw$n.csv
+ "$tmp"/c16-5odd-gaunt "$f" ifleft74/t41.txt > ifleft74-bridge/gaunt$n.csv
+ cmp ifleft74-bridge/raw$n.csv ifleft74-bridge/raw$n.csv.txt
+ cmp ifleft74-bridge/gaunt$n.csv ifleft74-bridge/gaunt$n.csv.txt
+done
+cp ifleft74-bridge/verified.json "$tmp"/c16-5odd-prior.json
+python3 ifleft74-bridge/verify.py >/dev/null
+cmp ifleft74-bridge/verified.json "$tmp"/c16-5odd-prior.json
+shasum -a 256 ifleft74-bridge/verified.json
