@@ -634,3 +634,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C16: [native all-angle gap bridge on both hemispheres](c16_nine_odd_angular_gap/README.md); u1 full and u2 independent narrow slab with actual mixed upper -.063685201370; 65 held, not the whole wide product.
 
 - C14: [true overlapping-law positive and paired negative exterior mass-window comparisons](c14_full_target_paired_complement/README.md); original disjoint t2/t4 sheets share normalization; joint upper -4.49878e-14 in the physical mass window, not ambient.
+
+- B08.3: [certified native negative-sign tail near zero mass](b08_native_negative_orientation/README.md) persists through negative m down to -2^-28, with no marked Ward/root or broader mass inference.

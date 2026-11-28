@@ -1,0 +1,3 @@
+set -e
+python3 -IB -W error native/check.py > actual.out
+cmp actual.out native/check.out
