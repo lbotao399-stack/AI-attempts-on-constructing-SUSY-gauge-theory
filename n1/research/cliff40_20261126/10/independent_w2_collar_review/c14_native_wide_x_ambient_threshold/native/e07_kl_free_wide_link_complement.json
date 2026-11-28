@@ -1,0 +1,11 @@
+{
+  "scope": "actual AP free field x link, geometry x=U3(4,3,2,2), full original stencil negative temporal seam, no physical sign",
+  "n": 0.050864510268905455,
+  "r": 1.3697105584925805e-14,
+  "K_upper": "51/1000",
+  "error": "1868112371908597/70368744177663500000000000",
+  "pins": {
+    "ward_sample.py": "888cec547a95f981cd3a5c0354cffbf869ae9494aabff84e66dbe8b682046a5d",
+    "wilson_gauge.py": "fabb8375936d438db9a049852797ba37261e5b5bb55451ccdc4399c04bb8dc9e"
+  }
+}
