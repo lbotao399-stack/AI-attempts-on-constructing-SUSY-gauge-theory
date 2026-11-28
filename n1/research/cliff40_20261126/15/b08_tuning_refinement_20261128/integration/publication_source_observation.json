@@ -1,0 +1,23 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/acceptance_audit",
+  "independent_remote_observation": true,
+  "commit": "e47c32e72f1b5ae0f2f933b693da0f6561d641b1",
+  "tree": "0fe0a09503d46670693002ba870e34cac1832555",
+  "parents": [
+    "0bdc5c5bcba3774db0fb460f184f9e55ca26e92f"
+  ],
+  "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/e47c32e72f1b5ae0f2f933b693da0f6561d641b1",
+  "independently_observed_main": "1393f147044ca7e3357b55e805cbdd4beca172c6",
+  "main_observation_url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/refs/heads/main",
+  "coordination_assertions": {
+    "source_commit": "0bdc5c5bcba3774db0fb460f184f9e55ca26e92f",
+    "source_packet": "33ccfa53546e17686c81176be135f445759b14af",
+    "source_canonical_and_copied_assessment_blob": "0c505e0d4e96fcaebb80da386a5342212f9251c2",
+    "retained_other_pr_index_records": 21,
+    "complete_previous_refresh_pr166_and_source_objects_retained": true,
+    "unchanged_assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b",
+    "coordination_manager_check": "passed:19 tasks,22 PR snapshots,pinned assessment intact"
+  },
+  "source": "Independent GitHub connector GET reads and separately executed exact local/tree assertions; complete manifests reconstructed by unchanged review program.",
+  "branch_update_and_hosted_workflow_not_claimed": true
+}
