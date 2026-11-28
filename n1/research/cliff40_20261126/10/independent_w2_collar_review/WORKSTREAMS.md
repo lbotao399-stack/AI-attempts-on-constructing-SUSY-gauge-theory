@@ -638,3 +638,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - B08.3: [certified native negative-sign tail near zero mass](b08_native_negative_orientation/README.md) persists through negative m down to -2^-28, with no marked Ward/root or broader mass inference.
 
 - E07: [88 actual c-odd/axis-odd coefficients and independent heldouts](e07_odd_odd_full_block/README.md), n0/n1 vanish, n2 strictly positive; intermediate harmonics and other blocks uncomputed.
+
+- B08.3: [true undivided signed-source orientation error](b08_marked_orientation_budget/README.md), actual Eq.27 and c_i/d_i/tau_i degree bound; common-normalization error at m>=-2^-28 relative to actual source RMS, not a root.
