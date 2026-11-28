@@ -1,0 +1,73 @@
+{
+  "scope": "exact degree-four angular design for native r inversion; unrun sphere integral",
+  "degree": 4,
+  "monomials": 35,
+  "lines": [
+    {
+      "vector": [
+        1,
+        0,
+        0
+      ],
+      "norm_square": 1,
+      "weight": "2/15"
+    },
+    {
+      "vector": [
+        0,
+        1,
+        0
+      ],
+      "norm_square": 1,
+      "weight": "2/15"
+    },
+    {
+      "vector": [
+        0,
+        0,
+        1
+      ],
+      "norm_square": 1,
+      "weight": "2/15"
+    },
+    {
+      "vector": [
+        1,
+        -1,
+        -1
+      ],
+      "norm_square": 3,
+      "weight": "3/20"
+    },
+    {
+      "vector": [
+        1,
+        -1,
+        1
+      ],
+      "norm_square": 3,
+      "weight": "3/20"
+    },
+    {
+      "vector": [
+        1,
+        1,
+        -1
+      ],
+      "norm_square": 3,
+      "weight": "3/20"
+    },
+    {
+      "vector": [
+        1,
+        1,
+        1
+      ],
+      "norm_square": 3,
+      "weight": "3/20"
+    }
+  ],
+  "existing_color1_color3": 2,
+  "remaining_native_cases": 30,
+  "proof": "p even projection valid after angular orbit or complete rule, not one arbitrary line"
+}

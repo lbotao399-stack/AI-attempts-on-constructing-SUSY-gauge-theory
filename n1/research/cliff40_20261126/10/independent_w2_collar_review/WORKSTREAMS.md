@@ -970,3 +970,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - B08: [same-Wilson-level low-action opposite-sign cores](b08-native-same-action-both-signs/README.md) rules out pointwise positivity even arbitrarily close to zero action at the original fixed mass. Equal conditional Wilson weights do not give a global Gibbs involution or ambient cancellation.
 
 - C15: [actual flat single-link spectral and scalar covariance](c15-native-one-link-spectral-covariance/README.md) proves the native frozen Wilson one-link constant at most 1 and an actual directed negative continuous scalar-holonomy covariance on a full SU2 physical conditional fiber. Not an ambient outer gap/variance or quartet sign.
+
+- C14: [complete genuine relative r sphere at m=0](c14-native-complete-relative-r-sphere/README.md) includes full p/r radial and full x through same-law raw integrals, removes all relative r angle clipping, and yields repaired ratio >8.3714e-15 on the named widened nonp support. Near-zero nonzero mass and ambient outer law remain open.

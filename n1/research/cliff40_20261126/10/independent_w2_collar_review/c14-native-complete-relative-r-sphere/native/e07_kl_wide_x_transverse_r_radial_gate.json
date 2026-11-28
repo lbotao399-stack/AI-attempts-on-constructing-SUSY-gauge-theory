@@ -1,0 +1,57 @@
+{
+  "scope": "frozen m0 original full x and p/r radial Haar/Wilson, r color3 vs color1, no full-angle sign",
+  "color3": [
+    [
+      0,
+      73326856885288727662201675410849050949,
+      -180,
+      126
+    ],
+    [
+      0,
+      73326856885288727662201675561364509147,
+      -180,
+      126
+    ]
+  ],
+  "color1": [
+    [
+      0,
+      24928014294603941221962718063839484393,
+      -181,
+      125
+    ],
+    [
+      0,
+      12464007147301970610982564841795661299,
+      -180,
+      124
+    ]
+  ],
+  "difference": [
+    [
+      0,
+      30431424868993378525609555284526694825,
+      -179,
+      125
+    ],
+    [
+      0,
+      60862849737986757051220316529444766951,
+      -180,
+      126
+    ]
+  ],
+  "common_D_log_drift_upper": "46412/4988397",
+  "native_ratio_ranking_verified": true,
+  "inputs": {
+    "e07_kl_wide_x_complete_r_radial_rule.json": "8e2592d079154ca489e782dd9e6ea696045456bdacd99fce57e4424e5097f368",
+    "e07_kl_wide_x_directed_cofactor_fullr_color3_0.json": "b5b8ad629504dbe8e66dcfb9bf748f5e5454527a89ed80c4755d8663051bde70",
+    "e07_kl_wide_x_directed_cofactor_fullr_color3_1.json": "1b0b90e41f4685c7bcf58b895bd83b1bde0b64906f7468af1524ea3838fc150d",
+    "e07_kl_wide_x_directed_cofactor_fullr_color3_2.json": "1bcadce8765effd98e22aa5e49acc0b5d9c6b316118573eb0eea0b97445e3be1",
+    "e07_kl_wide_x_directed_cofactor_fullr_color3_3.json": "4235ba81ce1137d99c3e898b3636f442aefa93306d487ac1716a17f6abd38929",
+    "e07_kl_wide_x_directed_cofactor_fullr_color3_4.json": "3393b660b5bed94bd38c7b7ce0e09c027b884625dd5cdf9065a406e62c162320",
+    "e07_kl_wide_x_directed_cofactor_fullr_color3_5.json": "b03ab070aa3a1f8f5d962451ea2e1623b2de98bf0f95b99ae7b025db622c3a33",
+    "e07_kl_wide_x_complete_pr_radial_gate.json": "e7061e74252a8455f38e4ae293d586b279df9347a5e2da4b0f641c05718ff7ec"
+  }
+}

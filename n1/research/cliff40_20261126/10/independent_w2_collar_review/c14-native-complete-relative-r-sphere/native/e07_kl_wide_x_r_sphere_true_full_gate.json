@@ -1,0 +1,155 @@
+{
+  "scope": "m0 frozen actual nonp/nonr/nonx exterior; full p radial and r radial and whole relative r sphere, full x; no physical collar yet",
+  "axis_lines": [
+    [
+      [
+        0,
+        24928014294603941221962718063839484393,
+        -181,
+        125
+      ],
+      [
+        0,
+        12464007147301970610982564841795661299,
+        -180,
+        124
+      ]
+    ],
+    [
+      [
+        0,
+        4582928555330533281645731140441040479,
+        -176,
+        122
+      ],
+      [
+        0,
+        73326856885288532506331698324306695483,
+        -180,
+        126
+      ]
+    ],
+    [
+      [
+        0,
+        73326856885288727662201675410849050949,
+        -180,
+        126
+      ],
+      [
+        0,
+        73326856885288727662201675561364509147,
+        -180,
+        126
+      ]
+    ]
+  ],
+  "cube_at_single_pstar": [
+    [
+      [
+        0,
+        15785730652639424162176770183424279909,
+        -178,
+        124
+      ],
+      [
+        0,
+        7892865326319712081088438381345280857,
+        -177,
+        123
+      ]
+    ],
+    [
+      [
+        0,
+        31570797950402343656151476825715542933,
+        -179,
+        125
+      ],
+      [
+        0,
+        31570797950402343656151689984160386063,
+        -179,
+        125
+      ]
+    ],
+    [
+      [
+        0,
+        31571448258007968716601407617027072447,
+        -179,
+        125
+      ],
+      [
+        0,
+        63142896516015937433203241551073057917,
+        -180,
+        126
+      ]
+    ],
+    [
+      [
+        0,
+        31570784902333883383349683915235233189,
+        -179,
+        125
+      ],
+      [
+        0,
+        31570784902333883383349897073618590291,
+        -179,
+        125
+      ]
+    ]
+  ],
+  "cube_fully_p_integrated": [
+    [
+      0,
+      53039240305959774493483670881041778297,
+      -180,
+      126
+    ],
+    [
+      0,
+      53039240305959774493484028985602919805,
+      -180,
+      126
+    ]
+  ],
+  "complete_sphere_raw": [
+    [
+      0,
+      6629905038244970266669854194241890719,
+      -177,
+      123
+    ],
+    [
+      0,
+      53039240305959762133359209221690667341,
+      -180,
+      126
+    ]
+  ],
+  "inputs": {
+    "e07_kl_wide_x_complete_r_radial_rule.json": "8e2592d079154ca489e782dd9e6ea696045456bdacd99fce57e4424e5097f368",
+    "e07_kl_wide_x_complete_pr_radial_gate.json": "e7061e74252a8455f38e4ae293d586b279df9347a5e2da4b0f641c05718ff7ec",
+    "e07_kl_wide_x_transverse_r_radial_gate.json": "d6c5075a16f4d6f812d6e04418efdcf8a466d94d6d4a561940d80074755b241a",
+    "e07_kl_wide_x_r_sphere_7line_check.json": "78365901cadce5d650b24d9bae849073cc3591d6bf26839ce2492f2ac9ec1d61",
+    "e07_kl_wide_x_p_gaussian_one_node.json": "ad12b760bed1bc54078d5890c0b0907a9cc756ecd86e2db4f8bebdc8f66b0c41",
+    "e07_kl_wide_x_directed_cofactor_fullr_color2_0.json": "6c93fbf4e924488633bc8519bcebaf11c4137fb5606d5cfc02fe175ebc1e2f4e",
+    "e07_kl_wide_x_directed_cofactor_fullr_color2_1.json": "aa036afe2e8355c94d33831a95d213abced279df211ac02357d584cc72b17e3a",
+    "e07_kl_wide_x_directed_cofactor_fullr_color2_2.json": "6f44f1f51b2222ec62251fd14323d9af0c837f4bca05610209bbbe0179db446d",
+    "e07_kl_wide_x_directed_cofactor_fullr_cube0_0.json": "f655434aed77af585d1cc55c89cad222a79f351db1f76adbd77b149203ba97d5",
+    "e07_kl_wide_x_directed_cofactor_fullr_cube0_1.json": "9fd7ea22d4007d9ccf9fe91a31dbfd1494221fcfebc0c7f63e9498474e9436a2",
+    "e07_kl_wide_x_directed_cofactor_fullr_cube0_2.json": "0818492932e248e03b7cdadf6622329950ce19ed8de3ff8773e84a0f892622d8",
+    "e07_kl_wide_x_directed_cofactor_fullr_cube1_0.json": "8a2a79d9c38baeafffd3001a6b3345035ec5368375172ec8dcab6f0c36c9019a",
+    "e07_kl_wide_x_directed_cofactor_fullr_cube1_1.json": "59ff030dfb8f577075be86f7fb76f4b7ef03ef584a3bda2042c592eb60fe166a",
+    "e07_kl_wide_x_directed_cofactor_fullr_cube1_2.json": "207abc2498c8a60fa03b5971605c0a946b749cec2139c4d669a5da307c2b5dd0",
+    "e07_kl_wide_x_directed_cofactor_fullr_cube2_0.json": "a34dca05aac54c8971aeeafb3a8dc1122703e1dfc4193569c1ad9094690244e8",
+    "e07_kl_wide_x_directed_cofactor_fullr_cube2_1.json": "5ec3008e3c6537476a6d7d2864e4ee3ce843a104d14e3b7c397e0578e87c0379",
+    "e07_kl_wide_x_directed_cofactor_fullr_cube2_2.json": "f354b5712eaa7a7fb3304af8bad0b05ad9d28ecfc3edfdfde8b3715f6d53c7c0",
+    "e07_kl_wide_x_directed_cofactor_fullr_cube3_0.json": "e6d4d4f61425531cbbd1acbfc743bf6fef86ba6b1874ad858dbd03f4cf2d903a",
+    "e07_kl_wide_x_directed_cofactor_fullr_cube3_1.json": "a37943f21e5b16fa34815ce0d240a963f172f9df57b41758f4839b09c98dbd60",
+    "e07_kl_wide_x_directed_cofactor_fullr_cube3_2.json": "76973167e66be1e13f60aeb071c5d14d8849a54a95911255caa9d92460d1f686"
+  }
+}

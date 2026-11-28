@@ -1,0 +1,70 @@
+{
+  "actual_original_full_angle_D_gain_over_old_two_cones_lower": 1.947334087105443e+28,
+  "scope": "independent exact dyadic-rational replay of full m0 W-prime p/r true radial and full relative r sphere signed assembly and opened pad; no global claim",
+  "cubature_orbit_partitions": [
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "sphere_raw": [
+    3.4609719174772667e-17,
+    3.4609719174772667e-17
+  ],
+  "cube23_weighted": [
+    1.0382913606913341e-17,
+    1.0382913606913341e-17
+  ],
+  "opened": {
+    "--wide-quiet": [
+      1.537604917605088e-17,
+      5.384338917349445e-17
+    ],
+    "--inner-quiet": [
+      2.70826659407965e-17,
+      4.213677240874883e-17
+    ]
+  },
+  "inputs": {
+    "e07_kl_wide_x_complete_r_radial_rule.json": "8e2592d079154ca489e782dd9e6ea696045456bdacd99fce57e4424e5097f368",
+    "e07_kl_wide_x_p_gaussian_one_node.json": "ad12b760bed1bc54078d5890c0b0907a9cc756ecd86e2db4f8bebdc8f66b0c41",
+    "e07_kl_wide_x_complete_pr_radial_gate.json": "e7061e74252a8455f38e4ae293d586b279df9347a5e2da4b0f641c05718ff7ec",
+    "e07_kl_wide_x_directed_cofactor_fullr_color2_0.json": "6c93fbf4e924488633bc8519bcebaf11c4137fb5606d5cfc02fe175ebc1e2f4e",
+    "e07_kl_wide_x_directed_cofactor_fullr_color2_0.py": "54a429b528cbce584d3ce073da81e03161f3059c9b57dc81b903ca46654391cb",
+    "e07_kl_wide_x_directed_cofactor_fullr_color2_1.json": "aa036afe2e8355c94d33831a95d213abced279df211ac02357d584cc72b17e3a",
+    "e07_kl_wide_x_directed_cofactor_fullr_color2_1.py": "1c32662b32e46ed1ff25132d63193e346588b2a83fc295f08f61849b8c99a4e1",
+    "e07_kl_wide_x_directed_cofactor_fullr_color2_2.json": "6f44f1f51b2222ec62251fd14323d9af0c837f4bca05610209bbbe0179db446d",
+    "e07_kl_wide_x_directed_cofactor_fullr_color2_2.py": "573f204bee2bb4eec1140a507c49a53b16405fdef7045dfba0c9fcff026b45d0",
+    "e07_kl_wide_x_transverse_r_radial_gate.json": "d6c5075a16f4d6f812d6e04418efdcf8a466d94d6d4a561940d80074755b241a",
+    "e07_kl_wide_x_directed_cofactor_fullr_cube0_0.json": "f655434aed77af585d1cc55c89cad222a79f351db1f76adbd77b149203ba97d5",
+    "e07_kl_wide_x_directed_cofactor_fullr_cube0_0.py": "a880823b3a2d849e0cc41121acfd447bc5e9ab21276652a3db218aa04686e593",
+    "e07_kl_wide_x_directed_cofactor_fullr_cube0_1.json": "9fd7ea22d4007d9ccf9fe91a31dbfd1494221fcfebc0c7f63e9498474e9436a2",
+    "e07_kl_wide_x_directed_cofactor_fullr_cube0_1.py": "646aa326c14c6b9f38fa670e09acbc0289a8548d7bcce8651ec5664962df3733",
+    "e07_kl_wide_x_directed_cofactor_fullr_cube0_2.json": "0818492932e248e03b7cdadf6622329950ce19ed8de3ff8773e84a0f892622d8",
+    "e07_kl_wide_x_directed_cofactor_fullr_cube0_2.py": "71619466516e1aac1932a08eb4bc2fed75c0268fb3601e8a07e4dc115e3b6dfa",
+    "e07_kl_wide_x_directed_cofactor_fullr_cube1_0.json": "8a2a79d9c38baeafffd3001a6b3345035ec5368375172ec8dcab6f0c36c9019a",
+    "e07_kl_wide_x_directed_cofactor_fullr_cube1_0.py": "eaa7b0be7617f2d2cf2ae663988746d03e974b71b567d337a1998170c2e40b4f",
+    "e07_kl_wide_x_directed_cofactor_fullr_cube1_1.json": "59ff030dfb8f577075be86f7fb76f4b7ef03ef584a3bda2042c592eb60fe166a",
+    "e07_kl_wide_x_directed_cofactor_fullr_cube1_1.py": "03ebfa2d0bd9091d924d323a2bd5ff92632bcad1c8e66659d592ed057fecf64c",
+    "e07_kl_wide_x_directed_cofactor_fullr_cube1_2.json": "207abc2498c8a60fa03b5971605c0a946b749cec2139c4d669a5da307c2b5dd0",
+    "e07_kl_wide_x_directed_cofactor_fullr_cube1_2.py": "23031fe456ca7e22d8f0126c61f020e085ec0fb6f30796cada9314243f67f4dd",
+    "e07_kl_wide_x_directed_cofactor_fullr_cube2_0.json": "a34dca05aac54c8971aeeafb3a8dc1122703e1dfc4193569c1ad9094690244e8",
+    "e07_kl_wide_x_directed_cofactor_fullr_cube2_0.py": "a9b8214c05e546f36f174f528d7d7b9981174389b7fdabbe28f865c319c1bede",
+    "e07_kl_wide_x_directed_cofactor_fullr_cube2_1.json": "5ec3008e3c6537476a6d7d2864e4ee3ce843a104d14e3b7c397e0578e87c0379",
+    "e07_kl_wide_x_directed_cofactor_fullr_cube2_1.py": "d79a9f2260d0fcf62257622db0dcd04cadcd099887e06199d699c4ec75335f50",
+    "e07_kl_wide_x_directed_cofactor_fullr_cube2_2.json": "f354b5712eaa7a7fb3304af8bad0b05ad9d28ecfc3edfdfde8b3715f6d53c7c0",
+    "e07_kl_wide_x_directed_cofactor_fullr_cube2_2.py": "f73991b42fc0f6911b1fc41cefc723227c6519263d8dc30078972732ebe91f0f",
+    "e07_kl_wide_x_directed_cofactor_fullr_cube3_0.json": "e6d4d4f61425531cbbd1acbfc743bf6fef86ba6b1874ad858dbd03f4cf2d903a",
+    "e07_kl_wide_x_directed_cofactor_fullr_cube3_0.py": "e4e4a0657e24cd19b0b634b1407ccfd429c8ee83b2e3e19256a5b23a9e01bdeb",
+    "e07_kl_wide_x_directed_cofactor_fullr_cube3_1.json": "a37943f21e5b16fa34815ce0d240a963f172f9df57b41758f4839b09c98dbd60",
+    "e07_kl_wide_x_directed_cofactor_fullr_cube3_1.py": "73f325d2cefb369f535965161df0bc02018448231a316d1aadfbc6ec0c90905d",
+    "e07_kl_wide_x_directed_cofactor_fullr_cube3_2.json": "76973167e66be1e13f60aeb071c5d14d8849a54a95911255caa9d92460d1f686",
+    "e07_kl_wide_x_directed_cofactor_fullr_cube3_2.py": "9e0aba617a50be2d67308a61276b726ef5b0c7266eabab451f3c33c1bb9a9e82",
+    "e07_kl_wide_x_r_sphere_true_full_gate.json": "bef09b3372841469780a33a7f3252141dbdfd9b298a4ad761466ecd51f98e8ac",
+    "e07_kl_wide_x_r_sphere_open_after_full_gate.json": "4ccb97ee22bfdd5a35d6071f2c696c71cc9388c089d442145557607b88971e58"
+  }
+}
