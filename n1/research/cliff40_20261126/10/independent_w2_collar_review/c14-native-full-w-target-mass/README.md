@@ -1,0 +1,17 @@
+# C14 physical whole-w real mass continuation, verification procedure
+
+Original fixed selected exterior, native N=6 β=8 anti-periodic Wilson–Majorana, x and marked q=w full SU(2) Haar, p/r genuine Haar chord-.002 caps, quiet Q=U0(0,0,0,1) Haar outside original chord-.001 cap. Other physical exterior links frozen at the original center. See GLOBAL_W_RADIAL for the exact q degree and for why the original marked H and uncut D use different exp40/exp48 factors.
+
+Complete both literal AP q recomputations q=(3/5,0,0,4/5) and q=(4/5,0,0,3/5) at each of m=-1e-8,+1e-8,+2e-8. Per mass the original angular node and p/r radial matrix produce 499,392 native directed atoms. The already independently sealed wstar at the corresponding mass is the third q scalar; only that literal node is reused. Four denominators are recomputed at each support for same-law checks, but the eventual continuous D bound uses the original positive uncut m0 D transported uniformly by the exact log-Pf bound rather than interpolating a surrogate denominator.
+
+For mass m in the real target interval |m|≤1/41472, evaluate the degree-three interpolation in t=m/1e-8 using directed dyadic endpoints and cross-check interval Lagrange coefficients against independent Newton divided differences. Cubic contour contribution is bounded by M R/(R-U) ((U+2h)/(R-2h))^4 with h=1e-8, U=1/41472, M the original q-integrated complex holomorphic raw bound and R=.24. m derivative is not assumed odd, even, or removable. Schur background/common Pf normalization is the actual positive P_free(m). The final sign requires the original real N minimum strictly above zero after all signed terms and contour remainder are subtracted, with original D also positive. Same-mass common reference and normalized non-q Wilson laws cancel in the ratio.
+
+## Sealed result
+
+All 612 fresh x bases / 1,498,176 true directed atoms completed, with four actual whole-w raw signed centers at [-1e-8, 0, +1e-8, +2e-8] equal to [1.423467484923090184e-21, 1.423466887234316013e-21, 1.423466289545578565e-21, 1.423465691856877839e-21]. Exact dyadic endpoints and per-family native hashes are in the three shifted joins and the m0 join. The literal −1e-8, w0=4/5 independent warning-strict r→Q forward replay of all 72 quiet nodes overlapped N,D,capN,capD. No workers remain.
+
+Over the entire physical target the actual first, second and third interpolation variation bounds are respectively 1.441187e-24, 1.067558e-28 and 4.314223e-33 (display rounded upward). The exact outward contour remainder is <6.521527e-24. The normalized original raw N is strictly contained in (1.415504067555511e-21, 1.431429706913121e-21), actual positive uncut D in (.0015154769221433487, .003572906443552048), and the original repaired N/D in (3.961771991287495e-19, 9.445407488545849e-19). These are true same-law conditional bounds, not an independently normalized shift interpolation, not a full exterior average, and not a continuum result. No Git or score.
+
+## Replay in this packet
+
+The four original native joins and their hash-pinned source rows are frozen at the exact arithmetic boundary. Run the final warning-strict reducer in native/ and compare against the checked receipt. This reproduces the interpolation and contour arithmetic from native joins, not all native matrix solves from raw lattices. The original large raw row generation was run on one thread before this publication, independently checked at a true forward anchor.

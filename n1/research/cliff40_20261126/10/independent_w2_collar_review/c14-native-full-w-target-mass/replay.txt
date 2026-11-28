@@ -1,0 +1,5 @@
+From a scratch copy of native/:
+f=e07_kl_wide_x_macro_q8_global_wrad_shift_gate.json
+cp "$f" ../expected.json
+python3 -I -B -W error e07_kl_wide_x_macro_q8_global_wrad_shift_gate.py
+cmp "$f" ../expected.json
