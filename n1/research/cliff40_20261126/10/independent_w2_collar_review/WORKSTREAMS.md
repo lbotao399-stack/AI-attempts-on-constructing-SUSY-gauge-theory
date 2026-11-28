@@ -1014,3 +1014,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C16: [actual jointly released marked xB/j boundary](c16-native-b130-marked-boundary-xj/README.md) explicitly varies the two source endpoints with xB, keeps seven marks and the original six-moment denominator, J<=-.6268736 in the named coupled caps. Not the whole right support.
 
 - C14: [original full x polar-area macro complement](c14-native-macro-complement-full-x-polar-area/README.md) integrates the complete physical x S2 at the true middle radial node and the whole authentic quiet-link exterior, under actual p/r radial and same original D. Signed paired regions are broad and their unknown strip <3.356e-9 conditional mass. This is neither full x radius jointly nor ambient/tuned.
+
+- B09: [low-action exact native magnetic stripe](b09-native-low-action-stripe-all-neutral-modes/README.md) keeps the full marked open B9, both true endpoints and all spectator modes, betaA<.001. It proves a conditional sign with relative margin >=1/5185, not a lower likelihood or sign of the whole native outer Haar integral.
