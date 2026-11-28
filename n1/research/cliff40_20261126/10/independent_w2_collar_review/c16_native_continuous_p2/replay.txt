@@ -1,0 +1,20 @@
+childroot=$(pwd -P)
+export childroot
+tmp_parent=$(mktemp)
+trap 'rm -f "$tmp_parent"' EXIT
+cat ../c16_native_eightodd_loop/replay.txt > "$tmp_parent"
+cat >> "$tmp_parent" <<'INNER'
+cp -R "$childroot/scope" ifleft74-nonaxial
+clang++ -I . -std=c++17 -O3 -fno-fast-math -ffp-contract=off ifleft74-nonaxial/run.cpp -o "$tmp/nonaxial"
+clang++ -D DIRECT_PERP -I . -std=c++17 -O3 -fno-fast-math -ffp-contract=off ifleft74-nonaxial/run.cpp -o "$tmp/direct"
+for n in 125 131; do
+  f=native48_orbit_shell_sixth_4ax_input_$n.txt
+  "$tmp/nonaxial" "$f" ifleft74/t41.txt ifleft74-loop/raw$n.csv 0 > ifleft74-nonaxial/raw$n.csv
+  "$tmp/direct" "$f" ifleft74/t41.txt ifleft74-loop/raw$n.csv 0 > ifleft74-nonaxial/direct$n.csv
+done
+(cd ifleft74-nonaxial && shasum -a 256 -c "$childroot/scope/raw.sha256.txt")
+python3 ifleft74-nonaxial/verify.py >/dev/null
+cmp ifleft74-nonaxial/verified.json "$childroot/scope/verified.json"
+shasum -a 256 ifleft74-nonaxial/verified.json
+INNER
+(cd ../c16_native_eightodd_loop && bash -e "$tmp_parent")

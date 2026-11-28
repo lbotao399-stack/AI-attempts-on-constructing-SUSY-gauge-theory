@@ -576,3 +576,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 12:40 CST E07 positive local cubature and shared-face Bessel obstruction: [replay](e07_native_shared_face_kernel/README.md). Exact original marked two-link subintegral, three-link kernel bound only; no global sign or grade change.
 
 - 12:40 CST B08 original one-AF chamber: [proof and exact check](b08_native_one_af_chamber/README.md), all 5831 center signs and three actual separations give ratio >2.67012079. Fixed exterior only, no general sign or grade.
+
+- 12:50 CST C16 continuous p2 relative angle, [independent replay](c16_native_continuous_p2/README.md). Uniform strict restricted mixed jet on cos in [-1,1]. Fixed radial quartet and source orientation, 66 other left fields pinned. No grade change.
