@@ -894,3 +894,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - Compute a genuine B08 three-link connected Pfaffian source coefficient. See [packet](./b08_native_connected_three_link/README.md).
 
 - Bound the native C15 partition precision and stationary link update. See [packet](./c15_native_pencil_supplier_precision/README.md).
+
+- Certify the complete native G7 joint interval on its six physical boundaries. See [packet](./c16_original_g7_joint_interval/README.md).

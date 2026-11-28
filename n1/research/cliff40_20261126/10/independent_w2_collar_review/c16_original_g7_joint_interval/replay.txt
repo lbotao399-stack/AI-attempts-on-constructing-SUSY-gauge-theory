@@ -1,0 +1,1 @@
+Restore the original C16 topology and two exact 145/151 quadrature tapes, overlay native/ and run bash ifnative-g7-joint/run.sh. Verify emitted raw.csv and receipt.json against the frozen outputs. Independent cold rebuild matched both byte-for-byte.

@@ -1,0 +1,2 @@
+# C16 actual G7 plus six-fringe joint native interval
+A callable source-free Haar supplier on six original frontier quaternions now integrates the remaining three center coordinates jointly, using both real shared-y branches and all six original fringe mechanisms. Two native radial orders and rigorous omitted-angle transport give truthful outward raw Z/K intervals (approximately ±8% Z at the tested boundary). Not an exact angular contraction, complete A34/B130, or island sign.
