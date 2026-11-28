@@ -1,0 +1,13 @@
+set -e
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+cp -R native "$tmp/"
+cd "$tmp/native"
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
+py=${PYTHON:-python3}
+"$py" -IB -W error acquire.py
+"$py" -IB -W error acquire_second.py | diff - acquire.out
+shasum -a 256 -c frozen-proposals.sha256.txt
+"$py" -IB -W error verify_projected_integer_residual.py | diff - verified.out
+"$py" -IB -W error verify_two_edge_transfer.py | tee transfer-replay.out
+cmp transfer-replay.out transfer.out

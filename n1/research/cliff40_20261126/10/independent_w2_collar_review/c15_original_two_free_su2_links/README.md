@@ -1,0 +1,2 @@
+# C15: complete native two-link conditional SU2 × SU2
+Both native original intercell links vary on full SU2, with other exterior coordinates fixed, physical z=log2 observed. Their Wilson plaquette sets are disjoint (checked all 7,776); Pf coupling is retained and bounded, not assumed to factor. Two independent cold CPU replays reconstruct physical integer residual and strict nonlinear transfer, giving generated G4 in (-2.425,-1.095)e-6. No generic independence, ambient conclusion or official scoring change. [Proof](native/c15_native_two_free_links.md).
