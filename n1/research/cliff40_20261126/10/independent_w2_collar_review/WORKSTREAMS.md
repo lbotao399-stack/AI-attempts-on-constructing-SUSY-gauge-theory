@@ -1046,3 +1046,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 2026-11-28 21:17 Beijing, C15: [six physical opened links and restricted 432-link reflection family](c15-native-six-open-reflected-family/README.md). Cold verified native annular simultaneous signs and actual mixed-Pf geometry; full ambient pseudoscalar second moment remains unpaid.
 
 - 2026-11-28 21:22 Beijing, C16: [original scoped 12 marks and marked xB cap](c16-native-12mark-xb-cap/README.md). Full six Haar with physical angular thermal dual, frozen-input xB cap replay; exterior factors and other three marks remain.
+
+- 2026-11-28 21:30 Beijing, B09: [648 original boundary link full-Haar sign](b09-native-648-boundary-haar/README.md). Both mass signs on conditioned B09, full non-Abelian boundary angles, not B08 or ambient.
