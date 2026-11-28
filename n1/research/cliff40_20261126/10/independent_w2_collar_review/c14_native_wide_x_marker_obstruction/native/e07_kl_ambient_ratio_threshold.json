@@ -1,0 +1,26 @@
+{
+  "scope": "actual C14 accepted orbit vs disjoint original near-flat all SU2 x holdout, quantitative raw threshold only, no sign on true remainder",
+  "x": [
+    [
+      4,
+      3,
+      2,
+      2
+    ],
+    3
+  ],
+  "physical_nearflat_cap": "1/500",
+  "physical_nearflat_directions": 3888,
+  "all_target_wide_unscaled_D_lower_pow10": 42819,
+  "actual_A_D_and_abs_N_upper_pow10": 100152,
+  "raw_ratio_upper_pow10": 57333,
+  "K_perturbed_upper": "455751337/2425987000",
+  "inputs": {
+    "e07_kl_free_wide_link_complement.json": "671a2acd8598297ef9d53c1b13c82874e95732d6c552bed0fd776281a058ec57",
+    "e07_kl_all_busy_outer_product.json": "e0c196026d6c7f2e1ddbd5174ba231d7821754be8179c4ab0947c50717bedabf",
+    "e07_kl_b_extended_holdout.json": "fc9cd7f62bf1323c842acf365e35712dbcdf3768725c6bbf21ba4354158dd55f",
+    "e07_kl_two_source_link_holdout.json": "cb2700c78bd3ca65f89034c35f464bcbdd12c786e2a2c15a2c79aa05c4db1119",
+    "e07_kl_center_orbit_collar.json": "c37280de21a97d7b4eaea6c109ecbbb1a22b8335760d872e59f8c6f5fcbab5cd",
+    "e07_kl_two_source_link_holdout.py": "197c46403b3e56a70dbb80d1cb801b4afd99916620c3eebc1e379185bafcfed0"
+  }
+}

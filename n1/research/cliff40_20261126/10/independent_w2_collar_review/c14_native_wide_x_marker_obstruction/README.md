@@ -1,0 +1,2 @@
+# C14: an actual wide-x positive scalar moment does not settle the signed mark
+On a disjoint positive-denominator original complementary region with all x angles integrated, the repair kernel's original near-identity sine-normalized value is strictly bounded below and the common unscaled positive scalar moment exceeds 10^-42832. The signed source can still vanish even with positive scalar measure: a native test has magnetic B0=0. The exact x-condensation reduces remaining work to the coupled exterior signed cofactor moment, with no ambient sign claimed.
