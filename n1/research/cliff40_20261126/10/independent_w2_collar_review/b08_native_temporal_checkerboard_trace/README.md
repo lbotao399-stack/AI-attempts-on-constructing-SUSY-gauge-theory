@@ -1,0 +1,2 @@
+# B08: exact checkerboard temporal-link trace
+Release 839,808 independent native time-link center signs beyond the six-plane trace, for 840,018 bits at N=36. Wilson time slices use actual star fields and an 8-state parity convolution; source leaf pairs include the exact same-star cancellation. Numeric complexity counts refer to one background's sign orbit, not to an ensemble solve. No ambient sign or milestone change. See [derivation](native/QUOTIENT.md).

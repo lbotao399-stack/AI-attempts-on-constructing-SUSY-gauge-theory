@@ -684,3 +684,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [C14: genuine direct-source opposing annulus](c14_native_source_coupled_opposing_sector/README.md): selected positive raw contribution exceeds older negative certificate; ambient integral unclassified.
 
 - [C16: native first angular mode](c16_third_cycle_native_mode_one/README.md): same wide product, transfer bound ~36x smaller, fixed exterior.
+
+- [B08: exact checkerboard center quotient](b08_native_temporal_checkerboard_trace/README.md): 840,018 genuine center bits, eight-state time transfer and exact clover parity.
