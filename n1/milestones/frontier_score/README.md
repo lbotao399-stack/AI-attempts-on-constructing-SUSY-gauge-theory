@@ -34,26 +34,28 @@ Derived from the B08 acceptance, the hypotheses H1–H6 of the B08 condition pac
 | C2 | convergent factorized expansion over misaligned blocks, cost independent of the next coupling | 12 | 0 | PR #166 review O1, (E1)–(E2) | the expansion |
 | C3 | signed lower bound for the physical normalizer at the critical mass | 8 | 0 | #166 review (E3); W7 #121; PR #161 cannot reach it | the bound |
 | C4 | normalized mass responses at fixed output coupling, small | 8 | 1/4 | PR #158; PR #173 (uniform, not small) | smallness |
-| D1 | Ward denominator nonzero on the critical window, uniformly (H1) | 8 | 0 | — | the bound |
+| D1 | Ward denominator nonzero on the critical window, uniformly (H1) | 8 | 1/4 | PR #166 B08.2.1, B08.2.2.1 (cross-family review: confirmed); B08.2.2.2 reduction $(2-A)\delta=W$, $W>0$ (cross-family review: correct, scope not met) | $\lvert A\rvert\le J_N$ on the critical window; explicit lower bound for $W$ |
 | D2 | additive tuning inside the window, uniformly (H2) | 8 | 0 | one-loop value only (PR #64) | the bound |
 | D3 | interacting terminal coordinates and two-parameter shooting | 4 | 1/4 | note 14; W6 PR #169; PR #173 one-sided face | one-step inputs, opposite face |
 | D4 | nontrivial odd sector, probe and functional independence (H4, H5) | 4 | 0 | — | the bounds |
 | E1 | trajectory inside the locality and physical-source domains (H6) | 5 | 0 | source bounds only for $m\ge0$ or $\lvert m\rvert\lesssim N^{-8/5}$ | extension |
 | E2 | scope decision W8 and the complete acceptance proof for separate review | 5 | 0 | W8 #122 open | decision, assembly |
 
-## Current value (26 November 2026, `main` at `d752d60`)
+## Current value (28 November 2026, `main` at `1393f14`, PR #166 at `db0a458`)
 
-$$F=40+\frac{17.75}{100}=40.18 .$$
+$$F=40+\frac{19.75}{100}=40.20 .$$
+
+26 November: $40.18$. Change: D1 $0\to1/4$ after the cross-family review of B08.2 in PR #166.
 
 | group | earned / weight |
 |---|---:|
 | A definition and exact identities | 6.00 / 10 |
 | B first-step control at negative mass | 8.75 / 15 |
 | C multistep control | 2.00 / 40 |
-| D critical trajectory | 1.00 / 24 |
+| D critical trajectory | 3.00 / 24 |
 | E acceptance | 0.00 / 10 |
 
-Merging the reviewed packets (A2, B1–B3 to tier 1; A1, A3 after the RC choice and non-Claude review) would raise $F$ to at most $40.28$. Everything beyond that requires the cutoff-uniform estimates C1–C3, D1–D2.
+Merging the reviewed packets (A2, B1–B3 to tier 1; A1, A3 after the RC choice and non-Claude review) would raise $F$ to at most $40.30$. Everything beyond that requires the cutoff-uniform estimates C1–C3, D1–D2.
 
 ```sh
 python3 -I -B compute.py --check
