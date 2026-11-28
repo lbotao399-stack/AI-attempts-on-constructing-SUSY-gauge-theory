@@ -976,3 +976,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C15: [actual connected two-link covariance](c15-native-connected-two-link-scalar/README.md) integrates both genuine full SU2 links with their shared Wilson face and unchanged AP Pf; physical conditional variance >7.9e-9 and directed nonzero mean shift. No ambient mass, global gap, or quartet sign.
 
 - B08: [native zero-action toron spike paid by the raw Pfaffian](b08-native-toron-inverse-and-pf-suppression/README.md) controls a real temporal peak and a two-phase native window; inverse norm alone is not the marked cofactor. Generic flat-family twists and ambient original endpoint sign remain open.
+
+- E07: [complete physical-grade native k=0 spatial coefficient](e07-native-physical-unit-k0-full/README.md) covers 896 exact spatial rows ×936 authentic r/h bases, negative interval [-2.5685842,-2.5656608]e-11. It resolves all mixed higher terms in aggregate for this coefficient, not the weighted shared Wilson degree-60 kernel or full ensemble. Root merged all exact rows and re-ran two native rows plus direct60 controls.

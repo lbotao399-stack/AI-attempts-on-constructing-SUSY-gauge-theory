@@ -1,0 +1,11 @@
+fd64b978db7d3950609c27cde0899adab776daab6a4cf7425d113f6c64f38ada  FIFTH-SPIN2-UNIT-K0.md
+a0da96bb289c9f3d23f9faa563f166a1fcd95f9be9b700217ccb4fdd848d7c33  fifth-spin2-unit-k0.py
+ab58a5f8e62457be1abfcc43d4dd3b4476542f59c417078bcd41a3c3cd039c8a  fifth-spin2-unit-k0-merge.py
+2efb21687d5a5e39bb405e88d98830793abbe2c04f2a4fadb7856d3f7bf4a6b6  fifth-spin2-unit-radial-rule.json
+52fce943f77abd5ce975f3da9735b226e595d72963ebcf1127c9de739ccf40bd  fifth-spin2-cubic-total.json
+babe9fab0305d585afa4fdd0613d4751b49e134ca8fd24ffdaca5ca2a662a175  fifth-spin2-unit-k0-000-002.jsonl
+e2005fcd69fffab0208593cf3f1b10bd5f3e5c4faa4e063c93c1b2ab459ee2e1  fifth-spin2-unit-k0-000-448.jsonl
+736bf6ef7347d9845bd7a2c04f7da15415f1816b1fe87750bb7fc3d68d79cccd  fifth-spin2-unit-k0-448-896.jsonl
+26aa48df7c0224fed0129d92ad6530163e17ed2ea455d1afb3b22f4219afcc4c  fifth-spin2-unit-k0-000-448.log
+b613df36308952807f2325fa765be07347c3348db19b2b4f5466e1e9ca3cd753  fifth-spin2-unit-k0-448-896.log
+7069c34148e2c4dd805889e463b59b6d296d42e8d5f6778b7a63ef21c42a2a18  fifth-spin2-unit-k0-final.json
