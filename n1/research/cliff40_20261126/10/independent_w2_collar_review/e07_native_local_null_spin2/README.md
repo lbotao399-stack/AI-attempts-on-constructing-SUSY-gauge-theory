@@ -1,0 +1,2 @@
+# E07: a nonzero native local coefficient in the spin-2 envelope direction
+The true dressed N6 cofactor at one actual fixed outer bank point and dominant radial h has a strictly positive full-direction Haar projection onto the spin-2 shape of the 45-node null witness. Unknown global coefficient or full Wilson-weighted defect sign is not inferred. That nonzero local physical projection rules out a universal pointwise topology/symmetry cancellation.

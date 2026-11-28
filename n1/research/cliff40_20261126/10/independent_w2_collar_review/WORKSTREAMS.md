@@ -814,3 +814,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - C15 true large-exterior same-D antipodal-tube coverage obstruction, forces a different proof route. See [packet](./c15_native_exterior_tube_barrier/README.md).
 
 - C16 strict original right-portal source/thermal jet supplier under the true cap; exterior assembly remains. See [packet](./c16_native_right_portal_supplier/README.md).
+
+- E07 nonzero genuine local native spin-2 projection onto the prior null witness; no all-outer sign. See [packet](./e07_native_local_null_spin2/README.md).

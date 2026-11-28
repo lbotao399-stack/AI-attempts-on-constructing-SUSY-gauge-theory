@@ -1,0 +1,3 @@
+fb1d7cd65a906185c8395e218035ec58a096b43159363175f7d280cfb30786ce  FIFTH-NATIVE-NULL-SPIN2.md
+9bdb8363f6d45389ea6ef62cef4db903c7aee3cf522b7bc42877a2f519dfa6a6  fifth-native-null-spin2.py
+f3f26d5d96403a22836b48f83382a04e59e8fd4722b665cf28cc4966c97d05c2  fifth-native-null-spin2.json

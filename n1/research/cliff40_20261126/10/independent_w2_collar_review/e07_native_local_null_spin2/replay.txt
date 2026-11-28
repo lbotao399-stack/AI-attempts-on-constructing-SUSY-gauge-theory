@@ -1,0 +1,1 @@
+Restore the positive-spatial16 and spatial45 witness replay trees, including prior shared native base36 source and lowN/legacy assets. Overlay native/ in the existing e07_screw_directed_coeff_transport directory. Run python3 -B -W error fifth-native-null-spin2.py ../e07_screw_lowN_true_shared_face/native.py ../legacy, with one numerical thread. Compare stdout against frozen JSON.
