@@ -1,0 +1,2 @@
+# B08: exact finite center trace across all six planes
+The original full Haar integral admits an exact conditional sum over 2^210 center lifts at N=36, with six parity recurrences per generic exterior. Keep the full Wilson orbit weight, adjoint/Pfaffian minors, raw projector and independent histories. A special native orbit still fails to cancel the Ward numerator; the continuous quotient is unevaluated and no B08 score is claimed. See [proof](native/SIXPLANES.md).

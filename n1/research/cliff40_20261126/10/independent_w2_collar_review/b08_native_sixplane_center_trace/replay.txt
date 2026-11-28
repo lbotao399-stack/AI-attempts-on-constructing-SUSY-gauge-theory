@@ -1,0 +1,1 @@
+In native/: python3 -I -B -W error check.py | diff -u replay-cold.out -. Expect exact agreement on torus incidence and 4096 rational weighted assignments.
