@@ -1,0 +1,2 @@
+# C16: original first angular mode reduces the third-cycle bound
+The directed transfer cost improves from .484256664750 to .013397297985; true mixed upper is −.568120334421 on the same full two-radial product and source directions, with 62 left odds still held. Independently rebuilt both original native kernels and matched the deterministic JSON. No new ambient claim or acceptance change. See [proof](native/ifleft74-cycle3/firstmode/PROOF.md).

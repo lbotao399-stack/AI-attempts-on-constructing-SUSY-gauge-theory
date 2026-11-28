@@ -1,0 +1,24 @@
+{
+  "scope": "true 12-odd third cycle, entire existing two-radial and direction chart; 62 held; replaces generic first angular ratio bound by physical projected first mode",
+  "ratio_reduced_mode_1_max": "0.000001027718",
+  "ratio_reduced_mode_1_k_max": "0.000003811102",
+  "first_mode_only_amplitude": "0.000002848834",
+  "first_mode_only_k_amplitude": "0.000010564375",
+  "all_nonzero_modes_epsilon": "0.000002849116",
+  "all_nonzero_modes_epsilon_k": "0.000010631943",
+  "all_angle_transfer_upper": "0.013397297985",
+  "true_mixed_upper": "-0.568120334421",
+  "independent_145_151_value_k_coefficient_rows": 3577,
+  "native_direct_anchor_jet_comparisons": 18,
+  "sha256": {
+    "ifleft74-cycle3/firstmode/first.inc": "c9bcdc0b4e1bf113c735d143dd9afaac79761348ed36c6dd1878d92c88e490e7",
+    "ifleft74-cycle3/firstmode/direct.cpp": "2b73c0287736e5add14eeb6ee427a6dab3499baa82becec8d59806839ef6d957",
+    "ifleft74-cycle3/profile-verified.json": "5df154b6dae5d20da6a5b2972e54eff16d5ea936983afc59d69a008c3753e4fe",
+    "ifleft74-cycle3/product/verified.json": "072ec0bd822c3fb643fbd0c0142d1bd5ec73dccd85983ce4ac45802756af56d3",
+    "ifleft74-cycle3/firstmode/prof145.csv": "615736745eb3895640ae2a8024d6e3e29b91d0ba61dcc772099bcfc72f0396b9",
+    "ifleft74-cycle3/firstmode/prof151.csv": "1ef755dc6d1ff18aa3b92ab5c653b2020f562f9b3f9ffa44054f53a2bc8fc6dd",
+    "ifleft74-cycle3/firstmode/direct-1.csv": "aecc3d9da90dfd093457ae2eeb5027d85121207a3d95c024f158a7621e5f6d5c",
+    "ifleft74-cycle3/firstmode/direct0.csv": "42de13b458feb02b17264a3abc1d556a90cc257b2ff198a3f3341e6e5f816f20",
+    "ifleft74-cycle3/firstmode/direct1.csv": "a96bb9ac0f53f5e0a9d79b5cad954faef93863d8cc59c5569a1f52a221f32224"
+  }
+}

@@ -1,0 +1,78 @@
+#include "ifleft74-cycle3/canon.inc"
+using P49=array<K,49>;using P73=array<K,73>;using P25=array<K,25>;
+I CH[74][74];
+vector<K> mul2(vector<K> const&a,array<I,3> const&b){
+ int n=a.size()-1;vector<K> out(n+3);I den((n+1)*(n+2));
+ for(int i=0;i<=n;i++){
+  out[i]=add(out[i],size(a[i],b[0]*I((n+2-i)*(n+1-i))/den));
+  out[i+1]=add(out[i+1],size(a[i],b[1]*I(2*(i+1)*(n+1-i))/den));
+  out[i+2]=add(out[i+2],size(a[i],b[2]*I((i+1)*(i+2))/den));
+ }
+ return out;
+}
+P49 arm1(I w,I r,I tau){
+ I a=I(1)/I(3),b=I(2)/I(3),p=I(38)+I(12)*w, q=I(12)+I(2)*w;
+ I g0=p-q,g1=I(4)*r*tau,g2=p+q;
+ array<I,3>D{I(1)+sq(a),I(1)+a*b,I(1)+sq(b)};
+ array<I,3>G{g0+g1*a+g2*sq(a),g0+g1*(a+b)/I(2)+g2*a*b,g0+g1*b+g2*sq(b)};
+ assert(G[0].a>0&&G[1].a>0&&G[2].a>0);
+ vector<K> s{{I(24)*c[24],I(24*48)*c[24]}},d{{I(1),I(0)}};
+ for(int j=23;j>=1;j--){
+  s=mul2(s,G);d=mul2(d,D);
+  for(int i=0;i<(int)s.size();i++)s[i]=add(s[i],prod(d[i],{I(j)*c[j],I(2*j*j)*c[j]}));
+ }
+ s=mul2(s,D);
+ P49 out;for(int j=0;j<49;j++)out[j]=size(s[j],r*(I(1)-sq(tau)));return out;
+}
+P73 primitive_polar(I t,I r){
+ bool pos=t.a+t.b>=0;I mag=pos?t:I(-1)*t;
+ P49 a{},ep{};I z(1);K e=ej({1,0,0},I(-1)*mag,I(0),false).p;
+ for(int j=0;j<=48;j++){a[j]={z,I(j)*z};z=z*I(2)*mag/I(j+1);}
+ for(int j=0;j<=48;j++){
+  K d{};for(int p=0;p<=j;p++)d=add(d,size(a[p],CH[j][p]/CH[48][p]));
+  ep[pos?j:48-j]=prod(e,d);
+ }
+ P25 b{};z=r/I(3);
+ for(int j=0;j<=12;j++){
+  for(int u=j;u<=24-j;u++)b[u]=add(b[u],size({z,I(1+2*j)*z},CH[24-2*j][u-j]/CH[24][u]));
+  z=z*I(4)*sq(r)/I((2*j+2)*(2*j+5));
+ }
+ P73 d{};
+ for(int i=0;i<=48;i++)for(int j=0;j<=24;j++)
+  d[i+j]=add(d[i+j],size(prod(ep[i],b[j]),CH[48][i]*CH[24][j]/CH[72][i+j]));
+ return d;
+}
+int main(int argc,char**argv){
+ assert(argc==3);ifstream ff(argv[1]),gg(argv[2]);int junk,m;ff>>n>>junk>>junk;gg>>m;assert(m==41);
+ c[0]=I(1);for(int j=1;j<=24;j++)c[j]=c[j-1]/I(4*j*(j+1));
+ for(int j=0;j<=72;j++)for(int i=0;i<=j;i++)CH[j][i]=(i==0||i==j)?I(1):CH[j-1][i-1]+CH[j-1][i];
+ vector<I> u(n),r(n),w(n),tau(m),wa(m);vector<K> fw(n),gw(n),tw(n);
+ auto f7=[](I a){auto x=F(I(50)+I(14)*a);return K{x[0],x[1]};};
+ auto ex0=[](int h,I a){return ej({h,0,0},a,I(0),false).p;};
+ for(int j=0;j<m;j++){tau[j]=read(gg);wa[j]=read(gg);}
+ for(int i=0;i<n;i++){
+  u[i]=read(ff);w[i]=read(ff);r[i]=root(I(1)-sq(u[i]));
+  K f=f7(u[i]),z=prod(f,f);
+  fw[i]=size(prod(ex0(4,u[i]),z),w[i]);gw[i]=size(prod(ex0(2,u[i]),prod(z,z)),w[i]);tw[i]=size(prod(ex0(3,u[i]),prod(z,f)),w[i]);
+ }
+ vector<P49> L1(n),L2(n),L3(n);
+ vector<K> H(size_t(n)*n);
+ for(int i=0;i<n;i++){
+  for(int j=0;j<=i;j++){auto v=size(kern(6,1,u[i],u[j],r[i],r[j]),I(256));H[i*n+j]=H[j*n+i]=v;}
+  for(int j=0;j<m;j++){
+   auto z=arm1(u[i],r[i],tau[j]);K weight=size(fw[i],wa[j]);
+   for(int k=0;k<49;k++)L1[i][k]=add(L1[i][k],prod(z[k],weight));
+  }
+ }
+ for(int i=0;i<n;i++)for(int j=0;j<n;j++)for(int k=0;k<49;k++)L2[i][k]=add(L2[i][k],prod(H[i*n+j],L1[j][k]));
+ for(int i=0;i<n;i++)for(int j=0;j<n;j++)for(int k=0;k<49;k++)L3[i][k]=add(L3[i][k],prod(prod(H[i*n+j],gw[j]),L2[j][k]));
+ array<P73,49> Z{};
+ for(int i=0;i<n;i++){
+  auto q=primitive_polar(u[i],r[i]);
+  for(int a=0;a<49;a++){
+   K x=prod(tw[i],L3[i][a]);for(int b=0;b<73;b++)Z[a][b]=add(Z[a][b],prod(x,q[b]));
+  }
+ }
+ cout<<setprecision(22);
+ for(int a=0;a<49;a++)for(int b=0;b<73;b++){auto t=Z[a][b];cout<<a<<","<<b<<","<<t.a.a<<","<<t.a.b<<","<<t.b.a<<","<<t.b.b<<"\n";}
+}
