@@ -1,0 +1,36 @@
+{
+  "issue": 168,
+  "base_main_commit": "1393f147044ca7e3357b55e805cbdd4beca172c6",
+  "previous_assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b",
+  "assessed_main": "080e7f3fe5df9f5270023282b26617dd33681db4",
+  "assessed_main_tree": "f6b9b561a61a8c77cf44710ecf163c023c535b28",
+  "canonical_core_sha256": "dce8f575980a2e71705f48da07c57d5c8118fee2acdfe9692e9e14cef850bf4d",
+  "routes_225_sha256": "dcd637145be2a9453cef0af7893fe8f95fc3dbebf3fb5507b59d02012cd127c5",
+  "milestones_array_sha256": "6d93b0395500dbb15d35d8b70f0e7ee7afb764cba33237604580e0cc61bdb0fa",
+  "total_evidence_records": 650,
+  "promoted_evidence_records": 564,
+  "remaining_open_pull_request_records": [
+    "7dd2f9a1126e1532cb0ecde08b77e271f8076fa1:n1/research/continuum_20261123/native_free_covariance_audit.md"
+  ],
+  "kept_evidence_branches": [
+    {
+      "pull_request": 4,
+      "commit": "7dd2f9a1126e1532cb0ecde08b77e271f8076fa1",
+      "state_at_assessment": "open",
+      "branch": "codex/n1-continuum-construction-20261123"
+    }
+  ],
+  "blob_sha_mismatches": 0,
+  "assessment_blob_sha1": "184c620a3d10f467d6e9f5a3b8bd5a7944b8945a",
+  "assessment_sha256": "5241e7a4bb4776bb72353c94ff83ff4ec017c8030a3e0a820124ab73139148de",
+  "route_scores": {
+    "native_original": 25,
+    "native_corners": 26,
+    "wilson_majorana": 40
+  },
+  "main_only_route_scores": {
+    "native_original": 25,
+    "native_corners": 26,
+    "wilson_majorana": 40
+  }
+}

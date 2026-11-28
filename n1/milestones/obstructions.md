@@ -218,9 +218,9 @@ Related milestones: [E06](catalog.md#e06), [E07](catalog.md#e07), [E15](catalog.
 
 Evidence:
 
-- [n1/research/milestone25_20261124/regulated_ward_functional.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/regulated_ward_functional.md), sections 2 (open pull request #8; proof note)
-- [n1/research/milestone25_20261124/verify_continuum_sign.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/verify_continuum_sign.py) (open pull request #8; finite certificate)
-- [n1/supercurrent_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/supercurrent_channels.md), sections 7 (open pull request #8; proof note)
+- [n1/research/milestone25_20261124/regulated_ward_functional.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/regulated_ward_functional.md), sections 2 (assessed main; proof note)
+- [n1/research/milestone25_20261124/verify_continuum_sign.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/verify_continuum_sign.py) (assessed main; finite certificate)
+- [n1/supercurrent_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/supercurrent_channels.md), sections 7 (assessed main; proof note)
 
 ## G18
 
@@ -232,8 +232,8 @@ Related milestones: [C10](catalog.md#c10), [C11](catalog.md#c11), [C12](catalog.
 
 Evidence:
 
-- [n1/research/milestone25_20261124/joint_density_norm.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/joint_density_norm.md), sections 3-4, 10 (open pull request #8; proof note)
-- [n1/research/milestone25_20261124/density_norm_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/density_norm_scope_review.md), sections 3-5 (open pull request #8; scope review)
+- [n1/research/milestone25_20261124/joint_density_norm.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/joint_density_norm.md), sections 3-4, 10 (assessed main; proof note)
+- [n1/research/milestone25_20261124/density_norm_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/density_norm_scope_review.md), sections 3-5 (assessed main; scope review)
 
 ## G19
 
@@ -245,8 +245,8 @@ Related milestones: [C07](catalog.md#c07), [C10](catalog.md#c10), [C11](catalog.
 
 Evidence:
 
-- [n1/research/milestone25_20261124/quartic_analysis.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/quartic_analysis.md), sections 1-6 (open pull request #8; proof note)
-- [n1/research/milestone25_20261124/quartic_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/quartic_certificate.json) (open pull request #8; finite certificate)
+- [n1/research/milestone25_20261124/quartic_analysis.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/quartic_analysis.md), sections 1-6 (assessed main; proof note)
+- [n1/research/milestone25_20261124/quartic_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/quartic_certificate.json) (assessed main; finite certificate)
 
 ## G20
 
@@ -258,9 +258,9 @@ Related milestones: [C07](catalog.md#c07), [C11](catalog.md#c11), [C12](catalog.
 
 Evidence:
 
-- [n1/research/stage30_20261124/admissible_fiber_geometry.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/admissible_fiber_geometry.md) (open pull request #8; proof note)
-- [n1/research/stage30_20261124/infrared/admissible_geometry_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/admissible_geometry_independent_review.md) (open pull request #8; scope review)
-- [n1/research/stage30_20261124/gauge/actual_fiber_poincare.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/gauge/actual_fiber_poincare.md) (open pull request #8; proof note)
+- [n1/research/stage30_20261124/admissible_fiber_geometry.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/admissible_fiber_geometry.md) (assessed main; proof note)
+- [n1/research/stage30_20261124/infrared/admissible_geometry_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/admissible_geometry_independent_review.md) (assessed main; scope review)
+- [n1/research/stage30_20261124/gauge/actual_fiber_poincare.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/gauge/actual_fiber_poincare.md) (assessed main; proof note)
 
 ## G21
 
@@ -272,12 +272,12 @@ Related milestones: [C05](catalog.md#c05), [C09](catalog.md#c09), [C11](catalog.
 
 Evidence:
 
-- [n1/research/stage30_20261124/perturbative/thin_edge_covariance.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/perturbative/thin_edge_covariance.md) (open pull request #8; proof note)
-- [n1/research/stage35_20261124/gauge/thin_path_scale_obstruction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/gauge/thin_path_scale_obstruction.md) (open pull request #8; proof note)
-- [n1/research/stage35_20261124/gauge/connected_integration/thin_path_scale_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/gauge/connected_integration/thin_path_scale_review.md) (open pull request #8; scope review)
-- [n1/research/stage35_followup_20261124/gauge/averaged_compact_block.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/gauge/averaged_compact_block.md) (open pull request #8; proof note)
-- [n1/research/stage35_followup_20261124/gauge/averaged_free_locality.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/gauge/averaged_free_locality.md) (open pull request #8; proof note)
-- [n1/research/stage35_followup_20261124/compact/reference_and_free_family_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/compact/reference_and_free_family_independent_review.md) (open pull request #8; scope review)
+- [n1/research/stage30_20261124/perturbative/thin_edge_covariance.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/perturbative/thin_edge_covariance.md) (assessed main; proof note)
+- [n1/research/stage35_20261124/gauge/thin_path_scale_obstruction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/gauge/thin_path_scale_obstruction.md) (assessed main; proof note)
+- [n1/research/stage35_20261124/gauge/connected_integration/thin_path_scale_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/gauge/connected_integration/thin_path_scale_review.md) (assessed main; scope review)
+- [n1/research/stage35_followup_20261124/gauge/averaged_compact_block.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/gauge/averaged_compact_block.md) (assessed main; proof note)
+- [n1/research/stage35_followup_20261124/gauge/averaged_free_locality.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/gauge/averaged_free_locality.md) (assessed main; proof note)
+- [n1/research/stage35_followup_20261124/compact/reference_and_free_family_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/compact/reference_and_free_family_independent_review.md) (assessed main; scope review)
 
 ## G22
 
@@ -289,9 +289,9 @@ Related milestones: [C14](catalog.md#c14), [C18](catalog.md#c18), [D01](catalog.
 
 Evidence:
 
-- [n1/research/stage30_20261124/infrared/full_source_mass_envelope.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/full_source_mass_envelope.md) (open pull request #8; proof note)
-- [n1/research/stage30_20261124/infrared/mass_probe_endpoint_attempt.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/mass_probe_endpoint_attempt.md) (open pull request #8; proof note)
-- [n1/research/stage30_20261124/infrared/full_source_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/full_source_independent_review.md) (open pull request #8; scope review)
+- [n1/research/stage30_20261124/infrared/full_source_mass_envelope.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/full_source_mass_envelope.md) (assessed main; proof note)
+- [n1/research/stage30_20261124/infrared/mass_probe_endpoint_attempt.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/mass_probe_endpoint_attempt.md) (assessed main; proof note)
+- [n1/research/stage30_20261124/infrared/full_source_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/full_source_independent_review.md) (assessed main; scope review)
 
 ## G23
 
@@ -303,9 +303,9 @@ Related milestones: [B09](catalog.md#b09), [E01](catalog.md#e01), [E06](catalog.
 
 Evidence:
 
-- [n1/research/stage30_20261124/wilson/ward/thermal_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/thermal_channels.md) (open pull request #8; proof note)
-- [n1/research/stage30_20261124/wilson/ward/current_and_ward.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/current_and_ward.md) (open pull request #8; proof note)
-- [n1/research/stage30_20261124/infrared/wilson_ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/wilson_ward_independent_review.md) (open pull request #8; scope review)
+- [n1/research/stage30_20261124/wilson/ward/thermal_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/thermal_channels.md) (assessed main; proof note)
+- [n1/research/stage30_20261124/wilson/ward/current_and_ward.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/current_and_ward.md) (assessed main; proof note)
+- [n1/research/stage30_20261124/infrared/wilson_ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/wilson_ward_independent_review.md) (assessed main; scope review)
 
 ## G24
 
@@ -317,8 +317,8 @@ Related milestones: [B08](catalog.md#b08), [B09](catalog.md#b09), [C08](catalog.
 
 Evidence:
 
-- [n1/research/stage30_20261124/wilson/axial_mass/thermal_mass_endpoint.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/axial_mass/thermal_mass_endpoint.md) (open pull request #8; proof note)
-- [n1/research/stage30_20261124/wilson/ward/compact_one_loop.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/compact_one_loop.md) (open pull request #8; proof note)
+- [n1/research/stage30_20261124/wilson/axial_mass/thermal_mass_endpoint.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/axial_mass/thermal_mass_endpoint.md) (assessed main; proof note)
+- [n1/research/stage30_20261124/wilson/ward/compact_one_loop.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/compact_one_loop.md) (assessed main; proof note)
 
 ## G25
 
@@ -330,9 +330,9 @@ Related milestones: [C09](catalog.md#c09), [C11](catalog.md#c11), [C16](catalog.
 
 Evidence:
 
-- [n1/research/stage30_20261124/wilson/ward/compact_one_loop.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/compact_one_loop.md) (open pull request #8; proof note)
-- [n1/research/stage30_20261124/wilson/one_loop_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/one_loop_independent_review.md) (open pull request #8; scope review)
-- [n1/research/stage30_20261124/perturbative/compact_one_loop.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/perturbative/compact_one_loop.md) (open pull request #8; proof note)
+- [n1/research/stage30_20261124/wilson/ward/compact_one_loop.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/compact_one_loop.md) (assessed main; proof note)
+- [n1/research/stage30_20261124/wilson/one_loop_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/one_loop_independent_review.md) (assessed main; scope review)
+- [n1/research/stage30_20261124/perturbative/compact_one_loop.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/perturbative/compact_one_loop.md) (assessed main; proof note)
 
 ## G26
 
@@ -344,7 +344,7 @@ Related milestones: [C14](catalog.md#c14), [D01](catalog.md#d01), [D05](catalog.
 
 Evidence:
 
-- [n1/research/stage30_20261124/infrared/upstream_second_scope.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/upstream_second_scope.md) (open pull request #8; scope review)
+- [n1/research/stage30_20261124/infrared/upstream_second_scope.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/upstream_second_scope.md) (assessed main; scope review)
 
 ## G27
 
@@ -356,9 +356,9 @@ Related milestones: [B08](catalog.md#b08), [C14](catalog.md#c14), [C18](catalog.
 
 Evidence:
 
-- [n1/research/stage35_20261124/sources/full_block_source_probe.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/sources/full_block_source_probe.md) (open pull request #8; proof note)
-- [n1/research/stage35_20261124/sources/source_probe_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/sources/source_probe_certificate.json) (open pull request #8; finite certificate)
-- [n1/research/stage35_20261124/quartic/source_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/quartic/source_scope_review.md) (open pull request #8; scope review)
+- [n1/research/stage35_20261124/sources/full_block_source_probe.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/sources/full_block_source_probe.md) (assessed main; proof note)
+- [n1/research/stage35_20261124/sources/source_probe_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/sources/source_probe_certificate.json) (assessed main; finite certificate)
+- [n1/research/stage35_20261124/quartic/source_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/quartic/source_scope_review.md) (assessed main; scope review)
 
 ## G28
 
@@ -370,10 +370,10 @@ Related milestones: [C06](catalog.md#c06), [C11](catalog.md#c11), [C14](catalog.
 
 Evidence:
 
-- [n1/research/stage35_20261124/sources/forest_path_interface.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/sources/forest_path_interface.md) (open pull request #8; proof note)
-- [n1/research/stage35_20261124/sources/hierarchical_majorant_obstruction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/sources/hierarchical_majorant_obstruction.md) (open pull request #8; proof note)
-- [n1/research/stage35_20261124/sources/hierarchical_majorant_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/sources/hierarchical_majorant_certificate.json) (open pull request #8; finite certificate)
-- [n1/research/stage35_20261124/quartic/source_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/quartic/source_scope_review.md) (open pull request #8; scope review)
+- [n1/research/stage35_20261124/sources/forest_path_interface.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/sources/forest_path_interface.md) (assessed main; proof note)
+- [n1/research/stage35_20261124/sources/hierarchical_majorant_obstruction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/sources/hierarchical_majorant_obstruction.md) (assessed main; proof note)
+- [n1/research/stage35_20261124/sources/hierarchical_majorant_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/sources/hierarchical_majorant_certificate.json) (assessed main; finite certificate)
+- [n1/research/stage35_20261124/quartic/source_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/quartic/source_scope_review.md) (assessed main; scope review)
 
 ## G29
 
@@ -385,8 +385,8 @@ Related milestones: [C11](catalog.md#c11), [C12](catalog.md#c12), [C15](catalog.
 
 Evidence:
 
-- [n1/research/stage35_20261124/quartic/central_coarse_hessian_obstruction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/quartic/central_coarse_hessian_obstruction.md) (open pull request #8; proof note)
-- [n1/research/stage35_20261124/quartic/gauge_input_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/quartic/gauge_input_review.md) (open pull request #8; scope review)
+- [n1/research/stage35_20261124/quartic/central_coarse_hessian_obstruction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/quartic/central_coarse_hessian_obstruction.md) (assessed main; proof note)
+- [n1/research/stage35_20261124/quartic/gauge_input_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/quartic/gauge_input_review.md) (assessed main; scope review)
 
 ## G30
 
@@ -398,10 +398,10 @@ Related milestones: [C07](catalog.md#c07), [C12](catalog.md#c12).
 
 Evidence:
 
-- [n1/research/stage35_followup_20261124/compact/rough_exterior_obstruction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/compact/rough_exterior_obstruction.md) (open pull request #8; proof note)
-- [n1/research/stage35_followup_20261124/compact/ruelle_probability_application.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/compact/ruelle_probability_application.md) (open pull request #8; proof note)
-- [n1/research/stage40_20261124/compact/averaged_rough_exterior_obstruction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/compact/averaged_rough_exterior_obstruction.md) (open pull request #30; proof note) — Substantive partial Wilson evidence; zero completion points.
-- [n1/research/stage40_20261124/compact/averaged_rough_exterior_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/compact/averaged_rough_exterior_certificate.json) (open pull request #30; finite certificate) — Substantive partial Wilson evidence; zero completion points.
+- [n1/research/stage35_followup_20261124/compact/rough_exterior_obstruction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/compact/rough_exterior_obstruction.md) (assessed main; proof note)
+- [n1/research/stage35_followup_20261124/compact/ruelle_probability_application.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/compact/ruelle_probability_application.md) (assessed main; proof note)
+- [n1/research/stage40_20261124/compact/averaged_rough_exterior_obstruction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/compact/averaged_rough_exterior_obstruction.md) (assessed main; proof note) — Substantive partial Wilson evidence; zero completion points.
+- [n1/research/stage40_20261124/compact/averaged_rough_exterior_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/compact/averaged_rough_exterior_certificate.json) (assessed main; finite certificate) — Substantive partial Wilson evidence; zero completion points.
 
 ## G31
 
@@ -413,9 +413,9 @@ Related milestones: [C14](catalog.md#c14), [D05](catalog.md#d05), [E09](catalog.
 
 Evidence:
 
-- [n1/research/stage35_followup_20261124/sources/conditional_density_and_full_sources.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/sources/conditional_density_and_full_sources.md) (open pull request #8; proof note)
-- [n1/research/stage35_followup_20261124/sources/averaged_kernel_source_corollary.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/sources/averaged_kernel_source_corollary.md) (open pull request #8; proof note)
-- [n1/research/stage35_followup_20261124/compact/remaining_gate_audit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/compact/remaining_gate_audit.md) (open pull request #8; scope review)
+- [n1/research/stage35_followup_20261124/sources/conditional_density_and_full_sources.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/sources/conditional_density_and_full_sources.md) (assessed main; proof note)
+- [n1/research/stage35_followup_20261124/sources/averaged_kernel_source_corollary.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/sources/averaged_kernel_source_corollary.md) (assessed main; proof note)
+- [n1/research/stage35_followup_20261124/compact/remaining_gate_audit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/compact/remaining_gate_audit.md) (assessed main; scope review)
 
 ## G32
 
@@ -427,9 +427,9 @@ Related milestones: [B08](catalog.md#b08), [C14](catalog.md#c14), [C18](catalog.
 
 Evidence:
 
-- [n1/research/stage35_followup_20261124/sources/signed_mass_transfer_boundary.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/sources/signed_mass_transfer_boundary.md) (open pull request #8; proof note)
-- [n1/research/stage35_followup_20261124/sources/negative_mass_density_boundary.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/sources/negative_mass_density_boundary.md) (open pull request #8; proof note)
-- [n1/research/stage35_followup_20261124/kernel_normalization/signed_mass_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/kernel_normalization/signed_mass_independent_review.md) (open pull request #8; scope review)
+- [n1/research/stage35_followup_20261124/sources/signed_mass_transfer_boundary.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/sources/signed_mass_transfer_boundary.md) (assessed main; proof note)
+- [n1/research/stage35_followup_20261124/sources/negative_mass_density_boundary.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/sources/negative_mass_density_boundary.md) (assessed main; proof note)
+- [n1/research/stage35_followup_20261124/kernel_normalization/signed_mass_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/kernel_normalization/signed_mass_independent_review.md) (assessed main; scope review)
 
 ## G33
 
@@ -441,8 +441,8 @@ Related milestones: [C12](catalog.md#c12), [C13](catalog.md#c13), [C14](catalog.
 
 Evidence:
 
-- [n1/research/stage35_followup_20261124/gauge/curved_operator_extension.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/gauge/curved_operator_extension.md) (open pull request #8; proof note)
-- [n1/research/stage35_followup_20261124/compact/curved_operator_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/compact/curved_operator_independent_review.md) (open pull request #8; scope review)
+- [n1/research/stage35_followup_20261124/gauge/curved_operator_extension.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/gauge/curved_operator_extension.md) (assessed main; proof note)
+- [n1/research/stage35_followup_20261124/compact/curved_operator_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/compact/curved_operator_independent_review.md) (assessed main; scope review)
 
 ## G34
 
@@ -454,8 +454,8 @@ Related milestones: [C13](catalog.md#c13), [C15](catalog.md#c15).
 
 Evidence:
 
-- [n1/research/stage40_20261124/extraction/forest_symmetry_and_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/extraction/forest_symmetry_and_channels.md) (open pull request #30; proof note) — Substantive partial Wilson evidence; zero completion points.
-- [n1/research/stage40_20261124/extraction/forest_channels_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/extraction/forest_channels_certificate.json) (open pull request #30; finite certificate) — Substantive partial Wilson evidence; zero completion points.
+- [n1/research/stage40_20261124/extraction/forest_symmetry_and_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/extraction/forest_symmetry_and_channels.md) (assessed main; proof note) — Substantive partial Wilson evidence; zero completion points.
+- [n1/research/stage40_20261124/extraction/forest_channels_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/extraction/forest_channels_certificate.json) (assessed main; finite certificate) — Substantive partial Wilson evidence; zero completion points.
 
 ## G35
 
@@ -467,5 +467,5 @@ Related milestones: [C12](catalog.md#c12), [C15](catalog.md#c15), [C17](catalog.
 
 Evidence:
 
-- [n1/research/stage40_20261124/reference/small_chart_global_boundary.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/reference/small_chart_global_boundary.md) (open pull request #30; proof note) — Substantive partial Wilson evidence; zero completion points.
-- [n1/research/stage40_20261124/reference/independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/reference/independent_review.md) (open pull request #30; scope review) — Substantive partial Wilson evidence; zero completion points.
+- [n1/research/stage40_20261124/reference/small_chart_global_boundary.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/reference/small_chart_global_boundary.md) (assessed main; proof note) — Substantive partial Wilson evidence; zero completion points.
+- [n1/research/stage40_20261124/reference/independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/reference/independent_review.md) (assessed main; scope review) — Substantive partial Wilson evidence; zero completion points.
