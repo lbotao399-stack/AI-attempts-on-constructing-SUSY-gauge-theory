@@ -1176,3 +1176,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [October W5 tagged center winding gate](w5_october_tagged_center_charge_receiver/README.md): exact source branch covariance under inherited uniqueness, nonneutral marked traces vanish. No physical sign or score.
 
 - [B08 original residual two-projection receiver](b08_original_residual_two_projection_receiver/README.md): eight direct determinant/residual slots combined, actual native tape not measured.
+
+- [G2 absolute two-observable cutoff receiver](g2_absolute_two_observable_cutoff_receiver/README.md): actual vacuum factors and singular-safe Pf bounding, no actual absolute mass or error claim.

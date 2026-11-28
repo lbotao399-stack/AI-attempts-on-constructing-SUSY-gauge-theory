@@ -1,0 +1,2 @@
+$ python3 -I -B packet/check.py
+PASS 401 exact signed/zero Pf one-sided loss controls in fixed normalization
