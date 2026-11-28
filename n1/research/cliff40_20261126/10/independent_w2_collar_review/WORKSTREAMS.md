@@ -722,3 +722,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [C14: same-law two direct-source outer held-out links](c14_native_two_source_link_annuli/README.md): wider b plus independently angular x, exact common negative pair.
 
 - [C15: actual weighted nine-sphere center-sector union](c15_native_nine_exterior_center_union/README.md): exact far-flux and winding expansion, no equal weighting across different Wilson actions.
+
+- [E07: fixed native spatial row with exact tilted r](e07_native_exact_tilted_r_pilot/README.md): 216 original marked Pf comparisons and actual held-out conditional row.

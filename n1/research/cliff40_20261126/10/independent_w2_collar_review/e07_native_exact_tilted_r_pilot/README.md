@@ -1,0 +1,2 @@
+# E07: actual full tilted-r cubature at a fixed original spatial row
+216 original N6 spin/source comparisons, including 36 non-Cartesian r cubature nodes at six h angles. One true base36 reused; all original directed cofactor and positive-Pf intervals match the literal independent 60-port solver. At the dominant h node, the r-integrated conditional normalized mark is [5.90581377,5.90582042]e-8. Still one fixed q/s/w, no entire h node or complement sign. See [proof](native/FIFTH-BASE36-TILTED-R.md).
