@@ -1,0 +1,8 @@
+cd proof
+python3 -c "import base64,gzip,pathlib as p; n=p.Path("native48_orbit_shell_hypergraph.json"); n.write_bytes(gzip.decompress(base64.b64decode(p.Path(str(n)+".gz.b64.txt").read_bytes())))"
+cp if90-join/n11.weights.txt if90-join/n11.weights
+for F in if90-join/*.node.txt; do cp "$F" "${F%.txt}"; done
+python3 -B if90-join/topology.py
+python3 -B if90-join/node_moments.py
+python3 -B if90-join/verify.py
+shasum -a 256 if90-join/verified.json if90-join/n11-8-125.json

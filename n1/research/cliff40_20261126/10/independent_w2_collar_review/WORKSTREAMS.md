@@ -536,3 +536,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - E07 native beta8 odd chart pair: pointwise identical 216-spin/648-coupling closure and Haar mass, opposite signed original marks with true Pf/bulk perturbation bounds. The paired residual is <0.025% of the positive branch, not the full thermal sign. Blind independent audit and conservative denominator check passed.
 
 - C15 native reflection exchanges X/Y and forces nonnegative between-region diagonal covariance for invariant cuts. Genuine coherent cap has raw Pf >0.445 and local normalized connected quartet <-2.5e-6, verified blind; selected-law complement/mass still unknown.
+
+- C16 all-right 90 (64 actual cap + 26 genuine coupled distal): two native shared-q midpoint kernels integrated jointly with all original marks, strict outward [-16.208917743948,-1.831965197071] under four fixed +e0 pins at k=1. Full 88 combined raw exact and one changed-grid bank independently replayed. Not the free whole orbit.

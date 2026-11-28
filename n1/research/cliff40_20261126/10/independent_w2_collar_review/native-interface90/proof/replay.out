@@ -1,0 +1,59 @@
+{
+  "nodes": 11,
+  "old_terms": 8,
+  "each_local_radial_rule": 125,
+  "nominal": [
+    -9.021585090395495,
+    -9.021582197064536
+  ],
+  "radial_reference": [
+    -9.87667606676625,
+    -8.16646044116409
+  ],
+  "actual_anchored": [
+    -16.208917743947303,
+    -1.8319651970719975
+  ],
+  "strict_negative": true,
+  "actual_anchored_outward_decimal_12": [
+    "-16.208917743948",
+    "-1.831965197071"
+  ],
+  "full_orbit_claimed": false,
+  "sha256": {
+    "native48_orbit_shell_sixth_4ax_input_125.txt": "29145724087172e3152547f66c26dea81d6c704f74a841f41d1948200dfe7950",
+    "native48_orbit_shell_sixth_detpayload_input_125.txt": "76fa832975362e6863933c030e515722f6c2ebda740563cd90d7d6238b622551",
+    "native48_orbit_shell_sixth_interface89_exact.py": "d0ffcce3688a4cffe90107fde27434354fe2ff990c4d53ccd8cbe584b09af523",
+    "if90_sufficient_gate.py": "c9878298787e66674a0a61314df78a8cb2105f1c81aefd5b78102c8b675ae30c",
+    "if90-join/topology.py": "e1a153f0da38ef9651b609b7d21c6a60c6cdac79642d7f8a8debb8e4ab798c93",
+    "if90-join/node_moments.py": "67a2adbe86d5615d822a2b0c0d9120770633bab84db9f81196569599ad1f8274",
+    "if90-join/verify.py": "1964c0e8c028ed3e285c4612c20063b40fc2f600d75f8dcda1f48244b8c69492",
+    "if90-join/near.cpp": "08eeec4fbe981d8c504dea5703fe1856f482d2cdfd407c67240ccee99ed6d76a",
+    "if90-join/det.cpp": "852e1ee386be2e6993445602613b4630352f3ce2b4aedc9742c7800818ca232f",
+    "if90-join/n11.weights": "ffcccbb6271e0fc76bae45a8c21743740559c0192decfdb4ffcd14d3b581e9c6",
+    "if90-join/n11-8-125.json": "ff46a3bdf61b56191d83043b819d61e2a4814d4877af0aa30b9b916431ef9478"
+  },
+  "scope": "true native C16 fixed four +e0 pins all 90 right (64 cap +26 jointly integrated distal), ten original marks, k=1; not full orbit",
+  "raw_W_jet_numerical_and_old_rank_bound": [
+    2.9974849621317573e-05,
+    0.040056949248239465,
+    0.0004205078948291244,
+    0.5813832306300557
+  ],
+  "raw_W_jet_angular_shell_bound": [
+    0.000225672,
+    0.288567957,
+    0.003221965,
+    4.240961874
+  ],
+  "q11_uniform_cheb": [
+    1.5195162316616695e-07,
+    6.967333396286477e-06
+  ],
+  "abs_final_score_caps": [
+    608.1954241918068,
+    0.19248498575166265,
+    128.60871126422683
+  ]
+}
+11 actual q nodes: each positive normalized weight; 22 exact Haar moment containments (orders 0–21) at width <1e-65
