@@ -1,0 +1,17 @@
+set -e
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+cp -R native legacy "$tmp/"
+prior=../e07_native_directed_70_three_link
+cp "$prior/e07_screw_directed_coeff_transport"/{check.py,verified.json} "$tmp/native/"
+cp -R "$prior/e07_screw_lowN_true_shared_face" "$tmp/"
+cd "$tmp/native"
+export OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 OMP_NUM_THREADS=1
+py=${PYTHON:-python3}
+shasum -a 256 -c STRONG-SHA256SUMS.txt
+shasum -a 256 -c FOURTH-SHA256SUMS.txt
+s=../e07_screw_lowN_true_shared_face/native.py
+"$py" -B -W error strong.py 222dc27063459b31f0d44cf7484d1b7e815ec1ed02c0c4e5455984e513437e85 "$s" ../legacy | diff - strong-receipt.json
+"$py" -B -W error fourth.py "$s" ../legacy | diff - fourth-receipt.json
+"$py" -B -W error opposite.py | diff - opposite-receipt.json
+shasum -a 256 strong-receipt.json fourth-receipt.json opposite-receipt.json

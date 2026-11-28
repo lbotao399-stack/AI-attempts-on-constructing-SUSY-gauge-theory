@@ -602,3 +602,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 13:50 CST C15 [three original whole SU2 links, one shared Wilson face](c15_native_three_full_links/README.md), strict measured z=log2 conditional quartic, shared face retained. No full-law or score claim.
 
 - 13:50 CST C14 same target mass on [six positive exterior Haar collars](c14_positive_measure_exterior/README.md). Aggregate union strict, complement undetermined, no score change.
+
+- 14:00 CST E07 [original exterior positive-volume caps and active fourth link](e07_native_fourth_collars/README.md), positive conditioned endpoints, full thermal sign open. No grade change.
