@@ -756,3 +756,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [C14: native H singular moment and whole-angle marked obstacle](c14_native_wide_x_marker_obstruction/README.md): genuine scalar lower, signed covariance unresolved.
 
 - [E07: actual dominant-radius source spin contraction](e07_native_dominant_source_spins/README.md): genuine surviving modes, true r plus h direction, fixed q/s/w.
+
+- [B08: native nondegenerate marked covariance](b08_native_positive_marked_center_covariance/README.md): exact positive-mass conditional covariance, no mean/sign.

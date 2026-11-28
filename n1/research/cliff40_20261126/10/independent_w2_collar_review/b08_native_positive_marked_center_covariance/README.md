@@ -1,0 +1,2 @@
+# B08: exact physical marked covariance from one native center bit
+For positive bare mass at N36, conditioning the electric-minus-magnetic mark on a genuine center link gives exact covariance bb^T sech²H. Literal source incidence proves nonzero variance almost everywhere, including both the strong physical sector and its complement. Explicit numerical lower bounds are extremely small and do not estimate RMS or determine the signed physical first means. No score increment.
