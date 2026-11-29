@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/joint_density_acceptance",
+  "role": "NONAUTHOR internal AI component review",
+  "scope": "Independent final optimized comparison checker replay and analytic review",
+  "exact_check_groups": 3,
+  "matched_author_receipt_byte_for_byte": true,
+  "receipt_writes_intercepted": 1,
+  "author_files_written": 0,
+  "author_receipt_present_before_replay": false,
+  "author_receipt_comparison_pending": false,
+  "final_cached_checker_executed": true,
+  "unchanged_216_full_block_comparisons": true,
+  "sha256": {
+    "/workspace/scratch/33fef9e4b78e/repo/n1/research/cliff40_20261126/15/b08_joint_density_20261129/comparison/transported_linked_coefficient.md": "3125de57e791f7e1995f98be865246ed2abea44395b235b2082ea8e742c09820",
+    "/workspace/scratch/33fef9e4b78e/repo/n1/research/cliff40_20261126/15/b08_joint_density_20261129/comparison/verify_transported_linked_coefficient.py": "26e0c2493888001ace38e7031f50479db3b2740b3f04bb4700ba200909291a25",
+    "/workspace/scratch/33fef9e4b78e/repo/n1/research/cliff40_20261126/15/b08_joint_density_20261129/comparison/transported_linked_coefficient_checks.json": "22d9c3e17c97be96febac61bc3ba60ebd35b2899b76e00af92077e4edc597ec4"
+  },
+  "stdout": "Complete covariant linked coefficient: passed\nOrdered clover transport and local rejection: passed\nEndpoint-dependent complete source cut transport: passed\n{\n  \"checks\": {\n    \"complete_covariant_linked_coefficient\": {\n      \"adjoint_variables\": 24,\n      \"both_link_orientations\": true,\n      \"gamma0_omission_rejected\": true,\n      \"mass\": \"symbolic, exact affine identity\",\n      \"periodic_sites\": 8,\n      \"source_coefficients_compared\": 384,\n      \"spinor_outputs\": 4,\n      \"status\": \"passed\",\n      \"untransported_coefficient_rejected\": true\n    },\n    \"endpoint_dependent_complete_source_cut_transport\": {\n      \"all_fermion_occupations\": 64,\n      \"both_boundary_parameters_nontrivial\": true,\n      \"both_endpoint_transport_orientations\": true,\n      \"both_linked_orientations\": true,\n      \"complete_color_Fock_block_comparisons\": 216,\n      \"configuration_states\": 3,\n      \"full_Majorana_source_rows\": 12,\n      \"left_source_error_nonzero\": true,\n      \"paired_density\": true,\n      \"right_source_error_nonzero\": true,\n      \"scope\": \"full finite algebra audit; not a truncation of the physical integral\",\n      \"status\": \"passed\",\n      \"sum_of_source_errors_nonzero\": true\n    },\n    \"ordered_clover_transport_and_local_rejection\": {\n      \"all_four_clover_leaves_and_inverse_paths\": true,\n      \"inverse_edge_identity\": true,\n      \"noncommuting_order_change_rejected\": true,\n      \"ordered_face_transports\": 384,\n      \"scope\": \"pointwise source rejection; no conclusion about physical integration or large N\",\n      \"slabs\": 2,\n      \"static_full_clover_F12\": \"576/625 T_3\",\n      \"static_linked_coefficient\": \"0\",\n      \"status\": \"passed\"\n    }\n  },\n  \"exact_check_groups\": 3,\n  \"input_commit\": \"0526b68bcbda5f14e04fa2bf17830ec7f1f7c818\",\n  \"input_tree\": \"719fcfb630dc29118ee95f2e5df4770c7e7a2876\",\n  \"physical_integral_executed\": false,\n  \"python\": \"3.12.14\",\n  \"score_and_acceptance_criteria_changed\": false,\n  \"signed_current_relative_estimate_proved\": false,\n  \"sympy\": \"1.14.0\"\n}\n",
+  "python": "3.12.14",
+  "sympy": "1.14.0",
+  "elapsed_seconds": 368.910659328998,
+  "captured_receipt_utf8": "{\n  \"checks\": {\n    \"complete_covariant_linked_coefficient\": {\n      \"adjoint_variables\": 24,\n      \"both_link_orientations\": true,\n      \"gamma0_omission_rejected\": true,\n      \"mass\": \"symbolic, exact affine identity\",\n      \"periodic_sites\": 8,\n      \"source_coefficients_compared\": 384,\n      \"spinor_outputs\": 4,\n      \"status\": \"passed\",\n      \"untransported_coefficient_rejected\": true\n    },\n    \"endpoint_dependent_complete_source_cut_transport\": {\n      \"all_fermion_occupations\": 64,\n      \"both_boundary_parameters_nontrivial\": true,\n      \"both_endpoint_transport_orientations\": true,\n      \"both_linked_orientations\": true,\n      \"complete_color_Fock_block_comparisons\": 216,\n      \"configuration_states\": 3,\n      \"full_Majorana_source_rows\": 12,\n      \"left_source_error_nonzero\": true,\n      \"paired_density\": true,\n      \"right_source_error_nonzero\": true,\n      \"scope\": \"full finite algebra audit; not a truncation of the physical integral\",\n      \"status\": \"passed\",\n      \"sum_of_source_errors_nonzero\": true\n    },\n    \"ordered_clover_transport_and_local_rejection\": {\n      \"all_four_clover_leaves_and_inverse_paths\": true,\n      \"inverse_edge_identity\": true,\n      \"noncommuting_order_change_rejected\": true,\n      \"ordered_face_transports\": 384,\n      \"scope\": \"pointwise source rejection; no conclusion about physical integration or large N\",\n      \"slabs\": 2,\n      \"static_full_clover_F12\": \"576/625 T_3\",\n      \"static_linked_coefficient\": \"0\",\n      \"status\": \"passed\"\n    }\n  },\n  \"exact_check_groups\": 3,\n  \"input_commit\": \"0526b68bcbda5f14e04fa2bf17830ec7f1f7c818\",\n  \"input_tree\": \"719fcfb630dc29118ee95f2e5df4770c7e7a2876\",\n  \"physical_integral_executed\": false,\n  \"python\": \"3.12.14\",\n  \"score_and_acceptance_criteria_changed\": false,\n  \"signed_current_relative_estimate_proved\": false,\n  \"sympy\": \"1.14.0\"\n}\n",
+  "analytic_scope_accepted": [
+    "Full covariant spatial transpose preserves original linked coefficient, both bond orientations and source at x.",
+    "Wilson, minus-divergence and plus-curl decomposition retains the full ordered Clifford product including gamma_0.",
+    "All four original clover leaves and both spatial slabs retain every ordered edge increment.",
+    "Static exact SU(2) fixture rejects only a pointwise joint-source zero.",
+    "Following that rejection, the actual endpoint-dependent source is transported kernelwise to the original cut with both ordered source-bearing errors retained."
+  ],
+  "not_established": [
+    "Nonzero final color/Clifford-contracted physical pairing from an uncontracted block error.",
+    "Signed smallness of the full linked mark relative to the actual complete separated current.",
+    "Any physical numerator sign, admissible mass or original scored leaf."
+  ],
+  "primary_groups_added_by_replay": 0,
+  "full_interacting_N36_integral_executed": false
+}

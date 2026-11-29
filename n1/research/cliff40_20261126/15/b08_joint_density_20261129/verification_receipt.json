@@ -1,0 +1,63 @@
+{
+  "actual_ai_system": "GPT-6 Astra Pro",
+  "actual_linked_coefficient_transports_proved": true,
+  "additional_primary_groups_from_reviewer_replay": 0,
+  "assembled_local_component_replay_repeated": false,
+  "both_ordered_cut_source_errors_retained": true,
+  "development_clarifications": [
+    "Past and future links use one explicit middle temporal frame; boundary gluinos remain at their actual slices in the fully sewn Berezin pairing.",
+    "The retained boundary rows recombine with the two contacts to the original source; the Ward move itself gives no whole-mark cancellation.",
+    "The spatial coefficient transpose retains the curl gamma_0 and every original outgoing/incoming factor.",
+    "Cut transport is kernelwise for the actual boundary-dependent source, with both distinct exterior link values and both ordered errors.",
+    "The static clover fixture rejects only a pointwise zero; nonzero finite cut errors concern uncontracted color/Fock blocks, not final physical expectations.",
+    "The temporal source has a gamma_0-weighted first difference as well as a second difference. Both remain; the literal complete-current second difference is a separate attempted comparison.",
+    "The final comparison checker caches identical full Fock products without dropping any of the 216 complete block comparisons."
+  ],
+  "distinct_nonauthor_AI_review": "reviews/distinct_acceptance_review.md",
+  "final_comparison_execution": "Distinct reviewer read-only replay of the cached final implementation; identical complete comparisons and receipt.",
+  "formal_proof_kernel_verification": false,
+  "hosted_validation_record": "Exact submitted commit, runs and checkout provenance are recorded in the pull request after execution.",
+  "human_operator": "Li Botao",
+  "immutable_source_files": 31,
+  "initial_comparison_execution": "Uncached author implementation; all three groups passed.",
+  "interacting_compact_gauge_integral_executed": false,
+  "joint_inverse_free_density_contact_identity_proved": true,
+  "ledger_criteria_weights_assessments_changed": false,
+  "primary_exact_check_groups": 5,
+  "primary_executions": [
+    {
+      "exact_check_groups": 2,
+      "passed": true,
+      "receipt": "ward/joint_density_contact_ward_checks.json",
+      "receipt_count_key": "exact_check_groups",
+      "receipt_sha256": "4074f7659baeb95d4b9e4b32fa05e71cf474b4b3b038c1aa561cc649e5db386d",
+      "script": "ward/verify_joint_density_contact_ward.py"
+    },
+    {
+      "exact_check_groups": 3,
+      "passed": true,
+      "receipt": "comparison/transported_linked_coefficient_checks.json",
+      "receipt_count_key": "exact_check_groups",
+      "receipt_sha256": "22d9c3e17c97be96febac61bc3ba60ebd35b2899b76e00af92077e4edc597ec4",
+      "script": "comparison/verify_transported_linked_coefficient.py"
+    }
+  ],
+  "prior_matching_and_degree13_integration_repeated": false,
+  "protected_parallel_head": "c8b274878f901690f7f3a9e6861bcdaba3c1fdf3",
+  "protected_parallel_pr": 218,
+  "python": "3.12.14",
+  "reproduction_command": "python3 -I -B n1/research/cliff40_20261126/15/b08_joint_density_20261129/verify_packet.py --replay",
+  "review_receipt_sha256": "9ca9c41654c5dd218003ece93b529c98acb42ba25eafd2778b0cb1e1aea9c567",
+  "reviewed_scientific_files": 7,
+  "same_current_signed_pairing_preserved": true,
+  "scalar_subtraction_recounted_as_new": false,
+  "scientific_input_commit": "0526b68bcbda5f14e04fa2bf17830ec7f1f7c818",
+  "scientific_input_tree": "719fcfb630dc29118ee95f2e5df4770c7e7a2876",
+  "score_increment": "0",
+  "scored_leaf": null,
+  "separated_Berezin_source_recombination_proved": true,
+  "sympy": "1.14.0",
+  "temporal_first_difference_retained": true,
+  "whole_linked_signed_smallness_estimate_proved": false,
+  "whole_physical_relative_bound_disproved": false
+}

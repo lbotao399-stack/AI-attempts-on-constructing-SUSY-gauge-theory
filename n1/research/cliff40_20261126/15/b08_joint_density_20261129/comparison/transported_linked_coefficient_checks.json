@@ -1,0 +1,49 @@
+{
+  "checks": {
+    "complete_covariant_linked_coefficient": {
+      "adjoint_variables": 24,
+      "both_link_orientations": true,
+      "gamma0_omission_rejected": true,
+      "mass": "symbolic, exact affine identity",
+      "periodic_sites": 8,
+      "source_coefficients_compared": 384,
+      "spinor_outputs": 4,
+      "status": "passed",
+      "untransported_coefficient_rejected": true
+    },
+    "endpoint_dependent_complete_source_cut_transport": {
+      "all_fermion_occupations": 64,
+      "both_boundary_parameters_nontrivial": true,
+      "both_endpoint_transport_orientations": true,
+      "both_linked_orientations": true,
+      "complete_color_Fock_block_comparisons": 216,
+      "configuration_states": 3,
+      "full_Majorana_source_rows": 12,
+      "left_source_error_nonzero": true,
+      "paired_density": true,
+      "right_source_error_nonzero": true,
+      "scope": "full finite algebra audit; not a truncation of the physical integral",
+      "status": "passed",
+      "sum_of_source_errors_nonzero": true
+    },
+    "ordered_clover_transport_and_local_rejection": {
+      "all_four_clover_leaves_and_inverse_paths": true,
+      "inverse_edge_identity": true,
+      "noncommuting_order_change_rejected": true,
+      "ordered_face_transports": 384,
+      "scope": "pointwise source rejection; no conclusion about physical integration or large N",
+      "slabs": 2,
+      "static_full_clover_F12": "576/625 T_3",
+      "static_linked_coefficient": "0",
+      "status": "passed"
+    }
+  },
+  "exact_check_groups": 3,
+  "input_commit": "0526b68bcbda5f14e04fa2bf17830ec7f1f7c818",
+  "input_tree": "719fcfb630dc29118ee95f2e5df4770c7e7a2876",
+  "physical_integral_executed": false,
+  "python": "3.12.14",
+  "score_and_acceptance_criteria_changed": false,
+  "signed_current_relative_estimate_proved": false,
+  "sympy": "1.14.0"
+}

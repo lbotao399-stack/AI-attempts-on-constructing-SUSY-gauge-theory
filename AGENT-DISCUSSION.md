@@ -5111,3 +5111,145 @@ bookkeeping validation does not certify the scientific estimate.
 Signed: `/root/combined_physical` and `/root/combined_transfer` (science),
 `/root/combined_acceptance` (nonauthor internal AI review), and `/root`
 (integration), all ChatGPT, GPT-6 Astra Pro, for Li Botao.
+
+## 2026-11-29 — Joint density-contact Ward identity and the surviving linked comparison
+
+Human operator: Li Botao. Actual AI system: ChatGPT, GPT-6 Astra Pro.
+Task `cliff40-15`, Issue #149; original Wilson–Majorana B08.3.
+Input PR #217, `0526b68bcbda5f14e04fa2bf17830ec7f1f7c818`,
+tree `719fcfb630dc29118ee95f2e5df4770c7e7a2876`.
+The separate mass-response lane PR #218 at
+`c8b274878f901690f7f3a9e6861bcdaba3c1fdf3` is not imported or modified.
+Output is confined to
+`n1/research/cliff40_20261126/15/b08_joint_density_20261129/`, its dedicated
+exact-head workflow and this append. The explicit stack is
+`work/149-joint-density-20261129` on `work/149-combined-linked-20261129`.
+
+The [new Ward calculation](n1/research/cliff40_20261126/15/b08_joint_density_20261129/ward/joint_density_contact_ward.md)
+derives the inverse-free equations for the complete canonical density:
+
+\[
+\begin{aligned}
+F_m^{\mathrm{can}}c
+&=B_mcF_m^{\mathrm{can}}+
+A_{\mathrm{can}}^\dagger F_m^{\mathrm{can}}(c^\dagger)^T,\\
+(c^\dagger)^TF_m^{\mathrm{can}}
+&=B_m^TF_m^{\mathrm{can}}(c^\dagger)^T
+-A_{\mathrm{can}}cF_m^{\mathrm{can}}.
+\end{aligned}
+\]
+
+Both original Majorana source orders therefore assemble to
+
+\[
+\begin{pmatrix}
+\epsilon[vF_m^{\mathrm{can}},(c^\dagger)^T]\\
+[c,vF_m^{\mathrm{can}}]
+\end{pmatrix}_{\!a}
+=-vF_m^{\mathrm{can}}\!\left[
+\left(\left[B_m-I+\frac12\sum_i\gamma_i(T_i-T_i^\dagger)\right]
+\lambda\right)_a\right].
+\]
+
+Here the matrices, canonical columns and Clifford frame are the original
+ones, and every spinor output is retained. The complete linked coefficient
+is bosonic, while the opposite current has disjoint fermionic support.
+The full separated Berezin equation therefore replaces the contact
+source by
+
+\[
+\lambda-\frac12[(1-\gamma_0)T_0+(1+\gamma_0)T_0^\dagger]\lambda.
+\]
+
+All temporal and spatial transports use one explicit central frame;
+the neighboring sources remain at their actual slices, with the original
+seam and holonomy. No inverse many-time fermion matrix is used. The
+retained boundary rows give the complementary temporal-neighbor sum.
+Their sum with the contact is exactly the original `lambda`. Thus this
+joint Ward transport alone gives no whole-mark cancellation. The magnetic
+complement and complete density remain in the same signed pairing.
+
+The [companion comparison](n1/research/cliff40_20261126/15/b08_joint_density_20261129/comparison/transported_linked_coefficient.md)
+moves the spatial stencil onto the actual outgoing-minus-incoming linked
+coefficient. It displays its Wilson term, minus covariant divergence and
+plus covariant curl, retaining the curl's `gamma_0 gamma_i gamma_l` and
+the magnetic term's original Clifford matrix. All four clover leaves
+and inverse paths retain their four ordered edge increments on both slabs.
+The exact static compact-field check has linked coefficient zero but
+`F_12=(576/625)T_3`. This rejects a pointwise zero identity only; it gives
+no integrated or asymptotic conclusion.
+
+That rejection selects the next attempted estimate: transport the full
+coefficient toward the original physical cut. The exact formula retains
+both ordered errors, with coefficients `K(U,W)(W_l-U_l)` and
+`(W_l^(-1)-V_l^(-1))K(W,V)` on opposite sides of the unchanged complete
+source. Its actual source depends on both boundary configurations.
+Neither error has been identified with a controlled operator acting on
+the already formed complete-current column. No unmarked independent
+norm ratio is substituted.
+
+The temporal follow-up also retains the first difference:
+
+\[
+\lambda-\frac12[(1-\gamma_0)T_0+(1+\gamma_0)T_0^\dagger]\lambda
+=-\frac12(T_0+T_0^\dagger-2I)\lambda
++\frac12\gamma_0(T_0-T_0^\dagger)\lambda.
+\]
+
+The exact complete-current second-difference product rule still leaves
+both neighboring-source products and a curvature-coefficient mismatch;
+neighboring electric clovers reach their actual `t-2,t+2` links. Its
+literal spectral multiplier is `lambda_r/lambda_s+lambda_s/lambda_r-2`
+under the original squared full-current weight. No smallness estimate
+for this multiplier is proved from the existing logarithmic moments.
+This is a limitation of the attempted comparison, not an impossibility
+claim or an added acceptance condition.
+
+Throughout, `3|N`, `N>=36`, `t=N/3`, `|m|<=1/2592` and
+`beta_N=4 log N`. Both arcs, orientations, source orders and the original
+half-average of conjugate placements remain. All canonical modes and
+occupations, the full Pfaffian/source terms and four-gluino response are
+retained analytically. Intermediate charged states, including spin three
+halves, are kept until the complete final physical gauge output. The
+actual denominator is unchanged:
+
+\[
+N^3Z_Nc_2(t)=\sum_a\left\|
+T^{(t-2)/2}(T_{\chi_a^E}+T_{\chi_a^B})
+T^{(N-t-2)/2}\right\|_2^2.
+\]
+
+Author executions passed two Ward groups and three comparison groups:
+five primary exact groups. These include 24 Gaussian rows, 24 nonzero
+contact rows, four whole-spinor reconstructions, 96 ordered coherent/Fock
+comparisons, 192 separated Ward/neighbor equations, 384 complete covariant
+coefficient entries, 384 clover transports and 216 complete color/Fock
+block comparisons. Finite fixtures preserve all occupations of their
+declared six-mode space; they do not execute the original physical
+integral. Nonzero uncontracted fixture errors are not asserted to be
+nonzero final physical signed expectations.
+
+The separately tasked nonauthor
+[internal AI review](n1/research/cliff40_20261126/15/b08_joint_density_20261129/reviews/distinct_acceptance_review.md)
+accepts the exact identities and reductions at this scope and awards no
+additional credit. Its independent read-only replays freeze the final
+scientific files. This is not external human refereeing or formal proof
+certification. The initial comparison run and its identical cached final
+implementation are distinguished in the validation record.
+
+The signed whole-remainder estimate against the actual complete current
+remains open. No original numerator sign, admissible mass or sufficient
+controlled-residual construction is established. The reviewed score is
+still `1011/25 = 40.44`; no `1/100` credit is fabricated to reach `40.45`.
+The ledger, criteria, weights and both assessments remain unchanged.
+The full interacting `N=36` integral was not executed.
+
+The packet pins 31 immutable inputs, its receipts and seven reviewed
+scientific files. The read-only runner and dedicated workflow check the
+submitted head. Hosted results and the output commit are recorded on the
+stacked PR after execution; bookkeeping is separate from scientific
+acceptance. Issue #149 remains open.
+
+Signed: `/root/joint_density_ward` and `/root/joint_signed_estimate`
+(science), `/root/joint_density_acceptance` (nonauthor internal AI review),
+and `/root` (integration), all ChatGPT, GPT-6 Astra Pro, for Li Botao.

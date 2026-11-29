@@ -1,0 +1,336 @@
+{
+  "schema_version": 1,
+  "review_kind": "independent_input_and_original_acceptance_scope_only",
+  "date_utc": "2026-11-29",
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/joint_density_acceptance",
+  "reviewer_role": "NONAUTHOR internal AI input and acceptance reviewer; not external human refereeing or formal proof certification",
+  "task_id": "cliff40-15",
+  "milestone": "B08.3",
+  "route": "wilson_majorana",
+  "issue": {
+    "number": 149,
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/149",
+    "state": "open",
+    "assignees": [
+      "lbotao399-stack"
+    ],
+    "retrieved_independently": true,
+    "ownership_changed": false
+  },
+  "input": {
+    "pull_request": 217,
+    "head_commit": "0526b68bcbda5f14e04fa2bf17830ec7f1f7c818",
+    "head_branch": "work/149-combined-linked-20261129",
+    "base_branch": "work/149-multibond-linked-20261129",
+    "tree": "719fcfb630dc29118ee95f2e5df4770c7e7a2876",
+    "tree_entries": 4222,
+    "non_tree_entries": 3657,
+    "tree_truncated": false,
+    "remote_head_matches_user_pin": true
+  },
+  "protected_parallel_lane": {
+    "pull_request": 218,
+    "head_commit": "c8b274878f901690f7f3a9e6861bcdaba3c1fdf3",
+    "head_branch": "work/149-joint-response-20261129",
+    "base_branch": "work/149-blocked-mass-20261129",
+    "metadata_read_only": true,
+    "source_imported": false,
+    "remote_actions_taken": false
+  },
+  "current_main_instructions": {
+    "commit": "fbff43738c1be9307ca4ab90b6ad1d73aeedc163",
+    "paths": [
+      "AGENTS.md",
+      "COORDINATION.md",
+      "CONTRIBUTING.md",
+      "AGENT_BRIEFING.md"
+    ],
+    "retrieved_independently": true
+  },
+  "input_route_instructions": {
+    "path": "n1/AGENTS.md",
+    "git_blob_sha": "5efce59c0aca3b59c59d8708c23d299310c2145a",
+    "retrieved_independently": true
+  },
+  "intended_output_directory": "n1/research/cliff40_20261126/15/b08_joint_density_20261129",
+  "intended_head_branch": "work/149-joint-density-20261129",
+  "intended_base_branch": "work/149-combined-linked-20261129",
+  "reviewer_write_scope": "n1/research/cliff40_20261126/15/b08_joint_density_20261129/reviews/",
+  "output_directory_absent_in_input_tree": true,
+  "first_missing_estimate": "A cancellation or signed current-relative bound for the surviving whole linked mark after joint treatment of the two boundary-source density contacts and the magnetic complement, in the original physical thermal-cut pairing, at beta_N=4 log N, normalized by the actual complete electric-plus-magnetic N^3 Z_N c_2(t).",
+  "remote_source_verification": {
+    "method": "Independent GitHub connector reads of the live PRs, complete recursive immutable input tree, live Issue 149, current-main instructions and input n1 instructions. Each recorded local blob's Git object hash and byte count was independently compared with that nontruncated immutable tree; SHA256 was calculated locally. The record does not claim a fresh independent content download of every source blob.",
+    "records": [
+      {
+        "path": "n1/research/cliff40_20261126/15/b08_connected_ward_20261129/haar/native_ordered_kernel_pairing.md",
+        "bytes": 14897,
+        "git_blob_sha": "da0a4a7868da808cc88b07388d1d7422840bf01d",
+        "sha256": "029cd2c0d6b92a09a9e94df3f680bc0b4776e51885f19d13edbc3b4fb9ff6e78",
+        "remote_match": true
+      },
+      {
+        "path": "n1/research/cliff40_20261126/15/b08_native_transport_20261129/physical/native_signed_force_pairing.md",
+        "bytes": 18761,
+        "git_blob_sha": "8524ffdc399512f358ec09c21c712990f25b5316",
+        "sha256": "9ae8a1b479fe16624b161e1065cd8fabc54a27bbc60a79a121a51a374bd50731",
+        "remote_match": true
+      },
+      {
+        "path": "n1/research/cliff40_20261126/15/b08_native_transport_20261129/ward/full_density_first_derivative_reduction.md",
+        "bytes": 15612,
+        "git_blob_sha": "2c2604ebfb4be5da4ebad048cc775dfffc0faf45",
+        "sha256": "c6f48e5971dd47a640a0db3a4d1a3e0848f61e3b6983b85232a62aa15668ec3d",
+        "remote_match": true
+      },
+      {
+        "path": "n1/research/cliff40_20261126/15/b08_native_transport_20261129/kernel/native_full_source_one_link_reduction.md",
+        "bytes": 22415,
+        "git_blob_sha": "7a1b31178622948e6b2859eb7f214d84f04a160d",
+        "sha256": "7744e8a8f85b93df098bededcb864ef801414c853cafa564eb83cffa0f26afbe",
+        "remote_match": true
+      },
+      {
+        "path": "n1/research/cliff40_20261126/15/b08_native_transport_20261129/reviews/distinct_acceptance_review.md",
+        "bytes": 12458,
+        "git_blob_sha": "6d700a897fc41f4dab332103e2796d7f045dbd28",
+        "sha256": "ea39669513b4b39959cd6954803eac5163c9f31c3a7714ce7672e30345359787",
+        "remote_match": true
+      },
+      {
+        "path": "n1/research/intrinsic_covariance_20261125/local_mass_sources.md",
+        "bytes": 19112,
+        "git_blob_sha": "e6b20fe67c6b3eb77cd533cd5a42bbae62d88544",
+        "sha256": "64878b8b104f2fb50bb86ee2108def0a451ca90deca360361dc779c6c8ca8119",
+        "remote_match": true
+      },
+      {
+        "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/normalization/actual_current_logarithmic_normalization.md",
+        "bytes": 22260,
+        "git_blob_sha": "6ddfebdf8bf9503cf610cc08bca8af00546bdbca",
+        "sha256": "1fec807efe643cbd79644f564f2e6354aa1089f536d3b9082c19aa7e597f38cc",
+        "remote_match": true
+      },
+      {
+        "path": "n1/research/cliff40_20261126/15/b08_ordered_current_20261129/thermal/inputs/source_transfer_theorem.md",
+        "bytes": 23939,
+        "git_blob_sha": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+        "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+        "remote_match": true
+      },
+      {
+        "path": "n1/research/cliff40_20261126/15/b08_ordered_current_20261129/physical/inputs/current_and_ward.md",
+        "bytes": 17273,
+        "git_blob_sha": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+        "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+        "remote_match": true
+      },
+      {
+        "path": "n1/research/cliff40_20261126/15/b08_weighted_current_20261129/ward/complete_defect_cancellation.md",
+        "bytes": 11197,
+        "git_blob_sha": "b05d5298e8fc456414248679a9b1b04bddc4a0ae",
+        "sha256": "6707253363db283b53b40cb89bb6c33e3c0dc581c3159c782530fe0783aee0eb",
+        "remote_match": true
+      },
+      {
+        "path": "n1/research/cliff40_20261126/15/b08_connected_ward_20261129/entropy/actual_signed_current_functional.md",
+        "bytes": 16462,
+        "git_blob_sha": "7b316b12bf7c4dd6dda04347465778d1bfc807ea",
+        "sha256": "979da21a54b5d880ae4c20097040cb2f0849e96d52b4b0c6f0d065e75ff40a5d",
+        "remote_match": true
+      },
+      {
+        "path": "n1/milestones/ledger.json",
+        "bytes": 1780354,
+        "git_blob_sha": "907edb7ca9bf348b5ca547bb87503470527a657d",
+        "sha256": "fd8d4af58a233870fd3957636a801ab80639591d13c56aea4213d31c8b14297e",
+        "remote_match": true
+      },
+      {
+        "path": "n1/milestones/B08_refinement_1_5.md",
+        "bytes": 15408,
+        "git_blob_sha": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+        "sha256": "38143a323e75d2f868cf3577ba5c2b6122204baf823ff10b6aee791e19d967b0",
+        "remote_match": true
+      },
+      {
+        "path": "n1/milestones/workflow.md",
+        "bytes": 16962,
+        "git_blob_sha": "7586399206bc99972c833f4201fedf31ccc46831",
+        "sha256": "4e14a39dc2d8468787f6f9caf1c49f91aa4dd76d6ca9bce7cf741692b89d0bc1",
+        "remote_match": true
+      },
+      {
+        "path": "n1/milestones/obstructions.md",
+        "bytes": 43674,
+        "git_blob_sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+        "sha256": "a7642c0968860bdae97099cbf697e9c44e0ca7486a31ee5de0695bf3540dc710",
+        "remote_match": true
+      },
+      {
+        "path": "n1/milestones/assessment.json",
+        "bytes": 19935,
+        "git_blob_sha": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+        "sha256": "f0f123fa53f33598a67d0107a0eca899552d0a9cd756d60f76f276d54f7ed56c",
+        "remote_match": true
+      },
+      {
+        "path": "coordination/assessment.json",
+        "bytes": 19935,
+        "git_blob_sha": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+        "sha256": "f0f123fa53f33598a67d0107a0eca899552d0a9cd756d60f76f276d54f7ed56c",
+        "remote_match": true
+      },
+      {
+        "path": "n1/research/cliff40_20261126/15/b08_linked_native_20261129/README.md",
+        "bytes": 8228,
+        "git_blob_sha": "ba29a8e1d17af01fcaeb923f0ab1e38cc372dc9a",
+        "sha256": "11530a47bbd02b2743492d246ce76a34b6d0fccd166489d4399a600e47cc3713",
+        "remote_match": true
+      },
+      {
+        "path": "n1/research/cliff40_20261126/15/b08_linked_native_20261129/orientation/complementary_orientation_current_completion.md",
+        "bytes": 13525,
+        "git_blob_sha": "b7d560ff5adbef2c623ef4f9dcebe1db230d34cd",
+        "sha256": "d6df0edb0a393a0b03ca0e6e09261007e9ea40bcaa2e9ba33a59cd727f8b398e",
+        "remote_match": true
+      },
+      {
+        "path": "n1/research/cliff40_20261126/15/b08_linked_native_20261129/comparison/full_source_bond_comparison_obstruction.md",
+        "bytes": 10047,
+        "git_blob_sha": "6a8d364a79388ca51f01d339d4b00b2172ac8f35",
+        "sha256": "225fa1575b42235d77b8147c82d55f75fa8d648edeb644bd1072142df4116341",
+        "remote_match": true
+      },
+      {
+        "path": "n1/research/cliff40_20261126/15/b08_linked_native_20261129/reviews/distinct_acceptance_review.md",
+        "bytes": 10357,
+        "git_blob_sha": "eb47998ea82e566a1ac9f2d2033fdb0d70328679",
+        "sha256": "c42193e6cf04f3cb8cd0c46b9773b5690e067f28a894c679447aa5a591f84c7b",
+        "remote_match": true
+      },
+      {
+        "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/exact_kinetic_placement.md",
+        "bytes": 13002,
+        "git_blob_sha": "e28de0d620e754a6f6b657abe6eea04a14abf6ca",
+        "sha256": "e9f8d1749b1fddeccd31f37e01eeb3f70a2318e54cdce45e8b77e759cabed920",
+        "remote_match": true
+      },
+      {
+        "path": "n1/research/cliff40_20261126/15/b08_multibond_linked_20261129/README.md",
+        "bytes": 10388,
+        "git_blob_sha": "3ed64b507433a5b41cf3f48c79b40170d49d677d",
+        "sha256": "c722280d3cb67724bd3b690a77d7f4ebd86836abe3921d7dc409f8a062349d84",
+        "remote_match": true
+      },
+      {
+        "path": "n1/research/cliff40_20261126/15/b08_multibond_linked_20261129/transfer/whole_linked_two_step_transfer.md",
+        "bytes": 20650,
+        "git_blob_sha": "58277cbcc45497ba9da96fcc811196b3e8b33a4a",
+        "sha256": "10199f4a0fc82ad3c8a76a0b85f1f689a685e1a1a332429e2c702503a168860b",
+        "remote_match": true
+      },
+      {
+        "path": "n1/research/cliff40_20261126/15/b08_multibond_linked_20261129/ward/full_slice_plaquette_circulation.md",
+        "bytes": 17995,
+        "git_blob_sha": "3f772197c5ff10a5c0d8fc7dfb2778d41eddd5f4",
+        "sha256": "5fd0410838a245e75dcf9db61272d3c6bca72fd114766a596b0b8247711ae5ce",
+        "remote_match": true
+      },
+      {
+        "path": "n1/research/cliff40_20261126/15/b08_multibond_linked_20261129/reviews/distinct_acceptance_review.md",
+        "bytes": 11903,
+        "git_blob_sha": "7d7f2424d145f7975d9fd9e20e8e50e7ed78556d",
+        "sha256": "c7b6b86215e4a2344cce472e639dea8e08ab0948174cce576507aa880cd85b39",
+        "remote_match": true
+      },
+      {
+        "path": "n1/research/cliff40_20261126/15/b08_combined_current_20261129/README.md",
+        "bytes": 10881,
+        "git_blob_sha": "b60edfc4283813609e7b70d57b6b0bbf02af523f",
+        "sha256": "f05a8110c5dbd83f8c0f2b73e84c4d8f01e536e4a59f4d88c866a6e94e479692",
+        "remote_match": true
+      },
+      {
+        "path": "n1/research/cliff40_20261126/15/b08_combined_current_20261129/physical/complete_physical_charge_blocks.md",
+        "bytes": 18276,
+        "git_blob_sha": "7cef57324e5db7baed34d19ba3339016112a4b84",
+        "sha256": "7b6a3a41cb42e6c3fcb42bc0b22570ba78a08896d184ef21043edf2cf17b5144",
+        "remote_match": true
+      },
+      {
+        "path": "n1/research/cliff40_20261126/15/b08_combined_current_20261129/transfer/combined_source_contacts.md",
+        "bytes": 14068,
+        "git_blob_sha": "235a75a35f602431f8cc2cc67f6ce9c50c97b65a",
+        "sha256": "5f1ccee08a1e0986735dce5af9be80f7e9bf945e4737641651761e51a3c41c4c",
+        "remote_match": true
+      },
+      {
+        "path": "n1/research/cliff40_20261126/15/b08_combined_current_20261129/reviews/distinct_acceptance_review.md",
+        "bytes": 12538,
+        "git_blob_sha": "f3de8c98f2a6b84b4f26f84f1f16a5bb0ee49715",
+        "sha256": "f948230ae64778f0f2753c32eb58d1cb085729654ed8b8a746bdaec0d449808d",
+        "remote_match": true
+      },
+      {
+        "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/anchor/complete_electric_commutator_anchor.md",
+        "bytes": 25170,
+        "git_blob_sha": "5b013f1017b0f2960e0758a0222da8b881785814",
+        "sha256": "be3e8cf6eb276bfb83ce9e00784e1b99f8d5030a6ecb610ab84842a36445f1a4",
+        "remote_match": true
+      }
+    ]
+  },
+  "unchanged_acceptance": {
+    "map_version": "1.5.0",
+    "reviewed_score": "1011/25 = 40.44",
+    "requested_target": "809/20 = 40.45",
+    "target_difference": "1/100",
+    "difference_is_new_credit_leaf": false,
+    "open_leaves": [
+      {
+        "id": "B08.3.3",
+        "weight": "1/25",
+        "requirement": "Actual negative-side complete physical tuning signal on the common required family, or a complete original B08.3 alternative proof."
+      },
+      {
+        "id": "B08.3.4",
+        "weight": "1/25",
+        "requirement": "Actual positive-side complete physical tuning signal on the same required family, or a complete original B08.3 alternative proof."
+      },
+      {
+        "id": "B08.3.5",
+        "weight": "2/25",
+        "requirement": "Actual admissible tuning or controlled residuals and all remaining original physical existence quantifiers."
+      }
+    ],
+    "already_credited": [
+      "B08.3.1",
+      "B08.3.2",
+      "B08.3.6"
+    ],
+    "controlled_residual_alternative_preserved": true,
+    "added_slope_gap_uniqueness_or_exact_root_conditions": false,
+    "ledger_or_criteria_edited": false
+  },
+  "scientific_scope": {
+    "original_cut": "t=N/3; 3 divides N; N>=36",
+    "mass_domain": "|m|<=1/2592",
+    "coupling": "beta_N=4 log N; one fixed K0=1",
+    "retain": [
+      "both thermal arcs",
+      "both bond orientations",
+      "both original Majorana source orders",
+      "complete canonical density and Pfaffian/source terms",
+      "four-gluino terms",
+      "magnetic complement and electric/magnetic interference",
+      "intermediate spin-3/2 until justified final physical gauge output",
+      "all 6 N^3 canonical modes and all Fock occupations analytically"
+    ],
+    "no_signed_probability_assumption": true,
+    "no_physical_bound_from_local_fixture": true,
+    "finite_rejection_must_select_and_pursue_next_estimate": true,
+    "full_interacting_N36_integral_executed": false
+  },
+  "status": "Input and original-scope audit completed. New scientific files have not yet been accepted; their final review is separate."
+}

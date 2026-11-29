@@ -1,0 +1,46 @@
+{
+  "discussion_append_sha256": "67f760c2efca1b297c4ec4d3e2dec485d9cb0c6bd9d07276fc70a9c2ab5c462b",
+  "discussion_original_prefix_bytes": 413991,
+  "discussion_original_prefix_git_blob": "b6a3654ccc773224b51e0a3f61de59e265a99223",
+  "exact_check_groups": 5,
+  "input_commit": "0526b68bcbda5f14e04fa2bf17830ec7f1f7c818",
+  "input_tree": "719fcfb630dc29118ee95f2e5df4770c7e7a2876",
+  "outside_packet_sha256": {
+    ".github/workflows/b08-joint-density-20261129.yml": "86364e22b6f9bad684620d922169b322cc58a64ff21fc6538cafca7f1f51ee80"
+  },
+  "packet_sha256": {
+    "README.md": "39c6a628bda52db5c2b6bc1262c5deab54e93c5544c423867558f0811f349d35",
+    "comparison/transported_linked_coefficient.md": "3125de57e791f7e1995f98be865246ed2abea44395b235b2082ea8e742c09820",
+    "comparison/transported_linked_coefficient_checks.json": "22d9c3e17c97be96febac61bc3ba60ebd35b2899b76e00af92077e4edc597ec4",
+    "comparison/verify_transported_linked_coefficient.py": "26e0c2493888001ace38e7031f50479db3b2740b3f04bb4700ba200909291a25",
+    "reviews/comparison_component_review.json": "96e211e14c9ad4eddb814b07a0ec85a3dc421ccad30c046baa79ee9f9eb75634",
+    "reviews/distinct_acceptance_review.json": "9ca9c41654c5dd218003ece93b529c98acb42ba25eafd2778b0cb1e1aea9c567",
+    "reviews/distinct_acceptance_review.md": "c68312b4f0f219d0dc51133504d36dbf53bb38fe2113ec501c1e82bc25421334",
+    "reviews/input_acceptance_receipt.json": "c55a7db707475e7a655fb4e5aae1560fe54fda668f359e810bd698e89fb6f5ff",
+    "reviews/original_acceptance_scope.md": "b3e8da9e3eaece8999d1a29868eb2319e3ca29dbaec63096c2ed0ba55316c422",
+    "reviews/ward_component_review.json": "1660ac0fc2820efdec5d37f0310597ad6955eaa998316f958cc7290cdad7527c",
+    "source_registry.json": "e26103c976e94596c12837a35660bd8da4821de13481c873dcd3f05a3fd3bca5",
+    "task_record.json": "5db8d5e551d91dabf171352d1cdb5ad5535df256c1011e80ae1f86427041ca9b",
+    "verification_receipt.json": "dbd96ed657da36c50eb33804fb1a6631013b359d27776cdcfe979973a0e9976f",
+    "verify_packet.py": "91ded20bc0c9864a60c8b86ac2d9497a9e9dfb225864121a66d5797f7e237f45",
+    "ward/joint_density_contact_ward.md": "94ad6da7f1ca0ed4fb654f978c5fa43190e0c05cc766e1b13736f8775bc27fde",
+    "ward/joint_density_contact_ward_checks.json": "4074f7659baeb95d4b9e4b32fa05e71cf474b4b3b038c1aa561cc649e5db386d",
+    "ward/verify_joint_density_contact_ward.py": "7f7f80a26a3c35efb3227b2f0d31471ff00b827de2a42cb85bff18b9e0795e75"
+  },
+  "score_increment": "0",
+  "scored_leaf": null,
+  "scripts": [
+    {
+      "exact_check_groups": 2,
+      "receipt": "ward/joint_density_contact_ward_checks.json",
+      "receipt_count_key": "exact_check_groups",
+      "script": "ward/verify_joint_density_contact_ward.py"
+    },
+    {
+      "exact_check_groups": 3,
+      "receipt": "comparison/transported_linked_coefficient_checks.json",
+      "receipt_count_key": "exact_check_groups",
+      "script": "comparison/verify_transported_linked_coefficient.py"
+    }
+  ]
+}

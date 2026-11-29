@@ -1,0 +1,264 @@
+{
+  "schema_version": 1,
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/joint_density_acceptance",
+  "human_operator": "Li Botao",
+  "date": "2026-11-29",
+  "timezone": "UTC",
+  "review_type": "Separately tasked NONAUTHOR internal AI scientific and original-criterion review",
+  "external_human_refereeing": false,
+  "formal_proof_certification": false,
+  "input_pr": 217,
+  "input_commit": "0526b68bcbda5f14e04fa2bf17830ec7f1f7c818",
+  "input_tree": "719fcfb630dc29118ee95f2e5df4770c7e7a2876",
+  "input_tree_entries": 4222,
+  "input_non_tree_entries": 3657,
+  "input_tree_truncated": false,
+  "input_branch": "work/149-combined-linked-20261129",
+  "intended_output_branch": "work/149-joint-density-20261129",
+  "protected_parallel_pr": 218,
+  "protected_parallel_head": "c8b274878f901690f7f3a9e6861bcdaba3c1fdf3",
+  "imports_protected_mass_results": false,
+  "final_live_pr_metadata": [
+    {
+      "number": 217,
+      "state": "open",
+      "head": "0526b68bcbda5f14e04fa2bf17830ec7f1f7c818",
+      "branch": "work/149-combined-linked-20261129",
+      "base": "work/149-multibond-linked-20261129",
+      "merged": false
+    },
+    {
+      "number": 218,
+      "state": "open",
+      "head": "c8b274878f901690f7f3a9e6861bcdaba3c1fdf3",
+      "branch": "work/149-joint-response-20261129",
+      "base": "work/149-blocked-mass-20261129",
+      "merged": false
+    }
+  ],
+  "decision": "Accept exact joint density-contact Ward identities, full signed-integral coefficient reductions and scoped transport calculations. The requested integrated whole-mark relative estimate remains open; no original scored leaf is completed.",
+  "reviewed_scientific_files": [
+    {
+      "path": "README.md",
+      "bytes": 16150,
+      "sha256": "39c6a628bda52db5c2b6bc1262c5deab54e93c5544c423867558f0811f349d35"
+    },
+    {
+      "path": "ward/joint_density_contact_ward.md",
+      "bytes": 18934,
+      "sha256": "94ad6da7f1ca0ed4fb654f978c5fa43190e0c05cc766e1b13736f8775bc27fde"
+    },
+    {
+      "path": "ward/verify_joint_density_contact_ward.py",
+      "bytes": 14001,
+      "sha256": "7f7f80a26a3c35efb3227b2f0d31471ff00b827de2a42cb85bff18b9e0795e75"
+    },
+    {
+      "path": "ward/joint_density_contact_ward_checks.json",
+      "bytes": 2127,
+      "sha256": "4074f7659baeb95d4b9e4b32fa05e71cf474b4b3b038c1aa561cc649e5db386d"
+    },
+    {
+      "path": "comparison/transported_linked_coefficient.md",
+      "bytes": 17518,
+      "sha256": "3125de57e791f7e1995f98be865246ed2abea44395b235b2082ea8e742c09820"
+    },
+    {
+      "path": "comparison/verify_transported_linked_coefficient.py",
+      "bytes": 17299,
+      "sha256": "26e0c2493888001ace38e7031f50479db3b2740b3f04bb4700ba200909291a25"
+    },
+    {
+      "path": "comparison/transported_linked_coefficient_checks.json",
+      "bytes": 1847,
+      "sha256": "22d9c3e17c97be96febac61bc3ba60ebd35b2899b76e00af92077e4edc597ec4"
+    }
+  ],
+  "frozen_scientific_file_count": 7,
+  "excluded_from_scientific_freeze": [
+    "task_record.json",
+    "source_registry.json",
+    "verify_packet.py",
+    "verification_manifest.json",
+    "verification_receipt.json",
+    "workflow",
+    "publication_metadata",
+    "reviews"
+  ],
+  "immutable_sources_verified": 31,
+  "immutable_input_tree_independently_retrieved": true,
+  "immutable_tree_truncated": false,
+  "protected_acceptance_files_verified": 6,
+  "immutable_source_bytes_rechecked_at_final_review": true,
+  "input_scope_receipt": "reviews/input_acceptance_receipt.json",
+  "original_scope_review": "reviews/original_acceptance_scope.md",
+  "accepted_scientific_scope": [
+    "Both complete ordinary density commutators satisfy the inverse-free Gaussian source equations on the original full canonical space.",
+    "The original coherent Clifford frame assembles both Majorana orders into the complete spatial Wilson source, with its verified sign.",
+    "The separated full Berezin Ward equation replaces the density contacts by a covariant temporal source difference in the original sewn pairing, retaining holonomy, source positions and both conjugate placements.",
+    "The complementary boundary rows reconstruct the original linked lambda source exactly; this is not a whole-mark cancellation.",
+    "The actual linked coefficient admits the exact covariant spatial transpose into its Wilson stencil, minus divergence and plus curl; ordered Clifford matrices and gamma_0 remain.",
+    "All four original clover leaves and both slabs retain their ordered edge increments. The exact static non-Abelian fixture rejects only a pointwise joint-source zero.",
+    "Following that rejection, the actual endpoint-dependent source is transported kernelwise toward the original cut, retaining both signed source-bearing commutator errors and the original complete current denominator.",
+    "The literal full-current temporal product rule retains both neighboring-source products and the enlarged electric-clover support. Its spectral second-difference identity retains the full electric-plus-magnetic matrix element; no identification with the native Ward insertion or smallness is inferred."
+  ],
+  "not_proved": [
+    "cancellation of the surviving whole linked remainder after all physical gauge integrations",
+    "signed current-relative smallness of that entire remainder at beta_N=4 log N",
+    "control of the literal complete-current spectral difference multiplier sufficient for the requested native estimate",
+    "either complete original physical numerator sign on the required common family",
+    "actual admissible masses or the complete original controlled-residual construction",
+    "any new original scored leaf"
+  ],
+  "first_missing_estimate": "A signed bound for the combined Wilson/divergence/curl coefficient sources, complete magnetic complement, retained boundary source, and the two ordered source-bearing cut-transport errors, after every original gauge integration at beta_N=4 log N, relative to the actual full electric-plus-magnetic N^3 Z_N c_2(t) at t=N/3. Temporal substitution additionally retains the first difference and the exact curvature/source-product mismatches.",
+  "finite_rejection_used_to_select_next_estimate": true,
+  "next_estimate_pursued": "Actual covariant coefficient transpose, complete clover transport, endpoint-dependent cut transport to the same current, and a separately identified literal-current temporal comparison.",
+  "finite_rejection_used_as_asymptotic_result": false,
+  "uncontracted_finite_error_used_as_nonzero_physical_expectation": false,
+  "source_matching_repeated": false,
+  "selected_bond_integration_repeated": false,
+  "scalar_subtraction_recounted_as_new": false,
+  "positive_signed_functional_assumed": false,
+  "coupling_average_used_as_pointwise_bound": false,
+  "local_result_used_as_physical_bound": false,
+  "both_arcs_orientations_and_source_orders_retained": true,
+  "electric_magnetic_interference_retained": true,
+  "complete_density_pfaffian_and_four_gluino_terms_retained": true,
+  "intermediate_spin_three_halves_retained_until_valid_final_output": true,
+  "independent_replays": [
+    {
+      "schema_version": 1,
+      "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/joint_density_acceptance",
+      "role": "NONAUTHOR internal AI component review",
+      "scope": "Independent Ward component replay and analytic review",
+      "exact_check_groups": 2,
+      "matched_author_receipt_byte_for_byte": true,
+      "receipt_writes_intercepted": 1,
+      "author_files_written": 0,
+      "sha256": {
+        "/workspace/scratch/33fef9e4b78e/repo/n1/research/cliff40_20261126/15/b08_joint_density_20261129/ward/joint_density_contact_ward.md": "94ad6da7f1ca0ed4fb654f978c5fa43190e0c05cc766e1b13736f8775bc27fde",
+        "/workspace/scratch/33fef9e4b78e/repo/n1/research/cliff40_20261126/15/b08_joint_density_20261129/ward/verify_joint_density_contact_ward.py": "7f7f80a26a3c35efb3227b2f0d31471ff00b827de2a42cb85bff18b9e0795e75",
+        "/workspace/scratch/33fef9e4b78e/repo/n1/research/cliff40_20261126/15/b08_joint_density_20261129/ward/joint_density_contact_ward_checks.json": "4074f7659baeb95d4b9e4b32fa05e71cf474b4b3b038c1aa561cc649e5db386d"
+      },
+      "stdout": "{\"exact_check_groups\": 2, \"passed\": true, \"current_relative_estimate_proved\": false}\n",
+      "python": "3.12.14",
+      "sympy": "1.14.0",
+      "analytic_scope_accepted": [
+        "Inverse-free density commutator identities for both ordered canonical rows.",
+        "Complete original coherent-frame Clifford assembly into the spatial Wilson source.",
+        "Covariant temporal-frame identification of the linked coefficient and separated complete Berezin equation.",
+        "Neighboring gluinos remain at their actual boundary slices; no middle-density or complete-current shift substitution.",
+        "Boundary-row plus contact recombination returns the original linked source exactly."
+      ],
+      "required_clarifications_resolved": [
+        "Outer link differences given explicit common temporal frame with integrated holonomy.",
+        "Sewn Berezin boundary source placement distinguished from a central F_m^can source insertion.",
+        "Exact boundary/contact recombination included to preclude a Ward-only whole-mark cancellation."
+      ],
+      "physical_signed_smallness_bound_proved": false,
+      "primary_groups_added_by_replay": 0,
+      "full_interacting_N36_integral_executed": false
+    },
+    {
+      "schema_version": 1,
+      "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/joint_density_acceptance",
+      "role": "NONAUTHOR internal AI component review",
+      "scope": "Independent final optimized comparison checker replay and analytic review",
+      "exact_check_groups": 3,
+      "matched_author_receipt_byte_for_byte": true,
+      "receipt_writes_intercepted": 1,
+      "author_files_written": 0,
+      "author_receipt_present_before_replay": false,
+      "author_receipt_comparison_pending": false,
+      "final_cached_checker_executed": true,
+      "unchanged_216_full_block_comparisons": true,
+      "sha256": {
+        "/workspace/scratch/33fef9e4b78e/repo/n1/research/cliff40_20261126/15/b08_joint_density_20261129/comparison/transported_linked_coefficient.md": "3125de57e791f7e1995f98be865246ed2abea44395b235b2082ea8e742c09820",
+        "/workspace/scratch/33fef9e4b78e/repo/n1/research/cliff40_20261126/15/b08_joint_density_20261129/comparison/verify_transported_linked_coefficient.py": "26e0c2493888001ace38e7031f50479db3b2740b3f04bb4700ba200909291a25",
+        "/workspace/scratch/33fef9e4b78e/repo/n1/research/cliff40_20261126/15/b08_joint_density_20261129/comparison/transported_linked_coefficient_checks.json": "22d9c3e17c97be96febac61bc3ba60ebd35b2899b76e00af92077e4edc597ec4"
+      },
+      "stdout": "Complete covariant linked coefficient: passed\nOrdered clover transport and local rejection: passed\nEndpoint-dependent complete source cut transport: passed\n{\n  \"checks\": {\n    \"complete_covariant_linked_coefficient\": {\n      \"adjoint_variables\": 24,\n      \"both_link_orientations\": true,\n      \"gamma0_omission_rejected\": true,\n      \"mass\": \"symbolic, exact affine identity\",\n      \"periodic_sites\": 8,\n      \"source_coefficients_compared\": 384,\n      \"spinor_outputs\": 4,\n      \"status\": \"passed\",\n      \"untransported_coefficient_rejected\": true\n    },\n    \"endpoint_dependent_complete_source_cut_transport\": {\n      \"all_fermion_occupations\": 64,\n      \"both_boundary_parameters_nontrivial\": true,\n      \"both_endpoint_transport_orientations\": true,\n      \"both_linked_orientations\": true,\n      \"complete_color_Fock_block_comparisons\": 216,\n      \"configuration_states\": 3,\n      \"full_Majorana_source_rows\": 12,\n      \"left_source_error_nonzero\": true,\n      \"paired_density\": true,\n      \"right_source_error_nonzero\": true,\n      \"scope\": \"full finite algebra audit; not a truncation of the physical integral\",\n      \"status\": \"passed\",\n      \"sum_of_source_errors_nonzero\": true\n    },\n    \"ordered_clover_transport_and_local_rejection\": {\n      \"all_four_clover_leaves_and_inverse_paths\": true,\n      \"inverse_edge_identity\": true,\n      \"noncommuting_order_change_rejected\": true,\n      \"ordered_face_transports\": 384,\n      \"scope\": \"pointwise source rejection; no conclusion about physical integration or large N\",\n      \"slabs\": 2,\n      \"static_full_clover_F12\": \"576/625 T_3\",\n      \"static_linked_coefficient\": \"0\",\n      \"status\": \"passed\"\n    }\n  },\n  \"exact_check_groups\": 3,\n  \"input_commit\": \"0526b68bcbda5f14e04fa2bf17830ec7f1f7c818\",\n  \"input_tree\": \"719fcfb630dc29118ee95f2e5df4770c7e7a2876\",\n  \"physical_integral_executed\": false,\n  \"python\": \"3.12.14\",\n  \"score_and_acceptance_criteria_changed\": false,\n  \"signed_current_relative_estimate_proved\": false,\n  \"sympy\": \"1.14.0\"\n}\n",
+      "python": "3.12.14",
+      "sympy": "1.14.0",
+      "elapsed_seconds": 368.910659328998,
+      "analytic_scope_accepted": [
+        "Full covariant spatial transpose preserves original linked coefficient, both bond orientations and source at x.",
+        "Wilson, minus-divergence and plus-curl decomposition retains the full ordered Clifford product including gamma_0.",
+        "All four original clover leaves and both spatial slabs retain every ordered edge increment.",
+        "Static exact SU(2) fixture rejects only a pointwise joint-source zero.",
+        "Following that rejection, the actual endpoint-dependent source is transported kernelwise to the original cut with both ordered source-bearing errors retained."
+      ],
+      "not_established": [
+        "Nonzero final color/Clifford-contracted physical pairing from an uncontracted block error.",
+        "Signed smallness of the full linked mark relative to the actual complete separated current.",
+        "Any physical numerator sign, admissible mass or original scored leaf."
+      ],
+      "primary_groups_added_by_replay": 0,
+      "full_interacting_N36_integral_executed": false
+    }
+  ],
+  "primary_exact_check_groups": 5,
+  "replay_additional_check_groups": 0,
+  "supplemental_reviewer_checks": [
+    {
+      "description": "Reviewer independently constructed a two-mode full-Fock positive Gaussian density with non-diagonal B=[[3,1],[1,2]] and complex antisymmetric A=[[0,1+2i],[-1-2i,0]]. Both inverse-free density-commutator equations hold for every mode; all four contacts are nonzero. All four Fock occupations retained.",
+      "result": "passed",
+      "primary_scientific_groups_added": 0,
+      "physical_lattice_estimate": false
+    },
+    {
+      "description": "Independent exact recomputation of all four static SU(2) clover leaves gives F_12=-288 i sigma_3/625=(576/625)T_3; no physical expectation was evaluated.",
+      "result": "passed",
+      "primary_scientific_groups_added": 0,
+      "physical_lattice_estimate": false
+    }
+  ],
+  "author_files_written_by_reviewer": 0,
+  "protected_files_written_by_reviewer": 0,
+  "remote_mutations_by_reviewer": 0,
+  "runtime": {
+    "python": "3.12.14",
+    "sympy": "1.14.0",
+    "final_comparison_replay_elapsed_seconds": 368.910659328998
+  },
+  "comparison_implementation_provenance": {
+    "author_initial_execution": "Uncached implementation; complete author receipt saved.",
+    "independent_execution": "Final cached implementation, proof and checker hashes frozen before replay. Author receipt did not yet exist at replay start; captured output was compared byte-for-byte after the author run completed.",
+    "changes": "Cache identical complete 64-state products across endpoint orientations; retain every one of the 216 full block comparisons and the same result dictionary.",
+    "receipt_matched_byte_for_byte": true
+  },
+  "review_clarifications_resolved": [
+    "Outer link differences explicitly share the center temporal frame and retain integrated holonomy.",
+    "Neighboring gluinos remain at their actual boundary slices; they are not remapped into a central density.",
+    "The complete boundary/contact recombination is displayed and is not counted as cancellation.",
+    "Covariant coefficient transport leaves lambda at its original source site and preserves all spatial relabelings.",
+    "The cut identity is kernelwise for O(U,W,V), with both external configurations retained; the finite audit is genuinely endpoint-dependent.",
+    "Nonzero finite transport errors are explicitly uncontracted color/Fock blocks, not nonzero final physical pairings.",
+    "The Ward temporal shift retains its first-difference term; the literal complete-current second difference is a separate attempted comparison.",
+    "An undisplayed double-commutator paragraph was removed; logarithmic-moment language is limited to the unproved estimate, not an impossibility theorem."
+  ],
+  "full_interacting_N36_integral_executed": false,
+  "proof_kernel_verification_executed": false,
+  "hosted_execution_claimed_by_this_review": false,
+  "scoring": {
+    "map_version": "1.5.0",
+    "before": "1011/25",
+    "after": "1011/25",
+    "new_credit": "0",
+    "target": "809/20",
+    "target_gap": "1/100",
+    "target_gap_is_new_leaf": false,
+    "selected_leaf": null,
+    "open_leaf_weights": {
+      "B08.3.3": "1/25",
+      "B08.3.4": "1/25",
+      "B08.3.5": "2/25"
+    },
+    "ledger_changed": false,
+    "criteria_changed": false,
+    "weights_changed": false,
+    "assessments_changed": false,
+    "complete_original_residual_alternative_retained": true,
+    "added_slope_gap_uniqueness_exact_root_or_stronger_rate_conditions": false
+  }
+}

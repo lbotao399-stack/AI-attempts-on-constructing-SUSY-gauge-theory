@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/joint_density_acceptance",
+  "role": "NONAUTHOR internal AI component review",
+  "scope": "Independent Ward component replay and analytic review",
+  "exact_check_groups": 2,
+  "matched_author_receipt_byte_for_byte": true,
+  "receipt_writes_intercepted": 1,
+  "author_files_written": 0,
+  "sha256": {
+    "/workspace/scratch/33fef9e4b78e/repo/n1/research/cliff40_20261126/15/b08_joint_density_20261129/ward/joint_density_contact_ward.md": "94ad6da7f1ca0ed4fb654f978c5fa43190e0c05cc766e1b13736f8775bc27fde",
+    "/workspace/scratch/33fef9e4b78e/repo/n1/research/cliff40_20261126/15/b08_joint_density_20261129/ward/verify_joint_density_contact_ward.py": "7f7f80a26a3c35efb3227b2f0d31471ff00b827de2a42cb85bff18b9e0795e75",
+    "/workspace/scratch/33fef9e4b78e/repo/n1/research/cliff40_20261126/15/b08_joint_density_20261129/ward/joint_density_contact_ward_checks.json": "4074f7659baeb95d4b9e4b32fa05e71cf474b4b3b038c1aa561cc649e5db386d"
+  },
+  "stdout": "{\"exact_check_groups\": 2, \"passed\": true, \"current_relative_estimate_proved\": false}\n",
+  "python": "3.12.14",
+  "sympy": "1.14.0",
+  "analytic_scope_accepted": [
+    "Inverse-free density commutator identities for both ordered canonical rows.",
+    "Complete original coherent-frame Clifford assembly into the spatial Wilson source.",
+    "Covariant temporal-frame identification of the linked coefficient and separated complete Berezin equation.",
+    "Neighboring gluinos remain at their actual boundary slices; no middle-density or complete-current shift substitution.",
+    "Boundary-row plus contact recombination returns the original linked source exactly."
+  ],
+  "required_clarifications_resolved": [
+    "Outer link differences given explicit common temporal frame with integrated holonomy.",
+    "Sewn Berezin boundary source placement distinguished from a central F_m^can source insertion.",
+    "Exact boundary/contact recombination included to preclude a Ward-only whole-mark cancellation."
+  ],
+  "physical_signed_smallness_bound_proved": false,
+  "primary_groups_added_by_replay": 0,
+  "full_interacting_N36_integral_executed": false
+}

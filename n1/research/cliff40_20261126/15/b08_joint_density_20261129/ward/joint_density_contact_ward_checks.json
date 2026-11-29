@@ -1,0 +1,71 @@
+{
+  "python": "3.12.14",
+  "sympy": "1.14.0",
+  "passed": true,
+  "exact_check_groups": 2,
+  "groups": [
+    {
+      "name": "joint_inverse_free_gaussian_density_ward",
+      "passed": true,
+      "details": {
+        "canonical_modes": 6,
+        "occupations_retained": 64,
+        "masses": [
+          "-1/2592",
+          "1/2592"
+        ],
+        "original_B_and_pairing_A_matrix_forms": true,
+        "noncommuting_exact_SU2_adjoint_links": true,
+        "gaussian_source_rows_checked": 24,
+        "density_contact_rows_checked": 24,
+        "nonzero_density_contact_rows": 24,
+        "whole_spinor_and_boundary_recombination_checks": 4,
+        "omitted_pairing_detected": true,
+        "wrong_spatial_Dirac_sign_detected": true,
+        "physical_spinor_components_not_truncated": true,
+        "finite_fixture_is_not_original_lattice_integral": true
+      }
+    },
+    {
+      "name": "original_thermal_seam_and_separated_density_ward",
+      "passed": true,
+      "details": {
+        "periods": [
+          36,
+          39
+        ],
+        "source_slices": [
+          [
+            12,
+            24
+          ],
+          [
+            13,
+            26
+          ]
+        ],
+        "canonical_modes": 6,
+        "occupations_retained": 64,
+        "masses": [
+          "-1/2592",
+          "1/2592"
+        ],
+        "exact_Fock_to_coherent_order_comparisons": 96,
+        "separated_Ward_and_actual_temporal_neighbor_checks": 192,
+        "antiperiodic_seam_checks": 4,
+        "coincident_contact_checks": 8,
+        "both_Majorana_coherent_orders": true,
+        "both_original_source_placements": true,
+        "wrong_source_sign_detected": true,
+        "wrong_temporal_seam_detected": true,
+        "finite_fixture_spatial_links": "one site, flat spatial links",
+        "gauge_integral_or_interacting_current_estimate": false,
+        "no_shift_of_linked_coefficient_or_exterior_arc": true
+      }
+    }
+  ],
+  "original_interacting_integral_executed": false,
+  "whole_linked_remainder_bound_proved": false,
+  "current_relative_estimate_proved": false,
+  "score_or_criteria_changed": false
+}
