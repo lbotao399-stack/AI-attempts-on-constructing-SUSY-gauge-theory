@@ -1,0 +1,1 @@
+axis series exact (degree 16); shared-exterior two-copy exact=true; degree 8 tail <1e-5 (9.31e-07)
