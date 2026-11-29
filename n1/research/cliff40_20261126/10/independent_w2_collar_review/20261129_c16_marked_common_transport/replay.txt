@@ -1,0 +1,2 @@
+Command: python3 -I -B packet/verify.py
+8080 exact bounded-point checks; 240 normalization cancellation checks
