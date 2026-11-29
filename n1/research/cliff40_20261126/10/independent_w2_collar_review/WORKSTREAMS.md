@@ -1248,3 +1248,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [E07 native first and second Gauss heat shells](20261129_e07_native_gauss_heat_shells/README.md): tightens cutoff allowance without double-counting rungs; true denominator and G2 remain open.
 
 - [C16 first-order Haar and clipping boundaries](20261129_c16_principal_haar_boundary/README.md): no principal flux or matched clipping flux, but rough-decorated tag jumps remain.
+
+- [B08 two consecutive observed bonds and shared frame](20261129_b08_two_link_shared_frame/README.md): exact equal-offset fallback stratum, no factorization of the native Ward sign.

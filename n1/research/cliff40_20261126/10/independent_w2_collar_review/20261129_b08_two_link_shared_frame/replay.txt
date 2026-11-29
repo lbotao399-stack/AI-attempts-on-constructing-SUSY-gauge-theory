@@ -1,0 +1,3 @@
+Command: python3 -I -B packet/verify.py
+fallback equal-offset mass conditional on both fallback: 2825761/3486784401
+exact shared vs independent adjoint products: (Fraction(1, 1), Fraction(1, 1), Fraction(1, 1)) (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1))
