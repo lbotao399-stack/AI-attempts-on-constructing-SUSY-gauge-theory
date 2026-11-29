@@ -29,6 +29,7 @@ def replay(four_path, full_path, end=None):
     end = common - common % 2 if end is None else end
     if end <= 0 or end > common or end % 2:
         raise ValueError("Choose a positive even common window for the four matched starts")
+    paired_paths = []
     for seed in four:
         if four[seed][0]["wilson_price"] != full[seed][0]["wilson_price"]:
             raise ValueError("The initial gauge actions differ")
@@ -36,6 +37,27 @@ def replay(four_path, full_path, end=None):
         t_left, t_right = sum(map(abs, left)), sum(map(abs, right))
         if max(abs(a/t_left - b/t_right) for a,b in zip(left,right,strict=True)) > Fraction(1,10**12):
             raise ValueError("The mass weights at the paired start differ after cancelling the envelope")
+        common_path = True
+        same_fields = []
+        different_decisions = []
+        for step in range(end+1):
+            left_row, right_row = four[seed][step], full[seed][step]
+            if left_row["proposal"] != right_row["proposal"]:
+                raise ValueError("The proposal-type streams differ for the same seed")
+            if left_row["accepted"] != right_row["accepted"]:
+                different_decisions.append(step)
+                common_path = False
+            elif left_row["proposal"] == "haar" and left_row["accepted"]:
+                # Independent Haar proposals use the common random stream.
+                common_path = True
+            if common_path:
+                if left_row["wilson_price"] != right_row["wilson_price"]:
+                    raise ValueError("Matched paths have different gauge actions")
+                same_fields.append(step)
+        first = different_decisions[0] if different_decisions else None
+        paired_paths.append(dict(seed=seed, last_common_prefix=end if first is None else first-1,
+                                 first_different_decision=first, different_decisions=different_decisions,
+                                 guaranteed_matching_rows=len(same_fields), compared_rows=end+1))
     groups = []
     for seed in (819000, 819002):
         masses = four[seed][0]["masses"]
@@ -54,7 +76,7 @@ def replay(four_path, full_path, end=None):
                                    negative_counts=counts, weighted_negative_fraction=list(map(str, shares)),
                                    least_common_absolute_error=str((max(shares)-min(shares))/2)))
     return dict(four_origin_sha256=four_digest, all_origin_sha256=full_digest,
-                common_step=end, series=["four_cold","four_hot","all_cold","all_hot"], groups=groups)
+                common_step=end, paired_paths=paired_paths, series=["four_cold","four_hot","all_cold","all_hot"], groups=groups)
 
 
 if __name__ == "__main__":
