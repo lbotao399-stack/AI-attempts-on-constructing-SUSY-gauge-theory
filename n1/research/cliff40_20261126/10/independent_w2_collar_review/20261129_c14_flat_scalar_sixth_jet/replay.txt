@@ -1,0 +1,2 @@
+Command: python3 -B -S packet/verify.py
+PASS exact W4 scalar degree six, UV sign obstruction and range-four lower repair
