@@ -1,0 +1,38 @@
+{
+  "task_id": "cliff40-15",
+  "issue": 149,
+  "route": "wilson_majorana",
+  "milestone": "B08.3",
+  "human_operator": "Li Botao (lbotao399-stack)",
+  "actual_ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "base_branch": "work/149-joint-haar-block-20261129",
+  "base_commit": "673c63e3422c158c5b1def06541a77e08d8e5579",
+  "base_tree": "d20727d58ed1eeb38ec66d001dd252f1268a8dfb",
+  "branch": "work/149-canonical-current-20261130",
+  "output_directory": "n1/research/cliff40_20261126/15/b08_canonical_current_20261130",
+  "imported_source_commit": "9b2b66c2bf155a6590552a8bd86e509806048b42",
+  "live_concurrent_pr207_observed": "fc3cbea07da5112a93ab9f8d312625fe4b1859ad",
+  "main_instructions_commit": "fbff43738c1be9307ca4ab90b6ad1d73aeedc163",
+  "scientific_authors": [
+    "/root/force_current_estimate",
+    "/root/forest_mass_route",
+    "/root"
+  ],
+  "nonauthor_internal_ai_reviewer": "/root/acceptance_audit",
+  "first_missing_estimate": "The surviving signed physical force/current remainder relative to the original complete current at beta_N=4 log N; then actual original numerator signs and admissible mass/determinant coexistence.",
+  "new_results": [
+    "Full Gaussian source coefficient locality with exact scalar connection",
+    "Complete differential CAR anticommutator including cubic contacts",
+    "Electric squared thermal columns bounded by C N^3 on forest interval",
+    "Complete c2 at N/3 upper negative-log rates4 on forest interval and15 on full signed mass cap",
+    "Original full force/current omitted-center error rate-3 above2N faces",
+    "Original two-history Ward product errors/c2^2 rate-5/2 above3N faces per history"
+  ],
+  "physical_integrals_evaluated": 0,
+  "lean_status": "No Lean proof added; two exact finite algebra groups checked by SymPy.",
+  "completion_credit": 0,
+  "reviewed_score": "1011/25 = 40.44",
+  "target_score": "40.50",
+  "target_reached": false,
+  "ledger_modified": false
+}

@@ -1,0 +1,42 @@
+{
+  "commit": "9b2b66c2bf155a6590552a8bd86e509806048b42",
+  "all_match": true,
+  "entries": [
+    {
+      "source_path": "n1/research/cliff40_20261126/15/b08_center_ward_20261128/forest_center_window.md",
+      "git_blob": "aa1df57c20a77392e347fbd4463f1329bb999533",
+      "sha256": "a4de0fa1b22f64e5a8090f925752fa8dbeee4c5f90246f6ce5f15088fc56f8e5",
+      "bytes": 10627
+    },
+    {
+      "source_path": "n1/research/cliff40_20261126/15/b08_center_ward_20261128/reviews/forest_current_columns.md",
+      "git_blob": "dc0ae191d663cf0789e1cd64fc29239c388e312b",
+      "sha256": "707f54b85ea2137ed3e95d1afa98ab73d74defefe39be49898fe18ff993c63ea",
+      "bytes": 17095
+    },
+    {
+      "source_path": "n1/research/cliff40_20261126/15/b08_center_ward_20261128/reviews/forest_current_columns_scope.md",
+      "git_blob": "df53300b4965a11c185db68c9c77493b75d0c1a1",
+      "sha256": "6e6d9c08e0f7e7768edcf1b29e6b733d2368953ca6bfd33edc1cba59c6628cd7",
+      "bytes": 13859
+    },
+    {
+      "source_path": "n1/research/cliff40_20261126/15/b08_center_ward_20261128/reviews/forest_magnetic_propagation.md",
+      "git_blob": "29f53ac14d456076e053e0629a90c16fc41ccebe",
+      "sha256": "34fa6d654646abbfcb8ae65730d330ae565dc458312f028d5de8b1158864c9d3",
+      "bytes": 9561
+    },
+    {
+      "source_path": "n1/research/cliff40_20261126/15/b08_center_ward_20261128/reviews/tilted_absolute_sources.md",
+      "git_blob": "5de50888be4e91db3624a0df2c10f63fb2cbfb43",
+      "sha256": "080b87fd0de3f2db7b44d1f857e9d2e105d1c7f5e61c2b0a6f17f7f79c7df3d4",
+      "bytes": 24197
+    },
+    {
+      "source_path": "n1/research/cliff40_20261126/15/b08_center_ward_20261128/sparse_center_current.md",
+      "git_blob": "1910e533dd381b24580a6d67cfbd685221c88a4d",
+      "sha256": "a694314987942429a43fc599616b7eabbeb88566788defc72ddd597f6a1af52e",
+      "bytes": 11630
+    }
+  ]
+}

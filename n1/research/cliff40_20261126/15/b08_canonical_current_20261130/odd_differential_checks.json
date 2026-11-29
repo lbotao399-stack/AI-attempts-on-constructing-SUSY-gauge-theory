@@ -1,0 +1,24 @@
+{
+  "completion_credit": 0,
+  "disjoint_odd_cubic_locality": {
+    "complete_anticommutator_adds": true,
+    "fock_states": 16,
+    "full_modes": 4,
+    "two_disjoint_cubic_terms": true
+  },
+  "full_first_order_identity": {
+    "exact_unit_quaternion_control_points": 4,
+    "fock_states": 4,
+    "full_spinor_outputs": 4,
+    "haar_generators": 3,
+    "omission_controls_detected": {
+      "first_derivatives": true,
+      "lie_brackets": true,
+      "second_derivatives": true
+    },
+    "principal_gram_pairs": 36
+  },
+  "physical_integrals_evaluated": 0,
+  "scientific_algebra_groups": 2,
+  "uniform_locality_hypotheses_verified_by_this_script": false
+}

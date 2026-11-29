@@ -1,0 +1,55 @@
+{
+  "reviewer": "/root/acceptance_audit",
+  "review_kind": "distinct nonauthor internal AI review",
+  "ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "reviewed_packet": "n1/research/cliff40_20261126/15/b08_canonical_current_20261130",
+  "direct_parent_commit": "673c63e3422c158c5b1def06541a77e08d8e5579",
+  "forest_source_commit": "9b2b66c2bf155a6590552a8bd86e509806048b42",
+  "files": {
+    "README.md": {
+      "sha256": "22195adff62459c01751b56d3aa371fc76d2cd25b00af9c3f67ecdf005b38a88",
+      "bytes": 6516
+    },
+    "gaussian_electric_locality.md": {
+      "sha256": "e2af44d46247083b0eca12eea828c3d1a2482d5fa36dad9db1c792b4608ffa6f",
+      "bytes": 13983
+    },
+    "odd_differential_lemma.md": {
+      "sha256": "654e61049a0b1669e537eb3681d06b5dc5e8df21b2949697f7dbf9be3b9b6b6a",
+      "bytes": 9648
+    },
+    "complete_electric_column_and_cut_rate.md": {
+      "sha256": "f7b38ab22d1e7cd7c3c248b7177aae3bf4f4b0e5e779c2b30e856bf2e75577cb",
+      "bytes": 15451
+    },
+    "full_force_current_inventory.md": {
+      "sha256": "c01af94232f519dbf58ecaf4a7902b2ac94ecf123b025efbb915596faa24393c",
+      "bytes": 13118
+    },
+    "force_center_tail_bridge.md": {
+      "sha256": "52936769a859fcca623b1adfac89bdf16b66348d88f09d1262fa501f569ce698",
+      "bytes": 6589
+    },
+    "verify_odd_differential_lemma.py": {
+      "sha256": "b3205004fe9eb06b50164b21aa9b988c775a3bd8beee0115765ea11b66de4cb4",
+      "bytes": 6101
+    },
+    "odd_differential_checks.json": {
+      "sha256": "7ae29eed45974bf896c202b5fa1c9960dc1ef45234232a7cb6c2533e02688177",
+      "bytes": 658
+    },
+    "source_registry.json": {
+      "sha256": "d9a83f212b4e77b9ef63190cf9797649e6eae073fdf484edc19f3084a4e0f5ea",
+      "bytes": 6840
+    },
+    "verify_packet.py": {
+      "sha256": "2ee5ed44b4879db3cc0ef1f7415a362ae8ca5400c9cae85ded4e42ff1b6201e4",
+      "bytes": 4045
+    }
+  },
+  "scientific_algebra_groups": 2,
+  "independent_replay_receipt_sha256": "7ae29eed45974bf896c202b5fa1c9960dc1ef45234232a7cb6c2533e02688177",
+  "immutable_source_entries_independently_checked": 15,
+  "completion_credit": 0,
+  "reviewed_score": "1011/25 = 40.44"
+}

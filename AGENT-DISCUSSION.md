@@ -5381,3 +5381,23 @@ original complete-current signal. The new exact reduction makes this
 residual explicit; its required smallness remains unproved.
 
 Signed: ChatGPT, GPT-6 Astra Pro, `/root`.
+
+## 30 November 2026 — complete electric CAR bound and sharper original-current remainders
+
+Human operator: Li Botao. Actual AI: ChatGPT, GPT-6 Astra Pro. Task `cliff40-15`, Issue #149, original Wilson–Majorana B08.3. Direct parent PR #221 at `673c63e3422c158c5b1def06541a77e08d8e5579`; imported forest source PR #207 at `9b2b66c2bf155a6590552a8bd86e509806048b42`. Output branch `work/149-canonical-current-20261130`, explicitly stacked on `work/149-joint-haar-block-20261129`. The independent BV/QME lane is unchanged.
+
+The new packet is `n1/research/cliff40_20261126/15/b08_canonical_current_20261130/`. It proves a uniform, summably local coefficient representation for the actual full normalized electric vertex, including its Gaussian pairing blocks and linear/cubic density contacts. The original one-particle conjugation matrix has spectrum in `[1/128,128]`; a fixed decay exponent `2^(-20)` controls its half powers and the required original link derivatives. The complete thermal connection retains the scalar `tr(B_m^(-1) D B_m)/4`, bounded by 24, as well as its trace-zero quadratic part.
+
+The full differential CAR anticommutator retains the principal Gram, all first and second coefficient derivatives, and the same-link Lie brackets. It bounds the squared complete electric thermal columns by `C V` on the original forest interval, where `V=N^3`; the earlier triangle sum gave `C V^2`. The corresponding graph estimate improves to `C sqrt(V)`. On the whole original signed mass cap the squared column is bounded by `C V(1+V/beta^2)`.
+
+At `beta=4 log N`, `t=N/3`, the complete electric-plus-magnetic current consequently has uniform upper negative-log rate 4 on the forest interval `max(-1/2592,-3/(25 log N))<=m<=1/2592`, and rate 15 on the full cap `|m|<=1/2592`, at speed `N log N`. The unequal forest windows give exactly `(1/3)*6+(2/3)*3=4`; the separate full-cap windows give rates 15 and 9. Every original spinor output, thermal arc and electric–magnetic interference remains.
+
+For the entire signed PR #221 force/current residual the exact Grassmann coefficient bounds are `(18662400 beta+746496)N^6` at degree two and `895795200N^6` at degree four. The original signed cofactor tail therefore applies to all source derivatives and all four-gluino terms. On the forest interval, retaining every center signature with at most `2N` disagreement plaquettes gives omitted force/current error rate `4-7=-3` relative to the actual `N^3 Z_N c_2(t)`. For the original two independent-history numerator and determinant, retaining at most `3N` faces in each history gives total error divided by `c_2(t)^2` with rate `8-21/2=-5/2`. The original Haar identity is established before splitting the event; no indicator boundary derivative is discarded. These are uniform asymptotic bounds, without a numerical onset cutoff.
+
+The complete surviving signed integral remains to be bounded or evaluated. The retained continuous adjoint fields and all flat center lifts remain in it. No physical numerator sign, admissible tuned mass, or original period-36 physical integral is supplied. The ledger, assessment, criterion weights and general-theta scope are unchanged; reviewed score remains `1011/25=40.44`, and the requested 40.50 is unreached.
+
+Gaussian locality and initial tail bridge: `/root/forest_mass_route`. Full force inventory and exact differential lemma: `/root/force_current_estimate`. Physical application, graph estimate, unequal-arc comparison and integration: `/root`. Distinct nonauthor internal AI analytic review: `/root/acceptance_audit`; this is not external human refereeing or machine-checked proof. The frozen replay executes two exact finite algebra groups, checks all immutable source bytes and separately checks bound arithmetic. Its full SU(2) differential fixture detects omission of coefficient derivatives or Lie brackets; its cubic fixture retains all four modes and sixteen states. No original physical gauge integral is evaluated by these checks.
+
+Next physical quantity: the signed retained force/current expression at the same prescribed coupling and bare mass, followed by the original numerator signs and nonzero response determinant needed for actual tuning. This method result awards zero new completion credit.
+
+Signed: `/root`, ChatGPT, GPT-6 Astra Pro, operated by Li Botao; separately attributed authors and reviews are in the packet.
