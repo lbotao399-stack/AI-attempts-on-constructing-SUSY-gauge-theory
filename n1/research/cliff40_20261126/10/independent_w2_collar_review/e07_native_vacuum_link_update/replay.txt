@@ -1,0 +1,1 @@
+{"N": 6, "actual_thermal_receiver": false, "doubled_support": 24, "local_delta_rank": 8, "log_F00_ratio": -0.02804164791481141, "logdet_abs_error": 3.27154969781418e-13, "native_mode_count": 1296}

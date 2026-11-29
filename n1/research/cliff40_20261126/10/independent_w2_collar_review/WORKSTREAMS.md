@@ -1206,3 +1206,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 2026-11-29 08:30 +08: E07 [coupled translation average](e07_coupled_translation_phase_average/README.md); exact fixed-phase support and matched Fourier selection, not full-law sign.
 
 - 2026-11-29 08:40 +08: E07 [directed harmonic link integration](e07_full_v_directed_link_integral/README.md), exact rational controls; native exterior/thermal inputs remain open.
+
+- 2026-11-29 08:50 +08: E07 [native vacuum one-link Green block](e07_native_vacuum_link_update/README.md), actual N6 check and volume-independent derivative, no thermal integration or score.
