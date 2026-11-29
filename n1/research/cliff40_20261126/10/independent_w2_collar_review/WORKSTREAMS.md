@@ -1256,3 +1256,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [E07 physical denominator versus overlap probe](20261129_e07_physical_denominator/README.md): exact heat decomposition, strict missing projected mass, and no structural ordering of the uncorrected probe.
 
 - [C15 first coarse kinetic gap](20261129_c15_coarse_gap_native_control/README.md): exact native pointwise counterexample and sufficient gap criterion for the genuine averaged law.
+
+- [E07 fully occupied native Gauss channel](20261129_e07_filled_gauss_channel/README.md): quantitative true denominator and one projected-channel floor, not a usable practical tolerance or G1/G2 acceptance.

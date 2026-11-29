@@ -1,0 +1,4 @@
+Command: python3 -I -B packet/verify.py
+exact top wedge with nonzero pairing, orientation matters: 1/16 185/144
+native N6 spatial loop check: 54 complete / 648, all other faces have a Haar-free edge
+certified scalar fallback Z_s > 10^-2145; native pinned p_top > 10^-13134, Z > 10^-12752
