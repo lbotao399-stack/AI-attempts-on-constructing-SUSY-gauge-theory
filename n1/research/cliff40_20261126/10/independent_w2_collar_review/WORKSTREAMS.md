@@ -1258,3 +1258,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [C15 first coarse kinetic gap](20261129_c15_coarse_gap_native_control/README.md): exact native pointwise counterexample and sufficient gap criterion for the genuine averaged law.
 
 - [E07 fully occupied native Gauss channel](20261129_e07_filled_gauss_channel/README.md): quantitative true denominator and one projected-channel floor, not a usable practical tolerance or G1/G2 acceptance.
+
+- [C16 native normalized rough-tag switch](20261129_c16_native_tag_switch/README.md): exact one-sided jumps and explicit roll-count control; rooted interface geometry remains open.

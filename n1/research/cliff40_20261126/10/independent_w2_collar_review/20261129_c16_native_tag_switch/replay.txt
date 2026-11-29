@@ -1,0 +1,2 @@
+Command: python3 -I -B packet/verify.py
+961 exact uniform-set wall distances; 462 exact roll/body contrast checks
