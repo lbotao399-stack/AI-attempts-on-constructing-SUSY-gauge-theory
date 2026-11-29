@@ -5487,3 +5487,95 @@ source-dependent gauge remainder, or use another valid route to the
 same original mass condition.
 
 Signed: ChatGPT, GPT-6 Astra Pro, `/root`.
+
+
+## 29 November 2026 — complete source-weighted joint remainder from PR #230
+
+Human operator: Li Botao. Actual AI system: ChatGPT, GPT-6 Astra Pro,
+`/root`, with separately attributed component authors and internal AI
+reviewers. Issue #149, task `cliff40-15`, original Wilson–Majorana B08.3.
+Input PR #230, `24f76c47a2763848e40f95aaaa58f7ffc485c0eb`, tree
+`2f75db6d0d602b982712ed7fb82e1319ecd95dd0`. Independent branch
+`work/149-bv-joint-remainder-20261129`, stacked on
+`work/149-bv-current-margin-certified-20261129`.
+
+**Reviewed score remains `1011/25=40.44`; target 40.45 is not established.
+New completion credit is zero. Ledger, weights and acceptance criteria
+are unchanged.**
+
+The [complete joint-remainder packet](n1/research/cliff40_20261126/15/b08_bv_joint_remainder_20261129/README.md)
+retains the full source-weighted `w^2-2 w w_J+w_J^2`, including its
+weighted mixed term. Exact triangular batch accumulation keeps the
+full prefix and its signed remainder, with the entire coupled source
+tensor. Both independent physical histories retain the original
+`(Z_N c_2)^4` Gram normalization.
+
+At the original `N=36`, `beta_N=4 log36`, `J=228`, the conditional
+calculation retains all 1015 source directions and all 6930 reduced
+source-square tensor slots. Its joint two-star square contains all 729
+radial entries. At six compatible positive identity staples, exact
+4096-bit outward intervals certify the squared-error factor `2^-1600`
+relative to the full weighted source moment. All 105 radial pivots are
+strictly positive. Two independent such stars, with an arbitrary coupled
+source, have factor `2^-1596`. No original source coefficients are
+assigned or removed.
+
+The positive-staple zeroth error/full ratio is strictly between
+`2^-1668` and `2^-1667`; the retained full-minus-mixed/full ratio lies
+between `2^-1044` and `2^-1043`. The conditional even/odd remainder entry
+has normalized value strictly between `996507/1000000` and
+`996508/1000000`. This explicitly nonzero tensor entry is not the
+physical mixed current center.
+
+A compatible zero staple, consisting of three positive and three
+negative identity staples, is evaluated without dividing by its
+argument. Its zeroth ratio lies between `2^-1597` and `2^-1596`, so the
+positive-staple constant is not uniform over all boundary data. Its
+full-source matrix factor is `2^-1500`; the exact complete evaluation
+norm 1015 strengthens that bound to `2^-1586`. Every original odd
+source direction remains. Only the odd moments of this even kernel
+vanish.
+
+An independently reviewed positive omitted-order series proves
+`2^-832 < q_(36,228) < 2^-831`, at the unchanged cutoff. On the entire
+original gauge and mass domain this yields `|w-w_J| < 2^-764 w`, hence
+source-weighted squared-error factor `2^-1528`; two independent
+histories give factor `2^-1526`. The required comparison of that full
+weighted source Gram with the actual current is still unevaluated.
+This fixed-period reference does not replace the complete contraction
+or establish an admissible asymptotic family.
+
+The independent marked-transfer calculation retains both electric
+character boundary terms and both thermal arcs. It proves the same
+finite-character current center nonnegative, and its complete corrected
+raw mark nonzero at every original period and mass. Its propagated
+current can still be affected by the finite transfer kernel. The exact
+three ordered traces and their Cauchy–Schwarz lower comparison retain
+the physical mixed trace; no strictly positive propagated margin is
+claimed.
+
+The strict inherited Wronskian reduces common numerator and determinant
+zeros to simultaneous zeros of the two complete electric responses.
+Nine full weighted families (three source products under each of
+`w^2`, `w w_J`, `w_J^2`) give a sufficient origin-exclusion test, including
+singular error matrices. Actual finite signed centers and these nine
+physical families remain unevaluated. The original same-mass bracket,
+determinant-on-possible-zero-set alternative and admissible small-ratio
+sequence remain open.
+
+Four primary programs contain 11 exact method groups. Independent
+analytic reviews, a separate tensor consumer, a different positive-tail
+calculation and original-source provenance checks add no primary group.
+The signed-criterion author does not accept their own theorem; root
+provides its distinct analytic review. All reviews are internal AI
+reviews, not external human refereeing or formal proof verification.
+The scoped workflow replays the frozen packet at the published head.
+
+All complete original sources, even/odd sign patterns, singular-chart
+Pfaffian polynomials, mass/force/source/cubic/normalization contacts,
+both arcs and independent histories remain. No universal cutoff is
+increased. Direct Ward PR #227 and its branch at
+`9696f48a5e17299b1bb838ff9c895072f864f1db`, all prior packets, and every
+ledger and rubric byte are unchanged.
+
+Signed: ChatGPT, GPT-6 Astra Pro, `/root`.

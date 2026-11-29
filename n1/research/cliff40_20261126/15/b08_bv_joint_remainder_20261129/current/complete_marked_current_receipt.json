@@ -1,0 +1,155 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/current_margin_audit",
+  "groups": [
+    {
+      "both_endpoint_corrections_checked": true,
+      "group": "complete_electric_mark_boundary_and_contacts",
+      "ordered_density_source_derivative_retained": true,
+      "physical_clover_integral_evaluated": false,
+      "scalar_identity_cases": [
+        {
+          "all_beta_coefficients_through": 16,
+          "cutoff": 0
+        },
+        {
+          "all_beta_coefficients_through": 16,
+          "cutoff": 1
+        },
+        {
+          "all_beta_coefficients_through": 16,
+          "cutoff": 2
+        },
+        {
+          "all_beta_coefficients_through": 16,
+          "cutoff": 4
+        },
+        {
+          "all_beta_coefficients_through": 16,
+          "cutoff": 7
+        }
+      ]
+    },
+    {
+      "actual_q_a_source_integral_evaluated": false,
+      "boundary_labels_in_finite_check": [
+        28,
+        29
+      ],
+      "complete_test_highest_weights": [
+        0,
+        1,
+        25,
+        26
+      ],
+      "full_class_orthogonality_pairs": 54,
+      "general_invariant_derivative_preservation": "proved analytically in the note",
+      "group": "complete_polynomial_witness_boundary_orthogonality",
+      "radial_harmonic_equations_checked": 30
+    },
+    {
+      "all_curvature_planes_in_auxiliary_columns": 6,
+      "canonical_modes": 6,
+      "canonical_occupations_traced": 64,
+      "canonical_operator_trace_pairs": 144,
+      "cases": [
+        {
+          "auxiliary_case": "positive_noncommuting",
+          "auxiliary_strict_square_root_margin": true,
+          "cross_trace_not_commuted": true,
+          "defect_over_finite_center": {
+            "denominator": 1000000000000,
+            "upper_integer": 645081393
+          },
+          "finite_transfer_rank_in_gauge_factor": 2,
+          "full_transfer_is_square_of_explicit_positive_root": true,
+          "original_arc_powers": [
+            10,
+            22
+          ],
+          "period_parameter": 36,
+          "physical_center_evaluated": false,
+          "three_trace_identity_exact": true
+        },
+        {
+          "auxiliary_case": "positive_noncommuting",
+          "auxiliary_strict_square_root_margin": true,
+          "cross_trace_not_commuted": true,
+          "defect_over_finite_center": {
+            "denominator": 1000000000000,
+            "upper_integer": 772956835
+          },
+          "finite_transfer_rank_in_gauge_factor": 2,
+          "full_transfer_is_square_of_explicit_positive_root": true,
+          "original_arc_powers": [
+            11,
+            24
+          ],
+          "period_parameter": 39,
+          "physical_center_evaluated": false,
+          "three_trace_identity_exact": true
+        },
+        {
+          "auxiliary_case": "semidefinite_noncommuting",
+          "auxiliary_strict_square_root_margin": false,
+          "cross_trace_not_commuted": true,
+          "defect_over_finite_center": {
+            "denominator": 1000000000000,
+            "upper_integer": 28722846540286817916901656412
+          },
+          "finite_transfer_rank_in_gauge_factor": 1,
+          "full_transfer_is_square_of_explicit_positive_root": true,
+          "original_arc_powers": [
+            10,
+            22
+          ],
+          "period_parameter": 36,
+          "physical_center_evaluated": false,
+          "three_trace_identity_exact": true
+        },
+        {
+          "auxiliary_case": "semidefinite_noncommuting",
+          "auxiliary_strict_square_root_margin": false,
+          "cross_trace_not_commuted": true,
+          "defect_over_finite_center": {
+            "denominator": 1000000000000,
+            "upper_integer": 1006661269715344952107736909442
+          },
+          "finite_transfer_rank_in_gauge_factor": 1,
+          "full_transfer_is_square_of_explicit_positive_root": true,
+          "original_arc_powers": [
+            11,
+            24
+          ],
+          "period_parameter": 39,
+          "physical_center_evaluated": false,
+          "three_trace_identity_exact": true
+        }
+      ],
+      "coherent_adjoint_checked": true,
+      "color_labels": 3,
+      "group": "complete_four_spinor_three_trace_comparison",
+      "matrix_coefficient_blocks_per_column_family": 48,
+      "scope": "Auxiliary exact operator algebra only; not an original finite-volume Wilson integral.",
+      "source_for_physical_theorem_replaced": false,
+      "spinor_outputs": 4
+    }
+  ],
+  "human_operator": "Li Botao",
+  "input_commit": "24f76c47a2763848e40f95aaaa58f7ffc485c0eb",
+  "new_completion_credit": 0,
+  "physical_full_or_character_current_evaluated": false,
+  "physical_mixed_three_trace_evaluated": false,
+  "positive_current_relative_margin_proved": false,
+  "primary_exact_method_groups": 3,
+  "proof_sha256": "73a06ba61750238b15a4fbed252dda12d960947680f32a12e090ca35c2a518fd",
+  "provenance_sha256": "71d26ed764dd917b7d1e8b03e12131504d5e4dfc6cd4902058212cbce0fefeb0",
+  "signed_endpoint_or_determinant_margin_proved": false,
+  "source_verification": {
+    "exact_PR230_source_blobs": 5,
+    "passed": true
+  },
+  "strict_propagated_character_current_proved": false,
+  "strict_raw_corrected_mark_nonzero": "analytic all-period source-specific theorem",
+  "unchanged_reviewed_score": "1011/25 = 40.44",
+  "verifier_sha256": "0d4f1b454039a8eee816b56eaf55070e560e690382f550eb802db198a6161fd2"
+}

@@ -1,0 +1,25 @@
+{
+  "actual_Bessel_endpoints_recomputed_in_this_consumer": false,
+  "actual_physical_sources_or_outer_gauge_integrals_evaluated": false,
+  "aligned_star_independent_matrix_check": {
+    "complete_source_dimension": 1015,
+    "positive_schur_pivots": 105,
+    "squared_error_factor": "2^-1600"
+  },
+  "all_joint_radial_slots": 729,
+  "all_reduced_source_square_slots": 6930,
+  "author_program_imported": false,
+  "human_operator": "Li Botao",
+  "new_primary_scientific_groups": 0,
+  "nonzero_radial_mapping_slots": 1015,
+  "passed": true,
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/signed_acceptance",
+  "score_credit": 0,
+  "tensor_sha256": "eb56ff8efb4a0c577a08e4fd14dd7093bc655d0b4b0693b7f6ff647c6250b8b3",
+  "weighted_mixed_and_even_odd_diagnostics_checked": true,
+  "zero_star_independent_matrix_check": {
+    "complete_source_dimension": 1015,
+    "positive_schur_pivots": 105,
+    "squared_error_factor": "2^-1500"
+  }
+}

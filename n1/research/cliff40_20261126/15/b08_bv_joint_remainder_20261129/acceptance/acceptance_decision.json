@@ -1,0 +1,393 @@
+{
+  "acceptance_replay_sha256": "50caa97c36a08ccd9fc4f332acfe240f8cf32b00971014dcd39ff1384655d841",
+  "acceptance_review_sha256": "5b9186c8ed1892c47b2171793a1e8eb889cbf9315c95b668dddbfae481ba7596",
+  "additional_primary_groups_for_review_replays": 0,
+  "admissible_tuned_family_obtained": false,
+  "bindings": [
+    {
+      "path": "README.md",
+      "sha256": "cf3dc59adbf441ed4f817a62ac9251cb46a1733eec3e726adf365416c2810e72"
+    },
+    {
+      "path": "WORK_PACKET.md",
+      "sha256": "f978d2cd1ee5bf89e79f024c53fd70f2737465eacf3e16fe8941a8c014f2fcc2"
+    },
+    {
+      "path": "acceptance/acceptance_replay.json",
+      "sha256": "50caa97c36a08ccd9fc4f332acfe240f8cf32b00971014dcd39ff1384655d841"
+    },
+    {
+      "path": "acceptance/acceptance_review.md",
+      "sha256": "5b9186c8ed1892c47b2171793a1e8eb889cbf9315c95b668dddbfae481ba7596"
+    },
+    {
+      "path": "acceptance/canonical_input_audit.json",
+      "sha256": "fe9a7c7d9cf98f5820ef12fd130a04e88d5fe4487da8d91b1dcef0ce3a98ace1"
+    },
+    {
+      "path": "actual_cutoff_comparison.md",
+      "sha256": "94cfe08bb8613341dc43ef886dda23cf1fbcebe7268dad6a2cde956134cea682"
+    },
+    {
+      "path": "actual_cutoff_comparison_receipt.json",
+      "sha256": "a14176e9e8124731b29cc1a74778c5a7caef450e7d77eb318bf653da5fd18417"
+    },
+    {
+      "path": "current/complete_marked_current_comparison.md",
+      "sha256": "73a06ba61750238b15a4fbed252dda12d960947680f32a12e090ca35c2a518fd"
+    },
+    {
+      "path": "current/complete_marked_current_receipt.json",
+      "sha256": "0d1b53036668af60d39744d633dde6aa1e7b11d1a76be0b1ec3bc732a5d6f47d"
+    },
+    {
+      "path": "current/inputs/complete_current_coherent_adjoint.md",
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528"
+    },
+    {
+      "path": "current/inputs/complete_current_transfer.md",
+      "sha256": "1fec807efe643cbd79644f564f2e6354aa1089f536d3b9082c19aa7e597f38cc"
+    },
+    {
+      "path": "current/inputs/complete_electric_commutator_anchor.md",
+      "sha256": "be3e8cf6eb276bfb83ce9e00784e1b99f8d5030a6ecb610ab84842a36445f1a4"
+    },
+    {
+      "path": "current/inputs/finite_character_coefficients.md",
+      "sha256": "702a13de560eceaa21e0c7129f547d045eae36c9a024fec80e6e44c1ae2f70ec"
+    },
+    {
+      "path": "current/inputs/finite_character_positive_weight.md",
+      "sha256": "5f6f96f8a5bda08720ac580f086fe72b44e7307eb056f5f773ddf7b9cab82f9b"
+    },
+    {
+      "path": "current/source_provenance.json",
+      "sha256": "71d26ed764dd917b7d1e8b03e12131504d5e4dfc6cd4902058212cbce0fefeb0"
+    },
+    {
+      "path": "current/verification_scope.md",
+      "sha256": "2b72949a513a2aabbf13bfdf8bdc9e8e4e96a62f5df09842a9b2ae9fc4c1fa6a"
+    },
+    {
+      "path": "current/verify_complete_marked_current.py",
+      "sha256": "0d4f1b454039a8eee816b56eaf55070e560e690382f550eb802db198a6161fd2"
+    },
+    {
+      "path": "input_provenance.json",
+      "sha256": "32916a95a1245dbaa00df56b4ad2a5c8ce33e347adab26fe500f75bcd57616d4"
+    },
+    {
+      "path": "joint_batch_accumulation.md",
+      "sha256": "41b4ed844b6d9fe39bed9ac7bb1ccd7f4ed4aad522a9e8c68e02596ed3aea387"
+    },
+    {
+      "path": "reviews/actual_cutoff_independent_review_receipt.json",
+      "sha256": "2852288c41ebe61a2aa21d892aa9332ac1d931b02a8c08537cfe39f5ec10ec15"
+    },
+    {
+      "path": "reviews/joint_tensor_payload_review_receipt.json",
+      "sha256": "2ea4b4cf1115cd7d4c6bb155d874570674bb1b85c1b49fae5926f229dbd351bf"
+    },
+    {
+      "path": "reviews/review_actual_cutoff_comparison.md",
+      "sha256": "67f5a63aa5571a41bc8e569a0792b88ccfb008d10991bb74760bb6831b56594f"
+    },
+    {
+      "path": "reviews/review_actual_cutoff_comparison.py",
+      "sha256": "ff845cc67258294e1523fe7a49dbe901b961b1e483ab3d43d38e77ac33c914ec"
+    },
+    {
+      "path": "reviews/review_joint_tensor_payload.py",
+      "sha256": "b0465fb8f1a4b071f21975be75a8b2077c5fa906e5135bc78265cb681d79515b"
+    },
+    {
+      "path": "reviews/root_review_signed_exclusion.json",
+      "sha256": "482e62f91edc7865207ec83bd2264eeb1409fbb6656daed3bcd1523f16c5ea10"
+    },
+    {
+      "path": "reviews/root_review_signed_exclusion.md",
+      "sha256": "08915492b31df06d6e50ba231edd0a5a5e632ae9fab971b66d4e33b0e3351853"
+    },
+    {
+      "path": "reviews/signed_review_joint_accumulation.json",
+      "sha256": "95206eb2c10e67005fee191ccabbe2ae7b336cccf1824f24683cfb31d2f7f300"
+    },
+    {
+      "path": "reviews/signed_review_joint_accumulation.md",
+      "sha256": "3b95829c56600f28ffc53024b2c8246f21df129ca9df24754b8a5fed25f329ad"
+    },
+    {
+      "path": "reviews/signed_review_joint_staple.json",
+      "sha256": "02fea241614828fcd0185ece0a6291233b5b528d60b5ac7d5be781c30b4fe257"
+    },
+    {
+      "path": "reviews/signed_review_joint_staple.md",
+      "sha256": "0eae46a1af1274f7c9c313b0f05ff94c683d1ac7c1076f9c704ee095c7c39ff4"
+    },
+    {
+      "path": "reviews/signed_review_marked_current.json",
+      "sha256": "6560bc7c82ae86d4a37d8b5a49c1c246889ffcfb621551822cb4ebb96f7b4ebc"
+    },
+    {
+      "path": "reviews/signed_review_marked_current.md",
+      "sha256": "897e8280074b841aa6643270fbe6dd9c6fc28f86173327bb3ffe2892e5d9ad73"
+    },
+    {
+      "path": "signed/electric_response_zero_exclusion.md",
+      "sha256": "c2b81885c9a41b0b132ee429dc1ec85badda70c2b070dd37430c84e2ccfad532"
+    },
+    {
+      "path": "signed/electric_response_zero_exclusion_certificate.json",
+      "sha256": "d592071b2a46b745cfcbb93dc2e90be728e8d9c2f11a32c54fffc471432321d4"
+    },
+    {
+      "path": "signed/inputs/contracted_gauge_remainder.md",
+      "sha256": "5f6f96f8a5bda08720ac580f086fe72b44e7307eb056f5f773ddf7b9cab82f9b"
+    },
+    {
+      "path": "signed/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "path": "signed/inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "path": "signed/inputs/original_ward_common_zero_geometry.md",
+      "sha256": "acd66485703e2d4f2982a25d0f12f99d20a39f3c8066bb224a266f18043739ef"
+    },
+    {
+      "path": "signed/inputs/pointwise_reality_and_history_pairing.md",
+      "sha256": "fcc6ec46634225d0e0a5af26ed2b717142c2ca3d26f1211042f7340fdcd32bda"
+    },
+    {
+      "path": "signed/inputs/ward_zero_section_of_joint_error.md",
+      "sha256": "25380a58185c55ab768512cbe3988bcafbb9f44d312440e5a80eb75b4550ded0"
+    },
+    {
+      "path": "signed/source_provenance.json",
+      "sha256": "02a38020b9a108dabf4be491c4553c95ac32f82437c5d2112b6d5d09dede4d0e"
+    },
+    {
+      "path": "signed/verify_electric_response_zero_exclusion.py",
+      "sha256": "9903fd11ced4c0f7d2f06978569e7f6b9db2d59f9d591b8e0fa0e4f3f4510be2"
+    },
+    {
+      "path": "staple/complete_joint_source_remainder.md",
+      "sha256": "a1cd679563ecab381e07166d7fa739cb865869f5704cb7a9940950a32078d625"
+    },
+    {
+      "path": "staple/complete_joint_staple.py",
+      "sha256": "c3070cfe8f5cf6d25dbaf9b88637de47444a8cf415cd2b408fb3aa16a6c3f8be"
+    },
+    {
+      "path": "staple/complete_joint_staple_certificate.json",
+      "sha256": "94832547068376e2d18f33ce58a3ae6e4fb984e505171aba3f3e51e394ea2220"
+    },
+    {
+      "path": "staple/complete_joint_staple_tensor.json",
+      "sha256": "eb56ff8efb4a0c577a08e4fd14dd7093bc655d0b4b0693b7f6ff647c6250b8b3"
+    },
+    {
+      "path": "staple/inputs/complete_current_center_blocks.md",
+      "sha256": "050ad60a697239454d82469d7d4ebe1313271a9fd274008aa079fffce5db95e9"
+    },
+    {
+      "path": "staple/inputs/contracted_gauge_remainder.md",
+      "sha256": "5f6f96f8a5bda08720ac580f086fe72b44e7307eb056f5f773ddf7b9cab82f9b"
+    },
+    {
+      "path": "staple/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "path": "staple/inputs/exact_independent_link_integration.md",
+      "sha256": "b1405995dcad5cfcc1c10ad1433c19d6a9883dfb5c8b346ed57126727ca2aaa6"
+    },
+    {
+      "path": "staple/inputs/structured_character_tail.md",
+      "sha256": "702a13de560eceaa21e0c7129f547d045eae36c9a024fec80e6e44c1ae2f70ec"
+    },
+    {
+      "path": "staple/source_provenance.json",
+      "sha256": "c2f4377574ec80f4714b1e8f5f7cf7476096007aee62f4b4cf408160d9304ac4"
+    },
+    {
+      "path": "verify_actual_cutoff_comparison.py",
+      "sha256": "ff31b6ea89e454df71d9db4a5dbced8157afc934410852cfc9bce141a6b69ce0"
+    },
+    {
+      "path": "verify_packet.py",
+      "sha256": "ac83ab91fbdaa6f7207e3e05380462680c9e1ca80735daec5d479f277fee219b"
+    },
+    {
+      "repository_path": ".github/workflows/b08-bv-joint-remainder-20261129.yml",
+      "sha256": "c342fa0d5cf4b06ad607b294ad244a8b02c6482a33930a2ca3479da8a88d5d50"
+    }
+  ],
+  "bound_external_workflows": 1,
+  "bound_packet_files": 54,
+  "canonical_input_audit_sha256": "fe9a7c7d9cf98f5820ef12fd130a04e88d5fe4487da8d91b1dcef0ce3a98ace1",
+  "canonical_source_verification": {
+    "B08_3_leaves": [
+      {
+        "id": "B08.3.1",
+        "status": "complete",
+        "weight": "1/100"
+      },
+      {
+        "id": "B08.3.2",
+        "status": "complete",
+        "weight": "1/100"
+      },
+      {
+        "id": "B08.3.3",
+        "status": "open",
+        "weight": "1/25"
+      },
+      {
+        "id": "B08.3.4",
+        "status": "open",
+        "weight": "1/25"
+      },
+      {
+        "id": "B08.3.5",
+        "status": "open",
+        "weight": "2/25"
+      },
+      {
+        "id": "B08.3.6",
+        "status": "complete",
+        "weight": "1/50"
+      }
+    ],
+    "canonical_ledger_git_blob": "907edb7ca9bf348b5ca547bb87503470527a657d",
+    "distinct_original_input_blobs": 12,
+    "distinct_original_input_repository_paths": 13,
+    "input_copies_verified": 16,
+    "ledger_atoms_recomputed": 86,
+    "route_totals": {
+      "native_corners": "26",
+      "native_original": "25",
+      "wilson_majorana": "1011/25"
+    }
+  },
+  "complete_corrected_raw_character_mark_nonzero_proved_analytically": true,
+  "conditional_boundary_values_evaluated": 2,
+  "conditional_complete_source_dimension": 1015,
+  "conditional_complete_source_square_slots": 6930,
+  "conditional_joint_radial_slots": 729,
+  "criteria_weights_and_ledger_change_authorized_by_review": false,
+  "decision": "Accept separately reviewed analytic and conditional method results at stated scope; no original physical-tuning leaf completed",
+  "distinct_scientific_reviews": [
+    {
+      "contribution": "joint_batch_accumulation.md",
+      "evidence": "reviews/signed_review_joint_accumulation.json",
+      "reviewer": "/root/signed_acceptance"
+    },
+    {
+      "contribution": "staple/complete_joint_source_remainder.md",
+      "evidence": "reviews/signed_review_joint_staple.json",
+      "reviewer": "/root/signed_acceptance"
+    },
+    {
+      "contribution": "current/complete_marked_current_comparison.md",
+      "evidence": "reviews/signed_review_marked_current.json",
+      "reviewer": "/root/signed_acceptance"
+    },
+    {
+      "contribution": "actual_cutoff_comparison.md",
+      "evidence": "reviews/actual_cutoff_independent_review_receipt.json",
+      "reviewer": "/root/current_margin_audit"
+    },
+    {
+      "acceptance_reviewer_self_certification": false,
+      "contribution": "signed/electric_response_zero_exclusion.md",
+      "evidence": "reviews/root_review_signed_exclusion.json",
+      "reviewer": "/root"
+    }
+  ],
+  "hosted_workflow_execution_inspected": false,
+  "human_operator": "Li Botao",
+  "input_commit": "24f76c47a2763848e40f95aaaa58f7ffc485c0eb",
+  "input_pull_request": 230,
+  "input_tree": "2f75db6d0d602b982712ed7fb82e1319ecd95dd0",
+  "issue": 149,
+  "lower_bound_on_actual_signed_character_error_claimed": false,
+  "milestone": "B08.3",
+  "new_completion_credit": 0,
+  "open_acceptance_leaves": [
+    "B08.3.3",
+    "B08.3.4",
+    "B08.3.5"
+  ],
+  "original_character_center_nonnegativity_proved_analytically": true,
+  "original_remaining_gauge_integral_evaluated": false,
+  "original_source_and_history_restriction_performed": false,
+  "physical_current_margin_certified": false,
+  "physical_numerator_endpoints_established": false,
+  "physical_original_Haar_source_second_moments_numerically_evaluated": 0,
+  "physical_original_signed_centers_numerically_evaluated": 0,
+  "physical_tuning_certified": false,
+  "positive_actual_current_margin_obtained": false,
+  "prepublication_gate_checks": {
+    "full_frozen_gate_replay_claimed_by_this_decision": false,
+    "independent_analytic_hash_bindings": 30,
+    "original_input_copies": 16,
+    "original_source_paths": 13,
+    "protected_original_files": 3,
+    "unique_original_blobs": 12
+  },
+  "primary_declared_groups": 11,
+  "primary_embedded_provenance_groups": 0,
+  "primary_group_distribution": {
+    "actual_cutoff": 1,
+    "current": 3,
+    "signed": 2,
+    "staple": 5
+  },
+  "primary_scientific_method_groups": 11,
+  "protected_remote_refs_preservation_inspected_by_this_decision": false,
+  "publication_commit_inspected": false,
+  "required_physical_conclusion": {
+    "coupling": "beta_N=4 log N",
+    "determinant": "hat_delta_N(m_N)!=0",
+    "exact_roots_uniqueness_slope_or_full_N36_quadrature_added": false,
+    "finite_initial_regular_masses_do_not_change_asymptotic_limit": true,
+    "mass_cap": "|m_N|<=1/2592",
+    "residual": "N |P_N(m_N)/hat_delta_N(m_N)| -> 0",
+    "scope": "Original unbounded regulator family and full physical source prescription; both arcs and independent histories"
+  },
+  "review_type": "Distinct internal AI scope acceptance of other authors; own signed contribution relies on independent root review. Not external human refereeing or formal proof verification.",
+  "reviewed_score": "1011/25",
+  "reviewed_score_decimal": "40.44",
+  "reviewed_workflow": {
+    "bytes": 1195,
+    "dependencies": {
+      "mpmath": "1.3.0",
+      "sympy": "1.14.0"
+    },
+    "execution_claimed": false,
+    "published_head_checkout_explicit": true,
+    "repository_path": ".github/workflows/b08-bv-joint-remainder-20261129.yml",
+    "sha256": "c342fa0d5cf4b06ad607b294ad244a8b02c6482a33930a2ca3479da8a88d5d50"
+  },
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/signed_acceptance",
+  "reviewer_authored_independent_review_program": "reviews/review_joint_tensor_payload.py",
+  "reviewer_authored_primary_programs": [
+    "signed/verify_electric_response_zero_exclusion.py"
+  ],
+  "reviewer_authored_scientific_notes": [
+    "signed/electric_response_zero_exclusion.md"
+  ],
+  "reviewer_own_mathematics_independently_certified_by": "/root",
+  "reviewer_own_mathematics_self_certified": false,
+  "route": "wilson_majorana",
+  "same_mass_physical_determinant_margin_obtained": false,
+  "schema": "b08-joint-source-remainder-scope-acceptance-v1",
+  "strict_propagated_character_current_proved": false,
+  "subsequent_audit": "A future published commit/tree, protected references and actual hosted checkout require separate postpublication evidence.",
+  "target_40_45_established": false,
+  "task_id": "cliff40-15",
+  "unweighted_error_Gram_cancellation_used_as_physical_mixed_center": false
+}

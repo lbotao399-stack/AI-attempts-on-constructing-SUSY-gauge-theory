@@ -1,0 +1,60 @@
+{
+  "author_reviewed": "ChatGPT, GPT-6 Astra Pro, /root/current_margin_audit",
+  "decision": "accept stated analytic and conditional method scope",
+  "human_operator": "Li Botao",
+  "independent_author_roles": true,
+  "input_commit": "24f76c47a2763848e40f95aaaa58f7ffc485c0eb",
+  "new_primary_groups_from_review": 0,
+  "physical_current_margin_certified": false,
+  "physical_tuning_certified": false,
+  "pinned_source_copies_checked": 5,
+  "primary_author_groups_replayed": 3,
+  "primary_author_replay_passed": true,
+  "review_document_sha256": "897e8280074b841aa6643270fbe6dd9c6fc28f86173327bb3ffe2892e5d9ad73",
+  "reviewed_files": [
+    {
+      "path": "current/complete_marked_current_comparison.md",
+      "sha256": "73a06ba61750238b15a4fbed252dda12d960947680f32a12e090ca35c2a518fd"
+    },
+    {
+      "path": "current/complete_marked_current_receipt.json",
+      "sha256": "0d1b53036668af60d39744d633dde6aa1e7b11d1a76be0b1ec3bc732a5d6f47d"
+    },
+    {
+      "path": "current/inputs/complete_current_coherent_adjoint.md",
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528"
+    },
+    {
+      "path": "current/inputs/complete_current_transfer.md",
+      "sha256": "1fec807efe643cbd79644f564f2e6354aa1089f536d3b9082c19aa7e597f38cc"
+    },
+    {
+      "path": "current/inputs/complete_electric_commutator_anchor.md",
+      "sha256": "be3e8cf6eb276bfb83ce9e00784e1b99f8d5030a6ecb610ab84842a36445f1a4"
+    },
+    {
+      "path": "current/inputs/finite_character_coefficients.md",
+      "sha256": "702a13de560eceaa21e0c7129f547d045eae36c9a024fec80e6e44c1ae2f70ec"
+    },
+    {
+      "path": "current/inputs/finite_character_positive_weight.md",
+      "sha256": "5f6f96f8a5bda08720ac580f086fe72b44e7307eb056f5f773ddf7b9cab82f9b"
+    },
+    {
+      "path": "current/source_provenance.json",
+      "sha256": "71d26ed764dd917b7d1e8b03e12131504d5e4dfc6cd4902058212cbce0fefeb0"
+    },
+    {
+      "path": "current/verification_scope.md",
+      "sha256": "2b72949a513a2aabbf13bfdf8bdc9e8e4e96a62f5df09842a9b2ae9fc4c1fa6a"
+    },
+    {
+      "path": "current/verify_complete_marked_current.py",
+      "sha256": "0d4f1b454039a8eee816b56eaf55070e560e690382f550eb802db198a6161fd2"
+    }
+  ],
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/signed_acceptance",
+  "score": "1011/25 = 40.44",
+  "score_credit": 0,
+  "self_authored_signed_criterion_excluded": true
+}

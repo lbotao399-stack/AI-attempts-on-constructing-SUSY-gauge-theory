@@ -1,0 +1,137 @@
+{
+  "input_commit": "24f76c47a2763848e40f95aaaa58f7ffc485c0eb",
+  "input_tree": "2f75db6d0d602b982712ed7fb82e1319ecd95dd0",
+  "input_pull_request": 230,
+  "route": "wilson_majorana",
+  "source_copies": [
+    {
+      "copy": "current/inputs/complete_current_transfer.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/normalization/actual_current_logarithmic_normalization.md",
+      "git_blob": "6ddfebdf8bf9503cf610cc08bca8af00546bdbca",
+      "sha256": "1fec807efe643cbd79644f564f2e6354aa1089f536d3b9082c19aa7e597f38cc",
+      "bytes": 22260
+    },
+    {
+      "copy": "current/inputs/complete_current_coherent_adjoint.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/physical_current_discrete_wronskian.md",
+      "git_blob": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528",
+      "bytes": 17900
+    },
+    {
+      "copy": "current/inputs/finite_character_coefficients.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_structured_haar_20261129/character/structured_character_tail.md",
+      "git_blob": "ba54a0a49b0010a291bbb33ec7a01e753ad82a30",
+      "sha256": "702a13de560eceaa21e0c7129f547d045eae36c9a024fec80e6e44c1ae2f70ec",
+      "bytes": 18367
+    },
+    {
+      "copy": "current/inputs/finite_character_positive_weight.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_current_margin_20261129/tail/contracted_gauge_remainder.md",
+      "git_blob": "fbcaf4d4f7c304e27e3294d43236f4d3d2773744",
+      "sha256": "5f6f96f8a5bda08720ac580f086fe72b44e7307eb056f5f773ddf7b9cab82f9b",
+      "bytes": 18023
+    },
+    {
+      "copy": "current/inputs/complete_electric_commutator_anchor.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/anchor/complete_electric_commutator_anchor.md",
+      "git_blob": "5b013f1017b0f2960e0758a0222da8b881785814",
+      "sha256": "be3e8cf6eb276bfb83ce9e00784e1b99f8d5030a6ecb610ab84842a36445f1a4",
+      "bytes": 25170
+    },
+    {
+      "copy": "staple/inputs/structured_character_tail.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_current_margin_20261129/tail/inputs/structured_character_tail.md",
+      "git_blob": "ba54a0a49b0010a291bbb33ec7a01e753ad82a30",
+      "sha256": "702a13de560eceaa21e0c7129f547d045eae36c9a024fec80e6e44c1ae2f70ec",
+      "bytes": 18367
+    },
+    {
+      "copy": "staple/inputs/exact_independent_link_integration.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_current_margin_20261129/tail/inputs/exact_independent_link_integration.md",
+      "git_blob": "14c58b9a8c7c76cd9b2d757a53e9be898a26e34f",
+      "sha256": "b1405995dcad5cfcc1c10ad1433c19d6a9883dfb5c8b346ed57126727ca2aaa6",
+      "bytes": 12833
+    },
+    {
+      "copy": "staple/inputs/contracted_gauge_remainder.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_current_margin_20261129/tail/contracted_gauge_remainder.md",
+      "git_blob": "fbcaf4d4f7c304e27e3294d43236f4d3d2773744",
+      "sha256": "5f6f96f8a5bda08720ac580f086fe72b44e7307eb056f5f773ddf7b9cab82f9b",
+      "bytes": 18023
+    },
+    {
+      "copy": "staple/inputs/complete_current_center_blocks.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_current_margin_20261129/source/complete_current_center_blocks.md",
+      "git_blob": "8ad9faa755d089c0f133e09eb3316fbc257eae2b",
+      "sha256": "050ad60a697239454d82469d7d4ebe1313271a9fd274008aa079fffce5db95e9",
+      "bytes": 19130
+    },
+    {
+      "copy": "staple/inputs/current_and_ward.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_current_margin_20261129/source/inputs/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "bytes": 17273
+    },
+    {
+      "copy": "signed/inputs/original_ward_common_zero_geometry.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/original_ward_common_zero_geometry.md",
+      "git_blob": "878b4443251dbf02417eccb338b9781de718b051",
+      "sha256": "acd66485703e2d4f2982a25d0f12f99d20a39f3c8066bb224a266f18043739ef",
+      "bytes": 13784
+    },
+    {
+      "copy": "signed/inputs/ward_zero_section_of_joint_error.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_exact_center_20261129/signed/ward_zero_section_of_joint_error.md",
+      "git_blob": "0bcf53944b21b52740c473e1c8809eb2287aad6f",
+      "sha256": "25380a58185c55ab768512cbe3988bcafbb9f44d312440e5a80eb75b4550ded0",
+      "bytes": 15448
+    },
+    {
+      "copy": "signed/inputs/current_and_ward.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_current_margin_20261129/source/inputs/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "bytes": 17273
+    },
+    {
+      "copy": "signed/inputs/original_condition.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_current_margin_20261129/source/inputs/original_condition.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "bytes": 15030
+    },
+    {
+      "copy": "signed/inputs/contracted_gauge_remainder.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_current_margin_20261129/tail/contracted_gauge_remainder.md",
+      "git_blob": "fbcaf4d4f7c304e27e3294d43236f4d3d2773744",
+      "sha256": "5f6f96f8a5bda08720ac580f086fe72b44e7307eb056f5f773ddf7b9cab82f9b",
+      "bytes": 18023
+    },
+    {
+      "copy": "signed/inputs/pointwise_reality_and_history_pairing.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_structured_haar_20261129/orientation/pointwise_reality_and_history_pairing.md",
+      "git_blob": "5e6ea340042aff46b7c23872ea95470fbd4713df",
+      "sha256": "fcc6ec46634225d0e0a5af26ed2b717142c2ca3d26f1211042f7340fdcd32bda",
+      "bytes": 14691
+    }
+  ],
+  "protected_original_files": [
+    {
+      "path": "n1/milestones/ledger.json",
+      "git_blob": "907edb7ca9bf348b5ca547bb87503470527a657d",
+      "mode": "100644"
+    },
+    {
+      "path": "n1/milestones/B08_refinement_1_5.md",
+      "git_blob": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+      "mode": "100644"
+    },
+    {
+      "path": "coordination/assessment.json",
+      "git_blob": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "mode": "100644"
+    }
+  ]
+}

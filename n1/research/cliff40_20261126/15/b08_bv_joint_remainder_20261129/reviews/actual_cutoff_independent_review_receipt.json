@@ -1,0 +1,36 @@
+{
+  "bessel_terms_each": 24,
+  "bindings": {
+    "actual_cutoff_comparison.md": "94cfe08bb8613341dc43ef886dda23cf1fbcebe7268dad6a2cde956134cea682",
+    "actual_cutoff_comparison_receipt.json": "a14176e9e8124731b29cc1a74778c5a7caef450e7d77eb318bf653da5fd18417",
+    "staple/complete_joint_staple_tensor.json": "eb56ff8efb4a0c577a08e4fd14dd7093bc655d0b4b0693b7f6ff647c6250b8b3",
+    "verify_actual_cutoff_comparison.py": "ff31b6ea89e454df71d9db4a5dbced8157afc934410852cfc9bce141a6b69ce0"
+  },
+  "exact_original_source_normalization_preserved": true,
+  "full_domain_one_history_source_square_factor": "<2^-1528",
+  "full_domain_two_history_source_Gram_factor": "<2^-1526",
+  "logarithm_terms_each": 48,
+  "new_completion_credit": 0,
+  "new_primary_scientific_groups": 0,
+  "original_physical_integrals_evaluated": 0,
+  "passed": true,
+  "positive_omitted_orders_directly_summed": [
+    230,
+    231,
+    232,
+    233,
+    234,
+    235
+  ],
+  "positive_relative_current_margin_proved": false,
+  "q_36_228_times_2pow832_enclosure": {
+    "denominator": 1000000000000000000,
+    "lower_integer": 1118227782015340727,
+    "upper_integer": 1118227782996576237
+  },
+  "review_type": "independent exact arithmetic and analytic scope review",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/current_margin_audit",
+  "script_sha256": "ff845cc67258294e1523fe7a49dbe901b961b1e483ab3d43d38e77ac33c914ec",
+  "whole_remaining_positive_order_tail": "first omitted order236 times30/29",
+  "zero_staple_complete_source_square_factor": "<2^-1586 for a nonzero source"
+}

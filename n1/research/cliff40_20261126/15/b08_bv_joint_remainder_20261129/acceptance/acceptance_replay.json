@@ -1,0 +1,69 @@
+{
+  "acceptance_reviewer_own_primary_math_independently_certified_by": "/root",
+  "additional_primary_groups_for_review_replays": 0,
+  "hosted_workflow_inspected": false,
+  "human_operator": "Li Botao",
+  "input_commit": "24f76c47a2763848e40f95aaaa58f7ffc485c0eb",
+  "new_completion_credit": 0,
+  "physical_integrals_evaluated_by_this_audit": 0,
+  "primary_scientific_method_groups": 11,
+  "program_replays": [
+    {
+      "actual_repository_input_files_checked": 5,
+      "passed": true,
+      "primary_groups": 5,
+      "program": "staple/complete_joint_staple.py",
+      "program_sha256": "c3070cfe8f5cf6d25dbaf9b88637de47444a8cf415cd2b408fb3aa16a6c3f8be",
+      "reviewer": "/root/signed_acceptance",
+      "source_copies_checked": 5,
+      "tensor_sha256": "eb56ff8efb4a0c577a08e4fd14dd7093bc655d0b4b0693b7f6ff647c6250b8b3"
+    },
+    {
+      "passed": true,
+      "primary_groups": 3,
+      "program": "current/verify_complete_marked_current.py",
+      "program_sha256": "0d4f1b454039a8eee816b56eaf55070e560e690382f550eb802db198a6161fd2",
+      "reviewer": "/root/signed_acceptance",
+      "source_copies_checked": 5
+    },
+    {
+      "passed": true,
+      "primary_groups": 1,
+      "program": "verify_actual_cutoff_comparison.py",
+      "program_sha256": "ff31b6ea89e454df71d9db4a5dbced8157afc934410852cfc9bce141a6b69ce0",
+      "reviewer": "/root/signed_acceptance"
+    },
+    {
+      "acceptance_reviewer_self_review": false,
+      "evidence": "reviews/root_review_signed_exclusion.json",
+      "evidence_sha256": "482e62f91edc7865207ec83bd2264eeb1409fbb6656daed3bcd1523f16c5ea10",
+      "passed": true,
+      "primary_groups": 2,
+      "program": "signed/verify_electric_response_zero_exclusion.py",
+      "program_sha256": "9903fd11ced4c0f7d2f06978569e7f6b9db2d59f9d591b8e0fa0e4f3f4510be2",
+      "reviewer": "/root"
+    },
+    {
+      "complete_monomial_slots": 6930,
+      "evidence": "reviews/joint_tensor_payload_review_receipt.json",
+      "evidence_sha256": "2ea4b4cf1115cd7d4c6bb155d874570674bb1b85c1b49fae5926f229dbd351bf",
+      "independent_positive_schur_pivots": 210,
+      "joint_radial_slots": 729,
+      "passed": true,
+      "primary_groups": 0,
+      "program": "reviews/review_joint_tensor_payload.py",
+      "program_sha256": "b0465fb8f1a4b071f21975be75a8b2077c5fa906e5135bc78265cb681d79515b",
+      "reviewer": "/root/signed_acceptance"
+    },
+    {
+      "evidence": "reviews/actual_cutoff_independent_review_receipt.json",
+      "evidence_sha256": "2852288c41ebe61a2aa21d892aa9332ac1d931b02a8c08537cfe39f5ec10ec15",
+      "passed": true,
+      "primary_groups": 0,
+      "program": "reviews/review_actual_cutoff_comparison.py",
+      "program_sha256": "ff845cc67258294e1523fe7a49dbe901b961b1e483ab3d43d38e77ac33c914ec",
+      "reviewer": "/root/current_margin_audit"
+    }
+  ],
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/signed_acceptance"
+}

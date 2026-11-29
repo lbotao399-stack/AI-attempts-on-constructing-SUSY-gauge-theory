@@ -1,0 +1,139 @@
+{
+  "actual_current_margin_proved": false,
+  "actual_physical_current_or_second_moment_evaluated": false,
+  "all_mixed_terms_retained": true,
+  "all_source_parities_retained": true,
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/staple_tensor_extension",
+  "beta": "4 log36",
+  "beta_interval": [
+    "e5585fd15100119136fea076849739b27f83c300153ca20ee3d28322ee7a17dc4927fc793d5922745303a517274a54f327c5619e6fefeef2fb478a0d10c73f44e2b3af7c205fdcb53155a4519706d6e4ec7ae573b4dc3091277887b7954b2dd821b3643b0baad70c6d9e3385d86a08b0ace5ce4d1998be2551f902a6a58ca3b4834cb1e6be24ee774727840628939622cc17e5cde2693fc415241fdbf7b9fe3056a4bec47f5253b1f0e381d7f389501e4afc62a96b9c2e0f0b0f69b49033a6d3c4988efb72f6f40880170c8adfbbb5dc1aab4da5ddeb399077863c7b95de886477cd78e392034b31ba84f944c698644d17bae3aaf6dad8793cb941ab1dcf48d8c6ae3adede471fb73a8536c81df5d23fb3bf65c46e98e63582ed19045af13784012852f50aa02d5c273b07d753a93c47c89a3cbeff9bd2491d34e9c0e4b9ca588d2d71e72e955008ba0197cf357120b51dd6b638b01161312fc79fbe9d5796f43d926b2ea372a53ec0f12b7cb91417f0bccbc32768e42467718aabf8093ed16a0dee4b7477c133ed730fb4c33b1e053cc404ccdfd55bdf133e3cb4500fd7ad1b9507656920b288bd8e0a1702d5eb6f1734c9ccc4062e77e50dcf001c1e47dba0e885dd79699da149bd5df80bb7ab0ee82cc30181c40059f3f94b0d8986911e2deeae950ffc96e3bfed01b699f2a3f0b9d563377649a0bf8b362a6e678c80e5420",
+    "e5585fd15100119136fea076849739b27f83c300153ca20ee3d28322ee7a17dc4927fc793d5922745303a517274a54f327c5619e6fefeef2fb478a0d10c73f44e2b3af7c205fdcb53155a4519706d6e4ec7ae573b4dc3091277887b7954b2dd821b3643b0baad70c6d9e3385d86a08b0ace5ce4d1998be2551f902a6a58ca3b4834cb1e6be24ee774727840628939622cc17e5cde2693fc415241fdbf7b9fe3056a4bec47f5253b1f0e381d7f389501e4afc62a96b9c2e0f0b0f69b49033a6d3c4988efb72f6f40880170c8adfbbb5dc1aab4da5ddeb399077863c7b95de886477cd78e392034b31ba84f944c698644d17bae3aaf6dad8793cb941ab1dcf48d8c6ae3adede471fb73a8536c81df5d23fb3bf65c46e98e63582ed19045af13784012852f50aa02d5c273b07d753a93c47c89a3cbeff9bd2491d34e9c0e4b9ca588d2d71e72e955008ba0197cf357120b51dd6b638b01161312fc79fbe9d5796f43d926b2ea372a53ec0f12b7cb91417f0bccbc32768e42467718aabf8093ed16a0dee4b7477c133ed730fb4c33b1e053cc404ccdfd55bdf133e3cb4500fd7ad1b9507656920b288bd8e0a1702d5eb6f1734c9ccc4062e77e50dcf001c1e47dba0e885dd79699da149bd5df80bb7ab0ee82cc30181c40059f3f94b0d8986911e2deeae950ffc96e3bfed01b699f2a3f0b9d563377649a0bf8b362a6e678c80ec048"
+  ],
+  "character_cutoff": 228,
+  "complete_source_dimension": 1015,
+  "complete_square_tensor_slots": 6930,
+  "conditional_staples": [
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0
+    ]
+  ],
+  "contraction_work": {
+    "all_error_fourier_coefficients_positive_after_joint_subtraction": true,
+    "bessel_work": [
+      {
+        "maximum_order": 229,
+        "maximum_positive_terms": 451,
+        "total_positive_terms": 90249
+      },
+      {
+        "maximum_order": 1396,
+        "maximum_positive_terms": 757,
+        "total_positive_terms": 508419
+      },
+      {
+        "maximum_order": 28,
+        "maximum_positive_terms": 984,
+        "total_positive_terms": 28340
+      }
+    ],
+    "character_labels_retained": 229,
+    "finite_six_star_laurent_radius": 1368,
+    "low_fourier_coefficients_per_weight": 29
+  },
+  "exact_conditional_diagnostics": {
+    "even_odd_source_pair_1_q0": {
+      "nonzero": true,
+      "strict_lower_after_dividing_by_error_zeroth_moment": "996507/1000000",
+      "strict_upper_after_dividing_by_error_zeroth_moment": "996508/1000000"
+    },
+    "full_minus_weighted_mixed_over_full": {
+      "strict_lower": "2^-1044",
+      "strict_upper": "2^-1043"
+    },
+    "physical_mixed_current_center_claimed": false,
+    "single_star_error_square_over_full_weight_square": {
+      "strict_lower": "2^-1668",
+      "strict_upper": "2^-1667"
+    },
+    "two_star_error_square_over_full_weight_square": {
+      "strict_lower": "2^-1667",
+      "strict_upper": "2^-1666"
+    }
+  },
+  "human_operator": "Li Botao",
+  "input_commit": "24f76c47a2763848e40f95aaaa58f7ffc485c0eb",
+  "joint_star_radial_slots": 729,
+  "logarithm_work": {
+    "log2_terms": 1289,
+    "log_three_halves_terms": 880
+  },
+  "original_period": 36,
+  "precision_bits": 4096,
+  "primary_exact_groups": [
+    "actual-cutoff logarithm and Bessel intervals",
+    "complete positive and signed character contractions",
+    "complete 6930-entry Haar square tensors and mixed entries",
+    "full 1015-dimensional operator comparisons including zero staple",
+    "complete two-star joint tensor with weighted mixed term"
+  ],
+  "proof_sha256": "a1cd679563ecab381e07166d7fa739cb865869f5704cb7a9940950a32078d625",
+  "remaining_gauge_integral_evaluated": false,
+  "reviewed_score": "1011/25=40.44",
+  "score_increment": 0,
+  "single_star_relative_squared_error_bound": "<2^-1600",
+  "source_coefficients": "All degree<=13 coefficients open; no physical source assigned",
+  "source_inequality_strict_only_for_nonzero_complete_polynomial": true,
+  "source_input_copies_checked": 5,
+  "source_provenance_sha256": "c2f4377574ec80f4714b1e8f5f7cf7476096007aee62f4b4cf408160d9304ac4",
+  "tensor_bytes": 2138523,
+  "tensor_sha256": "eb56ff8efb4a0c577a08e4fd14dd7093bc655d0b4b0693b7f6ff647c6250b8b3",
+  "two_star_relative_squared_error_bound": "<2^-1596",
+  "verifier_sha256": "c3070cfe8f5cf6d25dbaf9b88637de47444a8cf415cd2b408fb3aa16a6c3f8be",
+  "zero_staple_contraction_work": {
+    "complete_finite_laurent_radius": 1368,
+    "direct_polynomial_square_and_three_term_contraction_agree": true,
+    "exact_kernel_odd_fourier_coefficients": 0,
+    "full_staple_argument": 0,
+    "negative_staples": 3,
+    "positive_staples": 3
+  },
+  "zero_staple_odd_error_moments": "exactly zero by complete kernel parity; all source directions retained",
+  "zero_staple_relative_squared_error_bound": "<2^-1500",
+  "zero_staple_zeroth_ratio": {
+    "strict_lower": "2^-1597",
+    "strict_upper": "2^-1596"
+  }
+}

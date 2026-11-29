@@ -1,0 +1,286 @@
+{
+  "files": [
+    {
+      "bytes": 9105,
+      "path": "README.md",
+      "sha256": "cf3dc59adbf441ed4f817a62ac9251cb46a1733eec3e726adf365416c2810e72"
+    },
+    {
+      "bytes": 3443,
+      "path": "WORK_PACKET.md",
+      "sha256": "f978d2cd1ee5bf89e79f024c53fd70f2737465eacf3e16fe8941a8c014f2fcc2"
+    },
+    {
+      "bytes": 15074,
+      "path": "acceptance/acceptance_decision.json",
+      "sha256": "6cb30eb59fd1920a03b02d3fbe9f450606c8e05364e64f1f27925501bf43b9eb"
+    },
+    {
+      "bytes": 2881,
+      "path": "acceptance/acceptance_replay.json",
+      "sha256": "50caa97c36a08ccd9fc4f332acfe240f8cf32b00971014dcd39ff1384655d841"
+    },
+    {
+      "bytes": 11862,
+      "path": "acceptance/acceptance_review.md",
+      "sha256": "5b9186c8ed1892c47b2171793a1e8eb889cbf9315c95b668dddbfae481ba7596"
+    },
+    {
+      "bytes": 8114,
+      "path": "acceptance/canonical_input_audit.json",
+      "sha256": "fe9a7c7d9cf98f5820ef12fd130a04e88d5fe4487da8d91b1dcef0ce3a98ace1"
+    },
+    {
+      "bytes": 6083,
+      "path": "actual_cutoff_comparison.md",
+      "sha256": "94cfe08bb8613341dc43ef886dda23cf1fbcebe7268dad6a2cde956134cea682"
+    },
+    {
+      "bytes": 1578,
+      "path": "actual_cutoff_comparison_receipt.json",
+      "sha256": "a14176e9e8124731b29cc1a74778c5a7caef450e7d77eb318bf653da5fd18417"
+    },
+    {
+      "bytes": 19903,
+      "path": "current/complete_marked_current_comparison.md",
+      "sha256": "73a06ba61750238b15a4fbed252dda12d960947680f32a12e090ca35c2a518fd"
+    },
+    {
+      "bytes": 5373,
+      "path": "current/complete_marked_current_receipt.json",
+      "sha256": "0d1b53036668af60d39744d633dde6aa1e7b11d1a76be0b1ec3bc732a5d6f47d"
+    },
+    {
+      "bytes": 17900,
+      "path": "current/inputs/complete_current_coherent_adjoint.md",
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528"
+    },
+    {
+      "bytes": 22260,
+      "path": "current/inputs/complete_current_transfer.md",
+      "sha256": "1fec807efe643cbd79644f564f2e6354aa1089f536d3b9082c19aa7e597f38cc"
+    },
+    {
+      "bytes": 25170,
+      "path": "current/inputs/complete_electric_commutator_anchor.md",
+      "sha256": "be3e8cf6eb276bfb83ce9e00784e1b99f8d5030a6ecb610ab84842a36445f1a4"
+    },
+    {
+      "bytes": 18367,
+      "path": "current/inputs/finite_character_coefficients.md",
+      "sha256": "702a13de560eceaa21e0c7129f547d045eae36c9a024fec80e6e44c1ae2f70ec"
+    },
+    {
+      "bytes": 18023,
+      "path": "current/inputs/finite_character_positive_weight.md",
+      "sha256": "5f6f96f8a5bda08720ac580f086fe72b44e7307eb056f5f773ddf7b9cab82f9b"
+    },
+    {
+      "bytes": 2067,
+      "path": "current/source_provenance.json",
+      "sha256": "71d26ed764dd917b7d1e8b03e12131504d5e4dfc6cd4902058212cbce0fefeb0"
+    },
+    {
+      "bytes": 3387,
+      "path": "current/verification_scope.md",
+      "sha256": "2b72949a513a2aabbf13bfdf8bdc9e8e4e96a62f5df09842a9b2ae9fc4c1fa6a"
+    },
+    {
+      "bytes": 13816,
+      "path": "current/verify_complete_marked_current.py",
+      "sha256": "0d4f1b454039a8eee816b56eaf55070e560e690382f550eb802db198a6161fd2"
+    },
+    {
+      "bytes": 6708,
+      "path": "input_provenance.json",
+      "sha256": "32916a95a1245dbaa00df56b4ad2a5c8ce33e347adab26fe500f75bcd57616d4"
+    },
+    {
+      "bytes": 7596,
+      "path": "joint_batch_accumulation.md",
+      "sha256": "41b4ed844b6d9fe39bed9ac7bb1ccd7f4ed4aad522a9e8c68e02596ed3aea387"
+    },
+    {
+      "bytes": 1548,
+      "path": "reviews/actual_cutoff_independent_review_receipt.json",
+      "sha256": "2852288c41ebe61a2aa21d892aa9332ac1d931b02a8c08537cfe39f5ec10ec15"
+    },
+    {
+      "bytes": 931,
+      "path": "reviews/joint_tensor_payload_review_receipt.json",
+      "sha256": "2ea4b4cf1115cd7d4c6bb155d874570674bb1b85c1b49fae5926f229dbd351bf"
+    },
+    {
+      "bytes": 6204,
+      "path": "reviews/review_actual_cutoff_comparison.md",
+      "sha256": "67f5a63aa5571a41bc8e569a0792b88ccfb008d10991bb74760bb6831b56594f"
+    },
+    {
+      "bytes": 5548,
+      "path": "reviews/review_actual_cutoff_comparison.py",
+      "sha256": "ff845cc67258294e1523fe7a49dbe901b961b1e483ab3d43d38e77ac33c914ec"
+    },
+    {
+      "bytes": 8039,
+      "path": "reviews/review_joint_tensor_payload.py",
+      "sha256": "b0465fb8f1a4b071f21975be75a8b2077c5fa906e5135bc78265cb681d79515b"
+    },
+    {
+      "bytes": 1220,
+      "path": "reviews/root_review_signed_exclusion.json",
+      "sha256": "482e62f91edc7865207ec83bd2264eeb1409fbb6656daed3bcd1523f16c5ea10"
+    },
+    {
+      "bytes": 4620,
+      "path": "reviews/root_review_signed_exclusion.md",
+      "sha256": "08915492b31df06d6e50ba231edd0a5a5e632ae9fab971b66d4e33b0e3351853"
+    },
+    {
+      "bytes": 1006,
+      "path": "reviews/signed_review_joint_accumulation.json",
+      "sha256": "95206eb2c10e67005fee191ccabbe2ae7b336cccf1824f24683cfb31d2f7f300"
+    },
+    {
+      "bytes": 4522,
+      "path": "reviews/signed_review_joint_accumulation.md",
+      "sha256": "3b95829c56600f28ffc53024b2c8246f21df129ca9df24754b8a5fed25f329ad"
+    },
+    {
+      "bytes": 2943,
+      "path": "reviews/signed_review_joint_staple.json",
+      "sha256": "02fea241614828fcd0185ece0a6291233b5b528d60b5ac7d5be781c30b4fe257"
+    },
+    {
+      "bytes": 7484,
+      "path": "reviews/signed_review_joint_staple.md",
+      "sha256": "0eae46a1af1274f7c9c313b0f05ff94c683d1ac7c1076f9c704ee095c7c39ff4"
+    },
+    {
+      "bytes": 2382,
+      "path": "reviews/signed_review_marked_current.json",
+      "sha256": "6560bc7c82ae86d4a37d8b5a49c1c246889ffcfb621551822cb4ebb96f7b4ebc"
+    },
+    {
+      "bytes": 6613,
+      "path": "reviews/signed_review_marked_current.md",
+      "sha256": "897e8280074b841aa6643270fbe6dd9c6fc28f86173327bb3ffe2892e5d9ad73"
+    },
+    {
+      "bytes": 14102,
+      "path": "signed/electric_response_zero_exclusion.md",
+      "sha256": "c2b81885c9a41b0b132ee429dc1ec85badda70c2b070dd37430c84e2ccfad532"
+    },
+    {
+      "bytes": 5013,
+      "path": "signed/electric_response_zero_exclusion_certificate.json",
+      "sha256": "d592071b2a46b745cfcbb93dc2e90be728e8d9c2f11a32c54fffc471432321d4"
+    },
+    {
+      "bytes": 18023,
+      "path": "signed/inputs/contracted_gauge_remainder.md",
+      "sha256": "5f6f96f8a5bda08720ac580f086fe72b44e7307eb056f5f773ddf7b9cab82f9b"
+    },
+    {
+      "bytes": 17273,
+      "path": "signed/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 15030,
+      "path": "signed/inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "bytes": 13784,
+      "path": "signed/inputs/original_ward_common_zero_geometry.md",
+      "sha256": "acd66485703e2d4f2982a25d0f12f99d20a39f3c8066bb224a266f18043739ef"
+    },
+    {
+      "bytes": 14691,
+      "path": "signed/inputs/pointwise_reality_and_history_pairing.md",
+      "sha256": "fcc6ec46634225d0e0a5af26ed2b717142c2ca3d26f1211042f7340fdcd32bda"
+    },
+    {
+      "bytes": 15448,
+      "path": "signed/inputs/ward_zero_section_of_joint_error.md",
+      "sha256": "25380a58185c55ab768512cbe3988bcafbb9f44d312440e5a80eb75b4550ded0"
+    },
+    {
+      "bytes": 2480,
+      "path": "signed/source_provenance.json",
+      "sha256": "02a38020b9a108dabf4be491c4553c95ac32f82437c5d2112b6d5d09dede4d0e"
+    },
+    {
+      "bytes": 8094,
+      "path": "signed/verify_electric_response_zero_exclusion.py",
+      "sha256": "9903fd11ced4c0f7d2f06978569e7f6b9db2d59f9d591b8e0fa0e4f3f4510be2"
+    },
+    {
+      "bytes": 17407,
+      "path": "staple/complete_joint_source_remainder.md",
+      "sha256": "a1cd679563ecab381e07166d7fa739cb865869f5704cb7a9940950a32078d625"
+    },
+    {
+      "bytes": 23058,
+      "path": "staple/complete_joint_staple.py",
+      "sha256": "c3070cfe8f5cf6d25dbaf9b88637de47444a8cf415cd2b408fb3aa16a6c3f8be"
+    },
+    {
+      "bytes": 6077,
+      "path": "staple/complete_joint_staple_certificate.json",
+      "sha256": "94832547068376e2d18f33ce58a3ae6e4fb984e505171aba3f3e51e394ea2220"
+    },
+    {
+      "bytes": 2138523,
+      "path": "staple/complete_joint_staple_tensor.json",
+      "sha256": "eb56ff8efb4a0c577a08e4fd14dd7093bc655d0b4b0693b7f6ff647c6250b8b3"
+    },
+    {
+      "bytes": 19130,
+      "path": "staple/inputs/complete_current_center_blocks.md",
+      "sha256": "050ad60a697239454d82469d7d4ebe1313271a9fd274008aa079fffce5db95e9"
+    },
+    {
+      "bytes": 18023,
+      "path": "staple/inputs/contracted_gauge_remainder.md",
+      "sha256": "5f6f96f8a5bda08720ac580f086fe72b44e7307eb056f5f773ddf7b9cab82f9b"
+    },
+    {
+      "bytes": 17273,
+      "path": "staple/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 12833,
+      "path": "staple/inputs/exact_independent_link_integration.md",
+      "sha256": "b1405995dcad5cfcc1c10ad1433c19d6a9883dfb5c8b346ed57126727ca2aaa6"
+    },
+    {
+      "bytes": 18367,
+      "path": "staple/inputs/structured_character_tail.md",
+      "sha256": "702a13de560eceaa21e0c7129f547d045eae36c9a024fec80e6e44c1ae2f70ec"
+    },
+    {
+      "bytes": 1964,
+      "path": "staple/source_provenance.json",
+      "sha256": "c2f4377574ec80f4714b1e8f5f7cf7476096007aee62f4b4cf408160d9304ac4"
+    },
+    {
+      "bytes": 4532,
+      "path": "verify_actual_cutoff_comparison.py",
+      "sha256": "ff31b6ea89e454df71d9db4a5dbced8157afc934410852cfc9bce141a6b69ce0"
+    },
+    {
+      "bytes": 7431,
+      "path": "verify_packet.py",
+      "sha256": "ac83ab91fbdaa6f7207e3e05380462680c9e1ca80735daec5d479f277fee219b"
+    }
+  ],
+  "input_commit": "24f76c47a2763848e40f95aaaa58f7ffc485c0eb",
+  "input_tree": "2f75db6d0d602b982712ed7fb82e1319ecd95dd0",
+  "new_completion_credit": 0,
+  "primary_method_groups": 11,
+  "reviewed_score": "1011/25",
+  "schema": "b08-complete-joint-remainder-verification-v1",
+  "workflow_sha256": "c342fa0d5cf4b06ad607b294ad244a8b02c6482a33930a2ca3479da8a88d5d50"
+}

@@ -1,0 +1,41 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/current_margin_audit",
+  "input_commit": "24f76c47a2763848e40f95aaaa58f7ffc485c0eb",
+  "sources": [
+    {
+      "bytes": 22260,
+      "git_blob": "6ddfebdf8bf9503cf610cc08bca8af00546bdbca",
+      "local_path": "inputs/complete_current_transfer.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/normalization/actual_current_logarithmic_normalization.md",
+      "sha256": "1fec807efe643cbd79644f564f2e6354aa1089f536d3b9082c19aa7e597f38cc"
+    },
+    {
+      "bytes": 17900,
+      "git_blob": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+      "local_path": "inputs/complete_current_coherent_adjoint.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/physical_current_discrete_wronskian.md",
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528"
+    },
+    {
+      "bytes": 18367,
+      "git_blob": "ba54a0a49b0010a291bbb33ec7a01e753ad82a30",
+      "local_path": "inputs/finite_character_coefficients.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_structured_haar_20261129/character/structured_character_tail.md",
+      "sha256": "702a13de560eceaa21e0c7129f547d045eae36c9a024fec80e6e44c1ae2f70ec"
+    },
+    {
+      "bytes": 18023,
+      "git_blob": "fbcaf4d4f7c304e27e3294d43236f4d3d2773744",
+      "local_path": "inputs/finite_character_positive_weight.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_current_margin_20261129/tail/contracted_gauge_remainder.md",
+      "sha256": "5f6f96f8a5bda08720ac580f086fe72b44e7307eb056f5f773ddf7b9cab82f9b"
+    },
+    {
+      "bytes": 25170,
+      "git_blob": "5b013f1017b0f2960e0758a0222da8b881785814",
+      "local_path": "inputs/complete_electric_commutator_anchor.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/anchor/complete_electric_commutator_anchor.md",
+      "sha256": "be3e8cf6eb276bfb83ce9e00784e1b99f8d5030a6ecb610ab84842a36445f1a4"
+    }
+  ]
+}

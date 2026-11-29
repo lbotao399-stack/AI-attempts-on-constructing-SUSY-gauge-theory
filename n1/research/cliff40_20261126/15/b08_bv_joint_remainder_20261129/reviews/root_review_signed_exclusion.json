@@ -1,0 +1,33 @@
+{
+  "additional_primary_groups": 0,
+  "author_reviewed": "/root/signed_acceptance",
+  "bindings": [
+    {
+      "path": "signed/electric_response_zero_exclusion.md",
+      "sha256": "c2b81885c9a41b0b132ee429dc1ec85badda70c2b070dd37430c84e2ccfad532"
+    },
+    {
+      "path": "signed/verify_electric_response_zero_exclusion.py",
+      "sha256": "9903fd11ced4c0f7d2f06978569e7f6b9db2d59f9d591b8e0fa0e4f3f4510be2"
+    },
+    {
+      "path": "signed/electric_response_zero_exclusion_certificate.json",
+      "sha256": "d592071b2a46b745cfcbb93dc2e90be728e8d9c2f11a32c54fffc471432321d4"
+    },
+    {
+      "path": "signed/source_provenance.json",
+      "sha256": "02a38020b9a108dabf4be491c4553c95ac32f82437c5d2112b6d5d09dede4d0e"
+    },
+    {
+      "path": "reviews/root_review_signed_exclusion.md",
+      "sha256": "08915492b31df06d6e50ba231edd0a5a5e632ae9fab971b66d4e33b0e3351853"
+    }
+  ],
+  "decision": "conditional algebra accepted; no physical acceptance",
+  "input_commit": "24f76c47a2763848e40f95aaaa58f7ffc485c0eb",
+  "new_completion_credit": 0,
+  "repeated_method_groups_passed": 2,
+  "reviewed_score": "1011/25",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root",
+  "source_copies_checked_against_remote_tree": 6
+}

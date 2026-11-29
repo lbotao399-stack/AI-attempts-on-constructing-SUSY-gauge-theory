@@ -1,0 +1,43 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root",
+  "bessel_positive_terms": 33,
+  "beta": "4 log36",
+  "bindings": [
+    {
+      "path": "actual_cutoff_comparison.md",
+      "sha256": "94cfe08bb8613341dc43ef886dda23cf1fbcebe7268dad6a2cde956134cea682"
+    },
+    {
+      "path": "verify_actual_cutoff_comparison.py",
+      "sha256": "ff31b6ea89e454df71d9db4a5dbced8157afc934410852cfc9bce141a6b69ce0"
+    },
+    {
+      "path": "staple/complete_joint_staple_tensor.json",
+      "sha256": "eb56ff8efb4a0c577a08e4fd14dd7093bc655d0b4b0693b7f6ff647c6250b8b3"
+    }
+  ],
+  "complete_source_point_evaluation_constant": 1015,
+  "current_normalization_comparison_proved": false,
+  "cutoff": 228,
+  "first_omitted_term_lower_scaled_by_2pow832": "1083269/1000000",
+  "human_operator": "Li Botao",
+  "input_commit": "24f76c47a2763848e40f95aaaa58f7ffc485c0eb",
+  "logarithm_terms_each": 64,
+  "method": "positive omitted-character series; no subtraction from one",
+  "new_completion_credit": 0,
+  "one_history_relative_weight_bound": "<2^-764",
+  "one_history_squared_source_weighted_bound": "<=2^-1528",
+  "period": 36,
+  "physical_current_or_signed_center_evaluated": false,
+  "scientific_method_groups_passed": 1,
+  "status": "passed",
+  "strict_source_bounds_require_nonzero_source": true,
+  "two_history_relative_weight_bound": "<2^-763",
+  "two_history_source_weighted_gram_bound": "<=2^-1526",
+  "whole_tail_strict_binary_bounds": [
+    "2^-832",
+    "2^-831"
+  ],
+  "whole_tail_upper_scaled_by_2pow832": "1120624/1000000",
+  "zero_staple_complete_source_squared_bound": "<=2^-1586"
+}
