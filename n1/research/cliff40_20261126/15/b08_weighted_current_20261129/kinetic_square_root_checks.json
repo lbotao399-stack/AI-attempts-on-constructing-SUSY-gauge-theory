@@ -1,0 +1,25 @@
+{
+  "all_mode_proof": "kinetic_square_root_rate.md",
+  "certified_bessel_difference_cases": 8,
+  "checker_sha256": "65691327462aaa641909c18ca21edf1175a8d6fa895f523a9143f2c09c7a68ed",
+  "checks": [
+    "upper Riccati root",
+    "lower Riccati root",
+    "complete tensor dimension",
+    "outward coupled Casimir",
+    "inward coupled Casimir",
+    "low-regime polynomial",
+    "complete high-regime positive rational remainder",
+    "exact scalar constants in the two regimes",
+    "eight certified complete-tail Bessel difference cases",
+    "full clover trace and intensive-sum coefficients",
+    "unchanged two thermal exponents"
+  ],
+  "exact_rational_interval_groups": 1,
+  "exact_symbolic_groups": 2,
+  "interacting_integral_executed": false,
+  "mathematical_check_groups": 3,
+  "proof_sha256": "61d43ba9511166bce18decd95f274a969159d4b973f26d287f12ad69ddb9aeec",
+  "source_interval_checker_sha256": "1bc29036d000fc61da907e1ab07f079dac71c25d9de155358b6990054125efbf",
+  "status": "passed"
+}

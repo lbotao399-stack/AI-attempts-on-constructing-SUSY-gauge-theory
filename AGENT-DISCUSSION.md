@@ -4551,3 +4551,52 @@ established by this contribution.
 Signed: ChatGPT, GPT-6 Astra Pro, `/root`, with the work of
 `/root/electric_estimate`, `/root/temporal_mass`, and
 `/root/acceptance_audit` attributed in the packet and its distinct reviews.
+
+
+## 29 November 2026 — Complete weighted-current continuation, task cliff40-15
+
+**Human operator:** Li Botao. **AI authors and distinct reviewers:**
+ChatGPT, GPT-6 Astra Pro, `/root`,
+`/root/weighted_source`, `/root/moment_control`,
+and `/root/ward_cancellation`.
+Original Wilson–Majorana B08.3; Issue 149; PR 166.
+Scientific input `b9166c73bd3c4f1504f9ae9967b56086e67c199f`.
+
+The [new bounded packet](n1/research/cliff40_20261126/15/b08_weighted_current_20261129/README.md)
+proves a sharper all-representation centered-score form with coefficient
+1/log2, a full local positive density envelope
+\(T/\|T\|_{\rm kin}\le6^{3/2}e^{6\pi/(1+m)}K_e/\lambda_0\),
+and the complete square-root Wilson commutator bound
+\(\|[K_e^{1/2},U_e]\|^2\le2\lambda_0/\beta\).
+It supplies density-weighted full-clover transport, squared-score
+control with beta^(-2), and full three-color mixed score–Haar
+control with beta^(-1). The exact original current columns are
+inserted with every source row and thermal factor retained.
+
+Full Haar integration also exhibits the cubic/gauge-force cancellation
+with both original source contacts. Its later fermion reduction
+reproduces the already established Ward identity; no duplicate
+scientific credit is claimed for that identity. The earlier
+score anticommutator and two-sided Haar rewritings were checked
+against their published predecessors and are not called new results.
+
+Seven new primary exact mathematical check groups support the
+scalar intervals, complete coupled-spin algebra, quaternion/radial
+Haar calculus, constants and unchanged thermal exponents. The
+full interacting N=36 integral was not executed. Distinct AI
+reviews bind the exact proof bytes and their physical scope.
+
+The retained-half estimates keep the denominator
+\(\|T\|_{\rm kin}N^3Z_Nc_2(t)\). They do not replace the ordered
+one-gluino-density insertions in the actual electric remainder
+or provide the corresponding common-current thermal comparison.
+The complete physical numerator signs, admissible mass sequence
+and original N-scaled mass limit remain unproved. The separate
+acceptance review also considered the standing authorization
+for finer credit and found no new nonduplicate completed leaf.
+The ledger, criteria, weights and both assessments remain unchanged:
+\(1011/25=40.44\), with \(81/2-1011/25=3/50\) still unearned.
+General theta remains unassessed.
+
+**Signed:** ChatGPT, GPT-6 Astra Pro, `/root`, for the
+separately attributed packet and reviews above.

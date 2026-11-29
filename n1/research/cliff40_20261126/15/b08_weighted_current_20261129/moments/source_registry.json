@@ -1,0 +1,45 @@
+{
+  "immutable_scientific_input": "b9166c73bd3c4f1504f9ae9967b56086e67c199f",
+  "sources": [
+    {
+      "source_path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/local_haar_current_transport.md",
+      "source_commit": "b9166c73bd3c4f1504f9ae9967b56086e67c199f",
+      "git_blob_sha1": "820f674de16035775130b823a60c11758a490cfb",
+      "local_path": "inputs/local_haar_current_transport.md",
+      "display_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b9166c73bd3c4f1504f9ae9967b56086e67c199f/n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/local_haar_current_transport.md",
+      "byte_count": 18285,
+      "sha256": "50105e8004662e81ce08fc589672b4caa4a6a631265adea99ba327c8f105c490",
+      "local_git_blob_sha1": "820f674de16035775130b823a60c11758a490cfb"
+    },
+    {
+      "source_path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/electric/weighted_canonical_row_transport.md",
+      "source_commit": "b9166c73bd3c4f1504f9ae9967b56086e67c199f",
+      "git_blob_sha1": "40bb03cde6a0e55fef4484787c19eccea982ba27",
+      "local_path": "inputs/weighted_canonical_row_transport.md",
+      "display_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b9166c73bd3c4f1504f9ae9967b56086e67c199f/n1/research/cliff40_20261126/15/b08_current_transport_20261129/electric/weighted_canonical_row_transport.md",
+      "byte_count": 18660,
+      "sha256": "430c56fa71a64c7cf42fc03666d488b986195a1d437a870ade4e02f5f7a3e7eb",
+      "local_git_blob_sha1": "40bb03cde6a0e55fef4484787c19eccea982ba27"
+    },
+    {
+      "source_path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/electric/symmetric_electric_density_remainder.md",
+      "source_commit": "b9166c73bd3c4f1504f9ae9967b56086e67c199f",
+      "git_blob_sha1": "633140c676049bac33e64edde34e805138742a9a",
+      "local_path": "inputs/symmetric_electric_density_remainder.md",
+      "display_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b9166c73bd3c4f1504f9ae9967b56086e67c199f/n1/research/cliff40_20261126/15/b08_current_transport_20261129/electric/symmetric_electric_density_remainder.md",
+      "byte_count": 12425,
+      "sha256": "d1bf1613e19ae3de497207476cc668d66dcb6b2f9ed4612c925bbfadad942ca2",
+      "local_git_blob_sha1": "633140c676049bac33e64edde34e805138742a9a"
+    },
+    {
+      "source_path": "n1/research/wilson_local_gauge_marginal/README.md",
+      "source_commit": "ecf4bf18270a3bc73b8352c063baa08c694e0895",
+      "git_blob_sha1": "8393ae439dccc08b75f87427447bc717fb9dd9af",
+      "local_path": "inputs/historical_local_gauge_marginal.md",
+      "display_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ecf4bf18270a3bc73b8352c063baa08c694e0895/n1/research/wilson_local_gauge_marginal/README.md",
+      "byte_count": 18620,
+      "sha256": "398c00e96b43e7e5b73c9c3cbd88e969fbdfc99b89dcfddc58681a2cc84b3a9b",
+      "local_git_blob_sha1": "8393ae439dccc08b75f87427447bc717fb9dd9af"
+    }
+  ]
+}

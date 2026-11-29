@@ -1,0 +1,65 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/ward_cancellation",
+  "human_operator": "Li Botao",
+  "input_commit": "b9166c73bd3c4f1504f9ae9967b56086e67c199f",
+  "sources": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/electric/complete_point_split_fierz.md",
+      "bytes": 10077,
+      "git_blob_sha1": "dbbbb294c19decb12dfedbf7c163d4e48723eda1",
+      "sha256": "0a0eb2e79a41ae339856d77f3595060de70f913a3b63717072c0811a99fe43a8",
+      "local_filename": "inputs/complete_point_split_fierz.md",
+      "input_commit": "b9166c73bd3c4f1504f9ae9967b56086e67c199f"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/exact_kinetic_placement.md",
+      "bytes": 13002,
+      "git_blob_sha1": "e28de0d620e754a6f6b657abe6eea04a14abf6ca",
+      "sha256": "e9f8d1749b1fddeccd31f37e01eeb3f70a2318e54cdce45e8b77e759cabed920",
+      "local_filename": "inputs/exact_kinetic_placement.md",
+      "input_commit": "b9166c73bd3c4f1504f9ae9967b56086e67c199f"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/current_and_ward.md",
+      "bytes": 17273,
+      "git_blob_sha1": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "local_filename": "inputs/current_and_ward.md",
+      "input_commit": "b9166c73bd3c4f1504f9ae9967b56086e67c199f"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/inputs/original_condition.md",
+      "bytes": 15030,
+      "git_blob_sha1": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "local_filename": "inputs/original_condition.md",
+      "input_commit": "b9166c73bd3c4f1504f9ae9967b56086e67c199f"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/shape/inputs/physical_current_discrete_wronskian.md",
+      "bytes": 17900,
+      "git_blob_sha1": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528",
+      "local_filename": "inputs/physical_current_discrete_wronskian.md",
+      "input_commit": "b9166c73bd3c4f1504f9ae9967b56086e67c199f"
+    }
+  ],
+  "downloaded_input_copies_are_local_cache_only": true,
+  "continuation_dependencies": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_weighted_current_20261129/moments/weighted_local_transport.md",
+      "sha256": "65a0242e51c8d5eeb4525891a670496aa7488c97cabc2350aa5f2d807e242e8c",
+      "bytes": 15146
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_weighted_current_20261129/source/sharper_centered_score_form.md",
+      "sha256": "424ddb7b4bdc24715698c7c76505fa0eb806d4bd68676529f6950fa37e186e2a",
+      "bytes": 12122
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_weighted_current_20261129/moments/weighted_score_and_haar_forms.md",
+      "sha256": "cdf58f968065b2cdff847de8e8101805e5124d824410fdc1d0c8e9ed8c3c7eff",
+      "bytes": 7289
+    }
+  ]
+}

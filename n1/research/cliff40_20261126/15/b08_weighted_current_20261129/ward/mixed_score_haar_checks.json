@@ -1,0 +1,27 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/ward_cancellation",
+  "human_operator": "Li Botao",
+  "scientific_input": "b9166c73bd3c4f1504f9ae9967b56086e67c199f",
+  "manuscript_sha256": "0fab316f40a3d5dc1eef26338a1fb7257dd7baba6203192cbf71fe05942e313d",
+  "primary_exact_check_groups": 3,
+  "exact_assertions": 43,
+  "groups": [
+    {
+      "name": "full_original_Haar_to_radial_kernels",
+      "exact_assertions": 18,
+      "passed": true
+    },
+    {
+      "name": "complete_radial_moment_coefficients",
+      "exact_assertions": 9,
+      "passed": true
+    },
+    {
+      "name": "all_label_mixed_bound_and_actual_powers",
+      "exact_assertions": 16,
+      "passed": true
+    }
+  ],
+  "physical_N36_integral_executed": false,
+  "physical_sign_or_tuning_proved": false
+}

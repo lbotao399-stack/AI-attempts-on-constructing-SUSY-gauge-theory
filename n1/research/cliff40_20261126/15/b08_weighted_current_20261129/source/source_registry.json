@@ -1,0 +1,52 @@
+{
+  "human_owner": "Li Botao (lbotao399-stack)",
+  "ai_author": "ChatGPT, GPT-6 Astra Pro, /root/weighted_source",
+  "task": "cliff40-15",
+  "issue": 149,
+  "pull_request": 166,
+  "branch": "work/149-joint-rg-defect-20261126",
+  "input_commit": "b9166c73bd3c4f1504f9ae9967b56086e67c199f",
+  "input_tree": "ba04ef079e4ca077620022e5cdaf6203f159560b",
+  "sources": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "b9166c73bd3c4f1504f9ae9967b56086e67c199f",
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/complete_adjoint_bilinear_and_score.md",
+      "git_blob_sha1": "3ed2f6fe864bbe0926cdd6a2c53373b87c7237e7",
+      "sha256": "9f023ec3fdf721876e3634f00f7443f1390bb7ff453d1df3f03530e75fce6b81",
+      "byte_count": 21607
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "b9166c73bd3c4f1504f9ae9967b56086e67c199f",
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/normalization/actual_current_logarithmic_normalization.md",
+      "git_blob_sha1": "6ddfebdf8bf9503cf610cc08bca8af00546bdbca",
+      "sha256": "1fec807efe643cbd79644f564f2e6354aa1089f536d3b9082c19aa7e597f38cc",
+      "byte_count": 22260
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "b9166c73bd3c4f1504f9ae9967b56086e67c199f",
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/exact_kinetic_placement.md",
+      "git_blob_sha1": "e28de0d620e754a6f6b657abe6eea04a14abf6ca",
+      "sha256": "e9f8d1749b1fddeccd31f37e01eeb3f70a2318e54cdce45e8b77e759cabed920",
+      "byte_count": 13002
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "b9166c73bd3c4f1504f9ae9967b56086e67c199f",
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/electric/symmetric_electric_density_remainder.md",
+      "git_blob_sha1": "633140c676049bac33e64edde34e805138742a9a",
+      "sha256": "d1bf1613e19ae3de497207476cc668d66dcb6b2f9ed4612c925bbfadad942ca2",
+      "byte_count": 12425
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "b9166c73bd3c4f1504f9ae9967b56086e67c199f",
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/electric/weighted_canonical_row_transport.md",
+      "git_blob_sha1": "40bb03cde6a0e55fef4484787c19eccea982ba27",
+      "sha256": "430c56fa71a64c7cf42fc03666d488b986195a1d437a870ade4e02f5f7a3e7eb",
+      "byte_count": 18660
+    }
+  ]
+}

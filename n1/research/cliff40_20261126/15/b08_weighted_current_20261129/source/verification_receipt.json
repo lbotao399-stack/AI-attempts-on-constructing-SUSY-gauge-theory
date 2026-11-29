@@ -1,0 +1,33 @@
+{
+  "human_owner": "Li Botao (lbotao399-stack)",
+  "actual_ai": "ChatGPT, GPT-6 Astra Pro, /root/weighted_source",
+  "scientific_input": "b9166c73bd3c4f1504f9ae9967b56086e67c199f",
+  "command": "python source/verify_centered_score.py",
+  "exit_code": 0,
+  "result": {
+    "all_mode_proof": "sharper_centered_score_form.md, equations (2)-(14)",
+    "exact_rational_interval_cases": 6,
+    "interacting_integral_executed": false,
+    "mathematical_check_groups": 1,
+    "status": "passed",
+    "strict_interval_inequalities": 12
+  },
+  "files": [
+    {
+      "path": "source/sharper_centered_score_form.md",
+      "sha256": "424ddb7b4bdc24715698c7c76505fa0eb806d4bd68676529f6950fa37e186e2a",
+      "bytes": 12122
+    },
+    {
+      "path": "source/source_registry.json",
+      "sha256": "0797c78129ef55cc1e98643c66db97d18d389f5208873555e9152b9a8d40afef",
+      "bytes": 2675
+    },
+    {
+      "path": "source/verify_centered_score.py",
+      "sha256": "1bc29036d000fc61da907e1ab07f079dac71c25d9de155358b6990054125efbf",
+      "bytes": 3657
+    }
+  ],
+  "scope": "Exact positive-series rational intervals support, but do not replace, the displayed all-mode proof. No original physical integral was executed and no credit is asserted."
+}
