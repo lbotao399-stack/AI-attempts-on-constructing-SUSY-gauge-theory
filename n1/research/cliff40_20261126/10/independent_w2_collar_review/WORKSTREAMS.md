@@ -1276,3 +1276,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [B08 exact signed mass-response target](20261129_b08_actual_mass_response/README.md): formulation via two copies of the same law and exact staggered symmetry boundary; no local Ward sign bracket inferred.
 
 - [C16 conditional Haar-fibre transport](c16_haar_fibre_transport/README.md): 860 exact rational cutoff checks; bounds same-fibre translations, not arbitrary physical terminal marks or threshold motion.
+
+- [B08 unmarked Wilson Pfaffian half-plane certificate](b08_pfaffian_halfplane/README.md): nonnegative bare mass coefficients; negative-axis sign sectors counted by real modes only. Twelve exact temporal-sector controls; no marked numerator or actual sign bracket.
