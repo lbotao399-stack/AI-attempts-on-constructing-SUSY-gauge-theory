@@ -1246,3 +1246,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [C15 bare receiver and first coarse Schur locality](20261129_c15_bare_receiver_coarse_schur/README.md): all-field exponential weights and exact first W=0 coefficient; next gap and interacting iterations still open.
 
 - [E07 native first and second Gauss heat shells](20261129_e07_native_gauss_heat_shells/README.md): tightens cutoff allowance without double-counting rungs; true denominator and G2 remain open.
+
+- [C16 first-order Haar and clipping boundaries](20261129_c16_principal_haar_boundary/README.md): no principal flux or matched clipping flux, but rough-decorated tag jumps remain.

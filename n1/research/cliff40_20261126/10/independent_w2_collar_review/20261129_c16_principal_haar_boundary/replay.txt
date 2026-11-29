@@ -1,0 +1,2 @@
+Command: python3 -I -B packet/verify.py
+100 exact cubic-shell checks; 6800 exact flux/tag checks
