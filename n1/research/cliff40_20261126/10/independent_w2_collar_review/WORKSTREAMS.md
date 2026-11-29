@@ -1226,3 +1226,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 2026-11-29 10:10 +08: E07 [exact 432-to-168 Bloch fold](e07_native_bloch_symmetry_fold/README.md); two verified symmetries preserve the marked angle across all local bonds, only one representative solved.
 
 - 2026-11-29 10:20 +08: C15 [finite-range second connected cumulant receiver](c15_second_connected_wick_receiver/README.md); actual one-link covariance derivative bounds with overlap-safe Wick replicas. Coefficient gauge-locality and uniform scales remain external inputs.
+
+- 2026-11-29 10:30 +08: E07 [exact charged RHS reduction](e07_native_bloch_port_stabilizers/README.md); 432 RHS reconstruct 168 representative sector blocks instead of 672, no additional native inverse.
