@@ -1,0 +1,15 @@
+{
+  "approximate_mark_lacks_original_coherent_adjoint": true,
+  "arcs": [
+    8,
+    20
+  ],
+  "arcs_swapped_norm": "279984713734620779546112/289",
+  "cross_terms_are_conjugates": true,
+  "first_cross_term": "283066981077473625075764 - 165811821585112622073195*I/17",
+  "mixed_difference": "375351169908537172378752/289",
+  "original_readout": "276639972818610583035052",
+  "scope": "Independent reviewer algebra check; complete four spinor outputs and four auxiliary operator states, not a physical Wilson configuration.",
+  "second_cross_term": "283066981077473625075764 + 165811821585112622073195*I/17",
+  "status": "passed"
+}

@@ -1,0 +1,571 @@
+{
+  "groups": {
+    "complete_finite_series_contact_derivatives": {
+      "records": [
+        {
+          "complete_mass_derivative": true,
+          "complete_ordered_gauge_derivative": true,
+          "depth": 1,
+          "gauge_inverse_shortcut_valid": false,
+          "gauge_tail_00_at_zero_mass": "-1/320",
+          "mass_inverse_shortcut_valid": true,
+          "mass_tail_00_at_zero_mass": "0"
+        },
+        {
+          "complete_mass_derivative": true,
+          "complete_ordered_gauge_derivative": true,
+          "depth": 2,
+          "gauge_inverse_shortcut_valid": false,
+          "gauge_tail_00_at_zero_mass": "-5/9216",
+          "mass_inverse_shortcut_valid": false,
+          "mass_tail_00_at_zero_mass": "1/2304"
+        },
+        {
+          "complete_mass_derivative": true,
+          "complete_ordered_gauge_derivative": true,
+          "depth": 3,
+          "gauge_inverse_shortcut_valid": false,
+          "gauge_tail_00_at_zero_mass": "-457/6635520",
+          "mass_inverse_shortcut_valid": false,
+          "mass_tail_00_at_zero_mass": "25/331776"
+        },
+        {
+          "complete_mass_derivative": true,
+          "complete_ordered_gauge_derivative": true,
+          "depth": 5,
+          "gauge_inverse_shortcut_valid": false,
+          "gauge_tail_00_at_zero_mass": "-111049/137594142720",
+          "mass_inverse_shortcut_valid": false,
+          "mass_tail_00_at_zero_mass": "7369/6879707136"
+        }
+      ],
+      "status": "passed"
+    },
+    "complete_source_row_and_tail_constants": {
+      "complete_clifford_dimensions": 4,
+      "local_row_bounds": {
+        "S0": 12,
+        "T0": 6,
+        "chi": 12
+      },
+      "planes": 6,
+      "readout_coefficient": 576,
+      "status": "passed",
+      "tail_coefficient_after_rounding": 6,
+      "tail_coefficient_before_rounding": "341/60"
+    },
+    "joint_current_normalized_error": {
+      "scope": "Exact error propagation; not physical central values.",
+      "signed_and_zero_determinant_cases": [
+        {
+          "common_bound": "1/2",
+          "determinant": "-5/2",
+          "error_vertices": 64,
+          "largest_normalized_error": "294908/339701761",
+          "numerator": "4",
+          "readouts": [
+            "1/2",
+            "1",
+            "-2",
+            "3",
+            "2",
+            "-1"
+          ]
+        },
+        {
+          "common_bound": "1/2",
+          "determinant": "0",
+          "error_vertices": 64,
+          "largest_normalized_error": "90111/67092481",
+          "numerator": "-3",
+          "readouts": [
+            "2",
+            "1",
+            "1",
+            "-1",
+            "2",
+            "1"
+          ]
+        },
+        {
+          "common_bound": "2",
+          "determinant": "0",
+          "error_vertices": 64,
+          "largest_normalized_error": "1327078/339701761",
+          "numerator": "-7",
+          "readouts": [
+            "-1",
+            "1/2",
+            "3",
+            "2",
+            "-2",
+            "1"
+          ]
+        },
+        {
+          "common_bound": "8",
+          "determinant": "0",
+          "error_vertices": 64,
+          "largest_normalized_error": "16386/4190209",
+          "numerator": "0",
+          "readouts": [
+            "0",
+            "1/4",
+            "0",
+            "1",
+            "0",
+            "1"
+          ]
+        }
+      ],
+      "status": "passed"
+    },
+    "prescribed_trajectory_depth_arithmetic": {
+      "arithmetic": "Exact rational atanh series with certified tail and outward dyadic rounding.",
+      "certified_depths": [
+        {
+          "L_N": 60560459986,
+          "N": 36,
+          "depth_before_ceiling_interval": [
+            "1117143306347666681107638218975/18446744073709551616",
+            "34910728323364583784613694343/576460752303423488"
+          ],
+          "fine_Majorana_dimension": 559872,
+          "normalized_error_bound": "1",
+          "p": 0,
+          "physical_Majorana_dimension": 20155392,
+          "physical_gauge_integral_evaluated": false
+        },
+        {
+          "L_N": 60560460022,
+          "N": 36,
+          "depth_before_ceiling_interval": [
+            "69821456688044328032346882809/1152921504606846976",
+            "1117143307008709248517550124945/18446744073709551616"
+          ],
+          "fine_Majorana_dimension": 559872,
+          "normalized_error_bound": "1/1296",
+          "p": 2,
+          "physical_Majorana_dimension": 20155392,
+          "physical_gauge_integral_evaluated": false
+        },
+        {
+          "L_N": 83462800143,
+          "N": 39,
+          "depth_before_ceiling_interval": [
+            "769808456947752297911441655967/9223372036854775808",
+            "1539616913895504595822883311935/18446744073709551616"
+          ],
+          "fine_Majorana_dimension": 711828,
+          "normalized_error_bound": "1/1521",
+          "p": 2,
+          "physical_Majorana_dimension": 27761292,
+          "physical_gauge_integral_evaluated": false
+        },
+        {
+          "L_N": 973529335627,
+          "N": 72,
+          "depth_before_ceiling_interval": [
+            "4489611625639832865367429775063/4611686018427387904",
+            "17958446502559331461469719100253/18446744073709551616"
+          ],
+          "fine_Majorana_dimension": 4478976,
+          "normalized_error_bound": "1/5184",
+          "p": 2,
+          "physical_Majorana_dimension": 322486272,
+          "physical_gauge_integral_evaluated": false
+        },
+        {
+          "L_N": 15638472797424,
+          "N": 144,
+          "depth_before_ceiling_interval": [
+            "288478905397740676786893807515025/18446744073709551616",
+            "144239452698870338393446903757513/9223372036854775808"
+          ],
+          "fine_Majorana_dimension": 35831808,
+          "normalized_error_bound": "1/429981696",
+          "p": 4,
+          "physical_Majorana_dimension": 5159780352,
+          "physical_gauge_integral_evaluated": false
+        }
+      ],
+      "constant_product": 146767085568,
+      "status": "passed"
+    },
+    "singular_and_nonsingular_full_Berezin_sources": {
+      "cases": [
+        {
+          "case": "invertible",
+          "complete_outputs": [
+            {
+              "coefficient": "3172*I/867",
+              "matrix_direction_derivative": "-6719*I/2601",
+              "perturbed_difference": "-3568939*I/42614784",
+              "probe_spinor": 0,
+              "source_spinor": 0
+            },
+            {
+              "coefficient": "224/867",
+              "matrix_direction_derivative": "-577/2601",
+              "perturbed_difference": "-16459/2367488",
+              "probe_spinor": 1,
+              "source_spinor": 0
+            },
+            {
+              "coefficient": "6756*I/289",
+              "matrix_direction_derivative": "4531*I/867",
+              "perturbed_difference": "6987545*I/42614784",
+              "probe_spinor": 2,
+              "source_spinor": 0
+            },
+            {
+              "coefficient": "-856/867",
+              "matrix_direction_derivative": "-4141/2601",
+              "perturbed_difference": "-7109/147968",
+              "probe_spinor": 3,
+              "source_spinor": 0
+            },
+            {
+              "coefficient": "-1688/867",
+              "matrix_direction_derivative": "97/867",
+              "perturbed_difference": "17161/5326848",
+              "probe_spinor": 0,
+              "source_spinor": 1
+            },
+            {
+              "coefficient": "-20492*I/867",
+              "matrix_direction_derivative": "-9517*I/1734",
+              "perturbed_difference": "-7320959*I/42614784",
+              "probe_spinor": 1,
+              "source_spinor": 1
+            },
+            {
+              "coefficient": "192/289",
+              "matrix_direction_derivative": "-638/867",
+              "perturbed_difference": "-485861/21307392",
+              "probe_spinor": 2,
+              "source_spinor": 1
+            },
+            {
+              "coefficient": "-836*I/867",
+              "matrix_direction_derivative": "-7375*I/1734",
+              "perturbed_difference": "-5741171*I/42614784",
+              "probe_spinor": 3,
+              "source_spinor": 1
+            },
+            {
+              "coefficient": "-3070*I/867",
+              "matrix_direction_derivative": "-29899*I/10404",
+              "perturbed_difference": "-3978793*I/42614784",
+              "probe_spinor": 0,
+              "source_spinor": 2
+            },
+            {
+              "coefficient": "-20/867",
+              "matrix_direction_derivative": "5824/2601",
+              "perturbed_difference": "728351/10653696",
+              "probe_spinor": 1,
+              "source_spinor": 2
+            },
+            {
+              "coefficient": "78*I/289",
+              "matrix_direction_derivative": "53869*I/10404",
+              "perturbed_difference": "2328533*I/14204928",
+              "probe_spinor": 2,
+              "source_spinor": 2
+            },
+            {
+              "coefficient": "448/867",
+              "matrix_direction_derivative": "173/578",
+              "perturbed_difference": "71845/7102464",
+              "probe_spinor": 3,
+              "source_spinor": 2
+            },
+            {
+              "coefficient": "776/289",
+              "matrix_direction_derivative": "-5807/5202",
+              "perturbed_difference": "-245591/7102464",
+              "probe_spinor": 0,
+              "source_spinor": 3
+            },
+            {
+              "coefficient": "-22*I/289",
+              "matrix_direction_derivative": "-113809*I/10404",
+              "perturbed_difference": "-4884701*I/14204928",
+              "probe_spinor": 1,
+              "source_spinor": 3
+            },
+            {
+              "coefficient": "-84/289",
+              "matrix_direction_derivative": "-6643/2601",
+              "perturbed_difference": "-213223/2663424",
+              "probe_spinor": 2,
+              "source_spinor": 3
+            },
+            {
+              "coefficient": "-3322*I/289",
+              "matrix_direction_derivative": "-36779*I/10404",
+              "perturbed_difference": "-529605*I/4734976",
+              "probe_spinor": 3,
+              "source_spinor": 3
+            }
+          ],
+          "nonzero_direction_derivatives": 16,
+          "nonzero_source_outputs": 16,
+          "source_outputs": 16,
+          "vacuum_pfaffian": "-24"
+        },
+        {
+          "case": "one_zero_pair",
+          "complete_outputs": [
+            {
+              "coefficient": "3172*I/867",
+              "matrix_direction_derivative": "-6719*I/2601",
+              "perturbed_difference": "-3568939*I/42614784",
+              "probe_spinor": 0,
+              "source_spinor": 0
+            },
+            {
+              "coefficient": "224/867",
+              "matrix_direction_derivative": "-577/2601",
+              "perturbed_difference": "-16459/2367488",
+              "probe_spinor": 1,
+              "source_spinor": 0
+            },
+            {
+              "coefficient": "6756*I/289",
+              "matrix_direction_derivative": "4531*I/867",
+              "perturbed_difference": "6987545*I/42614784",
+              "probe_spinor": 2,
+              "source_spinor": 0
+            },
+            {
+              "coefficient": "-856/867",
+              "matrix_direction_derivative": "-4141/2601",
+              "perturbed_difference": "-7109/147968",
+              "probe_spinor": 3,
+              "source_spinor": 0
+            },
+            {
+              "coefficient": "-1688/867",
+              "matrix_direction_derivative": "97/867",
+              "perturbed_difference": "17161/5326848",
+              "probe_spinor": 0,
+              "source_spinor": 1
+            },
+            {
+              "coefficient": "-20492*I/867",
+              "matrix_direction_derivative": "-9517*I/1734",
+              "perturbed_difference": "-7320959*I/42614784",
+              "probe_spinor": 1,
+              "source_spinor": 1
+            },
+            {
+              "coefficient": "192/289",
+              "matrix_direction_derivative": "-638/867",
+              "perturbed_difference": "-485861/21307392",
+              "probe_spinor": 2,
+              "source_spinor": 1
+            },
+            {
+              "coefficient": "-836*I/867",
+              "matrix_direction_derivative": "-7375*I/1734",
+              "perturbed_difference": "-5741171*I/42614784",
+              "probe_spinor": 3,
+              "source_spinor": 1
+            },
+            {
+              "coefficient": "0",
+              "matrix_direction_derivative": "173*I/867",
+              "perturbed_difference": "266711*I/42614784",
+              "probe_spinor": 0,
+              "source_spinor": 2
+            },
+            {
+              "coefficient": "0",
+              "matrix_direction_derivative": "640/289",
+              "perturbed_difference": "241285/3551232",
+              "probe_spinor": 1,
+              "source_spinor": 2
+            },
+            {
+              "coefficient": "0",
+              "matrix_direction_derivative": "4343*I/867",
+              "perturbed_difference": "2245205*I/14204928",
+              "probe_spinor": 2,
+              "source_spinor": 2
+            },
+            {
+              "coefficient": "0",
+              "matrix_direction_derivative": "-18/289",
+              "perturbed_difference": "-43441/21307392",
+              "probe_spinor": 3,
+              "source_spinor": 2
+            },
+            {
+              "coefficient": "0",
+              "matrix_direction_derivative": "-308/289",
+              "perturbed_difference": "-709589/21307392",
+              "probe_spinor": 0,
+              "source_spinor": 3
+            },
+            {
+              "coefficient": "0",
+              "matrix_direction_derivative": "-9544*I/867",
+              "perturbed_difference": "-4915957*I/14204928",
+              "probe_spinor": 1,
+              "source_spinor": 3
+            },
+            {
+              "coefficient": "0",
+              "matrix_direction_derivative": "-2276/867",
+              "perturbed_difference": "-3425/41616",
+              "probe_spinor": 2,
+              "source_spinor": 3
+            },
+            {
+              "coefficient": "0",
+              "matrix_direction_derivative": "-1600*I/867",
+              "perturbed_difference": "-821063*I/14204928",
+              "probe_spinor": 3,
+              "source_spinor": 3
+            }
+          ],
+          "nonzero_direction_derivatives": 16,
+          "nonzero_source_outputs": 8,
+          "source_outputs": 16,
+          "vacuum_pfaffian": "0"
+        },
+        {
+          "case": "two_zero_pairs",
+          "complete_outputs": [
+            {
+              "coefficient": "0",
+              "matrix_direction_derivative": "-3083*I/867",
+              "perturbed_difference": "-4858891*I/42614784",
+              "probe_spinor": 0,
+              "source_spinor": 0
+            },
+            {
+              "coefficient": "0",
+              "matrix_direction_derivative": "-16/867",
+              "perturbed_difference": "-1371/2367488",
+              "probe_spinor": 1,
+              "source_spinor": 0
+            },
+            {
+              "coefficient": "0",
+              "matrix_direction_derivative": "533*I/289",
+              "perturbed_difference": "792403*I/14204928",
+              "probe_spinor": 2,
+              "source_spinor": 0
+            },
+            {
+              "coefficient": "0",
+              "matrix_direction_derivative": "-86/51",
+              "perturbed_difference": "-1415/27744",
+              "probe_spinor": 3,
+              "source_spinor": 0
+            },
+            {
+              "coefficient": "0",
+              "matrix_direction_derivative": "106/867",
+              "perturbed_difference": "18977/5326848",
+              "probe_spinor": 0,
+              "source_spinor": 1
+            },
+            {
+              "coefficient": "0",
+              "matrix_direction_derivative": "-1372*I/867",
+              "perturbed_difference": "-2022703*I/42614784",
+              "probe_spinor": 1,
+              "source_spinor": 1
+            },
+            {
+              "coefficient": "0",
+              "matrix_direction_derivative": "-10/867",
+              "perturbed_difference": "-1005/2367488",
+              "probe_spinor": 2,
+              "source_spinor": 1
+            },
+            {
+              "coefficient": "0",
+              "matrix_direction_derivative": "-4360*I/867",
+              "perturbed_difference": "-397747*I/2506752",
+              "probe_spinor": 3,
+              "source_spinor": 1
+            },
+            {
+              "coefficient": "0",
+              "matrix_direction_derivative": "173*I/867",
+              "perturbed_difference": "266711*I/42614784",
+              "probe_spinor": 0,
+              "source_spinor": 2
+            },
+            {
+              "coefficient": "0",
+              "matrix_direction_derivative": "640/289",
+              "perturbed_difference": "241285/3551232",
+              "probe_spinor": 1,
+              "source_spinor": 2
+            },
+            {
+              "coefficient": "0",
+              "matrix_direction_derivative": "4343*I/867",
+              "perturbed_difference": "2245205*I/14204928",
+              "probe_spinor": 2,
+              "source_spinor": 2
+            },
+            {
+              "coefficient": "0",
+              "matrix_direction_derivative": "-18/289",
+              "perturbed_difference": "-43441/21307392",
+              "probe_spinor": 3,
+              "source_spinor": 2
+            },
+            {
+              "coefficient": "0",
+              "matrix_direction_derivative": "-308/289",
+              "perturbed_difference": "-709589/21307392",
+              "probe_spinor": 0,
+              "source_spinor": 3
+            },
+            {
+              "coefficient": "0",
+              "matrix_direction_derivative": "-9544*I/867",
+              "perturbed_difference": "-4915957*I/14204928",
+              "probe_spinor": 1,
+              "source_spinor": 3
+            },
+            {
+              "coefficient": "0",
+              "matrix_direction_derivative": "-2276/867",
+              "perturbed_difference": "-3425/41616",
+              "probe_spinor": 2,
+              "source_spinor": 3
+            },
+            {
+              "coefficient": "0",
+              "matrix_direction_derivative": "-1600*I/867",
+              "perturbed_difference": "-821063*I/14204928",
+              "probe_spinor": 3,
+              "source_spinor": 3
+            }
+          ],
+          "nonzero_direction_derivatives": 16,
+          "nonzero_source_outputs": 0,
+          "source_outputs": 16,
+          "vacuum_pfaffian": "0"
+        }
+      ],
+      "scope": "Auxiliary complete 8-variable polynomials, not physical gauge configurations.",
+      "status": "passed"
+    }
+  },
+  "original_SU2_Wilson_integrals_evaluated": 0,
+  "physical_response_determinant_exclusion": false,
+  "scientific_method_groups": 5,
+  "scope": "Exact finite algebra and cutoff arithmetic supporting the all-N analytic bound.",
+  "status": "passed",
+  "tuned_family_proved": false
+}

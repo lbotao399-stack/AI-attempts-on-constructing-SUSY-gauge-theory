@@ -1,0 +1,45 @@
+{
+  "AI_system": "ChatGPT, GPT-6 Astra Pro",
+  "author": "bv_block_36",
+  "human_operator": "Li Botao",
+  "input_commit": "e0af6b5b5d20183686d12ec51de5a99071bc8364",
+  "input_tree": "d0f4f5656202495ba9080183d5d6707f016ca63e",
+  "inputs": [
+    {
+      "bytes": 17304,
+      "git_blob": "b5126df59531c743478bc4d5bfb0d58d83f83016",
+      "local_file": "inputs/compatible_temporal_bv_block.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_ward_20261129/blocking/compatible_temporal_bv_block.md",
+      "sha256": "cd174f669d917ee552b8969c2ee5d99764ade9dd454b8ba68138e87ca64d2a8c"
+    },
+    {
+      "bytes": 18205,
+      "git_blob": "db087c533ae4e1c2a1086de89c35f8ab1616825d",
+      "local_file": "inputs/matched_finite_bv_stokes.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_ward_20261129/bv/matched_finite_bv_stokes.md",
+      "sha256": "9df4793e750b8045220ea2134893f50a040ed3ab628f1fda5fd6a6cce09ccef0"
+    },
+    {
+      "bytes": 17273,
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "local_file": "inputs/current_and_ward.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_ward_20261129/bv/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 15030,
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "local_file": "inputs/original_condition.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_ward_20261129/bv/inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "bytes": 11249,
+      "git_blob": "8261e7faf6e091ec349537aafd12b888e89cb17b",
+      "local_file": "inputs/source_link_derivative.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_ward_20261129/bv/inputs/source_link_derivative.md",
+      "sha256": "2596485c502986323b703267e1dd90e0053a6be8c09a3d4edcea6ba0fdf8154f"
+    }
+  ],
+  "task": "cliff40-15"
+}

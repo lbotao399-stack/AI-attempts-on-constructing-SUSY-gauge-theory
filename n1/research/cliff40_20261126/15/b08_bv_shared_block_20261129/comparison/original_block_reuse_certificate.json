@@ -1,0 +1,82 @@
+{
+  "groups": {
+    "complete_mass_response": {
+      "direct_derivative_equals_full_insertion_equals_blocked_response": true,
+      "fine_polynomial_mass_contact_kept": true,
+      "retained_mass_contact_kept": true,
+      "source_families_including_vacuum": 49
+    },
+    "kernel_strata": {
+      "auxiliary_full_corank_at_zero_mass": 4,
+      "auxiliary_retained_corank_at_zero_mass": 4,
+      "fine_pfaffian_zero_test_mass_outside_physical_scope": "-2",
+      "ordered_four_source_subset": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "ordered_four_source_value_at_zero_mass": "10",
+      "surviving_highest_interface_coefficient_at_fine_zero": "1",
+      "vanishing_two_source_subsets_at_zero_mass": 15
+    },
+    "shared_interface_polynomial": {
+      "auxiliary_fine_dimension": 4,
+      "auxiliary_retained_dimension": 6,
+      "coefficient_degree_inventory": {
+        "0": {
+          "coefficient_count": 1,
+          "max_mass_degree": 2
+        },
+        "2": {
+          "coefficient_count": 5,
+          "max_mass_degree": 1
+        },
+        "4": {
+          "coefficient_count": 1,
+          "max_mass_degree": 0
+        }
+      },
+      "complete_even_retained_source_subsets": 32,
+      "direct_exterior_equals_fine_pushforward_equals_complementary_minors": true,
+      "fine_vacuum_pfaffian_coefficients": [
+        "10",
+        "7",
+        "1"
+      ],
+      "four_probe_outputs_retained": 4,
+      "highest_interface_coefficient": "1",
+      "ordered_sink_probe_pairs": 48
+    },
+    "uniform_shear_and_original_dimensions": {
+      "actual_dimensions": {
+        "blocked_probe_degree_bound": 559873,
+        "cubic_sink_probe_degree_bound": 559876,
+        "cubic_sink_probe_mass_degree_bound": 559878,
+        "fine_majorana_positions": 559872,
+        "full_majorana_positions": 20155392,
+        "largest_fine_pair_count": 279936,
+        "linear_sink_probe_degree_bound": 559874,
+        "retained_majorana_positions": 19595520
+      },
+      "exact_auxiliary_shear_checks_at_masses": [
+        "-1/2592",
+        "0",
+        "1/2592"
+      ],
+      "original_period": 36,
+      "positive_two_by_two_minor": "6697732/6713281",
+      "squared_cross_bound": "6718464/6713281",
+      "uniform_matrix_condition_number_factor": 9,
+      "uniform_singular_value_factor": 3
+    }
+  },
+  "input_commit": "e0af6b5b5d20183686d12ec51de5a99071bc8364",
+  "physical_response_determinant_excluded": false,
+  "physical_signed_center_evaluated": false,
+  "scientific_groups": 4,
+  "scope": "Exact auxiliary Berezin/Pfaffian algebra and original dimension arithmetic; no Wilson gauge integral or timing claim.",
+  "score_increment_claimed": "0",
+  "status": "passed",
+  "tuned_mass_constructed": false
+}

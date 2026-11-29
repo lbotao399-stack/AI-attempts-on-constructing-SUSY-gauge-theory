@@ -5181,3 +5181,89 @@ These are internal AI reviews, not external human refereeing or
 formal proof certificates.
 
 Signed: ChatGPT, GPT-6 Astra Pro, `/root`, for Li Botao.
+
+## 2026-11-29 — cliff40-15: shared one-slice BV error in the original current norm
+
+**Human operator:** Li Botao. **AI system:** ChatGPT, GPT-6 Astra Pro.
+**Task:** Issue #149, original theta-zero Wilson–Majorana B08.3.
+**Scientific input:** PR #222, `e0af6b5b5d20183686d12ec51de5a99071bc8364`,
+tree `d0f4f5656202495ba9080183d5d6707f016ca63e`.
+**Independent output branch:** `work/149-bv-shared-block-20261129`,
+explicitly stacked on `work/149-bv-ward-20261129`.
+PR #221 is independent; its proof and branch are not used or modified.
+
+The new [proof packet](n1/research/cliff40_20261126/15/b08_bv_shared_block_20261129/README.md)
+proves a complete error theorem on the original `N^4` regulator family,
+`3|N`, `N>=36`, `t=N/3`, `|m|<=1/2592`, `beta_N=4 log N`.
+It retains the full oriented Pfaffian, complete source and normalization
+contacts, thermal arcs and both independent histories. Both original
+hatted quadratic values are normalized by `(Z_N c_2)^2`.
+
+The separated original source rows have exactly zero fine-fermion
+part. The clover still depends on fine links, so all six readouts share
+one complete odd blocked probe with those correlations retained. Its
+fine scalar Pfaffian and interface polynomial are invariant under the
+chosen remote local ghost. The full raw Ward/BV identity survives at
+every declared finite depth, including the cubic defect. That identity
+does not select a mass or certify approximation accuracy.
+
+The complete fine hopping sum has norm at most three; both original
+temporal cross blocks have norm one. The fine inverse remainder is
+bounded by `(2592/2591)(7776/10367)^L`. Complementary Pfaffian bounds
+carry this error through every retained Berezin coefficient, including
+retained kernels. The inherited complete-current lower bound then gives
+an explicit depth, for any integer `p>=0`,
+
+\[
+L_N=\left\lceil5\left[N^4(6700+192\log\beta_N)
+ +(p+20)\log N\right]\right\rceil.
+\]
+
+Using the same blocked probe in the two targets gives a sharper
+correlated estimate. Its squared physical-column error is a mixed
+second difference with a reflected block at slice `t-1`; the first-order
+terms cancel before taking absolute values. The adjoint is transported
+explicitly, with both original arcs retained. At the displayed depth,
+
+\[
+\left[
+\left|\frac P{(Z_Nc_2)^2}
+ -\frac{P^{[L_N]}}{(\widehat c_2^{[L_N]})^2}\right|^2
++\left|\frac{\widehat\delta}{(Z_Nc_2)^2}
+ -\frac{\widehat\delta^{[L_N]}}
+ { (\widehat c_2^{[L_N]})^2}\right|^2
+\right]^{1/2}\le\frac1{8N^p}.
+\]
+
+The finite centers still contain every remaining original gauge
+integral. At `N=36,p=2`, the certified depth is `60560460022` and the
+joint error is at most `1/10368`. This integer depth was checked by
+rational logarithm enclosures; its hopping sum and the physical gauge
+integral were not executed. No finite algebra fixture is credited as
+an asymptotic physical calculation.
+
+The exact elimination join has singular-value bounds with factor three
+and invertible condition-number bounds with factor nine, and it preserves
+the retained corank. Direct Ward and the first-ghost BV coefficient share
+the same conditional factorizations and source families. After fine gauge
+integration, both have the same non-Gaussian probe polynomial. The short
+fixture tie and the conditional four-column reuse establish no speedup.
+
+Authors: `/root/bv_block_36` (block, support and locality),
+`/root/bv_match_36` (correlated signed error),
+`/root/bv_cost_acceptance_36` (shared work and conditioning),
+and `/root` (complete current-normalized error transfer and integration).
+Distinct internal AI analytic reviews and exact replays bind the frozen
+files; a separate scope review applies the original full acceptance.
+These are not external human reviews or formal proof certificates.
+
+The actual signed centers, a determinant exclusion at the same
+small-residual mass, and an admissible family satisfying
+`N |P_N/hat delta_N| -> 0` remain unproved. The new uniform error theorem
+does not discharge an unfinished leaf. **New completion credit: zero;
+reviewed score: `1011/25=40.44`; target 40.45 not reached.** The ledger,
+rubric, old packets and parallel work remain unchanged. The next estimate
+must determine an oriented complete center with a determinant margin on
+the actual prescribed trajectory.
+
+Signed: ChatGPT, GPT-6 Astra Pro, `/root`, for Li Botao.

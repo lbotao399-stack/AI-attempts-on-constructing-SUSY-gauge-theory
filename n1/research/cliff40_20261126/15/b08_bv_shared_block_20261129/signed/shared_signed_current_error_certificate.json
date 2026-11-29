@@ -1,0 +1,157 @@
+{
+  "admissible_tuned_family_constructed": false,
+  "groups": {
+    "common_probe_signed_two_history_cancellations": {
+      "conditional_weights": [
+        "2",
+        "-1"
+      ],
+      "constant_common_factor_cancels": true,
+      "field_dependent_factor_does_not_cancel": true,
+      "incorrect_same_history_P": "7",
+      "mass_and_electric_electric_cancellations_exact": true,
+      "scope": "Signed algebra fixture only; no physical endpoint evidence.",
+      "two_history_P": "21"
+    },
+    "complete_Clifford_reality_and_two_readout_signs": {
+      "passed": true
+    },
+    "exact_constants_and_original_reflected_support": {
+      "both_summed_norm_rows_before_normalization": "576*N^3",
+      "calibrated_column_constant": "1/32",
+      "joint_Euclidean_bound_constant": "1/8",
+      "mixed_coefficient_at_minimum_N": "489529/3600",
+      "normalized_tensor_constant": "65/1024",
+      "original_norm_denominator": "N^3*hat_c2",
+      "strict_upper_coefficient": 144,
+      "support_checks": [
+        {
+          "N": 36,
+          "boundary_sets": [
+            [
+              0,
+              2
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "fine_slices": [
+            1,
+            11
+          ],
+          "t": 12,
+          "unmarked_arcs": [
+            8,
+            20
+          ]
+        },
+        {
+          "N": 39,
+          "boundary_sets": [
+            [
+              0,
+              2
+            ],
+            [
+              11,
+              13
+            ]
+          ],
+          "fine_slices": [
+            1,
+            12
+          ],
+          "t": 13,
+          "unmarked_arcs": [
+            9,
+            22
+          ]
+        },
+        {
+          "N": 42,
+          "boundary_sets": [
+            [
+              0,
+              2
+            ],
+            [
+              12,
+              14
+            ]
+          ],
+          "fine_slices": [
+            1,
+            13
+          ],
+          "t": 14,
+          "unmarked_arcs": [
+            10,
+            24
+          ]
+        },
+        {
+          "N": 96,
+          "boundary_sets": [
+            [
+              0,
+              2
+            ],
+            [
+              30,
+              32
+            ]
+          ],
+          "fine_slices": [
+            1,
+            31
+          ],
+          "t": 32,
+          "unmarked_arcs": [
+            28,
+            60
+          ]
+        }
+      ]
+    },
+    "full_mixed_Pfaffian_second_difference": {
+      "all_terms_have_both_error_factors": true,
+      "complete_mixed_difference": "-3*first**2*second**2/3536000 + 33*first**2*second/3536000 - 3*first*second**2/141440 + 57*first*second/208000",
+      "first_order_common_depth_term": "0",
+      "physical_inverse_used": false,
+      "retained_matrix_size": 8,
+      "surviving_kernel_source_minor": "6",
+      "two_disjoint_schur_changes": true
+    },
+    "non_self_dual_mark_sewing_and_joint_tensor": {
+      "approximate_mark_assumed_self_dual": false,
+      "both_original_readouts": true,
+      "complete_auxiliary_Hilbert_dimension": 4,
+      "four_spinor_outputs": 4,
+      "missing_sqrt2_for_raw_tensor_detected": true,
+      "reflected_second_difference_exact": true,
+      "same_tensor_both_signed_errors": true,
+      "scope": "Exact complete finite operator algebra; not a Wilson physical center.",
+      "signed_target_Gram_unchanged_under_both_target_reversal": true,
+      "thermal_period_used_in_arcs": 36,
+      "unmarked_arcs": [
+        8,
+        20
+      ],
+      "wrong_swapped_arcs_detected": true,
+      "wrong_unreflected_mark_detected": true
+    }
+  },
+  "new_completion_credit": "0",
+  "original_N36_gauge_integral_evaluated": false,
+  "physical_determinant_exclusion": false,
+  "provenance": {
+    "input_count": 4,
+    "passed": true
+  },
+  "provenance_groups": 1,
+  "scientific_method_groups": 5,
+  "signed_physical_center_evaluated": false,
+  "status": "passed"
+}

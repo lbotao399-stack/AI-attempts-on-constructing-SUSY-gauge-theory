@@ -1,0 +1,256 @@
+{
+  "groups": {
+    "complete_spinor_directional_and_cross_block_norms": {
+      "both_cross_block_norms": "1",
+      "complete_coordinates_per_cycle": 432,
+      "nine_original_link_derivative_operator_norms": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "nine_original_link_derivative_trace_norms": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "original_period_directional_cycle": 36,
+      "three_directional_hoppings_unitary": true
+    },
+    "full_Clifford_closed_path_Pfaffian_coefficient": {
+      "all_full_spinor_paths": {
+        "1": {
+          "closed_rooted_paths": 0,
+          "nonzero_spin_traces": 0,
+          "spin_trace_sum": "0"
+        },
+        "2": {
+          "closed_rooted_paths": 6,
+          "nonzero_spin_traces": 0,
+          "spin_trace_sum": "0"
+        },
+        "3": {
+          "closed_rooted_paths": 0,
+          "nonzero_spin_traces": 0,
+          "spin_trace_sum": "0"
+        },
+        "4": {
+          "closed_rooted_paths": 90,
+          "nonzero_spin_traces": 24,
+          "spin_trace_sum": "-12"
+        }
+      },
+      "coefficient_in_log_Pfaffian": "1/[2(4+m)^4]",
+      "coefficient_per_positive_adjoint_plaquette_in_Tr_H4": "-4",
+      "original_period_precludes_short_winding": true
+    },
+    "original_separated_support_and_common_probe": {
+      "all_source_fine_rows_zero": true,
+      "local_ghost_annihilates_fine_and_boundary_data": true,
+      "records": [
+        {
+          "cut": 12,
+          "fine_majorana_coordinates": 559872,
+          "odd_probe_maximum_degree": 559873,
+          "period": 36,
+          "probe_gauge_endpoint_slices": [
+            0,
+            1,
+            35
+          ],
+          "sink_gauge_endpoint_slices": {
+            "11": [
+              10,
+              11,
+              12
+            ],
+            "12": [
+              11,
+              12,
+              13
+            ],
+            "13": [
+              12,
+              13,
+              14
+            ]
+          },
+          "source_fermion_slices": [
+            0,
+            12,
+            11,
+            13
+          ],
+          "unmarked_original_arcs": [
+            22,
+            10
+          ],
+          "vacuum_interface_maximum_degree": 559872
+        },
+        {
+          "cut": 13,
+          "fine_majorana_coordinates": 711828,
+          "odd_probe_maximum_degree": 711829,
+          "period": 39,
+          "probe_gauge_endpoint_slices": [
+            0,
+            1,
+            38
+          ],
+          "sink_gauge_endpoint_slices": {
+            "12": [
+              11,
+              12,
+              13
+            ],
+            "13": [
+              12,
+              13,
+              14
+            ],
+            "14": [
+              13,
+              14,
+              15
+            ]
+          },
+          "source_fermion_slices": [
+            0,
+            13,
+            12,
+            14
+          ],
+          "unmarked_original_arcs": [
+            24,
+            11
+          ],
+          "vacuum_interface_maximum_degree": 711828
+        },
+        {
+          "cut": 24,
+          "fine_majorana_coordinates": 4478976,
+          "odd_probe_maximum_degree": 4478977,
+          "period": 72,
+          "probe_gauge_endpoint_slices": [
+            0,
+            1,
+            71
+          ],
+          "sink_gauge_endpoint_slices": {
+            "23": [
+              22,
+              23,
+              24
+            ],
+            "24": [
+              23,
+              24,
+              25
+            ],
+            "25": [
+              24,
+              25,
+              26
+            ]
+          },
+          "source_fermion_slices": [
+            0,
+            24,
+            23,
+            25
+          ],
+          "unmarked_original_arcs": [
+            46,
+            22
+          ],
+          "vacuum_interface_maximum_degree": 4478976
+        }
+      ],
+      "source_clover_fine_gauge_dependence_retained": true
+    },
+    "retained_source_factorization_and_nonzero_mass_contacts": {
+      "all_source_fine_rows_zero": true,
+      "full_skew_rank": 4,
+      "full_vacuum_Pfaffian_at_base": "0",
+      "mass_score_and_boundary_quadratic_contact_nonzero": true,
+      "retained_skew_corank": 4,
+      "retained_skew_rank": 0,
+      "scope": "Eight-position exterior-algebra method check only",
+      "source_mean_corrections_zero": true,
+      "surviving_four_retained_source_coefficient": "239/15",
+      "two_source_mass_derivative_at_base": "-57487/3585"
+    },
+    "uniform_remainder_and_derivative_constants": {
+      "cutoffs_computed_without_floating_point_logs": [
+        {
+          "accuracy_p": 1,
+          "exact_logarithmic_cutoff_L": 63,
+          "fine_log_error_strictly_below": "1/36",
+          "fine_mass_score_error_strictly_below": "1/36",
+          "period": 36
+        },
+        {
+          "accuracy_p": 2,
+          "exact_logarithmic_cutoff_L": 75,
+          "fine_log_error_strictly_below": "1/1296",
+          "fine_mass_score_error_strictly_below": "1/1296",
+          "period": 36
+        },
+        {
+          "accuracy_p": 1,
+          "exact_logarithmic_cutoff_L": 64,
+          "fine_log_error_strictly_below": "1/39",
+          "fine_mass_score_error_strictly_below": "1/39",
+          "period": 39
+        },
+        {
+          "accuracy_p": 2,
+          "exact_logarithmic_cutoff_L": 77,
+          "fine_log_error_strictly_below": "1/1521",
+          "fine_mass_score_error_strictly_below": "1/1521",
+          "period": 39
+        },
+        {
+          "accuracy_p": 1,
+          "exact_logarithmic_cutoff_L": 75,
+          "fine_log_error_strictly_below": "1/72",
+          "fine_mass_score_error_strictly_below": "1/72",
+          "period": 72
+        },
+        {
+          "accuracy_p": 2,
+          "exact_logarithmic_cutoff_L": 90,
+          "fine_log_error_strictly_below": "1/5184",
+          "fine_mass_score_error_strictly_below": "1/5184",
+          "period": 72
+        }
+      ],
+      "fine_inverse_prefactor": "2592/2591",
+      "geometric_mass_and_gauge_derivatives": true,
+      "log_tail_prefactor": "62202/2591",
+      "uniform_ratio": "7776/10367"
+    }
+  },
+  "input_commit": "e0af6b5b5d20183686d12ec51de5a99071bc8364",
+  "new_completion_credit": "0",
+  "original_physical_gauge_integral_evaluated": false,
+  "physical_signed_center_computed": false,
+  "provenance": {
+    "verified_input_blobs": 5
+  },
+  "provenance_groups": 1,
+  "scientific_method_groups": 5,
+  "status": "passed",
+  "tuned_mass_family_constructed": false
+}
