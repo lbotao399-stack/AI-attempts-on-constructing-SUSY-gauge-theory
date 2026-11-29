@@ -1,0 +1,61 @@
+{
+  "input_commit": "6e6b8a885167a7d4005d531344b4b8f713c34380",
+  "proof_sha256": "8ccbda402590133d9c6c2597d7f8f69e6a299edbd6c1ed6aadaf31acaa06fab2",
+  "response_sha256": "4169497dcc5505eb419bbf17be8fee37565f5ce734b32d96a77642eaec9c1fcf",
+  "integrity_before": {
+    "manifest_files_verified": 46
+  },
+  "source_integrity": {
+    "verified_cached_source_records": 25,
+    "distinct_cached_source_files": 22,
+    "recorded_source_pins_without_local_replay": [
+      {
+        "repository_path": "n1/milestones/ledger.json",
+        "git_blob": "907edb7ca9bf348b5ca547bb87503470527a657d",
+        "scope": "Recorded pinned source; no local-byte replay claimed for this registry entry"
+      },
+      {
+        "repository_path": "n1/research/cliff40_20261126/15/b08_ordered_current_20261129/physical/inputs/original_condition.md",
+        "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+        "scope": "Recorded pinned source; no local-byte replay claimed for this registry entry"
+      }
+    ]
+  },
+  "review_bindings": {
+    "main_proof_review_bindings": 4,
+    "integrated_response_review_bindings": 2,
+    "reviews_are_internal_AI": true
+  },
+  "exact_replays": [
+    {
+      "script": "verify_original_cut_response.py",
+      "declared_exact_groups": 4,
+      "exit_code": 0,
+      "receipt_sha256": "3e773e81829901e6572ae56a50df17b32eff0b4110aeb26cdc08a6d45eb9538b"
+    },
+    {
+      "script": "signed_cut/independent_separated_response_audit.py",
+      "declared_exact_groups": 3,
+      "exit_code": 0,
+      "receipt_sha256": "c48369fbbcce0a54eb16f2565467d0c7091c8c13ed005357b0014c21b57ffb38"
+    },
+    {
+      "script": "acceptance/verify_original_good_event_cubes.py",
+      "declared_exact_groups": 3,
+      "exit_code": 0,
+      "receipt_sha256": "5e7bc6c8e4d05ffe5cfbd9d20e4c2c97a049c020555ec82a05131ed36fe7e2d3"
+    }
+  ],
+  "primary_scientific_groups_passed": 4,
+  "independent_review_groups_passed": 6,
+  "integrity_after": {
+    "manifest_files_verified": 46
+  },
+  "scope": {
+    "physical_integral_evaluated": false,
+    "integrated_numerator_sign_proved": false,
+    "actual_tuned_sequence_proved": false,
+    "new_completion_credit": "0",
+    "unchanged_input_score": "1011/25 = 40.44"
+  }
+}

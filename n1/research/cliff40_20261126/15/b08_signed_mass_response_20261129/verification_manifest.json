@@ -1,0 +1,245 @@
+{
+  "input_commit": "6e6b8a885167a7d4005d531344b4b8f713c34380",
+  "input_tree": "617f744c8dca0d1aa236b9e6aa60b06c1cebfdd2",
+  "new_completion_credit": "0",
+  "input_score": "1011/25 = 40.44",
+  "primary_scientific_groups": 4,
+  "independent_review_groups": 6,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 5332,
+      "sha256": "942f6c45880202a9f3764926f9e81f07f156a7f62892bb082ad676ce3f512038"
+    },
+    {
+      "path": "WORK_PACKET.md",
+      "bytes": 3780,
+      "sha256": "450f5a6b5123139e90c482d762192f695ee08532638f92f00e93a5ba46471116"
+    },
+    {
+      "path": "acceptance/acceptance_contract.md",
+      "bytes": 9541,
+      "sha256": "618b30480c4e44f3647328c0a7d11ee31cab2d0180e1e0ce26828a2b56f0d34c"
+    },
+    {
+      "path": "acceptance/acceptance_input_excerpt.json",
+      "bytes": 26670,
+      "sha256": "af7447020e1dd7ec9521a94c9197c3b8f18ce0ffaa7346a45023574756902f29"
+    },
+    {
+      "path": "acceptance/acceptance_source_receipt.json",
+      "bytes": 9911,
+      "sha256": "eaf3916e9859b5cb9a0b380ba987dc3bec1a74b25c01a9fb8a8bec23c1c4fc64"
+    },
+    {
+      "path": "acceptance/good_event_and_density_review.md",
+      "bytes": 10906,
+      "sha256": "01ce806b3bde329a5eead93440031080b457adbb70453c4a36531408d5b3bb8e"
+    },
+    {
+      "path": "acceptance/good_event_source_registry.json",
+      "bytes": 2558,
+      "sha256": "a4f64a6f57dbd7a0d5bcfc0685a732563f72c9007b4ba2dd88be8e14325623d1"
+    },
+    {
+      "path": "acceptance/inputs/AGENTS.md",
+      "bytes": 4245,
+      "sha256": "4544f09295f8b96f58993c9e2569111b55ee20ae84eb92cad6c024106b818e95"
+    },
+    {
+      "path": "acceptance/inputs/AGENT_BRIEFING.md",
+      "bytes": 54562,
+      "sha256": "542a70688f4a25ef61f52969832c10f5f28ee1337fcc3d5c576821024ab494cb"
+    },
+    {
+      "path": "acceptance/inputs/CONTRIBUTING.md",
+      "bytes": 8054,
+      "sha256": "e64154ec5f6d53e4387271ead903859a9336aac26e38f9f8d46318c3a51271b7"
+    },
+    {
+      "path": "acceptance/inputs/COORDINATION.md",
+      "bytes": 26940,
+      "sha256": "db8a017573665bff261afaf52ab8e398f1ad448e8c761a5bc17f01f10eef8945"
+    },
+    {
+      "path": "acceptance/inputs/coordination/project.json",
+      "bytes": 46684,
+      "sha256": "c935a795af25a1519b52b88a01fbb5073958fac14fae703b35baccbf895d217e"
+    },
+    {
+      "path": "acceptance/inputs/good_event/conditional_angular_density.md",
+      "bytes": 12439,
+      "sha256": "a95908f28146e2761bcdccd206ca74aade6e7eeb900c8229c8f24ad0115516a5"
+    },
+    {
+      "path": "acceptance/inputs/good_event/signed_mass_full_current.md",
+      "bytes": 15975,
+      "sha256": "f239eaa4b836180fd586d0df635bbf8649cca1afd7ad05076097a08638f5ea8b"
+    },
+    {
+      "path": "acceptance/inputs/n1/AGENTS.md",
+      "bytes": 2605,
+      "sha256": "70861fffc481c9ec5d34b57e9c88fc104ea01758cc621043b66a16cb5b3151ba"
+    },
+    {
+      "path": "acceptance/inputs/n1/milestones/B08_refinement_1_5.md",
+      "bytes": 15408,
+      "sha256": "38143a323e75d2f868cf3577ba5c2b6122204baf823ff10b6aee791e19d967b0"
+    },
+    {
+      "path": "acceptance/inputs/n1/milestones/assessment.json",
+      "bytes": 19935,
+      "sha256": "f0f123fa53f33598a67d0107a0eca899552d0a9cd756d60f76f276d54f7ed56c"
+    },
+    {
+      "path": "acceptance/inputs/n1/milestones/obstructions.md",
+      "bytes": 43674,
+      "sha256": "a7642c0968860bdae97099cbf697e9c44e0ca7486a31ee5de0695bf3540dc710"
+    },
+    {
+      "path": "acceptance/inputs/n1/milestones/workflow.md",
+      "bytes": 16962,
+      "sha256": "4e14a39dc2d8468787f6f9caf1c49f91aa4dd76d6ca9bce7cf741692b89d0bc1"
+    },
+    {
+      "path": "acceptance/inputs/n1/research/cliff40_20261126/15/b08_separated_current_20261129/README.md",
+      "bytes": 8358,
+      "sha256": "7e63561d861bffd4ecfb67022da87047610eb33a060aacbe274affba2c3a42e0"
+    },
+    {
+      "path": "acceptance/inputs/n1/research/cliff40_20261126/15/b08_separated_current_20261129/ward/whole_packet_acceptance_review.md",
+      "bytes": 20009,
+      "sha256": "4083cd88e861de55295e8f30ba2d6fb2ac99602cbd2f906750ac6e0d7e9baeb6"
+    },
+    {
+      "path": "acceptance/inputs/regularity/absolute_original_determinant_anchor.md",
+      "bytes": 27274,
+      "sha256": "a1085223da7cb504a152643c4ad9adec068eaeaba69ea4be6e68ec2afeda328a"
+    },
+    {
+      "path": "acceptance/inputs/regularity/full_ward_numerator_calibration.md",
+      "bytes": 15486,
+      "sha256": "5a1ae0486b6a85c8a820f0b79307e6d11bfc9a8360bd40194cf8246e6b393aa7"
+    },
+    {
+      "path": "acceptance/inputs/response/admissible_pure_electric_currents.md",
+      "bytes": 18369,
+      "sha256": "a5f371d5d9e56acc0dfa7dd3111da486d744aeed7356f868037a7cb3eecf5f3b"
+    },
+    {
+      "path": "acceptance/inputs/response/current_and_ward.md",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "path": "acceptance/inputs/response/full_spacetime_current_coercivity.md",
+      "bytes": 15955,
+      "sha256": "b2ab690a652a3dad3be7d500bfbfa93a4f0a8cf581323e857d42f82456d19516"
+    },
+    {
+      "path": "acceptance/inputs/response/historical_local_gauge_marginal.md",
+      "bytes": 18620,
+      "sha256": "398c00e96b43e7e5b73c9c3cbd88e969fbdfc99b89dcfddc58681a2cc84b3a9b"
+    },
+    {
+      "path": "acceptance/inputs/response/original_condition.md",
+      "bytes": 15030,
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "path": "acceptance/mass_response_source_registry.json",
+      "bytes": 4164,
+      "sha256": "683fc3166b2a1709ea9dd06fa0a1cf0476dae3e1137416ff7fc45015b586e4b6"
+    },
+    {
+      "path": "acceptance/original_good_event_cube_checks.json",
+      "bytes": 4234,
+      "sha256": "5e7bc6c8e4d05ffe5cfbd9d20e4c2c97a049c020555ec82a05131ed36fe7e2d3"
+    },
+    {
+      "path": "acceptance/source_registry.json",
+      "bytes": 7432,
+      "sha256": "3681bf8b6154f79d80957e93577b98075edd27dbf1ac64a0afba849c05eaf277"
+    },
+    {
+      "path": "acceptance/verify_original_good_event_cubes.py",
+      "bytes": 8465,
+      "sha256": "ec158c1db101538ff4a9c5dc06cbb9608ee5c62942ec60413bfb14934a64f233"
+    },
+    {
+      "path": "acceptance/whole_packet_acceptance_review.md",
+      "bytes": 12210,
+      "sha256": "fccd98fea8ae28f95a5122a924cbf0b21cb71fd3f2785347fb4f8ffb9f1eed70"
+    },
+    {
+      "path": "mass_response/complete_integrated_mass_response.md",
+      "bytes": 12041,
+      "sha256": "4169497dcc5505eb419bbf17be8fee37565f5ce734b32d96a77642eaec9c1fcf"
+    },
+    {
+      "path": "mass_response/inputs/polynomial_full_current_response.md",
+      "bytes": 25730,
+      "sha256": "acd1864c37695048a1fb5bde78cb8810b98f31a8a1c46aa3d080da81a05feb60"
+    },
+    {
+      "path": "mass_response/review_main_integrated_scope.md",
+      "bytes": 5241,
+      "sha256": "cabddccf051fb17dc1ac6253860cabad48cdbe68fa05e35de8aad527e02364a9"
+    },
+    {
+      "path": "mass_response/source_registry.json",
+      "bytes": 2903,
+      "sha256": "0226091a74e4e86b0a1262cbc1afb446376d1d33a88269a88e49f473efacf31f"
+    },
+    {
+      "path": "original_cut_mass_response.md",
+      "bytes": 17848,
+      "sha256": "8ccbda402590133d9c6c2597d7f8f69e6a299edbd6c1ed6aadaf31acaa06fab2"
+    },
+    {
+      "path": "original_cut_response_checks.json",
+      "bytes": 3390,
+      "sha256": "3e773e81829901e6572ae56a50df17b32eff0b4110aeb26cdc08a6d45eb9538b"
+    },
+    {
+      "path": "signed_cut/README.md",
+      "bytes": 2171,
+      "sha256": "da0e3e2bd86811405287e529e7a34580554b53ec08d1bc9126838949b49773f0"
+    },
+    {
+      "path": "signed_cut/independent_separated_response_audit.json",
+      "bytes": 2404,
+      "sha256": "c48369fbbcce0a54eb16f2565467d0c7091c8c13ed005357b0014c21b57ffb38"
+    },
+    {
+      "path": "signed_cut/independent_separated_response_audit.py",
+      "bytes": 6671,
+      "sha256": "04a3999f0633669d0650d46147902b51310685f4e778811b70edc0e9758cc1b6"
+    },
+    {
+      "path": "signed_cut/review_complete_integrated_response.md",
+      "bytes": 4431,
+      "sha256": "befcbb9daebdbe2da7d05963226b4856721bed0bf97761043eb0853d51590891"
+    },
+    {
+      "path": "signed_cut/review_original_cut_mass_response.md",
+      "bytes": 8011,
+      "sha256": "bed2164c10271d0c23ebb9ad3deb8617923c938fa72e0ac1e030d0a88000f491"
+    },
+    {
+      "path": "verify_original_cut_response.py",
+      "bytes": 7058,
+      "sha256": "4e7a5f88643d75b2fda626f378e2a8b09db84bdb799bc3db69186bac35c71e20"
+    },
+    {
+      "path": "verify_packet.py",
+      "bytes": 5721,
+      "sha256": "d15910903de55a094977fd98bec1742aabde272e06a0d8b8cefbbbaf1716a515"
+    }
+  ],
+  "manifest_excludes": [
+    "verification_manifest.json",
+    "verification_receipt.json"
+  ],
+  "scope": "Integrity of declared packet; finite checks are not a physical integral or tuning certificate."
+}

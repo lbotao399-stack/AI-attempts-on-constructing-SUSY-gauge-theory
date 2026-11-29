@@ -1,0 +1,215 @@
+{
+  "scientific_input": "6e6b8a885167a7d4005d531344b4b8f713c34380",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/acceptance_29",
+  "complete_original_ledger": {
+    "git_blob": "907edb7ca9bf348b5ca547bb87503470527a657d",
+    "bytes": 1780354,
+    "full_blob_hash_recomputed_during_audit": true,
+    "map_version": "1.5.0",
+    "scope": "Entire fetched UTF-8 blob hashed independently; complete ledger is not claimed to be cached or replayed by the local packet verifier."
+  },
+  "exact_original_excerpt_records_verified": 10,
+  "full_local_source_records_verified": 25,
+  "distinct_local_source_files_verified": 22,
+  "sources": [
+    {
+      "registry": "acceptance/source_registry.json",
+      "packet_path": "acceptance/inputs/AGENTS.md",
+      "git_blob": "f3cfa403b37fea17207dea9300386b74529fda82",
+      "sha256": "4544f09295f8b96f58993c9e2569111b55ee20ae84eb92cad6c024106b818e95",
+      "bytes": 4245
+    },
+    {
+      "registry": "acceptance/source_registry.json",
+      "packet_path": "acceptance/inputs/n1/AGENTS.md",
+      "git_blob": "5efce59c0aca3b59c59d8708c23d299310c2145a",
+      "sha256": "70861fffc481c9ec5d34b57e9c88fc104ea01758cc621043b66a16cb5b3151ba",
+      "bytes": 2605
+    },
+    {
+      "registry": "acceptance/source_registry.json",
+      "packet_path": "acceptance/inputs/CONTRIBUTING.md",
+      "git_blob": "1ac03dba3949ec0684266d8d3cd2726bcfd8eae8",
+      "sha256": "e64154ec5f6d53e4387271ead903859a9336aac26e38f9f8d46318c3a51271b7",
+      "bytes": 8054
+    },
+    {
+      "registry": "acceptance/source_registry.json",
+      "packet_path": "acceptance/inputs/n1/milestones/workflow.md",
+      "git_blob": "7586399206bc99972c833f4201fedf31ccc46831",
+      "sha256": "4e14a39dc2d8468787f6f9caf1c49f91aa4dd76d6ca9bce7cf741692b89d0bc1",
+      "bytes": 16962
+    },
+    {
+      "registry": "acceptance/source_registry.json",
+      "packet_path": "acceptance/inputs/n1/research/cliff40_20261126/15/b08_separated_current_20261129/README.md",
+      "git_blob": "f26cf036d02c7e0103190bea976ba355341ae4d2",
+      "sha256": "7e63561d861bffd4ecfb67022da87047610eb33a060aacbe274affba2c3a42e0",
+      "bytes": 8358
+    },
+    {
+      "registry": "acceptance/source_registry.json",
+      "packet_path": "acceptance/inputs/n1/research/cliff40_20261126/15/b08_separated_current_20261129/ward/whole_packet_acceptance_review.md",
+      "git_blob": "57429d88bfde6b6bf52f1d452164b0f2711415c2",
+      "sha256": "4083cd88e861de55295e8f30ba2d6fb2ac99602cbd2f906750ac6e0d7e9baeb6",
+      "bytes": 20009
+    },
+    {
+      "registry": "acceptance/source_registry.json",
+      "packet_path": "acceptance/inputs/n1/milestones/B08_refinement_1_5.md",
+      "git_blob": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+      "sha256": "38143a323e75d2f868cf3577ba5c2b6122204baf823ff10b6aee791e19d967b0",
+      "bytes": 15408
+    },
+    {
+      "registry": "acceptance/source_registry.json",
+      "packet_path": "acceptance/inputs/n1/milestones/assessment.json",
+      "git_blob": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "sha256": "f0f123fa53f33598a67d0107a0eca899552d0a9cd756d60f76f276d54f7ed56c",
+      "bytes": 19935
+    },
+    {
+      "registry": "acceptance/source_registry.json",
+      "packet_path": "acceptance/inputs/coordination/project.json",
+      "git_blob": "476e86d5da5436aa1894ac65a42982fbcca0357d",
+      "sha256": "c935a795af25a1519b52b88a01fbb5073958fac14fae703b35baccbf895d217e",
+      "bytes": 46684
+    },
+    {
+      "registry": "acceptance/source_registry.json",
+      "packet_path": "acceptance/inputs/n1/milestones/obstructions.md",
+      "git_blob": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "sha256": "a7642c0968860bdae97099cbf697e9c44e0ca7486a31ee5de0695bf3540dc710",
+      "bytes": 43674
+    },
+    {
+      "registry": "acceptance/source_registry.json",
+      "packet_path": "acceptance/inputs/AGENT_BRIEFING.md",
+      "git_blob": "b0d62613960e8f1c07233471a807c6fc26029612",
+      "sha256": "542a70688f4a25ef61f52969832c10f5f28ee1337fcc3d5c576821024ab494cb",
+      "bytes": 54562
+    },
+    {
+      "registry": "acceptance/source_registry.json",
+      "packet_path": "acceptance/inputs/COORDINATION.md",
+      "git_blob": "454b52039f716241fbb9bda9ecaf014df7bf6800",
+      "sha256": "db8a017573665bff261afaf52ab8e398f1ad448e8c761a5bc17f01f10eef8945",
+      "bytes": 26940
+    },
+    {
+      "registry": "acceptance/mass_response_source_registry.json",
+      "packet_path": "acceptance/inputs/response/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "bytes": 17273
+    },
+    {
+      "registry": "acceptance/mass_response_source_registry.json",
+      "packet_path": "acceptance/inputs/response/full_spacetime_current_coercivity.md",
+      "git_blob": "bc17752d1af35613bfd37ce96ba31039c94e5bb9",
+      "sha256": "b2ab690a652a3dad3be7d500bfbfa93a4f0a8cf581323e857d42f82456d19516",
+      "bytes": 15955
+    },
+    {
+      "registry": "acceptance/mass_response_source_registry.json",
+      "packet_path": "acceptance/inputs/response/admissible_pure_electric_currents.md",
+      "git_blob": "e6eb33d435a5c88001c589b893f9b4449527cc37",
+      "sha256": "a5f371d5d9e56acc0dfa7dd3111da486d744aeed7356f868037a7cb3eecf5f3b",
+      "bytes": 18369
+    },
+    {
+      "registry": "acceptance/mass_response_source_registry.json",
+      "packet_path": "acceptance/inputs/response/original_condition.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "bytes": 15030
+    },
+    {
+      "registry": "acceptance/mass_response_source_registry.json",
+      "packet_path": "acceptance/inputs/regularity/full_ward_numerator_calibration.md",
+      "git_blob": "7045cdbdfecc4a2fb134032bbe202d44d89764ef",
+      "sha256": "5a1ae0486b6a85c8a820f0b79307e6d11bfc9a8360bd40194cf8246e6b393aa7",
+      "bytes": 15486
+    },
+    {
+      "registry": "acceptance/mass_response_source_registry.json",
+      "packet_path": "acceptance/inputs/regularity/absolute_original_determinant_anchor.md",
+      "git_blob": "78763b28c179c38dea01e473f99fcab8df8c4a31",
+      "sha256": "a1085223da7cb504a152643c4ad9adec068eaeaba69ea4be6e68ec2afeda328a",
+      "bytes": 27274
+    },
+    {
+      "registry": "acceptance/good_event_source_registry.json",
+      "packet_path": "acceptance/inputs/good_event/conditional_angular_density.md",
+      "git_blob": "0b2c221f2abd5a6dc5f7b3740922d7f1220f0f41",
+      "sha256": "a95908f28146e2761bcdccd206ca74aade6e7eeb900c8229c8f24ad0115516a5",
+      "bytes": 12439
+    },
+    {
+      "registry": "acceptance/good_event_source_registry.json",
+      "packet_path": "acceptance/inputs/response/historical_local_gauge_marginal.md",
+      "git_blob": "8393ae439dccc08b75f87427447bc717fb9dd9af",
+      "sha256": "398c00e96b43e7e5b73c9c3cbd88e969fbdfc99b89dcfddc58681a2cc84b3a9b",
+      "bytes": 18620
+    },
+    {
+      "registry": "acceptance/good_event_source_registry.json",
+      "packet_path": "acceptance/inputs/good_event/signed_mass_full_current.md",
+      "git_blob": "2634ea6bd56539e7d01f2cfeccee40b97427fe65",
+      "sha256": "f239eaa4b836180fd586d0df635bbf8649cca1afd7ad05076097a08638f5ea8b",
+      "bytes": 15975
+    },
+    {
+      "registry": "mass_response/source_registry.json",
+      "packet_path": "acceptance/inputs/response/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "bytes": 17273
+    },
+    {
+      "registry": "mass_response/source_registry.json",
+      "packet_path": "acceptance/inputs/response/original_condition.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "bytes": 15030
+    },
+    {
+      "registry": "mass_response/source_registry.json",
+      "packet_path": "acceptance/inputs/response/full_spacetime_current_coercivity.md",
+      "git_blob": "bc17752d1af35613bfd37ce96ba31039c94e5bb9",
+      "sha256": "b2ab690a652a3dad3be7d500bfbfa93a4f0a8cf581323e857d42f82456d19516",
+      "bytes": 15955
+    },
+    {
+      "registry": "mass_response/source_registry.json",
+      "packet_path": "mass_response/inputs/polynomial_full_current_response.md",
+      "git_blob": "30eacc3a0a63b289689f6081e673376358205ea8",
+      "sha256": "acd1864c37695048a1fb5bde78cb8810b98f31a8a1c46aa3d080da81a05feb60",
+      "bytes": 25730
+    }
+  ],
+  "frozen_targets": {
+    "../original_cut_mass_response.md": "8ccbda402590133d9c6c2597d7f8f69e6a299edbd6c1ed6aadaf31acaa06fab2",
+    "../mass_response/complete_integrated_mass_response.md": "4169497dcc5505eb419bbf17be8fee37565f5ce734b32d96a77642eaec9c1fcf",
+    "../README.md": "942f6c45880202a9f3764926f9e81f07f156a7f62892bb082ad676ce3f512038",
+    "../WORK_PACKET.md": "450f5a6b5123139e90c482d762192f695ee08532638f92f00e93a5ba46471116"
+  },
+  "work_packet_revision_checked_as_cached_source_wording_only": true,
+  "review_hashes": {
+    "good_event_and_density_review.md": "01ce806b3bde329a5eead93440031080b457adbb70453c4a36531408d5b3bb8e",
+    "whole_packet_acceptance_review.md": "fccd98fea8ae28f95a5122a924cbf0b21cb71fd3f2785347fb4f8ffb9f1eed70",
+    "acceptance_contract.md": "618b30480c4e44f3647328c0a7d11ee31cab2d0180e1e0ce26828a2b56f0d34c"
+  },
+  "own_exact_scientific_groups_passed": 3,
+  "own_verification_output_sha256": "5e7bc6c8e4d05ffe5cfbd9d20e4c2c97a049c020555ec82a05131ed36fe7e2d3",
+  "new_completion_credit": 0,
+  "score_input": {
+    "numerator": 1011,
+    "denominator": 25
+  },
+  "score_changed": false,
+  "ledger_modified": false,
+  "actual_integrated_numerator_sign_proved": false,
+  "actual_tuned_mass_sequence_proved": false,
+  "acceptance_status": "Bounded conditional original-cut theorem accepted; B08.3.3-B08.3.5 remain open."
+}

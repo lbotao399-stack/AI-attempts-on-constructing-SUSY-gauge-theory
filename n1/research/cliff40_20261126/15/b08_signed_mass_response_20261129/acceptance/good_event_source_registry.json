@@ -1,0 +1,37 @@
+{
+  "scientific_input": "6e6b8a885167a7d4005d531344b4b8f713c34380",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/acceptance_29",
+  "sources": [
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_ordered_current_20261129/contact/inputs/conditional_angular_density.md",
+      "source_commit": "6e6b8a885167a7d4005d531344b4b8f713c34380",
+      "local_path": "inputs/good_event/conditional_angular_density.md",
+      "git_blob": "0b2c221f2abd5a6dc5f7b3740922d7f1220f0f41",
+      "sha256": "a95908f28146e2761bcdccd206ca74aade6e7eeb900c8229c8f24ad0115516a5",
+      "bytes": 12439,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6e6b8a885167a7d4005d531344b4b8f713c34380/n1/research/cliff40_20261126/15/b08_ordered_current_20261129/contact/inputs/conditional_angular_density.md",
+      "exact_local_blob_match": true
+    },
+    {
+      "repository_path": "n1/research/wilson_local_gauge_marginal/README.md",
+      "source_commit": "ecf4bf18270a3bc73b8352c063baa08c694e0895",
+      "local_path": "inputs/response/historical_local_gauge_marginal.md",
+      "git_blob": "8393ae439dccc08b75f87427447bc717fb9dd9af",
+      "sha256": "398c00e96b43e7e5b73c9c3cbd88e969fbdfc99b89dcfddc58681a2cc84b3a9b",
+      "bytes": 18620,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ecf4bf18270a3bc73b8352c063baa08c694e0895/n1/research/wilson_local_gauge_marginal/README.md",
+      "exact_local_blob_match": true
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_separated_current_20261129/conditioning/signed_mass_full_current.md",
+      "source_commit": "6e6b8a885167a7d4005d531344b4b8f713c34380",
+      "local_path": "inputs/good_event/signed_mass_full_current.md",
+      "git_blob": "2634ea6bd56539e7d01f2cfeccee40b97427fe65",
+      "sha256": "f239eaa4b836180fd586d0df635bbf8649cca1afd7ad05076097a08638f5ea8b",
+      "bytes": 15975,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6e6b8a885167a7d4005d531344b4b8f713c34380/n1/research/cliff40_20261126/15/b08_separated_current_20261129/conditioning/signed_mass_full_current.md",
+      "exact_local_blob_match": true
+    }
+  ],
+  "historical_locator_note": "The relative historical_local_gauge_marginal.md locator in the latest signed-current note returned 404 at the scientific input. Its stated historical source was fetched directly at ecf4bf18270a3bc73b8352c063baa08c694e0895; the exact original event in section 1 is used."
+}

@@ -1,0 +1,60 @@
+{
+  "input_commit": "6e6b8a885167a7d4005d531344b4b8f713c34380",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/acceptance_29",
+  "sources": [
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_ordered_current_20261129/physical/inputs/current_and_ward.md",
+      "local_path": "inputs/response/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "bytes": 17273,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6e6b8a885167a7d4005d531344b4b8f713c34380/n1/research/cliff40_20261126/15/b08_ordered_current_20261129/physical/inputs/current_and_ward.md",
+      "exact_local_blob_match": true
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_ordered_current_20261129/physical/full_spacetime_current_coercivity.md",
+      "local_path": "inputs/response/full_spacetime_current_coercivity.md",
+      "git_blob": "bc17752d1af35613bfd37ce96ba31039c94e5bb9",
+      "sha256": "b2ab690a652a3dad3be7d500bfbfa93a4f0a8cf581323e857d42f82456d19516",
+      "bytes": 15955,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6e6b8a885167a7d4005d531344b4b8f713c34380/n1/research/cliff40_20261126/15/b08_ordered_current_20261129/physical/full_spacetime_current_coercivity.md",
+      "exact_local_blob_match": true
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_ordered_current_20261129/physical/inputs/admissible_pure_electric_currents.md",
+      "local_path": "inputs/response/admissible_pure_electric_currents.md",
+      "git_blob": "e6eb33d435a5c88001c589b893f9b4449527cc37",
+      "sha256": "a5f371d5d9e56acc0dfa7dd3111da486d744aeed7356f868037a7cb3eecf5f3b",
+      "bytes": 18369,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6e6b8a885167a7d4005d531344b4b8f713c34380/n1/research/cliff40_20261126/15/b08_ordered_current_20261129/physical/inputs/admissible_pure_electric_currents.md",
+      "exact_local_blob_match": true
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_ordered_current_20261129/physical/inputs/original_condition.md",
+      "local_path": "inputs/response/original_condition.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "bytes": 15030,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6e6b8a885167a7d4005d531344b4b8f713c34380/n1/research/cliff40_20261126/15/b08_ordered_current_20261129/physical/inputs/original_condition.md",
+      "exact_local_blob_match": true
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_numerator_conditioning/mass/full_ward_numerator_calibration.md",
+      "local_path": "inputs/regularity/full_ward_numerator_calibration.md",
+      "git_blob": "7045cdbdfecc4a2fb134032bbe202d44d89764ef",
+      "sha256": "5a1ae0486b6a85c8a820f0b79307e6d11bfc9a8360bd40194cf8246e6b393aa7",
+      "bytes": 15486,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6e6b8a885167a7d4005d531344b4b8f713c34380/n1/research/cliff40_20261126/15/b08_numerator_conditioning/mass/full_ward_numerator_calibration.md",
+      "exact_local_blob_match": true
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_numerator_conditioning/mass/sources/absolute_original_determinant_anchor.md",
+      "local_path": "inputs/regularity/absolute_original_determinant_anchor.md",
+      "git_blob": "78763b28c179c38dea01e473f99fcab8df8c4a31",
+      "sha256": "a1085223da7cb504a152643c4ad9adec068eaeaba69ea4be6e68ec2afeda328a",
+      "bytes": 27274,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6e6b8a885167a7d4005d531344b4b8f713c34380/n1/research/cliff40_20261126/15/b08_numerator_conditioning/mass/sources/absolute_original_determinant_anchor.md",
+      "exact_local_blob_match": true
+    }
+  ]
+}

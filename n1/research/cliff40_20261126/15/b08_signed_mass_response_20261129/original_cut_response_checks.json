@@ -1,0 +1,87 @@
+{
+  "input_commit": "6e6b8a885167a7d4005d531344b4b8f713c34380",
+  "proof_sha256": "8ccbda402590133d9c6c2597d7f8f69e6a299edbd6c1ed6aadaf31acaa06fab2",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root; operator Li Botao",
+  "exact_scientific_groups": 4,
+  "groups": {
+    "complete_first_field_temporal_resolvent_and_response": [
+      {
+        "period": 36,
+        "cut": 12,
+        "all_temporal_coordinates": 36,
+        "temporal_seam": "antiperiodic, exact shift^N=-I",
+        "original_c2": "960980797098/374445128452500125",
+        "complete_mass_derivative": "57332062193323644065123442/44866929350978981969932276200005",
+        "current_positive": true,
+        "mass_derivative_sign": 1,
+        "both_thermal_images_verified": true,
+        "independent_resolvent_derivative_verified": true
+      },
+      {
+        "period": 39,
+        "cut": 13,
+        "all_temporal_coordinates": 39,
+        "temporal_seam": "antiperiodic, exact shift^N=-I",
+        "original_c2": "2242288526562/2432063429506620625",
+        "complete_mass_derivative": "26128916742952826220761096922/47319460201148040241087285661403125",
+        "current_positive": true,
+        "mass_derivative_sign": 1,
+        "both_thermal_images_verified": true,
+        "independent_resolvent_derivative_verified": true
+      }
+    ],
+    "complete_second_field_temporal_resolvent_and_response": [
+      {
+        "period": 36,
+        "cut": 12,
+        "all_temporal_coordinates": 36,
+        "temporal_seam": "antiperiodic, exact shift^N=-I",
+        "original_c2": "1062882/31320788269681",
+        "complete_mass_derivative": "-53206039497885085206/980991777834186929983841761",
+        "current_positive": true,
+        "mass_derivative_sign": -1,
+        "both_thermal_images_verified": true,
+        "independent_resolvent_derivative_verified": true
+      },
+      {
+        "period": 39,
+        "cut": 13,
+        "all_temporal_coordinates": 39,
+        "temporal_seam": "antiperiodic, exact shift^N=-I",
+        "original_c2": "3188646/417335581462811",
+        "complete_mass_derivative": "-2267112287356391468574/174168987554902556370576021721",
+        "current_positive": true,
+        "mass_derivative_sign": -1,
+        "both_thermal_images_verified": true,
+        "independent_resolvent_derivative_verified": true
+      }
+    ],
+    "mass_dependent_characteristic_root_derivatives": [
+      {
+        "root": "11/7 - 6*sqrt(2)/7",
+        "mass_log_derivative": "sqrt(2)/14"
+      },
+      {
+        "root": "7/3 - 2*sqrt(10)/3",
+        "mass_log_derivative": "-sqrt(10)/30"
+      }
+    ],
+    "arbitrary_period_sign_margins_and_good_event_comparisons": {
+      "all_periods_in_analytic_proof": "3 divides N, N >= 36",
+      "thermal_bracket_strict_lower_bound": 11,
+      "positive_log_slope_strict_lower_bound": "(11-5*sqrt(2))/(7*sqrt(2))",
+      "negative_log_slope_strict_upper_bound": "-(sqrt(10)+11)/(3*sqrt(10))",
+      "first_cube_eigenvalue_strict_lower_bound": "1/200",
+      "second_cube_eigenvalue_strict_lower_bound": "1/5",
+      "rare_cube_threshold_strict_upper_bound": "1/200 for beta >= 4"
+    }
+  },
+  "scope": {
+    "full_gauge_integral_evaluated": false,
+    "physical_mass_readout_evaluated": false,
+    "tuned_sequence_constructed": false,
+    "original_numerator_sign_proved": false,
+    "new_completion_credit": "0",
+    "floating_point_arithmetic_used": false
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "scope": "Independent internal analytic review evidence. No gauge-integrated Ward sign, admissible tuning or score claim.",
+  "all_four_clover_leaves": true,
+  "complete_twelve_entry_row_intertwining": true,
+  "original_c2_spin_trace_normalization": true,
+  "both_temporal_sectors_and_all_cube_colors_retained": true,
+  "exact_review_groups": [
+    "both complete original current rows and action values",
+    "both exact antiperiodic separated-source normalizations and logarithmic root derivatives",
+    "both complete free-cube characteristic polynomials and strict good-event gaps"
+  ],
+  "review_group_count": 3,
+  "antiperiodic_inverse_and_centered_difference_exact_periods": [
+    36,
+    39
+  ],
+  "two_original_fields": [
+    {
+      "link_parameter": "1/3",
+      "row_squared_norm": "243/625",
+      "c2_prefactor_at_zero": "486/875",
+      "rho_at_zero": "11/7 - 6*sqrt(2)/7",
+      "derivative_log_rho_at_zero": "sqrt(2)/14",
+      "spatial_cube_determinant": "43258653283135059/3814697265625000000",
+      "complete_cube_gap_lower_bound": "2197767275473/18245578765869140625000000",
+      "gap_exceeds_two_to_minus_100": true,
+      "complete_spatial_cube_characteristic_polynomial": "(z - 21)**2*(z - 19)**3*(z - 18)*(z - 12)*(z - 11)**3*(z - 9)**2*(z**2 - 39*z + 272)**3*(z**2 - 21*z + 2)**3",
+      "complete_cube_least_eigenvalue": "21/20 - sqrt(433)/20"
+    },
+    {
+      "link_parameter": "1",
+      "row_squared_norm": "3",
+      "c2_prefactor_at_zero": "2",
+      "rho_at_zero": "7/3 - 2*sqrt(10)/3",
+      "derivative_log_rho_at_zero": "-sqrt(10)/30",
+      "spatial_cube_determinant": "18225/512",
+      "complete_cube_gap_lower_bound": "25/66119763456",
+      "gap_exceeds_two_to_minus_100": true,
+      "complete_spatial_cube_characteristic_polynomial": "(z - 5)**2*(z - 4)*(z - 3)**6*(z - 2)*(z - 1)**2*(z**2 - 7*z + 8)**3*(z**2 - 5*z + 2)**3",
+      "complete_cube_least_eigenvalue": "5/4 - sqrt(17)/4"
+    }
+  ],
+  "analytic_sign_argument": "For N>=36 and t=N/3, 0<rho<1/2 implies the logarithmic-power bracket is >t-1>=11. Hence the h=1/3 derivative is positive and h=1 derivative is negative.",
+  "good_event_geometry": "The actual good-event implication is asserted only for beta>=4 and 2*ceil((c26*g^2)^(-1/2))+2<N; the finite-cut scalar identities need only 3|N and N>=36.",
+  "verifier_sha256": "04a3999f0633669d0650d46147902b51310685f4e778811b70edc0e9758cc1b6"
+}

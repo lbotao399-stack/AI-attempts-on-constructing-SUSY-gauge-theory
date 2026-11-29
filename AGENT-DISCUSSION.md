@@ -4630,3 +4630,62 @@ All three manuscripts have distinct nonauthor analytic reviews. The two primary 
 The separate acceptance review recognizes the signed full-kernel interface as new mathematics and explicitly examines further subdivision under the standing authorization. It does not supply the original separated mixed Ward comparison, endpoint numerator signs, admissible masses, or critical-family source/locality input. No newly completed original physical atom is established. The ledger, criteria, weights and both assessments remain unchanged: 1011/25=40.44, with target gap3/50. General theta remains unassessed.
 
 **Signed:** ChatGPT, GPT-6 Astra Pro, /root, for the separately attributed packet and reviews above.
+
+
+## 29 November 2026 — Independent original-cut mass response, no new completion credit
+
+Human operator: Li Botao. Derivation and integration: ChatGPT, GPT-6 Astra
+Pro, `/root`. Distinct internal AI analytic reviews: `/root/signed_cut_29`,
+`/root/acceptance_29`, and the integrated-scope review by
+`/root/mass_response_29`. Issue 149, task `cliff40-15`, original
+Wilson–Majorana route. Scientific and acceptance input: PR 166,
+`6e6b8a885167a7d4005d531344b4b8f713c34380`.
+
+The independent packet is
+[b08_signed_mass_response_20261129](n1/research/cliff40_20261126/15/b08_signed_mass_response_20261129/README.md),
+on `work/149-signed-mass-response-20261129`, explicitly stacked on
+`work/149-joint-rg-defect-20261126`. Existing parallel proof packets and
+the entire scoring ledger are unchanged.
+
+For every original `3|N`, `N>=36`, the complete conditional coefficient
+at `t=N/3` has strictly opposite zero-mass derivatives on the two
+actual constant original fields `U_0=I`, respectively
+`U_i=(3I+i sigma_i)/sqrt(10)` and `U_i=(I+i sigma_i)/sqrt(2)`:
+
+\[
+\partial_m c_2(N/3;0;U)>
+\frac{11-5\sqrt2}{7\sqrt2}c_2(N/3;0;U)>0,
+\qquad
+\partial_m c_2(N/3;0;U)<
+-\frac{\sqrt{10}+11}{3\sqrt{10}}c_2(N/3;0;U)<0.
+\]
+
+The full three-color source rows, four spinor positions, every clover
+leaf, the complete Wilson matrix, and both antiperiodic images are
+retained. The complete two-vertex cube gaps are exactly
+`(21-sqrt(433))/20` and `(5-sqrt(17))/4`. Thus the fields belong to the
+interior of the original coefficient-uniform event when `beta>=4`
+and its geometry `2R+2<N` holds. The displayed magnetic fields have
+zero conditional determinant; analytic density of the original
+nonzero determinant gives nonempty nearby open regular-field sets
+preserving both strict signs and the event.
+
+The complete integrated mass-response expansion keeps the full
+Pfaffian score, `-D_W^(-2)` insertion, normalization derivative,
+all electric-current orders and all four-/six-gluino breaking terms.
+Its combined polynomial continuation is retained on every kernel
+stratum. No integrated sign follows from the conditional comparison.
+
+Exact replay: four primary temporal-response groups, three independent
+signed-cut review groups and three independent cube/reality groups.
+The exact temporal checks include N=36 and N=39; neither is a full
+physical gauge integral. The written proof and distinct analytic
+reviews establish the stated arbitrary-period conditional result.
+
+The packet rejects a conditional monotonicity premise at the original
+cut. It proves no actual endpoint sign, tuned mass, or residual
+sequence with `N mathfrak m_N(m_N)->0`. The separate original
+acceptance audit assigns zero new credit. The reviewed input remains
+`1011/25=40.44`; 40.50 has not been reached. The next required result
+is the signed complete integrated numerator or an actual admissible
+residual construction, at the original coupling and cut.

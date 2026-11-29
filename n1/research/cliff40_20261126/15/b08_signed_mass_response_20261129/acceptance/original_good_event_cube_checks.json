@@ -1,0 +1,159 @@
+{
+  "scientific_input": "6e6b8a885167a7d4005d531344b4b8f713c34380",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/acceptance_29",
+  "checker_sha256": "ec158c1db101538ff4a9c5dc06cbb9608ee5c62942ec60413bfb14934a64f233",
+  "sympy_version": "1.14.0",
+  "source_files_exactly_verified": 9,
+  "exact_scientific_groups_passed": 3,
+  "groups": [
+    {
+      "fundamental_links": "(3 I_2 + i sigma_i)/sqrt(10)",
+      "adjoint_rotations": [
+        [
+          [
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "4/5",
+            "3/5"
+          ],
+          [
+            "0",
+            "-3/5",
+            "4/5"
+          ]
+        ],
+        [
+          [
+            "4/5",
+            "0",
+            "-3/5"
+          ],
+          [
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "3/5",
+            "0",
+            "4/5"
+          ]
+        ],
+        [
+          [
+            "4/5",
+            "3/5",
+            "0"
+          ],
+          [
+            "-3/5",
+            "4/5",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1"
+          ]
+        ]
+      ],
+      "spatial_cube_dimension": 24,
+      "full_temporal_cube_dimension": 48,
+      "original_spinor_copies": 4,
+      "full_original_cube_dimension": 192,
+      "integer_scale": 10,
+      "integer_cube_determinant": "11339996406254156906496",
+      "characteristic_polynomial": "(z - 21)**2*(z - 19)**3*(z - 18)*(z - 12)*(z - 11)**3*(z - 9)**2*(z**2 - 39*z + 272)**3*(z**2 - 21*z + 2)**3",
+      "least_original_cube_eigenvalue": "21/20 - sqrt(433)/20",
+      "strict_common_lower_bound": "1/128",
+      "independent_determinant_norm_bound": "2197767275473/18245578765869140625000000",
+      "temporal_seam": "Exact full vertex-sign conjugacy checked",
+      "translated_cubes": "Constant original links; every translation has the same full form up to the seam conjugacy",
+      "original_good_event": "Every cube exceeds 14u for beta>=4; original 2R+2<N geometry retained"
+    },
+    {
+      "fundamental_links": "(1 I_2 + i sigma_i)/sqrt(2)",
+      "adjoint_rotations": [
+        [
+          [
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "-1",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "-1"
+          ],
+          [
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "1",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "-1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1"
+          ]
+        ]
+      ],
+      "spatial_cube_dimension": 24,
+      "full_temporal_cube_dimension": 48,
+      "original_spinor_copies": 4,
+      "full_original_cube_dimension": 192,
+      "integer_scale": 2,
+      "integer_cube_determinant": "597196800",
+      "characteristic_polynomial": "(z - 5)**2*(z - 4)*(z - 3)**6*(z - 2)*(z - 1)**2*(z**2 - 7*z + 8)**3*(z**2 - 5*z + 2)**3",
+      "least_original_cube_eigenvalue": "5/4 - sqrt(17)/4",
+      "strict_common_lower_bound": "1/128",
+      "independent_determinant_norm_bound": "25/66119763456",
+      "temporal_seam": "Exact full vertex-sign conjugacy checked",
+      "translated_cubes": "Constant original links; every translation has the same full form up to the seam conjugacy",
+      "original_good_event": "Every cube exceeds 14u for beta>=4; original 2R+2<N geometry retained"
+    }
+  ],
+  "full_source_reality": {
+    "original_full_spinor_dimension": 4,
+    "all_original_gamma_matrices": 4,
+    "all_original_curvature_bivectors": 6,
+    "charge_congruence": "(gamma5 C)^T C (gamma5 C) = C",
+    "conditional_c2_and_derivative": "Real at every nonsingular original field by the full real-structure identity and cyclicity of trace"
+  },
+  "floating_point_comparisons": 0,
+  "integrated_sign_proved": false,
+  "actual_tuned_mass_proved": false,
+  "new_completion_credit": 0
+}
