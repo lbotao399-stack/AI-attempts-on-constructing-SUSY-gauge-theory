@@ -1,0 +1,82 @@
+{
+  "asymptotic_proof": "analytic note, not these finite checks",
+  "check_groups": 4,
+  "groups": {
+    "component_exchange_cancellation": {
+      "bound_factor_from_half_replica_difference": 2,
+      "combined_root_and_covariance_factor": 4,
+      "exact_good_pair_involutions": 880,
+      "maximum_root_faces_in_complete_force": 2,
+      "weight_preservation_and_sign_reversal": true
+    },
+    "dual_geometry_both_arcs_and_topology": {
+      "both_arc_prisms": [
+        {
+          "arc_length_between_bands": 8,
+          "closed_prism_area": 34,
+          "period": 36,
+          "used_threshold": 24
+        },
+        {
+          "arc_length_between_bands": 20,
+          "closed_prism_area": 82,
+          "period": 36,
+          "used_threshold": 24
+        },
+        {
+          "arc_length_between_bands": 9,
+          "closed_prism_area": 38,
+          "period": 39,
+          "used_threshold": 28
+        },
+        {
+          "arc_length_between_bands": 22,
+          "closed_prism_area": 90,
+          "period": 39,
+          "used_threshold": 28
+        }
+      ],
+      "exact_wrapping_tubes_verified": 2,
+      "nonzero_period_sheets_with_N_squared_faces_verified": 2,
+      "physical_period_geometry_examples": [
+        36,
+        39
+      ],
+      "scope": "finite cubical geometry, not a gauge integral or an asymptotic estimate"
+    },
+    "finite_multicharacter_covariance": {
+      "all_good_pair_sums_exactly_zero": true,
+      "bad_pairs_retained": 144,
+      "character_cases": [
+        "gauge_force_on_linked_source_3_1",
+        "gauge_force_on_opposite_probe_2_2",
+        "complete_center_blind_fermion_force_2_1",
+        "magnetic_or_complete_current_1_1"
+      ],
+      "conditional_probability_used_only_on_center_fiber": true,
+      "exact_covariance_identities": 4,
+      "fiber_states": 16,
+      "good_pair_involutions": 880,
+      "nonzero_covariances": 4,
+      "ordered_replica_pairs_per_character_case": 256
+    },
+    "joint_local_force_signed_outer_and_independent_histories": {
+      "invalid_same_history_replacement": "-1/36",
+      "invalid_separate_local_means": "-7/27",
+      "joint_local_force_and_source": "-2/3",
+      "nonzero_error_from_separating_local_force": "-11/27",
+      "signed_outer_weight_of_nonnegative_one": "-1",
+      "two_independent_history_integral": "-1/9",
+      "two_physical_histories_distinct_from_center_replicas": true
+    }
+  },
+  "physical_Wilson_integrals_evaluated": 0,
+  "rate_arithmetic_only": {
+    "one_current_connection_rate": "-4/3",
+    "retained_three_N_triangle_rate": "-4/3",
+    "retained_two_N_triangle_rate": "-4/3",
+    "two_current_absolute_comparison_rate": "8/3"
+  },
+  "schema": "connected-center-blocks-exact-checks-v1",
+  "score_changes": 0
+}

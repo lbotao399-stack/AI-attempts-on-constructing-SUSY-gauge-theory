@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "reviewer": "/root/center_acceptance",
+  "actual_ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "human_operator": "Li Botao",
+  "review_type": "distinct nonauthor internal AI review",
+  "input_commit": "222f2573eea286cfd93775789f1a290222240bed",
+  "input_tree": "30e28a104453d04177f08afb6b0013068f8bec0f",
+  "sibling_commit": "c9db87beb60f435f279905616445aeb4fd897132",
+  "sibling_tree": "ca844cfb5b1dffd9a26fbddf1296bea3e73fc057",
+  "forest_dependency_commit": "9b2b66c2bf155a6590552a8bd86e509806048b42",
+  "decision": "accepted at explicitly stated comparison and conditional-transfer scopes; no complete scoring leaf",
+  "complete_insertion_match_accepted": true,
+  "whole_signed_comparison_error_rate": "-4/3",
+  "comparison_is_whole_remainder_smallness": false,
+  "full_current_scalar_relative_comparison_accepted": true,
+  "signed_adjoint_functional_positive_claimed": false,
+  "same_mass_budget_accepted_as_conditional": true,
+  "same_mass_numerator_signs_proved": false,
+  "same_mass_determinant_margin_proved": false,
+  "actual_tuned_family_proved": false,
+  "controlled_original_mass_residual_proved": false,
+  "original_acceptance_unchanged": true,
+  "score_input": "1011/25",
+  "score_output": "1011/25",
+  "score_increment": "0",
+  "scored_leaf": null,
+  "primary_finite_check_groups_replayed": 8,
+  "supplementary_component_review_groups_replayed": 2,
+  "independently_verified_source_records": 50,
+  "full_interacting_N36_integral_executed": false,
+  "formal_proof_kernel_verification": false,
+  "external_human_refereeing": false,
+  "reviewed_scientific_files": [
+    {
+      "path": "README.md",
+      "bytes": 10939,
+      "sha256": "8185442646a7a2f86eb685fe08de33816d9eaffd2f518649ec4fbe52656663f2"
+    },
+    {
+      "path": "center/same_mass_margins.md",
+      "bytes": 7345,
+      "sha256": "b07decf2b875e4775086c156fde84c6181efcb87567d0444c0ecb68132d856c2"
+    },
+    {
+      "path": "matching/complete_insertions_and_common_center.md",
+      "bytes": 16903,
+      "sha256": "edb9f600a3578c7e71dd9368c083aafd155f8a8108ae445dca59bcc91739a785"
+    },
+    {
+      "path": "retained/connected_center_block_comparison.md",
+      "bytes": 21734,
+      "sha256": "4b59b6e62ae926dd6b11a1c129fd1c880e34837718e411907d879b4c06e3051a"
+    },
+    {
+      "path": "matching/verify_complete_insertions.py",
+      "bytes": 9034,
+      "sha256": "2eb9957bea5d8309a6a065600f20f7d5ccab74af71671dd237a5825e208ef7eb"
+    },
+    {
+      "path": "matching/complete_insertions_checks.json",
+      "bytes": 4218,
+      "sha256": "73740eb8cec7fc7d9dbd5dd4aac3ed27ba294ef3b06dba0906c838db23b49f2f"
+    },
+    {
+      "path": "retained/verify_connected_center_blocks.py",
+      "bytes": 14901,
+      "sha256": "4dded24e0b20ed855a626274abbb3c928d215d6f672a299558f5d276f982add0"
+    },
+    {
+      "path": "retained/connected_center_block_checks.json",
+      "bytes": 2756,
+      "sha256": "dc0b87c70419437cf568ce169b5436904aae5ef9067443dbbe68b24a345efaee"
+    },
+    {
+      "path": "matching/component_cross_review.md",
+      "bytes": 11279,
+      "sha256": "9d188889dd08e8cef09ba1a21522514ebc0a5d669385960f1fc6a456c24d08c8"
+    },
+    {
+      "path": "matching/verify_component_review.py",
+      "bytes": 7453,
+      "sha256": "8c571ba2e69781eaad6ccc9df5f6eb91066e0682b1986f908627dff7c053a2d8"
+    },
+    {
+      "path": "matching/component_review_checks.json",
+      "bytes": 2974,
+      "sha256": "694c82f86981adf2fe8961346aa261aef5cbd6800f7e89343e54b1ee8795a85f"
+    },
+    {
+      "path": "task_record.json",
+      "bytes": 3713,
+      "sha256": "2d4891f1325e07be5d2e91e546ed26bdd6398125a400300ebed3745197e81400"
+    },
+    {
+      "path": "source_registry.json",
+      "bytes": 33378,
+      "sha256": "1c1414563799e5920ba6f997937a0b9b05405e3fff93cca6d25139ddbe3dbb09"
+    },
+    {
+      "path": "verify_packet.py",
+      "bytes": 6417,
+      "sha256": "03c1a805728e5f2144349f9e5a30e5756a3bd6fa4b2f73ccbc8717f619de30a5"
+    }
+  ],
+  "reviewed_external_files": [
+    {
+      "path": ".github/workflows/b08-retained-center-20261129.yml",
+      "bytes": 1479,
+      "sha256": "6bc4e814091d337e496e5de2a17c358544b6e42d2ac395ea1292bec8e38ce039"
+    }
+  ],
+  "review_files": [
+    "reviews/distinct_acceptance_review.md",
+    "reviews/input_and_rate_audit.md",
+    "reviews/input_source_metadata.json",
+    "reviews/input_source_bytes_verified.json",
+    "reviews/connected_source_bytes_verified.json",
+    "reviews/final_source_registry_verified.json",
+    "reviews/final_replay_receipt.json",
+    "reviews/component_review_reproduced.json"
+  ],
+  "final_replay_receipt": "reviews/final_replay_receipt.json",
+  "binding_scope": "Exact listed bytes only; future substantive edits require re-review. Publication and hosted results are separately verified by the integrating author."
+}

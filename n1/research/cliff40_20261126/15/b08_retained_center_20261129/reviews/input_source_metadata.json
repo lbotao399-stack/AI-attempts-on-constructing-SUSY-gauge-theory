@@ -1,0 +1,340 @@
+{
+  "reviewer": "/root/center_acceptance",
+  "system": "ChatGPT, GPT-6 Astra Pro",
+  "kind": "distinct nonauthor internal AI input audit",
+  "human_operator": "Li Botao",
+  "input": {
+    "pull_request": 224,
+    "commit": "222f2573eea286cfd93775789f1a290222240bed",
+    "tree": "30e28a104453d04177f08afb6b0013068f8bec0f",
+    "total_tree_entries": 4297,
+    "non_tree_entries": 3719,
+    "truncated": false,
+    "branch": "work/149-force-current-20261129",
+    "base": "work/149-joint-haar-block-20261129"
+  },
+  "sibling": {
+    "pull_request": 223,
+    "commit": "c9db87beb60f435f279905616445aeb4fd897132",
+    "tree": "ca844cfb5b1dffd9a26fbddf1296bea3e73fc057",
+    "total_tree_entries": 4308,
+    "non_tree_entries": 3730,
+    "truncated": false,
+    "branch": "work/149-canonical-current-20261130",
+    "base": "work/149-joint-haar-block-20261129"
+  },
+  "common_parent": "673c63e3422c158c5b1def06541a77e08d8e5579",
+  "main_commit": "fbff43738c1be9307ca4ab90b6ad1d73aeedc163",
+  "issue": {
+    "number": 149,
+    "state": "open",
+    "assignees": [
+      "lbotao399-stack"
+    ]
+  },
+  "protected_parallel_lane": {
+    "pull_request": 222,
+    "commit": "e0af6b5b5d20183686d12ec51de5a99071bc8364",
+    "branch": "work/149-bv-ward-20261129",
+    "base": "work/149-oriented-mass-20261129",
+    "source_read": false
+  },
+  "instruction_files": [
+    {
+      "source_commit": "fbff43738c1be9307ca4ab90b6ad1d73aeedc163",
+      "path": "AGENTS.md",
+      "git_blob": "f3cfa403b37fea17207dea9300386b74529fda82"
+    },
+    {
+      "source_commit": "fbff43738c1be9307ca4ab90b6ad1d73aeedc163",
+      "path": "COORDINATION.md",
+      "git_blob": "f301f39b4ac8347dc512c3e01e0a6533e7b80129"
+    },
+    {
+      "source_commit": "fbff43738c1be9307ca4ab90b6ad1d73aeedc163",
+      "path": "CONTRIBUTING.md",
+      "git_blob": "1ac03dba3949ec0684266d8d3cd2726bcfd8eae8"
+    },
+    {
+      "source_commit": "fbff43738c1be9307ca4ab90b6ad1d73aeedc163",
+      "path": "AGENT_BRIEFING.md",
+      "git_blob": "b0d62613960e8f1c07233471a807c6fc26029612"
+    }
+  ],
+  "protected_input": [
+    {
+      "path": "n1/AGENTS.md",
+      "git_blob": "5efce59c0aca3b59c59d8708c23d299310c2145a",
+      "sibling_git_blob": "5efce59c0aca3b59c59d8708c23d299310c2145a",
+      "local_path": "repo/n1/AGENTS.md"
+    },
+    {
+      "path": "n1/milestones/ledger.json",
+      "git_blob": "907edb7ca9bf348b5ca547bb87503470527a657d",
+      "sibling_git_blob": "907edb7ca9bf348b5ca547bb87503470527a657d",
+      "local_path": "repo/n1/milestones/ledger.json"
+    },
+    {
+      "path": "n1/milestones/B08_refinement_1_5.md",
+      "git_blob": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+      "sibling_git_blob": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+      "local_path": "repo/n1/milestones/B08_refinement_1_5.md"
+    },
+    {
+      "path": "n1/milestones/workflow.md",
+      "git_blob": "7586399206bc99972c833f4201fedf31ccc46831",
+      "sibling_git_blob": "7586399206bc99972c833f4201fedf31ccc46831",
+      "local_path": "repo/n1/milestones/workflow.md"
+    },
+    {
+      "path": "n1/milestones/obstructions.md",
+      "git_blob": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "sibling_git_blob": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "local_path": "repo/n1/milestones/obstructions.md"
+    },
+    {
+      "path": "n1/milestones/assessment.json",
+      "git_blob": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "sibling_git_blob": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "local_path": "repo/n1/milestones/assessment.json"
+    },
+    {
+      "path": "coordination/assessment.json",
+      "git_blob": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "sibling_git_blob": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "local_path": "repo/coordination/assessment.json"
+    }
+  ],
+  "inherited_source": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_joint_haar_block_20261129/comparison/physical_orbit_covariance_and_residual.md",
+      "git_blob": "f331e16320ec2ad11cfdeb0b0984b8ab3170aa95",
+      "sibling_git_blob": "f331e16320ec2ad11cfdeb0b0984b8ab3170aa95",
+      "local_path": "repo/n1/research/cliff40_20261126/15/b08_joint_haar_block_20261129/comparison/physical_orbit_covariance_and_residual.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_joint_haar_block_20261129/conditional/joint_conditional_haar_identity.md",
+      "git_blob": "470f1ab1c8c849d120bc6b54e565924b8bb29fcb",
+      "sibling_git_blob": "470f1ab1c8c849d120bc6b54e565924b8bb29fcb",
+      "local_path": "repo/n1/research/cliff40_20261126/15/b08_joint_haar_block_20261129/conditional/joint_conditional_haar_identity.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_ordered_current_20261129/physical/inputs/original_condition.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "sibling_git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "local_path": "repo/n1/research/cliff40_20261126/15/b08_ordered_current_20261129/physical/inputs/original_condition.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_ordered_current_20261129/physical/inputs/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sibling_git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "local_path": "repo/n1/research/cliff40_20261126/15/b08_ordered_current_20261129/physical/inputs/current_and_ward.md"
+    }
+  ],
+  "sibling_packet_files": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_canonical_current_20261130/README.md",
+      "git_blob": "d9c6d47264ce4df7a6f4e371d89f26a8aefc9250",
+      "bytes": 6516,
+      "local_path": "center_context/sibling_pr223/README.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_canonical_current_20261130/complete_electric_column_and_cut_rate.md",
+      "git_blob": "74570bae2ad43c1da0534d66a37d6ba618213dcd",
+      "bytes": 15451,
+      "local_path": "center_context/sibling_pr223/complete_electric_column_and_cut_rate.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_canonical_current_20261130/force_center_tail_bridge.md",
+      "git_blob": "e95bc6034dc685def1843808f1749b3052de4dd0",
+      "bytes": 6589,
+      "local_path": "center_context/sibling_pr223/force_center_tail_bridge.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_canonical_current_20261130/full_force_current_inventory.md",
+      "git_blob": "b4db1d52df6e548323c297822e0da14dc61b6e75",
+      "bytes": 13118,
+      "local_path": "center_context/sibling_pr223/full_force_current_inventory.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_canonical_current_20261130/gaussian_electric_locality.md",
+      "git_blob": "ec284cd2e534670242f2d36187d47466a57db1f2",
+      "bytes": 13983,
+      "local_path": "center_context/sibling_pr223/gaussian_electric_locality.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_canonical_current_20261130/inputs/pr207/electric_magnetic_gram.md",
+      "git_blob": "4edfffb8d13ba968e523df506547c4d67c8ed369",
+      "bytes": 8477,
+      "local_path": "center_context/sibling_pr223/inputs/pr207/electric_magnetic_gram.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_canonical_current_20261130/inputs/pr207/forest_center_window.md",
+      "git_blob": "aa1df57c20a77392e347fbd4463f1329bb999533",
+      "bytes": 10627,
+      "local_path": "center_context/sibling_pr223/inputs/pr207/forest_center_window.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_canonical_current_20261130/inputs/pr207/magnetic_spectral_window.md",
+      "git_blob": "29b0f0cc4128c09e63edc3df99560035a4190a8f",
+      "bytes": 11917,
+      "local_path": "center_context/sibling_pr223/inputs/pr207/magnetic_spectral_window.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_canonical_current_20261130/inputs/pr207/reviews/complete_commutator_propagation.md",
+      "git_blob": "9f90af69861ac52a60a9a20e2269375ba45a679d",
+      "bytes": 12533,
+      "local_path": "center_context/sibling_pr223/inputs/pr207/reviews/complete_commutator_propagation.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_canonical_current_20261130/inputs/pr207/reviews/electric_commutator_window.md",
+      "git_blob": "89162370d3a126bda2ca34c488b58c774757bc81",
+      "bytes": 9245,
+      "local_path": "center_context/sibling_pr223/inputs/pr207/reviews/electric_commutator_window.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_canonical_current_20261130/inputs/pr207/reviews/forest_current_columns.md",
+      "git_blob": "dc0ae191d663cf0789e1cd64fc29239c388e312b",
+      "bytes": 17095,
+      "local_path": "center_context/sibling_pr223/inputs/pr207/reviews/forest_current_columns.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_canonical_current_20261130/inputs/pr207/reviews/forest_magnetic_propagation.md",
+      "git_blob": "29f53ac14d456076e053e0629a90c16fc41ccebe",
+      "bytes": 9561,
+      "local_path": "center_context/sibling_pr223/inputs/pr207/reviews/forest_magnetic_propagation.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_canonical_current_20261130/inputs/pr207/reviews/ordered_magnetic_norm.md",
+      "git_blob": "1ab9a3ae934774d2d25bdc7264792dbb14f488e9",
+      "bytes": 8944,
+      "local_path": "center_context/sibling_pr223/inputs/pr207/reviews/ordered_magnetic_norm.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_canonical_current_20261130/inputs/pr207/reviews/tilted_absolute_sources.md",
+      "git_blob": "5de50888be4e91db3624a0df2c10f63fb2cbfb43",
+      "bytes": 24197,
+      "local_path": "center_context/sibling_pr223/inputs/pr207/reviews/tilted_absolute_sources.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_canonical_current_20261130/inputs/pr207/sharper_current_window.md",
+      "git_blob": "53e61f4dc758faab063f02ca8b7f572e62cad06a",
+      "bytes": 9253,
+      "local_path": "center_context/sibling_pr223/inputs/pr207/sharper_current_window.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_canonical_current_20261130/inputs/pr207/sparse_center_current.md",
+      "git_blob": "1910e533dd381b24580a6d67cfbd685221c88a4d",
+      "bytes": 11630,
+      "local_path": "center_context/sibling_pr223/inputs/pr207/sparse_center_current.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_canonical_current_20261130/odd_differential_checks.json",
+      "git_blob": "5732f742a9a201c53d6d509cb1333aaf4a45f888",
+      "bytes": 658,
+      "local_path": "center_context/sibling_pr223/odd_differential_checks.json"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_canonical_current_20261130/odd_differential_lemma.md",
+      "git_blob": "a2bb375b644d2f8e641640e022657b53606b9126",
+      "bytes": 9648,
+      "local_path": "center_context/sibling_pr223/odd_differential_lemma.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_canonical_current_20261130/reviews/canonical_current_review.md",
+      "git_blob": "f4fd66bef6edfed11df16aec68a4c8e65d52cb29",
+      "bytes": 14564,
+      "local_path": "center_context/sibling_pr223/reviews/canonical_current_review.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_canonical_current_20261130/reviews/canonical_current_review_bindings.json",
+      "git_blob": "65a3a78e38fc94a86de56fa23d7c2145bd5b399b",
+      "bytes": 2119,
+      "local_path": "center_context/sibling_pr223/reviews/canonical_current_review_bindings.json"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_canonical_current_20261130/reviews/canonical_current_verified_sources.json",
+      "git_blob": "bebefdd0ac8ad25dd849bc893ec92ee0469bcbb3",
+      "bytes": 8170,
+      "local_path": "center_context/sibling_pr223/reviews/canonical_current_verified_sources.json"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_canonical_current_20261130/reviews/force_bridge_review_bindings.json",
+      "git_blob": "ed49732209c9fc40c5af85314015fe95c97e4e23",
+      "bytes": 851,
+      "local_path": "center_context/sibling_pr223/reviews/force_bridge_review_bindings.json"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_canonical_current_20261130/reviews/force_center_bridge_review.md",
+      "git_blob": "2cf889aa59c562d1e3dd9df681342439f0e85f70",
+      "bytes": 7651,
+      "local_path": "center_context/sibling_pr223/reviews/force_center_bridge_review.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_canonical_current_20261130/reviews/forest_verified_blobs.json",
+      "git_blob": "6e7088b07b52869fb094fee2f0be0c6931e35cfd",
+      "bytes": 1861,
+      "local_path": "center_context/sibling_pr223/reviews/forest_verified_blobs.json"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_canonical_current_20261130/reviews/input_acceptance_audit.md",
+      "git_blob": "e6738d2bbb9fc2eb278e9b2ec94bfd9fcfccc173",
+      "bytes": 6389,
+      "local_path": "center_context/sibling_pr223/reviews/input_acceptance_audit.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_canonical_current_20261130/reviews/locality_application_cross_review.md",
+      "git_blob": "439ce88a7465dc6d9ebecbd85b19c746d4cb71dd",
+      "bytes": 5027,
+      "local_path": "center_context/sibling_pr223/reviews/locality_application_cross_review.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_canonical_current_20261130/reviews/odd_differential_checks_reproduced.json",
+      "git_blob": "5732f742a9a201c53d6d509cb1333aaf4a45f888",
+      "bytes": 658,
+      "local_path": "center_context/sibling_pr223/reviews/odd_differential_checks_reproduced.json"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_canonical_current_20261130/reviews/verified_input_blobs.json",
+      "git_blob": "e7d088bc986b4fb111284baa8d0957c4dcaf8a32",
+      "bytes": 1466,
+      "local_path": "center_context/sibling_pr223/reviews/verified_input_blobs.json"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_canonical_current_20261130/source_registry.json",
+      "git_blob": "b898120a00d2f19672e388254b0031789d8b3435",
+      "bytes": 6840,
+      "local_path": "center_context/sibling_pr223/source_registry.json"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_canonical_current_20261130/task_record.json",
+      "git_blob": "720ed681c3929427846edc051ae6e29e177add34",
+      "bytes": 1931,
+      "local_path": "center_context/sibling_pr223/task_record.json"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_canonical_current_20261130/verification_manifest.json",
+      "git_blob": "fe297044a16554ace4db0ee2fbe5fd902c6ca0c4",
+      "bytes": 5385,
+      "local_path": "center_context/sibling_pr223/verification_manifest.json"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_canonical_current_20261130/verify_odd_differential_lemma.py",
+      "git_blob": "670e49bde7ed80336d74318af1f3c42543100094",
+      "bytes": 6101,
+      "local_path": "center_context/sibling_pr223/verify_odd_differential_lemma.py"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_canonical_current_20261130/verify_packet.py",
+      "git_blob": "d1d8b08f4dd4b12ca4d6277060cc7dd337d4ce12",
+      "bytes": 4045,
+      "local_path": "center_context/sibling_pr223/verify_packet.py"
+    }
+  ],
+  "new_scope_absent_in_input": true,
+  "score_input": "1011/25",
+  "target": "809/20",
+  "new_credit": "0 pending any complete actual leaf",
+  "ledger_mutation": false,
+  "scope_note": "This audit permits application of explicitly pinned sibling results only after complete insertion matching; no retained sign or mass-existence conclusion is inferred."
+}

@@ -1,0 +1,41 @@
+{
+  "reviewer": "/root/center_acceptance",
+  "primary_check_groups": 8,
+  "component_review_check_groups": 2,
+  "physical_Wilson_integrals_evaluated": 0,
+  "all_final_replays_pass": true,
+  "final_replays": [
+    {
+      "command": "python3 -I -B repo/n1/research/cliff40_20261126/15/b08_retained_center_20261129/matching/verify_complete_insertions.py --repository repo --sibling-input repo/n1/research/cliff40_20261126/15/b08_retained_center_20261129/inputs/pr223 --check",
+      "status": "fulfilled",
+      "chunk_id": "dc5a07",
+      "wall_time_seconds": 0.259021958,
+      "exit_code": 0,
+      "original_token_count": 29,
+      "output": "{\"exact_check_groups\": 4, \"passed\": true, \"read_only_replay\": true, \"receipt\": \"complete_insertions_checks.json\"}\n"
+    },
+    {
+      "command": "python3 -I -B repo/n1/research/cliff40_20261126/15/b08_retained_center_20261129/retained/verify_connected_center_blocks.py --check repo/n1/research/cliff40_20261126/15/b08_retained_center_20261129/retained/connected_center_block_checks.json",
+      "status": "fulfilled",
+      "chunk_id": "ef83b6",
+      "wall_time_seconds": 0.025335219,
+      "exit_code": 0,
+      "original_token_count": 25,
+      "output": "{\"check_groups\": 4, \"physical_Wilson_integrals_evaluated\": 0, \"receipt_matches\": true, \"writes\": 0}\n"
+    },
+    {
+      "command": "python3 -I -B repo/n1/research/cliff40_20261126/15/b08_retained_center_20261129/matching/verify_component_review.py --check",
+      "status": "fulfilled",
+      "chunk_id": "fe7d70",
+      "wall_time_seconds": 0.00003515,
+      "exit_code": 0,
+      "original_token_count": 19,
+      "output": "{\"component_review_groups\": 2, \"passed\": true, \"read_only_replay\": true}\n"
+    }
+  ],
+  "intermediate_failure": {
+    "script": "matching/verify_component_review.py --check",
+    "failure": "Receipt mismatch after reviewed proof precision edits; regenerated comparison confirmed only the reviewed file binding differed, all mathematical fixture results identical.",
+    "resolved_by": "Component reviewer reread final proof including scalar-current corollary and regenerated its own receipt; final read-only replay passes."
+  }
+}

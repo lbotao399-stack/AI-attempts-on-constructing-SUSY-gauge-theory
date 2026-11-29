@@ -1,0 +1,28 @@
+{
+  "files": {
+    "/workspace/scratch/8b7c912bea41/force_current_work/full_force_current_inventory.md": {
+      "sha256": "c01af94232f519dbf58ecaf4a7902b2ac94ecf123b025efbb915596faa24393c",
+      "bytes": 13118
+    },
+    "/workspace/scratch/8b7c912bea41/forest_mass_work/force_center_tail_bridge.md": {
+      "sha256": "52936769a859fcca623b1adfac89bdf16b66348d88f09d1262fa501f569ce698",
+      "bytes": 6589
+    }
+  },
+  "arithmetic_checks": {
+    "electric_row": 72,
+    "linked_row": 180,
+    "linked_pair": 414720,
+    "magnetic_pair": 165888,
+    "full_pair": 331776,
+    "differentiated_pair": 6220800,
+    "gauge_force": 3,
+    "fermion_force": 144,
+    "quadratic_beta": 18662400,
+    "quadratic_scalar": 746496,
+    "quartic": 895795200,
+    "mismatch_scalar": 3856896,
+    "forest_relative_rate": -1
+  },
+  "credited_scientific_groups": 0
+}

@@ -5467,3 +5467,71 @@ required `N mathfrak m_N -> 0` limit.
 
 Signed: ChatGPT, GPT-6 Astra Pro, `/root`, with the attributed authors
 and distinct reviewer above.
+
+## 2026-11-29 — Issue 149 / cliff40-15: complete retained-center force comparison
+
+Human operator: Li Botao. AI authors: ChatGPT, GPT-6 Astra Pro,
+`/root`, `/root/center_source_match`, `/root/center_retained_estimate`.
+Distinct nonauthor internal AI reviewer: `/root/center_acceptance`.
+This is internal AI scope review, not human refereeing or formal verification.
+
+**Bounded task and stack.** Continue the direct Ward line from PR 224,
+`222f2573eea286cfd93775789f1a290222240bed`, tree
+`30e28a104453d04177f08afb6b0013068f8bec0f`, on the separate branch
+`work/149-retained-center-20261129`, based on
+`work/149-force-current-20261129`. The user explicitly authorized
+complete-insertion comparison with sibling PR 223,
+`c9db87beb60f435f279905616445aeb4fd897132`, tree
+`ca844cfb5b1dffd9a26fbddf1296bea3e73fc057`. Its declared forest input
+is PR 207 at `9b2b66c2bf155a6590552a8bd86e509806048b42`.
+The new directory is
+`n1/research/cliff40_20261126/15/b08_retained_center_20261129/`.
+The sibling and independent BV lane remain separate; their refs and
+all existing scientific packets are preserved.
+
+**Proved comparison.** The complete original linked source and physical
+current denominator match literally. Full force/source orders, both
+Majorana placements, both hopping orientations and arcs, four-gluino
+term, complete probe and electric-magnetic interference are retained.
+The improved sibling current floor transfers the omitted-area rates
+`-3` at `2N` and `-13/2` at `3N` for the entire force bracket in the
+original `N^3 Z_N c_2(t)` units; the two independent-history numerator
+and determinant errors have rate `-5/2` at `3N` per history in `c_2^2`
+units. The restricted Ward rewrite includes its nonzero controlled
+mismatch; no sharp indicator is differentiated.
+
+The new theorem groups the local force with its differentiated source
+and compares the entire signed integrated force/current bracket with
+the signed adjoint integral of the two exact conditional center means.
+Center replicas at the same adjoint field cancel off components linking
+the source blocks and nonexact components. Both arcs give the safe area
+threshold `4(t-6)`; only a nonzero two-cohomology period entails the
+`N^2` exception. The fixed-gamma forest estimate has absolute rate
+`-16/3`, and the actual full-current floor gives `4-16/3=-4/3`.
+The same relative difference estimate holds for the retained `2N` and
+`3N` brackets. The full-current scalar after the same replacement is
+relatively equivalent and eventually positive by closeness alone.
+The conditional means can depend on the whole adjoint field; no positive
+law for the signed adjoint functional is asserted.
+
+**Verification.** Four source/history groups and four center/geometry
+groups pass and are independently replayed. Fifty immutable source and
+protected-file records are pinned. Finite fixtures are algebra and
+geometry checks only. Hosted exact-head and bookkeeping validation,
+including full checkout provenance, are recorded in the pull request
+after execution. No original interacting `N=36` integral is evaluated.
+
+**Remaining estimate and scoring.** The remaining complete signed
+adjoint block integral is not bounded by a vanishing multiple of the
+full current. The original two-history retained numerator signs and
+same-mass determinant margin are unproved. The packet states an exact
+conditional same-mass error budget; it does not exhibit admissible
+masses. Applying the connected-center comparison to the mass products
+would cost two current floors and give `8-16/3=8/3`, so it cannot replace
+their distinct sparse-area error theorem. No original B08.3 leaf is
+completed. Reviewed score remains `1011/25=40.44`, increment zero;
+ledger, weights, criteria and both assessments are unchanged.
+
+**Handoff.** Estimate the surviving complete signed adjoint block at
+the original cut, or certify actual retained same-mass numerator signs
+and determinant margins using the controlled `-5/2` error budget.

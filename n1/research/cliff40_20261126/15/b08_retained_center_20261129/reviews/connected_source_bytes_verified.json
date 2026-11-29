@@ -1,0 +1,24 @@
+{
+  "reviewer": "/root/center_acceptance",
+  "kind": "independent exact-byte comparison to separately fetched pinned GitHub source files",
+  "all_match": true,
+  "files": [
+    {
+      "local_path": "retained/inputs/pr207/separated_center_sources.md",
+      "source_commit": "9b2b66c2bf155a6590552a8bd86e509806048b42",
+      "source_path": "n1/research/cliff40_20261126/15/b08_center_ward_20261128/separated_center_sources.md",
+      "git_blob": "436be9dc83c9b8aedd0cf4eb42f7ae830546904e",
+      "sha256": "eeb87cb058045179124a58c745431795d06edaa5b7919e94f33268dd95dc06ea",
+      "bytes": 11764
+    },
+    {
+      "local_path": "retained/inputs/pr207/reviews/canonical_adjoint_lift.md",
+      "source_commit": "9b2b66c2bf155a6590552a8bd86e509806048b42",
+      "source_path": "n1/research/cliff40_20261126/15/b08_center_ward_20261128/reviews/canonical_adjoint_lift.md",
+      "git_blob": "4361173db3e611aadd77afdab97fcb61129f9949",
+      "sha256": "1bf883b172fffd148708564f13b1fd6b613953295420066997f8ec24b5fa20bc",
+      "bytes": 19178
+    }
+  ],
+  "scientific_check_groups": 0
+}

@@ -1,0 +1,125 @@
+{
+  "records": [
+    {
+      "source_commit": "9b2b66c2bf155a6590552a8bd86e509806048b42",
+      "source_path": "n1/research/cliff40_20261126/15/b08_center_ward_20261128/forest_center_window.md",
+      "local_path": "inputs/pr207/forest_center_window.md",
+      "git_blob": "aa1df57c20a77392e347fbd4463f1329bb999533",
+      "sha256": "a4de0fa1b22f64e5a8090f925752fa8dbeee4c5f90246f6ce5f15088fc56f8e5",
+      "bytes": 10627
+    },
+    {
+      "source_commit": "9b2b66c2bf155a6590552a8bd86e509806048b42",
+      "source_path": "n1/research/cliff40_20261126/15/b08_center_ward_20261128/sparse_center_current.md",
+      "local_path": "inputs/pr207/sparse_center_current.md",
+      "git_blob": "1910e533dd381b24580a6d67cfbd685221c88a4d",
+      "sha256": "a694314987942429a43fc599616b7eabbeb88566788defc72ddd597f6a1af52e",
+      "bytes": 11630
+    },
+    {
+      "source_commit": "9b2b66c2bf155a6590552a8bd86e509806048b42",
+      "source_path": "n1/research/cliff40_20261126/15/b08_center_ward_20261128/sharper_current_window.md",
+      "local_path": "inputs/pr207/sharper_current_window.md",
+      "git_blob": "53e61f4dc758faab063f02ca8b7f572e62cad06a",
+      "sha256": "42ce412d2873b1e38673a895d61d86a935b4ad5de9680b74df68058b3c04b524",
+      "bytes": 9253
+    },
+    {
+      "source_commit": "9b2b66c2bf155a6590552a8bd86e509806048b42",
+      "source_path": "n1/research/cliff40_20261126/15/b08_center_ward_20261128/electric_magnetic_gram.md",
+      "local_path": "inputs/pr207/electric_magnetic_gram.md",
+      "git_blob": "4edfffb8d13ba968e523df506547c4d67c8ed369",
+      "sha256": "941476a4d563163bce3cafc5721e8ec88d1298074cd4fdc6de3ae6b0704a201f",
+      "bytes": 8477
+    },
+    {
+      "source_commit": "9b2b66c2bf155a6590552a8bd86e509806048b42",
+      "source_path": "n1/research/cliff40_20261126/15/b08_center_ward_20261128/reviews/forest_current_columns.md",
+      "local_path": "inputs/pr207/reviews/forest_current_columns.md",
+      "git_blob": "dc0ae191d663cf0789e1cd64fc29239c388e312b",
+      "sha256": "707f54b85ea2137ed3e95d1afa98ab73d74defefe39be49898fe18ff993c63ea",
+      "bytes": 17095
+    },
+    {
+      "source_commit": "9b2b66c2bf155a6590552a8bd86e509806048b42",
+      "source_path": "n1/research/cliff40_20261126/15/b08_center_ward_20261128/reviews/forest_magnetic_propagation.md",
+      "local_path": "inputs/pr207/reviews/forest_magnetic_propagation.md",
+      "git_blob": "29f53ac14d456076e053e0629a90c16fc41ccebe",
+      "sha256": "34fa6d654646abbfcb8ae65730d330ae565dc458312f028d5de8b1158864c9d3",
+      "bytes": 9561
+    },
+    {
+      "source_commit": "9b2b66c2bf155a6590552a8bd86e509806048b42",
+      "source_path": "n1/research/cliff40_20261126/15/b08_center_ward_20261128/reviews/tilted_absolute_sources.md",
+      "local_path": "inputs/pr207/reviews/tilted_absolute_sources.md",
+      "git_blob": "5de50888be4e91db3624a0df2c10f63fb2cbfb43",
+      "sha256": "080b87fd0de3f2db7b44d1f857e9d2e105d1c7f5e61c2b0a6f17f7f79c7df3d4",
+      "bytes": 24197
+    },
+    {
+      "source_commit": "9b2b66c2bf155a6590552a8bd86e509806048b42",
+      "source_path": "n1/research/cliff40_20261126/15/b08_center_ward_20261128/reviews/electric_commutator_window.md",
+      "local_path": "inputs/pr207/reviews/electric_commutator_window.md",
+      "git_blob": "89162370d3a126bda2ca34c488b58c774757bc81",
+      "sha256": "67015a09e322fd4f56793497729eeaa919b731299a44958395a0b7dc4053351f",
+      "bytes": 9245
+    },
+    {
+      "source_commit": "9b2b66c2bf155a6590552a8bd86e509806048b42",
+      "source_path": "n1/research/cliff40_20261126/15/b08_center_ward_20261128/reviews/ordered_magnetic_norm.md",
+      "local_path": "inputs/pr207/reviews/ordered_magnetic_norm.md",
+      "git_blob": "1ab9a3ae934774d2d25bdc7264792dbb14f488e9",
+      "sha256": "4c369bfd422639506562433a8c8d614a5b9119f8738fb5bf09d166a294337eac",
+      "bytes": 8944
+    },
+    {
+      "source_commit": "9b2b66c2bf155a6590552a8bd86e509806048b42",
+      "source_path": "n1/research/cliff40_20261126/15/b08_center_ward_20261128/magnetic_spectral_window.md",
+      "local_path": "inputs/pr207/magnetic_spectral_window.md",
+      "git_blob": "29b0f0cc4128c09e63edc3df99560035a4190a8f",
+      "sha256": "3b8e865ce5acbdf021be22f0b0ce46f95efd35c22ae74f4698e04a7a3523b185",
+      "bytes": 11917
+    },
+    {
+      "source_commit": "673c63e3422c158c5b1def06541a77e08d8e5579",
+      "source_path": "n1/research/intrinsic_covariance_20261125/local_mass_sources.md",
+      "repository_path": "n1/research/intrinsic_covariance_20261125/local_mass_sources.md",
+      "git_blob": "e6b20fe67c6b3eb77cd533cd5a42bbae62d88544",
+      "sha256": "64878b8b104f2fb50bb86ee2108def0a451ca90deca360361dc779c6c8ca8119",
+      "bytes": 19112
+    },
+    {
+      "source_commit": "673c63e3422c158c5b1def06541a77e08d8e5579",
+      "source_path": "n1/research/cliff40_20261126/15/b08_joint_haar_block_20261129/comparison/physical_orbit_covariance_and_residual.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_joint_haar_block_20261129/comparison/physical_orbit_covariance_and_residual.md",
+      "git_blob": "f331e16320ec2ad11cfdeb0b0984b8ab3170aa95",
+      "sha256": "9680f6a43bd63243a56f3756f69b03f3e45b9e35fb284206b7103f8035002b14",
+      "bytes": 19536
+    },
+    {
+      "source_commit": "673c63e3422c158c5b1def06541a77e08d8e5579",
+      "source_path": "n1/research/cliff40_20261126/15/b08_ordered_current_20261129/physical/inputs/original_condition.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_ordered_current_20261129/physical/inputs/original_condition.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "bytes": 15030
+    },
+    {
+      "source_commit": "673c63e3422c158c5b1def06541a77e08d8e5579",
+      "source_path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/normalization/actual_current_logarithmic_normalization.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/normalization/actual_current_logarithmic_normalization.md",
+      "git_blob": "6ddfebdf8bf9503cf610cc08bca8af00546bdbca",
+      "sha256": "1fec807efe643cbd79644f564f2e6354aa1089f536d3b9082c19aa7e597f38cc",
+      "bytes": 22260
+    },
+    {
+      "source_commit": "9b2b66c2bf155a6590552a8bd86e509806048b42",
+      "source_path": "n1/research/cliff40_20261126/15/b08_center_ward_20261128/reviews/complete_commutator_propagation.md",
+      "local_path": "inputs/pr207/reviews/complete_commutator_propagation.md",
+      "git_blob": "9f90af69861ac52a60a9a20e2269375ba45a679d",
+      "sha256": "ea3965a6b4fa7381596127fe4640af55992f19347d22ad77777bd43cbaed6d52",
+      "bytes": 12533
+    }
+  ],
+  "note": "Imported source copies preserve exact Git blob bytes; inherited references remain in the unchanged parent tree."
+}

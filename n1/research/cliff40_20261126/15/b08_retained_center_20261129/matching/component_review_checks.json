@@ -1,0 +1,105 @@
+{
+  "groups": [
+    {
+      "fixtures": [
+        {
+          "covariance": "36490/154587",
+          "degrees_before_mod_two": [
+            3,
+            1
+          ],
+          "replica_expression": "36490/154587"
+        },
+        {
+          "covariance": "13230/51529",
+          "degrees_before_mod_two": [
+            2,
+            2
+          ],
+          "replica_expression": "13230/51529"
+        },
+        {
+          "covariance": "-3402/51529",
+          "degrees_before_mod_two": [
+            3,
+            2
+          ],
+          "replica_expression": "-3402/51529"
+        }
+      ],
+      "invalid_product_of_one_face_means": "-10361036/35091249",
+      "joint_local_mean": "-476/681",
+      "name": "complete_character_conditional_replica_identity",
+      "passed": true,
+      "scope": "Exact finite positive conditional-law fixture; no physical or asymptotic inference."
+    },
+    {
+      "clover_paths": 24,
+      "declared_twice_support_radius": 4,
+      "incident_force_face_visits": 792,
+      "largest_twice_dual_time_extent": 3,
+      "name": "native_path_center_characters_and_full_force_support",
+      "native_boundary_checks": [
+        {
+          "orientation": 1,
+          "spatial_direction": 1,
+          "two_plaquette_character": true
+        },
+        {
+          "orientation": -1,
+          "spatial_direction": 1,
+          "two_plaquette_character": true
+        },
+        {
+          "orientation": 1,
+          "spatial_direction": 2,
+          "two_plaquette_character": true
+        },
+        {
+          "orientation": -1,
+          "spatial_direction": 2,
+          "two_plaquette_character": true
+        },
+        {
+          "orientation": 1,
+          "spatial_direction": 3,
+          "two_plaquette_character": true
+        },
+        {
+          "orientation": -1,
+          "spatial_direction": 3,
+          "two_plaquette_character": true
+        }
+      ],
+      "native_paths": 6,
+      "passed": true,
+      "scope": "All original clover planes/leaves, both native orientations and six incident force plaquettes per path link."
+    }
+  ],
+  "new_scoring_credit": 0,
+  "passed": true,
+  "physical_integral_evaluated": false,
+  "reviewed_components": [
+    {
+      "bytes": 7345,
+      "path": "center/same_mass_margins.md",
+      "sha256": "b07decf2b875e4775086c156fde84c6181efcb87567d0444c0ecb68132d856c2"
+    },
+    {
+      "bytes": 21734,
+      "path": "retained/connected_center_block_comparison.md",
+      "sha256": "4b59b6e62ae926dd6b11a1c129fd1c880e34837718e411907d879b4c06e3051a"
+    },
+    {
+      "bytes": 14901,
+      "path": "retained/verify_connected_center_blocks.py",
+      "sha256": "4dded24e0b20ed855a626274abbb3c928d215d6f672a299558f5d276f982add0"
+    },
+    {
+      "bytes": 2756,
+      "path": "retained/connected_center_block_checks.json",
+      "sha256": "dc0b87c70419437cf568ce169b5436904aae5ef9067443dbbe68b24a345efaee"
+    }
+  ],
+  "reviewer": "/root/center_source_match"
+}
