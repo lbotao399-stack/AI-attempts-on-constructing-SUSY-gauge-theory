@@ -1252,3 +1252,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [B08 two consecutive observed bonds and shared frame](20261129_b08_two_link_shared_frame/README.md): exact equal-offset fallback stratum, no factorization of the native Ward sign.
 
 - [C15 scalar observations versus fixed fine fibers](20261129_c15_scalar_observation_identifiability/README.md): exact hidden-fiber non-identifiability for the projected scalar source; no claim about all native observations.
+
+- [E07 physical denominator versus overlap probe](20261129_e07_physical_denominator/README.md): exact heat decomposition, strict missing projected mass, and no structural ordering of the uncorrected probe.

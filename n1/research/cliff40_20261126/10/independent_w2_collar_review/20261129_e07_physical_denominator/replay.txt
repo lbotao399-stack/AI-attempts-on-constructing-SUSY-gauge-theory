@@ -1,0 +1,2 @@
+Command: python3 -B -S packet/check.py
+PASS full heat denominator, strict sector remainder, no-order controls (Fraction(16777217, 16777216), Fraction(1, 1)) (Fraction(18495145, 16777216), Fraction(85945, 65536))
