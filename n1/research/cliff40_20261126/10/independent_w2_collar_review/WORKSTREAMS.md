@@ -1270,3 +1270,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [C15 first averaged fixed-coupling gap](20261129_c15_first_averaged_gap/README.md): local Haar events and actual native tag normalization; m=0 only, no beta-uniform or interactive iteration claim.
 
 - [C14 analytic flat polar construction](20261129_c14_flat_w4_polar/README.md): exact W4 jets and axis matching, bounded scalar and no extra real zeros; curved and finite-stencil claims excluded.
+
+- [E07 paired native vacuum channel](20261129_e07_paired_native_vacuum/README.md): sharpen the analytic denominator floor using exact orientation and staggered parity; no usable tolerance or continuum claim.

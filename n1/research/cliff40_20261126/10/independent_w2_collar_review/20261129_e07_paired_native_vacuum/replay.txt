@@ -1,0 +1,4 @@
+Command (Python 3.10+): python3 -I -B packet/verify.py
+2 mode exterior norm 50801/50176
+4 mode exterior norm 1421891374121/1243528298496
+exact native parity, Frobenius factor, and decimal floors: Z>10^-8263, p_vac>10^-8645
