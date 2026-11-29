@@ -1,0 +1,3 @@
+# B08: low-energy islands obstruct a uniformly coercive bare screen
+
+In the original four-dimensional Wilson/AP setting, a cube with locally near-parallel color transport forces a small Ritz value of the Hermitian part, regardless of exterior links. This is a restriction on coercivity-based sufficient tests. It does not prove a small real eigenvalue of the nonnormal Wilson operator, a negative Pfaffian, or a signed physical mark. [Proof and exact limitation](packet/proof.md).

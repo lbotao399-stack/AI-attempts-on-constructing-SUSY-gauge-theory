@@ -1,0 +1,1 @@
+64 exact rational lattice-energy checks; r=125 passes the fixed scale cutoff

@@ -1282,3 +1282,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [B08 full winding Gram screening](b08_winding_gram_screen/README.md): all-direction gauge-covariant operator lower bound with exact flat examples beating temporal-only screening. No physical complement or marked endpoint certificate.
 
 - [B08 size limit of winding screen and fixed-loop alternative](b08_local_loops_limit/README.md): the previous sufficient screen provably cannot handle the fixed mass cap for N>=126; local noncommuting plaquettes give a separate lower bound without a size prefactor. No typical-law or current certificate.
+
+- [B08 near-parallel islands](b08_local_ritz_island/README.md): a local, gauge-covariant trial-space obstruction to a uniform coercive screen, with no claim about nonnormal real eigenvalues or marked signs.
