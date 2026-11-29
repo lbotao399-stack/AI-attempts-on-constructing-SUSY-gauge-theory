@@ -1,0 +1,12 @@
+{
+  "scientific_input_commit": "6e6b8a885167a7d4005d531344b4b8f713c34380",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/signed_relative",
+  "exact_algebra_groups": 3,
+  "manuscript_sha256": "5dd850c3a50c49485f089b84e739b23edd3f4c3b78ab7b0ad7fe28548bf2b83a",
+  "checker_sha256": "9967b3226aa942b9c016dd8a40576638c65bea8a2c3c247ab468ced39b797ef5",
+  "full_canonical_mode_count_for_car_signs": 279936,
+  "physical_integral_executed": false,
+  "thermal_relative_bound_proved": false,
+  "score_increment": "0",
+  "scope": "Exact algebra receipts only; manuscript contains the analytic argument and scope limits."
+}

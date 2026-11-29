@@ -1,0 +1,143 @@
+{
+  "scientific_input_commit": "6e6b8a885167a7d4005d531344b4b8f713c34380",
+  "scientific_input_tree": "617f744c8dca0d1aa236b9e6aa60b06c1cebfdd2",
+  "observed_main_commit": "fbff43738c1be9307ca4ab90b6ad1d73aeedc163",
+  "main_instruction_blobs": {
+    "AGENTS": "f3cfa403b37fea17207dea9300386b74529fda82",
+    "COORDINATION": "f301f39b4ac8347dc512c3e01e0a6533e7b80129",
+    "AGENT_BRIEFING": "b0d62613960e8f1c07233471a807c6fc26029612"
+  },
+  "sources": [
+    {
+      "path": "AGENTS.md",
+      "git_blob": "f3cfa403b37fea17207dea9300386b74529fda82",
+      "bytes": 4245,
+      "mode": "100644",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6e6b8a885167a7d4005d531344b4b8f713c34380/AGENTS.md"
+    },
+    {
+      "path": "COORDINATION.md",
+      "git_blob": "454b52039f716241fbb9bda9ecaf014df7bf6800",
+      "bytes": 26940,
+      "mode": "100644",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6e6b8a885167a7d4005d531344b4b8f713c34380/COORDINATION.md"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "git_blob": "1ac03dba3949ec0684266d8d3cd2726bcfd8eae8",
+      "bytes": 8054,
+      "mode": "100644",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6e6b8a885167a7d4005d531344b4b8f713c34380/CONTRIBUTING.md"
+    },
+    {
+      "path": "AGENT_BRIEFING.md",
+      "git_blob": "b0d62613960e8f1c07233471a807c6fc26029612",
+      "bytes": 54562,
+      "mode": "100644",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6e6b8a885167a7d4005d531344b4b8f713c34380/AGENT_BRIEFING.md"
+    },
+    {
+      "path": "n1/milestones/ledger.json",
+      "git_blob": "907edb7ca9bf348b5ca547bb87503470527a657d",
+      "bytes": 1780354,
+      "mode": "100644",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6e6b8a885167a7d4005d531344b4b8f713c34380/n1/milestones/ledger.json"
+    },
+    {
+      "path": "n1/milestones/B08_refinement_1_5.md",
+      "git_blob": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+      "bytes": 15408,
+      "mode": "100644",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6e6b8a885167a7d4005d531344b4b8f713c34380/n1/milestones/B08_refinement_1_5.md"
+    },
+    {
+      "path": "n1/milestones/workflow.md",
+      "git_blob": "7586399206bc99972c833f4201fedf31ccc46831",
+      "bytes": 16962,
+      "mode": "100644",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6e6b8a885167a7d4005d531344b4b8f713c34380/n1/milestones/workflow.md"
+    },
+    {
+      "path": "n1/milestones/assessment.json",
+      "git_blob": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "bytes": 19935,
+      "mode": "100644",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6e6b8a885167a7d4005d531344b4b8f713c34380/n1/milestones/assessment.json"
+    },
+    {
+      "path": "coordination/assessment.json",
+      "git_blob": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "bytes": 19935,
+      "mode": "100644",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6e6b8a885167a7d4005d531344b4b8f713c34380/coordination/assessment.json"
+    },
+    {
+      "path": "n1/milestones/obstructions.md",
+      "git_blob": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "bytes": 43674,
+      "mode": "100644",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6e6b8a885167a7d4005d531344b4b8f713c34380/n1/milestones/obstructions.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/exact_kinetic_placement.md",
+      "git_blob": "e28de0d620e754a6f6b657abe6eea04a14abf6ca",
+      "bytes": 13002,
+      "mode": "100644",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6e6b8a885167a7d4005d531344b4b8f713c34380/n1/research/cliff40_20261126/15/b08_current_transport_20261129/exact_kinetic_placement.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_ordered_current_20261129/source/complete_ordered_remainder_bounds.md",
+      "git_blob": "be63bd3cc749541b5d29a4d3d38b32f8adb5a915",
+      "bytes": 16799,
+      "mode": "100644",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6e6b8a885167a7d4005d531344b4b8f713c34380/n1/research/cliff40_20261126/15/b08_ordered_current_20261129/source/complete_ordered_remainder_bounds.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/normalization/actual_current_logarithmic_normalization.md",
+      "git_blob": "6ddfebdf8bf9503cf610cc08bca8af00546bdbca",
+      "bytes": 22260,
+      "mode": "100644",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6e6b8a885167a7d4005d531344b4b8f713c34380/n1/research/cliff40_20261126/15/b08_complete_current_20261128/normalization/actual_current_logarithmic_normalization.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/source_transfer_theorem.md",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "bytes": 23939,
+      "mode": "100644",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6e6b8a885167a7d4005d531344b4b8f713c34380/n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/source_transfer_theorem.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_ordered_current_20261129/physical/inputs/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "bytes": 17273,
+      "mode": "100644",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6e6b8a885167a7d4005d531344b4b8f713c34380/n1/research/cliff40_20261126/15/b08_ordered_current_20261129/physical/inputs/current_and_ward.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_ordered_current_20261129/physical/inputs/original_condition.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "bytes": 15030,
+      "mode": "100644",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6e6b8a885167a7d4005d531344b4b8f713c34380/n1/research/cliff40_20261126/15/b08_ordered_current_20261129/physical/inputs/original_condition.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_separated_current_20261129/ward/whole_packet_acceptance_review.md",
+      "git_blob": "57429d88bfde6b6bf52f1d452164b0f2711415c2",
+      "bytes": 20009,
+      "mode": "100644",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6e6b8a885167a7d4005d531344b4b8f713c34380/n1/research/cliff40_20261126/15/b08_separated_current_20261129/ward/whole_packet_acceptance_review.md"
+    }
+  ],
+  "scope": "Immutable source metadata; no source, criterion, ledger or assessment edit.",
+  "external_primary_sources": [
+    {
+      "title": "Fractional powers of elliptic differential operators",
+      "author": "Tamar Burak",
+      "year": 1968,
+      "url": "https://www.numdam.org/item/ASNSP_1968_3_22_1_113_0.pdf",
+      "location": "Section 4, Theorem 1, printed pages 124–126",
+      "use": "Classical positive square root of each original positive elliptic one-link Casimir; hypotheses checked in the signed-source note. No lattice estimate imported."
+    }
+  ]
+}
+
