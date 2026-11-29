@@ -92,3 +92,7 @@ The uniform estimates needed for the endpoint signs involve first moments on $\b
 [Cost of the independent temporal-plaquette sampler](proposal_cost.md). At either endpoint its relative variance for each sign part is bounded above and below exponentially in the four-volume. The lower bound comes from spatial plaquettes in the action range carrying the physical integral. The full endpoint sign still needs a separate estimate.
 
 [Side-six endpoint pilot](endpoint_pilot/README.md). At the two cap endpoints and zero mass, the separate 48-hot and 48-cold chain groups gave negative empirical Ward numerators and denominators in each common window. The final-window hot and cold numerator magnitudes differed by a factor exceeding 82. The required period family begins at 36.
+
+## Physical periods and the complete signed law
+
+The [periods 36 and 39](physical_period/README.md) have certified fixed-field Ward signs at both endpoint masses, and a spatial holonomy bound valid over every temporal replacement on four sampled spatial fields. The [conditional temporal marginal](physical_period/temporal_marginal.md) has a positive signed density on a shrinking negative running-mass interval. The [two-history sampling theorem](physical_sampling.md) gives simultaneous additive accuracy for the original signed curves and an exact underflow threshold in the positive-reference units. The integrated endpoint signs and admissible tuning remain open.

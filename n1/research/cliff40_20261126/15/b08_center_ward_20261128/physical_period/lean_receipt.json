@@ -1,0 +1,21 @@
+{
+  "submission": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "committee": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "lean": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "source": "0789704b6cee29bbde40e403922e7de08dac7297b98e06db94e9a217eacddd89",
+  "push_source": "df7e045d7ba8d9e8968025fb37b04af9634ed85bca8efbefc1f1032c29b16018",
+  "push_object": "0941d3dad26584278d327ca9f6ea0c67f1386dee0fa7ae175ff9289497d160ae",
+  "output": "c7411e1011b3df6aa631c2453f1edfafe38f782f350319e1f65b8972d784d111",
+  "axioms": [
+    "'OctoberRecovery.sea_history_mark_error' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "official_all_replay_status": "passed",
+  "official_all_replay_sha256": "03fa8c3adf888f1e448b45abac0add02e2ab57e83d7e58449dcf15618fca2e67",
+  "recovered_source_commit": "5c12a45b9af8253e236a7a7b3513906907ccb7db",
+  "recovered_source_sha256": "9d197fd7c55fda81eff419b95ea05071a1ee727a1d929c6722e17c80fefae1e8",
+  "fresh_recovered_object": "145c99360a05f8c5e3ab8dbf4180a2ded93eb6297a903c815c78fd4c389530d2",
+  "recovered_axioms": [
+    "'YM.OctoberReview.push_signed_distance' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'YM.OctoberReview.history_signed_distance' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}

@@ -1,0 +1,328 @@
+#pragma once
+// Independent interval postpass for the exact endpoint masses. Include after Lattice and Field.
+#include <algorithm>
+#include <array>
+#include <cfenv>
+#include <cfloat>
+#include <cmath>
+#include <cstdint>
+#include <cstring>
+#include <iomanip>
+#include <limits>
+#include <ostream>
+#include <stdexcept>
+#include <vector>
+
+#if defined(__FAST_MATH__) || (defined(__FINITE_MATH_ONLY__) && __FINITE_MATH_ONLY__)
+#error "The Wilson interval postpass requires strict IEEE arithmetic."
+#endif
+
+namespace ward_cert {
+
+static_assert(std::numeric_limits<double>::is_iec559 && sizeof(double)==8 &&
+              std::numeric_limits<double>::digits==53 && FLT_EVAL_METHOD==0,
+              "The interval postpass requires IEEE binary64 expression evaluation.");
+
+// Every operation starts with a finite bounded operand; infinities cannot occur on admitted inputs.
+inline double up(double value) {
+    if (value==0) return std::numeric_limits<double>::denorm_min();
+    std::uint64_t bits;
+    std::memcpy(&bits,&value,sizeof(bits));
+    bits += value>0 ? std::uint64_t(1) : std::uint64_t(-1);
+    std::memcpy(&value,&bits,sizeof(value));
+    return value;
+}
+inline double down(double value) { return -up(-value); }
+
+inline bool environment_ok() {
+    volatile double smallest=std::numeric_limits<double>::min();
+    volatile double half=0.5;
+    volatile double small=smallest*half;
+    volatile double recovered=small+small;
+    return small>0 && recovered==smallest && std::fegetround()==FE_TONEAREST &&
+           up(1.0)==1.0+0x1p-52 && down(-1.0)==-1.0-0x1p-52;
+}
+
+struct Interval {
+    double lo=0, hi=0;
+    Interval()=default;
+    explicit Interval(double exact):lo(exact),hi(exact) {}
+    Interval(double low,double high):lo(low),hi(high) {}
+};
+
+inline Interval operator+(Interval x,Interval y) { return {down(x.lo+y.lo),up(x.hi+y.hi)}; }
+inline Interval operator-(Interval x) { return {-x.hi,-x.lo}; }
+inline Interval operator-(Interval x,Interval y) { return x+(-y); }
+inline Interval operator*(Interval x,Interval y) {
+    double a=x.lo*y.lo,b=x.lo*y.hi,c=x.hi*y.lo,d=x.hi*y.hi;
+    return {down(std::min(std::min(a,b),std::min(c,d))),up(std::max(std::max(a,b),std::max(c,d)))};
+}
+inline Interval scale(Interval x,double positive) {
+    return {down(x.lo*positive),up(x.hi*positive)};
+}
+inline Interval divide(Interval x,double positive) {
+    return {down(x.lo/positive),up(x.hi/positive)};
+}
+inline double max_abs(Interval x) { return std::max(-x.lo,x.hi); }
+inline double square_upper(Interval x) { double a=max_abs(x); return up(a*a); }
+
+struct Complex { Interval re,im; };
+inline Complex operator+(Complex x,Complex y) { return {x.re+y.re,x.im+y.im}; }
+inline Complex operator-(Complex x) { return {-x.re,-x.im}; }
+inline Complex operator-(Complex x,Complex y) { return x+(-y); }
+inline Complex operator*(Interval x,Complex y) { return {x*y.re,x*y.im}; }
+inline Complex half(Complex x) { return {scale(x.re,0.5),scale(x.im,0.5)}; }
+inline Complex phase_times(Complex x,int phase) {
+    switch (phase%4) {
+    case 0: return x;
+    case 1: return {-x.im,x.re};
+    case 2: return -x;
+    default:return {x.im,-x.re};
+    }
+}
+inline double norm_squared_upper(Complex x) { return up(square_upper(x.re)+square_upper(x.im)); }
+
+using Quat=std::array<Interval,4>;
+using Rotation=std::array<Interval,9>;
+using Planes=std::array<std::array<Interval,3>,6>;
+constexpr int columns[4][4]={{0,1,2,3},{3,2,1,0},{3,2,1,0},{2,3,0,1}};
+constexpr int phases[4][4]={{0,0,2,2},{1,1,3,3},{0,2,2,0},{1,3,3,1}};
+
+inline bool valid(Quaternion q) {
+    const double a[]={q.w,q.x,q.y,q.z};
+    double largest=0;
+    for (double t:a) {
+        if (!(std::abs(t)<=2)) return false;
+        largest=std::max(largest,std::abs(t));
+    }
+    return largest>=0.25;
+}
+
+inline Quat unit(Quaternion q) {
+    double a[]={q.w,q.x,q.y,q.z};
+    Interval sum;
+    for (double t:a) sum=sum+Interval(t)*Interval(t);
+    Interval inv(down(1/up(std::sqrt(sum.hi))),up(1/down(std::sqrt(sum.lo))));
+    return {Interval(q.w)*inv,Interval(q.x)*inv,Interval(q.y)*inv,Interval(q.z)*inv};
+}
+
+inline Quat product(const Quat& a,const Quat& b) {
+    return {a[0]*b[0]-a[1]*b[1]-a[2]*b[2]-a[3]*b[3],
+            a[0]*b[1]+a[1]*b[0]+a[2]*b[3]-a[3]*b[2],
+            a[0]*b[2]+a[2]*b[0]+a[3]*b[1]-a[1]*b[3],
+            a[0]*b[3]+a[3]*b[0]+a[1]*b[2]-a[2]*b[1]};
+}
+
+inline Rotation rotation(const Quat& q) {
+    Rotation r;
+    const Interval diag=scale(q[0]*q[0],2)-Interval(1);
+    for (int i=0;i<3;++i) {
+        int j=(i+1)%3,k=(i+2)%3;
+        r[3*i+i]=diag+scale(q[i+1]*q[i+1],2);
+        auto symmetric=scale(q[i+1]*q[j+1],2);
+        auto skew=scale(q[0]*q[k+1],2);
+        r[3*i+j]=symmetric-skew;
+        r[3*j+i]=symmetric+skew;
+    }
+    return r;
+}
+
+inline Planes curvature(const Lattice& l,int site) {
+    Planes f{}; int plane=0;
+    for(int mu=0;mu<4;++mu) for(int nu=mu+1;nu<4;++nu,++plane) {
+        int steps[]={2*mu,2*nu,2*mu+1,2*nu+1};
+        for(int start=0;start<4;++start) {
+            int x=site;
+            Quat p{Interval(1),Interval(0),Interval(0),Interval(0)};
+            for(int k=0;k<4;++k) {
+                int d=steps[(start+k)%4],y=l.neighbor[x][d];
+                Quat q=unit(l.link[(d%2)?y:x][d/2]);
+                if(d%2) for(int j=1;j<4;++j) q[j]=-q[j];
+                p=product(p,q); x=y;
+            }
+            for(int j=0;j<3;++j) f[plane][j]=f[plane][j]+scale(p[j+1],0.5);
+        }
+    }
+    return f;
+}
+
+inline Complex entry(const Planes& f,int sink,int row,int col,int color) {
+    Complex z{}; int plane=0;
+    for(int mu=0;mu<4;++mu) for(int nu=mu+1;nu<4;++nu,++plane) {
+        const Complex coef{f[plane][color],Interval(0)};
+        if(sink==1) {
+            if(mu==0 && columns[nu][row]==col) z=z+phase_times(coef,phases[nu][row]);
+        } else {
+            int mid=columns[mu][row];
+            if(columns[nu][mid]==col) z=z+phase_times(coef,phases[mu][row]+phases[nu][mid]);
+        }
+    }
+    return (sink==2 && col>=2) ? -z : z;
+}
+
+class Certificate {
+    std::vector<std::array<Rotation,4>> rotations;
+    std::vector<std::array<Planes,4>> slices;
+    std::array<std::array<Interval,2>,3> traces{};
+    std::array<double,4> residuals{};
+    const Lattice* grid=nullptr;
+    int next_column=0;
+    int mass_sign=1;
+    double inverse_bound=2592;
+    struct Partial {
+        double residual_squared=0;
+        std::array<double,3> row_squared{};
+        std::array<Interval,3> trace{};
+    };
+
+    void setup(const Lattice& l) {
+        if (l.side<3 || l.side>48 || l.volume!=l.side*l.side*l.side*l.side)
+            throw std::runtime_error("Unsupported certificate lattice");
+        int invalid=0;
+        rotations.resize(l.volume);
+        #pragma omp parallel reduction(|:invalid)
+        {
+            bool ok=environment_ok();
+            if(!ok) invalid=1;
+            #pragma omp for schedule(static)
+            for(int x=0;x<l.volume;++x) for(int mu=0;mu<4;++mu) {
+                if(!ok || !valid(l.link[x][mu])) { invalid=1; continue; }
+                rotations[x][mu]=rotation(unit(l.link[x][mu]));
+            }
+        }
+        if(invalid) throw std::runtime_error("Invalid link or floating-point environment");
+        slices.resize(l.volume/l.side);
+        int t=l.side/3;
+        #pragma omp parallel reduction(|:invalid)
+        {
+            bool ok=environment_ok();
+            if(!ok) invalid=1;
+            #pragma omp for schedule(static)
+            for(int s=0;s<l.volume/l.side;++s) if(ok) {
+                int x=s*l.side;
+                slices[s]={curvature(l,x),curvature(l,x+t),curvature(l,x+t-1),curvature(l,x+t+1)};
+            }
+        }
+        if(invalid) throw std::runtime_error("Invalid clover floating-point environment");
+        grid=&l;
+    }
+
+    void visit(const Lattice& l,int x,int col,const Field& iterate,Partial& a) const {
+        const auto& psi=iterate[x];
+        int time=x%l.side,space=x/l.side,t=l.side/3,volume3=l.volume/l.side;
+        std::array<Complex,12> dx;
+        const Interval diagonal=Interval(4)+divide(Interval(mass_sign),2592);
+        for(int j=0;j<12;++j) dx[j]=diagonal*Complex{Interval(psi[j].real()),Interval(psi[j].imag())};
+        for(int dir=0;dir<8;++dir) {
+            int mu=dir/2,back=dir%2,y=l.neighbor[x][dir];
+            bool seam=mu==0 && (back ? time==0 : time==l.side-1);
+            const auto& r=rotations[back?y:x][mu];
+            for(int s=0;s<4;++s) {
+                if(mu==0 && (back ? s>=2 : s<2)) continue;
+                Complex projected[3];
+                for(int c=0;c<3;++c) {
+                    auto raw=iterate[y][3*s+c];
+                    projected[c]={Interval(raw.real()),Interval(raw.imag())};
+                    if(mu) {
+                        raw=iterate[y][3*columns[mu][s]+c];
+                        Complex other{Interval(raw.real()),Interval(raw.imag())};
+                        projected[c]=half(projected[c]+phase_times(other,phases[mu][s]+(back?0:2)));
+                    }
+                }
+                for(int i=0;i<3;++i) {
+                    Complex rotated{};
+                    for(int j=0;j<3;++j) rotated=rotated+r[back?3*j+i:3*i+j]*projected[j];
+                    dx[3*s+i]=seam ? dx[3*s+i]+rotated : dx[3*s+i]-rotated;
+                }
+            }
+        }
+        for(int s=0;s<4;++s) for(int c=0;c<3;++c) {
+            Complex rhs{};
+            if(time==0) {
+                rhs=entry(slices[space][0],0,s,col,c);
+                rhs={divide(rhs.re,volume3),divide(rhs.im,volume3)};
+            }
+            a.residual_squared=up(a.residual_squared+norm_squared_upper(rhs-dx[3*s+c]));
+        }
+        for(int channel=0;channel<3;++channel) {
+            if(channel==0 ? time!=t : (time!=t-1 && time!=t+1)) continue;
+            int slice=channel==0 ? 1 : (time==t-1 ? 2 : 3);
+            for(int s=0;s<4;++s) for(int c=0;c<3;++c) {
+                Complex row=entry(slices[space][slice],channel,col,s,c);
+                if(channel) row=half(time<t ? -row : row);
+                const auto v=psi[3*s+c];
+                a.row_squared[channel]=up(a.row_squared[channel]+norm_squared_upper(row));
+                a.trace[channel]=a.trace[channel]-(row.re*Interval(v.real())-row.im*Interval(v.imag()));
+            }
+        }
+    }
+
+public:
+    Certificate()=default;
+    Certificate(int sign,double spatial_lower):mass_sign(sign) {
+        if((sign!=1 && sign!=-1) || !(spatial_lower>=0 && spatial_lower<=1))
+            throw std::runtime_error("Invalid endpoint gap");
+        Interval lower=Interval(spatial_lower)+divide(Interval(sign),2592);
+        if(!(lower.lo>0)) throw std::runtime_error("Endpoint coercivity unproved");
+        inverse_bound=up(1/lower.lo);
+    }
+    void add_column(const Lattice& l,int col,const Field& x) {
+        if(col!=next_column || col>=4 || x.size()!=static_cast<std::size_t>(l.volume) ||
+           (grid && grid!=&l) || !environment_ok()) throw std::runtime_error("Invalid certificate input");
+        if(!grid) setup(l);
+        // Bound inputs before interval products; all finite intermediate bounds lie far below overflow.
+        int invalid=0;
+        #pragma omp parallel reduction(|:invalid)
+        {
+            if(!environment_ok()) invalid=1;
+            #pragma omp for schedule(static)
+            for(std::size_t i=0;i<x.size();++i) for(auto z:x[i])
+                if(!(std::abs(z.real())<=0x1p60 && std::abs(z.imag())<=0x1p60)) invalid=1;
+        }
+        if(invalid) throw std::runtime_error("Invalid iterate or floating-point environment");
+        constexpr int chunk=128;
+        std::vector<Partial> blocks((l.volume+chunk-1)/chunk);
+        #pragma omp parallel reduction(|:invalid)
+        {
+            bool ok=environment_ok();
+            if(!ok) invalid=1;
+            #pragma omp for schedule(static)
+            for(int k=0;k<static_cast<int>(blocks.size());++k) if(ok) {
+                Partial local;
+                for(int i=k*chunk;i<std::min((k+1)*chunk,l.volume);++i) visit(l,i,col,x,local);
+                blocks[k]=local;
+            }
+        }
+        if(invalid) throw std::runtime_error("Invalid residual floating-point environment");
+        Partial sum;
+        for(const auto& block:blocks) {
+            sum.residual_squared=up(sum.residual_squared+block.residual_squared);
+            for(int i=0;i<3;++i) {
+                sum.row_squared[i]=up(sum.row_squared[i]+block.row_squared[i]);
+                sum.trace[i]=sum.trace[i]+block.trace[i];
+            }
+        }
+        double residual=up(std::sqrt(sum.residual_squared));
+        residuals[col]=residual;
+        for(int i=0;i<3;++i) {
+            double radius=up(up(inverse_bound*residual)*up(std::sqrt(sum.row_squared[i])));
+            Interval bounded=sum.trace[i]+Interval(-radius,radius);
+            traces[i][0]=traces[i][0]+bounded;
+            traces[i][1]=traces[i][1]+(col<2 ? bounded : -bounded);
+        }
+        ++next_column;
+    }
+
+    void print(std::ostream& out) const {
+        if(next_column!=4) throw std::runtime_error("Incomplete certificate");
+        auto old=out.flags();
+        out<<std::hexfloat;
+        for(int col=0;col<4;++col) out<<"cert_residual "<<col<<" "<<residuals[col]<<"\n";
+        for(int i=0;i<3;++i)
+            out<<"cert_row "<<i<<" "<<traces[i][0].lo<<" "<<traces[i][0].hi<<" "
+               <<traces[i][1].lo<<" "<<traces[i][1].hi<<"\n";
+        out.flags(old);
+        out.flush();
+    }
+};
+} // namespace ward_cert
