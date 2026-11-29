@@ -1242,3 +1242,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [C16 two-copy transport identity and exact rare-tag jet obstruction; no uniform native transport claim.](20261129_c16_marked_common_transport/README.md)
 
 - [C14 flat W4 degree-five range-three repair](20261129_c14_flat_w4_minimal_range_three/README.md): exact range-two obstruction and constructive minimal range-three vector jet; no curved, scalar or W5 transfer.
+
+- [C15 bare receiver and first coarse Schur locality](20261129_c15_bare_receiver_coarse_schur/README.md): all-field exponential weights and exact first W=0 coefficient; next gap and interacting iterations still open.

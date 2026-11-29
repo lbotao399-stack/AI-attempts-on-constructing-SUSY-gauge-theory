@@ -1,0 +1,32 @@
+# C15 bare Wilson inverse row/column and localized one-link input
+
+Pinned N15 `17afe8b9a789252b287ff4faab11af546ad16052:n1/research/october_recovery_20261125/15_majorana_block.md` §§1.1–1.4, Q4 and W1 S.8. This supplies the covariance input of the fixed-fiber all-order forest argument at the **bare** scale, not W5 iteration.
+
+Fix odd block side L>=3, b>0, volume a product torus in four dimensions, site-matrix dimension q=12 and its nearest-neighbor graph distance d. In the pinned normalization M=D_W(m)+b Q^TQ with Q_{Xx}=L^-2 Pi_{Xx} (including identity on spin). All seam-twisted links are orthogonal. The four forward and four backward Wilson hops each have 12x12 operator norm <=1 because the spin factors are orthogonal projectors. Each Q^TQ block is inside one L^4-site block, with norm <=L^-4, so the per-site sum of block norms is <=1 in both rows and columns. Its range is R=4(L−1). The diagonal term m+4 does not enter the exponential tilt.
+
+Assume Re M>=g>0 (e.g. g=m+min(b,4/[L³(L²−1)]) from pinned Q4). Put H=8+bR and t=1+min(1/(2R),g/(4H)); choose any 1<=s<t. For f(x)=d(x,x0), tilt M_±=t^(±f) M t^(∓f). Both signs obey
+  ||M_±−M|| <= 8(t−1)+b(t^R−1) <= 2H(t−1) <= g/2.
+First inequality: scalar block Schur test from the uniform row AND column envelopes; d is 1-Lipschitz so each block costs at most t^(range)−1. Second: if j(t−1)<=1/2, expand the binomial and bound by the geometric tail ∑_{k>=1}(j(t−1))^k<=2j(t−1), for j=1,R. Then Neumann inversion gives ||M_±^-1||<=2/g. For a row rooted at x choose the negative tilt; its exact row equals t^d times the original row. For a column rooted at y use the positive tilt. Both therefore have weighted Euclidean norm <=2/g. Right multiplication by the sitewise signed permutation C^-1 preserves both uniform row/column estimates. By Cauchy–Schwarz and the torus shell comparison with Z^4,
+  max weighted absolute row/col sum of S=M^-1 C^-1 at weight s^d
+  <= B(s)=(2/g) sqrt(q) ((1+s/t)/(1−s/t))^2 .
+This is all-field and volume independent, also for the untwisted or shifted AP seam. It is conservative; it supplies finiteness, not a small coupling budget. For standard L=3,b=1, |m|<=1/64, g>=5/1728, the explicit rational t=1+5/110592 gives 8(t−1)+(t^8−1)<g/2. Use s=1+(t−1)/2 for an explicit positive weight. For bare W=0, the scalar interaction factor itself is exactly 1; the covariance estimate has content for generating and comparing the first nonzero interactions, not as a claim of new bare positivity.
+
+For a difference at one link e, write d(x,e) for distance to its endpoint set and δ for the operator norm of the adjoint-link difference (the ± seam sign is fixed). A changed Wilson term appears at most in the two opposite nearest-neighbor site blocks, each by <=δ. The Q path averages do not see the link unless e lies inside one block, because every path is shortest inside its own block. For that block each path uses e at most once; each Pi changes by <=δ via telescoping unitary products. Hence every block of Δ(Q^TQ) changes by <=2δ/L^4 and there are <=L^8 such site pairs. Their endpoints have distance <=R to e. Converting one q×q block to entrywise absolute sum costs <=q^(3/2) times its operator norm (Cauchy–Schwarz + Frobenius). Put
+  J_e(s)=Σ_(i,j) s^(d(site(i),e)+d(site(j),e)) |ΔM_ij|
+       <= q^(3/2) δ (2+2b L^4 s^(2R)).
+With the resolvent identity, sitewise C and d(x,e)<=d(x,z)+d(z,e), iterated absolute summation now shows
+  Σ_(i,j) s^(d(site(i),e)+d(site(j),e)) |ΔS_ij| <= B(s)^2 J_e(s).
+This is stronger than a rank-only bound: it supplies absolute entrywise summability and a weighted spatial gauge-influence envelope for a bare link change.
+
+**Next-scale boundary.** A true W5 quadratic output is not this bare D_W+bQ^TQ. Gap accretivity alone proves no absolute l1 row bound: a unitary-scale dense antisymmetric covariance can have bounded operator norm and diverging l1 row. To transfer the proof to the actual next scale, it suffices to prove (i) an all-field two-sided exponential site-block Schur envelope for D_{k-1}, (ii) a uniform gap, (iii) weighted gauge-local variation of D_{k-1}, and (iv) rooted e-buffer W-smallness for the forest radius. In (i), exponential Schur tails imply continuity of the tilt perturbation at t=1 uniformly by a fixed exponent reserve (bound (t^d−1)<=const · log(t)·exp(reserve d)). Neither (i)–(iv) follow just from bare Q4 or by using W5's normalized incoming measure. No score claim.
+
+Replay: exact standard-library arithmetic for the pinned L=3 gap, strict tilt inequality, radius, Q^TQ finest support counts and lattice shell finite-box/periodic bounds. This is verification of the combinatorial/numeric constants, not finite-size numerical evidence substituted for the analytic all-field proof.
+
+## First true W5 quadratic output: locality survives one bare step
+
+There is an application beyond the bare covariance, without disintegrating a new unknown body. In the bare W=0 step, Proposition P gives R(U,χ)=exp(-χ^T C D'(U) χ/2) with D'=bI−b²QM^-1Q^T and a positive known conditional law ν_V. Since flat E=1 and E has no odd piece, the degree-two coefficient of -log E equals the ν_V average of D'(U); no higher conditional cumulant can contribute at degree two.
+
+Let d_c be nearest-neighbor torus distance on block centers indexed by coarse coordinates, so d_f(LX,LY)=L d_c(X,Y), and d_f(LX,x)<=2(L−1) for x in its block. Thus s^(L d_c(X,Y))<=s^R s^d_f(x,y) for every x in B(X), y in B(Y). The fine site-block Schur weighted norm of M^-1 is at most q B(s), since its block operator norm is at most its entrywise absolute sum and C is a signed permutation. Coarse-to-fine Q^T and fine-to-coarse Q have unweighted site-block Schur row factors L^-2 and L² respectively (column roles reversed), whose product is one. Applying these row/column bounds to the kernel sums on the right gives
+  ||D'(U)||_{site,Schur;s^L} <= b+b² s^R q B(s).
+This estimate is uniform in the fine field U. Triangle inequality then gives the same uniform bound for ||D_coarse(V)||_{site,Schur;s^L} at every V for which the conditional law is defined. This is a genuine **first** next-step all-field locality result in the Gaussian bare input case; it does not show the next coarse accretivity gap, its gauge **variation** under changes of V (ν_V also changes), the higher soul's e-buffer or later interacting iteration. If a separate first coarse gap is proved, this norm at least supplies the summability hypothesis needed for exponential conjugation on that first coarse level.
+

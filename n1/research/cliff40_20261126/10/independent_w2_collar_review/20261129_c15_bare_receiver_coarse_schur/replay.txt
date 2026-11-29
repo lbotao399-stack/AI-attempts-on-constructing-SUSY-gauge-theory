@@ -1,0 +1,5 @@
+Command: python3 -I -B packet/verify.py
+N15 constants 5/1728 110597/110592 221189/221184 perturb/gap 0.2500197817003969
+volume-free B^2 3.5131962088396876e+26 Q perturb exact bare envelope 162.02441581024564
+verified 6,561 pairs, shell bounds for 5 torus side lengths, rational constants
+verified first coarse Schur weight inequality in 26,244 periodic block pairs
