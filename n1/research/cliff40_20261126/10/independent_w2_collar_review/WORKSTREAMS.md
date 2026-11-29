@@ -1228,3 +1228,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 2026-11-29 10:20 +08: C15 [finite-range second connected cumulant receiver](c15_second_connected_wick_receiver/README.md); actual one-link covariance derivative bounds with overlap-safe Wick replicas. Coefficient gauge-locality and uniform scales remain external inputs.
 
 - 2026-11-29 10:30 +08: E07 [exact charged RHS reduction](e07_native_bloch_port_stabilizers/README.md); 432 RHS reconstruct 168 representative sector blocks instead of 672, no additional native inverse.
+
+- 2026-11-29 10:40 +08: G1 [physical normalized outer-heat tails](e07_rooted_normalized_heat_tail/README.md); exact physical denominator and rooted softened heat moments, rational check, actual moment remains unevaluated.
