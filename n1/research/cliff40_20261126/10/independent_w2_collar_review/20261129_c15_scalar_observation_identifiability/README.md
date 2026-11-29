@@ -1,0 +1,14 @@
+# C15 coupling-parameter reconstruction, fixed fiber versus mixed output
+
+W5 source `a901387556ac578738baa8c5e0c5360bcc865656:n1/research/october_route_20261125/w5_soul_step/gauge/complete_grassmann_cluster_bounds.md`, lines 22–41 with (1), 481–508 with (32); W1 `f01793f6d1f7635210d5a1b0de8629b5596e675c:n1/research/october_route_20261125/w1_body_soul/README.md` S.5–7 on nonvanishing.
+
+Let t scale only W, Z_U(t)=⟨exp(−tW_U)⟩_{M_U}, Z_U(0)=1, A(U,V)=K^g(U,V)ρ(U)Pf(CM_U)/Pf(C), and F_V(t)=∫A(U,V) Z_U(t)dU. The original W1 factor is Z_U(1) times its Gaussian factor, not F_V(1). Introduce a second scalar source s multiplying the identical interaction while keeping normalization at s=0.
+
+**At fixed U, before coarse integration**, H_U(t,s)=Z_U(t+s)/Z_U(t). If Z_U(t)>0 on the path, ∂_s at s=0 equals ∂_t log Z_U(t). Then integrating from 0 to 1 recovers log Z_U(1). For two fields differing on one link, the same integral of the pointwise derivative difference recovers the local log ratio. This is noncircular when there is an independent convergence or positivity proof on the real path and an independent bound on the integrable derivative difference. The coefficients of log Z_U(t) at t=0 are formally Gaussian connected cumulants of W_U, fully defined by Wick. Finite nilpotence of Z_U(t) as a polynomial does not truncate log Z_U(t) or show convergence at t=1.
+
+**After the actual W5 averaging**, ν_{V,t}(dU)=A(U,V) Z_U(t)/F_V(t)dU. The s-dependent output is exactly ∫ν_{V,t}H_U(t,s)=F_V(t+s)/F_V(t), and integrating its s derivative yields log[F_V(1)/F_V(0)] only. If the source s itself is absorbed into each fine fiber's normalization, H_U is one at source-free body and there is no scalar derivative to recover. A mixed coarse gauge derivative gives ∂_A∂_t log F_V(t)=Cov_{ν_{V,t}}(∂_t log Z_U(t), ∂_A log K), assuming the differentiability/integrability/rule for K permits it; this remains a projection. Inverting a complete family of such observations would require independently proved separation of fine fibers and a stable quantitative left inverse on the relevant response class.
+
+**Exact hidden-fiber control.** Take U=±, equal A(U,V)=K(V)/2 with arbitrary positive nonconstant K. Choose local quartics giving Z_±(t)=1±t/3. For instance a single four-generator Gaussian block M=I and quartic with expectation −1, choose coefficient ±1/3, so nilpotence gives these factors. All are positive on [0,1]. F_V(t)=K(V) and the observed ratio is identically 1 as a rational function of s,t. Thus all normalized W-scalar source derivatives and all mixed coarse V derivatives of that ratio vanish, but log Z_+(1)−log Z_−(1)=log 2. The baseline coarse measure can still be nontrivial in V, showing the cancellation is not caused by ignoring coarse normalization. This finite algebraic control does not assert noninjectivity for the full physical arbitrary-source family.
+
+Replay: `python3 -I -B packet/verify.py`.
+

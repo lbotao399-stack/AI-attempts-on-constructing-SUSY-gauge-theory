@@ -1,0 +1,2 @@
+Command: python3 -I -B packet/verify.py
+exact W scalar control: all tested coarse conditional ratios 1, scores 0, fine ratio 2
