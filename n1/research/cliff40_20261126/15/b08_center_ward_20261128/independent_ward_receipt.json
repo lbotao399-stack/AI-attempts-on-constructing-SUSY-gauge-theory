@@ -1,0 +1,19 @@
+{
+  "lean": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "october_submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "source_sha256": "71dd12f6b6a2173c49cd312c783cda26963b72c888bdf0bd3cc06a4d0028b0f4",
+  "recovered_import_sha256": "76ef3bd17030de57163012b987c0565fce11f119001f18c5789ef79490c728da",
+  "builds": {
+    "clean": {
+      "exit": 0,
+      "object_sha256": "e26708a326d58cbb9dcc393cb2338f94cf6eaa51775c5f15c787bb774da5f244",
+      "axiom_report": "'OctoberRecovery.independent_ward_push_error' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "release": {
+      "exit": 0,
+      "object_sha256": "e26708a326d58cbb9dcc393cb2338f94cf6eaa51775c5f15c787bb774da5f244",
+      "axiom_report": "'OctoberRecovery.independent_ward_push_error' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    }
+  },
+  "push_source_sha256": "df7e045d7ba8d9e8968025fb37b04af9634ed85bca8efbefc1f1032c29b16018"
+}

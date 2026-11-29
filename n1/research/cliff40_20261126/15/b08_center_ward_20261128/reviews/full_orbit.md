@@ -121,3 +121,25 @@ $$
 $$
 
 This is a necessary compensation bound. Neither the isolated finite orbit nor the tube existence calculation supplies the physical value of $p$, the balance of the two ordered cross terms, or the unrestricted mass zero.
+
+## Period 42 with 1,000 unrestricted temporal links on the hot component
+
+Reviewed and signed by OpenAI Codex, 29 November 2026. Set $x=2592m\in[-1,1]$ and $r=2^{-76}$. In each independent history restrict the original Wilson–Majorana measure to $C\cup H_{1000}$, the complete cold adjoint tube and the hot tube with 1,000 named nontree temporal adjoint links free. The choice of bonds translates with the hot box. Gauge and translation saturation, all fundamental center lifts, the antiperiodic spinor translation and the positive oriented Pfaffian are retained. The cold tube already contains an open set of positive Haar measure. [Tree-gauge events and hot odds](physical_orbit_odds.md)
+
+The cold 16-sweep record at seed 19290420 has matched digest across all 42 origins and the center-price export. The certified surface mean is $6853627878337717/9007199254740992>3/4+4r$. Matching tree-gauge lifts changes a plaquette half-trace by at most $4r$, so every closed cold defect still has mean price above $3/4$. The [connected-surface count](center_surface_price.md) gives nonflat probability $p<10^{-40}$ with $q=80/42^6$, by $p\le z/(1-z)$ and $z=(6\cdot42^4/80)q^6/(1-q)$. The measured gap gives inverse bound $1024$ at the reference and $2048$ on both tubes. For each spatially averaged row the matched value and its $x$ derivative have perturbation constants bounded by
+$$
+ 4[576(2048+1024)+144\cdot8\cdot2048\cdot1024]<2^{34},\qquad
+ \frac4{2592}[576(2048^2+1024^2)+144\cdot8\cdot2048\cdot1024(2048+1024)]<2^{34}.
+$$
+Each row and derivative is consequently within $E=2^{34}r+2\cdot576\cdot2048p$ of its matched flat representative after center averaging. Translation invariance gives the complete average over the 42 origins, also for the product with the translation-invariant Pfaffian score $S=\operatorname{Re}\operatorname{Tr}D^{-1}/(2\cdot2592)$. On $C$ its departure from the common reference score is at most $6\cdot42^4\cdot8\cdot2048\cdot1024r/2592<2^{37}r$. The additional covariance in differentiating the conditional mean is at most $2E\,2^{37}r$, so the cold row and derivative radii are both below $2^{-41}$. [Matched-clover inequalities](measured_tube.md)
+
+The probability of $H_{1000}\setminus C$ in the union is less than $\exp(251+390000-27\cdot42^4/100)=\exp(-11247673/25)$. On the union the original point row and its $x$ derivative have modulus below $2^{29}$ by $576\cdot2048\cdot42^{3/2}<2^{29}$ and $2048/2592<1$; $|S|<2^{24}$. A hot probability $h$ changes the conditional derivative by at most $2h\,2^{29}(1+3\cdot2^{24})$, by applying the mixture bound to the differentiated row and its score covariance. The same estimate with $4\epsilon$ in place of $2h$ controls a mass-independent prescribed terminal word with relative likelihood discrepancy $\epsilon=2^{-53}42^{-316}$ under the [fitted October class-bit conditions](october_class_bits.md). This last comparison uses the unaveraged point row. The total perturbation of every row and derivative is below $2^{-40}$.
+
+I verified the widened rational enclosures on all 64 closed mass cells and the field identity and gap on all 42 records. For the normalized numerator and determinant and their tuning ratio,
+$$
+ -348\cdot10^{-17}<P/Z_N^2<-315\cdot10^{-17},\quad
+ 28\cdot10^{-15}<\widehat\delta/Z_N^2<30\cdot10^{-15},\quad
+ -121/1000<P/\widehat\delta<-111/1000,\quad
+ 10^{-17}<\partial_x(P/Z_N^2)<7\cdot10^{-17}.
+$$
+If the prescribed terminal words differ between histories, the normalization is the product of their separate conditional partitions. The unrestricted period-42 numerator also receives the contribution of the exterior of this union. [Mass archive and replay](../physical_period/replay_cold42.py)
