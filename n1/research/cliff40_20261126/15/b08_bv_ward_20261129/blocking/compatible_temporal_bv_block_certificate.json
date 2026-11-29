@@ -1,0 +1,54 @@
+{
+  "groups": {
+    "bv_source_pushforward": {
+      "compact_fiber": "normalized Fourier constant coefficient",
+      "complete_source_coefficient": true,
+      "integrated_odd_coordinates": 2,
+      "nonzero_insertion_contact": {
+        "0": "-3*x",
+        "6": "-x**2 + 7*x/2 + 3/8"
+      },
+      "pushforward_commutes_with_bv_laplacian": true
+    },
+    "complete_wilson_schur": {
+      "all_source_pairs_equal": true,
+      "both_conditional_terms_nonzero": true,
+      "complete_mass_response_equal": true,
+      "fine_majorana_coordinates": 12,
+      "full_majorana_coordinates": 36,
+      "full_spinor_readouts": {
+        "S0_1": "-4363567973506163852241985749394864945794779872877905038201297548067840/63558147845839382419520498691096241973631896778713262436678895144824513",
+        "S0_2": "4318635422764410415840323260570181682032356627908428992001436977546240/63558147845839382419520498691096241973631896778713262436678895144824513",
+        "T0_1": "12218588754183091805610661988942867976024222285349855729065497291867136/63558147845839382419520498691096241973631896778713262436678895144824513",
+        "T0_2": "-8477194937807637400337738686606977982622558546779562829878656291292160/63558147845839382419520498691096241973631896778713262436678895144824513",
+        "chi_1": "-12635754452850864384835154112643774283212760465650696667755875605038080/63558147845839382419520498691096241973631896778713262436678895144824513",
+        "chi_2": "20073609534860019758979338228490871006253664697821806419929697035666432/63558147845839382419520498691096241973631896778713262436678895144824513"
+      },
+      "lattice": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "mass": "1/2592",
+      "ordered_pair_matrix_size": [
+        16,
+        16
+      ],
+      "pfaffian_schur_identity": true,
+      "retained_majorana_coordinates": 24,
+      "scope": "Fixed-field complete finite fixture; not original separated-cut physical integral.",
+      "source_output_rows": 16,
+      "temporal_condition": "antiperiodic"
+    },
+    "su2_product_cotangent": {
+      "cotangent_pairing": true,
+      "noncommuting_product": true,
+      "transported_second_link_term_nonzero": true
+    }
+  },
+  "input_commit": "cf04f3e55e27f4948e592b68417876e33a29ad59",
+  "new_completion_credit": "0",
+  "reviewed_score": "1011/25",
+  "scientific_groups": 3
+}

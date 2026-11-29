@@ -1,0 +1,904 @@
+{
+  "actual_support_check": {
+    "active_bonds": [
+      [
+        [
+          12,
+          0,
+          0,
+          0
+        ],
+        0,
+        [
+          13,
+          0,
+          0,
+          0
+        ]
+      ]
+    ],
+    "cut": 12,
+    "period": 36
+  },
+  "all_adjoint_colors": 3,
+  "all_original_spinor_ghost_entries": 4,
+  "both_hopping_orientations": true,
+  "complete_nonzero_ordered_coefficient_count": 42,
+  "complete_ordered_polynomial": [
+    {
+      "coefficient": "g*xi_4/2",
+      "ordered_fields": [
+        {
+          "color": 2,
+          "site": "x",
+          "spinor_position": 2
+        },
+        {
+          "color": 3,
+          "site": "x",
+          "spinor_position": 1
+        },
+        {
+          "color": 1,
+          "site": "x+hat0",
+          "spinor_position": 3
+        }
+      ]
+    },
+    {
+      "coefficient": "g*xi_4/2",
+      "ordered_fields": [
+        {
+          "color": 2,
+          "site": "x",
+          "spinor_position": 1
+        },
+        {
+          "color": 3,
+          "site": "x",
+          "spinor_position": 2
+        },
+        {
+          "color": 1,
+          "site": "x+hat0",
+          "spinor_position": 3
+        }
+      ]
+    },
+    {
+      "coefficient": "-g*xi_3",
+      "ordered_fields": [
+        {
+          "color": 2,
+          "site": "x",
+          "spinor_position": 2
+        },
+        {
+          "color": 3,
+          "site": "x",
+          "spinor_position": 2
+        },
+        {
+          "color": 1,
+          "site": "x+hat0",
+          "spinor_position": 3
+        }
+      ]
+    },
+    {
+      "coefficient": "-g*xi_2/2",
+      "ordered_fields": [
+        {
+          "color": 2,
+          "site": "x",
+          "spinor_position": 3
+        },
+        {
+          "color": 3,
+          "site": "x",
+          "spinor_position": 2
+        },
+        {
+          "color": 1,
+          "site": "x+hat0",
+          "spinor_position": 3
+        }
+      ]
+    },
+    {
+      "coefficient": "g*xi_1/2",
+      "ordered_fields": [
+        {
+          "color": 2,
+          "site": "x",
+          "spinor_position": 4
+        },
+        {
+          "color": 3,
+          "site": "x",
+          "spinor_position": 2
+        },
+        {
+          "color": 1,
+          "site": "x+hat0",
+          "spinor_position": 3
+        }
+      ]
+    },
+    {
+      "coefficient": "-g*xi_2/2",
+      "ordered_fields": [
+        {
+          "color": 2,
+          "site": "x",
+          "spinor_position": 2
+        },
+        {
+          "color": 3,
+          "site": "x",
+          "spinor_position": 3
+        },
+        {
+          "color": 1,
+          "site": "x+hat0",
+          "spinor_position": 3
+        }
+      ]
+    },
+    {
+      "coefficient": "g*xi_1/2",
+      "ordered_fields": [
+        {
+          "color": 2,
+          "site": "x",
+          "spinor_position": 2
+        },
+        {
+          "color": 3,
+          "site": "x",
+          "spinor_position": 4
+        },
+        {
+          "color": 1,
+          "site": "x+hat0",
+          "spinor_position": 3
+        }
+      ]
+    },
+    {
+      "coefficient": "-g*xi_4",
+      "ordered_fields": [
+        {
+          "color": 2,
+          "site": "x",
+          "spinor_position": 1
+        },
+        {
+          "color": 3,
+          "site": "x",
+          "spinor_position": 1
+        },
+        {
+          "color": 1,
+          "site": "x+hat0",
+          "spinor_position": 4
+        }
+      ]
+    },
+    {
+      "coefficient": "g*xi_3/2",
+      "ordered_fields": [
+        {
+          "color": 2,
+          "site": "x",
+          "spinor_position": 2
+        },
+        {
+          "color": 3,
+          "site": "x",
+          "spinor_position": 1
+        },
+        {
+          "color": 1,
+          "site": "x+hat0",
+          "spinor_position": 4
+        }
+      ]
+    },
+    {
+      "coefficient": "g*xi_2/2",
+      "ordered_fields": [
+        {
+          "color": 2,
+          "site": "x",
+          "spinor_position": 3
+        },
+        {
+          "color": 3,
+          "site": "x",
+          "spinor_position": 1
+        },
+        {
+          "color": 1,
+          "site": "x+hat0",
+          "spinor_position": 4
+        }
+      ]
+    },
+    {
+      "coefficient": "-g*xi_1/2",
+      "ordered_fields": [
+        {
+          "color": 2,
+          "site": "x",
+          "spinor_position": 4
+        },
+        {
+          "color": 3,
+          "site": "x",
+          "spinor_position": 1
+        },
+        {
+          "color": 1,
+          "site": "x+hat0",
+          "spinor_position": 4
+        }
+      ]
+    },
+    {
+      "coefficient": "g*xi_3/2",
+      "ordered_fields": [
+        {
+          "color": 2,
+          "site": "x",
+          "spinor_position": 1
+        },
+        {
+          "color": 3,
+          "site": "x",
+          "spinor_position": 2
+        },
+        {
+          "color": 1,
+          "site": "x+hat0",
+          "spinor_position": 4
+        }
+      ]
+    },
+    {
+      "coefficient": "g*xi_2/2",
+      "ordered_fields": [
+        {
+          "color": 2,
+          "site": "x",
+          "spinor_position": 1
+        },
+        {
+          "color": 3,
+          "site": "x",
+          "spinor_position": 3
+        },
+        {
+          "color": 1,
+          "site": "x+hat0",
+          "spinor_position": 4
+        }
+      ]
+    },
+    {
+      "coefficient": "-g*xi_1/2",
+      "ordered_fields": [
+        {
+          "color": 2,
+          "site": "x",
+          "spinor_position": 1
+        },
+        {
+          "color": 3,
+          "site": "x",
+          "spinor_position": 4
+        },
+        {
+          "color": 1,
+          "site": "x+hat0",
+          "spinor_position": 4
+        }
+      ]
+    },
+    {
+      "coefficient": "-g*xi_4/2",
+      "ordered_fields": [
+        {
+          "color": 1,
+          "site": "x",
+          "spinor_position": 2
+        },
+        {
+          "color": 3,
+          "site": "x",
+          "spinor_position": 1
+        },
+        {
+          "color": 2,
+          "site": "x+hat0",
+          "spinor_position": 3
+        }
+      ]
+    },
+    {
+      "coefficient": "-g*xi_4/2",
+      "ordered_fields": [
+        {
+          "color": 1,
+          "site": "x",
+          "spinor_position": 1
+        },
+        {
+          "color": 3,
+          "site": "x",
+          "spinor_position": 2
+        },
+        {
+          "color": 2,
+          "site": "x+hat0",
+          "spinor_position": 3
+        }
+      ]
+    },
+    {
+      "coefficient": "g*xi_3",
+      "ordered_fields": [
+        {
+          "color": 1,
+          "site": "x",
+          "spinor_position": 2
+        },
+        {
+          "color": 3,
+          "site": "x",
+          "spinor_position": 2
+        },
+        {
+          "color": 2,
+          "site": "x+hat0",
+          "spinor_position": 3
+        }
+      ]
+    },
+    {
+      "coefficient": "g*xi_2/2",
+      "ordered_fields": [
+        {
+          "color": 1,
+          "site": "x",
+          "spinor_position": 3
+        },
+        {
+          "color": 3,
+          "site": "x",
+          "spinor_position": 2
+        },
+        {
+          "color": 2,
+          "site": "x+hat0",
+          "spinor_position": 3
+        }
+      ]
+    },
+    {
+      "coefficient": "-g*xi_1/2",
+      "ordered_fields": [
+        {
+          "color": 1,
+          "site": "x",
+          "spinor_position": 4
+        },
+        {
+          "color": 3,
+          "site": "x",
+          "spinor_position": 2
+        },
+        {
+          "color": 2,
+          "site": "x+hat0",
+          "spinor_position": 3
+        }
+      ]
+    },
+    {
+      "coefficient": "g*xi_2/2",
+      "ordered_fields": [
+        {
+          "color": 1,
+          "site": "x",
+          "spinor_position": 2
+        },
+        {
+          "color": 3,
+          "site": "x",
+          "spinor_position": 3
+        },
+        {
+          "color": 2,
+          "site": "x+hat0",
+          "spinor_position": 3
+        }
+      ]
+    },
+    {
+      "coefficient": "-g*xi_1/2",
+      "ordered_fields": [
+        {
+          "color": 1,
+          "site": "x",
+          "spinor_position": 2
+        },
+        {
+          "color": 3,
+          "site": "x",
+          "spinor_position": 4
+        },
+        {
+          "color": 2,
+          "site": "x+hat0",
+          "spinor_position": 3
+        }
+      ]
+    },
+    {
+      "coefficient": "g*xi_4",
+      "ordered_fields": [
+        {
+          "color": 1,
+          "site": "x",
+          "spinor_position": 1
+        },
+        {
+          "color": 3,
+          "site": "x",
+          "spinor_position": 1
+        },
+        {
+          "color": 2,
+          "site": "x+hat0",
+          "spinor_position": 4
+        }
+      ]
+    },
+    {
+      "coefficient": "-g*xi_3/2",
+      "ordered_fields": [
+        {
+          "color": 1,
+          "site": "x",
+          "spinor_position": 2
+        },
+        {
+          "color": 3,
+          "site": "x",
+          "spinor_position": 1
+        },
+        {
+          "color": 2,
+          "site": "x+hat0",
+          "spinor_position": 4
+        }
+      ]
+    },
+    {
+      "coefficient": "-g*xi_2/2",
+      "ordered_fields": [
+        {
+          "color": 1,
+          "site": "x",
+          "spinor_position": 3
+        },
+        {
+          "color": 3,
+          "site": "x",
+          "spinor_position": 1
+        },
+        {
+          "color": 2,
+          "site": "x+hat0",
+          "spinor_position": 4
+        }
+      ]
+    },
+    {
+      "coefficient": "g*xi_1/2",
+      "ordered_fields": [
+        {
+          "color": 1,
+          "site": "x",
+          "spinor_position": 4
+        },
+        {
+          "color": 3,
+          "site": "x",
+          "spinor_position": 1
+        },
+        {
+          "color": 2,
+          "site": "x+hat0",
+          "spinor_position": 4
+        }
+      ]
+    },
+    {
+      "coefficient": "-g*xi_3/2",
+      "ordered_fields": [
+        {
+          "color": 1,
+          "site": "x",
+          "spinor_position": 1
+        },
+        {
+          "color": 3,
+          "site": "x",
+          "spinor_position": 2
+        },
+        {
+          "color": 2,
+          "site": "x+hat0",
+          "spinor_position": 4
+        }
+      ]
+    },
+    {
+      "coefficient": "-g*xi_2/2",
+      "ordered_fields": [
+        {
+          "color": 1,
+          "site": "x",
+          "spinor_position": 1
+        },
+        {
+          "color": 3,
+          "site": "x",
+          "spinor_position": 3
+        },
+        {
+          "color": 2,
+          "site": "x+hat0",
+          "spinor_position": 4
+        }
+      ]
+    },
+    {
+      "coefficient": "g*xi_1/2",
+      "ordered_fields": [
+        {
+          "color": 1,
+          "site": "x",
+          "spinor_position": 1
+        },
+        {
+          "color": 3,
+          "site": "x",
+          "spinor_position": 4
+        },
+        {
+          "color": 2,
+          "site": "x+hat0",
+          "spinor_position": 4
+        }
+      ]
+    },
+    {
+      "coefficient": "g*xi_4/2",
+      "ordered_fields": [
+        {
+          "color": 1,
+          "site": "x",
+          "spinor_position": 2
+        },
+        {
+          "color": 2,
+          "site": "x",
+          "spinor_position": 1
+        },
+        {
+          "color": 3,
+          "site": "x+hat0",
+          "spinor_position": 3
+        }
+      ]
+    },
+    {
+      "coefficient": "g*xi_4/2",
+      "ordered_fields": [
+        {
+          "color": 1,
+          "site": "x",
+          "spinor_position": 1
+        },
+        {
+          "color": 2,
+          "site": "x",
+          "spinor_position": 2
+        },
+        {
+          "color": 3,
+          "site": "x+hat0",
+          "spinor_position": 3
+        }
+      ]
+    },
+    {
+      "coefficient": "-g*xi_3",
+      "ordered_fields": [
+        {
+          "color": 1,
+          "site": "x",
+          "spinor_position": 2
+        },
+        {
+          "color": 2,
+          "site": "x",
+          "spinor_position": 2
+        },
+        {
+          "color": 3,
+          "site": "x+hat0",
+          "spinor_position": 3
+        }
+      ]
+    },
+    {
+      "coefficient": "-g*xi_2/2",
+      "ordered_fields": [
+        {
+          "color": 1,
+          "site": "x",
+          "spinor_position": 3
+        },
+        {
+          "color": 2,
+          "site": "x",
+          "spinor_position": 2
+        },
+        {
+          "color": 3,
+          "site": "x+hat0",
+          "spinor_position": 3
+        }
+      ]
+    },
+    {
+      "coefficient": "g*xi_1/2",
+      "ordered_fields": [
+        {
+          "color": 1,
+          "site": "x",
+          "spinor_position": 4
+        },
+        {
+          "color": 2,
+          "site": "x",
+          "spinor_position": 2
+        },
+        {
+          "color": 3,
+          "site": "x+hat0",
+          "spinor_position": 3
+        }
+      ]
+    },
+    {
+      "coefficient": "-g*xi_2/2",
+      "ordered_fields": [
+        {
+          "color": 1,
+          "site": "x",
+          "spinor_position": 2
+        },
+        {
+          "color": 2,
+          "site": "x",
+          "spinor_position": 3
+        },
+        {
+          "color": 3,
+          "site": "x+hat0",
+          "spinor_position": 3
+        }
+      ]
+    },
+    {
+      "coefficient": "g*xi_1/2",
+      "ordered_fields": [
+        {
+          "color": 1,
+          "site": "x",
+          "spinor_position": 2
+        },
+        {
+          "color": 2,
+          "site": "x",
+          "spinor_position": 4
+        },
+        {
+          "color": 3,
+          "site": "x+hat0",
+          "spinor_position": 3
+        }
+      ]
+    },
+    {
+      "coefficient": "-g*xi_4",
+      "ordered_fields": [
+        {
+          "color": 1,
+          "site": "x",
+          "spinor_position": 1
+        },
+        {
+          "color": 2,
+          "site": "x",
+          "spinor_position": 1
+        },
+        {
+          "color": 3,
+          "site": "x+hat0",
+          "spinor_position": 4
+        }
+      ]
+    },
+    {
+      "coefficient": "g*xi_3/2",
+      "ordered_fields": [
+        {
+          "color": 1,
+          "site": "x",
+          "spinor_position": 2
+        },
+        {
+          "color": 2,
+          "site": "x",
+          "spinor_position": 1
+        },
+        {
+          "color": 3,
+          "site": "x+hat0",
+          "spinor_position": 4
+        }
+      ]
+    },
+    {
+      "coefficient": "g*xi_2/2",
+      "ordered_fields": [
+        {
+          "color": 1,
+          "site": "x",
+          "spinor_position": 3
+        },
+        {
+          "color": 2,
+          "site": "x",
+          "spinor_position": 1
+        },
+        {
+          "color": 3,
+          "site": "x+hat0",
+          "spinor_position": 4
+        }
+      ]
+    },
+    {
+      "coefficient": "-g*xi_1/2",
+      "ordered_fields": [
+        {
+          "color": 1,
+          "site": "x",
+          "spinor_position": 4
+        },
+        {
+          "color": 2,
+          "site": "x",
+          "spinor_position": 1
+        },
+        {
+          "color": 3,
+          "site": "x+hat0",
+          "spinor_position": 4
+        }
+      ]
+    },
+    {
+      "coefficient": "g*xi_3/2",
+      "ordered_fields": [
+        {
+          "color": 1,
+          "site": "x",
+          "spinor_position": 1
+        },
+        {
+          "color": 2,
+          "site": "x",
+          "spinor_position": 2
+        },
+        {
+          "color": 3,
+          "site": "x+hat0",
+          "spinor_position": 4
+        }
+      ]
+    },
+    {
+      "coefficient": "g*xi_2/2",
+      "ordered_fields": [
+        {
+          "color": 1,
+          "site": "x",
+          "spinor_position": 1
+        },
+        {
+          "color": 2,
+          "site": "x",
+          "spinor_position": 3
+        },
+        {
+          "color": 3,
+          "site": "x+hat0",
+          "spinor_position": 4
+        }
+      ]
+    },
+    {
+      "coefficient": "-g*xi_1/2",
+      "ordered_fields": [
+        {
+          "color": 1,
+          "site": "x",
+          "spinor_position": 1
+        },
+        {
+          "color": 2,
+          "site": "x",
+          "spinor_position": 4
+        },
+        {
+          "color": 3,
+          "site": "x+hat0",
+          "spinor_position": 4
+        }
+      ]
+    }
+  ],
+  "flat_background_chi_probe": "zero",
+  "flat_background_physical_response_determinant": "zero",
+  "gauge_integral_evaluated": false,
+  "input_commit": "cf04f3e55e27f4948e592b68417876e33a29ad59",
+  "new_completion_credit": "0",
+  "nonzero_link_derivative_entries_by_color": [
+    8,
+    8,
+    8
+  ],
+  "nonzero_witness": {
+    "coefficient_after_ghost_extraction": "-g/2",
+    "coefficient_on_beta_N_4_log_N": "-1/(2*sqrt(log(N)))",
+    "ghost_entry": "xi_1",
+    "ordered_fields": [
+      {
+        "color": 1,
+        "site": "x",
+        "spinor_position": 4
+      },
+      {
+        "color": 2,
+        "site": "x",
+        "spinor_position": 1
+      },
+      {
+        "color": 3,
+        "site": "x+hat0",
+        "spinor_position": 4
+      }
+    ]
+  },
+  "physical_endpoint_evidence": false,
+  "scientific_method_groups": 1,
+  "status": "passed"
+}

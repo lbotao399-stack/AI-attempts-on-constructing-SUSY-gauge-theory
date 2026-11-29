@@ -1,0 +1,26 @@
+{
+  "reviewer": "/root/bv_cost_acceptance_36",
+  "review": "acceptance/review_pointwise_wilson_defect.md",
+  "files": [
+    {
+      "path": "bv/pointwise_wilson_defect_witness.md",
+      "bytes": 5232,
+      "sha256": "b665f649bc538445c488b70fe05e51f9fa11ed277185f8754de9684854a45733"
+    },
+    {
+      "path": "bv/verify_pointwise_wilson_defect.py",
+      "bytes": 6032,
+      "sha256": "356993520703aa486b72ae8164cbbde485235d4de48251f73b6900012f687d9a"
+    },
+    {
+      "path": "bv/pointwise_wilson_defect_certificate.json",
+      "bytes": 17080,
+      "sha256": "521e5303461488aac5fcbac24cb422a21e3d26986b35503bd7d675a8a5944b8d"
+    },
+    {
+      "path": "bv/verify_matched_finite_bv_stokes.py",
+      "bytes": 16274,
+      "sha256": "a61d26c093f8767c757b45c732bec9f2ebddf4f569ba31d9c5fd3d29b66fabcf"
+    }
+  ]
+}

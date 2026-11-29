@@ -1,0 +1,14 @@
+{
+  "reviewer": "/root/bv_cost_acceptance_36",
+  "command": "python -I -B blocking/verify_compatible_temporal_bv_block.py",
+  "exit_code": 0,
+  "scientific_method_groups": 3,
+  "stdout_interface": "summary; checker internally compares complete recomputed certificate",
+  "stdout": {
+    "scientific_groups": 3,
+    "passed": true,
+    "physical_integral_evaluated": false,
+    "new_completion_credit": "0"
+  },
+  "receipt_sha256": "e27b19feb56276cb06f664b104c702ac453e7ae96874cb55a332ba5d5528561a"
+}

@@ -1,0 +1,58 @@
+{
+  "exact_group_count": 12,
+  "finite_QME_closure_claimed": false,
+  "groups": {
+    "BV_Stokes_equals_ordered_Ward_with_all_sources": "passed",
+    "actual_SU2_left_multiplication_commutator": "passed",
+    "actual_period_36_antiperiodic_summation_by_parts": "passed",
+    "all_original_clover_leaves_cut_support_and_both_arcs": {
+      "clover_leaves": 24,
+      "cut": 12,
+      "marked_steps": 4,
+      "period": 36,
+      "probe_endpoint_slices": [
+        0,
+        1,
+        35
+      ],
+      "status": "passed",
+      "unmarked_arc_lengths": [
+        22,
+        10
+      ]
+    },
+    "canonical_antifield_signs_and_zero_full_divergence": "passed",
+    "complete_Pfaffian_minors_and_derivatives_through_kernel": {
+      "degrees": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "singular_matrix_rank": 4,
+      "status": "passed",
+      "surviving_ordered_two_field_minor": "-2",
+      "vacuum_Pfaffian_at_kernel": "0"
+    },
+    "complete_action_variation_including_nonzero_cubic": "passed",
+    "even_source_exponent_and_both_insertion_contacts": "passed",
+    "full_transported_endpoint_Haar_divergence": "passed",
+    "global_frame_BV_nilpotency_and_required_correction": {
+      "all_antifield_monomials": 8,
+      "polynomial_basis_size": 15,
+      "status": "passed",
+      "uncorrected_square_on_q0_Ustar1_Ustar2": "-q3/2"
+    },
+    "immutable_original_source_provenance": {
+      "inputs": 5,
+      "status": "passed"
+    },
+    "nonzero_unintegrated_defect_and_wrong_sign_detection": "passed"
+  },
+  "physical_N36_gauge_integral_evaluated": false,
+  "provenance_groups": 1,
+  "scientific_method_groups": 11,
+  "score_increment_claimed": "0",
+  "status": "passed",
+  "trajectory_mass_or_determinant_certificate": false
+}

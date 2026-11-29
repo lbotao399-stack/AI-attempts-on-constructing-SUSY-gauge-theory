@@ -1,0 +1,86 @@
+{
+  "reviewer": "/root/bv_cost_acceptance_36",
+  "review": "acceptance/review_matched_bv_and_scope.md",
+  "files": [
+    {
+      "path": "bv/matched_finite_bv_stokes.md",
+      "bytes": 18205,
+      "sha256": "9df4793e750b8045220ea2134893f50a040ed3ab628f1fda5fd6a6cce09ccef0"
+    },
+    {
+      "path": "bv/verify_matched_finite_bv_stokes.py",
+      "bytes": 16274,
+      "sha256": "a61d26c093f8767c757b45c732bec9f2ebddf4f569ba31d9c5fd3d29b66fabcf"
+    },
+    {
+      "path": "bv/matched_bv_verification.json",
+      "bytes": 1756,
+      "sha256": "6a223c8e161938003dd3fc26eab51c0c0e3dbbe0892f572a1ab1426a9e1dfcc1"
+    },
+    {
+      "path": "bv/source_provenance.json",
+      "bytes": 2071,
+      "sha256": "3193953626b43d52bc8751a96d6aa72f537348b539e710f034cbe60d232c74c3"
+    },
+    {
+      "path": "trajectory/matched_defect_and_physical_mass.md",
+      "bytes": 6168,
+      "sha256": "544194c27b05078058a1791a3c356080c6175de39a789a381d56870c763b4760"
+    },
+    {
+      "path": "inputs/legacy_bv_scope_audit.md",
+      "bytes": 4558,
+      "sha256": "926d6f7c695c5cd2b50ae2cc0a1500ff1d85319ebd829aad603bdc5fbf60cc8d"
+    },
+    {
+      "path": "inputs/joint_bv.md",
+      "bytes": 17927,
+      "sha256": "7a086433c770f875b9d90d580ad7588a1d31e92d7bfab87cfd37bcd3f77ed41f"
+    },
+    {
+      "path": "inputs/finite_volume_quantum_bv.md",
+      "bytes": 12955,
+      "sha256": "504a944f72211d9cc04a388b3cebf89533c0b1f51a07ec7896fc56bd56699298"
+    },
+    {
+      "path": "inputs/rigid_susy_qme.md",
+      "bytes": 67703,
+      "sha256": "23396b08ffe453e26edbc2239cca0a72a7db5f2ace76232c832125e0f110881f"
+    },
+    {
+      "path": "crosscheck/independent_contact_crosscheck.md",
+      "bytes": 2724,
+      "sha256": "2bd36ba64348ffd9d799e0818ef8325c92717bb26e42ae587ab8af100da8bd27"
+    },
+    {
+      "path": "crosscheck/pr220_joint_density_contact_ward.md",
+      "bytes": 18934,
+      "sha256": "94ad6da7f1ca0ed4fb654f978c5fa43190e0c05cc766e1b13736f8775bc27fde"
+    },
+    {
+      "path": "bv/inputs/current_and_ward.md",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "path": "bv/inputs/full_ward_defect_adjoint.md",
+      "bytes": 17087,
+      "sha256": "0a70368bc93f471edb4008fb0e7c5e5dc9ca6a91ecf35eff6c0e11fc9f5702e2"
+    },
+    {
+      "path": "bv/inputs/original_condition.md",
+      "bytes": 15030,
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "path": "bv/inputs/physical_current_discrete_wronskian.md",
+      "bytes": 17900,
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528"
+    },
+    {
+      "path": "bv/inputs/source_link_derivative.md",
+      "bytes": 11249,
+      "sha256": "2596485c502986323b703267e1dd90e0053a6be8c09a3d4edcea6ba0fdf8154f"
+    }
+  ]
+}

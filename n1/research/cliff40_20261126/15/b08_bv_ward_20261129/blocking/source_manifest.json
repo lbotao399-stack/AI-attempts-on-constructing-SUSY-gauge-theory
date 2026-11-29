@@ -1,0 +1,20 @@
+{
+  "input_commit": "cf04f3e55e27f4948e592b68417876e33a29ad59",
+  "input_tree": "9a43dba02d745ee335ab9bdf45a4da23f3d2e754",
+  "sources": [
+    {
+      "bytes": 17273,
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "local_path": "inputs/current_and_ward.md",
+      "repository_path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 11249,
+      "git_blob": "8261e7faf6e091ec349537aafd12b888e89cb17b",
+      "local_path": "inputs/source_link_derivative.md",
+      "repository_path": "n1/research/stage30_20261124/wilson/ward/source_link_derivative.md",
+      "sha256": "2596485c502986323b703267e1dd90e0053a6be8c09a3d4edcea6ba0fdf8154f"
+    }
+  ]
+}

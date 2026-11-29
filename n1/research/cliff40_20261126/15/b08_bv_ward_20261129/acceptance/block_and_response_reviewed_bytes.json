@@ -1,0 +1,56 @@
+{
+  "reviewer": "/root/bv_cost_acceptance_36",
+  "review": "acceptance/review_compatible_block_and_actual_response.md",
+  "files": [
+    {
+      "path": "blocking/compatible_temporal_bv_block.md",
+      "bytes": 17304,
+      "sha256": "cd174f669d917ee552b8969c2ee5d99764ade9dd454b8ba68138e87ca64d2a8c"
+    },
+    {
+      "path": "blocking/verify_compatible_temporal_bv_block.py",
+      "bytes": 13583,
+      "sha256": "2680799822a02478df4743722a485d3ed22c6923ae179145c216e6fb06f3dda9"
+    },
+    {
+      "path": "blocking/compatible_temporal_bv_block_certificate.json",
+      "bytes": 2356,
+      "sha256": "e27b19feb56276cb06f664b104c702ac453e7ae96874cb55a332ba5d5528561a"
+    },
+    {
+      "path": "blocking/source_manifest.json",
+      "bytes": 794,
+      "sha256": "4ed16ee80663502b739de68673f81056975430755e81357c2acb109e53a90583"
+    },
+    {
+      "path": "blocking/inputs/current_and_ward.md",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "path": "blocking/inputs/source_link_derivative.md",
+      "bytes": 11249,
+      "sha256": "2596485c502986323b703267e1dd90e0053a6be8c09a3d4edcea6ba0fdf8154f"
+    },
+    {
+      "path": "blocking/actual_wilson_cubic_response.md",
+      "bytes": 12450,
+      "sha256": "7acddc9ff5a95d4ff280fcb0ea941f81127a3293e557af79759e79a317f85baf"
+    },
+    {
+      "path": "blocking/verify_actual_wilson_cubic_response.py",
+      "bytes": 20466,
+      "sha256": "1c6c9535c4f2b48de55d7a6685da0b51198579891d7b0fd4ba3c04eae3cb9c6e"
+    },
+    {
+      "path": "blocking/actual_wilson_cubic_response_certificate.json",
+      "bytes": 24988,
+      "sha256": "95745c76ab5d944aa070fe8b703a7ca187114001cd01d343e2a24c708d91287f"
+    },
+    {
+      "path": "comparison/wilson_fixture.py",
+      "bytes": 7730,
+      "sha256": "743a153a0559e234084e5a7b724693b41130d840815d6579efd7b0bfbe678fd3"
+    }
+  ]
+}

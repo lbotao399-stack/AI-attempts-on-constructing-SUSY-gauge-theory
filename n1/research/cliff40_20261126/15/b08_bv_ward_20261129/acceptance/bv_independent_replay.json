@@ -1,0 +1,8 @@
+{
+  "reviewer": "/root/bv_cost_acceptance_36",
+  "command": "python -I -B bv/verify_matched_finite_bv_stokes.py",
+  "frozen_receipt_equal": true,
+  "scientific_method_groups": 11,
+  "provenance_groups": 1,
+  "receipt_sha256": "6a223c8e161938003dd3fc26eab51c0c0e3dbbe0892f572a1ab1426a9e1dfcc1"
+}

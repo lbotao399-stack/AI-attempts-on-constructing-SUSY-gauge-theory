@@ -1,0 +1,41 @@
+{
+  "base_commit": "cf04f3e55e27f4948e592b68417876e33a29ad59",
+  "base_tree": "9a43dba02d745ee335ab9bdf45a4da23f3d2e754",
+  "inputs": [
+    {
+      "filename": "current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "source_path_status": "confirmed in untruncated PR219 base tree",
+      "source_path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md"
+    },
+    {
+      "filename": "full_ward_defect_adjoint.md",
+      "git_blob": "fe4608211f6a5f446ec334451e326bb1cb7d63e3",
+      "sha256": "0a70368bc93f471edb4008fb0e7c5e5dc9ca6a91ecf35eff6c0e11fc9f5702e2",
+      "source_path_status": "confirmed in untruncated PR219 base tree",
+      "source_path": "n1/research/cliff40_20261126/15/b08_defect/strictness/full_ward_defect_adjoint.md"
+    },
+    {
+      "filename": "original_condition.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "source_path_status": "confirmed in untruncated PR219 base tree",
+      "source_path": "n1/research/cliff40_20261126/15/b08_blocked_mass_20261129/block/inputs/original_condition.md"
+    },
+    {
+      "filename": "physical_current_discrete_wronskian.md",
+      "git_blob": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528",
+      "source_path_status": "confirmed in untruncated PR219 base tree",
+      "source_path": "n1/research/cliff40_20261126/15/b08_oriented_mass_20261129/orientation/inputs/physical_current_discrete_wronskian.md"
+    },
+    {
+      "filename": "source_link_derivative.md",
+      "git_blob": "8261e7faf6e091ec349537aafd12b888e89cb17b",
+      "sha256": "2596485c502986323b703267e1dd90e0053a6be8c09a3d4edcea6ba0fdf8154f",
+      "source_path_status": "confirmed in untruncated PR219 base tree",
+      "source_path": "n1/research/stage30_20261124/wilson/ward/source_link_derivative.md"
+    }
+  ]
+}

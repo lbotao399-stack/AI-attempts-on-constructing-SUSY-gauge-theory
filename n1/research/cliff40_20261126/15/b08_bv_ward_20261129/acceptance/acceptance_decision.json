@@ -1,0 +1,60 @@
+{
+  "reviewer": "/root/bv_cost_acceptance_36",
+  "review_type": "internal AI acceptance audit",
+  "input_commit": "cf04f3e55e27f4948e592b68417876e33a29ad59",
+  "input_tree": "9a43dba02d745ee335ab9bdf45a4da23f3d2e754",
+  "reviewed_score": "1011/25",
+  "target": "40.45",
+  "new_completion_credit": "0",
+  "accepted_score": "1011/25",
+  "finite_BV_Ward_coefficient_match": true,
+  "exact_source_preserving_block": true,
+  "complete_actual_fixed_field_response_checked": true,
+  "actual_integrated_numerator_center": false,
+  "same_mass_physical_determinant_exclusion": false,
+  "trajectory_valid_small_residual_family": false,
+  "full_finite_QME_completion": false,
+  "physical_N36_gauge_integral_evaluated": false,
+  "original_parameters": {
+    "periods": "3 divides N, N >= 36; all additional finite cutoffs required by original construction remain obligations",
+    "mass": "|m| <= 1/2592",
+    "coupling": "g_N^2=1/log N; beta_N=4 log N",
+    "cut": "t=N/3; original thermal arcs",
+    "probe": "complete original chi(0)",
+    "readouts": [
+      "tr(C G)",
+      "tr(C gamma_0 G)"
+    ]
+  },
+  "open_original_leaves": [
+    "B08.3.3",
+    "B08.3.4",
+    "B08.3.5"
+  ],
+  "no_extra_requirements": [
+    "exact roots",
+    "uniqueness",
+    "nonzero slope",
+    "endpoint bracket",
+    "separate determinant threshold in a strict combined residual proof",
+    "full N=36 integral"
+  ],
+  "scientific_group_counts": {
+    "matched_BV": 11,
+    "pointwise_actual_Wilson_witness": 1,
+    "compatible_block": 3,
+    "actual_complete_Wilson_response": 1,
+    "shared_Pfaffian_conditioning": 5
+  },
+  "scientific_group_total": 21,
+  "replays_and_input_hashes_counted_as_new_scientific_groups": false,
+  "acceptance_reviewer_authored_comparison": true,
+  "self_review_of_comparison_counted": false,
+  "comparison_independent_reviews": [
+    "blocking/independent_cost_review.md"
+  ],
+  "ledger_or_criteria_edits_authorized": false,
+  "external_human_review_claimed": false,
+  "formal_proof_system_certificate_claimed": false,
+  "PR220_scope": "read-only contact cross-check; not scientific parent"
+}

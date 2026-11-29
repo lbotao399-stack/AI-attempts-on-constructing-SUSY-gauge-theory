@@ -1,0 +1,78 @@
+{
+  "reviewer": "/root",
+  "status": "passed",
+  "scientific_method_groups": 21,
+  "provenance_groups_separate": 1,
+  "new_completion_credit": "0",
+  "reviewed_score": "1011/25",
+  "root_cubic_result_matches_final_author_receipt": true,
+  "reviewed_files": [
+    {
+      "reviewed_file": "bv/matched_finite_bv_stokes.md",
+      "sha256": "9df4793e750b8045220ea2134893f50a040ed3ab628f1fda5fd6a6cce09ccef0"
+    },
+    {
+      "reviewed_file": "bv/verify_matched_finite_bv_stokes.py",
+      "sha256": "a61d26c093f8767c757b45c732bec9f2ebddf4f569ba31d9c5fd3d29b66fabcf"
+    },
+    {
+      "reviewed_file": "bv/matched_bv_verification.json",
+      "sha256": "6a223c8e161938003dd3fc26eab51c0c0e3dbbe0892f572a1ab1426a9e1dfcc1"
+    },
+    {
+      "reviewed_file": "bv/pointwise_wilson_defect_witness.md",
+      "sha256": "b665f649bc538445c488b70fe05e51f9fa11ed277185f8754de9684854a45733"
+    },
+    {
+      "reviewed_file": "bv/verify_pointwise_wilson_defect.py",
+      "sha256": "356993520703aa486b72ae8164cbbde485235d4de48251f73b6900012f687d9a"
+    },
+    {
+      "reviewed_file": "bv/pointwise_wilson_defect_certificate.json",
+      "sha256": "521e5303461488aac5fcbac24cb422a21e3d26986b35503bd7d675a8a5944b8d"
+    },
+    {
+      "reviewed_file": "blocking/compatible_temporal_bv_block.md",
+      "sha256": "cd174f669d917ee552b8969c2ee5d99764ade9dd454b8ba68138e87ca64d2a8c"
+    },
+    {
+      "reviewed_file": "blocking/verify_compatible_temporal_bv_block.py",
+      "sha256": "2680799822a02478df4743722a485d3ed22c6923ae179145c216e6fb06f3dda9"
+    },
+    {
+      "reviewed_file": "blocking/compatible_temporal_bv_block_certificate.json",
+      "sha256": "e27b19feb56276cb06f664b104c702ac453e7ae96874cb55a332ba5d5528561a"
+    },
+    {
+      "reviewed_file": "comparison/reused_pfaffian_cost_and_error.md",
+      "sha256": "a6ffdd7ce341dce460f91ad97cfe95dcb50598915df4d1c91abc55465ad76bcf"
+    },
+    {
+      "reviewed_file": "comparison/verify_reused_pfaffian_families.py",
+      "sha256": "4652b4230c494fba70bca7c92178bf3a911772cf0ff0d455bc908759f783f545"
+    },
+    {
+      "reviewed_file": "comparison/reused_pfaffian_verification.json",
+      "sha256": "5b42ab255c9bcefd1d149074ae8a33f3197acedd5115fda93fd9031040507384"
+    },
+    {
+      "reviewed_file": "comparison/wilson_fixture.py",
+      "sha256": "743a153a0559e234084e5a7b724693b41130d840815d6579efd7b0bfbe678fd3"
+    },
+    {
+      "reviewed_file": "blocking/actual_wilson_cubic_response.md",
+      "sha256": "7acddc9ff5a95d4ff280fcb0ea941f81127a3293e557af79759e79a317f85baf"
+    },
+    {
+      "reviewed_file": "blocking/verify_actual_wilson_cubic_response.py",
+      "sha256": "1c6c9535c4f2b48de55d7a6685da0b51198579891d7b0fd4ba3c04eae3cb9c6e"
+    },
+    {
+      "reviewed_file": "blocking/actual_wilson_cubic_response_certificate.json",
+      "sha256": "95745c76ab5d944aa070fe8b703a7ca187114001cd01d343e2a24c708d91287f"
+    }
+  ],
+  "initial_wrapper_mismatch": "The block checker prints a compact summary after internally checking its complete certificate. Root corrected only the stdout comparison; no mathematical assertion failed.",
+  "original_N36_gauge_integral_evaluated": false,
+  "physical_tuned_family_proved": false
+}

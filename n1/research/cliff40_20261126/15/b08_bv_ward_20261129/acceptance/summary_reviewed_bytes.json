@@ -1,0 +1,31 @@
+{
+  "reviewer": "/root/bv_cost_acceptance_36",
+  "scope": "final summary, original-criterion application and explicit zero-credit decision",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 10758,
+      "sha256": "856bd3d6c06ada72e07a7a7ebe89fe544c9ddfa02df6b80e73e4d19a9f37b76e"
+    },
+    {
+      "path": "WORK_PACKET.md",
+      "bytes": 2807,
+      "sha256": "51ed7b7d7d21976367085759549ed7eef5f9a5fec6ef9698468a4b22e1258735"
+    },
+    {
+      "path": "input_provenance.json",
+      "bytes": 5096,
+      "sha256": "e327632f0c27cede4ba90c172a71f0cb6e74d4ea127ba3ae197ee9a4141681c6"
+    },
+    {
+      "path": "acceptance/fixed_trajectory_acceptance.md",
+      "bytes": 8897,
+      "sha256": "aefc26848f9f9a5a1158e278b6214b498fb0a012481dcb8b6432ca90a6b1cefb"
+    },
+    {
+      "path": "acceptance/acceptance_decision.json",
+      "bytes": 2095,
+      "sha256": "3ae261ced256460bd3995927e3c3b4454e806a9d1ee394e6f709ff7bf425840c"
+    }
+  ]
+}

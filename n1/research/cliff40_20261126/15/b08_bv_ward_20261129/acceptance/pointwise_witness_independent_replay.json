@@ -1,0 +1,7 @@
+{
+  "reviewer": "/root/bv_cost_acceptance_36",
+  "command": "python -I -B bv/verify_pointwise_wilson_defect.py",
+  "frozen_receipt_equal": true,
+  "scientific_method_groups": 1,
+  "receipt_sha256": "521e5303461488aac5fcbac24cb422a21e3d26986b35503bd7d675a8a5944b8d"
+}

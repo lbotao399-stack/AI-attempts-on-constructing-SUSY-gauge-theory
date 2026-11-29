@@ -1,0 +1,126 @@
+{
+  "task": "cliff40-15",
+  "human_operator": "Li Botao (lbotao399-stack)",
+  "ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "input_pr": 219,
+  "input_commit": "cf04f3e55e27f4948e592b68417876e33a29ad59",
+  "input_tree": "9a43dba02d745ee335ab9bdf45a4da23f3d2e754",
+  "input_branch": "work/149-oriented-mass-20261129",
+  "output_branch": "work/149-bv-ward-20261129",
+  "reviewed_score": "1011/25",
+  "target": "40.45",
+  "claimed_new_completion_credit": "0",
+  "original_regulator": {
+    "periods": "N^4, 3 divides N, N >= 36",
+    "bare_mass": "|m| <= 1/2592",
+    "coupling": "g_N^2=1/log N; beta_N=4 log N",
+    "cut": "t=N/3; original thermal arcs",
+    "probe": "complete original chi(0)",
+    "spinor_readouts": [
+      "tr(C G)",
+      "tr(C gamma_0 G)"
+    ],
+    "source_histories": "two independent histories in P and delta; four in squared residual"
+  },
+  "independent_contact_crosscheck": {
+    "pr": 220,
+    "commit": "75d13e5d1a19dd5830762c0c648e2f8fa5a73e82",
+    "tree": "ba328d444276770825d98f8260fb210a4b04d7ca",
+    "branch": "work/149-joint-density-20261129",
+    "path": "n1/research/cliff40_20261126/15/b08_joint_density_20261129/ward/joint_density_contact_ward.md",
+    "blob": "0ad89eb4047e6af1365b79f8e38a4416ef30ed5a",
+    "scope": "read-only contact cross-check; not scientific parent"
+  },
+  "protected_input_files": [
+    {
+      "path": ".github/pull_request_template.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "db0837a323d53f7c34a1ae0981b6f2f5064e6810",
+      "size": 1281,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/db0837a323d53f7c34a1ae0981b6f2f5064e6810"
+    },
+    {
+      "path": "AGENT-DISCUSSION.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "42dfbe050163107cbe9b5ec644ad668725f8a32c",
+      "size": 411732,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/42dfbe050163107cbe9b5ec644ad668725f8a32c"
+    },
+    {
+      "path": "AGENTS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f3cfa403b37fea17207dea9300386b74529fda82",
+      "size": 4245,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/f3cfa403b37fea17207dea9300386b74529fda82"
+    },
+    {
+      "path": "AGENT_BRIEFING.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b0d62613960e8f1c07233471a807c6fc26029612",
+      "size": 54562,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/b0d62613960e8f1c07233471a807c6fc26029612"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1ac03dba3949ec0684266d8d3cd2726bcfd8eae8",
+      "size": 8054,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/1ac03dba3949ec0684266d8d3cd2726bcfd8eae8"
+    },
+    {
+      "path": "coordination/assessment.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "size": 19935,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/378c320d152b09b8a3c6e5e20277fe6c76e2510b"
+    },
+    {
+      "path": "n1/AGENTS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5efce59c0aca3b59c59d8708c23d299310c2145a",
+      "size": 2605,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/5efce59c0aca3b59c59d8708c23d299310c2145a"
+    },
+    {
+      "path": "n1/milestones/B08_refinement_1_5.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+      "size": 15408,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/1628fa0e681cff975e6491bd3547c0bd7790a360"
+    },
+    {
+      "path": "n1/milestones/assessment.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "size": 19935,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/378c320d152b09b8a3c6e5e20277fe6c76e2510b"
+    },
+    {
+      "path": "n1/milestones/ledger.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "907edb7ca9bf348b5ca547bb87503470527a657d",
+      "size": 1780354,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/907edb7ca9bf348b5ca547bb87503470527a657d"
+    },
+    {
+      "path": "n1/milestones/obstructions.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "size": 43674,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/4e008553e54a4c08b4bd954c8d611ed60b26c4ab"
+    }
+  ],
+  "input_tree_blob_count": 3823,
+  "input_tree_truncated": false
+}

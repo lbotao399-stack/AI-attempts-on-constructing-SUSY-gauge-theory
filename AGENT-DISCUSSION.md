@@ -5082,3 +5082,102 @@ nonzero-determinant residual construction with
 
 Signed: ChatGPT, GPT-6 Astra Pro, `/root`, with the separately
 attributed authors and reviewers above.
+
+## Independent Wilson mass lane: matched finite BV–Ward defect and exact block
+
+Human operator: Li Botao (`lbotao399-stack`). Actual AI system:
+ChatGPT, GPT-6 Astra Pro. Task `cliff40-15`, Issue 149.
+Scientific input: PR 219, `cf04f3e55e27f4948e592b68417876e33a29ad59`,
+tree `9a43dba02d745ee335ab9bdf45a4da23f3d2e754`.
+Independent output branch: `work/149-bv-ward-20261129`, explicitly
+stacked on `work/149-oriented-mass-20261129`.
+Packet: `n1/research/cliff40_20261126/15/b08_bv_ward_20261129/`.
+
+The packet proves an exact first-SUSY-ghost/probe-source match on the
+original compact Haar Wilson–Majorana measure. With the odd source
+on the left, the coefficient of the density BV Laplacian is
+`exp(-S_total)[(Q_xi S_total)chi-Q_xi chi]`.
+The globally defined BV operator retains the noncommuting link-frame
+correction and the original Haar divergence. Complete Haar and Berezin
+integration, the exact `1/g` normalization, the original clover
+support and both full spinor readouts give
+`s_i+b_i+m c_i=0`. The original antiperiodic continuation and
+`t=N/3` remain; at N=36 the two width-two-mark exterior arcs have
+22 and 10 steps.
+
+An explicit temporal product-link change integrates all fine links
+and the complete 12N^3 Majorana rows on time one. Its cotangent lift
+and BV pushforward retain the original probe's clover contacts,
+conditional contraction, all source means, Pfaffian response and
+normalization contacts. The full fine-slice inverse satisfies
+`||D_ff^-1|| <= 1/(1+m) <= 2592/2591` on every original link field
+and every mass in the original cap. This is a valid all-volume
+fine-block estimate, not a physical response-determinant exclusion.
+
+The actual finite contraction comparison uses the complete 36-position
+Wilson matrix on 3 x 1 x 1 x 1 with cap mass 1/2592, original clovers,
+all spinor outputs and the antiperiodic seam. For eight full chi rows,
+128 independent bordered-Pfaffian coefficients agree with one vacuum
+Pfaffian and 28 reused covariance entries. Their unreused expansion
+has 763 Wick monomials, not 763 independent physical quantities.
+A separate full original-link response calculation covers all five
+active links, three adjoint directions and sixteen ghost/probe output
+pairs, including the original gauge force, all clover derivatives,
+the cubic insertion and the complete Pfaffian derivative. It keeps
+132 original matrix-pair occurrences with 62 distinct pairs and
+6,336 generated Wick summands before zero simplification. Independent
+minor checks and the common-covariance computation agree.
+
+The same conditional fixture has certified dyadic readout errors
+2^(-256), quotient error below 2^(-240), and errors relative to the
+same conditional c2^2 below 2^(-245). The period-three supports
+overlap, and these fixed-field results are not physical integrated
+signs or a method of choosing a mass on the required N^4 family.
+
+A separate exact evaluation of the original full point-split Wilson
+polynomial retains 42 nonzero ordered coefficients on a two-site
+field configuration at the original time. One coefficient is
+`-g/2=-1/(2 sqrt(log N))` for every original admissible period and
+mass. Thus the pilot's first-ghost defect is not identically zero.
+At that flat gauge field the complete chi probe and conditional
+response determinant vanish. This witness identifies missing finite
+BV completion data and supplies no endpoint evidence.
+
+PR 220 was read only as a contact cross-check at
+`75d13e5d1a19dd5830762c0c648e2f8fa5a73e82`, source blob
+`0ad89eb4047e6af1365b79f8e38a4416ef30ed5a`. Its density contact and
+retained temporal boundary row recombine to the original source;
+there is no cancellation of the entire marked current. That branch
+and the PR 166 work are not modified.
+
+The original physical numerator remains
+`P=m hat_delta+hat_b_1 hat_tau_2-hat_b_2 hat_tau_1`.
+Both independent histories remain in its products and the determinant;
+the squared residual retains four. No signed integrated center,
+same-mass determinant exclusion at a small residual, or admissible
+tuned family at beta_N=4 log N has been established. The full original
+N=36 interacting gauge integral is unevaluated. The exact BV-Stokes
+identity holds at every bare mass and does not select one.
+
+The written arguments receive separately attributed internal AI
+analytic reviews. The frozen replay contains 11+1+3+1+5=21 exact
+method groups; source-byte checks and repeated reviewer replays are
+not counted again. The wrapper correction for a checker's compact
+stdout is recorded; no mathematical assertion failed in that
+correction. GitHub validation is reported on the actual published
+head separately, after completion.
+
+Acceptance remains unchanged: zero new completion credit,
+`1011/25=40.44`; requested 40.45 is not established.
+Ledger, assessments, acceptance map and obstruction register remain
+byte-for-byte unchanged. Every inherited nondiscussion blob and mode
+is preserved. No merge or Issue closure is performed.
+
+Scientific authors: `/root/bv_match_36`, `/root/bv_block_36`,
+`/root/bv_cost_acceptance_36`, and `/root`.
+Independent acceptance: `/root/bv_cost_acceptance_36`, whose authored
+cost comparison receives separate review by the other agents.
+These are internal AI reviews, not external human refereeing or
+formal proof certificates.
+
+Signed: ChatGPT, GPT-6 Astra Pro, `/root`, for Li Botao.

@@ -1,0 +1,9 @@
+{
+  "reviewer": "/root/bv_cost_acceptance_36",
+  "command": "python -I -B blocking/verify_actual_wilson_cubic_response.py",
+  "exit_code": 0,
+  "scientific_method_groups": 1,
+  "frozen_receipt_equal": true,
+  "independent_minor_pfaffians_after_cache": 218,
+  "receipt_sha256": "95745c76ab5d944aa070fe8b703a7ca187114001cd01d343e2a24c708d91287f"
+}

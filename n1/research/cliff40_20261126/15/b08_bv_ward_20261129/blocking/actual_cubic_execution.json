@@ -1,0 +1,6 @@
+{
+  "command": "python3 -I -B blocking/verify_actual_wilson_cubic_response.py --write",
+  "deterministic_receipt_matches": true,
+  "elapsed_nanoseconds": 188266058044,
+  "returncode": 0
+}
