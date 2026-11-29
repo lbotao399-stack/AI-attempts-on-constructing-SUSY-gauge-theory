@@ -1,0 +1,110 @@
+{
+  "scientific_input_commit": "6e6b8a885167a7d4005d531344b4b8f713c34380",
+  "scientific_input_tree": "617f744c8dca0d1aa236b9e6aa60b06c1cebfdd2",
+  "human_operator": "Li Botao",
+  "root_ai_system": "GPT-6 Astra Pro",
+  "date": "2026-11-29",
+  "timezone": "America/New_York",
+  "runtime": {
+    "python": "3.12.14",
+    "sympy": "1.14.0"
+  },
+  "commands": [
+    "python3 -I -B n1/research/cliff40_20261126/15/b08_relative_ordered_20261129/symbol/verify_complete_ordered_source_tangent.py",
+    "python3 -I -B n1/research/cliff40_20261126/15/b08_relative_ordered_20261129/thermal/verify_physical_beta_response.py",
+    "python3 -I -B n1/research/cliff40_20261126/15/b08_relative_ordered_20261129/signed/verify_checkerboard_source_symbol.py"
+  ],
+  "checks": [
+    {
+      "script": "symbol/verify_complete_ordered_source_tangent.py",
+      "script_sha256": "2e39a07c3128b8a401fd04031f4537c985a4e01401e9ec05e3fdcb5899bc1c7a",
+      "receipt": "symbol/verification.json",
+      "receipt_sha256": "7db4a92a34451367e16ff8bc604581e6720b97c7cde3704819a1748c555a301b",
+      "exact_check_groups": 3,
+      "root_exit_code": 0,
+      "reruns_counted_as_new_groups": false
+    },
+    {
+      "script": "thermal/verify_physical_beta_response.py",
+      "script_sha256": "628a4f0ae6206ac4883db7da4956796226c72290c64f16bbd9b114c2170b14b7",
+      "receipt": "thermal/verification.json",
+      "receipt_sha256": "828be35af97c992e920467457d8cab30f923e96b36623573001ffe0a41a84216",
+      "exact_check_groups": 4,
+      "root_exit_code": 0,
+      "reruns_counted_as_new_groups": false
+    },
+    {
+      "script": "signed/verify_checkerboard_source_symbol.py",
+      "script_sha256": "9967b3226aa942b9c016dd8a40576638c65bea8a2c3c247ab468ced39b797ef5",
+      "receipt": "signed/checkerboard_source_symbol_checks.json",
+      "receipt_sha256": "262907f2fb9fb7e1c26e72baff8c1fbe6ca645bfcea7dcc4dcd87690d61c86f0",
+      "exact_check_groups": 3,
+      "root_exit_code": 0,
+      "reruns_counted_as_new_groups": false
+    }
+  ],
+  "exact_check_groups": 10,
+  "proofs": [
+    {
+      "path": "README.md",
+      "bytes": 8300,
+      "sha256": "ba7875f45a30bc3cb06d6308b0b539df71cc369b205fe541b1cdfcd8282cb896"
+    },
+    {
+      "path": "symbol/complete_ordered_source_tangent.md",
+      "bytes": 10318,
+      "sha256": "ebeca269f783c3f185cd5085aded9ae3bfa1e7c85bc5e4e5649f5a28e495e2dd"
+    },
+    {
+      "path": "thermal/physical_beta_response_at_original_cut.md",
+      "bytes": 16799,
+      "sha256": "675fe555c77377c710eef97c4bc7df5d76ff14d8eacb27fd498b79137e8a0b49"
+    },
+    {
+      "path": "signed/actual_checkerboard_source_symbol.md",
+      "bytes": 17938,
+      "sha256": "5dd850c3a50c49485f089b84e739b23edd3f4c3b78ab7b0ad7fe28548bf2b83a"
+    }
+  ],
+  "distinct_analytic_reviews": [
+    {
+      "path": "thermal/review_ordered_source_tangent.md",
+      "bytes": 5808,
+      "sha256": "72f166a6684eb6bc8312f0736065c503e857f099c5a2eef2bab179e46a9c2fe6"
+    },
+    {
+      "path": "symbol/review_physical_beta_response.md",
+      "bytes": 7913,
+      "sha256": "880ed7cfd1bb42f802986da998d5b56a5650fcf9edc11703015da9d59aaa4071"
+    },
+    {
+      "path": "thermal/review_actual_checkerboard_source.md",
+      "bytes": 10856,
+      "sha256": "43b794e57902829632ab1c4964101226d828ac74f4efd01dfc5c99f1155eae73"
+    }
+  ],
+  "whole_packet_acceptance_review": "reviews/distinct_acceptance_review.md",
+  "independent_root_checks": [
+    "Both original Haar Lie signs and all native ordered score positions",
+    "Physical beta derivative of the complete transfer and both original thermal arcs",
+    "Canonical source placement and exact kinetic-scale cancellation",
+    "Original signed finite-integral response, thermal manuscript equation (16)",
+    "Full-density occupation identity, local source coefficient and limits of its kinematic scope",
+    "Positive elliptic one-link square-root theorem hypotheses and bounded Bessel tail",
+    "Immutable input tree pins for the original ledger, criteria, workflow and both assessments"
+  ],
+  "relative_bound_proved": false,
+  "sufficient_signed_ward_pairing_bound_proved": false,
+  "actual_numerator_sign_proved": false,
+  "admissible_tuned_masses_proved": false,
+  "score_increment": "0",
+  "score": "1011/25",
+  "target": "81/2",
+  "gap": "3/50",
+  "ledger_or_assessment_edits_in_proposed_patch": false,
+  "physical_integral_executed": false,
+  "formal_proof_kernel_verification": false,
+  "hosted_bookkeeping_validation": "Reported separately in PR metadata against the actual submitted commit and merge checkout after publication; not asserted by this receipt.",
+  "scope": "Ten exact mathematical check groups and distinct analytic reviews; no scientific credit from checks, bookkeeping, absolute bounds or local coefficient tests.",
+  "whole_packet_acceptance_review_sha256": "778c91d53622faf0fa9614157f4d53702cc5f54032d0d10ac767023f26989a36"
+}

@@ -1,0 +1,69 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/ordered_symbol",
+  "exact_check_groups": 3,
+  "groups": [
+    "both Lie signs, three colors, Casimir and scalar absorption",
+    "frozen full-source derivative and all four ordered score terms",
+    "whole remainder assembly and retention of source derivatives"
+  ],
+  "input_commit": "6e6b8a885167a7d4005d531344b4b8f713c34380",
+  "input_sha256": {
+    "b08_current_transport_20261129/exact_kinetic_placement.md": "e9f8d1749b1fddeccd31f37e01eeb3f70a2318e54cdce45e8b77e759cabed920",
+    "b08_ordered_current_20261129/source/complete_ordered_remainder_bounds.md": "54c1a980dc3183029521d52fbb06ac174574f5e8da338b9f4f9a23781c4b1081"
+  },
+  "ledger_modified": false,
+  "orientation_color_checks": [
+    {
+      "casimir_commutator": "exact",
+      "color": 0,
+      "four_score_orders": "exact",
+      "inherited_scalar_absorption": "exact",
+      "orientation": "outgoing_left",
+      "whole_remainder_coefficients": "exact"
+    },
+    {
+      "casimir_commutator": "exact",
+      "color": 1,
+      "four_score_orders": "exact",
+      "inherited_scalar_absorption": "exact",
+      "orientation": "outgoing_left",
+      "whole_remainder_coefficients": "exact"
+    },
+    {
+      "casimir_commutator": "exact",
+      "color": 2,
+      "four_score_orders": "exact",
+      "inherited_scalar_absorption": "exact",
+      "orientation": "outgoing_left",
+      "whole_remainder_coefficients": "exact"
+    },
+    {
+      "casimir_commutator": "exact",
+      "color": 0,
+      "four_score_orders": "exact",
+      "inherited_scalar_absorption": "exact",
+      "orientation": "incoming_right",
+      "whole_remainder_coefficients": "exact"
+    },
+    {
+      "casimir_commutator": "exact",
+      "color": 1,
+      "four_score_orders": "exact",
+      "inherited_scalar_absorption": "exact",
+      "orientation": "incoming_right",
+      "whole_remainder_coefficients": "exact"
+    },
+    {
+      "casimir_commutator": "exact",
+      "color": 2,
+      "four_score_orders": "exact",
+      "inherited_scalar_absorption": "exact",
+      "orientation": "incoming_right",
+      "whole_remainder_coefficients": "exact"
+    }
+  ],
+  "relative_bound_proved": false,
+  "retained_adjoint_source_casimir_word_count": 9,
+  "retained_score_double_commutator_word_count": 4,
+  "scope": "Exact complete-source operator algebra only; no physical norm estimate."
+}

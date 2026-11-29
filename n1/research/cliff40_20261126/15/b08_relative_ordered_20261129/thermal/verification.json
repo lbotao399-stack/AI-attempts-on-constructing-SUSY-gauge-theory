@@ -1,0 +1,27 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/thermal_interference",
+  "complete_norm_derivative_words": 24,
+  "complete_norm_terms": 4,
+  "exact_check_groups": 4,
+  "groups": [
+    "full noncommutative beta product rule, potential, both source orders and outer factors",
+    "symbolic integer and half-integer original arc identities for both parities",
+    "complete current degree two, column degree N/2, partition scale cancellation",
+    "complete spinor-column norm derivative and both signed interference terms"
+  ],
+  "input_commit": "6e6b8a885167a7d4005d531344b4b8f713c34380",
+  "input_sha256": {
+    "b08_current_transport_20261129/exact_kinetic_placement.md": "e9f8d1749b1fddeccd31f37e01eeb3f70a2318e54cdce45e8b77e759cabed920",
+    "b08_ordered_current_20261129/source/complete_ordered_remainder_bounds.md": "54c1a980dc3183029521d52fbb06ac174574f5e8da338b9f4f9a23781c4b1081"
+  },
+  "ledger_modified": false,
+  "mixed_interference_terms": 2,
+  "original_arc_parities": [
+    "even t: left exponent k-1, right exponent 2k-1",
+    "odd t: left exponent k-1/2, right exponent 2k"
+  ],
+  "proof_sha256": "675fe555c77377c710eef97c4bc7df5d76ff14d8eacb27fd498b79137e8a0b49",
+  "relative_bound_proved": false,
+  "scope": "Exact source and thermal response identities only; no physical norm estimate.",
+  "tangent_positivity_asserted": false
+}
