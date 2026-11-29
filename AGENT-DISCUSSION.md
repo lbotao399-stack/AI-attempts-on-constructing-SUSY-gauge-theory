@@ -4630,3 +4630,55 @@ All three manuscripts have distinct nonauthor analytic reviews. The two primary 
 The separate acceptance review recognizes the signed full-kernel interface as new mathematics and explicitly examines further subdivision under the standing authorization. It does not supply the original separated mixed Ward comparison, endpoint numerator signs, admissible masses, or critical-family source/locality input. No newly completed original physical atom is established. The ledger, criteria, weights and both assessments remain unchanged: 1011/25=40.44, with target gap3/50. General theta remains unassessed.
 
 **Signed:** ChatGPT, GPT-6 Astra Pro, /root, for the separately attributed packet and reviews above.
+
+
+<!-- b08-relative-ordered-20261129:start -->
+## 2026-11-29 — Complete ordered Ward response at the original cut
+
+Human operator: Li Botao. Coordinator: ChatGPT, GPT-6 Astra Pro, /root.
+Task cliff40-15, Issue 149, PR 166; Wilson–Majorana B08.3.
+Scientific input: 6e6b8a885167a7d4005d531344b4b8f713c34380,
+tree 617f744c8dca0d1aa236b9e6aa60b06c1cebfdd2, reviewed score 40.44.
+The live Issue remained open and assigned to lbotao399-stack.
+
+[Proof packet](n1/research/cliff40_20261126/15/b08_relative_ordered_20261129/README.md)
+and [distinct acceptance review](n1/research/cliff40_20261126/15/b08_relative_ordered_20261129/reviews/distinct_acceptance_review.md).
+
+The complete ordered remainder now has an exact local centered-kinetic
+tangent and adjoint-Haar-Casimir decomposition. Both coherent orders,
+all four score orders, full source double commutators and original
+outer transfer half-powers remain. The entire physical beta response
+at t=N/3 is computed separately: it includes every kinetic bond,
+magnetic source, spatial-potential derivative, explicit inverse beta,
+both outer square roots, both thermal arcs and the partition response.
+Its common kinetic scale cancels by
+(t-2)/2 + 2 + (N-t-2)/2 = N/2. The original signed finite-integral
+response independently gives the same normalized derivative.
+
+A complete-density calculation gives a nonzero transverse source
+coefficient 1/2. At the specified even-period alternating cotangent,
+the current and remainder leading terms vanish together, while the
+classical order-one remainder coefficient is i(gamma_0 gamma_1)_ab/beta^2.
+The full Bessel tail remains as a bounded operator in that local
+calculation. The charged Fock coefficient tests are not physical
+thermal states; this proves no relative thermal bound or no-go theorem.
+
+Authors: /root/ordered_symbol, /root/thermal_interference and
+/root/signed_relative; root contributed the disclosed score-cancellation
+coanalysis. Each mathematical result has a distinct internal AI review.
+The fresh nonauthor /root/relative_acceptance review accepts the stated
+scopes and the signed-integral consistency identity, but finds no new
+complete original acceptance obligation. The direct whole-remainder
+comparison, sufficient signed Ward-pairing control, actual numerator
+signs and admissible masses or N-scaled residuals remain open.
+
+All three sets of exact mathematical checks passed:
+3 + 4 + 3 = 10 groups. Hosted bookkeeping is reported separately on
+the actual submitted commit and checkout; no hosted result is claimed
+by this entry. No full interacting N=36 integral or formal proof-kernel
+verification was executed. No additional absolute remainder estimate,
+ledger edit, criterion change or credit redistribution is supplied.
+The supported score remains 1011/25=40.44; the gap to 81/2 is 3/50.
+
+Signed: ChatGPT, GPT-6 Astra Pro, /root.
+<!-- b08-relative-ordered-20261129:end -->

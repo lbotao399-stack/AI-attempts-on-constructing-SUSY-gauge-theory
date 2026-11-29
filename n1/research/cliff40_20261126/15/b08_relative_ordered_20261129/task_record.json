@@ -1,0 +1,30 @@
+{
+  "task": "cliff40-15",
+  "issue": 149,
+  "pull_request": 166,
+  "route": "Wilson--Majorana",
+  "original_milestone": "B08.3",
+  "human_operator": "Li Botao",
+  "actual_ai_system": "GPT-6 Astra Pro",
+  "scientific_input_commit": "6e6b8a885167a7d4005d531344b4b8f713c34380",
+  "scientific_input_tree": "617f744c8dca0d1aa236b9e6aa60b06c1cebfdd2",
+  "observed_main_commit": "fbff43738c1be9307ca4ab90b6ad1d73aeedc163",
+  "date": "2026-11-29",
+  "timezone": "America/New_York",
+  "output_directory": "n1/research/cliff40_20261126/15/b08_relative_ordered_20261129",
+  "first_missing_estimate": "Direct relative bound of the complete ordered electric remainder against the actual integrated electric-plus-magnetic current at t=N/3, with signed source, interference, and both thermal arcs retained.",
+  "user_constraints": [
+    "Original acceptance criteria",
+    "No additional credit for another absolute bound",
+    "No ledger, criterion, weight, or assessment edits",
+    "Retain original signed source and interference"
+  ],
+  "research_lanes": {
+    "ordered_symbol": "Complete ordered source algebra and local centered kinetic tangents",
+    "thermal_interference": "Actual normalized response including both original thermal arcs",
+    "signed_relative": "Direct graph/form comparison for the actual complete current"
+  },
+  "claimed_score_increment": "0",
+  "input_score": "1011/25",
+  "target": "81/2"
+}
