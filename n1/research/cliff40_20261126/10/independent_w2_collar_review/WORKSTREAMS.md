@@ -1278,3 +1278,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [C16 conditional Haar-fibre transport](c16_haar_fibre_transport/README.md): 860 exact rational cutoff checks; bounds same-fibre translations, not arbitrary physical terminal marks or threshold motion.
 
 - [B08 unmarked Wilson Pfaffian half-plane certificate](b08_pfaffian_halfplane/README.md): nonnegative bare mass coefficients; negative-axis sign sectors counted by real modes only. Twelve exact temporal-sector controls; no marked numerator or actual sign bracket.
+
+- [B08 full winding Gram screening](b08_winding_gram_screen/README.md): all-direction gauge-covariant operator lower bound with exact flat examples beating temporal-only screening. No physical complement or marked endpoint certificate.

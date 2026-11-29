@@ -1,0 +1,1 @@
+4 exact winding Grams; 128 rational field tests; temporal-only rejection control reproduced
