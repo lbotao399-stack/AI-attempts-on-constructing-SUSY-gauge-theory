@@ -1,0 +1,120 @@
+{
+  "input_commit": "0325a3c896573496f97788d120467392999c42d0",
+  "input_tree": "7316761eaf74b0723634029ecf7c207e1050cf95",
+  "source_copies": 16,
+  "distinct_blobs": 9,
+  "sources": [
+    {
+      "local_path": "acceptance/inputs/B08_refinement_1_5.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_exact_center_20261129/acceptance/inputs/B08_refinement_1_5.md",
+      "git_blob": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+      "sha256": "38143a323e75d2f868cf3577ba5c2b6122204baf823ff10b6aee791e19d967b0",
+      "bytes": 15408
+    },
+    {
+      "local_path": "acceptance/inputs/original_condition.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_exact_center_20261129/acceptance/inputs/original_condition.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "bytes": 15030
+    },
+    {
+      "local_path": "character/inputs/exact_center_sign_and_local_haar.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_exact_center_20261129/haar/exact_center_sign_and_local_haar.md",
+      "git_blob": "edb532718d50860c8f4bd5166f36b3c43785473b",
+      "sha256": "127de3ed185c6d98111dceade37189b7272f9c92cc1f7bdbe2e8819774ae382b",
+      "bytes": 16472
+    },
+    {
+      "local_path": "character/inputs/remaining_gauge_cubature.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_exact_center_20261129/gauge_error/remaining_gauge_cubature.md",
+      "git_blob": "424714659f5830bc330f9ea999780eb58231cf5b",
+      "sha256": "d2b4c7879b9bd0832cf6ad4d165e51d57e5a597959319bb5709f4f678d65b494",
+      "bytes": 19287
+    },
+    {
+      "local_path": "orientation/inputs/current_and_ward.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_shared_block_20261129/inputs/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "bytes": 17273
+    },
+    {
+      "local_path": "orientation/inputs/exact_center_sign_and_local_haar.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_exact_center_20261129/haar/exact_center_sign_and_local_haar.md",
+      "git_blob": "edb532718d50860c8f4bd5166f36b3c43785473b",
+      "sha256": "127de3ed185c6d98111dceade37189b7272f9c92cc1f7bdbe2e8819774ae382b",
+      "bytes": 16472
+    },
+    {
+      "local_path": "orientation/inputs/original_condition.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_exact_center_20261129/haar/inputs/original_condition.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "bytes": 15030
+    },
+    {
+      "local_path": "orientation/inputs/original_ward_common_zero_geometry.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/original_ward_common_zero_geometry.md",
+      "git_blob": "878b4443251dbf02417eccb338b9781de718b051",
+      "sha256": "acd66485703e2d4f2982a25d0f12f99d20a39f3c8066bb224a266f18043739ef",
+      "bytes": 13784
+    },
+    {
+      "local_path": "orientation/inputs/remaining_gauge_cubature.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_exact_center_20261129/gauge_error/remaining_gauge_cubature.md",
+      "git_blob": "424714659f5830bc330f9ea999780eb58231cf5b",
+      "sha256": "d2b4c7879b9bd0832cf6ad4d165e51d57e5a597959319bb5709f4f678d65b494",
+      "bytes": 19287
+    },
+    {
+      "local_path": "orientation/inputs/shared_signed_current_error.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_shared_block_20261129/signed/shared_signed_current_error.md",
+      "git_blob": "6e238d85bd702f0555638bedcc2fd5fdfad800ec",
+      "sha256": "8ee2537083966fe846c238dcba2467ce82e14a901adf78d26c6d3787b9b1f864",
+      "bytes": 26993
+    },
+    {
+      "local_path": "staple/inputs/exact_fine_pfaffian_elimination.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_exact_center_20261129/exact/exact_fine_pfaffian_elimination.md",
+      "git_blob": "45975ac0d87788152acaa34b0cff14914b3176ee",
+      "sha256": "5721ef97a343d784ca38d410c33c50365b79f77a53d178b1797317e47be27c95",
+      "bytes": 17703
+    },
+    {
+      "local_path": "staple/inputs/remaining_gauge_cubature.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_exact_center_20261129/gauge_error/remaining_gauge_cubature.md",
+      "git_blob": "424714659f5830bc330f9ea999780eb58231cf5b",
+      "sha256": "d2b4c7879b9bd0832cf6ad4d165e51d57e5a597959319bb5709f4f678d65b494",
+      "bytes": 19287
+    },
+    {
+      "local_path": "tensor/inputs/current_and_ward.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_exact_center_20261129/gauge_error/inputs/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "bytes": 17273
+    },
+    {
+      "local_path": "tensor/inputs/exact_fine_pfaffian_elimination.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_exact_center_20261129/exact/exact_fine_pfaffian_elimination.md",
+      "git_blob": "45975ac0d87788152acaa34b0cff14914b3176ee",
+      "sha256": "5721ef97a343d784ca38d410c33c50365b79f77a53d178b1797317e47be27c95",
+      "bytes": 17703
+    },
+    {
+      "local_path": "tensor/inputs/remaining_gauge_cubature.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_exact_center_20261129/gauge_error/remaining_gauge_cubature.md",
+      "git_blob": "424714659f5830bc330f9ea999780eb58231cf5b",
+      "sha256": "d2b4c7879b9bd0832cf6ad4d165e51d57e5a597959319bb5709f4f678d65b494",
+      "bytes": 19287
+    },
+    {
+      "local_path": "tensor/inputs/verify_exact_fine_elimination.py",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_exact_center_20261129/exact/verify_exact_fine_elimination.py",
+      "git_blob": "1cc9eadc15544b9084e9874b9a8eec0be898ed0b",
+      "sha256": "f0917146195947b640071ae8d29f5bdd56128e0d780a4cebeba90b591af3e5a0",
+      "bytes": 32304
+    }
+  ]
+}

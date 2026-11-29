@@ -1,0 +1,31 @@
+{
+  "N36_exact_batch_counts": {
+    "incident_plaquettes": 3359232,
+    "integrated_links": 559872,
+    "remaining_plaquettes": 6718464
+  },
+  "actual_physical_Haar_bilinears_computed": 0,
+  "actual_physical_signed_centers_computed": 0,
+  "author": "ChatGPT, GPT-6 Astra Pro, /root",
+  "group_count": 4,
+  "groups": {
+    "certified_radial_interval": 36,
+    "periodic_independent_batch": 4136,
+    "tilted_tensor_and_contacts": 2337,
+    "zero_staple_tensor": 2384
+  },
+  "input_commit": "0325a3c896573496f97788d120467392999c42d0",
+  "internal_assertions": 8893,
+  "normalized_physical_error_certified": false,
+  "proof_sha256": "b1405995dcad5cfcc1c10ad1433c19d6a9883dfb5c8b346ed57126727ca2aaa6",
+  "radial_interval": {
+    "N": 36,
+    "consecutive_tail_ratio_upper": "2523/50440",
+    "last_included_series_order": 192,
+    "radial_orders_checked": 33,
+    "radius_upper": 87,
+    "scalar_tail_strictly_below": "1/2^250"
+  },
+  "tuned_family_obtained": false,
+  "verifier_sha256": "9e25690fb18b683b872fec8048136a91718b0082a4d18658f764da0e2c0ade44"
+}

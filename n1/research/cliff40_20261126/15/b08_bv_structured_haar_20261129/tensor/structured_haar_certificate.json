@@ -1,0 +1,239 @@
+{
+  "auxiliary_full_six_by_six_haar_table": [
+    [
+      "9294442364/105",
+      "17705936/35",
+      "224205298/35",
+      "-42387986/21",
+      "-48488926/105",
+      "-847825394/35"
+    ],
+    [
+      "17705936/35",
+      "1445264696/105",
+      "17840860/21",
+      "-409891546/105",
+      "-66867254/105",
+      "160786999/105"
+    ],
+    [
+      "224205298/35",
+      "17840860/21",
+      "23712082/21",
+      "-9189437/105",
+      "-5645603/21",
+      "-324786727/105"
+    ],
+    [
+      "-42387986/21",
+      "-409891546/105",
+      "-9189437/105",
+      "1989154471/105",
+      "-36435629/35",
+      "504377296/105"
+    ],
+    [
+      "-48488926/105",
+      "-66867254/105",
+      "-5645603/21",
+      "-36435629/35",
+      "14689888/21",
+      "-199939154/105"
+    ],
+    [
+      "-847825394/35",
+      "160786999/105",
+      "-324786727/105",
+      "504377296/105",
+      "-199939154/105",
+      "1559888719/35"
+    ]
+  ],
+  "auxiliary_independent_history_products": {
+    "determinant_pattern": "36673957/36",
+    "numerator_pattern": "4816913/36",
+    "ratio": "4816913/36673957"
+  },
+  "auxiliary_means": {
+    "fixture_c1": "2020/3",
+    "fixture_c2": "8609/3",
+    "fixture_s1": "305/6",
+    "fixture_s2": "-11417/6",
+    "fixture_tau1": "-1193/12",
+    "fixture_tau2": "4357/4"
+  },
+  "auxiliary_scalar_order": [
+    "fixture_c1",
+    "fixture_c2",
+    "fixture_s1",
+    "fixture_s2",
+    "fixture_tau1",
+    "fixture_tau2"
+  ],
+  "auxiliary_thirteen_pair_counts": {
+    "coefficient_nonzeros": 498,
+    "distinct_nonzero_monomial_moments": 139,
+    "excludes_polynomial_formation_and_integer_bit_cost": true,
+    "fresh_requested_pair_nonzero_moment_terms": 12807,
+    "nonzero_moment_matrix_entries": 1016,
+    "output_pair_count": 13,
+    "rational_roundoff_error": "0",
+    "requested_second_matrix_product_terms": 1080,
+    "shared_basis_size": 84,
+    "shared_first_matrix_product_terms": 6002,
+    "total_shared_contraction_product_terms": 7082
+  },
+  "auxiliary_twenty_one_pair_counts": {
+    "coefficient_nonzeros": 498,
+    "distinct_nonzero_monomial_moments": 139,
+    "excludes_polynomial_formation_and_integer_bit_cost": true,
+    "fresh_requested_pair_nonzero_moment_terms": 20690,
+    "nonzero_moment_matrix_entries": 1016,
+    "output_pair_count": 21,
+    "rational_roundoff_error": "0",
+    "requested_second_matrix_product_terms": 1744,
+    "shared_basis_size": 84,
+    "shared_first_matrix_product_terms": 6002,
+    "total_shared_contraction_product_terms": 7746
+  },
+  "complete_source_contacts": {
+    "all_three_link_derivative_haar_sums_zero": true,
+    "mass_means": {
+      "fixture_c1": "535",
+      "fixture_c2": "9496/3",
+      "fixture_s1": "-67/2",
+      "fixture_s2": "-7799/3",
+      "fixture_tau1": "-527/6",
+      "fixture_tau2": "1512"
+    },
+    "nonzero_action_link_derivatives": 48,
+    "nonzero_source_row_link_contacts": 48,
+    "normalized_determinant_mass_derivative": "-24730437903/2552220042116",
+    "normalized_numerator_mass_derivative": "55807427955/5104440084232",
+    "spinor_entries": 48
+  },
+  "complete_source_degree_counts": {
+    "0": 1,
+    "10": 66,
+    "12": 1,
+    "2": 66,
+    "4": 495,
+    "6": 924,
+    "8": 495
+  },
+  "complete_source_mass_jet_count": 2048,
+  "exact_assertions": 19438,
+  "exact_group_count": 5,
+  "exact_group_names": [
+    "complete_wilson_source_and_jet_polynomial",
+    "full_open_source_haar_tensor",
+    "auxiliary_all_spinor_bilinears",
+    "full_link_mass_and_normalization_contacts",
+    "singular_retained_pair"
+  ],
+  "implementation_sha256": "5f99d95c46028e0ee128086d30d3ec6592a59b9483b825a21fc4fe4a9695b2ba",
+  "input_head": "0325a3c896573496f97788d120467392999c42d0",
+  "input_pr": 228,
+  "input_tree": "7316761eaf74b0723634029ecf7c207e1050cf95",
+  "ledger_modified": false,
+  "method_scope": "one integrated Haar link, two fixed noncommuting spatial links, complete 12-coordinate fine block; auxiliary clover boundary rows",
+  "nonzero_complete_source_link_jets": 1896,
+  "open_two_source_tensor": {
+    "contraction_counts": {
+      "coefficient_nonzeros": 1660,
+      "distinct_nonzero_monomial_moments": 54,
+      "excludes_polynomial_formation_and_integer_bit_cost": true,
+      "fresh_requested_pair_nonzero_moment_terms": 228064,
+      "nonzero_moment_matrix_entries": 197,
+      "output_pair_count": 2211,
+      "rational_roundoff_error": "0",
+      "requested_second_matrix_product_terms": 44206,
+      "shared_basis_size": 35,
+      "shared_first_matrix_product_terms": 9352,
+      "total_shared_contraction_product_terms": 53558
+    },
+    "moment_ldl_diagonal": [
+      "1",
+      "1/16",
+      "1/256",
+      "1/24",
+      "1/512",
+      "1/18",
+      "7/5760",
+      "1/800",
+      "1/350",
+      "1/24",
+      "1/512",
+      "1/24",
+      "7/7680",
+      "1/1200",
+      "1/560",
+      "1/24",
+      "7/7680",
+      "1/1920",
+      "1/1120",
+      "1/1280",
+      "1/1280",
+      "1/640",
+      "1/24",
+      "1/512",
+      "1/24",
+      "7/7680",
+      "1/1200",
+      "1/560",
+      "1/24",
+      "7/7680",
+      "1/1920",
+      "1/1120",
+      "1/1280",
+      "1/1280",
+      "1/640"
+    ],
+    "negative_real_upper_triangle_entries": 450,
+    "rank": 19,
+    "shape": [
+      66,
+      66
+    ]
+  },
+  "payload_sha256": {
+    "complete_source_polynomials.json": "c92cd73e344bd5971687ed70fac9da9b3a0d760d09022f0dda0ac127dc6b5a77",
+    "complete_two_source_haar_tensor.json": "0c22d918e347fe34ba699f46129e387b435b917ad88cb6de49e02f59a342fcbf"
+  },
+  "pfaffian_reuse_counts": {
+    "mass_jet_product_terms": 7315,
+    "pfaffian_multiplications": 6307
+  },
+  "physical_original_separated_current_center_evaluated": false,
+  "physical_original_thirteen_haar_bilinears_evaluated": false,
+  "physical_trajectory_certificate": false,
+  "same_link_products_for_contrast": {
+    "determinant_pattern": "-2476608928/105",
+    "numerator_pattern": "43095968/21"
+  },
+  "signed_cancellations": {
+    "fixture_s2__fixture_c1": {
+      "absolute_coefficient_sum": "1188723743/35",
+      "negative_magnitude": "3778111159/210",
+      "positive_contribution": "3354231299/210",
+      "signed_sum": "-42387986/21"
+    },
+    "fixture_s2__fixture_s1": {
+      "absolute_coefficient_sum": "1004514179/70",
+      "negative_magnitude": "3031921411/420",
+      "positive_contribution": "2995163663/420",
+      "signed_sum": "-9189437/105"
+    },
+    "fixture_tau1__fixture_tau2": {
+      "absolute_coefficient_sum": "809835569/210",
+      "negative_magnitude": "403237959/140",
+      "positive_contribution": "58565323/60",
+      "signed_sum": "-199939154/105"
+    }
+  },
+  "singular_retained_pair": {
+    "integrated_saturated_source": "-5051/2",
+    "normalized_fine_pfaffian_haar_mean": "5051/2",
+    "vacuum_pfaffian": "0"
+  }
+}

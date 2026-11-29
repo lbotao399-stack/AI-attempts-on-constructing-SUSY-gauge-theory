@@ -1,0 +1,30 @@
+{
+  "actual_AI_system": "ChatGPT, GPT-6 Astra Pro",
+  "author": "/root/character_tail_39",
+  "direct_Ward_imports": false,
+  "fixture_hash_binding": "structured_character_certificate.json groups complete_auxiliary_one_link_character_contraction",
+  "human_operator": "Li Botao",
+  "input_commit": "0325a3c896573496f97788d120467392999c42d0",
+  "input_pull_request": 228,
+  "input_tree": "7316761eaf74b0723634029ecf7c207e1050cf95",
+  "inputs": [
+    {
+      "bytes": 19287,
+      "git_blob_sha": "424714659f5830bc330f9ea999780eb58231cf5b",
+      "local_path": "inputs/remaining_gauge_cubature.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_exact_center_20261129/gauge_error/remaining_gauge_cubature.md",
+      "sha256": "d2b4c7879b9bd0832cf6ad4d165e51d57e5a597959319bb5709f4f678d65b494"
+    },
+    {
+      "bytes": 16472,
+      "git_blob_sha": "edb532718d50860c8f4bd5166f36b3c43785473b",
+      "local_path": "inputs/exact_center_sign_and_local_haar.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_exact_center_20261129/haar/exact_center_sign_and_local_haar.md",
+      "sha256": "127de3ed185c6d98111dceade37189b7272f9c92cc1f7bdbe2e8819774ae382b"
+    }
+  ],
+  "ledger_modified": false,
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "same_packet_fixture": "../tensor/structured_haar.py",
+  "source_route": "Frozen local bytes from exact PR228 packet; Git blob hashes recomputed and ready for tree binding."
+}

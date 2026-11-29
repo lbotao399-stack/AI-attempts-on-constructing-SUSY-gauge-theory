@@ -1,0 +1,21 @@
+{
+  "assertion_count": 69512,
+  "author_code_imported": false,
+  "finding": "The stated exact method identities and scope are supported; no trajectory credit.",
+  "human_or_formal_review": false,
+  "independent_groups": {
+    "independent_entire_derivative_tensor": 14700,
+    "independent_periodic_incidence": 54598,
+    "independent_radial_interval": 3,
+    "quaternion_relation_and_zero_staple": 211
+  },
+  "input_commit": "0325a3c896573496f97788d120467392999c42d0",
+  "physical_center_evaluations": 0,
+  "reviewed_sha256": {
+    "exact_independent_link_integration.md": "b1405995dcad5cfcc1c10ad1433c19d6a9883dfb5c8b346ed57126727ca2aaa6",
+    "exact_staple_certificate.json": "669adf8226544f109b32c738b75d60cc885cbdd0c5488bb0fb0f074863586fac",
+    "verify_exact_staple.py": "9e25690fb18b683b872fec8048136a91718b0082a4d18658f764da0e2c0ade44"
+  },
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/character_tail_39",
+  "separate_AI_review": true
+}

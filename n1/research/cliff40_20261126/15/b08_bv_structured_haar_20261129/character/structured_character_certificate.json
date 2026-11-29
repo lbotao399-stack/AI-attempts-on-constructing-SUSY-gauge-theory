@@ -1,0 +1,389 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/character_tail_39",
+  "group_count": 4,
+  "groups": [
+    {
+      "character_pairs": 289,
+      "finite_force_cutoffs": 13,
+      "name": "exact_character_orthogonality_and_force_boundary"
+    },
+    {
+      "beta36": {
+        "common_denominator": "1000000000000000000000000000000",
+        "integer_lower": 14334075753824440006499818867045,
+        "integer_upper": 14334075753824440006499818867046
+      },
+      "computed_one_plaquette_upper": {
+        "common_denominator": "10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "integer_lower": 0,
+        "integer_upper": 1
+      },
+      "cutoff": 228,
+      "name": "prescribed_beta36_character_tail",
+      "one_plaquette_tail_strictly_below": "36^-128",
+      "two_history_weight_error_strictly_below": "36^-123"
+    },
+    {
+      "Gram": [
+        [
+          "25/6",
+          "-4/3"
+        ],
+        [
+          "-4/3",
+          "5"
+        ]
+      ],
+      "error": [
+        "73/90",
+        "1/90"
+      ],
+      "name": "signed_weight_error_shared_Gram",
+      "positive_semidefinite_remainder_determinant": "24059/874800"
+    },
+    {
+      "auxiliary_current_lower_bound_from_same_Haar_norm": {
+        "common_denominator": "1000000000000000000",
+        "integer_lower": 3395058227371511712,
+        "integer_upper": 5669057519323773449
+      },
+      "auxiliary_current_stopping_cutoff": 15,
+      "auxiliary_determinant_interval": {
+        "common_denominator": "1000000000000000000",
+        "integer_lower": 19411019942476294331,
+        "integer_upper": 19411019942476294332
+      },
+      "auxiliary_numerator_interval": {
+        "common_denominator": "1000000000000000000",
+        "integer_lower": 58255685476088850300,
+        "integer_upper": 58255685476088850301
+      },
+      "auxiliary_ratio_strict_bounds": [
+        "3",
+        "4"
+      ],
+      "bilinear_character_bandwidth": 12,
+      "coupling": "beta_36=4 log 36",
+      "fixture_source_sha256": "5f99d95c46028e0ee128086d30d3ec6592a59b9483b825a21fc4fe4a9695b2ba",
+      "interpretation": "complete local Pfaffian/source method check, not a physical separated-current endpoint",
+      "mass": "0",
+      "name": "complete_auxiliary_one_link_character_contraction",
+      "physical_original_lattice_evaluations": 0,
+      "source_character_bandwidth": 6,
+      "sources": {
+        "fixture_c1": {
+          "character_coefficients": {
+            "0": "2020/3",
+            "2": "-4114/15",
+            "4": "346/15",
+            "6": "512/105"
+          },
+          "degree": 6,
+          "weighted_interval": {
+            "common_denominator": "1000000000000000000",
+            "integer_lower": 1598289613218870249,
+            "integer_upper": 1598289613218870250
+          }
+        },
+        "fixture_c2": {
+          "character_coefficients": {
+            "0": "8609/3",
+            "2": "-19351/15",
+            "4": "203",
+            "6": "-31/15"
+          },
+          "degree": 6,
+          "weighted_interval": {
+            "common_denominator": "1000000000000000000",
+            "integer_lower": 5669057519323773448,
+            "integer_upper": 5669057519323773449
+          }
+        },
+        "fixture_s1": {
+          "character_coefficients": {
+            "0": "305/6",
+            "2": "-2313/10",
+            "4": "3697/30",
+            "6": "-1251/70"
+          },
+          "degree": 6,
+          "weighted_interval": {
+            "common_denominator": "1000000000000000000",
+            "integer_lower": -3305330057459482307,
+            "integer_upper": -3305330057459482306
+          }
+        },
+        "fixture_s2": {
+          "character_coefficients": {
+            "0": "-11417/6",
+            "2": "55967/30",
+            "4": "-6563/10",
+            "6": "14989/210"
+          },
+          "degree": 6,
+          "weighted_interval": {
+            "common_denominator": "1000000000000000000",
+            "integer_lower": 14205550884194561773,
+            "integer_upper": 14205550884194561774
+          }
+        },
+        "fixture_tau1": {
+          "character_coefficients": {
+            "0": "-1193/12",
+            "2": "1387/20",
+            "4": "-29/20",
+            "6": "-1523/420"
+          },
+          "degree": 6,
+          "weighted_interval": {
+            "common_denominator": "1000000000000000000",
+            "integer_lower": 698546086063892085,
+            "integer_upper": 698546086063892086
+          }
+        },
+        "fixture_tau2": {
+          "character_coefficients": {
+            "0": "4357/4",
+            "2": "3421/20",
+            "4": "-14141/60",
+            "6": "15601/420"
+          },
+          "degree": 6,
+          "weighted_interval": {
+            "common_denominator": "1000000000000000000",
+            "integer_lower": 14622580094982163779,
+            "integer_upper": 14622580094982163780
+          }
+        }
+      },
+      "thirteen_weighted_bilinears": {
+        "fixture_c1__fixture_c1": {
+          "character_coefficients": {
+            "0": "9294442364/105",
+            "10": "919590164/1155",
+            "12": "-2047422866/45045",
+            "2": "-176675514/7",
+            "4": "-5544286768/315",
+            "6": "575442542/35",
+            "8": "-18499824626/3465"
+          },
+          "degree": 12,
+          "weighted_interval": {
+            "common_denominator": "1000000000000000000",
+            "integer_lower": 181878087370942298188664,
+            "integer_upper": 181878087370942298188665
+          }
+        },
+        "fixture_c1__fixture_c2": {
+          "character_coefficients": {
+            "0": "17705936/35",
+            "10": "-146574293/3465",
+            "12": "56313809/15015",
+            "2": "16780159/21",
+            "4": "-16469317/21",
+            "6": "9028784/315",
+            "8": "475142176/3465"
+          },
+          "degree": 12,
+          "weighted_interval": {
+            "common_denominator": "1000000000000000000",
+            "integer_lower": 10665677333724366159741,
+            "integer_upper": 10665677333724366159742
+          }
+        },
+        "fixture_c2__fixture_c2": {
+          "character_coefficients": {
+            "0": "1445264696/105",
+            "10": "-69852452/3465",
+            "12": "15002560/9009",
+            "2": "-864197608/105",
+            "4": "935120476/315",
+            "6": "-219608404/315",
+            "8": "448157036/3465"
+          },
+          "degree": 12,
+          "weighted_interval": {
+            "common_denominator": "1000000000000000000",
+            "integer_lower": 10342920445846074587435,
+            "integer_upper": 10342920445846074587436
+          }
+        },
+        "fixture_s1__fixture_c1": {
+          "character_coefficients": {
+            "0": "224205298/35",
+            "10": "34533109/2310",
+            "12": "4288199/8190",
+            "2": "-97295829/70",
+            "4": "-938923939/630",
+            "6": "105988027/105",
+            "8": "-70748497/315"
+          },
+          "degree": 12,
+          "weighted_interval": {
+            "common_denominator": "1000000000000000000",
+            "integer_lower": 18502644245942022895026,
+            "integer_upper": 18502644245942022895027
+          }
+        },
+        "fixture_s1__fixture_c2": {
+          "character_coefficients": {
+            "0": "17840860/21",
+            "10": "986757/154",
+            "12": "-2458067/2002",
+            "2": "-27178699/42",
+            "4": "12221371/30",
+            "6": "-1152888/7",
+            "8": "1685668/99"
+          },
+          "degree": 12,
+          "weighted_interval": {
+            "common_denominator": "1000000000000000000",
+            "integer_lower": 820245033994333498829,
+            "integer_upper": 820245033994333498830
+          }
+        },
+        "fixture_s1__fixture_s1": {
+          "character_coefficients": {
+            "0": "23712082/21",
+            "10": "74372231/6930",
+            "12": "-26666191/18018",
+            "2": "-10399141/70",
+            "4": "-27643031/126",
+            "6": "26488673/315",
+            "8": "-96584287/3465"
+          },
+          "degree": 12,
+          "weighted_interval": {
+            "common_denominator": "1000000000000000000",
+            "integer_lower": 6070457514836081511499,
+            "integer_upper": 6070457514836081511500
+          }
+        },
+        "fixture_s2__fixture_c1": {
+          "character_coefficients": {
+            "0": "-42387986/21",
+            "10": "10326016/165",
+            "12": "-26838995/9009",
+            "2": "54819493/15",
+            "4": "-227664334/63",
+            "6": "192711131/105",
+            "8": "-1683953899/3465"
+          },
+          "degree": 12,
+          "weighted_interval": {
+            "common_denominator": "1000000000000000000",
+            "integer_lower": 9079820395222164483980,
+            "integer_upper": 9079820395222164483981
+          }
+        },
+        "fixture_s2__fixture_c2": {
+          "character_coefficients": {
+            "0": "-409891546/105",
+            "10": "-4474046/3465",
+            "12": "44207539/45045",
+            "2": "421785061/105",
+            "4": "-829815544/315",
+            "6": "271489121/315",
+            "8": "-387788939/3465"
+          },
+          "degree": 12,
+          "weighted_interval": {
+            "common_denominator": "1000000000000000000",
+            "integer_lower": 8414800137370951049693,
+            "integer_upper": 8414800137370951049694
+          }
+        },
+        "fixture_s2__fixture_s1": {
+          "character_coefficients": {
+            "0": "-9189437/105",
+            "10": "34643027/990",
+            "12": "-10217458/4095",
+            "2": "2544031/5",
+            "4": "-531757259/630",
+            "6": "369572479/630",
+            "8": "-127125283/630"
+          },
+          "degree": 12,
+          "weighted_interval": {
+            "common_denominator": "1000000000000000000",
+            "integer_lower": -1231057120679705092794,
+            "integer_upper": -1231057120679705092793
+          }
+        },
+        "fixture_s2__fixture_s2": {
+          "character_coefficients": {
+            "0": "1989154471/105",
+            "10": "-39268532/495",
+            "12": "397685923/90090",
+            "2": "-24136975/2",
+            "4": "1867428763/315",
+            "6": "-1431218519/630",
+            "8": "3979997333/6930"
+          },
+          "degree": 12,
+          "weighted_interval": {
+            "common_denominator": "1000000000000000000",
+            "integer_lower": 25226421709596312228598,
+            "integer_upper": 25226421709596312228599
+          }
+        },
+        "fixture_tau1__fixture_tau1": {
+          "character_coefficients": {
+            "0": "14689888/21",
+            "10": "13946083/2310",
+            "12": "-40098607/90090",
+            "2": "-74417671/210",
+            "4": "25078279/630",
+            "6": "268048/5",
+            "8": "-102239728/3465"
+          },
+          "degree": 12,
+          "weighted_interval": {
+            "common_denominator": "1000000000000000000",
+            "integer_lower": 578825011174894956200,
+            "integer_upper": 578825011174894956201
+          }
+        },
+        "fixture_tau1__fixture_tau2": {
+          "character_coefficients": {
+            "0": "-199939154/105",
+            "10": "1679369/1260",
+            "12": "-37705229/180180",
+            "2": "99081751/84",
+            "4": "-504761227/1260",
+            "6": "20922533/315",
+            "8": "-21688091/3465"
+          },
+          "degree": 12,
+          "weighted_interval": {
+            "common_denominator": "1000000000000000000",
+            "integer_lower": -270213036401621268797,
+            "integer_upper": -270213036401621268796
+          }
+        },
+        "fixture_tau2__fixture_tau2": {
+          "character_coefficients": {
+            "0": "1559888719/35",
+            "10": "-394925611/3465",
+            "12": "259819514/45045",
+            "2": "-1037657533/35",
+            "4": "865611380/63",
+            "6": "-200436407/45",
+            "8": "654508472/693"
+          },
+          "degree": 12,
+          "weighted_interval": {
+            "common_denominator": "1000000000000000000",
+            "integer_lower": 25974353096928108969698,
+            "integer_upper": 25974353096928108969699
+          }
+        }
+      }
+    }
+  ],
+  "input_commit": "0325a3c896573496f97788d120467392999c42d0",
+  "internal_assertions": 670,
+  "new_completion_credit": "0",
+  "physical_endpoint_values": 0,
+  "proof_sha256": "702a13de560eceaa21e0c7129f547d045eae36c9a024fec80e6e44c1ae2f70ec"
+}

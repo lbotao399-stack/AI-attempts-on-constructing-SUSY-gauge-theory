@@ -1,0 +1,38 @@
+{
+  "full_even_source_coefficients_checked": 2048,
+  "full_mass_source_coefficients_checked": 2048,
+  "group_count": 3,
+  "groups": {
+    "complete_degree_counts": 4,
+    "complete_inverse_gaussian": 4100,
+    "signed_thirteen_Haar_contractions": 17
+  },
+  "independent_regular_point_vacuum_Pfaffian": "-6561/4",
+  "independent_regular_point_vacuum_mass_derivative": "-6399/2",
+  "input_commit": "0325a3c896573496f97788d120467392999c42d0",
+  "internal_assertions": 4121,
+  "physical_endpoints_evaluated": 0,
+  "physical_inverse_used": false,
+  "review_verifier_sha256": "18b3039a2fa1b2e26e2d080cc62c68bbc7e7c960ef5adb837f2906936c346cf0",
+  "reviewed_hashes": {
+    "tensor/structured_haar.py": "5f99d95c46028e0ee128086d30d3ec6592a59b9483b825a21fc4fe4a9695b2ba",
+    "tensor/structured_haar_bilinears.md": "786c45c39cc94218418ee29abf7c453050b8ed8e20de7a118bda79fd508a307c",
+    "tensor/verify_structured_haar.py": "7d8b46490387cb9563c874c6928573618b45b352b566a52802d4116d664458db"
+  },
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root",
+  "thirteen_signed_Haar_values": {
+    "fixture_c1 fixture_c1": "9294442364/105",
+    "fixture_c1 fixture_c2": "17705936/35",
+    "fixture_c2 fixture_c2": "1445264696/105",
+    "fixture_s1 fixture_c1": "224205298/35",
+    "fixture_s1 fixture_c2": "17840860/21",
+    "fixture_s1 fixture_s1": "23712082/21",
+    "fixture_s2 fixture_c1": "-42387986/21",
+    "fixture_s2 fixture_c2": "-409891546/105",
+    "fixture_s2 fixture_s1": "-9189437/105",
+    "fixture_s2 fixture_s2": "1989154471/105",
+    "fixture_tau1 fixture_tau1": "14689888/21",
+    "fixture_tau1 fixture_tau2": "-199939154/105",
+    "fixture_tau2 fixture_tau2": "1559888719/35"
+  }
+}

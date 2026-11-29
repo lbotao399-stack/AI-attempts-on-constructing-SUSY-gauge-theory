@@ -5341,3 +5341,78 @@ or admissible family with `N abs(P/hat delta)->0` was obtained. The
 unfinished original acceptance clauses remain open. New completion
 credit is zero; reviewed score remains 40.44. No ledger, rubric, prior
 packet or direct Ward branch is changed.
+
+## 2026-11-29 — structured complete Haar bilinears on the independent BV line
+
+Human operator: Li Botao. Actual AI system: ChatGPT, GPT-6 Astra Pro,
+`/root`, with separately attributed component authors and internal AI
+reviewers. Existing Issue 149 task `cliff40-15`; original theta-zero
+Wilson–Majorana B08.3. Input PR 228,
+`0325a3c896573496f97788d120467392999c42d0`, tree
+`7316761eaf74b0723634029ecf7c207e1050cf95`.
+Independent branch `work/149-bv-structured-haar-20261129`, explicitly
+stacked on `work/149-bv-exact-center-20261129`.
+
+**Reviewed score remains `1011/25 = 40.44`. Target 40.45 is not established.
+New completion credit is zero; the ledger and rubric are unchanged.**
+
+The [new packet](n1/research/cliff40_20261126/15/b08_bv_structured_haar_20261129/README.md)
+contracts complete signed source factors before an absolute bound.
+The full fixed-field Berezin conjugation proves all six original source
+polynomials real. Original clover center charges and separated supports
+then prove, for every admissible mass and period,
+`< (hat s_i+hat tau_i) hat tau_j >_Haar=0` and
+`< (hat s_i+hat tau_i) hat c_j >_Haar=0`. Pairing exchanged histories
+therefore closes with the original thirteen bilinears: the paired
+off-diagonal is exactly zero, and its numerator squared norm is at most
+half the previous one. The zero is an exact signed cancellation, not
+an entry removed by positivity. The Wilson-weighted mixed center is not
+claimed to vanish.
+
+The normalized SU(2) character coefficients of the original plaquette
+weight are positive and sum to one. At the actual `beta_N=4 log N`,
+`J=ceil(64 log N)-2` gives one-plaquette coefficient tail `<N^-128`
+and complete two-history scalar weight error `<N^-123`. The complete
+signed paired Gram still divides by `(Z_N c_2)^4`. Its same `c2,c2`
+Haar entry gives an actual-current stopping test from the calculated
+current center; the old universal current lower bound is not substituted.
+The finite character force boundary and every original source, Pfaffian,
+cubic and normalization contact remain explicit.
+
+An exact independent-link staple integration eliminates `N^4/3`
+original temporal links in one batch, including odd multiples of three.
+Its entire Bessel formula covers zero staples and all polynomial source
+jets. The remaining variables acquire coupled entire factors; no global
+polynomial-degree or complexity shortcut is claimed.
+
+The executed twelve-coordinate fine fixture integrates one Haar link
+with two fixed noncommuting links. It keeps all 2048 even-source
+coefficients, all 2048 mass coefficients and the full 66-by66 two-source
+Haar tensor. Its auxiliary thirteen scalar pairings retain both signs,
+including `2995163663/420-3031921411/420=-9189437/105`.
+Shared versus separate scalar product counts are 53558 versus 228064 for
+the open tensor and 7082 versus 12807 for thirteen scalar pairings.
+These exclude polynomial formation and bit complexity and are not a
+speedup over direct Ward. The same full fixture is integrated at
+`beta=4 log36` using 91 signed bilinear character coefficients and seven
+Bessel values. Its own current margin is certified; its mass ratio is
+strictly between 3 and 4. Assigned auxiliary boundary holonomies are not
+the original separated thermal lattice and earn no endpoint credit.
+
+Seventeen primary exact method groups and separate provenance checks
+are declared. Four separately attributed analytic reviews cover the
+proofs, with a distinct acceptance audit. These are internal AI reviews,
+not human refereeing or formal verification. The scoped CI checks the
+published head and exact source-copy bindings; its resulting run evidence
+is recorded in the new PR.
+
+Remaining: actual original same-mass signed centers and paired diagonal
+size relative to the complete current; a determinant margin on possible
+numerator zeros or an admissible sequence with nonzero determinant and
+`N|P/hat delta| ->0`. No physical first-period center or tuned family was
+obtained. Both independent histories, singular-chart Pfaffian polynomial,
+all contacts and the original thermal cut remain. Direct Ward PR 227
+`9696f48a5e17299b1bb838ff9c895072f864f1db`, its branch and proof packet,
+all earlier BV packets and PR 166 work remain independent and unchanged.
+
+Signed: ChatGPT, GPT-6 Astra Pro, `/root`.

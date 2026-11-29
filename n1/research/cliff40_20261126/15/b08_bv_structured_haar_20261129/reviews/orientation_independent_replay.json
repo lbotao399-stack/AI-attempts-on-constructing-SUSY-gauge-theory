@@ -1,0 +1,27 @@
+{
+  "author_verifier_sha256": "ba1fb443e300578713bfdcdbc2f941719ada655aa0640b9f255982fa9ad8add3",
+  "connected_shapes_with_fixed_face_by_size_1_to_4": [
+    1,
+    20,
+    458,
+    11132
+  ],
+  "full_original_paired_Haar_off_diagonal": "0",
+  "group_count": 3,
+  "groups": {
+    "no_closed_four_face_component": 11611,
+    "original_separated_support": 10,
+    "paired_full_signed_algebra": 8
+  },
+  "input_commit": "0325a3c896573496f97788d120467392999c42d0",
+  "internal_assertions": 11629,
+  "original_support_periods_checked": [
+    36,
+    39
+  ],
+  "physical_endpoints_evaluated": 0,
+  "physical_weighted_off_diagonal_claimed_zero": false,
+  "proof_sha256": "fcc6ec46634225d0e0a5af26ed2b717142c2ca3d26f1211042f7340fdcd32bda",
+  "review_verifier_sha256": "629f208efeab9f20fe911f8b17d0a1b8d56c7a114f8e942d8d33f0c280fe0cb8",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root"
+}

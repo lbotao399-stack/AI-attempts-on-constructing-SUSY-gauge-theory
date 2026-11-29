@@ -1,0 +1,456 @@
+{
+  "actual_physical_current_normalized_error_certified": false,
+  "admissible_tuned_family_constructed": false,
+  "all_original_thirteen_Haar_values_evaluated": false,
+  "all_period_paired_Haar_off_diagonal": "0",
+  "all_period_paired_numerator_squared_norm_bound": "at most one half of the unpaired numerator squared norm",
+  "author_of_scientific_modules": false,
+  "auxiliary_fixture": {
+    "all_even_source_coefficients": 2048,
+    "assigned_boundary_not_original_lattice": true,
+    "counted_as_physical_endpoint_evidence": false,
+    "coupling": "4 log 36",
+    "first_mass_coefficients": 2048,
+    "full_fine_coordinates": 12,
+    "mass": "0",
+    "ratio_strict_bounds": [
+      "3",
+      "4"
+    ],
+    "weighted_bilinears": 13,
+    "weighted_complete_integrals": 19
+  },
+  "bounded_results": [
+    "Pointwise reality of all six complete original unweighted Berezin readouts",
+    "Full-lattice separated-source center contractions close the paired Gram using the original thirteen bilinears",
+    "Exact zero paired Haar off-diagonal and numerator squared norm at most one half of the unpaired norm",
+    "Structured local complete-polynomial Haar contractions before absolute bounds, including singular retained charts",
+    "Actual-trajectory character scalar tail below N^-123 and stopping test using the same complete current",
+    "Complete two-term finite character force boundary and retained source, cubic, mass and normalization contacts",
+    "Exact simultaneous staple integration of N^4/3 original links for every stated period",
+    "Complete twelve-coordinate one-link source tensor and character-weighted auxiliary method calculation"
+  ],
+  "direct_Ward_lane_modified": false,
+  "distinct_analytic_reviews": [
+    {
+      "author": "/root/tensor_bilinears_39",
+      "proof": "tensor/structured_haar_bilinears.md",
+      "proof_sha256": "786c45c39cc94218418ee29abf7c453050b8ed8e20de7a118bda79fd508a307c",
+      "replay": "reviews/tensor_independent_replay.json",
+      "replay_sha256": "8d1ede0278d8bac221149fc15e0b768d57eb075fa15e9590e38c803c4d3cb721",
+      "review": "reviews/review_tensor.md",
+      "review_sha256": "0d939f3201ec42275f741a42d94a5f9b94bb1c9233d71522bb5f1e8dfb69370f",
+      "reviewer": "/root"
+    },
+    {
+      "author": "/root/signed_centers_39",
+      "proof": "orientation/pointwise_reality_and_history_pairing.md",
+      "proof_sha256": "fcc6ec46634225d0e0a5af26ed2b717142c2ca3d26f1211042f7340fdcd32bda",
+      "replay": "reviews/orientation_independent_replay.json",
+      "replay_sha256": "1b072a3bb8ae46e9b46d987abb54955480800985d507469519f1d80d7a18744f",
+      "review": "reviews/review_orientation.md",
+      "review_sha256": "b0cccdd4af935986b4c812a05984a682e2e1096ee6a28fb165d5b79bd4c1d253",
+      "reviewer": "/root"
+    },
+    {
+      "author": "/root/character_tail_39",
+      "proof": "character/structured_character_tail.md",
+      "proof_sha256": "702a13de560eceaa21e0c7129f547d045eae36c9a024fec80e6e44c1ae2f70ec",
+      "replay": "orientation/character_independent_review_receipt.json",
+      "replay_sha256": "00e1cd36e6d59c5a8f19a8bdf6d125409090f8da0ccf0d013b73ed1e8e0cfda6",
+      "review": "orientation/review_structured_character_tail.md",
+      "review_sha256": "cae1b279ff375e9e0adc1c696cdb5fce748b1f828a20c3fced2ae3608cdcf242",
+      "reviewer": "/root/signed_centers_39"
+    },
+    {
+      "author": "/root",
+      "proof": "staple/exact_independent_link_integration.md",
+      "proof_sha256": "b1405995dcad5cfcc1c10ad1433c19d6a9883dfb5c8b346ed57126727ca2aaa6",
+      "replay": "character/exact_staple_independent_review.json",
+      "replay_sha256": "9d706ffd30e337308e82046c7c384d79639718e3d333a4de04ab6dd1315ccdcd",
+      "review": "character/review_exact_staple.md",
+      "review_sha256": "7b141abf8898d09bf45dc8f2cceee81e2b0889605f835f19d33c44a05417ba47",
+      "reviewer": "/root/character_tail_39"
+    }
+  ],
+  "execution_issue_found_and_resolved": {
+    "final_exact_isolated_replay_passed": true,
+    "final_verifier_sha256": "7d8b46490387cb9563c874c6928573618b45b352b566a52802d4116d664458db",
+    "issue": "Isolated Python could not import the tensor verifier sibling module",
+    "resolution": "Explicit resolved sibling-directory import path; original core, source payloads and scientific receipt unchanged"
+  },
+  "full_Pfaffian_and_source_contacts_retained": true,
+  "global_QME_or_unique_simple_root_added_to_acceptance": false,
+  "global_finite_QME_closure_claimed": false,
+  "human_operator": "Li Botao",
+  "imported_copy_count": 16,
+  "independent_histories_when_squared": 4,
+  "independent_original_histories": 2,
+  "input_commit": "0325a3c896573496f97788d120467392999c42d0",
+  "input_pull_request": 228,
+  "input_tree": "7316761eaf74b0723634029ecf7c207e1050cf95",
+  "leaves": [
+    {
+      "decision": "previously complete; unchanged",
+      "leaf": "B08.3.1",
+      "weight": "1/100"
+    },
+    {
+      "decision": "previously complete; unchanged",
+      "leaf": "B08.3.2",
+      "weight": "1/100"
+    },
+    {
+      "decision": "open: no actual negative endpoint or complete alternate admissible existence proof",
+      "leaf": "B08.3.3",
+      "weight": "4/100"
+    },
+    {
+      "decision": "open: no actual positive endpoint or complete alternate admissible existence proof",
+      "leaf": "B08.3.4",
+      "weight": "4/100"
+    },
+    {
+      "decision": "open: no common admissible family or sufficient original controlled residual",
+      "leaf": "B08.3.5",
+      "weight": "8/100"
+    },
+    {
+      "decision": "previously complete; no duplicate award",
+      "leaf": "B08.3.6",
+      "weight": "2/100"
+    }
+  ],
+  "ledger_modified": false,
+  "new_completion_credit": "0",
+  "original_N36_physical_integral_evaluated": false,
+  "original_N_scaled_residual_limit_proved": false,
+  "original_criteria_unchanged": true,
+  "original_mass_prescription_git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+  "original_normalization": "(Z_N c_2)^2 for both hatted quadratic quantities; (Z_N c_2)^4 in the joint error Gram",
+  "original_physical_signed_centers_evaluated": 0,
+  "original_rubric_git_blob": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+  "original_separated_cut_retained": true,
+  "physical_response_determinant_margin_at_tuned_mass": false,
+  "physical_signed_endpoint_bracket": false,
+  "prescribed_coupling": "beta_N=4 log N; g_N^2=1/log N",
+  "primary_internal_assertions_replayed": 29219,
+  "primary_replay_record": "acceptance/acceptance_replay_receipt.json",
+  "publication_preservation_and_CI": "Pending a separate audit of the actual published commit; not preclaimed here",
+  "requested_target": "809/20",
+  "requested_target_decimal": "40.45",
+  "retained_kernel_polynomial_continuation": true,
+  "review_replays_or_provenance_counted_as_new_scientific_groups": false,
+  "review_type": "Distinct internal AI acceptance audit; not human refereeing or formal verification",
+  "reviewed_files": [
+    {
+      "bytes": 12115,
+      "path": "README.md",
+      "sha256": "3889cb6c99a8a4c21b7b762bb9e60dbfd48a29690b43075110fe783a2356576e"
+    },
+    {
+      "bytes": 3075,
+      "path": "WORK_PACKET.md",
+      "sha256": "59ec676159da5078194e33904efd8edfdfe09c39d92c0bba4a431f1b6d42931a"
+    },
+    {
+      "bytes": 1919,
+      "path": "acceptance/acceptance_replay_receipt.json",
+      "sha256": "2d4b1882c2cf7b2c8c0e988ef51fd9debd667d9ffc8ad6b1ddea0fdb7840bd6f"
+    },
+    {
+      "bytes": 14536,
+      "path": "acceptance/acceptance_review.md",
+      "sha256": "af8c5d076750298d050dd833fee391cf69a7a707aabc270fb7fbeddb51c3f961"
+    },
+    {
+      "bytes": 396,
+      "path": "acceptance/input_commit_independent_read.json",
+      "sha256": "a76f271530f8bb6ca3de160b2afc4498fe723df35f24428c3a7d9ec4ca6d2dab"
+    },
+    {
+      "bytes": 15408,
+      "path": "acceptance/inputs/B08_refinement_1_5.md",
+      "sha256": "38143a323e75d2f868cf3577ba5c2b6122204baf823ff10b6aee791e19d967b0"
+    },
+    {
+      "bytes": 15030,
+      "path": "acceptance/inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "bytes": 2893,
+      "path": "acceptance/replay_acceptance_checks.py",
+      "sha256": "685877c55083d5fa5053e1cb4dbe0fb4038f7783ae0845f7423b8087f1e722bf"
+    },
+    {
+      "bytes": 1001,
+      "path": "acceptance/source_provenance.json",
+      "sha256": "53aa9b1b4a0b6eafa095831663bfb7442cc78f78b7e737e7722ce4017606bc04"
+    },
+    {
+      "bytes": 2662,
+      "path": "acceptance/verify_acceptance_decision.py",
+      "sha256": "8d4b7b4d727553e535c9d8bfbda3b53298240d2d1ba027ca5d19d95ff33c310d"
+    },
+    {
+      "bytes": 947,
+      "path": "character/exact_staple_independent_review.json",
+      "sha256": "9d706ffd30e337308e82046c7c384d79639718e3d333a4de04ab6dd1315ccdcd"
+    },
+    {
+      "bytes": 16472,
+      "path": "character/inputs/exact_center_sign_and_local_haar.md",
+      "sha256": "127de3ed185c6d98111dceade37189b7272f9c92cc1f7bdbe2e8819774ae382b"
+    },
+    {
+      "bytes": 19287,
+      "path": "character/inputs/remaining_gauge_cubature.md",
+      "sha256": "d2b4c7879b9bd0832cf6ad4d165e51d57e5a597959319bb5709f4f678d65b494"
+    },
+    {
+      "bytes": 6036,
+      "path": "character/replay_exact_staple_independent.py",
+      "sha256": "e99c1f6e5dcf75abf9943ed88e0c44b7a7a54a914be51e3188d1fc62b551294c"
+    },
+    {
+      "bytes": 4627,
+      "path": "character/review_exact_staple.md",
+      "sha256": "7b141abf8898d09bf45dc8f2cceee81e2b0889605f835f19d33c44a05417ba47"
+    },
+    {
+      "bytes": 1486,
+      "path": "character/source_provenance.json",
+      "sha256": "a92dbe246ef765ee931ecb284ef01f9a0bdfd8e881da4f696ec3c03edc36e330"
+    },
+    {
+      "bytes": 12842,
+      "path": "character/structured_character_certificate.json",
+      "sha256": "24db3425b6ab8cdc6d50853d02f3f01811b408b45eedc057bdc40354fcc7297b"
+    },
+    {
+      "bytes": 18367,
+      "path": "character/structured_character_tail.md",
+      "sha256": "702a13de560eceaa21e0c7129f547d045eae36c9a024fec80e6e44c1ae2f70ec"
+    },
+    {
+      "bytes": 2174,
+      "path": "character/verification_scope.md",
+      "sha256": "d87ffb6ceb67393f2a895177db601fb0e29952a3cea6a3aba52a02cba1e86b87"
+    },
+    {
+      "bytes": 15797,
+      "path": "character/verify_structured_character.py",
+      "sha256": "3b9805f37a95631f553c0410c431aa78e2b4ae405cf5c19c69816d6b45af68a5"
+    },
+    {
+      "bytes": 6216,
+      "path": "input_provenance.json",
+      "sha256": "90ffc5a5f24cb91b051ab39910d5b54b126f52ec239da6e2ede5e9361089c2b6"
+    },
+    {
+      "bytes": 1086,
+      "path": "orientation/character_independent_review_receipt.json",
+      "sha256": "00e1cd36e6d59c5a8f19a8bdf6d125409090f8da0ccf0d013b73ed1e8e0cfda6"
+    },
+    {
+      "bytes": 17273,
+      "path": "orientation/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 16472,
+      "path": "orientation/inputs/exact_center_sign_and_local_haar.md",
+      "sha256": "127de3ed185c6d98111dceade37189b7272f9c92cc1f7bdbe2e8819774ae382b"
+    },
+    {
+      "bytes": 15030,
+      "path": "orientation/inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "bytes": 13784,
+      "path": "orientation/inputs/original_ward_common_zero_geometry.md",
+      "sha256": "acd66485703e2d4f2982a25d0f12f99d20a39f3c8066bb224a266f18043739ef"
+    },
+    {
+      "bytes": 19287,
+      "path": "orientation/inputs/remaining_gauge_cubature.md",
+      "sha256": "d2b4c7879b9bd0832cf6ad4d165e51d57e5a597959319bb5709f4f678d65b494"
+    },
+    {
+      "bytes": 26993,
+      "path": "orientation/inputs/shared_signed_current_error.md",
+      "sha256": "8ee2537083966fe846c238dcba2467ce82e14a901adf78d26c6d3787b9b1f864"
+    },
+    {
+      "bytes": 14691,
+      "path": "orientation/pointwise_reality_and_history_pairing.md",
+      "sha256": "fcc6ec46634225d0e0a5af26ed2b717142c2ca3d26f1211042f7340fdcd32bda"
+    },
+    {
+      "bytes": 2564,
+      "path": "orientation/pointwise_reality_and_history_pairing_certificate.json",
+      "sha256": "5f987911e14cf63689676fffd9667b15100bd0c332ec3f4fbf0adcdc1cc3e894"
+    },
+    {
+      "bytes": 8695,
+      "path": "orientation/review_character_independent.py",
+      "sha256": "5c25f51ef1a548d59d7fd29cef032328420bf28bf2a685789f3dccc305ee0684"
+    },
+    {
+      "bytes": 6066,
+      "path": "orientation/review_structured_character_tail.md",
+      "sha256": "cae1b279ff375e9e0adc1c696cdb5fce748b1f828a20c3fced2ae3608cdcf242"
+    },
+    {
+      "bytes": 2335,
+      "path": "orientation/source_provenance.json",
+      "sha256": "1e988a2deb09d94c72fb0a7237a74fbe07714e0d959bc2ad55f5518a04a145ed"
+    },
+    {
+      "bytes": 2049,
+      "path": "orientation/verification_scope.md",
+      "sha256": "f0a94578c341b9907bcbf0fff06d9d01b0d5fc7e8f937a5748b2533ff98e29ac"
+    },
+    {
+      "bytes": 13475,
+      "path": "orientation/verify_pointwise_reality_and_history_pairing.py",
+      "sha256": "ba1fb443e300578713bfdcdbc2f941719ada655aa0640b9f255982fa9ad8add3"
+    },
+    {
+      "bytes": 877,
+      "path": "reviews/orientation_independent_replay.json",
+      "sha256": "1b072a3bb8ae46e9b46d987abb54955480800985d507469519f1d80d7a18744f"
+    },
+    {
+      "bytes": 4593,
+      "path": "reviews/review_orientation.md",
+      "sha256": "b0cccdd4af935986b4c812a05984a682e2e1096ee6a28fb165d5b79bd4c1d253"
+    },
+    {
+      "bytes": 5638,
+      "path": "reviews/review_tensor.md",
+      "sha256": "0d939f3201ec42275f741a42d94a5f9b94bb1c9233d71522bb5f1e8dfb69370f"
+    },
+    {
+      "bytes": 1678,
+      "path": "reviews/tensor_independent_replay.json",
+      "sha256": "8d1ede0278d8bac221149fc15e0b768d57eb075fa15e9590e38c803c4d3cb721"
+    },
+    {
+      "bytes": 7160,
+      "path": "reviews/verify_orientation_independent.py",
+      "sha256": "629f208efeab9f20fe911f8b17d0a1b8d56c7a114f8e942d8d33f0c280fe0cb8"
+    },
+    {
+      "bytes": 6592,
+      "path": "reviews/verify_tensor_independent.py",
+      "sha256": "18b3039a2fa1b2e26e2d080cc62c68bbc7e7c960ef5adb837f2906936c346cf0"
+    },
+    {
+      "bytes": 12833,
+      "path": "staple/exact_independent_link_integration.md",
+      "sha256": "b1405995dcad5cfcc1c10ad1433c19d6a9883dfb5c8b346ed57126727ca2aaa6"
+    },
+    {
+      "bytes": 1053,
+      "path": "staple/exact_staple_certificate.json",
+      "sha256": "669adf8226544f109b32c738b75d60cc885cbdd0c5488bb0fb0f074863586fac"
+    },
+    {
+      "bytes": 17703,
+      "path": "staple/inputs/exact_fine_pfaffian_elimination.md",
+      "sha256": "5721ef97a343d784ca38d410c33c50365b79f77a53d178b1797317e47be27c95"
+    },
+    {
+      "bytes": 19287,
+      "path": "staple/inputs/remaining_gauge_cubature.md",
+      "sha256": "d2b4c7879b9bd0832cf6ad4d165e51d57e5a597959319bb5709f4f678d65b494"
+    },
+    {
+      "bytes": 886,
+      "path": "staple/source_provenance.json",
+      "sha256": "4c9d728b839ba67a04cf80c4e62f7559cb80f2d029538a7d70f0449b7d501f55"
+    },
+    {
+      "bytes": 8319,
+      "path": "staple/verify_exact_staple.py",
+      "sha256": "9e25690fb18b683b872fec8048136a91718b0082a4d18658f764da0e2c0ade44"
+    },
+    {
+      "bytes": 1631104,
+      "path": "tensor/complete_source_polynomials.json",
+      "sha256": "c92cd73e344bd5971687ed70fac9da9b3a0d760d09022f0dda0ac127dc6b5a77"
+    },
+    {
+      "bytes": 129814,
+      "path": "tensor/complete_two_source_haar_tensor.json",
+      "sha256": "0c22d918e347fe34ba699f46129e387b435b917ad88cb6de49e02f59a342fcbf"
+    },
+    {
+      "bytes": 17273,
+      "path": "tensor/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 17703,
+      "path": "tensor/inputs/exact_fine_pfaffian_elimination.md",
+      "sha256": "5721ef97a343d784ca38d410c33c50365b79f77a53d178b1797317e47be27c95"
+    },
+    {
+      "bytes": 19287,
+      "path": "tensor/inputs/remaining_gauge_cubature.md",
+      "sha256": "d2b4c7879b9bd0832cf6ad4d165e51d57e5a597959319bb5709f4f678d65b494"
+    },
+    {
+      "bytes": 32304,
+      "path": "tensor/inputs/verify_exact_fine_elimination.py",
+      "sha256": "f0917146195947b640071ae8d29f5bdd56128e0d780a4cebeba90b591af3e5a0"
+    },
+    {
+      "bytes": 1863,
+      "path": "tensor/source_manifest.json",
+      "sha256": "a51789db573c311a1b56536200b934f96d45efd6ca6b351868587a374776a844"
+    },
+    {
+      "bytes": 11697,
+      "path": "tensor/structured_haar.py",
+      "sha256": "5f99d95c46028e0ee128086d30d3ec6592a59b9483b825a21fc4fe4a9695b2ba"
+    },
+    {
+      "bytes": 15102,
+      "path": "tensor/structured_haar_bilinears.md",
+      "sha256": "786c45c39cc94218418ee29abf7c453050b8ed8e20de7a118bda79fd508a307c"
+    },
+    {
+      "bytes": 6741,
+      "path": "tensor/structured_haar_certificate.json",
+      "sha256": "b0891f323fbfd751cc788bbbf4bb6eec7ca82ec4636199727540b64c0b4ff625"
+    },
+    {
+      "bytes": 4866,
+      "path": "tensor/verification_scope.md",
+      "sha256": "1b1115fa2419176ef5bc121936a72806db987d8494ac2b099dc6bdccb85be375"
+    },
+    {
+      "bytes": 22839,
+      "path": "tensor/verify_structured_haar.py",
+      "sha256": "7d8b46490387cb9563c874c6928573618b45b352b566a52802d4116d664458db"
+    },
+    {
+      "bytes": 5105,
+      "path": "verify_packet.py",
+      "sha256": "2af9fabd4008fdeb4626fd4f30e1e52810c3fda3d1305d776b273c740a30958d"
+    }
+  ],
+  "reviewed_score": "1011/25",
+  "reviewed_score_decimal": "40.44",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/acceptance_39",
+  "schema": "b08-structured-haar-independent-acceptance-v1",
+  "scientific_method_groups": 17,
+  "scope_decision": "pass_bounded_mathematical_and_finite_method_results_only",
+  "target_reached": false,
+  "total_BV_speedup_over_direct_Ward_proved": false,
+  "unique_imported_Git_blobs": 9
+}

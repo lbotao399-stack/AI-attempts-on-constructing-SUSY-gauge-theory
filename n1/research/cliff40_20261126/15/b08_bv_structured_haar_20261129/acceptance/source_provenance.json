@@ -1,0 +1,23 @@
+{
+  "reviewer": "/root/acceptance_39",
+  "input_commit": "0325a3c896573496f97788d120467392999c42d0",
+  "input_tree": "7316761eaf74b0723634029ecf7c207e1050cf95",
+  "sources": [
+    {
+      "local_path": "inputs/B08_refinement_1_5.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_exact_center_20261129/acceptance/inputs/B08_refinement_1_5.md",
+      "git_blob": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+      "sha256": "38143a323e75d2f868cf3577ba5c2b6122204baf823ff10b6aee791e19d967b0",
+      "bytes": 15408,
+      "independently_fetched_from_github": true
+    },
+    {
+      "local_path": "inputs/original_condition.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_exact_center_20261129/acceptance/inputs/original_condition.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "bytes": 15030,
+      "independently_fetched_from_github": true
+    }
+  ]
+}

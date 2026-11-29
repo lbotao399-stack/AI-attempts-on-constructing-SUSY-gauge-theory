@@ -1,0 +1,46 @@
+{
+  "actual_tuned_family_obtained": false,
+  "audit_verifier_sha256": "685877c55083d5fa5053e1cb4dbe0fb4038f7783ae0845f7423b8087f1e722bf",
+  "input_commit": "0325a3c896573496f97788d120467392999c42d0",
+  "input_tree": "7316761eaf74b0723634029ecf7c207e1050cf95",
+  "internal_assertions_replayed": 29219,
+  "new_completion_credit": "0",
+  "original_physical_centers_evaluated": 0,
+  "primary_groups_replayed": 17,
+  "results": [
+    {
+      "groups_replayed": 5,
+      "internal_assertions_replayed": 19438,
+      "returncode": 0,
+      "script": "tensor/verify_structured_haar.py",
+      "script_sha256": "7d8b46490387cb9563c874c6928573618b45b352b566a52802d4116d664458db",
+      "stdout_sha256": "70f13313b29d251d190bf7af36320db7aed7a009d1646da164d79ad4b51c170f"
+    },
+    {
+      "groups_replayed": 4,
+      "internal_assertions_replayed": 670,
+      "returncode": 0,
+      "script": "character/verify_structured_character.py",
+      "script_sha256": "3b9805f37a95631f553c0410c431aa78e2b4ae405cf5c19c69816d6b45af68a5",
+      "stdout_sha256": "f93ce00ec83df6971c34693e23afe242e83d1135f1fe7f65fcb0c7be457f8843"
+    },
+    {
+      "groups_replayed": 4,
+      "internal_assertions_replayed": 218,
+      "returncode": 0,
+      "script": "orientation/verify_pointwise_reality_and_history_pairing.py",
+      "script_sha256": "ba1fb443e300578713bfdcdbc2f941719ada655aa0640b9f255982fa9ad8add3",
+      "stdout_sha256": "f84a2335f6405f596d3940155066578d2dbc7d125d4860f34e7d2072a8916179"
+    },
+    {
+      "groups_replayed": 4,
+      "internal_assertions_replayed": 8893,
+      "returncode": 0,
+      "script": "staple/verify_exact_staple.py",
+      "script_sha256": "9e25690fb18b683b872fec8048136a91718b0082a4d18658f764da0e2c0ade44",
+      "stdout_sha256": "bccf17fdb3288635f2c3a9a6e2d0130ae6ee2339d3b177645c04b72238b865ef"
+    }
+  ],
+  "reviewed_score": "1011/25",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/acceptance_39"
+}
