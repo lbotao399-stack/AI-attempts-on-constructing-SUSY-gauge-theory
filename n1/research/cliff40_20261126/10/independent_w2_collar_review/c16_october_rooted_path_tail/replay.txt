@@ -1,0 +1,1 @@
+8400 48 64 741 exact dyadic, simple detour, repeated-loop, small-margin checks
