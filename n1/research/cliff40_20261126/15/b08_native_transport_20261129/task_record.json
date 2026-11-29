@@ -1,0 +1,47 @@
+{
+  "task": "cliff40-15",
+  "issue": 149,
+  "route": "wilson_majorana",
+  "milestone": "B08.3",
+  "human_operator": "Li Botao",
+  "actual_ai_system": "GPT-6 Astra Pro",
+  "scientific_input_commit": "3d430b5561cab427eca7bbcd63b22c6b84837241",
+  "scientific_input_tree": "acd59d515a3094dd208c9153ff016c16d85e080f",
+  "parent_pr": 210,
+  "parent_branch": "work/149-connected-ward-20261129",
+  "intended_branch": "work/149-native-transport-20261129",
+  "output_directory": "n1/research/cliff40_20261126/15/b08_native_transport_20261129",
+  "observed_main": "fbff43738c1be9307ca4ab90b6ad1d73aeedc163",
+  "protected_parallel_pr": 206,
+  "protected_parallel_head": "926790a20b0a4c34694dc5d56a027a00891b66a7",
+  "protected_parent_pr166": "2ba2f6970e4f4ab87f25911f5f1dcb94287b9151",
+  "input_score": "1011/25",
+  "requested_target": "1012/25",
+  "target_gap": "1/25",
+  "date": "2026-11-29",
+  "timezone": "America/New_York",
+  "first_missing_estimate": "Transport or match the entire native two-step-minus-adjacent curvature kernel with intervening full fermion density inside the original signed thermal-cut pairing, relative to actual complete integrated separated current at beta_N=4 log N.",
+  "research_lanes": {
+    "kernel": "Full-source conditional bond integration and finite polynomial reduction",
+    "ward": "Globally regular exact first-derivative source Ward reduction",
+    "physical": "Lift native kernel to original full signed gauge/Berezin current pairing",
+    "reviews": "Fresh nonauthor original-rubric analytic and scope review"
+  },
+  "constraints": [
+    "Both original bond orientations, source orders, arcs and electric/magnetic interference retained",
+    "No positive-probability inequality for current-inserted signed functional",
+    "No coupling-average-to-pointwise inference",
+    "No identification with Haar -6 without exact matching",
+    "No ledger or criteria edits; no overwrite of previous or mass-response packets"
+  ],
+  "status": "Exact native-kernel reductions completed and separately reviewed; original signed relative estimate remains open; no scored leaf requested.",
+  "score_increment": "0",
+  "scored_leaf": null,
+  "exact_check_groups": 12,
+  "proved_results": [
+    "Exact globally regular first-density-derivative reduction of both original native curvature summands",
+    "Exact joint original signed gauge/fermion force matching with connected vacuum subtraction and unchanged current denominator",
+    "Exact complete-source selected-bond integration using differential order at most 13, with all four spatial staples"
+  ],
+  "remaining_estimate": "Small direct signed bound for the entire reduced native term at beta_N=4 log N relative to N^3 Z_N c_2(t), retaining both original arcs, source orders and electric/magnetic interference."
+}

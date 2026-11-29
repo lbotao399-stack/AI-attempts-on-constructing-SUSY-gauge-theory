@@ -1,0 +1,127 @@
+{
+  "input_commit": "3d430b5561cab427eca7bbcd63b22c6b84837241",
+  "input_tree": "acd59d515a3094dd208c9153ff016c16d85e080f",
+  "protected_parallel_pr": 206,
+  "imports_pr206_mass_response": false,
+  "source_records": [
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_ordered_current_20261129/physical/inputs/current_and_ward.md",
+      "input_commit": "3d430b5561cab427eca7bbcd63b22c6b84837241",
+      "bytes": 17273,
+      "git_blob_sha": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "role": "scientific input"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_ordered_current_20261129/physical/inputs/original_condition.md",
+      "input_commit": "3d430b5561cab427eca7bbcd63b22c6b84837241",
+      "bytes": 15030,
+      "git_blob_sha": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "role": "scientific input"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_ordered_current_20261129/physical/inputs/physical_current_discrete_wronskian.md",
+      "input_commit": "3d430b5561cab427eca7bbcd63b22c6b84837241",
+      "bytes": 17900,
+      "git_blob_sha": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+      "role": "scientific input"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/normalization/actual_current_logarithmic_normalization.md",
+      "input_commit": "3d430b5561cab427eca7bbcd63b22c6b84837241",
+      "bytes": 22260,
+      "git_blob_sha": "6ddfebdf8bf9503cf610cc08bca8af00546bdbca",
+      "role": "scientific input"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/exact_kinetic_placement.md",
+      "input_commit": "3d430b5561cab427eca7bbcd63b22c6b84837241",
+      "bytes": 13002,
+      "git_blob_sha": "e28de0d620e754a6f6b657abe6eea04a14abf6ca",
+      "role": "scientific input"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_ordered_current_20261129/source/complete_ordered_remainder_bounds.md",
+      "input_commit": "3d430b5561cab427eca7bbcd63b22c6b84837241",
+      "bytes": 16799,
+      "git_blob_sha": "be63bd3cc749541b5d29a4d3d38b32f8adb5a915",
+      "role": "scientific input"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_ordered_current_20261129/thermal/inputs/source_transfer_theorem.md",
+      "input_commit": "3d430b5561cab427eca7bbcd63b22c6b84837241",
+      "bytes": 23939,
+      "git_blob_sha": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "role": "scientific input"
+    },
+    {
+      "repository_path": "n1/research/intrinsic_covariance_20261125/local_mass_sources.md",
+      "input_commit": "3d430b5561cab427eca7bbcd63b22c6b84837241",
+      "bytes": 19112,
+      "git_blob_sha": "e6b20fe67c6b3eb77cd533cd5a42bbae62d88544",
+      "role": "scientific input"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_finite_response/gauge/complete_gauge_density_response.md",
+      "input_commit": "3d430b5561cab427eca7bbcd63b22c6b84837241",
+      "bytes": 11659,
+      "git_blob_sha": "b863e1bc51d06ee654e4aa1a3c180a0ce3cee2eb",
+      "role": "scientific input"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_connected_ward_20261129/haar/native_ordered_kernel_pairing.md",
+      "input_commit": "3d430b5561cab427eca7bbcd63b22c6b84837241",
+      "bytes": 14897,
+      "git_blob_sha": "da0a4a7868da808cc88b07388d1d7422840bf01d",
+      "role": "scientific input"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_connected_ward_20261129/reviews/distinct_acceptance_review.md",
+      "input_commit": "3d430b5561cab427eca7bbcd63b22c6b84837241",
+      "bytes": 18467,
+      "git_blob_sha": "beb797a2c05bf763d0460fc6a9eb36de3dc3ac3f",
+      "role": "scientific input"
+    },
+    {
+      "repository_path": "n1/milestones/ledger.json",
+      "input_commit": "3d430b5561cab427eca7bbcd63b22c6b84837241",
+      "bytes": 1780354,
+      "git_blob_sha": "907edb7ca9bf348b5ca547bb87503470527a657d",
+      "role": "protected acceptance input"
+    },
+    {
+      "repository_path": "n1/milestones/B08_refinement_1_5.md",
+      "input_commit": "3d430b5561cab427eca7bbcd63b22c6b84837241",
+      "bytes": 15408,
+      "git_blob_sha": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+      "role": "protected acceptance input"
+    },
+    {
+      "repository_path": "n1/milestones/workflow.md",
+      "input_commit": "3d430b5561cab427eca7bbcd63b22c6b84837241",
+      "bytes": 16962,
+      "git_blob_sha": "7586399206bc99972c833f4201fedf31ccc46831",
+      "role": "protected acceptance input"
+    },
+    {
+      "repository_path": "n1/milestones/obstructions.md",
+      "input_commit": "3d430b5561cab427eca7bbcd63b22c6b84837241",
+      "bytes": 43674,
+      "git_blob_sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "role": "protected acceptance input"
+    },
+    {
+      "repository_path": "n1/milestones/assessment.json",
+      "input_commit": "3d430b5561cab427eca7bbcd63b22c6b84837241",
+      "bytes": 19935,
+      "git_blob_sha": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "role": "protected acceptance input"
+    },
+    {
+      "repository_path": "coordination/assessment.json",
+      "input_commit": "3d430b5561cab427eca7bbcd63b22c6b84837241",
+      "bytes": 19935,
+      "git_blob_sha": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "role": "protected acceptance input"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "input_commit": "3d430b5561cab427eca7bbcd63b22c6b84837241",
+  "input_tree": "acd59d515a3094dd208c9153ff016c16d85e080f",
+  "inputs": [
+    {
+      "local_filename": "inputs/local_mass_sources.md",
+      "input_path": "n1/research/cliff40_20261126/15/b08_finite_response/gauge/sources/local_mass_sources.md",
+      "git_blob_sha1": "e6b20fe67c6b3eb77cd533cd5a42bbae62d88544",
+      "sha256": "64878b8b104f2fb50bb86ee2108def0a451ca90deca360361dc779c6c8ca8119",
+      "bytes": 19112
+    },
+    {
+      "local_filename": "inputs/complete_gauge_density_response.md",
+      "input_path": "n1/research/cliff40_20261126/15/b08_finite_response/gauge/complete_gauge_density_response.md",
+      "git_blob_sha1": "b863e1bc51d06ee654e4aa1a3c180a0ce3cee2eb",
+      "sha256": "e170a78224347b4c785e669642daf80e0f5383ff6a120d61b449f943cf38c651",
+      "bytes": 11659
+    },
+    {
+      "local_filename": "../../b08_connected_ward_20261129/haar/native_ordered_kernel_pairing.md",
+      "input_path": "n1/research/cliff40_20261126/15/b08_connected_ward_20261129/haar/native_ordered_kernel_pairing.md",
+      "git_blob_sha1": "da0a4a7868da808cc88b07388d1d7422840bf01d",
+      "sha256": "029cd2c0d6b92a09a9e94df3f680bc0b4776e51885f19d13edbc3b4fb9ff6e78",
+      "bytes": 14897
+    },
+    {
+      "local_filename": "../../b08_ordered_current_20261129/physical/inputs/current_and_ward.md",
+      "input_path": "n1/research/cliff40_20261126/15/b08_ordered_current_20261129/physical/inputs/current_and_ward.md",
+      "git_blob_sha1": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "bytes": 17273
+    },
+    {
+      "local_filename": "../../b08_ordered_current_20261129/thermal/inputs/source_transfer_theorem.md",
+      "input_path": "n1/research/cliff40_20261126/15/b08_ordered_current_20261129/thermal/inputs/source_transfer_theorem.md",
+      "git_blob_sha1": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+      "bytes": 23939
+    },
+    {
+      "local_filename": "../../b08_ordered_current_20261129/contact/inputs/conditional_angular_density.md",
+      "input_path": "n1/research/cliff40_20261126/15/b08_ordered_current_20261129/contact/inputs/conditional_angular_density.md",
+      "git_blob_sha1": "0b2c221f2abd5a6dc5f7b3740922d7f1220f0f41",
+      "sha256": "a95908f28146e2761bcdccd206ca74aade6e7eeb900c8229c8f24ad0115516a5",
+      "bytes": 12439
+    }
+  ],
+  "comparison_only_not_imported": [
+    {
+      "input_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/ward/full_source_ward_haar_algebra.md",
+      "git_blob_sha1": "a4bc57d2f95d982b17b2073247cccf10788c82fa"
+    }
+  ]
+}

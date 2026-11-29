@@ -1,0 +1,86 @@
+{
+  "scientific_input_commit": "3d430b5561cab427eca7bbcd63b22c6b84837241",
+  "scientific_input_tree": "acd59d515a3094dd208c9153ff016c16d85e080f",
+  "date": "2026-11-29",
+  "timezone": "America/New_York",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/native_acceptance",
+  "human_operator": "Li Botao",
+  "reviewer_is_scientific_author": false,
+  "live_task": {
+    "issue": 149,
+    "state": "open",
+    "assignees": [
+      "lbotao399-stack"
+    ]
+  },
+  "parent_pull_request": {
+    "number": 210,
+    "state": "open",
+    "head": "3d430b5561cab427eca7bbcd63b22c6b84837241",
+    "base": "2ba2f6970e4f4ab87f25911f5f1dcb94287b9151"
+  },
+  "source_records": [
+    {
+      "repository_path": "n1/milestones/ledger.json",
+      "bytes": 1780354,
+      "git_blob_sha": "907edb7ca9bf348b5ca547bb87503470527a657d",
+      "independent_local_blob_comparison": "passed"
+    },
+    {
+      "repository_path": "n1/milestones/B08_refinement_1_5.md",
+      "bytes": 15408,
+      "git_blob_sha": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+      "independent_local_blob_comparison": "passed"
+    },
+    {
+      "repository_path": "n1/milestones/workflow.md",
+      "bytes": 16962,
+      "git_blob_sha": "7586399206bc99972c833f4201fedf31ccc46831",
+      "independent_local_blob_comparison": "passed"
+    },
+    {
+      "repository_path": "n1/milestones/obstructions.md",
+      "bytes": 43674,
+      "git_blob_sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "independent_local_blob_comparison": "passed"
+    },
+    {
+      "repository_path": "n1/milestones/assessment.json",
+      "bytes": 19935,
+      "git_blob_sha": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "independent_local_blob_comparison": "passed"
+    },
+    {
+      "repository_path": "coordination/assessment.json",
+      "bytes": 19935,
+      "git_blob_sha": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "independent_local_blob_comparison": "passed"
+    }
+  ],
+  "acceptance_map": "1.5.0",
+  "reviewed_score": "1011/25",
+  "requested_target": "1012/25",
+  "target_gap": "1/25",
+  "unchanged_open_leaves": [
+    {
+      "id": "B08.3.3",
+      "weight": "1/25",
+      "obligation": "Strictly negative complete original physical numerator on the actual lower sides of one declared common construction family at every required cutoff, with sufficient strict margins."
+    },
+    {
+      "id": "B08.3.4",
+      "weight": "1/25",
+      "obligation": "Strictly positive complete original physical numerator on the paired upper sides of that same actual family, coupling data and ordered intervals."
+    },
+    {
+      "id": "B08.3.5",
+      "weight": "2/25",
+      "obligation": "Actual admissible tuned masses or effective regular residual witnesses meeting the complete original N-scaled physical limit and all required regulators/coupling data."
+    }
+  ],
+  "completed_supplier": "B08.3.6 is already credited; no repeat award for its complete-current normalization or local transport.",
+  "complete_alternative_retained": "A separately reviewed proof of every unchanged B08.3 clause, including a controlled-residual construction, can discharge the children without an imposed endpoint-sign method.",
+  "added_acceptance_requirements": [],
+  "scored_leaf_from_input_packet": null,
+  "files_written_by_this_audit": "This new reviews directory only; no scoring, source, parallel packet or remote mutation."
+}

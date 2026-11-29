@@ -1,0 +1,66 @@
+{
+  "input_commit": "3d430b5561cab427eca7bbcd63b22c6b84837241",
+  "input_tree": "acd59d515a3094dd208c9153ff016c16d85e080f",
+  "exact_arithmetic": "rational and Gaussian rational",
+  "scientific_check_groups_passed": 4,
+  "verified_input_blobs": 6,
+  "analytic_native_differential_order_bound": 13,
+  "groups": [
+    {
+      "name": "complete_original_Wilson_hop",
+      "endpoint_Grassmann_generators": 24,
+      "spatial_directions": 3,
+      "exact_rotation_cases": 12,
+      "off_diagonal_rank": 6,
+      "full_antisymmetric_rank": 12,
+      "seventh_exterior_power_zero_by_rank": true,
+      "passed": true
+    },
+    {
+      "name": "original_four_staples_and_ordered_native_coefficients",
+      "original_periods": [
+        36,
+        39
+      ],
+      "individual_plaquette_staple_equalities": 96,
+      "native_orientation_color_identities": 6,
+      "six_Wilson_factors_per_integrated_link": true,
+      "passed": true
+    },
+    {
+      "name": "entire_normalized_SU2_Haar_generator",
+      "all_monomials_through_degree": 13,
+      "exact_monomial_moments_checked": 2380,
+      "sphere_extension_independence_checked_through_degree": 13,
+      "zero_staple_value": "1",
+      "passed": true
+    },
+    {
+      "name": "complete_six_mode_Fock_source_and_native_integration_fixture",
+      "canonical_modes": 6,
+      "all_occupations": 64,
+      "full_density_polynomial_degree": 12,
+      "coherent_source_orders": 2,
+      "source_rows": 6,
+      "native_orientations": 2,
+      "native_colors": 3,
+      "distinct_native_source_polynomials": 618,
+      "auxiliary_source_Taylor_coefficients_checked": [
+        0,
+        1,
+        2
+      ],
+      "exact_matrix_coefficient_comparisons": 1854,
+      "freezing_full_source_detected_as_unequal": true,
+      "physical_lattice_measure_replaced": false,
+      "passed": true
+    }
+  ],
+  "full_interacting_N36_integral_executed": false,
+  "original_cut_signed_relative_estimate_proved": false,
+  "scored_leaf_completed": false,
+  "new_credit_claimed": "0",
+  "protected_ledger_modified": false,
+  "manuscript_sha256": "7744e8a8f85b93df098bededcb864ef801414c853cafa564eb83cffa0f26afbe",
+  "verifier_sha256": "78f82d63727d208eb7ed904cc2f5f1851ca01e9e47079bb215c51d18e7f0f0dd"
+}

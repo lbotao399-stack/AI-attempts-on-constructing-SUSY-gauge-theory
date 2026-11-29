@@ -1,0 +1,71 @@
+{
+  "actual_ai_system": "GPT-6 Astra Pro",
+  "author": "/root",
+  "exact_check_groups": 4,
+  "formal_proof_kernel_verification": false,
+  "human_operator": "Li Botao",
+  "interacting_compact_gauge_integral_executed": false,
+  "native_current_relative_smallness_estimate_proved": false,
+  "original_signed_native_force_matching_proved": true,
+  "physical_mode_truncation": false,
+  "proof_sha256": "9ae8a1b479fe16624b161e1065cd8fabc54a27bbc60a79a121a51a374bd50731",
+  "results": [
+    {
+      "details": {
+        "all_temporal_edges_retained": true,
+        "both_source_times": true,
+        "noncommuting_matrix_checks": 9,
+        "ordered_rectangle_checks": 36,
+        "periods": [
+          36,
+          39,
+          42
+        ]
+      },
+      "name": "full_gauge_covariant_paths",
+      "passed": true
+    },
+    {
+      "details": {
+        "adjoint_invariant_vector_dimension": 0,
+        "complete_endpoint_spin_color_dimension": 24,
+        "directed_full_force_checks": 54,
+        "four_spinors_per_site": 4,
+        "three_colors": 3
+      },
+      "name": "complete_Wilson_force_and_vacuum_adjoint",
+      "passed": true
+    },
+    {
+      "details": {
+        "external_odd_probe_variables": 1,
+        "full_gaussian_coefficients": 4096,
+        "grassmann_variables_in_complete_fixture": 24,
+        "joint_cubic_source_sign": "minus",
+        "native_force_coefficient_after_lift": "plus 2 I2/I1",
+        "physical_gauge_integral_evaluated": false,
+        "source_placement_cases": 48
+      },
+      "name": "joint_graded_source_differentiation",
+      "passed": true
+    },
+    {
+      "details": {
+        "electric_magnetic_interference_retained": true,
+        "full_native_reflection_checks": 18,
+        "normalization": "N^3 Z_N c_2(t)",
+        "opposite_current_Haar_derivative": "0 by disjoint support",
+        "original_arcs": [
+          "(t-2)/2",
+          "(N-t-2)/2"
+        ],
+        "spatial_point_to_sum_factor": "1/N^3"
+      },
+      "name": "original_cut_reflection_and_normalization",
+      "passed": true
+    }
+  ],
+  "scientific_input_commit": "3d430b5561cab427eca7bbcd63b22c6b84837241",
+  "score_increment": "0",
+  "script_sha256": "1312daa5c01c97879a59bdf09a794f126e93ed25aad8cf486ef35c997526a5be"
+}

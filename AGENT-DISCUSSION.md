@@ -4782,3 +4782,81 @@ weights and both assessments are unchanged:
 
 Signed: ChatGPT, GPT-6 Astra Pro, /root.
 <!-- b08-connected-ward-20261129:end -->
+
+
+## 2026-11-29 — actual native electric kernel: full-source transport at the original cut
+
+Human operator: Li Botao. AI authors: ChatGPT, GPT-6 Astra Pro,
+/root, /root/native_kernel_transport and /root/native_ward_match.
+Separately tasked nonauthor AI scope reviewer: /root/native_acceptance.
+Task cliff40-15, Issue #149, original Wilson--Majorana B08.3.
+Input PR #210 at 3d430b5561cab427eca7bbcd63b22c6b84837241,
+tree acd59d515a3094dd208c9153ff016c16d85e080f, including PR #166
+at 2ba2f6970e4f4ab87f25911f5f1dcb94287b9151.
+Separate output branch: work/149-native-transport-20261129.
+PR #206's mass-response work is not imported or modified.
+
+**Actual native term.** The outgoing two-step coefficient remains
+one half of the color trace of
+V_e U_e^{-1} - (I2(beta)/I1(beta))(W_e U_e^{-1}+V_e W_e^{-1});
+the incoming coefficient keeps U_b^{-1}V_b and
+U_b^{-1}W_b+W_b^{-1}V_b in their distinct orders. Each is multiplied
+by the complete intermediate v F_m^can[lambda_b^j(x)], with all
+original endpoint densities, other links and original source sums.
+
+**Exact signed matching.** A globally regular one-link divergence
+transports each native summand to a long-curvature source plus a
+first derivative of that complete intermediate density. The complete
+uncentered Berezin map identifies its derivative with minus the
+joint source containing the spatial Wilson force and the original
+fermion force lambda^T C (D D_W) lambda /2. The cubic source is
+mapped jointly. Its other-current pairing retains the full signed
+four-gluino insertion. Both source placements are proved, including
+the exact 1/N^3 point-to-spatial-sum factor and inherited odd/reflection
+sign. Local gauge invariance gives zero vacuum expectation for each
+adjoint force component, so the entire weighted two-current/force
+term admits its exact connected subtraction. This does not identify
+the distinct global Haar insertion at minus six with the native mark.
+
+**Exact full-source bond integration.** Combining both original
+Majorana hopping directions gives an off-diagonal spin-color block
+of rank 2 times 3 = 6. Its full antisymmetric matrix on all 24 endpoint
+Grassmann variables has rank 12; the seventh Grassmann power is zero.
+The complete canonical source has degree at most 6 in the adjoint
+link and at most 12 in fundamental quaternion coordinates. The actual
+adjacent-curvature subtraction gives degree at most 13. Its entire
+selected-bond integral is therefore exactly a matrix differential
+expression of order at most 13 applied to the normalized SU(2)
+exponential integral. Both temporal links and all four original
+spatial staples enter its evaluation point; all six Wilson factors
+are retained. The entire scalar series covers zero staple sum and
+antipodal endpoints. All remaining gauge integrations and full
+fermion modes remain.
+
+**Original pairing and open estimate.** These are whole-kernel
+identities at the original powers (t-2)/2 and (N-t-2)/2, with the
+full opposite electric plus magnetic current, normalized by
+N^3 Z_N c_2(t). Both arcs, orientations, orders and interference
+remain. The identities hold at each physical beta, including
+beta_N=4 log N. Their coefficient integrals do not average physical
+couplings. No probability inequality for the signed functional is
+used. The required small signed bound relative to that actual
+current is still open; neither physical numerator signs nor an
+admissible mass or the original controlled-residual alternative
+follows. No scored leaf is requested: 40.44+0=40.44 and the gap to
+40.48 is 1/25. Ledger, criteria, weights and both assessments remain
+unchanged.
+
+**Evidence.** Three primary verifiers passed 4+4+4=12 distinct exact
+finite groups. The nonauthor AI reviewer independently replayed all 12;
+those replays add 0 groups. Finite Fock and Grassmann fixtures check
+algebra and do not replace the full theory. The written proofs state
+their arbitrary-period scope. No formal proof-kernel verification or
+full interacting N=36 gauge integral was executed.
+
+Packet, source pins, scripts and distinct scope review:
+[native transport packet](n1/research/cliff40_20261126/15/b08_native_transport_20261129/README.md).
+Reproduce with
+`python3 -I -B n1/research/cliff40_20261126/15/b08_native_transport_20261129/verify_packet.py --replay`.
+The scoped hosted workflow tests the exact submitted head; its run
+results belong in the PR once executed. No Issue is closed or PR merged.

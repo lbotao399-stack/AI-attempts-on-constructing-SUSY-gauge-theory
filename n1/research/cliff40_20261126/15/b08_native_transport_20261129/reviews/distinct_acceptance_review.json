@@ -1,0 +1,228 @@
+{
+  "acceptance_map": "1.5.0",
+  "added_acceptance_requirements": [],
+  "additional_primary_groups_from_replays": 0,
+  "claim_findings": {
+    "actual_native_two_step_minus_adjacent_kernel_used": true,
+    "admissible_tuned_masses_or_complete_regular_residuals_proved": false,
+    "all_four_spatial_staples_and_two_temporal_factors_retained": true,
+    "both_bond_orientations_and_original_thermal_arcs_retained": true,
+    "complete_electric_magnetic_interference_retained": true,
+    "complete_intervening_density_and_both_coherent_orders_retained": true,
+    "connected_subtraction_from_zero_vacuum_force_proved": true,
+    "coupling_average_promoted_to_pointwise_control": false,
+    "current_relative_smallness_estimate_proved": false,
+    "full_density_first_derivative_reduction_proved": true,
+    "full_endpoint_Grassmann_variables_retained": 24,
+    "full_original_Wilson_hop_rank": 6,
+    "native_full_source_one_link_differential_order_bound": 13,
+    "original_physical_numerator_sign_proved": false,
+    "original_signed_joint_source_force_matching_proved": true,
+    "positive_probability_law_for_signed_pairing_assumed": false,
+    "unrelated_global_Haar_minus_six_substituted": false
+  },
+  "complete_original_regular_residual_alternative_retained": true,
+  "completed_supplier_repeat_award": false,
+  "date": "2026-11-29",
+  "decision": "accept_exact_native_reductions_at_stated_scope_no_new_scored_leaf",
+  "excluded_from_scientific_freeze": [
+    "root source_registry.json",
+    "task_record.json",
+    "publication metadata",
+    "verify_packet.py",
+    "hosted workflow and bookkeeping results",
+    "subsequent integrity manifest"
+  ],
+  "external_human_refereeing": false,
+  "formal_proof_kernel_verification": false,
+  "full_interacting_N36_integral_executed": false,
+  "human_operator": "Li Botao",
+  "included_PR166_commit": "2ba2f6970e4f4ab87f25911f5f1dcb94287b9151",
+  "independent_replays": [
+    {
+      "author_file_writes": 0,
+      "component": "ward",
+      "exit_code": 0,
+      "generated_receipt_matches_frozen_author_receipt_byte_for_byte": true,
+      "primary_exact_groups": 4
+    },
+    {
+      "author_file_writes": 0,
+      "component": "kernel",
+      "exit_code": 0,
+      "generated_receipt_matches_frozen_author_receipt_byte_for_byte": true,
+      "primary_exact_groups": 4
+    },
+    {
+      "author_file_writes": 0,
+      "component": "physical",
+      "exit_code": 0,
+      "generated_receipt_matches_frozen_author_receipt_byte_for_byte": true,
+      "primary_exact_groups": 4
+    }
+  ],
+  "independently_matched_kernel_input_tree_records": 6,
+  "ledger_criteria_weights_and_assessments_changed": false,
+  "primary_exact_check_groups": 12,
+  "protected_acceptance_files": [
+    {
+      "bytes": 1780354,
+      "git_blob_sha": "907edb7ca9bf348b5ca547bb87503470527a657d",
+      "path": "n1/milestones/ledger.json",
+      "unchanged": true
+    },
+    {
+      "bytes": 15408,
+      "git_blob_sha": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+      "path": "n1/milestones/B08_refinement_1_5.md",
+      "unchanged": true
+    },
+    {
+      "bytes": 16962,
+      "git_blob_sha": "7586399206bc99972c833f4201fedf31ccc46831",
+      "path": "n1/milestones/workflow.md",
+      "unchanged": true
+    },
+    {
+      "bytes": 43674,
+      "git_blob_sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "path": "n1/milestones/obstructions.md",
+      "unchanged": true
+    },
+    {
+      "bytes": 19935,
+      "git_blob_sha": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "path": "n1/milestones/assessment.json",
+      "unchanged": true
+    },
+    {
+      "bytes": 19935,
+      "git_blob_sha": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "path": "coordination/assessment.json",
+      "unchanged": true
+    }
+  ],
+  "python_flags": [
+    "-I",
+    "-B"
+  ],
+  "remaining_gap": "1/25",
+  "requested_target": "1012/25",
+  "review_kind": "distinct_internal_AI_scientific_and_original_acceptance_review",
+  "reviewed_files": [
+    {
+      "bytes": 9108,
+      "path": "README.md",
+      "sha256": "a0f0847e63535c8a43736e27db16727dbae4da518daae6dce16d9d6763661268"
+    },
+    {
+      "bytes": 11659,
+      "path": "kernel/inputs/complete_gauge_density_response.md",
+      "sha256": "e170a78224347b4c785e669642daf80e0f5383ff6a120d61b449f943cf38c651"
+    },
+    {
+      "bytes": 19112,
+      "path": "kernel/inputs/local_mass_sources.md",
+      "sha256": "64878b8b104f2fb50bb86ee2108def0a451ca90deca360361dc779c6c8ca8119"
+    },
+    {
+      "bytes": 2239,
+      "path": "kernel/native_full_source_one_link_checks.json",
+      "sha256": "d1799d1e08b018f83c81833e4f207044ede0612cdba9c232072defcdef99f006"
+    },
+    {
+      "bytes": 22415,
+      "path": "kernel/native_full_source_one_link_reduction.md",
+      "sha256": "7744e8a8f85b93df098bededcb864ef801414c853cafa564eb83cffa0f26afbe"
+    },
+    {
+      "bytes": 2757,
+      "path": "kernel/source_registry.json",
+      "sha256": "b879edca7fd419b0c9b2a45fd2361b0fc26ad3d6a6a8d45020b33b96e8bf3acf"
+    },
+    {
+      "bytes": 22958,
+      "path": "kernel/verify_native_full_source_one_link.py",
+      "sha256": "78f82d63727d208eb7ed904cc2f5f1851ca01e9e47079bb215c51d18e7f0f0dd"
+    },
+    {
+      "bytes": 18761,
+      "path": "physical/native_signed_force_pairing.md",
+      "sha256": "9ae8a1b479fe16624b161e1065cd8fabc54a27bbc60a79a121a51a374bd50731"
+    },
+    {
+      "bytes": 2253,
+      "path": "physical/native_signed_force_pairing_checks.json",
+      "sha256": "f4af754e9997e3752c9dbcc7fe9ca825107423087fbdda1e719a6ecb68161002"
+    },
+    {
+      "bytes": 14889,
+      "path": "physical/verify_native_signed_force_pairing.py",
+      "sha256": "1312daa5c01c97879a59bdf09a794f126e93ed25aad8cf486ef35c997526a5be"
+    },
+    {
+      "bytes": 3221,
+      "path": "ward/full_density_first_derivative_checks.json",
+      "sha256": "b6425613b72581faacbad6e9adba3b8d534324da3c74de44ded2a28ed859af20"
+    },
+    {
+      "bytes": 15612,
+      "path": "ward/full_density_first_derivative_reduction.md",
+      "sha256": "c6f48e5971dd47a640a0db3a4d1a3e0848f61e3b6983b85232a62aa15668ec3d"
+    },
+    {
+      "bytes": 11376,
+      "path": "ward/verify_full_density_first_derivative_reduction.py",
+      "sha256": "d0df1fdd0cd719e5f0a00a001418bc8dabd6a95c1fba873ec0b6cbde14f30880"
+    }
+  ],
+  "reviewed_score": "1011/25",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/native_acceptance",
+  "reviewer_is_scientific_author": false,
+  "reviewer_write_scope": "This packet reviews/ directory only; no scientific-author, previous-packet, mass-response or remote writes.",
+  "scientific_input_commit": "3d430b5561cab427eca7bbcd63b22c6b84837241",
+  "scientific_input_tree": "acd59d515a3094dd208c9153ff016c16d85e080f",
+  "score_increment": "0",
+  "scored_leaf": null,
+  "supporting_review_records": [
+    {
+      "bytes": 3371,
+      "path": "reviews/input_acceptance_receipt.json",
+      "sha256": "50176c0099760fe816840d0fb77f5e57d59a0a04ffd6dfbbdda3e768858e74f4"
+    },
+    {
+      "bytes": 5588,
+      "path": "reviews/ward_component_review.md",
+      "sha256": "7686304b2ef3b5a67f98143a9abf3aa64bbb5e8ae2cc1089ea08e66cc008de8d"
+    },
+    {
+      "bytes": 1696,
+      "path": "reviews/ward_component_review.json",
+      "sha256": "dad7185becd1f3f356bc84aa142e907fe1f864297fed983edae047999a27fe4b"
+    }
+  ],
+  "sympy_version": "1.14.0",
+  "timezone": "UTC",
+  "unchanged_open_leaf_decisions": [
+    {
+      "id": "B08.3.3",
+      "proved": false,
+      "weight": "1/25"
+    },
+    {
+      "id": "B08.3.4",
+      "proved": false,
+      "weight": "1/25"
+    },
+    {
+      "id": "B08.3.5",
+      "proved": false,
+      "weight": "2/25"
+    }
+  ],
+  "written_review": {
+    "bytes": 12458,
+    "path": "reviews/distinct_acceptance_review.md",
+    "sha256": "ea39669513b4b39959cd6954803eac5163c9f31c3a7714ce7672e30345359787"
+  }
+}

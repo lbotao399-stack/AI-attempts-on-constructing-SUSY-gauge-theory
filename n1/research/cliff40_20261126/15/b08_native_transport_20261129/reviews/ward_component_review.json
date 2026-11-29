@@ -1,0 +1,48 @@
+{
+  "actual_interacting_compact_integral_evaluated": false,
+  "both_source_orders_bond_orientations_thermal_arcs_and_interference_retained": true,
+  "decision": "accept_exact_reduction_at_stated_scope",
+  "formal_proof_kernel_verification": false,
+  "human_operator": "Li Botao",
+  "independent_replay": {
+    "additional_primary_groups": 0,
+    "author_file_writes": 0,
+    "generated_receipt_matches_author_receipt_byte_for_byte": true,
+    "passed": true,
+    "python_flags": [
+      "-I",
+      "-B"
+    ]
+  },
+  "ledger_criteria_assessments_changed": false,
+  "native_original_kernel_and_full_source_checked": true,
+  "primary_exact_check_groups": 4,
+  "remaining_gap": "1/25",
+  "requested_target": "1012/25",
+  "reviewed_files": [
+    {
+      "bytes": 15612,
+      "path": "ward/full_density_first_derivative_reduction.md",
+      "sha256": "c6f48e5971dd47a640a0db3a4d1a3e0848f61e3b6983b85232a62aa15668ec3d"
+    },
+    {
+      "bytes": 11376,
+      "path": "ward/verify_full_density_first_derivative_reduction.py",
+      "sha256": "d0df1fdd0cd719e5f0a00a001418bc8dabd6a95c1fba873ec0b6cbde14f30880"
+    },
+    {
+      "bytes": 3221,
+      "path": "ward/full_density_first_derivative_checks.json",
+      "sha256": "b6425613b72581faacbad6e9adba3b8d534324da3c74de44ded2a28ed859af20"
+    }
+  ],
+  "reviewed_score": "1011/25",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/native_acceptance",
+  "reviewer_is_scientific_author": false,
+  "scientific_input_commit": "3d430b5561cab427eca7bbcd63b22c6b84837241",
+  "scope_review": "ward_component_review.md",
+  "score_increment": "0",
+  "scored_leaf": null,
+  "signed_relative_bound_proved": false,
+  "written_mathematical_argument_reviewed": true
+}

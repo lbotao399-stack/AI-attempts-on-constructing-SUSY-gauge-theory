@@ -1,0 +1,50 @@
+{
+  "actual_ai_system": "GPT-6 Astra Pro",
+  "actual_native_signed_force_matching_proved": true,
+  "additional_primary_groups_from_reviewer_replay": 0,
+  "distinct_nonauthor_AI_review": "reviews/distinct_acceptance_review.md",
+  "distinct_review_receipt_sha256": "7efd14145af845e51145e4615f55458d82d05c331f15ce301db7e15a69b5a986",
+  "formal_proof_kernel_verification": false,
+  "hosted_validation_record": "Exact commit/run results are recorded separately in the pull request after publication.",
+  "human_operator": "Li Botao",
+  "immutable_source_files": 17,
+  "interacting_compact_gauge_integral_executed": false,
+  "ledger_criteria_weights_assessments_changed": false,
+  "native_one_link_differential_order_at_most": 13,
+  "native_remainder_relative_bound_proved": false,
+  "primary_exact_check_groups": 12,
+  "primary_executions": [
+    {
+      "exact_check_groups": 4,
+      "passed": true,
+      "receipt": "ward/full_density_first_derivative_checks.json",
+      "receipt_count_key": "exact_check_groups",
+      "receipt_sha256": "b6425613b72581faacbad6e9adba3b8d534324da3c74de44ded2a28ed859af20",
+      "script": "ward/verify_full_density_first_derivative_reduction.py"
+    },
+    {
+      "exact_check_groups": 4,
+      "passed": true,
+      "receipt": "kernel/native_full_source_one_link_checks.json",
+      "receipt_count_key": "scientific_check_groups_passed",
+      "receipt_sha256": "d1799d1e08b018f83c81833e4f207044ede0612cdba9c232072defcdef99f006",
+      "script": "kernel/verify_native_full_source_one_link.py"
+    },
+    {
+      "exact_check_groups": 4,
+      "passed": true,
+      "receipt": "physical/native_signed_force_pairing_checks.json",
+      "receipt_count_key": "exact_check_groups",
+      "receipt_sha256": "f4af754e9997e3752c9dbcc7fe9ca825107423087fbdda1e719a6ecb68161002",
+      "script": "physical/verify_native_signed_force_pairing.py"
+    }
+  ],
+  "python": "3.12.14",
+  "reproduction_command": "python3 -I -B n1/research/cliff40_20261126/15/b08_native_transport_20261129/verify_packet.py --replay",
+  "runner_review_correction": "Use the declared per-script receipt_count_key; the frozen kernel receipt names its group count scientific_check_groups_passed. Author proof, verifier and receipt bytes remain unchanged.",
+  "scientific_input_commit": "3d430b5561cab427eca7bbcd63b22c6b84837241",
+  "scientific_input_tree": "acd59d515a3094dd208c9153ff016c16d85e080f",
+  "score_increment": "0",
+  "scored_leaf": null,
+  "sympy": "1.14.0"
+}
