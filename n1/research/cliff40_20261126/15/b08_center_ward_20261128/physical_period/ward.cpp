@@ -1,5 +1,6 @@
 // Complete one-history separated Ward readouts with a matrix-free Wilson solve.
 #include "../wilson_lattice.hpp"
+#include <algorithm>
 #include <complex>
 #include <fstream>
 #include <string>
@@ -174,6 +175,33 @@ std::array<Quaternion,6> field_strength(const Lattice& l,int x) {
 
 #include "link_update.hpp"
 
+void mass_curve(const Lattice& l,int degree,double tol,int limit,double spatial_lower) {
+    if(degree<1 || degree>32 || spatial_lower<=ward_cert::up(1.0/2592))
+        throw std::runtime_error("Mass curve needs a spatial gap on the whole cap and degree 1..32");
+    Wilson d(l,0);
+    ward_cert::Certificate cert(0,spatial_lower);
+    for(int col=0;col<4;++col) {
+        Field rhs(l.volume),previous;
+        #pragma omp parallel for schedule(static)
+        for(int site=0;site<l.volume;site+=l.side) {
+            auto leaves=field_strength(l,site);
+            for(int i=0;i<12;++i)
+                rhs[site][i]=curvature_entry(i/3,col,i%3,0,leaves)/double(l.volume/l.side);
+        }
+        for(int j=0;j<=degree;++j) {
+            Field x(l.volume);
+            solve(d,rhs,x,tol,limit);
+            cert.mass_term(l,col,j,x,j==0 ? nullptr : &previous);
+            if(j<degree) {
+                previous.swap(x);
+                #pragma omp parallel for schedule(static)
+                for(int site=0;site<l.volume;++site) for(int i=0;i<12;++i)
+                    rhs[site][i]=-previous[site][i]/2592.0;
+            }
+        }
+    }
+}
+
 void measure(const Lattice& l,double m,double tol,int limit,int spatial_site,double spatial_lower=0) {
     Wilson d(l,m);
     std::optional<LinkResponse> link;
@@ -220,7 +248,9 @@ void measure(const Lattice& l,double m,double tol,int limit,int spatial_site,dou
         std::cout<<"solve "<<m<<" "<<col<<" "<<info.iterations<<" "<<info.residual<<" "<<info.source_norm<<std::endl;
     }
     if(certify) certificate.print(std::cout);
-    if(link) link->complete(d,tol,limit);
+    if(std::getenv("WARD_BOND_CERT") && (!link || !certify))
+        throw std::runtime_error("Bond column certificates require endpoint and bond response");
+    if(link) link->complete(d,tol,limit,std::getenv("WARD_BOND_CERT") ? &certificate : nullptr);
     for(int c=0;c<3;++c) {
         for(C trace:traces[c]) if(!std::isfinite(trace.real()) || !std::isfinite(trace.imag()))
             throw std::runtime_error("Nonfinite trace");
@@ -252,20 +282,43 @@ int main(int argc,char** argv) {
         masses.push_back(m);
     }
     if(masses.empty() || checkpoints.empty() || (argc==9 && checkpoints.size()!=1)) return 2;
+    int origin=0;
+    const char* origin_text=std::getenv("WARD_TIME_ORIGIN");
+    if(origin_text) {
+        std::size_t consumed=0;
+        origin=std::stoi(origin_text,&consumed);
+        if(origin_text[consumed]!='\0' || origin<0 || origin>=n || checkpoints.size()!=1) return 2;
+    }
     uint64_t seed=std::stoull(argv[2]);
     double beta=4*std::log(double(n));
     Lattice grid(n,seed,hot);
     int sweep=0;
     for(int stop:checkpoints) {
         for(;sweep<stop;++sweep) grid.sweep(beta);
+        if(origin) {
+            // A translated periodic gauge field with the original fermion seam.
+            #pragma omp parallel for schedule(static)
+            for(int x=0;x<grid.volume;x+=n) {
+                auto base=grid.link.begin()+x;
+                std::rotate(base,base+origin,base+n);
+            }
+        }
         if(argc==9) {
             std::ofstream f(argv[8],std::ios::binary);
             f.write(reinterpret_cast<const char*>(grid.link.data()),grid.link.size()*sizeof(grid.link[0]));
             if(!f) throw std::runtime_error("Gauge export failed");
         }
         double spatial_lower=std::getenv("WARD_SPATIAL_GAP") ? ward_cert::spatial_gap(grid) : 0;
+        if(const char* degree=std::getenv("WARD_MASS_DEGREE")) {
+            if(masses.size()!=1 || masses[0]!=0) throw std::runtime_error("Mass curve expansion node must be zero");
+            std::cout<<std::setprecision(17)<<"curve "<<n<<" "<<seed<<" "<<hot<<" "<<sweep<<" "
+                     <<origin<<" "<<std::hexfloat<<spatial_lower<<std::defaultfloat<<std::endl;
+            mass_curve(grid,std::stoi(degree),tol,limit,spatial_lower);
+            continue;
+        }
         for(double m:masses) {
             std::cout<<std::setprecision(17)<<"field "<<n<<" "<<seed<<" "<<hot<<" "<<sweep<<" "<<m<<" "<<beta<<std::endl;
+            if(origin_text) std::cout<<"time_origin "<<origin<<std::endl;
             if(std::getenv("WARD_SPATIAL_GAP"))
                 std::cout<<"spatial_gap "<<std::hexfloat<<spatial_lower<<std::defaultfloat<<std::endl;
             if(const char* steps=std::getenv("WARD_SEA_STEPS")) {

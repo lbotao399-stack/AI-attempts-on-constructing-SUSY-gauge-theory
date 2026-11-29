@@ -207,9 +207,9 @@ class Certificate {
         grid=&l;
     }
 
-    void visit(const Lattice& l,int x,int col,const Field& iterate,Partial& a) const {
+    std::array<Complex,12> stencil(const Lattice& l,int x,const Field& iterate) const {
         const auto& psi=iterate[x];
-        int time=x%l.side,space=x/l.side,t=l.side/3,volume3=l.volume/l.side;
+        int time=x%l.side;
         std::array<Complex,12> dx;
         const Interval diagonal=Interval(4)+divide(Interval(mass_sign),2592);
         for(int j=0;j<12;++j) dx[j]=diagonal*Complex{Interval(psi[j].real()),Interval(psi[j].imag())};
@@ -236,6 +236,13 @@ class Certificate {
                 }
             }
         }
+        return dx;
+    }
+
+    void visit(const Lattice& l,int x,int col,const Field& iterate,Partial& a) const {
+        const auto& psi=iterate[x];
+        int time=x%l.side,space=x/l.side,t=l.side/3,volume3=l.volume/l.side;
+        auto dx=stencil(l,x,iterate);
         for(int s=0;s<4;++s) for(int c=0;c<3;++c) {
             Complex rhs{};
             if(time==0) {
@@ -257,19 +264,7 @@ class Certificate {
         }
     }
 
-public:
-    Certificate()=default;
-    Certificate(int sign,double spatial_lower):mass_sign(sign) {
-        if((sign!=1 && sign!=-1) || !(spatial_lower>=0 && spatial_lower<=1))
-            throw std::runtime_error("Invalid endpoint gap");
-        Interval lower=Interval(spatial_lower)+divide(Interval(sign),2592);
-        if(!(lower.lo>0)) throw std::runtime_error("Endpoint coercivity unproved");
-        inverse_bound=up(1/lower.lo);
-    }
-    void add_column(const Lattice& l,int col,const Field& x) {
-        if(col!=next_column || col>=4 || x.size()!=static_cast<std::size_t>(l.volume) ||
-           (grid && grid!=&l) || !environment_ok()) throw std::runtime_error("Invalid certificate input");
-        if(!grid) setup(l);
+    static void check_iterate(const Field& x) {
         // Bound inputs before interval products; all finite intermediate bounds lie far below overflow.
         int invalid=0;
         #pragma omp parallel reduction(|:invalid)
@@ -280,6 +275,23 @@ public:
                 if(!(std::abs(z.real())<=0x1p60 && std::abs(z.imag())<=0x1p60)) invalid=1;
         }
         if(invalid) throw std::runtime_error("Invalid iterate or floating-point environment");
+    }
+
+public:
+    Certificate()=default;
+    Certificate(int sign,double spatial_lower):mass_sign(sign) {
+        if((sign < -1 || sign > 1) || !(spatial_lower>=0 && spatial_lower<=1))
+            throw std::runtime_error("Invalid endpoint gap");
+        Interval lower=Interval(spatial_lower)+divide(Interval(sign),2592);
+        if(!(lower.lo>0)) throw std::runtime_error("Endpoint coercivity unproved");
+        inverse_bound=up(1/lower.lo);
+    }
+    void add_column(const Lattice& l,int col,const Field& x) {
+        if(col!=next_column || col>=4 || x.size()!=static_cast<std::size_t>(l.volume) ||
+           (grid && grid!=&l) || !environment_ok()) throw std::runtime_error("Invalid certificate input");
+        if(!grid) setup(l);
+        check_iterate(x);
+        int invalid=0;
         constexpr int chunk=128;
         std::vector<Partial> blocks((l.volume+chunk-1)/chunk);
         #pragma omp parallel reduction(|:invalid)
@@ -311,6 +323,130 @@ public:
             traces[i][1]=traces[i][1]+(col<2 ? bounded : -bounded);
         }
         ++next_column;
+    }
+
+    // Compressing a point-source column cannot increase this full solution error.
+    double unit_column_error(const Lattice& l,int site,int component,const Field& iterate) {
+        if(site<0 || site>=l.volume || component<0 || component>=12 ||
+           iterate.size()!=static_cast<std::size_t>(l.volume) || (grid && grid!=&l) ||
+           !environment_ok()) throw std::runtime_error("Invalid bond-column certificate input");
+        if(!grid) setup(l);
+        check_iterate(iterate);
+        constexpr int chunk=128;
+        std::vector<double> bounds((l.volume+chunk-1)/chunk);
+        int invalid=0;
+        #pragma omp parallel reduction(|:invalid)
+        {
+            bool ok=environment_ok();
+            if(!ok) invalid=1;
+            #pragma omp for schedule(static)
+            for(int k=0;k<static_cast<int>(bounds.size());++k) if(ok) {
+                double squared=0;
+                for(int x=k*chunk;x<std::min((k+1)*chunk,l.volume);++x) {
+                    auto dx=stencil(l,x,iterate);
+                    for(int i=0;i<12;++i) {
+                        if(x==site && i==component) dx[i].re=dx[i].re-Interval(1);
+                        squared=up(squared+norm_squared_upper(dx[i]));
+                    }
+                }
+                bounds[k]=squared;
+            }
+        }
+        if(invalid) throw std::runtime_error("Invalid point-source interval environment");
+        double squared=0;
+        for(double term:bounds) squared=up(squared+term);
+        return up(inverse_bound*up(std::sqrt(squared)));
+    }
+
+    // Complex interval entries of the three physical sinks applied to this dyadic iterate.
+    std::array<Complex,12> sink_contractions(const Lattice& l,const Field& iterate) const {
+        if(grid!=&l || iterate.size()!=static_cast<std::size_t>(l.volume) || !environment_ok())
+            throw std::runtime_error("Invalid bond sink input");
+        int t=l.side/3, spaces=l.volume/l.side;
+        constexpr int chunk=128;
+        std::vector<std::array<Complex,12>> blocks((spaces+chunk-1)/chunk);
+        int invalid=0;
+        #pragma omp parallel reduction(|:invalid)
+        {
+            bool ok=environment_ok();
+            if(!ok) invalid=1;
+            #pragma omp for schedule(static)
+            for(int k=0;k<static_cast<int>(blocks.size());++k) if(ok) {
+                auto& total=blocks[k];
+                for(int space=k*chunk;space<std::min((k+1)*chunk,spaces);++space)
+                    for(int ch=0;ch<3;++ch) for(int shift=ch?-1:0;shift<=(ch?1:0);shift+=2) {
+                        const auto& leaves=slices[space][ch==0 ? 1 : (shift<0 ? 2 : 3)];
+                        const auto& site=iterate[space*l.side+t+shift];
+                        for(int spin=0;spin<4;++spin) for(int s=0;s<4;++s) for(int c=0;c<3;++c) {
+                            auto row=entry(leaves,ch,spin,s,c);
+                            if(ch) row=half(shift<0 ? -row : row);
+                            auto v=site[3*s+c];
+                            Interval re(v.real()), im(v.imag());
+                            Complex product{row.re*re-row.im*im,row.re*im+row.im*re};
+                            total[4*ch+spin]=total[4*ch+spin]-product;
+                        }
+                    }
+            }
+        }
+        if(invalid) throw std::runtime_error("Invalid bond sink interval environment");
+        std::array<Complex,12> result{};
+        for(const auto& block:blocks) for(int i=0;i<12;++i) result[i]=result[i]+block[i];
+        return result;
+    }
+
+    std::array<double,12> sink_bounds(const Lattice& l,const Field& iterate) const {
+        auto intervals=sink_contractions(l,iterate);
+        std::array<double,12> result{};
+        for(int i=0;i<12;++i) result[i]=up(std::sqrt(norm_squared_upper(intervals[i])));
+        return result;
+    }
+
+    void mass_term(const Lattice& l,int col,int degree,const Field& iterate,const Field* previous) {
+        if(mass_sign!=0 || col<0 || col>=4 || degree<0 || (degree==0)!=(previous==nullptr) ||
+           (grid && grid!=&l) || iterate.size()!=static_cast<std::size_t>(l.volume) ||
+           (previous && previous->size()!=iterate.size()) || !environment_ok())
+            throw std::runtime_error("Invalid mass-polynomial term");
+        if(!grid) setup(l);
+        check_iterate(iterate);
+        if(previous) check_iterate(*previous);
+        constexpr int chunk=128;
+        std::vector<std::array<double,2>> blocks((l.volume+chunk-1)/chunk);
+        int invalid=0;
+        #pragma omp parallel reduction(|:invalid)
+        {
+            bool ok=environment_ok();
+            if(!ok) invalid=1;
+            #pragma omp for schedule(static)
+            for(int k=0;k<static_cast<int>(blocks.size());++k) if(ok) {
+                for(int x=k*chunk;x<std::min((k+1)*chunk,l.volume);++x) {
+                    auto dx=stencil(l,x,iterate);
+                    for(int i=0;i<12;++i) {
+                        Complex rhs{};
+                        if(previous) {
+                            auto z=(*previous)[x][i];
+                            rhs={divide(Interval(-z.real()),2592),divide(Interval(-z.imag()),2592)};
+                        } else if(x%l.side==0) {
+                            rhs=entry(slices[x/l.side][0],0,i/3,col,i%3);
+                            rhs={divide(rhs.re,l.volume/l.side),divide(rhs.im,l.volume/l.side)};
+                        }
+                        auto v=iterate[x][i];
+                        blocks[k][0]=up(blocks[k][0]+norm_squared_upper(rhs-dx[i]));
+                        blocks[k][1]=up(blocks[k][1]+norm_squared_upper({Interval(v.real()),Interval(v.imag())}));
+                    }
+                }
+            }
+        }
+        if(invalid) throw std::runtime_error("Invalid polynomial residual environment");
+        double residual=0,norm=0;
+        for(auto block:blocks) {
+            residual=up(residual+block[0]);
+            norm=up(norm+block[1]);
+        }
+        auto trace=sink_contractions(l,iterate);
+        std::cout<<"mass_term "<<col<<" "<<degree<<" "<<std::hexfloat<<up(std::sqrt(residual))
+                 <<" "<<up(std::sqrt(norm));
+        for(int j=0;j<3;++j) std::cout<<" "<<trace[4*j+col].re.lo<<" "<<trace[4*j+col].re.hi;
+        std::cout<<std::defaultfloat<<std::endl;
     }
 
     void print(std::ostream& out) const {

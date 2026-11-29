@@ -15,13 +15,22 @@ struct LinkResponse {
     void add_source(const Field& solution,int col) {
         for(int row=0;row<12;++row) source[row][col]=opposite(solution,row);
     }
-    void complete(const Wilson& d,double tol,int limit) {
+    void complete(const Wilson& d,double tol,int limit,ward_cert::Certificate* certificate=nullptr) {
         const auto& l=d.grid;
         for(int col=0;col<12;++col) {
             Field b(l.volume),solution(l.volume);
             b[col<6 ? y : x][col]=1;
             auto info=solve(d,b,solution,tol,limit);
             for(int row=0;row<12;++row) local[row][col]=opposite(solution,row);
+            if(certificate) {
+                double error=certificate->unit_column_error(l,col<6 ? y : x,col,solution);
+                if(std::getenv("WARD_BOND_SINK_CERT")) {
+                    std::cout<<"bond_sink_upper "<<col<<std::hexfloat;
+                    for(double bound:certificate->sink_bounds(l,solution)) std::cout<<" "<<bound;
+                    std::cout<<std::defaultfloat<<"\n";
+                }
+                std::cout<<"bond_column_error "<<col<<" "<<std::hexfloat<<error<<std::defaultfloat<<"\n";
+            }
             for(int channel=0;channel<3;++channel) {
                 double re[4]={},im[4]={};
                 #pragma omp parallel for reduction(+:re[:4],im[:4]) schedule(static)

@@ -58,3 +58,7 @@ The [positive finite-range sea and normalized source comparison](local_sea.md) c
 The [global log-Pfaffian measurements](full_sea.md) use 64 probes per physical field at each endpoint. The cold-minus-hot empirical log-weight differences exceed 10000 at both masses and periods.
 
 The [exact local Gibbs and Metropolis calculations](dynamical_sea.md) give volume-linear expected arithmetic work per sweep at fixed positive mass. The all-direction result at negative running mass uses the stationary absolute sea and the spatial box probability bound. [Independent conditional sampler](../reviews/bond_sampling.md) · [Independent complexity review](../reviews/local_metropolis.md)
+
+The [two-pulse construction](translated_flux.md) has exact mass ratio $(1+m-(1+m)^{-1})/2$ on its full translation orbit. The [rotating electric construction](rotating_flux.md) has a regular root on one open event after observation of either or both complete October outputs. Its [spin traces](check_rotating_flux.py) and the [separate mathematical review](../reviews/rotating_flux.md) include the original point source. The [terminal plaquette class calculation](../reviews/october_class_bits.md) also gives a uniform finite-depth likelihood bound for high-frequency observations.
+
+The [one-bond cylinder estimates](ward_fibers.md) can be replayed with `python3 -B replay_fibers.py temporal_bond_fibers.xz`. The [eight pairs of endpoint records](temporal_bond_fibers.xz) include the twelve point-source solves and contractions with all three sinks.

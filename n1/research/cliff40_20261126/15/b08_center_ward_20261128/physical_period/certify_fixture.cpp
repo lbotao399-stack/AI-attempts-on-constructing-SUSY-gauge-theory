@@ -29,6 +29,11 @@ int main(int argc,char** argv) {
             z={re,im};
         }
         cert.add_column(lattice,col,x);
+        if(std::getenv("WARD_TEST_SINK_BOUNDS")) {
+            std::cout<<"sink_bounds "<<col<<std::hexfloat;
+            for(double v:cert.sink_bounds(lattice,x)) std::cout<<" "<<v;
+            std::cout<<std::defaultfloat<<"\n";
+        }
     }
     if(input.peek()!=std::ifstream::traits_type::eof()) return 3;
     cert.print(std::cout);

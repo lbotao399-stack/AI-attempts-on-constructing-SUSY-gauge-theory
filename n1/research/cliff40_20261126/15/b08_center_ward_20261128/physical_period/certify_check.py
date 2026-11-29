@@ -89,6 +89,13 @@ def fixture(path, side, mass_sign=1):
     stored = physical.applyfunc(rounded)
     for col in range(4):
         stored[3*col, col] = rounded(stored[3*col, col]+sp.Rational(1, 2**39))
+    sink_squares = [[] for _ in range(4)]
+    for channel, matrices in enumerate((chi, mixing, [x*gamma[0] for x in chi])):
+        row = sp.Matrix(4,12,lambda i,j: matrices[j%3][i,j//3])
+        slab = stored[12:24,:] if channel==0 else (stored[24:36,:]-stored[:12,:])/2
+        entries = -side**3*row*slab
+        for col in range(4):
+            sink_squares[col].extend(sp.simplify(abs(entries[spin,col])**2) for spin in range(4))
     residual = rhs-dw*stored
     norm_squared = [sp.simplify(side**3*sum(abs(z)**2 for z in residual[:, j])) for j in range(4)]
     assert all(n > 0 for n in norm_squared)
@@ -130,7 +137,7 @@ def fixture(path, side, mass_sign=1):
                 v=sp.Matrix(loop[1:])
                 gram+=v*v.T
     second=(gram.trace()**2-(gram*gram).trace())/2
-    return values, norm_squared, second/(32*gram.trace())
+    return values, norm_squared, second/(32*gram.trace()), sink_squares
 
 
 def main():
@@ -143,7 +150,7 @@ def main():
     args = parser.parse_args()
     with tempfile.TemporaryDirectory() as tmp:
         root = Path(tmp)
-        values, residuals, gap = fixture(root/"input", args.side, args.spatial_endpoint or 1)
+        values, residuals, gap, sink_squares = fixture(root/"input", args.side, args.spatial_endpoint or 1)
         flags = ["-fopenmp"] if args.openmp else []
         subprocess.run([args.cxx, "-std=c++17", "-O2", "-fno-fast-math", "-ffp-contract=off",
                         *flags, str(HERE/"certify_fixture.cpp"), "-o", str(root/"test")], check=True)
@@ -151,13 +158,20 @@ def main():
         if args.spatial_endpoint is not None:
             command.append(str(args.spatial_endpoint))
         lines = subprocess.check_output(command, text=True,
-                                       env={**os.environ, "OMP_NUM_THREADS": "2"}).splitlines()
+                                       env={**os.environ, "OMP_NUM_THREADS": "2", "WARD_TEST_SINK_BOUNDS": "1"}).splitlines()
         if args.spatial_endpoint is not None:
             tag,hex_gap=lines.pop(0).split()
             assert tag=="spatial_gap"
             lower=sp.Rational(float.fromhex(hex_gap))
             assert 0 <= gap-lower < sp.Rational(1,10**12) and lower > sp.Rational(1,2592)
             print(f"Spatial gap bound encloses the rational fixture from below: {gap}")
+        for col in range(4):
+            tag, index, *bounds=lines.pop(0).split()
+            assert tag=="sink_bounds" and int(index)==col and len(bounds)==12
+            for squared, bound in zip(sink_squares[col], bounds):
+                upper=sp.Rational(float.fromhex(bound))
+                assert squared <= upper**2 < squared+sp.Rational(1,10**9)
+        print("48 exact complex sink magnitudes enclosed")
         assert len(lines) == 7
         for col, line in enumerate(lines[:4]):
             label, index, upper = line.split()
