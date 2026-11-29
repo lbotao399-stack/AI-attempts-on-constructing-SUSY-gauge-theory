@@ -1,0 +1,27 @@
+{
+  "lean": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "october_submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "source_sha256": "4bd8e010ee230e00302577bd44577468e11d5214096de8f98b6ee4a995a885a4",
+  "recovered_import_sha256": "47edcebd879cbc15659dea51fd276c0760f2e90497d2640bc9cefc22ebbbd6b8",
+  "builds": {
+    "clean": {
+      "exit": 0,
+      "object_sha256": "d8b6b461954c67f13aa097308f0a14296f812d4629719b1bc6b7bdd99fa27eb7",
+      "axiom_report": "'OctoberRecovery.density_incoming_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "release": {
+      "exit": 0,
+      "object_sha256": "d8b6b461954c67f13aa097308f0a14296f812d4629719b1bc6b7bdd99fa27eb7",
+      "axiom_report": "'OctoberRecovery.density_incoming_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    }
+  },
+  "push_source_sha256": "df7e045d7ba8d9e8968025fb37b04af9634ed85bca8efbefc1f1032c29b16018",
+  "recovered_import_source": {
+    "commit": "e0e4f72639e84002fb0f0be4a149721ce29d8c09",
+    "path": "n1/research/october_ym_majorana_20261124/october/OctoberOutputComparison.lean",
+    "sha256": "180816ed7773cb02a3c88989575bad97fd84d1955029d1669cf00040cda7e417"
+  },
+  "block_source_sha256": "f6c75b9e072cf30c89a7a5974d62584d37e429cc575f0c2203dea0a6a7a3c341",
+  "compile_command": "lean -j1 --root=<packet> -o <out>/OctoberIncomingComparison.olean <packet>/OctoberIncomingComparison.lean",
+  "import_path": "Place the recovered OctoberOutputComparison object and its dependencies before the original library in LEAN_PATH for each build."
+}
