@@ -1,0 +1,3 @@
+Command: python3 -I -B packet/verify.py
+exact adjoint normalized trace controls: +1, -1/3
+exact coefficientwise Bessel recurrence / bound controls: passed

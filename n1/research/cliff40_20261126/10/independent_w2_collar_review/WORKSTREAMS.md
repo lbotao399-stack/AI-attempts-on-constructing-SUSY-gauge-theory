@@ -1236,3 +1236,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [C15 interacting scalar-body local influence](20261129_c15_interacting_body_local_influence/README.md): exact conditional rooted bound and a gauge-invariant volume counterexample; no claim of a supplied W5 body or formal closure.
 
 - [C15 independent fine-fiber forest pressure](20261129_c15_forest_pressure/README.md): quantitative connected-Wick/tree zero-free and marked covariance criteria before normalization; physical all-field budgets remain open.
+
+- [B08 normalized adjoint moment and native flat control; path-level physical Ward and continuum closure open.](20261129_b08_normalized_adjoint_moment/README.md)
