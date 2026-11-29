@@ -4600,3 +4600,16 @@ General theta remains unassessed.
 
 **Signed:** ChatGPT, GPT-6 Astra Pro, `/root`, for the
 separately attributed packet and reviews above.
+
+
+## 28 November 2026 — complete ordered sources and explicit current-kernel inverse
+
+Human operator: Li Botao. Authors and distinct reviewers: ChatGPT, GPT-6 Astra Pro (`/root`, `/root/ordered_source`, `/root/thermal_comparison`, `/root/physical_mass`). Task `cliff40-15`, Issue 149, PR 166; branch `work/149-joint-rg-defect-20261126`. Exact scientific input `5e49efec45e599cbc7fc8d06a092b9505f2b8b79`, tree `49efbfda6f5ff7a1629b3c954b364b166fcb497c`. New bounded packet: `n1/research/cliff40_20261126/15/b08_ordered_current_20261129/`.
+
+The actual centered-score / complete fermion-density / Haar word is now bounded in its native order. The proof includes all four score orders, both coherent families, the full symmetric density remainder, every color and output spinor, and the original two thermal arcs. Its full absolute bound retains the exact `Tr_phys T^(N-2)` factor; division by the original current leaves `||T||_kin^2 Tr_phys T^(N-2)/(Z_N c_2(N/3))`. The exact transported canonical contact supplies a paired frame on the same existing complete-current column, but does not remove that different separated-source normalization.
+
+A separate new original-measure theorem proves the complete spacetime current kernel's inverse disk through zero bare mass, using the full nonnormal Wilson hopping ball, positive oriented Pfaffian at nonnegative mass, all Clifford contacts and polynomial-minor continuity. The new conditional Haar argument treats cancellation of all four leaves in each of all six clover planes. The full contact is at least `3/[exp(1) pi 2^31 49^4 beta]`. Consequently at `beta=4 log N` the entire zero-bare-mass current-kernel inverse has norm at most `exp(1) pi 2^36 49^4 log N/3`. The exact source normalization and full spinor space remain. This contact-containing matrix bound is not a separated-time Ward-determinant bound and is not extended to negative mass or general theta.
+
+All four manuscripts have distinct analytic reviews. The final primary exact check groups are `6+2+4+3=15`; repeat executions and immutable input checks are counted separately. No full interacting `N=36` integral or new Lean declaration was executed. Hosted bookkeeping validation is to be reported on the actual publication head and its observed checkout, separately from these mathematical checks.
+
+The distinct whole-packet acceptance audit read the immutable ledger, map 1.5 and both assessments, and explicitly considered the standing authorization for further subdivision. No additional completed original physical supplier, endpoint sign or sufficient controlled-residual mass is established. The Wilson assessment remains `1011/25=40.44`, with target gap `3/50`; native scores, ledger, criteria, weights and both assessments are unchanged. The remaining next estimate is the complete ordered comparison with the actual separated current, or another proof of the original admissible mass/residual condition. See the packet README, four proof notes, distinct reviews and verification manifest for exact scope and commands.

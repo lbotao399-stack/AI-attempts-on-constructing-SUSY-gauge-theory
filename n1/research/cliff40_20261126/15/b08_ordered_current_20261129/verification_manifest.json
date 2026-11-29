@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "input_commit": "5e49efec45e599cbc7fc8d06a092b9505f2b8b79",
+  "input_tree": "49efbfda6f5ff7a1629b3c954b364b166fcb497c",
+  "date": "2026-11-28",
+  "timezone": "America/Los_Angeles",
+  "human_operator": "Li Botao",
+  "AI_system": "ChatGPT, GPT-6 Astra Pro",
+  "branch": "work/149-joint-rg-defect-20261126",
+  "task": "cliff40-15",
+  "issue": 149,
+  "pull_request": 166,
+  "scope": "complete ordered sources and complete spacetime current inverse; separated physical mass condition unproved",
+  "exact_mathematical_check_groups": 15,
+  "input_pin_checks_and_replays_counted_separately": true,
+  "python": "3.12.14",
+  "sympy": "1.14.0",
+  "score_before": "1011/25",
+  "score_after": "1011/25",
+  "new_credit": "0",
+  "target": "81/2",
+  "gap": "3/50",
+  "unchanged_authoritative_blobs": {
+    "n1/milestones/ledger.json": "907edb7ca9bf348b5ca547bb87503470527a657d",
+    "n1/milestones/B08_refinement_1_5.md": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+    "n1/milestones/assessment.json": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+    "coordination/assessment.json": "378c320d152b09b8a3c6e5e20277fe6c76e2510b"
+  },
+  "discussion_append": {
+    "path": "AGENT-DISCUSSION.md",
+    "original_bytes": 380747,
+    "original_git_blob": "06a807d7ef4306fedb6716de450c07f5f339e73f",
+    "original_sha256": "5951a75d0b014578475db6e697419061f74bb63840086a7375954ce09ef51747",
+    "added_bytes": 3043,
+    "prefix_preserved": true,
+    "result_git_blob": "5a9af0f0629941fc2b0f8df08adff80cf6be5b23"
+  },
+  "full_interacting_N36_integral_executed": false,
+  "Lean": "no new declarations or build",
+  "hosted_validation": "separate post-publication check; see PR166 for observed head, checkout and result",
+  "files_excluding_this_manifest": [
+    {
+      "path": "README.md",
+      "bytes": 7317,
+      "sha256": "9976b2c879c9d95b4d8efa647dd96c26baf2d5a6bf9ee0f8dce0f50485b35bfa",
+      "git_blob_sha1": "e4da04754776ca516592669d65075cc7f2d1e0ca"
+    },
+    {
+      "path": "WORK_PACKET.md",
+      "bytes": 3418,
+      "sha256": "5f060b923585a56e77225081c588ecc284788e5c67be447295e3e59a6f596ab9",
+      "git_blob_sha1": "a5ecc1db8e55fbd10bf7e80e85997bc597e1fb6e"
+    },
+    {
+      "path": "contact/explicit_full_current_inverse_bound.md",
+      "bytes": 12959,
+      "sha256": "cbde65b3a09fdfd56ae5f1c176181371836ad07049e0e6b95010979a8817cf13",
+      "git_blob_sha1": "cba8a2649febde7106c99f7fea5d30c8a7a43b5f"
+    },
+    {
+      "path": "contact/inputs/conditional_angular_density.md",
+      "bytes": 12439,
+      "sha256": "a95908f28146e2761bcdccd206ca74aade6e7eeb900c8229c8f24ad0115516a5",
+      "git_blob_sha1": "0b2c221f2abd5a6dc5f7b3740922d7f1220f0f41"
+    },
+    {
+      "path": "contact/source_registry.json",
+      "bytes": 1143,
+      "sha256": "5b724467ba83341bc01a9e74556692916c877c3207fae48b070dcd131f31dd8c",
+      "git_blob_sha1": "4f23c0c776bbcdfd63f21faf5def25cfe4d13e52"
+    },
+    {
+      "path": "physical/all_plane_contact_geometry_checks.json",
+      "bytes": 3602,
+      "sha256": "82ccdd98f9b416e2bb1e3a9155f1dc50a0247cd7a0d1cfb84e9af5748e9f9321",
+      "git_blob_sha1": "312d063ae1d04cd5d334c8f97f3b165ce71dbcc6"
+    },
+    {
+      "path": "physical/full_spacetime_current_coercivity.md",
+      "bytes": 15955,
+      "sha256": "b2ab690a652a3dad3be7d500bfbfa93a4f0a8cf581323e857d42f82456d19516",
+      "git_blob_sha1": "bc17752d1af35613bfd37ce96ba31039c94e5bb9"
+    },
+    {
+      "path": "physical/full_spacetime_current_coercivity_checks.json",
+      "bytes": 2798,
+      "sha256": "b180756b894de9a5692e9f08f07e95a0a0264c6c50d00dff51f254f0734eddf5",
+      "git_blob_sha1": "d246da63287cc9c7f5d7642fa7025a1444ac2a8a"
+    },
+    {
+      "path": "physical/inputs/admissible_pure_electric_currents.md",
+      "bytes": 18369,
+      "sha256": "a5f371d5d9e56acc0dfa7dd3111da486d744aeed7356f868037a7cb3eecf5f3b",
+      "git_blob_sha1": "e6eb33d435a5c88001c589b893f9b4449527cc37"
+    },
+    {
+      "path": "physical/inputs/current_and_ward.md",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "git_blob_sha1": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5"
+    },
+    {
+      "path": "physical/inputs/original_condition.md",
+      "bytes": 15030,
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "git_blob_sha1": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba"
+    },
+    {
+      "path": "physical/inputs/physical_current_discrete_wronskian.md",
+      "bytes": 17900,
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528",
+      "git_blob_sha1": "fea56c07aefea11f69174a4652f3d9c40f340e37"
+    },
+    {
+      "path": "physical/inputs/physical_wronskian_verifier.py",
+      "bytes": 16344,
+      "sha256": "74279a527950c91d04bc41972df0c1728816d27c962de54db2c4a1da5b9fd9e0",
+      "git_blob_sha1": "db0d0723ea1ce1f5a73b154def03da2fd6b5f2e5"
+    },
+    {
+      "path": "physical/inputs/positive_mass_contact.md",
+      "bytes": 10387,
+      "sha256": "a2981f43fdd16c5ce07f74577e062d63fbac7d9015819271d12d61218c8c1d64",
+      "git_blob_sha1": "80ff6b6517f5e697022eba4751a2b6769a8e8566"
+    },
+    {
+      "path": "physical/source_registry.json",
+      "bytes": 2585,
+      "sha256": "f231255c941b6ec3b19bba7b827d596232f2c22024ff975f67c2bf03697e3b99",
+      "git_blob_sha1": "46d6fa9dbb6e0dd66c2645d8b98b7e8930e49df4"
+    },
+    {
+      "path": "physical/verify_all_plane_contact_geometry.py",
+      "bytes": 7316,
+      "sha256": "5ebef9108b83c090e106a116d31da096520ccbd97a1d9a22cb14e6d4a60f82f1",
+      "git_blob_sha1": "7cb1cedca580a74eb4c967a72fac872f041e3865"
+    },
+    {
+      "path": "physical/verify_full_spacetime_current_coercivity.py",
+      "bytes": 8505,
+      "sha256": "475c29d9b03a56afa14f8838a60b03dcbb11698db021e1888eeadc730720121c",
+      "git_blob_sha1": "7e5715121c063999a8cd7a87bc78b09bb116a3aa"
+    },
+    {
+      "path": "review_source_frame.md",
+      "bytes": 4691,
+      "sha256": "4fa6bf1b7a3b7a07c125b5f8509cf499e9f27e08912f537d94930909354c92a0",
+      "git_blob_sha1": "45179300097191a2e9c5da439db77a7fb2785876"
+    },
+    {
+      "path": "source/complete_ordered_remainder_bounds.md",
+      "bytes": 16799,
+      "sha256": "54c1a980dc3183029521d52fbb06ac174574f5e8da338b9f4f9a23781c4b1081",
+      "git_blob_sha1": "be63bd3cc749541b5d29a4d3d38b32f8adb5a915"
+    },
+    {
+      "path": "source/ordered_remainder_checks.json",
+      "bytes": 1202,
+      "sha256": "4d1877120fa7a0668cfb2adb924c800622580966fea26421559b206b09b8ad3c",
+      "git_blob_sha1": "c7eee99d60695113d28ff7e2998ce359b973072a"
+    },
+    {
+      "path": "source/review_full_spacetime_current_coercivity.md",
+      "bytes": 6574,
+      "sha256": "89471ada77d5ce889d582784f02257980102d69654b98658ddc01dc0124eb051",
+      "git_blob_sha1": "227f74f80920e8940c24756434ee43ad74b05d6b"
+    },
+    {
+      "path": "source/verify_ordered_remainder_algebra.py",
+      "bytes": 7149,
+      "sha256": "63dafcc683634a566070764e3b751fc46ca9984c60ed04fea45d322b83357b8f",
+      "git_blob_sha1": "01c180766df0990c2da6443c9961c91d0d5551ba"
+    },
+    {
+      "path": "source/whole_packet_acceptance_review.md",
+      "bytes": 13785,
+      "sha256": "1a6099daac45349240201d92c7c0e106c00f3974210629f4f5481bbcb3173c7d",
+      "git_blob_sha1": "308391ebf237da63fd56f1d4c225f7d2b1cc0312"
+    },
+    {
+      "path": "thermal/full_transfer_source_frame.md",
+      "bytes": 14020,
+      "sha256": "4e650b8963455def2d7280fa33a6fbd43232fcafb14c36a2f0cd49a5b98d4d3b",
+      "git_blob_sha1": "1b2c6356f66fca327975067dedbea06e9d0bf77d"
+    },
+    {
+      "path": "thermal/inputs/exact_kinetic_placement.md",
+      "bytes": 13002,
+      "sha256": "e9f8d1749b1fddeccd31f37e01eeb3f70a2318e54cdce45e8b77e759cabed920",
+      "git_blob_sha1": "e28de0d620e754a6f6b657abe6eea04a14abf6ca"
+    },
+    {
+      "path": "thermal/inputs/full_transfer_canonical_row_inequality.md",
+      "bytes": 15823,
+      "sha256": "93c7c2a10960618a687bb3355a9eaa0b2d6757c2bd77f68474f09791082fac64",
+      "git_blob_sha1": "ffcab8f902879e06b6bbc01caf63acfb6e30aaf6"
+    },
+    {
+      "path": "thermal/inputs/polynomial_full_current_response.md",
+      "bytes": 25730,
+      "sha256": "acd1864c37695048a1fb5bde78cb8810b98f31a8a1c46aa3d080da81a05feb60",
+      "git_blob_sha1": "30eacc3a0a63b289689f6081e673376358205ea8"
+    },
+    {
+      "path": "thermal/inputs/source_transfer_theorem.md",
+      "bytes": 23939,
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+      "git_blob_sha1": "75324f1cb1179284b54652d2eb2dc8f16e2087a5"
+    },
+    {
+      "path": "thermal/review_explicit_current_inverse_bound.md",
+      "bytes": 8497,
+      "sha256": "ae0a3d3fb970c5e695d9a2635341521bccc34e29307a5b5633bf285d336d003d",
+      "git_blob_sha1": "a054ff73fa4f2088c369fd88abf1af88d6a4b15a"
+    },
+    {
+      "path": "thermal/review_ordered_remainder.md",
+      "bytes": 7786,
+      "sha256": "9a1ac0246f54a35a0a0e957dd638559340f4c5b77b7e952dbfc09f952c6ecc8a",
+      "git_blob_sha1": "f14f315ee14efdbc675f64a5208f516fd342145a"
+    },
+    {
+      "path": "thermal/source_frame_checks.json",
+      "bytes": 773,
+      "sha256": "10313011fb127f46e977d221ef96869401addf9cf73bc043cc53c27283895453",
+      "git_blob_sha1": "d018e49b6196cb341326a232c49ffdbc312306fd"
+    },
+    {
+      "path": "thermal/source_registry.json",
+      "bytes": 1833,
+      "sha256": "2c628d7d7f014b98513e2115c289def2ebb2281af5e7085d476015b013fa6368",
+      "git_blob_sha1": "8a819fcbcce8d8d430c99a96b4b9dc05ed264abf"
+    },
+    {
+      "path": "thermal/verify_source_frame.py",
+      "bytes": 5848,
+      "sha256": "11ed717b74f2cf3a4cd52d2487051c6eacd8f162eb43935d8de420a5512218c6",
+      "git_blob_sha1": "7d5c6cb1d50fbcaa9002398352a9003b34b01336"
+    },
+    {
+      "path": "verification_receipt.json",
+      "bytes": 9843,
+      "sha256": "e178d280e35aa9fce0c2a6366a81e631fe4f861ec4363c2db52abcc3d48510b3",
+      "git_blob_sha1": "a6ec17b996d5c88205e0a277bdb416f422c88314"
+    }
+  ]
+}

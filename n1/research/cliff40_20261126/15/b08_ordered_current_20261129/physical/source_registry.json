@@ -1,0 +1,54 @@
+{
+  "schema": "original_source_registry_v1",
+  "input_commit": "5e49efec45e599cbc7fc8d06a092b9505f2b8b79",
+  "sources": [
+    {
+      "path": "n1/research/stage35_20261124/currents/positive_mass_contact.md",
+      "cached_path": "inputs/positive_mass_contact.md",
+      "commit": "5e49efec45e599cbc7fc8d06a092b9505f2b8b79",
+      "git_blob": "80ff6b6517f5e697022eba4751a2b6769a8e8566",
+      "bytes": 10387,
+      "sha256": "a2981f43fdd16c5ce07f74577e062d63fbac7d9015819271d12d61218c8c1d64"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_running_mass_20261128/thermal_mass_sign/admissible_pure_electric_currents.md",
+      "cached_path": "inputs/admissible_pure_electric_currents.md",
+      "commit": "5e49efec45e599cbc7fc8d06a092b9505f2b8b79",
+      "git_blob": "e6eb33d435a5c88001c589b893f9b4449527cc37",
+      "bytes": 18369,
+      "sha256": "a5f371d5d9e56acc0dfa7dd3111da486d744aeed7356f868037a7cb3eecf5f3b"
+    },
+    {
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "cached_path": "inputs/current_and_ward.md",
+      "commit": "5e49efec45e599cbc7fc8d06a092b9505f2b8b79",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/physical_current_discrete_wronskian.md",
+      "cached_path": "inputs/physical_current_discrete_wronskian.md",
+      "commit": "5e49efec45e599cbc7fc8d06a092b9505f2b8b79",
+      "git_blob": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+      "bytes": 17900,
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/sources/original_condition.md",
+      "cached_path": "inputs/original_condition.md",
+      "commit": "5e49efec45e599cbc7fc8d06a092b9505f2b8b79",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "bytes": 15030,
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_signal/determinant/verify_physical_current_discrete_wronskian.py",
+      "cached_path": "inputs/physical_wronskian_verifier.py",
+      "commit": "5e49efec45e599cbc7fc8d06a092b9505f2b8b79",
+      "git_blob": "db0d0723ea1ce1f5a73b154def03da2fd6b5f2e5",
+      "bytes": 16344,
+      "sha256": "74279a527950c91d04bc41972df0c1728816d27c962de54db2c4a1da5b9fd9e0"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "input_commit": "5e49efec45e599cbc7fc8d06a092b9505f2b8b79",
+  "immutable_sources": [
+    {
+      "local_path": "inputs/conditional_angular_density.md",
+      "repository_path": "n1/research/wilson_bare_coupling_window/README.md",
+      "input_commit": "7a44ebc9390f7c99a4be9e8adf090a20d219eef2",
+      "git_blob": "0b2c221f2abd5a6dc5f7b3740922d7f1220f0f41",
+      "bytes": 12439,
+      "sha256": "a95908f28146e2761bcdccd206ca74aade6e7eeb900c8229c8f24ad0115516a5"
+    },
+    {
+      "local_path": "../physical/inputs/positive_mass_contact.md",
+      "repository_path": "n1/research/stage35_20261124/currents/positive_mass_contact.md",
+      "input_commit": "5e49efec45e599cbc7fc8d06a092b9505f2b8b79",
+      "git_blob": "80ff6b6517f5e697022eba4751a2b6769a8e8566",
+      "bytes": 10387,
+      "sha256": "a2981f43fdd16c5ce07f74577e062d63fbac7d9015819271d12d61218c8c1d64"
+    }
+  ],
+  "same_packet_dependency": {
+    "path": "../physical/full_spacetime_current_coercivity.md",
+    "sha256": "b2ab690a652a3dad3be7d500bfbfa93a4f0a8cf581323e857d42f82456d19516",
+    "distinct_review": "../source/review_full_spacetime_current_coercivity.md"
+  }
+}

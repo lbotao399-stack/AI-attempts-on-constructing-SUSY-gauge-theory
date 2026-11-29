@@ -1,0 +1,139 @@
+{
+  "status": "PASS",
+  "exact_mathematical_check_groups": 3,
+  "groups": {
+    "all_six_original_clover_leaf_incidences": {
+      "planes": {
+        "01": {
+          "variable_bond_start": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "variable_bond_direction": 1,
+          "occurrences": [
+            [
+              0,
+              1,
+              1
+            ]
+          ]
+        },
+        "02": {
+          "variable_bond_start": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "variable_bond_direction": 2,
+          "occurrences": [
+            [
+              0,
+              1,
+              1
+            ]
+          ]
+        },
+        "03": {
+          "variable_bond_start": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "variable_bond_direction": 3,
+          "occurrences": [
+            [
+              0,
+              1,
+              1
+            ]
+          ]
+        },
+        "12": {
+          "variable_bond_start": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "variable_bond_direction": 2,
+          "occurrences": [
+            [
+              0,
+              1,
+              1
+            ]
+          ]
+        },
+        "13": {
+          "variable_bond_start": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "variable_bond_direction": 3,
+          "occurrences": [
+            [
+              0,
+              1,
+              1
+            ]
+          ]
+        },
+        "23": {
+          "variable_bond_start": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "variable_bond_direction": 3,
+          "occurrences": [
+            [
+              0,
+              1,
+              1
+            ]
+          ]
+        }
+      },
+      "periodic_alias_exclusion": "coordinate differences <=2, original N>=6",
+      "closed_original_leaves": 24
+    },
+    "full_color_quaternion_geometry_and_Wilson_link_degree": {
+      "color_coordinates_retained": 3,
+      "leaf_clover_coefficient": "1/2",
+      "adjoint_entries_degree_at_most": 2,
+      "endpoint_site_spin_color_positions": 24,
+      "maximal_Pfaffian_matching_entries_using_bond": 12,
+      "conditional_vacuum_Pfaffian_degree_bound": 24,
+      "adjoint_chord_squared": "4*|u cross n|^2",
+      "full_clover_vector_sublevel_chord_radius": "4*sqrt(s)"
+    },
+    "integrated_angular_tail_and_six_plane_constants": {
+      "sublevel_probability": "<=4*M*s for 0<=s<=1/4",
+      "single_plane_mean_lower": "1/(8*M)",
+      "six_plane_mean_lower": "3/(4*M)",
+      "M_bound_for_beta_at_least_4": "e*pi*2^29*49^4*beta",
+      "actual_full_contact_lower": "3/(e*pi*2^31*49^4*beta)",
+      "zero_mass_full_current_inverse_upper": "e*pi*2^34*49^4*beta/3",
+      "fixed_running_family_inverse_upper": "e*pi*2^36*49^4*log(N)/3"
+    }
+  },
+  "immutable_angular_input": {
+    "commit": "7a44ebc9390f7c99a4be9e8adf090a20d219eef2",
+    "path": "n1/research/wilson_bare_coupling_window/README.md",
+    "packet_copy": "contact/inputs/conditional_angular_density.md",
+    "git_blob": "0b2c221f2abd5a6dc5f7b3740922d7f1220f0f41",
+    "sha256": "a95908f28146e2761bcdccd206ca74aade6e7eeb900c8229c8f24ad0115516a5",
+    "input_pin_counted_separately": true
+  },
+  "interacting_gauge_integral_executed": false,
+  "original_separated_current_norm_or_numerator_sign_proved": false,
+  "score_increment_claimed": 0,
+  "verifier_sha256": "5ebef9108b83c090e106a116d31da096520ccbd97a1d9a22cb14e6d4a60f82f1"
+}

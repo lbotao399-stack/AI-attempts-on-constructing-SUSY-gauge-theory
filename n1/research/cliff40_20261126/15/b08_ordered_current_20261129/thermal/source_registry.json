@@ -1,0 +1,37 @@
+{
+  "input_commit": "5e49efec45e599cbc7fc8d06a092b9505f2b8b79",
+  "inputs": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/source_transfer_theorem.md",
+      "input_commit": "5e49efec45e599cbc7fc8d06a092b9505f2b8b79",
+      "local_filename": "inputs/source_transfer_theorem.md",
+      "bytes": 23939,
+      "git_blob_sha1": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/physical/full_transfer_canonical_row_inequality.md",
+      "input_commit": "5e49efec45e599cbc7fc8d06a092b9505f2b8b79",
+      "local_filename": "inputs/full_transfer_canonical_row_inequality.md",
+      "bytes": 15823,
+      "git_blob_sha1": "ffcab8f902879e06b6bbc01caf63acfb6e30aaf6",
+      "sha256": "93c7c2a10960618a687bb3355a9eaa0b2d6757c2bd77f68474f09791082fac64"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/response/polynomial_full_current_response.md",
+      "input_commit": "5e49efec45e599cbc7fc8d06a092b9505f2b8b79",
+      "local_filename": "inputs/polynomial_full_current_response.md",
+      "bytes": 25730,
+      "git_blob_sha1": "30eacc3a0a63b289689f6081e673376358205ea8",
+      "sha256": "acd1864c37695048a1fb5bde78cb8810b98f31a8a1c46aa3d080da81a05feb60"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/exact_kinetic_placement.md",
+      "input_commit": "5e49efec45e599cbc7fc8d06a092b9505f2b8b79",
+      "local_filename": "inputs/exact_kinetic_placement.md",
+      "bytes": 13002,
+      "git_blob_sha1": "e28de0d620e754a6f6b657abe6eea04a14abf6ca",
+      "sha256": "e9f8d1749b1fddeccd31f37e01eeb3f70a2318e54cdce45e8b77e759cabed920"
+    }
+  ]
+}

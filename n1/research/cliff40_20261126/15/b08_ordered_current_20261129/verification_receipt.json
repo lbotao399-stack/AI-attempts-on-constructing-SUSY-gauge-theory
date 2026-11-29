@@ -1,0 +1,287 @@
+{
+  "input_commit": "5e49efec45e599cbc7fc8d06a092b9505f2b8b79",
+  "exact_mathematical_check_groups": 15,
+  "group_counts": [
+    6,
+    2,
+    4,
+    3
+  ],
+  "primary_results": [
+    {
+      "input_commit": "5e49efec45e599cbc7fc8d06a092b9505f2b8b79",
+      "scientific_scope": "Exact formal source-order algebra and complete bound bookkeeping; no physical integral or current-relative smallness check.",
+      "exact_check_groups": 6,
+      "all_passed": true,
+      "groups": [
+        {
+          "group": "annihilator_noncommutative_first_order_identity",
+          "passed": true,
+          "formal_coefficients": 2
+        },
+        {
+          "group": "creator_noncommutative_first_order_identity",
+          "passed": true,
+          "formal_coefficients": 2
+        },
+        {
+          "group": "potential_scalar_derivative_cancellation",
+          "passed": true
+        },
+        {
+          "group": "complete_epsilon_operator_schur_coefficient",
+          "passed": true,
+          "retained_epsilon_entries": 6,
+          "squared_bound": 4
+        },
+        {
+          "group": "both_thermal_arcs_and_holder_exponents",
+          "passed": true,
+          "trace_power": "N-2",
+          "transfer_norm_power": 2
+        },
+        {
+          "group": "complete_spinor_color_spatial_constants",
+          "passed": true,
+          "score_coefficient_squared": 10368,
+          "haar_coefficient": 72,
+          "relative_square_coefficient": 1119744,
+          "running_beta_square_coefficient": 69984
+        }
+      ]
+    },
+    {
+      "input_commit": "5e49efec45e599cbc7fc8d06a092b9505f2b8b79",
+      "exact_arithmetic": "rational",
+      "scientific_check_groups_passed": 2,
+      "verified_input_blobs": 4,
+      "groups": [
+        {
+          "name": "complete_six_mode_canonical_source_contacts",
+          "occupations": 64,
+          "fixed_density_contact_identities": 72,
+          "passed": true
+        },
+        {
+          "name": "noncommuting_full_transfer_and_gauge_dependent_source_contacts",
+          "auxiliary_gauge_coordinates": 2,
+          "occupations_per_coordinate": 64,
+          "transferred_contact_identities": 10,
+          "gauge_dependent_contact_identity": true,
+          "passed": true
+        }
+      ],
+      "full_interacting_N36_integral_executed": false,
+      "physical_current_relative_comparison_proved": false,
+      "new_credit_claimed": "0"
+    },
+    {
+      "status": "PASS",
+      "exact_mathematical_check_groups": 4,
+      "groups": {
+        "full_directional_hopping_coefficients": {
+          "directions": 4,
+          "all_spinor_positions": 4,
+          "unitary_transport_reduction": "exact"
+        },
+        "nonnormal_Wilson_and_composite_operator_disks": {
+          "free_noncommutative_identities": 5,
+          "normality_assumed": false
+        },
+        "complete_current_charge_sign_and_Clifford_contact": {
+          "colors": 3,
+          "curvature_planes_per_color": 6,
+          "uncontracted_spinor_positions": 4,
+          "independent_real_curvatures": 18,
+          "pseudoscalar_retained_before_reflection": true
+        },
+        "original_Pfaffian_reality_and_spatial_reflection": {
+          "full_reality_congruence": "exact",
+          "spatial_reflections": 3,
+          "full_charge_orientation_preserved": true
+        }
+      },
+      "input_pin_checks_separate_from_mathematical_groups": [
+        {
+          "path": "n1/research/stage35_20261124/currents/positive_mass_contact.md",
+          "git_blob": "80ff6b6517f5e697022eba4751a2b6769a8e8566",
+          "sha256": "a2981f43fdd16c5ce07f74577e062d63fbac7d9015819271d12d61218c8c1d64"
+        },
+        {
+          "path": "n1/research/cliff40_20261126/15/b08_running_mass_20261128/thermal_mass_sign/admissible_pure_electric_currents.md",
+          "git_blob": "e6eb33d435a5c88001c589b893f9b4449527cc37",
+          "sha256": "a5f371d5d9e56acc0dfa7dd3111da486d744aeed7356f868037a7cb3eecf5f3b"
+        },
+        {
+          "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+          "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+          "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+        },
+        {
+          "path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/physical_current_discrete_wronskian.md",
+          "git_blob": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+          "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528"
+        },
+        {
+          "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/sources/original_condition.md",
+          "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+          "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+        },
+        {
+          "path": "n1/research/cliff40_20261126/15/b08_signal/determinant/verify_physical_current_discrete_wronskian.py",
+          "git_blob": "db0d0723ea1ce1f5a73b154def03da2fd6b5f2e5",
+          "sha256": "74279a527950c91d04bc41972df0c1728816d27c962de54db2c4a1da5b9fd9e0"
+        }
+      ],
+      "full_interacting_integral_executed": false,
+      "separated_time_bound_or_mass_sign_claimed": false,
+      "score_increment_claimed": 0,
+      "proof_sha256": "b2ab690a652a3dad3be7d500bfbfa93a4f0a8cf581323e857d42f82456d19516",
+      "verifier_sha256": "475c29d9b03a56afa14f8838a60b03dcbb11698db021e1888eeadc730720121c"
+    },
+    {
+      "status": "PASS",
+      "exact_mathematical_check_groups": 3,
+      "groups": {
+        "all_six_original_clover_leaf_incidences": {
+          "planes": {
+            "12": {
+              "variable_bond_start": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "variable_bond_direction": 2,
+              "occurrences": [
+                [
+                  0,
+                  1,
+                  1
+                ]
+              ]
+            },
+            "13": {
+              "variable_bond_start": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "variable_bond_direction": 3,
+              "occurrences": [
+                [
+                  0,
+                  1,
+                  1
+                ]
+              ]
+            },
+            "23": {
+              "variable_bond_start": [
+                0,
+                0,
+                1,
+                0
+              ],
+              "variable_bond_direction": 3,
+              "occurrences": [
+                [
+                  0,
+                  1,
+                  1
+                ]
+              ]
+            },
+            "01": {
+              "variable_bond_start": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "variable_bond_direction": 1,
+              "occurrences": [
+                [
+                  0,
+                  1,
+                  1
+                ]
+              ]
+            },
+            "02": {
+              "variable_bond_start": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "variable_bond_direction": 2,
+              "occurrences": [
+                [
+                  0,
+                  1,
+                  1
+                ]
+              ]
+            },
+            "03": {
+              "variable_bond_start": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "variable_bond_direction": 3,
+              "occurrences": [
+                [
+                  0,
+                  1,
+                  1
+                ]
+              ]
+            }
+          },
+          "periodic_alias_exclusion": "coordinate differences <=2, original N>=6",
+          "closed_original_leaves": 24
+        },
+        "full_color_quaternion_geometry_and_Wilson_link_degree": {
+          "color_coordinates_retained": 3,
+          "leaf_clover_coefficient": "1/2",
+          "adjoint_entries_degree_at_most": 2,
+          "endpoint_site_spin_color_positions": 24,
+          "maximal_Pfaffian_matching_entries_using_bond": 12,
+          "conditional_vacuum_Pfaffian_degree_bound": 24,
+          "adjoint_chord_squared": "4*|u cross n|^2",
+          "full_clover_vector_sublevel_chord_radius": "4*sqrt(s)"
+        },
+        "integrated_angular_tail_and_six_plane_constants": {
+          "sublevel_probability": "<=4*M*s for 0<=s<=1/4",
+          "single_plane_mean_lower": "1/(8*M)",
+          "six_plane_mean_lower": "3/(4*M)",
+          "M_bound_for_beta_at_least_4": "e*pi*2^29*49^4*beta",
+          "actual_full_contact_lower": "3/(e*pi*2^31*49^4*beta)",
+          "zero_mass_full_current_inverse_upper": "e*pi*2^34*49^4*beta/3",
+          "fixed_running_family_inverse_upper": "e*pi*2^36*49^4*log(N)/3"
+        }
+      },
+      "immutable_angular_input": {
+        "commit": "7a44ebc9390f7c99a4be9e8adf090a20d219eef2",
+        "path": "n1/research/wilson_bare_coupling_window/README.md",
+        "packet_copy": "contact/inputs/conditional_angular_density.md",
+        "git_blob": "0b2c221f2abd5a6dc5f7b3740922d7f1220f0f41",
+        "sha256": "a95908f28146e2761bcdccd206ca74aade6e7eeb900c8229c8f24ad0115516a5",
+        "input_pin_counted_separately": true
+      },
+      "interacting_gauge_integral_executed": false,
+      "original_separated_current_norm_or_numerator_sign_proved": false,
+      "score_increment_claimed": 0,
+      "verifier_sha256": "5ebef9108b83c090e106a116d31da096520ccbd97a1d9a22cb14e6d4a60f82f1"
+    }
+  ],
+  "hosted_bookkeeping": "not yet recorded for the publication commit",
+  "full_interacting_N36_integral_executed": false,
+  "new_Lean_declaration": false,
+  "python": "3.12.14",
+  "sympy": "1.14.0"
+}

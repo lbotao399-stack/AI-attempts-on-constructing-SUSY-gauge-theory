@@ -1,0 +1,25 @@
+{
+  "input_commit": "5e49efec45e599cbc7fc8d06a092b9505f2b8b79",
+  "exact_arithmetic": "rational",
+  "scientific_check_groups_passed": 2,
+  "verified_input_blobs": 4,
+  "groups": [
+    {
+      "name": "complete_six_mode_canonical_source_contacts",
+      "occupations": 64,
+      "fixed_density_contact_identities": 72,
+      "passed": true
+    },
+    {
+      "name": "noncommuting_full_transfer_and_gauge_dependent_source_contacts",
+      "auxiliary_gauge_coordinates": 2,
+      "occupations_per_coordinate": 64,
+      "transferred_contact_identities": 10,
+      "gauge_dependent_contact_identity": true,
+      "passed": true
+    }
+  ],
+  "full_interacting_N36_integral_executed": false,
+  "physical_current_relative_comparison_proved": false,
+  "new_credit_claimed": "0"
+}

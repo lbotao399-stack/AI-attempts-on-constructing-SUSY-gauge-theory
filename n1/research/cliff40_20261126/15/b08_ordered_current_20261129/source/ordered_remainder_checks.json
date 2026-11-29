@@ -1,0 +1,42 @@
+{
+  "input_commit": "5e49efec45e599cbc7fc8d06a092b9505f2b8b79",
+  "scientific_scope": "Exact formal source-order algebra and complete bound bookkeeping; no physical integral or current-relative smallness check.",
+  "exact_check_groups": 6,
+  "all_passed": true,
+  "groups": [
+    {
+      "group": "annihilator_noncommutative_first_order_identity",
+      "passed": true,
+      "formal_coefficients": 2
+    },
+    {
+      "group": "creator_noncommutative_first_order_identity",
+      "passed": true,
+      "formal_coefficients": 2
+    },
+    {
+      "group": "potential_scalar_derivative_cancellation",
+      "passed": true
+    },
+    {
+      "group": "complete_epsilon_operator_schur_coefficient",
+      "passed": true,
+      "retained_epsilon_entries": 6,
+      "squared_bound": 4
+    },
+    {
+      "group": "both_thermal_arcs_and_holder_exponents",
+      "passed": true,
+      "trace_power": "N-2",
+      "transfer_norm_power": 2
+    },
+    {
+      "group": "complete_spinor_color_spatial_constants",
+      "passed": true,
+      "score_coefficient_squared": 10368,
+      "haar_coefficient": 72,
+      "relative_square_coefficient": 1119744,
+      "running_beta_square_coefficient": 69984
+    }
+  ]
+}
