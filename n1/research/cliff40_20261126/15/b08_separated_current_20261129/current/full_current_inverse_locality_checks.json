@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-29",
+  "timezone": "Asia/Shanghai",
+  "input_commit": "a1045ef91d6461db42e1b38ee3d5e332fe348456",
+  "script_sha256": "dd8a1dc1cdbfce1d2ca5d37f0fb9c301d652ae755e4be80cc15e67443a98169e",
+  "proof_sha256": "893050f3e8d8dfee0586992a704c6bd817d89fae1700a9e356868e69171d7599",
+  "exact_mathematical_check_groups": 3,
+  "exit_code": 0,
+  "stdout": "PASS 1: both nonnormal inverse-energy identities and the exact weighted resolvent identity\nPASS 2: signed-source energy absorption and all fixed-rate constants\nPASS 3: full inverse similarity, coercivity prefactors, and exact running-coupling substitution\n3 exact algebra groups passed; no finite-regulator integral was executed.\n",
+  "full_interacting_integral_executed": false,
+  "scope": "Exact formal algebra and rational constants; source probability and analytic hypotheses are reviewed in the written proof."
+}

@@ -1,0 +1,109 @@
+{
+  "scientific_input": "a1045ef91d6461db42e1b38ee3d5e332fe348456",
+  "input_tree": "7107fb01737cc04c1a378f4d5963f386e9d84f99",
+  "date": "2026-11-29",
+  "timezone": "Asia/Shanghai",
+  "scope": "n1/research/cliff40_20261126/15/b08_separated_current_20261129/",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 8358,
+      "sha256": "7e63561d861bffd4ecfb67022da87047610eb33a060aacbe274affba2c3a42e0",
+      "git_blob_sha1": "f26cf036d02c7e0103190bea976ba355341ae4d2"
+    },
+    {
+      "path": "WORK_PACKET.md",
+      "bytes": 3868,
+      "sha256": "10e2c4b9f9ef21f2b496a72106579cc495263c870b207f51cb6960129ce5afa6",
+      "git_blob_sha1": "8d739f52fb71f487553b8fbcf0d5df4e10fc7709"
+    },
+    {
+      "path": "conditioning/review_full_current_inverse_locality.md",
+      "bytes": 8114,
+      "sha256": "9ad21ea7fed378c9ca5809ae8dd0708e185b8276dadcd4881b9684216ec77f82",
+      "git_blob_sha1": "1dbf825f5b100420e7b50ecc21c9b3a69cf67c19"
+    },
+    {
+      "path": "conditioning/signed_mass_full_current.md",
+      "bytes": 15975,
+      "sha256": "f239eaa4b836180fd586d0df635bbf8649cca1afd7ad05076097a08638f5ea8b",
+      "git_blob_sha1": "2634ea6bd56539e7d01f2cfeccee40b97427fe65"
+    },
+    {
+      "path": "conditioning/signed_mass_full_current_checks.json",
+      "bytes": 1771,
+      "sha256": "feb4607d16e09ea3dbc596dce4cab8a371aa27c97c621fdd18bb8b180f57620a",
+      "git_blob_sha1": "e8d4cf20c82969a86d050d41129ccbf232d21641"
+    },
+    {
+      "path": "conditioning/source_registry.json",
+      "bytes": 1676,
+      "sha256": "4a063caa401ae12256277d22f8e86ab3dc64b95c936e93b0d66359a066cf8f62",
+      "git_blob_sha1": "3deec6ba5043bc7174eefa609341d0bb3ccc4c4f"
+    },
+    {
+      "path": "conditioning/verify_signed_mass_full_current.py",
+      "bytes": 5098,
+      "sha256": "4b20dc68c02cd4fca1b19a442f5707cc87c364b66647eb509189a5418bd15911",
+      "git_blob_sha1": "7af5c20236643f0e18258d99f08754ad1b6414da"
+    },
+    {
+      "path": "current/full_current_inverse_locality_checks.json",
+      "bytes": 885,
+      "sha256": "b524e421a78929f9a1ce923de87971229fb0c74e8b59c3405ed8d3664fc76892",
+      "git_blob_sha1": "32d5ed17d0a01ea20a3e6f689cdec804710eb115"
+    },
+    {
+      "path": "current/review_signed_conditioning_and_ratio.md",
+      "bytes": 10363,
+      "sha256": "4ad7966a0a77fd7ddc1bb92697eb90671b32cf9e55dbd549dc0759d95a3bbc53",
+      "git_blob_sha1": "c4b93cd4f8dc366f8bf463e1620b780ba3182fb4"
+    },
+    {
+      "path": "current/verify_full_current_inverse_locality.py",
+      "bytes": 5712,
+      "sha256": "dd8a1dc1cdbfce1d2ca5d37f0fb9c301d652ae755e4be80cc15e67443a98169e",
+      "git_blob_sha1": "bd2697c044b93aa3c676ca833268612f8a75b9b2"
+    },
+    {
+      "path": "full_current_inverse_locality.md",
+      "bytes": 10030,
+      "sha256": "893050f3e8d8dfee0586992a704c6bd817d89fae1700a9e356868e69171d7599",
+      "git_blob_sha1": "708b598aae1cb440487118f069a33e6d15618090"
+    },
+    {
+      "path": "verification_receipt.json",
+      "bytes": 1259,
+      "sha256": "ba6bf42b55eaa94feec208c377a0c26b1a696d33f951d9056663eebf3adcc953",
+      "git_blob_sha1": "5aeacf8e12921870c0716f7d28f6aecc7cc585e9"
+    },
+    {
+      "path": "ward/acceptance_input_excerpt.json",
+      "bytes": 48030,
+      "sha256": "bf9db12b55cee2d824af8f3c5020265652ffc4bfee0b08094b3bf97f32aed78f",
+      "git_blob_sha1": "39fe16e8ecf8799300b942e6dfdf2c9bd34f3d6a"
+    },
+    {
+      "path": "ward/actual_unmarked_ratio_growth.md",
+      "bytes": 13200,
+      "sha256": "f4a8fb719e8a1b9f24e40f6d77fddbcf6e4b54865cb46cb55235daeb1d0aabc4",
+      "git_blob_sha1": "6b2cbc21e3e46874051cd8281e3bf6c10c0b3e6c"
+    },
+    {
+      "path": "ward/whole_packet_acceptance_review.md",
+      "bytes": 20009,
+      "sha256": "4083cd88e861de55295e8f30ba2d6fb2ac99602cbd2f906750ac6e0d7e9baeb6",
+      "git_blob_sha1": "57429d88bfde6b6bf52f1d452164b0f2711415c2"
+    }
+  ],
+  "manifest_self_hash": "Excluded to avoid self-reference; publication tree binds the manifest.",
+  "excluded_scratch_inputs": "Read-only ward/inputs cache files; every cited immutable original remains in the parent repository tree.",
+  "exact_mathematical_groups": 6,
+  "unchanged_scientific_score": "1011/25",
+  "discussion_append": {
+    "original_blob": "5a9af0f0629941fc2b0f8df08adff80cf6be5b23",
+    "preserved_prefix_bytes": 383790,
+    "appended_bytes": 3401
+  },
+  "hosted_validation": "Actual submitted commit and checkout comparison reported separately in PR166."
+}

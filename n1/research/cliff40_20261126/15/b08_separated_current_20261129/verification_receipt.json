@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-29",
+  "timezone": "Asia/Shanghai",
+  "input_commit": "a1045ef91d6461db42e1b38ee3d5e332fe348456",
+  "runtime": {
+    "python": "3.12.14",
+    "sympy": "1.14.0"
+  },
+  "primary_verifiers": [
+    {
+      "script": "conditioning/verify_signed_mass_full_current.py",
+      "sha256": "4b20dc68c02cd4fca1b19a442f5707cc87c364b66647eb509189a5418bd15911",
+      "exit_code": 0,
+      "exact_groups": 3,
+      "stdout_sha256": "feb4607d16e09ea3dbc596dce4cab8a371aa27c97c621fdd18bb8b180f57620a"
+    },
+    {
+      "script": "current/verify_full_current_inverse_locality.py",
+      "sha256": "dd8a1dc1cdbfce1d2ca5d37f0fb9c301d652ae755e4be80cc15e67443a98169e",
+      "exit_code": 0,
+      "exact_groups": 3,
+      "stdout_sha256": "d6507a5de43cad29a47b574ba6ebbdfa843e44794f800f625728a9b55fc59c70"
+    }
+  ],
+  "exact_mathematical_check_groups": 6,
+  "distinct_immutable_input_hashes_checked": 4,
+  "separated_quotient": "Analytic proof and distinct nonauthor review; no numerical asymptotic test counted.",
+  "full_interacting_N36_integral_executed": false,
+  "new_Lean_declaration": false,
+  "new_credit": 0,
+  "score_exact": "1011/25",
+  "hosted_bookkeeping": "Reported separately for the actual submitted commit and observed checkout in PR166."
+}

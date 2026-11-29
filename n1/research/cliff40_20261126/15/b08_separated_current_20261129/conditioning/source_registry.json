@@ -1,0 +1,31 @@
+{
+  "input_commit": "a1045ef91d6461db42e1b38ee3d5e332fe348456",
+  "immutable_sources": [
+    {
+      "local_path": "../../b08_ordered_current_20261129/physical/full_spacetime_current_coercivity.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_ordered_current_20261129/physical/full_spacetime_current_coercivity.md",
+      "bytes": 15955,
+      "sha256": "b2ab690a652a3dad3be7d500bfbfa93a4f0a8cf581323e857d42f82456d19516"
+    },
+    {
+      "local_path": "../../b08_ordered_current_20261129/contact/explicit_full_current_inverse_bound.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_ordered_current_20261129/contact/explicit_full_current_inverse_bound.md",
+      "bytes": 12959,
+      "sha256": "cbde65b3a09fdfd56ae5f1c176181371836ad07049e0e6b95010979a8817cf13"
+    },
+    {
+      "local_path": "../../b08_ordered_current_20261129/contact/inputs/conditional_angular_density.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_ordered_current_20261129/contact/inputs/conditional_angular_density.md",
+      "bytes": 12439,
+      "sha256": "a95908f28146e2761bcdccd206ca74aade6e7eeb900c8229c8f24ad0115516a5",
+      "historical_commit": "7a44ebc9390f7c99a4be9e8adf090a20d219eef2"
+    },
+    {
+      "local_path": "../../b08_weighted_current_20261129/moments/inputs/historical_local_gauge_marginal.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_weighted_current_20261129/moments/inputs/historical_local_gauge_marginal.md",
+      "bytes": 18620,
+      "sha256": "398c00e96b43e7e5b73c9c3cbd88e969fbdfc99b89dcfddc58681a2cc84b3a9b",
+      "historical_commit": "ecf4bf18270a3bc73b8352c063baa08c694e0895"
+    }
+  ]
+}

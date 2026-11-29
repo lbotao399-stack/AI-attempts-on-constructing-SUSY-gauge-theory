@@ -1,0 +1,51 @@
+{
+  "input_commit": "a1045ef91d6461db42e1b38ee3d5e332fe348456",
+  "exact_mathematical_check_groups": 3,
+  "groups": [
+    {
+      "name": "exact_c26_and_running_tail_constants",
+      "status": "pass",
+      "c26_denominator": "335542704525 * 2^254056",
+      "sufficient_tail": "N >= c26^(-2), 3 divides N",
+      "c26_over_c24": "5764801/31561924",
+      "tail_integer_divisible_by_three": true
+    },
+    {
+      "name": "full_nonnormal_disk_and_inverse_disk_identities",
+      "status": "pass",
+      "normality_used": false,
+      "negative_mass_good_field_coefficient": "1/16",
+      "physical_contact_inverse_disk": "center 16, radius 16"
+    },
+    {
+      "name": "complete_source_absorption_and_physical_normalization",
+      "status": "pass",
+      "coefficient_before_relaxing": "617/10400",
+      "coefficient_used": "1/32",
+      "physical_contact_loss_at_eta_1_over_650": "324/325",
+      "inverse_bound_uses_absolute_contact_directly": true,
+      "running_inverse_coefficient": "exp(1) pi 2^38 49^4 log(N) / 3"
+    }
+  ],
+  "immutable_source_integrity": [
+    {
+      "local_path": "../../b08_ordered_current_20261129/physical/full_spacetime_current_coercivity.md",
+      "status": "pass"
+    },
+    {
+      "local_path": "../../b08_ordered_current_20261129/contact/explicit_full_current_inverse_bound.md",
+      "status": "pass"
+    },
+    {
+      "local_path": "../../b08_ordered_current_20261129/contact/inputs/conditional_angular_density.md",
+      "status": "pass"
+    },
+    {
+      "local_path": "../../b08_weighted_current_20261129/moments/inputs/historical_local_gauge_marginal.md",
+      "status": "pass"
+    }
+  ],
+  "full_interacting_integral_executed": false,
+  "separated_current_comparison_proved": false,
+  "new_credit_asserted": false
+}
