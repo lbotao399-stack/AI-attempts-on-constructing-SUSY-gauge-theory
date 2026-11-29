@@ -2,6 +2,8 @@
 
 OpenAI Codex, independent scientific review for issue 149, 29 November 2026. Use the original numerator $P=s_2\tau_1-s_1\tau_2$ and determinant $\widehat\delta=c_1\tau_2-c_2\tau_1$, with the two factors averaged independently over histories before multiplication.
 
+In the numerical and analytic formulas below $P$ and $\widehat\delta$ label products of the normalized one-history rows. In the original [raw-moment convention](../../b08_actual_tuning_20261128/tuning/sources/full_ward_numerator_calibration.md) these quantities are $P/Z_N^2$ and $\widehat\delta/Z_N^2$, with $Z_N$ the relevant one-history normalizer. All derivative bounds for a product use this normalization. Their common factor cancels from the mass ratio.
+
 ### Eight-sweep numerical orbits
 
 At $N=36$, seed 16000320, the degree-six return covers all 36 temporal origins of the field with untranslated SHA-256 `3b442a6acc75fe6fa95a206c67e683ca883ae673372d924cff67467979a6ee98`. Each original row already averages the source over the spatial origins and sums its sink. I verified every record CRC, the common field digest and the exact origin set. I averaged the dyadic coefficient endpoints degree by degree, averaged the individual residual and derivative error bounds, and applied interval Horner and its differentiated polynomial on the 32 cells $[-1+i/16,-1+(i+1)/16]$ in $x=2592m$. The [mass-curve residual formulas](../physical_period/replay_mass_curve.py) give

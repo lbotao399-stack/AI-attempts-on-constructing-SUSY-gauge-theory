@@ -15,10 +15,10 @@ The same proof applies to a genuine Haar restriction with gauge invariance, all 
 
 ### Ward rows and the October output
 
-On the eight-sweep period-36 cold neighborhood, the proof of the [complete-orbit theorem](complete_orbit.md) gives the intervals for the six averaged rows. Each individual point-source projection is bounded on both neighborhoods by $576\cdot2048N^{3/2}$. Adding the hot region to a cold conditional mean changes it by at most twice this number times $\exp(251+390q-bV)$, also when the two regions overlap. For $q\le bV/780$ this costs less than $2^{-100}$ at all the table entries. The optional class-bit observation in the complete-orbit proof changes each point-source mean by less than $2^{-50}$ with the bound $2048$ on the inverse. The cold tube error is below $2^{34}2^{-76}+2^{-53}$, leaving room inside $2^{-40}$ for the hot contribution. With two independent draws the [complete-cap replay](replay_complete_curve.py) therefore gives
+On the eight-sweep period-36 cold neighborhood, the proof of the [complete-orbit theorem](complete_orbit.md) gives the intervals for the six averaged rows. Each individual point-source projection is bounded on both neighborhoods by $576\cdot2048N^{3/2}$. Adding the hot region to a cold conditional mean changes it by at most twice this number times $\exp(251+390q-bV)$, also when the two regions overlap. For $q\le bV/780$ this costs less than $2^{-100}$ at all the table entries. The optional class-bit observation in the complete-orbit proof changes each point-source mean by less than $2^{-50}$ with the bound $2048$ on the inverse. The cold tube error is below $2^{34}2^{-76}+2^{-53}$, leaving room inside $2^{-40}$ for the hot contribution. With two independent draws the [complete-cap replay](replay_complete_curve.py) therefore gives the following bounds, where $Z_N$ is the one-history normalizer of the restricted physical measure,
 
 $$
--916\cdot10^{-18}<P<-890\cdot10^{-18},\qquad
+-916\cdot10^{-18}<P/Z_N^2<-890\cdot10^{-18},\qquad
 \frac{17}{50}<\frac{P}{\widehat\delta}<\frac9{25}.
 $$
 
@@ -30,3 +30,13 @@ python3 -B replay_complete_curve.py complete_cold36.xz center_field36.txt
 ```
 
 The unrestricted gauge integral also includes configurations outside both neighborhoods. The upper-side Ward sign on that complement remains open.
+
+## The complete cold orbit at period 42
+
+At $N=42$, seed 19290420 after sixteen sweeps, the [full set of 42 mass-polynomial records](cold42_sixteen.xz) has untranslated SHA-256 `e23f4da759695c0a83ebd165d59adaeac4bc3b5695288821c22244097b6d8f73` for its gauge field. It agrees with the independent surface-price export. Use the complete spacetime translation orbit, every conditional center lift, and independent histories. The normalized numerator is strictly increasing on $-1\le2592m\le1$. Throughout this cap,
+$$
+ -348\,10^{-17}<P/Z_N^2<-315\,10^{-17},\qquad
+ 28\,10^{-15}<\widehat\delta/Z_N^2<30\,10^{-15},\qquad
+ -121/1000<P/\widehat\delta<-111/1000 .
+$$
+Every temporal translate has the same Pfaffian and center partition. For each orbit row, first average the degree-six coefficients and their error bounds over all translates. The certified gap minus $1/2592$ exceeds $1/1024$. The 32nd surface-price bound exceeds $3/4$, so at $\beta=4\log42$ the factor per face is at most $42^{-6}$. With $q=80/42^6$, the [connected surface count](../reviews/center_surface_price.md) bounds the nonflat lift probability by $x/(1-x)<10^{-40}$ for $x=(6\cdot42^4/80)q^6/(1-q)$. Changing the two endpoint clovers on these lifts costs at most $2\cdot576\cdot1024$ times this probability per spin readout. A derivative in $2592m$ costs at most the additional factor $1024/2592$. The [rational replay](replay_cold42.py) propagates these errors before forming both ordered products on all 64 closed mass cells. The sign pertains to this measured translation orbit.
