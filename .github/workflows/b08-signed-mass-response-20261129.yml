@@ -23,9 +23,11 @@ jobs:
         with:
           persist-credentials: false
       - name: Install the pinned exact arithmetic dependency
-        run: python3 -m pip install --disable-pip-version-check sympy==1.14.0
+        run: |
+          python3 -m venv "$RUNNER_TEMP/b08-response-venv"
+          "$RUNNER_TEMP/b08-response-venv/bin/python" -m pip install --disable-pip-version-check sympy==1.14.0
       - name: Verify immutable inputs and replay the declared finite checks
-        run: python3 -I -B n1/research/cliff40_20261126/15/b08_signed_mass_response_20261129/verify_packet.py --replay
+        run: '"$RUNNER_TEMP/b08-response-venv/bin/python" -I -B n1/research/cliff40_20261126/15/b08_signed_mass_response_20261129/verify_packet.py --replay'
       - name: Record the checked commit and unchanged scope
         run: |
           git rev-parse HEAD
