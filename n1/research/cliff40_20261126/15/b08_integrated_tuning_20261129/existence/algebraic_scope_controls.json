@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "exact_control_groups": 3,
+  "groups": [
+    "persistent common factor and regular residual witnesses",
+    "isolated exceptional coupling with no small regular residual",
+    "interrupted connected signs despite valid seed and target signs"
+  ],
+  "epsilon": "1/2592",
+  "sympy": "1.14.0",
+  "physical_endpoint_integrals_evaluated": 0,
+  "claimed_score_increment": "0"
+}

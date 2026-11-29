@@ -1,0 +1,26 @@
+{
+  "input_commit": "926790a20b0a4c34694dc5d56a027a00891b66a7",
+  "input_tree": "fbcc0e1e94120ec773db2b34e3e9647bd78dabee",
+  "input_tree_truncated": false,
+  "input_blob_count": 3599,
+  "source_blobs": {
+    "n1/milestones/assessment.json": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+    "n1/milestones/B08_refinement_1_5.md": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+    "n1/research/cliff40_20261126/15/b08_actual_signal_20261128/genericity/actual_resultant_route_audit.md": "e1de1c351d9b1c8e29fdbfa3ac5cc1bbd8254307",
+    "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/scope/actual_admissibility_structure_audit.md": "953fb4fecd8de74fb0c3981183cdb0717147c131",
+    "n1/research/cliff40_20261126/15/b08_critical_control/scope/root_exit_review.md": "c377ca63398cf754295f747176967020bda22a35",
+    "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/inputs/compact_ward_root.md": "8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5",
+    "n1/research/cliff40_20261126/15/b08_massive_endpoints_20261128/reference/inputs/all_period_reference_determinant.md": "c239929abce5b30522320ee2889c30b3a3b1fab8",
+    "n1/research/cliff40_20261126/15/b08_numerator_conditioning/mass/full_ward_numerator_calibration.md": "7045cdbdfecc4a2fb134032bbe202d44d89764ef",
+    "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/inputs/absolute_original_determinant_anchor.md": "78763b28c179c38dea01e473f99fcab8df8c4a31",
+    "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/original_ward_common_zero_geometry.md": "878b4443251dbf02417eccb338b9781de718b051"
+  },
+  "protected_input_blobs": {
+    "n1/milestones/ledger.json": "907edb7ca9bf348b5ca547bb87503470527a657d",
+    "n1/milestones/assessment.json": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+    "n1/milestones/B08_refinement_1_5.md": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+    "coordination/assessment.json": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+    "AGENT-DISCUSSION.md": "af2baebd23970dc821240062346b1e4df55af436"
+  },
+  "scope": "Exact entries retrieved from the full immutable input tree. The local verifier checks recorded bytes; publication preservation is checked against the fetched output tree separately."
+}

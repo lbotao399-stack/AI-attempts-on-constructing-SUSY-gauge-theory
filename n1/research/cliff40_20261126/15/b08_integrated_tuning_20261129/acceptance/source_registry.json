@@ -1,0 +1,62 @@
+{
+  "input_commit": "926790a20b0a4c34694dc5d56a027a00891b66a7",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/acceptance_30",
+  "sources": [
+    {
+      "repository_path": "n1/milestones/assessment.json",
+      "local_path": "inputs/assessment.json",
+      "bytes": 19935,
+      "git_blob": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "sha256": "f0f123fa53f33598a67d0107a0eca899552d0a9cd756d60f76f276d54f7ed56c"
+    },
+    {
+      "repository_path": "n1/milestones/B08_refinement_1_5.md",
+      "local_path": "inputs/B08_refinement_1_5.md",
+      "bytes": 15408,
+      "git_blob": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+      "sha256": "38143a323e75d2f868cf3577ba5c2b6122204baf823ff10b6aee791e19d967b0"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_signal_20261128/genericity/actual_resultant_route_audit.md",
+      "local_path": "inputs/actual_resultant_route_audit.md",
+      "bytes": 7153,
+      "git_blob": "e1de1c351d9b1c8e29fdbfa3ac5cc1bbd8254307",
+      "sha256": "3b09e7650f62fb396375c0e6d400810aaed3a703918057782324d22944cec8f5"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/scope/actual_admissibility_structure_audit.md",
+      "local_path": "inputs/actual_admissibility_structure_audit.md",
+      "bytes": 8089,
+      "git_blob": "953fb4fecd8de74fb0c3981183cdb0717147c131",
+      "sha256": "a46d7cf47f59034c7e23503add7af3788d23df5faaeb4d65f8ba75f652089178"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_critical_control/scope/root_exit_review.md",
+      "local_path": "inputs/root_exit_review.md",
+      "bytes": 4015,
+      "git_blob": "c377ca63398cf754295f747176967020bda22a35",
+      "sha256": "1ec0a33231f645507605e418ec4fd2fb63e838918396ff1344536b8d375d4904"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/inputs/compact_ward_root.md",
+      "local_path": "inputs/compact_ward_root.md",
+      "bytes": 29345,
+      "git_blob": "8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5",
+      "sha256": "30c660d449399a152378a47e540893f78cef1e4fcf55fe7f5ec86e0edd699e62"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_massive_endpoints_20261128/reference/inputs/all_period_reference_determinant.md",
+      "local_path": "inputs/all_period_reference_determinant.md",
+      "bytes": 21197,
+      "git_blob": "c239929abce5b30522320ee2889c30b3a3b1fab8",
+      "sha256": "1da27522828a69b7a6988551099ed02d12f4751f4fc34330364bf175acca893f"
+    }
+  ],
+  "unchanged_ledger_pin": {
+    "path": "n1/milestones/ledger.json",
+    "git_blob": "907edb7ca9bf348b5ca547bb87503470527a657d",
+    "scope": "Current exact blob identity retrieved. Full contents were read and hashed by the independent PR206 audit; no repeat complete local ledger replay claimed here."
+  },
+  "score": "1011/25 = 40.44",
+  "ledger_modified": false
+}

@@ -1,0 +1,61 @@
+{
+  "input_commit": "926790a20b0a4c34694dc5d56a027a00891b66a7",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/tuned_family_30",
+  "sources": [
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_numerator_conditioning/mass/full_ward_numerator_calibration.md",
+      "local_path": "inputs/full_ward_numerator_calibration.md",
+      "git_blob": "7045cdbdfecc4a2fb134032bbe202d44d89764ef",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/926790a20b0a4c34694dc5d56a027a00891b66a7/n1/research/cliff40_20261126/15/b08_numerator_conditioning/mass/full_ward_numerator_calibration.md",
+      "sha256": "5a1ae0486b6a85c8a820f0b79307e6d11bfc9a8360bd40194cf8246e6b393aa7",
+      "bytes": 15486,
+      "exact_local_blob_match": true
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/inputs/absolute_original_determinant_anchor.md",
+      "local_path": "inputs/absolute_original_determinant_anchor.md",
+      "git_blob": "78763b28c179c38dea01e473f99fcab8df8c4a31",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/926790a20b0a4c34694dc5d56a027a00891b66a7/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/inputs/absolute_original_determinant_anchor.md",
+      "sha256": "a1085223da7cb504a152643c4ad9adec068eaeaba69ea4be6e68ec2afeda328a",
+      "bytes": 27274,
+      "exact_local_blob_match": true
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_massive_endpoints_20261128/reference/inputs/all_period_reference_determinant.md",
+      "local_path": "inputs/all_period_reference_determinant.md",
+      "git_blob": "c239929abce5b30522320ee2889c30b3a3b1fab8",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/926790a20b0a4c34694dc5d56a027a00891b66a7/n1/research/cliff40_20261126/15/b08_massive_endpoints_20261128/reference/inputs/all_period_reference_determinant.md",
+      "sha256": "1da27522828a69b7a6988551099ed02d12f4751f4fc34330364bf175acca893f",
+      "bytes": 21197,
+      "exact_local_blob_match": true
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/inputs/compact_ward_root.md",
+      "local_path": "inputs/compact_ward_root.md",
+      "git_blob": "8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/926790a20b0a4c34694dc5d56a027a00891b66a7/n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/inputs/compact_ward_root.md",
+      "sha256": "30c660d449399a152378a47e540893f78cef1e4fcf55fe7f5ec86e0edd699e62",
+      "bytes": 29345,
+      "exact_local_blob_match": true
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/original_ward_common_zero_geometry.md",
+      "local_path": "inputs/original_ward_common_zero_geometry.md",
+      "git_blob": "878b4443251dbf02417eccb338b9781de718b051",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/926790a20b0a4c34694dc5d56a027a00891b66a7/n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/original_ward_common_zero_geometry.md",
+      "sha256": "acd66485703e2d4f2982a25d0f12f99d20a39f3c8066bb224a266f18043739ef",
+      "bytes": 13784,
+      "exact_local_blob_match": true
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_signal_20261128/genericity/actual_resultant_route_audit.md",
+      "local_path": "inputs/actual_resultant_route_audit.md",
+      "git_blob": "e1de1c351d9b1c8e29fdbfa3ac5cc1bbd8254307",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/926790a20b0a4c34694dc5d56a027a00891b66a7/n1/research/cliff40_20261126/15/b08_actual_signal_20261128/genericity/actual_resultant_route_audit.md",
+      "sha256": "3b09e7650f62fb396375c0e6d400810aaed3a703918057782324d22944cec8f5",
+      "bytes": 7153,
+      "exact_local_blob_match": true
+    }
+  ],
+  "scope": "Conditional analytic coexistence bridge only; no actual connected physical endpoint signs supplied; score unchanged at 40.44."
+}

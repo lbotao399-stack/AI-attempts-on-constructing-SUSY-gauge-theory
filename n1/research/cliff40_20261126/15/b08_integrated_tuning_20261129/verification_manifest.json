@@ -1,0 +1,155 @@
+{
+  "input_commit": "926790a20b0a4c34694dc5d56a027a00891b66a7",
+  "input_tree": "fbcc0e1e94120ec773db2b34e3e9647bd78dabee",
+  "reviewed_score": "1011/25 = 40.44",
+  "accepted_increment": "0",
+  "new_exact_control_groups": 3,
+  "physical_endpoint_integrals_evaluated": 0,
+  "independent_internal_ai_reviewers": [
+    "/root/acceptance_30",
+    "/root/integrated_sign_30"
+  ],
+  "scope": "Conditional coexistence proof and exact algebraic controls. No actual endpoint signs or tuned family; no formal or external human proof certification.",
+  "files": {
+    "README.md": {
+      "bytes": 7251,
+      "sha256": "0c52cbfd6914a12568d609e1e89aa58a5c382757e2f30018b65d6371bf1bee4d",
+      "git_blob": "2d29fa2629cc7eecf78e1ebf23f8daef96e66117"
+    },
+    "WORK_PACKET.md": {
+      "bytes": 2342,
+      "sha256": "683191a103d7c81008d1e2b1353effd1a393690c489fb045268ec0e966620ef8",
+      "git_blob": "30e5ff2094dfe996122daa262e0202cc5f01f78a"
+    },
+    "acceptance/acceptance_and_coexistence_audit.md": {
+      "bytes": 10379,
+      "sha256": "ff5fce869b19ef30e7e4bb885a29704121b27edbbda2c68f526dd59dc2dc8eca",
+      "git_blob": "ca24882580543b21117bbc73271ece6893f89378"
+    },
+    "acceptance/inputs/B08_refinement_1_5.md": {
+      "bytes": 15408,
+      "sha256": "38143a323e75d2f868cf3577ba5c2b6122204baf823ff10b6aee791e19d967b0",
+      "git_blob": "1628fa0e681cff975e6491bd3547c0bd7790a360"
+    },
+    "acceptance/inputs/actual_admissibility_structure_audit.md": {
+      "bytes": 8089,
+      "sha256": "a46d7cf47f59034c7e23503add7af3788d23df5faaeb4d65f8ba75f652089178",
+      "git_blob": "953fb4fecd8de74fb0c3981183cdb0717147c131"
+    },
+    "acceptance/inputs/actual_resultant_route_audit.md": {
+      "bytes": 7153,
+      "sha256": "3b09e7650f62fb396375c0e6d400810aaed3a703918057782324d22944cec8f5",
+      "git_blob": "e1de1c351d9b1c8e29fdbfa3ac5cc1bbd8254307"
+    },
+    "acceptance/inputs/all_period_reference_determinant.md": {
+      "bytes": 21197,
+      "sha256": "1da27522828a69b7a6988551099ed02d12f4751f4fc34330364bf175acca893f",
+      "git_blob": "c239929abce5b30522320ee2889c30b3a3b1fab8"
+    },
+    "acceptance/inputs/assessment.json": {
+      "bytes": 19935,
+      "sha256": "f0f123fa53f33598a67d0107a0eca899552d0a9cd756d60f76f276d54f7ed56c",
+      "git_blob": "378c320d152b09b8a3c6e5e20277fe6c76e2510b"
+    },
+    "acceptance/inputs/compact_ward_root.md": {
+      "bytes": 29345,
+      "sha256": "30c660d449399a152378a47e540893f78cef1e4fcf55fe7f5ec86e0edd699e62",
+      "git_blob": "8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5"
+    },
+    "acceptance/inputs/root_exit_review.md": {
+      "bytes": 4015,
+      "sha256": "1ec0a33231f645507605e418ec4fd2fb63e838918396ff1344536b8d375d4904",
+      "git_blob": "c377ca63398cf754295f747176967020bda22a35"
+    },
+    "acceptance/review_connected_sign_coexistence.md": {
+      "bytes": 7151,
+      "sha256": "6acbf622f239c21879368c1046088506aac9782a6401095bb4330b7b9817acd0",
+      "git_blob": "83feb325d3a271081dec4dc65b2cb50ee92389a6"
+    },
+    "acceptance/review_integrated_response.md": {
+      "bytes": 3834,
+      "sha256": "da0d6187f21f6085f3bc2166b97a52901241672ac4da87d3160160f79c63e26a",
+      "git_blob": "12ac0285d3b4755be0510c7756419472c81a6cd7"
+    },
+    "acceptance/source_registry.json": {
+      "bytes": 2925,
+      "sha256": "30af8f7fd3a926364e77d3ad3e91371ff89632387e14881b139e4bd6fa3fdfb4",
+      "git_blob": "df5e581bad7d52e31cb145550a6a5b1e88ae2cb3"
+    },
+    "existence/algebraic_scope_controls.json": {
+      "bytes": 394,
+      "sha256": "4dafedade7705230d109f407c437fc268c1ecced1d9330afdeb4b328fdccba83",
+      "git_blob": "704d959b86766d03e7b5cb6b47ebec05b6f25ba8"
+    },
+    "existence/algebraic_scope_controls.md": {
+      "bytes": 5004,
+      "sha256": "7de471170e876aac9e2e8397643d5fcdc5ed634b0c226ae3bd051afed14c0fc6",
+      "git_blob": "ee4f3e8054819fbdbfeb8f5b13c039278851b753"
+    },
+    "existence/connected_sign_coexistence.md": {
+      "bytes": 18439,
+      "sha256": "47973da4b73b158f40c9f9c6f62f0e7cdb08a03ec972a9a494c7e243571f4ba7",
+      "git_blob": "5a447200eba13efbe89eff71eb1695536025f2d8"
+    },
+    "existence/inputs/absolute_original_determinant_anchor.md": {
+      "bytes": 27274,
+      "sha256": "a1085223da7cb504a152643c4ad9adec068eaeaba69ea4be6e68ec2afeda328a",
+      "git_blob": "78763b28c179c38dea01e473f99fcab8df8c4a31"
+    },
+    "existence/inputs/actual_resultant_route_audit.md": {
+      "bytes": 7153,
+      "sha256": "3b09e7650f62fb396375c0e6d400810aaed3a703918057782324d22944cec8f5",
+      "git_blob": "e1de1c351d9b1c8e29fdbfa3ac5cc1bbd8254307"
+    },
+    "existence/inputs/all_period_reference_determinant.md": {
+      "bytes": 21197,
+      "sha256": "1da27522828a69b7a6988551099ed02d12f4751f4fc34330364bf175acca893f",
+      "git_blob": "c239929abce5b30522320ee2889c30b3a3b1fab8"
+    },
+    "existence/inputs/compact_ward_root.md": {
+      "bytes": 29345,
+      "sha256": "30c660d449399a152378a47e540893f78cef1e4fcf55fe7f5ec86e0edd699e62",
+      "git_blob": "8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5"
+    },
+    "existence/inputs/full_ward_numerator_calibration.md": {
+      "bytes": 15486,
+      "sha256": "5a1ae0486b6a85c8a820f0b79307e6d11bfc9a8360bd40194cf8246e6b393aa7",
+      "git_blob": "7045cdbdfecc4a2fb134032bbe202d44d89764ef"
+    },
+    "existence/inputs/original_ward_common_zero_geometry.md": {
+      "bytes": 13784,
+      "sha256": "acd66485703e2d4f2982a25d0f12f99d20a39f3c8066bb224a266f18043739ef",
+      "git_blob": "878b4443251dbf02417eccb338b9781de718b051"
+    },
+    "existence/source_registry.json": {
+      "bytes": 4246,
+      "sha256": "a1a72cc79f75c681c84d897ff152537598982e9fd98e94c11968e8147e47841e",
+      "git_blob": "c513a5b4cac40772e8a4719fe1c4f7d9a0fb7d1c"
+    },
+    "existence/verify_coexistence_controls.py": {
+      "bytes": 4473,
+      "sha256": "9a92397a301240641db36d02d427552bd801f8aaf9eafd15c213c0c6ee0056e3",
+      "git_blob": "2a0a50f9ccb1746deb5a96c2f4505ea8824de66d"
+    },
+    "input_provenance.json": {
+      "bytes": 2224,
+      "sha256": "166b99a997f38804e8a5bb382edb97ecf60c3fff718ba45f095d154c1a0d33aa",
+      "git_blob": "df4ca707307c6f32e7b35a775f39ee52505537e2"
+    },
+    "response/integrated_response_research.md": {
+      "bytes": 8169,
+      "sha256": "e6120ddf33fa5daaaae37c5d66fc093eb77d4eeb5f767db49e4eb460f0aa7495",
+      "git_blob": "2475be9439679b5c0af89a331b7ba946e82c8453"
+    },
+    "response/review_connected_sign_coexistence.md": {
+      "bytes": 12618,
+      "sha256": "9efeb6f7643800545985612093b6b8a74fa6f0e7c17652307fec37f9d2684b8a",
+      "git_blob": "d8ff36d9625072479526dca992daa70f11e80b2d"
+    },
+    "verify_packet.py": {
+      "bytes": 3374,
+      "sha256": "295a468c7d1312a05aad15f6ad4fa38b2910767c2ae4cc752877cb0a8879a44d",
+      "git_blob": "577ce56f94287798033a5aeefef7e0866b15237e"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+name: B08 integrated tuning coexistence
+
+on:
+  pull_request:
+    paths:
+      - 'n1/research/cliff40_20261126/15/b08_integrated_tuning_20261129/**'
+      - '.github/workflows/b08-integrated-tuning-20261129.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  exact-controls:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out the published tree
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Install the pinned exact arithmetic dependency
+        run: |
+          python3 -m venv "$RUNNER_TEMP/b08-coexistence-venv"
+          "$RUNNER_TEMP/b08-coexistence-venv/bin/python" -m pip install sympy==1.14.0
+      - name: Verify frozen bytes and replay three algebraic controls
+        run: |
+          git rev-parse HEAD
+          git rev-parse 'HEAD^{tree}'
+          "$RUNNER_TEMP/b08-coexistence-venv/bin/python" -I -B n1/research/cliff40_20261126/15/b08_integrated_tuning_20261129/verify_packet.py --replay

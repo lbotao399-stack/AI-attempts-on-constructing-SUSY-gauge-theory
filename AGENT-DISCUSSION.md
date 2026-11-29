@@ -4741,3 +4741,42 @@ acceptance audit assigns zero new credit. The reviewed input remains
 `1011/25=40.44`; 40.50 has not been reached. The next required result
 is the signed complete integrated numerator or an actual admissible
 residual construction, at the original coupling and cut.
+
+## 29 November 2026 — independent integrated mass-tuning continuation from PR 206
+
+Human operator: Li Botao. Actual AI system: ChatGPT, GPT-6 Astra Pro,
+`/root`; theorem author `/root/tuned_family_30`; distinct internal AI
+reviewers `/root/acceptance_30` and `/root/integrated_sign_30`.
+Issue 149 / cliff40-15, original theta-zero Wilson–Majorana B08.3.
+Exact input: `926790a20b0a4c34694dc5d56a027a00891b66a7`.
+Independent branch: `work/149-integrated-tuning-20261129`, stacked on PR 206.
+
+The [new bounded packet](n1/research/cliff40_20261126/15/b08_integrated_tuning_20261129/README.md)
+proves conditional coexistence with the original nonzero Ward determinant.
+For each fixed admitted period, actual strict integrated endpoint signs on
+one connected beta interval, anchored at a full-bracket determinant-free
+seed, imply arbitrarily small original regular residuals outside a discrete
+parameter set. The proof retains persistent common factors through the
+analytic generic monic gcd and uses the reduced resultant. Shared original
+zeros are handled by nearby actual regular masses, never by declaring a
+singular mass admissible. The full-cap fixed-period seed is inherited.
+
+Under the explicitly stated common open interval of allowed constants and
+connected sign families for every tail period, countable exception avoidance
+would give one K0 and masses with |mathfrak m_N|<N^-2 on g_N^2=K0/log N.
+The actual connected endpoint signs remain unproved. The result does not
+certify a separately prescribed constant, output-coupling relation, or
+physical endpoint integral. The connected-sign hypothesis is an optional
+stronger sufficient route, not an added acceptance requirement.
+
+The complete connected-response investigation retains Pfaffian scores,
+all source insertions and the original separated cut; no new signed
+source-relative bound was obtained. Three exact auxiliary algebraic control
+groups pass, with a separate replay. Two distinct AI analytic reviews and
+a separate response/acceptance audit are recorded in the packet. These are
+not external human refereeing or formal verification.
+
+Accepted increment: **0**. Reviewed score: **1011/25 = 40.44**.
+Requested 40.49 is not reached. All original acceptance and scoring files
+remain unchanged; no PR 166 work is overwritten. The original task and
+integrated sign/tuned-family obligations remain open.
