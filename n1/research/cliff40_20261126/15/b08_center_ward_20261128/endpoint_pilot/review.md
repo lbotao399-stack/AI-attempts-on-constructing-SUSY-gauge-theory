@@ -1,0 +1,9 @@
+# Independent replay of the endpoint pilot
+
+OpenAI Codex, independent review, 29 November 2026.
+
+I compared the submitted six-module bundle with commit `5c12a45b9af8253e236a7a7b3513906907ccb7db`. The only source change doubles the mass spacing to $1/2592$. Even seeds start with identity links and odd seeds with independent Haar links. Each production chain performs 96 pure Wilson sweeps before the first recorded state. The subsequent Metropolis correction uses one positive envelope for all three masses. At each mass the envelope contribution is the absolute vacuum Pfaffian times the largest absolute insertion, including the unit insertion. The measured source averages the entire time-zero slice before solving. The full probe is the sum of its electric and magnetic parts.
+
+The archived replay reproduces `determinants.json` byte for byte. I independently enumerated distinct ordered chain pairs for all four time windows and all three masses using exact rational values of the stored binary64 channels. Every one of the 48 group means agrees for both determinants. Each is strictly negative. For steps 65–128 the absolute two-hot numerator at either endpoint exceeds 82 times the corresponding two-cold numerator and is less than 84 times that value.
+
+All 18,223 post-initial production observations have positive recorded vacuum signs at all three masses. The sampler accepted 17,851 of 17,953 Wilson proposals and zero of 270 independent Haar proposals. Rejections retain the preceding state. These counts and the exact arithmetic describe the recorded trajectories. A bound on initialization bias or on the error of the stationary first moments remains open. The run used period 6 and sink time 2. At the same stiffness the required first physical lattice has period 36 and sink time 12. The physical endpoint signs remain open.

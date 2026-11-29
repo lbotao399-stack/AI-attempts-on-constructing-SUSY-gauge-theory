@@ -90,3 +90,5 @@ The uniform estimates needed for the endpoint signs involve first moments on $\b
 [Exact leading volume rate of the positive and negative parts](absolute_weight.md). For both integrands and both prescribed endpoint masses, the logarithm of each part divided by $N^4\log\log N$ tends to $-9$. After physical normalization each lies between $e^{-CN^4}$ and $e^{CN^4}$. Their separate volumes and the common plaquette-action window still leave the integrated orientation open.
 
 [Cost of the independent temporal-plaquette sampler](proposal_cost.md). At either endpoint its relative variance for each sign part is bounded above and below exponentially in the four-volume. The lower bound comes from spatial plaquettes in the action range carrying the physical integral. The full endpoint sign still needs a separate estimate.
+
+[Side-six endpoint pilot](endpoint_pilot/README.md). At the two cap endpoints and zero mass, the separate 48-hot and 48-cold chain groups gave negative empirical Ward numerators and denominators in each common window. The final-window hot and cold numerator magnitudes differed by a factor exceeding 82. The required period family begins at 36.
