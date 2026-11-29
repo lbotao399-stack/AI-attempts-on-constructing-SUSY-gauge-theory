@@ -1266,3 +1266,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [B08 distinct-offset fallback bridge](20261129_b08_distinct_offset_bridge/README.md): original roll-crossing probabilities control exceptional holonomy on the explicitly scoped frame branch; full Ward sign not inferred.
 
 - [E07 decoupled physical heat prefactor](20261129_e07_decoupled_physical_heat_prefactor/README.md): volume-growing raw HS normalization even with Gauss exactly enforced; does not quantify the interacting system.
+
+- [C15 first averaged fixed-coupling gap](20261129_c15_first_averaged_gap/README.md): local Haar events and actual native tag normalization; m=0 only, no beta-uniform or interactive iteration claim.

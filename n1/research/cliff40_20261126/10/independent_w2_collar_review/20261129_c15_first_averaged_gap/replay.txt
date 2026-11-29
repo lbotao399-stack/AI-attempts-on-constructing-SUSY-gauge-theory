@@ -1,0 +1,3 @@
+Command: python3 -I -B packet/verify.py
+verified arbitrary branch replacement ratios, 7-link spatial witness, coercivity kappa 1/3888 Schur local 1/3889
+fixed-coupling local Haar factor >= (1/786432)^7 before finite-energy ratio
