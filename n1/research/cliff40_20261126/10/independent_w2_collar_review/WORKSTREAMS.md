@@ -1280,3 +1280,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [B08 unmarked Wilson Pfaffian half-plane certificate](b08_pfaffian_halfplane/README.md): nonnegative bare mass coefficients; negative-axis sign sectors counted by real modes only. Twelve exact temporal-sector controls; no marked numerator or actual sign bracket.
 
 - [B08 full winding Gram screening](b08_winding_gram_screen/README.md): all-direction gauge-covariant operator lower bound with exact flat examples beating temporal-only screening. No physical complement or marked endpoint certificate.
+
+- [B08 size limit of winding screen and fixed-loop alternative](b08_local_loops_limit/README.md): the previous sufficient screen provably cannot handle the fixed mass cap for N>=126; local noncommuting plaquettes give a separate lower bound without a size prefactor. No typical-law or current certificate.

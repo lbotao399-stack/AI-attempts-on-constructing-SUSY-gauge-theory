@@ -1,0 +1,1 @@
+6 exact plaquette blocks (Gram eigenvalues 5,5,8), 64 rational field checks, fixed-cap winding screen impossible from N=126
