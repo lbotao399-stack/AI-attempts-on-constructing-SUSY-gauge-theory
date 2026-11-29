@@ -1,0 +1,3 @@
+Command: python3 -I -B packet/verify.py
+12-component Gaussian quartic: coefficients [1, 30, 180, 120] rooted norm 1/100 single-site factor 227254501/225000000
+exact weighted-tail identity and uniform geometric majorant 9/14
