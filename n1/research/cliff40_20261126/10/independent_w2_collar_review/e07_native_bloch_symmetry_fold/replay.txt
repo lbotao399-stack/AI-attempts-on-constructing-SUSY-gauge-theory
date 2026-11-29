@@ -1,0 +1,3 @@
+PASS exact Gaussian-unit Clifford reflection, charge reality, gamma5
+PASS all 15552 directed primitive-cell bonds per reflection, both formal exponent variables q_coherent and q_probe, AP seam, marked endpoint exact swap only
+PASS exact 432 -> 168 orbit count; no k_j fold, no computation of sector inverses
