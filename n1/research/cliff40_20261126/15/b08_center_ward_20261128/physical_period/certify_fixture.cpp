@@ -33,6 +33,11 @@ int main(int argc,char** argv) {
             std::cout<<"sink_norms "<<col<<std::hexfloat;
             for(double v:cert.sink_norms(lattice,col)) std::cout<<" "<<v;
             std::cout<<std::defaultfloat<<"\n";
+            for(int ch=0;ch<3;++ch) {
+                auto dual=cert.dual_bounds(lattice,ch,col,x);
+                std::cout<<"dual_test "<<col<<" "<<ch<<std::hexfloat<<" "<<dual[0]<<" "<<dual[1]
+                         <<std::defaultfloat<<"\n";
+            }
             std::cout<<"sink_bounds "<<col<<std::hexfloat;
             for(double v:cert.sink_bounds(lattice,x)) std::cout<<" "<<v;
             std::cout<<std::defaultfloat<<"\n";

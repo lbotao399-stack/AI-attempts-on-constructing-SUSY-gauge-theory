@@ -264,6 +264,17 @@ class Certificate {
         }
     }
 
+    // D^dagger = J D J, where J interchanges the two spinor halves.
+    // Return the component of J L^dagger for the signed physical sink L.
+    Complex dual_component(int side,int site,int channel,int spin,int component) const {
+        int shift=site%side-side/3;
+        if((channel==0 && shift!=0) || (channel!=0 && std::abs(shift)!=1)) return {};
+        int slice=(channel==0 ? 1 : (shift<0 ? 2 : 3));
+        auto row=entry(slices[site/side][slice],channel,spin,(component/3+2)%4,component%3);
+        if(channel) row=half(shift<0 ? -row : row);
+        return {-row.re,row.im};
+    }
+
     static void check_iterate(const Field& x) {
         // Bound inputs before interval products; all finite intermediate bounds lie far below overflow.
         int invalid=0;
@@ -415,6 +426,55 @@ public:
         }
         for(auto& value:squared) value=up(std::sqrt(value));
         return squared;
+    }
+
+    Field dual_source(const Lattice& l,int channel,int spin) {
+        if(channel<0 || channel>=3 || spin<0 || spin>=4 || (grid && grid!=&l))
+            throw std::runtime_error("Invalid dual source");
+        if(!grid) setup(l);
+        Field rhs(l.volume);
+        #pragma omp parallel for schedule(static)
+        for(int space=0;space<l.volume/l.side;++space)
+            for(int shift=channel?-1:0;shift<=(channel?1:0);shift+=2) {
+                int x=space*l.side+l.side/3+shift;
+                for(int i=0;i<12;++i) {
+                    auto z=dual_component(l.side,x,channel,spin,i);
+                    rhs[x][i]={(z.re.lo+z.re.hi)*0.5,(z.im.lo+z.im.hi)*0.5};
+                }
+            }
+        return rhs;
+    }
+
+    std::array<double,2> dual_bounds(const Lattice& l,int channel,int spin,const Field& iterate) {
+        if(channel<0 || channel>=3 || spin<0 || spin>=4 || (grid && grid!=&l) ||
+           iterate.size()!=static_cast<std::size_t>(l.volume) || !environment_ok())
+            throw std::runtime_error("Invalid dual residual input");
+        if(!grid) setup(l);
+        check_iterate(iterate);
+        constexpr int chunk=128;
+        std::vector<std::array<double,2>> blocks((l.volume+chunk-1)/chunk);
+        int invalid=0;
+        #pragma omp parallel reduction(|:invalid)
+        {
+            bool ok=environment_ok();
+            if(!ok) invalid=1;
+            #pragma omp for schedule(static)
+            for(int k=0;k<static_cast<int>(blocks.size());++k) if(ok)
+                for(int x=k*chunk;x<std::min((k+1)*chunk,l.volume);++x) {
+                    auto dx=stencil(l,x,iterate);
+                    for(int i=0;i<12;++i) {
+                        auto rhs=dual_component(l.side,x,channel,spin,i);
+                        auto z=iterate[x][i];
+                        blocks[k][0]=up(blocks[k][0]+norm_squared_upper(rhs-dx[i]));
+                        blocks[k][1]=up(blocks[k][1]+norm_squared_upper({Interval(z.real()),Interval(z.imag())}));
+                    }
+                }
+        }
+        if(invalid) throw std::runtime_error("Invalid dual residual environment");
+        std::array<double,2> result{};
+        for(auto block:blocks) for(int j=0;j<2;++j) result[j]=up(result[j]+block[j]);
+        for(auto& v:result) v=up(std::sqrt(v));
+        return result;
     }
 
     void mass_term(const Lattice& l,int col,int degree,const Field& iterate,const Field* previous) {

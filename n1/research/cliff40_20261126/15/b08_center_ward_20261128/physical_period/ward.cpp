@@ -315,6 +315,23 @@ int main(int argc,char** argv) {
             if(!f) throw std::runtime_error("Gauge export failed");
         }
         double spatial_lower=std::getenv("WARD_SPATIAL_GAP") ? ward_cert::spatial_gap(grid) : 0;
+        if(std::getenv("WARD_DUAL_NORMS")) {
+            if(masses.size()!=1 || masses[0]!=0 || spatial_lower<=ward_cert::up(1.0/2592))
+                throw std::runtime_error("Dual certificate requires zero expansion mass and a full-cap spatial gap");
+            Wilson d(grid,0);
+            ward_cert::Certificate cert(0,spatial_lower);
+            std::cout<<"dual "<<n<<" "<<seed<<" "<<hot<<" "<<sweep<<" "<<origin<<" "
+                     <<std::hexfloat<<spatial_lower<<std::defaultfloat<<std::endl;
+            for(int ch=0;ch<3;++ch) for(int spin=0;spin<4;++spin) {
+                auto rhs=cert.dual_source(grid,ch,spin);
+                Field x(grid.volume);
+                solve(d,rhs,x,tol,limit);
+                auto bounds=cert.dual_bounds(grid,ch,spin,x);
+                std::cout<<"dual_norm "<<ch<<" "<<spin<<" "<<std::hexfloat<<bounds[0]<<" "<<bounds[1]
+                         <<std::defaultfloat<<std::endl;
+            }
+            continue;
+        }
         if(const char* degree=std::getenv("WARD_MASS_DEGREE")) {
             if(masses.size()!=1 || masses[0]!=0) throw std::runtime_error("Mass curve expansion node must be zero");
             std::cout<<std::setprecision(17)<<"curve "<<n<<" "<<seed<<" "<<hot<<" "<<sweep<<" "

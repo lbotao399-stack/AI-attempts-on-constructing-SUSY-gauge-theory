@@ -24,7 +24,7 @@ def mul_const(a,c):
     return (c*a[0],c*a[1]) if c>=0 else (c*a[1],c*a[0])
 
 
-def parse_curve(raw):
+def parse_curve(raw, dual=None):
     header,*lines=raw.decode().splitlines()
     tag,n,seed,hot,sweep,origin,gap=header.split()
     assert tag=='curve'
@@ -73,8 +73,12 @@ def parse_curve(raw):
         residual=sum(terms[col,j][0] for j in range(degree+1))+tail
         tangent=sum(j*terms[col,j][0] for j in range(1,degree+1))+(degree+1)*tail
         for ch,norm in enumerate(sinks[col]):
-            errors[ch]+=norm*residual/h
-            slopes[ch]+=norm*(tangent/h+residual/(2592*h*h))
+            dual_bound=norm/h
+            if dual is not None:
+                err,y_norm=dual[ch,col]
+                dual_bound=min(dual_bound,(1+1/(2592*h))*y_norm+err/h)
+            errors[ch]+=dual_bound*residual
+            slopes[ch]+=dual_bound*(tangent+residual/(2592*h))
     return key,(coeff,errors,slopes)
 
 
@@ -91,25 +95,57 @@ def evaluate(curve,t,derivative=False):
     return values
 
 
-def read_curves(path, require_digest=False):
-    curves={}
-    digests={}
-    with lzma.open(path,'rb') as f:
-        for line in f:
+def records(path, require_digest):
+    with lzma.open(path,'rb') as archive:
+        for line in archive:
             packed,crc=line.split()
             raw=zlib.decompress(base64.b64decode(packed,validate=True))
             assert zlib.crc32(raw)==int(crc)
             digest=None
             if raw.startswith(b'untranslated_sha256 '):
                 identity,raw=raw.split(b'\n',1)
-                digest=identity.split()[1]
+                _,digest=identity.split()
                 assert re.fullmatch(b'[0-9a-f]{64}',digest)
             if require_digest:
                 assert digest is not None
-            key,curve=parse_curve(raw)
-            assert digests.setdefault(key[:-1],digest)==digest
-            assert key not in curves
-            curves[key]=curve
+            yield digest,raw
+
+
+def read_duals(path):
+    fields={}
+    for digest,raw in records(path,True):
+        header,*lines=raw.decode().splitlines()
+        tag,*key,word=header.split()
+        key=tuple(map(int,key))
+        assert tag=='dual' and len(key)==5 and key not in fields
+        bounds={}
+        for line in lines:
+            name,ch,col,err,norm=line.split()
+            entry=int(ch),int(col)
+            assert name=='dual_norm' and entry not in bounds
+            pair=tuple(F(float.fromhex(v)) for v in (err,norm))
+            assert min(pair)>=0
+            bounds[entry]=pair
+        assert set(bounds)=={(i,j) for i in range(3) for j in range(4)}
+        fields[key]=(digest,F(float.fromhex(word)),bounds)
+    return fields
+
+
+def read_curves(path, require_digest=False, duals=None):
+    curves={}
+    digests={}
+    for digest,raw in records(path,require_digest or duals is not None):
+        dual=None
+        if duals is not None:
+            header=raw.split(b'\n',1)[0].split()
+            reference=duals.get(tuple(map(int,header[1:-1])))
+            if reference is not None:
+                sha,gap,dual=reference
+                assert sha==digest and gap==F(float.fromhex(header[-1].decode()))
+        key,curve=parse_curve(raw,dual)
+        assert digests.setdefault(key[:-1],digest)==digest
+        assert key not in curves
+        curves[key]=curve
     assert curves
     return curves
 

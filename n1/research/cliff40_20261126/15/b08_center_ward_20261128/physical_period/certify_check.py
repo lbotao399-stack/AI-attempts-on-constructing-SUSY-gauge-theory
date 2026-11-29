@@ -91,6 +91,8 @@ def fixture(path, side, mass_sign=1):
         stored[3*col, col] = rounded(stored[3*col, col]+sp.Rational(1, 2**39))
     sink_squares = [[] for _ in range(4)]
     sink_norm_squares = [[] for _ in range(4)]
+    dual_squares = [[] for _ in range(4)]
+    applied = dw*stored
     for channel, matrices in enumerate((chi, mixing, [x*gamma[0] for x in chi])):
         row = sp.Matrix(4,12,lambda i,j: matrices[j%3][i,j//3])
         slab = stored[12:24,:] if channel==0 else (stored[24:36,:]-stored[:12,:])/2
@@ -98,6 +100,16 @@ def fixture(path, side, mass_sign=1):
         for spin in range(4):
             squared=sum(sp.Abs(v)**2 for v in row.row(spin))*side**3
             sink_norm_squares[spin].append(squared if channel==0 else squared/2)
+            # Test D x against J L^dagger on exactly the slices used by the
+            # independent matrix construction. The common gamma5 sign cancels.
+            target=sp.zeros(12*side,1)
+            slices=((1,-1),) if channel==0 else ((0,HALF),(2,-HALF))
+            for t,weight in slices:
+                for component in range(12):
+                    target[12*t+component]=weight*sp.conjugate(row[spin,(component+6)%12])
+            diff=target-applied[:,spin]
+            dual_squares[spin].append((sp.simplify(side**3*sum(abs(z)**2 for z in diff)),
+                                       sp.simplify(side**3*sum(abs(z)**2 for z in stored[:,spin]))))
         for col in range(4):
             sink_squares[col].extend(sp.simplify(abs(entries[spin,col])**2) for spin in range(4))
     residual = rhs-dw*stored
@@ -141,7 +153,7 @@ def fixture(path, side, mass_sign=1):
                 v=sp.Matrix(loop[1:])
                 gram+=v*v.T
     second=(gram.trace()**2-(gram*gram).trace())/2
-    return values, norm_squared, second/(32*gram.trace()), sink_squares, sink_norm_squares
+    return values, norm_squared, second/(32*gram.trace()), sink_squares, sink_norm_squares, dual_squares
 
 
 def main():
@@ -154,7 +166,7 @@ def main():
     args = parser.parse_args()
     with tempfile.TemporaryDirectory() as tmp:
         root = Path(tmp)
-        values, residuals, gap, sink_squares, sink_norm_squares = fixture(root/"input", args.side, args.spatial_endpoint or 1)
+        values, residuals, gap, sink_squares, sink_norm_squares, dual_squares = fixture(root/"input", args.side, args.spatial_endpoint or 1)
         flags = ["-fopenmp"] if args.openmp else []
         subprocess.run([args.cxx, "-std=c++17", "-O2", "-fno-fast-math", "-ffp-contract=off",
                         *flags, str(HERE/"certify_fixture.cpp"), "-o", str(root/"test")], check=True)
@@ -175,12 +187,18 @@ def main():
             for squared,bound in zip(sink_norm_squares[col],bounds):
                 value=sp.Rational(float.fromhex(bound))**2
                 assert squared<=value<squared+sp.Rational(1,10**6)
+            for ch in range(3):
+                tag,i,j,*bounds=lines.pop(0).split()
+                assert (tag,int(i),int(j))==("dual_test",col,ch) and len(bounds)==2
+                for value,target in zip(bounds,dual_squares[col][ch],strict=True):
+                    square=sp.Rational(float.fromhex(value))**2
+                    assert target<=square<target+sp.Rational(1,10**6)
             tag, index, *bounds=lines.pop(0).split()
             assert tag=="sink_bounds" and int(index)==col and len(bounds)==12
             for squared, bound in zip(sink_squares[col], bounds):
                 upper=sp.Rational(float.fromhex(bound))
                 assert squared <= upper**2 < squared+sp.Rational(1,10**9)
-        print("12 exact sink norms and 48 exact complex sink magnitudes enclosed")
+        print("12 exact sink norms, 12 dual residuals and iterate norms, and 48 complex sink magnitudes enclosed")
         assert len(lines) == 7
         for col, line in enumerate(lines[:4]):
             label, index, upper = line.split()

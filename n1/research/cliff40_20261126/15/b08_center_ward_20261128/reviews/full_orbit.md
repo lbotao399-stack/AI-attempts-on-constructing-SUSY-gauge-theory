@@ -23,7 +23,31 @@ For the eight-sweep cold and hot complete orbits at each of $N=36,39$, let $r$ b
 | 39 | $-1$ | $23/20$ | $[-239,-38]$ | $5/4$ | $[9,203]$ |
 | 39 | $1$ | $23/20$ | $[-219,-80]$ | $5/4$ | $[24,159]$ |
 
-Throughout the respective closed odds intervals, $10^{18}\widehat\delta<-2000$ at period 36 and $10^{18}\widehat\delta>4500$ at period 39. In fact the upper bound on the period-36 unnormalized determinant is $-2570-7434(2/3)+2899(71/100)^2<-2000(1+71/100)^2$. The lower bound at period 39 is $85629-51512(5/4)+2219(23/20)^2>4500(1+5/4)^2$. The overlapping endpoint intervals leave open a crossing as $m$ varies at one fixed bare weighting of these sampled orbits.
+Throughout the respective closed odds intervals, $10^{18}\widehat\delta<-2000$ at period 36 and $10^{18}\widehat\delta>4500$ at period 39. In fact the upper bound on the period-36 unnormalized determinant is $-2570-7434(2/3)+2899(71/100)^2<-2000(1+71/100)^2$. The lower bound at period 39 is $85629-51512(5/4)+2219(23/20)^2>4500(1+5/4)^2$.
+
+The subsequent cluster return `science29-exact-phase5.xz`, SHA-256 `abc3f68a71daf9a4db9507b632d6dea64cf0db06e7fee878a05901e17151969d`, completes **both** period-36 orbits. I repeated the coefficient-average replay on all 72 degree-six records. On the whole cap the hot-only numerator lies in $(6400,6512)10^{-18}$, while the cold one is negative. At fixed $r=2/3$ the normalized numerator is below $-24\cdot10^{-18}$, and at $r=71/100$ it exceeds $24\cdot10^{-18}$. Throughout this odds strip $10^{18}\widehat\delta<-2076$. For this last bound enclose the three determinant coefficients separately on each mass cell and bound the denominator by $(1+r)^2$. Each mass has a unique positive odds root $r_*(x)$ in the strip. Its partial numerator derivative in $r$ is strictly positive there because the quadratic has simple roots of opposite signs. Exact endpoint substitution tightens the odds intervals to
+
+$$
+68818<10^5r_*(-1)<69291,\qquad
+68332<10^5r_*(1)<68804 .
+$$
+
+For the mass-independent **effective** ratio $r=6881/10000$, the normalized values and the bounds on all 32 cells are
+
+$$
+\begin{aligned}
+-9.73&<10^{18}P(-1)<-0.18,&0.13&<10^{18}P(1)<9.63,\\
+3.75&<10^{18}\partial_xP<6.09,&-2279&<10^{18}\widehat\delta<-2222 .
+\end{aligned}
+$$
+
+Hence the complete-orbit mixture has exactly one simple numerator zero and its mass ratio crosses downwards. For fixed positive **bare** odds the effective odds equal those bare odds times $S(x)$, the ratio of the Wilson and oriented vacuum factors of the two fields (hot divided by cold). The ratio $r_*(x)/S(x)$ gives the required bare odds at each mass. All these functions are real analytic on a neighborhood of the cap, by the spatial gap and the simple positive odds root. In particular, if
+
+$$
+\frac{S(1)}{S(-1)}\ge\frac{68804}{68818},
+$$
+
+then the required bare odds at the left endpoint strictly exceed those at the right. The mean value theorem gives an interior point where their derivative is negative. Fixing the bare odds at their value at that point gives a simple **rising numerator** zero, since its partial derivative with respect to bare odds is positive and implicit differentiation reverses the slope. Conversely $S(1)/S(-1)\le68332/69291$ suffices for a simple **falling numerator** zero for some fixed bare odds. The complete determinant is strictly negative at either root. The empirical trace-probe differences do not certify this four-Pfaffian comparison.
 
 ### Two explicit complete orbits with opposite mass-ratio slopes
 

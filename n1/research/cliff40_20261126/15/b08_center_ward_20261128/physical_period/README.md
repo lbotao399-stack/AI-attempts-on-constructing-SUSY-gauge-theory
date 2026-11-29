@@ -70,3 +70,7 @@ The [four-translation certificate](center_root.md) gives a unique mass zero on t
 Averaging the [complete spacetime orbit](complete_orbit.md) of the same measured field gives a strictly negative numerator and denominator throughout the cap, also after the stated October observations. Its ratio exceeds $17/50$ on the full open orbit neighborhood.
 
 The [two Cartan constructions](../reviews/full_orbit.md) give both signs of the mass-ratio slope on complete translation orbits, including the original point source. The [exact center-price fixture](check_surface_prices.py) also checks the Wilson plaquette energy and both cube iterations on noncommuting dyadic unit quaternions.
+
+The [physical orbit weights](physical_orbit_measure.md) use all sixteen field digests, the original Wilson action, every center lift and a deterministic log-Pfaffian bound at each mass. They control the Ward ratio on an open union of the cold and hot neighborhoods even with 2,600 temporal adjoint links free on the period-36 hot region.
+
+The [hopping trace records](hopping_moments.md) enclose the fourth and sixth moments on each of sixteen measured gauge fields. The [uniform hopping expansion](../reviews/uniform_hopping_pressure.md) bounds the positive-mass log pressure error on the unrestricted gauge space and after the recovered October gauge push.
