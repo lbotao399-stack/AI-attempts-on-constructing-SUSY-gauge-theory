@@ -1,0 +1,87 @@
+{
+  "reviewer": "/root/oriented_acceptance_35",
+  "input_commit": "c8b274878f901690f7f3a9e6861bcdaba3c1fdf3",
+  "status": "PASS",
+  "read_only_replay": true,
+  "source_bindings_to_independently_fetched_input_tree": [
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_signal/determinant/verify_physical_current_discrete_wronskian.py",
+      "remote_input_blob": "db0d0723ea1ce1f5a73b154def03da2fd6b5f2e5",
+      "bytes": 16344,
+      "local_path": "orientation/inputs/physical_wronskian_verifier.py",
+      "status": "MATCH"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_defect/strictness/full_ward_defect_adjoint.md",
+      "remote_input_blob": "fe4608211f6a5f446ec334451e326bb1cb7d63e3",
+      "bytes": 17087,
+      "local_path": "orientation/inputs/full_ward_defect_adjoint.md",
+      "status": "MATCH"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_blocked_mass_20261129/transfer/inputs/physical_current_discrete_wronskian.md",
+      "remote_input_blob": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+      "bytes": 17900,
+      "local_path": "orientation/inputs/physical_current_discrete_wronskian.md",
+      "status": "MATCH"
+    }
+  ],
+  "scientific_replay": {
+    "assertion_count": 62,
+    "complete_clover_leaf_permutations": {
+      "01": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "02": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "03": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "12": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "13": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "23": [
+        2,
+        3,
+        0,
+        1
+      ]
+    },
+    "completion_increment": "0",
+    "group_count": 6,
+    "groups": {
+      "all_clover_leaves_and_full_curvature": 36,
+      "both_original_signed_readouts": 3,
+      "complete_source_spinors": 6,
+      "complete_wilson_hopping_spin_factors": 8,
+      "majorana_action_and_coherent_adjoint": 5,
+      "oriented_berezin_measure": 4
+    },
+    "input_commit": "c8b274878f901690f7f3a9e6861bcdaba3c1fdf3",
+    "no_physical_mass_or_determinant_certificate": true,
+    "scope": "exact spatial-parity non-elimination; no physical signed center",
+    "script_sha256": "0a55dc4f41e82ea67b5bede865c7be92775d9d7cd5a698cd3d1a7ba12b02233c",
+    "status": "passed"
+  },
+  "new_physical_integrals": 0,
+  "completion_credit": 0
+}

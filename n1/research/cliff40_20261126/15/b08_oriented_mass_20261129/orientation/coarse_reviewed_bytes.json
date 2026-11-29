@@ -1,0 +1,76 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/oriented_center_35",
+  "input_commit": "c8b274878f901690f7f3a9e6861bcdaba3c1fdf3",
+  "review_status": "PASS for the stated absolute-boundary theorem; zero completion increment",
+  "scientific_groups_replayed": 5,
+  "source_blob_pins_checked_separately": 5,
+  "replay_exit_code": 0,
+  "earlier_replay_interrupted": {
+    "verifier_sha256": "f32d63bb37f804703dc4902c6feedc69b9fa328ae740260ab73cbc16453c5c49",
+    "exit_code": 130,
+    "reason": "Author requested interruption because dense complex-expression arithmetic was too slow; no scientific assertion failure was observed. The optimized complete Gaussian-rational implementation was then inspected and replayed successfully."
+  },
+  "scope": "Distinct internal AI analytic review and exact replay, not an independent gauge-integral calculation, human refereeing or a formal proof certificate.",
+  "files": [
+    {
+      "path": "coarse/positive_mass_temporal_winding.md",
+      "bytes": 25839,
+      "sha256": "a8ec683abd738ed69247756d718e875d06da62c22a2a6f3b2b8262ca2886d3e2",
+      "git_blob": "b738a8ceda2a305c7cc242d9c905457b2dc8b385"
+    },
+    {
+      "path": "coarse/verify_positive_mass_temporal_winding.py",
+      "bytes": 16368,
+      "sha256": "b33d18389e36b9de412f7a82e31ef43f85f60b7995483dca4b9826755dbf169b",
+      "git_blob": "20d0d743bcddc16f6433ccc2a32525caa0c479f8"
+    },
+    {
+      "path": "coarse/source_registry.json",
+      "bytes": 2043,
+      "sha256": "73bbc4c524b530d1c42bfb9d9fc7f53d5f05d1e24be30bff1a7a323b25b06cb8",
+      "git_blob": "69d73c5d8d6eda6a72dac7d400781da7fd4e9436"
+    },
+    {
+      "path": "coarse/inputs/complete_integrated_mass_response.md",
+      "bytes": 12041,
+      "sha256": "4169497dcc5505eb419bbf17be8fee37565f5ce734b32d96a77642eaec9c1fcf",
+      "git_blob": "8332761b54d4d15f704bfa08fb904b2a934a8242"
+    },
+    {
+      "path": "coarse/inputs/current_and_ward.md",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5"
+    },
+    {
+      "path": "coarse/inputs/full_signed_current_enclosure.md",
+      "bytes": 28685,
+      "sha256": "62063fb0cc8dc83e6c9ff7a96a8a5ebf40911ac5a472407a4711843aebf5a3a8",
+      "git_blob": "44c5fdaee47fd2aeded926e425b99edf0f5e295e"
+    },
+    {
+      "path": "coarse/inputs/massive_rough_current_transport.md",
+      "bytes": 14035,
+      "sha256": "a12d719b86de2e38a7915f708e9cb26ff2bb27db7dfa7ebf71d3f1cbfb140100",
+      "git_blob": "502731cd30686b4995910091838a5c85aae90304"
+    },
+    {
+      "path": "coarse/inputs/original_cut_block_response.md",
+      "bytes": 12820,
+      "sha256": "b236b4583cdb8c5d1673a095a6522d29874d9b26424d65d2967599ce23a0c3a2",
+      "git_blob": "84a2fa8786255c05441d438922c1907d6d93d44d"
+    },
+    {
+      "path": "orientation/independent_temporal_winding_review.md",
+      "bytes": 7612,
+      "sha256": "e72127ac174d959e81696f1aa3cfac8223edc08cc8e189589da29419c66c5f94",
+      "git_blob": "7d158d053a866a8fabbb9905000e0b2289909096"
+    },
+    {
+      "path": "orientation/coarse_independent_replay.json",
+      "bytes": 1275,
+      "sha256": "8b35240709b4792bcdf429754e19011c4d868f888d76e27d53685d0e418a15e5",
+      "git_blob": "413da62a102d410aa4456c50beb4ffb183530b3f"
+    }
+  ]
+}

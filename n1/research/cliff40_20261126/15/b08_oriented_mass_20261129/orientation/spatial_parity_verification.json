@@ -1,0 +1,56 @@
+{
+  "assertion_count": 62,
+  "complete_clover_leaf_permutations": {
+    "01": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "02": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "03": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "12": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "13": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "23": [
+      2,
+      3,
+      0,
+      1
+    ]
+  },
+  "completion_increment": "0",
+  "group_count": 6,
+  "groups": {
+    "all_clover_leaves_and_full_curvature": 36,
+    "both_original_signed_readouts": 3,
+    "complete_source_spinors": 6,
+    "complete_wilson_hopping_spin_factors": 8,
+    "majorana_action_and_coherent_adjoint": 5,
+    "oriented_berezin_measure": 4
+  },
+  "input_commit": "c8b274878f901690f7f3a9e6861bcdaba3c1fdf3",
+  "no_physical_mass_or_determinant_certificate": true,
+  "scope": "exact spatial-parity non-elimination; no physical signed center",
+  "script_sha256": "0a55dc4f41e82ea67b5bede865c7be92775d9d7cd5a698cd3d1a7ba12b02233c",
+  "status": "passed"
+}

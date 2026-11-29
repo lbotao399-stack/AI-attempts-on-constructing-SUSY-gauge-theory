@@ -1,0 +1,100 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/oriented_acceptance_35",
+  "input_commit": "c8b274878f901690f7f3a9e6861bcdaba3c1fdf3",
+  "status": "PASS",
+  "scope": "Reviewed root summaries, exact scope, independent reviews and unchanged acceptance decision; byte identities are provenance checks, not scientific groups. The current-relative proof has a separate peer review by coarse_mass_35.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 8839,
+      "sha256": "b4add6632f706698f2e83dbd57c26cdbc5ef1c79c848ced812e52ddad4ca024a",
+      "git_blob": "e1e93336a4c0e71f62bc02f39bca9a8b34d2d604"
+    },
+    {
+      "path": "WORK_PACKET.md",
+      "bytes": 2201,
+      "sha256": "3fb9037488adab1449daddf14218bd92588871dcc8332aab9be70f913286f866",
+      "git_blob": "09f1146aca23119b1031fffa47a8137f9893ec4b"
+    },
+    {
+      "path": "input_provenance.json",
+      "bytes": 3547,
+      "sha256": "ce32a8087899c155aab8e71229ce80c15887e2b22fa95e2dc63cd69782eb58bf",
+      "git_blob": "012095404a4d266cbbf24984995df6f80947f165"
+    },
+    {
+      "path": "verify_packet.py",
+      "bytes": 4803,
+      "sha256": "20e38a4342df408269798ab337f0acac8968b1dae4d1c82f79aac53ae3c92bb3",
+      "git_blob": "1bfff09bbca96a0bf3292d5899cb75a474b9a550"
+    },
+    {
+      "path": "acceptance/root_analytic_review.md",
+      "bytes": 5908,
+      "sha256": "b70c9f3cc9bc10b8347bd3a2bd0f70ef048f51b0a4993cbb0d3bc093416a76f5",
+      "git_blob": "afe345e1e0c4db9d65b3ffc80df22640301dff9a"
+    },
+    {
+      "path": "acceptance/current_relative_comparison.md",
+      "bytes": 7768,
+      "sha256": "8b266b97778ccdbee10f2e7b39510224d61a03b9d942765e8064646784bdcbb5",
+      "git_blob": "18adc71437a88db10bc6e2333dcd07bac3919e76"
+    },
+    {
+      "path": "acceptance/verify_current_relative_comparison.py",
+      "bytes": 3432,
+      "sha256": "3033459a44dded8adfb06349051e5113429b09b7e8a1a9ebd9085256bfb5c376",
+      "git_blob": "16a3e133d21cb5871569e3673f180a4293723972"
+    },
+    {
+      "path": "acceptance/current_relative_verification.json",
+      "bytes": 637,
+      "sha256": "55d37065d2cf0dc69c3d079150d523141d5c34ea02b666bbcf23ca8da832bc3c",
+      "git_blob": "0849c7a05b4c3486234b37a5313ae564151d1d31"
+    },
+    {
+      "path": "acceptance/review_spatial_parity.md",
+      "bytes": 5121,
+      "sha256": "fe9f8790559a80b2a4016030bf52ca7368516f1d9dd21adc0300626f4566e3b2",
+      "git_blob": "27d767650150df22db5504594b4708b322513fde"
+    },
+    {
+      "path": "acceptance/review_temporal_winding.md",
+      "bytes": 8221,
+      "sha256": "a42d2554af67ffdde876d4d46c4d44269778c8518618d9c25a18666a7961898c",
+      "git_blob": "e4b0fea8116b82bff6c9879711c99b778e4f7f5e"
+    },
+    {
+      "path": "acceptance/fixed_trajectory_acceptance.md",
+      "bytes": 6856,
+      "sha256": "762f16223f4f676494b655204253291f8f0b945555cd002f4d03dee4c7aa5c53",
+      "git_blob": "2f77b223dab1b8684fe535df61a823ba05f0e918"
+    },
+    {
+      "path": "acceptance/acceptance_decision.json",
+      "bytes": 3629,
+      "sha256": "69af13054f084c67a18dda6cb74626747ed18190dcc5648773a5fd9202cb91ed",
+      "git_blob": "c1dd441d49fccbacb734479c1e94afb4211362b8"
+    },
+    {
+      "path": "orientation/independent_temporal_winding_review.md",
+      "bytes": 7612,
+      "sha256": "e72127ac174d959e81696f1aa3cfac8223edc08cc8e189589da29419c66c5f94",
+      "git_blob": "7d158d053a866a8fabbb9905000e0b2289909096"
+    },
+    {
+      "path": "orientation/coarse_reviewed_bytes.json",
+      "bytes": 3321,
+      "sha256": "5bd738ab060ee3c3c8e2863e81888908fcbd9749a20c02cc06ef47bdad69b806",
+      "git_blob": "3d3d7bbd54f5395b4acd005906be0856b236ed12"
+    },
+    {
+      "path": "orientation/coarse_independent_replay.json",
+      "bytes": 1275,
+      "sha256": "8b35240709b4792bcdf429754e19011c4d868f888d76e27d53685d0e418a15e5",
+      "git_blob": "413da62a102d410aa4456c50beb4ffb183530b3f"
+    }
+  ],
+  "new_scientific_groups": 0,
+  "completion_credit": 0
+}

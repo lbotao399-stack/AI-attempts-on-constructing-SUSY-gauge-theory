@@ -1,0 +1,81 @@
+{
+  "reviewer": "/root/oriented_acceptance_35",
+  "input_commit": "c8b274878f901690f7f3a9e6861bcdaba3c1fdf3",
+  "status": "PASS",
+  "read_only_replay": true,
+  "source_bindings_to_independently_fetched_input_tree": [
+    {
+      "repository_path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "remote_input_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "bytes": 17273,
+      "local_path": "coarse/inputs/current_and_ward.md",
+      "status": "MATCH"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_signed_mass_response_20261129/mass_response/complete_integrated_mass_response.md",
+      "remote_input_blob": "8332761b54d4d15f704bfa08fb904b2a934a8242",
+      "bytes": 12041,
+      "local_path": "coarse/inputs/complete_integrated_mass_response.md",
+      "status": "MATCH"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_joint_response_20261129/physical/full_signed_current_enclosure.md",
+      "remote_input_blob": "44c5fdaee47fd2aeded926e425b99edf0f5e295e",
+      "bytes": 28685,
+      "local_path": "coarse/inputs/full_signed_current_enclosure.md",
+      "status": "MATCH"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_relative_transport_20261128/relative_current/massive_rough_current_transport.md",
+      "remote_input_blob": "502731cd30686b4995910091838a5c85aae90304",
+      "bytes": 14035,
+      "local_path": "coarse/inputs/massive_rough_current_transport.md",
+      "status": "MATCH"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_blocked_mass_20261129/block/original_cut_block_response.md",
+      "remote_input_blob": "84a2fa8786255c05441d438922c1907d6d93d44d",
+      "bytes": 12820,
+      "local_path": "coarse/inputs/original_cut_block_response.md",
+      "status": "MATCH"
+    }
+  ],
+  "scientific_replay": {
+    "status": "PASS",
+    "author": "ChatGPT, GPT-6 Astra Pro, /root/coarse_mass_35",
+    "input_commit": "c8b274878f901690f7f3a9e6861bcdaba3c1fdf3",
+    "scientific_exact_group_count": 5,
+    "scientific_exact_groups": [
+      "complete Clifford, spatial accretivity and unitary temporal hopping",
+      "delayed winding in complete slice blocks and full closed traces",
+      "full oriented Pfaffians and two/four/six/eight-source coefficients",
+      "exact temporal tails and connected mass/coupling response constants",
+      "original offsets, electric cancellation and two-history error constants"
+    ],
+    "source_blob_pins_checked_separately": 5,
+    "method_fixture_majorana_dimension": 36,
+    "method_fixture_lattice_extents": [
+      3,
+      1,
+      1,
+      1
+    ],
+    "method_fixture_mass": "1/2",
+    "method_fixture_mass_outside_physical_cap": true,
+    "full_source_degrees_checked": [
+      2,
+      4,
+      6,
+      8
+    ],
+    "first_closed_winding_trace_difference_nonzero": true,
+    "physical_integrals_evaluated": 0,
+    "physical_signed_centers_certified": 0,
+    "physical_response_determinant_exclusions": 0,
+    "tuned_families_constructed": 0,
+    "completion_credit_claimed": 0,
+    "scope": "Exact full-matrix method checks and proof algebra; no physical endpoint or asymptotic tuning certificate."
+  },
+  "new_physical_integrals": 0,
+  "completion_credit": 0
+}

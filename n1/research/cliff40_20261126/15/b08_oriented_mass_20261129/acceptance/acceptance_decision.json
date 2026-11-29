@@ -1,0 +1,62 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/oriented_acceptance_35",
+  "human_operator": "Li Botao",
+  "review_kind": "Internal AI analytic and unchanged-rubric acceptance audit",
+  "input_commit": "c8b274878f901690f7f3a9e6861bcdaba3c1fdf3",
+  "input_tree": "352b70b2cac5afa684992af3afd65d48dc84ab47",
+  "input_score": {"numerator": 1011, "denominator": 25, "display": "40.44"},
+  "requested_target": "40.45",
+  "target_established": false,
+  "new_completion_credit": 0,
+  "reviewed_score": {"numerator": 1011, "denominator": 25, "display": "40.44"},
+  "ledger_changed": false,
+  "acceptance_criteria_changed": false,
+  "ledger_git_blob": "907edb7ca9bf348b5ca547bb87503470527a657d",
+  "ledger_bytes": 1780354,
+  "refinement_git_blob": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+  "acceptance_fields_source": "Inherited byte-pinned acceptance excerpt; its complete-ledger source blob matches the independently fetched PR218 tree. No fresh full-ledger download is claimed.",
+  "prescribed_domain": {
+    "periods": "3 divides N, N >= 36",
+    "cut": "t = N/3",
+    "mass_cap": "|m| <= 1/2592",
+    "coupling": "g_N^2 = 1/log N; beta_N = 4 log N"
+  },
+  "accepted_results_with_zero_new_credit": [
+    "Full positive-mass temporal winding and oriented-Pfaffian comparison, uniform at the actual prescribed coupling but absolute rather than current-relative",
+    "Complete original spatial-parity non-elimination of both signed electric/magnetic readouts",
+    "Exact lower bound on one component of the computed relative upper error budget using the specified inherited current anchor"
+  ],
+  "leaf_decisions": [
+    {"id": "B08.3.3", "status": "open", "credit": 0, "reason": "No actual lower-side physical numerator sign family at the prescribed coupling"},
+    {"id": "B08.3.4", "status": "open", "credit": 0, "reason": "No actual paired upper-side physical numerator sign family"},
+    {"id": "B08.3.5", "status": "open", "credit": 0, "reason": "No admissible mass or regular residual family satisfying the original full physical quantifiers"}
+  ],
+  "completed_suppliers_not_recredited": ["B08.3.1", "B08.3.2", "B08.3.6"],
+  "original_alternative_retained": "A complete residual or other original existence proof remains admissible; P^2 - (eta/N)^2 widehat_delta^2 < 0 implies regularity and the required eta-scaled residual without a separate determinant threshold.",
+  "method_verification": {
+    "temporal_groups": 5,
+    "parity_groups": 6,
+    "relative_comparison_groups": 3,
+    "distinct_group_total": 14,
+    "provenance_checks_counted_as_scientific_groups": false,
+    "repeat_replays_counted_as_additional_groups": false,
+    "finite_temporal_fixture": "Entire 3 x 1 x 1 x 1 Wilson matrix, 36 Majorana coordinates, m=1/2 outside the physical mass cap; method check only"
+  },
+  "physical_results_obtained": {
+    "integrals_evaluated": 0,
+    "signed_centers_certified": 0,
+    "new_determinant_exclusions_at_small_residual": 0,
+    "tuned_families_constructed": 0
+  },
+  "independent_review_records": [
+    "acceptance/review_temporal_winding.md",
+    "orientation/independent_temporal_winding_review.md",
+    "acceptance/review_spatial_parity.md",
+    "coarse/current_relative_peer_review.json"
+  ],
+  "reviewer_authored_result_independently_reviewed_by": "/root/coarse_mass_35",
+  "protected_parallel_pr": 217,
+  "protected_parallel_head_observed": "0526b68bcbda5f14e04fa2bf17830ec7f1f7c818",
+  "protected_parallel_result_imported": false,
+  "publication_validation_scope": "Remote preservation and GitHub checks are recorded separately after publication; they do not establish a physical tuning result."
+}

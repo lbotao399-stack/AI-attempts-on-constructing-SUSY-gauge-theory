@@ -1,0 +1,34 @@
+{
+  "input_commit": "c8b274878f901690f7f3a9e6861bcdaba3c1fdf3",
+  "input_tree": "352b70b2cac5afa684992af3afd65d48dc84ab47",
+  "scope": "Original Clifford convention, full Ward source, and original readouts. No PR217 source.",
+  "sources": [
+    {
+      "local_path": "inputs/physical_wronskian_verifier.py",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_signal/determinant/verify_physical_current_discrete_wronskian.py",
+      "git_blob": "db0d0723ea1ce1f5a73b154def03da2fd6b5f2e5",
+      "bytes": 16344,
+      "sha256": "74279a527950c91d04bc41972df0c1728816d27c962de54db2c4a1da5b9fd9e0",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c8b274878f901690f7f3a9e6861bcdaba3c1fdf3/n1/research/cliff40_20261126/15/b08_signal/determinant/verify_physical_current_discrete_wronskian.py",
+      "retrieval": "Byte-exact reuse of the frozen PR218 packet inputs; local Git blob and SHA256 checked."
+    },
+    {
+      "local_path": "inputs/full_ward_defect_adjoint.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_defect/strictness/full_ward_defect_adjoint.md",
+      "git_blob": "fe4608211f6a5f446ec334451e326bb1cb7d63e3",
+      "bytes": 17087,
+      "sha256": "0a70368bc93f471edb4008fb0e7c5e5dc9ca6a91ecf35eff6c0e11fc9f5702e2",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c8b274878f901690f7f3a9e6861bcdaba3c1fdf3/n1/research/cliff40_20261126/15/b08_defect/strictness/full_ward_defect_adjoint.md",
+      "retrieval": "Byte-exact reuse of the frozen PR218 packet inputs; local Git blob and SHA256 checked."
+    },
+    {
+      "local_path": "inputs/physical_current_discrete_wronskian.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_blocked_mass_20261129/transfer/inputs/physical_current_discrete_wronskian.md",
+      "git_blob": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+      "bytes": 17900,
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c8b274878f901690f7f3a9e6861bcdaba3c1fdf3/n1/research/cliff40_20261126/15/b08_blocked_mass_20261129/transfer/inputs/physical_current_discrete_wronskian.md",
+      "retrieval": "Byte-exact reuse of the frozen PR218 packet inputs; local Git blob and SHA256 checked."
+    }
+  ]
+}

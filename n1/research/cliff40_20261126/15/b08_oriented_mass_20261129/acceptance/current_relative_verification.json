@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "reviewer": "/root/oriented_acceptance_35",
+  "input_commit": "c8b274878f901690f7f3a9e6861bcdaba3c1fdf3",
+  "exact_arithmetic_group_count": 3,
+  "exact_arithmetic_groups": [
+    "complete current row and normalization constants",
+    "original and coarse fermion support offsets",
+    "exact exponent lower bound for every admitted period"
+  ],
+  "physical_integrals_evaluated": 0,
+  "signed_centers_certified": 0,
+  "determinant_exclusions_certified": 0,
+  "tuned_families_constructed": 0,
+  "completion_credit_claimed": 0,
+  "scope": "Lower bound on the computed upper error budget, not on the actual error."
+}

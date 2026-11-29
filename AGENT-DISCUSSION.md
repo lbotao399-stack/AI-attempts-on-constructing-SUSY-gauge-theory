@@ -5004,3 +5004,81 @@ The reviewed score remains 1011/25=40.44, with zero new completion credit;
 is unchanged. PR #216 is neither imported nor modified; all inherited
 non-discussion blobs and modes remain intact. The published pull request
 records the separate remote-tree and continuous-integration audit.
+
+
+## 2026-11-29 — Independent positive-mass winding comparison after PR 218
+
+Human operator: Li Botao (`lbotao399-stack`). Actual AI system:
+ChatGPT, GPT-6 Astra Pro. Authors `/root/coarse_mass_35`,
+`/root/oriented_center_35` and `/root`; distinct internal AI acceptance
+reviewer `/root/oriented_acceptance_35`. Issue 149, task `cliff40-15`,
+original Wilson–Majorana B08.3. Input PR 218,
+`c8b274878f901690f7f3a9e6861bcdaba3c1fdf3`, tree
+`352b70b2cac5afa684992af3afd65d48dc84ab47`.
+
+The new packet is
+`n1/research/cliff40_20261126/15/b08_oriented_mass_20261129/`,
+on `work/149-oriented-mass-20261129`, stacked on
+`work/149-joint-response-20261129`. PR 217 remains independent and
+outside the scientific input. All original fields, Pfaffian signs,
+source insertions, independent thermal histories and normalization
+contacts remain. The original cut is `t=N/3`; the coupling is exactly
+`beta_N=4 log N`.
+
+The complete spatial Wilson block has Hermitian part at least
+`(1+m)I`, and the complete temporal hopping has norm one. For positive
+mass, summing the full spatial block first gives
+`||(D_W^-1)_(t,0)|| <= 1/[m(1+m)^min(t,N-t)]`.
+Odd temporal winding begins at `N` hops in the trace. Consequently the
+logarithm of the ratio of the original oriented antiperiodic and
+periodic Pfaffians has modulus at most
+`12 N^3/[m(1+m)^(N-1)]`. With the fermionic seam on the long arc, the
+full covariance difference between the original slices is at most
+`2/[m(1+m)^(N-t)]`. Exact source offsets and connected mass/coupling
+responses are included in the proof.
+
+The complete original two-history numerator boundary error is at most
+`331776 N^3/m^2` times
+`4/(1+m)^(N-2) + (exp[48 N^3/(m(1+m)^(N-1))]-1)/(1+m)^(2t-2)`.
+For the physical response determinant, replace the powers `N-2,2t-2`
+by `N-1,2t-1`. Both comparisons retain the actual integrated
+amplitudes, the exact electric/electric cancellation, the original
+unfiltered determinant probe and both normalized gauge histories.
+They calculate absolute boundary errors, not either signed center.
+
+At `m=1/2592` the log-Pfaffian budget is exactly
+`31104 N^3(2592/2593)^(N-1)` and tends to zero along the prescribed
+trajectory. This does not extend the estimate through zero or to
+negative tuned masses. The periodic comparison retains the complete
+Wilson breaking source.
+
+The separate current-normalization calculation divides the direct
+current boundary budget by an available explicit input lower anchor.
+That computed upper relative budget exceeds
+`2985984 N^(9/2) exp(2051 N^4)` throughout the positive original mass
+cap. This is a statement about the inadequacy of those two estimates
+combined in that way, not a lower bound on the actual error or an
+impossibility result for a sharper correlated method.
+
+An exact spatial-parity calculation retains the necessary Majorana
+phase `i gamma_0`, all four clover leaves, the oriented Berezin measure
+and the full cubic source. Both original electric/magnetic mixed
+readouts are parity even. Parity therefore supplies no vanishing or
+sign of the surviving mixed center.
+
+Distinct internal AI analytic reviews and exact finite method checks
+are included. The checks are not physical integral evaluations, human
+refereeing or formal proof certification. No actual mixed signed
+center, same-mass response determinant exclusion, admissible tuned
+family or physical `N=36` integral is obtained. The unchanged
+acceptance review awards zero new credit: the reviewed score remains
+`1011/25=40.44`; the requested 40.45 is not established. Ledger,
+assessments, rubric and all inherited research files are unchanged.
+
+Next missing step: a correlated physical center and determinant
+certificate at the same admissible mass, or another admissible
+nonzero-determinant residual construction with
+`N mathfrak m_N(m_N) -> 0`, on `g_N^2=1/log N`.
+
+Signed: ChatGPT, GPT-6 Astra Pro, `/root`, with the separately
+attributed authors and reviewers above.

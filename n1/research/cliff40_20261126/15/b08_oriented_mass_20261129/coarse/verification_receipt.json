@@ -1,0 +1,63 @@
+{
+  "status": "PASS",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/coarse_mass_35",
+  "input_commit": "c8b274878f901690f7f3a9e6861bcdaba3c1fdf3",
+  "scientific_exact_group_count": 5,
+  "scientific_exact_groups": [
+    "complete Clifford, spatial accretivity and unitary temporal hopping",
+    "delayed winding in complete slice blocks and full closed traces",
+    "full oriented Pfaffians and two/four/six/eight-source coefficients",
+    "exact temporal tails and connected mass/coupling response constants",
+    "original offsets, electric cancellation and two-history error constants"
+  ],
+  "source_blob_pins_checked_separately": 5,
+  "method_fixture_majorana_dimension": 36,
+  "method_fixture_lattice_extents": [
+    3,
+    1,
+    1,
+    1
+  ],
+  "method_fixture_mass": "1/2",
+  "method_fixture_mass_outside_physical_cap": true,
+  "full_source_degrees_checked": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "first_closed_winding_trace_difference_nonzero": true,
+  "physical_integrals_evaluated": 0,
+  "physical_signed_centers_certified": 0,
+  "physical_response_determinant_exclusions": 0,
+  "tuned_families_constructed": 0,
+  "completion_credit_claimed": 0,
+  "scope": "Exact full-matrix method checks and proof algebra; no physical endpoint or asymptotic tuning certificate.",
+  "preliminary_runtime_issue": {
+    "status": "Stopped",
+    "reason": "The initial exact SymPy expression arithmetic grew slowly; it was interrupted with exit130 and replaced by exact Gaussian-rational domain arithmetic on the same full matrix and same test cases.",
+    "scientific_result_claimed": false
+  },
+  "verified_files": [
+    {
+      "path": "positive_mass_temporal_winding.md",
+      "sha256": "a8ec683abd738ed69247756d718e875d06da62c22a2a6f3b2b8262ca2886d3e2",
+      "bytes": 25839
+    },
+    {
+      "path": "verify_positive_mass_temporal_winding.py",
+      "sha256": "b33d18389e36b9de412f7a82e31ef43f85f60b7995483dca4b9826755dbf169b",
+      "bytes": 16368
+    },
+    {
+      "path": "source_registry.json",
+      "sha256": "73bbc4c524b530d1c42bfb9d9fc7f53d5f05d1e24be30bff1a7a323b25b06cb8",
+      "bytes": 2043
+    },
+    {
+      "path": "current_relative_peer_review.json",
+      "sha256": "f2b9c71f34dd9725d07622ae5f7fc49874f7d70ba6b9942afad8ebeb9dcad6d7",
+      "bytes": 1813
+    }
+  ]
+}

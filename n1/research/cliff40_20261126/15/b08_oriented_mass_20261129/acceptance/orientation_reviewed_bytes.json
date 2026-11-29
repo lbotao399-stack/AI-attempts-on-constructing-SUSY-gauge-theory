@@ -1,0 +1,48 @@
+{
+  "reviewer": "/root/oriented_acceptance_35",
+  "input_commit": "c8b274878f901690f7f3a9e6861bcdaba3c1fdf3",
+  "files": [
+    {
+      "path": "orientation/inputs/full_ward_defect_adjoint.md",
+      "bytes": 17087,
+      "sha256": "0a70368bc93f471edb4008fb0e7c5e5dc9ca6a91ecf35eff6c0e11fc9f5702e2",
+      "git_blob": "fe4608211f6a5f446ec334451e326bb1cb7d63e3"
+    },
+    {
+      "path": "orientation/inputs/physical_current_discrete_wronskian.md",
+      "bytes": 17900,
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528",
+      "git_blob": "fea56c07aefea11f69174a4652f3d9c40f340e37"
+    },
+    {
+      "path": "orientation/inputs/physical_wronskian_verifier.py",
+      "bytes": 16344,
+      "sha256": "74279a527950c91d04bc41972df0c1728816d27c962de54db2c4a1da5b9fd9e0",
+      "git_blob": "db0d0723ea1ce1f5a73b154def03da2fd6b5f2e5"
+    },
+    {
+      "path": "orientation/source_registry.json",
+      "bytes": 2406,
+      "sha256": "1de6232cbefa6938f25c1c44a9916d7fa75e353d7927479833cec2976f8a0e69",
+      "git_blob": "697b92ba336122ee7b71c7dcbd571e186e155bc6"
+    },
+    {
+      "path": "orientation/spatial_parity_nonelimination.md",
+      "bytes": 8973,
+      "sha256": "e08c402a7f53276d780c72ac90ac82fcc927ab5bd22be13c339314b694b58487",
+      "git_blob": "3e6081b3bef8e3aa6270fc86fbbe56979f9e7a52"
+    },
+    {
+      "path": "orientation/spatial_parity_verification.json",
+      "bytes": 1021,
+      "sha256": "48f3a55474a3f21caff0cef78286b61493240360d4dc5a2cec25e9cf4ab665ae",
+      "git_blob": "01b3ecfdc50326d1875c4687d277b24f8c0cde82"
+    },
+    {
+      "path": "orientation/verify_spatial_parity_nonelimination.py",
+      "bytes": 5682,
+      "sha256": "0a55dc4f41e82ea67b5bede865c7be92775d9d7cd5a698cd3d1a7ba12b02233c",
+      "git_blob": "02ae62ea7ac2fda7c813f5af4fb8a80f171e5c29"
+    }
+  ]
+}

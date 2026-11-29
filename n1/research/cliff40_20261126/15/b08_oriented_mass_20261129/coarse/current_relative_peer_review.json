@@ -1,0 +1,32 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/coarse_mass_35",
+  "author_reviewed": "ChatGPT, GPT-6 Astra Pro, /root/oriented_acceptance_35",
+  "review_type": "Distinct internal AI analytic review plus read-only exact verifier replay; not human refereeing or formal proof certification",
+  "input_commit": "c8b274878f901690f7f3a9e6861bcdaba3c1fdf3",
+  "outcome": "PASS after clarification that equation (9) is the direct-covariance component of the complete error budget",
+  "reviewed_files": [
+    {
+      "path": "../acceptance/current_relative_comparison.md",
+      "sha256": "8b266b97778ccdbee10f2e7b39510224d61a03b9d942765e8064646784bdcbb5",
+      "bytes": 7768
+    },
+    {
+      "path": "../acceptance/verify_current_relative_comparison.py",
+      "sha256": "3033459a44dded8adfb06349051e5113429b09b7e8a1a9ebd9085256bfb5c376",
+      "bytes": 3432
+    }
+  ],
+  "analytic_checks": [
+    "Inherited complete current row norms 12 N^(3/2),12 and full spinor trace norm4 give 1152 and576 exactly; original anchor equation3 and blob identity were separately read.",
+    "Uniform positive-mass oriented Pfaffian ratio and full partition ratio give the normalized density exponent24 N^3/[m(1+m)^(N-1)]. The gauge coefficient is not assumed positive.",
+    "Fermion supports at0,t, centered \u00b11 and coarse \u00b13 give the listed winding onsets without a gauge-clover support loss.",
+    "2240-6800/36=18460/9; (18460/9)N^4-N/3888=2051N^4+N(432N^3-1)/3888; 1152*2592=2985984.",
+    "The proof lower bounds a component of a computed upper error budget, not the actual error. It proves no physical signed center, response determinant exclusion or tuned family."
+  ],
+  "verifier_replay": {
+    "status": "PASS",
+    "exact_arithmetic_group_count": 3,
+    "exit_code": 0
+  },
+  "completion_credit_supported": 0
+}

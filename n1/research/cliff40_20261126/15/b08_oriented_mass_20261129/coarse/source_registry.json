@@ -1,0 +1,42 @@
+{
+  "input_commit": "c8b274878f901690f7f3a9e6861bcdaba3c1fdf3",
+  "input_tree": "352b70b2cac5afa684992af3afd65d48dc84ab47",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/coarse_mass_35",
+  "sources": [
+    {
+      "repository_path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "local_path": "inputs/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "bytes": 17273
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_signed_mass_response_20261129/mass_response/complete_integrated_mass_response.md",
+      "local_path": "inputs/complete_integrated_mass_response.md",
+      "git_blob": "8332761b54d4d15f704bfa08fb904b2a934a8242",
+      "sha256": "4169497dcc5505eb419bbf17be8fee37565f5ce734b32d96a77642eaec9c1fcf",
+      "bytes": 12041
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_joint_response_20261129/physical/full_signed_current_enclosure.md",
+      "local_path": "inputs/full_signed_current_enclosure.md",
+      "git_blob": "44c5fdaee47fd2aeded926e425b99edf0f5e295e",
+      "sha256": "62063fb0cc8dc83e6c9ff7a96a8a5ebf40911ac5a472407a4711843aebf5a3a8",
+      "bytes": 28685
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_relative_transport_20261128/relative_current/massive_rough_current_transport.md",
+      "local_path": "inputs/massive_rough_current_transport.md",
+      "git_blob": "502731cd30686b4995910091838a5c85aae90304",
+      "sha256": "a12d719b86de2e38a7915f708e9cb26ff2bb27db7dfa7ebf71d3f1cbfb140100",
+      "bytes": 14035
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_blocked_mass_20261129/block/original_cut_block_response.md",
+      "local_path": "inputs/original_cut_block_response.md",
+      "git_blob": "84a2fa8786255c05441d438922c1907d6d93d44d",
+      "sha256": "b236b4583cdb8c5d1673a095a6522d29874d9b26424d65d2967599ce23a0c3a2",
+      "bytes": 12820
+    }
+  ]
+}

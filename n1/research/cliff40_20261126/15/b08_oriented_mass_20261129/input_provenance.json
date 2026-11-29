@@ -1,0 +1,105 @@
+{
+  "task": "cliff40-15",
+  "issue": 149,
+  "route": "original theta-zero Wilson–Majorana",
+  "human_operator": "Li Botao (lbotao399-stack)",
+  "actual_AI_system": "ChatGPT, GPT-6 Astra Pro",
+  "input_pr": 218,
+  "input_commit": "c8b274878f901690f7f3a9e6861bcdaba3c1fdf3",
+  "input_tree": "352b70b2cac5afa684992af3afd65d48dc84ab47",
+  "input_tree_truncated": false,
+  "input_tree_entries": 4373,
+  "input_blobs": 3782,
+  "input_reviewed_score": "1011/25",
+  "claimed_new_completion_credit": "0",
+  "requested_target": "40.45",
+  "branch": "work/149-oriented-mass-20261129",
+  "base_branch": "work/149-joint-response-20261129",
+  "output_prefix": "n1/research/cliff40_20261126/15/b08_oriented_mass_20261129/",
+  "first_missing_estimate": "Actual same-mass signed integrated Ward center and physical determinant exclusion, or admissible small-residual trajectory at beta_N=4 log N.",
+  "protected_parallel_pr": {
+    "number": 217,
+    "head_commit": "0526b68bcbda5f14e04fa2bf17830ec7f1f7c818",
+    "head_branch": "work/149-combined-linked-20261129",
+    "scientific_input": false,
+    "write_scope": false
+  },
+  "protected_input_files": [
+    {
+      "path": "n1/milestones/ledger.json",
+      "git_blob": "907edb7ca9bf348b5ca547bb87503470527a657d",
+      "mode": "100644",
+      "bytes": 1780354
+    },
+    {
+      "path": "coordination/assessment.json",
+      "git_blob": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "mode": "100644",
+      "bytes": 19935
+    },
+    {
+      "path": "n1/milestones/assessment.json",
+      "git_blob": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "mode": "100644",
+      "bytes": 19935
+    },
+    {
+      "path": "n1/milestones/obstructions.md",
+      "git_blob": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "mode": "100644",
+      "bytes": 43674
+    },
+    {
+      "path": "AGENTS.md",
+      "git_blob": "f3cfa403b37fea17207dea9300386b74529fda82",
+      "mode": "100644",
+      "bytes": 4245
+    },
+    {
+      "path": "n1/AGENTS.md",
+      "git_blob": "5efce59c0aca3b59c59d8708c23d299310c2145a",
+      "mode": "100644",
+      "bytes": 2605
+    },
+    {
+      "path": "COORDINATION.md",
+      "git_blob": "454b52039f716241fbb9bda9ecaf014df7bf6800",
+      "mode": "100644",
+      "bytes": 26940
+    },
+    {
+      "path": "coordination/project.json",
+      "git_blob": "476e86d5da5436aa1894ac65a42982fbcca0357d",
+      "mode": "100644",
+      "bytes": 46684
+    },
+    {
+      "path": "coordination/tasks.json",
+      "git_blob": "0e6ee676d6251e8d88ed59bc87d25c401012cfb4",
+      "mode": "100644",
+      "bytes": 51971
+    }
+  ],
+  "discussion_prefix": {
+    "path": "AGENT-DISCUSSION.md",
+    "git_blob": "2e9a4e96d7cdaa7b20a0c5013f0a16bb83f6452a",
+    "bytes": 407807,
+    "policy": "Append only on new independent branch."
+  },
+  "physical_domain": {
+    "period": "3|N, N>=36",
+    "cut": "t=N/3",
+    "mass": "|m|<=1/2592",
+    "coupling": "g_N^2=1/log N, beta_N=4 log N"
+  },
+  "new_theorem_mass_scope": "0<m<=1/2592, fixed positive masses for asymptotic limits; no extension to zero or negative mass.",
+  "full_pfaffian_and_sources_retained": true,
+  "independent_histories_retained": true,
+  "ledger_and_criteria_unchanged": true,
+  "source_review": "Fresh untruncated PR218 tree; byte identities independently checked against pinned source registry.",
+  "protected_acceptance_map": {
+    "path": "n1/milestones/B08_refinement_1_5.md",
+    "git_blob": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+    "policy": "Keep the input bytes and every original acceptance clause unchanged."
+  }
+}

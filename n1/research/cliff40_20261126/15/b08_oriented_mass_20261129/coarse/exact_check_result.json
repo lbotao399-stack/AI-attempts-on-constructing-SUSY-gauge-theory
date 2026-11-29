@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/coarse_mass_35",
+  "input_commit": "c8b274878f901690f7f3a9e6861bcdaba3c1fdf3",
+  "scientific_exact_group_count": 5,
+  "scientific_exact_groups": [
+    "complete Clifford, spatial accretivity and unitary temporal hopping",
+    "delayed winding in complete slice blocks and full closed traces",
+    "full oriented Pfaffians and two/four/six/eight-source coefficients",
+    "exact temporal tails and connected mass/coupling response constants",
+    "original offsets, electric cancellation and two-history error constants"
+  ],
+  "source_blob_pins_checked_separately": 5,
+  "method_fixture_majorana_dimension": 36,
+  "method_fixture_lattice_extents": [
+    3,
+    1,
+    1,
+    1
+  ],
+  "method_fixture_mass": "1/2",
+  "method_fixture_mass_outside_physical_cap": true,
+  "full_source_degrees_checked": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "first_closed_winding_trace_difference_nonzero": true,
+  "physical_integrals_evaluated": 0,
+  "physical_signed_centers_certified": 0,
+  "physical_response_determinant_exclusions": 0,
+  "tuned_families_constructed": 0,
+  "completion_credit_claimed": 0,
+  "scope": "Exact full-matrix method checks and proof algebra; no physical endpoint or asymptotic tuning certificate."
+}

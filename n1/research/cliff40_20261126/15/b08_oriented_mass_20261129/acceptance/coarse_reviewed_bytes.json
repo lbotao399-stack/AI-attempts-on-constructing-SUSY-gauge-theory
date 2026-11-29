@@ -1,0 +1,66 @@
+{
+  "reviewer": "/root/oriented_acceptance_35",
+  "input_commit": "c8b274878f901690f7f3a9e6861bcdaba3c1fdf3",
+  "files": [
+    {
+      "path": "coarse/current_relative_peer_review.json",
+      "bytes": 1813,
+      "sha256": "f2b9c71f34dd9725d07622ae5f7fc49874f7d70ba6b9942afad8ebeb9dcad6d7",
+      "git_blob": "62920852893bcbbb7c5cd373ce08724f89064ada"
+    },
+    {
+      "path": "coarse/inputs/complete_integrated_mass_response.md",
+      "bytes": 12041,
+      "sha256": "4169497dcc5505eb419bbf17be8fee37565f5ce734b32d96a77642eaec9c1fcf",
+      "git_blob": "8332761b54d4d15f704bfa08fb904b2a934a8242"
+    },
+    {
+      "path": "coarse/inputs/current_and_ward.md",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5"
+    },
+    {
+      "path": "coarse/inputs/full_signed_current_enclosure.md",
+      "bytes": 28685,
+      "sha256": "62063fb0cc8dc83e6c9ff7a96a8a5ebf40911ac5a472407a4711843aebf5a3a8",
+      "git_blob": "44c5fdaee47fd2aeded926e425b99edf0f5e295e"
+    },
+    {
+      "path": "coarse/inputs/massive_rough_current_transport.md",
+      "bytes": 14035,
+      "sha256": "a12d719b86de2e38a7915f708e9cb26ff2bb27db7dfa7ebf71d3f1cbfb140100",
+      "git_blob": "502731cd30686b4995910091838a5c85aae90304"
+    },
+    {
+      "path": "coarse/inputs/original_cut_block_response.md",
+      "bytes": 12820,
+      "sha256": "b236b4583cdb8c5d1673a095a6522d29874d9b26424d65d2967599ce23a0c3a2",
+      "git_blob": "84a2fa8786255c05441d438922c1907d6d93d44d"
+    },
+    {
+      "path": "coarse/positive_mass_temporal_winding.md",
+      "bytes": 25839,
+      "sha256": "a8ec683abd738ed69247756d718e875d06da62c22a2a6f3b2b8262ca2886d3e2",
+      "git_blob": "b738a8ceda2a305c7cc242d9c905457b2dc8b385"
+    },
+    {
+      "path": "coarse/source_registry.json",
+      "bytes": 2043,
+      "sha256": "73bbc4c524b530d1c42bfb9d9fc7f53d5f05d1e24be30bff1a7a323b25b06cb8",
+      "git_blob": "69d73c5d8d6eda6a72dac7d400781da7fd4e9436"
+    },
+    {
+      "path": "coarse/verification_receipt.json",
+      "bytes": 2282,
+      "sha256": "ae19d5fa01b968fb3de5daa8cb79fe36782340c44a7ae404b2ee60172dc0d487",
+      "git_blob": "7217cb0ab38f08e58c8e109feea2ae641af0400d"
+    },
+    {
+      "path": "coarse/verify_positive_mass_temporal_winding.py",
+      "bytes": 16368,
+      "sha256": "b33d18389e36b9de412f7a82e31ef43f85f60b7995483dca4b9826755dbf169b",
+      "git_blob": "20d0d743bcddc16f6433ccc2a32525caa0c479f8"
+    }
+  ]
+}
