@@ -74,3 +74,5 @@ The [two Cartan constructions](../reviews/full_orbit.md) give both signs of the 
 The [physical orbit weights](physical_orbit_measure.md) use all sixteen field digests, the original Wilson action, every center lift and a deterministic log-Pfaffian bound at each mass. They control the Ward ratio on an open union of the cold and hot neighborhoods even with 2,600 temporal adjoint links free on the period-36 hot region.
 
 The [hopping trace records](hopping_moments.md) enclose the fourth and sixth moments on each of sixteen measured gauge fields. The [uniform hopping expansion](../reviews/uniform_hopping_pressure.md) bounds the positive-mass log pressure error on the unrestricted gauge space and after the recovered October gauge push.
+
+At period 36, [two pairs of full center orbits](physical_mass_transversality.md) suffice to realize any prescribed mass in the cap as a simple Ward zero on a mass-independent open event. The two bare weights stay fixed through mass differentiation. [Exact coefficient replay](replay_heavy_orbit.py) · [Independent fixed-mass test](../reviews/replay_fixed_mass_fixture.py)

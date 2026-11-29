@@ -96,3 +96,5 @@ The uniform estimates needed for the endpoint signs involve first moments on $\b
 ## Physical periods and the complete signed law
 
 The [periods 36 and 39](physical_period/README.md) have certified fixed-field Ward signs at both endpoint masses, and a spatial holonomy bound valid over every temporal replacement on four sampled spatial fields. The [conditional temporal marginal](physical_period/temporal_marginal.md) has a positive signed density on a shrinking negative running-mass interval. The [two-history sampling theorem](physical_sampling.md) gives simultaneous additive accuracy for the original signed curves and an exact underflow threshold in the positive-reference units. The integrated endpoint signs and admissible tuning remain open.
+
+The [unrestricted moment calculation](ward_gram.md) bounds all directions of the Ward numerator, determinant and vacuum covariance throughout the mass cap, including zero. The [sign-part estimates](averaged_sign_parts.md) include spacetime source averaging and terminal October observations. [Independent covariance review](reviews/ward_gram.md)
