@@ -1244,3 +1244,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [C14 flat W4 degree-five range-three repair](20261129_c14_flat_w4_minimal_range_three/README.md): exact range-two obstruction and constructive minimal range-three vector jet; no curved, scalar or W5 transfer.
 
 - [C15 bare receiver and first coarse Schur locality](20261129_c15_bare_receiver_coarse_schur/README.md): all-field exponential weights and exact first W=0 coefficient; next gap and interacting iterations still open.
+
+- [E07 native first and second Gauss heat shells](20261129_e07_native_gauss_heat_shells/README.md): tightens cutoff allowance without double-counting rungs; true denominator and G2 remain open.

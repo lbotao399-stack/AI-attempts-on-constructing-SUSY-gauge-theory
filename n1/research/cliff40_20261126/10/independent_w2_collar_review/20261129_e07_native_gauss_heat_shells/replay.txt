@@ -1,0 +1,11 @@
+Command: python3 -I -B packet/first/verify.py && python3 -I -B packet/second/verify.py
+U/Z_L 1 single-edge L 15 Gauss L 12 upper 2.144548623947306e-07
+U/Z_L 1000 single-edge L 19 Gauss L 15 upper 2.4502779394738096e-10
+U/Z_L 1000000000000 single-edge L 30 Gauss L 23 upper 6.690943481851318e-20
+PASS directed Bessel DP, native N6 stars and finite Fock charge cap
+omitted n≥24, threshold=0, extra heat factor ≤1
+omitted n≥25, threshold=2, extra heat factor ≤0.8192494104
+omitted n≥26, threshold=4, extra heat factor ≤0.6711695964
+omitted n≥30, threshold=12, extra heat factor ≤0.2339314571
+omitted n≥33, threshold=18, extra heat factor ≤0.08153516921
+PASS all 648 native edges, 4 doubled constraint rungs, 42 ordinary links, no doubled heat
