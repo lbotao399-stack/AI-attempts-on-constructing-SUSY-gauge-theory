@@ -1,0 +1,1 @@
+48 normalized Gaussian checks, literal J anti-order exact; identity reflection fails nonzero contact

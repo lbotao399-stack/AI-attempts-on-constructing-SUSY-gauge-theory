@@ -1210,3 +1210,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 2026-11-29 08:50 +08: E07 [native vacuum one-link Green block](e07_native_vacuum_link_update/README.md), actual N6 check and volume-independent derivative, no thermal integration or score.
 
 - 2026-11-29 09:00 +08: C15 [actual flat AP spin trace](c15_native_ap_spin_trace_finite/README.md); exact positive finite lower bound, no continuum or root-center claim.
+
+- 2026-11-29 09:10 +08: B08 [actual project OS star](b08_actual_majorana_gaussian_star/README.md), exact local contact compatibility with source-pinned J, only conditional padded RP.
