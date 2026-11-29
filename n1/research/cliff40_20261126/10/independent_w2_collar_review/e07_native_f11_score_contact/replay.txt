@@ -1,0 +1,2 @@
+PASS exact mixed determinant/positive-root contact and 5120 spherical weak-form probes
+{"analytic_abs_error_by_h": [1.9201333467666615e-08, 1.9200463441393367e-10, 5.258710134015197e-13], "contact_abs": 0.11814904061033202, "native_thermal_receiver": false, "probe": "N6_fixed_field_F11_over_a_F00_at_base", "score_only_abs_error": 0.11814904060980615, "support": 24, "top_pair": [0, 6]}

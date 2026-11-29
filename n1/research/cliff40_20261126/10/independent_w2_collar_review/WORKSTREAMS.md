@@ -1212,3 +1212,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 2026-11-29 09:00 +08: C15 [actual flat AP spin trace](c15_native_ap_spin_trace_finite/README.md); exact positive finite lower bound, no continuum or root-center claim.
 
 - 2026-11-29 09:10 +08: B08 [actual project OS star](b08_actual_majorana_gaussian_star/README.md), exact local contact compatibility with source-pinned J, only conditional padded RP.
+
+- 2026-11-29 09:20 +08: G1/C16 [native fixed-field F11 score and Schur contact](e07_native_f11_score_contact/README.md); 24-coordinate derivative verified; neither thermal integration nor B08/C16 closure.
