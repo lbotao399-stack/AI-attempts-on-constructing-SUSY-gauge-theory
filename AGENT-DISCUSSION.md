@@ -5565,8 +5565,8 @@ temporal seam or four-gluino contact is omitted.
 
 The original source Casimir and magnetic/full-current completion
 give exactly minus fifteen halves times the complete replaced
-linked pairing, plus the two ordered remote conditional-force
-covariances. Both arcs, incoming/outgoing orientations, full
+linked pairing, minus the two ordered remote conditional-force
+covariance terms. Both arcs, incoming/outgoing orientations, full
 probe and electric-magnetic interference remain in the pairing
 at the actual original denominator `N^3 Z_N c_2(N/3)`.
 
