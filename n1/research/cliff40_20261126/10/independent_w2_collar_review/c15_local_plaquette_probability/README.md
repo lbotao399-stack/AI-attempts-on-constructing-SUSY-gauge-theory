@@ -1,0 +1,26 @@
+# C15: one-plaquette conditional probability, exact scope
+
+Source pins:
+- October `3456e5e75cf8d4cd558955a5c7638fba2d68f464`: `YM/Wilson/Law.lean:52–59` (product probability Haar, Wilson density), `YM/RG/Block.lean:32–79,114–137` (site/bond tags, noise, normalized likelihood), `YM/RG/Patch.lean:148–185` (site and bond mass/branch references); `YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Reach.lean:73–94` (frame/likelihood support and predictor locality).
+- N15 `17afe8b9a789252b287ff4faab11af546ad16052`: `n1/research/october_recovery_20261125/15_majorana_block.md:20–44,132–137,150–156` (Wilson shifts, Q, accretivity and positive Pfaffian).
+- W5 `a901387556ac578738baa8c5e0c5360bcc865656`: `n1/research/october_route_20261125/w5_soul_step/conditional_measure/body_gauge/normalized_conditional_gauge_derivatives.md:13–25,45–63` (actual body law, SU(2) price, actual tags).
+
+## Quantitative conditional result
+Condition every fine link except one link e of an elementary plaquette p, on a periodic four-dimensional torus of side at least 4. The varying holonomy is A U_e^(±1) B, so conditional product Haar gives the exact cap event |Ad(P_p)−I|₂≤ε probability pε. For a=arcsin(ε/2), pε=(2a−sin 2a)/π, and ε³/(6π)≤pε≤ε³/[6π sqrt(1−ε²/4)]. This event includes both SU(2) central caps; in rooted tree coordinates it can be tested on a chord after fixing three path links.
+
+For U,U' differing only at e, let S be all coarse site frames/masses with e in their permitted fine support (Reach frames_agree). Let E contain every directly e-affected coarse bond predictor and all bonds touching S. On each outside bond, predictor mass and noise depend on neither U_e nor any inside site/bond tags; this is the exact separation condition. Reach choices places E in the predReach+1 coarse ball of parent(e), so on a standard 4D coarse lattice |E|≤4(2 predReach+3)^4. Use any larger certified footprint if a modified patch has a different read radius.
+
+Fix the outside tags. Outside products are common nonnegative numbers, possibly zero. Inside, sum the product of bond masses first, conditional on each **full** site-tag assignment; each bond tag is a normalized distribution. Then sum inside site masses, again normalized. Thus with noise removed the inner sum is precisely 1 for every outside assignment, even when individual tag supports disagree or masses vanish. With actual noise included, each inside value lies between (penaltyZ^-1)^|E| exp(−2 max(β,0) κ |E|) and (penaltyZ^-1)^|E| exp(2 max(−β,0) κ |E|), since SU(2) price lies in [0,2]. Multiplying by the unchanged outside weight and summing preserves both inequalities. No division by an individual weight occurs. There is positive total outside weight because every site and bond distribution is normalized and noise is strictly positive. Consequently K(U,V)/K(U',V) ≤ exp(2|β|κ|E|).
+
+If the source-free incoming b=ρ f has essential single-link log oscillation at most Ω_e given exterior links, the actual condition obeys
+  Prν_V(Ad(P_p) in ε ball | exterior) ≥ pε exp(−Ω_e−2|β|κ|E|).
+Positivity alone does not imply a finite Ω_e. For bare Wilson ρ at β_f, a fixed link belongs to 6 plaquettes of price width 2, so Ω_e(ρ)≤12|β_f|.
+
+## Native W=0 Pfaffian factor
+For L=3, b(blocking coefficient)=1 and |m|≤1/64, N15 Q4 gives global g≥1/54−1/64=5/1728. A single-link perturbation modifies D_W in two endpoint blocks, each of rank at most 2 spin ×3 color, hence rank ΔD≤12. Each Q shortest path stays in its cell; an edge changes at most one coarse row block, hence rank ΔQ≤12 and rank Δ(QᵀQ)≤24. Thus rank ΔM≤36. With orthogonal links, ||ΔD||≤8, ||Q||≤1, hence even ||ΔM||≤10 suffices (use 20 below as a loose bound). Both M inverses have norm ≤1/g. For a rank-r A, the determinant of I+A is the product of at most r nonunit eigenvalues, bounded in modulus by (1+||A||)^r. Apply in both directions with A=M^-1ΔM and use positive Pf(CM)/Pf(C)=sqrt(det M), obtaining |log f(U')−log f(U)|≤18 log(1+20/g). So bare Wilson times the actual Gaussian factor gives Ω_e≤12|β_f|+18 log(1+20/g). This does not assert an interacting/renormalized W5 body bound.
+
+## Why cold-limit uniformity fails for this worst-case conditional
+One may realize six Wilson staples such that the selected plaquette staple is I and the other five are the same imaginary unit quaternion in the oriented trace. At side ≥4 each staple has a distinct middle parallel link not used by the other five; set every non-middle link to I and choose each middle link (or inverse depending on orientation) accordingly. The varying quaternion q then has conditional pure-Wilson density proportional to exp(β_f(q0+5q1)). It uniquely concentrates at (1,5,0,0)/sqrt(26). In the selected cap, |q1|≤ε/2, so the exponent coefficient is ≤1+5ε/2. For ε≤1/4 this is <3 while sqrt(26)>5: an open neighborhood q0+5q1>4 has fixed positive Haar mass and the conditional cap probability is O(exp(−β_f)) or smaller. This is an actual fixed exterior counterexample, not a claim about the typical Wilson exterior or a full C15 resolvent obstruction.
+
+Replay `python3 -I -B verify.py`: exact rational finite tag control (including incompatible zero supports), torus staple coordinate independence, and rank/scalar price inequalities. It complements the source proof, not a numerical simulation of the actual continuum law.
+

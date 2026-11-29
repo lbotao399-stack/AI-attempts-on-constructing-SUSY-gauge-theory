@@ -1,0 +1,3 @@
+local tag factorization: 4 exhaustive incompatible-support controls
+six distinct native 4-torus staple knobs; cap score <=13/8, maximizer score sqrt(26)>5
+one-link rank bound 36; uniform N15 real gap 5/1728
