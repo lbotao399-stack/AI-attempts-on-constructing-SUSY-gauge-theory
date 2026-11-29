@@ -1,0 +1,2 @@
+exact duplicate-replica Wick bridge, cross mark derivative, overlapping monomials verified
+N15 one-link variable support <=996, rank <=36, gap =5/1728

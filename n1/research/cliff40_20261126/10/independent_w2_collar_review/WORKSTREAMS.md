@@ -1224,3 +1224,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 2026-11-29 10:00 +08: B08 [hopping threshold and finite even link reflection](b08_finite_kappa_threshold_link_os/README.md); no positive one-step transfer across threshold, but even AP link cut can retain Gram positivity with unnormalized operators.
 
 - 2026-11-29 10:10 +08: E07 [exact 432-to-168 Bloch fold](e07_native_bloch_symmetry_fold/README.md); two verified symmetries preserve the marked angle across all local bonds, only one representative solved.
+
+- 2026-11-29 10:20 +08: C15 [finite-range second connected cumulant receiver](c15_second_connected_wick_receiver/README.md); actual one-link covariance derivative bounds with overlap-safe Wick replicas. Coefficient gauge-locality and uniform scales remain external inputs.
