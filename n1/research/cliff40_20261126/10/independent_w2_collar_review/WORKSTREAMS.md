@@ -1264,3 +1264,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [C14 flat W4 scalar through sixth order](20261129_c14_flat_scalar_sixth_jet/README.md): unique range-three jet violates global positivity; explicit range-four positivity-only repair.
 
 - [B08 distinct-offset fallback bridge](20261129_b08_distinct_offset_bridge/README.md): original roll-crossing probabilities control exceptional holonomy on the explicitly scoped frame branch; full Ward sign not inferred.
+
+- [E07 decoupled physical heat prefactor](20261129_e07_decoupled_physical_heat_prefactor/README.md): volume-growing raw HS normalization even with Gauss exactly enforced; does not quantify the interacting system.

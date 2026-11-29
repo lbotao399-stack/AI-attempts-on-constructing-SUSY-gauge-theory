@@ -1,0 +1,4 @@
+Command: python3 -B -S packet/check.py
+one plaquette: 1.0101318653184788 1.0101318653184788
+108 plaquettes: 2.970514771828075 2.970514771828075
+PASS directed kinetic product and geometric irrep tail
