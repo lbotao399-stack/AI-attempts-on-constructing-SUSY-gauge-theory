@@ -1,0 +1,1 @@
+434 exact native-Schur/alias pairs; W5 quadratic = -7/24, W4 = 0; strict inverse margin and cubic remainder checks pass

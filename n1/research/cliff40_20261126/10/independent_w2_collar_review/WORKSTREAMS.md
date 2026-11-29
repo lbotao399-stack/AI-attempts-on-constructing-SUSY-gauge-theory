@@ -1196,3 +1196,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 2026-11-29 07:40 +08: E07 [full V harmonics and thermal receiver](e07_full_v_harmonic_receiver/README.md); exact projection and sufficient threshold with interference retained, physical moment evaluation still outstanding.
 
 - 2026-11-29 07:50 +08: C15 [actual conditional support](c15_normalized_full_gauge_support/README.md) under the declared positive-body assumption resolves the support premise, not tuned spin rank.
+
+- 2026-11-29 08:00 +08: C14 [AP odd corner W4/W5 exact comparison](c14_ap_odd_corner_w4_w5/README.md); distinct second-order behavior, no interacting cone or score.
