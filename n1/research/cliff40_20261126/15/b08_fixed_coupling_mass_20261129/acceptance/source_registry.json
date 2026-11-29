@@ -1,0 +1,51 @@
+{
+  "input_commit": "aad702ebd2ead6444967c0ba198f9ce6bb843c8b",
+  "input_tree": "ddc0e29b5661d94b0eaeaf3bdba91ffcc01ec31d",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/fixed_acceptance_31",
+  "sources": [
+    {
+      "repository_path": "n1/milestones/B08_refinement_1_4.md",
+      "local_path": "inputs/B08_refinement_1_4.md",
+      "git_blob": "30ade2d8014799b19211249bda3022a7e4898472",
+      "bytes": 15733,
+      "sha256": "902a0b9b2d1f60e26bf0bc3e5e33d45e9e93982fc539ed32c162ed2d3df1af08"
+    },
+    {
+      "repository_path": "n1/milestones/B08_refinement_1_5.md",
+      "local_path": "inputs/B08_refinement_1_5.md",
+      "git_blob": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+      "bytes": 15408,
+      "sha256": "38143a323e75d2f868cf3577ba5c2b6122204baf823ff10b6aee791e19d967b0"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/original_scalar_residual_certificate.md",
+      "local_path": "inputs/original_scalar_residual_certificate.md",
+      "git_blob": "9bd4840d41425387960150445cc9ffd27f09ee9f",
+      "bytes": 12292,
+      "sha256": "4389968b76d450e6d8c67545a6c9fb26f614601d6ab19b623380cfd54b35253c"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_numerator_conditioning/conditioning/constructive_original_mass_calibration.md",
+      "local_path": "inputs/constructive_original_mass_calibration.md",
+      "git_blob": "9d3f56eb7848cbe298b6d329844c4597c3f19e83",
+      "bytes": 15117,
+      "sha256": "71866f3e8887b22815d89f3f61662187b4d96b96c5abfad3d645b14d97076c7b"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_signed_mass_response_20261129/acceptance/acceptance_input_excerpt.json",
+      "local_path": "inputs/acceptance_input_excerpt.json",
+      "git_blob": "addcb758755a075b11738f1e56133ff85cc75878",
+      "bytes": 26670,
+      "sha256": "af7447020e1dd7ec9521a94c9197c3b8f18ce0ffaa7346a45023574756902f29"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_critical_control/response/all_order_full_current_mass_jets.md",
+      "local_path": "inputs/all_order_full_current_mass_jets.md",
+      "git_blob": "6e86f5e8e26474f11afa0abf7e01cda51a86f7ff",
+      "bytes": 17826,
+      "sha256": "2586d7a08278e48fd62ef7164f876aa5e1a0466bcddd6c4cea21de4f42c75d8e"
+    }
+  ],
+  "unchanged_ledger_git_blob": "907edb7ca9bf348b5ca547bb87503470527a657d",
+  "scope": "Independent current-source retrieval and local exact-byte verification. Full unchanged ledger identity verified from complete current tree; earlier complete audit is retained in the retrieved excerpt."
+}

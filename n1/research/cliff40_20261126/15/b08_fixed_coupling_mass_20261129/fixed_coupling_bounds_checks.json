@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "exact_algebraic_groups": 3,
+  "groups": [
+    "finite-binomial sums and rational majorant domain",
+    "both bracket orientations and strict determinant/slope guards",
+    "trial-shift residual implication and rejection of singular data"
+  ],
+  "actual_parameter_budget": {
+    "N": 36,
+    "base_mass": "0",
+    "prescribed_beta": "4 log 36",
+    "proved_log_lower": "3",
+    "raw_two_history_coefficient_budget": "135936557435173828674560458752",
+    "upper_mass_degree": 20155392,
+    "signed_candidate_anchors": "not evaluated"
+  },
+  "fixture_scope": "Auxiliary scalar-polynomial data; no physical integral evaluated.",
+  "physical_candidate_verified": false,
+  "claimed_score_increment": "0"
+}

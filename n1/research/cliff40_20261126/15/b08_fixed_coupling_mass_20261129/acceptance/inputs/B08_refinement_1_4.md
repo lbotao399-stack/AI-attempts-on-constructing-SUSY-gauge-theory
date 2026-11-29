@@ -1,0 +1,157 @@
+# Map 1.4.0 adoption record
+
+**Accepted after distinct scientific and implementation review.** The same-evidence Wilson baseline is 2021/50=40.42; accounting recognition 1/50, new mathematical score increment 0. Original B08.3 remains partial.
+
+[Immutable review and proposal](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/33ccfa53546e17686c81176be135f445759b14af/n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/refinement). The frozen pending proposal below records what was reviewed; its pending labels are retained as historical text.
+
+---
+
+# Pending map 1.4.0: actual tuning suppliers in hundredth-point units
+
+**Status: isolated proposal, pending distinct scientific and implementation review. No canonical score or ledger is changed by this file.**
+
+27 November 2026, America/Los_Angeles; host date 28 November 2026 UTC.  
+Human operator: Li Botao. Proposal and skeptical design audit: ChatGPT, GPT-6 Astra Pro, `/root/acceptance_audit`.  
+Task: Issue 149, `cliff40-15`; original Wilson–Majorana B08.3.  
+Input: PR 166 at `1f014a7797c1b7c8b9208652b4343c710bf8ae8f`.  
+Input ledger Git blob: `4a0f975695c375749f5ec003b4810b16af37dee8`.  
+Intended canonical document after review: `n1/milestones/B08_refinement_1_4.md`.
+
+The user's new instruction authorizes refinement in units of \(1/100\). This supersedes the earlier instruction against refinement. It does not authorize lowering the physical target, awarding incomplete leaves, counting repeated proofs, or reporting accounting changes as new mathematics.
+
+## 1. Retained original criterion
+
+The complete original B08.3 record, including the following acceptance text, is preserved byte for byte in `proposed_B08_3_children.json`:
+
+> Prove actual physical mass tuning at every regulator required by the construction and its specified coupling data, either by exact critical roots or by quantitatively controlled residuals sufficient for the original physical zero-soft-mass limit. Fixed-period ordered weak-coupling roots alone are insufficient.
+>
+> Supply the existence estimates used by the chosen construction on the actual physical law. Opposite endpoint signs and a controlled response are a sufficient method, not additional mandatory assumptions when another complete existence proof is supplied.
+>
+> If an output coupling is prescribed, solve the mass condition at that same physical coupling rather than at a different held-fixed parameter. A zero of a named auxiliary scalar coordinate is insufficient without its exact physical relation.
+
+The retained Wilson clauses require actual bare masses, on the prescribed interacting coupling data, at every required cutoff, in verified intervals, with exact original Ward mass zero or quantified residuals whose product with \(N\) tends to zero. A prescribed physical output coupling must be solved simultaneously with the mass condition. The retained scope does not require uniqueness, an exact root at every cutoff, a nonzero slope, a uniformly bounded mixing quotient, a particular global strip, a physical gap, or the later B08.4–B08.5 trajectory and source-identification conclusions.
+
+The parent title, acceptance, route acceptance, scope boundary, dependency list and one-fifth budget are not rewritten. Its existing partial Wilson status remains until the full original acceptance is actually proved.
+
+## 2. Five distinct scientific leaves
+
+A forced list of twenty one-hundredth leaves would divide the current evidence into repeated identities or arbitrary cutoff classes. Neither is justified. The minimum accounting unit can be one hundredth while substantive leaves have larger integer multiples of that unit.
+
+| Identifier | Units out of 100 | Actual scientific statement | Same-input evidence application, pending new-criterion review |
+|---|---:|---|---|
+| B08.3.1 | 1 | Complete actual common-zero, multiplicity, mixing-pole and nearby regular residual geometry | Candidate complete; earlier reviewed theorem |
+| B08.3.2 | 1 | Strict actual response of the complete real electric/magnetic source span, including the centered-derivative Gram and self-Wronskians | Candidate complete; earlier reviewed theorem |
+| B08.3.3 | 5 | Actual negative-side original physical numerator signal on the declared simultaneous family, with strict margins at every required cutoff | Open |
+| B08.3.4 | 5 | Actual positive-side original physical numerator signal on exactly the same family and paired intervals | Open |
+| B08.3.5 | 8 | Actual admissibility and every remaining per-regulator physical existence/residual quantifier | Open |
+
+The full precise acceptance of each child is in the machine-readable companion. Each incomplete leaf earns zero. No group receives an additional parent award.
+
+### B08.3.1: one complete singularity theorem
+
+The new requirement is the complete local analytic geometry of the original physical quotient. On the admitted real cap, the analytic ideals generated by \((P,\widehat\delta)\) and by \((\widehat\tau_1,\widehat\tau_2)\) agree, including their minimum vanishing orders. Every determinant zero is a genuine pole of the original mixing quotient. The relative vanishing orders classify the original mass quotient exactly and retain nearby regular small-mass witnesses when its removable value is zero.
+
+This is one bundled theorem. The already accepted full-current Wronskian, original source identities, finite polynomiality and constructive conditioning are inputs, not newly credited facts. Individual inverse identities, multiplicity formulas, pole cases and finite examples are not assigned separate hundredths.
+
+The candidate evidence at the exact input commit is:
+
+- `n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/original_ward_common_zero_geometry.md`;
+- `n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/common_zero_analytic_review.md`;
+- `n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/scope/tuning_scope_novelty_review.md`.
+
+The local analytic ideal is asserted where the actual Wronskian is nonzero. It does not assert a global complex polynomial greatest-common-divisor identity. It proves no zero exists.
+
+### B08.3.2: one complete two-current strictness theorem
+
+The actual electric extension and the separate nonflat magnetic pole witness exclude a commuting or constant-spinor-twist equality case for every nonzero real combination of the two complete original currents. The exact full thermal expression consequently gives positive definite real centered-derivative Gram structure and strict self-Wronskians for that complete real span.
+
+This is again one bundled theorem. The electric proof, magnetic proof, real-polarization consequence and stronger twist exclusion are not given repeated credit. The already accepted strictness of the full \(\chi\), undifferentiated Gram positivity, transfer positivity and complete source upper bounds remain imported B08.2 results.
+
+The candidate evidence at the exact input commit is:
+
+- `n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md`;
+- `n1/research/cliff40_20261126/15/b08_electric_response_20261128/reviews/electric_magnetic_gram_analytic_review.md`.
+
+Only the real coherent-adjoint source span is asserted. No unrestricted complex-source positivity or cutoff-uniform lower rate is inferred. In particular this leaf does not exclude \(\tau_1=\tau_2=0\). The complete auxiliary counterexample in the same packet explicitly preserves the distinction.
+
+### B08.3.3 and B08.3.4: two actual physical signals
+
+These two larger leaves require strict signs of the complete original numerator at the lower and upper sides of one actual mass search on the prescribed interacting coupling data. They cover every regulator declared necessary by the construction, with explicit margins adequate for their use. All original gauge and Majorana fields, source terms, normalization factors, thermal orientations and independent integrated products remain.
+
+They are not completed by the ordered full-reference endpoint theorem. That theorem and its positive complete reference determinant are useful inputs, but the inspected packet does not prove its actual relative-current hypotheses on the simultaneous family. The sign statements at the two physical sides therefore remain open.
+
+The search interval and coupling data must be common. For example, if the chosen family is \(g_N^2=K_0/\log N\), then one fixed \(K_0>0\) is used for both sides and all cutoffs. Proving one side for one \(K_0\) and the other for a different \(K_0\) is not a valid conjunction. A cutoff-dependent \(K_0\) is not silently substituted. If a physical output coupling is prescribed, the actual search must satisfy that same constraint; a held-fixed bare-coupling bracket is insufficient.
+
+No particular fixed endpoint, rate, reference comparison or sign proof is mandatory for an alternative complete B08.3 construction. The alternative discharge rule below preserves that freedom.
+
+### B08.3.5: actual admissibility and the full remainder
+
+This leaf retains the substantive remainder of the original criterion. If the paired actual signs are used, continuity gives numerator zeros; the new proof must then produce a usable zero of the original physical quotient or nearby regular residual witnesses satisfying the complete physical limit. A common zero is excluded by the original quotient and cannot be accepted merely because the numerator vanishes.
+
+A theorem conditional on an unproved zero or a hypothetical nonempty critical set does not complete this leaf. Nor does conditional completeness of the rational witness search. The original graph search already supplied conditional certification in the credited B08.2.2.2 result.
+
+Controlled residuals remain fully admissible. The limiting requirement retains the quantifiers: for every positive physical precision, all sufficiently large required cutoffs admit a regular mass with smaller \(N\)-scaled original mass, with the choices, precision schedule or effective selection information needed by the chosen construction. The refinement does not replace this with the stronger arbitrary schedule \(\eta_N=1/N\).
+
+Actual simultaneous mass/output-coupling solvability remains here if prescribed. Uniform compatible trajectory selection and the full critical source/locality identification remain in B08.4 and B08.5.
+
+## 3. Exact conjunction and alternative proofs
+
+Each child has the same explicit alternative:
+
+> A separately reviewed proof of every unchanged original B08.3 acceptance, scope and route-specific clause discharges this child directly. This includes a complete controlled-residual construction without endpoint signs, exact roots, uniqueness, an electric/magnetic comparison or the particular source arguments described here. No new restriction is placed on a proved equivalent physical mass prescription.
+
+This is a substantive scope clause, not permission to assume a missing theorem. A partial alternative construction discharges no unsupported child. It may be assessed against a relevant displayed child only if it proves that child's whole stated result, or against all children if it proves the complete original parent.
+
+The two logical directions are exact:
+
+1. **Five completed children imply the original parent.** B08.3.5 retains every original actual-tuning condition and its required quantifiers. If it uses the paired-sign method, B08.3.3–B08.3.4 provide the actual inputs and its remaining admissibility proof supplies usable masses. If it uses its complete alternative, the original parent is already proved. In neither case may supporting geometry or strictness replace existence.
+2. **The original parent implies discharge of all five children.** A complete original proof meets the explicit alternative of each child, whether or not it uses the proposed sign route or either new source theorem. Thus the refinement cannot exclude a valid direct, residual or equivalent-prescription construction.
+
+The two small supporting leaves are genuine actual-model theorems useful to the selected original-current approach. They are not claimed to be logically necessary lemmas for every conceivable B08.3 proof. Their alternative discharge is essential to criterion preservation.
+
+Both native routes retain their existing whole B08.3 statement and no intermediate native credit is created by this Wilson-focused subdivision. A complete original native proof discharges the five budget shares together. These shares partition its previous one-fifth budget; they are not five newly counted copies of a native theorem. Native evidence and route totals remain independent.
+
+## 4. Budget, non-overlap and old-evidence accounting
+
+The declared budget is
+
+\[
+\frac1{100}+\frac1{100}+\frac5{100}+\frac5{100}+\frac8{100}
+=\frac{20}{100}=\frac15.
+\]
+
+Only two hundredths recognize the bundled actual supporting theorems. The remaining eighteen hundredths, or nine tenths of the original B08.3 budget, are reserved for actual physical signs and existence/admissibility. These are declared research weights, not estimates of proof length, labor, likelihood or a physical observable. No argument is offered that exactly twenty equally difficult mathematical tasks exist.
+
+The first two proofs were already supplied and separately reviewed before this revision request. Therefore, if the new criteria and their exact evidence matches pass distinct review, the **same-input map-1.4.0 accounting baseline** becomes
+
+\[
+\frac{202}{5}+\frac1{100}+\frac1{100}
+=\frac{2021}{50}=40.42.
+\]
+
+The revision's new mathematical increment is exactly zero. The two-hundredth difference is retrospective recognition of prior-turn proved results under a new authorized rubric. It must not be described as a new theorem proved in this turn, or as a changed map-1.3.0 assessment.
+
+The remaining target difference is
+
+\[
+\frac{203}{5}-\frac{2021}{50}
+=\frac9{50}=0.18.
+\]
+
+Thus refinement alone cannot produce \(40.60\). Closing every remaining child necessarily proves the full original B08.3 criterion. B08.4 and B08.5 remain open, so original B08 also remains incomplete at that score.
+
+The detailed non-overlap audit is in `criterion_preservation_and_nonoverlap_audit.md`. In particular, no credit is added for conditional search totality, source evaluation procedures, tests, documentation, exact bookkeeping, prior determinant calibration or auxiliary counterexamples.
+
+## 5. Preservation and review before adoption
+
+The proposed nesting changes 81 atomic gates to 85 within the same 75 stable milestones. The six category budgets and grand total 100 remain unchanged. All existing complete leaves, original milestone and route records, evidence, and sibling B08 statements are preserved. The native totals remain exactly 25 and 26.
+
+Before any canonical adoption:
+
+- Preserve the complete map-1.3.0 files and assessment byte for byte in history.
+- Obtain a separately attributed scientific review of this criterion, budget, non-overlap and old-evidence application.
+- Obtain a distinct implementation review of the actual recursive ledger change and exact-rational accounting, including reconstruction of every retained original record.
+- Publish the proposal and reviews at real immutable pins; do not create prospective evidence references.
+- Regenerate and validate the canonical files only after those reviews. The manager's success certifies bookkeeping, not the scientific theorem.
+
+The companion JSON intentionally leaves the candidate records incomplete and the revision pending. It records which two could become complete only after the new-criterion review. This file does not itself make that status change.

@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "scope": "Independent strict-boundary replay of the supplied conditional arithmetic.",
+  "boundary_cases": [
+    "zero Taylor margin is rejected",
+    "zero determinant margin is rejected",
+    "slope interval containing zero cannot supply a bracket",
+    "negative determinant sign is admissible when its modulus is separated",
+    "root implication does not require slope stability",
+    "zero-radius bracket is rejected but an exact regular residual is allowed",
+    "residual equality is rejected by the strict threshold",
+    "nonzero regular residual can be certified without any slope sign",
+    "exact geometric denominator zero is rejected",
+    "negative radius is rejected",
+    "nonpositive balance scale is rejected",
+    "period below the original cutoff is rejected",
+    "period outside the original divisibility class is rejected",
+    "base mass outside the cap is rejected",
+    "bracket protruding outside the cap is rejected",
+    "trial shift outside the proposed radius is rejected",
+    "nonpositive residual threshold is rejected",
+    "reversed input interval is rejected",
+    "all auxiliary outcomes retain physical_candidate_verified=false"
+  ],
+  "count_as_additional_scientific_groups": false,
+  "physical_integrals_evaluated": false,
+  "physical_candidate_verified": false,
+  "score_increment": "0"
+}

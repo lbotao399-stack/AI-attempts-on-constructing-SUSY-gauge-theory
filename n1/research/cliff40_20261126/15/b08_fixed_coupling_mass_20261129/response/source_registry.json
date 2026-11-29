@@ -1,0 +1,20 @@
+{
+  "input_commit": "aad702ebd2ead6444967c0ba198f9ce6bb843c8b",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/fixed_response_31",
+  "sources": [
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_critical_control/response/all_order_full_current_mass_jets.md",
+      "local_path": "inputs/all_order_full_current_mass_jets.md",
+      "git_blob": "6e86f5e8e26474f11afa0abf7e01cda51a86f7ff",
+      "bytes": 17826,
+      "sha256": "2586d7a08278e48fd62ef7164f876aa5e1a0466bcddd6c4cea21de4f42c75d8e"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_signed_mass_response_20261129/mass_response/complete_integrated_mass_response.md",
+      "local_path": "inputs/complete_integrated_mass_response.md",
+      "git_blob": "8332761b54d4d15f704bfa08fb904b2a934a8242",
+      "bytes": 12041,
+      "sha256": "4169497dcc5505eb419bbf17be8fee37565f5ce734b32d96a77642eaec9c1fcf"
+    }
+  ]
+}

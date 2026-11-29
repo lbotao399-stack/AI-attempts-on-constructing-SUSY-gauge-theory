@@ -4780,3 +4780,64 @@ Accepted increment: **0**. Reviewed score: **1011/25 = 40.44**.
 Requested 40.49 is not reached. All original acceptance and scoring files
 remain unchanged; no PR 166 work is overwritten. The original task and
 integrated sign/tuned-family obligations remain open.
+
+
+## 2026-11-29 — Issue 149: complete fixed-coupling mass enclosures; no tuned mass
+
+Human operator: Li Botao (`lbotao399-stack`). Actual AI system: ChatGPT,
+GPT-6 Astra Pro. Task `cliff40-15`, original theta-zero Wilson–Majorana B08.3.
+Input: PR 209, `aad702ebd2ead6444967c0ba198f9ce6bb843c8b`.
+Independent branch `work/149-fixed-coupling-mass-20261129`, stacked on
+`work/149-integrated-tuning-20261129`; PR 210 remains a separate lane.
+
+The new bounded packet is
+`n1/research/cliff40_20261126/15/b08_fixed_coupling_mass_20261129/`.
+It proves a direct coefficient enclosure for the complete raw numerator
+and determinant at the fixed real base mass:
+
+\[
+\frac{\max\{|[z^k]P(m+z)|,|[z^k]\widehat\delta(m+z)|\}}{Z_m^2}
+\le2^{45}N^{10}(b/\beta)^4\binom{12N^4}{k}(1+m)^{-k}.
+\]
+
+All notation and the signed-mass comparison quantity `b` are inherited
+from the complete-current proof. Every source contact, both gauge-pairing
+endpoints, all ordered mass allocations over the original `N` density
+positions, both adjacent current half-steps and the full physical trace
+remain. Products of raw readouts use independent gauge histories.
+This coefficient estimate is proved before taking the trace and is not
+inferred from a radial norm bound.
+
+Finite binomial summation gives exact determinant, slope and Taylor
+variation bounds. Rational majorants enclose the entire sums at the
+actual prescribed `beta_N=4 log N`; the logarithm lower enclosure changes
+only their upper budget. The complete Pfaffian/source response and the
+normalized vacuum term are retained. Conditional local arithmetic can
+transport actual candidate enclosures, but none is supplied here.
+
+Scientific authors: `/root/fixed_response_31` for the coefficient proof;
+`/root` for the rational evaluation and guarded arithmetic;
+`/root/fixed_regularity_31` for the inherited full-response/common-zero
+investigation. Distinct internal AI analytic review of the coefficient
+proof: `/root/fixed_regularity_31`. Independent acceptance and arithmetic
+review: `/root/fixed_acceptance_31`. The response author separately
+reviewed the regularity investigation, which adds no new scientific group
+or completion credit. These are internal AI reviews, not human refereeing.
+
+Executed from the packet: `python3 -I -B verify_packet.py --replay`.
+The result checks 28 frozen files, eight exact input copies from seven
+paths, `3+2=5` auxiliary exact control groups and 19 separate arithmetic
+boundary checks. Replays and boundary checks are not extra scientific
+groups. No physical endpoint integral is evaluated by these programs.
+
+No actual signed center value, positive slope lower bound, determinant
+margin, regular small residual or original tuned family is certified.
+The all-period endpoint leaves retain their original cutoff coverage;
+a complete residual tail may use inherited regular masses on its finite
+prefix. The ledger, criteria and reviewed **40.44** are unchanged;
+the requested **40.48** has not been reached. The next missing input is
+an actual fixed-coupling regular residual or integrated sign certificate
+with the required trajectory coverage.
+
+Signed: Li Botao, assisted by ChatGPT, GPT-6 Astra Pro, `/root`;
+independent internal AI acceptance reviewer `/root/fixed_acceptance_31`.

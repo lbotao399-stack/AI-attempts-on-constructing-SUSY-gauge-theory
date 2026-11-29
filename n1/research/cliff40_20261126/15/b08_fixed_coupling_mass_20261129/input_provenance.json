@@ -1,0 +1,24 @@
+{
+  "input_commit": "aad702ebd2ead6444967c0ba198f9ce6bb843c8b",
+  "input_tree": "ddc0e29b5661d94b0eaeaf3bdba91ffcc01ec31d",
+  "input_tree_truncated": false,
+  "input_blob_count": 3629,
+  "source_blobs": {
+    "n1/milestones/B08_refinement_1_4.md": "30ade2d8014799b19211249bda3022a7e4898472",
+    "n1/milestones/B08_refinement_1_5.md": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+    "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/original_scalar_residual_certificate.md": "9bd4840d41425387960150445cc9ffd27f09ee9f",
+    "n1/research/cliff40_20261126/15/b08_numerator_conditioning/conditioning/constructive_original_mass_calibration.md": "9d3f56eb7848cbe298b6d329844c4597c3f19e83",
+    "n1/research/cliff40_20261126/15/b08_signed_mass_response_20261129/acceptance/acceptance_input_excerpt.json": "addcb758755a075b11738f1e56133ff85cc75878",
+    "n1/research/cliff40_20261126/15/b08_critical_control/response/all_order_full_current_mass_jets.md": "6e86f5e8e26474f11afa0abf7e01cda51a86f7ff",
+    "n1/research/cliff40_20261126/15/b08_signed_mass_response_20261129/mass_response/complete_integrated_mass_response.md": "8332761b54d4d15f704bfa08fb904b2a934a8242"
+  },
+  "protected_input_blobs": {
+    "n1/milestones/ledger.json": "907edb7ca9bf348b5ca547bb87503470527a657d",
+    "n1/milestones/assessment.json": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+    "n1/milestones/B08_refinement_1_4.md": "30ade2d8014799b19211249bda3022a7e4898472",
+    "n1/milestones/B08_refinement_1_5.md": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+    "coordination/assessment.json": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+    "AGENT-DISCUSSION.md": "95a34cbec9afc34e8aaf56efcda1da4d548f5798"
+  },
+  "scope": "Exact source identities checked against the full immutable PR 209 input tree. The local verifier checks recorded bytes; publication preservation is checked against the fetched output tree separately."
+}
