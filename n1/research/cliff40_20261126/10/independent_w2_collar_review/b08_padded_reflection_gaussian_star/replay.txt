@@ -1,0 +1,1 @@
+70560 exact AP lift checks; degree-2/4 anti-order Gaussian intertwiner and identity negative control

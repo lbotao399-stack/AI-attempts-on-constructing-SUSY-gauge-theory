@@ -1200,3 +1200,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 2026-11-29 08:00 +08: C14 [AP odd corner W4/W5 exact comparison](c14_ap_odd_corner_w4_w5/README.md); distinct second-order behavior, no interacting cone or score.
 
 - 2026-11-29 08:10 +08: B08 [native tagged angle and same-sea supplier](b08_native_tagged_angle_supplier/README.md); literal branch bound and unconditioned receiver, no physical Ward or score.
+
+- 2026-11-29 08:20 +08: B08 [native padded reflection and star test](b08_padded_reflection_gaussian_star/README.md), original channel covariance and AP endpoints verified; actual fermionic star remains open.
