@@ -1,0 +1,11 @@
+# N15 finite AP spin trace: exact level-compatible flat fiber
+N15 pin: `17afe8b9a789252b287ff4faab11af546ad16052:n1/research/october_recovery_20261125/15_majorana_block.md` lines 20–44 (Wilson/paths), 132–137 (Q4, gap 1/54), 192–200 (AP convention and spatial projection), 207–223 (October admissibility). W5 pin: `a901387556ac578738baa8c5e0c5360bcc865656:n1/research/october_route_20261125/w5_soul_step/conditional_measure/body_gauge/normalized_conditional_gauge_derivatives.md` lines 448–467 (b=1 source contact).
+
+Fine shape 12^4, coarse shape 4^4, L=3, links flat, AP seam last time link. T is the signed 12-cycle; C is the 4×12 signed incidence of the centering triples (3k−1,3k,3k+1). The last fine point in the centered cell of 0 is across the seam and gets a − sign. In the spatially constant sector gamma_0=diag(1,1,−1,−1), D_W=(1+m)I−T or its transpose depending on spin. Q^T applied to unit-normalized spatially constant coarse probe multiplies C^T by 1/(9·sqrt(4^3))=1/72. Q^TQ restricted to the fine spatially constant sector equals C^TC/3: each contributing cell has 3^3 spatial points and normalization per Q is 1/9. Therefore M=(1+m)I−T^(±1)+C^TC/3 for each spin.
+
+At m=0, compute X=M^-1, Y=XC^T. Exact rational results for both signs: ||X||_F²=596/81, ||Y||_F²=76/9, max_i||X_i||²=61/81, min_i||Y_i||²=5/9. Resolvent: for |m|≤1/64, ||[M(m)^-1 C^T−Y]_i|| ≤ |m| ||X_i|| ||Y||/(1−|m|||X||)<3/61<1/15; since sqrt(5/9)>11/15 the new row norm is >2/3. This uses C^T repeated across spatial positions, not a single unnormalized constant mode.
+
+B=QM^(-T), so B_x is transpose of the fine-site block in M^-1Q^T. For each spin its output norm, after projecting to coarse spatial constants, is > (2/3)/72; discarded modes only add nonnegative squared norm. Colour multiplicity 3 gives Tr_colour(B_x^* B_x) >= I_4/3888. Full M is invertible throughout the stated window by N15 Q4. The local flat point and its fixed-centre orbit are in ν_V support under W5 incoming-body positivity. Site color twirling then excludes nonroot fixed spectator components on this finite torus. It does not exclude surviving combinations of unrotated centres, or prove volume-uniform constants, continuum closure, or show the tuned physical mass belongs to the asserted window.
+
+Replay: `python3 -I -B packet/verify.py`, stdlib only.
+
