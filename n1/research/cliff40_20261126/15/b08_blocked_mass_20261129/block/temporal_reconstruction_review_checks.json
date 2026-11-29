@@ -1,0 +1,52 @@
+{
+  "reviewer": "/root/block_bracket_33",
+  "reviewed_proof_sha256": "f134dea2528edf38f6a771ca3d34fb34b10cf1dd92236189faebe9e193ec0f40",
+  "independent_method_groups": 3,
+  "internal_assertions": 132,
+  "results": [
+    {
+      "name": "rational_reconstruction_and_parameter_response",
+      "status": "passed"
+    },
+    {
+      "name": "complete_source_and_original_cut_norms",
+      "status": "passed",
+      "cuts": [
+        {
+          "period": 36,
+          "separation": 12,
+          "full_states": 192,
+          "complete_modes": 6,
+          "spinor_outputs": 4,
+          "source_residue": 1
+        },
+        {
+          "period": 39,
+          "separation": 13,
+          "full_states": 192,
+          "complete_modes": 6,
+          "spinor_outputs": 4,
+          "source_residue": 2
+        },
+        {
+          "period": 42,
+          "separation": 14,
+          "full_states": 192,
+          "complete_modes": 6,
+          "spinor_outputs": 4,
+          "source_residue": 0
+        }
+      ]
+    },
+    {
+      "name": "signed_mixed_pair_method_counterexample",
+      "status": "passed",
+      "coarse_pair": "-1",
+      "fine_pair": "20/273",
+      "full_states": 192
+    }
+  ],
+  "original_SU2_Wilson_integrals_evaluated": 0,
+  "physical_endpoint_signs_proved": 0,
+  "scope": "Independent exact method checks; analytic all-mode proof reviewed separately."
+}

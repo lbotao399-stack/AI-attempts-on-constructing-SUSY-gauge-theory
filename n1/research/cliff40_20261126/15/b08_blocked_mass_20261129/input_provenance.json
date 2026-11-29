@@ -1,0 +1,103 @@
+{
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "input_pull_request": 213,
+  "input_commit": "066aca08ef3b653ea76d64cfd999979e05a1c9ae",
+  "input_tree": "28cc97804f53363e8c81a2e6c402207dab123afe",
+  "parent_branch": "work/149-correlated-mass-20261129",
+  "output_branch": "work/149-blocked-mass-20261129",
+  "output_prefix": "n1/research/cliff40_20261126/15/b08_blocked_mass_20261129/",
+  "protected_parallel_pull_request": 214,
+  "observed_parallel_head": "5be18345136d54ed9076afb64c3822e7cf10fec5",
+  "protected_parallel_branch": "work/149-linked-native-20261129",
+  "input_reviewed_score": "1011/25",
+  "requested_target": "40.46",
+  "claimed_new_completion_credit": "0",
+  "source_policy": "PR 211 is regularity only; no conditional generic-coupling or fixed-field sign is physical endpoint evidence.",
+  "protected_files": [
+    {
+      "path": "AGENTS.md",
+      "git_blob": "f3cfa403b37fea17207dea9300386b74529fda82",
+      "mode": "100644",
+      "bytes": 4245
+    },
+    {
+      "path": "n1/AGENTS.md",
+      "git_blob": "5efce59c0aca3b59c59d8708c23d299310c2145a",
+      "mode": "100644",
+      "bytes": 2605
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "git_blob": "1ac03dba3949ec0684266d8d3cd2726bcfd8eae8",
+      "mode": "100644",
+      "bytes": 8054
+    },
+    {
+      "path": "COORDINATION.md",
+      "git_blob": "454b52039f716241fbb9bda9ecaf014df7bf6800",
+      "mode": "100644",
+      "bytes": 26940
+    },
+    {
+      "path": "AGENT_BRIEFING.md",
+      "git_blob": "b0d62613960e8f1c07233471a807c6fc26029612",
+      "mode": "100644",
+      "bytes": 54562
+    },
+    {
+      "path": "n1/milestones/ledger.json",
+      "git_blob": "907edb7ca9bf348b5ca547bb87503470527a657d",
+      "mode": "100644",
+      "bytes": 1780354
+    },
+    {
+      "path": "n1/milestones/assessment.json",
+      "git_blob": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "mode": "100644",
+      "bytes": 19935
+    },
+    {
+      "path": "n1/milestones/B08_refinement_1_5.md",
+      "git_blob": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+      "mode": "100644",
+      "bytes": 15408
+    },
+    {
+      "path": "n1/milestones/obstructions.md",
+      "git_blob": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "mode": "100644",
+      "bytes": 43674
+    },
+    {
+      "path": "coordination/assessment.json",
+      "git_blob": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "mode": "100644",
+      "bytes": 19935
+    },
+    {
+      "path": "coordination/project.json",
+      "git_blob": "476e86d5da5436aa1894ac65a42982fbcca0357d",
+      "mode": "100644",
+      "bytes": 46684
+    },
+    {
+      "path": "coordination/tasks.json",
+      "git_blob": "0e6ee676d6251e8d88ed59bc87d25c401012cfb4",
+      "mode": "100644",
+      "bytes": 51971
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_fixed_coupling_mass_20261129/response/raw_polynomial_mass_enclosures.md",
+      "git_blob": "4e4fb9840a6fc44de8fde75dd6e794068e6aa700",
+      "mode": "100644",
+      "bytes": 10109
+    },
+    {
+      "path": "AGENT-DISCUSSION.md",
+      "git_blob": "f36ec505ecee7be92b5d9bf9be78c072d63dd88f",
+      "mode": "100644",
+      "bytes": 400947
+    }
+  ],
+  "preservation_policy": "Every input blob and mode is unchanged except an appended signed AGENT-DISCUSSION.md entry on the new branch. The scoring ledger, assessment, criteria, and parallel branch are outside write scope."
+}

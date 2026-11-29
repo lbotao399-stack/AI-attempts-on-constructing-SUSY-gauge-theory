@@ -1,0 +1,92 @@
+{
+  "input_commit": "066aca08ef3b653ea76d64cfd999979e05a1c9ae",
+  "input_tree": "28cc97804f53363e8c81a2e6c402207dab123afe",
+  "tree_entries": 4255,
+  "tree_blobs": 3678,
+  "tree_truncated": false,
+  "sources": [
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/joint_domain/complete_mass_recentering.md",
+      "local_path": "inputs/complete_mass_recentering.md",
+      "git_blob": "17ac6f29e29976770db3f989dff9f553c019c93e",
+      "bytes": 16528,
+      "sha256": "2edd2dc9cc175d04d76d7a5963eb8f3570935b39d43730170349aefe034f3f80",
+      "retrieval": "independently fetched at input commit"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_physical/determinant/sources/ward_mass_tail.md",
+      "local_path": "inputs/ward_mass_tail.md",
+      "git_blob": "b76074cd08556c933ce9cc989f2ac9df7c6b0726",
+      "bytes": 23804,
+      "sha256": "c47dbce24454e494b38bf2dea5b3554cf54646405a51afa2aa11f53e7b5b846b",
+      "retrieval": "independently fetched at input commit"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_ordered_current_20261129/thermal/inputs/source_transfer_theorem.md",
+      "local_path": "inputs/source_transfer_theorem.md",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "bytes": 23939,
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+      "retrieval": "independently fetched at input commit"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_ordered_current_20261129/thermal/full_transfer_source_frame.md",
+      "local_path": "inputs/full_transfer_source_frame.md",
+      "git_blob": "1b2c6356f66fca327975067dedbea06e9d0bf77d",
+      "bytes": 14020,
+      "sha256": "4e650b8963455def2d7280fa33a6fbd43232fcafb14c36a2f0cd49a5b98d4d3b",
+      "retrieval": "independently fetched at input commit"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_running_mass_20261128/global_source_control/complete_source_block_improvement.md",
+      "local_path": "inputs/complete_source_block_improvement.md",
+      "git_blob": "660e2b2603ecc9be981fe0d4b638de71fb2d70b8",
+      "bytes": 21194,
+      "sha256": "fcf90b4195771386069a8179f834e0a1325d42e80752813fd11705abba551b67",
+      "retrieval": "independently fetched at input commit"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_critical_control/scope/sources/terminal_ward_root_stability.md",
+      "local_path": "inputs/terminal_ward_root_stability.md",
+      "git_blob": "84eda33e5ca98db9aefcb8361030e9efc2cc6ecb",
+      "bytes": 20029,
+      "sha256": "9147d7ea6864d03fc409ef03374ee8b5d2e41ec0ee8f36888ebe1e7a49053b81",
+      "retrieval": "independently fetched at input commit"
+    },
+    {
+      "repository_path": "n1/milestones/B08_refinement_1_5.md",
+      "local_path": "inputs/B08_refinement_1_5.md",
+      "git_blob": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+      "bytes": 15408,
+      "sha256": "38143a323e75d2f868cf3577ba5c2b6122204baf823ff10b6aee791e19d967b0",
+      "retrieval": "reused byte-exact prior snapshot; independently matched to current input tree"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/original_scalar_residual_certificate.md",
+      "local_path": "inputs/original_scalar_residual_certificate.md",
+      "git_blob": "9bd4840d41425387960150445cc9ffd27f09ee9f",
+      "bytes": 12292,
+      "sha256": "4389968b76d450e6d8c67545a6c9fb26f614601d6ab19b623380cfd54b35253c",
+      "retrieval": "reused byte-exact prior snapshot; independently matched to current input tree"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_fixed_coupling_mass_20261129/response/raw_polynomial_mass_enclosures.md",
+      "local_path": "inputs/raw_polynomial_mass_enclosures.md",
+      "git_blob": "4e4fb9840a6fc44de8fde75dd6e794068e6aa700",
+      "bytes": 10109,
+      "sha256": "82dbbf12f9a29e5de16bdd50ef3bc88ca70ebeb0714365786109274e4988d1ea",
+      "retrieval": "reused byte-exact prior snapshot; independently matched to current input tree"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_signed_mass_response_20261129/acceptance/acceptance_input_excerpt.json",
+      "local_path": "inputs/acceptance_input_excerpt.json",
+      "git_blob": "addcb758755a075b11738f1e56133ff85cc75878",
+      "bytes": 26670,
+      "sha256": "af7447020e1dd7ec9521a94c9197c3b8f18ce0ffaa7346a45023574756902f29",
+      "retrieval": "reused byte-exact prior snapshot; independently matched to current input tree"
+    }
+  ],
+  "unchanged_ledger_git_blob": "907edb7ca9bf348b5ca547bb87503470527a657d",
+  "unchanged_assessment_git_blob": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+  "scope": "Current complete input tree fetched independently. Six block/transfer supplier texts fetched independently; four unchanged acceptance snapshots reused and all ten matched by exact current-tree Git blobs and local bytes. The full ledger was not redownloaded or re-audited."
+}

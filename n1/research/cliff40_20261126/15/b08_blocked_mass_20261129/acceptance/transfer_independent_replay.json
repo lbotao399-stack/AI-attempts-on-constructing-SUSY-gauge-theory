@@ -1,0 +1,116 @@
+{
+  "admissible_tuned_mass_or_trajectory_proved": false,
+  "arithmetic": "exact symbolic and rational",
+  "completion_credit_claimed": "0",
+  "groups": [
+    {
+      "name": "exact_multiplier_residue_mass_and_composition",
+      "passed": true
+    },
+    {
+      "canonical_modes": 6,
+      "complete_source_square_trace": "384",
+      "fock_dimension": 64,
+      "name": "complete_six_mode_canonical_and_four_output_adjoint",
+      "output_spinor_positions": 4,
+      "passed": true
+    },
+    {
+      "name": "complete_same_cut_norm_and_all_residue_positions",
+      "passed": true,
+      "periods": [
+        {
+          "N": 36,
+          "both_thermal_arcs_and_zero_energy_terms_retained": true,
+          "exact_fine_three_step_reconstruction": true,
+          "full_auxiliary_dimension": 192,
+          "same_signal_jensen_and_deficit_bounds": true,
+          "t": 12,
+          "t_mod_3": 0
+        },
+        {
+          "N": 39,
+          "both_thermal_arcs_and_zero_energy_terms_retained": true,
+          "exact_fine_three_step_reconstruction": true,
+          "full_auxiliary_dimension": 192,
+          "same_signal_jensen_and_deficit_bounds": true,
+          "t": 13,
+          "t_mod_3": 1
+        },
+        {
+          "N": 42,
+          "both_thermal_arcs_and_zero_energy_terms_retained": true,
+          "exact_fine_three_step_reconstruction": true,
+          "full_auxiliary_dimension": 192,
+          "same_signal_jensen_and_deficit_bounds": true,
+          "t": 14,
+          "t_mod_3": 2
+        }
+      ]
+    },
+    {
+      "N": 60,
+      "name": "complete_three_to_nine_composition_with_support_domain",
+      "nine_step_current_not_asserted_at_N36": true,
+      "nine_step_width": 20,
+      "passed": true,
+      "t": 20
+    },
+    {
+      "N": 36,
+      "coarse_pair": "-1",
+      "full_auxiliary_dimension": 192,
+      "method_check_only_not_a_Wilson_endpoint": true,
+      "name": "complete_mixed_pair_sign_does_not_transfer_unfiltered",
+      "passed": true,
+      "reconstructed_original_fine_pair": "20/273",
+      "t": 12
+    },
+    {
+      "exact_derivative": "-5/4",
+      "incorrect_frozen_filter_derivative": "-65/28",
+      "name": "parameter_dependent_filter_cannot_be_frozen",
+      "no_physical_modular_derivative_bound_asserted": true,
+      "omitted_term": "15/14",
+      "passed": true
+    }
+  ],
+  "original_Wilson_N36_integral_evaluated": false,
+  "physical_endpoint_or_determinant_exclusion_proved": false,
+  "scientific_method_groups": 6,
+  "source_audit_separate_from_scientific_groups": {
+    "input_commit": "066aca08ef3b653ea76d64cfd999979e05a1c9ae",
+    "input_tree": "28cc97804f53363e8c81a2e6c402207dab123afe",
+    "verified": [
+      {
+        "git_blob": "1b2c6356f66fca327975067dedbea06e9d0bf77d",
+        "path": "inputs/full_transfer_source_frame.md"
+      },
+      {
+        "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+        "path": "inputs/source_transfer_theorem.md"
+      },
+      {
+        "git_blob": "ee87acb2932d1e72a5e80942dcbd982323f8d115",
+        "path": "inputs/complete_current_absolute_normalization.md"
+      },
+      {
+        "git_blob": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+        "path": "inputs/physical_current_discrete_wronskian.md"
+      },
+      {
+        "git_blob": "581a54c6862332bd73c9f1849ca862529f1813e8",
+        "path": "inputs/actual_source_relative_boundary.md"
+      },
+      {
+        "git_blob": "34f54280596bfc1cf3ee0f00cae5a18413ee9939",
+        "path": "inputs/strict_physical_wronskian.md"
+      },
+      {
+        "git_blob": "fe4608211f6a5f446ec334451e326bb1cb7d63e3",
+        "path": "inputs/full_ward_defect_adjoint.md"
+      }
+    ]
+  },
+  "status": "passed"
+}

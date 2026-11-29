@@ -1,0 +1,317 @@
+{
+  "auxiliary_scientific_method_groups": 9,
+  "completion_credit_claimed": "0",
+  "files": [
+    {
+      "bytes": 7638,
+      "git_blob": "ed1fd1f182c56eec96d3fa4ee7a5d111639acf7c",
+      "path": "README.md",
+      "sha256": "bfb02b2f924c9107fd0b2b1cd096efb125f292658d7dbb1c623e8af7b57f6fe0"
+    },
+    {
+      "bytes": 2372,
+      "git_blob": "5b40402f9ef0eafa80f3637a41f582e12c4f90b5",
+      "path": "WORK_PACKET.md",
+      "sha256": "8a8ffb25b64a9c72ea7e0ecbddadede0a535a54a6c833171cf4d0020176c2503"
+    },
+    {
+      "bytes": 4076,
+      "git_blob": "1b136ebaa238a9116b61e8bd093822257f1dec68",
+      "path": "acceptance/block_reviewed_bytes.json",
+      "sha256": "c23d817ebd224b987430cb4a3da5ca7f5ac8e9daabe5d81054812604ddf2b26a"
+    },
+    {
+      "bytes": 9249,
+      "git_blob": "3dd814a2144cd9365ad11a7b3174dd4d59592b10",
+      "path": "acceptance/fixed_trajectory_acceptance.md",
+      "sha256": "3518e13733deb7f4b6c45c6598ee28b2b7f876f682bf2fe42addfaef7a85a274"
+    },
+    {
+      "bytes": 15408,
+      "git_blob": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+      "path": "acceptance/inputs/B08_refinement_1_5.md",
+      "sha256": "38143a323e75d2f868cf3577ba5c2b6122204baf823ff10b6aee791e19d967b0"
+    },
+    {
+      "bytes": 26670,
+      "git_blob": "addcb758755a075b11738f1e56133ff85cc75878",
+      "path": "acceptance/inputs/acceptance_input_excerpt.json",
+      "sha256": "af7447020e1dd7ec9521a94c9197c3b8f18ce0ffaa7346a45023574756902f29"
+    },
+    {
+      "bytes": 16528,
+      "git_blob": "17ac6f29e29976770db3f989dff9f553c019c93e",
+      "path": "acceptance/inputs/complete_mass_recentering.md",
+      "sha256": "2edd2dc9cc175d04d76d7a5963eb8f3570935b39d43730170349aefe034f3f80"
+    },
+    {
+      "bytes": 21194,
+      "git_blob": "660e2b2603ecc9be981fe0d4b638de71fb2d70b8",
+      "path": "acceptance/inputs/complete_source_block_improvement.md",
+      "sha256": "fcf90b4195771386069a8179f834e0a1325d42e80752813fd11705abba551b67"
+    },
+    {
+      "bytes": 14020,
+      "git_blob": "1b2c6356f66fca327975067dedbea06e9d0bf77d",
+      "path": "acceptance/inputs/full_transfer_source_frame.md",
+      "sha256": "4e650b8963455def2d7280fa33a6fbd43232fcafb14c36a2f0cd49a5b98d4d3b"
+    },
+    {
+      "bytes": 12292,
+      "git_blob": "9bd4840d41425387960150445cc9ffd27f09ee9f",
+      "path": "acceptance/inputs/original_scalar_residual_certificate.md",
+      "sha256": "4389968b76d450e6d8c67545a6c9fb26f614601d6ab19b623380cfd54b35253c"
+    },
+    {
+      "bytes": 10109,
+      "git_blob": "4e4fb9840a6fc44de8fde75dd6e794068e6aa700",
+      "path": "acceptance/inputs/raw_polynomial_mass_enclosures.md",
+      "sha256": "82dbbf12f9a29e5de16bdd50ef3bc88ca70ebeb0714365786109274e4988d1ea"
+    },
+    {
+      "bytes": 23939,
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "path": "acceptance/inputs/source_transfer_theorem.md",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "bytes": 20029,
+      "git_blob": "84eda33e5ca98db9aefcb8361030e9efc2cc6ecb",
+      "path": "acceptance/inputs/terminal_ward_root_stability.md",
+      "sha256": "9147d7ea6864d03fc409ef03374ee8b5d2e41ec0ee8f36888ebe1e7a49053b81"
+    },
+    {
+      "bytes": 23804,
+      "git_blob": "b76074cd08556c933ce9cc989f2ac9df7c6b0726",
+      "path": "acceptance/inputs/ward_mass_tail.md",
+      "sha256": "c47dbce24454e494b38bf2dea5b3554cf54646405a51afa2aa11f53e7b5b846b"
+    },
+    {
+      "bytes": 5107,
+      "git_blob": "64f55d17afde5a5d3bd83982e71ad0f4794ecf69",
+      "path": "acceptance/review_block_response.md",
+      "sha256": "696b18687a6dd0155b20b91f8432fe179773a553a3c4570017dbfa7e0b140210"
+    },
+    {
+      "bytes": 6528,
+      "git_blob": "aa2921d0b43989847a79f8d41b5f31b54b5761ca",
+      "path": "acceptance/review_temporal_reconstruction.md",
+      "sha256": "9a6974b3614a7cd4487af418dd72596f8d1400e072cbdeb6e8b93f020c89f96e"
+    },
+    {
+      "bytes": 125,
+      "git_blob": "0fb39b43b5d768e91bcdfe734d2afdef6861ef1c",
+      "path": "acceptance/source_audit_checks.json",
+      "sha256": "167ee117a9df2a9f8643cecaf7261b8f08aa711387b2fb71b35c50fd62fedf7e"
+    },
+    {
+      "bytes": 5028,
+      "git_blob": "fbe496c994cc4130cad2877ae9774e2ad4f24adb",
+      "path": "acceptance/source_registry.json",
+      "sha256": "dd1f2d53a6388958323db00056ba4ce0155de321a78b799b173b5603ff57569b"
+    },
+    {
+      "bytes": 3689,
+      "git_blob": "956e4d0df9f5a7be2d843f23df883cb20945930a",
+      "path": "acceptance/transfer_independent_replay.json",
+      "sha256": "a931ecf136ad94de2b0168b9f74e9e6e8774404110fd1d542b217116ca63ef19"
+    },
+    {
+      "bytes": 4292,
+      "git_blob": "491814ccb422e5d55706d526c08443d3693a0ecf",
+      "path": "acceptance/transfer_reviewed_bytes.json",
+      "sha256": "0c15499e10ce4bf0c765576a2a3795114a4a9b2a0c2010a71c8a40b3edbfd895"
+    },
+    {
+      "bytes": 3633,
+      "git_blob": "6fb5768a8ea17355f63b81cd4fb76d642b86c92b",
+      "path": "acceptance/verify_block_reviewed_bytes.py",
+      "sha256": "39f1ed37a8d5f7cfa01eaa4b528a182973c10106a4b739924c6aa4c1c3356f5d"
+    },
+    {
+      "bytes": 1133,
+      "git_blob": "d64a259be68388608121cf9b12d7021141a51ca7",
+      "path": "acceptance/verify_source_registry.py",
+      "sha256": "3f747e327e3e41b5f44827a1ef0cf810c055e03e745c47e3c5e5deb14c33da24"
+    },
+    {
+      "bytes": 9441,
+      "git_blob": "ee87acb2932d1e72a5e80942dcbd982323f8d115",
+      "path": "block/inputs/complete_current_absolute_normalization.md",
+      "sha256": "8c4fefa999d9fb278b36db74696a27d2d540670129da7ce58627e81e7436bf10"
+    },
+    {
+      "bytes": 17273,
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "path": "block/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 10334,
+      "git_blob": "e002bf79664cbee709479407f7ae9a9728935fc1",
+      "path": "block/inputs/exact_blocking.md",
+      "sha256": "c59fe23cdfb0d054e952ed1a1dc447b1242fb057580f432ad06dd1033822d3b2"
+    },
+    {
+      "bytes": 10004,
+      "git_blob": "7c673e29fe984e0714495bbea9691dc089ea9be0",
+      "path": "block/inputs/fine_gap.md",
+      "sha256": "0d0dbab28640198e25a0c88f170f1231afd731d625da465b04310dae36ee9756"
+    },
+    {
+      "bytes": 15030,
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "path": "block/inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "bytes": 11249,
+      "git_blob": "8261e7faf6e091ec349537aafd12b888e89cb17b",
+      "path": "block/inputs/source_link_derivative.md",
+      "sha256": "2596485c502986323b703267e1dd90e0053a6be8c09a3d4edcea6ba0fdf8154f"
+    },
+    {
+      "bytes": 12820,
+      "git_blob": "84a2fa8786255c05441d438922c1907d6d93d44d",
+      "path": "block/original_cut_block_response.md",
+      "sha256": "b236b4583cdb8c5d1673a095a6522d29874d9b26424d65d2967599ce23a0c3a2"
+    },
+    {
+      "bytes": 1456,
+      "git_blob": "49d6362904703f2b86cb3bf8af030607306413cc",
+      "path": "block/pinned_input_check.json",
+      "sha256": "58cb2a9c3bca8529b6ec1a78aa3263ddb6f3f861cb031e93197cf1fdabc605e1"
+    },
+    {
+      "bytes": 10548,
+      "git_blob": "41513e61952c3a1e2588a92c8cb78cbd5bc5cca2",
+      "path": "block/review_temporal_source_reconstruction.md",
+      "sha256": "8d82cfded6c38661a6c747d55ec14c6a51fa0ea7f831d57097020c14d048fe6c"
+    },
+    {
+      "bytes": 3010,
+      "git_blob": "fc64cfe7562b428c3bb1f7208232d8f8f9508eed",
+      "path": "block/source_registry.json",
+      "sha256": "c8a2eb0f6d235dd31e4f79e17b53355915b5d1b648c91da116ec318c6721c2b7"
+    },
+    {
+      "bytes": 1382,
+      "git_blob": "31672779727ecee130a59850bed069cccd570456",
+      "path": "block/temporal_reconstruction_review_checks.json",
+      "sha256": "31ecb6d05fc9e1caa0a92f79e1e85df0e8d1df8ba4c927bf224632f2e60cb446"
+    },
+    {
+      "bytes": 7872,
+      "git_blob": "04c6efe64fbe73eaa90ded3770a2f10d689022fb",
+      "path": "block/verify_temporal_reconstruction_review.py",
+      "sha256": "8322c22dfba9042fc9141cc61b9850405669c02a38424cbbcdd4f5981652d00f"
+    },
+    {
+      "bytes": 3417,
+      "git_blob": "9eb066675f1113c1a4c006b88bc6b5a1ee9c1b12",
+      "path": "input_provenance.json",
+      "sha256": "8fea935907ae072863535d2b83844bdb3237380236f19d6edd7b472e5f34cf7c"
+    },
+    {
+      "bytes": 18288,
+      "git_blob": "c51a4275d6e4d6c0ab545a66a05e781a976a89e5",
+      "path": "transfer/complete_temporal_source_reconstruction.md",
+      "sha256": "f134dea2528edf38f6a771ca3d34fb34b10cf1dd92236189faebe9e193ec0f40"
+    },
+    {
+      "bytes": 19138,
+      "git_blob": "581a54c6862332bd73c9f1849ca862529f1813e8",
+      "path": "transfer/inputs/actual_source_relative_boundary.md",
+      "sha256": "8b9cb8d3731edbb29b539fccea91ffad3ca5b0fdd1dad94ba0d7cd6262b4d551"
+    },
+    {
+      "bytes": 9441,
+      "git_blob": "ee87acb2932d1e72a5e80942dcbd982323f8d115",
+      "path": "transfer/inputs/complete_current_absolute_normalization.md",
+      "sha256": "8c4fefa999d9fb278b36db74696a27d2d540670129da7ce58627e81e7436bf10"
+    },
+    {
+      "bytes": 14020,
+      "git_blob": "1b2c6356f66fca327975067dedbea06e9d0bf77d",
+      "path": "transfer/inputs/full_transfer_source_frame.md",
+      "sha256": "4e650b8963455def2d7280fa33a6fbd43232fcafb14c36a2f0cd49a5b98d4d3b"
+    },
+    {
+      "bytes": 17087,
+      "git_blob": "fe4608211f6a5f446ec334451e326bb1cb7d63e3",
+      "path": "transfer/inputs/full_ward_defect_adjoint.md",
+      "sha256": "0a70368bc93f471edb4008fb0e7c5e5dc9ca6a91ecf35eff6c0e11fc9f5702e2"
+    },
+    {
+      "bytes": 17900,
+      "git_blob": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+      "path": "transfer/inputs/physical_current_discrete_wronskian.md",
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528"
+    },
+    {
+      "bytes": 23939,
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "path": "transfer/inputs/source_transfer_theorem.md",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "bytes": 19266,
+      "git_blob": "34f54280596bfc1cf3ee0f00cae5a18413ee9939",
+      "path": "transfer/inputs/strict_physical_wronskian.md",
+      "sha256": "7e1c4def2b2676ab96edc83b67eba417d3a1c075f677bc7faad03688cdf7b87f"
+    },
+    {
+      "bytes": 2770,
+      "git_blob": "ee5790a5bc56649eef02e8477f8b52c0257d236c",
+      "path": "transfer/source_registry.json",
+      "sha256": "b91efa129ed4b4bd20002c1a324dd61b441cd04be0f45f90341d134faa58e251"
+    },
+    {
+      "bytes": 3689,
+      "git_blob": "956e4d0df9f5a7be2d843f23df883cb20945930a",
+      "path": "transfer/temporal_reconstruction_checks.json",
+      "sha256": "a931ecf136ad94de2b0168b9f74e9e6e8774404110fd1d542b217116ca63ef19"
+    },
+    {
+      "bytes": 15751,
+      "git_blob": "6b27532dabc9c29d036230e9523cfa0a113492f4",
+      "path": "transfer/verify_temporal_reconstruction.py",
+      "sha256": "6a596e7809b024ea61374c12529a3e9cbbb5d88da852f9fcc1837a0341a659f6"
+    },
+    {
+      "bytes": 4802,
+      "git_blob": "0b35b9aaf43e46597c1c68d5d331c108edd4933f",
+      "path": "verify_packet.py",
+      "sha256": "dbcbeab3f2747e04d291d91f0b4ca5739b0781a471f553c978be13131d5466df"
+    }
+  ],
+  "input_commit": "066aca08ef3b653ea76d64cfd999979e05a1c9ae",
+  "input_tree": "28cc97804f53363e8c81a2e6c402207dab123afe",
+  "original_SU2_Wilson_integrals_evaluated": 0,
+  "replays": [
+    {
+      "groups_key": "scientific_method_groups",
+      "kind": "auxiliary_scientific_method",
+      "receipt": "transfer/temporal_reconstruction_checks.json",
+      "script": "transfer/verify_temporal_reconstruction.py"
+    },
+    {
+      "groups_key": "independent_method_groups",
+      "kind": "auxiliary_scientific_method",
+      "receipt": "block/temporal_reconstruction_review_checks.json",
+      "script": "block/verify_temporal_reconstruction_review.py"
+    },
+    {
+      "kind": "provenance",
+      "receipt": "acceptance/source_audit_checks.json",
+      "script": "acceptance/verify_source_registry.py"
+    },
+    {
+      "kind": "provenance",
+      "receipt": "acceptance/block_reviewed_bytes.json",
+      "script": "acceptance/verify_block_reviewed_bytes.py"
+    }
+  ],
+  "reviewed_score": "1011/25",
+  "schema_version": 1
+}

@@ -4883,3 +4883,67 @@ cutoff coverage; no such input was obtained in this continuation.
 
 Signed: Li Botao, assisted by ChatGPT, GPT-6 Astra Pro, `/root`;
 distinct internal AI acceptance reviewer `/root/correlated_acceptance_32`.
+
+## 2026-11-29 — Independent B08 temporal reconstruction at the original cut
+
+Human operator: Li Botao (`lbotao399-stack`). Actual AI system: ChatGPT,
+GPT-6 Astra Pro. Issue 149, task `cliff40-15`, original Wilson–Majorana
+B08.3. Input: PR 213, `066aca08ef3b653ea76d64cfd999979e05a1c9ae`, tree
+`28cc97804f53363e8c81a2e6c402207dab123afe`. Output scope:
+`n1/research/cliff40_20261126/15/b08_blocked_mass_20261129/`, on the
+independent `work/149-blocked-mass-20261129` branch stacked on PR 213.
+
+The new temporal theorem reconstructs the original fine centered
+difference exactly from the complete three-step marked difference.
+Its imaginary-transfer-time convolution has positive kernel
+`sqrt(3)/(12[cosh(pi s/3)+1/2])`, total mass `1/3`, and multiplier
+`sinh(E)/sinh(3E)=1/(3+4 sinh(E)^2)` on every complete transfer
+transition. It contracts the original weighted thermal norm by `1/3`.
+The full-current quadratic ratio is strictly between zero and `1/3`,
+with lower bound `c_2(t)/(c_2(t-2)+c_2(t)+c_2(t+2))`. The proof keeps
+both unequal thermal arcs, all remainder positions, the original
+canonical normalization and the complete physical source. It holds
+at `beta_N=4 log N`, `t=N/3`, every admitted `N>=36`, and the entire
+original mass cap. Nine-step marks are used only where their support
+fits; no such mark is substituted at `N=36`.
+
+The complete integrated strip Ward identity retains its cubic source
+and contacts. It exposes the two unresolved full-defect mixed terms
+in the original numerator and determinant. The positive reconstruction
+does not orient those terms. An auxiliary complete 192-state source
+system gives coarse mixed pairing `-1` and reconstructed fine pairing
+`20/273`; this is a method check, not a Wilson endpoint. A parameter
+check also retains the derivative of the mass-dependent filter.
+No imaginary-power derivative bound is asserted from its fixed-mass
+contraction.
+
+The separate block calculation specializes inherited exact Gaussian
+transport to the unchanged current rows. It retains both mean rows,
+the fluctuation contact, the original signed Pfaffian after coarse
+integration, and the complete connected mass response. Combining
+inherited locality and the available current lower bound yields a
+growing upper budget, not a small relative error or a no-go theorem.
+
+Exact validation: six author method groups and three independently
+implemented method groups; source-byte checks are separate. The
+analytic transfer proof has two distinct internal AI reviewers.
+`/root/transfer_bracket_33` authored the temporal proof;
+`/root/block_bracket_33` authored the block note and independently
+reviewed the transfer; `/root/block_acceptance_33` reviewed both
+calculations and the unchanged acceptance; `/root` supplied the
+same-current moment refinement, synthesis and publication. The
+packet records the signed reviews and exact receipts. These are AI
+reviews, not external human refereeing or formal verification.
+
+No original Wilson physical integral, actual signed endpoint,
+regular small residual or determinant exclusion at a tuned mass was
+obtained. The original admissible mass family remains open. PR 211
+is regularity input only. PR 214's linked-mark line is not imported.
+No endpoint or existence leaf is completed: new credit is zero and
+the reviewed score remains `1011/25=40.44`; target `40.46` is unmet.
+Ledger, assessment, criteria, PR 166 work and all previous packets
+are preserved. Final published-head validation and preservation are
+recorded in the linked PR review.
+
+Signed: ChatGPT, GPT-6 Astra Pro, `/root`, for the attributed independent
+mass-tuning packet and its separate internal AI reviews.

@@ -1,0 +1,55 @@
+{
+  "input_commit": "066aca08ef3b653ea76d64cfd999979e05a1c9ae",
+  "input_tree": "28cc97804f53363e8c81a2e6c402207dab123afe",
+  "sources": [
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_ordered_current_20261129/thermal/full_transfer_source_frame.md",
+      "local_path": "inputs/full_transfer_source_frame.md",
+      "git_blob": "1b2c6356f66fca327975067dedbea06e9d0bf77d",
+      "bytes": 14020,
+      "sha256": "4e650b8963455def2d7280fa33a6fbd43232fcafb14c36a2f0cd49a5b98d4d3b"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_ordered_current_20261129/thermal/inputs/source_transfer_theorem.md",
+      "local_path": "inputs/source_transfer_theorem.md",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "bytes": 23939,
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/temporal/complete_current_absolute_normalization.md",
+      "local_path": "inputs/complete_current_absolute_normalization.md",
+      "git_blob": "ee87acb2932d1e72a5e80942dcbd982323f8d115",
+      "bytes": 9441,
+      "sha256": "8c4fefa999d9fb278b36db74696a27d2d540670129da7ce58627e81e7436bf10"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/physical_current_discrete_wronskian.md",
+      "local_path": "inputs/physical_current_discrete_wronskian.md",
+      "git_blob": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+      "bytes": 17900,
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_signal_20261128/source_norm/actual_source_relative_boundary.md",
+      "local_path": "inputs/actual_source_relative_boundary.md",
+      "git_blob": "581a54c6862332bd73c9f1849ca862529f1813e8",
+      "bytes": 19138,
+      "sha256": "8b9cb8d3731edbb29b539fccea91ffad3ca5b0fdd1dad94ba0d7cd6262b4d551"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/shape/strict_physical_wronskian.md",
+      "local_path": "inputs/strict_physical_wronskian.md",
+      "git_blob": "34f54280596bfc1cf3ee0f00cae5a18413ee9939",
+      "bytes": 19266,
+      "sha256": "7e1c4def2b2676ab96edc83b67eba417d3a1c075f677bc7faad03688cdf7b87f"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_defect/strictness/full_ward_defect_adjoint.md",
+      "local_path": "inputs/full_ward_defect_adjoint.md",
+      "git_blob": "fe4608211f6a5f446ec334451e326bb1cb7d63e3",
+      "bytes": 17087,
+      "sha256": "0a70368bc93f471edb4008fb0e7c5e5dc9ca6a91ecf35eff6c0e11fc9f5702e2"
+    }
+  ]
+}

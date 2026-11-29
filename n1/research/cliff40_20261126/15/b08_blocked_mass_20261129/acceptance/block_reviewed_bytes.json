@@ -1,0 +1,65 @@
+{
+  "input_commit": "066aca08ef3b653ea76d64cfd999979e05a1c9ae",
+  "input_tree": "28cc97804f53363e8c81a2e6c402207dab123afe",
+  "reviewed_note": {
+    "path": "block/original_cut_block_response.md",
+    "bytes": 12820,
+    "sha256": "b236b4583cdb8c5d1673a095a6522d29874d9b26424d65d2967599ce23a0c3a2"
+  },
+  "independently_tree_matched_sources": [
+    {
+      "file": "inputs/exact_blocking.md",
+      "repository_path": "n1/research/stage30_20261124/wilson/exact_blocking.md",
+      "commit": "066aca08ef3b653ea76d64cfd999979e05a1c9ae",
+      "git_blob_sha1": "e002bf79664cbee709479407f7ae9a9728935fc1",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/066aca08ef3b653ea76d64cfd999979e05a1c9ae/n1/research/stage30_20261124/wilson/exact_blocking.md",
+      "bytes": 10334,
+      "sha256": "c59fe23cdfb0d054e952ed1a1dc447b1242fb057580f432ad06dd1033822d3b2"
+    },
+    {
+      "file": "inputs/current_and_ward.md",
+      "repository_path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "commit": "066aca08ef3b653ea76d64cfd999979e05a1c9ae",
+      "git_blob_sha1": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/066aca08ef3b653ea76d64cfd999979e05a1c9ae/n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "file": "inputs/fine_gap.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_physical/saturation/sources/fine_gap.md",
+      "commit": "066aca08ef3b653ea76d64cfd999979e05a1c9ae",
+      "git_blob_sha1": "7c673e29fe984e0714495bbea9691dc089ea9be0",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/066aca08ef3b653ea76d64cfd999979e05a1c9ae/n1/research/cliff40_20261126/15/b08_physical/saturation/sources/fine_gap.md",
+      "bytes": 10004,
+      "sha256": "0d0dbab28640198e25a0c88f170f1231afd731d625da465b04310dae36ee9756"
+    },
+    {
+      "file": "inputs/source_link_derivative.md",
+      "repository_path": "n1/research/stage30_20261124/wilson/ward/source_link_derivative.md",
+      "commit": "066aca08ef3b653ea76d64cfd999979e05a1c9ae",
+      "git_blob_sha1": "8261e7faf6e091ec349537aafd12b888e89cb17b",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/066aca08ef3b653ea76d64cfd999979e05a1c9ae/n1/research/stage30_20261124/wilson/ward/source_link_derivative.md",
+      "bytes": 11249,
+      "sha256": "2596485c502986323b703267e1dd90e0053a6be8c09a3d4edcea6ba0fdf8154f"
+    },
+    {
+      "file": "inputs/original_condition.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_ordered_current_20261129/physical/inputs/original_condition.md",
+      "commit": "066aca08ef3b653ea76d64cfd999979e05a1c9ae",
+      "git_blob_sha1": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/066aca08ef3b653ea76d64cfd999979e05a1c9ae/n1/research/cliff40_20261126/15/b08_ordered_current_20261129/physical/inputs/original_condition.md",
+      "bytes": 15030,
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "file": "inputs/complete_current_absolute_normalization.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/temporal/complete_current_absolute_normalization.md",
+      "commit": "066aca08ef3b653ea76d64cfd999979e05a1c9ae",
+      "git_blob_sha1": "ee87acb2932d1e72a5e80942dcbd982323f8d115",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/066aca08ef3b653ea76d64cfd999979e05a1c9ae/n1/research/cliff40_20261126/15/b08_current_comparison_20261128/temporal/complete_current_absolute_normalization.md",
+      "bytes": 9441,
+      "sha256": "8c4fefa999d9fb278b36db74696a27d2d540670129da7ce58627e81e7436bf10"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "input_commit": "066aca08ef3b653ea76d64cfd999979e05a1c9ae",
+  "proof": "original_cut_block_response.md",
+  "proof_sha256": "b236b4583cdb8c5d1673a095a6522d29874d9b26424d65d2967599ce23a0c3a2",
+  "sources": [
+    {
+      "file": "inputs/exact_blocking.md",
+      "git_blob_sha1": "e002bf79664cbee709479407f7ae9a9728935fc1",
+      "bytes": 10334,
+      "verified": true
+    },
+    {
+      "file": "inputs/current_and_ward.md",
+      "git_blob_sha1": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "bytes": 17273,
+      "verified": true
+    },
+    {
+      "file": "inputs/fine_gap.md",
+      "git_blob_sha1": "7c673e29fe984e0714495bbea9691dc089ea9be0",
+      "bytes": 10004,
+      "verified": true
+    },
+    {
+      "file": "inputs/source_link_derivative.md",
+      "git_blob_sha1": "8261e7faf6e091ec349537aafd12b888e89cb17b",
+      "bytes": 11249,
+      "verified": true
+    },
+    {
+      "file": "inputs/original_condition.md",
+      "git_blob_sha1": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "bytes": 15030,
+      "verified": true
+    },
+    {
+      "file": "inputs/complete_current_absolute_normalization.md",
+      "git_blob_sha1": "ee87acb2932d1e72a5e80942dcbd982323f8d115",
+      "bytes": 9441,
+      "verified": true
+    }
+  ],
+  "physical_integrals_evaluated": 0,
+  "new_endpoint_signs_proved": 0,
+  "scope": "Inherited exact block/source identities specialized to original separated cut; no new physical sign or completion credit."
+}
