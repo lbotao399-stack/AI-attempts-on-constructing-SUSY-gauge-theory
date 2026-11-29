@@ -1,0 +1,3 @@
+Command: python3 -B -S packet/prior.py && python3 -B -S packet/check.py
+PASS exact W4 degree-five Taylor arithmetic and finite AP stencil annihilator
+PASS all four vector components, exact rational range-three repairs and residual

@@ -1240,3 +1240,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [B08 normalized adjoint moment and native flat control; path-level physical Ward and continuum closure open.](20261129_b08_normalized_adjoint_moment/README.md)
 
 - [C16 two-copy transport identity and exact rare-tag jet obstruction; no uniform native transport claim.](20261129_c16_marked_common_transport/README.md)
+
+- [C14 flat W4 degree-five range-three repair](20261129_c14_flat_w4_minimal_range_three/README.md): exact range-two obstruction and constructive minimal range-three vector jet; no curved, scalar or W5 transfer.
