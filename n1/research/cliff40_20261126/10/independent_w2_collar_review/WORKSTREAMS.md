@@ -1216,3 +1216,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 2026-11-29 09:20 +08: G1/C16 [native fixed-field F11 score and Schur contact](e07_native_f11_score_contact/README.md); 24-coordinate derivative verified; neither thermal integration nor B08/C16 closure.
 
 - 2026-11-29 09:30 +08: C15 [local plaquette probability](c15_local_plaquette_probability/README.md); explicit fixed-exterior local-mass receiver, finite rank-36 Gaussian ratio, exact cold conditional obstruction; no continuum or score.
+
+- 2026-11-29 09:40 +08: C16/G1 [shared-exterior connected normalization](c16_two_copy_annealed_connected/README.md); exact exterior covariance and zero-mass correction, rational negative witness, no physical denominator bound.
