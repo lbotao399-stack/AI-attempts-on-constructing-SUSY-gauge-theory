@@ -1,0 +1,3 @@
+PASS fixed genuine coarse sine stripe and uniform AP/contact collar budgets
+PASS pinned CW/anchor, native aj clover at x_a=0,2 only; exact phase-zero orbit=1/12
+PASS 27 literal path phases and exact ordered matching DFT; independent mean keeps k=0 only

@@ -1202,3 +1202,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 2026-11-29 08:10 +08: B08 [native tagged angle and same-sea supplier](b08_native_tagged_angle_supplier/README.md); literal branch bound and unconditioned receiver, no physical Ward or score.
 
 - 2026-11-29 08:20 +08: B08 [native padded reflection and star test](b08_padded_reflection_gaussian_star/README.md), original channel covariance and AP endpoints verified; actual fermionic star remains open.
+
+- 2026-11-29 08:30 +08: E07 [coupled translation average](e07_coupled_translation_phase_average/README.md); exact fixed-phase support and matched Fourier selection, not full-law sign.
