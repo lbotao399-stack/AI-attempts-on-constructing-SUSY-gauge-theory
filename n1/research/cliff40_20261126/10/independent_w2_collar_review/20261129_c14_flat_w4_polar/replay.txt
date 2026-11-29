@@ -1,0 +1,2 @@
+Command: python3 -B -S packet/verify.py
+PASS 625 exact rational momentum controls, axes, doubler exclusion, scalar binomial series
