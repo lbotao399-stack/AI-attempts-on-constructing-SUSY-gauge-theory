@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "review_kind": "independent_nonauthor_read_only_component_replay",
+  "reviewer": "/root/conditional_block_acceptance",
+  "component": "comparison",
+  "python_version": "3.12.14",
+  "sympy_version": "1.14.0",
+  "arguments": [],
+  "runtime_seconds": 4.563145,
+  "declared_receipt_write_count": 1,
+  "captured_receipt_matches_author_bytes": true,
+  "stdout": "PASS: 2 exact orbit/color/order check groups; no physical bound claimed.\n",
+  "author_files_unchanged": true,
+  "frozen_component_sha256": {
+    "comparison/physical_orbit_covariance_and_residual.md": "9680f6a43bd63243a56f3756f69b03f3e45b9e35fb284206b7103f8035002b14",
+    "comparison/verify_physical_orbit_covariance.py": "a0474f983caa7668f2c6aacdba09dd840c5c338ab4b502c0f3f436929688242d",
+    "comparison/physical_orbit_covariance_checks.json": "93fc3c9f3519981f09190d574c156730361499e28be841c1fdb91e7f371c589c"
+  },
+  "exact_primary_check_groups": 2,
+  "all_passed": true,
+  "group_names": [
+    "actual_ordered_errors_and_fundamental_orbit_covariance",
+    "complete_adjoint_orbit_and_contracted_cross_casimirs"
+  ],
+  "scope": "Independent exact replay for arbitrary completed Berezin payload entries and the specified finite Haar moments; no original interacting lattice integral or physical current-relative bound."
+}

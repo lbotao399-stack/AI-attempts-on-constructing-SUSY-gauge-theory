@@ -1,0 +1,69 @@
+{
+  "actual_ai_system": "GPT-6 Astra Pro",
+  "actual_native_source_Haar_response_proved": true,
+  "additional_primary_groups_from_review_geometry_enumeration": 0,
+  "additional_primary_groups_from_reviewer_replay": 0,
+  "assembled_local_component_replay_repeated": false,
+  "both_ordered_cut_source_errors_retained": true,
+  "controlled_original_mass_residual_proved": false,
+  "development_clarifications": [
+    "All incident links at each marked vertex are integrated in the original ungauged variables; temporal parallel transports remain.",
+    "Only the gauge-only conditional normalizer is positive. Complete signed source and Pfaffian coefficients remain inside the connected integral.",
+    "The conditional normalizer is divided out at each fixed exterior before exterior integration; it is not replaced by a ratio of exterior averages.",
+    "Gauge-orbit centering removes disconnected bare charged means but restores the full signed color contraction with factor one.",
+    "Central spatial and full four-dimensional Haar Laplacians act on the actual bare source polynomial before complete-density integration by parts.",
+    "The full four-dimensional response includes the exterior spatial U,V links; it is not the smaller conditional-block Laplacian.",
+    "Both source placements, all original hopping responses, both arcs and the exact four-gluino force remain in the matched signed residual.",
+    "The coefficient one fifth and the isolated full-current scalar subtraction are not bounds on the entire linked mark."
+  ],
+  "distinct_nonauthor_AI_review": "reviews/distinct_acceptance_review.md",
+  "formal_proof_kernel_verification": false,
+  "full_conditional_exterior_response_retained": true,
+  "full_force_four_gluino_term_retained": true,
+  "gauge_orbit_covariance_contraction_factor": "1",
+  "hosted_validation_record": "Exact submitted commit, runs and checkout provenance are recorded in the pull request after execution.",
+  "human_operator": "Li Botao",
+  "immutable_source_files": 36,
+  "interacting_compact_gauge_integral_executed": false,
+  "joint_interior_star_connected_identity_proved": true,
+  "ledger_criteria_weights_assessments_changed": false,
+  "primary_exact_check_groups": 7,
+  "primary_executions": [
+    {
+      "arguments": [
+        "--write-receipt"
+      ],
+      "exact_check_groups": 5,
+      "passed": true,
+      "receipt": "conditional/joint_conditional_haar_checks.json",
+      "receipt_count_key": "exact_check_groups",
+      "receipt_sha256": "368205a8c1d251c3c57cef03d7d449c4aae409219dca090f5e1d83dd286868a1",
+      "script": "conditional/verify_joint_conditional_haar.py"
+    },
+    {
+      "exact_check_groups": 2,
+      "passed": true,
+      "receipt": "comparison/physical_orbit_covariance_checks.json",
+      "receipt_count_key": "exact_check_groups",
+      "receipt_sha256": "93fc3c9f3519981f09190d574c156730361499e28be841c1fdb91e7f371c589c",
+      "script": "comparison/verify_physical_orbit_covariance.py"
+    }
+  ],
+  "prior_matching_and_degree13_integration_repeated": false,
+  "protected_mass_head": "cf04f3e55e27f4948e592b68417876e33a29ad59",
+  "protected_mass_pr": 219,
+  "protected_parallel_lane": "Independent QME comparison; no source imports or modifications of other refs.",
+  "python": "3.12.14",
+  "reproduction_command": "python3 -I -B n1/research/cliff40_20261126/15/b08_joint_haar_block_20261129/verify_packet.py --replay",
+  "review_receipt_sha256": "646c7f6081dcbb9ae5a1be32e2931773f829eee29938e73b55b20d382d6f79e1",
+  "reviewed_scientific_files": 7,
+  "same_current_signed_pairing_preserved": true,
+  "scalar_subtraction_recounted_as_new": false,
+  "scientific_input_commit": "75d13e5d1a19dd5830762c0c648e2f8fa5a73e82",
+  "scientific_input_tree": "ba328d444276770825d98f8260fb210a4b04d7ca",
+  "score_increment": "0",
+  "scored_leaf": null,
+  "sympy": "1.14.0",
+  "whole_linked_signed_smallness_estimate_proved": false,
+  "whole_physical_relative_bound_disproved": false
+}

@@ -1,0 +1,49 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/connected_current_estimate",
+  "complete_payload_retained": true,
+  "exact_check_groups": 2,
+  "finite_average_scope": "fundamental and adjoint first moments and invariant contracted products only",
+  "force_residual_casimir_checks_counted_here": false,
+  "groups": [
+    {
+      "coherent_orders": [
+        "annihilator_before_density",
+        "density_before_creator"
+      ],
+      "connected_reconstruction_factor": "1",
+      "full_payload_covariance_equalities": 100,
+      "link_orientations": [
+        "forward",
+        "inverse"
+      ],
+      "name": "actual_ordered_errors_and_fundamental_orbit_covariance",
+      "ordered_grouping_equalities": 8,
+      "original_common_frame_path_equalities": 96,
+      "payload_scope": "arbitrary completed Berezin source entries, not selected occupations",
+      "status": "PASS",
+      "two_copy_trace_moment": "I_2 exactly"
+    },
+    {
+      "adjoint_casimir": "-2",
+      "adjoint_cross_casimir_after_color_trace": "2",
+      "adjoint_inverse_casimir": "1/2",
+      "both_composed_orbit_factors": "1",
+      "false_uncontracted_casimir_promotion_detected": true,
+      "fundamental_cross_casimir_after_color_trace": "3/4",
+      "fundamental_inverse_casimir": "4/3",
+      "name": "complete_adjoint_orbit_and_contracted_cross_casimirs",
+      "status": "PASS",
+      "two_copy_adjoint_reconstruction_factor": "1",
+      "uncontracted_fierz_identity": "(tr M) I_2/2 - M/4"
+    }
+  ],
+  "input_commit": "75d13e5d1a19dd5830762c0c648e2f8fa5a73e82",
+  "physical_N36_integral_executed": false,
+  "physical_bound_proved": false,
+  "physical_current_normalization_changed": false,
+  "proof_scope": "exact SU(2) color/order identities after complete Berezin integration",
+  "python": "3.12.14",
+  "score_ledger_modified": false,
+  "status": "PASS",
+  "sympy": "1.14.0"
+}

@@ -1,0 +1,81 @@
+{
+  "all_passed": true,
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/conditional_haar_block",
+  "checker_sha256": "6fe97afe17416826039b066d5a1c512117743fb4b633ce69466ee8d50e4d3bba",
+  "command": "python3 -I -B n1/research/cliff40_20261126/15/b08_joint_haar_block_20261129/conditional/verify_joint_conditional_haar.py --write-receipt",
+  "current_relative_estimate_proved": false,
+  "exact_check_groups": 5,
+  "full_interacting_N36_integral_executed": false,
+  "groups": [
+    {
+      "arc_lengths": [
+        12,
+        24
+      ],
+      "block_links": 466592,
+      "central_spatial_occurrences_per_path": {
+        "electric": [
+          1
+        ],
+        "long": [
+          0
+        ],
+        "magnetic": [
+          4
+        ]
+      },
+      "closed_ordered_paths_checked": 54,
+      "name": "original_N36_block_and_both_source_path_supports",
+      "passed": true,
+      "scope": "Exact original lattice geometry only; no gauge or fermion integral evaluated.",
+      "touching_plaquettes": 840000
+    },
+    {
+      "adjoint_colors": 3,
+      "name": "ungauge_fixed_temporal_frame_and_interior_star_centering",
+      "open_fundamental_and_inverse_orders": 2,
+      "original_incident_plaquettes": 24,
+      "passed": true,
+      "scope": "Checks covariance and exact finite group averaging identities used in the Haar proof, not smallness of a contracted source."
+    },
+    {
+      "name": "universal_ordered_two_copy_and_disconnected_products",
+      "noncommutative_payloads": 4,
+      "ordered_error_terms": 2,
+      "passed": true,
+      "scope": "Universal free-algebra identity; payloads represent whole sources, never absolute values or conditional signed denominators.",
+      "uncentered_disconnected_products_required": true,
+      "wrong_source_order_rejected": true
+    },
+    {
+      "antisymmetric_quadratic_entries_retained": 6,
+      "both_odd_source_orders_checked": true,
+      "complete_finite_Grassmann_generators": 4,
+      "four_gluino_coefficient": "2*z**2 + 34*z + 30",
+      "name": "exterior_normalization_and_complete_Berezin_density_response",
+      "passed": true,
+      "quadrature_histories_for_universal_response": 3,
+      "scope": "Exact algebraic response and full finite Grassmann fixture; not a substitute for the original full-volume Berezin integral."
+    },
+    {
+      "bond_orientations": 2,
+      "central_electric_coefficient": "-3/4",
+      "central_magnetic_coefficient": "-3*(1-I2/I1)",
+      "current_magnetic_completion_coefficient": "3/2",
+      "force_residual_coefficient": "-2/15",
+      "full_two_source_native_eigenvalue": "-15/2",
+      "name": "native_central_and_full_original_link_Casimir_force_coefficients",
+      "omitting_opposite_source_response_rejected": true,
+      "original_generators": 3,
+      "passed": true,
+      "scope": "Exact coefficient identities and original path audit; no bound on the surviving signed force/source response."
+    }
+  ],
+  "human_operator": "Li Botao",
+  "input_commit": "75d13e5d1a19dd5830762c0c648e2f8fa5a73e82",
+  "input_tree": "ba328d444276770825d98f8260fb210a4b04d7ca",
+  "proof_sha256": "21588d984c783c91335d7e2bded38544c36d09e32efa1e683e8dded922798bd2",
+  "schema": "joint-conditional-haar-exact-checks-v1",
+  "scientific_score_change": "0",
+  "sympy_version": "1.14.0"
+}

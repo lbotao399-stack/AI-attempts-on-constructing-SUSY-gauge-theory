@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "reviewer": "/root/conditional_block_acceptance",
+  "review_kind": "independent_geometric_set_enumeration",
+  "scope": "Exact link and touching-plaquette enumeration only; no field or fermion integration and no interacting N=36 physical integral. This is not an additional authored primary mathematical check group.",
+  "block": "All positive links incident on every vertex of time slices 0 and N/3, together with the entire positive temporal column at spatial origin.",
+  "method": "Enumerate included link IDs and all six incident unoriented plaquettes for each link, deduplicating both sets independently of the closed formulas.",
+  "records": [
+    {
+      "N": 6,
+      "t": 2,
+      "enumerated_links": 2162,
+      "enumerated_touching_plaquettes": 3900,
+      "expected_links": 2162,
+      "expected_touching_plaquettes": 3900
+    },
+    {
+      "N": 9,
+      "t": 3,
+      "enumerated_links": 7295,
+      "enumerated_touching_plaquettes": 13152,
+      "expected_links": 7295,
+      "expected_touching_plaquettes": 13152
+    },
+    {
+      "N": 12,
+      "t": 4,
+      "enumerated_links": 17288,
+      "enumerated_touching_plaquettes": 31152,
+      "expected_links": 17288,
+      "expected_touching_plaquettes": 31152
+    },
+    {
+      "N": 36,
+      "t": 12,
+      "enumerated_links": 466592,
+      "enumerated_touching_plaquettes": 840000,
+      "expected_links": 466592,
+      "expected_touching_plaquettes": 840000
+    }
+  ],
+  "runtime_seconds": 2.690682
+}

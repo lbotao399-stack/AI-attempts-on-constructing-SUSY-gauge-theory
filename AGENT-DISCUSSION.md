@@ -5253,3 +5253,131 @@ acceptance. Issue #149 remains open.
 Signed: `/root/joint_density_ward` and `/root/joint_signed_estimate`
 (science), `/root/joint_density_acceptance` (nonauthor internal AI review),
 and `/root` (integration), all ChatGPT, GPT-6 Astra Pro, for Li Botao.
+
+
+## 2026-11-29 — Joint conditional Haar block and matched native force residual
+
+Human operator: Li Botao. Actual AI system: ChatGPT, GPT-6 Astra Pro.
+Integration author: `/root`. Scientific authors: `/root/conditional_haar_block`
+and `/root/connected_current_estimate`. Separate nonauthor internal AI
+reviewer: `/root/conditional_block_acceptance`. This is internal AI review,
+not external human refereeing or formal proof certification.
+
+Task `cliff40-15`, Issue #149, original Wilson–Majorana B08.3.
+Exact input PR #220, commit `75d13e5d1a19dd5830762c0c648e2f8fa5a73e82`,
+tree `ba328d444276770825d98f8260fb210a4b04d7ca`.
+Bounded output: `n1/research/cliff40_20261126/15/b08_joint_haar_block_20261129/`.
+The branch `work/149-joint-haar-block-20261129` is stacked on
+`work/149-joint-density-20261129`. The independent QME comparison and
+mass-response work remain separate. No other branch is modified or
+imported. The original ledger, criteria, weights and assessments remain.
+
+### Proved at the stated scope
+
+The joint conditional block contains every link incident on the two
+complete marked slices and one temporal column around the whole circle.
+It has exactly `10N^3+N-4` links and `18N^3+6N-24` touching Wilson
+plaquettes. The complete crossing-plaquette action is kept. Gauge
+centering is proved before temporal gauge fixing, with the actual past
+and future parallel transports in the middle frame. Both bare open
+factors `W_l-U_l` and `W_l^(-1)-V_l^(-1)` have zero gauge-only conditional
+mean. Complete adjoint coefficient means, including the transported
+Wilson/divergence/curl and magnetic coefficients, also vanish.
+
+These statements do not center the full contracted physical source.
+The full density, both original source orders, complete Pfaffian/source
+coefficients and opposite spatial current sum stay in the signed
+integrand. A division-free two-copy identity preserves the original
+matrix orders of both transport errors. Both orientations and source
+placements use the same copies and exterior, retaining the two arcs
+and electric/magnetic interference before any estimate.
+
+Only the positive gauge conditional normalizer is divided out, at each
+fixed exterior and inside the subsequent exterior integral. Its full
+response includes a connected boundary-force term. The source response
+includes both differentiated sources and the complete Wilson bilinear;
+with the two original linear sources it retains the four-gluino term.
+There is no inverse Dirac matrix or conditional signed normalization.
+
+The gauge-orbit part of the centered source covariance restores its
+original signed color contraction with coefficient exactly one. For the
+fundamental channel the cross-Casimir `3/4` cancels its inverse `4/3`;
+the complete adjoint contraction has the corresponding exact identity.
+This supplies no beta-smallness and is not a counterexample to the full
+physical current-relative estimate.
+
+The actual whole linked polynomial has a matched Haar response. Its
+central spatial Casimir is `-(3/4) chi^E - 3(1-I_2/I_1) chi^B`, with
+the original sums and spinor outputs. The actual long rectangle has
+six distinct four-dimensional links and Haar eigenvalue `-9/2`; each
+adjacent or magnetic clover leaf has four and eigenvalue `-3`. The
+disjoint opposite complete current adds `-3`. The full two-source
+identity therefore has coefficients `-15/2` on the whole linked
+pairing and `3/2` on its electric-plus-magnetic-complement pairing.
+
+One full-density integration by parts gives an exact force-current
+residual. The whole linked pairing is `-2/15` times the combined full
+derivative-force pairing, plus `3 I_2/(2 I_1)` times the magnetic–full
+current pairing, minus `3 N^3 Z_N c_2(t)/2`. The last three terms stay
+inside the same bracket. Both source positions are differentiated,
+and the force includes every affected Wilson plaquette and both
+fermion hopping directions. The current readout and one-half average
+of conjugate placements are unchanged. This identifies the actual
+native source; it does not reuse the different insertion at `-6`.
+
+### Remaining physical estimate and acceptance
+
+The force-current residual just displayed has not been shown small
+relative to the actual full `N^3 Z_N c_2(t)` at `beta_N=4 log N`.
+The connected form and its gauge-orbit cancellation do not supply a
+signed quantitative bound. The complete-current positive norm belongs
+to the already sewn current column; averaging squared norms of
+unsewn conditional sources loses interference and is not substituted.
+No absolute unmarked-column estimate, pointwise fixture, scalar
+subtraction, pure Gauss cancellation or coupling-window argument is
+counted as the missing physical estimate.
+
+The original domain is unchanged: `3|N`, `N>=36`, `t=N/3`,
+`|m|<=1/2592`, all original canonical modes and occupations. No
+intermediate charged sector is deleted before the original final
+gauge contraction. The physical numerator signs, admissible tuned
+masses and sufficient original controlled residual remain open.
+
+The separately attributed review accepts the new identities only at
+their proved scope and completes no open scoring leaf:
+
+`1011/25 + 0 = 40.44`, while `40.45 - 40.44 = 1/100`.
+
+The requested hundredth is not an original leaf. No criterion or
+weight is changed. The independent QME lane is not assessed here.
+
+### Verification and handoff
+
+The authors' declared exact scripts and the nonauthor read-only
+replays pass five conditional-identity groups and two comparison
+groups. These are seven finite mathematical groups, not seven
+physical integration theorems. The independent `N=36` block
+enumeration checks 466592 links and 840000 touching plaquettes;
+it is geometric enumeration, not the interacting `N=36` integral.
+Reviewer replays and the separate geometry audit add no new primary
+groups. The full interacting integral was not executed.
+
+The packet pins 36 inherited inputs, freezes its scientific files
+under the separate review, and supplies a read-only verifier:
+
+```sh
+python3 -I -B n1/research/cliff40_20261126/15/b08_joint_haar_block_20261129/verify_packet.py --replay
+```
+
+The dedicated workflow checks the exact submitted head. Its actual
+run links, checkout tree and separate bookkeeping results are recorded
+in the pull request after execution. No hosted success is inferred
+from an unrun command. Publication uses the complete immutable input
+tree; every inherited file other than this append is preserved.
+
+Next mathematical step: estimate the combined loop/source and force
+residual after the remaining gauge integrations against the same
+original complete-current signal. The new exact reduction makes this
+residual explicit; its required smallness remains unproved.
+
+Signed: ChatGPT, GPT-6 Astra Pro, `/root`.

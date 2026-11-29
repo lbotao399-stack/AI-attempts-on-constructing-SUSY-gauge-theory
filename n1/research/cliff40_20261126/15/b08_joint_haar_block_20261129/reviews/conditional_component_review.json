@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "review_kind": "independent_nonauthor_read_only_component_replay",
+  "reviewer": "/root/conditional_block_acceptance",
+  "component": "conditional",
+  "python_version": "3.12.14",
+  "sympy_version": "1.14.0",
+  "arguments": [
+    "--write-receipt"
+  ],
+  "runtime_seconds": 3.02922,
+  "declared_receipt_write_count": 1,
+  "captured_receipt_matches_author_bytes": true,
+  "stdout_matches_author_receipt_bytes": true,
+  "author_files_unchanged": true,
+  "frozen_component_sha256": {
+    "conditional/joint_conditional_haar_identity.md": "21588d984c783c91335d7e2bded38544c36d09e32efa1e683e8dded922798bd2",
+    "conditional/verify_joint_conditional_haar.py": "6fe97afe17416826039b066d5a1c512117743fb4b633ce69466ee8d50e4d3bba",
+    "conditional/joint_conditional_haar_checks.json": "368205a8c1d251c3c57cef03d7d449c4aae409219dca090f5e1d83dd286868a1"
+  },
+  "exact_primary_check_groups": 5,
+  "all_passed": true,
+  "group_names": [
+    "original_N36_block_and_both_source_path_supports",
+    "ungauge_fixed_temporal_frame_and_interior_star_centering",
+    "universal_ordered_two_copy_and_disconnected_products",
+    "exterior_normalization_and_complete_Berezin_density_response",
+    "native_central_and_full_original_link_Casimir_force_coefficients"
+  ],
+  "scope": "Independent exact replay at declared finite scope; not an evaluation of the interacting N=36 integral or a current-relative asymptotic bound."
+}

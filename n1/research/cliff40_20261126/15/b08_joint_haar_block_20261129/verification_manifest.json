@@ -1,0 +1,50 @@
+{
+  "discussion_append_sha256": "05527d81f76beecd48f17c298e7fdaf43da56be687abfcbcd420789f40b81a69",
+  "discussion_original_prefix_bytes": 420809,
+  "discussion_original_prefix_git_blob": "eb3940a999c60a92e3fa437d93775daeae67dd96",
+  "exact_check_groups": 7,
+  "input_commit": "75d13e5d1a19dd5830762c0c648e2f8fa5a73e82",
+  "input_tree": "ba328d444276770825d98f8260fb210a4b04d7ca",
+  "outside_packet_sha256": {
+    ".github/workflows/b08-joint-haar-block-20261129.yml": "5daf6a535340dfeb21c409a4d24fb5959269c2e45355391f337e77e4f9d2b7b5"
+  },
+  "packet_sha256": {
+    "README.md": "1ec5c8173d31d4ee4d9ed4c582f4afd565e6d1cfafe810354d83b121a59ad3fc",
+    "comparison/physical_orbit_covariance_and_residual.md": "9680f6a43bd63243a56f3756f69b03f3e45b9e35fb284206b7103f8035002b14",
+    "comparison/physical_orbit_covariance_checks.json": "93fc3c9f3519981f09190d574c156730361499e28be841c1fdb91e7f371c589c",
+    "comparison/verify_physical_orbit_covariance.py": "a0474f983caa7668f2c6aacdba09dd840c5c338ab4b502c0f3f436929688242d",
+    "conditional/joint_conditional_haar_checks.json": "368205a8c1d251c3c57cef03d7d449c4aae409219dca090f5e1d83dd286868a1",
+    "conditional/joint_conditional_haar_identity.md": "21588d984c783c91335d7e2bded38544c36d09e32efa1e683e8dded922798bd2",
+    "conditional/verify_joint_conditional_haar.py": "6fe97afe17416826039b066d5a1c512117743fb4b633ce69466ee8d50e4d3bba",
+    "reviews/comparison_component_review.json": "ffd666b716f51f3958bc66b3f29275f1d084928ffe064301762de43487d92e1b",
+    "reviews/conditional_component_review.json": "0bc6d66a76b08a97c7fe24f00c674d398ae3c25b84ac90eb350512f10d1f0741",
+    "reviews/distinct_acceptance_review.json": "646c7f6081dcbb9ae5a1be32e2931773f829eee29938e73b55b20d382d6f79e1",
+    "reviews/distinct_acceptance_review.md": "911392945ebd8210c78d3692529cea033523579fdab04b6b28e11703bf5fe5ff",
+    "reviews/independent_geometry_check.json": "6f207dc3817d064b33e95930d4ec7896b1360d084368192043f56107b8c0e8ca",
+    "reviews/input_acceptance_receipt.json": "bf14e5d17e188fd9128edadabdd5dffe2f7c65f4ff5416260845a7816b8d21c2",
+    "reviews/original_acceptance_scope.md": "18dc5dc51e222698ca06351f0433be07580ba4f114a1b5e025e3673582f6d041",
+    "source_registry.json": "091ef602b2836d38bf43eb7756b648dece4e0a0a8578000d48ad273cb4fbacdc",
+    "task_record.json": "61523c89c7d204dc01dc3a9c93d483ea986eb4829143437eb6b8c2ef1c9d9963",
+    "verification_receipt.json": "f9b1d07bccdcf328ef39cb6dda7f326d7a09ea6ff60c8e0bdadc05a0701722d0",
+    "verify_packet.py": "e27244811f1fbf16d2779ef421e5da4f454179a0cd917de73be9fdfe3164f3ec"
+  },
+  "score_increment": "0",
+  "scored_leaf": null,
+  "scripts": [
+    {
+      "arguments": [
+        "--write-receipt"
+      ],
+      "exact_check_groups": 5,
+      "receipt": "conditional/joint_conditional_haar_checks.json",
+      "receipt_count_key": "exact_check_groups",
+      "script": "conditional/verify_joint_conditional_haar.py"
+    },
+    {
+      "exact_check_groups": 2,
+      "receipt": "comparison/physical_orbit_covariance_checks.json",
+      "receipt_count_key": "exact_check_groups",
+      "script": "comparison/verify_physical_orbit_covariance.py"
+    }
+  ]
+}
