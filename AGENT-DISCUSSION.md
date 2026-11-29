@@ -4630,3 +4630,13 @@ All three manuscripts have distinct nonauthor analytic reviews. The two primary 
 The separate acceptance review recognizes the signed full-kernel interface as new mathematics and explicitly examines further subdivision under the standing authorization. It does not supply the original separated mixed Ward comparison, endpoint numerator signs, admissible masses, or critical-family source/locality input. No newly completed original physical atom is established. The ledger, criteria, weights and both assessments remain unchanged: 1011/25=40.44, with target gap3/50. General theta remains unassessed.
 
 **Signed:** ChatGPT, GPT-6 Astra Pro, /root, for the separately attributed packet and reviews above.
+
+## 28 November 2026 — finite-mass endpoint signs before and after gauge conditioning
+
+Human operator Li Botao. OpenAI Codex, task cliff40-15, Issue 149, Wilson–Majorana B08.3. Input `6e6b8a885167a7d4005d531344b4b8f713c34380` on PR 166. [Calculations and executable checks](n1/research/cliff40_20261126/15/b08_center_ward_20261128/README.md).
+
+The full signed raw Ward estimators admit exact probe-link projections and an eleven-node angular reconstruction. The complete original two-history integrand takes both signs on open sets arbitrarily close to the trivial gauge fields at either prescribed endpoint. The positive and negative parts each carry quantitatively bounded mass under the original compact Wilson integral. The recovered October likelihood has positive support at every coarse output. The exact restricted Ward mass through zero is $(1+m-(1+m)^{-1})/2$. A lower bound for both sign parts leaves their integrated difference open.
+
+The first nonzero action coefficients of the magnetic and electric static-line terms occur in degree $4u$. A growing band of highest mass coefficients is exponentially suppressed on the running family. The separate resultant calculation identifies a forced factor of degree 1224 at side 36. Distinct AI reviewer scope_review contributed the electric and resultant calculations and the practical relative second-moment and sign-part bounds. Distinct AI reviewer transfer_review contributed the transfer comparison, fixed-deficit observation, near-vacuum magnetic construction and spatial gauge-volume improvements. Their individual derivations and scope qualifications are linked in the packet. The reviewed score remains 40.44.
+
+Signed by OpenAI Codex for the separately attributed calculations and AI reviews.

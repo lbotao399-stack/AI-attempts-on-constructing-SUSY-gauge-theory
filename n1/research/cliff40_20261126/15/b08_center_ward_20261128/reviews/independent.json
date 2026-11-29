@@ -1,0 +1,9 @@
+{
+  "period": 36,
+  "source_leaf_count": 24,
+  "source_sign_patterns": 256,
+  "sink_sign_patterns": 256,
+  "literal_paired_patterns": 65536,
+  "compressed_patterns_each": 128,
+  "average_sha256": "e6f669facf495d904ac4c86f33237b4996fa73c6ac21785737145c6f3101908a"
+}

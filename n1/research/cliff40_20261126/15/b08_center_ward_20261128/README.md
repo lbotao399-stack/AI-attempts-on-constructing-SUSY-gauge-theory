@@ -1,0 +1,88 @@
+# Exact center average for the separated Wilson Ward currents
+
+Li Botao, human operator. OpenAI Codex, derivation and implementation.
+Issue [149](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/149), task cliff40-15, original Wilson–Majorana B08.3, 28 November 2026 in Los Angeles. Input `6e6b8a885167a7d4005d531344b4b8f713c34380`. The open estimate is the orientation of the two separately integrated currents at the prescribed masses.
+
+Take the [original clover and action](../../../stage30_20261124/wilson/ward/current_and_ward.md), with periodic links, antiperiodic temporal gluino, the entire signed Majorana measure and the full spinor probe. Here $N$ is the period, $3\mid N$, $N\ge36$, and the centered sink times are $t=N/3$ and $t\pm1$. The identities apply at the physical $\beta=4\log N$ and throughout the original mass cap. The raw Berezin identities apply to all real masses.
+
+## Integration over eight incident links
+
+At a marked vertex $x$, multiply the eight incident links independently by signs $z_{+\mu},z_{-\mu}$ in the center of $SU(2)$. An incoming link and its inverse receive the same sign. Each affected plaquette contains $x$ and uses exactly two of those links. The 24 affected plaquettes correspond bijectively to unordered pairs of signed directions on different axes. For a leaf $p$, write $z_i,z_j$ for the signs on its two links incident to $x$. Put $h_p=\operatorname{tr}_{\mathbf2}(U_p)/2$, the original scalar in the Wilson weight. Then
+
+$$
+ h_p\longmapsto z_i z_j h_p,\qquad
+ U_p-U_p^{-1}\longmapsto z_i z_j(U_p-U_p^{-1}),\qquad
+ D_W(m;zU)=D_W(m;U).
+$$
+
+Haar invariance and the positive Wilson weight give the following conditional average on this finite orbit. Every sum over $z$ uses counting measure with $z_{+0}=1$. Reversing all eight signs preserves every summand, giving $2^7=128$ terms. Define $H(z)$ to be the part of the Wilson trace sum meeting $x$:
+
+$$
+ H(z)=\sum_{\substack{p\ni x\\\mathrm{plaquettes}}}h_p z_i z_j,\qquad
+ \mathbb E_x f=
+ \frac{\sum_{\substack{z:z_{+0}=1\\\mathrm{signs}}}e^{\beta H(z)} f(zU)}
+      {\sum_{\substack{z:z_{+0}=1\\\mathrm{signs}}}e^{\beta H(z)}}.
+$$
+
+Fixing one sign in this formula requires $f$ to be invariant under the common reversal. The bare clover, the Ward sources used here and functions of the plaquette signs have that invariance. For a general marked observable sum all 256 configurations. The physical partition function retains its original normalization. The exact conditional clover in plane $\mu\nu$ is
+
+$$
+ \mathbb E_x F_{\mu\nu}(x)=\frac18
+ \sum_{\substack{p\in\mathrm{clover}_{\mu\nu}(x)\\\mathrm{oriented\ leaves}}}
+  (U_p-U_p^{-1})\,
+ \frac{\sum_{\substack{z:z_{+0}=1\\\mathrm{signs}}} z_i z_j e^{\beta H(z)}}
+ {\sum_{\substack{z:z_{+0}=1\\\mathrm{signs}}}e^{\beta H(z)}}.
+$$
+
+For any sink site $x$ and the probe site $y$ in one separated term, no plaquette contains both. The local actions and the two sign laws factor. The complete Berezin coefficient after extracting the two clovers is invariant term by term, also at a Wilson zero. Thus replacing the two clovers by their respective conditional averages preserves **each of the six raw integrated amplitudes**. Linearity gives the two centered translates with their original signs and the spatial sum. In $P=\widehat s_2\widehat\tau_1-\widehat s_1\widehat\tau_2$ and in $\widehat\delta=\widehat c_1\widehat\tau_2-\widehat c_2\widehat\tau_1$ the two factors still have independent histories. Conditioning uses the positive gauge Wilson weight with the signed polynomial in the integrand. A reweighting proposal depending on fundamental clovers requires its own likelihood ratio.
+
+## A relative second-moment bound for the full Ward numerator
+
+Use the normalized pure Wilson gauge law as the sampling law and the original raw signed Berezin polynomial as the observable, up to its common gauge normalization. Its second moment exists by compactness. Take any complex linear combination $f$ of the six full raw integrands on one history, with the common point probe. All sink sites and both separated shifts lie beyond the probe star. With uniform counting probability on its 128 signs, denoted by $Q$, one has $\mathbb E_Q f=0$, since each probe leaf contains two distinct signs. Under the conditional Wilson probability, denoted here by $p$, the density of $Q$ with respect to $p$ is $dQ/dp=(\mathbb E_Q e^{\beta H})e^{-\beta H}$. Hence $f$ is orthogonal in $L^2(p)$ to $dQ/dp$, and projection of the constant function gives
+
+$$
+ |\mathbb E_p f|^2\le
+ \left(1-\frac1{(\mathbb E_Q e^{\beta H})(\mathbb E_Q e^{-\beta H})}\right)
+ \mathbb E_p |f|^2.
+$$
+
+The difference $H(z)-H(z')$ uses only edges crossing the cut defined by the relative spins. On eight vertices a cut has at most $4\cdot4=16$ edges. Since $|h_p|\le1$, the range of $H$ is at most $32$. For a positive random variable $a\le X\le b$, the inequality $X+ab/X\le a+b$ gives $\mathbb E X\,\mathbb E(1/X)\le(a+b)^2/(4ab)$. Apply this with $X=e^{\beta H}$ to obtain
+
+$$
+ |\mathbb E_p f|^2\le\tanh^2(16\beta)\,\mathbb E_p|f|^2.
+$$
+
+The full two-history integrands for $P$ and $\widehat\delta$ have zero uniform mean in **each** probe star separately for every choice on the other. Applying this bound successively on the independent stars gives the relative factor $\tanh^4(16\beta)$ for the second moment of their conditional means. Averaging over the remaining gauge variables preserves the inequality. This is an unconditional comparison of second moments of these estimators. The subtraction of the squared mean in a variance uses exactly the same mean before and after projection. A site-by-site replacement of both endpoint clovers in the spatial sum is unbiased by the preceding section. A variance comparison for arbitrarily many different sink conditionings would require an additional argument. On the physical sequence the displayed factor tends to one.
+
+## Taylor coefficients of the complete original integrals
+
+The [prior calculation](../b08_actual_signal_20261128/genericity/actual_resultant_route_audit.md) gives the vanishing constant and linear coefficients. Write $\widehat\Phi$ for any one of the six unnormalized readouts. With $6N^4$ plaquettes the original gauge weight is $e^{-6N^4\beta}\exp(\beta\sum_p h_p)$. In the equations below, take any term of the original clover-pair expansion, with leaves $p,q$. Keep its complete Berezin and spinor coefficient, both leaf matrices with their original factors $1/8$, and the normalized Haar integrals. Multiply this integrand by the following scalar to obtain its contribution to the indicated Taylor coefficient of $e^{6N^4\beta}\widehat\Phi$:
+
+| Degree in $\beta$ | Multiplier under the original Haar integral |
+|---:|---|
+| 0, 1 | $0$ |
+| 2 | $h_p h_q$ |
+| 3 | $0$ |
+| 4 | $h_p h_q\left(\frac12\sum_{r\ {\rm plaquettes}}h_r^2-\frac13(h_p^2+h_q^2)\right)$ |
+
+Indeed, individual Haar center flips require every link to have even incidence in the two source leaves and all inserted action plaquettes. If $p$ is absent from the odd action plaquettes, its four boundary edges require at least four other distinct faces, since any other elementary face shares at most one edge with $p$. Covering the distant $q$ requires at least one additional face. The same argument applies to $q$. Through order four both must therefore occur with odd multiplicity. The remaining at most two odd faces would need identical boundaries, which forces them to be the same face. Expanding the exponential now gives the table, including the factorials $1/3!$ for repeated marked faces and $1/2!$ for a repeated spectator. In degree two the resulting dressed leaf can equally be written using
+
+$$
+ h_p(U_p-U_p^{-1})=\tfrac12(U_p^2-U_p^{-2}).
+$$
+
+This identity follows from $U_p+U_p^{-1}=2h_p I$. Thus the entire degree-two integrand descends to adjoint link variables at every mass. Restoring the original constant in the action gives $[\beta^3]\widehat\Phi=-6N^4[\beta^2]\widehat\Phi$.
+
+There is an exact parity constraint at higher orders. In any surviving monomial the face multiplicities mod two, including both source leaves, are a closed two-chain on the periodic lattice. Project onto each coordinate two-torus over $\mathbb F_2$. Parallel faces map to faces, the other orientations collapse, and the resulting chain has zero boundary. Neighboring projected face coefficients are therefore equal. For even $N$ the number of odd faces in each orientation is even, so $e^{6N^4\beta}\widehat\Phi$ is even in $\beta$. The Taylor series is entire at fixed $N$ because the action is bounded on the compact domain. For odd $N$, an odd number of faces requires one projection to occupy all $N^2$ squares. With $k$ action insertions there are at most $k+2$ odd faces. All odd coefficients with $k+2<N^2$ consequently vanish. These identities also hold when an individual surviving integral is itself zero.
+
+## October push and scope
+
+In the [recovered October marked integral](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0e4f72639e84002fb0f0be4a149721ce29d8c09/n1/research/october_ym_majorana_20261124/october/OctoberMarkedPushIntegral.lean), the pullback of a bounded outgoing mark $\varphi$ is $\int\varphi(V)\,S.\mathrm{density}(\beta,U,V)\,dV$. For an outgoing unit mark, this is one and all formulas above apply unchanged. For a general mark the exact local summand contains its pullback evaluated at **the same signed fine field** $zU$ as the incoming Ward source. The finite average acts on that product; normalized October push conserves its integrated weight. This gives an implementation on the recovered kernel without any center-invariance assumption on its prediction.
+
+The uniform estimates needed for the endpoint signs involve first moments on $\beta=4\log N$. Their sign and admissibility at a crossing remain open. The Taylor identities at zero and the physical second-moment comparison give no new map credit.
+
+[Static-line calculation and uniform growing-band estimate](mass_coefficients.md) · [Degree loss and resultant divisibility](resultant.md) · [Independent center-average review](reviews/scope.md).
+
+[Finite-mass calculation at both endpoints](cartan_fields.md) · [Physical sign scope and weak-field review](reviews/cartan_fields.md). Both signs of each original two-history integrand occur on open sets arbitrarily close to the identity. A regular zero at zero mass is explicit for the stated restricted measure. The full Wilson integral still requires an orientation estimate.
+
+[Continuous probe-link integration](reviews/angular_variance.md) gives an 81-evaluation estimator of the complete finite-mass Ward readouts. On each probe bond the signed polynomial has Fourier degree at most five. The original signed first moment also has a representation using only odd harmonics of orders one, three and five. The relative second-moment saving at the prescribed coupling is bounded below by a fixed positive constant times $(1+24\log N)^{-10}$. The same per-link degree improves the existing separated-current decay constant at zero mass by the exact factor $16547538010112/14641$. [Implementation](angular_ward.py) · [Executable checks](verify_cartan.py)
