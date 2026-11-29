@@ -62,3 +62,5 @@ The [exact local Gibbs and Metropolis calculations](dynamical_sea.md) give volum
 The [two-pulse construction](translated_flux.md) has exact mass ratio $(1+m-(1+m)^{-1})/2$ on its full translation orbit. The [rotating electric construction](rotating_flux.md) has a regular root on one open event after observation of either or both complete October outputs. Its [spin traces](check_rotating_flux.py) and the [separate mathematical review](../reviews/rotating_flux.md) include the original point source. The [terminal plaquette class calculation](../reviews/october_class_bits.md) also gives a uniform finite-depth likelihood bound for high-frequency observations.
 
 The [one-bond cylinder estimates](ward_fibers.md) can be replayed with `python3 -B replay_fibers.py temporal_bond_fibers.xz`. The [eight pairs of endpoint records](temporal_bond_fibers.xz) include the twelve point-source solves and contractions with all three sinks.
+
+The [local mass-profile bound](mass_profile.md) applies on the unrestricted gauge space, before or after an October observation. Its exponent counts the sites where the mass changes. [Independent review](../reviews/mass_profile.md)
