@@ -71,4 +71,26 @@ $$
 
 Thus $cV/\beta\le S\le CV/\beta$ with probability at least $1-2e^{-V}$ in each original normalized sign part for every sufficiently large admitted period. In particular any family confined to $S=o(V/\beta)$ has mass at most $e^{-V}$ in each; this includes configurations with nontrivial plaquettes on a fixed number of time sheets and all other plaquettes flat. [Original Wilson action, equation (1)](../../../../stage30_20261124/wilson/ward/current_and_ward.md)
 
+**Independent sampling with the temporal plaquette weight.** For one history retain the $r=3(N-1)N^3$ temporal plaquettes in the upper bound. Write $q$ for their common single-plaquette Haar mass. Draw all temporal links and all spatial links on time zero independently from normalized Haar. For each spatial bond, let $L$ and $L'$ be its links on successive time slices and $A,B$ the forward temporal links at its initial and final spatial vertices. With the plaquette orientation $P=A L'B^{-1}L^{-1}$, sample $P$ with density $e^{-\beta(1-\operatorname{tr}_{\mathbf2}P/2)}/q$ against Haar and set $L'=A^{-1}P L B$. Use independent plaquette draws for every bond and every step from time zero through time $N-2$. Conditional on past slices and on the temporal links, the update is a left and right Haar translation. Its law therefore has product-Haar density equal to the retained Wilson factors divided by $q^r$. Across the omitted last time cut the next spatial link equals its sampled value at time zero by periodicity. The corresponding plaquette weight enters in reweighting. The original antiperiodic temporal hopping sign remains in $K$.
+
+For a single plaquette, $z=1-\operatorname{tr}_{\mathbf2}P/2$ under Haar has density $2\sqrt{z(2-z)}/\pi$ on $[0,2]$ and uniform independent quaternion axis. Draw $z$ from the gamma law with shape $3/2$ and rate $\beta$ and accept with probability $\sqrt{\max(0,1-z/2)}$. Its accepted density is proportional to $e^{-\beta z}\sqrt{z(2-z)}$ on $[0,2]$. The acceptance function is at least $1-z/2$ on the full proposal domain. Its expectation is therefore at least $1-3/(4\beta)>0$ for all the prescribed cutoffs. Sampling a uniform axis completes the exact probability law.
+
+Draw two independent histories this way. Let $X_\pm$ be $K_\pm$ times the product of all omitted plaquette weights in both histories, including the spatial plaquettes and both final time cuts. Its proposal mean is $I(\beta)/q^{2r}$ for the chosen sign. The earlier bounds give $0\le X_\pm\le M=2^{27}N^6 13^{12V-2}$. For an explicit lower bound $m_0$ on its mean, divide the displayed weighted witness lower bound in [the main proof](../absolute_weight.md) by the product of the one-link evaluation constant to power $6V+2$, the sign-orbit loss $1+e^{32\beta}$, and $q^{2r}$. In particular $I(\beta)\ge e^{-9V\log\beta-O(V)}$ and $q^{2r}\le \exp[-9(V-N^3)\log\beta+O(V)]$ imply $\mathbb E X_\pm\ge e^{-CV}$ with a cutoff-independent $C$. The same estimate holds for the explicit $m_0$, since its stated witness obeys the logarithmic lower bound used in that calculation. Finite smaller admitted periods can be included by enlarging $C$ using their strictly positive witness values.
+
+For the mean $\overline X_\pm$ of $n$ independent proposal pairs, $X_\pm^2\le M X_\pm$ gives
+
+$$
+ \frac{\mathbb E[(\overline X_\pm-\mathbb E X_\pm)^2]}{(\mathbb E X_\pm)^2}
+ \le\frac{M}{n\,\mathbb E X_\pm}\le\frac{M}{n m_0}.
+$$
+
+Thus $n=\lceil M/(m_0\varepsilon^2)\rceil\le\lceil e^{C'V}/\varepsilon^2\rceil$ independent pairs suffice for relative root mean square error $\varepsilon$, for a fixed constant $C'$. For the signed difference take $X=X_+-X_-$ on the same pair and $\mu=\mathbb E(X_++X_-)=q^{-2r}\int |K|e^{-\beta S}dH$. Then $\operatorname{Var}(X)\le M\mu$ and $|X-\mathbb E X|\le2M$. The ordinary two-sided Bernstein bound for independent averages gives
+
+$$
+ \Pr(|\overline X-\mathbb E X|\ge\varepsilon\mu)
+ \le 2\exp\!\left[-\frac{n\varepsilon^2\mu}{2M(1+2\varepsilon/3)}\right].
+$$
+
+Multiplying the signed estimator and its error by $q^{2r}$ restores the original unnormalized physical integral. The guaranteed error is measured against the absolute integral. These are upper bounds on sufficient sample counts; every sample still requires evaluating the complete two-history signed Majorana observable.
+
 These bounds leave the orientation of the integrated physical numerator and the admissibility of its crossing open. I recommend zero additional Map 1.5.0 credit.
