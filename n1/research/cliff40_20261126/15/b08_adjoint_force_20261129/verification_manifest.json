@@ -1,0 +1,60 @@
+{
+  "discussion_append_sha256": "d1c231f4ede85766ef18a519f53ce7e47d778d94d29f1f3da6c6d985280ea433",
+  "discussion_original_prefix_bytes": 436554,
+  "discussion_original_prefix_git_blob": "d2d2419ac5d79244fa5d01520ca6ca64f6b9ea59",
+  "exact_check_groups": 5,
+  "independent_review_check_groups": 2,
+  "input_commit": "9125bd8d4251e5a165d96a016ab3781f23ea25cd",
+  "input_tree": "43ec5bd1d679688afd79918d69d7279d198468bb",
+  "outside_packet_sha256": {
+    ".github/workflows/b08-adjoint-force-20261129.yml": "61af5793336ddd6a8a2d2c0a581e60befa6513f6c1b10f750ba794514188f66a"
+  },
+  "packet_sha256": {
+    "README.md": "02f13a4ab70d997d5172b22447ad9d1fdc42811638c2748059ffcc6f7c11c35a",
+    "estimate/center_partition_response_checks.json": "acd1f9ecbe819d2faeb85ab74212dbfaf545d7a7e8899dad47eeffd9d8c479e1",
+    "estimate/remote_center_derivatives_and_local_contact.md": "14bfe6119eaf555a798dcd2b9b94571476a9695a733f8c6659d9b73fe1120f68",
+    "estimate/verify_center_partition_response.py": "fba31a6c10a54978a53873e1039a35d45a5be94b87c7b6d743ec0607607b2067",
+    "haar/actual_center_partition_haar_checks.json": "c910696fe6d62380c8d2196174275a1aeb94a0ddc8b09d5aad6717e72584bea7",
+    "haar/actual_center_partition_haar_identity.md": "c7b5774192df973d63f72f8ba41742a1ab066df7bac8f68021b598e9df2d2834",
+    "haar/verify_actual_center_partition_haar.py": "846a2f8f854276338cc4ecbcb5a7d7251cad726fde861ec3e7c47a2d38fc6135",
+    "reviews/distinct_acceptance_review.json": "332449ca2b496b302ed2d03ba41880153d70ad2e75b537b3fe67f2039df02113",
+    "reviews/distinct_acceptance_review.md": "0606b9733aaa65885cdf67e0af22fce1e3093d9613f8f69deb22c0c07a1269a3",
+    "reviews/independent_exact_checks.json": "0f4fc428b5e78b36e5155463017338dd2f88820ac3c748f49609b57c1546e613",
+    "reviews/independent_exact_checks.py": "da7ebf0f19a6b739dc3f914f90e49d12c880f6ddc08818c1ecdd6e4d2510531c",
+    "reviews/input_and_acceptance_audit.md": "17be9593d617a9c64d257a3770f7a2bdcc439a0c07bf2f61434341e6666d7601",
+    "reviews/input_source_bytes_verified.json": "a91acefe18bb077e0d8ad5b6f6214ac3792dcc7d68c60c699eea41ef32305984",
+    "reviews/input_source_metadata.json": "456fd451e4eb8a92c3c00fa0206c012de253c512092305137964a65ca301a41d",
+    "source_registry.json": "f05f23a2c9ed065cdbdf69a1b4073389c9d8dba0c9859a93439fa8f5bdcff844",
+    "task_record.json": "5dbd7d3e708a321aa6ea1cba65e3a8b6f4fd5dde87e8dc7ddd998a7a0e7bf797",
+    "verification_receipt.json": "4cf89e4513251147ae8d9474d4b643233cbdb95ed88a0c248d14eece7246f741",
+    "verify_packet.py": "3b27eb74cc278f9961d5cf335c4bae9fda789f830f775e9792e6f79d79922957"
+  },
+  "review_scripts": [
+    {
+      "exact_check_groups": 2,
+      "receipt": "reviews/independent_exact_checks.json",
+      "receipt_argument": "--receipt",
+      "receipt_count_key": "exact_check_groups",
+      "script": "reviews/independent_exact_checks.py"
+    }
+  ],
+  "reviewed_scientific_files": 12,
+  "score_increment": "0",
+  "scored_leaf": null,
+  "scripts": [
+    {
+      "exact_check_groups": 3,
+      "receipt": "haar/actual_center_partition_haar_checks.json",
+      "receipt_argument": "--output",
+      "receipt_count_key": "scientific_check_groups",
+      "script": "haar/verify_actual_center_partition_haar.py"
+    },
+    {
+      "exact_check_groups": 2,
+      "receipt": "estimate/center_partition_response_checks.json",
+      "receipt_argument": "--output",
+      "receipt_count_key": "check_groups",
+      "script": "estimate/verify_center_partition_response.py"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "all_passed": true,
+  "exact_check_groups": 2,
+  "groups": [
+    {
+      "name": "four_lift_quotient_partition_and_second_contact",
+      "omitted_normalizer_contact": "-4634/72075",
+      "partition": "155/9",
+      "partition_log_derivative": "21/155",
+      "passed": true,
+      "positive_lift_weights": [
+        "22/9",
+        "26/9",
+        "52/9",
+        "55/9"
+      ],
+      "remote_mean_derivative": "7281/24025",
+      "representative_permutations_checked": 3,
+      "second_contact": "4485924/3723875"
+    },
+    {
+      "inserted_cofactor_at_kernel": "0",
+      "name": "six_generator_inverse_free_density_both_source_orders",
+      "nonzero_density_contact_at_kernel": "45",
+      "passed": true,
+      "source_orders": [
+        {
+          "density_derivative_at_one_third": "16837/27",
+          "four_gluino_contact_at_one_third": "426",
+          "source_contacts_at_one_third": "5335/27"
+        },
+        {
+          "density_derivative_at_one_third": "-16837/27",
+          "four_gluino_contact_at_one_third": "-426",
+          "source_contacts_at_one_third": "-5335/27"
+        }
+      ],
+      "vacuum_at_kernel": "0"
+    }
+  ],
+  "interacting_compact_gauge_integral_executed": false,
+  "physical_asymptotic_result": false,
+  "python": "3.12.14",
+  "reviewer": "/root/adjoint_acceptance",
+  "same_mass_determinant_margin_proved": false,
+  "same_mass_sign_bracket_proved": false,
+  "score_increment": "0"
+}

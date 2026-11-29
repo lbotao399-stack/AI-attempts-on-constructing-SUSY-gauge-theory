@@ -1,0 +1,567 @@
+{
+  "reviewer": "/root/adjoint_acceptance",
+  "review_kind": "distinct nonauthor internal AI input audit",
+  "input_pr": 226,
+  "input_commit": "9125bd8d4251e5a165d96a016ab3781f23ea25cd",
+  "input_tree": "43ec5bd1d679688afd79918d69d7279d198468bb",
+  "input_total_entries": 4372,
+  "input_non_tree_entries": 3780,
+  "truncated": false,
+  "parent": [
+    "222f2573eea286cfd93775789f1a290222240bed"
+  ],
+  "issue": {
+    "number": 149,
+    "state": "open",
+    "assignees": [
+      "lbotao399-stack"
+    ]
+  },
+  "main_commit": "fbff43738c1be9307ca4ab90b6ad1d73aeedc163",
+  "protected_pr_metadata": [
+    {
+      "number": 223,
+      "title": "cliff40-15: complete electric column and sharper physical-current bounds",
+      "state": "open",
+      "head": "c9db87beb60f435f279905616445aeb4fd897132",
+      "head_ref": "work/149-canonical-current-20261130",
+      "base": "673c63e3422c158c5b1def06541a77e08d8e5579",
+      "base_ref": "work/149-joint-haar-block-20261129",
+      "source_files_imported": false
+    },
+    {
+      "number": 222,
+      "title": "Wilson B08: matched finite BV–Ward defect and complete source block",
+      "state": "open",
+      "head": "e0af6b5b5d20183686d12ec51de5a99071bc8364",
+      "head_ref": "work/149-bv-ward-20261129",
+      "base": "cf04f3e55e27f4948e592b68417876e33a29ad59",
+      "base_ref": "work/149-oriented-mass-20261129",
+      "source_files_imported": false
+    },
+    {
+      "number": 225,
+      "title": "B08: shared one-slice BV error on the fixed Wilson trajectory; score 40.44 unchanged",
+      "state": "open",
+      "head": "478dbb65198ba7f5591d2a1bdc145ffc59a0edd2",
+      "head_ref": "work/149-bv-shared-block-20261129",
+      "base": "e0af6b5b5d20183686d12ec51de5a99071bc8364",
+      "base_ref": "work/149-bv-ward-20261129",
+      "source_files_imported": false
+    }
+  ],
+  "instructions": [
+    {
+      "path": "AGENTS.md",
+      "sha": "f3cfa403b37fea17207dea9300386b74529fda82",
+      "source_commit": "fbff43738c1be9307ca4ab90b6ad1d73aeedc163"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha": "1ac03dba3949ec0684266d8d3cd2726bcfd8eae8",
+      "source_commit": "fbff43738c1be9307ca4ab90b6ad1d73aeedc163"
+    },
+    {
+      "path": "COORDINATION.md",
+      "sha": "f301f39b4ac8347dc512c3e01e0a6533e7b80129",
+      "source_commit": "fbff43738c1be9307ca4ab90b6ad1d73aeedc163"
+    },
+    {
+      "path": "AGENT_BRIEFING.md",
+      "sha": "b0d62613960e8f1c07233471a807c6fc26029612",
+      "source_commit": "fbff43738c1be9307ca4ab90b6ad1d73aeedc163"
+    },
+    {
+      "path": "n1/AGENTS.md",
+      "sha": "5efce59c0aca3b59c59d8708c23d299310c2145a",
+      "source_commit": "9125bd8d4251e5a165d96a016ab3781f23ea25cd"
+    }
+  ],
+  "expected_local_blobs": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/README.md",
+      "sha": "f095884d7e60d6f70a6fef7f2e225d3f59abeca7",
+      "mode": "100644",
+      "type": "blob",
+      "size": 10939
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/center/same_mass_margins.md",
+      "sha": "489eeb488b1934c0f0630d6a7e026cf1686655ea",
+      "mode": "100644",
+      "type": "blob",
+      "size": 7345
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/inputs/pr223/README.md",
+      "sha": "d9c6d47264ce4df7a6f4e371d89f26a8aefc9250",
+      "mode": "100644",
+      "type": "blob",
+      "size": 6516
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/inputs/pr223/complete_electric_column_and_cut_rate.md",
+      "sha": "74570bae2ad43c1da0534d66a37d6ba618213dcd",
+      "mode": "100644",
+      "type": "blob",
+      "size": 15451
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/inputs/pr223/force_center_tail_bridge.md",
+      "sha": "e95bc6034dc685def1843808f1749b3052de4dd0",
+      "mode": "100644",
+      "type": "blob",
+      "size": 6589
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/inputs/pr223/full_force_current_inventory.md",
+      "sha": "b4db1d52df6e548323c297822e0da14dc61b6e75",
+      "mode": "100644",
+      "type": "blob",
+      "size": 13118
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/inputs/pr223/gaussian_electric_locality.md",
+      "sha": "ec284cd2e534670242f2d36187d47466a57db1f2",
+      "mode": "100644",
+      "type": "blob",
+      "size": 13983
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/inputs/pr223/inputs/pr207/electric_magnetic_gram.md",
+      "sha": "4edfffb8d13ba968e523df506547c4d67c8ed369",
+      "mode": "100644",
+      "type": "blob",
+      "size": 8477
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/inputs/pr223/inputs/pr207/forest_center_window.md",
+      "sha": "aa1df57c20a77392e347fbd4463f1329bb999533",
+      "mode": "100644",
+      "type": "blob",
+      "size": 10627
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/inputs/pr223/inputs/pr207/magnetic_spectral_window.md",
+      "sha": "29b0f0cc4128c09e63edc3df99560035a4190a8f",
+      "mode": "100644",
+      "type": "blob",
+      "size": 11917
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/inputs/pr223/inputs/pr207/reviews/complete_commutator_propagation.md",
+      "sha": "9f90af69861ac52a60a9a20e2269375ba45a679d",
+      "mode": "100644",
+      "type": "blob",
+      "size": 12533
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/inputs/pr223/inputs/pr207/reviews/electric_commutator_window.md",
+      "sha": "89162370d3a126bda2ca34c488b58c774757bc81",
+      "mode": "100644",
+      "type": "blob",
+      "size": 9245
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/inputs/pr223/inputs/pr207/reviews/forest_current_columns.md",
+      "sha": "dc0ae191d663cf0789e1cd64fc29239c388e312b",
+      "mode": "100644",
+      "type": "blob",
+      "size": 17095
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/inputs/pr223/inputs/pr207/reviews/forest_magnetic_propagation.md",
+      "sha": "29f53ac14d456076e053e0629a90c16fc41ccebe",
+      "mode": "100644",
+      "type": "blob",
+      "size": 9561
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/inputs/pr223/inputs/pr207/reviews/ordered_magnetic_norm.md",
+      "sha": "1ab9a3ae934774d2d25bdc7264792dbb14f488e9",
+      "mode": "100644",
+      "type": "blob",
+      "size": 8944
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/inputs/pr223/inputs/pr207/reviews/tilted_absolute_sources.md",
+      "sha": "5de50888be4e91db3624a0df2c10f63fb2cbfb43",
+      "mode": "100644",
+      "type": "blob",
+      "size": 24197
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/inputs/pr223/inputs/pr207/sharper_current_window.md",
+      "sha": "53e61f4dc758faab063f02ca8b7f572e62cad06a",
+      "mode": "100644",
+      "type": "blob",
+      "size": 9253
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/inputs/pr223/inputs/pr207/sparse_center_current.md",
+      "sha": "1910e533dd381b24580a6d67cfbd685221c88a4d",
+      "mode": "100644",
+      "type": "blob",
+      "size": 11630
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/inputs/pr223/odd_differential_checks.json",
+      "sha": "5732f742a9a201c53d6d509cb1333aaf4a45f888",
+      "mode": "100644",
+      "type": "blob",
+      "size": 658
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/inputs/pr223/odd_differential_lemma.md",
+      "sha": "a2bb375b644d2f8e641640e022657b53606b9126",
+      "mode": "100644",
+      "type": "blob",
+      "size": 9648
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/inputs/pr223/reviews/canonical_current_review.md",
+      "sha": "f4fd66bef6edfed11df16aec68a4c8e65d52cb29",
+      "mode": "100644",
+      "type": "blob",
+      "size": 14564
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/inputs/pr223/reviews/canonical_current_review_bindings.json",
+      "sha": "65a3a78e38fc94a86de56fa23d7c2145bd5b399b",
+      "mode": "100644",
+      "type": "blob",
+      "size": 2119
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/inputs/pr223/reviews/canonical_current_verified_sources.json",
+      "sha": "bebefdd0ac8ad25dd849bc893ec92ee0469bcbb3",
+      "mode": "100644",
+      "type": "blob",
+      "size": 8170
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/inputs/pr223/reviews/force_bridge_review_bindings.json",
+      "sha": "ed49732209c9fc40c5af85314015fe95c97e4e23",
+      "mode": "100644",
+      "type": "blob",
+      "size": 851
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/inputs/pr223/reviews/force_center_bridge_review.md",
+      "sha": "2cf889aa59c562d1e3dd9df681342439f0e85f70",
+      "mode": "100644",
+      "type": "blob",
+      "size": 7651
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/inputs/pr223/reviews/forest_verified_blobs.json",
+      "sha": "6e7088b07b52869fb094fee2f0be0c6931e35cfd",
+      "mode": "100644",
+      "type": "blob",
+      "size": 1861
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/inputs/pr223/reviews/input_acceptance_audit.md",
+      "sha": "e6738d2bbb9fc2eb278e9b2ec94bfd9fcfccc173",
+      "mode": "100644",
+      "type": "blob",
+      "size": 6389
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/inputs/pr223/reviews/locality_application_cross_review.md",
+      "sha": "439ce88a7465dc6d9ebecbd85b19c746d4cb71dd",
+      "mode": "100644",
+      "type": "blob",
+      "size": 5027
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/inputs/pr223/reviews/odd_differential_checks_reproduced.json",
+      "sha": "5732f742a9a201c53d6d509cb1333aaf4a45f888",
+      "mode": "100644",
+      "type": "blob",
+      "size": 658
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/inputs/pr223/reviews/verified_input_blobs.json",
+      "sha": "e7d088bc986b4fb111284baa8d0957c4dcaf8a32",
+      "mode": "100644",
+      "type": "blob",
+      "size": 1466
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/inputs/pr223/source_registry.json",
+      "sha": "b898120a00d2f19672e388254b0031789d8b3435",
+      "mode": "100644",
+      "type": "blob",
+      "size": 6840
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/inputs/pr223/task_record.json",
+      "sha": "720ed681c3929427846edc051ae6e29e177add34",
+      "mode": "100644",
+      "type": "blob",
+      "size": 1931
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/inputs/pr223/verification_manifest.json",
+      "sha": "fe297044a16554ace4db0ee2fbe5fd902c6ca0c4",
+      "mode": "100644",
+      "type": "blob",
+      "size": 5385
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/inputs/pr223/verify_odd_differential_lemma.py",
+      "sha": "670e49bde7ed80336d74318af1f3c42543100094",
+      "mode": "100644",
+      "type": "blob",
+      "size": 6101
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/inputs/pr223/verify_packet.py",
+      "sha": "d1d8b08f4dd4b12ca4d6277060cc7dd337d4ce12",
+      "mode": "100644",
+      "type": "blob",
+      "size": 4045
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/matching/complete_insertions_and_common_center.md",
+      "sha": "244fafab4061373937808e6bcf4ef12e75f78b45",
+      "mode": "100644",
+      "type": "blob",
+      "size": 16903
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/matching/complete_insertions_checks.json",
+      "sha": "e25c2e185932a4bfa31cf962c49cb623db9063ab",
+      "mode": "100644",
+      "type": "blob",
+      "size": 4218
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/matching/component_cross_review.md",
+      "sha": "db9b757644850ee4307a2f43853fe94bf33b2c24",
+      "mode": "100644",
+      "type": "blob",
+      "size": 11279
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/matching/component_review_checks.json",
+      "sha": "cb01beeae5203007b0f3d931ae1c8b08f4c0f711",
+      "mode": "100644",
+      "type": "blob",
+      "size": 2974
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/matching/verify_complete_insertions.py",
+      "sha": "01118fcac907024adf3a050f636afdd83c0558ae",
+      "mode": "100644",
+      "type": "blob",
+      "size": 9034
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/matching/verify_component_review.py",
+      "sha": "bc2b4652177a35c315f83852bb4255d7c64af299",
+      "mode": "100644",
+      "type": "blob",
+      "size": 7453
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/retained/connected_center_block_checks.json",
+      "sha": "9b042585b92c5505e8af03794d0eda64e76a5f6c",
+      "mode": "100644",
+      "type": "blob",
+      "size": 2756
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/retained/connected_center_block_comparison.md",
+      "sha": "ba18bac9156af779c17ef06463ed925a53ec6f2f",
+      "mode": "100644",
+      "type": "blob",
+      "size": 21734
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/retained/inputs/pr207/reviews/canonical_adjoint_lift.md",
+      "sha": "4361173db3e611aadd77afdab97fcb61129f9949",
+      "mode": "100644",
+      "type": "blob",
+      "size": 19178
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/retained/inputs/pr207/separated_center_sources.md",
+      "sha": "436be9dc83c9b8aedd0cf4eb42f7ae830546904e",
+      "mode": "100644",
+      "type": "blob",
+      "size": 11764
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/retained/verify_connected_center_blocks.py",
+      "sha": "2283a0396c2db4bfc084f3e85e6db2b0cdc9d0d1",
+      "mode": "100644",
+      "type": "blob",
+      "size": 14901
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/reviews/component_review_reproduced.json",
+      "sha": "cb01beeae5203007b0f3d931ae1c8b08f4c0f711",
+      "mode": "100644",
+      "type": "blob",
+      "size": 2974
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/reviews/connected_source_bytes_verified.json",
+      "sha": "269d81267bec1a4f48b1bfffdd9d0a1edc49d84f",
+      "mode": "100644",
+      "type": "blob",
+      "size": 1080
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/reviews/distinct_acceptance_review.json",
+      "sha": "34da2fb506447a8032ad5efe7af333ca8410559e",
+      "mode": "100644",
+      "type": "blob",
+      "size": 4792
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/reviews/distinct_acceptance_review.md",
+      "sha": "09f693aa03117cc19ef8a91587949d5ff660af19",
+      "mode": "100644",
+      "type": "blob",
+      "size": 16152
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/reviews/final_replay_receipt.json",
+      "sha": "15f00f2afe677969027b6168f6ed846f087a3168",
+      "mode": "100644",
+      "type": "blob",
+      "size": 2190
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/reviews/final_source_registry_verified.json",
+      "sha": "9b2223e1f8d65c56f0a4ac2fa09faec71a948c12",
+      "mode": "100644",
+      "type": "blob",
+      "size": 39953
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/reviews/input_and_rate_audit.md",
+      "sha": "ab362a5ed5323ba0ca7eac50477d8e70b001f25a",
+      "mode": "100644",
+      "type": "blob",
+      "size": 9236
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/reviews/input_source_bytes_verified.json",
+      "sha": "36dd4304a572ab505898a82a1c046042d81fd0e1",
+      "mode": "100644",
+      "type": "blob",
+      "size": 18438
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/reviews/input_source_metadata.json",
+      "sha": "f0e1aaab0242c67c5fdcb8cf7bd713824684a49e",
+      "mode": "100644",
+      "type": "blob",
+      "size": 15709
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/source_registry.json",
+      "sha": "5c08a60be6a05510d4a960ec01d32a615984f3a2",
+      "mode": "100644",
+      "type": "blob",
+      "size": 33378
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/task_record.json",
+      "sha": "7321af1357342bef6651af4fc86ec48fd5131ca6",
+      "mode": "100644",
+      "type": "blob",
+      "size": 3713
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/verification_manifest.json",
+      "sha": "c3402934148c205cfd9b06777d154b025575e283",
+      "mode": "100644",
+      "type": "blob",
+      "size": 8728
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/verification_receipt.json",
+      "sha": "d9618c84d782ecf87526739711d4297cbf27c9ac",
+      "mode": "100644",
+      "type": "blob",
+      "size": 3503
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_retained_center_20261129/verify_packet.py",
+      "sha": "3c2346453278f639709bca458750ace1b27beea3",
+      "mode": "100644",
+      "type": "blob",
+      "size": 6417
+    },
+    {
+      "path": "coordination/assessment.json",
+      "sha": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "mode": "100644",
+      "type": "blob",
+      "size": 19935
+    },
+    {
+      "path": "n1/milestones/B08_refinement_1_5.md",
+      "sha": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+      "mode": "100644",
+      "type": "blob",
+      "size": 15408
+    },
+    {
+      "path": "n1/milestones/assessment.json",
+      "sha": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "mode": "100644",
+      "type": "blob",
+      "size": 19935
+    },
+    {
+      "path": "n1/milestones/ledger.json",
+      "sha": "907edb7ca9bf348b5ca547bb87503470527a657d",
+      "mode": "100644",
+      "type": "blob",
+      "size": 1780354
+    },
+    {
+      "path": "n1/milestones/obstructions.md",
+      "sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "mode": "100644",
+      "type": "blob",
+      "size": 43674
+    },
+    {
+      "path": "n1/milestones/workflow.md",
+      "sha": "7586399206bc99972c833f4201fedf31ccc46831",
+      "mode": "100644",
+      "type": "blob",
+      "size": 16962
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_joint_haar_block_20261129/comparison/physical_orbit_covariance_and_residual.md",
+      "sha": "f331e16320ec2ad11cfdeb0b0984b8ab3170aa95",
+      "mode": "100644",
+      "type": "blob",
+      "size": 19536
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_ordered_current_20261129/physical/inputs/current_and_ward.md",
+      "sha": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "mode": "100644",
+      "type": "blob",
+      "size": 17273
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_ordered_current_20261129/physical/inputs/original_condition.md",
+      "sha": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "mode": "100644",
+      "type": "blob",
+      "size": 15030
+    }
+  ],
+  "observed_new_scope_absent": true,
+  "no_remote_mutations": true
+}

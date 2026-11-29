@@ -1,0 +1,62 @@
+{
+  "analytic_remote_relative_rate": "proved in the analytic note using pinned forest/current inputs",
+  "check_groups": 2,
+  "finite_fixture_is_original_Wilson_lattice": false,
+  "groups": {
+    "actual_partition_and_remote_conditional_derivative": {
+      "log_partition_first": "-19745/11581",
+      "log_partition_second": "560613439/4828304196",
+      "partition_at_zero": "23162/105",
+      "partition_nonconstant": true,
+      "positive_conditional_weights": true,
+      "quotient_series_includes_denominator_derivatives": true,
+      "remote_cases": [
+        {
+          "case": "one_face_character",
+          "conditional_mean": "11400/11581",
+          "first_quotient_derivative": "-4187638/134119561",
+          "invalid_frozen_partition_derivative": "-19798/11581",
+          "negative_force_covariance": "-4187638/134119561",
+          "nonzero_missing_partition_contact": "225093000/134119561",
+          "second_quotient_derivative": "-116555573771/1553238635941"
+        },
+        {
+          "case": "two_face_character",
+          "conditional_mean": "11244/11581",
+          "first_quotient_derivative": "-8217500/134119561",
+          "invalid_frozen_partition_derivative": "-19880/11581",
+          "negative_force_covariance": "-8217500/134119561",
+          "nonzero_missing_partition_contact": "222012780/134119561",
+          "second_quotient_derivative": "-228719728750/1553238635941"
+        }
+      ],
+      "states": 8
+    },
+    "complete_same_block_second_response": {
+      "complete_nonzero_local_contact": "16271996144869/18638863631292",
+      "conditional_mean_of_second_source_derivative": "-2705/11581",
+      "conditional_source_mean": "10820/11581",
+      "each_single_contact_omission_detected": {
+        "negative_source_force_square_covariance": true,
+        "source_force_curvature_covariance": true,
+        "twice_force_mean_source_force_covariance": true,
+        "twice_source_derivative_force_covariance": true
+      },
+      "first_source_mean_derivative": "167108442/134119561",
+      "four_contact_terms": {
+        "negative_source_force_square_covariance": "-18919509/134119561",
+        "source_force_curvature_covariance": "9909639/536478244",
+        "twice_force_mean_source_force_covariance": "909163480995/1553238635941",
+        "twice_source_derivative_force_covariance": "165076975/402358683"
+      },
+      "physical_remote_contact_coefficient_arithmetic": "37324800 = 2 * 3 * 6220800",
+      "second_source_mean_derivative": "-20625517094929/18638863631292"
+    }
+  },
+  "original_interacting_integrals_evaluated": 0,
+  "physical_determinant_margin_proved": false,
+  "physical_numerator_signs_proved": false,
+  "same_block_contact_assigned_remote_rate": false,
+  "schema": "adjoint-conditional-partition-response-v1",
+  "score_changes": 0
+}

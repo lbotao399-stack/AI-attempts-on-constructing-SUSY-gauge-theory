@@ -1,0 +1,128 @@
+{
+  "schema": "b08-actual-center-partition-haar-v1",
+  "input_commit": "9125bd8d4251e5a165d96a016ab3781f23ea25cd",
+  "scientific_check_groups": 3,
+  "all_passed": true,
+  "scope": "Exact compact-circle, four-center-state and complete four-generator Berezin diagnostic. No physical Wilson-current estimate or asymptotic conclusion.",
+  "groups": [
+    {
+      "name": "actual_normalized_partition_and_source_quotient",
+      "passed": true,
+      "partition": "3 + cos(theta)",
+      "four_state_weight": "(3+cos(theta))*(1+xi_1*cos(theta)/4+xi_2*sin(theta)/5+xi_1*xi_2*cos(2*theta)/6)",
+      "weight_bracket_lower_bound": "23/60",
+      "partition_lower_bound": "2",
+      "source_coefficient": "(2+sin(theta))*xi_1+cos(theta)*xi_1*xi_2",
+      "opposite_bare_source": "xi_2",
+      "opposite_conditional_mean": "sin(theta)/5",
+      "opposite_conditional_derivative": "cos(theta)/5",
+      "lift_permutations_checked": 4,
+      "quotient_source_tests": 3
+    },
+    {
+      "name": "complete_inverse_free_Berezin_density_and_both_source_orders",
+      "passed": true,
+      "action": "(m+1)*lambda_1*lambda_2+(m+2*cos(theta)+3*sin(theta))*lambda_3*lambda_4",
+      "oriented_top_monomial": "lambda_1*lambda_2*lambda_3*lambda_4",
+      "all_Grassmann_basis_monomials_checked": 16,
+      "gauge_dependent_coefficients_checked": true,
+      "kernel_checks": [
+        {
+          "source_order": [
+            1,
+            2
+          ],
+          "theta": "0",
+          "mass": "-2",
+          "vacuum_Pfaffian": "0",
+          "source_cofactor": "0",
+          "four_gluino_contact": "3"
+        },
+        {
+          "source_order": [
+            2,
+            1
+          ],
+          "theta": "0",
+          "mass": "-2",
+          "vacuum_Pfaffian": "0",
+          "source_cofactor": "0",
+          "four_gluino_contact": "-3"
+        }
+      ],
+      "inverse_Pfaffian_used": false
+    },
+    {
+      "name": "integrated_ordered_force_identity_with_all_three_contacts",
+      "passed": true,
+      "exact_Haar_rule": "constant Laurent coefficient for z=exp(i*theta)",
+      "numeric_quadrature_used": false,
+      "both_differentiated_slots_and_both_odd_orders": [
+        {
+          "differentiated_slot": 1,
+          "source_order": [
+            1,
+            2
+          ],
+          "mass": "1/7",
+          "full_gauge_plus_density_force": "-43/560",
+          "conditional_bare_Laplacian": "43/1120",
+          "opposite_conditional_derivative": "-129/1120",
+          "partition_derivative_term": "29/1120",
+          "four_gluino_density_contact": "-3/80",
+          "Haar_residual_if_partition_derivative_omitted": "-29/1120",
+          "Haar_residual_if_density_derivative_omitted": "-3/80",
+          "force_residual_if_opposite_mean_derivative_omitted": "-129/1120"
+        },
+        {
+          "differentiated_slot": 1,
+          "source_order": [
+            2,
+            1
+          ],
+          "mass": "1/7",
+          "full_gauge_plus_density_force": "43/560",
+          "conditional_bare_Laplacian": "-43/1120",
+          "opposite_conditional_derivative": "129/1120",
+          "partition_derivative_term": "-29/1120",
+          "four_gluino_density_contact": "3/80",
+          "Haar_residual_if_partition_derivative_omitted": "29/1120",
+          "Haar_residual_if_density_derivative_omitted": "3/80",
+          "force_residual_if_opposite_mean_derivative_omitted": "129/1120"
+        },
+        {
+          "differentiated_slot": 2,
+          "source_order": [
+            1,
+            2
+          ],
+          "mass": "1/7",
+          "full_gauge_plus_density_force": "-43/560",
+          "conditional_bare_Laplacian": "43/1120",
+          "opposite_conditional_derivative": "-129/1120",
+          "partition_derivative_term": "29/1120",
+          "four_gluino_density_contact": "-3/80",
+          "Haar_residual_if_partition_derivative_omitted": "-29/1120",
+          "Haar_residual_if_density_derivative_omitted": "-3/80",
+          "force_residual_if_opposite_mean_derivative_omitted": "-129/1120"
+        },
+        {
+          "differentiated_slot": 2,
+          "source_order": [
+            2,
+            1
+          ],
+          "mass": "1/7",
+          "full_gauge_plus_density_force": "43/560",
+          "conditional_bare_Laplacian": "-43/1120",
+          "opposite_conditional_derivative": "129/1120",
+          "partition_derivative_term": "-29/1120",
+          "four_gluino_density_contact": "3/80",
+          "Haar_residual_if_partition_derivative_omitted": "29/1120",
+          "Haar_residual_if_density_derivative_omitted": "3/80",
+          "force_residual_if_opposite_mean_derivative_omitted": "129/1120"
+        }
+      ]
+    }
+  ]
+}

@@ -5535,3 +5535,93 @@ ledger, weights, criteria and both assessments are unchanged.
 **Handoff.** Estimate the surviving complete signed adjoint block at
 the original cut, or certify actual retained same-mass numerator signs
 and determinant margins using the controlled `-5/2` error budget.
+
+## 2026-11-29 — Issue 149 / cliff40-15: actual center-partition adjoint Haar response
+
+Human operator: Li Botao. AI authors: ChatGPT, GPT-6 Astra Pro,
+`/root`, `/root/adjoint_haar_identity`, `/root/adjoint_signed_estimate`.
+Distinct nonauthor internal AI reviewer: `/root/adjoint_acceptance`.
+This is internal AI review, not human refereeing or formal verification.
+
+**Bounded task and stack.** Continue the direct Ward line from PR 226,
+`9125bd8d4251e5a165d96a016ab3781f23ea25cd`, tree
+`43ec5bd1d679688afd79918d69d7279d198468bb`.
+New branch: `work/149-adjoint-force-20261129`.
+Base branch: `work/149-retained-center-20261129`.
+New packet: `n1/research/cliff40_20261126/15/b08_adjoint_force_20261129/`.
+Every scientific input is inherited from that immutable tree.
+The separate BV PR 225 and its parent PR 222, sibling PR 223,
+main and all existing research packets are preserved.
+
+**Proved identity.** Disintegration over all fundamental center
+lifts uses the actual normalized partition, including all vertex
+signs and flat lifts. Its logarithmic derivative is minus the
+conditional complete gauge force. Both ordered source quotient
+rules and the full inverse-free Berezin density derivative enter
+the full-domain adjoint Haar identity. The derivative uses the
+original generator parameter. It remains valid at fermion-kernel
+strata; no source order, forward/backward Wilson hopping term,
+temporal seam or four-gluino contact is omitted.
+
+The original source Casimir and magnetic/full-current completion
+give exactly minus fifteen halves times the complete replaced
+linked pairing, plus the two ordered remote conditional-force
+covariances. Both arcs, incoming/outgoing orientations, full
+probe and electric-magnetic interference remain in the pairing
+at the actual original denominator `N^3 Z_N c_2(N/3)`.
+
+**Proved remote correction.** The complete coefficient inventory
+gives `16*180*144=414720`, then
+`3*(6+4)/2*414720=6220800`. The six-face gauge force costs
+`3 beta`; the single force-face root costs two. The full
+correction coefficient is therefore `37324800 beta N^6`.
+The inherited both-arc surface threshold is `4(t-6)`, with
+the nonexact-component `N^2` exception retained. At
+`beta_N=4 log N`, its uniform upper relative rate is
+`inf_(0<gamma<1)(4-16 gamma/3)=-4/3`.
+The entire signed correction is identified before its absolute
+cofactor estimate. No positive adjoint/cofactor functional is assumed.
+There is no claimed numerical onset at `N=36`.
+
+**Remaining physical estimate.** The complete replaced linked
+pairing is not proved small. Replacing the conditional source
+Laplacian by the Laplacian of the conditional mean creates the
+full same-block second response, with all four force/source
+contacts. These need not span the thermal cut. The ordinary
+Laplacian also responds on links outside the bare source support.
+A further weighted adjoint integration by parts returns the
+actual partition force and complete fermion-density force.
+It supplies no strict contraction or sign.
+
+The same-mass numerator and determinant retain their two independent
+physical histories and separate `-5/2` sparse-area estimate,
+including the restricted Ward mismatch. No sharp area indicator
+is differentiated. The one-current correction cannot replace that
+estimate: two current floors would give `8-16/3=8/3`.
+Actual numerator signs, determinant margin on the possible-zero
+set, and the original `N |P|/|hat delta| -> 0` criterion
+remain unproved.
+
+**Verification and acceptance.** The two author components contain
+three and two exact groups. The distinct reviewer independently
+replayed those receipts and authored two further exact groups:
+`3+2+2=7` total new mathematical groups. The diagnostics
+test the actual finite quotient, compact Haar integration, both
+differentiated slots, odd source orders, all four-generator
+Berezin basis insertions and nonzero density contacts at singular
+kernels. They do not evaluate the physical Wilson integral or
+prove a physical asymptotic statement. The source registry binds
+69 exact inherited/protected files. Hosted commit/checkout
+provenance is recorded in the pull request after execution.
+
+No original B08.3 leaf is completed. The independently reviewed
+score remains `1011/25=40.44`, increment zero. The requested
+target is `40.45`, but no additional credit is claimed.
+The ledger, criteria, weights and both assessments are unchanged.
+The interacting `N=36` integral was not executed.
+
+**Handoff.** Estimate the surviving whole signed linked pairing,
+including its local partition/density responses, against the same
+full current; alternatively establish actual retained same-mass
+signs and the determinant margin using the separate controlled
+two-history error budget.

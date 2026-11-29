@@ -1,0 +1,259 @@
+{
+  "accepted_scientific_results": [
+    "Exact normalized finite-center-cover disintegration, smooth adjoint descent and complete partition/source quotient response.",
+    "Full-domain adjoint Haar identity with both differentiated source slots, ordered Majorana factors, complete inverse-free Berezin density contacts and original Casimir/magnetic-current completion.",
+    "A bound for the entire signed remote cross-derivative correction at the actual N^3 Z_N c_2(t) scale, with coefficient 37324800 beta N^3/c_2(t) times the declared rooted partial-tilt factor and logarithmic upper relative rate -4/3.",
+    "Exact complete second-response identity and weighted adjoint integration-by-parts reduction; these retain the unresolved same-block contacts and do not bound the surviving whole linked pairing."
+  ],
+  "actual_ai_system": "GPT-6 Astra Pro",
+  "actual_conditional_partition_derivative_retained": true,
+  "additional_gap_uniqueness_slope_exact_root_or_B08_4_5_requirements_imposed": false,
+  "assessments_changed": false,
+  "author_exact_check_groups": 5,
+  "controlled_original_mass_residual_proved": false,
+  "criteria_changed": false,
+  "current_main_commit": "fbff43738c1be9307ca4ab90b6ad1d73aeedc163",
+  "decision": "Accept the scoped analytic continuation and controlled remote correction; no new scored leaf. The complete signed linked mean and original same-mass criterion remain open.",
+  "equal_original_and_replaced_casimir_coefficients_create_contraction": false,
+  "external_human_refereeing": false,
+  "finite_fixtures_are_original_interacting_wilson_integrals": false,
+  "finite_fixtures_establish_physical_asymptotics": false,
+  "formal_proof_kernel_verification": false,
+  "full_wilson_bilinear_and_four_gluino_contacts_retained": true,
+  "hosted_workflow_result_observed_by_this_review": false,
+  "human_operator": "Li Botao",
+  "immutable_inputs_all_match": true,
+  "immutable_inputs_rechecked_at_binding": 69,
+  "independent_author_replays": [
+    {
+      "argument": "--check",
+      "exact_check_groups": 3,
+      "passed": true,
+      "receipt": "haar/actual_center_partition_haar_checks.json",
+      "repository_writes": 0,
+      "script": "haar/verify_actual_center_partition_haar.py"
+    },
+    {
+      "argument": "--check",
+      "exact_check_groups": 2,
+      "passed": true,
+      "receipt": "estimate/center_partition_response_checks.json",
+      "repository_writes": 0,
+      "script": "estimate/verify_center_partition_response.py"
+    }
+  ],
+  "independent_reviewer_exact_check_groups": 2,
+  "independently_fetched_live_input_and_instruction_metadata": true,
+  "input_commit": "9125bd8d4251e5a165d96a016ab3781f23ea25cd",
+  "input_pr": 226,
+  "input_tree": "43ec5bd1d679688afd79918d69d7279d198468bb",
+  "interacting_N36_integral_executed": false,
+  "ledger_changed": false,
+  "live_parallel_scientific_sources_imported": false,
+  "one_current_relative_rate": "-4/3",
+  "original_alternative_small_ratio_route_permitted": true,
+  "original_cut_arcs_orientations_source_orders_interference_retained": true,
+  "original_interacting_compact_integrals_executed": 0,
+  "protected_parallel_pr_metadata": [
+    {
+      "base": "673c63e3422c158c5b1def06541a77e08d8e5579",
+      "base_ref": "work/149-joint-haar-block-20261129",
+      "head": "c9db87beb60f435f279905616445aeb4fd897132",
+      "head_ref": "work/149-canonical-current-20261130",
+      "number": 223,
+      "source_files_imported": false,
+      "state": "open",
+      "title": "cliff40-15: complete electric column and sharper physical-current bounds"
+    },
+    {
+      "base": "cf04f3e55e27f4948e592b68417876e33a29ad59",
+      "base_ref": "work/149-oriented-mass-20261129",
+      "head": "e0af6b5b5d20183686d12ec51de5a99071bc8364",
+      "head_ref": "work/149-bv-ward-20261129",
+      "number": 222,
+      "source_files_imported": false,
+      "state": "open",
+      "title": "Wilson B08: matched finite BV\u2013Ward defect and complete source block"
+    },
+    {
+      "base": "e0af6b5b5d20183686d12ec51de5a99071bc8364",
+      "base_ref": "work/149-bv-ward-20261129",
+      "head": "478dbb65198ba7f5591d2a1bdc145ffc59a0edd2",
+      "head_ref": "work/149-bv-shared-block-20261129",
+      "number": 225,
+      "source_files_imported": false,
+      "state": "open",
+      "title": "B08: shared one-slice BV error on the fixed Wilson trajectory; score 40.44 unchanged"
+    }
+  ],
+  "protected_scoring_files": [
+    {
+      "bytes": 19935,
+      "git_blob_sha": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "path": "coordination/assessment.json",
+      "sha256": "f0f123fa53f33598a67d0107a0eca899552d0a9cd756d60f76f276d54f7ed56c"
+    },
+    {
+      "bytes": 15408,
+      "git_blob_sha": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+      "path": "n1/milestones/B08_refinement_1_5.md",
+      "sha256": "38143a323e75d2f868cf3577ba5c2b6122204baf823ff10b6aee791e19d967b0"
+    },
+    {
+      "bytes": 19935,
+      "git_blob_sha": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "path": "n1/milestones/assessment.json",
+      "sha256": "f0f123fa53f33598a67d0107a0eca899552d0a9cd756d60f76f276d54f7ed56c"
+    },
+    {
+      "bytes": 1780354,
+      "git_blob_sha": "907edb7ca9bf348b5ca547bb87503470527a657d",
+      "path": "n1/milestones/ledger.json",
+      "sha256": "fd8d4af58a233870fd3957636a801ab80639591d13c56aea4213d31c8b14297e"
+    },
+    {
+      "bytes": 43674,
+      "git_blob_sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "path": "n1/milestones/obstructions.md",
+      "sha256": "a7642c0968860bdae97099cbf697e9c44e0ca7486a31ee5de0695bf3540dc710"
+    },
+    {
+      "bytes": 16962,
+      "git_blob_sha": "7586399206bc99972c833f4201fedf31ccc46831",
+      "path": "n1/milestones/workflow.md",
+      "sha256": "4e14a39dc2d8468787f6f9caf1c49f91aa4dd76d6ca9bce7cf741692b89d0bc1"
+    }
+  ],
+  "protected_scoring_files_unchanged": true,
+  "ready_for_packet_manifest": true,
+  "replayed_author_groups_counted_again_as_new_independent_groups": false,
+  "requested_target": "809/20",
+  "restricted_domain_ward_mismatch_retained": true,
+  "review_kind": "Distinct nonauthor internal AI review",
+  "reviewed_repository_files": [
+    {
+      "bytes": 1499,
+      "git_blob_sha": "959f3a0795d1209adacc9a9712b9e7ed087f9ecd",
+      "path": ".github/workflows/b08-adjoint-force-20261129.yml",
+      "sha256": "61af5793336ddd6a8a2d2c0a581e60befa6513f6c1b10f750ba794514188f66a"
+    }
+  ],
+  "reviewed_scientific_files": [
+    {
+      "bytes": 11283,
+      "git_blob_sha": "23976555581f7e07d944c2281b8685f6a16c52c8",
+      "path": "README.md",
+      "sha256": "02f13a4ab70d997d5172b22447ad9d1fdc42811638c2748059ffcc6f7c11c35a"
+    },
+    {
+      "bytes": 16885,
+      "git_blob_sha": "a56cfdb1f59b050e29219ae933599bd1ec205b45",
+      "path": "haar/actual_center_partition_haar_identity.md",
+      "sha256": "c7b5774192df973d63f72f8ba41742a1ab066df7bac8f68021b598e9df2d2834"
+    },
+    {
+      "bytes": 17625,
+      "git_blob_sha": "52de3b18e9872bce7e670e1e2a715ea6a1a776ec",
+      "path": "haar/verify_actual_center_partition_haar.py",
+      "sha256": "846a2f8f854276338cc4ecbcb5a7d7251cad726fde861ec3e7c47a2d38fc6135"
+    },
+    {
+      "bytes": 4699,
+      "git_blob_sha": "3bb671bcebd0785683047f2934325a02bf7c0099",
+      "path": "haar/actual_center_partition_haar_checks.json",
+      "sha256": "c910696fe6d62380c8d2196174275a1aeb94a0ddc8b09d5aad6717e72584bea7"
+    },
+    {
+      "bytes": 16940,
+      "git_blob_sha": "2d27a3ded4eafc13437578015d6e3f3531734866",
+      "path": "estimate/remote_center_derivatives_and_local_contact.md",
+      "sha256": "14bfe6119eaf555a798dcd2b9b94571476a9695a733f8c6659d9b73fe1120f68"
+    },
+    {
+      "bytes": 9340,
+      "git_blob_sha": "257c60ecc3ef082db1060c5e65da710ca4748b32",
+      "path": "estimate/verify_center_partition_response.py",
+      "sha256": "fba31a6c10a54978a53873e1039a35d45a5be94b87c7b6d743ec0607607b2067"
+    },
+    {
+      "bytes": 2812,
+      "git_blob_sha": "af03bb59afc3bcacceaafa1daddcba869e06db0c",
+      "path": "estimate/center_partition_response_checks.json",
+      "sha256": "acd1f9ecbe819d2faeb85ab74212dbfaf545d7a7e8899dad47eeffd9d8c479e1"
+    },
+    {
+      "bytes": 10262,
+      "git_blob_sha": "8e3c5cf7c3b34d807058b0f8f4eed7ce065b31c8",
+      "path": "reviews/independent_exact_checks.py",
+      "sha256": "da7ebf0f19a6b739dc3f914f90e49d12c880f6ddc08818c1ecdd6e4d2510531c"
+    },
+    {
+      "bytes": 1439,
+      "git_blob_sha": "ff3c9f1343c0d5336185078b13886a32b9a28141",
+      "path": "reviews/independent_exact_checks.json",
+      "sha256": "0f4fc428b5e78b36e5155463017338dd2f88820ac3c748f49609b57c1546e613"
+    },
+    {
+      "bytes": 36504,
+      "git_blob_sha": "94198168c1e04e23b012f877056a265d2b0b6847",
+      "path": "source_registry.json",
+      "sha256": "f05f23a2c9ed065cdbdf69a1b4073389c9d8dba0c9859a93439fa8f5bdcff844"
+    },
+    {
+      "bytes": 3274,
+      "git_blob_sha": "43b55ff6f5eaee0189efc34c04b18ede88dff1ac",
+      "path": "task_record.json",
+      "sha256": "5dbd7d3e708a321aa6ea1cba65e3a8b6f4fd5dde87e8dc7ddd998a7a0e7bf797"
+    },
+    {
+      "bytes": 6859,
+      "git_blob_sha": "d1681f68af7776624716d480bc33f35a71f1d61c",
+      "path": "verify_packet.py",
+      "sha256": "3b27eb74cc278f9961d5cf335c4bae9fda789f830f775e9792e6f79d79922957"
+    }
+  ],
+  "reviewer": "/root/adjoint_acceptance",
+  "reviewer_owned_directory": "n1/research/cliff40_20261126/15/b08_adjoint_force_20261129/reviews",
+  "same_mass_determinant_margin_proved": false,
+  "same_mass_sign_bracket_proved": false,
+  "schema": "b08-adjoint-force-distinct-acceptance-review-v1",
+  "scientific_author": false,
+  "score_after": "1011/25",
+  "score_before": "1011/25",
+  "score_increment": "0",
+  "scored_leaf": null,
+  "scored_leaf_decisions": [
+    {
+      "completed": false,
+      "leaf": "B08.3.3",
+      "reason": "Actual strict negative complete physical numerator with the required same-family margins is unproved.",
+      "weight": "1/25"
+    },
+    {
+      "completed": false,
+      "leaf": "B08.3.4",
+      "reason": "Actual strict positive complete physical numerator at the paired endpoint is unproved.",
+      "weight": "1/25"
+    },
+    {
+      "completed": false,
+      "leaf": "B08.3.5",
+      "reason": "No actual admissible same-mass tune with determinant margin or original scaled small-ratio family is established.",
+      "weight": "2/25"
+    }
+  ],
+  "separately_authored_reviewer_check": {
+    "exact_check_groups": 2,
+    "passed": true,
+    "receipt": "reviews/independent_exact_checks.json",
+    "script": "reviews/independent_exact_checks.py"
+  },
+  "sharp_retained_domain_haar_identity_used": false,
+  "signed_physical_functional_assumed_positive": false,
+  "target_gap": "1/100",
+  "total_new_exact_check_groups": 7,
+  "two_independent_history_sparse_area_relative_rate_inherited": "-5/2",
+  "weights_changed": false,
+  "whole_remaining_signed_linked_pairing_smallness_proved": false,
+  "workflow_review_scope": "Read-only contents permission, exact submitted-head checkout, pinned SymPy dependency, read-only packet replay and tracked-tree cleanliness. Hosted execution is to be reported separately after publication."
+}
