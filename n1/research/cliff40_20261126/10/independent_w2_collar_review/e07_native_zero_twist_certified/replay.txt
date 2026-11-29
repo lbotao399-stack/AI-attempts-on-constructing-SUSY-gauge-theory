@@ -1,0 +1,17 @@
+native charge+, Γ=unitarily equivalent Clifford, periodic spatial Bloch sector (0,0,0), N4dim=15552, nnz=217728
+H[0,0] exact Im center -7881507/35184372088832; certified radius < 1947/500000000000
+RHS0: GMRES-einsum 0; exact residual^2 numerator 179219850914950; denominator (1139973655678156800)^2; exact residual <1.18e-11; solve error <3.90e-9
+H[1,1] exact Im center -7881507/35184372088832; certified radius < 1947/500000000000
+RHS1: GMRES-einsum 0; exact residual^2 numerator 178047785888750; denominator (1139973655678156800)^2; exact residual <1.18e-11; solve error <3.90e-9
+H[2,2] exact Im center 7881507/35184372088832; certified radius < 1947/500000000000
+RHS2: GMRES-einsum 0; exact residual^2 numerator 179219850914950; denominator (1139973655678156800)^2; exact residual <1.18e-11; solve error <3.90e-9
+H[3,3] exact Im center 7881507/35184372088832; certified radius < 1947/500000000000
+RHS3: GMRES-einsum 0; exact residual^2 numerator 178047785888750; denominator (1139973655678156800)^2; exact residual <1.18e-11; solve error <3.90e-9
+Hcenter [[-2.01470381e-03-2.24005902e-07j  0.00000000e+00+0.00000000e+00j
+  -8.98040753e-10-6.05564310e-09j  0.00000000e+00+0.00000000e+00j]
+ [ 0.00000000e+00+0.00000000e+00j -2.01470381e-03-2.24005902e-07j
+   0.00000000e+00+0.00000000e+00j  8.98040753e-10-6.05564310e-09j]
+ [-8.98040753e-10+6.05564310e-09j  0.00000000e+00+0.00000000e+00j
+  -2.01470381e-03+2.24005902e-07j  0.00000000e+00+0.00000000e+00j]
+ [ 0.00000000e+00+0.00000000e+00j  8.98040753e-10+6.05564310e-09j
+   0.00000000e+00+0.00000000e+00j -2.01470381e-03+2.24005902e-07j]]

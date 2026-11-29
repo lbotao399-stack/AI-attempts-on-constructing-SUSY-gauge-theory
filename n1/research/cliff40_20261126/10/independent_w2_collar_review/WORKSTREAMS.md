@@ -1218,3 +1218,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 2026-11-29 09:30 +08: C15 [local plaquette probability](c15_local_plaquette_probability/README.md); explicit fixed-exterior local-mass receiver, finite rank-36 Gaussian ratio, exact cold conditional obstruction; no continuum or score.
 
 - 2026-11-29 09:40 +08: C16/G1 [shared-exterior connected normalization](c16_two_copy_annealed_connected/README.md); exact exterior covariance and zero-mass correction, rational negative witness, no physical denominator bound.
+
+- 2026-11-29 09:50 +08: E07 [native zero-twist charge-sector sign](e07_native_zero_twist_certified/README.md); four integer-verified AP solves and strict compressed diagonal signs, 1/432 sectors only.
