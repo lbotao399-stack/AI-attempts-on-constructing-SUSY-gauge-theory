@@ -1,0 +1,64 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/combined_physical",
+  "checks_are_finite_representation_audits": true,
+  "exact_check_groups": 4,
+  "full_interacting_N36_integral_executed": false,
+  "groups": [
+    {
+      "details": {
+        "adjoint_filter_factor": 3,
+        "arithmetic": "exact rational with the imaginary unit",
+        "character_convention": "highest weight n, dimension n+1, spin n/2",
+        "character_orthogonality_pairs": 16,
+        "fundamental_filter_factor": 2,
+        "unweighted_colored_average_is_zero": true
+      },
+      "name": "one_endpoint_exact_character_filters",
+      "passed": true
+    },
+    {
+      "details": {
+        "all_other_sites_use_the_trivial_character": true,
+        "endpoint_filter_factor": 4,
+        "outgoing_and_incoming_orders_checked": 2,
+        "physical_middle_replacement_deletes_the_charged_channel": true,
+        "retained_endpoint_representation_dimension": 4,
+        "right_endpoint_representation": "contragredient fundamental"
+      },
+      "name": "both_oriented_fundamental_endpoint_pairs",
+      "passed": true
+    },
+    {
+      "details": {
+        "fundamental_component_rank": 2,
+        "fundamental_tensor_adjoint_dimension": 6,
+        "premature_unrestricted_vector_deletion_is_rejected": true,
+        "prematurely_discarded_fixture_vector_squared_norm": "2/3",
+        "spin_three_halves_component_rank": 4,
+        "two_endpoint_spin_three_halves_filter_factor": 8
+      },
+      "name": "creator_adjoint_times_fundamental_retains_spin_three_halves",
+      "passed": true
+    },
+    {
+      "details": {
+        "intertwining_identity": "exact modulo the unit-quaternion relation",
+        "original_color_generators_are_antihermitian": true,
+        "physical_operator_identity_requires_the_manuscript_adjoint_proof": true,
+        "return_map_gram": "3 times the 2 by 2 identity",
+        "reverse_intertwiner_is_the_exact_adjoint": true,
+        "spin_three_halves_killed_only_by_the_return": true
+      },
+      "name": "exact_fundamental_return_after_complete_output_contraction",
+      "passed": true
+    }
+  ],
+  "input_commit": "81a376f2a912e78a72fd602c28aadc750c7754f8",
+  "input_pr": 216,
+  "input_tree": "93b621f0eaaa8e0d330b322ed5701828dfa9018e",
+  "new_scored_leaf": null,
+  "original_Wilson_Hilbert_space_truncated": false,
+  "physical_signed_smallness_bound_proved": false,
+  "python": "3.12.14",
+  "sympy": "1.14.0"
+}

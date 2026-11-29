@@ -1,0 +1,53 @@
+{
+  "actual_ai_system": "GPT-6 Astra Pro",
+  "additional_primary_groups_from_reviewer_replay": 0,
+  "complete_central_source_and_density_contacts_proved": true,
+  "development_corrections": [
+    "Use the true contragredient complex-conjugate fundamental representation at a vectorized right endpoint; a unitary adjoint is not itself a group representation. Author corrected the endpoint fixture and its recorded convention; corrected four-group verifier independently replayed.",
+    "An annihilator-only current made the creator contact overlap vacuous; an initial fixture also had zero electric/magnetic interference. Final fixture uses the corresponding complete electric-plus-magnetic current for each order, preserving the antihermitian-generator adjoint sign. Every source-order/cut pair separately asserts nonzero signed contact omission error and nonzero interference; corrected verifier independently replayed.",
+    "The correct central source itself must not be described as adding an extra remainder to its exact full-source factorization. Final physical equation(9a) and transfer compatibility text distinguish exact central normalization from replacing it by the unchanged boundary row, which requires the explicit density contact."
+  ],
+  "distinct_nonauthor_AI_review": "reviews/distinct_acceptance_review.md",
+  "formal_proof_kernel_verification": false,
+  "hosted_validation_record": "Exact submitted commit, runs and checkout provenance are recorded in the pull request after execution.",
+  "human_operator": "Li Botao",
+  "immutable_source_files": 26,
+  "interacting_compact_gauge_integral_executed": false,
+  "ledger_criteria_weights_assessments_changed": false,
+  "primary_exact_check_groups": 6,
+  "primary_executions": [
+    {
+      "exact_check_groups": 4,
+      "passed": true,
+      "receipt": "physical/complete_physical_charge_blocks_checks.json",
+      "receipt_count_key": "exact_check_groups",
+      "receipt_sha256": "a347543e60c3267b268337dbe2bc55aea95b27c22925d0dd973826f0495655cc",
+      "script": "physical/verify_complete_physical_charge_blocks.py"
+    },
+    {
+      "exact_check_groups": 2,
+      "passed": true,
+      "receipt": "transfer/combined_source_contacts_checks.json",
+      "receipt_count_key": "exact_check_groups",
+      "receipt_sha256": "b2cd9785e2d3be92b6b0f39197d514d6fbc651c4984e408120c93371e8b167ec",
+      "script": "transfer/verify_combined_source_contacts.py"
+    }
+  ],
+  "prior_matching_and_degree13_integration_repeated": false,
+  "protected_parallel_head": "3734fd7bf60dbc9dc1726117697a5f45b7d5882e",
+  "protected_parallel_pr": 215,
+  "python": "3.12.14",
+  "reproduction_command": "python3 -I -B n1/research/cliff40_20261126/15/b08_combined_current_20261129/verify_packet.py --replay",
+  "review_receipt_sha256": "931de44dd9052a633d5a9a1bba7f41d472429ddaee9e5c859db0a947e8bf50cb",
+  "reviewed_scientific_files": 7,
+  "same_current_signed_pairing_preserved": true,
+  "scalar_subtraction_recounted_as_new": false,
+  "scientific_input_commit": "81a376f2a912e78a72fd602c28aadc750c7754f8",
+  "scientific_input_tree": "93b621f0eaaa8e0d330b322ed5701828dfa9018e",
+  "score_increment": "0",
+  "scored_leaf": null,
+  "sympy": "1.14.0",
+  "whole_linked_physical_charge_blocks_proved": true,
+  "whole_linked_signed_smallness_estimate_proved": false,
+  "whole_physical_relative_bound_disproved": false
+}

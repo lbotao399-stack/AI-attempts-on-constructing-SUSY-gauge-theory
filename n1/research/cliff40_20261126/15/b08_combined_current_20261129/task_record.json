@@ -1,0 +1,43 @@
+{
+  "task": "cliff40-15",
+  "issue": 149,
+  "route": "wilson_majorana",
+  "milestone": "B08.3",
+  "human_operator": "Li Botao",
+  "actual_ai_system": "GPT-6 Astra Pro",
+  "date": "2026-11-29",
+  "timezone": "America/New_York",
+  "scientific_input_commit": "81a376f2a912e78a72fd602c28aadc750c7754f8",
+  "scientific_input_tree": "93b621f0eaaa8e0d330b322ed5701828dfa9018e",
+  "parent_pr": 216,
+  "parent_branch": "work/149-multibond-linked-20261129",
+  "intended_branch": "work/149-combined-linked-20261129",
+  "output_directory": "n1/research/cliff40_20261126/15/b08_combined_current_20261129",
+  "protected_parallel_pr": 215,
+  "protected_parallel_head": "3734fd7bf60dbc9dc1726117697a5f45b7d5882e",
+  "input_score": "1011/25",
+  "requested_target": "809/20",
+  "target_gap": "1/100",
+  "first_missing_estimate": "A signed combined-column comparison of the whole linked two-commutator mark after physical gauge integration against the actual complete separated current N^3 Z_N c_2(t), at beta_N=4 log N.",
+  "constraints": [
+    "Keep the original thermal cut, both unequal arcs, both bond orientations, complete density, all Majorana source orders and the half-average of conjugate placements.",
+    "Keep the full electric-plus-magnetic current and its interference, covariant endpoint sum and difference, and matched joint four-gluino source.",
+    "The requested physical block test must retain all charged intermediate excursions until an exact full-output identity eliminates a component.",
+    "Do not assume positivity of the signed functional, compare unmarked columns independently, reuse pure Gauss cancellation or use the scalar subtraction as a bound on the whole mark.",
+    "Do not turn a coupling-window average or local finite fixture into pointwise physical control.",
+    "Leave PR215, inherited scientific packets, the scoring ledger, weights and acceptance criteria unchanged."
+  ],
+  "authors": [
+    "/root/combined_physical",
+    "/root/combined_transfer"
+  ],
+  "integration_author": "/root",
+  "nonauthor_ai_reviewer": "/root/combined_acceptance",
+  "status": "Exact whole-mark physical charge blocks and complete normalized central-source/contact identities proved at their stated scope; no signed physical current-relative estimate.",
+  "score_increment": "0",
+  "scored_leaf": null,
+  "interacting_N36_integral_executed": false,
+  "prior_matching_and_degree13_integration_repeated": false,
+  "exact_check_groups": 6,
+  "remaining_estimate": "Bound the combined original-cut pairing of the complete normalized central source between the two fundamental-pair transfer defects, equivalently both ordered boundary sources with their full density contacts, together with the magnetic complement, relative to actual N^3 Z_N c_2(t) at beta_N=4 log N."
+}

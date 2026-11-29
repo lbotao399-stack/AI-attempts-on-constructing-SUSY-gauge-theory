@@ -1,0 +1,46 @@
+{
+  "discussion_append_sha256": "44573e5ab9a14e24e1573bc90560868cbedac711f9570513bdf6e4feaaa293b1",
+  "discussion_original_prefix_bytes": 409178,
+  "discussion_original_prefix_git_blob": "38b05dfafda6ee0288731a2b2cab9901e878584f",
+  "exact_check_groups": 6,
+  "input_commit": "81a376f2a912e78a72fd602c28aadc750c7754f8",
+  "input_tree": "93b621f0eaaa8e0d330b322ed5701828dfa9018e",
+  "outside_packet_sha256": {
+    ".github/workflows/b08-combined-current-20261129.yml": "c7049d32fed698d4521f0c1be8005812b64967cbe6a464ac1fb8513c534c53ef"
+  },
+  "packet_sha256": {
+    "README.md": "f05a8110c5dbd83f8c0f2b73e84c4d8f01e536e4a59f4d88c866a6e94e479692",
+    "physical/complete_physical_charge_blocks.md": "7b6a3a41cb42e6c3fcb42bc0b22570ba78a08896d184ef21043edf2cf17b5144",
+    "physical/complete_physical_charge_blocks_checks.json": "a347543e60c3267b268337dbe2bc55aea95b27c22925d0dd973826f0495655cc",
+    "physical/verify_complete_physical_charge_blocks.py": "e23ffbdc91e6612103242d2215f5485d66f81eb03b23910525c24b6d5395e0ee",
+    "reviews/distinct_acceptance_review.json": "931de44dd9052a633d5a9a1bba7f41d472429ddaee9e5c859db0a947e8bf50cb",
+    "reviews/distinct_acceptance_review.md": "f948230ae64778f0f2753c32eb58d1cb085729654ed8b8a746bdaec0d449808d",
+    "reviews/input_acceptance_receipt.json": "7d530bd823d218fbd39a5b62451e03f49117882e892ce0556e8f3a30136ea5bd",
+    "reviews/original_acceptance_scope.md": "357523488596739687d41ce39239c8c8cf4fe0ebdda90750b7317c555210c269",
+    "reviews/physical_component_review.json": "170128e52e381a536dc0e5d38302082ed38fa02b451d2309b5ce957b15d15f47",
+    "reviews/physical_component_review.md": "f5ca10baa48754e6fce9b1729578cd0171ad5c3015bea86b878bbf72fb4cd0c4",
+    "source_registry.json": "159c35aa990062df41a7a5e419d2e819e69b385c43b91e95822166e51c9459ac",
+    "task_record.json": "4fc3d30e52bb9eff395b9a09675e0b66a7f3f6303aa73bb7ee8ce6db6b675ad4",
+    "transfer/combined_source_contacts.md": "5f1ccee08a1e0986735dce5af9be80f7e9bf945e4737641651761e51a3c41c4c",
+    "transfer/combined_source_contacts_checks.json": "b2cd9785e2d3be92b6b0f39197d514d6fbc651c4984e408120c93371e8b167ec",
+    "transfer/verify_combined_source_contacts.py": "81ded0d2c31d1f5e10e2105cea523b9b4d55d7d6bc76e2c42d302750643e2cf5",
+    "verification_receipt.json": "f999a4e8d15c721df0144fad2bffca04211e0f4d9512bd5036c9e70e81c17d81",
+    "verify_packet.py": "6e342c96f71e578c2fe07c5b81a2767117fbd148f2eb104066dc748088467835"
+  },
+  "score_increment": "0",
+  "scored_leaf": null,
+  "scripts": [
+    {
+      "exact_check_groups": 4,
+      "receipt": "physical/complete_physical_charge_blocks_checks.json",
+      "receipt_count_key": "exact_check_groups",
+      "script": "physical/verify_complete_physical_charge_blocks.py"
+    },
+    {
+      "exact_check_groups": 2,
+      "receipt": "transfer/combined_source_contacts_checks.json",
+      "receipt_count_key": "exact_check_groups",
+      "script": "transfer/verify_combined_source_contacts.py"
+    }
+  ]
+}

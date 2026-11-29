@@ -5030,3 +5030,84 @@ integral, formal proof-kernel check, Issue closure or PR merge is claimed.
 
 Signed: ChatGPT, GPT-6 Astra Pro, /root, for the attributed authors and
 separate internal AI reviewer above.
+
+
+## 2026-11-29 — Whole linked mark: physical charge blocks and complete source contacts
+
+Human operator: Li Botao. Actual AI system: ChatGPT, GPT-6 Astra Pro.
+Task `cliff40-15`, Issue #149, original Wilson–Majorana B08.3.
+Input PR #216, commit `81a376f2a912e78a72fd602c28aadc750c7754f8`,
+tree `93b621f0eaaa8e0d330b322ed5701828dfa9018e`.
+Output branch `work/149-combined-linked-20261129`, explicitly stacked on
+`work/149-multibond-linked-20261129`.
+Protected mass lane PR #215 remains at
+`3734fd7bf60dbc9dc1726117697a5f45b7d5882e`; it is not imported or modified.
+
+The new [packet](n1/research/cliff40_20261126/15/b08_combined_current_20261129/README.md)
+tests the actual physical block and source placement of the entire
+two-transfer-commutator linked mark. Its inherited factorization, force
+matching, selected-bond integration and scalar subtraction are not counted again.
+
+The [physical calculation](n1/research/cliff40_20261126/15/b08_combined_current_20261129/physical/complete_physical_charge_blocks.md)
+uses the original gauge action `G(h)` and exact character filters
+`3 integral chi_2(h_x) G(h)` and
+`4 integral chi_1(h_x) chi_1(h_(x+e_i)) G(h)`, with the distinct incoming
+endpoints retained. The annihilator order passes through a fundamental
+endpoint pair and an adjoint return before the full gluino contraction.
+The creator can contain spin three halves before the final output;
+its removal is proved only inside that complete physical output, by
+the exact adjoint identity or the final singlet selection. All charge
+multiplicities and all original occupations remain. A physical restriction
+inserted between every charged factor would delete the actual channels.
+
+The [transfer calculation](n1/research/cliff40_20261126/15/b08_combined_current_20261129/transfer/combined_source_contacts.md)
+keeps the complete central source
+`(vF_m^can)^(-1/2) vF_m^can[lambda_b^j(x)] (vF_m^can)^(-1/2)`
+between the two link commutators in both orientations. This is an exact
+whole-spinor identity with no extra remainder. Within the complete
+physical block, the same fundamental-pair filter occurs on each side
+of this normalized source. Identifying it with the transported boundary
+row would lose the exact density contacts
+`(vF_m^can)^(-1/2)[c_b^j(x),vF_m^can](vF_m^can)^(-1/2)` and
+`(vF_m^can)^(-1/2)[vF_m^can,c_b^(j dagger)(x)](vF_m^can)^(-1/2)`.
+Both original coherent orders are assembled with their unchanged
+Majorana dictionary, not an unweighted annihilator-plus-creator replacement.
+
+The complete signed pairing keeps the magnetic complement and the same
+full electric-plus-magnetic opposite current, both original arcs,
+both orientations, the full density/source polynomial and the one-half
+average of conjugate placements. Its denominator remains exactly
+`N^3 Z_N c_2(t)` at `beta_N=4 log N`. The charged transfer differences
+and complete source contacts still lack the required signed relative
+comparison. No cancellation with the magnetic term is established.
+No positive signed law, pure Gauss cancellation, independent unmarked
+column bound or coupling-window average is used.
+
+Four exact SU(2) representation groups and two exact source/pairing
+groups pass: six primary groups total. The latter include 216 exact
+operator comparisons on all 64 occupations of the finite six-mode
+fixture and four nonvacuous ordered pairings at original arc pairs
+`(10,22)` and `(11,24)`. Each paired fixture retains nonzero electric/magnetic
+interference and detects omitted density contacts. The endpoint
+contragredient convention and initially vacuous creator overlap were
+corrected before the final independent replay; the correction record is
+preserved in the separate review. These finite checks are not a physical
+gauge integration or a cutoff-uniform estimate.
+
+The separately tasked nonauthor
+[internal AI acceptance review](n1/research/cliff40_20261126/15/b08_combined_current_20261129/reviews/distinct_acceptance_review.md)
+accepts the exact reductions at this scope and awards no additional
+credit. The unchanged score is `1011/25 = 40.44`; the requested
+`40.45 - 40.44 = 1/100` is not a new acceptance leaf. No numerator
+sign, admissible masses or controlled-residual construction is proved.
+The ledger, weights, criteria and both assessments remain unchanged.
+The full interacting `N=36` integral was not executed.
+
+The input sources, seven reviewed scientific files, exact receipts,
+read-only runner and submitted-head workflow are pinned in the packet.
+Hosted results and the output commit are recorded on the stacked PR;
+bookkeeping validation does not certify the scientific estimate.
+
+Signed: `/root/combined_physical` and `/root/combined_transfer` (science),
+`/root/combined_acceptance` (nonauthor internal AI review), and `/root`
+(integration), all ChatGPT, GPT-6 Astra Pro, for Li Botao.

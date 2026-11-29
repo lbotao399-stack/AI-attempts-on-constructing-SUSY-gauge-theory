@@ -1,0 +1,323 @@
+{
+  "schema_version": 1,
+  "date_utc": "2026-11-29",
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/combined_acceptance",
+  "reviewer_role": "Separately tasked nonauthor internal AI acceptance reviewer",
+  "review_kind": "final_scientific_conjunction_and_unchanged_original_scope",
+  "input_commit": "81a376f2a912e78a72fd602c28aadc750c7754f8",
+  "input_tree": "93b621f0eaaa8e0d330b322ed5701828dfa9018e",
+  "task": "cliff40-15",
+  "issue": 149,
+  "milestone": "B08.3",
+  "route": "wilson_majorana",
+  "decision": "Accept the exact physical charge-block and complete central-source/contact reductions at their displayed scope; no signed current-relative estimate or new scored leaf.",
+  "reviewed_scientific_files": [
+    {
+      "path": "README.md",
+      "bytes": 10881,
+      "sha256": "f05a8110c5dbd83f8c0f2b73e84c4d8f01e536e4a59f4d88c866a6e94e479692"
+    },
+    {
+      "path": "physical/complete_physical_charge_blocks.md",
+      "bytes": 18276,
+      "sha256": "7b6a3a41cb42e6c3fcb42bc0b22570ba78a08896d184ef21043edf2cf17b5144"
+    },
+    {
+      "path": "physical/verify_complete_physical_charge_blocks.py",
+      "bytes": 9896,
+      "sha256": "e23ffbdc91e6612103242d2215f5485d66f81eb03b23910525c24b6d5395e0ee"
+    },
+    {
+      "path": "physical/complete_physical_charge_blocks_checks.json",
+      "bytes": 2433,
+      "sha256": "a347543e60c3267b268337dbe2bc55aea95b27c22925d0dd973826f0495655cc"
+    },
+    {
+      "path": "transfer/combined_source_contacts.md",
+      "bytes": 14068,
+      "sha256": "5f1ccee08a1e0986735dce5af9be80f7e9bf945e4737641651761e51a3c41c4c"
+    },
+    {
+      "path": "transfer/verify_combined_source_contacts.py",
+      "bytes": 15614,
+      "sha256": "81ded0d2c31d1f5e10e2105cea523b9b4d55d7d6bc76e2c42d302750643e2cf5"
+    },
+    {
+      "path": "transfer/combined_source_contacts_checks.json",
+      "bytes": 1549,
+      "sha256": "b2cd9785e2d3be92b6b0f39197d514d6fbc651c4984e408120c93371e8b167ec"
+    }
+  ],
+  "scientific_freeze_excludes": [
+    "Operational task and source registries",
+    "Packet runner and workflow",
+    "Verification and preservation manifests",
+    "Publication or hosted-execution receipts",
+    "Review files themselves"
+  ],
+  "input_audit": {
+    "receipt": "input_acceptance_receipt.json",
+    "independently_remote_matched_source_records": 26,
+    "input_tree_nontruncated": true,
+    "input_tree_entries": 4199,
+    "input_tree_non_tree_entries": 3638,
+    "protected_acceptance_files_unchanged": 6,
+    "final_source_registry_equals_independently_audited_records": true
+  },
+  "final_live_head_check": {
+    "time_utc": "2026-11-29 12:03:44 UTC",
+    "parent_pr": 216,
+    "parent_head": "81a376f2a912e78a72fd602c28aadc750c7754f8",
+    "protected_pr": 215,
+    "protected_head": "3734fd7bf60dbc9dc1726117697a5f45b7d5882e",
+    "both_open_unmerged": true
+  },
+  "accepted_claims": [
+    "Exact fundamental-pair and adjoint gauge-character selections, with full multiplicities, in the actual physical-to-physical linked mark.",
+    "Creator-order equality by adjoint, retaining the final physical output; no unrestricted deletion of spin-three-halves intermediate vectors.",
+    "Exact full-density normalized central source between the two full interacting-transfer commutators, with both original orientations and the complete magnetic complement.",
+    "Correct density contacts for replacing that central source by either boundary-conjugated coherent row; both ordinary source-transfer commutators and original-cut signed pairing identities.",
+    "Compatibility of the central source with two fundamental-pair filters inside the complete physical block, retaining the source without extra remainder.",
+    "Preservation of both arcs, both coherent orders, half-average of conjugate thermal source placements, full Pfaffian/source coefficients, matched four-gluino contribution and all electric/magnetic interference at the actual N^3 Z_N c_2(t) denominator."
+  ],
+  "not_established": [
+    "Pointwise signed current-relative decay of the whole linked or native remainder at beta_N=4 log N.",
+    "Cancellation of all density contacts against the magnetic complement.",
+    "A sufficient physical-to-charged transfer comparison.",
+    "Either original full physical numerator endpoint sign.",
+    "Actual admissible masses or the required original N-scaled physical residual limit.",
+    "Any complete new B08.3 leaf."
+  ],
+  "finite_verification": {
+    "primary_exact_groups": 6,
+    "groups_by_component": {
+      "physical": 4,
+      "transfer": 2
+    },
+    "independent_replay_passed": true,
+    "replayed_receipts_byte_identical": true,
+    "single_expected_receipt_write_intercepted_for_each_script": true,
+    "scientific_files_unchanged_by_replay": true,
+    "independent_replay_additional_primary_groups": 0,
+    "commands": "Two independent python -I -B processes, each using runpy.run_path and an intercepted Path.write_text receipt; original scientific files checked by SHA256 before and after.",
+    "replays": [
+      {
+        "additional_primary_groups": 0,
+        "author_files_unchanged": true,
+        "byte_identical_replayed_receipt": true,
+        "component": "physical",
+        "expected_receipt_write_count": 1,
+        "receipt": {
+          "author": "ChatGPT, GPT-6 Astra Pro, /root/combined_physical",
+          "checks_are_finite_representation_audits": true,
+          "exact_check_groups": 4,
+          "full_interacting_N36_integral_executed": false,
+          "groups": [
+            {
+              "details": {
+                "adjoint_filter_factor": 3,
+                "arithmetic": "exact rational with the imaginary unit",
+                "character_convention": "highest weight n, dimension n+1, spin n/2",
+                "character_orthogonality_pairs": 16,
+                "fundamental_filter_factor": 2,
+                "unweighted_colored_average_is_zero": true
+              },
+              "name": "one_endpoint_exact_character_filters",
+              "passed": true
+            },
+            {
+              "details": {
+                "all_other_sites_use_the_trivial_character": true,
+                "endpoint_filter_factor": 4,
+                "outgoing_and_incoming_orders_checked": 2,
+                "physical_middle_replacement_deletes_the_charged_channel": true,
+                "retained_endpoint_representation_dimension": 4,
+                "right_endpoint_representation": "contragredient fundamental"
+              },
+              "name": "both_oriented_fundamental_endpoint_pairs",
+              "passed": true
+            },
+            {
+              "details": {
+                "fundamental_component_rank": 2,
+                "fundamental_tensor_adjoint_dimension": 6,
+                "premature_unrestricted_vector_deletion_is_rejected": true,
+                "prematurely_discarded_fixture_vector_squared_norm": "2/3",
+                "spin_three_halves_component_rank": 4,
+                "two_endpoint_spin_three_halves_filter_factor": 8
+              },
+              "name": "creator_adjoint_times_fundamental_retains_spin_three_halves",
+              "passed": true
+            },
+            {
+              "details": {
+                "intertwining_identity": "exact modulo the unit-quaternion relation",
+                "original_color_generators_are_antihermitian": true,
+                "physical_operator_identity_requires_the_manuscript_adjoint_proof": true,
+                "return_map_gram": "3 times the 2 by 2 identity",
+                "reverse_intertwiner_is_the_exact_adjoint": true,
+                "spin_three_halves_killed_only_by_the_return": true
+              },
+              "name": "exact_fundamental_return_after_complete_output_contraction",
+              "passed": true
+            }
+          ],
+          "input_commit": "81a376f2a912e78a72fd602c28aadc750c7754f8",
+          "input_pr": 216,
+          "input_tree": "93b621f0eaaa8e0d330b322ed5701828dfa9018e",
+          "new_scored_leaf": null,
+          "original_Wilson_Hilbert_space_truncated": false,
+          "physical_signed_smallness_bound_proved": false,
+          "python": "3.12.14",
+          "sympy": "1.14.0"
+        },
+        "replayed_exact_groups": 4,
+        "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/combined_acceptance",
+        "sha256": {
+          "physical/complete_physical_charge_blocks.md": "7b6a3a41cb42e6c3fcb42bc0b22570ba78a08896d184ef21043edf2cf17b5144",
+          "physical/complete_physical_charge_blocks_checks.json": "a347543e60c3267b268337dbe2bc55aea95b27c22925d0dd973826f0495655cc",
+          "physical/verify_complete_physical_charge_blocks.py": "e23ffbdc91e6612103242d2215f5485d66f81eb03b23910525c24b6d5395e0ee"
+        }
+      },
+      {
+        "additional_primary_groups": 0,
+        "author_files_unchanged": true,
+        "byte_identical_replayed_receipt": true,
+        "component": "transfer",
+        "expected_receipt_write_count": 1,
+        "receipt": {
+          "current_relative_estimate_proved": false,
+          "exact_check_groups": 2,
+          "groups": [
+            {
+              "details": {
+                "canonical_modes": 6,
+                "density_contacts_nonzero": {
+                  "annihilator": 24,
+                  "creator": 24
+                },
+                "dropping_density_contacts_rejected": true,
+                "exact_operator_comparisons": 216,
+                "fixture_is_not_the_original_Haar_integral": true,
+                "gauge_fixture_points": 3,
+                "moving_color_generator_through_link_rejected": true,
+                "occupations_retained": 64,
+                "positive_gaussian_density_by_explicit_congruence": true
+              },
+              "name": "complete_occupation_source_contacts",
+              "passed": true
+            },
+            {
+              "details": {
+                "both_bond_orientations_retained": true,
+                "dropping_density_contact_changes_signed_pairing": true,
+                "electric_magnetic_interference_nonzero": true,
+                "exact_pairing_comparisons": 4,
+                "integer_arc_pairs": [
+                  [
+                    10,
+                    22
+                  ],
+                  [
+                    11,
+                    24
+                  ]
+                ],
+                "no_physical_or_current_relative_bound_claimed": true,
+                "occupations_retained": 64,
+                "periods": [
+                  36,
+                  39
+                ],
+                "shifting_original_cut_rejected": true,
+                "thermal_source_placements": "both with one-half average"
+              },
+              "name": "original_cut_combined_pairing",
+              "passed": true
+            }
+          ],
+          "original_interacting_integral_executed": false,
+          "passed": true,
+          "python": "3.12.14",
+          "sympy": "1.14.0"
+        },
+        "replayed_exact_groups": 2,
+        "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/combined_acceptance",
+        "sha256": {
+          "transfer/combined_source_contacts.md": "5f1ccee08a1e0986735dce5af9be80f7e9bf945e4737641651761e51a3c41c4c",
+          "transfer/combined_source_contacts_checks.json": "b2cd9785e2d3be92b6b0f39197d514d6fbc651c4984e408120c93371e8b167ec",
+          "transfer/verify_combined_source_contacts.py": "81ded0d2c31d1f5e10e2105cea523b9b4d55d7d6bc76e2c42d302750643e2cf5"
+        }
+      }
+    ]
+  },
+  "review_corrections": [
+    {
+      "component": "physical",
+      "finding": "Use the true contragredient complex-conjugate fundamental representation at a vectorized right endpoint; a unitary adjoint is not itself a group representation.",
+      "resolution": "Author corrected the endpoint fixture and its recorded convention; corrected four-group verifier independently replayed."
+    },
+    {
+      "component": "transfer",
+      "finding": "An annihilator-only current made the creator contact overlap vacuous; an initial fixture also had zero electric/magnetic interference.",
+      "resolution": "Final fixture uses the corresponding complete electric-plus-magnetic current for each order, preserving the antihermitian-generator adjoint sign. Every source-order/cut pair separately asserts nonzero signed contact omission error and nonzero interference; corrected verifier independently replayed."
+    },
+    {
+      "component": "conjunction",
+      "finding": "The correct central source itself must not be described as adding an extra remainder to its exact full-source factorization.",
+      "resolution": "Final physical equation(9a) and transfer compatibility text distinguish exact central normalization from replacing it by the unchanged boundary row, which requires the explicit density contact."
+    }
+  ],
+  "original_acceptance": {
+    "map_version": "1.5.0",
+    "baseline_score": {
+      "numerator": 1011,
+      "denominator": 25
+    },
+    "requested_target": {
+      "numerator": 809,
+      "denominator": 20
+    },
+    "requested_gap": {
+      "numerator": 1,
+      "denominator": 100
+    },
+    "remaining_leaf_weights": [
+      {
+        "id": "B08.3.3",
+        "numerator": 1,
+        "denominator": 25
+      },
+      {
+        "id": "B08.3.4",
+        "numerator": 1,
+        "denominator": 25
+      },
+      {
+        "id": "B08.3.5",
+        "numerator": 2,
+        "denominator": 25
+      }
+    ],
+    "supplier_B08_3_6_already_credited": true,
+    "no_open_one_hundredth_leaf": true,
+    "controlled_residual_alternative_preserved": true,
+    "new_acceptance_requirements": [],
+    "ledger_changed": false,
+    "criteria_changed": false,
+    "assessment_files_changed": false
+  },
+  "new_scored_leaf": null,
+  "score_increment": {
+    "numerator": 0,
+    "denominator": 1
+  },
+  "reviewed_score": {
+    "numerator": 1011,
+    "denominator": 25
+  },
+  "full_interacting_N36_integral_executed": false,
+  "formal_proof_certification": false,
+  "external_human_refereeing": false
+}

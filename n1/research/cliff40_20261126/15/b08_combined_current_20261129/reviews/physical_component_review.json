@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "date_utc": "2026-11-29",
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/combined_acceptance",
+  "review_kind": "nonauthor_internal_AI_component_review",
+  "input_commit": "81a376f2a912e78a72fd602c28aadc750c7754f8",
+  "input_tree": "93b621f0eaaa8e0d330b322ed5701828dfa9018e",
+  "accepted_scope": [
+    "Exact full-multiplicity gauge-character filters in the physical-to-physical block of the actual linked two-commutator mark.",
+    "Both original orientations and ordered coherent constituents; creator identity follows by adjoint and retains the final physical output.",
+    "Explicit physical/fundamental-pair/adjoint transfer transition identities, with the complete density and original full-current pairing unchanged."
+  ],
+  "not_established": [
+    "Signed current-relative smallness after the physical gauge integrations.",
+    "Actual physical numerator sign, admissible tuned mass, original N-scaled residual limit or an existing scored leaf."
+  ],
+  "replay": {
+    "command": "python -I -B; runpy.run_path with the single Path.write_text receipt intercepted",
+    "primary_exact_check_groups": 4,
+    "independent_replay_passed": true,
+    "generated_receipt_byte_identical": true,
+    "receipt_writes_intercepted": 1,
+    "author_files_unchanged": true,
+    "extra_primary_groups_for_replay": 0,
+    "python": "3.12.14",
+    "sympy": "1.14.0",
+    "scope": "Finite exact SU(2) representation calculations; not original physical gauge integration or full interacting N=36 evaluation."
+  },
+  "review_correction": {
+    "description": "The endpoint tensor check originally used unitary inverse matrices as though they were represented matrices. The author replaced them by the genuine complex-conjugate contragredient endpoint representation and re-executed all four groups.",
+    "mathematical_manuscript_changed": false,
+    "final_corrected_verifier_reviewed_and_replayed": true
+  },
+  "frozen_scientific_files": [
+    {
+      "path": "physical/complete_physical_charge_blocks.md",
+      "sha256": "7b6a3a41cb42e6c3fcb42bc0b22570ba78a08896d184ef21043edf2cf17b5144"
+    },
+    {
+      "path": "physical/verify_complete_physical_charge_blocks.py",
+      "sha256": "e23ffbdc91e6612103242d2215f5485d66f81eb03b23910525c24b6d5395e0ee"
+    },
+    {
+      "path": "physical/complete_physical_charge_blocks_checks.json",
+      "sha256": "a347543e60c3267b268337dbe2bc55aea95b27c22925d0dd973826f0495655cc"
+    }
+  ],
+  "scientific_credit": {
+    "new_complete_leaf": null,
+    "increment": {
+      "numerator": 0,
+      "denominator": 1
+    },
+    "reviewed_score": {
+      "numerator": 1011,
+      "denominator": 25
+    }
+  },
+  "formal_proof_certification": false,
+  "external_human_refereeing": false
+}
