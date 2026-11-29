@@ -1,0 +1,5 @@
+3 exact total color generators annihilate 6-particle singlet
+below occupancy matrix sign 1 zero momentum b: 1/4
+at occupancy matrix sign 0 zero momentum b: 0
+above occupancy matrix sign -1 zero momentum b: -1/5
+all finite controls exact; no samples or background inverse

@@ -1220,3 +1220,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 2026-11-29 09:40 +08: C16/G1 [shared-exterior connected normalization](c16_two_copy_annealed_connected/README.md); exact exterior covariance and zero-mass correction, rational negative witness, no physical denominator bound.
 
 - 2026-11-29 09:50 +08: E07 [native zero-twist charge-sector sign](e07_native_zero_twist_certified/README.md); four integer-verified AP solves and strict compressed diagonal signs, 1/432 sectors only.
+
+- 2026-11-29 10:00 +08: B08 [hopping threshold and finite even link reflection](b08_finite_kappa_threshold_link_os/README.md); no positive one-step transfer across threshold, but even AP link cut can retain Gram positivity with unnormalized operators.
