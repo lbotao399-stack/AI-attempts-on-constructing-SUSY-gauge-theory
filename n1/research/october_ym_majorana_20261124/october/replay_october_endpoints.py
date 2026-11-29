@@ -321,6 +321,23 @@ JOINT55_DECLARATIONS = JOINT51_DECLARATIONS | {
                                 "recovered_transition_mass"),
     "OctoberJoint55Replay": (),
 }
+JOINT65_DECLARATIONS = JOINT55_DECLARATIONS | {
+    "OctoberTaggedKernel": (
+        "price_weight_joint", "recovered_penaltyWeight_cont", "penaltyZ_floor",
+        "recovered_penaltyZ_pos", "frame_with_mass", "recovered_frames_meas",
+        "recovered_connector_meas", "predictor_with_mass", "recovered_prediction_meas",
+        "recovered_likelihood_meas", "recovered_likelihood_pos", "recovered_noise_cont",
+        "recovered_noise_integrable", "tagged_observation_meas", "recovered_density_meas",
+    ),
+    "OctoberJoint65Replay": (),
+}
+JOINT67_DECLARATIONS = JOINT65_DECLARATIONS | {
+    "OctoberRepresentedSources": (
+        "represented_exponent_with_source", "recovered_exponentEnv", "represented_mark_with_tilt",
+        "recovered_envelope", "represented_tilt_error",
+    ),
+    "OctoberJoint67Replay": (),
+}
 PHASE_DECLARATIONS = {
     "OctoberPhaseTrains": ("character_train", "prepared_reading", "character_distance"),
     "OctoberPhaseMoments": ("all_phase_bounds", "phase_edge"),
@@ -350,6 +367,8 @@ JOINT_RECEIPTS = {
     "OctoberJoint50Replay": "october_joint50_replay.json",
     "OctoberJoint51Replay": "october_joint51_replay.json",
     "OctoberJoint55Replay": "october_joint55_replay.json",
+    "OctoberJoint65Replay": "october_joint65_replay.json",
+    "OctoberJoint67Replay": "october_joint67_replay.json",
     "OctoberJoint45Replay": "october_joint45_replay.json",
     "OctoberJoint44Replay": "october_joint44_replay.json",
 }
@@ -499,6 +518,10 @@ def main():
                        help="Include the reconstructed contraction on positive-time word vectors")
     suite.add_argument("--joint-41", action="store_true",
                        help="Include the explicit Haar-normalized bound on the original October gauge kernel")
+    suite.add_argument("--joint-67", action="store_true",
+                       help="Recover the block, push and represented-history public theorem bodies together")
+    suite.add_argument("--joint-65", action="store_true",
+                       help="Recover all 17 public theorems of the October RG.Block module together")
     suite.add_argument("--joint-55", action="store_true",
                        help="Recover the positive conditional October transition at each history level")
     suite.add_argument("--joint-51", action="store_true",
@@ -523,7 +546,7 @@ def main():
                        help="Check the normalized regular and forced activity readings")
     suite.add_argument("--replacement-controls", action="store_true",
                        help="Run the replacement replay on a two-root example and two negative controls")
-    parser.add_argument("--through", choices=tuple(DECLARATIONS | PUBLIC_WILSON_DECLARATIONS | FULL_DECLARATIONS | TRANSPORT_DECLARATIONS | JOINT_STATIONARY_DECLARATIONS | JOINT39_DECLARATIONS | INVERSE_SHOOTING_DECLARATIONS | COMPACT_RESET_DECLARATIONS | FINITE_HAAR_DECLARATIONS | STATIONARY_DECLARATIONS | PHASE_DECLARATIONS | PROBABILITY_DECLARATIONS | MIXTURE_DECLARATIONS | READING_DECLARATIONS | CONTROL_DECLARATIONS),
+    parser.add_argument("--through", choices=tuple(DECLARATIONS | PUBLIC_WILSON_DECLARATIONS | FULL_DECLARATIONS | TRANSPORT_DECLARATIONS | JOINT_STATIONARY_DECLARATIONS | JOINT67_DECLARATIONS | INVERSE_SHOOTING_DECLARATIONS | COMPACT_RESET_DECLARATIONS | FINITE_HAAR_DECLARATIONS | STATIONARY_DECLARATIONS | PHASE_DECLARATIONS | PROBABILITY_DECLARATIONS | MIXTURE_DECLARATIONS | READING_DECLARATIONS | CONTROL_DECLARATIONS),
                         help="Save a verified prefix through this module for a later --resume")
     parser.add_argument("--resume", action="store_true",
                         help="Continue an interrupted replay after verifying its completed prefix")
@@ -590,7 +613,11 @@ def replay(args, source, review, out):
         record["suite"] = "joint-39"
     if args.joint_40:
         record["suite"] = "joint-40"
-    if args.joint_55:
+    if args.joint_67:
+        record["suite"] = "joint-67"
+    elif args.joint_65:
+        record["suite"] = "joint-65"
+    elif args.joint_55:
         record["suite"] = "joint-55"
     elif args.joint_51:
         record["suite"] = "joint-51"
@@ -665,7 +692,11 @@ def replay(args, source, review, out):
         modules = JOINT39_DECLARATIONS
     if args.joint_40:
         modules = JOINT40_DECLARATIONS
-    if args.joint_55:
+    if args.joint_67:
+        modules = JOINT67_DECLARATIONS
+    elif args.joint_65:
+        modules = JOINT65_DECLARATIONS
+    elif args.joint_55:
         modules = JOINT55_DECLARATIONS
     elif args.joint_51:
         modules = JOINT51_DECLARATIONS

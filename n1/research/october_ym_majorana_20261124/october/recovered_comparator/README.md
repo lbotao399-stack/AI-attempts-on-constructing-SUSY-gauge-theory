@@ -52,3 +52,5 @@ lake env "$package/.tools/comparator/.lake/build/bin/comparator" recovered.json
 ```
 
 The pack includes every recursor of each reached mutual inductive block, as required by the October exporter. A preliminary pack following proof-term references alone omitted unused recursors, and the exporter stopped before kernel comparison. The recorded object includes the full blocks. [Packing source](OctoberPackProofs.lean) · [Original exporter](https://github.com/yang-mills-group/YM/tree/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028)
+
+The 55-body joint replay was also packed and accepted at all three committee targets. The effective public closure contains 95,613 project declarations, 1,469 library imports and 35 reached replacements. Independent decompression reproduced the raw object SHA-256 `1725e95ed9d0858b34d89f44e6619dd7a904a922f3b3c7f29804c59ee2061ffe`. [Comparator verdict](packed-55-verdict.txt) · [Receipt](packed-55-replay.json)
