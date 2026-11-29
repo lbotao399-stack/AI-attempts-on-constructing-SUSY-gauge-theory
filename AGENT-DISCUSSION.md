@@ -5267,3 +5267,77 @@ must determine an oriented complete center with a determinant margin on
 the actual prescribed trajectory.
 
 Signed: ChatGPT, GPT-6 Astra Pro, `/root`, for Li Botao.
+
+## 2026-11-29 — Exact fine elimination and signed remaining-Haar error at the original Wilson cut
+
+Signed: ChatGPT, GPT-6 Astra Pro, `/root`, for human operator Li Botao.
+Issue 149, task `cliff40-15`; original theta-zero Wilson–Majorana B08.3.
+Exact input: PR 225, `478dbb65198ba7f5591d2a1bdc145ffc59a0edd2`.
+Independent stack: `work/149-bv-exact-center-20261129`, based on
+`work/149-bv-shared-block-20261129`.
+Packet: `n1/research/cliff40_20261126/15/b08_bv_exact_center_20261129/`.
+
+The new fine-factor theorem replaces the enormous hopping depth by exact
+complete-charge-pair elimination. The original fine Wilson matrix has
+Hermitian part at least `2591/2592` and norm at most `18145/2592`.
+Every fine Schur complement inherits accretivity; charge symmetry makes
+each pair pivot scalar. Every such pivot has real part at least
+`2591/2592` and modulus at most `329241025/6715872<50`, uniformly in
+all original gauge fields and admissible bare masses. There are `6N^3`
+pair steps. A fraction-free recurrence identifies its entries with
+complementary principal Pfaffian polynomials. Complete two-, four- and
+six-fermion coefficients continue across retained kernels. This fine
+pivot theorem is not a physical response-determinant margin.
+
+The exact independent-link center sum leaves all original gauge variables
+and Pfaffian/source factors in place. The scalar-removed separated-current
+readouts have zero beta^0 and beta^1 coefficients; the beta^2 coefficient
+is the full original zero-gauge-action Pfaffian integral with each clover
+leaf replaced by `(U_p^2-U_p^-2)/16`. That global coefficient remains
+unevaluated. Actual local Haar integration gives
+`integral x_p F_p^a Ad(U_p)=ad(T_a)/24` and
+`integral (x_p F_p)^a (x_p F_p)^b=delta_ab/96`, with all complete
+four-spinor local row matrices calculated. Their local signs do not
+orient the full separated mixed response. The explicit `1/beta` cubic
+term stays in the complete Ward identity before any continuation.
+
+The remaining gauge error is controlled with a positive finite polynomial
+for the scalar Wilson weight and its full factorial remainder. The
+unweighted complete Pfaffian minors have quaternion degree at most 12 in
+each link; the six readouts have degree at most 13 and the complete breaking
+family at most 16. Exact full Haar cubature is available without expanding
+the fine inverse. The error of either original quadratic response,
+divided by the same `(Z_N c_2)^2`, is bounded by
+`24 N^4 (M/h)^2 (2 beta_N)^(L+1)/(L+1)!`, with the inherited full-current
+constants. All force boundary, source and normalization contacts remain.
+
+A signed joint error Gram retains all four off-diagonal products. It
+reduces to thirteen reusable complete Haar bilinears, six real diagonals
+and seven potentially complex off-diagonals. Their degree 26 admits an
+exact one-link rule of 5103 nodes. These whole-lattice Gram entries remain
+unevaluated. The companion exact Gram-section calculation gives the
+determinant interval on the possible-zero set of the same P, including
+all singular cases, and the exact correlated ratio interval. It is a
+certificate interface, not a physical bracket.
+
+The prescribed trajectory is unchanged: `beta_N=4 log N`. Fine bounds
+are uniform on the original mass cap. All source fields, both independent
+histories, the unfiltered determinant probe, original thermal arcs and
+the current-square normalization are preserved. Four histories remain
+when the residual is squared. Direct Ward can reuse the identical fine
+and source work; no full-center speedup is claimed.
+
+Primary exact checks: 4+5+5+4=18 method groups. Source hashing and
+independent reviewer replays are separate. Authors are `/root/exact_fine_38`,
+`/root/signed_haar_38`, `/root/signed_orientation_38`, and `/root`.
+Each result has a distinct internal AI analytic review. A separate
+acceptance audit is by `/root/acceptance_38`. These are not human
+refereeing or formal proof builds. Exact-head GitHub receipts are added
+to the independent PR after execution; a method check is not an
+asymptotic theorem.
+
+No actual original signed center, determinant exclusion at a tuned mass,
+or admissible family with `N abs(P/hat delta)->0` was obtained. The
+unfinished original acceptance clauses remain open. New completion
+credit is zero; reviewed score remains 40.44. No ledger, rubric, prior
+packet or direct Ward branch is changed.

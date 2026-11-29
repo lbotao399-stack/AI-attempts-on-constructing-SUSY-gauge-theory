@@ -1,0 +1,27 @@
+{
+  "input_commit": "478dbb65198ba7f5591d2a1bdc145ffc59a0edd2",
+  "input_tree": "e19673011b58c934154ebd713d8f0a713e9b9059",
+  "sources": [
+    {
+      "local_path": "inputs/current_and_ward.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_shared_block_20261129/inputs/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "bytes": 17273
+    },
+    {
+      "local_path": "inputs/complete_current_absolute_normalization.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_shared_block_20261129/inputs/complete_current_absolute_normalization.md",
+      "git_blob": "ee87acb2932d1e72a5e80942dcbd982323f8d115",
+      "sha256": "8c4fefa999d9fb278b36db74696a27d2d540670129da7ce58627e81e7436bf10",
+      "bytes": 9441
+    },
+    {
+      "local_path": "inputs/full_berezin_current_normalized_error.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_shared_block_20261129/source_error/full_berezin_current_normalized_error.md",
+      "git_blob": "c2ed28083087118883bf5d57e3027999382f8c72",
+      "sha256": "d6e8397fe753b99b107b96d5801380956854975edf5d4459b84dac4cf2cde0d5",
+      "bytes": 18074
+    }
+  ]
+}

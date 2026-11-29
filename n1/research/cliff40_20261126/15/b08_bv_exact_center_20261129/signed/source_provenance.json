@@ -1,0 +1,34 @@
+{
+  "base_commit": "478dbb65198ba7f5591d2a1bdc145ffc59a0edd2",
+  "base_tree": "e19673011b58c934154ebd713d8f0a713e9b9059",
+  "inputs": [
+    {
+      "filename": "shared_signed_current_error.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_shared_block_20261129/signed/shared_signed_current_error.md",
+      "git_blob": "6e238d85bd702f0555638bedcc2fd5fdfad800ec",
+      "sha256": "8ee2537083966fe846c238dcba2467ce82e14a901adf78d26c6d3787b9b1f864",
+      "size": 26993
+    },
+    {
+      "filename": "original_ward_common_zero_geometry.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/original_ward_common_zero_geometry.md",
+      "git_blob": "878b4443251dbf02417eccb338b9781de718b051",
+      "sha256": "acd66485703e2d4f2982a25d0f12f99d20a39f3c8066bb224a266f18043739ef",
+      "size": 13784
+    },
+    {
+      "filename": "original_electric_magnetic_derivative_gram.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md",
+      "git_blob": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df",
+      "size": 21857
+    },
+    {
+      "filename": "spatial_parity_nonelimination.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_oriented_mass_20261129/orientation/spatial_parity_nonelimination.md",
+      "git_blob": "3e6081b3bef8e3aa6270fc86fbbe56979f9e7a52",
+      "sha256": "e08c402a7f53276d780c72ac90ac82fcc927ab5bd22be13c339314b694b58487",
+      "size": 8973
+    }
+  ]
+}

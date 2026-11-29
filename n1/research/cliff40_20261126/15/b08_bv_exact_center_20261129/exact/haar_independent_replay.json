@@ -1,0 +1,91 @@
+{
+  "AI_system": "ChatGPT, GPT-6 Astra Pro",
+  "beta_squared_character_coefficient": "x_0*x_1",
+  "dual_cube_zero_boundaries": [
+    0,
+    63
+  ],
+  "explicit_inverse_beta_cubic_derivative_preserved": true,
+  "independent_assertions": 1111,
+  "independent_reviewer": "/root/exact_fine_38",
+  "local_signed_color_tensors": [
+    [
+      [
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "-1/24"
+      ],
+      [
+        "0",
+        "1/24",
+        "0"
+      ]
+    ],
+    [
+      [
+        "0",
+        "0",
+        "1/24"
+      ],
+      [
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "-1/24",
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "0",
+        "-1/24",
+        "0"
+      ],
+      [
+        "1/24",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0"
+      ]
+    ]
+  ],
+  "method": "Gamma Gaussian/radial moments and dual face-subset enumeration; no author-code import",
+  "original_clover_geometry": [
+    {
+      "N": 36,
+      "complete_local_links": 56,
+      "leaves": 24,
+      "outer_links": 48
+    },
+    {
+      "N": 39,
+      "complete_local_links": 56,
+      "leaves": 24,
+      "outer_links": 48
+    },
+    {
+      "N": 72,
+      "complete_local_links": 56,
+      "leaves": 24,
+      "outer_links": 48
+    }
+  ],
+  "physical_integrated_signed_center_evaluated": false,
+  "primary_scientific_groups_added_by_review": 0,
+  "reviewed_proof_sha256": "127de3ed185c6d98111dceade37189b7272f9c92cc1f7bdbe2e8819774ae382b",
+  "reviewed_verifier_sha256": "90b6ba1bfdd9f19ead6be04cd35ebde1be34d680b33cababd7e9e743f294de5c",
+  "status": "passed",
+  "trajectory_tuned_family_proved": false
+}

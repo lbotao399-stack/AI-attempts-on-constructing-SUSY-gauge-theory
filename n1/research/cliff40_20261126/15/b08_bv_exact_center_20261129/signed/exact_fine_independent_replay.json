@@ -1,0 +1,13 @@
+{
+  "dense_fine_updates_N36": "14624516214239040",
+  "different_noncommuting_wilson_fixture": true,
+  "fraction_free_polynomial_specialization": "-1",
+  "independent_exact_assertions": 115,
+  "physical_integrated_centers_evaluated": 0,
+  "plane_ordered_fine_updates_N36": "204984871836480",
+  "primary_scientific_group_credit": 0,
+  "retained_kernel_source_value": "-2",
+  "reviewed_proof_sha256": "5721ef97a343d784ca38d410c33c50365b79f77a53d178b1797317e47be27c95",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/signed_orientation_38",
+  "scope": "Independent finite replay plus analytic review; no physical endpoint or tuned-family result."
+}

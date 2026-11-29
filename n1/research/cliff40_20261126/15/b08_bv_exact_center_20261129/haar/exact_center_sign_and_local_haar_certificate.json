@@ -1,0 +1,172 @@
+{
+  "arithmetic": "exact integers, rationals, and symbolic matrices",
+  "exact_assertions": 6259,
+  "exact_scientific_groups": 5,
+  "groups": {
+    "center_sign_cube_and_independent_histories": {
+      "auxiliary_rational_tanh_arguments": [
+        "-1/3",
+        "2/5",
+        "3/7",
+        "1/4",
+        "2/9",
+        "1/6"
+      ],
+      "auxiliary_signed_pair_kernel": "-163/1260",
+      "complete_cube_edge_assignments": 4096,
+      "exact_assertions": 4292,
+      "history_reuse_difference": "-6851/190512",
+      "independent_history_product": "-188917/14288400",
+      "one_history_reuse_product": "81227/3572100",
+      "physical_original_lattice_center_evaluated": false,
+      "physical_trace_realizability_of_auxiliary_weights_asserted": false,
+      "source_subsets_checked": 64,
+      "source_weight_subset_coefficients_checked": 4096
+    },
+    "coefficient_and_full_response": {
+      "complete_B0_termwise_beta2_claim": false,
+      "exact_assertions": 15,
+      "mass_and_gauge_normalization_contacts_checked": true,
+      "original_scalar_removed_P_and_determinant_orders_zero": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "original_scalar_removed_readout_orders_zero": [
+        0,
+        1
+      ],
+      "remaining_beta2_Pfaffian_coefficient_evaluated": false
+    },
+    "full_spinor_local_Gram": {
+      "Pfaffian_weighted_separated_Gram_computed": false,
+      "bare_local_row_integrals": {
+        "dressed": {
+          "S0": "3/4 * I_4",
+          "T0": "3/8 * I_4",
+          "chi": "3/4 * I_4"
+        },
+        "original": {
+          "S0": "9/2 * I_4",
+          "T0": "9/4 * I_4",
+          "chi": "9/2 * I_4"
+        }
+      },
+      "exact_assertions": 624,
+      "full_input_color_spinor_positions": 12,
+      "full_output_spinor_positions": 4
+    },
+    "haar_color_and_moments": {
+      "dressed_leaf_adjoint_tensor": [
+        [
+          [
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "-1/24"
+          ],
+          [
+            "0",
+            "1/24",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "1/24"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "-1/24",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "-1/24",
+            "0"
+          ],
+          [
+            "1/24",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ],
+      "dressed_single_leaf_color_covariance": "delta_ab/96",
+      "exact_assertions": 200,
+      "original_single_leaf_color_covariance": "delta_ab/16",
+      "physical_separated_ward_scalar_evaluated": false,
+      "tensor_identity": "integral x_p F_p^a Ad(U_p) dU = ad(T_a)/24"
+    },
+    "original_clover_geometry": {
+      "complete_physical_N_integral_evaluated": false,
+      "exact_assertions": 1128,
+      "original_geometry_checks": [
+        {
+          "N": 36,
+          "clover_leaves": 24,
+          "distinct_faces_meeting_an_original_face_edge": 21,
+          "incident_links": 8,
+          "outer_links": 48,
+          "t": 12
+        },
+        {
+          "N": 39,
+          "clover_leaves": 24,
+          "distinct_faces_meeting_an_original_face_edge": 21,
+          "incident_links": 8,
+          "outer_links": 48,
+          "t": 13
+        },
+        {
+          "N": 72,
+          "clover_leaves": 24,
+          "distinct_faces_meeting_an_original_face_edge": 21,
+          "incident_links": 8,
+          "outer_links": 48,
+          "t": 24
+        }
+      ]
+    }
+  },
+  "input_commit": "478dbb65198ba7f5591d2a1bdc145ffc59a0edd2",
+  "schema": "b08-exact-center-sign-local-haar-v1",
+  "scope": {
+    "certified_physical_signed_center": false,
+    "full_N36_integral_evaluated": false,
+    "full_original_thermal_histories_integrated": false,
+    "new_completion_credit_claimed": "0",
+    "original_complete_current_source_preserved": true,
+    "physical_response_determinant_excluded": false,
+    "trajectory_mass_family_constructed": false
+  },
+  "source_pins": {
+    "current_and_ward.md": {
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    "original_condition.md": {
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+Author development record, 2026-11-29.
+
+The first author run stopped in full_spinor_gram/covariance with
+AssertionError: Gram integrand is not a homogeneous quadratic.
+SymPy represents an identically zero polynomial by a zero coefficient
+with the all-zero exponent tuple. The checker had tested the degree
+before discarding that zero coefficient. The corrected checker skips
+zero coefficients before requiring degree two.
+
+This was a checker treatment of the zero polynomial. No mathematical
+formula or expected integral was changed. The next author run and the
+read-only default replay passed five exact groups and 6259 internal
+local algebra assertions. Independent reviews are separate files.

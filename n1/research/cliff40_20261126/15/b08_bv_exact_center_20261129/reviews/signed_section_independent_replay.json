@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "independent_method": "Unit-circle parametrization and exact scalar support function",
+  "full_rank_section": [
+    "-14/5",
+    "0"
+  ],
+  "boundary_remaining_diagonal": "49/5",
+  "rank_one_section": "7/2",
+  "ratio_polynomial": "6*ratio**2 - 6*ratio - 4",
+  "ratio_endpoints": [
+    "1/2 - sqrt(33)/6",
+    "1/2 + sqrt(33)/6"
+  ],
+  "primary_scientific_groups_added": 0,
+  "physical_centers_evaluated": 0
+}

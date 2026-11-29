@@ -1,0 +1,151 @@
+{
+  "acceptance_credit": "0",
+  "author_file_sha256": {
+    "remaining_gauge_cubature.md": "d2b4c7879b9bd0832cf6ad4d165e51d57e5a597959319bb5709f4f678d65b494",
+    "remaining_gauge_cubature_certificate.json": "f38806c028cc893a613c4e7bba5215a5d21707582924009dd02b1b84a71c5d37",
+    "verify_remaining_gauge_cubature.py": "babebb5f8c35cbb452913bb2aea25c32082a0e321e0c1583f8f137af33f41ad9"
+  },
+  "author_five_group_replay": "passed with exact equality to frozen certificate",
+  "finite_real_weight_extension": "proved using full Berezin conjugation; no positive Pfaffian assumption",
+  "independent_full_spinor_conjugation_and_rank_assertions": 133,
+  "physical_centers_computed_by_review": 0,
+  "replay": {
+    "completion_increment": 0,
+    "original_mass_bracket_certified": false,
+    "original_physical_centers_evaluated": 0,
+    "provenance_separate_from_science": {
+      "bound_copies": 3,
+      "status": "passed"
+    },
+    "scientific_group_count": 5,
+    "scientific_groups": {
+      "complete_gauge_tail_and_force_contacts": {
+        "complete_first_and_second_contact_cases": 7,
+        "finite_exponential_force_shortcut_rejected": true,
+        "rational_tail_cases": 135,
+        "status": "passed"
+      },
+      "positive_one_link_haar_rule": {
+        "actual_positive_one_link_nodes": 363,
+        "degree_eleven_alias_detected": true,
+        "maximum_total_degree": 10,
+        "monomials_checked": 1001,
+        "nonzero_moments": 126,
+        "scope": "One-link cubature method check, not a physical finite lattice.",
+        "status": "passed"
+      },
+      "prescribed_trajectory_degree_enclosures": {
+        "exact_rational_log_enclosures": true,
+        "periods": [
+          {
+            "N": 36,
+            "before_ceiling_interval": [
+              "799937488500919291/1073741824",
+              "199984372125229823/268435456"
+            ],
+            "complete_contact_degree_per_link": 4469999062,
+            "current_normalized_error_strict_upper": "1",
+            "first_omitted_order": 744999842,
+            "gauge_polynomial_degree_L": 744999841,
+            "number_of_original_links": 6718464,
+            "p": 0,
+            "physical_quadrature_executed": false,
+            "positive_nodes_per_link": 22328641713420691296672055254
+          },
+          {
+            "N": 36,
+            "before_ceiling_interval": [
+              "399968744608373587/536870912",
+              "799937489216747175/1073741824"
+            ],
+            "complete_contact_degree_per_link": 4469999062,
+            "current_normalized_error_strict_upper": "1/1296",
+            "first_omitted_order": 744999842,
+            "gauge_polynomial_degree_L": 744999841,
+            "number_of_original_links": 6718464,
+            "p": 2,
+            "physical_quadrature_executed": false,
+            "positive_nodes_per_link": 22328641713420691296672055254
+          },
+          {
+            "N": 39,
+            "before_ceiling_interval": [
+              "539185407881788247/536870912",
+              "1078370815763576495/1073741824"
+            ],
+            "complete_contact_degree_per_link": 6025866520,
+            "current_normalized_error_strict_upper": "1/1521",
+            "first_omitted_order": 1004311085,
+            "gauge_polynomial_degree_L": 1004311084,
+            "number_of_original_links": 9253764,
+            "p": 2,
+            "physical_quadrature_executed": false,
+            "positive_nodes_per_link": 54701411266995172991343517271
+          },
+          {
+            "N": 72,
+            "before_ceiling_interval": [
+              "10775487920309675613/1073741824",
+              "5387743960154837807/536870912"
+            ],
+            "complete_contact_degree_per_link": 60212730928,
+            "current_normalized_error_strict_upper": "1/5184",
+            "first_omitted_order": 10035455153,
+            "gauge_polynomial_degree_L": 10035455152,
+            "number_of_original_links": 107495424,
+            "p": 2,
+            "physical_quadrature_executed": false,
+            "positive_nodes_per_link": 54576412367941273114595424291053
+          },
+          {
+            "N": 144,
+            "before_ceiling_interval": [
+              "145466029525787387/1048576",
+              "148957214234406284289/1073741824"
+            ],
+            "complete_contact_degree_per_link": 832363297624,
+            "current_normalized_error_strict_upper": "1/429981696",
+            "first_omitted_order": 138727216269,
+            "gauge_polynomial_degree_L": 138727216268,
+            "number_of_original_links": 1719926784,
+            "p": 4,
+            "physical_quadrature_executed": false,
+            "positive_nodes_per_link": 144171286872625637998313986695734375
+          }
+        ],
+        "scope": "Certified degree arithmetic only.",
+        "status": "passed"
+      },
+      "signed_two_history_error_gram": {
+        "auxiliary_gram": [
+          [
+            "1519/576",
+            "13/12"
+          ],
+          [
+            "13/12",
+            "2365/576"
+          ]
+        ],
+        "auxiliary_real_error": [
+          "-1/16",
+          "3/16"
+        ],
+        "degree_26_one_link_nodes": 5103,
+        "independent_gauge_histories": 2,
+        "positive_weight_cauchy_and_pointwise_bounds": "passed",
+        "reusable_complete_bilinears": 13,
+        "scope": "Auxiliary exact complex polynomial check; zero physical source Grams evaluated.",
+        "status": "passed"
+      },
+      "two_history_normalization_and_degree_arithmetic": {
+        "degree_rule_checks": 100,
+        "normalization_exponent_identity": true,
+        "source_degree_claim_scope": "Analytic per-link rank and source proof, not inferred from this finite test.",
+        "status": "passed",
+        "two_product_error_cases": 1296
+      }
+    }
+  },
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/signed_haar_38"
+}

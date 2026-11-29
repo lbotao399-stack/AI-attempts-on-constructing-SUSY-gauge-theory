@@ -1,0 +1,74 @@
+{
+  "actual_mass_brackets_proved": 0,
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/signed_orientation_38",
+  "base_commit": "478dbb65198ba7f5591d2a1bdc145ffc59a0edd2",
+  "completion_credit": 0,
+  "exact_method_groups": 4,
+  "groups": [
+    {
+      "internal_assertions": 3,
+      "name": "completed_square_and_exact_origin_exclusion",
+      "passed": true,
+      "result": {
+        "exact_symbolic_identities": 3
+      }
+    },
+    {
+      "internal_assertions": 113,
+      "name": "singular_and_boundary_sections",
+      "passed": true,
+      "result": {
+        "covered_cases": [
+          "rank_one",
+          "zero_first_diagonal",
+          "positive_rank_boundary",
+          "zero_matrix"
+        ]
+      }
+    },
+    {
+      "internal_assertions": 34,
+      "name": "signed_correlation_retained_in_zero_section",
+      "passed": true,
+      "result": {
+        "fixture_is_physical": false,
+        "opposite_correlation_zero_interval": [
+          "-4/5",
+          "4/25"
+        ],
+        "unrestricted_determinant_interval": [
+          "-9/5",
+          "1/5"
+        ],
+        "ward_zero_determinant_interval": [
+          "-44/25",
+          "-4/5"
+        ]
+      }
+    },
+    {
+      "internal_assertions": 48,
+      "name": "exact_correlated_small_ratio_interval",
+      "passed": true,
+      "result": {
+        "full_rank_endpoints": [
+          "(-3-2*sqrt(21))/15",
+          "(-3+2*sqrt(21))/15"
+        ],
+        "rank_one_endpoints": [
+          "-1",
+          "1/5"
+        ]
+      }
+    }
+  ],
+  "physical_integrated_centers_evaluated": 0,
+  "scientific_internal_assertions": 198,
+  "scope": "Exact enclosure algebra; fixtures do not evaluate the Wilson integral.",
+  "separate_provenance": {
+    "assertions": 14,
+    "files": 4,
+    "included_in_method_group_count": false
+  },
+  "trajectory_valid_tuned_families": 0
+}

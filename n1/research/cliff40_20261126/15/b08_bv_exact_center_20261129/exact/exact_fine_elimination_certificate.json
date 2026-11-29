@@ -1,0 +1,191 @@
+{
+  "admissible_tuned_family_constructed": false,
+  "checker": "verify_exact_fine_elimination.py",
+  "contacts": {
+    "all_four_source_spinor_outputs_and_both_readouts_retained": true,
+    "explicit_source_contact_omission_detected": true,
+    "fixture": "auxiliary eight-Grassmann-position algebra only",
+    "histories": [
+      {
+        "auxiliary_history": 0,
+        "fine_pfaffian": "129/8",
+        "four_and_six_source_coefficients": [
+          {
+            "coefficient": "2451/8",
+            "ordered_source_rows": 4
+          },
+          {
+            "coefficient": "-76",
+            "ordered_source_rows": 6
+          }
+        ],
+        "nonzero_complete_two_source_outputs": 40,
+        "nonzero_explicit_gauge_source_contacts": 42,
+        "retained_corank": 2,
+        "retained_pfaffian": "0",
+        "six_original_form_readouts": {
+          "c1": "-129",
+          "c2": "0",
+          "s1": "-645/4",
+          "s2": "387/4",
+          "tau1": "-129/2",
+          "tau2": "129/2"
+        },
+        "vacuum_pfaffian": "0"
+      },
+      {
+        "auxiliary_history": 1,
+        "fine_pfaffian": "201/8",
+        "four_and_six_source_coefficients": [
+          {
+            "coefficient": "4221/4",
+            "ordered_source_rows": 4
+          },
+          {
+            "coefficient": "-210",
+            "ordered_source_rows": 6
+          }
+        ],
+        "nonzero_complete_two_source_outputs": 41,
+        "nonzero_explicit_gauge_source_contacts": 42,
+        "retained_corank": 2,
+        "retained_pfaffian": "0",
+        "six_original_form_readouts": {
+          "c1": "-1809/8",
+          "c2": "603/8",
+          "s1": "-1809/4",
+          "s2": "603/4",
+          "tau1": "0",
+          "tau2": "603/2"
+        },
+        "vacuum_pfaffian": "0"
+      }
+    ],
+    "mass_and_gauge_jets_match_independent_grassmann_coefficients": true,
+    "original_physical_integrated_center": false,
+    "status": "passed",
+    "two_independent_history_product": {
+      "response_determinant": "-42029",
+      "same_history_wrong_determinant": "-385797/8",
+      "same_history_wrong_numerator": "92289",
+      "signed_numerator": "76189",
+      "weights": [
+        "1/3",
+        "2/3"
+      ]
+    }
+  },
+  "exact_scientific_groups": 4,
+  "internal_assertions": 24067,
+  "physical_determinant_margin_proved": false,
+  "physical_integrated_center_evaluated": false,
+  "polynomial": {
+    "all_fraction_free_entries_equal_complementary_pfaffians": true,
+    "auxiliary_connected_mass_response": {
+      "integrated_source": "713/4",
+      "integrated_vacuum": "445/4",
+      "normalized_complete_derivative": "-45596635057777/60885970888050",
+      "wrong_derivative_without_normalization_contact": "18465957371/13682240649"
+    },
+    "complete_source_mass_degree": 3,
+    "even_external_source_coefficient": "-129/4",
+    "external_source_coefficient_is_negative_ordered_integral": true,
+    "fixture": "auxiliary exact polynomial and source algebra only",
+    "fraction_free_stages": [
+      {
+        "eliminated_coordinates": 2,
+        "principal_pfaffian": "(link + 5*mass + 20)/5"
+      },
+      {
+        "eliminated_coordinates": 4,
+        "principal_pfaffian": "-(16*link**2 + 50*link - 200*mass**2 - 1600*mass - 3225)/200"
+      }
+    ],
+    "no_uncancelled_mass_or_link_denominators": true,
+    "ordered_source_integral": "129/4",
+    "original_physical_integrated_center": false,
+    "status": "passed"
+  },
+  "proof_sha256": "5721ef97a343d784ca38d410c33c50365b79f77a53d178b1797317e47be27c95",
+  "schur": {
+    "all_nonempty_proper_complete_pair_subsets": 62,
+    "all_pair_orders_covered_by_subset_schur_identity": 720,
+    "period_36_arithmetic_counts_only": {
+      "dense_upper_triangle_updates": 14624516214239040,
+      "fine_coordinates": 559872,
+      "maximum_fine_front": 46656,
+      "pair_steps": 279936,
+      "plane_order_upper_triangle_updates_bound": 204984871836480,
+      "spatial_plane_coordinates": 15552
+    },
+    "physical_center_cost_or_speedup_claimed": false,
+    "schur_accretivity_checked_by_exact_sylvester_criterion": true,
+    "status": "passed",
+    "uniform_pivot_modulus_upper": "329241025/6715872",
+    "uniform_pivot_real_lower": "2591/2592"
+  },
+  "scientific_scope": "exact fine elimination and finite method checks",
+  "source_sha256": "f0917146195947b640071ae8d29f5bdd56128e0d780a4cebeba90b591af3e5a0",
+  "status": "passed",
+  "wilson": {
+    "adjoint_colors": 3,
+    "all_three_spatial_adjoint_links_pairwise_noncommuting": true,
+    "fixture": "one spatial site, complete original Wilson fine formula",
+    "full_spinor_outputs": 4,
+    "original_temporal_sign_independent_fine_block": true,
+    "physical_period_36_gauge_integral": false,
+    "records": [
+      {
+        "all_six_pair_pivots": [
+          "7775/2592",
+          "7775/2592",
+          "7775/2592",
+          "7775/2592",
+          "713749485887/156688020000",
+          "509741585009609395658113/111835993719651973740000"
+        ],
+        "mass": "-1/2592",
+        "normalized_fine_pfaffian": "509741585009609395658113/303256405652583481344",
+        "pfaffian_derivatives": {
+          "mass": "55932836425387063487/19499511680335872",
+          "original_left_link": "-10197067800578833/22568879259648"
+        }
+      },
+      {
+        "all_six_pair_pivots": [
+          "3",
+          "3",
+          "3",
+          "3",
+          "41/9",
+          "1682/369"
+        ],
+        "mass": "0",
+        "normalized_fine_pfaffian": "1682",
+        "pfaffian_derivatives": {
+          "mass": "2870",
+          "original_left_link": "-452"
+        }
+      },
+      {
+        "all_six_pair_pivots": [
+          "7777/2592",
+          "7777/2592",
+          "7777/2592",
+          "7777/2592",
+          "714219778369/156768641568",
+          "510413148219116063781505/111967264435906160642592"
+        ],
+        "mass": "1/2592",
+        "normalized_fine_pfaffian": "510413148219116063781505/303256405652583481344",
+        "pfaffian_derivatives": {
+          "mass": "55994374237691222209/19499511680335872",
+          "original_left_link": "-10205200259466481/22568879259648"
+        }
+      }
+    ],
+    "spatial_coordinates": 12,
+    "status": "passed",
+    "wilson_matrix_nonnormal": true
+  }
+}

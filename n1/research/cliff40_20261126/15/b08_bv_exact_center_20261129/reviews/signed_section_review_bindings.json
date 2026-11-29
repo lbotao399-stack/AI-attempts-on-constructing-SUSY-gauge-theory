@@ -1,0 +1,32 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root",
+  "author": "/root/signed_orientation_38",
+  "input_commit": "478dbb65198ba7f5591d2a1bdc145ffc59a0edd2",
+  "bindings": [
+    {
+      "path": "signed/ward_zero_section_of_joint_error.md",
+      "sha256": "25380a58185c55ab768512cbe3988bcafbb9f44d312440e5a80eb75b4550ded0"
+    },
+    {
+      "path": "signed/verify_ward_zero_section.py",
+      "sha256": "d3db5fee695274902733fde7195d78726b3b76a3dce63153a8d70e8a1f8960c7"
+    },
+    {
+      "path": "signed/ward_zero_section_certificate.json",
+      "sha256": "17b4d1b6ba9a29f3df21be7438d6e95d4b745c1c10a5b6c7f0ed4bd7621c7ac4"
+    },
+    {
+      "path": "signed/source_provenance.json",
+      "sha256": "4d90367d44c40946d537d1c945bbe0ee9e58fe9e133ae1d6f6a5a0f91038de77"
+    },
+    {
+      "path": "reviews/verify_signed_section_independent.py",
+      "sha256": "4812bdc30c53a9a8087aab7ff5ab46fe5e9b131a3248cc48a70a516363ea1e6a"
+    },
+    {
+      "path": "reviews/signed_section_independent_replay.json",
+      "sha256": "5405960641a6d34892314186a72f4e93089ba67836abbe7342b49a977df180e8"
+    }
+  ],
+  "outcome": "accepted within conditional enclosure scope; zero physical centers"
+}

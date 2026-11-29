@@ -1,0 +1,330 @@
+{
+  "schema": "b08-exact-fine-center-independent-acceptance-v1",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/acceptance_38",
+  "human_operator": "Li Botao",
+  "review_type": "Distinct internal AI acceptance audit; not human refereeing or formal verification",
+  "author_of_scientific_modules": false,
+  "input_pull_request": 225,
+  "input_commit": "478dbb65198ba7f5591d2a1bdc145ffc59a0edd2",
+  "input_tree": "e19673011b58c934154ebd713d8f0a713e9b9059",
+  "scope_decision": "pass_bounded_mathematical_results_only",
+  "original_rubric_git_blob": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+  "original_mass_prescription_git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+  "original_criteria_unchanged": true,
+  "original_normalization": "(Z_N c_2)^2 for both hatted quadratic quantities",
+  "prescribed_coupling": "beta_N=4 log N; g_N^2=1/log N",
+  "independent_original_histories": 2,
+  "independent_histories_when_squared": 4,
+  "full_Pfaffian_and_source_contacts_retained": true,
+  "retained_kernel_polynomial_continuation": true,
+  "scientific_method_groups": 18,
+  "independent_primary_replays": [
+    {
+      "module": "exact",
+      "primary_scientific_groups": 4,
+      "acceptance_replay": "acceptance/exact_fine_acceptance_replay.json",
+      "author_certificate": "exact/exact_fine_elimination_certificate.json",
+      "byte_identical": true,
+      "sha256": "b545d6bb194892ced43f8a0e24f1daeb7b1cb912425455d6bbe5be6dec6e11b9"
+    },
+    {
+      "module": "haar",
+      "primary_scientific_groups": 5,
+      "acceptance_replay": "acceptance/haar_acceptance_replay.json",
+      "author_certificate": "haar/exact_center_sign_and_local_haar_certificate.json",
+      "byte_identical": true,
+      "sha256": "6cb074a74ad1a40aebb0f6b6d15552d586cc2af25270f9f92a91d8769b07eccd"
+    },
+    {
+      "module": "gauge_error",
+      "primary_scientific_groups": 5,
+      "acceptance_replay": "acceptance/gauge_acceptance_replay.json",
+      "author_certificate": "gauge_error/remaining_gauge_cubature_certificate.json",
+      "byte_identical": true,
+      "sha256": "f38806c028cc893a613c4e7bba5215a5d21707582924009dd02b1b84a71c5d37"
+    },
+    {
+      "module": "signed",
+      "primary_scientific_groups": 4,
+      "acceptance_replay": "acceptance/signed_acceptance_replay.json",
+      "author_certificate": "signed/ward_zero_section_certificate.json",
+      "byte_identical": true,
+      "sha256": "17b4d1b6ba9a29f3df21be7438d6e95d4b745c1c10a5b6c7f0ed4bd7621c7ac4"
+    }
+  ],
+  "review_replays_or_provenance_counted_as_new_scientific_groups": false,
+  "imported_copy_count": 15,
+  "unique_imported_Git_blobs": 12,
+  "bounded_results": [
+    "Uniform exact complete-charge-pair fine elimination and complete source jets",
+    "Fraction-free complementary-Pfaffian source continuation at retained kernels",
+    "Exact all-link-center averaging, low-order cancellations and evaluated local Haar tensors",
+    "All-link Haar cubature and complete normalized gauge remainder on the prescribed trajectory",
+    "Signed two-history auxiliary error Gram with thirteen reusable source bilinears",
+    "Exact determinant enclosure on the possible P-zero set and conditional ratio interval"
+  ],
+  "original_physical_signed_centers_evaluated": 0,
+  "physical_response_determinant_margin_at_tuned_mass": false,
+  "physical_signed_endpoint_bracket": false,
+  "admissible_tuned_family_constructed": false,
+  "original_N_scaled_residual_limit_proved": false,
+  "original_N36_physical_integral_evaluated": false,
+  "total_BV_speedup_over_direct_Ward_proved": false,
+  "global_finite_QME_closure_claimed": false,
+  "global_QME_or_unique_simple_root_added_to_acceptance": false,
+  "leaves": [
+    {
+      "leaf": "B08.3.1",
+      "weight": "1/100",
+      "decision": "previously complete; unchanged"
+    },
+    {
+      "leaf": "B08.3.2",
+      "weight": "1/100",
+      "decision": "previously complete; unchanged"
+    },
+    {
+      "leaf": "B08.3.3",
+      "weight": "4/100",
+      "decision": "open: no actual negative endpoint or complete alternate existence proof"
+    },
+    {
+      "leaf": "B08.3.4",
+      "weight": "4/100",
+      "decision": "open: no actual positive endpoint or complete alternate existence proof"
+    },
+    {
+      "leaf": "B08.3.5",
+      "weight": "8/100",
+      "decision": "open: no common admissible tuned family or sufficient controlled physical residual"
+    },
+    {
+      "leaf": "B08.3.6",
+      "weight": "2/100",
+      "decision": "previously complete; no duplicate award"
+    }
+  ],
+  "new_completion_credit": "0",
+  "reviewed_score": "1011/25",
+  "reviewed_score_decimal": "40.44",
+  "requested_target": "809/20",
+  "requested_target_decimal": "40.45",
+  "target_reached": false,
+  "ledger_modified": false,
+  "direct_Ward_lane_modified": false,
+  "publication_preservation_and_CI": "Pending separate audit of actual published commit; not preclaimed here",
+  "reviewed_files": [
+    {
+      "path": "README.md",
+      "sha256": "10d983a2604d7169dca7314f5f3a51afe5980d5ec69456d27a7c19ba75634713"
+    },
+    {
+      "path": "WORK_PACKET.md",
+      "sha256": "05467b0ba3589c23caaff55737efc71e00cb87c8ed1cc6bb0b6a94a30dd8da15"
+    },
+    {
+      "path": "exact/exact_fine_elimination_certificate.json",
+      "sha256": "b545d6bb194892ced43f8a0e24f1daeb7b1cb912425455d6bbe5be6dec6e11b9"
+    },
+    {
+      "path": "exact/exact_fine_pfaffian_elimination.md",
+      "sha256": "5721ef97a343d784ca38d410c33c50365b79f77a53d178b1797317e47be27c95"
+    },
+    {
+      "path": "exact/haar_author_replay.json",
+      "sha256": "6cb074a74ad1a40aebb0f6b6d15552d586cc2af25270f9f92a91d8769b07eccd"
+    },
+    {
+      "path": "exact/haar_independent_replay.json",
+      "sha256": "0fb26dca6d2663616df8ee6d25aed069d2a1ab1a514818458a5521bf6a7fa5b0"
+    },
+    {
+      "path": "exact/inputs/compatible_temporal_bv_block.md",
+      "sha256": "cd174f669d917ee552b8969c2ee5d99764ade9dd454b8ba68138e87ca64d2a8c"
+    },
+    {
+      "path": "exact/inputs/full_berezin_current_normalized_error.md",
+      "sha256": "d6e8397fe753b99b107b96d5801380956854975edf5d4459b84dac4cf2cde0d5"
+    },
+    {
+      "path": "exact/inputs/original_block_reuse_and_conditioning.md",
+      "sha256": "89f311b0d1088b00d28b4c2c31341e4afc4eeb2b4af95377c9809095aea29ea9"
+    },
+    {
+      "path": "exact/inputs/separated_support_and_fine_locality.md",
+      "sha256": "c3738e6575f5d55627517333f7b6c58ce936b75b5799d2ff98599e214821d722"
+    },
+    {
+      "path": "exact/replay_haar_independent.py",
+      "sha256": "af65ebc5174ea3be5e624e65e6ff1afcd2915cc245e4d76e816ad60ff4d31e3a"
+    },
+    {
+      "path": "exact/review_haar.md",
+      "sha256": "5e1d4f1c1d3b6477dfa27a4c4a716b7b08eb3afd62ff7cb9a3dbf4cd94dfb589"
+    },
+    {
+      "path": "exact/source_provenance.json",
+      "sha256": "56baf5a23d6ed16a1cd31433d6c9333a6e24ef6b4b8b2394d6a6dc065094e196"
+    },
+    {
+      "path": "exact/verification_scope.md",
+      "sha256": "4c4ab79a785b0a0ce050040df71096a69a2a9299c920ea217c00d8bee1a3b3c2"
+    },
+    {
+      "path": "exact/verify_exact_fine_elimination.py",
+      "sha256": "f0917146195947b640071ae8d29f5bdd56128e0d780a4cebeba90b591af3e5a0"
+    },
+    {
+      "path": "gauge_error/inputs/complete_current_absolute_normalization.md",
+      "sha256": "8c4fefa999d9fb278b36db74696a27d2d540670129da7ce58627e81e7436bf10"
+    },
+    {
+      "path": "gauge_error/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "path": "gauge_error/inputs/full_berezin_current_normalized_error.md",
+      "sha256": "d6e8397fe753b99b107b96d5801380956854975edf5d4459b84dac4cf2cde0d5"
+    },
+    {
+      "path": "gauge_error/remaining_gauge_cubature.md",
+      "sha256": "d2b4c7879b9bd0832cf6ad4d165e51d57e5a597959319bb5709f4f678d65b494"
+    },
+    {
+      "path": "gauge_error/remaining_gauge_cubature_certificate.json",
+      "sha256": "f38806c028cc893a613c4e7bba5215a5d21707582924009dd02b1b84a71c5d37"
+    },
+    {
+      "path": "gauge_error/source_provenance.json",
+      "sha256": "a6835e1d3939267f8f9114a84815f958409bd5eb07fdb73ecfaf3fc07bf113c6"
+    },
+    {
+      "path": "gauge_error/verify_remaining_gauge_cubature.py",
+      "sha256": "babebb5f8c35cbb452913bb2aea25c32082a0e321e0c1583f8f137af33f41ad9"
+    },
+    {
+      "path": "haar/author_default_replay.json",
+      "sha256": "6cb074a74ad1a40aebb0f6b6d15552d586cc2af25270f9f92a91d8769b07eccd"
+    },
+    {
+      "path": "haar/author_first_run.txt",
+      "sha256": "f7a5cf82891c78006a5570a8c1bcc41fc190354be43ddd43f07aaa68617c71f3"
+    },
+    {
+      "path": "haar/author_replay.json",
+      "sha256": "6cb074a74ad1a40aebb0f6b6d15552d586cc2af25270f9f92a91d8769b07eccd"
+    },
+    {
+      "path": "haar/exact_center_sign_and_local_haar.md",
+      "sha256": "127de3ed185c6d98111dceade37189b7272f9c92cc1f7bdbe2e8819774ae382b"
+    },
+    {
+      "path": "haar/exact_center_sign_and_local_haar_certificate.json",
+      "sha256": "6cb074a74ad1a40aebb0f6b6d15552d586cc2af25270f9f92a91d8769b07eccd"
+    },
+    {
+      "path": "haar/gauge_review_default_replay.json",
+      "sha256": "ff001abe0d95c46921e3c63f3cb9ae9debf6f5fe0fe3b353255e8fb87fbb7e14"
+    },
+    {
+      "path": "haar/gauge_review_run.json",
+      "sha256": "ff001abe0d95c46921e3c63f3cb9ae9debf6f5fe0fe3b353255e8fb87fbb7e14"
+    },
+    {
+      "path": "haar/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "path": "haar/inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "path": "haar/remaining_gauge_cubature_independent_replay.json",
+      "sha256": "ff001abe0d95c46921e3c63f3cb9ae9debf6f5fe0fe3b353255e8fb87fbb7e14"
+    },
+    {
+      "path": "haar/review_remaining_gauge_cubature.md",
+      "sha256": "d6dafdc67c5f93219bfb1bed4bf816948904b8a5f734f5a87787f333e213cb6e"
+    },
+    {
+      "path": "haar/review_remaining_gauge_cubature.py",
+      "sha256": "0e0bf4097e557cc5b71195096159bc2da7c3eef769c535da134d5f6160264fd5"
+    },
+    {
+      "path": "haar/source_provenance.json",
+      "sha256": "5eb8e4dd271efe1aabf80a61631db8222b1e716279e2e2478fe85782f4697073"
+    },
+    {
+      "path": "haar/verify_exact_center_sign_and_local_haar.py",
+      "sha256": "90b6ba1bfdd9f19ead6be04cd35ebde1be34d680b33cababd7e9e743f294de5c"
+    },
+    {
+      "path": "input_provenance.json",
+      "sha256": "eb563c117402315fdbac8ffe5fbc01f9e88622a7c50290b86fb0c63ff46f18d8"
+    },
+    {
+      "path": "reviews/review_signed_enclosure.md",
+      "sha256": "434811310ec2a4c92fd898a595f4305112c59a69d929e83ce83ee80a213e50f0"
+    },
+    {
+      "path": "reviews/signed_section_independent_replay.json",
+      "sha256": "5405960641a6d34892314186a72f4e93089ba67836abbe7342b49a977df180e8"
+    },
+    {
+      "path": "reviews/signed_section_review_bindings.json",
+      "sha256": "324020f231ef90f709e652b95fd84f3f1a18a46022c53a878e9d0e02f45f2f25"
+    },
+    {
+      "path": "reviews/verify_signed_section_independent.py",
+      "sha256": "4812bdc30c53a9a8087aab7ff5ab46fe5e9b131a3248cc48a70a516363ea1e6a"
+    },
+    {
+      "path": "signed/exact_fine_independent_replay.json",
+      "sha256": "2ec91178348a48ab7496dffb0508e9a1aaaa3484b996f343e3867f36b00062d3"
+    },
+    {
+      "path": "signed/inputs/original_electric_magnetic_derivative_gram.md",
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df"
+    },
+    {
+      "path": "signed/inputs/original_ward_common_zero_geometry.md",
+      "sha256": "acd66485703e2d4f2982a25d0f12f99d20a39f3c8066bb224a266f18043739ef"
+    },
+    {
+      "path": "signed/inputs/shared_signed_current_error.md",
+      "sha256": "8ee2537083966fe846c238dcba2467ce82e14a901adf78d26c6d3787b9b1f864"
+    },
+    {
+      "path": "signed/inputs/spatial_parity_nonelimination.md",
+      "sha256": "e08c402a7f53276d780c72ac90ac82fcc927ab5bd22be13c339314b694b58487"
+    },
+    {
+      "path": "signed/replay_exact_fine_independent.py",
+      "sha256": "9ee07d24b619a778b499c5776413b2bf7f17906638b7be6efafb774607eaaee3"
+    },
+    {
+      "path": "signed/review_exact_fine_elimination.md",
+      "sha256": "1c5223c047c0d59095d06cd3bacf8465782258293c8f22e113c380fa0c85564e"
+    },
+    {
+      "path": "signed/source_provenance.json",
+      "sha256": "4d90367d44c40946d537d1c945bbe0ee9e58fe9e133ae1d6f6a5a0f91038de77"
+    },
+    {
+      "path": "signed/verify_ward_zero_section.py",
+      "sha256": "d3db5fee695274902733fde7195d78726b3b76a3dce63153a8d70e8a1f8960c7"
+    },
+    {
+      "path": "signed/ward_zero_section_certificate.json",
+      "sha256": "17b4d1b6ba9a29f3df21be7438d6e95d4b745c1c10a5b6c7f0ed4bd7621c7ac4"
+    },
+    {
+      "path": "signed/ward_zero_section_of_joint_error.md",
+      "sha256": "25380a58185c55ab768512cbe3988bcafbb9f44d312440e5a80eb75b4550ded0"
+    },
+    {
+      "path": "verify_packet.py",
+      "sha256": "8b62b30e514f9aafb4c304814251ff539bd327127e2236b400d2cbdc24cf0099"
+    }
+  ]
+}

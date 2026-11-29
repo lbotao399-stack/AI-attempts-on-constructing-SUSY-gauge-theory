@@ -1,0 +1,43 @@
+{
+  "AI_system": "ChatGPT, GPT-6 Astra Pro",
+  "author_agent": "/root/exact_fine_38",
+  "human_operator": "Li Botao",
+  "input_commit": "478dbb65198ba7f5591d2a1bdc145ffc59a0edd2",
+  "input_pull_request": 225,
+  "input_tree": "e19673011b58c934154ebd713d8f0a713e9b9059",
+  "inputs": [
+    {
+      "bytes": 20422,
+      "file": "inputs/separated_support_and_fine_locality.md",
+      "git_blob": "17665bc303ef656f24964238e270826f1ee7e990",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_shared_block_20261129/blocking/separated_support_and_fine_locality.md",
+      "sha256": "c3738e6575f5d55627517333f7b6c58ce936b75b5799d2ff98599e214821d722"
+    },
+    {
+      "bytes": 14874,
+      "file": "inputs/original_block_reuse_and_conditioning.md",
+      "git_blob": "9a086d4622d2eebe5007a49730bf964811cb3117",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_shared_block_20261129/comparison/original_block_reuse_and_conditioning.md",
+      "sha256": "89f311b0d1088b00d28b4c2c31341e4afc4eeb2b4af95377c9809095aea29ea9"
+    },
+    {
+      "bytes": 18074,
+      "file": "inputs/full_berezin_current_normalized_error.md",
+      "git_blob": "c2ed28083087118883bf5d57e3027999382f8c72",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_shared_block_20261129/source_error/full_berezin_current_normalized_error.md",
+      "sha256": "d6e8397fe753b99b107b96d5801380956854975edf5d4459b84dac4cf2cde0d5"
+    },
+    {
+      "bytes": 17304,
+      "file": "inputs/compatible_temporal_bv_block.md",
+      "git_blob": "b5126df59531c743478bc4d5bfb0d58d83f83016",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_ward_20261129/blocking/compatible_temporal_bv_block.md",
+      "sha256": "cd174f669d917ee552b8969c2ee5d99764ade9dd454b8ba68138e87ca64d2a8c"
+    }
+  ],
+  "ledger_changed": false,
+  "new_completion_credit_claimed": "0",
+  "physical_integrated_center_evaluated": false,
+  "prior_packet_changed": false,
+  "task": "cliff40-15"
+}
