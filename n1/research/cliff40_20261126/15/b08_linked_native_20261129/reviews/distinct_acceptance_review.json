@@ -1,0 +1,239 @@
+{
+  "added_acceptance_requirements": [],
+  "additional_primary_groups_from_replays": 0,
+  "claim_findings": {
+    "PR212_matching_or_degree_thirteen_check_groups_counted_again": false,
+    "admissible_masses_or_complete_residuals_proved": false,
+    "both_original_arcs_and_interference_retained": true,
+    "complementary_original_orientations_joined": true,
+    "complete_original_density_and_source_retained": true,
+    "complete_transported_source_contact_retained": true,
+    "conditional_paired_electric_bond_comparison_obstructed": true,
+    "conjugate_placements_half_sum_retained": true,
+    "coupling_average_promoted_to_pointwise_bound": false,
+    "full_magnetic_complement_retained_before_normalization": true,
+    "linked_contact_and_adjacent_Casimir_identity_proved": true,
+    "linked_mark_current_relative_smallness_proved": false,
+    "normalized_scalar_difference": "-(1-I2(beta)/I1(beta))",
+    "original_whole_native_signed_comparison_proved": true,
+    "physical_numerator_signs_proved": false,
+    "positive_signed_probability_functional_assumed": false,
+    "signed_difference_interval_at_beta_N": "(-3/(8 log N),0)",
+    "whole_native_current_relative_smallness_proved": false,
+    "whole_physical_current_relative_comparison_disproved": false
+  },
+  "date": "2026-11-29",
+  "decision": "accept_signed_linked_comparison_and_conditional_obstruction_at_stated_scope_no_new_scored_leaf",
+  "excluded_from_scientific_freeze": [
+    "root source_registry.json",
+    "task_record.json",
+    "verify_packet.py",
+    "verification_receipt.json",
+    "verification_manifest.json",
+    "publication and hosted workflow metadata"
+  ],
+  "external_human_refereeing": false,
+  "formal_proof_kernel_verification": false,
+  "full_interacting_N36_integral_executed": false,
+  "human_operator": "Li Botao",
+  "independent_replays": [
+    {
+      "author_file_writes": 0,
+      "component": "orientation",
+      "exit_code": 0,
+      "generated_receipt_matches_author_byte_for_byte": true,
+      "primary_exact_groups": 4
+    },
+    {
+      "author_file_writes": 0,
+      "component": "comparison",
+      "exit_code": 0,
+      "generated_receipt_matches_author_byte_for_byte": true,
+      "primary_exact_groups": 3
+    }
+  ],
+  "independently_matched_scientific_inputs": [
+    {
+      "bytes": 14897,
+      "git_blob_sha": "da0a4a7868da808cc88b07388d1d7422840bf01d",
+      "local_bytes_match_input": true,
+      "path": "n1/research/cliff40_20261126/15/b08_connected_ward_20261129/haar/native_ordered_kernel_pairing.md"
+    },
+    {
+      "bytes": 18761,
+      "git_blob_sha": "8524ffdc399512f358ec09c21c712990f25b5316",
+      "local_bytes_match_input": true,
+      "path": "n1/research/cliff40_20261126/15/b08_native_transport_20261129/physical/native_signed_force_pairing.md"
+    },
+    {
+      "bytes": 22415,
+      "git_blob_sha": "7a1b31178622948e6b2859eb7f214d84f04a160d",
+      "local_bytes_match_input": true,
+      "path": "n1/research/cliff40_20261126/15/b08_native_transport_20261129/kernel/native_full_source_one_link_reduction.md"
+    },
+    {
+      "bytes": 11197,
+      "git_blob_sha": "b05d5298e8fc456414248679a9b1b04bddc4a0ae",
+      "local_bytes_match_input": true,
+      "path": "n1/research/cliff40_20261126/15/b08_weighted_current_20261129/ward/complete_defect_cancellation.md"
+    },
+    {
+      "bytes": 19112,
+      "git_blob_sha": "e6b20fe67c6b3eb77cd533cd5a42bbae62d88544",
+      "local_bytes_match_input": true,
+      "path": "n1/research/intrinsic_covariance_20261125/local_mass_sources.md"
+    },
+    {
+      "bytes": 23939,
+      "git_blob_sha": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "local_bytes_match_input": true,
+      "path": "n1/research/cliff40_20261126/15/b08_ordered_current_20261129/thermal/inputs/source_transfer_theorem.md"
+    },
+    {
+      "bytes": 22260,
+      "git_blob_sha": "6ddfebdf8bf9503cf610cc08bca8af00546bdbca",
+      "local_bytes_match_input": true,
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/normalization/actual_current_logarithmic_normalization.md"
+    }
+  ],
+  "independently_retrieved_input_tree_entries": 4154,
+  "input_tree_truncated": false,
+  "ledger_criteria_weights_and_assessments_changed": false,
+  "original_complete_controlled_residual_alternative_retained": true,
+  "primary_exact_check_groups": 7,
+  "protected_acceptance_files": [
+    {
+      "bytes": 1780354,
+      "git_blob_sha": "907edb7ca9bf348b5ca547bb87503470527a657d",
+      "path": "n1/milestones/ledger.json",
+      "unchanged": true
+    },
+    {
+      "bytes": 15408,
+      "git_blob_sha": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+      "path": "n1/milestones/B08_refinement_1_5.md",
+      "unchanged": true
+    },
+    {
+      "bytes": 16962,
+      "git_blob_sha": "7586399206bc99972c833f4201fedf31ccc46831",
+      "path": "n1/milestones/workflow.md",
+      "unchanged": true
+    },
+    {
+      "bytes": 43674,
+      "git_blob_sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "path": "n1/milestones/obstructions.md",
+      "unchanged": true
+    },
+    {
+      "bytes": 19935,
+      "git_blob_sha": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "path": "n1/milestones/assessment.json",
+      "unchanged": true
+    },
+    {
+      "bytes": 19935,
+      "git_blob_sha": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "path": "coordination/assessment.json",
+      "unchanged": true
+    }
+  ],
+  "protected_parallel_head": "0248e80c6d1801fc7475feca660fc1f6e5cea209",
+  "protected_parallel_pr": 211,
+  "remaining_gap": "3/100",
+  "remaining_gap_is_existing_leaf": false,
+  "requested_target": "4047/100",
+  "review_kind": "distinct_internal_AI_scientific_and_original_acceptance_review",
+  "reviewed_files": [
+    {
+      "bytes": 8228,
+      "path": "README.md",
+      "sha256": "11530a47bbd02b2743492d246ce76a34b6d0fccd166489d4399a600e47cc3713"
+    },
+    {
+      "bytes": 13525,
+      "path": "orientation/complementary_orientation_current_completion.md",
+      "sha256": "d6df0edb0a393a0b03ca0e6e09261007e9ea40bcaa2e9ba33a59cd727f8b398e"
+    },
+    {
+      "bytes": 14722,
+      "path": "orientation/verify_complementary_orientation.py",
+      "sha256": "4d1a0bce7cd14a19060649165a5e2c06632d410a026d4e4f1a1f8dd603e09b75"
+    },
+    {
+      "bytes": 3198,
+      "path": "orientation/complementary_orientation_checks.json",
+      "sha256": "50b94c0e8c837f1b6b334d87ed64cc75381190d3d7efce16d5e6e3e3ba54fae2"
+    },
+    {
+      "bytes": 10047,
+      "path": "comparison/full_source_bond_comparison_obstruction.md",
+      "sha256": "225fa1575b42235d77b8147c82d55f75fa8d648edeb644bd1072142df4116341"
+    },
+    {
+      "bytes": 10363,
+      "path": "comparison/verify_full_source_bond_comparison.py",
+      "sha256": "9ad697f475c41f8aa0ba7ff0d692489b0b0f0d57762f8d6f99d8b545fed3d57d"
+    },
+    {
+      "bytes": 2564,
+      "path": "comparison/full_source_bond_comparison_checks.json",
+      "sha256": "92acc57aa4deb32ee8b64a436784d1b426a636587aa1fbb1cf388130398fd1ca"
+    },
+    {
+      "bytes": 1279,
+      "path": "comparison/source_registry.json",
+      "sha256": "35e554cc6246f56805e655e1b78793827f88a31b655160bbb69c731de0607c5b"
+    }
+  ],
+  "reviewed_score": "1011/25",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/linked_acceptance",
+  "reviewer_is_scientific_author": false,
+  "reviewer_write_scope": "This new packet reviews/ only; no author, previous-packet, mass-response or remote writes.",
+  "scientific_input_commit": "aadf154f3f196d5ba04925707a48645b90bbc83a",
+  "scientific_input_tree": "f6f28c28b150fcd827329b49a84d26d7659775fb",
+  "score_increment": "0",
+  "scored_leaf": null,
+  "smallest_open_lane_leaf_weight": "1/25",
+  "supporting_review_records": [
+    {
+      "bytes": 4591,
+      "path": "reviews/original_acceptance_scope.md",
+      "sha256": "5a24f3f8a14a4c4caf4b98a6615469fa0f053dfae38b73f82d197e4a6c736659"
+    },
+    {
+      "bytes": 2063,
+      "path": "reviews/input_acceptance_receipt.json",
+      "sha256": "bcdfc0bb91ea5e49d215006fe5955ca8d22ce9ad6bd31b981344fe941ac5bc5f"
+    },
+    {
+      "bytes": 4957,
+      "path": "reviews/comparison_component_review.md",
+      "sha256": "5f50f77928f3adac1e409d3de831c5c60c37f2e367f07117f2a8dc91d64a5d4a"
+    }
+  ],
+  "timezone": "America/New_York",
+  "unchanged_open_leaf_decisions": [
+    {
+      "id": "B08.3.3",
+      "proved": false,
+      "weight": "1/25"
+    },
+    {
+      "id": "B08.3.4",
+      "proved": false,
+      "weight": "1/25"
+    },
+    {
+      "id": "B08.3.5",
+      "proved": false,
+      "weight": "2/25"
+    }
+  ],
+  "written_review": {
+    "bytes": 10357,
+    "path": "reviews/distinct_acceptance_review.md",
+    "sha256": "c42193e6cf04f3cb8cd0c46b9773b5690e067f28a894c679447aa5a591f84c7b"
+  }
+}

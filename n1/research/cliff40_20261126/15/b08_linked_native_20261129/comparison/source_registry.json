@@ -1,0 +1,31 @@
+{
+  "input_commit": "aadf154f3f196d5ba04925707a48645b90bbc83a",
+  "input_tree": "f6f28c28b150fcd827329b49a84d26d7659775fb",
+  "sources": [
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_connected_ward_20261129/haar/native_ordered_kernel_pairing.md",
+      "git_blob_sha": "da0a4a7868da808cc88b07388d1d7422840bf01d",
+      "bytes": 14897
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_native_transport_20261129/kernel/native_full_source_one_link_reduction.md",
+      "git_blob_sha": "7a1b31178622948e6b2859eb7f214d84f04a160d",
+      "bytes": 22415
+    },
+    {
+      "repository_path": "n1/research/intrinsic_covariance_20261125/local_mass_sources.md",
+      "git_blob_sha": "e6b20fe67c6b3eb77cd533cd5a42bbae62d88544",
+      "bytes": 19112
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_ordered_current_20261129/thermal/inputs/source_transfer_theorem.md",
+      "git_blob_sha": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "bytes": 23939
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/normalization/actual_current_logarithmic_normalization.md",
+      "git_blob_sha": "6ddfebdf8bf9503cf610cc08bca8af00546bdbca",
+      "bytes": 22260
+    }
+  ]
+}

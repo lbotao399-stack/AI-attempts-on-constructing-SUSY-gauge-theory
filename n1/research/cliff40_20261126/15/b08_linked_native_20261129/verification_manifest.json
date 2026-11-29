@@ -1,0 +1,46 @@
+{
+  "discussion_append_sha256": "33c41ffcf28db0567db7ff41d9fbc93e0c4f70f7f068c958472cd4fac9b4b8db",
+  "discussion_original_prefix_bytes": 399512,
+  "discussion_original_prefix_git_blob": "6818a2593e4ca70e52058c02f123e39f06f49061",
+  "exact_check_groups": 7,
+  "input_commit": "aadf154f3f196d5ba04925707a48645b90bbc83a",
+  "input_tree": "f6f28c28b150fcd827329b49a84d26d7659775fb",
+  "outside_packet_sha256": {
+    ".github/workflows/b08-linked-native-20261129.yml": "5742a0139989076fc0c606df89e75d672536cf69b827ad96cb1752bdcb50a727"
+  },
+  "packet_sha256": {
+    "README.md": "11530a47bbd02b2743492d246ce76a34b6d0fccd166489d4399a600e47cc3713",
+    "comparison/full_source_bond_comparison_checks.json": "92acc57aa4deb32ee8b64a436784d1b426a636587aa1fbb1cf388130398fd1ca",
+    "comparison/full_source_bond_comparison_obstruction.md": "225fa1575b42235d77b8147c82d55f75fa8d648edeb644bd1072142df4116341",
+    "comparison/source_registry.json": "35e554cc6246f56805e655e1b78793827f88a31b655160bbb69c731de0607c5b",
+    "comparison/verify_full_source_bond_comparison.py": "9ad697f475c41f8aa0ba7ff0d692489b0b0f0d57762f8d6f99d8b545fed3d57d",
+    "orientation/complementary_orientation_checks.json": "50b94c0e8c837f1b6b334d87ed64cc75381190d3d7efce16d5e6e3e3ba54fae2",
+    "orientation/complementary_orientation_current_completion.md": "d6df0edb0a393a0b03ca0e6e09261007e9ea40bcaa2e9ba33a59cd727f8b398e",
+    "orientation/verify_complementary_orientation.py": "4d1a0bce7cd14a19060649165a5e2c06632d410a026d4e4f1a1f8dd603e09b75",
+    "reviews/comparison_component_review.md": "5f50f77928f3adac1e409d3de831c5c60c37f2e367f07117f2a8dc91d64a5d4a",
+    "reviews/distinct_acceptance_review.json": "f4ce6fbf577e767600531b4ba6d9fd0f1a1e6f36e4afa3573911130f2e97186f",
+    "reviews/distinct_acceptance_review.md": "c42193e6cf04f3cb8cd0c46b9773b5690e067f28a894c679447aa5a591f84c7b",
+    "reviews/input_acceptance_receipt.json": "bcdfc0bb91ea5e49d215006fe5955ca8d22ce9ad6bd31b981344fe941ac5bc5f",
+    "reviews/original_acceptance_scope.md": "5a24f3f8a14a4c4caf4b98a6615469fa0f053dfae38b73f82d197e4a6c736659",
+    "source_registry.json": "fb0c0cdb6f409c8bce66d4b0029c047a170ad358bded6aaa6bef4e450399db43",
+    "task_record.json": "ad848c24e171c10081e23ce7a35c14a92e5f1c0d804792709104b23635d2335d",
+    "verification_receipt.json": "4e51c484b21387526510c929c91081134da71e55dd4f22f1b760f3237f0b93b5",
+    "verify_packet.py": "c93c26ef7b7ac27158ebce7312fbc1fb131ebfaabe83d5b5c2dc9c0abf17f39c"
+  },
+  "score_increment": "0",
+  "scored_leaf": null,
+  "scripts": [
+    {
+      "exact_check_groups": 4,
+      "receipt": "orientation/complementary_orientation_checks.json",
+      "receipt_count_key": "exact_check_groups",
+      "script": "orientation/verify_complementary_orientation.py"
+    },
+    {
+      "exact_check_groups": 3,
+      "receipt": "comparison/full_source_bond_comparison_checks.json",
+      "receipt_count_key": "exact_check_groups",
+      "script": "comparison/verify_full_source_bond_comparison.py"
+    }
+  ]
+}

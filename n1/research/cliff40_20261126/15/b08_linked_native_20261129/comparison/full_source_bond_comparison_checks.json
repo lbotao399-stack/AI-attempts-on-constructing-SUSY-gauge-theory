@@ -1,0 +1,63 @@
+{
+  "actual_ai_system": "GPT-6 Astra Pro",
+  "author": "/root/linked_comparison",
+  "conditional_full_source_bond_comparison_obstructed": true,
+  "development_correction": "The first checker run compared an unsimplified rational quaternion matrix product directly with I; exact symbolic simplification was added before this equality test. No scientific identity changed.",
+  "exact_check_groups": 3,
+  "formal_proof_kernel_verification": false,
+  "human_operator": "Li Botao",
+  "input_commit": "aadf154f3f196d5ba04925707a48645b90bbc83a",
+  "input_tree": "f6f28c28b150fcd827329b49a84d26d7659775fb",
+  "interacting_compact_gauge_integral_executed": false,
+  "positive_signed_probability_functional_assumed": false,
+  "proof_sha256": "225fa1575b42235d77b8147c82d55f75fa8d648edeb644bd1072142df4116341",
+  "results": [
+    {
+      "details": {
+        "adjacent_orientation_color_parity_cases": 6,
+        "complete_directed_hop_center_parity_cases": 3,
+        "full_source_evenness_input": "Every full B_m and A_can entry uses Ad(W_e)",
+        "nonzero_long_orientation_color_cases": 6,
+        "original_density_replaced_by_constant": false,
+        "original_endpoint_spin_color_dimension": 24
+      },
+      "name": "complete_source_center_parity",
+      "passed": true
+    },
+    {
+      "details": {
+        "all_six_Wilson_trace_cancellations": 72,
+        "bulk_and_periodic_seam_assignments": 12,
+        "four_original_staples_per_case": 4,
+        "original_directions": 3,
+        "periods": [
+          36,
+          39
+        ],
+        "physical_coupling_restricted_or_averaged": false,
+        "selected_scalar_weight": "exp(-6 beta)"
+      },
+      "name": "realizable_zero_total_staple",
+      "passed": true
+    },
+    {
+      "details": {
+        "all_occupations": 4096,
+        "both_coherent_orders": true,
+        "canonical_endpoint_modes": 12,
+        "nilpotence_and_full_anticommutator": "A^2=0; (A dagger)^2=0; {A,A dagger}=2I",
+        "operator_norm_squared": 2,
+        "original_two_spinor_three_color_rows": 6,
+        "row_occupation_cases": 24576,
+        "spectator_modes_in_analytic_proof": "All original remaining modes retained"
+      },
+      "name": "complete_endpoint_source_nonvanishing",
+      "passed": true
+    }
+  ],
+  "score_increment": "0",
+  "script_sha256": "9ad697f475c41f8aa0ba7ff0d692489b0b0f0d57762f8d6f99d8b545fed3d57d",
+  "selected_bond_degree_thirteen_integration_repeated": false,
+  "whole_physical_current_relative_estimate_disproved": false,
+  "whole_physical_current_relative_estimate_proved": false
+}

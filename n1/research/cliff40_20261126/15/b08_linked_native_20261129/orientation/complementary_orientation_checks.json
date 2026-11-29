@@ -1,0 +1,94 @@
+{
+  "actual_ai_system": "GPT-6 Astra Pro",
+  "author": "/root/linked_orientation",
+  "exact_check_groups": 4,
+  "formal_proof_kernel_verification": false,
+  "full_interacting_N36_integral_executed": false,
+  "human_operator": "Li Botao",
+  "linked_defect_current_relative_smallness_proved": false,
+  "original_signed_whole_mark_comparison_proved": true,
+  "proof_sha256": "d6df0edb0a393a0b03ca0e6e09261007e9ea40bcaa2e9ba33a59cd727f8b398e",
+  "results": [
+    {
+      "details": {
+        "all_original_colors": 3,
+        "arbitrary_quaternion_coefficients": 8,
+        "coefficient_identity_applies_to_every_full_Fock_source_entry": true,
+        "deleting_covariant_endpoint_difference_detected": true,
+        "exact_central_link_rotations": 12,
+        "original_endpoint_coefficient_comparisons": 72,
+        "original_spinor_indices_unchanged": true
+      },
+      "name": "complementary_orientations_and_full_source_coefficients",
+      "passed": true
+    },
+    {
+      "details": {
+        "adjoint_source_Casimir": "-2",
+        "commutator_contact_sign": "+(AB-BA)/2",
+        "complete_fermionic_force_removed": false,
+        "freezing_transport_contact_detected": true,
+        "full_generator_sum": 3,
+        "mixed_derivative_coefficient": "1",
+        "resulting_incoming_adjacent_Casimir": "-3/4",
+        "right_to_left_complete_force_checks": 12
+      },
+      "name": "transported_source_contact_and_linked_long_order",
+      "passed": true
+    },
+    {
+      "details": {
+        "current_weighted_probability_inequality_used": false,
+        "lower_comparison_start": "beta=3/2",
+        "lower_first_crossing_difference_derivative": "3/(4 beta^2)",
+        "ratio_equation": "r'=1-3r/beta-r^2",
+        "scalar_interval_at_beta_N": "0 < 1-I2/I1 < 3/(8 log N)",
+        "series_residual_orders_checked": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "upper_first_crossing_derivative": "-3/beta"
+      },
+      "name": "exact_Riccati_barriers_at_prescribed_coupling",
+      "passed": true
+    },
+    {
+      "details": {
+        "all_electric_magnetic_interference_retained": true,
+        "coherent_source_operators_not_reordered": true,
+        "dropping_magnetic_complement_detected": true,
+        "exact_finite_matrix_periods": [
+          36,
+          39,
+          42
+        ],
+        "exact_normalized_scalar": "-(1-r)",
+        "finite_matrices_are_physical_integral": false,
+        "finite_sewing_checks": 3,
+        "original_spinor_outputs": 4,
+        "two_conjugate_placements_factor": "1/2",
+        "unaveraged_double_count_detected": true
+      },
+      "name": "complete_current_scalar_extraction_at_both_original_arcs",
+      "passed": true
+    }
+  ],
+  "scientific_input_commit": "aadf154f3f196d5ba04925707a48645b90bbc83a",
+  "scientific_input_tree": "f6f28c28b150fcd827329b49a84d26d7659775fb",
+  "score_increment": "0",
+  "scored_leaf": null,
+  "script_sha256": "4d1a0bce7cd14a19060649165a5e2c06632d410a026d4e4f1a1f8dd603e09b75",
+  "whole_native_current_relative_smallness_proved": false
+}

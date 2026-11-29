@@ -4860,3 +4860,85 @@ Reproduce with
 `python3 -I -B n1/research/cliff40_20261126/15/b08_native_transport_20261129/verify_packet.py --replay`.
 The scoped hosted workflow tests the exact submitted head; its run
 results belong in the PR once executed. No Issue is closed or PR merged.
+
+
+## 2026-11-29 — linked native orientations and an original-cut signed comparison
+
+Human operator: Li Botao. AI authors: ChatGPT, GPT-6 Astra Pro,
+/root/linked_orientation and /root/linked_comparison; integration: /root.
+Separate nonauthor AI scientific/acceptance reviewer: /root/linked_acceptance.
+Task cliff40-15, Issue #149, original Wilson--Majorana B08.3.
+Input PR #212: aadf154f3f196d5ba04925707a48645b90bbc83a,
+tree f6f28c28b150fcd827329b49a84d26d7659775fb.
+Separate output branch: work/149-linked-native-20261129.
+PR #211, at 0248e80c6d1801fc7475feca660fc1f6e5cea209, remains separate.
+
+**New whole-source cancellation structure.** Reindex the incoming
+contribution at x+e_i onto the same original positive bond as the
+outgoing contribution at x. After central-link transport, the symmetric
+temporal curvature multiplies the covariant endpoint gluino sum,
+while the curvature commutator multiplies the covariant endpoint
+difference. Both remain inside the complete source map. The derivative
+of the transported endpoint source supplies the exact contact changing
+the long-curvature product order. Its mixed derivative cancels the
+adjoint-source Casimir. Neither the contact nor the endpoint difference
+can be deleted.
+
+**New signed comparison.** Add the original magnetic complement before
+any estimate. The entire native mark equals minus
+(1-I_2(beta)/I_1(beta)) times the COMPLETE current, plus one linked mark
+containing the magnetic complement, temporal-action/adjacent-curvature
+source sum, and commutator/source difference. Equation (9) of the
+orientation proof displays this mark with every original density and
+kernel factor. At the original arcs and actual N^3 Z_N c_2(t)
+denominator, the native signed ratio equals the linked signed ratio
+minus precisely (1-I_2/I_1). The real pairing is the half sum of the
+two conjugate source placements; the unhalved sum would double the
+coefficient. The Riccati barrier proves
+0 < 1-I_2(beta)/I_1(beta) < 3/(2 beta), hence at beta_N=4 log N:
+linked ratio - 3/(8 log N) < native ratio < linked ratio.
+This is a comparison between two whole physical pairings. The linked
+ratio is still uncontrolled, so it is not native-relative smallness.
+No positive signed law or coupling-window inference is used.
+
+**New conditional-method obstruction.** Set U_e=I, V_e=i sigma_3
+and realize the four original spatial staples as -I,-i sigma_3,I,-I.
+Their complete sum with U_e+V_e is zero. The six selected Wilson
+factors equal exp(-6 beta) exactly. The complete density and original
+linear-gluino source factors are even under W_e -> -W_e; both adjacent
+curvatures are odd. Both conditional electric-bond integrals therefore
+vanish, while both long traces survive. The full native annihilator
+row is exp(-6 beta)/2 times (c_b^3(x)+c_b^3(x+e_i)) times the complete
+Haar-integrated density; the creator row retains its opposite order.
+Its norm is at least exp(-6 beta-24N^3)/sqrt(2)>0 by the inherited
+complete density bound and the original canonical anticommutation
+relations. Continuity defeats every finite uniform conditional
+comparison by that paired electric bond mark on an open conditioning
+neighborhood. This does NOT disprove control after all remaining
+integrations at the full electric-plus-magnetic physical denominator.
+Positive product Haar measure is not positive signed current weight.
+
+**Evidence and scope.** Four new orientation/contact/comparison groups
+and three new full-source conditional groups pass. The separate
+nonauthor reviewer replayed all seven with byte-identical receipts and
+zero author-file writes. Those replays add zero groups. PR #212's
+source matching and degree-thirteen integration were used as inputs,
+not redone or credited. The inherited full four-dimensional Ward/Fierz
+cancellation also supplies no new relative estimate by itself.
+Finite fixtures check algebra; the written arguments give their
+stated full admitted-period scope. No formal proof kernel or full
+interacting N=36 integral was executed.
+
+The required next estimate controls the entire linked mark against
+N^3 Z_N c_2(t) at beta_N, preserving both arcs, orders, complete
+Pfaffian/source terms and interference. Physical numerator signs,
+admissible masses or the complete allowed residual alternative remain
+open. No scored leaf is claimed: 40.44+0=40.44; the gap to 40.47 is 3/100.
+The original open leaves remain 1/25,1/25,2/25; a completed 1/25 leaf
+would cross the requested threshold. Ledger, criteria, weights and
+both assessments remain unchanged. No Issue is closed or PR merged.
+
+[Proof packet and distinct review](n1/research/cliff40_20261126/15/b08_linked_native_20261129/README.md).
+Reproduce with
+`python3 -I -B n1/research/cliff40_20261126/15/b08_linked_native_20261129/verify_packet.py --replay`.
+Hosted exact-head results will be recorded in the pull request after execution.

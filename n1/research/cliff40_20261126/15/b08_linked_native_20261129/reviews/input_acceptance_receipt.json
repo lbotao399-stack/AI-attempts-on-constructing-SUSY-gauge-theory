@@ -1,0 +1,61 @@
+{
+  "input_commit": "aadf154f3f196d5ba04925707a48645b90bbc83a",
+  "input_tree": "f6f28c28b150fcd827329b49a84d26d7659775fb",
+  "independently_fetched_input_tree_entries": 4154,
+  "input_tree_truncated": false,
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/linked_acceptance",
+  "reviewer_is_scientific_author": false,
+  "protected_parallel_pr": 211,
+  "protected_parallel_head": "0248e80c6d1801fc7475feca660fc1f6e5cea209",
+  "reviewed_score": "1011/25",
+  "requested_target": "4047/100",
+  "target_gap": "3/100",
+  "current_open_leaf_weights": {
+    "B08.3.3": "1/25",
+    "B08.3.4": "1/25",
+    "B08.3.5": "2/25"
+  },
+  "target_gap_is_existing_leaf": false,
+  "smallest_current_lane_leaf_crossing_target": "40.48",
+  "original_controlled_residual_alternative_preserved": true,
+  "added_acceptance_requirements": [],
+  "protected_acceptance_files": [
+    {
+      "path": "coordination/assessment.json",
+      "git_blob_sha": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "bytes": 19935,
+      "local_bytes_match_input": true
+    },
+    {
+      "path": "n1/milestones/B08_refinement_1_5.md",
+      "git_blob_sha": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+      "bytes": 15408,
+      "local_bytes_match_input": true
+    },
+    {
+      "path": "n1/milestones/assessment.json",
+      "git_blob_sha": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "bytes": 19935,
+      "local_bytes_match_input": true
+    },
+    {
+      "path": "n1/milestones/ledger.json",
+      "git_blob_sha": "907edb7ca9bf348b5ca547bb87503470527a657d",
+      "bytes": 1780354,
+      "local_bytes_match_input": true
+    },
+    {
+      "path": "n1/milestones/obstructions.md",
+      "git_blob_sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "bytes": 43674,
+      "local_bytes_match_input": true
+    },
+    {
+      "path": "n1/milestones/workflow.md",
+      "git_blob_sha": "7586399206bc99972c833f4201fedf31ccc46831",
+      "bytes": 16962,
+      "local_bytes_match_input": true
+    }
+  ],
+  "status": "Input and acceptance audit complete; new scientific claims not yet reviewed."
+}

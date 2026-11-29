@@ -1,0 +1,43 @@
+{
+  "actual_ai_system": "GPT-6 Astra Pro",
+  "additional_primary_groups_from_reviewer_replay": 0,
+  "conditional_paired_electric_comparison_obstructed": true,
+  "distinct_nonauthor_AI_review": "reviews/distinct_acceptance_review.md",
+  "formal_proof_kernel_verification": false,
+  "hosted_validation_record": "Exact commit, run results and checkout provenance are recorded in the pull request after execution.",
+  "human_operator": "Li Botao",
+  "immutable_source_files": 17,
+  "interacting_compact_gauge_integral_executed": false,
+  "ledger_criteria_weights_assessments_changed": false,
+  "primary_exact_check_groups": 7,
+  "primary_executions": [
+    {
+      "exact_check_groups": 4,
+      "passed": true,
+      "receipt": "orientation/complementary_orientation_checks.json",
+      "receipt_count_key": "exact_check_groups",
+      "receipt_sha256": "50b94c0e8c837f1b6b334d87ed64cc75381190d3d7efce16d5e6e3e3ba54fae2",
+      "script": "orientation/verify_complementary_orientation.py"
+    },
+    {
+      "exact_check_groups": 3,
+      "passed": true,
+      "receipt": "comparison/full_source_bond_comparison_checks.json",
+      "receipt_count_key": "exact_check_groups",
+      "receipt_sha256": "92acc57aa4deb32ee8b64a436784d1b426a636587aa1fbb1cf388130398fd1ca",
+      "script": "comparison/verify_full_source_bond_comparison.py"
+    }
+  ],
+  "prior_matching_and_degree13_integration_repeated": false,
+  "python": "3.12.14",
+  "reproduction_command": "python3 -I -B n1/research/cliff40_20261126/15/b08_linked_native_20261129/verify_packet.py --replay",
+  "review_receipt_sha256": "f4ce6fbf577e767600531b4ba6d9fd0f1a1e6f36e4afa3573911130f2e97186f",
+  "scientific_input_commit": "aadf154f3f196d5ba04925707a48645b90bbc83a",
+  "scientific_input_tree": "f6f28c28b150fcd827329b49a84d26d7659775fb",
+  "score_increment": "0",
+  "scored_leaf": null,
+  "sympy": "1.14.0",
+  "whole_native_smallness_estimate_proved": false,
+  "whole_native_to_linked_signed_comparison_proved": true,
+  "whole_physical_relative_bound_disproved": false
+}

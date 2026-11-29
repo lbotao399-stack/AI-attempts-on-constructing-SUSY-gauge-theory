@@ -1,0 +1,32 @@
+{
+  "task": "cliff40-15",
+  "issue": 149,
+  "route": "wilson_majorana",
+  "milestone": "B08.3",
+  "human_operator": "Li Botao",
+  "actual_ai_system": "GPT-6 Astra Pro",
+  "scientific_input_commit": "aadf154f3f196d5ba04925707a48645b90bbc83a",
+  "scientific_input_tree": "f6f28c28b150fcd827329b49a84d26d7659775fb",
+  "parent_pr": 212,
+  "parent_branch": "work/149-native-transport-20261129",
+  "intended_branch": "work/149-linked-native-20261129",
+  "output_directory": "n1/research/cliff40_20261126/15/b08_linked_native_20261129",
+  "protected_parallel_pr": 211,
+  "protected_parallel_head": "0248e80c6d1801fc7475feca660fc1f6e5cea209",
+  "input_score": "1011/25",
+  "requested_target": "4047/100",
+  "target_gap": "3/100",
+  "first_missing_estimate": "A signed comparison for the whole native remainder relative to actual N^3 Z_N c_2(t) at beta_N=4 log N, exploiting linked complete force/curvature and complementary terms before absolute values.",
+  "constraints": [
+    "Use PR212 matching and degree13 integration as inputs without redoing them",
+    "Retain complete Pfaffian/source terms, both orientations, arcs, order and interference",
+    "No probability inequalities for signed functional; no local-to-physical bound promotion",
+    "Leave ledger, acceptance and PR211 unchanged"
+  ],
+  "status": "New signed whole-native to linked-mark comparison and complete-source conditional obstruction proved; remaining linked current-relative estimate open.",
+  "score_increment": "0",
+  "scored_leaf": null,
+  "exact_check_groups": 7,
+  "prior_matching_and_degree13_integration_repeated": false,
+  "remaining_estimate": "Control the signed pairing of the entire linked mark (orientation proof equation9), including magnetic complement, temporal action and curvature/endpoint differences, against original N^3 Z_N c_2(t) at beta_N=4 log N."
+}
