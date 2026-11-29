@@ -1,0 +1,36 @@
+{
+  "input_commit": "2ba2f6970e4f4ab87f25911f5f1dcb94287b9151",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/connected_thermal",
+  "groups": {
+    "haar_and_partition_constants": {
+      "passed": true,
+      "haar_ball_coefficient": "1/(24*pi^3*beta^(3/2))",
+      "partition_lower_constant": "93/2",
+      "partition_upper_constant": "69/2"
+    },
+    "complete_current_normalization": {
+      "passed": true,
+      "current_log_lower_constant": "8796093022208",
+      "current_log_upper_constant": "128",
+      "original_arc_power_sum": "N-4",
+      "uniform_N_domain": "N>=36"
+    },
+    "signed_average_and_running_substitutions": {
+      "passed": true,
+      "signed_average_constant": "8796093022336",
+      "doubling_window_limit": "0",
+      "shrinking_relative_window_limit": "0",
+      "absolute_value_inside_integral": false,
+      "pointwise_bound_inferred": false
+    }
+  },
+  "exact_check_groups": 3,
+  "source_sha256": {
+    "b08_complete_current_20261128/normalization/actual_current_logarithmic_normalization.md": "1fec807efe643cbd79644f564f2e6354aa1089f536d3b9082c19aa7e597f38cc",
+    "b08_relative_ordered_20261129/thermal/physical_beta_response_at_original_cut.md": "675fe555c77377c710eef97c4bc7df5d76ff14d8eacb27fd498b79137e8a0b49",
+    "b08_relative_ordered_20261129/symbol/complete_ordered_source_tangent.md": "ebeca269f783c3f185cd5085aded9ae3bfa1e7c85bc5e4e5649f5a28e495e2dd"
+  },
+  "pointwise_electric_Ward_bound_proved": false,
+  "full_gauge_integral_executed": false,
+  "score_increment": "0"
+}

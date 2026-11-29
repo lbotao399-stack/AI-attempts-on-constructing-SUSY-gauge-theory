@@ -1,0 +1,62 @@
+{
+  "actual_ai_system": "GPT-6 Astra Pro",
+  "author": "/root/connected_haar",
+  "compact_physical_integral_executed": false,
+  "exact_check_groups": 3,
+  "formal_proof_kernel_verification": false,
+  "human_operator": "Li Botao",
+  "native_kernel_identity_proved": true,
+  "native_remainder_relative_bound_proved": false,
+  "physical_mode_truncation": false,
+  "proof_sha256": "029cd2c0d6b92a09a9e94df3f680bc0b4776e51885f19d13edbc3b4fb9ff6e78",
+  "results": [
+    {
+      "details": {
+        "complete_source_orders": [
+          "annihilator*density",
+          "density*creator"
+        ],
+        "density_derivative_set_to_zero": false,
+        "exact_total_derivative_checks": 8,
+        "haar_orientations": [
+          "outgoing_left",
+          "incoming_right"
+        ]
+      },
+      "name": "full_ordered_kernel_integration_by_parts",
+      "passed": true
+    },
+    {
+      "details": {
+        "all_original_colors": 3,
+        "epsilon_signs": [
+          1,
+          -1
+        ],
+        "generic_quaternion_product_orders": 2,
+        "native_full_color_checks": 18,
+        "noncommuting_SU2_triples": 3,
+        "score_orders_per_orientation": 2
+      },
+      "name": "both_color_product_orders_and_native_coefficients",
+      "passed": true
+    },
+    {
+      "details": {
+        "all_four_spinor_outputs": true,
+        "centered_scalar_kernel": "cosine-I2/I1",
+        "no_additional_inverse_beta_shift": true,
+        "original_arcs": [
+          "(t-2)/2",
+          "(N-t-2)/2"
+        ],
+        "unchanged_leading_scalar": "I2/I1"
+      },
+      "name": "centered_scalar_and_original_thermal_placement",
+      "passed": true
+    }
+  ],
+  "scientific_input_commit": "2ba2f6970e4f4ab87f25911f5f1dcb94287b9151",
+  "score_increment": "0",
+  "script_sha256": "e829c2aa608c21990cd639714c1b5b965585c1f09d4602c763b4e793caf7a6be"
+}

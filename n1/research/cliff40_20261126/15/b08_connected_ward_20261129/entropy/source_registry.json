@@ -1,0 +1,40 @@
+{
+  "input_commit": "2ba2f6970e4f4ab87f25911f5f1dcb94287b9151",
+  "source_records": [
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_ordered_current_20261129/physical/inputs/current_and_ward.md",
+      "input_commit": "2ba2f6970e4f4ab87f25911f5f1dcb94287b9151",
+      "bytes": 17273,
+      "git_blob_sha": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_ordered_current_20261129/physical/inputs/original_condition.md",
+      "input_commit": "2ba2f6970e4f4ab87f25911f5f1dcb94287b9151",
+      "bytes": 15030,
+      "git_blob_sha": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "repository_path": "n1/research/stage35_20261124/currents/positive_mass_contact.md",
+      "input_commit": "2ba2f6970e4f4ab87f25911f5f1dcb94287b9151",
+      "bytes": 10387,
+      "git_blob_sha": "80ff6b6517f5e697022eba4751a2b6769a8e8566",
+      "sha256": "a2981f43fdd16c5ce07f74577e062d63fbac7d9015819271d12d61218c8c1d64"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/normalization/actual_current_logarithmic_normalization.md",
+      "input_commit": "2ba2f6970e4f4ab87f25911f5f1dcb94287b9151",
+      "bytes": 22260,
+      "git_blob_sha": "6ddfebdf8bf9503cf610cc08bca8af00546bdbca",
+      "sha256": "1fec807efe643cbd79644f564f2e6354aa1089f536d3b9082c19aa7e597f38cc"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_relative_ordered_20261129/thermal/physical_beta_response_at_original_cut.md",
+      "input_commit": "2ba2f6970e4f4ab87f25911f5f1dcb94287b9151",
+      "bytes": 16799,
+      "git_blob_sha": "a26083e273b560060bd6106caade47d9a84d3983",
+      "sha256": "675fe555c77377c710eef97c4bc7df5d76ff14d8eacb27fd498b79137e8a0b49"
+    }
+  ]
+}

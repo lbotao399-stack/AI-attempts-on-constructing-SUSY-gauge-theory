@@ -1,0 +1,81 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/connected_thermal",
+  "proof_sha256": "a759372945699963a7a59e99dcaabd4777a989a4d517bf0b274841e09b7594d9",
+  "script_sha256": "ba8121872949711a39dcdbe8831fbb1f3f3ec1ccc80b69b9e2310f7283122a31",
+  "author_groups_replayed": 4,
+  "new_distinct_groups": 0,
+  "results": {
+    "check_casimirs": {
+      "fundamental_casimir": "-3/4",
+      "adjoint_casimir": "-2",
+      "link_orders": [
+        "forward",
+        "inverse"
+      ]
+    },
+    "check_clover_support": {
+      "periods": [
+        36,
+        39,
+        42
+      ],
+      "complete_oriented_clover_words": 288,
+      "temporal_spatial_eigenvalues": [
+        [
+          "-3/2",
+          "-3/2"
+        ],
+        [
+          "0",
+          "-3"
+        ]
+      ],
+      "support_intersections": 0
+    },
+    "check_complete_score_algebra": {
+      "retained_fermion_degrees_in_even_insertion": [
+        0,
+        2,
+        4
+      ],
+      "retained_total_source_degrees": [
+        2,
+        4,
+        6
+      ],
+      "wilson_directions": 4,
+      "wilson_orders_per_direction": 2,
+      "full_connected_value": "-6",
+      "running_normalized_modulus": "3/(8 log(N)^2)"
+    },
+    "check_full_interference": {
+      "full_products": [
+        "EE",
+        "EB",
+        "BE",
+        "BB"
+      ],
+      "temporal_coefficients": [
+        "-3",
+        "-3/2",
+        "-3/2",
+        "0"
+      ],
+      "global_coefficients": [
+        "-6",
+        "-6",
+        "-6",
+        "-6"
+      ],
+      "first_derivative_placements": [
+        "-3",
+        "-3"
+      ],
+      "mixed_orders_kept_distinct": true,
+      "original_arcs": [
+        "(t-2)/2",
+        "(N-t-2)/2"
+      ]
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "scientific_input_commit": "2ba2f6970e4f4ab87f25911f5f1dcb94287b9151",
+  "date": "2026-11-29",
+  "timezone": "America/New_York",
+  "human_operator": "Li Botao",
+  "actual_ai_system": "GPT-6 Astra Pro",
+  "integrator": "/root",
+  "environment": {
+    "python": "3.12.14",
+    "sympy": "1.14.0"
+  },
+  "root_executed_commands": [
+    {
+      "command": "python3 -I -B n1/research/cliff40_20261126/15/b08_connected_ward_20261129/haar/verify_complete_connected_haar_pairing.py",
+      "working_directory": "repository root",
+      "exit_code": 0,
+      "exact_check_groups": 4,
+      "receipt": "haar/connected_haar_checks.json"
+    },
+    {
+      "command": "python3 -I -B n1/research/cliff40_20261126/15/b08_connected_ward_20261129/thermal/verify_signed_connected_beta_average.py",
+      "working_directory": "repository root",
+      "exit_code": 0,
+      "exact_check_groups": 3,
+      "receipt": "thermal/signed_connected_beta_average_checks.json"
+    },
+    {
+      "command": "python3 -I -B n1/research/cliff40_20261126/15/b08_connected_ward_20261129/entropy/verify_actual_signed_current_functional.py",
+      "working_directory": "repository root",
+      "exit_code": 0,
+      "exact_check_groups": 4,
+      "receipt": "entropy/actual_signed_current_functional_checks.json"
+    },
+    {
+      "command": "python3 -I -B n1/research/cliff40_20261126/15/b08_connected_ward_20261129/haar/verify_native_ordered_kernel_pairing.py",
+      "working_directory": "repository root",
+      "exit_code": 0,
+      "exact_check_groups": 3,
+      "receipt": "haar/native_ordered_kernel_checks.json"
+    }
+  ],
+  "distinct_primary_exact_check_groups": 14,
+  "nonauthor_replay": {
+    "reviewer": "/root/connected_acceptance",
+    "primary_exact_check_groups": 14,
+    "additional_groups": 0,
+    "review": "reviews/distinct_acceptance_review.md"
+  },
+  "component_reviews": [
+    {
+      "reviewer": "/root/connected_thermal",
+      "review": "thermal/review_complete_connected_haar_pairing.md",
+      "author_groups_replayed": 4,
+      "additional_groups": 0
+    },
+    {
+      "reviewer": "/root/connected_haar",
+      "review": "haar/review_signed_connected_beta_average.md",
+      "author_groups_replayed": 3,
+      "additional_groups": 0
+    },
+    {
+      "reviewer": "/root/connected_acceptance",
+      "review": "reviews/entropy_nonauthor_review.md",
+      "author_groups_replayed": 4,
+      "additional_groups": 0
+    },
+    {
+      "reviewer": "/root/connected_thermal",
+      "review": "thermal/review_native_ordered_kernel_pairing.md",
+      "author_groups_replayed": 3,
+      "additional_groups": 0
+    }
+  ],
+  "provenance_executed": {
+    "immutable_input_files_checked": 16,
+    "full_original_discussion_prefix_bytes_preserved": 390087,
+    "original_discussion_git_blob": "98c7e65bdffc5d62e79f804d5a9ec57881dbef39"
+  },
+  "development_corrections": [
+    "Thermal verifier initially had an indentation syntax error, corrected before its passing executions; no analytic claim changed.",
+    "Native verifier initially compared structurally different but exactly equal SymPy expressions; checks now simplify exact differences. No proof formula changed.",
+    "Review-only TeX delimiter and native kernel multiplication separator corrected before final review freeze.",
+    "README clarified that no NEW admissible tuned mass sequence is constructed; inherited conditioning results remain in force."
+  ],
+  "hosted_validation": "Not claimed by this prepublication receipt; report actual commit and workflow results separately.",
+  "review_kind": "Separately tasked internal AI analytic reviews; not external human refereeing or formal proof-kernel verification.",
+  "native_ordered_kernel_identity_proved": true,
+  "complete_connected_Haar_value": "-6",
+  "signed_full_beta_response_average_bound_proved": true,
+  "actual_current_inserted_functional_nonpositive": true,
+  "native_remainder_relative_bound_proved": false,
+  "new_complete_physical_numerator_signs_proved": false,
+  "new_admissible_mass_or_residual_sequence_proved": false,
+  "interacting_compact_gauge_integral_executed": false,
+  "physical_mode_truncation": false,
+  "formal_proof_kernel_verification": false,
+  "scored_leaf": null,
+  "score_increment": "0",
+  "unchanged_score": "1011/25",
+  "requested_target": "4049/100",
+  "remaining_gap": "1/20"
+}

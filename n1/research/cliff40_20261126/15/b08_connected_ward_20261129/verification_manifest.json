@@ -1,0 +1,62 @@
+{
+  "discussion_append_sha256": "6e139cef67c260b9beac1c570cfcd90d4a8bd4da6dfd38bec16fcf3acc7b2f3b",
+  "discussion_original_prefix_bytes": 390087,
+  "discussion_original_prefix_git_blob": "98c7e65bdffc5d62e79f804d5a9ec57881dbef39",
+  "exact_check_groups": 14,
+  "input_commit": "2ba2f6970e4f4ab87f25911f5f1dcb94287b9151",
+  "input_tree": "36706dd80a25bc746d3040e3a9e96902b50e7b57",
+  "outside_packet_sha256": {
+    ".github/workflows/b08-connected-ward-20261129.yml": "421d032030333aa6d79c41c96aa2432d37c14c7cf7320c30e3a938aaae6b5a99"
+  },
+  "packet_sha256": {
+    "README.md": "12c7b026851578b805516e68929f2742e392f080816ebdcd4eadbecd1b72babb",
+    "entropy/actual_signed_current_functional.md": "979da21a54b5d880ae4c20097040cb2f0849e96d52b4b0c6f0d065e75ff40a5d",
+    "entropy/actual_signed_current_functional_checks.json": "1fe5efcc40eafdc6a79b5d94304a452b16e0056523a4847bb594f11a6a8e9cf7",
+    "entropy/source_registry.json": "fb903ec2f74cc44f7a84705f78463dcfd2813110863177241fbb6f6f5a782224",
+    "entropy/verify_actual_signed_current_functional.py": "9d6d499aef21b3aa8be0f3f7b4c3a1a105d41c2283022d03d7b1eb8f4288d90b",
+    "haar/complete_connected_haar_pairing.md": "a759372945699963a7a59e99dcaabd4777a989a4d517bf0b274841e09b7594d9",
+    "haar/connected_haar_checks.json": "46fe1948c96d49f838a95c4e18f289d0064adfc93f9e865fa86aea54631e422b",
+    "haar/native_ordered_kernel_checks.json": "249c6a25fb168be40d1ace0d7803804513f9efa8dac98ba611340d7f8a7865a5",
+    "haar/native_ordered_kernel_pairing.md": "029cd2c0d6b92a09a9e94df3f680bc0b4776e51885f19d13edbc3b4fb9ff6e78",
+    "haar/review_signed_connected_beta_average.md": "3ca5dabab385ce04776a924884331660bdf089e06bb83b971c6106a56d7cd6e6",
+    "haar/verify_complete_connected_haar_pairing.py": "ba8121872949711a39dcdbe8831fbb1f3f3ec1ccc80b69b9e2310f7283122a31",
+    "haar/verify_native_ordered_kernel_pairing.py": "e829c2aa608c21990cd639714c1b5b965585c1f09d4602c763b4e793caf7a6be",
+    "reviews/distinct_acceptance_review.md": "363806bbab5e6a92c12285eb48d1f69258a652fd9834cbffbdc4303bc63a349f",
+    "reviews/entropy_nonauthor_review.md": "7b3d14dacb7de970ebb2a82c4f179bd00d14c06cac5b8ee507e15902ed89b47a",
+    "source_registry.json": "ac52ff5b45c86f8f2affdb0be6c8b68684d2ea66f8a5306c65eef95a2692847a",
+    "task_record.json": "636149d0e65e3ad6f9e144288d699c26bf7b5fe6bb89d92c6266cc0ad3bf0688",
+    "thermal/haar_review_replay.json": "b2401f9c4be492987636e1370bc4b9eaa80ec01eed4e14d414d237c03a501201",
+    "thermal/native_kernel_review_replay.json": "0cc268e99089ee44f523e42a72f884563304f7b9d90b31e57dcc27ba64c11f58",
+    "thermal/review_complete_connected_haar_pairing.md": "42da732f7dbed21d0833f6749091d00367c3558a902219f844df15c3d3f4a376",
+    "thermal/review_native_ordered_kernel_pairing.md": "d879de1555914c64ad573aea7180acf3c197d6ddef2b43084415c938182e68dc",
+    "thermal/signed_connected_beta_average.md": "7471ba9dafe9c72062afea72ea4413e5a997a6ba87996f898d8fba190217ccf3",
+    "thermal/signed_connected_beta_average_checks.json": "fae237abb796d501e8abf3fce2d8d36e0a45f3ada373148760e78d4fd14f67a4",
+    "thermal/verify_signed_connected_beta_average.py": "bc3ac56272e7bb8e71a66b5e3f581f8cf1b763badde1a5ddb2581c926a99278f",
+    "verification_receipt.json": "c09b93577bdefdecbb9da735bceb00fec3b9ec162bcd1026ccef4eca882670de",
+    "verify_packet.py": "e413f51991955b9717e7afe9a2f5c7bc4f853ecb1c89db6396682f77c2cfe273"
+  },
+  "score_increment": "0",
+  "scored_leaf": null,
+  "scripts": [
+    {
+      "exact_check_groups": 4,
+      "receipt": "haar/connected_haar_checks.json",
+      "script": "haar/verify_complete_connected_haar_pairing.py"
+    },
+    {
+      "exact_check_groups": 3,
+      "receipt": "thermal/signed_connected_beta_average_checks.json",
+      "script": "thermal/verify_signed_connected_beta_average.py"
+    },
+    {
+      "exact_check_groups": 4,
+      "receipt": "entropy/actual_signed_current_functional_checks.json",
+      "script": "entropy/verify_actual_signed_current_functional.py"
+    },
+    {
+      "exact_check_groups": 3,
+      "receipt": "haar/native_ordered_kernel_checks.json",
+      "script": "haar/verify_native_ordered_kernel_pairing.py"
+    }
+  ]
+}

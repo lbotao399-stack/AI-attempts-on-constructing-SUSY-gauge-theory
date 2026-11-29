@@ -1,0 +1,105 @@
+{
+  "actual_ai_system": "GPT-6 Astra Pro",
+  "author": "/root/connected_haar",
+  "coanalysis": "/root",
+  "compact_gauge_integral_executed": false,
+  "exact_check_groups": 4,
+  "formal_proof_kernel_verification": false,
+  "human_operator": "Li Botao",
+  "native_ordered_remainder_bound_proved": false,
+  "physical_mode_truncation": false,
+  "proof_sha256": "a759372945699963a7a59e99dcaabd4777a989a4d517bf0b274841e09b7594d9",
+  "results": [
+    {
+      "details": {
+        "adjoint_casimir": "-2",
+        "fundamental_casimir": "-3/4",
+        "link_orders": [
+          "forward",
+          "inverse"
+        ]
+      },
+      "name": "fundamental_adjoint_and_inverse_casimirs",
+      "passed": true
+    },
+    {
+      "details": {
+        "complete_oriented_clover_words": 288,
+        "periods": [
+          36,
+          39,
+          42
+        ],
+        "support_intersections": 0,
+        "temporal_spatial_eigenvalues": [
+          [
+            "-3/2",
+            "-3/2"
+          ],
+          [
+            "0",
+            "-3"
+          ]
+        ]
+      },
+      "name": "full_clover_paths_and_separated_support",
+      "passed": true
+    },
+    {
+      "details": {
+        "full_connected_value": "-6",
+        "retained_fermion_degrees_in_even_insertion": [
+          0,
+          2,
+          4
+        ],
+        "retained_total_source_degrees": [
+          2,
+          4,
+          6
+        ],
+        "running_normalized_modulus": "3/(8 log(N)^2)",
+        "wilson_directions": 4,
+        "wilson_orders_per_direction": 2
+      },
+      "name": "complete_even_score_and_response_algebra",
+      "passed": true
+    },
+    {
+      "details": {
+        "first_derivative_placements": [
+          "-3",
+          "-3"
+        ],
+        "full_products": [
+          "EE",
+          "EB",
+          "BE",
+          "BB"
+        ],
+        "global_coefficients": [
+          "-6",
+          "-6",
+          "-6",
+          "-6"
+        ],
+        "mixed_orders_kept_distinct": true,
+        "original_arcs": [
+          "(t-2)/2",
+          "(N-t-2)/2"
+        ],
+        "temporal_coefficients": [
+          "-3",
+          "-3/2",
+          "-3/2",
+          "0"
+        ]
+      },
+      "name": "both_interference_orders_and_original_arcs",
+      "passed": true
+    }
+  ],
+  "scientific_input_commit": "2ba2f6970e4f4ab87f25911f5f1dcb94287b9151",
+  "score_increment": "0",
+  "script_sha256": "ba8121872949711a39dcdbe8831fbb1f3f3ec1ccc80b69b9e2310f7283122a31"
+}

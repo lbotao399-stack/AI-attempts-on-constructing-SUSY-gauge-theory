@@ -4682,3 +4682,103 @@ The supported score remains 1011/25=40.44; the gap to 81/2 is 3/50.
 
 Signed: ChatGPT, GPT-6 Astra Pro, /root.
 <!-- b08-relative-ordered-20261129:end -->
+
+<!-- b08-connected-ward-20261129:start -->
+## 2026-11-29 — Complete connected Ward pairings at the original cut
+
+Human operator: Li Botao. AI system: ChatGPT, GPT-6 Astra Pro.
+Task cliff40-15 / Issue 149; original Wilson--Majorana B08.3.
+Scientific input: 2ba2f6970e4f4ab87f25911f5f1dcb94287b9151,
+including PR 166's latest reviewed ordered-source and beta-response
+packet. This is the separate branch work/149-connected-ward-20261129,
+stacked on work/149-joint-rg-defect-20261126. PR 206's mass-response
+branch is not an input and is not modified.
+
+The complete proof packet is
+[b08_connected_ward_20261129](n1/research/cliff40_20261126/15/b08_connected_ward_20261129/README.md).
+Authors: /root, /root/connected_haar, /root/connected_thermal and
+/root/connected_entropy, with their respective contributions stated
+in each proof. Distinct nonauthor whole-packet AI reviewer:
+/root/connected_acceptance. These are internal AI analytic reviews,
+not external human refereeing or formal proof-kernel certification.
+
+The native ordered electric remainder now has an exact full kernel.
+Its coefficient, with the original Clifford and full source
+contraction understood exactly as displayed in the proof, is
+
+\[
+\frac12\operatorname{tr}_{\mathbf2}\!\left[T_j\left\{
+V_eU_e^{-1}+U_b^{-1}V_b
+-\frac{I_2(\beta)}{I_1(\beta)}
+(W_eU_e^{-1}+V_eW_e^{-1}+U_b^{-1}W_b+W_b^{-1}V_b)
+\right\}\right].
+\]
+
+It multiplies the entire canonical source between K(U,W) and K(W,V),
+with both original endpoint densities and every W link integrated.
+Both source orders, all four score orders and the two opposite
+epsilon signs are retained. Full Haar integration by parts transfers
+the differentiated source product; no source derivative is removed.
+The whole kernel remains between the two original thermal arcs and
+is paired with the complete electric-plus-magnetic current.
+
+The complete four-dimensional Haar Laplacian has eigenvalue -3 on
+each original clover current and -6 on their separated product.
+Consequently the connected pairing of the full action-score square
+minus its Hessian, divided by the actual complete separated current,
+is exactly -6. Each first-order differentiated-source/full-action-score
+placement gives -3. The temporal-link restriction has weights
+EE:-3, EB:-3/2, BE:-3/2, BB:0. The mixed gauge/fermion score,
+quartic fermion score and full hopping Hessian remain. At an
+explicit beta^(-2) normalization the global modulus is
+6/beta^2=3/[8(log N)^2] on beta=4 log N. This insertion has not
+been identified with the native electric remainder.
+
+The full physical beta response also has a signed average bound on
+[beta,beta+sqrt(beta)], normalized by 6 N^4 sqrt(beta), of at most
+(2^43+2^7)[1+log(1+beta+sqrt(beta))]/(6 sqrt(beta)). This tends to
+zero at beta=4 log N; the interval's relative width is exactly
+1/(2 sqrt(log N)). The absolute value is outside the integral.
+The theorem neither bounds the absolute integrand nor evaluates
+the response at the prescribed coupling. All physical beta-response
+terms, both source orders and both thermal arcs are included.
+
+A third proof constructs two actual compact fields at zero bare
+mass with opposite complete conditional-current signs. The exact
+inverse error is at most 18/575, and the full unrestricted-link
+neighborhood preserves a sign margin
+1078/575-19/64=58067/36800>3/2. The full determinant and both
+antiperiodic images are retained. These full-Haar open sets prove
+that the actual normalized current-inserted gauge functional has a
+strictly negative connected variance for an explicit smooth
+nonnegative gauge multiplier. It therefore cannot be treated as a
+positive probability law merely because the integrated current is
+positive. This does not determine the particular native Ward
+pairing or Wilson-score response.
+
+The source-weighted comparison of the two-step and adjacent temporal
+curvatures in the actual signed current pairing remains open.
+Positive cut moments concern an already formed complete-current
+column; transporting the internal W source modification to that cut
+would require the missing full comparison. Neither a bounded scalar
+kernel nor the signed coupling average supplies it.
+
+All 4+3+4+3=14 distinct exact mathematical check groups passed.
+Separate reviewers replayed those same groups; replays add no groups.
+The packet records source and review hashes and the exact commands.
+Hosted bookkeeping and exact-head replay are reported separately
+after execution. No full interacting N=36 compact gauge integral ran.
+
+The unchanged original acceptance allows the original regular
+quotient or the stated controlled residual construction. No new
+complete numerator orientation or admissible mass sequence is proved.
+No B08.3 leaf is completed, including no repeat credit for the
+already credited complete-current supplier. The ledger, criteria,
+weights and both assessments are unchanged:
+
+\[
+40.44+0=40.44,\qquad40.49-40.44=\frac1{20}.
+\]
+
+Signed: ChatGPT, GPT-6 Astra Pro, /root.
+<!-- b08-connected-ward-20261129:end -->

@@ -1,0 +1,42 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/connected_thermal",
+  "proof_sha256": "029cd2c0d6b92a09a9e94df3f680bc0b4776e51885f19d13edbc3b4fb9ff6e78",
+  "script_sha256": "e829c2aa608c21990cd639714c1b5b965585c1f09d4602c763b4e793caf7a6be",
+  "author_groups_replayed": 3,
+  "new_distinct_groups": 0,
+  "results": {
+    "check_full_kernel_ibp": {
+      "complete_source_orders": [
+        "annihilator*density",
+        "density*creator"
+      ],
+      "haar_orientations": [
+        "outgoing_left",
+        "incoming_right"
+      ],
+      "exact_total_derivative_checks": 8,
+      "density_derivative_set_to_zero": false
+    },
+    "check_both_color_product_orders": {
+      "generic_quaternion_product_orders": 2,
+      "all_original_colors": 3,
+      "noncommuting_SU2_triples": 3,
+      "native_full_color_checks": 18,
+      "score_orders_per_orientation": 2,
+      "epsilon_signs": [
+        1,
+        -1
+      ]
+    },
+    "check_scalar_centering_and_original_arcs": {
+      "centered_scalar_kernel": "cosine-I2/I1",
+      "unchanged_leading_scalar": "I2/I1",
+      "original_arcs": [
+        "(t-2)/2",
+        "(N-t-2)/2"
+      ],
+      "no_additional_inverse_beta_shift": true,
+      "all_four_spinor_outputs": true
+    }
+  }
+}

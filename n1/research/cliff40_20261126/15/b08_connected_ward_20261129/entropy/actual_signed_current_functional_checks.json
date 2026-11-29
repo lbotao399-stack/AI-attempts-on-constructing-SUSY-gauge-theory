@@ -1,0 +1,54 @@
+{
+  "input_commit": "2ba2f6970e4f4ab87f25911f5f1dcb94287b9151",
+  "author": "GPT-6 Astra Pro, /root/connected_entropy",
+  "human_operator": "Li Botao",
+  "python": "3.12.14",
+  "sympy": "1.14.0",
+  "exact_check_groups": 4,
+  "checks": [
+    {
+      "name": "complete_clover_and_adjoint_link_distance",
+      "result": "passed",
+      "orientations_per_sign": 4,
+      "plateau_signs": 2
+    },
+    {
+      "name": "complete_clifford_majorana_and_readout",
+      "result": "passed",
+      "spinor_outputs": 4,
+      "magnetic_readouts": [
+        2,
+        -2
+      ]
+    },
+    {
+      "name": "both_thermal_images_and_full_free_gap",
+      "result": "passed",
+      "periods": [
+        {
+          "N": 36,
+          "t": 12,
+          "full_temporal_spin_color_dimension": 432
+        },
+        {
+          "N": 39,
+          "t": 13,
+          "full_temporal_spin_color_dimension": 468
+        }
+      ],
+      "all_four_momenta_in_gap_identity": true
+    },
+    {
+      "name": "exact_inverse_neighborhood_and_sign_margins",
+      "result": "passed",
+      "inverse_error": "18/575",
+      "readout_error": "72/575",
+      "full_neighborhood_error": "19/64",
+      "remaining_sign_margin": "58067/36800 > 3/2"
+    }
+  ],
+  "actual_compact_gauge_integral_evaluated": false,
+  "native_electric_ward_pairing_bound_proved": false,
+  "score_increment": "0",
+  "scope": "Exact finite algebra and constants for the written full-period conditional sign theorem and its actual signed-functional consequence; not formal proof-kernel certification."
+}

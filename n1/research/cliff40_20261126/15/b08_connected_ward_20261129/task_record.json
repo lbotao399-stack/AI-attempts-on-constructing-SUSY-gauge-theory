@@ -1,0 +1,41 @@
+{
+  "task": "cliff40-15",
+  "issue": 149,
+  "route": "wilson_majorana",
+  "milestone": "B08.3",
+  "human_operator": "Li Botao",
+  "actual_ai_system": "GPT-6 Astra Pro",
+  "scientific_input_commit": "2ba2f6970e4f4ab87f25911f5f1dcb94287b9151",
+  "scientific_input_tree": "36706dd80a25bc746d3040e3a9e96902b50e7b57",
+  "parent_pull_request": 166,
+  "parent_branch": "work/149-joint-rg-defect-20261126",
+  "intended_branch": "work/149-connected-ward-20261129",
+  "output_directory": "n1/research/cliff40_20261126/15/b08_connected_ward_20261129",
+  "protected_parallel_pull_request": 206,
+  "protected_parallel_head": "926790a20b0a4c34694dc5d56a027a00891b66a7",
+  "observed_main": "fbff43738c1be9307ca4ab90b6ad1d73aeedc163",
+  "date": "2026-11-29",
+  "timezone": "America/New_York",
+  "input_score": "1011/25",
+  "requested_target": "4049/100",
+  "target_gap": "1/20",
+  "first_missing_estimate": "Signed connected pairing of the complete ordered electric Ward remainder at t=N/3, relative to the actual complete integrated separated current, retaining both arcs, original source orders and electric/magnetic interference.",
+  "constraints": [
+    "Unchanged original acceptance criteria and ledger",
+    "No unmarked absolute norm substitute",
+    "No local-symbol cancellation substitute",
+    "No PR206 mass-response edits",
+    "No overwrite of parallel work"
+  ],
+  "research_lanes": {
+    "haar": "Original full-action Haar pairing and relation to the ordered remainder",
+    "thermal": "Complete signed beta response at both original arcs",
+    "entropy": "Validity of source-normalized signed measure and quantitative comparison"
+  },
+  "dedicated_replay_workflow": ".github/workflows/b08-connected-ward-20261129.yml",
+  "discussion_scope": "Append one signed entry; preserve all 390087 original bytes and their Git blob 98c7e65bdffc5d62e79f804d5a9ec57881dbef39.",
+  "exact_check_groups": 14,
+  "score_increment": "0",
+  "native_remainder_relative_bound_proved": false,
+  "status": "Four bounded results proved and separately reviewed; the native relative estimate and original scored leaves remain open."
+}
