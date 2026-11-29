@@ -1272,3 +1272,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [C14 analytic flat polar construction](20261129_c14_flat_w4_polar/README.md): exact W4 jets and axis matching, bounded scalar and no extra real zeros; curved and finite-stencil claims excluded.
 
 - [E07 paired native vacuum channel](20261129_e07_paired_native_vacuum/README.md): sharpen the analytic denominator floor using exact orientation and staggered parity; no usable tolerance or continuum claim.
+
+- [B08 exact signed mass-response target](20261129_b08_actual_mass_response/README.md): formulation via two copies of the same law and exact staggered symmetry boundary; no local Ward sign bracket inferred.

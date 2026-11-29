@@ -1,0 +1,2 @@
+Command: python3 -B -S packet/verify.py
+AP nearest-neighbor reflection about m=-4 exact; two-replica quotient-rule signs exact
