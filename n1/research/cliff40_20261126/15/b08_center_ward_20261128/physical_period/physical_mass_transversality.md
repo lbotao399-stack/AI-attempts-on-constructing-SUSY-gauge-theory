@@ -38,6 +38,8 @@ On each mass interval in the table below the two pure numerators have opposite s
 
 At $N=39$ the cold 8 / cold 16 pair brackets a root on $[1,11/10]$ in effective odds whenever $1-2^{-53}\le|2592m|\le1$. The normalized numerator is below $-120\cdot10^{-18}$ at odds one and above $60\cdot10^{-18}$ at odds $11/10$. The normalized determinant exceeds $38000\cdot10^{-18}$ on the strip. All 39 [sixteen-sweep endpoint pairs](cold39_sixteen_endpoints.xz) have the heavy-field digest after undoing their time translations. For each projected row the derivative in $2592m$ has magnitude at most $576\cdot1024^2/2592$ by the resolvent identity. The wider interval of width $2^{-50}$ did not close with that bound. The [eight-sweep curve](complete_cold39.xz) uses every origin on all 32 cells.
 
+The [sixteen-sweep full mass curves](cold39_sixteen.xz) extend the odds crossing to every mass in the closed cap. The eight-sweep compressed SHA-256 is `8400f11e442e141556cde705bd01bd65a7f74d511053b90400ab34e577ceac85`. The sixteen-sweep compressed SHA-256 is `13ea33893b7dd5ce072181bd3de159009194a9f12f9b065712e1fe1f28fcd281`. On each of 32 closed mass cells the pure numerator coefficients have opposite signs. Including the center error on each of the six rows, the normalized numerator at odds $1$ is below $-119\cdot10^{-18}$, and at $11/10$ it exceeds $52\cdot10^{-18}$. The normalized denominator throughout that odds strip exceeds $38825\cdot10^{-18}$. The quadratic has exactly one positive odds root. Together with the nonzero mass-coefficient resultant above, this extends the fixed-bare-odds simple-mass-root statement for this pair to the entire cap outside its finite exceptional set. [All-origin interval replay](replay_transverse_cap.py)
+
 For the first pair the fixed bare hot-to-cold odds needed at a root exceed $(2/3)\exp[(123/100)36^4]$. The [action and Pfaffian comparison](../reviews/physical_orbit_odds.md) already proves the stated exponent for the fixed lifts before deducting the hot-center entropy correction.
 
 The Wilson-weighted bare odds at a zero are $u_*(m)=r_*(m)Z_1^{\rm f}(m)/Z_2^{\rm f}(m)$. They are real analytic on each verified mass interval. A constant odds root would annihilate both $Q_0$ and $Q_1$, contradicting the nonzero resultant. Moreover the opposite pure signs at one mass give a nonzero odds discriminant. If $P$ and $\partial_z P$ shared a root over an algebraic closure of $\mathbb C(z)$, its local analytic odds branch away from the discriminant would have derivative zero, so would give exactly such a constant root. Consequently $\operatorname{Res}_u(P,\partial_zP)$ is a nonzero polynomial of degree at most $4D-2$. At a target outside its finite zero set,
@@ -74,3 +76,12 @@ python3 -B replay_heavy_orbit.py
 python3 -B replay_transverse_cap.py
 python3 -B ../reviews/replay_fixed_mass_fixture.py
 ```
+
+### The two measured period-39 cold orbits
+
+The eight- and forty-eight-sweep cold fields bracket **two** positive effective odds roots at every target in the cap. All 78 primal curves and both sets of 39 dual solves share their respective untranslated field hashes. In the notation of the [independent projective-derivative proof](../reviews/double_odds.md), with $x=2592m$, $A+Br+Cr^2$ the odds numerator, and $d$ its Ward denominator, the two effective roots are in $(15/100,17/100)$ and $(154/100,159/100)$. At each root put $M_\pm=2592r_\pm|\partial_r p|/d$. The respective fixed-bare-odds absolute slopes are $M_\pm|(\log u_\pm)'|$. Therefore the larger slope is at least
+$$
+ \frac{2ACB'-B(CA'+AC')}{AC\sqrt{B^2-4AC}}\,
+ \frac1{1/M_-+1/M_+}>\frac1{23}.
+$$
+The numerator in braces in the independent proof lies strictly between $19\cdot10^{-45}$ and $24\cdot10^{-45}$ on all 512 exact cells. This replay uses both [the eight-sweep duals](cold39_eight_duals.xz) and [the forty-eight-sweep duals](cold39_fortyeight_duals.xz). The latter archive SHA-256 is `40faf26624b6ef2e6d1e654ba08c8c4263ee75daa65652e827601a773bb875f4`. Both roots have positive physical denominator and each prescribed target still admits nested open restrictions. [Exact two-dual calculation](../reviews/replay_full_dual_slope.py)

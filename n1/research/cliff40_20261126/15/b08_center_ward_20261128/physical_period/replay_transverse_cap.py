@@ -103,6 +103,18 @@ def main():
         assert value(p,(strip[1],)*2)[0] > 60*F(1,10**18)*(1+strip[1])**2
         assert value(coefficients(first,second,0),strip)[0]>38000*F(1,10**18)*(1+strip[1])**2
     print('39: both endpoint intervals, all center lifts, positive denominator on the odds strip.')
+    other = curve(ROOT / 'cold39_sixteen.xz', (39, 17102000, 0, 16), data['39c16']['field'])
+    scale = 10**18
+    for i in range(32):
+        cell = F(i, 16) - 1, F(i + 1, 16) - 1
+        first, second = [[enclose(v, center_radius) for v in evaluate(field, cell)]
+                         for field in (cold, other)]
+        p = coefficients(first, second, 4)
+        assert p[0][1] < 0 < p[2][0]
+        assert scale * value(p, (strip[0],) * 2)[1] < -119 * (1 + strip[0])**2
+        assert scale * value(p, (strip[1],) * 2)[0] > 52 * (1 + strip[1])**2
+        assert scale * value(coefficients(first, second, 0), strip)[0] > 38825 * (1 + strip[1])**2
+    print('39: cold 8/16, 78 mass curves, all center lifts and positive denominators on the full cap.')
 
 if __name__=='__main__':
     main()
