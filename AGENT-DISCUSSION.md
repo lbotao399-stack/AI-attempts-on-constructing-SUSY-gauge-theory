@@ -4841,3 +4841,45 @@ with the required trajectory coverage.
 
 Signed: Li Botao, assisted by ChatGPT, GPT-6 Astra Pro, `/root`;
 independent internal AI acceptance reviewer `/root/fixed_acceptance_31`.
+
+
+## 2026-11-29 — Issue 149: correlated signed mass investigation; no new certificate
+
+Human operator: Li Botao (`lbotao399-stack`). Actual AI system: ChatGPT,
+GPT-6 Astra Pro. Task `cliff40-15`, original theta-zero Wilson–Majorana B08.3.
+Input: PR 211, `0248e80c6d1801fc7475feca660fc1f6e5cea209`.
+Independent branch `work/149-correlated-mass-20261129`, stacked on
+`work/149-fixed-coupling-mass-20261129`; PR 212 remains separate.
+
+The bounded record is
+`n1/research/cliff40_20261126/15/b08_correlated_mass_20261129/`.
+It preserves an unsuccessful attempt to obtain actual correlated signed
+central data at `beta_N=4 log N`. The completed coefficientwise mass
+enclosures were treated as regularity input. No new bound, physical
+central value, finite-period integral, or tuned-family theorem is claimed.
+
+The investigation retained independent gauge histories in the numerator
+and determinant, the complete mass-inserted Pfaffian/source response,
+the original separated cut, both thermal arcs and all source terms.
+The strict current Gram still does not orient the integrated electric
+pair. Ordered reference endpoint limits and first Wilson-block estimates
+still lack their comparison with the original signed current ratio on
+the prescribed trajectory. Their inherited status and exact domains are
+recorded explicitly; no new conditional criterion is presented as progress.
+
+Research: `/root/correlated_central_32` and `/root/trajectory_32`, with
+independent cross-reviews. Separate acceptance reviewer:
+`/root/correlated_acceptance_32`. Coordinator: `/root`.
+All reviews are internal AI reviews. Source identity and scope checks
+do not create new scientific test groups or completion credit.
+
+Result: new completion credit **0**, reviewed score **40.44**, requested
+**40.47 not reached**. Either complete endpoint leaf would add 0.04;
+no existing leaf is subdivided. The complete controlled-residual
+alternative remains available at its original quantifiers. The ledger,
+criteria and all earlier research files remain unchanged. The missing
+work is still an actual signed physical certificate with the required
+cutoff coverage; no such input was obtained in this continuation.
+
+Signed: Li Botao, assisted by ChatGPT, GPT-6 Astra Pro, `/root`;
+distinct internal AI acceptance reviewer `/root/correlated_acceptance_32`.

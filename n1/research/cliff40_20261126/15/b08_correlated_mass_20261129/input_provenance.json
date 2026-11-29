@@ -1,0 +1,34 @@
+{
+  "input_commit": "0248e80c6d1801fc7475feca660fc1f6e5cea209",
+  "input_tree": "29b9ff385494cdc23b10cad365992027c0974c57",
+  "input_tree_truncated": false,
+  "input_blob_count": 3659,
+  "source_blobs": {
+    "n1/milestones/B08_refinement_1_5.md": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+    "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/original_scalar_residual_certificate.md": "9bd4840d41425387960150445cc9ffd27f09ee9f",
+    "n1/research/cliff40_20261126/15/b08_fixed_coupling_mass_20261129/response/raw_polynomial_mass_enclosures.md": "4e4fb9840a6fc44de8fde75dd6e794068e6aa700",
+    "n1/research/cliff40_20261126/15/b08_signed_mass_response_20261129/acceptance/acceptance_input_excerpt.json": "addcb758755a075b11738f1e56133ff85cc75878",
+    "n1/research/cliff40_20261126/15/b08_signed_mass_response_20261129/mass_response/complete_integrated_mass_response.md": "8332761b54d4d15f704bfa08fb904b2a934a8242",
+    "n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md": "49fd560fd968239f5afb3151bdc0604fcf739097",
+    "n1/research/cliff40_20261126/15/b08_massive_endpoints_20261128/reference/fixed_mass_reference_endpoints.md": "34942bc9355fc7d790c9d44631b6d6e848164808",
+    "n1/research/cliff40_20261126/15/b08_massive_endpoints_20261128/reference/inputs/all_period_reference_determinant.md": "c239929abce5b30522320ee2889c30b3a3b1fab8",
+    "n1/research/cliff40_20261126/15/b08_tuning_existence_20261128/scope/fixed_coupling_tuning_strategy.md": "c50d56a21cbe1e96c545cdb8fcd14a788087e7ac",
+    "n1/research/cliff40_20261126/15/joint_domain/complete_mass_recentering.md": "17ac6f29e29976770db3f989dff9f553c019c93e",
+    "n1/research/cliff40_20261126/15/b08_physical/determinant/sources/ward_mass_tail.md": "b76074cd08556c933ce9cc989f2ac9df7c6b0726",
+    "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/original_ward_common_zero_geometry.md": "878b4443251dbf02417eccb338b9781de718b051"
+  },
+  "exact_source_copies": 7,
+  "distinct_copied_source_paths": 6,
+  "protected_input_blobs": {
+    "n1/milestones/ledger.json": "907edb7ca9bf348b5ca547bb87503470527a657d",
+    "n1/milestones/assessment.json": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+    "n1/milestones/B08_refinement_1_5.md": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+    "coordination/assessment.json": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+    "AGENT-DISCUSSION.md": "7f33932c6c50588df0d9fe8a87b496e42cb898ea"
+  },
+  "new_scientific_groups": 0,
+  "physical_integrals_evaluated": 0,
+  "accepted_increment": "0",
+  "reviewed_score": "40.44",
+  "scope": "Source-copy bytes checked by exact hashes and all twelve cited paths matched to the full fetched input tree. These are provenance checks, not scientific tests or new physical results."
+}

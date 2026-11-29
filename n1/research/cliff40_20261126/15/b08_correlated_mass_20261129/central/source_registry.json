@@ -1,0 +1,28 @@
+{
+  "input_commit": "0248e80c6d1801fc7475feca660fc1f6e5cea209",
+  "input_tree": "29b9ff385494cdc23b10cad365992027c0974c57",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/correlated_central_32",
+  "sources": [
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_signed_mass_response_20261129/mass_response/complete_integrated_mass_response.md",
+      "local_path": "inputs/complete_integrated_mass_response.md",
+      "git_blob": "8332761b54d4d15f704bfa08fb904b2a934a8242",
+      "bytes": 12041,
+      "sha256": "4169497dcc5505eb419bbf17be8fee37565f5ce734b32d96a77642eaec9c1fcf"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/original_scalar_residual_certificate.md",
+      "local_path": "inputs/original_scalar_residual_certificate.md",
+      "git_blob": "9bd4840d41425387960150445cc9ffd27f09ee9f",
+      "bytes": 12292,
+      "sha256": "4389968b76d450e6d8c67545a6c9fb26f614601d6ab19b623380cfd54b35253c"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md",
+      "local_path": "inputs/original_electric_magnetic_derivative_gram.md",
+      "git_blob": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "bytes": 21857,
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df"
+    }
+  ]
+}

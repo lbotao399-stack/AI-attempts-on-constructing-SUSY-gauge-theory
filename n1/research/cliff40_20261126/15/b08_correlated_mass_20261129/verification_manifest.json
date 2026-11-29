@@ -1,0 +1,102 @@
+{
+  "input_commit": "0248e80c6d1801fc7475feca660fc1f6e5cea209",
+  "input_tree": "29b9ff385494cdc23b10cad365992027c0974c57",
+  "record_kind": "Unsuccessful research investigation; all formulas retain inherited scope",
+  "new_scientific_groups": 0,
+  "physical_integrals_evaluated": 0,
+  "accepted_increment": "0",
+  "reviewed_score": "40.44",
+  "target_score": "40.47, not reached",
+  "files": {
+    "README.md": {
+      "bytes": 3799,
+      "sha256": "7a98fb12f8dec2b3fbe03b2b3160f456e2e8f72e948f4b5ecf08915a28b1ddf0",
+      "git_blob": "19828d40ad3491425494024e90c03fae2df53cc0"
+    },
+    "WORK_PACKET.md": {
+      "bytes": 1951,
+      "sha256": "1cb43da442c67062aaeca21565d82a369cb3ed7a7607385fcd05104110fac111",
+      "git_blob": "d5ffdef7acd9fec83285495756ac2195dfaceacc"
+    },
+    "acceptance/correlated_central_acceptance.md": {
+      "bytes": 6818,
+      "sha256": "725c721e95cbc23fa5e517327a9e3b5e4fa295881a5499b0f79230031931bf3f",
+      "git_blob": "cdcd9fb6e5234a9319d23067804fbf7d975f616f"
+    },
+    "acceptance/final_research_scope_review.md": {
+      "bytes": 6364,
+      "sha256": "e8e574125ff63b8e154cc945526e6efb955cfe5b5f41a166028be394aafeeffe",
+      "git_blob": "bcdb04e63a59de6f531fab01b6f9cfb33c3f478f"
+    },
+    "acceptance/inputs/B08_refinement_1_5.md": {
+      "bytes": 15408,
+      "sha256": "38143a323e75d2f868cf3577ba5c2b6122204baf823ff10b6aee791e19d967b0",
+      "git_blob": "1628fa0e681cff975e6491bd3547c0bd7790a360"
+    },
+    "acceptance/inputs/acceptance_input_excerpt.json": {
+      "bytes": 26670,
+      "sha256": "af7447020e1dd7ec9521a94c9197c3b8f18ce0ffaa7346a45023574756902f29",
+      "git_blob": "addcb758755a075b11738f1e56133ff85cc75878"
+    },
+    "acceptance/inputs/original_scalar_residual_certificate.md": {
+      "bytes": 12292,
+      "sha256": "4389968b76d450e6d8c67545a6c9fb26f614601d6ab19b623380cfd54b35253c",
+      "git_blob": "9bd4840d41425387960150445cc9ffd27f09ee9f"
+    },
+    "acceptance/inputs/raw_polynomial_mass_enclosures.md": {
+      "bytes": 10109,
+      "sha256": "82dbbf12f9a29e5de16bdd50ef3bc88ca70ebeb0714365786109274e4988d1ea",
+      "git_blob": "4e4fb9840a6fc44de8fde75dd6e794068e6aa700"
+    },
+    "acceptance/source_registry.json": {
+      "bytes": 2083,
+      "sha256": "03c7f64071f9b0540964e0c9739be6f15f8c4fb1dfac1c3b3c64ae9bda790190",
+      "git_blob": "d3ca97059aad4bdc8dce4fd8ee225399b35ed3fa"
+    },
+    "central/correlated_signed_central_research.md": {
+      "bytes": 6743,
+      "sha256": "07e00b13ddabc7db4d501e92ebbd77c6c5981ccf3f125412dcd0d90826083f69",
+      "git_blob": "148d57ee6477f60a57c83d8106abaf7917bcb4c8"
+    },
+    "central/inputs/complete_integrated_mass_response.md": {
+      "bytes": 12041,
+      "sha256": "4169497dcc5505eb419bbf17be8fee37565f5ce734b32d96a77642eaec9c1fcf",
+      "git_blob": "8332761b54d4d15f704bfa08fb904b2a934a8242"
+    },
+    "central/inputs/original_electric_magnetic_derivative_gram.md": {
+      "bytes": 21857,
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df",
+      "git_blob": "49fd560fd968239f5afb3151bdc0604fcf739097"
+    },
+    "central/inputs/original_scalar_residual_certificate.md": {
+      "bytes": 12292,
+      "sha256": "4389968b76d450e6d8c67545a6c9fb26f614601d6ab19b623380cfd54b35253c",
+      "git_blob": "9bd4840d41425387960150445cc9ffd27f09ee9f"
+    },
+    "central/review_trajectory_investigation.md": {
+      "bytes": 4934,
+      "sha256": "c6963fee8b2f15bff84873d98effec788fa5cb3cd9d32d02abde83661195989a",
+      "git_blob": "6e2d06ae7619ac7f96e5b3e5b1b1dfd109361409"
+    },
+    "central/source_registry.json": {
+      "bytes": 1391,
+      "sha256": "aa0c0d7cfe249988b58fc0fa3cd9c16dd8c8dd54ad995fd31120005641a1fabf",
+      "git_blob": "0165ba91a433aab86654a1a4b8246c9dbc877377"
+    },
+    "input_provenance.json": {
+      "bytes": 2817,
+      "sha256": "0f45f652310cb86a878006344c0c81ea96f54033a87f2e3375c3c152c834e7a5",
+      "git_blob": "e4a8f1dd0daf09a96b1e3de90b52e22df98e3a95"
+    },
+    "trajectory/fixed_trajectory_investigation.md": {
+      "bytes": 8114,
+      "sha256": "8dcb92df2f9fd76d1cd0813c10d2a51050286188d9732c3d1f3c9cf31e283809",
+      "git_blob": "6305e4529948db80597ef79ecdffd997cb82f0cd"
+    },
+    "trajectory/review_central_investigation.md": {
+      "bytes": 4508,
+      "sha256": "707177bab70952df88f44ccf20a6d61ae6fd0be649fffc20d4475fae605282bb",
+      "git_blob": "1af2789e427f03e72ab0c8df859c296ea2fb3a22"
+    }
+  }
+}
