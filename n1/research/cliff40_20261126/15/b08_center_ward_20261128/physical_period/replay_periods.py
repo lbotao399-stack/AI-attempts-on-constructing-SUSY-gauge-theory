@@ -7,8 +7,6 @@ import json
 from pathlib import Path
 import zlib
 
-import numpy as np
-from conditional import read_records, summarize
 
 HERE=Path(__file__).resolve().parent
 
@@ -67,6 +65,8 @@ def check_mixtures(fields):
 
 
 def summarize_file(path):
+    import numpy as np
+    from conditional import read_records, summarize
     fields=defaultdict(dict)
     with gzip.open(path,'rb') as archive:
         for line in archive:

@@ -64,3 +64,9 @@ The [two-pulse construction](translated_flux.md) has exact mass ratio $(1+m-(1+m
 The [one-bond cylinder estimates](ward_fibers.md) can be replayed with `python3 -B replay_fibers.py temporal_bond_fibers.xz`. The [eight pairs of endpoint records](temporal_bond_fibers.xz) include the twelve point-source solves and contractions with all three sinks.
 
 The [local mass-profile bound](mass_profile.md) applies on the unrestricted gauge space, before or after an October observation. Its exponent counts the sites where the mass changes. [Independent review](../reviews/mass_profile.md)
+
+The [four-translation certificate](center_root.md) gives a unique mass zero on the measured non-Abelian field after integrating every fundamental center sign. The [rotating-flux projection](center_lifts.md) integrates the same center variables on an open adjoint event at every admitted period.
+
+Averaging the [complete spacetime orbit](complete_orbit.md) of the same measured field gives a strictly negative numerator and denominator throughout the cap, also after the stated October observations. Its ratio exceeds $17/50$ on the full open orbit neighborhood.
+
+The [two Cartan constructions](../reviews/full_orbit.md) give both signs of the mass-ratio slope on complete translation orbits, including the original point source. The [exact center-price fixture](check_surface_prices.py) also checks the Wilson plaquette energy and both cube iterations on noncommuting dyadic unit quaternions.

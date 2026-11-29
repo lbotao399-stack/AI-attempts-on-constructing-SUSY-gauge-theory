@@ -401,6 +401,22 @@ public:
         return result;
     }
 
+    std::array<double,3> sink_norms(const Lattice& l,int spin) const {
+        if(grid!=&l || spin<0 || spin>=4 || !environment_ok())
+            throw std::runtime_error("Invalid sink norm input");
+        std::array<double,3> squared{};
+        for(const auto& site:slices) {
+            for(int ch=0;ch<3;++ch) for(int leaf=(ch?2:1);leaf<=(ch?3:1);++leaf)
+                for(int s=0;s<4;++s) for(int c=0;c<3;++c) {
+                    auto row=entry(site[leaf],ch,spin,s,c);
+                    if(ch) row=half(row);
+                    squared[ch]=up(squared[ch]+norm_squared_upper(row));
+                }
+        }
+        for(auto& value:squared) value=up(std::sqrt(value));
+        return squared;
+    }
+
     void mass_term(const Lattice& l,int col,int degree,const Field& iterate,const Field* previous) {
         if(mass_sign!=0 || col<0 || col>=4 || degree<0 || (degree==0)!=(previous==nullptr) ||
            (grid && grid!=&l) || iterate.size()!=static_cast<std::size_t>(l.volume) ||

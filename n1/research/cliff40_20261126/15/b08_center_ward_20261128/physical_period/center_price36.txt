@@ -1,0 +1,7 @@
+center 36 16000320 0 8 face 0x1.8b526eb375d45p-2 cube_pair 0x1.0c5be56d884a2p-1 bond_sum 0x1.2400370e62324p+2 nonpositive_lower 0
+surface_price 1 0x1.237d83d49ca35p-1
+surface_price 2 0x1.4f1efe010043fp-1
+surface_price 4 0x1.7673b1163b355p-1
+surface_price 8 0x1.825adffac064ap-1
+surface_price 16 0x1.828913efb8ddp-1
+surface_price 32 0x1.8289422e1d91bp-1 untranslated_sha256 3b442a6acc75fe6fa95a206c67e683ca883ae673372d924cff67467979a6ee98

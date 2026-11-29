@@ -30,6 +30,9 @@ int main(int argc,char** argv) {
         }
         cert.add_column(lattice,col,x);
         if(std::getenv("WARD_TEST_SINK_BOUNDS")) {
+            std::cout<<"sink_norms "<<col<<std::hexfloat;
+            for(double v:cert.sink_norms(lattice,col)) std::cout<<" "<<v;
+            std::cout<<std::defaultfloat<<"\n";
             std::cout<<"sink_bounds "<<col<<std::hexfloat;
             for(double v:cert.sink_bounds(lattice,x)) std::cout<<" "<<v;
             std::cout<<std::defaultfloat<<"\n";

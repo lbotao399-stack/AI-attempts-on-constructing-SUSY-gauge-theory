@@ -90,10 +90,14 @@ def fixture(path, side, mass_sign=1):
     for col in range(4):
         stored[3*col, col] = rounded(stored[3*col, col]+sp.Rational(1, 2**39))
     sink_squares = [[] for _ in range(4)]
+    sink_norm_squares = [[] for _ in range(4)]
     for channel, matrices in enumerate((chi, mixing, [x*gamma[0] for x in chi])):
         row = sp.Matrix(4,12,lambda i,j: matrices[j%3][i,j//3])
         slab = stored[12:24,:] if channel==0 else (stored[24:36,:]-stored[:12,:])/2
         entries = -side**3*row*slab
+        for spin in range(4):
+            squared=sum(sp.Abs(v)**2 for v in row.row(spin))*side**3
+            sink_norm_squares[spin].append(squared if channel==0 else squared/2)
         for col in range(4):
             sink_squares[col].extend(sp.simplify(abs(entries[spin,col])**2) for spin in range(4))
     residual = rhs-dw*stored
@@ -137,7 +141,7 @@ def fixture(path, side, mass_sign=1):
                 v=sp.Matrix(loop[1:])
                 gram+=v*v.T
     second=(gram.trace()**2-(gram*gram).trace())/2
-    return values, norm_squared, second/(32*gram.trace()), sink_squares
+    return values, norm_squared, second/(32*gram.trace()), sink_squares, sink_norm_squares
 
 
 def main():
@@ -150,7 +154,7 @@ def main():
     args = parser.parse_args()
     with tempfile.TemporaryDirectory() as tmp:
         root = Path(tmp)
-        values, residuals, gap, sink_squares = fixture(root/"input", args.side, args.spatial_endpoint or 1)
+        values, residuals, gap, sink_squares, sink_norm_squares = fixture(root/"input", args.side, args.spatial_endpoint or 1)
         flags = ["-fopenmp"] if args.openmp else []
         subprocess.run([args.cxx, "-std=c++17", "-O2", "-fno-fast-math", "-ffp-contract=off",
                         *flags, str(HERE/"certify_fixture.cpp"), "-o", str(root/"test")], check=True)
@@ -166,12 +170,17 @@ def main():
             assert 0 <= gap-lower < sp.Rational(1,10**12) and lower > sp.Rational(1,2592)
             print(f"Spatial gap bound encloses the rational fixture from below: {gap}")
         for col in range(4):
+            tag,index,*bounds=lines.pop(0).split()
+            assert tag=="sink_norms" and int(index)==col and len(bounds)==3
+            for squared,bound in zip(sink_norm_squares[col],bounds):
+                value=sp.Rational(float.fromhex(bound))**2
+                assert squared<=value<squared+sp.Rational(1,10**6)
             tag, index, *bounds=lines.pop(0).split()
             assert tag=="sink_bounds" and int(index)==col and len(bounds)==12
             for squared, bound in zip(sink_squares[col], bounds):
                 upper=sp.Rational(float.fromhex(bound))
                 assert squared <= upper**2 < squared+sp.Rational(1,10**9)
-        print("48 exact complex sink magnitudes enclosed")
+        print("12 exact sink norms and 48 exact complex sink magnitudes enclosed")
         assert len(lines) == 7
         for col, line in enumerate(lines[:4]):
             label, index, upper = line.split()

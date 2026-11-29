@@ -1,15 +1,15 @@
 """Rigorous polynomial enclosures on the full bare-mass cap for each signed Ward row."""
 import argparse
 import base64
-from collections import defaultdict
 from fractions import Fraction as F
 import lzma
 import math
+import re
 from pathlib import Path
 import zlib
 
 from replay_bond import sqrt_upper
-from replay_periods import cross, determinant
+from replay_periods import cross
 
 
 def add(a,b):
@@ -33,7 +33,15 @@ def parse_curve(raw):
     h=F(float.fromhex(gap))-F(1,2592)
     assert h>0
     terms={}
+    sinks={}
     for line in lines:
+        if line.startswith('mass_sink '):
+            _,col,*values=line.split()
+            k=int(col)
+            assert k not in sinks and 0<=k<4 and len(values)==3
+            sinks[k]=tuple(F(float.fromhex(w)) for w in values)
+            assert all(v>=0 for v in sinks[k])
+            continue
         name,col,j,*words=line.split()
         assert name=='mass_term' and len(words)==8
         k=int(col),int(j)
@@ -54,14 +62,20 @@ def parse_curve(raw):
                     readout=add(readout,mul_const(interval,-1 if gamma and col>=2 else 1))
                 projected.append(readout)
         coeff.append(projected)
-    residual=F(0)
-    tangent=F(0)
+    if sinks:
+        assert set(sinks)==set(range(4))
+    else:
+        sinks={col:(12*sqrt_upper(F(n**3)),)*3 for col in range(4)}
+    errors=[F(0)]*3
+    slopes=[F(0)]*3
     for col in range(4):
         tail=terms[col,degree][1]/2592
-        residual+=sum(terms[col,j][0] for j in range(degree+1))+tail
-        tangent+=sum(j*terms[col,j][0] for j in range(1,degree+1))+(degree+1)*tail
-    norm=12*sqrt_upper(F(n**3))
-    return key,(coeff,norm*residual/h,norm*(tangent/h+residual/(2592*h*h)))
+        residual=sum(terms[col,j][0] for j in range(degree+1))+tail
+        tangent=sum(j*terms[col,j][0] for j in range(1,degree+1))+(degree+1)*tail
+        for ch,norm in enumerate(sinks[col]):
+            errors[ch]+=norm*residual/h
+            slopes[ch]+=norm*(tangent/h+residual/(2592*h*h))
+    return key,(coeff,errors,slopes)
 
 
 def evaluate(curve,t,derivative=False):
@@ -72,19 +86,28 @@ def evaluate(curve,t,derivative=False):
         acc=(F(0),F(0))
         for j in range(len(coeff)-1, int(derivative)-1, -1):
             acc=add(cross(t,acc),mul_const(coeff[j][i],j if derivative else 1))
-        radius=grad_err if derivative else err
+        radius=(grad_err if derivative else err)[i//2]
         values.append(add(acc,(-radius,radius)))
     return values
 
 
-def read_curves(path):
+def read_curves(path, require_digest=False):
     curves={}
+    digests={}
     with lzma.open(path,'rb') as f:
         for line in f:
             packed,crc=line.split()
             raw=zlib.decompress(base64.b64decode(packed,validate=True))
             assert zlib.crc32(raw)==int(crc)
+            digest=None
+            if raw.startswith(b'untranslated_sha256 '):
+                identity,raw=raw.split(b'\n',1)
+                digest=identity.split()[1]
+                assert re.fullmatch(b'[0-9a-f]{64}',digest)
+            if require_digest:
+                assert digest is not None
             key,curve=parse_curve(raw)
+            assert digests.setdefault(key[:-1],digest)==digest
             assert key not in curves
             curves[key]=curve
     assert curves

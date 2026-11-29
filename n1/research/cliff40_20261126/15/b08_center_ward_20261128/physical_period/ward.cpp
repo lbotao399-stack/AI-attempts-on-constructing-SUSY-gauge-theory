@@ -192,6 +192,12 @@ void mass_curve(const Lattice& l,int degree,double tol,int limit,double spatial_
             Field x(l.volume);
             solve(d,rhs,x,tol,limit);
             cert.mass_term(l,col,j,x,j==0 ? nullptr : &previous);
+            if(j==0 && std::getenv("WARD_CURVE_SINK_NORMS")) {
+                auto bounds=cert.sink_norms(l,col);
+                std::cout<<"mass_sink "<<col<<std::hexfloat;
+                for(double x:bounds) std::cout<<" "<<x;
+                std::cout<<std::defaultfloat<<std::endl;
+            }
             if(j<degree) {
                 previous.swap(x);
                 #pragma omp parallel for schedule(static)
