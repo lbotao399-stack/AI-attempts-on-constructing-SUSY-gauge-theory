@@ -1254,3 +1254,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - [C15 scalar observations versus fixed fine fibers](20261129_c15_scalar_observation_identifiability/README.md): exact hidden-fiber non-identifiability for the projected scalar source; no claim about all native observations.
 
 - [E07 physical denominator versus overlap probe](20261129_e07_physical_denominator/README.md): exact heat decomposition, strict missing projected mass, and no structural ordering of the uncorrected probe.
+
+- [C15 first coarse kinetic gap](20261129_c15_coarse_gap_native_control/README.md): exact native pointwise counterexample and sufficient gap criterion for the genuine averaged law.

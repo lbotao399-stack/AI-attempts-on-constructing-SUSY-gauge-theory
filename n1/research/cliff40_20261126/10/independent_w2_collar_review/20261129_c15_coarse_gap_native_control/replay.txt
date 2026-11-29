@@ -1,0 +1,4 @@
+Command: python3 -I -B packet/verify.py
+native pointwise next eigenvalue 0 0 bare-Q4 1/54
+native pointwise next eigenvalue -1/64 -1/63 bare-Q4 5/1728
+verified 26244 fine directed links, 633 coarse transports, exact Schur energy
