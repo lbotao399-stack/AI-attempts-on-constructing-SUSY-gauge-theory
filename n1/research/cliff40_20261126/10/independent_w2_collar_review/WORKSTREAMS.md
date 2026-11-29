@@ -1234,3 +1234,5 @@ Two evidence commits, 35 changed paths (14 Python) relative to de7ae115 before t
 - 2026-11-29 10:50 +08: C16 [rooted October path-length tail](c16_october_rooted_path_tail/README.md); preserves path-root support and characterizes small-margin tightness; no actual all-depth transfer asserted.
 
 - [C15 interacting scalar-body local influence](20261129_c15_interacting_body_local_influence/README.md): exact conditional rooted bound and a gauge-invariant volume counterexample; no claim of a supplied W5 body or formal closure.
+
+- [C15 independent fine-fiber forest pressure](20261129_c15_forest_pressure/README.md): quantitative connected-Wick/tree zero-free and marked covariance criteria before normalization; physical all-field budgets remain open.

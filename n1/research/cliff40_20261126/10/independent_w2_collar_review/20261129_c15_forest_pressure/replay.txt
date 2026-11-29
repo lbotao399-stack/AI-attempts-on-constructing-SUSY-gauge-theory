@@ -1,0 +1,19 @@
+Command: python3 -I -B packet/verify.py
+connected 1 2
+connected 2 -5
+connected 3 18
+connected 4 18
+connected 5 -50
+connected 6 72
+weighted-Pruefer 2 1
+weighted-Pruefer 3 6
+weighted-Pruefer 4 72
+weighted-Pruefer 5 1320
+weighted-Pruefer 6 32760
+weighted-Pruefer 7 1028160
+marked-connected 1 (2, 0)
+marked-connected 2 (-5, 1)
+marked-connected 3 (18, 3)
+marked-connected 4 (18, 21)
+marked-connected 5 (-50, -90)
+marked-connected 6 (72, 383)
