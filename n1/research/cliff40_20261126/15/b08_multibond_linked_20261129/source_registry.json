@@ -1,0 +1,140 @@
+{
+  "input_commit": "5be18345136d54ed9076afb64c3822e7cf10fec5",
+  "input_tree": "ec43d70fa22ba1d915efc63eeb0789fd67850b37",
+  "source_records": [
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_connected_ward_20261129/haar/native_ordered_kernel_pairing.md",
+      "git_blob_sha": "da0a4a7868da808cc88b07388d1d7422840bf01d",
+      "bytes": 14897,
+      "sha256": "029cd2c0d6b92a09a9e94df3f680bc0b4776e51885f19d13edbc3b4fb9ff6e78"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_native_transport_20261129/physical/native_signed_force_pairing.md",
+      "git_blob_sha": "8524ffdc399512f358ec09c21c712990f25b5316",
+      "bytes": 18761,
+      "sha256": "9ae8a1b479fe16624b161e1065cd8fabc54a27bbc60a79a121a51a374bd50731"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_native_transport_20261129/ward/full_density_first_derivative_reduction.md",
+      "git_blob_sha": "2c2604ebfb4be5da4ebad048cc775dfffc0faf45",
+      "bytes": 15612,
+      "sha256": "c6f48e5971dd47a640a0db3a4d1a3e0848f61e3b6983b85232a62aa15668ec3d"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_native_transport_20261129/kernel/native_full_source_one_link_reduction.md",
+      "git_blob_sha": "7a1b31178622948e6b2859eb7f214d84f04a160d",
+      "bytes": 22415,
+      "sha256": "7744e8a8f85b93df098bededcb864ef801414c853cafa564eb83cffa0f26afbe"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_native_transport_20261129/reviews/distinct_acceptance_review.md",
+      "git_blob_sha": "6d700a897fc41f4dab332103e2796d7f045dbd28",
+      "bytes": 12458,
+      "sha256": "ea39669513b4b39959cd6954803eac5163c9f31c3a7714ce7672e30345359787"
+    },
+    {
+      "repository_path": "n1/research/intrinsic_covariance_20261125/local_mass_sources.md",
+      "git_blob_sha": "e6b20fe67c6b3eb77cd533cd5a42bbae62d88544",
+      "bytes": 19112,
+      "sha256": "64878b8b104f2fb50bb86ee2108def0a451ca90deca360361dc779c6c8ca8119"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/normalization/actual_current_logarithmic_normalization.md",
+      "git_blob_sha": "6ddfebdf8bf9503cf610cc08bca8af00546bdbca",
+      "bytes": 22260,
+      "sha256": "1fec807efe643cbd79644f564f2e6354aa1089f536d3b9082c19aa7e597f38cc"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_ordered_current_20261129/thermal/inputs/source_transfer_theorem.md",
+      "git_blob_sha": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "bytes": 23939,
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_ordered_current_20261129/physical/inputs/current_and_ward.md",
+      "git_blob_sha": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_weighted_current_20261129/ward/complete_defect_cancellation.md",
+      "git_blob_sha": "b05d5298e8fc456414248679a9b1b04bddc4a0ae",
+      "bytes": 11197,
+      "sha256": "6707253363db283b53b40cb89bb6c33e3c0dc581c3159c782530fe0783aee0eb"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_connected_ward_20261129/entropy/actual_signed_current_functional.md",
+      "git_blob_sha": "7b316b12bf7c4dd6dda04347465778d1bfc807ea",
+      "bytes": 16462,
+      "sha256": "979da21a54b5d880ae4c20097040cb2f0849e96d52b4b0c6f0d065e75ff40a5d"
+    },
+    {
+      "repository_path": "n1/milestones/ledger.json",
+      "git_blob_sha": "907edb7ca9bf348b5ca547bb87503470527a657d",
+      "bytes": 1780354,
+      "sha256": "fd8d4af58a233870fd3957636a801ab80639591d13c56aea4213d31c8b14297e"
+    },
+    {
+      "repository_path": "n1/milestones/B08_refinement_1_5.md",
+      "git_blob_sha": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+      "bytes": 15408,
+      "sha256": "38143a323e75d2f868cf3577ba5c2b6122204baf823ff10b6aee791e19d967b0"
+    },
+    {
+      "repository_path": "n1/milestones/workflow.md",
+      "git_blob_sha": "7586399206bc99972c833f4201fedf31ccc46831",
+      "bytes": 16962,
+      "sha256": "4e14a39dc2d8468787f6f9caf1c49f91aa4dd76d6ca9bce7cf741692b89d0bc1"
+    },
+    {
+      "repository_path": "n1/milestones/obstructions.md",
+      "git_blob_sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "bytes": 43674,
+      "sha256": "a7642c0968860bdae97099cbf697e9c44e0ca7486a31ee5de0695bf3540dc710"
+    },
+    {
+      "repository_path": "n1/milestones/assessment.json",
+      "git_blob_sha": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "bytes": 19935,
+      "sha256": "f0f123fa53f33598a67d0107a0eca899552d0a9cd756d60f76f276d54f7ed56c"
+    },
+    {
+      "repository_path": "coordination/assessment.json",
+      "git_blob_sha": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "bytes": 19935,
+      "sha256": "f0f123fa53f33598a67d0107a0eca899552d0a9cd756d60f76f276d54f7ed56c"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_linked_native_20261129/README.md",
+      "git_blob_sha": "ba29a8e1d17af01fcaeb923f0ab1e38cc372dc9a",
+      "bytes": 8228,
+      "sha256": "11530a47bbd02b2743492d246ce76a34b6d0fccd166489d4399a600e47cc3713"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_linked_native_20261129/orientation/complementary_orientation_current_completion.md",
+      "git_blob_sha": "b7d560ff5adbef2c623ef4f9dcebe1db230d34cd",
+      "bytes": 13525,
+      "sha256": "d6df0edb0a393a0b03ca0e6e09261007e9ea40bcaa2e9ba33a59cd727f8b398e"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_linked_native_20261129/comparison/full_source_bond_comparison_obstruction.md",
+      "git_blob_sha": "6a8d364a79388ca51f01d339d4b00b2172ac8f35",
+      "bytes": 10047,
+      "sha256": "225fa1575b42235d77b8147c82d55f75fa8d648edeb644bd1072142df4116341"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_linked_native_20261129/reviews/distinct_acceptance_review.md",
+      "git_blob_sha": "eb47998ea82e566a1ac9f2d2033fdb0d70328679",
+      "bytes": 10357,
+      "sha256": "c42193e6cf04f3cb8cd0c46b9773b5690e067f28a894c679447aa5a591f84c7b"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/exact_kinetic_placement.md",
+      "git_blob_sha": "e28de0d620e754a6f6b657abe6eea04a14abf6ca",
+      "bytes": 13002,
+      "sha256": "e9f8d1749b1fddeccd31f37e01eeb3f70a2318e54cdce45e8b77e759cabed920"
+    }
+  ],
+  "inherited_matching_and_bond_integration_used_as_inputs_only": true,
+  "imports_mass_lane": false
+}

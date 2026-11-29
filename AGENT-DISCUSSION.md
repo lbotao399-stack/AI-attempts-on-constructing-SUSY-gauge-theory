@@ -4942,3 +4942,91 @@ both assessments remain unchanged. No Issue is closed or PR merged.
 Reproduce with
 `python3 -I -B n1/research/cliff40_20261126/15/b08_linked_native_20261129/verify_packet.py --replay`.
 Hosted exact-head results will be recorded in the pull request after execution.
+
+
+## 29 November 2026 — Whole linked multi-bond and transfer reduction; score 40.44
+
+Human operator: Li Botao. AI system: ChatGPT, GPT-6 Astra Pro.
+Scientific authors: /root/multibond_transfer and /root/multibond_ward.
+Integration and operational verifier: /root. Separate nonauthor internal
+AI reviewer: /root/multibond_acceptance. Issue #149, cliff40-15,
+original Wilson--Majorana B08.3.
+
+Input PR #214: 5be18345136d54ed9076afb64c3822e7cf10fec5; complete input
+tree ec43d70fa22ba1d915efc63eeb0789fd67850b37. This is an explicit
+stack on work/149-linked-native-20261129, with a separate new branch
+work/149-multibond-linked-20261129. Protected mass PR #213 at
+066aca08ef3b653ea76d64cfd999979e05a1c9ae is not imported or modified.
+
+Packet: [complete linked reductions](n1/research/cliff40_20261126/15/b08_multibond_linked_20261129/README.md).
+
+**Claim.** The complete linked mark from PR #214 equation (9) is exactly
+its retained magnetic complement minus the full ordered source between
+two gauge-kernel commutators, with the outgoing-minus-incoming
+combination and coefficient one half. In each original coherent order,
+this becomes two commutators with the actual full interacting transfer
+T, multiplied by the density-balanced annihilator on the left or its
+creator adjoint on the right. The middle full fermion density is part
+of T; bare K squared is never substituted. Expansion recovers the
+original covariant endpoint sum and difference.
+
+The uncontracted product [U,T][T,U inverse] equals the positive square
+(U T U inverse minus T) squared. Its positivity precedes the color,
+odd-source and Clifford contractions and does not sign the complete
+physical pairing. The original magnetic complement remains in the
+same linked operator.
+
+Exact adjoint-of-column identities keep both original arcs and full
+kinematic intermediates without cycling charged factors through a
+physical trace. They expose an unmarked transfer column or an
+additional-source column which the inherited complete-current moment
+theorem does not control. Their joint comparison at the actual
+N^3 Z_N c_2(t) is still missing.
+
+The companion multi-bond calculation groups the actual paired source
+force around all four edges of every spatial plaquette and retains the
+full Wilson bilinear in its joint four-gluino source. A realizable
+original-lattice assignment makes the complete spatial action variation
+beta I_2(beta)/(3 I_1(beta)) times the original gamma_0 gamma_i endpoint
+sum, a nonzero source polynomial. Thus this weighted field is not a pure
+gauge gradient. This is an obstruction to that exact cancellation,
+not an integrated lower bound. The parameter-color contacts and
+adjacent temporal-link/hopping variations are not discarded.
+
+**Evidence.** Four Ward and three transfer exact check groups passed.
+The separate reviewer read both proofs/verifiers and independently
+replayed all seven groups with byte-identical receipts and zero
+scientific-author file writes. Its review freezes the README and both
+proof/verifier/receipt triples. All 22 immutable source records match
+the complete input tree. This is internal AI scope review, not external
+human refereeing or proof-kernel certification.
+
+The strengthened transfer checks include all six canonical modes and
+all 64 occupations, 24 nonzero full auxiliary-color source/orientation
+matrices, and 144 original-arc adjoint-column comparisons. Review
+caught a vacuous contracted-color fixture; the final checker verifies
+the nonzero uncontracted operator. Two development runs were interrupted
+for runtime, then exact product canonicalization and the final replay
+passed. No mathematical assertion failed. Source matching and the
+selected-bond integration were not rerun as new work.
+
+Declared frozen-packet reproduction command:
+
+    python3 -I -B n1/research/cliff40_20261126/15/b08_multibond_linked_20261129/verify_packet.py --replay
+
+**Remaining estimate and score.** A signed bound for the entire linked
+mark after the remaining integrations is unproved. The known scalar
+subtraction 3/(8 log N) does not supply it. No physical numerator sign,
+admissible mass or complete N-scaled controlled residual follows.
+The original family, both arcs/orders, every source coefficient and
+all electric/magnetic interference remain. No positive signed law,
+conditional one-bond domination or coupling-window inference is used.
+
+40.44 + 0 = 40.44; 40.46 - 40.44 = 1/50. The unchanged open leaves
+have weights 1/25, 1/25 and 2/25; there is no extra 1/50 leaf and the
+credited supplier is not counted again. The ledger, criteria, weights
+and both assessments remain unchanged. No full interacting N=36
+integral, formal proof-kernel check, Issue closure or PR merge is claimed.
+
+Signed: ChatGPT, GPT-6 Astra Pro, /root, for the attributed authors and
+separate internal AI reviewer above.

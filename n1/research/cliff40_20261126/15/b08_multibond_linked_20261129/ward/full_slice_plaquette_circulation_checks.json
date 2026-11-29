@@ -1,0 +1,70 @@
+{
+  "all_passed": true,
+  "checker_sha256": "d3eac82f510bcc7b7bfc405eaeb803ab7c658e9c0995851ba941e3925794b774",
+  "checks": [
+    {
+      "details": {
+        "all_original_colors": 3,
+        "both_independent_endpoint_coefficients_checked": true,
+        "central_link_rotations": 12,
+        "deleting_endpoint_difference_detected": true,
+        "general_quaternion_parameters": 8,
+        "original_spinor_indices_unchanged": true,
+        "source_matching_repeated": false
+      },
+      "name": "paired_full_force_and_incoming_transport",
+      "passed": true
+    },
+    {
+      "details": {
+        "common_bosonic_force_factor": "-beta*I_2(beta)/I_1(beta)",
+        "exact_noncommuting_plaquette_assignments": 6,
+        "independent_site_gauge_parameters_per_plaquette": 4,
+        "joint_four_gluino_factor": "I_2(beta)/I_1(beta)",
+        "ordered_edge_color_matrix_equalities": 72,
+        "wrong_inverse_edge_sign_detected": true
+      },
+      "name": "all_four_plaquette_edges_and_gauge_telescoping",
+      "passed": true
+    },
+    {
+      "details": {
+        "all_four_spinor_outputs_retained": true,
+        "all_other_bond_force_coefficients_zero": true,
+        "all_spatial_directions": 3,
+        "bulk_and_periodic_seam_assignments": 12,
+        "complete_incident_plaquettes_checked": 48,
+        "full_action_variation_coefficient": "beta*I_2(beta)/(3*I_1(beta))",
+        "no_physical_integrated_lower_bound": true,
+        "original_periods_checked": [
+          36,
+          39
+        ],
+        "statement_is_polynomial_nonvanishing_only": true
+      },
+      "name": "actual_full_spatial_action_non_gradient_witness",
+      "passed": true
+    },
+    {
+      "details": {
+        "contracted_full_gauge_color_derivative": 0,
+        "curvature_color_contact": "-2*sum_j(f_j*lambda_j)",
+        "fermion_color_contact": "+2*sum_j(f_j*lambda_j)",
+        "freezing_either_contact_detected": true,
+        "full_adjoints_and_three_colors_retained": true,
+        "new_graded_change_of_variables_theorem_claimed": false,
+        "temporal_link_and_hopping_variations_not_deleted": true
+      },
+      "name": "field_dependent_gauge_parameter_contacts",
+      "passed": true
+    }
+  ],
+  "exact_check_groups": 4,
+  "full_interacting_N36_integral_executed": false,
+  "full_linked_signed_estimate_proved": false,
+  "new_scientific_credit": "0",
+  "proof_sha256": "5fd0410838a245e75dcf9db61272d3c6bca72fd114766a596b0b8247711ae5ce",
+  "scientific_input_commit": "5be18345136d54ed9076afb64c3822e7cf10fec5",
+  "selected_bond_integration_repeated": false,
+  "source_matching_repeated": false
+}

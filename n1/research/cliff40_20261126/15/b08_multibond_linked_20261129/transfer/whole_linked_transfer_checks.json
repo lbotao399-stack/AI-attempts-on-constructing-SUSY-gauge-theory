@@ -1,0 +1,77 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/multibond_transfer",
+  "exact_check_groups": 3,
+  "full_interacting_N36_integral_executed": false,
+  "groups": [
+    {
+      "details": {
+        "full_source_left_unchanged_coefficientwise": true,
+        "noncommuting_SU2_configurations": 64,
+        "one_link_integration_repeated": false,
+        "orientation_color_comparisons": 384
+      },
+      "name": "complete_kernel_two_defect_cancellation",
+      "passed": true
+    },
+    {
+      "details": {
+        "Fock_occupations": 64,
+        "all_modes_retained": true,
+        "auxiliary_gauge_states": 2,
+        "bare_kinetic_squared_substitution_detected": 12,
+        "canonical_modes": 6,
+        "coherent_orders": 2,
+        "connection_deletion_detected": true,
+        "density_connections_checked": true,
+        "density_does_not_commute_with_kinetic": true,
+        "full_auxiliary_color_operator_checked_before_contraction": true,
+        "kinematic_states_before_auxiliary_color": 128,
+        "nonzero_uncontracted_source_orientation_checks": 24,
+        "original_Wilson_integral_evaluated": false,
+        "source_order_reversal_detected": 12
+      },
+      "name": "full_six_mode_source_and_complete_transfer_factorization",
+      "passed": true
+    },
+    {
+      "details": {
+        "auxiliary_matrix_checks_are_physical_integrals": false,
+        "both_conjugate_placements_averaged": true,
+        "charged_operator_cycled_in_physical_trace": false,
+        "current_weighted_probability_assumed": false,
+        "magnetic_complement_deletion_detected_at_periods": [
+          36,
+          39,
+          42
+        ],
+        "original_integer_arc_pairs": [
+          [
+            10,
+            22
+          ],
+          [
+            11,
+            24
+          ],
+          [
+            12,
+            26
+          ]
+        ],
+        "original_period_fixtures": [
+          36,
+          39,
+          42
+        ],
+        "safe_adjoint_column_comparisons": 144,
+        "spinor_output_count": 4
+      },
+      "name": "original_arcs_safe_adjoint_column_and_whole_magnetic_pairing",
+      "passed": true
+    }
+  ],
+  "input_commit": "5be18345136d54ed9076afb64c3822e7cf10fec5",
+  "new_scored_leaf": null,
+  "physical_signed_smallness_bound_proved": false,
+  "whole_linked_two_defect_factorization_checked": true
+}

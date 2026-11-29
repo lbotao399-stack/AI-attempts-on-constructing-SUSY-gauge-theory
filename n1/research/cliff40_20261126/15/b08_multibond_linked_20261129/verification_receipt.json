@@ -1,0 +1,52 @@
+{
+  "actual_ai_system": "GPT-6 Astra Pro",
+  "actual_weighted_force_is_not_a_pure_gauge_gradient": true,
+  "additional_primary_groups_from_reviewer_replay": 0,
+  "development_corrections": [
+    "The auxiliary two-state color-contracted source fixture was vacuous; final checks verify 24 nonzero full uncontracted 256 by 256 source/orientation matrices, with a separate noncommuting three-state color/arc fixture.",
+    "Two development runs were interrupted for runtime. Exact Gaussian-rational product canonicalization removed expression growth; the completed final author run and separate reviewer replay passed. No mathematical assertion failed."
+  ],
+  "distinct_nonauthor_AI_review": "reviews/distinct_acceptance_review.md",
+  "formal_proof_kernel_verification": false,
+  "full_slice_plaquette_force_reduction_proved": true,
+  "hosted_validation_record": "Exact submitted commit, runs and checkout provenance are recorded in the pull request after execution.",
+  "human_operator": "Li Botao",
+  "immutable_source_files": 22,
+  "interacting_compact_gauge_integral_executed": false,
+  "ledger_criteria_weights_assessments_changed": false,
+  "primary_exact_check_groups": 7,
+  "primary_executions": [
+    {
+      "exact_check_groups": 4,
+      "passed": true,
+      "receipt": "ward/full_slice_plaquette_circulation_checks.json",
+      "receipt_count_key": "exact_check_groups",
+      "receipt_sha256": "7131c9c8f9543ec1b0e34956057c33b321e371cfb0d52457523766e8d7fdce12",
+      "script": "ward/verify_full_slice_plaquette_circulation.py"
+    },
+    {
+      "exact_check_groups": 3,
+      "passed": true,
+      "receipt": "transfer/whole_linked_transfer_checks.json",
+      "receipt_count_key": "exact_check_groups",
+      "receipt_sha256": "196d276444263c13809ea15a5417a8fe2ba643c551061412f09b1d35cf7346dd",
+      "script": "transfer/verify_whole_linked_transfer.py"
+    }
+  ],
+  "prior_matching_and_degree13_integration_repeated": false,
+  "protected_parallel_head": "066aca08ef3b653ea76d64cfd999979e05a1c9ae",
+  "protected_parallel_pr": 213,
+  "python": "3.12.14",
+  "reproduction_command": "python3 -I -B n1/research/cliff40_20261126/15/b08_multibond_linked_20261129/verify_packet.py --replay",
+  "review_receipt_sha256": "2e52d35f286753f67efc36d0527ae28661be60ec3487b58e779b0e207f8d6a8d",
+  "safe_original_cut_adjoint_column_identities_proved": true,
+  "scalar_subtraction_recounted_as_new": false,
+  "scientific_input_commit": "5be18345136d54ed9076afb64c3822e7cf10fec5",
+  "scientific_input_tree": "ec43d70fa22ba1d915efc63eeb0789fd67850b37",
+  "score_increment": "0",
+  "scored_leaf": null,
+  "sympy": "1.14.0",
+  "whole_linked_signed_smallness_estimate_proved": false,
+  "whole_linked_two_transfer_commutator_identity_proved": true,
+  "whole_physical_relative_bound_disproved": false
+}

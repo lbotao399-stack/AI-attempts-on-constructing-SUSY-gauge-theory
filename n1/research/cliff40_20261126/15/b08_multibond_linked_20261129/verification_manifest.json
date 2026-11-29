@@ -1,0 +1,45 @@
+{
+  "discussion_append_sha256": "97b94b30b5664f2457a2a607159355179f06db899321b097c34310865b022e82",
+  "discussion_original_prefix_bytes": 404359,
+  "discussion_original_prefix_git_blob": "2e1c775336f4f3e5da5c20cbe5836912e2d63340",
+  "exact_check_groups": 7,
+  "input_commit": "5be18345136d54ed9076afb64c3822e7cf10fec5",
+  "input_tree": "ec43d70fa22ba1d915efc63eeb0789fd67850b37",
+  "outside_packet_sha256": {
+    ".github/workflows/b08-multibond-linked-20261129.yml": "80556314cb0aa90260a9215e3ce947a872965a9ce38e0309504e268e78d900a0"
+  },
+  "packet_sha256": {
+    "README.md": "c722280d3cb67724bd3b690a77d7f4ebd86836abe3921d7dc409f8a062349d84",
+    "reviews/distinct_acceptance_review.json": "2e52d35f286753f67efc36d0527ae28661be60ec3487b58e779b0e207f8d6a8d",
+    "reviews/distinct_acceptance_review.md": "c7b6b86215e4a2344cce472e639dea8e08ab0948174cce576507aa880cd85b39",
+    "reviews/input_acceptance_receipt.json": "37f970c30ab9ae3708a645a69c9ab52c66d91f4abd711cbceffb9efd65d9a795",
+    "reviews/original_acceptance_scope.md": "f600fdc03e4d729fe8d1b68b76e42cd2099de6c67d048423e057086f4babba54",
+    "reviews/ward_component_review.md": "80d993fbbb57155adf1ad494e07c0eae8cde9777599dcca4a7be73a59f0018eb",
+    "source_registry.json": "900d238f7befa44baae0ac194bda125e71c2d645358b93e38a9295c426e40858",
+    "task_record.json": "891126110876732cc9a4c9fea400e7c2a793edda399bbb268f0e37e04a020d5b",
+    "transfer/verify_whole_linked_transfer.py": "b8a0ddeb9fe01172b2c90c62dc93bf7b8420eef96f0a242f4f5b57056f54453f",
+    "transfer/whole_linked_transfer_checks.json": "196d276444263c13809ea15a5417a8fe2ba643c551061412f09b1d35cf7346dd",
+    "transfer/whole_linked_two_step_transfer.md": "10199f4a0fc82ad3c8a76a0b85f1f689a685e1a1a332429e2c702503a168860b",
+    "verification_receipt.json": "c516a24f8ff7be0ad352e6789abd0d1764dd41e2696c62f2e910e317b90c3f63",
+    "verify_packet.py": "869906b49719667e2f1e29393f1d7181a7e66614fb5eb173016f051debfc4ef7",
+    "ward/full_slice_plaquette_circulation.md": "5fd0410838a245e75dcf9db61272d3c6bca72fd114766a596b0b8247711ae5ce",
+    "ward/full_slice_plaquette_circulation_checks.json": "7131c9c8f9543ec1b0e34956057c33b321e371cfb0d52457523766e8d7fdce12",
+    "ward/verify_full_slice_plaquette_circulation.py": "d3eac82f510bcc7b7bfc405eaeb803ab7c658e9c0995851ba941e3925794b774"
+  },
+  "score_increment": "0",
+  "scored_leaf": null,
+  "scripts": [
+    {
+      "exact_check_groups": 4,
+      "receipt": "ward/full_slice_plaquette_circulation_checks.json",
+      "receipt_count_key": "exact_check_groups",
+      "script": "ward/verify_full_slice_plaquette_circulation.py"
+    },
+    {
+      "exact_check_groups": 3,
+      "receipt": "transfer/whole_linked_transfer_checks.json",
+      "receipt_count_key": "exact_check_groups",
+      "script": "transfer/verify_whole_linked_transfer.py"
+    }
+  ]
+}

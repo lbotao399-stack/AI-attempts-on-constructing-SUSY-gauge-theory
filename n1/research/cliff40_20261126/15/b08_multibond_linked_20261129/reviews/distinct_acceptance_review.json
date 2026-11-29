@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/multibond_acceptance",
+  "human_operator": "Li Botao",
+  "date": "2026-11-29",
+  "timezone": "America/New_York",
+  "review_type": "Separately tasked nonauthor internal AI scientific and original-criterion review",
+  "external_human_refereeing": false,
+  "formal_proof_certification": false,
+  "input_pr": 214,
+  "input_commit": "5be18345136d54ed9076afb64c3822e7cf10fec5",
+  "input_tree": "ec43d70fa22ba1d915efc63eeb0789fd67850b37",
+  "protected_parallel_pr": 213,
+  "protected_parallel_head": "066aca08ef3b653ea76d64cfd999979e05a1c9ae",
+  "imports_protected_mass_results": false,
+  "decision": "Accept exact complete-operator reductions and scoped polynomial obstruction; no whole linked signed estimate or scored leaf",
+  "reviewed_scientific_files": [
+    {
+      "path": "README.md",
+      "bytes": 10388,
+      "sha256": "c722280d3cb67724bd3b690a77d7f4ebd86836abe3921d7dc409f8a062349d84"
+    },
+    {
+      "path": "ward/full_slice_plaquette_circulation.md",
+      "bytes": 17995,
+      "sha256": "5fd0410838a245e75dcf9db61272d3c6bca72fd114766a596b0b8247711ae5ce"
+    },
+    {
+      "path": "ward/verify_full_slice_plaquette_circulation.py",
+      "bytes": 14133,
+      "sha256": "d3eac82f510bcc7b7bfc405eaeb803ab7c658e9c0995851ba941e3925794b774"
+    },
+    {
+      "path": "ward/full_slice_plaquette_circulation_checks.json",
+      "bytes": 2615,
+      "sha256": "7131c9c8f9543ec1b0e34956057c33b321e371cfb0d52457523766e8d7fdce12"
+    },
+    {
+      "path": "transfer/whole_linked_two_step_transfer.md",
+      "bytes": 20650,
+      "sha256": "10199f4a0fc82ad3c8a76a0b85f1f689a685e1a1a332429e2c702503a168860b"
+    },
+    {
+      "path": "transfer/verify_whole_linked_transfer.py",
+      "bytes": 15031,
+      "sha256": "b8a0ddeb9fe01172b2c90c62dc93bf7b8420eef96f0a242f4f5b57056f54453f"
+    },
+    {
+      "path": "transfer/whole_linked_transfer_checks.json",
+      "bytes": 2351,
+      "sha256": "196d276444263c13809ea15a5417a8fe2ba643c551061412f09b1d35cf7346dd"
+    }
+  ],
+  "frozen_scientific_file_count": 7,
+  "excluded_from_scientific_freeze": [
+    "task_record.json",
+    "source_registry.json",
+    "verify_packet.py",
+    "verification_receipt.json",
+    "verification_manifest.json",
+    "workflow",
+    "publication_metadata",
+    "reviews"
+  ],
+  "immutable_sources_verified": 22,
+  "immutable_input_tree_independently_retrieved": true,
+  "immutable_tree_truncated": false,
+  "protected_acceptance_files_verified": 6,
+  "additional_source_after_initial_audit": {
+    "path": "n1/research/cliff40_20261126/15/b08_current_transport_20261129/exact_kinetic_placement.md",
+    "bytes": 13002,
+    "git_blob_sha": "e28de0d620e754a6f6b657abe6eea04a14abf6ca",
+    "sha256": "e9f8d1749b1fddeccd31f37e01eeb3f70a2318e54cdce45e8b77e759cabed920",
+    "remote_match": true
+  },
+  "accepted_scientific_scope": [
+    "Complete linked mark equals the displayed two-commutator expression with full intermediate density and original magnetic complement.",
+    "Canonical source blocking retains original annihilator/creator orders and produces commutators of the full kinematic interacting transfer.",
+    "Original-cut weak forms use adjoints of physical-input/full-kinematic-output columns without charged trace cycling.",
+    "All spatial force contributions regroup over every plaquette's four ordered edges with the full four-gluino source retained.",
+    "Actual paired weighted field is not generally a pure gauge-gradient, as a full-spatial-action polynomial witness on all admitted periods shows."
+  ],
+  "not_proved": [
+    "signed relative smallness of the whole linked mark",
+    "native whole relative bound",
+    "complete physical numerator signs",
+    "admissible tuned masses",
+    "full permitted controlled physical residual construction",
+    "any new original scored leaf"
+  ],
+  "source_matching_repeated": false,
+  "selected_bond_integration_repeated": false,
+  "scalar_subtraction_recounted_as_new": false,
+  "positive_signed_functional_assumed": false,
+  "coupling_average_used_as_pointwise_bound": false,
+  "local_result_used_as_physical_bound": false,
+  "independent_replays": [
+    {
+      "scope": "Independent Ward component replay",
+      "exact_check_groups": 4,
+      "matched_author_receipt_byte_for_byte": true,
+      "receipt_writes_intercepted": 1,
+      "author_files_written": 0,
+      "sha256": {
+        "/workspace/scratch/33fef9e4b78e/repo/n1/research/cliff40_20261126/15/b08_multibond_linked_20261129/ward/full_slice_plaquette_circulation.md": "5fd0410838a245e75dcf9db61272d3c6bca72fd114766a596b0b8247711ae5ce",
+        "/workspace/scratch/33fef9e4b78e/repo/n1/research/cliff40_20261126/15/b08_multibond_linked_20261129/ward/verify_full_slice_plaquette_circulation.py": "d3eac82f510bcc7b7bfc405eaeb803ab7c658e9c0995851ba941e3925794b774",
+        "/workspace/scratch/33fef9e4b78e/repo/n1/research/cliff40_20261126/15/b08_multibond_linked_20261129/ward/full_slice_plaquette_circulation_checks.json": "7131c9c8f9543ec1b0e34956057c33b321e371cfb0d52457523766e8d7fdce12"
+      },
+      "stdout": "{\"all_passed\": true, \"exact_check_groups\": 4, \"receipt\": \"full_slice_plaquette_circulation_checks.json\"}\n"
+    },
+    {
+      "scope": "Independent transfer component replay",
+      "exact_check_groups": 3,
+      "matched_author_receipt_byte_for_byte": true,
+      "receipt_writes_intercepted": 1,
+      "author_files_written": 0,
+      "sha256": {
+        "/workspace/scratch/33fef9e4b78e/repo/n1/research/cliff40_20261126/15/b08_multibond_linked_20261129/transfer/whole_linked_two_step_transfer.md": "10199f4a0fc82ad3c8a76a0b85f1f689a685e1a1a332429e2c702503a168860b",
+        "/workspace/scratch/33fef9e4b78e/repo/n1/research/cliff40_20261126/15/b08_multibond_linked_20261129/transfer/verify_whole_linked_transfer.py": "b8a0ddeb9fe01172b2c90c62dc93bf7b8420eef96f0a242f4f5b57056f54453f",
+        "/workspace/scratch/33fef9e4b78e/repo/n1/research/cliff40_20261126/15/b08_multibond_linked_20261129/transfer/whole_linked_transfer_checks.json": "196d276444263c13809ea15a5417a8fe2ba643c551061412f09b1d35cf7346dd"
+      },
+      "stdout": "Running check_kernel_factorization\nPassed complete_kernel_two_defect_cancellation\nRunning check_full_source_transfer\nPassed full_six_mode_source_and_complete_transfer_factorization\nRunning check_original_arcs_and_adjoint_column\nPassed original_arcs_safe_adjoint_column_and_whole_magnetic_pairing\n{\"exact_check_groups\": 3, \"passed\": true, \"physical_signed_smallness_bound_proved\": false}\n"
+    }
+  ],
+  "primary_exact_check_groups": 7,
+  "replay_additional_check_groups": 0,
+  "author_files_written_by_reviewer": 0,
+  "protected_files_written_by_reviewer": 0,
+  "runtime": {
+    "python": "3.12.14",
+    "sympy": "1.14.0"
+  },
+  "verification_improvements_requested_by_reviewer": [
+    "Make the physical beta factor explicit in the full spatial-action witness.",
+    "Narrow the parameter contact statement to its proved adjoint color-algebra scope.",
+    "Replace vacuous two-state color-contracted checks with 24 nonzero complete 256-by-256 source/orientation operator comparisons.",
+    "Explicitly retain full kinematic transfer in charged intermediates and the order of the density-connection difference."
+  ],
+  "full_interacting_N36_integral_executed": false,
+  "proof_kernel_verification_executed": false,
+  "scoring": {
+    "map_version": "1.5.0",
+    "before": "1011/25",
+    "after": "1011/25",
+    "new_credit": "0",
+    "target": "2023/50",
+    "target_gap": "1/50",
+    "selected_leaf": null,
+    "ledger_changed": false,
+    "criteria_changed": false,
+    "weights_changed": false,
+    "assessments_changed": false,
+    "complete_original_residual_alternative_retained": true
+  }
+}

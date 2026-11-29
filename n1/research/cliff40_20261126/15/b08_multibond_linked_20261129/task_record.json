@@ -1,0 +1,43 @@
+{
+  "task": "cliff40-15",
+  "issue": 149,
+  "route": "wilson_majorana",
+  "milestone": "B08.3",
+  "human_operator": "Li Botao",
+  "actual_ai_system": "GPT-6 Astra Pro",
+  "date": "2026-11-29",
+  "timezone": "America/New_York",
+  "scientific_input_commit": "5be18345136d54ed9076afb64c3822e7cf10fec5",
+  "scientific_input_tree": "ec43d70fa22ba1d915efc63eeb0789fd67850b37",
+  "parent_pr": 214,
+  "parent_branch": "work/149-linked-native-20261129",
+  "intended_branch": "work/149-multibond-linked-20261129",
+  "output_directory": "n1/research/cliff40_20261126/15/b08_multibond_linked_20261129",
+  "protected_parallel_pr": 213,
+  "protected_parallel_head": "066aca08ef3b653ea76d64cfd999979e05a1c9ae",
+  "input_score": "1011/25",
+  "requested_target": "2023/50",
+  "target_gap": "1/50",
+  "first_missing_estimate": "A signed current-relative estimate for the entire linked mark in PR214 orientation equation (9), after all remaining gauge integrations at beta_N=4 log N, with original N^3 Z_N c_2(t) denominator.",
+  "constraints": [
+    "Retain covariant endpoint sum and difference, magnetic complement, full four-gluino term and complete Pfaffian/source polynomial.",
+    "Retain both original arcs, coherent orders, source placements and electric/magnetic interference.",
+    "Do not reuse conditional one-bond domination or positivity of a signed current functional.",
+    "Do not infer whole-term control from the already bounded scalar subtraction.",
+    "Do not repeat source matching, selected-bond integration or previously credited supplier results.",
+    "Leave PR213, all inherited scientific packets, scoring ledger, weights and acceptance criteria unchanged."
+  ],
+  "authors": [
+    "/root/multibond_ward",
+    "/root/multibond_transfer"
+  ],
+  "integration_author": "/root",
+  "nonauthor_ai_reviewer": "/root/multibond_acceptance",
+  "status": "Exact two-full-transfer-commutator identity and complete spatial plaquette/force reduction proved at their stated scope; no signed current-relative estimate for the linked mark.",
+  "score_increment": "0",
+  "scored_leaf": null,
+  "interacting_N36_integral_executed": false,
+  "exact_check_groups": 7,
+  "prior_matching_and_degree13_integration_repeated": false,
+  "remaining_estimate": "Control the signed original-cut combination of both full-transfer-commutator source orders and the magnetic complement against actual N^3 Z_N c_2(t) at beta_N=4 log N, including the unmarked/additional-source columns retained by the safe adjoint identities."
+}

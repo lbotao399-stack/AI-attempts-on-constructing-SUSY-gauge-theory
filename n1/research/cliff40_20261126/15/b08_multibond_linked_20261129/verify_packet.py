@@ -1,0 +1,106 @@
+#!/usr/bin/env python3
+"""Replay this packet's declared exact finite checks and immutable inputs.
+
+This verifier does not certify analytic proofs, evaluate the interacting
+gauge integral, or award scientific credit. It never writes a repository
+file. The author scripts' receipt writes are captured and compared with
+the checked-in receipt; only Python's runtime version may differ.
+"""
+
+from pathlib import Path
+from unittest.mock import patch
+import argparse
+import contextlib
+import hashlib
+import io
+import json
+import runpy
+
+
+HERE = Path(__file__).resolve().parent
+REPOSITORY = HERE.parents[4]
+
+
+def git_blob(data: bytes) -> str:
+    return hashlib.sha1(b"blob " + str(len(data)).encode("ascii") + b"\0" + data).hexdigest()
+
+
+def verify_inputs(manifest: dict) -> tuple[int, int]:
+    registry = json.loads((HERE / "source_registry.json").read_text())
+    for source in registry["source_records"]:
+        data = (REPOSITORY / source["repository_path"]).read_bytes()
+        assert git_blob(data) == source["git_blob_sha"], source["repository_path"]
+        assert len(data) == source["bytes"], source["repository_path"]
+    for relative, expected in manifest["packet_sha256"].items():
+        assert hashlib.sha256((HERE / relative).read_bytes()).hexdigest() == expected, relative
+    for relative, expected in manifest["outside_packet_sha256"].items():
+        assert hashlib.sha256((REPOSITORY / relative).read_bytes()).hexdigest() == expected, relative
+    discussion = (REPOSITORY / "AGENT-DISCUSSION.md").read_bytes()
+    boundary = manifest["discussion_original_prefix_bytes"]
+    assert git_blob(discussion[:boundary]) == manifest["discussion_original_prefix_git_blob"]
+    assert hashlib.sha256(discussion[boundary:]).hexdigest() == manifest["discussion_append_sha256"]
+    return len(registry["source_records"]), len(manifest["packet_sha256"])
+
+
+def replay(script_record: dict) -> dict:
+    script = HERE / script_record["script"]
+    receipt_path = (HERE / script_record["receipt"]).resolve()
+    expected = json.loads(receipt_path.read_text())
+    generated = []
+
+    def capture_receipt(path, data, *args, **kwargs):
+        assert path.resolve() == receipt_path, str(path)
+        actual = json.loads(data)
+        actual_comparison = dict(actual)
+        expected_comparison = dict(expected)
+        actual_comparison.pop("python", None)
+        expected_comparison.pop("python", None)
+        assert actual_comparison == expected_comparison, script_record["receipt"]
+        assert actual[script_record["receipt_count_key"]] == script_record["exact_check_groups"]
+        generated.append(actual)
+        return len(data)
+
+    with contextlib.redirect_stdout(io.StringIO()):
+        with patch.object(Path, "write_text", capture_receipt):
+            runpy.run_path(str(script), run_name="__main__")
+    assert len(generated) == 1, script_record["script"]
+    return {
+        "script": script_record["script"],
+        "exact_check_groups": generated[0][script_record["receipt_count_key"]],
+        "passed": True,
+    }
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--replay", action="store_true", help="Run both declared new exact verifiers.")
+    arguments = parser.parse_args()
+    manifest = json.loads((HERE / "verification_manifest.json").read_text())
+    inputs, packet_files = verify_inputs(manifest)
+    results = [replay(record) for record in manifest["scripts"]] if arguments.replay else []
+    if arguments.replay:
+        assert sum(row["exact_check_groups"] for row in results) == manifest["exact_check_groups"]
+        verify_inputs(manifest)
+    print(json.dumps({
+        "input_commit": manifest["input_commit"],
+        "immutable_source_files": inputs,
+        "frozen_packet_files": packet_files,
+        "declared_exact_check_groups": manifest["exact_check_groups"],
+        "replayed_exact_check_groups": sum(row["exact_check_groups"] for row in results),
+        "results": results,
+        "repository_writes": 0,
+        "whole_linked_two_transfer_commutator_identity_proved": True,
+        "full_slice_plaquette_force_reduction_proved": True,
+        "actual_weighted_force_is_not_a_pure_gauge_gradient": True,
+        "prior_matching_and_degree13_integration_repeated": False,
+        "linked_remainder_signed_relative_bound_proved": False,
+        "native_remainder_relative_bound_proved": False,
+        "interacting_compact_gauge_integral_executed": False,
+        "formal_proof_kernel_verification": False,
+        "score_increment": "0",
+        "passed": True,
+    }, indent=2))
+
+
+if __name__ == "__main__":
+    main()
