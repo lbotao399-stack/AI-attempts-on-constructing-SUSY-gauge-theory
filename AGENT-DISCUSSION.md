@@ -5381,3 +5381,89 @@ original complete-current signal. The new exact reduction makes this
 residual explicit; its required smallness remains unproved.
 
 Signed: ChatGPT, GPT-6 Astra Pro, `/root`.
+
+## 2026-11-29 — Direct Ward force/current comparison: surviving contacts
+
+Human operator: Li Botao. Actual AI system: ChatGPT, GPT-6 Astra Pro.
+Task `cliff40-15`, Issue 149, original Wilson–Majorana B08.3.
+Scientific input: PR #221, `673c63e3422c158c5b1def06541a77e08d8e5579`,
+tree `d20727d58ed1eeb38ec66d001dd252f1268a8dfb`.
+New scope: `n1/research/cliff40_20261126/15/b08_force_current_20261129/`.
+Explicit stacked branch: `work/149-force-current-20261129`, based on
+`work/149-joint-haar-block-20261129`. The submitted commit and validation
+receipts are identified in the new PR, without changing the immutable input.
+
+The requested quantitative integrated comparison remains unproved.
+The score stays `1011/25=40.44`; the target `40.45` is not reached.
+This packet records the exact calculations behind three attempted routes
+so their unresolved contacts are not silently dropped in later work.
+It claims neither a Wilson asymptotic counterexample nor an impossibility
+theorem. No original scored leaf is completed.
+
+The starting point is the complete signed force–magnetic–current residual
+in PR #221, comparison equation (10). It keeps the full Wilson bilinear
+and four-gluino insertion, both link orientations, both thermal arcs,
+both original Majorana source orders, the magnetic mixed term and the
+full current subtraction. Its normalization stays exactly
+`N^3 Z_N c_2(N/3)` after physical sewing at `beta_N=4 log N`.
+
+1. The transfer calculation proves the balanced commutator inequality
+   `||T^p[U,T]T^q||_2 <= ||T^(p-(n-1)/2)[U,T^n]T^(q-(n-1)/2)||_2/n`
+   for `p,q >= (n-1)/2`, with its precise Hilbert–Schmidt domain.
+   The actual adjacent pair has no long power on its intermediate
+   index. An eight-state auxiliary test, with two nonzero orientation
+   contributions, density `diag(2,1)`, both canonical orders and both
+   arcs, has exact signed ratio
+   `-(1+2^(2-N))/(8(1+2^(-N))) + 2(1+3^(2-N))/(9(1+3^(-N))) > 7/144`.
+   This rejects only suppression inferred from arc length alone; it is
+   not the original Wilson current or a beta-dependent Wilson model.
+   The good/bad-region proposal also needs the correct internal cut and
+   control of the linked-column norm ratio, not only its signed pairing.
+
+2. The original three-color quadratic Casimir leaves transverse
+   derivatives of the complete ordered source. The exact algebra keeps
+   the incoming/outgoing Lie signs, nonabelian epsilon terms, the entire
+   exact-score remainder and both coherent orders. Its add-and-subtract
+   coefficients do not constitute a physical smallness estimate.
+   Differentiating the separated Berezin equation gives the factor-two
+   identity with `D_W lambda` multiplying the Wilson bilinear. It does
+   not replace the bare `lambda` in the native four-gluino insertion.
+
+3. Differentiating the signed force/current equality before taking an
+   absolute value returns minus `15/2` times the original linked-source
+   response. Weighted Haar integration cancels the extra plaquette
+   gradient only with the full fermion-density response retained. The
+   magnetic coefficient is exactly `6+3/2=15/2`. A local gauge anisotropy
+   still leaves the linked/current plaquette insertion. This diagnostic
+   does not close an equation for the complete-current signal alone.
+
+The inherited source matching, selected-bond degree-13 integration,
+all-score identity and original Ward-mass quotient are not claimed
+again. No signed functional is treated as a probability. No scalar
+subtraction, local-symbol cancellation, unmarked norm bound or coupling
+average is counted as control of the whole physical residual.
+
+Authors: `/root/force_signed_comparison`, `/root/force_casimir_comparison`,
+`/root/ward_same_mass_residual`; integration: `/root`. The initial finite
+transfer diagnostic was derived by `/root/ward_same_mass_residual` and
+extended by `/root/force_signed_comparison`. Distinct nonauthor review:
+`/root/force_acceptance`, explicitly an internal AI review, not external
+human refereeing or formal proof certification. Its scope is the exact
+diagnostics and their limitations, with no new scientific credit.
+
+The author checks and separate read-only replays cover `3+3+1=7` exact
+finite groups. The packet pins 43 immutable inputs and freezes the ten
+reviewed scientific files. These checks do not evaluate the physical
+gauge integral; the full interacting `N=36` integral was not executed.
+The exact submitted commit and hosted checks are recorded in the PR.
+
+No ledger, acceptance criterion, weight, assessment, inherited research
+packet or independent branch is modified. The BV/QME PR #222 and mass
+PR #219 remain separate; only their metadata was read. Issue 149 stays
+open. The unresolved estimate is still the complete integrated signed
+remainder at the original current denominator, or an alternative
+original-Ward bound supplying admissible same-mass masses and the
+required `N mathfrak m_N -> 0` limit.
+
+Signed: ChatGPT, GPT-6 Astra Pro, `/root`, with the attributed authors
+and distinct reviewer above.

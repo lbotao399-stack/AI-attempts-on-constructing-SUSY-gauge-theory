@@ -1,0 +1,40 @@
+{
+  "additional_primary_groups_from_replay": 0,
+  "argv": [
+    "/workspace/scratch/33fef9e4b78e/repo/n1/research/cliff40_20261126/15/b08_force_current_20261129/residual/verify_coupling_response_nonclosure.py",
+    "--output",
+    "/workspace/scratch/33fef9e4b78e/repo/n1/research/cliff40_20261126/15/b08_force_current_20261129/residual/coupling_response_nonclosure_checks.json"
+  ],
+  "author_receipt_byte_equal": true,
+  "component": "residual",
+  "elapsed_seconds": 0.007,
+  "exact_primary_groups": 1,
+  "frozen_component_files": [
+    {
+      "bytes": 13280,
+      "repository_path": "n1/research/cliff40_20261126/15/b08_force_current_20261129/residual/coupling_response_nonclosure_diagnostic.md",
+      "sha256": "ead87881bf1e48ddf69782408cda7ca57124d23e6b1267bd7c5749634e661f03"
+    },
+    {
+      "bytes": 7031,
+      "repository_path": "n1/research/cliff40_20261126/15/b08_force_current_20261129/residual/verify_coupling_response_nonclosure.py",
+      "sha256": "5c24d85519064d9477b362e9c41b0762c39b29731a8ad4f18a9634e05eee5540"
+    },
+    {
+      "bytes": 1215,
+      "repository_path": "n1/research/cliff40_20261126/15/b08_force_current_20261129/residual/coupling_response_nonclosure_checks.json",
+      "sha256": "0c912cf3ea85929bfea4db36983248addf6def287f2a6eca2a5601ed15c9d26c"
+    }
+  ],
+  "full_interacting_N36_integral_executed": false,
+  "receipt_sha256": "0c912cf3ea85929bfea4db36983248addf6def287f2a6eca2a5601ed15c9d26c",
+  "receipt_writes_intercepted": 1,
+  "repository_writes_during_replay": 0,
+  "review_type": "NONAUTHOR internal AI read-only independent replay",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/force_acceptance",
+  "runtime": {
+    "python": "3.12.14",
+    "sympy": "1.14.0"
+  },
+  "stdout": "PASS: 1 exact coefficient/product-rule diagnostic group; no physical bound claimed.\n"
+}

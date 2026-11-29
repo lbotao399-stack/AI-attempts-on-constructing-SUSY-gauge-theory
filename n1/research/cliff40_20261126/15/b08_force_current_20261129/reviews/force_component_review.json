@@ -1,0 +1,40 @@
+{
+  "additional_primary_groups_from_replay": 0,
+  "argv": [
+    "/workspace/scratch/33fef9e4b78e/repo/n1/research/cliff40_20261126/15/b08_force_current_20261129/force/verify_thermal_cut_bootstrap.py",
+    "--output",
+    "/workspace/scratch/33fef9e4b78e/repo/n1/research/cliff40_20261126/15/b08_force_current_20261129/force/thermal_cut_bootstrap_checks.json"
+  ],
+  "author_receipt_byte_equal": true,
+  "component": "force",
+  "elapsed_seconds": 0.239,
+  "exact_primary_groups": 3,
+  "frozen_component_files": [
+    {
+      "bytes": 14028,
+      "repository_path": "n1/research/cliff40_20261126/15/b08_force_current_20261129/force/thermal_cut_bootstrap_diagnostic.md",
+      "sha256": "1c56f43f1f066407de2fbc9a126b64d0a556b66f80a75e87a87e352406c1ed36"
+    },
+    {
+      "bytes": 9019,
+      "repository_path": "n1/research/cliff40_20261126/15/b08_force_current_20261129/force/verify_thermal_cut_bootstrap.py",
+      "sha256": "5a23efcd4e654fa914c8959328bd648cef36b13ac47a2dce9c0f55adb580217c"
+    },
+    {
+      "bytes": 1056,
+      "repository_path": "n1/research/cliff40_20261126/15/b08_force_current_20261129/force/thermal_cut_bootstrap_checks.json",
+      "sha256": "ad38f5e898df8f556a8ae3e28df9f200e95590ef48687f0c6c9ad53b5b50b563"
+    }
+  ],
+  "full_interacting_N36_integral_executed": false,
+  "receipt_sha256": "ad38f5e898df8f556a8ae3e28df9f200e95590ef48687f0c6c9ad53b5b50b563",
+  "receipt_writes_intercepted": 1,
+  "repository_writes_during_replay": 0,
+  "review_type": "NONAUTHOR internal AI read-only independent replay",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/force_acceptance",
+  "runtime": {
+    "python": "3.12.14",
+    "sympy": "1.14.0"
+  },
+  "stdout": "{\n  \"arbitrary_period_bound\": \"ratio > 7/144 for N >= 36\",\n  \"auxiliary_dimension\": 8,\n  \"auxiliary_fock_states_retained\": 2,\n  \"both_orientation_terms_nonzero\": true,\n  \"both_source_orders_retained\": true,\n  \"density_commutes_with_annihilator\": false,\n  \"exact_check_groups\": 3,\n  \"groups\": [\n    \"balanced_commutator_sum_of_squares\",\n    \"complete_auxiliary_density_two_source_orders_two_orientations\",\n    \"exact_two_arc_pairing_and_nonvanishing_ratio\"\n  ],\n  \"new_scored_leaf\": null,\n  \"original_wilson_integral_executed\": false,\n  \"period_checks\": [\n    {\n      \"N\": 36,\n      \"denominator_positive\": true,\n      \"left_arc\": \"5\",\n      \"ratio_greater_than_7_over_144\": true,\n      \"right_arc\": \"11\",\n      \"t\": \"12\"\n    },\n    {\n      \"N\": 39,\n      \"denominator_positive\": true,\n      \"left_arc\": \"11/2\",\n      \"ratio_greater_than_7_over_144\": true,\n      \"right_arc\": \"12\",\n      \"t\": \"13\"\n    }\n  ],\n  \"physical_current_relative_estimate_proved\": false,\n  \"scope\": \"Auxiliary exact algebra only; not a Wilson counterexample.\",\n  \"status\": \"pass\"\n}\n"
+}

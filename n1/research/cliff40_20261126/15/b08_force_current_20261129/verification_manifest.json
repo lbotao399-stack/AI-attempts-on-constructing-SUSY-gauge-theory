@@ -1,0 +1,58 @@
+{
+  "discussion_append_sha256": "6099531a122bb29e22e62c54e47983f589c1b8419b6563475a6c20c8dc4fcb91",
+  "discussion_original_prefix_bytes": 427558,
+  "discussion_original_prefix_git_blob": "30cd57b288d38970741e78936018bf110685fd7a",
+  "exact_check_groups": 7,
+  "input_commit": "673c63e3422c158c5b1def06541a77e08d8e5579",
+  "input_tree": "d20727d58ed1eeb38ec66d001dd252f1268a8dfb",
+  "outside_packet_sha256": {
+    ".github/workflows/b08-force-current-20261129.yml": "f9dfe480f66af6a0d7ed1e56c0dea35662a22de17972f84f10a4b799004854db"
+  },
+  "packet_sha256": {
+    "README.md": "25d3e98a06e792e4c53849cd3af7f241e5da160bd647ec29794ae51303e22d45",
+    "casimir/quadratic_casimir_transverse_checks.json": "e2f217b4cbd774807bf5db11ea75d5a45c70fb0adb19a6a00e5d907810fc53b0",
+    "casimir/quadratic_casimir_transverse_contact.md": "04c14f79a017913eec31222018de84b9c8d244a6748dfc133c6224c1fd54f7d3",
+    "casimir/verify_quadratic_casimir_transverse_contact.py": "91c6437b671c7a0c5ec841e8482b57890b3375be6632c47a62ba1d150d8bba23",
+    "force/thermal_cut_bootstrap_checks.json": "ad38f5e898df8f556a8ae3e28df9f200e95590ef48687f0c6c9ad53b5b50b563",
+    "force/thermal_cut_bootstrap_diagnostic.md": "1c56f43f1f066407de2fbc9a126b64d0a556b66f80a75e87a87e352406c1ed36",
+    "force/verify_thermal_cut_bootstrap.py": "5a23efcd4e654fa914c8959328bd648cef36b13ac47a2dce9c0f55adb580217c",
+    "residual/coupling_response_nonclosure_checks.json": "0c912cf3ea85929bfea4db36983248addf6def287f2a6eca2a5601ed15c9d26c",
+    "residual/coupling_response_nonclosure_diagnostic.md": "ead87881bf1e48ddf69782408cda7ca57124d23e6b1267bd7c5749634e661f03",
+    "residual/verify_coupling_response_nonclosure.py": "5c24d85519064d9477b362e9c41b0762c39b29731a8ad4f18a9634e05eee5540",
+    "reviews/casimir_component_review.json": "d3a7e13bff6bb586383bdce50a8795da18d086753a40bf92397ceb8097599176",
+    "reviews/distinct_acceptance_review.json": "70acc097248af2a19491a51e511207e5c30e9c0e332da4b425f606d8331b8d3a",
+    "reviews/distinct_acceptance_review.md": "aeed3f46d0166c863b9b02ebccb4bf3e0e950796336b882a409513d0550131bd",
+    "reviews/force_component_review.json": "0c583dc0ffcf6bfeb3c0371755a5d992d389c06010e50d8d4a6a6cc9472a822a",
+    "reviews/input_acceptance_receipt.json": "bdaee911d40dc4a943ec3c85d783f94dec5e05fd8868bd04c1aac7381a6ec19f",
+    "reviews/original_acceptance_scope.md": "588bcbb6018b1ae57166668b84bc3e3fb5c1653f84de2c01f4f860acf82a9e7c",
+    "reviews/residual_component_review.json": "4eaf84dc2f4768f78cd2e62158d1be10e9c8e4647851b971583b0ebdf83753a1",
+    "source_registry.json": "c21f0bffe05688b72d3a7a3b4e87e40253d3c96d08dbb921c293dd57e2e484e6",
+    "task_record.json": "4171e857ddd2564a81d0f9d2519dc6830298a53cc6485df47d6fcfddabe99821",
+    "verification_receipt.json": "ed6f28ca9bf11a2e47571595cb8632d9a2fd1f1fd5e94b86f0721e77ccba001b",
+    "verify_packet.py": "7c7b760311753dd895bd63337276bde0b1b66617793a600985cb489073033612"
+  },
+  "reviewed_scientific_files": 10,
+  "score_increment": "0",
+  "scored_leaf": null,
+  "scripts": [
+    {
+      "exact_check_groups": 3,
+      "receipt": "force/thermal_cut_bootstrap_checks.json",
+      "receipt_argument": "--output",
+      "receipt_count_key": "exact_check_groups",
+      "script": "force/verify_thermal_cut_bootstrap.py"
+    },
+    {
+      "exact_check_groups": 3,
+      "receipt": "casimir/quadratic_casimir_transverse_checks.json",
+      "receipt_count_key": "exact_scientific_check_groups",
+      "script": "casimir/verify_quadratic_casimir_transverse_contact.py"
+    },
+    {
+      "exact_check_groups": 1,
+      "receipt": "residual/coupling_response_nonclosure_checks.json",
+      "receipt_count_key": "exact_check_groups",
+      "script": "residual/verify_coupling_response_nonclosure.py"
+    }
+  ]
+}

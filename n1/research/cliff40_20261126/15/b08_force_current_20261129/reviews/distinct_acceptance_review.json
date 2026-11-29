@@ -1,0 +1,230 @@
+{
+  "accepted_mathematical_scope": [
+    "Balanced transfer-commutator inequality at its stated two-sided placement, with the complete compact positive transfer.",
+    "Exact eight-state auxiliary density/source/orientation fixture and ratio strictly above 7/144; no Wilson model identification.",
+    "Same-cut Cauchy-Schwarz distinction between the linked-column norm and its signed current pairing; squared-norm bootstrap remains conditional.",
+    "Exact three-color Casimir reassembly with both Lie signs, full transverse density/source derivatives and exact nonquadratic score remainders.",
+    "Inverse-free differentiated separated Berezin contact, factor two, retaining D_W(m)lambda rather than replacing it by the native bare source.",
+    "Full coupling and chosen-plaquette product-rule identities returning minus 15/2 times the original linked response, with both placements and magnetic coefficient derivative."
+  ],
+  "all_input_bytes_rechecked_unchanged": true,
+  "complete_tree_entries": 4269,
+  "complete_tree_non_tree_entries": 3696,
+  "complete_tree_truncated": false,
+  "date_utc": "2026-11-29",
+  "decision": "Accept exact operator, contact and response diagnostics only; no integrated physical estimate, no physical impossibility theorem and no new scored leaf.",
+  "hosted_validation_scope": "Not performed by this reviewer; any later hosted result must name the exact submitted commit.",
+  "human_operator": "Li Botao",
+  "immutable_source_count": 43,
+  "independent_replay": {
+    "additional_primary_groups_from_replay": 0,
+    "author_receipts_byte_equal": true,
+    "components": [
+      {
+        "component": "force",
+        "groups": 3,
+        "receipt_byte_equal": true,
+        "repository_writes_during_replay": 0,
+        "review_record": "reviews/force_component_review.json",
+        "review_record_sha256": "0c583dc0ffcf6bfeb3c0371755a5d992d389c06010e50d8d4a6a6cc9472a822a",
+        "seconds": 0.239
+      },
+      {
+        "component": "casimir",
+        "groups": 3,
+        "receipt_byte_equal": true,
+        "repository_writes_during_replay": 0,
+        "review_record": "reviews/casimir_component_review.json",
+        "review_record_sha256": "d3a7e13bff6bb586383bdce50a8795da18d086753a40bf92397ceb8097599176",
+        "seconds": 2.523
+      },
+      {
+        "component": "residual",
+        "groups": 1,
+        "receipt_byte_equal": true,
+        "repository_writes_during_replay": 0,
+        "review_record": "reviews/residual_component_review.json",
+        "review_record_sha256": "4eaf84dc2f4768f78cd2e62158d1be10e9c8e4647851b971583b0ebdf83753a1",
+        "seconds": 0.007
+      }
+    ],
+    "primary_exact_groups": 7,
+    "repository_writes_during_replay": 0,
+    "runtime": {
+      "python": "3.12.14",
+      "sympy": "1.14.0"
+    }
+  },
+  "input_commit": "673c63e3422c158c5b1def06541a77e08d8e5579",
+  "input_tree": "d20727d58ed1eeb38ec66d001dd252f1268a8dfb",
+  "original_acceptance": {
+    "B08.3.3": {
+      "completed": false,
+      "weight": "1/25"
+    },
+    "B08.3.4": {
+      "completed": false,
+      "weight": "1/25"
+    },
+    "B08.3.5": {
+      "completed": false,
+      "weight": "2/25"
+    },
+    "ledger_criteria_weights_assessments_unchanged": true,
+    "new_scored_leaf": null,
+    "requested_difference": "1/100",
+    "requested_target": "40.45",
+    "reviewed_input_score": "1011/25 = 40.44",
+    "reviewed_output_score": "1011/25 = 40.44",
+    "score_increment": "0"
+  },
+  "parallel_lane_policy": "PR222 metadata only; no BV/QME or independent mass source imported or changed.",
+  "presentation_corrections_completed": [
+    "Removed conflation of inherited transported-payload notation with the entire linked source; reproduced the literal whole source.",
+    "Clarified that coupling differentiation acts on the signed equality before absolute values.",
+    "Explained fixed-gauge Berezin differentiation before gauge integration for the complete density contact."
+  ],
+  "protected_acceptance_and_assessment_files": [
+    {
+      "bytes": 1780354,
+      "content_origin": "local mirror",
+      "git_blob_sha": "907edb7ca9bf348b5ca547bb87503470527a657d",
+      "immutable_tree_match": true,
+      "mode": "100644",
+      "repository_path": "n1/milestones/ledger.json",
+      "sha256": "fd8d4af58a233870fd3957636a801ab80639591d13c56aea4213d31c8b14297e",
+      "type": "blob"
+    },
+    {
+      "bytes": 15408,
+      "content_origin": "local mirror",
+      "git_blob_sha": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+      "immutable_tree_match": true,
+      "mode": "100644",
+      "repository_path": "n1/milestones/B08_refinement_1_5.md",
+      "sha256": "38143a323e75d2f868cf3577ba5c2b6122204baf823ff10b6aee791e19d967b0",
+      "type": "blob"
+    },
+    {
+      "bytes": 16962,
+      "content_origin": "local mirror",
+      "git_blob_sha": "7586399206bc99972c833f4201fedf31ccc46831",
+      "immutable_tree_match": true,
+      "mode": "100644",
+      "repository_path": "n1/milestones/workflow.md",
+      "sha256": "4e14a39dc2d8468787f6f9caf1c49f91aa4dd76d6ca9bce7cf741692b89d0bc1",
+      "type": "blob"
+    },
+    {
+      "bytes": 43674,
+      "content_origin": "local mirror",
+      "git_blob_sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "immutable_tree_match": true,
+      "mode": "100644",
+      "repository_path": "n1/milestones/obstructions.md",
+      "sha256": "a7642c0968860bdae97099cbf697e9c44e0ca7486a31ee5de0695bf3540dc710",
+      "type": "blob"
+    },
+    {
+      "bytes": 19935,
+      "content_origin": "local mirror",
+      "git_blob_sha": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "immutable_tree_match": true,
+      "mode": "100644",
+      "repository_path": "n1/milestones/assessment.json",
+      "sha256": "f0f123fa53f33598a67d0107a0eca899552d0a9cd756d60f76f276d54f7ed56c",
+      "type": "blob"
+    },
+    {
+      "bytes": 19935,
+      "content_origin": "local mirror",
+      "git_blob_sha": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "immutable_tree_match": true,
+      "mode": "100644",
+      "repository_path": "coordination/assessment.json",
+      "sha256": "f0f123fa53f33598a67d0107a0eca899552d0a9cd756d60f76f276d54f7ed56c",
+      "type": "blob"
+    }
+  ],
+  "remaining_estimate": "Control the entire integrated signed force-magnetic-current residual at beta_N=4 log N relative to actual sewn N^3 Z_N c_2(t), or supply an original-Ward controlled residual at an actual admissible same mass with all original quantifiers.",
+  "review_scope": "Ten frozen scientific files; 43 immutable dependencies; complete original B08.3 acceptance scope.",
+  "reviewed_scientific_files": [
+    {
+      "bytes": 12510,
+      "path": "README.md",
+      "sha256": "25d3e98a06e792e4c53849cd3af7f241e5da160bd647ec29794ae51303e22d45"
+    },
+    {
+      "bytes": 14028,
+      "path": "force/thermal_cut_bootstrap_diagnostic.md",
+      "sha256": "1c56f43f1f066407de2fbc9a126b64d0a556b66f80a75e87a87e352406c1ed36"
+    },
+    {
+      "bytes": 9019,
+      "path": "force/verify_thermal_cut_bootstrap.py",
+      "sha256": "5a23efcd4e654fa914c8959328bd648cef36b13ac47a2dce9c0f55adb580217c"
+    },
+    {
+      "bytes": 1056,
+      "path": "force/thermal_cut_bootstrap_checks.json",
+      "sha256": "ad38f5e898df8f556a8ae3e28df9f200e95590ef48687f0c6c9ad53b5b50b563"
+    },
+    {
+      "bytes": 13346,
+      "path": "casimir/quadratic_casimir_transverse_contact.md",
+      "sha256": "04c14f79a017913eec31222018de84b9c8d244a6748dfc133c6224c1fd54f7d3"
+    },
+    {
+      "bytes": 10186,
+      "path": "casimir/verify_quadratic_casimir_transverse_contact.py",
+      "sha256": "91c6437b671c7a0c5ec841e8482b57890b3375be6632c47a62ba1d150d8bba23"
+    },
+    {
+      "bytes": 2214,
+      "path": "casimir/quadratic_casimir_transverse_checks.json",
+      "sha256": "e2f217b4cbd774807bf5db11ea75d5a45c70fb0adb19a6a00e5d907810fc53b0"
+    },
+    {
+      "bytes": 13280,
+      "path": "residual/coupling_response_nonclosure_diagnostic.md",
+      "sha256": "ead87881bf1e48ddf69782408cda7ca57124d23e6b1267bd7c5749634e661f03"
+    },
+    {
+      "bytes": 7031,
+      "path": "residual/verify_coupling_response_nonclosure.py",
+      "sha256": "5c24d85519064d9477b362e9c41b0762c39b29731a8ad4f18a9634e05eee5540"
+    },
+    {
+      "bytes": 1215,
+      "path": "residual/coupling_response_nonclosure_checks.json",
+      "sha256": "0c912cf3ea85929bfea4db36983248addf6def287f2a6eca2a5601ed15c9d26c"
+    }
+  ],
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/force_acceptance",
+  "reviewer_remote_mutations": false,
+  "reviewer_role": "NONAUTHOR internal AI reviewer",
+  "reviewer_write_scope": "n1/research/cliff40_20261126/15/b08_force_current_20261129/reviews/",
+  "schema": "b08-force-current-distinct-acceptance-v1",
+  "scope_guards": {
+    "B08_4_or_B08_5_added_to_acceptance": false,
+    "auxiliary_fixture_is_original_Wilson_model": false,
+    "both_arcs_orientations_placements_source_orders_retained": true,
+    "complete_Wilson_bilinear_and_four_gluino_terms_retained": true,
+    "coupling_window_average_substituted_for_pointwise_control": false,
+    "electric_magnetic_interference_retained": true,
+    "exact_score_replaced_by_local_symbol": false,
+    "external_human_refereeing": false,
+    "formal_proof_kernel_verification": false,
+    "new_gap_slope_uniqueness_exact_root_or_stronger_rate_required": false,
+    "new_integrated_current_relative_bound_proved": false,
+    "new_numerator_sign_proved": false,
+    "new_original_controlled_mass_residual_limit_proved": false,
+    "original_controlled_residual_alternative_retained": true,
+    "original_current_denominator_retained": true,
+    "original_interacting_N36_integral_executed": false,
+    "physical_integrated_relative_bound_disproved": false,
+    "same_mass_admissible_witness_constructed": false,
+    "signed_functional_treated_as_probability": false
+  },
+  "source_registry_matches_independent_audit": true
+}

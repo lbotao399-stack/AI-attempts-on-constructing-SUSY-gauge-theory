@@ -1,0 +1,37 @@
+name: B08 force-current contact diagnostics
+
+on:
+  pull_request:
+    paths:
+      - 'n1/research/cliff40_20261126/15/b08_force_current_20261129/**'
+      - '.github/workflows/b08-force-current-20261129.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: b08-force-current-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  exact-diagnostics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - name: Install the pinned exact arithmetic dependency
+        run: |
+          python3 -m venv "$RUNNER_TEMP/b08-force-current-venv"
+          "$RUNNER_TEMP/b08-force-current-venv/bin/python" -m pip install --disable-pip-version-check sympy==1.14.0
+      - name: Verify immutable inputs and replay the declared diagnostics
+        run: '"$RUNNER_TEMP/b08-force-current-venv/bin/python" -I -B n1/research/cliff40_20261126/15/b08_force_current_20261129/verify_packet.py --replay'
+      - name: Record the checked commit and remaining physical gap
+        run: |
+          git rev-parse HEAD
+          git rev-parse HEAD^{tree}
+          git diff --exit-code
+          python3 -c "print('Exact transfer/contact diagnostics only; no integrated relative bound, admissible same-mass tune, interacting integral, or new credit.')"

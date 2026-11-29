@@ -1,0 +1,38 @@
+{
+  "additional_primary_groups_from_replay": 0,
+  "argv": [
+    "/workspace/scratch/33fef9e4b78e/repo/n1/research/cliff40_20261126/15/b08_force_current_20261129/casimir/verify_quadratic_casimir_transverse_contact.py"
+  ],
+  "author_receipt_byte_equal": true,
+  "component": "casimir",
+  "elapsed_seconds": 2.523,
+  "exact_primary_groups": 3,
+  "frozen_component_files": [
+    {
+      "bytes": 13346,
+      "repository_path": "n1/research/cliff40_20261126/15/b08_force_current_20261129/casimir/quadratic_casimir_transverse_contact.md",
+      "sha256": "04c14f79a017913eec31222018de84b9c8d244a6748dfc133c6224c1fd54f7d3"
+    },
+    {
+      "bytes": 10186,
+      "repository_path": "n1/research/cliff40_20261126/15/b08_force_current_20261129/casimir/verify_quadratic_casimir_transverse_contact.py",
+      "sha256": "91c6437b671c7a0c5ec841e8482b57890b3375be6632c47a62ba1d150d8bba23"
+    },
+    {
+      "bytes": 2214,
+      "repository_path": "n1/research/cliff40_20261126/15/b08_force_current_20261129/casimir/quadratic_casimir_transverse_checks.json",
+      "sha256": "e2f217b4cbd774807bf5db11ea75d5a45c70fb0adb19a6a00e5d907810fc53b0"
+    }
+  ],
+  "full_interacting_N36_integral_executed": false,
+  "receipt_sha256": "e2f217b4cbd774807bf5db11ea75d5a45c70fb0adb19a6a00e5d907810fc53b0",
+  "receipt_writes_intercepted": 1,
+  "repository_writes_during_replay": 0,
+  "review_type": "NONAUTHOR internal AI read-only independent replay",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/force_acceptance",
+  "runtime": {
+    "python": "3.12.14",
+    "sympy": "1.14.0"
+  },
+  "stdout": "{\"exact_scientific_check_groups\": 3, \"physical_bound_proved\": false, \"receipt\": \"quadratic_casimir_transverse_checks.json\", \"status\": \"passed\"}\n"
+}

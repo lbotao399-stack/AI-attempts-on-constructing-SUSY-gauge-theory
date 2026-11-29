@@ -1,0 +1,67 @@
+{
+  "actual_ai_system": "GPT-6 Astra Pro",
+  "additional_primary_groups_from_reviewer_replay": 0,
+  "auxiliary_fixture_is_Wilson_model": false,
+  "balanced_transfer_commutator_inequality": "proved at its stated placement only",
+  "controlled_original_mass_residual_proved": false,
+  "corrected_during_review": [
+    "README removed an ambiguous inherited source alias and reproduces the complete linked source.",
+    "The differentiated Berezin identity is proved at each fixed gauge field before gauge integration.",
+    "The coupling diagnostic differentiates the underlying signed equality before any absolute value."
+  ],
+  "coupling_response_closes_on_current_signal": false,
+  "distinct_nonauthor_AI_review": "reviews/distinct_acceptance_review.md",
+  "formal_proof_kernel_verification": false,
+  "full_density_four_gluino_contact_retained": true,
+  "hosted_validation_record": "Exact submitted commit, runs and checkout provenance are recorded in the pull request after execution.",
+  "human_operator": "Li Botao",
+  "immutable_source_files": 43,
+  "interacting_compact_gauge_integral_executed": false,
+  "ledger_criteria_weights_assessments_changed": false,
+  "other_refs_modified": false,
+  "parallel_lane_sources_imported": false,
+  "primary_exact_check_groups": 7,
+  "primary_executions": [
+    {
+      "exact_check_groups": 3,
+      "passed": true,
+      "receipt": "force/thermal_cut_bootstrap_checks.json",
+      "receipt_argument": "--output",
+      "receipt_count_key": "exact_check_groups",
+      "receipt_sha256": "ad38f5e898df8f556a8ae3e28df9f200e95590ef48687f0c6c9ad53b5b50b563",
+      "script": "force/verify_thermal_cut_bootstrap.py"
+    },
+    {
+      "exact_check_groups": 3,
+      "passed": true,
+      "receipt": "casimir/quadratic_casimir_transverse_checks.json",
+      "receipt_count_key": "exact_scientific_check_groups",
+      "receipt_sha256": "e2f217b4cbd774807bf5db11ea75d5a45c70fb0adb19a6a00e5d907810fc53b0",
+      "script": "casimir/verify_quadratic_casimir_transverse_contact.py"
+    },
+    {
+      "exact_check_groups": 1,
+      "passed": true,
+      "receipt": "residual/coupling_response_nonclosure_checks.json",
+      "receipt_count_key": "exact_check_groups",
+      "receipt_sha256": "0c912cf3ea85929bfea4db36983248addf6def287f2a6eca2a5601ed15c9d26c",
+      "script": "residual/verify_coupling_response_nonclosure.py"
+    }
+  ],
+  "protected_BV_QME_head_observed": "e0af6b5b5d20183686d12ec51de5a99071bc8364",
+  "protected_BV_QME_pr": 222,
+  "protected_mass_head_observed": "cf04f3e55e27f4948e592b68417876e33a29ad59",
+  "protected_mass_pr": 219,
+  "python": "3.12.14",
+  "quadratic_score_replaces_exact_score": false,
+  "reproduction_command": "python3 -I -B n1/research/cliff40_20261126/15/b08_force_current_20261129/verify_packet.py --replay",
+  "review_receipt_sha256": "70acc097248af2a19491a51e511207e5c30e9c0e332da4b425f606d8331b8d3a",
+  "reviewed_scientific_files": 10,
+  "scientific_input_commit": "673c63e3422c158c5b1def06541a77e08d8e5579",
+  "scientific_input_tree": "d20727d58ed1eeb38ec66d001dd252f1268a8dfb",
+  "score_increment": "0",
+  "scored_leaf": null,
+  "sympy": "1.14.0",
+  "whole_linked_signed_smallness_estimate_proved": false,
+  "whole_physical_relative_bound_disproved": false
+}

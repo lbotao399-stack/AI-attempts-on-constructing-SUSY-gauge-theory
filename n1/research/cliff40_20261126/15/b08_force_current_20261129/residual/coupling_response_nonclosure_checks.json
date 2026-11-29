@@ -1,0 +1,26 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/ward_same_mass_residual",
+  "checker_sha256": "5c24d85519064d9477b362e9c41b0762c39b29731a8ad4f18a9634e05eee5540",
+  "diagnostic_only": true,
+  "exact_check_groups": 1,
+  "new_scored_leaf": null,
+  "physical_integral_evaluated": false,
+  "pointwise_relative_bound_proved": false,
+  "proof_sha256": "ead87881bf1e48ddf69782408cda7ca57124d23e6b1267bd7c5749634e661f03",
+  "result": {
+    "checked_variants": [
+      "full beta response with the complete force density",
+      "weighted Haar product rule cancels the explicit gradient cross term",
+      "magnetic/full-current coefficients cancel to the linked response",
+      "local gauge anisotropy at fixed original source coefficient",
+      "normalization against the complete-current raw integral",
+      "both original odd source placements before their half-average",
+      "Bessel ratio derivative from the two exact recurrences"
+    ],
+    "exact_coefficient_product_rule_group": "passed"
+  },
+  "same_mass_tuning_proved": false,
+  "scientific_input_head": "673c63e3422c158c5b1def06541a77e08d8e5579",
+  "scientific_input_tree": "d20727d58ed1eeb38ec66d001dd252f1268a8dfb",
+  "score_unchanged": "1011/25 = 40.44"
+}

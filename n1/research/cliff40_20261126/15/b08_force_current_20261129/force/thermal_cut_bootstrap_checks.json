@@ -1,0 +1,37 @@
+{
+  "arbitrary_period_bound": "ratio > 7/144 for N >= 36",
+  "auxiliary_dimension": 8,
+  "auxiliary_fock_states_retained": 2,
+  "both_orientation_terms_nonzero": true,
+  "both_source_orders_retained": true,
+  "density_commutes_with_annihilator": false,
+  "exact_check_groups": 3,
+  "groups": [
+    "balanced_commutator_sum_of_squares",
+    "complete_auxiliary_density_two_source_orders_two_orientations",
+    "exact_two_arc_pairing_and_nonvanishing_ratio"
+  ],
+  "new_scored_leaf": null,
+  "original_wilson_integral_executed": false,
+  "period_checks": [
+    {
+      "N": 36,
+      "denominator_positive": true,
+      "left_arc": "5",
+      "ratio_greater_than_7_over_144": true,
+      "right_arc": "11",
+      "t": "12"
+    },
+    {
+      "N": 39,
+      "denominator_positive": true,
+      "left_arc": "11/2",
+      "ratio_greater_than_7_over_144": true,
+      "right_arc": "12",
+      "t": "13"
+    }
+  ],
+  "physical_current_relative_estimate_proved": false,
+  "scope": "Auxiliary exact algebra only; not a Wilson counterexample.",
+  "status": "pass"
+}

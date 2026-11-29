@@ -1,0 +1,61 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/force_casimir_comparison",
+  "exact_scientific_check_groups": 3,
+  "groups": [
+    {
+      "auxiliary_direct_sum_dimensions": [
+        3,
+        2
+      ],
+      "casimir_identities": 6,
+      "full_matrix_entries_per_color": 25,
+      "incoming_epsilon_sign_negative_controls": 3,
+      "independent_source_coefficients": 75,
+      "lie_bracket_checks": 18,
+      "name": "all_color_both_orientation_quadratic_casimir",
+      "omitted_transverse_negative_controls": 6,
+      "physical_spectral_truncation": false,
+      "status": "passed"
+    },
+    {
+      "all_color_orientation_identities": 6,
+      "asymptotic_score_replacement": false,
+      "electric_sandwich_coefficient": "2/beta**3",
+      "exact_score_remainder_retained": true,
+      "independent_score_eigenvalues": 2,
+      "name": "exact_score_add_subtract_and_native_reassembly",
+      "outgoing_minus_incoming_epsilon_coefficient": "2/beta**2+4/beta**3",
+      "retained_score_order_coefficient": "-1/beta",
+      "status": "passed",
+      "transverse_coefficient": "-2/beta**3"
+    },
+    {
+      "berezin_integral_of_original_model_executed": false,
+      "complete_derivative_identities": 48,
+      "full_spinor_outputs": 4,
+      "independent_antisymmetric_bilinear_coefficients": 66,
+      "independent_opposite_source_coefficients": 48,
+      "marked_majorana_positions": 12,
+      "missing_bilinear_factor_negative_controls": 48,
+      "name": "complete_bilinear_derivative_and_separated_opposite_source",
+      "opposite_majorana_positions": 12,
+      "opposite_source_separation_checks": 48,
+      "ordered_cubic_monomials_per_output": 792,
+      "status": "passed"
+    }
+  ],
+  "input_commit": "673c63e3422c158c5b1def06541a77e08d8e5579",
+  "runtime": {
+    "python": "3.12.14",
+    "sympy": "1.14.0"
+  },
+  "schema": "b08-force-current-quadratic-casimir-checks-v1",
+  "scope": {
+    "exact_operator_and_grassmann_algebra_only": true,
+    "full_original_representations_retained_in_analytic_claim": true,
+    "new_integrated_current_relative_bound": false,
+    "new_same_mass_tuning": false,
+    "original_interacting_N36_integral_executed": false,
+    "scored_leaf_claimed": false
+  }
+}
