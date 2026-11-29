@@ -1,0 +1,29 @@
+{
+  "toolchain": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "recovery_input": "5c12a45b9af8253e236a7a7b3513906907ccb7db",
+  "source_sha256": {
+    "OctoberOutputComparison.lean": "180816ed7773cb02a3c88989575bad97fd84d1955029d1669cf00040cda7e417",
+    "OctoberWardVariance.lean": "5ba92e6c6d724292404b327157c11ce2bbd270a3dab4c56232c362fa7ee045b9"
+  },
+  "shared_recovery_objects": {
+    "OctoberKernelPriceBound": "8932240012f716891e245c11e07f8f158746d83667149c22ade96731d31a9b04",
+    "OctoberMarkedTagLaw": "360e070fc004ee89d1bd7abcafb46959c4a39ffa6def2e37a0a3a904e8b70f74"
+  },
+  "object_sha256": {
+    "clean": {
+      "OctoberOutputComparison": "47edcebd879cbc15659dea51fd276c0760f2e90497d2640bc9cefc22ebbbd6b8",
+      "OctoberWardVariance": "a3e7bd8cfcbb0e89fd006af67a97bb1a4538b888f5864a27846ce7f5227beeb9"
+    },
+    "release": {
+      "OctoberOutputComparison": "47edcebd879cbc15659dea51fd276c0760f2e90497d2640bc9cefc22ebbbd6b8",
+      "OctoberWardVariance": "a3e7bd8cfcbb0e89fd006af67a97bb1a4538b888f5864a27846ce7f5227beeb9"
+    }
+  },
+  "axioms": {
+    "OctoberRecovery.october_pair_ward_variance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

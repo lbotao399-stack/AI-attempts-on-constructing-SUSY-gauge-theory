@@ -76,3 +76,5 @@ The [physical orbit weights](physical_orbit_measure.md) use all sixteen field di
 The [hopping trace records](hopping_moments.md) enclose the fourth and sixth moments on each of sixteen measured gauge fields. The [uniform hopping expansion](../reviews/uniform_hopping_pressure.md) bounds the positive-mass log pressure error on the unrestricted gauge space and after the recovered October gauge push.
 
 At period 36, [two pairs of full center orbits](physical_mass_transversality.md) suffice to realize any prescribed mass in the cap as a simple Ward zero on a mass-independent open event. The two bare weights stay fixed through mass differentiation. [Exact coefficient replay](replay_heavy_orbit.py) · [Independent fixed-mass test](../reviews/replay_fixed_mass_fixture.py)
+
+At every physical period, [three temporal pulses](pulse_orbit_mass.md) realize any prescribed mass as a simple zero on a fixed open event. One pulse-amplitude prescription yields distinct asymptotic masses for the regular zero and the pole on the same sequence of events. [Exact finite replay](check_pulse_orbit.py) · [Independent calculation](../reviews/pulse_orbit_mass.md)
