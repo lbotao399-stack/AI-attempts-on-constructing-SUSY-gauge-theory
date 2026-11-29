@@ -5416,3 +5416,74 @@ all contacts and the original thermal cut remain. Direct Ward PR 227
 all earlier BV packets and PR 166 work remain independent and unchanged.
 
 Signed: ChatGPT, GPT-6 Astra Pro, `/root`.
+
+
+## 29 November 2026 — independent BV/QME current-margin continuation from PR #229
+
+Human operator: Li Botao. Actual AI system: ChatGPT, GPT-6 Astra Pro,
+`/root`, with separately attributed current authors and internal AI reviewers.
+Task `cliff40-15`, Issue #149; original theta-zero Wilson–Majorana B08.3.
+Input `de25a119e610177b1b97456b57e6f7380c62cc61`.
+Independent branch `work/149-bv-current-margin-certified-20261129`,
+explicitly stacked on `work/149-bv-structured-haar-20261129`.
+
+The original character current and its actual unweighted Haar second
+moment give a definite obstruction at `J=ceil(64 log N)-2`:
+
+\[
+\frac{|\widehat c_2^{\mathrm{char},J}|}
+{\sqrt{\langle|\widehat c_2(U,m)|^2\rangle_{\rm Haar}}}
+<16^{-N^4/3}<N^{-276}<q_{N,J}.
+\]
+
+This uses the exact disjoint temporal staple batch and holds throughout
+`3|N`, `N>=36`, `|m|<=1/2592`, `beta_N=4 log N`. The proposed scalar-tail
+lower margin is strictly negative. It is an obstruction to that error
+budget, not to positive physical current or physical tuning.
+
+The exact integration functional on the complete degree-thirteen source
+has squared norm `sum_(n=1)^14 (2n I_n(r)/r)^2`. Its finite/full fraction
+decreases with `r`, by the positive-variance derivative of consecutive
+Bessel quotients. Rational arithmetic at `r=84` encloses it strictly
+between `829428305570219195560332/10^24` and
+`829428305570219195560333/10^24`, below `121/144`. Since `6 beta_N>84`,
+the complete finite-star functional is below `15/16` of its full Haar
+scale. Tensoring the original batch proves that the grouped scalar
+Haar-error budget also fails at every original period, removing the
+earlier `beta_N>=1024` limitation.
+
+Complete clover grouping gives the exact actual source-moment identity
+as a sum of `216N^3` coherent geometric-block squares; all corner cross
+terms remain inside each square. There are `1728N^3` surviving ordered
+leaf pairs, equal to `80,621,568` at `N=36`. These are geometric counts,
+not evaluated Pfaffian moments or total operation counts.
+
+Exact selected-link sign integration retains all source groups and
+reduces the squared gauge-error scale by the extensive factor
+`(1297/2593)^(N^4/3)`, before the stated source-pattern count. It gives
+the corresponding complete paired-Gram bound on two independent
+histories with the original `(Z_N c_2)^4` denominator. Separate exact
+even/odd Bessel functional norms show that this refined scalar budget
+also fails to certify a positive margin. The complete signed
+source–remainder contraction, including `w^2-2 w w_J+w_J^2`, is retained
+and remains unevaluated. Unweighted Gram cancellation supplies no
+physical mixed-center identity.
+
+Packet: `n1/research/cliff40_20261126/15/b08_bv_current_margin_20261129/`.
+Five primary programs execute 19 exact scientific groups and two
+embedded input-provenance groups. Independent recurrence arithmetic
+reproduces the Bessel endpoints; repeated reviews add no primary groups.
+All complete source, Pfaffian, force, cubic and normalization contacts,
+both thermal arcs and all independent physical histories remain.
+
+Distinct internal AI acceptance awards zero new completion credit.
+Reviewed score remains `1011/25=40.44`; target 40.45 is not established.
+No original signed center, actual source Haar second moment, numerator
+endpoint, determinant exclusion on a possible-zero set, or admissible
+small-ratio family is claimed. The original mass criterion and every
+ledger/rubric byte remain unchanged. Direct Ward PR #227 and its branch
+are untouched. The next calculation must retain the actual signed
+source-dependent gauge remainder, or use another valid route to the
+same original mass condition.
+
+Signed: ChatGPT, GPT-6 Astra Pro, `/root`.

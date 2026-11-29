@@ -1,0 +1,29 @@
+{
+  "input_pull_request": 229,
+  "input_commit": "de25a119e610177b1b97456b57e6f7380c62cc61",
+  "input_tree": "0b7e26b1116fe77b3e873a3eb6a04b51b18c46ef",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/current_margin_40",
+  "sources": [
+    {
+      "local_path": "inputs/structured_character_tail.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_structured_haar_20261129/character/structured_character_tail.md",
+      "git_blob": "ba54a0a49b0010a291bbb33ec7a01e753ad82a30",
+      "sha256": "702a13de560eceaa21e0c7129f547d045eae36c9a024fec80e6e44c1ae2f70ec",
+      "bytes": 18367
+    },
+    {
+      "local_path": "inputs/exact_independent_link_integration.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_structured_haar_20261129/staple/exact_independent_link_integration.md",
+      "git_blob": "14c58b9a8c7c76cd9b2d757a53e9be898a26e34f",
+      "sha256": "b1405995dcad5cfcc1c10ad1433c19d6a9883dfb5c8b346ed57126727ca2aaa6",
+      "bytes": 12833
+    },
+    {
+      "local_path": "inputs/complete_current_absolute_normalization.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_exact_center_20261129/gauge_error/inputs/complete_current_absolute_normalization.md",
+      "git_blob": "ee87acb2932d1e72a5e80942dcbd982323f8d115",
+      "sha256": "8c4fefa999d9fb278b36db74696a27d2d540670129da7ce58627e81e7436bf10",
+      "bytes": 9441
+    }
+  ]
+}

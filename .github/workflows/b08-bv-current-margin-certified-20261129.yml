@@ -1,0 +1,28 @@
+name: B08 complete original-current margins
+
+on:
+  pull_request:
+    paths:
+      - 'n1/research/cliff40_20261126/15/b08_bv_current_margin_20261129/**'
+      - '.github/workflows/b08-bv-current-margin-certified-20261129.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  current-margin:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out the published head
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - name: Verify original inputs, exact arithmetic and review bindings
+        run: |
+          git rev-parse HEAD
+          git rev-parse 'HEAD^{tree}'
+          python3 -I -B n1/research/cliff40_20261126/15/b08_bv_current_margin_20261129/verify_packet.py --replay
+          git diff --exit-code

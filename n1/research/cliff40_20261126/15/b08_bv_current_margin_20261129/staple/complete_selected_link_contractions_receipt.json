@@ -1,0 +1,146 @@
+{
+  "actual_current_margin_proved": false,
+  "actual_signed_error_lower_bound_claimed": false,
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/staple_tensor_extension",
+  "groups": [
+    {
+      "group": "original_periodic_selected_clover_geometry",
+      "results": [
+        {
+          "c_sink_patterns": 145,
+          "current_patterns_at_separated_cut": null,
+          "period": 6,
+          "probe_patterns": 3,
+          "six_readout_patterns_at_separated_cut": null,
+          "six_readout_sink_patterns": 289
+        },
+        {
+          "c_sink_patterns": 487,
+          "current_patterns_at_separated_cut": null,
+          "period": 9,
+          "probe_patterns": 3,
+          "six_readout_patterns_at_separated_cut": null,
+          "six_readout_sink_patterns": 973
+        },
+        {
+          "c_sink_patterns": 31105,
+          "current_patterns_at_separated_cut": 93315,
+          "period": 36,
+          "probe_patterns": 3,
+          "six_readout_patterns_at_separated_cut": 186627,
+          "six_readout_sink_patterns": 62209
+        },
+        {
+          "c_sink_patterns": 39547,
+          "current_patterns_at_separated_cut": 118641,
+          "period": 39,
+          "probe_patterns": 3,
+          "six_readout_patterns_at_separated_cut": 237279,
+          "six_readout_sink_patterns": 79093
+        }
+      ]
+    },
+    {
+      "all_six_unit_staples_retained": true,
+      "checked_series_through_degree": 16,
+      "group": "complete_even_and_odd_star_norms",
+      "independent_quaternion_moments": [
+        {
+          "degree": 0,
+          "radial_half_coefficient": "1/2"
+        },
+        {
+          "degree": 2,
+          "radial_half_coefficient": "9/5"
+        },
+        {
+          "degree": 4,
+          "radial_half_coefficient": "54/25"
+        },
+        {
+          "degree": 6,
+          "radial_half_coefficient": "162/125"
+        },
+        {
+          "degree": 8,
+          "radial_half_coefficient": "1458/3125"
+        },
+        {
+          "degree": 10,
+          "radial_half_coefficient": "8748/78125"
+        },
+        {
+          "degree": 12,
+          "radial_half_coefficient": "52488/2734375"
+        },
+        {
+          "degree": 14,
+          "radial_half_coefficient": "236196/95703125"
+        },
+        {
+          "degree": 16,
+          "radial_half_coefficient": "118098/478515625"
+        }
+      ],
+      "squared_staple_length": "36/5"
+    },
+    {
+      "argument": 84,
+      "both_complete_parities": [
+        {
+          "all_character_labels": [
+            0,
+            2,
+            4,
+            6,
+            8,
+            10,
+            12
+          ],
+          "fraction_squared": {
+            "denominator": 1000000000000000000000000,
+            "lower_integer": 804328959696280657086419,
+            "upper_integer": 804328959696280657086420
+          },
+          "source_parity": 0
+        },
+        {
+          "all_character_labels": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13
+          ],
+          "fraction_squared": {
+            "denominator": 1000000000000000000000000,
+            "lower_integer": 854527651444157734034245,
+            "upper_integer": 854527651444157734034246
+          },
+          "source_parity": 1
+        }
+      ],
+      "group": "complete_degree_thirteen_functionals",
+      "series_terms": 256,
+      "strict_common_squared_bound": "1369/1600"
+    },
+    {
+      "all_masses": "|m| <= 1/2592",
+      "all_periods": "3 divides N, N >= 36",
+      "complete_source_star_bound": "15/16",
+      "fixed_cutoff": "ceil(64 log N)-2",
+      "group": "uniform_trajectory_constants",
+      "scalar_budget_obstruction": "(15/16)^(N^4/3) < N^-276 < q_NJ"
+    }
+  ],
+  "human_operator": "Li Botao",
+  "input_commit": "de25a119e610177b1b97456b57e6f7380c62cc61",
+  "new_completion_credit": 0,
+  "physical_source_integrals_evaluated": 0,
+  "proof_sha256": "033293a877492a16832de3387038993caa776f775f2d640577b596faf4771b0b",
+  "reviewed_score": "1011/25=40.44",
+  "source_or_history_restriction_performed": false,
+  "verifier_sha256": "f67fbba10edb825cdfba39945959ab8f73d17622a8560fb2933684a59bbdd930"
+}

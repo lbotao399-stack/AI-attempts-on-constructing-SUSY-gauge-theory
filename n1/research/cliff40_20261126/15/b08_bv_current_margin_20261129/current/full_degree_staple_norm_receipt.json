@@ -1,0 +1,71 @@
+{
+  "actual_signed_error_lower_bound_claimed": false,
+  "all_original_masses_and_periods_covered_by_analytic_proof": true,
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/current_margin_audit",
+  "exact_groups": [
+    {
+      "all_series_terms_positive": true,
+      "bessel_orders": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "complete_character_labels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "finite_norm_squared_over_full_norm_squared": {
+        "denominator": 1000000000000000000000000,
+        "lower_integer": 829428305570219195560332,
+        "upper_integer": 829428305570219195560333
+      },
+      "full_norm_denominator": "I_1(168)/84",
+      "radial_argument": 84,
+      "source_polynomial_was_not_evaluated": true,
+      "strict_upper_bound": "121/144",
+      "tail_enclosures_rational": true
+    },
+    {
+      "all_period_comparison": "(15/16)^(N^4/3) < N^-276 < q",
+      "complete_finite_staple_norm_over_a6": "<15/16",
+      "endpoint_constant_36_cubed_over_48": 972,
+      "log36_strict_lower_bound": "1444/405 > 7/2",
+      "logarithmic_comparisons_proved_analytically": true,
+      "period36_disjoint_staples": 559872,
+      "tail_over_full_staple_norm": "6 q / a6 < 6 N^-104 < 1/48"
+    }
+  ],
+  "human_operator": "Li Botao",
+  "input_commit": "de25a119e610177b1b97456b57e6f7380c62cc61",
+  "new_completion_credit": 0,
+  "original_character_center_evaluated": false,
+  "original_haar_second_moment_evaluated": false,
+  "physical_endpoint_or_determinant_claimed": false,
+  "positive_current_margin_obtained": false,
+  "source_degree_cap": 13,
+  "unchanged_reviewed_score": "1011/25 = 40.44",
+  "verifier_sha256": "927f2207cfc19c75d6c38b5f74bde358726808188bbe8cabf36bdb88d2e54b23"
+}

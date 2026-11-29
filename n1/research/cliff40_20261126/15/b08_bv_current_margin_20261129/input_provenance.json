@@ -1,0 +1,98 @@
+{
+  "input_commit": "de25a119e610177b1b97456b57e6f7380c62cc61",
+  "input_tree": "0b7e26b1116fe77b3e873a3eb6a04b51b18c46ef",
+  "source_basis": "Every local source copy has the exact Git blob present in the freshly fetched nontruncated PR229 tree.",
+  "sources": [
+    {
+      "bytes": 15408,
+      "git_blob": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+      "local_path": "acceptance/inputs/B08_refinement_1_5.md",
+      "repository_path": "n1/milestones/B08_refinement_1_5.md",
+      "sha256": "38143a323e75d2f868cf3577ba5c2b6122204baf823ff10b6aee791e19d967b0"
+    },
+    {
+      "bytes": 15030,
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "local_path": "acceptance/inputs/original_condition.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_physical/saturation/sources/original_b08.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "bytes": 9441,
+      "git_blob": "ee87acb2932d1e72a5e80942dcbd982323f8d115",
+      "local_path": "current/inputs/complete_current_absolute_normalization.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/temporal/complete_current_absolute_normalization.md",
+      "sha256": "8c4fefa999d9fb278b36db74696a27d2d540670129da7ce58627e81e7436bf10"
+    },
+    {
+      "bytes": 12833,
+      "git_blob": "14c58b9a8c7c76cd9b2d757a53e9be898a26e34f",
+      "local_path": "current/inputs/exact_independent_link_integration.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_structured_haar_20261129/staple/exact_independent_link_integration.md",
+      "sha256": "b1405995dcad5cfcc1c10ad1433c19d6a9883dfb5c8b346ed57126727ca2aaa6"
+    },
+    {
+      "bytes": 18367,
+      "git_blob": "ba54a0a49b0010a291bbb33ec7a01e753ad82a30",
+      "local_path": "current/inputs/structured_character_tail.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_structured_haar_20261129/character/structured_character_tail.md",
+      "sha256": "702a13de560eceaa21e0c7129f547d045eae36c9a024fec80e6e44c1ae2f70ec"
+    },
+    {
+      "bytes": 17273,
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "local_path": "source/inputs/current_and_ward.md",
+      "repository_path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 12833,
+      "git_blob": "14c58b9a8c7c76cd9b2d757a53e9be898a26e34f",
+      "local_path": "source/inputs/exact_independent_link_integration.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_structured_haar_20261129/staple/exact_independent_link_integration.md",
+      "sha256": "b1405995dcad5cfcc1c10ad1433c19d6a9883dfb5c8b346ed57126727ca2aaa6"
+    },
+    {
+      "bytes": 15030,
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "local_path": "source/inputs/original_condition.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_physical/saturation/sources/original_b08.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "bytes": 14691,
+      "git_blob": "5e6ea340042aff46b7c23872ea95470fbd4713df",
+      "local_path": "source/inputs/pointwise_reality_and_history_pairing.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_structured_haar_20261129/orientation/pointwise_reality_and_history_pairing.md",
+      "sha256": "fcc6ec46634225d0e0a5af26ed2b717142c2ca3d26f1211042f7340fdcd32bda"
+    },
+    {
+      "bytes": 18367,
+      "git_blob": "ba54a0a49b0010a291bbb33ec7a01e753ad82a30",
+      "local_path": "source/inputs/structured_character_tail.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_structured_haar_20261129/character/structured_character_tail.md",
+      "sha256": "702a13de560eceaa21e0c7129f547d045eae36c9a024fec80e6e44c1ae2f70ec"
+    },
+    {
+      "bytes": 12833,
+      "git_blob": "14c58b9a8c7c76cd9b2d757a53e9be898a26e34f",
+      "local_path": "tail/inputs/exact_independent_link_integration.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_structured_haar_20261129/staple/exact_independent_link_integration.md",
+      "sha256": "b1405995dcad5cfcc1c10ad1433c19d6a9883dfb5c8b346ed57126727ca2aaa6"
+    },
+    {
+      "bytes": 14691,
+      "git_blob": "5e6ea340042aff46b7c23872ea95470fbd4713df",
+      "local_path": "tail/inputs/pointwise_reality_and_history_pairing.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_structured_haar_20261129/orientation/pointwise_reality_and_history_pairing.md",
+      "sha256": "fcc6ec46634225d0e0a5af26ed2b717142c2ca3d26f1211042f7340fdcd32bda"
+    },
+    {
+      "bytes": 18367,
+      "git_blob": "ba54a0a49b0010a291bbb33ec7a01e753ad82a30",
+      "local_path": "tail/inputs/structured_character_tail.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_structured_haar_20261129/character/structured_character_tail.md",
+      "sha256": "702a13de560eceaa21e0c7129f547d045eae36c9a024fec80e6e44c1ae2f70ec"
+    }
+  ]
+}

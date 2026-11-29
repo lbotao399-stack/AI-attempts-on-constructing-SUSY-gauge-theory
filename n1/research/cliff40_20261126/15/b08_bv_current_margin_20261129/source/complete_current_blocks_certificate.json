@@ -1,0 +1,149 @@
+{
+  "artifact_sha256": {
+    "complete_current_center_blocks.md": "050ad60a697239454d82469d7d4ebe1313271a9fd274008aa079fffce5db95e9",
+    "source_provenance.json": "3c920f85e3ac6332829f616454aa04ab5e85f316cafd77c7c5c86ded93558140",
+    "verify_complete_current_blocks.py": "eb202f8134d1cb851ce4e0c89cd5296ef7d34be38b684b08dcd33686ae742137"
+  },
+  "author": "ChatGPT, GPT-6 Astra Pro, internal agent /root/source_norm_40",
+  "complete_boundary_checks": {
+    "combined_characters_checked": 870912,
+    "period": 12,
+    "probe_geometric_plaquettes": 24,
+    "scope": "Actual clover geometry and exact character uniqueness only.",
+    "sink_geometric_plaquettes_in_union": 36288
+  },
+  "exact_check_groups": {
+    "actual_boundary_characters": 1829955,
+    "complete_signed_bilinear_support": 18,
+    "exact_matching_center_algebra": 2366,
+    "frozen_input_provenance": 17,
+    "full_original_period_geometry": 18,
+    "mass_and_force_contacts": 2114,
+    "original_ordered_clover_paths": 720
+  },
+  "exact_group_count": 7,
+  "formal_matching_center_checks": {
+    "coherent_corner_multiplicities": [
+      4,
+      2,
+      4,
+      2
+    ],
+    "complete_probe_sink_sectors_checked": 4,
+    "formal_weight_characters_checked": 16,
+    "gauge_force_requires_additional_sector": true,
+    "independent_original_center_link_flips": 4,
+    "original_period": 36,
+    "scope": "Formal coefficient identities on genuine original plaquette boundaries; no numerical physical source assigned."
+  },
+  "full_original_period_geometry": {
+    "36": {
+      "families": {
+        "c": {
+          "complete_probe_sink_blocks": 10077696,
+          "geometric_sink_plaquettes": 419904,
+          "multiplicity_histogram": {
+            "2": 279936,
+            "4": 139968
+          },
+          "original_sink_leaf_descriptions": 1119744
+        },
+        "s": {
+          "complete_probe_sink_blocks": 20155392,
+          "geometric_sink_plaquettes": 839808,
+          "multiplicity_histogram": {
+            "2": 559872,
+            "4": 279936
+          },
+          "original_sink_leaf_descriptions": 2239488
+        },
+        "tau": {
+          "complete_probe_sink_blocks": 13436928,
+          "geometric_sink_plaquettes": 559872,
+          "multiplicity_histogram": {
+            "2": 559872
+          },
+          "original_sink_leaf_descriptions": 1119744
+        }
+      },
+      "surviving_ordered_probe_sink_leaf_pairs": {
+        "c,c": 80621568,
+        "c,s": 26873856,
+        "c,tau": 26873856,
+        "s,c": 26873856,
+        "s,s": 161243136,
+        "s,tau": 53747712,
+        "tau,c": 26873856,
+        "tau,s": 53747712,
+        "tau,tau": 53747712
+      },
+      "unreduced_current_square_leaf_pairs": 722204136308736
+    },
+    "39": {
+      "families": {
+        "c": {
+          "complete_probe_sink_blocks": 12812904,
+          "geometric_sink_plaquettes": 533871,
+          "multiplicity_histogram": {
+            "2": 355914,
+            "4": 177957
+          },
+          "original_sink_leaf_descriptions": 1423656
+        },
+        "s": {
+          "complete_probe_sink_blocks": 25625808,
+          "geometric_sink_plaquettes": 1067742,
+          "multiplicity_histogram": {
+            "2": 711828,
+            "4": 355914
+          },
+          "original_sink_leaf_descriptions": 2847312
+        },
+        "tau": {
+          "complete_probe_sink_blocks": 17083872,
+          "geometric_sink_plaquettes": 711828,
+          "multiplicity_histogram": {
+            "2": 711828
+          },
+          "original_sink_leaf_descriptions": 1423656
+        }
+      },
+      "surviving_ordered_probe_sink_leaf_pairs": {
+        "c,c": 102503232,
+        "c,s": 34167744,
+        "c,tau": 34167744,
+        "s,c": 34167744,
+        "s,s": 205006464,
+        "s,tau": 68335488,
+        "tau,c": 34167744,
+        "tau,s": 68335488,
+        "tau,tau": 68335488
+      },
+      "unreduced_current_square_leaf_pairs": 1167434730049536
+    }
+  },
+  "inputs": {
+    "input_commit": "de25a119e610177b1b97456b57e6f7380c62cc61",
+    "input_files": 5,
+    "input_tree": "0b7e26b1116fe77b3e873a3eb6a04b51b18c46ef"
+  },
+  "ordered_clover_path_checks": {
+    "actual_oriented_paths_per_plane": 4,
+    "periodic_seams_checked": true,
+    "periods": [
+      12,
+      36,
+      39
+    ]
+  },
+  "scope": {
+    "actual_original_geometry_enumerated": true,
+    "admissible_tuned_sequence": false,
+    "complete_pfaffian_polynomial_retained_analytically": true,
+    "new_completion_credit": 0,
+    "physical_current_lower_margin": false,
+    "physical_numerator_sign": false,
+    "physical_source_integrals_evaluated": false,
+    "same_mass_determinant_exclusion": false
+  }
+}

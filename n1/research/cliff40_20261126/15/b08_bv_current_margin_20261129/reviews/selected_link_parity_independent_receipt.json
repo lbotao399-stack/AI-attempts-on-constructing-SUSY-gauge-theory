@@ -1,0 +1,20 @@
+{
+  "argument": 84,
+  "even_fraction_squared": {
+    "denominator": 1000000000000000000000000,
+    "lower_integer": 804328959696280657086419,
+    "upper_integer": 804328959696280657086420
+  },
+  "method": "direct factorial sums, 240 positive terms and geometric remainder",
+  "new_completion_credit": 0,
+  "odd_fraction_squared": {
+    "denominator": 1000000000000000000000000,
+    "lower_integer": 854527651444157734034245,
+    "upper_integer": 854527651444157734034246
+  },
+  "original_physical_integrals_evaluated": 0,
+  "review_type": "independent exact arithmetic; not new primary groups",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/current_margin_audit",
+  "script_sha256": "86038ce9c36e03464e6a9bcf99b3f4d842022fb0fb239360dca2afeb18f8dff1",
+  "strict_common_bound_squared": "1369/1600"
+}

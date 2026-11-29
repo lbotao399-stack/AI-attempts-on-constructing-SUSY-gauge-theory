@@ -1,0 +1,53 @@
+{
+  "completion_credit": 0,
+  "decision": "accepted at bounded scope",
+  "human_operator": "Li Botao",
+  "inspected_files": [
+    {
+      "bytes": 11271,
+      "path": "/workspace/scratch/cb849f326a55/current_audit/full_degree_staple_obstruction.md",
+      "sha256": "4285de6d04faab89b7af717ae6e2368acfb21aff83219af7e868aef28534bf14"
+    },
+    {
+      "bytes": 5896,
+      "path": "/workspace/scratch/cb849f326a55/current_audit/verify_full_degree_staple_norm.py",
+      "sha256": "927f2207cfc19c75d6c38b5f74bde358726808188bbe8cabf36bdb88d2e54b23"
+    },
+    {
+      "bytes": 1967,
+      "path": "/workspace/scratch/cb849f326a55/current_audit/full_degree_staple_norm_receipt.json",
+      "sha256": "a9c89b9ce70d3cd3977e3b833115c25ca6ff72223c2555aeec567223de34ab6d"
+    },
+    {
+      "bytes": 19130,
+      "path": "/workspace/scratch/453a03029434/bv_current_margin_20261129/source/complete_current_center_blocks.md",
+      "sha256": "050ad60a697239454d82469d7d4ebe1313271a9fd274008aa079fffce5db95e9"
+    },
+    {
+      "bytes": 16142,
+      "path": "/workspace/scratch/453a03029434/bv_current_margin_20261129/source/verify_complete_current_blocks.py",
+      "sha256": "eb202f8134d1cb851ce4e0c89cd5296ef7d34be38b684b08dcd33686ae742137"
+    },
+    {
+      "bytes": 18023,
+      "path": "/workspace/scratch/453a03029434/bv_current_margin_20261129/tail/contracted_gauge_remainder.md",
+      "sha256": "5f6f96f8a5bda08720ac580f086fe72b44e7307eb056f5f773ddf7b9cab82f9b"
+    },
+    {
+      "bytes": 13867,
+      "path": "/workspace/scratch/453a03029434/bv_current_margin_20261129/tail/verify_contracted_gauge_remainder.py",
+      "sha256": "dc08ceaf73600c9c08a9ac33818b8ea68529d17e12f949d9e57ba8f719022181"
+    }
+  ],
+  "new_primary_groups_from_replay": 0,
+  "physical_centers_evaluated": 0,
+  "read_only_replay_groups": {
+    "current": 2,
+    "source": 7,
+    "tail": 4
+  },
+  "review_sha256": "c66435b598ab23627084ce2aeaba780dba71ab84c9e8cfc8166c2305e6b37af3",
+  "review_type": "Independent internal AI analytic review; not human refereeing or formal verification",
+  "reviewed_score": "1011/25=40.44",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/staple_tensor_extension"
+}

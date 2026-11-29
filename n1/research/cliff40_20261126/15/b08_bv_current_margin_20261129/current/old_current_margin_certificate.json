@@ -1,0 +1,93 @@
+{
+  "admissible_tuned_mass_sequence_obtained": false,
+  "analytic_claim_scope": {
+    "finite_checks_are_not_all_period_machine_proof": true,
+    "grouped_scalar_budget": "Strictly negative current lower margin for every same original mass and period with beta_N>=1024 at the inherited cutoff.",
+    "old_scalar_budget": "Strictly negative current lower margin for every 3|N, N>=36, |m|<=1/2592 at beta_N=4 log N and J=ceil(64 log N)-2."
+  },
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/current_margin_40",
+  "completion_increment": "0.00",
+  "exact_scientific_groups_passed": 4,
+  "groups": [
+    {
+      "cases": [
+        {
+          "each_selected_link_has_six_incident_plaquettes": true,
+          "period": 3,
+          "plaquettes_touching_selected_batch": 162,
+          "remaining_plaquettes": 324,
+          "selected_links": 27
+        },
+        {
+          "each_selected_link_has_six_incident_plaquettes": true,
+          "period": 6,
+          "plaquettes_touching_selected_batch": 2592,
+          "remaining_plaquettes": 5184,
+          "selected_links": 432
+        },
+        {
+          "each_selected_link_has_six_incident_plaquettes": true,
+          "period": 9,
+          "plaquettes_touching_selected_batch": 13122,
+          "remaining_plaquettes": 26244,
+          "selected_links": 2187
+        }
+      ],
+      "group": "exact_periodic_disjoint_batch",
+      "scope": "Incidence fixtures only; periods below 36 are not physical endpoint evidence. The all-period argument is geometric and is stated in the proof."
+    },
+    {
+      "all_period_constants_checked_exactly": true,
+      "beta_interval": {
+        "common_denominator": 1000000000000000000,
+        "lower_numerator": 14334075753824440006,
+        "upper_numerator": 14334075753824440007
+      },
+      "character_cutoff": 228,
+      "first_omitted_bessel_index": 230,
+      "first_positive_omitted_series_term_exceeds_36_power_minus_276": true,
+      "group": "actual_cutoff_tail_and_margin",
+      "necessary_cutoff_condition": "beta_N + (J+2) log(2(J+2)/beta_N) > (N^4/3) log 16, when J+2 >= beta_N and q <= 1/192",
+      "period": 36,
+      "physical_current_or_second_moment_evaluated": false,
+      "selected_link_count_at_36": 559872
+    },
+    {
+      "character_orthogonality_pairs_checked": 196,
+      "degree_cap": 13,
+      "exact_evaluation_polynomial_haar_square_norm": 1015,
+      "exact_evaluation_polynomial_value_at_identity": 1015,
+      "full_matrix_coefficient_dimension": 1015,
+      "group": "complete_degree_thirteen_evaluation_constant",
+      "scope": "Tests the exact Haar constant used in the inequality for the original complete polynomial. It evaluates no physical source center.",
+      "source_or_spinor_polynomial_replaced": false
+    },
+    {
+      "center_upper_scale": "2^(-N^4/3) [exp(-12 beta_N) 2 I_1(12 beta_N)/(12 beta_N)]^(N^4/6)",
+      "exact_fourth_power_comparison": [
+        28991029248,
+        21362745600
+      ],
+      "geometric_first_term_factorization_cases": 12,
+      "group": "source_degree_obstruction_to_grouped_budget",
+      "grouped_budget_lower_scale": "q_NJ [exp(-12 beta_N) 2 I_1(12 beta_N)/(12 beta_N)]^(N^4/6)",
+      "lower_bound_on_actual_signed_error_claimed": false,
+      "minimum_beta_for_claim": 1024,
+      "positive_source_contracted_margin_claimed": false,
+      "strict_comparison": "2^(-N^4/3) < N^(-276) < q_NJ"
+    }
+  ],
+  "input_commit": "de25a119e610177b1b97456b57e6f7380c62cc61",
+  "input_tree": "0b7e26b1116fe77b3e873a3eb6a04b51b18c46ef",
+  "physical_center_evaluated": false,
+  "physical_endpoint_or_determinant_margin_obtained": false,
+  "physical_haar_second_moment_evaluated": false,
+  "proof_sha256": "90b6567b69f64e5dfcf51ef9a317ddb1191297ff8199a293d86db5c95095a68b",
+  "reviewed_score_unchanged": "40.44",
+  "source_provenance_sha256": "cecd4b46f948675595d722595c81c987e41ab1ef8b5dfcdabc6f0008f2d18dfe",
+  "source_verification": {
+    "all_exact_source_hashes_match": true,
+    "source_files": 3
+  },
+  "verifier_sha256": "b97d0f580c1667529696ca398d5e294d2d2ba2a5acaf48032fb3c836c9c7ccca"
+}

@@ -1,0 +1,44 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, internal agent /root/source_norm_40",
+  "input_pull_request": 229,
+  "input_commit": "de25a119e610177b1b97456b57e6f7380c62cc61",
+  "input_tree": "0b7e26b1116fe77b3e873a3eb6a04b51b18c46ef",
+  "inputs": [
+    {
+      "input_path": "n1/research/cliff40_20261126/15/b08_bv_structured_haar_20261129/orientation/pointwise_reality_and_history_pairing.md",
+      "git_blob": "5e6ea340042aff46b7c23872ea95470fbd4713df",
+      "sha256": "fcc6ec46634225d0e0a5af26ed2b717142c2ca3d26f1211042f7340fdcd32bda",
+      "bytes": 14691,
+      "copied_as": "inputs/pointwise_reality_and_history_pairing.md"
+    },
+    {
+      "input_path": "n1/research/cliff40_20261126/15/b08_bv_structured_haar_20261129/staple/exact_independent_link_integration.md",
+      "git_blob": "14c58b9a8c7c76cd9b2d757a53e9be898a26e34f",
+      "sha256": "b1405995dcad5cfcc1c10ad1433c19d6a9883dfb5c8b346ed57126727ca2aaa6",
+      "bytes": 12833,
+      "copied_as": "inputs/exact_independent_link_integration.md"
+    },
+    {
+      "input_path": "n1/research/cliff40_20261126/15/b08_bv_structured_haar_20261129/character/structured_character_tail.md",
+      "git_blob": "ba54a0a49b0010a291bbb33ec7a01e753ad82a30",
+      "sha256": "702a13de560eceaa21e0c7129f547d045eae36c9a024fec80e6e44c1ae2f70ec",
+      "bytes": 18367,
+      "copied_as": "inputs/structured_character_tail.md"
+    },
+    {
+      "input_path": "n1/research/cliff40_20261126/15/b08_bv_structured_haar_20261129/orientation/inputs/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "bytes": 17273,
+      "copied_as": "inputs/current_and_ward.md"
+    },
+    {
+      "input_path": "n1/research/cliff40_20261126/15/b08_bv_structured_haar_20261129/orientation/inputs/original_condition.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "bytes": 15030,
+      "copied_as": "inputs/original_condition.md"
+    }
+  ],
+  "scope": "Complete original source center-character decomposition and source-matched gauge remainder; no evaluated physical current center, determinant margin, or tuned sequence."
+}
