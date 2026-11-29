@@ -1,0 +1,32 @@
+name: B08 complete joint temporal response
+
+on:
+  pull_request:
+    paths:
+      - 'n1/research/cliff40_20261126/15/b08_joint_response_20261129/**'
+      - '.github/workflows/b08-joint-response-20261129.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  exact-controls:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out the published head
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - name: Install the pinned exact arithmetic dependency
+        run: |
+          python3 -m venv "$RUNNER_TEMP/b08-joint-response-venv"
+          "$RUNNER_TEMP/b08-joint-response-venv/bin/python" -m pip install sympy==1.14.0
+      - name: Verify frozen bytes and replay the scoped method checks
+        run: |
+          git rev-parse HEAD
+          git rev-parse 'HEAD^{tree}'
+          "$RUNNER_TEMP/b08-joint-response-venv/bin/python" -I -B n1/research/cliff40_20261126/15/b08_joint_response_20261129/verify_packet.py --replay
+

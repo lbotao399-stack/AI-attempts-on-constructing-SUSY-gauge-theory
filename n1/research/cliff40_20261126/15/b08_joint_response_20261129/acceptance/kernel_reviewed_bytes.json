@@ -1,0 +1,38 @@
+{
+  "exact_auxiliary_groups_replayed": 5,
+  "independent_replay": "acceptance/kernel_independent_replay.json",
+  "input_commit": "3734fd7bf60dbc9dc1726117697a5f45b7d5882e",
+  "input_tree": "5c81c9901a8c01cd089e402efe9a649f49f95eae",
+  "new_completion_credit": "0",
+  "original_physical_integrals_evaluated": 0,
+  "receipt_matches_author_byte_for_byte": true,
+  "replay_adds_scientific_groups": false,
+  "review_type": "distinct internal AI analytic review; not external refereeing or formal verification",
+  "reviewed_files": [
+    {
+      "bytes": 18437,
+      "git_blob": "a6ea22d630071195015f18fcc68832a99f06f1cd",
+      "path": "kernel/complete_joint_temporal_kernel.md",
+      "sha256": "9b2d7b8a2988156bf31f9d90b9aa96eb7492cd4a31fb1ced1082a24654603067"
+    },
+    {
+      "bytes": 20214,
+      "git_blob": "373e7c6ae8df4d7b281478997b503036994c7f27",
+      "path": "kernel/verify_joint_temporal_kernel.py",
+      "sha256": "36522e766b9457d4685bdf4430fc061d69e010e25621f2fe121df96b17ca10c1"
+    },
+    {
+      "bytes": 3404,
+      "git_blob": "0949dd512048ce611bc4ca2be0170999f037bb97",
+      "path": "kernel/joint_temporal_kernel_checks.json",
+      "sha256": "f108f021c527296c347c39075e9f5ef75ec3c382ac6e4e99c727a409f76a55a0"
+    },
+    {
+      "bytes": 3487,
+      "git_blob": "4ba3cdbb30f01eef4b53d9d4f8c9f34b02b25def",
+      "path": "kernel/source_registry.json",
+      "sha256": "5dad1f1c2c9fde37ee23c9cbf97240e6f00782686b6ed7e5813c9ebd5c255fc0"
+    }
+  ],
+  "reviewer": "/root/joint_acceptance_34"
+}

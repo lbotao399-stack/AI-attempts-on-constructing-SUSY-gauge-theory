@@ -1,0 +1,83 @@
+{
+  "input_commit": "3734fd7bf60dbc9dc1726117697a5f45b7d5882e",
+  "input_tree": "5c81c9901a8c01cd089e402efe9a649f49f95eae",
+  "tree_entries": 4311,
+  "tree_blobs": 3727,
+  "sources": [
+    {
+      "local_path": "inputs/temporal_reconstruction.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_blocked_mass_20261129/transfer/complete_temporal_source_reconstruction.md",
+      "git_blob": "c51a4275d6e4d6c0ab545a66a05e781a976a89e5",
+      "bytes": 18288,
+      "sha256": "f134dea2528edf38f6a771ca3d34fb34b10cf1dd92236189faebe9e193ec0f40",
+      "retrieval": "reused byte-exact prior snapshot; independently matched to freshly fetched PR215 tree"
+    },
+    {
+      "local_path": "inputs/full_ward_defect_adjoint.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_blocked_mass_20261129/transfer/inputs/full_ward_defect_adjoint.md",
+      "git_blob": "fe4608211f6a5f446ec334451e326bb1cb7d63e3",
+      "bytes": 17087,
+      "sha256": "0a70368bc93f471edb4008fb0e7c5e5dc9ca6a91ecf35eff6c0e11fc9f5702e2",
+      "retrieval": "reused byte-exact prior snapshot; independently matched to freshly fetched PR215 tree"
+    },
+    {
+      "local_path": "inputs/strict_physical_wronskian.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_blocked_mass_20261129/transfer/inputs/strict_physical_wronskian.md",
+      "git_blob": "34f54280596bfc1cf3ee0f00cae5a18413ee9939",
+      "bytes": 19266,
+      "sha256": "7e1c4def2b2676ab96edc83b67eba417d3a1c075f677bc7faad03688cdf7b87f",
+      "retrieval": "reused byte-exact prior snapshot; independently matched to freshly fetched PR215 tree"
+    },
+    {
+      "local_path": "inputs/B08_refinement_1_5.md",
+      "repository_path": "n1/milestones/B08_refinement_1_5.md",
+      "git_blob": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+      "bytes": 15408,
+      "sha256": "38143a323e75d2f868cf3577ba5c2b6122204baf823ff10b6aee791e19d967b0",
+      "retrieval": "reused byte-exact prior snapshot; independently matched to freshly fetched PR215 tree"
+    },
+    {
+      "local_path": "inputs/original_scalar_residual_certificate.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/original_scalar_residual_certificate.md",
+      "git_blob": "9bd4840d41425387960150445cc9ffd27f09ee9f",
+      "bytes": 12292,
+      "sha256": "4389968b76d450e6d8c67545a6c9fb26f614601d6ab19b623380cfd54b35253c",
+      "retrieval": "reused byte-exact prior snapshot; independently matched to freshly fetched PR215 tree"
+    },
+    {
+      "local_path": "inputs/raw_polynomial_mass_enclosures.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_fixed_coupling_mass_20261129/response/raw_polynomial_mass_enclosures.md",
+      "git_blob": "4e4fb9840a6fc44de8fde75dd6e794068e6aa700",
+      "bytes": 10109,
+      "sha256": "82dbbf12f9a29e5de16bdd50ef3bc88ca70ebeb0714365786109274e4988d1ea",
+      "retrieval": "reused byte-exact prior snapshot; independently matched to freshly fetched PR215 tree"
+    },
+    {
+      "local_path": "inputs/acceptance_input_excerpt.json",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_signed_mass_response_20261129/acceptance/acceptance_input_excerpt.json",
+      "git_blob": "addcb758755a075b11738f1e56133ff85cc75878",
+      "bytes": 26670,
+      "sha256": "af7447020e1dd7ec9521a94c9197c3b8f18ce0ffaa7346a45023574756902f29",
+      "retrieval": "reused byte-exact prior snapshot; independently matched to freshly fetched PR215 tree"
+    },
+    {
+      "local_path": "inputs/actual_source_relative_boundary.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_blocked_mass_20261129/transfer/inputs/actual_source_relative_boundary.md",
+      "git_blob": "581a54c6862332bd73c9f1849ca862529f1813e8",
+      "bytes": 19138,
+      "sha256": "8b9cb8d3731edbb29b539fccea91ffad3ca5b0fdd1dad94ba0d7cd6262b4d551",
+      "retrieval": "reused byte-exact prior snapshot; independently matched to freshly fetched PR215 tree"
+    },
+    {
+      "local_path": "inputs/physical_current_discrete_wronskian.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_blocked_mass_20261129/transfer/inputs/physical_current_discrete_wronskian.md",
+      "git_blob": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+      "bytes": 17900,
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528",
+      "retrieval": "reused byte-exact prior snapshot; independently matched to freshly fetched PR215 tree"
+    }
+  ],
+  "unchanged_ledger_git_blob": "907edb7ca9bf348b5ca547bb87503470527a657d",
+  "unchanged_assessment_git_blob": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+  "scope": "All nine local snapshots independently matched by Git blob and byte length to the fresh complete PR215 input tree. Full ledger not redownloaded or re-audited; its immutable input blob is pinned."
+}

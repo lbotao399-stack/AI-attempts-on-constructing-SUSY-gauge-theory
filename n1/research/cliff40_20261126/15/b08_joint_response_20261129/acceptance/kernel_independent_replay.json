@@ -1,0 +1,104 @@
+{
+  "passed": true,
+  "scientific_group_count": 5,
+  "scientific_groups": [
+    {
+      "kernel_mass": "1/9",
+      "name": "exact_two_source_convolution_partial_fractions_and_zero_value",
+      "passed": true,
+      "zero_value": "1/(6*pi)-1/(18*sqrt(3))"
+    },
+    {
+      "canonical_modes": 6,
+      "coherent_output_positions": 4,
+      "fock_dimension": 64,
+      "name": "all_six_modes_and_complete_linear_cubic_contacts",
+      "passed": true,
+      "source_degrees": [
+        1,
+        3
+      ]
+    },
+    {
+      "cases": [
+        {
+          "N": 36,
+          "joint_quadratic_positive": true,
+          "one_and_two_reconstructions_distinct": true,
+          "signal_positive": true,
+          "t": 12,
+          "thermal_arcs": [
+            4,
+            16
+          ]
+        },
+        {
+          "N": 39,
+          "joint_quadratic_positive": true,
+          "one_and_two_reconstructions_distinct": true,
+          "signal_positive": true,
+          "t": 13,
+          "thermal_arcs": [
+            5,
+            18
+          ]
+        }
+      ],
+      "complete_dimension": 192,
+      "name": "full_joint_source_time_gram_unequal_arcs_and_double_reconstruction",
+      "passed": true
+    },
+    {
+      "centered_bound": true,
+      "complement_bound": true,
+      "first_moment": "107372462687454243405414651308/564086161688892723160070017479",
+      "gamma0_factorization_residual": "-4029894157209257398763520/110050524020923499370800326743403",
+      "name": "signed_center_complement_and_independent_spinor_moments",
+      "passed": true,
+      "second_moment": "7742526212685758151748177804310096/213591789209660918517283672188440829",
+      "signed_reconstructed_mixed_entry": "-47939101523262109118891488671007691831482/167976058751988431188777055004903736839433",
+      "signed_unfiltered_mixed_entry": "-237510444737585091589624037337/158572400796685492365855621122"
+    },
+    {
+      "name": "exact_covariance_saturation_and_noncommuting_zero_variance",
+      "passed": true,
+      "saturation_complete_dimension": 192,
+      "strict_wronskian_with_zero_filter_variance": true,
+      "zero_variance_complete_dimension": 128,
+      "zero_variance_first_moment": "4/21",
+      "zero_variance_second_moment": "16/441"
+    }
+  ],
+  "scope": "Exact auxiliary method checks only; no physical Wilson integral or tuning claim.",
+  "source_provenance": {
+    "input_commit": "3734fd7bf60dbc9dc1726117697a5f45b7d5882e",
+    "input_tree": "5c81c9901a8c01cd089e402efe9a649f49f95eae",
+    "passed": true,
+    "verified": [
+      {
+        "git_blob": "c51a4275d6e4d6c0ab545a66a05e781a976a89e5",
+        "path": "inputs/complete_temporal_source_reconstruction.md"
+      },
+      {
+        "git_blob": "544f2c8aa1a995a28ba4f6ff73e38355e765e1bf",
+        "path": "inputs/complete_longitudinal_mass_gram.md"
+      },
+      {
+        "git_blob": "a07c2584044b5cae288cbcd79a0fce237f5bdcc1",
+        "path": "inputs/physical_connected_first_response.md"
+      },
+      {
+        "git_blob": "fe4608211f6a5f446ec334451e326bb1cb7d63e3",
+        "path": "inputs/full_ward_defect_adjoint.md"
+      },
+      {
+        "git_blob": "4e4fb9840a6fc44de8fde75dd6e794068e6aa700",
+        "path": "inputs/raw_polynomial_mass_enclosures.md"
+      },
+      {
+        "git_blob": "db0d0723ea1ce1f5a73b154def03da2fd6b5f2e5",
+        "path": "inputs/physical_wronskian_verifier.py"
+      }
+    ]
+  }
+}

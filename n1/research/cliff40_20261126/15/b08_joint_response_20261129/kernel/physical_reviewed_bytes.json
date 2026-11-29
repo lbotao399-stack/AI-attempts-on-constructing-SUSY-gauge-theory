@@ -1,0 +1,38 @@
+{
+  "exact_method_groups_replayed": 4,
+  "independent_replay": "kernel/physical_independent_replay.json",
+  "input_commit": "3734fd7bf60dbc9dc1726117697a5f45b7d5882e",
+  "new_completion_credit": 0,
+  "physical_endpoint_signs_certified": 0,
+  "physical_tuned_families_constructed": 0,
+  "receipt_matches_author_byte_for_byte": true,
+  "replay_adds_scientific_groups": false,
+  "review_type": "Distinct internal AI analytic review, not external refereeing or formal verification",
+  "reviewed_files": [
+    {
+      "bytes": 28685,
+      "git_blob": "44c5fdaee47fd2aeded926e425b99edf0f5e295e",
+      "path": "physical/full_signed_current_enclosure.md",
+      "sha256": "62063fb0cc8dc83e6c9ff7a96a8a5ebf40911ac5a472407a4711843aebf5a3a8"
+    },
+    {
+      "bytes": 10426,
+      "git_blob": "4e32b8387531a6295422575e31276c09687532b5",
+      "path": "physical/verify_signed_current_enclosure.py",
+      "sha256": "a4274c05f2bd3dac3e86610aec9e2324cea29d707dda54b1c8dc7813acd8b2e0"
+    },
+    {
+      "bytes": 538,
+      "git_blob": "c6d2f0c48c2448d71cdc3a785cbb8dac14afede1",
+      "path": "physical/verification_result.json",
+      "sha256": "c58c56f31f49b8228552abec40f3f11c66bfaa36574649cf437c3d46350a00e8"
+    },
+    {
+      "bytes": 3171,
+      "git_blob": "249a3afe832ebf1e6430b88ed84d038f2cdb94c3",
+      "path": "physical/source_registry.json",
+      "sha256": "7c150fd3bfe6ff907e5226eb5a437b2bf03f28fd3ac8438f69ebbbca6eb95ec1"
+    }
+  ],
+  "reviewer": "/root/joint_kernel_34"
+}

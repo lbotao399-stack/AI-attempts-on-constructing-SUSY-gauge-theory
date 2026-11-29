@@ -1,0 +1,23 @@
+{
+  "reviewer": "/root/joint_acceptance_34",
+  "review_type": "distinct internal AI acceptance review",
+  "input_commit": "3734fd7bf60dbc9dc1726117697a5f45b7d5882e",
+  "input_tree": "5c81c9901a8c01cd089e402efe9a649f49f95eae",
+  "reviewed_score": "1011/25",
+  "requested_target": "40.45",
+  "new_completion_credit": "0",
+  "accepted_scope": "Exact joint temporal convolution and signed finite-regulator physical covariance enclosures with unevaluated centers and radii",
+  "auxiliary_method_group_count": 9,
+  "independent_replays_add_scientific_groups": false,
+  "source_checks_add_scientific_groups": false,
+  "original_SU2_Wilson_integrals_evaluated": 0,
+  "actual_endpoint_families_proved": 0,
+  "determinant_exclusions_at_candidate_masses_proved": 0,
+  "regular_small_residual_families_proved": 0,
+  "admissible_tuned_families_constructed": 0,
+  "B08.3.3": "open; no complete negative endpoint family",
+  "B08.3.4": "open; no complete positive endpoint family",
+  "B08.3.5": "open; no actual admissible mass or controlled-residual family",
+  "rubric_and_ledger_changed": false,
+  "publication_audit_status": "to be completed separately against the published commit"
+}

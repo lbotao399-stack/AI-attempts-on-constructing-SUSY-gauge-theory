@@ -1,0 +1,61 @@
+{
+  "input_commit": "3734fd7bf60dbc9dc1726117697a5f45b7d5882e",
+  "input_tree": "5c81c9901a8c01cd089e402efe9a649f49f95eae",
+  "source_scope": "Immutable inherited suppliers, copied byte-for-byte for the independent physical specialization. No PR 216 input.",
+  "sources": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_blocked_mass_20261129/transfer/complete_temporal_source_reconstruction.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c51a4275d6e4d6c0ab545a66a05e781a976a89e5",
+      "size": 18288,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/c51a4275d6e4d6c0ab545a66a05e781a976a89e5",
+      "local_path": "inputs/complete_temporal_source_reconstruction.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_blocked_mass_20261129/transfer/inputs/full_ward_defect_adjoint.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fe4608211f6a5f446ec334451e326bb1cb7d63e3",
+      "size": 17087,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/fe4608211f6a5f446ec334451e326bb1cb7d63e3",
+      "local_path": "inputs/full_ward_defect_adjoint.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_defect/gram/physical_defect_gram.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b514eea78ffacb05182cb03a4b7942662cfb247e",
+      "size": 12966,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/b514eea78ffacb05182cb03a4b7942662cfb247e",
+      "local_path": "inputs/physical_defect_gram.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/longitudinal/complete_longitudinal_mass_gram.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "544f2c8aa1a995a28ba4f6ff73e38355e765e1bf",
+      "size": 15477,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/544f2c8aa1a995a28ba4f6ff73e38355e765e1bf",
+      "local_path": "inputs/complete_longitudinal_mass_gram.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "size": 21857,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/49fd560fd968239f5afb3151bdc0604fcf739097",
+      "local_path": "inputs/original_electric_magnetic_derivative_gram.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_signed_mass_response_20261129/mass_response/complete_integrated_mass_response.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8332761b54d4d15f704bfa08fb904b2a934a8242",
+      "size": 12041,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/8332761b54d4d15f704bfa08fb904b2a934a8242",
+      "local_path": "inputs/complete_integrated_mass_response.md"
+    }
+  ]
+}

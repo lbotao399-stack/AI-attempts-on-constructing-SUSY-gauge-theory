@@ -1,0 +1,35 @@
+{
+  "actual_publication_audit": "separate audit required after publication",
+  "input_commit": "3734fd7bf60dbc9dc1726117697a5f45b7d5882e",
+  "input_tree": "5c81c9901a8c01cd089e402efe9a649f49f95eae",
+  "new_completion_credit": "0",
+  "review_type": "distinct internal AI acceptance and packet-scope review",
+  "reviewed_files": [
+    {
+      "bytes": 8418,
+      "git_blob": "9ebd1f2466409d330c52745418c287f1dc2b5ca2",
+      "path": "README.md",
+      "sha256": "9635c05a199ed70962f153edb1dd9520ddaebdbf3c416c3655be9263cfe19a2f"
+    },
+    {
+      "bytes": 2207,
+      "git_blob": "a499a3c9fa8230798e97b51fd4c48ad3a224a823",
+      "path": "WORK_PACKET.md",
+      "sha256": "a6fcefa754a9479228ca70fd4a13e31615ea6f12163b088edb92742d09e0d588"
+    },
+    {
+      "bytes": 3724,
+      "git_blob": "b8530ec829148e91150580f39519cff3dfdf7374",
+      "path": "input_provenance.json",
+      "sha256": "111ed7051cebf5661367ac65a47447b2e128e85f54e30b0840dfe35b016053c4"
+    },
+    {
+      "bytes": 4803,
+      "git_blob": "5aeaa440a837f94fa770aac3b3cbb962c887b9c9",
+      "path": "verify_packet.py",
+      "sha256": "19c43b9947bd59065359a564b8e670a0020e5f5e49c088603acc7ed6304aff6c"
+    }
+  ],
+  "reviewed_score": "1011/25",
+  "reviewer": "/root/joint_acceptance_34"
+}

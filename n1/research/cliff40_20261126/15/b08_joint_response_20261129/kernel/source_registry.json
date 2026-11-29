@@ -1,0 +1,66 @@
+{
+  "input_commit": "3734fd7bf60dbc9dc1726117697a5f45b7d5882e",
+  "input_tree": "5c81c9901a8c01cd089e402efe9a649f49f95eae",
+  "source_scope": "Immutable inherited suppliers for the complete joint temporal kernel. No PR 216 input; no ledger or criterion changed.",
+  "sources": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_blocked_mass_20261129/transfer/complete_temporal_source_reconstruction.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c51a4275d6e4d6c0ab545a66a05e781a976a89e5",
+      "size": 18288,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/c51a4275d6e4d6c0ab545a66a05e781a976a89e5",
+      "local_path": "inputs/complete_temporal_source_reconstruction.md",
+      "sha256": "f134dea2528edf38f6a771ca3d34fb34b10cf1dd92236189faebe9e193ec0f40"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/longitudinal/complete_longitudinal_mass_gram.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "544f2c8aa1a995a28ba4f6ff73e38355e765e1bf",
+      "size": 15477,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/544f2c8aa1a995a28ba4f6ff73e38355e765e1bf",
+      "local_path": "inputs/complete_longitudinal_mass_gram.md",
+      "sha256": "24dd8a01d1b7a85d71b0bc6a12c121afb723056c86ce5aa0eb6b614f565382ac"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_local/response/physical_connected_first_response.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a07c2584044b5cae288cbcd79a0fce237f5bdcc1",
+      "size": 21447,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/a07c2584044b5cae288cbcd79a0fce237f5bdcc1",
+      "local_path": "inputs/physical_connected_first_response.md",
+      "sha256": "e8b13042f7e36a627ea78816793bd983df5d5536b6e90738ef42526378cd4d57"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_defect/strictness/full_ward_defect_adjoint.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fe4608211f6a5f446ec334451e326bb1cb7d63e3",
+      "size": 17087,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/fe4608211f6a5f446ec334451e326bb1cb7d63e3",
+      "local_path": "inputs/full_ward_defect_adjoint.md",
+      "sha256": "0a70368bc93f471edb4008fb0e7c5e5dc9ca6a91ecf35eff6c0e11fc9f5702e2"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_fixed_coupling_mass_20261129/response/raw_polynomial_mass_enclosures.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4e4fb9840a6fc44de8fde75dd6e794068e6aa700",
+      "size": 10109,
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/blobs/4e4fb9840a6fc44de8fde75dd6e794068e6aa700",
+      "local_path": "inputs/raw_polynomial_mass_enclosures.md",
+      "sha256": "82dbbf12f9a29e5de16bdd50ef3bc88ca70ebeb0714365786109274e4988d1ea"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_signal/determinant/verify_physical_current_discrete_wronskian.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "db0d0723ea1ce1f5a73b154def03da2fd6b5f2e5",
+      "size": 16344,
+      "local_path": "inputs/physical_wronskian_verifier.py",
+      "sha256": "74279a527950c91d04bc41972df0c1728816d27c962de54db2c4a1da5b9fd9e0"
+    }
+  ]
+}

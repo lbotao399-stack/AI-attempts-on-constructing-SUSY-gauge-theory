@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "exact_method_groups": [
+    "original four ordered placements and unequal thermal arcs",
+    "full electric/magnetic signed covariance cancellation",
+    "complete determinant probe and centered Gram identity",
+    "independent-history tensor center, variance and factors of two"
+  ],
+  "exact_method_group_count": 4,
+  "immutable_source_blob_checks": 6,
+  "physical_integrals_evaluated": 0,
+  "physical_endpoint_signs_certified": 0,
+  "physical_tuned_families_constructed": 0,
+  "completion_credit_claimed": 0
+}

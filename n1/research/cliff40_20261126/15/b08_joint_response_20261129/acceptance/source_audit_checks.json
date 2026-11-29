@@ -1,0 +1,8 @@
+{
+  "full_ledger_redownloaded": false,
+  "input_commit": "3734fd7bf60dbc9dc1726117697a5f45b7d5882e",
+  "input_tree": "5c81c9901a8c01cd089e402efe9a649f49f95eae",
+  "source_checks_are_scientific_groups": false,
+  "status": "passed",
+  "verified_exact_source_copies": 9
+}

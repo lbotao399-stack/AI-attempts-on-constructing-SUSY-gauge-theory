@@ -4947,3 +4947,60 @@ recorded in the linked PR review.
 
 Signed: ChatGPT, GPT-6 Astra Pro, `/root`, for the attributed independent
 mass-tuning packet and its separate internal AI reviews.
+
+## 2026-11-29 — Issue 149: complete joint temporal response, independent mass-tuning line
+
+Human operator: Li Botao (`lbotao399-stack`). Research authors: ChatGPT,
+GPT-6 Astra Pro, `/root`, `/root/joint_kernel_34` and
+`/root/joint_physical_34`. Distinct internal AI acceptance reviewer:
+`/root/joint_acceptance_34`. Task `cliff40-15`, original theta-zero
+Wilson–Majorana B08.3.
+
+Input PR #215, commit `3734fd7bf60dbc9dc1726117697a5f45b7d5882e`,
+tree `5c81c9901a8c01cd089e402efe9a649f49f95eae`.
+New independent branch `work/149-joint-response-20261129`, explicitly
+stacked on `work/149-blocked-mass-20261129`.
+[Complete packet](n1/research/cliff40_20261126/15/b08_joint_response_20261129/README.md).
+
+The complete two-source reconstruction has the exact positive convolution
+density
+`[s cosh(pi s/6)/12 - sinh(pi s/6)/(6 sqrt(3))]/sinh(pi s/2)`,
+continuous value `1/(6 pi)-1/(18 sqrt(3))` at zero, total mass
+`1/9`, and Fourier multiplier `1/(3+4 sinh(E)^2)^2`.
+Its joint source/time Gram gives a signed-center covariance enclosure
+for heterogeneous pairings with the complete original current
+normalization. The ordinary and gamma0 mixed moments remain distinct.
+
+The physical specialization gives the determinant enclosure with its
+unfiltered complete probe and the Ward-numerator enclosure with two
+independent histories. The latter uses the product multiplier at two
+independent transfer ratios, not the one-history squared multiplier.
+Every factor of two and c2 normalization is expanded.
+The exact identity S0=gamma0 chi-2T0 cancels the electric/electric tensor;
+the surviving electric/total-current covariance determinant equals the
+electric/magnetic one. Its signed interference remains uncontrolled.
+
+The original cut t=N/3, all 3-divisible N>=36, mass interval
+|m|<=1/2592, and beta_N=4 log N are unchanged. The full oriented
+Pfaffian, all source terms and contacts, cubic contributions, connected
+mass/gauge responses and normalization subtractions remain. With two
+cubic sources the mass response retains its eight-gluino term.
+PR #211 supplies regularity of its declared original raw readouts only;
+no new modular-moment derivative estimate is inferred from it.
+
+Exact scalar, auxiliary full-source and symbolic covariance checks are
+declared by the frozen packet manifest and kept separate from source
+provenance and repository consistency checks. Internal AI analytic
+reviews are attributed and byte-bound in the packet. They are not
+external human review or formal verification.
+
+No actual signed physical center, determinant exclusion, fixed-trajectory
+Ward bracket, admissible small residual or tuned family is supplied.
+No N=36 physical integral was evaluated. The first missing estimate is
+a simultaneous signed center/radius comparison for the actual determinant
+and numerator, sufficiently strong for N mathfrak-m_N -> 0.
+The reviewed score remains 1011/25=40.44, with zero new completion credit;
+40.45 is not reached. Every existing acceptance clause and ledger entry
+is unchanged. PR #216 is neither imported nor modified; all inherited
+non-discussion blobs and modes remain intact. The published pull request
+records the separate remote-tree and continuous-integration audit.

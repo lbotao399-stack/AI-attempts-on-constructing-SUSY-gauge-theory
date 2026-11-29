@@ -1,0 +1,188 @@
+{
+  "input_commit": "3734fd7bf60dbc9dc1726117697a5f45b7d5882e",
+  "input_tree": "5c81c9901a8c01cd089e402efe9a649f49f95eae",
+  "fresh_tree_truncated": false,
+  "fresh_tree_entries": 4311,
+  "fresh_tree_blobs": 3727,
+  "scope": "Independent live input-tree and local byte comparison; provenance only, zero scientific groups.",
+  "kernel_source_copies": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_blocked_mass_20261129/transfer/complete_temporal_source_reconstruction.md",
+      "expected_blob": "c51a4275d6e4d6c0ab545a66a05e781a976a89e5",
+      "actual_blob": "c51a4275d6e4d6c0ab545a66a05e781a976a89e5",
+      "size": 18288,
+      "sha256": "f134dea2528edf38f6a771ca3d34fb34b10cf1dd92236189faebe9e193ec0f40"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/longitudinal/complete_longitudinal_mass_gram.md",
+      "expected_blob": "544f2c8aa1a995a28ba4f6ff73e38355e765e1bf",
+      "actual_blob": "544f2c8aa1a995a28ba4f6ff73e38355e765e1bf",
+      "size": 15477,
+      "sha256": "24dd8a01d1b7a85d71b0bc6a12c121afb723056c86ce5aa0eb6b614f565382ac"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_local/response/physical_connected_first_response.md",
+      "expected_blob": "a07c2584044b5cae288cbcd79a0fce237f5bdcc1",
+      "actual_blob": "a07c2584044b5cae288cbcd79a0fce237f5bdcc1",
+      "size": 21447,
+      "sha256": "e8b13042f7e36a627ea78816793bd983df5d5536b6e90738ef42526378cd4d57"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_defect/strictness/full_ward_defect_adjoint.md",
+      "expected_blob": "fe4608211f6a5f446ec334451e326bb1cb7d63e3",
+      "actual_blob": "fe4608211f6a5f446ec334451e326bb1cb7d63e3",
+      "size": 17087,
+      "sha256": "0a70368bc93f471edb4008fb0e7c5e5dc9ca6a91ecf35eff6c0e11fc9f5702e2"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_fixed_coupling_mass_20261129/response/raw_polynomial_mass_enclosures.md",
+      "expected_blob": "4e4fb9840a6fc44de8fde75dd6e794068e6aa700",
+      "actual_blob": "4e4fb9840a6fc44de8fde75dd6e794068e6aa700",
+      "size": 10109,
+      "sha256": "82dbbf12f9a29e5de16bdd50ef3bc88ca70ebeb0714365786109274e4988d1ea"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_signal/determinant/verify_physical_current_discrete_wronskian.py",
+      "expected_blob": "db0d0723ea1ce1f5a73b154def03da2fd6b5f2e5",
+      "actual_blob": "db0d0723ea1ce1f5a73b154def03da2fd6b5f2e5",
+      "size": 16344,
+      "sha256": "74279a527950c91d04bc41972df0c1728816d27c962de54db2c4a1da5b9fd9e0"
+    }
+  ],
+  "physical_source_copies": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_blocked_mass_20261129/transfer/complete_temporal_source_reconstruction.md",
+      "expected_blob": "c51a4275d6e4d6c0ab545a66a05e781a976a89e5",
+      "actual_blob": "c51a4275d6e4d6c0ab545a66a05e781a976a89e5",
+      "size": 18288,
+      "sha256": "f134dea2528edf38f6a771ca3d34fb34b10cf1dd92236189faebe9e193ec0f40"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_blocked_mass_20261129/transfer/inputs/full_ward_defect_adjoint.md",
+      "expected_blob": "fe4608211f6a5f446ec334451e326bb1cb7d63e3",
+      "actual_blob": "fe4608211f6a5f446ec334451e326bb1cb7d63e3",
+      "size": 17087,
+      "sha256": "0a70368bc93f471edb4008fb0e7c5e5dc9ca6a91ecf35eff6c0e11fc9f5702e2"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_defect/gram/physical_defect_gram.md",
+      "expected_blob": "b514eea78ffacb05182cb03a4b7942662cfb247e",
+      "actual_blob": "b514eea78ffacb05182cb03a4b7942662cfb247e",
+      "size": 12966,
+      "sha256": "e3f5ea95c864230a93e5336ddec797093fe4ee014ba8bddcee935d6c0b14e61f"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/longitudinal/complete_longitudinal_mass_gram.md",
+      "expected_blob": "544f2c8aa1a995a28ba4f6ff73e38355e765e1bf",
+      "actual_blob": "544f2c8aa1a995a28ba4f6ff73e38355e765e1bf",
+      "size": 15477,
+      "sha256": "24dd8a01d1b7a85d71b0bc6a12c121afb723056c86ce5aa0eb6b614f565382ac"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md",
+      "expected_blob": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "actual_blob": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "size": 21857,
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_signed_mass_response_20261129/mass_response/complete_integrated_mass_response.md",
+      "expected_blob": "8332761b54d4d15f704bfa08fb904b2a934a8242",
+      "actual_blob": "8332761b54d4d15f704bfa08fb904b2a934a8242",
+      "size": 12041,
+      "sha256": "4169497dcc5505eb419bbf17be8fee37565f5ce734b32d96a77642eaec9c1fcf"
+    }
+  ],
+  "protected_input_files": [
+    {
+      "path": "AGENTS.md",
+      "git_blob": "f3cfa403b37fea17207dea9300386b74529fda82",
+      "mode": "100644",
+      "bytes": 4245
+    },
+    {
+      "path": "n1/AGENTS.md",
+      "git_blob": "5efce59c0aca3b59c59d8708c23d299310c2145a",
+      "mode": "100644",
+      "bytes": 2605
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "git_blob": "1ac03dba3949ec0684266d8d3cd2726bcfd8eae8",
+      "mode": "100644",
+      "bytes": 8054
+    },
+    {
+      "path": "COORDINATION.md",
+      "git_blob": "454b52039f716241fbb9bda9ecaf014df7bf6800",
+      "mode": "100644",
+      "bytes": 26940
+    },
+    {
+      "path": "AGENT_BRIEFING.md",
+      "git_blob": "b0d62613960e8f1c07233471a807c6fc26029612",
+      "mode": "100644",
+      "bytes": 54562
+    },
+    {
+      "path": "n1/milestones/ledger.json",
+      "git_blob": "907edb7ca9bf348b5ca547bb87503470527a657d",
+      "mode": "100644",
+      "bytes": 1780354
+    },
+    {
+      "path": "n1/milestones/assessment.json",
+      "git_blob": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "mode": "100644",
+      "bytes": 19935
+    },
+    {
+      "path": "n1/milestones/B08_refinement_1_5.md",
+      "git_blob": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+      "mode": "100644",
+      "bytes": 15408
+    },
+    {
+      "path": "n1/milestones/obstructions.md",
+      "git_blob": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "mode": "100644",
+      "bytes": 43674
+    },
+    {
+      "path": "coordination/assessment.json",
+      "git_blob": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "mode": "100644",
+      "bytes": 19935
+    },
+    {
+      "path": "coordination/project.json",
+      "git_blob": "476e86d5da5436aa1894ac65a42982fbcca0357d",
+      "mode": "100644",
+      "bytes": 46684
+    },
+    {
+      "path": "coordination/tasks.json",
+      "git_blob": "0e6ee676d6251e8d88ed59bc87d25c401012cfb4",
+      "mode": "100644",
+      "bytes": 51971
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_fixed_coupling_mass_20261129/response/raw_polynomial_mass_enclosures.md",
+      "git_blob": "4e4fb9840a6fc44de8fde75dd6e794068e6aa700",
+      "mode": "100644",
+      "bytes": 10109
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_blocked_mass_20261129/transfer/complete_temporal_source_reconstruction.md",
+      "git_blob": "c51a4275d6e4d6c0ab545a66a05e781a976a89e5",
+      "mode": "100644",
+      "bytes": 18288
+    },
+    {
+      "path": "AGENT-DISCUSSION.md",
+      "git_blob": "4e6f4f1d0a6550639fe129081f805ea58fa17e7f",
+      "mode": "100644",
+      "bytes": 404602
+    }
+  ]
+}

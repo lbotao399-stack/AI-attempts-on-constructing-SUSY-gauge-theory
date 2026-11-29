@@ -1,0 +1,19 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/joint_physical_34",
+  "review_type": "Independent internal AI analytic review and exact replay",
+  "disposition": "PASS for analytic identities and method checks; no physical tuning or score increment",
+  "input_commit": "3734fd7bf60dbc9dc1726117697a5f45b7d5882e",
+  "input_tree": "5c81c9901a8c01cd089e402efe9a649f49f95eae",
+  "source_entries_matched_to_input_tree": 6,
+  "exact_method_groups_passed": 5,
+  "independent_stdout_identical_to_frozen_receipt": true,
+  "reviewed_sha256": {
+    "kernel/complete_joint_temporal_kernel.md": "9b2d7b8a2988156bf31f9d90b9aa96eb7492cd4a31fb1ced1082a24654603067",
+    "kernel/verify_joint_temporal_kernel.py": "36522e766b9457d4685bdf4430fc061d69e010e25621f2fe121df96b17ca10c1",
+    "kernel/joint_temporal_kernel_checks.json": "f108f021c527296c347c39075e9f5ef75ec3c382ac6e4e99c727a409f76a55a0",
+    "kernel/source_registry.json": "5dad1f1c2c9fde37ee23c9cbf97240e6f00782686b6ed7e5813c9ebd5c255fc0"
+  },
+  "physical_endpoint_signs_certified": 0,
+  "physical_tuned_families_constructed": 0,
+  "completion_credit_claimed": 0
+}
