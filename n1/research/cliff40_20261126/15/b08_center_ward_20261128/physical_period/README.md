@@ -24,6 +24,18 @@ For two specified fields, divide each history's signed source polynomial by its 
 
 In particular, on physical-size sampled fields the negative bare mass can have positive sea orientation while the ordered Ward kernel takes either sign. The cross terms have opposite numerator signs at both periods. They must both enter a symmetric two-history average. The table does not determine which sign dominates after spatial and temporal integration.
 
+### Every positive weighting of the two stored fields
+
+Let $r$ be the hot-to-cold weight ratio *after* including the sea weight. For $P$ or $\widehat\delta$ from the table, its average under two independent draws is
+
+$$
+\frac{P_{\rm cc}+r(P_{\rm ch}+P_{\rm hc})+r^2P_{\rm hh}}{(1+r)^2},
+$$
+
+with the corresponding denominator entries used for $\widehat\delta$. The two letters label the ordered draws. At $N=39$ the three numerator coefficients exceed $8/10^{15}$, $16/10^{15}$ and $8/10^{15}$ at each mass. Thus the normalized numerator exceeds $8/10^{15}$ for every $r\ge0$, including the relative positive sea weighting on this two-field support.
+
+At $N=36$ the numerator polynomial has positive constant and negative quadratic coefficient. Its two real roots have opposite signs since its discriminant is positive and its root product is negative. At each mass exact interval substitution gives a positive value at $r=4/3$ and a negative value at $r=3/2$. The unique positive root lies strictly between them. Subtract $(7/10^{14})(1+r)^2$ from the denominator polynomial. Its quadratic coefficient is negative and its value is positive at both endpoints, so concavity proves $\widehat\delta>7/10^{14}$ throughout this closed interval after normalization. This zero varies the mixing weight at a fixed mass. The integrated physical mass condition remains open. [Exact coefficient replay](replay_periods.py)
+
 ## Complete sea correction on one link
 
 Twelve inverse columns give the rank-eight update on a temporal link disjoint from the source and sink clovers. Its normalized signed Pfaffian and cofactor are polynomials, including at singular replacement links. Exact angular cubature in real arithmetic integrates this conditional sea dependence. On the four stored fields its binary64 estimate of the conditional vacuum ratio lies between $997/1000$ and $1$ at both masses. The exterior field still retains its own Pfaffian. The outward-rounded certificates concern the original fixed-field readouts. [Cubature and normalization](conditional_review.md) · [Quadrature driver](conditional.py)
@@ -44,3 +56,5 @@ The [temporal marginal theorem](temporal_marginal.md) separately gives positivit
 The [positive finite-range sea and normalized source comparison](local_sea.md) carries the full $2k$-row error through the recovered October gauge push. [Kernel-checked push](OctoberSeaError.lean) · [Independent review](../reviews/local_sea.md)
 
 The [global log-Pfaffian measurements](full_sea.md) use 64 probes per physical field at each endpoint. The cold-minus-hot empirical log-weight differences exceed 10000 at both masses and periods.
+
+The [exact local Gibbs and Metropolis calculations](dynamical_sea.md) give volume-linear expected arithmetic work per sweep at fixed positive mass. The all-direction result at negative running mass uses the stationary absolute sea and the spatial box probability bound. [Independent conditional sampler](../reviews/bond_sampling.md) · [Independent complexity review](../reviews/local_metropolis.md)
