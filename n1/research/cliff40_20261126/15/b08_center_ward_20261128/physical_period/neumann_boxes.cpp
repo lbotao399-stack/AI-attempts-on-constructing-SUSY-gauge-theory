@@ -25,7 +25,8 @@ struct Box {
         std::fill(entries.begin(),entries.end(),Interval{});
         for(int z=0;z<length;++z) for(int y=0;y<length;++y) for(int x=0;x<length;++x) {
             int local=x+length*(y+length*z);
-            int site=root+grid.side*(x+grid.side*(y+grid.side*z));
+            int n=grid.side,space=root/n;
+            int site=root%n+n*((space%n+x)%n+n*((space/n%n+y)%n+n*((space/(n*n)+z)%n)));
             int coord[]={x,y,z};
             for(int axis=0,stride=1;axis<3;++axis,stride*=length) {
                 if(coord[axis]+1>=length) continue;
@@ -86,18 +87,26 @@ struct Box {
 }
 
 int main(int argc,char** argv) {
-    if(argc!=6 && argc!=7) return 2;
+    if(argc<6 || argc>8) return 2;
     int n=std::stoi(argv[1]),seed=std::stoi(argv[2]),hot=std::stoi(argv[3]);
     int sweeps=std::stoi(argv[4]),length=std::stoi(argv[5]);
-    if(n<6 || n>72 || length<2 || length>6 || n%length || sweeps<0 || (hot!=0 && hot!=1)) return 2;
+    bool sliding=false,fixture=false;
+    for(int i=6;i<argc;++i) {
+        std::string option=argv[i];
+        if(option=="sliding") sliding=true;
+        else if(option=="hurwitz") fixture=true;
+        else return 2;
+    }
+    if(n<6 || n>72 || length<2 || length>6 || (!sliding && n%length) ||
+       sweeps<0 || (hot!=0 && hot!=1)) return 2;
     Lattice grid(n,seed,hot);
     for(int s=0;s<sweeps;++s) grid.sweep(4*std::log(double(n)));
-    if(argc==7) {
+    if(fixture) {
         const Quaternion fixed[3]={{0.5,-0.5,0.5,0.5},{0.5,0.5,-0.5,0.5},{0.5,0.5,0.5,-0.5}};
-        if(std::string(argv[6])!="hurwitz")return 2;
         for(auto& row:grid.link) for(int i=0;i<3;++i) row[i+1]=fixed[i];
     }
-    int blocks=n/length;
+    int step=sliding ? 1 : length;
+    int blocks=n/step;
     int count=n*blocks*blocks*blocks;
     std::vector<double> floors(count);
     std::vector<int> chosen(count);
@@ -108,7 +117,7 @@ int main(int argc,char** argv) {
         #pragma omp for schedule(static)
         for(int index=0;index<count;++index) {
             int t=index%n,b=index/n;
-            int x=(b%blocks)*length,y=(b/blocks%blocks)*length,z=(b/(blocks*blocks))*length;
+            int x=(b%blocks)*step,y=(b/blocks%blocks)*step,z=(b/(blocks*blocks))*step;
             box.load(grid,t+n*(x+n*(y+n*z)));
             // The dyadic trial values are in units of 1/1024.
             int options[]={0,2,4,6,8,12,16,24,32,48,64,96,128,192,256};
@@ -123,11 +132,26 @@ int main(int argc,char** argv) {
             if(shift && box.propose(shift)) floors[index]=std::max(0.0,box.certified(shift));
         }
     }
-    std::cout<<"boxes "<<n<<" "<<seed<<" "<<hot<<" "<<sweeps<<" "<<length<<" "<<count<<"\n";
+    if(sliding) {
+        std::vector<double> cover(count);
+        #pragma omp parallel for schedule(static)
+        for(int i=0;i<count;++i) {
+            int t=i%n,p=i/n;
+            int x=p%n,y=p/n%n,z=p/(n*n);
+            double sum=0;
+            for(int dx=0;dx<length;++dx) for(int dy=0;dy<length;++dy) for(int dz=0;dz<length;++dz) {
+                int start=(x-dx+n)%n+n*((y-dy+n)%n+n*((z-dz+n)%n));
+                sum=down(sum+floors[t+n*start]);
+            }
+            cover[i]=std::max(0.0,down(sum/(length*length*(length-1))));
+        }
+        floors.swap(cover);
+    }
+    std::cout<<(sliding ? "cover " : "boxes ")<<n<<" "<<seed<<" "<<hot<<" "<<sweeps<<" "<<length<<" "<<count<<"\n";
     // One certified minimum and its original cube index per physical time.
     for(int t=0;t<n;++t) {
         int worst=t;
         for(int i=t+n;i<count;i+=n) if(floors[i]<floors[worst]) worst=i;
-        std::cout<<"slice_floor "<<t<<" "<<worst<<" "<<chosen[worst]<<" "<<std::hexfloat<<floors[worst]<<std::defaultfloat<<"\n";
+        std::cout<<"slice_floor "<<t<<" "<<worst<<" "<<(sliding ? -1 : chosen[worst])<<" "<<std::hexfloat<<floors[worst]<<std::defaultfloat<<"\n";
     }
 }

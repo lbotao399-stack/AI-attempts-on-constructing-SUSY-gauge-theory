@@ -1,0 +1,19 @@
+{
+  "lean": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "october_submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "source_sha256": "40d787cd19c1ca1475646b7367565f94c73490ce33e3cd221d4eef287e05ad1a",
+  "builds": {
+    "clean": {
+      "exit": 0,
+      "object_sha256": "4672867abbe647dd483fefbcb9f776b03b3ae1417b1919804db6729eed1767ce",
+      "axiom_report": "'OctoberRecovery.schur_square_floor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OctoberRecovery.outgoing_schur_floor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OctoberRecovery.second_lift_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "release": {
+      "exit": 0,
+      "object_sha256": "4672867abbe647dd483fefbcb9f776b03b3ae1417b1919804db6729eed1767ce",
+      "axiom_report": "'OctoberRecovery.schur_square_floor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OctoberRecovery.outgoing_schur_floor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OctoberRecovery.second_lift_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    }
+  },
+  "push_source_sha256": "df7e045d7ba8d9e8968025fb37b04af9634ed85bca8efbefc1f1032c29b16018",
+  "compile_command": "lean -j1 --root=<packet> -o <output>/OctoberSchurFloor.olean OctoberSchurFloor.lean"
+}
