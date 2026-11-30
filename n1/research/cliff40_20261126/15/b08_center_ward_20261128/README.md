@@ -19,6 +19,8 @@ Restoring the terminal fermions requires the history's vacuum factor as well as 
 
 The recovered Wilson self-energy coefficient lies strictly between $6514278/10^7$ and $6514296/10^7$ by exact integer cubature. Its cancelling bare mass at one loop is below the running test mass $-3g_N^2/25$. On the actual signed thermal measure, the local double-amputated mass can be reduced to $o(g_N^2)$ along a compatible sequence approaching the pole coefficient. The separate two-history Ward mass at time $N/3$ still needs its own estimate. The physical vacuum and source restoration now applies at every fixed strict subpole margin and $L\ge6\lambda$ on the stated even mesobox tilings. [Coefficient and cluster replay](physical_period/one_loop_mass.md) · [Signed local mass derivation](reviews/one_loop_thermal_scalar.md) · [Contact transfer](physical_period/terminal_restoration.md#restoration-up-to-every-fixed-strict-margin-below-the-one-loop-coefficient)
 
+On the complete hot period-45 time orbit the physical numerator is strictly positive at both running test masses, and both denominators are negative. Adding probability between $109/1000$ and $110/1000$ to sampling origin zero gives the unique negative-endpoint numerator crossing as that probability changes. [All 162 origin pairs and averaging proof](physical_period/running_time_orbits.md)
+
 On the hot period-45 origin-zero tube of chord radius $2^{-70}$, the unique Ward zero lies in $(89975,89987)/10^7$, above the original cap. [Exact four-field replay](physical_period/wide_mass_root.md)
 
 ## Integration over eight incident links
