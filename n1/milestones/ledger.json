@@ -361,6 +361,12 @@
       "commit": "38750b16933fdfb1198d8f589f0586d5e6f6af02",
       "state_at_assessment": "open",
       "branch": "codex/n1-stage41-domain-20261125"
+    },
+    {
+      "pull_request": 208,
+      "commit": "5872d4d192aa6e96e36c72614173ee743c090489",
+      "state_at_assessment": "open",
+      "branch": "work/143-source-stable-chart"
     }
   ],
   "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with a complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
@@ -6972,6 +6978,56 @@
       "pull_request": 109,
       "kind": "verification_record",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/38750b16933fdfb1198d8f589f0586d5e6f6af02/n1/research/stage41_domain_20261125/verification_manifest.json"
+    },
+    {
+      "id": "e23c471d0110e3ad3ad9d98dde454a539fd61bb4:n1/research/cliff40_20261126/09/literal_rep_translation_obstruction.md",
+      "path": "n1/research/cliff40_20261126/09/literal_rep_translation_obstruction.md",
+      "commit": "e23c471d0110e3ad3ad9d98dde454a539fd61bb4",
+      "blob_sha": "289ab198cc644d429a57f596828dc6dc58a27a85",
+      "availability": "open_pull_request",
+      "pull_request": 208,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e23c471d0110e3ad3ad9d98dde454a539fd61bb4/n1/research/cliff40_20261126/09/literal_rep_translation_obstruction.md"
+    },
+    {
+      "id": "e23c471d0110e3ad3ad9d98dde454a539fd61bb4:n1/research/cliff40_20261126/09/verify_translation_obstruction.py",
+      "path": "n1/research/cliff40_20261126/09/verify_translation_obstruction.py",
+      "commit": "e23c471d0110e3ad3ad9d98dde454a539fd61bb4",
+      "blob_sha": "ba0e8771c95490409fbcebc20b54f7d707c2526d",
+      "availability": "open_pull_request",
+      "pull_request": 208,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e23c471d0110e3ad3ad9d98dde454a539fd61bb4/n1/research/cliff40_20261126/09/verify_translation_obstruction.py"
+    },
+    {
+      "id": "5872d4d192aa6e96e36c72614173ee743c090489:n1/research/cliff40_20261126/09/quartic_fisher_obstruction.md",
+      "path": "n1/research/cliff40_20261126/09/quartic_fisher_obstruction.md",
+      "commit": "5872d4d192aa6e96e36c72614173ee743c090489",
+      "blob_sha": "593a690e9f7372972a52e06336d53cf6032c969c",
+      "availability": "open_pull_request",
+      "pull_request": 208,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5872d4d192aa6e96e36c72614173ee743c090489/n1/research/cliff40_20261126/09/quartic_fisher_obstruction.md"
+    },
+    {
+      "id": "5872d4d192aa6e96e36c72614173ee743c090489:n1/research/cliff40_20261126/09/verify_quartic_orbit_lower.py",
+      "path": "n1/research/cliff40_20261126/09/verify_quartic_orbit_lower.py",
+      "commit": "5872d4d192aa6e96e36c72614173ee743c090489",
+      "blob_sha": "e1a6d81be70a5da423ac5094da86ea068b8f73b2",
+      "availability": "open_pull_request",
+      "pull_request": 208,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5872d4d192aa6e96e36c72614173ee743c090489/n1/research/cliff40_20261126/09/verify_quartic_orbit_lower.py"
+    },
+    {
+      "id": "5872d4d192aa6e96e36c72614173ee743c090489:n1/research/cliff40_20261126/09/verify_quartic_fisher_contraction.py",
+      "path": "n1/research/cliff40_20261126/09/verify_quartic_fisher_contraction.py",
+      "commit": "5872d4d192aa6e96e36c72614173ee743c090489",
+      "blob_sha": "f6ee3cbe265c9ad802727ff2987c27a40557078b",
+      "availability": "open_pull_request",
+      "pull_request": 208,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5872d4d192aa6e96e36c72614173ee743c090489/n1/research/cliff40_20261126/09/verify_quartic_fisher_contraction.py"
     }
   ],
   "milestones": [
@@ -17522,7 +17578,7 @@
     {
       "id": "G19",
       "claim": "Distinguish disconnected fourth density products, the connected action vertex, and its actual conditional gauge law.",
-      "reason": "Even a deterministic Gaussian density has disconnected fourth-degree products between distant pairs. The logarithmic quartic is instead an antisymmetrized covariance under the lifted conditional law. Inserting the physical Pfaffian changes that law; its exact leading mean-covariance multiplier is three halves and can create a volume-inverse long-range correction. The leading fixed-volume result does not give a theorem on the physical running trajectory.",
+      "reason": "Even a deterministic Gaussian density has disconnected fourth-degree products between distant pairs. The logarithmic quartic is instead an antisymmetrized covariance under the lifted conditional law. Inserting the physical Pfaffian changes that law; its exact leading mean-covariance multiplier is three halves and can create a volume-inverse long-range correction. The leading fixed-volume result does not give a theorem on the physical running trajectory. The actual Wilson–Majorana bare direct odd-L step strengthens this warning: at V=I, fixed L, J and p>0, fixed positive physical retained radius, masses in the admitted window tending to zero and compatible polylogarithmically growing periods, some canonical connected quartic coefficient has a positive lower bound c/beta. A purely quadratic reference cannot remove it (G02). In particular the attempted whole-quartic O(beta_F^(-11/10)) bound at beta_F comparable to beta is false in this fixed-parameter regime. This does not reject W5 (41), a separately tracked quartic channel, or a changing-parameter physical induction.",
       "evidence": [
         {
           "source": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/quartic_analysis.md",
@@ -17533,13 +17589,29 @@
           "source": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/quartic_certificate.json",
           "sections": "",
           "scope": ""
+        },
+        {
+          "source": "5872d4d192aa6e96e36c72614173ee743c090489:n1/research/cliff40_20261126/09/quartic_fisher_obstruction.md",
+          "sections": "",
+          "scope": "Fixed-parameter actual Wilson–Majorana quartic obstruction; no full W5 or running-trajectory conclusion."
+        },
+        {
+          "source": "5872d4d192aa6e96e36c72614173ee743c090489:n1/research/cliff40_20261126/09/verify_quartic_orbit_lower.py",
+          "sections": "",
+          "scope": "Exact finite controls, not the physical asymptotic proof."
+        },
+        {
+          "source": "5872d4d192aa6e96e36c72614173ee743c090489:n1/research/cliff40_20261126/09/verify_quartic_fisher_contraction.py",
+          "sections": "",
+          "scope": "Exact finite controls, not the physical asymptotic proof."
         }
       ],
       "related_milestones": [
         "C07",
         "C10",
         "C11",
-        "C13"
+        "C13",
+        "C15"
       ]
     },
     {
@@ -17971,6 +18043,27 @@
         "C12",
         "C15",
         "C17"
+      ]
+    },
+    {
+      "id": "G36",
+      "claim": "Do not put the actual coarse-pinned Pfaffian body into the unchanged October pure-gauge Rep/Intake class.",
+      "reason": "The original lawful Rep imposes fine unit-translation invariance at fixed embedding. In the actual bare odd-L Wilson–Majorana step with centered all-shortest-path Q, moving an arbitrarily small noncentral link from an embedded-root intra-cell edge to a cell-crossing edge changes tr(Q^T Q), hence the determinant mass pencil and the positive Pfaffian body for an explicit admitted rational mass. This can occur on strictly Healthy fields. Exact equality to an unchanged lawful modified-body Rep, even as a normalized same-kernel probability, therefore cannot hold uniformly on the full signed mass window. This is a proof-interface obstruction distinct from the pointwise coordinate-group restriction G34; it does not exclude special fixed masses, a separate marked Pfaffian factor on the pure-gauge lawful Rep, a verified subgroup-aware interface, or the Wilson–Majorana construction itself.",
+      "evidence": [
+        {
+          "source": "e23c471d0110e3ad3ad9d98dde454a539fd61bb4:n1/research/cliff40_20261126/09/literal_rep_translation_obstruction.md",
+          "sections": "",
+          "scope": "Actual fine-translation obstruction to the unchanged interface; not a regulator no-go."
+        },
+        {
+          "source": "e23c471d0110e3ad3ad9d98dde454a539fd61bb4:n1/research/cliff40_20261126/09/verify_translation_obstruction.py",
+          "sections": "",
+          "scope": "Exact finite witness controls."
+        }
+      ],
+      "related_milestones": [
+        "C12",
+        "C15"
       ]
     }
   ],

@@ -239,14 +239,17 @@ Evidence:
 
 **Distinguish disconnected fourth density products, the connected action vertex, and its actual conditional gauge law.**
 
-Even a deterministic Gaussian density has disconnected fourth-degree products between distant pairs. The logarithmic quartic is instead an antisymmetrized covariance under the lifted conditional law. Inserting the physical Pfaffian changes that law; its exact leading mean-covariance multiplier is three halves and can create a volume-inverse long-range correction. The leading fixed-volume result does not give a theorem on the physical running trajectory.
+Even a deterministic Gaussian density has disconnected fourth-degree products between distant pairs. The logarithmic quartic is instead an antisymmetrized covariance under the lifted conditional law. Inserting the physical Pfaffian changes that law; its exact leading mean-covariance multiplier is three halves and can create a volume-inverse long-range correction. The leading fixed-volume result does not give a theorem on the physical running trajectory. The actual Wilson–Majorana bare direct odd-L step strengthens this warning: at V=I, fixed L, J and p>0, fixed positive physical retained radius, masses in the admitted window tending to zero and compatible polylogarithmically growing periods, some canonical connected quartic coefficient has a positive lower bound c/beta. A purely quadratic reference cannot remove it (G02). In particular the attempted whole-quartic O(beta_F^(-11/10)) bound at beta_F comparable to beta is false in this fixed-parameter regime. This does not reject W5 (41), a separately tracked quartic channel, or a changing-parameter physical induction.
 
-Related milestones: [C07](catalog.md#c07), [C10](catalog.md#c10), [C11](catalog.md#c11), [C13](catalog.md#c13).
+Related milestones: [C07](catalog.md#c07), [C10](catalog.md#c10), [C11](catalog.md#c11), [C13](catalog.md#c13), [C15](catalog.md#c15).
 
 Evidence:
 
 - [n1/research/milestone25_20261124/quartic_analysis.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/quartic_analysis.md), sections 1-6 (open pull request #8; proof note)
 - [n1/research/milestone25_20261124/quartic_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/quartic_certificate.json) (open pull request #8; finite certificate)
+- [n1/research/cliff40_20261126/09/quartic_fisher_obstruction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5872d4d192aa6e96e36c72614173ee743c090489/n1/research/cliff40_20261126/09/quartic_fisher_obstruction.md) (open pull request #208; proof note) — Fixed-parameter actual Wilson–Majorana quartic obstruction; no full W5 or running-trajectory conclusion.
+- [n1/research/cliff40_20261126/09/verify_quartic_orbit_lower.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5872d4d192aa6e96e36c72614173ee743c090489/n1/research/cliff40_20261126/09/verify_quartic_orbit_lower.py) (open pull request #208; verification script) — Exact finite controls, not the physical asymptotic proof.
+- [n1/research/cliff40_20261126/09/verify_quartic_fisher_contraction.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5872d4d192aa6e96e36c72614173ee743c090489/n1/research/cliff40_20261126/09/verify_quartic_fisher_contraction.py) (open pull request #208; verification script) — Exact finite controls, not the physical asymptotic proof.
 
 ## G20
 
@@ -469,3 +472,16 @@ Evidence:
 
 - [n1/research/stage40_20261124/reference/small_chart_global_boundary.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/reference/small_chart_global_boundary.md) (open pull request #30; proof note) — Substantive partial Wilson evidence; zero completion points.
 - [n1/research/stage40_20261124/reference/independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/reference/independent_review.md) (open pull request #30; scope review) — Substantive partial Wilson evidence; zero completion points.
+
+## G36
+
+**Do not put the actual coarse-pinned Pfaffian body into the unchanged October pure-gauge Rep/Intake class.**
+
+The original lawful Rep imposes fine unit-translation invariance at fixed embedding. In the actual bare odd-L Wilson–Majorana step with centered all-shortest-path Q, moving an arbitrarily small noncentral link from an embedded-root intra-cell edge to a cell-crossing edge changes tr(Q^T Q), hence the determinant mass pencil and the positive Pfaffian body for an explicit admitted rational mass. This can occur on strictly Healthy fields. Exact equality to an unchanged lawful modified-body Rep, even as a normalized same-kernel probability, therefore cannot hold uniformly on the full signed mass window. This is a proof-interface obstruction distinct from the pointwise coordinate-group restriction G34; it does not exclude special fixed masses, a separate marked Pfaffian factor on the pure-gauge lawful Rep, a verified subgroup-aware interface, or the Wilson–Majorana construction itself.
+
+Related milestones: [C12](catalog.md#c12), [C15](catalog.md#c15).
+
+Evidence:
+
+- [n1/research/cliff40_20261126/09/literal_rep_translation_obstruction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e23c471d0110e3ad3ad9d98dde454a539fd61bb4/n1/research/cliff40_20261126/09/literal_rep_translation_obstruction.md) (open pull request #208; proof note) — Actual fine-translation obstruction to the unchanged interface; not a regulator no-go.
+- [n1/research/cliff40_20261126/09/verify_translation_obstruction.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e23c471d0110e3ad3ad9d98dde454a539fd61bb4/n1/research/cliff40_20261126/09/verify_translation_obstruction.py) (open pull request #208; verification script) — Exact finite witness controls.
