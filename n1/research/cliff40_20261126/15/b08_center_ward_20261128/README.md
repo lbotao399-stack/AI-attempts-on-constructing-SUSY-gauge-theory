@@ -5,6 +5,10 @@ Issue [149](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-
 
 Take the [original clover and action](../../../stage30_20261124/wilson/ward/current_and_ward.md), with periodic links, antiperiodic temporal gluino, the entire signed Majorana measure and the full spinor probe. Here $N$ is the period, $3\mid N$, $N\ge36$, and the centered sink times are $t=N/3$ and $t\pm1$. The identities apply at the physical $\beta=4\log N$ and throughout the original mass cap. The raw Berezin identities apply to all real masses.
 
+## Second October blocking step on individual fine fields
+
+At fixed convolution order $J$ and a viable choice of cutoffs, the conditional mean second lift is uniformly positive on every fine input. The explicit lower bound at $J=4$ is $1/3924149630400$. At physical outgoing stiffness, the sampled second lift itself has a cutoff-independent lower bound outside an event of probability at most $N^{-p}$ for any prescribed $p>0$, uniformly in the fine field. This includes negative masses tending to zero. For a parallel neutral colour with positive contractible orientation, the stronger floor $1/72+1/50000$ holds for the mean at $z\ge339/100$. The two integrated Ward endpoint signs remain open. [All-field mean](physical_period/fixed_input_parallel_section.md) · [Sampled lift](physical_period/sampled_second_lift.md) · [Neutral comparison](reviews/parallel_color_gap.md) · [Signed endpoint scope](reviews/physical_endpoint_cumulants.md)
+
 ## Integration over eight incident links
 
 At a marked vertex $x$, multiply the eight incident links independently by signs $z_{+\mu},z_{-\mu}$ in the center of $SU(2)$. An incoming link and its inverse receive the same sign. Each affected plaquette contains $x$ and uses exactly two of those links. The 24 affected plaquettes correspond bijectively to unordered pairs of signed directions on different axes. For a leaf $p$, write $z_i,z_j$ for the signs on its two links incident to $x$. Put $h_p=\operatorname{tr}_{\mathbf2}(U_p)/2$, the original scalar in the Wilson weight. Then

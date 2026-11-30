@@ -1,0 +1,19 @@
+{
+  "lean": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "october_submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "source_sha256": "a91747914fa9009368a01e7140a57c6601cba82e95e0bc9605c1b78fb3e15272",
+  "builds": {
+    "clean": {
+      "exit": 0,
+      "object_sha256": "8bb9bb96272848b2413c6f74820001ec3642a25822edbbfcb98e289d46191908",
+      "axiom_report": "'OctoberRecovery.exists_closed_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "release": {
+      "exit": 0,
+      "object_sha256": "8bb9bb96272848b2413c6f74820001ec3642a25822edbbfcb98e289d46191908",
+      "axiom_report": "'OctoberRecovery.exists_closed_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    }
+  },
+  "pick_source_sha256": "17e2a32df0778751b9f1173cedc0a270a76492394231e6a3c7f013a4fefeb2ba",
+  "compile_command": "lean -j1 --root=<packet> -o <output>/OctoberClosedBranches.olean OctoberClosedBranches.lean"
+}
