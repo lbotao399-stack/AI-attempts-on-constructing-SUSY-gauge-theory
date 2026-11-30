@@ -6899,3 +6899,204 @@ discussion append and the generated research index change inherited
 leaves. Direct Ward PR 227 remains at
 `9696f48a5e17299b1bb838ff9c895072f864f1db`. No merge, Issue closure,
 criterion revision or scoring change is made.
+
+## 2026-11-30 — B08 original-current anchor test from PR 239 a3332e6d
+
+Human operator: Li Botao (lbotao399-stack). Actual AI system: ChatGPT,
+GPT-6 Astra Pro. Coordinator /root; component authors /root/anchor_reflection,
+/root/anchor_haar and /root/anchor_acceptance. Task cliff40-15, Issue 149,
+independent Wilson–Majorana BV/QME workstream. This continues PR 239 on
+work/149-bv-two-gap-20261129. Input commit
+a3332e6d445366384854f5ca3e9ce80ce0f28ff1, tree
+1a7a69cf1cb888d6c0a810d61f577eb3deaec0c2; the PR base remains
+work/149-bv-electric-row-20261129 at
+d2523fc3f19e31023578dde473d782831036443c. Current main instructions and
+live Issue 149 were read. No Issue closure, branch merge or score change.
+
+Packet: [anchored paired-mass test](n1/research/cliff40_20261126/15/b08_bv_anchor_20261130/README.md).
+Reviewed value 1011/25 = 40.44; requested target 809/20 = 40.45 is not
+established. Keep every original criterion and the exact family
+
+\[
+3\mid N,\quad N\ge36,\quad t=N/3,\quad
+|m|\le1/2592,\quad\beta_N=4\log N.
+\]
+
+### Mass reflection does not furnish an original-source anchor
+
+The [complete reflection audit](n1/research/cliff40_20261126/15/b08_bv_anchor_20261130/reflection/complete_mass_reflection_anchor_audit.md)
+applies both inherited exact transformations before considering any
+mass transport. For even periods the Wilson-preserving reflection
+maps m to -8-m, and maps the admitted cap to
+
+\[
+[-20737/2592,-20735/2592].
+\]
+
+It replaces each full spatial sink sum by the alternating spatial sum,
+keeps the numerator sign, and changes the current divisor accordingly.
+Its fixed point -4 is outside the cap. Odd periods also change every
+original spin boundary. The original-current lower bound is not a
+lower bound for the staggered readout.
+
+The axial substitution i gamma5 instead retains the entire finite
+Wilson insertion exp(lambda^T C W lambda). Its vacuum and complete c2
+means at m=0 equal the original ones, but its two complete numerator
+products have the opposite sign. Subtracting the constant insertion
+pair gives equation (11) of the audit: P(0)/(Z_N c2)^2 is minus one-half
+the complete paired Wilson-insertion defect divided by the same
+actual (Z_N c2)^2. Every independent insertion pair with
+0<=k,l<=6N^4-1 and k+l>=1 remains, including its Wilson and cubic
+source contacts. At N=36 the upper degree in each history is 10077695.
+This is an explicit signed target, not a zero or an evaluated anchor.
+No tested composition of the two reflections repairs the source and
+mass-domain mismatch. These inherited reflection consequences add
+zero primary or diagnostic method groups.
+
+### An explicit complete interacting enclosure, and why it fails as an anchor
+
+The [conditional-center calculation](n1/research/cliff40_20261126/15/b08_bv_anchor_20261130/haar/complete_conditional_haar_anchor_enclosure.md)
+retains the exact original joint-center numerator, its four signed
+electric–magnetic source products, the Wilson sinh and even factors,
+and two independent complete histories. It combines both centered
+boundary pieces and the entire spatial coefficient row before the norm.
+The complete probe coefficient Frobenius norm squared is at most 96;
+the electric and magnetic centered spatial rows each have squared
+norm at most 24N^3. The full singular-chart Pfaffian cofactor operator
+has norm at most (8+|m|)^(6N^4-1). Consequently each of the four original
+readouts entering the source brace has modulus at most
+
+\[
+48N^{3/2}(8+|m|)^{6N^4-1}.
+\]
+
+The exact paired Wilson factor has modulus at most
+(1-N^(-192N^3))/2. Together with the original outer 1/2 and all four
+signed products, this gives
+
+\[
+|P(m)|\le2304N^3(8+|m|)^{12N^4-2}(1-N^{-192N^3}).
+\]
+
+This is a bound on the complete oriented cofactor polynomial, not a
+separately bounded inverse near a Pfaffian zero. No spinor output,
+curvature plane, source coefficient, or thermal state is removed.
+The pointwise source estimates are modulus estimates; the inherited
+integrated reality identities give the real final interval.
+
+The inherited actual-current theorem supplies
+
+\[
+Z_Nc_2\ge
+\frac{e^{-(2200N-6800)N^3}}
+{N^3(4\log N)^{64(N-3)N^3}}.
+\]
+
+At the admissible test point N=36, t=12, m=0 this is exactly
+
+\[
+Z_{36}c_2(12)\ge
+\frac{e^{-3377894400}}{46656(4\log36)^{98537472}}.
+\]
+
+Hence the normalized full interacting numerator satisfies
+
+\[
+\left|\frac{P(0)}{[Z_{36}(0)c_2(12;0)]^2}\right|
+\le2304\,36^9\,8^{20155390}e^{6755788800}
+(4\log36)^{197074944}(1-36^{-8957952}).
+\]
+
+The resulting symmetric interval contains zero. Its radius exceeds
+one, and the analogous general-N bound grows without bound. It supplies
+neither an endpoint sign nor exact vanishing, and does not prove a
+small physical residual. The complete signed remaining Haar center
+has not been numerically evaluated. The full N=36 matrix has 20155392
+Majorana coordinates; this records the actual problem size, without
+claiming a complexity lower bound or impossibility theorem.
+
+The remaining signed target is exactly the full four-term brace in
+equation (2), multiplied by the original Wilson sinh and even factor,
+under the complete joint Haar integral. Its signs must be separated at
+the actual (Z_N c2)^2 scale. A positive scalar divided difference, an
+unweighted Haar cancellation, or another absolute source bound does
+not provide that separation. The original character cutoff is unchanged.
+
+### Anchor-first transport and original acceptance remain open
+
+The [signed scope](n1/research/cliff40_20261126/15/b08_bv_anchor_20261130/signed/complete_anchored_mass_scope.md)
+retains the original normalized identity
+
+\[
+\left.\frac{P}{(Z_Nc_2)^2}\right|_{m=0}
+=\left.\frac{(\partial_0^cc_1)b_1-(\partial_0^cc_2)b_2}
+{2c_2^2}\right|_{m=0}.
+\]
+
+Here b1,b2 contain the complete original Wilson and cubic sources.
+This uses the integrated Ward identity, not a fixed-field identity.
+Testing zero bare mass as an anchor does not declare it critical.
+
+The inherited complete two-mass identity retains the Pfaffian-density
+difference, propagated scalar insertion, full finite Grassmann series,
+all source contacts, and the difference of the actual current divisors.
+It is not used to infer a sign from the broad enclosure above. A
+sufficiently narrow interval crossing zero, or an exact zero, could
+still serve as an anchor when paired with signed transport; no extra
+strictly nonzero anchor requirement is introduced.
+
+The gamma-zero-weighted independent-history mismatch
+
+\[
+(\lambda_{r_2}-\lambda_{s_2})^2
+-(\lambda_{r_1}-\lambda_{s_1})^2
+\]
+
+remains in the original spectral form. The unweighted P=0 relation
+does not cancel it. At an actual numerator zero, the inherited
+determinant relation still requires the same-mass electric margin
+
+\[
+\frac{\widehat\delta}{(Z_Nc_2)^2}
+=\frac{W}{c_2^2}\frac{A+C}{G_+}.
+\]
+
+In this display W is the original Wronskian and G_+=-partial_0^c c2.
+Neither this signed electric mean nor a quantitative determinant
+margin is proved. The original alternative remains admissible regular
+masses with N P_N(m_N)/hat delta_N(m_N) tending to zero, with every
+unchanged construction, regulator, coupling and selection quantifier.
+No fixed endpoints, unique roots, stronger rate or extra spectral
+condition is imposed. A useful N=36 anchor alone would still require
+same-current estimates on the full required cutoff family.
+
+The new enclosing calculation counts as one joined method, with zero
+diagnostic groups and zero completion credit. Existing reflection,
+center and current-supplier identities are not counted again.
+B08.3.3, B08.3.4 and B08.3.5 remain open.
+
+### Review, preservation and reproducibility scope
+
+/root/anchor_reflection independently reviews the complete Haar bound;
+/root/anchor_haar independently reviews the reflection audit.
+/root/anchor_acceptance supplies the acceptance review and discloses
+its denominator and scope contribution. Root independently checks the
+source constants, exact packet bindings, complete Git-tree preservation
+and publication. These are attributed internal AI reviews, not
+external human refereeing or formal proof certification.
+
+The read-only packet gate binds the complete source originals, both
+component reviews, signed scope, unchanged canonical acceptance and
+the finite exact arithmetic/center/Clifford receipt. That receipt does
+not compute the remaining signed physical Haar mean. The global
+research index is regenerated with its unchanged generator on the
+complete tree and checked separately; it is not frozen into this
+scientific gate. All historical science and workflows retain their
+declared replay revisions.
+
+Only this packet and its workflow are added, this discussion is
+appended, and n1/research/INDEX.md is regenerated. The input's other
+4589 leaves remain byte-identical, including the ledger, refinement,
+assessment and all original sources. Direct Ward PR 227 remains at
+9696f48a5e17299b1bb838ff9c895072f864f1db. No ledger revision, Ward
+change or construction credit is requested.

@@ -1,0 +1,77 @@
+{
+  "author_independent_analytic_review": true,
+  "bindings": [
+    {
+      "bytes": 15856,
+      "git_blob": "66a5f4567237dfcb67094aba8d9cf3a306cc0070",
+      "path": "haar/complete_conditional_haar_anchor_enclosure.md",
+      "sha256": "cc55241c4f6d9f0c3b892b00119f0536c02290445e871a7d31aad45ee643282e"
+    },
+    {
+      "bytes": 6534,
+      "git_blob": "9983fca225005f76249179481cfcfca5b64ea644",
+      "path": "haar/complete_conditional_haar_anchor_enclosure_receipt.json",
+      "sha256": "5db658ee0dafb9894b555d645fc559311b7369a921423e4f253a227085ce3f17"
+    },
+    {
+      "bytes": 3252,
+      "git_blob": "1bd402ade15c1f0eb5420399be984595a64d5920",
+      "path": "haar/source_provenance.json",
+      "sha256": "8054a7fa8f42515a64b3cec7a08a847451b26f4d8522e330a45f61a393bf27c8"
+    },
+    {
+      "bytes": 17407,
+      "git_blob": "c61ddf02fa4a7b5ebc01c3f5267d2d00a7af31bd",
+      "path": "haar/verify_complete_conditional_haar_anchor_enclosure.py",
+      "sha256": "edf4dda6dfa93c6b8e5e5198a934e0bdf4d52ddb8ff45f4a347a315dcae04922"
+    },
+    {
+      "bytes": 6677,
+      "git_blob": "f046969fa2eec98753d83df263403b48283f09b4",
+      "path": "reviews/haar_reflection_review.md",
+      "sha256": "c5ae143fbe4962ac63f7cc7a3b9d42484d051c08a4d211e37edfe3fbeef71753"
+    }
+  ],
+  "contribution_details": "Reviewer authored reflection component, independently corroborated complete source-norm and center factors, and requested anchor-enclosure wording; reviewer did not author or modify the Haar proof, verifier, receipt or provenance.",
+  "contributions_disclosed": true,
+  "human_operator": "Li Botao",
+  "input_commit": "a3332e6d445366384854f5ca3e9ce80ce0f28ff1",
+  "input_tree": "1a7a69cf1cb888d6c0a810d61f577eb3deaec0c2",
+  "new_completion_credit": 0,
+  "new_diagnostic_method_groups": 0,
+  "new_primary_method_groups": 0,
+  "passed": true,
+  "read_only_replay": {
+    "checks": 1127,
+    "command": "python3 -I -B n1/research/cliff40_20261126/15/b08_bv_anchor_20261130/haar/verify_complete_conditional_haar_anchor_enclosure.py",
+    "exit_code": 0,
+    "receipt_matches": true,
+    "receipt_sha256": "5db658ee0dafb9894b555d645fc559311b7369a921423e4f253a227085ce3f17",
+    "write_receipt": false
+  },
+  "reviewed_author": "/root/anchor_haar",
+  "reviewed_component": "haar",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/anchor_reflection",
+  "schema": "b08_anchor_haar_author_independent_review_v1",
+  "scientific_scope": {
+    "actual_c2_normalization_preserved": true,
+    "actual_complete_law_enclosure_certified": true,
+    "admissible_small_ratio_sequence": false,
+    "all_original_source_contacts_preserved": true,
+    "both_independent_histories_and_arcs_preserved": true,
+    "determinant_margin": false,
+    "direct_Ward_changed": false,
+    "full_original_Pfaffian_preserved": true,
+    "gamma_zero_weighted_history_gap_square_mismatch_preserved": true,
+    "interval_contains_zero": true,
+    "ledger_changed": false,
+    "physical_anchor_established": false,
+    "physical_integral_numerically_evaluated": false,
+    "physical_sign_established": false,
+    "reviewed_component_diagnostic_method_groups": 0,
+    "reviewed_component_primary_method_groups": 1,
+    "reviewed_score": "1011/25",
+    "same_mass_endpoint_bracket": false
+  },
+  "whole_pinned_sources_verified_against_complete_input_tree": 8
+}

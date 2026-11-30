@@ -1,0 +1,85 @@
+{
+  "actual_physical_determinant_margin_established": false,
+  "actual_physical_endpoint_bracket_established": false,
+  "author_independent_analytic_review": false,
+  "bindings": {
+    "haar/complete_conditional_haar_anchor_enclosure.md": {
+      "bytes": 15856,
+      "git_blob": "66a5f4567237dfcb67094aba8d9cf3a306cc0070",
+      "sha256": "cc55241c4f6d9f0c3b892b00119f0536c02290445e871a7d31aad45ee643282e"
+    },
+    "haar/complete_conditional_haar_anchor_enclosure_receipt.json": {
+      "bytes": 6534,
+      "git_blob": "9983fca225005f76249179481cfcfca5b64ea644",
+      "sha256": "5db658ee0dafb9894b555d645fc559311b7369a921423e4f253a227085ce3f17"
+    },
+    "haar/source_provenance.json": {
+      "bytes": 3252,
+      "git_blob": "1bd402ade15c1f0eb5420399be984595a64d5920",
+      "sha256": "8054a7fa8f42515a64b3cec7a08a847451b26f4d8522e330a45f61a393bf27c8"
+    },
+    "haar/verify_complete_conditional_haar_anchor_enclosure.py": {
+      "bytes": 17407,
+      "git_blob": "c61ddf02fa4a7b5ebc01c3f5267d2d00a7af31bd",
+      "sha256": "edf4dda6dfa93c6b8e5e5198a934e0bdf4d52ddb8ff45f4a347a315dcae04922"
+    },
+    "reflection/complete_mass_reflection_anchor_audit.md": {
+      "bytes": 14940,
+      "git_blob": "3c9dd082dfc7cacfeab78429f5c196f212091cc0",
+      "sha256": "b47b76c645bbd74d07852ff1f3672c7c1cdd064ffd301e9654f692841cb9fbc7"
+    },
+    "reflection/source_provenance.json": {
+      "bytes": 2814,
+      "git_blob": "621d97a41f9c511db6aac4327df95bc8aecbe6d1",
+      "sha256": "18edea127412d9f63ff9bd51875819b9bcb7db43958dc76600d78b2519f3f908"
+    },
+    "reviews/anchor_scope_review.md": {
+      "bytes": 9409,
+      "git_blob": "6109addea68e113988704d01f586ab18f84621b7",
+      "sha256": "79f02ef7220fa3ca43bce27190ded152b8ee83237f076002ca625e73d4384728"
+    },
+    "signed/complete_anchored_mass_scope.md": {
+      "bytes": 16416,
+      "git_blob": "dcfb3246f78649dffb1f0c54d238f2b2191b94f3",
+      "sha256": "d93580a7a033d3e576e6091fec5dbdcac4743d12efdb6d7b170479de8a86c329"
+    },
+    "signed/source_provenance.json": {
+      "bytes": 4394,
+      "git_blob": "ae7f7185728abf567c497b1fad0d9b92ff215838",
+      "sha256": "a66e30f2d30d413f2e34af6407c236efbbc20f77d79c6568fe76b18fcd63731f"
+    }
+  },
+  "commands_run": [
+    "python -I -B repo/n1/research/cliff40_20261126/15/b08_bv_anchor_20261130/haar/verify_complete_conditional_haar_anchor_enclosure.py"
+  ],
+  "complete_current_normalized_modulus_enclosure_established": true,
+  "component_source_declarations": 29,
+  "contributions": [
+    "Authored the signed scope and acceptance notes; this is not an independent certification of those notes.",
+    "Identified the inherited complete actual-current lower bound used by the Haar author and supplied its exact N36 constants; contributor verification for this normalization input.",
+    "Independently checked coherent source norms, cofactor and joint-center prefactors after the Haar author had derived the enclosing expression; did not author either component proof or its checker.",
+    "Requested that anchor transport allow exact zero or a sufficiently precise zero-crossing interval, preserving the original criterion."
+  ],
+  "contributions_disclosed": true,
+  "distinct_source_blobs": 19,
+  "exact_check_instances": 1127,
+  "haar_receipt_sha256": "5db658ee0dafb9894b555d645fc559311b7369a921423e4f253a227085ce3f17",
+  "human_operator": "Li Botao",
+  "input_commit": "a3332e6d445366384854f5ca3e9ce80ce0f28ff1",
+  "input_tree": "1a7a69cf1cb888d6c0a810d61f577eb3deaec0c2",
+  "new_completion_credit": 0,
+  "new_diagnostic_method_groups": 0,
+  "new_primary_method_groups": 0,
+  "original_admissible_small_ratio_sequence_established": false,
+  "original_complete_sources_tree_verified": 22,
+  "passed": true,
+  "physical_signed_anchor_established": false,
+  "read_only_replay": true,
+  "remaining_adjoint_Haar_signed_center_evaluated": false,
+  "replays_passed": true,
+  "review_scope": "Complete-source, singular-chart, original normalization and unchanged-acceptance review with disclosed contributions; separate opposite-author component reviews provide their analytic checks.",
+  "reviewed_component": "anchor_scope",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/anchor_acceptance",
+  "source_copies": 0,
+  "symmetric_physical_interval_contains_zero": true
+}

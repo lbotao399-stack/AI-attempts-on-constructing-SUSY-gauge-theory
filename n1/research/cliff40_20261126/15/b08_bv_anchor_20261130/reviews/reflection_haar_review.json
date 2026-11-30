@@ -1,0 +1,39 @@
+{
+  "author_independent_analytic_review": true,
+  "bindings": [
+    {
+      "bytes": 14940,
+      "git_blob": "3c9dd082dfc7cacfeab78429f5c196f212091cc0",
+      "path": "reflection/complete_mass_reflection_anchor_audit.md",
+      "sha256": "b47b76c645bbd74d07852ff1f3672c7c1cdd064ffd301e9654f692841cb9fbc7"
+    },
+    {
+      "bytes": 2814,
+      "git_blob": "621d97a41f9c511db6aac4327df95bc8aecbe6d1",
+      "path": "reflection/source_provenance.json",
+      "sha256": "18edea127412d9f63ff9bd51875819b9bcb7db43958dc76600d78b2519f3f908"
+    },
+    {
+      "bytes": 4019,
+      "git_blob": "579e040cb2ec11f8303315f3c603fad03822b19c",
+      "path": "reviews/reflection_haar_review.md",
+      "sha256": "2ff4aba9144a672e263990aa63110b694fcee03d77b184fcc7d3a522b1f6603a"
+    }
+  ],
+  "complete_input_source_pins_verified": 7,
+  "contribution_disclosure": "Reviewer authored the separate conditional-Haar component and exchanged normalization and scope checks; did not author or edit the reflection component. Independently rederived all operator/source signs, composition, mass-zero paired insertion factor, and current normalization.",
+  "contributions_disclosed": true,
+  "fresh_complete_input_tree_verified": true,
+  "human_operator": "Li Botao",
+  "inherited_scientific_verifiers_replayed": false,
+  "input_commit": "a3332e6d445366384854f5ca3e9ce80ce0f28ff1",
+  "input_tree": "1a7a69cf1cb888d6c0a810d61f577eb3deaec0c2",
+  "new_completion_credit": 0,
+  "new_diagnostic_method_groups": 0,
+  "new_primary_method_groups": 0,
+  "passed": true,
+  "physical_anchor_established": false,
+  "reviewed_component": "reflection",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/anchor_haar",
+  "schema": "independent_analytic_component_review_v1"
+}

@@ -1,0 +1,93 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/anchor_acceptance",
+  "human_operator": "Li Botao",
+  "input_commit": "a3332e6d445366384854f5ca3e9ce80ce0f28ff1",
+  "input_tree": "1a7a69cf1cb888d6c0a810d61f577eb3deaec0c2",
+  "scope": "Whole inherited anchor, transport, actual-current normalization and unchanged acceptance sources; zero new method groups.",
+  "sources": [
+    {
+      "bytes": 15030,
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/haar/inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "bytes": 17273,
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/haar/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 9441,
+      "git_blob": "ee87acb2932d1e72a5e80942dcbd982323f8d115",
+      "path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/temporal/complete_current_absolute_normalization.md",
+      "sha256": "8c4fefa999d9fb278b36db74696a27d2d540670129da7ce58627e81e7436bf10"
+    },
+    {
+      "bytes": 10789,
+      "git_blob": "813ec309c2d89eea04c2404d72d43e1b143d3b5f",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_electric_origin_20261129/endpoints/complete_mass_reflection_defect.md",
+      "sha256": "fb90c9de845429c4fef42c18e99ca67d850e2b0381d0782f9ab39e6d58271eaa"
+    },
+    {
+      "bytes": 23980,
+      "git_blob": "a11ea65c691a84185fd2e37ee1d9297ad231f291",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_conditional_20261130/conditional/complete_conditional_current_covariance.md",
+      "sha256": "e5fc3cce557f84840d2273c1fe816ef60e0011fd0943932eb1f99ee0d99e9b10"
+    },
+    {
+      "bytes": 18130,
+      "git_blob": "6ff6afcf8712071ad234ea2469c5eb8374b10d14",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_conditional_20261130/mass/complete_two_mass_center_resolvent.md",
+      "sha256": "0c6b33ffdd519d4d958fbf884a483e98dc37a00aa6ae876172012723285cda05"
+    },
+    {
+      "bytes": 11513,
+      "git_blob": "6620d5c6ff150c7f9d46f818e347a48d8daba031",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_conditional_20261130/signed/complete_conditional_signed_scope.md",
+      "sha256": "7b88f4b1f4dffc5c68bc556dce9b66771d75b2f8d02b55d5a41a61aa75769831"
+    },
+    {
+      "bytes": 15243,
+      "git_blob": "61e7c40d663db8f42dfb2066aae955e9d2731c2f",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/haar/complete_joint_center_longitudinal_pairing.md",
+      "sha256": "7d8b7bbfeae18c74c8b30ce49bed2b5050be7be06aa7b6ef98d5ed58a9ba1c8b"
+    },
+    {
+      "bytes": 20683,
+      "git_blob": "1fed9ac2c35b89221e3c11180cb2f1310bb707f6",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/spectral/complete_longitudinal_spectral_covariance.md",
+      "sha256": "433568877fe05204f37ea1768bb8b11f75f97ff5e70c52be11205e1ba9aa960c"
+    },
+    {
+      "bytes": 18367,
+      "git_blob": "ba54a0a49b0010a291bbb33ec7a01e753ad82a30",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_current_margin_20261129/source/inputs/structured_character_tail.md",
+      "sha256": "702a13de560eceaa21e0c7129f547d045eae36c9a024fec80e6e44c1ae2f70ec"
+    },
+    {
+      "bytes": 15486,
+      "git_blob": "7045cdbdfecc4a2fb134032bbe202d44d89764ef",
+      "path": "n1/research/cliff40_20261126/15/b08_numerator_conditioning/mass/full_ward_numerator_calibration.md",
+      "sha256": "5a1ae0486b6a85c8a820f0b79307e6d11bfc9a8360bd40194cf8246e6b393aa7"
+    },
+    {
+      "bytes": 15408,
+      "git_blob": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+      "path": "n1/milestones/B08_refinement_1_5.md",
+      "sha256": "38143a323e75d2f868cf3577ba5c2b6122204baf823ff10b6aee791e19d967b0"
+    },
+    {
+      "bytes": 1780354,
+      "git_blob": "907edb7ca9bf348b5ca547bb87503470527a657d",
+      "path": "n1/milestones/ledger.json",
+      "sha256": "fd8d4af58a233870fd3957636a801ab80639591d13c56aea4213d31c8b14297e"
+    },
+    {
+      "bytes": 19935,
+      "git_blob": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "path": "coordination/assessment.json",
+      "sha256": "f0f123fa53f33598a67d0107a0eca899552d0a9cd756d60f76f276d54f7ed56c"
+    }
+  ]
+}

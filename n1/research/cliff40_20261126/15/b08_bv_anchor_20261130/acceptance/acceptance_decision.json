@@ -1,0 +1,172 @@
+{
+  "all_original_criteria_and_source_normalization_preserved": true,
+  "all_original_momenta_histories_arcs_Pfaffian_and_contacts_retained": true,
+  "binding_preparer": "ChatGPT, GPT-6 Astra Pro, /root",
+  "bindings": [
+    {
+      "bytes": 5980,
+      "git_blob": "22cd37a3f43f1fe500ce5156ba47a985bda01dfb",
+      "path": "README.md",
+      "sha256": "8b845868f84129b4bd49163428e25d93af6b982c03818212ab4be0a72abc4f16"
+    },
+    {
+      "bytes": 4411,
+      "git_blob": "5636087b1c8bf240c7bdeb3ccc288c48e132786a",
+      "path": "WORK_PACKET.md",
+      "sha256": "f35c4854283f8828578c816c856fa2c53644c1f3d63b81e7d34ee97f8fec993c"
+    },
+    {
+      "bytes": 11802,
+      "git_blob": "416a2e80c19a2db78003a08b92ddb4bab55a0b1a",
+      "path": "acceptance/acceptance_review.md",
+      "sha256": "3ebe2a9662a68d272fa5e545163a60f7cacf23e0eee203dc3f4bf59b10740b11"
+    },
+    {
+      "bytes": 12489,
+      "git_blob": "97497e69562311aa9da3f8e626db741505c715a4",
+      "path": "acceptance/canonical_input_audit.json",
+      "sha256": "e4da58f8b0aefed4e3ebfcaeb965ca1a15b805c997b9da3bcd4cde00b548ef08"
+    },
+    {
+      "bytes": 15856,
+      "git_blob": "66a5f4567237dfcb67094aba8d9cf3a306cc0070",
+      "path": "haar/complete_conditional_haar_anchor_enclosure.md",
+      "sha256": "cc55241c4f6d9f0c3b892b00119f0536c02290445e871a7d31aad45ee643282e"
+    },
+    {
+      "bytes": 6534,
+      "git_blob": "9983fca225005f76249179481cfcfca5b64ea644",
+      "path": "haar/complete_conditional_haar_anchor_enclosure_receipt.json",
+      "sha256": "5db658ee0dafb9894b555d645fc559311b7369a921423e4f253a227085ce3f17"
+    },
+    {
+      "bytes": 3252,
+      "git_blob": "1bd402ade15c1f0eb5420399be984595a64d5920",
+      "path": "haar/source_provenance.json",
+      "sha256": "8054a7fa8f42515a64b3cec7a08a847451b26f4d8522e330a45f61a393bf27c8"
+    },
+    {
+      "bytes": 17407,
+      "git_blob": "c61ddf02fa4a7b5ebc01c3f5267d2d00a7af31bd",
+      "path": "haar/verify_complete_conditional_haar_anchor_enclosure.py",
+      "sha256": "edf4dda6dfa93c6b8e5e5198a934e0bdf4d52ddb8ff45f4a347a315dcae04922"
+    },
+    {
+      "bytes": 18178,
+      "git_blob": "0969e2e962ab015c0d724b916f92be18885ebc46",
+      "path": "input_provenance.json",
+      "sha256": "961d1450dcf4f77d3c0f90165c861f355fb569a2c66dcb821832fc0c18fed551"
+    },
+    {
+      "bytes": 14940,
+      "git_blob": "3c9dd082dfc7cacfeab78429f5c196f212091cc0",
+      "path": "reflection/complete_mass_reflection_anchor_audit.md",
+      "sha256": "b47b76c645bbd74d07852ff1f3672c7c1cdd064ffd301e9654f692841cb9fbc7"
+    },
+    {
+      "bytes": 2814,
+      "git_blob": "621d97a41f9c511db6aac4327df95bc8aecbe6d1",
+      "path": "reflection/source_provenance.json",
+      "sha256": "18edea127412d9f63ff9bd51875819b9bcb7db43958dc76600d78b2519f3f908"
+    },
+    {
+      "bytes": 7078,
+      "git_blob": "b24b54c2d908b5974d80e9a20c40e8962a068de0",
+      "path": "reviews/anchor_maintenance_review.md",
+      "sha256": "42c482a8e02481ada384a07b051037e00284712931c6879ba2cc11dd87d4187d"
+    },
+    {
+      "bytes": 4282,
+      "git_blob": "eb43bb64230d3b790225608c9ac1d982a4e746a5",
+      "path": "reviews/anchor_scope_review.json",
+      "sha256": "06036b2a9a5f25f39169254f7bcc5da812ac20128e2a41c8e30d0f22e5738822"
+    },
+    {
+      "bytes": 9409,
+      "git_blob": "6109addea68e113988704d01f586ab18f84621b7",
+      "path": "reviews/anchor_scope_review.md",
+      "sha256": "79f02ef7220fa3ca43bce27190ded152b8ee83237f076002ca625e73d4384728"
+    },
+    {
+      "bytes": 3327,
+      "git_blob": "0e8d88f47d98d540ba13360424ba7e0bba0382b3",
+      "path": "reviews/haar_reflection_review.json",
+      "sha256": "76f84acee51c94d47ffc5e134fe8b800458597b43e6224cfe45037338fe81e56"
+    },
+    {
+      "bytes": 6677,
+      "git_blob": "f046969fa2eec98753d83df263403b48283f09b4",
+      "path": "reviews/haar_reflection_review.md",
+      "sha256": "c5ae143fbe4962ac63f7cc7a3b9d42484d051c08a4d211e37edfe3fbeef71753"
+    },
+    {
+      "bytes": 1734,
+      "git_blob": "6ac079ab8b08549a41b6d88a1b2e0a1b4e220908",
+      "path": "reviews/reflection_haar_review.json",
+      "sha256": "a5b99dd129e7f5fc4b2fc47c20ec6495e6dc057892c3cbf9df04a58fd72a3697"
+    },
+    {
+      "bytes": 4019,
+      "git_blob": "579e040cb2ec11f8303315f3c603fad03822b19c",
+      "path": "reviews/reflection_haar_review.md",
+      "sha256": "2ff4aba9144a672e263990aa63110b694fcee03d77b184fcc7d3a522b1f6603a"
+    },
+    {
+      "bytes": 16416,
+      "git_blob": "dcfb3246f78649dffb1f0c54d238f2b2191b94f3",
+      "path": "signed/complete_anchored_mass_scope.md",
+      "sha256": "d93580a7a033d3e576e6091fec5dbdcac4743d12efdb6d7b170479de8a86c329"
+    },
+    {
+      "bytes": 4394,
+      "git_blob": "ae7f7185728abf567c497b1fad0d9b92ff215838",
+      "path": "signed/source_provenance.json",
+      "sha256": "a66e30f2d30d413f2e34af6407c236efbbc20f77d79c6568fe76b18fcd63731f"
+    },
+    {
+      "bytes": 15132,
+      "git_blob": "0c37de362dd3d979ad51526fd7f2e1fc36b58f8b",
+      "path": "verify_packet.py",
+      "sha256": "5e6b6c1827b67d01116e7200ff7bd9e539e213303d5905fb3d05359414ade381"
+    },
+    {
+      "bytes": 1354,
+      "git_blob": "ba7701624486fd37d20f0a473705e553d82838a4",
+      "repository_path": ".github/workflows/b08-bv-anchor-20261130.yml",
+      "sha256": "9b354808356343daa40f3c164c7b134c0e23ff05ff6173069cffcf7c1a255aa6"
+    },
+    {
+      "bytes": 3508,
+      "git_blob": "70243668d5722edf9e7b4619456a37fcbf0571f8",
+      "repository_path": "docs/maintenance/research_index.py",
+      "sha256": "7e4ceb7c43599589ca5394861e602b10cb0789785af6caeffc034c3a73f408c2"
+    }
+  ],
+  "complete_current_normalized_enclosure_proved": true,
+  "decision": "Accept the original-source reflection audit and explicit coherent whole-law enclosure with the actual current denominator; its symmetric interval contains zero. A useful signed anchor, endpoint bracket, determinant margin and original admissible residual remain open.",
+  "distinct_component_analytic_reviews": {
+    "haar": "reviews/haar_reflection_review.md",
+    "reflection": "reviews/reflection_haar_review.md"
+  },
+  "input_commit": "a3332e6d445366384854f5ca3e9ce80ce0f28ff1",
+  "input_tree": "1a7a69cf1cb888d6c0a810d61f577eb3deaec0c2",
+  "ledger_or_direct_ward_changed": false,
+  "maintenance_review": "reviews/anchor_maintenance_review.md",
+  "new_completion_credit": 0,
+  "new_diagnostic_method_groups": 0,
+  "original_admissible_small_ratio_sequence_certified": false,
+  "physical_determinant_margin_certified": false,
+  "physical_numerator_endpoints_established": false,
+  "physical_signed_anchor_certified": false,
+  "physical_signed_margin_certified": false,
+  "physical_tuning_certified": false,
+  "primary_scientific_method_groups": 1,
+  "remaining_adjoint_haar_signed_center_evaluated": false,
+  "reviewed_score": "1011/25",
+  "scope_document": "acceptance/acceptance_review.md",
+  "scope_reviewer": "ChatGPT, GPT-6 Astra Pro, /root/anchor_acceptance",
+  "scope_reviewer_contributions_disclosed": true,
+  "signed_scope_review": "reviews/anchor_scope_review.md",
+  "target_established": false,
+  "target_score": "809/20"
+}
