@@ -1,0 +1,109 @@
+{
+  "actual_ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "additional_primary_groups": 0,
+  "analytic_review": {
+    "CAR_dependency_separately_reviewed_by_root": true,
+    "actual_current_integrated_comparison_still_open": true,
+    "all_endpoint_and_leg_signs_checked": true,
+    "all_original_density_and_source_contacts_retained": true,
+    "both_boundary_characters_checked": true,
+    "complete_spatial_sum_before_density_CAR_bound": true,
+    "full_physical_bound_impossibility_claimed": false,
+    "relative_convolution_shortcut_disproved_on_original_physical_input": true
+  },
+  "author_primary_groups_replayed": 2,
+  "author_receipt_matches_readonly_replay": true,
+  "bindings": [
+    {
+      "bytes": 11107,
+      "path": "boundary/complete_boundary_kernel_envelope.md",
+      "sha256": "70f67c874700d971247a445538d606d56be600de25880e6c892dfc308cc83d16"
+    },
+    {
+      "bytes": 5926,
+      "path": "boundary/verify_complete_boundary_kernel_envelope.py",
+      "sha256": "2d6576e2e4d903889ccf2a356c9c51cdd869e14c9db206c8cf0b23247a9977a8"
+    },
+    {
+      "bytes": 15154,
+      "path": "normalization/exact_full_density_electric_car.md",
+      "sha256": "d7b1acfc994450be525d6b246e990c3c8d76f14a61a70b9058d8beedefccff9d"
+    },
+    {
+      "bytes": 1895,
+      "path": "boundary/complete_boundary_kernel_envelope_receipt.json",
+      "sha256": "9f1d07e03f99e9cf2fc4168346cd887f9af520cf4a9d5012aee154319d8e43db"
+    },
+    {
+      "bytes": 1736,
+      "path": "boundary/source_provenance.json",
+      "sha256": "14b5aab3b1fc7b22be346e75ba0a5d2aa799c943f3828bd8d906ca1c7037fb09"
+    },
+    {
+      "bytes": 4926,
+      "path": "reviews/current_margin_boundary_review.md",
+      "sha256": "b0d7527f988212b90d727a1c70d5cbe9ae74f610afb090fc6b1b62ce945a168f"
+    },
+    {
+      "bytes": 7271,
+      "path": "reviews/verify_current_margin_boundary_review.py",
+      "sha256": "c95373ec84dbf1e68c38e193342c1fc60ba98fd92525722bd90b733de0aeb22f"
+    },
+    {
+      "bytes": 12057,
+      "git_blob": "4ffde3daa0d7a00ab43bd0aa14212c9d36cf3ff8",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_marked_signal_20261129/boundary/actual_current_two_boundary_bound.md",
+      "sha256": "56fb604e0157869f37e018954f15d69c3de3d2a5069dcd61202b19dd37741bdb"
+    },
+    {
+      "bytes": 18023,
+      "git_blob": "fbcaf4d4f7c304e27e3294d43236f4d3d2773744",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_marked_signal_20261129/separator/inputs/finite_character_positive_weight.md",
+      "sha256": "5f6f96f8a5bda08720ac580f086fe72b44e7307eb056f5f773ddf7b9cab82f9b"
+    },
+    {
+      "bytes": 25170,
+      "git_blob": "5b013f1017b0f2960e0758a0222da8b881785814",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/anchor/complete_electric_commutator_anchor.md",
+      "sha256": "be3e8cf6eb276bfb83ce9e00784e1b99f8d5030a6ecb610ab84842a36445f1a4"
+    },
+    {
+      "bytes": 19903,
+      "git_blob": "eddae3d3af9da510eabd48447a34c2f4dde22093",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_joint_remainder_20261129/current/complete_marked_current_comparison.md",
+      "sha256": "73a06ba61750238b15a4fbed252dda12d960947680f32a12e090ca35c2a518fd"
+    },
+    {
+      "bytes": 26700,
+      "git_blob": "66532be1a93014eeb3805b2d0c54c19e3c024e89",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/weighted_wilson_source_transport.md",
+      "sha256": "431675e366fa36bee3a6ba0686e9388f0a81b6299e4a97d336c18e9901c5996d"
+    }
+  ],
+  "human_operator": "Li Botao",
+  "input_commit": "b3f27a4533d10ea48fdd60f83cb96bc6f76c6a4b",
+  "input_tree": "7938aede45f4573d44e70b93839ba2247a109e24",
+  "new_completion_credit": 0,
+  "review_checks": {
+    "all_three_original_color_derivatives_retained": true,
+    "complete_density_source_square_upper": "7776/(1+m) N^(-237)",
+    "complete_magnetic_weight_labels_checked": [
+      0,
+      1,
+      2,
+      62,
+      228,
+      229,
+      400
+    ],
+    "complete_source_coefficient_square_upper": "3888 N^(-237)",
+    "independent_arithmetic": "fractions.Fraction; no author algebra imported",
+    "physical_plaquette_test_lower": "3/73984",
+    "pointwise_boundary_upper": "9 N^(-120)",
+    "test_is_original_physical_input_not_actual_current": true
+  },
+  "review_inception_commit": "b3f27a4533d10ea48fdd60f83cb96bc6f76c6a4b",
+  "reviewed_author": "/root",
+  "reviewer": "/root/current_margin_audit",
+  "status": "passed"
+}

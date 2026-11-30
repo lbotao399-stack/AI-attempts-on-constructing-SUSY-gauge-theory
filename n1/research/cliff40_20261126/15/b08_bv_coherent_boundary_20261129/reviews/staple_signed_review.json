@@ -1,0 +1,104 @@
+{
+  "actual_possible_zero_set_identity_reviewed": true,
+  "additional_primary_groups": 0,
+  "all_period_affine_strictness_proof_reviewed": true,
+  "author_complete_occupation_states": 64,
+  "author_independent_history_pairs_per_period": 4096,
+  "author_primary_scientific_method_groups": 1,
+  "author_replay_command": "python3 -I -B verify_complete_thermal_origin_obstruction.py",
+  "author_replay_matches_entire_frozen_receipt": true,
+  "author_replay_output_sha256": "d2646fe7e215ab0632415f632eefd14c31c3248545b72f0841727a8f9411b5b7",
+  "author_spinor_outputs": 4,
+  "auxiliary_control_assigned_original_wilson_dictionary": false,
+  "bindings": [
+    {
+      "bytes": 15514,
+      "path": "signed/complete_thermal_origin_obstruction.md",
+      "sha256": "cc342f7c8ae6552987dda7dcec6f53b8c7421df157e570d13ee7e9f8a87cae36"
+    },
+    {
+      "bytes": 17068,
+      "path": "signed/verify_complete_thermal_origin_obstruction.py",
+      "sha256": "c988ed48a71338cd84aac63ad4182710df410a0b0aa617b29400da7d94f8d219"
+    },
+    {
+      "bytes": 3644,
+      "path": "signed/source_provenance.json",
+      "sha256": "a33bfa9396e2c4445e981559aabb09626d27c3d4904eed7167362067c0f3fe6f"
+    },
+    {
+      "bytes": 7851,
+      "path": "signed/complete_thermal_origin_obstruction_receipt.json",
+      "sha256": "d2646fe7e215ab0632415f632eefd14c31c3248545b72f0841727a8f9411b5b7"
+    },
+    {
+      "bytes": 15030,
+      "path": "signed/inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "bytes": 17273,
+      "path": "signed/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 21857,
+      "path": "signed/inputs/original_electric_magnetic_derivative_gram.md",
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df"
+    },
+    {
+      "bytes": 19760,
+      "path": "signed/inputs/full_electric_wronskian_control.md",
+      "sha256": "d2675396204dd1fd382b820fc09691776aa7c02344f1dd0ff1622749f9e3c56b"
+    },
+    {
+      "bytes": 13784,
+      "path": "signed/inputs/original_ward_common_zero_geometry.md",
+      "sha256": "acd66485703e2d4f2982a25d0f12f99d20a39f3c8066bb224a266f18043739ef"
+    },
+    {
+      "bytes": 15518,
+      "path": "signed/inputs/physical_current_two_time_bound.md",
+      "sha256": "6d964b992f4dbf152d2c28525bb596d714b7c7a8c4d456097434d232b816d445"
+    },
+    {
+      "bytes": 18752,
+      "path": "signed/inputs/verify_full_electric_wronskian_control.py",
+      "sha256": "1cf0c0575511785114f1b755554ceac694bdb80a180f6562d859d700df5784e6"
+    }
+  ],
+  "date": "29 November 2026, America/New_York",
+  "decision": "accept_exact_auxiliary_implication_control_and_conditional_physical_identity",
+  "human_operator": "Li Botao",
+  "independent_checks": {
+    "additional_primary_groups": 0,
+    "all_nonzero_real_combinations_have_at_least_two_frequencies": true,
+    "all_period_distinct_coefficient_bounds": [
+      "0<first<512/729<1",
+      "second=-1",
+      "third>390625/118098>3"
+    ],
+    "auxiliary_control_only": true,
+    "both_full_thermal_orientations_cancel_symbolically": true,
+    "both_original_inverse_readout_identities": true,
+    "complete_derivative_gram_determinant_pair_sum": true,
+    "complete_self_wronskian_pair_sum": true,
+    "possible_zero_set_margin_sign": "delta/W>=1/4 under unproved inequality (4)"
+  },
+  "input_commit": "b3f27a4533d10ea48fdd60f83cb96bc6f76c6a4b",
+  "input_tree": "7938aede45f4573d44e70b93839ba2247a109e24",
+  "new_completion_credit": 0,
+  "original_admissible_small_ratio_family_certified": false,
+  "original_source_pins_matched_input_tree": 7,
+  "physical_determinant_margin_certified": false,
+  "physical_integrated_origin_exclusion_certified": false,
+  "physical_numerator_endpoints_certified": false,
+  "proposed_actual_source_inequality_4_proved": false,
+  "review_document_sha256": "6f4927f2edfe5328f33dfcf6e8461997b645522ccfec71c3c1e0c493f9819df9",
+  "review_kind": "Distinct noncontributor internal AI analytic review and read-only replay; not external human refereeing or formal proof verification.",
+  "review_verifier_sha256": "601610b3478f7e31056244b1aa911636ea37a725e2bea39626c06ab53a8d8ad7",
+  "reviewed_author": "ChatGPT, GPT-6 Astra Pro, /root/signed_acceptance",
+  "reviewed_score": "1011/25=40.44",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/staple_tensor_extension",
+  "ward_ledger_criteria_unchanged": true
+}

@@ -1,0 +1,40 @@
+{
+  "author": {
+    "agent": "/root/current_margin_audit",
+    "human_operator": "Li Botao",
+    "system": "ChatGPT, GPT-6 Astra Pro"
+  },
+  "input_commit": "b3f27a4533d10ea48fdd60f83cb96bc6f76c6a4b",
+  "input_tree": "7938aede45f4573d44e70b93839ba2247a109e24",
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "sources": [
+    {
+      "bytes": 23939,
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "local": "inputs/source_transfer_theorem.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/source_transfer_theorem.md",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "bytes": 8683,
+      "git_blob": "23fdfe029212e1ea07a638a82aeb67a2a63dc7e4",
+      "local": "inputs/thermal_response.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/thermal_response.md",
+      "sha256": "698530ada155de378f8d253223a01626a196038f6cdda30c37fde86f7c2e4e31"
+    },
+    {
+      "bytes": 25170,
+      "git_blob": "5b013f1017b0f2960e0758a0222da8b881785814",
+      "local": "inputs/complete_electric_commutator_anchor.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_joint_remainder_20261129/current/inputs/complete_electric_commutator_anchor.md",
+      "sha256": "be3e8cf6eb276bfb83ce9e00784e1b99f8d5030a6ecb610ab84842a36445f1a4"
+    },
+    {
+      "bytes": 22260,
+      "git_blob": "6ddfebdf8bf9503cf610cc08bca8af00546bdbca",
+      "local": "inputs/actual_current_logarithmic_normalization.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/normalization/actual_current_logarithmic_normalization.md",
+      "sha256": "1fec807efe643cbd79644f564f2e6354aa1089f536d3b9082c19aa7e597f38cc"
+    }
+  ]
+}

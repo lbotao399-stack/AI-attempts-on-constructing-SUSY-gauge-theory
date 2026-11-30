@@ -1,0 +1,155 @@
+{
+  "actual_c2_normalization_replaced": false,
+  "complete_input_tree_leaves": 4279,
+  "direct_ward": {
+    "branch": "work/149-adjoint-force-20261129",
+    "changed": false,
+    "head": "9696f48a5e17299b1bb838ff9c895072f864f1db",
+    "pr": 227
+  },
+  "inherited_repository_inputs": [
+    {
+      "bytes": 26700,
+      "git_blob": "66532be1a93014eeb3805b2d0c54c19e3c024e89",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/weighted_wilson_source_transport.md",
+      "sha256": "431675e366fa36bee3a6ba0686e9388f0a81b6299e4a97d336c18e9901c5996d"
+    },
+    {
+      "bytes": 19903,
+      "git_blob": "eddae3d3af9da510eabd48447a34c2f4dde22093",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_joint_remainder_20261129/current/complete_marked_current_comparison.md",
+      "sha256": "73a06ba61750238b15a4fbed252dda12d960947680f32a12e090ca35c2a518fd"
+    },
+    {
+      "bytes": 25170,
+      "git_blob": "5b013f1017b0f2960e0758a0222da8b881785814",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_joint_remainder_20261129/current/inputs/complete_electric_commutator_anchor.md",
+      "sha256": "be3e8cf6eb276bfb83ce9e00784e1b99f8d5030a6ecb610ab84842a36445f1a4"
+    },
+    {
+      "bytes": 12057,
+      "git_blob": "4ffde3daa0d7a00ab43bd0aa14212c9d36cf3ff8",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_marked_signal_20261129/boundary/actual_current_two_boundary_bound.md",
+      "sha256": "56fb604e0157869f37e018954f15d69c3de3d2a5069dcd61202b19dd37741bdb"
+    },
+    {
+      "bytes": 18023,
+      "git_blob": "fbcaf4d4f7c304e27e3294d43236f4d3d2773744",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_marked_signal_20261129/separator/inputs/finite_character_positive_weight.md",
+      "sha256": "5f6f96f8a5bda08720ac580f086fe72b44e7307eb056f5f773ddf7b9cab82f9b"
+    },
+    {
+      "bytes": 25170,
+      "git_blob": "5b013f1017b0f2960e0758a0222da8b881785814",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/anchor/complete_electric_commutator_anchor.md",
+      "sha256": "be3e8cf6eb276bfb83ce9e00784e1b99f8d5030a6ecb610ab84842a36445f1a4"
+    }
+  ],
+  "input_commit": "b3f27a4533d10ea48fdd60f83cb96bc6f76c6a4b",
+  "input_tree": "7938aede45f4573d44e70b93839ba2247a109e24",
+  "new_completion_credit": 0,
+  "original_physical_source_replaced": false,
+  "original_source_paths": 16,
+  "protected_original_files": [
+    {
+      "bytes": 1780354,
+      "git_blob": "907edb7ca9bf348b5ca547bb87503470527a657d",
+      "path": "n1/milestones/ledger.json",
+      "sha256": "fd8d4af58a233870fd3957636a801ab80639591d13c56aea4213d31c8b14297e"
+    },
+    {
+      "bytes": 15408,
+      "git_blob": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+      "path": "n1/milestones/B08_refinement_1_5.md",
+      "sha256": "38143a323e75d2f868cf3577ba5c2b6122204baf823ff10b6aee791e19d967b0"
+    },
+    {
+      "bytes": 19935,
+      "git_blob": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "path": "coordination/assessment.json",
+      "sha256": "f0f123fa53f33598a67d0107a0eca899552d0a9cd756d60f76f276d54f7ed56c"
+    }
+  ],
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "reviewed_score": "1011/25",
+  "source_copies": [
+    {
+      "bytes": 22260,
+      "copy": "normalization/inputs/actual_current_logarithmic_normalization.md",
+      "git_blob": "6ddfebdf8bf9503cf610cc08bca8af00546bdbca",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/normalization/actual_current_logarithmic_normalization.md",
+      "sha256": "1fec807efe643cbd79644f564f2e6354aa1089f536d3b9082c19aa7e597f38cc"
+    },
+    {
+      "bytes": 25170,
+      "copy": "normalization/inputs/complete_electric_commutator_anchor.md",
+      "git_blob": "5b013f1017b0f2960e0758a0222da8b881785814",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_joint_remainder_20261129/current/inputs/complete_electric_commutator_anchor.md",
+      "sha256": "be3e8cf6eb276bfb83ce9e00784e1b99f8d5030a6ecb610ab84842a36445f1a4"
+    },
+    {
+      "bytes": 23939,
+      "copy": "normalization/inputs/source_transfer_theorem.md",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/source_transfer_theorem.md",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "bytes": 8683,
+      "copy": "normalization/inputs/thermal_response.md",
+      "git_blob": "23fdfe029212e1ea07a638a82aeb67a2a63dc7e4",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/thermal_response.md",
+      "sha256": "698530ada155de378f8d253223a01626a196038f6cdda30c37fde86f7c2e4e31"
+    },
+    {
+      "bytes": 17273,
+      "copy": "signed/inputs/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_marked_signal_20261129/separator/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 19760,
+      "copy": "signed/inputs/full_electric_wronskian_control.md",
+      "git_blob": "139a31fd2e2d88c5f52b09393a306757fc59adee",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/sources/full_electric_wronskian_control.md",
+      "sha256": "d2675396204dd1fd382b820fc09691776aa7c02344f1dd0ff1622749f9e3c56b"
+    },
+    {
+      "bytes": 15030,
+      "copy": "signed/inputs/original_condition.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_marked_signal_20261129/separator/inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "bytes": 21857,
+      "copy": "signed/inputs/original_electric_magnetic_derivative_gram.md",
+      "git_blob": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md",
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df"
+    },
+    {
+      "bytes": 13784,
+      "copy": "signed/inputs/original_ward_common_zero_geometry.md",
+      "git_blob": "878b4443251dbf02417eccb338b9781de718b051",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/original_ward_common_zero_geometry.md",
+      "sha256": "acd66485703e2d4f2982a25d0f12f99d20a39f3c8066bb224a266f18043739ef"
+    },
+    {
+      "bytes": 15518,
+      "copy": "signed/inputs/physical_current_two_time_bound.md",
+      "git_blob": "7c9295241c1d17c75791f9d1cacf8eaf2e4f1109",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_finite_response/signal/physical_current_two_time_bound.md",
+      "sha256": "6d964b992f4dbf152d2c28525bb596d714b7c7a8c4d456097434d232b816d445"
+    },
+    {
+      "bytes": 18752,
+      "copy": "signed/inputs/verify_full_electric_wronskian_control.py",
+      "git_blob": "77474c25697ea9cb0794db1ed9ebd0e313fa6553",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_critical_control/signal/verify_full_electric_wronskian_control.py",
+      "sha256": "1cf0c0575511785114f1b755554ceac694bdb80a180f6562d859d700df5784e6"
+    }
+  ],
+  "unique_original_source_blobs": 15
+}

@@ -1,0 +1,239 @@
+{
+  "aggregate_input_bindings_checked": 17,
+  "aggregate_provenance_sha256": "6a0f5ab5dde492e4748d35d67a8d3cd0112d02d81e2817ceecfe89d2bbe0248a",
+  "assessment_changed": false,
+  "atomic_leaves": 86,
+  "b08_3_leaves": [
+    {
+      "id": "B08.3.1",
+      "weight": "1/100",
+      "wilson_status": "complete"
+    },
+    {
+      "id": "B08.3.2",
+      "weight": "1/100",
+      "wilson_status": "complete"
+    },
+    {
+      "id": "B08.3.3",
+      "weight": "1/25",
+      "wilson_status": "open"
+    },
+    {
+      "id": "B08.3.4",
+      "weight": "1/25",
+      "wilson_status": "open"
+    },
+    {
+      "id": "B08.3.5",
+      "weight": "2/25",
+      "wilson_status": "open"
+    },
+    {
+      "id": "B08.3.6",
+      "weight": "1/50",
+      "wilson_status": "complete"
+    }
+  ],
+  "b08_3_original_remaining_criteria": [
+    {
+      "id": "B08.3.3",
+      "original_acceptance": [
+        "On one declared actual construction family with the common coupling data fixed, prove a strictly negative complete original physical numerator at the declared lower side of each required mass-search interval, for every required cutoff. Supply strict margins with sufficient cutoff dependence for their stated use.",
+        "The lower and upper search sides must belong to the same nonempty verified parameter interval and the same original physical coupling constraint. A constant K0, if used in g_N^2=K0/log N, is fixed once for the entire family and all children; it may not shrink with N or be chosen independently for this side. A finite prefix may be treated separately only if the whole declared required regulator set is covered.",
+        "Retain the complete signed gauge/Majorana law, all original current terms and every independent integration in P. Ordered reference signs, fixed-period weak-coupling neighborhoods, an unproved relative-current hypothesis or an auxiliary scalar sign do not complete this child.",
+        "If a fixed physical output coupling is prescribed, establish this negative signal on an actual mass search that already satisfies that same coupling constraint; a different held-fixed bare parameter does not qualify.",
+        "A separately reviewed proof of every unchanged original B08.3 acceptance, scope and route-specific clause discharges this child directly. This includes a complete controlled-residual construction without endpoint signs, exact roots, uniqueness, an electric/magnetic comparison or the particular source arguments described here. No new restriction is placed on a proved equivalent physical mass prescription."
+      ],
+      "title": "Actual negative-side physical tuning signal on the common family",
+      "weight": "1/25",
+      "wilson_status": "open"
+    },
+    {
+      "id": "B08.3.4",
+      "original_acceptance": [
+        "On exactly the construction family, coupling data and paired mass-search intervals declared for B08.3.3, prove a strictly positive complete original physical numerator at the declared upper side of every required interval. Supply strict margins with sufficient cutoff dependence for their stated use.",
+        "Use the same fixed positive K0 if that running-family parameter is chosen, the same full physical prescription and the same prescribed output coupling if present. Independent upper-side couplings or cutoff-dependent weakening do not qualify. The two sides must be ordered within one actual search interval.",
+        "Retain every field, source, clover term, thermal image and independent integration. An ordered reference endpoint, finite-period weak-coupling nonvanishing, a conditional comparison lemma or positivity of the source-free partition alone does not complete this actual sign statement.",
+        "A separately reviewed proof of every unchanged original B08.3 acceptance, scope and route-specific clause discharges this child directly. This includes a complete controlled-residual construction without endpoint signs, exact roots, uniqueness, an electric/magnetic comparison or the particular source arguments described here. No new restriction is placed on a proved equivalent physical mass prescription."
+      ],
+      "title": "Actual positive-side physical tuning signal on the common family",
+      "weight": "1/25",
+      "wilson_status": "open"
+    },
+    {
+      "id": "B08.3.5",
+      "original_acceptance": [
+        "Supply every remaining unchanged original B08.3 clause on the same complete physical family. Construct actual masses at every required regulator and the specified physical coupling, inside verified parameter domains, with either exact original physical mass zero or quantified residuals whose product with N tends to zero on the required Wilson sequence.",
+        "If using B08.3.3-B08.3.4, use the actual complete real continuous numerator to obtain its zeros and prove that a chosen zero is admissible for the original quotient, or produce nearby regular residual witnesses with the required physical limiting rate. A common numerator/denominator zero is not an admissible root. A theorem about an empty or only hypothetical critical zero set does not complete this child.",
+        "Provide all existence and response estimates actually used by the chosen construction, at the same actual coupling. If a fixed physical output coupling is prescribed, establish simultaneous mass/coupling solvability. Preserve all original source, defect, normalization and physical-unit terms. A named auxiliary coordinate root is insufficient without its proved exact physical relation.",
+        "For a residual construction, retain the full limiting quantifiers: for every positive physical precision, all sufficiently large required cutoffs admit a regular mass with smaller N-scaled mass, together with the actual choices or effective selection data the chosen construction needs. No prescribed stronger rate, uniqueness, nonzero tuning slope, uniformly bounded mixing, physical gap or exact root at every cutoff is added.",
+        "Uniform compatibility of the chosen masses as an interacting trajectory, and their full critical locality/source identification, remain B08.4 and B08.5. They are neither silently required here nor discharged by this child.",
+        "A separately reviewed proof of every unchanged original B08.3 acceptance, scope and route-specific clause discharges this child directly. This includes a complete controlled-residual construction without endpoint signs, exact roots, uniqueness, an electric/magnetic comparison or the particular source arguments described here. No new restriction is placed on a proved equivalent physical mass prescription."
+      ],
+      "title": "Admissible actual tuning and every remaining physical existence quantifier",
+      "weight": "2/25",
+      "wilson_status": "open"
+    }
+  ],
+  "bv_qme_and_direct_ward_histories_merged": false,
+  "canonical_protected_sources": [
+    {
+      "bytes": 1780354,
+      "git_blob": "907edb7ca9bf348b5ca547bb87503470527a657d",
+      "repository_path": "n1/milestones/ledger.json",
+      "sha256": "fd8d4af58a233870fd3957636a801ab80639591d13c56aea4213d31c8b14297e"
+    },
+    {
+      "bytes": 15408,
+      "git_blob": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+      "repository_path": "n1/milestones/B08_refinement_1_5.md",
+      "sha256": "38143a323e75d2f868cf3577ba5c2b6122204baf823ff10b6aee791e19d967b0"
+    },
+    {
+      "bytes": 19935,
+      "git_blob": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "repository_path": "coordination/assessment.json",
+      "sha256": "f0f123fa53f33598a67d0107a0eca899552d0a9cd756d60f76f276d54f7ed56c"
+    }
+  ],
+  "criteria_changed": false,
+  "direct_ward_changed": false,
+  "distinct_input_blobs": 15,
+  "distinct_input_paths": 16,
+  "human_operator": "Li Botao",
+  "inherited_repository_inputs_checked": 6,
+  "input_commit": "b3f27a4533d10ea48fdd60f83cb96bc6f76c6a4b",
+  "input_copies_checked": 11,
+  "input_declarations_checked": 17,
+  "input_tree": "7938aede45f4573d44e70b93839ba2247a109e24",
+  "input_tree_source": "Fresh complete GitHub PR233 tree retrieved by the coordinator. Protected file contents and PR233/PR227 live metadata were independently fetched by this reviewer; their Git blob IDs were computed directly from the full fresh UTF-8 responses.",
+  "inputs": [
+    {
+      "bytes": 22260,
+      "copied_path": "normalization/inputs/actual_current_logarithmic_normalization.md",
+      "git_blob": "6ddfebdf8bf9503cf610cc08bca8af00546bdbca",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/normalization/actual_current_logarithmic_normalization.md",
+      "sha256": "1fec807efe643cbd79644f564f2e6354aa1089f536d3b9082c19aa7e597f38cc"
+    },
+    {
+      "bytes": 25170,
+      "copied_path": "normalization/inputs/complete_electric_commutator_anchor.md",
+      "git_blob": "5b013f1017b0f2960e0758a0222da8b881785814",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_joint_remainder_20261129/current/inputs/complete_electric_commutator_anchor.md",
+      "sha256": "be3e8cf6eb276bfb83ce9e00784e1b99f8d5030a6ecb610ab84842a36445f1a4"
+    },
+    {
+      "bytes": 23939,
+      "copied_path": "normalization/inputs/source_transfer_theorem.md",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/source_transfer_theorem.md",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "bytes": 8683,
+      "copied_path": "normalization/inputs/thermal_response.md",
+      "git_blob": "23fdfe029212e1ea07a638a82aeb67a2a63dc7e4",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/thermal_response.md",
+      "sha256": "698530ada155de378f8d253223a01626a196038f6cdda30c37fde86f7c2e4e31"
+    },
+    {
+      "bytes": 17273,
+      "copied_path": "signed/inputs/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_marked_signal_20261129/separator/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 19760,
+      "copied_path": "signed/inputs/full_electric_wronskian_control.md",
+      "git_blob": "139a31fd2e2d88c5f52b09393a306757fc59adee",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/sources/full_electric_wronskian_control.md",
+      "sha256": "d2675396204dd1fd382b820fc09691776aa7c02344f1dd0ff1622749f9e3c56b"
+    },
+    {
+      "bytes": 15030,
+      "copied_path": "signed/inputs/original_condition.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_marked_signal_20261129/separator/inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "bytes": 21857,
+      "copied_path": "signed/inputs/original_electric_magnetic_derivative_gram.md",
+      "git_blob": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md",
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df"
+    },
+    {
+      "bytes": 13784,
+      "copied_path": "signed/inputs/original_ward_common_zero_geometry.md",
+      "git_blob": "878b4443251dbf02417eccb338b9781de718b051",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/original_ward_common_zero_geometry.md",
+      "sha256": "acd66485703e2d4f2982a25d0f12f99d20a39f3c8066bb224a266f18043739ef"
+    },
+    {
+      "bytes": 15518,
+      "copied_path": "signed/inputs/physical_current_two_time_bound.md",
+      "git_blob": "7c9295241c1d17c75791f9d1cacf8eaf2e4f1109",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_finite_response/signal/physical_current_two_time_bound.md",
+      "sha256": "6d964b992f4dbf152d2c28525bb596d714b7c7a8c4d456097434d232b816d445"
+    },
+    {
+      "bytes": 18752,
+      "copied_path": "signed/inputs/verify_full_electric_wronskian_control.py",
+      "git_blob": "77474c25697ea9cb0794db1ed9ebd0e313fa6553",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_critical_control/signal/verify_full_electric_wronskian_control.py",
+      "sha256": "1cf0c0575511785114f1b755554ceac694bdb80a180f6562d859d700df5784e6"
+    },
+    {
+      "bytes": 26700,
+      "git_blob": "66532be1a93014eeb3805b2d0c54c19e3c024e89",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/weighted_wilson_source_transport.md",
+      "sha256": "431675e366fa36bee3a6ba0686e9388f0a81b6299e4a97d336c18e9901c5996d"
+    },
+    {
+      "bytes": 19903,
+      "git_blob": "eddae3d3af9da510eabd48447a34c2f4dde22093",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_joint_remainder_20261129/current/complete_marked_current_comparison.md",
+      "sha256": "73a06ba61750238b15a4fbed252dda12d960947680f32a12e090ca35c2a518fd"
+    },
+    {
+      "bytes": 25170,
+      "git_blob": "5b013f1017b0f2960e0758a0222da8b881785814",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_joint_remainder_20261129/current/inputs/complete_electric_commutator_anchor.md",
+      "sha256": "be3e8cf6eb276bfb83ce9e00784e1b99f8d5030a6ecb610ab84842a36445f1a4"
+    },
+    {
+      "bytes": 12057,
+      "git_blob": "4ffde3daa0d7a00ab43bd0aa14212c9d36cf3ff8",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_marked_signal_20261129/boundary/actual_current_two_boundary_bound.md",
+      "sha256": "56fb604e0157869f37e018954f15d69c3de3d2a5069dcd61202b19dd37741bdb"
+    },
+    {
+      "bytes": 18023,
+      "git_blob": "fbcaf4d4f7c304e27e3294d43236f4d3d2773744",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_marked_signal_20261129/separator/inputs/finite_character_positive_weight.md",
+      "sha256": "5f6f96f8a5bda08720ac580f086fe72b44e7307eb056f5f773ddf7b9cab82f9b"
+    },
+    {
+      "bytes": 25170,
+      "git_blob": "5b013f1017b0f2960e0758a0222da8b881785814",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/anchor/complete_electric_commutator_anchor.md",
+      "sha256": "be3e8cf6eb276bfb83ce9e00784e1b99f8d5030a6ecb610ab84842a36445f1a4"
+    }
+  ],
+  "ledger_changed": false,
+  "new_completion_credit": 0,
+  "review_date": "29 November 2026, America/New_York",
+  "reviewed_score": "1011/25",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/signed_acceptance",
+  "route_totals": {
+    "native_corners": "26",
+    "native_original": "25",
+    "wilson_majorana": "1011/25"
+  },
+  "source_inventory_status": "complete",
+  "target_established": false,
+  "target_score": "809/20"
+}

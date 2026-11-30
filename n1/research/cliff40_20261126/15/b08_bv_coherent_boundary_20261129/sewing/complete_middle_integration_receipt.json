@@ -1,0 +1,67 @@
+{
+  "actual_ai": "ChatGPT, GPT-6 Astra Pro, /root/staple_tensor_extension",
+  "actual_c2_relative_thermal_boundary_bound_certified": false,
+  "analytic_spatial_source_metric_summability_proved": true,
+  "analytic_whole_middle_integration_inequality_proved": true,
+  "companion_proofs_checked": 2,
+  "groups": [
+    {
+      "matrix_covariance": {
+        "all_cross_node_products_retained": true,
+        "complete_source_rows": 4,
+        "densities_do_not_commute": true,
+        "fixture_is_only_universal_matrix_algebra": true,
+        "matrix_integration_nodes": 2,
+        "nonzero_residual_determinant": "37336416583/78243278400",
+        "nonzero_residual_trace": "67883/34965",
+        "squared_residual_identity": true
+      },
+      "name": "full_density_middle_covariance_and_ordered_spatial_sewing",
+      "ordered_legs": {
+        "all_four_rows_checked": true,
+        "both_ordered_legs_retained": true,
+        "complete_boundary_mark_adjoint": "-C gamma0",
+        "full_pointwise_electric_adjoint": "+C gamma0",
+        "opposite_kernel_signs_become_same_operator_sign": true,
+        "thermal_norm_relation_swaps_both_arcs": true
+      },
+      "passed": true,
+      "spatial_metric": {
+        "complete_integrated_source_constant": "7776/(1+m)",
+        "complete_three_color_transport_checked": true,
+        "entire_ordered_path_mass_at_length_r": "3^r/(m+4)^(r+1)",
+        "entire_row_sum_bound": "1/(1+m)",
+        "mass_uniform_integrated_source_constant": "20155392/2591",
+        "mass_uniform_tail_bound": "(2592/2591)*(7776/10367)^R",
+        "translation_multiplicities": [
+          {
+            "N": 36,
+            "all_ordered_spatial_pairs": 2176782336,
+            "exact_translates_per_displacement": 46656,
+            "spatial_displacements": 46656
+          },
+          {
+            "N": 39,
+            "all_ordered_spatial_pairs": 3518743761,
+            "exact_translates_per_displacement": 59319,
+            "spatial_displacements": 59319
+          }
+        ]
+      }
+    }
+  ],
+  "human_operator": "Li Botao",
+  "input_commit": "b3f27a4533d10ea48fdd60f83cb96bc6f76c6a4b",
+  "input_tree": "7938aede45f4573d44e70b93839ba2247a109e24",
+  "new_completion_credit": 0,
+  "original_inputs_checked": 5,
+  "passed": true,
+  "physical_interacting_gauge_integrals_numerically_evaluated": 0,
+  "physical_signed_endpoint_or_determinant_certified": false,
+  "primary_exact_method_groups": 1,
+  "proof_sha256": "cb00864703c554099ca76c213d144a00480082f14d759c241ba89974528fa4a5",
+  "reviewed_score": "1011/25=40.44",
+  "script_sha256": "eded909ef3bab7047972a9d039a7274bb4c3d78c68ee12fa0c34476dc23ac687",
+  "source_provenance_sha256": "58b7e15e17214b424ad89bb324ef39053acabc31fb64bde6d6decae0e4ec79db",
+  "sympy_version": "1.14.0"
+}

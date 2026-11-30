@@ -1,0 +1,41 @@
+{
+  "actual_ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "actual_c2_normalization_replaced": false,
+  "author": "/root",
+  "command": "python -I -B n1/research/cliff40_20261126/15/b08_bv_coherent_boundary_20261129/boundary/verify_complete_boundary_kernel_envelope.py --write-receipt",
+  "complete_marked_error_relative_bound_certified": false,
+  "groups": {
+    "complete_kernel_and_density_source_bound": {
+      "all_labels_character_gradient_casimir": "n(n+2)(n+1)^2/4",
+      "both_boundary_characters_retained": true,
+      "complete_density_CAR_upper": "7776/(1+m)*N^(-237)",
+      "complete_source_coefficient_square_upper": "3888*N^(-237)",
+      "kernel_coefficient_upper": "69/8",
+      "mass_uniform_density_CAR_upper": "20155392/2591*N^(-237)",
+      "original_one_link_relative_kernel_upper": "9*N^(-120)",
+      "passed": true
+    },
+    "original_physical_convolution_test": {
+      "exact_squared_norm": "J*(J+2)/(16*(J+1)^2)*(I_(J+2)/I_(J+1))^2",
+      "original_gauge_invariant_test": "complete_label_J_plaquette_character_times_full_canonical_vacuum",
+      "passed": true,
+      "physical_current_used_as_test": false,
+      "physical_integrated_bound_ruled_out": false,
+      "strict_volume_independent_lower": "3/73984"
+    }
+  },
+  "human_operator": "Li Botao",
+  "input_commit": "b3f27a4533d10ea48fdd60f83cb96bc6f76c6a4b",
+  "input_tree": "7938aede45f4573d44e70b93839ba2247a109e24",
+  "new_completion_credit": 0,
+  "passed": true,
+  "physical_haar_integrals_evaluated": 0,
+  "physical_numerator_endpoints_established": false,
+  "physical_origin_exclusion_certified": false,
+  "primary_exact_method_groups": 2,
+  "program_sha256": "2d6576e2e4d903889ccf2a356c9c51cdd869e14c9db206c8cf0b23247a9977a8",
+  "proof_sha256": "70f67c874700d971247a445538d606d56be600de25880e6c892dfc308cc83d16",
+  "python_version": "3.12.14",
+  "source_files_checked": 5,
+  "sympy_version": "1.14.0"
+}

@@ -1,0 +1,113 @@
+{
+  "additional_primary_groups": 0,
+  "all_middle_field_cross_products_retained": true,
+  "analytic_spatial_source_metric_summability_accepted": true,
+  "analytic_whole_middle_integration_inequality_accepted": true,
+  "arc_interchange_not_same_cut_equality_checked": true,
+  "bindings": [
+    {
+      "bytes": 16034,
+      "git_blob": "0c0330a1b1a3cf64ec8689063fb42e6647e02f7d",
+      "path": "sewing/complete_middle_integration_and_thermal_gram.md",
+      "sha256": "cb00864703c554099ca76c213d144a00480082f14d759c241ba89974528fa4a5"
+    },
+    {
+      "bytes": 10738,
+      "git_blob": "825d918b7b6e04ed9986ee211b98ec6543577310",
+      "path": "sewing/verify_complete_middle_integration.py",
+      "sha256": "eded909ef3bab7047972a9d039a7274bb4c3d78c68ee12fa0c34476dc23ac687"
+    },
+    {
+      "bytes": 2644,
+      "git_blob": "74511f78090216b0a2797b9956f4f13dcc89a801",
+      "path": "sewing/source_provenance.json",
+      "sha256": "58b7e15e17214b424ad89bb324ef39053acabc31fb64bde6d6decae0e4ec79db"
+    },
+    {
+      "bytes": 2767,
+      "git_blob": "265024f7fd29908711086979060b408635284581",
+      "path": "sewing/complete_middle_integration_receipt.json",
+      "sha256": "66f55f8ed26e475f6ac9028ed6930694c1cdbc624b480d2c20abdb31f289ca84"
+    },
+    {
+      "bytes": 15154,
+      "git_blob": "3eff2221a25d34ffaae07e71022a7518de9c9c62",
+      "path": "normalization/exact_full_density_electric_car.md",
+      "sha256": "d7b1acfc994450be525d6b246e990c3c8d76f14a61a70b9058d8beedefccff9d"
+    },
+    {
+      "bytes": 11107,
+      "git_blob": "378403c4d994715ec4e71f5291d5f6e4857f038e",
+      "path": "boundary/complete_boundary_kernel_envelope.md",
+      "sha256": "70f67c874700d971247a445538d606d56be600de25880e6c892dfc308cc83d16"
+    },
+    {
+      "bytes": 23939,
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "path": "normalization/inputs/source_transfer_theorem.md",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "bytes": 8683,
+      "git_blob": "23fdfe029212e1ea07a638a82aeb67a2a63dc7e4",
+      "path": "normalization/inputs/thermal_response.md",
+      "sha256": "698530ada155de378f8d253223a01626a196038f6cdda30c37fde86f7c2e4e31"
+    },
+    {
+      "bytes": 25170,
+      "git_blob": "5b013f1017b0f2960e0758a0222da8b881785814",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_joint_remainder_20261129/current/inputs/complete_electric_commutator_anchor.md",
+      "sha256": "be3e8cf6eb276bfb83ce9e00784e1b99f8d5030a6ecb610ab84842a36445f1a4"
+    },
+    {
+      "bytes": 19903,
+      "git_blob": "eddae3d3af9da510eabd48447a34c2f4dde22093",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_joint_remainder_20261129/current/complete_marked_current_comparison.md",
+      "sha256": "73a06ba61750238b15a4fbed252dda12d960947680f32a12e090ca35c2a518fd"
+    },
+    {
+      "bytes": 12057,
+      "git_blob": "4ffde3daa0d7a00ab43bd0aa14212c9d36cf3ff8",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_marked_signal_20261129/boundary/actual_current_two_boundary_bound.md",
+      "sha256": "56fb604e0157869f37e018954f15d69c3de3d2a5069dcd61202b19dd37741bdb"
+    }
+  ],
+  "both_ordered_boundary_legs_and_mixed_terms_retained": true,
+  "complete_source_and_both_character_boundaries_retained": true,
+  "criteria_changed": false,
+  "decision": "accept_complete_middle_density_covariance_and_ordered_thermal_sewing_with_stated_scope",
+  "full_displacement_sum_retained": true,
+  "human_operator": "Li Botao",
+  "input_commit": "b3f27a4533d10ea48fdd60f83cb96bc6f76c6a4b",
+  "input_tree": "7938aede45f4573d44e70b93839ba2247a109e24",
+  "new_completion_credit": 0,
+  "noncommuting_density_order_checked": true,
+  "one_slice_spatial_summability_promoted_to_thermal_clustering": false,
+  "original_actual_current_divisor_preserved": true,
+  "original_admissible_small_ratio_family_certified": false,
+  "physical_current_margin_certified": false,
+  "physical_determinant_margin_certified": false,
+  "physical_interacting_haar_centers_evaluated": 0,
+  "physical_numerator_endpoints_established": false,
+  "physical_origin_exclusion_certified": false,
+  "physical_tuning_certified": false,
+  "pointwise_middle_inverse_promoted_to_convolution_inverse": false,
+  "primary_scientific_method_groups_reviewed": 1,
+  "read_only_replay": {
+    "actual_c2_relative_thermal_boundary_bound_certified": false,
+    "command": "python3 -I -B n1/research/cliff40_20261126/15/b08_bv_coherent_boundary_20261129/sewing/verify_complete_middle_integration.py",
+    "companion_proofs_checked": 2,
+    "exit_code": 0,
+    "original_inputs_checked": 5,
+    "passed": true,
+    "primary_exact_method_groups": 1
+  },
+  "review_date": "29 November 2026, America/New_York",
+  "review_document_sha256": "5d0bb8b575520b4ce88942c00d3c9969d9f418feabf183b2101d206a5f171de5",
+  "review_kind": "Distinct noncontributor internal AI analytic review and read-only frozen-receipt replay; not external human refereeing or formal proof verification.",
+  "reviewed_author": "ChatGPT, GPT-6 Astra Pro, /root/staple_tensor_extension",
+  "reviewed_score": "1011/25",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/signed_acceptance",
+  "source_input_blobs_matched_to_complete_input_tree": 5,
+  "ward_and_ledger_unchanged": true
+}

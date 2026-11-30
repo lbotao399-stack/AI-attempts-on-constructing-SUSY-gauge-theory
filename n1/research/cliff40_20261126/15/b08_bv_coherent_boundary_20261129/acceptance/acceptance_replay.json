@@ -1,0 +1,132 @@
+{
+  "acceptance_preflight": {
+    "command_kind": "Import the frozen packet gate under python3 -I -B and call check_original_sources, check_reviews, check_receipts",
+    "distinct_original_git_blobs": 15,
+    "distinct_original_source_paths": 16,
+    "distinct_review_hash_bindings": 44,
+    "exit_code": 0,
+    "gate": "verify_packet.py",
+    "gate_sha256": "b6ba60da79346eef594efc471ac54fa5fef46ea4fba205019c4d99d13f2f7900",
+    "inherited_repository_inputs": 6,
+    "performed_by": "/root/signed_acceptance",
+    "protected_original_files": 3,
+    "receipt_groups_by_component": {
+      "boundary": 2,
+      "normalization": 1,
+      "sewing": 1,
+      "signed": 1
+    },
+    "source_copies": 11
+  },
+  "acceptance_reviewer": "ChatGPT, GPT-6 Astra Pro, /root/signed_acceptance",
+  "additional_primary_groups": 0,
+  "complete_physical_current_margin_certified": false,
+  "final_manifest_gate": "The coordinator generates and replays the complete manifest gate after these acceptance files are frozen. That later execution is not claimed in this record.",
+  "hosted_execution_claimed": false,
+  "human_operator": "Li Botao",
+  "independence": {
+    "acceptance_reviewer_authored": "signed/ in this packet",
+    "boundary_distinct_review": "reviews/current_margin_boundary_review.json",
+    "own_scientific_contribution_independently_certified_by_acceptance_reviewer": false,
+    "review_programs_and_replays_add_no_primary_group": true,
+    "root_boundary_contribution_excluded_from_root_density_review": true,
+    "sewing_distinct_review": "reviews/signed_sewing_review.json",
+    "signed_distinct_review": "reviews/staple_signed_review.json",
+    "signed_distinct_reviewer": "ChatGPT, GPT-6 Astra Pro, /root/staple_tensor_extension"
+  },
+  "independent_reviewer_programs": [
+    {
+      "additional_primary_groups": 0,
+      "execution_evidence": "reviews/current_margin_boundary_review.json",
+      "program": "reviews/verify_current_margin_boundary_review.py",
+      "sha256": "c95373ec84dbf1e68c38e193342c1fc60ba98fd92525722bd90b733de0aeb22f"
+    },
+    {
+      "additional_primary_groups": 0,
+      "execution_evidence": "reviews/root_density_review.json",
+      "program": "reviews/verify_root_density_review.py",
+      "scope": "Complete 64-state exact exterior algebra, non-diagonal positive spatial matrix, nonzero complex pairing, all four spinor outputs; no physical Haar center",
+      "sha256": "814c6891ae5f45169a116642bb7d7781913e3ab11de8af38ebb569595d298c8a"
+    },
+    {
+      "additional_primary_groups": 0,
+      "execution_evidence": "reviews/staple_signed_review.json",
+      "program": "reviews/verify_staple_signed_review.py",
+      "sha256": "601610b3478f7e31056244b1aa911636ea37a725e2bea39626c06ab53a8d8ad7"
+    }
+  ],
+  "input_commit": "b3f27a4533d10ea48fdd60f83cb96bc6f76c6a4b",
+  "input_tree": "7938aede45f4573d44e70b93839ba2247a109e24",
+  "new_completion_credit": 0,
+  "physical_interacting_haar_centers_numerically_evaluated": 0,
+  "physical_numerator_endpoints_established": false,
+  "physical_origin_exclusion_certified": false,
+  "physical_signed_centers_numerically_evaluated": 0,
+  "physical_tuning_certified": false,
+  "postpublication_preservation_claimed": false,
+  "primary_scientific_method_groups": 5,
+  "read_only_primary_replay_evidence": [
+    {
+      "additional_primary_groups": 0,
+      "component": "boundary",
+      "distinct_reviewer": "/root/current_margin_audit",
+      "evidence_kind": "Successful read-only author replay recorded by the distinct component reviewer; that frozen record was inspected and bound here",
+      "frozen_receipt": "boundary/complete_boundary_kernel_envelope_receipt.json",
+      "frozen_receipt_sha256": "9f1d07e03f99e9cf2fc4168346cd887f9af520cf4a9d5012aee154319d8e43db",
+      "primary_scientific_method_groups": 2,
+      "program": "boundary/verify_complete_boundary_kernel_envelope.py",
+      "program_sha256": "2d6576e2e4d903889ccf2a356c9c51cdd869e14c9db206c8cf0b23247a9977a8",
+      "read_only_distinct_reviewer_replay_passed": true,
+      "review_bindings": 12,
+      "review_record": "reviews/current_margin_boundary_review.json",
+      "review_record_sha256": "97f83bcde6ae2978cb4535184c886ef873b8569814b0429dc444746b5f718602"
+    },
+    {
+      "additional_primary_groups": 0,
+      "component": "normalization",
+      "distinct_reviewer": "/root",
+      "evidence_kind": "Successful read-only author replay recorded by the distinct component reviewer; that frozen record was inspected and bound here",
+      "frozen_receipt": "normalization/exact_full_density_electric_car_receipt.json",
+      "frozen_receipt_sha256": "4d5a030b649c46738cc04e067eb41697a4388a25197e94c268136a77b966d2ae",
+      "primary_scientific_method_groups": 1,
+      "program": "normalization/verify_exact_full_density_electric_car.py",
+      "program_sha256": "99a637fc4bacc4f2c40f979a723bc5fb977f3b477ccfe424d50ccca97e630b5c",
+      "read_only_distinct_reviewer_replay_passed": true,
+      "review_bindings": 10,
+      "review_record": "reviews/root_density_review.json",
+      "review_record_sha256": "3d76ae30def2cd4475905d23bd1e92a6db4dbf649d4df7a08bb5a09ea5884154"
+    },
+    {
+      "additional_primary_groups": 0,
+      "component": "sewing",
+      "distinct_reviewer": "/root/signed_acceptance",
+      "evidence_kind": "Read-only author replay executed by this acceptance reviewer",
+      "frozen_receipt": "sewing/complete_middle_integration_receipt.json",
+      "frozen_receipt_sha256": "66f55f8ed26e475f6ac9028ed6930694c1cdbc624b480d2c20abdb31f289ca84",
+      "primary_scientific_method_groups": 1,
+      "program": "sewing/verify_complete_middle_integration.py",
+      "program_sha256": "eded909ef3bab7047972a9d039a7274bb4c3d78c68ee12fa0c34476dc23ac687",
+      "read_only_distinct_reviewer_replay_passed": true,
+      "review_bindings": 11,
+      "review_record": "reviews/signed_sewing_review.json",
+      "review_record_sha256": "69bf3ff09e3e2c09c71ee91d0ce9b4540ef5adb71d26563e2332766ff865473b"
+    },
+    {
+      "additional_primary_groups": 0,
+      "component": "signed",
+      "distinct_reviewer": "/root/staple_tensor_extension",
+      "evidence_kind": "Successful read-only author replay recorded by the distinct component reviewer; that frozen record was inspected and bound here",
+      "frozen_receipt": "signed/complete_thermal_origin_obstruction_receipt.json",
+      "frozen_receipt_sha256": "d2646fe7e215ab0632415f632eefd14c31c3248545b72f0841727a8f9411b5b7",
+      "primary_scientific_method_groups": 1,
+      "program": "signed/verify_complete_thermal_origin_obstruction.py",
+      "program_sha256": "c988ed48a71338cd84aac63ad4182710df410a0b0aa617b29400da7d94f8d219",
+      "read_only_distinct_reviewer_replay_passed": true,
+      "review_bindings": 11,
+      "review_record": "reviews/staple_signed_review.json",
+      "review_record_sha256": "b1a7ec4ce44ab1d8190b527c5210541292e5a04c143b34ce041b1ac1f3173f17"
+    }
+  ],
+  "review_date": "29 November 2026, America/New_York",
+  "status": "passed_with_stated_middle_density_and_implication_scope"
+}

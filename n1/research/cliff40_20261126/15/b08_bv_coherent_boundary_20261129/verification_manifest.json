@@ -1,0 +1,297 @@
+{
+  "all_original_sources_and_normalization_preserved": true,
+  "complete_actual_current_thermal_margin_certified": false,
+  "files": [
+    {
+      "bytes": 10479,
+      "git_blob": "f7176a454b00154cc93d2f67e68704d354f5b38a",
+      "path": "README.md",
+      "sha256": "49554ee4fdbd9fb7ddca0f55cde964cc4fb5326a406cf7b0fb5685c59a522ced"
+    },
+    {
+      "bytes": 3295,
+      "git_blob": "8ce240d6ace29ed653d3c23e830792570097b535",
+      "path": "WORK_PACKET.md",
+      "sha256": "468e9c0e0b097a924e30fdfc6d1a3e4b945751b7302fb43033f42fc505a843d2"
+    },
+    {
+      "bytes": 11951,
+      "git_blob": "585947028bb1b08b8cdbe1e0b131d41e58aa0828",
+      "path": "acceptance/acceptance_decision.json",
+      "sha256": "cf5e57feddc3bd5d10f0686d938f40fc669c6df5afef8b2f431ba289c013bbba"
+    },
+    {
+      "bytes": 7041,
+      "git_blob": "05431da8b520a4de6ce5c4204bdeae0c917477f8",
+      "path": "acceptance/acceptance_replay.json",
+      "sha256": "591e54ee4600e5cece11fb5d7568d645f701b730f55c60ae2178e9218e7784a7"
+    },
+    {
+      "bytes": 12518,
+      "git_blob": "4d47ad6f096e7c29ce697a1d6518a6d62e962f20",
+      "path": "acceptance/acceptance_review.md",
+      "sha256": "4fd145902a61526d48d3d4b65dd0cf14c8cf0eb3abaa2b41468c439586911d1e"
+    },
+    {
+      "bytes": 14881,
+      "git_blob": "a348fe899524d2fac23980840150bde25f99e104",
+      "path": "acceptance/canonical_input_audit.json",
+      "sha256": "34b41ac7e3ba42f679a93b7ca2b03442348bd04de8b50fb229dd77f28777e53a"
+    },
+    {
+      "bytes": 2585,
+      "git_blob": "856b0caaf214df8c48a3018548a55024738bf223",
+      "path": "acceptance/fresh_source_observations.json",
+      "sha256": "8b01b79a5cf99e3a60958c87fc66e9736608a1c893b235da4a603f68a4f0ac10"
+    },
+    {
+      "bytes": 11107,
+      "git_blob": "378403c4d994715ec4e71f5291d5f6e4857f038e",
+      "path": "boundary/complete_boundary_kernel_envelope.md",
+      "sha256": "70f67c874700d971247a445538d606d56be600de25880e6c892dfc308cc83d16"
+    },
+    {
+      "bytes": 1895,
+      "git_blob": "8bddf0a2c087e6dbe045979a3aa65fdf2c75bbe1",
+      "path": "boundary/complete_boundary_kernel_envelope_receipt.json",
+      "sha256": "9f1d07e03f99e9cf2fc4168346cd887f9af520cf4a9d5012aee154319d8e43db"
+    },
+    {
+      "bytes": 1736,
+      "git_blob": "65b4464beaaf8cb6f77b6a2244c079846cc58fb0",
+      "path": "boundary/source_provenance.json",
+      "sha256": "14b5aab3b1fc7b22be346e75ba0a5d2aa799c943f3828bd8d906ca1c7037fb09"
+    },
+    {
+      "bytes": 5926,
+      "git_blob": "8015cc0cdecf7e553a11cbd752324dbf68823ce5",
+      "path": "boundary/verify_complete_boundary_kernel_envelope.py",
+      "sha256": "2d6576e2e4d903889ccf2a356c9c51cdd869e14c9db206c8cf0b23247a9977a8"
+    },
+    {
+      "bytes": 7540,
+      "git_blob": "b8ef040abf08f9d1c1df54b5484f9ca39d87090b",
+      "path": "input_provenance.json",
+      "sha256": "6a0f5ab5dde492e4748d35d67a8d3cd0112d02d81e2817ceecfe89d2bbe0248a"
+    },
+    {
+      "bytes": 15154,
+      "git_blob": "3eff2221a25d34ffaae07e71022a7518de9c9c62",
+      "path": "normalization/exact_full_density_electric_car.md",
+      "sha256": "d7b1acfc994450be525d6b246e990c3c8d76f14a61a70b9058d8beedefccff9d"
+    },
+    {
+      "bytes": 4247,
+      "git_blob": "46666d1e82c8d0abc641c50bc99071658bab474f",
+      "path": "normalization/exact_full_density_electric_car_receipt.json",
+      "sha256": "4d5a030b649c46738cc04e067eb41697a4388a25197e94c268136a77b966d2ae"
+    },
+    {
+      "bytes": 22260,
+      "git_blob": "6ddfebdf8bf9503cf610cc08bca8af00546bdbca",
+      "path": "normalization/inputs/actual_current_logarithmic_normalization.md",
+      "sha256": "1fec807efe643cbd79644f564f2e6354aa1089f536d3b9082c19aa7e597f38cc"
+    },
+    {
+      "bytes": 25170,
+      "git_blob": "5b013f1017b0f2960e0758a0222da8b881785814",
+      "path": "normalization/inputs/complete_electric_commutator_anchor.md",
+      "sha256": "be3e8cf6eb276bfb83ce9e00784e1b99f8d5030a6ecb610ab84842a36445f1a4"
+    },
+    {
+      "bytes": 23939,
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "path": "normalization/inputs/source_transfer_theorem.md",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "bytes": 8683,
+      "git_blob": "23fdfe029212e1ea07a638a82aeb67a2a63dc7e4",
+      "path": "normalization/inputs/thermal_response.md",
+      "sha256": "698530ada155de378f8d253223a01626a196038f6cdda30c37fde86f7c2e4e31"
+    },
+    {
+      "bytes": 1874,
+      "git_blob": "5decc1b7adc73e73693670f270635027e8f4fc51",
+      "path": "normalization/source_provenance.json",
+      "sha256": "f0f4fe111c96b050bbd386efa4a3a361de948ff84021d958047ba7750db1b7ca"
+    },
+    {
+      "bytes": 12848,
+      "git_blob": "2a4b8f3c438e3ed505766189b252c13a7ceba6f5",
+      "path": "normalization/verify_exact_full_density_electric_car.py",
+      "sha256": "99a637fc4bacc4f2c40f979a723bc5fb977f3b477ccfe424d50ccca97e630b5c"
+    },
+    {
+      "bytes": 4483,
+      "git_blob": "786644c720de49b4f0a10ceed679043e969d9187",
+      "path": "reviews/current_margin_boundary_review.json",
+      "sha256": "97f83bcde6ae2978cb4535184c886ef873b8569814b0429dc444746b5f718602"
+    },
+    {
+      "bytes": 4926,
+      "git_blob": "4dbbb49f023046c03aaee1e213227c23282eb002",
+      "path": "reviews/current_margin_boundary_review.md",
+      "sha256": "b0d7527f988212b90d727a1c70d5cbe9ae74f610afb090fc6b1b62ce945a168f"
+    },
+    {
+      "bytes": 8848,
+      "git_blob": "5d44bbf808c261d2b1c3187186186b7276958e7d",
+      "path": "reviews/root_density_review.json",
+      "sha256": "3d76ae30def2cd4475905d23bd1e92a6db4dbf649d4df7a08bb5a09ea5884154"
+    },
+    {
+      "bytes": 7289,
+      "git_blob": "4b3b491b7ae6835ffa6957c8b6151412083298a2",
+      "path": "reviews/root_density_review.md",
+      "sha256": "88bb80febc862ab1d3bbfedc7c67a5740aa64841c5241830c0489387f80082cf"
+    },
+    {
+      "bytes": 5293,
+      "git_blob": "3bbda0191723bcd2f51d341f074f4cda2dd1b5ad",
+      "path": "reviews/signed_sewing_review.json",
+      "sha256": "69bf3ff09e3e2c09c71ee91d0ce9b4540ef5adb71d26563e2332766ff865473b"
+    },
+    {
+      "bytes": 7899,
+      "git_blob": "9434b4fa2abc80461a7b56c10f1c0ad4b35a1cd8",
+      "path": "reviews/signed_sewing_review.md",
+      "sha256": "5d0bb8b575520b4ce88942c00d3c9969d9f418feabf183b2101d206a5f171de5"
+    },
+    {
+      "bytes": 4492,
+      "git_blob": "fa3049690109fb9ca56f6e45273bf34be5e77c8e",
+      "path": "reviews/staple_signed_review.json",
+      "sha256": "b1a7ec4ce44ab1d8190b527c5210541292e5a04c143b34ce041b1ac1f3173f17"
+    },
+    {
+      "bytes": 4822,
+      "git_blob": "b61a68a25b6bd3eee387fecbb62bb864a0dba5dd",
+      "path": "reviews/staple_signed_review.md",
+      "sha256": "6f4927f2edfe5328f33dfcf6e8461997b645522ccfec71c3c1e0c493f9819df9"
+    },
+    {
+      "bytes": 7271,
+      "git_blob": "56b9c769f4eedd2ec20c6b945c982861e0550ce5",
+      "path": "reviews/verify_current_margin_boundary_review.py",
+      "sha256": "c95373ec84dbf1e68c38e193342c1fc60ba98fd92525722bd90b733de0aeb22f"
+    },
+    {
+      "bytes": 5955,
+      "git_blob": "659b486b2af1bb8cedf6377129b62ed7d09e3af2",
+      "path": "reviews/verify_root_density_review.py",
+      "sha256": "814c6891ae5f45169a116642bb7d7781913e3ab11de8af38ebb569595d298c8a"
+    },
+    {
+      "bytes": 5670,
+      "git_blob": "4c59cf17ea44a18ea9eb34f1c7dd2e6eca7a1a27",
+      "path": "reviews/verify_staple_signed_review.py",
+      "sha256": "601610b3478f7e31056244b1aa911636ea37a725e2bea39626c06ab53a8d8ad7"
+    },
+    {
+      "bytes": 16034,
+      "git_blob": "0c0330a1b1a3cf64ec8689063fb42e6647e02f7d",
+      "path": "sewing/complete_middle_integration_and_thermal_gram.md",
+      "sha256": "cb00864703c554099ca76c213d144a00480082f14d759c241ba89974528fa4a5"
+    },
+    {
+      "bytes": 2767,
+      "git_blob": "265024f7fd29908711086979060b408635284581",
+      "path": "sewing/complete_middle_integration_receipt.json",
+      "sha256": "66f55f8ed26e475f6ac9028ed6930694c1cdbc624b480d2c20abdb31f289ca84"
+    },
+    {
+      "bytes": 2644,
+      "git_blob": "74511f78090216b0a2797b9956f4f13dcc89a801",
+      "path": "sewing/source_provenance.json",
+      "sha256": "58b7e15e17214b424ad89bb324ef39053acabc31fb64bde6d6decae0e4ec79db"
+    },
+    {
+      "bytes": 10738,
+      "git_blob": "825d918b7b6e04ed9986ee211b98ec6543577310",
+      "path": "sewing/verify_complete_middle_integration.py",
+      "sha256": "eded909ef3bab7047972a9d039a7274bb4c3d78c68ee12fa0c34476dc23ac687"
+    },
+    {
+      "bytes": 15514,
+      "git_blob": "702b54bbfd571261bafafc8f8c11b26559ddb62b",
+      "path": "signed/complete_thermal_origin_obstruction.md",
+      "sha256": "cc342f7c8ae6552987dda7dcec6f53b8c7421df157e570d13ee7e9f8a87cae36"
+    },
+    {
+      "bytes": 7851,
+      "git_blob": "f3f5f836a31ec261425b5c1f2bd3ff0d806cd1de",
+      "path": "signed/complete_thermal_origin_obstruction_receipt.json",
+      "sha256": "d2646fe7e215ab0632415f632eefd14c31c3248545b72f0841727a8f9411b5b7"
+    },
+    {
+      "bytes": 17273,
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "path": "signed/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 19760,
+      "git_blob": "139a31fd2e2d88c5f52b09393a306757fc59adee",
+      "path": "signed/inputs/full_electric_wronskian_control.md",
+      "sha256": "d2675396204dd1fd382b820fc09691776aa7c02344f1dd0ff1622749f9e3c56b"
+    },
+    {
+      "bytes": 15030,
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "path": "signed/inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "bytes": 21857,
+      "git_blob": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "path": "signed/inputs/original_electric_magnetic_derivative_gram.md",
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df"
+    },
+    {
+      "bytes": 13784,
+      "git_blob": "878b4443251dbf02417eccb338b9781de718b051",
+      "path": "signed/inputs/original_ward_common_zero_geometry.md",
+      "sha256": "acd66485703e2d4f2982a25d0f12f99d20a39f3c8066bb224a266f18043739ef"
+    },
+    {
+      "bytes": 15518,
+      "git_blob": "7c9295241c1d17c75791f9d1cacf8eaf2e4f1109",
+      "path": "signed/inputs/physical_current_two_time_bound.md",
+      "sha256": "6d964b992f4dbf152d2c28525bb596d714b7c7a8c4d456097434d232b816d445"
+    },
+    {
+      "bytes": 18752,
+      "git_blob": "77474c25697ea9cb0794db1ed9ebd0e313fa6553",
+      "path": "signed/inputs/verify_full_electric_wronskian_control.py",
+      "sha256": "1cf0c0575511785114f1b755554ceac694bdb80a180f6562d859d700df5784e6"
+    },
+    {
+      "bytes": 3644,
+      "git_blob": "daf5e4900ee39743ec6f83e6938fbbcadf629dac",
+      "path": "signed/source_provenance.json",
+      "sha256": "a33bfa9396e2c4445e981559aabb09626d27c3d4904eed7167362067c0f3fe6f"
+    },
+    {
+      "bytes": 17068,
+      "git_blob": "7648cf789ef95509f69f1343c3f65979adcef212",
+      "path": "signed/verify_complete_thermal_origin_obstruction.py",
+      "sha256": "c988ed48a71338cd84aac63ad4182710df410a0b0aa617b29400da7d94f8d219"
+    },
+    {
+      "bytes": 12462,
+      "git_blob": "1a4d1cbcc244c12e724333ffb999c4e8507d043c",
+      "path": "verify_packet.py",
+      "sha256": "b6ba60da79346eef594efc471ac54fa5fef46ea4fba205019c4d99d13f2f7900"
+    }
+  ],
+  "input_commit": "b3f27a4533d10ea48fdd60f83cb96bc6f76c6a4b",
+  "input_tree": "7938aede45f4573d44e70b93839ba2247a109e24",
+  "new_completion_credit": 0,
+  "physical_signed_endpoint_or_determinant_certified": false,
+  "primary_scientific_method_groups": 5,
+  "reviewed_score": "1011/25",
+  "workflow": ".github/workflows/b08-bv-coherent-boundary-20261129.yml",
+  "workflow_git_blob": "5e5b62a9d8afffd285938eab27fa17dbf2c33f8b",
+  "workflow_sha256": "ceac697114bdc45b515ee9d4ba82c4403eb5896965fe5a09d82e2dc90cedc04a"
+}

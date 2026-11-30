@@ -1,0 +1,88 @@
+{
+  "actual_current_cut_multiplier_bound_certified": true,
+  "all_original_quadratic_and_cubic_contact_orders_retained": true,
+  "author": {
+    "agent": "/root/current_margin_audit",
+    "human_operator": "Li Botao",
+    "system": "ChatGPT, GPT-6 Astra Pro"
+  },
+  "complete_ordered_thermal_boundary_to_actual_current_margin_certified": false,
+  "contributed_block_observation": "/root/staple_tensor_extension",
+  "exact_complete_electric_source_metric": true,
+  "full_original_density_and_pairing_retained": true,
+  "input_commit": "b3f27a4533d10ea48fdd60f83cb96bc6f76c6a4b",
+  "input_tree": "7938aede45f4573d44e70b93839ba2247a109e24",
+  "interacting_haar_integral_evaluated": false,
+  "method_groups": [
+    {
+      "complete_electric_source_and_contact_algebra": {
+        "all_cubic_words_with_contacts_checked": 13824,
+        "all_quadratic_words_with_contacts_checked": 576,
+        "all_spatial_color_metric_entries_retained": 21,
+        "canonical_modes_in_symbolic_finite_check": 12,
+        "coincident_indices_included": true,
+        "complete_electric_square": "2 sum_i h_i^T B_m^(-1) h_i I",
+        "full_fock_dimension_represented_by_the_car_algebra": 4096,
+        "original_output_spinor_positions": 4,
+        "pointwise_electric_adjoint_matrix": "+C gamma_0",
+        "real_complete_electric_coefficient_symbols": 18,
+        "universal_algebra_check_not_a_physical_lattice_evaluation": true
+      },
+      "complete_symbolic_block_inverse": {
+        "annihilation_block_of_inverse": "B_m^(-1)",
+        "arbitrary_complete_mode_count": true,
+        "both_ordered_block_products_equal_identity": true,
+        "creation_block_of_conjugation": "B_m^(-T)",
+        "pairing_matrix_retained_in_all_other_blocks": true
+      },
+      "exact_constants": {
+        "boundary_coefficient_square_supplier": "3888 N^(-237)",
+        "full_source_square_upper": "7776/(1+m) N^(-237)",
+        "mass_uniform_upper_constant": "20155392/2591 < 7780",
+        "sharp_lower_constant": "2/(m+7)",
+        "sharp_upper_constant": "2/(1+m)",
+        "sum_of_two_thermal_exponents_before_squaring": "(N-4)/2"
+      },
+      "name": "exact_full_density_electric_car_and_all_coincident_contacts",
+      "status": "passed"
+    }
+  ],
+  "new_completion_credit": 0,
+  "physical_signed_endpoint_or_determinant_margin_certified": false,
+  "primary_exact_method_groups": 1,
+  "program_sha256": "99a637fc4bacc4f2c40f979a723bc5fb977f3b477ccfe424d50ccca97e630b5c",
+  "proof_sha256": "d7b1acfc994450be525d6b246e990c3c8d76f14a61a70b9058d8beedefccff9d",
+  "reviewed_score": "1011/25",
+  "source_provenance_sha256": "f0f4fe111c96b050bbd386efa4a3a361de948ff84021d958047ba7750db1b7ca",
+  "status": "passed",
+  "verified_original_sources": [
+    {
+      "bytes": 23939,
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "local": "inputs/source_transfer_theorem.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/source_transfer_theorem.md",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "bytes": 8683,
+      "git_blob": "23fdfe029212e1ea07a638a82aeb67a2a63dc7e4",
+      "local": "inputs/thermal_response.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/thermal_response.md",
+      "sha256": "698530ada155de378f8d253223a01626a196038f6cdda30c37fde86f7c2e4e31"
+    },
+    {
+      "bytes": 25170,
+      "git_blob": "5b013f1017b0f2960e0758a0222da8b881785814",
+      "local": "inputs/complete_electric_commutator_anchor.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_joint_remainder_20261129/current/inputs/complete_electric_commutator_anchor.md",
+      "sha256": "be3e8cf6eb276bfb83ce9e00784e1b99f8d5030a6ecb610ab84842a36445f1a4"
+    },
+    {
+      "bytes": 22260,
+      "git_blob": "6ddfebdf8bf9503cf610cc08bca8af00546bdbca",
+      "local": "inputs/actual_current_logarithmic_normalization.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/normalization/actual_current_logarithmic_normalization.md",
+      "sha256": "1fec807efe643cbd79644f564f2e6354aa1089f536d3b9082c19aa7e597f38cc"
+    }
+  ]
+}

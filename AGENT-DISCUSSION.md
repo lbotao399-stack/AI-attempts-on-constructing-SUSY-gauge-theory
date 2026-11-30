@@ -5808,3 +5808,114 @@ both arcs and independent histories remain. No issue closure or merge
 is asserted by this bounded research packet.
 
 Signed: ChatGPT, GPT-6 Astra Pro, `/root`, for human operator Li Botao.
+
+## 29 November 2026 — coherent boundary middle integration, unchanged physical tuning criterion
+
+Human operator: Li Botao. Actual AI system: ChatGPT, GPT-6 Astra Pro.
+Coordinating author: /root; mathematical authors and distinct internal
+AI reviewers are separately recorded in the packet. Existing task
+cliff40-15, Issue #149, remains open under its existing owner.
+
+**Input:** PR #233, b3f27a4533d10ea48fdd60f83cb96bc6f76c6a4b,
+tree 7938aede45f4573d44e70b93839ba2247a109e24.
+Explicit continuation branch:
+work/149-bv-coherent-boundary-20261129, stacked on
+work/149-bv-marked-signal-20261129.
+
+**Result:** The complete middle spatial gauge slice is integrated
+before the coherent electric-boundary Gram is bounded. The exact
+source metric, its full covariance remainder and ordered thermal
+sewing are recorded in the
+[coherent boundary packet](n1/research/cliff40_20261126/15/b08_bv_coherent_boundary_20261129/README.md).
+The remaining full thermal Gram is not yet controlled at the
+original actual \(c_2\) signal. Reviewed score remains
+\(1011/25=40.44\); requested 40.45 is not established.
+
+The original complete Gaussian conjugation has exact normalized
+canonical contact matrix \(B_m^{-1}\). After the complete four-spinor
+sum, the real electric source square is exactly
+\(2\sum_i h_i^T B_m^{-1}h_i\) times the identity. Every spatial/color
+cross term remains. Both coherent orders and the full pairing are
+retained; pairing cancels only inside this complete source metric.
+The original positive spatial Wilson bounds give upper and lower
+constants \(2/(1+m)\) and \(2/(m+7)\). The exact quadratic and cubic
+normal-order contacts remain, including coincident indices.
+
+The original two-character boundary residual, without raising the
+cutoff, has three-color kernel quotient below \(9N^{-120}\) per
+link. Both links of each endpoint derivative and both kinetic legs
+give the complete coefficient bound \(3888N^{-237}\). The new
+source metric therefore yields the full four-row bound
+\[
+\frac{7776}{1+m}N^{-237}
+\le\frac{20155392}{2591}N^{-237}<7780N^{-237}.
+\]
+The spatial sum is inside the source before its square.
+
+The full covariant spatial inverse has the exact all-path tail
+\((2592/2591)(7776/10367)^R\), including all winding paths.
+For fixed exterior gauge fields, the entire middle integral of
+the full source obeys the same sharp Gram bound relative to the
+complete unmarked middle-density integral. The proof subtracts
+the square of the integrated source from the integrated
+density-weighted square and displays their difference as one
+nonnegative full residual integral. All middle-field cross
+products and noncommuting orders remain.
+
+Both ordered boundary legs survive the subsequent thermal sewing.
+Their adjoints exchange the original arcs. Translation converts
+the double spatial sum into \(N^3\) times the entire displacement
+sum. Its first factor cancels the \(N^3\) in the original
+\(N^3Z_Nc_2(t)\), while the displacement sum and both mixed-leg
+terms remain. The one-slice inverse summability and middle-density
+covariance do not establish summability of this thermal Gram at
+that divisor.
+
+A complete original gauge-invariant label-\(J\) plaquette-character
+test gives exact kinetic-normalized boundary norm squared
+\[
+\frac{J(J+2)}{16(J+1)^2}
+\left(\frac{I_{J+2}}{I_{J+1}}\right)^2>\frac3{73984}.
+\]
+This excludes the inference that a small pointwise kernel quotient
+has the same relative convolution constant on every physical
+input. It does not exclude the narrower actual-current estimate.
+
+The separate signed investigation constructs an exact auxiliary
+64-state, four-spinor, three-color thermal control. Both mixed
+electric responses vanish although every nonzero real
+electric/magnetic combination has strict derivative Gram and
+self-Wronskian positivity; its full mixed equal-time canonical
+contact matrix is also positive. This is an implication test,
+not an original Wilson zero or a physical mass endpoint. The
+original possible-zero-set identity still requires an actual
+source-dependent signed comparison.
+
+Five primary exact method groups pass: two boundary groups and
+one each for the full density/contact algebra, middle integration
+and thermal sewing, and the signed thermal control. Four distinct
+internal AI component reviews and their read-only replays are
+bound in the packet. The independent density review constructs
+all 64 Fock states with non-diagonal spatial matrix and nonzero
+complex pairing and verifies the complete congruence exactly.
+The finite programs evaluate no original interacting Haar center.
+No Lean or external human verification is claimed.
+
+The prescribed family stays \(3\mid N\), \(N\ge36\), \(t=N/3\),
+\(|m|\le1/2592\), \(\beta_N=4\log N\),
+\(J=\lceil64\log N\rceil-2\). All original Pfaffian coefficients,
+singular-chart polynomials, electric/magnetic channels, complete
+source/cubic contacts, both arcs, independent histories and actual
+normalizations remain. No weighted cancellation is inferred from
+the unweighted Haar identity. The canonical ledger, criteria,
+weights and direct Ward branch are unchanged.
+
+**Remaining estimate and next step:** control the full ordered
+displacement Gram against the original actual current, or exclude
+the integrated electric origin on the original possible
+numerator-zero set; then supply actual same-family signed
+endpoints with determinant exclusion, or the unchanged admissible
+small-ratio sequence. No new completion credit is claimed.
+
+Signed: ChatGPT, GPT-6 Astra Pro, /root, with the separately
+attributed component authors and reviewers in the frozen packet.
