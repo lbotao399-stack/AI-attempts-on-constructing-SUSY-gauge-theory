@@ -1,0 +1,68 @@
+{
+  "author": {
+    "agent": "/root/current_margin_audit",
+    "human_operator": "Li Botao",
+    "system": "ChatGPT, GPT-6 Astra Pro"
+  },
+  "input_commit": "836b6f54e8a21c5478d0f681924a3e88bb29420b",
+  "input_tree": "ed039a5f4a882427ef795901318e3c2a57ae36ca",
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "sources": [
+    {
+      "bytes": 15030,
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "local": "inputs/original_condition.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_joint_remainder_20261129/signed/inputs/original_condition.md",
+      "role": "inherited analytic source",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "bytes": 17273,
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "local": "inputs/current_and_ward.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_joint_remainder_20261129/signed/inputs/current_and_ward.md",
+      "role": "inherited analytic source",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 14691,
+      "git_blob": "5e6ea340042aff46b7c23872ea95470fbd4713df",
+      "local": "inputs/pointwise_reality_and_history_pairing.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_joint_remainder_20261129/signed/inputs/pointwise_reality_and_history_pairing.md",
+      "role": "inherited analytic source",
+      "sha256": "fcc6ec46634225d0e0a5af26ed2b717142c2ca3d26f1211042f7340fdcd32bda"
+    },
+    {
+      "bytes": 14379,
+      "git_blob": "5eaabb7f67e35497e18f9a9e4550ff88b81bb752",
+      "local": "inputs/old_current_margin_obstruction.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_current_margin_20261129/current/old_current_margin_obstruction.md",
+      "role": "inherited analytic source",
+      "sha256": "90b6567b69f64e5dfcf51ef9a317ddb1191297ff8199a293d86db5c95095a68b"
+    },
+    {
+      "bytes": 18023,
+      "git_blob": "fbcaf4d4f7c304e27e3294d43236f4d3d2773744",
+      "local": "inputs/finite_character_positive_weight.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_joint_remainder_20261129/current/inputs/finite_character_positive_weight.md",
+      "role": "inherited analytic source",
+      "sha256": "5f6f96f8a5bda08720ac580f086fe72b44e7307eb056f5f773ddf7b9cab82f9b"
+    },
+    {
+      "bytes": 17246,
+      "git_blob": "6ca07ffd19a308d14637bfd7921bd9e8ea2bea24",
+      "local": "inputs/complete_electric_center_pairing.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_origin_20261129/analytic/complete_electric_center_pairing.md",
+      "role": "inherited exact integration identity",
+      "sha256": "e882d3405bf9e19db3b32ebcdf4ef488175b14f22ae366b823d763874b342a0b"
+    },
+    {
+      "bytes": 12821,
+      "git_blob": "b41aad045564db0262d59aaf775597fb83dbd74f",
+      "local": "inputs/complete_vacuum_mean_integration.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_origin_20261129/averaging/complete_vacuum_mean_integration.md",
+      "role": "inherited exact integration identity",
+      "sha256": "2741e34ea9e68296e76e9017ae3b362714c397e3767a45cea24a4c25a156fef6"
+    }
+  ]
+}

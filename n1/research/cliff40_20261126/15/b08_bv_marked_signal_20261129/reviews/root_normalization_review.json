@@ -1,0 +1,68 @@
+{
+  "actual_c2_local_kernel_bound_certified": true,
+  "additional_primary_groups": 0,
+  "bindings": [
+    {
+      "bytes": 9555,
+      "git_blob": "411a2ea5de795aab8b1a0c3ff17c4b18d1ee3847",
+      "path": "normalization/complete_current_character_remainder.md",
+      "sha256": "b89b355786dc6d11f7c4752e6acc6ca5687181a4c2fa55ae8e068f59ae616be3"
+    },
+    {
+      "bytes": 2413,
+      "git_blob": "4a9d8ee78eac20fdedbcfdf60ef3692993f9832e",
+      "path": "normalization/complete_current_character_remainder_receipt.json",
+      "sha256": "4b39bf104b8018a4e78ab7c555958e3a6df20998488181303d405a2cf5fdbe0f"
+    },
+    {
+      "bytes": 22260,
+      "git_blob": "6ddfebdf8bf9503cf610cc08bca8af00546bdbca",
+      "path": "normalization/inputs/actual_current_logarithmic_normalization.md",
+      "sha256": "1fec807efe643cbd79644f564f2e6354aa1089f536d3b9082c19aa7e597f38cc"
+    },
+    {
+      "bytes": 12689,
+      "git_blob": "7650a77d0d2774c2f840c1312ae7e6e48d88a436",
+      "path": "normalization/inputs/complete_current_logarithmic_volume_cancellation.md",
+      "sha256": "bb1c39aff8716c89571c699bc99e2491a879f15476b393adddc169042285423e"
+    },
+    {
+      "bytes": 19903,
+      "git_blob": "eddae3d3af9da510eabd48447a34c2f4dde22093",
+      "path": "normalization/inputs/complete_marked_current_comparison.md",
+      "sha256": "73a06ba61750238b15a4fbed252dda12d960947680f32a12e090ca35c2a518fd"
+    },
+    {
+      "bytes": 1607,
+      "git_blob": "b7e135265e0f3da80dc683ec60a0f0f9f89b0b6a",
+      "path": "normalization/source_provenance.json",
+      "sha256": "ebdf5bcc407ea8ca4451087895f14795cc7bc1fcb8d026b723de42d8884ce31d"
+    },
+    {
+      "bytes": 7878,
+      "git_blob": "e63b9d428153f54a47cfe7cf21a50db02fe7c936",
+      "path": "normalization/verify_complete_current_character_remainder.py",
+      "sha256": "fc7157342deb3731c6a4681388a68143664a457eaa4900d5430bc2a6d623ef1e"
+    }
+  ],
+  "complete_marked_error_relative_bound_certified": false,
+  "decision": "accept local actual-current kernel bound and explicit extensive limitation",
+  "human_operator": "Li Botao",
+  "input_commit": "836b6f54e8a21c5478d0f681924a3e88bb29420b",
+  "input_tree": "ed039a5f4a882427ef795901318e3c2a57ae36ca",
+  "new_completion_credit": 0,
+  "physical_numerator_endpoints_established": false,
+  "physical_origin_exclusion_certified": false,
+  "physical_tuning_certified": false,
+  "replay": {
+    "command": "python -I -B n1/research/cliff40_20261126/15/b08_bv_marked_signal_20261129/normalization/verify_complete_current_character_remainder.py",
+    "exit_code": 0,
+    "primary_scientific_method_groups": 1,
+    "read_only": true,
+    "source_pin_checks": 3
+  },
+  "review_document_sha256": "a738c2f12e1579126a00b6b0441f9742f2768ab2e7791a651b495f9eb8ff9610",
+  "reviewed_author": "ChatGPT, GPT-6 Astra Pro, /root/signed_acceptance",
+  "reviewed_score": "1011/25",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root"
+}

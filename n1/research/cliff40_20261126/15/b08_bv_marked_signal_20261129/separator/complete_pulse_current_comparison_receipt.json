@@ -1,0 +1,217 @@
+{
+  "actual_interacting_current_or_haar_integral_evaluated": false,
+  "author": {
+    "agent": "/root/current_margin_audit",
+    "human_operator": "Li Botao",
+    "system": "ChatGPT, GPT-6 Astra Pro"
+  },
+  "completion_credit": "0",
+  "conditional_obstruction_excludes_an_integrated_actual_current_bound": false,
+  "finite_checks_are_separate_from_the_all_period_analytic_proof": true,
+  "input_commit": "836b6f54e8a21c5478d0f681924a3e88bb29420b",
+  "input_tree": "ed039a5f4a882427ef795901318e3c2a57ae36ca",
+  "method_groups": [
+    {
+      "complete_antiperiodic_free_trace_cases": [
+        {
+          "N": 36,
+          "all_antiperiodic_temporal_positions_checked": 36,
+          "both_thermal_images_and_original_trace_normalization": true,
+          "m": "-1/2592",
+          "spatial_momenta": [
+            "(0,0,0)",
+            "(2*pi/3,2*pi/3,2*pi/3)"
+          ],
+          "trace_gamma0_at_zero_momentum_strictly_exceeds_positive_coloring_trace": true
+        },
+        {
+          "N": 36,
+          "all_antiperiodic_temporal_positions_checked": 36,
+          "both_thermal_images_and_original_trace_normalization": true,
+          "m": "0",
+          "spatial_momenta": [
+            "(0,0,0)",
+            "(2*pi/3,2*pi/3,2*pi/3)"
+          ],
+          "trace_gamma0_at_zero_momentum_strictly_exceeds_positive_coloring_trace": true
+        },
+        {
+          "N": 36,
+          "all_antiperiodic_temporal_positions_checked": 36,
+          "both_thermal_images_and_original_trace_normalization": true,
+          "m": "1/2592",
+          "spatial_momenta": [
+            "(0,0,0)",
+            "(2*pi/3,2*pi/3,2*pi/3)"
+          ],
+          "trace_gamma0_at_zero_momentum_strictly_exceeds_positive_coloring_trace": true
+        },
+        {
+          "N": 39,
+          "all_antiperiodic_temporal_positions_checked": 39,
+          "both_thermal_images_and_original_trace_normalization": true,
+          "m": "-1/2592",
+          "spatial_momenta": [
+            "(0,0,0)",
+            "(2*pi/3,2*pi/3,2*pi/3)"
+          ],
+          "trace_gamma0_at_zero_momentum_strictly_exceeds_positive_coloring_trace": true
+        },
+        {
+          "N": 39,
+          "all_antiperiodic_temporal_positions_checked": 39,
+          "both_thermal_images_and_original_trace_normalization": true,
+          "m": "0",
+          "spatial_momenta": [
+            "(0,0,0)",
+            "(2*pi/3,2*pi/3,2*pi/3)"
+          ],
+          "trace_gamma0_at_zero_momentum_strictly_exceeds_positive_coloring_trace": true
+        },
+        {
+          "N": 39,
+          "all_antiperiodic_temporal_positions_checked": 39,
+          "both_thermal_images_and_original_trace_normalization": true,
+          "m": "1/2592",
+          "spatial_momenta": [
+            "(0,0,0)",
+            "(2*pi/3,2*pi/3,2*pi/3)"
+          ],
+          "trace_gamma0_at_zero_momentum_strictly_exceeds_positive_coloring_trace": true
+        }
+      ],
+      "full_spinor_and_source_profile": {
+        "all_clifford_anticommutators": 16,
+        "all_four_spinor_output_positions_retained": true,
+        "complete_readout_trace_identities": 2,
+        "exact_period_three_fourier_coefficients": [
+          "(1+2r)/3",
+          "(r-1)/6",
+          "(r-1)/6"
+        ],
+        "positive_monomial_identity_and_reflected_coefficient_identity": true
+      },
+      "geometry": [
+        {
+          "N": 36,
+          "all_current_clover_polynomials_zero_on_both_complete_sign_orbits": true,
+          "four_leaf_paths_over_all_time_slices_and_spatial_residues": 2592,
+          "multiplicity_of_each_spatial_residue": 15552,
+          "nontrivial_selected_stars": 62208,
+          "reflected_unselected_identity_plaquettes": 171072,
+          "reflected_unselected_nontrivial_plaquettes": 15552,
+          "selected_temporal_links": 559872,
+          "sink_pulse_inversion_reverses_complete_electric_source_on_original_and_reflected_orbits": true,
+          "t": 12,
+          "unselected_nontrivial_plaquettes": 62208
+        },
+        {
+          "N": 39,
+          "all_current_clover_polynomials_zero_on_both_complete_sign_orbits": true,
+          "four_leaf_paths_over_all_time_slices_and_spatial_residues": 2808,
+          "multiplicity_of_each_spatial_residue": 19773,
+          "nontrivial_selected_stars": 79092,
+          "reflected_unselected_identity_plaquettes": 217503,
+          "reflected_unselected_nontrivial_plaquettes": 19773,
+          "selected_temporal_links": 771147,
+          "sink_pulse_inversion_reverses_complete_electric_source_on_original_and_reflected_orbits": true,
+          "t": 13,
+          "unselected_nontrivial_plaquettes": 79092
+        }
+      ],
+      "name": "complete_original_clovers_spinor_readouts_and_two_thermal_images",
+      "status": "passed"
+    },
+    {
+      "actual_first_omitted_character_and_positive_series_cases": [
+        {
+          "J": 228,
+          "N": 36,
+          "both_even_and_odd_star_mean_deficits_strictly_exceed": "q/16",
+          "exact_character_fraction_sha256": "22f6c67f500b9fcb2802f3443c8a1e630c1dc373ae707d255c397a3dae49744c",
+          "first_omitted_character_at_pulse_strictly_exceeds": "5/6",
+          "first_omitted_character_sign_at_negative_pulse": -1,
+          "first_omitted_label": 229,
+          "first_positive_omitted_mass_strictly_exceeds": "36^(-276)",
+          "retained_finite_reflection_bound": "36^(-27*36^3)",
+          "successive_positive_omitted_mass_ratio_strictly_below": "1/16"
+        },
+        {
+          "J": 233,
+          "N": 39,
+          "both_even_and_odd_star_mean_deficits_strictly_exceed": "q/16",
+          "exact_character_fraction_sha256": "3615b05e252e3dfd585ddba0f109f72720231574920bc4be41c7eb989570a6ff",
+          "first_omitted_character_at_pulse_strictly_exceeds": "5/6",
+          "first_omitted_character_sign_at_negative_pulse": 1,
+          "first_omitted_label": 234,
+          "first_positive_omitted_mass_strictly_exceeds": "39^(-276)",
+          "retained_finite_reflection_bound": "39^(-27*39^3)",
+          "successive_positive_omitted_mass_ratio_strictly_below": "1/16"
+        }
+      ],
+      "all_period_thresholds_reduced_to_explicit_monotone_integer_or_rational_bounds": true,
+      "fully_paired_error_prefactor": "1/32",
+      "mean_comparison_uses_both_even_and_odd_means_not_ratio_monotonicity": true,
+      "name": "actual_omitted_characters_and_uniform_weight_thresholds",
+      "status": "passed"
+    }
+  ],
+  "physical_signed_endpoint_or_determinant_margin_evaluated": false,
+  "primary_exact_method_groups": 2,
+  "program_sha256": "3849300572a05f8bd99905306ef32297c49e4b445acd5263349f4da6502535ce",
+  "proof_sha256": "adb0197070fbd9b2775efb2bb117bcd08788902746af3e596f2d5c0b04119380",
+  "reviewed_score": "1011/25",
+  "source_provenance_sha256": "bd0533e13d51432a9d9f76f0b8348af027ac4cfd43e947636fc5757bb5e5aa14",
+  "status": "passed",
+  "verified_original_inputs": [
+    {
+      "bytes": 15030,
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "local": "inputs/original_condition.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_joint_remainder_20261129/signed/inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "bytes": 17273,
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "local": "inputs/current_and_ward.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_joint_remainder_20261129/signed/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 14691,
+      "git_blob": "5e6ea340042aff46b7c23872ea95470fbd4713df",
+      "local": "inputs/pointwise_reality_and_history_pairing.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_joint_remainder_20261129/signed/inputs/pointwise_reality_and_history_pairing.md",
+      "sha256": "fcc6ec46634225d0e0a5af26ed2b717142c2ca3d26f1211042f7340fdcd32bda"
+    },
+    {
+      "bytes": 14379,
+      "git_blob": "5eaabb7f67e35497e18f9a9e4550ff88b81bb752",
+      "local": "inputs/old_current_margin_obstruction.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_current_margin_20261129/current/old_current_margin_obstruction.md",
+      "sha256": "90b6567b69f64e5dfcf51ef9a317ddb1191297ff8199a293d86db5c95095a68b"
+    },
+    {
+      "bytes": 18023,
+      "git_blob": "fbcaf4d4f7c304e27e3294d43236f4d3d2773744",
+      "local": "inputs/finite_character_positive_weight.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_joint_remainder_20261129/current/inputs/finite_character_positive_weight.md",
+      "sha256": "5f6f96f8a5bda08720ac580f086fe72b44e7307eb056f5f773ddf7b9cab82f9b"
+    },
+    {
+      "bytes": 17246,
+      "git_blob": "6ca07ffd19a308d14637bfd7921bd9e8ea2bea24",
+      "local": "inputs/complete_electric_center_pairing.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_origin_20261129/analytic/complete_electric_center_pairing.md",
+      "sha256": "e882d3405bf9e19db3b32ebcdf4ef488175b14f22ae366b823d763874b342a0b"
+    },
+    {
+      "bytes": 12821,
+      "git_blob": "b41aad045564db0262d59aaf775597fb83dbd74f",
+      "local": "inputs/complete_vacuum_mean_integration.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_origin_20261129/averaging/complete_vacuum_mean_integration.md",
+      "sha256": "2741e34ea9e68296e76e9017ae3b362714c397e3767a45cea24a4c25a156fef6"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "actual_c2_local_boundary_bound_accepted": true,
+  "additional_primary_groups": 0,
+  "all_finite_spatial_factors_retained": true,
+  "author_replay": {
+    "actual_c2_local_boundary_bound_certified": true,
+    "complete_marked_error_relative_bound_certified": false,
+    "passed": true,
+    "primary_exact_method_groups": 1,
+    "source_inputs_checked": 5
+  },
+  "author_replay_command": "python3 -I -B verify_actual_current_two_boundary_bound.py",
+  "author_reviewed": "ChatGPT, GPT-6 Astra Pro, /root",
+  "bindings": [
+    {
+      "bytes": 12057,
+      "git_blob": "4ffde3daa0d7a00ab43bd0aa14212c9d36cf3ff8",
+      "path": "boundary/actual_current_two_boundary_bound.md",
+      "sha256": "56fb604e0157869f37e018954f15d69c3de3d2a5069dcd61202b19dd37741bdb"
+    },
+    {
+      "bytes": 7135,
+      "git_blob": "f2d32c114cc38ddffb8aab27bc9303d8dd4c1851",
+      "path": "boundary/verify_actual_current_two_boundary_bound.py",
+      "sha256": "28e7f8e9270181e4f6cb4de100098d626d43c15fc6b3147549ea4837f7baf1b0"
+    },
+    {
+      "bytes": 1848,
+      "git_blob": "e8801de9461b2877a3a6153f6e2ac193ad496a2d",
+      "path": "boundary/source_provenance.json",
+      "sha256": "a60b03a554b39219211114e5f194ec854d04a4d0a3be09a18e6b449131102139"
+    },
+    {
+      "bytes": 2465,
+      "git_blob": "89b615856cfed80628ea3db3567eb3ede7c041ed",
+      "path": "boundary/actual_current_two_boundary_bound_receipt.json",
+      "sha256": "ec9fee590aef3ce83412279f2646f0e9fc8b9c6c2babfb500c8a80a72815bea4"
+    },
+    {
+      "bytes": 26700,
+      "git_blob": "66532be1a93014eeb3805b2d0c54c19e3c024e89",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/weighted_wilson_source_transport.md",
+      "sha256": "431675e366fa36bee3a6ba0686e9388f0a81b6299e4a97d336c18e9901c5996d"
+    },
+    {
+      "bytes": 12689,
+      "git_blob": "7650a77d0d2774c2f840c1312ae7e6e48d88a436",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/logarithmic/complete_current_logarithmic_volume_cancellation.md",
+      "sha256": "bb1c39aff8716c89571c699bc99e2491a879f15476b393adddc169042285423e"
+    },
+    {
+      "bytes": 22260,
+      "git_blob": "6ddfebdf8bf9503cf610cc08bca8af00546bdbca",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/normalization/actual_current_logarithmic_normalization.md",
+      "sha256": "1fec807efe643cbd79644f564f2e6354aa1089f536d3b9082c19aa7e597f38cc"
+    },
+    {
+      "bytes": 18900,
+      "git_blob": "09eee1a790650358b7e953f08e343f08bb44705a",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/acceptance/complete_temporal_clover_commutator.md",
+      "sha256": "4b61ddcd7a98ea43388e5ecac9d01a8d222108b1f224cfbb23d4297bdfc45fb9"
+    },
+    {
+      "bytes": 19903,
+      "git_blob": "eddae3d3af9da510eabd48447a34c2f4dde22093",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_joint_remainder_20261129/current/complete_marked_current_comparison.md",
+      "sha256": "73a06ba61750238b15a4fbed252dda12d960947680f32a12e090ca35c2a518fd"
+    }
+  ],
+  "both_boundary_labels_retained": true,
+  "complete_marked_error_relative_bound_certified": false,
+  "decision": "accept_stated_local_boundary_theorem",
+  "full_physical_input_colored_output_scope_checked": true,
+  "human_operator": "Li Botao",
+  "immutable_source_pins_checked_against_input_tree": 5,
+  "independent_exact_checks": {
+    "actual_current_local_coefficient": "2542070883418112/21",
+    "actual_current_two_endpoint_coefficient": "10168283533672448/21",
+    "additional_primary_method_groups": 0,
+    "both_boundary_coefficient_squares": [
+      "I_Jplus1**2*(J + 1)*(J + 3)/(16*I_Jplus2**2*(J + 2)**2)",
+      "I_Jplus2**2*J*(J + 2)/(16*I_Jplus1**2*(J + 1)**2)"
+    ],
+    "complete_label_casimir": "n(n+2)/4",
+    "complex_two_endpoint_interference_retained": true,
+    "gap_at_smallest_allowed_label_minus_7beta": "(beta - 1)*(9*beta - 1)/(17*beta - 2)",
+    "independent_gap_monotonicity_check": true,
+    "original_fundamental_casimir": "3/4",
+    "relative_form_coefficient": "289/28"
+  },
+  "input_commit": "836b6f54e8a21c5478d0f681924a3e88bb29420b",
+  "input_tree": "ed039a5f4a882427ef795901318e3c2a57ae36ca",
+  "new_completion_credit": 0,
+  "original_admissible_small_ratio_family_certified": false,
+  "original_current_column_and_both_arcs_retained": true,
+  "original_generator_normalization_checked": true,
+  "original_two_endpoint_interference_retained": true,
+  "physical_determinant_margin_certified": false,
+  "physical_numerator_endpoints_certified": false,
+  "physical_origin_exclusion_certified": false,
+  "physical_signed_centers_evaluated": 0,
+  "review_date": "29 November 2026, America/New_York",
+  "review_document_sha256": "b0fb82516abf769ee66ec38975b85bc6789edbd5ced40e0cd3306f214795cfc8",
+  "review_kind": "Distinct internal AI analytic review and read-only replay; not external human refereeing or formal proof verification.",
+  "review_verifier_sha256": "a72c59a38cc6430050a1e1392d3a4995ff2e5781ed2872c097f0fc0a421dcc02",
+  "reviewed_score": "1011/25=40.44",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/staple_tensor_extension",
+  "same_polar_unitary_on_current_and_transfer_required": true,
+  "source_or_density_commutation_assumed": false,
+  "ward_and_ledger_unchanged": true
+}

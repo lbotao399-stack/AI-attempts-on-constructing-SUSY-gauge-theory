@@ -1,0 +1,73 @@
+{
+  "additional_primary_groups": 0,
+  "bindings": [
+    {
+      "path": "contraction/complete_marked_source_amplitudes.md",
+      "sha256": "bff71bf4734ac4e8647023813809d9597dce5f365c04f8ae9063bc1cc5de0458"
+    },
+    {
+      "path": "contraction/verify_complete_marked_source_amplitudes.py",
+      "sha256": "f7e3313328328a3bc40f95291f0d191bacfe5dd3c087eb938fe61a551a318697"
+    },
+    {
+      "path": "contraction/source_provenance.json",
+      "sha256": "755bf7382f3eed2a8f094f52e8d6f4e0fdf11ec0980c92c7867c2a26283ec8af"
+    },
+    {
+      "path": "contraction/complete_marked_source_amplitudes_receipt.json",
+      "sha256": "a87c73e8bdcb1d84cfeb4025e846b2d53b56b05083d8b1f6454c7d69c6e47b38"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_origin_20261129/contractions/complete_electric_center_contraction.md",
+      "sha256": "69bb6edfd1903c85e94c2f384ed2e52063f9ed3ee35e3b3f74f816ee2023618d"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_origin_20261129/analytic/complete_electric_center_pairing.md",
+      "sha256": "e882d3405bf9e19db3b32ebcdf4ef488175b14f22ae366b823d763874b342a0b"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_origin_20261129/averaging/complete_vacuum_mean_integration.md",
+      "sha256": "2741e34ea9e68296e76e9017ae3b362714c397e3767a45cea24a4c25a156fef6"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_origin_20261129/analytic/inputs/original_electric_magnetic_derivative_gram.md",
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_origin_20261129/analytic/inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_origin_20261129/analytic/inputs/complete_marked_current_comparison.md",
+      "sha256": "73a06ba61750238b15a4fbed252dda12d960947680f32a12e090ca35c2a518fd"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_current_margin_20261129/source/inputs/structured_character_tail.md",
+      "sha256": "702a13de560eceaa21e0c7129f547d045eae36c9a024fec80e6e44c1ae2f70ec"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_origin_20261129/analytic/inputs/pointwise_reality_and_history_pairing.md",
+      "sha256": "fcc6ec46634225d0e0a5af26ed2b717142c2ca3d26f1211042f7340fdcd32bda"
+    }
+  ],
+  "bound_files": 12,
+  "criteria_changed": false,
+  "decision": "pass within the exact complete-amplitude, covariance and strict first-diagonal scope",
+  "human_operator": "Li Botao",
+  "input_commit": "836b6f54e8a21c5478d0f681924a3e88bb29420b",
+  "new_completion_credit": 0,
+  "physical_current_margin_certified": false,
+  "physical_numerator_endpoints_established": false,
+  "physical_origin_exclusion_certified": false,
+  "physical_signed_centers_evaluated": 0,
+  "physical_tuning_certified": false,
+  "primary_scientific_method_groups_reviewed": 2,
+  "read_only_author_replay": "passed",
+  "reviewed_author": "ChatGPT, GPT-6 Astra Pro, /root/staple_tensor_extension",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/signed_acceptance",
+  "same_physical_histories_identified": false,
+  "source_input_blobs_independently_matched_to_input_tree": 8,
+  "source_polynomial_nonzero_is_not_physical_center_nonzero": true,
+  "strict_removed_first_diagonal_at_every_admitted_mass": true,
+  "strict_removed_full_matrix_claimed": false
+}

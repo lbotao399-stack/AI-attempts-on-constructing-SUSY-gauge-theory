@@ -1,0 +1,48 @@
+{
+  "input_commit": "836b6f54e8a21c5478d0f681924a3e88bb29420b",
+  "input_tree": "ed039a5f4a882427ef795901318e3c2a57ae36ca",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/signed_acceptance",
+  "human_operator": "Li Botao",
+  "live_refs": [
+    {
+      "pull_request": 232,
+      "head": "836b6f54e8a21c5478d0f681924a3e88bb29420b",
+      "base": "a00e789ab1062eeca85dc33fa8f1c42cccb71fce",
+      "state": "open",
+      "head_ref": "work/149-bv-electric-origin-20261129",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/232"
+    },
+    {
+      "pull_request": 227,
+      "head": "9696f48a5e17299b1bb838ff9c895072f864f1db",
+      "base": "9125bd8d4251e5a165d96a016ab3781f23ea25cd",
+      "state": "open",
+      "head_ref": "work/149-adjoint-force-20261129",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/227"
+    }
+  ],
+  "protected_sources": [
+    {
+      "path": "n1/milestones/ledger.json",
+      "bytes": 1780354,
+      "git_blob_sha1": "907edb7ca9bf348b5ca547bb87503470527a657d",
+      "expected_input_blob": "907edb7ca9bf348b5ca547bb87503470527a657d",
+      "matches_expected_and_local": true
+    },
+    {
+      "path": "n1/milestones/B08_refinement_1_5.md",
+      "bytes": 15408,
+      "git_blob_sha1": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+      "expected_input_blob": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+      "matches_expected_and_local": true
+    },
+    {
+      "path": "coordination/assessment.json",
+      "bytes": 19935,
+      "git_blob_sha1": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "expected_input_blob": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "matches_expected_and_local": true
+    }
+  ],
+  "verification_method": "Fresh GitHub response contents were hashed in memory with Git's blob header and compared with the pinned input tree and the local bytes; raw response contents are not copied into this packet."
+}

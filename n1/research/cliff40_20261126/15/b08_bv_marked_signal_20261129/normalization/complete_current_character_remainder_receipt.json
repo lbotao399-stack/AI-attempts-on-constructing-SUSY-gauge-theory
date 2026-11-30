@@ -1,0 +1,64 @@
+{
+  "actual_current_divisor_preserved": true,
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/signed_acceptance",
+  "bindings": [
+    {
+      "path": "complete_current_character_remainder.md",
+      "sha256": "b89b355786dc6d11f7c4752e6acc6ca5687181a4c2fa55ae8e068f59ae616be3"
+    },
+    {
+      "path": "verify_complete_current_character_remainder.py",
+      "sha256": "fc7157342deb3731c6a4681388a68143664a457eaa4900d5430bc2a6d623ef1e"
+    },
+    {
+      "path": "source_provenance.json",
+      "sha256": "ebdf5bcc407ea8ca4451087895f14795cc7bc1fcb8d026b723de42d8884ce31d"
+    },
+    {
+      "bytes": 12689,
+      "git_blob": "7650a77d0d2774c2f840c1312ae7e6e48d88a436",
+      "path": "inputs/complete_current_logarithmic_volume_cancellation.md",
+      "sha256": "bb1c39aff8716c89571c699bc99e2491a879f15476b393adddc169042285423e"
+    },
+    {
+      "bytes": 22260,
+      "git_blob": "6ddfebdf8bf9503cf610cc08bca8af00546bdbca",
+      "path": "inputs/actual_current_logarithmic_normalization.md",
+      "sha256": "1fec807efe643cbd79644f564f2e6354aa1089f536d3b9082c19aa7e597f38cc"
+    },
+    {
+      "bytes": 19903,
+      "git_blob": "eddae3d3af9da510eabd48447a34c2f4dde22093",
+      "path": "inputs/complete_marked_current_comparison.md",
+      "sha256": "73a06ba61750238b15a4fbed252dda12d960947680f32a12e090ca35c2a518fd"
+    }
+  ],
+  "complete_character_center_margin_certified": false,
+  "groups": [
+    {
+      "actual_period_cutoff_check": {
+        "J": 228,
+        "N": 36,
+        "log_series_terms_each": 48
+      },
+      "all_link_budget_lower_at_N36": "11399736556781568/31",
+      "common_logarithmic_gap": "31 beta",
+      "complete_representation_matrix_elements_in_finite_check": 4465475,
+      "factorial_coefficient_instances": 297,
+      "finite_checks_evaluate_physical_center": false,
+      "full_product_algebra_fixture_instances": 125,
+      "name": "exact_character_gap_and_complete_kernel_coefficients",
+      "one_link_kinetic_moment_multiplier": "35184372088832/93",
+      "status": "passed",
+      "strict_gap_coefficient_before_weakening": "3967/126",
+      "strict_gap_coefficient_surplus": "61/126"
+    }
+  ],
+  "human_operator": "Li Botao",
+  "input_commit": "836b6f54e8a21c5478d0f681924a3e88bb29420b",
+  "new_completion_credit": 0,
+  "physical_gauge_integrals_evaluated": 0,
+  "physical_signed_endpoints_evaluated": 0,
+  "primary_scientific_method_groups": 1,
+  "source_pin_checks": 3
+}

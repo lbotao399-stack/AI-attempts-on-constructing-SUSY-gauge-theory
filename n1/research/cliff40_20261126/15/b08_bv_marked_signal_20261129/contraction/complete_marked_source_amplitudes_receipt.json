@@ -1,0 +1,62 @@
+{
+  "actual_ai": "ChatGPT, GPT-6 Astra Pro, /root/staple_tensor_extension",
+  "actual_c2_normalization_replaced": false,
+  "groups": [
+    {
+      "formal_tensor_checks": {
+        "complete_finite_tensor_identities": 9,
+        "formal_parity_patterns": 9,
+        "full_sinh_tensor_identities": 9,
+        "physical_source_values_assigned": false,
+        "source_outputs_retained": 2,
+        "symbolic_source_groups_per_output": 9
+      },
+      "geometry": {
+        "all_flipped_original_plaquettes": 559872,
+        "all_unselected_plaquettes": 6718464,
+        "complete_source_parity_rectangle_sha256": "7b119e4c3366638176ecbbc358606caa484234a06fd9e911d3d4e6702597e7b7",
+        "empty_sink_groups": 3,
+        "flipped_plaquettes_in_selected_sink_stars": 373248,
+        "marked_probe_edges": 2,
+        "marked_sink_edges": 62208,
+        "ordered_flipped_plaquette_geometry_sha256": "a298f07084ac0079523a1db013cbbdb90bf14a5c77118acbb67ba067d857baf3",
+        "ordered_group_products_retained_by_tensor_formula": 34829637129,
+        "period": 36,
+        "possible_complete_source_groups_checked": 186627,
+        "remaining_flipped_unselected_plaquettes": 186624,
+        "selected_edges": 559872,
+        "selected_sink_groups": 186624,
+        "separation": 12,
+        "source_invariant_edges": 497662
+      },
+      "name": "complete_marked_amplitudes_and_original_geometry",
+      "passed": true
+    },
+    {
+      "checks": {
+        "all_n_strictness": "Analytic proof with pinned actual-source nonvanishing; not inferred from a finite symbolic example",
+        "complete_covariance_entries_checked": 3,
+        "fully_normalized_one_link_odd_remainder_checked": true,
+        "nonzero_even_source_coefficient_identity_checked": true,
+        "ordered_mixed_products_retained": 2
+      },
+      "name": "complete_source_covariance_and_strictness_algebra",
+      "passed": true
+    }
+  ],
+  "human_operator": "Li Botao",
+  "input_commit": "836b6f54e8a21c5478d0f681924a3e88bb29420b",
+  "input_tree": "ed039a5f4a882427ef795901318e3c2a57ae36ca",
+  "new_completion_credit": 0,
+  "passed": true,
+  "physical_current_relative_margin_certified": false,
+  "physical_numerator_endpoints_certified": false,
+  "physical_origin_exclusion_certified": false,
+  "physical_signed_centers_evaluated": 0,
+  "primary_exact_method_groups": 2,
+  "proof_sha256": "bff71bf4734ac4e8647023813809d9597dce5f365c04f8ae9063bc1cc5de0458",
+  "script_sha256": "f7e3313328328a3bc40f95291f0d191bacfe5dd3c087eb938fe61a551a318697",
+  "source_inputs_checked": 8,
+  "source_provenance_sha256": "755bf7382f3eed2a8f094f52e8d6f4e0fdf11ec0980c92c7867c2a26283ec8af",
+  "sympy_version": "1.14.0"
+}

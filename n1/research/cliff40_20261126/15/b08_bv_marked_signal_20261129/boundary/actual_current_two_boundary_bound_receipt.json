@@ -1,0 +1,48 @@
+{
+  "actual_ai": "ChatGPT, GPT-6 Astra Pro, /root",
+  "actual_c2_local_boundary_bound_certified": true,
+  "actual_c2_normalization_replaced": false,
+  "complete_marked_error_relative_bound_certified": false,
+  "groups": [
+    {
+      "checks": {
+        "actual_current_coefficient_over_beta": "2542070883418112/21",
+        "all_other_spatial_factors": "Complete K_J/K eigenvalue product, each exactly 1 for n<=J and 0 otherwise; modulus<=1. No restriction on input current labels.",
+        "boundary_labels": [
+          "J+1",
+          "J"
+        ],
+        "color_square_upper": "289/4",
+        "complete_color_casimir": "n(n+2)/4",
+        "cross_term_scope": "Distinct boundary convolution labels only; source-weighted mixed center and cross-density products not canceled.",
+        "kinetic_log_gap_lower": "7 beta",
+        "lower_complete_color_square": "I_Jplus2**2*J*(J + 2)/(16*I_Jplus1**2*(J + 1)**2)",
+        "lower_relative_coefficient": "-I_Jplus2/(2*I_Jplus1*J + 2*I_Jplus1)",
+        "original_generator": "T_j=-i sigma_j/2",
+        "prescribed_family_coefficient_over_log_N": "2542070883418112/21",
+        "relative_form_coefficient_over_beta": "289/28",
+        "strict_inverse_bessel_ratio_upper": 34,
+        "two_endpoint_coefficient_over_beta": "10168283533672448/21",
+        "two_endpoint_loss": 4,
+        "universal_gap_positive_polynomial": "18*beta_excess**2 + 18*beta_excess*label_excess + 124*beta_excess + label_excess**2 + 69*label_excess + 210",
+        "upper_complete_color_square": "I_Jplus1**2*(J + 1)*(J + 3)/(16*I_Jplus2**2*(J + 2)**2)",
+        "upper_relative_coefficient": "-I_Jplus1/(2*I_Jplus2*J + 4*I_Jplus2)"
+      },
+      "name": "complete_two_boundary_actual_current_relative_form",
+      "passed": true
+    }
+  ],
+  "human_operator": "Li Botao",
+  "input_commit": "836b6f54e8a21c5478d0f681924a3e88bb29420b",
+  "input_tree": "ed039a5f4a882427ef795901318e3c2a57ae36ca",
+  "new_completion_credit": 0,
+  "physical_numerator_endpoints_certified": false,
+  "physical_origin_exclusion_certified": false,
+  "physical_signed_centers_evaluated": 0,
+  "primary_exact_method_groups": 1,
+  "proof_sha256": "56fb604e0157869f37e018954f15d69c3de3d2a5069dcd61202b19dd37741bdb",
+  "script_sha256": "28e7f8e9270181e4f6cb4de100098d626d43c15fc6b3147549ea4837f7baf1b0",
+  "source_inputs_checked": 5,
+  "source_provenance_sha256": "a60b03a554b39219211114e5f194ec854d04a4d0a3be09a18e6b449131102139",
+  "sympy_version": "1.14.0"
+}

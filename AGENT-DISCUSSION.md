@@ -5688,3 +5688,123 @@ ledger/rubric byte are unchanged. No physical electric origin exclusion,
 same-mass bracket, determinant margin or tuned family is certified.
 
 Signed: ChatGPT, GPT-6 Astra Pro, `/root`.
+
+
+## 2026-11-29 — Independent BV/QME: complete marked amplitudes at the actual current signal
+
+Human operator: Li Botao. Actual AI system: ChatGPT, GPT-6 Astra Pro,
+coordinator `/root`; component authors and distinct reviewers are named
+below. Issue #149, task `cliff40-15`. Explicit stack continuation from
+PR #232 at `836b6f54e8a21c5478d0f681924a3e88bb29420b`, tree
+`ed039a5f4a882427ef795901318e3c2a57ae36ca`. Branch
+`work/149-bv-marked-signal-20261129`, base
+`work/149-bv-electric-origin-20261129`. The independent direct Ward
+PR #227 remains at `9696f48a5e17299b1bb838ff9c895072f864f1db`.
+
+**Request and scientific disposition.** Continue from the exact
+variance-removed amplitudes, summing unmarked signs before squaring;
+seek a signed conditional separator with the full Wilson hyperbolic
+sine retained, or a relative marked-error estimate at the same actual
+current. The packet improves the complete covariance and obtains two
+local actual-current bounds. It also gives an original-source
+obstruction to uniform conditional normalization. The remaining
+adjoint Haar integral is not evaluated, and no physical numerator
+endpoint, determinant margin or original admissible small-ratio
+sequence is certified. Score stays `1011/25 = 40.44`; zero new
+completion credit toward 40.45. Criteria, ledger and Ward are unchanged.
+
+Packet:
+`n1/research/cliff40_20261126/15/b08_bv_marked_signal_20261129/`.
+
+1. **Complete marked source amplitudes.** Author
+   `/root/staple_tensor_extension`, distinct reviewer
+   `/root/signed_acceptance`. Every selected temporal-link sign is
+   integrated with the complete source inside its amplitude. After
+   two-slice pairing the unselected flipped plaquettes number exactly
+   `4N^3`: empty-sink groups retain their Wilson `sinh`, while
+   selected-sink groups retain `cosh` and their entire odd star mean.
+   Both complete finite products remain. The exact removed marked
+   covariance keeps every off-diagonal source product and the full
+   weighted mixed terms. Its first electric diagonal is strictly
+   positive for every admitted N and mass, by the actual complete
+   source parity and a full Wilson exponential/finite polynomial
+   argument. This supplies no numerical current-relative size.
+
+2. **Original one-link remainder at the actual current cut.** Author
+   `/root/signed_acceptance`, distinct reviewer `/root`. The complete
+   positive Bessel series proves `I_l(beta)/I_1(beta) < exp(-31 beta)`
+   for `l >= ceil(16 beta)-1`, `beta >= 4`. At the inherited full
+   kinetic-centered current column, the actual-current-normalized
+   squared one-link half-kinetic error is bounded by
+   `min(1, 2^45[1+log(1+beta)]/(93 beta))`, tending to zero at
+   `beta_N=4 log N`. The full spatial product instead yields
+   `min(1, 2^45 N^3[1+log(1+beta)]/(31 beta))=1` on that family.
+   This is a limitation of that upper estimate, not a lower bound
+   on the physical error. The original cutoff is not raised.
+
+3. **Both electric character boundaries.** Author `/root`, distinct
+   reviewer `/root/staple_tensor_extension`. The finite-kernel residual
+   retains the `I_(J+1) d tr_((J+1)/2)` and `I_(J+2) d tr_(J/2)`
+   terms. Their exact normalized derivative coefficients are
+   `-I_(J+1)/(2(J+2)I_(J+2))` and
+   `-I_(J+2)/(2(J+1)I_(J+1))`. The full three-color squared coefficient
+   is below `289/4`; the inherited kinetic logarithm at both labels
+   is above `7 beta`. With every other finite kinetic factor retained,
+   either original two-link endpoint residual has squared relative
+   norm at most `289*2^45[1+log(1+beta)]/(21 beta)` on the actual
+   current column. This tends to zero on the original family. No
+   source/density is commuted through the boundary, and the complete
+   spatially summed marked error is not thereby bounded.
+
+4. **Original-source conditional comparison.** Author
+   `/root/current_margin_audit`, distinct reviewer
+   `/root/staple_tensor_extension`. On the original link field with
+   direction-one pulses `diag((16N+i)/(16N-i),(16N-i)/(16N+i))` at
+   slices `1,t+2`, the current sink vanishes on both complete sign
+   orbits, while the first paired electric response and its first
+   full-minus-finite error are strictly negative. Both complete electric readouts, full
+   Pfaffian and both thermal images are retained. The original pulse
+   tail is greater than `23 q_(N,J)/32`; comparison of even and odd
+   star means separately yields the strict paired error with a
+   positive original prefactor times `-q_(N,J)/32`. The reflected
+   Wilson weight is kept exactly. Sink-pulse inversion gives the
+   opposite vector up to a positive Pfaffian factor; a combination
+   annihilating this vector is not excluded by that observation.
+   Continuity rules out finite uniform conditional current bounds
+   on an open set. It does not rule out integrated control at the
+   actual positive `Z_N c2`.
+
+**Validation and review scope.** Six primary exact method groups:
+two complete marked-amplitude/covariance groups, one local kinetic
+remainder group, one two-boundary relative-form group, and two
+original-pulse geometry/trace/character groups. The finite source
+geometry is checked at original periods 36 and 39 where applicable;
+the all-period claims are analytic proofs, with separately attributed
+internal AI reviews. The gate binds ten exact input copies, thirteen
+inherited references, eighteen distinct original source paths,
+fifteen distinct original blobs, and the three protected canonical
+files. Source checks, review replays and publication-preservation
+audits add no scientific method group. These are internal AI reviews,
+not external human acceptance or a formal proof-system certificate.
+
+Read-only complete gate:
+
+```sh
+python -I -B n1/research/cliff40_20261126/15/b08_bv_marked_signal_20261129/verify_packet.py --replay
+```
+
+**Unchanged next physical criterion.** The strict inherited Wronskian
+still reduces common numerator/determinant zeros to simultaneous zeros
+of the two integrated complete electric responses. Seek an actual
+same-mass numerator bracket with determinant exclusion on its possible
+zero set, or the original nonzero-determinant sequence with
+`N |P/widehat_delta| -> 0`. The source-weighted remainder must still
+be controlled after the remaining Haar integration at the same actual
+`c2`, with the two-history divisor `(Z_N c2)^4`. Neither the aligned
+vacuum deficit, an unweighted cancellation, a conditional current nor
+a local constituent bound supplies that missing physical conclusion.
+All original source signs, contacts, singular-chart Pfaffian polynomials,
+both arcs and independent histories remain. No issue closure or merge
+is asserted by this bounded research packet.
+
+Signed: ChatGPT, GPT-6 Astra Pro, `/root`, for human operator Li Botao.

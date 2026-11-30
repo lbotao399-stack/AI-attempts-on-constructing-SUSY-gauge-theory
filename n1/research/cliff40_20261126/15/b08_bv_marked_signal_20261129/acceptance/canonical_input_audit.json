@@ -1,0 +1,265 @@
+{
+  "assessment_changed": false,
+  "atomic_leaves": 86,
+  "b08_3_leaves": [
+    {
+      "id": "B08.3.1",
+      "weight": "1/100",
+      "wilson_status": "complete"
+    },
+    {
+      "id": "B08.3.2",
+      "weight": "1/100",
+      "wilson_status": "complete"
+    },
+    {
+      "id": "B08.3.3",
+      "weight": "1/25",
+      "wilson_status": "open"
+    },
+    {
+      "id": "B08.3.4",
+      "weight": "1/25",
+      "wilson_status": "open"
+    },
+    {
+      "id": "B08.3.5",
+      "weight": "2/25",
+      "wilson_status": "open"
+    },
+    {
+      "id": "B08.3.6",
+      "weight": "1/50",
+      "wilson_status": "complete"
+    }
+  ],
+  "bv_qme_and_direct_ward_histories_merged": false,
+  "canonical_protected_sources": [
+    {
+      "bytes": 1780354,
+      "git_blob": "907edb7ca9bf348b5ca547bb87503470527a657d",
+      "repository_path": "n1/milestones/ledger.json",
+      "sha256": "fd8d4af58a233870fd3957636a801ab80639591d13c56aea4213d31c8b14297e"
+    },
+    {
+      "bytes": 15408,
+      "git_blob": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+      "repository_path": "n1/milestones/B08_refinement_1_5.md",
+      "sha256": "38143a323e75d2f868cf3577ba5c2b6122204baf823ff10b6aee791e19d967b0"
+    },
+    {
+      "bytes": 19935,
+      "git_blob": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "repository_path": "coordination/assessment.json",
+      "sha256": "f0f123fa53f33598a67d0107a0eca899552d0a9cd756d60f76f276d54f7ed56c"
+    }
+  ],
+  "criteria_changed": false,
+  "direct_ward_changed": false,
+  "distinct_input_blobs": 15,
+  "distinct_input_paths": 18,
+  "human_operator": "Li Botao",
+  "inherited_repository_inputs_checked": 13,
+  "input_commit": "836b6f54e8a21c5478d0f681924a3e88bb29420b",
+  "input_copies_checked": 10,
+  "input_declarations_checked": 23,
+  "input_tree": "ed039a5f4a882427ef795901318e3c2a57ae36ca",
+  "input_tree_source": "Fresh complete GitHub input tree retrieved by the coordinator; independently compared here with every declared local input byte. Protected files and live PR heads were independently fetched by the reviewer as recorded in fresh_source_observations.json.",
+  "inputs": [
+    {
+      "bytes": 12689,
+      "component": "normalization",
+      "copied_path": "normalization/inputs/complete_current_logarithmic_volume_cancellation.md",
+      "git_blob": "7650a77d0d2774c2f840c1312ae7e6e48d88a436",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/logarithmic/complete_current_logarithmic_volume_cancellation.md",
+      "sha256": "bb1c39aff8716c89571c699bc99e2491a879f15476b393adddc169042285423e"
+    },
+    {
+      "bytes": 22260,
+      "component": "normalization",
+      "copied_path": "normalization/inputs/actual_current_logarithmic_normalization.md",
+      "git_blob": "6ddfebdf8bf9503cf610cc08bca8af00546bdbca",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/normalization/actual_current_logarithmic_normalization.md",
+      "sha256": "1fec807efe643cbd79644f564f2e6354aa1089f536d3b9082c19aa7e597f38cc"
+    },
+    {
+      "bytes": 19903,
+      "component": "normalization",
+      "copied_path": "normalization/inputs/complete_marked_current_comparison.md",
+      "git_blob": "eddae3d3af9da510eabd48447a34c2f4dde22093",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_joint_remainder_20261129/current/complete_marked_current_comparison.md",
+      "sha256": "73a06ba61750238b15a4fbed252dda12d960947680f32a12e090ca35c2a518fd"
+    },
+    {
+      "bytes": 22008,
+      "component": "contraction",
+      "copied_path": null,
+      "git_blob": "65bb1334ac37d4afc41e410c64ec882da26c0bfb",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_origin_20261129/contractions/complete_electric_center_contraction.md",
+      "sha256": "69bb6edfd1903c85e94c2f384ed2e52063f9ed3ee35e3b3f74f816ee2023618d"
+    },
+    {
+      "bytes": 17246,
+      "component": "contraction",
+      "copied_path": null,
+      "git_blob": "6ca07ffd19a308d14637bfd7921bd9e8ea2bea24",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_origin_20261129/analytic/complete_electric_center_pairing.md",
+      "sha256": "e882d3405bf9e19db3b32ebcdf4ef488175b14f22ae366b823d763874b342a0b"
+    },
+    {
+      "bytes": 12821,
+      "component": "contraction",
+      "copied_path": null,
+      "git_blob": "b41aad045564db0262d59aaf775597fb83dbd74f",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_origin_20261129/averaging/complete_vacuum_mean_integration.md",
+      "sha256": "2741e34ea9e68296e76e9017ae3b362714c397e3767a45cea24a4c25a156fef6"
+    },
+    {
+      "bytes": 21857,
+      "component": "contraction",
+      "copied_path": null,
+      "git_blob": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_origin_20261129/analytic/inputs/original_electric_magnetic_derivative_gram.md",
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df"
+    },
+    {
+      "bytes": 15030,
+      "component": "contraction",
+      "copied_path": null,
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_origin_20261129/analytic/inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "bytes": 19903,
+      "component": "contraction",
+      "copied_path": null,
+      "git_blob": "eddae3d3af9da510eabd48447a34c2f4dde22093",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_origin_20261129/analytic/inputs/complete_marked_current_comparison.md",
+      "sha256": "73a06ba61750238b15a4fbed252dda12d960947680f32a12e090ca35c2a518fd"
+    },
+    {
+      "bytes": 18367,
+      "component": "contraction",
+      "copied_path": null,
+      "git_blob": "ba54a0a49b0010a291bbb33ec7a01e753ad82a30",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_current_margin_20261129/source/inputs/structured_character_tail.md",
+      "sha256": "702a13de560eceaa21e0c7129f547d045eae36c9a024fec80e6e44c1ae2f70ec"
+    },
+    {
+      "bytes": 14691,
+      "component": "contraction",
+      "copied_path": null,
+      "git_blob": "5e6ea340042aff46b7c23872ea95470fbd4713df",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_origin_20261129/analytic/inputs/pointwise_reality_and_history_pairing.md",
+      "sha256": "fcc6ec46634225d0e0a5af26ed2b717142c2ca3d26f1211042f7340fdcd32bda"
+    },
+    {
+      "bytes": 26700,
+      "component": "boundary",
+      "copied_path": null,
+      "git_blob": "66532be1a93014eeb3805b2d0c54c19e3c024e89",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/weighted_wilson_source_transport.md",
+      "sha256": "431675e366fa36bee3a6ba0686e9388f0a81b6299e4a97d336c18e9901c5996d"
+    },
+    {
+      "bytes": 12689,
+      "component": "boundary",
+      "copied_path": null,
+      "git_blob": "7650a77d0d2774c2f840c1312ae7e6e48d88a436",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/logarithmic/complete_current_logarithmic_volume_cancellation.md",
+      "sha256": "bb1c39aff8716c89571c699bc99e2491a879f15476b393adddc169042285423e"
+    },
+    {
+      "bytes": 22260,
+      "component": "boundary",
+      "copied_path": null,
+      "git_blob": "6ddfebdf8bf9503cf610cc08bca8af00546bdbca",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/normalization/actual_current_logarithmic_normalization.md",
+      "sha256": "1fec807efe643cbd79644f564f2e6354aa1089f536d3b9082c19aa7e597f38cc"
+    },
+    {
+      "bytes": 18900,
+      "component": "boundary",
+      "copied_path": null,
+      "git_blob": "09eee1a790650358b7e953f08e343f08bb44705a",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/acceptance/complete_temporal_clover_commutator.md",
+      "sha256": "4b61ddcd7a98ea43388e5ecac9d01a8d222108b1f224cfbb23d4297bdfc45fb9"
+    },
+    {
+      "bytes": 19903,
+      "component": "boundary",
+      "copied_path": null,
+      "git_blob": "eddae3d3af9da510eabd48447a34c2f4dde22093",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_joint_remainder_20261129/current/complete_marked_current_comparison.md",
+      "sha256": "73a06ba61750238b15a4fbed252dda12d960947680f32a12e090ca35c2a518fd"
+    },
+    {
+      "bytes": 15030,
+      "component": "separator",
+      "copied_path": "separator/inputs/original_condition.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_joint_remainder_20261129/signed/inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "bytes": 17273,
+      "component": "separator",
+      "copied_path": "separator/inputs/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_joint_remainder_20261129/signed/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 14691,
+      "component": "separator",
+      "copied_path": "separator/inputs/pointwise_reality_and_history_pairing.md",
+      "git_blob": "5e6ea340042aff46b7c23872ea95470fbd4713df",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_joint_remainder_20261129/signed/inputs/pointwise_reality_and_history_pairing.md",
+      "sha256": "fcc6ec46634225d0e0a5af26ed2b717142c2ca3d26f1211042f7340fdcd32bda"
+    },
+    {
+      "bytes": 14379,
+      "component": "separator",
+      "copied_path": "separator/inputs/old_current_margin_obstruction.md",
+      "git_blob": "5eaabb7f67e35497e18f9a9e4550ff88b81bb752",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_current_margin_20261129/current/old_current_margin_obstruction.md",
+      "sha256": "90b6567b69f64e5dfcf51ef9a317ddb1191297ff8199a293d86db5c95095a68b"
+    },
+    {
+      "bytes": 18023,
+      "component": "separator",
+      "copied_path": "separator/inputs/finite_character_positive_weight.md",
+      "git_blob": "fbcaf4d4f7c304e27e3294d43236f4d3d2773744",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_joint_remainder_20261129/current/inputs/finite_character_positive_weight.md",
+      "sha256": "5f6f96f8a5bda08720ac580f086fe72b44e7307eb056f5f773ddf7b9cab82f9b"
+    },
+    {
+      "bytes": 17246,
+      "component": "separator",
+      "copied_path": "separator/inputs/complete_electric_center_pairing.md",
+      "git_blob": "6ca07ffd19a308d14637bfd7921bd9e8ea2bea24",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_origin_20261129/analytic/complete_electric_center_pairing.md",
+      "sha256": "e882d3405bf9e19db3b32ebcdf4ef488175b14f22ae366b823d763874b342a0b"
+    },
+    {
+      "bytes": 12821,
+      "component": "separator",
+      "copied_path": "separator/inputs/complete_vacuum_mean_integration.md",
+      "git_blob": "b41aad045564db0262d59aaf775597fb83dbd74f",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_origin_20261129/averaging/complete_vacuum_mean_integration.md",
+      "sha256": "2741e34ea9e68296e76e9017ae3b362714c397e3767a45cea24a4c25a156fef6"
+    }
+  ],
+  "ledger_changed": false,
+  "new_completion_credit": 0,
+  "reviewed_score": "1011/25",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/signed_acceptance",
+  "route_totals": {
+    "native_corners": "26",
+    "native_original": "25",
+    "wilson_majorana": "1011/25"
+  },
+  "target_established": false,
+  "target_score": "809/20"
+}

@@ -1,0 +1,209 @@
+{
+  "actual_interacting_current_or_haar_integral_evaluated": false,
+  "additional_primary_groups": 0,
+  "all_period_all_mass_proof_analytically_reviewed": true,
+  "all_selected_signs_and_reflected_wilson_factors_retained": true,
+  "author_primary_exact_method_groups": 2,
+  "author_replay_command": "python3 -I -B verify_complete_pulse_current_comparison.py",
+  "author_replay_matches_entire_frozen_receipt": true,
+  "author_replay_output_sha256": "ebf4fba2c3a6f4365cdaf592d8b82219e3a85797f4e8f3d2086871b4b73cf1b8",
+  "author_reviewed": "ChatGPT, GPT-6 Astra Pro, /root/current_margin_audit",
+  "author_source_inputs_checked": 7,
+  "bindings": [
+    {
+      "bytes": 26140,
+      "git_blob": "9c37f14e93fa05bb6d4bf40f3877e1a660e4dd1a",
+      "path": "separator/complete_pulse_current_comparison.md",
+      "sha256": "adb0197070fbd9b2775efb2bb117bcd08788902746af3e596f2d5c0b04119380"
+    },
+    {
+      "bytes": 22470,
+      "git_blob": "f8160144f90cf899468baa3712de00144ae25990",
+      "path": "separator/verify_complete_pulse_current_comparison.py",
+      "sha256": "3849300572a05f8bd99905306ef32297c49e4b445acd5263349f4da6502535ce"
+    },
+    {
+      "bytes": 9529,
+      "git_blob": "a33188cc87679d002453a7e356d901728d52d9aa",
+      "path": "separator/complete_pulse_current_comparison_receipt.json",
+      "sha256": "ebf4fba2c3a6f4365cdaf592d8b82219e3a85797f4e8f3d2086871b4b73cf1b8"
+    },
+    {
+      "bytes": 3297,
+      "git_blob": "ed62ef5947a673cad855ac220b0a3267e5ec0155",
+      "path": "separator/source_provenance.json",
+      "sha256": "bd0533e13d51432a9d9f76f0b8348af027ac4cfd43e947636fc5757bb5e5aa14"
+    },
+    {
+      "bytes": 15030,
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "path": "separator/inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "bytes": 15030,
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_joint_remainder_20261129/signed/inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "bytes": 17273,
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "path": "separator/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 17273,
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_joint_remainder_20261129/signed/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 14691,
+      "git_blob": "5e6ea340042aff46b7c23872ea95470fbd4713df",
+      "path": "separator/inputs/pointwise_reality_and_history_pairing.md",
+      "sha256": "fcc6ec46634225d0e0a5af26ed2b717142c2ca3d26f1211042f7340fdcd32bda"
+    },
+    {
+      "bytes": 14691,
+      "git_blob": "5e6ea340042aff46b7c23872ea95470fbd4713df",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_joint_remainder_20261129/signed/inputs/pointwise_reality_and_history_pairing.md",
+      "sha256": "fcc6ec46634225d0e0a5af26ed2b717142c2ca3d26f1211042f7340fdcd32bda"
+    },
+    {
+      "bytes": 14379,
+      "git_blob": "5eaabb7f67e35497e18f9a9e4550ff88b81bb752",
+      "path": "separator/inputs/old_current_margin_obstruction.md",
+      "sha256": "90b6567b69f64e5dfcf51ef9a317ddb1191297ff8199a293d86db5c95095a68b"
+    },
+    {
+      "bytes": 14379,
+      "git_blob": "5eaabb7f67e35497e18f9a9e4550ff88b81bb752",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_current_margin_20261129/current/old_current_margin_obstruction.md",
+      "sha256": "90b6567b69f64e5dfcf51ef9a317ddb1191297ff8199a293d86db5c95095a68b"
+    },
+    {
+      "bytes": 18023,
+      "git_blob": "fbcaf4d4f7c304e27e3294d43236f4d3d2773744",
+      "path": "separator/inputs/finite_character_positive_weight.md",
+      "sha256": "5f6f96f8a5bda08720ac580f086fe72b44e7307eb056f5f773ddf7b9cab82f9b"
+    },
+    {
+      "bytes": 18023,
+      "git_blob": "fbcaf4d4f7c304e27e3294d43236f4d3d2773744",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_joint_remainder_20261129/current/inputs/finite_character_positive_weight.md",
+      "sha256": "5f6f96f8a5bda08720ac580f086fe72b44e7307eb056f5f773ddf7b9cab82f9b"
+    },
+    {
+      "bytes": 17246,
+      "git_blob": "6ca07ffd19a308d14637bfd7921bd9e8ea2bea24",
+      "path": "separator/inputs/complete_electric_center_pairing.md",
+      "sha256": "e882d3405bf9e19db3b32ebcdf4ef488175b14f22ae366b823d763874b342a0b"
+    },
+    {
+      "bytes": 17246,
+      "git_blob": "6ca07ffd19a308d14637bfd7921bd9e8ea2bea24",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_origin_20261129/analytic/complete_electric_center_pairing.md",
+      "sha256": "e882d3405bf9e19db3b32ebcdf4ef488175b14f22ae366b823d763874b342a0b"
+    },
+    {
+      "bytes": 12821,
+      "git_blob": "b41aad045564db0262d59aaf775597fb83dbd74f",
+      "path": "separator/inputs/complete_vacuum_mean_integration.md",
+      "sha256": "2741e34ea9e68296e76e9017ae3b362714c397e3767a45cea24a4c25a156fef6"
+    },
+    {
+      "bytes": 12821,
+      "git_blob": "b41aad045564db0262d59aaf775597fb83dbd74f",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_origin_20261129/averaging/complete_vacuum_mean_integration.md",
+      "sha256": "2741e34ea9e68296e76e9017ae3b362714c397e3767a45cea24a4c25a156fef6"
+    }
+  ],
+  "both_actual_cutoff_parities_checked": true,
+  "both_thermal_images_and_complete_spinor_traces_checked": true,
+  "complete_original_clovers_and_six_readouts_retained": true,
+  "conditional_obstruction_accepted": true,
+  "decision": "accept_conditional_obstruction_only",
+  "finite_sign_ratio_monotonicity_assumed": false,
+  "full_charged_pfaffian_positive_path_reviewed": true,
+  "fully_paired_error_fraction": "1/32",
+  "global_source_inverse_representation_assumed": false,
+  "human_operator": "Li Botao",
+  "immutable_source_pins_checked_against_input_tree": 7,
+  "independent_exact_checks": {
+    "actual_omitted_labels_checked_by_binomial_formula": [
+      229,
+      234
+    ],
+    "additional_primary_groups": 0,
+    "both_star_mean_deficit_fraction": "1/16",
+    "complete_four_spinor_readouts_checked": 2,
+    "independent_temporal_inverse_cases": [
+      {
+        "N": 42,
+        "both_thermal_trace_formulas": true,
+        "complete_antiperiodic_polynomial_inverse": true,
+        "mass": "-1/2592",
+        "positive_trace_separation": true
+      },
+      {
+        "N": 42,
+        "both_thermal_trace_formulas": true,
+        "complete_antiperiodic_polynomial_inverse": true,
+        "mass": "0",
+        "positive_trace_separation": true
+      },
+      {
+        "N": 42,
+        "both_thermal_trace_formulas": true,
+        "complete_antiperiodic_polynomial_inverse": true,
+        "mass": "1/2592",
+        "positive_trace_separation": true
+      },
+      {
+        "N": 45,
+        "both_thermal_trace_formulas": true,
+        "complete_antiperiodic_polynomial_inverse": true,
+        "mass": "-1/2592",
+        "positive_trace_separation": true
+      },
+      {
+        "N": 45,
+        "both_thermal_trace_formulas": true,
+        "complete_antiperiodic_polynomial_inverse": true,
+        "mass": "0",
+        "positive_trace_separation": true
+      },
+      {
+        "N": 45,
+        "both_thermal_trace_formulas": true,
+        "complete_antiperiodic_polynomial_inverse": true,
+        "mass": "1/2592",
+        "positive_trace_separation": true
+      }
+    ],
+    "original_and_reflected_spatial_masks_checked": true,
+    "original_pfaffian_path_gap_constants_checked": true,
+    "paired_error_fraction": "1/32",
+    "positive_product_rewrite_checked": true,
+    "signed_tail_fraction": "23/32"
+  },
+  "input_commit": "836b6f54e8a21c5478d0f681924a3e88bb29420b",
+  "input_tree": "ed039a5f4a882427ef795901318e3c2a57ae36ca",
+  "integrated_actual_current_obstruction_certified": false,
+  "new_completion_credit": 0,
+  "original_admissible_small_ratio_family_certified": false,
+  "physical_determinant_margin_certified": false,
+  "physical_numerator_endpoints_certified": false,
+  "physical_origin_exclusion_certified": false,
+  "positive_measure_neighborhood_argument_accepted": true,
+  "positive_monomial_actual_source_comparison_reviewed": true,
+  "review_date": "29 November 2026, America/New_York",
+  "review_document_sha256": "57aff8663be7b0ed81be43295752bb7be52a6dd9a73e95562530b874edb2ba19",
+  "review_kind": "Distinct noncontributor internal AI analytic review and read-only replay; not external human refereeing or formal proof verification.",
+  "review_verifier_sha256": "6d75ab70faa0340015be2c30972a5a019e84aaf68886327ae8e104a805a6a33c",
+  "reviewed_score": "1011/25=40.44",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/staple_tensor_extension",
+  "sink_inversion_sign_conclusion_limited_to_nonannihilating_combinations": true,
+  "ward_and_ledger_unchanged": true
+}

@@ -1,0 +1,30 @@
+{
+  "input_commit": "836b6f54e8a21c5478d0f681924a3e88bb29420b",
+  "input_tree": "ed039a5f4a882427ef795901318e3c2a57ae36ca",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/signed_acceptance",
+  "human_operator": "Li Botao",
+  "sources": [
+    {
+      "copied_path": "inputs/complete_current_logarithmic_volume_cancellation.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/logarithmic/complete_current_logarithmic_volume_cancellation.md",
+      "git_blob": "7650a77d0d2774c2f840c1312ae7e6e48d88a436",
+      "sha256": "bb1c39aff8716c89571c699bc99e2491a879f15476b393adddc169042285423e",
+      "bytes": 12689
+    },
+    {
+      "copied_path": "inputs/actual_current_logarithmic_normalization.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/normalization/actual_current_logarithmic_normalization.md",
+      "git_blob": "6ddfebdf8bf9503cf610cc08bca8af00546bdbca",
+      "sha256": "1fec807efe643cbd79644f564f2e6354aa1089f536d3b9082c19aa7e597f38cc",
+      "bytes": 22260
+    },
+    {
+      "copied_path": "inputs/complete_marked_current_comparison.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_joint_remainder_20261129/current/complete_marked_current_comparison.md",
+      "git_blob": "eddae3d3af9da510eabd48447a34c2f4dde22093",
+      "sha256": "73a06ba61750238b15a4fbed252dda12d960947680f32a12e090ca35c2a518fd",
+      "bytes": 19903
+    }
+  ],
+  "verification": "Each copied original source was freshly fetched at the input commit and its complete bytes matched the supplied full input-tree Git blob."
+}
