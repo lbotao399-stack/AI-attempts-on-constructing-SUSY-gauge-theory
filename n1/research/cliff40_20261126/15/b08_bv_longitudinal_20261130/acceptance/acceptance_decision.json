@@ -1,0 +1,326 @@
+{
+  "actual_current_normalized_covariance_bound_certified": false,
+  "all_original_criteria_and_source_normalization_preserved": true,
+  "all_original_momenta_histories_arcs_Pfaffian_and_contacts_retained": true,
+  "binding_preparer": "ChatGPT, GPT-6 Astra Pro, /root",
+  "bindings": [
+    {
+      "bytes": 8854,
+      "git_blob": "f09fa5cf20f70979c773fd8e72a1aa522b8b037c",
+      "path": "README.md",
+      "sha256": "a78c3a8bfc028ebe1ebcb84cc5048e5a5e8a3f9b94b975ee8b0869f584728320"
+    },
+    {
+      "bytes": 4601,
+      "git_blob": "6574b4adc96e95a873b1dbcb014c74e5b6f311ab",
+      "path": "WORK_PACKET.md",
+      "sha256": "082b894ea2722b3c0ff79bf05580f3fa0e3eea5120c4c480f04a2512c0c2119d"
+    },
+    {
+      "bytes": 13415,
+      "git_blob": "9c4af8210fb7e0aeb032e2703f27c393ed6c0523",
+      "path": "acceptance/acceptance_review.md",
+      "sha256": "dfc937dcf30c7d5c59350ee328315d87dca65ab533f38d6441e325a62042cd04"
+    },
+    {
+      "bytes": 12446,
+      "git_blob": "d9b449259e9e7b48afc7ac3d02815294cdc3236b",
+      "path": "acceptance/canonical_input_audit.json",
+      "sha256": "09e08b8c23df1fbc5450ff5a14621312d0d1b34dfcd1955ac6a7a429a23839b1"
+    },
+    {
+      "bytes": 15243,
+      "git_blob": "61e7c40d663db8f42dfb2066aae955e9d2731c2f",
+      "path": "haar/complete_joint_center_longitudinal_pairing.md",
+      "sha256": "7d8b7bbfeae18c74c8b30ce49bed2b5050be7be06aa7b6ef98d5ed58a9ba1c8b"
+    },
+    {
+      "bytes": 8979,
+      "git_blob": "58668093c6c1e919e7205c12a58c2890a8779a31",
+      "path": "haar/complete_joint_center_longitudinal_pairing_receipt.json",
+      "sha256": "b0c4e1ed8f177f5efe83117bb1e47e5c89b82293d7f4202e26112006beca8a8d"
+    },
+    {
+      "bytes": 22008,
+      "git_blob": "65bb1334ac37d4afc41e410c64ec882da26c0bfb",
+      "path": "haar/inputs/complete_electric_center_contraction.md",
+      "sha256": "69bb6edfd1903c85e94c2f384ed2e52063f9ed3ee35e3b3f74f816ee2023618d"
+    },
+    {
+      "bytes": 17246,
+      "git_blob": "6ca07ffd19a308d14637bfd7921bd9e8ea2bea24",
+      "path": "haar/inputs/complete_electric_center_pairing.md",
+      "sha256": "e882d3405bf9e19db3b32ebcdf4ef488175b14f22ae366b823d763874b342a0b"
+    },
+    {
+      "bytes": 19453,
+      "git_blob": "173d8b833dfeac8cef68ab5a4bd2b8d35d6a55e5",
+      "path": "haar/inputs/complete_electric_magnetic_contact.md",
+      "sha256": "69500d91b8a0491c713cdf1911feb321539d9a9d63e4cd415875073efe17fe63"
+    },
+    {
+      "bytes": 16530,
+      "git_blob": "face5adb701e024a237ce43c1706b3217adf100f",
+      "path": "haar/inputs/complete_filtered_signed_interference.md",
+      "sha256": "cb6359b4ead7eace75145afecd648b5fd0aec5c439ff2b81385fcd10555319f7"
+    },
+    {
+      "bytes": 10882,
+      "git_blob": "73d7e5e475929c51a8ca0daea0df75a49e45fcca",
+      "path": "haar/inputs/complete_polynomial_trial_signed_search.md",
+      "sha256": "3d8012b8c5532e12e7b134c0f12c77dda863516be76d160b03128093122567da"
+    },
+    {
+      "bytes": 12821,
+      "git_blob": "b41aad045564db0262d59aaf775597fb83dbd74f",
+      "path": "haar/inputs/complete_vacuum_mean_integration.md",
+      "sha256": "2741e34ea9e68296e76e9017ae3b362714c397e3767a45cea24a4c25a156fef6"
+    },
+    {
+      "bytes": 17273,
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "path": "haar/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 15165,
+      "git_blob": "ca97373e724a2bead27d964a000bae8f461e9b54",
+      "path": "haar/inputs/full_density_propagated_commutators.md",
+      "sha256": "33ca1a306178050af0b1b9b06ed89435ad187a521e799b49b745e583e7fbe255"
+    },
+    {
+      "bytes": 15030,
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "path": "haar/inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "bytes": 23939,
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "path": "haar/inputs/source_transfer_theorem.md",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "bytes": 4824,
+      "git_blob": "6581dae26590a34d14ac65d0185b1b84c4c44a37",
+      "path": "haar/source_provenance.json",
+      "sha256": "599454d7acc86855158a65ce9269a17eb850ca03416ab8b9ef329b8141ec4788"
+    },
+    {
+      "bytes": 12578,
+      "git_blob": "c72df4f85818bff27f47f224a9cea515790f2102",
+      "path": "haar/verify_complete_joint_center_longitudinal_pairing.py",
+      "sha256": "2820a6589fcb149de5d925afddb18c5414313640855dc4d61bf6617f36c435e5"
+    },
+    {
+      "bytes": 22412,
+      "git_blob": "b43b5f7f6fb5a988909f066ec9e21d5a1c23f2ba",
+      "path": "input_provenance.json",
+      "sha256": "e72001a9c07852316685c41f19b0898434d101fd374b19d7c481a2e2639b66e2"
+    },
+    {
+      "bytes": 4003,
+      "git_blob": "127535ef3bca88fbc76655615f6d67bbbb1a38de",
+      "path": "maintenance/replay_frozen_variational.py",
+      "sha256": "e7cef27aa2ff061d8b28a4639322820419b617e86375974755868e9b76f9e4ae"
+    },
+    {
+      "bytes": 20184,
+      "git_blob": "6d8373c070adf27d77abc49aa21d84881773df31",
+      "path": "parity/complete_physical_parity_resolution.md",
+      "sha256": "623cc69eb32b168b9f7fa5f00c0429041d9bd277cd74e0f4cf85c68ddb6bdc4b"
+    },
+    {
+      "bytes": 1691,
+      "git_blob": "0b153076e1f7162fa119e6f0aaef2baf530716c2",
+      "path": "parity/complete_physical_parity_resolution_certificate.json",
+      "sha256": "6f1ffae6b5569043dfd9bd225a9bf99c18eea5ae0aac82767b9d27987b317da3"
+    },
+    {
+      "bytes": 15165,
+      "git_blob": "ca97373e724a2bead27d964a000bae8f461e9b54",
+      "path": "parity/inputs/full_density_propagated_commutators.md",
+      "sha256": "33ca1a306178050af0b1b9b06ed89435ad187a521e799b49b745e583e7fbe255"
+    },
+    {
+      "bytes": 17087,
+      "git_blob": "fe4608211f6a5f446ec334451e326bb1cb7d63e3",
+      "path": "parity/inputs/full_ward_defect_adjoint.md",
+      "sha256": "0a70368bc93f471edb4008fb0e7c5e5dc9ca6a91ecf35eff6c0e11fc9f5702e2"
+    },
+    {
+      "bytes": 16344,
+      "git_blob": "db0d0723ea1ce1f5a73b154def03da2fd6b5f2e5",
+      "path": "parity/inputs/original_clifford_check.py",
+      "sha256": "74279a527950c91d04bc41972df0c1728816d27c962de54db2c4a1da5b9fd9e0"
+    },
+    {
+      "bytes": 17900,
+      "git_blob": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+      "path": "parity/inputs/physical_current_discrete_wronskian.md",
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528"
+    },
+    {
+      "bytes": 23939,
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "path": "parity/inputs/source_transfer_theorem.md",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "bytes": 8973,
+      "git_blob": "3e6081b3bef8e3aa6270fc86fbbe56979f9e7a52",
+      "path": "parity/inputs/spatial_parity_nonelimination.md",
+      "sha256": "e08c402a7f53276d780c72ac90ac82fcc927ab5bd22be13c339314b694b58487"
+    },
+    {
+      "bytes": 2512,
+      "git_blob": "d8bfb07ae0660072e206bda73541d4a2f8773c39",
+      "path": "parity/source_registry.json",
+      "sha256": "5cbffad48e26eb91e210fb6b0a6d0b2db92b498c92ea3c3fc4a9d9fa907d885a"
+    },
+    {
+      "bytes": 18008,
+      "git_blob": "56875ababf5e5b36e1681ad0fbd0432db63d3cc8",
+      "path": "parity/verify_complete_physical_parity_resolution.py",
+      "sha256": "37790f31aa15de0f9b0220979cc24ad97f45851201db8a0a8e36946e72f80c0f"
+    },
+    {
+      "bytes": 3658,
+      "git_blob": "87922cb72c4749922ba5423e551c7b003815eb92",
+      "path": "reviews/center_maintenance_scope.md",
+      "sha256": "fbefa9c109b7ba4b5d164c87fe7fd24fde66d0bfee5f36bce378f95dd7a0146e"
+    },
+    {
+      "bytes": 13620,
+      "git_blob": "0bfc9651e2ae09aaa7f3bff8ddbaa6387029d99f",
+      "path": "reviews/center_parity_spectral_scope.json",
+      "sha256": "b2c38c6aed40b67e6bf828e6e974672654eb8254a629d2aa8d68791787414a34"
+    },
+    {
+      "bytes": 9245,
+      "git_blob": "33c456584ebba6e777466f816668b06d7ae973e5",
+      "path": "reviews/center_parity_spectral_scope.md",
+      "sha256": "3bc62209646135daf5ae437fe35611c30e47b48e0b659bee4d634ebb63268b07"
+    },
+    {
+      "bytes": 6779,
+      "git_blob": "c0cb2388715a760ff15f0bce1fa48154ffe7c54a",
+      "path": "reviews/longitudinal_rows_haar_review.json",
+      "sha256": "c4d03e772f3d86678ce5fef414e17931d8df47bb248ee265d6f18453c8869c7f"
+    },
+    {
+      "bytes": 5897,
+      "git_blob": "d16d1824656a2fc32ce1ba22a93d790c18579b48",
+      "path": "reviews/longitudinal_rows_haar_review.md",
+      "sha256": "2f1425c7bf95aa867ed0977de1b4ead1373a10858a192f164ed3d1ae5f79931f"
+    },
+    {
+      "bytes": 1786,
+      "git_blob": "ae1026a2dc8c776362c82c0f08416511051520c3",
+      "path": "reviews/signed_scope_spectral_review.json",
+      "sha256": "46bd22e2d79d7ae719b03f8bc3aa37f8262eb9d5ca1b17bc0347e3de496905fa"
+    },
+    {
+      "bytes": 4361,
+      "git_blob": "2431edb3b795c3b59cebf38e6cd118b14e41ee8e",
+      "path": "reviews/signed_scope_spectral_review.md",
+      "sha256": "e9587523c49a3659b6c2ea4c78eee0ce3d64e63eb5adeb4dab8e30efb1c836f0"
+    },
+    {
+      "bytes": 10712,
+      "git_blob": "6add6fefd73c22afae8bcdf5d82339f0b56841a2",
+      "path": "reviews/verify_longitudinal_rows_haar_review.py",
+      "sha256": "68e3f03929cda7516c33f111aa8a1c9cd41c777b4e5b9690df0e2ffaca8feb95"
+    },
+    {
+      "bytes": 10667,
+      "git_blob": "56cf6a955116f169e643f5456580f9ed1a7803b8",
+      "path": "reviews/verify_signed_scope_spectral_review.py",
+      "sha256": "a97ccf7ddd12c092f6896516a9466fc69e8c2b71c2bb945ca43674bd065d208d"
+    },
+    {
+      "bytes": 5505,
+      "git_blob": "4419928b1c4b3caa8e80320a2e414cae92812402",
+      "path": "signed/complete_longitudinal_endpoint_scope.md",
+      "sha256": "9780f2fc76c1211ac0f21e8269a69b98a919abf350a9087719dbaf85f849850d"
+    },
+    {
+      "bytes": 1760,
+      "git_blob": "2b5232d4b9b9f25480c5b306d4535c5d206e5aff",
+      "path": "signed/source_provenance.json",
+      "sha256": "8a3b3080374d0a1baf1236854fbf7c7908bd2cf99adf49390c585fb7a2d4908e"
+    },
+    {
+      "bytes": 20683,
+      "git_blob": "1fed9ac2c35b89221e3c11180cb2f1310bb707f6",
+      "path": "spectral/complete_longitudinal_spectral_covariance.md",
+      "sha256": "433568877fe05204f37ea1768bb8b11f75f97ff5e70c52be11205e1ba9aa960c"
+    },
+    {
+      "bytes": 8760,
+      "git_blob": "d4b7f1ac9509cfb71dc198152f6ee23f2cdc3508",
+      "path": "spectral/complete_longitudinal_spectral_covariance_receipt.json",
+      "sha256": "069b2b532716aa1b38e08d4c0a456c212abb4348cf06e27fe667f4e069f5df65"
+    },
+    {
+      "bytes": 4750,
+      "git_blob": "bc3eb62bf1b3f116d5662bfd1a6cdc7396b50361",
+      "path": "spectral/source_provenance.json",
+      "sha256": "1eec78a69134ed1e3b4968ccd2978f2ba1c5365682cfba9b97ffb71cfc159ddc"
+    },
+    {
+      "bytes": 16594,
+      "git_blob": "07e6bc871df439f87a81ebd0f928d86d831de18b",
+      "path": "spectral/verify_complete_longitudinal_spectral_covariance.py",
+      "sha256": "f89ac25cbed0cf209977ee521c1f792d10914f2c76481e98ae4e2d77319e1dd5"
+    },
+    {
+      "bytes": 15224,
+      "git_blob": "a78e1ad717b255d93010cb7df57c5fa09c9e2475",
+      "path": "verify_packet.py",
+      "sha256": "3e823068d486b2c9fdc9deb259e2f29fe7dcbd5971d35d70059059f25f1dacf9"
+    },
+    {
+      "bytes": 1420,
+      "git_blob": "39350f464b597025f34af9f2af680b3a5c48b5c4",
+      "repository_path": ".github/workflows/b08-bv-longitudinal-20261130.yml",
+      "sha256": "dabfe7b27fa57a78a40774bd0c20d5a405564126db1009a0ee1299520efed986"
+    },
+    {
+      "bytes": 1523,
+      "git_blob": "95b4912f5016b40d08310304efdad3ccc38265b4",
+      "repository_path": ".github/workflows/b08-bv-variational-20261130.yml",
+      "sha256": "b034d6d2e5a049545668598026a33676d6a15bb1e2ab9afd436eb84aee14ba69"
+    },
+    {
+      "bytes": 3508,
+      "git_blob": "70243668d5722edf9e7b4619456a37fcbf0571f8",
+      "repository_path": "docs/maintenance/research_index.py",
+      "sha256": "7e4ceb7c43599589ca5394861e602b10cb0789785af6caeffc034c3a73f408c2"
+    }
+  ],
+  "contributor_calculation_check": "reviews/signed_scope_spectral_review.md",
+  "decision": "Accept exact bounded longitudinal identities and physical parity theorem; original physical tuning clauses remain open.",
+  "distinct_component_analytic_reviews": {
+    "haar": "reviews/longitudinal_rows_haar_review.md",
+    "parity": "reviews/center_parity_spectral_scope.md",
+    "spectral": "reviews/center_parity_spectral_scope.md"
+  },
+  "input_commit": "af8a1738822ea8644907c49dd702af12c2b6bfbd",
+  "input_tree": "79076ace0d981f7d9a7781f6158e2f14146f4d9a",
+  "ledger_or_direct_ward_changed": false,
+  "maintenance_review": "reviews/center_maintenance_scope.md",
+  "new_completion_credit": 0,
+  "new_diagnostic_method_groups": 0,
+  "original_admissible_small_ratio_sequence_certified": false,
+  "physical_determinant_margin_certified": false,
+  "physical_numerator_endpoints_established": false,
+  "physical_tuning_certified": false,
+  "primary_scientific_method_groups": 3,
+  "reviewed_score": "1011/25",
+  "scope_document": "acceptance/acceptance_review.md",
+  "scope_reviewer": "ChatGPT, GPT-6 Astra Pro, /root/signed_scope",
+  "scope_reviewer_contributions_disclosed": true,
+  "target_established": false,
+  "target_score": "809/20"
+}

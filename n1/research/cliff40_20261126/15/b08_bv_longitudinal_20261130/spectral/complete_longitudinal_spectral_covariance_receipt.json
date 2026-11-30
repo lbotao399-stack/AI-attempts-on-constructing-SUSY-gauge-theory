@@ -1,0 +1,273 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/longitudinal_rows",
+  "human_operator": "Li Botao",
+  "input_commit": "af8a1738822ea8644907c49dd702af12c2b6bfbd",
+  "input_tree": "79076ace0d981f7d9a7781f6158e2f14146f4d9a",
+  "primary_scientific_method_groups": 1,
+  "diagnostic_method_groups": 0,
+  "new_completion_credit": 0,
+  "scope": "finite exact complete-contraction algebra; no physical signed evaluation",
+  "sources": [
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/original_condition.md",
+      "bytes": 15030,
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/current_and_ward.md",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_momentum_gram_20261129/signed/complete_momentum_signed_ward_relation.md",
+      "bytes": 14169,
+      "sha256": "4fb666a4ed13b5f8e88587b3e799e0866d0f7e8ab03eed3980c91bb68737aa20",
+      "git_blob": "f4c5187ce2fd4bf8644c644cdb706b7da55e82e0"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_momentum_gram_20261129/signed/inputs/physical_current_discrete_wronskian.md",
+      "bytes": 17900,
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528",
+      "git_blob": "fea56c07aefea11f69174a4652f3d9c40f340e37"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md",
+      "bytes": 21857,
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df",
+      "git_blob": "49fd560fd968239f5afb3151bdc0604fcf739097"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/signed/complete_two_transition_signed_search.md",
+      "bytes": 10045,
+      "sha256": "3d7f2dd599fdd36d867eb64c26ca2c80da2bf0756f220753530c5b76e9efd3c1",
+      "git_blob": "7c8dfcd5da597b63c6b988745e6468291fc9dcc8"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/signed/complete_polynomial_trial_signed_search.md",
+      "bytes": 10882,
+      "sha256": "3d8012b8c5532e12e7b134c0f12c77dda863516be76d160b03128093122567da",
+      "git_blob": "73d7e5e475929c51a8ca0daea0df75a49e45fcca"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/complete_longitudinal_mass_contact.md",
+      "bytes": 11789,
+      "sha256": "1283f8a2b93320bd0f4347be5f1db974274012cf0b0715cd29584f26366acf7d",
+      "git_blob": "37331a034b5166b5658a0ee9d2510b2fb302a364"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_signed_mass_response_20261129/mass_response/complete_integrated_mass_response.md",
+      "bytes": 12041,
+      "sha256": "4169497dcc5505eb419bbf17be8fee37565f5ce734b32d96a77642eaec9c1fcf",
+      "git_blob": "8332761b54d4d15f704bfa08fb904b2a934a8242"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/commutator/full_density_propagated_commutators.md",
+      "bytes": 15165,
+      "sha256": "33ca1a306178050af0b1b9b06ed89435ad187a521e799b49b745e583e7fbe255",
+      "git_blob": "ca97373e724a2bead27d964a000bae8f461e9b54"
+    }
+  ],
+  "complete_history_algebra": {
+    "independent_formal_complete_transitions": 3,
+    "ordered_history_pairs": 9,
+    "complete_source_contractions_only": true,
+    "original_c2_includes_independent_equal_gap_weight": true,
+    "original_c2_weight_sum": "1",
+    "generic_antisymmetrization_and_nonsingular_kernel": true,
+    "complete_local_gamma_covariance_retained": true,
+    "complete_parity_sign_assignments": [
+      [
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        1
+      ],
+      [
+        -1,
+        1,
+        -1
+      ],
+      [
+        -1,
+        1,
+        1
+      ],
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        -1,
+        1
+      ],
+      [
+        1,
+        1,
+        -1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "all_four_history_sign_channels_retained": true,
+    "original_Gplus_over_c2_factor_retained": true,
+    "weighted_polynomial_mismatch_is_distinct_covariance": true,
+    "both_current_zero_continuations_checked": true,
+    "same_mass_determinant_identity_off_zero": true,
+    "physical_sign_or_margin_assigned": false
+  },
+  "both_arc_Laurent_identities": [
+    {
+      "N": 36,
+      "t": 12,
+      "independent_histories": [
+        {
+          "first_arc_powers": [
+            22,
+            10
+          ],
+          "second_arc_powers": [
+            10,
+            22
+          ],
+          "both_arcs_total_original_length": 36
+        },
+        {
+          "first_arc_powers": [
+            22,
+            10
+          ],
+          "second_arc_powers": [
+            10,
+            22
+          ],
+          "both_arcs_total_original_length": 36
+        }
+      ],
+      "complete_parity_channels": [
+        {
+          "first_gamma_sign": -1,
+          "second_gamma_sign": -1,
+          "exact_channel": "difference",
+          "channel_sign": -1,
+          "equal_positive_gap_factor_vanishes": true
+        },
+        {
+          "first_gamma_sign": -1,
+          "second_gamma_sign": 1,
+          "exact_channel": "sum",
+          "channel_sign": 1,
+          "equal_positive_gap_factor_vanishes": false
+        },
+        {
+          "first_gamma_sign": 1,
+          "second_gamma_sign": -1,
+          "exact_channel": "sum",
+          "channel_sign": -1,
+          "equal_positive_gap_factor_vanishes": false
+        },
+        {
+          "first_gamma_sign": 1,
+          "second_gamma_sign": 1,
+          "exact_channel": "difference",
+          "channel_sign": 1,
+          "equal_positive_gap_factor_vanishes": true
+        }
+      ],
+      "equal_gap_current_weight_retained": true,
+      "centered_difference_is_sinh_gap": true,
+      "polynomial_contains_geometric_mean": true
+    },
+    {
+      "N": 39,
+      "t": 13,
+      "independent_histories": [
+        {
+          "first_arc_powers": [
+            24,
+            11
+          ],
+          "second_arc_powers": [
+            11,
+            24
+          ],
+          "both_arcs_total_original_length": 39
+        },
+        {
+          "first_arc_powers": [
+            24,
+            11
+          ],
+          "second_arc_powers": [
+            11,
+            24
+          ],
+          "both_arcs_total_original_length": 39
+        }
+      ],
+      "complete_parity_channels": [
+        {
+          "first_gamma_sign": -1,
+          "second_gamma_sign": -1,
+          "exact_channel": "difference",
+          "channel_sign": -1,
+          "equal_positive_gap_factor_vanishes": true
+        },
+        {
+          "first_gamma_sign": -1,
+          "second_gamma_sign": 1,
+          "exact_channel": "sum",
+          "channel_sign": 1,
+          "equal_positive_gap_factor_vanishes": false
+        },
+        {
+          "first_gamma_sign": 1,
+          "second_gamma_sign": -1,
+          "exact_channel": "sum",
+          "channel_sign": -1,
+          "equal_positive_gap_factor_vanishes": false
+        },
+        {
+          "first_gamma_sign": 1,
+          "second_gamma_sign": 1,
+          "exact_channel": "difference",
+          "channel_sign": 1,
+          "equal_positive_gap_factor_vanishes": true
+        }
+      ],
+      "equal_gap_current_weight_retained": true,
+      "centered_difference_is_sinh_gap": true,
+      "polynomial_contains_geometric_mean": true
+    }
+  ],
+  "physical_parity_theorem_is_separate_dependency": true,
+  "original_pfaffian_contacts_and_physical_normalization_unchanged": true,
+  "direct_Ward_and_ledger_changed": false,
+  "artifacts": {
+    "complete_longitudinal_spectral_covariance.md": {
+      "bytes": 20683,
+      "sha256": "433568877fe05204f37ea1768bb8b11f75f97ff5e70c52be11205e1ba9aa960c",
+      "git_blob": "1fed9ac2c35b89221e3c11180cb2f1310bb707f6"
+    },
+    "verify_complete_longitudinal_spectral_covariance.py": {
+      "bytes": 16594,
+      "sha256": "f89ac25cbed0cf209977ee521c1f792d10914f2c76481e98ae4e2d77319e1dd5",
+      "git_blob": "07e6bc871df439f87a81ebd0f928d86d831de18b"
+    },
+    "source_provenance.json": {
+      "bytes": 4750,
+      "sha256": "1eec78a69134ed1e3b4968ccd2978f2ba1c5365682cfba9b97ffb71cfc159ddc",
+      "git_blob": "bc3eb62bf1b3f116d5662bfd1a6cdc7396b50361"
+    }
+  }
+}

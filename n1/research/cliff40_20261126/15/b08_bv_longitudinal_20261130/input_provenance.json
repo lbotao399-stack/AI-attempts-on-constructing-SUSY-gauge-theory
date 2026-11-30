@@ -1,0 +1,455 @@
+{
+  "actual_c2_normalization_replaced": false,
+  "complete_input_tree_leaves": 4516,
+  "component_source_declarations": [
+    {
+      "bytes": 15030,
+      "component": "spectral",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "bytes": 17273,
+      "component": "spectral",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 14169,
+      "component": "spectral",
+      "git_blob": "f4c5187ce2fd4bf8644c644cdb706b7da55e82e0",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_momentum_gram_20261129/signed/complete_momentum_signed_ward_relation.md",
+      "sha256": "4fb666a4ed13b5f8e88587b3e799e0866d0f7e8ab03eed3980c91bb68737aa20"
+    },
+    {
+      "bytes": 17900,
+      "component": "spectral",
+      "git_blob": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_momentum_gram_20261129/signed/inputs/physical_current_discrete_wronskian.md",
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528"
+    },
+    {
+      "bytes": 21857,
+      "component": "spectral",
+      "git_blob": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md",
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df"
+    },
+    {
+      "bytes": 10045,
+      "component": "spectral",
+      "git_blob": "7c8dfcd5da597b63c6b988745e6468291fc9dcc8",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/signed/complete_two_transition_signed_search.md",
+      "sha256": "3d7f2dd599fdd36d867eb64c26ca2c80da2bf0756f220753530c5b76e9efd3c1"
+    },
+    {
+      "bytes": 10882,
+      "component": "spectral",
+      "git_blob": "73d7e5e475929c51a8ca0daea0df75a49e45fcca",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/signed/complete_polynomial_trial_signed_search.md",
+      "sha256": "3d8012b8c5532e12e7b134c0f12c77dda863516be76d160b03128093122567da"
+    },
+    {
+      "bytes": 11789,
+      "component": "spectral",
+      "git_blob": "37331a034b5166b5658a0ee9d2510b2fb302a364",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/complete_longitudinal_mass_contact.md",
+      "sha256": "1283f8a2b93320bd0f4347be5f1db974274012cf0b0715cd29584f26366acf7d"
+    },
+    {
+      "bytes": 12041,
+      "component": "spectral",
+      "git_blob": "8332761b54d4d15f704bfa08fb904b2a934a8242",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_signed_mass_response_20261129/mass_response/complete_integrated_mass_response.md",
+      "sha256": "4169497dcc5505eb419bbf17be8fee37565f5ce734b32d96a77642eaec9c1fcf"
+    },
+    {
+      "bytes": 15165,
+      "component": "spectral",
+      "git_blob": "ca97373e724a2bead27d964a000bae8f461e9b54",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/commutator/full_density_propagated_commutators.md",
+      "sha256": "33ca1a306178050af0b1b9b06ed89435ad187a521e799b49b745e583e7fbe255"
+    },
+    {
+      "bytes": 8973,
+      "component": "parity",
+      "copy": "parity/inputs/spatial_parity_nonelimination.md",
+      "git_blob": "3e6081b3bef8e3aa6270fc86fbbe56979f9e7a52",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_oriented_mass_20261129/orientation/spatial_parity_nonelimination.md",
+      "sha256": "e08c402a7f53276d780c72ac90ac82fcc927ab5bd22be13c339314b694b58487"
+    },
+    {
+      "bytes": 16344,
+      "component": "parity",
+      "copy": "parity/inputs/original_clifford_check.py",
+      "git_blob": "db0d0723ea1ce1f5a73b154def03da2fd6b5f2e5",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_signal/determinant/verify_physical_current_discrete_wronskian.py",
+      "sha256": "74279a527950c91d04bc41972df0c1728816d27c962de54db2c4a1da5b9fd9e0"
+    },
+    {
+      "bytes": 17087,
+      "component": "parity",
+      "copy": "parity/inputs/full_ward_defect_adjoint.md",
+      "git_blob": "fe4608211f6a5f446ec334451e326bb1cb7d63e3",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_defect/strictness/full_ward_defect_adjoint.md",
+      "sha256": "0a70368bc93f471edb4008fb0e7c5e5dc9ca6a91ecf35eff6c0e11fc9f5702e2"
+    },
+    {
+      "bytes": 23939,
+      "component": "parity",
+      "copy": "parity/inputs/source_transfer_theorem.md",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/trial/inputs/source_transfer_theorem.md",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "bytes": 15165,
+      "component": "parity",
+      "copy": "parity/inputs/full_density_propagated_commutators.md",
+      "git_blob": "ca97373e724a2bead27d964a000bae8f461e9b54",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/trial/inputs/full_density_propagated_commutators.md",
+      "sha256": "33ca1a306178050af0b1b9b06ed89435ad187a521e799b49b745e583e7fbe255"
+    },
+    {
+      "bytes": 17900,
+      "component": "parity",
+      "copy": "parity/inputs/physical_current_discrete_wronskian.md",
+      "git_blob": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_signal/determinant/physical_current_discrete_wronskian.md",
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528"
+    },
+    {
+      "bytes": 15030,
+      "component": "haar",
+      "copy": "haar/inputs/original_condition.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "bytes": 17273,
+      "component": "haar",
+      "copy": "haar/inputs/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/interference/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 23939,
+      "component": "haar",
+      "copy": "haar/inputs/source_transfer_theorem.md",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/interference/inputs/source_transfer_theorem.md",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "bytes": 17246,
+      "component": "haar",
+      "copy": "haar/inputs/complete_electric_center_pairing.md",
+      "git_blob": "6ca07ffd19a308d14637bfd7921bd9e8ea2bea24",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_origin_20261129/analytic/complete_electric_center_pairing.md",
+      "sha256": "e882d3405bf9e19db3b32ebcdf4ef488175b14f22ae366b823d763874b342a0b"
+    },
+    {
+      "bytes": 12821,
+      "component": "haar",
+      "copy": "haar/inputs/complete_vacuum_mean_integration.md",
+      "git_blob": "b41aad045564db0262d59aaf775597fb83dbd74f",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_origin_20261129/averaging/complete_vacuum_mean_integration.md",
+      "sha256": "2741e34ea9e68296e76e9017ae3b362714c397e3767a45cea24a4c25a156fef6"
+    },
+    {
+      "bytes": 22008,
+      "component": "haar",
+      "copy": "haar/inputs/complete_electric_center_contraction.md",
+      "git_blob": "65bb1334ac37d4afc41e410c64ec882da26c0bfb",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_origin_20261129/contractions/complete_electric_center_contraction.md",
+      "sha256": "69bb6edfd1903c85e94c2f384ed2e52063f9ed3ee35e3b3f74f816ee2023618d"
+    },
+    {
+      "bytes": 10882,
+      "component": "haar",
+      "copy": "haar/inputs/complete_polynomial_trial_signed_search.md",
+      "git_blob": "73d7e5e475929c51a8ca0daea0df75a49e45fcca",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/signed/complete_polynomial_trial_signed_search.md",
+      "sha256": "3d8012b8c5532e12e7b134c0f12c77dda863516be76d160b03128093122567da"
+    },
+    {
+      "bytes": 16530,
+      "component": "haar",
+      "copy": "haar/inputs/complete_filtered_signed_interference.md",
+      "git_blob": "face5adb701e024a237ce43c1706b3217adf100f",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/interference/complete_filtered_signed_interference.md",
+      "sha256": "cb6359b4ead7eace75145afecd648b5fd0aec5c439ff2b81385fcd10555319f7"
+    },
+    {
+      "bytes": 19453,
+      "component": "haar",
+      "copy": "haar/inputs/complete_electric_magnetic_contact.md",
+      "git_blob": "173d8b833dfeac8cef68ab5a4bd2b8d35d6a55e5",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/thermal/complete_electric_magnetic_contact.md",
+      "sha256": "69500d91b8a0491c713cdf1911feb321539d9a9d63e4cd415875073efe17fe63"
+    },
+    {
+      "bytes": 15165,
+      "component": "haar",
+      "copy": "haar/inputs/full_density_propagated_commutators.md",
+      "git_blob": "ca97373e724a2bead27d964a000bae8f461e9b54",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/commutator/full_density_propagated_commutators.md",
+      "sha256": "33ca1a306178050af0b1b9b06ed89435ad187a521e799b49b745e583e7fbe255"
+    },
+    {
+      "bytes": 15030,
+      "component": "signed",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "bytes": 11789,
+      "component": "signed",
+      "git_blob": "37331a034b5166b5658a0ee9d2510b2fb302a364",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/complete_longitudinal_mass_contact.md",
+      "sha256": "1283f8a2b93320bd0f4347be5f1db974274012cf0b0715cd29584f26366acf7d"
+    },
+    {
+      "bytes": 12041,
+      "component": "signed",
+      "git_blob": "8332761b54d4d15f704bfa08fb904b2a934a8242",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_signed_mass_response_20261129/mass_response/complete_integrated_mass_response.md",
+      "sha256": "4169497dcc5505eb419bbf17be8fee37565f5ce734b32d96a77642eaec9c1fcf"
+    },
+    {
+      "bytes": 15408,
+      "component": "signed",
+      "git_blob": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+      "repository_path": "n1/milestones/B08_refinement_1_5.md",
+      "sha256": "38143a323e75d2f868cf3577ba5c2b6122204baf823ff10b6aee791e19d967b0"
+    }
+  ],
+  "direct_ward": {
+    "branch": "work/149-adjoint-force-20261129",
+    "changed": false,
+    "head": "9696f48a5e17299b1bb838ff9c895072f864f1db",
+    "pr": 227
+  },
+  "historical_scientific_bytes_changed": false,
+  "historical_variational_replay_commit": "af8a1738822ea8644907c49dd702af12c2b6bfbd",
+  "inherited_repository_inputs": [
+    {
+      "bytes": 15408,
+      "git_blob": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+      "repository_path": "n1/milestones/B08_refinement_1_5.md",
+      "sha256": "38143a323e75d2f868cf3577ba5c2b6122204baf823ff10b6aee791e19d967b0"
+    },
+    {
+      "bytes": 11789,
+      "git_blob": "37331a034b5166b5658a0ee9d2510b2fb302a364",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/complete_longitudinal_mass_contact.md",
+      "sha256": "1283f8a2b93320bd0f4347be5f1db974274012cf0b0715cd29584f26366acf7d"
+    },
+    {
+      "bytes": 17273,
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 15030,
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "bytes": 14169,
+      "git_blob": "f4c5187ce2fd4bf8644c644cdb706b7da55e82e0",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_momentum_gram_20261129/signed/complete_momentum_signed_ward_relation.md",
+      "sha256": "4fb666a4ed13b5f8e88587b3e799e0866d0f7e8ab03eed3980c91bb68737aa20"
+    },
+    {
+      "bytes": 17900,
+      "git_blob": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_momentum_gram_20261129/signed/inputs/physical_current_discrete_wronskian.md",
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528"
+    },
+    {
+      "bytes": 15165,
+      "git_blob": "ca97373e724a2bead27d964a000bae8f461e9b54",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/commutator/full_density_propagated_commutators.md",
+      "sha256": "33ca1a306178050af0b1b9b06ed89435ad187a521e799b49b745e583e7fbe255"
+    },
+    {
+      "bytes": 10045,
+      "git_blob": "7c8dfcd5da597b63c6b988745e6468291fc9dcc8",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/signed/complete_two_transition_signed_search.md",
+      "sha256": "3d7f2dd599fdd36d867eb64c26ca2c80da2bf0756f220753530c5b76e9efd3c1"
+    },
+    {
+      "bytes": 10882,
+      "git_blob": "73d7e5e475929c51a8ca0daea0df75a49e45fcca",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/signed/complete_polynomial_trial_signed_search.md",
+      "sha256": "3d8012b8c5532e12e7b134c0f12c77dda863516be76d160b03128093122567da"
+    },
+    {
+      "bytes": 21857,
+      "git_blob": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md",
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df"
+    },
+    {
+      "bytes": 12041,
+      "git_blob": "8332761b54d4d15f704bfa08fb904b2a934a8242",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_signed_mass_response_20261129/mass_response/complete_integrated_mass_response.md",
+      "sha256": "4169497dcc5505eb419bbf17be8fee37565f5ce734b32d96a77642eaec9c1fcf"
+    }
+  ],
+  "input_commit": "af8a1738822ea8644907c49dd702af12c2b6bfbd",
+  "input_tree": "79076ace0d981f7d9a7781f6158e2f14146f4d9a",
+  "maintenance_generator": {
+    "git_blob": "70243668d5722edf9e7b4619456a37fcbf0571f8",
+    "inherited_unchanged": true,
+    "repository_path": "docs/maintenance/research_index.py"
+  },
+  "new_completion_credit": 0,
+  "original_physical_source_replaced": false,
+  "original_source_paths": 24,
+  "protected_original_files": [
+    {
+      "bytes": 1780354,
+      "git_blob": "907edb7ca9bf348b5ca547bb87503470527a657d",
+      "path": "n1/milestones/ledger.json",
+      "sha256": "fd8d4af58a233870fd3957636a801ab80639591d13c56aea4213d31c8b14297e"
+    },
+    {
+      "bytes": 15408,
+      "git_blob": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+      "path": "n1/milestones/B08_refinement_1_5.md",
+      "sha256": "38143a323e75d2f868cf3577ba5c2b6122204baf823ff10b6aee791e19d967b0"
+    },
+    {
+      "bytes": 19935,
+      "git_blob": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "path": "coordination/assessment.json",
+      "sha256": "f0f123fa53f33598a67d0107a0eca899552d0a9cd756d60f76f276d54f7ed56c"
+    }
+  ],
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "reviewed_score": "1011/25",
+  "source_copies": [
+    {
+      "bytes": 22008,
+      "copy": "haar/inputs/complete_electric_center_contraction.md",
+      "git_blob": "65bb1334ac37d4afc41e410c64ec882da26c0bfb",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_origin_20261129/contractions/complete_electric_center_contraction.md",
+      "sha256": "69bb6edfd1903c85e94c2f384ed2e52063f9ed3ee35e3b3f74f816ee2023618d"
+    },
+    {
+      "bytes": 17246,
+      "copy": "haar/inputs/complete_electric_center_pairing.md",
+      "git_blob": "6ca07ffd19a308d14637bfd7921bd9e8ea2bea24",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_origin_20261129/analytic/complete_electric_center_pairing.md",
+      "sha256": "e882d3405bf9e19db3b32ebcdf4ef488175b14f22ae366b823d763874b342a0b"
+    },
+    {
+      "bytes": 19453,
+      "copy": "haar/inputs/complete_electric_magnetic_contact.md",
+      "git_blob": "173d8b833dfeac8cef68ab5a4bd2b8d35d6a55e5",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/thermal/complete_electric_magnetic_contact.md",
+      "sha256": "69500d91b8a0491c713cdf1911feb321539d9a9d63e4cd415875073efe17fe63"
+    },
+    {
+      "bytes": 16530,
+      "copy": "haar/inputs/complete_filtered_signed_interference.md",
+      "git_blob": "face5adb701e024a237ce43c1706b3217adf100f",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/interference/complete_filtered_signed_interference.md",
+      "sha256": "cb6359b4ead7eace75145afecd648b5fd0aec5c439ff2b81385fcd10555319f7"
+    },
+    {
+      "bytes": 10882,
+      "copy": "haar/inputs/complete_polynomial_trial_signed_search.md",
+      "git_blob": "73d7e5e475929c51a8ca0daea0df75a49e45fcca",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/signed/complete_polynomial_trial_signed_search.md",
+      "sha256": "3d8012b8c5532e12e7b134c0f12c77dda863516be76d160b03128093122567da"
+    },
+    {
+      "bytes": 12821,
+      "copy": "haar/inputs/complete_vacuum_mean_integration.md",
+      "git_blob": "b41aad045564db0262d59aaf775597fb83dbd74f",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_origin_20261129/averaging/complete_vacuum_mean_integration.md",
+      "sha256": "2741e34ea9e68296e76e9017ae3b362714c397e3767a45cea24a4c25a156fef6"
+    },
+    {
+      "bytes": 17273,
+      "copy": "haar/inputs/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/interference/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 15165,
+      "copy": "haar/inputs/full_density_propagated_commutators.md",
+      "git_blob": "ca97373e724a2bead27d964a000bae8f461e9b54",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/commutator/full_density_propagated_commutators.md",
+      "sha256": "33ca1a306178050af0b1b9b06ed89435ad187a521e799b49b745e583e7fbe255"
+    },
+    {
+      "bytes": 15030,
+      "copy": "haar/inputs/original_condition.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "bytes": 23939,
+      "copy": "haar/inputs/source_transfer_theorem.md",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/interference/inputs/source_transfer_theorem.md",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "bytes": 15165,
+      "copy": "parity/inputs/full_density_propagated_commutators.md",
+      "git_blob": "ca97373e724a2bead27d964a000bae8f461e9b54",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/trial/inputs/full_density_propagated_commutators.md",
+      "sha256": "33ca1a306178050af0b1b9b06ed89435ad187a521e799b49b745e583e7fbe255"
+    },
+    {
+      "bytes": 17087,
+      "copy": "parity/inputs/full_ward_defect_adjoint.md",
+      "git_blob": "fe4608211f6a5f446ec334451e326bb1cb7d63e3",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_defect/strictness/full_ward_defect_adjoint.md",
+      "sha256": "0a70368bc93f471edb4008fb0e7c5e5dc9ca6a91ecf35eff6c0e11fc9f5702e2"
+    },
+    {
+      "bytes": 16344,
+      "copy": "parity/inputs/original_clifford_check.py",
+      "git_blob": "db0d0723ea1ce1f5a73b154def03da2fd6b5f2e5",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_signal/determinant/verify_physical_current_discrete_wronskian.py",
+      "sha256": "74279a527950c91d04bc41972df0c1728816d27c962de54db2c4a1da5b9fd9e0"
+    },
+    {
+      "bytes": 17900,
+      "copy": "parity/inputs/physical_current_discrete_wronskian.md",
+      "git_blob": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_signal/determinant/physical_current_discrete_wronskian.md",
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528"
+    },
+    {
+      "bytes": 23939,
+      "copy": "parity/inputs/source_transfer_theorem.md",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/trial/inputs/source_transfer_theorem.md",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "bytes": 8973,
+      "copy": "parity/inputs/spatial_parity_nonelimination.md",
+      "git_blob": "3e6081b3bef8e3aa6270fc86fbbe56979f9e7a52",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_oriented_mass_20261129/orientation/spatial_parity_nonelimination.md",
+      "sha256": "e08c402a7f53276d780c72ac90ac82fcc927ab5bd22be13c339314b694b58487"
+    }
+  ],
+  "unique_original_source_blobs": 20
+}

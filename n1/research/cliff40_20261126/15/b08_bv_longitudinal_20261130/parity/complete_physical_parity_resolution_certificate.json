@@ -1,0 +1,46 @@
+{
+  "actual_current_normalized_covariance_bound": false,
+  "actual_determinant_margin": false,
+  "actual_signed_endpoint": false,
+  "canonical_checks": {
+    "canonical_source_monomials": 4096,
+    "checked_nonzero_source_entries": 265721,
+    "complete_spatial_matrix_determinant": "509928",
+    "fixture_is_physical_lattice": false,
+    "full_canonical_modes": 6,
+    "full_fock_dimension": 64,
+    "temporal_trace_seam_comparisons": 6
+  },
+  "complete_momentum_checks": [
+    {
+      "N": 36,
+      "all_momenta": 46656,
+      "complete_two_momentum_orbits": 23324,
+      "self_inverse_momenta": 8
+    },
+    {
+      "N": 39,
+      "all_momenta": 59319,
+      "complete_two_momentum_orbits": 29659,
+      "self_inverse_momenta": 1
+    }
+  ],
+  "complete_pinned_inputs": 6,
+  "complete_spinor_checks": {
+    "complete_phase_pair_comparisons": 8,
+    "full_spinor_outputs": 4,
+    "independent_real_source_indeterminates": 16,
+    "physical_mixed_center_cancelled": false,
+    "same_transition_covariance_redistributed": true
+  },
+  "completion_credit": 0,
+  "input_commit": "af8a1738822ea8644907c49dd702af12c2b6bfbd",
+  "input_tree": "79076ace0d981f7d9a7781f6158e2f14146f4d9a",
+  "new_diagnostic_method_groups": 0,
+  "new_primary_method_groups": 1,
+  "original_admissible_small_ratio_sequence": false,
+  "proof_sha256": "623cc69eb32b168b9f7fa5f00c0429041d9bd277cd74e0f4cf85c68ddb6bdc4b",
+  "schema": 1,
+  "scope": "Exact canonical and full-orbit algebra checks; the analytic theorem acts on all original physical states. No finite fixture is a physical numerator or current-scale estimate.",
+  "source_registry_sha256": "5cbffad48e26eb91e210fb6b0a6d0b2db92b498c92ea3c3fc4a9d9fa907d885a"
+}

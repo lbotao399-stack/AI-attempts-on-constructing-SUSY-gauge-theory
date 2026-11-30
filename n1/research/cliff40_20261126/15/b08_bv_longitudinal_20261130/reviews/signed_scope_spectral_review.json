@@ -1,0 +1,34 @@
+{
+  "actual_current_normalized_margin_certified": false,
+  "additional_diagnostic_method_groups": 0,
+  "additional_primary_method_groups": 0,
+  "attribution": "Contributor verification: this reviewer contributed the derivative-current covariance and authored the separate parity theorem. The checker is separately implemented and imports no author verifier; noncontributor analytic review is recorded separately.",
+  "bindings": {
+    "reviews/signed_scope_spectral_review.md": "e9587523c49a3659b6c2ea4c78eee0ce3d64e63eb5adeb4dab8e30efb1c836f0",
+    "spectral/complete_longitudinal_spectral_covariance.md": "433568877fe05204f37ea1768bb8b11f75f97ff5e70c52be11205e1ba9aa960c",
+    "spectral/complete_longitudinal_spectral_covariance_receipt.json": "069b2b532716aa1b38e08d4c0a456c212abb4348cf06e27fe667f4e069f5df65",
+    "spectral/source_provenance.json": "1eec78a69134ed1e3b4968ccd2978f2ba1c5365682cfba9b97ffb71cfc159ddc",
+    "spectral/verify_complete_longitudinal_spectral_covariance.py": "f89ac25cbed0cf209977ee521c1f792d10914f2c76481e98ae4e2d77319e1dd5"
+  },
+  "complete_contraction_checks": {
+    "complete_formal_transitions": 3,
+    "equal_eigenvalue_current_retained": true,
+    "generic_same_transition_defect_retained": true,
+    "independent_history_pairs": 9,
+    "weighted_mismatch_is_distinct_covariance": true
+  },
+  "completion_credit": 0,
+  "input_commit": "af8a1738822ea8644907c49dd702af12c2b6bfbd",
+  "input_tree": "79076ace0d981f7d9a7781f6158e2f14146f4d9a",
+  "physical_signed_value_assigned": false,
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/signed_scope",
+  "status": "PASS",
+  "thermal_and_determinant_checks": {
+    "both_arc_periods": [
+      36,
+      39
+    ],
+    "off_zero_determinant_identity": true,
+    "same_mass_normalization_preserved": true
+  }
+}

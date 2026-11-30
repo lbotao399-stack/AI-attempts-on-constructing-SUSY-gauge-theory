@@ -1,0 +1,284 @@
+{
+  "additional_primary_method_groups": 0,
+  "analytic_scope": {
+    "Gauss_holonomy_both_seams_and_fermion_parity_square": true,
+    "actual_c2_including_equal_gap_weight_and_Gplus_over_c2_factor": true,
+    "actual_numerator_endpoint_signs_certified": false,
+    "all_four_signed_thermal_channels_retained": true,
+    "all_original_Pfaffian_density_Wilson_source_and_cubic_contacts_retained": true,
+    "both_independent_history_antisymmetrization_coefficients": true,
+    "complete_all_momentum_orbit_basis_and_all_four_phase_pairs": true,
+    "complete_density_and_canonical_source_conjugacy": true,
+    "determinant_margin_on_possible_zero_set_certified": false,
+    "direct_Ward_or_ledger_changed": false,
+    "full_gamma_zero_weighted_polynomial_mismatch_retained": true,
+    "mixed_means_integrable_without_assumed_second_moment": true,
+    "original_admissible_small_ratio_sequence_certified": false,
+    "physical_current_normalized_covariance_bound_certified": false,
+    "physical_signed_integral_evaluated": false,
+    "same_mass_off_zero_determinant_identity": true,
+    "same_transition_defect_redistributed_without_source_cancellation": true,
+    "unweighted_P_zero_used_for_weighted_cancellation": false
+  },
+  "author_independent_analytic_review": true,
+  "bindings": {
+    "parity/complete_physical_parity_resolution.md": {
+      "bytes": 20184,
+      "git_blob": "6d8373c070adf27d77abc49aa21d84881773df31",
+      "sha256": "623cc69eb32b168b9f7fa5f00c0429041d9bd277cd74e0f4cf85c68ddb6bdc4b"
+    },
+    "parity/complete_physical_parity_resolution_certificate.json": {
+      "bytes": 1691,
+      "git_blob": "0b153076e1f7162fa119e6f0aaef2baf530716c2",
+      "sha256": "6f1ffae6b5569043dfd9bd225a9bf99c18eea5ae0aac82767b9d27987b317da3"
+    },
+    "parity/inputs/full_density_propagated_commutators.md": {
+      "bytes": 15165,
+      "git_blob": "ca97373e724a2bead27d964a000bae8f461e9b54",
+      "sha256": "33ca1a306178050af0b1b9b06ed89435ad187a521e799b49b745e583e7fbe255"
+    },
+    "parity/inputs/full_ward_defect_adjoint.md": {
+      "bytes": 17087,
+      "git_blob": "fe4608211f6a5f446ec334451e326bb1cb7d63e3",
+      "sha256": "0a70368bc93f471edb4008fb0e7c5e5dc9ca6a91ecf35eff6c0e11fc9f5702e2"
+    },
+    "parity/inputs/original_clifford_check.py": {
+      "bytes": 16344,
+      "git_blob": "db0d0723ea1ce1f5a73b154def03da2fd6b5f2e5",
+      "sha256": "74279a527950c91d04bc41972df0c1728816d27c962de54db2c4a1da5b9fd9e0"
+    },
+    "parity/inputs/physical_current_discrete_wronskian.md": {
+      "bytes": 17900,
+      "git_blob": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528"
+    },
+    "parity/inputs/source_transfer_theorem.md": {
+      "bytes": 23939,
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    "parity/inputs/spatial_parity_nonelimination.md": {
+      "bytes": 8973,
+      "git_blob": "3e6081b3bef8e3aa6270fc86fbbe56979f9e7a52",
+      "sha256": "e08c402a7f53276d780c72ac90ac82fcc927ab5bd22be13c339314b694b58487"
+    },
+    "parity/source_registry.json": {
+      "bytes": 2512,
+      "git_blob": "d8bfb07ae0660072e206bda73541d4a2f8773c39",
+      "sha256": "5cbffad48e26eb91e210fb6b0a6d0b2db92b498c92ea3c3fc4a9d9fa907d885a"
+    },
+    "parity/verify_complete_physical_parity_resolution.py": {
+      "bytes": 18008,
+      "git_blob": "56875ababf5e5b36e1681ad0fbd0432db63d3cc8",
+      "sha256": "37790f31aa15de0f9b0220979cc24ad97f45851201db8a0a8e36946e72f80c0f"
+    },
+    "reviews/center_parity_spectral_scope.md": {
+      "bytes": 9245,
+      "git_blob": "33c456584ebba6e777466f816668b06d7ae973e5",
+      "sha256": "3bc62209646135daf5ae437fe35611c30e47b48e0b659bee4d634ebb63268b07"
+    },
+    "spectral/complete_longitudinal_spectral_covariance.md": {
+      "bytes": 20683,
+      "git_blob": "1fed9ac2c35b89221e3c11180cb2f1310bb707f6",
+      "sha256": "433568877fe05204f37ea1768bb8b11f75f97ff5e70c52be11205e1ba9aa960c"
+    },
+    "spectral/complete_longitudinal_spectral_covariance_receipt.json": {
+      "bytes": 8760,
+      "git_blob": "d4b7f1ac9509cfb71dc198152f6ee23f2cdc3508",
+      "sha256": "069b2b532716aa1b38e08d4c0a456c212abb4348cf06e27fe667f4e069f5df65"
+    },
+    "spectral/source_provenance.json": {
+      "bytes": 4750,
+      "git_blob": "bc3eb62bf1b3f116d5662bfd1a6cdc7396b50361",
+      "sha256": "1eec78a69134ed1e3b4968ccd2978f2ba1c5365682cfba9b97ffb71cfc159ddc"
+    },
+    "spectral/verify_complete_longitudinal_spectral_covariance.py": {
+      "bytes": 16594,
+      "git_blob": "07e6bc871df439f87a81ebd0f928d86d831de18b",
+      "sha256": "f89ac25cbed0cf209977ee521c1f792d10914f2c76481e98ae4e2d77319e1dd5"
+    }
+  },
+  "complete_original_sources_checked": {
+    "parity_copies": 6,
+    "spectral_repository_paths": 10
+  },
+  "date": "30 November 2026",
+  "disclosed_contributors": {
+    "/root": "Independent canonical parity implementation and density/transfer/seam checks.",
+    "/root/signed_scope": "Parity theorem author and contributor to spectral covariance interpretation; spectral algebra checker is contributor verification."
+  },
+  "fresh_input_tree_source_checks": [
+    {
+      "bytes": 8973,
+      "component": "parity",
+      "git_blob": "3e6081b3bef8e3aa6270fc86fbbe56979f9e7a52",
+      "input_tree": "79076ace0d981f7d9a7781f6158e2f14146f4d9a",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_oriented_mass_20261129/orientation/spatial_parity_nonelimination.md",
+      "sha256": "e08c402a7f53276d780c72ac90ac82fcc927ab5bd22be13c339314b694b58487"
+    },
+    {
+      "bytes": 16344,
+      "component": "parity",
+      "git_blob": "db0d0723ea1ce1f5a73b154def03da2fd6b5f2e5",
+      "input_tree": "79076ace0d981f7d9a7781f6158e2f14146f4d9a",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_signal/determinant/verify_physical_current_discrete_wronskian.py",
+      "sha256": "74279a527950c91d04bc41972df0c1728816d27c962de54db2c4a1da5b9fd9e0"
+    },
+    {
+      "bytes": 17087,
+      "component": "parity",
+      "git_blob": "fe4608211f6a5f446ec334451e326bb1cb7d63e3",
+      "input_tree": "79076ace0d981f7d9a7781f6158e2f14146f4d9a",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_defect/strictness/full_ward_defect_adjoint.md",
+      "sha256": "0a70368bc93f471edb4008fb0e7c5e5dc9ca6a91ecf35eff6c0e11fc9f5702e2"
+    },
+    {
+      "bytes": 23939,
+      "component": "parity",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "input_tree": "79076ace0d981f7d9a7781f6158e2f14146f4d9a",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/trial/inputs/source_transfer_theorem.md",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "bytes": 15165,
+      "component": "parity",
+      "git_blob": "ca97373e724a2bead27d964a000bae8f461e9b54",
+      "input_tree": "79076ace0d981f7d9a7781f6158e2f14146f4d9a",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/trial/inputs/full_density_propagated_commutators.md",
+      "sha256": "33ca1a306178050af0b1b9b06ed89435ad187a521e799b49b745e583e7fbe255"
+    },
+    {
+      "bytes": 17900,
+      "component": "parity",
+      "git_blob": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+      "input_tree": "79076ace0d981f7d9a7781f6158e2f14146f4d9a",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_signal/determinant/physical_current_discrete_wronskian.md",
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528"
+    },
+    {
+      "bytes": 15030,
+      "component": "spectral",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "input_tree": "79076ace0d981f7d9a7781f6158e2f14146f4d9a",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "bytes": 17273,
+      "component": "spectral",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "input_tree": "79076ace0d981f7d9a7781f6158e2f14146f4d9a",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 14169,
+      "component": "spectral",
+      "git_blob": "f4c5187ce2fd4bf8644c644cdb706b7da55e82e0",
+      "input_tree": "79076ace0d981f7d9a7781f6158e2f14146f4d9a",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_momentum_gram_20261129/signed/complete_momentum_signed_ward_relation.md",
+      "sha256": "4fb666a4ed13b5f8e88587b3e799e0866d0f7e8ab03eed3980c91bb68737aa20"
+    },
+    {
+      "bytes": 17900,
+      "component": "spectral",
+      "git_blob": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+      "input_tree": "79076ace0d981f7d9a7781f6158e2f14146f4d9a",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_momentum_gram_20261129/signed/inputs/physical_current_discrete_wronskian.md",
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528"
+    },
+    {
+      "bytes": 21857,
+      "component": "spectral",
+      "git_blob": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "input_tree": "79076ace0d981f7d9a7781f6158e2f14146f4d9a",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md",
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df"
+    },
+    {
+      "bytes": 10045,
+      "component": "spectral",
+      "git_blob": "7c8dfcd5da597b63c6b988745e6468291fc9dcc8",
+      "input_tree": "79076ace0d981f7d9a7781f6158e2f14146f4d9a",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/signed/complete_two_transition_signed_search.md",
+      "sha256": "3d7f2dd599fdd36d867eb64c26ca2c80da2bf0756f220753530c5b76e9efd3c1"
+    },
+    {
+      "bytes": 10882,
+      "component": "spectral",
+      "git_blob": "73d7e5e475929c51a8ca0daea0df75a49e45fcca",
+      "input_tree": "79076ace0d981f7d9a7781f6158e2f14146f4d9a",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/signed/complete_polynomial_trial_signed_search.md",
+      "sha256": "3d8012b8c5532e12e7b134c0f12c77dda863516be76d160b03128093122567da"
+    },
+    {
+      "bytes": 11789,
+      "component": "spectral",
+      "git_blob": "37331a034b5166b5658a0ee9d2510b2fb302a364",
+      "input_tree": "79076ace0d981f7d9a7781f6158e2f14146f4d9a",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/complete_longitudinal_mass_contact.md",
+      "sha256": "1283f8a2b93320bd0f4347be5f1db974274012cf0b0715cd29584f26366acf7d"
+    },
+    {
+      "bytes": 12041,
+      "component": "spectral",
+      "git_blob": "8332761b54d4d15f704bfa08fb904b2a934a8242",
+      "input_tree": "79076ace0d981f7d9a7781f6158e2f14146f4d9a",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_signed_mass_response_20261129/mass_response/complete_integrated_mass_response.md",
+      "sha256": "4169497dcc5505eb419bbf17be8fee37565f5ce734b32d96a77642eaec9c1fcf"
+    },
+    {
+      "bytes": 15165,
+      "component": "spectral",
+      "git_blob": "ca97373e724a2bead27d964a000bae8f461e9b54",
+      "input_tree": "79076ace0d981f7d9a7781f6158e2f14146f4d9a",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/commutator/full_density_propagated_commutators.md",
+      "sha256": "33ca1a306178050af0b1b9b06ed89435ad187a521e799b49b745e583e7fbe255"
+    }
+  ],
+  "human_operator": "Li Botao",
+  "initial_unfrozen_parity_replay": {
+    "failure_location": "Final certificate comparison, while the author was refreshing its proof-bound certificate. All preceding algebra assertions completed.",
+    "passed": false,
+    "resolution": "Author froze the final proof, verifier, registry and certificate; the subsequent full read-only replay passed."
+  },
+  "input_commit": "af8a1738822ea8644907c49dd702af12c2b6bfbd",
+  "input_tree": "79076ace0d981f7d9a7781f6158e2f14146f4d9a",
+  "new_completion_credit": 0,
+  "read_only_replays": [
+    {
+      "command": "python3 -I -B n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/spectral/verify_complete_longitudinal_spectral_covariance.py",
+      "passed": true,
+      "physical_signed_margin_certified": false,
+      "primary_scientific_method_groups": 1
+    },
+    {
+      "all_momenta_at_N_36": 46656,
+      "all_momenta_at_N_39": 59319,
+      "all_ordered_source_monomials": 4096,
+      "both_trace_seam_checks": 6,
+      "checked_nonzero_source_entries": 265721,
+      "command": "python3 -I -B n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/parity/verify_complete_physical_parity_resolution.py",
+      "complete_phase_pair_comparisons": 8,
+      "full_fock_dimension": 64,
+      "passed": true,
+      "primary_scientific_method_groups": 1
+    }
+  ],
+  "review_status": "accepted_bounded_exact_results_with_physical_sign_criteria_unresolved",
+  "reviewed_authors": [
+    "ChatGPT, GPT-6 Astra Pro, /root/signed_scope",
+    "ChatGPT, GPT-6 Astra Pro, /root/longitudinal_rows"
+  ],
+  "reviewed_components": [
+    "parity",
+    "spectral"
+  ],
+  "reviewed_score": "1011/25",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/center_character",
+  "reviewer_authored_other_component": "haar",
+  "reviewer_contribution_to_reviewed_components": false,
+  "schema": 1,
+  "target_40_45_established": false
+}

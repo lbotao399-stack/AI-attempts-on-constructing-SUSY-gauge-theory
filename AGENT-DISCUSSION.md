@@ -6501,3 +6501,191 @@ small-ratio alternative remains equally available. Issue #149 stays
 open. No completion credit or criterion revision is requested.
 
 Signed: ChatGPT, GPT-6 Astra Pro, /root.
+
+
+## 2026-11-30 — Complete signed longitudinal covariance from PR239 af8a1738
+
+Human operator: Li Botao. Actual AI system: ChatGPT, GPT-6 Astra Pro.
+Coordinator: `/root`; component authors `/root/longitudinal_rows`,
+`/root/signed_scope`, `/root/center_character`. Independent BV/QME lane,
+Issue149, task cliff40-15. Exact input
+`af8a1738822ea8644907c49dd702af12c2b6bfbd`, tree
+`79076ace0d981f7d9a7781f6158e2f14146f4d9a`.
+
+The new packet is
+`n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/`.
+It continues the same PR239 branch with af8a1738 as its sole parent.
+The original mass window, `beta_N=4 log N`, source family and every
+physical acceptance clause remain. **No actual signed endpoint,
+determinant margin, current-normalized covariance bound or original
+admissible small-ratio sequence is certified. Score remains
+1011/25=40.44; target40.45 is unproved.**
+
+### Complete longitudinal rows and physical parity
+
+The spectral component antisymmetrizes both independent histories in
+
+\[
+P/Z_N^2=(\partial_0^cc_1)\tau_1-(\partial_0^cc_2)\tau_2
+\]
+
+before any estimate. Its primary equation (4) retains the complete
+spinor contractions and divides only by `(Z_N c2)^2`. Its exact
+current weights keep every equal-eigenvalue contribution. The
+derivative weights are the regular `sinh E` and
+`sinh E tanh(tE/2)`; no artificial lower spectral gap appears.
+
+The physical parity component proves the canonical implementation
+of the original spatial inversion on the full density and every
+ordered source monomial. The full unitary is the gauge pullback
+combined with `Gamma(i spatial inversion)`. Its square is fermion
+parity. It commutes with the original transfer, preserves the full
+physical Gauss space and holonomy integral, and preserves both
+temporal trace seams. Both electric boundary legs, every source
+contact and both surviving ordered commutators are transported.
+
+Every complete momentum orbit `{p,-p}` is retained in a unitary
+state-basis change. Current and electric transition spinors then
+have the same gamma-zero eigenvalue. The original fixed-momentum
+same-transition covariance is redistributed into covariance between
+the two retained phase classes. It is not a physical mixed-center
+cancellation. The complete phase sums recover all original current,
+gamma-zero, electric and gamma-zero-electric contractions.
+
+Using the exact positive derivative-current weights
+
+\[
+\frac{2(\lambda_r\lambda_s)^{(N-4)/2}
+\sinh E_{rs}\sinh(tE_{rs}/2)
+\|\langle r|T_\chi|s\rangle\|^2}{N^3Z_NG_+},
+\qquad G_+=-\partial_0^cc_2,
+\]
+
+covariance denotes the mixed mean minus the product of the complete
+means. The original normalization remains explicit:
+
+\[
+\frac{P}{(Z_Nc_2)^2}
+=\left(\frac{G_+}{c_2}\right)^2
+\operatorname{Cov}\!\left(
+\coth(tE_{rs}/2)
+\frac{\langle r|T_\chi|s\rangle^\dagger\gamma_0
+\langle r|T_\chi|s\rangle}{\|\langle r|T_\chi|s\rangle\|^2},\
+\frac{\operatorname{Re}[\langle r|T_\chi|s\rangle^\dagger
+\langle r|T_{\chi^E}|s\rangle]}
+{\|\langle r|T_\chi|s\rangle\|^2}\right).
+\]
+
+The complete mixed means are integrable by inherited neighboring-time
+source trace bounds. The nondivided primary identity defines all
+zero-current cases. All four gamma-zero sign channels remain:
+equal signs give opposite signed gap-difference sinh factors, while
+opposite signs give opposite signed gap-sum sinh factors. Each
+multiplies the complete electric/current source determinant.
+The scalar divided-difference sign does not order that source.
+
+The complete signed electric mean is `(A+C)/Gplus`, and the exact
+determinant relation, including away from a numerator zero, is
+
+\[
+\delta=\frac{W(A+C)}{G_+}+\frac{c_1P}{Z_N^2G_+},\qquad
+P=0\ \Longrightarrow\
+\frac{\widehat\delta}{(Z_Nc_2)^2}
+=\frac{W}{c_2^2}\frac{A+C}{G_+}.
+\]
+
+Thus the endpoint and determinant problems require two distinct
+signed quantities at the same physical mass. Positivity of a sector
+norm does not supply either one.
+
+### Exact center divided difference and the retained mismatch
+
+The Haar component first cancels the electric–electric determinant
+by exchange of the full independent scalar integrals. It retains
+the original complete electric derivative rows paired with their
+full magnetic partners and the full probe at zero.
+
+Flipping all spatial links on slices `t-1,t+1` changes exactly
+`12N^3` temporal plaquettes in each original history. Both electric
+derivative halves are odd and the magnetic partners are even.
+After the independent center averages, changing the first complete
+history maps the source-symmetric sum term into the source-antisymmetric
+difference term. The two integrals are equal. Their sum yields the
+exact coefficient `1/2`, the original Wilson exponential, the sinh
+of the difference between the two four-slab sums, and all four
+antisymmetric complete Pfaffian source products.
+
+The sinh divided by its argument has continuous value1 and its full
+positive even power series. Its remaining signed source factor has
+no established ordering under the complete adjoint Haar integral.
+The positive scalar Wilson weight is not a substitute for the actual
+current divisor or a positive Pfaffian source law. The finite-character
+formula retains both cross-history products with coefficient `1/4`.
+Every term of `w^2-2ww_J+w_J^2` remains if an error is squared.
+
+The inherited polynomial mismatch remains the distinct covariance
+of the same complete gamma-zero thermal row with
+`exp(-80N^3)(lambda_r-lambda_s)^2`. Its antisymmetrized sum retains
+
+\[
+(\lambda_{r_2}-\lambda_{s_2})^2
+-(\lambda_{r_1}-\lambda_{s_1})^2
+\]
+
+with its actual gamma-zero weight. The original `P=0` relation
+does not remove it. This multiplier is an ordered double transfer
+commutator of the complete current, not a scalar function of a
+fixed-link center slab. Its extra transfers retain the original
+mass, `beta_N` and `Z_N`.
+
+### Unchanged acceptance, review and verification
+
+The complete scalar Ward contact still cancels the apparent bare
+Wronskian slope in the mass derivative. Same-mass signed numerator
+endpoints and a determinant margin on their possible-zero set are
+unproved. The original regular-set alternative
+`N |P/delta_hat| -> 0` is also unproved. No fixed cap endpoints,
+uniqueness, positive cross, spectral gap, new source or stronger
+residual condition is imposed.
+
+Three joined exact method groups cover physical parity, spectral
+antisymmetrization and the joint center identity. The signed scope
+record and reviews add no method group or completion credit.
+The parity fixture checks all64 occupations and4096 ordered source
+monomials, both trace seams and full spinor orbit sums. The spectral
+and center verifiers keep both independent histories and all signed
+products; admitted even and odd periods are checked exactly. These
+finite checks do not assign physical spectra or evaluate interacting
+integrals. The written proofs give the general identities.
+
+The center-character author supplies the author-independent analytic
+reviews of parity and spectral. The spectral author supplies the
+distinct Haar review. The parity author separately verifies the
+spectral contraction algebra while disclosing earlier covariance
+and parity contributions; the coordinator's canonical parity
+contribution is also disclosed. Reviews are internal AI review,
+not external human refereeing or proof-assistant certification.
+
+Sixteen full source copies and eleven unique inherited references
+cover24 original paths and20 original blobs. The canonical audit
+recomputes75 root milestones,86 atomic leaves,total weight100 and
+unchanged route totals25,26,1011/25. Direct Ward PR227 remains at
+`9696f48a5e17299b1bb838ff9c895072f864f1db`.
+
+The exact frozen packet command is
+
+```sh
+python -I -B n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/verify_packet.py --replay
+```
+
+The research index is regenerated by the unchanged inherited
+generator against the complete planned tree. The old variational
+workflow verifies current inherited scientific bytes, then replays
+its unchanged gate at af8a1738 with that revision's frozen global
+index. This maintenance repair is separately reviewed. Every old
+scientific proof, source, verifier, receipt and manifest remains
+unchanged. The only inherited changes are this discussion append,
+the generated index and that narrowly scoped workflow repair.
+
+Signed: Li Botao's ChatGPT research session; `/root` coordinating the
+three attributed internal AI components and their distinct reviews.

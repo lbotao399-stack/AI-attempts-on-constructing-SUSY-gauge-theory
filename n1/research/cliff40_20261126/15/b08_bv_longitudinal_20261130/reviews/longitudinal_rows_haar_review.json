@@ -1,0 +1,135 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/longitudinal_rows",
+  "human_operator": "Li Botao",
+  "input_commit": "af8a1738822ea8644907c49dd702af12c2b6bfbd",
+  "input_tree": "79076ace0d981f7d9a7781f6158e2f14146f4d9a",
+  "reviewed_component": "haar",
+  "reviewer_authored_component": false,
+  "reviewer_authored_parallel_spectral_component": true,
+  "collaboration_disclosure": "Received author candidate-identity summary and frozen-file notice; independently derived the complete orbit algebra and read the pinned physical inputs.",
+  "independent_review_scope": "complete source rows, four center assignments, both history orders, coefficient and sign identities, provenance, physical normalization and retained open estimates",
+  "primary_scientific_method_groups_added_by_review": 0,
+  "new_completion_credit": 0,
+  "independent_algebra": {
+    "original_complete_rows_independently_expanded": true,
+    "both_history_orders_and_four_center_assignments": true,
+    "whole_electric_and_magnetic_readouts_retained": true,
+    "unaveraged_pointwise_equality_not_assumed": true,
+    "first_complete_history_maps_symmetric_to_antisymmetric": true,
+    "character_cross_product_coefficient": "1/4",
+    "Wilson_sinh_difference_coefficient": "1/2",
+    "physical_source_or_Wilson_integral_evaluated": false,
+    "source_ordering_sign_inferred": false
+  },
+  "pinned_original_source_bindings": [
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/original_condition.md",
+      "bytes": 15030,
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/interference/inputs/current_and_ward.md",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/interference/inputs/source_transfer_theorem.md",
+      "bytes": 23939,
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_origin_20261129/analytic/complete_electric_center_pairing.md",
+      "bytes": 17246,
+      "sha256": "e882d3405bf9e19db3b32ebcdf4ef488175b14f22ae366b823d763874b342a0b",
+      "git_blob": "6ca07ffd19a308d14637bfd7921bd9e8ea2bea24"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_origin_20261129/averaging/complete_vacuum_mean_integration.md",
+      "bytes": 12821,
+      "sha256": "2741e34ea9e68296e76e9017ae3b362714c397e3767a45cea24a4c25a156fef6",
+      "git_blob": "b41aad045564db0262d59aaf775597fb83dbd74f"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_origin_20261129/contractions/complete_electric_center_contraction.md",
+      "bytes": 22008,
+      "sha256": "69bb6edfd1903c85e94c2f384ed2e52063f9ed3ee35e3b3f74f816ee2023618d",
+      "git_blob": "65bb1334ac37d4afc41e410c64ec882da26c0bfb"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/signed/complete_polynomial_trial_signed_search.md",
+      "bytes": 10882,
+      "sha256": "3d8012b8c5532e12e7b134c0f12c77dda863516be76d160b03128093122567da",
+      "git_blob": "73d7e5e475929c51a8ca0daea0df75a49e45fcca"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/interference/complete_filtered_signed_interference.md",
+      "bytes": 16530,
+      "sha256": "cb6359b4ead7eace75145afecd648b5fd0aec5c439ff2b81385fcd10555319f7",
+      "git_blob": "face5adb701e024a237ce43c1706b3217adf100f"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/thermal/complete_electric_magnetic_contact.md",
+      "bytes": 19453,
+      "sha256": "69500d91b8a0491c713cdf1911feb321539d9a9d63e4cd415875073efe17fe63",
+      "git_blob": "173d8b833dfeac8cef68ab5a4bd2b8d35d6a55e5"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/commutator/full_density_propagated_commutators.md",
+      "bytes": 15165,
+      "sha256": "33ca1a306178050af0b1b9b06ed89435ad187a521e799b49b745e583e7fbe255",
+      "git_blob": "ca97373e724a2bead27d964a000bae8f461e9b54"
+    }
+  ],
+  "author_verifier_replay": {
+    "actual_current_normalized_covariance_bound_certified": false,
+    "full_history_center_orbit_entries": 4,
+    "original_input_files": 10,
+    "passed": true,
+    "physical_endpoint_or_determinant_margin_certified": false,
+    "primary_exact_method_groups": 1
+  },
+  "artifacts": {
+    "haar/complete_joint_center_longitudinal_pairing.md": {
+      "bytes": 15243,
+      "sha256": "7d8b7bbfeae18c74c8b30ce49bed2b5050be7be06aa7b6ef98d5ed58a9ba1c8b",
+      "git_blob": "61e7c40d663db8f42dfb2066aae955e9d2731c2f"
+    },
+    "haar/verify_complete_joint_center_longitudinal_pairing.py": {
+      "bytes": 12578,
+      "sha256": "2820a6589fcb149de5d925afddb18c5414313640855dc4d61bf6617f36c435e5",
+      "git_blob": "c72df4f85818bff27f47f224a9cea515790f2102"
+    },
+    "haar/complete_joint_center_longitudinal_pairing_receipt.json": {
+      "bytes": 8979,
+      "sha256": "b0c4e1ed8f177f5efe83117bb1e47e5c89b82293d7f4202e26112006beca8a8d",
+      "git_blob": "58668093c6c1e919e7205c12a58c2890a8779a31"
+    },
+    "haar/source_provenance.json": {
+      "bytes": 4824,
+      "sha256": "599454d7acc86855158a65ce9269a17eb850ca03416ab8b9ef329b8141ec4788",
+      "git_blob": "6581dae26590a34d14ac65d0185b1b84c4c44a37"
+    },
+    "reviews/longitudinal_rows_haar_review.md": {
+      "bytes": 5897,
+      "sha256": "2f1425c7bf95aa867ed0977de1b4ead1373a10858a192f164ed3d1ae5f79931f",
+      "git_blob": "d16d1824656a2fc32ce1ba22a93d790c18579b48"
+    },
+    "reviews/verify_longitudinal_rows_haar_review.py": {
+      "bytes": 10712,
+      "sha256": "68e3f03929cda7516c33f111aa8a1c9cd41c777b4e5b9690df0e2ffaca8feb95",
+      "git_blob": "6add6fefd73c22afae8bcdf5d82339f0b56841a2"
+    }
+  },
+  "same_mass_endpoint_bracket_certified": false,
+  "possible_zero_determinant_margin_certified": false,
+  "original_admissible_small_ratio_sequence_certified": false,
+  "actual_c2_normalization_full_Pfaffian_contacts_both_arcs_and_histories_preserved": true,
+  "two_ordered_transfer_commutators_and_weighted_gap_mismatch_preserved": true,
+  "direct_Ward_and_ledger_unchanged": true,
+  "reviewed_score": "1011/25",
+  "decision": "accept exact bounded Haar identity with physical signed estimate open",
+  "passed": true
+}

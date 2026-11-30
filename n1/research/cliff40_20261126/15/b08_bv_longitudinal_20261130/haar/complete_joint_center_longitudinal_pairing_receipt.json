@@ -1,0 +1,193 @@
+{
+  "actual_current_normalized_covariance_bound_certified": false,
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/center_character",
+  "complete_joint_center_longitudinal_group": {
+    "complete_center_geometry": [
+      {
+        "N": 36,
+        "all_oriented_clover_leaf_time_direction_types_checked": 864,
+        "all_original_temporal_links_and_spin_structure_signs_retained": true,
+        "all_sink_magnetic_leaves_and_full_probe_even": true,
+        "both_sink_electric_halves_all_four_leaves_odd": true,
+        "changed_links_per_history": 279936,
+        "changed_temporal_plaquettes_per_history": 559872,
+        "changed_temporal_slab_starts": [
+          10,
+          11,
+          12,
+          13
+        ],
+        "exact_spatial_translation_multiplicity": 46656,
+        "flipped_full_spatial_slices": [
+          11,
+          13
+        ],
+        "full_adjoint_transports_center_invariant": true,
+        "omitted_slab_constant_retained": 1119744,
+        "same_mass_and_original_partition_retained": true,
+        "t": 12,
+        "two_history_Wilson_constant": 20155392
+      },
+      {
+        "N": 39,
+        "all_oriented_clover_leaf_time_direction_types_checked": 936,
+        "all_original_temporal_links_and_spin_structure_signs_retained": true,
+        "all_sink_magnetic_leaves_and_full_probe_even": true,
+        "both_sink_electric_halves_all_four_leaves_odd": true,
+        "changed_links_per_history": 355914,
+        "changed_temporal_plaquettes_per_history": 711828,
+        "changed_temporal_slab_starts": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "exact_spatial_translation_multiplicity": 59319,
+        "flipped_full_spatial_slices": [
+          12,
+          14
+        ],
+        "full_adjoint_transports_center_invariant": true,
+        "omitted_slab_constant_retained": 1423656,
+        "same_mass_and_original_partition_retained": true,
+        "t": 13,
+        "two_history_Wilson_constant": 27761292
+      }
+    ],
+    "complete_source_rows_and_joint_center_orbit": {
+      "actual_normalized_numerator": "P/(Z_N*c2)**2",
+      "all_electric_electric_products_cancel_only_by_complete_history_exchange": true,
+      "all_four_center_orbit_entries_checked": true,
+      "all_four_source_products_in_antisymmetric_brace_retained": true,
+      "complete_readout_gamma_zero_interchange": true,
+      "complete_signed_source_ordering_inferred": false,
+      "exact_Wilson_sinh_difference_coefficient": "1/2",
+      "exact_joint_character_difference_coefficient": "1/4",
+      "full_probe_is_unchanged": true,
+      "physical_source_values_assigned": false,
+      "scalar_divided_difference_positive_only": true,
+      "symmetric_and_antisymmetric_integrals_equal_by_first_history_change": true
+    },
+    "full_history_mismatch_and_contact_scope": {
+      "all_equal_eigenvalue_sectors_retained_in_actual_c2": true,
+      "both_surviving_ordered_commutators_retained": true,
+      "both_thermal_arcs_and_independent_momentum_histories_retained": true,
+      "full_gamma_zero_weight_retained_in_gap_square_difference": true,
+      "gap_square_identified_with_fixed_link_or_center_weight": false,
+      "original_full_source_density_Wilson_and_cubic_contacts_retained": true,
+      "two_extra_original_transfer_factors_retained_when_filter_present": true,
+      "unweighted_P_zero_used_for_weighted_cancellation": false
+    }
+  },
+  "date": "30 November 2026",
+  "diagnostic_replay_groups": 0,
+  "human_operator": "Li Botao",
+  "input_commit": "af8a1738822ea8644907c49dd702af12c2b6bfbd",
+  "input_tree": "79076ace0d981f7d9a7781f6158e2f14146f4d9a",
+  "new_completion_credit": 0,
+  "original_admissible_small_ratio_sequence_certified": false,
+  "passed": true,
+  "physical_signed_Pfaffian_integral_evaluated": false,
+  "possible_zero_set_determinant_margin_certified": false,
+  "primary_exact_method_groups": 1,
+  "proof": {
+    "bytes": 15243,
+    "git_blob": "61e7c40d663db8f42dfb2066aae955e9d2731c2f",
+    "sha256": "7d8b7bbfeae18c74c8b30ce49bed2b5050be7be06aa7b6ef98d5ed58a9ba1c8b"
+  },
+  "provenance": {
+    "bytes": 4824,
+    "git_blob": "6581dae26590a34d14ac65d0185b1b84c4c44a37",
+    "sha256": "599454d7acc86855158a65ce9269a17eb850ca03416ab8b9ef329b8141ec4788"
+  },
+  "reviewed_score": "1011/25",
+  "same_mass_signed_endpoint_bracket_certified": false,
+  "source_bindings": [
+    {
+      "bytes": 15030,
+      "copy": "inputs/original_condition.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "input_commit": "af8a1738822ea8644907c49dd702af12c2b6bfbd",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "bytes": 17273,
+      "copy": "inputs/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "input_commit": "af8a1738822ea8644907c49dd702af12c2b6bfbd",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/interference/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 23939,
+      "copy": "inputs/source_transfer_theorem.md",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "input_commit": "af8a1738822ea8644907c49dd702af12c2b6bfbd",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/interference/inputs/source_transfer_theorem.md",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "bytes": 17246,
+      "copy": "inputs/complete_electric_center_pairing.md",
+      "git_blob": "6ca07ffd19a308d14637bfd7921bd9e8ea2bea24",
+      "input_commit": "af8a1738822ea8644907c49dd702af12c2b6bfbd",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_origin_20261129/analytic/complete_electric_center_pairing.md",
+      "sha256": "e882d3405bf9e19db3b32ebcdf4ef488175b14f22ae366b823d763874b342a0b"
+    },
+    {
+      "bytes": 12821,
+      "copy": "inputs/complete_vacuum_mean_integration.md",
+      "git_blob": "b41aad045564db0262d59aaf775597fb83dbd74f",
+      "input_commit": "af8a1738822ea8644907c49dd702af12c2b6bfbd",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_origin_20261129/averaging/complete_vacuum_mean_integration.md",
+      "sha256": "2741e34ea9e68296e76e9017ae3b362714c397e3767a45cea24a4c25a156fef6"
+    },
+    {
+      "bytes": 22008,
+      "copy": "inputs/complete_electric_center_contraction.md",
+      "git_blob": "65bb1334ac37d4afc41e410c64ec882da26c0bfb",
+      "input_commit": "af8a1738822ea8644907c49dd702af12c2b6bfbd",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_origin_20261129/contractions/complete_electric_center_contraction.md",
+      "sha256": "69bb6edfd1903c85e94c2f384ed2e52063f9ed3ee35e3b3f74f816ee2023618d"
+    },
+    {
+      "bytes": 10882,
+      "copy": "inputs/complete_polynomial_trial_signed_search.md",
+      "git_blob": "73d7e5e475929c51a8ca0daea0df75a49e45fcca",
+      "input_commit": "af8a1738822ea8644907c49dd702af12c2b6bfbd",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/signed/complete_polynomial_trial_signed_search.md",
+      "sha256": "3d8012b8c5532e12e7b134c0f12c77dda863516be76d160b03128093122567da"
+    },
+    {
+      "bytes": 16530,
+      "copy": "inputs/complete_filtered_signed_interference.md",
+      "git_blob": "face5adb701e024a237ce43c1706b3217adf100f",
+      "input_commit": "af8a1738822ea8644907c49dd702af12c2b6bfbd",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/interference/complete_filtered_signed_interference.md",
+      "sha256": "cb6359b4ead7eace75145afecd648b5fd0aec5c439ff2b81385fcd10555319f7"
+    },
+    {
+      "bytes": 19453,
+      "copy": "inputs/complete_electric_magnetic_contact.md",
+      "git_blob": "173d8b833dfeac8cef68ab5a4bd2b8d35d6a55e5",
+      "input_commit": "af8a1738822ea8644907c49dd702af12c2b6bfbd",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/thermal/complete_electric_magnetic_contact.md",
+      "sha256": "69500d91b8a0491c713cdf1911feb321539d9a9d63e4cd415875073efe17fe63"
+    },
+    {
+      "bytes": 15165,
+      "copy": "inputs/full_density_propagated_commutators.md",
+      "git_blob": "ca97373e724a2bead27d964a000bae8f461e9b54",
+      "input_commit": "af8a1738822ea8644907c49dd702af12c2b6bfbd",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/commutator/full_density_propagated_commutators.md",
+      "sha256": "33ca1a306178050af0b1b9b06ed89435ad187a521e799b49b745e583e7fbe255"
+    }
+  ],
+  "verifier": {
+    "bytes": 12578,
+    "git_blob": "c72df4f85818bff27f47f224a9cea515790f2102",
+    "sha256": "2820a6589fcb149de5d925afddb18c5414313640855dc4d61bf6617f36c435e5"
+  },
+  "ward_and_ledger_unchanged": true
+}

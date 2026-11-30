@@ -1,0 +1,87 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/longitudinal_rows",
+  "human_operator": "Li Botao",
+  "date": "30 November 2026",
+  "input_commit": "af8a1738822ea8644907c49dd702af12c2b6bfbd",
+  "input_tree": "79076ace0d981f7d9a7781f6158e2f14146f4d9a",
+  "source_tree_validation": "Every complete local inherited source matches both Git blob and byte count in the fresh complete af8a1738 Git tree obtained by the coordinating agent. This registry changes no inherited source. Independent acceptance review verifies the tree provenance.",
+  "primary_scientific_method_groups": 1,
+  "diagnostic_method_groups": 0,
+  "new_completion_credit": 0,
+  "companion_dependency": {
+    "path": "../parity/complete_physical_parity_resolution.md",
+    "claim": "Full canonical physical parity implementation and complete momentum-orbit basis; separately authored and reviewed; not proved by this finite algebra verifier."
+  },
+  "sources": [
+    {
+      "input_commit": "af8a1738822ea8644907c49dd702af12c2b6bfbd",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/original_condition.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "bytes": 15030
+    },
+    {
+      "input_commit": "af8a1738822ea8644907c49dd702af12c2b6bfbd",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "bytes": 17273
+    },
+    {
+      "input_commit": "af8a1738822ea8644907c49dd702af12c2b6bfbd",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_momentum_gram_20261129/signed/complete_momentum_signed_ward_relation.md",
+      "git_blob": "f4c5187ce2fd4bf8644c644cdb706b7da55e82e0",
+      "sha256": "4fb666a4ed13b5f8e88587b3e799e0866d0f7e8ab03eed3980c91bb68737aa20",
+      "bytes": 14169
+    },
+    {
+      "input_commit": "af8a1738822ea8644907c49dd702af12c2b6bfbd",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_momentum_gram_20261129/signed/inputs/physical_current_discrete_wronskian.md",
+      "git_blob": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528",
+      "bytes": 17900
+    },
+    {
+      "input_commit": "af8a1738822ea8644907c49dd702af12c2b6bfbd",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md",
+      "git_blob": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df",
+      "bytes": 21857
+    },
+    {
+      "input_commit": "af8a1738822ea8644907c49dd702af12c2b6bfbd",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/signed/complete_two_transition_signed_search.md",
+      "git_blob": "7c8dfcd5da597b63c6b988745e6468291fc9dcc8",
+      "sha256": "3d7f2dd599fdd36d867eb64c26ca2c80da2bf0756f220753530c5b76e9efd3c1",
+      "bytes": 10045
+    },
+    {
+      "input_commit": "af8a1738822ea8644907c49dd702af12c2b6bfbd",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/signed/complete_polynomial_trial_signed_search.md",
+      "git_blob": "73d7e5e475929c51a8ca0daea0df75a49e45fcca",
+      "sha256": "3d8012b8c5532e12e7b134c0f12c77dda863516be76d160b03128093122567da",
+      "bytes": 10882
+    },
+    {
+      "input_commit": "af8a1738822ea8644907c49dd702af12c2b6bfbd",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/complete_longitudinal_mass_contact.md",
+      "git_blob": "37331a034b5166b5658a0ee9d2510b2fb302a364",
+      "sha256": "1283f8a2b93320bd0f4347be5f1db974274012cf0b0715cd29584f26366acf7d",
+      "bytes": 11789
+    },
+    {
+      "input_commit": "af8a1738822ea8644907c49dd702af12c2b6bfbd",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_signed_mass_response_20261129/mass_response/complete_integrated_mass_response.md",
+      "git_blob": "8332761b54d4d15f704bfa08fb904b2a934a8242",
+      "sha256": "4169497dcc5505eb419bbf17be8fee37565f5ce734b32d96a77642eaec9c1fcf",
+      "bytes": 12041
+    },
+    {
+      "input_commit": "af8a1738822ea8644907c49dd702af12c2b6bfbd",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/commutator/full_density_propagated_commutators.md",
+      "git_blob": "ca97373e724a2bead27d964a000bae8f461e9b54",
+      "sha256": "33ca1a306178050af0b1b9b06ed89435ad187a521e799b49b745e583e7fbe255",
+      "bytes": 15165
+    }
+  ]
+}
