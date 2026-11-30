@@ -1,0 +1,132 @@
+{
+  "additional_diagnostic_groups": 0,
+  "additional_primary_groups": 0,
+  "author_independent_analytic_scope_review": "reviews/current_margin_commutator_scope.md",
+  "author_read_only_replay": {
+    "command": "python -I -B n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/commutator/verify_full_density_propagated_commutators.py",
+    "complete_receipt_equality_asserted_inside_program": true,
+    "exit_code": 0,
+    "stdout": {
+      "actual_electric_relative_bound_inferred": false,
+      "complete_Fock_occupations": 64,
+      "original_inputs_checked": 7,
+      "passed": true,
+      "physical_transition_band_lower_weight_certified": false,
+      "primary_exact_method_groups": 1
+    }
+  },
+  "bindings": [
+    {
+      "bytes": 15165,
+      "git_blob": "ca97373e724a2bead27d964a000bae8f461e9b54",
+      "path": "commutator/full_density_propagated_commutators.md",
+      "sha256": "33ca1a306178050af0b1b9b06ed89435ad187a521e799b49b745e583e7fbe255"
+    },
+    {
+      "bytes": 17608,
+      "git_blob": "e70613a1f8fc6f1d3022677b7704770200f2c90f",
+      "path": "commutator/verify_full_density_propagated_commutators.py",
+      "sha256": "4283af87660d3677754d1ed4239aca0770251f060735a086909ba2363de3d91e"
+    },
+    {
+      "bytes": 3540,
+      "git_blob": "80b2bb43c1763326e33ba4df0f0a0180823fb865",
+      "path": "commutator/source_provenance.json",
+      "sha256": "8f60a66a7dabfd5ebe539bf58a0b320e414dd77bd4880b544be757b1791731b3"
+    },
+    {
+      "bytes": 14850,
+      "git_blob": "3f5070268e92f95911cc848291f97528812cf643",
+      "path": "commutator/full_density_propagated_commutators_receipt.json",
+      "sha256": "11fbc53658ba4b2de06abcea73d496ea73b99743bede6826a81a7c9ed199a272"
+    },
+    {
+      "bytes": 8030,
+      "git_blob": "a0be0a8f2ddb7df1a5c6890694677d588be763c1",
+      "path": "reviews/verify_root_commutator_review.py",
+      "sha256": "4be1c7773727593f6ad1f2e4ab49e3fd2d1a836b44c946e36108466923ee63ff"
+    },
+    {
+      "bytes": 1367,
+      "git_blob": "a64591eef9770207777e7eb47ac81b178e66ea90",
+      "path": "reviews/root_commutator_review_replay.json",
+      "sha256": "ff82f5e984c208fdc83caf581dfe608fda522ecebf22fb638fe1e76567b47228"
+    },
+    {
+      "bytes": 23939,
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/source_transfer_theorem.md",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "bytes": 18900,
+      "git_blob": "09eee1a790650358b7e953f08e343f08bb44705a",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/acceptance/complete_temporal_clover_commutator.md",
+      "sha256": "4b61ddcd7a98ea43388e5ecac9d01a8d222108b1f224cfbb23d4297bdfc45fb9"
+    },
+    {
+      "bytes": 22260,
+      "git_blob": "6ddfebdf8bf9503cf610cc08bca8af00546bdbca",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/normalization/actual_current_logarithmic_normalization.md",
+      "sha256": "1fec807efe643cbd79644f564f2e6354aa1089f536d3b9082c19aa7e597f38cc"
+    },
+    {
+      "bytes": 19453,
+      "git_blob": "173d8b833dfeac8cef68ab5a4bd2b8d35d6a55e5",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/thermal/complete_electric_magnetic_contact.md",
+      "sha256": "69500d91b8a0491c713cdf1911feb321539d9a9d63e4cd415875073efe17fe63"
+    },
+    {
+      "bytes": 13443,
+      "git_blob": "dc04d453e8816a3b6be58b3c822d54a7319eec12",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/electric/complete_integrated_electric_row_bound.md",
+      "sha256": "d109f259a52b741dd905dd8298c7d98f9e38607b3f9e88cefd0fa0f7729086e9"
+    },
+    {
+      "bytes": 15154,
+      "git_blob": "3eff2221a25d34ffaae07e71022a7518de9c9c62",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_coherent_boundary_20261129/normalization/exact_full_density_electric_car.md",
+      "sha256": "d7b1acfc994450be525d6b246e990c3c8d76f14a61a70b9058d8beedefccff9d"
+    },
+    {
+      "bytes": 17273,
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_momentum_gram_20261129/signed/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    }
+  ],
+  "both_complete_source_commutators_and_all_mixed_terms_retained": true,
+  "complete_logarithmic_density_bound_157_accepted": true,
+  "complete_ordered_electric_kernel_coefficient_1494_N_cubed_accepted": true,
+  "coordinator_authorship_contributions": [
+    "ordered-hole determinant/exterior simplification",
+    "direct original source-order estimate"
+  ],
+  "criteria_changed": false,
+  "decision": "accept_complete_density_and_ordered_kernel_bounds_with_explicit_physical_norm_limitation",
+  "human_operator": "Li Botao",
+  "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+  "input_tree": "8f6df1afea6e9bf41b6636f923acabc8a212c36f",
+  "new_completion_credit": 0,
+  "one_slice_summability_promoted_to_thermal_bound": false,
+  "original_actual_c2_normalization_preserved": true,
+  "original_admissible_small_ratio_family_certified": false,
+  "physical_numerator_endpoints_established": false,
+  "physical_origin_exclusion_certified": false,
+  "physical_thermal_relative_margin_certified": false,
+  "pointwise_middle_inverse_promoted_to_convolution_inverse": false,
+  "primary_scientific_method_groups_reviewed": 1,
+  "review_date": "29 November 2026, America/New_York",
+  "review_document_sha256": "afead1a91c97cfc4be084f776dabc365f8bd9a0382d8f2f9b3096fb73d5149fb",
+  "review_kind": "Coordinating internal AI calculation review with disclosed authorship contributions; separately implemented exact checker and read-only author replay. This is not an author-independent analytic review, external human review or formal proof verification.",
+  "reviewed_author": "ChatGPT, GPT-6 Astra Pro, /root/staple_tensor_extension",
+  "reviewed_score": "1011/25",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root",
+  "separately_implemented_read_only_replay": {
+    "additional_primary_groups": 0,
+    "command": "python -I -B n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/reviews/verify_root_commutator_review.py",
+    "exit_code": 0,
+    "passed": true
+  },
+  "ward_and_ledger_unchanged": true
+}

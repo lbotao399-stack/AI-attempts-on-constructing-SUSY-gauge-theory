@@ -1,0 +1,160 @@
+{
+  "actual_c2_and_both_thermal_arcs_retained": true,
+  "additional_diagnostic_groups": 0,
+  "additional_primary_groups": 0,
+  "author_receipt_present": false,
+  "author_verifier_present": false,
+  "bindings": [
+    {
+      "bytes": 10045,
+      "path": "signed/complete_two_transition_signed_search.md",
+      "sha256": "3d7f2dd599fdd36d867eb64c26ca2c80da2bf0756f220753530c5b76e9efd3c1"
+    },
+    {
+      "bytes": 4136,
+      "path": "signed/source_provenance.json",
+      "sha256": "653f9a19a149d024fcf3b1aa5e997ee9cf7881d97e05318dd2982d1d34bc3f0d"
+    },
+    {
+      "bytes": 15030,
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "bytes": 17273,
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 14169,
+      "git_blob": "f4c5187ce2fd4bf8644c644cdb706b7da55e82e0",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_momentum_gram_20261129/signed/complete_momentum_signed_ward_relation.md",
+      "sha256": "4fb666a4ed13b5f8e88587b3e799e0866d0f7e8ab03eed3980c91bb68737aa20"
+    },
+    {
+      "bytes": 11789,
+      "git_blob": "37331a034b5166b5658a0ee9d2510b2fb302a364",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/complete_longitudinal_mass_contact.md",
+      "sha256": "1283f8a2b93320bd0f4347be5f1db974274012cf0b0715cd29584f26366acf7d"
+    },
+    {
+      "bytes": 13443,
+      "git_blob": "dc04d453e8816a3b6be58b3c822d54a7319eec12",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/electric/complete_integrated_electric_row_bound.md",
+      "sha256": "d109f259a52b741dd905dd8298c7d98f9e38607b3f9e88cefd0fa0f7729086e9"
+    },
+    {
+      "bytes": 19453,
+      "git_blob": "173d8b833dfeac8cef68ab5a4bd2b8d35d6a55e5",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/thermal/complete_electric_magnetic_contact.md",
+      "sha256": "69500d91b8a0491c713cdf1911feb321539d9a9d63e4cd415875073efe17fe63"
+    },
+    {
+      "bytes": 15477,
+      "git_blob": "544f2c8aa1a995a28ba4f6ff73e38355e765e1bf",
+      "original_repository_path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/longitudinal/complete_longitudinal_mass_gram.md",
+      "path": "signed/inputs/complete_longitudinal_mass_gram.md",
+      "sha256": "24dd8a01d1b7a85d71b0bc6a12c121afb723056c86ce5aa0eb6b614f565382ac"
+    },
+    {
+      "bytes": 12041,
+      "git_blob": "8332761b54d4d15f704bfa08fb904b2a934a8242",
+      "original_repository_path": "n1/research/cliff40_20261126/15/b08_signed_mass_response_20261129/mass_response/complete_integrated_mass_response.md",
+      "path": "signed/inputs/complete_integrated_mass_response.md",
+      "sha256": "4169497dcc5505eb419bbf17be8fee37565f5ce734b32d96a77642eaec9c1fcf"
+    },
+    {
+      "bytes": 15486,
+      "git_blob": "7045cdbdfecc4a2fb134032bbe202d44d89764ef",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_numerator_conditioning/mass/full_ward_numerator_calibration.md",
+      "sha256": "5a1ae0486b6a85c8a820f0b79307e6d11bfc9a8360bd40194cf8246e6b393aa7"
+    },
+    {
+      "bytes": 7545,
+      "path": "reviews/current_margin_signed_review.md",
+      "sha256": "ec168d777ab8c63b4eb3fd569220abc6bf3faacb68b4d1decc77f62a48b78679"
+    },
+    {
+      "bytes": 14657,
+      "path": "reviews/verify_current_margin_signed_review.py",
+      "sha256": "90285c07c856966f116e74dd5def888f1c9058b51dbeccc6ca1d4a9b4920e85f"
+    }
+  ],
+  "diagnostic_method_groups_reviewed": 0,
+  "full_mass_Wilson_and_source_contacts_retained": true,
+  "human_operator": "Li Botao",
+  "independent_checks": {
+    "both_neighboring_thermal_weights": [
+      {
+        "N": 36,
+        "both_original_thermal_images_retained": true,
+        "full_mark_common_power": 9,
+        "gamma_zero_difference_sign": "positive centered difference",
+        "gamma_zero_factor": "r^t+s^t",
+        "middle_source_common_power": 11,
+        "ordinary_difference_sign": "negative centered difference",
+        "ordinary_factor": "r^t-s^t",
+        "t": 12
+      },
+      {
+        "N": 39,
+        "both_original_thermal_images_retained": true,
+        "full_mark_common_power": 10,
+        "gamma_zero_difference_sign": "positive centered difference",
+        "gamma_zero_factor": "r^t+s^t",
+        "middle_source_common_power": 12,
+        "ordinary_difference_sign": "negative centered difference",
+        "ordinary_factor": "r^t-s^t",
+        "t": 13
+      }
+    ],
+    "full_two_history_expansion": {
+      "arithmetic": "exact sparse rational polynomials",
+      "formal_transition_labels": 4,
+      "full_current_substitution_cancels_in_complete_sum": true,
+      "full_expansion_monomials": 32,
+      "omitted_offdiagonal_monomials_detected": 24,
+      "ordered_history_pairs_retained": 16,
+      "physical_histories_identified": false,
+      "physical_source_coefficients_assigned": 0,
+      "shifted_source_prefactor": 8
+    },
+    "same_mass_signed_identities": {
+      "actual_current_divisor_replaced": false,
+      "cap_signs_evaluated": false,
+      "complete_same_mass_Ward_identity": true,
+      "direct_feasible_A_plus_C_row_identity": true,
+      "negative_cap_condition": "longitudinal < W/2592 at that same mass",
+      "positive_cap_condition": "longitudinal > -W/2592 at that same mass",
+      "separate_positive_C_assumed": false
+    }
+  },
+  "independent_physical_histories_retained": true,
+  "inherited_repository_references_verified": 7,
+  "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+  "input_tree": "8f6df1afea6e9bf41b6636f923acabc8a212c36f",
+  "new_completion_credit": 0,
+  "original_admissible_small_ratio_family_certified": false,
+  "original_source_blobs_matched_to_complete_input_tree": 9,
+  "physical_current_margin_certified": false,
+  "physical_determinant_margin_certified": false,
+  "physical_integrals_evaluated": 0,
+  "physical_numerator_endpoints_established": false,
+  "physical_origin_exclusion_certified": false,
+  "physical_positive_electric_row_margin_certified": false,
+  "primary_scientific_method_groups_reviewed": 0,
+  "review_date": "29 November 2026, America/New_York",
+  "review_document_sha256": "ec168d777ab8c63b4eb3fd569220abc6bf3faacb68b4d1decc77f62a48b78679",
+  "review_inception_commit": "d2523fc3f19e31023578dde473d782831036443c",
+  "review_kind": "Distinct internal AI analytic review with independent exact polynomial arithmetic; not external human review or formal proof-system verification.",
+  "review_verifier_sha256": "90285c07c856966f116e74dd5def888f1c9058b51dbeccc6ca1d4a9b4920e85f",
+  "reviewed_author": "ChatGPT, GPT-6 Astra Pro, /root/signed_acceptance",
+  "reviewed_score": "1011/25",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/current_margin_audit",
+  "source_copies_verified": 2,
+  "source_tree_observation_scope": "At review inception all nine source paths, blobs and lengths matched the fresh complete nontruncated PR238 tree; replays verify complete source bytes against those immutable pins.",
+  "status": "passed",
+  "ward_and_ledger_unchanged": true
+}

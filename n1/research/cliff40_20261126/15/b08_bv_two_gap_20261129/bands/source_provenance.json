@@ -1,0 +1,58 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/current_margin_audit",
+  "complete_input_tree_leaves": 4420,
+  "human_operator": "Li Botao",
+  "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+  "input_tree": "8f6df1afea6e9bf41b6636f923acabc8a212c36f",
+  "source_tree_validation": "Each complete input copy was matched by Git blob and byte length to the fresh nontruncated PR238 tree.",
+  "sources": [
+    {
+      "bytes": 13443,
+      "copy": "inputs/complete_integrated_electric_row_bound.md",
+      "git_blob": "dc04d453e8816a3b6be58b3c822d54a7319eec12",
+      "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/electric/complete_integrated_electric_row_bound.md",
+      "sha256": "d109f259a52b741dd905dd8298c7d98f9e38607b3f9e88cefd0fa0f7729086e9"
+    },
+    {
+      "bytes": 7780,
+      "copy": "inputs/complete_current_transport_limit.md",
+      "git_blob": "3df23392760934406eace2455ef9a9f364cc95c5",
+      "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/complete_current_transport_limit.md",
+      "sha256": "1a64d3f45b5a6dc43dcd849d8a3cbaca5693a6b6fa06dab8f3b9bf47097bf289"
+    },
+    {
+      "bytes": 9441,
+      "copy": "inputs/complete_current_absolute_normalization.md",
+      "git_blob": "ee87acb2932d1e72a5e80942dcbd982323f8d115",
+      "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/temporal/complete_current_absolute_normalization.md",
+      "sha256": "8c4fefa999d9fb278b36db74696a27d2d540670129da7ce58627e81e7436bf10"
+    },
+    {
+      "bytes": 21857,
+      "copy": "inputs/original_electric_magnetic_derivative_gram.md",
+      "git_blob": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md",
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df"
+    },
+    {
+      "bytes": 14169,
+      "copy": "inputs/complete_momentum_signed_ward_relation.md",
+      "git_blob": "f4c5187ce2fd4bf8644c644cdb706b7da55e82e0",
+      "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_momentum_gram_20261129/signed/complete_momentum_signed_ward_relation.md",
+      "sha256": "4fb666a4ed13b5f8e88587b3e799e0866d0f7e8ab03eed3980c91bb68737aa20"
+    },
+    {
+      "bytes": 23939,
+      "copy": "inputs/source_transfer_theorem.md",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/source_transfer_theorem.md",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/signed_acceptance",
+  "human_operator": "Li Botao",
+  "observed_at_utc": "2026-11-30 04:56:25 UTC",
+  "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+  "input_tree": "8f6df1afea6e9bf41b6636f923acabc8a212c36f",
+  "access": "Fresh read-only GitHub connector observations; no mutations.",
+  "observations": [
+    {
+      "resource": "Issue149",
+      "number": 149,
+      "state": "open",
+      "assignees": [
+        "lbotao399-stack"
+      ],
+      "title": "[Task] Cliff40 15: Assemble the same-regulator quantitative one-step theorem",
+      "updated_at": "2026-11-28T04:26:40Z"
+    },
+    {
+      "resource": "PR238",
+      "number": 238,
+      "state": "open",
+      "merged": false,
+      "mergeable": true,
+      "head": "d2523fc3f19e31023578dde473d782831036443c",
+      "head_ref": "work/149-bv-electric-row-20261129",
+      "base": "f029481e684c69c9d0a0d69da4dccae9fedb08a9",
+      "base_ref": "work/149-bv-momentum-gram-20261129",
+      "updated_at": "2026-11-30T04:34:25Z"
+    },
+    {
+      "resource": "WardPR227",
+      "number": 227,
+      "state": "open",
+      "merged": false,
+      "mergeable": true,
+      "head": "9696f48a5e17299b1bb838ff9c895072f864f1db",
+      "head_ref": "work/149-adjoint-force-20261129",
+      "base": "9125bd8d4251e5a165d96a016ab3781f23ea25cd",
+      "base_ref": "work/149-retained-center-20261129",
+      "updated_at": "2026-11-30T02:59:46Z"
+    },
+    {
+      "resource": "base_commit",
+      "sha": "d2523fc3f19e31023578dde473d782831036443c",
+      "tree": "8f6df1afea6e9bf41b6636f923acabc8a212c36f",
+      "parents": [
+        "f029481e684c69c9d0a0d69da4dccae9fedb08a9"
+      ]
+    }
+  ]
+}

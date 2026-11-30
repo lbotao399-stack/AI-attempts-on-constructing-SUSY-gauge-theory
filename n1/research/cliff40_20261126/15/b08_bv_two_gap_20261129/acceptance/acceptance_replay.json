@@ -1,0 +1,251 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/signed_acceptance",
+  "human_operator": "Li Botao",
+  "review_date": "29 November 2026, America/New_York",
+  "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+  "input_tree": "8f6df1afea6e9bf41b6636f923acabc8a212c36f",
+  "status": "passed",
+  "primary_scientific_method_groups": 2,
+  "diagnostic_method_groups": 0,
+  "read_only_replays": 5,
+  "replays": [
+    {
+      "program": "bands/verify_complete_actual_two_gap_bounds.py",
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/bands/verify_complete_actual_two_gap_bounds.py"
+      ],
+      "working_directory": "repository root",
+      "exit_code": 0,
+      "stderr_empty": true,
+      "stdout_sha256": "a0dfedab436f401a17211a4fd0ad7db436450a70461f49381a29c3678b9bb043",
+      "expected_record": "bands/complete_actual_two_gap_bounds_receipt.json",
+      "expected_record_sha256": "a0dfedab436f401a17211a4fd0ad7db436450a70461f49381a29c3678b9bb043",
+      "replay_protocol": "entire_stdout_bytes_equal_frozen_record",
+      "primary_scientific_method_groups": 1,
+      "diagnostic_method_groups": 0,
+      "elapsed_seconds_recorded_locally": 0.669,
+      "passed": true
+    },
+    {
+      "program": "commutator/verify_full_density_propagated_commutators.py",
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/commutator/verify_full_density_propagated_commutators.py"
+      ],
+      "working_directory": "repository root",
+      "exit_code": 0,
+      "stderr_empty": true,
+      "stdout_sha256": "05367c29cffe1da3c8e548d5f3c2da7eedc4cfcdccde5b3d3d9da40bbc6658f9",
+      "expected_record": "commutator/full_density_propagated_commutators_receipt.json",
+      "expected_record_sha256": "11fbc53658ba4b2de06abcea73d496ea73b99743bede6826a81a7c9ed199a272",
+      "replay_protocol": "complete_serialized_author_receipt_recomputed_and_checked_internally_compact_stdout",
+      "primary_scientific_method_groups": 1,
+      "diagnostic_method_groups": 0,
+      "elapsed_seconds_recorded_locally": 7.927,
+      "passed": true
+    },
+    {
+      "program": "reviews/verify_current_margin_signed_review.py",
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/reviews/verify_current_margin_signed_review.py"
+      ],
+      "working_directory": "repository root",
+      "exit_code": 0,
+      "stderr_empty": true,
+      "stdout_sha256": "77a93fca2be8afe0f45c3911e89ee573719e1832d8f5433c5b09b95551f899ea",
+      "expected_record": "reviews/current_margin_signed_review.json",
+      "expected_record_sha256": "77a93fca2be8afe0f45c3911e89ee573719e1832d8f5433c5b09b95551f899ea",
+      "replay_protocol": "entire_stdout_bytes_equal_frozen_record",
+      "primary_scientific_method_groups": 0,
+      "diagnostic_method_groups": 0,
+      "elapsed_seconds_recorded_locally": 0.043,
+      "passed": true
+    },
+    {
+      "program": "reviews/verify_root_commutator_review.py",
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/reviews/verify_root_commutator_review.py"
+      ],
+      "working_directory": "repository root",
+      "exit_code": 0,
+      "stderr_empty": true,
+      "stdout_sha256": "ff82f5e984c208fdc83caf581dfe608fda522ecebf22fb638fe1e76567b47228",
+      "expected_record": "reviews/root_commutator_review_replay.json",
+      "expected_record_sha256": "ff82f5e984c208fdc83caf581dfe608fda522ecebf22fb638fe1e76567b47228",
+      "replay_protocol": "entire_stdout_json_equals_frozen_independent_replay",
+      "primary_scientific_method_groups": 0,
+      "diagnostic_method_groups": 0,
+      "elapsed_seconds_recorded_locally": 1.094,
+      "passed": true
+    },
+    {
+      "program": "reviews/verify_staple_bands_review.py",
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/reviews/verify_staple_bands_review.py"
+      ],
+      "working_directory": "repository root",
+      "exit_code": 0,
+      "stderr_empty": true,
+      "stdout_sha256": "ee4310fef851f8a2fb42258f0337466a75f705c091578f10bea74d365b3f0cc0",
+      "expected_record": "reviews/staple_bands_review.json",
+      "expected_record_sha256": "15d2a57810bca4c7094d91d4f6ff79e5998610762cd9746598743e9176914ef2",
+      "replay_protocol": "all_frozen_review_bindings_and_independent_exact_results_checked_internally_compact_stdout",
+      "primary_scientific_method_groups": 0,
+      "diagnostic_method_groups": 0,
+      "elapsed_seconds_recorded_locally": 0.565,
+      "passed": true
+    }
+  ],
+  "calculation_review_records": [
+    {
+      "path": "reviews/root_commutator_review.json",
+      "reviewer": "ChatGPT, GPT-6 Astra Pro, /root",
+      "reviewed_author": "ChatGPT, GPT-6 Astra Pro, /root/staple_tensor_extension",
+      "review_kind": "coordinating calculation review with disclosed authorship contributions",
+      "bindings_verified": 13,
+      "sha256": "56c045406be4ce261a09232863190cdf74928800ee5839b3305a1b3633404db4",
+      "additional_primary_groups": 0
+    },
+    {
+      "path": "reviews/staple_bands_review.json",
+      "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/staple_tensor_extension",
+      "reviewed_author": "ChatGPT, GPT-6 Astra Pro, /root/current_margin_audit",
+      "review_kind": "author-independent analytic review and separate exact checker",
+      "bindings_verified": 10,
+      "sha256": "15d2a57810bca4c7094d91d4f6ff79e5998610762cd9746598743e9176914ef2",
+      "additional_primary_groups": 0
+    },
+    {
+      "path": "reviews/current_margin_signed_review.json",
+      "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/current_margin_audit",
+      "reviewed_author": "ChatGPT, GPT-6 Astra Pro, /root/signed_acceptance",
+      "review_kind": "author-independent analytic review and separate exact checker",
+      "bindings_verified": 13,
+      "sha256": "77a93fca2be8afe0f45c3911e89ee573719e1832d8f5433c5b09b95551f899ea",
+      "additional_primary_groups": 0
+    }
+  ],
+  "review_json_bindings": 36,
+  "distinct_commutator_analytic_scope": {
+    "path": "reviews/current_margin_commutator_scope.md",
+    "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/current_margin_audit",
+    "reviewed_author": "ChatGPT, GPT-6 Astra Pro, /root/staple_tensor_extension",
+    "sha256": "1b6821332d1f9c2b8f35eac8d16b9b5eef0461414430cd7284ad7718af541d19",
+    "author_bindings": [
+      {
+        "path": "commutator/full_density_propagated_commutators.md",
+        "bytes": 15165,
+        "sha256": "33ca1a306178050af0b1b9b06ed89435ad187a521e799b49b745e583e7fbe255"
+      },
+      {
+        "path": "commutator/verify_full_density_propagated_commutators.py",
+        "bytes": 17608,
+        "sha256": "4283af87660d3677754d1ed4239aca0770251f060735a086909ba2363de3d91e"
+      },
+      {
+        "path": "commutator/source_provenance.json",
+        "bytes": 3540,
+        "sha256": "8f60a66a7dabfd5ebe539bf58a0b320e414dd77bd4880b544be757b1791731b3"
+      },
+      {
+        "path": "commutator/full_density_propagated_commutators_receipt.json",
+        "bytes": 14850,
+        "sha256": "11fbc53658ba4b2de06abcea73d496ea73b99743bede6826a81a7c9ed199a272"
+      }
+    ],
+    "additional_primary_groups": 0,
+    "additional_diagnostic_groups": 0,
+    "additional_replay_programs": 0
+  },
+  "all_review_bindings_checked": 40,
+  "author_disjoint_component_analytic_scopes": 3,
+  "coordinator_commutator_authorship_contributions_disclosed": true,
+  "all_replays_read_only": true,
+  "frozen_science_review_top_and_workflow_files_unchanged": 41,
+  "unchanged_file_sha256": {
+    ".github/workflows/b08-bv-two-gap-20261129.yml": "b5ff86a3f39362415091cd1e6883916308a6c44004a77e85df8bfa6fbbd13206",
+    "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/README.md": "e8bae96f985eeec5a91adb1009ef40451c4905d04ad4f1dfee1582b9293ca847",
+    "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/WORK_PACKET.md": "09658a84ec13294f1fbc3a45dbc4f19bbcb115a1fce9bd02cf1f5f415206c4a0",
+    "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/bands/complete_actual_two_gap_bounds.md": "fd06429fa1e534a3d5b979c6bb251841c585cb8c05ece7ad2fab361f28d356bd",
+    "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/bands/complete_actual_two_gap_bounds_receipt.json": "a0dfedab436f401a17211a4fd0ad7db436450a70461f49381a29c3678b9bb043",
+    "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/bands/inputs/complete_current_absolute_normalization.md": "8c4fefa999d9fb278b36db74696a27d2d540670129da7ce58627e81e7436bf10",
+    "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/bands/inputs/complete_current_transport_limit.md": "1a64d3f45b5a6dc43dcd849d8a3cbaca5693a6b6fa06dab8f3b9bf47097bf289",
+    "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/bands/inputs/complete_integrated_electric_row_bound.md": "d109f259a52b741dd905dd8298c7d98f9e38607b3f9e88cefd0fa0f7729086e9",
+    "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/bands/inputs/complete_momentum_signed_ward_relation.md": "4fb666a4ed13b5f8e88587b3e799e0866d0f7e8ab03eed3980c91bb68737aa20",
+    "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/bands/inputs/original_electric_magnetic_derivative_gram.md": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df",
+    "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/bands/inputs/source_transfer_theorem.md": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+    "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/bands/source_provenance.json": "1dfad0b1494b5efe87447870467e51a9fb73646f662e95ca5fb71d94d3db1b79",
+    "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/bands/verify_complete_actual_two_gap_bounds.py": "3b4f9ea0d459e7cb076b296affed6678efa90cadf0014eb64cb9f2e545fd2aae",
+    "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/commutator/full_density_propagated_commutators.md": "33ca1a306178050af0b1b9b06ed89435ad187a521e799b49b745e583e7fbe255",
+    "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/commutator/full_density_propagated_commutators_receipt.json": "11fbc53658ba4b2de06abcea73d496ea73b99743bede6826a81a7c9ed199a272",
+    "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/commutator/inputs/actual_current_logarithmic_normalization.md": "1fec807efe643cbd79644f564f2e6354aa1089f536d3b9082c19aa7e597f38cc",
+    "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/commutator/inputs/complete_electric_magnetic_contact.md": "69500d91b8a0491c713cdf1911feb321539d9a9d63e4cd415875073efe17fe63",
+    "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/commutator/inputs/complete_integrated_electric_row_bound.md": "d109f259a52b741dd905dd8298c7d98f9e38607b3f9e88cefd0fa0f7729086e9",
+    "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/commutator/inputs/complete_temporal_clover_commutator.md": "4b61ddcd7a98ea43388e5ecac9d01a8d222108b1f224cfbb23d4297bdfc45fb9",
+    "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/commutator/inputs/current_and_ward.md": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+    "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/commutator/inputs/exact_full_density_electric_car.md": "d7b1acfc994450be525d6b246e990c3c8d76f14a61a70b9058d8beedefccff9d",
+    "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/commutator/inputs/source_transfer_theorem.md": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+    "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/commutator/source_provenance.json": "8f60a66a7dabfd5ebe539bf58a0b320e414dd77bd4880b544be757b1791731b3",
+    "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/commutator/verify_full_density_propagated_commutators.py": "4283af87660d3677754d1ed4239aca0770251f060735a086909ba2363de3d91e",
+    "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/input_provenance.json": "4b2e9c12d3425dffdf097bfa9b8496e44481fd7375cb421e5f9bec2e96858e8b",
+    "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/reviews/current_margin_commutator_scope.md": "1b6821332d1f9c2b8f35eac8d16b9b5eef0461414430cd7284ad7718af541d19",
+    "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/reviews/current_margin_signed_review.json": "77a93fca2be8afe0f45c3911e89ee573719e1832d8f5433c5b09b95551f899ea",
+    "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/reviews/current_margin_signed_review.md": "ec168d777ab8c63b4eb3fd569220abc6bf3faacb68b4d1decc77f62a48b78679",
+    "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/reviews/root_commutator_review.json": "56c045406be4ce261a09232863190cdf74928800ee5839b3305a1b3633404db4",
+    "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/reviews/root_commutator_review.md": "afead1a91c97cfc4be084f776dabc365f8bd9a0382d8f2f9b3096fb73d5149fb",
+    "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/reviews/root_commutator_review_replay.json": "ff82f5e984c208fdc83caf581dfe608fda522ecebf22fb638fe1e76567b47228",
+    "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/reviews/staple_bands_review.json": "15d2a57810bca4c7094d91d4f6ff79e5998610762cd9746598743e9176914ef2",
+    "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/reviews/staple_bands_review.md": "9ae24059b13ce8de2a96b3da98604ea532d4b156e4c958902a0a1279cd6d96eb",
+    "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/reviews/verify_current_margin_signed_review.py": "90285c07c856966f116e74dd5def888f1c9058b51dbeccc6ca1d4a9b4920e85f",
+    "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/reviews/verify_root_commutator_review.py": "4be1c7773727593f6ad1f2e4ab49e3fd2d1a836b44c946e36108466923ee63ff",
+    "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/reviews/verify_staple_bands_review.py": "62841199a38f80fef082b022b0781e053aad751015a13afd4bc9328415e1fe53",
+    "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/signed/complete_two_transition_signed_search.md": "3d7f2dd599fdd36d867eb64c26ca2c80da2bf0756f220753530c5b76e9efd3c1",
+    "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/signed/inputs/complete_integrated_mass_response.md": "4169497dcc5505eb419bbf17be8fee37565f5ce734b32d96a77642eaec9c1fcf",
+    "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/signed/inputs/complete_longitudinal_mass_gram.md": "24dd8a01d1b7a85d71b0bc6a12c121afb723056c86ce5aa0eb6b614f565382ac",
+    "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/signed/source_provenance.json": "653f9a19a149d024fcf3b1aa5e997ee9cf7881d97e05318dd2982d1d34bc3f0d",
+    "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/verify_packet.py": "4c79335418e0f08a66e7ef4f4ea51800fd926291d01d2422be22bbde744bd8c5"
+  },
+  "immutable_original_input_and_protected_files_unchanged": 20,
+  "unchanged_original_input_sha256": {
+    "coordination/assessment.json": "f0f123fa53f33598a67d0107a0eca899552d0a9cd756d60f76f276d54f7ed56c",
+    "n1/milestones/B08_refinement_1_5.md": "38143a323e75d2f868cf3577ba5c2b6122204baf823ff10b6aee791e19d967b0",
+    "n1/milestones/ledger.json": "fd8d4af58a233870fd3957636a801ab80639591d13c56aea4213d31c8b14297e",
+    "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/source_transfer_theorem.md": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+    "n1/research/cliff40_20261126/15/b08_bv_coherent_boundary_20261129/normalization/exact_full_density_electric_car.md": "d7b1acfc994450be525d6b246e990c3c8d76f14a61a70b9058d8beedefccff9d",
+    "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/electric/complete_integrated_electric_row_bound.md": "d109f259a52b741dd905dd8298c7d98f9e38607b3f9e88cefd0fa0f7729086e9",
+    "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/complete_longitudinal_mass_contact.md": "1283f8a2b93320bd0f4347be5f1db974274012cf0b0715cd29584f26366acf7d",
+    "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/current_and_ward.md": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+    "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/original_condition.md": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+    "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/thermal/complete_electric_magnetic_contact.md": "69500d91b8a0491c713cdf1911feb321539d9a9d63e4cd415875073efe17fe63",
+    "n1/research/cliff40_20261126/15/b08_bv_momentum_gram_20261129/signed/complete_momentum_signed_ward_relation.md": "4fb666a4ed13b5f8e88587b3e799e0866d0f7e8ab03eed3980c91bb68737aa20",
+    "n1/research/cliff40_20261126/15/b08_bv_momentum_gram_20261129/signed/inputs/current_and_ward.md": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+    "n1/research/cliff40_20261126/15/b08_complete_current_20261128/normalization/actual_current_logarithmic_normalization.md": "1fec807efe643cbd79644f564f2e6354aa1089f536d3b9082c19aa7e597f38cc",
+    "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/complete_current_transport_limit.md": "1a64d3f45b5a6dc43dcd849d8a3cbaca5693a6b6fa06dab8f3b9bf47097bf289",
+    "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/temporal/complete_current_absolute_normalization.md": "8c4fefa999d9fb278b36db74696a27d2d540670129da7ce58627e81e7436bf10",
+    "n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df",
+    "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/longitudinal/complete_longitudinal_mass_gram.md": "24dd8a01d1b7a85d71b0bc6a12c121afb723056c86ce5aa0eb6b614f565382ac",
+    "n1/research/cliff40_20261126/15/b08_numerator_conditioning/mass/full_ward_numerator_calibration.md": "5a1ae0486b6a85c8a820f0b79307e6d11bfc9a8360bd40194cf8246e6b393aa7",
+    "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/acceptance/complete_temporal_clover_commutator.md": "4b61ddcd7a98ea43388e5ecac9d01a8d222108b1f224cfbb23d4297bdfc45fb9",
+    "n1/research/cliff40_20261126/15/b08_signed_mass_response_20261129/mass_response/complete_integrated_mass_response.md": "4169497dcc5505eb419bbf17be8fee37565f5ce734b32d96a77642eaec9c1fcf"
+  },
+  "new_completion_credit": 0,
+  "physical_current_margin_certified": false,
+  "physical_origin_exclusion_certified": false,
+  "physical_numerator_endpoints_established": false,
+  "physical_tuning_certified": false,
+  "own_signed_record_accepted_only_through_distinct_current_margin_review": true
+}

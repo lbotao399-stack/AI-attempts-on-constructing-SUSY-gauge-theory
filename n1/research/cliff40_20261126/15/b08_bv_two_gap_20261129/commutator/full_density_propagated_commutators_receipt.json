@@ -1,0 +1,546 @@
+{
+  "actual_current_normalization_replaced": false,
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/staple_tensor_extension",
+  "both_ordered_transfer_commutators_retained": true,
+  "complete_gaussian_source_and_kernel_group": {
+    "full_gaussian": {
+      "canonical_modes": 6,
+      "complete_Fock_dimension": 64,
+      "complete_color_direction_spinor_checks": [
+        {
+          "all_four_original_outputs_retained": true,
+          "color": 1,
+          "direction": 1
+        },
+        {
+          "all_four_original_outputs_retained": true,
+          "color": 1,
+          "direction": 2
+        },
+        {
+          "all_four_original_outputs_retained": true,
+          "color": 1,
+          "direction": 3
+        },
+        {
+          "all_four_original_outputs_retained": true,
+          "color": 2,
+          "direction": 1
+        },
+        {
+          "all_four_original_outputs_retained": true,
+          "color": 2,
+          "direction": 2
+        },
+        {
+          "all_four_original_outputs_retained": true,
+          "color": 2,
+          "direction": 3
+        },
+        {
+          "all_four_original_outputs_retained": true,
+          "color": 3,
+          "direction": 1
+        },
+        {
+          "all_four_original_outputs_retained": true,
+          "color": 3,
+          "direction": 2
+        },
+        {
+          "all_four_original_outputs_retained": true,
+          "color": 3,
+          "direction": 3
+        }
+      ],
+      "complete_complex_pairing": [
+        [
+          "0",
+          "1/5",
+          "0",
+          "1/11",
+          "0",
+          "0"
+        ],
+        [
+          "-1/5",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "I/7",
+          "0",
+          "0"
+        ],
+        [
+          "-1/11",
+          "0",
+          "-I/7",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "2/9"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "-2/9",
+          "0"
+        ]
+      ],
+      "complete_ordered_hole_term": {
+        "columns": 64,
+        "nonzero_entries": 399,
+        "rows": 64,
+        "sha256_all_exact_entries": "15160d5e97fd0fa6c3f33059fc2d177453decb83dabf93e16fbd4308aae58149"
+      },
+      "complete_pairing_variation": [
+        [
+          "0",
+          "I/13",
+          "0",
+          "0",
+          "0",
+          "1/23"
+        ],
+        [
+          "-I/13",
+          "0",
+          "0",
+          "0",
+          "1/17",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "I/19"
+        ],
+        [
+          "0",
+          "-1/17",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "-1/23",
+          "0",
+          "0",
+          "-I/19",
+          "0",
+          "0"
+        ]
+      ],
+      "density": {
+        "columns": 64,
+        "nonzero_entries": 408,
+        "rows": 64,
+        "sha256_all_exact_entries": "fcc2011ff5c9c3d3abd6fd41990495cd520cec98e904921ad75ef2984296fcb2"
+      },
+      "density_and_its_variation_do_not_commute": true,
+      "full_exterior_minors_and_derivatives": 924,
+      "full_logarithmic_derivative": {
+        "columns": 64,
+        "nonzero_entries": 672,
+        "rows": 64,
+        "sha256_all_exact_entries": "cfa3ab03236ed8731f366f3ae6399bbfc914ff368d9a1ac68924faf8929996b0"
+      },
+      "full_ordered_identity_nonzero_residual_entries": 0,
+      "full_ordered_identity_residual_entries": 4096,
+      "independent_exterior_jet_density_derivative": {
+        "columns": 64,
+        "nonzero_entries": 1029,
+        "rows": 64,
+        "sha256_all_exact_entries": "31e806895efda59d35434a11a95087d8e4401258391ec0f01325391a5d597b8b"
+      },
+      "left_pairing_logarithmic_term": {
+        "columns": 64,
+        "nonzero_entries": 632,
+        "rows": 64,
+        "sha256_all_exact_entries": "41bc3143cd9979a4e10e6c7b9872b219f7c894ca1ddaa0390d7a78c4d7d7c445"
+      },
+      "non_diagonal_spatial_matrix": [
+        [
+          "2",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "2",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "2",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "2",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "3",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "3"
+        ]
+      ],
+      "noncommuting_spatial_variation": [
+        [
+          "1/13",
+          "0",
+          "1/17",
+          "0",
+          "1/19",
+          "0"
+        ],
+        [
+          "0",
+          "1/13",
+          "0",
+          "1/17",
+          "0",
+          "1/19"
+        ],
+        [
+          "1/17",
+          "0",
+          "-1/23",
+          "0",
+          "1/29",
+          "0"
+        ],
+        [
+          "0",
+          "1/17",
+          "0",
+          "-1/23",
+          "0",
+          "1/29"
+        ],
+        [
+          "1/19",
+          "0",
+          "1/29",
+          "0",
+          "1/31",
+          "0"
+        ],
+        [
+          "0",
+          "1/19",
+          "0",
+          "1/29",
+          "0",
+          "1/31"
+        ]
+      ],
+      "physical_current_or_transition_assigned": false,
+      "right_pairing_logarithmic_term": {
+        "columns": 64,
+        "nonzero_entries": 64,
+        "rows": 64,
+        "sha256_all_exact_entries": "156f3d580422b1974a46e9cb00bef06bbe4e4a99de96fd274e0fd2194b15e62d"
+      },
+      "source_derivative_orders": [
+        {
+          "all_matrix_entries_checked": 4096,
+          "annihilation_order": true,
+          "canonical_mode": 0,
+          "creation_order": true
+        },
+        {
+          "all_matrix_entries_checked": 4096,
+          "annihilation_order": true,
+          "canonical_mode": 1,
+          "creation_order": true
+        },
+        {
+          "all_matrix_entries_checked": 4096,
+          "annihilation_order": true,
+          "canonical_mode": 2,
+          "creation_order": true
+        },
+        {
+          "all_matrix_entries_checked": 4096,
+          "annihilation_order": true,
+          "canonical_mode": 3,
+          "creation_order": true
+        },
+        {
+          "all_matrix_entries_checked": 4096,
+          "annihilation_order": true,
+          "canonical_mode": 4,
+          "creation_order": true
+        },
+        {
+          "all_matrix_entries_checked": 4096,
+          "annihilation_order": true,
+          "canonical_mode": 5,
+          "creation_order": true
+        }
+      ]
+    },
+    "ordered_kernel_and_uniform_constants": {
+      "actual_electric_relative_bound_inferred": false,
+      "all_four_ordered_kernel_terms": [
+        {
+          "coefficient": "2*phi",
+          "word": [
+            "source_V",
+            "inverse_V"
+          ]
+        },
+        {
+          "coefficient": "-1",
+          "word": [
+            "derivative_source_V",
+            "inverse_V"
+          ]
+        },
+        {
+          "coefficient": "-1",
+          "word": [
+            "inverse_U",
+            "derivative_source_U"
+          ]
+        },
+        {
+          "coefficient": "-2*phi",
+          "word": [
+            "inverse_U",
+            "source_U"
+          ]
+        }
+      ],
+      "all_original_SU2_generator_checks": [
+        {
+          "color": 1,
+          "generator_norm_square": "1/4",
+          "side": "left",
+          "sum_of_two_original_derivatives": 0
+        },
+        {
+          "color": 2,
+          "generator_norm_square": "1/4",
+          "side": "left",
+          "sum_of_two_original_derivatives": 0
+        },
+        {
+          "color": 3,
+          "generator_norm_square": "1/4",
+          "side": "left",
+          "sum_of_two_original_derivatives": 0
+        },
+        {
+          "color": 1,
+          "generator_norm_square": "1/4",
+          "side": "right",
+          "sum_of_two_original_derivatives": 0
+        },
+        {
+          "color": 2,
+          "generator_norm_square": "1/4",
+          "side": "right",
+          "sum_of_two_original_derivatives": 0
+        },
+        {
+          "color": 3,
+          "generator_norm_square": "1/4",
+          "side": "right",
+          "sum_of_two_original_derivatives": 0
+        }
+      ],
+      "both_full_source_derivative_signs": [
+        -1,
+        -1
+      ],
+      "complete_divided_linear_column_square_upper_bound": "147795842/6713281",
+      "electric_kernel_coefficient": "9*N**3*(12+314/beta_N)*sqrt(23)",
+      "exact_logarithmic_density_upper_bound": "5259577581/33566405",
+      "magnetic_kernel_coefficient": "34*N**(3/2)",
+      "shifted_kernel_coefficient": "9*N**3*(12+314/beta_N)*sqrt(23)+17*N**(3/2)",
+      "strict_electric_kernel_integer_coefficient": 1494,
+      "strict_logarithmic_density_integer_upper_bound": 157,
+      "two_endpoint_geometry": [
+        {
+          "N": 36,
+          "all_color_and_spin_positions": 18,
+          "complete_derivative_support_sites": 3,
+          "direction": 1,
+          "spatial_plaquette_occurrences_for_both_links": 8
+        },
+        {
+          "N": 36,
+          "all_color_and_spin_positions": 18,
+          "complete_derivative_support_sites": 3,
+          "direction": 2,
+          "spatial_plaquette_occurrences_for_both_links": 8
+        },
+        {
+          "N": 36,
+          "all_color_and_spin_positions": 18,
+          "complete_derivative_support_sites": 3,
+          "direction": 3,
+          "spatial_plaquette_occurrences_for_both_links": 8
+        },
+        {
+          "N": 39,
+          "all_color_and_spin_positions": 18,
+          "complete_derivative_support_sites": 3,
+          "direction": 1,
+          "spatial_plaquette_occurrences_for_both_links": 8
+        },
+        {
+          "N": 39,
+          "all_color_and_spin_positions": 18,
+          "complete_derivative_support_sites": 3,
+          "direction": 2,
+          "spatial_plaquette_occurrences_for_both_links": 8
+        },
+        {
+          "N": 39,
+          "all_color_and_spin_positions": 18,
+          "complete_derivative_support_sites": 3,
+          "direction": 3,
+          "spatial_plaquette_occurrences_for_both_links": 8
+        }
+      ]
+    }
+  },
+  "human_operator": "Li Botao",
+  "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+  "input_tree": "8f6df1afea6e9bf41b6636f923acabc8a212c36f",
+  "new_completion_credit": 0,
+  "passed": true,
+  "physical_transition_band_lower_weight_certified": false,
+  "positive_actual_electric_row_margin_certified": false,
+  "primary_exact_method_groups": 1,
+  "proof": {
+    "bytes": 15165,
+    "git_blob": "ca97373e724a2bead27d964a000bae8f461e9b54",
+    "sha256": "33ca1a306178050af0b1b9b06ed89435ad187a521e799b49b745e583e7fbe255"
+  },
+  "provenance": {
+    "bytes": 3540,
+    "git_blob": "80b2bb43c1763326e33ba4df0f0a0180823fb865",
+    "sha256": "8f60a66a7dabfd5ebe539bf58a0b320e414dd77bd4880b544be757b1791731b3"
+  },
+  "reviewed_score": "1011/25",
+  "source_bindings": [
+    {
+      "bytes": 23939,
+      "copy": "inputs/source_transfer_theorem.md",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/source_transfer_theorem.md",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "bytes": 18900,
+      "copy": "inputs/complete_temporal_clover_commutator.md",
+      "git_blob": "09eee1a790650358b7e953f08e343f08bb44705a",
+      "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/acceptance/complete_temporal_clover_commutator.md",
+      "sha256": "4b61ddcd7a98ea43388e5ecac9d01a8d222108b1f224cfbb23d4297bdfc45fb9"
+    },
+    {
+      "bytes": 22260,
+      "copy": "inputs/actual_current_logarithmic_normalization.md",
+      "git_blob": "6ddfebdf8bf9503cf610cc08bca8af00546bdbca",
+      "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/normalization/actual_current_logarithmic_normalization.md",
+      "sha256": "1fec807efe643cbd79644f564f2e6354aa1089f536d3b9082c19aa7e597f38cc"
+    },
+    {
+      "bytes": 19453,
+      "copy": "inputs/complete_electric_magnetic_contact.md",
+      "git_blob": "173d8b833dfeac8cef68ab5a4bd2b8d35d6a55e5",
+      "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/thermal/complete_electric_magnetic_contact.md",
+      "sha256": "69500d91b8a0491c713cdf1911feb321539d9a9d63e4cd415875073efe17fe63"
+    },
+    {
+      "bytes": 13443,
+      "copy": "inputs/complete_integrated_electric_row_bound.md",
+      "git_blob": "dc04d453e8816a3b6be58b3c822d54a7319eec12",
+      "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/electric/complete_integrated_electric_row_bound.md",
+      "sha256": "d109f259a52b741dd905dd8298c7d98f9e38607b3f9e88cefd0fa0f7729086e9"
+    },
+    {
+      "bytes": 15154,
+      "copy": "inputs/exact_full_density_electric_car.md",
+      "git_blob": "3eff2221a25d34ffaae07e71022a7518de9c9c62",
+      "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_coherent_boundary_20261129/normalization/exact_full_density_electric_car.md",
+      "sha256": "d7b1acfc994450be525d6b246e990c3c8d76f14a61a70b9058d8beedefccff9d"
+    },
+    {
+      "bytes": 17273,
+      "copy": "inputs/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_momentum_gram_20261129/signed/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    }
+  ],
+  "verifier": {
+    "bytes": 17608,
+    "git_blob": "e70613a1f8fc6f1d3022677b7704770200f2c90f",
+    "sha256": "4283af87660d3677754d1ed4239aca0770251f060735a086909ba2363de3d91e"
+  },
+  "ward_and_ledger_unchanged": true
+}

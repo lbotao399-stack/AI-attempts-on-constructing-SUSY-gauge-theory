@@ -6168,3 +6168,175 @@ is performed.
 Signed: ChatGPT, GPT-6 Astra Pro (human operator: Li Botao),
 `/root`, `/root/current_margin_audit`, `/root/staple_tensor_extension`,
 and `/root/signed_acceptance`, with authorship and review scopes above.
+
+
+## 2026-11-29 — Complete two-gap transition bounds and propagated commutators
+
+Human operator: Li Botao. Actual AI system: ChatGPT, GPT-6 Astra Pro.
+Coordinator: /root. Task cliff40-15, Issue149, original Wilson–Majorana
+B08.3, independent BV/QME line. Input PR238:
+d2523fc3f19e31023578dde473d782831036443c, tree
+8f6df1afea6e9bf41b6636f923acabc8a212c36f.
+Explicit stack base: work/149-bv-electric-row-20261129.
+Output branch: work/149-bv-two-gap-20261129.
+
+### Exact new bounds and their remaining limitation
+
+The original complete transition Gram keeps the weight
+
+\[
+\frac12(rs)^{t-1}(r^2-s^2)(r^t-s^t),
+\qquad E=\log(r/s),\quad t=N/3.
+\]
+
+All states of each common momentum, zero-gap ordinary-current terms,
+both arcs, both complete electric boundaries and independent histories
+remain. On every part of the transition sum the exact row is
+
+\[
+A+C=-\partial_0^c
+\langle\chi^E+\chi^B/2,\chi^E+\chi^B/2\rangle_t
+-\frac14[-\partial_0^c\langle\chi^B,\chi^B\rangle_t].
+\]
+
+The [complete band proof](n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/bands/complete_actual_two_gap_bounds.md)
+combines the full bilateral inverse moment and its actual source-measure
+Jensen denominator. For every real \(0\le q\le t-1\),
+
+\[
+\frac{\displaystyle\sum_{a,r,s}
+|\langle r|T_{\chi_a}|s\rangle|^2r^{t-2}s^{N-t-2}
+e^{q|\log(r/s)|}}{N^3Z_Nc_2(t)}
+\le e^{3qN^3(2240+64\log\beta_N)}.
+\]
+
+The original actual current norm is retained. The low-gap derivative
+tail divided by c2 is bounded by
+\(\sinh E_-\tanh(tE_-/2)\). The high-gap tail is bounded by the minimum of
+
+\[
+\frac14e^{(N-4)N^3(2240+64\log\beta_N)-(t-3)E_+},
+\qquad
+\frac12e^{(N-3)N^3(2240+64\log\beta_N)-(t-2)E_+}.
+\]
+
+These thresholds account for the unchanged full spectrum and do not
+change the regulator or character cutoff. They do not supply a
+positive shifted-source value in the middle interval.
+
+Keeping both magnetic thermal orientations and spending the complete
+row budget once gives
+
+\[
+[-\partial_0^c\langle\chi^B,\chi^B\rangle_t]_{\mathrm{band}}
+\le\frac{12}{1+m}\sup_{E\in\mathrm{band}}
+\frac{2\sinh E\sinh(tE/2)}{\cosh(3tE/2)}.
+\]
+
+At \(t=12\), the scalar maximum is strictly between
+\(42973550118824234273955/10^{24}\) and
+\(42973550118824234273956/10^{24}\).
+Exact rational isolation and the all-t comparison imply
+
+\[
+\sup_{E>0}\frac{2\sinh E\sinh(tE/2)}{\cosh(3tE/2)}
+<\frac{13}{25t},\qquad t\ge12.
+\]
+
+Consequently
+
+\[
+0<-\partial_0^c\langle\chi^B,\chi^B\rangle_t
+<\frac{156}{25(1+m)t},\qquad
+A+C>-\frac{39}{25(1+m)t},\qquad
+\frac{A+C}{c_2}>-\frac{303264}{64775Nc_2}.
+\]
+
+The last bound is negative. The strict total Gram still gives no
+quantitative positive value on a prescribed middle band.
+
+The [complete propagated-kernel proof](n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/commutator/full_density_propagated_commutators.md)
+combines the determinant and exterior derivatives as ordered holes,
+retaining the scalar contact and both full pairing derivatives:
+
+\[
+\|(F_m^{\mathrm{can}})^{-1}D_i^jF_m^{\mathrm{can}}\|
+\le\frac{90}{(1+m)^2}+\frac{18\sqrt{10}}{1+m}+9
+<\frac{5259577581}{33566405}<157.
+\]
+
+Equations(13)–(15) retain both full boundary kernels, both minus-signed
+source/density derivatives and both exterior transfer factors. The
+complete electric coefficient column is bounded by
+
+\[
+9N^3(12+314/\beta_N)\sqrt{23}<1494N^3;
+\]
+
+the magnetic column is bounded by \(34N^{3/2}\). All source and cubic
+orders occur before estimating. These coefficient envelopes do not
+bound the two ordered thermal mixed traces relative to the actual
+electric square. Their intervening transfer factors remain. The
+symmetrized contact disappears only after the complete thermal
+centered difference; neither surviving commutator is dropped.
+
+The [signed search](n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/signed/complete_two_transition_signed_search.md)
+expands the numerator with two independent transition sums. Ordinary
+and gamma-zero responses retain their different sinh/cosh weights.
+The exact shifted-source substitution changes coefficient4 to8 only
+after exchanging the independent histories. No physical endpoint
+orientation follows. The original longitudinal defect remains
+unevaluated at the mass-search endpoints; the inherited scalar Ward
+contact cancels the apparent bare-Wronskian mass slope.
+
+### Review, exact checks and unchanged completion criteria
+
+Authorship: /root/current_margin_audit derived the band estimates;
+/root/staple_tensor_extension derived the propagated kernels and full
+density bound; /root/signed_acceptance recorded the signed search.
+The coordinator contributed the ordered-hole simplification and direct
+source-order estimate and implemented a separate exact checker.
+
+Distinct analytic review: /root/staple_tensor_extension reviewed bands;
+/root/current_margin_audit reviewed the commutator proof and signed
+record. The coordinator's checker is a separately implemented
+calculation by a contributor, not an author-independent analytic review.
+/root/signed_acceptance performed the unchanged-criterion acceptance
+audit and accepted its own signed record only through the distinct
+review. These are internal AI reviews, not external human refereeing
+or formal proof-system verification.
+
+The [frozen packet](n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/README.md)
+has two primary exact groups, zero new diagnostic groups, and five
+read-only author/checker replays. The full Gaussian author check
+retains all64 occupations and924 exterior minors. The separate
+16-state calculation retains every occupation of its auxiliary
+algebra and differentiates all70 minors in two noncommuting variations.
+The weight maximum also has a distinct exact Sturm check. These
+finite checks do not assign physical spectral values or evaluate
+the interacting gauge/Majorana integrals. The all-N estimates are
+the complete analytic proofs.
+
+The frozen gate was run with Python3.12, SymPy1.14.0, mpmath1.3.0:
+
+    python -I -B n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/verify_packet.py --replay
+
+Result: passed, with 45 manifest-bound files, 40 review bindings, 45 acceptance bindings, and all five read-only replays. Fifteen copied source texts plus seven references cover seventeen original paths and sixteen unique Git blobs. Every protected original file is byte-identical. Hosted checks will be reported separately at the published commit.
+
+The unchanged family remains \(3\mid N,\ N\ge36,\ |m|\le1/2592\),
+\(\beta_N=4\log N\), \(J=\lceil64\log N\rceil-2\), with actual
+\(N^3Z_Nc_2\), all Pfaffian coefficients and singular-chart
+polynomials, full contacts, both arcs and independent histories.
+No endpoint, gap, slope, uniqueness or separate C-positive
+requirement is added.
+
+No positive shifted-square band margin, actual-electric-relative
+commutator domination, signed same-mass numerator bracket,
+determinant margin or original admissible small-ratio sequence is
+certified. No original B08.3 leaf is completed. Reviewed score
+remains1011/25=40.44; target40.45 is not established. The canonical
+ledger and direct Ward PR227 remain unchanged and separate.
+Issue149 remains open. No merge or score update is made.
+
+Signed: ChatGPT, GPT-6 Astra Pro, /root, coordinating the attributed
+calculations and separate scope reviews above.

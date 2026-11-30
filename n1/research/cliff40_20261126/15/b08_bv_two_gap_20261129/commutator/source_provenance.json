@@ -1,0 +1,66 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/staple_tensor_extension",
+  "complete_input_tree_leaves": 4420,
+  "human_operator": "Li Botao",
+  "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+  "input_tree": "8f6df1afea6e9bf41b6636f923acabc8a212c36f",
+  "source_tree_validation": "Every complete copied source is byte matched to its original path and Git blob in the fresh nontruncated PR238 tree.",
+  "sources": [
+    {
+      "bytes": 23939,
+      "copy": "inputs/source_transfer_theorem.md",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/source_transfer_theorem.md",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "bytes": 18900,
+      "copy": "inputs/complete_temporal_clover_commutator.md",
+      "git_blob": "09eee1a790650358b7e953f08e343f08bb44705a",
+      "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/acceptance/complete_temporal_clover_commutator.md",
+      "sha256": "4b61ddcd7a98ea43388e5ecac9d01a8d222108b1f224cfbb23d4297bdfc45fb9"
+    },
+    {
+      "bytes": 22260,
+      "copy": "inputs/actual_current_logarithmic_normalization.md",
+      "git_blob": "6ddfebdf8bf9503cf610cc08bca8af00546bdbca",
+      "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/normalization/actual_current_logarithmic_normalization.md",
+      "sha256": "1fec807efe643cbd79644f564f2e6354aa1089f536d3b9082c19aa7e597f38cc"
+    },
+    {
+      "bytes": 19453,
+      "copy": "inputs/complete_electric_magnetic_contact.md",
+      "git_blob": "173d8b833dfeac8cef68ab5a4bd2b8d35d6a55e5",
+      "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/thermal/complete_electric_magnetic_contact.md",
+      "sha256": "69500d91b8a0491c713cdf1911feb321539d9a9d63e4cd415875073efe17fe63"
+    },
+    {
+      "bytes": 13443,
+      "copy": "inputs/complete_integrated_electric_row_bound.md",
+      "git_blob": "dc04d453e8816a3b6be58b3c822d54a7319eec12",
+      "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/electric/complete_integrated_electric_row_bound.md",
+      "sha256": "d109f259a52b741dd905dd8298c7d98f9e38607b3f9e88cefd0fa0f7729086e9"
+    },
+    {
+      "bytes": 15154,
+      "copy": "inputs/exact_full_density_electric_car.md",
+      "git_blob": "3eff2221a25d34ffaae07e71022a7518de9c9c62",
+      "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_coherent_boundary_20261129/normalization/exact_full_density_electric_car.md",
+      "sha256": "d7b1acfc994450be525d6b246e990c3c8d76f14a61a70b9058d8beedefccff9d"
+    },
+    {
+      "bytes": 17273,
+      "copy": "inputs/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_momentum_gram_20261129/signed/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    }
+  ]
+}

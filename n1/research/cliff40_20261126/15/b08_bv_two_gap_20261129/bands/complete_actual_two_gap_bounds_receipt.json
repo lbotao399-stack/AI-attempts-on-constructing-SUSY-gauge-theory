@@ -1,0 +1,214 @@
+{
+  "actual_current_c2_normalization_replaced": false,
+  "actual_current_relative_exponential_transition_moment_proved": true,
+  "actual_current_relative_low_high_derivative_tails_proved": true,
+  "all_physical_transitions_and_equal_momentum_states_retained": true,
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/current_margin_audit",
+  "both_thermal_arcs_and_independent_histories_retained": true,
+  "complete_Gram_and_constants": {
+    "both_mixed_terms_retained": true,
+    "certified_middle_shifted_square_lower": 0,
+    "full_electric_source": "chiE = chi-chiB",
+    "full_shifted_source": "chiE+chiB/2 = chi-chiB/2",
+    "magnetic_global_prefactor": "156/25",
+    "magnetic_row_budget_factor": 12,
+    "mass_uniform_actual_c2_row_prefactor": "303264/64775",
+    "negative_electric_row_global_prefactor": "39/25",
+    "new_positive_located_shifted_square_lower_supplied": false,
+    "positive_band_dominance_claimed": false
+  },
+  "complete_electric_and_shifted_source_tail_bounds_proved": true,
+  "complete_magnetic_two_orientation_band_bound_proved": true,
+  "complete_source_density_Wilson_and_cubic_contacts_retained": true,
+  "date": "29 November 2026, America/New_York",
+  "human_operator": "Li Botao",
+  "improved_integrated_negative_electric_row_bound_proved": true,
+  "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+  "input_tree": "8f6df1afea6e9bf41b6636f923acabc8a212c36f",
+  "new_completion_credit": 0,
+  "new_positive_located_shifted_square_lower_certified": false,
+  "original_admissible_small_ratio_family_certified": false,
+  "paired_weights_and_inverse_moment": {
+    "additional_thermal_inverse_created": false,
+    "admitted_odd_and_even_period_checks": [
+      {
+        "N": 36,
+        "exact_inverse_ratio_power": 33,
+        "exact_moment_exponent_per_order": 3,
+        "full_two_orientation_row_budget_retained": true,
+        "highest_certified_transition_moment": 11,
+        "ordered_derivative_weight_factor": "1/4",
+        "original_two_step_arc_powers": [
+          10,
+          22
+        ],
+        "t": 12,
+        "unordered_middle_weight_factor": "1/2"
+      },
+      {
+        "N": 39,
+        "exact_inverse_ratio_power": 36,
+        "exact_moment_exponent_per_order": 3,
+        "full_two_orientation_row_budget_retained": true,
+        "highest_certified_transition_moment": 12,
+        "ordered_derivative_weight_factor": "1/4",
+        "original_two_step_arc_powers": [
+          11,
+          24
+        ],
+        "t": 13,
+        "unordered_middle_weight_factor": "1/2"
+      },
+      {
+        "N": 42,
+        "exact_inverse_ratio_power": 39,
+        "exact_moment_exponent_per_order": 3,
+        "full_two_orientation_row_budget_retained": true,
+        "highest_certified_transition_moment": 13,
+        "ordered_derivative_weight_factor": "1/4",
+        "original_two_step_arc_powers": [
+          12,
+          26
+        ],
+        "t": 14,
+        "unordered_middle_weight_factor": "1/2"
+      }
+    ],
+    "complete_bilateral_Jensen_used_as_inherited": true,
+    "inverse_moment_remainder_has_nonnegative_factors_on_unit_square": true,
+    "physical_current_denominator_replaced": false,
+    "physical_transfer_eigenvalues_assigned": 0
+  },
+  "physical_current_margin_certified": false,
+  "physical_determinant_margin_certified": false,
+  "physical_integrals_evaluated": 0,
+  "physical_integrated_origin_exclusion_certified": false,
+  "physical_numerator_endpoints_established": false,
+  "physical_positive_band_dominance_certified": false,
+  "physical_positive_electric_row_margin_certified": false,
+  "primary_group": "Complete actual-current transition moments and two-gap source bounds",
+  "primary_scientific_method_groups": 1,
+  "proof_sha256": "fd06429fa1e534a3d5b979c6bb251841c585cb8c05ece7ad2fab361f28d356bd",
+  "provenance_sha256": "1dfad0b1494b5efe87447870467e51a9fb73646f662e95ca5fb71d94d3db1b79",
+  "reviewed_score": "1011/25",
+  "scalar_weight_checks": {
+    "all_t_at_least_12_global_bound": "13/(25*t)",
+    "complete_log_derivative_includes_second_thermal_orientation": true,
+    "exact_rational_maxima": [
+      {
+        "N": 36,
+        "derivative_at_lower_positive": true,
+        "derivative_at_upper_negative": true,
+        "maximum_denominator": 1000000000000000000000000,
+        "maximum_strict_lower_numerator": 42973550118824234273955,
+        "maximum_strict_upper_numerator": 42973550118824234273956,
+        "stationary_x_lower": [
+          1119682516425179999072608008901,
+          1267650600228229401496703205376
+        ],
+        "stationary_x_upper": [
+          2239365032850359998145216017803,
+          2535301200456458802993406410752
+        ],
+        "t": 12,
+        "x_is_exp_minus_transition_energy": true
+      },
+      {
+        "N": 39,
+        "derivative_at_lower_positive": true,
+        "derivative_at_upper_negative": true,
+        "maximum_denominator": 1000000000000000000000000,
+        "maximum_strict_lower_numerator": 39652848183154337661038,
+        "maximum_strict_upper_numerator": 39652848183154337661039,
+        "stationary_x_lower": [
+          565235954436461634872898123107,
+          633825300114114700748351602688
+        ],
+        "stationary_x_upper": [
+          2260943817745846539491592492429,
+          2535301200456458802993406410752
+        ],
+        "t": 13,
+        "x_is_exp_minus_transition_energy": true
+      },
+      {
+        "N": 42,
+        "derivative_at_lower_positive": true,
+        "derivative_at_upper_negative": true,
+        "maximum_denominator": 1000000000000000000000000,
+        "maximum_strict_lower_numerator": 36809426985908663127420,
+        "maximum_strict_upper_numerator": 36809426985908663127421,
+        "stationary_x_lower": [
+          569896693027955475504367926951,
+          633825300114114700748351602688
+        ],
+        "stationary_x_upper": [
+          2279586772111821902017471707805,
+          2535301200456458802993406410752
+        ],
+        "t": 14,
+        "x_is_exp_minus_transition_energy": true
+      }
+    ],
+    "high_band_weight_bound": "exp(-(t-1)*E_plus)",
+    "low_band_weight_bound": "t*E_minus^2",
+    "physical_weight_values_evaluated": 0,
+    "union_of_two_band_budgets": "maximum, not sum",
+    "unique_positive_energy_maximum": true
+  },
+  "source_bindings": [
+    {
+      "bytes": 13443,
+      "copy": "inputs/complete_integrated_electric_row_bound.md",
+      "git_blob": "dc04d453e8816a3b6be58b3c822d54a7319eec12",
+      "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/electric/complete_integrated_electric_row_bound.md",
+      "sha256": "d109f259a52b741dd905dd8298c7d98f9e38607b3f9e88cefd0fa0f7729086e9"
+    },
+    {
+      "bytes": 7780,
+      "copy": "inputs/complete_current_transport_limit.md",
+      "git_blob": "3df23392760934406eace2455ef9a9f364cc95c5",
+      "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/complete_current_transport_limit.md",
+      "sha256": "1a64d3f45b5a6dc43dcd849d8a3cbaca5693a6b6fa06dab8f3b9bf47097bf289"
+    },
+    {
+      "bytes": 9441,
+      "copy": "inputs/complete_current_absolute_normalization.md",
+      "git_blob": "ee87acb2932d1e72a5e80942dcbd982323f8d115",
+      "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/temporal/complete_current_absolute_normalization.md",
+      "sha256": "8c4fefa999d9fb278b36db74696a27d2d540670129da7ce58627e81e7436bf10"
+    },
+    {
+      "bytes": 21857,
+      "copy": "inputs/original_electric_magnetic_derivative_gram.md",
+      "git_blob": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md",
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df"
+    },
+    {
+      "bytes": 14169,
+      "copy": "inputs/complete_momentum_signed_ward_relation.md",
+      "git_blob": "f4c5187ce2fd4bf8644c644cdb706b7da55e82e0",
+      "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_momentum_gram_20261129/signed/complete_momentum_signed_ward_relation.md",
+      "sha256": "4fb666a4ed13b5f8e88587b3e799e0866d0f7e8ab03eed3980c91bb68737aa20"
+    },
+    {
+      "bytes": 23939,
+      "copy": "inputs/source_transfer_theorem.md",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/source_transfer_theorem.md",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    }
+  ],
+  "source_inputs_checked": 6,
+  "status": "passed",
+  "symbolic_runtime": "SymPy 1.14.0",
+  "verifier_sha256": "3b4f9ea0d459e7cb076b296affed6678efa90cadf0014eb64cb9f2e545fd2aae",
+  "ward_and_ledger_unchanged": true
+}

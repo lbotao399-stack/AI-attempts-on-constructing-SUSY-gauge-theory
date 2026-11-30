@@ -1,0 +1,303 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/signed_acceptance",
+  "human_operator": "Li Botao",
+  "review_date": "29 November 2026, America/New_York",
+  "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+  "input_tree": "8f6df1afea6e9bf41b6636f923acabc8a212c36f",
+  "decision": "accept_frozen_scope_and_preservation_with_zero_additional_completion_credit",
+  "decision_scope": "Prepublication mathematical scope, original criteria, complete input provenance, distinct review attribution and read-only verification; actual publication and hosted checkout require separate later evidence.",
+  "reviewed_score": "1011/25",
+  "target_score": "809/20",
+  "target_established": false,
+  "new_completion_credit": 0,
+  "primary_scientific_method_groups": 2,
+  "diagnostic_method_groups": 0,
+  "new_diagnostic_method_groups": 0,
+  "read_only_replays": 5,
+  "review_bindings_checked": 40,
+  "review_json_bindings": 36,
+  "additional_distinct_commutator_author_hashes": 4,
+  "author_disjoint_component_analytic_scopes": 3,
+  "bound_calculation_review_records": 3,
+  "coordinator_commutator_authorship_contributions_disclosed": true,
+  "own_signed_record_accepted_only_through_distinct_current_margin_review": true,
+  "actual_current_relative_exponential_transition_moments_certified": true,
+  "complete_actual_current_relative_two_gap_bounds_certified": true,
+  "complete_magnetic_two_orientation_bound_certified": true,
+  "improved_integrated_negative_electric_row_bound_certified": true,
+  "complete_ordered_density_and_kernel_coefficient_bounds_certified": true,
+  "full_density_logarithmic_derivative_bound": 157,
+  "complete_electric_kernel_coefficient_integer_ceiling": 1494,
+  "positive_physical_shifted_square_band_lower_certified": false,
+  "actual_electric_relative_commutator_bound_certified": false,
+  "positive_actual_electric_row_margin_certified": false,
+  "physical_current_margin_certified": false,
+  "physical_origin_exclusion_certified": false,
+  "physical_numerator_endpoints_established": false,
+  "physical_determinant_margin_certified": false,
+  "original_admissible_small_ratio_family_certified": false,
+  "physical_tuning_certified": false,
+  "actual_c2_normalization_replaced": false,
+  "original_physical_source_replaced": false,
+  "complete_Pfaffian_polynomials_and_singular_charts_retained": true,
+  "both_electric_boundary_pieces_and_all_source_Wilson_density_cubic_contacts_retained": true,
+  "both_thermal_arcs_all_state_sectors_and_independent_histories_momenta_retained": true,
+  "physical_projection_or_mode_omission_used": false,
+  "criteria_changed": false,
+  "ledger_changed": false,
+  "assessment_changed": false,
+  "direct_ward_changed": false,
+  "bv_qme_and_direct_ward_histories_merged": false,
+  "additional_prerequisites_added": [],
+  "original_admissibility_preserved": "Same-family and same-coupling actual numerator signs with admissibility on the possible-zero set, or the unchanged original regular small-ratio construction. Common zeros require the original vanishing-order/nearby-regular-residual argument. No fixed cap endpoints, uniqueness, slope, gap, bounded mixing or separate C>0 condition is imposed.",
+  "original_family": {
+    "N": "3 divides N; N at least 36",
+    "t": "N/3",
+    "mass_window": "absolute value of m at most 1/2592",
+    "g_N_squared": "1/log N",
+    "beta_N": "4 log N",
+    "J": "ceil(64 log N)-2",
+    "actual_normalization": "N^3 Z_N c2(N/3)"
+  },
+  "canonical_atomic_leaves": 86,
+  "canonical_route_totals": {
+    "native_original": "25",
+    "native_corners": "26",
+    "wilson_majorana": "1011/25"
+  },
+  "source_copies": 15,
+  "inherited_repository_inputs": 7,
+  "distinct_original_paths": 17,
+  "distinct_original_blobs": 16,
+  "protected_original_files": 3,
+  "frozen_science_review_top_and_workflow_files_unchanged": 41,
+  "immutable_original_input_and_protected_files_unchanged": 20,
+  "hosted_ci_claim_in_this_decision": false,
+  "bindings": [
+    {
+      "path": "README.md",
+      "bytes": 9623,
+      "sha256": "e8bae96f985eeec5a91adb1009ef40451c4905d04ad4f1dfee1582b9293ca847"
+    },
+    {
+      "path": "WORK_PACKET.md",
+      "bytes": 3397,
+      "sha256": "09658a84ec13294f1fbc3a45dbc4f19bbcb115a1fce9bd02cf1f5f415206c4a0"
+    },
+    {
+      "path": "acceptance/acceptance_replay.json",
+      "bytes": 18681,
+      "sha256": "f984cf555964144494bc3b3e3cb770f50b3ef9b3df3ab9cf7ee7760feb739521"
+    },
+    {
+      "path": "acceptance/acceptance_review.md",
+      "bytes": 15607,
+      "sha256": "7daf98e665288d62dcb1ac01a98c1a1c3cb37e5d7cc4c8d8c2c83e4203db9d72"
+    },
+    {
+      "path": "acceptance/canonical_input_audit.json",
+      "bytes": 20465,
+      "sha256": "6905a0551bc22938af2e07db6118435906e8a7410a3524e5ca85587129af44b8"
+    },
+    {
+      "path": "acceptance/fresh_source_observations.json",
+      "bytes": 1697,
+      "sha256": "638fb4901cefbea374cfb44cf73fd50847e1617790da82ed746a499e4f2e31dd"
+    },
+    {
+      "path": "bands/complete_actual_two_gap_bounds.md",
+      "bytes": 14871,
+      "sha256": "fd06429fa1e534a3d5b979c6bb251841c585cb8c05ece7ad2fab361f28d356bd"
+    },
+    {
+      "path": "bands/complete_actual_two_gap_bounds_receipt.json",
+      "bytes": 9197,
+      "sha256": "a0dfedab436f401a17211a4fd0ad7db436450a70461f49381a29c3678b9bb043"
+    },
+    {
+      "path": "bands/inputs/complete_current_absolute_normalization.md",
+      "bytes": 9441,
+      "sha256": "8c4fefa999d9fb278b36db74696a27d2d540670129da7ce58627e81e7436bf10"
+    },
+    {
+      "path": "bands/inputs/complete_current_transport_limit.md",
+      "bytes": 7780,
+      "sha256": "1a64d3f45b5a6dc43dcd849d8a3cbaca5693a6b6fa06dab8f3b9bf47097bf289"
+    },
+    {
+      "path": "bands/inputs/complete_integrated_electric_row_bound.md",
+      "bytes": 13443,
+      "sha256": "d109f259a52b741dd905dd8298c7d98f9e38607b3f9e88cefd0fa0f7729086e9"
+    },
+    {
+      "path": "bands/inputs/complete_momentum_signed_ward_relation.md",
+      "bytes": 14169,
+      "sha256": "4fb666a4ed13b5f8e88587b3e799e0866d0f7e8ab03eed3980c91bb68737aa20"
+    },
+    {
+      "path": "bands/inputs/original_electric_magnetic_derivative_gram.md",
+      "bytes": 21857,
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df"
+    },
+    {
+      "path": "bands/inputs/source_transfer_theorem.md",
+      "bytes": 23939,
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "path": "bands/source_provenance.json",
+      "bytes": 3110,
+      "sha256": "1dfad0b1494b5efe87447870467e51a9fb73646f662e95ca5fb71d94d3db1b79"
+    },
+    {
+      "path": "bands/verify_complete_actual_two_gap_bounds.py",
+      "bytes": 12948,
+      "sha256": "3b4f9ea0d459e7cb076b296affed6678efa90cadf0014eb64cb9f2e545fd2aae"
+    },
+    {
+      "path": "commutator/full_density_propagated_commutators.md",
+      "bytes": 15165,
+      "sha256": "33ca1a306178050af0b1b9b06ed89435ad187a521e799b49b745e583e7fbe255"
+    },
+    {
+      "path": "commutator/full_density_propagated_commutators_receipt.json",
+      "bytes": 14850,
+      "sha256": "11fbc53658ba4b2de06abcea73d496ea73b99743bede6826a81a7c9ed199a272"
+    },
+    {
+      "path": "commutator/inputs/actual_current_logarithmic_normalization.md",
+      "bytes": 22260,
+      "sha256": "1fec807efe643cbd79644f564f2e6354aa1089f536d3b9082c19aa7e597f38cc"
+    },
+    {
+      "path": "commutator/inputs/complete_electric_magnetic_contact.md",
+      "bytes": 19453,
+      "sha256": "69500d91b8a0491c713cdf1911feb321539d9a9d63e4cd415875073efe17fe63"
+    },
+    {
+      "path": "commutator/inputs/complete_integrated_electric_row_bound.md",
+      "bytes": 13443,
+      "sha256": "d109f259a52b741dd905dd8298c7d98f9e38607b3f9e88cefd0fa0f7729086e9"
+    },
+    {
+      "path": "commutator/inputs/complete_temporal_clover_commutator.md",
+      "bytes": 18900,
+      "sha256": "4b61ddcd7a98ea43388e5ecac9d01a8d222108b1f224cfbb23d4297bdfc45fb9"
+    },
+    {
+      "path": "commutator/inputs/current_and_ward.md",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "path": "commutator/inputs/exact_full_density_electric_car.md",
+      "bytes": 15154,
+      "sha256": "d7b1acfc994450be525d6b246e990c3c8d76f14a61a70b9058d8beedefccff9d"
+    },
+    {
+      "path": "commutator/inputs/source_transfer_theorem.md",
+      "bytes": 23939,
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "path": "commutator/source_provenance.json",
+      "bytes": 3540,
+      "sha256": "8f60a66a7dabfd5ebe539bf58a0b320e414dd77bd4880b544be757b1791731b3"
+    },
+    {
+      "path": "commutator/verify_full_density_propagated_commutators.py",
+      "bytes": 17608,
+      "sha256": "4283af87660d3677754d1ed4239aca0770251f060735a086909ba2363de3d91e"
+    },
+    {
+      "path": "input_provenance.json",
+      "bytes": 9434,
+      "sha256": "4b2e9c12d3425dffdf097bfa9b8496e44481fd7375cb421e5f9bec2e96858e8b"
+    },
+    {
+      "path": "reviews/current_margin_commutator_scope.md",
+      "bytes": 7429,
+      "sha256": "1b6821332d1f9c2b8f35eac8d16b9b5eef0461414430cd7284ad7718af541d19"
+    },
+    {
+      "path": "reviews/current_margin_signed_review.json",
+      "bytes": 7490,
+      "sha256": "77a93fca2be8afe0f45c3911e89ee573719e1832d8f5433c5b09b95551f899ea"
+    },
+    {
+      "path": "reviews/current_margin_signed_review.md",
+      "bytes": 7545,
+      "sha256": "ec168d777ab8c63b4eb3fd569220abc6bf3faacb68b4d1decc77f62a48b78679"
+    },
+    {
+      "path": "reviews/root_commutator_review.json",
+      "bytes": 6428,
+      "sha256": "56c045406be4ce261a09232863190cdf74928800ee5839b3305a1b3633404db4"
+    },
+    {
+      "path": "reviews/root_commutator_review.md",
+      "bytes": 6870,
+      "sha256": "afead1a91c97cfc4be084f776dabc365f8bd9a0382d8f2f9b3096fb73d5149fb"
+    },
+    {
+      "path": "reviews/root_commutator_review_replay.json",
+      "bytes": 1367,
+      "sha256": "ff82f5e984c208fdc83caf581dfe608fda522ecebf22fb638fe1e76567b47228"
+    },
+    {
+      "path": "reviews/staple_bands_review.json",
+      "bytes": 8304,
+      "sha256": "15d2a57810bca4c7094d91d4f6ff79e5998610762cd9746598743e9176914ef2"
+    },
+    {
+      "path": "reviews/staple_bands_review.md",
+      "bytes": 7139,
+      "sha256": "9ae24059b13ce8de2a96b3da98604ea532d4b156e4c958902a0a1279cd6d96eb"
+    },
+    {
+      "path": "reviews/verify_current_margin_signed_review.py",
+      "bytes": 14657,
+      "sha256": "90285c07c856966f116e74dd5def888f1c9058b51dbeccc6ca1d4a9b4920e85f"
+    },
+    {
+      "path": "reviews/verify_root_commutator_review.py",
+      "bytes": 8030,
+      "sha256": "4be1c7773727593f6ad1f2e4ab49e3fd2d1a836b44c946e36108466923ee63ff"
+    },
+    {
+      "path": "reviews/verify_staple_bands_review.py",
+      "bytes": 6382,
+      "sha256": "62841199a38f80fef082b022b0781e053aad751015a13afd4bc9328415e1fe53"
+    },
+    {
+      "path": "signed/complete_two_transition_signed_search.md",
+      "bytes": 10045,
+      "sha256": "3d7f2dd599fdd36d867eb64c26ca2c80da2bf0756f220753530c5b76e9efd3c1"
+    },
+    {
+      "path": "signed/inputs/complete_integrated_mass_response.md",
+      "bytes": 12041,
+      "sha256": "4169497dcc5505eb419bbf17be8fee37565f5ce734b32d96a77642eaec9c1fcf"
+    },
+    {
+      "path": "signed/inputs/complete_longitudinal_mass_gram.md",
+      "bytes": 15477,
+      "sha256": "24dd8a01d1b7a85d71b0bc6a12c121afb723056c86ce5aa0eb6b614f565382ac"
+    },
+    {
+      "path": "signed/source_provenance.json",
+      "bytes": 4136,
+      "sha256": "653f9a19a149d024fcf3b1aa5e997ee9cf7881d97e05318dd2982d1d34bc3f0d"
+    },
+    {
+      "path": "verify_packet.py",
+      "bytes": 15693,
+      "sha256": "4c79335418e0f08a66e7ef4f4ea51800fd926291d01d2422be22bbde744bd8c5"
+    },
+    {
+      "repository_path": ".github/workflows/b08-bv-two-gap-20261129.yml",
+      "bytes": 1169,
+      "sha256": "b5ff86a3f39362415091cd1e6883916308a6c44004a77e85df8bfa6fbbd13206"
+    }
+  ]
+}

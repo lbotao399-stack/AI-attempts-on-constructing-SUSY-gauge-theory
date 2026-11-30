@@ -1,0 +1,292 @@
+{
+  "actual_electric_relative_commutator_bound_certified": false,
+  "all_original_sources_and_normalization_preserved": true,
+  "complete_actual_current_relative_transition_bounds_certified": true,
+  "complete_actual_current_thermal_margin_certified": false,
+  "complete_logarithmic_density_and_ordered_kernel_bounds_certified": true,
+  "files": [
+    {
+      "bytes": 9623,
+      "git_blob": "24d762c6de71884b1e5a4af9782d5308808ccbe5",
+      "path": "README.md",
+      "sha256": "e8bae96f985eeec5a91adb1009ef40451c4905d04ad4f1dfee1582b9293ca847"
+    },
+    {
+      "bytes": 3397,
+      "git_blob": "96267a2d3e5451b8eae17e5595933a6b93246c67",
+      "path": "WORK_PACKET.md",
+      "sha256": "09658a84ec13294f1fbc3a45dbc4f19bbcb115a1fce9bd02cf1f5f415206c4a0"
+    },
+    {
+      "bytes": 11923,
+      "git_blob": "8b794d1d159616f2781d8e70279b93657783dcec",
+      "path": "acceptance/acceptance_decision.json",
+      "sha256": "b7a79d517a2d85416868aa1eccea469119a8b706310765e4ebb91c0a45853b96"
+    },
+    {
+      "bytes": 18681,
+      "git_blob": "5d85b02347ffab941c0ce03aaf1bb35e551e9914",
+      "path": "acceptance/acceptance_replay.json",
+      "sha256": "f984cf555964144494bc3b3e3cb770f50b3ef9b3df3ab9cf7ee7760feb739521"
+    },
+    {
+      "bytes": 15607,
+      "git_blob": "b4986d9cb90880621b5fdbcaf3ca5055ba25676f",
+      "path": "acceptance/acceptance_review.md",
+      "sha256": "7daf98e665288d62dcb1ac01a98c1a1c3cb37e5d7cc4c8d8c2c83e4203db9d72"
+    },
+    {
+      "bytes": 20465,
+      "git_blob": "4c99918c0b086f833429d273e15039eef95255bf",
+      "path": "acceptance/canonical_input_audit.json",
+      "sha256": "6905a0551bc22938af2e07db6118435906e8a7410a3524e5ca85587129af44b8"
+    },
+    {
+      "bytes": 1697,
+      "git_blob": "221fd6cc61abf44da9c5fd3f543f87f7eab9ff4e",
+      "path": "acceptance/fresh_source_observations.json",
+      "sha256": "638fb4901cefbea374cfb44cf73fd50847e1617790da82ed746a499e4f2e31dd"
+    },
+    {
+      "bytes": 14871,
+      "git_blob": "3f41c5422c95839030b2c9c5182a5a3652d1e35e",
+      "path": "bands/complete_actual_two_gap_bounds.md",
+      "sha256": "fd06429fa1e534a3d5b979c6bb251841c585cb8c05ece7ad2fab361f28d356bd"
+    },
+    {
+      "bytes": 9197,
+      "git_blob": "177d7ad920aa2c432fd37ffa00ae8c6a448cb862",
+      "path": "bands/complete_actual_two_gap_bounds_receipt.json",
+      "sha256": "a0dfedab436f401a17211a4fd0ad7db436450a70461f49381a29c3678b9bb043"
+    },
+    {
+      "bytes": 9441,
+      "git_blob": "ee87acb2932d1e72a5e80942dcbd982323f8d115",
+      "path": "bands/inputs/complete_current_absolute_normalization.md",
+      "sha256": "8c4fefa999d9fb278b36db74696a27d2d540670129da7ce58627e81e7436bf10"
+    },
+    {
+      "bytes": 7780,
+      "git_blob": "3df23392760934406eace2455ef9a9f364cc95c5",
+      "path": "bands/inputs/complete_current_transport_limit.md",
+      "sha256": "1a64d3f45b5a6dc43dcd849d8a3cbaca5693a6b6fa06dab8f3b9bf47097bf289"
+    },
+    {
+      "bytes": 13443,
+      "git_blob": "dc04d453e8816a3b6be58b3c822d54a7319eec12",
+      "path": "bands/inputs/complete_integrated_electric_row_bound.md",
+      "sha256": "d109f259a52b741dd905dd8298c7d98f9e38607b3f9e88cefd0fa0f7729086e9"
+    },
+    {
+      "bytes": 14169,
+      "git_blob": "f4c5187ce2fd4bf8644c644cdb706b7da55e82e0",
+      "path": "bands/inputs/complete_momentum_signed_ward_relation.md",
+      "sha256": "4fb666a4ed13b5f8e88587b3e799e0866d0f7e8ab03eed3980c91bb68737aa20"
+    },
+    {
+      "bytes": 21857,
+      "git_blob": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "path": "bands/inputs/original_electric_magnetic_derivative_gram.md",
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df"
+    },
+    {
+      "bytes": 23939,
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "path": "bands/inputs/source_transfer_theorem.md",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "bytes": 3110,
+      "git_blob": "1359d72e254dfd275616387526eca6016295d57f",
+      "path": "bands/source_provenance.json",
+      "sha256": "1dfad0b1494b5efe87447870467e51a9fb73646f662e95ca5fb71d94d3db1b79"
+    },
+    {
+      "bytes": 12948,
+      "git_blob": "bb73368ae416516d1c1b7e5b76d64e9cf6354f98",
+      "path": "bands/verify_complete_actual_two_gap_bounds.py",
+      "sha256": "3b4f9ea0d459e7cb076b296affed6678efa90cadf0014eb64cb9f2e545fd2aae"
+    },
+    {
+      "bytes": 15165,
+      "git_blob": "ca97373e724a2bead27d964a000bae8f461e9b54",
+      "path": "commutator/full_density_propagated_commutators.md",
+      "sha256": "33ca1a306178050af0b1b9b06ed89435ad187a521e799b49b745e583e7fbe255"
+    },
+    {
+      "bytes": 14850,
+      "git_blob": "3f5070268e92f95911cc848291f97528812cf643",
+      "path": "commutator/full_density_propagated_commutators_receipt.json",
+      "sha256": "11fbc53658ba4b2de06abcea73d496ea73b99743bede6826a81a7c9ed199a272"
+    },
+    {
+      "bytes": 22260,
+      "git_blob": "6ddfebdf8bf9503cf610cc08bca8af00546bdbca",
+      "path": "commutator/inputs/actual_current_logarithmic_normalization.md",
+      "sha256": "1fec807efe643cbd79644f564f2e6354aa1089f536d3b9082c19aa7e597f38cc"
+    },
+    {
+      "bytes": 19453,
+      "git_blob": "173d8b833dfeac8cef68ab5a4bd2b8d35d6a55e5",
+      "path": "commutator/inputs/complete_electric_magnetic_contact.md",
+      "sha256": "69500d91b8a0491c713cdf1911feb321539d9a9d63e4cd415875073efe17fe63"
+    },
+    {
+      "bytes": 13443,
+      "git_blob": "dc04d453e8816a3b6be58b3c822d54a7319eec12",
+      "path": "commutator/inputs/complete_integrated_electric_row_bound.md",
+      "sha256": "d109f259a52b741dd905dd8298c7d98f9e38607b3f9e88cefd0fa0f7729086e9"
+    },
+    {
+      "bytes": 18900,
+      "git_blob": "09eee1a790650358b7e953f08e343f08bb44705a",
+      "path": "commutator/inputs/complete_temporal_clover_commutator.md",
+      "sha256": "4b61ddcd7a98ea43388e5ecac9d01a8d222108b1f224cfbb23d4297bdfc45fb9"
+    },
+    {
+      "bytes": 17273,
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "path": "commutator/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 15154,
+      "git_blob": "3eff2221a25d34ffaae07e71022a7518de9c9c62",
+      "path": "commutator/inputs/exact_full_density_electric_car.md",
+      "sha256": "d7b1acfc994450be525d6b246e990c3c8d76f14a61a70b9058d8beedefccff9d"
+    },
+    {
+      "bytes": 23939,
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "path": "commutator/inputs/source_transfer_theorem.md",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "bytes": 3540,
+      "git_blob": "80b2bb43c1763326e33ba4df0f0a0180823fb865",
+      "path": "commutator/source_provenance.json",
+      "sha256": "8f60a66a7dabfd5ebe539bf58a0b320e414dd77bd4880b544be757b1791731b3"
+    },
+    {
+      "bytes": 17608,
+      "git_blob": "e70613a1f8fc6f1d3022677b7704770200f2c90f",
+      "path": "commutator/verify_full_density_propagated_commutators.py",
+      "sha256": "4283af87660d3677754d1ed4239aca0770251f060735a086909ba2363de3d91e"
+    },
+    {
+      "bytes": 9434,
+      "git_blob": "913eac2dfebcda29f16cc7b325abb1a1f9c673a3",
+      "path": "input_provenance.json",
+      "sha256": "4b2e9c12d3425dffdf097bfa9b8496e44481fd7375cb421e5f9bec2e96858e8b"
+    },
+    {
+      "bytes": 7429,
+      "git_blob": "b2ffc67de7f07ae58d48ec290252ebe790ec6fac",
+      "path": "reviews/current_margin_commutator_scope.md",
+      "sha256": "1b6821332d1f9c2b8f35eac8d16b9b5eef0461414430cd7284ad7718af541d19"
+    },
+    {
+      "bytes": 7490,
+      "git_blob": "627ac5aa283951b85b48706d13df7e135c2c3361",
+      "path": "reviews/current_margin_signed_review.json",
+      "sha256": "77a93fca2be8afe0f45c3911e89ee573719e1832d8f5433c5b09b95551f899ea"
+    },
+    {
+      "bytes": 7545,
+      "git_blob": "1fd6f09db6b8a7222ec0fc62daa67d3a16f61ab4",
+      "path": "reviews/current_margin_signed_review.md",
+      "sha256": "ec168d777ab8c63b4eb3fd569220abc6bf3faacb68b4d1decc77f62a48b78679"
+    },
+    {
+      "bytes": 6428,
+      "git_blob": "587dcc689cae9d63b21dcc3cf4124c72d953eef3",
+      "path": "reviews/root_commutator_review.json",
+      "sha256": "56c045406be4ce261a09232863190cdf74928800ee5839b3305a1b3633404db4"
+    },
+    {
+      "bytes": 6870,
+      "git_blob": "0a09894f4abff7a9905829a8b1f8ec65a2e1fc9c",
+      "path": "reviews/root_commutator_review.md",
+      "sha256": "afead1a91c97cfc4be084f776dabc365f8bd9a0382d8f2f9b3096fb73d5149fb"
+    },
+    {
+      "bytes": 1367,
+      "git_blob": "a64591eef9770207777e7eb47ac81b178e66ea90",
+      "path": "reviews/root_commutator_review_replay.json",
+      "sha256": "ff82f5e984c208fdc83caf581dfe608fda522ecebf22fb638fe1e76567b47228"
+    },
+    {
+      "bytes": 8304,
+      "git_blob": "158884d7420f5647b179f50735ac58b02d32ac23",
+      "path": "reviews/staple_bands_review.json",
+      "sha256": "15d2a57810bca4c7094d91d4f6ff79e5998610762cd9746598743e9176914ef2"
+    },
+    {
+      "bytes": 7139,
+      "git_blob": "02bfdbd7a2a5869eb34547b90d7433fe51137848",
+      "path": "reviews/staple_bands_review.md",
+      "sha256": "9ae24059b13ce8de2a96b3da98604ea532d4b156e4c958902a0a1279cd6d96eb"
+    },
+    {
+      "bytes": 14657,
+      "git_blob": "7d6698acab26334e60dc6fdf8dfd21a5d139657d",
+      "path": "reviews/verify_current_margin_signed_review.py",
+      "sha256": "90285c07c856966f116e74dd5def888f1c9058b51dbeccc6ca1d4a9b4920e85f"
+    },
+    {
+      "bytes": 8030,
+      "git_blob": "a0be0a8f2ddb7df1a5c6890694677d588be763c1",
+      "path": "reviews/verify_root_commutator_review.py",
+      "sha256": "4be1c7773727593f6ad1f2e4ab49e3fd2d1a836b44c946e36108466923ee63ff"
+    },
+    {
+      "bytes": 6382,
+      "git_blob": "87e112e0d80646e793c41e76eaaaab19d1438da6",
+      "path": "reviews/verify_staple_bands_review.py",
+      "sha256": "62841199a38f80fef082b022b0781e053aad751015a13afd4bc9328415e1fe53"
+    },
+    {
+      "bytes": 10045,
+      "git_blob": "7c8dfcd5da597b63c6b988745e6468291fc9dcc8",
+      "path": "signed/complete_two_transition_signed_search.md",
+      "sha256": "3d7f2dd599fdd36d867eb64c26ca2c80da2bf0756f220753530c5b76e9efd3c1"
+    },
+    {
+      "bytes": 12041,
+      "git_blob": "8332761b54d4d15f704bfa08fb904b2a934a8242",
+      "path": "signed/inputs/complete_integrated_mass_response.md",
+      "sha256": "4169497dcc5505eb419bbf17be8fee37565f5ce734b32d96a77642eaec9c1fcf"
+    },
+    {
+      "bytes": 15477,
+      "git_blob": "544f2c8aa1a995a28ba4f6ff73e38355e765e1bf",
+      "path": "signed/inputs/complete_longitudinal_mass_gram.md",
+      "sha256": "24dd8a01d1b7a85d71b0bc6a12c121afb723056c86ce5aa0eb6b614f565382ac"
+    },
+    {
+      "bytes": 4136,
+      "git_blob": "01497c6e59f061448f5edca0af0b3cebed8d058f",
+      "path": "signed/source_provenance.json",
+      "sha256": "653f9a19a149d024fcf3b1aa5e997ee9cf7881d97e05318dd2982d1d34bc3f0d"
+    },
+    {
+      "bytes": 15693,
+      "git_blob": "47e059132c5dab394d5bbddf2eee8687f9a254f1",
+      "path": "verify_packet.py",
+      "sha256": "4c79335418e0f08a66e7ef4f4ea51800fd926291d01d2422be22bbde744bd8c5"
+    }
+  ],
+  "inherited_signed_expansion_record_new_groups": 0,
+  "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+  "input_tree": "8f6df1afea6e9bf41b6636f923acabc8a212c36f",
+  "integrated_magnetic_derivative_upper_bound_certified": true,
+  "new_completion_credit": 0,
+  "new_diagnostic_method_groups": 0,
+  "physical_signed_endpoint_or_determinant_certified": false,
+  "positive_physical_shifted_square_band_lower_certified": false,
+  "primary_scientific_method_groups": 2,
+  "reviewed_score": "1011/25",
+  "workflow": ".github/workflows/b08-bv-two-gap-20261129.yml",
+  "workflow_git_blob": "3d6f6e42e0bdb049aa71d6043289273f6cdc247b",
+  "workflow_sha256": "b5ff86a3f39362415091cd1e6883916308a6c44004a77e85df8bfa6fbbd13206"
+}

@@ -1,0 +1,77 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/signed_acceptance",
+  "human_operator": "Li Botao",
+  "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+  "input_tree": "8f6df1afea6e9bf41b6636f923acabc8a212c36f",
+  "source_tree_validation": "All nine inherited sources matched by exact Git blob and byte length to the freshly fetched nontruncated PR238 tree. Two sparse local inputs are complete byte-exact copies; seven are inherited repository references.",
+  "primary_scientific_method_groups": 0,
+  "diagnostic_method_groups": 0,
+  "new_completion_credit": 0,
+  "sources": [
+    {
+      "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/original_condition.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "bytes": 15030
+    },
+    {
+      "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "bytes": 17273
+    },
+    {
+      "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_momentum_gram_20261129/signed/complete_momentum_signed_ward_relation.md",
+      "git_blob": "f4c5187ce2fd4bf8644c644cdb706b7da55e82e0",
+      "sha256": "4fb666a4ed13b5f8e88587b3e799e0866d0f7e8ab03eed3980c91bb68737aa20",
+      "bytes": 14169
+    },
+    {
+      "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/complete_longitudinal_mass_contact.md",
+      "git_blob": "37331a034b5166b5658a0ee9d2510b2fb302a364",
+      "sha256": "1283f8a2b93320bd0f4347be5f1db974274012cf0b0715cd29584f26366acf7d",
+      "bytes": 11789
+    },
+    {
+      "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/electric/complete_integrated_electric_row_bound.md",
+      "git_blob": "dc04d453e8816a3b6be58b3c822d54a7319eec12",
+      "sha256": "d109f259a52b741dd905dd8298c7d98f9e38607b3f9e88cefd0fa0f7729086e9",
+      "bytes": 13443
+    },
+    {
+      "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/thermal/complete_electric_magnetic_contact.md",
+      "git_blob": "173d8b833dfeac8cef68ab5a4bd2b8d35d6a55e5",
+      "sha256": "69500d91b8a0491c713cdf1911feb321539d9a9d63e4cd415875073efe17fe63",
+      "bytes": 19453
+    },
+    {
+      "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/longitudinal/complete_longitudinal_mass_gram.md",
+      "git_blob": "544f2c8aa1a995a28ba4f6ff73e38355e765e1bf",
+      "sha256": "24dd8a01d1b7a85d71b0bc6a12c121afb723056c86ce5aa0eb6b614f565382ac",
+      "bytes": 15477,
+      "copy": "inputs/complete_longitudinal_mass_gram.md"
+    },
+    {
+      "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_signed_mass_response_20261129/mass_response/complete_integrated_mass_response.md",
+      "git_blob": "8332761b54d4d15f704bfa08fb904b2a934a8242",
+      "sha256": "4169497dcc5505eb419bbf17be8fee37565f5ce734b32d96a77642eaec9c1fcf",
+      "bytes": 12041,
+      "copy": "inputs/complete_integrated_mass_response.md"
+    },
+    {
+      "input_commit": "d2523fc3f19e31023578dde473d782831036443c",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_numerator_conditioning/mass/full_ward_numerator_calibration.md",
+      "git_blob": "7045cdbdfecc4a2fb134032bbe202d44d89764ef",
+      "sha256": "5a1ae0486b6a85c8a820f0b79307e6d11bfc9a8360bd40194cf8246e6b393aa7",
+      "bytes": 15486
+    }
+  ]
+}
