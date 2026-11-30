@@ -1,0 +1,45 @@
+{
+  "author_independent_analytic_review": true,
+  "bindings": {
+    "conditional/complete_conditional_current_covariance.md": {
+      "bytes": 23980,
+      "git_blob": "a11ea65c691a84185fd2e37ee1d9297ad231f291",
+      "sha256": "e5fc3cce557f84840d2273c1fe816ef60e0011fd0943932eb1f99ee0d99e9b10"
+    },
+    "conditional/complete_conditional_current_covariance_receipt.json": {
+      "bytes": 5676,
+      "git_blob": "c29a900af2c9259e8e66927567257b5d61b1ba43",
+      "sha256": "7fdf4567f2672d911b9a0c6f73d22a6810921c7d47ec043341dc7d1e1202792f"
+    },
+    "conditional/source_provenance.json": {
+      "bytes": 3362,
+      "git_blob": "797027fe51fe8083c8bb56bead648ba913bc46c1",
+      "sha256": "59815e893732ec15682653a6df4ba4545155a734c1a6074c8397fafa1aa08d37"
+    },
+    "conditional/verify_complete_conditional_current_covariance.py": {
+      "bytes": 18761,
+      "git_blob": "8689f5183a82f805a3906df0b6dd8792203b865e",
+      "sha256": "c5de2ce0050a7125e67a6a8e890c9565b3b959465adb7777362b68c60b6cbafd"
+    },
+    "reviews/mass_conditional_review.md": {
+      "bytes": 8907,
+      "git_blob": "f50b653af6c7ec55739bdb264b0594bd58f444d1",
+      "sha256": "bc26be3773feb3cc3aae8676035d19eb9be0513768232e127fed0f96ac9c49fd"
+    }
+  },
+  "input_commit": "68306a29bb3d471f80a9a26ea6eef71748582087",
+  "input_tree": "861cfa68c2399b576c5045c969661a8b6559d950",
+  "new_completion_credit": 0,
+  "new_diagnostic_method_groups": 0,
+  "new_primary_method_groups": 0,
+  "original_small_ratio_sequence": false,
+  "passed": true,
+  "physical_determinant_margin": false,
+  "physical_endpoint_bracket": false,
+  "replay": "PASS: joined conditional full-current covariance/Gram algebra; source hashes; frozen receipt. PASS: every inherited complete source matches the declared immutable input tree.",
+  "reviewed_author": "ChatGPT, GPT-6 Astra Pro, /root/conditional_gap",
+  "reviewed_component": "conditional",
+  "reviewed_score": "1011/25=40.44",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/mass_difference",
+  "scope": "Independent full analytic/source/normalization review and replay of the existing single joined exact method; no physical signed endpoint, determinant margin or admissible sequence."
+}

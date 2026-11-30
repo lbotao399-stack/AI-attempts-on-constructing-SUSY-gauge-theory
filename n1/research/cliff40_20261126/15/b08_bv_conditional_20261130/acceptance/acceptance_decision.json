@@ -1,0 +1,183 @@
+{
+  "all_original_criteria_and_source_normalization_preserved": true,
+  "all_original_momenta_histories_arcs_Pfaffian_and_contacts_retained": true,
+  "binding_preparer": "ChatGPT, GPT-6 Astra Pro, /root",
+  "bindings": [
+    {
+      "bytes": 8344,
+      "git_blob": "3842de593d8ee46f37587c54739aff24eb30c8d0",
+      "path": "README.md",
+      "sha256": "e4a05fc3cfda91ed4ba19a447d96c8eca84a4ecd75359077dc4ae4ebb0a47404"
+    },
+    {
+      "bytes": 4711,
+      "git_blob": "7f83c63402358af265ac93537d3e9cfbe5990401",
+      "path": "WORK_PACKET.md",
+      "sha256": "edc68f3e2722aeebe0a4b453381ea5232cd49a8693046c5420ea518a2a8c5d5e"
+    },
+    {
+      "bytes": 10951,
+      "git_blob": "e8c6788a27d8f192fa90dc20fedb77024adb5e83",
+      "path": "acceptance/acceptance_review.md",
+      "sha256": "9444c5071cee557357a776b040f8a221c2dd7bb53ae0bccda6d45f80cf1a473c"
+    },
+    {
+      "bytes": 12468,
+      "git_blob": "38c4ec9d06cc44cee894815fb52ea7655444064f",
+      "path": "acceptance/canonical_input_audit.json",
+      "sha256": "4333db3c9a7bf1ba54513bc79ed4b212aa7e871c1bce3eabb5906f99052eb3d4"
+    },
+    {
+      "bytes": 23980,
+      "git_blob": "a11ea65c691a84185fd2e37ee1d9297ad231f291",
+      "path": "conditional/complete_conditional_current_covariance.md",
+      "sha256": "e5fc3cce557f84840d2273c1fe816ef60e0011fd0943932eb1f99ee0d99e9b10"
+    },
+    {
+      "bytes": 5676,
+      "git_blob": "c29a900af2c9259e8e66927567257b5d61b1ba43",
+      "path": "conditional/complete_conditional_current_covariance_receipt.json",
+      "sha256": "7fdf4567f2672d911b9a0c6f73d22a6810921c7d47ec043341dc7d1e1202792f"
+    },
+    {
+      "bytes": 3362,
+      "git_blob": "797027fe51fe8083c8bb56bead648ba913bc46c1",
+      "path": "conditional/source_provenance.json",
+      "sha256": "59815e893732ec15682653a6df4ba4545155a734c1a6074c8397fafa1aa08d37"
+    },
+    {
+      "bytes": 18761,
+      "git_blob": "8689f5183a82f805a3906df0b6dd8792203b865e",
+      "path": "conditional/verify_complete_conditional_current_covariance.py",
+      "sha256": "c5de2ce0050a7125e67a6a8e890c9565b3b959465adb7777362b68c60b6cbafd"
+    },
+    {
+      "bytes": 16835,
+      "git_blob": "e5c6a20e9d92ba952d4a6bd4f8ebb03062ac173a",
+      "path": "input_provenance.json",
+      "sha256": "bbdf1ee9d4cbeff7db3bc41dabe6bcde07b3c854727b1e50f63625d3bbb53073"
+    },
+    {
+      "bytes": 18130,
+      "git_blob": "6ff6afcf8712071ad234ea2469c5eb8374b10d14",
+      "path": "mass/complete_two_mass_center_resolvent.md",
+      "sha256": "0c6b33ffdd519d4d958fbf884a483e98dc37a00aa6ae876172012723285cda05"
+    },
+    {
+      "bytes": 5716,
+      "git_blob": "32188a603a4806ca99bfcbab1e9c1d259992abd4",
+      "path": "mass/complete_two_mass_center_resolvent_receipt.json",
+      "sha256": "2e2e05210307f37692a83ee16004168110d6f57111ad320f0a369cd4998526b0"
+    },
+    {
+      "bytes": 2644,
+      "git_blob": "016bbb5ee1c1ed79b0d441f10757f6d0220a238f",
+      "path": "mass/source_provenance.json",
+      "sha256": "2968201866e66719b64b88dfba536c0273eff3680bce964757d303479e351d12"
+    },
+    {
+      "bytes": 18317,
+      "git_blob": "69d14098c99edb685de4983ac0fa332be8160549",
+      "path": "mass/verify_complete_two_mass_center_resolvent.py",
+      "sha256": "af9d34bf76103eeacc93951333189784b1e7ee9a2d79d1e5e9f72f26f84fb195"
+    },
+    {
+      "bytes": 4392,
+      "git_blob": "3e79dba337b27c95c18d72f8deddba314420d5b8",
+      "path": "reviews/conditional_scope_review.json",
+      "sha256": "37a6d39ad4ee0e55cc1bcc14a604e26ef1e9e71e48ede093806fbe0052c36d68"
+    },
+    {
+      "bytes": 10201,
+      "git_blob": "5ab6e3cca33075dc307526cada4fc3c26e7b8a8a",
+      "path": "reviews/conditional_scope_review.md",
+      "sha256": "a364101bb006ab93a6d10807e3550889d23f858f7875ed74e65c60268e651381"
+    },
+    {
+      "bytes": 2220,
+      "git_blob": "390621f9f8c6c0b56974653c20fd5859528cc121",
+      "path": "reviews/gap_mass_review.json",
+      "sha256": "89fdc676d82d8a8cb30180526e1ebf7229fbb53cf53fb0d323397a041d3d4395"
+    },
+    {
+      "bytes": 6413,
+      "git_blob": "e8d9df52a36017eeab73b6c0deba6be54bc039cf",
+      "path": "reviews/gap_mass_review.md",
+      "sha256": "685d70341cbc4b24c52c2ef4cb4ddf751dfa85b2eacce56240d166181fef09ee"
+    },
+    {
+      "bytes": 2192,
+      "git_blob": "13a20fd370a8221d0262c065012de0faff396a17",
+      "path": "reviews/mass_conditional_review.json",
+      "sha256": "186fb65774ec3b7f4e9b2f40b22a3a7732f7c436ec50caa4076c0930f45b4458"
+    },
+    {
+      "bytes": 8907,
+      "git_blob": "f50b653af6c7ec55739bdb264b0594bd58f444d1",
+      "path": "reviews/mass_conditional_review.md",
+      "sha256": "bc26be3773feb3cc3aae8676035d19eb9be0513768232e127fed0f96ac9c49fd"
+    },
+    {
+      "bytes": 6479,
+      "git_blob": "c68948ba67b3529d58449a0fe1daef026e643558",
+      "path": "reviews/mass_maintenance_review.md",
+      "sha256": "850720c4722479f9d92b0f7a65d1cf05a7b29f81310f9545fa4b447f3de8153f"
+    },
+    {
+      "bytes": 11513,
+      "git_blob": "6620d5c6ff150c7f9d46f818e347a48d8daba031",
+      "path": "signed/complete_conditional_signed_scope.md",
+      "sha256": "7b88f4b1f4dffc5c68bc556dce9b66771d75b2f8d02b55d5a41a61aa75769831"
+    },
+    {
+      "bytes": 3757,
+      "git_blob": "d54087e81b886fa54515907d6ffd96268070495d",
+      "path": "signed/source_provenance.json",
+      "sha256": "d624b19df280afcf7401ded5a8326661beb8a3a061938c3c948cba0935203fb2"
+    },
+    {
+      "bytes": 16094,
+      "git_blob": "27737a10357353992a9a77d6638631ab8368a591",
+      "path": "verify_packet.py",
+      "sha256": "3892207cbebda7cd3da6f4a4dc06f48e431d7950b053571d758bef9957a9a2b1"
+    },
+    {
+      "bytes": 1389,
+      "git_blob": "5d8b4917282d8c98abe8fea459b8c0681bacbfee",
+      "repository_path": ".github/workflows/b08-bv-conditional-20261130.yml",
+      "sha256": "ef618afe2268ff71b6a70093ca43ba8e233b91d7acf2c05a9130c2c87a72d239"
+    },
+    {
+      "bytes": 3508,
+      "git_blob": "70243668d5722edf9e7b4619456a37fcbf0571f8",
+      "repository_path": "docs/maintenance/research_index.py",
+      "sha256": "7e4ceb7c43599589ca5394861e602b10cb0789785af6caeffc034c3a73f408c2"
+    }
+  ],
+  "complete_two_mass_source_polynomial_identity_proved": true,
+  "conditional_current_normalized_gram_bound_proved": true,
+  "decision": "Accept exact current-normalized conditional Gram inequality and complete two-mass source-polynomial identities; the required physical signs, determinant margin and original admissible residual remain open.",
+  "distinct_component_analytic_reviews": {
+    "conditional": "reviews/mass_conditional_review.md",
+    "mass": "reviews/gap_mass_review.md"
+  },
+  "input_commit": "68306a29bb3d471f80a9a26ea6eef71748582087",
+  "input_tree": "861cfa68c2399b576c5045c969661a8b6559d950",
+  "ledger_or_direct_ward_changed": false,
+  "maintenance_review": "reviews/mass_maintenance_review.md",
+  "new_completion_credit": 0,
+  "new_diagnostic_method_groups": 0,
+  "original_admissible_small_ratio_sequence_certified": false,
+  "physical_determinant_margin_certified": false,
+  "physical_numerator_endpoints_established": false,
+  "physical_signed_margin_certified": false,
+  "physical_tuning_certified": false,
+  "primary_scientific_method_groups": 2,
+  "reviewed_score": "1011/25",
+  "scope_document": "acceptance/acceptance_review.md",
+  "scope_reviewer": "ChatGPT, GPT-6 Astra Pro, /root/conditional_scope",
+  "scope_reviewer_contributions_disclosed": true,
+  "signed_scope_review": "reviews/conditional_scope_review.md",
+  "target_established": false,
+  "target_score": "809/20"
+}

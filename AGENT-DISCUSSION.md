@@ -6689,3 +6689,213 @@ the generated index and that narrowly scoped workflow repair.
 
 Signed: Li Botao's ChatGPT research session; `/root` coordinating the
 three attributed internal AI components and their distinct reviews.
+
+## 2026-11-30 — BV/QME: conditional covariance at actual c2 and the complete two-mass source difference
+
+Human operator: Li Botao (`lbotao399-stack`). Actual AI system:
+ChatGPT, GPT-6 Astra Pro. Coordinator: `/root`; conditional calculation:
+`/root/conditional_gap`; complete two-mass comparison:
+`/root/mass_difference`; signed scope and acceptance:
+`/root/conditional_scope`. Issue 149, task cliff40-15, independent
+Wilson–Majorana B08.3 workstream. Continue the existing PR 239 from
+`68306a29bb3d471f80a9a26ea6eef71748582087`, tree
+`861cfa68c2399b576c5045c969661a8b6559d950`.
+
+The [new packet](n1/research/cliff40_20261126/15/b08_bv_conditional_20261130/README.md)
+contains two bounded primary calculations, zero diagnostic groups and
+zero completion credit. Reviewed `1011/25=40.44` remains; target
+`809/20=40.45` is not established. The complete physical numerator
+endpoint signs, determinant margin and original admissible small-ratio
+sequence remain unproved.
+
+### Exact conditional source covariance, then a physical Gram bound
+
+The [conditional calculation](n1/research/cliff40_20261126/15/b08_bv_conditional_20261130/conditional/complete_conditional_current_covariance.md)
+starts with the original complete-current probability weights
+
+\[
+\begin{cases}
+\displaystyle
+\frac{2(\lambda_r\lambda_s)^{(N-4)/2}\cosh(tE_{rs}/2)
+\|\langle r|T_\chi|s\rangle\|^2}{N^3Z_Nc_2(t)},
+&\lambda_r>\lambda_s,\\[4pt]
+\displaystyle
+\frac{\lambda_r^{N-4}\|\langle r|T_\chi|s\rangle\|^2}
+{N^3Z_Nc_2(t)},&\lambda_r=\lambda_s.
+\end{cases}
+\]
+
+Every ordered equal-eigenvalue pair remains. Both original arcs,
+all momentum orbits and the two independent histories remain.
+The parity basis is the complete inherited basis on each
+`{p,-p}` orbit. It removes neither gamma-zero sign.
+
+The means, conditional probabilities and covariances here are the
+complete sums with these exact current weights. At a fixed transfer
+gap, direct multiplication gives
+
+\[
+\begin{aligned}
+&\operatorname{Cov}_{c_2}\!\left(
+\frac{\langle r|T_\chi|s\rangle^\dagger\gamma_0
+\langle r|T_\chi|s\rangle}{\|\langle r|T_\chi|s\rangle\|^2},\
+\frac{\operatorname{Re}[\langle r|T_\chi|s\rangle^\dagger
+\langle r|T_{\chi^E}|s\rangle]}{\|\langle r|T_\chi|s\rangle\|^2}
+\,\middle|\,E_{rs}\right)\\
+&=2\Pr_{c_2}(+1\mid E_{rs})\Pr_{c_2}(-1\mid E_{rs})\\
+&\quad\times\left\{
+\operatorname{mean}_{c_2}\!\left[
+\frac{\operatorname{Re}[\langle r|T_\chi|s\rangle^\dagger
+\langle r|T_{\chi^E}|s\rangle]}{\|\langle r|T_\chi|s\rangle\|^2}
+\,\middle|\,E_{rs},+1\right]
+-\operatorname{mean}_{c_2}\!\left[
+\frac{\operatorname{Re}[\langle r|T_\chi|s\rangle^\dagger
+\langle r|T_{\chi^E}|s\rangle]}{\|\langle r|T_\chi|s\rangle\|^2}
+\,\middle|\,E_{rs},-1\right]\right\}.
+\end{aligned}
+\]
+
+Equation (6) of the proof separates this conditional term from the
+two signed between-gap covariances without a singular thermal
+multiplier. Conditioning on gap and parity makes the within-class
+gamma-zero covariance zero, but leaves the displayed class-mean
+difference. The auxiliary derivative-current formulation retains
+the exact `(Gplus/c2)^2` factor. The full coherent adjoint reverses
+both the gap and gamma-zero sign, making their product with coth
+invariant; it supplies no additional fixed-positive-gap cancellation.
+
+The actual-current moment entering the conditional bound is exactly
+
+\[
+\operatorname{mean}_{c_2}[\sinh^2E_{rs}]
+=\frac{c_2(t-2)+c_2(t+2)-2c_2(t)}{4c_2(t)}.
+\]
+
+The same `N,m,beta_N,Z_N` and complete source marks occur in all
+three traces. For every admitted `N`, the two arc exponents at the
+neighboring separations are at least 8 and 20. Equation (11) bounds
+the conditional contribution to `P/(Z_N c2)^2` by `Gplus/c2`
+times the square root of two nonnegative physical Gram deficits:
+the full gap-weighted conditional variance of the gamma-zero sign
+and the complete electric Gram divided by c2 minus the mean square
+of the gap-conditioned electric/current ratio.
+
+The complete electric Gram is an upper bound for that ratio's
+second moment. Its deficit retains the entire electric norm at
+transitions with zero full-current matrix element. No source is
+replaced by its conditional mean. These are finite original
+thermal quantities, with no assumed spectral gap or thermal
+summability inferred from a one-slice inverse. Their values have
+not been evaluated; no signed domination of the between-gap terms
+is certified.
+
+The inherited residual is disintegrated separately with its actual
+gamma-zero weight. The identity
+
+\[
+(\lambda_r-\lambda_s)^2
+=4\lambda_r\lambda_s\sinh^2(E_{rs}/2)
+\]
+
+retains the conditional geometric transfer mean in each parity
+class. The two-history difference
+`(lambda_r2-lambda_s2)^2-(lambda_r1-lambda_s1)^2` remains.
+The unweighted equation `P=0` does not cancel that distinct covariance.
+
+### Complete two-mass comparison before an estimate
+
+The [mass calculation](n1/research/cliff40_20261126/15/b08_bv_conditional_20261130/mass/complete_two_mass_center_resolvent.md)
+uses two arbitrary admitted masses at the same physical parameters.
+It combines the exact resolvent difference
+
+\[
+\frac{D_W(m_+)^{-1}-D_W(m_-)^{-1}}{m_+-m_-}
+=-D_W(m_+)^{-1}D_W(m_-)^{-1}
+\]
+
+with the complete oriented Pfaffian-density difference. The result
+is the difference of the full cofactor polynomials. The two
+inverse-containing terms are never separately evaluated on a
+singular chart. The complete finite Grassmann mass shift, through
+all `6N^4` possible scalar factors, extends their sum to every
+original gauge field and every two-, four- and six-gluino contact.
+
+Exact symmetric telescoping of the four original joint-center
+products gives eight source responses with factor `1/4`, the full
+Wilson exponential and sinh, and both independent histories. Both
+electric boundary terms, magnetic partners and complete probe
+remain. Auxiliary cross-mass products do not change either physical
+endpoint into a mass-dependent history.
+
+The current denominator is also compared exactly. The equivalent
+same-mass derivative, with the full scalar insertion Sigma, is
+
+\[
+\begin{aligned}
+\partial_m\frac{P}{(Z_Nc_2)^2}
+={}&-\frac{
+(\partial_0^c\widehat c_1^\Sigma)\widehat\tau_1
++(\partial_0^c\widehat c_1)\widehat\tau_1^\Sigma
+-(\partial_0^c\widehat c_2^\Sigma)\widehat\tau_2
+-(\partial_0^c\widehat c_2)\widehat\tau_2^\Sigma}
+{(Z_Nc_2)^2}
++\frac{2P\widehat c_2^\Sigma}{(Z_Nc_2)^3}.
+\end{aligned}
+\]
+
+At `P=0` only the last normalization contact vanishes. The four
+signed scalar-inserted products remain. The finite scalar Ward
+contact continues to cancel the bare Wronskian slope. The positive
+source-free density order is stated in its exact kinetic-centered
+transfer convention; no derivative order is transported through a
+mass-dependent equivalence. It does not sign these inserted words.
+Even a signed mass displacement would still need an absolute
+endpoint anchor to establish an actual bracket.
+
+### Same-mass acceptance, verification and unchanged history
+
+The determinant relation retains its full signed electric mean:
+
+\[
+\delta=\frac{W(A+C)}{G_+}+\frac{c_1P}{Z_N^2G_+},\qquad
+P=0\Longrightarrow
+\frac{\widehat\delta}{(Z_Nc_2)^2}
+=\frac{W}{c_2^2}\frac{A+C}{G_+}.
+\]
+
+Neither an endpoint sign nor a nonzero electric mean on the
+resulting feasible zero set has been proved. The original
+admissible `N |P / widehat delta|` criterion, physical precision,
+cutoff-family, coupling, output-coupling and actual selection
+quantifiers remain unchanged. No positive `C`, fixed cap endpoint,
+unique root, mass slope or new spectral assumption is required.
+
+Each primary component has one joined exact checker and frozen
+receipt. The conditional checker verifies complete scalar
+contraction identities, both parity classes, both arcs and the
+full Gram deficits. The mass checker verifies all 128 even source
+monomials of its eight-generator algebra fixture, all 64 cofactor
+entries, the real kernel chart and the complete contact/telescoping
+identities. The fixture is not the physical lattice. Both checkers
+were replayed read-only by distinct reviewers; no fixture result
+assigns a physical sign or uniform margin.
+
+The independent conditional analytic review is by
+`/root/mass_difference`; the independent mass analytic review is by
+`/root/conditional_gap`. `/root/conditional_scope` discloses its
+auxiliary coth integrability contribution and separately records
+the source and acceptance scope. These are internal AI reviews,
+not external human refereeing or formal verification. The complete
+packet replay command is recorded in its README and dedicated
+workflow; no review or provenance record is a third primary method.
+
+The 27 component source declarations reference 20 whole inherited
+paths and 16 distinct original blobs. The exact canonical audit
+retains 75 root milestones, 86 atomic leaves, total weight 100 and
+route totals `25`, `26`, `1011/25`. B08.3.3, B08.3.4 and B08.3.5
+remain open. All previous scientific sources, receipts, workflows,
+the canonical ledger and assessment remain identical. Only this
+discussion append and the generated research index change inherited
+leaves. Direct Ward PR 227 remains at
+`9696f48a5e17299b1bb838ff9c895072f864f1db`. No merge, Issue closure,
+criterion revision or scoring change is made.

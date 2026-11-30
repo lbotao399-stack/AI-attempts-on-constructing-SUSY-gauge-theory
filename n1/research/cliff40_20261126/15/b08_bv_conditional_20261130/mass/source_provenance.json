@@ -1,0 +1,54 @@
+{
+  "input_commit": "68306a29bb3d471f80a9a26ea6eef71748582087",
+  "input_tree": "861cfa68c2399b576c5045c969661a8b6559d950",
+  "sources": [
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_signed_mass_response_20261129/mass_response/complete_integrated_mass_response.md",
+      "git_blob": "8332761b54d4d15f704bfa08fb904b2a934a8242",
+      "sha256": "4169497dcc5505eb419bbf17be8fee37565f5ce734b32d96a77642eaec9c1fcf",
+      "bytes": 12041
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "bytes": 17273
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/haar/complete_joint_center_longitudinal_pairing.md",
+      "git_blob": "61e7c40d663db8f42dfb2066aae955e9d2731c2f",
+      "sha256": "7d8b7bbfeae18c74c8b30ce49bed2b5050be7be06aa7b6ef98d5ed58a9ba1c8b",
+      "bytes": 15243
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/spectral/complete_longitudinal_spectral_covariance.md",
+      "git_blob": "1fed9ac2c35b89221e3c11180cb2f1310bb707f6",
+      "sha256": "433568877fe05204f37ea1768bb8b11f75f97ff5e70c52be11205e1ba9aa960c",
+      "bytes": 20683
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/complete_longitudinal_mass_contact.md",
+      "git_blob": "37331a034b5166b5658a0ee9d2510b2fb302a364",
+      "sha256": "1283f8a2b93320bd0f4347be5f1db974274012cf0b0715cd29584f26366acf7d",
+      "bytes": 11789
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/thermal_response.md",
+      "git_blob": "23fdfe029212e1ea07a638a82aeb67a2a63dc7e4",
+      "sha256": "698530ada155de378f8d253223a01626a196038f6cdda30c37fde86f7c2e4e31",
+      "bytes": 8683
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/trial/inputs/source_transfer_theorem.md",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+      "bytes": 23939
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/original_condition.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "bytes": 15030
+    }
+  ]
+}

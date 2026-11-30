@@ -1,0 +1,111 @@
+{
+  "artifacts": {
+    "complete_conditional_current_covariance.md": {
+      "bytes": 23980,
+      "git_blob": "a11ea65c691a84185fd2e37ee1d9297ad231f291",
+      "sha256": "e5fc3cce557f84840d2273c1fe816ef60e0011fd0943932eb1f99ee0d99e9b10"
+    },
+    "source_provenance.json": {
+      "bytes": 3362,
+      "git_blob": "797027fe51fe8083c8bb56bead648ba913bc46c1",
+      "sha256": "59815e893732ec15682653a6df4ba4545155a734c1a6074c8397fafa1aa08d37"
+    },
+    "verify_complete_conditional_current_covariance.py": {
+      "bytes": 18761,
+      "git_blob": "8689f5183a82f805a3906df0b6dd8792203b865e",
+      "sha256": "c5de2ce0050a7125e67a6a8e890c9565b3b959465adb7777362b68c60b6cbafd"
+    }
+  },
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/conditional_gap",
+  "diagnostic_method_groups": 0,
+  "direct_Ward_lane_modified": false,
+  "human_operator": "Li Botao",
+  "inherited_sources": [
+    {
+      "bytes": 20683,
+      "git_blob": "1fed9ac2c35b89221e3c11180cb2f1310bb707f6",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/spectral/complete_longitudinal_spectral_covariance.md",
+      "sha256": "433568877fe05204f37ea1768bb8b11f75f97ff5e70c52be11205e1ba9aa960c"
+    },
+    {
+      "bytes": 20184,
+      "git_blob": "6d8373c070adf27d77abc49aa21d84881773df31",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/parity/complete_physical_parity_resolution.md",
+      "sha256": "623cc69eb32b168b9f7fa5f00c0429041d9bd277cd74e0f4cf85c68ddb6bdc4b"
+    },
+    {
+      "bytes": 23939,
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/haar/inputs/source_transfer_theorem.md",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "bytes": 15165,
+      "git_blob": "ca97373e724a2bead27d964a000bae8f461e9b54",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/commutator/full_density_propagated_commutators.md",
+      "sha256": "33ca1a306178050af0b1b9b06ed89435ad187a521e799b49b745e583e7fbe255"
+    },
+    {
+      "bytes": 17273,
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 15030,
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "bytes": 17900,
+      "git_blob": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_momentum_gram_20261129/signed/inputs/physical_current_discrete_wronskian.md",
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528"
+    }
+  ],
+  "input_commit": "68306a29bb3d471f80a9a26ea6eef71748582087",
+  "input_tree": "861cfa68c2399b576c5045c969661a8b6559d950",
+  "joined_method": {
+    "complete_conditional_Gram": {
+      "conditional_source_Gram": "exact determinant remainder is the sum of both complete parity Gram deficits",
+      "electric_only_transitions": "retained in the complete electric Gram, including zero-current fibers",
+      "physical_smallness_evaluated": false,
+      "relative_error_bound": "exact conditional reduction followed by complete weighted Cauchy-Schwarz",
+      "scalar_second_moment": "distinguished from its complete electric Gram upper bound"
+    },
+    "conditional_disintegration": {
+      "derivative_conversion": "exact (Gplus/c2)^2 factor and gap-only change of measure",
+      "gap_and_parity_conditioning": "zero local covariance does not remove the class-mean difference",
+      "gap_disintegration": "two between-gap covariances plus the complete two-parity source covariance",
+      "independent_histories": "all ordered pairs of complete contractions retained",
+      "primary_actual_c2_law": "all current weights, including ordered zero-gap weights"
+    },
+    "original_thermal_moments": {
+      "admitted_separations": "symbolic N=3(12+k), integer k>=0; exponents>=20 and>=8",
+      "cosh_moment": "[c2(t-1)+c2(t+1)]/(2c2(t)) exactly, both arcs",
+      "equal_gap_current": "cancels only in the derivative numerator and remains in actual c2",
+      "sinh_squared_moment": "[c2(t-2)+c2(t+2)-2c2(t)]/(4c2(t)) exactly, both arcs",
+      "small_gap_integrability": "weight conversion checked; coth inequality proved analytically"
+    },
+    "same_mass_determinant": {
+      "electric_mean_signed": false,
+      "same_mass_zero_relation": "delta/c2^2=(W/c2^2)(A+C)/Gplus"
+    },
+    "weighted_history_mismatch": {
+      "antisymmetrization": "exact ordered-to-antisymmetric covariance identity",
+      "conditional_geometric_factor": "4 exp(-80N^3) sinh^2(E/2) mean(lambda_r lambda_s | gap, parity)",
+      "physical_eigenvalues_assigned": false,
+      "two_independent_histories": "full actual gamma-zero row times polynomial history difference",
+      "unweighted_numerator_zero_cancellation": false
+    }
+  },
+  "ledger_modified": false,
+  "new_completion_credit": 0,
+  "original_small_ratio_sequence": false,
+  "physical_determinant_margin": false,
+  "physical_endpoint_bracket": false,
+  "primary_scientific_method_groups": 1,
+  "reviewed_score": "1011/25=40.44",
+  "scope": "exact complete-contraction algebra and analytic conditional current Gram estimate; no assigned physical spectrum"
+}

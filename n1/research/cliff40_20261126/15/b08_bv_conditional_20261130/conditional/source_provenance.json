@@ -1,0 +1,68 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/conditional_gap",
+  "human_operator": "Li Botao",
+  "input_commit": "68306a29bb3d471f80a9a26ea6eef71748582087",
+  "input_tree": "861cfa68c2399b576c5045c969661a8b6559d950",
+  "source_tree_validation": "All seven complete inherited files are byte-matched against path, mode, Git blob and size in the fresh complete immutable 68306a29 tree; no inherited source modified.",
+  "primary_scientific_method_groups": 1,
+  "diagnostic_method_groups": 0,
+  "new_completion_credit": 0,
+  "sources": [
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/spectral/complete_longitudinal_spectral_covariance.md",
+      "input_commit": "68306a29bb3d471f80a9a26ea6eef71748582087",
+      "mode": "100644",
+      "git_blob": "1fed9ac2c35b89221e3c11180cb2f1310bb707f6",
+      "sha256": "433568877fe05204f37ea1768bb8b11f75f97ff5e70c52be11205e1ba9aa960c",
+      "bytes": 20683
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/parity/complete_physical_parity_resolution.md",
+      "input_commit": "68306a29bb3d471f80a9a26ea6eef71748582087",
+      "mode": "100644",
+      "git_blob": "6d8373c070adf27d77abc49aa21d84881773df31",
+      "sha256": "623cc69eb32b168b9f7fa5f00c0429041d9bd277cd74e0f4cf85c68ddb6bdc4b",
+      "bytes": 20184
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/haar/inputs/source_transfer_theorem.md",
+      "input_commit": "68306a29bb3d471f80a9a26ea6eef71748582087",
+      "mode": "100644",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+      "bytes": 23939
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/commutator/full_density_propagated_commutators.md",
+      "input_commit": "68306a29bb3d471f80a9a26ea6eef71748582087",
+      "mode": "100644",
+      "git_blob": "ca97373e724a2bead27d964a000bae8f461e9b54",
+      "sha256": "33ca1a306178050af0b1b9b06ed89435ad187a521e799b49b745e583e7fbe255",
+      "bytes": 15165
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/current_and_ward.md",
+      "input_commit": "68306a29bb3d471f80a9a26ea6eef71748582087",
+      "mode": "100644",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "bytes": 17273
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/original_condition.md",
+      "input_commit": "68306a29bb3d471f80a9a26ea6eef71748582087",
+      "mode": "100644",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "bytes": 15030
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_momentum_gram_20261129/signed/inputs/physical_current_discrete_wronskian.md",
+      "input_commit": "68306a29bb3d471f80a9a26ea6eef71748582087",
+      "mode": "100644",
+      "git_blob": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528",
+      "bytes": 17900
+    }
+  ]
+}
