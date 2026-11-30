@@ -1,0 +1,98 @@
+{
+  "actual_physical_determinant_margin_established": false,
+  "actual_physical_endpoint_bracket_established": false,
+  "author_independent_analytic_review": false,
+  "bindings": {
+    "moment/complete_paired_insertion_haar_moments.md": {
+      "bytes": 19850,
+      "git_blob": "545f211e69cecfe7d13510c5acbfd0fc0da6ae36",
+      "sha256": "d3f9b409fa7564405c2ef6bfcf6cdb825675d95ddf5c08f3047a426ca0a2ef31"
+    },
+    "moment/source_provenance.json": {
+      "bytes": 3432,
+      "git_blob": "c37891b82cac31c1ec35b047793ab3633c058f20",
+      "sha256": "37a244cda6be8ae63afccd7d491280e1d7058e46b20ccfa3daeb94350f928b03"
+    },
+    "reviews/translation_scope_review.md": {
+      "bytes": 10612,
+      "git_blob": "bf4957f7b721aaa77fa08bba277c804a7072b5a1",
+      "sha256": "c36520de7ee259b44b111a1bba3e0778fab0dcc5d48afb43f1efe1aeb5527c3e"
+    },
+    "signed/complete_translation_signed_scope.md": {
+      "bytes": 14834,
+      "git_blob": "b96bec403734d950f9357a3e9bcb90af157a0d7a",
+      "sha256": "9ef236a222e5bd530304f6266a1ae5b7acc420916b0444c8526fd7ce1a387ed9"
+    },
+    "signed/source_provenance.json": {
+      "bytes": 5847,
+      "git_blob": "a53a87a63418a8d5b4977fa7fe02c5af073be232",
+      "sha256": "cc2cfd502986b664ed6c0536a97830ec67c1087146712dd4581ca4990647c826"
+    },
+    "translation/complete_translation_character_defect.md": {
+      "bytes": 27217,
+      "git_blob": "78bc8d44d7bba4368351c44ded0d676277a73e46",
+      "sha256": "8c3d60c167271125525f628a86d2e5f2ee34befa1bd3f1fca4f47d42f3ea4a17"
+    },
+    "translation/complete_translation_character_defect_receipt.json": {
+      "bytes": 8341,
+      "git_blob": "b41789832b9be9d5b04e3948a38b79b1039e1853",
+      "sha256": "464f6232b79dffb98f92310160f8855c6c2ba9b9e7ee5312cccb6e61ea5cbc41"
+    },
+    "translation/source_provenance.json": {
+      "bytes": 3066,
+      "git_blob": "39b869f59f0b3927a66254c785f56e45baf7c732",
+      "sha256": "dd8a81b0c5b61ef51a4740d33e6064784b4d07fa7637f9076cb1d6e9b88eb30e"
+    },
+    "translation/verify_complete_translation_character_defect.py": {
+      "bytes": 17028,
+      "git_blob": "958b63babecfa0e2503e327b0c5ccea30bfde6cd",
+      "sha256": "c235bf5a48288e199138934f9fd7d1ac8184bb8a7e89638e26ffa5a3120b141a"
+    }
+  },
+  "coherent_full_series_returns_original_signed_center": true,
+  "commands_run": [
+    "python -I -B repo/n1/research/cliff40_20261126/15/b08_bv_translation_20261130/translation/verify_complete_translation_character_defect.py"
+  ],
+  "complete_paired_insertion_identity_established": true,
+  "complete_signed_products_retained": 4,
+  "complete_sink_probe_pairs_checked_by_replay": 2817,
+  "complete_squared_moduli_retained": 8,
+  "component_source_declarations": 33,
+  "contributions": [
+    "Authored signed scope, acceptance and scope-review prose; no author-independent certification of those notes is claimed.",
+    "Independently derived the integrated total-character condition and supplied the full scalar correction lambda^T C W lambda - 16 Sigma to the translation author.",
+    "Checked complete center, ordered-domain and eight-square coefficients after the component authors supplied those calculations; independently verified all four axial signs and coherent nonconstant multiplier -2.",
+    "Requested qualification of fixed-field point-probe neutrality, covariant selected-batch translation and complete contact-weighted conditional sums before squaring.",
+    "Independently fetched the complete input tree and verified all referenced source blobs, canonical exact rational scores and unchanged original acceptance."
+  ],
+  "contributions_disclosed": true,
+  "distinct_source_blobs": 18,
+  "final_replay_disposition": "matched frozen receipt; no files written",
+  "human_operator": "Li Botao",
+  "independent_history_charge_pairs_checked_by_replay": 2817,
+  "initial_stale_receipt_detected": true,
+  "initial_stale_receipt_resolution": "Post-freeze proof and moment qualifications changed artifact hashes. The author regenerated the receipt; the final default read-only replay matched it. All algebra checks had passed before the original equality mismatch.",
+  "input_commit": "ad7f44f74b498d4f825d7c48bc909ede3d567cd9",
+  "input_tree": "406608ae57689d37212ab279fb86d2860363c2db",
+  "new_completion_credit": 0,
+  "new_diagnostic_method_groups": 0,
+  "new_primary_method_groups": 0,
+  "one_dimensional_character_periods": [
+    36,
+    39
+  ],
+  "one_sided_current_normalized_moment_bound_established": false,
+  "original_admissible_small_ratio_sequence_established": false,
+  "original_complete_sources_tree_verified": 21,
+  "passed": true,
+  "physical_signed_anchor_established": false,
+  "read_only_replay": true,
+  "receipt_sha256": "464f6232b79dffb98f92310160f8855c6c2ba9b9e7ee5312cccb6e61ea5cbc41",
+  "remaining_adjoint_Haar_signed_center_evaluated": false,
+  "replays_passed": true,
+  "review_scope": "Complete-source, singular-chart, actual-normalization and original-acceptance audit, with disclosed analytic contributions. Exact finite replay assigns no physical source values and supplies no one-sided moment dominance.",
+  "reviewed_component": "translation_scope",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/translation_scope",
+  "separately_attributed_analytic_review": true,
+  "source_copies": 0
+}

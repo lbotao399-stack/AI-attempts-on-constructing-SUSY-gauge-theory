@@ -1,0 +1,70 @@
+{
+  "additional_method_from_replay": false,
+  "admissible_small_ratio_sequence_established": false,
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/translation_defect",
+  "bindings": [
+    {
+      "bytes": 19850,
+      "git_blob": "545f211e69cecfe7d13510c5acbfd0fc0da6ae36",
+      "path": "moment/complete_paired_insertion_haar_moments.md",
+      "sha256": "d3f9b409fa7564405c2ef6bfcf6cdb825675d95ddf5c08f3047a426ca0a2ef31"
+    },
+    {
+      "bytes": 3432,
+      "git_blob": "c37891b82cac31c1ec35b047793ab3633c058f20",
+      "path": "moment/source_provenance.json",
+      "sha256": "37a244cda6be8ae63afccd7d491280e1d7058e46b20ccfa3daeb94350f928b03"
+    },
+    {
+      "bytes": 6499,
+      "git_blob": "3ad040cd4dfaecd2843c43f8d6968835093968d9",
+      "path": "reviews/moment_translation_review.md",
+      "sha256": "c64880c64f8062c2464c0226c25728ddd868e015d9c90da3ae169675766b5b59"
+    }
+  ],
+  "contributions_disclosed": true,
+  "determinant_margin_established": false,
+  "human_operator": "Li Botao",
+  "input_commit": "ad7f44f74b498d4f825d7c48bc909ede3d567cd9",
+  "input_tree": "406608ae57689d37212ab279fb86d2860363c2db",
+  "new_completion_credit": 0,
+  "new_diagnostic_method_groups": 0,
+  "new_primary_method_groups": 0,
+  "one_sided_physical_bound_established": false,
+  "passed": true,
+  "physical_anchor_established": false,
+  "read_only_joined_primary_replay_passed": true,
+  "review_artifact": {
+    "bytes": 6499,
+    "git_blob": "3ad040cd4dfaecd2843c43f8d6968835093968d9",
+    "repository_path": "n1/research/cliff40_20261126/15/b08_bv_translation_20261130/reviews/moment_translation_review.md",
+    "sha256": "c64880c64f8062c2464c0226c25728ddd868e015d9c90da3ae169675766b5b59"
+  },
+  "reviewed_artifacts": [
+    {
+      "bytes": 19850,
+      "git_blob": "545f211e69cecfe7d13510c5acbfd0fc0da6ae36",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_translation_20261130/moment/complete_paired_insertion_haar_moments.md",
+      "sha256": "d3f9b409fa7564405c2ef6bfcf6cdb825675d95ddf5c08f3047a426ca0a2ef31"
+    },
+    {
+      "bytes": 3432,
+      "git_blob": "c37891b82cac31c1ec35b047793ab3633c058f20",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_translation_20261130/moment/source_provenance.json",
+      "sha256": "37a244cda6be8ae63afccd7d491280e1d7058e46b20ccfa3daeb94350f928b03"
+    }
+  ],
+  "reviewed_author": "ChatGPT, GPT-6 Astra Pro, /root/one_sided_haar",
+  "reviewed_component": "moment",
+  "reviewer": "/root/translation_defect",
+  "same_mass_endpoint_signs_established": false,
+  "separately_attributed_analytic_review": true,
+  "shared_contributions": [
+    "Reviewer authored the joined exact primary verifier.",
+    "Reviewer discussed the paired-degree exchange and center coefficient with the moment author.",
+    "Moment author supplied independent full-series source signs and the eight-square expression used by the joined verifier."
+  ],
+  "strict_noncontributor_review_claimed": false,
+  "validation_command": "python n1/research/cliff40_20261126/15/b08_bv_translation_20261130/translation/verify_complete_translation_character_defect.py",
+  "whole_inherited_sources_matched_to_fresh_tree": 8
+}

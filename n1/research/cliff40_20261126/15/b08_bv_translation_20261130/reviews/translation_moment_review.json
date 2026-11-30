@@ -1,0 +1,102 @@
+{
+  "schema": "b08_translation_separately_attributed_review_v1",
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/one_sided_haar",
+  "reviewed_author": "/root/translation_defect",
+  "reviewed_component": "translation",
+  "input_commit": "ad7f44f74b498d4f825d7c48bc909ede3d567cd9",
+  "input_tree": "406608ae57689d37212ab279fb86d2860363c2db",
+  "passed": true,
+  "separately_attributed_analytic_review": true,
+  "strict_noncontributor_review": false,
+  "contributions_disclosed": true,
+  "contribution_details": [
+    "Reviewer authored the separate complete paired-insertion Haar moment audit.",
+    "Reviewer supplied and independently checked the complete eight-square complex polarization and ordered-domain coefficient.",
+    "Reviewer supplied the four complete finite-series axial source signs and their nonconstant paired-product multiplier minus two.",
+    "Reviewer independently checked the complete insertion-degree exchange and discussed fixed-gauge translation and conditional-contact support qualifications.",
+    "Reviewer did not write or edit the translation proof or verifier; this is a separately attributed analytic review by a disclosed contributor."
+  ],
+  "new_primary_method_groups": 0,
+  "new_diagnostic_method_groups": 0,
+  "new_completion_credit": 0,
+  "read_only_replay": {
+    "command": "python3 -I -B n1/research/cliff40_20261126/15/b08_bv_translation_20261130/translation/verify_complete_translation_character_defect.py",
+    "exit_code": 0,
+    "receipt_matches": true,
+    "receipt_sha256": "464f6232b79dffb98f92310160f8855c6c2ba9b9e7ee5312cccb6e61ea5cbc41",
+    "write_receipt": false,
+    "bound_translation_and_moment_files_unchanged": 6,
+    "complete_character_periods": [
+      36,
+      39
+    ],
+    "complete_one_dimensional_characters": 75,
+    "complete_sink_probe_pairs": 2817,
+    "independent_history_charge_pairs": 2817
+  },
+  "whole_pinned_sources_verified_against_complete_input_tree": 7,
+  "scientific_scope": {
+    "complete_translation_character_identity": true,
+    "both_original_and_staggered_bilocals_retained": true,
+    "full_scalar_and_wilson_insertion_transport": true,
+    "complete_paired_degree_exchange": true,
+    "complete_center_sinh_and_all_four_signed_products_retained": true,
+    "complete_full_series_returns_original_unknown_center": true,
+    "actual_c2_normalization_preserved": true,
+    "both_independent_histories_and_arcs_preserved": true,
+    "gamma_zero_weighted_history_gap_square_mismatch_preserved": true,
+    "full_original_pfaffian_preserved": true,
+    "all_original_source_contacts_preserved": true,
+    "conditional_sign_integration_precedes_squared_estimates": true,
+    "fixed_batch_translation_covariance_qualified": true,
+    "contact_support_rechecked_before_conditional_squaring": true,
+    "reviewed_component_primary_method_groups": 1,
+    "reviewed_component_diagnostic_method_groups": 0,
+    "physical_integral_numerically_evaluated": false,
+    "one_sided_normalized_physical_moment_bound": false,
+    "physical_sign_established": false,
+    "physical_anchor_established": false,
+    "same_mass_endpoint_bracket": false,
+    "determinant_margin": false,
+    "admissible_small_ratio_sequence": false,
+    "uniform_physical_signal_bound": false,
+    "direct_Ward_changed": false,
+    "ledger_changed": false,
+    "reviewed_score": "1011/25",
+    "target": "809/20",
+    "target_established": false
+  },
+  "bindings": [
+    {
+      "path": "translation/complete_translation_character_defect.md",
+      "bytes": 27217,
+      "sha256": "8c3d60c167271125525f628a86d2e5f2ee34befa1bd3f1fca4f47d42f3ea4a17",
+      "git_blob": "78bc8d44d7bba4368351c44ded0d676277a73e46"
+    },
+    {
+      "path": "translation/complete_translation_character_defect_receipt.json",
+      "bytes": 8341,
+      "sha256": "464f6232b79dffb98f92310160f8855c6c2ba9b9e7ee5312cccb6e61ea5cbc41",
+      "git_blob": "b41789832b9be9d5b04e3948a38b79b1039e1853"
+    },
+    {
+      "path": "translation/source_provenance.json",
+      "bytes": 3066,
+      "sha256": "dd8a81b0c5b61ef51a4740d33e6064784b4d07fa7637f9076cb1d6e9b88eb30e",
+      "git_blob": "39b869f59f0b3927a66254c785f56e45baf7c732"
+    },
+    {
+      "path": "translation/verify_complete_translation_character_defect.py",
+      "bytes": 17028,
+      "sha256": "c235bf5a48288e199138934f9fd7d1ac8184bb8a7e89638e26ffa5a3120b141a",
+      "git_blob": "958b63babecfa0e2503e327b0c5ccea30bfde6cd"
+    },
+    {
+      "path": "reviews/translation_moment_review.md",
+      "bytes": 10129,
+      "sha256": "4fa93950b9299ad2b001c9b5dbaa4d68827b40f78588757a355ae1b28a9a7d90",
+      "git_blob": "ecd548aa183d3a861637a563b558de07abd7df05"
+    }
+  ]
+}

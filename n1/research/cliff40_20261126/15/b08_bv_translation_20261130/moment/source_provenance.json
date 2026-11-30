@@ -1,0 +1,69 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/one_sided_haar",
+  "human_operator": "Li Botao",
+  "input_commit": "ad7f44f74b498d4f825d7c48bc909ede3d567cd9",
+  "input_tree": "406608ae57689d37212ab279fb86d2860363c2db",
+  "issue": 149,
+  "task": "cliff40-15",
+  "route": "Wilson–Majorana",
+  "milestone": "B08.3",
+  "scope": "Exact retained paired-insertion conditional-Haar moment identity and the unevaluated signed comparison; no signed physical value is inferred from its positive scalar weight or squared norms. Complete imported sources are pinned in place.",
+  "primary_method_groups": 0,
+  "diagnostic_method_groups": 0,
+  "new_completion_credit": 0,
+  "physical_anchor_established": false,
+  "one_sided_physical_bound_established": false,
+  "physical_integral_numerically_evaluated": false,
+  "input_source_files_modified": false,
+  "sources_verified_against_complete_input_tree": true,
+  "sources": [
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_current_margin_20261129/source/inputs/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "bytes": 17273
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/original_condition.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "bytes": 15030
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_anchor_20261130/reflection/complete_mass_reflection_anchor_audit.md",
+      "git_blob": "3c9dd082dfc7cacfeab78429f5c196f212091cc0",
+      "sha256": "b47b76c645bbd74d07852ff1f3672c7c1cdd064ffd301e9654f692841cb9fbc7",
+      "bytes": 14940
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/haar/complete_joint_center_longitudinal_pairing.md",
+      "git_blob": "61e7c40d663db8f42dfb2066aae955e9d2731c2f",
+      "sha256": "7d8b7bbfeae18c74c8b30ce49bed2b5050be7be06aa7b6ef98d5ed58a9ba1c8b",
+      "bytes": 15243
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_anchor_20261130/haar/complete_conditional_haar_anchor_enclosure.md",
+      "git_blob": "66a5f4567237dfcb67094aba8d9cf3a306cc0070",
+      "sha256": "cc55241c4f6d9f0c3b892b00119f0536c02290445e871a7d31aad45ee643282e",
+      "bytes": 15856
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/temporal/complete_current_absolute_normalization.md",
+      "git_blob": "ee87acb2932d1e72a5e80942dcbd982323f8d115",
+      "sha256": "8c4fefa999d9fb278b36db74696a27d2d540670129da7ce58627e81e7436bf10",
+      "bytes": 9441
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_origin_20261129/endpoints/complete_mass_reflection_defect.md",
+      "git_blob": "813ec309c2d89eea04c2404d72d43e1b143d3b5f",
+      "sha256": "fb90c9de845429c4fef42c18e99ca67d850e2b0381d0782f9ab39e6d58271eaa",
+      "bytes": 10789
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/haar/inputs/complete_vacuum_mean_integration.md",
+      "git_blob": "b41aad045564db0262d59aaf775597fb83dbd74f",
+      "sha256": "2741e34ea9e68296e76e9017ae3b362714c397e3767a45cea24a4c25a156fef6",
+      "bytes": 12821
+    }
+  ]
+}

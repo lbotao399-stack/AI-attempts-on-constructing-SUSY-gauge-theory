@@ -1,0 +1,117 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/translation_scope",
+  "human_operator": "Li Botao",
+  "input_commit": "ad7f44f74b498d4f825d7c48bc909ede3d567cd9",
+  "input_tree": "406608ae57689d37212ab279fb86d2860363c2db",
+  "scope": "Whole complete-source translation, paired insertion, conditional Haar, original normalization and acceptance inputs. Zero new groups in the signed scope record.",
+  "sources": [
+    {
+      "bytes": 15030,
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/haar/inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "bytes": 17273,
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/haar/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 9441,
+      "git_blob": "ee87acb2932d1e72a5e80942dcbd982323f8d115",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/temporal/complete_current_absolute_normalization.md",
+      "sha256": "8c4fefa999d9fb278b36db74696a27d2d540670129da7ce58627e81e7436bf10"
+    },
+    {
+      "bytes": 9573,
+      "git_blob": "e6e308045a7a0ad4f82efce500255d59cb7bfa78",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/endpoints/full_source_mass_reflection.md",
+      "sha256": "54868899a45a87ff055da4b9f9055cfcfafaa6fb92097ee2b0e0f37dc3e472ea"
+    },
+    {
+      "bytes": 10789,
+      "git_blob": "813ec309c2d89eea04c2404d72d43e1b143d3b5f",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_origin_20261129/endpoints/complete_mass_reflection_defect.md",
+      "sha256": "fb90c9de845429c4fef42c18e99ca67d850e2b0381d0782f9ab39e6d58271eaa"
+    },
+    {
+      "bytes": 14940,
+      "git_blob": "3c9dd082dfc7cacfeab78429f5c196f212091cc0",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_anchor_20261130/reflection/complete_mass_reflection_anchor_audit.md",
+      "sha256": "b47b76c645bbd74d07852ff1f3672c7c1cdd064ffd301e9654f692841cb9fbc7"
+    },
+    {
+      "bytes": 15856,
+      "git_blob": "66a5f4567237dfcb67094aba8d9cf3a306cc0070",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_anchor_20261130/haar/complete_conditional_haar_anchor_enclosure.md",
+      "sha256": "cc55241c4f6d9f0c3b892b00119f0536c02290445e871a7d31aad45ee643282e"
+    },
+    {
+      "bytes": 16416,
+      "git_blob": "dcfb3246f78649dffb1f0c54d238f2b2191b94f3",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_anchor_20261130/signed/complete_anchored_mass_scope.md",
+      "sha256": "d93580a7a033d3e576e6091fec5dbdcac4743d12efdb6d7b170479de8a86c329"
+    },
+    {
+      "bytes": 15243,
+      "git_blob": "61e7c40d663db8f42dfb2066aae955e9d2731c2f",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/haar/complete_joint_center_longitudinal_pairing.md",
+      "sha256": "7d8b7bbfeae18c74c8b30ce49bed2b5050be7be06aa7b6ef98d5ed58a9ba1c8b"
+    },
+    {
+      "bytes": 12821,
+      "git_blob": "b41aad045564db0262d59aaf775597fb83dbd74f",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/haar/inputs/complete_vacuum_mean_integration.md",
+      "sha256": "2741e34ea9e68296e76e9017ae3b362714c397e3767a45cea24a4c25a156fef6"
+    },
+    {
+      "bytes": 18130,
+      "git_blob": "6ff6afcf8712071ad234ea2469c5eb8374b10d14",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_conditional_20261130/mass/complete_two_mass_center_resolvent.md",
+      "sha256": "0c6b33ffdd519d4d958fbf884a483e98dc37a00aa6ae876172012723285cda05"
+    },
+    {
+      "bytes": 23980,
+      "git_blob": "a11ea65c691a84185fd2e37ee1d9297ad231f291",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_conditional_20261130/conditional/complete_conditional_current_covariance.md",
+      "sha256": "e5fc3cce557f84840d2273c1fe816ef60e0011fd0943932eb1f99ee0d99e9b10"
+    },
+    {
+      "bytes": 11513,
+      "git_blob": "6620d5c6ff150c7f9d46f818e347a48d8daba031",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_conditional_20261130/signed/complete_conditional_signed_scope.md",
+      "sha256": "7b88f4b1f4dffc5c68bc556dce9b66771d75b2f8d02b55d5a41a61aa75769831"
+    },
+    {
+      "bytes": 20683,
+      "git_blob": "1fed9ac2c35b89221e3c11180cb2f1310bb707f6",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/spectral/complete_longitudinal_spectral_covariance.md",
+      "sha256": "433568877fe05204f37ea1768bb8b11f75f97ff5e70c52be11205e1ba9aa960c"
+    },
+    {
+      "bytes": 20937,
+      "git_blob": "a69b243eac19ed5cb2548cf3e544fff3d965c843",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_momentum_gram_20261129/momentum/complete_equal_momentum_thermal_gram.md",
+      "sha256": "f8550bc68d6c3fc7a3cb6c126202cf29576d6a678f057f6ad791d1f5f4843099"
+    },
+    {
+      "bytes": 15408,
+      "git_blob": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+      "repository_path": "n1/milestones/B08_refinement_1_5.md",
+      "sha256": "38143a323e75d2f868cf3577ba5c2b6122204baf823ff10b6aee791e19d967b0"
+    },
+    {
+      "bytes": 1780354,
+      "git_blob": "907edb7ca9bf348b5ca547bb87503470527a657d",
+      "repository_path": "n1/milestones/ledger.json",
+      "sha256": "fd8d4af58a233870fd3957636a801ab80639591d13c56aea4213d31c8b14297e"
+    },
+    {
+      "bytes": 19935,
+      "git_blob": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "repository_path": "coordination/assessment.json",
+      "sha256": "f0f123fa53f33598a67d0107a0eca899552d0a9cd756d60f76f276d54f7ed56c"
+    }
+  ]
+}
