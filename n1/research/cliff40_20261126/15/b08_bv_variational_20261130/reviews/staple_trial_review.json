@@ -1,0 +1,218 @@
+{
+  "actual_c2_divisor_retained": true,
+  "additional_diagnostic_groups": 0,
+  "additional_primary_groups": 0,
+  "all_common_momentum_sectors_and_both_thermal_arcs_retained": true,
+  "author_readonly_replay": {
+    "command": "python3 -I -B trial/verify_complete_polynomial_trial.py",
+    "returncode": 0,
+    "stderr_bytes": 0,
+    "stdout_byte_equal_to_frozen_receipt": true,
+    "stdout_sha256": "56073bff814ed0bc707acaacdc341d95d1cb119b238a5bf4054084fe1f560321"
+  },
+  "bindings": [
+    {
+      "bytes": 18364,
+      "git_blob": "442af59075eb86f216f9e702666ae5852bbe3ee2",
+      "path": "trial/complete_polynomial_trial.md",
+      "sha256": "9da62780a0a0b9e50e7170f6afa089a5a6196b0420dc0e8fef828f9d98ff9fde"
+    },
+    {
+      "bytes": 19284,
+      "git_blob": "a354a1d661e8271d4e6f31e651dcffce7d47b3f6",
+      "path": "trial/verify_complete_polynomial_trial.py",
+      "sha256": "89cf20cfdd72354d0ae60246545f80804d2ef10d7c51c96b6a4107b2bbd76c5d"
+    },
+    {
+      "bytes": 3488,
+      "git_blob": "31d58f6c61949c43da3cb81048340cf92c335a6d",
+      "path": "trial/source_provenance.json",
+      "sha256": "677d17619c629ee1c6b8d86a215e78f8e474bf8533371ba8738f4d48447ed62b"
+    },
+    {
+      "bytes": 15032,
+      "git_blob": "9b7568e12a252c42e4d5a2fcf207e6c2a0499d6c",
+      "path": "trial/complete_polynomial_trial_receipt.json",
+      "sha256": "56073bff814ed0bc707acaacdc341d95d1cb119b238a5bf4054084fe1f560321"
+    },
+    {
+      "bytes": 13443,
+      "git_blob": "dc04d453e8816a3b6be58b3c822d54a7319eec12",
+      "path": "trial/inputs/complete_integrated_electric_row_bound.md",
+      "sha256": "d109f259a52b741dd905dd8298c7d98f9e38607b3f9e88cefd0fa0f7729086e9"
+    },
+    {
+      "bytes": 14871,
+      "git_blob": "3f41c5422c95839030b2c9c5182a5a3652d1e35e",
+      "path": "trial/inputs/complete_actual_two_gap_bounds.md",
+      "sha256": "fd06429fa1e534a3d5b979c6bb251841c585cb8c05ece7ad2fab361f28d356bd"
+    },
+    {
+      "bytes": 15165,
+      "git_blob": "ca97373e724a2bead27d964a000bae8f461e9b54",
+      "path": "trial/inputs/full_density_propagated_commutators.md",
+      "sha256": "33ca1a306178050af0b1b9b06ed89435ad187a521e799b49b745e583e7fbe255"
+    },
+    {
+      "bytes": 21857,
+      "git_blob": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "path": "trial/inputs/original_electric_magnetic_derivative_gram.md",
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df"
+    },
+    {
+      "bytes": 23939,
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "path": "trial/inputs/source_transfer_theorem.md",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "bytes": 17273,
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "path": "trial/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 9441,
+      "git_blob": "ee87acb2932d1e72a5e80942dcbd982323f8d115",
+      "path": "trial/inputs/complete_current_absolute_normalization.md",
+      "sha256": "8c4fefa999d9fb278b36db74696a27d2d540670129da7ce58627e81e7436bf10"
+    },
+    {
+      "bytes": 7830,
+      "git_blob": "ceef63ebcf6ed75d12ce260758d65f7ab67da20a",
+      "path": "reviews/staple_trial_review.md",
+      "sha256": "c136e47aeaf7dff99c138e855345dd455cc12664c214bced0b87fe2480d69e5a"
+    },
+    {
+      "bytes": 11911,
+      "git_blob": "578b89302132e9d3a596e629ae5ba0f51a4fd4a1",
+      "path": "reviews/verify_staple_trial_review.py",
+      "sha256": "59b9db9c882de5825bf5b27f9f0de952e2e7ae32db3443157308ed90f46ed30f"
+    }
+  ],
+  "complete_input_tree_leaf_count": 4467,
+  "default_stdout_protocol": "compact JSON; entire independent_exact_results and all bindings checked internally against this frozen review receipt",
+  "full_original_source_density_and_contacts_retained": true,
+  "human_operator": "Li Botao",
+  "independent_exact_results": {
+    "additional_diagnostic_groups": 0,
+    "additional_primary_groups": 0,
+    "all_time_bounds_and_signed_excess": {
+      "actual_c2_and_complete_source_norm_kept": true,
+      "all_real_trial_coefficients_checked_symbolically": true,
+      "coarse_constant_checks": [
+        {
+          "bound_times_one_plus_m": "24532883633972493/2305843009213693952",
+          "complete_coarse_constant": 648,
+          "moment": 1,
+          "t": 14
+        },
+        {
+          "bound_times_one_plus_m": "946484708100790625/1639433669804022398976",
+          "complete_coarse_constant": 75000,
+          "moment": 2,
+          "t": 14
+        },
+        {
+          "bound_times_one_plus_m": "7200580422961594368/827240261886336764177",
+          "complete_coarse_constant": 648,
+          "moment": 1,
+          "t": 15
+        },
+        {
+          "bound_times_one_plus_m": "833400511916851200000/1978419655660313589123979",
+          "complete_coarse_constant": 75000,
+          "moment": 2,
+          "t": 15
+        }
+      ],
+      "complete_electric_cross_cancelled": true,
+      "explicit_original_direction": "exp(-80*N**3)*[T,[T,T_chiE]]",
+      "extra_transfer_powers_do_not_change_original_partition": true,
+      "positive_variational_excess_inferred": false
+    },
+    "independent_Sturm_moment_maxima": [
+      {
+        "exact_Sturm_root_count_in_open_unit_interval": 1,
+        "interacting_moment_evaluated": false,
+        "moment": 1,
+        "scalar_maximum_interval": [
+          1169935035612154209710183967,
+          1169935035612154209710183968,
+          1000000000000000000000000000000
+        ],
+        "stationary_polynomial_degree": 48,
+        "stationary_x_interval": [
+          "174657164791137629/223308018962605722",
+          "176410681806450042/225549979155735487"
+        ],
+        "t": 12,
+        "two_orientation_physical_multiplier": "12/(1+m)"
+      },
+      {
+        "exact_Sturm_root_count_in_open_unit_interval": 1,
+        "interacting_moment_evaluated": false,
+        "moment": 2,
+        "scalar_maximum_interval": [
+          80733985049989808991702775,
+          80733985049989808991702776,
+          1000000000000000000000000000000
+        ],
+        "stationary_polynomial_degree": 48,
+        "stationary_x_interval": [
+          "172903904125231219/249673019276556097",
+          "167669718512012217/242114861858897192"
+        ],
+        "t": 12,
+        "two_orientation_physical_multiplier": "12/(1+m)"
+      }
+    ],
+    "noncommuting_complete_trace_audit": [
+      {
+        "N": 42,
+        "all_degree_two_cross_pairs_checked": 10,
+        "both_thermal_arc_terms_per_pair": 28,
+        "both_trial_signs_checked": true,
+        "complete_adjoint_closed_outputs": 4,
+        "full_matrix_dimension": 4,
+        "full_noncommuting_trace_values_sha256": "f4da9c23364af1e848bfebf8d1eca2beca761e34255ff8e6b10f6717a8835e60",
+        "physical_transfer_or_source_values_assigned": false,
+        "t": 14
+      },
+      {
+        "N": 45,
+        "all_degree_two_cross_pairs_checked": 10,
+        "both_thermal_arc_terms_per_pair": 30,
+        "both_trial_signs_checked": true,
+        "complete_adjoint_closed_outputs": 4,
+        "full_matrix_dimension": 4,
+        "full_noncommuting_trace_values_sha256": "0733c2bd5f74f8953b14dde9716e3732b6487fbee6e2733162d4f89b9f06ea90",
+        "physical_transfer_or_source_values_assigned": false,
+        "t": 15
+      }
+    ]
+  },
+  "independent_physical_histories_retained": true,
+  "input_commit": "dd7e11c123c06a6d04a54d472648f33054741565",
+  "input_tree": "5c256ff2f6a82e277b54bfe3851b45d70871029d",
+  "new_completion_credit": 0,
+  "original_admissible_small_ratio_sequence_certified": false,
+  "original_input_copies_verified": 7,
+  "original_inputs_matched_to_complete_input_tree": 7,
+  "physical_determinant_margin_certified": false,
+  "physical_integrals_evaluated": 0,
+  "physical_numerator_endpoints_established": false,
+  "physical_source_or_transfer_values_assigned": false,
+  "physical_variational_margin_certified": false,
+  "primary_scientific_method_groups_reviewed": 1,
+  "review_date": "30 November 2026, America/New_York",
+  "review_document_sha256": "c136e47aeaf7dff99c138e855345dd455cc12664c214bced0b87fe2480d69e5a",
+  "review_kind": "Distinct internal AI analytic review with independently implemented full noncommuting matrix traces and exact Sturm arithmetic; not external human or proof-assistant verification.",
+  "review_verifier_sha256": "59b9db9c882de5825bf5b27f9f0de952e2e7ae32db3443157308ed90f46ed30f",
+  "reviewed_author": "ChatGPT, GPT-6 Astra Pro, /root/current_margin_audit",
+  "reviewed_score": "1011/25",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/staple_tensor_extension",
+  "separate_positive_C_assumed": false,
+  "status": "passed",
+  "ward_and_ledger_unchanged": true
+}

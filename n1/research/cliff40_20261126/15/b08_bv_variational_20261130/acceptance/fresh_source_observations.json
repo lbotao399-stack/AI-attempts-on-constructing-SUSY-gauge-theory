@@ -1,0 +1,66 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/signed_acceptance",
+  "human_operator": "Li Botao",
+  "review_date": "30 November 2026",
+  "input_commit": "dd7e11c123c06a6d04a54d472648f33054741565",
+  "input_tree": "5c256ff2f6a82e277b54bfe3851b45d70871029d",
+  "issue": {
+    "number": 149,
+    "state": "open",
+    "assignees": [
+      "lbotao399-stack"
+    ]
+  },
+  "input_pr": {
+    "number": 239,
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/239",
+    "state": "open",
+    "merged": false,
+    "head": "dd7e11c123c06a6d04a54d472648f33054741565",
+    "head_branch": "work/149-bv-two-gap-20261129",
+    "base": "d2523fc3f19e31023578dde473d782831036443c",
+    "base_branch": "work/149-bv-electric-row-20261129"
+  },
+  "direct_ward_pr": {
+    "number": 227,
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/227",
+    "state": "open",
+    "merged": false,
+    "head": "9696f48a5e17299b1bb838ff9c895072f864f1db",
+    "head_branch": "work/149-adjoint-force-20261129",
+    "base": "9125bd8d4251e5a165d96a016ab3781f23ea25cd",
+    "base_branch": "work/149-retained-center-20261129"
+  },
+  "fresh_main": {
+    "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+    "policy_and_coordination_exact_bytes": {
+      "main_AGENTS.md": {
+        "bytes": 4800,
+        "sha256": "d2dfa4dfbbb3381c0780b749884c458cca93f1e9cee34e87f80e9e3b2cecf8a1",
+        "git_blob": "f09252b7a1c1360df61453a508846a3ccd033fe7"
+      },
+      "main_COORDINATION.md": {
+        "bytes": 31875,
+        "sha256": "47fdc8f76caa495d7542ede060a775b0cea336ab2442bdd7ee13d13f8a1bacd0",
+        "git_blob": "8fa61d8782ccc00b201f72f8fb8697e94383d8c1"
+      }
+    },
+    "research_index_read": true,
+    "one_branch_one_pr_policy_observed": true,
+    "required_generated_index_update_non_scientific": true
+  },
+  "input_branch_reference": "dd7e11c123c06a6d04a54d472648f33054741565",
+  "unchanged_pr_base_branch_reference": "d2523fc3f19e31023578dde473d782831036443c",
+  "direct_ward_branch_reference": "9696f48a5e17299b1bb838ff9c895072f864f1db",
+  "full_input_tree_observation": {
+    "status": "passed",
+    "input_tree": "5c256ff2f6a82e277b54bfe3851b45d70871029d",
+    "input_commit": "dd7e11c123c06a6d04a54d472648f33054741565",
+    "fresh_recursive_entries": 5185,
+    "inherited_leaves": 4467,
+    "directory_objects_including_root": 719,
+    "canonical_entry_tuple_sha1": "4b28cce7feca472460c7e298e6a0262d81edf67f",
+    "every_fresh_remote_entry_matches_local_reconstructed_base": true
+  },
+  "source_evidence_scope": "Fresh read-only API metadata and exact original Git bytes. No hosted result or future publication head is inferred."
+}

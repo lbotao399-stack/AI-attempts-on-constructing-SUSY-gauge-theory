@@ -1,0 +1,318 @@
+{
+  "actual_current_normalized_trial_norm_bound_certified": true,
+  "all_original_sources_and_normalization_preserved": true,
+  "complete_actual_current_thermal_margin_certified": false,
+  "complete_integrated_first_and_second_magnetic_moment_bounds_certified": true,
+  "complete_polynomial_trial_and_all_norm_cross_terms_certified": true,
+  "complete_scalar_potential_integrability_obstruction_certified": true,
+  "exact_signed_Wilson_sinh_pairing_retained": true,
+  "existing_workstream_pull_request": 239,
+  "external_repository_files": [
+    {
+      "bytes": 1349,
+      "git_blob": "2c45dc8162edc0c627a5b0031d61235e3b9e1a85",
+      "repository_path": ".github/workflows/b08-bv-variational-20261130.yml",
+      "sha256": "8a745417673e24fe860b512e908bd5ecc34bb219e62b90ffbac6faab26580f2d"
+    },
+    {
+      "bytes": 3789,
+      "git_blob": "c5418b6f546926a7da9c5650815555c625b8cb04",
+      "repository_path": "n1/research/INDEX.md",
+      "sha256": "fe72eb02ca55b4bae0dc63b65ceffcd59d39b3f7ada121284be6fbdbc8c48ee0"
+    },
+    {
+      "bytes": 3508,
+      "git_blob": "70243668d5722edf9e7b4619456a37fcbf0571f8",
+      "repository_path": "docs/maintenance/research_index.py",
+      "sha256": "7e4ceb7c43599589ca5394861e602b10cb0789785af6caeffc034c3a73f408c2"
+    }
+  ],
+  "files": [
+    {
+      "bytes": 9396,
+      "git_blob": "a90f8fcf249a9f3900751fdf5df1337bdca83e7a",
+      "path": "README.md",
+      "sha256": "2ba5ae4c117fbc704b9fafb75132e2ae538d1155892de388b458f750136b312f"
+    },
+    {
+      "bytes": 4322,
+      "git_blob": "71a17a6e437679a49255097c403607d37ab03831",
+      "path": "WORK_PACKET.md",
+      "sha256": "b96dcc9d4d528181e5b327107eb47a2aed62cfa9b82986c176e5b2db93f27f43"
+    },
+    {
+      "bytes": 12480,
+      "git_blob": "4761bf3b94aa46d8235e44acddea21b4d192473a",
+      "path": "acceptance/acceptance_decision.json",
+      "sha256": "d2a4f1937d4fb942ab19ba1c5cd2b28658ed41f310b5eb6a8f6eca2c70c6323b"
+    },
+    {
+      "bytes": 23036,
+      "git_blob": "07ee5fc24919ae423000d6a187453098f30df55b",
+      "path": "acceptance/acceptance_replay.json",
+      "sha256": "e6a93be845c2569dc9e2686a93de0e81c2b1986516b3b07c31ae36ce3b5424e3"
+    },
+    {
+      "bytes": 13269,
+      "git_blob": "133bbdaeb2768cbfdf2c6fe7a820275f12e72889",
+      "path": "acceptance/acceptance_review.md",
+      "sha256": "46f220fc431eea69c994c25e98849ac3cd6f1304d9ad6620f379d73d80191ae1"
+    },
+    {
+      "bytes": 23134,
+      "git_blob": "2883a0a82a86ea7b1bb9679e2cb8f3ad69b9d118",
+      "path": "acceptance/canonical_input_audit.json",
+      "sha256": "e2151a3fd8c00c555fe16b475d612480f874b72170f7fd44740c477ecd0f0240"
+    },
+    {
+      "bytes": 2707,
+      "git_blob": "8806b4e90d90f8ed6c4e989368193ae1f2ad6350",
+      "path": "acceptance/fresh_source_observations.json",
+      "sha256": "ff78208ae0c827f5a0788370e12b89f734a53d7abc9ce7eb3d8db4d61fb21629"
+    },
+    {
+      "bytes": 9774,
+      "git_blob": "eb4aa2a5d408a2a438595a2b80a44bc115bc28a9",
+      "path": "input_provenance.json",
+      "sha256": "4207e2fdfc996023cf694c23dc4c0e3fdd5bad19f85d6f1d3912a5890a8ac898"
+    },
+    {
+      "bytes": 16530,
+      "git_blob": "face5adb701e024a237ce43c1706b3217adf100f",
+      "path": "interference/complete_filtered_signed_interference.md",
+      "sha256": "cb6359b4ead7eace75145afecd648b5fd0aec5c439ff2b81385fcd10555319f7"
+    },
+    {
+      "bytes": 31835,
+      "git_blob": "0caa0df3d0ca54c5f838d6cb72f24a81ff759df4",
+      "path": "interference/complete_filtered_signed_interference_receipt.json",
+      "sha256": "5f582938a8058620d26dba46afc4d3f0f98179287fd875c9612b0a3ad21870e4"
+    },
+    {
+      "bytes": 17246,
+      "git_blob": "6ca07ffd19a308d14637bfd7921bd9e8ea2bea24",
+      "path": "interference/inputs/complete_electric_center_pairing.md",
+      "sha256": "e882d3405bf9e19db3b32ebcdf4ef488175b14f22ae366b823d763874b342a0b"
+    },
+    {
+      "bytes": 19453,
+      "git_blob": "173d8b833dfeac8cef68ab5a4bd2b8d35d6a55e5",
+      "path": "interference/inputs/complete_electric_magnetic_contact.md",
+      "sha256": "69500d91b8a0491c713cdf1911feb321539d9a9d63e4cd415875073efe17fe63"
+    },
+    {
+      "bytes": 13443,
+      "git_blob": "dc04d453e8816a3b6be58b3c822d54a7319eec12",
+      "path": "interference/inputs/complete_integrated_electric_row_bound.md",
+      "sha256": "d109f259a52b741dd905dd8298c7d98f9e38607b3f9e88cefd0fa0f7729086e9"
+    },
+    {
+      "bytes": 18900,
+      "git_blob": "09eee1a790650358b7e953f08e343f08bb44705a",
+      "path": "interference/inputs/complete_temporal_clover_commutator.md",
+      "sha256": "4b61ddcd7a98ea43388e5ecac9d01a8d222108b1f224cfbb23d4297bdfc45fb9"
+    },
+    {
+      "bytes": 17273,
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "path": "interference/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 15154,
+      "git_blob": "3eff2221a25d34ffaae07e71022a7518de9c9c62",
+      "path": "interference/inputs/exact_full_density_electric_car.md",
+      "sha256": "d7b1acfc994450be525d6b246e990c3c8d76f14a61a70b9058d8beedefccff9d"
+    },
+    {
+      "bytes": 15165,
+      "git_blob": "ca97373e724a2bead27d964a000bae8f461e9b54",
+      "path": "interference/inputs/full_density_propagated_commutators.md",
+      "sha256": "33ca1a306178050af0b1b9b06ed89435ad187a521e799b49b745e583e7fbe255"
+    },
+    {
+      "bytes": 23939,
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "path": "interference/inputs/source_transfer_theorem.md",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "bytes": 3964,
+      "git_blob": "4416282d07663fba95b3532441972d3183380e9c",
+      "path": "interference/source_provenance.json",
+      "sha256": "33b0834cf310b761de88c01da02813d3c9170ccdb8a981ba87d5833b6ba4c5ad"
+    },
+    {
+      "bytes": 18143,
+      "git_blob": "829d98698f7392a5621ed205c65ddd4d64159868",
+      "path": "interference/verify_complete_filtered_signed_interference.py",
+      "sha256": "1c351673c5f02715a64b90b4cc195c12adfc6b0c93589c6844d960d1ad185793"
+    },
+    {
+      "bytes": 6397,
+      "git_blob": "0170094800cf2d5d7a2f4237cdd9c1ce044be5dd",
+      "path": "reviews/current_margin_signed_review.json",
+      "sha256": "6f435af6ab0e7409ab0521628b76f56400bd99c166cc9a2d0e8cf82142a75700"
+    },
+    {
+      "bytes": 6071,
+      "git_blob": "8f6338d2a415c227c2654e11b0fc972b51401551",
+      "path": "reviews/current_margin_signed_review.md",
+      "sha256": "309a907f18b01168d772654a16892014ff7ffb266ccefb526618ff82c0768853"
+    },
+    {
+      "bytes": 4790,
+      "git_blob": "72d5bfd89718884d63695fc2cd68c19fc6dcd02e",
+      "path": "reviews/root_interference_review.json",
+      "sha256": "6d86f4e5f770de88ce97686d93ef1ffa4ab740f56c7695d365771d9dbd617909"
+    },
+    {
+      "bytes": 5582,
+      "git_blob": "c27879feb90d25e403cc58a0f7c2491c95e984d5",
+      "path": "reviews/root_interference_review.md",
+      "sha256": "20ed359e0bd6a992eb2e076d7faa9f2f5b93ed395b507e2cc676744620e188d2"
+    },
+    {
+      "bytes": 1298,
+      "git_blob": "998fcb5573d879ac4cccb17b786a718b4261086b",
+      "path": "reviews/root_interference_review_replay.json",
+      "sha256": "aabf8dbcb6400a1feff4ca6f625853ad2f906dc31d58309ad32ec807ae0f9dd9"
+    },
+    {
+      "bytes": 11301,
+      "git_blob": "38583b46c59b17cac3d05f9e125c8ad9f79a16ac",
+      "path": "reviews/signed_acceptance_interference_scope.md",
+      "sha256": "cb8c521ff256fd58628b11ff8e1956d2e61ad06f6b1b082e686151e2f9ead524"
+    },
+    {
+      "bytes": 8746,
+      "git_blob": "37c75c26924a810bd43c791e0600d2ca9cb5b147",
+      "path": "reviews/staple_trial_review.json",
+      "sha256": "a0b36c64c25288873d68fd2b0a410ef1c8dad0e7b117cc3c8e40eb5ec8faaf27"
+    },
+    {
+      "bytes": 7830,
+      "git_blob": "ceef63ebcf6ed75d12ce260758d65f7ab67da20a",
+      "path": "reviews/staple_trial_review.md",
+      "sha256": "c136e47aeaf7dff99c138e855345dd455cc12664c214bced0b87fe2480d69e5a"
+    },
+    {
+      "bytes": 14406,
+      "git_blob": "29c3a6bf69e0d508246552b3bd195f4b193232c9",
+      "path": "reviews/verify_current_margin_signed_review.py",
+      "sha256": "3f8f5e6cfe0ecf8d8d0de395e160a79e610ed1307f151508d0b7a0be63c0e0a8"
+    },
+    {
+      "bytes": 11677,
+      "git_blob": "18098820a3513ad108080926ae957a7a938f737f",
+      "path": "reviews/verify_root_interference_review.py",
+      "sha256": "de5e7a7d02d6ffb2ec99b879fef4276846aab92787f2033ac7228fb655437932"
+    },
+    {
+      "bytes": 11911,
+      "git_blob": "578b89302132e9d3a596e629ae5ba0f51a4fd4a1",
+      "path": "reviews/verify_staple_trial_review.py",
+      "sha256": "59b9db9c882de5825bf5b27f9f0de952e2e7ae32db3443157308ed90f46ed30f"
+    },
+    {
+      "bytes": 10882,
+      "git_blob": "73d7e5e475929c51a8ca0daea0df75a49e45fcca",
+      "path": "signed/complete_polynomial_trial_signed_search.md",
+      "sha256": "3d8012b8c5532e12e7b134c0f12c77dda863516be76d160b03128093122567da"
+    },
+    {
+      "bytes": 3371,
+      "git_blob": "8e7a019c8fe2ee70959aa3ddb15ea1f87ae37cb3",
+      "path": "signed/source_provenance.json",
+      "sha256": "293583c56cafcc84dd8d51d69518f7d5460e5262ca0b69c310b3788223e012df"
+    },
+    {
+      "bytes": 18364,
+      "git_blob": "442af59075eb86f216f9e702666ae5852bbe3ee2",
+      "path": "trial/complete_polynomial_trial.md",
+      "sha256": "9da62780a0a0b9e50e7170f6afa089a5a6196b0420dc0e8fef828f9d98ff9fde"
+    },
+    {
+      "bytes": 15032,
+      "git_blob": "9b7568e12a252c42e4d5a2fcf207e6c2a0499d6c",
+      "path": "trial/complete_polynomial_trial_receipt.json",
+      "sha256": "56073bff814ed0bc707acaacdc341d95d1cb119b238a5bf4054084fe1f560321"
+    },
+    {
+      "bytes": 14871,
+      "git_blob": "3f41c5422c95839030b2c9c5182a5a3652d1e35e",
+      "path": "trial/inputs/complete_actual_two_gap_bounds.md",
+      "sha256": "fd06429fa1e534a3d5b979c6bb251841c585cb8c05ece7ad2fab361f28d356bd"
+    },
+    {
+      "bytes": 9441,
+      "git_blob": "ee87acb2932d1e72a5e80942dcbd982323f8d115",
+      "path": "trial/inputs/complete_current_absolute_normalization.md",
+      "sha256": "8c4fefa999d9fb278b36db74696a27d2d540670129da7ce58627e81e7436bf10"
+    },
+    {
+      "bytes": 13443,
+      "git_blob": "dc04d453e8816a3b6be58b3c822d54a7319eec12",
+      "path": "trial/inputs/complete_integrated_electric_row_bound.md",
+      "sha256": "d109f259a52b741dd905dd8298c7d98f9e38607b3f9e88cefd0fa0f7729086e9"
+    },
+    {
+      "bytes": 17273,
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "path": "trial/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 15165,
+      "git_blob": "ca97373e724a2bead27d964a000bae8f461e9b54",
+      "path": "trial/inputs/full_density_propagated_commutators.md",
+      "sha256": "33ca1a306178050af0b1b9b06ed89435ad187a521e799b49b745e583e7fbe255"
+    },
+    {
+      "bytes": 21857,
+      "git_blob": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "path": "trial/inputs/original_electric_magnetic_derivative_gram.md",
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df"
+    },
+    {
+      "bytes": 23939,
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "path": "trial/inputs/source_transfer_theorem.md",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "bytes": 3488,
+      "git_blob": "31d58f6c61949c43da3cb81048340cf92c335a6d",
+      "path": "trial/source_provenance.json",
+      "sha256": "677d17619c629ee1c6b8d86a215e78f8e474bf8533371ba8738f4d48447ed62b"
+    },
+    {
+      "bytes": 19284,
+      "git_blob": "a354a1d661e8271d4e6f31e651dcffce7d47b3f6",
+      "path": "trial/verify_complete_polynomial_trial.py",
+      "sha256": "89cf20cfdd72354d0ae60246545f80804d2ef10d7c51c96b6a4107b2bbd76c5d"
+    },
+    {
+      "bytes": 16642,
+      "git_blob": "1813c0782c6f8ee53a74743f384f8a0e6b04353f",
+      "path": "verify_packet.py",
+      "sha256": "19e06c36ef275a7d26b7b3c67bcbc05c18ca66b6606c3d08aef27088c2554bb6"
+    }
+  ],
+  "inherited_signed_expansion_record_new_groups": 0,
+  "input_commit": "dd7e11c123c06a6d04a54d472648f33054741565",
+  "input_tree": "5c256ff2f6a82e277b54bfe3851b45d70871029d",
+  "maintenance_import_commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+  "new_completion_credit": 0,
+  "new_diagnostic_method_groups": 0,
+  "original_admissible_small_ratio_sequence_certified": false,
+  "physical_signed_endpoint_or_determinant_certified": false,
+  "physical_signed_interference_value_certified": false,
+  "positive_physical_variational_excess_certified": false,
+  "primary_scientific_method_groups": 2,
+  "reviewed_score": "1011/25",
+  "tangent_tensor_used_as_thermal_norm": false,
+  "workflow": ".github/workflows/b08-bv-variational-20261130.yml",
+  "workflow_git_blob": "2c45dc8162edc0c627a5b0031d61235e3b9e1a85",
+  "workflow_sha256": "8a745417673e24fe860b512e908bd5ecc34bb219e62b90ffbac6faab26580f2d"
+}

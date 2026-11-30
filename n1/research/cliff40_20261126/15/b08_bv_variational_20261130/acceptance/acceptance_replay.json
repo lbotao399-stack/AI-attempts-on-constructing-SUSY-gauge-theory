@@ -1,0 +1,483 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/signed_acceptance",
+  "human_operator": "Li Botao",
+  "review_date": "30 November 2026",
+  "status": "passed",
+  "input_commit": "dd7e11c123c06a6d04a54d472648f33054741565",
+  "input_tree": "5c256ff2f6a82e277b54bfe3851b45d70871029d",
+  "python_version": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "package_versions": {
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0"
+  },
+  "primary_scientific_method_groups": 2,
+  "new_diagnostic_method_groups": 0,
+  "read_only_replay_programs": 5,
+  "replay_results": [
+    {
+      "program": "trial/verify_complete_polynomial_trial.py",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "/workspace/scratch/cb849f326a55/repo/n1/research/cliff40_20261126/15/b08_bv_variational_20261130/trial/verify_complete_polynomial_trial.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.538002,
+      "primary_scientific_groups": 1,
+      "new_diagnostic_groups": 0,
+      "stdout_bytes": 15032,
+      "stdout_sha256": "56073bff814ed0bc707acaacdc341d95d1cb119b238a5bf4054084fe1f560321",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "frozen_record": "trial/complete_polynomial_trial_receipt.json",
+      "frozen_record_sha256": "56073bff814ed0bc707acaacdc341d95d1cb119b238a5bf4054084fe1f560321",
+      "stdout_protocol": "full",
+      "stdout_matches_complete_frozen_record": true,
+      "stdout_equals_frozen_record_bytes": true,
+      "internal_full_frozen_record_check": false,
+      "all_snapshot_bytes_unchanged_after_program": true
+    },
+    {
+      "program": "interference/verify_complete_filtered_signed_interference.py",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "/workspace/scratch/cb849f326a55/repo/n1/research/cliff40_20261126/15/b08_bv_variational_20261130/interference/verify_complete_filtered_signed_interference.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.922148,
+      "primary_scientific_groups": 1,
+      "new_diagnostic_groups": 0,
+      "stdout_bytes": 229,
+      "stdout_sha256": "07fa571651aa4c421b966779ad51e04fbfe32f62c93e6eeef90207bb353ac800",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "frozen_record": "interference/complete_filtered_signed_interference_receipt.json",
+      "frozen_record_sha256": "5f582938a8058620d26dba46afc4d3f0f98179287fd875c9612b0a3ad21870e4",
+      "stdout_protocol": "interference",
+      "stdout_matches_complete_frozen_record": false,
+      "stdout_equals_frozen_record_bytes": false,
+      "internal_full_frozen_record_check": true,
+      "all_snapshot_bytes_unchanged_after_program": true
+    },
+    {
+      "program": "reviews/verify_root_interference_review.py",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "/workspace/scratch/cb849f326a55/repo/n1/research/cliff40_20261126/15/b08_bv_variational_20261130/reviews/verify_root_interference_review.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.634277,
+      "primary_scientific_groups": 0,
+      "new_diagnostic_groups": 0,
+      "stdout_bytes": 1298,
+      "stdout_sha256": "aabf8dbcb6400a1feff4ca6f625853ad2f906dc31d58309ad32ec807ae0f9dd9",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "frozen_record": "reviews/root_interference_review_replay.json",
+      "frozen_record_sha256": "aabf8dbcb6400a1feff4ca6f625853ad2f906dc31d58309ad32ec807ae0f9dd9",
+      "stdout_protocol": "full",
+      "stdout_matches_complete_frozen_record": true,
+      "stdout_equals_frozen_record_bytes": true,
+      "internal_full_frozen_record_check": false,
+      "all_snapshot_bytes_unchanged_after_program": true
+    },
+    {
+      "program": "reviews/verify_staple_trial_review.py",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "/workspace/scratch/cb849f326a55/repo/n1/research/cliff40_20261126/15/b08_bv_variational_20261130/reviews/verify_staple_trial_review.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 3.119827,
+      "primary_scientific_groups": 0,
+      "new_diagnostic_groups": 0,
+      "stdout_bytes": 165,
+      "stdout_sha256": "50ebfb239be88de6a1ca93c8b4c79455366d46fe860228cc17b86133122daa6d",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "frozen_record": "reviews/staple_trial_review.json",
+      "frozen_record_sha256": "a0b36c64c25288873d68fd2b0a410ef1c8dad0e7b117cc3c8e40eb5ec8faaf27",
+      "stdout_protocol": "trial_review",
+      "stdout_matches_complete_frozen_record": false,
+      "stdout_equals_frozen_record_bytes": false,
+      "internal_full_frozen_record_check": true,
+      "all_snapshot_bytes_unchanged_after_program": true
+    },
+    {
+      "program": "reviews/verify_current_margin_signed_review.py",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "/workspace/scratch/cb849f326a55/repo/n1/research/cliff40_20261126/15/b08_bv_variational_20261130/reviews/verify_current_margin_signed_review.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.066748,
+      "primary_scientific_groups": 0,
+      "new_diagnostic_groups": 0,
+      "stdout_bytes": 6397,
+      "stdout_sha256": "6f435af6ab0e7409ab0521628b76f56400bd99c166cc9a2d0e8cf82142a75700",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "frozen_record": "reviews/current_margin_signed_review.json",
+      "frozen_record_sha256": "6f435af6ab0e7409ab0521628b76f56400bd99c166cc9a2d0e8cf82142a75700",
+      "stdout_protocol": "full",
+      "stdout_matches_complete_frozen_record": true,
+      "stdout_equals_frozen_record_bytes": true,
+      "internal_full_frozen_record_check": false,
+      "all_snapshot_bytes_unchanged_after_program": true
+    }
+  ],
+  "review_binding_records": [
+    {
+      "record": "reviews/root_interference_review.json",
+      "bindings_checked": 14
+    },
+    {
+      "record": "reviews/staple_trial_review.json",
+      "bindings_checked": 13
+    },
+    {
+      "record": "reviews/current_margin_signed_review.json",
+      "bindings_checked": 11
+    }
+  ],
+  "review_bindings_checked": 42,
+  "distinct_interference_scope_author_bindings": 4,
+  "coordinator_authorship_contributions_disclosed": true,
+  "frozen_scientific_review_top_level_and_external_files": 43,
+  "original_source_and_protected_files": 20,
+  "snapshot_files": [
+    {
+      "repository_path": ".github/workflows/b08-bv-variational-20261130.yml",
+      "bytes": 1349,
+      "sha256": "8a745417673e24fe860b512e908bd5ecc34bb219e62b90ffbac6faab26580f2d"
+    },
+    {
+      "repository_path": "coordination/assessment.json",
+      "bytes": 19935,
+      "sha256": "f0f123fa53f33598a67d0107a0eca899552d0a9cd756d60f76f276d54f7ed56c"
+    },
+    {
+      "repository_path": "docs/maintenance/research_index.py",
+      "bytes": 3508,
+      "sha256": "7e4ceb7c43599589ca5394861e602b10cb0789785af6caeffc034c3a73f408c2"
+    },
+    {
+      "repository_path": "n1/milestones/B08_refinement_1_5.md",
+      "bytes": 15408,
+      "sha256": "38143a323e75d2f868cf3577ba5c2b6122204baf823ff10b6aee791e19d967b0"
+    },
+    {
+      "repository_path": "n1/milestones/ledger.json",
+      "bytes": 1780354,
+      "sha256": "fd8d4af58a233870fd3957636a801ab80639591d13c56aea4213d31c8b14297e"
+    },
+    {
+      "repository_path": "n1/research/INDEX.md",
+      "bytes": 3789,
+      "sha256": "fe72eb02ca55b4bae0dc63b65ceffcd59d39b3f7ada121284be6fbdbc8c48ee0"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/source_transfer_theorem.md",
+      "bytes": 23939,
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_coherent_boundary_20261129/normalization/exact_full_density_electric_car.md",
+      "bytes": 15154,
+      "sha256": "d7b1acfc994450be525d6b246e990c3c8d76f14a61a70b9058d8beedefccff9d"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_origin_20261129/analytic/complete_electric_center_pairing.md",
+      "bytes": 17246,
+      "sha256": "e882d3405bf9e19db3b32ebcdf4ef488175b14f22ae366b823d763874b342a0b"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/electric/complete_integrated_electric_row_bound.md",
+      "bytes": 13443,
+      "sha256": "d109f259a52b741dd905dd8298c7d98f9e38607b3f9e88cefd0fa0f7729086e9"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/complete_longitudinal_mass_contact.md",
+      "bytes": 11789,
+      "sha256": "1283f8a2b93320bd0f4347be5f1db974274012cf0b0715cd29584f26366acf7d"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/current_and_ward.md",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/original_condition.md",
+      "bytes": 15030,
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/thermal/complete_electric_magnetic_contact.md",
+      "bytes": 19453,
+      "sha256": "69500d91b8a0491c713cdf1911feb321539d9a9d63e4cd415875073efe17fe63"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_momentum_gram_20261129/signed/complete_momentum_signed_ward_relation.md",
+      "bytes": 14169,
+      "sha256": "4fb666a4ed13b5f8e88587b3e799e0866d0f7e8ab03eed3980c91bb68737aa20"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_momentum_gram_20261129/signed/inputs/current_and_ward.md",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/bands/complete_actual_two_gap_bounds.md",
+      "bytes": 14871,
+      "sha256": "fd06429fa1e534a3d5b979c6bb251841c585cb8c05ece7ad2fab361f28d356bd"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/commutator/full_density_propagated_commutators.md",
+      "bytes": 15165,
+      "sha256": "33ca1a306178050af0b1b9b06ed89435ad187a521e799b49b745e583e7fbe255"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/signed/complete_two_transition_signed_search.md",
+      "bytes": 10045,
+      "sha256": "3d7f2dd599fdd36d867eb64c26ca2c80da2bf0756f220753530c5b76e9efd3c1"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/README.md",
+      "bytes": 9396,
+      "sha256": "2ba5ae4c117fbc704b9fafb75132e2ae538d1155892de388b458f750136b312f"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/WORK_PACKET.md",
+      "bytes": 4322,
+      "sha256": "b96dcc9d4d528181e5b327107eb47a2aed62cfa9b82986c176e5b2db93f27f43"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/input_provenance.json",
+      "bytes": 9774,
+      "sha256": "4207e2fdfc996023cf694c23dc4c0e3fdd5bad19f85d6f1d3912a5890a8ac898"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/interference/complete_filtered_signed_interference.md",
+      "bytes": 16530,
+      "sha256": "cb6359b4ead7eace75145afecd648b5fd0aec5c439ff2b81385fcd10555319f7"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/interference/complete_filtered_signed_interference_receipt.json",
+      "bytes": 31835,
+      "sha256": "5f582938a8058620d26dba46afc4d3f0f98179287fd875c9612b0a3ad21870e4"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/interference/inputs/complete_electric_center_pairing.md",
+      "bytes": 17246,
+      "sha256": "e882d3405bf9e19db3b32ebcdf4ef488175b14f22ae366b823d763874b342a0b"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/interference/inputs/complete_electric_magnetic_contact.md",
+      "bytes": 19453,
+      "sha256": "69500d91b8a0491c713cdf1911feb321539d9a9d63e4cd415875073efe17fe63"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/interference/inputs/complete_integrated_electric_row_bound.md",
+      "bytes": 13443,
+      "sha256": "d109f259a52b741dd905dd8298c7d98f9e38607b3f9e88cefd0fa0f7729086e9"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/interference/inputs/complete_temporal_clover_commutator.md",
+      "bytes": 18900,
+      "sha256": "4b61ddcd7a98ea43388e5ecac9d01a8d222108b1f224cfbb23d4297bdfc45fb9"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/interference/inputs/current_and_ward.md",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/interference/inputs/exact_full_density_electric_car.md",
+      "bytes": 15154,
+      "sha256": "d7b1acfc994450be525d6b246e990c3c8d76f14a61a70b9058d8beedefccff9d"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/interference/inputs/full_density_propagated_commutators.md",
+      "bytes": 15165,
+      "sha256": "33ca1a306178050af0b1b9b06ed89435ad187a521e799b49b745e583e7fbe255"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/interference/inputs/source_transfer_theorem.md",
+      "bytes": 23939,
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/interference/source_provenance.json",
+      "bytes": 3964,
+      "sha256": "33b0834cf310b761de88c01da02813d3c9170ccdb8a981ba87d5833b6ba4c5ad"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/interference/verify_complete_filtered_signed_interference.py",
+      "bytes": 18143,
+      "sha256": "1c351673c5f02715a64b90b4cc195c12adfc6b0c93589c6844d960d1ad185793"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/reviews/current_margin_signed_review.json",
+      "bytes": 6397,
+      "sha256": "6f435af6ab0e7409ab0521628b76f56400bd99c166cc9a2d0e8cf82142a75700"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/reviews/current_margin_signed_review.md",
+      "bytes": 6071,
+      "sha256": "309a907f18b01168d772654a16892014ff7ffb266ccefb526618ff82c0768853"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/reviews/root_interference_review.json",
+      "bytes": 4790,
+      "sha256": "6d86f4e5f770de88ce97686d93ef1ffa4ab740f56c7695d365771d9dbd617909"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/reviews/root_interference_review.md",
+      "bytes": 5582,
+      "sha256": "20ed359e0bd6a992eb2e076d7faa9f2f5b93ed395b507e2cc676744620e188d2"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/reviews/root_interference_review_replay.json",
+      "bytes": 1298,
+      "sha256": "aabf8dbcb6400a1feff4ca6f625853ad2f906dc31d58309ad32ec807ae0f9dd9"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/reviews/signed_acceptance_interference_scope.md",
+      "bytes": 11301,
+      "sha256": "cb8c521ff256fd58628b11ff8e1956d2e61ad06f6b1b082e686151e2f9ead524"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/reviews/staple_trial_review.json",
+      "bytes": 8746,
+      "sha256": "a0b36c64c25288873d68fd2b0a410ef1c8dad0e7b117cc3c8e40eb5ec8faaf27"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/reviews/staple_trial_review.md",
+      "bytes": 7830,
+      "sha256": "c136e47aeaf7dff99c138e855345dd455cc12664c214bced0b87fe2480d69e5a"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/reviews/verify_current_margin_signed_review.py",
+      "bytes": 14406,
+      "sha256": "3f8f5e6cfe0ecf8d8d0de395e160a79e610ed1307f151508d0b7a0be63c0e0a8"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/reviews/verify_root_interference_review.py",
+      "bytes": 11677,
+      "sha256": "de5e7a7d02d6ffb2ec99b879fef4276846aab92787f2033ac7228fb655437932"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/reviews/verify_staple_trial_review.py",
+      "bytes": 11911,
+      "sha256": "59b9db9c882de5825bf5b27f9f0de952e2e7ae32db3443157308ed90f46ed30f"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/signed/complete_polynomial_trial_signed_search.md",
+      "bytes": 10882,
+      "sha256": "3d8012b8c5532e12e7b134c0f12c77dda863516be76d160b03128093122567da"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/signed/source_provenance.json",
+      "bytes": 3371,
+      "sha256": "293583c56cafcc84dd8d51d69518f7d5460e5262ca0b69c310b3788223e012df"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/trial/complete_polynomial_trial.md",
+      "bytes": 18364,
+      "sha256": "9da62780a0a0b9e50e7170f6afa089a5a6196b0420dc0e8fef828f9d98ff9fde"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/trial/complete_polynomial_trial_receipt.json",
+      "bytes": 15032,
+      "sha256": "56073bff814ed0bc707acaacdc341d95d1cb119b238a5bf4054084fe1f560321"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/trial/inputs/complete_actual_two_gap_bounds.md",
+      "bytes": 14871,
+      "sha256": "fd06429fa1e534a3d5b979c6bb251841c585cb8c05ece7ad2fab361f28d356bd"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/trial/inputs/complete_current_absolute_normalization.md",
+      "bytes": 9441,
+      "sha256": "8c4fefa999d9fb278b36db74696a27d2d540670129da7ce58627e81e7436bf10"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/trial/inputs/complete_integrated_electric_row_bound.md",
+      "bytes": 13443,
+      "sha256": "d109f259a52b741dd905dd8298c7d98f9e38607b3f9e88cefd0fa0f7729086e9"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/trial/inputs/current_and_ward.md",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/trial/inputs/full_density_propagated_commutators.md",
+      "bytes": 15165,
+      "sha256": "33ca1a306178050af0b1b9b06ed89435ad187a521e799b49b745e583e7fbe255"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/trial/inputs/original_electric_magnetic_derivative_gram.md",
+      "bytes": 21857,
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/trial/inputs/source_transfer_theorem.md",
+      "bytes": 23939,
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/trial/source_provenance.json",
+      "bytes": 3488,
+      "sha256": "677d17619c629ee1c6b8d86a215e78f8e474bf8533371ba8738f4d48447ed62b"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/trial/verify_complete_polynomial_trial.py",
+      "bytes": 19284,
+      "sha256": "89cf20cfdd72354d0ae60246545f80804d2ef10d7c51c96b6a4107b2bbd76c5d"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/verify_packet.py",
+      "bytes": 16642,
+      "sha256": "19e06c36ef275a7d26b7b3c67bcbc05c18ca66b6606c3d08aef27088c2554bb6"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/temporal/complete_current_absolute_normalization.md",
+      "bytes": 9441,
+      "sha256": "8c4fefa999d9fb278b36db74696a27d2d540670129da7ce58627e81e7436bf10"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md",
+      "bytes": 21857,
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/acceptance/complete_temporal_clover_commutator.md",
+      "bytes": 18900,
+      "sha256": "4b61ddcd7a98ea43388e5ecac9d01a8d222108b1f224cfbb23d4297bdfc45fb9"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_signed_mass_response_20261129/mass_response/complete_integrated_mass_response.md",
+      "bytes": 12041,
+      "sha256": "4169497dcc5505eb419bbf17be8fee37565f5ce734b32d96a77642eaec9c1fcf"
+    }
+  ],
+  "all_replays_read_only": true,
+  "all_physical_positive_margin_flags_remain_false": true,
+  "physical_integrated_centers_computed": 0,
+  "new_completion_credit": 0,
+  "reviewed_score": "1011/25",
+  "own_signed_component_reviewed_only_by_distinct_agent": true,
+  "own_interference_review_scope_does_not_certify_own_signed_component": true,
+  "hosted_ci_claimed": false,
+  "reviewer_harness_schema_retry": "An initial acceptance-wrapper attempt assumed a primary-group field not used by the trial receipt. The wrapper was corrected to recognize the same three explicit field names as the frozen packet gate. The final five listed programs all completed and passed; no author or frozen scientific file was modified, and no extra method group is counted."
+}

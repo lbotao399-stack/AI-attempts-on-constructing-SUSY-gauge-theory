@@ -1,0 +1,65 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/current_margin_audit",
+  "human_operator": "Li Botao",
+  "input_commit": "dd7e11c123c06a6d04a54d472648f33054741565",
+  "input_tree": "5c256ff2f6a82e277b54bfe3851b45d70871029d",
+  "source_tree_validation": "All seven complete copies match the original path, complete byte length and Git blob in the fresh nontruncated PR239 tree.",
+  "sources": [
+    {
+      "bytes": 13443,
+      "copy": "inputs/complete_integrated_electric_row_bound.md",
+      "git_blob": "dc04d453e8816a3b6be58b3c822d54a7319eec12",
+      "input_commit": "dd7e11c123c06a6d04a54d472648f33054741565",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/electric/complete_integrated_electric_row_bound.md",
+      "sha256": "d109f259a52b741dd905dd8298c7d98f9e38607b3f9e88cefd0fa0f7729086e9"
+    },
+    {
+      "bytes": 14871,
+      "copy": "inputs/complete_actual_two_gap_bounds.md",
+      "git_blob": "3f41c5422c95839030b2c9c5182a5a3652d1e35e",
+      "input_commit": "dd7e11c123c06a6d04a54d472648f33054741565",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/bands/complete_actual_two_gap_bounds.md",
+      "sha256": "fd06429fa1e534a3d5b979c6bb251841c585cb8c05ece7ad2fab361f28d356bd"
+    },
+    {
+      "bytes": 15165,
+      "copy": "inputs/full_density_propagated_commutators.md",
+      "git_blob": "ca97373e724a2bead27d964a000bae8f461e9b54",
+      "input_commit": "dd7e11c123c06a6d04a54d472648f33054741565",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/commutator/full_density_propagated_commutators.md",
+      "sha256": "33ca1a306178050af0b1b9b06ed89435ad187a521e799b49b745e583e7fbe255"
+    },
+    {
+      "bytes": 21857,
+      "copy": "inputs/original_electric_magnetic_derivative_gram.md",
+      "git_blob": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "input_commit": "dd7e11c123c06a6d04a54d472648f33054741565",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md",
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df"
+    },
+    {
+      "bytes": 23939,
+      "copy": "inputs/source_transfer_theorem.md",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "input_commit": "dd7e11c123c06a6d04a54d472648f33054741565",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/source_transfer_theorem.md",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "bytes": 17273,
+      "copy": "inputs/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "input_commit": "dd7e11c123c06a6d04a54d472648f33054741565",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_momentum_gram_20261129/signed/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 9441,
+      "copy": "inputs/complete_current_absolute_normalization.md",
+      "git_blob": "ee87acb2932d1e72a5e80942dcbd982323f8d115",
+      "input_commit": "dd7e11c123c06a6d04a54d472648f33054741565",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_current_comparison_20261128/temporal/complete_current_absolute_normalization.md",
+      "sha256": "8c4fefa999d9fb278b36db74696a27d2d540670129da7ce58627e81e7436bf10"
+    }
+  ]
+}

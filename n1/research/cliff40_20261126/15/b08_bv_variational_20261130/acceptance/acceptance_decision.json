@@ -1,0 +1,342 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/signed_acceptance",
+  "human_operator": "Li Botao",
+  "review_date": "30 November 2026",
+  "input_commit": "dd7e11c123c06a6d04a54d472648f33054741565",
+  "input_tree": "5c256ff2f6a82e277b54bfe3851b45d70871029d",
+  "status": "accepted_at_stated_scope_without_completion_credit",
+  "passed": true,
+  "reviewed_score": "1011/25",
+  "target_score": "809/20",
+  "target_established": false,
+  "new_completion_credit": 0,
+  "primary_scientific_method_groups": 2,
+  "new_diagnostic_method_groups": 0,
+  "read_only_replay_programs": 5,
+  "review_bindings_checked": 42,
+  "physical_current_margin_certified": false,
+  "physical_origin_exclusion_certified": false,
+  "physical_numerator_endpoints_established": false,
+  "physical_tuning_certified": false,
+  "positive_physical_variational_excess_certified": false,
+  "positive_actual_electric_row_margin_certified": false,
+  "physical_signed_interference_value_certified": false,
+  "original_admissible_small_ratio_sequence_certified": false,
+  "complete_polynomial_trial_and_all_norm_cross_terms_certified": true,
+  "complete_integrated_first_and_second_magnetic_moment_bounds_certified": true,
+  "complete_actual_current_normalized_trial_norm_upper_bound_certified": true,
+  "exact_signed_Wilson_sinh_pairing_retained": true,
+  "specified_scalar_potential_identity_excluded": true,
+  "tangent_tensor_used_as_thermal_norm": false,
+  "actual_c2_normalization_replaced": false,
+  "original_physical_source_replaced": false,
+  "criteria_changed": false,
+  "ledger_changed": false,
+  "assessment_changed": false,
+  "direct_ward_changed": false,
+  "additional_original_acceptance_prerequisites": [],
+  "canonical_atomic_leaves": 86,
+  "route_totals": {
+    "native_original": "25",
+    "native_corners": "26",
+    "wilson_majorana": "1011/25"
+  },
+  "original_inputs": {
+    "complete_copies": 15,
+    "inherited_references": 7,
+    "distinct_paths": 17,
+    "distinct_git_blobs": 16,
+    "protected_original_files": 3
+  },
+  "distinct_component_scope_reviews": [
+    {
+      "component": "trial",
+      "author": "/root/current_margin_audit",
+      "reviewer": "/root/staple_tensor_extension",
+      "record": "reviews/staple_trial_review.json"
+    },
+    {
+      "component": "interference",
+      "author": "/root/staple_tensor_extension",
+      "reviewer": "/root/signed_acceptance",
+      "record": "reviews/signed_acceptance_interference_scope.md"
+    },
+    {
+      "component": "signed",
+      "author": "/root/signed_acceptance",
+      "reviewer": "/root/current_margin_audit",
+      "record": "reviews/current_margin_signed_review.json"
+    }
+  ],
+  "coordinating_calculation_review": {
+    "reviewer": "/root",
+    "record": "reviews/root_interference_review.json",
+    "authorship_contributions_disclosed": true,
+    "represented_as_author_independent_analytic_review": false
+  },
+  "own_signed_component_not_self_certified": true,
+  "own_signed_primary_and_diagnostic_groups": 0,
+  "original_remaining_estimates": [
+    "An actual positive full variational excess, or another sufficient original determinant estimate, on the required possible-zero set.",
+    "Actual same-family lower and upper signed numerator values at the prescribed common coupling, or the unchanged complete admissible small-ratio construction.",
+    "Any common-zero use must satisfy the original vanishing-order and nearby-regular residual criterion."
+  ],
+  "publication_scope": {
+    "existing_pull_request": 239,
+    "head_branch": "work/149-bv-two-gap-20261129",
+    "next_commit_sole_parent": "dd7e11c123c06a6d04a54d472648f33054741565",
+    "unchanged_base_branch": "work/149-bv-electric-row-20261129",
+    "unchanged_base_commit": "d2523fc3f19e31023578dde473d782831036443c",
+    "maintenance_assets": 2,
+    "maintenance_scientific_credit": 0,
+    "hosted_ci_claimed": false
+  },
+  "binding_scope": {
+    "packet_files": 44,
+    "external_repository_files": 3,
+    "excluded": [
+      "verification_manifest.json",
+      "acceptance/acceptance_decision.json",
+      "__pycache__",
+      "*.pyc"
+    ],
+    "binding_graph_acyclic": true
+  },
+  "bindings": [
+    {
+      "path": "README.md",
+      "bytes": 9396,
+      "sha256": "2ba5ae4c117fbc704b9fafb75132e2ae538d1155892de388b458f750136b312f"
+    },
+    {
+      "path": "WORK_PACKET.md",
+      "bytes": 4322,
+      "sha256": "b96dcc9d4d528181e5b327107eb47a2aed62cfa9b82986c176e5b2db93f27f43"
+    },
+    {
+      "path": "acceptance/acceptance_replay.json",
+      "bytes": 23036,
+      "sha256": "e6a93be845c2569dc9e2686a93de0e81c2b1986516b3b07c31ae36ce3b5424e3"
+    },
+    {
+      "path": "acceptance/acceptance_review.md",
+      "bytes": 13269,
+      "sha256": "46f220fc431eea69c994c25e98849ac3cd6f1304d9ad6620f379d73d80191ae1"
+    },
+    {
+      "path": "acceptance/canonical_input_audit.json",
+      "bytes": 23134,
+      "sha256": "e2151a3fd8c00c555fe16b475d612480f874b72170f7fd44740c477ecd0f0240"
+    },
+    {
+      "path": "acceptance/fresh_source_observations.json",
+      "bytes": 2707,
+      "sha256": "ff78208ae0c827f5a0788370e12b89f734a53d7abc9ce7eb3d8db4d61fb21629"
+    },
+    {
+      "path": "input_provenance.json",
+      "bytes": 9774,
+      "sha256": "4207e2fdfc996023cf694c23dc4c0e3fdd5bad19f85d6f1d3912a5890a8ac898"
+    },
+    {
+      "path": "interference/complete_filtered_signed_interference.md",
+      "bytes": 16530,
+      "sha256": "cb6359b4ead7eace75145afecd648b5fd0aec5c439ff2b81385fcd10555319f7"
+    },
+    {
+      "path": "interference/complete_filtered_signed_interference_receipt.json",
+      "bytes": 31835,
+      "sha256": "5f582938a8058620d26dba46afc4d3f0f98179287fd875c9612b0a3ad21870e4"
+    },
+    {
+      "path": "interference/inputs/complete_electric_center_pairing.md",
+      "bytes": 17246,
+      "sha256": "e882d3405bf9e19db3b32ebcdf4ef488175b14f22ae366b823d763874b342a0b"
+    },
+    {
+      "path": "interference/inputs/complete_electric_magnetic_contact.md",
+      "bytes": 19453,
+      "sha256": "69500d91b8a0491c713cdf1911feb321539d9a9d63e4cd415875073efe17fe63"
+    },
+    {
+      "path": "interference/inputs/complete_integrated_electric_row_bound.md",
+      "bytes": 13443,
+      "sha256": "d109f259a52b741dd905dd8298c7d98f9e38607b3f9e88cefd0fa0f7729086e9"
+    },
+    {
+      "path": "interference/inputs/complete_temporal_clover_commutator.md",
+      "bytes": 18900,
+      "sha256": "4b61ddcd7a98ea43388e5ecac9d01a8d222108b1f224cfbb23d4297bdfc45fb9"
+    },
+    {
+      "path": "interference/inputs/current_and_ward.md",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "path": "interference/inputs/exact_full_density_electric_car.md",
+      "bytes": 15154,
+      "sha256": "d7b1acfc994450be525d6b246e990c3c8d76f14a61a70b9058d8beedefccff9d"
+    },
+    {
+      "path": "interference/inputs/full_density_propagated_commutators.md",
+      "bytes": 15165,
+      "sha256": "33ca1a306178050af0b1b9b06ed89435ad187a521e799b49b745e583e7fbe255"
+    },
+    {
+      "path": "interference/inputs/source_transfer_theorem.md",
+      "bytes": 23939,
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "path": "interference/source_provenance.json",
+      "bytes": 3964,
+      "sha256": "33b0834cf310b761de88c01da02813d3c9170ccdb8a981ba87d5833b6ba4c5ad"
+    },
+    {
+      "path": "interference/verify_complete_filtered_signed_interference.py",
+      "bytes": 18143,
+      "sha256": "1c351673c5f02715a64b90b4cc195c12adfc6b0c93589c6844d960d1ad185793"
+    },
+    {
+      "path": "reviews/current_margin_signed_review.json",
+      "bytes": 6397,
+      "sha256": "6f435af6ab0e7409ab0521628b76f56400bd99c166cc9a2d0e8cf82142a75700"
+    },
+    {
+      "path": "reviews/current_margin_signed_review.md",
+      "bytes": 6071,
+      "sha256": "309a907f18b01168d772654a16892014ff7ffb266ccefb526618ff82c0768853"
+    },
+    {
+      "path": "reviews/root_interference_review.json",
+      "bytes": 4790,
+      "sha256": "6d86f4e5f770de88ce97686d93ef1ffa4ab740f56c7695d365771d9dbd617909"
+    },
+    {
+      "path": "reviews/root_interference_review.md",
+      "bytes": 5582,
+      "sha256": "20ed359e0bd6a992eb2e076d7faa9f2f5b93ed395b507e2cc676744620e188d2"
+    },
+    {
+      "path": "reviews/root_interference_review_replay.json",
+      "bytes": 1298,
+      "sha256": "aabf8dbcb6400a1feff4ca6f625853ad2f906dc31d58309ad32ec807ae0f9dd9"
+    },
+    {
+      "path": "reviews/signed_acceptance_interference_scope.md",
+      "bytes": 11301,
+      "sha256": "cb8c521ff256fd58628b11ff8e1956d2e61ad06f6b1b082e686151e2f9ead524"
+    },
+    {
+      "path": "reviews/staple_trial_review.json",
+      "bytes": 8746,
+      "sha256": "a0b36c64c25288873d68fd2b0a410ef1c8dad0e7b117cc3c8e40eb5ec8faaf27"
+    },
+    {
+      "path": "reviews/staple_trial_review.md",
+      "bytes": 7830,
+      "sha256": "c136e47aeaf7dff99c138e855345dd455cc12664c214bced0b87fe2480d69e5a"
+    },
+    {
+      "path": "reviews/verify_current_margin_signed_review.py",
+      "bytes": 14406,
+      "sha256": "3f8f5e6cfe0ecf8d8d0de395e160a79e610ed1307f151508d0b7a0be63c0e0a8"
+    },
+    {
+      "path": "reviews/verify_root_interference_review.py",
+      "bytes": 11677,
+      "sha256": "de5e7a7d02d6ffb2ec99b879fef4276846aab92787f2033ac7228fb655437932"
+    },
+    {
+      "path": "reviews/verify_staple_trial_review.py",
+      "bytes": 11911,
+      "sha256": "59b9db9c882de5825bf5b27f9f0de952e2e7ae32db3443157308ed90f46ed30f"
+    },
+    {
+      "path": "signed/complete_polynomial_trial_signed_search.md",
+      "bytes": 10882,
+      "sha256": "3d8012b8c5532e12e7b134c0f12c77dda863516be76d160b03128093122567da"
+    },
+    {
+      "path": "signed/source_provenance.json",
+      "bytes": 3371,
+      "sha256": "293583c56cafcc84dd8d51d69518f7d5460e5262ca0b69c310b3788223e012df"
+    },
+    {
+      "path": "trial/complete_polynomial_trial.md",
+      "bytes": 18364,
+      "sha256": "9da62780a0a0b9e50e7170f6afa089a5a6196b0420dc0e8fef828f9d98ff9fde"
+    },
+    {
+      "path": "trial/complete_polynomial_trial_receipt.json",
+      "bytes": 15032,
+      "sha256": "56073bff814ed0bc707acaacdc341d95d1cb119b238a5bf4054084fe1f560321"
+    },
+    {
+      "path": "trial/inputs/complete_actual_two_gap_bounds.md",
+      "bytes": 14871,
+      "sha256": "fd06429fa1e534a3d5b979c6bb251841c585cb8c05ece7ad2fab361f28d356bd"
+    },
+    {
+      "path": "trial/inputs/complete_current_absolute_normalization.md",
+      "bytes": 9441,
+      "sha256": "8c4fefa999d9fb278b36db74696a27d2d540670129da7ce58627e81e7436bf10"
+    },
+    {
+      "path": "trial/inputs/complete_integrated_electric_row_bound.md",
+      "bytes": 13443,
+      "sha256": "d109f259a52b741dd905dd8298c7d98f9e38607b3f9e88cefd0fa0f7729086e9"
+    },
+    {
+      "path": "trial/inputs/current_and_ward.md",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "path": "trial/inputs/full_density_propagated_commutators.md",
+      "bytes": 15165,
+      "sha256": "33ca1a306178050af0b1b9b06ed89435ad187a521e799b49b745e583e7fbe255"
+    },
+    {
+      "path": "trial/inputs/original_electric_magnetic_derivative_gram.md",
+      "bytes": 21857,
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df"
+    },
+    {
+      "path": "trial/inputs/source_transfer_theorem.md",
+      "bytes": 23939,
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "path": "trial/source_provenance.json",
+      "bytes": 3488,
+      "sha256": "677d17619c629ee1c6b8d86a215e78f8e474bf8533371ba8738f4d48447ed62b"
+    },
+    {
+      "path": "trial/verify_complete_polynomial_trial.py",
+      "bytes": 19284,
+      "sha256": "89cf20cfdd72354d0ae60246545f80804d2ef10d7c51c96b6a4107b2bbd76c5d"
+    },
+    {
+      "path": "verify_packet.py",
+      "bytes": 16642,
+      "sha256": "19e06c36ef275a7d26b7b3c67bcbc05c18ca66b6606c3d08aef27088c2554bb6"
+    },
+    {
+      "repository_path": ".github/workflows/b08-bv-variational-20261130.yml",
+      "bytes": 1349,
+      "sha256": "8a745417673e24fe860b512e908bd5ecc34bb219e62b90ffbac6faab26580f2d"
+    },
+    {
+      "repository_path": "n1/research/INDEX.md",
+      "bytes": 3789,
+      "sha256": "fe72eb02ca55b4bae0dc63b65ceffcd59d39b3f7ada121284be6fbdbc8c48ee0"
+    },
+    {
+      "repository_path": "docs/maintenance/research_index.py",
+      "bytes": 3508,
+      "sha256": "7e4ceb7c43599589ca5394861e602b10cb0789785af6caeffc034c3a73f408c2"
+    }
+  ]
+}

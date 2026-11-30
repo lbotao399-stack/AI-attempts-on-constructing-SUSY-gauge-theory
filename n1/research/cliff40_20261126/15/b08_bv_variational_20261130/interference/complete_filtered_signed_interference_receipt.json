@@ -1,0 +1,1130 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/staple_tensor_extension",
+  "complete_signed_sewing_Haar_and_source_obstruction_group": {
+    "center_and_original_temporal_terms": {
+      "all_full_Pfaffian_coefficients_therefore_unchanged": true,
+      "all_original_temporal_color_coefficients": [
+        {
+          "all_four_original_terms_retained": true,
+          "color": 1,
+          "exact_outgoing_incoming_trace_coefficient": "-u0*v1 + u0*w1 + u1*v0 - u1*w0"
+        },
+        {
+          "all_four_original_terms_retained": true,
+          "color": 2,
+          "exact_outgoing_incoming_trace_coefficient": "-u0*v2 + u0*w2 + u2*v0 - u2*w0"
+        },
+        {
+          "all_four_original_terms_retained": true,
+          "color": 3,
+          "exact_outgoing_incoming_trace_coefficient": "-u0*v3 + u0*w3 + u3*v0 - u3*w0"
+        }
+      ],
+      "complete_adjoint_transport_unchanged_under_center": true,
+      "full_Wilson_sinh_retained": true,
+      "full_center_geometry": [
+        {
+          "N": 36,
+          "all_changed_temporal_slab_starts": [
+            0,
+            1,
+            36,
+            37
+          ],
+          "all_four_electric_clover_terms_odd": true,
+          "all_four_filtered_source_separations": [
+            11,
+            12,
+            14,
+            15
+          ],
+          "all_magnetic_clovers_even": true,
+          "all_other_plaquettes_retained": true,
+          "changed_links": 279936,
+          "changed_temporal_plaquettes": 559872,
+          "flipped_spatial_slices": [
+            1,
+            37
+          ],
+          "original_Z_N_retained": true,
+          "original_transfer_copies": 38
+        },
+        {
+          "N": 39,
+          "all_changed_temporal_slab_starts": [
+            0,
+            1,
+            39,
+            40
+          ],
+          "all_four_electric_clover_terms_odd": true,
+          "all_four_filtered_source_separations": [
+            12,
+            13,
+            15,
+            16
+          ],
+          "all_magnetic_clovers_even": true,
+          "all_other_plaquettes_retained": true,
+          "changed_links": 355914,
+          "changed_temporal_plaquettes": 711828,
+          "flipped_spatial_slices": [
+            1,
+            40
+          ],
+          "original_Z_N_retained": true,
+          "original_transfer_copies": 41
+        }
+      ],
+      "physical_signed_interference_inferred": false
+    },
+    "complete_clover_tensor": {
+      "all_frequencies_have_absolute_coordinate_at_most_two": true,
+      "all_momentum_character_average": "9",
+      "all_nine_original_endpoint_plane_symbols": [
+        {
+          "all_original_leaf_edge_terms": [
+            {
+              "base": [
+                0,
+                0,
+                0
+              ],
+              "both_endpoint_term": "z1/4 + 1/4",
+              "leaf": 1,
+              "oriented_edge": 1
+            },
+            {
+              "base": [
+                0,
+                1,
+                0
+              ],
+              "both_endpoint_term": "-z2*(z1 + 1)/4",
+              "leaf": 1,
+              "oriented_edge": -1
+            },
+            {
+              "base": [
+                -1,
+                1,
+                0
+              ],
+              "both_endpoint_term": "-z2*(z1 + 1)/(4*z1)",
+              "leaf": 2,
+              "oriented_edge": -1
+            },
+            {
+              "base": [
+                -1,
+                0,
+                0
+              ],
+              "both_endpoint_term": "(z1 + 1)/(4*z1)",
+              "leaf": 2,
+              "oriented_edge": 1
+            },
+            {
+              "base": [
+                -1,
+                0,
+                0
+              ],
+              "both_endpoint_term": "-(z1 + 1)/(4*z1)",
+              "leaf": 3,
+              "oriented_edge": -1
+            },
+            {
+              "base": [
+                -1,
+                -1,
+                0
+              ],
+              "both_endpoint_term": "(z1 + 1)/(4*z1*z2)",
+              "leaf": 3,
+              "oriented_edge": 1
+            },
+            {
+              "base": [
+                0,
+                -1,
+                0
+              ],
+              "both_endpoint_term": "(z1 + 1)/(4*z2)",
+              "leaf": 4,
+              "oriented_edge": 1
+            },
+            {
+              "base": [
+                0,
+                0,
+                0
+              ],
+              "both_endpoint_term": "-z1/4 - 1/4",
+              "leaf": 4,
+              "oriented_edge": -1
+            }
+          ],
+          "complete_Laurent_symbol": "-z1*z2/4 + z1/(4*z2) - z2/2 + 1/(2*z2) - z2/(4*z1) + 1/(4*z1*z2)",
+          "endpoint_direction": 1,
+          "plane": [
+            1,
+            2
+          ]
+        },
+        {
+          "all_original_leaf_edge_terms": [
+            {
+              "base": [
+                1,
+                0,
+                0
+              ],
+              "both_endpoint_term": "z1*(z2 + 1)/4",
+              "leaf": 1,
+              "oriented_edge": 1
+            },
+            {
+              "base": [
+                0,
+                0,
+                0
+              ],
+              "both_endpoint_term": "-z2/4 - 1/4",
+              "leaf": 1,
+              "oriented_edge": -1
+            },
+            {
+              "base": [
+                0,
+                0,
+                0
+              ],
+              "both_endpoint_term": "z2/4 + 1/4",
+              "leaf": 2,
+              "oriented_edge": 1
+            },
+            {
+              "base": [
+                -1,
+                0,
+                0
+              ],
+              "both_endpoint_term": "-(z2 + 1)/(4*z1)",
+              "leaf": 2,
+              "oriented_edge": -1
+            },
+            {
+              "base": [
+                -1,
+                -1,
+                0
+              ],
+              "both_endpoint_term": "-(z2 + 1)/(4*z1*z2)",
+              "leaf": 3,
+              "oriented_edge": -1
+            },
+            {
+              "base": [
+                0,
+                -1,
+                0
+              ],
+              "both_endpoint_term": "(z2 + 1)/(4*z2)",
+              "leaf": 3,
+              "oriented_edge": 1
+            },
+            {
+              "base": [
+                0,
+                -1,
+                0
+              ],
+              "both_endpoint_term": "-(z2 + 1)/(4*z2)",
+              "leaf": 4,
+              "oriented_edge": -1
+            },
+            {
+              "base": [
+                1,
+                -1,
+                0
+              ],
+              "both_endpoint_term": "z1*(z2 + 1)/(4*z2)",
+              "leaf": 4,
+              "oriented_edge": 1
+            }
+          ],
+          "complete_Laurent_symbol": "z1*z2/4 + z1/2 + z1/(4*z2) - z2/(4*z1) - 1/(2*z1) - 1/(4*z1*z2)",
+          "endpoint_direction": 2,
+          "plane": [
+            1,
+            2
+          ]
+        },
+        {
+          "all_original_leaf_edge_terms": [],
+          "complete_Laurent_symbol": "0",
+          "endpoint_direction": 3,
+          "plane": [
+            1,
+            2
+          ]
+        },
+        {
+          "all_original_leaf_edge_terms": [
+            {
+              "base": [
+                0,
+                0,
+                0
+              ],
+              "both_endpoint_term": "z1/4 + 1/4",
+              "leaf": 1,
+              "oriented_edge": 1
+            },
+            {
+              "base": [
+                0,
+                0,
+                1
+              ],
+              "both_endpoint_term": "-z3*(z1 + 1)/4",
+              "leaf": 1,
+              "oriented_edge": -1
+            },
+            {
+              "base": [
+                -1,
+                0,
+                1
+              ],
+              "both_endpoint_term": "-z3*(z1 + 1)/(4*z1)",
+              "leaf": 2,
+              "oriented_edge": -1
+            },
+            {
+              "base": [
+                -1,
+                0,
+                0
+              ],
+              "both_endpoint_term": "(z1 + 1)/(4*z1)",
+              "leaf": 2,
+              "oriented_edge": 1
+            },
+            {
+              "base": [
+                -1,
+                0,
+                0
+              ],
+              "both_endpoint_term": "-(z1 + 1)/(4*z1)",
+              "leaf": 3,
+              "oriented_edge": -1
+            },
+            {
+              "base": [
+                -1,
+                0,
+                -1
+              ],
+              "both_endpoint_term": "(z1 + 1)/(4*z1*z3)",
+              "leaf": 3,
+              "oriented_edge": 1
+            },
+            {
+              "base": [
+                0,
+                0,
+                -1
+              ],
+              "both_endpoint_term": "(z1 + 1)/(4*z3)",
+              "leaf": 4,
+              "oriented_edge": 1
+            },
+            {
+              "base": [
+                0,
+                0,
+                0
+              ],
+              "both_endpoint_term": "-z1/4 - 1/4",
+              "leaf": 4,
+              "oriented_edge": -1
+            }
+          ],
+          "complete_Laurent_symbol": "-z1*z3/4 + z1/(4*z3) - z3/2 + 1/(2*z3) - z3/(4*z1) + 1/(4*z1*z3)",
+          "endpoint_direction": 1,
+          "plane": [
+            1,
+            3
+          ]
+        },
+        {
+          "all_original_leaf_edge_terms": [],
+          "complete_Laurent_symbol": "0",
+          "endpoint_direction": 2,
+          "plane": [
+            1,
+            3
+          ]
+        },
+        {
+          "all_original_leaf_edge_terms": [
+            {
+              "base": [
+                1,
+                0,
+                0
+              ],
+              "both_endpoint_term": "z1*(z3 + 1)/4",
+              "leaf": 1,
+              "oriented_edge": 1
+            },
+            {
+              "base": [
+                0,
+                0,
+                0
+              ],
+              "both_endpoint_term": "-z3/4 - 1/4",
+              "leaf": 1,
+              "oriented_edge": -1
+            },
+            {
+              "base": [
+                0,
+                0,
+                0
+              ],
+              "both_endpoint_term": "z3/4 + 1/4",
+              "leaf": 2,
+              "oriented_edge": 1
+            },
+            {
+              "base": [
+                -1,
+                0,
+                0
+              ],
+              "both_endpoint_term": "-(z3 + 1)/(4*z1)",
+              "leaf": 2,
+              "oriented_edge": -1
+            },
+            {
+              "base": [
+                -1,
+                0,
+                -1
+              ],
+              "both_endpoint_term": "-(z3 + 1)/(4*z1*z3)",
+              "leaf": 3,
+              "oriented_edge": -1
+            },
+            {
+              "base": [
+                0,
+                0,
+                -1
+              ],
+              "both_endpoint_term": "(z3 + 1)/(4*z3)",
+              "leaf": 3,
+              "oriented_edge": 1
+            },
+            {
+              "base": [
+                0,
+                0,
+                -1
+              ],
+              "both_endpoint_term": "-(z3 + 1)/(4*z3)",
+              "leaf": 4,
+              "oriented_edge": -1
+            },
+            {
+              "base": [
+                1,
+                0,
+                -1
+              ],
+              "both_endpoint_term": "z1*(z3 + 1)/(4*z3)",
+              "leaf": 4,
+              "oriented_edge": 1
+            }
+          ],
+          "complete_Laurent_symbol": "z1*z3/4 + z1/2 + z1/(4*z3) - z3/(4*z1) - 1/(2*z1) - 1/(4*z1*z3)",
+          "endpoint_direction": 3,
+          "plane": [
+            1,
+            3
+          ]
+        },
+        {
+          "all_original_leaf_edge_terms": [],
+          "complete_Laurent_symbol": "0",
+          "endpoint_direction": 1,
+          "plane": [
+            2,
+            3
+          ]
+        },
+        {
+          "all_original_leaf_edge_terms": [
+            {
+              "base": [
+                0,
+                0,
+                0
+              ],
+              "both_endpoint_term": "z2/4 + 1/4",
+              "leaf": 1,
+              "oriented_edge": 1
+            },
+            {
+              "base": [
+                0,
+                0,
+                1
+              ],
+              "both_endpoint_term": "-z3*(z2 + 1)/4",
+              "leaf": 1,
+              "oriented_edge": -1
+            },
+            {
+              "base": [
+                0,
+                -1,
+                1
+              ],
+              "both_endpoint_term": "-z3*(z2 + 1)/(4*z2)",
+              "leaf": 2,
+              "oriented_edge": -1
+            },
+            {
+              "base": [
+                0,
+                -1,
+                0
+              ],
+              "both_endpoint_term": "(z2 + 1)/(4*z2)",
+              "leaf": 2,
+              "oriented_edge": 1
+            },
+            {
+              "base": [
+                0,
+                -1,
+                0
+              ],
+              "both_endpoint_term": "-(z2 + 1)/(4*z2)",
+              "leaf": 3,
+              "oriented_edge": -1
+            },
+            {
+              "base": [
+                0,
+                -1,
+                -1
+              ],
+              "both_endpoint_term": "(z2 + 1)/(4*z2*z3)",
+              "leaf": 3,
+              "oriented_edge": 1
+            },
+            {
+              "base": [
+                0,
+                0,
+                -1
+              ],
+              "both_endpoint_term": "(z2 + 1)/(4*z3)",
+              "leaf": 4,
+              "oriented_edge": 1
+            },
+            {
+              "base": [
+                0,
+                0,
+                0
+              ],
+              "both_endpoint_term": "-z2/4 - 1/4",
+              "leaf": 4,
+              "oriented_edge": -1
+            }
+          ],
+          "complete_Laurent_symbol": "-z2*z3/4 + z2/(4*z3) - z3/2 + 1/(2*z3) - z3/(4*z2) + 1/(4*z2*z3)",
+          "endpoint_direction": 2,
+          "plane": [
+            2,
+            3
+          ]
+        },
+        {
+          "all_original_leaf_edge_terms": [
+            {
+              "base": [
+                0,
+                1,
+                0
+              ],
+              "both_endpoint_term": "z2*(z3 + 1)/4",
+              "leaf": 1,
+              "oriented_edge": 1
+            },
+            {
+              "base": [
+                0,
+                0,
+                0
+              ],
+              "both_endpoint_term": "-z3/4 - 1/4",
+              "leaf": 1,
+              "oriented_edge": -1
+            },
+            {
+              "base": [
+                0,
+                0,
+                0
+              ],
+              "both_endpoint_term": "z3/4 + 1/4",
+              "leaf": 2,
+              "oriented_edge": 1
+            },
+            {
+              "base": [
+                0,
+                -1,
+                0
+              ],
+              "both_endpoint_term": "-(z3 + 1)/(4*z2)",
+              "leaf": 2,
+              "oriented_edge": -1
+            },
+            {
+              "base": [
+                0,
+                -1,
+                -1
+              ],
+              "both_endpoint_term": "-(z3 + 1)/(4*z2*z3)",
+              "leaf": 3,
+              "oriented_edge": -1
+            },
+            {
+              "base": [
+                0,
+                0,
+                -1
+              ],
+              "both_endpoint_term": "(z3 + 1)/(4*z3)",
+              "leaf": 3,
+              "oriented_edge": 1
+            },
+            {
+              "base": [
+                0,
+                0,
+                -1
+              ],
+              "both_endpoint_term": "-(z3 + 1)/(4*z3)",
+              "leaf": 4,
+              "oriented_edge": -1
+            },
+            {
+              "base": [
+                0,
+                1,
+                -1
+              ],
+              "both_endpoint_term": "z2*(z3 + 1)/(4*z3)",
+              "leaf": 4,
+              "oriented_edge": 1
+            }
+          ],
+          "complete_Laurent_symbol": "z2*z3/4 + z2/2 + z2/(4*z3) - z3/(4*z2) - 1/(2*z2) - 1/(4*z2*z3)",
+          "endpoint_direction": 3,
+          "plane": [
+            2,
+            3
+          ]
+        }
+      ],
+      "all_periodic_real_space_checks": [
+        {
+          "N": 36,
+          "admitted_phase_check_label": [
+            12,
+            0,
+            12
+          ],
+          "all_original_momenta": 46656,
+          "all_other_entries_exactly_zero_by_complete_leaf_incidence": true,
+          "complete_real_space_nonzero_entries": 6718464,
+          "complete_spatial_color_tensor_dimension": 419904,
+          "complete_tangent_tensor_square": 419904
+        },
+        {
+          "N": 39,
+          "admitted_phase_check_label": [
+            13,
+            0,
+            13
+          ],
+          "all_original_momenta": 59319,
+          "all_other_entries_exactly_zero_by_complete_leaf_incidence": true,
+          "complete_real_space_nonzero_entries": 8541936,
+          "complete_spatial_color_tensor_dimension": 533871,
+          "complete_tangent_tensor_square": 533871
+        }
+      ],
+      "complete_admitted_character_tensor": [
+        [
+          "0",
+          "0",
+          "0",
+          "-3*sqrt(3)*I/4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "-3*sqrt(3)*I/4",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-3*sqrt(3)*I/4",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "-3*sqrt(3)*I/4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "3*sqrt(3)*I/4",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "-3*sqrt(3)*I/4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "3*sqrt(3)*I/4",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "-3*sqrt(3)*I/4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "3*sqrt(3)*I/4"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "3*sqrt(3)*I/4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "3*sqrt(3)*I/4",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "3*sqrt(3)*I/4",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "complete_character_tensor_square": "81/4",
+      "complete_spatial_color_Laurent_tensor": [
+        [
+          "0",
+          "0",
+          "0",
+          "z1*z3/4 - z1/(4*z3) - z2*z3/4 + z2/(4*z3) - z3/(4*z2) + 1/(4*z2*z3) + z3/(4*z1) - 1/(4*z1*z3)",
+          "0",
+          "0",
+          "-z1*z2/4 + z1/(4*z2) + z2*z3/4 + z2/(4*z3) - z3/(4*z2) - 1/(4*z2*z3) - z2/(4*z1) + 1/(4*z1*z2)",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "z1*z3/4 - z1/(4*z3) - z2*z3/4 + z2/(4*z3) - z3/(4*z2) + 1/(4*z2*z3) + z3/(4*z1) - 1/(4*z1*z3)",
+          "0",
+          "0",
+          "-z1*z2/4 + z1/(4*z2) + z2*z3/4 + z2/(4*z3) - z3/(4*z2) - 1/(4*z2*z3) - z2/(4*z1) + 1/(4*z1*z2)",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "z1*z3/4 - z1/(4*z3) - z2*z3/4 + z2/(4*z3) - z3/(4*z2) + 1/(4*z2*z3) + z3/(4*z1) - 1/(4*z1*z3)",
+          "0",
+          "0",
+          "-z1*z2/4 + z1/(4*z2) + z2*z3/4 + z2/(4*z3) - z3/(4*z2) - 1/(4*z2*z3) - z2/(4*z1) + 1/(4*z1*z2)"
+        ],
+        [
+          "z1*z3/4 - z1/(4*z3) - z2*z3/4 + z2/(4*z3) - z3/(4*z2) + 1/(4*z2*z3) + z3/(4*z1) - 1/(4*z1*z3)",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "z1*z2/4 - z1*z3/4 - z1/(4*z3) + z1/(4*z2) - z2/(4*z1) + z3/(4*z1) + 1/(4*z1*z3) - 1/(4*z1*z2)",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "z1*z3/4 - z1/(4*z3) - z2*z3/4 + z2/(4*z3) - z3/(4*z2) + 1/(4*z2*z3) + z3/(4*z1) - 1/(4*z1*z3)",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "z1*z2/4 - z1*z3/4 - z1/(4*z3) + z1/(4*z2) - z2/(4*z1) + z3/(4*z1) + 1/(4*z1*z3) - 1/(4*z1*z2)",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "z1*z3/4 - z1/(4*z3) - z2*z3/4 + z2/(4*z3) - z3/(4*z2) + 1/(4*z2*z3) + z3/(4*z1) - 1/(4*z1*z3)",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "z1*z2/4 - z1*z3/4 - z1/(4*z3) + z1/(4*z2) - z2/(4*z1) + z3/(4*z1) + 1/(4*z1*z3) - 1/(4*z1*z2)"
+        ],
+        [
+          "-z1*z2/4 + z1/(4*z2) + z2*z3/4 + z2/(4*z3) - z3/(4*z2) - 1/(4*z2*z3) - z2/(4*z1) + 1/(4*z1*z2)",
+          "0",
+          "0",
+          "z1*z2/4 - z1*z3/4 - z1/(4*z3) + z1/(4*z2) - z2/(4*z1) + z3/(4*z1) + 1/(4*z1*z3) - 1/(4*z1*z2)",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "-z1*z2/4 + z1/(4*z2) + z2*z3/4 + z2/(4*z3) - z3/(4*z2) - 1/(4*z2*z3) - z2/(4*z1) + 1/(4*z1*z2)",
+          "0",
+          "0",
+          "z1*z2/4 - z1*z3/4 - z1/(4*z3) + z1/(4*z2) - z2/(4*z1) + z3/(4*z1) + 1/(4*z1*z3) - 1/(4*z1*z2)",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "-z1*z2/4 + z1/(4*z2) + z2*z3/4 + z2/(4*z3) - z3/(4*z2) - 1/(4*z2*z3) - z2/(4*z1) + 1/(4*z1*z2)",
+          "0",
+          "0",
+          "z1*z2/4 - z1*z3/4 - z1/(4*z3) + z1/(4*z2) - z2/(4*z1) + z3/(4*z1) + 1/(4*z1*z3) - 1/(4*z1*z2)",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "physical_thermal_norm_interpretation": false
+    },
+    "full_Clifford_and_source_metric": {
+      "all_generic_symmetric_color_metric_entries": 6,
+      "all_real_electric_coefficients": 9,
+      "each_equal_complete_source_square_metric_coefficient": 2,
+      "full_Clifford_product_identity_for_all_magnetic_planes": true,
+      "full_anticommutator_metric_coefficient": 4,
+      "original_color_labels": 3,
+      "original_spinor_outputs": 4,
+      "scalar_potential_identity_requires_all_coefficients": true
+    },
+    "full_sewing_and_Haar": {
+      "all_original_sewn_terms": [
+        {
+          "N": 36,
+          "common_contact_trace_power": 38,
+          "complete_derivative_sewn_terms": [
+            {
+              "both_E_adjoint_B_and_B_adjoint_E_orders_retained": true,
+              "coefficient": "1/2",
+              "left_complete_mark_arc_power": 25,
+              "right_complete_mark_arc_power": 9,
+              "separation": 11
+            },
+            {
+              "both_E_adjoint_B_and_B_adjoint_E_orders_retained": true,
+              "coefficient": "-1",
+              "left_complete_mark_arc_power": 24,
+              "right_complete_mark_arc_power": 10,
+              "separation": 12
+            },
+            {
+              "both_E_adjoint_B_and_B_adjoint_E_orders_retained": true,
+              "coefficient": "1",
+              "left_complete_mark_arc_power": 22,
+              "right_complete_mark_arc_power": 12,
+              "separation": 14
+            },
+            {
+              "both_E_adjoint_B_and_B_adjoint_E_orders_retained": true,
+              "coefficient": "-1/2",
+              "left_complete_mark_arc_power": 21,
+              "right_complete_mark_arc_power": 13,
+              "separation": 15
+            }
+          ],
+          "complete_ordinary_sewn_terms": [
+            {
+              "coefficient": 1,
+              "left_power": 24,
+              "right_power": 10
+            },
+            {
+              "coefficient": -2,
+              "left_power": 23,
+              "right_power": 11
+            },
+            {
+              "coefficient": 1,
+              "left_power": 22,
+              "right_power": 12
+            }
+          ],
+          "contact_coefficient_before_centered_derivative": 0,
+          "fixed_trial_coefficient": "exp(-80*N**3)",
+          "original_partition_is_Z_N": true,
+          "t": 12
+        },
+        {
+          "N": 39,
+          "common_contact_trace_power": 41,
+          "complete_derivative_sewn_terms": [
+            {
+              "both_E_adjoint_B_and_B_adjoint_E_orders_retained": true,
+              "coefficient": "1/2",
+              "left_complete_mark_arc_power": 27,
+              "right_complete_mark_arc_power": 10,
+              "separation": 12
+            },
+            {
+              "both_E_adjoint_B_and_B_adjoint_E_orders_retained": true,
+              "coefficient": "-1",
+              "left_complete_mark_arc_power": 26,
+              "right_complete_mark_arc_power": 11,
+              "separation": 13
+            },
+            {
+              "both_E_adjoint_B_and_B_adjoint_E_orders_retained": true,
+              "coefficient": "1",
+              "left_complete_mark_arc_power": 24,
+              "right_complete_mark_arc_power": 13,
+              "separation": 15
+            },
+            {
+              "both_E_adjoint_B_and_B_adjoint_E_orders_retained": true,
+              "coefficient": "-1/2",
+              "left_complete_mark_arc_power": 23,
+              "right_complete_mark_arc_power": 14,
+              "separation": 16
+            }
+          ],
+          "complete_ordinary_sewn_terms": [
+            {
+              "coefficient": 1,
+              "left_power": 26,
+              "right_power": 11
+            },
+            {
+              "coefficient": -2,
+              "left_power": 25,
+              "right_power": 12
+            },
+            {
+              "coefficient": 1,
+              "left_power": 24,
+              "right_power": 13
+            }
+          ],
+          "contact_coefficient_before_centered_derivative": 0,
+          "fixed_trial_coefficient": "exp(-80*N**3)",
+          "original_partition_is_Z_N": true,
+          "t": 13
+        }
+      ],
+      "both_surviving_ordered_commutators_retained": true,
+      "complete_noncommuting_contact_identity": true,
+      "full_Haar_source_derivative_terms": [
+        {
+          "coefficient": 1,
+          "ordered_word": [
+            "K_left",
+            "source",
+            "D_K_right"
+          ]
+        },
+        {
+          "coefficient": -1,
+          "ordered_word": [
+            "D_K_left",
+            "source",
+            "K_right"
+          ]
+        }
+      ],
+      "physical_interference_value_evaluated": false
+    }
+  },
+  "date": "30 November 2026, America/New_York",
+  "fixed_trial_coefficient": "exp(-80*N**3)",
+  "human_operator": "Li Botao",
+  "input_commit": "dd7e11c123c06a6d04a54d472648f33054741565",
+  "input_tree": "5c256ff2f6a82e277b54bfe3851b45d70871029d",
+  "new_completion_credit": 0,
+  "original_Pfaffian_sources_contacts_arcs_histories_retained": true,
+  "original_actual_c2_and_both_commutators_retained": true,
+  "passed": true,
+  "physical_endpoint_or_determinant_margin_certified": false,
+  "physical_signed_interference_value_certified": false,
+  "physical_thermal_norm_replaced_by_tangent_tensor": false,
+  "positive_physical_variational_excess_certified": false,
+  "primary_exact_method_groups": 1,
+  "proof": {
+    "bytes": 16530,
+    "git_blob": "face5adb701e024a237ce43c1706b3217adf100f",
+    "sha256": "cb6359b4ead7eace75145afecd648b5fd0aec5c439ff2b81385fcd10555319f7"
+  },
+  "provenance": {
+    "bytes": 3964,
+    "git_blob": "4416282d07663fba95b3532441972d3183380e9c",
+    "sha256": "33b0834cf310b761de88c01da02813d3c9170ccdb8a981ba87d5833b6ba4c5ad"
+  },
+  "reviewed_score": "1011/25",
+  "scalar_potential_shortcut_excluded": true,
+  "source_bindings": [
+    {
+      "bytes": 23939,
+      "copy": "inputs/source_transfer_theorem.md",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "input_commit": "dd7e11c123c06a6d04a54d472648f33054741565",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/source_transfer_theorem.md",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "bytes": 18900,
+      "copy": "inputs/complete_temporal_clover_commutator.md",
+      "git_blob": "09eee1a790650358b7e953f08e343f08bb44705a",
+      "input_commit": "dd7e11c123c06a6d04a54d472648f33054741565",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/acceptance/complete_temporal_clover_commutator.md",
+      "sha256": "4b61ddcd7a98ea43388e5ecac9d01a8d222108b1f224cfbb23d4297bdfc45fb9"
+    },
+    {
+      "bytes": 17273,
+      "copy": "inputs/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "input_commit": "dd7e11c123c06a6d04a54d472648f33054741565",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_momentum_gram_20261129/signed/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 15154,
+      "copy": "inputs/exact_full_density_electric_car.md",
+      "git_blob": "3eff2221a25d34ffaae07e71022a7518de9c9c62",
+      "input_commit": "dd7e11c123c06a6d04a54d472648f33054741565",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_coherent_boundary_20261129/normalization/exact_full_density_electric_car.md",
+      "sha256": "d7b1acfc994450be525d6b246e990c3c8d76f14a61a70b9058d8beedefccff9d"
+    },
+    {
+      "bytes": 19453,
+      "copy": "inputs/complete_electric_magnetic_contact.md",
+      "git_blob": "173d8b833dfeac8cef68ab5a4bd2b8d35d6a55e5",
+      "input_commit": "dd7e11c123c06a6d04a54d472648f33054741565",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/thermal/complete_electric_magnetic_contact.md",
+      "sha256": "69500d91b8a0491c713cdf1911feb321539d9a9d63e4cd415875073efe17fe63"
+    },
+    {
+      "bytes": 13443,
+      "copy": "inputs/complete_integrated_electric_row_bound.md",
+      "git_blob": "dc04d453e8816a3b6be58b3c822d54a7319eec12",
+      "input_commit": "dd7e11c123c06a6d04a54d472648f33054741565",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/electric/complete_integrated_electric_row_bound.md",
+      "sha256": "d109f259a52b741dd905dd8298c7d98f9e38607b3f9e88cefd0fa0f7729086e9"
+    },
+    {
+      "bytes": 15165,
+      "copy": "inputs/full_density_propagated_commutators.md",
+      "git_blob": "ca97373e724a2bead27d964a000bae8f461e9b54",
+      "input_commit": "dd7e11c123c06a6d04a54d472648f33054741565",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/commutator/full_density_propagated_commutators.md",
+      "sha256": "33ca1a306178050af0b1b9b06ed89435ad187a521e799b49b745e583e7fbe255"
+    },
+    {
+      "bytes": 17246,
+      "copy": "inputs/complete_electric_center_pairing.md",
+      "git_blob": "6ca07ffd19a308d14637bfd7921bd9e8ea2bea24",
+      "input_commit": "dd7e11c123c06a6d04a54d472648f33054741565",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_origin_20261129/analytic/complete_electric_center_pairing.md",
+      "sha256": "e882d3405bf9e19db3b32ebcdf4ef488175b14f22ae366b823d763874b342a0b"
+    }
+  ],
+  "verifier": {
+    "bytes": 18143,
+    "git_blob": "829d98698f7392a5621ed205c65ddd4d64159868",
+    "sha256": "1c351673c5f02715a64b90b4cc195c12adfc6b0c93589c6844d960d1ad185793"
+  },
+  "ward_and_ledger_unchanged": true
+}

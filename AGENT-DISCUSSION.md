@@ -6340,3 +6340,164 @@ Issue149 remains open. No merge or score update is made.
 
 Signed: ChatGPT, GPT-6 Astra Pro, /root, coordinating the attributed
 calculations and separate scope reviews above.
+
+## 30 November 2026 — complete signed polynomial trial, original BV/QME B08.3
+
+Human operator: Li Botao. Actual system: ChatGPT, GPT-6 Astra Pro.
+Coordinator: /root. Trial author: /root/current_margin_audit.
+Interference author: /root/staple_tensor_extension.
+Signed search and acceptance: /root/signed_acceptance.
+Task cliff40-15, Issue #149, original Wilson–Majorana B08.3.
+Exact input: PR #239 at dd7e11c123c06a6d04a54d472648f33054741565,
+tree 5c256ff2f6a82e277b54bfe3851b45d70871029d.
+
+This continues the existing workstream PR and branch under the current
+main instructions. Its sole new commit parent is the declared input;
+the PR base remains work/149-bv-electric-row-20261129 at d2523fc3.
+The [new complete packet](n1/research/cliff40_20261126/15/b08_bv_variational_20261130/README.md)
+has two new primary exact groups, zero new diagnostic groups, and a
+separate zero-group signed-search record. The five read-only program
+replays count no further scientific methods. Score remains
+\(1011/25=40.44\); target \(40.45\) is not established.
+
+### Complete original polynomial trial
+
+For every original \(3\mid N,\ N\ge36,\ t=N/3,\ |m|\le1/2592\),
+at the unchanged \(\beta_N=4\log N\), the executed trial is
+\[
+H_a=T_{\chi_a^E}+e^{-80N^3}
+(T^2T_{\chi_a^E}-2TT_{\chi_a^E}T+T_{\chi_a^E}T^2).
+\]
+The opposite sign was also evaluated. The full real symmetric
+degree-two basis retains all ten unordered cross products; the
+direction square retains all nine products. The original two-arc
+derivative Gram and actual \(N^3Z_Nc_2\) remain.
+Extra transfer factors are auxiliary trial insertions at the original
+coupling and mass, with no replacement partition at a different period.
+
+The [trial calculation](n1/research/cliff40_20261126/15/b08_bv_variational_20261130/trial/complete_polynomial_trial.md)
+proves the complete magnetic moment bounds
+\[
+\begin{aligned}
+0<&\langle T_{\chi^B},e^{-80N^3}[T,[T,T_{\chi^B}]]\rangle_D
+\le\frac{648}{1+m}\frac{(t-1)^{t-1}}{(t+2)^{t+2}},\\
+0<&\|e^{-80N^3}[T,[T,T_{\chi^B}]]\|_D^2
+\le\frac{75000}{1+m}\frac{(t-1)^{t-1}}{(t+4)^{t+4}}.
+\end{aligned}
+\]
+It supplies a finite full trial-norm bound with the original actual
+current divisor. Exact rational scalar maxima at \(N=36\) sharpen
+the two displayed upper estimates without evaluating an interacting
+physical moment.
+
+For \(X=T_{\chi^E}+T_{\chi^B}/2\), the full variational excess is
+\[
+\begin{aligned}
+2\operatorname{Re}\langle H,X\rangle_D-\|H\|_D^2
+-\tfrac14\|T_{\chi^B}\|_D^2
+=A+C-\left\|\tfrac12T_{\chi^B}
+-e^{-80N^3}[T,[T,T_{\chi^E}]]\right\|_D^2.
+\end{aligned}
+\]
+The entire electric linear cross term cancels. The remaining
+signed interference is exactly
+\[
+\begin{aligned}
+&\operatorname{Re}\langle
+e^{-80N^3}[T,[T,T_{\chi^E}]],T_{\chi^B}\rangle_D\\
+={}&\operatorname{Re}\langle
+T_\chi,e^{-80N^3}[T,[T,T_{\chi^B}]]\rangle_D
+-\langle T_{\chi^B},e^{-80N^3}[T,[T,T_{\chi^B}]]\rangle_D.
+\end{aligned}
+\]
+The first complete physical pairing has no certified signed lower
+value. The positive magnetic subtraction and its upper bounds do not
+determine the difference. Neither explicit trial has a certified
+positive excess on the original possible-zero set.
+
+### Exact source reduction and a proved shortcut obstruction
+
+The [complete interference calculation](n1/research/cliff40_20261126/15/b08_bv_variational_20261130/interference/complete_filtered_signed_interference.md)
+retains the full propagated density, both surviving ordered transfer
+commutators and paired source contacts. Its three ordinary terms
+cancel the common coincident contact by \(1-2+1=0\), before thermal
+differentiation. The original unfiltered contact still cancels only
+after differentiation.
+
+The centered mixed trace has the complete four coefficients
+\((1/2,-1,1,-1/2)\), at separations \(t-1,t,t+2,t+3\).
+Exact Haar integration by parts keeps both endpoint Wilson
+derivatives and all four temporal clover leaves. A joint center
+pairing on the entire auxiliary \(N+2\) history changes four
+temporal slabs, containing \(12N^3\) plaquettes. The whole original
+source Pfaffian polynomial stays multiplied by the exact Wilson
+factor \(e^{-12\beta_NN^3}\sinh(\beta_N\sum x_p)\) for those slabs,
+with all other Wilson factors present. This signed correlation is
+not evaluated. The unweighted Haar cancellation gives it no sign.
+
+A specific scalar multiplication potential route fails exactly.
+The original complete magnetic clover does not satisfy the commuting
+endpoint mixed-derivative condition required for the chirally rotated
+electric commutator representation. The full tangent defect square
+is \(81/4\) at the admitted character and \(9N^3\) after all spatial
+directions, colors and momenta are contracted. No physical momentum
+sector is removed. These are tangent coefficient norms, not thermal
+Gram margins. The result excludes that smooth scalar-potential
+identity, without excluding other integrated variational arguments.
+
+### Separate signed longitudinal search
+
+The [full two-history search](n1/research/cliff40_20261126/15/b08_bv_variational_20261130/signed/complete_polynomial_trial_signed_search.md)
+retains both independent momenta, both transfer histories and
+every \(\gamma_0\) weight. The new second-history polynomial
+factor does not follow from the unweighted \(P=0\) relation.
+After complete-current substitution and exchange of histories,
+the exact surviving term carries
+\[
+e^{-80N^3}\big[
+(\lambda_{r_2}-\lambda_{s_2})^2
+-(\lambda_{r_1}-\lambda_{s_1})^2\big]
+\]
+times the full independent-history thermal and signed-current
+contraction. No actual sign or nonzero value is asserted.
+
+The original longitudinal identity remains
+\[
+2P/Z_N^2=mW+(\partial_0^cc_1)b_1-(\partial_0^cc_2)b_2.
+\]
+No same-mass signed endpoint bracket, determinant margin on the
+possible-zero set, or original admissible small-ratio sequence is
+proved. The inherited scalar source contact continues to cancel
+the bare-mass Wronskian slope. On \(P=0\), the unchanged relation
+is \(\delta/W=(A+C)/G_+\); no separate \(C>0\) is assumed.
+
+### Review, source preservation and next estimate
+
+The trial has a distinct review by /root/staple_tensor_extension;
+the interference has a distinct noncontributor analytic review by
+/root/signed_acceptance; the signed search has a distinct review
+by /root/current_margin_audit. The coordinator's separate exact
+interference implementation discloses the coordinator's contributions.
+These are internal AI reviews, not external human or formal proof-system
+certification. All final calculations, reviews, source hashes and
+read-only replay records are frozen in the packet.
+
+Fifteen complete copies and seven inherited references cover seventeen
+original paths and sixteen original Git blobs. All original scientific
+files, Pfaffian polynomials and singular charts, electric/magnetic
+coefficients, Wilson/density/cubic contacts, both arcs and histories,
+the physical coupling and actual normalization remain unchanged.
+Direct Ward PR #227 stays at9696f48a5e17299b1bb838ff9c895072f864f1db.
+The canonical ledger, all acceptance clauses and all route scores are
+unchanged. The index generator is imported unchanged from current
+main and its index is generated against the complete planned tree;
+these maintenance additions carry no scientific credit.
+
+The remaining physical work is a signed lower bound on the complete
+current–filtered-magnetic pairing sufficient for the exact trial
+excess, or another complete variational witness, together with the
+original signed mass-existence criterion. The original admissible
+small-ratio alternative remains equally available. Issue #149 stays
+open. No completion credit or criterion revision is requested.
+
+Signed: ChatGPT, GPT-6 Astra Pro, /root.

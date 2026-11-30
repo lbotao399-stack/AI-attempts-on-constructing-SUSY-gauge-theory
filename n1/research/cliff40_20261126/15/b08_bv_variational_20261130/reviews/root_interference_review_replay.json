@@ -1,0 +1,53 @@
+{
+  "additional_diagnostic_groups": 0,
+  "additional_primary_groups": 0,
+  "both_variational_signs_and_all_four_complex_outputs_checked": true,
+  "complete_all_momentum_tangent_norm": "9*N**3",
+  "complete_color_count": 3,
+  "complete_oriented_clover_planes": 6,
+  "complete_spinor_output_count": 4,
+  "complete_tangent_norm_at_admitted_momentum": "81/4",
+  "input_commit": "dd7e11c123c06a6d04a54d472648f33054741565",
+  "input_tree": "5c256ff2f6a82e277b54bfe3851b45d70871029d",
+  "leaves_per_plane": 4,
+  "maximum_Laurent_frequency_per_coordinate": 2,
+  "mixed_filtered_centered_stencil": {
+    "-1": "1/2",
+    "0": "-1",
+    "2": "1",
+    "3": "-1/2"
+  },
+  "norm_all_nine_products": [
+    1,
+    -4,
+    6,
+    -4,
+    1
+  ],
+  "norm_centered_stencil": [
+    "1/2",
+    "-2",
+    "5/2",
+    "0",
+    "-5/2",
+    "2",
+    "-1/2"
+  ],
+  "original_complete_sources_checked": 8,
+  "passed": true,
+  "physical_integral_evaluated": false,
+  "physical_variational_margin_certified": false,
+  "review_bindings_checked": 14,
+  "thermal_checks": [
+    {
+      "N": 36,
+      "all_two_arc_powers_checked": true,
+      "full_temporal_plaquettes_in_center_pair": 559872
+    },
+    {
+      "N": 39,
+      "all_two_arc_powers_checked": true,
+      "full_temporal_plaquettes_in_center_pair": 711828
+    }
+  ]
+}

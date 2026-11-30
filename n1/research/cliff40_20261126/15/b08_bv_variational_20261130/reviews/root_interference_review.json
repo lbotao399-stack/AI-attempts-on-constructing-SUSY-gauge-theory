@@ -1,0 +1,110 @@
+{
+  "additional_diagnostic_groups": 0,
+  "additional_primary_groups": 0,
+  "author_independent_analytic_scope_review": "reviews/signed_acceptance_interference_scope.md",
+  "bindings": [
+    {
+      "bytes": 16530,
+      "git_blob": "face5adb701e024a237ce43c1706b3217adf100f",
+      "path": "interference/complete_filtered_signed_interference.md",
+      "sha256": "cb6359b4ead7eace75145afecd648b5fd0aec5c439ff2b81385fcd10555319f7"
+    },
+    {
+      "bytes": 18143,
+      "git_blob": "829d98698f7392a5621ed205c65ddd4d64159868",
+      "path": "interference/verify_complete_filtered_signed_interference.py",
+      "sha256": "1c351673c5f02715a64b90b4cc195c12adfc6b0c93589c6844d960d1ad185793"
+    },
+    {
+      "bytes": 3964,
+      "git_blob": "4416282d07663fba95b3532441972d3183380e9c",
+      "path": "interference/source_provenance.json",
+      "sha256": "33b0834cf310b761de88c01da02813d3c9170ccdb8a981ba87d5833b6ba4c5ad"
+    },
+    {
+      "bytes": 31835,
+      "git_blob": "0caa0df3d0ca54c5f838d6cb72f24a81ff759df4",
+      "path": "interference/complete_filtered_signed_interference_receipt.json",
+      "sha256": "5f582938a8058620d26dba46afc4d3f0f98179287fd875c9612b0a3ad21870e4"
+    },
+    {
+      "bytes": 23939,
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "path": "interference/inputs/source_transfer_theorem.md",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "bytes": 18900,
+      "git_blob": "09eee1a790650358b7e953f08e343f08bb44705a",
+      "path": "interference/inputs/complete_temporal_clover_commutator.md",
+      "sha256": "4b61ddcd7a98ea43388e5ecac9d01a8d222108b1f224cfbb23d4297bdfc45fb9"
+    },
+    {
+      "bytes": 17273,
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "path": "interference/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 15154,
+      "git_blob": "3eff2221a25d34ffaae07e71022a7518de9c9c62",
+      "path": "interference/inputs/exact_full_density_electric_car.md",
+      "sha256": "d7b1acfc994450be525d6b246e990c3c8d76f14a61a70b9058d8beedefccff9d"
+    },
+    {
+      "bytes": 19453,
+      "git_blob": "173d8b833dfeac8cef68ab5a4bd2b8d35d6a55e5",
+      "path": "interference/inputs/complete_electric_magnetic_contact.md",
+      "sha256": "69500d91b8a0491c713cdf1911feb321539d9a9d63e4cd415875073efe17fe63"
+    },
+    {
+      "bytes": 13443,
+      "git_blob": "dc04d453e8816a3b6be58b3c822d54a7319eec12",
+      "path": "interference/inputs/complete_integrated_electric_row_bound.md",
+      "sha256": "d109f259a52b741dd905dd8298c7d98f9e38607b3f9e88cefd0fa0f7729086e9"
+    },
+    {
+      "bytes": 15165,
+      "git_blob": "ca97373e724a2bead27d964a000bae8f461e9b54",
+      "path": "interference/inputs/full_density_propagated_commutators.md",
+      "sha256": "33ca1a306178050af0b1b9b06ed89435ad187a521e799b49b745e583e7fbe255"
+    },
+    {
+      "bytes": 17246,
+      "git_blob": "6ca07ffd19a308d14637bfd7921bd9e8ea2bea24",
+      "path": "interference/inputs/complete_electric_center_pairing.md",
+      "sha256": "e882d3405bf9e19db3b32ebcdf4ef488175b14f22ae366b823d763874b342a0b"
+    },
+    {
+      "bytes": 5582,
+      "git_blob": "c27879feb90d25e403cc58a0f7c2491c95e984d5",
+      "path": "reviews/root_interference_review.md",
+      "sha256": "20ed359e0bd6a992eb2e076d7faa9f2f5b93ed395b507e2cc676744620e188d2"
+    },
+    {
+      "bytes": 11677,
+      "git_blob": "18098820a3513ad108080926ae957a7a938f737f",
+      "path": "reviews/verify_root_interference_review.py",
+      "sha256": "de5e7a7d02d6ffb2ec99b879fef4276846aab92787f2033ac7228fb655437932"
+    }
+  ],
+  "coordinator_authorship_contributions": [
+    "Suggested the fixed exponential trial coefficient",
+    "Independently derived complete four-leaf endpoint phases",
+    "Suggested reporting the whole contracted defect and checked its all-momentum sum"
+  ],
+  "human_operator": "Li Botao",
+  "input_commit": "dd7e11c123c06a6d04a54d472648f33054741565",
+  "input_tree": "5c256ff2f6a82e277b54bfe3851b45d70871029d",
+  "new_completion_credit": 0,
+  "passed": true,
+  "physical_endpoint_or_determinant_margin_certified": false,
+  "physical_signed_interference_value_certified": false,
+  "physical_variational_margin_certified": false,
+  "review_date": "30 November 2026, America/New_York",
+  "review_kind": "Coordinating calculation review with separately implemented arithmetic and disclosed scientific contributions; the named separate noncontributor performs the author-independent analytic scope review.",
+  "reviewed_author": "ChatGPT, GPT-6 Astra Pro, /root/staple_tensor_extension",
+  "reviewed_score": "1011/25",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root",
+  "thermal_Gram_replaced_by_tangent_norm": false
+}

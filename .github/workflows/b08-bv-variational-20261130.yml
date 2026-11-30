@@ -1,0 +1,38 @@
+name: B08 complete signed variational trial
+
+on:
+  pull_request:
+    paths:
+      - 'n1/research/cliff40_20261126/15/b08_bv_variational_20261130/**'
+      - '.github/workflows/b08-bv-variational-20261130.yml'
+      - 'n1/research/INDEX.md'
+      - 'docs/maintenance/research_index.py'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  variational:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out the published head
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - name: Use the validated Python version
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.12'
+      - name: Install the pinned exact algebra dependencies
+        run: python -m pip install 'sympy==1.14.0' 'mpmath==1.3.0'
+      - name: Verify the complete research index
+        run: python -I -B docs/maintenance/research_index.py --check
+      - name: Run exact signed variational proof gate
+        run: |
+          git rev-parse HEAD
+          git rev-parse 'HEAD^{tree}'
+          python -I -B n1/research/cliff40_20261126/15/b08_bv_variational_20261130/verify_packet.py --replay
+          git diff --exit-code
