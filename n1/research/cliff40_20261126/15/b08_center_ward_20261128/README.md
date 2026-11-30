@@ -5,6 +5,12 @@ Issue [149](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-
 
 Take the [original clover and action](../../../stage30_20261124/wilson/ward/current_and_ward.md), with periodic links, antiperiodic temporal gluino, the entire signed Majorana measure and the full spinor probe. Here $N$ is the period, $3\mid N$, $N\ge36$, and the centered sink times are $t=N/3$ and $t\pm1$. The identities apply at the physical $\beta=4\log N$ and throughout the original mass cap. The raw Berezin identities apply to all real masses.
 
+## Physical transfer energies and the Ward sign
+
+On compatible even mesobox tilings the physical even-to-odd energy difference satisfies $\liminf_N\beta[\log(\Lambda_+/\Lambda_-)-m]\ge b_{\rm pole}$ uniformly for $-b/\beta\le m\le0$, each fixed $b<b_{\rm pole}$. At $m=-12/(25\beta)$ the scaled lower limit exceeds $21257112/10^7$. Changing any of the three spatial spin signs changes the ground energy by at most $e^{-\kappa\beta^2}$ for some $\kappa>0$. All source bounds include the physical Pfaffian zeros. [Derivation](physical_period/subpole_winding.md) · [Independent review](reviews/subpole_winding_scope.md)
+
+At $m=1/2592$ the original two-history numerator and determinant are positive at every diverging separation $u\le\beta^p$ for fixed $0<p<1/352$. The minority spin plane satisfies $G_{\sigma,22}(N/3)\le C_m g^2 N^{-1}(1+m+1/(4\beta))^{-N/3}$. Its size relative to the dominant plane at this separation remains open. [Positive-endpoint review](reviews/positive_endpoint_window_scope.md) · [Minority susceptibility](reviews/critical_spin_susceptibility.md) · [Time-sheet filters and exact certificates](reviews/positive_threshold_transfer_filter.md)
+
 ## Second October blocking step on individual fine fields
 
 At fixed convolution order $J$ and a viable choice of cutoffs, the conditional mean second lift is uniformly positive on every fine input. The explicit lower bound at $J=4$ is $1/3924149630400$. At physical outgoing stiffness, the sampled second lift itself has a cutoff-independent lower bound outside an event of probability at most $N^{-p}$ for any prescribed $p>0$, uniformly in the fine field. This includes negative masses tending to zero. For a parallel neutral colour with positive contractible orientation, the stronger floor $1/72+1/50000$ holds for the mean at $z\ge339/100$. For nonnegative bare mass, every positive inverse moment of the sampled matrix is bounded under the full outgoing law. [Inverse moments](physical_period/second_inverse_moments.md)

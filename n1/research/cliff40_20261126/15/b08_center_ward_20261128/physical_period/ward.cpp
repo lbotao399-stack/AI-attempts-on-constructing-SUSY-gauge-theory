@@ -240,7 +240,8 @@ void measure(const Lattice& l,double m,double tol,int limit,int spatial_site,dou
     std::array<std::array<C,2>,3> traces{};
     std::array<double,3> error_factors{};
     std::optional<ProjectedPlanes> planes;
-    if (std::getenv("WARD_PLANE_GRAM")) planes.emplace();
+    if (const char* readout=std::getenv("WARD_PLANE_GRAM"))
+        planes.emplace(l.side,std::string(readout)=="all");
     for(int col=0;col<4;++col) {
         Field b(l.volume),x(l.volume);
         #pragma omp parallel for schedule(static)

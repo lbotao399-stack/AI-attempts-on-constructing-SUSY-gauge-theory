@@ -5,8 +5,13 @@ struct ProjectedPlanes {
         double residual_factor = 0;
         ward_cert::Complex enclosure{};
     };
-    // Indices select external spin, lag shift, sink plane group and source plane group.
-    Entry entries[2][3][2][2]{};
+    int first_shift;
+    // Measured lag, external spin, sink plane group, source plane group.
+    using SpinPlanes = std::array<std::array<std::array<Entry,2>,2>,2>;
+    std::vector<SpinPlanes> entries;
+
+    ProjectedPlanes(int side,bool all_times)
+        :first_shift(all_times ? -side/3 : -1), entries(all_times ? side : 3) {}
 
     static C electric(int row, int col, int color, const std::array<Quaternion,6>& leaves) {
         C temporal_current = curvature_entry(row,col,color,1,leaves);
@@ -30,20 +35,21 @@ struct ProjectedPlanes {
                   << ' ' << electric_solve.residual << ' ' << electric_solve.source_norm << std::endl;
         const int spin_block = col < 2 ? 0 : 1;
         if (cert) {
-            const auto bounds = cert->projected_column(grid,col,full,electric_solution);
-            for (int lag=0; lag<3; ++lag) for (int sink=0; sink<2; ++sink)
+            const auto bounds = cert->projected_column(grid,col,full,electric_solution,
+                                                       first_shift,static_cast<int>(entries.size()));
+            for (std::size_t lag=0; lag<entries.size(); ++lag) for (int sink=0; sink<2; ++sink)
                 for (int source=0; source<2; ++source) {
-                    auto& box = entries[spin_block][lag][sink][source].enclosure;
+                    auto& box = entries[lag][spin_block][sink][source].enclosure;
                     box = box + bounds[lag][sink][source];
                 }
         }
         // The minus external spin carries the coherent-adjoint sign.
         const int sigma = col < 2 ? 1 : -1;
-        for (int shift=-1; shift<=1; ++shift) for (int sink=0; sink<2; ++sink) {
+        for (std::size_t lag=0; lag<entries.size(); ++lag) for (int sink=0; sink<2; ++sink) {
             double electric_real=0, electric_imag=0, magnetic_real=0, magnetic_imag=0, sink_square=0;
             #pragma omp parallel for reduction(+:electric_real,electric_imag,magnetic_real,magnetic_imag,sink_square) schedule(static)
             for (int space=0; space<spatial_volume; ++space) {
-                int site = space*grid.side + grid.side/3 + shift;
+                int site = space*grid.side + grid.side/3 + first_shift + static_cast<int>(lag);
                 auto leaves = field_strength(grid,site);
                 for (int spin=0; spin<4; ++spin) for (int color=0; color<3; ++color) {
                     const int i = 3*spin + color;
@@ -59,7 +65,7 @@ struct ProjectedPlanes {
                     sink_square += std::norm(row);
                 }
             }
-            auto& pair = entries[spin_block][shift+1][sink];
+            auto& pair = entries[lag][spin_block][sink];
             pair[0].value += C(electric_real,electric_imag);
             pair[1].value += C(magnetic_real,magnetic_imag);
             const double sink_norm = std::sqrt(sink_square);
@@ -70,9 +76,10 @@ struct ProjectedPlanes {
 
     void print(double mass, bool certified) const {
         const char* planes[] = {"E","B"};
-        for (int spin=0; spin<2; ++spin) for (int shift=-1; shift<=1; ++shift)
+        for (int spin=0; spin<2; ++spin) for (std::size_t lag=0; lag<entries.size(); ++lag)
             for (int sink=0; sink<2; ++sink) for (int source=0; source<2; ++source) {
-                const Entry& entry = entries[spin][shift+1][sink][source];
+                const int shift=first_shift+static_cast<int>(lag);
+                const Entry& entry = entries[lag][spin][sink][source];
                 if (!std::isfinite(entry.value.real()) || !std::isfinite(entry.value.imag()) ||
                     !std::isfinite(entry.residual_factor))
                     throw std::runtime_error("Nonfinite projected plane entry");

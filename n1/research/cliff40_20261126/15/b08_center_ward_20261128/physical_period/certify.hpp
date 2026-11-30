@@ -342,11 +342,15 @@ public:
         ++next_column;
     }
 
-    using PlaneBounds=std::array<std::array<std::array<Complex,2>,2>,3>;
+    using PlaneBounds=std::vector<std::array<std::array<Complex,2>,2>>;
 
     // Enclose each ordered contraction on the normalized-link field. add_column
     // has already certified the full-source vector on this grid and mass range.
-    PlaneBounds projected_column(const Lattice& l,int col,const Field& full,const Field& electric) const {
+    PlaneBounds projected_column(const Lattice& l,int col,const Field& full,const Field& electric,
+                                 int first_shift=-1,int count=3) const {
+        const int first_time=l.side/3+first_shift;
+        if(first_time<0 || first_time>=l.side || count<1 || count>l.side-first_time)
+            throw std::runtime_error("Invalid projected sink times");
         if (grid!=&l || col<0 || col>=4 || next_column!=col+1 ||
             full.size()!=static_cast<std::size_t>(l.volume) || electric.size()!=full.size() ||
             !environment_ok()) throw std::runtime_error("Invalid projected certificate input");
@@ -381,33 +385,42 @@ public:
         const double electric_residual=up(std::sqrt(squared));
         const double errors[]={up(inverse_bound*electric_residual),
                                up(inverse_bound*up(electric_residual+residuals[col]))};
-        PlaneBounds bounds{};
-        for(int shift=-1;shift<=1;++shift) for(int sink=0;sink<2;++sink) {
-            double row_squared=0;
-            auto& pair=bounds[shift+1][sink];
-            const int slice=shift<0 ? 2 : (shift>0 ? 3 : 1);
+        PlaneBounds bounds(count);
+        #pragma omp parallel for schedule(static) reduction(|:invalid)
+        for(int lag=0;lag<count;++lag) {
+            if(!environment_ok()) { invalid=1; continue; }
+            const int time=first_time+lag;
+            const int shift=first_shift+lag;
+            const int cached=time==0 ? 0 : (shift==-1 ? 2 : (shift==0 ? 1 : (shift==1 ? 3 : -1)));
+            std::array<double,2> row_squared{};
             for(int space=0;space<l.volume/l.side;++space) {
-                int site=space*l.side+l.side/3+shift;
-                for(int i=0;i<12;++i) {
-                    auto row=entry(slices[space][slice],0,col,i/3,i%3,sink);
+                int site=space*l.side+time;
+                Planes extra;
+                if(cached<0) extra=curvature(l,site);
+                const auto& leaves=cached<0 ? extra : slices[space][cached];
+                for(int sink=0;sink<2;++sink) for(int i=0;i<12;++i) {
+                    auto row=entry(leaves,0,col,i/3,i%3,sink);
                     if(col<2) row=-row;
-                    row_squared=up(row_squared+norm_squared_upper(row));
+                    row_squared[sink]=up(row_squared[sink]+norm_squared_upper(row));
                     const auto x=full[site][i], e=electric[site][i];
                     const Complex ef{Interval(e.real()),Interval(e.imag())};
                     const Complex mf=Complex{Interval(x.real()),Interval(x.imag())}-ef;
                     for(int source=0;source<2;++source) {
                         const auto v=source==0 ? ef : mf;
                         Complex term{row.re*v.re-row.im*v.im,row.re*v.im+row.im*v.re};
-                        pair[source]=pair[source]+term;
+                        auto& value=bounds[lag][sink][source];
+                        value=value+term;
                     }
                 }
             }
-            for(int source=0;source<2;++source) {
-                double radius=up(up(std::sqrt(row_squared))*errors[source]);
+            for(int sink=0;sink<2;++sink) for(int source=0;source<2;++source) {
+                double radius=up(up(std::sqrt(row_squared[sink]))*errors[source]);
                 Interval slack(-radius,radius);
-                pair[source]=pair[source]+Complex{slack,slack};
+                auto& value=bounds[lag][sink][source];
+                value=value+Complex{slack,slack};
             }
         }
+        if(invalid) throw std::runtime_error("Invalid projected sink environment");
         return bounds;
     }
 

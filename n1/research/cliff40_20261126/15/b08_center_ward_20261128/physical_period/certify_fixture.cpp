@@ -34,10 +34,11 @@ int main(int argc,char** argv) {
         Field x=field();
         cert.add_column(lattice,col,x);
         if(std::getenv("WARD_TEST_PLANES")) {
-            auto bounds=cert.projected_column(lattice,col,x,field());
-            for(int lag=0;lag<3;++lag) for(int sink=0;sink<2;++sink) for(int src=0;src<2;++src) {
+            const int first_shift=-lattice.side/3;
+            auto bounds=cert.projected_column(lattice,col,x,field(),first_shift,lattice.side);
+            for(int lag=0;lag<lattice.side;++lag) for(int sink=0;sink<2;++sink) for(int src=0;src<2;++src) {
                 auto box=bounds[lag][sink][src];
-                std::cout<<"test_plane "<<col<<" "<<lag-1<<" "<<sink<<" "<<src<<std::hexfloat
+                std::cout<<"test_plane "<<col<<" "<<first_shift+lag<<" "<<sink<<" "<<src<<std::hexfloat
                          <<" "<<box.re.lo<<" "<<box.re.hi<<" "<<box.im.lo<<" "<<box.im.hi<<std::defaultfloat<<"\n";
             }
         }

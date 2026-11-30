@@ -85,8 +85,8 @@ def fixture(path, side, mass_sign=1, projected=None):
         electric_solution = physical[:,4:]
         physical = physical[:,:4]
         magnetic = [f-e for f,e in zip(chi, electric)]
-        for shift in (-1, 0, 1):
-            t = side//3+shift
+        for t in range(side):
+            shift = t-side//3
             for sink, blade in enumerate((electric,magnetic)):
                 row = sp.Matrix(4,12,lambda i,j: blade[j%3][i,j//3])
                 for source, solution in enumerate((electric_solution,physical-electric_solution)):
@@ -210,14 +210,14 @@ def main():
             assert 0 <= gap-lower < sp.Rational(1,10**12) and lower > sp.Rational(1,2592)
             print(f"Spatial gap bound encloses the rational fixture from below: {gap}")
         projected_lines=[line.split() for line in lines if line.startswith("test_plane ")]
-        assert len(projected_lines)==len(projected)==48
+        assert len(projected_lines)==len(projected)==16*args.side
         for _, col,shift,sink,source,*bounds in projected_lines:
             target = projected.pop(tuple(map(int,(col,shift,sink,source))))
             bounds = [sp.Rational(float.fromhex(v)) for v in bounds]
             for value,lo,hi in zip(target.as_real_imag(),bounds[::2],bounds[1::2],strict=True):
                 assert lo <= value <= hi and hi-lo < sp.Rational(1,10000)
         assert not projected
-        print("48 exact complex spin-column plane contractions enclosed")
+        print(f"{16*args.side} exact complex spin-column plane contractions enclosed across all {args.side} time sheets")
         lines=[line for line in lines if not line.startswith("test_plane ")]
         for col in range(4):
             tag,index,*bounds=lines.pop(0).split()
