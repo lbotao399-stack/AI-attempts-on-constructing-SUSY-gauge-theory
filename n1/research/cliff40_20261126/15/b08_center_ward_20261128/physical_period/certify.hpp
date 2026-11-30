@@ -167,7 +167,7 @@ class Certificate {
     std::array<double,4> residuals{};
     const Lattice* grid=nullptr;
     int next_column=0;
-    int mass_sign=1;
+    Interval bare_mass=divide(Interval(1),2592);
     double inverse_bound=2592;
     struct Partial {
         double residual_squared=0;
@@ -211,7 +211,7 @@ class Certificate {
         const auto& psi=iterate[x];
         int time=x%l.side;
         std::array<Complex,12> dx;
-        const Interval diagonal=Interval(4)+divide(Interval(mass_sign),2592);
+        const Interval diagonal=Interval(4)+bare_mass;
         for(int j=0;j<12;++j) dx[j]=diagonal*Complex{Interval(psi[j].real()),Interval(psi[j].imag())};
         for(int dir=0;dir<8;++dir) {
             int mu=dir/2,back=dir%2,y=l.neighbor[x][dir];
@@ -290,12 +290,16 @@ class Certificate {
 
 public:
     Certificate()=default;
-    Certificate(int sign,double spatial_lower):mass_sign(sign) {
-        if((sign < -1 || sign > 1) || !(spatial_lower>=0 && spatial_lower<=1))
+    Certificate(Interval mass,double spatial_lower):bare_mass(mass) {
+        if(!(mass.lo<=mass.hi && mass.lo>=-1 && mass.hi<=1 && spatial_lower>=0 && spatial_lower<=1))
             throw std::runtime_error("Invalid endpoint gap");
-        Interval lower=Interval(spatial_lower)+divide(Interval(sign),2592);
+        Interval lower=Interval(spatial_lower)+mass;
         if(!(lower.lo>0)) throw std::runtime_error("Endpoint coercivity unproved");
         inverse_bound=up(1/lower.lo);
+    }
+    Certificate(int sign,double spatial_lower):
+        Certificate(sign==0 ? Interval(0) : divide(Interval(sign),2592),spatial_lower) {
+        if(sign < -1 || sign > 1) throw std::runtime_error("Invalid endpoint sign");
     }
     void add_column(const Lattice& l,int col,const Field& x) {
         if(col!=next_column || col>=4 || x.size()!=static_cast<std::size_t>(l.volume) ||
@@ -478,7 +482,7 @@ public:
     }
 
     void mass_term(const Lattice& l,int col,int degree,const Field& iterate,const Field* previous) {
-        if(mass_sign!=0 || col<0 || col>=4 || degree<0 || (degree==0)!=(previous==nullptr) ||
+        if(bare_mass.lo!=0 || bare_mass.hi!=0 || col<0 || col>=4 || degree<0 || (degree==0)!=(previous==nullptr) ||
            (grid && grid!=&l) || iterate.size()!=static_cast<std::size_t>(l.volume) ||
            (previous && previous->size()!=iterate.size()) || !environment_ok())
             throw std::runtime_error("Invalid mass-polynomial term");

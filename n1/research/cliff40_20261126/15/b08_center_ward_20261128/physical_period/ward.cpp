@@ -12,6 +12,7 @@ using Field = std::vector<Spinor>;
 using Rotation = std::array<double,9>;
 #include "certify.hpp"
 #include "spatial_gap.hpp"
+#include "neumann_columns.hpp"
 
 namespace {
 constexpr int perm[4][4] = {{0,1,2,3},{3,2,1,0},{3,2,1,0},{2,3,0,1}};
@@ -209,7 +210,8 @@ void mass_curve(const Lattice& l,int degree,double tol,int limit,double spatial_
     }
 }
 
-void measure(const Lattice& l,double m,double tol,int limit,int spatial_site,double spatial_lower=0) {
+void measure(const Lattice& l,double m,double tol,int limit,int spatial_site,double spatial_lower=0,
+             std::optional<ward_cert::Interval> mass_window=std::nullopt) {
     Wilson d(l,m);
     std::optional<LinkResponse> link,second;
     std::optional<TemporalColumns> columns;
@@ -228,7 +230,10 @@ void measure(const Lattice& l,double m,double tol,int limit,int spatial_site,dou
     ward_cert::Certificate certificate;
     bool certify=l.side>=4 && !std::getenv("WARD_SKIP_CERT") &&
         (m==1.0/2592 || (m==-1.0/2592 && spatial_lower>ward_cert::up(1.0/2592)));
-    if(certify && spatial_lower>0)
+    if(mass_window) {
+        certificate=ward_cert::Certificate(*mass_window,spatial_lower);
+        certify=true;
+    } else if(certify && spatial_lower>0)
         certificate=ward_cert::Certificate(m>0 ? 1 : -1,spatial_lower);
     double volume3=double(l.side)*l.side*l.side;
     std::array<std::array<C,2>,3> traces{};
@@ -336,6 +341,27 @@ int main(int argc,char** argv) {
             std::ofstream f(argv[8],std::ios::binary);
             f.write(reinterpret_cast<const char*>(grid.link.data()),grid.link.size()*sizeof(grid.link[0]));
             if(!f) throw std::runtime_error("Gauge export failed");
+        }
+        // A certified mass interval may contain an irrational running test mass.
+        // The iterate uses its midpoint. The interval residual checks every mass.
+        if(const char* bounds=std::getenv("WARD_MASS_INTERVAL")) {
+            const char* cover=std::getenv("WARD_COVER_SIDE");
+            std::istringstream in(bounds);
+            std::string lo,hi;
+            if(!cover || !std::getline(in,lo,',') || !std::getline(in,hi) ||
+               masses.size()!=1 || std::getenv("WARD_SKIP_CERT"))
+                throw std::runtime_error("Expected one mass, two endpoints and a cover side");
+            std::size_t usedlo=0,usedhi=0;
+            ward_cert::Interval interval(std::stod(lo,&usedlo),std::stod(hi,&usedhi));
+            if(usedlo!=lo.size() || usedhi!=hi.size() ||
+               !(interval.lo<=masses.front() && masses.front()<=interval.hi))
+                throw std::runtime_error("Solve mass outside certificate interval");
+            double floor=ward_neumann::diagonal_floor(grid,std::stoi(cover));
+            std::cout<<"running_field "<<n<<" "<<seed<<" "<<hot<<" "<<sweep<<" "<<origin
+                     <<" "<<std::hexfloat<<interval.lo<<" "<<interval.hi<<" "<<floor
+                     <<std::defaultfloat<<std::endl;
+            measure(grid,masses.front(),tol,limit,int(seed % (grid.volume/grid.side)),floor,interval);
+            continue;
         }
         double spatial_lower=std::getenv("WARD_SPATIAL_GAP") ? ward_cert::spatial_gap(grid) : 0;
         if(std::getenv("WARD_DUAL_NORMS")) {
