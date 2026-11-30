@@ -88,9 +88,12 @@ struct Box {
 // proposes a positive test vector. The lower bound itself uses integers.
 constexpr std::int64_t potential_scale=1LL<<20;
 int temporal_floor(const std::vector<double>& floors,int offset,int n,
-                   std::vector<int>& potential,std::vector<int>& witness) {
+                   std::vector<int>& potential,std::vector<int>& witness,int spatial_num,int spatial_den) {
     std::vector<double> weight(n,1.0),next(n);
-    for(int t=0;t<n;++t) potential[t]=static_cast<int>(floors[offset+t]*potential_scale);
+    for(int t=0;t<n;++t) {
+        int dyadic=static_cast<int>(floors[offset+t]*potential_scale);
+        potential[t]=dyadic*spatial_num/spatial_den;
+    }
     for(int it=0;it<384;++it) {
         for(int t=0;t<n;++t) {
             double v=potential[t]/double(potential_scale);
@@ -113,21 +116,73 @@ int temporal_floor(const std::vector<double>& floors,int offset,int n,
     return std::max(lower,*std::min_element(potential.begin(),potential.end()));
 }
 
+void spatial_floors(const Lattice& grid,int n,int length,int step,int blocks,int offset,bool dense,
+                    std::vector<double>& floors,std::vector<int>& chosen) {
+    const int count=static_cast<int>(floors.size());
+    #pragma omp parallel
+    {
+        if(!ward_cert::environment_ok()) std::terminate();
+        Box box(length);
+        #pragma omp for schedule(static)
+        for(int index=0;index<count;++index) {
+            int t=index%n,b=index/n;
+            int x=(b%blocks)*step+offset,y=(b/blocks%blocks)*step+offset,z=(b/(blocks*blocks))*step+offset;
+            box.load(grid,t+n*(x+n*(y+n*z)));
+            // The dyadic trial values are in units of 1/1024.
+            int options[]={0,2,4,6,8,12,16,24,32,48,64,96,128,192,256};
+            int finer[]={0,2,4,6,8,12,16,20,24,28,32,36,40,44,48,52,56,64,80,96,128,192,256};
+            const int* trials=dense ? finer : options;
+            int lo=0,hi=dense ? sizeof(finer)/sizeof(*finer) : sizeof(options)/sizeof(*options);
+            while(hi-lo>1) {
+                int mid=(hi+lo)/2;
+                if(box.propose(trials[mid]/1024.0)) lo=mid;
+                else hi=mid;
+            }
+            chosen[index]=trials[lo];
+            double shift=chosen[index]/1024.0;
+            floors[index]=shift && box.propose(shift) ? std::max(0.0,box.certified(shift)) : 0.0;
+        }
+    }
+}
+
+void report_column_floor(const std::vector<double>& floors,int n,int seed,int hot,int sweeps,
+                         int length,int offset,bool diagonal) {
+    const int spatial_num=diagonal ? length : 1;
+    const int spatial_den=diagonal ? length-1 : 1;
+    const int columns=static_cast<int>(floors.size())/n;
+    std::vector<int> lower(columns);
+    #pragma omp parallel
+    {
+        std::vector<int> potential(n),witness(n);
+        #pragma omp for schedule(static)
+        for(int b=0;b<columns;++b) lower[b]=temporal_floor(floors,b*n,n,potential,witness,spatial_num,spatial_den);
+    }
+    int worst=int(std::min_element(lower.begin(),lower.end())-lower.begin());
+    std::vector<int> potential(n),witness(n);
+    int bound=temporal_floor(floors,worst*n,n,potential,witness,spatial_num,spatial_den);
+    if(bound!=lower[worst]) throw std::runtime_error("Nonreproducible tube witness");
+    if(diagonal) std::cout<<"tiling "<<offset<<" ";
+    std::cout<<"tubes "<<n<<" "<<seed<<" "<<hot<<" "<<sweeps<<" "<<length<<" "<<columns
+             <<" "<<worst<<" "<<bound<<"\n";
+    for(int t=0;t<n;++t) std::cout<<"tube_row "<<t<<" "<<potential[t]<<" "<<witness[t]<<"\n";
+}
+
 }
 
 int main(int argc,char** argv) {
     if(argc<6 || argc>9) return 2;
     int n=std::stoi(argv[1]),seed=std::stoi(argv[2]),hot=std::stoi(argv[3]);
     int sweeps=std::stoi(argv[4]),length=std::stoi(argv[5]);
-    bool sliding=false,fixture=false,tubes=false;
+    bool sliding=false,fixture=false,tubes=false,diagonal=false;
     for(int i=6;i<argc;++i) {
         std::string option=argv[i];
         if(option=="sliding") sliding=true;
+        else if(option=="diagonal") diagonal=true;
         else if(option=="tubes") tubes=true;
         else if(option=="hurwitz") fixture=true;
         else return 2;
     }
-    if((sliding && tubes) || n<6 || n>108 || length<2 || length>6 || (!sliding && n%length) ||
+    if((int(sliding)+int(tubes)+int(diagonal)>1) || n<6 || n>108 || length<2 || length>6 || (!sliding && n%length) ||
        sweeps<0 || (hot!=0 && hot!=1)) return 2;
     Lattice grid(n,seed,hot);
     for(int s=0;s<sweeps;++s) grid.sweep(4*std::log(double(n)));
@@ -140,28 +195,15 @@ int main(int argc,char** argv) {
     int count=n*blocks*blocks*blocks;
     std::vector<double> floors(count);
     std::vector<int> chosen(count);
-    #pragma omp parallel
-    {
-        if(!ward_cert::environment_ok()) std::terminate();
-        Box box(length);
-        #pragma omp for schedule(static)
-        for(int index=0;index<count;++index) {
-            int t=index%n,b=index/n;
-            int x=(b%blocks)*step,y=(b/blocks%blocks)*step,z=(b/(blocks*blocks))*step;
-            box.load(grid,t+n*(x+n*(y+n*z)));
-            // The dyadic trial values are in units of 1/1024.
-            int options[]={0,2,4,6,8,12,16,24,32,48,64,96,128,192,256};
-            int lo=0,hi=sizeof(options)/sizeof(*options);
-            while(hi-lo>1) {
-                int mid=(hi+lo)/2;
-                if(box.propose(options[mid]/1024.0)) lo=mid;
-                else hi=mid;
-            }
-            chosen[index]=options[lo];
-            double shift=chosen[index]/1024.0;
-            if(shift && box.propose(shift)) floors[index]=std::max(0.0,box.certified(shift));
+    if(diagonal || tubes) {
+        const int tilings=diagonal ? length : 1;
+        for(int offset=0;offset<tilings;++offset) {
+            spatial_floors(grid,n,length,step,blocks,offset,diagonal,floors,chosen);
+            report_column_floor(floors,n,seed,hot,sweeps,length,offset,diagonal);
         }
+        return 0;
     }
+    spatial_floors(grid,n,length,step,blocks,0,false,floors,chosen);
     if(sliding) {
         std::vector<double> cover(count);
         #pragma omp parallel for schedule(static)
@@ -176,24 +218,6 @@ int main(int argc,char** argv) {
             cover[i]=std::max(0.0,down(sum/(length*length*(length-1))));
         }
         floors.swap(cover);
-    }
-    if(tubes) {
-        const int columns=count/n;
-        std::vector<int> lower(columns);
-        #pragma omp parallel
-        {
-            std::vector<int> potential(n),witness(n);
-            #pragma omp for schedule(static)
-            for(int b=0;b<columns;++b) lower[b]=temporal_floor(floors,b*n,n,potential,witness);
-        }
-        int worst=int(std::min_element(lower.begin(),lower.end())-lower.begin());
-        std::vector<int> potential(n),witness(n);
-        int bound=temporal_floor(floors,worst*n,n,potential,witness);
-        if(bound!=lower[worst]) throw std::runtime_error("Nonreproducible tube witness");
-        std::cout<<"tubes "<<n<<" "<<seed<<" "<<hot<<" "<<sweeps<<" "<<length<<" "<<columns
-                 <<" "<<worst<<" "<<bound<<"\n";
-        for(int t=0;t<n;++t) std::cout<<"tube_row "<<t<<" "<<potential[t]<<" "<<witness[t]<<"\n";
-        return 0;
     }
     std::cout<<(sliding ? "cover " : "boxes ")<<n<<" "<<seed<<" "<<hot<<" "<<sweeps<<" "<<length<<" "<<count<<"\n";
     // One certified minimum and its original cube index per physical time.
