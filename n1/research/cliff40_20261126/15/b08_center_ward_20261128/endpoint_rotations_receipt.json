@@ -1,0 +1,19 @@
+{
+  "lean": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "october_submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "source_sha256": "5e5fec6c2bc0ebdbf2c6b1b040eccd8575de238a983e84a492f78c8b48179e5d",
+  "builds": {
+    "clean": {
+      "exit": 0,
+      "object_sha256": "5e2b5230077923a749a24b75451bc86c14918aa44de0647b81788cca6b051bc0",
+      "axiom_report": "'OctoberRecovery.fixed_output_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "release": {
+      "exit": 0,
+      "object_sha256": "5e2b5230077923a749a24b75451bc86c14918aa44de0647b81788cca6b051bc0",
+      "axiom_report": "'OctoberRecovery.fixed_output_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    }
+  },
+  "covariant_source_sha256": "a869dc46a783000876d850727b634e828d6d961b75d9bbcc6197d46c35440357",
+  "compile_command": "lean -j1 --root=<packet> -o <output>/OctoberEndpointRotations.olean OctoberEndpointRotations.lean"
+}

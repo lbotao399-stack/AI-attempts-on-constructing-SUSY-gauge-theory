@@ -11,6 +11,10 @@ At fixed convolution order $J$ and a viable choice of cutoffs, the conditional m
 
 The two integrated Ward endpoint signs remain open. [All-field mean](physical_period/fixed_input_parallel_section.md) · [Sampled lift](physical_period/sampled_second_lift.md) · [Neutral comparison](reviews/parallel_color_gap.md) · [Signed endpoint scope](reviews/physical_endpoint_cumulants.md)
 
+At any fixed number of ratio-three steps, the genuine sampled joint matrix has uniform inverse moments for nonnegative bare mass. Clamping the final fermion gives exponentially decreasing absolute separated source coefficients at the running negative mass, uniformly in the fine input. The constants may depend on depth. [Finite-depth calculation](physical_period/fixed_depth_october.md) · [Independent source-weighted sign comparison](reviews/finite_depth_joint_source_caps.md)
+
+On the hot period-45 origin-zero tube of chord radius $2^{-70}$, the unique Ward zero lies in $(89975,89987)/10^7$, above the original cap. [Exact four-field replay](physical_period/wide_mass_root.md)
+
 ## Integration over eight incident links
 
 At a marked vertex $x$, multiply the eight incident links independently by signs $z_{+\mu},z_{-\mu}$ in the center of $SU(2)$. An incoming link and its inverse receive the same sign. Each affected plaquette contains $x$ and uses exactly two of those links. The 24 affected plaquettes correspond bijectively to unordered pairs of signed directions on different axes. For a leaf $p$, write $z_i,z_j$ for the signs on its two links incident to $x$. Put $h_p=\operatorname{tr}_{\mathbf2}(U_p)/2$, the original scalar in the Wilson weight. Then
