@@ -7,7 +7,9 @@ Take the [original clover and action](../../../stage30_20261124/wilson/ward/curr
 
 ## Second October blocking step on individual fine fields
 
-At fixed convolution order $J$ and a viable choice of cutoffs, the conditional mean second lift is uniformly positive on every fine input. The explicit lower bound at $J=4$ is $1/3924149630400$. At physical outgoing stiffness, the sampled second lift itself has a cutoff-independent lower bound outside an event of probability at most $N^{-p}$ for any prescribed $p>0$, uniformly in the fine field. This includes negative masses tending to zero. For a parallel neutral colour with positive contractible orientation, the stronger floor $1/72+1/50000$ holds for the mean at $z\ge339/100$. The two integrated Ward endpoint signs remain open. [All-field mean](physical_period/fixed_input_parallel_section.md) · [Sampled lift](physical_period/sampled_second_lift.md) · [Neutral comparison](reviews/parallel_color_gap.md) · [Signed endpoint scope](reviews/physical_endpoint_cumulants.md)
+At fixed convolution order $J$ and a viable choice of cutoffs, the conditional mean second lift is uniformly positive on every fine input. The explicit lower bound at $J=4$ is $1/3924149630400$. At physical outgoing stiffness, the sampled second lift itself has a cutoff-independent lower bound outside an event of probability at most $N^{-p}$ for any prescribed $p>0$, uniformly in the fine field. This includes negative masses tending to zero. For a parallel neutral colour with positive contractible orientation, the stronger floor $1/72+1/50000$ holds for the mean at $z\ge339/100$. For nonnegative bare mass, every positive inverse moment of the sampled matrix is bounded under the full outgoing law. [Inverse moments](physical_period/second_inverse_moments.md)
+
+The two integrated Ward endpoint signs remain open. [All-field mean](physical_period/fixed_input_parallel_section.md) · [Sampled lift](physical_period/sampled_second_lift.md) · [Neutral comparison](reviews/parallel_color_gap.md) · [Signed endpoint scope](reviews/physical_endpoint_cumulants.md)
 
 ## Integration over eight incident links
 
