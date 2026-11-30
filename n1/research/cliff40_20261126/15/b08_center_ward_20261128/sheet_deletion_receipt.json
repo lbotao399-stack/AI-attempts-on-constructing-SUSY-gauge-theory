@@ -1,0 +1,18 @@
+{
+  "lean": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "october_submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "source_sha256": "f7e81b361d25f9a52752e4f0d190acaa9755d02dec44a9ff071d970ec41b0181",
+  "builds": {
+    "clean": {
+      "exit": 0,
+      "object_sha256": "513e05138f0bf10b2d1034c61fc21a9b600d595022aea4813e641620442ebb19",
+      "axiom_report": "'OctoberRecovery.sheet_sign_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OctoberRecovery.sheet_sign_affinity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OctoberRecovery.discarded_sheet_observation' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "release": {
+      "exit": 0,
+      "object_sha256": "513e05138f0bf10b2d1034c61fc21a9b600d595022aea4813e641620442ebb19",
+      "axiom_report": "'OctoberRecovery.sheet_sign_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OctoberRecovery.sheet_sign_affinity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OctoberRecovery.discarded_sheet_observation' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    }
+  },
+  "push_source_sha256": "df7e045d7ba8d9e8968025fb37b04af9634ed85bca8efbefc1f1032c29b16018"
+}

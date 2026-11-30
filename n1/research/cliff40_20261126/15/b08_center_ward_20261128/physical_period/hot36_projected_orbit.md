@@ -80,3 +80,31 @@ The [36-origin archive](hot36_plane_orbit.xz) has SHA-256 `2d20d78e130280a0f566a
 ```sh
 python3 -B replay_plane_orbit.py --tube hot36_plane_orbit.xz
 ```
+
+## All fundamental center lifts of the adjoint tube
+
+For the link buffer identified above, the 3,888 temporal sheets each contain 1,296 plaquettes. The minimum enclosed sheet sum is at least `0x1.30e0c3aaa414dp+10`. The [closed-surface certificate](hot36_center_price.txt) after 32 rounds gives a mean half-trace at least `0x1.05fc483d5c72bp-1` on every nonempty closed defect. Moving each link by chord $2^{-88}$ costs at most $4\cdot2^{-88}$ per face by telescoping its plaquette product. The resulting lower bound exceeds $1/2$. Thus at fixed adjoint field a signature with $l$ changed plaquettes has weight at most $36^{-4l}$ relative to the empty signature. All realizable signatures have the same multiplicity.
+
+Set $q=80/36^4$. There are $4\cdot36^4$ elementary closed six-face components. Every other connected closed component has at least ten faces, with at most $6\cdot36^4\,80^{l-1}/l$ possibilities at area $l$. The probability of a nonempty signature is bounded by
+$$
+ y/(1-y)<3/10^{31},\qquad
+ y=4\cdot36^4(q/80)^6+(6\cdot36^4/800)q^{10}/(1-q).
+$$
+The empty signature preserves the ordered rows on all flat lifts. Each ordered entry at $m_0=1/2592$ is bounded by $72/m_0$. Its change after averaging every fundamental lift is at most $2(72/m_0)y/(1-y)$. This bound holds at each adjoint field of the projected translation tube, so integration in the restricted physical vacuum preserves the interval. Reflection preserves the vacuum and exchanges the two disjoint tubes. For $m_0-2^{-54}\le m\le m_0$ the resolvent identity enlarges each ordered entry by at most $72\cdot2^{-54}/[m_0(m_0-2^{-54})]$ on every lift. The new positive vacuum may be used at each mass.
+
+| Center-saturated ensemble | Mass | $10^{12}P/Z^2$ | $10^{12}\widehat\delta/Z^2$ |
+|---|---|---:|---:|
+| Translations | $m_0$ | $[-3.47848134,-3.42999238]$ | $[-6.22785965,-6.14562420]$ |
+| Translations and time reflection | $m_0$ | $[2.05253083,2.14601900]$ | $[-2.62349378,-2.44587811]$ |
+| Translations | $[m_0-2^{-54},m_0]$ | $[-4.57849,-2.38282]$ | $[-7.99314,-4.48601]$ |
+| Translations and time reflection | $[m_0-2^{-54},m_0]$ | $[1.38407,2.81448]$ | $[-3.93230,-1.17754]$ |
+
+```sh
+g++-15 -std=c++17 -O2 -fopenmp -ffp-contract=off center_lift_check.cpp -o center_lift_check
+OMP_NUM_THREADS=4 OMP_WAIT_POLICY=PASSIVE WARD_SURFACE_TRANSFER=1 WARD_SURFACE_ROUNDS=32 WARD_PARALLEL_SHEETS=1 \
+  ./center_lift_check --links 36 hot36.links
+python3 -B replay_plane_orbit.py --tube --center-receipt hot36_center_price.txt hot36_plane_orbit.xz
+python3 -B replay_plane_orbit.py --tube --center-receipt hot36_center_price.txt --mass-band hot36_plane_orbit.xz
+```
+
+[Independent review and closed-surface count](../reviews/hot36_center_sign_scope.md)

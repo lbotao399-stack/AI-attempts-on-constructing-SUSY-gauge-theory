@@ -1,0 +1,9 @@
+links_sha256 6accf78f11fd4186aa4b76fc030b407fb23ba8e73fd41f020b4dd7203a5e5b29
+ face -0x1.da3910c5c099bp-4 cube_pair 0x1.96c6feecbd338p-4 bond_sum 0x1.89ff57c49cc2p+1 nonpositive_lower 1
+parallel_sheet_lower 3888 1296 0x1.30e0c3aaa414dp+10
+surface_transfer 1 0x1.6b81d5d474939p-3
+surface_transfer 2 0x1.5bdbe3e2c9598p-2
+surface_transfer 4 0x1.e0c43f68ee56dp-2
+surface_transfer 8 0x1.04a4b4d73d8c6p-1
+surface_transfer 16 0x1.05faf0ce4da1bp-1
+surface_transfer 32 0x1.05fc483d5c72bp-1

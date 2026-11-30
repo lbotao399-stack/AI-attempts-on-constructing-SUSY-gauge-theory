@@ -3,6 +3,7 @@
 import argparse
 from decimal import Decimal, ROUND_CEILING, ROUND_FLOOR, localcontext
 from fractions import Fraction as F
+import hashlib
 import lzma
 from pathlib import Path
 
@@ -102,7 +103,7 @@ def compare_cluster_origin(rows):
     assert matched == 1
 
 
-def analyze(results, tube=False):
+def analyze(results, tube=False, center_price=None, mass_width=F(0)):
     origins=len(results)
     def mean(boxes):
         return mul_const(total(boxes),F(1,origins))
@@ -112,6 +113,20 @@ def analyze(results, tube=False):
     # The numerical certificate encloses the normalized dyadic field. Uniform
     # chord-open perturbations of radius 2^-88 change each real entry by this.
     error = F(1, 2**88) * (576*2592 + 1152*2592**2) if tube else F(0)
+    if center_price is not None:
+        # The directed plane amplitude is at most 72/m, including on all lifts.
+        # A closed surface loses at most four link chords per face on the tube.
+        assert center_price - 4*F(1,2**88) > F(1,2)
+        n = 36
+        q = F(80, n**4)
+        component_sum = 4*n**4*(q/80)**6 + F(6*n**4,800)*q**10/(1-q)
+        probability = component_sum/(1-component_sum)
+        assert probability < F(3,10**31)
+        error += 2*72*2592*probability
+    if mass_width:
+        # Bound the inverse difference fiberwise, before averaging at the new mass.
+        endpoint = F(1,2592)
+        error += 72*mass_width/(endpoint*(endpoint-mass_width))
     planes = {key: (lo-error, hi+error) for key,(lo,hi) in planes.items()}
     rows=raw_rows(planes)
     for channel in range(3):
@@ -198,7 +213,13 @@ if __name__=="__main__":
     parser.add_argument("archive",type=Path)
     parser.add_argument("--partial",action="store_true",help="inspect the complete prefix of a running local orbit")
     parser.add_argument("--tube",action="store_true",help="enclose the translation-invariant open tube of chord radius 2^-88")
+    parser.add_argument("--center-receipt",type=Path,
+                        help="also sum all fundamental lifts of the hot period-36 field")
+    parser.add_argument("--mass-band", action="store_true",
+                        help="enclose the center-saturated tube for 1/2592-2^-54 <= m <= 1/2592")
     args=parser.parse_args()
+    if args.mass_band and not (args.center_receipt and args.tube):
+        parser.error("--mass-band requires --tube and --center-receipt")
     if not __debug__:
         raise RuntimeError("Enable certificate assertions")
     results=read(args.archive,args.partial)
@@ -206,8 +227,31 @@ if __name__=="__main__":
     print(f"{len(results)} certified time origins")
     if args.tube and len(results)!=36:
         parser.error("--tube needs every time origin")
-    values = analyze(results,args.tube)
-    if len(results)==36:
+    price = None
+    if args.center_receipt is not None:
+        if len(results)!=36:
+            parser.error("--center-receipt needs every time origin")
+        report = args.center_receipt.read_bytes()
+        assert hashlib.sha256(report).hexdigest() == "2eb4a176c6da9baaa906f99ad8e075c75dd75710e5ac567e4783c9b44d901d49"
+        orbit = args.archive.read_bytes()
+        if args.archive.suffix == ".xz":
+            orbit = lzma.decompress(orbit)
+        assert hashlib.sha256(orbit).hexdigest() == "9ac5242f38d236c7d956f09df9e3536d12b966e9008cb3dcedc551c945c7087c"
+        receipt = report.decode("ascii").splitlines()
+        assert receipt[0] == "links_sha256 6accf78f11fd4186aa4b76fc030b407fb23ba8e73fd41f020b4dd7203a5e5b29"
+        assert receipt[-1].split() == ["surface_transfer","32","0x1.05fc483d5c72bp-1"]
+        price = F(float.fromhex(receipt[-1].split()[2]))
+    values = analyze(results,args.tube,price,F(1,2**54) if args.mass_band else F(0))
+    if args.mass_band:
+        for key, lower, upper in (
+            ("original numerator", "-4.57849", "-2.38282"),
+            ("original determinant", "-7.99314", "-4.48601"),
+            ("reflected numerator", "1.38407", "2.81448"),
+            ("reflected determinant", "-3.93230", "-1.17754"),
+        ):
+            lo, hi = values[key]
+            assert F(lower) < 10**12*lo <= 10**12*hi < F(upper), key
+    elif len(results)==36:
         check_orbit_outputs(values)
     for label,box in values.items():
         print(label,outward(box))

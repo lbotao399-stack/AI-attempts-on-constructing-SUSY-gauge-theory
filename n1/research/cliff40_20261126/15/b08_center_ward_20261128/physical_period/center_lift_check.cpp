@@ -128,6 +128,24 @@ void check(const Lattice& l) {
     }
     std::cout<<std::hexfloat<<" face "<<smallest<<" cube_pair "<<cube_price
              <<" bond_sum "<<bond_price<<std::defaultfloat<<" nonpositive_lower "<<uncertain<<"\n";
+    if(std::getenv("WARD_PARALLEL_SHEETS")) {
+        const int area=l.side*l.side;
+        std::vector<Interval> sheets(3*area);
+        for(int x=0;x<l.volume;++x) {
+            const int time=x%l.side;
+            int stride=l.side;
+            for(int i=1;i<4;++i) {
+                const int coordinate=(x/stride)%l.side;
+                auto& sheet=sheets[((i-1)*l.side+coordinate)*l.side+time];
+                sheet=sheet+Interval(faces[x][plane[0][i]]);
+                stride*=l.side;
+            }
+        }
+        auto least=std::min_element(sheets.begin(),sheets.end(),
+                                    [](Interval a,Interval b){return a.lo<b.lo;});
+        std::cout<<"parallel_sheet_lower "<<sheets.size()<<" "<<area<<" "
+                 <<std::hexfloat<<least->lo<<std::defaultfloat<<std::endl;
+    }
     if(!energy.empty()) {
         Interval total;
         for(auto term:energy) total=total+term;
@@ -146,6 +164,16 @@ void check(const Lattice& l) {
 } // namespace
 
 int main(int argc,char** argv) {
+    if(argc==4 && std::string(argv[1])=="--links") {
+        int n=std::stoi(argv[2]);
+        if(n<3 || n>48) return 2;
+        Lattice field(n,0,false);
+        std::ifstream input(argv[3],std::ios::binary);
+        input.read(reinterpret_cast<char*>(field.link.data()), field.link.size()*sizeof(field.link[0]));
+        if(!input || input.peek()!=std::char_traits<char>::eof()) return 3;
+        check(field);
+        return 0;
+    }
     if(argc!=5 && argc!=6) return 2;
     int n=std::stoi(argv[1]),hot=std::stoi(argv[3]),sweeps=std::stoi(argv[4]);
     auto seed=std::stoull(argv[2]);

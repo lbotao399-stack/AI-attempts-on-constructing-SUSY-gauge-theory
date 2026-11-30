@@ -39,6 +39,7 @@ def exact(side, links, rounds, transfer):
             q = product(q, conjugate(links[shift(x,j),i]))
             q = product(q, conjugate(links[x,j]))
             prices[face(x,i,j)] = Fraction(q[0],16)
+    prices0 = prices.copy()
     energy = sum(1-v for v in prices.values())
     cubes = []
     for x in sites:
@@ -70,7 +71,9 @@ def exact(side, links, rounds, transfer):
                 result[f] += share/4
         prices = result
         minima.append(min(prices.values()))
-    return initial, counts, minima, energy
+    sheet_minimum = min(sum(prices0[x,0,i] for x in sites if x[0]==time and x[i]==coord)
+                        for i in (1,2,3) for time in range(side) for coord in range(side))
+    return initial, counts, minima, energy, sheet_minimum
 
 
 def run():
@@ -109,13 +112,17 @@ int main(int argc, char** argv) {
                     data.extend(struct.pack('=4d',*(v/2 for v in q)))
             (root/'links').write_bytes(data)
             for transfer in (False,True):
-                env = dict(os.environ, WARD_SURFACE_ROUNDS='4', WARD_WILSON_ENERGY='1')
+                env = dict(os.environ, WARD_SURFACE_ROUNDS='4', WARD_WILSON_ENERGY='1', WARD_PARALLEL_SHEETS='1')
                 env.pop('WARD_SURFACE_TRANSFER',None)
                 if transfer:
                     env['WARD_SURFACE_TRANSFER'] = '1'
                 rows = subprocess.check_output([str(exe),str(n),str(root/'links')],env=env,
                                                text=True).splitlines()
-                initial,counts,minima,energy = exact(n,links,4,transfer)
+                initial,counts,minima,energy,sheet = exact(n,links,4,transfer)
+                label,number,area,price=rows.pop(1).split()
+                assert (label,int(number),int(area)) == ('parallel_sheet_lower',3*n*n,n*n)
+                lo_sheet = Fraction(float.fromhex(price))
+                assert lo_sheet <= sheet < lo_sheet + Fraction(1,10**11)
                 name,lo,hi=rows.pop(1).split()
                 assert name=='plaquette_energy'
                 lower,upper=map(lambda v: Fraction(float.fromhex(v)),(lo,hi))
