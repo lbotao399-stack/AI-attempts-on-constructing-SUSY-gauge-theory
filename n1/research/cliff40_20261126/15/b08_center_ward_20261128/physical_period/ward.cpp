@@ -363,7 +363,11 @@ int main(int argc,char** argv) {
             measure(grid,masses.front(),tol,limit,int(seed % (grid.volume/grid.side)),floor,interval);
             continue;
         }
-        double spatial_lower=std::getenv("WARD_SPATIAL_GAP") ? ward_cert::spatial_gap(grid) : 0;
+        double spatial_lower=0;
+        if(const char* side=std::getenv("WARD_COVER_SIDE"))
+            spatial_lower=ward_neumann::diagonal_floor(grid,std::stoi(side));
+        else if(std::getenv("WARD_SPATIAL_GAP"))
+            spatial_lower=ward_cert::spatial_gap(grid);
         if(std::getenv("WARD_DUAL_NORMS")) {
             if(masses.size()!=1 || masses[0]!=0 || spatial_lower<=ward_cert::up(1.0/2592))
                 throw std::runtime_error("Dual certificate requires zero expansion mass and a full-cap spatial gap");
