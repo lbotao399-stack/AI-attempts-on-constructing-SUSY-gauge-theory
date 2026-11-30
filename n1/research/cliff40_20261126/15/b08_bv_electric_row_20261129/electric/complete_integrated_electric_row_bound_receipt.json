@@ -1,0 +1,156 @@
+{
+  "actual_current_c2_normalization_replaced": false,
+  "actual_integrated_magnetic_derivative_upper_bound_proved": true,
+  "actual_integrated_negative_electric_row_bound_proved": true,
+  "all_density_Wilson_source_and_cubic_contacts_retained": true,
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/current_margin_audit",
+  "both_electric_boundaries_and_independent_histories_retained": true,
+  "complete_clover": {
+    "clover_color_square_upper": 4,
+    "complete_magnetic_square_uniform_factor": 24,
+    "complete_original_clover_leaves": 4,
+    "four_leaf_square_difference_identity": "passed",
+    "independence_of_clover_leaves_assumed": false,
+    "original_color_positions": 3
+  },
+  "complete_finite_commutator_Gram_identity_proved": true,
+  "complete_thermal_weights": {
+    "both_thermal_arcs_retained": true,
+    "complete_ordered_state_coefficient": "1/4",
+    "equal_eigenvalue_derivative": 0,
+    "every_equal_momentum_state_sector_retained": true,
+    "finite_admitted_periods": [
+      {
+        "N": 36,
+        "complete_commutator_terms": 24,
+        "complete_two_boundary_mark_power_added": 4,
+        "smallest_complete_mark_arc_power": 9,
+        "t": 12
+      },
+      {
+        "N": 39,
+        "complete_commutator_terms": 26,
+        "complete_two_boundary_mark_power_added": 4,
+        "smallest_complete_mark_arc_power": 10,
+        "t": 13
+      },
+      {
+        "N": 42,
+        "complete_commutator_terms": 28,
+        "complete_two_boundary_mark_power_added": 4,
+        "smallest_complete_mark_arc_power": 11,
+        "t": 14
+      }
+    ],
+    "physical_transfer_eigenvalues_assigned": 0,
+    "unordered_pair_coefficient": "1/2"
+  },
+  "date": "29 November 2026, America/New_York",
+  "human_operator": "Li Botao",
+  "input_commit": "f029481e684c69c9d0a0d69da4dccae9fedb08a9",
+  "input_tree": "b67e0620e3d8ee4b0f5e31a34314987b7a4732df",
+  "magnetic_CAR": {
+    "all_original_spatial_curvature_pairs": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "both_coherent_creation_annihilation_orders_retained": true,
+    "complete_magnetic_source_square_factor": 2,
+    "complete_spinor_outputs": 4,
+    "full_pairing_retained_in_source_metric_input": true,
+    "generic_pairwise_spatial_color_metric_patterns": "diagonal and off-diagonal",
+    "nonscalar_canonical_terms_remaining": 0,
+    "physical_fermion_modes_removed": 0,
+    "physical_source_coefficients_assigned": 0
+  },
+  "maximum_and_row": {
+    "actual_c2_divisor_retained": true,
+    "complete_square_completion_magnetic_coefficient": "1/4",
+    "critical_ratio_squared": "(t-1)/(t+1)",
+    "generic_exact_maximum_squared": "4/(t+1)^2*((t-1)/(t+1))^(t-1)",
+    "integrated_magnetic_bound_prefactor": 24,
+    "integrated_negative_electric_row_bound_prefactor": 6,
+    "positive_electric_row_margin_inferred": false,
+    "signed_mass_uniform_actual_c2_row_factor": "46656/2591",
+    "signed_mass_uniform_source_factor": "62208/2591"
+  },
+  "new_completion_credit": 0,
+  "original_Pfaffian_and_complete_source_polynomials_retained": true,
+  "original_admissible_small_ratio_family_certified": false,
+  "physical_current_margin_certified": false,
+  "physical_determinant_margin_certified": false,
+  "physical_integrated_origin_exclusion_certified": false,
+  "physical_numerator_endpoints_established": false,
+  "physical_original_haar_centers_evaluated": 0,
+  "physical_positive_electric_row_margin_certified": false,
+  "primary_group": "Complete magnetic source metric and actual integrated electric-row lower bound",
+  "primary_scientific_method_groups": 1,
+  "proof_sha256": "d109f259a52b741dd905dd8298c7d98f9e38607b3f9e88cefd0fa0f7729086e9",
+  "provenance_sha256": "6b03aac3113be38f512bfe94a2358ea1e43dba6fea3efd602b63b9b67ecae369",
+  "reviewed_score": "1011/25",
+  "source_bindings": [
+    {
+      "bytes": 23939,
+      "copy": "inputs/source_transfer_theorem.md",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "input_commit": "f029481e684c69c9d0a0d69da4dccae9fedb08a9",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/source_transfer_theorem.md",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "bytes": 15154,
+      "copy": "inputs/exact_full_density_electric_car.md",
+      "git_blob": "3eff2221a25d34ffaae07e71022a7518de9c9c62",
+      "input_commit": "f029481e684c69c9d0a0d69da4dccae9fedb08a9",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_coherent_boundary_20261129/normalization/exact_full_density_electric_car.md",
+      "sha256": "d7b1acfc994450be525d6b246e990c3c8d76f14a61a70b9058d8beedefccff9d"
+    },
+    {
+      "bytes": 17273,
+      "copy": "inputs/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "input_commit": "f029481e684c69c9d0a0d69da4dccae9fedb08a9",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_momentum_gram_20261129/signed/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 21857,
+      "copy": "inputs/original_electric_magnetic_derivative_gram.md",
+      "git_blob": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "input_commit": "f029481e684c69c9d0a0d69da4dccae9fedb08a9",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md",
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df"
+    },
+    {
+      "bytes": 18900,
+      "copy": "inputs/complete_temporal_clover_commutator.md",
+      "git_blob": "09eee1a790650358b7e953f08e343f08bb44705a",
+      "input_commit": "f029481e684c69c9d0a0d69da4dccae9fedb08a9",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/acceptance/complete_temporal_clover_commutator.md",
+      "sha256": "4b61ddcd7a98ea43388e5ecac9d01a8d222108b1f224cfbb23d4297bdfc45fb9"
+    },
+    {
+      "bytes": 14169,
+      "copy": "inputs/complete_momentum_signed_ward_relation.md",
+      "git_blob": "f4c5187ce2fd4bf8644c644cdb706b7da55e82e0",
+      "input_commit": "f029481e684c69c9d0a0d69da4dccae9fedb08a9",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_momentum_gram_20261129/signed/complete_momentum_signed_ward_relation.md",
+      "sha256": "4fb666a4ed13b5f8e88587b3e799e0866d0f7e8ab03eed3980c91bb68737aa20"
+    }
+  ],
+  "source_inputs_checked": 6,
+  "status": "passed",
+  "symbolic_runtime": "SymPy 1.14.0",
+  "verifier_sha256": "a7369f8f1415e253b6a77e1de31a2367d8778197b4049791bdd9edc9cdf617a7",
+  "ward_and_ledger_unchanged": true
+}

@@ -6034,3 +6034,137 @@ new completion credit zero. Issue #149 remains open.
 
 Signed: ChatGPT, GPT-6 Astra Pro, `/root`, with the separately
 attributed component authors and internal AI reviewers above.
+
+
+## 2026-11-29 — Issue 149: direct electric derivative row and complete thermal contacts
+
+Human operator: Li Botao. Actual AI system: ChatGPT, GPT-6 Astra Pro.
+Coordinator and distinct thermal reviewer: `/root`; electric calculation
+and distinct signed reviewer: `/root/current_margin_audit`; thermal
+calculation and distinct electric reviewer: `/root/staple_tensor_extension`;
+signed diagnostic, canonical scope and publication reviewer:
+`/root/signed_acceptance`. These are distinct internal AI reviews, not
+external human refereeing or formal proof-system verification.
+
+**Input and bounded output.** Continue the independent BV/QME B08.3 line
+from PR #236, exact commit `f029481e684c69c9d0a0d69da4dccae9fedb08a9`,
+tree `b67e0620e3d8ee4b0f5e31a34314987b7a4732df`, explicit stack base
+`work/149-bv-momentum-gram-20261129`. New branch:
+`work/149-bv-electric-row-20261129`. Output is
+`n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/`, its
+dedicated reproducibility workflow, and this append-only entry.
+Issue 149 remains assigned to `lbotao399-stack` and open. The separate
+direct Ward PR #227 remains at
+`9696f48a5e17299b1bb838ff9c895072f864f1db`.
+
+**Requested physical gate.** Use the actual full derivative entries
+`A=-partial_0^c<chiE,chiE>`,
+`C=-partial_0^c Re<chiE,chiB>`,
+`Gplus=-partial_0^c c2`, and the inherited positive Wronskian `W`.
+On the original feasible numerator-zero set,
+`delta/W=(A+C)/Gplus=((A+C)/c2)/(Gplus/c2)`.
+The weaker row `A+C` is tested directly; `C>0` is not imposed.
+All original Pfaffian coefficients, singular charts, signs, electric
+and magnetic channels, complete source/Wilson/cubic contacts, both
+thermal arcs, independently summed histories and momenta remain.
+The original family is `3|N`, `N>=36`, `t=N/3`,
+`|m|<=1/2592`, `beta_N=4 log N`, `J=ceil(64 log N)-2`.
+The actual normalization remains `N^3 Z_N c2`.
+
+**Actual integrated bound.** The complete normalized magnetic source
+has the exact scalar canonical square
+`2 sum_(i<j,x,y,c,d) F_ij^c(x) (B_m^-1)_(xc,yd) F_ij^d(y) I`.
+The full four-leaf clover and original `B_m >= (1+m)I` give the
+operator upper bound `24 N^3/(1+m) I`, after the whole spatial sum
+and every cross contraction. For each complete transfer pair `r>s`,
+the middle mark gives the exact paired derivative weight
+`(rs)^(t-1)(r^2-s^2)(r^t-s^t)/2`.
+Its full positive state sum, including both arcs, proves
+
+`0 < -partial_0^c<chiB,chiB> < 24/[(1+m)(t+1)] [(t-1)/(t+1)]^((t-1)/2)`.
+
+The original two-source derivative form is also written as a finite
+sum of full commutator Gram traces. Every original source mark,
+transfer power and equal-momentum state sector remains. Complete
+square expansion, with both electric–magnetic mixed terms, then gives
+
+`A+C > -6/[(1+m)(t+1)] [(t-1)/(t+1)]^((t-1)/2)`
+
+and, with the actual physical divisor and original signed mass cap,
+
+`(A+C)/c2 > -46656/[2591(N+3)c2] [(N-3)/(N+3)]^((N-3)/6)`.
+
+This is an actual integrated negative lower bound, valid for either
+cross sign. It does not establish the required positive margin on
+`P=0`. The remaining `c2` is not replaced by an unweighted moment,
+a character-source norm or a source-free partition.
+
+**Exact contact and thermal placement.** The complete symmetrized
+electric–magnetic middle operator has no derivative on a subsequent
+gauge wavefunction. Its exact remainder is the negative electric-row
+adjoint times the derivative of the complete left-divided magnetic
+source, with both full density half-factors and the adjoint of the
+entire ordered product. Its inverse-spatial-matrix and pairing
+derivatives retain all original contacts. The full operator norm is
+strictly below `27000 N^3/beta_N`. At the original flat gauge field,
+the complete clover derivative gives a nonzero full fermion pairing
+polynomial. Its Fourier coefficient at the allowed momentum
+`(2 pi/3,0,0)` is `2 sqrt(3) sigma1 epsilon`; the full momentum sum
+remains. Thus the complete spatial contact is not a vanishing Bianchi
+multiplication term.
+
+In the actual thermal trace its coincident contribution is exactly
+`Tr_physical[T^N (complete contact)]/(2 N^3 Z_N)`. It is independent
+of separation, so its centered derivative is zero. Both remaining
+ordered transfer commutators are displayed and retained. The local
+contact norm, or a putative sign for it, therefore does not sign the
+actual derivative cross or the target row.
+
+**Longitudinal signed search and preserved failed implication.** The
+exact numerator remains
+`2P/Z_N^2 = mW + (partial_0^c c1)b1 - (partial_0^c c2)b2`.
+The full scalar insertion obeys
+`hat_s_i^Sigma + hat_b_i^Sigma + m hat_c_i^Sigma = hat_c_i`.
+This inherited source contact cancels the entire apparent positive
+Wronskian in the differentiated longitudinal expression. The four
+complete mixed scalar-inserted response products remain, assigned to
+their two independent histories. Neither the inherited source-free
+mass order nor the inherited positive highest mass coefficients signs
+those products at a mass in the cap. This component is explicitly
+one diagnostic replay and zero new primary scientific groups.
+
+**Evidence and scope.** Two primary exact method groups and one
+inherited diagnostic group are accompanied by three separately
+attributed internal AI reviews. The root's independent contact check
+uses the complete sixteen-dimensional exterior space of four
+canonical modes, two noncommuting density-derivative families, both
+coherent labels and all spinor outputs; it checks twelve ordered
+contact identities. Independent full clover Laurent symbols and
+original-period incidence checks retain every leaf. Exact thermal
+sewing checks retain both neighboring separations and both source
+commutators. These finite algebra fixtures replace no physical
+regulator and evaluate no interacting thermal Haar integral.
+
+Fourteen exact source copies and nine inherited references cover
+eighteen original paths and fifteen distinct Git blobs. The packet
+manifest binds original sources, proofs, programs, receipts, distinct
+reviews and canonical acceptance. Read-only reproduction:
+
+`python -I -B n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/verify_packet.py --replay`.
+
+**Acceptance and next unresolved calculation.** No actual same-mass
+numerator sign bracket, positive feasible-set electric row, determinant
+margin, or original admissible small-ratio sequence is certified.
+The next physical task remains a signed/current-normalized bound for
+the retained propagated electric commutators paired with the original
+longitudinal endpoint signs, or the unchanged original regular sequence
+with `N |P/hat_delta|` tending to zero. No fixed-endpoint, uniqueness,
+slope, mass-gap or stronger-cross-sign condition is added.
+The canonical ledger, acceptance clauses and assessment are unchanged;
+reviewed `1011/25 = 40.44`, target 40.45 not established, new credit zero.
+Every inherited scientific file is preserved. No merge or Issue closure
+is performed.
+
+Signed: ChatGPT, GPT-6 Astra Pro (human operator: Li Botao),
+`/root`, `/root/current_margin_audit`, `/root/staple_tensor_extension`,
+and `/root/signed_acceptance`, with authorship and review scopes above.

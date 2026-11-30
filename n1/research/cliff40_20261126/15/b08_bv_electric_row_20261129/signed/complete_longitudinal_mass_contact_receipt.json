@@ -1,0 +1,71 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/signed_acceptance",
+  "human_operator": "Li Botao",
+  "input_commit": "f029481e684c69c9d0a0d69da4dccae9fedb08a9",
+  "input_tree": "b67e0620e3d8ee4b0f5e31a34314987b7a4732df",
+  "status": "passed",
+  "primary_scientific_method_groups": 0,
+  "diagnostic_method_groups": 1,
+  "diagnostic_group": "complete_original_mass_contact_and_longitudinal_cancellation",
+  "original_input_copies_verified": 8,
+  "local_contact_checks": {
+    "complete_spinor_outputs": 4,
+    "complete_adjoint_colors": 3,
+    "complete_curvature_planes": 6,
+    "scalar_generators": 12,
+    "scalar_powers_checked": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "graded_power_contact_checks": 504,
+    "saturated_power_nonzero": true,
+    "next_scalar_power_zero": true,
+    "scope": "original local contact algebra; no gauge integral evaluated"
+  },
+  "longitudinal_checks": {
+    "all_explicit_mass_terms_cancelled": true,
+    "entire_explicit_wronskian_cancelled_by_scalar_contact": true,
+    "omitted_contact_spurious_wronskian_detected": true,
+    "complete_product_derivative_orders_checked": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "all_history_allocations_retained": true,
+    "general_higher_contact_coefficient": "r",
+    "direct_feasible_row_identity_checked": true,
+    "stronger_C_positive_condition_used": false
+  },
+  "new_completion_credit": 0,
+  "physical_current_margin_certified": false,
+  "physical_origin_exclusion_certified": false,
+  "physical_numerator_endpoints_established": false,
+  "physical_tuning_certified": false,
+  "physical_integrals_evaluated": 0,
+  "bindings": [
+    {
+      "path": "complete_longitudinal_mass_contact.md",
+      "bytes": 11789,
+      "sha256": "1283f8a2b93320bd0f4347be5f1db974274012cf0b0715cd29584f26366acf7d"
+    },
+    {
+      "path": "verify_complete_longitudinal_mass_contact.py",
+      "bytes": 9941,
+      "sha256": "418e005de607309657571be00ef3a1449f3c98e98c531d6573403a50c5639fe0"
+    },
+    {
+      "path": "source_provenance.json",
+      "bytes": 3878,
+      "sha256": "f67e8c955d41d7d1196449702540d322463a4c05d2a5c3123c86bd93087a25b1"
+    }
+  ]
+}

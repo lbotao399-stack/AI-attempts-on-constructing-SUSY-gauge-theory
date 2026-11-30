@@ -1,0 +1,289 @@
+{
+  "all_original_sources_and_normalization_preserved": true,
+  "complete_actual_current_thermal_margin_certified": false,
+  "complete_coincident_contact_and_thermal_sewing_identity_certified": true,
+  "files": [
+    {
+      "bytes": 9292,
+      "git_blob": "7a38fcf73831ccd08a56e6e82ccf9ec8bbc45b4c",
+      "path": "README.md",
+      "sha256": "542883c2bbf65c41cdff0a68a93d4256e4e08d5295e210e9704cd87f66a5adaa"
+    },
+    {
+      "bytes": 3310,
+      "git_blob": "a458f17186ecb2f50e6f7b57f63fe55a1377bf4c",
+      "path": "WORK_PACKET.md",
+      "sha256": "c3fa2b2eb9bc1777c995d4afffabcd46583e6c17d352a65e3ab997022e29252b"
+    },
+    {
+      "bytes": 10737,
+      "git_blob": "fb9fa6f1f395edde65638e28fae0f0c21a1f406e",
+      "path": "acceptance/acceptance_decision.json",
+      "sha256": "f55eb7cb71a00bd88fb8f65eb730e595302d0f7289752d1847fe4be1b4e984cb"
+    },
+    {
+      "bytes": 13968,
+      "git_blob": "c901b15363366cb3237615566f984ceea3e281ef",
+      "path": "acceptance/acceptance_replay.json",
+      "sha256": "9e6a30d43dc70df2ad0893aa5824ab230e0c8e00af8c86f45ec8f4c3ed9f09e7"
+    },
+    {
+      "bytes": 12213,
+      "git_blob": "57c6995f113f738e1d2feaa726af19be282ac9e3",
+      "path": "acceptance/acceptance_review.md",
+      "sha256": "19f092aa5d609f492b88f0a96d87c9c2cc19ea3d8635472940c00574d0ba706b"
+    },
+    {
+      "bytes": 20107,
+      "git_blob": "c1d32ff49774e70551d4a727e53bff8b7f5a21f1",
+      "path": "acceptance/canonical_input_audit.json",
+      "sha256": "106826384b952b6ef0f202431d9a931b4337302877edd203187088e71d1cb4a6"
+    },
+    {
+      "bytes": 1922,
+      "git_blob": "2902041dc4e0eac7893848cfdf32fc32d1009fe5",
+      "path": "acceptance/fresh_source_observations.json",
+      "sha256": "5e971c64b522892f0958297fb4b889353130d7a23a7f4816859f294faa82f6b3"
+    },
+    {
+      "bytes": 13443,
+      "git_blob": "dc04d453e8816a3b6be58b3c822d54a7319eec12",
+      "path": "electric/complete_integrated_electric_row_bound.md",
+      "sha256": "d109f259a52b741dd905dd8298c7d98f9e38607b3f9e88cefd0fa0f7729086e9"
+    },
+    {
+      "bytes": 6740,
+      "git_blob": "4b9fa71eb12a3903f02667d84f9097b718ef49a2",
+      "path": "electric/complete_integrated_electric_row_bound_receipt.json",
+      "sha256": "7f9d9c1297b8e72351aa108d8c2717f47af74b432ba690ee5a5159ecee76c274"
+    },
+    {
+      "bytes": 14169,
+      "git_blob": "f4c5187ce2fd4bf8644c644cdb706b7da55e82e0",
+      "path": "electric/inputs/complete_momentum_signed_ward_relation.md",
+      "sha256": "4fb666a4ed13b5f8e88587b3e799e0866d0f7e8ab03eed3980c91bb68737aa20"
+    },
+    {
+      "bytes": 18900,
+      "git_blob": "09eee1a790650358b7e953f08e343f08bb44705a",
+      "path": "electric/inputs/complete_temporal_clover_commutator.md",
+      "sha256": "4b61ddcd7a98ea43388e5ecac9d01a8d222108b1f224cfbb23d4297bdfc45fb9"
+    },
+    {
+      "bytes": 17273,
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "path": "electric/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 15154,
+      "git_blob": "3eff2221a25d34ffaae07e71022a7518de9c9c62",
+      "path": "electric/inputs/exact_full_density_electric_car.md",
+      "sha256": "d7b1acfc994450be525d6b246e990c3c8d76f14a61a70b9058d8beedefccff9d"
+    },
+    {
+      "bytes": 21857,
+      "git_blob": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "path": "electric/inputs/original_electric_magnetic_derivative_gram.md",
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df"
+    },
+    {
+      "bytes": 23939,
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "path": "electric/inputs/source_transfer_theorem.md",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "bytes": 3091,
+      "git_blob": "b1005ef2c2d782073fba557e6638bd4355dc0572",
+      "path": "electric/source_provenance.json",
+      "sha256": "6b03aac3113be38f512bfe94a2358ea1e43dba6fea3efd602b63b9b67ecae369"
+    },
+    {
+      "bytes": 13847,
+      "git_blob": "adfcb3972ebb88c4bac4d4189fec9139bcd3e17d",
+      "path": "electric/verify_complete_integrated_electric_row_bound.py",
+      "sha256": "a7369f8f1415e253b6a77e1de31a2367d8778197b4049791bdd9edc9cdf617a7"
+    },
+    {
+      "bytes": 9604,
+      "git_blob": "0d5d76d10a1746c3267d434ec040df2b73de0f81",
+      "path": "input_provenance.json",
+      "sha256": "9085e73bff11bdf147cb5a7413cdaf26f346bfd971eb1e55bdefd33767db980c"
+    },
+    {
+      "bytes": 8017,
+      "git_blob": "6c59461396f8792ac67c781f67b7390f6d163d85",
+      "path": "reviews/current_margin_signed_review.json",
+      "sha256": "410904ef492e99314a4847dd345204e9e59bae8c1f40b021b422c90527c1298d"
+    },
+    {
+      "bytes": 4564,
+      "git_blob": "3037339fe1491c7aace6d75b34824c48d24ec5c2",
+      "path": "reviews/current_margin_signed_review.md",
+      "sha256": "8e03d9a2e87f0b8a4f3bf7a9c0b339778f69321bce8aa5d37e2b1c527a5653c6"
+    },
+    {
+      "bytes": 6856,
+      "git_blob": "05bc6716d2aac0bff2154fd0e49c2fa528e434f1",
+      "path": "reviews/root_thermal_review.json",
+      "sha256": "815e72d676d6cc79cce93f2245ec944af1c6503764a5d15b8be02cb12a770397"
+    },
+    {
+      "bytes": 7631,
+      "git_blob": "872749f10b58bba7e65bf44411281698b9438da0",
+      "path": "reviews/root_thermal_review.md",
+      "sha256": "0ea1554b37486790df53a1979bdbe51d2cec3826b9646a99af0b7ac3a092edc3"
+    },
+    {
+      "bytes": 1966,
+      "git_blob": "8bf36cd5c48db738b913a283338e389940ee77de",
+      "path": "reviews/root_thermal_review_replay.json",
+      "sha256": "24facdd7c477431d92e6d9c1ceb2cf22cd2fdd38f3c35117f2833f96ede27465"
+    },
+    {
+      "bytes": 8407,
+      "git_blob": "8fadd40145bb11904fc5a3ee8b349d0428cff21f",
+      "path": "reviews/staple_electric_review.json",
+      "sha256": "d39cde785806c9b08ee8055e4cbce433df883be19651171531937cee656db392"
+    },
+    {
+      "bytes": 7039,
+      "git_blob": "a75cf3023c59d330a3d0ff6f2e6f88710d2b33aa",
+      "path": "reviews/staple_electric_review.md",
+      "sha256": "c10a041e52905aecbea80a154f1691e5bc1af935ca7dc5e37fab15f18d939bd8"
+    },
+    {
+      "bytes": 15991,
+      "git_blob": "d6e34b77d839f6501cb2d8436bb19570d4959dd1",
+      "path": "reviews/verify_current_margin_signed_review.py",
+      "sha256": "5f82a4e76add2b8ad54612a7f8a678990cef388ed8bbf4c15805ca76dc5d2b9f"
+    },
+    {
+      "bytes": 9380,
+      "git_blob": "490bc04c4aa0b2f5cbaade0355cbf50607d9d994",
+      "path": "reviews/verify_root_thermal_review.py",
+      "sha256": "f20f26ec4b63165746f0cb338c8c03559a551c18a7afa6c893a772eeefc06be6"
+    },
+    {
+      "bytes": 7039,
+      "git_blob": "3215dacd7db164633fcac558a8c2e9320c324f99",
+      "path": "reviews/verify_staple_electric_review.py",
+      "sha256": "d2db3678858af79aa564cc0beba8c533fdce68e09be5c5268cd8b1a37639f3d4"
+    },
+    {
+      "bytes": 11789,
+      "git_blob": "37331a034b5166b5658a0ee9d2510b2fb302a364",
+      "path": "signed/complete_longitudinal_mass_contact.md",
+      "sha256": "1283f8a2b93320bd0f4347be5f1db974274012cf0b0715cd29584f26366acf7d"
+    },
+    {
+      "bytes": 2193,
+      "git_blob": "94df76df5c8e7a3837b2b622bd7e86fffd8d9243",
+      "path": "signed/complete_longitudinal_mass_contact_receipt.json",
+      "sha256": "6e9ba01d84d6b4918b851aac138894f828b6b7b125e4411f4087ddcacb6c81a1"
+    },
+    {
+      "bytes": 14169,
+      "git_blob": "f4c5187ce2fd4bf8644c644cdb706b7da55e82e0",
+      "path": "signed/inputs/complete_momentum_signed_ward_relation.md",
+      "sha256": "4fb666a4ed13b5f8e88587b3e799e0866d0f7e8ab03eed3980c91bb68737aa20"
+    },
+    {
+      "bytes": 17273,
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "path": "signed/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 15486,
+      "git_blob": "7045cdbdfecc4a2fb134032bbe202d44d89764ef",
+      "path": "signed/inputs/full_ward_numerator_calibration.md",
+      "sha256": "5a1ae0486b6a85c8a820f0b79307e6d11bfc9a8360bd40194cf8246e6b393aa7"
+    },
+    {
+      "bytes": 15030,
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "path": "signed/inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "bytes": 21857,
+      "git_blob": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "path": "signed/inputs/original_electric_magnetic_derivative_gram.md",
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df"
+    },
+    {
+      "bytes": 13784,
+      "git_blob": "878b4443251dbf02417eccb338b9781de718b051",
+      "path": "signed/inputs/original_ward_common_zero_geometry.md",
+      "sha256": "acd66485703e2d4f2982a25d0f12f99d20a39f3c8066bb224a266f18043739ef"
+    },
+    {
+      "bytes": 15040,
+      "git_blob": "cef8d2a7946dd1d64c950a36e57ff6d699dc9179",
+      "path": "signed/inputs/prior_marked_signal_acceptance.md",
+      "sha256": "14163562de01d9c74d9de05c5d5cc70765d004ef644b21a1a03b804decf7ed1c"
+    },
+    {
+      "bytes": 8683,
+      "git_blob": "23fdfe029212e1ea07a638a82aeb67a2a63dc7e4",
+      "path": "signed/inputs/thermal_response.md",
+      "sha256": "698530ada155de378f8d253223a01626a196038f6cdda30c37fde86f7c2e4e31"
+    },
+    {
+      "bytes": 3878,
+      "git_blob": "c15cdfafb6e157237fa339b4503acd23117e9ce0",
+      "path": "signed/source_provenance.json",
+      "sha256": "f67e8c955d41d7d1196449702540d322463a4c05d2a5c3123c86bd93087a25b1"
+    },
+    {
+      "bytes": 9941,
+      "git_blob": "30bc6bee0c925cd745f778bc9470337e1551c9ab",
+      "path": "signed/verify_complete_longitudinal_mass_contact.py",
+      "sha256": "418e005de607309657571be00ef3a1449f3c98e98c531d6573403a50c5639fe0"
+    },
+    {
+      "bytes": 19453,
+      "git_blob": "173d8b833dfeac8cef68ab5a4bd2b8d35d6a55e5",
+      "path": "thermal/complete_electric_magnetic_contact.md",
+      "sha256": "69500d91b8a0491c713cdf1911feb321539d9a9d63e4cd415875073efe17fe63"
+    },
+    {
+      "bytes": 59149,
+      "git_blob": "a36b0e51427c9a4e1a0173c3239d20f70f24b9e2",
+      "path": "thermal/complete_electric_magnetic_contact_receipt.json",
+      "sha256": "32bf305f85098b6288a2f9aca7a011cd5bda6ed5cfda40f878739ac52220ca19"
+    },
+    {
+      "bytes": 3191,
+      "git_blob": "d23f7fde9bb1c755dd4034fbbdb5b64be442dfda",
+      "path": "thermal/source_provenance.json",
+      "sha256": "359e5531800ea6c16606cb60a055df1cabe0dde192d5b17b8337d4ad24136edd"
+    },
+    {
+      "bytes": 17584,
+      "git_blob": "93b0229997b38a7e85931f2d80c3e3ac2a4e3f36",
+      "path": "thermal/verify_complete_electric_magnetic_contact.py",
+      "sha256": "dca370c248cd4d4d7d9edb1711ee0f6bf7bf4e2da68c3626c2b3e070c313bab4"
+    },
+    {
+      "bytes": 14134,
+      "git_blob": "03ef8faaec5ea4b305bb5aacc7d4d8b2569bd8f4",
+      "path": "verify_packet.py",
+      "sha256": "a2e2c3979146862ea87dd367a8626df2cafed17d3ac01287a08d8a358eef1083"
+    }
+  ],
+  "inherited_signed_diagnostic_groups": 1,
+  "inherited_signed_mass_contacts_replayed_without_new_credit": true,
+  "input_commit": "f029481e684c69c9d0a0d69da4dccae9fedb08a9",
+  "input_tree": "b67e0620e3d8ee4b0f5e31a34314987b7a4732df",
+  "integrated_magnetic_derivative_upper_bound_certified": true,
+  "new_completion_credit": 0,
+  "physical_signed_endpoint_or_determinant_certified": false,
+  "primary_scientific_method_groups": 2,
+  "reviewed_score": "1011/25",
+  "workflow": ".github/workflows/b08-bv-electric-row-20261129.yml",
+  "workflow_git_blob": "65fa22df0847055f69d3c1a37af22d9817ae8e9a",
+  "workflow_sha256": "35cb81f1d06a6f4eb58b86a6e722a562913e4d4f691fc2efaab3e899bce06bb5"
+}

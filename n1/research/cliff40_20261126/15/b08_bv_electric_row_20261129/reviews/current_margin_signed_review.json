@@ -1,0 +1,190 @@
+{
+  "actual_c2_and_both_thermal_arcs_retained": true,
+  "additional_primary_groups": 0,
+  "author_replay": {
+    "complete_stdout_equals_frozen_author_receipt": true,
+    "diagnostic_groups_replayed": 1,
+    "exit_code": 0,
+    "primary_groups_replayed": 0,
+    "stdout_sha256": "6e9ba01d84d6b4918b851aac138894f828b6b7b125e4411f4087ddcacb6c81a1"
+  },
+  "bindings": [
+    {
+      "bytes": 11789,
+      "path": "signed/complete_longitudinal_mass_contact.md",
+      "sha256": "1283f8a2b93320bd0f4347be5f1db974274012cf0b0715cd29584f26366acf7d"
+    },
+    {
+      "bytes": 9941,
+      "path": "signed/verify_complete_longitudinal_mass_contact.py",
+      "sha256": "418e005de607309657571be00ef3a1449f3c98e98c531d6573403a50c5639fe0"
+    },
+    {
+      "bytes": 2193,
+      "path": "signed/complete_longitudinal_mass_contact_receipt.json",
+      "sha256": "6e9ba01d84d6b4918b851aac138894f828b6b7b125e4411f4087ddcacb6c81a1"
+    },
+    {
+      "bytes": 3878,
+      "path": "signed/source_provenance.json",
+      "sha256": "f67e8c955d41d7d1196449702540d322463a4c05d2a5c3123c86bd93087a25b1"
+    },
+    {
+      "bytes": 15030,
+      "path": "signed/inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "bytes": 15030,
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_coherent_boundary_20261129/signed/inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "bytes": 17273,
+      "path": "signed/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 17273,
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_coherent_boundary_20261129/signed/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 14169,
+      "path": "signed/inputs/complete_momentum_signed_ward_relation.md",
+      "sha256": "4fb666a4ed13b5f8e88587b3e799e0866d0f7e8ab03eed3980c91bb68737aa20"
+    },
+    {
+      "bytes": 14169,
+      "git_blob": "f4c5187ce2fd4bf8644c644cdb706b7da55e82e0",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_momentum_gram_20261129/signed/complete_momentum_signed_ward_relation.md",
+      "sha256": "4fb666a4ed13b5f8e88587b3e799e0866d0f7e8ab03eed3980c91bb68737aa20"
+    },
+    {
+      "bytes": 15040,
+      "path": "signed/inputs/prior_marked_signal_acceptance.md",
+      "sha256": "14163562de01d9c74d9de05c5d5cc70765d004ef644b21a1a03b804decf7ed1c"
+    },
+    {
+      "bytes": 15040,
+      "git_blob": "cef8d2a7946dd1d64c950a36e57ff6d699dc9179",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_marked_signal_20261129/acceptance/acceptance_review.md",
+      "sha256": "14163562de01d9c74d9de05c5d5cc70765d004ef644b21a1a03b804decf7ed1c"
+    },
+    {
+      "bytes": 8683,
+      "path": "signed/inputs/thermal_response.md",
+      "sha256": "698530ada155de378f8d253223a01626a196038f6cdda30c37fde86f7c2e4e31"
+    },
+    {
+      "bytes": 8683,
+      "git_blob": "23fdfe029212e1ea07a638a82aeb67a2a63dc7e4",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/thermal_response.md",
+      "sha256": "698530ada155de378f8d253223a01626a196038f6cdda30c37fde86f7c2e4e31"
+    },
+    {
+      "bytes": 15486,
+      "path": "signed/inputs/full_ward_numerator_calibration.md",
+      "sha256": "5a1ae0486b6a85c8a820f0b79307e6d11bfc9a8360bd40194cf8246e6b393aa7"
+    },
+    {
+      "bytes": 15486,
+      "git_blob": "7045cdbdfecc4a2fb134032bbe202d44d89764ef",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_numerator_conditioning/mass/full_ward_numerator_calibration.md",
+      "sha256": "5a1ae0486b6a85c8a820f0b79307e6d11bfc9a8360bd40194cf8246e6b393aa7"
+    },
+    {
+      "bytes": 21857,
+      "path": "signed/inputs/original_electric_magnetic_derivative_gram.md",
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df"
+    },
+    {
+      "bytes": 21857,
+      "git_blob": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md",
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df"
+    },
+    {
+      "bytes": 13784,
+      "path": "signed/inputs/original_ward_common_zero_geometry.md",
+      "sha256": "acd66485703e2d4f2982a25d0f12f99d20a39f3c8066bb224a266f18043739ef"
+    },
+    {
+      "bytes": 13784,
+      "git_blob": "878b4443251dbf02417eccb338b9781de718b051",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/original_ward_common_zero_geometry.md",
+      "sha256": "acd66485703e2d4f2982a25d0f12f99d20a39f3c8066bb224a266f18043739ef"
+    },
+    {
+      "bytes": 4564,
+      "path": "reviews/current_margin_signed_review.md",
+      "sha256": "8e03d9a2e87f0b8a4f3bf7a9c0b339778f69321bce8aa5d37e2b1c527a5653c6"
+    },
+    {
+      "bytes": 15991,
+      "path": "reviews/verify_current_margin_signed_review.py",
+      "sha256": "5f82a4e76add2b8ad54612a7f8a678990cef388ed8bbf4c15805ca76dc5d2b9f"
+    }
+  ],
+  "diagnostic_method_groups_reviewed": 1,
+  "full_mass_Wilson_and_source_contacts_retained": true,
+  "human_operator": "Li Botao",
+  "independent_checks": {
+    "complete_scalar_contact": {
+      "arithmetic": "exact Gaussian integers and ordered exterior tuples",
+      "complete_adjoint_colors": 3,
+      "complete_curvature_planes": 6,
+      "complete_spinor_positions": 4,
+      "directionwise_graded_scalar_power_checks": 84,
+      "full_local_exterior_generators": 12,
+      "independent_curvature_color_spinor_contact_checks": 72,
+      "physical_source_coefficients_assigned": 0,
+      "scalar_power_six_nonzero_and_power_seven_zero": true
+    },
+    "longitudinal_mass_cancellation": {
+      "actual_current_divisor_replaced": false,
+      "all_explicit_mass_terms_and_entire_Wronskian_cancelled": true,
+      "direct_feasible_A_plus_C_identity": "passed",
+      "full_partition_normalization_contact_retained": true,
+      "independent_history_product_orders_checked": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "spurious_Wronskian_if_scalar_contact_is_omitted": "detected",
+      "stronger_cross_sign_assumed": false
+    }
+  },
+  "independent_physical_histories_retained": true,
+  "input_commit": "f029481e684c69c9d0a0d69da4dccae9fedb08a9",
+  "input_tree": "b67e0620e3d8ee4b0f5e31a34314987b7a4732df",
+  "new_completion_credit": 0,
+  "original_admissible_small_ratio_family_certified": false,
+  "original_source_blobs_matched_to_complete_input_tree": 8,
+  "physical_current_margin_certified": false,
+  "physical_determinant_margin_certified": false,
+  "physical_integrals_evaluated": 0,
+  "physical_numerator_endpoints_established": false,
+  "physical_origin_exclusion_certified": false,
+  "physical_positive_electric_row_margin_certified": false,
+  "primary_scientific_method_groups_reviewed": 0,
+  "review_date": "29 November 2026, America/New_York",
+  "review_document_sha256": "8e03d9a2e87f0b8a4f3bf7a9c0b339778f69321bce8aa5d37e2b1c527a5653c6",
+  "review_inception_commit": "f029481e684c69c9d0a0d69da4dccae9fedb08a9",
+  "review_kind": "Distinct internal AI analytic review with independent exact arithmetic and read-only author replay; not external human review or formal proof-system verification.",
+  "review_verifier_sha256": "5f82a4e76add2b8ad54612a7f8a678990cef388ed8bbf4c15805ca76dc5d2b9f",
+  "reviewed_author": "ChatGPT, GPT-6 Astra Pro, /root/signed_acceptance",
+  "reviewed_score": "1011/25",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/current_margin_audit",
+  "status": "passed",
+  "ward_and_ledger_unchanged": true
+}

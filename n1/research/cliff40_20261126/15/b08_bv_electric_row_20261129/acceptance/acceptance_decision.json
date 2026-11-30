@@ -1,0 +1,287 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/signed_acceptance",
+  "human_operator": "Li Botao",
+  "review_date": "29 November 2026, America/New_York",
+  "input_commit": "f029481e684c69c9d0a0d69da4dccae9fedb08a9",
+  "input_tree": "b67e0620e3d8ee4b0f5e31a34314987b7a4732df",
+  "decision": "accept_exact_component_results_at_stated_scope_with_zero_completion_credit",
+  "reviewed_score": "1011/25",
+  "target_score": "809/20",
+  "target_established": false,
+  "new_completion_credit": 0,
+  "primary_scientific_method_groups": 2,
+  "diagnostic_method_groups": 1,
+  "distinct_component_reviews": 3,
+  "distinct_review_bindings": 47,
+  "read_only_replays": 6,
+  "all_replays_read_only": true,
+  "actual_integrated_magnetic_derivative_upper_bound_proved": true,
+  "actual_integrated_negative_electric_row_bound_proved": true,
+  "complete_local_contact_bound_and_nonidentity_proved": true,
+  "complete_traced_contact_centered_derivative_zero": true,
+  "physical_positive_electric_row_margin_certified": false,
+  "physical_current_margin_certified": false,
+  "physical_origin_exclusion_certified": false,
+  "physical_numerator_endpoints_established": false,
+  "physical_determinant_margin_certified": false,
+  "physical_tuning_certified": false,
+  "original_admissible_small_ratio_family_certified": false,
+  "physical_current_normalized_Gram_error_control_certified": false,
+  "physical_interacting_haar_centers_evaluated": 0,
+  "ledger_changed": false,
+  "criteria_changed": false,
+  "assessment_changed": false,
+  "direct_ward_changed": false,
+  "bv_qme_and_direct_ward_histories_merged": false,
+  "actual_c2_normalization_replaced": false,
+  "original_physical_source_replaced": false,
+  "stronger_C_positive_condition_imposed": false,
+  "additional_prerequisites_added": [],
+  "original_regular_small_ratio_alternative_preserved": true,
+  "source_copies": 14,
+  "inherited_repository_inputs": 9,
+  "distinct_original_paths": 18,
+  "distinct_original_blobs": 15,
+  "canonical_atomic_leaves": 86,
+  "route_totals": {
+    "native_original": "25",
+    "native_corners": "26",
+    "wilson_majorana": "1011/25"
+  },
+  "own_signed_diagnostic_math_accepted_through": "reviews/current_margin_signed_review.json",
+  "own_science_independently_self_certified": false,
+  "distinct_review_records": [
+    "reviews/root_thermal_review.json",
+    "reviews/staple_electric_review.json",
+    "reviews/current_margin_signed_review.json"
+  ],
+  "mathematical_review_scope": "Distinct internal AI analytic reviews and exact finite diagnostic checks; no external human review or formal proof-system certificate.",
+  "publication_hosted_evidence_scope": "This prepublication decision makes no hosted CI claim; exact published objects and hosted checkout/logs are audited separately.",
+  "bindings": [
+    {
+      "path": "README.md",
+      "bytes": 9292,
+      "sha256": "542883c2bbf65c41cdff0a68a93d4256e4e08d5295e210e9704cd87f66a5adaa"
+    },
+    {
+      "path": "WORK_PACKET.md",
+      "bytes": 3310,
+      "sha256": "c3fa2b2eb9bc1777c995d4afffabcd46583e6c17d352a65e3ab997022e29252b"
+    },
+    {
+      "path": "acceptance/acceptance_replay.json",
+      "bytes": 13968,
+      "sha256": "9e6a30d43dc70df2ad0893aa5824ab230e0c8e00af8c86f45ec8f4c3ed9f09e7"
+    },
+    {
+      "path": "acceptance/acceptance_review.md",
+      "bytes": 12213,
+      "sha256": "19f092aa5d609f492b88f0a96d87c9c2cc19ea3d8635472940c00574d0ba706b"
+    },
+    {
+      "path": "acceptance/canonical_input_audit.json",
+      "bytes": 20107,
+      "sha256": "106826384b952b6ef0f202431d9a931b4337302877edd203187088e71d1cb4a6"
+    },
+    {
+      "path": "acceptance/fresh_source_observations.json",
+      "bytes": 1922,
+      "sha256": "5e971c64b522892f0958297fb4b889353130d7a23a7f4816859f294faa82f6b3"
+    },
+    {
+      "path": "electric/complete_integrated_electric_row_bound.md",
+      "bytes": 13443,
+      "sha256": "d109f259a52b741dd905dd8298c7d98f9e38607b3f9e88cefd0fa0f7729086e9"
+    },
+    {
+      "path": "electric/complete_integrated_electric_row_bound_receipt.json",
+      "bytes": 6740,
+      "sha256": "7f9d9c1297b8e72351aa108d8c2717f47af74b432ba690ee5a5159ecee76c274"
+    },
+    {
+      "path": "electric/inputs/complete_momentum_signed_ward_relation.md",
+      "bytes": 14169,
+      "sha256": "4fb666a4ed13b5f8e88587b3e799e0866d0f7e8ab03eed3980c91bb68737aa20"
+    },
+    {
+      "path": "electric/inputs/complete_temporal_clover_commutator.md",
+      "bytes": 18900,
+      "sha256": "4b61ddcd7a98ea43388e5ecac9d01a8d222108b1f224cfbb23d4297bdfc45fb9"
+    },
+    {
+      "path": "electric/inputs/current_and_ward.md",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "path": "electric/inputs/exact_full_density_electric_car.md",
+      "bytes": 15154,
+      "sha256": "d7b1acfc994450be525d6b246e990c3c8d76f14a61a70b9058d8beedefccff9d"
+    },
+    {
+      "path": "electric/inputs/original_electric_magnetic_derivative_gram.md",
+      "bytes": 21857,
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df"
+    },
+    {
+      "path": "electric/inputs/source_transfer_theorem.md",
+      "bytes": 23939,
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "path": "electric/source_provenance.json",
+      "bytes": 3091,
+      "sha256": "6b03aac3113be38f512bfe94a2358ea1e43dba6fea3efd602b63b9b67ecae369"
+    },
+    {
+      "path": "electric/verify_complete_integrated_electric_row_bound.py",
+      "bytes": 13847,
+      "sha256": "a7369f8f1415e253b6a77e1de31a2367d8778197b4049791bdd9edc9cdf617a7"
+    },
+    {
+      "path": "input_provenance.json",
+      "bytes": 9604,
+      "sha256": "9085e73bff11bdf147cb5a7413cdaf26f346bfd971eb1e55bdefd33767db980c"
+    },
+    {
+      "path": "reviews/current_margin_signed_review.json",
+      "bytes": 8017,
+      "sha256": "410904ef492e99314a4847dd345204e9e59bae8c1f40b021b422c90527c1298d"
+    },
+    {
+      "path": "reviews/current_margin_signed_review.md",
+      "bytes": 4564,
+      "sha256": "8e03d9a2e87f0b8a4f3bf7a9c0b339778f69321bce8aa5d37e2b1c527a5653c6"
+    },
+    {
+      "path": "reviews/root_thermal_review.json",
+      "bytes": 6856,
+      "sha256": "815e72d676d6cc79cce93f2245ec944af1c6503764a5d15b8be02cb12a770397"
+    },
+    {
+      "path": "reviews/root_thermal_review.md",
+      "bytes": 7631,
+      "sha256": "0ea1554b37486790df53a1979bdbe51d2cec3826b9646a99af0b7ac3a092edc3"
+    },
+    {
+      "path": "reviews/root_thermal_review_replay.json",
+      "bytes": 1966,
+      "sha256": "24facdd7c477431d92e6d9c1ceb2cf22cd2fdd38f3c35117f2833f96ede27465"
+    },
+    {
+      "path": "reviews/staple_electric_review.json",
+      "bytes": 8407,
+      "sha256": "d39cde785806c9b08ee8055e4cbce433df883be19651171531937cee656db392"
+    },
+    {
+      "path": "reviews/staple_electric_review.md",
+      "bytes": 7039,
+      "sha256": "c10a041e52905aecbea80a154f1691e5bc1af935ca7dc5e37fab15f18d939bd8"
+    },
+    {
+      "path": "reviews/verify_current_margin_signed_review.py",
+      "bytes": 15991,
+      "sha256": "5f82a4e76add2b8ad54612a7f8a678990cef388ed8bbf4c15805ca76dc5d2b9f"
+    },
+    {
+      "path": "reviews/verify_root_thermal_review.py",
+      "bytes": 9380,
+      "sha256": "f20f26ec4b63165746f0cb338c8c03559a551c18a7afa6c893a772eeefc06be6"
+    },
+    {
+      "path": "reviews/verify_staple_electric_review.py",
+      "bytes": 7039,
+      "sha256": "d2db3678858af79aa564cc0beba8c533fdce68e09be5c5268cd8b1a37639f3d4"
+    },
+    {
+      "path": "signed/complete_longitudinal_mass_contact.md",
+      "bytes": 11789,
+      "sha256": "1283f8a2b93320bd0f4347be5f1db974274012cf0b0715cd29584f26366acf7d"
+    },
+    {
+      "path": "signed/complete_longitudinal_mass_contact_receipt.json",
+      "bytes": 2193,
+      "sha256": "6e9ba01d84d6b4918b851aac138894f828b6b7b125e4411f4087ddcacb6c81a1"
+    },
+    {
+      "path": "signed/inputs/complete_momentum_signed_ward_relation.md",
+      "bytes": 14169,
+      "sha256": "4fb666a4ed13b5f8e88587b3e799e0866d0f7e8ab03eed3980c91bb68737aa20"
+    },
+    {
+      "path": "signed/inputs/current_and_ward.md",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "path": "signed/inputs/full_ward_numerator_calibration.md",
+      "bytes": 15486,
+      "sha256": "5a1ae0486b6a85c8a820f0b79307e6d11bfc9a8360bd40194cf8246e6b393aa7"
+    },
+    {
+      "path": "signed/inputs/original_condition.md",
+      "bytes": 15030,
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "path": "signed/inputs/original_electric_magnetic_derivative_gram.md",
+      "bytes": 21857,
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df"
+    },
+    {
+      "path": "signed/inputs/original_ward_common_zero_geometry.md",
+      "bytes": 13784,
+      "sha256": "acd66485703e2d4f2982a25d0f12f99d20a39f3c8066bb224a266f18043739ef"
+    },
+    {
+      "path": "signed/inputs/prior_marked_signal_acceptance.md",
+      "bytes": 15040,
+      "sha256": "14163562de01d9c74d9de05c5d5cc70765d004ef644b21a1a03b804decf7ed1c"
+    },
+    {
+      "path": "signed/inputs/thermal_response.md",
+      "bytes": 8683,
+      "sha256": "698530ada155de378f8d253223a01626a196038f6cdda30c37fde86f7c2e4e31"
+    },
+    {
+      "path": "signed/source_provenance.json",
+      "bytes": 3878,
+      "sha256": "f67e8c955d41d7d1196449702540d322463a4c05d2a5c3123c86bd93087a25b1"
+    },
+    {
+      "path": "signed/verify_complete_longitudinal_mass_contact.py",
+      "bytes": 9941,
+      "sha256": "418e005de607309657571be00ef3a1449f3c98e98c531d6573403a50c5639fe0"
+    },
+    {
+      "path": "thermal/complete_electric_magnetic_contact.md",
+      "bytes": 19453,
+      "sha256": "69500d91b8a0491c713cdf1911feb321539d9a9d63e4cd415875073efe17fe63"
+    },
+    {
+      "path": "thermal/complete_electric_magnetic_contact_receipt.json",
+      "bytes": 59149,
+      "sha256": "32bf305f85098b6288a2f9aca7a011cd5bda6ed5cfda40f878739ac52220ca19"
+    },
+    {
+      "path": "thermal/source_provenance.json",
+      "bytes": 3191,
+      "sha256": "359e5531800ea6c16606cb60a055df1cabe0dde192d5b17b8337d4ad24136edd"
+    },
+    {
+      "path": "thermal/verify_complete_electric_magnetic_contact.py",
+      "bytes": 17584,
+      "sha256": "dca370c248cd4d4d7d9edb1711ee0f6bf7bf4e2da68c3626c2b3e070c313bab4"
+    },
+    {
+      "path": "verify_packet.py",
+      "bytes": 14134,
+      "sha256": "a2e2c3979146862ea87dd367a8626df2cafed17d3ac01287a08d8a358eef1083"
+    },
+    {
+      "repository_path": ".github/workflows/b08-bv-electric-row-20261129.yml",
+      "bytes": 1186,
+      "sha256": "35cb81f1d06a6f4eb58b86a6e722a562913e4d4f691fc2efaab3e899bce06bb5"
+    }
+  ]
+}

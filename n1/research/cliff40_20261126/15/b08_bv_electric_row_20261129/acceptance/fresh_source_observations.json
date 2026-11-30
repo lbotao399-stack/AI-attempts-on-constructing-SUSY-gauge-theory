@@ -1,0 +1,56 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/signed_acceptance",
+  "human_operator": "Li Botao",
+  "review_date": "29 November 2026, America/New_York",
+  "input_commit": "f029481e684c69c9d0a0d69da4dccae9fedb08a9",
+  "input_tree": "b67e0620e3d8ee4b0f5e31a34314987b7a4732df",
+  "fresh_read_only_observations": [
+    {
+      "resource": "issue149",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/149",
+      "number": 149,
+      "state": "open",
+      "assignees": [
+        "lbotao399-stack"
+      ],
+      "body_read": true,
+      "title": "[Task] Cliff40 15: Assemble the same-regulator quantitative one-step theorem"
+    },
+    {
+      "resource": "pr236",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/236",
+      "number": 236,
+      "state": "open",
+      "head": {
+        "sha": "f029481e684c69c9d0a0d69da4dccae9fedb08a9",
+        "ref": "work/149-bv-momentum-gram-20261129"
+      },
+      "base": {
+        "sha": "241518db6c7078a89101b7c955c6997ca5dba7c6",
+        "ref": "work/149-bv-coherent-boundary-20261129"
+      },
+      "merged": false,
+      "assignees": [],
+      "body_read": false,
+      "title": "B08: retain every momentum in the ordered thermal Gram"
+    },
+    {
+      "resource": "ward227",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/227",
+      "number": 227,
+      "state": "open",
+      "head": {
+        "sha": "9696f48a5e17299b1bb838ff9c895072f864f1db",
+        "ref": "work/149-adjoint-force-20261129"
+      },
+      "base": {
+        "sha": "9125bd8d4251e5a165d96a016ab3781f23ea25cd",
+        "ref": "work/149-retained-center-20261129"
+      },
+      "merged": false,
+      "assignees": [],
+      "body_read": false,
+      "title": "B08: actual center-partition adjoint Haar response; score 40.44 unchanged"
+    }
+  ]
+}

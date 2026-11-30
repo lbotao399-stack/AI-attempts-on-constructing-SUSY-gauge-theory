@@ -1,0 +1,73 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/signed_acceptance",
+  "human_operator": "Li Botao",
+  "input_commit": "f029481e684c69c9d0a0d69da4dccae9fedb08a9",
+  "input_tree": "b67e0620e3d8ee4b0f5e31a34314987b7a4732df",
+  "source_tree_validation": "All complete source copies were matched by exact Git blob ID and length to the freshly fetched nontruncated PR236 tree before copying.",
+  "sources": [
+    {
+      "input_commit": "f029481e684c69c9d0a0d69da4dccae9fedb08a9",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_coherent_boundary_20261129/signed/inputs/original_condition.md",
+      "copy": "inputs/original_condition.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "bytes": 15030
+    },
+    {
+      "input_commit": "f029481e684c69c9d0a0d69da4dccae9fedb08a9",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_coherent_boundary_20261129/signed/inputs/current_and_ward.md",
+      "copy": "inputs/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "bytes": 17273
+    },
+    {
+      "input_commit": "f029481e684c69c9d0a0d69da4dccae9fedb08a9",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_momentum_gram_20261129/signed/complete_momentum_signed_ward_relation.md",
+      "copy": "inputs/complete_momentum_signed_ward_relation.md",
+      "git_blob": "f4c5187ce2fd4bf8644c644cdb706b7da55e82e0",
+      "sha256": "4fb666a4ed13b5f8e88587b3e799e0866d0f7e8ab03eed3980c91bb68737aa20",
+      "bytes": 14169
+    },
+    {
+      "input_commit": "f029481e684c69c9d0a0d69da4dccae9fedb08a9",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_marked_signal_20261129/acceptance/acceptance_review.md",
+      "copy": "inputs/prior_marked_signal_acceptance.md",
+      "git_blob": "cef8d2a7946dd1d64c950a36e57ff6d699dc9179",
+      "sha256": "14163562de01d9c74d9de05c5d5cc70765d004ef644b21a1a03b804decf7ed1c",
+      "bytes": 15040
+    },
+    {
+      "input_commit": "f029481e684c69c9d0a0d69da4dccae9fedb08a9",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/thermal_response.md",
+      "copy": "inputs/thermal_response.md",
+      "git_blob": "23fdfe029212e1ea07a638a82aeb67a2a63dc7e4",
+      "sha256": "698530ada155de378f8d253223a01626a196038f6cdda30c37fde86f7c2e4e31",
+      "bytes": 8683
+    },
+    {
+      "input_commit": "f029481e684c69c9d0a0d69da4dccae9fedb08a9",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_numerator_conditioning/mass/full_ward_numerator_calibration.md",
+      "copy": "inputs/full_ward_numerator_calibration.md",
+      "git_blob": "7045cdbdfecc4a2fb134032bbe202d44d89764ef",
+      "sha256": "5a1ae0486b6a85c8a820f0b79307e6d11bfc9a8360bd40194cf8246e6b393aa7",
+      "bytes": 15486
+    },
+    {
+      "input_commit": "f029481e684c69c9d0a0d69da4dccae9fedb08a9",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md",
+      "copy": "inputs/original_electric_magnetic_derivative_gram.md",
+      "git_blob": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df",
+      "bytes": 21857
+    },
+    {
+      "input_commit": "f029481e684c69c9d0a0d69da4dccae9fedb08a9",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/original_ward_common_zero_geometry.md",
+      "copy": "inputs/original_ward_common_zero_geometry.md",
+      "git_blob": "878b4443251dbf02417eccb338b9781de718b051",
+      "sha256": "acd66485703e2d4f2982a25d0f12f99d20a39f3c8066bb224a266f18043739ef",
+      "bytes": 13784
+    }
+  ]
+}
