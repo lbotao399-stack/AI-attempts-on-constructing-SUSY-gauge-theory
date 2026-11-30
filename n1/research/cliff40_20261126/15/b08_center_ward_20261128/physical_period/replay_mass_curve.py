@@ -24,14 +24,17 @@ def mul_const(a,c):
     return (c*a[0],c*a[1]) if c>=0 else (c*a[1],c*a[0])
 
 
-def parse_curve(raw, dual=None):
+def parse_curve(raw, dual=None, *, radius=F(1,2592)):
     header,*lines=raw.decode().splitlines()
     tag,n,seed,hot,sweep,origin,gap=header.split()
     assert tag=='curve'
     key=tuple(map(int,(n,seed,hot,sweep,origin)))
     n=key[0]
-    h=F(float.fromhex(gap))-F(1,2592)
-    assert h>0
+    radius=F(radius)
+    h=F(float.fromhex(gap))-radius
+    assert radius>0 and h>0
+    # The archived degree j uses the coordinate 2592*m. Evaluate instead at t=m/radius.
+    scale=2592*radius
     terms={}
     sinks={}
     for line in lines:
@@ -60,7 +63,7 @@ def parse_curve(raw, dual=None):
                 for col in range(4):
                     interval=terms[col,j][2+2*ch:4+2*ch]
                     readout=add(readout,mul_const(interval,-1 if gamma and col>=2 else 1))
-                projected.append(readout)
+                projected.append(mul_const(readout,scale**j))
         coeff.append(projected)
     if sinks:
         assert set(sinks)==set(range(4))
@@ -69,16 +72,16 @@ def parse_curve(raw, dual=None):
     errors=[F(0)]*3
     slopes=[F(0)]*3
     for col in range(4):
-        tail=terms[col,degree][1]/2592
-        residual=sum(terms[col,j][0] for j in range(degree+1))+tail
-        tangent=sum(j*terms[col,j][0] for j in range(1,degree+1))+(degree+1)*tail
+        tail=radius*scale**degree*terms[col,degree][1]
+        residual=sum(scale**j*terms[col,j][0] for j in range(degree+1))+tail
+        tangent=sum(j*scale**j*terms[col,j][0] for j in range(1,degree+1))+(degree+1)*tail
         for ch,norm in enumerate(sinks[col]):
             dual_bound=norm/h
             if dual is not None:
                 err,y_norm=dual[ch,col]
-                dual_bound=min(dual_bound,(1+1/(2592*h))*y_norm+err/h)
+                dual_bound=min(dual_bound,(1+radius/h)*y_norm+err/h)
             errors[ch]+=dual_bound*residual
-            slopes[ch]+=dual_bound*(tangent+residual/(2592*h))
+            slopes[ch]+=dual_bound*(tangent+radius*residual/h)
     return key,(coeff,errors,slopes)
 
 
@@ -131,7 +134,7 @@ def read_duals(path):
     return fields
 
 
-def read_curves(path, require_digest=False, duals=None):
+def read_curves(path, require_digest=False, duals=None, *, radius=F(1,2592)):
     curves={}
     digests={}
     for digest,raw in records(path,require_digest or duals is not None):
@@ -142,7 +145,7 @@ def read_curves(path, require_digest=False, duals=None):
             if reference is not None:
                 sha,gap,dual=reference
                 assert sha==digest and gap==F(float.fromhex(header[-1].decode()))
-        key,curve=parse_curve(raw,dual)
+        key,curve=parse_curve(raw,dual,radius=radius)
         assert digests.setdefault(key[:-1],digest)==digest
         assert key not in curves
         curves[key]=curve
@@ -188,7 +191,13 @@ if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('archive',type=Path)
     parser.add_argument('--crossing',action='store_true')
+    parser.add_argument('--radius',type=F,default=F(1,2592),help='positive bare-mass radius')
     args=parser.parse_args()
-    curves=read_curves(args.archive)
-    print('Full-cap polynomial fields:',len(curves))
+    if args.crossing and args.radius!=F(1,2592):
+        parser.error('--crossing uses the original 1/2592 mass cap')
+    curves=read_curves(args.archive,radius=args.radius)
+    if args.radius==F(1,2592):
+        print('Full-cap polynomial fields:',len(curves))
+    else:
+        print('Mass radius:',args.radius,'polynomial fields:',len(curves))
     if args.crossing:check_crossing(curves)
