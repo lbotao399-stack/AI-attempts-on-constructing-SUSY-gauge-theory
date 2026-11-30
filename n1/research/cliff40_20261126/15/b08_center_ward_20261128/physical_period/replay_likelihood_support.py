@@ -115,7 +115,7 @@ def endpoints():
                       'high-weight masks:', *(hex(m) for m in masks))
 
 
-def biased_root():
+def narrow_curves():
     radius = F(1, 2592)
     origins = {}
     for path in (HERE/'wide_mass_curves.xz', HERE/'ward_running_hot_curve.xz'):
@@ -128,18 +128,13 @@ def biased_root():
             assert (key[-1] == 0) == (path.name == 'wide_mass_curves.xz')
             origins[key[-1]] = curve
     assert set(origins) == set(range(45))
-    # With probability 1/65 select origin 43, otherwise select uniformly.
-    mean = mean_curve(list(origins.values()))
-    def weighted(x, y):
-        return (64*x+y)/65
-    # The uniform mean already handles zero-padding the degree-11 curves.
-    coeff, error, slope = mean
-    other, other_error, other_slope = origins[43]
-    coeff = [[tuple(weighted(x, y) for x,y in zip(box, target, strict=True))
-              for box,target in zip(degree, other[j] if j<len(other) else [(0,0)]*6, strict=True)]
-             for j, degree in enumerate(coeff)]
-    biased = (coeff, [weighted(x,y) for x,y in zip(error,other_error,strict=True)],
-              [weighted(x,y) for x,y in zip(slope,other_slope,strict=True)])
+    return [origins[i] for i in range(45)]
+
+
+def biased_root(curves):
+    radius = F(1,2592)
+    # Uniform time translation with probability 64/65; otherwise select origin 43.
+    biased = mean_curve(curves, [64+45*(i==43) for i in range(45)])
     full_cap = (F(-1), F(1))
     values = projected(biased, full_cap)
     p, den = ward(values)
@@ -155,8 +150,44 @@ def biased_root():
     print('cap D x 10^18', outward(den,10**18), 'dP/dm x 10^15',outward(slope,10**15))
 
 
+def cap_likelihood_threshold(curves):
+    radius = F(1,2592)
+    cap = (F(-1), F(1))
+    mask = int('1cfc023db63d',16)
+    rows = []
+    for curve in curves:
+        values = projected(curve,cap)
+        rows.append(as_integers([values[i]+values[i+1] for i in (0,2,4)]))
+    for high in (10798849,10799014):
+        low = 10**7
+        _, _, minimum_mask = common_minimum(rows,2,low,high)
+        assert minimum_mask == mask
+        biased = mean_curve(curves,[high if mask>>i & 1 else low for i in range(45)])
+        denominators, slopes = [], []
+        for j in range(8):
+            cell = F(j,4)-1,F(j+1,4)-1
+            values = projected(biased,cell)
+            denominators.append(ward(values)[1])
+            slopes.append(mul_const(num_tangent(values,projected(biased,cell,True)), 1/radius))
+        slope_floor = min(x[0] for x in slopes)
+        den_upper = max(x[1] for x in denominators)
+        assert slope_floor>0 and den_upper<0
+        minus = ward(projected(biased,(F(-1),F(-1))))[0]
+        zero = ward(projected(biased,(F(0),F(0))))[0]
+        if high==10798849:
+            assert minus[0]>0
+        else:
+            assert minus[1]<0<zero[0]
+        print('narrow cap R =', F(high,low), 'minimizing mask',hex(mask),
+              'P(-1/2592) and P(0) x 10^24:',outward(minus,10**24),outward(zero,10**24),
+              'dP/dm x 10^18 >', int(slope_floor*10**18),
+              'D x 10^18 <', -((-den_upper*10**18)//1))
+
+
 if __name__ == '__main__':
     if not __debug__:
         raise RuntimeError('Enable certificate assertions')
     endpoints()
-    biased_root()
+    curves = narrow_curves()
+    biased_root(curves)
+    cap_likelihood_threshold(curves)

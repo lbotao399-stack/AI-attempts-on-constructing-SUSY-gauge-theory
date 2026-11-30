@@ -30,6 +30,18 @@ To verify the independent bounds, take at each origin the two spin readouts of t
 
 For identical likelihoods the objective is quadratic. Differentiation with respect to one weight gives a linear form in all 45 weights, including its own weight. Whenever this derivative interval on the whole current box is strictly positive or negative, every minimum has that coordinate at its lower or upper endpoint respectively. At each tabulated bound this procedure fixes all coordinates. The replay then encloses the original ordered determinant at the resulting vertex. These thresholds concern assigned weights on oriented translates. Realizing a given witness by a particular October observation requires its actual likelihood.
 
+## First common likelihood ratio admitting a zero anywhere in the mass cap
+
+Let the same weights in $[1,R]$ apply at every mass and in both independent histories of the oriented tube. The least ratio allowing a regular zero somewhere in $|m|\le 1/2592$ lies strictly between
+$$
+      \frac{10798849}{10^7}< R_* < \frac{10799014}{10^7}.
+$$
+Thus the larger likelihood need exceed the smaller by less than $7.99014\%$. For a fixed base tube law, the first zero occurs at its negative mass endpoint. Across the entire cap, the same set of higher-weight origins minimizes the **unnormalized quadratic** at both displayed ratios. In zero-based origin indexing its bit mask is `0x1cfc023db63d`. The positive normalization by the square of the sum of weights preserves the signs and zeros.
+
+To check the common minimizing mask over the whole cap, enclose each of the 45 curves on that single closed interval and fix the signs of the quadratic partial derivatives as above. Then combine the row coefficients at the minimizing weights *before* bounding the mass derivative on eight cells. In units of $10^{-24}$ the two numerator enclosures at $m=-1/2592$ are $(17226,5558154)$ at the lower ratio and $(-5543078,-2169)$ at the upper ratio. Their normalized numerator mass derivatives exceed $114057\cdot10^{-18}$ and $114189\cdot10^{-18}$ respectively throughout the cap. At $m=0$ the upper-ratio numerator exceeds $42915418\cdot10^{-24}$. At this same ratio the minimizing weighting thus gives a unique simple root in $(-1/2592,0)$ with $10^{18}\widehat\delta/Z^2<-260421$. Every permitted weighting at the lower ratio retains positive numerator throughout the cap.
+
+The [independent interval calculation](../reviews/likelihood_support_scope.md) fixes the same minimizing mask for **all** intervening common ratios, proves its positive mass derivative there, and bounds the determinant away from zero for every common weighting in the whole searched range. At $m=-1/2592$ the unnormalized numerator of the minimizing mask decreases strictly with the upper weight, proving the first-contact statement. All these probability choices are on the measured family of translates; the physical probability on their exterior remains necessary for B08.
+
 ## Support of observations under the recovered October kernel
 
 For an integrable real fine source $F$ (including its unnormalized density), write $F_+=\max(F,0)$ and $F_-=\max(-F,0)$. Any real linear combination of the two spin readouts can be used. At every outgoing gauge field the October push $T$ obeys

@@ -11,18 +11,23 @@ from replay_running_rows import log_bounds, read
 from replay_wide_root import HERE, RADIUS, SMALL_CHORD, hull, mass_slope_bounds, outward, projected
 
 
-def mean_curve(curves):
-    # A shorter polynomial has zero higher coefficients. Its own value and
-    # derivative residuals still apply everywhere on the original closed cap.
-    count = len(curves)
+def mean_curve(curves, weights=None):
+    # Pad coefficient powers only. Each original remainder applies on the whole cap.
+    if weights is None:
+        weights = [1]*len(curves)
+    if len(weights) != len(curves) or any(w < 0 for w in weights) or sum(weights) <= 0:
+        raise ValueError("Curve weights must be nonnegative and have positive total")
+    weight_sum = sum(weights)
+    def average(values):
+        return sum(w*x for w,x in zip(weights, values, strict=True))/weight_sum
     coefficients, errors, slopes = zip(*curves, strict=True)
     padding = [(F(0), F(0))] * 6
     powers = []
     for degree in zip_longest(*coefficients, fillvalue=padding):
-        powers.append([tuple(sum(component) / count for component in zip(*row, strict=True))
+        powers.append([tuple(average(component) for component in zip(*row, strict=True))
                        for row in zip(*degree, strict=True)])
-    return (powers, [sum(x)/count for x in zip(*errors, strict=True)],
-            [sum(x)/count for x in zip(*slopes, strict=True)])
+    return (powers, [average(x) for x in zip(*errors, strict=True)],
+            [average(x) for x in zip(*slopes, strict=True)])
 
 
 def source_checks(curve_paths, direct_paths):

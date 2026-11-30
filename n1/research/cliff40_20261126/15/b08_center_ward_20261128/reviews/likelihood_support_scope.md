@@ -44,8 +44,25 @@ $$
 -659<10^3\partial_m(P/\widehat\delta)<-370.
 $$
 
+## First common likelihood giving a zero anywhere in the narrow cap
+
+I placed the six open-tube row enclosures for each origin on the $2^{-100}$ grid by outward rounding, using increasing interval powers of $u$ as above. Take the low weight to be $100000$ and allow its common high endpoint to vary continuously over $[107988,107991]$. For the numerator derivative test with respect to each unfixed weight, every unfixed coordinate starts in $[100000,107991]$. A positive derivative fixes the low endpoint. A negative derivative fixes the high endpoint, whose interval remains $[107988,107991]$ in subsequent tests. Sweeping in descending origin order resolved all 45 coordinates on the whole mass cap. The unique minimizing mask of the **unnormalized** quadratic is `0x1cfc023db63d` for every high endpoint in this interval. Division by the square of the positive sum of weights preserves its sign.
+
+For this mask, summing the normalized weighted rows and their derivatives on the eight mass cells gives $10^{18}\partial_m(P/Z^2)>105018$ simultaneously for every high endpoint in that interval. Independently, allow each of the 45 weights to range in $[100000,107991]$. For each raw coordinate sum, enclose $100000$ times the sum of the origin rows plus the sum of their products with $[0,7991]$. Substitution in $c_2\tau_1-c_1\tau_2$ gives a strictly positive lower bound. Division of that lower bound by $(45\cdot107991)^2$ gives $10^{18}(-\widehat\delta/Z^2)>115105$ throughout the cap for all these common weights.
+
+For this mask the normalized numerator attains its minimum over mass at the left endpoint $m=-1/2592$. At fixed mass, each unnormalized coordinate is affine in the high weight, with slope equal to the sum over the marked origins. Differentiating the two products using these slopes gives a strictly negative upper bound for the unnormalized numerator derivative with respect to the high weight at the left endpoint throughout $[107988,107991]$. Explicit substitution there gives
+
+| $R$ | Interval for $10^{24}P/Z^2$ at $m=-1/2592$ |
+|---|---|
+| $107988/100000$ | $[1668494,7209428]$ |
+| $10798849/10^7$ | $[17226,5558154]$ |
+| $10799014/10^7$ | $[-5543078,-2169]$ |
+| $107991/100000$ | $[-8441122,-2900223]$ |
+
+Hence, for each fixed admissible oriented-tube law, the first common likelihood ratio producing a quotient zero anywhere in the closed cap lies strictly in $(10798849,10799014)/10^7$. At this threshold the mask above gives a simple zero at $m=-1/2592$. For all smaller ratios the numerator is positive throughout the cap, by nesting the weight boxes. At $R=107991/100000$ the same mask has $10^{24}(P/Z^2)(0)\in[40044315,45557271]$, so its unique root lies strictly between $-1/2592$ and zero. The mass derivative and root here hold with the likelihood fixed as the mass varies. [Cap replay](../physical_period/replay_likelihood_support.py)
+
 ## October push
 
 For the positive and negative parts $F_+=\max(F,0)$ and $F_-=\max(-F,0)$ of the integrable source, October's push $T$ has $TF=TF_+-TF_-$. The exact loss of the unnormalized scalar upper support at one coarse output is $(R-1)\min(TF_+,TF_-)$ for $R\ge1$. The pointwise maximizer assigns $R$ to $F>0$ and one elsewhere. Dividing by a likelihood-dependent vacuum or forming the two-history determinant requires its own analysis.
 
-I compiled the [Lean source](../OctoberLikelihoodSupport.lean) independently against both recovered October trees using Lean 4.32.0. Each output had SHA-256 `d2b1c7648818815fdd4997a0de9a79aec9a32a1e8de53e24857f743581e04dec`. Both theorems reported only `propext`, `Classical.choice` and `Quot.sound`. The rational replay source SHA-256 was `cbb43c8012d102e971786442d7b7a42f1558b38f606c4e20b38c37bcf6872d68`. The unrestricted signed integral and cutoff-uniform Ward estimates remain open. [Lean receipt](../likelihood_support_receipt.json)
+I compiled the [Lean source](../OctoberLikelihoodSupport.lean) independently against both recovered October trees using Lean 4.32.0. Each output had SHA-256 `d2b1c7648818815fdd4997a0de9a79aec9a32a1e8de53e24857f743581e04dec`. Both theorems reported only `propext`, `Classical.choice` and `Quot.sound`. The rational replay source SHA-256 with the cap-threshold calculation was `ecc265c0ff9939635a347c34f54ab74b3704ffa31c008f993d9f1c2cb7f228b7`. The unrestricted signed integral and cutoff-uniform Ward estimates remain open. [Lean receipt](../likelihood_support_receipt.json)
