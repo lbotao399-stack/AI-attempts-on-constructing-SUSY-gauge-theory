@@ -1,0 +1,136 @@
+{
+  "files": [
+    {
+      "bytes": 4415,
+      "path": "README.md",
+      "sha256": "ef6dd6584ac2a2ce7a3420d85faa91fe83f17dd940ef1d088889ffb30c2febf8"
+    },
+    {
+      "bytes": 3068,
+      "path": "WORK_PACKET.md",
+      "sha256": "df500c9e1a1eb55d9eb909185618e01ebb545c8102b15a3c9f1a170078815840"
+    },
+    {
+      "bytes": 21318,
+      "path": "conditional/complete_spatial_thermal_magnetic_bound.md",
+      "sha256": "cd51261c77f14599cd7610e0016cb4d1452f69ed3b8e20e99f77580723b4e0e2"
+    },
+    {
+      "bytes": 2387,
+      "path": "conditional/spatial_thermal_magnetic_receipt.json",
+      "sha256": "2dd176db54bf4cd3ff82ee30a3c8709718df3e8bd1f9b59bec58faaad59e58be"
+    },
+    {
+      "bytes": 8950,
+      "path": "conditional/verify_spatial_thermal_magnetic_bound.py",
+      "sha256": "6ad8e1cc091bcbd3cad00783879d49d5726729a993128648590448614bd04ee6"
+    },
+    {
+      "bytes": 4621,
+      "path": "input_provenance.json",
+      "sha256": "8018bd44d91d6eff1728a309ef36b04d935d5bc7fb48e6c3e04ae0eb568baf45"
+    },
+    {
+      "bytes": 5979,
+      "path": "residual/actual_endpoint_margin_scope.md",
+      "sha256": "b989b909019efbd41181545b434f5d08f877f439de1de65690e08ffe1359bfa7"
+    },
+    {
+      "bytes": 671,
+      "path": "residual/actual_margin_scope_receipt.json",
+      "sha256": "116c74f95d06401656e0d8b12247b3f84ae96eae5212115f894deddd51422c6e"
+    },
+    {
+      "bytes": 2257,
+      "path": "residual/verify_actual_margin_scope.py",
+      "sha256": "c3b685affb398b4e0e2877c341773590b3b4e89c3afe48573fd9e7958a061eec"
+    },
+    {
+      "bytes": 10449,
+      "path": "reviews/acceptance_review.md",
+      "sha256": "1c239cbe0668a78a5d3ad81a8908b9663cce9928289639644ae4eaaf4adc5904"
+    },
+    {
+      "bytes": 2923,
+      "path": "reviews/residual_review.md",
+      "sha256": "27eeaa6e5d7fda71ba80657f68e87a106d7c4314a0c753f15374778521f3d7c4"
+    },
+    {
+      "bytes": 10601,
+      "path": "reviews/signed_review.md",
+      "sha256": "78eeaf71a1601c352db0ad7e3738989465114befba489cc4dba2c2a89a363534"
+    },
+    {
+      "bytes": 15553,
+      "path": "signed/complete_tilted_coercivity_and_clover_contacts.md",
+      "sha256": "d5e9621aaa6ec4c3d7976bac934b33ac54d199c965131e0a0a33426748892593"
+    },
+    {
+      "bytes": 8836,
+      "path": "signed/complete_ward_clover_cancellation_test.md",
+      "sha256": "347e7167da12a8406a0ac6d400400dad10cd97a080428e706a5bb50abedf2df6"
+    },
+    {
+      "bytes": 499,
+      "path": "signed/tilted_coercivity_receipt.json",
+      "sha256": "ebd587b45bd89af9a84917b55fc9abb5562ddb1a00cd21bc9ab17757fe284f36"
+    },
+    {
+      "bytes": 15057,
+      "path": "signed/verify_complete_tilted_coercivity.py",
+      "sha256": "fc5f3c5e34d63348fab187cbc5f7a12fc57db3a3d9fd9561a5f7f4621a9b93a2"
+    },
+    {
+      "bytes": 10104,
+      "path": "signed/verify_complete_ward_clover_cancellation.py",
+      "sha256": "a20730cdbfbea27d6c0c3ead5e8da01abc5455d6ef9a21e396ae0945c4f33f77"
+    },
+    {
+      "bytes": 591,
+      "path": "signed/ward_clover_cancellation_receipt.json",
+      "sha256": "33c1b0a697b7d9df57d49acbe6f7be992c46dda186df492ce12e9b9a871b4fe0"
+    },
+    {
+      "bytes": 4371,
+      "path": "verify_packet.py",
+      "sha256": "beb816b830f0a9e7c5801d5c54f41c832fa1096f10756118a85f4c6ef2c3121b"
+    }
+  ],
+  "input_commit": "baf072ab38acceeb214ef348394e2009379d7f3e",
+  "new_completion_credit": 0,
+  "primary_exact_groups": 11,
+  "programs": [
+    {
+      "exact_groups": 3,
+      "group_field": "primary_groups",
+      "path": "conditional/verify_spatial_thermal_magnetic_bound.py",
+      "receipt": "conditional/spatial_thermal_magnetic_receipt.json",
+      "receipt_key": "result"
+    },
+    {
+      "exact_groups": 4,
+      "group_field": "exact_groups",
+      "path": "signed/verify_complete_tilted_coercivity.py",
+      "receipt": "signed/tilted_coercivity_receipt.json"
+    },
+    {
+      "exact_groups": 2,
+      "group_field": "exact_groups",
+      "path": "signed/verify_complete_ward_clover_cancellation.py",
+      "receipt": "signed/ward_clover_cancellation_receipt.json"
+    },
+    {
+      "exact_groups": 2,
+      "group_field": "finite_exact_groups_passed",
+      "path": "residual/verify_actual_margin_scope.py",
+      "receipt": "residual/actual_margin_scope_receipt.json"
+    }
+  ],
+  "reviewed_score": "1011/25",
+  "schema_version": 1,
+  "workflow": {
+    "bytes": 1847,
+    "path": ".github/workflows/b08-bv-physical-margin-20261201.yml",
+    "sha256": "feae13a341dc62c07bb60df36d48b746cd02e1b6fb731ff6d4d8d836b8df26ae"
+  }
+}

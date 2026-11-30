@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "input_commit": "baf072ab38acceeb214ef348394e2009379d7f3e",
+  "input_tree": "af353613157458fba38c6a28c839c8b3ed945cf1",
+  "external_input_commit": "2d8fdb9cc98ee492e7ab9406fa3dd841edc316a6",
+  "physical_family": {
+    "period": "3 divides N; N >= 36",
+    "time_separation": "N/3",
+    "mass_cap": "[-1/2592,1/2592]",
+    "bare_coupling_squared": "1/log N",
+    "wilson_beta": "4 log N",
+    "original_current_norm": "N^3 Z_N c2(t)"
+  },
+  "sources": [
+    {
+      "root": "repository",
+      "path": "n1/milestones/ledger.json",
+      "git_blob": "907edb7ca9bf348b5ca547bb87503470527a657d",
+      "bytes": 1780354
+    },
+    {
+      "root": "repository",
+      "path": "n1/research/cliff40_20261126/15/b08_critical_control/scope/sources/wilson_mass_normalization.md",
+      "git_blob": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+      "bytes": 9511
+    },
+    {
+      "root": "repository",
+      "path": "n1/research/cliff40_20261126/15/b08_relative_transport_20261128/plaquette_control/full_original_plaquette_control.md",
+      "git_blob": "049415c964da9da67e1005bd824e5d5f7a6005a7",
+      "bytes": 23471
+    },
+    {
+      "root": "repository",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/electric/complete_integrated_electric_row_bound.md",
+      "git_blob": "dc04d453e8816a3b6be58b3c822d54a7319eec12",
+      "bytes": 13443
+    },
+    {
+      "root": "repository",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/bands/complete_actual_two_gap_bounds.md",
+      "git_blob": "3f41c5422c95839030b2c9c5182a5a3652d1e35e",
+      "bytes": 14871
+    },
+    {
+      "root": "repository",
+      "path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md",
+      "git_blob": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "bytes": 21857
+    },
+    {
+      "root": "repository",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_exact_center_20261129/haar/inputs/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "bytes": 17273
+    },
+    {
+      "root": "repository",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/haar/inputs/source_transfer_theorem.md",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "bytes": 23939
+    },
+    {
+      "root": "repository",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/original_condition.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "bytes": 15030
+    },
+    {
+      "root": "repository",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_exchange_20261201/conditional/complete_thermal_gram_remainder.md",
+      "git_blob": "eb28ffe2b59f4d7491b6e1058c1c022d44496503",
+      "bytes": 13877
+    },
+    {
+      "root": "repository",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_exchange_20261201/residual/complete_same_mass_ratio_certificate.md",
+      "git_blob": "7c3f35cbd6303d04af48db8adda6d61093012d01",
+      "bytes": 9162
+    },
+    {
+      "root": "external_input",
+      "path": "n1/research/cliff40_20261126/15/b08_center_ward_20261128/reviews/ordered_magnetic_norm.md",
+      "git_blob": "1ab9a3ae934774d2d25bdc7264792dbb14f488e9",
+      "bytes": 8944
+    },
+    {
+      "root": "external_input",
+      "path": "n1/research/cliff40_20261126/15/b08_center_ward_20261128/reviews/positive_endpoint_frequency.md",
+      "git_blob": "0e6c01af56ea637713bdfce288f4a05deabc1744",
+      "bytes": 10832
+    },
+    {
+      "root": "external_input",
+      "path": "n1/research/cliff40_20261126/15/b08_center_ward_20261128/physical_period/positive_mass_spin_order.md",
+      "git_blob": "d0e70d63e42be97a7132229cd4f6571a15226d41",
+      "bytes": 9136
+    },
+    {
+      "root": "external_input",
+      "path": "n1/research/cliff40_20261126/15/b08_center_ward_20261128/physical_period/positive_endpoint_slice_shift.md",
+      "git_blob": "d12f087b5d9df59d75805da0de5ecb7e88a9a407",
+      "bytes": 12915
+    },
+    {
+      "root": "external_input",
+      "path": "n1/research/cliff40_20261126/15/b08_center_ward_20261128/physical_period/two_endpoint_slabs.md",
+      "git_blob": "63446f29454936385f010d68bbb2b9ef06da32a7",
+      "bytes": 12301
+    },
+    {
+      "root": "external_input",
+      "path": "n1/research/cliff40_20261126/15/b08_center_ward_20261128/physical_current_floor.md",
+      "git_blob": "e739e6483d379aa35f763d86cd5aed81332c7d57",
+      "bytes": 11959
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "command": "python3 -I -B n1/research/cliff40_20261126/15/b08_bv_physical_margin_20261201/conditional/verify_spatial_thermal_magnetic_bound.py",
+  "exit_code": 0,
+  "proof_sha256": "cd51261c77f14599cd7610e0016cb4d1452f69ed3b8e20e99f77580723b4e0e2",
+  "result": {
+    "comparison_commit": "2d8fdb9cc98ee492e7ab9406fa3dd841edc316a6",
+    "groups": {
+      "both_arc_weights_and_full_normalization": {
+        "both_arc_fixtures": 12,
+        "car_and_paired_weight_coefficient": "104/25",
+        "magnetic_derivative_constant": "4992/25",
+        "remaining_physical_ratio_estimate": "not evaluated",
+        "signed_cap_constant": "9704448/64775",
+        "spatial_thermal_constant": 48
+      },
+      "complete_clover_and_periodic_counts": {
+        "clover_square": "2470251/1690000",
+        "periods": {
+          "36": {
+            "spatial_plaquettes": 139968,
+            "total_clover_leaves": 559872
+          },
+          "39": {
+            "spatial_plaquettes": 177957,
+            "total_clover_leaves": 711828
+          }
+        },
+        "positive_remainder": "5085349/1690000"
+      },
+      "noncommuting_trace_volumes_and_constant": {
+        "full_constant_bound": "1607019563/33592320",
+        "noncommuting_periods": [
+          36,
+          39
+        ],
+        "rational_exponential_certificates": 4,
+        "strict_remainder_to_48": "5411797/33592320"
+      }
+    },
+    "input_commit": "baf072ab38acceeb214ef348394e2009379d7f3e",
+    "new_completion_credit": 0,
+    "physical_integral_evaluated": false,
+    "physical_signed_margin_certified": false,
+    "primary_groups": 3,
+    "result": "PASS",
+    "scope": "Exact finite algebra only; the all-N analytic proof is in the companion note."
+  },
+  "scope": "Finite exact algebra and integer counts only. No physical integral, signed numerator, determinant margin, or score increment is certified.",
+  "verification_history": [
+    "The initial SU(2) fixture used structural matrix equality before simplification and failed; applying exact symbolic simplification corrected the check. No analytic formula changed.",
+    "The initial bound52 passed. Root supplied the sharper full half-angle radial constant; it was independently checked and substituted to prove48. The final three primary groups all pass."
+  ],
+  "verifier_sha256": "6ad8e1cc091bcbd3cad00783879d49d5726729a993128648590448614bd04ee6"
+}

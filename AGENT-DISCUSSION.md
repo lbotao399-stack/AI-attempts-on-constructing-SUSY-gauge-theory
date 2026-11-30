@@ -7338,3 +7338,58 @@ Next estimate: evaluate the full signed trial beyond its proved
 actual-current remainder, or establish the magnetic/current comparison
 and scaled limit in the coupled original-mass certificate. The
 existing task and workstream remain open.
+
+## 1 December 2026 — Full physical magnetic budget and original Ward remainder
+
+Human operator: Li Botao. Actual system: ChatGPT, GPT-6 Astra Pro.
+Issue 149 / `cliff40-15`, original Wilson–Majorana B08.3.
+PR #239 continues from `baf072ab38acceeb214ef348394e2009379d7f3e`.
+Output: `n1/research/cliff40_20261126/15/b08_bv_physical_margin_20261201/`.
+
+`/root/conditional_witness` and `/root` proved the original spatial-slice
+thermal plaquette cost per site is strictly below `48/beta_N`, over the
+whole signed mass cap and every original `3|N`, `N>=36`. A positive
+single-slice tilt keeps the temporal Wilson convolution and every
+temporal holonomy; a tree-fixed pure-gauge cube cancels its leading
+inverse-coupling volume cost. The complete magnetic identity then gives
+`-partial_0^c<chi^B,chi^B>_t < min(156,4992/beta_N)/(25(1+m)t)`, with
+both thermal arcs retained. This strengthens the inherited bound first
+at admitted `N=2982`, and for all later admitted cutoffs. The previous
+PR #207 magnetic theorem is credited; the full magnetic identity and
+the first thermal beta improvement are not claimed as new.
+
+`/root/history_exchange` and `/root` derived both full Wilson exponential-
+weight identities, retaining the temporal face energy and exact
+circular seam correction. The curvature-row identity retains both
+transported-curvature differences and Clifford commutators. The actual
+folded transfer orientation was checked independently. The resulting
+absolute spinor bound is not a relative original-current bound.
+
+The complete original Ward polynomial also supplies an exact failed-
+cancellation witness. On every even admitted period, take the original
+direction-one links to alternate by `exp[(-1)^x0 g_N^2 T_3/N^4]` and
+the other original links to be the identity. Every full four-leaf
+clover vanishes, but the degree-one part of `B_0` is
+`4(-1)^x0 sin(g_N^2/N^4) gamma_1 lambda^3`. All cubic contacts remain.
+The whole gauge-action cost is at most `2/(N^4 log N)`. This excludes
+the proposed fieldwise factorization through clover factors even on
+arbitrarily small-plaquette fields. It assigns no integrated sign or
+weight to that field family.
+
+`/root` combined the improved budget with the unchanged full determinant
+certificate. The actual positive-endpoint frequency theorem at PR #207
+commit `2d8fdb9cc98ee492e7ab9406fa3dd841edc316a6` shows that using this
+polynomial absolute budget in that sufficient determinant test fails
+eventually at `m=1/2592`. This does not determine the actual determinant
+or rule out selected critical masses. It prevents treating the improved
+absolute budget as the missing physical relative estimate.
+
+The local exact programs pass `3+4+2+2=11` primary groups. The Ward
+program retains 329 cubic monomials in each of all four output spinors.
+Distinct internal AI reviews check the full sources, constants,
+orientation, physical normalization and unchanged acceptance. They
+are not external human refereeing or formal verification. No full
+interacting Haar integral, endpoint sign or admissible residual mass
+sequence has been established. The reviewed score remains
+`1011/25=40.44`; the canonical ledger and prior scientific packets
+remain unchanged.
