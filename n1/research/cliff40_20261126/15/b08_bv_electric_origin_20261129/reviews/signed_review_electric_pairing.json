@@ -1,0 +1,72 @@
+{
+  "additional_primary_groups": 0,
+  "author_reviewed": "/root/current_margin_audit",
+  "bindings": [
+    {
+      "path": "analytic/complete_electric_center_pairing.md",
+      "sha256": "e882d3405bf9e19db3b32ebcdf4ef488175b14f22ae366b823d763874b342a0b"
+    },
+    {
+      "path": "analytic/complete_electric_center_pairing_receipt.json",
+      "sha256": "9b091f0d776de6c147f553efc657e200a740567422b2d77cab78d0f3680d78a6"
+    },
+    {
+      "path": "analytic/inputs/complete_marked_current_comparison.md",
+      "sha256": "73a06ba61750238b15a4fbed252dda12d960947680f32a12e090ca35c2a518fd"
+    },
+    {
+      "path": "analytic/inputs/complete_temporal_clover_commutator.md",
+      "sha256": "4b61ddcd7a98ea43388e5ecac9d01a8d222108b1f224cfbb23d4297bdfc45fb9"
+    },
+    {
+      "path": "analytic/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "path": "analytic/inputs/finite_character_positive_weight.md",
+      "sha256": "5f6f96f8a5bda08720ac580f086fe72b44e7307eb056f5f773ddf7b9cab82f9b"
+    },
+    {
+      "path": "analytic/inputs/full_electric_wronskian_control.md",
+      "sha256": "d2675396204dd1fd382b820fc09691776aa7c02344f1dd0ff1622749f9e3c56b"
+    },
+    {
+      "path": "analytic/inputs/old_current_margin_obstruction.md",
+      "sha256": "90b6567b69f64e5dfcf51ef9a317ddb1191297ff8199a293d86db5c95095a68b"
+    },
+    {
+      "path": "analytic/inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "path": "analytic/inputs/original_electric_magnetic_derivative_gram.md",
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df"
+    },
+    {
+      "path": "analytic/inputs/pointwise_reality_and_history_pairing.md",
+      "sha256": "fcc6ec46634225d0e0a5af26ed2b717142c2ca3d26f1211042f7340fdcd32bda"
+    },
+    {
+      "path": "analytic/source_provenance.json",
+      "sha256": "c0a596588b44349289172d7a9d1b830e1b7546f22be995f431616e3d2b1d221d"
+    },
+    {
+      "path": "analytic/verify_complete_electric_center_pairing.py",
+      "sha256": "36eea5e4c76a11b29eadc31e8a00b3b8192e9c2ca2978a0ff7809db2cca84baf"
+    }
+  ],
+  "decision": "Accept exact actual-source center pairing and strict error-budget improvement only",
+  "human_operator": "Li Botao",
+  "input_commit": "a00e789ab1062eeca85dc33fa8f1c42cccb71fce",
+  "new_completion_credit": 0,
+  "physical_centers_evaluated": 0,
+  "physical_current_margin_certified": false,
+  "physical_endpoint_signs_established": false,
+  "physical_origin_exclusion_established": false,
+  "physical_tuning_certified": false,
+  "replayed_primary_groups": 2,
+  "review_document_sha256": "ca40eff5e390b5c442eb1ab7b5fe4069168d6af5926b5976ccbda566088e0d8c",
+  "reviewed_score": "1011/25",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/signed_acceptance",
+  "source_pins_checked": 9
+}

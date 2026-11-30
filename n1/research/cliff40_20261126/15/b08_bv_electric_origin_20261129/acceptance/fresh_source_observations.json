@@ -1,0 +1,35 @@
+{
+  "live_refs": [
+    {
+      "pull_request": 231,
+      "head": "a00e789ab1062eeca85dc33fa8f1c42cccb71fce",
+      "base": "24f76c47a2763848e40f95aaaa58f7ffc485c0eb",
+      "state": "open",
+      "head_ref": "work/149-bv-joint-remainder-20261129"
+    },
+    {
+      "pull_request": 227,
+      "head": "9696f48a5e17299b1bb838ff9c895072f864f1db",
+      "base": "9125bd8d4251e5a165d96a016ab3781f23ea25cd",
+      "state": "open",
+      "head_ref": "work/149-adjoint-force-20261129"
+    }
+  ],
+  "protected_metadata": [
+    {
+      "repository_path": "n1/milestones/ledger.json",
+      "git_blob": "907edb7ca9bf348b5ca547bb87503470527a657d",
+      "metadata_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a00e789ab1062eeca85dc33fa8f1c42cccb71fce/n1/milestones/ledger.json"
+    },
+    {
+      "repository_path": "n1/milestones/B08_refinement_1_5.md",
+      "git_blob": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+      "metadata_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a00e789ab1062eeca85dc33fa8f1c42cccb71fce/n1/milestones/B08_refinement_1_5.md"
+    },
+    {
+      "repository_path": "coordination/assessment.json",
+      "git_blob": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "metadata_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a00e789ab1062eeca85dc33fa8f1c42cccb71fce/coordination/assessment.json"
+    }
+  ]
+}

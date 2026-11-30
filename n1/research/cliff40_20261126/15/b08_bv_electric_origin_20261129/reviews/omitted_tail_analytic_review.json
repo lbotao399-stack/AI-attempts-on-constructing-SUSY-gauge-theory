@@ -1,0 +1,36 @@
+{
+  "additional_primary_groups": 0,
+  "conditional_coefficient_binary_endpoints": [
+    495605,
+    495609
+  ],
+  "global_certificate_obstruction_proved": false,
+  "input_commit": "a00e789ab1062eeca85dc33fa8f1c42cccb71fce",
+  "new_completion_credit": 0,
+  "passed": true,
+  "physical_integrals_evaluated": 0,
+  "physical_origin_exclusion_certified": false,
+  "read_only_replay_exit_code": 0,
+  "receipt_unchanged": true,
+  "reviewed_claims": [
+    "48-term logarithm bounds and both half-coupling endpoints",
+    "24 positive Bessel terms and exact geometric remainder indices",
+    "six positive omitted orders and ratio bound for all following orders",
+    "six alternating omitted orders and negative next remainder",
+    "sixth-power endpoint directions and positive difference before squaring",
+    "overlap determinant identity and denominator endpoint directions",
+    "Bernoulli bounds and exact exponents 495605,495609"
+  ],
+  "reviewed_file_sha256": {
+    "omitted_tail_analytic_review.md": "941c3a04d1dd62117c2256d99f49057c2fcf68bbd4fc01c9bc3d17ad6a6fd050",
+    "review_vacuum_schur_tail.py": "9546c325675b3957d89896a8d3577bd2f8f045139a6ed7f912ddc26bd0fe7c85",
+    "vacuum_schur_independent_receipt.json": "32bed51dddb00533f108a056e488d3e411d6df42ce1c203f4b947edda4e04074"
+  },
+  "reviewed_score": "1011/25",
+  "reviewer": {
+    "agent": "/root/current_margin_audit",
+    "human_operator": "Li Botao",
+    "system": "ChatGPT, GPT-6 Astra Pro"
+  },
+  "schema": "independent-omitted-tail-analytic-review-v1"
+}

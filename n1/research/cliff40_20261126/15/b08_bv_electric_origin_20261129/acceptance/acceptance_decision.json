@@ -1,0 +1,266 @@
+{
+  "actual_current_divisor_preserved": true,
+  "all_original_contacts_preserved": true,
+  "analytic_review_hash_binding_rows_checked": 45,
+  "assessment_changed": false,
+  "averaging_distinct_review": "reviews/vacuum_mean_analytic_review.json",
+  "bindings": [
+    {
+      "path": "README.md",
+      "sha256": "d63337df913efb9af1f5f003a748d3a00d9f9118d98ccab8731878452a6e3a81"
+    },
+    {
+      "path": "WORK_PACKET.md",
+      "sha256": "2dbb62739f5894cdcfc745fa0a751ddf1ac97b06cbf3878d1b93194886bab7ba"
+    },
+    {
+      "path": "acceptance/acceptance_replay.json",
+      "sha256": "189be72dfdc938a72e10778f0ad20dc4806a0b6d7bd0f519f50748ad67b39555"
+    },
+    {
+      "path": "acceptance/acceptance_review.md",
+      "sha256": "58ef6bbffbe4ca85855b6fb8503e3040cb4064c15b88c6af75b0624c0431d0d6"
+    },
+    {
+      "path": "acceptance/canonical_input_audit.json",
+      "sha256": "415f3b102c0650daeb1839e76d95f8e47d706ddec0e5edca6cb804c1e9f0f3da"
+    },
+    {
+      "path": "acceptance/fresh_source_observations.json",
+      "sha256": "570764361f5485dbb1dceb8dfa0f91555da8dc3a4bef675bdb5ccde15bf37209"
+    },
+    {
+      "path": "analytic/complete_electric_center_pairing.md",
+      "sha256": "e882d3405bf9e19db3b32ebcdf4ef488175b14f22ae366b823d763874b342a0b"
+    },
+    {
+      "path": "analytic/complete_electric_center_pairing_receipt.json",
+      "sha256": "9b091f0d776de6c147f553efc657e200a740567422b2d77cab78d0f3680d78a6"
+    },
+    {
+      "path": "analytic/inputs/complete_marked_current_comparison.md",
+      "sha256": "73a06ba61750238b15a4fbed252dda12d960947680f32a12e090ca35c2a518fd"
+    },
+    {
+      "path": "analytic/inputs/complete_temporal_clover_commutator.md",
+      "sha256": "4b61ddcd7a98ea43388e5ecac9d01a8d222108b1f224cfbb23d4297bdfc45fb9"
+    },
+    {
+      "path": "analytic/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "path": "analytic/inputs/finite_character_positive_weight.md",
+      "sha256": "5f6f96f8a5bda08720ac580f086fe72b44e7307eb056f5f773ddf7b9cab82f9b"
+    },
+    {
+      "path": "analytic/inputs/full_electric_wronskian_control.md",
+      "sha256": "d2675396204dd1fd382b820fc09691776aa7c02344f1dd0ff1622749f9e3c56b"
+    },
+    {
+      "path": "analytic/inputs/old_current_margin_obstruction.md",
+      "sha256": "90b6567b69f64e5dfcf51ef9a317ddb1191297ff8199a293d86db5c95095a68b"
+    },
+    {
+      "path": "analytic/inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "path": "analytic/inputs/original_electric_magnetic_derivative_gram.md",
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df"
+    },
+    {
+      "path": "analytic/inputs/pointwise_reality_and_history_pairing.md",
+      "sha256": "fcc6ec46634225d0e0a5af26ed2b717142c2ca3d26f1211042f7340fdcd32bda"
+    },
+    {
+      "path": "analytic/source_provenance.json",
+      "sha256": "c0a596588b44349289172d7a9d1b830e1b7546f22be995f431616e3d2b1d221d"
+    },
+    {
+      "path": "analytic/verify_complete_electric_center_pairing.py",
+      "sha256": "36eea5e4c76a11b29eadc31e8a00b3b8192e9c2ca2978a0ff7809db2cca84baf"
+    },
+    {
+      "path": "averaging/complete_vacuum_mean_integration.md",
+      "sha256": "2741e34ea9e68296e76e9017ae3b362714c397e3767a45cea24a4c25a156fef6"
+    },
+    {
+      "path": "averaging/vacuum_mean_integration_receipt.json",
+      "sha256": "57edef87d868f82c933192a2df8e2156dee697c6bc3c34e45055a38c0aedb92f"
+    },
+    {
+      "path": "averaging/verify_complete_vacuum_mean_integration.py",
+      "sha256": "02cc1651aa39879a45a51ebda9b5b7d751b5b886cbff22285e9b2d5a9985f299"
+    },
+    {
+      "path": "contractions/complete_electric_center_contraction.md",
+      "sha256": "69bb6edfd1903c85e94c2f384ed2e52063f9ed3ee35e3b3f74f816ee2023618d"
+    },
+    {
+      "path": "contractions/complete_electric_center_contraction_certificate.json",
+      "sha256": "c37edc8cd9272e681c6f4372e0069f4f7b6978b030ce37bb82872549e5cb9a27"
+    },
+    {
+      "path": "contractions/source_provenance.json",
+      "sha256": "3e7c9e2264f09065c1a6e2aee72120a74528912f504b8a2fb8e19dd23fa35b48"
+    },
+    {
+      "path": "contractions/verify_complete_electric_center_contraction.py",
+      "sha256": "c4c5044abfe0a0776eb70ed587e6ad52d4e0c15624516071506e54c37f7cfc3a"
+    },
+    {
+      "path": "endpoints/complete_mass_reflection_defect.md",
+      "sha256": "fb90c9de845429c4fef42c18e99ca67d850e2b0381d0782f9ab39e6d58271eaa"
+    },
+    {
+      "path": "endpoints/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "path": "endpoints/inputs/full_ward_numerator_calibration.md",
+      "sha256": "5a1ae0486b6a85c8a820f0b79307e6d11bfc9a8360bd40194cf8246e6b393aa7"
+    },
+    {
+      "path": "endpoints/inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "path": "endpoints/inputs/original_ward_common_zero_geometry.md",
+      "sha256": "acd66485703e2d4f2982a25d0f12f99d20a39f3c8066bb224a266f18043739ef"
+    },
+    {
+      "path": "endpoints/mass_reflection_receipt.json",
+      "sha256": "f326b21cef75d32071e0dbe9417cbb7535b6227a1d442cce8fdd17d238a40fdb"
+    },
+    {
+      "path": "endpoints/source_provenance.json",
+      "sha256": "a8e0b3e7c3db75b3692ce79903d21e3fd977eb6cfdb4c7802b18a9273cb1d345"
+    },
+    {
+      "path": "endpoints/verify_complete_mass_reflection.py",
+      "sha256": "61b01d79c52908594ff646dbecf70d24b317d7b154c883eafc88eeee7fff70ef"
+    },
+    {
+      "path": "input_provenance.json",
+      "sha256": "b2d2c422ed3a67f9e0e668f8dd07e8ec62a34cf8b7c217c88039dd3cc0d8e3f4"
+    },
+    {
+      "path": "reviews/omitted_tail_analytic_review.json",
+      "sha256": "c25a0c36f3fd2d51cd880ca6ae0a99277bea9355ed22e4a9effa467f9cfeb59d"
+    },
+    {
+      "path": "reviews/omitted_tail_analytic_review.md",
+      "sha256": "941c3a04d1dd62117c2256d99f49057c2fcf68bbd4fc01c9bc3d17ad6a6fd050"
+    },
+    {
+      "path": "reviews/review_vacuum_schur_tail.py",
+      "sha256": "9546c325675b3957d89896a8d3577bd2f8f045139a6ed7f912ddc26bd0fe7c85"
+    },
+    {
+      "path": "reviews/root_mass_reflection_review.json",
+      "sha256": "28c5b42e7c9ecade9fa076c0d3c110d6c247660772fe8bcc546a083d86bbc328"
+    },
+    {
+      "path": "reviews/root_mass_reflection_review.md",
+      "sha256": "1781682df16623c5f3581f54cca4ce933d97225e066514b3ad1f091146861d97"
+    },
+    {
+      "path": "reviews/signed_review_electric_contractions.json",
+      "sha256": "ea6932eccca9a2c9fb077cd8ea51968874aad03e91d1ea2ce2c3dc83efe7d41d"
+    },
+    {
+      "path": "reviews/signed_review_electric_contractions.md",
+      "sha256": "f85664a75c0c55c9b8e7fbe2e12254b7ed145079072c4800e57ec7fe838b4854"
+    },
+    {
+      "path": "reviews/signed_review_electric_pairing.json",
+      "sha256": "dfb8e60e13ce68cb1df4a369f6acb8d0e91eeed15850a2e505e9f5c5db9d3b2e"
+    },
+    {
+      "path": "reviews/signed_review_electric_pairing.md",
+      "sha256": "ca40eff5e390b5c442eb1ab7b5fe4069168d6af5926b5976ccbda566088e0d8c"
+    },
+    {
+      "path": "reviews/vacuum_mean_analytic_review.json",
+      "sha256": "48dc18f7bb077f6d51e3f491ad5d54931da1b9c6696a788b32510ae7dd355962"
+    },
+    {
+      "path": "reviews/vacuum_mean_analytic_review.md",
+      "sha256": "599ae14bf504408827f7a85890b0179a9ae5d4c3f7ac9f01b1e7ffab590f72fe"
+    },
+    {
+      "path": "reviews/vacuum_mean_omitted_tail_crosscheck.json",
+      "sha256": "0836e6d57bf8baf2d498929530f527fddfe11c61b4f3c98dc926a7be79c7d757"
+    },
+    {
+      "path": "reviews/vacuum_schur_independent_receipt.json",
+      "sha256": "32bed51dddb00533f108a056e488d3e411d6df42ce1c203f4b947edda4e04074"
+    },
+    {
+      "path": "verify_packet.py",
+      "sha256": "2320da2f472888b2df0b1221b52fba2c2f8a7140172aa5cba1880913f2ad87c5"
+    },
+    {
+      "repository_path": ".github/workflows/b08-bv-electric-origin-20261129.yml",
+      "sha256": "f0c70ce876a6a7f03937858281fd4eea3a8163b3084f9fcd8ca8858316fa334e"
+    }
+  ],
+  "both_electric_character_boundaries_preserved": true,
+  "both_thermal_arcs_preserved": true,
+  "conditional_mean_deficit_is_physical_current_margin": false,
+  "conditional_schur_obstruction_applies_to": "Squared remainder before exact source-invariant vacuum-sign summation; also valid after sink-slice odd pairing alone",
+  "conditional_vacuum_mean_deficit_interval": [
+    "2^-811",
+    "2^-810"
+  ],
+  "criteria_changed": false,
+  "decision": "Accept the bounded exact source results and conditional arithmetic; original physical origin exclusion and tuning remain open",
+  "direct_ward_changed": false,
+  "distinct_original_source_blobs": 15,
+  "distinct_original_source_paths": 18,
+  "endpoint_authorship_conflict": {
+    "acceptance_reviewer_is_endpoint_author": true,
+    "distinct_reviewer": "ChatGPT, GPT-6 Astra Pro, /root",
+    "endpoint_claim_independently_certified_by_acceptance_reviewer": false,
+    "review": "reviews/root_mass_reflection_review.json"
+  },
+  "global_origin_certificate_obstruction_established": false,
+  "hosted_execution_claimed": false,
+  "human_operator": "Li Botao",
+  "inherited_repository_inputs_checked": 8,
+  "input_commit": "a00e789ab1062eeca85dc33fa8f1c42cccb71fce",
+  "input_copies_checked": 13,
+  "input_tree": "dd2d335aa89241f018e3f607e496b88f7d113a50",
+  "ledger_changed": false,
+  "local_candidate_only": true,
+  "new_completion_credit": 0,
+  "original_admissible_small_ratio_sequence_obtained": false,
+  "original_cutoff": "J = ceil(64 log N)-2",
+  "original_mass_window": "|m| <= 1/2592",
+  "original_running_coupling": "beta_N = 4 log N",
+  "physical_current_margin_certified": false,
+  "physical_determinant_margin_established": false,
+  "physical_histories_remain_independent": true,
+  "physical_numerator_endpoints_established": false,
+  "physical_origin_exclusion_certified": false,
+  "physical_signed_centers_evaluated": 0,
+  "physical_tuning_certified": false,
+  "primary_method_groups_by_component": {
+    "analytic": 2,
+    "averaging": 1,
+    "contractions": 3,
+    "endpoints": 2
+  },
+  "primary_scientific_method_groups": 8,
+  "protected_original_files_checked": 3,
+  "publication_preservation_claimed": false,
+  "remaining_continuous_gauge_integrals_evaluated": 0,
+  "reviewed_score": "1011/25",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/signed_acceptance",
+  "reviewer_and_provenance_checks_add_primary_groups": 0,
+  "schema": "complete-electric-origin-acceptance-v1",
+  "source_polynomials_preserved": true,
+  "target_score": "809/20",
+  "target_score_established": false
+}

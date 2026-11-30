@@ -1,0 +1,49 @@
+{
+  "additional_primary_groups": 0,
+  "algorithm": "positive and alternating omitted character tails; exact Fraction arithmetic",
+  "alternating_tail": {
+    "common_factor_power_of_two": -832,
+    "denominator": 1000000000,
+    "lower_numerator": -1050422095,
+    "upper_numerator": -1050422093
+  },
+  "global_certificate_obstruction_proved": false,
+  "input_commit": "a00e789ab1062eeca85dc33fa8f1c42cccb71fce",
+  "logarithm_terms_per_series": 48,
+  "new_completion_credit": 0,
+  "omitted_orders_evaluated": [
+    230,
+    231,
+    232,
+    233,
+    234,
+    235
+  ],
+  "one_star_overlap_defect": {
+    "common_factor_power_of_two": -2073,
+    "denominator": 1000000000,
+    "lower_numerator": 1644744192,
+    "upper_numerator": 1644744196
+  },
+  "overlap_defect_strict_binary_endpoints": [
+    -2073,
+    -2072
+  ],
+  "passed": true,
+  "physical_centers_evaluated": 0,
+  "positive_bessel_terms_per_order": 24,
+  "positive_tail": {
+    "common_factor_power_of_two": -832,
+    "denominator": 1000000000,
+    "lower_numerator": 1118227782,
+    "upper_numerator": 1118227784
+  },
+  "program_sha256": "9546c325675b3957d89896a8d3577bd2f8f045139a6ed7f912ddc26bd0fe7c85",
+  "ratio_to_squared_finite_vacuum_mean_strict_binary_endpoints": [
+    495605,
+    495609
+  ],
+  "remaining_gauge_integral_evaluated": false,
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root",
+  "vacuum_signs": 497662
+}

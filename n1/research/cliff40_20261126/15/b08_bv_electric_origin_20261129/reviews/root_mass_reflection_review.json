@@ -1,0 +1,47 @@
+{
+  "additional_primary_groups": 0,
+  "author_reviewed": "/root/signed_acceptance",
+  "bindings": [
+    {
+      "path": "endpoints/complete_mass_reflection_defect.md",
+      "sha256": "fb90c9de845429c4fef42c18e99ca67d850e2b0381d0782f9ab39e6d58271eaa"
+    },
+    {
+      "path": "endpoints/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "path": "endpoints/inputs/full_ward_numerator_calibration.md",
+      "sha256": "5a1ae0486b6a85c8a820f0b79307e6d11bfc9a8360bd40194cf8246e6b393aa7"
+    },
+    {
+      "path": "endpoints/inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "path": "endpoints/inputs/original_ward_common_zero_geometry.md",
+      "sha256": "acd66485703e2d4f2982a25d0f12f99d20a39f3c8066bb224a266f18043739ef"
+    },
+    {
+      "path": "endpoints/mass_reflection_receipt.json",
+      "sha256": "f326b21cef75d32071e0dbe9417cbb7535b6227a1d442cce8fdd17d238a40fdb"
+    },
+    {
+      "path": "endpoints/source_provenance.json",
+      "sha256": "a8e0b3e7c3db75b3692ce79903d21e3fd977eb6cfdb4c7802b18a9273cb1d345"
+    },
+    {
+      "path": "endpoints/verify_complete_mass_reflection.py",
+      "sha256": "61b01d79c52908594ff646dbecf70d24b317d7b154c883eafc88eeee7fff70ef"
+    }
+  ],
+  "decision": "Accept exact polynomial identities and endpoint-search limitation only",
+  "input_commit": "a00e789ab1062eeca85dc33fa8f1c42cccb71fce",
+  "new_completion_credit": 0,
+  "physical_endpoint_signs_established": false,
+  "physical_origin_exclusion_established": false,
+  "physical_tuning_certified": false,
+  "replayed_primary_groups": 2,
+  "review_document_sha256": "1781682df16623c5f3581f54cca4ce933d97225e066514b3ad1f091146861d97",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root"
+}

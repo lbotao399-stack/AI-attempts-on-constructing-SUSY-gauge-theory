@@ -1,0 +1,96 @@
+{
+  "distinct_averaging_review": {
+    "path": "reviews/vacuum_mean_analytic_review.json",
+    "sha256": "48dc18f7bb077f6d51e3f491ad5d54931da1b9c6696a788b32510ae7dd355962"
+  },
+  "distinct_endpoint_review": {
+    "path": "reviews/root_mass_reflection_review.json",
+    "sha256": "28c5b42e7c9ecade9fa076c0d3c110d6c247660772fe8bcc546a083d86bbc328"
+  },
+  "final_gate_preflight": {
+    "analytic_review_binding_rows_checked": 45,
+    "declared_science_checked": true,
+    "manifest_and_final_decision_not_yet_in_this_preflight": true,
+    "original_inputs": {
+      "inherited_repository_inputs": 8,
+      "original_source_paths": 18,
+      "protected_original_files": 3,
+      "source_copies": 13,
+      "unique_original_source_blobs": 15
+    }
+  },
+  "human_operator": "Li Botao",
+  "independent_review_executions": [
+    {
+      "additional_primary_groups": 0,
+      "author": "/root",
+      "exit_code": 0,
+      "passed": true,
+      "program": "reviews/review_vacuum_schur_tail.py",
+      "program_sha256": "9546c325675b3957d89896a8d3577bd2f8f045139a6ed7f912ddc26bd0fe7c85",
+      "receipt": "reviews/vacuum_schur_independent_receipt.json",
+      "receipt_sha256": "32bed51dddb00533f108a056e488d3e411d6df42ce1c203f4b947edda4e04074",
+      "replayed_by": "/root/signed_acceptance"
+    }
+  ],
+  "input_commit": "a00e789ab1062eeca85dc33fa8f1c42cccb71fce",
+  "new_completion_credit": 0,
+  "physical_current_margin_certified": false,
+  "physical_signed_centers_evaluated": 0,
+  "physical_tuning_certified": false,
+  "primary_executions": [
+    {
+      "component": "analytic",
+      "exit_code": 0,
+      "passed": true,
+      "physical_integrals_evaluated": 0,
+      "primary_method_groups": 2,
+      "program": "analytic/verify_complete_electric_center_pairing.py",
+      "program_sha256": "36eea5e4c76a11b29eadc31e8a00b3b8192e9c2ca2978a0ff7809db2cca84baf",
+      "receipt": "analytic/complete_electric_center_pairing_receipt.json",
+      "receipt_sha256": "9b091f0d776de6c147f553efc657e200a740567422b2d77cab78d0f3680d78a6",
+      "review_role": "acceptance reviewer independently read and replayed"
+    },
+    {
+      "component": "contractions",
+      "exit_code": 0,
+      "passed": true,
+      "physical_integrals_evaluated": 0,
+      "primary_method_groups": 3,
+      "program": "contractions/verify_complete_electric_center_contraction.py",
+      "program_sha256": "c4c5044abfe0a0776eb70ed587e6ad52d4e0c15624516071506e54c37f7cfc3a",
+      "receipt": "contractions/complete_electric_center_contraction_certificate.json",
+      "receipt_sha256": "c37edc8cd9272e681c6f4372e0069f4f7b6978b030ce37bb82872549e5cb9a27",
+      "review_role": "acceptance reviewer independently read and replayed"
+    },
+    {
+      "component": "averaging",
+      "exit_code": 0,
+      "passed": true,
+      "physical_integrals_evaluated": 0,
+      "primary_method_groups": 1,
+      "program": "averaging/verify_complete_vacuum_mean_integration.py",
+      "program_sha256": "02cc1651aa39879a45a51ebda9b5b7d751b5b886cbff22285e9b2d5a9985f299",
+      "receipt": "averaging/vacuum_mean_integration_receipt.json",
+      "receipt_sha256": "57edef87d868f82c933192a2df8e2156dee697c6bc3c34e45055a38c0aedb92f",
+      "review_role": "acceptance reviewer independently read and replayed"
+    },
+    {
+      "component": "endpoints",
+      "exit_code": 0,
+      "passed": true,
+      "physical_integrals_evaluated": 0,
+      "primary_method_groups": 2,
+      "program": "endpoints/verify_complete_mass_reflection.py",
+      "program_sha256": "61b01d79c52908594ff646dbecf70d24b317d7b154c883eafc88eeee7fff70ef",
+      "receipt": "endpoints/mass_reflection_receipt.json",
+      "receipt_sha256": "f326b21cef75d32071e0dbe9417cbb7535b6227a1d442cce8fdd17d238a40fdb",
+      "review_role": "distinct root reviewer independently read and replayed; acceptance reviewer is the author and does not self-certify"
+    }
+  ],
+  "primary_groups_independently_replayed_by_root_for_endpoint_author": 2,
+  "primary_groups_replayed_by_acceptance_reviewer_outside_own_authorship": 6,
+  "primary_method_groups_total": 8,
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/signed_acceptance",
+  "source_checks_add_primary_groups": 0
+}

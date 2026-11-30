@@ -1,0 +1,108 @@
+{
+  "author": {
+    "agent": "/root/current_margin_audit",
+    "human_operator": "Li Botao",
+    "system": "ChatGPT, GPT-6 Astra Pro"
+  },
+  "determinant_margin_certified": false,
+  "groups": [
+    {
+      "all_adjoint_color_entries_checked": 9,
+      "arbitrary_period_scope": "The proof uses time-only signs, four original clover paths, t>=12 and N-t>=24; finite period replay is not the all-period proof.",
+      "full_spinor_source_unaltered": true,
+      "name": "complete_original_center_geometry",
+      "passed": true,
+      "period_checks": [
+        {
+          "J": 228,
+          "N": 36,
+          "changed_temporal_cuts": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "complete_clover_paths_per_spatial_translate_checked": 864,
+          "flipped_original_links": 279936,
+          "flipped_original_plaquettes": 559872,
+          "inverse_leaf_signs_checked": true,
+          "probe_flip_reverses_all_electric_and_no_magnetic_leaves": true,
+          "t": 12,
+          "unchanged_original_plaquettes": 9517824
+        },
+        {
+          "J": 233,
+          "N": 39,
+          "changed_temporal_cuts": [
+            11,
+            12,
+            13,
+            14
+          ],
+          "complete_clover_paths_per_spatial_translate_checked": 936,
+          "flipped_original_links": 355914,
+          "flipped_original_plaquettes": 711828,
+          "inverse_leaf_signs_checked": true,
+          "probe_flip_reverses_all_electric_and_no_magnetic_leaves": true,
+          "t": 13,
+          "unchanged_original_plaquettes": 13168818
+        }
+      ]
+    },
+    {
+      "both_boundary_parities": [
+        {
+          "J": 228,
+          "both_complete_boundary_coefficients_retained": true,
+          "first_boundary_parity": -1,
+          "second_boundary_parity": 1
+        },
+        {
+          "J": 233,
+          "both_complete_boundary_coefficients_retained": true,
+          "first_boundary_parity": 1,
+          "second_boundary_parity": -1
+        }
+      ],
+      "character_parity_induction": "U_0=1, U_1=2x, U_(n+1)=2x U_n-U_(n-1) preserves exact label parity.",
+      "complete_scalar_families_in_expanded_form": 18,
+      "cross_orbit_full_weight_coefficients": [
+        1,
+        -2,
+        1
+      ],
+      "mass_source_product_rule_retained": true,
+      "name": "complete_source_weight_and_contact_algebra",
+      "off_diagonal_source_contraction_kept": true,
+      "original_full_weight_coefficients": [
+        1,
+        -2,
+        1
+      ],
+      "passed": true,
+      "source_products_kept": [
+        "tau1^2",
+        "tau1*tau2",
+        "tau2^2"
+      ]
+    }
+  ],
+  "input_commit": "a00e789ab1062eeca85dc33fa8f1c42cccb71fce",
+  "input_tree": "dd2d335aa89241f018e3f607e496b88f7d113a50",
+  "new_completion_credit": 0,
+  "passed": true,
+  "physical_current_relative_margin_certified": false,
+  "physical_integrals_evaluated": 0,
+  "physical_origin_exclusion_certified": false,
+  "primary_method_groups": 2,
+  "program_sha256": "36eea5e4c76a11b29eadc31e8a00b3b8192e9c2ca2978a0ff7809db2cca84baf",
+  "proof_sha256": "e882d3405bf9e19db3b32ebcdf4ef488175b14f22ae366b823d763874b342a0b",
+  "reviewed_score": "1011/25",
+  "schema": "complete-electric-center-pairing-v1",
+  "scope": "Author exact identity replay; not independent review, a physical integral evaluation, or a tuning certificate.",
+  "signed_numerator_endpoints_certified": false,
+  "source_checks_add_primary_groups": 0,
+  "source_pins_checked": 9,
+  "source_provenance_sha256": "c0a596588b44349289172d7a9d1b830e1b7546f22be995f431616e3d2b1d221d",
+  "strict_removed_first_entry": "Analytic proof: nonzero original tau1 polynomial from the inherited strict electric selfresponse; nonzero even remainder from exact same-cutoff q bounds; connected analyticity and Haar full support."
+}

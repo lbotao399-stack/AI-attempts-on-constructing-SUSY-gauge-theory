@@ -1,0 +1,49 @@
+{
+  "additional_primary_groups": 0,
+  "author_primary_method_groups_reviewed": 1,
+  "author_receipt_unchanged": true,
+  "corrections_before_binding": [
+    "LaTeX braces in covariance expression",
+    "description of the second right-hand term in equation (14)"
+  ],
+  "global_certificate_obstruction_proved": false,
+  "independent_omitted_tail_crosscheck_passed": true,
+  "independent_whole_vacuum_binary_endpoints": [
+    -811,
+    -810
+  ],
+  "input_commit": "a00e789ab1062eeca85dc33fa8f1c42cccb71fce",
+  "input_tree": "dd2d335aa89241f018e3f607e496b88f7d113a50",
+  "mathematical_corrections_required": false,
+  "new_completion_credit": 0,
+  "passed": true,
+  "physical_current_margin_certified": false,
+  "physical_integrals_evaluated": 0,
+  "physical_origin_exclusion_certified": false,
+  "read_only_author_replay_exit_code": 0,
+  "reviewed_claims": [
+    "all six complete readouts and partition share declared source-invariant center signs",
+    "finite source-invariant sums preserve actual physical amplitudes",
+    "complete covariance subtraction including signed mixed coefficient -2",
+    "exact covariance remains positive for both odd weight differences",
+    "odd pairing and vacuum-center sums commute",
+    "all 4096-bit endpoint directions and strict Bernoulli bounds",
+    "original actual-current normalization, contacts and independent histories retained"
+  ],
+  "reviewed_file_sha256": {
+    "averaging/complete_vacuum_mean_integration.md": "2741e34ea9e68296e76e9017ae3b362714c397e3767a45cea24a4c25a156fef6",
+    "averaging/vacuum_mean_integration_receipt.json": "57edef87d868f82c933192a2df8e2156dee697c6bc3c34e45055a38c0aedb92f",
+    "averaging/verify_complete_vacuum_mean_integration.py": "02cc1651aa39879a45a51ebda9b5b7d751b5b886cbff22285e9b2d5a9985f299",
+    "contractions/complete_electric_center_contraction_certificate.json": "c37edc8cd9272e681c6f4372e0069f4f7b6978b030ce37bb82872549e5cb9a27",
+    "reviews/vacuum_mean_analytic_review.md": "599ae14bf504408827f7a85890b0179a9ae5d4c3f7ac9f01b1e7ffab590f72fe",
+    "reviews/vacuum_mean_omitted_tail_crosscheck.json": "0836e6d57bf8baf2d498929530f527fddfe11c61b4f3c98dc926a7be79c7d757",
+    "reviews/vacuum_schur_independent_receipt.json": "32bed51dddb00533f108a056e488d3e411d6df42ce1c203f4b947edda4e04074"
+  },
+  "reviewed_score": "1011/25",
+  "reviewer": {
+    "agent": "/root/current_margin_audit",
+    "human_operator": "Li Botao",
+    "system": "ChatGPT, GPT-6 Astra Pro"
+  },
+  "schema": "independent-vacuum-mean-integration-review-v1"
+}

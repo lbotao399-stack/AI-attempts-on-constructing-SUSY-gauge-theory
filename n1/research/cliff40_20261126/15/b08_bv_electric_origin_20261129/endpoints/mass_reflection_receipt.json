@@ -1,0 +1,57 @@
+{
+  "input_commit": "a00e789ab1062eeca85dc33fa8f1c42cccb71fce",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/signed_acceptance",
+  "human_operator": "Li Botao",
+  "passed": true,
+  "exact_method_groups": 2,
+  "groups": [
+    {
+      "group": "complete_clifford_hopping_source_and_readout_signs",
+      "original_spinor_positions": 4,
+      "curvature_planes": 6,
+      "hopping_orientations_checked": 8,
+      "readout_signs": {
+        "c1": -1,
+        "c2": 1,
+        "s1": 1,
+        "s2": -1,
+        "tau1": 1,
+        "tau2": -1
+      },
+      "physical_endpoint_evaluated": false
+    },
+    {
+      "group": "complete_finite_grassmann_reflection_and_graded_contact",
+      "auxiliary_grassmann_generators": 8,
+      "all_source_monomials_per_case": 256,
+      "exact_mass_cases": [
+        "-1/2592",
+        "0",
+        "1/2592"
+      ],
+      "graded_contact_generators": 5,
+      "linear_and_cubic_terms_retained": true,
+      "physical_endpoint_evaluated": false
+    }
+  ],
+  "provenance_input_copies": 4,
+  "provenance_is_additional_scientific_group": false,
+  "physical_endpoint_values_evaluated": 0,
+  "physical_current_margin_certified": false,
+  "physical_tuning_certified": false,
+  "new_completion_credit": 0,
+  "bindings": [
+    {
+      "path": "complete_mass_reflection_defect.md",
+      "sha256": "fb90c9de845429c4fef42c18e99ca67d850e2b0381d0782f9ab39e6d58271eaa"
+    },
+    {
+      "path": "verify_complete_mass_reflection.py",
+      "sha256": "61b01d79c52908594ff646dbecf70d24b317d7b154c883eafc88eeee7fff70ef"
+    },
+    {
+      "path": "source_provenance.json",
+      "sha256": "a8e0b3e7c3db75b3692ce79903d21e3fd977eb6cfdb4c7802b18a9273cb1d345"
+    }
+  ]
+}

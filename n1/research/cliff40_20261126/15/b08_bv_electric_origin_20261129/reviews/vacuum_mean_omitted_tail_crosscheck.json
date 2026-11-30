@@ -1,0 +1,22 @@
+{
+  "additional_primary_groups": 0,
+  "input_sha256": "32bed51dddb00533f108a056e488d3e411d6df42ce1c203f4b947edda4e04074",
+  "method": "independent cross-check from the separately reviewed positive and alternating omitted tails, without importing either interval program",
+  "one_star_deficit": {
+    "common_factor_power_of_two": -830,
+    "denominator": 1000000000,
+    "lower_numerator": 1677341672,
+    "upper_numerator": 1677341676
+  },
+  "passed": true,
+  "whole_vacuum_binary_endpoints": [
+    -811,
+    -810
+  ],
+  "whole_vacuum_mean_deficit": {
+    "common_factor_power_of_two": -811,
+    "denominator": 1000000000,
+    "lower_numerator": 1592157767,
+    "upper_numerator": 1592157771
+  }
+}

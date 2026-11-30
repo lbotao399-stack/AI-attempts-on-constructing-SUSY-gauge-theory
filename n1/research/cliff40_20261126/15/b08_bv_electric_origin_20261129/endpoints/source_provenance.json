@@ -1,0 +1,34 @@
+{
+  "input_commit": "a00e789ab1062eeca85dc33fa8f1c42cccb71fce",
+  "input_tree": "dd2d335aa89241f018e3f607e496b88f7d113a50",
+  "sources": [
+    {
+      "path": "inputs/current_and_ward.md",
+      "repository_path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "ref": "a00e789ab1062eeca85dc33fa8f1c42cccb71fce",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a00e789ab1062eeca85dc33fa8f1c42cccb71fce/n1/research/stage30_20261124/wilson/ward/current_and_ward.md"
+    },
+    {
+      "path": "inputs/original_condition.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_physical/saturation/sources/original_b08.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "ref": "a00e789ab1062eeca85dc33fa8f1c42cccb71fce",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a00e789ab1062eeca85dc33fa8f1c42cccb71fce/n1/research/cliff40_20261126/15/b08_physical/saturation/sources/original_b08.md"
+    },
+    {
+      "path": "inputs/original_ward_common_zero_geometry.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/original_ward_common_zero_geometry.md",
+      "git_blob": "878b4443251dbf02417eccb338b9781de718b051",
+      "ref": "a00e789ab1062eeca85dc33fa8f1c42cccb71fce",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a00e789ab1062eeca85dc33fa8f1c42cccb71fce/n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/original_ward_common_zero_geometry.md"
+    },
+    {
+      "path": "inputs/full_ward_numerator_calibration.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_numerator_conditioning/mass/full_ward_numerator_calibration.md",
+      "git_blob": "7045cdbdfecc4a2fb134032bbe202d44d89764ef",
+      "ref": "a00e789ab1062eeca85dc33fa8f1c42cccb71fce",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a00e789ab1062eeca85dc33fa8f1c42cccb71fce/n1/research/cliff40_20261126/15/b08_numerator_conditioning/mass/full_ward_numerator_calibration.md"
+    }
+  ]
+}

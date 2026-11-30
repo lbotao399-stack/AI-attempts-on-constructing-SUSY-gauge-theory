@@ -1,0 +1,56 @@
+{
+  "actual_ai": "ChatGPT, GPT-6 Astra Pro, /root/staple_tensor_extension",
+  "human_operator": "Li Botao",
+  "input_commit": "a00e789ab1062eeca85dc33fa8f1c42cccb71fce",
+  "input_tree": "dd2d335aa89241f018e3f607e496b88f7d113a50",
+  "inputs": [
+    {
+      "bytes": 13433,
+      "git_blob": "b274618c05323b2a5dbc7395d121afc8f01dd4c3",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_current_margin_20261129/staple/complete_selected_link_contractions.md",
+      "sha256": "033293a877492a16832de3387038993caa776f775f2d640577b596faf4771b0b"
+    },
+    {
+      "bytes": 15030,
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_current_margin_20261129/source/inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "bytes": 18367,
+      "git_blob": "ba54a0a49b0010a291bbb33ec7a01e753ad82a30",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_current_margin_20261129/tail/inputs/structured_character_tail.md",
+      "sha256": "702a13de560eceaa21e0c7129f547d045eae36c9a024fec80e6e44c1ae2f70ec"
+    },
+    {
+      "bytes": 14379,
+      "git_blob": "5eaabb7f67e35497e18f9a9e4550ff88b81bb752",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_current_margin_20261129/current/old_current_margin_obstruction.md",
+      "sha256": "90b6567b69f64e5dfcf51ef9a317ddb1191297ff8199a293d86db5c95095a68b"
+    },
+    {
+      "bytes": 14102,
+      "git_blob": "acf139b68b0338e35c1ad890847d9ed2ef0b771c",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_joint_remainder_20261129/signed/electric_response_zero_exclusion.md",
+      "sha256": "c2b81885c9a41b0b132ee429dc1ec85badda70c2b070dd37430c84e2ccfad532"
+    },
+    {
+      "bytes": 23058,
+      "git_blob": "f6eb7e96b3c86fb018f4a53c1c75780d101048a2",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_joint_remainder_20261129/staple/complete_joint_staple.py",
+      "sha256": "c3070cfe8f5cf6d25dbaf9b88637de47444a8cf415cd2b408fb3aa16a6c3f8be"
+    },
+    {
+      "bytes": 19903,
+      "git_blob": "eddae3d3af9da510eabd48447a34c2f4dde22093",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_joint_remainder_20261129/current/complete_marked_current_comparison.md",
+      "sha256": "73a06ba61750238b15a4fbed252dda12d960947680f32a12e090ca35c2a518fd"
+    },
+    {
+      "bytes": 18023,
+      "git_blob": "fbcaf4d4f7c304e27e3294d43236f4d3d2773744",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_joint_remainder_20261129/current/inputs/finite_character_positive_weight.md",
+      "sha256": "5f6f96f8a5bda08720ac580f086fe72b44e7307eb056f5f773ddf7b9cab82f9b"
+    }
+  ]
+}

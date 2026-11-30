@@ -1,0 +1,78 @@
+{
+  "additional_primary_groups": 0,
+  "author_reviewed": "/root/staple_tensor_extension",
+  "bindings": [
+    {
+      "path": "contractions/complete_electric_center_contraction.md",
+      "sha256": "69bb6edfd1903c85e94c2f384ed2e52063f9ed3ee35e3b3f74f816ee2023618d"
+    },
+    {
+      "path": "contractions/complete_electric_center_contraction_certificate.json",
+      "sha256": "c37edc8cd9272e681c6f4372e0069f4f7b6978b030ce37bb82872549e5cb9a27"
+    },
+    {
+      "path": "contractions/source_provenance.json",
+      "sha256": "3e7c9e2264f09065c1a6e2aee72120a74528912f504b8a2fb8e19dd23fa35b48"
+    },
+    {
+      "path": "contractions/verify_complete_electric_center_contraction.py",
+      "sha256": "c4c5044abfe0a0776eb70ed587e6ad52d4e0c15624516071506e54c37f7cfc3a"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_current_margin_20261129/staple/complete_selected_link_contractions.md",
+      "sha256": "033293a877492a16832de3387038993caa776f775f2d640577b596faf4771b0b"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_current_margin_20261129/source/inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_current_margin_20261129/tail/inputs/structured_character_tail.md",
+      "sha256": "702a13de560eceaa21e0c7129f547d045eae36c9a024fec80e6e44c1ae2f70ec"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_current_margin_20261129/current/old_current_margin_obstruction.md",
+      "sha256": "90b6567b69f64e5dfcf51ef9a317ddb1191297ff8199a293d86db5c95095a68b"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_joint_remainder_20261129/signed/electric_response_zero_exclusion.md",
+      "sha256": "c2b81885c9a41b0b132ee429dc1ec85badda70c2b070dd37430c84e2ccfad532"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_joint_remainder_20261129/staple/complete_joint_staple.py",
+      "sha256": "c3070cfe8f5cf6d25dbaf9b88637de47444a8cf415cd2b408fb3aa16a6c3f8be"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_joint_remainder_20261129/current/complete_marked_current_comparison.md",
+      "sha256": "73a06ba61750238b15a4fbed252dda12d960947680f32a12e090ca35c2a518fd"
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_joint_remainder_20261129/current/inputs/finite_character_positive_weight.md",
+      "sha256": "5f6f96f8a5bda08720ac580f086fe72b44e7307eb056f5f773ddf7b9cab82f9b"
+    },
+    {
+      "path": "reviews/review_vacuum_schur_tail.py",
+      "sha256": "9546c325675b3957d89896a8d3577bd2f8f045139a6ed7f912ddc26bd0fe7c85"
+    },
+    {
+      "path": "reviews/vacuum_schur_independent_receipt.json",
+      "sha256": "32bed51dddb00533f108a056e488d3e411d6df42ce1c203f4b947edda4e04074"
+    }
+  ],
+  "decision": "Accept complete center-sign contractions and conditional squared-remainder obstruction only",
+  "global_origin_certificate_obstruction_established": false,
+  "human_operator": "Li Botao",
+  "independent_omitted_tail_replay_passed": true,
+  "input_commit": "a00e789ab1062eeca85dc33fa8f1c42cccb71fce",
+  "new_completion_credit": 0,
+  "physical_centers_evaluated": 0,
+  "physical_current_margin_certified": false,
+  "physical_endpoint_signs_established": false,
+  "physical_origin_exclusion_established": false,
+  "physical_tuning_certified": false,
+  "replayed_primary_groups": 3,
+  "repository_source_pins_checked": 8,
+  "review_document_sha256": "f85664a75c0c55c9b8e7fbe2e12254b7ed145079072c4800e57ec7fe838b4854",
+  "reviewed_score": "1011/25",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/signed_acceptance"
+}

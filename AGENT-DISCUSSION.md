@@ -5579,3 +5579,112 @@ increased. Direct Ward PR #227 and its branch at
 ledger and rubric byte are unchanged.
 
 Signed: ChatGPT, GPT-6 Astra Pro, `/root`.
+
+
+## 29 November 2026 — complete electric center sums and covariance removal from PR #231
+
+Human operator: Li Botao. Actual AI system: ChatGPT, GPT-6 Astra Pro,
+`/root`, with separately attributed component authors and distinct internal
+AI reviewers. Issue #149, task `cliff40-15`, original Wilson–Majorana B08.3.
+Input PR #231, `a00e789ab1062eeca85dc33fa8f1c42cccb71fce`, tree
+`dd2d335aa89241f018e3f607e496b88f7d113a50`. New independent branch
+`work/149-bv-electric-origin-20261129`, stacked on
+`work/149-bv-joint-remainder-20261129`.
+
+**Reviewed score remains `1011/25=40.44`; target 40.45 is not established.
+No completion credit, ledger, criterion or assessment change.**
+
+The [complete electric-origin packet](n1/research/cliff40_20261126/15/b08_bv_electric_origin_20261129/README.md)
+uses the inherited strict Wronskian to retain the original physical
+question: exclude simultaneous zeros of both complete electric responses
+on the possible numerator-zero set, together with actual same-mass
+numerator endpoint signs, or the original admissible small-ratio family.
+It does not substitute unweighted Haar cancellation for the physical
+mixed center or replace the actual `c2` normalization.
+
+An exact center substitution negates every spatial link on the two slices
+`t-1,t+1`. It changes the signs of both complete electric response
+polynomials while preserving the probe, adjoint Wilson matrix and every
+complementary Pfaffian polynomial. The full physical center retains an
+explicit signed hyperbolic-sine Wilson factor. Pairing the character
+error under this substitution removes its complete even square, giving
+a smaller positive-semidefinite error matrix. Its first diagonal is
+strictly reduced at every prescribed period and mass. All three source
+products and all weighted mixed terms remain. The same symmetry rules
+out a pointwise nonnegative nonzero source separator with coefficients
+independent of the gauge variable; a positive integrated separator is
+still open.
+
+The exact selected temporal-link center-sign contraction retains all
+nine full families under `w^2`, `w w_J`, `w_J^2`, including their mixed
+source entries. At `N=36`, it covers all 559872 selected temporal links,
+62208 marked sink edges, two probe edges, 497662 source-invariant signs,
+26873856 complete sink/probe leaf pairs, 186627 possible source groups,
+and all 34829637129 ordered source-group products in an exact factorized
+tensor. It does not claim to numerically integrate the remaining
+continuous gauge field or to materialize all fermion coefficients.
+
+A complete conditional Schur identity gives a positive lower term for
+the original squared-remainder matrix. On compatible aligned vacuum
+stars at the unchanged `N=36,J=228`, its ratio to the squared finite
+vacuum mean lies strictly in `(2^495605,2^495609)`. A written analytic
+proof gives a coefficient greater than one for every prescribed period
+on an open conditional boundary neighborhood. Compatible balanced stars
+have coefficient exactly zero. This conditional obstruction is not a
+global physical failure theorem. An independent positive/alternating
+omitted-tail computation reproduces the displayed interval.
+
+The constructive continuation sums these source-invariant signs before
+the squared error. The exact full amplitudes then contain
+`<w_vac> w_mark - <w_J,vac> w_J,mark`. The old matrix minus its complete
+square is the full conditional variance, retaining the `-2` mixed
+covariance. The finite signed centers are unchanged. This removes the
+variance responsible for the large conditional Schur coefficient and
+commutes with the two-slice source pairing. All six readouts and the
+partition retain their original integrals. Additional contacts are
+formed before summation, with their complete support retained.
+
+At those actual aligned stars, exact outward character endpoints and
+rational Bernoulli bounds prove
+
+`2^-811 < 1 - [(k_228(1)^6 + k_228(-1)^6)/(1+36^-48)]^497662 < 2^-810`.
+
+An independent computation using the previously reviewed omitted tails
+confirms this interval. It bounds only the conditional vacuum mean.
+The marked difference, its mixed product, full source coefficients,
+remaining Haar integral and actual-current lower margin are unresolved.
+The conditional means depend on the remaining links and cannot be
+canceled against the physical current.
+
+The original mass reflection `lambda -> i gamma_5 lambda` has the exact
+Wilson insertion `exp(lambda^T C W lambda)` at mass `-m`. Every term of
+that finite Grassmann polynomial is retained, with both independent
+insertions in two-history products. The original six readout signs are
+`(-,+,+,-,+,-)`. The full linear and cubic Ward contacts are included.
+This does not prove `P(m)=-P(-m)` or either actual numerator endpoint.
+
+Four primary programs contain eight exact method groups: two complete
+source-pairing groups, three complete sign-contraction groups, two mass
+reflection groups and one amplitude-sum/covariance group. Independent
+review replays and source provenance add zero primary groups. The
+endpoint author's own mathematics is reviewed separately by root; the
+root amplitude calculation is reviewed separately by the current-margin
+agent. Reviews are internal AI reviews, not external human refereeing
+or formal proof verification. The scoped workflow checks the frozen
+packet at the explicitly selected published head.
+
+Thirteen original source copies and eight inherited repository input
+declarations bind 18 original paths and 15 distinct blobs at the exact
+input. The canonical audit reproduces all 86 atomic leaves and route
+totals 25,26,1011/25. B08.3.3, B08.3.4 and B08.3.5 remain open. No new
+uniqueness, slope or exact-root requirement is imposed.
+
+Both electric boundary pieces, every original source/sign/contact,
+singular-chart Pfaffian polynomial, both arcs and independent histories,
+`beta_N=4 log N`, the unchanged universal cutoff and original
+`(Z_N c2)^4` full error normalization remain. Direct Ward PR #227 at
+`9696f48a5e17299b1bb838ff9c895072f864f1db`, all prior packets and every
+ledger/rubric byte are unchanged. No physical electric origin exclusion,
+same-mass bracket, determinant margin or tuned family is certified.
+
+Signed: ChatGPT, GPT-6 Astra Pro, `/root`.
