@@ -1,0 +1,276 @@
+{
+  "all_original_sources_and_normalization_preserved": true,
+  "analytic_all_momentum_current_nonvanishing_certified": true,
+  "complete_actual_current_thermal_margin_certified": false,
+  "files": [
+    {
+      "bytes": 10617,
+      "git_blob": "4993087fba22c370de9627edd34ff920c63b2907",
+      "path": "README.md",
+      "sha256": "724860e9b29059fc5f6ea750e3e931249cdb66280bd951757d48412d12d9eff6"
+    },
+    {
+      "bytes": 3538,
+      "git_blob": "6621021b5d0896b0dad731a9391e4d5a6c3abf3a",
+      "path": "WORK_PACKET.md",
+      "sha256": "8df6161fc0ad10589cd0e773c6f42b5c1f99337910982541142706ae90e3bf27"
+    },
+    {
+      "bytes": 14628,
+      "git_blob": "a00b4614db07390dbffbd3ed3a130146546215cb",
+      "path": "acceptance/acceptance_decision.json",
+      "sha256": "cb861d5fec15038bbfa956c5d4ae25983521f43534c8cd71cd8dfb6c8d1868c5"
+    },
+    {
+      "bytes": 6808,
+      "git_blob": "71ad086a50a3747eef9845e80002ff651c5c773f",
+      "path": "acceptance/acceptance_replay.json",
+      "sha256": "8ea3bbee85cba86186ced494c0fedfa3759eb713fe239f94f281ecd90878e96d"
+    },
+    {
+      "bytes": 12526,
+      "git_blob": "32bed83358fcaa8a4d63c3933045dd30e314a114",
+      "path": "acceptance/acceptance_review.md",
+      "sha256": "7e08706dd8a40230883c246405cf0c9979825b570c6587527b8523c0d911db5f"
+    },
+    {
+      "bytes": 16866,
+      "git_blob": "938660c452cdbf66cc440342bae36a91d4c07ac8",
+      "path": "acceptance/canonical_input_audit.json",
+      "sha256": "f7c21b7a63efac40c33700f3075d0d6c0310a37078789506db8a122e920db21f"
+    },
+    {
+      "bytes": 2514,
+      "git_blob": "89de0a999366b4a5a31c8c42084f06a8cfe1f8df",
+      "path": "acceptance/fresh_source_observations.json",
+      "sha256": "f1243ae7caa0a84baf83541ae84fed65825a1c1ac63cbdbaa260ec404a049f1c"
+    },
+    {
+      "bytes": 16545,
+      "git_blob": "652402223c5d893201765cda891e2a56bc34cdc4",
+      "path": "comparison/complete_endpoint_principal_comparison.md",
+      "sha256": "3b3690a0d38aed93900644b78abbc8af16c9d0e8102ba9b4cac597924b68a4b1"
+    },
+    {
+      "bytes": 6639,
+      "git_blob": "9b04f2a93a11c4dab2027f01076005bc50a1bb0f",
+      "path": "comparison/complete_endpoint_principal_comparison_receipt.json",
+      "sha256": "a213a520c38909d8cf6f050be0d0bc293d5e805ebbca7f322b94575d6c8b27d7"
+    },
+    {
+      "bytes": 22260,
+      "git_blob": "6ddfebdf8bf9503cf610cc08bca8af00546bdbca",
+      "path": "comparison/inputs/actual_current_logarithmic_normalization.md",
+      "sha256": "1fec807efe643cbd79644f564f2e6354aa1089f536d3b9082c19aa7e597f38cc"
+    },
+    {
+      "bytes": 12057,
+      "git_blob": "4ffde3daa0d7a00ab43bd0aa14212c9d36cf3ff8",
+      "path": "comparison/inputs/actual_current_two_boundary_bound.md",
+      "sha256": "56fb604e0157869f37e018954f15d69c3de3d2a5069dcd61202b19dd37741bdb"
+    },
+    {
+      "bytes": 16034,
+      "git_blob": "0c0330a1b1a3cf64ec8689063fb42e6647e02f7d",
+      "path": "comparison/inputs/complete_middle_integration_and_thermal_gram.md",
+      "sha256": "cb00864703c554099ca76c213d144a00480082f14d759c241ba89974528fa4a5"
+    },
+    {
+      "bytes": 18900,
+      "git_blob": "09eee1a790650358b7e953f08e343f08bb44705a",
+      "path": "comparison/inputs/complete_temporal_clover_commutator.md",
+      "sha256": "4b61ddcd7a98ea43388e5ecac9d01a8d222108b1f224cfbb23d4297bdfc45fb9"
+    },
+    {
+      "bytes": 15154,
+      "git_blob": "3eff2221a25d34ffaae07e71022a7518de9c9c62",
+      "path": "comparison/inputs/exact_full_density_electric_car.md",
+      "sha256": "d7b1acfc994450be525d6b246e990c3c8d76f14a61a70b9058d8beedefccff9d"
+    },
+    {
+      "bytes": 23939,
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "path": "comparison/inputs/source_transfer_theorem.md",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "bytes": 26700,
+      "git_blob": "66532be1a93014eeb3805b2d0c54c19e3c024e89",
+      "path": "comparison/inputs/weighted_wilson_source_transport.md",
+      "sha256": "431675e366fa36bee3a6ba0686e9388f0a81b6299e4a97d336c18e9901c5996d"
+    },
+    {
+      "bytes": 3021,
+      "git_blob": "0d0898c627d3df212828681effe9cb730ca90882",
+      "path": "comparison/source_provenance.json",
+      "sha256": "7ea1d105701c3e81eb2665f6b295ca7b5de7f946b14281f91feab05ee1328547"
+    },
+    {
+      "bytes": 17488,
+      "git_blob": "1c6a76b3cff5d41f1c763de79988eae732e7702c",
+      "path": "comparison/verify_complete_endpoint_principal_comparison.py",
+      "sha256": "5912c7a4b9c51973e02f567d6e833c2070ab61f13bb1c125a0cb867c496e4880"
+    },
+    {
+      "bytes": 8024,
+      "git_blob": "4e5e643729f5f6716658931140da9b2876fe0b69",
+      "path": "input_provenance.json",
+      "sha256": "7ec876065e6990417dab2f7c8bab364a3cc3c9eac9405339148a171a2a398cbb"
+    },
+    {
+      "bytes": 20937,
+      "git_blob": "a69b243eac19ed5cb2548cf3e544fff3d965c843",
+      "path": "momentum/complete_equal_momentum_thermal_gram.md",
+      "sha256": "f8550bc68d6c3fc7a3cb6c126202cf29576d6a678f057f6ad791d1f5f4843099"
+    },
+    {
+      "bytes": 8767,
+      "git_blob": "02f78946e13f9ec927b683c5fa926d328b127e49",
+      "path": "momentum/complete_equal_momentum_thermal_gram_receipt.json",
+      "sha256": "65fbe2892232ee551b620df35414c5c8515964745857d948f2002deb9ff7382d"
+    },
+    {
+      "bytes": 2257,
+      "git_blob": "55556276fbf6638ecefb1d0034d98589ed3a3acb",
+      "path": "momentum/source_provenance.json",
+      "sha256": "4a8573ffa0a6f6d118624b09eb39e8308241c78fb9eb9895701c2db92af1cbe8"
+    },
+    {
+      "bytes": 16433,
+      "git_blob": "1f1f3ec61cf25ab2475d701773bc803bd692fd3f",
+      "path": "momentum/verify_complete_equal_momentum_thermal_gram.py",
+      "sha256": "caa76c4b48d09341000c089a59ca534eca1a4446183a211a8cdb6f5002f6eb31"
+    },
+    {
+      "bytes": 7320,
+      "git_blob": "e112507354608dbf59c7356c84a948346e8df67b",
+      "path": "reviews/current_margin_signed_review.json",
+      "sha256": "2d9b47127c48e5a2e2d09dde6cb8f643236eaca7330465a23f3a61c652d806bc"
+    },
+    {
+      "bytes": 5045,
+      "git_blob": "856cfd0d3b1dbb705bd094b1e9fc68704a330796",
+      "path": "reviews/current_margin_signed_review.md",
+      "sha256": "c220253ba391a0dfbe2f33d5762106f0c9b396ce8cd5a619a4eb81d8d6c73e5d"
+    },
+    {
+      "bytes": 5845,
+      "git_blob": "32206a38d188fb3dbef7fb3493edf0289828ebe4",
+      "path": "reviews/root_momentum_review.json",
+      "sha256": "cfa8a18e3263533470a35c4a370e0114ba2fa31b234ae3d95cd420faabe32f84"
+    },
+    {
+      "bytes": 8629,
+      "git_blob": "5645a625c768433b10132c7923d1a5d46c9b9bc7",
+      "path": "reviews/root_momentum_review.md",
+      "sha256": "5711fceb719fdf663b4857a22d1f0f52730fdb06770cdc987ebe25af94f3efb7"
+    },
+    {
+      "bytes": 3640,
+      "git_blob": "6d4ecd2b3f8b44135a5f90d3cfd191daf420d2d3",
+      "path": "reviews/root_momentum_review_replay.json",
+      "sha256": "df25f37e386bba312b08e7c1e99f0a6de6c92709bc8f34968ab4bed8a1adbdc2"
+    },
+    {
+      "bytes": 11071,
+      "git_blob": "75ab53846e4834d5d6b6282d3fb1bdff4cab635f",
+      "path": "reviews/staple_comparison_review.json",
+      "sha256": "297c3fc4b679b1765ab24cc509d2e424e1c21c6d0f290caa8cc86e159ba33f12"
+    },
+    {
+      "bytes": 8003,
+      "git_blob": "5b40bf657f9590b6cae9c496886dcac8149af4e9",
+      "path": "reviews/staple_comparison_review.md",
+      "sha256": "4761f5d0de05984a46bb4d79b1d08a2663a9573766fa1dd0ff25fd41da5e0850"
+    },
+    {
+      "bytes": 16315,
+      "git_blob": "5df63a4702567c4ba615c56bc186cc035a3bcd30",
+      "path": "reviews/verify_current_margin_signed_review.py",
+      "sha256": "2fb45f74672e03f7bab0c5c2d18fe75b062a66a645d82f05280958eb8177b83a"
+    },
+    {
+      "bytes": 9152,
+      "git_blob": "a6ec1203d012ded2e57953459519d18aa256b8a3",
+      "path": "reviews/verify_root_momentum_review.py",
+      "sha256": "743f56a81ff2ba849279a16324284e34b2cc284b5da557ff39c0531a31ae84f4"
+    },
+    {
+      "bytes": 10737,
+      "git_blob": "5ba37ba027a0986b57d9785633ea5ac7c58d4918",
+      "path": "reviews/verify_staple_comparison_review.py",
+      "sha256": "9a8e087c91453ce7d5a3c67f4601445a7661b482408bb3a008705355f1ad4564"
+    },
+    {
+      "bytes": 14169,
+      "git_blob": "f4c5187ce2fd4bf8644c644cdb706b7da55e82e0",
+      "path": "signed/complete_momentum_signed_ward_relation.md",
+      "sha256": "4fb666a4ed13b5f8e88587b3e799e0866d0f7e8ab03eed3980c91bb68737aa20"
+    },
+    {
+      "bytes": 2531,
+      "git_blob": "bd56d39233f2017ab7aad699d0d53a880b4e509e",
+      "path": "signed/complete_momentum_signed_ward_relation_receipt.json",
+      "sha256": "7e94c41a84b5d5b782909fb8421d2ad1b7c3d87f4f826925a0522e8fb53db065"
+    },
+    {
+      "bytes": 17273,
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "path": "signed/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 15030,
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "path": "signed/inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "bytes": 21857,
+      "git_blob": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "path": "signed/inputs/original_electric_magnetic_derivative_gram.md",
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df"
+    },
+    {
+      "bytes": 13784,
+      "git_blob": "878b4443251dbf02417eccb338b9781de718b051",
+      "path": "signed/inputs/original_ward_common_zero_geometry.md",
+      "sha256": "acd66485703e2d4f2982a25d0f12f99d20a39f3c8066bb224a266f18043739ef"
+    },
+    {
+      "bytes": 17900,
+      "git_blob": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+      "path": "signed/inputs/physical_current_discrete_wronskian.md",
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528"
+    },
+    {
+      "bytes": 2587,
+      "git_blob": "4c50776690177de6556096f96bfbd9c91a784eae",
+      "path": "signed/source_provenance.json",
+      "sha256": "5e2210e4f06f1db32f20b04b2d2c5f0ffe9e4fe83ae3abbb34d844ac9f3eb400"
+    },
+    {
+      "bytes": 10857,
+      "git_blob": "95aa5948f1d6a3c0d5ed322ead5a1aefab07043d",
+      "path": "signed/verify_complete_momentum_signed_ward_relation.py",
+      "sha256": "f7e8994e7b6915077315357d636bbc5aa919a6acbe812ca23f57b2211dbc35ef"
+    },
+    {
+      "bytes": 13539,
+      "git_blob": "70ce6acfb232c2165fc8ccaf2b9bc11cde6134f2",
+      "path": "verify_packet.py",
+      "sha256": "3e3cbb25dc0957e428e17452fe85ec14bc63a335f0218710edfcbf2bf3f5c437"
+    }
+  ],
+  "input_commit": "241518db6c7078a89101b7c955c6997ca5dba7c6",
+  "input_tree": "05b46f992853aaa063f029d7cc6b3f994bc1ae9e",
+  "new_completion_credit": 0,
+  "physical_signed_endpoint_or_determinant_certified": false,
+  "primary_scientific_method_groups": 3,
+  "principal_source_tests_do_not_replace_thermal_current": true,
+  "reviewed_score": "1011/25",
+  "sharp_original_endpoint_comparison_certified": true,
+  "workflow": ".github/workflows/b08-bv-momentum-gram-20261129.yml",
+  "workflow_git_blob": "5e66312d841df65ce6f2477608e85316ab3f35c6",
+  "workflow_sha256": "5c675b6d6f3c1c015a29a4e12b0889c3f45ff690016a728ba34596767aad1a7e"
+}

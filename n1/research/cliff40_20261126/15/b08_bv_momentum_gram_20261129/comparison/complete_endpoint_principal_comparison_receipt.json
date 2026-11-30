@@ -1,0 +1,145 @@
+{
+  "actual_ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "actual_integrated_thermal_boundary_current_bound_certified": false,
+  "author": "/root/current_margin_audit",
+  "complete_source_density_and_cubic_contacts_retained": true,
+  "groups": [
+    {
+      "complex_complete_source_and_contacts": {
+        "all_three_principal_and_contact_terms_retained": true,
+        "analytic_physical_principal_nonzero_lower": "8 exp(-60N^3) J(3N^3+2)/beta^2",
+        "complete_noncommuting_product_rule_checked": true,
+        "contact_fixture_checks_universal_order_only": true,
+        "full_complex_creation_coefficient_trace": "2 sum_i |h_i|^2",
+        "real_coefficient_CAR_closure_not_used_for_Fourier_source": true
+      },
+      "full_finite_product_and_sharp_comparison": {
+        "all_original_boundary_characters_and_other_finite_factors_retained": true,
+        "coherent_principal_ratio_bounds": "1/4596736 < ratio < 1/4064256",
+        "complete_coupled_blocks_checked": 490,
+        "physical_thermal_comparison_ruled_out": false,
+        "relative_to_D_over_beta": "4beta < coefficient < 9beta/2",
+        "sharp_constant_bounds": "4/beta < coefficient < 9/(2beta)",
+        "sharp_endpoint_constant": "(J+1)(J+3)/(4(J+2)^2(4J+3))*(I_(J+1)/I_(J+2))^2",
+        "symbolic_bessel_ratio_range_used": "I_(J+1)/I_(J+2) > 32; not an assigned Bessel value",
+        "uniform_vanishing_principal_comparison_ruled_out": true
+      },
+      "name": "complete_original_endpoint_and_coherent_principal_comparison",
+      "original_signs_and_full_casimir": {
+        "adjacent_boundary_minimum": "J+3/4",
+        "all_label_minimum_formula_checked": true,
+        "complete_endpoint_casimir": "(n(n+2)+l(l+2))/2-s(s+1)",
+        "complete_tensor_representation_dimensions_checked": [
+          1,
+          2,
+          3,
+          4,
+          2,
+          4,
+          6,
+          8,
+          3,
+          6,
+          9,
+          12,
+          4,
+          8,
+          12,
+          16
+        ],
+        "original_left_bracket": "-epsilon L",
+        "original_right_bracket": "+epsilon R"
+      },
+      "physical_test_tensor_algebra": {
+        "both_tensors_are_full_normalized_singlets": true,
+        "complete_derivative_norm_at_every_momentum": "J(3N^3+2)",
+        "complete_six_valent_invariant_tensor_checks": [
+          {
+            "entire_tensor_dimension": 64,
+            "label": 1,
+            "marked_nonzero_coefficients": 12,
+            "unmarked_nonzero_coefficients": 12
+          },
+          {
+            "entire_tensor_dimension": 729,
+            "label": 2,
+            "marked_nonzero_coefficients": 84,
+            "unmarked_nonzero_coefficients": 141
+          }
+        ],
+        "different_pair_spin_tensors_are_orthogonal": true,
+        "five_path_normalization_squared": "2(J+2)(J+1)^3",
+        "small_representation_checks_are_algebra_not_physical_cutoff_substitutions": true
+      },
+      "status": "passed"
+    }
+  ],
+  "human_operator": "Li Botao",
+  "input_commit": "241518db6c7078a89101b7c955c6997ca5dba7c6",
+  "input_tree": "05b46f992853aaa063f029d7cc6b3f994bc1ae9e",
+  "new_completion_credit": 0,
+  "original_admissible_small_ratio_family_certified": false,
+  "physical_current_margin_certified": false,
+  "physical_integrated_origin_exclusion_certified": false,
+  "physical_interacting_haar_integrals_evaluated": 0,
+  "physical_numerator_endpoints_established": false,
+  "physical_principal_source_test_at_every_momentum_proved": true,
+  "primary_exact_method_groups": 1,
+  "program_sha256": "5912c7a4b9c51973e02f567d6e833c2070ab61f13bb1c125a0cb867c496e4880",
+  "proof_sha256": "3b3690a0d38aed93900644b78abbc8af16c9d0e8102ba9b4cac597924b68a4b1",
+  "reviewed_score": "1011/25",
+  "sharp_original_endpoint_comparison_proved": true,
+  "source_provenance_sha256": "7ea1d105701c3e81eb2665f6b295ca7b5de7f946b14281f91feab05ee1328547",
+  "status": "passed",
+  "verified_original_sources": [
+    {
+      "bytes": 18900,
+      "git_blob": "09eee1a790650358b7e953f08e343f08bb44705a",
+      "local": "inputs/complete_temporal_clover_commutator.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_physical_sign_search_20261128/acceptance/complete_temporal_clover_commutator.md",
+      "sha256": "4b61ddcd7a98ea43388e5ecac9d01a8d222108b1f224cfbb23d4297bdfc45fb9"
+    },
+    {
+      "bytes": 12057,
+      "git_blob": "4ffde3daa0d7a00ab43bd0aa14212c9d36cf3ff8",
+      "local": "inputs/actual_current_two_boundary_bound.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_marked_signal_20261129/boundary/actual_current_two_boundary_bound.md",
+      "sha256": "56fb604e0157869f37e018954f15d69c3de3d2a5069dcd61202b19dd37741bdb"
+    },
+    {
+      "bytes": 15154,
+      "git_blob": "3eff2221a25d34ffaae07e71022a7518de9c9c62",
+      "local": "inputs/exact_full_density_electric_car.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_coherent_boundary_20261129/normalization/exact_full_density_electric_car.md",
+      "sha256": "d7b1acfc994450be525d6b246e990c3c8d76f14a61a70b9058d8beedefccff9d"
+    },
+    {
+      "bytes": 16034,
+      "git_blob": "0c0330a1b1a3cf64ec8689063fb42e6647e02f7d",
+      "local": "inputs/complete_middle_integration_and_thermal_gram.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_coherent_boundary_20261129/sewing/complete_middle_integration_and_thermal_gram.md",
+      "sha256": "cb00864703c554099ca76c213d144a00480082f14d759c241ba89974528fa4a5"
+    },
+    {
+      "bytes": 22260,
+      "git_blob": "6ddfebdf8bf9503cf610cc08bca8af00546bdbca",
+      "local": "inputs/actual_current_logarithmic_normalization.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/normalization/actual_current_logarithmic_normalization.md",
+      "sha256": "1fec807efe643cbd79644f564f2e6354aa1089f536d3b9082c19aa7e597f38cc"
+    },
+    {
+      "bytes": 23939,
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "local": "inputs/source_transfer_theorem.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/source_transfer_theorem.md",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "bytes": 26700,
+      "git_blob": "66532be1a93014eeb3805b2d0c54c19e3c024e89",
+      "local": "inputs/weighted_wilson_source_transport.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/weighted_wilson_source_transport.md",
+      "sha256": "431675e366fa36bee3a6ba0686e9388f0a81b6299e4a97d336c18e9901c5996d"
+    }
+  ]
+}

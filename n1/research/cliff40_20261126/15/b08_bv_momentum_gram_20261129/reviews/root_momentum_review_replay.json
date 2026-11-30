@@ -1,0 +1,167 @@
+{
+  "actual_complete_derivative_square": "512/4225",
+  "actual_plaquette_derivatives": [
+    [
+      "0",
+      "0",
+      "-8/65"
+    ],
+    [
+      "0",
+      "0",
+      "-8/65"
+    ],
+    [
+      "0",
+      "0",
+      "-8/65"
+    ],
+    [
+      "0",
+      "0",
+      "-8/65"
+    ],
+    [
+      "0",
+      "0",
+      "8/65"
+    ],
+    [
+      "0",
+      "0",
+      "8/65"
+    ],
+    [
+      "0",
+      "0",
+      "8/65"
+    ],
+    [
+      "0",
+      "0",
+      "8/65"
+    ]
+  ],
+  "actual_pointwise_witness_coefficient": "22668839535771648/23303773131544105712890625",
+  "actual_spatial_action_over_beta": "40/13",
+  "actual_test_value": "3326976/75418890625",
+  "additional_primary_groups": 0,
+  "all_momentum_derivative_gram_strictness_inferred": false,
+  "analytic_all_momentum_current_nonvanishing_reviewed": true,
+  "complete_N36_character_difference_sums": [
+    36,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "finite_actual_weighted_average_identity": true,
+  "finite_all_sector_boundary_squares": [
+    "840311485883900494686/104329",
+    "44696800155529770967345212616482/5491",
+    "627949872703843015874996888085567346431984/104329"
+  ],
+  "finite_all_sector_current_squares": [
+    "4221158988187840662540/444889",
+    "20275620567094168965726990249890610/444889",
+    "25082743654733154612209253693586354038009426/444889"
+  ],
+  "finite_complete_mixed_leg_real_part": "-328991116034460043032742142743948740826146/104329",
+  "finite_complete_three_by_three_gram": [
+    [
+      {
+        "imaginary": "0",
+        "real": "25082743675008775179307643818301532128562576/444889"
+      },
+      {
+        "imaginary": "38433806643990536313583551571901313328284/215441",
+        "real": "1647799074159854883817456749415037051382615/215441"
+      },
+      {
+        "imaginary": "-29491907366673748077244403568244579663164/215441",
+        "real": "1768853693007338393634318576653659312848615/215441"
+      }
+    ],
+    [
+      {
+        "imaginary": "-38433806643990536313583551571901313328284/215441",
+        "real": "1647799074159854883817456749415037051382615/215441"
+      },
+      {
+        "imaginary": "0",
+        "real": "613222219380733795121443474847742444777660/104329"
+      },
+      {
+        "imaginary": "139558240475361274558021098133090506930/323",
+        "real": "-328991116034460043032742142743948740826146/104329"
+      }
+    ],
+    [
+      {
+        "imaginary": "29491907366673748077244403568244579663164/215441",
+        "real": "1768853693007338393634318576653659312848615/215441"
+      },
+      {
+        "imaginary": "-139558240475361274558021098133090506930/323",
+        "real": "-328991116034460043032742142743948740826146/104329"
+      },
+      {
+        "imaginary": "0",
+        "real": "672709886241268509774943658591165323514460/104329"
+      }
+    ]
+  ],
+  "finite_gram_fixture_arc_powers": [
+    10,
+    22
+  ],
+  "finite_gram_fixture_momenta": [
+    0,
+    0,
+    1,
+    1,
+    2,
+    2
+  ],
+  "input_commit": "241518db6c7078a89101b7c955c6997ca5dba7c6",
+  "input_tree": "05b46f992853aaa063f029d7cc6b3f994bc1ae9e",
+  "new_completion_credit": 0,
+  "passed": true,
+  "physical_interacting_haar_centers_evaluated": 0,
+  "physical_signed_endpoints_certified": false,
+  "physical_thermal_relative_margin_certified": false,
+  "program_sha256": "743f56a81ff2ba849279a16324284e34b2cc284b5da557ff39c0531a31ae84f4",
+  "reviewed_author": "/root/staple_tensor_extension",
+  "reviewer": "/root"
+}

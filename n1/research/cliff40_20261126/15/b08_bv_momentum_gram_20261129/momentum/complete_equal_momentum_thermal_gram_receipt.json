@@ -1,0 +1,227 @@
+{
+  "actual_ai": "ChatGPT, GPT-6 Astra Pro, /root/staple_tensor_extension",
+  "actual_c2_relative_thermal_boundary_bound_certified": false,
+  "analytic_all_momentum_current_nonvanishing_proved": true,
+  "every_equal_momentum_physical_state_sector_retained": true,
+  "groups": [
+    {
+      "complete_character_sums": [
+        {
+          "all_nonzero_transfer_character_sums": 0,
+          "all_spatial_character_differences_checked": 46656,
+          "common_momentum_state_sectors_retained": 46656,
+          "cyclotomic_polynomial_ascending_coefficients": [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ],
+          "multiplicity_of_every_difference": 46656,
+          "ordered_momentum_pairs_represented_by_difference_multiplicity": 2176782336,
+          "period": 36,
+          "zero_transfer_character_sum": 46656
+        },
+        {
+          "all_nonzero_transfer_character_sums": 0,
+          "all_spatial_character_differences_checked": 59319,
+          "common_momentum_state_sectors_retained": 59319,
+          "cyclotomic_polynomial_ascending_coefficients": [
+            "1",
+            "-1",
+            "0",
+            "1",
+            "-1",
+            "0",
+            "1",
+            "-1",
+            "0",
+            "1",
+            "-1",
+            "0",
+            "1",
+            "0",
+            "-1",
+            "1",
+            "0",
+            "-1",
+            "1",
+            "0",
+            "-1",
+            "1",
+            "0",
+            "-1",
+            "1"
+          ],
+          "multiplicity_of_every_difference": 59319,
+          "ordered_momentum_pairs_represented_by_difference_multiplicity": 3518743761,
+          "period": 39,
+          "zero_transfer_character_sum": 59319
+        }
+      ],
+      "exact_polynomial": {
+        "all_color_values_per_slot": 3,
+        "all_double_roots": [
+          "1",
+          "3/5",
+          "5/13"
+        ],
+        "all_original_plaquette_derivative_slots": 8,
+        "first_test_ascending_coefficients": [
+          "9/169",
+          "-474/845",
+          "10111/4225",
+          "-22332/4225",
+          "26911/4225",
+          "-258/65",
+          "1"
+        ],
+        "first_test_degree": 6,
+        "full_density_lower_bound_used_twice": true,
+        "maximum_per_link_character_label": 7,
+        "pointwise_bound_is_not_a_thermal_lower_margin": true,
+        "pointwise_positive_bound_rational_coefficient": "22668839535771648/23303773131544105712890625",
+        "second_test_ascending_coefficients": [
+          "0",
+          "9/169",
+          "-474/845",
+          "10111/4225",
+          "-22332/4225",
+          "26911/4225",
+          "-258/65",
+          "1"
+        ],
+        "second_test_degree": 7,
+        "test_value_at_original_field": "3326976/75418890625"
+      },
+      "name": "complete_equal_momentum_gram_and_original_polynomial_current_witness",
+      "ordered_arc_algebra": [
+        {
+          "all_four_boundary_leg_products_retained": true,
+          "all_nine_gram_entries_retained": true,
+          "complete_spinor_rows": 4,
+          "first_arc": 10,
+          "full_boundary_square": "502958604771556352/422351360321044921875",
+          "full_mark_adjoint": "-C gamma0",
+          "nonzero_complete_mixed_entry_real_imaginary": [
+            "-836513397492118528/1267054080963134765625",
+            "-177084909269072896/1267054080963134765625"
+          ],
+          "ordered_source_columns": 3,
+          "period": 36,
+          "principal_minors": [
+            "3130687503330000896/1267054080963134765625",
+            "1886264457181170688/1267054080963134765625",
+            "1500498575993356288/1267054080963134765625",
+            "347637494191726483454627279276081152/178380671565037118853069841861724853515625",
+            "1774383879352425203123104453532581888/1605426044085334069677628576755523681640625",
+            "1501932999673023243357723707706441728/1605426044085334069677628576755523681640625",
+            "1551406266380549001290184430178468158878288883543441408/2034161620842824037846442719601469661938608624041080474853515625"
+          ],
+          "scope": "universal ordered four-row coefficient identity; no physical transfer spectrum supplied",
+          "second_arc": 22,
+          "two_arc_relations_checked": true
+        },
+        {
+          "all_four_boundary_leg_products_retained": true,
+          "all_nine_gram_entries_retained": true,
+          "complete_spinor_rows": 4,
+          "first_arc": 11,
+          "full_boundary_square": "9837638885888014336/31676352024078369140625",
+          "full_mark_adjoint": "-C gamma0",
+          "nonzero_complete_mixed_entry_real_imaginary": [
+            "-16361817154858133504/95029056072235107421875",
+            "-3681096366843312128/95029056072235107421875"
+          ],
+          "ordered_source_columns": 3,
+          "period": 39,
+          "principal_minors": [
+            "61234807059940016128/95029056072235107421875",
+            "37131256229261072384/95029056072235107421875",
+            "29112270367880413184/95029056072235107421875",
+            "134406492914311532697368230485450293248/1003391277553333793548517860472202301025390625",
+            "658994894035595134334506770944556531712/9030521497980004141936660744249820709228515625",
+            "572760162296606577721465617296887119872/9030521497980004141936660744249820709228515625",
+            "11392958907846697415812534892311896738593391264825350291456/858161933793066390966468022331870013630350513267330825328826904296875"
+          ],
+          "scope": "universal ordered four-row coefficient identity; no physical transfer spectrum supplied",
+          "second_arc": 24,
+          "two_arc_relations_checked": true
+        }
+      ],
+      "original_fields": [
+        {
+          "all_original_spatial_links": 139968,
+          "all_spatial_plaquettes_evaluated": 139968,
+          "all_translation_orbit_values_checked": 46656,
+          "complete_spatial_action_divided_by_beta": "40/13",
+          "complete_spatial_plaquette_value_counts": {
+            "1": 139961,
+            "3/5": 3,
+            "5/13": 3,
+            "63/65": 1
+          },
+          "exact_all_plaquettes_sha256": "cad6c50ec5ff7fc7016f301619ebe50b872499a8d881d45de36ca890a7f533f4",
+          "exact_orbit_sha256": "a3bdb86bbdef989d2192ef66f744bc45e49b9a9e05a04acbbb0f896d247930e1",
+          "full_spatial_weight_square_power_of_N": "-320/13",
+          "no_physical_measure_or_source_replaced": true,
+          "nontrivial_translates_with_two_test_values_and_all_first_derivatives_zero": 46655,
+          "period": 36,
+          "translation_orbit_value_counts": {
+            "1": 46653,
+            "3/5": 1,
+            "5/13": 1,
+            "63/65": 1
+          }
+        },
+        {
+          "all_original_spatial_links": 177957,
+          "all_spatial_plaquettes_evaluated": 177957,
+          "all_translation_orbit_values_checked": 59319,
+          "complete_spatial_action_divided_by_beta": "40/13",
+          "complete_spatial_plaquette_value_counts": {
+            "1": 177950,
+            "3/5": 3,
+            "5/13": 3,
+            "63/65": 1
+          },
+          "exact_all_plaquettes_sha256": "c5ae706d5e6c4446504ab37ca11b7971afc8e673cf88183fa6a4cf690ec99205",
+          "exact_orbit_sha256": "5eb0453b3ecae11a838717cb3450e2e8049b088c971abd6c51f651e0e030d2e7",
+          "full_spatial_weight_square_power_of_N": "-320/13",
+          "no_physical_measure_or_source_replaced": true,
+          "nontrivial_translates_with_two_test_values_and_all_first_derivatives_zero": 59318,
+          "period": 39,
+          "translation_orbit_value_counts": {
+            "1": 59316,
+            "3/5": 1,
+            "5/13": 1,
+            "63/65": 1
+          }
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "human_operator": "Li Botao",
+  "input_commit": "241518db6c7078a89101b7c955c6997ca5dba7c6",
+  "input_tree": "05b46f992853aaa063f029d7cc6b3f994bc1ae9e",
+  "new_completion_credit": 0,
+  "original_inputs_checked": 6,
+  "passed": true,
+  "physical_interacting_thermal_integrals_numerically_evaluated": 0,
+  "physical_signed_endpoint_or_determinant_certified": false,
+  "primary_exact_method_groups": 1,
+  "proof_sha256": "f8550bc68d6c3fc7a3cb6c126202cf29576d6a678f057f6ad791d1f5f4843099",
+  "reviewed_score": "1011/25=40.44",
+  "script_sha256": "caa76c4b48d09341000c089a59ca534eca1a4446183a211a8cdb6f5002f6eb31",
+  "source_provenance_sha256": "4a8573ffa0a6f6d118624b09eb39e8308241c78fb9eb9895701c2db92af1cbe8",
+  "strict_derivative_gram_in_every_momentum_claimed": false
+}

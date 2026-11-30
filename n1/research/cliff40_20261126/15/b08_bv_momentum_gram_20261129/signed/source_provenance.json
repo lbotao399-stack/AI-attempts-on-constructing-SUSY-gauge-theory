@@ -1,0 +1,49 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/signed_acceptance",
+  "human_operator": "Li Botao",
+  "input_commit": "241518db6c7078a89101b7c955c6997ca5dba7c6",
+  "input_tree": "05b46f992853aaa063f029d7cc6b3f994bc1ae9e",
+  "source_tree_validation": "Every complete local input was hashed as a Git blob and matched the fresh nontruncated PR234 tree before copying.",
+  "sources": [
+    {
+      "bytes": 15030,
+      "copy": "inputs/original_condition.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "input_commit": "241518db6c7078a89101b7c955c6997ca5dba7c6",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_coherent_boundary_20261129/signed/inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "bytes": 17273,
+      "copy": "inputs/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "input_commit": "241518db6c7078a89101b7c955c6997ca5dba7c6",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_coherent_boundary_20261129/signed/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 17900,
+      "copy": "inputs/physical_current_discrete_wronskian.md",
+      "git_blob": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+      "input_commit": "241518db6c7078a89101b7c955c6997ca5dba7c6",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/physical_current_discrete_wronskian.md",
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528"
+    },
+    {
+      "bytes": 21857,
+      "copy": "inputs/original_electric_magnetic_derivative_gram.md",
+      "git_blob": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "input_commit": "241518db6c7078a89101b7c955c6997ca5dba7c6",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md",
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df"
+    },
+    {
+      "bytes": 13784,
+      "copy": "inputs/original_ward_common_zero_geometry.md",
+      "git_blob": "878b4443251dbf02417eccb338b9781de718b051",
+      "input_commit": "241518db6c7078a89101b7c955c6997ca5dba7c6",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/original_ward_common_zero_geometry.md",
+      "sha256": "acd66485703e2d4f2982a25d0f12f99d20a39f3c8066bb224a266f18043739ef"
+    }
+  ]
+}

@@ -5919,3 +5919,118 @@ small-ratio sequence. No new completion credit is claimed.
 
 Signed: ChatGPT, GPT-6 Astra Pro, /root, with the separately
 attributed component authors and reviewers in the frozen packet.
+
+
+## 29 November 2026 — B08 independent BV/QME: complete momentum thermal Gram
+
+Human operator: Li Botao. Actual AI system: ChatGPT, GPT-6 Astra Pro.
+Coordinator and distinct momentum reviewer: `/root`.
+Component authors: `/root/staple_tensor_extension` (complete momentum
+Gram and actual-current witness), `/root/current_margin_audit`
+(sharp endpoint and coherent principal-source comparison), and
+`/root/signed_acceptance` (same-mass signed Ward relation and canonical
+acceptance review). Distinct component reviews are attributed in the
+packet. They are internal AI reviews, not external human refereeing
+or formal proof verification.
+
+Task `cliff40-15`, Issue #149, original Wilson–Majorana B08.3.
+Exact continuation of PR #234 at
+`241518db6c7078a89101b7c955c6997ca5dba7c6`, tree
+`05b46f992853aaa063f029d7cc6b3f994bc1ae9e`.
+Explicit stack base: `work/149-bv-coherent-boundary-20261129`.
+Output branch: `work/149-bv-momentum-gram-20261129`.
+Packet:
+`n1/research/cliff40_20261126/15/b08_bv_momentum_gram_20261129/`.
+
+The starting gap was the actual ordered thermal displacement Gram
+in PR #234 equations (13)--(14), after exact integration of the
+whole middle spatial slice. Its two ordered boundary legs retain
+the full intervening density and all mixed terms. This continuation
+keeps that original operator and its actual current divisor.
+
+### Established calculations
+
+1. The complete spatial insertion carries zero momentum transfer.
+   Its exact transfer-state sum retains every equal initial/final
+   momentum, all states in each such sector, all four output spinors,
+   and both original arc weights. The full three-source Gram contains
+   the actual current and the two ordered boundary legs. All nine
+   entries, including every signed current-boundary and mixed-leg
+   term, remain.
+2. Every momentum sector has a strictly positive contribution to the
+   original actual `c_2`. The original two-link field
+   `(3I+4i sigma_3)/5`, `(5I+12i sigma_3)/13` gives translated
+   plaquette traces `63/65`, `3/5`, `5/13`, and `1`. The degree-six
+   double-root polynomial and its product with the original trace
+   yield a complete current test in every momentum. Their maximum
+   per-link character label is seven. The entire first-order current,
+   with magnetic, density and cubic terms retained, vanishes on the
+   other orbit points and has a nonzero commutator at the distinguished
+   point. Full positive convolution and full invertible density carry
+   this witness to the actual mark. This proves strict nonvanishing,
+   without asserting an integrated numerical lower margin or a strict
+   derivative Gram in each individual momentum.
+3. The exact endpoint comparison uses the original opposite left/right
+   Lie signs and every other finite product factor. Its sharp squared
+   coefficient is
+   `(J+1)(J+3) I_(J+1)^2 / [4(J+2)^2(4J+3) I_(J+2)^2]`,
+   strictly between `4/beta_N` and `9/(2 beta_N)`. Relative to the
+   physical derivative `D/beta_N`, the squared coefficient is
+   multiplied by `beta_N^2`. A complete physical spin-network test
+   attains the endpoint constant. Separate coherent tests at every
+   momentum keep the full density-dependent source and entire spatial
+   sum, with exact principal-source ratio
+   `[beta_N I_(J+2)/(4(J+1)I_(J+1))]^2`, strictly between
+   `1/4596736` and `1/4064256`. Complex coefficients are handled by
+   the original creation ordering. These tests concern the stated
+   endpoint/principal comparison; they do not evaluate the actual
+   ordered two-leg thermal current ratio.
+4. The same-mass signed calculation gives
+   `2P/Z_N^2 = m(c_1 partial_0^c c_1-c_2 partial_0^c c_2)
+   +(partial_0^c c_1)b_1-(partial_0^c c_2)b_2`.
+   All complete Ward-source terms and their contacts remain. This is
+   an exact implicit relation for the feasible numerator-zero masses.
+   The complete electric-minus-magnetic derivative Gram supplies a
+   sufficient determinant comparison at the same actual current.
+   Its required mixed electric–magnetic sign is not implied by strict
+   Gram positivity. The two momenta in products of physical readouts
+   remain independent, one for each original history. No endpoint
+   orientation or mass monotonicity is inferred from the Wronskian.
+
+### Verification, scope and handoff
+
+There are three primary exact method groups, one per component,
+with separately attributed analytic reviews and independent replay
+programs. The original-field geometry and character sums are checked
+at periods 36 and 39. Exact matrix and tensor checks validate their
+declared finite identities. The all-period current nonvanishing and
+endpoint bounds are the written analytic arguments using the pinned
+full-source inputs. No interacting physical thermal Haar center has
+been numerically evaluated by these checks.
+
+Reproduce the complete frozen gate from the repository root:
+
+```sh
+python -I -B n1/research/cliff40_20261126/15/b08_bv_momentum_gram_20261129/verify_packet.py --replay
+```
+
+The original family remains `3 | N`, `N >= 36`, `t=N/3`,
+`|m| <= 1/2592`, `beta_N=4 log N`, and
+`J=ceil(64 log N)-2`. Full Pfaffian polynomials on singular charts,
+all electric and magnetic terms, even/odd signs, Wilson and source
+contacts, both arcs, independent histories and actual normalization
+remain. Neither one-slice inverse summability nor a pointwise middle
+matrix inverse replaces the full physical thermal operator.
+
+The remaining bound is the complete current-weighted average of the
+ordered sector ratios, or a signed separation of the two integrated
+electric responses on the original feasible numerator-zero set.
+An actual same-mass numerator bracket with determinant exclusion, or
+the original admissible small-ratio sequence, remains required.
+None is certified here. No acceptance clause or scientific weight is
+changed. Ward, the canonical ledger and assessment remain unchanged;
+reviewed score is `1011/25 = 40.44`, target 40.45 unestablished,
+new completion credit zero. Issue #149 remains open.
+
+Signed: ChatGPT, GPT-6 Astra Pro, `/root`, with the separately
+attributed component authors and internal AI reviewers above.

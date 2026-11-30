@@ -1,0 +1,54 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/signed_acceptance",
+  "complete_source_Gram_checks": {
+    "Gram_determinant_multiplier": 4,
+    "actual_mixed_derivative_sign_certified": false,
+    "all_four_mixed_source_terms_retained": true,
+    "complete_E_plus_B_and_E_minus_B_Gram_change": "passed",
+    "feasible_set_signed_ratio_identity": "passed",
+    "strict_comparison_equivalent_to_mixed_derivative_sign": "passed"
+  },
+  "date": "29 November 2026, America/New_York",
+  "human_operator": "Li Botao",
+  "input_commit": "241518db6c7078a89101b7c955c6997ca5dba7c6",
+  "input_tree": "05b46f992853aaa063f029d7cc6b3f994bc1ae9e",
+  "new_completion_credit": 0,
+  "original_admissible_small_ratio_family_certified": false,
+  "paired_thermal_checks": {
+    "S0_adjoint_transformation_checked": true,
+    "centered_derivative_factor": "sinh(E)",
+    "complete_spinor_outputs_in_adjoint_check": 4,
+    "equal_eigenvalue_derivative": "0",
+    "finite_even_and_odd_period_checks": [
+      36,
+      39
+    ],
+    "generic_paired_thermal_laurent_identities": "passed"
+  },
+  "physical_current_margin_certified": false,
+  "physical_determinant_margin_certified": false,
+  "physical_integrated_origin_exclusion_certified": false,
+  "physical_numerator_endpoints_established": false,
+  "physical_original_haar_centers_evaluated": 0,
+  "physical_tuning_certified": false,
+  "primary_group": "Complete paired thermal and same-mass signed Ward polynomial identities",
+  "primary_scientific_method_groups": 1,
+  "proof_sha256": "4fb666a4ed13b5f8e88587b3e799e0866d0f7e8ab03eed3980c91bb68737aa20",
+  "provenance_sha256": "5e2210e4f06f1db32f20b04b2d2c5f0ffe9e4fe83ae3abbb34d844ac9f3eb400",
+  "reviewed_score": "1011/25",
+  "same_mass_and_independent_history_checks": {
+    "complete_mass_normalization_response_identity": "passed",
+    "independent_formal_momentum_sectors_in_distributive_check": 4,
+    "longitudinal_original_Ward_numerator_identity": "passed",
+    "off_diagonal_sector_products_present": true,
+    "ordered_independent_sector_pairs_checked": 16,
+    "physical_sector_coefficients_assigned": 0,
+    "same_mass_feasibility_and_regular_ratio_identities": "passed",
+    "transverse_original_Ward_determinant_identity": "passed"
+  },
+  "scope": "Exact algebra and conditional source comparison only; no physical sign or relative-norm bound assigned.",
+  "source_inputs_checked": 5,
+  "status": "passed",
+  "symbolic_runtime": "SymPy 1.14.0",
+  "verifier_sha256": "f7e8994e7b6915077315357d636bbc5aa919a6acbe812ca23f57b2211dbc35ef"
+}

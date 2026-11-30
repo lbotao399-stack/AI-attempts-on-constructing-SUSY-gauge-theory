@@ -1,0 +1,176 @@
+{
+  "actual_current_and_all_equal_momentum_states_retained": true,
+  "additional_primary_groups": 0,
+  "all_original_Wilson_and_cubic_contacts_retained": true,
+  "author_replay": {
+    "command": "python3 -I -B signed/verify_complete_momentum_signed_ward_relation.py",
+    "complete_stdout_equals_frozen_author_receipt": true,
+    "exit_code": 0,
+    "primary_groups_replayed": 1,
+    "stdout_sha256": "7e94c41a84b5d5b782909fb8421d2ad1b7c3d87f4f826925a0522e8fb53db065"
+  },
+  "bindings": [
+    {
+      "bytes": 14169,
+      "path": "signed/complete_momentum_signed_ward_relation.md",
+      "sha256": "4fb666a4ed13b5f8e88587b3e799e0866d0f7e8ab03eed3980c91bb68737aa20"
+    },
+    {
+      "bytes": 10857,
+      "path": "signed/verify_complete_momentum_signed_ward_relation.py",
+      "sha256": "f7e8994e7b6915077315357d636bbc5aa919a6acbe812ca23f57b2211dbc35ef"
+    },
+    {
+      "bytes": 2531,
+      "path": "signed/complete_momentum_signed_ward_relation_receipt.json",
+      "sha256": "7e94c41a84b5d5b782909fb8421d2ad1b7c3d87f4f826925a0522e8fb53db065"
+    },
+    {
+      "bytes": 2587,
+      "path": "signed/source_provenance.json",
+      "sha256": "5e2210e4f06f1db32f20b04b2d2c5f0ffe9e4fe83ae3abbb34d844ac9f3eb400"
+    },
+    {
+      "bytes": 15030,
+      "path": "signed/inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "bytes": 15030,
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_coherent_boundary_20261129/signed/inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "bytes": 17273,
+      "path": "signed/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 17273,
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_coherent_boundary_20261129/signed/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 17900,
+      "path": "signed/inputs/physical_current_discrete_wronskian.md",
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528"
+    },
+    {
+      "bytes": 17900,
+      "git_blob": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_admissibility_20261128/relative/sources/physical_current_discrete_wronskian.md",
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528"
+    },
+    {
+      "bytes": 21857,
+      "path": "signed/inputs/original_electric_magnetic_derivative_gram.md",
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df"
+    },
+    {
+      "bytes": 21857,
+      "git_blob": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md",
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df"
+    },
+    {
+      "bytes": 13784,
+      "path": "signed/inputs/original_ward_common_zero_geometry.md",
+      "sha256": "acd66485703e2d4f2982a25d0f12f99d20a39f3c8066bb224a266f18043739ef"
+    },
+    {
+      "bytes": 13784,
+      "git_blob": "878b4443251dbf02417eccb338b9781de718b051",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/original_ward_common_zero_geometry.md",
+      "sha256": "acd66485703e2d4f2982a25d0f12f99d20a39f3c8066bb224a266f18043739ef"
+    },
+    {
+      "bytes": 5045,
+      "path": "reviews/current_margin_signed_review.md",
+      "sha256": "c220253ba391a0dfbe2f33d5762106f0c9b396ce8cd5a619a4eb81d8d6c73e5d"
+    },
+    {
+      "bytes": 16315,
+      "path": "reviews/verify_current_margin_signed_review.py",
+      "sha256": "2fb45f74672e03f7bab0c5c2d18fe75b062a66a645d82f05280958eb8177b83a"
+    }
+  ],
+  "both_thermal_arcs_and_independent_histories_retained": true,
+  "human_operator": "Li Botao",
+  "independent_arithmetic_runtime": "Python standard-library fractions.Fraction sparse Laurent polynomials",
+  "independent_checks": {
+    "complete_source_Gram": {
+      "actual_integrated_mixed_source_sign_evaluated": false,
+      "all_four_source_terms_retained": true,
+      "feasible_set_ratio_numerator_identity": "passed",
+      "full_real_Gram_congruence_determinant_multiplier": 4
+    },
+    "complete_spinor_adjoint": {
+      "coherent_adjoint_conjugated_to_negative": true,
+      "complete_spinor_dimension": 4,
+      "gamma0_transition_norm_preserved": true,
+      "unmodified_S0_readout_identification_permitted": false
+    },
+    "independent_momentum_products": {
+      "formal_complete_sector_count": 4,
+      "off_diagonal_product_monomials_retained": 24,
+      "ordered_independent_sector_pairs_checked": 16,
+      "physical_sector_coefficients_assigned": 0
+    },
+    "paired_thermal": {
+      "equal_eigenvalue_centered_derivative": 0,
+      "finite_complete_arc_checks": [
+        {
+          "N": 36,
+          "arc_powers": [
+            22,
+            10
+          ],
+          "t": 12
+        },
+        {
+          "N": 39,
+          "arc_powers": [
+            24,
+            11
+          ],
+          "t": 13
+        }
+      ],
+      "gamma0_mixed_response_sign": "positive",
+      "generic_independent_weight_Laurent_identities": "passed",
+      "ordinary_mixed_response_sign": "negative",
+      "physical_eigenvalues_assigned": 0
+    },
+    "same_mass_Ward": {
+      "both_complete_inverse_identities": "passed",
+      "full_mass_derivative_including_explicit_partition_response": "passed",
+      "longitudinal_numerator_identity": "passed",
+      "normalized_readout_derivatives_retained": true,
+      "physical_readout_values_assigned": 0,
+      "transverse_determinant_identity": "passed"
+    }
+  },
+  "input_commit": "241518db6c7078a89101b7c955c6997ca5dba7c6",
+  "input_tree": "05b46f992853aaa063f029d7cc6b3f994bc1ae9e",
+  "new_completion_credit": 0,
+  "original_admissible_small_ratio_family_certified": false,
+  "original_source_blobs_matched_to_complete_input_tree": 5,
+  "physical_current_margin_certified": false,
+  "physical_determinant_margin_certified": false,
+  "physical_integrated_origin_exclusion_certified": false,
+  "physical_numerator_endpoints_established": false,
+  "physical_original_haar_centers_evaluated": 0,
+  "primary_scientific_method_groups_reviewed": 1,
+  "review_date": "29 November 2026, America/New_York",
+  "review_document_sha256": "c220253ba391a0dfbe2f33d5762106f0c9b396ce8cd5a619a4eb81d8d6c73e5d",
+  "review_inception_commit": "241518db6c7078a89101b7c955c6997ca5dba7c6",
+  "review_kind": "Distinct internal AI analytic review, independent rational arithmetic and read-only author replay; not external human review or formal proof verification.",
+  "review_verifier_sha256": "2fb45f74672e03f7bab0c5c2d18fe75b062a66a645d82f05280958eb8177b83a",
+  "reviewed_author": "ChatGPT, GPT-6 Astra Pro, /root/signed_acceptance",
+  "reviewed_score": "1011/25",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/current_margin_audit",
+  "status": "passed",
+  "ward_and_ledger_unchanged": true
+}
