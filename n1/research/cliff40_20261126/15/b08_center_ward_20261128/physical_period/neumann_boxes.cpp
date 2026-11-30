@@ -84,20 +84,50 @@ struct Box {
         return down(shift-*std::max_element(residual.begin(),residual.end()));
     }
 };
+// Keep all temporal bonds in one spatial column. The floating iteration only
+// proposes a positive test vector. The lower bound itself uses integers.
+constexpr std::int64_t potential_scale=1LL<<20;
+int temporal_floor(const std::vector<double>& floors,int offset,int n,
+                   std::vector<int>& potential,std::vector<int>& witness) {
+    std::vector<double> weight(n,1.0),next(n);
+    for(int t=0;t<n;++t) potential[t]=static_cast<int>(floors[offset+t]*potential_scale);
+    for(int it=0;it<384;++it) {
+        for(int t=0;t<n;++t) {
+            double v=potential[t]/double(potential_scale);
+            next[t]=(0.5-0.5*v)*weight[t]+0.25*(weight[(t+n-1)%n]+weight[(t+1)%n]);
+        }
+        if(it%32==31) {
+            double peak=*std::max_element(next.begin(),next.end());
+            for(double& v:next) v/=peak;
+        }
+        next.swap(weight);
+    }
+    for(int t=0;t<n;++t) witness[t]=std::max(1,int(weight[t]*(1<<27)));
+    int lower=potential_scale;
+    for(int t=0;t<n;++t) {
+        std::int64_t numerator=potential_scale*(witness[(t+n-1)%n]+witness[(t+1)%n]);
+        std::int64_t denominator=2LL*witness[t];
+        std::int64_t row=potential_scale+potential[t]-(numerator+denominator-1)/denominator;
+        lower=static_cast<int>(std::max<std::int64_t>(0,std::min<std::int64_t>(lower,row)));
+    }
+    return std::max(lower,*std::min_element(potential.begin(),potential.end()));
+}
+
 }
 
 int main(int argc,char** argv) {
-    if(argc<6 || argc>8) return 2;
+    if(argc<6 || argc>9) return 2;
     int n=std::stoi(argv[1]),seed=std::stoi(argv[2]),hot=std::stoi(argv[3]);
     int sweeps=std::stoi(argv[4]),length=std::stoi(argv[5]);
-    bool sliding=false,fixture=false;
+    bool sliding=false,fixture=false,tubes=false;
     for(int i=6;i<argc;++i) {
         std::string option=argv[i];
         if(option=="sliding") sliding=true;
+        else if(option=="tubes") tubes=true;
         else if(option=="hurwitz") fixture=true;
         else return 2;
     }
-    if(n<6 || n>72 || length<2 || length>6 || (!sliding && n%length) ||
+    if((sliding && tubes) || n<6 || n>108 || length<2 || length>6 || (!sliding && n%length) ||
        sweeps<0 || (hot!=0 && hot!=1)) return 2;
     Lattice grid(n,seed,hot);
     for(int s=0;s<sweeps;++s) grid.sweep(4*std::log(double(n)));
@@ -146,6 +176,24 @@ int main(int argc,char** argv) {
             cover[i]=std::max(0.0,down(sum/(length*length*(length-1))));
         }
         floors.swap(cover);
+    }
+    if(tubes) {
+        const int columns=count/n;
+        std::vector<int> lower(columns);
+        #pragma omp parallel
+        {
+            std::vector<int> potential(n),witness(n);
+            #pragma omp for schedule(static)
+            for(int b=0;b<columns;++b) lower[b]=temporal_floor(floors,b*n,n,potential,witness);
+        }
+        int worst=int(std::min_element(lower.begin(),lower.end())-lower.begin());
+        std::vector<int> potential(n),witness(n);
+        int bound=temporal_floor(floors,worst*n,n,potential,witness);
+        if(bound!=lower[worst]) throw std::runtime_error("Nonreproducible tube witness");
+        std::cout<<"tubes "<<n<<" "<<seed<<" "<<hot<<" "<<sweeps<<" "<<length<<" "<<columns
+                 <<" "<<worst<<" "<<bound<<"\n";
+        for(int t=0;t<n;++t) std::cout<<"tube_row "<<t<<" "<<potential[t]<<" "<<witness[t]<<"\n";
+        return 0;
     }
     std::cout<<(sliding ? "cover " : "boxes ")<<n<<" "<<seed<<" "<<hot<<" "<<sweeps<<" "<<length<<" "<<count<<"\n";
     // One certified minimum and its original cube index per physical time.
