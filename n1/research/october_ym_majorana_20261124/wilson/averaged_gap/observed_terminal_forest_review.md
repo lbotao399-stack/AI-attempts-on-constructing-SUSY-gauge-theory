@@ -91,3 +91,39 @@ For the four-axis case the row rates at $m=-12/(25\beta),0,12/(25\beta)$ are res
 [starcheck]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/375d6163f41b28920b69e719b300b5aaa38eb3a5/n1/research/cliff40_20261126/15/b08_center_ward_20261128/physical_period/check_reweighted_stars.py
 [rowcheck]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/375d6163f41b28920b69e719b300b5aaa38eb3a5/n1/research/cliff40_20261126/15/b08_center_ward_20261128/physical_period/check_signed_temporal_decay.py
 [subpole]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/375d6163f41b28920b69e719b300b5aaa38eb3a5/n1/research/cliff40_20261126/15/b08_center_ward_20261128/physical_period/subpole_winding.md
+
+## A temporal line forest at every prescribed fine temporal field
+
+There is a stronger conditional bound when every temporal link is prescribed. Use *equal* angular weights in the four-dimensional test and always reserve the temporal lines for the final sphere integration. This choice fixes the unpeeled axis before any links or trial directions are examined. All three light orientations are then spatial. The low Neumann mode on a box of volume $v_i$ supplies the same four-direction unweighted squared mismatch as in the [angular proof][bare], so the energy contribution per site can be made arbitrarily close to $2\lambda u$. The time links may have arbitrary nontrivial Polyakov holonomies. Inside each open box their edges are disjoint time chains.
+
+Use the [two-star Haar change of variables][stars] at each spatial target in its original order. Of its three perpendicular axes put the other two spatial axes first, preceding light orientations first, and the temporal axis last. Set the speeds of **both temporal arms at both endpoints to zero** in every star. Both collinear arms and all six parallel helpers are spatial bonds, including the two helpers displaced in time. The generator of a helper displaced in time is conjugated by a prescribed temporal link. This is a constant for its Haar change. The bounded logarithmic derivative of the forced Pfaffian is only used on moving spatial links.
+
+For $\lambda=13/8$ the following speeds yield the displayed complete radial curvature costs from (2) of the [two-star calculation][stars]. Here $j$ counts the already peeled spatial orientations and $a_1,a_2,a_3$ are the perpendicular-arm speeds in that equation.
+
+| $j$ | $100(a_1,a_2,a_3)$ | $C_j$ |
+|---:|---|---:|
+| 0 | $(5,5,0)$ | $1493/300$ |
+| 1 | $(16,6,0)$ | $324773/71250$ |
+| 2 | $(21,21,0)$ | $36883/9500$ |
+
+A remaining spatial-arm test pays its angular curvature in that formula. Every temporal test has zero angular curvature on these rotations. The conditional mean of the target is at most $C_j/(C_j+8\lambda)+o(1)$, uniformly in the fixed temporal configuration, the angular directions and the exterior of the box. After the three light orientations have been removed, the remaining tests lie on the temporal lines in the high-site set. Integrating sphere directions at the leaves gives $(1-e^{-4\lambda\beta})/(4\lambda\beta)$ per temporal edge for each fixed transport. The number of line segments is at most $C(v_i/B+v_i/\sqrt\beta)$ by the high-set boundary estimate. The [four-axis entropy comparison][axis] applies with all integer axis weights equal to one, weighted degree eight, and the full four-dimensional tangent adjacency. All prescribed time links on the open box can be matched by a flat reference obtained recursively along the chains. If finitely many spatial clover sheets are also pinned, their $O(v_i/B)$ extra bonds can spoil at most $O(v_i/B)$ plaquettes. Dropping light targets whose moving spatial neighborhoods meet those sheets costs $O(v_i/B)$ bounded factors. These are the same surface losses as in the preceding comparison.
+
+Let $R_{2l}$ count return walks of length $2l$ in the four-dimensional cubic lattice. The exact lower bound on the negative of the limiting forced-box exponent, at $u=647/1000$, is
+$$
+ \log\!\left[\frac18\prod_{j=0,1,2\ {\rm light\ orientations}}(1+8\lambda/C_j)\right]
+ +\sum_{\substack{1\le l\le16\\\mathrm{return\ orders}}}\frac{R_{2l}}{2l\,8^{2l}}
+ -2\lambda\frac{647}{1000}>\frac{78}{10^6}.
+$$
+The [rational verification](check_pinned_time_stars.py) enumerates the signed boundaries of the incident Wilson squares, includes every later angular factor, interleaves the one-dimensional walks, and encloses the displayed quantity between $78/10^6$ and $80/10^6$. Thus a fixed strictly positive box rate survives the forced-to-adaptive cost $e^{O(v_i/\beta)}$. Each bad event is measured at the *prescribed* temporal assignment. Its spatial realization is allowed to depend on that assignment.
+
+The complete terminal-observation proof now uses this rate at $u=647/1000$ instead of $4803/10000$. For $L/\beta^{1/4}\to\infty$ the physical row at $t=N/3$ and its two-history fitting products satisfy the following upper logarithmic rates at speed $N/\beta$, uniformly in all fine temporal links, in the optional fixed clover sheets, and in every full October output:
+
+| $m$ | One observed absolute Ward row | Two observed histories |
+|---|---:|---:|
+| $-12/(25\beta)$ | $-167/3000$ | $-167/1500$ |
+| $0$ | $-647/3000$ | $-647/1500$ |
+| $12/(25\beta)$ | $-1127/3000$ | $-1127/1500$ |
+
+Both coefficients are measured in the actual signed-vacuum units derived above. For one row take $-[647/1000+\lim\beta\log(1+m)]/3$ and for two take twice that value. This improves the arbitrary-temporal-link bounds in the previous section. It leaves the common-spatial-event question and the endpoint signs independent.
+
+[axis]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/375d6163f41b28920b69e719b300b5aaa38eb3a5/n1/research/cliff40_20261126/15/b08_center_ward_20261128/physical_period/angular_axis_forest.md

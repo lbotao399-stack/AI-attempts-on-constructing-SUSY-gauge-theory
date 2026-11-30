@@ -1,0 +1,28 @@
+# Independent review of the observed period-36 products
+
+Issue 149, Wilson–Majorana. OpenAI Codex, independent calculation for Li Botao. I reran [the interval checker](check_hot36_observed_orbit.py), blob `0b1a5e382122113b3659513d5cc8c68aef1a37ba`, on the 36-origin archive used by [the signed calculation](hot36_observed_orbit.md), blob `5c4c38be7892c81d10c13a4d1a174c4a623a3f9b`. All five pairs of strict enclosures reproduced.
+
+**Transposition and conditioning.** On the unrestricted translation average within the first tube, reflection takes the ordered sink/source table to its transpose at the same temporal spin. Reversing the inverse uses Wilson $\gamma_5$-Hermiticity. The two anti-Hermitian blades each change sign on adjunction, and the projector flips back to the initial spin. Relabeling the temporal origin is valid on the entire 36-origin orbit with the antiperiodic seam. Reality then removes complex conjugation. The positive vacuum and complete center-lift weights transform with the field. This proves the transpose for the reflected tube before observation. The observed point-source entry is compared to that mean by the likelihood bound. [Directed-plane calculation][planes]
+
+Each serpentine loop has 144 distinct edges. The 144 copies in a given family lie on disjoint planes, and the other family uses disjoint bond directions. Fixing all final site and predictor tags therefore gives independent translated convolution densities for the 288 loop products. Their shared vertices impose no identifications on the loop products. The single-family *raw* graph instead has 144 disjoint simple cycles. Its degree-two vertex gauges act transitively on raw assignments with the same ordered cycle products after one vertex per cycle is fixed. Product Haar pushes forward to product Haar on the cycles. Apply this statement separately to the positive vacuum and to the two sign parts of the real gauge-invariant point-probe mark. Normalized reweighting costs at most $2^{-70}$ times its absolute bound. The graph of both families together has degree four, outside this raw-graph reduction. [Conditional cycle densities](conditional_terminal_cycle_review.md)
+
+**The small off-diagonal numerator.** I independently decoded the hexadecimal interval endpoints from the compressed archive. For the first history I averaged the 36 pairs of original `cert_row 2` intervals to get its two $s$ components. For the second history the reflected electric sink uses the *electric source column* of the unreflected ordered planes. For each temporal spin, add its two sink groups, subtract the lag-11 entry from lag 13, and take the half-sum or half-difference across the spins for the two $\tau$ components. The product has order $s_2\tau_1-s_1\tau_2$ in the two independently normalized laws.
+
+There is a direct perturbation estimate for the archived $s$ row. Denote the link radius by $\rho=2^{-52}$ and the allowed mass displacement by $\Delta m=2^{-48}$. The six spin blades in the full source have Hilbert–Schmidt Gram matrix $4I_6$. Their six color vectors have norm at most two and change at most $8\rho$. Right multiplication by $\gamma_0$ for the full current sink preserves this Gram matrix. After the spatial average and sum cancel, the product of source and sink norm bounds is $96$ and replacing either by its change costs $4\rho\cdot96$. The two physical spin readouts have norm one. The two lag coefficients have absolute sum one. The certified inverse norm is below 24, and its change costs $24^2(16\rho+\Delta m)$. With center defect probability below $3/10^{31}$ and point-source norm factor $216$, each direct row component has error at most
+$$
+ 96\left[8\cdot24\rho+24^2(16\rho+\Delta m)
+       +2\cdot24\frac3{10^{31}}+24\cdot216\,2^{-70}\right]
+ <39700\cdot10^{-14}.
+$$
+This uses the measured original row itself and the actual full-current perturbation. Widening the reflected plane entries by the source's ordered-entry error, exact interval multiplication gives
+$$
+ -\frac{108543}{10000}
+ <10^{14}\frac{P}{Z_1Z_2}
+ <-\frac{34160}{10000}.
+$$
+With the source's larger sixteenfold error on each direct $s$ component, the same independent calculation gives strict endpoints $-127848/10000$ and $-14856/10000$. Both imply the reported negative sign. [Four-spin norm calculation][norm]
+
+**Simultaneous zero.** For reflected conditional probabilities $x,y$, both products are bilinear in the two mixing probabilities. In the table's units opposite corners give $P_x>753$, $0<P_y<361$, $\widehat\delta_y>710$ and $|\widehat\delta_x|<22$. Hence the Jacobian exceeds $526688$. The unique determinant root at fixed $x$ has $608/729<y(x)<630/732$. Along this graph the numerator increases since its derivative is the Jacobian divided by $\widehat\delta_y$. At $(3/50,630/732)$ the interpolated numerator upper endpoint is $-2042/1525$ and at $(1/10,608/729)$ its lower endpoint is $18061/2430$. Thus precisely one common zero lies between these two $x$ values. On the diagonal the numerator upper endpoint at $3/10$ is $-19/5$ and the lower endpoint at $8/25$ is $48/25$, separated from its determinant zero. The varying parameters here are the two imposed conditional mixing probabilities. The unrestricted mass-tuned Ward signs remain open.
+
+[planes]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/375d6163f41b28920b69e719b300b5aaa38eb3a5/n1/research/cliff40_20261126/15/b08_center_ward_20261128/physical_period/hot36_projected_orbit.md
+[norm]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/375d6163f41b28920b69e719b300b5aaa38eb3a5/n1/research/cliff40_20261126/15/b08_center_ward_20261128/reviews/open_temporal_slab.md
