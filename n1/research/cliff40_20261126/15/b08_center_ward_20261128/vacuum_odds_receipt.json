@@ -1,0 +1,18 @@
+{
+  "lean": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "october_submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "source_sha256": "aa35c4872142c69e4d389dcbb3c83475e48c041a3859471c939ec6937fd81dfa",
+  "builds": {
+    "clean": {
+      "exit": 0,
+      "object_sha256": "359507f1826375b1a115191af4e0e3c12d960b67ce2987ea44e2e85f39a6f7a6",
+      "axiom_report": "'OctoberRecovery.vacuum_odds_push_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OctoberRecovery.vacuum_odds_mark' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "release": {
+      "exit": 0,
+      "object_sha256": "359507f1826375b1a115191af4e0e3c12d960b67ce2987ea44e2e85f39a6f7a6",
+      "axiom_report": "'OctoberRecovery.vacuum_odds_push_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OctoberRecovery.vacuum_odds_mark' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    }
+  },
+  "push_source_sha256": "df7e045d7ba8d9e8968025fb37b04af9634ed85bca8efbefc1f1032c29b16018"
+}

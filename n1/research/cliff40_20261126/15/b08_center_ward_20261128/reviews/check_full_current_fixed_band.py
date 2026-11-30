@@ -113,3 +113,31 @@ for n in [6, 9, 12, 21]:
 print(f"{spin_count} exact projected spin traces, {curl_count} complete two-link four-leaf curls,"
       f" 3 differential Fock identities, and {transfer_count} transfer pairs passed.")
 print("Both original spin frames, Wilson covariance, adjunction, and the ratios 1 and 12/5 passed.")
+
+parity = s.I * canonical[0]
+spin_conjugation = s.diag(eps, eps)
+assert parity.det() == 1 and parity.T * charge * parity == charge
+for i, gamma in enumerate(canonical):
+    assert spin_conjugation * gamma.conjugate() * spin_conjugation.inv() == gamma
+    assert parity * gamma * parity.H == (gamma if i == 0 else -gamma)
+for left, right in combinations(range(4), 2):
+    k, l = left+1, right+1
+    original = {(k, l, -k, -l), (l, -k, -l, k),
+                (-k, -l, k, l), (-l, k, l, -k)}
+    reflected = {tuple(step if abs(step) == 1 else -step for step in word) for word in original}
+    if left == 0:
+        assert reflected == {tuple(-step for step in reversed(word)) for word in original}
+    else:
+        assert reflected == original
+print("All 6 clover plane parities and 4 Clifford and antiunitary transformation laws passed.")
+
+temporal_embedding = eps.col_join(zero)
+for matrices, embedding in [(canonical, temporal_embedding),
+                            (chiral, unitary.H * temporal_embedding)]:
+    magnetic = [matrices[k]*matrices[l]*embedding for k, l in combinations(range(1, 4), 2)]
+    electric = [matrices[0]*matrices[i]*embedding for i in range(1, 4)]
+    for blade, electric_blade in product(magnetic, electric):
+        assert blade.H * electric_blade == s.zeros(2)
+    for (i, left), (j, right) in product(enumerate(magnetic), repeat=2):
+        assert s.trace(left.H*right) == 2*int(i == j)
+print("18 filled-state magnetic-electric zero matrices and 18 magnetic overlaps passed in both frames.")
