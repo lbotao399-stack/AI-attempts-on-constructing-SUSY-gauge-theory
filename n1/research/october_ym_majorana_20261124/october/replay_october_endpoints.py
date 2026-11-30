@@ -338,6 +338,13 @@ JOINT67_DECLARATIONS = JOINT65_DECLARATIONS | {
     ),
     "OctoberJoint67Replay": (),
 }
+JOINT69_DECLARATIONS = JOINT67_DECLARATIONS | {
+    "OctoberPatchReadouts": (
+        "patch_frame_readout", "patch_predictor_readout",
+        "recovered_frameMass_sum", "recovered_predictorMass_sum",
+    ),
+    "OctoberJoint69Replay": (),
+}
 PHASE_DECLARATIONS = {
     "OctoberPhaseTrains": ("character_train", "prepared_reading", "character_distance"),
     "OctoberPhaseMoments": ("all_phase_bounds", "phase_edge"),
@@ -369,6 +376,7 @@ JOINT_RECEIPTS = {
     "OctoberJoint55Replay": "october_joint55_replay.json",
     "OctoberJoint65Replay": "october_joint65_replay.json",
     "OctoberJoint67Replay": "october_joint67_replay.json",
+    "OctoberJoint69Replay": "october_joint69_replay.json",
     "OctoberJoint45Replay": "october_joint45_replay.json",
     "OctoberJoint44Replay": "october_joint44_replay.json",
 }
@@ -518,6 +526,8 @@ def main():
                        help="Include the reconstructed contraction on positive-time word vectors")
     suite.add_argument("--joint-41", action="store_true",
                        help="Include the explicit Haar-normalized bound on the original October gauge kernel")
+    suite.add_argument("--joint-69", action="store_true",
+                       help="Recover the patch frame and predictor laws inside the original October kernel")
     suite.add_argument("--joint-67", action="store_true",
                        help="Recover the block, push and represented-history public theorem bodies together")
     suite.add_argument("--joint-65", action="store_true",
@@ -546,7 +556,7 @@ def main():
                        help="Check the normalized regular and forced activity readings")
     suite.add_argument("--replacement-controls", action="store_true",
                        help="Run the replacement replay on a two-root example and two negative controls")
-    parser.add_argument("--through", choices=tuple(DECLARATIONS | PUBLIC_WILSON_DECLARATIONS | FULL_DECLARATIONS | TRANSPORT_DECLARATIONS | JOINT_STATIONARY_DECLARATIONS | JOINT67_DECLARATIONS | INVERSE_SHOOTING_DECLARATIONS | COMPACT_RESET_DECLARATIONS | FINITE_HAAR_DECLARATIONS | STATIONARY_DECLARATIONS | PHASE_DECLARATIONS | PROBABILITY_DECLARATIONS | MIXTURE_DECLARATIONS | READING_DECLARATIONS | CONTROL_DECLARATIONS),
+    parser.add_argument("--through", choices=tuple(DECLARATIONS | PUBLIC_WILSON_DECLARATIONS | FULL_DECLARATIONS | TRANSPORT_DECLARATIONS | JOINT_STATIONARY_DECLARATIONS | JOINT69_DECLARATIONS | INVERSE_SHOOTING_DECLARATIONS | COMPACT_RESET_DECLARATIONS | FINITE_HAAR_DECLARATIONS | STATIONARY_DECLARATIONS | PHASE_DECLARATIONS | PROBABILITY_DECLARATIONS | MIXTURE_DECLARATIONS | READING_DECLARATIONS | CONTROL_DECLARATIONS),
                         help="Save a verified prefix through this module for a later --resume")
     parser.add_argument("--resume", action="store_true",
                         help="Continue an interrupted replay after verifying its completed prefix")
@@ -613,7 +623,9 @@ def replay(args, source, review, out):
         record["suite"] = "joint-39"
     if args.joint_40:
         record["suite"] = "joint-40"
-    if args.joint_67:
+    if args.joint_69:
+        record["suite"] = "joint-69"
+    elif args.joint_67:
         record["suite"] = "joint-67"
     elif args.joint_65:
         record["suite"] = "joint-65"
@@ -692,7 +704,9 @@ def replay(args, source, review, out):
         modules = JOINT39_DECLARATIONS
     if args.joint_40:
         modules = JOINT40_DECLARATIONS
-    if args.joint_67:
+    if args.joint_69:
+        modules = JOINT69_DECLARATIONS
+    elif args.joint_67:
         modules = JOINT67_DECLARATIONS
     elif args.joint_65:
         modules = JOINT65_DECLARATIONS
