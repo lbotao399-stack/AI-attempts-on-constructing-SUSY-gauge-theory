@@ -59,6 +59,36 @@ def check_reflection(links, geo, field, gamma, projectors, mass, original):
     mirrored = complete_planes(direct, reflected_field, geo[0], gamma[0])
     np.testing.assert_allclose(mirrored, pair.conjugate().swapaxes(-1,-2), rtol=0,atol=2e-11)
     np.testing.assert_allclose(pair.imag, 0, rtol=0,atol=2e-11)
+    check_matsubara(pair, mirrored, field, mass)
+
+
+def check_matsubara(pair, mirrored, field, mass):
+    # At period three the three worker lags are precisely 0, 1, 2.
+    n = len(pair)
+    assert n==3
+    contact = 2*np.diag([np.mean(np.sum(field[:,block,:]**2,axis=(1,2)))
+                         for block in (slice(0,3),slice(3,6))])
+    for j in range(n):
+        p = (2*j+1)*np.pi/n
+        phase = np.exp(-1j*p*np.arange(n))
+        minus,plus = np.einsum("t,tsxy->sxy",phase,pair)
+        np.testing.assert_allclose(minus,-plus.conj().T,rtol=0,atol=2e-11)
+        if mass>0:
+            for value in (plus,-minus):
+                spectrum = np.linalg.eigvalsh((value+value.conj().T)/2-contact/(8+mass))
+                assert spectrum.min()>-2e-11, spectrum
+        # Mix with the reflected orbit before reconstructing either independent product.
+        minus,plus = np.einsum("t,tsxy->sxy",phase,(pair+mirrored)/2)
+        h,ef,f = plus.sum(), plus[0].sum(), plus[0,0]-plus[1,1]
+        dp,dm = 1j*np.sin(p)*plus.sum(),1j*np.sin(p)*minus.sum()
+        tp,tm = 2j*np.sin(p)*plus[0].sum(),2j*np.sin(p)*minus[0].sum()
+        c1,c2 = plus.sum()-minus.sum(),plus.sum()+minus.sum()
+        tau1,tau2 = (tp+tm)/2,(tp-tm)/2
+        s1,s2 = dp+dm-2*tau1,dp-dm-2*tau2
+        np.testing.assert_allclose(
+            [c1*(s2+2*tau2)-c2*(s1+2*tau1),c1*tau2-c2*tau1,s2*tau1-s1*tau2],
+            [4j*np.sin(p)*abs(h)**2,4j*np.sin(p)*(h.conjugate()*ef).real,
+             -2j*np.sin(p)**2*(h.conjugate()*f).imag],rtol=0,atol=2e-10)
 
 
 def complete_planes(matrix, field, coordinates, gamma0):
