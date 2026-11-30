@@ -37,12 +37,17 @@ def pair_coefficients(matrix):
     return coefficients
 
 
-def evaluate(record,q):
-    delta=rotation(q)-rotation(record['old'])
+def bond_update(old,q):
+    delta=rotation(q)-rotation(old)
     update=np.zeros((len(q),12,12))
     for spin in range(4):
         positions=slice(3*spin,3*spin+3)
         update[:,positions,positions]=-delta.transpose(0,2,1) if spin<2 else -delta
+    return update
+
+
+def evaluate(record,q):
+    update=bond_update(record['old'],q)
     matrix=update@record['local']
     coefficients=pair_coefficients(matrix)
     weight=sum(coefficients)
@@ -58,36 +63,43 @@ def evaluate(record,q):
 
 
 @lru_cache(maxsize=4)
-def sphere_rule(radial_order):
-    # The axial integration is exact for every polynomial of total degree eight.
-    vertical,weights=np.polynomial.legendre.leggauss(5)
-    angles=np.arange(10)*np.pi/5
+def sphere_rule(radial_order,degree=8):
+    if degree not in (4,8) or radial_order<=degree:
+        raise ValueError("The radial rule must cover the polynomial degree")
+    azimuth=10 if degree==8 else 5
+    vertical,weights=np.polynomial.legendre.leggauss(degree//2+1)
+    angles=np.arange(azimuth)*2*np.pi/azimuth
     z,angle=np.meshgrid(vertical,angles,indexing='ij')
     transverse=np.sqrt(1-z*z)
     axes=np.stack([transverse*np.cos(angle),transverse*np.sin(angle),z],axis=-1).reshape(-1,3)
-    axial_weights=np.repeat(weights/20,10)
+    axial_weights=np.repeat(weights/(2*azimuth),azimuth)
     theta=np.pi*np.arange(1,radial_order+1)/(radial_order+1)
     w=np.cos(theta)
     quats=np.concatenate((np.broadcast_to(w[:,None,None],(len(w),len(axes),1)),
                           np.sin(theta)[:,None,None]*axes[None,:,:]),axis=2)
-    levels=np.arange(1,10)
+    levels=np.arange(1,degree+2)
     characters=np.sin(theta[:,None]*levels)/np.sin(theta)[:,None]
     basis=2*np.sin(theta)[:,None]**2*characters/(radial_order+1)
     return quats.reshape(-1,4),basis,axial_weights
 
 
-def integrate(record,radial_order=9):
+def cubature(record,radial_order=9,degree=8):
     z=record['beta']*np.linalg.norm(record['staple'])
     mean=record['staple']/np.linalg.norm(record['staple']) if z else np.array([1.,0,0,0])
-    quats,basis,axial_weights=sphere_rule(radial_order)
-    characters=np.zeros(9)
+    quats,basis,axial_weights=sphere_rule(radial_order,degree)
+    characters=np.zeros(degree+1)
     if z:
-        levels=np.arange(1,10)
+        levels=np.arange(1,degree+2)
         characters=levels*ive(levels,z)/ive(1,z)
     else:
         characters[0]=1
     weights=np.outer(basis@characters,axial_weights).ravel()
-    pf,marks=evaluate(record,quaternion_product(quats,mean))
+    return quaternion_product(quats,mean),weights
+
+
+def integrate(record,radial_order=9):
+    quats,weights=cubature(record,radial_order)
+    pf,marks=evaluate(record,quats)
     assert abs(weights.sum()-1)<5e-12
     avg=weights@pf
     rows=np.tensordot(weights,marks,axes=1)

@@ -173,6 +173,7 @@ std::array<Quaternion,6> field_strength(const Lattice& l,int x) {
     return leaves;
 }
 
+#include "temporal_columns.hpp"
 #include "link_update.hpp"
 
 void mass_curve(const Lattice& l,int degree,double tol,int limit,double spatial_lower) {
@@ -210,8 +211,20 @@ void mass_curve(const Lattice& l,int degree,double tol,int limit,double spatial_
 
 void measure(const Lattice& l,double m,double tol,int limit,int spatial_site,double spatial_lower=0) {
     Wilson d(l,m);
-    std::optional<LinkResponse> link;
-    if(std::getenv("WARD_BOND_RESPONSE")) link.emplace(l,spatial_site);
+    std::optional<LinkResponse> link,second;
+    std::optional<TemporalColumns> columns;
+    if(const char* which=std::getenv("WARD_TEMPORAL_COLUMN")) {
+        if(std::getenv("WARD_BOND_PAIR") || !std::getenv("WARD_BOND_CERT") ||
+           !std::getenv("WARD_BOND_SINK_CERT"))
+            throw std::runtime_error("Column scan requires both certificates and one active bond");
+        columns.emplace(l,spatial_site,std::stoi(which));
+        int site=columns->sites[columns->column];
+        link.emplace(l,site/l.side,site%l.side);
+    } else if(std::getenv("WARD_BOND_RESPONSE")) link.emplace(l,spatial_site,l.side-2);
+    if(std::getenv("WARD_BOND_PAIR")) {
+        if(!link) throw std::runtime_error("Paired bonds require WARD_BOND_RESPONSE");
+        second.emplace(l,spatial_site,l.side-4);
+    }
     ward_cert::Certificate certificate;
     bool certify=l.side>=4 && !std::getenv("WARD_SKIP_CERT") &&
         (m==1.0/2592 || (m==-1.0/2592 && spatial_lower>ward_cert::up(1.0/2592)));
@@ -231,6 +244,7 @@ void measure(const Lattice& l,double m,double tol,int limit,int spatial_site,dou
         Solve info=solve(d,b,x,tol,limit);
         if(certify) certificate.add_column(l,col,x);
         if(link) link->add_source(x,col);
+        if(second) second->add_source(x,col);
         for(int channel=0;channel<3;++channel) {
             double re=0,im=0,square=0;
             #pragma omp parallel for reduction(+:re,im,square) schedule(static)
@@ -256,7 +270,16 @@ void measure(const Lattice& l,double m,double tol,int limit,int spatial_site,dou
     if(certify) certificate.print(std::cout);
     if(std::getenv("WARD_BOND_CERT") && (!link || !certify))
         throw std::runtime_error("Bond column certificates require endpoint and bond response");
-    if(link) link->complete(d,tol,limit,std::getenv("WARD_BOND_CERT") ? &certificate : nullptr);
+    if(link) {
+        auto* cert=std::getenv("WARD_BOND_CERT") ? &certificate : nullptr;
+        if(second) std::cout<<"bond_index 0\n";
+        link->complete(d,tol,limit,cert,second ? &*second : nullptr,columns ? &*columns : nullptr);
+        if(columns) columns->print();
+        if(second) {
+            std::cout<<"bond_index 1\n";
+            second->complete(d,tol,limit,cert,&*link);
+        }
+    }
     for(int c=0;c<3;++c) {
         for(C trace:traces[c]) if(!std::isfinite(trace.real()) || !std::isfinite(trace.imag()))
             throw std::runtime_error("Nonfinite trace");

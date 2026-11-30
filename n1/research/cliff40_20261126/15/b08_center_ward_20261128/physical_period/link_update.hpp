@@ -1,12 +1,12 @@
-// Reduced moments for a single unmarked temporal link. All input/output spinors are unprojected.
+// Reduced moments for an unmarked temporal link. All input/output spinors are unprojected.
 struct LinkResponse {
     int x,y;
     std::array<std::array<C,4>,12> source{};
-    std::array<std::array<C,12>,12> local{};
+    std::array<std::array<C,12>,12> local{}, cross{};
     std::array<std::array<std::array<C,12>,4>,3> sink{};
-    explicit LinkResponse(const Lattice& grid,int spatial_site)
-        :x(grid.side*(spatial_site%(grid.volume/grid.side))+grid.side-2),y(grid.neighbor[x][0]) {
-        if(grid.side<5 || grid.side-2<=grid.side/3+1)
+    LinkResponse(const Lattice& grid,int spatial_site,int time)
+        :x(grid.side*(spatial_site%(grid.volume/grid.side))+time),y(grid.neighbor[x][0]) {
+        if(time<=0 || time>=grid.side-1 || (time>=grid.side/3-2 && time<=grid.side/3+1))
             throw std::runtime_error("Changed link meets a clover time");
     }
     C opposite(const Field& field,int row) const {
@@ -15,13 +15,15 @@ struct LinkResponse {
     void add_source(const Field& solution,int col) {
         for(int row=0;row<12;++row) source[row][col]=opposite(solution,row);
     }
-    void complete(const Wilson& d,double tol,int limit,ward_cert::Certificate* certificate=nullptr) {
+    void complete(const Wilson& d,double tol,int limit,ward_cert::Certificate* certificate,const LinkResponse* other,TemporalColumns* columns=nullptr) {
         const auto& l=d.grid;
         for(int col=0;col<12;++col) {
             Field b(l.volume),solution(l.volume);
             b[col<6 ? y : x][col]=1;
             auto info=solve(d,b,solution,tol,limit);
             for(int row=0;row<12;++row) local[row][col]=opposite(solution,row);
+            if(columns) columns->extract(solution,col);
+            if(other) for(int row=0;row<12;++row) cross[row][col]=other->opposite(solution,row);
             if(certificate) {
                 double error=certificate->unit_column_error(l,col<6 ? y : x,col,solution);
                 if(std::getenv("WARD_BOND_SINK_CERT")) {
@@ -60,6 +62,7 @@ struct LinkResponse {
             std::cout<<"\n";
         };
         emit("bond_source",source); emit("bond_local",local);
+        if(other) emit("bond_other_rows",cross);
         for(const auto& channel:sink) emit("bond_sink",channel);
         std::cout.flush();
     }

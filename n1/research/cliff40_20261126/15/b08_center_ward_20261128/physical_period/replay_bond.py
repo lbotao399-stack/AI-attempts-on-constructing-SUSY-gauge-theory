@@ -17,12 +17,12 @@ def sqrt_upper(value):
     return Fraction(lower + 1, scale)
 
 
-def operator_upper(flat, errors):
+def operator_upper(flat, errors, size=12):
     # Decimal output with 17 significant digits round-trips the binary64 iterate.
     values = [Fraction(float(s)) for s in flat]
-    assert len(values) == 288 and set(errors) == set(range(12))
-    columns = [[(values[24*i+2*j], values[24*i+2*j+1]) for i in range(12)]
-               for j in range(12)]
+    assert len(values) == 2*size**2 and set(errors) == set(range(size))
+    columns = [[(values[2*(size*i+j)], values[2*(size*i+j)+1]) for i in range(size)]
+               for j in range(size)]
     norms = []
     for u in columns:
         total = Fraction(0)
