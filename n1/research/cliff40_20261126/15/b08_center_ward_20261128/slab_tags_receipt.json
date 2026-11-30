@@ -1,0 +1,18 @@
+{
+  "lean": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "october_submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "source_sha256": "74aa339fb2ab002dc3a2c400a587e46c20561a4cab61fd7e58d33c07bc331623",
+  "builds": {
+    "clean": {
+      "exit": 0,
+      "object_sha256": "0249e795c6bda3bb8a3a6d63e505774497f6dd82350661cc945cae905da06291",
+      "axiom_report": "'OctoberRecovery.density_sum_site_tags' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OctoberRecovery.two_face_resolvent' depends on axioms: [propext]"
+    },
+    "release": {
+      "exit": 0,
+      "object_sha256": "0249e795c6bda3bb8a3a6d63e505774497f6dd82350661cc945cae905da06291",
+      "axiom_report": "'OctoberRecovery.density_sum_site_tags' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OctoberRecovery.two_face_resolvent' depends on axioms: [propext]"
+    }
+  },
+  "push_source_sha256": "df7e045d7ba8d9e8968025fb37b04af9634ed85bca8efbefc1f1032c29b16018"
+}
