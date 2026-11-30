@@ -1,0 +1,31 @@
+# Physical odds with four full temporal lines of movable links
+
+Issue 149, Wilson–Majorana B08.3. Input `1c0e142`. Human operator Li Botao. Calculation by OpenAI Codex. At $N=36,39$ take the measured cold and hot 48-sweep fundamental fields at $\beta=4\log N$. Keep the four spatial positions and nonadjacent temporal bonds indexed in the [column worker](column_fibers.py), at time origin zero. The clover cuts are disjoint from the selected bonds. Each selected temporal link ranges over all of $SU(2)$; every other link ranges over its fundamental chord ball of radius $2^{-100}$ about its anchor. Use equal cold and hot densities before inserting the original Wilson and oriented Majorana weights. Average the entire experiment over gauge rotations and spatial translations. The original point-source expectation then equals the spatially averaged readout. Both Ward histories are independent.
+
+The table gives strict bounds on the resulting *vacuum-normalized* products, in units of $10^{-18}$, at $m=\pm1/2592$. $P$ denotes the raw numerator, $\widehat\delta$ its raw determinant and $Z$ the restricted one-history vacuum.
+
+| $N$ | Free links per history | Mass sign | $10^{18}P/Z^2$ | $10^{18}\widehat\delta/Z^2$ |
+|---:|---:|:---:|---:|---:|
+| 36 | 60 | $-$ | $(-3502913,-2043368)$ | $(-3968397,-2738475)$ |
+| 36 | 60 | $+$ | $(-3478183,-2037467)$ | $(-3965887,-2751453)$ |
+| 39 | 64 | $-$ | $(-1197570,-929469)$ | $(853028,1464706)$ |
+| 39 | 64 | $+$ | $(-1184974,-920434)$ | $(846155,1447573)$ |
+
+**The vacuum fixes the mixture.** All 248 column jobs exited zero. For each of the four exteriors its archive digest matches the original field in the [fundamental action data](plaquette_energies.json). The exact outgoing block-maximum norm estimate for the finite-rank inverse update, including all cross blocks, is below $1/3$ for every one of the eight field/mass pairs. With $k=60$ or $64$ arbitrary substitutions, Sylvester's identity expresses the oriented Pfaffian ratio to its anchor as the positive square root of a determinant of size $12k$. Positivity holds along every substitution by the spatial Wilson floor. Every eigenvalue of its perturbation has modulus below $1/3$. The ratio thus lies between $(2/3)^{6k}$ and $(4/3)^{6k}$. Altering $k$ fundamental bonds changes the Wilson log weight by at most $12\beta k$, since there are six incident plaquettes and a half-trace difference of at most two per occurrence. The two exteriors have the same constrained-link count, chord-ball volumes and free-link Haar factors.
+
+Before substitution the fundamental cold-to-hot log odds exceed $7N^4/500$ at period 36 and $N^4/100$ at period 39. These already follow from the [anchor calculation](../reviews/physical_orbit_odds.md#original-center-partition-and-score) by omitting its nonnegative hot center-entropy penalty in the lower bound. Here the links in the balls use the measured fundamental lifts. Every free link includes both lifts.
+
+Opening the other links by chord $\eta=2^{-100}$ changes each spatial-gap coercivity bound by at most $32\eta$ in norm. The anchored spatial floors exceed $1/1024$ before adding the mass on these fields. Alternatively the earlier $1/2048$ positive endpoint coercivity extends continuously with loss $32\eta$. All intervening inverse norms are below $4096$, including with the temporal substitutions. The total Wilson log change is at most $24\beta N^4\eta$ and the log Pfaffian change at most $6N^4\cdot4096\cdot32\eta$ by integration of its logarithmic derivative along the shortest link arcs, increasing the constants by two if using arc length. Their combined cost for both exteriors is less than one. Thus the final cold-to-hot log odds exceed the anchor margin minus $24\beta k+6k\log2+1$, giving strict lower bounds $2623$ and $358$ respectively. The positive bias creates a specific sign even on the period-39 mixture for which unconstrained mixing can reverse it.
+
+**Ward rows and October observations.** The [block perturbation estimate with the two temporal spin projections](../reviews/multibond_projected_rows_scope.md) encloses every change on the free links. A clover is an average of four plaquette leaves; telescoping a leaf costs at most $4\eta$ in chord. The spatially averaged source and summed sink have norm product below $96$ before the bounded spin and centered-time sums. The resolvent identity and the two inverse bounds above give an additional perturbation less than $2^{48}\eta$ for every projected row (even using a factor $N^{3/2}$ for a single source and summing four spins). The checker enlarges each component by $2^{-52}$. All errors apply before integrating over the respective neighborhoods.
+
+Any reweighting with positive likelihood and global likelihood ratio at most $e^{250}$ still leaves the hot weight below $1/1024$ at both periods. The within-component intervals are fieldwise and remain valid. This includes observing $j$ specified outgoing links in one actual October step with stiffness $z$ whenever $2jz\le250$, by integrating its tagged density between $e^{-jz}/Z(z)^j$ and $e^{jz}/Z(z)^j$ conditionally on its input. The same estimate applies after any earlier normalized transitions. When the observation distinguishes a spatial origin, translate the entire marked experiment uniformly so the point-probe conclusion uses the stated spatial symmetry.
+
+For arbitrary fixed positive laws inside each component, at period 36 both products remain strictly negative for every mixture. At 39 the determinant exceeds $700000\cdot10^{-18}$ for every mixture. The numerator with the positive factor $(1+r)^2$ restored is quadratic in the effective hot-to-cold odds $r$. Its constant coefficient is negative and its leading coefficient positive. Its unique positive root lies strictly between $1$ and $3$, since the normalized hot probabilities $1/2$ and $3/4$ give opposite strict signs. This is a zero under changing the mixture at fixed mass. The original unrestricted gauge measure also samples other exteriors.
+
+[Complete 48-sweep archive](ward_columns_late.xz) · [Rational certificate](replay_late_columns.py)
+
+```sh
+python3 -B ../reviews/replay_physical_odds.py --receipts plaquette_energies.json surface_prices.json --gap-archive hopping_fields.xz
+python3 -B replay_late_columns.py
+```
