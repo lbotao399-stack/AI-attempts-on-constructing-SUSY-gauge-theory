@@ -1,0 +1,18 @@
+{
+  "lean": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "october_submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "source_sha256": "362622cac26c61a6bcdb9d58066ef8600ba26310b74f074d71c394fe096bfefe",
+  "builds": {
+    "clean": {
+      "exit": 0,
+      "object_sha256": "b35113200da978a668ea7d178c19cd0f83b2134946071623b3e13e5760c3f4e3",
+      "axiom_report": "'OctoberRecovery.transfer_moment_enclosure' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OctoberRecovery.short_pair_sign' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "release": {
+      "exit": 0,
+      "object_sha256": "b35113200da978a668ea7d178c19cd0f83b2134946071623b3e13e5760c3f4e3",
+      "axiom_report": "'OctoberRecovery.transfer_moment_enclosure' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OctoberRecovery.short_pair_sign' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    }
+  },
+  "push_source_sha256": "df7e045d7ba8d9e8968025fb37b04af9634ed85bca8efbefc1f1032c29b16018"
+}
