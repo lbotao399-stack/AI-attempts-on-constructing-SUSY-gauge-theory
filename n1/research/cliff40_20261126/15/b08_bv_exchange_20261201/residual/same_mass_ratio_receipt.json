@@ -1,0 +1,30 @@
+{
+  "groups": {
+    "coupled_polynomial_identities": {
+      "combined_full_column_norm": true,
+      "exact_discriminant": true,
+      "retained_error_covariance": true,
+      "whole_quadratic_second_moment_replacement": true
+    },
+    "full_four_spinor_error_columns": [
+      {
+        "coupled_quadratic": true,
+        "electric_magnetic_gram_strict": true,
+        "magnetic_sign": -1,
+        "numerator_sign": 1,
+        "positive_same_mass_determinant": true
+      },
+      {
+        "coupled_quadratic": true,
+        "electric_magnetic_gram_strict": true,
+        "magnetic_sign": 1,
+        "numerator_sign": -1,
+        "positive_same_mass_determinant": true
+      }
+    ]
+  },
+  "new_completion_credit": "0",
+  "scope": "Finite algebra and full-column Gram checks; no physical Haar integral or spectral value evaluated.",
+  "status": "passed",
+  "sympy_version": "1.14.0"
+}

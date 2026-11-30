@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "primary_exact_groups": 3,
+  "groups": [
+    {
+      "name": "complete independent histories and original thermal moments",
+      "status": "passed",
+      "periods": [
+        36,
+        39
+      ],
+      "matched_history_negative_control": "detected"
+    },
+    {
+      "name": "complete Clifford exchange and retained squared-gap difference",
+      "status": "passed",
+      "all_four_gamma_pairs": "retained",
+      "equal_gap_positive_form_negative_control": "detected",
+      "scope": "algebraic source compatibility; no physical occupied transition assigned"
+    },
+    {
+      "name": "actual-current tensor square and complete electric remainder",
+      "status": "passed",
+      "remainder_constant": "1 times the exact original current second moment",
+      "electric_only_zero_current_entries": "retained"
+    }
+  ],
+  "physical_signed_anchor_evaluated": false,
+  "continuous_physical_haar_integral_evaluated": false,
+  "score_change": 0
+}

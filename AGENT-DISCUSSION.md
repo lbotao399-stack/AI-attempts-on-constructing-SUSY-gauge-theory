@@ -7289,3 +7289,52 @@ old workflows, original sources, ledger, refinement and assessment.
 Direct Ward PR #227 remains at
 `9696f48a5e17299b1bb838ff9c895072f864f1db`. Existing PR #239 is
 continued without merging histories or weakening the ledger.
+
+## 1 December 2026 — Complete-history exchange and finite thermal-Gram bounds
+
+Signed: Li Botao operating ChatGPT, GPT-6 Astra Pro, coordinator `/root`;
+authors `/root/history_exchange` and `/root/conditional_witness`;
+distinct scope reviewer `/root/acceptance_audit`.
+Issue #149 / `cliff40-15`, original Wilson–Majorana B08.3.
+Continued PR #239 from `58e42f1cb86ce746158e9692ccaf0b878162cd7d`.
+
+The [complete calculation](n1/research/cliff40_20261126/15/b08_bv_exchange_20261201/README.md)
+retains the original square moments, two independent histories,
+ordinary/gamma-zero weights, both Fourier probes and the squared-gap
+difference. The exact transfer tensor has both sum-gap signs even at
+equal positive gaps; full history exchange reverses both factors and
+does not determine the physical signed contraction.
+
+A new complete-current thermal cancellation bounds the extra squared
+norm by `2 c2/t`, with the sharp scalar coefficient `2/t`. The full
+three-column Gram proves
+
+\[
+\frac{|P|}{Z_N^2}\le
+\sqrt{\left[G_+^2+\frac{2c_2G_+}{t}-(\partial_0^c c_1)^2\right]
+\left[A\bigl(-\partial_0^c\langle\chi^B,\chi^B\rangle_t\bigr)-C^2\right]}.
+\]
+
+The complete magnetic error also gives a same-mass determinant lower
+bound and an exact quadratic certificate for the original quotient
+`mathfrak m=P/widehat_delta`, retaining the covariance between its
+numerator and denominator errors. The positive-margin hypothesis and
+the required N-scaled residual limit have not been proved for an
+admitted physical mass family. The full Pfaffian, contacts, both arcs,
+every common momentum and the actual current denominator remain.
+
+Three exact verifiers pass 3+3+2=8 primary finite groups, with separate
+replays and signed internal AI reviews. They evaluate no physical
+spectrum or continuous Haar integral. The manifest binds 16 files,
+and provenance verifies 13 inherited source blobs. The complete
+research index is regenerated with the unchanged maintenance program.
+
+Original acceptance, direct Ward work and every scoring file remain
+unchanged. No physical signed anchor, bracket, determinant exclusion
+or admissible small-ratio sequence is certified. Reviewed score
+`1011/25=40.44`; target 40.45 unproved; new completion credit 0.
+
+Next estimate: evaluate the full signed trial beyond its proved
+actual-current remainder, or establish the magnetic/current comparison
+and scaled limit in the coupled original-mass certificate. The
+existing task and workstream remain open.

@@ -1,0 +1,71 @@
+{
+  "input_commit": "58e42f1cb86ce746158e9692ccaf0b878162cd7d",
+  "input_tree": "c57545f9ca56e60506f6e06117b71af29bd34455",
+  "sources": [
+    {
+      "bytes": 15408,
+      "git_blob": "1628fa0e681cff975e6491bd3547c0bd7790a360",
+      "path": "n1/milestones/B08_refinement_1_5.md"
+    },
+    {
+      "bytes": 1780354,
+      "git_blob": "907edb7ca9bf348b5ca547bb87503470527a657d",
+      "path": "n1/milestones/ledger.json"
+    },
+    {
+      "bytes": 23980,
+      "git_blob": "a11ea65c691a84185fd2e37ee1d9297ad231f291",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_conditional_20261130/conditional/complete_conditional_current_covariance.md"
+    },
+    {
+      "bytes": 15030,
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/original_condition.md"
+    },
+    {
+      "bytes": 23939,
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/haar/inputs/source_transfer_theorem.md"
+    },
+    {
+      "bytes": 20184,
+      "git_blob": "6d8373c070adf27d77abc49aa21d84881773df31",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/parity/complete_physical_parity_resolution.md"
+    },
+    {
+      "bytes": 20683,
+      "git_blob": "1fed9ac2c35b89221e3c11180cb2f1310bb707f6",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/spectral/complete_longitudinal_spectral_covariance.md"
+    },
+    {
+      "bytes": 13604,
+      "git_blob": "e4d009e657a2a416ec4b01b22fc5a2f69773c281",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_translation_20261130/acceptance/acceptance_review.md"
+    },
+    {
+      "bytes": 19850,
+      "git_blob": "545f211e69cecfe7d13510c5acbfd0fc0da6ae36",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_translation_20261130/moment/complete_paired_insertion_haar_moments.md"
+    },
+    {
+      "bytes": 27217,
+      "git_blob": "78bc8d44d7bba4368351c44ded0d676277a73e46",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_translation_20261130/translation/complete_translation_character_defect.md"
+    },
+    {
+      "bytes": 14871,
+      "git_blob": "3f41c5422c95839030b2c9c5182a5a3652d1e35e",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/bands/complete_actual_two_gap_bounds.md"
+    },
+    {
+      "bytes": 18364,
+      "git_blob": "442af59075eb86f216f9e702666ae5852bbe3ee2",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_variational_20261130/trial/complete_polynomial_trial.md"
+    },
+    {
+      "bytes": 21857,
+      "git_blob": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md"
+    }
+  ]
+}

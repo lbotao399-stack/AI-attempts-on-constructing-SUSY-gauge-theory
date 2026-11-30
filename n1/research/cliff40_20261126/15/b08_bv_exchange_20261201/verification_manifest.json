@@ -1,0 +1,99 @@
+{
+  "files": [
+    {
+      "bytes": 6031,
+      "path": "README.md",
+      "sha256": "8e6ea1a089784978a7021a0a6084e3c773ed5407a31b85d6b48fe7d9c82be2f7"
+    },
+    {
+      "bytes": 2875,
+      "path": "WORK_PACKET.md",
+      "sha256": "4ceaac22d79132b3a5a7ea61379bfc07cc1a6bea321989a0843966db58bc2ac0"
+    },
+    {
+      "bytes": 13877,
+      "path": "conditional/complete_thermal_gram_remainder.md",
+      "sha256": "76dcdd3f3d718a03b5cfc5f25c40d60e196a14f93d4d1f5666f9c590e36a4dc0"
+    },
+    {
+      "bytes": 1186,
+      "path": "conditional/thermal_gram_receipt.json",
+      "sha256": "96b01a9fbf99420db6a8121cd39d8ff8ea3c586f6bbbfbe9dc85c15ebadc788e"
+    },
+    {
+      "bytes": 7451,
+      "path": "conditional/verify_thermal_gram_remainder.py",
+      "sha256": "25bf9d60936e17a1fbe92483c1208b8e9ef027aeaad7ed4e6988bae6ce9a96dd"
+    },
+    {
+      "bytes": 15346,
+      "path": "exchange/complete_history_transfer_exchange.md",
+      "sha256": "966366e6a8ecf92ba2afada5aae1ac55eeeb684e6e56ec47e3456b8c1d530a05"
+    },
+    {
+      "bytes": 979,
+      "path": "exchange/history_exchange_receipt.json",
+      "sha256": "5d5515fff43916e37c3bad96e20b9261a9a97677060342cc5a420ad2d2bf0cea"
+    },
+    {
+      "bytes": 9571,
+      "path": "exchange/verify_complete_history_transfer_exchange.py",
+      "sha256": "68e37efa919bcde416672664b084e6742e8a4b7eb118bfd3ee5e6d035d477d22"
+    },
+    {
+      "bytes": 2834,
+      "path": "input_provenance.json",
+      "sha256": "85e6d528267929a84325f8428af1603294afbc98f58db5ed0e22c8fcf9d7a936"
+    },
+    {
+      "bytes": 9162,
+      "path": "residual/complete_same_mass_ratio_certificate.md",
+      "sha256": "c38b2efbd3efda8593a8637e0a915fe1c925a789b60c5e6f50b08cba90ce29c3"
+    },
+    {
+      "bytes": 889,
+      "path": "residual/same_mass_ratio_receipt.json",
+      "sha256": "f603df299675d63ae5274ed067b52237bc0d34de92804400205f4d399542221a"
+    },
+    {
+      "bytes": 7034,
+      "path": "residual/verify_same_mass_ratio_certificate.py",
+      "sha256": "36fb55d2421d493b94fd4fa629a6f3f298288af75fb9edd6aa72fd733962c833"
+    },
+    {
+      "bytes": 13405,
+      "path": "reviews/acceptance_review.md",
+      "sha256": "0f3dd39d30b0fbfb3ccd0044cc54b1fcf1753152e3ec058a8d10af790a0cec29"
+    },
+    {
+      "bytes": 5190,
+      "path": "reviews/conditional_residual_review.md",
+      "sha256": "f53d47b139391c70d4b92190f48b61954c99cb185b988a713a06361577387b73"
+    },
+    {
+      "bytes": 5560,
+      "path": "reviews/exchange_thermal_review.md",
+      "sha256": "680ad5ae7db89b104a751083213c8f3667daa44f94d0ce407d59bf3de47faef5"
+    },
+    {
+      "bytes": 2744,
+      "path": "verify_packet.py",
+      "sha256": "3aabca1b35a61aa9f689c2f857c8d33e17ef32bfd0a3f5fd6d9b0e13cf40cdeb"
+    }
+  ],
+  "new_completion_credit": "0",
+  "programs": [
+    {
+      "path": "exchange/verify_complete_history_transfer_exchange.py",
+      "primary_groups": 3
+    },
+    {
+      "path": "conditional/verify_thermal_gram_remainder.py",
+      "primary_groups": 3
+    },
+    {
+      "path": "residual/verify_same_mass_ratio_certificate.py",
+      "primary_groups": 2
+    }
+  ]
+}
