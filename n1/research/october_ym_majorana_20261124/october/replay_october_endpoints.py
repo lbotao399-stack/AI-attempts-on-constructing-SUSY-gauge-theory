@@ -345,6 +345,9 @@ JOINT69_DECLARATIONS = JOINT67_DECLARATIONS | {
     ),
     "OctoberJoint69Replay": (),
 }
+OBSERVED_LINK_DECLARATIONS = {
+    "OctoberObservedLinks": ("observed_link_bounds", "localized_noise_bound"),
+}
 JOINT72_DECLARATIONS = JOINT69_DECLARATIONS | {
     "OctoberClosedCutoffs": (
         "weighted_tube_from_cost", "recovered_weighted_unique", "closed_frame_from_alignment",
@@ -534,6 +537,8 @@ def main():
                        help="Include the reconstructed contraction on positive-time word vectors")
     suite.add_argument("--joint-41", action="store_true",
                        help="Include the explicit Haar-normalized bound on the original October gauge kernel")
+    suite.add_argument("--observed-links", action="store_true",
+                      help="Check the full and localized likelihood bounds for prescribed terminal links")
     suite.add_argument("--joint-72", action="store_true",
                        help="Replay the 72 original bodies including both uniqueness cutoffs")
     suite.add_argument("--joint-69", action="store_true",
@@ -566,7 +571,7 @@ def main():
                        help="Check the normalized regular and forced activity readings")
     suite.add_argument("--replacement-controls", action="store_true",
                        help="Run the replacement replay on a two-root example and two negative controls")
-    parser.add_argument("--through", choices=tuple(DECLARATIONS | PUBLIC_WILSON_DECLARATIONS | FULL_DECLARATIONS | TRANSPORT_DECLARATIONS | JOINT_STATIONARY_DECLARATIONS | JOINT72_DECLARATIONS | INVERSE_SHOOTING_DECLARATIONS | COMPACT_RESET_DECLARATIONS | FINITE_HAAR_DECLARATIONS | STATIONARY_DECLARATIONS | PHASE_DECLARATIONS | PROBABILITY_DECLARATIONS | MIXTURE_DECLARATIONS | READING_DECLARATIONS | CONTROL_DECLARATIONS),
+    parser.add_argument("--through", choices=tuple(DECLARATIONS | PUBLIC_WILSON_DECLARATIONS | FULL_DECLARATIONS | TRANSPORT_DECLARATIONS | JOINT_STATIONARY_DECLARATIONS | JOINT72_DECLARATIONS | OBSERVED_LINK_DECLARATIONS | INVERSE_SHOOTING_DECLARATIONS | COMPACT_RESET_DECLARATIONS | FINITE_HAAR_DECLARATIONS | STATIONARY_DECLARATIONS | PHASE_DECLARATIONS | PROBABILITY_DECLARATIONS | MIXTURE_DECLARATIONS | READING_DECLARATIONS | CONTROL_DECLARATIONS),
                         help="Save a verified prefix through this module for a later --resume")
     parser.add_argument("--resume", action="store_true",
                         help="Continue an interrupted replay after verifying its completed prefix")
@@ -597,7 +602,7 @@ def replay(args, source, review, out):
     if "version 4.32.0," not in version or "8c9756b28d64dab099da31a4c09229a9e6a2ef35" not in version:
         raise RuntimeError(f"Unexpected October toolchain: {version}")
     base = lake("printenv", "LEAN_PATH")
-    uses_review = not (args.field_transport or args.replacement_controls or args.stationary or
+    uses_review = not (args.observed_links or args.field_transport or args.replacement_controls or args.stationary or
                        args.activity_readings or args.phase_preparation or args.positive_preparation or args.phase_mixtures or args.finite_haar or args.inverse_shooting or args.compact_reset)
     search_paths = [str(out), str(review), base] if uses_review else [str(out), base]
     env["LEAN_PATH"] = os.pathsep.join(search_paths)
@@ -633,6 +638,8 @@ def replay(args, source, review, out):
         record["suite"] = "joint-39"
     if args.joint_40:
         record["suite"] = "joint-40"
+    if args.observed_links:
+        record["suite"] = "observed-links"
     if args.joint_72:
         record["suite"] = "joint-72"
     elif args.joint_69:
@@ -716,6 +723,8 @@ def replay(args, source, review, out):
         modules = JOINT39_DECLARATIONS
     if args.joint_40:
         modules = JOINT40_DECLARATIONS
+    if args.observed_links:
+        modules = OBSERVED_LINK_DECLARATIONS
     if args.joint_72:
         modules = JOINT72_DECLARATIONS
     elif args.joint_69:

@@ -1,0 +1,27 @@
+{
+  "lean": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "status": "passed",
+  "review_modules": {},
+  "exercises": {
+    "OctoberObservedLinks": {
+      "source_sha256": "d17ddad25a53ab673fa4bb6ac26eb86ca9d28c35a8a43454f6ab9af4486785b7",
+      "exit": 0,
+      "log_sha256": "e10acd0b76bbbf73aed6d6c20526d50d617c2b3a8dc36249b6b453e08f8d821f",
+      "axioms": {
+        "OctoberRecovery.observed_link_bounds": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.localized_noise_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "d36ba1ac378d3dcb3482e4e990a787e67fe03df7ed0670b95ba5756148a88d61"
+    }
+  },
+  "suite": "observed-links",
+  "source_manifest_sha256": "7b4aefb2b7554495342c87ae9123e3e4137d02f0c03a08ed3eefe5988f4d9329"
+}

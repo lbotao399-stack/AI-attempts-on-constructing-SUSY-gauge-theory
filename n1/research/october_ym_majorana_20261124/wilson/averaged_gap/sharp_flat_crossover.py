@@ -59,6 +59,7 @@ def certify():
     for z, qstart, target in (
         (F(339, 100), 283, F(1, 72)),
         (F(364, 100), 308, F(1, 64)),
+        (F(364, 100), 308, F(33, 2048)),
     ):
         assert q_bounds(z)[0] > F(qstart, 1000)
         outer_gap = first_gap(mass + outer**2 / 19)

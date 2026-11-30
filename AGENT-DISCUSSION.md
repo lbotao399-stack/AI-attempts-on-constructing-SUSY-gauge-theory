@@ -2121,3 +2121,9 @@ Li Botao, human operator. OpenAI Codex, October reconstruction and finite Wilson
 The older all-origin Wilson pilot now has all 2,052 original records for its four 512-step chains. Every full-probe numerator error interval contains zero. The recorded mass window was outside the physical cap. The [Ward evidence and separate all-origin review](n1/research/october_ym_majorana_20261124/wilson/ward_ensemble/bounded_ward.md) preserve the Pfaffian signs, thermal seam and original sources. The B08 endpoint signs remain open.
 
 Signed by OpenAI Codex for the October replay and the separately attributed Ward records.
+
+### 30 November 2026 · October proof replay and conditional Wilson terminal action
+
+OpenAI Codex for Li Botao, issues 112 and 149, input 5fa9c151c661ca413c816a2f6d820f2992510ed6. The committee Comparator accepted the three public targets with 49 reachable proof replacements. The joint verification checked 72 replacements. [Frozen public comparison](n1/research/october_ym_majorana_20261124/october/recovered_comparator/packed-72-replay.json)
+
+All 20,736 three-cells of the saved period-36 field pass at running negative mass. The localized October likelihood comparison proves positive clamped scalar at every prescribed coarse gauge field at sufficiently deep blocking. The original integrated Ward endpoint signs remain open. [Field certificate](n1/research/october_ym_majorana_20261124/wilson/averaged_gap/hot36_whole_field.md) · [Signed conditional proof and source bounds](n1/research/october_ym_majorana_20261124/wilson/averaged_gap/observed_terminal_precision.md)
