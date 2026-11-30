@@ -348,12 +348,23 @@ JOINT69_DECLARATIONS = JOINT67_DECLARATIONS | {
 OBSERVED_LINK_DECLARATIONS = {
     "OctoberObservedLinks": ("observed_link_bounds", "localized_noise_bound"),
 }
+POWERED_CYCLE_DECLARATIONS = {
+    "OctoberPoweredCycleProjection": (
+        "powered_cycle_mode", "powered_cycle_projection", "powered_cycle_haar_weight",
+    ),
+}
 JOINT72_DECLARATIONS = JOINT69_DECLARATIONS | {
     "OctoberClosedCutoffs": (
         "weighted_tube_from_cost", "recovered_weighted_unique", "closed_frame_from_alignment",
         "recovered_frame_unique", "recovered_predictor_unique",
     ),
     "OctoberJoint72Replay": (),
+}
+JOINT74_DECLARATIONS = JOINT72_DECLARATIONS | {
+    "OctoberPatchGaugeTransport": (
+        "patch_connector", "patch_density", "recovered_updateGauged", "recovered_covary",
+    ),
+    "OctoberJoint74Replay": (),
 }
 PHASE_DECLARATIONS = {
     "OctoberPhaseTrains": ("character_train", "prepared_reading", "character_distance"),
@@ -387,6 +398,7 @@ JOINT_RECEIPTS = {
     "OctoberJoint65Replay": "october_joint65_replay.json",
     "OctoberJoint67Replay": "october_joint67_replay.json",
     "OctoberJoint69Replay": "october_joint69_replay.json",
+    "OctoberJoint74Replay": "october_joint74_replay.json",
     "OctoberJoint72Replay": "october_joint72_replay.json",
     "OctoberJoint45Replay": "october_joint45_replay.json",
     "OctoberJoint44Replay": "october_joint44_replay.json",
@@ -539,6 +551,10 @@ def main():
                        help="Include the explicit Haar-normalized bound on the original October gauge kernel")
     suite.add_argument("--observed-links", action="store_true",
                       help="Check the full and localized likelihood bounds for prescribed terminal links")
+    suite.add_argument("--powered-cycles", action="store_true",
+                       help="Check the class-angle projection for the powers of terminal Wilson loops")
+    suite.add_argument("--joint-74", action="store_true",
+                       help="Recover the periodic connector and density laws from patch gauge transport")
     suite.add_argument("--joint-72", action="store_true",
                        help="Replay the 72 original bodies including both uniqueness cutoffs")
     suite.add_argument("--joint-69", action="store_true",
@@ -571,7 +587,7 @@ def main():
                        help="Check the normalized regular and forced activity readings")
     suite.add_argument("--replacement-controls", action="store_true",
                        help="Run the replacement replay on a two-root example and two negative controls")
-    parser.add_argument("--through", choices=tuple(DECLARATIONS | PUBLIC_WILSON_DECLARATIONS | FULL_DECLARATIONS | TRANSPORT_DECLARATIONS | JOINT_STATIONARY_DECLARATIONS | JOINT72_DECLARATIONS | OBSERVED_LINK_DECLARATIONS | INVERSE_SHOOTING_DECLARATIONS | COMPACT_RESET_DECLARATIONS | FINITE_HAAR_DECLARATIONS | STATIONARY_DECLARATIONS | PHASE_DECLARATIONS | PROBABILITY_DECLARATIONS | MIXTURE_DECLARATIONS | READING_DECLARATIONS | CONTROL_DECLARATIONS),
+    parser.add_argument("--through", choices=tuple(DECLARATIONS | PUBLIC_WILSON_DECLARATIONS | FULL_DECLARATIONS | TRANSPORT_DECLARATIONS | JOINT_STATIONARY_DECLARATIONS | JOINT74_DECLARATIONS | OBSERVED_LINK_DECLARATIONS | POWERED_CYCLE_DECLARATIONS | INVERSE_SHOOTING_DECLARATIONS | COMPACT_RESET_DECLARATIONS | FINITE_HAAR_DECLARATIONS | STATIONARY_DECLARATIONS | PHASE_DECLARATIONS | PROBABILITY_DECLARATIONS | MIXTURE_DECLARATIONS | READING_DECLARATIONS | CONTROL_DECLARATIONS),
                         help="Save a verified prefix through this module for a later --resume")
     parser.add_argument("--resume", action="store_true",
                         help="Continue an interrupted replay after verifying its completed prefix")
@@ -602,7 +618,7 @@ def replay(args, source, review, out):
     if "version 4.32.0," not in version or "8c9756b28d64dab099da31a4c09229a9e6a2ef35" not in version:
         raise RuntimeError(f"Unexpected October toolchain: {version}")
     base = lake("printenv", "LEAN_PATH")
-    uses_review = not (args.observed_links or args.field_transport or args.replacement_controls or args.stationary or
+    uses_review = not (args.observed_links or args.powered_cycles or args.field_transport or args.replacement_controls or args.stationary or
                        args.activity_readings or args.phase_preparation or args.positive_preparation or args.phase_mixtures or args.finite_haar or args.inverse_shooting or args.compact_reset)
     search_paths = [str(out), str(review), base] if uses_review else [str(out), base]
     env["LEAN_PATH"] = os.pathsep.join(search_paths)
@@ -638,9 +654,13 @@ def replay(args, source, review, out):
         record["suite"] = "joint-39"
     if args.joint_40:
         record["suite"] = "joint-40"
+    if args.powered_cycles:
+        record["suite"] = "powered-cycles"
     if args.observed_links:
         record["suite"] = "observed-links"
-    if args.joint_72:
+    if args.joint_74:
+        record["suite"] = "joint-74"
+    elif args.joint_72:
         record["suite"] = "joint-72"
     elif args.joint_69:
         record["suite"] = "joint-69"
@@ -723,9 +743,13 @@ def replay(args, source, review, out):
         modules = JOINT39_DECLARATIONS
     if args.joint_40:
         modules = JOINT40_DECLARATIONS
+    if args.powered_cycles:
+        modules = POWERED_CYCLE_DECLARATIONS
     if args.observed_links:
         modules = OBSERVED_LINK_DECLARATIONS
-    if args.joint_72:
+    if args.joint_74:
+        modules = JOINT74_DECLARATIONS
+    elif args.joint_72:
         modules = JOINT72_DECLARATIONS
     elif args.joint_69:
         modules = JOINT69_DECLARATIONS
