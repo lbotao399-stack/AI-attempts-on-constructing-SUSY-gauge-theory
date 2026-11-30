@@ -296,6 +296,7 @@ public:
         Interval lower=Interval(spatial_lower)+mass;
         if(!(lower.lo>0)) throw std::runtime_error("Endpoint coercivity unproved");
         inverse_bound=up(1/lower.lo);
+        if(!std::isfinite(inverse_bound)) throw std::runtime_error("Unbounded inverse enclosure");
     }
     Certificate(int sign,double spatial_lower):
         Certificate(sign==0 ? Interval(0) : divide(Interval(sign),2592),spatial_lower) {
@@ -531,6 +532,11 @@ public:
 
     void print(std::ostream& out) const {
         if(next_column!=4) throw std::runtime_error("Incomplete certificate");
+        for(double bound:residuals)
+            if(!(std::isfinite(bound) && bound>=0)) throw std::runtime_error("Invalid residual enclosure");
+        for(const auto& row:traces) for(auto value:row)
+            if(!(std::isfinite(value.lo) && value.lo<=value.hi && std::isfinite(value.hi)))
+                throw std::runtime_error("Unbounded row enclosure");
         auto old=out.flags();
         out<<std::hexfloat;
         for(int col=0;col<4;++col) out<<"cert_residual "<<col<<" "<<residuals[col]<<"\n";

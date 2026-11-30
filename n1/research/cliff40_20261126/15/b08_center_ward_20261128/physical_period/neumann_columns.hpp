@@ -136,7 +136,6 @@ void spatial_floors(const Lattice& grid,int n,int length,int step,int blocks,int
     }
 }
 
-
 // Disjoint tubes in each diagonal tiling cover every temporal bond, while
 // each spatial bond appears in exactly side-1 of the side offsets.
 double diagonal_floor(const Lattice& grid,int side) {
@@ -158,6 +157,6 @@ double diagonal_floor(const Lattice& grid,int side) {
         }
         sum+=least;
     }
-    return down(double(sum)/(side*double(potential_scale)));
+    return std::max(0.0,down(double(sum)/(side*double(potential_scale))));
 }
 } // namespace ward_neumann

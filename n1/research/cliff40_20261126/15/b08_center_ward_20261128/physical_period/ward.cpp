@@ -343,7 +343,7 @@ int main(int argc,char** argv) {
             if(!f) throw std::runtime_error("Gauge export failed");
         }
         // A certified mass interval may contain an irrational running test mass.
-        // The iterate uses its midpoint. The interval residual checks every mass.
+        // The solve uses the supplied mass. The interval residual checks every mass.
         if(const char* bounds=std::getenv("WARD_MASS_INTERVAL")) {
             const char* cover=std::getenv("WARD_COVER_SIDE");
             std::istringstream in(bounds);
