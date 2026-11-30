@@ -174,6 +174,7 @@ std::array<Quaternion,6> field_strength(const Lattice& l,int x) {
     return leaves;
 }
 
+#include "projected_planes.hpp"
 #include "temporal_columns.hpp"
 #include "link_update.hpp"
 
@@ -228,7 +229,7 @@ void measure(const Lattice& l,double m,double tol,int limit,int spatial_site,dou
         second.emplace(l,spatial_site,l.side-4);
     }
     ward_cert::Certificate certificate;
-    bool certify=l.side>=4 && !std::getenv("WARD_SKIP_CERT") &&
+    bool certify=(l.side>=4 || std::getenv("WARD_PLANE_GRAM")) && !std::getenv("WARD_SKIP_CERT") &&
         (m==1.0/2592 || (m==-1.0/2592 && spatial_lower>ward_cert::up(1.0/2592)));
     if(mass_window) {
         certificate=ward_cert::Certificate(*mass_window,spatial_lower);
@@ -238,6 +239,8 @@ void measure(const Lattice& l,double m,double tol,int limit,int spatial_site,dou
     double volume3=double(l.side)*l.side*l.side;
     std::array<std::array<C,2>,3> traces{};
     std::array<double,3> error_factors{};
+    std::optional<ProjectedPlanes> planes;
+    if (std::getenv("WARD_PLANE_GRAM")) planes.emplace();
     for(int col=0;col<4;++col) {
         Field b(l.volume),x(l.volume);
         #pragma omp parallel for schedule(static)
@@ -270,8 +273,10 @@ void measure(const Lattice& l,double m,double tol,int limit,int spatial_site,dou
             traces[channel][1]+=(col<2 ? contribution : -contribution);
             error_factors[channel]+=std::sqrt(square)*info.residual;
         }
+        if (planes) planes->add(d,col,x,info,b,tol,limit,certify ? &certificate : nullptr);
         std::cout<<"solve "<<m<<" "<<col<<" "<<info.iterations<<" "<<info.residual<<" "<<info.source_norm<<std::endl;
     }
+    if (planes) planes->print(m,certify);
     if(certify) certificate.print(std::cout);
     if(std::getenv("WARD_BOND_CERT") && (!link || !certify))
         throw std::runtime_error("Bond column certificates require endpoint and bond response");
@@ -316,28 +321,34 @@ int main(int argc,char** argv) {
         masses.push_back(m);
     }
     if(masses.empty() || checkpoints.empty() || (argc==9 && checkpoints.size()!=1)) return 2;
-    int origin=0;
+    int selected_origin=0;
     const char* origin_text=std::getenv("WARD_TIME_ORIGIN");
-    if(origin_text) {
+    const bool all_origins=origin_text && std::string(origin_text)=="all";
+    if(origin_text && checkpoints.size()!=1) return 2;
+    if(origin_text && !all_origins) {
         std::size_t consumed=0;
-        origin=std::stoi(origin_text,&consumed);
-        if(origin_text[consumed]!='\0' || origin<0 || origin>=n || checkpoints.size()!=1) return 2;
+        selected_origin=std::stoi(origin_text,&consumed);
+        if(origin_text[consumed]!='\0' || selected_origin<0 || selected_origin>=n) return 2;
     }
     uint64_t seed=std::stoull(argv[2]);
     double beta=4*std::log(double(n));
     Lattice grid(n,seed,hot);
     int sweep=0;
-    for(int stop:checkpoints) {
+    const int observations=all_origins ? n : static_cast<int>(checkpoints.size());
+    for(int observation=0;observation<observations;++observation) {
+        const int stop=all_origins ? checkpoints.front() : checkpoints[observation];
+        const int origin=all_origins ? observation : selected_origin;
         for(;sweep<stop;++sweep) grid.sweep(beta);
         if(origin) {
+            const int delta=all_origins ? 1 : origin;
             // A translated periodic gauge field with the original fermion seam.
             #pragma omp parallel for schedule(static)
             for(int x=0;x<grid.volume;x+=n) {
                 auto base=grid.link.begin()+x;
-                std::rotate(base,base+origin,base+n);
+                std::rotate(base,base+delta,base+n);
             }
         }
-        if(argc==9) {
+        if(argc==9 && (!all_origins || origin==0)) {
             std::ofstream f(argv[8],std::ios::binary);
             f.write(reinterpret_cast<const char*>(grid.link.data()),grid.link.size()*sizeof(grid.link[0]));
             if(!f) throw std::runtime_error("Gauge export failed");

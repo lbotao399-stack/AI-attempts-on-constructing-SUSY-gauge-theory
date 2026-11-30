@@ -146,9 +146,10 @@ inline Planes curvature(const Lattice& l,int site) {
     return f;
 }
 
-inline Complex entry(const Planes& f,int sink,int row,int col,int color) {
+inline Complex entry(const Planes& f,int sink,int row,int col,int color,int group=-1) {
     Complex z{}; int plane=0;
     for(int mu=0;mu<4;++mu) for(int nu=mu+1;nu<4;++nu,++plane) {
+        if (group>=0 && group!=(mu==0 ? 0 : 1)) continue;
         const Complex coef{f[plane][color],Interval(0)};
         if(sink==1) {
             if(mu==0 && columns[nu][row]==col) z=z+phase_times(coef,phases[nu][row]);
@@ -339,6 +340,75 @@ public:
             traces[i][1]=traces[i][1]+(col<2 ? bounded : -bounded);
         }
         ++next_column;
+    }
+
+    using PlaneBounds=std::array<std::array<std::array<Complex,2>,2>,3>;
+
+    // Enclose each ordered contraction on the normalized-link field. add_column
+    // has already certified the full-source vector on this grid and mass range.
+    PlaneBounds projected_column(const Lattice& l,int col,const Field& full,const Field& electric) const {
+        if (grid!=&l || col<0 || col>=4 || next_column!=col+1 ||
+            full.size()!=static_cast<std::size_t>(l.volume) || electric.size()!=full.size() ||
+            !environment_ok()) throw std::runtime_error("Invalid projected certificate input");
+        check_iterate(electric);
+        int invalid=0;
+        constexpr int chunk=128;
+        std::vector<double> partial((l.volume+chunk-1)/chunk);
+        #pragma omp parallel reduction(|:invalid)
+        {
+            bool ok=environment_ok();
+            if(!ok) invalid=1;
+            #pragma omp for schedule(static)
+            for(int k=0;k<static_cast<int>(partial.size());++k) if(ok) {
+                double squared=0;
+                for(int site=k*chunk; site<std::min((k+1)*chunk,l.volume); ++site) {
+                    auto dx=stencil(l,site,electric);
+                    for(int i=0;i<12;++i) {
+                        Complex rhs{};
+                        if(site%l.side==0) {
+                            rhs=entry(slices[site/l.side][0],0,i/3,col,i%3,0);
+                            rhs={divide(rhs.re,l.volume/l.side),divide(rhs.im,l.volume/l.side)};
+                        }
+                        squared=up(squared+norm_squared_upper(rhs-dx[i]));
+                    }
+                }
+                partial[k]=squared;
+            }
+        }
+        if(invalid) throw std::runtime_error("Invalid projected residual environment");
+        double squared=0;
+        for(double block:partial) squared=up(squared+block);
+        const double electric_residual=up(std::sqrt(squared));
+        const double errors[]={up(inverse_bound*electric_residual),
+                               up(inverse_bound*up(electric_residual+residuals[col]))};
+        PlaneBounds bounds{};
+        for(int shift=-1;shift<=1;++shift) for(int sink=0;sink<2;++sink) {
+            double row_squared=0;
+            auto& pair=bounds[shift+1][sink];
+            const int slice=shift<0 ? 2 : (shift>0 ? 3 : 1);
+            for(int space=0;space<l.volume/l.side;++space) {
+                int site=space*l.side+l.side/3+shift;
+                for(int i=0;i<12;++i) {
+                    auto row=entry(slices[space][slice],0,col,i/3,i%3,sink);
+                    if(col<2) row=-row;
+                    row_squared=up(row_squared+norm_squared_upper(row));
+                    const auto x=full[site][i], e=electric[site][i];
+                    const Complex ef{Interval(e.real()),Interval(e.imag())};
+                    const Complex mf=Complex{Interval(x.real()),Interval(x.imag())}-ef;
+                    for(int source=0;source<2;++source) {
+                        const auto v=source==0 ? ef : mf;
+                        Complex term{row.re*v.re-row.im*v.im,row.re*v.im+row.im*v.re};
+                        pair[source]=pair[source]+term;
+                    }
+                }
+            }
+            for(int source=0;source<2;++source) {
+                double radius=up(up(std::sqrt(row_squared))*errors[source]);
+                Interval slack(-radius,radius);
+                pair[source]=pair[source]+Complex{slack,slack};
+            }
+        }
+        return bounds;
     }
 
     // Compressing a point-source column cannot increase this full solution error.

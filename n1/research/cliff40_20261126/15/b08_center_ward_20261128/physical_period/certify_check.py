@@ -30,7 +30,7 @@ def adj(q):
     return sp.Matrix.hstack(*(sp.Matrix(mul(mul(q, axis), inv(q))[1:]) for axis in basis))
 
 
-def fixture(path, side, mass_sign=1):
+def fixture(path, side, mass_sign=1, projected=None):
     unit = (1, 0, 0, 0)
     links = [tuple(HALF*x for x in direction) for direction in
              ((1, 1, 1, 1), (1, -1, 1, 1), (1, 1, -1, 1), (1, 1, 1, -1))]
@@ -66,13 +66,33 @@ def fixture(path, side, mass_sign=1):
                     transport = transport.T
                 block = HALF*sp.kronecker_product(sp.eye(4)-direction*gamma[mu], transport)
                 dw[12*t:12*t+12, 12*(y%side):12*(y%side)+12] -= seam*block
+    electric = [gamma[0]*vertex for vertex in mixing]
     rhs = sp.zeros(12*side, 4)
     for s in range(4):
         for c in range(3):
             rhs[3*s+c, :] = chi[c][s, :]/side**3
-    numerator, denominator = dw.to_DM().solve_den(rhs.to_DM())
+    sources = rhs
+    if projected is not None:
+        electric_rhs = sp.zeros(12*side, 4)
+        for s in range(4):
+            for c in range(3):
+                electric_rhs[3*s+c, :] = electric[c][s, :]/side**3
+        sources = rhs.row_join(electric_rhs)
+    numerator, denominator = dw.to_DM().solve_den(sources.to_DM())
     physical = (numerator.to_Matrix()/numerator.domain.to_sympy(denominator)).applyfunc(sp.expand)
-    assert (dw*physical-rhs).applyfunc(sp.expand) == sp.zeros(12*side, 4)
+    assert (dw*physical-sources).applyfunc(sp.expand) == sp.zeros(*sources.shape)
+    if projected is not None:
+        electric_solution = physical[:,4:]
+        physical = physical[:,:4]
+        magnetic = [f-e for f,e in zip(chi, electric)]
+        for shift in (-1, 0, 1):
+            t = side//3+shift
+            for sink, blade in enumerate((electric,magnetic)):
+                row = sp.Matrix(4,12,lambda i,j: blade[j%3][i,j//3])
+                for source, solution in enumerate((electric_solution,physical-electric_solution)):
+                    matrix = -side**3 * row * solution[12*t:12*t+12,:]
+                    for col in range(4):
+                        projected[col,shift,sink,source] = sp.expand((1 if col < 2 else -1)*matrix[col,col])
     values = []
     for channel, matrices in enumerate((chi, mixing, [x*gamma[0] for x in chi])):
         row = sp.Matrix(4, 12, lambda i, j: matrices[j % 3][i, j // 3])
@@ -89,6 +109,12 @@ def fixture(path, side, mass_sign=1):
     stored = physical.applyfunc(rounded)
     for col in range(4):
         stored[3*col, col] = rounded(stored[3*col, col]+sp.Rational(1, 2**39))
+    stored_columns = stored
+    if projected is not None:
+        stored_electric = electric_solution.applyfunc(rounded)
+        for col in range(4):
+            stored_electric[3*col,col] = rounded(stored_electric[3*col,col]+sp.I*sp.Rational(1,2**40))
+        stored_columns = sp.Matrix.hstack(*(v for col in range(4) for v in (stored[:,col],stored_electric[:,col])))
     sink_squares = [[] for _ in range(4)]
     sink_norm_squares = [[] for _ in range(4)]
     dual_squares = [[] for _ in range(4)]
@@ -133,11 +159,11 @@ def fixture(path, side, mass_sign=1):
                 # vary by link, and one has no finite binary reciprocal.
                 scale = (1, sp.Rational(9, 8), sp.Rational(3, 4))[(site+mu) % 3]
                 stream.write(struct.pack("=4d", *(float(scale*z) for z in q)))
-        for col in range(4):
+        for col in range(stored_columns.cols):
             rotated = {}
             for t in range(side):
                 for h, rotation in enumerate(rotations):
-                    at = sp.kronecker_product(sp.eye(4), rotation)*stored[12*t:12*t+12, col]
+                    at = sp.kronecker_product(sp.eye(4), rotation)*stored_columns[12*t:12*t+12, col]
                     rotated[t, h] = b"".join(struct.pack("=dd", *(float(v) for v in z.as_real_imag()))
                                               for z in at)
             for coord in coords:
@@ -166,7 +192,9 @@ def main():
     args = parser.parse_args()
     with tempfile.TemporaryDirectory() as tmp:
         root = Path(tmp)
-        values, residuals, gap, sink_squares, sink_norm_squares, dual_squares = fixture(root/"input", args.side, args.spatial_endpoint or 1)
+        projected = {}
+        values, residuals, gap, sink_squares, sink_norm_squares, dual_squares = fixture(
+            root/"input", args.side, args.spatial_endpoint or 1, projected)
         flags = ["-fopenmp"] if args.openmp else []
         subprocess.run([args.cxx, "-std=c++17", "-O2", "-fno-fast-math", "-ffp-contract=off",
                         *flags, str(HERE/"certify_fixture.cpp"), "-o", str(root/"test")], check=True)
@@ -174,13 +202,23 @@ def main():
         if args.spatial_endpoint is not None:
             command.append(str(args.spatial_endpoint))
         lines = subprocess.check_output(command, text=True,
-                                       env={**os.environ, "OMP_NUM_THREADS": "2", "WARD_TEST_SINK_BOUNDS": "1"}).splitlines()
+                                       env={**os.environ, "OMP_NUM_THREADS": "2", "WARD_TEST_SINK_BOUNDS": "1", "WARD_TEST_PLANES":"1"}).splitlines()
         if args.spatial_endpoint is not None:
             tag,hex_gap=lines.pop(0).split()
             assert tag=="spatial_gap"
             lower=sp.Rational(float.fromhex(hex_gap))
             assert 0 <= gap-lower < sp.Rational(1,10**12) and lower > sp.Rational(1,2592)
             print(f"Spatial gap bound encloses the rational fixture from below: {gap}")
+        projected_lines=[line.split() for line in lines if line.startswith("test_plane ")]
+        assert len(projected_lines)==len(projected)==48
+        for _, col,shift,sink,source,*bounds in projected_lines:
+            target = projected.pop(tuple(map(int,(col,shift,sink,source))))
+            bounds = [sp.Rational(float.fromhex(v)) for v in bounds]
+            for value,lo,hi in zip(target.as_real_imag(),bounds[::2],bounds[1::2],strict=True):
+                assert lo <= value <= hi and hi-lo < sp.Rational(1,10000)
+        assert not projected
+        print("48 exact complex spin-column plane contractions enclosed")
+        lines=[line for line in lines if not line.startswith("test_plane ")]
         for col in range(4):
             tag,index,*bounds=lines.pop(0).split()
             assert tag=="sink_norms" and int(index)==col and len(bounds)==3

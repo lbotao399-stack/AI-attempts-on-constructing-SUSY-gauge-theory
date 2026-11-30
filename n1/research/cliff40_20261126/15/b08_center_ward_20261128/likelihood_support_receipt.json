@@ -1,17 +1,17 @@
 {
   "lean": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
   "october_submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
-  "source_sha256": "a8782ceec4bfc2bdc32302ff6451d924f1f00914de0e5b6374a01828887741c0",
+  "source_sha256": "7de5fe9b71a9057895b4871ba40a790f7a866076b8de859147b85d91c8c73c74",
   "builds": {
     "clean": {
       "exit": 0,
-      "object_sha256": "d2b1c7648818815fdd4997a0de9a79aec9a32a1e8de53e24857f743581e04dec",
-      "axiom_report": "'OctoberRecovery.likelihood_support_point' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OctoberRecovery.october_likelihood_support_loss' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      "object_sha256": "1ac52620e194c911b2fee1e4e4e019ac8b4a496d7cc9c3ef250a00295a2866ca",
+      "axiom_report": "'OctoberRecovery.likelihood_support_point' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OctoberRecovery.october_likelihood_support_loss' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OctoberRecovery.likelihood_greatest' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OctoberRecovery.october_integrated_likelihood_loss' depends on axioms: [propext, Classical.choice, Quot.sound]"
     },
     "release": {
       "exit": 0,
-      "object_sha256": "d2b1c7648818815fdd4997a0de9a79aec9a32a1e8de53e24857f743581e04dec",
-      "axiom_report": "'OctoberRecovery.likelihood_support_point' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OctoberRecovery.october_likelihood_support_loss' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      "object_sha256": "1ac52620e194c911b2fee1e4e4e019ac8b4a496d7cc9c3ef250a00295a2866ca",
+      "axiom_report": "'OctoberRecovery.likelihood_support_point' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OctoberRecovery.october_likelihood_support_loss' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OctoberRecovery.likelihood_greatest' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OctoberRecovery.october_integrated_likelihood_loss' depends on axioms: [propext, Classical.choice, Quot.sound]"
     }
   },
   "push_source_sha256": "df7e045d7ba8d9e8968025fb37b04af9634ed85bca8efbefc1f1032c29b16018"
