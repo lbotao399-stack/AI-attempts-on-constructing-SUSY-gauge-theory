@@ -101,3 +101,33 @@ $$
  J=\left\lceil \frac{aN/\beta+10\log N}{\log(\kappa\beta)}\right\rceil .
 $$
 Use the complete mass-pair sum whenever $J\ge M$. Equation (1) then gives $o(e^{-aN/\beta})$ for each fixed-order normalized row and for both original two-history products. This bound integrates every fine field, including the singular strata. It controls the truncation of the signed observable and leaves the numerical value of its unrestricted gauge integral to be determined. The number of subsets with $s\le J$ can still be large.
+
+## Restoration up to every fixed strict margin below the one-loop coefficient
+
+The earlier October [strict-pole signed comparison](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5c12a45b9af8253e236a7a7b3513906907ccb7db/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_signed_chessboard.md) uses the original *unconditioned* fine measure. Let $b_{\rm pole}$ be four times the additive coefficient in [the mass calculation](one_loop_mass.md), converting from $g^2$ to $\beta^{-1}$. Fix $0<b<b_{\rm pole}$. Assume the stated even mesobox tiling with side between $\sqrt\beta$ and $2\sqrt\beta$, $\beta=4\log N/K$ with fixed $K>0$. Keep the actual thermal seam. On its common unmarked event, uniformly for $-b/\beta\le m\le0$, the fine Pfaffian is positive and
+$$
+ R=I+\lambda D,\qquad D'=DR^{-1},\qquad \operatorname{Re}D'\ge tI,\qquad t=c_b/\beta .
+$$
+Here $\lambda>0$ is the fixed contact of the cited comparison for this strict margin; $\operatorname{Re}R\ge(1-\lambda b/\beta)I$ on every field. The original absolute vacuum and first-cofactor integrals on the marked event cost at most $Ce^{-c\beta^2}$ and $C\beta e^{-c\beta^2}$, respectively, in the original signed units. No lower bound on $\operatorname{Re}D$ is needed for the following calculation.
+
+For an actual October prefix of product $L$ with $L\ge6\lambda$, the original terminal penalty still obeys $0\le B\le(3/L)I$. Use the positive contact $J=I-\lambda B\ge I/2$. Multiplication in the displayed order gives
+$$
+ D+B=J(D'+BJ^{-1})R,\qquad
+ (D'+BJ^{-1})^{-1}=J(D+B)^{-1}J+\lambda J .
+$$
+Indeed $JD+ B R=D+B$ and $R=J+\lambda(D+B)$. The identities hold with $B$ replaced by $sB$ throughout $0\le s\le1$. The transformed clamp is accretive on the unmarked event; hence $D+sB$ stays invertible there and its oriented Pfaffian stays positive. Charge compatibility of $B,J$ and the original charged transpose of $D'$ preserve the marked-source ordering.
+
+Apply the contraction proof to $D'$ with penalty $BJ^{-1}\le(6/L)I$. The terminal rank is unchanged. The contraction ratio is at most $6/(Lt+6)$. All inverse and log-trace terms are calculated from the actual original clamp by the displayed inverse identity. Restore $D^{-1}=(D')^{-1}-\lambda I$ with the original coincident-site contact. For the vacuum, division of the two factorizations at $B$ and at zero gives
+$$
+ \frac{\operatorname{Pf}(C_fD)}{\operatorname{Pf}(C_f(D+B))}
+ =
+ \det(J)^{-1/2}
+ \frac{\operatorname{Pf}(C_fD')}{\operatorname{Pf}(C_f(D'+BJ^{-1}))}.
+$$
+The sign is fixed by the continuous path starting at $B=0$. Thus $w^{-1}\det(J)^{-1/2}$ multiplies the original clamped vacuum before applying the truncated trace exponential. The first factor removes the original October contact scalar; the second comes from the Wilson contact transformation.
+
+With $\rho=6/(Lt+6)$ the logarithmic relative error on unmarked histories is bounded by $n\rho^{q+1}/[(q+1)(1-\rho)]$ and the fine propagator error by $t^{-1}\rho^q/(1-\rho)$. Use the [exact finite compensating insertion](../reviews/clamped_vacuum_restoration.md) at the original clamp on marked histories when an error below their absolute mass is required. The measured quantities on that set are then exact raw coefficients. The integral of the positive unmarked vacuum divided by the original $Z_m$ is bounded by $1+Ce^{-c\beta^2}$. For fixed $a>0$ take
+$$
+ q=\left\lceil (1+6/(Lt))\,[aN/\beta+10\log N]\right\rceil.
+$$
+The absolute vacuum error in signed units is $o(e^{-aN/\beta})$, as are the normalized six-row and two-history errors by the ratio estimate above with exact row bound $C(t^{-1}+\lambda)$. This extends the original-clamp reconstruction throughout the stated strict subpole interval. The finite exceptional sum can need $n$ insertions. The even-box and factor-three hypotheses are simultaneously realizable on $N=6^j$ for sufficiently large integer $j$, using a power-of-two mesobox side in $[\sqrt\beta,2\sqrt\beta]$. Thresholds depend on the fixed strict margin. Neither its endpoint $b=b_{\rm pole}$ nor the unrestricted Ward signs follow.

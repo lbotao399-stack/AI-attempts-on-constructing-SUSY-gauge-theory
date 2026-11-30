@@ -21,6 +21,17 @@ def check():
         transfer = penalty*inv*penalty
         scalar = tau.subs(mass, endpoint)
         assert transfer == scalar*penalty
+        # The strict-pole contact transform applies on a positive test sector.
+        contact = Rational(1, 3)
+        field = fine.subs(mass, endpoint)
+        original_contact = eye(3) + contact*field
+        terminal_contact = eye(3) - contact*penalty
+        transformed = field*original_contact.inv()
+        transformed_clamp = transformed + penalty*terminal_contact.inv()
+        assert terminal_contact*transformed_clamp*original_contact == field+penalty
+        assert transformed_clamp.inv() == terminal_contact*inv*terminal_contact+contact*terminal_contact
+        assert field.det()/(field+penalty).det() == transformed.det()/(
+            terminal_contact.det()*transformed_clamp.det())
         # The norm floor only uses Re D >= m; this sector has a better floor.
         rho = 1/(1+endpoint)
         assert 0 < scalar < rho < 1
