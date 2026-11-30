@@ -1,0 +1,139 @@
+# Finite exceptional heavy-tag resummation at the actual prescribed source radii
+
+Issue #143 / PR #208; Human operator Renko6626; OpenAI ChatGPT Dot independent fixed-stage continuation. Immediate input 27a271aa26cf5c5feb1e676c6494c7dd4f698cc9. Original W5 a901387556ac578738baa8c5e0c5360bcc865656 (actual direct odd-L covariance/source supplier (11)–(14),(28)); W5 complete norm 8014eea95b68db9e201be6f1b2e8929e86e68a15 (2),(4),(41). Original physical Ward stage30 82be13a88f2fc0b8f30fa39f2201da0fc538b63f; October archive 3456e5e75cf8d4cd558955a5c7638fba2d68f464. Prior actual ward_offsite_invoice §§1–3, extensive_ward_reference §§1–2 (science 8129fe2fc1e1a4f1d7ea3e42aaa2396fdd52b169), ward_reference_matching §4, doubled_ward_matching. Original fixed geometry, physical radii/normalization, actual positive scalar conditional, no next-stage claim.
+
+**Result.** A finite uniformly bounded number of exceptional heavy original odd current tags per volume may be excluded from the usual offsite smallness gate and resummed exactly, at ALL original physical source degrees. Only the light-tag reference must pass q_K<1. All heavy corrections are paid by finite polynomial complete supported row/column and rooted bills, with no new physical radius or source-degree truncation. This does not admit a uniformly translated extensive family of non-small radii or automatically make the resulting reference small.
+
+## 1. Actual tag split and light admission
+
+Fix actual per-coat reference A=C_f M# with bare inverse G, actual covariance C_G and normalized Ward linear source coefficient U (a rectangular matrix, rows actual fine field indices a, columns actual tubular coordinates i, entries Σ_r ζ_r B_ri,a in the original ordered convention). Original ζ are distinct odd physical current tags with their prescribed radii ρ_r, bounded local occupancy pζ, and uniformly bounded finite radii over the intended family. Actual D=ΔA=U C_G U^T is even skew. This notation is the literal ordered coefficient Σ ζ_r ζ_s B_ri,a C_ij B_sj,b; no reordering of odd elements is implicit. All pure, mixed and original canonical/retained source terms remain.
+
+Fix a partition of original ζ labels into light L and heavy H, independent of varying gauge base (finite roster at every volume), with |H|≤m for some fixed m independent volume and late scale. This is a classification of given weights, NOT a change to them. Split U=U_L+U_H and write
+
+    D_L=U_L C_G U_L^T,
+    D_H=U_H C_G U_L^T+U_L C_G U_H^T+U_H C_G U_H^T.
+
+Then D=D_L+D_H exactly. Both are skew by odd anticommutation; mixed terms retained in their literal order. Every monomial in D_H contains at least one original heavy tag. D_L contains none. The actual uniform coefficient-sup supported row/column and Hit bills of ward_offsite_invoice apply separately to the typed filters, with the same complete read support; no shrinking the supports of terms at a heavy site. For example let a_L,a'_L,b_L and a_H,a'_H,b_H be actual rectangular row, column and root envelopes of U_L,U_H with their respective prescribed weights. Let a_C,b_C be common full supported covariance bounds. A conservative common row/column bill for D_H is the sum over (u,v)=(H,L),(L,H),(H,H) of max(a_u a_C a'_v,a_v a_C a'_u). Its rooted bill is the sum of
+
+    b_u a_C a'_v + a'_u b_C a'_v + a'_u a_C b_v
+
+over those ordered pairs, by actual matched-coordinate support overlap and nonnegative subadditivity of cover. The bound holds sup-before-sum over all chart data and original physical labels, not merely after coefficient cancellation. Denote these complete bounds by A_DH,B_DH. At fixed stage and uniform radii/tag occupancy they are finite, respectively O(1), O(B^4), exactly as prior complete covariance/row invoices. (One may use a coarser total D typed bound if desired.) Temporal or nonlocal source family beyond the actual declared occupancy/read receipts needs its own invoice.
+
+Apply the actual extensive_ward_reference block-site diagonal finite dressing and strict offsite condition ONLY to P_L=G D_L. Since D_L columns have a light tag at their own field site, the same local nilpotence receipt holds with local light occupancy ≤pζ. Require its genuine complete q_K,L<1 with whatever strict fixed margin is needed for uniform constants over the actual family; the conservative inequality from ward_offsite_invoice (8) suffices when all its light weights obey the corresponding threshold. Then obtain the actual full skew inverse
+
+    G_L=(A+D_L)^−1
+
+with complete row/column price A_L and rooted B_L, and actual supported light relative Pf logarithm price P_L^log, by the previously proved all-degree light invoice. G_L is independent of every heavy tag. All original mass/gap and sign receipts of the bare A are unchanged. No assertion that light admission follows for a physical family without its receipt.
+
+## 2. Exact finite ideal inverse and Pf logarithm, all degree
+
+Let J be the ideal in the full exterior coefficient ring generated by the actual heavy ζ variables. J^{m+1}=0: every term in any product of m+1 positive heavy-degree monomials repeats at least one of the at most m distinct original generators. Even exterior coefficients commute, and any additional ordinary commuting source factors can be present only in a separately admitted coefficient ring; the ideal argument is unchanged. Set X=G_L D_H. Its entries are in J. Hence X^{m+1}=0 as a matrix (each matrix product entry is sum of such products). Noncommutative matrix factor order is essential:
+
+    A+D=(A+D_L)(I+G_L D_H),
+    G_all=(A+D)^−1=Σ_(n=0)^m (−X)^n G_L.                   (1)
+
+The finite identity holds for every coefficient in the entire original exterior algebra. No truncation by TOTAL physical source degree; each light term may itself contain arbitrary original light degree, subject to its actual full admission. It is enough to treat the original finite volume algebra and its actual countable supported light word expansion by absolute exhaustion.
+
+Because all matrix entries are even, determinant multiplicativity applies. The normalized Pf ratio has body 1 in the same original sign convention, so the unique nilpotent logarithm gives exactly
+
+    log [Pf(A+D)/Pf(A)]
+       = log [Pf(A+D_L)/Pf(A)] + ½ Σ_(n=1)^m (−1)^(n+1) Tr(X^n)/n.       (2)
+
+One derivation: multiply A+D_L by I+X, square the Pf ratio to determinant ratio, apply formal body-one log to both, and use finite trace-log polynomial (differentiate det(I+tX) in commuting t and integrate t from 0 to1, inverse finite). No positivity or new spectral gap of the formal source-dependent skew matrix is assumed. The covariance G_all is now used in the exact full contact −j^T G_all j/2 in the original odd left-source convention, with all existing j rows. Pf ratio and covariance corrections must both remain, no replacement by their linearized effects.
+
+## 3. Complete supported prices
+
+At the chosen nonnegative native exponent w, all matrix entry words carry connected full actual read support including both field endpoints and all physical/primitive/source determining reads, as before. Word concatenation at matched endpoint preserves overlap and cover subadditivity. Let
+
+    a=A_L A_DH,   b=B_L A_DH+A_L B_DH.
+
+These bound the actual X word row/column and rooted envelope. Use paid singleton identity A_I=e^w, B_I=12L^4 e^w. For each n≥1, A(X^n)≤a^n, B(X^n)≤n b a^(n−1) by marking one actual factor hit and summing remaining by row/column. No division by a when a=0; convention a^0=1. Define finite polynomials
+
+    T_m(a)=e^w+Σ_(n=1)^m a^n,
+    R_m(a,b)=B_I+b Σ_(n=1)^m n a^(n−1).
+
+Then (1) gives actual full supported envelope
+
+    A_all ≤ T_m(a) A_L,
+    B_all ≤ R_m(a,b) A_L + T_m(a) B_L.                    (3)
+
+The root trace price for (2) has no volume factor: in a cyclic word of n X factors choose one hit position and close matched indices, paying b a^(n−1) for that choice and canceling n by 1/n, as in the previous actual relative Pf trace proof. Thus
+
+    P_all^log ≤ P_L^log + ½ b Σ_(n=1)^m a^(n−1).          (4)
+
+The full contact root bill is, with actual complete original j row prices A_j,B_j,
+
+    P_contact ≤ (A_j^2 B_all + 2 A_j B_j A_all)/2.          (5)
+
+It includes all light/heavy/canonical/current mixed terms and all original retained and source endpoints, not just heavy pure coefficients. Complete supported word coefficients are taken BEFORE cancellation. Individual monomial words of (1) and (2) are kept as typed actual labels; the exact algebraic vanishing of X^{m+1} is used to stop the physical series, not to assign a zero positive majorant to an infinite series. At fixed a,m these polynomials are finite even for a≫1. If light strict margin and covariance/current row constants are fixed independent B, A_all=O(1) and B_all,P_all^log=O(B^4). Actual j may grow at Rate0 (e.g. guide mean), keep that growth in (5). For doubled matching use actual N_all=G_all A, or the exact N_all=I−G_all D (both supported; latter avoids extra expensive bare A), and the prior full doubled covariance/mean/port invoices with recomputed constants. These are non-small reference budgets; Eq41 and whole selected chart require their own exact compatible reference/gluing and old nonwarning margins.
+
+## 4. When the actual heavy-count receipt is available
+
+For a conservative light threshold τ>0 choose τ only to DEFINE the split H={r:ρ_r>τ}; the prescribed physical weights stay as given. Under the previous fixed-stage parametric light budget S_P (ward_offsite_invoice (8)), one may use τ² S_P≤1/[2(e^w+1)] so q_K,L≤1/2; any actual tighter light price is acceptable. If an actual source family has a uniform finite global ℓ^p profile Σ_r ρ_r^p≤M_p for p>0, then |H|≤M_p/τ^p, yielding precisely the fixed heavy count receipt above. Uniformly finite number of exceptional tags of arbitrary bounded weights is another direct example. This is an optional extra hypothesis on the original prescribed family, not implied by W5 coefficient norm contract; that contract generally allows extensive translated labels with fixed weights and does not declare this global summability. Even for such summable profiles, all original local source geometry and analytic radii/other physical factors still require their own receipts. If the threshold or geometry varies in a scale family, need fixed bound on |H| and actual margins; no varying-calendar induction.
+
+## 5. Sparse extensive heavy groups: a separate exact endpoint-space Feshbach admission
+
+A second sufficient route avoids the global bound m if the exceptional heavy tags occur in genuinely separated groups, with at most m0 actual distinct heavy tags in each group. This uses actual physical Ward endpoint locality, not mere gauge-read locality. Declare mutually disjoint deterministic sets of fine-field indices E_g, each comprising all 12 field coordinates of sites within coarse distance B+6 of a heavy source parent in group g. More generally use the complete actual endpoint reach bound if geometry requires it. Indeed each clover tubular read lies within coarse distance2 of the source field parent (previous actual row invoice), and C_G,ij vanishes for separation>B+2. Thus if a typed D_H term carries a heavy tag from group g, BOTH field endpoints lie in E_g. With pairwise disjoint E_g, no nonzero term can carry a heavy tag from each of two different groups. All other gauge/primitive/source read collars may extend beyond E_g and overlap across groups; they remain fully paid as before. This is an endpoint direct-sum statement only, not an independence or support-factorization claim.
+
+Let E be the coordinate embedding from disjoint union of E_g into the full field space (an isometry/signed identity, constant in the gauge base), D_E=E^T D_H E. The exact D_H=E D_E E^T and D_E block-diagonal in g. Each D_E,gg belongs to the ideal of the at most m0 tags in g. Let
+
+    G_E=E^T G_L E, X_E=G_E D_E = X_d+X_o,
+
+where X_d is block diagonal in g and X_o is off-block. Each X_d,gg has its coefficients in its own heavy ideal since G_L contains NO heavy tags. Therefore X_d^(m0+1)=0, uniformly however many groups. Define B_E=I+X_d, K_E=B_E^-1 X_o. Then
+
+    B_E^-1=Σ_(k=0)^m0 (−X_d)^k,
+    I+X_E=B_E(I+K_E).
+
+These are literal ordered finite identities; offsite K_E is positive total heavy degree and hence nilpotent in each finite volume, but its total degree can grow without bound. To give a volume-uniform supported majorant, require strict actual typed row/column smallness q_E=A_{K_E}<1 with fixed margin. Then same supported Neumann and rooted trace bounds as extensive_ward_reference (3)–(6) apply on the restricted actual endpoint alphabet. For example with a_d=A_Xd, b_d=B_Xd, a_o=A_Xo, b_o=B_Xo,
+
+    A_B≤T_m0(a_d), B_B≤R_m0(a_d,b_d),
+    a_K≤A_B a_o, b_K≤B_B a_o+A_B b_o,
+    A_J≤(e^w+q_E/(1−q_E)) A_B,
+    B_J≤(B_I+b_K/(1−q_E)^2) A_B+(e^w+q_E/(1−q_E))B_B,
+
+where J=(I+X_E)^-1=(I+K_E)^-1 B_E^-1; here q_E may be the actual tighter positive word invoice, and b_K bounds its rooted words. Restricting matrix rows/columns or retaining a block does not discard complete word reads; paid identity I_E is bounded by I's same sitewise census. The heavy relative log root price is at most
+
+    ½ [ b_d Σ_(k=1)^m0 a_d^(k−1) + b_K/(1−q_E) ].
+
+The EXACT physical inverse and Pf logarithm use order
+
+    G_all = G_L − G_L E D_E J E^T G_L,
+    log Pf(A+D)/Pf(A+D_L) = ½ log det(I+X_E).                    (6)
+
+For the inverse multiply (A+D_L+E D_E E^T) by the displayed expression and use (I+G_E D_E)J=1, or ordinary Woodbury identity without ever inverting nilpotent D_E. Sylvester det(I+PQ)=det(I+QP) holds over the commutative even coefficient ring by exact block determinant elimination, giving the second identity with the actual body-one Pf sign. For row and root of the correction in (6), no endpoint projection adds global reads: G_L E and E^T G_L are restrictions of the actual supported G_L words, and their matching intermediate field parent is in every constituent support. Thus
+
+    A_all ≤ A_L + A_L^2 A_DE A_J,
+    B_all ≤ B_L + 2 B_L A_L A_DE A_J
+                     + A_L^2 (B_DE A_J + A_DE B_J).
+
+Here A_DE≤A_DH, B_DE≤B_DH (restricted complete supported words). Contact as (5) and Pf sum including the light log stay exact. All groups can be arbitrarily numerous at finite volume if uniform q_E margin and local multiplicity hold, no hidden global factor m. Root words at a remote heavy-supported correction include every actual read, irrelevant to whether E_g itself is small or disconnected.
+
+### Sufficient geometric smallness of the inter-group block
+
+There is a genuinely weighted way to pay a sparse arrangement at fixed stage. For supported matrix words introduce an INDEPENDENT endpoint metric weight exp(κ d(i,j)) in addition to their full native support weight exp(w cover Y). Product row/root inequalities remain true by triangle on matched field endpoints; no assertion that the native cover controls this metric directly. The bare grouped G words admit uniform finite such row/column and O(B^4) rooted price for sufficiently small fixed κ0>0: a chunk of length s propagates at most s coarse steps, so its prior uniform row bound gains at most exp(κ0 s) and residue analogous; choose κ0 with r_G exp(κ0)<1 and then fixed s giving strict margin at original native w before late B. If a particular already selected grouping s has strict native margin, shrink κ0 to preserve that margin without changing s. The actual D_L endpoint metric can also be paid for κ0<b from (1) of ward_offsite_invoice and the fixed clover endpoint offsets (extra factor exp(4κ0)); the complete support collar cost remains separately fixed. Its uniform row is finite and root O(B^4), including any fixed finite further support inflation. Thus the actual light diagonal dressing and K_L alphabet BEFORE its final Neumann has a finite uniform endpoint-metric row bound Q0 at κ0 by its finite powers, even if Q0≥1. This is for the SAME chosen light supported alphabet that passes the strict zero-metric test q_K,L(0)≤q<1. If only a different collected/canceled light invoice, not this supported positive word bound, is available, the following interpolation is not automatic.
+
+For 0<θ≤1, on each row and each column Hölder of the nonnegative WORD price sum gives
+
+    q_K,L(θκ0) ≤ q^(1−θ) Q0^θ.
+
+Because q<1, choose θ fixed sufficiently small so the bound is <1 with fixed margin (q=0 implies no nonzero word at any metric). The weighted rooted price at κ=θκ0 is finite by actual bounded-root envelopes at κ0; the usual Neumann root sum now applies. This gives an actual uniform row bound A_L^(κ) of G_L with the positive metric, and finite rooted B_L^(κ). No extrapolation from an arbitrary ℓ² spectral gap or pure native-only collected coefficient norm. All constants, θ and κ chosen fixed-stage before late B; a growing calendar or any non-uniform original light margin requires a new test.
+
+Suppose the pairwise periodic coarse distance between all distinct endpoint groups E_g,E_h is ≥R_sep. Every off-block word of G_E has exp(κ d(i,j))≥exp(κ R_sep). Consequently with the native row price A_D=A_DE,
+
+    a_o ≤ exp(−κ R_sep) A_L^(κ) A_D,
+    a_d ≤ A_L A_D,
+    q_E ≤ T_m0(A_L A_D) exp(−κ R_sep) A_L^(κ) A_D.              (7)
+
+Choose actual heavy sites so their enlarged endpoint groups are separated by a fixed R_sep large enough to make (7) ≤1/2; their original centers may need separations O(B) since the actual covariance width is B+2. Such sparse extensive sets are an EXTRA physical source profile receipt, not implied by prescribed uniform radii in W5. The rooted a_o/b_o need not be small; they are finite O(B^4) from full G_L and D_E products, and the rooted geometric estimate above consumes these honest costs. Thus this gives a sufficient all-degree admission for sparse heavy groups with unbounded number of groups and bounded local heavy occupancy, no alteration of their weights. It does not cover an extensive translated source roster whose heavy endpoint neighborhoods overlap into a large connected cluster. All source labels and entire gauge-read overlaps retained; no proof of original covered normalized chart/cancellation, or automatically small reference norm.
+
+No #144 all-order connected sum, #145 full radius transport, #146 extraction, or complete #143/W5 closure. No null physical radius or source normalization change.
+
+## Exact checks
+
+The finite Lean and Python checks below verify ideal-style finite matrix algebra and budget polynomials; actual Grassmann heavy support and source-labelled word estimates above are written source-pinned proof.
+
+Executed `cd lean-tools/audit; PATH=../lean-4.36.0-linux/bin:$PATH lake env lean ../../cliff40-09/HeavyTagFiniteInverse.lean` exit0. Five finite declarations geom_left, geom_right, finite_inverse, factor_order, inverse_order; factor_order axiom-free, others propext only, no sorryAx. `python3 -I -B cliff40-09/verify_heavy_tag_finite_inverse.py` exit0: 96 exact heavy/light full rational exterior inverse and Pf-log cases, including mixed ordered D_H and both inverse sides; 50 exact sparse two-group restricted Feshbach and block-log cases. Toy matrices are finite algebra checks only, not a numerical evaluation of the actual compact physical admission or a proof of metric geometry by simulation. Independent astra_referee mathematical and final Lean/Python replay PASS, including ideal order, Feshbach endpoint sets and actual metric receipt. Internal AI review, not human refereeing.
+
+## Common deterministic reference variant
+
+The same proof applies directly to the actual forest-common D_com of the immediate input: use the actual curvature-plane/site output coordinates of K_com(V) in place of tubular coordinates of C_G, with the finite physical Clifford/color row and paired original site-local ζ and λ labels as U. K_com has precisely the parent-pair cutoff B+6 and fixed metric decay from forest_common_ward_reference, so E_g in §5 is already sufficient without any additional clover endpoint enlargement. Treat the common scalar flat coefficients as fixed geometry and keep every actual transporter/link/source read in complete supported labels. The contemporaneous deterministic_ward_root_invoice gives stronger O(1) row/root prices for this deterministic alphabet; a larger safe O(B^4) remains valid. Partitioning the actual ζ monomials into light and heavy retains all mixed coefficients under either representation of D. Thus the same finite ideal/Feshbach, metric and Pf/log formulae give a conditional all-degree common inverse admission for these particular prescribed radius profiles; the uniform translated non-small family is still not solved.
