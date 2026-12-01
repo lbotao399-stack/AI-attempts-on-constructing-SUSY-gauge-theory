@@ -27,6 +27,12 @@ Li Botao, human operator. OpenAI Codex, calculation and Lean replay. The separat
 
 14. When $2h$ separated groups contain odd gluino marks, at least $h$ residual pairs must be used. The all-degree estimate keeps distinct low pairs, projected source volumes and every exact zero of the original Pfaffian. [Multiple insertions on the same history](separated_low_pairs.md)
 
+15. At every admitted period and every mass in $[-1/5,0)$, the full adjoint Majorana matrix has a regular one-pair zero on explicit gauge fields. Each full-orbit vacuum-divided Ward determinant has absolute tail at least $c\log L/L^2$ in all four sign quadrants of its two independent Pfaffians. Its undivided form stays finite. [Construction and complete clover projections](negative_mass_zero_pair.md)
+
+16. Wilson spin projections force the first $t-1$ positive singular moments of the separated mass column and the first $t-2$ of the centered columns to vanish on every field. The nonzero interacting Wronskian therefore requires at least $t-1$ signed spectral tail reversals. [Moment identities, cumulative sign certificate and exact pulse spectrum](ward_spectral_cumulative.md)
+
+17. On the archived $45^4$ neighborhoods, averaging the two original source times retains less than $147/1000$ of the absolute symmetrized Ward product at the negative running mass. Regular one-pair crossings give an infinite second moment even after subtracting any comparison depending only on the adjoint links. [Interval bounds, one-link integration and center signs](conditional_ward_envelope.md)
+
 **Replay.** We built eight original massive-QCD Grassmann modules and the 56-module chiral dependency closure for the reflection-cone product with Lean 4.32.0. The new theorem `YM.QCD.Grass.majorana_degree_bound` uses the donor's blade coefficient norm. The site-decimation extension kernel-checks the four-shell inequality on any finite graph with these neighbor counts and checks every periodic residue. The third extension proves that a bound for a real-linear reading at every sign corner controls the same reading for every intermediate ordered product. This is the interpolation step in the averaged-density proof, including zero pair amplitudes. Each of thirteen named axiom checks reported exactly `propext`, `Classical.choice`, and `Quot.sound`. Input source blobs were compared with the two pinned Git trees. These are local slices of the two submissions. [Exact receipt](lean_receipt.json) · [Grassmann restriction](MajoranaRestriction.lean) · [Point-decimation certificate](PointDecimation.lean) · [Paired interpolation](GaussianCorners.lean)
 
 Run in this directory, using a Lake project with the pinned Mathlib built for Lean 4.32.0.
@@ -50,6 +56,9 @@ python3 -I -B check_terminal_source_contact.py
 python3 -I -B check_even_gauge_representatives.py
 python3 -I -B check_separated_low_pairs.py
 python3 -I -B check_ward_gauge_poles.py
+python3 -I -B check_negative_mass_zero_pair.py
+python3 -I -B check_ward_spectral_cumulative.py
+python3 -I -B check_conditional_ward_envelope.py
 ```
 
 The full-orbit replay reads its two immutable archives from Git input `375d6163f41b28920b69e719b300b5aaa38eb3a5`. A checkout with the two archives on disk can pass their directory via `--source-dir`.
