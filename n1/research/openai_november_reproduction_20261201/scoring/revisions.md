@@ -1,5 +1,9 @@
 # Revisions
 
+## 2.0.0-draft.3 (2026-12-01)
+
+- Add X3b as a named diagnostic for a nontrivial native odd continuum sector. The strict subpole proof excludes that supplier under its own cofinal hypotheses, while leaving the massless critical regime open. No acceptance criterion, weight, or historical score changes. The X3 gate remains open.
+
 ## 2.0.0-draft.2 (2026-12-01)
 
 - Split X4a into X4a (finite native supplier) and X4b (graded continuum limit and separate contact control). A native finite proof and exact obstruction show why an auxiliary positivity donor is not mandatory and literal fixed-slice positivity is not a valid acceptance test. X4a is closed only at the stated finite scope; X4b and parent X4 remain open. No old acceptance predicate, weight or full target changes.

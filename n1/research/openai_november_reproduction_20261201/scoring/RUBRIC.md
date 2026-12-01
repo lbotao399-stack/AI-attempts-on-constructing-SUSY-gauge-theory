@@ -1,4 +1,4 @@
-# Continuum-existence rubric v2.0.0-draft.2
+# Continuum-existence rubric v2.0.0-draft.3
 
 **Active for the November-to-SYM campaign; proposed, not merged, as a canonical map revision.** Target: one interacting untwisted 4d N=1 SU(2) SYM on the original Wilson–Majorana route, with complete physical sources, local positive reconstruction, four real supercharges and their algebra, and a supersymmetric vacuum in a specified sector. The target is unchanged; the order in which we measure progress is new.
 
@@ -18,6 +18,10 @@ These are **marginal coverage counts** on a pinned ledger, not claims of depende
 ## X4 after the fixed-plane contact obstruction
 
 The mandated supplier is now native: original Wilson–Majorana transfer gives a finite positive Gram for supported mixed-parity tests, and a clover block can touch the near plane at gauge endpoints. A literal fermion collision on the fixed plane can instead give a **negative determinant even for even tests**; its contact is not the positive-time transfer limit. See the [exact obstruction](../finite_interfaces/literal_fixed_slice_contact_obstruction.md) and [near-cut extension](../finite_interfaces/near_cut_electric_clover_gram.md). Take the common UV/volume limit on the usual positive-time supported graded test family. Treat any needed boundary extension as a separate contact-controlled statement, not as positivity of the literal fixed-slice algebra. An auxiliary normalized comparison is still available if useful, not a required step on this route. X4 as a continuum gate is open.
+
+## X3: distinguish a convergent gauge sector from a nontrivial SYM witness
+
+On the stated cofinal isotropic torus sequence, the strict subpole bounds of #53 imply superpolynomial vanishing for [separated words with a local odd source slot](../continuum/x3_subpole_odd_source_cauchy.md), even after fixed polynomial field rescalings. The proof uses decay of the original inverse on the good event and undivided complementary coefficients on its exceptional set; it does not silently change to a massive positive comparison. Such convergence earns no credit toward nontrivial propagation of a gluino-bearing local operator or supercurrent. On the intended massless trajectory, track an explicit nonzero renormalized odd norm at positive physical separation; contacts, weak plaquette normalization, or a positive Gram that vanishes in the limit are not substitutes. No obstruction to a distinct critical trajectory is claimed.
 
 ## How an improvement is recorded
 

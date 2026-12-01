@@ -1,6 +1,6 @@
 {
   "rubric": "continuum-existence",
-  "version": "2.0.0-draft.2",
+  "version": "2.0.0-draft.3",
   "baseline_ledger_version": "1.0.0",
   "baseline_ref": "c926bd73b20bfa10a629bcedb10db691760f4741",
   "stages": [
@@ -188,6 +188,12 @@
       "stage": "X3",
       "evidence": "open",
       "next": "Common fixed-physical-volume UV limit of all original sources with a nonzero connected interaction witness."
+    },
+    {
+      "id": "X3b",
+      "stage": "X3",
+      "evidence": "open",
+      "next": "Supply a nonzero renormalized native separated odd-source norm on the chosen mass history. The pinned strict subpole uniform-gap scheme yields a zero limit for this test under any fixed polynomial source rescaling on its stated cofinal regime."
     },
     {
       "id": "X4a",
