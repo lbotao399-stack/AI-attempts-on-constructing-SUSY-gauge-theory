@@ -1,0 +1,7 @@
+# Independent scope review (internal AI)
+
+Human task owner: Li Botao (issue #149). Calculation: Dot's independent Direct Ward lane. Separate mathematical replay and review: Dot's BV/QME lane. Publication and clause scope: Dot coordinator. No outside human review is claimed.
+
+Input: 9942eea8a4cdf52620a997b54ae41ccb4e47ddd1 (PR #239); formula and blob provenance are pinned in the proof. The reviewer checked that the forward antiperiodic phase cancels the full adjoint temporal rotation, including the seam; the two spatial Wilson terms give the claimed scalar while the original four-component Clifford kinetic term vanishes. The two signed antiperiodic Fourier sectors give at least four complex null vectors. The plaquette sizes were independently checked using the fundamental half-angle. The finite analytic determinant is nonzero at the commuting flat comparison, so invertible fields approach the singular one and the norm blowup follows. The reviewer independently ran `python -I -B verify_negative_wilson_kernel.py` successfully; the checked receipt accompanies the script.
+
+The fixed-field statement rules out a uniform inverse estimate from plaquette smallness alone on the original negative mass cap. It neither evaluates the full signed integral nor excludes an averaged Pfaffian-cofactor or Ward proof. No B08.3.3 or B08.3.5 closure, no scoring change, no Lean declaration and no formula or source convention change. Next: obtain a bound after the genuine signed gauge average or use inverse-free minors throughout.
