@@ -9,6 +9,8 @@ Li Botao, human operator. OpenAI Codex, calculation and Lean replay. The separat
 
 5. At homogeneous mass $m\ge-\lambda_h/2$, the signed thermal denominator bounds the integrated norm of all remaining Majorana coefficients after retaining any fixed superset of the side-$h$ site lattice. The entire source sector with at least four fifths of its coordinates inserted has total variation at most $(24/25)^{3|Q|/5}$, where $Q$ is the retained set. The original signed Ward derivatives reduce to repeated mass insertions on translated retained site sets. [Pressure and sources](signed_retained_pressure.md) · [Independent norm review](coarse_volume_norm_review.md) · [Ward derivatives](retained_ward_derivatives.md)
 
+6. For the actual composed ratio-three fermion average, the signed normalized integral of the full output coefficient norm is less than $85^{6(N/3)^4}$ on the first mass cap. At deeper admitted coordinate spacings the bound specifies its dependence on the gap and on all source contacts. [Averaged density and singular-root proof](averaged_signed_source_norm.md)
+
 **Replay.** We built eight original massive-QCD Grassmann modules and the 56-module chiral dependency closure for the reflection-cone product with Lean 4.32.0. The new theorem `YM.QCD.Grass.majorana_degree_bound` uses the donor's blade coefficient norm. The site-decimation extension kernel-checks the four-shell inequality on any finite graph with these neighbor counts and checks every periodic residue. Each of twelve named axiom checks reported exactly `propext`, `Classical.choice`, and `Quot.sound`. Input source blobs were compared with the two pinned Git trees. These are local slices of the two submissions. [Exact receipt](lean_receipt.json) · [Grassmann restriction](MajoranaRestriction.lean) · [Point-decimation certificate](PointDecimation.lean)
 
 Run in this directory, using a Lake project with the pinned Mathlib built for Lean 4.32.0.
@@ -23,6 +25,7 @@ python3 -I -B check_winding.py
 python3 -I -B check_retained_pressure.py
 python3 -I -B review_retained_coefficient_norm.py
 python3 -I -B check_retained_ward_derivatives.py
+python3 -I -B check_averaged_signed_norm.py
 ```
 
 The next B08 estimate is the denominator-relative error for signed and marked marginals on one interacting mass trajectory with the original temporal seam. The local fermion elimination leaves this denominator and the physical mass response in the retained gauge–Majorana integral.
