@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "map_version": "1.5.0",
-  "assessment_date": "2026-11-28",
-  "assessment_timezone": "America/Los_Angeles",
+  "assessment_date": "2026-12-01",
+  "assessment_timezone": "Asia/Shanghai",
   "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
   "assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b",
   "assessed_main_tree": "eb28d7d985eb3724cf172346bd955c5c7554e3be",
@@ -842,6 +842,49 @@
         "commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
         "state_at_assessment": "open"
       }
+    },
+    {
+      "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "previous_assessment": "80ba80251af119744882c3d0d9b95518dbade0b6",
+      "change_type": "reviewed_existing_positive_endpoint_supplier_new_proof",
+      "summary": "Unchanged map1.5.0 accepts exactly Wilson B08.3.4 from the separately reviewed complete all-coefficient endpoint construction. Exact prior1011/25 plus new1/25 equals1012/25=40.48. Accounting-only increment0; native25/26, all86 atomic weights and criteria, historical records and all other statuses remain. The original small critical cap remains mandatory for B08.3.5; the negative supplier, admissible tuning, interacting trajectory and critical-source identification remain open.",
+      "route_point_deltas_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 1,
+          "denominator": 25
+        }
+      },
+      "accounting_only_point_deltas_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        }
+      },
+      "completed_route_atoms": [
+        "wilson_majorana:B08.3.4"
+      ],
+      "completed_conjunctions_without_extra_credit": [],
+      "previous_current_pr_evidence": {
+        "pull_request": 239,
+        "commit": "38a2fa6955acf2749efdc01bd12a8e0d4ea0123f",
+        "state_at_assessment": "open"
+      }
     }
   ],
   "evidence_branches": [
@@ -975,6 +1018,12 @@
       "pull_request": 166,
       "commit": "5e00d7b396f2292603f10d290053175e56e2f2a2",
       "state_at_assessment": "open"
+    },
+    {
+      "pull_request": 239,
+      "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "state_at_assessment": "open",
+      "branch": "work/149-bv-two-gap-20261129"
     }
   ],
   "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with a complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
@@ -9317,6 +9366,86 @@
       "pull_request": 166,
       "kind": "proof_note",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7e9f165bab5eae628409d158ba6c9ec9f38cc2ce/n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/complete_current_transport_limit.md"
+    },
+    {
+      "id": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1:n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/mass/complete_heavy_mass_polynomial_margin.md",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/mass/complete_heavy_mass_polynomial_margin.md",
+      "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "blob_sha": "0178745115361ae7ba320b086b4eeb1d8d71af35",
+      "availability": "open_pull_request",
+      "pull_request": 239,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9942eea8a4cdf52620a997b54ae41ccb4e47ddd1/n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/mass/complete_heavy_mass_polynomial_margin.md"
+    },
+    {
+      "id": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1:n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/construction_manifest.json",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/construction_manifest.json",
+      "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "blob_sha": "a220d46f9b2b9331fda57c727d194036b121e7f4",
+      "availability": "open_pull_request",
+      "pull_request": 239,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9942eea8a4cdf52620a997b54ae41ccb4e47ddd1/n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/construction_manifest.json"
+    },
+    {
+      "id": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1:n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/reviews/positive_endpoint_acceptance_review.md",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/reviews/positive_endpoint_acceptance_review.md",
+      "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "blob_sha": "93b37d75f2dab1e137404f4ec57ec219584e2327",
+      "availability": "open_pull_request",
+      "pull_request": 239,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9942eea8a4cdf52620a997b54ae41ccb4e47ddd1/n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/reviews/positive_endpoint_acceptance_review.md"
+    },
+    {
+      "id": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1:n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/reviews/acceptance_scope_and_mass_domain_audit.md",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/reviews/acceptance_scope_and_mass_domain_audit.md",
+      "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "blob_sha": "0219964d4bd2e6d3b3cd7f08fc4e4d1e06a0876b",
+      "availability": "open_pull_request",
+      "pull_request": 239,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9942eea8a4cdf52620a997b54ae41ccb4e47ddd1/n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/reviews/acceptance_scope_and_mass_domain_audit.md"
+    },
+    {
+      "id": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1:n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/reviews/positive_endpoint_acceptance_receipt.json",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/reviews/positive_endpoint_acceptance_receipt.json",
+      "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "blob_sha": "9bacbde7bf5ec7da604883f914b036d186808baa",
+      "availability": "open_pull_request",
+      "pull_request": 239,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9942eea8a4cdf52620a997b54ae41ccb4e47ddd1/n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/reviews/positive_endpoint_acceptance_receipt.json"
+    },
+    {
+      "id": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1:n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/reviews/independent_endpoint_implementation_review.md",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/reviews/independent_endpoint_implementation_review.md",
+      "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "blob_sha": "b8dcb536bf7368eb6483e4477bac786f090760c7",
+      "availability": "open_pull_request",
+      "pull_request": 239,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9942eea8a4cdf52620a997b54ae41ccb4e47ddd1/n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/reviews/independent_endpoint_implementation_review.md"
+    },
+    {
+      "id": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1:n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/mass/verify_explicit_positive_endpoint.py",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/mass/verify_explicit_positive_endpoint.py",
+      "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "blob_sha": "7e5223558fd205a12b48d6ff5edfa1db7566bda5",
+      "availability": "open_pull_request",
+      "pull_request": 239,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9942eea8a4cdf52620a997b54ae41ccb4e47ddd1/n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/mass/verify_explicit_positive_endpoint.py"
+    },
+    {
+      "id": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1:n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/mass/explicit_positive_endpoint_receipt.json",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/mass/explicit_positive_endpoint_receipt.json",
+      "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "blob_sha": "4ed3f1900a891644761242cb9e0266b1dc0d4f39",
+      "availability": "open_pull_request",
+      "pull_request": 239,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9942eea8a4cdf52620a997b54ae41ccb4e47ddd1/n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/mass/explicit_positive_endpoint_receipt.json"
     }
   ],
   "milestones": [
@@ -14116,15 +14245,64 @@
                   "next_action": "Prove this full actual physical supplier on the common declared family or supply a complete alternative original B08.3 proof."
                 },
                 "wilson_majorana": {
-                  "status": "open",
-                  "closure_note": "No inspected evidence proves the positive signal on the prescribed interacting running family at every required cutoff.",
-                  "closure_evidence": [],
-                  "hypothesis_checks": [],
-                  "excluded_claims": [
-                    "No actual tuning, endpoint sign, critical trajectory, renormalized source identification or general-theta score."
+                  "status": "complete",
+                  "closure_note": "The separately reviewed complete-polynomial construction supplies an explicit integer upper mass with a strictly positive original physical numerator for every N>=36 divisible by3, t=N/3 and g_N squared=1/log N. All lower coefficients are bounded; the inherited highest coefficients are explicitly attributed. The same original law, complete sources and both independent histories are retained. This closes only the existing positive-side supplier with unchanged weight1/25.",
+                  "closure_evidence": [
+                    {
+                      "source": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1:n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/mass/complete_heavy_mass_polynomial_margin.md",
+                      "sections": "Complete stated theorem, construction, checks and review scope",
+                      "scope": "Complete original source-circle bounds, every polynomial coefficient, explicit integer endpoint and strict actual numerator and determinant margins for every required cutoff."
+                    },
+                    {
+                      "source": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1:n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/construction_manifest.json",
+                      "sections": "Complete stated theorem, construction, checks and review scope",
+                      "scope": "One fixed coupling and common auxiliary interval for both sign children; original critical cap retained separately."
+                    },
+                    {
+                      "source": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1:n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/reviews/positive_endpoint_acceptance_review.md",
+                      "sections": "Complete stated theorem, construction, checks and review scope",
+                      "scope": "Distinct mathematical and unchanged-criterion acceptance of exactly Wilson B08.3.4; every other atom and native route retains its prior status."
+                    },
+                    {
+                      "source": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1:n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/reviews/acceptance_scope_and_mass_domain_audit.md",
+                      "sections": "Complete stated theorem, construction, checks and review scope",
+                      "scope": "Literal acceptance and mass-domain audit: the wider auxiliary upper side does not replace the original small-cap critical/residual requirement."
+                    },
+                    {
+                      "source": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1:n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/reviews/positive_endpoint_acceptance_receipt.json",
+                      "sections": "Complete stated theorem, construction, checks and review scope",
+                      "scope": "Exact binding of proof, checker, receipt, construction and scientific reviews; accepted increment 1/25 without duplicate inherited credit."
+                    },
+                    {
+                      "source": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1:n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/reviews/independent_endpoint_implementation_review.md",
+                      "sections": "Complete stated theorem, construction, checks and review scope",
+                      "scope": "Distinct implementation review and read-only exact replay; analytic acceptance is separately attributed."
+                    },
+                    {
+                      "source": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1:n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/mass/verify_explicit_positive_endpoint.py",
+                      "sections": "Complete stated theorem, construction, checks and review scope",
+                      "scope": "Two primary exact finite groups: complete source rows and paired Wilson hopping, then coefficient-budget and endpoint-margin arithmetic."
+                    },
+                    {
+                      "source": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1:n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/mass/explicit_positive_endpoint_receipt.json",
+                      "sections": "Complete stated theorem, construction, checks and review scope",
+                      "scope": "Frozen exact finite checks with all four spinor outputs and original input pins; no physical gauge integration or finite substitution for the all-cutoff theorem."
+                    }
                   ],
-                  "remaining_condition": "No inspected evidence proves the positive signal on the prescribed interacting running family at every required cutoff.",
-                  "next_action": "Prove this full actual physical supplier on the common declared family or supply a complete alternative original B08.3 proof."
+                  "hypothesis_checks": [
+                    "Both sign children use one declared common interval [-1/2592,m_N^+] with m_N^+=1+2*24^(12*N^4)*N^(192*N^4)*(416*N)^(4*N/3), fixed K0=1 and the same original logarithmic coupling. The lower-side sign remains open.",
+                    "The original signed partition is strictly positive on the entire common auxiliary interval. No separately prescribed physical output coupling is part of this declared family.",
+                    "Complete source-row bounds on |m|=16 control every original numerator and determinant coefficient. The resulting strict margins hold at every required cutoff, including the finite prefix.",
+                    "All original gauge and Majorana fields, four spinor outputs, six clover planes and four leaves, thermal images, original normalization and both independent integrated histories remain.",
+                    "The auxiliary upper endpoint does not replace the original critical/residual cap [-1/2592,1/2592]. B08.3.3, B08.3.5, B08.4 and B08.5 remain incomplete.",
+                    "The inherited highest-coefficient theorem receives no second award. The complete explicit endpoint is the first closure of this previously uncredited atom under unchanged map1.5.0."
+                  ],
+                  "excluded_claims": [
+                    "No lower-side sign, critical mass in the original cap, controlled N-scaled physical residual, interior common-root exclusion, compatible interacting trajectory, critical-source identification, prescribed output-coupling solution or general-theta completion.",
+                    "No completion of original B08.3 or B08; no additional award for the three auxiliary current-form notes, inherited coefficient theorem or repeated finite checks."
+                  ],
+                  "remaining_condition": "",
+                  "next_action": "Establish the complete lower sign on the same declared family and an admissible critical/residual witness in the original cap, or prove the unchanged full original tuning alternative."
                 }
               }
             },
@@ -23849,7 +24027,7 @@
       ]
     }
   ],
-  "review_scope": "Scope review of pinned repository arguments and their hypotheses, with separate independent reviews of every new closing packet. The stage-30 review corrected common complex-chart source constants, canonical/oriented Berezin normalization, thermal coordinate-group assumptions, and the distinction between generic skew kernels and the actual bare-zero Wilson kernel. Exact finite checks verify only their executed identities. External analytic inputs are explicit and were not all re-proved. No external human refereeing or formal proof certification is claimed. The stage-35 review accepts only the nonnegative-bare-mass Wilson E03 and E05 packets. It separately checks the first-step cluster scope, actual free fermion locality, full source saturation and the two probe obstructions. The recorded thin-edge obstruction is strengthened to all closed Wilson currents; it prevents an unsupported all-step C11 inference. Exact finite programs are replayed only for their declared algebraic claims. The follow-up separately accepts Wilson B10 structural compatibility and the complete curved-background C11 component. Reviews check full normalization, all winding paths and finite volumes, connected support after nonlinear mean substitution, the complete Gaussian determinant, coefficientwise Majorana Gram bounds, source radii and the exact product-measure cluster application. At that stage, C07/C12/C14 remained partial and C15-C18 remained open at their existing scope. Intermediate flat-chart and 33-point audits are preserved as historical inputs and superseded only by the explicitly reviewed curved theorem. The stage40 continuation has separately attributed AI reviews of compact coercivity, positive cuts, complete quartic/source identities, an independently different rational calculation of all 495 coefficients, forest transformation, complete GOOD extraction and positive-reference/global-chart scope. A finite-torus path-symmetry issue and the full coarse-coefficient support in the chart counterexample were corrected during review. The stage40 bounded results remained partial under the unchanged acceptance criteria. The PR 36 complete quartic and final scope reviews support the existing C07 point, now published mechanically. The locality continuation has separate AI reviews of the full compact curvature reference and inverse atoms, complete source compensation, real local support, analytic soft-weight tails, mark-independent weighted product contraction and conditional 68-channel extraction. Full analytic compact joining and later-depth compensated physical membership remain open; C12/C13 receive zero additional credit. The independently reviewed PR35 connected compact C07 proof is retained alongside the canonical PR36 and locality packets. Its integration preserves the native-original C09 assessment and the finite-torus reflection obstruction from canonical commit3a1ef24ce9aa14136449c3935b159c9be1332f9c. No duplicate C07 point is assigned. The C13 continuation has two independent actual coarse-analytic assembly reviews, a full-output extraction review, a separate cover-template review, a direct Ward/large-gauge review and a frozen-clause audit. The old atomwise-invariant extraction is explicitly conditional and is not the physical closure. Two different exact programs check the finite gauge test matrix, including its fourth-order orientation-odd response; those calculations do not certify the analytic theorem. Only C13 gains two Wilson points, at its explicit complete first-step scope. C12 scale work and C15/C16 remain separate and uncredited. The final C12 continuation has two complete-component assembly reviews, two independent exact-history reviews, separately reviewed scalar/Majorana/forest inputs and a frozen-clause scope audit. The same actual input class is nonempty at every depth and includes the exact stabilizing correction. Its local complement and explicit scale sums use the existing C11 norm, while the true global tagged history uses C10 without substituting a local chart bound. The concurrent fixed-relative-coordinate kernel pole is preserved and checked against the guarded construction. Only C12 gains two Wilson points, reaching40 with all criteria unchanged. C14 critical physical-source normalization, C15 actual next-input closure and C16 physical tuning remain separate. Concurrent PR65, merged into canonical8b2f2e4e158e95b70745e02cf91e2926d3805a96, contributes its complete25-file compact-map/source-joining packet and immutable evidence unchanged. Its prior partial C12/C13 assessment remains in the historical update records; the independently reviewed PR35 closure is the current status. Its original review record follows: The compact-joining continuation has separately attributed AI reviews of the normalized changing compact reference, actual cross-cell obstruction, complete strong-source forest and rooted sum, corrected positive-reference moments and scalar budget, exact radial/shear and finite-depth compact changes, full Haar Jacobians, and the Cayley pole. The integration review corrected a summary prefactor omission while retaining the complete reference multiplier. The core forest overlap with PR52 is explicitly attributed. All source degrees and finite check scopes remain explicit. The physical mixed joining and later-family hypotheses remain open; all completion statuses and scores are unchanged. The complete-interface packet at 41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a was independently reviewed by the GPT-6 Astra Pro scope-review and coordinating agents, each outside their authored results. Its conditional and algebraic C14/C15 progress preserves all criteria and statuses; no new completion credit is assigned. The Issue83 packet at ca4c1a29a649893923487212a70d5de458fe7ffa has a separate GPT-6 Astra Pro mathematical scope review, independent exact replays, and an explicitly bounded counterexample statement. The preliminary 9^4 basis-dependent diagnostic was rejected and replaced by the original-basis 12^4 rational certificate before acceptance. Its complete-source and thermal examples retain their actual domains; the abstract transfer example is not identified with Wilson dynamics. No milestone criterion or route record changes. The B08 running-domain packet at f93e673a00254e362fda297b2ba8ff8b993837d1 has distinct internal AI analytic, scientific-conjunction, recursive-accounting and integration reviews. Only the original Wilson simultaneous finite-domain leaf B08.2.1 is accepted for one new tenth. All absolute critical-domain conditioning, actual tuning, compatible trajectory and source/locality obligations retain their prior status. Complete current faithfulness and polynomial absolute responses are separately reviewed supporting results without additional credit. No external human refereeing or formal proof verification is claimed. The absolute-anchor packet at 5e00d7b396f2292603f10d290053175e56e2f2a2 has distinct internal AI analytic, criterion and implementation reviews. Only the newly quantified absolute calibration is credited as B08.2.2.1. Candidate intervals do not locate actual critical masses. The complete theta-interface source estimates are supporting unscored results. No external human refereeing or formal proof verification is claimed. The map 1.4.0 refinement has a distinct scientific-conjunction and nonoverlap review and a separate implementation review. It recognizes two earlier proved obligations for 1/50 accounting-only credit. No original acceptance, prior route record or previous proof credit is replaced. Actual tuning remains open and new supporting calculations receive no additional completion credit.",
+  "review_scope": "Scope review of pinned repository arguments and their hypotheses, with separate independent reviews of every new closing packet. The stage-30 review corrected common complex-chart source constants, canonical/oriented Berezin normalization, thermal coordinate-group assumptions, and the distinction between generic skew kernels and the actual bare-zero Wilson kernel. Exact finite checks verify only their executed identities. External analytic inputs are explicit and were not all re-proved. No external human refereeing or formal proof certification is claimed. The stage-35 review accepts only the nonnegative-bare-mass Wilson E03 and E05 packets. It separately checks the first-step cluster scope, actual free fermion locality, full source saturation and the two probe obstructions. The recorded thin-edge obstruction is strengthened to all closed Wilson currents; it prevents an unsupported all-step C11 inference. Exact finite programs are replayed only for their declared algebraic claims. The follow-up separately accepts Wilson B10 structural compatibility and the complete curved-background C11 component. Reviews check full normalization, all winding paths and finite volumes, connected support after nonlinear mean substitution, the complete Gaussian determinant, coefficientwise Majorana Gram bounds, source radii and the exact product-measure cluster application. At that stage, C07/C12/C14 remained partial and C15-C18 remained open at their existing scope. Intermediate flat-chart and 33-point audits are preserved as historical inputs and superseded only by the explicitly reviewed curved theorem. The stage40 continuation has separately attributed AI reviews of compact coercivity, positive cuts, complete quartic/source identities, an independently different rational calculation of all 495 coefficients, forest transformation, complete GOOD extraction and positive-reference/global-chart scope. A finite-torus path-symmetry issue and the full coarse-coefficient support in the chart counterexample were corrected during review. The stage40 bounded results remained partial under the unchanged acceptance criteria. The PR 36 complete quartic and final scope reviews support the existing C07 point, now published mechanically. The locality continuation has separate AI reviews of the full compact curvature reference and inverse atoms, complete source compensation, real local support, analytic soft-weight tails, mark-independent weighted product contraction and conditional 68-channel extraction. Full analytic compact joining and later-depth compensated physical membership remain open; C12/C13 receive zero additional credit. The independently reviewed PR35 connected compact C07 proof is retained alongside the canonical PR36 and locality packets. Its integration preserves the native-original C09 assessment and the finite-torus reflection obstruction from canonical commit3a1ef24ce9aa14136449c3935b159c9be1332f9c. No duplicate C07 point is assigned. The C13 continuation has two independent actual coarse-analytic assembly reviews, a full-output extraction review, a separate cover-template review, a direct Ward/large-gauge review and a frozen-clause audit. The old atomwise-invariant extraction is explicitly conditional and is not the physical closure. Two different exact programs check the finite gauge test matrix, including its fourth-order orientation-odd response; those calculations do not certify the analytic theorem. Only C13 gains two Wilson points, at its explicit complete first-step scope. C12 scale work and C15/C16 remain separate and uncredited. The final C12 continuation has two complete-component assembly reviews, two independent exact-history reviews, separately reviewed scalar/Majorana/forest inputs and a frozen-clause scope audit. The same actual input class is nonempty at every depth and includes the exact stabilizing correction. Its local complement and explicit scale sums use the existing C11 norm, while the true global tagged history uses C10 without substituting a local chart bound. The concurrent fixed-relative-coordinate kernel pole is preserved and checked against the guarded construction. Only C12 gains two Wilson points, reaching40 with all criteria unchanged. C14 critical physical-source normalization, C15 actual next-input closure and C16 physical tuning remain separate. Concurrent PR65, merged into canonical8b2f2e4e158e95b70745e02cf91e2926d3805a96, contributes its complete25-file compact-map/source-joining packet and immutable evidence unchanged. Its prior partial C12/C13 assessment remains in the historical update records; the independently reviewed PR35 closure is the current status. Its original review record follows: The compact-joining continuation has separately attributed AI reviews of the normalized changing compact reference, actual cross-cell obstruction, complete strong-source forest and rooted sum, corrected positive-reference moments and scalar budget, exact radial/shear and finite-depth compact changes, full Haar Jacobians, and the Cayley pole. The integration review corrected a summary prefactor omission while retaining the complete reference multiplier. The core forest overlap with PR52 is explicitly attributed. All source degrees and finite check scopes remain explicit. The physical mixed joining and later-family hypotheses remain open; all completion statuses and scores are unchanged. The complete-interface packet at 41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a was independently reviewed by the GPT-6 Astra Pro scope-review and coordinating agents, each outside their authored results. Its conditional and algebraic C14/C15 progress preserves all criteria and statuses; no new completion credit is assigned. The Issue83 packet at ca4c1a29a649893923487212a70d5de458fe7ffa has a separate GPT-6 Astra Pro mathematical scope review, independent exact replays, and an explicitly bounded counterexample statement. The preliminary 9^4 basis-dependent diagnostic was rejected and replaced by the original-basis 12^4 rational certificate before acceptance. Its complete-source and thermal examples retain their actual domains; the abstract transfer example is not identified with Wilson dynamics. No milestone criterion or route record changes. The B08 running-domain packet at f93e673a00254e362fda297b2ba8ff8b993837d1 has distinct internal AI analytic, scientific-conjunction, recursive-accounting and integration reviews. Only the original Wilson simultaneous finite-domain leaf B08.2.1 is accepted for one new tenth. All absolute critical-domain conditioning, actual tuning, compatible trajectory and source/locality obligations retain their prior status. Complete current faithfulness and polynomial absolute responses are separately reviewed supporting results without additional credit. No external human refereeing or formal proof verification is claimed. The absolute-anchor packet at 5e00d7b396f2292603f10d290053175e56e2f2a2 has distinct internal AI analytic, criterion and implementation reviews. Only the newly quantified absolute calibration is credited as B08.2.2.1. Candidate intervals do not locate actual critical masses. The complete theta-interface source estimates are supporting unscored results. No external human refereeing or formal proof verification is claimed. The map 1.4.0 refinement has a distinct scientific-conjunction and nonoverlap review and a separate implementation review. It recognizes two earlier proved obligations for 1/50 accounting-only credit. No original acceptance, prior route record or previous proof credit is replaced. Actual tuning remains open and new supporting calculations receive no additional completion credit. The 1 December2026 distinct internal AI review accepts the complete explicit original positive endpoint under the existing B08.3.4 criterion. It audits every coefficient, the full source-circle constants, every required cutoff, the common auxiliary interval and the unchanged small-cap critical requirement. Only this previously uncredited atom gains1/25; inherited coefficient results and auxiliary current-form notes gain0. The mathematical acceptance and exact implementation reviews remain separately attributed; no external human refereeing or formal certification is claimed.",
   "scoring_revision": {
     "from_map_version": "1.4.0",
     "to_map_version": "1.5.0",

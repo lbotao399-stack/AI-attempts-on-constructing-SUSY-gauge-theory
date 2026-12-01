@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "review_type": "distinct internal AI scope and exact-accounting review",
+  "reviewer": {
+    "human_operator": "Li Botao",
+    "system": "ChatGPT",
+    "model": "GPT-6 Astra Pro",
+    "agent": "/root/acceptance_new",
+    "distinct_from_scoring_author": true,
+    "external_human_refereeing": false,
+    "formal_verification": false
+  },
+  "status": "accepted",
+  "date_utc": "2026-12-01",
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "input_commit": "38a2fa6955acf2749efdc01bd12a8e0d4ea0123f",
+  "canonical_input_ledger_blob": "907edb7ca9bf348b5ca547bb87503470527a657d",
+  "proof_commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+  "proof_pull_request": 239,
+  "live_proof_pull_request_head_independently_verified": true,
+  "proof_pull_request_state": "open",
+  "proof_pull_request_merged": false,
+  "map_version": "1.5.0",
+  "accepted_atom": "wilson_majorana:B08.3.4",
+  "reviewed_input_score": "1011/25",
+  "new_completion_credit": "1/25",
+  "accounting_only_credit": "0",
+  "reviewed_output_score": "1012/25",
+  "reviewed_input_decimal": "40.44",
+  "reviewed_output_decimal": "40.48",
+  "native_original_score": "25",
+  "native_corners_score": "26",
+  "main_only_scores_unchanged": true,
+  "milestone_count": 75,
+  "atomic_gate_count": 86,
+  "total_weight": "100",
+  "scoring_manager_git_blob": "5b326588756e9e55bf84574b1714de67e43c4e61",
+  "comparison": {
+    "exactly_one_route_record_changed": "wilson_majorana:B08.3.4",
+    "all_other_route_records_preserved": true,
+    "all_acceptance_and_route_acceptance_clauses_preserved": true,
+    "all_atomic_weights_preserved": true,
+    "all_category_budgets_preserved": true,
+    "full_original_map_revision_preserved": true,
+    "full_scoring_revision_history_preserved": true,
+    "old_evidence_record_count": 823,
+    "new_evidence_record_count": 831,
+    "old_evidence_unchanged_prefix": true,
+    "new_evidence_additions": 8,
+    "old_assessment_history_unchanged_prefix": true,
+    "later_assessment_updates_added": 1,
+    "old_evidence_branches_unchanged_prefix": true,
+    "old_review_scope_unchanged_prefix": true,
+    "restoring_one_route_record_and_allowed_metadata_recovers_entire_frozen_ledger": true,
+    "input_and_candidate_manager_validation_errors": [],
+    "all_generated_products_match_unchanged_manager": true,
+    "refinement_document_only_change": "B08.3.4 current table status open to complete",
+    "no_candidate_ledger_or_scientific_file_edited_by_reviewer": true
+  },
+  "allowed_top_level_metadata_changes": [
+    "assessment_date",
+    "assessment_timezone",
+    "evidence append",
+    "evidence_branches append",
+    "assessment_updates append",
+    "review_scope append"
+  ],
+  "retained_scientific_scope": {
+    "common_family": "Every integer N >= 36 divisible by 3; t=N/3; K0=1; g_N squared=1/log(N)",
+    "original_critical_mass_cap": "[-1/2592,1/2592]",
+    "original_critical_mass_cap_retained": true,
+    "larger_auxiliary_interval_replaces_critical_cap": false,
+    "negative_sign_still_unproved": true,
+    "critical_or_residual_witness_in_cap_still_unproved": true,
+    "common_root_exclusion_still_unproved": true,
+    "compatible_trajectory_still_unproved": true,
+    "critical_source_locality_identification_still_unproved": true,
+    "inherited_highest_coefficient_theorem_awarded_again": false,
+    "auxiliary_current_form_results_awarded_again": false,
+    "other_incomplete_atoms": [
+      "B08.3.3",
+      "B08.3.5",
+      "B08.4",
+      "B08.5"
+    ],
+    "original_B08_3_completed": false,
+    "original_B08_completed": false
+  },
+  "reviewed_scoring_files": [
+    {
+      "path": "n1/milestones/ledger.json",
+      "bytes": 1794937,
+      "sha256": "3f0e718b6c4952872e644d3fedf5c32d33482ec7ce6a31dec45548d2ddaecad4",
+      "git_blob": "054ebaff99a26dfeb422657887209afeaa043915"
+    },
+    {
+      "path": "n1/milestones/catalog.md",
+      "bytes": 1137929,
+      "sha256": "8079ea19d22424f97172cfa6bf548c0f0e5f2e669154b5992285713d78718a69",
+      "git_blob": "4f9b1d5eae96674ed677d5a1d0f54e9fd591e922"
+    },
+    {
+      "path": "n1/milestones/assessment.json",
+      "bytes": 21084,
+      "sha256": "8a8a3f2672dc727bda70412fe01a98e38be4e305dd755c43780cecd7716cf642",
+      "git_blob": "e253fdda1645619f74d8a6841bd0f99ff0d7bf1a"
+    },
+    {
+      "path": "n1/milestones/README.md",
+      "bytes": 53333,
+      "sha256": "b2cc0de1125c9a727280e25a192b3f10d74084592b4b86d33583e8ef21e6aa6a",
+      "git_blob": "82a199f83a10c6f6e8bc35990dff1c9ebcccdee1"
+    },
+    {
+      "path": "n1/milestones/B08_refinement_1_5.md",
+      "bytes": 15412,
+      "sha256": "74a91168c9f302499c39997f39535c01d6f73a927b9d70b417b5dff03d6b07c4",
+      "git_blob": "dd9ae6c37cccec8f6570b3adf6d41a6132a37e27"
+    }
+  ],
+  "reviewed_output_assessment_git_blob": "e253fdda1645619f74d8a6841bd0f99ff0d7bf1a",
+  "scientific_packet_path": "n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201",
+  "independently_fetched_scientific_files": [
+    {
+      "path": "mass/complete_heavy_mass_polynomial_margin.md",
+      "bytes": 12506,
+      "sha256": "35fe0d6ed80a5c67c127a7fd123172029a08df5ce29b03d3144cbde90551b3e2",
+      "git_blob": "0178745115361ae7ba320b086b4eeb1d8d71af35",
+      "remote_bytes_equal_accepted_local": true
+    },
+    {
+      "path": "mass/verify_explicit_positive_endpoint.py",
+      "bytes": 19542,
+      "sha256": "ccb9446a57f7b04ade65e3955154b01ab4f00c9a558a50ebe2fcaeef5aa22a57",
+      "git_blob": "7e5223558fd205a12b48d6ff5edfa1db7566bda5",
+      "remote_bytes_equal_accepted_local": true
+    },
+    {
+      "path": "mass/explicit_positive_endpoint_receipt.json",
+      "bytes": 8025,
+      "sha256": "e85ef9c3408d1004110f17394c07bc1c2ccc294a19162481b2078ae1e7b76c00",
+      "git_blob": "4ed3f1900a891644761242cb9e0266b1dc0d4f39",
+      "remote_bytes_equal_accepted_local": true
+    },
+    {
+      "path": "construction_manifest.json",
+      "bytes": 2611,
+      "sha256": "87b64ac8f1352f02a901363639c394ccfba41f2e86998e54a0a4894c6d1a41ab",
+      "git_blob": "a220d46f9b2b9331fda57c727d194036b121e7f4",
+      "remote_bytes_equal_accepted_local": true
+    },
+    {
+      "path": "reviews/positive_endpoint_acceptance_review.md",
+      "bytes": 14698,
+      "sha256": "fb96da85c2ca90f23bcd1fc61c71dcb21b047be7b2621a87447cdde08bf7aa08",
+      "git_blob": "93b37d75f2dab1e137404f4ec57ec219584e2327",
+      "remote_bytes_equal_accepted_local": true
+    },
+    {
+      "path": "reviews/positive_endpoint_acceptance_receipt.json",
+      "bytes": 5978,
+      "sha256": "f8513964e71e9b42675ee21b4846969c4496af4877d994ece333e1e4cf11c633",
+      "git_blob": "9bacbde7bf5ec7da604883f914b036d186808baa",
+      "remote_bytes_equal_accepted_local": true
+    },
+    {
+      "path": "reviews/acceptance_scope_and_mass_domain_audit.md",
+      "bytes": 10873,
+      "sha256": "a99708360904ea831785436d65432aef1c5a39c818f5b59c663cb61a8f6f8146",
+      "git_blob": "0219964d4bd2e6d3b3cd7f08fc4e4d1e06a0876b",
+      "remote_bytes_equal_accepted_local": true
+    },
+    {
+      "path": "reviews/independent_endpoint_implementation_review.md",
+      "bytes": 7284,
+      "sha256": "8758764544b24eb3fd385be71ab78e7d9fd77a839ecab5a77cfca341e047138b",
+      "git_blob": "b8dcb536bf7368eb6483e4477bac786f090760c7",
+      "remote_bytes_equal_accepted_local": true
+    }
+  ],
+  "all_eight_new_evidence_records_match_fetched_git_blobs": true,
+  "remote_verification_method": "Fetch each complete file at the actual immutable proof commit; encode UTF-8; independently recompute byte length, SHA-256 and Git blob; compare against accepted local bytes and all candidate evidence records.",
+  "review_note": {
+    "path": "coordination/reviews/positive_endpoint_20261201/scope_and_accounting_review.md",
+    "bytes": 8890,
+    "sha256": "35dae1a95aec771494f6d1936369b719310fe9b2565d8fce400422a16b5e1890",
+    "git_blob": "4cdd8f02d651cd01511738b2da885d96a91a55b4"
+  },
+  "publication_boundary": {
+    "separate_scoring_contribution": true,
+    "claims_scoring_files_already_published": false,
+    "claims_merge_to_main": false,
+    "claims_coordination_pin_already_updated": false,
+    "scope": "The five exact scoring files and this review may be published as the bounded scoring contribution; unrelated scientific or criterion changes are not accepted by this review."
+  }
+}

@@ -28,7 +28,7 @@ Map1.5.0 preserves the full original B08.3 acceptance and one-fifth budget. The 
 | B08.3.1 | 1/100 | complete |
 | B08.3.2 | 1/100 | complete |
 | B08.3.3 | 4/100 | open |
-| B08.3.4 | 4/100 | open |
+| B08.3.4 | 4/100 | complete |
 | B08.3.5 | 8/100 | open |
 | B08.3.6 | 2/100 | complete |
 

@@ -1,21 +1,21 @@
 {
   "map_version": "1.5.0",
-  "assessment_date": "2026-11-28",
+  "assessment_date": "2026-12-01",
   "milestone_count": 75,
   "total_points": 100,
   "route_scores": {
     "native_original": 25,
     "native_corners": 26,
-    "wilson_majorana": 40.44
+    "wilson_majorana": 40.48
   },
   "main_only_route_scores": {
     "native_original": 20,
     "native_corners": 21,
     "wilson_majorana": 0
   },
-  "headline_score": 40.44,
+  "headline_score": 40.48,
   "main_only_headline_score": 21,
-  "cross_route_coverage": 40.44,
+  "cross_route_coverage": 40.48,
   "main_only_cross_route_coverage": 21,
   "categories": [
     {
@@ -38,7 +38,7 @@
       "scores": {
         "native_original": 1,
         "native_corners": 1,
-        "wilson_majorana": 8.44
+        "wilson_majorana": 8.48
       },
       "atomic_gate_count": 21
     },
@@ -129,8 +129,8 @@
     },
     "wilson_majorana": {
       "blocked": 0,
-      "complete": 43,
-      "open": 34,
+      "complete": 44,
+      "open": 33,
       "partial": 9
     }
   },
@@ -144,12 +144,12 @@
       "denominator": 1
     },
     "wilson_majorana": {
-      "numerator": 1011,
+      "numerator": 1012,
       "denominator": 25
     }
   },
   "headline_score_rational": {
-    "numerator": 1011,
+    "numerator": 1012,
     "denominator": 25
   },
   "assessment_state": "reviewed",
@@ -396,7 +396,7 @@
       "route_credit": {
         "native_original": 0,
         "native_corners": 0,
-        "wilson_majorana": 0.44
+        "wilson_majorana": 0.48
       },
       "route_credit_rational": {
         "native_original": {
@@ -408,7 +408,7 @@
           "denominator": 1
         },
         "wilson_majorana": {
-          "numerator": 11,
+          "numerator": 12,
           "denominator": 25
         }
       },
@@ -478,7 +478,7 @@
         "B08.3.4": {
           "native_original": "open",
           "native_corners": "open",
-          "wilson_majorana": "open"
+          "wilson_majorana": "complete"
         },
         "B08.3.5": {
           "native_original": "open",
@@ -602,7 +602,7 @@
           "route_credit": {
             "native_original": 0,
             "native_corners": 0,
-            "wilson_majorana": 0.04
+            "wilson_majorana": 0.08
           },
           "route_credit_rational": {
             "native_original": {
@@ -614,7 +614,7 @@
               "denominator": 1
             },
             "wilson_majorana": {
-              "numerator": 1,
+              "numerator": 2,
               "denominator": 25
             }
           },
@@ -637,7 +637,7 @@
             "B08.3.4": {
               "native_original": "open",
               "native_corners": "open",
-              "wilson_majorana": "open"
+              "wilson_majorana": "complete"
             },
             "B08.3.5": {
               "native_original": "open",
@@ -654,5 +654,47 @@
       }
     }
   },
-  "assessment_updates": []
+  "assessment_updates": [
+    {
+      "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "previous_assessment": "80ba80251af119744882c3d0d9b95518dbade0b6",
+      "change_type": "reviewed_existing_positive_endpoint_supplier_new_proof",
+      "route_point_deltas_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 1,
+          "denominator": 25
+        }
+      },
+      "accounting_only_point_deltas_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        }
+      },
+      "completed_route_atoms": [
+        "wilson_majorana:B08.3.4"
+      ],
+      "previous_current_pr_evidence": {
+        "pull_request": 239,
+        "commit": "38a2fa6955acf2749efdc01bd12a8e0d4ea0123f",
+        "state_at_assessment": "open"
+      }
+    }
+  ]
 }

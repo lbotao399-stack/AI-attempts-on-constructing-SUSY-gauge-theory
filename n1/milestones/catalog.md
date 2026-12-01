@@ -1,6 +1,6 @@
 # Complete milestone catalog
 
-**Map 1.5.0 · 75 milestones · 100 points · assessed 2026-11-28.**
+**Map 1.5.0 · 75 milestones · 100 points · assessed 2026-12-01.**
 
 Generated from [ledger.json](ledger.json). Read [the scoring and revision rules](workflow.md) and [the scope audit](scope_audit.md) before interpreting completion.
 
@@ -1084,7 +1084,7 @@ Closure evidence:
 |---|---|---:|---|
 | Native original | partial | 0/1 | Not closed |
 | Native four-corner | partial | 0/1 | Not closed |
-| Wilson–Majorana | open | 0.44/1 | Includes open pull-request evidence |
+| Wilson–Majorana | open | 0.48/1 | Includes open pull-request evidence |
 
 **Full credit requires:**
 
@@ -1941,7 +1941,7 @@ Supporting evidence:
 |---|---|---:|
 | Native original | open | 0/0.2 |
 | Native four-corner | open | 0/0.2 |
-| Wilson–Majorana | partial | 0.04/0.2 |
+| Wilson–Majorana | partial | 0.08/0.2 |
 
 **Retained non-atomic group:** its budget is distributed over the nested atoms below; the group adds no separate credit. Its original acceptance and route records remain in force.
 
@@ -2245,7 +2245,7 @@ Supporting evidence:
 |---|---|---:|
 | Native original | open | 0/0.04 |
 | Native four-corner | open | 0/0.04 |
-| Wilson–Majorana | open | 0/0.04 |
+| Wilson–Majorana | complete | 0.04/0.04 |
 
 **Full part acceptance:**
 
@@ -2295,13 +2295,31 @@ Next action: Prove this full actual physical supplier on the common declared fam
 - Apply every displayed child clause to the original full Wilson Ward condition and complete normalized source functional; retain the spatially periodic and temporally antiperiodic Majorana law, all clover leaves and both independent histories for products of integrated amplitudes.
 - A separately reviewed proof of every unchanged original B08.3 acceptance, scope and route-specific clause discharges this child directly. This includes a complete controlled-residual construction without endpoint signs, exact roots, uniqueness, an electric/magnetic comparison or the particular source arguments described here. No new restriction is placed on a proved equivalent physical mass prescription.
 
-**Assessment:** No inspected evidence proves the positive signal on the prescribed interacting running family at every required cutoff.
+**Assessment:** The separately reviewed complete-polynomial construction supplies an explicit integer upper mass with a strictly positive original physical numerator for every N>=36 divisible by3, t=N/3 and g_N squared=1/log N. All lower coefficients are bounded; the inherited highest coefficients are explicitly attributed. The same original law, complete sources and both independent histories are retained. This closes only the existing positive-side supplier with unchanged weight1/25.
 
-Outside this part: No actual tuning, endpoint sign, critical trajectory, renormalized source identification or general-theta score.
+Hypothesis checks:
 
-Remaining condition: No inspected evidence proves the positive signal on the prescribed interacting running family at every required cutoff.
+- Both sign children use one declared common interval [-1/2592,m_N^+] with m_N^+=1+2*24^(12*N^4)*N^(192*N^4)*(416*N)^(4*N/3), fixed K0=1 and the same original logarithmic coupling. The lower-side sign remains open.
+- The original signed partition is strictly positive on the entire common auxiliary interval. No separately prescribed physical output coupling is part of this declared family.
+- Complete source-row bounds on |m|=16 control every original numerator and determinant coefficient. The resulting strict margins hold at every required cutoff, including the finite prefix.
+- All original gauge and Majorana fields, four spinor outputs, six clover planes and four leaves, thermal images, original normalization and both independent integrated histories remain.
+- The auxiliary upper endpoint does not replace the original critical/residual cap [-1/2592,1/2592]. B08.3.3, B08.3.5, B08.4 and B08.5 remain incomplete.
+- The inherited highest-coefficient theorem receives no second award. The complete explicit endpoint is the first closure of this previously uncredited atom under unchanged map1.5.0.
 
-Next action: Prove this full actual physical supplier on the common declared family or supply a complete alternative original B08.3 proof.
+Outside this part: No lower-side sign, critical mass in the original cap, controlled N-scaled physical residual, interior common-root exclusion, compatible interacting trajectory, critical-source identification, prescribed output-coupling solution or general-theta completion.; No completion of original B08.3 or B08; no additional award for the three auxiliary current-form notes, inherited coefficient theorem or repeated finite checks.
+
+Next action: Establish the complete lower sign on the same declared family and an admissible critical/residual witness in the original cap, or prove the unchanged full original tuning alternative.
+
+Closure evidence:
+
+- [n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/mass/complete_heavy_mass_polynomial_margin.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9942eea8a4cdf52620a997b54ae41ccb4e47ddd1/n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/mass/complete_heavy_mass_polynomial_margin.md), sections Complete stated theorem, construction, checks and review scope (open pull request #239; proof note) — Complete original source-circle bounds, every polynomial coefficient, explicit integer endpoint and strict actual numerator and determinant margins for every required cutoff.
+- [n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/construction_manifest.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9942eea8a4cdf52620a997b54ae41ccb4e47ddd1/n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/construction_manifest.json), sections Complete stated theorem, construction, checks and review scope (open pull request #239; proof note) — One fixed coupling and common auxiliary interval for both sign children; original critical cap retained separately.
+- [n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/reviews/positive_endpoint_acceptance_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9942eea8a4cdf52620a997b54ae41ccb4e47ddd1/n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/reviews/positive_endpoint_acceptance_review.md), sections Complete stated theorem, construction, checks and review scope (open pull request #239; scope review) — Distinct mathematical and unchanged-criterion acceptance of exactly Wilson B08.3.4; every other atom and native route retains its prior status.
+- [n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/reviews/acceptance_scope_and_mass_domain_audit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9942eea8a4cdf52620a997b54ae41ccb4e47ddd1/n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/reviews/acceptance_scope_and_mass_domain_audit.md), sections Complete stated theorem, construction, checks and review scope (open pull request #239; scope review) — Literal acceptance and mass-domain audit: the wider auxiliary upper side does not replace the original small-cap critical/residual requirement.
+- [n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/reviews/positive_endpoint_acceptance_receipt.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9942eea8a4cdf52620a997b54ae41ccb4e47ddd1/n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/reviews/positive_endpoint_acceptance_receipt.json), sections Complete stated theorem, construction, checks and review scope (open pull request #239; verification record) — Exact binding of proof, checker, receipt, construction and scientific reviews; accepted increment 1/25 without duplicate inherited credit.
+- [n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/reviews/independent_endpoint_implementation_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9942eea8a4cdf52620a997b54ae41ccb4e47ddd1/n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/reviews/independent_endpoint_implementation_review.md), sections Complete stated theorem, construction, checks and review scope (open pull request #239; scope review) — Distinct implementation review and read-only exact replay; analytic acceptance is separately attributed.
+- [n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/mass/verify_explicit_positive_endpoint.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9942eea8a4cdf52620a997b54ae41ccb4e47ddd1/n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/mass/verify_explicit_positive_endpoint.py), sections Complete stated theorem, construction, checks and review scope (open pull request #239; verification script) — Two primary exact finite groups: complete source rows and paired Wilson hopping, then coefficient-budget and endpoint-margin arithmetic.
+- [n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/mass/explicit_positive_endpoint_receipt.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9942eea8a4cdf52620a997b54ae41ccb4e47ddd1/n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/mass/explicit_positive_endpoint_receipt.json), sections Complete stated theorem, construction, checks and review scope (open pull request #239; finite certificate) — Frozen exact finite checks with all four spinor outputs and original input pins; no physical gauge integration or finite substitution for the all-cutoff theorem.
 
 Supporting evidence:
 
