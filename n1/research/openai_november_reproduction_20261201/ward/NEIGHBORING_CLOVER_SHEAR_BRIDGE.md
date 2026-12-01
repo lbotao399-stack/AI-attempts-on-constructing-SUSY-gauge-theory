@@ -157,3 +157,88 @@ not a literal coincident Grassmann product or an assertion
 about its low-gap reflected norm. The bound does not identify
 the current with the canonical total shear or establish
 a positive double-Ward residual at macroscopic times.
+
+## Exact contact orthogonality to uniform same-site spatial clovers
+
+Take the original spatially periodic seam and the same uniform spatial
+weight and constant spin profiles. Define spatial inversion on links by
+\((IU)_{x,i}=U_{-x-\hat i,i}^{-1}\), and use ordinary pullback on the
+temporal links. Let \(J\) denote the position permutation \(x\mapsto-x\)
+on the coefficient rows without a spin matrix. Each full spatial
+clover obeys \(F_{ij}(IU,x)=F_{ij}(U,-x)\) exactly, as reversal
+of both axes permutes the four positively oriented leaves. Hence
+\(F_0\) is invariant. At \(e=(x,i)\) and \(e'=(-x-\hat i,i)\) one has
+\[
+ {\cal F}_e(IU)=-\operatorname{Ad}(U_{e'}^{-1}){\cal F}_{e'}(U).
+\]
+In fact a variation of the inverted link by a left generator \(\eta\)
+corresponds on the original link to a right generator \(-\eta\),
+or a left generator \(-\operatorname{Ad}(U_{e'})\eta\).
+The two endpoint terms of (1) of the connected packet exchange under
+inversion and both pick up the minus sign. Therefore the grouped exact
+annihilation coefficient obeys \(f(IU)=-J f(U)\). For any analogous
+uniform same-site **spatial-magnetic** clover row \(b_0\), with arbitrary
+constant Clifford/spin polarization, \(b_0(IU)=J b_0(U)\).
+This conclusion treats the Clifford coefficients as fixed when
+comparing the two rows; it does not apply to electric \(F_{0i}\).
+
+The canonical spatial occupation matrix transforms as
+\(b(IU)=Jb(U)J^{-1}\) because its spatial hopping is summed with
+its adjoint and is spin-scalar. The genuine spatial gauge marginal is
+invariant under \(I\): on the full signed functional the Wilson gauge
+weight is invariant and the Wilson Majorana quadratic changes by the
+combined position permutation and the spin lift \(i\gamma_0\).
+The lift conjugates the three spatial gamma matrices to their negatives,
+preserves the temporal gamma, has determinant one, and preserves the
+charge form because \(\gamma_0^T C\gamma_0=-C\).
+The site permutation has determinant one on the even-dimensional
+spin-color fibers. Thus Pfaffian orientation, all temporal antiperiodic
+signs, and the original signed \(Z_N\) are unchanged. On the true
+single-slice contact one therefore finds
+\[
+ \omega_N\!\left(f^\dagger b^{-1}b_0\right)=0 .
+\]
+This is a statement for original coherent CAR contacts, with the
+nonlocal spatial \(b^{-1}\) kernel fully retained. It is not merely
+sitewise cosine-sine orthogonality in a free reference. Together with
+the contact floor, it rules out recovery of this uniform exact
+descendant by projecting onto uniform same-site *spatial* clover
+rows in that contact inner product. It does not constrain electric
+or neighboring rows, nonuniform tests, or the separated reflected
+comparison needed for the continuum.
+
+### Same-spin projected separated orthogonality
+
+There is also an exact disjoint statement if the gluino is polarized
+before applying the literal row. For \(s=\pm1\) replace every
+\(\lambda\) in the descendant or the same-site magnetic mark by
+\(P_s\lambda\), \(P_s=(1+s\gamma_0)/2\). This is a decomposition
+of a fixed marked polynomial, not a change of the odd derivations.
+On such rows the spin lift \(S=i\gamma_0\) acts on \(P_s\lambda\)
+as the scalar \(is\). With the gauge-only coefficient transformations
+above, the descendant \(A_s\) has spatial-inversion eigenvalue
+\(-is\) and the magnetic mark \(B_s\) has eigenvalue \(+is\).
+
+The original antilinear time reflection has spin part
+\(R_0=-C\gamma_0\), with \(\bar\gamma_0 C=-C\gamma_0\).
+Thus \(\bar S R_0=R_0 S\), so the spatial lift commutes with the
+original time reflection on the Grassmann algebra and on the
+transported spatial coefficients. Because the full signed
+functional is invariant under this symmetry,
+\[
+ \omega_{\rm AP}((\Theta A_s)B_s)
+ =\overline{(-is)}(is)\,
+    \omega_{\rm AP}((\Theta A_s)B_s)
+ =-\omega_{\rm AP}((\Theta A_s)B_s)=0 .
+\]
+The argument applies to any original disjoint times, allowing fixed
+guarded whole translations; no quantitative same-sign vacuum
+approximation enters. The two pieces \(A_+\), \(A_-\) are likewise
+orthogonal, so the full reflected descendant norm is exactly their
+sum. If the same-site comparator has **opposite** spin polarization,
+its inversion eigenvalue agrees with that of the descendant and
+this argument gives no cancellation. The result similarly does
+not exclude same-parity electric/neighboring competitors. In
+particular a candidate projected mixing estimate has to respect
+these exact selection rules, while positivity of a separated
+diagonal remains open.

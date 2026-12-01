@@ -58,3 +58,20 @@ for base in [Q(2),Q(3),Q(4,3)]:
             assert not(abs(h)>2*m and abs(a)<=m and abs(b)<=m)
             checks+=3
 print(f"{checks} exact two-arc factorizations, exponential spectral estimates and triangular-support checks")
+
+more=0
+for base in [Q(2),Q(3),Q(4,3)]:
+    for i,j,k in product(range(3),repeat=3):
+        for s in range(2,21,2):
+            w=[base**x for x in [-3,0,1]]
+            h=w[i]/w[j]; a=w[j]/w[k]; b=w[i]/w[k]
+            assert a*h==b
+            assert w[k]**s==(a**(-s//2))*(w[j]*w[k])**(s//2)
+            for cutoff in range(1,5):
+                if a<base**(-4*cutoff) and base**(-2*cutoff)<=b<=base**(2*cutoff):
+                    assert h>base**(2*cutoff)
+                if b<base**(-4*cutoff) and base**(-2*cutoff)<=a<=base**(2*cutoff):
+                    assert h<base**(-2*cutoff)
+                more+=2
+            more+=2
+print(f"{more} exact one-sided collar multiplier and orientation checks")
