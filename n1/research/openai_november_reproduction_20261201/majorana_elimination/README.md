@@ -41,6 +41,8 @@ Li Botao, human operator. OpenAI Codex, calculation and Lean replay. The separat
 
 21. At both fixed mass endpoints and throughout the cap, the signed mean Wilson plaquette defect times $\beta$ tends to $3/4$. The electric and spatial Maxwell laws now give the same $3/2$ joined contact on the two integrated Ward histories there. The sum of the absolute-to-pure relative entropy and the log absolute-to-signed partition ratio divided by $N^4$ is at most $C(\beta^{-1/5}+1/N)$. The same upper bound controls the log ratio of the clipped partition to the signed vacuum at threshold $\beta^{-1/20}$, including all degrees of undivided Majorana insertions with their stated weights. [Pressure, low spectrum and sign](endpoint_pfaffian_pressure.md) · [Endpoint contact and mean-defect rate](endpoint_maxwell_ward.md) · [Exact tree and cofactor checks](check_endpoint_pressure.py)
 
+22. Simultaneous class rotations at selected ends of adjacent electric bonds give their combined spin law in the original thermal transfer. This determines all fifteen distinct same-slab color contacts. With the actual clover orientation, the coefficient of the two-leaf sum squared lies between $2586748/10^6$ and $2586752/10^6$. Two independent OpenAI Codex AI reviews checked the signed transfer and the exact infinite-lattice enclosure. [Combined spin](combined_electric_spin.md) · [Distinct contacts](distinct_electric_clover.md) · [Rational Fourier replay](check_distinct_electric_contacts.py)
+
 **Replay.** We built eight original massive-QCD Grassmann modules, fourteen more massive-QCD modules through the Wilson stencil, and the 56-module chiral dependency closure for the reflection-cone product with Lean 4.32.0. The new theorem `YM.QCD.Grass.majorana_degree_bound` uses the donor's blade coefficient norm. The site-decimation extension kernel-checks the four-shell inequality on any finite graph with these neighbor counts and checks every periodic residue. The third extension proves that a bound for a real-linear reading at every sign corner controls the same reading for every intermediate ordered product. This is the interpolation step in the averaged-density proof, including zero pair amplitudes. The fourth extension checks the submitted Wilson forward and backward double hops and the cyclic-time cofactor moment bound. Of nineteen named axiom checks, eighteen reported `propext`, `Classical.choice` and `Quot.sound`; the spin-factor product reported only `propext`. Input source blobs were compared with the two pinned Git trees. These are local slices of the two submissions. [Exact receipt](lean_receipt.json) · [Grassmann restriction](MajoranaRestriction.lean) · [Point-decimation certificate](PointDecimation.lean) · [Paired interpolation](GaussianCorners.lean) · [Temporal Ward moments](WardTemporalMoments.lean)
 
 Run in this directory, using a Lake project with the pinned Mathlib built for Lean 4.32.0.
@@ -71,6 +73,7 @@ python3 -I -B check_ward_short_clocks.py
 python3 -I -B check_ward_clock_stability.py
 python3 -I -B check_physical_root_contact.py
 python3 -I -B check_endpoint_pressure.py
+python3 -I -B check_distinct_electric_contacts.py
 python3 -I -B check_conditional_ward_envelope.py
 ```
 
