@@ -49,6 +49,8 @@ Li Botao, human operator. OpenAI Codex, calculation and Lean replay. The separat
 
 25. For the complete spatially summed magnetic current the full covariant occupation spectrum has an explicit limiting positive measure. Its total at the fixed negative endpoint lies between $223715/10^5$ and $223731/10^5$. At $t=N/3$ both signed centered magnetic/full-current readings have square-integrable densities on this same spatial spectrum after normalization by the actual full-current slope. The joint estimate retains both thermal images and gives a bound on the original numerator from every spatial band. [Spectral measure and enclosure](magnetic_row_resolvent.md) · [Mixed Ward densities and numerator](magnetic_filtered_ward.md) · [Exact replay](check_magnetic_row_resolvent.py)
 
+26. The physical numerator and fitting determinant admit joint finite-range error bounds at the original clocks when the magnetic end is tested by spatial covariant polynomials vanishing to fourth momentum order. At every admitted mass after refinement one explicit degree-32 filter has positive-source error norm below $9/200$. The optimal squared error times the fourth power of degree tends to $15552/[\pi^2(1+m)]$ in the refinement-first limit. One common filter achieves arbitrarily small absolute error on the corresponding normalized scale over every admitted cutoff and mass. [Variational proof and signed determinant bounds](finite_range_magnetic_ward.md) · [Rational filters and enclosures](check_finite_range_magnetic.py)
+
 **Replay.** We built eight original massive-QCD Grassmann modules, fourteen more massive-QCD modules through the Wilson stencil, and the 56-module chiral dependency closure for the reflection-cone product with Lean 4.32.0. The new theorem `YM.QCD.Grass.majorana_degree_bound` uses the donor's blade coefficient norm. The site-decimation extension kernel-checks the four-shell inequality on any finite graph with these neighbor counts and checks every periodic residue. The third extension proves that a bound for a real-linear reading at every sign corner controls the same reading for every intermediate ordered product. This is the interpolation step in the averaged-density proof, including zero pair amplitudes. The fourth extension checks the submitted Wilson forward and backward double hops and the cyclic-time cofactor moment bound. Of nineteen named axiom checks, eighteen reported `propext`, `Classical.choice` and `Quot.sound`; the spin-factor product reported only `propext`. Input source blobs were compared with the two pinned Git trees. These are local slices of the two submissions. [Exact receipt](lean_receipt.json) · [Grassmann restriction](MajoranaRestriction.lean) · [Point-decimation certificate](PointDecimation.lean) · [Paired interpolation](GaussianCorners.lean) · [Temporal Ward moments](WardTemporalMoments.lean)
 
 Run in this directory, using a Lake project with the pinned Mathlib built for Lean 4.32.0.
@@ -82,6 +84,7 @@ python3 -I -B check_endpoint_pressure.py
 python3 -I -B check_distinct_electric_contacts.py
 python3 -I -B check_coincident_gluino_clover.py
 python3 -I -B check_magnetic_row_resolvent.py
+python3 -I -B check_finite_range_magnetic.py
 python3 -I -B check_conditional_ward_envelope.py
 ```
 
