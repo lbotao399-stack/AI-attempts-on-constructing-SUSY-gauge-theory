@@ -61,6 +61,27 @@ def check_odd_regions():
     assert 2*sp.sqrt(20) < 11  # (sqrt(5/8)+1/sqrt(32))^2 < 1
 
 
+def check_clipped_budget():
+    s = sp.Rational(1, 2)
+    low = s/3
+    high = 4*s
+    for spectrum in ((0, low, s, 2*s, high), (0, 0, 0, s, s), (high,)*5):
+        pairs = range(len(spectrum))
+        common = max(s**j * max(prod(spectrum[i] for i in pairs if i not in selected)
+                                  for selected in combinations(pairs, j))
+                     for j in range(len(spectrum)+1))
+        assert common == prod(max(s, x) for x in spectrum)
+        soft = sum(1 for x in spectrum if x < s)
+        for u in (sp.Rational(3, 2), sp.Integer(2), sp.Integer(4)):
+            larger = prod(max(u*s, x) for x in spectrum)
+            assert larger >= u**soft*common
+            for power in (1, 2, 3):
+                alpha = u**(-power)
+                for h in (1, 2, 3, 4, 5):
+                    chord = alpha**h*common + (1-alpha**h)*(larger-common)/(u**h-1)
+                    assert common*alpha**max(0, h-soft) <= chord
+
+
 if __name__ == "__main__":
     for singular, residual in (
             ((2, 3, 5), (sp.Rational(1, 3), 0, sp.Rational(1, 9))),
@@ -69,4 +90,5 @@ if __name__ == "__main__":
             ((0, 0, 0), (1, 1, 1))):
         check_residual(singular, residual)
     check_odd_regions()
-    print("128 exact rotated undivided coefficients; four odd regions require two residual pairs.")
+    check_clipped_budget()
+    print("128 exact rotated undivided coefficients; four odd regions require two residual pairs; 135 clipped-budget bounds.")

@@ -51,6 +51,32 @@ $$
 $$
 In fact the short bound is now $\gamma=1/2+4v\le5/8$, and $L^{-j}F_j\le v^j H_s$. At $v=1/32$ the sum of the binomial short/long weights is bounded by $(\sqrt{5/8}+1/\sqrt{32})^{2p}\le1$. For smaller $v$ every surviving term gains $(32v)^h$ and the exponential in (4). This uses the entire source word, including contacts and gauge-dependent coefficients. Replacing every residual coefficient by its low-only value costs at most $2e^{-\ell/8}H_s(U)(32v)^h$ by the disk estimate, with no dependence on terminal degree or volume. The resulting low-only reading vanishes identically when $r(U)<h$. Integrating these inequalities against the true gauge measure and dividing by $Z_m$ leaves precisely the corresponding cofactor-weighted cost. An estimate of that cost on the tuned mass family is still required.
 
+## Two scalar gauge integrals
+
+Order the $\sigma_i$ increasingly. In the maximum defining $H_s$ it is optimal to replace precisely the singular values smaller than $s$ by $s$. Thus the common bound used in (4) is the single positive density
+$$
+ H_s(U)=\prod_i\max(s,\sigma_i),\qquad
+ H_{us}(U)\ge u^{r(U)}H_s(U)\quad(u>1).
+$$
+Write $Z_{\rm clip}(s)$ for its integral against the original unnormalized Wilson gauge measure. Fix $h\ge1$, $\alpha=e^{-\ell/8}$ and $1<u\le1/\alpha$. For $0\le r\le h$, $\alpha^{h-r}$ as a function of $u^r$ lies below the chord joining its values at $1$ and $u^h$: the power $\log(1/\alpha)/\log u$ is at least one. For $r>h$ the chord continues above one. Substituting $r=r(U)$ and integrating (4) gives the absolute physical reading at most
+$$
+ (32v)^h\left[
+ \alpha^h\frac{Z_{\rm clip}(s)}{Z_m}
+ +\frac{1-\alpha^h}{u^h-1}\,
+   \frac{Z_{\rm clip}(us)-Z_{\rm clip}(s)}{Z_m}
+ \right].
+ \tag{5}
+$$
+This holds before any probabilistic replacement of the original sea. The two scalar integrals use the same bare mass, gauge coupling, cutoffs and thermal seam. The subtraction has a nonnegative integrand on every history. At positive threshold the right derivative of $Z_{\rm clip}(s)$ equals $s^{-1}\int H_s(U)\,\#\{i:\sigma_i\le s\}\,d\mu_{\rm g}(U)$, with $d\mu_{\rm g}$ the Wilson gauge measure. The left derivative counts strictly smaller pairs. This follows by one-sided differentiation of the finite product and domination on a compact interval of positive thresholds. At $m>0$ and $us\le m$ every singular value is at least $m$ by accretivity. Both scalar integrals then equal the physical $Z_m$ and (5) reduces to $(32v\alpha)^h$.
+
+On a fixed strict subpole trajectory choose $2s=c_b/\beta$ in the [all-degree signed estimate][signed], decreasing $c_b$ if needed to lie below its good-field singular floor. On the good event $H_{2s}=H_s=p_m$. On the exceptional event the integrated $H_{2s}$ costs at most $\varepsilon Z_m$, with $\varepsilon\le C_b e^{-c\beta^2}$. Thus $Z_{\rm clip}(s)/Z_m\le1+2\varepsilon$ and the scalar difference costs at most $\varepsilon Z_m$. For even $\ell\ge6$ choose $u=2$. This gives
+$$
+ (32v)^h\left[(1+2\varepsilon)e^{-h\ell/8}
+              +\frac{\varepsilon}{2^h-1}\right]
+ \tag{6}
+$$
+as a bound uniform in the number of source coordinates in each region. The same scalar integrals at the critical mass would control the low-mode occupation in this upper bound. A nonzero gluino norm still needs a signed lower bound using the actual projected source directions.
+
 ## Consequence at the physical separation
 
 For fine rows let $Z_m>0$ denote the original signed normalization and integrate with the unnormalized Wilson gauge measure. Divide the sum of the terms of (2) with their exponential omitted by $Z_m$ after integration. This quantity is an upper bound on the absolute error budget before using the low-pair count. No sign assumption on the physical Pfaffian is needed. On $r(U)<h$ its absolute contribution is at most $e^{-\ell/8}$ times that restricted budget. On $r(U)\ge h$ use the same budget restricted to that event.
@@ -64,3 +90,5 @@ For example take $d\ge c_0N$ at fixed positive $c_0$, $s=(\log N)^2/N\le1$, and 
 [filter]: even_gauge_representatives.md
 [qcd]: https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/proof/YM/Massive/Reservoir/Norm.lean#L17-L24
 [chiral]: buffered_averaged_reflection.md
+
+[signed]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5884e998493c44981587568f31c21cfe000da252/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_signed_chessboard.md
