@@ -13,6 +13,8 @@ $$
 $$
 For a predictor cutoff $0<t\le1$ the probability of using the sampled predictor is bounded by the right side of (1) divided by $t(2-t)$. Indeed the minimum original bond cost is $1-|\bar Q|$. The sampled branch is selected at equality as well: on this event $1-|\bar Q|^2\ge t(2-t)$. For $t>1$ the sampled branch is empty. [Frozen connector and likelihood](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/RG/Block.lean#L35-L53) · [Original cutoff and predictor](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/RG/Patch.lean#L161-L182)
 
+For every gauge group in the October submission, the actual predictor cost against an independent roll is bounded by the price of two independent rolled connectors. The same roll price bounds the cutoff times the indicator of the sampled branch. In Lean these statements use the original minimizer, tags, weights and group price; they specialize to the quaternion variance above. Run the repository replay with `--connector-price`. [Lean proof](OctoberConnectorPrice.lean) · [Replay receipt](october_connector_price_replay.json)
+
 **Roll variance.** The offset in the original weight is the sum of $J$ independent uniform sites in the centered $L$-cube. Conditioning successively on the rolls and using conditional Jensen on the martingale differences bounds its quaternion variance by the sum over rolls of their expected conditional variances with the other rolls fixed. On one cube the product of the four Neumann row bases gives spectral gap $1/D_L$ for the unnormalized graph Laplacian. For the sum $T$ of the other $J-1$ rolls, put
 $$
  a_j(x)=L^{-4}\Pr\big\{x,x+e_j\in T+[-(L-1)/2,(L-1)/2]^4\big\}.

@@ -1,0 +1,65 @@
+{
+  "lean": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "status": "passed",
+  "review_modules": {
+    "CombinedAcceptance": "b9c606b7b74d72b8f12c6da9ecde6884ee39d5dd2af32d397165cd56f94f7692",
+    "AcceptanceSpec": "e80ba4844a6a4ae4155cc858e0464a44d919409f3379ce5a92f6d03d8bcbef82",
+    "OPECheck": "4b88cf4208bd8a9dd750e5cdae240298bf693691f72099ce326d814345be31c9",
+    "OPESpec": "5f849af5543f40dc9961f3fd1b5af6a00e8bfc1d97722ad3ba90c83a38f1972d"
+  },
+  "exercises": {
+    "OctoberPatchReadouts": {
+      "source_sha256": "c4e6802e9fc929a669b27b3cc284f797401b83ec0b7c0e7a1f0c65fded60cad6",
+      "exit": 0,
+      "log_sha256": "952a3ae22e14f0d18a15f20c402551fc3e3ca79955db65443eec3555412ecfca",
+      "axioms": {
+        "OctoberRecovery.patch_frame_readout": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.patch_predictor_readout": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.recovered_frameMass_sum": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.recovered_predictorMass_sum": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "8d93609513726322bfbdb9fa0cdbd4123695d2c2dde7a42ced3ae12db0c65455"
+    },
+    "OctoberConnectorPrice": {
+      "source_sha256": "ede40ca769c9516c5380715f0967d4ab712bbaae716661ec6258ef3cceb66a9d",
+      "exit": 0,
+      "log_sha256": "664c25b68ea3753f12d6f9bc6196fc197d509f35dfa14830760770656a355bf6",
+      "axioms": {
+        "OctoberRecovery.best_le_roll_price": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.actual_predictor_roll_price": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.sampled_branch_budget": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "10df6bfe4c869a1e4c1978e1991188d52ebf868ac64062d2afc6896dc8b07589"
+    }
+  },
+  "suite": "connector-price",
+  "source_manifest_sha256": "7b4aefb2b7554495342c87ae9123e3e4137d02f0c03a08ed3eefe5988f4d9329"
+}
