@@ -17,7 +17,7 @@ def covariance_floor(noise):
     return (F(1), q, q / 2, q * (1 - noise**4) / 6, q * three / 24)
 
 
-def scalar_certificate(noise, shift, mass=F(-1, 2592)):
+def scalar_certificate(noise, shift, mass=F(-1, 2592), gram_retention=F(1)):
     """Subtract shift from the intermediate Gram before completing its square."""
     diagonal = covariance_floor(noise)
     incoming = [(weight + (noise * WEIGHTS[k - 1] if k else 0)) / diagonal[k]
@@ -27,7 +27,7 @@ def scalar_certificate(noise, shift, mass=F(-1, 2592)):
         row = incoming[k]
         if k < 4:
             row += noise * F(2 * (4 - k), k + 1) * incoming[k + 1]
-        gram.append(weight / (81 * row))
+        gram.append(gram_retention * weight / (81 * row))
     potential = [(entry - shift) / (3 + entry - shift) for entry in gram]
     mean = sum(n * v for n, v in zip(SIZES, potential)) / 81
     variance = sum(n * (v - mean)**2 for n, v in zip(SIZES, potential)) / 81
