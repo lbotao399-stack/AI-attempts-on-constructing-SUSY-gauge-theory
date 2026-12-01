@@ -7,6 +7,8 @@ Li Botao, human operator. OpenAI Codex, calculation and Lean replay. The separat
 3. Changing all three spatial spin seams reverses the conditional Pfaffian ordering between two zero-action compact fields. In six nonflat histories on the cluster the two seams give disjoint enclosures for all 288 real clover entries, with 100 opposite signs. [Two flat fields](flat_seam_review.md) · [Cluster observations and reproduction](cluster_seams.md) · [All eight spatial spin sectors on one cover](spatial_winding.md)
 4. The chiral donor uses a phase $i$ on odd reflection-cone generators. Pairing two odd factors gives an even test. The Wilson reflection reverses words, giving the anchored Gram entry $cG_{ij}$ for two independent normalized factors. A buffered comparison error $\varepsilon$ transfers positivity at fixed volume if $\varepsilon/c\to0$ there. The physical buffered comparison at critical mass remains open; the existing thermal transfer covers supported words at finite cutoff. [Chiral source review](november_chiral_source_review.md) · [Phase and error calculation](odd_buffer_review.md)
 
+5. At homogeneous mass $m\ge-\lambda_h/2$, the signed thermal denominator bounds the integrated norm of all remaining Majorana coefficients after retaining any fixed superset of the side-$h$ site lattice. The entire source sector with at least four fifths of its coordinates inserted has total variation at most $(24/25)^{3|Q|/5}$, where $Q$ is the retained set. The original signed Ward derivatives reduce to repeated mass insertions on translated retained site sets. [Pressure and sources](signed_retained_pressure.md) · [Independent norm review](coarse_volume_norm_review.md) · [Ward derivatives](retained_ward_derivatives.md)
+
 **Replay.** We built eight original massive-QCD Grassmann modules and the 56-module chiral dependency closure for the reflection-cone product with Lean 4.32.0. The new theorem `YM.QCD.Grass.majorana_degree_bound` uses the donor's blade coefficient norm. The site-decimation extension kernel-checks the four-shell inequality on any finite graph with these neighbor counts and checks every periodic residue. Each of twelve named axiom checks reported exactly `propext`, `Classical.choice`, and `Quot.sound`. Input source blobs were compared with the two pinned Git trees. These are local slices of the two submissions. [Exact receipt](lean_receipt.json) · [Grassmann restriction](MajoranaRestriction.lean) · [Point-decimation certificate](PointDecimation.lean)
 
 Run in this directory, using a Lake project with the pinned Mathlib built for Lean 4.32.0.
@@ -18,6 +20,9 @@ python3 -I -B review_partial_saturation.py
 python3 -I -B check_decimation.py
 python3 -I -B check_matched_seams.py
 python3 -I -B check_winding.py
+python3 -I -B check_retained_pressure.py
+python3 -I -B review_retained_coefficient_norm.py
+python3 -I -B check_retained_ward_derivatives.py
 ```
 
 The next B08 estimate is the denominator-relative error for signed and marked marginals on one interacting mass trajectory with the original temporal seam. The local fermion elimination leaves this denominator and the physical mass response in the retained gauge–Majorana integral.
