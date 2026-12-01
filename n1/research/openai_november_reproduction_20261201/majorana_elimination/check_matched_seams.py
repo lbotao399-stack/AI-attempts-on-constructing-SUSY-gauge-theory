@@ -23,14 +23,14 @@ def signed_mass(n, sign):
     return (lo,hi) if sign > 0 else (-hi,-lo)
 
 
-def read(record, n, hot):
+def read(record, n, hot, expected_origin=0):
     rows = {}
     headers = []
     for line in record["rows"]:
         tag, *fields = line.split()
         if tag == "running_field":
             size, seed, start, sweep, origin = map(int, fields[:5])
-            assert (size, seed, start, sweep, origin) == (n, 30000000+100*n+hot, hot, 48, 0)
+            assert (size, seed, start, sweep, origin) == (n, 30000000+100*n+hot, hot, 48, expected_origin)
             lo, hi, floor = map(endpoint, fields[5:])
             sign = 1 if lo > 0 else -1
             a,b = signed_mass(n, sign)

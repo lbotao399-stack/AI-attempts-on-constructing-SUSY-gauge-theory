@@ -49,3 +49,17 @@ The transfer reviewer independently checked the orientation, the logarithm integ
 | 48 | hot | 181 | 155 | $2^{-35}$ |
 
 Thus all $2016$ nontrivial real sheet intervals exclude zero. The recombined archive retrieved from the cluster had SHA-256 `ef5699a63404a86a7cfe881cb08a3b780e489f6e1d0c31f1f4d9d48f66e191e1`; the first history agrees entry for entry with the earlier archive. The joint thermal gauge integral and its Ward endpoint signs remain unevaluated by these fixed-field tests. [Other five histories](spatial_masks_additional.json.xz) · [Exact interval replay](check_winding.py)
+
+**Two time origins and zeros in the Ward fit.** At the same six fields, translate the periodic gauge field so the source time is successively 0 and 1, retaining its original fermion seam. Average each real source row at those two origins with weight $1/2$. For the seven nonidentity sheets, the 2016 averaged contractions have 1126 positive enclosures, 889 negative enclosures and one enclosure containing zero. Individual origins give opposite signs in 718 cases. The unresolved reading is the cold $45^4$ field, displacement $(1,1,1)$, positive mass, negative spin, two magnetic clovers at lag $N/3-1$. Its exact enclosure is
+$$
+ \frac{[-201481201451277,\ 52149981548073]}{77371252455336267181195264}.
+$$
+
+In each spin sector, reconstruct the two spin traces of each of the three [Ward columns](retained_ward_derivatives.md) from the clover blocks and intersect with the worker's direct enclosures. Form the two determinants **after** averaging their columns in time. All $6\cdot8\cdot2\cdot2=192$ resulting endpoint signs resolve. The following are the complete sign reversals between $-3/(25\log N)$ and $3/(25\log N)$. Each entry gives $(N,\text{start},\text{mask})$, with bit zero denoting the antiperiodic time seam.
+
+| Two-origin determinant on one gauge history | Opposite endpoint signs |
+|---|---|
+| Numerator $\det(\tau,s)$ | $(36,\mathrm{cold},13)$, $(45,\mathrm{hot},1)$, $(48,\mathrm{cold},9)$ |
+| Denominator $\det(c,\tau)$ | $(36,\mathrm{cold},11)$, $(36,\mathrm{cold},13)$, $(45,\mathrm{cold},1)$, $(45,\mathrm{cold},3)$, $(48,\mathrm{hot},1)$, $(48,\mathrm{hot},15)$ |
+
+The certified spatial Neumann lower bound is independent of bare mass and exceeds its maximum absolute value on this interval. A spin seam can be removed inside each contractible Neumann box by a site sign, and the temporal Wilson half-Laplacian is nonnegative. Thus the original Wilson matrix has strictly positive Hermitian part throughout the interval on these histories. The two determinants are continuous in mass. Each listed reversal forces an interior zero of that fixed-field determinant. In particular the thermal denominator (mask 1) has an interior zero on two backgrounds. A common fixed-field denominator lower bound on this interval fails already for the two sampled origins. The physical B08 fit uses the signed gauge averages of the columns and the complete prescribed time reading. Its denominator is open. OpenAI Codex's transfer reviewer independently reconstructed the traces from the worker and checked all 192 signs against the direct rows. [Original signed fit](retained_ward_derivatives.md) · [Two-origin records](winding_origin1.json.xz) · [Exact interval replay](check_winding_origins.py)

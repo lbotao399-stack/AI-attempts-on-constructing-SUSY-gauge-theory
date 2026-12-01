@@ -21,6 +21,12 @@ Li Botao, human operator. OpenAI Codex, calculation and Lean replay. The separat
 
 11. Below any fixed strict margin at the one-loop pole, both complete Ward determinants and their homogeneous mass derivatives through order $cN/(\log N)^2$ are exponentially small at the physical separation $N/3$. [Signed normalization, complex mass disk and scope](separated_ward_mass_derivatives.md)
 
+12. Below the one-loop pole the local gluino mass insertion has a gauge-invariant polynomial representative of range $2\lceil\beta^3\rceil$, with superpolynomially small signed error against bounded gauge spectators. A bounded bare-link polynomial transports the joint fine and terminal sources at every degree on the original signed gauge law. Two propagators are needed for direct exchange between separated even terminal tests. [Local estimates](even_gauge_representatives.md)
+
+13. At every fixed $m>-1$ and $3\mid N$, $N\ge36$, a regular pole in the gauge links makes the sampled full-orbit Ward ratio nonintegrable. The exact ratio of integrated columns is the remaining target. [Proof and full-period check](ward_gauge_poles.md) · [Two-origin measurements on the eight spin sectors](spatial_winding.md)
+
+14. When $2h$ separated groups contain odd gluino marks, at least $h$ residual pairs must be used. The all-degree estimate keeps distinct low pairs, projected source volumes and every exact zero of the original Pfaffian. [Multiple insertions on the same history](separated_low_pairs.md)
+
 **Replay.** We built eight original massive-QCD Grassmann modules and the 56-module chiral dependency closure for the reflection-cone product with Lean 4.32.0. The new theorem `YM.QCD.Grass.majorana_degree_bound` uses the donor's blade coefficient norm. The site-decimation extension kernel-checks the four-shell inequality on any finite graph with these neighbor counts and checks every periodic residue. The third extension proves that a bound for a real-linear reading at every sign corner controls the same reading for every intermediate ordered product. This is the interpolation step in the averaged-density proof, including zero pair amplitudes. Each of thirteen named axiom checks reported exactly `propext`, `Classical.choice`, and `Quot.sound`. Input source blobs were compared with the two pinned Git trees. These are local slices of the two submissions. [Exact receipt](lean_receipt.json) · [Grassmann restriction](MajoranaRestriction.lean) · [Point-decimation certificate](PointDecimation.lean) · [Paired interpolation](GaussianCorners.lean)
 
 Run in this directory, using a Lake project with the pinned Mathlib built for Lean 4.32.0.
@@ -32,6 +38,7 @@ python3 -I -B review_partial_saturation.py
 python3 -I -B check_decimation.py
 python3 -I -B check_matched_seams.py
 python3 -I -B check_winding.py
+python3 -I -B check_winding_origins.py
 python3 -I -B check_retained_pressure.py
 python3 -I -B review_retained_coefficient_norm.py
 python3 -I -B check_retained_ward_derivatives.py
@@ -40,6 +47,11 @@ python3 -I -B check_spatial_reflection_seam.py
 python3 -I -B check_buffered_reflection.py
 python3 -I -B check_box_lift_seam.py
 python3 -I -B check_terminal_source_contact.py
+python3 -I -B check_even_gauge_representatives.py
+python3 -I -B check_separated_low_pairs.py
+python3 -I -B check_ward_gauge_poles.py
 ```
+
+The full-orbit replay reads its two immutable archives from Git input `375d6163f41b28920b69e719b300b5aaa38eb3a5`. A checkout with the two archives on disk can pass their directory via `--source-dir`.
 
 The next B08 estimate is the denominator-relative error for signed and marked marginals on one interacting mass trajectory with the original temporal seam. The local fermion elimination leaves this denominator and the physical mass response in the retained gauge–Majorana integral.
