@@ -58,13 +58,17 @@ def main():
                 subprocess.run([lean, "-j1", "-DautoImplicit=false", "--root=" + str(source),
                                 "-o", obj, source / path], env=env, cwd=source, check=True)
             if key == "qcd":
-                subprocess.run([lean, "-j1", "--root=" + str(PACKET), "-o",
-                                objects / "MajoranaRestriction.olean", PACKET / "MajoranaRestriction.lean"],
-                               env=env, cwd=PACKET, check=True)
+                for module, digest in RECEIPT["extensions"].items():
+                    extension = PACKET / (module + ".lean")
+                    if sha(extension) != digest:
+                        raise ValueError(f"Extension source mismatch at {extension}")
+                    subprocess.run([lean, "-j1", "--root=" + str(PACKET), "-o",
+                                    objects / (module + ".olean"), extension],
+                                   env=env, cwd=PACKET, check=True)
             check = root / "Check.lean"
             checks = RECEIPT[key]["checks"]
-            check.write_text("import " + RECEIPT[key]["audit_import"] + "\n"
-                             + "\n".join("#print axioms " + name for name in checks) + "\n")
+            imports = ["import " + name for name in RECEIPT[key]["audit_imports"]]
+            check.write_text("\n".join([*imports, *("#print axioms " + name for name in checks)]) + "\n")
             result = capture([lean, "-j1", check], source, env)
             if result.splitlines() != [f"'{name}' depends on axioms: [propext, Classical.choice, Quot.sound]"
                                        for name in checks]:

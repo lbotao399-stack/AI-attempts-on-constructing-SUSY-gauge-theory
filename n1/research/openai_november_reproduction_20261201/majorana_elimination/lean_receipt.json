@@ -61,20 +61,31 @@
         "exit": 0
       }
     ],
-    "audit_import": "MajoranaRestriction",
     "checks": [
       "YM.QCD.Grass.push",
       "YM.QCD.Grass.marginal_schur",
       "YM.QCD.Grass.ber_change",
       "YM.QCD.Grass.det_amplitude",
-      "YM.QCD.Grass.majorana_degree_bound"
+      "YM.QCD.Grass.majorana_degree_bound",
+      "WilsonMajorana.weighted_hopping_bound",
+      "WilsonMajorana.three_cell_rows",
+      "WilsonMajorana.three_cell_kinetic_bound",
+      "WilsonMajorana.residue_certificate"
     ],
     "axiom_output": [
       "'YM.QCD.Grass.push' depends on axioms: [propext, Classical.choice, Quot.sound]",
       "'YM.QCD.Grass.marginal_schur' depends on axioms: [propext, Classical.choice, Quot.sound]",
       "'YM.QCD.Grass.ber_change' depends on axioms: [propext, Classical.choice, Quot.sound]",
       "'YM.QCD.Grass.det_amplitude' depends on axioms: [propext, Classical.choice, Quot.sound]",
-      "'YM.QCD.Grass.majorana_degree_bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      "'YM.QCD.Grass.majorana_degree_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'WilsonMajorana.weighted_hopping_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'WilsonMajorana.three_cell_rows' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'WilsonMajorana.three_cell_kinetic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'WilsonMajorana.residue_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "audit_imports": [
+      "MajoranaRestriction",
+      "PointDecimation"
     ]
   },
   "chiral": {
@@ -473,7 +484,6 @@
         "exit": 0
       }
     ],
-    "audit_import": "YM.CF.Reflect.Cone",
     "checks": [
       "YM.CF.Fock.theta_mul",
       "YM.CF.Reflect.grade_phase",
@@ -483,7 +493,13 @@
       "'YM.CF.Fock.theta_mul' depends on axioms: [propext, Classical.choice, Quot.sound]",
       "'YM.CF.Reflect.grade_phase' depends on axioms: [propext, Classical.choice, Quot.sound]",
       "'YM.CF.Reflect.multiplied' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "audit_imports": [
+      "YM.CF.Reflect.Cone"
     ]
   },
-  "extension_sha256": "7eea773967c7340d50b6e444445f72a4134e0a72e17dd4c0945549f9d3429968"
+  "extensions": {
+    "MajoranaRestriction": "7eea773967c7340d50b6e444445f72a4134e0a72e17dd4c0945549f9d3429968",
+    "PointDecimation": "4fb6aaf8babcb5d78908abb884972e35a0db4c0f71b8fc07d270110f0942aa14"
+  }
 }
