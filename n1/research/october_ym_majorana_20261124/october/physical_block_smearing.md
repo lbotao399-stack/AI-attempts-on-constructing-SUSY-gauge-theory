@@ -40,6 +40,6 @@ $$
   K^2a\beta(1+c/\beta)^{-t}\,
   \|f_1\|_{aL_{j_1},2}\|f_2\|_{aL_{j_2},2}.
 $$
-At fixed positive physical separation of the descendant sets this decays faster than every inverse power of $N$, even when an individual coarse cell has nonvanishing physical size.
+For bounded test and clover-source norms at fixed positive physical separation of the descendant sets, the coefficient decays faster than every inverse power of $N$, even when an individual coarse cell has nonvanishing physical size.
 
 [Independent AI calculation](physical_block_smearing_review.md)
