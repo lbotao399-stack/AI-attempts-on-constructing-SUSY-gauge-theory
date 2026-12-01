@@ -1,0 +1,6 @@
+1201 periodic 225 934 antiperiodic 548 546 ratio 682
+2089 periodic 1215 507 antiperiodic 911 1685 ratio 742
+4297 periodic 1696 2199 antiperiodic 1906 4064 ratio 2837
+87481 periodic 4630 56366 antiperiodic 51504 25720 ratio 24340
+L=9, N=18: 1801 448 649 700 1747 927
+L=9, N=18: 3889 276 2302 338 3002 2524
