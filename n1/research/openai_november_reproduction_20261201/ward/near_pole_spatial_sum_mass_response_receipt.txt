@@ -1,0 +1,2 @@
+Two-link spatial CAR sum: exact 32×32 anticommutator, nonzero ordered same-edge contact retained.
+Exact mixed mass-force derivative, including all occupancy sectors and scalar spatial factor; 4 actual pin order tests.
