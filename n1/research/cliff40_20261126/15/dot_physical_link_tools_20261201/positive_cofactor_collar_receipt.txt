@@ -1,0 +1,1 @@
+{'hopf_moment_checks': 45, 'both_histories_exact': True, 'complex_rows_exact': True, 'pointwise_positive_bernstein_range': [0.9999999998667723, 1.000000000205522], 'root_degree': 12, 'kernel_log_exponent': '67/2', 'cutoff': '(1+β)^-450'}
