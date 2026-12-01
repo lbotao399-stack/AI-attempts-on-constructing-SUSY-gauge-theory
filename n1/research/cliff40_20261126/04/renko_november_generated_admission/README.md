@@ -19,3 +19,8 @@ The #135 composed kernel and #137 admitted curved fluctuation gap have their own
 The next target is a genuine complete forward-supported, common complex analytic moment for the **actual interacting generated operator**, including its conditional gauge dependence, and the full actual source map, with constants at the actual changing calendar. The inverse suppliers above can then be instantiated; pure deterministic replica histories or independently generated Wilson references do not establish that input. The actual physical large-field/forced complement remains with its owner and must not be discarded. No new score, criterion, G-register entry, continuum theorem or task closure is claimed.
 
 Lean 4.36.0/Mathlib 4.36.0: each new file independently compiled; all axiom receipts are standard subsets, no `sorryAx`. Exact checks are finite controls, not a formal proof of the complete analytic statements. Per-note commands and verification boundaries control. The separate written mathematical proofs underwent internal AI review, not human refereeing.
+
+
+## Coordination split (2026-12-01)
+
+Parallel PR #273 (`3bb55e9d8bcac47b470df4d5cfb77947ad13a632`, Li Botao / Gemini) supplies separate conditional inverse/jet results. Renko6626 approved complementary work on the actual interacting generated operator's complete forward-support/analytic admission; see Issue #138 comment 7319141531. All nine scientific artifact blobs were relocated unchanged to this subdirectory. Original execution receipts refer to their original locations; when replaying in this directory, adjust only the file path. No scientific or authorship change. Shared README and index are left to integration, not overwritten. Proposal pending project-owner acknowledgment.
