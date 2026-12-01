@@ -148,3 +148,25 @@ derivative commutes with the canonical \(c\)'s.
 This tests the local \(G_1\) channel through puncture electric
 color, not through scalar adjoint diffusion. No relative
 energy or propagation estimate follows from this Gauss identity.
+
+The charge mark has a sharper exact contact:
+\[
+ \sum_s\{O_s,O_s^\dagger\}=3\sum_a(\rho^a)^2 .
+\]
+Indeed, for fixed \(s\), commuting \(\rho_a\) through the CAR
+in \(\sum_{a,b}\{c_{a,s}\rho_a,\rho_b c_{b,s}^\dagger\}\)
+gives \(\rho^2+\rho_s\cdot\rho\), where \(\rho_s\) is the
+contribution of that spin row to \(\rho\). One may see the
+second term directly from
+\(i\sum_{a,b,d}\epsilon_{abd}c_{b,s}^\dagger c_{a,s}\rho_d\).
+The remaining terms either give \(\rho^2\) by the CAR delta or
+cancel by the adjoint charge commutators. Summing two spin rows
+and \(\rho_\uparrow+\rho_\downarrow=\rho\) gives the formula.
+The companion exact full six-mode CAR check also verifies it
+as a \(64\)-state operator identity.
+Its native AP expectation is \(3\omega(\rho^2)\), equivalently
+\(3\omega(\sum_a(G_{\rm el}^a)^2)\) in the Gauss quadratic form.
+The contact has values \(0,6,18\) in the local charge
+\(j=0,1,2\) blocks. This identifies the charged-puncture prior
+needed for this concrete local spinor and supplies no statement
+about the separated diagonal.
