@@ -348,6 +348,14 @@ JOINT69_DECLARATIONS = JOINT67_DECLARATIONS | {
 OBSERVED_LINK_DECLARATIONS = {
     "OctoberObservedLinks": ("observed_link_bounds", "localized_noise_bound"),
 }
+POSTERIOR_RESPONSE_DECLARATIONS = {
+    "OctoberPosteriorResponse": (
+        "PosteriorResponse.noise_factor", "PosteriorResponse.moment_positive",
+        "PosteriorResponse.actual_readout", "PosteriorResponse.moment_derivative",
+        "PosteriorResponse.conditioned_derivative", "PosteriorResponse.energy_derivative",
+        "PosteriorResponse.strict_energy_test",
+    ),
+}
 POWERED_CYCLE_DECLARATIONS = {
     "OctoberPoweredCycleProjection": (
         "powered_cycle_mode", "powered_cycle_projection", "powered_cycle_haar_weight",
@@ -565,6 +573,8 @@ def main():
                        help="Include the explicit Haar-normalized bound on the original October gauge kernel")
     suite.add_argument("--observed-links", action="store_true",
                       help="Check the full and localized likelihood bounds for prescribed terminal links")
+    suite.add_argument("--posterior-response", action="store_true",
+                      help="Verify the normalized tag response at prescribed October endpoints")
     suite.add_argument("--powered-cycles", action="store_true",
                        help="Check the class-angle projection for the powers of terminal Wilson loops")
     suite.add_argument("--joint-79", action="store_true",
@@ -605,7 +615,7 @@ def main():
                        help="Check the normalized regular and forced activity readings")
     suite.add_argument("--replacement-controls", action="store_true",
                        help="Run the replacement replay on a two-root example and two negative controls")
-    parser.add_argument("--through", choices=tuple(DECLARATIONS | PUBLIC_WILSON_DECLARATIONS | FULL_DECLARATIONS | TRANSPORT_DECLARATIONS | JOINT_STATIONARY_DECLARATIONS | JOINT79_DECLARATIONS | OBSERVED_LINK_DECLARATIONS | POWERED_CYCLE_DECLARATIONS | INVERSE_SHOOTING_DECLARATIONS | COMPACT_RESET_DECLARATIONS | FINITE_HAAR_DECLARATIONS | STATIONARY_DECLARATIONS | PHASE_DECLARATIONS | PROBABILITY_DECLARATIONS | MIXTURE_DECLARATIONS | READING_DECLARATIONS | CONTROL_DECLARATIONS),
+    parser.add_argument("--through", choices=tuple(DECLARATIONS | PUBLIC_WILSON_DECLARATIONS | FULL_DECLARATIONS | TRANSPORT_DECLARATIONS | JOINT_STATIONARY_DECLARATIONS | JOINT79_DECLARATIONS | OBSERVED_LINK_DECLARATIONS | POWERED_CYCLE_DECLARATIONS | POSTERIOR_RESPONSE_DECLARATIONS | INVERSE_SHOOTING_DECLARATIONS | COMPACT_RESET_DECLARATIONS | FINITE_HAAR_DECLARATIONS | STATIONARY_DECLARATIONS | PHASE_DECLARATIONS | PROBABILITY_DECLARATIONS | MIXTURE_DECLARATIONS | READING_DECLARATIONS | CONTROL_DECLARATIONS),
                         help="Save a verified prefix through this module for a later --resume")
     parser.add_argument("--resume", action="store_true",
                         help="Continue an interrupted replay after verifying its completed prefix")
@@ -636,7 +646,7 @@ def replay(args, source, review, out):
     if "version 4.32.0," not in version or "8c9756b28d64dab099da31a4c09229a9e6a2ef35" not in version:
         raise RuntimeError(f"Unexpected October toolchain: {version}")
     base = lake("printenv", "LEAN_PATH")
-    uses_review = not (args.observed_links or args.powered_cycles or args.field_transport or args.replacement_controls or args.stationary or
+    uses_review = not (args.observed_links or args.powered_cycles or args.posterior_response or args.field_transport or args.replacement_controls or args.stationary or
                        args.activity_readings or args.phase_preparation or args.positive_preparation or args.phase_mixtures or args.finite_haar or args.inverse_shooting or args.compact_reset)
     search_paths = [str(out), str(review), base] if uses_review else [str(out), base]
     env["LEAN_PATH"] = os.pathsep.join(search_paths)
@@ -672,6 +682,8 @@ def replay(args, source, review, out):
         record["suite"] = "joint-39"
     if args.joint_40:
         record["suite"] = "joint-40"
+    if args.posterior_response:
+        record["suite"] = "posterior-response"
     if args.powered_cycles:
         record["suite"] = "powered-cycles"
     if args.observed_links:
@@ -765,6 +777,8 @@ def replay(args, source, review, out):
         modules = JOINT39_DECLARATIONS
     if args.joint_40:
         modules = JOINT40_DECLARATIONS
+    if args.posterior_response:
+        modules = POSTERIOR_RESPONSE_DECLARATIONS
     if args.powered_cycles:
         modules = POWERED_CYCLE_DECLARATIONS
     if args.observed_links:

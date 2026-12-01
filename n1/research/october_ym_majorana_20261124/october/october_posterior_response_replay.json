@@ -1,0 +1,52 @@
+{
+  "lean": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "status": "passed",
+  "review_modules": {},
+  "exercises": {
+    "OctoberPosteriorResponse": {
+      "source_sha256": "a2dd2d9fb8c21a521741f09f5dee5cfde1eb12539387537a6207339fe0da1f6a",
+      "exit": 0,
+      "log_sha256": "b8e22fc47724dee688e98871caca316492a3b98f53c930d0009ae5cf535927fe",
+      "axioms": {
+        "OctoberRecovery.PosteriorResponse.noise_factor": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.PosteriorResponse.moment_positive": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.PosteriorResponse.actual_readout": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.PosteriorResponse.moment_derivative": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.PosteriorResponse.conditioned_derivative": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.PosteriorResponse.energy_derivative": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.PosteriorResponse.strict_energy_test": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "90a17ba1c36d435854b4fd6fae138023c9a5e26cd2a3ba92b39a89eac84af839"
+    }
+  },
+  "suite": "posterior-response",
+  "source_manifest_sha256": "7b4aefb2b7554495342c87ae9123e3e4137d02f0c03a08ed3eefe5988f4d9329"
+}
