@@ -2,6 +2,8 @@
 
 Use the [combined-spin theorem](combined_electric_spin.md) on the original thermal Wilson–Majorana lattice. The bounds and limits below hold for arbitrary sequences $|m|\le1/2592$ at $\beta=4\log N$ and $3\mid N$, including $m=-1/2592$. Each coefficient is a scalar replacement at a separated root of the spatially summed currents in [the signed history calculation](physical_current_root_contact.md).
 
+The [middle-slice calculation](four_leaf_electric_clover.md) combines the same-slab result below with the cross terms on the two adjacent time steps.
+
 ## From generators to the physical plaquettes
 
 Let $J_e$ denote the Hermitian outward color generators of an incident bond at a common vertex and let $c_e$ be its signed unit vector on canonically oriented temporal faces. For distinct bonds the generators commute. Subtracting the two single-bond Casimirs from their combined Casimir, and dividing by two, gives the limiting coefficient of the spatially averaged generator product:
