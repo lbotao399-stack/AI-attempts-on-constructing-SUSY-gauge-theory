@@ -70,9 +70,14 @@ def main():
             imports = ["import " + name for name in RECEIPT[key]["audit_imports"]]
             check.write_text("\n".join([*imports, *("#print axioms " + name for name in checks)]) + "\n")
             result = capture([lean, "-j1", check], source, env)
-            if result.splitlines() != [f"'{name}' depends on axioms: [propext, Classical.choice, Quot.sound]"
-                                       for name in checks]:
+            lines = result.splitlines()
+            approved = {"[propext]", "[propext, Classical.choice, Quot.sound]"}
+            if lines != RECEIPT[key]["axiom_output"] or len(lines) != len(checks):
                 raise ValueError(result)
+            for declaration, line in zip(checks, lines):
+                prefix = f"'{declaration}' depends on axioms: "
+                if not line.startswith(prefix) or line[len(prefix):] not in approved:
+                    raise ValueError(line)
             print(f"{key}: {len(RECEIPT[key]['modules'])} source modules and {len(checks)} axiom audits passed")
 
 

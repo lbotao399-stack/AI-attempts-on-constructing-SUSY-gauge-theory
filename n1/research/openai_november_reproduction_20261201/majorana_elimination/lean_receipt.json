@@ -59,6 +59,104 @@
         "source_sha256": "a8f60a644a49423bf16d541aa76bd4505ad3d64fb80ac48c341aebde1d80e081",
         "local_object_sha256": "205ba633451074516ceb7db381247bf109d503ca92a677894b2d7e366597cea1",
         "exit": 0
+      },
+      {
+        "module": "YM.Gauge.MatrixGroup",
+        "upstream_git_blob": "4a8bddd11553b36e6aac823f85bbb1321b2b55db",
+        "source_sha256": "adb970d6db6d24634fe62419e3c78b6a5818f546c2f1118c3bc6beece48126a5",
+        "local_object_sha256": "52d515a96bc6bb3ff1d765ff5ac3c2843bea8c092466b866e2e3f66886458211",
+        "exit": 0
+      },
+      {
+        "module": "YM.Space.Index",
+        "upstream_git_blob": "277d0a94b1c5ad4d7f0763cdbc6a71ff7b2d0413",
+        "source_sha256": "7baa4a40a2950a205557cca3d35f90df56c8b6ea70a7fca8384e22f7aaa6e770",
+        "local_object_sha256": "e6ae803d865b3175ee7b6134224133700ce375ec3b90939a6d45da64b077d1e2",
+        "exit": 0
+      },
+      {
+        "module": "YM.Lattice.Site",
+        "upstream_git_blob": "4bfd179024535951670eacf4f1f40c132eb9c2af",
+        "source_sha256": "940c283da9f23d3a25e741e8d8952e4ce8dec8bc9e98a44046ced3b7f0d8c8c9",
+        "local_object_sha256": "f8acbba57b3febd693bf90f097083674627e2be98becdf7327a8af6f3ce1621d",
+        "exit": 0
+      },
+      {
+        "module": "YM.Lattice.Path",
+        "upstream_git_blob": "686b51dfb088bea92f0205be2c150cfd30db157a",
+        "source_sha256": "95e02b6313f99c3dffd2870813e373f24af75c9294840d7e55f2f44718b0f6b3",
+        "local_object_sha256": "e97c4b8aa5198578982ca22f8957fecef295b24dd8be9cec89de05e395ba8b8f",
+        "exit": 0
+      },
+      {
+        "module": "YM.Lattice.Faces",
+        "upstream_git_blob": "90aaa465019dcd797a30580e841bf7acda68238d",
+        "source_sha256": "d4aecfebb20059aff568f693d224c504e70312777eb2850b4d5f6dc9cf8b60d3",
+        "local_object_sha256": "43b1dafd94ee38b9263a8a5c2b4526f797cbe8918164f6301b4c422a43270a05",
+        "exit": 0
+      },
+      {
+        "module": "YM.Wilson.Law",
+        "upstream_git_blob": "89ac2a90f9b29bb36145a84001277dd579af7993",
+        "source_sha256": "8ed074914398a6fe8202cd4bf6ed72e1d8d5263375269c67dc7da1df91bd365c",
+        "local_object_sha256": "2eaeccfb6d10bfd2508e1eb16a0501ac841d9ba4326f03f7154bc1db44c56018",
+        "exit": 0
+      },
+      {
+        "module": "YM.Wilson.Symmetry",
+        "upstream_git_blob": "de8dc0f10c8d0f6170402b9a349b63afa278c397",
+        "source_sha256": "f59e999242512cadfc69663e195a3a33c3034d4349ce0baf43e403fe5f1b3c73",
+        "local_object_sha256": "0b86f55c642a384deba712b033395230d5308e9c8f8d534bb88c267b06ddd6c8",
+        "exit": 0
+      },
+      {
+        "module": "YM.Gauge.Lie",
+        "upstream_git_blob": "f487be532e8c678f714db7065a90df1de62423f8",
+        "source_sha256": "3f0833df5dc869b43dbbe4304f04e649188342fbe135a0ef13977af4255a872e",
+        "local_object_sha256": "7638632333cb57931df0f72d016167c8e425e8ce2e64c167085d49ced4a2584e",
+        "exit": 0
+      },
+      {
+        "module": "YM.Gauge.Colors",
+        "upstream_git_blob": "58e8324a324f1042b9bf65022af90ab908c343ca",
+        "source_sha256": "b1529213dfc5f037cd3a2b8dd0988ded8dc93f3d9bb8c1af31188c83a05c1499",
+        "local_object_sha256": "ac781db9c0690a6f9d3af31e99864d2501fef2175273f1b6436aba069868bd66",
+        "exit": 0
+      },
+      {
+        "module": "YM.Gauge.Casimir",
+        "upstream_git_blob": "babfbfb9825955ed7ede3e5e7194956ae0ff9be6",
+        "source_sha256": "d1ce1943593d0e082cce53a00b89404cb4e06787b28a192695c5a009590b3115",
+        "local_object_sha256": "fffd112f4a542ebdcfa2f761c7b3fec1fe214ea422c16a6d290809b7d3f28e5e",
+        "exit": 0
+      },
+      {
+        "module": "YM.QCD.Group",
+        "upstream_git_blob": "c2942301098658fb91356444ddde6b5f532f1141",
+        "source_sha256": "dd7a7cf305804915fa7b8245aa70fbab11cbaa9b49aedc72571b2e2644255735",
+        "local_object_sha256": "a8a68609d1d5a278427eb6e92fe778c5418c4b1af7ee7f89c287c3b7612ea184",
+        "exit": 0
+      },
+      {
+        "module": "YM.QCD.Lattice.Gamma",
+        "upstream_git_blob": "4dc9018de9e0e21500cafeeff8d7ba05755f18fd",
+        "source_sha256": "c1b1d2dca41e5c26afe60268fe0753f64d794ac3a50d5206bae30ff4c1dbb727",
+        "local_object_sha256": "4e6d728ef1bcba5b68edde6bbfb6e283f21a889df09464a664c376f801f3036b",
+        "exit": 0
+      },
+      {
+        "module": "YM.QCD.Lattice.Monomial",
+        "upstream_git_blob": "d996e966c741941e567776546651b728154a57fc",
+        "source_sha256": "0246374e0871c09007f31a44abd8ef1820d300a86ae44b08b99a29e8b928c1c5",
+        "local_object_sha256": "d898fb8a01a36d43b2c7d7b54e26bade581239b6faad1a86958146e43fd53a8c",
+        "exit": 0
+      },
+      {
+        "module": "YM.QCD.Lattice.Stencil",
+        "upstream_git_blob": "44930e4ba24788119949e6a52a8a2cb117323f99",
+        "source_sha256": "a2a716763f37f2ccb383cc21d3cebbcbab1e3e2c08bc49bcb57888c872cbbc63",
+        "local_object_sha256": "21bc71f5818b7bbf3076ff1784cb45da3381b4ae4d0cf241d15aed10c070bc87",
+        "exit": 0
       }
     ],
     "checks": [
@@ -71,7 +169,13 @@
       "WilsonMajorana.three_cell_rows",
       "WilsonMajorana.three_cell_kinetic_bound",
       "WilsonMajorana.residue_certificate",
-      "YM.QCD.Grass.paired_reading_le_of_corners"
+      "YM.QCD.Grass.paired_reading_le_of_corners",
+      "YM.QCD.Lat.advance_star",
+      "YM.QCD.Lat.hop_u",
+      "YM.QCD.Lat.diagonal_hops_vanish",
+      "WilsonMajorana.Temporal.spin_product",
+      "WilsonMajorana.Temporal.wilson_square_band",
+      "WilsonMajorana.Temporal.cofactor_moment_band"
     ],
     "axiom_output": [
       "'YM.QCD.Grass.push' depends on axioms: [propext, Classical.choice, Quot.sound]",
@@ -83,12 +187,19 @@
       "'WilsonMajorana.three_cell_rows' depends on axioms: [propext, Classical.choice, Quot.sound]",
       "'WilsonMajorana.three_cell_kinetic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
       "'WilsonMajorana.residue_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]",
-      "'YM.QCD.Grass.paired_reading_le_of_corners' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      "'YM.QCD.Grass.paired_reading_le_of_corners' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'YM.QCD.Lat.advance_star' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'YM.QCD.Lat.hop_u' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'YM.QCD.Lat.diagonal_hops_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'WilsonMajorana.Temporal.spin_product' depends on axioms: [propext]",
+      "'WilsonMajorana.Temporal.wilson_square_band' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'WilsonMajorana.Temporal.cofactor_moment_band' depends on axioms: [propext, Classical.choice, Quot.sound]"
     ],
     "audit_imports": [
       "MajoranaRestriction",
       "PointDecimation",
-      "GaussianCorners"
+      "GaussianCorners",
+      "WardTemporalMoments"
     ]
   },
   "chiral": {
@@ -504,6 +615,7 @@
   "extensions": {
     "MajoranaRestriction": "7eea773967c7340d50b6e444445f72a4134e0a72e17dd4c0945549f9d3429968",
     "PointDecimation": "4fb6aaf8babcb5d78908abb884972e35a0db4c0f71b8fc07d270110f0942aa14",
-    "GaussianCorners": "31e72e6a54237d51b269f54eaac4fe930e024c5f0fde90009c1b118da92c784a"
+    "GaussianCorners": "31e72e6a54237d51b269f54eaac4fe930e024c5f0fde90009c1b118da92c784a",
+    "WardTemporalMoments": "f21f3d93241818b05e1f142596b8456a652aacf0e354c684a52c99c0f1a26441"
   }
 }
