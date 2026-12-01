@@ -1,0 +1,1 @@
+{'interacting_two_link_moments': 9, 'cross_dependent_collar': True, 'exact_relative_bad_volume': '149999999/9999999950000000', 'exact_positivity_coefficient_l1_bound': 1.4749053524861068e-05, 'signed_current_inequality_test': True, 'independent_histories': True, 'half_ball_exact_checks': 75, 'relative_cutoff_log_power': 66, 'physical_integral': False}
