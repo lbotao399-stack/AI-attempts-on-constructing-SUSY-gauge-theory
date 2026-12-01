@@ -47,6 +47,8 @@ Li Botao, human operator. OpenAI Codex, calculation and Lean replay. The separat
 
 24. The ordered coincident products of the electric and magnetic gluino-glue currents each have scaled limit $3C_4s(m)I_4/4$ throughout the mass cap. Here $s(m)$ is the free Wilson propagator at zero displacement and $C_4$ is the complete four-leaf coefficient above. The scalar is at least $10627217497/17280000000$. The same local products, spatially averaged, retain their coefficients on guarded physical Ward histories. The mass-scale separated determinant sign remains open. [Rooted coherent and electric transfer](rooted_electric_gluino.md) · [Coincident products, normalization and mass bounds](coincident_gluino_clover.md) · [Exact algebra replay](check_coincident_gluino_clover.py)
 
+25. For the complete spatially summed magnetic current the full covariant occupation spectrum has an explicit limiting positive measure. Its total at the fixed negative endpoint lies between $223715/10^5$ and $223731/10^5$. At $t=N/3$ both signed centered magnetic/full-current readings have square-integrable densities on this same spatial spectrum after normalization by the actual full-current slope. The joint estimate retains both thermal images and gives a bound on the original numerator from every spatial band. [Spectral measure and enclosure](magnetic_row_resolvent.md) · [Mixed Ward densities and numerator](magnetic_filtered_ward.md) · [Exact replay](check_magnetic_row_resolvent.py)
+
 **Replay.** We built eight original massive-QCD Grassmann modules, fourteen more massive-QCD modules through the Wilson stencil, and the 56-module chiral dependency closure for the reflection-cone product with Lean 4.32.0. The new theorem `YM.QCD.Grass.majorana_degree_bound` uses the donor's blade coefficient norm. The site-decimation extension kernel-checks the four-shell inequality on any finite graph with these neighbor counts and checks every periodic residue. The third extension proves that a bound for a real-linear reading at every sign corner controls the same reading for every intermediate ordered product. This is the interpolation step in the averaged-density proof, including zero pair amplitudes. The fourth extension checks the submitted Wilson forward and backward double hops and the cyclic-time cofactor moment bound. Of nineteen named axiom checks, eighteen reported `propext`, `Classical.choice` and `Quot.sound`; the spin-factor product reported only `propext`. Input source blobs were compared with the two pinned Git trees. These are local slices of the two submissions. [Exact receipt](lean_receipt.json) · [Grassmann restriction](MajoranaRestriction.lean) · [Point-decimation certificate](PointDecimation.lean) · [Paired interpolation](GaussianCorners.lean) · [Temporal Ward moments](WardTemporalMoments.lean)
 
 Run in this directory, using a Lake project with the pinned Mathlib built for Lean 4.32.0.
@@ -79,6 +81,7 @@ python3 -I -B check_physical_root_contact.py
 python3 -I -B check_endpoint_pressure.py
 python3 -I -B check_distinct_electric_contacts.py
 python3 -I -B check_coincident_gluino_clover.py
+python3 -I -B check_magnetic_row_resolvent.py
 python3 -I -B check_conditional_ward_envelope.py
 ```
 
