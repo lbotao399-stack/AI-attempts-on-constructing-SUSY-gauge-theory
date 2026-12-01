@@ -17,6 +17,10 @@ Li Botao, human operator. OpenAI Codex, calculation and Lean replay. The separat
 
 9. A mass lift on spatial Neumann boxes compares the original signed spin partitions at all couplings. For bare masses at least $-2048\log N/N$ the log cost of one spatial seam is bounded by $C N^{3/2}(\log N)^{5/2}$. [Proof and comparison with the running-mass regime](box_lift_seam_pressure.md)
 
+10. At nonnegative bare mass the original unit-radius blade sum after averaging is at least $(4/3)^{6M^4}$ for terminal side $M$. In the strict negative window the full physical source converges to its conditional contact on unit-coefficient-sum tests for $L/\beta\to\infty$, uniformly in $M$. A sequence matching the leading one-loop mass coefficient has a divergent original norm, vanishing positive-degree blade sum after conditional contact removal and vanishing separated odd Gram forms even at growing degree. [Bounds, mass test and volume ranges](terminal_source_contact.md)
+
+11. Below any fixed strict margin at the one-loop pole, both complete Ward determinants and their homogeneous mass derivatives through order $cN/(\log N)^2$ are exponentially small at the physical separation $N/3$. [Signed normalization, complex mass disk and scope](separated_ward_mass_derivatives.md)
+
 **Replay.** We built eight original massive-QCD Grassmann modules and the 56-module chiral dependency closure for the reflection-cone product with Lean 4.32.0. The new theorem `YM.QCD.Grass.majorana_degree_bound` uses the donor's blade coefficient norm. The site-decimation extension kernel-checks the four-shell inequality on any finite graph with these neighbor counts and checks every periodic residue. The third extension proves that a bound for a real-linear reading at every sign corner controls the same reading for every intermediate ordered product. This is the interpolation step in the averaged-density proof, including zero pair amplitudes. Each of thirteen named axiom checks reported exactly `propext`, `Classical.choice`, and `Quot.sound`. Input source blobs were compared with the two pinned Git trees. These are local slices of the two submissions. [Exact receipt](lean_receipt.json) · [Grassmann restriction](MajoranaRestriction.lean) · [Point-decimation certificate](PointDecimation.lean) · [Paired interpolation](GaussianCorners.lean)
 
 Run in this directory, using a Lake project with the pinned Mathlib built for Lean 4.32.0.
@@ -35,6 +39,7 @@ python3 -I -B check_averaged_signed_norm.py
 python3 -I -B check_spatial_reflection_seam.py
 python3 -I -B check_buffered_reflection.py
 python3 -I -B check_box_lift_seam.py
+python3 -I -B check_terminal_source_contact.py
 ```
 
 The next B08 estimate is the denominator-relative error for signed and marked marginals on one interacting mass trajectory with the original temporal seam. The local fermion elimination leaves this denominator and the physical mass response in the retained gauge–Majorana integral.
