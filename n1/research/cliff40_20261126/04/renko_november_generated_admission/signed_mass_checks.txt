@@ -1,0 +1,45 @@
+Signed bare-mass research verification
+Issue #138 / C15 / PR #274, Wilson–Majorana
+Exact requested input d453923a50dacb9fc0fb10bb336ca8c1af8e9f0a.
+Observed PR head during the work fbf533e21667b40ece03487841fe71098e02a454.
+The two intervening commits address scalar-reference selection and weighted-source covariance. All new results here are on the requested input. No new output commit.
+
+Research by OpenAI Codex, local private handoff for issue assignee Renko6626.
+Companion hand proofs cover the exact joint history push, actual signed Pfaffian orientation, one-stage accretivity, fixed-flat thermal symmetry and the integrated eigenvalue crossing, and the many-stage finite-torus mass disk.
+Independent AI scope review by a separate Codex referee: reviewed all three hand proofs, signed fixed-flat RMS import and matched thermal and center symmetries. Passed at the stated scopes. Editorial clarifications were applied afterward. The referee replayed the original six Lean lemmas and the Python verifier. The final eight Lean lemmas were replayed by the lead after adding the two all-period thermal seam lemmas. No external human review.
+
+Run from n1/research/cliff40_20261126/04/renko_november_generated_admission .
+Reproduction requires the official Lean 4.36.0 standalone distribution, no Mathlib imports. The temporarily installed distribution was removed after the final run. With that lean binary on PATH, run `lean -DwarningAsError=true SignedMassWindow.lean`. Python uses only the standard library.
+
+Actual compiler command
+.signed_mass_tooling/lean-4.36.0-linux/bin/lean --version
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+.signed_mass_tooling/lean-4.36.0-linux/bin/lean -DwarningAsError=true SignedMassWindow.lean
+exit 0
+'SignedMassWindow.poincare_norm_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedMassWindow.shifted_schur_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedMassWindow.one_stage_signed_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedMassWindow.negative_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedMassWindow.raw_cofactor_margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedMassWindow.adjoint_eq_of_commuting_involution' depends on axioms: [Quot.sound]
+'SignedMassWindow.twisted_translation_restores_seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedMassWindow.twisted_inversion_restores_seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+A source scan for whole-word proof placeholders, added axioms and unsafe declarations passed. The ordered-field statements and the integer seam identities use only core Lean. The sixth theorem formalizes the implication between endomorphism equalities once the involution and covariance have been established. None of the eight statements assumes or asserts a formalization of the physical integration proof.
+
+Actual exact calculation
+python3 -I -B verify_signed_mass_twist.py
+exit 0
+oriented edge identities: 1176
+inversion edges requiring center -1: 44
+plane actions: 392
+4D centered cell and nested frame identities: 1620
+disjoint coisometry rows: 256
+four-dimensional Fourier aliases: 81
+flat retained Schur evaluations: 4
+negative-direction budgets: 16
+half-gap endpoints: 8
+PASS (3597 finite checks; some categories overlap)
+
+The exact controls are finite algebra, oriented edge, and coordinate checks. The aligned flat coarse reference inside these checks is not the averaged physical answer. The singular mass of the actual integral follows from the analytic bounds and subspace argument in signed_mass_twisted_zero.md. The constrained work was local. No GitHub writes, score edits, new paid resources or external messages.
+
