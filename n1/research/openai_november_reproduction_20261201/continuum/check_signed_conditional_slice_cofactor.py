@@ -22,3 +22,12 @@ for g,h in product(G,repeat=2):
 assert sum(S.trace(K.extract(g,h)*K.extract(g,h).T)
            for g,h in product(G,repeat=2))==norm
 print("18 exact conditional marks and mass stabilities; 36 antipodal pointwise HS controls pass.")
+s=[Q(1,100),Q(1,4),Q(1,2)];x=S.symbols('x')
+from itertools import combinations
+full=S.Poly(S.prod(1+x*q for q in s),x)
+for n in range(4):
+    for occ in combinations(s,n):
+        P=S.Poly(S.prod(1+x*q for q in occ),x)
+        for j in range(4):
+            assert 0<=P.nth(j)<=full.nth(j)<=sum(s)**j/S.factorial(j)
+print("Exact conditional occupation mass coefficients and factorial upper bound passed.")

@@ -198,3 +198,104 @@ locates a valid interface that an actual time-travel cofactor
 bound must extend, rather than giving an absolute-before-
 conditioning replacement for the original signed Pfaffian.
 No score change.
+
+### Actual local conditional mass coefficients and magnetic cutoff defect
+
+For an admissible positive one-slice real spatial mass mark \(V(g)\)
+write \(S(g)=B^{-1/2}V(g)B^{-1/2}\) on the canonical one-particle
+space, including its two spin copies. At fixed g, with the full
+outside gauge integration left untouched, the ratio
+\(w(g;t)/w(g;0)\) for the mass slice \(B+tV\), in the
+**original** normalization, has nonnegative coefficients:
+\[
+ 0\le [t^j]\frac{w(g;t)}{w(g;0)}
+        \le e_j(\operatorname{spec} S(g))
+        \le \frac{(\operatorname{Tr}S(g))^j}{j!}.
+\]
+Here the ratio is interpreted only on \(w(g;0)>0\); its undivided
+version holds everywhere almost surely. To prove it, conjugate
+the change of the one-particle block by the original \(B^{1/2}\).
+In the complementary-occupation representation the relative
+polynomial on any occupation fiber becomes an exterior product of
+\(I+tS\). The coefficient operator is positive; each occupation
+sees a subset of the full nonnegative spectrum, which is bounded
+by the full \(e_j\). The original pure pair factor only conjugates
+this comparison, and the outside density is the same positive R(g).
+This controls the actual local normalized mass-source coefficients
+without using a pointwise comparison among signs of unintegrated
+Pfaffians. For \(V=V_B\) of the soft spectral lift, the trace
+\(\operatorname{Tr}S(g)\) is bounded by
+\(C|B|(a^{5/2}+aN^{-3})\).
+
+At true logarithmic running and **any** vanishing real mass,
+[#53's signed magnetic response](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/work/27-october-ym-majorana/n1/research/october_ym_majorana_20261124/wilson/signed_window/signed_magnetic_gluino_response.md)
+proves uniform integrability in the actual positive spatial
+marginal of \(Y=\sum_{P\in F}\beta(1-q_P)\) for any fixed
+finite collection F of spatial faces. It uses convergence of the
+scaled elementary plaquette distribution and actual first moment,
+not the narrower signed-Pfaffian total variation window.
+For the complete sum of spatial magnetic gluino–clover planes
+on a fixed pair of sites in the slice, divided by \(g\) on each
+source, the product of their actual row norms is at most \(C Y\).
+The same holds with a prescribed bounded spatial transport;
+enlarge F for the two original clovers. Therefore a genuine
+large-field cutoff defect in the near-pole integrated
+conditional cofactor now satisfies
+\[
+ \int_{Y>A}
+   |C_{g,2}[J_{\rm mag}/g,J'_{\rm mag}/g]|\,dg
+ \le C\,\omega_T(Y\,\mathbf1_{Y>A})\ \longrightarrow\ 0
+\]
+in the iterated \(N\to\infty,\ A\to\infty\) limit.
+Likewise its same-slice local soft-lift stability is
+\(O(|B|(a^{5/2}+aN^{-3}))\) after integrating g, by (1)
+and bounded \(\omega_T(Y)\). This is an actual signed
+large-field estimate at that source scale and mass, not
+an assumed high moment or a new positive auxiliary law.
+At higher curvature degree it would need the corresponding
+higher weighted moments; first-moment uniform integrability
+cannot be silently reused. As an independent nonzero comparison
+at the same near-pole masses, #53 already proves the magnetic
+spatial \(O_{12}\) component's rescaled point coefficient
+\(3/(2\pi^4)\) on its shrinking equal-time window. Neither
+this new conditional bound nor that limit supplies the
+time-separated complete electric-plus-magnetic X3 norm.
+
+### Actual microscopic projected magnetic bound at arbitrary transfer time
+
+A second concrete consequence concerns the same-slice adaptive spatial
+projection \(P_s=\mathbf1_{[0,\Lambda a]}(W_s)\) at fixed
+\(\Lambda>0\), where \(a=-m=b/\beta\); both projected spinor rows
+can be separated in transfer time. For each point root x with a
+fixed finite spatial clover support, right-project its original
+magnetic source row by \(P_s\) (with spin identity). The deterministic
+diamagnetic diagonal estimate from the adaptive lift gives
+\[
+ \|J_{\rm mag,x}(g)P_s(g)/g_N\|_2^2
+ \le C_\Lambda(a^{3/2}+N^{-3})\sum_{P\in F_x}\beta(1-q_P).
+\]
+Indeed compress each of the finitely many point rows with
+\(\|E_xP_s\|_{\mathrm{HS}}^2
+  =\operatorname{tr}_{\rm color}(P_s)_{xx}\), and use the
+complete spatial clover chord bound. The relative canonical
+operator has the same fiber norm bound, including its fixed
+spin sums, so both true thermal squares are
+\(O_\Lambda(a^{3/2}+N^{-3})\) by the actual plaquette first
+moment. In the exact positive transfer eigenbasis the usual
+two-arc arithmetic Cauchy–Schwarz inequality then gives,
+uniformly in all disjoint time gaps,
+\[
+ |\langle\text{projected magnetic row at }(t,x)\,
+              \text{projected barred magnetic row at }(0,y)
+           \rangle_{\mathrm{orig}}|
+ \le C_\Lambda(a^{3/2}+N^{-3}).
+\]
+The sources may be nonlocal within their slice through \(P_s\);
+they preserve gauge covariance and are genuine bounded
+relative canonical insertions. This is for point roots (or
+a fixed number of roots), not a volume-uniform \(\ell^1\)
+sum over an entire spatial plane. It controls a physical
+near-pole integrated projected component but does not show
+\(N^{-4}\)-scale propagation or a lower bound. The temporal
+electric mark and high-travel EOM dependence are not
+included in this native positive argument.
