@@ -1,0 +1,211 @@
+{
+  "rubric": "continuum-existence",
+  "version": "2.0.0-draft.1",
+  "baseline_ledger_version": "1.0.0",
+  "baseline_ref": "c926bd73b20bfa10a629bcedb10db691760f4741",
+  "stages": [
+    {
+      "id": "X1",
+      "ids": [
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06",
+        "A07",
+        "A08",
+        "A09",
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B07",
+        "B10",
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06"
+      ],
+      "weight": 40,
+      "scores": {
+        "native_original": 25,
+        "native_corners": 26,
+        "wilson_majorana": 40
+      },
+      "title": "Finite physical regulator and source algebra",
+      "prerequisites": []
+    },
+    {
+      "id": "X2",
+      "ids": [
+        "B08",
+        "B09",
+        "C14",
+        "C15",
+        "C16",
+        "C17",
+        "C18"
+      ],
+      "weight": 11,
+      "scores": {
+        "native_original": 0,
+        "native_corners": 0,
+        "wilson_majorana": 0
+      },
+      "title": "One admissible massless RG history",
+      "prerequisites": [
+        "X1"
+      ]
+    },
+    {
+      "id": "X3",
+      "ids": [
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05",
+        "D06",
+        "D11"
+      ],
+      "weight": 12,
+      "scores": {
+        "native_original": 0,
+        "native_corners": 0,
+        "wilson_majorana": 0
+      },
+      "title": "One interacting finite-volume UV limit",
+      "prerequisites": [
+        "X2"
+      ]
+    },
+    {
+      "id": "X4",
+      "ids": [
+        "D07",
+        "D08",
+        "D09",
+        "D10",
+        "D12"
+      ],
+      "weight": 8,
+      "scores": {
+        "native_original": 0,
+        "native_corners": 0,
+        "wilson_majorana": 0
+      },
+      "title": "Volume limit and graded positive reconstruction",
+      "prerequisites": [
+        "X3"
+      ]
+    },
+    {
+      "id": "X5",
+      "ids": [
+        "E07",
+        "E08",
+        "E09",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16"
+      ],
+      "weight": 14,
+      "scores": {
+        "native_original": 0,
+        "native_corners": 0,
+        "wilson_majorana": 0
+      },
+      "title": "Renormalized SUSY Ward and stress hierarchy",
+      "prerequisites": [
+        "X2",
+        "X3"
+      ]
+    },
+    {
+      "id": "X6",
+      "ids": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F08",
+        "F09",
+        "F10"
+      ],
+      "weight": 15,
+      "scores": {
+        "native_original": 0,
+        "native_corners": 0,
+        "wilson_majorana": 0
+      },
+      "title": "Supercharges, physical algebra and vacuum",
+      "prerequisites": [
+        "X4",
+        "X5"
+      ]
+    }
+  ],
+  "frontier": [
+    {
+      "id": "X2a",
+      "stage": "X2",
+      "evidence": "finite/conditional",
+      "next": "One interacting signed shooting map with mass, gauge and wave dials; uniform inverse/remainder and common admissible domain."
+    },
+    {
+      "id": "X2b",
+      "stage": "X2",
+      "evidence": "finite/conditional",
+      "next": "A complete signed normalized bounded RG step including large-field complement and all original sources; summable constants and iterate on X2a history."
+    },
+    {
+      "id": "X3a",
+      "stage": "X3",
+      "evidence": "open",
+      "next": "Common fixed-physical-volume UV limit of all original sources with a nonzero connected interaction witness."
+    },
+    {
+      "id": "X4a",
+      "stage": "X4",
+      "evidence": "finite/conditional",
+      "next": "Match the original graded source Gram panel, including odd pins and collision marks, and bound comparison errors relative to actual signed normalization, uniformly for the stated limits."
+    },
+    {
+      "id": "X5a",
+      "stage": "X5",
+      "evidence": "finite/conditional",
+      "next": "Vanishing renormalized signed Ward defect on the same limiting hierarchy for actual spectator and collision tests; identify currents, stress and contacts."
+    },
+    {
+      "id": "X6a",
+      "stage": "X6",
+      "evidence": "open",
+      "next": "Construct four real charges on one invariant dense domain, prove their anticommutators with physical translations and obtain the specified supersymmetric vacuum."
+    }
+  ]
+}
