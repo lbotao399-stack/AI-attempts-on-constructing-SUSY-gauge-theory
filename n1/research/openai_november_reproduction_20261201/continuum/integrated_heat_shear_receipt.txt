@@ -1,0 +1,1 @@
+231 exact shear Clifford/time-shift relations and 6 exact fourth-order stencil coefficients
