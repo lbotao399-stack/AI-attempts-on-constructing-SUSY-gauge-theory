@@ -1,0 +1,77 @@
+{
+  "actual_nonidentity_temporal_spatial_plaquette_checked": true,
+  "adjoint_colors_per_site": 3,
+  "all_original_variables_retained": true,
+  "arithmetic": "fractions.Fraction, exact rational real and imaginary parts",
+  "both_orientations_of_each_seam_bond_retained": true,
+  "each_link_adjoint_orthogonal_with_determinant_one": true,
+  "executed_command": "python3 -I -B verify_full_wilson_trace.py --source-cache ../chiral_score_20261201/source_cache",
+  "expected_trace_polynomial": "12V*m^2 + 96V*m + 240V",
+  "full_sparse_matrix_sha256": "904de30d9674483b0a3964f0820c820ca11df54b202ae77907cf3f7e54e834b4",
+  "matrix_shape": [
+    972,
+    972
+  ],
+  "noncommuting_link_pair_checked": true,
+  "passed": true,
+  "periods": [
+    3,
+    3,
+    3,
+    3
+  ],
+  "python_version": "3.12.14",
+  "rational_unit_quaternion_pool": [
+    [
+      "-13/15",
+      "2/15",
+      "4/15",
+      "2/5"
+    ],
+    [
+      "-5/7",
+      "4/7",
+      "2/7",
+      "2/7"
+    ],
+    [
+      "-5/6",
+      "1/6",
+      "1/2",
+      "1/6"
+    ],
+    [
+      "-13/15",
+      "4/15",
+      "2/5",
+      "2/15"
+    ]
+  ],
+  "runtime_seconds": 0.576667,
+  "scope": "One exact complete original Wilson-matrix trace fixture; no Pfaffian, determinant, gauge integral, Ward sign, or continuum result is evaluated.",
+  "script_sha256": "9b2884cd3b41f8be300643dddc0d76bb3ed998085689e3e951e65eaddab6f734",
+  "seam_scope": "The prescribed seam is present in the assembled matrix. This trace identity is insensitive to replacing its signs by periodic ones; no negative-control claim is made for detecting the seam from this scalar.",
+  "site_dependent_gauge_links": 324,
+  "source": {
+    "equation": "(2), complete canonical Wilson operator",
+    "git_blob_sha": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+    "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+    "pin": "85526eb1237315a51e674408f064023da3a32b7a",
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory"
+  },
+  "source_blob_verified_in_this_run": true,
+  "sparse_implicit_zeros": 905904,
+  "spatial_spinor_seams": "periodic in all three directions",
+  "spinor_components_per_site": 4,
+  "standalone_command": "python3 -I -B verify_full_wilson_trace.py",
+  "stored_nonzero_entries": 38880,
+  "temporal_seam_bonds": 27,
+  "temporal_spinor_seam": "antiperiodic",
+  "third_party_dependencies": [],
+  "trace_polynomial_in_real_m_ascending_coefficients": [
+    "19440",
+    "7776",
+    "972"
+  ],
+  "volume": 81
+}
