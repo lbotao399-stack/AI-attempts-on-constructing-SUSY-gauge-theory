@@ -1,0 +1,34 @@
+# The full absolute Ward numerator in magnetic selfcorrelation units
+
+Issue 149, B08.3.4. Li Botao, human operator. OpenAI Codex calculation on `a25103142b8b155ab37de405e5b536943a942658`. Keep the fixed source, summed sink, centered difference, and two original Wilson histories of the [chiral numerator estimate](chiral_numerator_slice.md). At $m=1/2592$, $n=N^3$, $\beta\ge1$, take either $r=u-1$ or $r=u+1$ in the range of that estimate. Write $h=c_2^B(r)>0$ for the physical magnetic selfcorrelation. There are constants $c_m>0$, $D_m^{\rm cost}<\infty$, independent of $N,\beta,u$, such that for sufficiently large compatible $N$,
+$$
+ Z_N^{-2}\iint |K_P(u)|\,dW_1dW_2
+ \ge c_m\,\frac{h^2}{N^6(1+\beta)^{D_m^{\rm cost}}}.                    \tag{1}
+$$
+Here $K_P$ is the symmetrized fitting numerator and $Z_N$ is the physical partition function. The bound holds at the prescribed $u=N/3$ itself.
+
+**Transfer of a finite patch estimate to the Wilson integral.** Condition on the exterior of the fixed patch for the [spatial-bond variation at the source](fixed_time_chiral_numerator.md). Let $L$ count its fundamental links and $w$ be the conditional Wilson weight with product probability Haar. A spin-color cofactor, projected on either chirality parity, has quaternion polynomial degree at most four separately in each link, by the [rank-two hopping minor calculation](center_star_polynomial_cost.md). For any such polynomial $p$, with any finite-dimensional Hilbert-space output, one has
+$$
+ \|p\|_\infty\int w\le C_L(1+\beta)^{11L/2}\int w\|p\| .              \tag{2}
+$$
+At a maximum of $w$ use translated stereographic charts on all $L$ quaternion spheres, centered at that maximum. In the product of radius $R=c_L(1+\beta)^{-1/2}$ coordinate balls the weight is at least $e^{-1} \max w$. The gradient of $\log w$ vanishes at the maximum and its chart Hessian has norm at most $C_L\beta$ there and throughout the unit balls, since only the finitely many plaquettes meeting the patch vary. Haar density is bounded above and below in these balls. After multiplying by the product of the fourth powers of the stereographic denominators, the chart polynomial has degree at most $8L$. The supremum of its coefficients is bounded by a fixed constant times the integral of its modulus on the unit product ball, by finite-dimensional norm equivalence. Apply this fact at scale $R$: coefficient recovery costs at most $C_L R^{-8L-3L}$ against the unnormalized integral. The coefficients in this chart bound the original polynomial on the whole product of spheres; equivalently, its values on a unit chart ball form a norm on the fixed space of restrictions of polynomials. Translations preserve that space. For a vector use a unit norming functional at its largest value. This proves (2).
+
+#### Source-bond identity
+
+For fixed exterior put $S=D_m^{-1}$ and let $E,O$ be its even and odd parts under $S\mapsto\gamma_5 S\gamma_5$. On the patch, $p_E=\operatorname{Pf}(CD_m)E$ and $p_O=\operatorname{Pf}(CD_m)O$ are genuine cofactor polynomials. Use the pair of blocks $(zx,zy)$ with $y$ one spatial neighbor of $x$ on the source sheet. On a fixed open neighborhood of the flat patch the [flat patch calculation and free inverse bounds](fixed_time_chiral_numerator.md) controls the two odd blocks by the two even blocks and their first derivatives along three color variations of this source bond. Indeed $\partial S=-S(\partial D_m)S$. At the flat template, writing $aI$ for the diagonal inverse block and $bI\pm c\gamma_i$ for the two neighboring blocks, the odd part in the two even derivatives is measured by the real symmetric matrix with diagonal $b-c$ and off-diagonal $a$, up to an overall sign and factor $1/2$. At spatial axis $i$ its smaller singular value before the factor is $a-|b-c|>0$. This follows directly from the positive free Wilson symbol; the three adjoint infinitesimal rotations together have squared norm sum two on each color. The massive Neumann series is uniformly localized and the four local inverse blocks stay close enough to their flat values on the chosen patch for this inequality to persist. The finite patch and its open neighborhood depend only on $m$.
+
+Multiply the differential bound on this neighborhood by the positive Pfaffian. The logarithmic derivative of the Pfaffian is bounded by $C_m$ from $\tfrac12\operatorname{Tr}(S\partial D_m)$, the fixed rank of a changed bond and $\|S\|\le1/m$. Each derivative of $p_E$ is bounded by $C\|p_E\|_\infty$ on the whole patch by the fixed one-link polynomial degree. Hence the supremum of $\|p_O\|$ on the flat neighborhood is bounded by $C_m\|p_E\|_\infty$. This neighborhood determines every polynomial in the fixed patch space by real analyticity, so its supremum controls the global supremum with constant depending only on $m$. Apply (2) to the pair of even blocks, then integrate over the exterior. With $O_{\max}$ and $E_{\max}$ the largest physical expectations of the respective Hilbert–Schmidt block norms over $x,z$ on their two slices, translation and the uniform patch constants give
+$$
+ O_{\max}\le C_m(1+\beta)^{11L/2}E_{\max}.                              \tag{3}
+$$
+All comparisons use the same $Z_N$.
+
+**Absorption in the original numerator.** Put $r_B=c_1^B(r)/h$, and let $F$ be the largest physical expectation of $\|E_{zx}+r_B\gamma_0 O_{zx}\|_{\rm HS}$ over the same two slices. Magnetic blades commute with $\gamma_0$ and are chirality even. The two original magnetic spin traces give $h\le C n O_{\max}$ and $2|r_B|h\le C n F$. The [electric square in the original symmetrized numerator](chiral_numerator_slice.md) gives $hF\le Cn(1+\beta)^{97}Z_N^{-2}\iint |K_P(u)|\,dW_1dW_2$. If $|r_B| C_m(1+\beta)^{11L/2}\le1/2$, use $E_{\max}\le F+|r_B|O_{\max}$ in (3) and absorb the second term. Otherwise use the bound $2|r_B|h\le CnF$. Both cases give $F\ge c_m h/[n(1+\beta)^{11L/2}]$. This proves (1) with exponent $97+11L/2$. Using the center-even homogeneous link charts for the cofactor and the electric square reduces the exponent to $64+2L$. [Independent proof and checks](physical_numerator_magnetic_lower_bound_review.md)
+
+At $u=N/3$, $g^2=4/\beta=K/\log N$ for fixed $K>0$, the physical magnetic selfcorrelation at either adjacent slice obeys $\log h=-Mu+o(N)$ with $M=\log(2593/2592)$. Each sign part has at least $[2\cosh^2(16\beta)]^{-1}$ of the absolute numerator mass by the source-star comparison. The upper bound by the two massive resolvents gives the matching exponent. Thus
+$$
+ \lim_{\substack{N\to\infty\\3\mid N}}
+ \frac1N\log\frac{\iint\max(\pm K_P(N/3),0)\,dW_1dW_2}{Z_N^2}
+ =-\frac23\log(2593/2592).
+$$
+The [determinant](physical_determinant_face_margin.md) has the same two sign-part rates at this physical cut. The signs of the integrated differences require a relative comparison between these masses.

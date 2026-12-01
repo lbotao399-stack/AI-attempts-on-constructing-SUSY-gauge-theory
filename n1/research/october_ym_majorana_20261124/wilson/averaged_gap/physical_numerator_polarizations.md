@@ -1,0 +1,26 @@
+# Four centered face tests for the physical numerator
+
+Use the same two independent Wilson histories, original fixed-point clover probe, $t=N/3$, $N\ge36$, and spin readouts as in [the determinant calculation](physical_determinant_face_margin.md). For the physical numerator kernel
+$$
+ K_P(U,V)=\tfrac12[s_2(U)\tau_1(V)-s_1(U)\tau_2(V)
+                   +s_2(V)\tau_1(U)-s_1(V)\tau_2(U)]
+$$
+take $u=t+\epsilon$, $v=t+\eta$ with $\epsilon,\eta\in\{-1,1\}$. Write $c_i^B,c_i^E$ for the integrated magnetic and electric self-source spin traces divided by the physical partition $Z_N$. At $\beta\ge1$,
+$$
+ \frac{\iint |K_P|\,dW(U)dW(V)}{Z_N^2}
+ \ge \frac{c}{N^6(1+\beta)^{30}}
+ \max_{u,v\in\{t-1,t+1\}}|c_1^B(u)c_2^E(v)-c_2^B(u)c_1^E(v)| .       \tag{1}
+$$
+Indeed select on $U$ all magnetic source leaves and the magnetic sink faces at $u$, killing $\tau(U)$. The integrated selected $s(U)$ is $Z_N\epsilon(c_2^B(u),c_1^B(u))/2$. Select on $V$ the electric source leaves and electric sink faces at $v$. The integrated $\tau(V)$ is $Z_N\eta(c_2^E(v),c_1^E(v))/2$. The other centered placement has no shared electric face. The two left $\gamma_0$ factors interchange the spin readouts in **both** columns. Hence the signed selected numerator divided by $Z_N^2$ is $\epsilon\eta[c_1^B(u)c_2^E(v)-c_2^B(u)c_1^E(v)]/8$. The face count and the six-link antipodal estimate are those of the determinant proof.
+
+When the four $c_2$ are positive, all four tests vanish exactly if the normalized readouts $c_1^B(u)/c_2^B(u),c_1^E(v)/c_2^E(v)$ take one common value at both neighbors. At the positive endpoint, if the largest of these four cross-family differences is at least $\exp[-o(N)]$, the same argument as for the determinant gives the exact rate $-2\log(2593/2592)/3$ for each sign part of $K_P$. This condition concerns the original integrated spin polarizations.
+
+**An obstruction in positive transfer measures.** Start with the [massive Wilson–Maxwell projected positive spectral measures](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/375d6163f41b28920b69e719b300b5aaa38eb3a5/n1/research/cliff40_20261126/15/b08_center_ward_20261128/reviews/positive_endpoint_threshold_weights.md), in divided-clover units. Give each forward matrix weight $H_\sigma$ at energy $E$ its reflected thermal term $e^{-(N-u)E}H_{-\sigma}$ at lag $u$, in addition to $e^{-uE}H_\sigma$. This is the [folded comparison used for the spin-ordering test](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/375d6163f41b28920b69e719b300b5aaa38eb3a5/n1/research/cliff40_20261126/15/b08_center_ward_20261128/physical_period/positive_mass_spin_order.md). Its spectrum starts at $M=\log(2593/2592)$. The free threshold calculation bounds each forward positive matrix norm, after multiplication by $e^{Mu}$, by $C(1+u)^{-4}$. The difference of its values at $u=t-1,t+1$, in these same scaled units, is bounded by $Ct^{-5}$. Indeed on $x=E-M\ge0$ the difference multiplier is at most $2xe^{-(t-1)x}\le (C/t)e^{-(t-1)x/2}$. Domination by the trace and the threshold bound at half the lag prove the assertion. The reflected term at the two neighbors is exponentially small after scaling.
+
+Add two positive atoms to each spin measure at $E_1=M$ and $E_2=M+\log(1+1/t)$. Prescribe each difference $D_j$ of their two Hermitian spin matrices by requiring $G_+(u)=G_-(u)$ as entire matrices at $u=t-1,t+1$. With the rows scaled by $e^{Mu}$, the coefficient of $D_j$ is
+$$
+ e^{-u(E_j-M)}[1-e^{-(N-2u)E_j}].
+$$
+Apart from errors $O(e^{-M(t-2)})$ the two rows are $(1,q^{t-1})$ and $(1,q^{t+1})$ with $q=t/(t+1)$. Their determinant has magnitude $q^t(q^{-1}-q)\ge1/(et)$ before the error and at least $1/(2et)$ eventually. Each scaled right side has norm at most $Ct^{-4}$ and their difference at most $Ct^{-5}$. Subtracting the two rows eliminates the first column up to the stated exponential error. Cramer's rule therefore gives $\|D_1\|+\|D_2\|\le Ct^{-4}$. Add the positive and negative spectral parts of each $D_j$ to the plus and minus spin measures respectively. Both measures stay positive and acquire exactly the prescribed difference.
+
+At every fixed gap the atoms vanish in the limit. Throughout $3\le u\le5N/12$ their additional scaled matrix norms are at most $Ct^{-4}$, so the [time-summed suppressed-spin estimate](positive_mass_temporal_spin_bound.md) still holds. At the two physical neighbors the positive free diagonal sums themselves have order $t^{-4}$ in scaled units. All four tests in (1) vanish in this example. Moreover the two derivative matrices coincide there in the sense $\partial_0^cG_+(t)=\partial_0^cG_-(t)$, as do the two centered derivatives of the full norms. The [original signed numerator formula](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/375d6163f41b28920b69e719b300b5aaa38eb3a5/n1/research/cliff40_20261126/15/b08_center_ward_20261128/physical_period/positive_mass_spin_order.md) then gives zero exactly. These are positive comparison measures. The actual Wilson integral in (1) still requires its microscopic polarization information. [Exact rational two-atom and centered-sign tests](check_numerator_polarizations.py)

@@ -1,0 +1,31 @@
+# Independent review of the magnetic lower bound for the physical numerator
+
+Issue 149, Wilson–Majorana B08.3.4. OpenAI Codex, independent calculation for Li Botao, input `a25103142b8b155ab37de405e5b536943a942658`. I checked the [magnetic lower bound](physical_numerator_magnetic_lower_bound.md), input blob `8d52cc65d0a9373e2cb8fa0a6f3f00a7d2d63542`, at $m=1/2592$. Write $h=c_2^B(r)>0$ at either centered neighbor $r=u\pm1$, $n=N^3$ and $A(u)=Z_N^{-2}\iint |K_P(u)|\,dW_1dW_2$, for the original fixed-source symmetrized numerator.
+
+**Patch comparison.** At fixed exterior take the pair of blocks $p_E=\operatorname{Pf}(CD_m)(E_{zx},E_{zy})$, with $y$ the spatial neighbor of $x$, and define $p_O$ analogously. On the fixed near-flat patch the [source-bond differential inequality](fixed_time_chiral_numerator.md) controls the odd blocks by the even blocks and their three one-link derivatives. The Wilson block singular-value floor is $1/\|D_m^{-1}\|\ge m$. Since each differentiated hop has bounded rank and norm,
+$$
+ |\partial\log\operatorname{Pf}(CD_m)|
+  =\tfrac12|\operatorname{Tr}(D_m^{-1}\partial D_m)|\le C_m .
+$$
+Multiplying the local estimate by the positive Pfaffian and applying the product rule bounds $p_O$ there by $C_m(\|p_E\|+\sum_J\|\partial_J p_E\|)$. The derivatives in the specified bond are bounded by $C\|p_E\|_\infty$ by finite-dimensional polynomial norm equivalence, independently of volume. The supremum on the fixed open product neighborhood is a norm on scalar patch polynomials, since vanishing there implies vanishing on the connected product of spheres. For tensor outputs take a unit norming functional at a global maximum. Thus $\|p_O\|_\infty\le C_m\|p_E\|_\infty$ uniformly in the exterior and the sink. The [flat-edge replay](check_flat_edge_chirality.py) passed three exact flat Wilson recurrence tests and eighteen noncommuting spin/color derivatives.
+
+**Polynomial cost.** With $L$ fixed links and weight $w$ the original conditional Wilson exponential, the proposed cost $(1+\beta)^{11L/2}$ follows from radius $R=c_L(1+\beta)^{-1/2}$ about a maximum of $w$. The gradient vanishes there and the Hessian of $\log w$ is bounded by $C_L\beta$. The stereographic numerator degree is at most $8L$ and the product volume has dimension $3L$, giving $R^{-8L-3L}$.
+
+A sharper bound is available for these cofactors. They are invariant under the antipode of each fundamental link separately because the Dirac operator uses its adjoint rotation. The quaternion representative of degree at most four in each link can therefore be made homogeneous of degree four in that quaternion by parity averaging and multiplication of its lower terms by powers of $|q|^2=1$. In a chart at any base tuple, after translation, use $q=(1,v)/\sqrt{1+|v|^2}$ in each sphere. The common denominator is $\prod_j(1+|v_j|^2)^2$ and the numerator has total degree at most $4L$. Its coefficients bound the global spherical supremum by homogeneity. The same reasoning applies after a norming functional.
+
+In the Euclidean half-ball $|v|\le R$, $\nabla\log w(0)\cdot v\ge0$, the Hessian bound gives $w(v)\ge c_L w(0)$. Coefficient recovery on a unit half-ball is uniform in its orientation by orthogonal rotation and finite-dimensional norm equivalence. After scaling by $R$ this costs $R^{-4L-3L}$ against its unnormalized integral. The chart density is bounded below, and the image is inside a product of geodesic balls of radius $C R$. Integrating the bound over **all** base tuples, the measure of centers covering any given integration point is at most $C_L R^{3L}$. Interchanging the two integrals gives
+$$
+ \|p\|_\infty\int w\le C_L(1+\beta)^{2L}\int w\|p\|.
+$$
+The Hessian belongs to the Wilson weight alone, with the positive Pfaffian carried by $p$. Integrating over the exterior and dividing by the same partition function gives $O_{\max}\le D E_{\max}$ with $D=C_m(1+\beta)^{2L}$ for the largest block expectations. Passing from the pair of neighboring source blocks to their separate maxima costs at most a factor two.
+
+**Absorption and the two signs.** With $r_B=c_1^B(r)/h$ let $F$ be the maximum physical expectation of $\|E_{zx}+r_B\gamma_0O_{zx}\|_{\rm HS}$. The magnetic trace identities give $h\le C n O_{\max}$ and $2|r_B|h\le C n F$. The first bound uses precisely the odd part, since the magnetic blades are chirality even and the second trace inserts $\gamma_0$. If $|r_B|\le1/(2D)$ then $O_{\max}\le D(F+|r_B|O_{\max})\le D F+O_{\max}/2$. If $|r_B|>1/(2D)$ then $CnF>h/D$ by the second trace bound. Thus $F\ge c h/(nD)$ in both cases. The [two-history electric face extraction](chiral_numerator_slice.md) gives $hF\le C n(1+\beta)^{97} A(u)$, proving the stated $h^2/N^6$ dependence.
+
+The same homogeneous coordinates improve this last power to $64$. In the [conditioned square determinant](spatial_sum_point_propagator.md) each of the 48 adjacent links appears in precisely one row and each of the nine free central links in two rows, with quaternion dependence linear per occurrence at both corners. Its polynomial is therefore homogeneous separately with degrees $1$ and $2$, respectively. Use finitely many rotated caps with base scalar coordinate $q_0\ge1/2$ on each sphere and coordinates $v=q_{\rm vec}/q_0$. Its numerator has total degree at most $48+2\cdot9=66$ and the common positive denominator is bounded above by a fixed constant on these caps. The same line slicing and product-ball integration give determinant lower bound $c R^{66}$, so the square costs $(1+\beta)^{33}$. The source color frame costs $\sqrt\beta$ and the six antipodal extractions cost $(1+\beta)^{30}$, giving total extraction power at most $64$.
+
+At $u=N/3$ each sign therefore satisfies the explicit inequality
+$$
+ \frac{1}{Z_N^2}\iint\max(\pm K_P,0)\,dW_1dW_2
+ \ge\frac{c_m h^2}{2 N^6(1+\beta)^{64+2L}\cosh^2(16\beta)}.
+$$
+Here the sign fraction follows from the [two point-source stars](six_clover_inverse_moments_review.md). With $\beta=4\log N/K$ and fixed $K>0$, the denominator outside $h^2$ has logarithm $o(N)$. The magnetic lower rate and the fieldwise two-inverse upper bound give exactly $-2\log(2593/2592)/3$ per $N$ for both signs. Their difference is the signed integrated numerator.
