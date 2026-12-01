@@ -36,3 +36,16 @@ All seven nonconstant spin components therefore vanish uniformly over the origin
 **Cluster readout.** For the $36^4$ cold-start, origin-zero field of the [matched-seam comparison](cluster_seams.md), the other six spatial spin profiles were run with the same seed, 32 threads and common mass enclosures. Bit zero of the worker mask is the temporal sign; its upper three bits give $s$. Both the solver and interval residual use the chosen mask on wrapping edges. The two patched files have SHA-256 `eba99d41f47e65143913ef45fc5fef68ed57f62894e27604c9f4e2bccaf596db` (solver) and `3b5282653d532a513063d628b8cf5061123e42f6afdf54a686fc3e8b53b34bfa` (certifier). Each real sheet-to-sheet clover interval was formed by the signed sum divided by eight, reversing both endpoints for a negative coefficient. Across both masses, the three lags, two spins and four source–sink choices, all $7\cdot48=336$ nontrivial sheet intervals exclude zero with absolute lower bound $2^{-34}$. These are finite conditional source contractions on one field. [Additional six spin profiles](spatial_masks36.json.xz) · [Exact dyadic transform](check_winding.py)
 
 The transfer reviewer independently checked the orientation, the logarithm integral and two finite-field fixtures, including a singular spin sector. The normalized propagator formula requires all eight sector inverses; the complementary-Pfaffian formula extends to kernels.
+
+**Six complete histories.** All eight spatial spin sectors are now available at temporal origin zero on each of the six matched gauge fields. The two mass enclosures are those for $\pm3/(25\log N)$. For each row below, the seven nonzero sheet displacements and 48 readings give 336 real intervals. The lower bound in the last column holds for every interval's absolute value.
+
+| Side | Start | Positive | Negative | Strict lower bound |
+|---:|---|---:|---:|---:|
+| 36 | cold | 152 | 184 | $2^{-34}$ |
+| 36 | hot | 199 | 137 | $2^{-35}$ |
+| 45 | cold | 193 | 143 | $2^{-37}$ |
+| 45 | hot | 204 | 132 | $2^{-38}$ |
+| 48 | cold | 173 | 163 | $2^{-35}$ |
+| 48 | hot | 181 | 155 | $2^{-35}$ |
+
+Thus all $2016$ nontrivial real sheet intervals exclude zero. The recombined archive retrieved from the cluster had SHA-256 `ef5699a63404a86a7cfe881cb08a3b780e489f6e1d0c31f1f4d9d48f66e191e1`; the first history agrees entry for entry with the earlier archive. The joint thermal gauge integral and its Ward endpoint signs remain unevaluated by these fixed-field tests. [Other five histories](spatial_masks_additional.json.xz) · [Exact interval replay](check_winding.py)
