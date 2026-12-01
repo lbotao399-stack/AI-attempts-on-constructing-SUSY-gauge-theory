@@ -1,0 +1,50 @@
+{
+  "lean": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "status": "passed",
+  "review_modules": {
+    "CombinedAcceptance": "b9c606b7b74d72b8f12c6da9ecde6884ee39d5dd2af32d397165cd56f94f7692",
+    "AcceptanceSpec": "e80ba4844a6a4ae4155cc858e0464a44d919409f3379ce5a92f6d03d8bcbef82",
+    "OPECheck": "4b88cf4208bd8a9dd750e5cdae240298bf693691f72099ce326d814345be31c9",
+    "OPESpec": "5f849af5543f40dc9961f3fd1b5af6a00e8bfc1d97722ad3ba90c83a38f1972d"
+  },
+  "exercises": {
+    "OctoberRollCharacter": {
+      "source_sha256": "3f12a5ba2db60d404058f82500e74a5ec332635eade1e12d9ffe95996c34a1a3",
+      "exit": 0,
+      "log_sha256": "832e4415d1c23ae76248e9970e68fc58c0a95cc46c9fabe3e331b6bd9bbeac48",
+      "axioms": {
+        "OctoberRecovery.roll_readout": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.roll_character": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "03cd540d03db3448bb1188a1c71f4f1ace5eb20cd5d44f5ae129935d9b45aa8f"
+    },
+    "OctoberRollResidues": {
+      "source_sha256": "d40317701c60ae8e8891afefcd0aa20f0f610a2b1e5f1dd7d7c11559ec170b76",
+      "exit": 0,
+      "log_sha256": "3c66d9715da039992c75ca398b74c1de93b2b70fa372460d434a2ca64fdc73da",
+      "axioms": {
+        "OctoberRecovery.roll_residue_translation": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.roll_residue_uniform": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "2fadec693e0a2f1088215aefea3b5e6f12556b74995150c1a0bf45d4f8d54346"
+    }
+  },
+  "suite": "roll-character",
+  "source_manifest_sha256": "7b4aefb2b7554495342c87ae9123e3e4137d02f0c03a08ed3eefe5988f4d9329"
+}
