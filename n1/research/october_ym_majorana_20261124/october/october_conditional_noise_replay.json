@@ -1,0 +1,37 @@
+{
+  "lean": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "status": "passed",
+  "review_modules": {
+    "CombinedAcceptance": "b9c606b7b74d72b8f12c6da9ecde6884ee39d5dd2af32d397165cd56f94f7692",
+    "AcceptanceSpec": "e80ba4844a6a4ae4155cc858e0464a44d919409f3379ce5a92f6d03d8bcbef82",
+    "OPECheck": "4b88cf4208bd8a9dd750e5cdae240298bf693691f72099ce326d814345be31c9",
+    "OPESpec": "5f849af5543f40dc9961f3fd1b5af6a00e8bfc1d97722ad3ba90c83a38f1972d"
+  },
+  "exercises": {
+    "OctoberConditionalNoise": {
+      "source_sha256": "d9b6ff5f89b98864a54d17cbffd58346e501f3f2d5d8fa9524636e439431f9f8",
+      "exit": 0,
+      "log_sha256": "c98187f41a6baaf75c65e7a8c8ccfdeacf1475d45829e507a9b5090d22a01cc5",
+      "axioms": {
+        "OctoberRecovery.tagged_noise_center": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.tagged_noise_square": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OctoberRecovery.tagged_past_orthogonal": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "5b8231ceaa8f5e3a7eb3c5b7947cae7afa553fd046d280e82ff3b502233f5a6f"
+    }
+  },
+  "suite": "conditional-noise",
+  "source_manifest_sha256": "7b4aefb2b7554495342c87ae9123e3e4137d02f0c03a08ed3eefe5988f4d9329"
+}

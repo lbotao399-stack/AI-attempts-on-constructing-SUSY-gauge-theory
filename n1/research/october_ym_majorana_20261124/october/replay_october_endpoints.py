@@ -348,6 +348,9 @@ JOINT69_DECLARATIONS = JOINT67_DECLARATIONS | {
 OBSERVED_LINK_DECLARATIONS = {
     "OctoberObservedLinks": ("observed_link_bounds", "localized_noise_bound"),
 }
+CONDITIONAL_NOISE_DECLARATIONS = {
+    "OctoberConditionalNoise": ("tagged_noise_center", "tagged_noise_square", "tagged_past_orthogonal"),
+}
 FRAME_ACCEPTANCE_DECLARATIONS = {
     "OctoberAxialSlabAverage": ("slab_root_sum", "recovered_axial_existence", "rejected_axial_roots"),
     "OctoberFrameAcceptance": ("eligible_order_count", "eligible_tag_count", "frame_mass_uniform_upper"),
@@ -602,6 +605,8 @@ def main():
                        help="Include the explicit Haar-normalized bound on the original October gauge kernel")
     suite.add_argument("--observed-links", action="store_true",
                       help="Check the full and localized likelihood bounds for prescribed terminal links")
+    suite.add_argument("--conditional-noise", action="store_true",
+                       help="Check centered conditional moments with earlier signed marks")
     suite.add_argument("--frame-acceptance", action="store_true",
                        help="Check eligible root counts and the original October frame probabilities")
     suite.add_argument("--connector-price", action="store_true",
@@ -656,7 +661,7 @@ def main():
                        help="Check the normalized regular and forced activity readings")
     suite.add_argument("--replacement-controls", action="store_true",
                        help="Run the replacement replay on a two-root example and two negative controls")
-    parser.add_argument("--through", choices=tuple(DECLARATIONS | PUBLIC_WILSON_DECLARATIONS | FULL_DECLARATIONS | TRANSPORT_DECLARATIONS | JOINT_STATIONARY_DECLARATIONS | JOINT86_DECLARATIONS | ROLL_CHARACTER_DECLARATIONS | CONNECTOR_PRICE_DECLARATIONS | FRAME_ACCEPTANCE_DECLARATIONS | OBSERVED_LINK_DECLARATIONS | POWERED_CYCLE_DECLARATIONS | POSTERIOR_RESPONSE_DECLARATIONS | INVERSE_SHOOTING_DECLARATIONS | COMPACT_RESET_DECLARATIONS | FINITE_HAAR_DECLARATIONS | STATIONARY_DECLARATIONS | PHASE_DECLARATIONS | PROBABILITY_DECLARATIONS | MIXTURE_DECLARATIONS | READING_DECLARATIONS | CONTROL_DECLARATIONS),
+    parser.add_argument("--through", choices=tuple(DECLARATIONS | PUBLIC_WILSON_DECLARATIONS | FULL_DECLARATIONS | TRANSPORT_DECLARATIONS | JOINT_STATIONARY_DECLARATIONS | JOINT86_DECLARATIONS | ROLL_CHARACTER_DECLARATIONS | CONNECTOR_PRICE_DECLARATIONS | CONDITIONAL_NOISE_DECLARATIONS | FRAME_ACCEPTANCE_DECLARATIONS | OBSERVED_LINK_DECLARATIONS | POWERED_CYCLE_DECLARATIONS | POSTERIOR_RESPONSE_DECLARATIONS | INVERSE_SHOOTING_DECLARATIONS | COMPACT_RESET_DECLARATIONS | FINITE_HAAR_DECLARATIONS | STATIONARY_DECLARATIONS | PHASE_DECLARATIONS | PROBABILITY_DECLARATIONS | MIXTURE_DECLARATIONS | READING_DECLARATIONS | CONTROL_DECLARATIONS),
                         help="Save a verified prefix through this module for a later --resume")
     parser.add_argument("--resume", action="store_true",
                         help="Continue an interrupted replay after verifying its completed prefix")
@@ -723,6 +728,8 @@ def replay(args, source, review, out):
         record["suite"] = "joint-39"
     if args.joint_40:
         record["suite"] = "joint-40"
+    if args.conditional_noise:
+        record["suite"] = "conditional-noise"
     if args.frame_acceptance:
         record["suite"] = "frame-acceptance"
     elif args.connector_price:
@@ -830,6 +837,8 @@ def replay(args, source, review, out):
         modules = JOINT39_DECLARATIONS
     if args.joint_40:
         modules = JOINT40_DECLARATIONS
+    if args.conditional_noise:
+        modules = CONDITIONAL_NOISE_DECLARATIONS
     if args.frame_acceptance:
         modules = FRAME_ACCEPTANCE_DECLARATIONS
     elif args.connector_price:

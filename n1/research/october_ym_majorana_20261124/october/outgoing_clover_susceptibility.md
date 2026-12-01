@@ -37,4 +37,6 @@ $$
 $$
 has Lipschitz constant at most $1/2$ on that ball. Its value at zero has norm at most $s/2$. It maps the closed ball to itself and gives the unique source there with mean $y$. The gradient uses the Euclidean color and source inner product. The inverse has Lipschitz constant at most $2/\lambda_0$ by strong positivity of the Hessian on the real ball. This inversion varies the six clover sources at the sampled gauge level; the B08 physical fit varies the bare gluino mass and uses a separated fermion current.
 
+The original October kernel also gives the exact centered integral, conditional squared-error decomposition and orthogonality to an arbitrary real earlier tag mark in Lean 4.32.0. The public driver checks these three declarations with `--conditional-noise`. [Lean statements](OctoberConditionalNoise.lean) · [Build and axiom receipt](october_conditional_noise_replay.json)
+
 [Independent AI review](outgoing_clover_susceptibility_review.md)
