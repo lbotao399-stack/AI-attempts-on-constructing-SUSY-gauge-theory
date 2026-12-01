@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "input_commit": "38a2fa6955acf2749efdc01bd12a8e0d4ea0123f",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 7184,
+      "sha256": "ff8583a27b08baf800ff32d5abcffb5d3eff89bee359752d9c75ab6b24d0499c"
+    },
+    {
+      "path": "WORK_PACKET.md",
+      "bytes": 3325,
+      "sha256": "9661ba75655ce8a3f32ca2d26525081e5b532737cd6581bae7fe41cae55273ff"
+    },
+    {
+      "path": "construction_manifest.json",
+      "bytes": 2611,
+      "sha256": "87b64ac8f1352f02a901363639c394ccfba41f2e86998e54a0a4894c6d1a41ab"
+    },
+    {
+      "path": "endpoint/complete_source_plane_transfer_defect.md",
+      "bytes": 19083,
+      "sha256": "28e163b48f6be06b9e589d947b76bf062d0318843dcf7717b8539dee7fff7f2c"
+    },
+    {
+      "path": "endpoint/complete_source_plane_transfer_defect_receipt.json",
+      "bytes": 3845,
+      "sha256": "ef526f175f36ceab6483f3258fa02add2c7d5b69e92fc1a827a37a6a2fd5789c"
+    },
+    {
+      "path": "endpoint/verify_complete_source_plane_transfer_defect.py",
+      "bytes": 12999,
+      "sha256": "56f30fe155b4551a5499fe04e0a461f9fa70a83412410b84b1afcf1af2606527"
+    },
+    {
+      "path": "input_provenance.json",
+      "bytes": 4224,
+      "sha256": "6435f16e6a66a18fcf933b77691fdec9236144f8c7abac6169963f5954751b81"
+    },
+    {
+      "path": "mass/complete_heavy_mass_polynomial_margin.md",
+      "bytes": 12506,
+      "sha256": "35fe0d6ed80a5c67c127a7fd123172029a08df5ce29b03d3144cbde90551b3e2"
+    },
+    {
+      "path": "mass/explicit_positive_endpoint_receipt.json",
+      "bytes": 8025,
+      "sha256": "e85ef9c3408d1004110f17394c07bc1c2ccc294a19162481b2078ae1e7b76c00"
+    },
+    {
+      "path": "mass/verify_explicit_positive_endpoint.py",
+      "bytes": 19542,
+      "sha256": "ccb9446a57f7b04ade65e3955154b01ab4f00c9a558a50ebe2fcaeef5aa22a57"
+    },
+    {
+      "path": "reviews/acceptance_scope_and_mass_domain_audit.md",
+      "bytes": 10873,
+      "sha256": "a99708360904ea831785436d65432aef1c5a39c818f5b59c663cb61a8f6f8146"
+    },
+    {
+      "path": "reviews/implementation_review_receipt.json",
+      "bytes": 6238,
+      "sha256": "c4dc785858a11c16ee605eeb7e23d946026c9f0e3645c5a0c4bd694b69261b06"
+    },
+    {
+      "path": "reviews/independent_current_form_and_transfer_defect_review.md",
+      "bytes": 12108,
+      "sha256": "8776fa29888e7bd6f5cb2f6c7e652fcbb3f9f995a8b73123591f6f71ade566d1"
+    },
+    {
+      "path": "reviews/independent_endpoint_implementation_review.md",
+      "bytes": 7284,
+      "sha256": "8758764544b24eb3fd385be71ab78e7d9fd77a839ecab5a77cfca341e047138b"
+    },
+    {
+      "path": "reviews/positive_endpoint_acceptance_receipt.json",
+      "bytes": 5978,
+      "sha256": "f8513964e71e9b42675ee21b4846969c4496af4877d994ece333e1e4cf11c633"
+    },
+    {
+      "path": "reviews/positive_endpoint_acceptance_review.md",
+      "bytes": 14698,
+      "sha256": "fb96da85c2ca90f23bcd1fc61c71dcb21b047be7b2621a87447cdde08bf7aa08"
+    },
+    {
+      "path": "signed/complete_wilson_derivative_form.md",
+      "bytes": 13283,
+      "sha256": "5735fae887be838cb20c57a90d86487a9fe004cd8448d3896d57ff8d4a358f57"
+    },
+    {
+      "path": "signed/verification_receipt.json",
+      "bytes": 923,
+      "sha256": "4b89456e642d282f926ee2e391cb0209c73bac8ceeb6c523c0337631b61b68b1"
+    },
+    {
+      "path": "signed/verify_wilson_derivative_form.py",
+      "bytes": 8869,
+      "sha256": "0e9fd19aef0325a80bcda16951c5ff876d66bf92e3bbe780af72e0f077340233"
+    },
+    {
+      "path": "transport/complete_current_first_order_forms.md",
+      "bytes": 9884,
+      "sha256": "27c4750d9b237fff7682c56ba21136ba5322aa6d041123044bb619b633be93c0"
+    },
+    {
+      "path": "transport/complete_current_first_order_forms_receipt.json",
+      "bytes": 1012,
+      "sha256": "2991c9df301cf695efd8351a45a37ff63a13887decea695e43f5e176afe1dc6b"
+    },
+    {
+      "path": "transport/verify_complete_current_first_order_forms.py",
+      "bytes": 10843,
+      "sha256": "8ecdf5364d171ef728e6e96d5ce7f04180aba59112e0e1bdd231e5ab8eb5b0e2"
+    },
+    {
+      "path": "verify_packet.py",
+      "bytes": 6217,
+      "sha256": "71b2216a20fac54aaf4c3e96c0556c13c43966e27084f51597fd745d90b9d48d"
+    }
+  ],
+  "workflow": {
+    "path": ".github/workflows/b08-bv-current-defect-20261201.yml",
+    "bytes": 2210,
+    "sha256": "d4b850599923f5c13c95e05992b7ce4549b08eadd194de4ee27da018470da043"
+  },
+  "programs": [
+    {
+      "path": "mass/verify_explicit_positive_endpoint.py",
+      "receipt": "mass/explicit_positive_endpoint_receipt.json",
+      "group_path": [
+        "primary_exact_groups"
+      ],
+      "exact_groups": 2
+    },
+    {
+      "path": "endpoint/verify_complete_source_plane_transfer_defect.py",
+      "receipt": "endpoint/complete_source_plane_transfer_defect_receipt.json",
+      "group_path": [
+        "primary_exact_groups"
+      ],
+      "exact_groups": 2
+    },
+    {
+      "path": "signed/verify_wilson_derivative_form.py",
+      "receipt": "signed/verification_receipt.json",
+      "group_path": [
+        "primary_exact_groups"
+      ],
+      "exact_groups": 2
+    },
+    {
+      "path": "transport/verify_complete_current_first_order_forms.py",
+      "receipt": "transport/complete_current_first_order_forms_receipt.json",
+      "group_path": [
+        "primary_check_groups"
+      ],
+      "exact_groups": 2
+    }
+  ],
+  "primary_exact_groups": 8,
+  "mathematical_acceptance": "reviews/positive_endpoint_acceptance_receipt.json",
+  "scope": "Byte-consistency and finite exact algebra; analytic acceptance is separately attributed."
+}

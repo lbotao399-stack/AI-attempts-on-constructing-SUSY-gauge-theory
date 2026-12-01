@@ -1,0 +1,120 @@
+{
+  "canonical_ledger_candidate_reviewed": false,
+  "checker_sha256_matches_its_bytes": true,
+  "complete_packet_gate": {
+    "all_packet_and_workflow_hashes_unchanged_during_replay": true,
+    "elapsed_seconds": 79.784,
+    "exit_code": 0,
+    "gate_output_sha256": "a3a55c4c720be7110ff4965d020abfd3176e7425a753f4e532fc2e972197c230",
+    "gate_result": {
+      "accepted_atom": "wilson_majorana:B08.3.4",
+      "admissible_critical_or_residual_sequence_established": false,
+      "assessment_input_checkout": null,
+      "external_input_checkout": null,
+      "frozen_files": 23,
+      "input_commit": "38a2fa6955acf2749efdc01bd12a8e0d4ea0123f",
+      "negative_lower_supplier_established": false,
+      "new_completion_credit": "1/25",
+      "original_input_blobs": 14,
+      "output_checkout": null,
+      "physical_haar_integral_numerically_evaluated": false,
+      "positive_upper_supplier_established": true,
+      "primary_exact_groups": 8,
+      "replays": [
+        {
+          "exact_groups": 2,
+          "program": "mass/verify_explicit_positive_endpoint.py",
+          "receipt_sha256": "e85ef9c3408d1004110f17394c07bc1c2ccc294a19162481b2078ae1e7b76c00"
+        },
+        {
+          "exact_groups": 2,
+          "program": "endpoint/verify_complete_source_plane_transfer_defect.py",
+          "receipt_sha256": "ef526f175f36ceab6483f3258fa02add2c7d5b69e92fc1a827a37a6a2fd5789c"
+        },
+        {
+          "exact_groups": 2,
+          "program": "signed/verify_wilson_derivative_form.py",
+          "receipt_sha256": "4b89456e642d282f926ee2e391cb0209c73bac8ceeb6c523c0337631b61b68b1"
+        },
+        {
+          "exact_groups": 2,
+          "program": "transport/verify_complete_current_first_order_forms.py",
+          "receipt_sha256": "2991c9df301cf695efd8351a45a37ff63a13887decea695e43f5e176afe1dc6b"
+        }
+      ],
+      "reviewed_score": "1012/25",
+      "status": "passed",
+      "verification_scope": "Exact finite algebra and source-byte consistency; analytic acceptance is separately attributed"
+    },
+    "gate_sha256": "71b2216a20fac54aaf4c3e96c0556c13c43966e27084f51597fd745d90b9d48d",
+    "git_checkout_checks_executed": false,
+    "packet_inventory_unchanged_during_replay": true,
+    "production_ci_requires_git_checkouts": true,
+    "review_kind": "implementation_only",
+    "reviewer": "ChatGPT, GPT-6 Astra Pro; /root/signed_estimate",
+    "status": "passed",
+    "stderr_bytes": 0
+  },
+  "complete_packet_gate_executed": true,
+  "critical_mass_in_original_small_cap_proved": false,
+  "elapsed_seconds": 3.292,
+  "executed_command": [
+    "python",
+    "-I",
+    "-B",
+    "mass/verify_explicit_positive_endpoint.py"
+  ],
+  "executed_from_outside_repository": true,
+  "exit_code": 0,
+  "gate_execution_status": "Passed all four exact programs, all eight groups, all fourteen input blobs and every receipt byte; local snapshot has no Git checkout metadata, which hosted CI requires.",
+  "gate_hardening_reviewed_after_initial_mass_replay": true,
+  "mathematical_acceptance_decided_by_this_review": false,
+  "new_completion_credit_assigned_by_checker": 0,
+  "physical_haar_integral_evaluated": false,
+  "pinned_input_count": 4,
+  "primary_exact_groups": 2,
+  "read_only_gate_code_audit": {
+    "canonical_input_ledger_binding_checked": true,
+    "default_checker_invocation_writes_no_receipt": true,
+    "each_original_input_git_blob_checked": true,
+    "entire_packet_inventory_and_sha256_checked_before_and_after_replay": true,
+    "exact_stdout_bytes_compared_to_each_frozen_receipt": true,
+    "input_checkout_commits_enforced_when_available_and_required_in_ci": true,
+    "isolated_no_bytecode_python_invocations": true,
+    "ledger_preservation_requires_separate_scoring_candidate_review": true,
+    "mathematical_acceptance_all_artifact_bytes_sha256_and_git_blob_bindings_checked": true,
+    "no_network_or_git_mutation_in_checker_or_gate": true,
+    "program_group_counts_checked": true,
+    "retained_cap_other_atom_status_and_no_duplicate_award_assertions_checked": true,
+    "review_score_arithmetic_checked_separately_from_scientific_checkers": true,
+    "workflow_dependency_sympy_version": "1.14.0",
+    "workflow_permissions_contents_read": true
+  },
+  "receipt_byte_for_byte_match": true,
+  "receipt_bytes": 8025,
+  "receipt_sha256": "e85ef9c3408d1004110f17394c07bc1c2ccc294a19162481b2078ae1e7b76c00",
+  "review_kind": "implementation_only",
+  "review_update_requires_manifest_inventory_refresh": true,
+  "reviewed_group_scope": [
+    "complete original four-spinor source-row and paired-hop algebra",
+    "exact coefficient-budget and endpoint-margin arithmetic"
+  ],
+  "reviewed_source_bytes_unchanged_during_replay": true,
+  "reviewed_source_hashes": {
+    ".github/workflows/b08-bv-current-defect-20261201.yml": "d4b850599923f5c13c95e05992b7ce4549b08eadd194de4ee27da018470da043",
+    "n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/construction_manifest.json": "87b64ac8f1352f02a901363639c394ccfba41f2e86998e54a0a4894c6d1a41ab",
+    "n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/input_provenance.json": "6435f16e6a66a18fcf933b77691fdec9236144f8c7abac6169963f5954751b81",
+    "n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/mass/complete_heavy_mass_polynomial_margin.md": "35fe0d6ed80a5c67c127a7fd123172029a08df5ce29b03d3144cbde90551b3e2",
+    "n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/mass/explicit_positive_endpoint_receipt.json": "e85ef9c3408d1004110f17394c07bc1c2ccc294a19162481b2078ae1e7b76c00",
+    "n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/mass/verify_explicit_positive_endpoint.py": "ccb9446a57f7b04ade65e3955154b01ab4f00c9a558a50ebe2fcaeef5aa22a57",
+    "n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/reviews/positive_endpoint_acceptance_receipt.json": "f8513964e71e9b42675ee21b4846969c4496af4877d994ece333e1e4cf11c633",
+    "n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/verify_packet.py": "71b2216a20fac54aaf4c3e96c0556c13c43966e27084f51597fd745d90b9d48d"
+  },
+  "reviewer": "ChatGPT, GPT-6 Astra Pro; /root/signed_estimate",
+  "runtime": {
+    "python": "3.12.14",
+    "sympy": "1.14.0"
+  },
+  "status": "passed",
+  "stderr_bytes": 0
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "workstream": "cliff40-15",
+  "issue": 149,
+  "research_pull_request": 239,
+  "route": "wilson_majorana",
+  "input_commit": "38a2fa6955acf2749efdc01bd12a8e0d4ea0123f",
+  "shared_by_atomic_sign_claims": ["B08.3.3", "B08.3.4"],
+  "required_cutoffs": "Every integer N >= 36 divisible by 3, without exceptions",
+  "separation": "t_N = N/3",
+  "theta": "0",
+  "center_background": "original unfluxed background",
+  "gauge_boundary_conditions": "periodic in all four directions",
+  "majorana_boundary_conditions": "spatially periodic and temporally antiperiodic",
+  "coupling": {
+    "K0": "1",
+    "g_N_squared": "1/log(N)",
+    "beta_N": "4*log(N)",
+    "cutoff_dependent_K0": false,
+    "separately_prescribed_output_coupling": false
+  },
+  "paired_auxiliary_mass_search": {
+    "lower": "-1/2592",
+    "upper": "1 + 2*24^(12*N^4)*N^(192*N^4)*(416*N)^(4*N/3)",
+    "interval": "Closed interval from the displayed lower side to the displayed upper side",
+    "normalization_domain": "m > -1; original positive transfer interval 0 < kappa < 1/6",
+    "normalization_proof": "mass/complete_heavy_mass_polynomial_margin.md, equation (17)",
+    "lower_sign_status": "unproved",
+    "upper_sign_proof": "mass/complete_heavy_mass_polynomial_margin.md, equations (4), (15), and (19)",
+    "upper_determinant_status": "strictly positive by the same complete-polynomial proof",
+    "finite_prefix": "Every required cutoff is covered by the identical explicit formula"
+  },
+  "retained_critical_and_residual_requirement": {
+    "atomic_obligation": "B08.3.5",
+    "mass_cap": "[-1/2592, 1/2592]",
+    "regularity": "Original delta_hat_N(m_N) != 0",
+    "physical_limit": "N*abs(P_N(m_N)/delta_hat_N(m_N)) tends to zero with all original quantifiers",
+    "status": "unproved",
+    "larger_auxiliary_interval_replaces_critical_cap": false
+  },
+  "retained_original_content": [
+    "Every original gauge link and Majorana variable",
+    "The complete signed Pfaffian law and its original orientation",
+    "All four spinor outputs and both original full readouts",
+    "Every clover leaf, thermal image, and original temporal seam",
+    "Both independent complete integrations in each product",
+    "Every coefficient of the original finite mass polynomials",
+    "The complete original Ward prescription and physical normalization"
+  ],
+  "scope": "The upper endpoint is an auxiliary one-sided physical existence supplier. It is not a critical mass, a small residual witness, or a completed interacting trajectory."
+}

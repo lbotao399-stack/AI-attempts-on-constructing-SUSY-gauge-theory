@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "review_type": "distinct internal AI mathematical and acceptance review",
+  "reviewer": {
+    "human_operator": "Li Botao",
+    "system": "ChatGPT",
+    "model": "GPT-6 Astra Pro",
+    "agent": "/root/acceptance_new",
+    "distinct_from_proof_author": true,
+    "distinct_from_checker_author": true,
+    "external_human_refereeing": false,
+    "formal_verification": false
+  },
+  "review_date_utc": "2026-12-01",
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "issue": 149,
+  "research_pull_request": 239,
+  "input_commit": "38a2fa6955acf2749efdc01bd12a8e0d4ea0123f",
+  "input_tree": "aa1792dfd409175b4cd509131cb366b47bf0f389",
+  "canonical_input_ledger_blob": "907edb7ca9bf348b5ca547bb87503470527a657d",
+  "packet_path": "n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201",
+  "status": "accepted",
+  "accepted_atom": "wilson_majorana:B08.3.4",
+  "reviewed_input_score": "1011/25",
+  "new_completion_credit": "1/25",
+  "reviewed_output_score": "1012/25",
+  "reviewed_input_decimal": "40.44",
+  "reviewed_output_decimal": "40.48",
+  "unchanged_map": true,
+  "unchanged_acceptance_criteria": true,
+  "unchanged_weights": true,
+  "unchanged_native_routes": true,
+  "already_credited_atom_reawarded": false,
+  "inherited_highest_coefficient_theorem_receives_separate_credit": false,
+  "reviewed_artifacts": [
+    {
+      "path": "mass/complete_heavy_mass_polynomial_margin.md",
+      "bytes": 12506,
+      "sha256": "35fe0d6ed80a5c67c127a7fd123172029a08df5ce29b03d3144cbde90551b3e2",
+      "git_blob": "0178745115361ae7ba320b086b4eeb1d8d71af35"
+    },
+    {
+      "path": "mass/verify_explicit_positive_endpoint.py",
+      "bytes": 19542,
+      "sha256": "ccb9446a57f7b04ade65e3955154b01ab4f00c9a558a50ebe2fcaeef5aa22a57",
+      "git_blob": "7e5223558fd205a12b48d6ff5edfa1db7566bda5"
+    },
+    {
+      "path": "mass/explicit_positive_endpoint_receipt.json",
+      "bytes": 8025,
+      "sha256": "e85ef9c3408d1004110f17394c07bc1c2ccc294a19162481b2078ae1e7b76c00",
+      "git_blob": "4ed3f1900a891644761242cb9e0266b1dc0d4f39"
+    },
+    {
+      "path": "construction_manifest.json",
+      "bytes": 2611,
+      "sha256": "87b64ac8f1352f02a901363639c394ccfba41f2e86998e54a0a4894c6d1a41ab",
+      "git_blob": "a220d46f9b2b9331fda57c727d194036b121e7f4"
+    }
+  ],
+  "mathematical_review": {
+    "path": "reviews/positive_endpoint_acceptance_review.md",
+    "bytes": 14698,
+    "sha256": "fb96da85c2ca90f23bcd1fc61c71dcb21b047be7b2621a87447cdde08bf7aa08",
+    "git_blob": "93b37d75f2dab1e137404f4ec57ec219584e2327"
+  },
+  "scope_and_mass_domain_audit": {
+    "path": "reviews/acceptance_scope_and_mass_domain_audit.md",
+    "bytes": 10873,
+    "sha256": "a99708360904ea831785436d65432aef1c5a39c818f5b59c663cb61a8f6f8146",
+    "git_blob": "0219964d4bd2e6d3b3cd7f08fc4e4d1e06a0876b"
+  },
+  "construction_family": {
+    "required_cutoffs": "Every integer N >= 36 divisible by 3, without exceptions",
+    "separation": "t=N/3",
+    "fixed_K0": "1",
+    "g_squared": "1/log(N)",
+    "beta": "4*log(N)",
+    "lower_mass": "-1/2592",
+    "upper_mass": "1+2*24^(12*N^4)*N^(192*N^4)*(416*N)^(4*N/3)",
+    "both_sign_children_share_same_manifest": true,
+    "separately_prescribed_output_coupling": false,
+    "finite_prefix_fully_covered": true
+  },
+  "accepted_results": {
+    "actual_original_positive_numerator_at_every_upper_endpoint": true,
+    "strict_raw_numerator_margin": true,
+    "strict_normalized_numerator_margin": true,
+    "strict_upper_determinant_margin": true,
+    "complete_original_source_and_signed_law_retained": true,
+    "both_independent_integrations_retained": true,
+    "every_polynomial_coefficient_bounded": true,
+    "common_auxiliary_interval_verified_by_original_normalization": true,
+    "unknown_physical_coefficient_in_endpoint_definition": false
+  },
+  "critical_cap_retained": true,
+  "critical_cap": "[-1/2592,1/2592]",
+  "larger_auxiliary_search_replaces_original_critical_cap": false,
+  "negative_endpoint_sign_proved": false,
+  "critical_mass_in_original_cap_proved": false,
+  "controlled_physical_residual_proved": false,
+  "common_root_exclusion_proved": false,
+  "other_atoms_remain_open": [
+    "B08.3.3",
+    "B08.3.5",
+    "B08.4",
+    "B08.5"
+  ],
+  "original_parent_B08_3_completed": false,
+  "original_parent_B08_completed": false,
+  "all_other_atomic_statuses_unchanged": true,
+  "other_current_form_and_defect_notes_additional_credit": "0",
+  "replay": {
+    "command": "python -I -B mass/verify_explicit_positive_endpoint.py",
+    "working_directory": "n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201",
+    "exit_code": 0,
+    "primary_exact_groups": 2,
+    "full_stdout_byte_equal_to_saved_receipt": true,
+    "saved_receipt_sha256": "e85ef9c3408d1004110f17394c07bc1c2ccc294a19162481b2078ae1e7b76c00",
+    "full_spinor_outputs": 4,
+    "full_adjoint_colors": 3,
+    "full_clover_planes": 6,
+    "full_rational_link_fixture_dimension": 192,
+    "all_four_paired_hops_checked": true,
+    "antiperiodic_seam_retained": true,
+    "physical_Haar_integral_evaluated": false,
+    "all_cutoff_theorem_inferred_from_finite_tests": false
+  },
+  "inherited_scientific_input_blobs": {
+    "original_condition": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+    "original_current_and_clover": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+    "full_ward_numerator_calibration": "7045cdbdfecc4a2fb134032bbe202d44d89764ef",
+    "absolute_original_determinant_anchor": "78763b28c179c38dea01e473f99fcab8df8c4a31",
+    "explicit_signed_partition_floor": "d69be5f68cfd7e2d4b1cea9757565efb5be63d92"
+  },
+  "publication": {
+    "review_claims_merged_status": false,
+    "immutable_research_publication_required_before_scoring": true,
+    "separate_scoring_pull_request_required": true,
+    "canonical_ledger_modified_by_reviewer": false,
+    "gate_certifies": "Exact artifact binding and score arithmetic; the mathematical decision is the separately attributed review."
+  }
+}

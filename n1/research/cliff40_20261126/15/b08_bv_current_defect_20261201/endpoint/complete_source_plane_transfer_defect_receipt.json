@@ -1,0 +1,115 @@
+{
+  "complete_source_and_independent_history_group": [
+    {
+      "N": 36,
+      "both_arcs_and_equal_gap_rows_retained": true,
+      "both_simultaneous_and_opposite_history_shifts": true,
+      "complete_ordered_rows": 10,
+      "complete_spinor_outputs": 4,
+      "critical_cross_term_deletion_detected": true,
+      "distinct_common_momenta": 4,
+      "full_source_gram_entries": 4,
+      "full_tensor_gram_entries": 16,
+      "nonfactorized_cutoff_dependent_complex_coefficients": true,
+      "one_history_amplitude_shape": [
+        40,
+        2
+      ],
+      "ordinary_and_gamma_zero_response_bounds": true,
+      "original_numerator_and_determinant_error_bounds": true,
+      "same_history_substitution_detected": true,
+      "t": 12,
+      "two_history_amplitude_shape": [
+        1600,
+        4
+      ]
+    },
+    {
+      "N": 39,
+      "both_arcs_and_equal_gap_rows_retained": true,
+      "both_simultaneous_and_opposite_history_shifts": true,
+      "complete_ordered_rows": 10,
+      "complete_spinor_outputs": 4,
+      "critical_cross_term_deletion_detected": true,
+      "distinct_common_momenta": 4,
+      "full_source_gram_entries": 4,
+      "full_tensor_gram_entries": 16,
+      "nonfactorized_cutoff_dependent_complex_coefficients": true,
+      "one_history_amplitude_shape": [
+        40,
+        2
+      ],
+      "ordinary_and_gamma_zero_response_bounds": true,
+      "original_numerator_and_determinant_error_bounds": true,
+      "same_history_substitution_detected": true,
+      "t": 13,
+      "two_history_amplitude_shape": [
+        1600,
+        4
+      ]
+    },
+    {
+      "N": 42,
+      "both_arcs_and_equal_gap_rows_retained": true,
+      "both_simultaneous_and_opposite_history_shifts": true,
+      "complete_ordered_rows": 10,
+      "complete_spinor_outputs": 4,
+      "critical_cross_term_deletion_detected": true,
+      "distinct_common_momenta": 4,
+      "full_source_gram_entries": 4,
+      "full_tensor_gram_entries": 16,
+      "nonfactorized_cutoff_dependent_complex_coefficients": true,
+      "one_history_amplitude_shape": [
+        40,
+        2
+      ],
+      "ordinary_and_gamma_zero_response_bounds": true,
+      "original_numerator_and_determinant_error_bounds": true,
+      "same_history_substitution_detected": true,
+      "t": 14,
+      "two_history_amplitude_shape": [
+        1600,
+        4
+      ]
+    },
+    {
+      "N": 45,
+      "both_arcs_and_equal_gap_rows_retained": true,
+      "both_simultaneous_and_opposite_history_shifts": true,
+      "complete_ordered_rows": 10,
+      "complete_spinor_outputs": 4,
+      "critical_cross_term_deletion_detected": true,
+      "distinct_common_momenta": 4,
+      "full_source_gram_entries": 4,
+      "full_tensor_gram_entries": 16,
+      "nonfactorized_cutoff_dependent_complex_coefficients": true,
+      "one_history_amplitude_shape": [
+        40,
+        2
+      ],
+      "ordinary_and_gamma_zero_response_bounds": true,
+      "original_numerator_and_determinant_error_bounds": true,
+      "same_history_substitution_detected": true,
+      "t": 15,
+      "two_history_amplitude_shape": [
+        1600,
+        4
+      ]
+    }
+  ],
+  "new_completion_credit": 0,
+  "physical_Haar_integral_evaluated": false,
+  "physical_endpoint_supplier_established": false,
+  "physical_signed_insertion_comparison_proved": false,
+  "primary_exact_groups": 2,
+  "sharp_scalar_comparison_group": {
+    "one_history_defect": "(x-x^(-1))^2",
+    "opposite_history_equality_at_x_2_and_1_over_2": true,
+    "physical_frequency_rational_constants": true,
+    "response_equality_at_x_1_over_2_epsilon_9_over_4": true,
+    "sharp_centered_response_coefficient": "13442113/13442112*sqrt(epsilon+epsilon^2/4)+5185/26884224*epsilon",
+    "sharp_two_history_coefficient": "epsilon*(4+epsilon)",
+    "tensor_equality_at_x_2_epsilon_9_over_4": true
+  },
+  "status": "passed"
+}

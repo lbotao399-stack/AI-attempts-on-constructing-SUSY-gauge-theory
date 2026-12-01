@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "input_commit": "38a2fa6955acf2749efdc01bd12a8e0d4ea0123f",
+  "input_tree": "aa1792dfd409175b4cd509131cb366b47bf0f389",
+  "external_input_commit": "375d6163f41b28920b69e719b300b5aaa38eb3a5",
+  "workstream": {
+    "issue": 149,
+    "pull_request": 239,
+    "branch": "work/149-bv-two-gap-20261129",
+    "milestone": "B08.3.4",
+    "route": "wilson_majorana"
+  },
+  "sources": [
+    {
+      "root": "assessment_input",
+      "path": "n1/milestones/ledger.json",
+      "bytes": 1780354,
+      "git_blob": "907edb7ca9bf348b5ca547bb87503470527a657d"
+    },
+    {
+      "root": "assessment_input",
+      "path": "n1/milestones/catalog.md",
+      "bytes": 1131345,
+      "git_blob": "795827c01dfa436f5616b120060a1f82bf19c552"
+    },
+    {
+      "root": "assessment_input",
+      "path": "n1/milestones/assessment.json",
+      "bytes": 19935,
+      "git_blob": "378c320d152b09b8a3c6e5e20277fe6c76e2510b"
+    },
+    {
+      "root": "repository",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/original_condition.md",
+      "bytes": 15030,
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba"
+    },
+    {
+      "root": "repository",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_exact_center_20261129/haar/inputs/current_and_ward.md",
+      "bytes": 17273,
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5"
+    },
+    {
+      "root": "repository",
+      "path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md",
+      "bytes": 21857,
+      "git_blob": "49fd560fd968239f5afb3151bdc0604fcf739097"
+    },
+    {
+      "root": "repository",
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/complete_adjoint_bilinear_and_score.md",
+      "bytes": 21607,
+      "git_blob": "3ed2f6fe864bbe0926cdd6a2c53373b87c7237e7"
+    },
+    {
+      "root": "repository",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_signed_overlap_20261201/mass/complete_current_recurrence_and_determinant.md",
+      "bytes": 12763,
+      "git_blob": "32f7ddfa2ef52a653f91c2b572e9d059f5e77597"
+    },
+    {
+      "root": "repository",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_signed_overlap_20261201/mass/verify_current_recurrence_and_determinant.py",
+      "bytes": 11276,
+      "git_blob": "021ec8acc36b0b645d00e5305446d141dc4f1924"
+    },
+    {
+      "root": "repository",
+      "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/sources/full_ward_numerator_calibration.md",
+      "bytes": 15486,
+      "git_blob": "7045cdbdfecc4a2fb134032bbe202d44d89764ef"
+    },
+    {
+      "root": "repository",
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/inputs/absolute_original_determinant_anchor.md",
+      "bytes": 27274,
+      "git_blob": "78763b28c179c38dea01e473f99fcab8df8c4a31"
+    },
+    {
+      "root": "repository",
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_existence_20261128/normalization/explicit_signed_partition_floor.md",
+      "bytes": 8472,
+      "git_blob": "d69be5f68cfd7e2d4b1cea9757565efb5be63d92"
+    },
+    {
+      "root": "external_input",
+      "path": "n1/research/cliff40_20261126/15/b08_center_ward_20261128/reviews/positive_endpoint_frequency.md",
+      "bytes": 10832,
+      "git_blob": "0e6c01af56ea637713bdfce288f4a05deabc1744"
+    },
+    {
+      "root": "repository",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_physical_margin_20261201/signed/verify_complete_tilted_coercivity.py",
+      "bytes": 15057,
+      "git_blob": "69f5d8a3c6820c52a445aa631ac0b0cf6a00a258"
+    }
+  ],
+  "acceptance_map": {
+    "version": "1.5.0",
+    "input_reviewed_score": "1011/25",
+    "candidate_completed_atom": "wilson_majorana:B08.3.4",
+    "unchanged_atom_weight": "1/25",
+    "original_critical_cap_preserved": true,
+    "acceptance_statements_changed": false,
+    "weights_changed": false
+  },
+  "scope": "The three auxiliary form calculations receive no separate completion credit; the explicit common-family positive endpoint is reviewed separately."
+}

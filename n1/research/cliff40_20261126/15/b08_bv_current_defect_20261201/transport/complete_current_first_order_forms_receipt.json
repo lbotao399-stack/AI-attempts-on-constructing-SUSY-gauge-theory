@@ -1,0 +1,32 @@
+{
+  "actual_endpoint_sign_proved": false,
+  "arithmetic": "exact rational and Gaussian rational",
+  "completion_credit": "0",
+  "groups": [
+    {
+      "full_coordinate_monomials": 35,
+      "haar_generators": 3,
+      "name": "exact_all_degree_form_constants",
+      "passed": true,
+      "physical_domain_restricted": false
+    },
+    {
+      "coefficient_margin_minimum_pivot": "3775/5419",
+      "coefficient_margin_positive_pivots": 56,
+      "complete_scalar_domain_dimension": 14,
+      "complete_scalar_target_dimension": 30,
+      "constant_output_trace_after_multiplication": 8,
+      "constant_output_trace_without_derivative_cost": 4,
+      "full_form_matrix_dimension": 56,
+      "name": "full_link_dependent_four_output_forms",
+      "noncommuting_coefficients": 3,
+      "passed": true,
+      "physical_integral_evaluated": false,
+      "spinor_outputs": 4
+    }
+  ],
+  "input_commit": "38a2fa6955acf2749efdc01bd12a8e0d4ea0123f",
+  "primary_check_groups": 2,
+  "schema": 1,
+  "status": "passed"
+}

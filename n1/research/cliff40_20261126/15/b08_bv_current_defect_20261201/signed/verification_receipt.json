@@ -1,0 +1,40 @@
+{
+  "complete_harmonic_group": {
+    "both_transport_orders_retained": true,
+    "complete_degrees": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "complete_harmonic_dimensions": [
+      1,
+      4,
+      9,
+      16,
+      25,
+      36,
+      49
+    ],
+    "complete_harmonic_directions": 140,
+    "off_degree_full_pairings": 2099,
+    "positive_bessel_series_coefficients": 81,
+    "zero_degree_lower_weight_exactly_zero": true
+  },
+  "kernel_and_form_group": {
+    "coefficient_fixture_states": 4,
+    "left_kernel_generators": 3,
+    "original_full_spinor_outputs": 4,
+    "right_fundamental_input_order_checked": true,
+    "right_kernel_generators": 3
+  },
+  "new_completion_credit": 0,
+  "physical_endpoint_sign_proved": false,
+  "physical_haar_integral_evaluated": false,
+  "physical_insertion_identified_with_derivative_form": false,
+  "primary_exact_groups": 2,
+  "status": "passed"
+}

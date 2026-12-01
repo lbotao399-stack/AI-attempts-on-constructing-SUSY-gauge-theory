@@ -1,0 +1,54 @@
+name: B08 explicit original positive endpoint
+
+on:
+  pull_request:
+    paths:
+      - 'n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/**'
+      - '.github/workflows/b08-bv-current-defect-20261201.yml'
+      - 'n1/research/INDEX.md'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  positive-endpoint:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out the exact published research head
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          path: repository
+          persist-credentials: false
+      - name: Check out the unchanged input assessment
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: '38a2fa6955acf2749efdc01bd12a8e0d4ea0123f'
+          path: assessment-input
+          persist-credentials: false
+          sparse-checkout: 'n1/milestones'
+      - name: Check out the exact source-plane frequency input
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: '375d6163f41b28920b69e719b300b5aaa38eb3a5'
+          path: pr207-inputs
+          persist-credentials: false
+          sparse-checkout: 'n1/research/cliff40_20261126/15/b08_center_ward_20261128'
+      - name: Use the validated Python version
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.12'
+      - name: Install the pinned exact algebra dependency
+        run: python -m pip install 'sympy==1.14.0'
+      - name: Check the complete research index
+        working-directory: repository
+        run: python -I -B docs/maintenance/research_index.py --check
+      - name: Replay the complete positive endpoint and three form calculations
+        working-directory: repository
+        run: |
+          git rev-parse HEAD
+          git rev-parse 'HEAD^{tree}'
+          python -I -B n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/verify_packet.py --external-input-root ../pr207-inputs --assessment-input-root ../assessment-input --require-checkouts
+          git diff --exit-code
