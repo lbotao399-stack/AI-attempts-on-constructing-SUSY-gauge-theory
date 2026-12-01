@@ -85,3 +85,26 @@ is nonzero. The standalone force joined contact vanishes in this
 block while the time-paired response is eight times that block.
 This is an algebra check, not a counterexample to a special
 interacting Wilson-history cancellation.
+
+## The based spatial pair is not a Gauss divergence
+
+At the flat links, put the linear electric derivative at the spatial
+edge midpoint. The outgoing and incoming members just derived have
+the same kernel sign; the right-based derivative equals the
+left-coordinate derivative at identity. Thus their based spatial
+sum has factor \(2\cos(k_i/2)\) in spatial Fourier direction \(i\).
+The linearized gauge generator at that vertex instead uses outgoing
+minus incoming, because the link transforms by a gauge matrix on
+the left and its inverse on the right. Its divergence factor is
+\(2i\sin(k_i/2)\), up to an overall sign. For \(k\ne0\) along axis
+\(j\), take the electric mode polarized along any \(i\ne j\):
+it is in the transverse kernel of the linearized divergence, yet the
+star factor of this actual paired electric direction is exactly two.
+The bare Clifford tensor \(\sigma_{0i}\) is nonzero (invertible on
+the four-component free spin space), so with a suitable pin of
+opposite momentum the zero-total-momentum color-contracted linear
+electric source retains this contribution. This flat-symbol statement
+rules out interpreting the whole electric star at the source as a
+Gauss divergence, not a claim about virtual spectral weight or about
+possible cancellation against the magnetic mark in a given physical
+Ward row.
