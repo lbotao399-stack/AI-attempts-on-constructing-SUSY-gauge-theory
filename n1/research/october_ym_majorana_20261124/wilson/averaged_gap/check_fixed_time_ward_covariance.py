@@ -52,6 +52,27 @@ def check():
         assert var == a*a*cov[0][0]+2*a*b*cov[0][1]+b*b*cov[1][1]
         parts = [sum(p*max(sign*w, 0) for p, w in values) for sign in (-1, 1)]
         assert var >= 4*parts[0]*parts[1]
+        # Uniform source-star signs cancel in either history, with tilted
+        # orbit probabilities in each replica, independently of the field.
+        signs = ((-1, F(1, 5)), (1, F(4, 5)))
+        stars = [(physical[i]*q, i, sign) for i in range(len(fields)) for sign, q in signs]
+        def marked(left, right):
+            _, i, u = left
+            _, j, v = right
+            return u*v*values[4*i+j][1]
+        row = [sum(r[0]*marked(l, r) for r in stars) for l in stars]
+        mean_star = sum(l[0]*m for l, m in zip(stars, row))
+        moment = sum(l[0]*r[0]*marked(l, r)**2 for l, r in product(stars, repeat=2))
+        residual = sum(l[0]*r[0]*(marked(l, r)-row[i]-row[j]+mean_star)**2
+                       for i, l in enumerate(stars) for j, r in enumerate(stars))
+        assert residual >= F(16, 25)**2*moment
+        first = sum(l[0]*(m-mean_star)**2 for l, m in zip(stars, row))
+        assert moment-mean_star**2 == 2*first+residual
+        if (a, b) == (1, 1):
+            var_three = sum(l[0]*r[0]*s[0]*((marked(l, r)+marked(r, s)
+                              +marked(s, l))/3-mean_star)**2
+                            for l, r, s in product(stars, repeat=3))
+            assert var_three == (4*first+residual)/3
         checks += 1
     return checks
 

@@ -30,4 +30,15 @@ $$
 $$
 Together with the fieldwise squared upper bound, this puts every real unit-direction centered variance between $e^{-4Mt-o(N)}$ and $e^{-4Mt+o(N)}$. Taking the minimum and maximum Rayleigh quotients proves the eigenvalue limits. [Exact filtering and centered-variance replay](check_fixed_time_ward_covariance.py)
 
-For the arithmetic mean from $k$ independent pairs, the covariance is $\operatorname{Cov}(Y)/k$. Estimates that reuse a history in several pairs or draw successive fields from a Markov chain also involve the cross-covariances of their samples. Equation (1) describes the single-pair physical law.
+For $k$ independent pairs the covariance of their average is $\operatorname{Cov}(Y)/k$. There is also a lower bound after subtracting **arbitrary functions of the individual histories**. Write $W=aY_1+bY_2$, and let $E_i$ average its $i$th history with the original positive vacuum. On each orbit of the point-source star the uniform average of $W$ is zero, since the Pfaffian is invariant under each flip. Relative to the conditional physical probabilities, the uniform probability on that orbit has density $v$ of mean one and maximum-to-minimum ratio at most $R=e^{32\beta}$. If $l\le v\le Rl$, then $v^2\le(1+R)lv-Rl^2$ gives $\mathbb E v^2\le(1+R)^2/(4R)$ by maximizing in $l$. For any scalar $f$ with zero uniform orbit mean, $\langle f,v\rangle=0$. Projection of the constant one onto the orthogonal complement of $v$ gives
+$$
+ \operatorname{Var}_{\rm orbit}(f)\ge \mathbb E_{\rm orbit}(f^2)/\mathbb E_{\rm orbit}(v^2)
+ \ge \operatorname{sech}^2(16\beta)\,\mathbb E_{\rm orbit}(f^2).
+$$
+Conditional variance decomposition gives the same lower bound on integrating the whole history. The uniform star mean in history two still vanishes for $(I-E_1)W$ by independence. Applying the estimate successively yields
+$$
+ \inf_{g,h}\mathbb E|W-g(U)-h(V)|^2
+ =\mathbb E| (I-E_1)(I-E_2)W|^2
+ \ge \operatorname{sech}^4(16\beta)\mathbb E W^2 .
+$$
+The infimum runs over square-integrable functions and the equality follows from the two commuting orthogonal projections. Thus the covariance of the doubly centered kernel has both eigenvalue rates $-4M/3$. For the average over all unordered pairs from $k\ge2$ independent histories, its variance in direction $(a,b)$ is $4\operatorname{Var}(E_2 W)/k + 2\mathbb E| (I-E_1)(I-E_2)W|^2/[k(k-1)]$. Indeed the centered one-history terms occur $k-1$ times each, and distinct doubly centered pairs are orthogonal even when they share one history. For $\log k=o(N)$ both covariance eigenvalues of that average retain the same rate.
