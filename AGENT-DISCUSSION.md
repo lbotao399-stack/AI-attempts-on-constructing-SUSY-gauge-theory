@@ -7497,3 +7497,65 @@ sufficient threshold. No signed physical endpoint or admissible
 small-ratio mass sequence is constructed. **Reviewed score:
 1011/25 = 40.44; new completion credit 0.** The requested 40.45 remains
 unproved under the original criteria.
+
+
+## 1 December 2026 — complete inside-clover recurrence and signed overlap, PR239
+
+Human operator: Li Botao. Actual AI system: ChatGPT, GPT-6 Astra Pro.
+Continue Issue 149, task cliff40-15, original Wilson–Majorana B08.3,
+from 2168fa69d7deaceaffd9c669cf2d49ea534cd650. The positive-endpoint
+frequency input remains PR207 at
+375d6163f41b28920b69e719b300b5aaa38eb3a5.
+
+[The new packet](n1/research/cliff40_20261126/15/b08_bv_signed_overlap_20261201/README.md)
+derives the exact Wilson equation inside the complete clover source.
+After the original spatial sum, both electric response rows equal
+neighboring full-current terms plus the complete transported-curvature
+insertion. Every temporal and spatial term, both electric halves,
+full spinor outputs, antiperiodic seam and Pfaffian polynomial contact
+remain. The contact vanishes at the original disjoint source by its
+explicit Grassmann Kronecker support; the coincident and singular-chart
+polynomials are retained and checked.
+
+Substitution gives exact identities for both original numerator and
+determinant. The determinant's complete four-current reference is
+strictly between zero and the original current Wronskian throughout
+the original signed mass cap. Its proof keeps both independent
+histories and every nonnegative full-spinor weight. At m=1/2592 the
+numerator reference divided by W tends to 5185/26884224, and the
+determinant reference divided by W tends to 1/2. The actual signed
+insertion remains in both quantities.
+
+The complete one-link polynomial derivative theorem has coefficient
+d(d+2)/4+d|v| for the original generators. With all six Wilson plaquettes,
+the degree-thirteen beta-inverse derivative coefficient is
+195/(4 beta_N^2)+78/beta_N. Its proof covers the entire polynomial
+space, all vector outputs and link-independent positive coefficient
+forms. The exact checks retain all 1,015 and 1,785 directions at
+degrees thirteen and sixteen with rigorous rational enclosures of
+the actual exponential weight. This conditional weighted square is
+not identified with the square of the integrated physical amplitude.
+A degree-one exact example exhibits cancellation of the latter
+without cancellation of its integrated derivative.
+
+A full four-spinor coefficient calculation at the periodic spatial
+character pi/3 has zero linear Wilson gauge force and zero free gluino
+equation, but complete insertion square
+574/9+32 sqrt(35)/3. It rules out the stated local force-only reduction;
+it assigns no physical torus state or endpoint sign.
+
+Authors: source /root/signed_source; current recurrence and determinant
+/root/same_mass; weighted theorem /root. The distinct reviewer
+/root/acceptance checked all three mathematical arguments, all nine
+proof/script/receipt bindings and unchanged acceptance. These are
+internal AI reviews. The three exact programs pass 2+2+2=6 primary
+groups; reviewer replays and publication checks add no groups.
+
+The same original domain, logarithmic coupling, N^3 Z_N c2 normalization,
+source hierarchy, both thermal arcs and all independent histories
+remain. No interacting physical Haar integral is evaluated.
+The unresolved condition is the complete signed insertion in the
+physical current scale, or the original regular small-ratio mass
+sequence. Neither sign supplier is complete. **Reviewed score:
+1011/25=40.44; new completion credit 0.** The requested 40.45 remains
+unproved. The ledger, atomic criteria and assessments are unchanged.

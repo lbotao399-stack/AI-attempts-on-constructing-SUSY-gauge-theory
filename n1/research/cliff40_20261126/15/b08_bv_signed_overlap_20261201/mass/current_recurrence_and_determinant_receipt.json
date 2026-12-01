@@ -1,0 +1,142 @@
+{
+  "complete_spinor_trace_group": [
+    {
+      "N": 36,
+      "both_arcs_and_ordered_zero_gap_current": true,
+      "complete_ordered_rows": 10,
+      "distinct_common_momenta": 4,
+      "equal_gap_insertion_deletion_detected": true,
+      "nonzero_insertion_at_zero_current_retained": true,
+      "reverse_arc_deletion_detected": true,
+      "signed_cases": [
+        {
+          "equal_gap_insertion_retained": true,
+          "fixture_determinant_sign": 1,
+          "fixture_numerator_sign": -1,
+          "mass": "-1/2592"
+        },
+        {
+          "equal_gap_insertion_retained": true,
+          "fixture_determinant_sign": 1,
+          "fixture_numerator_sign": -1,
+          "mass": "0"
+        },
+        {
+          "equal_gap_insertion_retained": true,
+          "fixture_determinant_sign": 1,
+          "fixture_numerator_sign": -1,
+          "mass": "1/2592"
+        }
+      ],
+      "strictly_positive_independent_history_kernel_terms": 54,
+      "t": 12
+    },
+    {
+      "N": 39,
+      "both_arcs_and_ordered_zero_gap_current": true,
+      "complete_ordered_rows": 10,
+      "distinct_common_momenta": 4,
+      "equal_gap_insertion_deletion_detected": true,
+      "nonzero_insertion_at_zero_current_retained": true,
+      "reverse_arc_deletion_detected": true,
+      "signed_cases": [
+        {
+          "equal_gap_insertion_retained": true,
+          "fixture_determinant_sign": 1,
+          "fixture_numerator_sign": -1,
+          "mass": "-1/2592"
+        },
+        {
+          "equal_gap_insertion_retained": true,
+          "fixture_determinant_sign": 1,
+          "fixture_numerator_sign": -1,
+          "mass": "0"
+        },
+        {
+          "equal_gap_insertion_retained": true,
+          "fixture_determinant_sign": 1,
+          "fixture_numerator_sign": -1,
+          "mass": "1/2592"
+        }
+      ],
+      "strictly_positive_independent_history_kernel_terms": 54,
+      "t": 13
+    },
+    {
+      "N": 42,
+      "both_arcs_and_ordered_zero_gap_current": true,
+      "complete_ordered_rows": 10,
+      "distinct_common_momenta": 4,
+      "equal_gap_insertion_deletion_detected": true,
+      "nonzero_insertion_at_zero_current_retained": true,
+      "reverse_arc_deletion_detected": true,
+      "signed_cases": [
+        {
+          "equal_gap_insertion_retained": true,
+          "fixture_determinant_sign": 1,
+          "fixture_numerator_sign": -1,
+          "mass": "-1/2592"
+        },
+        {
+          "equal_gap_insertion_retained": true,
+          "fixture_determinant_sign": 1,
+          "fixture_numerator_sign": -1,
+          "mass": "0"
+        },
+        {
+          "equal_gap_insertion_retained": true,
+          "fixture_determinant_sign": 1,
+          "fixture_numerator_sign": -1,
+          "mass": "1/2592"
+        }
+      ],
+      "strictly_positive_independent_history_kernel_terms": 54,
+      "t": 14
+    },
+    {
+      "N": 45,
+      "both_arcs_and_ordered_zero_gap_current": true,
+      "complete_ordered_rows": 10,
+      "distinct_common_momenta": 4,
+      "equal_gap_insertion_deletion_detected": true,
+      "nonzero_insertion_at_zero_current_retained": true,
+      "reverse_arc_deletion_detected": true,
+      "signed_cases": [
+        {
+          "equal_gap_insertion_retained": true,
+          "fixture_determinant_sign": 1,
+          "fixture_numerator_sign": -1,
+          "mass": "-1/2592"
+        },
+        {
+          "equal_gap_insertion_retained": true,
+          "fixture_determinant_sign": 1,
+          "fixture_numerator_sign": -1,
+          "mass": "0"
+        },
+        {
+          "equal_gap_insertion_retained": true,
+          "fixture_determinant_sign": 1,
+          "fixture_numerator_sign": -1,
+          "mass": "1/2592"
+        }
+      ],
+      "strictly_positive_independent_history_kernel_terms": 54,
+      "t": 15
+    }
+  ],
+  "new_completion_credit": 0,
+  "physical_Haar_integral_evaluated": false,
+  "physical_endpoint_supplier_established": false,
+  "physical_signed_insertion_bound_established": false,
+  "primary_exact_groups": 2,
+  "scalar_recurrence_group": {
+    "both_references_sum_exactly_to_W": true,
+    "centered_difference_of_complete_current_product": true,
+    "explicit_bare_mass_cancels_from_determinant_reference": true,
+    "finite_time_readout_algebra": true,
+    "positive_endpoint_determinant_reference_over_W": "1/2",
+    "positive_endpoint_numerator_reference_over_W": "5185/26884224",
+    "shared_source_same_mass_elimination": true
+  }
+}

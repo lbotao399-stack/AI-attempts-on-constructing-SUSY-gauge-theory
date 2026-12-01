@@ -1,0 +1,129 @@
+{
+  "files": [
+    {
+      "bytes": 8004,
+      "path": "README.md",
+      "sha256": "ce4a6cf21b18f170ab63687feac1f564c7e812859c4512f4210ed4a00a5bdae4"
+    },
+    {
+      "bytes": 2229,
+      "path": "WORK_PACKET.md",
+      "sha256": "be2990360b6c8133ae07698d8db982bbc4c6e4c69ef3130d81fc8551459ee624"
+    },
+    {
+      "bytes": 7850,
+      "path": "haar/complete_weighted_derivative_bound.md",
+      "sha256": "13e2ee6dae4eb3ef9a177bd4c33d59856bb47cff2271690e649639db7dd46ada"
+    },
+    {
+      "bytes": 7160,
+      "path": "haar/verify_weighted_derivative_bound.py",
+      "sha256": "9ef70d1f8a58eff3d73adbf9803ae30f2c1da9d4b7b8058833d858d3b7694b22"
+    },
+    {
+      "bytes": 1218,
+      "path": "haar/weighted_derivative_bound_receipt.json",
+      "sha256": "6e4828a6c43687d2500408642e6aa52a916890fdf250a3d7b3e711d425e309b8"
+    },
+    {
+      "bytes": 3450,
+      "path": "input_provenance.json",
+      "sha256": "8a0e04a9822e7c7a9944a9c45e9011d4bf62e6b46238bd98a896a416b6e8a97f"
+    },
+    {
+      "bytes": 12763,
+      "path": "mass/complete_current_recurrence_and_determinant.md",
+      "sha256": "e33fe86ebe6958a3edc66325ff80fd390fd050a882e2e5dcc760b7b8982cde80"
+    },
+    {
+      "bytes": 4466,
+      "path": "mass/current_recurrence_and_determinant_receipt.json",
+      "sha256": "466ef19ffcd54b42e57c6c9d5a015a72012d4f63c0eb0c6b584340bfbd4fbb81"
+    },
+    {
+      "bytes": 11276,
+      "path": "mass/verify_current_recurrence_and_determinant.py",
+      "sha256": "20c55508303b04a3b99152f83b3d106db6770cf33234cb54aa91a3e7ee2ae9c2"
+    },
+    {
+      "bytes": 7022,
+      "path": "reviews/acceptance_review.md",
+      "sha256": "9842a44385fe532d14c6ed1f0c7040defd0b3d011caa51c66933b383193950d3"
+    },
+    {
+      "bytes": 6736,
+      "path": "reviews/criterion_audit.md",
+      "sha256": "68db49cbd109530fd165168b31c96a55b7eab85706e5aa4588f3f98a506186b2"
+    },
+    {
+      "bytes": 7460,
+      "path": "reviews/mass_review.md",
+      "sha256": "1bc77b99ac8f59e9247593caf88bce497d118023e16f1d9563adad2d05f8be13"
+    },
+    {
+      "bytes": 8211,
+      "path": "reviews/source_review.md",
+      "sha256": "2ce5c1de60ff6af9556bb4c5f50b5477f215c66d2141950a01f4f566dec7fe0b"
+    },
+    {
+      "bytes": 8160,
+      "path": "reviews/weighted_review.md",
+      "sha256": "a42a1f6bbb0750c578a6498f830b2b9fb22d4ba13c5cefc50631b83bf03c45ba"
+    },
+    {
+      "bytes": 15533,
+      "path": "source/complete_inside_clover_source_identity.md",
+      "sha256": "b848623ec8af0374660fb9702f9f4fa7f1768825a686d3bb0120f9ea3761ad64"
+    },
+    {
+      "bytes": 1238,
+      "path": "source/inside_clover_wilson_identity_receipt.json",
+      "sha256": "e615c780c3b2cb6454f31f35f392a2d634190d5c7338b88972e84742fab6012c"
+    },
+    {
+      "bytes": 11820,
+      "path": "source/verify_inside_clover_wilson_identity.py",
+      "sha256": "2c191eb036865f54b277717be308ba86b565332aaed2c079fed82df9a15ca67f"
+    },
+    {
+      "bytes": 4105,
+      "path": "verify_packet.py",
+      "sha256": "78a514ef117a21fa71da532caae16c213fc046d8da95e5e4736e77ab83c39238"
+    }
+  ],
+  "new_completion_credit": 0,
+  "primary_exact_groups": 6,
+  "programs": [
+    {
+      "exact_groups": 2,
+      "group_path": [
+        "exact_groups"
+      ],
+      "path": "source/verify_inside_clover_wilson_identity.py",
+      "receipt": "source/inside_clover_wilson_identity_receipt.json"
+    },
+    {
+      "exact_groups": 2,
+      "group_path": [
+        "primary_exact_groups"
+      ],
+      "path": "mass/verify_current_recurrence_and_determinant.py",
+      "receipt": "mass/current_recurrence_and_determinant_receipt.json"
+    },
+    {
+      "exact_groups": 2,
+      "group_path": [
+        "exact_groups"
+      ],
+      "path": "haar/verify_weighted_derivative_bound.py",
+      "receipt": "haar/weighted_derivative_bound_receipt.json"
+    }
+  ],
+  "reviewer_replays_add_primary_groups": 0,
+  "schema_version": 1,
+  "workflow": {
+    "bytes": 1844,
+    "path": ".github/workflows/b08-bv-signed-overlap-20261201.yml",
+    "sha256": "34cf3368a08d64f30d9bb8eab7d7d934936551d4621e266da541da6836b270cc"
+  }
+}
