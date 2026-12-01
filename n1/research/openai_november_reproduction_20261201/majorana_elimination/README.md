@@ -13,6 +13,8 @@ Li Botao, human operator. OpenAI Codex, calculation and Lean replay. The separat
 
 7. An even gauge-invariant spatial seam flip has a strictly negative reflected square under the original periodic spatial closure. For even half-words the sharp absolute comparison costs the ratio of the antiperiodic and periodic spatial partitions. [Reflection test and comparison](spatial_reflection_seam_test.md)
 
+8. The chiral reflected-product argument applies to the actual centered Majorana kernel and the compact gauge kernel with shared site tags. Buffered physical time Grams stay positive through successive blocks. Reflection doubling gives a local bound with three explicit spatial partition ratios. [Joint reflected transport and local estimate](buffered_averaged_reflection.md)
+
 **Replay.** We built eight original massive-QCD Grassmann modules and the 56-module chiral dependency closure for the reflection-cone product with Lean 4.32.0. The new theorem `YM.QCD.Grass.majorana_degree_bound` uses the donor's blade coefficient norm. The site-decimation extension kernel-checks the four-shell inequality on any finite graph with these neighbor counts and checks every periodic residue. Each of twelve named axiom checks reported exactly `propext`, `Classical.choice`, and `Quot.sound`. Input source blobs were compared with the two pinned Git trees. These are local slices of the two submissions. [Exact receipt](lean_receipt.json) · [Grassmann restriction](MajoranaRestriction.lean) · [Point-decimation certificate](PointDecimation.lean)
 
 Run in this directory, using a Lake project with the pinned Mathlib built for Lean 4.32.0.
@@ -29,6 +31,7 @@ python3 -I -B review_retained_coefficient_norm.py
 python3 -I -B check_retained_ward_derivatives.py
 python3 -I -B check_averaged_signed_norm.py
 python3 -I -B check_spatial_reflection_seam.py
+python3 -I -B check_buffered_reflection.py
 ```
 
 The next B08 estimate is the denominator-relative error for signed and marked marginals on one interacting mass trajectory with the original temporal seam. The local fermion elimination leaves this denominator and the physical mass response in the retained gauge–Majorana integral.
