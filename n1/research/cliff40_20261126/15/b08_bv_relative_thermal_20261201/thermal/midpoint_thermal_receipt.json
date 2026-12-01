@@ -1,0 +1,132 @@
+{
+  "result": {
+    "actual_endpoint_supplier_established": false,
+    "admissible_residual_sequence_established": false,
+    "completion_credit": 0,
+    "groups": {
+      "complete_original_source_and_two_history_contractions": [
+        {
+          "N": 36,
+          "all_independent_history_products": true,
+          "both_original_arcs_and_centered_difference_readouts": true,
+          "both_original_product_error_identities": true,
+          "common_momenta": [
+            -1,
+            0,
+            1
+          ],
+          "complete_first_second_and_mixed_moment_bounds": true,
+          "complete_positive_gap_rows": 5,
+          "cross_momentum_pairs_with_nonzero_product": 12,
+          "current_zero_electric_norm_retained": true,
+          "midpoint": 18,
+          "negative_controls_reverse_arc_equal_gap_and_diagonal_histories": true,
+          "ordered_equal_gap_rows": 2,
+          "sharp_parity_constants_checked_without_floating_point": true,
+          "t": 12
+        },
+        {
+          "N": 39,
+          "all_independent_history_products": true,
+          "both_original_arcs_and_centered_difference_readouts": true,
+          "both_original_product_error_identities": true,
+          "common_momenta": [
+            -1,
+            0,
+            1
+          ],
+          "complete_first_second_and_mixed_moment_bounds": true,
+          "complete_positive_gap_rows": 5,
+          "cross_momentum_pairs_with_nonzero_product": 12,
+          "current_zero_electric_norm_retained": true,
+          "midpoint": 19,
+          "negative_controls_reverse_arc_equal_gap_and_diagonal_histories": true,
+          "ordered_equal_gap_rows": 2,
+          "sharp_parity_constants_checked_without_floating_point": true,
+          "t": 13
+        },
+        {
+          "N": 42,
+          "all_independent_history_products": true,
+          "both_original_arcs_and_centered_difference_readouts": true,
+          "both_original_product_error_identities": true,
+          "common_momenta": [
+            -1,
+            0,
+            1
+          ],
+          "complete_first_second_and_mixed_moment_bounds": true,
+          "complete_positive_gap_rows": 5,
+          "cross_momentum_pairs_with_nonzero_product": 12,
+          "current_zero_electric_norm_retained": true,
+          "midpoint": 21,
+          "negative_controls_reverse_arc_equal_gap_and_diagonal_histories": true,
+          "ordered_equal_gap_rows": 2,
+          "sharp_parity_constants_checked_without_floating_point": true,
+          "t": 14
+        },
+        {
+          "N": 45,
+          "all_independent_history_products": true,
+          "both_original_arcs_and_centered_difference_readouts": true,
+          "both_original_product_error_identities": true,
+          "common_momenta": [
+            -1,
+            0,
+            1
+          ],
+          "complete_first_second_and_mixed_moment_bounds": true,
+          "complete_positive_gap_rows": 5,
+          "cross_momentum_pairs_with_nonzero_product": 12,
+          "current_zero_electric_norm_retained": true,
+          "midpoint": 22,
+          "negative_controls_reverse_arc_equal_gap_and_diagonal_histories": true,
+          "ordered_equal_gap_rows": 2,
+          "sharp_parity_constants_checked_without_floating_point": true,
+          "t": 15
+        }
+      ],
+      "exact_scalar_kernels_and_parity_constants": {
+        "first_moment_remainder_vs_second_moment_identity": true,
+        "hyperbolic_first_and_second_moment_identities": true,
+        "parity_checks": [
+          {
+            "N": 36,
+            "first_moment_sharp_constant_squared": "3125/823543",
+            "first_moment_stationary_point_and_both_boundary_limits": true,
+            "second_moment_sharp_small_gap_limit": "1/6",
+            "t": 12
+          },
+          {
+            "N": 39,
+            "first_moment_sharp_constant_squared": "2176782336/678223072849",
+            "first_moment_stationary_point_and_both_boundary_limits": true,
+            "second_moment_sharp_small_gap_limit": "2/13",
+            "t": 13
+          },
+          {
+            "N": 42,
+            "first_moment_sharp_constant_squared": "729/262144",
+            "first_moment_stationary_point_and_both_boundary_limits": true,
+            "second_moment_sharp_small_gap_limit": "1/7",
+            "t": 14
+          },
+          {
+            "N": 45,
+            "first_moment_sharp_constant_squared": "678223072849/281474976710656",
+            "first_moment_stationary_point_and_both_boundary_limits": true,
+            "second_moment_sharp_small_gap_limit": "2/15",
+            "t": 15
+          }
+        ],
+        "uniform_inequalities_supplied_by_analytic_proof": true
+      }
+    },
+    "physical_haar_integral_evaluated": false,
+    "physical_transfer_spectrum_evaluated": false,
+    "primary_exact_check_groups": 2,
+    "scope": "exact algebra fixtures and complete four-spinor contractions",
+    "status": "passed"
+  },
+  "verifier_sha256": "3ada9c5f8e0ed9f8445693263a698d7be9802587a21c1f3116ce3bf17bb78e7b"
+}

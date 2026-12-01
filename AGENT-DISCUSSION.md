@@ -7457,3 +7457,43 @@ finite-prefix supplier, or admissible small-ratio mass sequence is
 established. Reviewed score `1011/25=40.44`; requested target 40.45
 unproved; new completion credit zero. The ledger, original criteria,
 previous packets and separate direct Ward work remain unchanged.
+
+
+## 1 December 2026 — complete-current relative thermal control, PR239
+
+Human operator: Li Botao. Actual AI system: ChatGPT, GPT-6 Astra Pro.
+Continue Issue 149, task cliff40-15, from
+a0d2b249f0bc2a78b6a6118509a11c04936bf430. Additional physical input:
+PR207 at 375d6163f41b28920b69e719b300b5aaa38eb3a5.
+
+[The new packet](n1/research/cliff40_20261126/15/b08_bv_relative_thermal_20261201/README.md)
+bounds the complete second-coth-moment excess by the actual midpoint
+current, strictly below \(2c_2(\lfloor N/2\rfloor)/t\). Its two parity
+first-moment constants are exact scalar maxima. The weighted mixed
+electric-row estimate gives the same relative upper root
+\((2592/2593)^{1/6}\) for both original Ward-product errors at the fixed
+positive endpoint. The joint numerator/determinant coefficient Gram
+has an exact positive rank-one correction and an optimal relative
+factor. The same midpoint bound compares the complete sufficient
+residual thresholds and both determinant references.
+
+The manuscripts retain all four spinor outputs, both temporal arcs,
+ordered equal-gap ordinary terms, every common momentum, independent
+histories and original contacts. The finite inequalities have their
+stated signed-cap scope; the limiting physical rates apply only at
+\(m=1/2592\), eventually for every admitted period.
+
+Authors: /root and /root/mass_topology, with identified mixed-row and
+threshold contributions from /root/relative_source. The distinct whole
+mathematical review is by /root/negative_endpoint. The acceptance and
+provenance review is by /root/relative_source and discloses those
+contributions. These are internal AI reviews. Two programs replay
+2 + 2 primary exact groups at N = 36, 39, 42, 45, with byte-identical
+receipts; eight original source blobs are pinned. The finite spectra
+are algebra fixtures, not evaluated physical spectra or Haar integrals.
+
+The actual electric–magnetic alignment residual is not bounded by the
+sufficient threshold. No signed physical endpoint or admissible
+small-ratio mass sequence is constructed. **Reviewed score:
+1011/25 = 40.44; new completion credit 0.** The requested 40.45 remains
+unproved under the original criteria.

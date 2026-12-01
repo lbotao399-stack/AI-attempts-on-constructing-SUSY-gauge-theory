@@ -1,0 +1,172 @@
+{
+  "result": {
+    "external_positive_endpoint_commit": "375d6163f41b28920b69e719b300b5aaa38eb3a5",
+    "groups": {
+      "complete_four_spinor_midpoint_fixtures": [
+        {
+          "N": 36,
+          "both_exact_residual_threshold_factors": true,
+          "common_momenta": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "complete_gram_rank_one_identity_and_optimal_enclosure": true,
+          "current_zero_electric_row_retained": true,
+          "enlarged_auxiliary_residual_has_negative_numerator": true,
+          "exact_midpoint_excess_and_reflected_time_identity": true,
+          "exact_rational_result_sha256": "bf1da7c04d9dd9910369899037d12a76380b3ed43c6a3751bb2148befc1c694b",
+          "full_four_spinor_rows": 4,
+          "full_reference_threshold_saturated_numerator": "0",
+          "independent_transition_pairs": 16,
+          "negative_controls_reverse_arc_equal_gap_history_and_cross_term": true,
+          "ordered_equal_gap_rows": 2,
+          "ordinary_midpoint": 18,
+          "orientations": [
+            {
+              "complete_independent_history_product_verified": true,
+              "complete_reference_contraction_and_deviation_identity": true,
+              "relative_reference_error_bounded_by_midpoint": true,
+              "sign": -1
+            },
+            {
+              "complete_independent_history_product_verified": true,
+              "complete_reference_contraction_and_deviation_identity": true,
+              "relative_reference_error_bounded_by_midpoint": true,
+              "sign": 1
+            }
+          ],
+          "t": 12
+        },
+        {
+          "N": 39,
+          "both_exact_residual_threshold_factors": true,
+          "common_momenta": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "complete_gram_rank_one_identity_and_optimal_enclosure": true,
+          "current_zero_electric_row_retained": true,
+          "enlarged_auxiliary_residual_has_negative_numerator": true,
+          "exact_midpoint_excess_and_reflected_time_identity": true,
+          "exact_rational_result_sha256": "32485b7a065e122bd3113ec6d09c7b65541b1f1124fdadf8a1e1ffe6345b7944",
+          "full_four_spinor_rows": 4,
+          "full_reference_threshold_saturated_numerator": "0",
+          "independent_transition_pairs": 16,
+          "negative_controls_reverse_arc_equal_gap_history_and_cross_term": true,
+          "ordered_equal_gap_rows": 2,
+          "ordinary_midpoint": 19,
+          "orientations": [
+            {
+              "complete_independent_history_product_verified": true,
+              "complete_reference_contraction_and_deviation_identity": true,
+              "relative_reference_error_bounded_by_midpoint": true,
+              "sign": -1
+            },
+            {
+              "complete_independent_history_product_verified": true,
+              "complete_reference_contraction_and_deviation_identity": true,
+              "relative_reference_error_bounded_by_midpoint": true,
+              "sign": 1
+            }
+          ],
+          "t": 13
+        },
+        {
+          "N": 42,
+          "both_exact_residual_threshold_factors": true,
+          "common_momenta": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "complete_gram_rank_one_identity_and_optimal_enclosure": true,
+          "current_zero_electric_row_retained": true,
+          "enlarged_auxiliary_residual_has_negative_numerator": true,
+          "exact_midpoint_excess_and_reflected_time_identity": true,
+          "exact_rational_result_sha256": "e7f0a0aa3e2a24a54d36bf8d382e63d2d0d081b3c616079505a2a458914384b6",
+          "full_four_spinor_rows": 4,
+          "full_reference_threshold_saturated_numerator": "0",
+          "independent_transition_pairs": 16,
+          "negative_controls_reverse_arc_equal_gap_history_and_cross_term": true,
+          "ordered_equal_gap_rows": 2,
+          "ordinary_midpoint": 21,
+          "orientations": [
+            {
+              "complete_independent_history_product_verified": true,
+              "complete_reference_contraction_and_deviation_identity": true,
+              "relative_reference_error_bounded_by_midpoint": true,
+              "sign": -1
+            },
+            {
+              "complete_independent_history_product_verified": true,
+              "complete_reference_contraction_and_deviation_identity": true,
+              "relative_reference_error_bounded_by_midpoint": true,
+              "sign": 1
+            }
+          ],
+          "t": 14
+        },
+        {
+          "N": 45,
+          "both_exact_residual_threshold_factors": true,
+          "common_momenta": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "complete_gram_rank_one_identity_and_optimal_enclosure": true,
+          "current_zero_electric_row_retained": true,
+          "enlarged_auxiliary_residual_has_negative_numerator": true,
+          "exact_midpoint_excess_and_reflected_time_identity": true,
+          "exact_rational_result_sha256": "7bd0987d036a5ca8a73c116ce8a38a0299e36b2d32e42df4f8d214fb9fb21a26",
+          "full_four_spinor_rows": 4,
+          "full_reference_threshold_saturated_numerator": "0",
+          "independent_transition_pairs": 16,
+          "negative_controls_reverse_arc_equal_gap_history_and_cross_term": true,
+          "ordered_equal_gap_rows": 2,
+          "ordinary_midpoint": 22,
+          "orientations": [
+            {
+              "complete_independent_history_product_verified": true,
+              "complete_reference_contraction_and_deviation_identity": true,
+              "relative_reference_error_bounded_by_midpoint": true,
+              "sign": -1
+            },
+            {
+              "complete_independent_history_product_verified": true,
+              "complete_reference_contraction_and_deviation_identity": true,
+              "relative_reference_error_bounded_by_midpoint": true,
+              "sign": 1
+            }
+          ],
+          "t": 15
+        }
+      ],
+      "symbolic_relative_gram_and_thresholds": {
+        "both_factorized_full_reference_threshold_differences": true,
+        "complete_baseline_determinant": true,
+        "complete_gram_determinant": true,
+        "exact_reciprocal_conservative_threshold": true,
+        "no_inverse_positive_diagonal_comparison_identity": true,
+        "optimal_upper_factor_first_diagonal_equality": true,
+        "rank_one_thermal_correction": true
+      }
+    },
+    "new_completion_credit": 0,
+    "physical_endpoint_sign_established": false,
+    "physical_haar_integral_evaluated": false,
+    "physical_source_alignment_established": false,
+    "physical_transfer_spectrum_constructed": false,
+    "primary_exact_check_groups": 2,
+    "scientific_input_commit": "a0d2b249f0bc2a78b6a6118509a11c04936bf430",
+    "scope": "exact finite full-spinor algebra; asymptotic physical rates are proved in the manuscript from the pinned inputs",
+    "status": "passed"
+  },
+  "verifier_sha256": "7e6bb49e3ed0fd8bfe9c413c49394486931eb84f322d1ae4c0c5291a693e6403"
+}

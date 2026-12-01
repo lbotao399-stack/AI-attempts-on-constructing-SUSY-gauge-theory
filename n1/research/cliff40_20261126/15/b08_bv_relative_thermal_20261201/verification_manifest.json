@@ -1,0 +1,90 @@
+{
+  "files": [
+    {
+      "bytes": 6372,
+      "path": "README.md",
+      "sha256": "766d77eebde345a635e6c5855c43d5ab428e3af0320de65fbb8a1e697423db2c"
+    },
+    {
+      "bytes": 1642,
+      "path": "WORK_PACKET.md",
+      "sha256": "e98a61717402a64ab0bc737de720170ebb596c714f70d873b87d1257227dd07f"
+    },
+    {
+      "bytes": 2474,
+      "path": "input_provenance.json",
+      "sha256": "b5ba2bf6a2a35652c73fb957f93cde357786fb69a2c4a1c99bee09851d2d93f2"
+    },
+    {
+      "bytes": 17653,
+      "path": "joint/complete_joint_gram_midpoint_control.md",
+      "sha256": "f315fdbe249e3799a8ea7c8faca27c1495e27fe70c6dae79f60d930ea4b08b7f"
+    },
+    {
+      "bytes": 7107,
+      "path": "joint/joint_gram_midpoint_receipt.json",
+      "sha256": "e8a3057515d775ebae089687e26a2ee17b9cf5fc7115c169c880be37cd15980e"
+    },
+    {
+      "bytes": 19602,
+      "path": "joint/verify_complete_joint_gram_midpoint_control.py",
+      "sha256": "7e6bb49e3ed0fd8bfe9c413c49394486931eb84f322d1ae4c0c5291a693e6403"
+    },
+    {
+      "bytes": 13697,
+      "path": "reviews/acceptance_review.md",
+      "sha256": "0413c15195d7fcc56c84c8396c3a4735ba71aebf4846e571969e0d1df9d5fbde"
+    },
+    {
+      "bytes": 13206,
+      "path": "reviews/whole_math_review.md",
+      "sha256": "4878f75607358e86b9a14222b96e90a07167ec8225c02ad7f5815ea5871bb775"
+    },
+    {
+      "bytes": 12920,
+      "path": "thermal/complete_midpoint_thermal_control.md",
+      "sha256": "da2346d920b27d7c53309dea82f7f1d5213098b7f944e21951999fdb441679ea"
+    },
+    {
+      "bytes": 5037,
+      "path": "thermal/midpoint_thermal_receipt.json",
+      "sha256": "ac7f197356cac37750b9e380938659930384c2fb76dc58f6e3694e3adfc2d853"
+    },
+    {
+      "bytes": 14193,
+      "path": "thermal/verify_complete_midpoint_thermal_control.py",
+      "sha256": "3ada9c5f8e0ed9f8445693263a698d7be9802587a21c1f3116ce3bf17bb78e7b"
+    },
+    {
+      "bytes": 4462,
+      "path": "verify_packet.py",
+      "sha256": "02b11dec02169ea21fc7ca52d19760d1b192b694eab8262eca64e1effe4cf744"
+    }
+  ],
+  "programs": [
+    {
+      "exact_groups": 2,
+      "group_path": [
+        "result",
+        "primary_exact_check_groups"
+      ],
+      "path": "thermal/verify_complete_midpoint_thermal_control.py",
+      "receipt": "thermal/midpoint_thermal_receipt.json"
+    },
+    {
+      "exact_groups": 2,
+      "group_path": [
+        "result",
+        "primary_exact_check_groups"
+      ],
+      "path": "joint/verify_complete_joint_gram_midpoint_control.py",
+      "receipt": "joint/joint_gram_midpoint_receipt.json"
+    }
+  ],
+  "schema_version": 1,
+  "workflow": {
+    "bytes": 1854,
+    "path": ".github/workflows/b08-bv-relative-thermal-20261201.yml",
+    "sha256": "c9ebcd8acbd480ee9cb5b54d8ea2bea4d11c525907288eb0b5fdf74d8456cafb"
+  }
+}
