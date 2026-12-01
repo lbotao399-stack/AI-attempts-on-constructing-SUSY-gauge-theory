@@ -5,7 +5,12 @@ route, not a SYM theorem. The donor is November pure YM c1bb5a5566b2
 (lean/YangMills/ShortDistance.lean, structure MaxwellLimit, field mixed):
 compare marked same Ward stress entries with engineering factor r^4 on
 each separated compact configuration, on one hierarchy and all small
-radii. The mixed law includes j=0; no differentiated contact is needed
+radii. This is the donor comparison architecture only. For the **total**
+canonically Ward-normalized SYM stress, the free comparator has a Maxwell
+field and one adjoint Majorana field in each color, not the pure Maxwell
+numeric normalization. Their connected free stress forms add, so a strictly
+positive gauge two-photon contribution is a sufficient free witness; it
+cannot cancel against the orthogonal fermionic sector. The mixed law includes j=0; no differentiated contact is needed
 for the following inference. It must be reproduced at just the two
 specified tests on the actual same-history SYM regulator; the pure
 theorem is not carried across automatically.
@@ -26,7 +31,8 @@ gives finite free reflected norms and cross-correlations.
 Choose a fixed dimensionless κ>0. Two applications of the donor-shaped
 estimate, to the reflected diagonal and one time shift τ=κr, identify the
 difference of the corresponding normalized SYM even Gram entries with
-the positive free quantity ∫(1−e^(-κE)) dμ_f(E), up to an error tending
+the positive total free quantity ∫(1−e^(-κE)) dμ_f(E), with μ_f the
+sum of the gauge and Majorana connected spectral measures, up to an error tending
 to zero as r→0. Each test uses separated compact support everywhere;
 the identity subtraction carries through both pairings. Thus select
 one sufficiently small physical r AFTER taking the common fixed-volume
