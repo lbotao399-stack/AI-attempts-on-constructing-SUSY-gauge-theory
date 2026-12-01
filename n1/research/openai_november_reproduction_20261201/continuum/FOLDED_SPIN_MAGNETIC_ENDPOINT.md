@@ -77,3 +77,8 @@ reduction is to be tested at the actual \(m=-1/2592,\ t=N/3,\
 \beta=4\log N\) endpoint. Neither the sign of \(C\) nor the
 uniform relative margin has been obtained. A restricted Cartan
 root or scalar reference variance is not the missing input.
+
+If joint original electric and magnetic norms are available, the
+[shared leakage form](FOLDED_MAGNETIC_SHARED_LEAKAGE.md) replaces the
+two signed mixed reads by a single positive, orientation-resolved
+readout. It also includes the scalar-budget obstruction.
