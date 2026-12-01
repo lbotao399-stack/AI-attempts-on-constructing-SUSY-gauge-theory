@@ -96,7 +96,7 @@ $$
     \left[(uG_++v c_1)^2+
        \frac{(u d-v c_2)^2}{3+2(1-t^{-2})/3}\right]} .                 \tag{6}
 $$
-Indeed both errors pair the single residual $1-f$ against the two densities in the [joint estimate](magnetic_filtered_ward.md). The same inequalities hold for any stated filter with its own measured positive squared error in place of the minimum. In particular (6) applies to the physical mass comparison $P-r\widehat\delta$ for any fixed trial $r$.
+Indeed both errors pair the single residual $1-f$ against the two densities in the [joint estimate](magnetic_filtered_ward.md). The same inequalities hold for any stated filter with $[\int(1-f)^2\,d\mu_N]^{1/2}$ in place of $e_{N,D}$. In particular (6) applies to the physical mass comparison $P-r\widehat\delta$ for any fixed trial $r$.
 
 Thus a negative filtered reading exceeding this error in absolute value certifies the negative unfiltered numerator at that same cutoff and mass. This uses two independently integrated columns and the cutoff's true signed normalization. The cap-uniform leading coefficient of the positive-source error in units $D^{-2}$ is $72\sqrt3/(\pi\sqrt{1+m})$ after refinement. Neither the variational estimate nor the stencil replay evaluates the signed filtered reading. The negative-endpoint sign on the prescribed trajectory remains open.
 
