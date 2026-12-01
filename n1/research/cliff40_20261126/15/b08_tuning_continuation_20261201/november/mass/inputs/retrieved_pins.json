@@ -1,0 +1,119 @@
+{
+  "completion_credit": "0",
+  "external_full_source_files_are_not_redistributed": true,
+  "schema": 1,
+  "sources": [
+    {
+      "bytes": 11612,
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "git_blob": "2bccf26b1544673a163049d5a056d9cfc2b36a0d",
+      "original_path": "proof/YM/Massive/Target/Physics.lean",
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "sha256": "ab2fe69af258f65d410b06ab201952df6b994233458c9236cfb05b9f77c61096"
+    },
+    {
+      "bytes": 8950,
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "git_blob": "f1e695d38a781a62e206cf3c7a955e8f3c406832",
+      "original_path": "proof/YM/Massive/Target/Tower.lean",
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "sha256": "70cc9bccb13460dc29d04248822a02964d2a5fa226cf013bcd5f7b61397f94c9"
+    },
+    {
+      "bytes": 5729,
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "git_blob": "080e5161853109f7601e27aa1fbeede3c47af90f",
+      "original_path": "proof/YM/MassiveCompletion/SixFit.lean",
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "sha256": "e11fc01d360e18de88f60c58839091ffe4f9ce0fc3c02784e7d5496cf5bb0aac"
+    },
+    {
+      "bytes": 5868,
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "git_blob": "1019e650700fe3a9bcb03a034b5b6c6ee9c1353e",
+      "original_path": "proof/YM/MassiveCompletion/PCACReadout.lean",
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "sha256": "bdea62ece31d4e9ab7676358f47fbad58beaa288d87ea3bb45e8d76e94af7b68"
+    },
+    {
+      "bytes": 4084,
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "git_blob": "177f85672c8cf27733decc89bd784faa0c582967",
+      "original_path": "proof/YM/Affina/Fit.lean",
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "sha256": "06fbead4b194e6065e9a91c7ad80b0a5d69b8248c34db398485e8c6760f371f7"
+    },
+    {
+      "bytes": 4357,
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "git_blob": "4249771c8b2369ed69cfdbdb041cf0beffdb3243",
+      "original_path": "proof/YM/Affina/Pearls.lean",
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "sha256": "a1e828f3fb82304cb45210430653fc2fc3c3956d89b34ed3e8a3c59d4faf38c8"
+    },
+    {
+      "bytes": 12653,
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "git_blob": "3c7aaa716e78ad9982abca4fd8c936f32afb44b0",
+      "original_path": "proof/YM/Massive/Jasper/Source.lean",
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "sha256": "6637c010ce10b8ef46c86f27bc3224ab8341ad4f758033c2d10df8c03dfc137a"
+    },
+    {
+      "bytes": 1697,
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "git_blob": "285f72345618944cf6ad3fe84b6151dc3a5a2fbb",
+      "original_path": "proof/YM/Massive/Tuner/Square.lean",
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "sha256": "0138364d748308551578cb0ab4285dc5c4c38f34fbf12b1c1eb36bd9c43fe6b4"
+    },
+    {
+      "bytes": 4880,
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "git_blob": "8df2d6bdfd0f5b7340eef38c51ab061532782525",
+      "original_path": "proof/YM/Massive/Tuner/Shoot.lean",
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "sha256": "69ef41052402f416bbda3a82d20eab0c3a1502d1c401f29a4e3894e4a8e2bda7"
+    },
+    {
+      "bytes": 6000,
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "git_blob": "14e0c4412c5fc354cd72f24bc6d4714135f417db",
+      "original_path": "proof/YM/Massive/PCAC/Sum.lean",
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "sha256": "5dd34ae213232ebe36bc66e3e2f316208d52c1342aee8086bb1cc43f245cf50e"
+    },
+    {
+      "bytes": 3884,
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "git_blob": "5d7023d99f5dd9d7de4e99da376785561095154a",
+      "original_path": "proof/YM/Massive/Finite/Core.lean",
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "sha256": "62406729f75140b590fc0df4607e7a727d399faf8c241cb9813ff93731fa8c26"
+    },
+    {
+      "bytes": 7688,
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "git_blob": "c52d104ecd4de905d846f7bc90dfce833d19d183",
+      "original_path": "proof/YM/Massive/Finite/Strict.lean",
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "sha256": "4bd03968e29af34a451bca4585e7c307e059fbbe6af6fbf76850ccec4ad7d908"
+    },
+    {
+      "bytes": 8104,
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "git_blob": "4616a5ecf8215bdb639a615f43b76665f8c9daed",
+      "original_path": "proof/YM/Portland/Border.lean",
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "sha256": "6290b7b4b67aca48b83dfd86343b6366643a3d260c2a6296a2cf2ba3f7e9cdfb"
+    },
+    {
+      "bytes": 9225,
+      "commit": "9b2971888b9d525431bdb398ae2cb3ac33bf28e5",
+      "git_blob": "fb46c40a8b539c0feafbc8a2d1775696719f7e69",
+      "original_path": "docs/mass-current-normalization.md",
+      "repository": "yang-mills-group/QCD",
+      "sha256": "7741681729aa251caec1dce7273e94b207d1db03d91beaf41cce8033bbecd613"
+    }
+  ]
+}

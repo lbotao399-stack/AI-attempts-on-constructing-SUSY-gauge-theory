@@ -1,0 +1,103 @@
+{
+  "completion_credit": "0",
+  "external_full_source_files_are_not_redistributed": true,
+  "schema": 1,
+  "sources": [
+    {
+      "bytes": 2391,
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "git_blob": "c7da052cb1376f1663037cd45764e5c1cb16738d",
+      "original_path": "proof/YM/Massive/Target/Statement.lean",
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "sha256": "d9689e5d59402c2721f2c231b175d1581955768b5a8ef2608d429b25ab775488"
+    },
+    {
+      "bytes": 7910,
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "git_blob": "1e8430ef4f85516cd3d07b9f96380e4103170b1b",
+      "original_path": "proof/YM/QCD/Estimate/Accretive.lean",
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "sha256": "537f4dcfeacad9f710f14f78e8078ebb69429683572923711fa61ba492927dd5"
+    },
+    {
+      "bytes": 9225,
+      "commit": "9b2971888b9d525431bdb398ae2cb3ac33bf28e5",
+      "git_blob": "fb46c40a8b539c0feafbc8a2d1775696719f7e69",
+      "original_path": "docs/mass-current-normalization.md",
+      "repository": "yang-mills-group/QCD",
+      "sha256": "7741681729aa251caec1dce7273e94b207d1db03d91beaf41cce8033bbecd613"
+    },
+    {
+      "bytes": 6805,
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "git_blob": "7c7d4a830f2820e61a6bb191473d89de532663cc",
+      "original_path": "YM/CF/Buffered/Cone.lean",
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "sha256": "94bcc4fc095dcef9e27fbbb15011d864a28929b1b2450c71fd477d6133b9fe98"
+    },
+    {
+      "bytes": 9084,
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "git_blob": "fb69b11f8fa42ecd996dd2e6047caf1cc2b804ab",
+      "original_path": "YM/CF/Buffered/Form.lean",
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "sha256": "ac66f5437464e365d9a330af86932df0bd3d9e38763951f1cc14746b6c172d3c"
+    },
+    {
+      "bytes": 6897,
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "git_blob": "a95a4e57ac15a68369294eca22f9f60eadcc161f",
+      "original_path": "YM/CF/Buffered/Mark.lean",
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "sha256": "e66a77e90e224e1b5cc91fd1318634668c310555820b37c85379d00365d74c7e"
+    },
+    {
+      "bytes": 7064,
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "git_blob": "b04f9c7048497349aa0651b7b79e5b0a5cf48a9f",
+      "original_path": "YM/CF/Reed/Dance.lean",
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "sha256": "50d86fa2968865355cb9c907311b334e1338a5e6c79542678c7f7f091f9c9ced"
+    },
+    {
+      "bytes": 6595,
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "git_blob": "09416cef2bd7dfe62f8330f4510e05079e982504",
+      "original_path": "YM/SU5/FiniteGaugeData/Marked/Journey/Ignite.lean",
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "sha256": "53c513203c6042217d0a27b8b6b27d6656b32f6a7415f82cc1995dec537f1fd2"
+    },
+    {
+      "bytes": 10277,
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "git_blob": "3bcde97e8e8b547f63bd181e5b976043f372de2b",
+      "original_path": "YM/SU5/FiniteGaugeData/Marked/Journey/Roll.lean",
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "sha256": "b972e2e32bd28dab4076f5bd2f09de575967e03e809c77ab486f86b618106f9f"
+    },
+    {
+      "bytes": 9575,
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "git_blob": "466da2a6ee3658581eb78247be2232defc31cde0",
+      "original_path": "YM/SU5/FiniteGaugeData/Marked/Journey/Smokestack.lean",
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "sha256": "f74ebe5dcc6360432188b61d9e1b26a682dd5a66b9d2fe4b94e3cbf09f3ec993"
+    },
+    {
+      "bytes": 9370,
+      "commit": "d90e1031fbd7cd06372bf359678e60bb92065533",
+      "git_blob": "522596b83cbfabb228f8975562153e1d37730bcd",
+      "original_path": "docs/assessment-1.tex",
+      "repository": "yang-mills-group/chiral",
+      "sha256": "b6c63f7ef7d0a639266ef2cc64ac8bc67d2577b2e65b15e1bbaa40d6c1d2e5da"
+    },
+    {
+      "bytes": 11196,
+      "commit": "d90e1031fbd7cd06372bf359678e60bb92065533",
+      "git_blob": "44d95df3e427a9ba807602985fcd5090dbabf61f",
+      "original_path": "docs/su5-reflection-positivity-trace.txt",
+      "repository": "yang-mills-group/chiral",
+      "sha256": "7d931bad0582468a4d47258b5bae846f1beaf4eb283df3506c9dac594bf91f79"
+    }
+  ]
+}

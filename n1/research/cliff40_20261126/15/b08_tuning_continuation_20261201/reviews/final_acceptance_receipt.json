@@ -1,0 +1,714 @@
+{
+  "schema": 1,
+  "status": "accepted_bounded_results_only",
+  "review_date": "2026-12-01",
+  "review_timezone": "Asia/Shanghai",
+  "human_operator": "Li Botao",
+  "reviewer": {
+    "name": "ChatGPT",
+    "model": "GPT-6 Astra Pro",
+    "agent": "/root/acceptance_new",
+    "role": "distinct nonauthor mathematical and unchanged-criteria reviewer",
+    "qualification": "Internal AI review; not external human refereeing or formal verification",
+    "authored_primary_scientific_proofs_or_programs": false
+  },
+  "research_input_commit": "921a1441fc3c99e454e96e083ce8881ceb7313ac",
+  "research_input_tree": "2b749e06ab4440e226a0f13a24f02ef1b66cdcc1",
+  "canonical_assessment_commit": "6628e24b45b30b59b79c3093d7aa6bb2efc15138",
+  "reviewed_scoring_coordination_head": "62730ff0206b84aa915a358827b7b88c0dc86755",
+  "canonical_input_ledger_blob": "054ebaff99a26dfeb422657887209afeaa043915",
+  "canonical_input_assessment_blob": "e253fdda1645619f74d8a6841bd0f99ff0d7bf1a",
+  "priority_instruction_commit": "c926bd73b20bfa10a629bcedb10db691760f4741",
+  "priority_instruction_blobs": {
+    "AGENTS.md": "f0c4b8a7dffe2c1e22826485cbed90a13ecad379",
+    "NOVEMBER-CONSTRUCTION-PRIORITY.md": "4d6946b3d96de4217519aa692a8e6e475e7cfddc"
+  },
+  "map_version": "1.5.0",
+  "requested_target": "203/5",
+  "reviewed_input_score": "1012/25",
+  "new_completion_credit": "0",
+  "reviewed_output_score": "1012/25",
+  "negative_lower_supplier_established": false,
+  "admissible_critical_or_residual_sequence_established": false,
+  "original_cap_retained": true,
+  "original_fields_sources_and_independent_histories_retained": true,
+  "acceptance_criteria_changed": false,
+  "acceptance_weights_changed": false,
+  "new_atom_awards": [],
+  "unchanged_relevant_statuses": {
+    "wilson_majorana:B08.3.3": "open",
+    "wilson_majorana:B08.3.4": "complete",
+    "wilson_majorana:B08.3.5": "open"
+  },
+  "primary_exact_group_count": 7,
+  "independent_replays": [
+    {
+      "program": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/negative/verify_complete_mass_boundary_normalization.py",
+      "receipt": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/negative/mass_boundary_normalization_receipt.json",
+      "primary_exact_groups": 2,
+      "status": "passed",
+      "read_only": true
+    },
+    {
+      "program": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/source/verify_complete_source_active_kernel.py",
+      "receipt": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/source/verification_receipt.json",
+      "primary_exact_groups": 2,
+      "status": "passed",
+      "read_only": true
+    },
+    {
+      "program": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/residual/verify_complete_signed_haar_contacts.py",
+      "receipt": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/residual/verification_receipt.json",
+      "primary_exact_groups": 1,
+      "status": "passed",
+      "read_only": true
+    },
+    {
+      "program": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/november/mass/verify_fixed_reference_mass_calibration.py",
+      "receipt": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/november/mass/mass_calibration_receipt.json",
+      "primary_exact_groups": 1,
+      "status": "passed",
+      "read_only": true
+    },
+    {
+      "program": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/november/current/verify_complete_majorana_axial_contacts.py",
+      "receipt": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/november/current/verification_receipt.json",
+      "primary_exact_groups": 1,
+      "status": "passed",
+      "read_only": true
+    }
+  ],
+  "accepted_bounded_results": [
+    "Complete original partition comparison through m=-1, explicit connected all-cutoff continuation below that boundary, and all-real-mass comparison for even temporal periods only.",
+    "Complete original negative-cap source-active kernel; exact whole-lattice nullity four and four-source saturation at N=39, with no integrated sign or divergence claim.",
+    "All-odd-admitted-cutoff source/inverse essential-supremum obstruction, using dense invertible backgrounds and the complete original source; no assertion of exact nullity at other cutoffs.",
+    "Complete signed Haar differentiation with both source contacts and the differentiated action, original inside-clover identity, and exact centered-time cancellation of the exhibited contact.",
+    "Complete six-flavor QCD calibration arithmetic, exact zero-shooting and conditional zero-reference permissions, and explicit retained physical-reading hypotheses.",
+    "Finite local and global trace-zero axial contact identity for the full original Majorana measure, all three original source families, all Wilson terms, and independent histories.",
+    "Precise QCD coercivity and chiral parity-domain hypothesis tests, and normalized comparison with both relative errors and its original cutoff/limit scope."
+  ],
+  "explicit_limits": [
+    "No actual negative complete physical numerator on the common family.",
+    "No admissible exact root or original capped regular residual sequence with N-scaled physical mass tending to zero.",
+    "No pointwise inverse obstruction is treated as divergence or a sign of a signed integrated observable.",
+    "The local twelve-generator exterior-algebra fixture does not replace the physical lattice; arbitrary spectators and cross-site sewing are analytical statements.",
+    "No original Majorana Pfaffian is replaced by a Dirac determinant, and no two independent integration histories are identified.",
+    "The zero internal target and conditional zero-reference fit theorems are not identified with the original physical mass quotient.",
+    "Parity restrictions concern the specified individual meson/current identification and chiral unreflected test domain; even products and external odd baryons are not excluded.",
+    "No external Lean build, complete external-construction certification, continuum prescribed-current contact matching, or interacting Haar integral evaluation was performed.",
+    "No duplicate award for inherited theorems, leading coefficients, normalization inputs, or repeated finite checks."
+  ],
+  "authorship": {
+    "/root": [
+      "source-active original kernel",
+      "original Majorana/QCD/chiral hypothesis comparison and all-odd inverse extension"
+    ],
+    "/root/endpoint_structure": [
+      "mass-boundary normalization",
+      "November mass calibration"
+    ],
+    "/root/signed_estimate": [
+      "signed Haar contacts",
+      "November current and finite Majorana contact transfer"
+    ],
+    "/root/acceptance_new": [
+      "distinct mathematical reviews",
+      "literal acceptance/scope counterchecks"
+    ]
+  },
+  "reviewer_feedback_disclosed": [
+    "Reviewed original source/contact signs and normalization; requested pointwise versus full-field norm distinction.",
+    "Checked all-odd inverse obstruction while retaining exact nullity and four-cofactor saturation at N=39 only.",
+    "Distinguished zero internal shooting and conditional zero-reference fit permissions from the later positive reference service.",
+    "Checked complete local versus globally summed axial identity, both current-source contacts, and the parity restriction's limited scope.",
+    "Scope audits are reviewer counterchecks and are not treated as new self-reviewed physical existence theorems."
+  ],
+  "implementation_gate_review": "Separate from this mathematical review; aggregate gate and workflow assigned to a distinct implementation reviewer.",
+  "scientific_artifact_count": 22,
+  "component_and_scope_review_artifact_count": 7,
+  "independently_verified_original_source_count": 13,
+  "independently_verified_external_source_count": 30,
+  "independently_verified_original_sources": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261201/residual/complete_source_on_negative_mass_kernel.md",
+      "ref": "921a1441fc3c99e454e96e083ce8881ceb7313ac",
+      "expected": "de119206adfff76cfee2cb98296380ed3fa1f99b",
+      "actual": "de119206adfff76cfee2cb98296380ed3fa1f99b",
+      "pass": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_bv_signed_overlap_20261201/source/complete_inside_clover_source_identity.md",
+      "ref": "921a1441fc3c99e454e96e083ce8881ceb7313ac",
+      "expected": "fd158a228140cad9c88eb2052bf7cdd51bd72d7a",
+      "actual": "fd158a228140cad9c88eb2052bf7cdd51bd72d7a",
+      "pass": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261201/negative/complete_negative_mass_square_and_source_sewing.md",
+      "ref": "921a1441fc3c99e454e96e083ce8881ceb7313ac",
+      "expected": "0459cf37167e0bf9c50474171a85bf42850bfc43",
+      "actual": "0459cf37167e0bf9c50474171a85bf42850bfc43",
+      "pass": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_bv_exact_center_20261129/haar/inputs/current_and_ward.md",
+      "ref": "921a1441fc3c99e454e96e083ce8881ceb7313ac",
+      "expected": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "actual": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "pass": true
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/sources/signed_mass_transfer_boundary.md",
+      "ref": "38a2fa6955acf2749efdc01bd12a8e0d4ea0123f",
+      "expected": "5505e61ed4326ebadd3e537e5408bbbfdee324da",
+      "actual": "5505e61ed4326ebadd3e537e5408bbbfdee324da",
+      "pass": true,
+      "independent_retrieval_already_in_session": true
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+      "ref": "38a2fa6955acf2749efdc01bd12a8e0d4ea0123f",
+      "expected": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+      "actual": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+      "pass": true,
+      "independent_retrieval_already_in_session": false
+    },
+    {
+      "path": "n1/research/stage30_20261124/wilson/axial_mass/thermal_mass_endpoint.md",
+      "ref": "38a2fa6955acf2749efdc01bd12a8e0d4ea0123f",
+      "expected": "14dc55340136eef63fb2fbaab020697ac6f6c223",
+      "actual": "14dc55340136eef63fb2fbaab020697ac6f6c223",
+      "pass": true,
+      "independent_retrieval_already_in_session": true
+    },
+    {
+      "path": "n1/research/continuum_20261124/all_slab_majorana_transfer.md",
+      "ref": "11cdc3207decc85fb4fb053057bf122dde6e9be2",
+      "expected": "e43f6139774cd87ca54f764fa8f9705667c8726c",
+      "actual": "e43f6139774cd87ca54f764fa8f9705667c8726c",
+      "pass": true,
+      "independent_retrieval_already_in_session": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_existence_20261128/normalization/explicit_signed_partition_floor.md",
+      "ref": "38a2fa6955acf2749efdc01bd12a8e0d4ea0123f",
+      "expected": "d69be5f68cfd7e2d4b1cea9757565efb5be63d92",
+      "actual": "d69be5f68cfd7e2d4b1cea9757565efb5be63d92",
+      "pass": true,
+      "independent_retrieval_already_in_session": false
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/mass/complete_heavy_mass_polynomial_margin.md",
+      "ref": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "expected": "0178745115361ae7ba320b086b4eeb1d8d71af35",
+      "actual": "0178745115361ae7ba320b086b4eeb1d8d71af35",
+      "pass": true,
+      "independent_retrieval_already_in_session": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/original_condition.md",
+      "ref": "921a1441fc3c99e454e96e083ce8881ceb7313ac",
+      "expected": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "actual": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "pass": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_bv_signed_overlap_20261201/mass/complete_current_recurrence_and_determinant.md",
+      "ref": "921a1441fc3c99e454e96e083ce8881ceb7313ac",
+      "expected": "32f7ddfa2ef52a653f91c2b572e9d059f5e77597",
+      "actual": "32f7ddfa2ef52a653f91c2b572e9d059f5e77597",
+      "pass": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/transport/complete_current_first_order_forms.md",
+      "ref": "921a1441fc3c99e454e96e083ce8881ceb7313ac",
+      "expected": "c4dc24421934cbf4391d4a716d08d774107b8664",
+      "actual": "c4dc24421934cbf4391d4a716d08d774107b8664",
+      "pass": true
+    }
+  ],
+  "independently_verified_external_sources": [
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Massive/Target/Physics.lean",
+      "git_blob": "2bccf26b1544673a163049d5a056d9cfc2b36a0d",
+      "bytes": 11612,
+      "sha256": "ab2fe69af258f65d410b06ab201952df6b994233458c9236cfb05b9f77c61096",
+      "remote_git_blob": "2bccf26b1544673a163049d5a056d9cfc2b36a0d",
+      "pass": true
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Massive/Target/Tower.lean",
+      "git_blob": "f1e695d38a781a62e206cf3c7a955e8f3c406832",
+      "bytes": 8950,
+      "sha256": "70cc9bccb13460dc29d04248822a02964d2a5fa226cf013bcd5f7b61397f94c9",
+      "remote_git_blob": "f1e695d38a781a62e206cf3c7a955e8f3c406832",
+      "pass": true
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/MassiveCompletion/SixFit.lean",
+      "git_blob": "080e5161853109f7601e27aa1fbeede3c47af90f",
+      "bytes": 5729,
+      "sha256": "e11fc01d360e18de88f60c58839091ffe4f9ce0fc3c02784e7d5496cf5bb0aac",
+      "remote_git_blob": "080e5161853109f7601e27aa1fbeede3c47af90f",
+      "pass": true
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/MassiveCompletion/PCACReadout.lean",
+      "git_blob": "1019e650700fe3a9bcb03a034b5b6c6ee9c1353e",
+      "bytes": 5868,
+      "sha256": "bdea62ece31d4e9ab7676358f47fbad58beaa288d87ea3bb45e8d76e94af7b68",
+      "remote_git_blob": "1019e650700fe3a9bcb03a034b5b6c6ee9c1353e",
+      "pass": true
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Affina/Fit.lean",
+      "git_blob": "177f85672c8cf27733decc89bd784faa0c582967",
+      "bytes": 4084,
+      "sha256": "06fbead4b194e6065e9a91c7ad80b0a5d69b8248c34db398485e8c6760f371f7",
+      "remote_git_blob": "177f85672c8cf27733decc89bd784faa0c582967",
+      "pass": true
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Affina/Pearls.lean",
+      "git_blob": "4249771c8b2369ed69cfdbdb041cf0beffdb3243",
+      "bytes": 4357,
+      "sha256": "a1e828f3fb82304cb45210430653fc2fc3c3956d89b34ed3e8a3c59d4faf38c8",
+      "remote_git_blob": "4249771c8b2369ed69cfdbdb041cf0beffdb3243",
+      "pass": true
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Massive/Jasper/Source.lean",
+      "git_blob": "3c7aaa716e78ad9982abca4fd8c936f32afb44b0",
+      "bytes": 12653,
+      "sha256": "6637c010ce10b8ef46c86f27bc3224ab8341ad4f758033c2d10df8c03dfc137a",
+      "remote_git_blob": "3c7aaa716e78ad9982abca4fd8c936f32afb44b0",
+      "pass": true
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Massive/Tuner/Square.lean",
+      "git_blob": "285f72345618944cf6ad3fe84b6151dc3a5a2fbb",
+      "bytes": 1697,
+      "sha256": "0138364d748308551578cb0ab4285dc5c4c38f34fbf12b1c1eb36bd9c43fe6b4",
+      "remote_git_blob": "285f72345618944cf6ad3fe84b6151dc3a5a2fbb",
+      "pass": true
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Massive/Tuner/Shoot.lean",
+      "git_blob": "8df2d6bdfd0f5b7340eef38c51ab061532782525",
+      "bytes": 4880,
+      "sha256": "69ef41052402f416bbda3a82d20eab0c3a1502d1c401f29a4e3894e4a8e2bda7",
+      "remote_git_blob": "8df2d6bdfd0f5b7340eef38c51ab061532782525",
+      "pass": true
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Massive/PCAC/Sum.lean",
+      "git_blob": "14e0c4412c5fc354cd72f24bc6d4714135f417db",
+      "bytes": 6000,
+      "sha256": "5dd34ae213232ebe36bc66e3e2f316208d52c1342aee8086bb1cc43f245cf50e",
+      "remote_git_blob": "14e0c4412c5fc354cd72f24bc6d4714135f417db",
+      "pass": true
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Massive/Finite/Core.lean",
+      "git_blob": "5d7023d99f5dd9d7de4e99da376785561095154a",
+      "bytes": 3884,
+      "sha256": "62406729f75140b590fc0df4607e7a727d399faf8c241cb9813ff93731fa8c26",
+      "remote_git_blob": "5d7023d99f5dd9d7de4e99da376785561095154a",
+      "pass": true
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Massive/Finite/Strict.lean",
+      "git_blob": "c52d104ecd4de905d846f7bc90dfce833d19d183",
+      "bytes": 7688,
+      "sha256": "4bd03968e29af34a451bca4585e7c307e059fbbe6af6fbf76850ccec4ad7d908",
+      "remote_git_blob": "c52d104ecd4de905d846f7bc90dfce833d19d183",
+      "pass": true
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Portland/Border.lean",
+      "git_blob": "4616a5ecf8215bdb639a615f43b76665f8c9daed",
+      "bytes": 8104,
+      "sha256": "6290b7b4b67aca48b83dfd86343b6366643a3d260c2a6296a2cf2ba3f7e9cdfb",
+      "remote_git_blob": "4616a5ecf8215bdb639a615f43b76665f8c9daed",
+      "pass": true
+    },
+    {
+      "repository": "yang-mills-group/QCD",
+      "commit": "9b2971888b9d525431bdb398ae2cb3ac33bf28e5",
+      "path": "docs/mass-current-normalization.md",
+      "git_blob": "fb46c40a8b539c0feafbc8a2d1775696719f7e69",
+      "bytes": 9225,
+      "sha256": "7741681729aa251caec1dce7273e94b207d1db03d91beaf41cce8033bbecd613",
+      "remote_git_blob": "fb46c40a8b539c0feafbc8a2d1775696719f7e69",
+      "pass": true
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Massive/Target/Statement.lean",
+      "git_blob": "c7da052cb1376f1663037cd45764e5c1cb16738d",
+      "bytes": 2391,
+      "sha256": "d9689e5d59402c2721f2c231b175d1581955768b5a8ef2608d429b25ab775488",
+      "remote_git_blob": "c7da052cb1376f1663037cd45764e5c1cb16738d",
+      "pass": true
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/QCD/Estimate/Accretive.lean",
+      "git_blob": "1e8430ef4f85516cd3d07b9f96380e4103170b1b",
+      "bytes": 7910,
+      "sha256": "537f4dcfeacad9f710f14f78e8078ebb69429683572923711fa61ba492927dd5",
+      "remote_git_blob": "1e8430ef4f85516cd3d07b9f96380e4103170b1b",
+      "pass": true
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "path": "YM/CF/Buffered/Cone.lean",
+      "git_blob": "7c7d4a830f2820e61a6bb191473d89de532663cc",
+      "bytes": 6805,
+      "sha256": "94bcc4fc095dcef9e27fbbb15011d864a28929b1b2450c71fd477d6133b9fe98",
+      "remote_git_blob": "7c7d4a830f2820e61a6bb191473d89de532663cc",
+      "pass": true
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "path": "YM/CF/Buffered/Form.lean",
+      "git_blob": "fb69b11f8fa42ecd996dd2e6047caf1cc2b804ab",
+      "bytes": 9084,
+      "sha256": "ac66f5437464e365d9a330af86932df0bd3d9e38763951f1cc14746b6c172d3c",
+      "remote_git_blob": "fb69b11f8fa42ecd996dd2e6047caf1cc2b804ab",
+      "pass": true
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "path": "YM/CF/Buffered/Mark.lean",
+      "git_blob": "a95a4e57ac15a68369294eca22f9f60eadcc161f",
+      "bytes": 6897,
+      "sha256": "e66a77e90e224e1b5cc91fd1318634668c310555820b37c85379d00365d74c7e",
+      "remote_git_blob": "a95a4e57ac15a68369294eca22f9f60eadcc161f",
+      "pass": true
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "path": "YM/CF/Reed/Dance.lean",
+      "git_blob": "b04f9c7048497349aa0651b7b79e5b0a5cf48a9f",
+      "bytes": 7064,
+      "sha256": "50d86fa2968865355cb9c907311b334e1338a5e6c79542678c7f7f091f9c9ced",
+      "remote_git_blob": "b04f9c7048497349aa0651b7b79e5b0a5cf48a9f",
+      "pass": true
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "path": "YM/SU5/FiniteGaugeData/Marked/Journey/Ignite.lean",
+      "git_blob": "09416cef2bd7dfe62f8330f4510e05079e982504",
+      "bytes": 6595,
+      "sha256": "53c513203c6042217d0a27b8b6b27d6656b32f6a7415f82cc1995dec537f1fd2",
+      "remote_git_blob": "09416cef2bd7dfe62f8330f4510e05079e982504",
+      "pass": true
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "path": "YM/SU5/FiniteGaugeData/Marked/Journey/Roll.lean",
+      "git_blob": "3bcde97e8e8b547f63bd181e5b976043f372de2b",
+      "bytes": 10277,
+      "sha256": "b972e2e32bd28dab4076f5bd2f09de575967e03e809c77ab486f86b618106f9f",
+      "remote_git_blob": "3bcde97e8e8b547f63bd181e5b976043f372de2b",
+      "pass": true
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "path": "YM/SU5/FiniteGaugeData/Marked/Journey/Smokestack.lean",
+      "git_blob": "466da2a6ee3658581eb78247be2232defc31cde0",
+      "bytes": 9575,
+      "sha256": "f74ebe5dcc6360432188b61d9e1b26a682dd5a66b9d2fe4b94e3cbf09f3ec993",
+      "remote_git_blob": "466da2a6ee3658581eb78247be2232defc31cde0",
+      "pass": true
+    },
+    {
+      "repository": "yang-mills-group/chiral",
+      "commit": "d90e1031fbd7cd06372bf359678e60bb92065533",
+      "path": "docs/assessment-1.tex",
+      "git_blob": "522596b83cbfabb228f8975562153e1d37730bcd",
+      "bytes": 9370,
+      "sha256": "b6c63f7ef7d0a639266ef2cc64ac8bc67d2577b2e65b15e1bbaa40d6c1d2e5da",
+      "remote_git_blob": "522596b83cbfabb228f8975562153e1d37730bcd",
+      "pass": true
+    },
+    {
+      "repository": "yang-mills-group/chiral",
+      "commit": "d90e1031fbd7cd06372bf359678e60bb92065533",
+      "path": "docs/su5-reflection-positivity-trace.txt",
+      "git_blob": "44d95df3e427a9ba807602985fcd5090dbabf61f",
+      "bytes": 11196,
+      "sha256": "7d931bad0582468a4d47258b5bae846f1beaf4eb283df3506c9dac594bf91f79",
+      "remote_git_blob": "44d95df3e427a9ba807602985fcd5090dbabf61f",
+      "pass": true
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Massive/Target/Calibration.lean",
+      "git_blob": "8302b0a7d1e41c3c48877bc86c54815501490b69",
+      "bytes": 10039,
+      "sha256": "847cf32f30bbff346e5a2209d9ec85651006b9247ced9f709e3795ffce2364d7",
+      "remote_git_blob": "8302b0a7d1e41c3c48877bc86c54815501490b69",
+      "pass": true
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Massive/Target/Euclidean.lean",
+      "git_blob": "215b661f07332a9b796775b7bd7572813fcdee9d",
+      "bytes": 8549,
+      "sha256": "e85a64fb84b553fd6dfba73c92def55ee25318c04cdee2380f0e75334ad2def1",
+      "remote_git_blob": "215b661f07332a9b796775b7bd7572813fcdee9d",
+      "pass": true
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Massive/PCAC/Bare.lean",
+      "git_blob": "18db473c60ad9db66ce98bff5e336db9debbfcb4",
+      "bytes": 7483,
+      "sha256": "49926ed835d87648d4f9c7c078207612779f43d8c33ee1bdeeb41bd8f1368ba3",
+      "remote_git_blob": "18db473c60ad9db66ce98bff5e336db9debbfcb4",
+      "pass": true
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Massive/PCAC/Bead.lean",
+      "git_blob": "b869c6819ba7271b2028a85b17132f98fd74a68d",
+      "bytes": 6175,
+      "sha256": "6bf6efe3cbe391390d1e5838b752c5778f099654657d16568381aaccc3f1e369",
+      "remote_git_blob": "b869c6819ba7271b2028a85b17132f98fd74a68d",
+      "pass": true
+    },
+    {
+      "repository": "yang-mills-group/QCD",
+      "commit": "9b2971888b9d525431bdb398ae2cb3ac33bf28e5",
+      "path": "checks/MassCurrentProof.lean",
+      "git_blob": "3c8c73e3a61e366ee2c6589d7a5f8ce943c66080",
+      "bytes": 5715,
+      "sha256": "a58e11b14013d26d42b47745153e5f16ac13c486719f45a2650d63971a8d55cb",
+      "remote_git_blob": "3c8c73e3a61e366ee2c6589d7a5f8ce943c66080",
+      "pass": true
+    }
+  ],
+  "reviewed_artifacts": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/source/complete_source_active_negative_kernel.md",
+      "bytes": 15744,
+      "sha256": "65a4e3f4157f97f944c6e4d3dc20dd6f8a9da7de3c54b038de126f848784f58f",
+      "git_blob": "602a13451e0920c98e3f6a28f7ccc799d3919337"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/source/verify_complete_source_active_kernel.py",
+      "bytes": 17331,
+      "sha256": "3544515aa12062c4dd96c2b278554b252fb190d239b00780256330ed6987113a",
+      "git_blob": "7bf98c3fa0a42eb94ccb042d95730a675aec479c"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/source/verification_receipt.json",
+      "bytes": 3491,
+      "sha256": "3816d2bd675ad6c0c534d575cad7342bead1caebe8f1e8a8a74c39012ea034ca",
+      "git_blob": "80787e6b4e9b3fafe41fac2fbb5a544c14cb4963"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/source/source_registry.json",
+      "bytes": 1425,
+      "sha256": "5674e2a831053a4d61d682e174ec8728b3cf2a4e4a8677e9e24d22e81b1f0385",
+      "git_blob": "94ab1efb067a86256fbada83da45bfaba6f6d20e"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/negative/complete_mass_boundary_normalization_and_tail_sign.md",
+      "bytes": 15602,
+      "sha256": "2f6c794f967cded620b64b4e4a1ea0b8e40f759cfea5b7aae9d53d8c6f541787",
+      "git_blob": "f553d3e6fa6002a9e61fd3c55a00707ae2d387b2"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/negative/verify_complete_mass_boundary_normalization.py",
+      "bytes": 13890,
+      "sha256": "686b73a16d20789a8acbb27a4266b11d9dc59f6ee6d9d49e9c1243689385df14",
+      "git_blob": "c2ca729432c3b0694e59e2368dccfaa7380a0681"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/negative/mass_boundary_normalization_receipt.json",
+      "bytes": 4124,
+      "sha256": "8ee734dff991fa753b5cd3da5b3e01caee471d244d29d488632bf8d55df286af",
+      "git_blob": "1c254238c71affb8b0b219bb859612a59b5f44cf"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/negative/inputs/retrieved_pins.json",
+      "bytes": 3184,
+      "sha256": "703479305695e4b003058f609cf8b61837aba9fb80e5f309218ccaca8bc15913",
+      "git_blob": "a8fab9e5d06b26135c380d3122563cc8706b0877"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/residual/complete_signed_haar_contacts_and_inside_clover.md",
+      "bytes": 14627,
+      "sha256": "205de83b194e10284ce94c48c46a7990f12c03661cc5b077f8df4bda6854e0ff",
+      "git_blob": "5956e7753a1474ebee3ecb27f013a675f8afd617"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/residual/verify_complete_signed_haar_contacts.py",
+      "bytes": 12931,
+      "sha256": "b03c6e120c475f248bf837bfa7f8b7070cffad5f84a211d3ce2027a1f1871d43",
+      "git_blob": "35e75e61cb4e90fcf329d13646c72cce2a902bfc"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/residual/verification_receipt.json",
+      "bytes": 4681,
+      "sha256": "e6ab9a3bbbe919cbbe13303a1f42d5e47bd9b37de1bb39f6a3bf3b74950650f6",
+      "git_blob": "cbefdc1687208b509411c23c223a4cbfe5a4e498"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/residual/source_registry.json",
+      "bytes": 2687,
+      "sha256": "9a9fab2d508db502e9098d6cf1edd6287c0127d42c93790feec681654fc0d14e",
+      "git_blob": "43f407e42a9c146cc23a226808befe0fbdacb8c2"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/november/mass/fixed_reference_mass_calibration_transfer_audit.md",
+      "bytes": 16920,
+      "sha256": "5c3d9b0d3dc831b8ad0121f3e599bddace8166c9344dcf52401d8d9bcb3b40b5",
+      "git_blob": "6847c17fc46212c1b77b1f86f9764f5ee241aadc"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/november/mass/verify_fixed_reference_mass_calibration.py",
+      "bytes": 10350,
+      "sha256": "02faea726c8c62bb72f880b87c09cc60187bfb67e357aceb5206b5d44baf2570",
+      "git_blob": "1e028ad186e936f731e54b53e017550f0823ec6d"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/november/mass/mass_calibration_receipt.json",
+      "bytes": 7235,
+      "sha256": "f2313a43b8c47bc58af13e231832a185ea1dcd807c4f5ff30b9d3c6f88310f93",
+      "git_blob": "3238c1d1e5319bcc4421090cf94ce2a350aedfef"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/november/mass/inputs/retrieved_pins.json",
+      "bytes": 5140,
+      "sha256": "85122daf8f4d094ad720135c6f137f86f540077b3878927c4668014d1dc75cc7",
+      "git_blob": "c3c658dbeed08a955d55fedf52a4893aaca9c92b"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/november/current/current_calibration_and_original_majorana_transfer_audit.md",
+      "bytes": 14967,
+      "sha256": "7e30a6909a7863762680a5a1ff5b8ad754ccacef1b150d8d661de6a387284936",
+      "git_blob": "a717a5606a12ba9163b310db332e25b9fa5fb75b"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/november/current/verify_complete_majorana_axial_contacts.py",
+      "bytes": 16294,
+      "sha256": "546ebfab1cc63284498c088c9812dd2469e2ee9c1fc82b1cba0f4b71194271ba",
+      "git_blob": "f42a2c492960525af7728728bafb1b9ec62a1c54"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/november/current/verification_receipt.json",
+      "bytes": 6002,
+      "sha256": "2df5baea3771d02d47fbf0d02ee2f87477ca9e96722d68ac432c01997fd7b892",
+      "git_blob": "5356c7d94e7dfdbfe744995c3f26c30157781cf4"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/november/current/source_registry.json",
+      "bytes": 3717,
+      "sha256": "a027ec69b55c3e5302ce732113ad9d84c21f13ccfffef020c2fc393384257a94",
+      "git_blob": "272a1227b3d347e47af8467f7a916dec765fa6de"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/november/transfer/actual_majorana_hypotheses_and_chiral_test_domain.md",
+      "bytes": 15188,
+      "sha256": "28ee405890a7cfa733577000024614e21ad305494e0b98a1fab8fa7eb4ee4584",
+      "git_blob": "296821d5780afa1996417fcffc67c1b88ce008a4"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/november/transfer/source_registry.json",
+      "bytes": 4429,
+      "sha256": "40fe7a02090399e02c1c5cbab9237597715de0e327739198391e214c1bd005ab",
+      "git_blob": "53ddf2d49f729b9a28f75394afbe485bfed6d8f2"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/reviews/auxiliary_interval_and_direct_residual_scope_audit.md",
+      "bytes": 12548,
+      "sha256": "ccec3699c91d755a46459a067872b1d1edd29e0398d784ad7864eb446ba9e05c",
+      "git_blob": "4f2772d4d007459f3bb22eb4a69f15665703ac2e"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/reviews/source_active_kernel_mathematical_review.md",
+      "bytes": 11923,
+      "sha256": "f6f4c3e92fc1fbc2071b019af63d52d6268d71084a203233e08b9572256d31cb",
+      "git_blob": "3e3ad68a76063490e11bc959a72aa5a437017967"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/reviews/source_active_kernel_review_receipt.json",
+      "bytes": 6365,
+      "sha256": "7234ca2e9e6dc0516b2841d1b82a534ba9345de4a7c4f04d1ea32c195159f09c",
+      "git_blob": "474e1d84d890a7d6df7cea8b0e0031e1fb09d485"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/reviews/mass_boundary_normalization_mathematical_review.md",
+      "bytes": 10698,
+      "sha256": "c36881029836174354f13f56e83083020889b798d7d3286beaa2a11182f509e3",
+      "git_blob": "8349c40abdb97b4dd16133630f3f454fe9a85bdf"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/reviews/signed_haar_contacts_mathematical_review.md",
+      "bytes": 11724,
+      "sha256": "543d0b7999d9b4aa2732152c4c24da1ff403f09e5ac24218f6c472ae2bbe70e5",
+      "git_blob": "52dd4a7293bf28ca4462714948a193043ec20ef5"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/november/reviews/november_transfer_acceptance_scope_audit.md",
+      "bytes": 20400,
+      "sha256": "668633779336113bb722f173242ee060d952e036076c795112d5a40b9f79b23b",
+      "git_blob": "44c39cf75cf51a59fec1bc99bfd405548d60081c"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/november/reviews/november_mass_current_and_transfer_mathematical_review.md",
+      "bytes": 18545,
+      "sha256": "87753e790a5efeb4188658b123cf45fb7159b19f4acec4c660c6adab5a8d7b19",
+      "git_blob": "a5cd81d30cd14fdb2f1d31d296cdbc6c9b5bc07b"
+    }
+  ],
+  "mathematical_review": {
+    "path": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/reviews/final_mathematical_and_acceptance_review.md",
+    "bytes": 15032,
+    "sha256": "54d1e12130d5979453bae1b848cff14387f9f9d5d28eec83e527e4d7649b4a63",
+    "git_blob": "b1ef3a2bfd07a23ca2c8a1d32a4d030da2a78d77"
+  }
+}

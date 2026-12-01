@@ -1,0 +1,101 @@
+{
+  "actual_physical_endpoint_sign_established": false,
+  "actual_physical_residual_sequence_established": false,
+  "artifacts": {
+    "complete_signed_haar_contacts_and_inside_clover.md": {
+      "bytes": 14627,
+      "git_blob_sha": "5956e7753a1474ebee3ecb27f013a675f8afd617",
+      "sha256": "205de83b194e10284ce94c48c46a7990f12c03661cc5b077f8df4bda6854e0ff"
+    },
+    "source_registry.json": {
+      "bytes": 2687,
+      "git_blob_sha": "43f407e42a9c146cc23a226808befe0fbdacb8c2",
+      "sha256": "9a9fab2d508db502e9098d6cf1edd6287c0127d42c93790feec681654fc0d14e"
+    },
+    "verify_complete_signed_haar_contacts.py": {
+      "bytes": 12931,
+      "git_blob_sha": "35e75e61cb4e90fcf329d13646c72cce2a902bfc",
+      "sha256": "b03c6e120c475f248bf837bfa7f8b7070cffad5f84a211d3ce2027a1f1871d43"
+    }
+  },
+  "completion_credit": "0",
+  "input_commit": "921a1441fc3c99e454e96e083ce8881ceb7313ac",
+  "input_tree": "2b749e06ab4440e226a0f13a24f02ef1b66cdcc1",
+  "primary_method_group_count": 1,
+  "primary_method_groups": [
+    {
+      "both_histories_kept_independent": true,
+      "centered_s1_s2_tau1_tau2_response_at_cap": "zero",
+      "complete_undifferentiated_source_response_at_cap": "-1253423553983/185659646372829639831095083008",
+      "direct_action_contact_at_cap": "1253423553983/92829823186414819915547541504",
+      "four_variable_coefficients": 495,
+      "full_period39_original_coordinates": 27761292,
+      "full_period_complement_nonsingularity": "pinned companion analytic proof",
+      "full_spinor_outputs": 4,
+      "interacting_haar_integral_evaluated": false,
+      "name": "complete_source_differentiation_and_original_four_gluino_contact",
+      "ordered_source_pair_action_terms": 396,
+      "original_character_coordinates": 12,
+      "original_sink_probe_fourier_factor": "(-1)^t/39",
+      "physical_numerator_contact_counterexample": false,
+      "polynomial_differential_identity_all_masses_and_curve_parameters": true,
+      "source_row_contacts_at_cap": "zero",
+      "status": "PASS",
+      "two_variable_coefficients": 66
+    }
+  ],
+  "same_current_sewn_form_established": false,
+  "schema": 1,
+  "status": "PASS",
+  "verified_sources": [
+    {
+      "bytes": 17273,
+      "git_blob_sha": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_exact_center_20261129/haar/inputs/current_and_ward.md",
+      "provenance": "immutable_input_commit",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 15030,
+      "git_blob_sha": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/original_condition.md",
+      "provenance": "immutable_input_commit",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "bytes": 15533,
+      "git_blob_sha": "fd158a228140cad9c88eb2052bf7cdd51bd72d7a",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_signed_overlap_20261201/source/complete_inside_clover_source_identity.md",
+      "provenance": "immutable_input_commit",
+      "sha256": "b848623ec8af0374660fb9702f9f4fa7f1768825a686d3bb0120f9ea3761ad64"
+    },
+    {
+      "bytes": 12763,
+      "git_blob_sha": "32f7ddfa2ef52a653f91c2b572e9d059f5e77597",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_signed_overlap_20261201/mass/complete_current_recurrence_and_determinant.md",
+      "provenance": "immutable_input_commit",
+      "sha256": "e33fe86ebe6958a3edc66325ff80fd390fd050a882e2e5dcc760b7b8982cde80"
+    },
+    {
+      "bytes": 9884,
+      "git_blob_sha": "c4dc24421934cbf4391d4a716d08d774107b8664",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/transport/complete_current_first_order_forms.md",
+      "provenance": "immutable_input_commit",
+      "sha256": "27c4750d9b237fff7682c56ba21136ba5322aa6d041123044bb619b633be93c0"
+    },
+    {
+      "bytes": 15744,
+      "git_blob_sha": "602a13451e0920c98e3f6a28f7ccc799d3919337",
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/source/complete_source_active_negative_kernel.md",
+      "provenance": "frozen_companion_in_same_packet",
+      "sha256": "65a4e3f4157f97f944c6e4d3dc20dd6f8a9da7de3c54b038de126f848784f58f"
+    },
+    {
+      "bytes": 17331,
+      "git_blob_sha": "7bf98c3fa0a42eb94ccb042d95730a675aec479c",
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/source/verify_complete_source_active_kernel.py",
+      "provenance": "frozen_companion_in_same_packet",
+      "sha256": "3544515aa12062c4dd96c2b278554b252fb190d239b00780256330ed6987113a"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "admissible_critical_or_residual_sequence_established": false,
+  "artifacts": {
+    "complete_source_active_negative_kernel.md": {
+      "bytes": 15744,
+      "git_blob_sha": "602a13451e0920c98e3f6a28f7ccc799d3919337",
+      "sha256": "65a4e3f4157f97f944c6e4d3dc20dd6f8a9da7de3c54b038de126f848784f58f"
+    },
+    "source_registry.json": {
+      "bytes": 1425,
+      "git_blob_sha": "94ab1efb067a86256fbada83da45bfaba6f6d20e",
+      "sha256": "5674e2a831053a4d61d682e174ec8728b3cf2a4e4a8677e9e24d22e81b1f0385"
+    },
+    "verify_complete_source_active_kernel.py": {
+      "bytes": 17331,
+      "git_blob_sha": "7bf98c3fa0a42eb94ccb042d95730a675aec479c",
+      "sha256": "3544515aa12062c4dd96c2b278554b252fb190d239b00780256330ed6987113a"
+    }
+  },
+  "completion_credit": "0",
+  "input_commit": "921a1441fc3c99e454e96e083ce8881ceb7313ac",
+  "input_tree": "2b749e06ab4440e226a0f13a24f02ef1b66cdcc1",
+  "negative_physical_numerator_established": false,
+  "primary_method_group_count": 2,
+  "primary_method_groups": [
+    {
+      "adjoint_colors": 3,
+      "clover_planes": 6,
+      "kernel_rank": 4,
+      "name": "original_odd_period_full_source_active_kernel",
+      "nonzero_temporal_leaves_before_clover_sum": 8,
+      "ordered_leaves": 24,
+      "original_ap_seam": true,
+      "original_source_rows": 5,
+      "physical_model_or_source_modified": false,
+      "spinor_outputs": 4,
+      "status": "PASS",
+      "whole_original_negative_cap_extension": true
+    },
+    {
+      "all_two_variable_minors": 66,
+      "character_coordinates": 12,
+      "four_source_spinor_outputs": 4,
+      "four_source_value_at_cap": "-58483490572627201/3054604873793078593082672017110912741603803136",
+      "four_source_zero_order": 0,
+      "full_period_matrix_materialized": false,
+      "interacting_haar_integral_evaluated": false,
+      "name": "complete_character_pfaffian_saturation_and_period39_coverage",
+      "partition_zero_order": 2,
+      "period39_full_characters": 2313441,
+      "period39_original_coordinates": 27761292,
+      "remaining_character_control": "complete analytic phase grid and operator-norm bound",
+      "status": "PASS",
+      "two_source_zero_order": 1
+    }
+  ],
+  "schema": 1,
+  "status": "PASS",
+  "verified_sources": [
+    {
+      "bytes": 6662,
+      "git_blob_sha": "de119206adfff76cfee2cb98296380ed3fa1f99b",
+      "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261201/residual/complete_source_on_negative_mass_kernel.md",
+      "sha256": "3295ac4670dd267cf0bd3f8411b0556616883fd36eba012a3d57271fe37fd164"
+    },
+    {
+      "bytes": 15533,
+      "git_blob_sha": "fd158a228140cad9c88eb2052bf7cdd51bd72d7a",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_signed_overlap_20261201/source/complete_inside_clover_source_identity.md",
+      "sha256": "b848623ec8af0374660fb9702f9f4fa7f1768825a686d3bb0120f9ea3761ad64"
+    },
+    {
+      "bytes": 18574,
+      "git_blob_sha": "0459cf37167e0bf9c50474171a85bf42850bfc43",
+      "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261201/negative/complete_negative_mass_square_and_source_sewing.md",
+      "sha256": "267daf70927b439e3a3f761bf641b276c5e2eeeafd45c41dde5cad8315765f2a"
+    },
+    {
+      "bytes": 17273,
+      "git_blob_sha": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_exact_center_20261129/haar/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "inputs": [
+    {
+      "bytes": 8495,
+      "commit": "38a2fa6955acf2749efdc01bd12a8e0d4ea0123f",
+      "git_blob": "5505e61ed4326ebadd3e537e5408bbbfdee324da",
+      "local_path": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/negative/inputs/signed_mass_transfer_boundary.md",
+      "repository_path": "n1/research/stage35_followup_20261124/sources/signed_mass_transfer_boundary.md",
+      "sha256": "4c9edde331c89a889dc235e0963b2a290614afae04bac08ee0ce5c687c359a0b"
+    },
+    {
+      "bytes": 9511,
+      "commit": "38a2fa6955acf2749efdc01bd12a8e0d4ea0123f",
+      "git_blob": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+      "local_path": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/negative/inputs/wilson_mass_normalization.md",
+      "repository_path": "n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+      "sha256": "89bee8ace296063319cd807623e1bc6b8660e6a94cd988baa5f1a67ae5eb0e9c"
+    },
+    {
+      "bytes": 12322,
+      "commit": "38a2fa6955acf2749efdc01bd12a8e0d4ea0123f",
+      "git_blob": "14dc55340136eef63fb2fbaab020697ac6f6c223",
+      "local_path": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/negative/inputs/thermal_mass_endpoint.md",
+      "repository_path": "n1/research/stage30_20261124/wilson/axial_mass/thermal_mass_endpoint.md",
+      "sha256": "ca268e23a6f5322ccfba1a14e022572c14a73d2da77b2274ff98a548f9bb32e9"
+    },
+    {
+      "bytes": 17998,
+      "commit": "11cdc3207decc85fb4fb053057bf122dde6e9be2",
+      "git_blob": "e43f6139774cd87ca54f764fa8f9705667c8726c",
+      "local_path": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/negative/inputs/all_slab_majorana_transfer.md",
+      "repository_path": "n1/research/continuum_20261124/all_slab_majorana_transfer.md",
+      "sha256": "f8501a10badae173cfc3708bfc841ac4042108e7fca0bc33caf35f2a36cd6656"
+    },
+    {
+      "bytes": 8472,
+      "commit": "38a2fa6955acf2749efdc01bd12a8e0d4ea0123f",
+      "git_blob": "d69be5f68cfd7e2d4b1cea9757565efb5be63d92",
+      "local_path": "n1/research/cliff40_20261126/15/b08_tuning_existence_20261128/normalization/explicit_signed_partition_floor.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_tuning_existence_20261128/normalization/explicit_signed_partition_floor.md",
+      "sha256": "054157621c1d2f78a0440e8940bc70257f42878bad147e160387b894f2515afb"
+    },
+    {
+      "bytes": 12506,
+      "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "git_blob": "0178745115361ae7ba320b086b4eeb1d8d71af35",
+      "local_path": "n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/mass/complete_heavy_mass_polynomial_margin.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/mass/complete_heavy_mass_polynomial_margin.md",
+      "sha256": "35fe0d6ed80a5c67c127a7fd123172029a08df5ce29b03d3144cbde90551b3e2"
+    }
+  ],
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "research_input": "921a1441fc3c99e454e96e083ce8881ceb7313ac",
+  "scope": "Original source conventions and inherited whole-model theorems; no input placeholder is evidence."
+}

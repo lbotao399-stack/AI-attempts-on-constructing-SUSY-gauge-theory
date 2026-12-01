@@ -1,0 +1,130 @@
+name: B08 November transfer and Majorana source control
+
+on:
+  pull_request:
+    paths:
+      - 'n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/**'
+      - '.github/workflows/b08-tuning-continuation-20261201.yml'
+      - 'n1/research/INDEX.md'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  november-transfer-and-original-sources:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out the exact published research head
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          path: repository
+          persist-credentials: false
+      - name: Check out pinned assessment input
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: 'lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory'
+          ref: '6628e24b45b30b59b79c3093d7aa6bb2efc15138'
+          path: reviewed-score-input
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /n1/milestones/assessment.json
+            /n1/milestones/ledger.json
+      - name: Check out pinned priority input
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: 'lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory'
+          ref: 'c926bd73b20bfa10a629bcedb10db691760f4741'
+          path: priority-input
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /AGENTS.md
+            /NOVEMBER-CONSTRUCTION-PRIORITY.md
+      - name: Check out pinned qcd
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: 'yang-mills-group/OpenAI-QCD-20261104'
+          ref: '53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7'
+          path: november-inputs/qcd
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /proof/YM/Affina/Fit.lean
+            /proof/YM/Affina/Pearls.lean
+            /proof/YM/Massive/Finite/Core.lean
+            /proof/YM/Massive/Finite/Strict.lean
+            /proof/YM/Massive/Jasper/Source.lean
+            /proof/YM/Massive/PCAC/Bare.lean
+            /proof/YM/Massive/PCAC/Bead.lean
+            /proof/YM/Massive/PCAC/Sum.lean
+            /proof/YM/Massive/Target/Calibration.lean
+            /proof/YM/Massive/Target/Euclidean.lean
+            /proof/YM/Massive/Target/Physics.lean
+            /proof/YM/Massive/Target/Statement.lean
+            /proof/YM/Massive/Target/Tower.lean
+            /proof/YM/Massive/Tuner/Shoot.lean
+            /proof/YM/Massive/Tuner/Square.lean
+            /proof/YM/MassiveCompletion/PCACReadout.lean
+            /proof/YM/MassiveCompletion/SixFit.lean
+            /proof/YM/Portland/Border.lean
+            /proof/YM/QCD/Estimate/Accretive.lean
+      - name: Check out pinned qcd review
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: 'yang-mills-group/QCD'
+          ref: '9b2971888b9d525431bdb398ae2cb3ac33bf28e5'
+          path: november-inputs/qcd_review
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /checks/MassCurrentProof.lean
+            /docs/mass-current-normalization.md
+      - name: Check out pinned chiral
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: 'yang-mills-group/OpenAI-chiral-20261115'
+          ref: '986dd35e0c0c930b90b0cd5886fb066ff7126be0'
+          path: november-inputs/chiral
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /YM/CF/Buffered/Cone.lean
+            /YM/CF/Buffered/Form.lean
+            /YM/CF/Buffered/Mark.lean
+            /YM/CF/Reed/Dance.lean
+            /YM/SU5/FiniteGaugeData/Marked/Journey/Ignite.lean
+            /YM/SU5/FiniteGaugeData/Marked/Journey/Roll.lean
+            /YM/SU5/FiniteGaugeData/Marked/Journey/Smokestack.lean
+      - name: Check out pinned chiral review
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: 'yang-mills-group/chiral'
+          ref: 'd90e1031fbd7cd06372bf359678e60bb92065533'
+          path: november-inputs/chiral_review
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /docs/assessment-1.tex
+            /docs/su5-reflection-positivity-trace.txt
+      - name: Use the validated Python version
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.12'
+      - name: Install the pinned exact algebra dependency
+        run: python -m pip install 'sympy==1.14.0'
+      - name: Check the complete research index
+        working-directory: repository
+        run: python -I -B docs/maintenance/research_index.py --check
+      - name: Replay all original calculations and November source bindings
+        working-directory: repository
+        env:
+          RESEARCH_HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: |
+          git rev-parse HEAD
+          git rev-parse 'HEAD^{tree}'
+          python -I -B n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/verify_packet.py --assessment-input-root ../reviewed-score-input --priority-input-root ../priority-input --external-inputs-root ../november-inputs --expected-research-commit "$RESEARCH_HEAD_SHA" --require-checkouts
+          git diff --exit-code

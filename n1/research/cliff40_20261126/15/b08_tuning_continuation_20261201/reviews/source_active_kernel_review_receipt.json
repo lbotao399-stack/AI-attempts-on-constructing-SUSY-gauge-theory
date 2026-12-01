@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0.0",
+  "status": "accepted_bounded_results_only",
+  "component": "original_source_active_negative_mass_kernel",
+  "review_date": "2026-12-01",
+  "date_context": "Asia/Shanghai",
+  "human_operator": "Li Botao",
+  "reviewer": {
+    "identity": "ChatGPT, GPT-6 Astra Pro",
+    "agent": "/root/acceptance_new",
+    "qualification": "Distinct internal AI review, not external human refereeing or proof-assistant verification.",
+    "scientific_author": false
+  },
+  "scientific_author": "ChatGPT, GPT-6 Astra Pro, /root",
+  "research_input": {
+    "commit": "921a1441fc3c99e454e96e083ce8881ceb7313ac",
+    "tree": "2b749e06ab4440e226a0f13a24f02ef1b66cdcc1",
+    "pull_request": 239
+  },
+  "canonical_scoring_input": {
+    "head": "62730ff0206b84aa915a358827b7b88c0dc86755",
+    "ledger_blob": "054ebaff99a26dfeb422657887209afeaa043915",
+    "map_version": "1.5.0",
+    "pull_request": 262
+  },
+  "reviewed_input_score": "1012/25",
+  "new_completion_credit": "0",
+  "reviewed_output_score": "1012/25",
+  "negative_lower_supplier_established": false,
+  "admissible_critical_or_residual_sequence_established": false,
+  "reviewed_artifacts": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/source/complete_source_active_negative_kernel.md",
+      "bytes": 15744,
+      "sha256": "65a4e3f4157f97f944c6e4d3dc20dd6f8a9da7de3c54b038de126f848784f58f",
+      "git_blob": "602a13451e0920c98e3f6a28f7ccc799d3919337"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/source/verify_complete_source_active_kernel.py",
+      "bytes": 17331,
+      "sha256": "3544515aa12062c4dd96c2b278554b252fb190d239b00780256330ed6987113a",
+      "git_blob": "7bf98c3fa0a42eb94ccb042d95730a675aec479c"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/source/verification_receipt.json",
+      "bytes": 3491,
+      "sha256": "3816d2bd675ad6c0c534d575cad7342bead1caebe8f1e8a8a74c39012ea034ca",
+      "git_blob": "80787e6b4e9b3fafe41fac2fbb5a544c14cb4963"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/source/source_registry.json",
+      "bytes": 1425,
+      "sha256": "5674e2a831053a4d61d682e174ec8728b3cf2a4e4a8677e9e24d22e81b1f0385",
+      "git_blob": "94ab1efb067a86256fbada83da45bfaba6f6d20e"
+    }
+  ],
+  "mathematical_review": {
+    "path": "n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/reviews/source_active_kernel_mathematical_review.md",
+    "bytes": 11923,
+    "sha256": "f6f4c3e92fc1fbc2071b019af63d52d6268d71084a203233e08b9572256d31cb",
+    "git_blob": "3e3ad68a76063490e11bc959a72aa5a437017967"
+  },
+  "independent_replay": {
+    "python": "3.12.14",
+    "passed": true,
+    "primary_group_count": 2,
+    "command": "python -I -B n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/source/verify_complete_source_active_kernel.py --check-receipt n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/source/verification_receipt.json",
+    "receipt_byte_comparison_passed": true,
+    "default_execution_is_read_only": true,
+    "full_period39_matrix_materialized": false,
+    "physical_haar_integral_evaluated": false,
+    "formal_proof_verification": false
+  },
+  "verified_immutable_inputs": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261201/residual/complete_source_on_negative_mass_kernel.md",
+      "ref": "921a1441fc3c99e454e96e083ce8881ceb7313ac",
+      "expected": "de119206adfff76cfee2cb98296380ed3fa1f99b",
+      "actual": "de119206adfff76cfee2cb98296380ed3fa1f99b",
+      "pass": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_bv_signed_overlap_20261201/source/complete_inside_clover_source_identity.md",
+      "ref": "921a1441fc3c99e454e96e083ce8881ceb7313ac",
+      "expected": "fd158a228140cad9c88eb2052bf7cdd51bd72d7a",
+      "actual": "fd158a228140cad9c88eb2052bf7cdd51bd72d7a",
+      "pass": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261201/negative/complete_negative_mass_square_and_source_sewing.md",
+      "ref": "921a1441fc3c99e454e96e083ce8881ceb7313ac",
+      "expected": "0459cf37167e0bf9c50474171a85bf42850bfc43",
+      "actual": "0459cf37167e0bf9c50474171a85bf42850bfc43",
+      "pass": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_bv_exact_center_20261129/haar/inputs/current_and_ward.md",
+      "ref": "921a1441fc3c99e454e96e083ce8881ceb7313ac",
+      "expected": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "actual": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "pass": true
+    }
+  ],
+  "scope": {
+    "all_source_outputs_retained": true,
+    "all_twenty_four_clover_leaves_retained": true,
+    "original_odd_period_antiperiodic_seam_retained": true,
+    "exhibited_kernel_family": "Every odd admitted period and every strictly negative mass in [-1/2592,0).",
+    "full_kernel_statement": "At N=39 the entire original 27761292-coordinate matrix has nullity exactly four, by analytic control of all other characters.",
+    "source_saturation": "All two-gluino cofactors vanish at the kernel; four complete local magnetic spinor outputs saturate it and give a nonzero full-background coefficient.",
+    "essential_supremum": "At N=39, for every fixed strictly negative cap mass, the complete magnetic source composed with the inverse has infinite Haar essential supremum on invertible backgrounds. Positive Wilson and absolute-Pfaffian weights do not eliminate the open sets establishing this statement.",
+    "mass_zero_excluded": true,
+    "integrated_inverse_moment_divergence_proved": false,
+    "integrated_physical_source_sign_proved": false,
+    "full_original_tuning_proved": false,
+    "independent_histories_or_physical_model_replaced": false,
+    "earlier_kernel_result_contradicted": false
+  },
+  "reviewer_contributions": "Requested explicit retention of the actual mass in the reference-gap argument and retention of non-real conjugate characters in the complementary Berezin factor. Reviewed the author's later whole-negative-cap extension and fixed-mass essential-supremum consequence.",
+  "accounting_conclusion": "Bounded obstruction and source-saturation result only. B08.3.3 and B08.3.5 remain open; all criteria, weights and previous atom statuses remain unchanged."
+}
