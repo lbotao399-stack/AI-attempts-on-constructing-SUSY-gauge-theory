@@ -55,6 +55,24 @@ A uniform signed estimate \(\mathcal C_{\rm SW}\le-\mu<0\) on an actual section 
 \]
 and \(|F(m_0)|<\mu r\). This supplies the original opposite endpoint signs even without a monotonic pointwise derivative; all weights, both histories and the fixed original \(t\) are still evaluated at the same parameters. This test is not proved. It requires the sign of **one scalar** (1), not separate signs of its open line, vacuum, four-gluino or force contractions. Thus it can be targeted by a finite interval cumulant oracle or true signed cluster control.
 
+### Compact \(0.8\)-to-\(1\) target at the original Wronskian scale
+
+Define \(u=F-m,\ v=T-1\) and freeze them when applying bare insertions. Use the full Ward-defect representative
+\[
+ {\cal B}_*=b^{op}-u c^{op}-v d^{op},\qquad \widehat{{\cal B}_*}=0 .
+\]
+Let \(\mathcal D_\xi(X)=\widehat{X(\Sigma-\xi S_g)}
+ +\xi\widehat{\partial_\beta^{op}X}-\widehat{\partial_m^{op}X}\) with frozen coefficients. Then the sole signed projection to establish for slope at least \(0.8\) is
+\[
+ \boxed{\ \det(\mathcal D_\xi({\cal B}_*),d)\ \le\ \tfrac15\, W.\ }
+ \tag{4}
+\]
+All objects here are the physical existing Wilson averages at the same regulator. The desired **real** orientation is the one in (4); replacing it by an absolute four-deletion envelope is not needed. The exact identity
+\[
+ F_m-\xi F_\beta=1-\det(\mathcal D_\xi({\cal B}_*),d)/W
+\]
+follows by differentiating \(b=uc+vd\) and projecting from \(u=F-m\). Thus right side zero in (4), instead of \(W/5\), is sufficient for slope at least \(1\). Bounds on the average of this normalized projected scalar on each side of an actual interval suffice for the endpoint criterion (3). For B08 set \(\xi=0\); there is no freedom to substitute a variable coupling. All \(B_0\) contacts are present. Fixed literal marks have no explicit mass derivative; in that case (4) can be computed without evaluating a standalone six-deletion term by using the contact identity of §2. Equation (4) is a missing estimate, not a result of the exact rewrites or of the audited fixed-stage shell.
+
 For determinant regularity use the exact same-mass floor only at a numerator zero (or on its candidate tube). The original folded full current satisfies, in the normalized real weighted spin space, \(g=-D_0^c c_2^{\rm norm}>0\), \(X=E+B\), \(g=\|X\|^2\). The inherited complete electric/magnetic identity gives
 \[
  T=1+(\|E\|^2-\|B\|^2)/g+(c_1^{\rm norm}/g)F .
