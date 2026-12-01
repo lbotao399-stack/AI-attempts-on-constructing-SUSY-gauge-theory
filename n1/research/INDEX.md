@@ -7,7 +7,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | directory | files | title | PRs |
 |---|---:|---|---|
 | [`n1/research/based_one_loop`](based_one_loop) | 2 | The two angular coefficients of the original based-plaquette regulator |  |
-| [`n1/research/cliff40_20261126/15`](cliff40_20261126/15) | 3391 | Complete source Ward algebra and logarithmic control of the actual current moment |  |
+| [`n1/research/cliff40_20261126/15`](cliff40_20261126/15) | 3420 | Complete source Ward algebra and logarithmic control of the actual current moment |  |
 | [`n1/research/compact_reflection`](compact_reflection) | 10 | Local gauge observables with negative reflected expectation |  |
 | [`n1/research/intrinsic_covariance_20261125`](intrinsic_covariance_20261125) | 16 | Intrinsic linear covariance and complete local mass sources |  |
 | [`n1/research/milestone25_20261124`](milestone25_20261124) | 19 | Two completed obligations on the native N=1 SU(2) routes |  |

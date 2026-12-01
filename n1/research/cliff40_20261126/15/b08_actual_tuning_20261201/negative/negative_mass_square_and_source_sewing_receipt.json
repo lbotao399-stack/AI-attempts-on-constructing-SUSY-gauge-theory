@@ -1,0 +1,85 @@
+{
+  "input_dependencies": [
+    {
+      "git_blob": "69f5d8a3c6820c52a445aa631ac0b0cf6a00a258",
+      "path": "b08_bv_physical_margin_20261201/signed/verify_complete_tilted_coercivity.py",
+      "sha256": "fc5f3c5e34d63348fab187cbc5f7a12fc57db3a3d9fd9561a5f7f4621a9b93a2"
+    }
+  ],
+  "primary_group_count": 2,
+  "primary_groups": {
+    "complete_majorana_source_polynomial": {
+      "antiperiodic_temporal_sign": true,
+      "complete_majorana_coordinates": 12,
+      "entire_mass_polynomial_identity": true,
+      "four_or_six_gluino_minor_estimate_claim": false,
+      "full_pfaffian_degree": 6,
+      "maximal_two_gluino_cofactor_degree": 5,
+      "pfaffian_normalization": "-1",
+      "physical_required_cutoff_witness": false,
+      "retained_clover_planes": 6,
+      "retained_leaves_per_plane": 4,
+      "singular_strata_require_no_inverse": true,
+      "source_columns_checked": 4,
+      "source_outputs": 4,
+      "source_rank": 4,
+      "status": "passed"
+    },
+    "complete_thermal_and_open_wilson_square": {
+      "cases": [
+        {
+          "adjoint_colors_per_site": 3,
+          "boundary_spatial_completion_retained": false,
+          "boundary_temporal_defect_retained": false,
+          "complete_coordinates": 192,
+          "nonzero_oriented_commutators": 24,
+          "omitting_boundary_terms_fails": false,
+          "open_time": false,
+          "oriented_commutators_checked": 24,
+          "sites": 16,
+          "spinor_positions_per_site": 4
+        },
+        {
+          "adjoint_colors_per_site": 3,
+          "boundary_spatial_completion_retained": true,
+          "boundary_temporal_defect_retained": true,
+          "complete_coordinates": 192,
+          "nonzero_oriented_commutators": 24,
+          "omitting_boundary_terms_fails": true,
+          "open_time": true,
+          "oriented_commutators_checked": 24,
+          "sites": 16,
+          "spinor_positions_per_site": 4
+        }
+      ],
+      "complete_clifford_coefficient_checks": 24,
+      "curvature_penalty_at_negative_cap": "26863489/373248",
+      "independent_history_identity": "passed",
+      "independent_history_mismatch_nonzero": true,
+      "negative_mass": "-1/2592",
+      "physical_integral_or_frequency_claim": false,
+      "reciprocal_mass": "1/2591",
+      "retained_norm_gap_at_negative_cap": "1/13436928",
+      "status": "passed"
+    }
+  },
+  "proof_note": {
+    "file": "complete_negative_mass_square_and_source_sewing.md",
+    "git_blob": "0459cf37167e0bf9c50474171a85bf42850bfc43",
+    "sha256": "267daf70927b439e3a3f761bf641b276c5e2eeeafd45c41dde5cad8315765f2a"
+  },
+  "research_input": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+  "scope": {
+    "admissible_residual_sequence_established": false,
+    "canonical_half_cylinder_sewing_established": false,
+    "interacting_haar_integral_evaluated": false,
+    "negative_endpoint_sign_established": false,
+    "negative_physical_frequency_limit_established": false,
+    "score_delta": "0"
+  },
+  "status": "passed",
+  "verifier": {
+    "file": "verify_complete_negative_mass_square_and_source_sewing.py",
+    "sha256": "8a2423c8bf7c4367a0569003f45313c3f61d49b4beda49f97847c70b7b92ecca"
+  }
+}

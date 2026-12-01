@@ -7701,3 +7701,24 @@ zero completion credit; no ledger, criterion, weight or assessment is
 changed. Target40.60 still requires the actual negative-side result
 and original admissible masses or regular residual sequence. B08.3
 and B08 remain incomplete. No issue closure or merge is performed.
+
+
+## 2026-12-01 Asia/Shanghai — Issue149, negative-mass curvature control and conditional tuning
+
+Human operator: Li Botao. Actual AI system: ChatGPT, GPT-6 Astra Pro.
+Research PR239 continues the same workstream. Scientific input is 9942eea8a4cdf52620a997b54ae41ccb4e47ddd1; publication preserves the complete concurrent 31cc8c9a50e61f7600698321b1e02dbf3149d223 tree and its magnetic-envelope packet. Canonical reviewed scoring remains separate PR262 at assessment commit 6628e24b45b30b59b79c3093d7aa6bb2efc15138.
+
+**Reviewed Wilson score 1012/25=40.48. Requested 203/5=40.60 is not established. New completion credit zero.** B08.3.3 and B08.3.5 remain open under their unchanged weights 1/25 and 2/25. No criterion, weight, live ledger, generated assessment or previous acceptance is changed by this research continuation.
+
+The [new complete packet](n1/research/cliff40_20261126/15/b08_actual_tuning_20261201/README.md) supplies:
+
+- The exact reciprocal negative/positive Wilson mass identity and an unconditional curvature-square inequality. At the original lower cap, the full curvature penalty coefficient is 26863489/373248 and the retained norm lower bound is 1/13436928. Every oriented plaquette commutator remains. The inherited Wilson-square expansion and admissible-field gap are attributed, without duplicate credit.
+- Full linear-source Pfaffian cofactor sewing, including singular backgrounds, followed by the exact independent-history mismatch and open-cylinder boundary terms. A physical signed-current comparison after independent integration remains unproved.
+- An explicit finite mass-grid and raw precision budget, conditional on an actual numerator zero with the inherited rootwise electric margin. A deterministic degree-based fallback always returns an original regular cap mass. The construction needs no known tail threshold, but its eventual successful physical branch is not established.
+- Exact allowed negative-mass kernel backgrounds and all complete clover/source outputs on the exhibited vectors. Both electric and magnetic sources annihilate those vectors, so this diagnostic does not refute a correctly sourced comparison.
+
+Authors: negative operator/sewing /root/endpoint_structure; selector and source-kernel evaluation /root/signed_estimate; independent-history proposal and integration /root. Distinct mathematical and unchanged-criterion review: /root/acceptance_new. Distinct integration/publication implementation review: /root/signed_estimate, separate from the mathematical review of that agent's own result. Detailed contributions and corrected verification issues are recorded in WORK_PACKET.md.
+
+The two primary exact programs pass 2+2=4 groups. Their read-only outputs are byte-matched to the reviewed receipts. The aggregate gate checks 19 original input blobs, the frozen packet inventory and the separately pinned canonical 40.48 assessment. The original regulator set, K0=1, beta_N=4logN, critical cap [-1/2592,1/2592], complete physical fields, all four spinor outputs, full clovers, source/cubic contacts, both thermal arcs and both independent histories remain. Internal AI review and finite algebra checks do not supply the missing interacting existence theorem. Hosted verification is recorded in PR239 after the publication run completes.
+
+The actual remaining target is a regular original cap sequence with N|P_N(m_N)/hat_delta_N(m_N)| tending to zero. No merge or task closure is performed.

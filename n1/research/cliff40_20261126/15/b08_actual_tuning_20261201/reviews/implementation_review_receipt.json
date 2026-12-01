@@ -1,0 +1,132 @@
+{
+  "admissible_critical_or_residual_sequence_established": false,
+  "baseline_tree_independent_audit": {
+    "concurrent_magnetic_packet_leaves": 30,
+    "concurrent_magnetic_workflow_present": true,
+    "directory_hashes_verified": 787,
+    "leaves": 4791
+  },
+  "bound_artifacts": [
+    {
+      "bytes": 7001,
+      "git_blob": "92dc2b572343072ac7ddde11d6dac6cf29d73e74",
+      "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261201/verify_packet.py",
+      "sha256": "17c302d0d56ca18d39f74eccdd7c9597ff1d9a621021c8d53e3aa203b38c69a6"
+    },
+    {
+      "bytes": 1825,
+      "git_blob": "10191e423e0ccb89a56923e869c847bd507c28d9",
+      "path": ".github/workflows/b08-actual-tuning-20261201.yml",
+      "sha256": "ea67467a5cb6857d4d4e4485b1d8c01ea9301e5b11df83bf902b207c21c07dc1"
+    },
+    {
+      "bytes": 8616,
+      "git_blob": "1ee1db468cdcc2a73572a9357ebeef148e495e76",
+      "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261201/input_provenance.json",
+      "sha256": "10f77b7b9da089b2e657258b882903d389e73f972b91d4ff9cca0195ca186a59"
+    },
+    {
+      "bytes": 6182,
+      "git_blob": "544517df046a29fa8da5848c9f10ce7b3049dbda",
+      "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261201/README.md",
+      "sha256": "52eac310ee97682c64e9f8b55f9d7d97e611dca0f0cb0c4845fbd2f7c25a1a7f"
+    },
+    {
+      "bytes": 4824,
+      "git_blob": "2ede1b6831db9b8f1953f2ae5057a1d969f876b8",
+      "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261201/WORK_PACKET.md",
+      "sha256": "927ed21dce2fb1a402d8d5f8a24f8e5c7957d0bc04c3331fdbf7a251e1962340"
+    },
+    {
+      "bytes": 17648,
+      "git_blob": "2d8b07470f0bb72c455289eca7c1607538481249",
+      "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261201/reviews/negative_mass_and_selector_review_receipt.json",
+      "sha256": "5e9859c7439bda70cae10a20f7c1d517e6d55abf126d84fa5713e56f534c0155"
+    },
+    {
+      "bytes": 18307,
+      "git_blob": "c91cfcba734286af0d152f8d3695eb72ca2a1647",
+      "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261201/negative/verify_complete_negative_mass_square_and_source_sewing.py",
+      "sha256": "8a2423c8bf7c4367a0569003f45313c3f61d49b4beda49f97847c70b7b92ecca"
+    },
+    {
+      "bytes": 3169,
+      "git_blob": "a9fb7a30af471395eb7728fe06667d94244485d7",
+      "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261201/negative/negative_mass_square_and_source_sewing_receipt.json",
+      "sha256": "44f560554cc26cd58c8f1c1ca7f810b9b912a58fb2ba052d49c87f5a2903b69a"
+    },
+    {
+      "bytes": 16532,
+      "git_blob": "fb5724cb0dde390b54e4ed3a32b52737986f6148",
+      "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261201/residual/verify_rootwise_selector_and_source_kernel.py",
+      "sha256": "c2b5de641e905f9ff38f3838b298bf5786c4b0cc5a58c8aefd0fee105ec59e8c"
+    },
+    {
+      "bytes": 5788,
+      "git_blob": "322e867f0a616b6cfc4882ec6b1bb75005d2bab4",
+      "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261201/residual/verification_receipt.json",
+      "sha256": "2414e83c5a03a77879264d636add2360028a7c2b0634bcfdb43aadab1baeba79"
+    }
+  ],
+  "canonical_assessment_commit": "6628e24b45b30b59b79c3093d7aa6bb2efc15138",
+  "concrete_publication_tree_audit": "separate; pending concrete publication inventory",
+  "hosted_exact_head_check_configured": true,
+  "hosted_success_observed_by_this_review": false,
+  "human_operator": "Li Botao",
+  "implementation_review": {
+    "bytes": 4414,
+    "git_blob": "acc964cdeba75ec02000b92f7b77c8f0d2928c8b",
+    "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261201/reviews/implementation_review.md",
+    "sha256": "a11b809e6847f73af11411c1ee8f1e17e5997978f78278228e5cd5313ac2cd5d"
+  },
+  "independence": "Distinct reviewer of coordinator-authored gate and workflow; residual component author, not its independent mathematical reviewer. Mathematical acceptance is /root/acceptance_new.",
+  "local_git_heads_available": false,
+  "local_replay": {
+    "all_watched_bytes_unchanged": true,
+    "elapsed_seconds": 16.676325861000805,
+    "gate_output": {
+      "admissible_critical_or_residual_sequence_established": false,
+      "assessment_input_checkout": null,
+      "canonical_assessment_commit": "6628e24b45b30b59b79c3093d7aa6bb2efc15138",
+      "frozen_files": 26,
+      "negative_lower_supplier_established": false,
+      "new_completion_credit": "0",
+      "original_input_blobs": 19,
+      "output_checkout": null,
+      "physical_haar_integral_numerically_evaluated": false,
+      "primary_exact_groups": 4,
+      "replays": [
+        {
+          "exact_groups": 2,
+          "program": "negative/verify_complete_negative_mass_square_and_source_sewing.py",
+          "receipt_sha256": "44f560554cc26cd58c8f1c1ca7f810b9b912a58fb2ba052d49c87f5a2903b69a"
+        },
+        {
+          "exact_groups": 2,
+          "program": "residual/verify_rootwise_selector_and_source_kernel.py",
+          "receipt_sha256": "2414e83c5a03a77879264d636add2360028a7c2b0634bcfdb43aadab1baeba79"
+        }
+      ],
+      "requested_target": "203/5",
+      "research_input_commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "reviewed_score": "1012/25",
+      "status": "passed",
+      "verification_scope": "Exact finite algebra and immutable input/review bindings; the physical tuning premise is unproved"
+    },
+    "gate_stdout_sha256": "602ca84b1a04d7952fa31f95c2cde5f1ea38e3f25a77aed9b93f330a0d0e4416",
+    "packet_inventory_unchanged": true,
+    "watched_file_count": 47
+  },
+  "mathematical_receipt_artifact_bindings_independently_checked": 11,
+  "negative_lower_supplier_established": false,
+  "new_completion_credit": "0",
+  "publication_parent_commit": "31cc8c9a50e61f7600698321b1e02dbf3149d223",
+  "publication_parent_tree": "8c770b988f03128dc85fed2cb0e422fb9fd150b7",
+  "requested_target": "203/5",
+  "research_input_commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+  "reviewed_score": "1012/25",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/signed_estimate",
+  "schema": 1,
+  "scope": "Implementation and exact finite replay only; physical existence remains unproved.",
+  "status": "accepted_implementation_scope_only"
+}

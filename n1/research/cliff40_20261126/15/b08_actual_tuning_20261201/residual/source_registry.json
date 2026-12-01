@@ -1,0 +1,122 @@
+{
+  "completion_credit": "0",
+  "input_commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+  "input_tree": "5781a42cae9591be109955d27a4f18e8b06a3f0b",
+  "physical_existence_status": "conditional; eventual actual rootwise premise remains open",
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "schema": 1,
+  "sources": [
+    {
+      "bytes": 20683,
+      "git_blob_sha": "1fed9ac2c35b89221e3c11180cb2f1310bb707f6",
+      "id": "longitudinal_spectral",
+      "local_path": "inputs/longitudinal_spectral.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/spectral/complete_longitudinal_spectral_covariance.md",
+      "sha256": "433568877fe05204f37ea1768bb8b11f75f97ff5e70c52be11205e1ba9aa960c"
+    },
+    {
+      "bytes": 13784,
+      "git_blob_sha": "878b4443251dbf02417eccb338b9781de718b051",
+      "id": "common_zero_geometry",
+      "local_path": "inputs/common_zero_geometry.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/original_ward_common_zero_geometry.md",
+      "sha256": "acd66485703e2d4f2982a25d0f12f99d20a39f3c8066bb224a266f18043739ef"
+    },
+    {
+      "bytes": 12292,
+      "git_blob_sha": "9bd4840d41425387960150445cc9ffd27f09ee9f",
+      "id": "scalar_residual_evaluation",
+      "local_path": "inputs/scalar_residual_certificate.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/original_scalar_residual_certificate.md",
+      "sha256": "4389968b76d450e6d8c67545a6c9fb26f614601d6ab19b623380cfd54b35253c"
+    },
+    {
+      "bytes": 7558,
+      "git_blob_sha": "5ce5796b74c1d02217bd8246c41c51d053b14796",
+      "id": "fixed_coupling_regularity",
+      "local_path": "inputs/fixed_coupling_regularity.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_fixed_coupling_mass_20261129/regularity/fixed_coupling_regular_mass_research.md",
+      "sha256": "f40336981c8aa02d5da164fbb5bdfc0410415a399ccfa6539529274e04e76342"
+    },
+    {
+      "bytes": 18439,
+      "git_blob_sha": "5a447200eba13efbe89eff71eb1695536025f2d8",
+      "id": "connected_sign_coexistence",
+      "local_path": "inputs/connected_sign_coexistence.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_integrated_tuning_20261129/existence/connected_sign_coexistence.md",
+      "sha256": "47973da4b73b158f40c9f9c6f62f0e7cdb08a03ec972a9a494c7e243571f4ba7"
+    },
+    {
+      "bytes": 30110,
+      "git_blob_sha": "276b71733bf4fe04fcd59f1b95d375ee88f3d1b0",
+      "id": "constructive_conditioning",
+      "local_path": "inputs/constructive_conditioning.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/conditioning/constructive_complete_physical_conditioning.md",
+      "sha256": "63342d2b89035dd2a77725b6986ac7910fcff37d4dbb6c4f4f8bc4faee3ba736"
+    },
+    {
+      "bytes": 20184,
+      "git_blob_sha": "6d8373c070adf27d77abc49aa21d84881773df31",
+      "id": "complete_physical_parity",
+      "local_path": "inputs/complete_physical_parity_resolution.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/parity/complete_physical_parity_resolution.md",
+      "sha256": "623cc69eb32b168b9f7fa5f00c0429041d9bd277cd74e0f4cf85c68ddb6bdc4b"
+    },
+    {
+      "bytes": 15030,
+      "git_blob_sha": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "id": "original_condition",
+      "local_path": "../../b08_bv_electric_row_20261129/signed/inputs/original_condition.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "bytes": 17273,
+      "git_blob_sha": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "id": "original_current_and_ward",
+      "local_path": "../../b08_bv_exact_center_20261129/haar/inputs/current_and_ward.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_exact_center_20261129/haar/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 21857,
+      "git_blob_sha": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "id": "electric_magnetic_derivative_gram",
+      "local_path": "../../b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md",
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df"
+    },
+    {
+      "bytes": 9162,
+      "git_blob_sha": "7c3f35cbd6303d04af48db8adda6d61093012d01",
+      "id": "complete_same_mass_ratio",
+      "local_path": "../../b08_bv_exchange_20261201/residual/complete_same_mass_ratio_certificate.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_exchange_20261201/residual/complete_same_mass_ratio_certificate.md",
+      "sha256": "c38b2efbd3efda8593a8637e0a915fe1c925a789b60c5e6f50b08cba90ce29c3"
+    },
+    {
+      "bytes": 8472,
+      "git_blob_sha": "d69be5f68cfd7e2d4b1cea9757565efb5be63d92",
+      "id": "signed_partition_floor",
+      "local_path": "../../b08_tuning_existence_20261128/normalization/explicit_signed_partition_floor.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_tuning_existence_20261128/normalization/explicit_signed_partition_floor.md",
+      "sha256": "054157621c1d2f78a0440e8940bc70257f42878bad147e160387b894f2515afb"
+    },
+    {
+      "bytes": 12506,
+      "git_blob_sha": "0178745115361ae7ba320b086b4eeb1d8d71af35",
+      "id": "raw_complex_mass_circle",
+      "local_path": "../../b08_bv_current_defect_20261201/mass/complete_heavy_mass_polynomial_margin.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/mass/complete_heavy_mass_polynomial_margin.md",
+      "sha256": "35fe0d6ed80a5c67c127a7fd123172029a08df5ce29b03d3144cbde90551b3e2"
+    },
+    {
+      "bytes": 15057,
+      "git_blob_sha": "69f5d8a3c6820c52a445aa631ac0b0cf6a00a258",
+      "id": "full_clifford_convention",
+      "local_path": "../../b08_bv_physical_margin_20261201/signed/verify_complete_tilted_coercivity.py",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_physical_margin_20261201/signed/verify_complete_tilted_coercivity.py",
+      "sha256": "fc5f3c5e34d63348fab187cbc5f7a12fc57db3a3d9fd9561a5f7f4621a9b93a2"
+    }
+  ]
+}

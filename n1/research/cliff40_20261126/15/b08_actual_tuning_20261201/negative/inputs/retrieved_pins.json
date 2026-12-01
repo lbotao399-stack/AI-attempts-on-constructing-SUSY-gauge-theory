@@ -1,0 +1,47 @@
+{
+  "inputs": [
+    {
+      "bytes": 15057,
+      "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "git_blob": "69f5d8a3c6820c52a445aa631ac0b0cf6a00a258",
+      "local_path": "n1/research/cliff40_20261126/15/b08_bv_physical_margin_20261201/signed/verify_complete_tilted_coercivity.py",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_physical_margin_20261201/signed/verify_complete_tilted_coercivity.py",
+      "sha256": "fc5f3c5e34d63348fab187cbc5f7a12fc57db3a3d9fd9561a5f7f4621a9b93a2"
+    },
+    {
+      "bytes": 17273,
+      "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "local_path": "n1/research/cliff40_20261126/15/b08_bv_exact_center_20261129/haar/inputs/current_and_ward.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_exact_center_20261129/haar/inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 14940,
+      "commit": "38a2fa6955acf2749efdc01bd12a8e0d4ea0123f",
+      "git_blob": "3c9dd082dfc7cacfeab78429f5c196f212091cc0",
+      "local_path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261201/negative/inputs/inherited_mass_reflection_anchor.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_bv_anchor_20261130/reflection/complete_mass_reflection_anchor_audit.md",
+      "sha256": "b47b76c645bbd74d07852ff1f3672c7c1cdd064ffd301e9654f692841cb9fbc7"
+    },
+    {
+      "bytes": 12486,
+      "commit": "38a2fa6955acf2749efdc01bd12a8e0d4ea0123f",
+      "git_blob": "53369ce597d1efc9c92486d8e43b3d4755b907f7",
+      "local_path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261201/negative/inputs/inherited_complete_kinetic_source_comparison.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_kinetic_source_control/signed_source/full_kinetic_comparison.md",
+      "sha256": "3c188e2073c8b8e4accd6740ca5c68c7fcb792fc23272641aec985300ffd29d5"
+    },
+    {
+      "bytes": 12559,
+      "commit": "38a2fa6955acf2749efdc01bd12a8e0d4ea0123f",
+      "git_blob": "6a2012ae93f30c1b2f22b557c3d12ce74d29c320",
+      "local_path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261201/negative/inputs/inherited_negative_mass_complete_gap.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_integrated_certificates_20261128/ward_mass/negative_mass_complete_gap.md",
+      "sha256": "a437947e4c06451152bbdaa00d758ececfaeead922169ce73ac31e1121a0d9e4"
+    }
+  ],
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "research_input": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+  "scope": "Exact inherited source bytes; no placeholder file is evidence."
+}

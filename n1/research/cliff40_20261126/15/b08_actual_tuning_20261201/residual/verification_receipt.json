@@ -1,0 +1,154 @@
+{
+  "actual_critical_or_residual_sequence_proved": false,
+  "artifacts": {
+    "complete_source_on_negative_mass_kernel.md": {
+      "bytes": 6662,
+      "git_blob_sha": "de119206adfff76cfee2cb98296380ed3fa1f99b",
+      "sha256": "3295ac4670dd267cf0bd3f8411b0556616883fd36eba012a3d57271fe37fd164"
+    },
+    "rootwise_electric_margin_and_total_selector.md": {
+      "bytes": 10795,
+      "git_blob_sha": "d08c2ae5508aabd70e0d7ec981e43cc7737ee9a2",
+      "sha256": "5504970644c06bd14f4db2c206756f6323d66245831b0903be8bb8e1a97a8d96"
+    },
+    "source_registry.json": {
+      "bytes": 6544,
+      "git_blob_sha": "172012a2d5ff38ce5f9fbc4f9fbbd10338a530e2",
+      "sha256": "8ccf9197e8b73f5f8c6b12168eb474bbdfde577ef35a122a3470b37fc2ef0610"
+    },
+    "verify_rootwise_selector_and_source_kernel.py": {
+      "bytes": 16532,
+      "git_blob_sha": "fb5724cb0dde390b54e4ed3a32b52737986f6148",
+      "sha256": "c2b5de641e905f9ff38f3838b298bf5786c4b0cc5a58c8aefd0fee105ec59e8c"
+    }
+  },
+  "completion_credit": "0",
+  "input_commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+  "input_tree": "5781a42cae9591be109955d27a4f18e8b06a3f0b",
+  "physical_existence_hypothesis_remains_open": true,
+  "primary_method_group_count": 2,
+  "primary_method_groups": [
+    {
+      "actual_physical_grid_executed": false,
+      "actual_physical_root_established": false,
+      "checks": [
+        "full original two-readout numerator and determinant normalization",
+        "rootwise Wronskian identity and inherited electric-magnetic comparison",
+        "complex-circle Cauchy constant and exact cap inclusion",
+        "finite grid spacing and doubled certified-enclosure errors",
+        "strict certified residual margin",
+        "degree-plus-one fallback grid endpoints and complete count"
+      ],
+      "name": "rootwise_complete_response_identity_and_total_selector",
+      "status": "PASS"
+    },
+    {
+      "all_background_kernel_vectors_classified": false,
+      "clover_planes": 6,
+      "complete_source_rows_checked": 5,
+      "full_adjoint_colors": 3,
+      "full_spinor_outputs": 4,
+      "independent_test_vectors_per_phase": 2,
+      "name": "complete_constant_link_dirac_kernel_and_original_clover_sources",
+      "ordered_clover_leaves_evaluated": 24,
+      "original_antiperiodic_seam_checked": true,
+      "physical_field_or_integration_space_changed": false,
+      "physical_gauge_integral_evaluated": false,
+      "source_output_zero_equalities": 80,
+      "status": "PASS",
+      "temporal_phases_checked": 2,
+      "wilson_matrix_shape": [
+        12,
+        12
+      ]
+    }
+  ],
+  "schema": 1,
+  "status": "PASS",
+  "verified_sources": [
+    {
+      "bytes": 20683,
+      "git_blob_sha": "1fed9ac2c35b89221e3c11180cb2f1310bb707f6",
+      "id": "longitudinal_spectral",
+      "sha256": "433568877fe05204f37ea1768bb8b11f75f97ff5e70c52be11205e1ba9aa960c"
+    },
+    {
+      "bytes": 13784,
+      "git_blob_sha": "878b4443251dbf02417eccb338b9781de718b051",
+      "id": "common_zero_geometry",
+      "sha256": "acd66485703e2d4f2982a25d0f12f99d20a39f3c8066bb224a266f18043739ef"
+    },
+    {
+      "bytes": 12292,
+      "git_blob_sha": "9bd4840d41425387960150445cc9ffd27f09ee9f",
+      "id": "scalar_residual_evaluation",
+      "sha256": "4389968b76d450e6d8c67545a6c9fb26f614601d6ab19b623380cfd54b35253c"
+    },
+    {
+      "bytes": 7558,
+      "git_blob_sha": "5ce5796b74c1d02217bd8246c41c51d053b14796",
+      "id": "fixed_coupling_regularity",
+      "sha256": "f40336981c8aa02d5da164fbb5bdfc0410415a399ccfa6539529274e04e76342"
+    },
+    {
+      "bytes": 18439,
+      "git_blob_sha": "5a447200eba13efbe89eff71eb1695536025f2d8",
+      "id": "connected_sign_coexistence",
+      "sha256": "47973da4b73b158f40c9f9c6f62f0e7cdb08a03ec972a9a494c7e243571f4ba7"
+    },
+    {
+      "bytes": 30110,
+      "git_blob_sha": "276b71733bf4fe04fcd59f1b95d375ee88f3d1b0",
+      "id": "constructive_conditioning",
+      "sha256": "63342d2b89035dd2a77725b6986ac7910fcff37d4dbb6c4f4f8bc4faee3ba736"
+    },
+    {
+      "bytes": 20184,
+      "git_blob_sha": "6d8373c070adf27d77abc49aa21d84881773df31",
+      "id": "complete_physical_parity",
+      "sha256": "623cc69eb32b168b9f7fa5f00c0429041d9bd277cd74e0f4cf85c68ddb6bdc4b"
+    },
+    {
+      "bytes": 15030,
+      "git_blob_sha": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "id": "original_condition",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "bytes": 17273,
+      "git_blob_sha": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "id": "original_current_and_ward",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 21857,
+      "git_blob_sha": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "id": "electric_magnetic_derivative_gram",
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df"
+    },
+    {
+      "bytes": 9162,
+      "git_blob_sha": "7c3f35cbd6303d04af48db8adda6d61093012d01",
+      "id": "complete_same_mass_ratio",
+      "sha256": "c38b2efbd3efda8593a8637e0a915fe1c925a789b60c5e6f50b08cba90ce29c3"
+    },
+    {
+      "bytes": 8472,
+      "git_blob_sha": "d69be5f68cfd7e2d4b1cea9757565efb5be63d92",
+      "id": "signed_partition_floor",
+      "sha256": "054157621c1d2f78a0440e8940bc70257f42878bad147e160387b894f2515afb"
+    },
+    {
+      "bytes": 12506,
+      "git_blob_sha": "0178745115361ae7ba320b086b4eeb1d8d71af35",
+      "id": "raw_complex_mass_circle",
+      "sha256": "35fe0d6ed80a5c67c127a7fd123172029a08df5ce29b03d3144cbde90551b3e2"
+    },
+    {
+      "bytes": 15057,
+      "git_blob_sha": "69f5d8a3c6820c52a445aa631ac0b0cf6a00a258",
+      "id": "full_clifford_convention",
+      "sha256": "fc5f3c5e34d63348fab187cbc5f7a12fc57db3a3d9fd9561a5f7f4621a9b93a2"
+    }
+  ]
+}

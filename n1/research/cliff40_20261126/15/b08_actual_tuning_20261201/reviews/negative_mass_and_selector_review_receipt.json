@@ -1,0 +1,317 @@
+{
+  "schema_version": "1.0.0",
+  "status": "accepted_bounded_results_only",
+  "review_date": "2026-12-01",
+  "date_context": "Asia/Shanghai",
+  "human_operator": "Li Botao",
+  "reviewer": {
+    "identity": "ChatGPT, GPT-6 Astra Pro",
+    "agent": "/root/acceptance_new",
+    "qualification": "Distinct internal AI mathematical review; not external human refereeing or proof-assistant verification.",
+    "prospective_scientific_author": false
+  },
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "issue": 149,
+  "task": "cliff40-15",
+  "route": "wilson_majorana",
+  "unchanged_map_revision": "1.5.0",
+  "research_input": {
+    "pull_request": 239,
+    "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+    "tree": "5781a42cae9591be109955d27a4f18e8b06a3f0b"
+  },
+  "canonical_scoring_input": {
+    "pull_request": 262,
+    "head": "62730ff0206b84aa915a358827b7b88c0dc86755",
+    "assessment_commit": "6628e24b45b30b59b79c3093d7aa6bb2efc15138",
+    "ledger_blob": "054ebaff99a26dfeb422657887209afeaa043915",
+    "assessment_blob": "e253fdda1645619f74d8a6841bd0f99ff0d7bf1a"
+  },
+  "reviewed_input_score": "1012/25",
+  "new_completion_credit": "0",
+  "reviewed_output_score": "1012/25",
+  "negative_lower_supplier_established": false,
+  "admissible_critical_or_residual_sequence_established": false,
+  "reviewed_artifacts": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261201/negative/complete_negative_mass_square_and_source_sewing.md",
+      "bytes": 18574,
+      "sha256": "267daf70927b439e3a3f761bf641b276c5e2eeeafd45c41dde5cad8315765f2a",
+      "git_blob": "0459cf37167e0bf9c50474171a85bf42850bfc43"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261201/negative/verify_complete_negative_mass_square_and_source_sewing.py",
+      "bytes": 18307,
+      "sha256": "8a2423c8bf7c4367a0569003f45313c3f61d49b4beda49f97847c70b7b92ecca",
+      "git_blob": "c91cfcba734286af0d152f8d3695eb72ca2a1647"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261201/negative/negative_mass_square_and_source_sewing_receipt.json",
+      "bytes": 3169,
+      "sha256": "44f560554cc26cd58c8f1c1ca7f810b9b912a58fb2ba052d49c87f5a2903b69a",
+      "git_blob": "a9fb7a30af471395eb7728fe06667d94244485d7"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261201/negative/inputs/retrieved_pins.json",
+      "bytes": 2765,
+      "sha256": "5b511a15e4e4ae5d65c957bc2731fd64e567d080d0448afa840ae3542e650ac2",
+      "git_blob": "cf27e8978ff2b476d9f9974ef09993ccc58c055e"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261201/residual/rootwise_electric_margin_and_total_selector.md",
+      "bytes": 10795,
+      "sha256": "5504970644c06bd14f4db2c206756f6323d66245831b0903be8bb8e1a97a8d96",
+      "git_blob": "d08c2ae5508aabd70e0d7ec981e43cc7737ee9a2"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261201/residual/complete_source_on_negative_mass_kernel.md",
+      "bytes": 6662,
+      "sha256": "3295ac4670dd267cf0bd3f8411b0556616883fd36eba012a3d57271fe37fd164",
+      "git_blob": "de119206adfff76cfee2cb98296380ed3fa1f99b"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261201/residual/verify_rootwise_selector_and_source_kernel.py",
+      "bytes": 16532,
+      "sha256": "c2b5de641e905f9ff38f3838b298bf5786c4b0cc5a58c8aefd0fee105ec59e8c",
+      "git_blob": "fb5724cb0dde390b54e4ed3a32b52737986f6148"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261201/residual/verification_receipt.json",
+      "bytes": 5788,
+      "sha256": "2414e83c5a03a77879264d636add2360028a7c2b0634bcfdb43aadab1baeba79",
+      "git_blob": "322e867f0a616b6cfc4882ec6b1bb75005d2bab4"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261201/residual/source_registry.json",
+      "bytes": 6544,
+      "sha256": "8ccf9197e8b73f5f8c6b12168eb474bbdfde577ef35a122a3470b37fc2ef0610",
+      "git_blob": "172012a2d5ff38ce5f9fbc4f9fbbd10338a530e2"
+    }
+  ],
+  "mathematical_review": {
+    "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261201/reviews/negative_mass_and_selector_mathematical_review.md",
+    "bytes": 19897,
+    "sha256": "3da62edb3701aa99f73d1d0937ed2a9685f08afb69c3915fdb5165b481ae69d4",
+    "git_blob": "8b63368bc37dfa287f0af6fda104cc548e8c09d2"
+  },
+  "preserved_earlier_scope_audit": {
+    "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261201/reviews/unchanged_tuning_quantifiers_audit.md",
+    "bytes": 14352,
+    "sha256": "40bc86676b2273d50070fa86ae1d536c119242c04d04b73ec0d92495a0731665",
+    "git_blob": "17a19c969bbc1b6a6e00da2aa0f1c864c40f89a5"
+  },
+  "independent_replays": {
+    "python": "3.12.14",
+    "primary_scientific_groups": 4,
+    "negative": {
+      "passed": true,
+      "primary_groups": 2,
+      "command": "python -I -B n1/research/cliff40_20261126/15/b08_actual_tuning_20261201/negative/verify_complete_negative_mass_square_and_source_sewing.py",
+      "stdout_byte_identical_to_frozen_receipt": true,
+      "default_checker_is_read_only": true,
+      "independent_history_preserves_original_temporal_antiperiodic_shift": true
+    },
+    "residual": {
+      "passed": true,
+      "primary_groups": 2,
+      "command": "python -I -B n1/research/cliff40_20261126/15/b08_actual_tuning_20261201/residual/verify_rootwise_selector_and_source_kernel.py --check-receipt n1/research/cliff40_20261126/15/b08_actual_tuning_20261201/residual/verification_receipt.json",
+      "frozen_receipt_comparison_passed": true
+    },
+    "scope": "Exact finite fixtures verify algebra and constants. The written arguments establish their stated arbitrary-cutoff identities. No required-cutoff interacting gauge integral or physical root/residual grid has been evaluated. Source hashing, assertions and reviewer replays are not additional scientific groups."
+  },
+  "source_verification": {
+    "unique_scientific_inputs": 17,
+    "negative_registry_entries": 5,
+    "residual_registry_entries": 14,
+    "all_local_bytes_and_hashes_match": true,
+    "all_immutable_remote_git_blobs_match": true,
+    "index_inventory_placeholders_used": false,
+    "verified_inputs": [
+      {
+        "id": "longitudinal_spectral",
+        "path": "n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/spectral/complete_longitudinal_spectral_covariance.md",
+        "ref": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+        "expected": "1fed9ac2c35b89221e3c11180cb2f1310bb707f6",
+        "actual": "1fed9ac2c35b89221e3c11180cb2f1310bb707f6",
+        "pass": true
+      },
+      {
+        "id": "common_zero_geometry",
+        "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/original_ward_common_zero_geometry.md",
+        "ref": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+        "expected": "878b4443251dbf02417eccb338b9781de718b051",
+        "actual": "878b4443251dbf02417eccb338b9781de718b051",
+        "pass": true
+      },
+      {
+        "id": "scalar_residual_evaluation",
+        "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/original_scalar_residual_certificate.md",
+        "ref": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+        "expected": "9bd4840d41425387960150445cc9ffd27f09ee9f",
+        "actual": "9bd4840d41425387960150445cc9ffd27f09ee9f",
+        "pass": true
+      },
+      {
+        "id": "fixed_coupling_regularity",
+        "path": "n1/research/cliff40_20261126/15/b08_fixed_coupling_mass_20261129/regularity/fixed_coupling_regular_mass_research.md",
+        "ref": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+        "expected": "5ce5796b74c1d02217bd8246c41c51d053b14796",
+        "actual": "5ce5796b74c1d02217bd8246c41c51d053b14796",
+        "pass": true
+      },
+      {
+        "id": "connected_sign_coexistence",
+        "path": "n1/research/cliff40_20261126/15/b08_integrated_tuning_20261129/existence/connected_sign_coexistence.md",
+        "ref": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+        "expected": "5a447200eba13efbe89eff71eb1695536025f2d8",
+        "actual": "5a447200eba13efbe89eff71eb1695536025f2d8",
+        "pass": true
+      },
+      {
+        "id": "constructive_conditioning",
+        "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/conditioning/constructive_complete_physical_conditioning.md",
+        "ref": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+        "expected": "276b71733bf4fe04fcd59f1b95d375ee88f3d1b0",
+        "actual": "276b71733bf4fe04fcd59f1b95d375ee88f3d1b0",
+        "pass": true
+      },
+      {
+        "id": "complete_physical_parity",
+        "path": "n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/parity/complete_physical_parity_resolution.md",
+        "ref": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+        "expected": "6d8373c070adf27d77abc49aa21d84881773df31",
+        "actual": "6d8373c070adf27d77abc49aa21d84881773df31",
+        "pass": true
+      },
+      {
+        "id": "original_condition",
+        "path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/original_condition.md",
+        "ref": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+        "expected": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+        "actual": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+        "pass": true
+      },
+      {
+        "id": "original_current_and_ward",
+        "path": "n1/research/cliff40_20261126/15/b08_bv_exact_center_20261129/haar/inputs/current_and_ward.md",
+        "ref": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+        "expected": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+        "actual": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+        "pass": true
+      },
+      {
+        "id": "electric_magnetic_derivative_gram",
+        "path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md",
+        "ref": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+        "expected": "49fd560fd968239f5afb3151bdc0604fcf739097",
+        "actual": "49fd560fd968239f5afb3151bdc0604fcf739097",
+        "pass": true
+      },
+      {
+        "id": "complete_same_mass_ratio",
+        "path": "n1/research/cliff40_20261126/15/b08_bv_exchange_20261201/residual/complete_same_mass_ratio_certificate.md",
+        "ref": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+        "expected": "7c3f35cbd6303d04af48db8adda6d61093012d01",
+        "actual": "7c3f35cbd6303d04af48db8adda6d61093012d01",
+        "pass": true
+      },
+      {
+        "id": "signed_partition_floor",
+        "path": "n1/research/cliff40_20261126/15/b08_tuning_existence_20261128/normalization/explicit_signed_partition_floor.md",
+        "ref": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+        "expected": "d69be5f68cfd7e2d4b1cea9757565efb5be63d92",
+        "actual": "d69be5f68cfd7e2d4b1cea9757565efb5be63d92",
+        "pass": true
+      },
+      {
+        "id": "raw_complex_mass_circle",
+        "path": "n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/mass/complete_heavy_mass_polynomial_margin.md",
+        "ref": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+        "expected": "0178745115361ae7ba320b086b4eeb1d8d71af35",
+        "actual": "0178745115361ae7ba320b086b4eeb1d8d71af35",
+        "pass": true
+      },
+      {
+        "id": "full_clifford_convention",
+        "path": "n1/research/cliff40_20261126/15/b08_bv_physical_margin_20261201/signed/verify_complete_tilted_coercivity.py",
+        "ref": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+        "expected": "69f5d8a3c6820c52a445aa631ac0b0cf6a00a258",
+        "actual": "69f5d8a3c6820c52a445aa631ac0b0cf6a00a258",
+        "pass": true
+      },
+      {
+        "id": "negative_inherited_reflection",
+        "path": "n1/research/cliff40_20261126/15/b08_bv_anchor_20261130/reflection/complete_mass_reflection_anchor_audit.md",
+        "ref": "38a2fa6955acf2749efdc01bd12a8e0d4ea0123f",
+        "expected": "3c9dd082dfc7cacfeab78429f5c196f212091cc0",
+        "actual": "3c9dd082dfc7cacfeab78429f5c196f212091cc0",
+        "pass": true
+      },
+      {
+        "id": "negative_inherited_kinetic_comparison",
+        "path": "n1/research/cliff40_20261126/15/b08_kinetic_source_control/signed_source/full_kinetic_comparison.md",
+        "ref": "38a2fa6955acf2749efdc01bd12a8e0d4ea0123f",
+        "expected": "53369ce597d1efc9c92486d8e43b3d4755b907f7",
+        "actual": "53369ce597d1efc9c92486d8e43b3d4755b907f7",
+        "pass": true
+      },
+      {
+        "id": "negative_inherited_complete_gap",
+        "path": "n1/research/cliff40_20261126/15/b08_integrated_certificates_20261128/ward_mass/negative_mass_complete_gap.md",
+        "ref": "38a2fa6955acf2749efdc01bd12a8e0d4ea0123f",
+        "expected": "6a2012ae93f30c1b2f22b557c3d12ce74d29c320",
+        "actual": "6a2012ae93f30c1b2f22b557c3d12ce74d29c320",
+        "pass": true
+      }
+    ]
+  },
+  "accepted_bounded_results": [
+    "The reciprocal-mass identity and unconditional full-field Wilson commutator-square inequality, with every curvature term retained.",
+    "Complete linear-source polynomial cofactor sewing through singular mass values, at its two-gluino scope.",
+    "Exact mixed-history and open-boundary correction identities, with no omitted mismatch or boundary term.",
+    "A deterministic total selector whose small-residual guarantee depends on the explicitly unproved eventual physical rootwise electric-response premise.",
+    "An explicit homogeneous negative-mass family with four exhibited full-spinor kernel vectors; the five complete source rows annihilate those exhibited vectors."
+  ],
+  "attribution": {
+    "inherited_wilson_square_and_positive_completion": "Equation (11) and the positive-completion method of negative_mass_complete_gap.md, blob 6a2012ae93f30c1b2f22b557c3d12ce74d29c320, are inherited. Its smooth-field negative-mass gap is prior evidence and receives no new award.",
+    "inherited_rootwise_response_identity": "The determinant identity and electric-versus-magnetic comparison are consequences already recorded in the original derivative-Gram equations (25)-(27a), the common-zero geometry, and the complete same-mass ratio certificate. They are inputs to the conditional selector, not a new physical sign theorem.",
+    "reviewer_contributions": "Requested deterministic selector ordering, inherited attribution, the auxiliary-mass domain caveat, higher-fermion scope clarification, and correction of the temporal fixture. Scientific derivations and checker implementations remain attributed to their named authors."
+  },
+  "unresolved_limits": [
+    "The weighted plaquette-commutator penalty has not been controlled under the actual source-weighted reflection law.",
+    "The cofactor norm inequality uses squared Pfaffians/cofactors and does not identify the original physical one-Pfaffian/current denominator or its two independent gauge histories.",
+    "The linear-source sewing does not prove cubic, four-gluino or six-gluino Ward insertions, a coherent boundary kernel, or the physical negative numerator sign.",
+    "The positive comparison mass 1/2591 lies outside the original cap 1/2592; the matrix identity alone imports no cap-restricted physical theorem there.",
+    "The selector needs an actual original-cap numerator zero and electric self-response at least magnetic self-response for every sufficiently large admitted cutoff. That physical premise remains unproved.",
+    "The deterministic fallback proves only existence and computable selection of a regular original-cap mass at each finite cutoff; it proves no small residual by itself.",
+    "The kernel diagnostic concerns the four exhibited vectors, not a classification of the entire kernel or any gauge-integrated physical obstruction.",
+    "Complete spinor/reflection symmetries and Gram positivity supply no missing electric/full-source overlap sign or common-zero exclusion."
+  ],
+  "preserved_requirements": {
+    "admitted_cutoffs": "N >= 36 and 3 divides N",
+    "fixed_coupling": "g_N^2 = 1/log(N), equivalently beta_N = 4 log(N)",
+    "actual_critical_or_residual_mass_cap": "|m_N| <= 1/2592",
+    "regularity": "The original raw determinant hat_delta_N(m_N) is nonzero at every selected cutoff.",
+    "residual_limit": "N*|P_N(m_N)/hat_delta_N(m_N)| tends to zero along the admitted cutoffs; no stronger rate is imposed by this review.",
+    "full_sources_and_independent_histories_retained": true,
+    "original_criteria_weights_and_history_unchanged": true,
+    "earlier_positive_endpoint_acceptance_unchanged": true,
+    "completed_atoms": [],
+    "remaining_open_atoms": [
+      "wilson_majorana:B08.3.3",
+      "wilson_majorana:B08.3.5"
+    ],
+    "all_other_atomic_and_native_statuses_unchanged": true
+  },
+  "concurrent_packet": {
+    "commit": "31cc8c9a50e61f7600698321b1e02dbf3149d223",
+    "tree": "8c770b988f03128dc85fed2cb0e422fb9fd150b7",
+    "sole_parent": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+    "independent_comparison_read": true,
+    "ledger_or_assessment_change": false,
+    "used_as_mathematical_premise": false,
+    "separate_files_edited_by_reviewer": false,
+    "scope": "Read for provenance and overlap only. Its inherited determinant identity receives no new award; its conditional envelope and fixed-period obstruction do not settle the missing selector premise. This review does not re-certify that packet."
+  },
+  "accounting_conclusion": "Accept bounded results only. Award zero completion credit. B08.3.3 and B08.3.5 remain open, and the reviewed score remains exactly 1012/25 = 40.48."
+}

@@ -1,0 +1,202 @@
+{
+  "canonical_assessment_commit": "6628e24b45b30b59b79c3093d7aa6bb2efc15138",
+  "files": [
+    {
+      "bytes": 6182,
+      "git_blob": "544517df046a29fa8da5848c9f10ce7b3049dbda",
+      "path": "README.md",
+      "sha256": "52eac310ee97682c64e9f8b55f9d7d97e611dca0f0cb0c4845fbd2f7c25a1a7f"
+    },
+    {
+      "bytes": 4824,
+      "git_blob": "2ede1b6831db9b8f1953f2ae5057a1d969f876b8",
+      "path": "WORK_PACKET.md",
+      "sha256": "927ed21dce2fb1a402d8d5f8a24f8e5c7957d0bc04c3331fdbf7a251e1962340"
+    },
+    {
+      "bytes": 8616,
+      "git_blob": "1ee1db468cdcc2a73572a9357ebeef148e495e76",
+      "path": "input_provenance.json",
+      "sha256": "10f77b7b9da089b2e657258b882903d389e73f972b91d4ff9cca0195ca186a59"
+    },
+    {
+      "bytes": 18574,
+      "git_blob": "0459cf37167e0bf9c50474171a85bf42850bfc43",
+      "path": "negative/complete_negative_mass_square_and_source_sewing.md",
+      "sha256": "267daf70927b439e3a3f761bf641b276c5e2eeeafd45c41dde5cad8315765f2a"
+    },
+    {
+      "bytes": 12486,
+      "git_blob": "53369ce597d1efc9c92486d8e43b3d4755b907f7",
+      "path": "negative/inputs/inherited_complete_kinetic_source_comparison.md",
+      "sha256": "3c188e2073c8b8e4accd6740ca5c68c7fcb792fc23272641aec985300ffd29d5"
+    },
+    {
+      "bytes": 14940,
+      "git_blob": "3c9dd082dfc7cacfeab78429f5c196f212091cc0",
+      "path": "negative/inputs/inherited_mass_reflection_anchor.md",
+      "sha256": "b47b76c645bbd74d07852ff1f3672c7c1cdd064ffd301e9654f692841cb9fbc7"
+    },
+    {
+      "bytes": 12559,
+      "git_blob": "6a2012ae93f30c1b2f22b557c3d12ce74d29c320",
+      "path": "negative/inputs/inherited_negative_mass_complete_gap.md",
+      "sha256": "a437947e4c06451152bbdaa00d758ececfaeead922169ce73ac31e1121a0d9e4"
+    },
+    {
+      "bytes": 2765,
+      "git_blob": "cf27e8978ff2b476d9f9974ef09993ccc58c055e",
+      "path": "negative/inputs/retrieved_pins.json",
+      "sha256": "5b511a15e4e4ae5d65c957bc2731fd64e567d080d0448afa840ae3542e650ac2"
+    },
+    {
+      "bytes": 3169,
+      "git_blob": "a9fb7a30af471395eb7728fe06667d94244485d7",
+      "path": "negative/negative_mass_square_and_source_sewing_receipt.json",
+      "sha256": "44f560554cc26cd58c8f1c1ca7f810b9b912a58fb2ba052d49c87f5a2903b69a"
+    },
+    {
+      "bytes": 18307,
+      "git_blob": "c91cfcba734286af0d152f8d3695eb72ca2a1647",
+      "path": "negative/verify_complete_negative_mass_square_and_source_sewing.py",
+      "sha256": "8a2423c8bf7c4367a0569003f45313c3f61d49b4beda49f97847c70b7b92ecca"
+    },
+    {
+      "bytes": 6662,
+      "git_blob": "de119206adfff76cfee2cb98296380ed3fa1f99b",
+      "path": "residual/complete_source_on_negative_mass_kernel.md",
+      "sha256": "3295ac4670dd267cf0bd3f8411b0556616883fd36eba012a3d57271fe37fd164"
+    },
+    {
+      "bytes": 13784,
+      "git_blob": "878b4443251dbf02417eccb338b9781de718b051",
+      "path": "residual/inputs/common_zero_geometry.md",
+      "sha256": "acd66485703e2d4f2982a25d0f12f99d20a39f3c8066bb224a266f18043739ef"
+    },
+    {
+      "bytes": 20184,
+      "git_blob": "6d8373c070adf27d77abc49aa21d84881773df31",
+      "path": "residual/inputs/complete_physical_parity_resolution.md",
+      "sha256": "623cc69eb32b168b9f7fa5f00c0429041d9bd277cd74e0f4cf85c68ddb6bdc4b"
+    },
+    {
+      "bytes": 18439,
+      "git_blob": "5a447200eba13efbe89eff71eb1695536025f2d8",
+      "path": "residual/inputs/connected_sign_coexistence.md",
+      "sha256": "47973da4b73b158f40c9f9c6f62f0e7cdb08a03ec972a9a494c7e243571f4ba7"
+    },
+    {
+      "bytes": 30110,
+      "git_blob": "276b71733bf4fe04fcd59f1b95d375ee88f3d1b0",
+      "path": "residual/inputs/constructive_conditioning.md",
+      "sha256": "63342d2b89035dd2a77725b6986ac7910fcff37d4dbb6c4f4f8bc4faee3ba736"
+    },
+    {
+      "bytes": 7558,
+      "git_blob": "5ce5796b74c1d02217bd8246c41c51d053b14796",
+      "path": "residual/inputs/fixed_coupling_regularity.md",
+      "sha256": "f40336981c8aa02d5da164fbb5bdfc0410415a399ccfa6539529274e04e76342"
+    },
+    {
+      "bytes": 20683,
+      "git_blob": "1fed9ac2c35b89221e3c11180cb2f1310bb707f6",
+      "path": "residual/inputs/longitudinal_spectral.md",
+      "sha256": "433568877fe05204f37ea1768bb8b11f75f97ff5e70c52be11205e1ba9aa960c"
+    },
+    {
+      "bytes": 12292,
+      "git_blob": "9bd4840d41425387960150445cc9ffd27f09ee9f",
+      "path": "residual/inputs/scalar_residual_certificate.md",
+      "sha256": "4389968b76d450e6d8c67545a6c9fb26f614601d6ab19b623380cfd54b35253c"
+    },
+    {
+      "bytes": 10795,
+      "git_blob": "d08c2ae5508aabd70e0d7ec981e43cc7737ee9a2",
+      "path": "residual/rootwise_electric_margin_and_total_selector.md",
+      "sha256": "5504970644c06bd14f4db2c206756f6323d66245831b0903be8bb8e1a97a8d96"
+    },
+    {
+      "bytes": 6544,
+      "git_blob": "172012a2d5ff38ce5f9fbc4f9fbbd10338a530e2",
+      "path": "residual/source_registry.json",
+      "sha256": "8ccf9197e8b73f5f8c6b12168eb474bbdfde577ef35a122a3470b37fc2ef0610"
+    },
+    {
+      "bytes": 5788,
+      "git_blob": "322e867f0a616b6cfc4882ec6b1bb75005d2bab4",
+      "path": "residual/verification_receipt.json",
+      "sha256": "2414e83c5a03a77879264d636add2360028a7c2b0634bcfdb43aadab1baeba79"
+    },
+    {
+      "bytes": 16532,
+      "git_blob": "fb5724cb0dde390b54e4ed3a32b52737986f6148",
+      "path": "residual/verify_rootwise_selector_and_source_kernel.py",
+      "sha256": "c2b5de641e905f9ff38f3838b298bf5786c4b0cc5a58c8aefd0fee105ec59e8c"
+    },
+    {
+      "bytes": 4414,
+      "git_blob": "acc964cdeba75ec02000b92f7b77c8f0d2928c8b",
+      "path": "reviews/implementation_review.md",
+      "sha256": "a11b809e6847f73af11411c1ee8f1e17e5997978f78278228e5cd5313ac2cd5d"
+    },
+    {
+      "bytes": 6213,
+      "git_blob": "9f34478f8391cd40b05e172a661b9bc4f0cdb13b",
+      "path": "reviews/implementation_review_receipt.json",
+      "sha256": "a59d54b23ffa5eb3032e3e71a79fb37ee5fb89323b332e995c2f20f2fe68d7ab"
+    },
+    {
+      "bytes": 19897,
+      "git_blob": "8b63368bc37dfa287f0af6fda104cc548e8c09d2",
+      "path": "reviews/negative_mass_and_selector_mathematical_review.md",
+      "sha256": "3da62edb3701aa99f73d1d0937ed2a9685f08afb69c3915fdb5165b481ae69d4"
+    },
+    {
+      "bytes": 17648,
+      "git_blob": "2d8b07470f0bb72c455289eca7c1607538481249",
+      "path": "reviews/negative_mass_and_selector_review_receipt.json",
+      "sha256": "5e9859c7439bda70cae10a20f7c1d517e6d55abf126d84fa5713e56f534c0155"
+    },
+    {
+      "bytes": 14352,
+      "git_blob": "17a19c969bbc1b6a6e00da2aa0f1c864c40f89a5",
+      "path": "reviews/unchanged_tuning_quantifiers_audit.md",
+      "sha256": "40bc86676b2273d50070fa86ae1d536c119242c04d04b73ec0d92495a0731665"
+    },
+    {
+      "bytes": 7001,
+      "git_blob": "92dc2b572343072ac7ddde11d6dac6cf29d73e74",
+      "path": "verify_packet.py",
+      "sha256": "17c302d0d56ca18d39f74eccdd7c9597ff1d9a621021c8d53e3aa203b38c69a6"
+    }
+  ],
+  "new_completion_credit": "0",
+  "programs": [
+    {
+      "exact_groups": 2,
+      "group_path": [
+        "primary_group_count"
+      ],
+      "path": "negative/verify_complete_negative_mass_square_and_source_sewing.py",
+      "receipt": "negative/negative_mass_square_and_source_sewing_receipt.json"
+    },
+    {
+      "exact_groups": 2,
+      "group_path": [
+        "primary_method_group_count"
+      ],
+      "path": "residual/verify_rootwise_selector_and_source_kernel.py",
+      "receipt": "residual/verification_receipt.json"
+    }
+  ],
+  "publication_parent_commit": "31cc8c9a50e61f7600698321b1e02dbf3149d223",
+  "research_input_commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+  "schema": 1,
+  "scope": "Finite exact replay and immutable bindings; actual physical tuning remains unproved.",
+  "workflow": {
+    "bytes": 1825,
+    "git_blob": "10191e423e0ccb89a56923e869c847bd507c28d9",
+    "path": ".github/workflows/b08-actual-tuning-20261201.yml",
+    "sha256": "ea67467a5cb6857d4d4e4485b1d8c01ea9301e5b11df83bf902b207c21c07dc1"
+  }
+}
