@@ -1,0 +1,318 @@
+{
+  "status": "passed",
+  "build": {
+    "exit": 0,
+    "elapsed_seconds": 164.5,
+    "peak_rss_kib": 9009680
+  },
+  "comparison": {
+    "exit": 0,
+    "elapsed_seconds": 951.0,
+    "peak_rss_kib": 8752048
+  },
+  "stage": {
+    "roots": {
+      "Challenge": "d31b227db6e6e1f2aa5eaa66d3b004609fe7470dc2ac3825e0dce882a5fa4fe9",
+      "AcceptanceChallenge": "538c790f012cf2636f4f9c970b4eed9249112514ba255231ed50f1e70af4a32c",
+      "OPEChallenge": "257cb4ffe3f91bb5daad73a61cccba066e83cb650054a8528832304482d13e42",
+      "OctoberReconstructedChallenges": "8574ca8be36f53e7aeee8230e32e04480c7473a97aaa834f8e2f0840db7e1692",
+      "OctoberReconstructedSolutions": "b7d8dadc17d310b9652e988329dbeb08f9e59c5e49a9d20b925300bca77a1820"
+    },
+    "config_sha256": "2c17f07f13dc6f47c9fab281fdfee936f94b8ab704e462dfca90331a88512502",
+    "exercise_objects": {
+      "OctoberRecoveredProofs": "8a6e9c17770137c04b862fc0fb504e9b4e59cf3c8e8b44b894d32ba4e48a3139"
+    },
+    "excluded_solution_modules": [
+      "CombinedAcceptance",
+      "ConcreteSU2",
+      "OPECheck",
+      "Solution"
+    ]
+  },
+  "committee_targets": [
+    "YangMills.jointExistence",
+    "YMReview.Acceptance.combined_acceptance",
+    "YMReview.OPE.constructed"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "tool_sha256": {
+    "comparator": "b432e7838959ae43cb013ed0bc1db58c641aab00368836308ede21c4f0ac6a8c",
+    "exporter": "0f8da62eec908fc213ecde71d3850294ca57e84b6b911a9c9dd0c6ed396591bd",
+    "launcher": "167507c89d8b3c7667ad78b50df7b19f89883751a01efd1457404fa34a994e8b"
+  },
+  "source_sha256": "d2e70b75c4e43511ec0adb6dd382f20a9ccc527975deb01534fb9dc9e3cc54f8",
+  "kernel_verdict_sha256": "9c8ecd63c9f2c7206774cb3118d48b294c1abd66474ee3f501ef5ad54b012faa",
+  "pack_log_sha256": "b1081c39edb2b108ecbdf9a879d33823d8e3cace25e1436c029d79a83b2015b6",
+  "comparison_log_sha256": "f6ec5d429e33923d0bb2f425fcf273865a9907fb820ed5632fc7e5249311845b",
+  "solution_object_sha256": "67aeaafcd87c8f84aa9d893637ee1f2bc87051c835afe165f19a4916a0293f53",
+  "submission_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "committee_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "lean": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "joint_kernel": {
+    "declarations": 100579,
+    "external": 14443,
+    "replaced": 86,
+    "aliases": 0
+  },
+  "public_closure": {
+    "project_declarations": 95655,
+    "library_imports": 1469,
+    "reached_replacements": [
+      [
+        "YM.Independent.Core.point",
+        "OctoberRecovery.core_point"
+      ],
+      [
+        "YM.RG.StepData.push_add",
+        "OctoberRecovery.recovered_push_add"
+      ],
+      [
+        "YM.RG.StepData.noise_mass",
+        "OctoberRecovery.recovered_noise_mass"
+      ],
+      [
+        "YM.RG.StepData.prediction_meas",
+        "OctoberRecovery.recovered_prediction_meas"
+      ],
+      [
+        "YM.Holder.finite_lip",
+        "OctoberRecovery.Chronological.finite_lip"
+      ],
+      [
+        "YM.PhysicalNext.Repeat.Meadow.exceeded",
+        "YM.PhysicalNext.Repeat.Meadow.OctoberRecovery.exceeded"
+      ],
+      [
+        "YM.RG.Patch.frameMass_sum",
+        "OctoberRecovery.recovered_frameMass_sum"
+      ],
+      [
+        "YM.RG.StepData.chosen",
+        "OctoberRecovery.recovered_chosen"
+      ],
+      [
+        "YM.RG.StepData.penaltyZ_pos",
+        "OctoberRecovery.recovered_penaltyZ_pos"
+      ],
+      [
+        "YM.RG.Patch.bond_pull",
+        "OctoberRecovery.recovered_bond_pull"
+      ],
+      [
+        "YM.Pert.Position.finite_leading",
+        "OctoberRecovery.finite_leading"
+      ],
+      [
+        "YM.RG.Levels.transition_mass",
+        "OctoberRecovery.recovered_transition_mass"
+      ],
+      [
+        "YM.Axial.viable",
+        "OctoberRecovery.recovered_viable"
+      ],
+      [
+        "YM.RG.Patch.predictorMass_sum",
+        "OctoberRecovery.recovered_predictorMass_sum"
+      ],
+      [
+        "YM.PhysicalNext.Repeat.Muse.Contest.one",
+        "YM.PhysicalNext.Repeat.Muse.Contest.OctoberInverse.one"
+      ],
+      [
+        "YM.Stationary.haloRate",
+        "OctoberRecovery.Stationary.haloRate"
+      ],
+      [
+        "YM.Next.Rank.numerator",
+        "OctoberRecovery.Rank.numerator"
+      ],
+      [
+        "YM.RG.StepData.density_positive",
+        "OctoberRecovery.recovered_density_positive"
+      ],
+      [
+        "YM.Next.Rank.Axial.elimination",
+        "OctoberRecovery.Axial.elimination"
+      ],
+      [
+        "YM.PhysicalNext.Repeat.Muse.Contest.track",
+        "YM.PhysicalNext.Repeat.Muse.Contest.OctoberInverse.track"
+      ],
+      [
+        "YM.RG.StepData.isKernel",
+        "OctoberRecovery.recovered_step_kernel"
+      ],
+      [
+        "YM.RG.StepData.noise_integrable",
+        "OctoberRecovery.recovered_noise_integrable"
+      ],
+      [
+        "YM.RG.Patch.bond_inv",
+        "OctoberRecovery.recovered_bond_inv"
+      ],
+      [
+        "YM.RG.Calendar.blocks_go",
+        "OctoberRecovery.recovered_blocks_go"
+      ],
+      [
+        "YM.RG.Rep.exponentEnv",
+        "OctoberRecovery.recovered_exponentEnv"
+      ],
+      [
+        "YM.RG.StepData.noise_cont",
+        "OctoberRecovery.recovered_noise_cont"
+      ],
+      [
+        "YM.RG.StepData.density_meas",
+        "OctoberRecovery.recovered_density_meas"
+      ],
+      [
+        "YM.Stationary.pouring",
+        "OctoberRecovery.Stationary.pouring"
+      ],
+      [
+        "YM.RG.Rep.envelope",
+        "OctoberRecovery.recovered_envelope"
+      ],
+      [
+        "YM.RG.StepData.likelihood_pos",
+        "OctoberRecovery.recovered_likelihood_pos"
+      ],
+      [
+        "YM.RG.Patch.bond_gauge",
+        "OctoberRecovery.recovered_bond_gauge"
+      ],
+      [
+        "YM.RG.StepData.mass_channel",
+        "OctoberRecovery.recovered_mass_channel"
+      ],
+      [
+        "YM.RG.StepData.channel",
+        "OctoberRecovery.recovered_channel"
+      ],
+      [
+        "YM.RG.StepData.updateGauged",
+        "OctoberRecovery.recovered_updateGauged"
+      ],
+      [
+        "YM.RG.StepData.push_slice",
+        "OctoberRecovery.recovered_push_slice"
+      ],
+      [
+        "YM.RG.StepData.noise_channel",
+        "OctoberRecovery.recovered_noise_channel"
+      ],
+      [
+        "YangMills.jointExistence",
+        "OctoberRecovery.joint"
+      ],
+      [
+        "YMReview.OPE.constructed",
+        "OctoberRecovery.ope"
+      ],
+      [
+        "YM.RG.StepData.push_integrable",
+        "OctoberRecovery.recovered_push_integrable"
+      ],
+      [
+        "YM.RG.StepData.prediction_channel",
+        "OctoberRecovery.recovered_prediction_channel"
+      ],
+      [
+        "YM.RG.frame_unique",
+        "OctoberRecovery.recovered_frame_unique"
+      ],
+      [
+        "YM.Next.Rank.determinant",
+        "OctoberRecovery.Rank.determinant"
+      ],
+      [
+        "YM.RG.StepData.connector_meas",
+        "OctoberRecovery.recovered_connector_meas"
+      ],
+      [
+        "YM.RG.StepData.push_smul",
+        "OctoberRecovery.recovered_push_smul"
+      ],
+      [
+        "YM.RG.StepData.likelihood_meas",
+        "OctoberRecovery.recovered_likelihood_meas"
+      ],
+      [
+        "YM.RG.History.partition_eq",
+        "OctoberRecovery.recovered_partition_eq"
+      ],
+      [
+        "YM.RG.StepData.density_bound",
+        "OctoberRecovery.kernel_price_bound"
+      ],
+      [
+        "YM.Next.Rank.vacuum_bound",
+        "OctoberRecovery.Rank.vacuum_bound"
+      ],
+      [
+        "YM.RG.StepData.covary",
+        "OctoberRecovery.recovered_covary"
+      ],
+      [
+        "YM.PhysicalNext.Repeat.Meadow.cashier",
+        "YM.PhysicalNext.Repeat.Meadow.OctoberRecovery.cashier"
+      ],
+      [
+        "YM.PhysicalNext.Repeat.Rain.glazing",
+        "YM.PhysicalNext.Repeat.Rain.OctoberRecovery.interval_offering"
+      ],
+      [
+        "YM.RG.StepData.push_integral",
+        "OctoberRecovery.recovered_push_integral"
+      ],
+      [
+        "YM.Axial.existence",
+        "OctoberRecovery.recovered_axial_existence"
+      ],
+      [
+        "YM.Stationary.absoluteGeode",
+        "OctoberRecovery.Stationary.absoluteGeode"
+      ],
+      [
+        "YM.FullVolume.Amp.Rally.payable",
+        "YM.FullVolume.Amp.Rally.OctoberInverse.payable"
+      ],
+      [
+        "YM.Next.Rank.integral_budget",
+        "OctoberRecovery.Rank.integral_budget"
+      ],
+      [
+        "YM.RG.StepData.push_integrand",
+        "OctoberRecovery.recovered_push_integrand"
+      ],
+      [
+        "YMReview.Acceptance.combined_acceptance",
+        "OctoberRecovery.combined"
+      ],
+      [
+        "YM.OS.contract",
+        "YM.OctoberReview.dyadic_contract"
+      ],
+      [
+        "YM.Independent.constructionRun",
+        "OctoberRecovery.source_run_selection"
+      ],
+      [
+        "YM.RG.predictor_unique",
+        "OctoberRecovery.recovered_predictor_unique"
+      ]
+    ]
+  },
+  "execution": "Default Lean kernel, committee development launcher, no external kernel.",
+  "pack_driver_sha256": "1ef0a65d4f2c95749948832d27a9a9c8f10269c65344baa5d8d622efdee7819f",
+  "stage_driver_sha256": "d732a1309879b09121df1bbab6f36c4847415c3d9d2e3b8e5cd796b67daf833d",
+  "uncompressed_bytes": 1510021280,
+  "compressed_bytes": 508996908,
+  "compressed_sha256": "906285edfc2115fc0dc561b7f2d1b7ffc940c2d1f241ea3a4b92700b26f2eb7a",
+  "decompressed_sha256": "8a6e9c17770137c04b862fc0fb504e9b4e59cf3c8e8b44b894d32ba4e48a3139"
+}

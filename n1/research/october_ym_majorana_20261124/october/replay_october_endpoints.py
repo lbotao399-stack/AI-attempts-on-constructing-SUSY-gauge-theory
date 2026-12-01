@@ -348,6 +348,10 @@ JOINT69_DECLARATIONS = JOINT67_DECLARATIONS | {
 OBSERVED_LINK_DECLARATIONS = {
     "OctoberObservedLinks": ("observed_link_bounds", "localized_noise_bound"),
 }
+FRAME_ACCEPTANCE_DECLARATIONS = {
+    "OctoberAxialSlabAverage": ("slab_root_sum", "recovered_axial_existence", "rejected_axial_roots"),
+    "OctoberFrameAcceptance": ("eligible_order_count", "eligible_tag_count", "frame_mass_uniform_upper"),
+}
 CONNECTOR_PRICE_DECLARATIONS = {
     "OctoberPatchReadouts": JOINT69_DECLARATIONS["OctoberPatchReadouts"],
     "OctoberConnectorPrice": ("best_le_roll_price", "actual_predictor_roll_price",
@@ -404,6 +408,10 @@ JOINT85_DECLARATIONS = JOINT83_DECLARATIONS | {
     "OctoberAxialFallback": ("recovered_eligible", "recovered_viable"),
     "OctoberJoint85Replay": (),
 }
+JOINT86_DECLARATIONS = JOINT85_DECLARATIONS | {
+    "OctoberAxialSlabAverage": ("slab_root_sum", "recovered_axial_existence", "rejected_axial_roots"),
+    "OctoberJoint86Replay": (),
+}
 PHASE_DECLARATIONS = {
     "OctoberPhaseTrains": ("character_train", "prepared_reading", "character_distance"),
     "OctoberPhaseMoments": ("all_phase_bounds", "phase_edge"),
@@ -437,6 +445,7 @@ JOINT_RECEIPTS = {
     "OctoberJoint67Replay": "october_joint67_replay.json",
     "OctoberJoint69Replay": "october_joint69_replay.json",
     "OctoberJoint79Replay": "october_joint79_replay.json",
+    "OctoberJoint86Replay": "october_joint86_replay.json",
     "OctoberJoint85Replay": "october_joint85_replay.json",
     "OctoberJoint83Replay": "october_joint83_replay.json",
     "OctoberJoint77Replay": "october_joint77_replay.json",
@@ -593,6 +602,8 @@ def main():
                        help="Include the explicit Haar-normalized bound on the original October gauge kernel")
     suite.add_argument("--observed-links", action="store_true",
                       help="Check the full and localized likelihood bounds for prescribed terminal links")
+    suite.add_argument("--frame-acceptance", action="store_true",
+                       help="Check eligible root counts and the original October frame probabilities")
     suite.add_argument("--connector-price", action="store_true",
                        help="Check the predictor price comparison for every October gauge group")
     suite.add_argument("--roll-character", action="store_true",
@@ -601,6 +612,8 @@ def main():
                       help="Verify the normalized tag response at prescribed October endpoints")
     suite.add_argument("--powered-cycles", action="store_true",
                        help="Check the class-angle projection for the powers of terminal Wilson loops")
+    suite.add_argument("--joint-86", action="store_true",
+                       help="Recover the axial root theorem from the sum over every root of every slab")
     suite.add_argument("--joint-85", action="store_true",
                        help="Recover axial eligibility and simultaneous branch viability on all patches")
     suite.add_argument("--joint-83", action="store_true",
@@ -643,7 +656,7 @@ def main():
                        help="Check the normalized regular and forced activity readings")
     suite.add_argument("--replacement-controls", action="store_true",
                        help="Run the replacement replay on a two-root example and two negative controls")
-    parser.add_argument("--through", choices=tuple(DECLARATIONS | PUBLIC_WILSON_DECLARATIONS | FULL_DECLARATIONS | TRANSPORT_DECLARATIONS | JOINT_STATIONARY_DECLARATIONS | JOINT85_DECLARATIONS | ROLL_CHARACTER_DECLARATIONS | CONNECTOR_PRICE_DECLARATIONS | OBSERVED_LINK_DECLARATIONS | POWERED_CYCLE_DECLARATIONS | POSTERIOR_RESPONSE_DECLARATIONS | INVERSE_SHOOTING_DECLARATIONS | COMPACT_RESET_DECLARATIONS | FINITE_HAAR_DECLARATIONS | STATIONARY_DECLARATIONS | PHASE_DECLARATIONS | PROBABILITY_DECLARATIONS | MIXTURE_DECLARATIONS | READING_DECLARATIONS | CONTROL_DECLARATIONS),
+    parser.add_argument("--through", choices=tuple(DECLARATIONS | PUBLIC_WILSON_DECLARATIONS | FULL_DECLARATIONS | TRANSPORT_DECLARATIONS | JOINT_STATIONARY_DECLARATIONS | JOINT86_DECLARATIONS | ROLL_CHARACTER_DECLARATIONS | CONNECTOR_PRICE_DECLARATIONS | FRAME_ACCEPTANCE_DECLARATIONS | OBSERVED_LINK_DECLARATIONS | POWERED_CYCLE_DECLARATIONS | POSTERIOR_RESPONSE_DECLARATIONS | INVERSE_SHOOTING_DECLARATIONS | COMPACT_RESET_DECLARATIONS | FINITE_HAAR_DECLARATIONS | STATIONARY_DECLARATIONS | PHASE_DECLARATIONS | PROBABILITY_DECLARATIONS | MIXTURE_DECLARATIONS | READING_DECLARATIONS | CONTROL_DECLARATIONS),
                         help="Save a verified prefix through this module for a later --resume")
     parser.add_argument("--resume", action="store_true",
                         help="Continue an interrupted replay after verifying its completed prefix")
@@ -710,7 +723,9 @@ def replay(args, source, review, out):
         record["suite"] = "joint-39"
     if args.joint_40:
         record["suite"] = "joint-40"
-    if args.connector_price:
+    if args.frame_acceptance:
+        record["suite"] = "frame-acceptance"
+    elif args.connector_price:
         record["suite"] = "connector-price"
     if args.roll_character:
         record["suite"] = "roll-character"
@@ -720,7 +735,9 @@ def replay(args, source, review, out):
         record["suite"] = "powered-cycles"
     if args.observed_links:
         record["suite"] = "observed-links"
-    if args.joint_85:
+    if args.joint_86:
+        record["suite"] = "joint-86"
+    elif args.joint_85:
         record["suite"] = "joint-85"
     elif args.joint_83:
         record["suite"] = "joint-83"
@@ -813,7 +830,9 @@ def replay(args, source, review, out):
         modules = JOINT39_DECLARATIONS
     if args.joint_40:
         modules = JOINT40_DECLARATIONS
-    if args.connector_price:
+    if args.frame_acceptance:
+        modules = FRAME_ACCEPTANCE_DECLARATIONS
+    elif args.connector_price:
         modules = CONNECTOR_PRICE_DECLARATIONS
     if args.roll_character:
         modules = ROLL_CHARACTER_DECLARATIONS
@@ -823,7 +842,9 @@ def replay(args, source, review, out):
         modules = POWERED_CYCLE_DECLARATIONS
     if args.observed_links:
         modules = OBSERVED_LINK_DECLARATIONS
-    if args.joint_85:
+    if args.joint_86:
+        modules = JOINT86_DECLARATIONS
+    elif args.joint_85:
         modules = JOINT85_DECLARATIONS
     elif args.joint_83:
         modules = JOINT83_DECLARATIONS

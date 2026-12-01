@@ -1,5 +1,11 @@
 # The October Yang–Mills construction and the adjoint Majorana field
 
+The three frozen October targets pass the committee Comparator with 86 jointly reconstructed proof bodies. Their exported proofs use 61 replacements. For each of the 24 coordinate orders and every fine field, at least one quarter of the axial roots satisfy the published cost threshold. [Axial slab proof](october/OctoberAxialSlabAverage.lean) · [Frame acceptance](october/OctoberFrameAcceptance.lean) · [Standalone verification](october/recovered_comparator/packed-86-replay.json)
+
+At the negative running test mass, a canonically smeared fine gluino pair costs a factor $a\beta$ on a torus of fixed physical side and fine spacing $a$. After integrating the blocked fermions, all noncontact contributions to the source polynomial vanish in the stated exterior norm. The full class of tested pairs on a chosen coarse level vanishes exactly when its predecessor spacing tends to zero. [Fine source proof](october/joint_majorana_clover_sources.md) · [Fine smearing](october/physical_majorana_smearing.md) · [Blocked tests and contact lower bound](october/physical_block_smearing.md)
+
+The original gauge history admits simultaneous sources for divided clovers on every occupied level in an explicit weighted norm. For bounded ratios and roll orders with sufficiently stiff noise, the probability of a connected rough component of the specified size across the retained levels is at most $24N^{-q-1}$. [Outgoing Wilson plaquettes](october/outgoing_plaquette_masks.md) · [Clover source budgets](october/joint_depth_clover_budgets.md) · [Component-size estimate](october/growing_depth_face_clusters.md)
+
 The October committee Comparator accepted all three public targets with 85 jointly reconstructed bodies. Sixty are reachable from the three exported proofs, including the common choice of cutoffs for all patches. [Recovered proof](october/OctoberAxialFallback.lean) · [Committee receipt](october/recovered_comparator/packed-85-replay.json)
 
 At the negative test mass $m=-12/(25\beta)$, the normalized signed vacuum with complex sources for all six divided clovers satisfies $|Z(J)-1|\le e/10$ for $\|J\|\le1/(5\sqrt{1+6\log2})$ on sufficiently large admissible periods. [Calculation and source norm](october/divided_clover_sources.md) · [Independent AI review](october/divided_clover_sources_review.md)
