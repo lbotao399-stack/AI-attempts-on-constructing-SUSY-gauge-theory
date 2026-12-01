@@ -37,3 +37,34 @@ The two derivatives of the *kernel*, not its log, differ by the product of the t
 
 The result supplies exact source-preserving rooted charts and a local centered score estimate, not the terminal-body estimate at globally charted output. The complement is still governed by the original unrestricted tag history, and a fixed-output stress theorem may depend on all its links. Moreover localization of a general signed remainder that depends on terminal output does not follow from marginal equality for fine observables. The remaining precise gate is a rooted stress transport bound uniform over the unrestricted exterior, or a same-history bound on the shared-ancestry connected score; no continuum stress lower, complete SUSY Ward gate, or score is obtained.
 
+
+## Improvement when the local predictor itself is nearly flat
+
+Write \(t_e=(\cos s_e,\sin s_e\,\widehat n_e)\), where \(s_e=\theta(C_e^{-1}Q_e)\).
+Across the fixed \(r\)-cap the scalar coordinate of \(w\) varies by at
+most \(1-\cos r\), and its vector coordinates vary in norm by at most
+\(2\sin r\). The stronger bound on the cap-normalized log density relative
+to uniform cap probability is therefore
+\[
+ \big|\log(df_c/d\operatorname{Unif}(A_e))\big|
+ \le \kappa (1-\cos r+2|\sin s_e|\sin r)
+ \le C\kappa(r^2+r|\sin s_e|).
+\]
+For a contractible finite patch take a deterministic rooted spanning tree
+of the local predictor links. In that frame the tree links of the
+predictor are identity; fill each non-tree return loop by a fixed finite
+set of actual local faces. Nonabelian transport and the triangle
+inequality bound its angle by the sum of those face angles (conjugation
+does not change angle). This gives a compatible pure-gauge center with
+\(s_e\le C_{\rm patch}\max_p\theta(Q_p)\) whenever such finite fillings
+exist, without using a globally smooth output. On histories with local
+predictor face angles \(O(r)\), the cap-normalized density ratio is only
+\(\exp(O(k\kappa r^2))\), hence a fixed power of \(\beta\) at
+\(r^2\asymp(\log\beta)/\beta\). If the stronger \(s_e\le r/2\) holds,
+the triangle inequality gives \(p_e\ge \mathbb P_\kappa(\theta(R)\le r/2)\).
+The same radial heat estimate gives \(1-p_e\le
+C(1+\sqrt\kappa r)^3e^{-c\kappa r^2}\), so forcing is close in ordinary
+conditional total variation *on such histories*. No signed probability
+for this good-predictor event, nor an averaged remainder estimate
+depending on the output, is inferred from the deterministic statement.
+
