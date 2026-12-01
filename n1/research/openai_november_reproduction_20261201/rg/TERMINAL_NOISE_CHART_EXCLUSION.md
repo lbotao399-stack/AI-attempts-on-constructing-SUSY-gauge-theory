@@ -125,3 +125,39 @@ mass \(1-o(1)\). This necessity uses only the indicated choice of
 threshold and last physical noise. It does not force sparsely anchored
 observations to hit those plaquettes, and places no sign on the individual
 stress pairings.
+
+## Exact innovation conditioning is a different, sign-free operation
+
+For a tag-augmented history one can instead use the innovations
+\(R_{i,e}=U_{i+1,e}Q_{i,e}^{-1}(U_i,t_i)\). A bounded test of just the
+innovations on finitely many fixed stages has the product-noise expectation,
+independent of the input fine field and hence independent of its original
+signed Pfaffian and **all** fine original shear coefficients. This follows
+by the Haar-preserving change \(U_{i+1,e}=R_{i,e}Q_{i,e}\) at each stage:
+the radial innovation law is the normalized same product, and all
+conditional tag likelihoods sum to one given the preceding state.
+Induction gives independent innovation laws across stages even though the
+predictors at later stages depend on earlier innovations. Tag augmentation
+must be retained when defining the event. Conditions on class angles are
+gauge invariant by conjugation at the appropriate endpoints.
+
+Consequently for an event \(E\) of deterministic innovation angle
+coordinates with probability \(p(E)>0\), the original fine two-shear
+coefficient computed in the conditional tag-augmented integral over \(E\),
+divided by \(p(E)Z_m\), equals its unconditional original coefficient
+exactly, at either separation. This holds directly for undivided fine
+source polynomials and does not charge \(Z_{\rm abs}/Z_m\), even if \(E\)
+is exponentially rare. One can also use a fixed-cardinality collar at
+the *last* stage selected using that stage's upstream history but not
+its innovations, because its radial probability stays history
+independent.
+
+The innovation restriction does not make the actual terminal holonomies
+small: \(Q_{i,e}\) may already be rough. The law of the terminal retained
+fields and its conditional stress maps change after innovation
+conditioning. Thus a theorem proved in the restricted innovation
+representation must carry its exact conditional kernels and stress
+matching before it can be used; it is not the unrestricted fixed-chart
+theorem and no denominator estimate for arbitrary terminal observables
+follows. The distinction identifies a way to retain exact fine signed
+normalization in a future local-chart proof without claiming that proof.

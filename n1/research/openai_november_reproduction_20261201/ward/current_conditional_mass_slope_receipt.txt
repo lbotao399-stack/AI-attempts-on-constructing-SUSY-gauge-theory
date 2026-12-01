@@ -1,0 +1,2 @@
+522 exact AP two-arc signed slope and noncommuting modular domination checks
+72 exact noncommuting weighted Schatten-4 inequalities
