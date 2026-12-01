@@ -1,0 +1,22 @@
+# One adjoint Majorana field from the November finite-source calculus
+
+Li Botao, human operator. OpenAI Codex, calculation and Lean replay. The separate AI reviews below cover the donor sources, orientations, reflection and the scope of the Wilson estimates. Wilson–Majorana research under [#107](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/107) and [PR #268](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/268). Target input `5884e998493c44981587568f31c21cfe000da252`. B08/C14/C16 are open.
+
+1. The submitted six-flavor Gaussian yields every oriented single-gluino coefficient at matched links and spin boundary, including at a singular Dirac matrix. Exact spectator saturation gives a coefficient map of sharp norm one on $\ell^2$. Restriction before elimination has sharp degree-$q$ coefficient $\ell^1$ norm $2^{-q/2}$ for $q$ up to the number of physical components. An ordinary donor partial integral introduces an additional local Pfaffian. [QCD donor review](november_qcd_source_review.md) · [Full-source formula](november_qcd_spectator_saturation.md) · [Patch proof](partial_integration.md) · [Independent patch review](partial_review.md)
+2. Retaining sites divisible by three and eliminating the other 80 per cell has a uniform positive block gap for $m\ge-1/24$. The proof gives the exact scalar comparison, a local density for the eliminated Pfaffian, a boundary error bound, and the range of successive coordinate eliminations on the negative running benchmark. Comparing this exact integral with the actual averaged block remains open. [Proof](coordinate_decimation.md) · [Independent spectral review](decimation_review.md) · [Source and locality review](decimation_scope.md)
+3. Changing all three spatial spin seams reverses the conditional Pfaffian ordering between two zero-action compact fields. In six nonflat histories on the cluster the two seams give disjoint enclosures for all 288 real clover entries, with 100 opposite signs. [Two flat fields](flat_seam_review.md) · [Cluster observations and reproduction](cluster_seams.md)
+4. The chiral donor uses a phase $i$ on odd reflection-cone generators. Pairing two odd factors gives an even test. The Wilson reflection reverses words, giving the anchored Gram entry $cG_{ij}$ for two independent normalized factors. A buffered comparison error $\varepsilon$ transfers positivity at fixed volume if $\varepsilon/c\to0$ there. The physical buffered comparison at critical mass remains open; the existing thermal transfer covers supported words at finite cutoff. [Chiral source review](november_chiral_source_review.md) · [Phase and error calculation](odd_buffer_review.md)
+
+**Replay.** We built eight original massive-QCD Grassmann modules and the 56-module chiral dependency closure for the reflection-cone product with Lean 4.32.0. The new theorem `YM.QCD.Grass.majorana_degree_bound` uses the donor's blade coefficient norm. Each of eight named axiom checks reported exactly `propext`, `Classical.choice`, and `Quot.sound`. Input source blobs were compared with the two pinned Git trees. These are local slices of the two submissions. [Exact receipt](lean_receipt.json) · [Lean extension](MajoranaRestriction.lean)
+
+Run in this directory, using a Lake project with the pinned Mathlib built for Lean 4.32.0.
+
+```sh
+python3 -I -B replay_lean.py /path/to/OpenAI-QCD-20261104 /path/to/OpenAI-chiral-20261115 /path/to/lake-project --bin /path/to/lean-4.32.0/bin
+python3 -I -B check_november_qcd_saturation.py
+python3 -I -B review_partial_saturation.py
+python3 -I -B check_decimation.py
+python3 -I -B check_matched_seams.py
+```
+
+The next B08 estimate is the denominator-relative error for signed and marked marginals on one interacting mass trajectory with the original temporal seam. The local fermion elimination leaves this denominator and the physical mass response in the retained gauge–Majorana integral.

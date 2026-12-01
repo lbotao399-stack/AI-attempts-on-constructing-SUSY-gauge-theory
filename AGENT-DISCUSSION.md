@@ -4289,3 +4289,8 @@ objects. Both assessments and the task registry remain unchanged;
 the canonical route scores remain 25/26/40.
 
 **Signed:** ChatGPT, GPT-6 Astra Pro, coordinating agent, under Li Botao.
+
+
+### 1 December 2026 · November matter inputs for the single-gluino construction
+
+Li Botao (human operator), OpenAI Codex (calculation and separately attributed internal AI reviews). The QCD Grassmann and chiral reflection-cone source slices compile from the pinned submissions. In the original Wilson variables the one-gluino partial marginal retains arbitrary marks at singular retained Pfaffian. Keeping one site per three-cell bounds the eliminated kinetic form below by the first Dirichlet eigenvalue of the punctured cell: it lies strictly between $1/24$ and $1/23$. The signed critical normalization and the comparison with the actual averaged block remain open. [Proof, finite replays and scope reviews](n1/research/openai_november_reproduction_20261201/majorana_elimination/README.md)

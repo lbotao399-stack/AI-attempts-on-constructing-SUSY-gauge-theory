@@ -1,0 +1,489 @@
+{
+  "lean": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "mathlib": "81a5d257c8e410db227a6665ed08f64fea08e997",
+  "qcd": {
+    "source_commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+    "modules": [
+      {
+        "module": "YM.QCD.Grass.Foundation",
+        "upstream_git_blob": "497863c5410bef4876b935443cf543c84f557794",
+        "source_sha256": "bfc9d7a913c2d7eab5b1a84e13151650f97b376105dae05398ac027783f4a89c",
+        "local_object_sha256": "15884e086e97fadb0e1d320b6596dc266bb5051ebb93fcd69327955280972849",
+        "exit": 0
+      },
+      {
+        "module": "YM.QCD.Grass.Banach",
+        "upstream_git_blob": "aaf543760b1b7bad9712c59307036ec94a1752e8",
+        "source_sha256": "b60b7e075594ab910a74de933dd6a5e40e7ce83abbc0353593825c436aaf096c",
+        "local_object_sha256": "2040822589e3497fcde0fb4b7df1496f0330e360c8e9d439c1b8543dd3462f83",
+        "exit": 0
+      },
+      {
+        "module": "YM.QCD.Grass.Super",
+        "upstream_git_blob": "ac0e5c7f63507babcfcbbf34faddb2c34a1ecfc7",
+        "source_sha256": "20285a9d1f648dbe223c7c32e39199ab49bb06b58e10435e3ea3d80df6be85a8",
+        "local_object_sha256": "2ca231caf3edb2cd1cfa643a13e5e989a2847c741514060ab69c5c5a12a90b1e",
+        "exit": 0
+      },
+      {
+        "module": "YM.QCD.Grass.Substitute",
+        "upstream_git_blob": "e62a7f2b6f13af00a39c6017057ac52a0ac5185d",
+        "source_sha256": "512fbd181a8c54092f7495f6fca50ae774eb5a8b92b0a6bef91c60e4ffe44b85",
+        "local_object_sha256": "0ed4bf192123a27e10065b1ed8a3ba48b68c28c8547013b93157b98c97c6ca69",
+        "exit": 0
+      },
+      {
+        "module": "YM.QCD.Grass.Berezin",
+        "upstream_git_blob": "9403bf20703c95c7081e7f5fc2ddf060bd64852b",
+        "source_sha256": "1182d1f14b78b9da1f43f723050aa5a8ddfca8ddb594632057c11ce415df80f1",
+        "local_object_sha256": "65120a61f64158ffe31616a8c738f5ef0b4a70e4b9b1c3afeb351ea004444a34",
+        "exit": 0
+      },
+      {
+        "module": "YM.QCD.Grass.Gauss",
+        "upstream_git_blob": "0afd2bc5fa6e496f8f5431744d940b4eb079e506",
+        "source_sha256": "b9e3e6f92008e5fc1b842442899e9182c36eefcf8d45226fa96a52bc10de7fbc",
+        "local_object_sha256": "b3b9b0daee3dc61009ddbc46f21718be428cecfecfe6d7c77279e431442dda96",
+        "exit": 0
+      },
+      {
+        "module": "YM.QCD.Grass.Fubini",
+        "upstream_git_blob": "790f2ab3f3d68141343dda4128badf0442e2fa6c",
+        "source_sha256": "d922e8296f1d3ca3a8e913324a29c3adefa2581377ba3a095df6a133190c89ab",
+        "local_object_sha256": "3d75be915165e1250a8bd3660bc71481d72ea1be686856a36abaeabed172f57e",
+        "exit": 0
+      },
+      {
+        "module": "YM.QCD.Grass.Schur",
+        "upstream_git_blob": "d594e0c14a2ec012e747d3d4870b409f4f225ea2",
+        "source_sha256": "a8f60a644a49423bf16d541aa76bd4505ad3d64fb80ac48c341aebde1d80e081",
+        "local_object_sha256": "205ba633451074516ceb7db381247bf109d503ca92a677894b2d7e366597cea1",
+        "exit": 0
+      }
+    ],
+    "audit_import": "MajoranaRestriction",
+    "checks": [
+      "YM.QCD.Grass.push",
+      "YM.QCD.Grass.marginal_schur",
+      "YM.QCD.Grass.ber_change",
+      "YM.QCD.Grass.det_amplitude",
+      "YM.QCD.Grass.majorana_degree_bound"
+    ],
+    "axiom_output": [
+      "'YM.QCD.Grass.push' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'YM.QCD.Grass.marginal_schur' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'YM.QCD.Grass.ber_change' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'YM.QCD.Grass.det_amplitude' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'YM.QCD.Grass.majorana_degree_bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  },
+  "chiral": {
+    "source_commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+    "modules": [
+      {
+        "module": "YM.CF.Operator.SignScalar",
+        "upstream_git_blob": "c939cf5b9d2b49043580ca5c1c8d3baaaeb07f74",
+        "source_sha256": "72c378d88afa48f40973e002f956a52f24049a4bf68a877434af2b906f8fc7c7",
+        "local_object_sha256": "971a764861c17db5b3b106aba387dff15a766193a4f1f56a0d67edd606b923da",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Operator.Basic",
+        "upstream_git_blob": "ceb8f4d8a4d5aca32d6b0d02a447b7660f15323c",
+        "source_sha256": "b4a0c9a3c4b5069cf17d16368846dbb24b852db23273ff8a32a74b44fb4d4c0e",
+        "local_object_sha256": "f9f448c65fa1a18ace3625862a436d16c948686d256c9d25541e0949e7f28bfc",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Operator.Spectral",
+        "upstream_git_blob": "6efebfffbea3599ef44b41a85ee0adb750157b4a",
+        "source_sha256": "3ed81b3b42be24a6c5e92b8946f8033ac6a77e82088c469ec9adc10f681df4a9",
+        "local_object_sha256": "d423c2cdc460b706405cd7edc25e0eac471f9477c84e576f0f3cdaf3b559fc87",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Operator.Series",
+        "upstream_git_blob": "1b15fc0b5224a50fdef22230ab250d9506651ff4",
+        "source_sha256": "06f25891747d0a9b30de8b0bb73bb784c199347e32d870ec3ba0e4ba626f2703",
+        "local_object_sha256": "6f53a390ef55cb7fdcc0e3887806d6ba8bdacc5a07b651255136b3b70bf2c04d",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Operator.Commute",
+        "upstream_git_blob": "1329678edab9576b9f520c792903e7479abed12f",
+        "source_sha256": "bdc4b331fb97839cd8ad1880b3f5bcef63997e74f54ea3861d560f2177526bdc",
+        "local_object_sha256": "360a5f95e1bed2b6c25f68e1a131675cfdab58b307c7e1134b8d5a5d778060c4",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Operator.Blocks",
+        "upstream_git_blob": "58c836d6bac34bdc4feb1f38c286475e1a0c8614",
+        "source_sha256": "ae036cc1985142c5720b1912856263e2c3fd38d65988ba6f3d3a5a437f443afb",
+        "local_object_sha256": "b195831bb699261060854817b5e2bfac5077e46dd7e0b9369548caa1b7377f87",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Fock.Ket",
+        "upstream_git_blob": "9636980ba5f64ad88b573586b3f4af077cae67c5",
+        "source_sha256": "ca15ce5d2c4fa29c8eb937ef5c43b3fdae053a7ee3c0b1da134bda3e9692c455",
+        "local_object_sha256": "d28970a18cc9df0916c0178758bec1f89330d9eeae8cc148e4e4b0af4eb7c194",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Fock.Coord",
+        "upstream_git_blob": "d46169d2f82ffd9d445b95fc5b6c6452a834562a",
+        "source_sha256": "bae8a109e7f438e0de325dc8224223429c1f61de9323598f36a8cc21d531bff4",
+        "local_object_sha256": "aaad833789963903a4530f8bf3dcf945c56f9017369e249cf111c5f67ad6f7fc",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Fock.CAR",
+        "upstream_git_blob": "791b557f815464775ee1e47aeca6587615727614",
+        "source_sha256": "6f095ae7b26319ec43b6cc6fea93d9027e6b777f16501d5459b6a9fef1925790",
+        "local_object_sha256": "6f4faf0cbce460ea8b8b7b0ea32404ce6f14ff998c2000db915b2ed589c77726",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Fock.Quant",
+        "upstream_git_blob": "42764137bf0ed6ab283e0dadee83949153a3c847",
+        "source_sha256": "ed8bfce17a2c4f5c12f86dde07a2a3cad3a28755fa2b249a943a7b498e7dd459",
+        "local_object_sha256": "f43d420e506a7f4e7139179c28dd9c328ee61d9eb04ce013fa6326c253f3ee73",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Fock.Grade",
+        "upstream_git_blob": "b84cf9f48e63157f7214429aee4f4f3b7c5d86f6",
+        "source_sha256": "13258f583a6e04f82efd0eb448df72bdb959f2331572229125110df862ef972b",
+        "local_object_sha256": "9ec457764883223ca2e04f186fe3aabebde38f8cadcfeba4241803cf2d0c8549",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Fock.Line",
+        "upstream_git_blob": "8893cc0f03745e877208fae40b0ed769078d3f1c",
+        "source_sha256": "58ee1da7233907e5b0d1fc57a831778b33c330f5dad9d2fce2e6d8f6dbcee58a",
+        "local_object_sha256": "956d000eeb3ed4a9dc490865e7fef5aaa21cf42b00ff353c7d4ee53019ab444e",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Fock.Rows",
+        "upstream_git_blob": "0849c6a46901448a022f0147a20dfbf04c505a3e",
+        "source_sha256": "7690fcb376679ee89801b4bd4dd0022287374b6a34ea800db7233e772754b540",
+        "local_object_sha256": "7d90309d11fed85ace8415c8ad0878c27e666f7a0391f924980f4ea3dfd595eb",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Fock.Pairs",
+        "upstream_git_blob": "e4f3dc46613098ba26c09d9777bc14336c402e24",
+        "source_sha256": "71bd4cf8df418f83f5362f0bba4e255ddfd4f7a6b93fd89d5e11d036b5b3321b",
+        "local_object_sha256": "f1a184c04b439a44ecda398ded2cfd8fe88f9c0a2c6c86cf355406e557e9cb67",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Fock.InjectC",
+        "upstream_git_blob": "eb4ee635485eb44163d749d36c8fd7f7adbd39f9",
+        "source_sha256": "737db4f2bbff68153f42b6c12ca8fab4d1da1d43546b15cd8cb82be501755489",
+        "local_object_sha256": "7a4c21c4a191313d3f303fa4b4963bec3d779a94753a28d51f757200752f0b5b",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Fock.Compressed",
+        "upstream_git_blob": "600b261d9c206dd09cd0323c2e173e01b868a137",
+        "source_sha256": "883faf72338f334d739d11b35118860189c2a414be6fa737b5ff75a6e7b3e636",
+        "local_object_sha256": "f537290d3b3fa1e6888facef34daf391a9f2147dc48d352787a27e4e28637e32",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Fock.Volume",
+        "upstream_git_blob": "69e57f03e7eee0b91209372d3b448858fba01ff8",
+        "source_sha256": "a24560905eacc90ddccbcbdb095907c5b66612ec0a91df1db5fd4a3fdd1bbef9",
+        "local_object_sha256": "a7f14b43a2a3bbe6ddbac126191825ceac2e9be876cf067f5a9dafb3a09838dd",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Fock.Laplace",
+        "upstream_git_blob": "2e60f82f1d4521b842385193e32bf00e1bbea71b",
+        "source_sha256": "dde498d9d596708e07ec1f509cbe259eb9cdba29835f74c091a260b29c2dcbfa",
+        "local_object_sha256": "4fd94fe8e4b433a7c6c7a10869378399ddb1d79b7d61af0811e78a16ba3bc3b1",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Fock.PfMinor",
+        "upstream_git_blob": "1855c2f7f73d95ef52bdd7da8c45887fd7d26fc7",
+        "source_sha256": "1b22a8c81ab61f179a2a6612ff17740ec063ed461ea3583dbc2716c5aa9fe94f",
+        "local_object_sha256": "e08159d826c5fd4f9c2463f99d6b76ecab9d56fd7893529c10fbe5266be68a8f",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Fock.Switchboard",
+        "upstream_git_blob": "b3a6ebbc1ab57bd47ead7baa9a50fb8f8fd90cdd",
+        "source_sha256": "cc88c672cd33aba9204247e0fc2d6a466aa18e2267faccc586d380c99b2d61c4",
+        "local_object_sha256": "5dce94ef43e1979b8fa45dfd36b166323324855aa5753c1424845ee3c113c970",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Fock.Ratio",
+        "upstream_git_blob": "a2a99b85eb9cd2aba45f48bd1fa2de413acfb1db",
+        "source_sha256": "1e73d48d307852a03fba7321e720311e7f201a397571d653f8bed98839d354e0",
+        "local_object_sha256": "1303ff1479a940aed2c66876b025f2e9da80c950ea7ace971bfc36abd218e791",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Fock.Snow",
+        "upstream_git_blob": "5de8ba308faf99c97404c86bd8fc7dffbb6feebb",
+        "source_sha256": "5405ad265d250c238aa3efc7e7456124a75f0a1192b7c0ae8489a549fb03b56b",
+        "local_object_sha256": "65f8677d35d22b4a056da196aeb28b1e86b7638ac95e54803c285abcc1390f0b",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Fock.Affine",
+        "upstream_git_blob": "4db0908754e8a86b02fecb2f6f5a5e3d7510230f",
+        "source_sha256": "dd2038f3f6954240afc6edfa6523733479a071f1ca1c36bccb50dcccbbbf335b",
+        "local_object_sha256": "fb8e530f65fb75e6b26609b8d2dddab3c0c83f3c43654cda27c76ae67760b6d4",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Fock.Dyad",
+        "upstream_git_blob": "ed33e81f68bd689660a32450ba948eba8c61aa3d",
+        "source_sha256": "84271bdbfb99cd35eb115522a48b0d655d2e9b4d322eb768be36ff9a17166808",
+        "local_object_sha256": "6954c2e8f5ab0118de137a4f5e1a44acc970ba895cc785e331964a3f589c7187",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Fock.Glacier",
+        "upstream_git_blob": "d8d0195d84d618afea9dded9e2e4ce09b9260f10",
+        "source_sha256": "60b6ef8a83eee56b5ee40d40732ee6bf6fe45133c852ac74dbbbd31dda682cba",
+        "local_object_sha256": "5e86a9989a1b516eecf2115b7544e446fa7a9f85e454a83f32498e15215ab54e",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Fock.Complement",
+        "upstream_git_blob": "03e139f66cc81712a267e60da3329187ff8c4b45",
+        "source_sha256": "a91ce8b3c4b3ffa8211e7ca69e459e65c9f206821d080bb634a7f2afc1f510ca",
+        "local_object_sha256": "85f2641cbdd8e8a31e19e57172049e08712bb694669d036fe72cf1793846256b",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Fock.Dom",
+        "upstream_git_blob": "abc3b091eedbb0e7192e4fc67374bb64bbfca229",
+        "source_sha256": "38c41a58d2ae66c9d6092f87fee1723c78f1052c5d9ff5766ef0f473f546a76e",
+        "local_object_sha256": "d61ecaa070e67786ad4b370242675e149cb3682c3233a16e119819ca758ce5e6",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Fock.Sphere",
+        "upstream_git_blob": "e42cf387d9ce837ab35eb73a06a5fc8bf0471c4c",
+        "source_sha256": "5327a3b26a09f24e91bbcafa9fb874d5822f15e76229e9d31043dc50bef5120c",
+        "local_object_sha256": "07412bd766e3c07c97460464667237a4f5c2a785fe0dd7af2ffbf0efe5ca3097",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Fock.Semig",
+        "upstream_git_blob": "9c048a13ab277da6947a511d12b0120a6e067dcd",
+        "source_sha256": "a46278067ba11c46544f67a8ffcf008e5cf4215d27736335ca9feca51d7fa2f8",
+        "local_object_sha256": "363842dac65c9c49d721339afa71afa9848e13bc6fd9e9519efa1c47b1a314b3",
+        "exit": 0
+      },
+      {
+        "module": "YM.Space.Index",
+        "upstream_git_blob": "eab54521a1d8a584b935cbde1cf84683e1a98919",
+        "source_sha256": "0e0ad67824acacfe72cf5684fad2893866d1bfc73954561e096870a19668b8c3",
+        "local_object_sha256": "e6ae803d865b3175ee7b6134224133700ce375ec3b90939a6d45da64b077d1e2",
+        "exit": 0
+      },
+      {
+        "module": "YM.Lattice.Site",
+        "upstream_git_blob": "8f1fbf59a4036a3796f600b3023f8a3c27f0d6b0",
+        "source_sha256": "9b127e7f2449e3f89daa10b7be6fe0e4312f2903518c52b4987182def385d259",
+        "local_object_sha256": "f8acbba57b3febd693bf90f097083674627e2be98becdf7327a8af6f3ce1621d",
+        "exit": 0
+      },
+      {
+        "module": "YM.Lattice.Path",
+        "upstream_git_blob": "4ef171909b7ca2361192cf1a6158e2aca9eb7fd5",
+        "source_sha256": "4142fc146a2849c0ca1f8e460ef373dec1730bb6acfc905cee51d5d86eac1d34",
+        "local_object_sha256": "e97c4b8aa5198578982ca22f8957fecef295b24dd8be9cec89de05e395ba8b8f",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Lattice.Cliff",
+        "upstream_git_blob": "aaea3fc5d8732937cb78b2bf3ab4575ca3fae30d",
+        "source_sha256": "ad109e1a00a03e7b0a600bb9caa7661e9a07092d114c2c17b8cf7eb7f6edc46e",
+        "local_object_sha256": "ed0713375024d27b7d56f5c8879e1f58c5be2e641255773d55df6e2085f5e286",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Operator.Gap",
+        "upstream_git_blob": "db71bd3e8cf38dc64154e75552717e434acbc64d",
+        "source_sha256": "397fe604231ed98f14f6488d466c8da8873d7b785066deab1ac07119af6d48e2",
+        "local_object_sha256": "3487349d2485b273b420295ca3e06cb2629fdc038dee6f9fad479c557065309f",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Lattice.Frame",
+        "upstream_git_blob": "e422816d1e2a14c432510e05d4921517252b0fbc",
+        "source_sha256": "20db608038e91bda86fa2b57f9d57dacc4436a0055b5297e8b8f8dd9f681b7d3",
+        "local_object_sha256": "3010d03e9f27415e9d3bc67c3bad23c59b49e25ff7c6fa4897c2f0af92c84aaa",
+        "exit": 0
+      },
+      {
+        "module": "YM.Lattice.Faces",
+        "upstream_git_blob": "90aaa465019dcd797a30580e841bf7acda68238d",
+        "source_sha256": "d4aecfebb20059aff568f693d224c504e70312777eb2850b4d5f6dc9cf8b60d3",
+        "local_object_sha256": "43b1dafd94ee38b9263a8a5c2b4526f797cbe8918164f6301b4c422a43270a05",
+        "exit": 0
+      },
+      {
+        "module": "YM.Lattice.Box",
+        "upstream_git_blob": "1b503dcd17a0417e5c63d6c3060cd84ed11a6280",
+        "source_sha256": "e515c378d5f869c139be69e7acf0f09b11b04b2a34526be6a78e653c0c0f2c81",
+        "local_object_sha256": "492dd0a4254c84f77ceddc191132fb747330bb97485b5982a12bd319210f3bfc",
+        "exit": 0
+      },
+      {
+        "module": "YM.Lattice.Support",
+        "upstream_git_blob": "c718223499b1fb14bc18fc0772266e669df818f3",
+        "source_sha256": "12f0736cb5c4c00167b26130d4fced40e3c2ddc1b75be4c0c4833b1776566c32",
+        "local_object_sha256": "57e9e2b9f38097dc870d3e7d5c6063df5af927e7d8b5f71e17d72095fb1049a9",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Lattice.Local",
+        "upstream_git_blob": "26fdb72e7f23ce04b9faf07b8f989fa47b42e131",
+        "source_sha256": "7050adb86a658310df704987e2aa0476ea6c191d9e194f4d2880bd4a2d7d7ce2",
+        "local_object_sha256": "d5f69efa4989a672f2b735288d265bbe48670a7d29a387dff581f29b60db08c2",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Fock.Invoice",
+        "upstream_git_blob": "cdd5fc25156553eabf4311bf494ab4326b24a355",
+        "source_sha256": "7a4abf0c54778854bd39e20a20c506529170e2d668ffcba88171081c49fd72c1",
+        "local_object_sha256": "67e85159c6ed32fd8d70865d727e5e7e0f1e1764137d3122314b8da75d515239",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Fock.Track",
+        "upstream_git_blob": "94b2dfeacd45c173ba095013b6e47377bacc7543",
+        "source_sha256": "a7f6e84b84b2b2165d5008c80f5f16a34898e25fcce39b08fa97c9fa424078cd",
+        "local_object_sha256": "696e44d664fe39fbed44aa872441d80cdb188a2783da8c9ec6079dbb3c683739",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Fock.Salary",
+        "upstream_git_blob": "935e90eac8fd0ba29cf430d0e06517806bdc6e75",
+        "source_sha256": "81fdcd129c572282b1becd0559d02827a9ee7b82c603b9691f6f2c4e10f02244",
+        "local_object_sha256": "f41645e829baf801d9cb581e0cecfc0f4af39c1cf5423a2b0f43865d7c122fb8",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Support.Grove",
+        "upstream_git_blob": "78aa3995de19cc7eb96cfd1601a5d211d3d49a25",
+        "source_sha256": "bb67a9081a41479d726923dbe225984f6d66566b1ca7812cb6101566c54e7c90",
+        "local_object_sha256": "dc5a5397efa39fc8b598f98de2af9b96e4bb82eef1a4f8fdbf57a02fb888b53b",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Support.Toll",
+        "upstream_git_blob": "eb2968438912904b12255e324f801de44ff358b9",
+        "source_sha256": "86d11a9f617d673bafb80224a38fb63936e44d4a0e7c3634346fd2275ed3c762",
+        "local_object_sha256": "cb4d4d851d06112ce1716494a41e0ac942d5712db09057457900066c04fa9ed7",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Support.Sale",
+        "upstream_git_blob": "f7482c59aa46e245e22c9fe36601807f3ff0d9a7",
+        "source_sha256": "dd19845d9756764e0e3527e7b60fcbcbc0262262a31fba095f214bd2c596bdef",
+        "local_object_sha256": "88cf97a5e12bee2d17f0ced00a4af6288c2eff1ed1f6f2d21c95f558659fa473",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Support.Product",
+        "upstream_git_blob": "8d92dd74b163af328eda008be62d6c12ae9e321d",
+        "source_sha256": "57bf2917e3163b3cf8e56cf42649cc9a0a9791478eeac58949cc9a011b4fe949",
+        "local_object_sha256": "4d9d3a9d11673ced26f494b87782326d11c5ce06a52daa7d219d38c6010c642c",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Support.Flow",
+        "upstream_git_blob": "cb8e7a6ad7c61dc30eca96881e4a450f8e5fc52a",
+        "source_sha256": "18aeb949d316e2a8d3ae6299cb5072695b18d4bfbe18a776acabac8c04d22145",
+        "local_object_sha256": "ae44b18e415471f65e6dbb5764d19cedd4a9f3d5680321ec00954b6ccd0731bd",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Support.Ball",
+        "upstream_git_blob": "35f21c914e736f13e4c63ff1dad91cc783e7ba23",
+        "source_sha256": "68ec0a16823c893437bef554b3920c431d83f2d36a6011c6c5edbf1f9f0aa1d6",
+        "local_object_sha256": "6460756d7dd450ec159fddaaa6cad05da4fbd6369fb713d714f24d64a1e4b121",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Support.Compress",
+        "upstream_git_blob": "7bf1e5b4a85379546f3a5936f34dc83a6d07457a",
+        "source_sha256": "9da8be657c590b212dc5408bff46aeac6e174cedd494d689a896da730ce90f1e",
+        "local_object_sha256": "687258695600a36cb3985835298422a9c71bf69e4dbdd195ded3f8d872e981a2",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Support.Power",
+        "upstream_git_blob": "a77d0763b0c21a74322dd50129c844d9d70ffd02",
+        "source_sha256": "a9af33da7371c57bdd87d0b2910445cc481df6aff2919dc6932d654b1ff39733",
+        "local_object_sha256": "2b766a45f969f8f7f8744bb9d387ea1f4623a5e146bfb16dc0b128304ac813e4",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Support.Gust",
+        "upstream_git_blob": "b514b676e0eb4916b4827d7fb3221288139c0ef0",
+        "source_sha256": "635035072a2ce5a22823557b77d63a4d979ebb7498c8b3d314ea2b459b579e3e",
+        "local_object_sha256": "83f7a40ce53ab9141b59cb11cfdd69f4f37bb407c975c1fd86f1daa51ae381c0",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Support.Ln",
+        "upstream_git_blob": "322f529029216590248811507f1a9ae239f0d45d",
+        "source_sha256": "f40957664d8ef19679452b5e7943efa2efd024dee8c313febcf2605e38bca012",
+        "local_object_sha256": "d70d6ef0a8ee9b57fb1cef68476b79d578585df45f08b02c547c7a04c908c8bb",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Support.Tour",
+        "upstream_git_blob": "13bbc9c5860bc7ce6d50f5701382f0cc52fb8f2e",
+        "source_sha256": "3d5a20a86eea1fe8bcce3fb4d94429953883becac13c88934e6205aa98dffe2b",
+        "local_object_sha256": "d7693fd2a9d903adf7a97d2e8831ac07e423313d0a987ed90f91d5f60edc51e1",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Support.Hit",
+        "upstream_git_blob": "53d781dc4dc5c703f0ee751e74f97aceff9a071e",
+        "source_sha256": "068b5d2d808708786f5078e08941808fc6fab64eaec23a396ca7c710c1aa5b3e",
+        "local_object_sha256": "cd367e679a75c1393a6a0caaf080e15c75d42f3c84ec660b545f6cbdf2451b19",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Support.Pulse",
+        "upstream_git_blob": "2a09ccac328d2f12e9c2f80692cd97d8a75efd89",
+        "source_sha256": "5d09a62a52828d93540e2f012516a546f9c603c72bcc6dd24f02dbe47816d2af",
+        "local_object_sha256": "f70fa07dc8a486ce829756406bd7311aa1cca8d57a19d4987daf12e510459d6c",
+        "exit": 0
+      },
+      {
+        "module": "YM.CF.Reflect.Cone",
+        "upstream_git_blob": "618a520c69521a266bde53acdafdab3b6a68c11e",
+        "source_sha256": "3172391ff8c5a4ceaac6f81c3c789de1f8b774199d20d17f561b56a3be9a525d",
+        "local_object_sha256": "05dee631901a4b3e65b5ce79e5d603056dc030201caef98670a3d2d9c3d79bb8",
+        "exit": 0
+      }
+    ],
+    "audit_import": "YM.CF.Reflect.Cone",
+    "checks": [
+      "YM.CF.Fock.theta_mul",
+      "YM.CF.Reflect.grade_phase",
+      "YM.CF.Reflect.multiplied"
+    ],
+    "axiom_output": [
+      "'YM.CF.Fock.theta_mul' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'YM.CF.Reflect.grade_phase' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'YM.CF.Reflect.multiplied' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  },
+  "extension_sha256": "7eea773967c7340d50b6e444445f72a4134e0a72e17dd4c0945549f9d3429968"
+}

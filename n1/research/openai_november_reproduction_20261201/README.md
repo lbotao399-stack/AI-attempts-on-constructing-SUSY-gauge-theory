@@ -2,6 +2,8 @@
 
 Human project owner: Li Botao. Independent calculation and review: Dot. This first packet authenticates the external inputs and redoes selected program and mathematical checks. The objective is the existence of the original untwisted 4d N=1 SU(2) Wilson–Majorana theory, not an independent full rerun for its own sake. No score or existing criterion changes.
 
+The active finite-source calculation recovers the one-gluino marginal, bounds the bare Wilson block on the 80 eliminated sites per three-cell, and replays the QCD Schur and chiral reflection-cone sources. [Proofs, independent reviews, cluster data and Lean receipts](majorana_elimination/README.md)
+
 ## Pinned sources and what we actually checked
 
 | Submission | Exact original | Independent first checks |
