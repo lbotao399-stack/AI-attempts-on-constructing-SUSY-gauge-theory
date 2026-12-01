@@ -1,0 +1,45 @@
+name: B08 complete magnetic thermal envelope
+
+on:
+  pull_request:
+    paths:
+      - 'n1/research/cliff40_20261126/15/b08_magnetic_thermal_envelope_20261201/**'
+      - '.github/workflows/b08-magnetic-thermal-envelope-20261201.yml'
+      - 'n1/research/INDEX.md'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  magnetic-thermal-envelope:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out the exact published research head
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          path: repository
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Check out the exact original fixed-period source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: '375d6163f41b28920b69e719b300b5aaa38eb3a5'
+          path: pr207-inputs
+          sparse-checkout: 'n1/research/cliff40_20261126/15'
+          persist-credentials: false
+      - name: Use the validated Python version
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.12'
+      - name: Install exact symbolic algebra dependency
+        run: python -m pip install 'sympy==1.14.0'
+      - name: Verify frozen proof, original sources and exact receipts
+        working-directory: repository
+        run: |
+          git rev-parse HEAD
+          git rev-parse 'HEAD^{tree}'
+          python -I -B n1/research/cliff40_20261126/15/b08_magnetic_thermal_envelope_20261201/verify_packet.py --external-input-root ../pr207-inputs --require-checkouts
+          git diff --exit-code

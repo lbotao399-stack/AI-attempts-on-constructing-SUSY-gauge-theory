@@ -1,0 +1,78 @@
+{
+  "accepted_score_commit": "6628e24b45b30b59b79c3093d7aa6bb2efc15138",
+  "external_input_commit": "375d6163f41b28920b69e719b300b5aaa38eb3a5",
+  "research_input_commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+  "research_input_tree": "5781a42cae9591be109955d27a4f18e8b06a3f0b",
+  "sources": [
+    {
+      "bytes": 13443,
+      "git_blob": "dc04d453e8816a3b6be58b3c822d54a7319eec12",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/electric/complete_integrated_electric_row_bound.md",
+      "root": "repository",
+      "sha256": "d109f259a52b741dd905dd8298c7d98f9e38607b3f9e88cefd0fa0f7729086e9"
+    },
+    {
+      "bytes": 21857,
+      "git_blob": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md",
+      "root": "repository",
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df"
+    },
+    {
+      "bytes": 14940,
+      "git_blob": "3c9dd082dfc7cacfeab78429f5c196f212091cc0",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_anchor_20261130/reflection/complete_mass_reflection_anchor_audit.md",
+      "root": "repository",
+      "sha256": "b47b76c645bbd74d07852ff1f3672c7c1cdd064ffd301e9654f692841cb9fbc7"
+    },
+    {
+      "bytes": 12506,
+      "git_blob": "0178745115361ae7ba320b086b4eeb1d8d71af35",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/mass/complete_heavy_mass_polynomial_margin.md",
+      "root": "repository",
+      "sha256": "35fe0d6ed80a5c67c127a7fd123172029a08df5ce29b03d3144cbde90551b3e2"
+    },
+    {
+      "bytes": 14698,
+      "git_blob": "93b37d75f2dab1e137404f4ec57ec219584e2327",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/reviews/positive_endpoint_acceptance_review.md",
+      "root": "repository",
+      "sha256": "fb96da85c2ca90f23bcd1fc61c71dcb21b047be7b2621a87447cdde08bf7aa08"
+    },
+    {
+      "bytes": 1780354,
+      "git_blob": "907edb7ca9bf348b5ca547bb87503470527a657d",
+      "path": "n1/milestones/ledger.json",
+      "root": "repository",
+      "sha256": "fd8d4af58a233870fd3957636a801ab80639591d13c56aea4213d31c8b14297e"
+    },
+    {
+      "bytes": 19935,
+      "git_blob": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "path": "n1/milestones/assessment.json",
+      "root": "repository",
+      "sha256": "f0f123fa53f33598a67d0107a0eca899552d0a9cd756d60f76f276d54f7ed56c"
+    },
+    {
+      "bytes": 4138,
+      "git_blob": "d8e4c84c8d328bdd0ca8b14bd151ef2d08e9bece",
+      "path": "n1/research/cliff40_20261126/15/b08_center_ward_20261128/reviews/finite_ward_endpoints.md",
+      "root": "external",
+      "sha256": "839d54919da5b9ff209dedeb110052dfb41509fdc7de7529fb35dc754f291592"
+    },
+    {
+      "bytes": 21197,
+      "git_blob": "c239929abce5b30522320ee2889c30b3a3b1fab8",
+      "path": "n1/research/cliff40_20261126/15/b08_physical/determinant/all_period_reference_determinant.md",
+      "root": "external",
+      "sha256": "1da27522828a69b7a6988551099ed02d12f4751f4fc34330364bf175acca893f"
+    },
+    {
+      "bytes": 29345,
+      "git_blob": "8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5",
+      "path": "n1/research/cliff40_20261126/15/b08_physical/determinant/sources/compact_ward_root.md",
+      "root": "external",
+      "sha256": "30c660d449399a152378a47e540893f78cef1e4fcf55fe7f5ec86e0edd699e62"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "groups": [
+    {
+      "exact_tangent_derivatives": [
+        2,
+        12,
+        13,
+        14,
+        15
+      ],
+      "finite_am_gm_identity": true,
+      "inverse_identity": true,
+      "positive_intercept_identity": "a**2*(z+1)**2/(z+a*(z*z+z+1))**2",
+      "rational_integrand_second_derivative": "-2*z*(z+1)**2/(z+a*(z*z+z+1))**3",
+      "status": "PASS"
+    },
+    {
+      "complete_cutoff_fixtures": [
+        {
+          "N": 36,
+          "complete_ordered_rows_per_history": 29,
+          "complete_ordered_tensor_rows": 841,
+          "complete_rational_values_sha256": "3c40edf12eaefa9d9d4bdc823dcdee11df5e660ce9cb1744c674ad205f51dbae",
+          "equal_gap_retained": true,
+          "independent_histories": true,
+          "negative_controls_rejected": 2,
+          "rational_pair_samples": 41,
+          "rational_tangents": 10,
+          "spinor_outputs_per_history": 4,
+          "states_per_history": 7,
+          "t": 12,
+          "tensor_output_count": 16,
+          "zero_transfer_pairs_retained": true
+        },
+        {
+          "N": 39,
+          "complete_ordered_rows_per_history": 29,
+          "complete_ordered_tensor_rows": 841,
+          "complete_rational_values_sha256": "f8f1ecf1ea4aa8b38c3d392ba390940a49bf94465d3a723d30e7cc4fde729eb9",
+          "equal_gap_retained": true,
+          "independent_histories": true,
+          "negative_controls_rejected": 2,
+          "rational_pair_samples": 41,
+          "rational_tangents": 10,
+          "spinor_outputs_per_history": 4,
+          "states_per_history": 7,
+          "t": 13,
+          "tensor_output_count": 16,
+          "zero_transfer_pairs_retained": true
+        },
+        {
+          "N": 42,
+          "complete_ordered_rows_per_history": 29,
+          "complete_ordered_tensor_rows": 841,
+          "complete_rational_values_sha256": "5d047180615afdf65a75cb9bf9acf5561dc32574e6d95db0bfd05df330eec294",
+          "equal_gap_retained": true,
+          "independent_histories": true,
+          "negative_controls_rejected": 2,
+          "rational_pair_samples": 41,
+          "rational_tangents": 10,
+          "spinor_outputs_per_history": 4,
+          "states_per_history": 7,
+          "t": 14,
+          "tensor_output_count": 16,
+          "zero_transfer_pairs_retained": true
+        },
+        {
+          "N": 45,
+          "complete_ordered_rows_per_history": 29,
+          "complete_ordered_tensor_rows": 841,
+          "complete_rational_values_sha256": "a4f4b5f27b0065969dd6a846f1ea0da0c16d564cadad52796db39d98a0706987",
+          "equal_gap_retained": true,
+          "independent_histories": true,
+          "negative_controls_rejected": 2,
+          "rational_pair_samples": 41,
+          "rational_tangents": 10,
+          "spinor_outputs_per_history": 4,
+          "states_per_history": 7,
+          "t": 15,
+          "tensor_output_count": 16,
+          "zero_transfer_pairs_retained": true
+        }
+      ],
+      "physical_spectrum_evaluated": false,
+      "status": "PASS"
+    }
+  ],
+  "primary_groups": 2,
+  "scope": "Exact finite rational identities and complete algebra fixtures; analytic uniformity is proved in the note; no physical Haar integral or score supplier is evaluated.",
+  "status": "PASS"
+}

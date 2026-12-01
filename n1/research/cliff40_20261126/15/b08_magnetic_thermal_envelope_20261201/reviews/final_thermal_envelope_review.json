@@ -1,0 +1,108 @@
+{
+  "analytic_acceptance": [
+    "Positive integral and its exact normalization",
+    "Strict scalar concavity and endpoint continuity for t>1",
+    "Complete physical pair weights and centered-difference factor 1/2",
+    "Same-law equal-time canonical moment Q and original bound24/(1+m)",
+    "Monotone nonlinear replacement Q by M",
+    "Exact rational tangent slopes and strictly positive intercepts",
+    "Independent-two-history product with Q squared, b squared, M squared",
+    "Exact centered product rule and all four orientation products"
+  ],
+  "bindings": {
+    "complete_magnetic_thermal_envelope.md": {
+      "bytes": 10865,
+      "sha256": "b36296740a9bfcf9d79c6ee5d0605609a73f1495d0aa242b603afb49b3788fbd"
+    },
+    "magnetic_thermal_envelope_receipt.json": {
+      "bytes": 3243,
+      "sha256": "3fc0f8bc166dc70bd7fc2986072ab696fbdd861e44e3c429dceba29adb65ac12"
+    },
+    "verify_magnetic_thermal_envelope.py": {
+      "bytes": 9915,
+      "sha256": "a2541dd0c97e420c9aadc425fd3ce8cc9a945426e818c9cba0899744bf266980"
+    }
+  },
+  "decision": "ACCEPT AT THE STATED BOUNDED SCOPE; ZERO COMPLETION CREDIT",
+  "excluded_conclusions": [
+    "Actual negative endpoint",
+    "Original numerator or determinant sign",
+    "Successful possible-zero-set determinant exclusion",
+    "Admissible mass or N-scaled residual sequence",
+    "Compatible trajectory",
+    "Critical-source identification",
+    "Physical spectrum realization of sharpness fixture",
+    "External human review",
+    "Formal proof-assistant certification"
+  ],
+  "fixture_scope": {
+    "abstract_scalar_sharpness_only": true,
+    "algebra_fixtures_not_physical_Majorana_models": true,
+    "cutoffs": [
+      36,
+      39,
+      42,
+      45
+    ],
+    "factorized_tensor_class_sharpness_claimed": false,
+    "four_outputs_generated_then_summed_exactly": true,
+    "negative_controls_per_cutoff": 2,
+    "ordered_rows_per_history": 29,
+    "pair_ratios_per_cutoff": 41,
+    "rational_tangents_per_cutoff": 10,
+    "states_per_history": 7,
+    "tensor_all_16_output_products_retained_by_exact_factorization": true,
+    "tensor_ordered_rows": 841
+  },
+  "full_analytic_review": "thermal_envelope.md",
+  "human_operator": "Li Botao",
+  "inherited_magnetic_theorem_git_blob": "dc04d453e8816a3b6be58b3c822d54a7319eec12",
+  "input_commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+  "physical_scope": {
+    "actual_original_magnetic_source_and_thermal_trace": true,
+    "all_equal_gap_weights_retained": true,
+    "all_four_original_outputs": true,
+    "all_sixteen_tensor_outputs": true,
+    "both_thermal_orientations": true,
+    "completion_credit": 0,
+    "independent_tensor_histories": true,
+    "ordinary_positive_tensor_product_only": true,
+    "original_mass_coupling_separation_preserved": true,
+    "physical_endpoint_or_admissible_mass_claimed": false,
+    "physical_haar_integral_evaluated": false,
+    "physical_spectrum_evaluated": false,
+    "possible_zero_transfer_rows_retained": true,
+    "signed_gamma_zero_product_claimed": false
+  },
+  "primary_author": "ChatGPT, GPT-6 Astra Pro, /root",
+  "replay": {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "-I",
+      "-B",
+      "/workspace/scratch/9598ef0240f8/susy-lattice/n1/research/cliff40_20261126/15/b08_magnetic_thermal_envelope_20261201/verify_magnetic_thermal_envelope.py"
+    ],
+    "elapsed_seconds": 1.3818520189997798,
+    "primary_groups": 2,
+    "python": "3.12.14",
+    "returncode": 0,
+    "reviewer_replay_adds_primary_groups": 0,
+    "stderr_empty": true,
+    "stdout_byte_identical_to_receipt": true,
+    "stdout_sha256": "3fc0f8bc166dc70bd7fc2986072ab696fbdd861e44e3c429dceba29adb65ac12",
+    "sympy": "1.14.0"
+  },
+  "review_document_bindings": {
+    "final_thermal_envelope_review.md": {
+      "bytes": 6430,
+      "sha256": "b236608cbdeec5212b3112720d13f7b1247f2838bbd047239f2b78874de82f42"
+    },
+    "thermal_envelope.md": {
+      "bytes": 15830,
+      "sha256": "b360dd9f8de00c7b3936b26bd3739c0e5115589c03f87eea4f62b5d3e6cbba75"
+    }
+  },
+  "review_kind": "Distinct internal AI analytic, normalization, executable and scope review",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/negative_endpoint",
+  "separate_review_dependency": "The numerical31/[5(1+m)t] bound is supplied by complete_paired_magnetic_bound.md and its distinct reviewer. This review does not replace that review."
+}

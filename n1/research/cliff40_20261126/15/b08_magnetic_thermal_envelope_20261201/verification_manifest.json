@@ -1,0 +1,182 @@
+{
+  "files": [
+    {
+      "bytes": 4790,
+      "path": "README.md",
+      "sha256": "19c977b6f08aecc3cf497e03110218d0b16124449e91a14955c76a65f6a42ff3"
+    },
+    {
+      "bytes": 4401,
+      "path": "WORK_PACKET.md",
+      "sha256": "3fa83dc1f886a418e9a754e0a0abbdb8ff22923ea3387f07ddee82be01dc4e91"
+    },
+    {
+      "bytes": 10865,
+      "path": "complete_magnetic_thermal_envelope.md",
+      "sha256": "b36296740a9bfcf9d79c6ee5d0605609a73f1495d0aa242b603afb49b3788fbd"
+    },
+    {
+      "bytes": 11056,
+      "path": "complete_paired_magnetic_bound.md",
+      "sha256": "533b9e899eb72ac13e8be6a805e96a91da39dd522ea2ca8986948d0cb7ac268c"
+    },
+    {
+      "bytes": 11019,
+      "path": "determinant_thermal_envelope_consequence.md",
+      "sha256": "669ddf1e75f829d7308e8bbca3023110429abd880d883cf546be3eb3710686c3"
+    },
+    {
+      "bytes": 3430,
+      "path": "input_provenance.json",
+      "sha256": "019914bcdd215d49748af4888f161ff251ff3ae356c2d0a80bb374510b533a78"
+    },
+    {
+      "bytes": 3243,
+      "path": "magnetic_thermal_envelope_receipt.json",
+      "sha256": "3fc0f8bc166dc70bd7fc2986072ab696fbdd861e44e3c429dceba29adb65ac12"
+    },
+    {
+      "bytes": 56076,
+      "path": "paired_magnetic_bernstein_certificate.json",
+      "sha256": "7e008046db9a68c8583a2513f96e0208fba072a795e464606c788af261e451a7"
+    },
+    {
+      "bytes": 3402,
+      "path": "paired_magnetic_bound_receipt.json",
+      "sha256": "11643dc28fc16225050c8cdcdda7690ddacafaed5f300e8b74f5e67d47c7e2f4"
+    },
+    {
+      "bytes": 9471,
+      "path": "period36_lower_side_and_small_coupling_obstruction.md",
+      "sha256": "264d0e2f5916763b2b64f4876a10b1d47fca4bb452cd304d5e9a0f0c1a5c8d94"
+    },
+    {
+      "bytes": 2761,
+      "path": "period36_original_lower_side_receipt.json",
+      "sha256": "3955c4b0f3b454ead7ade8bdf6ee0c0979fb32552204fc0ba1f6462b4ce8c666"
+    },
+    {
+      "bytes": 10965,
+      "path": "reviews/complete_paired_magnetic_bound_review.md",
+      "sha256": "6fe138c208cbef1d57efa14adbb1ad9eb7d0ae96140aa8730063eab0fd075171"
+    },
+    {
+      "bytes": 8197,
+      "path": "reviews/determinant_thermal_envelope_consequence_review.md",
+      "sha256": "ff3ae4e8d9ec2b9c3f0208a93f5ec14739f170562e087d0c70673e2c3a646abe"
+    },
+    {
+      "bytes": 14498,
+      "path": "reviews/final_packet_acceptance_review.json",
+      "sha256": "e76c68a557989d344c649e7137c8bb5f71149f1c7944e3c4dfeb16fba29fd46d"
+    },
+    {
+      "bytes": 7391,
+      "path": "reviews/final_packet_acceptance_review.md",
+      "sha256": "10737fea644310654664624a7d98883cab058454002572404748ea41eedab87a"
+    },
+    {
+      "bytes": 4420,
+      "path": "reviews/final_thermal_envelope_review.json",
+      "sha256": "314996f46629dab8dadd1bce7e9057edde9f72723c5028d98624cc3c0dd8ed43"
+    },
+    {
+      "bytes": 6430,
+      "path": "reviews/final_thermal_envelope_review.md",
+      "sha256": "b236608cbdeec5212b3112720d13f7b1247f2838bbd047239f2b78874de82f42"
+    },
+    {
+      "bytes": 3402,
+      "path": "reviews/magnetic_author_independent_replay.json",
+      "sha256": "11643dc28fc16225050c8cdcdda7690ddacafaed5f300e8b74f5e67d47c7e2f4"
+    },
+    {
+      "bytes": 2018,
+      "path": "reviews/magnetic_bound_sturm_independent_receipt.json",
+      "sha256": "a826c6f9c02d23ef8000c6653c9750fec9b9ade8a0868dbdbb9c1f1c47e3a897"
+    },
+    {
+      "bytes": 1269,
+      "path": "reviews/maximizer_independent_check.md",
+      "sha256": "c9091ef91ddb09ee91066a145b3704e38ced0061dc7f8f4c03966fdb0edf51d7"
+    },
+    {
+      "bytes": 2761,
+      "path": "reviews/period36_lower_side_independent_replay.json",
+      "sha256": "3955c4b0f3b454ead7ade8bdf6ee0c0979fb32552204fc0ba1f6462b4ce8c666"
+    },
+    {
+      "bytes": 7545,
+      "path": "reviews/period36_lower_side_independent_review.md",
+      "sha256": "0e7847cccf9c059086f0377d5bc2432de1ce3e2d52d1d09f91e1638b77ff231b"
+    },
+    {
+      "bytes": 8196,
+      "path": "reviews/positive_endpoint_and_4060_scope_audit.md",
+      "sha256": "76ff483c2d5d30f5d71a32ed6524759a33c75ad52e52a1815c41b30963336920"
+    },
+    {
+      "bytes": 15830,
+      "path": "reviews/thermal_envelope.md",
+      "sha256": "b360dd9f8de00c7b3936b26bd3739c0e5115589c03f87eea4f62b5d3e6cbba75"
+    },
+    {
+      "bytes": 6591,
+      "path": "reviews/verify_magnetic_bound_sturm_independent.py",
+      "sha256": "7c909438ac433b45a919cf3c3b9a269abf46afcc9b390bde260e2843a9e88301"
+    },
+    {
+      "bytes": 9496,
+      "path": "verify_complete_paired_magnetic_bound.py",
+      "sha256": "8e6107bb829d7c3c453b05c420597d735a38c6aa06295e00876832794a2e4062"
+    },
+    {
+      "bytes": 9915,
+      "path": "verify_magnetic_thermal_envelope.py",
+      "sha256": "a2541dd0c97e420c9aadc425fd3ce8cc9a945426e818c9cba0899744bf266980"
+    },
+    {
+      "bytes": 4866,
+      "path": "verify_packet.py",
+      "sha256": "ff72bbabfeb395c9922736dcc867cf7b3f4b40741a6410d082ccfba767792af7"
+    },
+    {
+      "bytes": 9731,
+      "path": "verify_period36_original_lower_side.py",
+      "sha256": "b0f55aaf366ac1a1b60673c38f975e5068708af421ff69cdc700e733733f861c"
+    }
+  ],
+  "new_completion_credit": 0,
+  "primary_exact_groups": 4,
+  "replays": [
+    {
+      "arguments": [
+        "--repository-root",
+        "{repository_root}"
+      ],
+      "primary_groups": 2,
+      "program": "verify_complete_paired_magnetic_bound.py",
+      "receipt": "paired_magnetic_bound_receipt.json"
+    },
+    {
+      "primary_groups": 2,
+      "program": "verify_magnetic_thermal_envelope.py",
+      "receipt": "magnetic_thermal_envelope_receipt.json"
+    },
+    {
+      "primary_groups": 0,
+      "program": "verify_period36_original_lower_side.py",
+      "receipt": "period36_original_lower_side_receipt.json"
+    },
+    {
+      "primary_groups": 0,
+      "program": "reviews/verify_magnetic_bound_sturm_independent.py",
+      "receipt": "reviews/magnetic_bound_sturm_independent_receipt.json"
+    }
+  ],
+  "workflow": {
+    "bytes": 1719,
+    "path": ".github/workflows/b08-magnetic-thermal-envelope-20261201.yml",
+    "sha256": "076c277dde72882d665eb0dbc202dd38dcab8cb082e08e4151544aefb767cff0"
+  }
+}

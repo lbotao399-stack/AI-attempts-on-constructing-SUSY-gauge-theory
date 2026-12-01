@@ -1,0 +1,367 @@
+{
+  "accepted_score": "40.48",
+  "accepted_score_commit": "6628e24b45b30b59b79c3093d7aa6bb2efc15138",
+  "accepted_score_fraction": "1012/25",
+  "date": "2026-12-01",
+  "decision": "ACCEPT AS A BOUNDED RESEARCH PACKET; ZERO NEW COMPLETION CREDIT",
+  "distinct_review_map": [
+    {
+      "author": "/root",
+      "contribution": "Thermal envelope and complete independent histories",
+      "reviewer": "/root/negative_endpoint"
+    },
+    {
+      "author": "/root/admissibility",
+      "contribution": "Paired physical magnetic bound and Bernstein certificate",
+      "reviewer": "/root/scope_audit"
+    },
+    {
+      "author": "/root/scope_audit",
+      "contribution": "Unique scalar maximizer supplement",
+      "reviewer": "/root"
+    },
+    {
+      "author": "/root/admissibility",
+      "contribution": "Determinant envelope consequence",
+      "reviewer": "/root/scope_audit"
+    },
+    {
+      "author": "/root/negative_endpoint",
+      "contribution": "Period36 interval replay and small-coupling obstruction",
+      "reviewer": "/root/scope_audit"
+    },
+    {
+      "author": "/root",
+      "contribution": "Packet integration and acceptance scope",
+      "reviewer": "/root/scope_audit"
+    }
+  ],
+  "external_input_commit": "375d6163f41b28920b69e719b300b5aaa38eb3a5",
+  "human_operator": "Li Botao",
+  "initial_local_input_repair": {
+    "cause": "The sparse local copy initially lacked the declared complete_mass_reflection_anchor_audit.md source.",
+    "independent_final_gate_verifies_restored_blob": true,
+    "mathematical_failure": false,
+    "reported_by": "/root",
+    "restored_unchanged_git_blob": "3c9dd082dfc7cacfeab78429f5c196f212091cc0",
+    "source_pin_changed": false
+  },
+  "integration_author": "/root",
+  "limitations": [
+    "No actual interacting physical Haar integral or spectrum is evaluated.",
+    "No negative endpoint, admissible mass or controlled residual sequence is supplied.",
+    "No claim is made that the unquantified period36 small-coupling neighborhood contains the original running constant one.",
+    "This is internal AI review, not external human or proof-assistant certification.",
+    "This review did not execute the exact-checkout CI mode or independently observe a remote CI run."
+  ],
+  "local_replay": {
+    "command": "python3 -I -B verify_packet.py --external-input-root /workspace/scratch/9598ef0240f8/pr207-inputs",
+    "exit_code": 0,
+    "gate_result": {
+      "checkouts": {
+        "external": null,
+        "repository": null
+      },
+      "frozen_packet_files": 27,
+      "input_blobs": 10,
+      "new_completion_credit": 0,
+      "primary_exact_groups": 4,
+      "replays": [
+        {
+          "primary_groups": 2,
+          "program": "verify_complete_paired_magnetic_bound.py",
+          "receipt_sha256": "11643dc28fc16225050c8cdcdda7690ddacafaed5f300e8b74f5e67d47c7e2f4",
+          "status": "PASS"
+        },
+        {
+          "primary_groups": 2,
+          "program": "verify_magnetic_thermal_envelope.py",
+          "receipt_sha256": "3fc0f8bc166dc70bd7fc2986072ab696fbdd861e44e3c429dceba29adb65ac12",
+          "status": "PASS"
+        },
+        {
+          "primary_groups": 0,
+          "program": "verify_period36_original_lower_side.py",
+          "receipt_sha256": "3955c4b0f3b454ead7ade8bdf6ee0c0979fb32552204fc0ba1f6462b4ce8c666",
+          "status": "PASS"
+        },
+        {
+          "primary_groups": 0,
+          "program": "reviews/verify_magnetic_bound_sturm_independent.py",
+          "receipt_sha256": "a826c6f9c02d23ef8000c6653c9750fec9b9ade8a0868dbdbb9c1f1c47e3a897",
+          "status": "PASS"
+        }
+      ],
+      "status": "PASS"
+    },
+    "generated_index_and_ancestry_executed_locally": false,
+    "reason": "Both local input trees are sparse materialized snapshots without Git checkout metadata.",
+    "stdout_sha256": "074da710958f22005de81291cf1b5fa79f0237e2d1730694d5480dc2743f636f",
+    "workflow_requires_exact_checkouts_ancestry_and_index": true,
+    "working_directory": "/workspace/scratch/9598ef0240f8/susy-lattice/n1/research/cliff40_20261126/15/b08_magnetic_thermal_envelope_20261201"
+  },
+  "new_completion_credit": 0,
+  "post_inclusion_requirement": "Include only the acceptance Markdown and JSON, regenerate the manifest from 27 to 29 frozen files without changing the reviewed inputs, and rerun the same gate. The manifest does not hash itself. Neither acceptance artifact binds its own hash or the other acceptance artifact.",
+  "primary_groups": {
+    "independent_sturm": 0,
+    "packet_acceptance": 0,
+    "paired_bound": 2,
+    "period36_replay": 0,
+    "thermal_envelope": 2,
+    "total": 4
+  },
+  "remaining_atoms": {
+    "B08.3.3": {
+      "complete": false,
+      "weight": "1/25"
+    },
+    "B08.3.5": {
+      "complete": false,
+      "weight": "2/25"
+    }
+  },
+  "requested_score": "40.60",
+  "requested_score_fraction": "1015/25",
+  "research_input_commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+  "research_input_tree": "5781a42cae9591be109955d27a4f18e8b06a3f0b",
+  "review_kind": "Distinct internal AI packet, acceptance, provenance and counting audit",
+  "review_scope": "Assembled packet at 27 frozen files before inclusion of this acceptance review pair; mathematical judgments are the signed contribution-specific reviews already included.",
+  "reviewed_artifact_bindings": [
+    {
+      "bytes": 4790,
+      "path": "README.md",
+      "sha256": "19c977b6f08aecc3cf497e03110218d0b16124449e91a14955c76a65f6a42ff3"
+    },
+    {
+      "bytes": 4401,
+      "path": "WORK_PACKET.md",
+      "sha256": "3fa83dc1f886a418e9a754e0a0abbdb8ff22923ea3387f07ddee82be01dc4e91"
+    },
+    {
+      "bytes": 10865,
+      "path": "complete_magnetic_thermal_envelope.md",
+      "sha256": "b36296740a9bfcf9d79c6ee5d0605609a73f1495d0aa242b603afb49b3788fbd"
+    },
+    {
+      "bytes": 11056,
+      "path": "complete_paired_magnetic_bound.md",
+      "sha256": "533b9e899eb72ac13e8be6a805e96a91da39dd522ea2ca8986948d0cb7ac268c"
+    },
+    {
+      "bytes": 11019,
+      "path": "determinant_thermal_envelope_consequence.md",
+      "sha256": "669ddf1e75f829d7308e8bbca3023110429abd880d883cf546be3eb3710686c3"
+    },
+    {
+      "bytes": 3430,
+      "path": "input_provenance.json",
+      "sha256": "019914bcdd215d49748af4888f161ff251ff3ae356c2d0a80bb374510b533a78"
+    },
+    {
+      "bytes": 3243,
+      "path": "magnetic_thermal_envelope_receipt.json",
+      "sha256": "3fc0f8bc166dc70bd7fc2986072ab696fbdd861e44e3c429dceba29adb65ac12"
+    },
+    {
+      "bytes": 56076,
+      "path": "paired_magnetic_bernstein_certificate.json",
+      "sha256": "7e008046db9a68c8583a2513f96e0208fba072a795e464606c788af261e451a7"
+    },
+    {
+      "bytes": 3402,
+      "path": "paired_magnetic_bound_receipt.json",
+      "sha256": "11643dc28fc16225050c8cdcdda7690ddacafaed5f300e8b74f5e67d47c7e2f4"
+    },
+    {
+      "bytes": 9471,
+      "path": "period36_lower_side_and_small_coupling_obstruction.md",
+      "sha256": "264d0e2f5916763b2b64f4876a10b1d47fca4bb452cd304d5e9a0f0c1a5c8d94"
+    },
+    {
+      "bytes": 2761,
+      "path": "period36_original_lower_side_receipt.json",
+      "sha256": "3955c4b0f3b454ead7ade8bdf6ee0c0979fb32552204fc0ba1f6462b4ce8c666"
+    },
+    {
+      "bytes": 10965,
+      "path": "reviews/complete_paired_magnetic_bound_review.md",
+      "sha256": "6fe138c208cbef1d57efa14adbb1ad9eb7d0ae96140aa8730063eab0fd075171"
+    },
+    {
+      "bytes": 8197,
+      "path": "reviews/determinant_thermal_envelope_consequence_review.md",
+      "sha256": "ff3ae4e8d9ec2b9c3f0208a93f5ec14739f170562e087d0c70673e2c3a646abe"
+    },
+    {
+      "bytes": 4420,
+      "path": "reviews/final_thermal_envelope_review.json",
+      "sha256": "314996f46629dab8dadd1bce7e9057edde9f72723c5028d98624cc3c0dd8ed43"
+    },
+    {
+      "bytes": 6430,
+      "path": "reviews/final_thermal_envelope_review.md",
+      "sha256": "b236608cbdeec5212b3112720d13f7b1247f2838bbd047239f2b78874de82f42"
+    },
+    {
+      "bytes": 3402,
+      "path": "reviews/magnetic_author_independent_replay.json",
+      "sha256": "11643dc28fc16225050c8cdcdda7690ddacafaed5f300e8b74f5e67d47c7e2f4"
+    },
+    {
+      "bytes": 2018,
+      "path": "reviews/magnetic_bound_sturm_independent_receipt.json",
+      "sha256": "a826c6f9c02d23ef8000c6653c9750fec9b9ade8a0868dbdbb9c1f1c47e3a897"
+    },
+    {
+      "bytes": 1269,
+      "path": "reviews/maximizer_independent_check.md",
+      "sha256": "c9091ef91ddb09ee91066a145b3704e38ced0061dc7f8f4c03966fdb0edf51d7"
+    },
+    {
+      "bytes": 2761,
+      "path": "reviews/period36_lower_side_independent_replay.json",
+      "sha256": "3955c4b0f3b454ead7ade8bdf6ee0c0979fb32552204fc0ba1f6462b4ce8c666"
+    },
+    {
+      "bytes": 7545,
+      "path": "reviews/period36_lower_side_independent_review.md",
+      "sha256": "0e7847cccf9c059086f0377d5bc2432de1ce3e2d52d1d09f91e1638b77ff231b"
+    },
+    {
+      "bytes": 8196,
+      "path": "reviews/positive_endpoint_and_4060_scope_audit.md",
+      "sha256": "76ff483c2d5d30f5d71a32ed6524759a33c75ad52e52a1815c41b30963336920"
+    },
+    {
+      "bytes": 15830,
+      "path": "reviews/thermal_envelope.md",
+      "sha256": "b360dd9f8de00c7b3936b26bd3739c0e5115589c03f87eea4f62b5d3e6cbba75"
+    },
+    {
+      "bytes": 6591,
+      "path": "reviews/verify_magnetic_bound_sturm_independent.py",
+      "sha256": "7c909438ac433b45a919cf3c3b9a269abf46afcc9b390bde260e2843a9e88301"
+    },
+    {
+      "bytes": 9496,
+      "path": "verify_complete_paired_magnetic_bound.py",
+      "sha256": "8e6107bb829d7c3c453b05c420597d735a38c6aa06295e00876832794a2e4062"
+    },
+    {
+      "bytes": 9915,
+      "path": "verify_magnetic_thermal_envelope.py",
+      "sha256": "a2541dd0c97e420c9aadc425fd3ce8cc9a945426e818c9cba0899744bf266980"
+    },
+    {
+      "bytes": 4866,
+      "path": "verify_packet.py",
+      "sha256": "ff72bbabfeb395c9922736dcc867cf7b3f4b40741a6410d082ccfba767792af7"
+    },
+    {
+      "bytes": 9731,
+      "path": "verify_period36_original_lower_side.py",
+      "sha256": "b0f55aaf366ac1a1b60673c38f975e5068708af421ff69cdc700e733733f861c"
+    }
+  ],
+  "reviewer": "/root/scope_audit",
+  "signed_json_review_binding_check": "All artifact and review_document_bindings in reviews/final_thermal_envelope_review.json matched exact final bytes and SHA-256.",
+  "signed_markdown_review_bindings_checked": {
+    "reviews/complete_paired_magnetic_bound_review.md": [
+      "complete_paired_magnetic_bound.md",
+      "verify_complete_paired_magnetic_bound.py",
+      "paired_magnetic_bernstein_certificate.json",
+      "paired_magnetic_bound_receipt.json"
+    ],
+    "reviews/determinant_thermal_envelope_consequence_review.md": [
+      "determinant_thermal_envelope_consequence.md"
+    ],
+    "reviews/final_thermal_envelope_review.md": [
+      "complete_magnetic_thermal_envelope.md",
+      "verify_magnetic_thermal_envelope.py",
+      "magnetic_thermal_envelope_receipt.json"
+    ],
+    "reviews/period36_lower_side_independent_review.md": [
+      "period36_lower_side_and_small_coupling_obstruction.md",
+      "verify_period36_original_lower_side.py",
+      "period36_original_lower_side_receipt.json"
+    ]
+  },
+  "system": "ChatGPT, GPT-6 Astra Pro",
+  "unchanged_input_bindings": [
+    {
+      "bytes": 13443,
+      "git_blob": "dc04d453e8816a3b6be58b3c822d54a7319eec12",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/electric/complete_integrated_electric_row_bound.md",
+      "root": "repository",
+      "sha256": "d109f259a52b741dd905dd8298c7d98f9e38607b3f9e88cefd0fa0f7729086e9"
+    },
+    {
+      "bytes": 21857,
+      "git_blob": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md",
+      "root": "repository",
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df"
+    },
+    {
+      "bytes": 14940,
+      "git_blob": "3c9dd082dfc7cacfeab78429f5c196f212091cc0",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_anchor_20261130/reflection/complete_mass_reflection_anchor_audit.md",
+      "root": "repository",
+      "sha256": "b47b76c645bbd74d07852ff1f3672c7c1cdd064ffd301e9654f692841cb9fbc7"
+    },
+    {
+      "bytes": 12506,
+      "git_blob": "0178745115361ae7ba320b086b4eeb1d8d71af35",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/mass/complete_heavy_mass_polynomial_margin.md",
+      "root": "repository",
+      "sha256": "35fe0d6ed80a5c67c127a7fd123172029a08df5ce29b03d3144cbde90551b3e2"
+    },
+    {
+      "bytes": 14698,
+      "git_blob": "93b37d75f2dab1e137404f4ec57ec219584e2327",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/reviews/positive_endpoint_acceptance_review.md",
+      "root": "repository",
+      "sha256": "fb96da85c2ca90f23bcd1fc61c71dcb21b047be7b2621a87447cdde08bf7aa08"
+    },
+    {
+      "bytes": 1780354,
+      "git_blob": "907edb7ca9bf348b5ca547bb87503470527a657d",
+      "path": "n1/milestones/ledger.json",
+      "root": "repository",
+      "sha256": "fd8d4af58a233870fd3957636a801ab80639591d13c56aea4213d31c8b14297e"
+    },
+    {
+      "bytes": 19935,
+      "git_blob": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+      "path": "n1/milestones/assessment.json",
+      "root": "repository",
+      "sha256": "f0f123fa53f33598a67d0107a0eca899552d0a9cd756d60f76f276d54f7ed56c"
+    },
+    {
+      "bytes": 4138,
+      "git_blob": "d8e4c84c8d328bdd0ca8b14bd151ef2d08e9bece",
+      "path": "n1/research/cliff40_20261126/15/b08_center_ward_20261128/reviews/finite_ward_endpoints.md",
+      "root": "external",
+      "sha256": "839d54919da5b9ff209dedeb110052dfb41509fdc7de7529fb35dc754f291592"
+    },
+    {
+      "bytes": 21197,
+      "git_blob": "c239929abce5b30522320ee2889c30b3a3b1fab8",
+      "path": "n1/research/cliff40_20261126/15/b08_physical/determinant/all_period_reference_determinant.md",
+      "root": "external",
+      "sha256": "1da27522828a69b7a6988551099ed02d12f4751f4fc34330364bf175acca893f"
+    },
+    {
+      "bytes": 29345,
+      "git_blob": "8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5",
+      "path": "n1/research/cliff40_20261126/15/b08_physical/determinant/sources/compact_ward_root.md",
+      "root": "external",
+      "sha256": "30c660d449399a152378a47e540893f78cef1e4fcf55fe7f5ec86e0edd699e62"
+    }
+  ],
+  "workflow_binding": {
+    "bytes": 1719,
+    "path": ".github/workflows/b08-magnetic-thermal-envelope-20261201.yml",
+    "sha256": "076c277dde72882d665eb0dbc202dd38dcab8cb082e08e4151544aefb767cff0"
+  }
+}

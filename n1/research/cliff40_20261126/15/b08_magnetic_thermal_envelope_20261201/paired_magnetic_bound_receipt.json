@@ -1,0 +1,106 @@
+{
+  "group_1": {
+    "all_real_points_certified": true,
+    "certificate_sha256": "7e008046db9a68c8583a2513f96e0208fba072a795e464606c788af261e451a7",
+    "complete_bernstein_coefficients": 592,
+    "complete_interval_polynomial_reconstructions": 16,
+    "minimum_exact_coefficient": "4387862929999181388037494984376599/176538093190184139370036875193483264",
+    "physical_magnetic_response_bound": "93/(5*(1+m)*N)",
+    "scalar_kernel_bound": "31/(60*t), t>=12",
+    "strict_polynomial_lower_bound": "1/64"
+  },
+  "group_2": [
+    {
+      "N": 36,
+      "all_ordered_rows": 10,
+      "all_spinor_outputs": 4,
+      "common_momentum_blocks": [
+        -1,
+        0,
+        1,
+        2
+      ],
+      "equal_rows_accounted_in_full_square": true,
+      "exact_both_row_weight_identity": true,
+      "exact_two_arc_centered_difference": true,
+      "full_row_square_bound": true,
+      "repeated_eigenvalue_rows_retained": 2,
+      "reverse_arc_deletion_detected": true,
+      "t": 12
+    },
+    {
+      "N": 39,
+      "all_ordered_rows": 10,
+      "all_spinor_outputs": 4,
+      "common_momentum_blocks": [
+        -1,
+        0,
+        1,
+        2
+      ],
+      "equal_rows_accounted_in_full_square": true,
+      "exact_both_row_weight_identity": true,
+      "exact_two_arc_centered_difference": true,
+      "full_row_square_bound": true,
+      "repeated_eigenvalue_rows_retained": 2,
+      "reverse_arc_deletion_detected": true,
+      "t": 13
+    },
+    {
+      "N": 42,
+      "all_ordered_rows": 10,
+      "all_spinor_outputs": 4,
+      "common_momentum_blocks": [
+        -1,
+        0,
+        1,
+        2
+      ],
+      "equal_rows_accounted_in_full_square": true,
+      "exact_both_row_weight_identity": true,
+      "exact_two_arc_centered_difference": true,
+      "full_row_square_bound": true,
+      "repeated_eigenvalue_rows_retained": 2,
+      "reverse_arc_deletion_detected": true,
+      "t": 14
+    },
+    {
+      "N": 45,
+      "all_ordered_rows": 10,
+      "all_spinor_outputs": 4,
+      "common_momentum_blocks": [
+        -1,
+        0,
+        1,
+        2
+      ],
+      "equal_rows_accounted_in_full_square": true,
+      "exact_both_row_weight_identity": true,
+      "exact_two_arc_centered_difference": true,
+      "full_row_square_bound": true,
+      "repeated_eigenvalue_rows_retained": 2,
+      "reverse_arc_deletion_detected": true,
+      "t": 15
+    }
+  ],
+  "input_provenance_nonprimary": [
+    {
+      "git_blob": "dc04d453e8816a3b6be58b3c822d54a7319eec12",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/electric/complete_integrated_electric_row_bound.md",
+      "sha256": "d109f259a52b741dd905dd8298c7d98f9e38607b3f9e88cefd0fa0f7729086e9"
+    },
+    {
+      "git_blob": "49fd560fd968239f5afb3151bdc0604fcf739097",
+      "path": "n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md",
+      "sha256": "40cd6094a9209c2efcd1a7aa4acc14cb7e3c4cf7cf63375d5a034338100bb5df"
+    }
+  ],
+  "limitations": [
+    "The complete canonical magnetic square is an imported pinned theorem.",
+    "The all-cutoff extension uses the analytic monotonicity proof in the note.",
+    "Fixture spectra are auxiliary; no interacting Haar integral was evaluated.",
+    "No original numerator sign, admissible mass, or completion credit follows."
+  ],
+  "primary_exact_groups": 2,
+  "status": "pass"
+}

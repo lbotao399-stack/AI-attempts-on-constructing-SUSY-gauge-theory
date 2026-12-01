@@ -7612,3 +7612,92 @@ commit preserves the input ledger. The canonical generated score and
 coordination pin are applied in a separate scoring pull request, as
 required by the current repository instructions. No whole B08.3 or
 B08 completion, merged status or external human review is claimed.
+
+
+## 1 December 2026 — complete magnetic thermal envelope, original determinant exclusions
+
+Human operator: Li Botao. Actual system: ChatGPT, GPT-6 Astra Pro.
+Issue149, cliff40-15, original Wilson–Majorana B08.3. Continued PR239 on
+work/149-bv-two-gap-20261129 from
+9942eea8a4cdf52620a997b54ae41ccb4e47ddd1.
+[Complete new packet](n1/research/cliff40_20261126/15/b08_magnetic_thermal_envelope_20261201/README.md).
+
+**Actual result.** For every original three-divisible N>=36, t=N/3,
+|m|<=1/2592 and beta_N=4logN, the full magnetic derivative satisfies
+\[
+0<-\partial_0^c\langle\chi^B,\chi^B\rangle_t
+<
+\frac{93}{5(1+m)N}.
+\]
+The new scalar kernel retains both thermal factors and both full row
+weights:
+\[
+\frac{x^{t-1}(1-x^2)(1-x^t)}{1+x^{3t}}.
+\]
+Its exact maximum is characterized uniquely. A complete degree36
+Bernstein certificate proves the all-cutoff rational constant; a
+distinct Fraction-only Sturm calculation independently checks it.
+
+The sharper theorem retains the actual magnetic selfcorrelation.
+With Q the original equal-time canonical square and b the original
+magnetic selfcorrelation, it proves Q f_t(b/Q), with the complete
+strictly concave integral
+\[
+f_t(a)=\frac{\sin(\pi/t)}{2\pi}
+\int_0^\infty z^{1/t}
+\frac{a(1-a)}{z+a(z^2+z+1)}\,dz.
+\]
+All original spinor outputs, equal-gap terms and independent histories
+remain. The canonical bound Q<=24/(1+m) gives the explicit nonlinear
+physical estimate in the packet. Rational tangent certificates require
+no floating evaluation. The complete ordinary two-history product uses
+N^6 Z_N^2 and sixteen outputs; it is not assigned a signed gamma-zero
+interpretation.
+
+**Original determinant consequence.** On the entire actual P=0 set,
+the inherited inverse relation keeps
+hat_delta/(Z_N^2 W)=(A+C)/G_+.
+The sharper magnetic estimate gives quantitative same-mass determinant
+exclusion tests. In particular every common zero must satisfy
+\[
+[2(A+G_+)]^t<
+\frac{24}{1+m}[\langle\chi^B,\chi^B\rangle_t]^{t-1},
+\qquad
+\langle\chi^B,\chi^B\rangle_t+2t(A+G_+)<\frac{24}{1+m}.
+\]
+No actual source values have been shown to violate these necessary
+conditions at a numerator zero.
+
+**Retained failed route.** Independent integer-interval evaluation of
+all46656 original spatial labels, the compact harmonic term, six full
+rows and both thermal images confirms a positive lower-side reference
+numerator atN36. Its Ward quotient at m=-1/2592 lies strictly between
+11953691203986458236592564421670/10^35 and
+11953691203986458236592564421671/10^35.
+Uniform fixed-period source convergence makes the actual numerator
+positive throughout the cap for every sufficiently small positive
+fixed running constant. Therefore simply lowering K0 cannot prove the
+declared negative side on the family starting at36. This unquantified
+neighborhood does not determine K0=1 and does not disprove the
+asymptotic residual criterion.
+
+**Verification and scope.** Two new primary exact programs pass
+2+2=4 groups. The inherited period36 replay, distinct Sturm check and
+reviewer replays add no groups. Frozen input blobs, file bytes and
+receipts are checked by the packet gate; the scoped hosted workflow
+also requires the exact published checkout and PR207 input checkout.
+No full interacting physical Haar integral is executed.
+
+Author map: thermal envelope/tensor proof /root; paired physical
+bound and determinant consequences /root/admissibility; period36
+replay /root/negative_endpoint. Distinct reviewers: thermal proof
+/root/negative_endpoint; paired bound, determinant consequence and
+period36 note /root/scope_audit. The scalar-maximizer supplement supplied
+by /root/scope_audit is separately checked by /root. All reviews are
+internal AI reviews.
+
+The separate published assessment in PR262 is40.48. This packet adds
+zero completion credit; no ledger, criterion, weight or assessment is
+changed. Target40.60 still requires the actual negative-side result
+and original admissible masses or regular residual sequence. B08.3
+and B08 remain incomplete. No issue closure or merge is performed.
