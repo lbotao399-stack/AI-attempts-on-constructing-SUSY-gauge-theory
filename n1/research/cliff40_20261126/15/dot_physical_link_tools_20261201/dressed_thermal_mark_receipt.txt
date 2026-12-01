@@ -1,0 +1,1 @@
+12 exact oriented SU(2) endpoint derivative identities; 12 triangular CAR conjugation identities; 18 complete opposite-slot transfer reorderings passed
