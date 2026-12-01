@@ -386,6 +386,11 @@ JOINT79_DECLARATIONS = JOINT77_DECLARATIONS | {
                           "recovered_mass_channel"),
     "OctoberJoint79Replay": (),
 }
+JOINT83_DECLARATIONS = JOINT79_DECLARATIONS | {
+    "OctoberPredictorTransport": ("recovered_predicts", "recovered_bond_gauge",
+                                  "recovered_bond_pull", "recovered_bond_inv"),
+    "OctoberJoint83Replay": (),
+}
 PHASE_DECLARATIONS = {
     "OctoberPhaseTrains": ("character_train", "prepared_reading", "character_distance"),
     "OctoberPhaseMoments": ("all_phase_bounds", "phase_edge"),
@@ -419,6 +424,7 @@ JOINT_RECEIPTS = {
     "OctoberJoint67Replay": "october_joint67_replay.json",
     "OctoberJoint69Replay": "october_joint69_replay.json",
     "OctoberJoint79Replay": "october_joint79_replay.json",
+    "OctoberJoint83Replay": "october_joint83_replay.json",
     "OctoberJoint77Replay": "october_joint77_replay.json",
     "OctoberJoint74Replay": "october_joint74_replay.json",
     "OctoberJoint72Replay": "october_joint72_replay.json",
@@ -577,6 +583,8 @@ def main():
                       help="Verify the normalized tag response at prescribed October endpoints")
     suite.add_argument("--powered-cycles", action="store_true",
                        help="Check the class-angle projection for the powers of terminal Wilson loops")
+    suite.add_argument("--joint-83", action="store_true",
+                       help="Recover October predictor transport through gauge changes and signed reflections")
     suite.add_argument("--joint-79", action="store_true",
                        help="Recover both probability and prediction factors before summing the physical tags")
     suite.add_argument("--joint-77", action="store_true",
@@ -688,7 +696,9 @@ def replay(args, source, review, out):
         record["suite"] = "powered-cycles"
     if args.observed_links:
         record["suite"] = "observed-links"
-    if args.joint_79:
+    if args.joint_83:
+        record["suite"] = "joint-83"
+    elif args.joint_79:
         record["suite"] = "joint-79"
     elif args.joint_77:
         record["suite"] = "joint-77"
@@ -783,7 +793,9 @@ def replay(args, source, review, out):
         modules = POWERED_CYCLE_DECLARATIONS
     if args.observed_links:
         modules = OBSERVED_LINK_DECLARATIONS
-    if args.joint_79:
+    if args.joint_83:
+        modules = JOINT83_DECLARATIONS
+    elif args.joint_79:
         modules = JOINT79_DECLARATIONS
     elif args.joint_77:
         modules = JOINT77_DECLARATIONS
