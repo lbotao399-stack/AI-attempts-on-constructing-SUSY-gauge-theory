@@ -39,7 +39,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/october_route_20261125/w5_soul_step`](october_route_20261125/w5_soul_step) | 51 | W5: complete connected expansions and the free Dirac spatial bridge | #133, #159 |
 | [`n1/research/october_route_20261125/w6_two_parameter_shooting`](october_route_20261125/w6_two_parameter_shooting) | 9 | W6. Coupled reset on arbitrary parameter sets and its insertion into two-parameter shooting | #169 |
 | [`n1/research/october_route_20261125/w8_scope_decision`](october_route_20261125/w8_scope_decision) | 6 | W8: Scope Decision on `B08`, `B09`, `B10`, and `C14`–`C18` for `Route W-Oct` (`#122`) | #181 |
-| [`n1/research/openai_november_reproduction_20261201`](openai_november_reproduction_20261201) | 191 | Use the November OpenAI constructions to build 4d N=1 SYM |  |
+| [`n1/research/openai_november_reproduction_20261201`](openai_november_reproduction_20261201) | 197 | Use the November OpenAI constructions to build 4d N=1 SYM |  |
 | [`n1/research/quartic_20261123`](quartic_20261123) | 15 | Fourth-order SYM: an exact matching result and a joint-blocking construction | #2, #3 |
 | [`n1/research/shaoyang-verified-evidence-20261126`](shaoyang-verified-evidence-20261126) | 319 | Wilson–Majorana independently replayed companion assets | #163 |
 | [`n1/research/stage30_20261124`](stage30_20261124) | 63 | From the 25-point assessment to a coherent 30-point route |  |
